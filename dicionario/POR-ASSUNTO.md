@@ -1,0 +1,8193 @@
+# Dicionário por assunto
+
+6.565 entradas em 325 assuntos.
+
+## Acaso
+
+| Palavra | Português |
+|---|---|
+| tihi | vez, ocasião |
+| tahe | acontecimento, evento |
+| taha | destino |
+| tahi | circunstância |
+| taho | coincidência |
+| tahu | acaso |
+| tehi | fenômeno |
+
+## Acontecimentos
+
+| Palavra | Português |
+|---|---|
+| tevo | trégua |
+| tiva | oportunidade |
+| tevu | alívio |
+| tive | mudança |
+| tivi | situação |
+| teve | desafio |
+| tivo | obstáculo |
+| tivu | crise |
+
+## Agricultura e pecuária
+
+| Palavra | Português |
+|---|---|
+| prapovi | pescar |
+
+## Andamento e expressão
+
+| Palavra | Português |
+|---|---|
+| gaxa | presto |
+| gaxe | allegro |
+| gaxi | moderato |
+| gaxo | adagio |
+| gaxu | andamento largo |
+| gexa | accelerando |
+| gexi | a tempo |
+| gexu | ritardando |
+| gixa | fortíssimo |
+| gixe | forte na dinâmica |
+| gixi | dinâmica musical |
+| gixo | piano na dinâmica |
+| gixu | pianíssimo |
+| goxa | crescendo |
+| goxu | decrescendo |
+| guxa | staccato |
+| guxe | acento musical |
+| guxi | articulação |
+| guxo | tenuto |
+| guxu | legato |
+| gexavi | acelerar o andamento |
+| gexuvi | ralentar |
+| gixaxa | fortissíssimo |
+| gixuxu | pianissíssimo |
+| gaxaxa | prestíssimo |
+| gaxuxu | larguíssimo |
+
+## Animais
+
+| Palavra | Português |
+|---|---|
+| prada | águia |
+| prade | ganso |
+| prado | pato |
+| pradi | pássaro |
+| pradu | inseto |
+| preda | vaca |
+| prede | cavalo |
+| predi | ovelha |
+| predo | porco |
+| predu | galinha |
+| prida | burro, o animal |
+| pride | cachorro |
+| pridi | animal, bicho |
+| prido | gato |
+| pridu | hamster |
+| proda | jacaré |
+| prode | cobra |
+| prodi | réptil |
+| prodo | rato |
+| produ | minhoca |
+| pruda | baleia |
+| prudi | peixe |
+| ehuri | corvo |
+| prudidi | aquário |
+| prididi | zoológico |
+| priditu | filhote |
+| pridita | fêmea |
+| pridito | macho |
+| predeva | hipismo |
+| preduto | galo |
+| predeta | égua |
+| predito | carneiro |
+| preputo | bode |
+| predetu | potro |
+| predutu | pintinho |
+| preditu | cordeiro |
+| pradidi | ninho |
+| pridevi | latir |
+
+## Análise técnica
+
+| Palavra | Português |
+|---|---|
+| naxa | análise fundamentalista |
+| naxi | análise de mercado |
+| naxu | análise técnica |
+| nexa | média móvel longa |
+| nexi | média móvel |
+| nexu | média móvel curta |
+| nixa | topo do canal |
+| nixi | canal de preço |
+| nixu | fundo do canal |
+| noxa | sobrecomprado |
+| noxi | oscilador |
+| noxu | sobrevendido |
+| nuxa | mercado agitado |
+| nuxi | volatilidade |
+| nuxu | mercado parado |
+
+## Aparelhos
+
+| Palavra | Português |
+|---|---|
+| vika | eletricidade |
+| vike | bateria |
+| viki | aparelho |
+| viko | cabo elétrico |
+| viku | tomada |
+| voka | antena |
+| voke | rádio |
+| voki | televisão |
+| voko | câmera |
+| voku | microfone |
+| vaka | geladeira |
+| vake | fogão |
+| vaki | eletrodoméstico |
+| vako | micro-ondas |
+| vaku | liquidificador |
+| veka | aquecedor |
+| veki | ventilador |
+| veku | ar-condicionado |
+| vuka | impressora |
+| vuke | monitor |
+| vuki | periférico |
+| vuko | caixa de som |
+| vuku | fone de ouvido |
+| vukavi | imprimir |
+| vikobi | eletricista |
+
+## Aparência
+
+| Palavra | Português |
+|---|---|
+| bafi | rosto, feição, fisionomia |
+| bafu | queixo, mandíbula |
+| bafisi | retrato |
+| bafihi | charme |
+| bafa | testa |
+| bafe | sobrancelha |
+| bafo | bochecha |
+| bisasi | clavícula |
+| akirudi | salão de beleza |
+| bafisu | ruga |
+| bafiso | espinha, acne |
+| bafidi | fachada |
+
+## Apresentações
+
+| Palavra | Português |
+|---|---|
+| guna | espetáculo |
+| gune | concerto |
+| guni | show |
+| guno | ensaio |
+| gunu | improviso |
+| gunovi | ensaiar |
+| gunuvi | improvisar música |
+
+## Ar e fumaça
+
+| Palavra | Português |
+|---|---|
+| puzi | ar |
+| puza | fumaça |
+| puzu | vácuo |
+| puze | vapor |
+
+## Artes visuais
+
+| Palavra | Português |
+|---|---|
+| sava | escultura |
+| save | pintura |
+| savi | arte visual |
+| savo | gravura |
+| savu | colagem |
+
+## Atendimento
+
+| Palavra | Português |
+|---|---|
+| dapisi | estabelecimento |
+| dipebi | padeiro |
+
+## Atos do processo
+
+| Palavra | Português |
+|---|---|
+| hava | petição inicial |
+| have | contestação na justiça |
+| havi | audiência |
+| havo | recurso na justiça, apelação |
+| havu | coisa julgada |
+| heva | acórdão |
+| hevi | decisão judicial |
+| hevo | despacho |
+| hevu | liminar |
+| hiva | juramento |
+| hivi | depoimento |
+| hivu | perjúrio |
+| hova | dolo |
+| hove | imprudência |
+| hovi | responsabilidade legal |
+| hovo | negligência |
+| hovu | caso fortuito |
+| huva | procedente |
+| huvi | acordo judicial |
+| huvu | improcedente |
+| havovi | recorrer |
+| havevi | contestar |
+| hivivi | depor |
+| hivavi | jurar |
+
+## Ação abstrata
+
+| Palavra | Português |
+|---|---|
+| aizusi | carroça |
+| aipa | depender de |
+| apia | bastar-se, ser independente |
+| aipe | respeitar |
+| epia | desrespeitar |
+| aipo | convencer |
+| opia | dissuadir |
+| aipu | obrigar, forçar |
+| upia | deixar livre para escolher |
+| aita | manter, dar continuidade |
+| atia | interromper |
+| aite | prever |
+| etia | ser pego de surpresa |
+| aito | acostumar-se, adaptar-se |
+| otia | desacostumar-se |
+| aitu | preparar |
+| utia | improvisar |
+| aika | provar, demonstrar que é verdade |
+| akia | refutar |
+| aike | investigar |
+| ekia | fazer vista grossa |
+| aiko | reconhecer |
+| okia | ignorar |
+| aiku | descobrir |
+| ukia | encobrir |
+| aiba | elogiar |
+| abia | criticar |
+| aibe | consolar, confortar |
+| ebia | atormentar |
+| aibo | acolher |
+| obia | virar as costas a, rejeitar |
+| aima | controlar |
+| amia | perder o controle |
+| aime | exigir |
+| emia | abrir mão de, renunciar |
+| aimi | concentrar-se |
+| imia | distrair-se |
+| aimo | merecer |
+| omia | não fazer por merecer |
+| aimu | evitar |
+| umia | enfrentar |
+| aiga | celebrar |
+| agia | lamentar |
+| aigi | equilibrar |
+| igia | desequilibrar |
+| aiva | produzir |
+| avia | consumir |
+| aivi | participar |
+| ivia | ausentar-se |
+| aivo | lutar |
+| ovia | render-se |
+| aivu | aproveitar |
+| uvia | desperdiçar |
+| aira | sobreviver |
+| aria | sucumbir |
+| aire | suportar, aguentar |
+| eria | desabar, não aguentar mais |
+| airi | recuperar-se |
+| iria | piorar, recair |
+| airo | arriscar-se |
+| oria | precaver-se |
+| aise | limpar, lavar |
+| esia | sujar |
+| aisi | definir |
+| isia | deixar em aberto |
+| aiso | acrescentar |
+| osia | remover, tirar |
+| aifa | valorizar |
+| afia | desvalorizar |
+| aifi | distinguir |
+| ifia | tomar por igual |
+| aifo | rivalizar, medir forças |
+| ofia | cooperar |
+| aifu | substituir, trocar |
+| ufia | conservar |
+| aiha | prometer |
+| ahia | quebrar a promessa |
+| aihe | aconselhar |
+| ehia | desaconselhar |
+| aiho | confessar, admitir |
+| ohia | omitir, calar a verdade |
+| aina | economizar, poupar |
+| ania | esbanjar |
+| aine | investir |
+| enia | retirar o investido |
+| aino | lucrar |
+| onia | ter prejuízo |
+| aida | pertencer |
+| adia | não ter lugar |
+| aide | ocupar |
+| edia | desocupar |
+| aido | acompanhar |
+| odia | abandonar |
+| aila | associar, relacionar |
+| alia | dissociar |
+| ailu | casar-se |
+| ulia | divorciar-se |
+| aixe | tomar partido |
+| exia | ficar neutro |
+| aiza | promover |
+| azia | rebaixar |
+| aisu | pôr, colocar |
+| usia | tirar do lugar |
+| aixi | canalizar, levar ao centro |
+| ixia | dispersar, tirar do centro |
+| aini | obter |
+| inia | deixar escapar |
+| aihu | informar |
+| uhia | desinformar |
+| aive | possibilitar |
+| evia | impedir |
+| aidi | alcançar, atingir |
+| idia | ficar aquém de |
+| aidu | atrair |
+| udia | repelir |
+| aisa | estabelecer |
+| asia | abolir |
+| ailo | envolver |
+| olia | isolar |
+| aife | destacar |
+| efia | ofuscar |
+| aiki | indicar |
+| ikia | despistar |
+| aihi | garantir |
+| ihia | pôr em dúvida |
+| aipi | divulgar |
+| ipia | censurar |
+| airu | gerar |
+| uria | eliminar |
+| aibi | atender |
+| ibia | deixar sem atendimento |
+| aizu | carregar |
+| uzia | descarregar |
+| ainu | fornecer |
+| unia | privar de |
+| aiti | confirmar |
+| itia | cancelar |
+| aibu | incentivar |
+| ubia | desencorajar |
+| aige | estimular |
+| egia | inibir |
+| aile | contribuir |
+| elia | prejudicar |
+| aili | contratar |
+| ilia | demitir |
+| aisesi | filtro |
+
+## Ação e relação, ação
+
+| Palavra | Português |
+|---|---|
+| avu | fazer |
+| uva | desfazer |
+| avi | ativar |
+| iva | desativar |
+| ave | cuidar |
+| eva | descuidar |
+| avo | atacar |
+| ova | defender |
+| evu | trabalhar |
+| uve | descansar |
+| ivu | consertar, salvar |
+| uvi | quebrar |
+| ovu | montar, construir |
+| uvo | desmontar |
+| evi | ajudar |
+| ive | atrapalhar |
+| evo | quem faz |
+| ove | quem sofre a ação |
+| ivo | plantar |
+| ovi | colher |
+| ava | por completo |
+| eve | alternadamente |
+| ivi | agir |
+| ovo | resultado da ação |
+| uvu | por si só, sozinho |
+
+## Ação e relação, certeza e fala
+
+| Palavra | Português |
+|---|---|
+| ahu | acreditar |
+| uha | duvidar |
+| ahi | olá |
+| iha | tchau |
+| ahe | concordar |
+| eha | discordar |
+| aho | afirmar |
+| oha | negar |
+| ehu | gritar |
+| uhe | sussurrar |
+| ihu | confiar |
+| uhi | desconfiar |
+| ohu | fazer as pazes |
+| uho | brigar |
+| ehi | visto com os próprios olhos |
+| ihe | dizem que, pelo que dizem |
+| eho | dizer a verdade |
+| ohe | mentir |
+| iho | falar sério |
+| ohi | brincar |
+| aha | ah, entendo |
+| ehe | riso, rir |
+| ihi | dizer |
+| oho | surpresa, que surpresa |
+| uhu | viva! |
+| ohibi | palhaço |
+| ohibidi | circo |
+| ehuvu | vaiar |
+
+## Ação e relação, comparação
+
+| Palavra | Português |
+|---|---|
+| ufa | oposto |
+| afi | o primeiro |
+| ifa | o último |
+| afe | assemelhar-se |
+| efa | outro, diferenciar-se |
+| afo | superar |
+| ofa | ficar atrás de |
+| ifu | vencer, ganhar o jogo |
+| ufi | perder (disputa) |
+| ofu | combinar com |
+| ufo | destoar de |
+| efo | preferir |
+| ofe | preterir |
+| ifo | melhor |
+| ofi | pior |
+| afa | parecido com |
+| efe | do que (comparação) |
+| ifi | comparar |
+| ofo | incomparável |
+| ufu | único, só, apenas, somente |
+| afaluse | backup, cópia de segurança |
+| afahi | sinônimo |
+| ufahi | antônimo |
+| ifudi | pódio |
+
+## Ação e relação, conhecimento
+
+| Palavra | Português |
+|---|---|
+| aku | perguntar |
+| uka | responder |
+| aki | lembrar |
+| ika | esquecer |
+| ake | saber |
+| eka | estranhar |
+| ako | esclarecer, explicar |
+| oka | confundir |
+| eku | aprofundar |
+| uke | resumir |
+| iku | acertar |
+| uki | errar |
+| oku | compartilhar |
+| uko | guardar segredo |
+| eki | ensinar |
+| ike | aprender |
+| eko | falar |
+| oke | ouvir |
+| iko | escrever |
+| oki | ler |
+| aka | de quem |
+| eke | qual |
+| iki | como |
+| oko | quanto |
+| uku | se, será que (abre pergunta de sim ou não) |
+| ikose | lápis |
+| ikohe | ortografia |
+| ikoso | apontador |
+| akivi | memorizar, decorar |
+
+## Ação e relação, forma e limite
+
+| Palavra | Português |
+|---|---|
+| asu | abrir |
+| usa | fechar |
+| asi | entrar |
+| isa | sair |
+| ase | aproximar |
+| esa | afastar |
+| aso | ultrapassar |
+| osa | recuar do limite |
+| esu | alargar |
+| use | estreitar |
+| isu | encher |
+| usi | esvaziar |
+| osu | juntar |
+| uso | separar, cortar |
+| esi | cobrir |
+| ise | destapar |
+| eso | esticar |
+| ose | encolher |
+| iso | incluir |
+| osi | excluir |
+| asa | infinito |
+| ese | pausa, intervalo |
+| isi | delimitar |
+| oso | fronteira, umbral |
+| usu | beira |
+| usosu | barbeador, gilete, lâmina de barbear |
+| osovi | limitar |
+
+## Ação e relação, lado
+
+| Palavra | Português |
+|---|---|
+| uxu | exceto |
+
+## Ação e relação, ligação
+
+| Palavra | Português |
+|---|---|
+| alu | porque, por causa de |
+| ula | apesar de, embora |
+| ali | para começar |
+| ila | para concluir |
+| ale | assim como |
+| ela | ao contrário de |
+| alo | para que |
+| ola | para evitar que |
+| elu | quanto mais |
+| ule | quanto menos |
+| ilu | graças a |
+| uli | por culpa de |
+| olu | ambos, tanto um quanto outro |
+| ulo | ou um ou outro |
+| eli | por exemplo |
+| ile | em geral, geralmente |
+| elo | conectar |
+| ole | desconectar |
+| ilo | causar, fazer com que |
+| oli | resultar de |
+| ala | ou seja |
+| ele | por outro lado |
+| olo | de qualquer forma |
+| ulu | enfim, finalmente, afinal |
+| elose | fita |
+| eloso | cadarço |
+| elisi | exemplo |
+
+## Ação e relação, lugar
+
+| Palavra | Português |
+|---|---|
+| adu | trazer |
+| uda | levar |
+| adi | chegar |
+| ida | partir |
+| ade | vir |
+| eda | ir |
+| ado | seguinte, próximo |
+| edu | chamar |
+| ude | dispensar |
+| idu | encontrar |
+| udi | perder (algo) |
+| odu | reunir-se |
+| udo | despedir-se |
+| edi | buscar, procurar |
+| ide | entregar |
+| edo | seguir |
+| ode | guiar, dirigir |
+| ido | perseguir |
+| odi | fugir |
+| ada | aqui |
+| ede | aí |
+| idi | naquele lugar |
+| odo | ali |
+| udu | lá longe |
+| odesu | rédea |
+| odebi | guia |
+
+## Ação e relação, pessoa
+
+| Palavra | Português |
+|---|---|
+| aba | a mim mesmo |
+| ebe | a você mesmo |
+| ibi | a si mesmo, próprio |
+| obo | a eles mesmos |
+| ubu | uns aos outros, se |
+
+## Ação e relação, relação
+
+| Palavra | Português |
+|---|---|
+| apu | para dentro |
+| upa | para fora |
+| api | na entrada de |
+| ipa | no fim de |
+| ape | perto de |
+| epa | longe de |
+| apo | em direção a |
+| opa | afastando-se de |
+| epu | coberto de |
+| upe | despido de |
+| ipu | a favor de |
+| upi | contra |
+| opu | prendendo-se a |
+| upo | soltando-se de |
+| epi | dentro, dentro de |
+| ipe | fora, do lado de fora |
+| epo | atravessando, por, através de |
+| ope | virar, girar, contornar |
+| ipo | entre |
+| opi | sobre, ao redor de |
+| apa | em toda parte |
+| epe | ao lado de |
+| ipi | situar-se |
+| opo | frente a frente com |
+| upu | em algum lugar |
+| opesa | globo |
+| opeso | bolha |
+
+## Ação e relação, ritmo
+
+| Palavra | Português |
+|---|---|
+| agi | começar |
+| iga | parar |
+| ago | avançar |
+| oga | recuar |
+| egu | acelerar |
+| uge | frear |
+| igu | ganhar ritmo |
+| ugi | perder o ritmo |
+| ogu | sincronizar |
+| ugo | descompassar |
+| egi | de novo, novamente, repetir |
+| ige | variar |
+| ego | insistir |
+| oge | desistir |
+| igo | apressar-se, pressa |
+| ogi | esperar, aguardar |
+| aga | uma vez só |
+| ege | em ciclos |
+| igi | acontecer, ocorrer |
+| ogo | sem pausa |
+| ugu | de uma vez por todas |
+| ogida | sala de espera |
+| govavi | bater |
+
+## Ação e relação, tempo
+
+| Palavra | Português |
+|---|---|
+| atu | antes |
+| uta | depois, após |
+| ati | começo, início |
+| ita | fim, final, acabar |
+| ate | em breve, logo |
+| eta | daqui a muito tempo |
+| ato | adiantar |
+| ota | atrasar, adiar |
+| etu | por muito tempo |
+| ute | por pouco tempo |
+| itu | ganhar tempo |
+| uti | perder tempo |
+| otu | de uma vez, de repente |
+| uto | por partes, aos poucos |
+| eti | já |
+| ite | ainda |
+| ito | cedo |
+| oti | tarde demais, tarde |
+| ata | eternamente |
+| ete | enquanto, durante |
+| iti | durar |
+| utu | era uma vez |
+| atuti | véspera |
+| itiso | ponteiro de relógio |
+
+## Ação e relação, vida e estado
+
+| Palavra | Português |
+|---|---|
+| aru | surgir, aparecer |
+| ura | desaparecer |
+| ari | nascer |
+| ira | morrer |
+| are | estar por perto |
+| era | estar distante |
+| aro | evoluir |
+| ora | regredir |
+| eru | esquentar |
+| ure | esfriar |
+| iru | fortalecer |
+| uri | enfraquecer |
+| oru | fundir |
+| uro | despedaçar |
+| eri | despertar |
+| ire | adormecer, dormir |
+| ero | endurecer |
+| ore | amolecer |
+| iro | curar |
+| ori | adoecer |
+| ere | continuar igual |
+| iri | existir, ser por natureza |
+| oro | estar quase, cerca de, aproximadamente |
+| uru | parecer, como se |
+| irehi | canção de ninar |
+| iroru | erva daninha |
+| uruhi | metáfora |
+
+## Ação e relação, vontade e dever
+
+| Palavra | Português |
+|---|---|
+| ami | tentar |
+| ima | dar-se por vencido |
+| ame | apegar-se a |
+| ema | desapegar-se de |
+| amo | ousar |
+| oma | temer |
+| emu | precisar de |
+| ume | poder ficar sem |
+| imu | conseguir, ser capaz |
+| umi | fracassar |
+| omu | cumprir |
+| umo | violar |
+| emo | pedir |
+| ome | oferecer |
+| imo | permitir |
+| omi | proibir |
+| ama | tomara |
+| eme | tanto faz |
+| imi | decidir |
+| omo | por hábito |
+| umu | por destino |
+
+## Ações
+
+| Palavra | Português |
+|---|---|
+| efrivi | aperto |
+| irfevi | escorregar |
+| avavi | completar |
+| evevi | balançar |
+| isivi | medir |
+| usovi | rasgar |
+| gevovi | funcionar |
+
+## Ações da cozinha
+
+| Palavra | Português |
+|---|---|
+| praya | fritar |
+| praye | assar |
+| prayo | cozinhar no vapor |
+| prayu | amornar |
+| preya | triturar |
+| preye | ralar |
+| preyi | picar |
+| preyo | fatiar |
+| preyu | descascar |
+| priya | bater a massa |
+| priyi | mexer |
+| priyo | temperar |
+| priyu | polvilhar |
+| prayi | cozinhar |
+| prukivi | provar, sentir o sabor |
+| prayesi | assadeira |
+| priyasi | batedeira |
+| preyesi | ralador |
+| prayavu | refogar |
+
+## Ações das artes
+
+| Palavra | Português |
+|---|---|
+| sovi | fazer arte, praticar arte |
+| sovo | fazer gravura, gravar em madeira ou metal |
+| sovu | fazer colagem |
+| sove | pintar, um quadro |
+| sova | esculpir |
+
+## Ações de disputa
+
+| Palavra | Português |
+|---|---|
+| loxu | apostar |
+| loxa | competir |
+| loxi | concorrer, participar de concurso, disputar vaga, fazer prova de concurso |
+| loxo | sortear |
+| loxe | disputar, contender |
+
+## Ações de dizer
+
+| Palavra | Português |
+|---|---|
+| hona | declarar |
+| honi | expressar |
+| hono | mencionar |
+
+## Ações de visita
+
+| Palavra | Português |
+|---|---|
+| lote | ficar hospedado |
+| lotu | passar rapidamente, dar uma passada |
+| loti | visitar |
+| lota | hospedar |
+
+## Ações do corpo
+
+| Palavra | Português |
+|---|---|
+| behi | cantar |
+| baza | arremessar |
+| baze | jogar para o alto |
+| bazi | lançar, jogar |
+| bazo | derramar |
+| bazu | largar, soltar da mão |
+| bava | soprar |
+| bave | escutar |
+| bavi | olhar, assistir |
+| bavo | cheirar |
+| bavu | comer |
+| bevu | abraçar |
+| beve | acenar |
+| bevi | segurar |
+| bevo | apontar |
+| beva | voar |
+| biva | tremer |
+| bive | sentar-se |
+| bivi | mover-se |
+| bivo | deitar-se |
+| bivu | respirar |
+| bova | correr |
+| bovu | ajoelhar-se |
+| bovi | andar |
+| bove | pular |
+| bovo | andar devagar |
+| buva | chutar |
+| buve | inclinar-se |
+| buvi | pisar, passo |
+| basavi | acenar com a cabeça |
+| basiva | encarar |
+| basivu | espiar |
+| bedeva | palpitar |
+| puziva | ofegar |
+| buha | beber de uma vez |
+| buhi | beber |
+| buhu | bebericar, gole |
+| besuvi | coçar |
+| bovevo | quicar |
+| bahi | tossir |
+| baha | espirrar |
+| bahe | gargalhar |
+| baho | bocejar |
+| bahu | suspirar |
+| gruvi | moer |
+| gruvidu | pilão |
+| bevari | andorinha |
+| beha | berrar |
+| behe | assobiar |
+| beho | gemer |
+| behu | resmungar |
+| onevi | dobrar |
+| pretivi | formigar |
+| biha | morder |
+| bihe | mastigar |
+| bihi | engolir |
+| biho | chupar |
+| bihu | lamber |
+| boha | arranhar |
+| bohe | beliscar |
+| bohi | esfregar |
+| bohu | fazer cócegas |
+| gruvidi | moinho |
+| baziva | saque |
+| bovera | canguru |
+| bevare | gaivota |
+| bavibi | observador, observadora, espectador |
+
+## Ações do interior
+
+| Palavra | Português |
+|---|---|
+| moya | devanear |
+| moyo | olhar para dentro de si |
+| moyu | entrar em transe |
+| moyi | meditar |
+| moye | contemplar |
+
+## Ações dos fluidos
+
+| Palavra | Português |
+|---|---|
+| boya | sangrar |
+| boyu | babar, salivar |
+| boye | chorar |
+| boyo | suar |
+
+## Ações, com o corpo
+
+| Palavra | Português |
+|---|---|
+| misu | sofrer |
+
+## Ações, com o rosto
+
+| Palavra | Português |
+|---|---|
+| mare | sorrir |
+
+## Ações, com o tempo
+
+| Palavra | Português |
+|---|---|
+| toso | demorar |
+
+## Ações, com os outros
+
+| Palavra | Português |
+|---|---|
+| lepu | trair |
+| homi | acusar |
+
+## Ações, com problemas
+
+| Palavra | Português |
+|---|---|
+| tavo | resolver |
+| hora | corrigir |
+
+## Bichos do mato
+
+| Palavra | Português |
+|---|---|
+| praga | coruja |
+| prage | falcão |
+| pragi | pombo |
+| prago | papagaio |
+| pragu | morcego |
+| prega | elefante |
+| prege | urso |
+| pregi | leão |
+| prego | tigre |
+| pregu | macaco |
+| priga | girafa |
+| prige | veado |
+| prigi | raposa |
+| prigo | coelho |
+| prigu | esquilo |
+| proga | dinossauro |
+| proge | tartaruga |
+| progi | lagarto |
+| progo | sapo |
+| progu | aranha |
+| pruga | tubarão |
+| pruge | golfinho |
+| prugi | foca |
+| prugo | pinguim |
+| prugu | camarão |
+| pregisa | juba |
+| pregivi | rugir |
+| progudi | teia |
+
+## Bolsas e bandeiras
+
+| Palavra | Português |
+|---|---|
+| vola | mala |
+| vole | mochila |
+| vala | bagagem |
+| vale | bolsa |
+| vali | pacote |
+| valo | sacola |
+| valu | carteira |
+| volo | estojo |
+| valari | mula |
+| voli | saco |
+
+## Brinquedos
+
+| Palavra | Português |
+|---|---|
+| gumi | brinquedo |
+| guma | pipa |
+| gume | balão |
+| gumo | boneca |
+| gumu | pião |
+
+## Busca
+
+| Palavra | Português |
+|---|---|
+| yaki | exploração |
+| yakivi | explorar |
+
+## Cabelo
+
+| Palavra | Português |
+|---|---|
+| baxasi | presilha |
+| baxadu | mecha de cabelo, mecha |
+| baxase | xampu, shampoo |
+| baxaso | condicionador |
+| baxasa | secador de cabelo |
+| baxasu | tintura de cabelo |
+
+## Calendário
+
+| Palavra | Português |
+|---|---|
+| tenu ono | sexta-feira |
+| tene uno | janeiro |
+| tene uni | fevereiro |
+| tene une | março |
+| tene una | abril |
+| tene ono | maio |
+| tene anu | junho |
+| tene enu | julho |
+| tene inu | agosto |
+| tene onu | setembro |
+| tene duno | outubro |
+| tene duno uno | novembro |
+| tene duno uni | dezembro |
+| tenu uno | segunda-feira |
+| tenu uni | terça-feira |
+| tenu une | quarta-feira |
+| tenu una | quinta-feira |
+| tenu anu | sábado |
+| tenu enu | domingo |
+
+## Canção
+
+| Palavra | Português |
+|---|---|
+| geri | música |
+| gere | canção |
+| gera | álbum |
+| gero | refrão |
+| geru | estrofe |
+
+## Cargos e territórios
+
+| Palavra | Português |
+|---|---|
+| mada | presidente |
+| made | governador |
+| madi | cargo, cargo público |
+| mado | prefeito |
+| madu | vereador |
+| meda | senador |
+| mede | deputado |
+| medi | parlamentar |
+| medo | candidato |
+| medu | eleitor |
+| mida | imperador |
+| mide | príncipe, princesa |
+| midi | nobre |
+| midu | servo |
+| moda | embaixador |
+| mode | diplomata |
+| modi | delegado |
+| modo | mensageiro |
+| modu | espião |
+| muda | reino |
+| mude | província |
+| mudi | região |
+| mudo | município |
+| mudu | distrito |
+| mido | cavaleiro |
+| modadi | embaixada |
+
+## Carreira
+
+| Palavra | Português |
+|---|---|
+| lava | carreira |
+| lave | promoção no trabalho |
+| lavi | emprego |
+| lavo | trabalho avulso, bico |
+| lavu | desemprego |
+| leva | parceria |
+| leve | investimento |
+| levi | negócio |
+| levo | proposta |
+| levu | rompimento |
+| levivi | negociar |
+| levovi | propor |
+
+## Casa
+
+| Palavra | Português |
+|---|---|
+| desa | torre |
+| dasa | telhado |
+| dese | sótão |
+| dase | teto |
+| deso | mezanino |
+| dusa | corredor |
+| desi | andar, piso de prédio |
+| dasi | parede |
+| duso | janela |
+| disa | prédio, edifício |
+| dosi | mesa |
+| disi | casa |
+| duse | escada |
+| dusi | porta |
+| dose | sofá |
+| dosa | cama |
+| iresi | rede de dormir |
+| doso | cadeira |
+| dosu | banqueta, banco de sentar |
+| dasuse | tapete |
+| desu | porão |
+| dasu | chão |
+| dusu | degrau |
+| uklisi | lâmpada, lanterna |
+| uklisa | lustre |
+| uklisu | vela, de acender |
+| iredi | dormitório |
+| dasasu | beiral |
+| isisi | grade |
+| dusosa | vitral |
+| usasi | cadeado |
+| usasu | trinco |
+| usasa | tranca |
+| asidi | entrada |
+| isadi | saída |
+| dusidi | varanda |
+| prisidi | cozinha |
+| esisa | cortina |
+| uklisudi | arandela, castiçal |
+| eflisi | parapeito, corrimão |
+| uvedi | sala de estar |
+| erusi | forno |
+| eruda | lareira |
+| okidi | biblioteca |
+| vavidi | galpão, depósito |
+| uvidu | rachadura |
+| asusu | válvula |
+| prisidu | despensa |
+| asusi | maçaneta |
+| puzadi | chaminé |
+| dosasi | manta, cobertor |
+| dosasu | travesseiro |
+| visadi | casa de máquinas |
+| dasusi | vassoura |
+| dasuvi | varrer |
+| dusisa | portão |
+| duside | umbral |
+| dasudi | assoalho |
+| disisi | móvel, mobília |
+| dusisu | dobradiça |
+| dusidu | sacada |
+| dusesa | escadaria |
+| dusoso | claraboia |
+| duseso | escada em caracol |
+| disiru | caracol, caramujo |
+| dusedi | andaime |
+| dosisi | guardanapo |
+| dosase | lençol |
+| dososu | sela |
+| dosasa | colchão |
+| dososa | trono |
+| disiri | pardal |
+| dasiru | lagartixa |
+
+## Casas públicas
+
+| Palavra | Português |
+|---|---|
+| duha | banco, de dinheiro |
+| deha | ministério |
+| dehisi | instituto |
+| dehi | instituição, órgão público |
+| deho | departamento |
+| dehu | agência |
+| daha | senado |
+| dahe | câmara |
+| dahi | assembleia |
+| duhe | cartório |
+| duhu | guichê |
+| diha | quartel |
+| dihe | delegacia |
+| dihi | posto |
+| dihu | cela |
+| dehe | secretaria |
+| dehabi | ministro, ministra |
+
+## Celebrações
+
+| Palavra | Português |
+|---|---|
+| laga | Natal |
+| lage | Ano-Novo |
+| lagi | celebração |
+| lago | Páscoa |
+| lagu | Finados |
+| lega | batizado |
+| lege | formatura |
+| legi | cerimônia |
+| lego | despedida |
+| legu | funeral |
+| lige | férias, folga |
+| ligi | feriado |
+| loga | parabéns |
+| logi | saudação |
+| logu | pêsames |
+
+## Cidade
+
+| Palavra | Português |
+|---|---|
+| daba | mundo |
+| dabe | continente |
+| dabi | território |
+| dabu | ilha |
+| deba | país |
+| debi | estado |
+| diba | capital |
+| dibi | cidade |
+| doba | parque |
+| dibu | bairro |
+| dobo | praça |
+| dibo | vila |
+| edadi | calçada |
+| epodu | trilha |
+| ohidi | pátio |
+| ohida | campo de jogo |
+| iflidi | asilo |
+| okadi | labirinto |
+| arudi | fonte, nascente |
+| eposi | ponte |
+| odudi | ponto de encontro |
+| kavidi | museu |
+| videdi | garagem |
+| izesi | elevador |
+| epoda | túnel |
+| irodi | clínica |
+| kavidu | galeria |
+| kavudi | palco |
+| kavuda | teatro, anfiteatro |
+| duba | quarteirão |
+| dube | terreno |
+| dubi | quintal |
+| dubo | esquina |
+| dubu | vaga |
+| dubuvi | estacionar |
+| dibudu | favela |
+| dibidu | periferia |
+| dabuda | arquipélago |
+
+## Ciência
+
+| Palavra | Português |
+|---|---|
+| kiyi | ciência |
+| kiyo | pesquisa |
+| kiyu | cientista |
+| kiya | descoberta científica |
+| kiye | experimento |
+
+## Classificação
+
+| Palavra | Português |
+|---|---|
+| fika | classe |
+| fike | categoria |
+| fiki | tipo |
+| fiko | versão |
+| fiku | amostra |
+| fikivi | classificar |
+
+## Clima
+
+| Palavra | Português |
+|---|---|
+| tada | furacão |
+| tade | tempestade |
+| tado | seca |
+| tadu | verão |
+| teda | onda de calor |
+| tede | mormaço |
+| tedu | primavera |
+| tide | nuvem |
+| tidi | clima |
+| tido | céu limpo |
+| tidu | estação do ano |
+| toda | vendaval |
+| tode | neblina |
+| todo | brisa |
+| todu | outono |
+| tuda | nevasca |
+| tude | neve |
+| tudo | geada |
+| tudu | inverno |
+| tudeva | avalanche |
+
+## Coletividade
+
+| Palavra | Português |
+|---|---|
+| lada | federação |
+| lade | fundação |
+| ladi | entidade |
+| lado | clube |
+| ladu | comitê |
+| leda | nação |
+| lede | população |
+| ledi | comunidade |
+| ledo | tribo |
+| lida | estrangeiro |
+| lide | imigrante |
+| lidi | habitante |
+| lidu | nativo |
+| lode | coletivo |
+| lodi | civil |
+| luda | dono, proprietário |
+| lude | inquilino |
+| ludi | residente |
+| ludo | hóspede |
+| ludu | refugiado |
+
+## Colheita
+
+| Palavra | Português |
+|---|---|
+| prana | melancia |
+| prane | manga, a fruta |
+| prani | maçã |
+| prano | ameixa |
+| pranu | cereja |
+| prena | banana |
+| prene | pera |
+| preni | laranja, a fruta |
+| preno | limão |
+| prenu | uva |
+| prina | coco |
+| prine | noz |
+| prini | grão |
+| prino | milho |
+| prinu | trigo |
+| prona | abóbora |
+| prone | tomate |
+| proni | verdura |
+| prono | pimenta |
+| pronu | azeitona |
+| pruna | mandioca |
+| prune | batata |
+| pruni | cenoura |
+| pruno | cebola |
+| prunu | alho |
+| pronusi | azeite |
+| pronaru | abobrinha |
+| prinire | aveia |
+| priniro | cevada |
+| prenudi | vinhedo, parreiral |
+| prinosu | pipoca |
+
+## Comida
+
+| Palavra | Português |
+|---|---|
+| prasa | bolo |
+| prase | pão |
+| prasi | massa |
+| prefi | carne |
+| prifo | ovo |
+| prifa | feijão |
+| prife | arroz |
+| prisa | banquete |
+| priso | fruta |
+| prisi | comida |
+| prise | lanche |
+| prisu | sobremesa, doce |
+| prosa | ensopado |
+| prose | salada |
+| prosi | sopa |
+| proso | molho |
+| prusa | vinho, a bebida |
+| pruse | café |
+| prusi | bebida |
+| pruso | leite |
+| prusu | chá |
+| ubrisi | açúcar |
+| prusosi | sorvete |
+| prisohi | natureza-morta |
+| prisodi | pomar |
+| prefa | churrasco |
+| prefe | linguiça |
+| prefo | presunto |
+| prefu | bacon |
+| prifi | macarrão |
+| prisivi | alimentar |
+| prufa | torta |
+| prufe | pudim |
+| prufi | receita, receita de cozinha |
+| prufo | geleia |
+| prufu | calda |
+| prasivi | amassar a massa, sovar |
+| prusesi | cafeteira |
+| prifosu | gema de ovo, gema |
+| prifosa | clara de ovo |
+| prisosu | caroço |
+| prifari | soja |
+| prusovi | ordenhar |
+| prisisu | ração |
+
+## Como a pessoa está
+
+| Palavra | Português |
+|---|---|
+| ufibavi | emagrecer |
+
+## Comparação
+
+| Palavra | Português |
+|---|---|
+| file | semelhança |
+| fili | comparação |
+| filo | contraste |
+| filu | contradição |
+
+## Competição
+
+| Palavra | Português |
+|---|---|
+| laxa | competição |
+| laxe | disputa |
+| laxi | concurso |
+| laxo | sorteio |
+| laxu | aposta |
+| lexa | finalista |
+| lexi | participante |
+| lexo | desistente |
+| luxa | monopólio |
+| luxi | concorrência |
+
+## Composição
+
+| Palavra | Português |
+|---|---|
+| sala | composição |
+| sali | elemento |
+| sela | junção |
+| seli | mistura |
+| sila | volume |
+| sili | conteúdo |
+| selivi | misturar |
+| sola | polímero |
+| sole | composto químico |
+| soli | ligação química |
+| solo | íon |
+
+## Comunicação
+
+| Palavra | Português |
+|---|---|
+| laha | imprensa, mídia |
+| lahe | canal |
+| lahi | comunicação |
+| laho | entrevista |
+| lahu | recado |
+| leha | discurso |
+| lehe | palestra |
+| lehi | apresentação |
+| leho | anúncio |
+| lehu | lema |
+| liha | fama |
+| lihe | popularidade |
+| lihi | reputação |
+| liho | crítica |
+| lihu | escândalo |
+| loha | público, audiência |
+| lohe | plateia |
+| lohi | fã |
+| loho | ouvinte |
+| lahivi | comunicar |
+| lahovi | entrevistar |
+| lehovi | anunciar |
+| lahevi | transmitir |
+| lehibi | apresentador |
+
+## Comércio
+
+| Palavra | Português |
+|---|---|
+| name | dinheiro |
+| nami | ganho, renda |
+| namo | cédula, nota de dinheiro |
+| namivi | ganhar pelo trabalho |
+| nema | moeda |
+| neme | produto, mercadoria |
+| nemi | venda |
+| nemu | vendedor |
+| nima | economia |
+| nime | preço |
+| nimi | comércio, troca |
+| nimu | comerciante |
+| nome | conta, o que se paga |
+| nomi | compra |
+| nomu | cliente, comprador |
+| numi | dívida |
+| nume | dever dinheiro |
+| numo | pagar |
+| numu | devedor |
+| numivi | emprestar |
+| nama | salário |
+| namu | gorjeta |
+| nimivu | contrabando |
+| naye | conta de banco |
+| namesi | cofre |
+
+## Comércio e trabalho
+
+| Palavra | Português |
+|---|---|
+| dapi | mercado, feira |
+| dopi | restaurante |
+| dapo | loja |
+| depa | usina |
+| depe | fábrica |
+| depi | local de trabalho |
+| depo | oficina |
+| dapusi | banca |
+| dapa | shopping |
+| dape | supermercado |
+| dipa | farmácia |
+| dopu | bar |
+| dopo | lanchonete |
+| dipe | padaria |
+| dapu | quiosque |
+| dopa | churrascaria |
+| dope | pizzaria |
+| dipo | confeitaria |
+| dipu | açougue |
+
+## Condição das coisas
+
+| Palavra | Português |
+|---|---|
+| fapi | conhecido, que se conhece |
+| fape | conhecer |
+
+## Construção
+
+| Palavra | Português |
+|---|---|
+| dido | cano |
+| dado | pilar |
+| dide | calha |
+| sidi | asfalto |
+| dade | laje |
+| dadu | ferragem de obra |
+| deda | acabamento de obra |
+| dedi | revestimento |
+| dedo | reboco |
+| dedu | argamassa |
+| didi | encanamento |
+| didu | esgoto |
+| doda | construção |
+| dode | reforma |
+| dodi | canteiro de obras |
+| dodu | demolição |
+| sida | brita |
+| sidu | cal |
+| dodevi | reformar |
+| doduvi | demolir |
+| dedivi | revestir |
+| dida | caixa d'água |
+
+## Contexto
+
+| Palavra | Português |
+|---|---|
+| laka | introdução |
+| laki | contexto |
+| laku | conclusão |
+| leka | perspectiva |
+| leke | abordagem |
+| leki | aspecto |
+| leko | foco |
+| lakavi | introduzir |
+
+## Contrários, coisas e acontecimentos
+
+| Palavra | Português |
+|---|---|
+| apizu | paz |
+| uzipa | guerra |
+| pizi | convivência entre povos |
+| atixu | vitória |
+| uxita | derrota |
+| tixi | resultado de disputa |
+| apitu | acordo |
+| utipa | conflito |
+| piti | negociação |
+| akixu | solução |
+| uxika | problema |
+| xiki | questão |
+| aginu | lucro |
+| uniga | prejuízo |
+| nigi | balanço de contas |
+| alixu | bênção |
+| uxila | maldição |
+| lixi | palavra que cai sobre alguém |
+| adizu | paraíso |
+| uzida | inferno |
+| dizi | destino da alma |
+| ahilu | defesa |
+| uliha | acusação |
+
+## Contrários, corpo e força
+
+| Palavra | Português |
+|---|---|
+| abaru | extremamente saudável |
+| aberu | muito saudável |
+| abiru | saudável, saúde |
+| aboru | um pouco saudável |
+| aburu | minimamente saudável |
+| uraba | extremamente doente, moribundo |
+| ureba | muito doente |
+| uriba | doente, doença |
+| uroba | um pouco doente, adoentado |
+| uruba | minimamente doente |
+| agasu | extremamente forte, com força total |
+| agesu | muito forte, vigor, atlético |
+| agisu | forte, força |
+| agosu | um pouco forte |
+| agusu | minimamente forte |
+| usaga | extremamente fraco |
+| usega | muito fraco |
+| usiga | fraco, fraqueza |
+| usoga | um pouco fraco |
+| usuga | minimamente fraco |
+| agaru | extremamente disposto |
+| ageru | muito disposto |
+| agiru | disposto, disposição |
+| agoru | um pouco disposto |
+| aguru | minimamente disposto |
+| uraga | extremamente cansado, exausto, exaustão |
+| urega | muito cansado |
+| uriga | cansado, esgotado, cansaço |
+| uroga | um pouco cansado |
+| uruga | minimamente cansado |
+| giri | fôlego |
+| abafu | extremamente gordo, obeso |
+| abefu | muito gordo, robusto |
+| abifu | gordo |
+| abofu | um pouco gordo |
+| abufu | minimamente gordo |
+| ufaba | extremamente magro, esquelético |
+| ufeba | muito magro |
+| ufiba | magro, magreza |
+| ufoba | um pouco magro, esbelto |
+| ufuba | minimamente magro |
+| akaru | extremamente bonito, deslumbrante |
+| akeru | muito bonito, lindo |
+| akiru | bonito, beleza |
+| akoru | um pouco bonito |
+| akuru | minimamente bonito |
+| uraka | extremamente feio, horroroso |
+| ureka | muito feio |
+| urika | feio, feiura |
+| uroka | um pouco feio |
+| uruka | minimamente feio |
+| abavu | extremamente rápido |
+| abevu | muito rápido |
+| abivu | rápido, rapidez |
+| abovu | um pouco rápido |
+| abuvu | minimamente rápido |
+| uvaba | extremamente lento, quase parado |
+| uveba | muito lento |
+| uviba | lento, lentidão, demora |
+| uvoba | um pouco lento |
+| uvuba | minimamente lento |
+| abaxu | extremamente sóbrio |
+| abexu | muito sóbrio |
+| abixu | sóbrio, sobriedade |
+| aboxu | um pouco sóbrio |
+| abuxu | minimamente sóbrio |
+| uxaba | extremamente bêbado |
+| uxeba | muito bêbado |
+| uxiba | bêbado, embriaguez |
+| uxoba | um pouco bêbado, tonto |
+| uxuba | minimamente bêbado |
+| bixi | estado dos sentidos |
+| abadu | extremamente jovem |
+| abedu | muito jovem |
+| abidu | jovem |
+| abodu | um pouco jovem |
+| abudu | minimamente jovem |
+| udaba | extremamente idoso |
+| udeba | muito idoso |
+| udiba | idoso |
+| udoba | um pouco idoso |
+| uduba | minimamente idoso |
+| adaru | extremamente capaz |
+| aderu | muito capaz |
+| adiru | capaz, capacidade |
+| adoru | um pouco capaz |
+| aduru | minimamente capaz |
+| urada | extremamente incapaz |
+| ureda | muito incapaz |
+| urida | incapaz, incapacidade |
+| uroda | um pouco incapaz |
+| uruda | minimamente incapaz |
+| araxu | extremamente pleno |
+| arexu | muito pleno |
+| arixu | pleno, bem-estar |
+| aroxu | um pouco pleno |
+| aruxu | minimamente pleno |
+| uxara | extremamente sofrido |
+| uxera | muito sofrido |
+| uxira | sofrido, sofrimento |
+| uxora | um pouco sofrido |
+| uxura | minimamente sofrido |
+
+## Contrários, emoção e jeito
+
+| Palavra | Português |
+|---|---|
+| amaru | extremamente feliz, eufórico, euforia |
+| ameru | muito feliz, radiante |
+| amiru | feliz, alegria, felicidade, alegre |
+| amoru | um pouco feliz, animado |
+| amuru | minimamente feliz |
+| urama | extremamente triste, desesperado, desespero |
+| urema | muito triste, deprimido, depressão |
+| urima | triste, tristeza |
+| uroma | um pouco triste, desanimado, desânimo, melancolia |
+| uruma | minimamente triste |
+| amazu | extremamente querido, amado, amor |
+| amezu | muito querido, adorado, favorito |
+| amizu | querido, afeição |
+| amozu | um pouco querido |
+| amuzu | minimamente querido |
+| uzama | extremamente detestado, odiado, ódio |
+| uzema | muito detestado, desprezado, desprezo |
+| uzima | detestado, aversão |
+| uzoma | um pouco detestado |
+| uzuma | minimamente detestado |
+| abagu | extremamente calmo, sereno, serenidade |
+| abegu | muito calmo, tranquilo, tranquilidade |
+| abigu | calmo, calma |
+| abogu | um pouco calmo, paciente |
+| abugu | minimamente calmo |
+| ugaba | extremamente bravo, furioso, fúria |
+| ugeba | muito bravo |
+| ugiba | bravo, zangado, furioso, raiva |
+| ugoba | um pouco bravo, irritado, impaciente, nervoso, irritação |
+| uguba | minimamente bravo |
+| alamu | extremamente corajoso, heroico, heroísmo |
+| alemu | muito corajoso |
+| alimu | corajoso, coragem |
+| alomu | um pouco corajoso |
+| alumu | minimamente corajoso |
+| umala | extremamente medroso, apavorado, terror, pavor, pânico |
+| umela | muito medroso, covarde |
+| umila | medroso, medo |
+| umola | um pouco medroso, receoso, receio |
+| umula | minimamente medroso, insegurança, inseguro |
+| abamu | extremamente bondoso |
+| abemu | muito bondoso, solidário, solidariedade |
+| abimu | bondoso, bondade |
+| abomu | um pouco bondoso |
+| abumu | minimamente bondoso |
+| umaba | extremamente maldoso, cruel, crueldade |
+| umeba | muito maldoso |
+| umiba | maldoso, maldade |
+| umoba | um pouco maldoso |
+| umuba | minimamente maldoso |
+| abanu | extremamente generoso |
+| abenu | muito generoso |
+| abinu | generoso, generosidade |
+| abonu | um pouco generoso |
+| abunu | minimamente generoso |
+| unaba | extremamente egoísta, mesquinho, avarento |
+| uneba | muito egoísta |
+| uniba | egoísta, egoísmo |
+| unoba | um pouco egoísta |
+| unuba | minimamente egoísta |
+| agamu | extremamente esforçado |
+| agemu | muito esforçado |
+| agimu | esforçado, esforço |
+| agomu | um pouco esforçado |
+| agumu | minimamente esforçado |
+| umaga | extremamente preguiçoso |
+| umega | muito preguiçoso |
+| umiga | preguiçoso, preguiça |
+| umoga | um pouco preguiçoso |
+| umuga | minimamente preguiçoso |
+| akamu | extremamente inteligente, genial |
+| akemu | muito inteligente, sábio, sabedoria |
+| akimu | inteligente, inteligência |
+| akomu | um pouco inteligente |
+| akumu | minimamente inteligente |
+| umaka | extremamente burro |
+| umeka | muito burro |
+| umika | burro, tolo, idiota, burrice |
+| umoka | um pouco burro |
+| umuka | minimamente burro |
+| ahapu | extremamente honesto, íntegro, integridade |
+| ahepu | muito honesto, confiável |
+| ahipu | honesto, honestidade |
+| ahopu | um pouco honesto, sincero, sinceridade |
+| ahupu | minimamente honesto |
+| upaha | extremamente desonesto, corrupto, corrupção |
+| upeha | muito desonesto |
+| upiha | desonesto, desonestidade |
+| upoha | um pouco desonesto, fingido, fingimento |
+| upuha | minimamente desonesto |
+| adaku | extremamente educado |
+| adeku | muito educado, gentil, gentileza |
+| adiku | educado, boas maneiras, educação |
+| adoku | um pouco educado |
+| aduku | minimamente educado |
+| ukada | extremamente grosseiro |
+| ukeda | muito grosseiro |
+| ukida | grosseiro, rude, grosseria |
+| ukoda | um pouco grosseiro |
+| ukuda | minimamente grosseiro |
+| akasu | extremamente humilde |
+| akesu | muito humilde |
+| akisu | humilde, humildade |
+| akosu | um pouco humilde, modesto |
+| akusu | minimamente humilde |
+| usaka | extremamente arrogante |
+| useka | muito arrogante |
+| usika | arrogante, arrogância |
+| usoka | um pouco arrogante, vaidoso, vaidade |
+| usuka | minimamente arrogante |
+| abatu | extremamente extrovertido |
+| abetu | muito extrovertido |
+| abitu | extrovertido, extroversão |
+| abotu | um pouco extrovertido, falante |
+| abutu | minimamente extrovertido |
+| utaba | extremamente tímido |
+| uteba | muito tímido, introvertido |
+| utiba | tímido, timidez |
+| utoba | um pouco tímido, reservado, quieto, discreto |
+| utuba | minimamente tímido |
+| abapu | extremamente amigável |
+| abepu | muito amigável, atraente |
+| abipu | amigável, amigo, amizade, amiga |
+| abopu | um pouco amigável |
+| abupu | minimamente amigável |
+| upaba | extremamente hostil |
+| upeba | muito hostil |
+| upiba | hostil, inimigo, inimizade |
+| upoba | um pouco hostil |
+| upuba | minimamente hostil |
+| agavu | extremamente decidido |
+| agevu | muito decidido, teimoso |
+| agivu | decidido |
+| agovu | um pouco decidido |
+| aguvu | minimamente decidido |
+| uvaga | extremamente indeciso |
+| uvega | muito indeciso |
+| uviga | indeciso, indecisão |
+| uvoga | um pouco indeciso |
+| uvuga | minimamente indeciso |
+| akalu | extremamente organizado |
+| akelu | muito organizado |
+| akilu | organizado |
+| akolu | um pouco organizado |
+| akulu | minimamente organizado |
+| ulaka | extremamente bagunceiro |
+| uleka | muito bagunceiro |
+| ulika | bagunceiro, bagunça |
+| uloka | um pouco bagunceiro |
+| uluka | minimamente bagunceiro |
+| ababu | extremamente lúcido |
+| abebu | muito lúcido |
+| abibu | lúcido, lucidez |
+| abobu | um pouco lúcido, consciente |
+| abubu | minimamente lúcido |
+| ubaba | extremamente louco |
+| ubeba | muito louco |
+| ubiba | louco, loucura |
+| uboba | um pouco louco, confuso, confusão |
+| ububa | minimamente louco |
+| alapu | extremamente fiel |
+| alepu | muito fiel, leal, lealdade |
+| alipu | fiel, fidelidade |
+| alopu | um pouco fiel |
+| alupu | minimamente fiel |
+| upala | extremamente infiel |
+| upela | muito infiel |
+| upila | infiel, traição, infidelidade |
+| upola | um pouco infiel |
+| upula | minimamente infiel |
+| lipi | grau de lealdade |
+| abalu | extremamente engraçado |
+| abelu | muito engraçado |
+| abilu | engraçado, brincalhão |
+| abolu | um pouco engraçado |
+| abulu | minimamente engraçado |
+| ulaba | extremamente sério |
+| uleba | muito sério |
+| uliba | sério |
+| uloba | um pouco sério, ridículo |
+| uluba | minimamente sério |
+| libi | graça |
+| abayu | extremamente simpático |
+| abeyu | muito simpático |
+| abiyu | simpático, simpatia |
+| aboyu | um pouco simpático |
+| abuyu | minimamente simpático |
+| uyaba | extremamente antipático |
+| uyeba | muito antipático |
+| uyiba | antipático, antipatia |
+| uyoba | um pouco antipático |
+| uyuba | minimamente antipático |
+| biyi | grau de simpatia |
+| amatu | extremamente tolerante |
+| ametu | muito tolerante |
+| amitu | tolerante, tolerância |
+| amotu | um pouco tolerante |
+| amutu | minimamente tolerante |
+| utama | extremamente rancoroso, vingativo, vingança |
+| utema | muito rancoroso, ressentido, ressentimento |
+| utima | rancoroso, rancor |
+| utoma | um pouco rancoroso |
+| utuma | minimamente rancoroso |
+| miti | convívio |
+| aratu | extremamente manso |
+| aretu | muito manso |
+| aritu | manso |
+| arotu | um pouco manso, domesticado |
+| arutu | minimamente manso |
+| utara | extremamente selvagem, feroz |
+| utera | muito selvagem |
+| utira | selvagem |
+| utora | um pouco selvagem |
+| utura | minimamente selvagem |
+| priti | índole |
+| atatu | extremamente maduro |
+| atetu | muito maduro |
+| atitu | maduro, maturidade |
+| atotu | um pouco maduro |
+| atutu | minimamente maduro |
+| utata | extremamente infantil |
+| uteta | muito infantil |
+| utita | infantil, imaturidade |
+| utota | um pouco infantil |
+| ututa | minimamente infantil |
+| titi | grau de maturidade |
+| akatu | extremamente curioso |
+| aketu | muito curioso |
+| akitu | curioso, curiosidade |
+| akotu | um pouco curioso |
+| akutu | minimamente curioso |
+| utaka | extremamente indiferente |
+| uteka | muito indiferente |
+| utika | indiferente, indiferença |
+| utoka | um pouco indiferente |
+| utuka | minimamente indiferente |
+| kiti | grau de curiosidade |
+| amamu | extremamente realista |
+| amemu | muito realista |
+| amimu | realista |
+| amomu | um pouco realista |
+| amumu | minimamente realista |
+| umama | extremamente sonhador |
+| umema | muito sonhador |
+| umima | sonhador |
+| umoma | um pouco sonhador |
+| umuma | minimamente sonhador |
+| mimi | modo de pensar |
+| abaku | extremamente esperto, malandro |
+| abeku | muito esperto |
+| abiku | esperto |
+| aboku | um pouco esperto |
+| abuku | minimamente esperto |
+| ukaba | extremamente ingênuo |
+| ukeba | muito ingênuo |
+| ukiba | ingênuo |
+| ukoba | um pouco ingênuo |
+| ukuba | minimamente ingênuo |
+| kibi | malícia |
+| akayu | extremamente atento |
+| akeyu | muito atento |
+| akiyu | atento |
+| akoyu | um pouco atento |
+| akuyu | minimamente atento |
+| uyaka | extremamente distraído |
+| uyeka | muito distraído |
+| uyika | distraído, distração |
+| uyoka | um pouco distraído |
+| uyuka | minimamente distraído |
+| yiki | grau de atenção |
+| alatu | extremamente satisfeito |
+| aletu | muito satisfeito |
+| alitu | satisfeito, satisfação, contentamento, contente |
+| alotu | um pouco satisfeito |
+| alutu | minimamente satisfeito |
+| utala | extremamente insatisfeito |
+| utela | muito insatisfeito |
+| utila | insatisfeito, insatisfação |
+| utola | um pouco insatisfeito |
+| utula | minimamente insatisfeito |
+| liti | grau de satisfação |
+| aparu | extremamente otimista |
+| aperu | muito otimista |
+| apiru | otimista, otimismo |
+| aporu | um pouco otimista |
+| apuru | minimamente otimista |
+| urapa | extremamente pessimista |
+| urepa | muito pessimista |
+| uripa | pessimista, pessimismo |
+| uropa | um pouco pessimista |
+| urupa | minimamente pessimista |
+| piri | visão do futuro |
+| agayu | extremamente orgulhoso |
+| ageyu | muito orgulhoso |
+| agiyu | orgulhoso, orgulho |
+| agoyu | um pouco orgulhoso |
+| aguyu | minimamente orgulhoso |
+| uyaga | extremamente envergonhado |
+| uyega | muito envergonhado |
+| uyiga | envergonhado, vergonha, constrangido |
+| uyoga | um pouco envergonhado |
+| uyuga | minimamente envergonhado |
+| yigi | amor-próprio |
+| afaru | extremamente confiante |
+| aferu | muito confiante |
+| afiru | confiante, confiança |
+| aforu | um pouco confiante |
+| afuru | minimamente confiante |
+| urafa | extremamente desconfiado |
+| urefa | muito desconfiado |
+| urifa | desconfiado, desconfiança |
+| urofa | um pouco desconfiado |
+| urufa | minimamente desconfiado |
+| firi | grau de confiança |
+| adagu | extremamente grato |
+| adegu | muito grato |
+| adigu | grato, gratidão, agradecido |
+| adogu | um pouco grato |
+| adugu | minimamente grato |
+| ugada | extremamente ingrato |
+| ugeda | muito ingrato |
+| ugida | ingrato, ingratidão |
+| ugoda | um pouco ingrato |
+| uguda | minimamente ingrato |
+| digi | grau de gratidão |
+| ahaxu | extremamente honrado |
+| ahexu | muito honrado |
+| ahixu | honrado, honra |
+| ahoxu | um pouco honrado |
+| ahuxu | minimamente honrado |
+| uxaha | extremamente desonrado |
+| uxeha | muito desonrado |
+| uxiha | desonrado, desonra |
+| uxoha | um pouco desonrado |
+| uxuha | minimamente desonrado |
+| hixi | grau de honra |
+| abahu | extremamente virtuoso |
+| abehu | muito virtuoso |
+| abihu | virtuoso, virtude |
+| abohu | um pouco virtuoso |
+| abuhu | minimamente virtuoso |
+| uhaba | extremamente falho |
+| uheba | muito falho |
+| uhiba | falho, defeito |
+| uhoba | um pouco falho |
+| uhuba | minimamente falho |
+| agalu | extremamente entusiasmado |
+| agelu | muito entusiasmado |
+| agilu | entusiasmado, entusiasmo, empolgado |
+| agolu | um pouco entusiasmado |
+| agulu | minimamente entusiasmado |
+| ulaga | extremamente entediado |
+| ulega | muito entediado |
+| uliga | entediado, tédio |
+| uloga | um pouco entediado |
+| uluga | minimamente entediado |
+| adavu | extremamente controlado |
+| adevu | muito controlado |
+| adivu | controlado, controle |
+| adovu | um pouco controlado |
+| aduvu | minimamente controlado |
+| uvada | extremamente descontrolado |
+| uveda | muito descontrolado |
+| uvida | descontrolado, descontrole |
+| uvoda | um pouco descontrolado |
+| uvuda | minimamente descontrolado |
+| alanu | extremamente cooperativo |
+| alenu | muito cooperativo |
+| alinu | cooperativo, cooperação |
+| alonu | um pouco cooperativo |
+| alunu | minimamente cooperativo |
+| unala | extremamente opositor |
+| unela | muito opositor |
+| unila | opositor, oposição |
+| unola | um pouco opositor |
+| unula | minimamente opositor |
+
+## Contrários, forma e matéria
+
+| Palavra | Português |
+|---|---|
+| anasu | extremamente grande, gigante, enorme |
+| anesu | muito grande |
+| anisu | grande, maior |
+| anosu | um pouco grande |
+| anusu | minimamente grande |
+| usana | extremamente pequeno, microscópico |
+| usena | muito pequeno, minúsculo |
+| usina | pequeno, menor |
+| usona | um pouco pequeno |
+| usuna | minimamente pequeno |
+| anazu | extremamente alto, altíssimo |
+| anezu | muito alto |
+| anizu | alto |
+| anozu | um pouco alto |
+| anuzu | minimamente alto |
+| uzana | extremamente baixo, baixíssimo |
+| uzena | muito baixo |
+| uzina | baixo |
+| uzona | um pouco baixo |
+| uzuna | minimamente baixo |
+| anaxu | extremamente largo |
+| anexu | muito largo, amplo, folgado |
+| anixu | largo |
+| anoxu | um pouco largo |
+| anuxu | minimamente largo |
+| uxana | extremamente estreito |
+| uxena | muito estreito, apertado |
+| uxina | estreito |
+| uxona | um pouco estreito |
+| uxuna | minimamente estreito |
+| anayu | extremamente fundo |
+| aneyu | muito fundo, profundo |
+| aniyu | fundo |
+| anoyu | um pouco fundo |
+| anuyu | minimamente fundo |
+| uyana | extremamente raso |
+| uyena | muito raso |
+| uyina | raso |
+| uyona | um pouco raso |
+| uyuna | minimamente raso |
+| asaxu | extremamente comprido |
+| asexu | muito comprido |
+| asixu | comprido |
+| asoxu | um pouco comprido |
+| asuxu | minimamente comprido |
+| uxasa | extremamente curto |
+| uxesa | muito curto |
+| uxisa | curto |
+| uxosa | um pouco curto |
+| uxusa | minimamente curto |
+| asazu | extremamente pesado |
+| asezu | muito pesado |
+| asizu | pesado |
+| asozu | um pouco pesado |
+| asuzu | minimamente pesado |
+| uzasa | extremamente leve, levíssimo |
+| uzesa | muito leve |
+| uzisa | leve, leveza |
+| uzosa | um pouco leve |
+| uzusa | minimamente leve |
+| arasu | extremamente duro |
+| aresu | muito duro |
+| arisu | duro, rígido, dureza |
+| arosu | um pouco duro |
+| arusu | minimamente duro |
+| usara | extremamente mole |
+| usera | muito mole |
+| usira | mole, flexível, moleza |
+| usora | um pouco mole |
+| usura | minimamente mole |
+| afasu | extremamente reto |
+| afesu | muito reto |
+| afisu | reto |
+| afosu | um pouco reto |
+| afusu | minimamente reto |
+| usafa | extremamente torto |
+| usefa | muito torto |
+| usifa | torto |
+| usofa | um pouco torto |
+| usufa | minimamente torto |
+| anavu | extremamente liso |
+| anevu | muito liso |
+| anivu | liso |
+| anovu | um pouco liso |
+| anuvu | minimamente liso |
+| uvana | extremamente áspero |
+| uvena | muito áspero, rugoso |
+| uvina | áspero |
+| uvona | um pouco áspero |
+| uvuna | minimamente áspero |
+| alasu | extremamente cheio, lotado |
+| alesu | muito cheio |
+| alisu | cheio |
+| alosu | um pouco cheio |
+| alusu | minimamente cheio |
+| usala | extremamente vazio |
+| usela | muito vazio |
+| usila | vazio |
+| usola | um pouco vazio |
+| usula | minimamente vazio |
+| adasu | extremamente limpo, impecável |
+| adesu | muito limpo |
+| adisu | limpo, limpeza |
+| adosu | um pouco limpo |
+| adusu | minimamente limpo |
+| usada | extremamente sujo, imundo |
+| useda | muito sujo |
+| usida | sujo, sujeira |
+| usoda | um pouco sujo |
+| usuda | minimamente sujo |
+| alayu | extremamente molhado, encharcado |
+| aleyu | muito molhado |
+| aliyu | molhado, umidade |
+| aloyu | um pouco molhado, úmido |
+| aluyu | minimamente molhado |
+| uyala | extremamente seco, árido |
+| uyela | muito seco |
+| uyila | seco, secura |
+| uyola | um pouco seco |
+| uyula | minimamente seco |
+| apasu | extremamente grosso |
+| apesu | muito grosso |
+| apisu | grosso |
+| aposu | um pouco grosso |
+| apusu | minimamente grosso |
+| usapa | extremamente fino |
+| usepa | muito fino |
+| usipa | fino |
+| usopa | um pouco fino |
+| usupa | minimamente fino |
+| pisi | espessura |
+| ahasu | extremamente resistente |
+| ahesu | muito resistente |
+| ahisu | resistente, firme |
+| ahosu | um pouco resistente |
+| ahusu | minimamente resistente |
+| usaha | extremamente frágil |
+| useha | muito frágil |
+| usiha | frágil, fragilidade |
+| usoha | um pouco frágil |
+| usuha | minimamente frágil |
+| hisi | grau de resistência |
+| avaxu | extremamente afiado |
+| avexu | muito afiado |
+| avixu | afiado |
+| avoxu | um pouco afiado |
+| avuxu | minimamente afiado |
+| uxava | extremamente sem corte |
+| uxeva | muito sem corte |
+| uxiva | sem corte |
+| uxova | um pouco sem corte |
+| uxuva | minimamente sem corte |
+| vixi | corte |
+| axazu | extremamente transparente |
+| axezu | muito transparente |
+| axizu | transparente |
+| axozu | um pouco transparente |
+| axuzu | minimamente transparente |
+| uzaxa | extremamente opaco |
+| uzexa | muito opaco |
+| uzixa | opaco |
+| uzoxa | um pouco opaco |
+| uzuxa | minimamente opaco |
+| zixi | grau de transparência |
+| adayu | extremamente estável |
+| adeyu | muito estável |
+| adiyu | estável |
+| adoyu | um pouco estável |
+| aduyu | minimamente estável |
+| uyada | extremamente instável |
+| uyeda | muito instável |
+| uyida | instável |
+| uyoda | um pouco instável |
+| uyuda | minimamente instável |
+| diyi | estabilidade |
+
+## Contrários, posse e tempo
+
+| Palavra | Português |
+|---|---|
+| anapu | extremamente rico, bilionário |
+| anepu | muito rico, milionário |
+| anipu | rico, riqueza |
+| anopu | um pouco rico, abastado |
+| anupu | minimamente rico |
+| upana | extremamente pobre, miserável, miséria |
+| upena | muito pobre |
+| upina | pobre, pobreza |
+| upona | um pouco pobre |
+| upuna | minimamente pobre |
+| amanu | extremamente barato, quase de graça |
+| amenu | muito barato |
+| aminu | barato |
+| amonu | um pouco barato |
+| amunu | minimamente barato |
+| unama | extremamente caro, precioso |
+| unema | muito caro, valioso |
+| unima | caro |
+| unoma | um pouco caro |
+| unuma | minimamente caro, sem valor |
+| adalu | extremamente perto, colado |
+| adelu | muito perto, pertinho |
+| adilu | perto |
+| adolu | um pouco perto |
+| adulu | minimamente perto |
+| ulada | extremamente longe, longínquo |
+| uleda | muito longe, distante |
+| ulida | longe |
+| uloda | um pouco longe |
+| uluda | minimamente longe |
+| anatu | extremamente posterior, futuro distante |
+| anetu | muito posterior |
+| anitu | posterior |
+| anotu | um pouco posterior |
+| anutu | minimamente posterior, daqui a pouco |
+| utana | extremamente anterior, passado distante |
+| utena | muito anterior |
+| utina | anterior |
+| utona | um pouco anterior |
+| utuna | minimamente anterior, agora há pouco |
+| afatu | extremamente novo, novíssimo |
+| afetu | muito novo |
+| afitu | novo |
+| afotu | um pouco novo, recente |
+| afutu | minimamente novo |
+| utafa | extremamente velho, antiquíssimo |
+| utefa | muito velho, antigo |
+| utifa | velho, usado |
+| utofa | um pouco velho |
+| utufa | minimamente velho |
+| asatu | extremamente duradouro, eterno |
+| asetu | muito duradouro, permanente |
+| asitu | duradouro |
+| asotu | um pouco duradouro |
+| asutu | minimamente duradouro |
+| utasa | extremamente passageiro |
+| utesa | muito passageiro, momentâneo |
+| utisa | passageiro |
+| utosa | um pouco passageiro, temporário |
+| utusa | minimamente passageiro |
+| ahatu | extremamente urgente |
+| ahetu | muito urgente |
+| ahitu | urgente, urgência |
+| ahotu | um pouco urgente |
+| ahutu | minimamente urgente |
+| utaha | extremamente adiável |
+| uteha | muito adiável |
+| utiha | adiável |
+| utoha | um pouco adiável |
+| utuha | minimamente adiável |
+| afaxu | extremamente regular, contínuo |
+| afexu | muito regular |
+| afixu | regular |
+| afoxu | um pouco regular |
+| afuxu | minimamente regular |
+| uxafa | extremamente irregular, interrompido |
+| uxefa | muito irregular |
+| uxifa | irregular |
+| uxofa | um pouco irregular |
+| uxufa | minimamente irregular |
+| fixi | regularidade |
+| adafu | extremamente disponível |
+| adefu | muito disponível |
+| adifu | disponível |
+| adofu | um pouco disponível |
+| adufu | minimamente disponível |
+| ufada | extremamente indisponível |
+| ufeda | muito indisponível |
+| ufida | indisponível |
+| ufoda | um pouco indisponível |
+| ufuda | minimamente indisponível |
+| fidi | disponibilidade |
+| atayu | extremamente moderno |
+| ateyu | muito moderno |
+| atiyu | moderno |
+| atoyu | um pouco moderno |
+| atuyu | minimamente moderno |
+| uyata | extremamente antiquado, primitivo |
+| uyeta | muito antiquado, ultrapassado |
+| uyita | antiquado |
+| uyota | um pouco antiquado |
+| uyuta | minimamente antiquado |
+| tiyi | grau de atualidade |
+| agapu | extremamente bem-sucedido |
+| agepu | muito bem-sucedido |
+| agipu | bem-sucedido, sucesso |
+| agopu | um pouco bem-sucedido |
+| agupu | minimamente bem-sucedido |
+| upaga | extremamente fracassado |
+| upega | muito fracassado |
+| upiga | fracassado, fracasso |
+| upoga | um pouco fracassado |
+| upuga | minimamente fracassado |
+| pigi | grau de sucesso |
+| agatu | extremamente sortudo |
+| agetu | muito sortudo |
+| agitu | sortudo, sorte |
+| agotu | um pouco sortudo |
+| agutu | minimamente sortudo |
+| utaga | extremamente azarado |
+| utega | muito azarado |
+| utiga | azarado, azar |
+| utoga | um pouco azarado |
+| utuga | minimamente azarado |
+| tigi | grau de sorte |
+| apaxu | extremamente vantajoso |
+| apexu | muito vantajoso |
+| apixu | vantajoso, vantagem |
+| apoxu | um pouco vantajoso |
+| apuxu | minimamente vantajoso |
+| uxapa | extremamente desvantajoso |
+| uxepa | muito desvantajoso |
+| uxipa | desvantajoso, desvantagem |
+| uxopa | um pouco desvantajoso |
+| uxupa | minimamente desvantajoso |
+| pixi | posição na disputa |
+| abazu | extremamente abundante |
+| abezu | muito abundante |
+| abizu | abundante, abundância |
+| abozu | um pouco abundante |
+| abuzu | minimamente abundante |
+| uzaba | extremamente escasso |
+| uzeba | muito escasso |
+| uziba | escasso, escassez |
+| uzoba | um pouco escasso |
+| uzuba | minimamente escasso |
+| zibi | grau de fartura |
+
+## Contrários, sem grau
+
+| Palavra | Português |
+|---|---|
+| arivu | vivo |
+| uvira | morto, morte |
+| ahivu | inocente, inocência |
+| uviha | culpado, culpa |
+| adipu | público |
+| upida | privado |
+| asiyu | externo, exterior, o lado de fora |
+| uyisa | interno, interior, o lado de dentro |
+| asivu | aberto |
+| uvisa | fechado |
+| akivu | ligado |
+| uvika | desligado |
+| alivu | livre, liberdade |
+| uvila | preso |
+| livi | situação de liberdade |
+| adihu | presente, presença |
+| uhida | ausente, ausência |
+| agizu | positivo |
+| uziga | negativo |
+| afinu | par |
+| unifa | ímpar |
+| aliru | fértil, fertilidade |
+| urila | estéril, esterilidade |
+| alizu | sagrado |
+| uzila | profano |
+| atezu | depois de amanhã |
+| atizu | amanhã |
+| uzeta | anteontem |
+| uzita | ontem |
+| tizi | hoje |
+| aviyu | ativo |
+| uyiva | passivo |
+| viyi | modo de agir |
+| amixu | voluntário |
+| uxima | forçado |
+| mixi | vontade própria |
+| afiyu | absoluto |
+| uyifa | relativo |
+| fiyi | referência |
+| avizu | automático |
+| uziva | manual |
+| vizi | modo de funcionar |
+| adixu | inteiro |
+| uxida | quebrado |
+| xidi | estado de conservação |
+| adinu | completo, pronto |
+| unida | incompleto, parcial |
+| dini | completude |
+
+## Contrários, sentidos
+
+| Palavra | Português |
+|---|---|
+| adatu | extremamente quente, fervendo |
+| adetu | muito quente |
+| aditu | quente, calor |
+| adotu | um pouco quente, morno |
+| adutu | minimamente quente |
+| utada | extremamente frio, congelante |
+| uteda | muito frio, gelado |
+| utida | frio, friagem |
+| utoda | um pouco frio, fresco |
+| utuda | minimamente frio |
+| abasu | extremamente claro, ofuscante |
+| abesu | muito claro, brilhante, brilho, claridade |
+| abisu | claro, iluminado, claridade |
+| abosu | um pouco claro |
+| abusu | minimamente claro |
+| usaba | extremamente escuro, breu, trevas |
+| useba | muito escuro |
+| usiba | escuro, escuridão |
+| usoba | um pouco escuro, penumbra |
+| usuba | minimamente escuro |
+| arazu | extremamente visível, evidente |
+| arezu | muito visível |
+| arizu | visível |
+| arozu | um pouco visível |
+| aruzu | minimamente visível |
+| uzara | extremamente invisível |
+| uzera | muito invisível |
+| uzira | invisível |
+| uzora | um pouco invisível |
+| uzura | minimamente invisível |
+| ahaku | extremamente barulhento, ensurdecedor |
+| aheku | muito barulhento |
+| ahiku | barulhento, barulho |
+| ahoku | um pouco barulhento |
+| ahuku | minimamente barulhento |
+| ukaha | extremamente silencioso |
+| ukeha | muito silencioso |
+| ukiha | silencioso, silêncio |
+| ukoha | um pouco silencioso |
+| ukuha | minimamente silencioso |
+| agaxu | extremamente intenso, extremo, excessivo |
+| agexu | muito intenso, vibrante |
+| agixu | intenso, intensidade |
+| agoxu | um pouco intenso |
+| aguxu | minimamente intenso |
+| uxaga | extremamente suave |
+| uxega | muito suave |
+| uxiga | suave, suavidade |
+| uxoga | um pouco suave, sutil, moderado |
+| uxuga | minimamente suave |
+| arayu | extremamente cozido |
+| areyu | muito cozido |
+| ariyu | cozido |
+| aroyu | um pouco cozido |
+| aruyu | minimamente cozido |
+| uyara | extremamente cru |
+| uyera | muito cru |
+| uyira | cru |
+| uyora | um pouco cru |
+| uyura | minimamente cru |
+| adamu | extremamente confortável |
+| ademu | muito confortável |
+| adimu | confortável, conforto |
+| adomu | um pouco confortável |
+| adumu | minimamente confortável |
+| umada | extremamente desconfortável |
+| umeda | muito desconfortável |
+| umida | desconfortável, desconforto |
+| umoda | um pouco desconfortável |
+| umuda | minimamente desconfortável |
+| amayu | extremamente agradável |
+| ameyu | muito agradável, acolhedor |
+| amiyu | agradável |
+| amoyu | um pouco agradável |
+| amuyu | minimamente agradável |
+| uyama | extremamente desagradável, nojento, nojo |
+| uyema | muito desagradável, repugnante |
+| uyima | desagradável, desagrado |
+| uyoma | um pouco desagradável |
+| uyuma | minimamente desagradável |
+| miyi | agrado |
+
+## Contrários, valor e julgamento
+
+| Palavra | Português |
+|---|---|
+| afamu | extremamente bom, perfeito, incrível, excelente |
+| afemu | muito bom, ótimo |
+| afimu | bom, bem |
+| afomu | um pouco bom, razoável |
+| afumu | minimamente bom |
+| umafa | extremamente ruim, horrível, terrível, insuportável, fatal, assustador |
+| umefa | muito ruim, péssimo, grave, de muito risco |
+| umifa | ruim, mal |
+| umofa | um pouco ruim |
+| umufa | minimamente ruim |
+| afahu | extremamente importante, essencial |
+| afehu | muito importante, significativo |
+| afihu | importante, importância |
+| afohu | um pouco importante, relevante, relevância |
+| afuhu | minimamente importante |
+| uhafa | extremamente sem importância, insignificante, insignificância |
+| uhefa | muito sem importância, trivial |
+| uhifa | sem importância |
+| uhofa | um pouco sem importância |
+| uhufa | minimamente sem importância |
+| apavu | extremamente útil |
+| apevu | muito útil |
+| apivu | útil, utilidade |
+| apovu | um pouco útil |
+| apuvu | minimamente útil |
+| uvapa | extremamente inútil |
+| uvepa | muito inútil |
+| uvipa | inútil, inutilidade |
+| uvopa | um pouco inútil |
+| uvupa | minimamente inútil |
+| agaku | extremamente interessante, fascinante, impressionante |
+| ageku | muito interessante, emocionante |
+| agiku | interessante |
+| agoku | um pouco interessante, divertido |
+| aguku | minimamente interessante |
+| ukaga | extremamente chato, entediante |
+| ukega | muito chato |
+| ukiga | chato |
+| ukoga | um pouco chato |
+| ukuga | minimamente chato |
+| ahamu | extremamente provável, garantido |
+| ahemu | muito provável |
+| ahimu | provável, provavelmente, probabilidade |
+| ahomu | um pouco provável |
+| ahumu | minimamente provável |
+| umaha | extremamente improvável, impossível, impossibilidade |
+| umeha | muito improvável |
+| umiha | improvável, dificilmente |
+| umoha | um pouco improvável, duvidoso |
+| umuha | minimamente improvável |
+| aharu | extremamente verdadeiro |
+| aheru | muito verdadeiro, legítimo |
+| ahiru | verdadeiro, real, verdade |
+| ahoru | um pouco verdadeiro |
+| ahuru | minimamente verdadeiro |
+| uraha | extremamente falso |
+| ureha | muito falso, fictício |
+| uriha | falso, mentira, falsidade |
+| uroha | um pouco falso |
+| uruha | minimamente falso |
+| akazu | extremamente certo |
+| akezu | muito certo |
+| akizu | certo, acerto |
+| akozu | um pouco certo |
+| akuzu | minimamente certo |
+| uzaka | extremamente errado |
+| uzeka | muito errado |
+| uzika | errado, incorreto, erro |
+| uzoka | um pouco errado |
+| uzuka | minimamente errado |
+| agahu | extremamente justo |
+| agehu | muito justo |
+| agihu | justo, justiça |
+| agohu | um pouco justo |
+| aguhu | minimamente justo |
+| uhaga | extremamente injusto |
+| uhega | muito injusto |
+| uhiga | injusto, injustiça |
+| uhoga | um pouco injusto |
+| uhuga | minimamente injusto |
+| atavu | extremamente seguro |
+| atevu | muito seguro |
+| ativu | seguro, protegido, segurança |
+| atovu | um pouco seguro |
+| atuvu | minimamente seguro |
+| uvata | extremamente perigoso |
+| uveta | muito perigoso |
+| uvita | perigoso, perigo |
+| uvota | um pouco perigoso, arriscado, vulnerável |
+| uvuta | minimamente perigoso |
+| akanu | extremamente simples |
+| akenu | muito simples, básico |
+| akinu | simples, simplicidade |
+| akonu | um pouco simples |
+| akunu | minimamente simples |
+| unaka | extremamente complicado, complexo |
+| uneka | muito complicado, elaborado |
+| unika | complicado, complicação |
+| unoka | um pouco complicado |
+| unuka | minimamente complicado |
+| amavu | extremamente fácil |
+| amevu | muito fácil |
+| amivu | fácil, facilidade |
+| amovu | um pouco fácil |
+| amuvu | minimamente fácil |
+| uvama | extremamente difícil |
+| uvema | muito difícil |
+| uvima | difícil, dificuldade |
+| uvoma | um pouco difícil |
+| uvuma | minimamente difícil |
+| afaku | extremamente comum, universal |
+| afeku | muito comum, típico |
+| afiku | comum |
+| afoku | um pouco comum |
+| afuku | minimamente comum |
+| ukafa | extremamente raro, raríssimo |
+| ukefa | muito raro |
+| ukifa | raro |
+| ukofa | um pouco raro |
+| ukufa | minimamente raro |
+| amasu | extremamente normal |
+| amesu | muito normal |
+| amisu | normal |
+| amosu | um pouco normal |
+| amusu | minimamente normal |
+| usama | extremamente estranho, bizarro |
+| usema | muito estranho, absurdo |
+| usima | estranho |
+| usoma | um pouco estranho |
+| usuma | minimamente estranho |
+| afalu | extremamente igual, idêntico |
+| afelu | muito igual, equivalente |
+| afilu | igual |
+| afolu | um pouco igual, parecido, semelhante |
+| afulu | minimamente igual |
+| ulafa | extremamente diferente, incompatível |
+| ulefa | muito diferente, distinto |
+| ulifa | diferente, diferença |
+| ulofa | um pouco diferente |
+| ulufa | minimamente diferente |
+| afapu | extremamente famoso |
+| afepu | muito famoso |
+| afipu | famoso |
+| afopu | um pouco famoso, popular |
+| afupu | minimamente famoso |
+| upafa | extremamente desconhecido |
+| upefa | muito desconhecido |
+| upifa | desconhecido |
+| upofa | um pouco desconhecido |
+| upufa | minimamente desconhecido |
+| akapu | extremamente formal |
+| akepu | muito formal, oficial |
+| akipu | formal |
+| akopu | um pouco formal |
+| akupu | minimamente formal |
+| upaka | extremamente informal |
+| upeka | muito informal |
+| upika | informal |
+| upoka | um pouco informal |
+| upuka | minimamente informal |
+| afagu | extremamente adequado, ideal |
+| afegu | muito adequado |
+| afigu | adequado |
+| afogu | um pouco adequado, aceitável |
+| afugu | minimamente adequado |
+| ugafa | extremamente inadequado |
+| ugefa | muito inadequado |
+| ugifa | inadequado |
+| ugofa | um pouco inadequado, insuficiente |
+| ugufa | minimamente inadequado |
+| figi | adequação |
+| afavu | extremamente favorável |
+| afevu | muito favorável |
+| afivu | favorável |
+| afovu | um pouco favorável |
+| afuvu | minimamente favorável |
+| uvafa | extremamente desfavorável |
+| uvefa | muito desfavorável |
+| uvifa | desfavorável |
+| uvofa | um pouco desfavorável |
+| uvufa | minimamente desfavorável |
+| fivi | posição sobre algo |
+| amapu | extremamente obrigatório |
+| amepu | muito obrigatório, necessário por regra |
+| amipu | obrigatório |
+| amopu | um pouco obrigatório, recomendável |
+| amupu | minimamente obrigatório |
+| upama | extremamente opcional |
+| upema | muito opcional, dispensável |
+| upima | opcional |
+| upoma | um pouco opcional |
+| upuma | minimamente opcional |
+| mipi | grau de exigência |
+| azazu | extremamente superior |
+| azezu | muito superior |
+| azizu | superior |
+| azozu | um pouco superior |
+| azuzu | minimamente superior |
+| uzaza | extremamente inferior |
+| uzeza | muito inferior |
+| uziza | inferior |
+| uzoza | um pouco inferior |
+| uzuza | minimamente inferior |
+| zizi | posição na escala |
+| afazu | extremamente principal |
+| afezu | muito principal |
+| afizu | principal |
+| afozu | um pouco principal |
+| afuzu | minimamente principal |
+| uzafa | extremamente secundário |
+| uzefa | muito secundário |
+| uzifa | secundário |
+| uzofa | um pouco secundário |
+| uzufa | minimamente secundário |
+| fizi | grau de prioridade |
+| afafu | extremamente geral |
+| afefu | muito geral |
+| afifu | geral |
+| afofu | um pouco geral |
+| afufu | minimamente geral |
+| ufafa | extremamente particular, exclusivo |
+| ufefa | muito particular |
+| ufifa | particular |
+| ufofa | um pouco particular |
+| ufufa | minimamente particular |
+| fifi | alcance |
+| ahanu | extremamente necessário, indispensável |
+| ahenu | muito necessário |
+| ahinu | necessário |
+| ahonu | um pouco necessário |
+| ahunu | minimamente necessário |
+| unaha | extremamente desnecessário |
+| uneha | muito desnecessário |
+| uniha | desnecessário |
+| unoha | um pouco desnecessário |
+| unuha | minimamente desnecessário |
+| hini | grau de necessidade |
+| ahayu | extremamente imparcial |
+| aheyu | muito imparcial |
+| ahiyu | imparcial, neutro |
+| ahoyu | um pouco imparcial |
+| ahuyu | minimamente imparcial |
+| uyaha | extremamente parcial |
+| uyeha | muito parcial |
+| uyiha | parcial |
+| uyoha | um pouco parcial |
+| uyuha | minimamente parcial |
+| hiyi | postura |
+| axayu | extremamente direto |
+| axeyu | muito direto |
+| axiyu | direto |
+| axoyu | um pouco direto |
+| axuyu | minimamente direto |
+| uyaxa | extremamente indireto |
+| uyexa | muito indireto |
+| uyixa | indireto |
+| uyoxa | um pouco indireto |
+| uyuxa | minimamente indireto |
+| xiyi | tipo de caminho |
+| apayu | extremamente especial, extraordinário |
+| apeyu | muito especial, notável |
+| apiyu | especial |
+| apoyu | um pouco especial |
+| apuyu | minimamente especial |
+| uyapa | extremamente banal |
+| uyepa | muito banal |
+| uyipa | banal |
+| uyopa | um pouco banal |
+| uyupa | minimamente banal |
+| piyi | destaque |
+| ahazu | extremamente convicto |
+| ahezu | muito convicto, convicção |
+| ahizu | convicto, certeza |
+| ahozu | um pouco convicto |
+| ahuzu | minimamente convicto |
+| uzaha | extremamente em dúvida |
+| uzeha | muito em dúvida |
+| uziha | em dúvida, dúvida |
+| uzoha | um pouco em dúvida, suspeita |
+| uzuha | minimamente em dúvida |
+| zihi | grau de certeza |
+| ayazu | extremamente refinado, sofisticado, elegante |
+| ayezu | muito refinado |
+| ayizu | refinado |
+| ayozu | um pouco refinado |
+| ayuzu | minimamente refinado |
+| uzaya | extremamente tosco |
+| uzeya | muito tosco |
+| uziya | tosco, bruto |
+| uzoya | um pouco tosco |
+| uzuya | minimamente tosco |
+| yizi | grau de refinamento |
+
+## Convivência
+
+| Palavra | Português |
+|---|---|
+| lape | trato, modo de tratar os outros |
+| lapi | convivência |
+| lapo | preconceito |
+| lapu | discriminação |
+| lepe | transparência |
+| lepi | conduta |
+| lepo | hipocrisia |
+| lira | intimidade |
+| lope | compaixão |
+| lopi | sensibilidade |
+| lopo | frieza |
+| lupa | libertação |
+| lupo | repressão |
+| lupu | escravidão |
+| lupavi | libertar |
+| lapobi | racista, preconceituoso |
+
+## Cores
+
+| Palavra | Português |
+|---|---|
+| safa | amarelo |
+| safe | laranja, a cor |
+| safi | vermelho |
+| safu | marrom |
+| sefa | verde-limão |
+| sefe | verde-claro |
+| sefi | verde |
+| sefu | verde-escuro |
+| sifa | branco |
+| sife | creme |
+| sifi | cinza |
+| sifu | preto |
+| sofa | azul-claro |
+| sofe | turquesa |
+| sofi | azul |
+| sofo | anil |
+| sofu | azul-escuro |
+| sufa | rosa, a cor |
+| sufe | lilás |
+| sufi | roxo, violeta |
+| sufo | magenta |
+| sufu | vinho, a cor |
+| safiru | joaninha |
+| sifaru | jasmim |
+| sifara | cisne |
+| sufiri | lavanda |
+| sifari | margarida |
+| safabi | loiro |
+| safebi | ruivo |
+| sifibi | grisalho |
+| saferi | salmão |
+| safara | ipê |
+
+## Corpo
+
+| Palavra | Português |
+|---|---|
+| basa | cabeça |
+| base | ouvido, orelha |
+| basi | olho |
+| baso | nariz |
+| basu | boca |
+| bevasi | asa |
+| bese | braço |
+| beso | mão |
+| besu | dedo |
+| bise | peito |
+| bifi | costas |
+| bisi | corpo |
+| biso | barriga |
+| bose | perna |
+| bosi | joelho |
+| bifisi | rabo, cauda |
+| boso | pé |
+| bosu | dedo do pé |
+| bisa | pescoço |
+| basusa | lábio |
+| besa | ombro |
+| besesu | pulso |
+| bisisa | casca, couro |
+| besi | cotovelo |
+| besusi | unha |
+| bosodi | pegada |
+| bosa | quadril |
+| bosedi | tornozelo |
+| bososu | calcanhar |
+| besuse | polegar |
+| bifisa | corcova |
+| besusu | dedo mindinho, mindinho |
+| besuso | dedo anelar |
+| bisu | cintura |
+| bosesa | coxa |
+| bosose | sola do pé |
+| bifa | nuca |
+| basisa | telescópio |
+| besosu | punho |
+| basisu | lente |
+| besosi | raquete |
+| basaru | piolho |
+| besusa | garra |
+| basasa | chifre |
+| basuse | bico de ave |
+| basosi | focinho |
+| bisiso | escama |
+| bevasisu | barbatana |
+| bifo | lombar |
+| bifu | nádega, bunda |
+
+## Corpo por dentro
+
+| Palavra | Português |
+|---|---|
+| bede | coração |
+| bado | dente |
+| bedevi | bater, o coração |
+| bade | cérebro |
+| bada | crânio |
+| badi | língua, da boca |
+| beda | pulmão |
+| bedi | costela |
+| bida | estômago |
+| bide | fígado |
+| bidi | órgão, do corpo |
+| bido | rim |
+| bidu | intestino |
+| boda | útero |
+| bodi | glândula |
+| badu | garganta |
+| bedevisi | estetoscópio |
+| bode | bexiga |
+
+## Corpo, de fora para dentro
+
+| Palavra | Português |
+|---|---|
+| buya | pele |
+| buyu | osso |
+| buyo | nervo |
+| buyi | músculo |
+| buye | gordura |
+
+## Corpo, pelos e cabelo
+
+| Palavra | Português |
+|---|---|
+| baxa | cabelo |
+| baxi | pelo, pena de pássaro |
+| baxu | barba |
+| bexa | crespo |
+| bexe | cacheado |
+| bexo | ondulado |
+| buxa | coque |
+| buxe | trança |
+| buxo | franja |
+| buxu | careca |
+| baxo | bigode |
+| baxe | cílio |
+
+## Correspondência
+
+| Palavra | Português |
+|---|---|
+| fali | correspondente |
+
+## Cosmos
+
+| Palavra | Português |
+|---|---|
+| zaga | logos |
+| zage | providência |
+| zagi | cosmos |
+| zagu | caos primordial |
+| zega | ressonância |
+| zegi | vibração, frequência |
+| zegu | imobilidade |
+| ziga | polo positivo |
+| zigi | polaridade |
+| zigu | polo negativo |
+| zoga | fluxo |
+| zogu | refluxo |
+| zuga | macrocosmo |
+| zugi | correspondência |
+| zugu | microcosmo |
+| zegivi | vibrar |
+
+## Costura
+
+| Palavra | Português |
+|---|---|
+| vinidi | cabideiro |
+| vanisi | agulha |
+| vini | tecido, pano |
+| vinisa | terno |
+| vono | bolso |
+| vinivi | vestir |
+| viniso | feltro |
+| vanidu | ponto, de costura |
+| vanisu | dedal |
+| vinibi | múmia |
+| vana | bordado |
+| vane | renda de tecido |
+| vani | costura |
+| vano | remendo |
+| vanu | rasgo |
+| vena | zíper |
+| vene | fivela |
+| veni | fecho |
+| veno | botão de roupa |
+| venu | alfinete |
+| vina | jeans |
+| vine | veludo |
+| vinu | malha |
+| vino | linho |
+| vona | decote |
+| voni | molde |
+| vonu | bainha |
+| vuna | roupa colorida, colorido |
+| vuni | estampa |
+| vuno | listra |
+| venovi | abotoar |
+| vanavi | bordar |
+| vanovi | remendar |
+| vanibi | costureira, costureiro, alfaiate |
+| vanisa | máquina de costura |
+| vinisu | retalho |
+| vinide | barraca |
+| vinida | acampamento |
+| vunora | zebra |
+
+## Crime
+
+| Palavra | Português |
+|---|---|
+| haxa | massacre |
+| haxe | assassinato |
+| haxi | violência |
+| haxo | agressão |
+| haxu | ameaça |
+| hexa | sequestro |
+| hexe | assalto, roubo |
+| hexi | crime |
+| hexo | furto |
+| hexu | infração |
+| hoxa | criminoso |
+| hoxe | ladrão |
+| hoxi | suspeito |
+| hoxo | testemunha |
+| hoxu | vítima |
+| vora | batalha |
+| vore | ataque |
+| vori | luta |
+| voro | recuo |
+| voru | fuga |
+| vura | destruição |
+| vure | dano |
+| vuri | risco |
+| vuro | susto |
+| vuru | alarme |
+| hexevi | roubar |
+| haxevi | matar |
+| haxuvi | ameaçar |
+| vurovi | assustar |
+| vuruvi | alertar |
+| hoxovi | testemunhar |
+| haxebi | assassino, assassina |
+| voribi | lutador |
+
+## Cuidado
+
+| Palavra | Português |
+|---|---|
+| praba | banho |
+| prabi | higiene |
+| prabo | penteado |
+| prabu | maquiagem |
+| prebe | escova |
+| prebo | pente |
+| preba | toalha |
+| prebi | sabão, sabonete |
+| priba | banheira |
+| pribe | chuveiro |
+| pribi | pia |
+| pribo | torneira |
+| pribu | ralo |
+| proba | perfume |
+| probe | creme de pele, hidratante |
+| probi | cosmético |
+| probo | batom |
+| probu | esmalte |
+| pruba | massagem |
+| prubo | tatuagem |
+| prube | depilação |
+| prubi | tratamento de beleza |
+| prabovi | pentear |
+| baxuvi | barbear |
+| prabuvi | maquiar |
+| prubevi | depilar |
+| prabobi | cabeleireiro, cabeleireira |
+| baxubi | barbeiro |
+| probubi | manicure |
+| baxudi | barbearia |
+| prebevi | escovar |
+| prebedu | cerda |
+
+## Cuidados médicos
+
+| Palavra | Português |
+|---|---|
+| praxa | transplante |
+| praxe | cesariana |
+| praxi | procedimento médico |
+| praxo | sutura |
+| praxu | curativo |
+| prexa | terapia intensiva, UTI |
+| prexe | internação |
+| prexi | atendimento médico |
+| prexo | repouso |
+| prexu | alta médica |
+| prixa | injeção |
+| prixe | soro |
+| prixi | dose |
+| prixo | comprimido |
+| prixu | pomada |
+| proxa | antibiótico |
+| proxe | anti-inflamatório |
+| proxi | princípio ativo |
+| proxo | analgésico |
+| proxu | placebo |
+| pruxa | ressonância magnética |
+| pruxe | tomografia |
+| pruxi | exame de imagem |
+| pruxo | raio X |
+| pruxu | ultrassom |
+| prexevi | internar |
+| prixavi | injetar |
+| praxavi | transplantar |
+| praxovi | suturar |
+| prexidi | consultório |
+
+## Cultura
+
+| Palavra | Português |
+|---|---|
+| kava | obra-prima |
+| kavi | arte |
+| kavo | obra de arte, quadro |
+| kavu | artista |
+| kivi | cultura |
+| kuvi | técnica, tecnologia |
+| kuvu | técnico |
+| vavidu | caixa de ferramentas |
+| kiva | patrimônio cultural |
+| kive | exposição |
+| kivo | folclore |
+| kivu | artesanato |
+| kivevi | expor, em exposição |
+
+## Céu
+
+| Palavra | Português |
+|---|---|
+| zada | galáxia |
+| zade | constelação |
+| zadi | espaço, espaço sideral |
+| zedi | estrela |
+| zedo | cometa |
+| zedu | estrela cadente |
+| zidi | planeta |
+| zido | satélite |
+| zidu | asteroide |
+| zoda | amanhecer, nascer do sol |
+| zode | arco-íris |
+| zodi | horizonte |
+| zodu | entardecer, pôr do sol |
+| zuda | eclipse |
+| zudu | buraco negro |
+| zado | nebulosa |
+| zeda | supernova |
+| zida | sistema solar |
+
+## Declarações
+
+| Palavra | Português |
+|---|---|
+| hana | declaração |
+| hane | afirmação |
+| hani | expressão |
+| hano | menção |
+| hanu | omissão |
+| hena | homenagem |
+| hene | recomendação |
+| heni | avaliação |
+| heno | reclamação |
+| henu | insulto |
+| henevi | recomendar |
+| henivi | avaliar |
+| henuvi | insultar |
+
+## Dentro da célula
+
+| Palavra | Português |
+|---|---|
+| yara | membrana celular |
+| yare | citoplasma |
+| yari | organela |
+| yaro | núcleo da célula |
+| yaru | DNA |
+| yera | genoma |
+| yere | cromossomo |
+
+## Desastres
+
+| Palavra | Português |
+|---|---|
+| deyo | acidente |
+| deya | resgate |
+| deye | socorro |
+| deyi | emergência |
+| deyu | desastre |
+| deyavi | resgatar |
+| daya | terremoto |
+| daye | incêndio |
+| dayi | desastre natural |
+| dayo | enchente |
+| dayu | deslizamento |
+| deyidi | pronto-socorro |
+
+## Deslocamento
+
+| Palavra | Português |
+|---|---|
+| xava | progresso |
+| xavi | deslocamento |
+| xavo | retorno |
+| xavu | retirada |
+| xeva | rumo |
+| xevi | direção, para onde se vai |
+| xiva | tráfego, trânsito |
+| xivi | transporte |
+| xivu | carona |
+| xivivi | transportar |
+| xevihi | bússola |
+
+## Documentos
+
+| Palavra | Português |
+|---|---|
+| kasa | constituição |
+| kase | contrato |
+| kasi | documento |
+| kaso | carta |
+| kasu | recibo |
+| kesa | análise |
+| kese | debate |
+| kesi | estudo |
+| keso | comentário |
+| kesu | anotação |
+| kisa | endereço |
+| kise | data |
+| kisi | identidade |
+| kiso | assinatura |
+| kisu | rubrica |
+| kosa | tradução |
+| kose | explicação |
+| kosi | significado |
+| koso | resumo |
+| kosu | dica |
+| kesusi | caderno |
+| kusa | catálogo |
+| kuse | tabela |
+| kusi | registro |
+| kuso | ficha |
+| kusu | etiqueta |
+| kesevi | discutir |
+| kusivi | registrar |
+| kosavi | traduzir |
+| kesovi | comentar |
+| kisovi | assinar |
+| kisivi | identificar |
+| kosevi | interpretar |
+| kasodi | correio |
+| kesavi | analisar |
+| kasobi | carteiro |
+| kesabi | analista |
+| kosabi | tradutor, tradutora, intérprete |
+| kasosi | selo de carta |
+
+## Doenças
+
+| Palavra | Português |
+|---|---|
+| prara | infarto |
+| prare | derrame cerebral, AVC |
+| prari | doença crônica |
+| praro | pressão alta |
+| prera | obesidade |
+| prere | diabetes |
+| preri | metabolismo |
+| prero | desnutrição |
+| preru | anemia |
+| prira | sinusite |
+| prire | amigdalite |
+| priri | doença respiratória |
+| priro | bronquite |
+| priru | pneumonia |
+| prora | fratura |
+| prore | luxação |
+| prori | lesão |
+| proro | entorse |
+| proru | cãibra |
+| prura | parasita |
+| prure | fungo |
+| pruri | micróbio |
+| pruro | bactéria |
+| pruru | vírus do corpo |
+| prorevi | luxar |
+| proravi | fraturar |
+
+## Dor que vem dos outros
+
+| Palavra | Português |
+|---|---|
+| muru | solidão |
+| muri | mágoa |
+| mura | ciúme |
+| mure | inveja |
+| muro | decepção |
+
+## Duração e compasso
+
+| Palavra | Português |
+|---|---|
+| gaza | semibreve |
+| gaze | mínima, nota mínima |
+| gazi | semínima |
+| gazo | colcheia |
+| gazu | semicolcheia |
+| geza | compasso quaternário |
+| geze | compasso ternário |
+| gezi | compasso |
+| gezo | compasso binário |
+| giza | tempo forte |
+| gizi | pulso musical, batida |
+| gizo | contratempo |
+| gizu | tempo fraco |
+| goza | movimento de obra |
+| goze | seção musical |
+| gozi | período musical |
+| gozo | frase musical |
+| gozu | motivo musical |
+| guza | trinado |
+| guze | grupeto |
+| guzi | ornamento musical |
+| guzo | mordente |
+| guzu | apojatura |
+| guzivi | ornamentar |
+| gizisi | metrônomo |
+| gazaza | breve, figura de oito tempos |
+| gazuzu | fusa |
+| gazuzuzu | semifusa |
+
+## Eixos do espaço
+
+| Palavra | Português |
+|---|---|
+| zani | altura |
+| xani | largura |
+| yani | profundidade |
+| yasi | em profundidade, longitudinal |
+| zase | ascendente, que sobe |
+| zaso | que desce, em direção descendente |
+| yapi | alinhado, em fila |
+| xase | que vai para a direita |
+| xaso | que vai para a esquerda |
+| yase | que vai para a frente |
+| yaso | que vai para trás |
+| zasi | vertical |
+| xazi | inclinado |
+| xasi | horizontal |
+| zapi | perpendicular |
+| xapi | paralelo |
+
+## Elementos
+
+| Palavra | Português |
+|---|---|
+| pilivi | ondular |
+| pedivi | cavar |
+| pilire | goteira, gotejar |
+| pugivi | queimar |
+| pilibi | encanador |
+| pilirevi | vazar |
+
+## Emoções
+
+| Palavra | Português |
+|---|---|
+| mera | esperança |
+| meri | surpresa, espanto |
+| mire | encanto |
+| miri | emoção |
+| mero | saudade |
+| mere | preocupação |
+| meru | arrependimento, remorso |
+| alimuri | tomilho |
+| merori | alecrim |
+| urimahi | lamento |
+| merevi | preocupar-se |
+| merivi | surpreender |
+| mirevi | encantar, impressionar |
+| apizuri | maracujá |
+| meruvi | arrepender-se |
+| urimari | salgueiro |
+
+## Encontro, pares
+
+| Palavra | Português |
+|---|---|
+| apri | arrumar |
+| irpa | bagunçar |
+| epri | enfeitar |
+| irpe | despojar |
+| ipri | aperfeiçoar, melhorar |
+| irpi | estragar |
+| opri | padronizar |
+| irpo | personalizar |
+| upri | esboçar |
+| irpu | dar acabamento |
+| atri | escolher |
+| irta | descartar |
+| etri | detalhar |
+| irte | simplificar |
+| itri | decifrar |
+| irti | codificar |
+| otri | generalizar |
+| irto | especificar |
+| utri | marcar |
+| irtu | apagar, o que está escrito |
+| adri | criar |
+| irda | destruir |
+| edri | expandir |
+| irde | reduzir |
+| idri | realizar |
+| irdi | frustrar |
+| odri | compor |
+| irdo | decompor |
+| udri | fundar |
+| irdu | extinguir |
+| akri | dar |
+| irka | receber |
+| ekri | acumular |
+| irke | gastar |
+| ikri | comprar |
+| irki | vender |
+| okri | partilhar |
+| irko | reter |
+| ukri | pegar |
+| irku | devolver |
+| agri | intensificar |
+| irga | suavizar |
+| egri | engrossar |
+| irge | afinar |
+| igri | reforçar |
+| irgi | desgastar |
+| ogri | concentrar |
+| irgo | espalhar |
+| ugri | irromper |
+| irgu | dissipar-se |
+| afri | empurrar |
+| irfa | puxar |
+| efri | apertar |
+| irfe | afrouxar |
+| ifri | apanhar |
+| irfi | deixar cair |
+| ofri | amarrar |
+| irfo | desamarrar |
+| ufri | tocar |
+| irfu | soltar, deixar |
+| apli | aceitar |
+| ilpa | recusar, rejeitar |
+| epli | esforçar-se |
+| ilpe | relaxar |
+| ipli | ter esperança, esperar que |
+| ilpi | desesperar |
+| opli | comprometer-se |
+| ilpo | voltar atrás |
+| upli | animar-se |
+| ilpu | cansar-se de |
+| abli | revelar-se |
+| ilba | disfarçar-se |
+| ebli | orgulhar-se |
+| ilbe | envergonhar-se |
+| ibli | encontrar-se |
+| ilbi | perder-se de si |
+| obli | integrar-se |
+| ilbo | isolar-se |
+| ubli | assumir um papel |
+| ilbu | abandonar um papel |
+| akli | dar energia |
+| ilka | esgotar |
+| ekli | agitar |
+| ilke | acalmar |
+| ikli | resistir |
+| ilki | ceder |
+| okli | apoiar |
+| ilko | derrubar |
+| ukli | ligar, acender |
+| ilku | desligar, apagar a luz |
+| agli | alegrar |
+| ilga | entristecer |
+| egli | admirar |
+| ilge | desdenhar |
+| igli | agradecer, obrigado, obrigada |
+| ilgi | reclamar |
+| ogli | perdoar |
+| ilgo | vingar-se |
+| ugli | apaixonar-se |
+| ilgu | desencantar-se |
+| afli | morar |
+| ilfa | vagar |
+| efli | proteger |
+| ilfe | expor |
+| ifli | abrigar |
+| ilfi | expulsar |
+| ofli | conviver |
+| ilfo | viver só |
+| ufli | instalar-se |
+| ilfu | mudar-se |
+| agra | exagerar |
+| irkosi | armário |
+| irfesu | graxa |
+| irkosu | prateleira |
+| ukliso | lenha |
+| irfadi | gaveta |
+| irguri | tabaco |
+| uklise | fósforo |
+| irdadi | ruína |
+| eflihe | seguro do carro, apólice |
+
+## Encontro, sentidos
+
+| Palavra | Português |
+|---|---|
+| abri | acariciar |
+| irba | machucar, ferir |
+| ebri | soar |
+| irbe | silenciar |
+| ibri | mostrar, apresentar |
+| irbi | esconder |
+| obri | perfumar |
+| irbo | feder |
+| ubri | adoçar, doce |
+| irbu | amargar |
+| ebrida | campanário |
+| ubriri | canela |
+| irbiva | armadilha, cilada |
+
+## Ensino
+
+| Palavra | Português |
+|---|---|
+| daki | escola, colégio |
+| daka | universidade |
+| dake | faculdade |
+| teki | curso |
+| teku | aula, lição |
+| dika | campus |
+| dike | auditório |
+| diki | laboratório |
+| diko | estúdio |
+| diku | cabine |
+| dakaba | reitor |
+| dakahi | vestibular |
+| dakihi | matrícula, inscrição |
+| dakiva | evasão escolar |
+| dako | jardim de infância, pré-escola |
+| daku | creche |
+| dakihivi | matricular, inscrever |
+
+## Equipamento de saúde
+
+| Palavra | Português |
+|---|---|
+| vaya | bisturi |
+| vaye | seringa |
+| vayi | instrumento médico |
+| vayo | sonda |
+| vayu | termômetro |
+| veya | maca |
+| veye | cadeira de rodas |
+| veyo | muleta |
+| veyu | bengala |
+
+## Escala, contato e liberdade
+
+| Palavra | Português |
+|---|---|
+| fre | com folga |
+| fri | contido |
+| fro | restrito |
+
+## Escala, definição
+
+| Palavra | Português |
+|---|---|
+| tra | marca de nome próprio |
+| tre | específico |
+| tri | qualquer |
+| tro | genérico |
+| tru | um (qualquer) |
+
+## Escala, emoção
+
+| Palavra | Português |
+|---|---|
+| gla | amar |
+| gle | gostar de |
+| gli | ser indiferente a |
+| glo | desgostar de |
+| glu | odiar |
+
+## Escala, existência
+
+| Palavra | Português |
+|---|---|
+| dra | de fato, realmente |
+| dre | em parte, parcialmente |
+| dri | possível, pode ser, em potencial |
+| dro | irreal (-ria, se fosse) |
+| dru | ilusório |
+
+## Escala, frequência
+
+| Palavra | Português |
+|---|---|
+| kla | sempre |
+| kle | com frequência, frequentemente |
+| kli | às vezes, de vez em quando |
+| klo | raramente |
+| klu | nunca, jamais |
+
+## Escala, identidade
+
+| Palavra | Português |
+|---|---|
+| bla | por inteiro, totalmente, completamente |
+| ble | por natureza |
+| bli | no seu papel |
+| blo | em parte de si |
+| blu | fora de si |
+
+## Escala, intensidade
+
+| Palavra | Português |
+|---|---|
+| gra | extremamente, grande |
+| gre | bastante |
+| gri | médio |
+| gro | um pouco |
+| gru | quase nada de |
+
+## Escala, morada
+
+| Palavra | Português |
+|---|---|
+| fla | enraizado |
+| fle | bem instalado |
+| fli | morando |
+| flo | de passagem |
+| flu | sem lugar |
+
+## Escala, posse
+
+| Palavra | Português |
+|---|---|
+| kra | ser dono de |
+| kre | ter, possuir |
+| kri | dividir, com alguém |
+| kro | usar |
+| kru | carecer de |
+
+## Escala, sentidos
+
+| Palavra | Português |
+|---|---|
+| bra | tato |
+| bre | audição |
+| bri | ver, visão |
+| bro | olfato |
+| bru | paladar |
+
+## Escala, vontade
+
+| Palavra | Português |
+|---|---|
+| pla | com decisão |
+| plo | relutante |
+| plu | contra a vontade |
+
+## Escola
+
+| Palavra | Português |
+|---|---|
+| kuda | nota máxima, nota dez |
+| kude | aprovação na escola |
+| kudi | nota escolar, nota da prova |
+| kudo | recuperação na escola |
+| kudu | reprovação |
+| kudevi | aprovar o aluno |
+| kuduvi | reprovar |
+
+## Escrita e estudo
+
+| Palavra | Português |
+|---|---|
+| kaha | romance, o livro |
+| kaho | capítulo |
+| kahi | poema |
+| kahu | verso |
+| kehe | jornal |
+| kehi | história |
+| keho | revista |
+| kehu | notícia |
+| kahe | livro |
+| keha | informação |
+| koha | língua, idioma |
+| kohe | frase |
+| kohi | mensagem |
+| kohu | nome |
+| kuha | alfabeto |
+| kuhu | letra |
+| kuhi | sinal, símbolo |
+| kuhe | título |
+| kuho | palavra |
+| ikosi | caneta |
+| ikohi | texto |
+| ikobi | escritor |
+| ikodi | escritório |
+| ikosa | quadro-negro, lousa |
+| ikosu | giz |
+| ikebi | aluno |
+| ikedi | sala de aula |
+| ekibi | professor |
+| ekivi | ensino |
+| ibrisi | placa |
+| utrihi | marca, rastro |
+| kahesu | página, folha de papel, bilhete |
+| afisi | original |
+| afalusi | cópia |
+| afaluvi | copiar |
+| ikohu | lista |
+| ikehi | prova, exame de escola |
+| aprihi | fileira, sequência, ordem |
+| kosivi | significar |
+| kesivi | estudar |
+| kohivi | enviar |
+| kehivi | contar, narrar |
+| kahesa | capa, de livro |
+| kuhosi | linha, de texto |
+| keheri | biografia |
+| kohuvi | nomear |
+| kehuvi | noticiar |
+| kehibi | historiador |
+| kuhusu | sílaba |
+| kuhodi | vocabulário |
+| kuhavi | alfabetizar |
+| kuhuvi | soletrar |
+| kahedi | estante |
+| ikoki | ikoki, o nome da língua |
+
+## Esporte
+
+| Palavra | Português |
+|---|---|
+| gaba | campeonato |
+| gabe | torneio |
+| gabi | esporte |
+| gabo | treino |
+| gabu | aquecimento |
+| geba | campeão |
+| gebe | treinador |
+| gebi | atleta |
+| gebo | torcedor |
+| gebu | reserva, que espera no banco |
+| giba | basquete |
+| gibe | futebol |
+| gibi | bola |
+| gibo | tênis, o esporte |
+| gibu | pingue-pongue |
+| goba | gol |
+| gobe | chute |
+| gobi | jogada |
+| gobo | passe de bola |
+| gobu | falta no jogo |
+| guba | corrida |
+| gube | musculação |
+| gubi | exercício |
+| gubo | caminhada |
+| gubu | alongamento |
+| gubivi | exercitar-se |
+| gabovi | treinar |
+| gebovi | torcer, por um time |
+| gabuvi | aquecer antes do jogo |
+| gubuvi | alongar o corpo |
+| gobadi | trave |
+| gibadu | cesta de basquete |
+| gebova | torcida |
+| gabidi | vestiário |
+| gubava | maratona |
+| gebiba | titular |
+
+## Esportes
+
+| Palavra | Português |
+|---|---|
+| gada | alpinismo, escalada |
+| gade | esqui |
+| gadi | esporte de aventura |
+| gado | skate |
+| gadu | surfe |
+| geda | caratê |
+| gede | capoeira |
+| gedi | arte marcial |
+| gedo | judô |
+| gedu | jiu-jítsu |
+| gaduvi | surfar |
+| gadavi | escalar |
+
+## Estado civil e linhagem
+
+| Palavra | Português |
+|---|---|
+| lasa | casado |
+| lase | noivo |
+| lasi | estado civil |
+| laso | solteiro |
+| lasu | viúvo |
+| lesa | antepassado |
+| lesi | parente |
+| leso | herdeiro |
+| lesu | descendente |
+
+## Estado dos números
+
+| Palavra | Português |
+|---|---|
+| nara | número positivo |
+| nari | módulo, valor absoluto |
+| naru | número negativo |
+| nera | maior que |
+| nere | maior ou igual a |
+| neri | igual a |
+| nero | menor ou igual a |
+| neru | menor que |
+| nira | ângulo raso |
+| nire | ângulo obtuso |
+| niri | ângulo reto |
+| niro | ângulo agudo |
+| niru | ângulo nulo |
+| nora | produto de conta |
+| nore | soma de conta |
+| nori | resultado de conta |
+| noro | diferença de conta |
+| noru | quociente |
+| nura | conjunto universo |
+| nure | união de conjuntos |
+| nuri | conjunto matemático |
+| nuro | interseção |
+| nuru | conjunto vazio |
+
+## Estados da matéria
+
+| Palavra | Português |
+|---|---|
+| sagi | estado da matéria |
+| saga | sólido |
+| sage | pastoso |
+| sago | líquido |
+| sagu | gás |
+| sega | ebulição |
+| sege | derretimento |
+| segi | temperatura |
+| sego | resfriamento |
+| segu | congelamento |
+| siga | potência |
+| sigi | energia |
+| sigu | inércia |
+| sige | radiação |
+| suga | molécula |
+| suge | átomo |
+| sugi | partícula |
+
+## Estrutura
+
+| Palavra | Português |
+|---|---|
+| sada | ponta |
+| sade | camada |
+| sadi | eixo |
+| sado | lateral |
+| sadu | alicerce |
+| seda | muralha |
+| sede | barragem |
+| sedi | barreira |
+| sedo | cerca |
+
+## Execução
+
+| Palavra | Português |
+|---|---|
+| gaka | iniciativa |
+| gake | planejamento |
+| gaki | organização |
+| gako | execução |
+| gaku | revisão |
+| geka | investigação |
+| geke | inspeção |
+| geki | teste |
+| geko | verificação |
+| gika | excelência |
+| gike | eficiência |
+| giki | desempenho |
+| giko | mediocridade |
+| goka | talento |
+| goke | habilidade |
+| gakivi | organizar |
+| gakovi | executar |
+| gakuvi | revisar |
+| gekivi | testar |
+| gekovi | verificar |
+| goki | aptidão |
+| gokabi | gênio |
+| gekabi | detetive, investigador |
+
+## Existência
+
+| Palavra | Português |
+|---|---|
+| prava | existência |
+| pravi | condição |
+| pravu | extinção |
+| preva | evolução |
+| preve | melhoria |
+| previ | transformação |
+| prevo | piora |
+| prevu | decadência |
+| priva | espécie |
+| prive | raça |
+| privi | criatura |
+| privo | célula |
+| privu | gene |
+| previvi | transformar |
+| prova | seleção natural |
+| prove | adaptação |
+| provi | hereditariedade |
+| provo | mutação |
+| provovi | sofrer mutação |
+
+## Expressão
+
+| Palavra | Português |
+|---|---|
+| gra disi | mansão |
+| tuna unu | meia-noite |
+| bisisa pa dire | casca de árvore |
+| afimu bre kohu | nome bonito |
+| uxida vela | corda arrebentada |
+| tudo preli | flor de geada |
+| afimu bra | macio |
+| zo dasi | muro baixo |
+| kre luzu | mal-assombrada |
+| pe name | de graça |
+| pi iki pa obo | no jeito delas |
+| uno uta uno | um por um |
+| bu ve osu | todos juntos |
+| afimu bre | bonito de ouvir |
+| umifa bre | feio de ouvir |
+| afimu bro | cheiroso |
+| umifa bro | malcheiroso |
+| afimu bru | gostoso |
+| umifa bru | de gosto ruim |
+| tri ka | qualquer um |
+| tri ke | qualquer coisa |
+| so ne | demais |
+| na tina | todos os dias |
+| udi davi | perder-se, perder o caminho |
+| idu davi | encontrar o caminho |
+| pa ibi | seu próprio, dele mesmo |
+| pa obo | deles próprios |
+| emo ogli | desculpa |
+| ipo da la do | entre este e aquele |
+| pi vimo pa be | ao seu serviço |
+| pe igo | sem pressa, devagar |
+| ka fe | quem mais |
+| ke fe | o que mais |
+| afimu kimi | bom senso |
+| ope haki | desconversar |
+| ise vibi | tirar a roupa, despir |
+| afimu tino | boa tarde |
+| afitu baya | sangue jovem |
+| mabu ira | xeque-mate |
+| mabu nimi | roque, no xadrez |
+| adibi domo | quarto de visitas |
+| hu ine | bastante, suficiente |
+| duno tanu | década |
+| pa ba | meu, minha (no fim da frase) |
+| pa be | seu, sua (no fim da frase) |
+| pa abo | nosso, nossa (no fim da frase) |
+| na uno | cada, cada um |
+| la hu | nem |
+| iki da | assim, tão |
+| da ke | isso |
+| do ke | aquilo |
+| ni efa | vários, diversos |
+| pa toni | atual |
+| pa daba | mundial, internacional |
+| pa deba | nacional |
+| pa mabe | social |
+| pa biti | humano |
+| kre mega | com fome |
+| kre mege | com sede |
+| pa diri | natural |
+| pa maba | do povo |
+| kre meva | responsável |
+| pa lava | profissional |
+| pe meva | irresponsável |
+| kre mava | poderoso |
+| pe mava | sem poder, indefeso |
+| pi ahiru | na verdade |
+| po ahizu | com certeza |
+| padi vosa | pia de pedra |
+| gi blu | estar louco, louca |
+| diro pa vodo | mastro |
+| ga pili | derreter |
+| ga pali | congelar |
+| gru pabi | serragem |
+| gibi pa tude | bola de neve |
+| daro alisu | lua cheia |
+| afimu tine | bom dia |
+| upe vubi | descalço |
+| pasa prike | dourado |
+| prolo vabi | chapéu de palha |
+| afimu ade | bem-vindo, bem-vinda |
+| one tuna | meia hora |
+| pa bame | legal, conforme a lei |
+| pe bame | ilegal |
+| si ti | imediatamente |
+| pa xi | central |
+| pa tanu | anual |
+| pa tina | diário |
+| pa mebi | político |
+| pa bili | familiar, da família |
+| pa dili | local, do lugar |
+| pa nimi | comercial |
+| pa nima | econômico |
+| pa kivi | cultural |
+| pa dibi | urbano |
+| pa yidi | rural |
+| pa dila | ambiental |
+| pa kiyi | científico |
+| pa kehi | histórico |
+| pa beta | feminino |
+| pa beto | masculino |
+| pa liri | sexual |
+| beta mabu | rainha |
+| pa lini | religioso |
+| moki pa name | capitalismo |
+| moki pa mabe | socialismo |
+| moki pa beta | feminismo |
+| lapu pa prive | racismo |
+| vo bame | legislação |
+| gra dura | oceano |
+| pa name | financeiro |
+| pa vama | industrial |
+| pa bisi | corporal, físico |
+| pa kimi | racional |
+| pa miri | emocional |
+| pa lezu | espiritual |
+| pa disi | doméstico |
+| pa eki | educacional |
+| pa vika | elétrico |
+| pa tenu | semanal |
+| pa tene | mensal |
+| pa kera | sistemático |
+| ke vi aipa abu | o que depende de nós |
+| ke vi hu aipa abu | o que não depende de nós |
+| beri pa bede | cardiologista |
+| beri pa boti | pediatra |
+| beri pa basi | oftalmologista |
+| beri pa buya | dermatologista |
+| beri pa kimu | psiquiatra |
+| beri pa buyu | ortopedista |
+| beri pa boda | ginecologista |
+| beri pa buyo | neurologista |
+| beri pa pridi | veterinário |
+| bere pa kimu | terapia, psicoterapia |
+| abiru pa kimu | saúde mental |
+| move pa baya | pressão arterial |
+| himo pa maba | júri popular |
+| kusi pa vapi | boletim de ocorrência |
+| kasi pa mebu | procuração |
+| vo bame pa hega | código penal |
+| vo bame pa hagu | código civil |
+| huri pa himi | segredo de justiça |
+| ova ibi | legítima defesa |
+| nope pa boti | pensão alimentícia |
+| asivu kano | código aberto |
+| kera pa kona | sistema operacional |
+| dru hera | realidade virtual |
+| hoki pa kaki | linguagem de programação |
+| zidi uno | Mercúrio |
+| zidi uni | Vênus |
+| zidi une | planeta Terra |
+| zidi una | Marte |
+| zidi ono | Júpiter |
+| zidi anu | Saturno |
+| zidi enu | Urano |
+| zidi inu | Netuno |
+| afi vega | Big Bang |
+| usiba papi | matéria escura |
+| usiba sigi | energia escura |
+| afi noki | número primo |
+| meki pa kiyi | método científico |
+| kusi pa nati | diário de operações |
+| kane pa nati | robô de operações, expert advisor |
+| nuso nema | par de moedas |
+| vuri pu aginu | relação risco-retorno |
+| afahu nobe | taxa básica de juros |
+| ilgo nati | operação por vingança |
+| gihi sisi | pauta musical |
+| gaye une | terça maior |
+| gayo une | terça menor |
+| gayi ono | quinta justa |
+| gaya una | quarta aumentada, trítono |
+| gayi inu | oitava justa |
+| geya uno | dó maior |
+| geyu anu | lá menor |
+| geha una | fá sustenido |
+| gehu enu | si bemol |
+| gro gixe | mezzo-forte, meio-forte |
+| gro gixo | mezzo-piano, meio-piano |
+| xi noki | mediana |
+| kle noki | moda na estatística |
+| simi ulifa | desvio padrão |
+| kuse pa noki | matriz de números |
+| fi nihu | proporção, proporcional |
+| keri pa une | regra de três |
+| neku niha | mínimo múltiplo comum |
+| nese pa usu | perímetro |
+| oso pa nufi | limite de função |
+| sesi ono | pentágono |
+| sesi anu | hexágono |
+| sesi inu | octógono |
+| niha une | triplo |
+| niha una | quádruplo |
+| uno nihu uni | meio em número, um meio |
+| nihu une | terço |
+| uni tene | bimestre |
+| une tene | trimestre |
+| nuse duno uni | dúzia |
+| nara asa | mais infinito |
+| naru asa | menos infinito |
+| mabu haxu | xeque |
+| mabu iga | rei afogado, afogamento no xadrez |
+| haxu asu | xeque descoberto |
+| me goli | lance forçado |
+| dali gimi | meio-jogo |
+| ita gimi | final de jogo, final de partida |
+| ahilu pa tra Sisilia | defesa siciliana |
+| ahilu pa tra Franisa | defesa francesa |
+| tise pa tra Italia | abertura italiana |
+| tise pa tra Esipana | abertura espanhola, Ruy López |
+| beta gelo | gambito da dama |
+| mabu gelo | gambito do rei |
+| anisu veme | grande mestre |
+| xe mabu | ala do rei |
+| xe beta | ala da dama |
+| gu pali | descongelar |
+| hu bimu | desigualdade |
+| ilo gle | agradar |
+| egi agi | recomeçar, reiniciar |
+| egi ovu | reconstruir |
+| egi bri | rever |
+| izedi aridi | nordeste |
+| izodi aridi | sudeste |
+| izedi iradi | noroeste |
+| izodi iradi | sudoeste |
+| ibi amazu | autoestima |
+| egi kro | reciclar, reciclagem |
+| egi ukri | retomar |
+| eda epo | percorrer |
+| gi odo | comparecer |
+| ilo alitu | satisfazer |
+| ilo afitu | renovar |
+| ilo uriga | cansar |
+| ve huri | secreto |
+| hu ika | inesquecível |
+| ve mere | preocupado |
+| ve muri | magoado |
+| ve meru | arrependido |
+| ve meri | surpreso |
+| ve mero | nostálgico, saudoso |
+| ve mera | esperançoso |
+| ve maga | apaixonado |
+| ve mura | ciumento |
+| ve mure | invejoso |
+| ve miga | ambicioso |
+| ve mige | interessado |
+| ve masi | bem-humorado |
+| ve muro | decepcionado, frustrado |
+| ve mesi | sensível |
+| ve mosi | tenso |
+| ve moso | ansioso |
+| ve mizo | aflito |
+| ve mazo | impulsivo |
+| ve lome | carinhoso |
+| ve lope | compassivo |
+| ve tevu | aliviado |
+| ve vuro | assustado |
+| ve buko | estressado |
+| ve mavu | submisso |
+| ve mova | dominador |
+| ve goka | talentoso |
+| ve melo | dependente |
+| ve mevi | disciplinado |
+| ve mevu | descuidado |
+| pe mesi | insensível |
+| emu amazu | carente |
+| ve koma | criativo |
+| so ye | impedimento no futebol |
+| prani dire | macieira |
+| preni dire | laranjeira |
+| prena dire | bananeira |
+| preno dire | limoeiro |
+| prene dire | pereira |
+| prenu dire | videira |
+| proliri dire | figueira |
+| pranu dire | cerejeira |
+| prano dire | ameixeira |
+| prina dire | coqueiro |
+| prine dire | nogueira |
+| proferi dire | abacateiro |
+| pronu dire | oliveira |
+| vo prudi | cardume |
+| vo prati | enxame |
+| vo dirari | matilha, alcateia |
+| vo prede | manada |
+| ve tide | nublado |
+| ve dare | ensolarado |
+| deba bili | nacionalidade |
+
+## Fala
+
+| Palavra | Português |
+|---|---|
+| haki | pergunta, questão |
+| heki | conversa |
+| hika | grito |
+| hiki | voz |
+| hiku | murmúrio, sussurro |
+| huki | resposta |
+| eflihi | aviso |
+| eduhi | chamado, convite |
+| ihehi | fofoca |
+| eglihi | elogio |
+| hoki | linguagem |
+| haka | interrogatório |
+| hake | questionário |
+| heka | polêmica |
+| heke | diálogo |
+| heko | bate-papo |
+| heku | cochicho |
+| hoka | oratória |
+| hoko | sotaque |
+| hoku | gíria |
+| hakivi | interrogar |
+| hekivi | dialogar |
+
+## Família
+
+| Palavra | Português |
+|---|---|
+| bala | avó |
+| bali | avó ou avô |
+| balo | avô |
+| bela | mãe |
+| beli | mãe ou pai |
+| belo | pai |
+| bila | irmã |
+| bili | família |
+| bilo | irmão |
+| bola | filha |
+| boli | filha ou filho |
+| bolo | filho |
+| bula | neta |
+| buli | neta ou neto |
+| bulo | neto |
+| bena | tia |
+| beni | tia ou tio |
+| beno | tio |
+| bina | prima |
+| bini | prima ou primo |
+| bino | primo |
+| bona | sobrinha |
+| boni | sobrinha ou sobrinho |
+| bono | sobrinho |
+| bana | sogra |
+| bani | sogra ou sogro |
+| bano | sogro |
+| buna | nora |
+| buni | nora ou genro |
+| buno | genro |
+| bale | bisavó |
+| balu | bisavô |
+| bele | madrasta |
+| belu | padrasto |
+| bole | enteada |
+| bolu | enteado |
+| bile | cunhada |
+| bilu | cunhado |
+| bule | bisneta |
+| bulu | bisneto |
+| bane | madrinha |
+| banu | padrinho |
+| bone | afilhada |
+| bonu | afilhado |
+| bilofi | gêmeo, gêmea |
+
+## Fases da vida
+
+| Palavra | Português |
+|---|---|
+| tabi | fase da vida |
+| tabe | vida adulta |
+| tabo | adolescência |
+| tebi | geração |
+
+## Fases do torneio
+
+| Palavra | Português |
+|---|---|
+| goda | final do campeonato |
+| gode | semifinal |
+| godi | rodada, fase do torneio |
+| godo | quartas de final |
+| godu | eliminatória |
+
+## Feitio
+
+| Palavra | Português |
+|---|---|
+| fisi | forma, feitio |
+| afisusi | tábua |
+| uvenasi | lixa |
+| anivuvi | alisar, passar roupa |
+| anivusi | ferro de passar |
+| anixusa | bombacha |
+| arisuru | tatu |
+
+## Ferramentas
+
+| Palavra | Português |
+|---|---|
+| vavi | ferramenta |
+| vava | machado |
+| vave | serra |
+| vavo | alicate |
+| vavu | chave de fenda |
+
+## Ferramentas de obra
+
+| Palavra | Português |
+|---|---|
+| vove | parafuso |
+| veva | picareta |
+| veve | enxada |
+| vevi | pá |
+| vevo | colher de pedreiro |
+| vevu | espátula |
+| viva | guindaste |
+| vive | escavadeira |
+| vivi | máquina de obra |
+| vivo | betoneira |
+| vivu | furadeira |
+| vova | solda |
+| vovi | rosca |
+| vovu | encaixe |
+| vuva | prumo |
+| vuvi | esquadro |
+| vuvu | nível de bolha |
+| vovavi | soldar |
+| vovuvi | encaixar |
+| vovabi | soldador |
+| vovo | porca de parafuso |
+
+## Ferramentas do campo
+
+| Palavra | Português |
+|---|---|
+| vara | arado |
+| vare | foice |
+| varo | ancinho, rastelo |
+| varu | regador |
+| varuvi | regar, irrigar |
+| varusa | mangueira de água |
+
+## Filosofia
+
+| Palavra | Português |
+|---|---|
+| kaza | metafísica |
+| kaze | ontologia |
+| kazi | epistemologia |
+| kazo | fenomenologia |
+| kazu | estética |
+| keza | idealismo |
+| keze | racionalismo |
+| kezi | escola filosófica |
+| kezo | empirismo |
+| kezu | materialismo |
+| kiza | dogmatismo |
+| kize | realismo |
+| kizi | visão de mundo |
+| kizo | ceticismo |
+| kizu | niilismo |
+| koza | ascetismo |
+| koze | estoicismo |
+| kozi | filosofia de vida |
+| kozo | epicurismo |
+| kozu | hedonismo |
+| kuze | humanismo |
+| kuzi | existencialismo |
+| kuzo | absurdismo |
+| kozebi | estoico, estoica |
+| kezibi | filósofo, filósofa |
+
+## Finanças
+
+| Palavra | Português |
+|---|---|
+| nava | patrimônio |
+| nave | crédito |
+| navi | recurso |
+| navo | despesa |
+| neva | imposto |
+| neve | taxa |
+| nevi | custo |
+| nevo | desconto |
+| nevu | isenção |
+| nive | fartura |
+| nivi | estoque |
+| nova | herança |
+| nove | doação |
+| novi | propriedade |
+| novo | empréstimo |
+| novu | aluguel |
+| novevi | doar |
+| novuvi | alugar |
+| nivu | nulo |
+| navevi | financiar |
+| nevivi | cobrar |
+
+## Fios
+
+| Palavra | Português |
+|---|---|
+| vela | corda |
+| veli | fio |
+| vele | barbante |
+| velo | linha de costura |
+| velu | fiapo |
+
+## Fluidos do corpo
+
+| Palavra | Português |
+|---|---|
+| beye | veia |
+| baya | sangue |
+| baye | lágrima |
+| bayi | fluido do corpo |
+| bayo | suor |
+| bayu | saliva |
+| beya | artéria |
+| beyi | vaso sanguíneo |
+| beyu | capilar |
+| biya | leite materno |
+| biye | sêmen |
+| biyo | urina |
+| biyu | fezes |
+| biyavi | amamentar |
+| bayuvi | cuspir |
+| bayevi | lacrimejar |
+| bayaru | carrapato |
+
+## Fogo
+
+| Palavra | Português |
+|---|---|
+| pugi | fogo |
+| pugo | brasa |
+| pugu | faísca, centelha |
+| puga | fogueira |
+| puge | chama, labareda |
+
+## Formas e estilos
+
+| Palavra | Português |
+|---|---|
+| gata | ópera |
+| gate | sinfonia |
+| gati | peça musical |
+| gato | sonata |
+| gatu | prelúdio |
+| geta | polifonia |
+| gete | contraponto |
+| geti | textura musical |
+| geto | homofonia |
+| getu | monofonia |
+| gita | música moderna |
+| gite | romantismo |
+| giti | estilo de época |
+| gito | classicismo |
+| gitu | barroco |
+| gota | estudo musical |
+| gote | balada |
+| goti | miniatura musical |
+| goto | noturno musical |
+| gotu | berceuse |
+
+## Fortuna e duração
+
+| Palavra | Português |
+|---|---|
+| taza | prosperidade |
+| taze | bonança |
+| tazi | fortuna |
+| tazo | revés |
+| tazu | adversidade |
+| teza | eterno retorno |
+| tezi | permanência |
+| tezo | impermanência |
+| tezu | finitude |
+
+## Fundamentos
+
+| Palavra | Português |
+|---|---|
+| kaya | noção |
+| kayo | fundamento |
+| kayu | princípio |
+| keya | onisciência |
+| keye | erudição |
+| keyi | o saber |
+| keyu | ignorância |
+
+## Funções
+
+| Palavra | Português |
+|---|---|
+| vafa | diretor |
+| vafe | gerente |
+| vafi | coordenador |
+| vafo | assistente |
+| vafu | estagiário |
+| vefa | piloto |
+| vefe | bombeiro |
+| vefi | atendente |
+| vefo | garçom |
+| vefu | porteiro |
+| vifa | banqueiro |
+| vife | empresário |
+| vifi | corretor |
+| vifu | ambulante |
+| vofa | comandante de voo |
+| vofe | motorista |
+| vofi | passageiro |
+| vofu | clandestino |
+
+## Física
+
+| Palavra | Português |
+|---|---|
+| sata | aceleração |
+| sate | impulso físico |
+| sati | força física |
+| sato | atrito |
+| seta | gravidade |
+| sete | eletromagnetismo |
+| seti | força fundamental |
+| seto | força nuclear forte |
+| setu | força nuclear fraca |
+| sita | raio gama |
+| site | ultravioleta |
+| siti | onda física |
+| sito | infravermelho |
+| situ | onda de rádio |
+| sota | nêutron |
+| sote | próton |
+| soti | partícula subatômica |
+| soto | elétron |
+| sotu | fóton |
+| suta | tensão elétrica |
+| sute | corrente elétrica |
+| suti | circuito elétrico |
+| suto | resistência elétrica |
+| sutu | isolante |
+| satavi | acelerar um corpo |
+
+## Gases e metais
+
+| Palavra | Português |
+|---|---|
+| saxa | hélio |
+| saxe | nitrogênio |
+| saxi | gás do ar |
+| saxo | gás carbônico |
+| saxu | cloro |
+| sexa | alumínio |
+| sexe | titânio |
+| sexu | urânio |
+
+## Geometria
+
+| Palavra | Português |
+|---|---|
+| sesu | quadrado |
+| sisu | oval |
+| sasa | esfera |
+| sase | cubo |
+| sasi | figura geométrica |
+| saso | pirâmide |
+| sasu | cone |
+| sesa | retângulo |
+| sesi | polígono |
+| seso | triângulo |
+| sisa | reta |
+| sisi | linha |
+| siso | curva |
+| sosi | ângulo |
+| seza | auge |
+| sezi | nível, grau |
+| siya | circunferência |
+| siye | diâmetro |
+| siyi | arco de círculo |
+| siyo | raio do círculo |
+| siyu | centro do círculo |
+| soya | quarta dimensão |
+| soye | espaço tridimensional |
+| soyi | dimensão |
+| soyo | plano geométrico |
+| soyu | ponto geométrico |
+| suya | triângulo equilátero |
+| suyi | triângulo isósceles |
+| suyu | triângulo escaleno |
+| susa | hipotenusa |
+| susi | lado de figura |
+| suso | cateto |
+| susu | vértice |
+| sisiva | vetor |
+| sese | losango |
+| sisasi | régua |
+| xazidi | rampa |
+
+## Governo
+
+| Palavra | Português |
+|---|---|
+| maba | povo |
+| mabe | sociedade |
+| mabi | soberania |
+| mabo | eleição |
+| mabu | governante, rei |
+| meba | parlamento |
+| mebe | gabinete, de governo |
+| mebi | política |
+| mebo | conselho |
+| mebu | representante |
+| miba | império |
+| mibe | república |
+| mibi | governo |
+| mibo | prefeitura |
+| moba | partido |
+| mobe | aliança, união |
+| mobi | associação |
+| mobo | sindicato |
+| mubi | participação |
+| mubo | voto |
+| mubu | cidadão |
+| eflisa | armadura |
+| mibivi | governar |
+| imohi | licença |
+| ovasi | escudo |
+| irbasi | arma |
+| mubovi | votar |
+| mebuvi | representar |
+| mabovi | eleger |
+| mubodu | urna |
+
+## Gramática
+
+| Palavra | Português |
+|---|---|
+| hosa | verbo |
+| hose | advérbio |
+| hosi | gramática |
+| hoso | adjetivo |
+| hosu | substantivo |
+
+## Guarda
+
+| Palavra | Português |
+|---|---|
+| laba | adoção |
+| labe | tutela |
+| labi | guarda de criança |
+| labu | orfandade |
+| labavi | adotar |
+
+## Guloseimas e vícios
+
+| Palavra | Português |
+|---|---|
+| prama | mel |
+| prame | chocolate |
+| prami | guloseima |
+| pramo | bolacha, biscoito |
+| pramu | bala, caramelo |
+| prema | pizza |
+| preme | sanduíche |
+| premi | salgadinho, salgado de festa |
+| premo | batata frita |
+| premu | amendoim |
+| proma | cachaça |
+| prome | cerveja |
+| promi | refrigerante |
+| promo | suco |
+| pruma | droga |
+| prume | álcool |
+| prumi | vício |
+| prumo | cigarro |
+| prumovi | fumar |
+| premesa | hambúrguer |
+
+## Harmonia
+
+| Palavra | Português |
+|---|---|
+| gaya | intervalo aumentado |
+| gaye | intervalo maior |
+| gayi | intervalo musical, intervalo justo |
+| gayo | intervalo menor |
+| gayu | intervalo diminuto |
+| geya | modo maior |
+| geyi | tonalidade |
+| geyu | modo menor |
+| giya | dominante |
+| giyi | tônica |
+| giyu | subdominante |
+| goya | acorde com nona |
+| goye | tétrade |
+| goyi | acorde |
+| goyo | tríade |
+| goyu | díade |
+| guya | cadência perfeita |
+| guye | cadência plagal |
+| guyi | cadência |
+| guyo | meia cadência |
+| guyu | cadência de engano |
+| geyivi | modular |
+| giye | mediante |
+| giyo | submediante, superdominante |
+| gayaya | superaumentado |
+| gayuyu | superdiminuto |
+
+## Hormônios
+
+| Palavra | Português |
+|---|---|
+| yura | adrenalina |
+| yure | dopamina |
+| yuri | hormônio |
+| yuro | serotonina |
+| yuru | melatonina |
+
+## Idade
+
+| Palavra | Português |
+|---|---|
+| fiti | idade |
+| utefahi | ditado, provérbio |
+
+## Ideias
+
+| Palavra | Português |
+|---|---|
+| kara | origem |
+| kare | causa |
+| kari | motivo |
+| karo | propósito, objetivo |
+| karu | consequência |
+| kera | sistema, estrutura |
+| kere | modelo |
+| keri | regra |
+| kero | método, maneira, modo |
+| keru | detalhe |
+| kira | teoria |
+| kire | plano, estratégia |
+| kiri | conceito |
+| kiro | tema, assunto |
+| kiru | hipótese |
+| kora | prioridade |
+| kore | escolha |
+| kori | opção |
+| koro | exceção |
+| kura | mistério |
+| kure | enigma |
+| kuri | mito, lenda |
+| kuro | truque |
+| karivi | justificar |
+| kurahi | incógnita |
+
+## Imagem
+
+| Palavra | Português |
+|---|---|
+| saka | série |
+| sake | cinema |
+| saki | filme |
+| saku | ator, atriz |
+| seke | tela |
+| seki | vídeo |
+| sike | espelho |
+| siki | imagem |
+| soki | desenho |
+| soko | desenhar |
+| soku | desenhista |
+| suki | foto |
+| suko | fotografar |
+| suku | fotógrafo |
+| siko | entalhar |
+| siku | entalhador, escultor |
+| sako | filmar |
+| sakihi | documentário |
+| sakibi | cineasta |
+
+## Impulsos
+
+| Palavra | Português |
+|---|---|
+| maga | paixão |
+| mage | prazer |
+| magi | desejo |
+| magu | gosto, preferência |
+| mega | fome |
+| mege | sede |
+| megi | necessidade |
+| megu | enjoo |
+| miga | ambição |
+| mige | interesse |
+| migi | vontade |
+| magivi | desejar |
+| magevi | apreciar |
+| megati | jejum |
+| mago | atração |
+| magofi | homossexual, gay, lésbica |
+
+## Ingredientes
+
+| Palavra | Português |
+|---|---|
+| prafe | sal |
+| prafosu | cravo |
+| prafa | farinha |
+| prafi | ingrediente |
+| prafo | tempero |
+| prafu | fermento |
+| prefavi | grelhar |
+| prafori | erva de tempero, tempero verde |
+
+## Insetos
+
+| Palavra | Português |
+|---|---|
+| prata | libélula |
+| prate | borboleta |
+| prati | abelha |
+| prato | vespa |
+| pratu | mosquito |
+| preta | gafanhoto |
+| prete | besouro |
+| preti | formiga |
+| preto | grilo |
+| pretu | pulga |
+| prita | cigarra |
+| prito | mosca |
+| prateri | mariposa |
+| pratisi | colmeia |
+| pretira | tamanduá |
+
+## Instrumentos
+
+| Palavra | Português |
+|---|---|
+| goge | piano |
+| gori | instrumento musical, instrumento |
+| guga | violino |
+| guge | viola |
+| gugi | instrumento de cordas |
+| gugo | violoncelo |
+| gugu | contrabaixo |
+| gaga | flauta |
+| gage | oboé |
+| gagi | instrumento de sopro |
+| gago | clarinete |
+| gagu | fagote |
+| gega | trompete |
+| gege | trompa |
+| gegi | instrumento de metal |
+| gego | trombone |
+| gegu | tuba |
+| giga | pratos de música |
+| gige | caixa clara |
+| gigi | percussão |
+| gigo | tambor |
+| gigu | bumbo |
+| goga | órgão de tubos |
+| gogo | acordeão |
+| gogi | instrumento de teclado |
+| gogu | cravo de tocar |
+| gona | harpa |
+| gone | violão |
+| goni | instrumento dedilhado |
+| gonusi | bandolim |
+| gonu | cavaquinho |
+| gugabi | violinista |
+| gonosi | guitarra elétrica |
+| gora | bateria de música |
+| gore | teclado de música |
+| goro | pandeiro |
+| goru | gaita |
+| gono | guitarra |
+
+## Inteligência artificial
+
+| Palavra | Português |
+|---|---|
+| kata | superinteligência |
+| kate | modelo de linguagem |
+| kati | aprendizado de máquina |
+| kato | rede neural |
+| katu | parâmetro |
+| keta | prompt |
+| keti | geração de texto |
+| ketu | saída do modelo |
+| kito | viés |
+| kitu | alucinação de IA |
+| koti | token |
+| kuta | sistema autônomo |
+| kute | agente de IA |
+| kuti | automação |
+| kuto | assistente virtual |
+| kutu | tarefa manual |
+| kutivi | automatizar |
+| ketivi | gerar texto |
+
+## Interface e segurança
+
+| Palavra | Português |
+|---|---|
+| kaxa | tela cheia |
+| kaxe | janela de programa |
+| kaxi | interface |
+| kaxo | menu |
+| kaxu | ícone |
+| kexa | arraste |
+| kexi | clique |
+| kixa | criptografia |
+| kixe | firewall |
+| kixi | segurança digital |
+| kixo | brecha de segurança |
+| kixu | invasão de sistema |
+| koxa | sequestro de dados |
+| koxe | cavalo de troia |
+| koxi | programa malicioso |
+| koxo | golpe digital |
+| koxu | spam |
+| kuxa | nuvem de dados |
+| kuxi | armazenamento digital |
+| kuxo | disco rígido |
+| kuxu | pen drive |
+| kexivi | clicar |
+| kexavi | arrastar |
+| kixavi | criptografar |
+| kixuvi | invadir, um sistema |
+| kuxivi | armazenar |
+| kixubi | hacker, invasor |
+| kaxibi | designer de interface |
+
+## Interioridade
+
+| Palavra | Português |
+|---|---|
+| maya | devaneio |
+| maye | contemplação |
+| mayi | meditação |
+| mayo | introspecção |
+| mayu | transe |
+
+## Jogadas
+
+| Palavra | Português |
+|---|---|
+| gida | cabeçada |
+| gide | arremesso |
+| gido | drible |
+| gidu | carrinho no futebol |
+| gidavi | cabecear |
+| gidovi | driblar |
+
+## Jogos de mesa
+
+| Palavra | Português |
+|---|---|
+| gure | tabuleiro |
+| gura | videogame |
+| guri | baralho |
+| guro | quebra-cabeça |
+| guru | dado de jogo |
+
+## Joias
+
+| Palavra | Português |
+|---|---|
+| vila | colar |
+| vili | joia |
+| vilu | brinco |
+| vile | pulseira |
+| vilo | anel |
+
+## Joias e pedras nobres
+
+| Palavra | Português |
+|---|---|
+| paya | diamante |
+| paye | pérola |
+| payi | cristal |
+| payu | mármore |
+| payo | marfim |
+
+## Julgamento
+
+| Palavra | Português |
+|---|---|
+| hema | absolvição |
+| heme | reparação |
+| hemu | defensor |
+| hima | tribunal supremo |
+| hime | sentença |
+| himi | julgamento |
+| himo | tribunal |
+| himu | juiz |
+| home | multa |
+| homu | acusador |
+| huma | tortura |
+| hume | castigo |
+| humo | prisão |
+| himivi | julgar |
+| humovi | prender, na prisão |
+| humevi | castigar, punir |
+| hemavi | absolver |
+| humodu | gaiola |
+| humosu | coleira |
+
+## Laticínios
+
+| Palavra | Português |
+|---|---|
+| profa | queijo |
+| profe | manteiga |
+| profo | nata |
+| profasu | requeijão |
+| profi | laticínio |
+| profu | iogurte |
+| proferi | abacate |
+
+## Lazer
+
+| Palavra | Português |
+|---|---|
+| gama | festival |
+| game | carnaval |
+| gami | festa |
+| gamo | aniversário |
+| gamu | brinde |
+| gemi | dança |
+| gemo | dançar |
+| gemu | dançarino |
+| gime | ponto, placar |
+| gimi | jogo |
+| gimo | jogar |
+| gimu | jogador |
+| gomi | passeio |
+| gomo | passear |
+| gomu | turista |
+| ohihi | piada, brincadeira |
+| gimosi | carta de baralho |
+| gima | partida, de jogo |
+| omesi | oferta |
+| gemidi | boate |
+| gamivi | divertir-se |
+| gema | baile |
+| goma | turismo |
+| gome | excursão |
+
+## Laços
+
+| Palavra | Português |
+|---|---|
+| lama | fraternidade |
+| lumo | ajuda |
+| lami | relação, vínculo |
+| lema | apoio |
+| lemi | interação |
+| lemu | boicote |
+| lima | respeito |
+| lime | consideração |
+| limi | atitude |
+| limu | humilhação |
+| loma | beijo |
+| lome | carinho |
+| lomi | contato |
+| lomo | cutucão |
+| lomu | tapa |
+| luma | perdão |
+| lume | reconciliação |
+| limevi | considerar |
+| lemivi | interagir |
+| lomavi | beijar |
+| lumi | empatia |
+
+## Lugar
+
+| Palavra | Português |
+|---|---|
+| dala | topo, pico |
+| dale | superfície |
+| dali | meio, o meio de algo |
+| dalo | base |
+| dalu | fundo, o fundo de algo |
+| dela | distância |
+| deli | posição |
+| delo | vizinhança |
+| dila | ambiente |
+| dile | área, zona |
+| dili | lugar, local |
+| dilo | canto |
+| dilu | ponto exato |
+| dola | frente, a parte da frente |
+| doli | lado |
+| dolu | verso, a parte de trás |
+| dilivi | localizar |
+| dilihi | coordenada |
+| xeye | diagonal |
+| doliri | caranguejo |
+
+## Lugares de comida
+
+| Palavra | Português |
+|---|---|
+| dipubi | açougueiro |
+| dipobi | confeiteiro |
+
+## Lugares de esporte
+
+| Palavra | Português |
+|---|---|
+| daga | estádio |
+| dage | ginásio |
+| dagi | quadra |
+| dago | academia de ginástica |
+| dagu | piscina |
+
+## Luz
+
+| Palavra | Português |
+|---|---|
+| zara | luz |
+| usibari | cogumelo |
+| zaravi | brilhar |
+| zarare | vaga-lume |
+| ziri | aparente |
+| ziro | oculto |
+| zarava | fotossíntese |
+| usibaru | barata |
+
+## Madeira e fibra
+
+| Palavra | Português |
+|---|---|
+| pebu | seda |
+| pebe | algodão |
+| peba | lã |
+| pabe | viga |
+| paba | tora |
+| pabi | madeira |
+| pabo | vara |
+| pabu | graveto |
+| pebi | fibra |
+
+## Mandato
+
+| Palavra | Português |
+|---|---|
+| mata | reeleição |
+| mati | mandato |
+| matu | renúncia |
+
+## Marcas e nomes
+
+| Palavra | Português |
+|---|---|
+| kafa | emblema |
+| kafe | logotipo |
+| kafi | marca comercial |
+| kafo | sigla |
+| kefa | sobrenome |
+| kefi | apelido |
+
+## Matemática
+
+| Palavra | Português |
+|---|---|
+| nafa | análise matemática |
+| nafe | álgebra |
+| nafi | área da matemática |
+| nafo | geometria |
+| nafu | aritmética |
+| nefa | fórmula |
+| nefe | equação |
+| nefi | expressão matemática |
+| nefo | termo de expressão |
+| nefu | símbolo matemático |
+| nifa | número complexo |
+| nife | número real |
+| nifi | conjunto numérico |
+| nifo | número inteiro |
+| nifu | número natural |
+| nofi | estatística |
+| nufa | integral de função |
+| nufi | função matemática |
+| nufu | derivada |
+
+## Material de obra
+
+| Palavra | Português |
+|---|---|
+| panusi | cimento |
+| padusi | vidro |
+| pemisi | gesso |
+| pavisi | porcelana |
+
+## Material de obra, cola e tinta
+
+| Palavra | Português |
+|---|---|
+| pevi | cola |
+| pava | concreto |
+| pave | tijolo |
+| pavo | telha |
+| peva | cera |
+| pevu | verniz |
+| peve | resina |
+| pavu | azulejo |
+| pevo | tinta |
+| pavi | cerâmica |
+
+## Matéria em si
+
+| Palavra | Português |
+|---|---|
+| papi | matéria, material |
+
+## Matéria mole
+
+| Palavra | Português |
+|---|---|
+| pema | plástico |
+| peme | borracha |
+| pemi | massa de moldar |
+| pemo | gel |
+| pemu | espuma |
+
+## Mecânica
+
+| Palavra | Português |
+|---|---|
+| voti | motor |
+| vita | acelerador |
+| vite | marcha do carro |
+| viti | câmbio do carro, caixa de câmbio |
+| vito | embreagem |
+| vitu | freio |
+| vota | pistão |
+| vote | biela |
+| voto | cilindro |
+| votu | virabrequim |
+| vuta | escapamento |
+| vuti | arrefecimento |
+| vutu | radiador |
+| vitevi | trocar de marcha |
+
+## Medicina
+
+| Palavra | Português |
+|---|---|
+| baka | pandemia |
+| bake | epidemia |
+| baki | surto |
+| bako | contágio |
+| beke | exame médico |
+| beki | diagnóstico |
+| beko | receita médica |
+| bika | cegueira |
+| biki | deficiência |
+| biko | surdez |
+| boka | câncer |
+| boke | tumor |
+| boki | distúrbio |
+| boko | alergia |
+| boku | coceira |
+| buke | trauma |
+| buki | estado mental |
+| buko | estresse |
+| bekivi | diagnosticar |
+| bekovi | receitar |
+
+## Medida
+
+| Palavra | Português |
+|---|---|
+| nasa | total |
+| nase | maioria |
+| nasi | quantidade |
+| naso | parte |
+| nasu | resto |
+| nese | comprimento |
+| nesi | tamanho |
+| nisa | quilômetro |
+| nise | metro |
+| nisi | medida |
+| niso | centímetro |
+| nisu | milímetro |
+| nosa | tonelada |
+| nose | quilo |
+| nosi | peso |
+| noso | grama, medida de peso |
+| nosu | miligrama |
+| nusa | multidão |
+| nuse | conjunto |
+| nusi | grupo |
+| nuso | dupla, par |
+| nusu | indivíduo |
+| nosisu | contrapeso |
+| nisesu | fita métrica |
+| nosivi | pesar |
+| nusobi | casal |
+| nosisi | halter |
+
+## Medidas de espaço
+
+| Palavra | Português |
+|---|---|
+| naza | metro cúbico |
+| nazi | litro |
+| nazu | mililitro |
+| neza | quilômetro quadrado |
+| neze | hectare |
+| nezi | metro quadrado |
+| nezu | centímetro quadrado |
+
+## Melodia e escala
+
+| Palavra | Português |
+|---|---|
+| gefi | ritmo |
+| gonihi | dedilhado |
+| gifa | escala cromática |
+| gife | escala diatônica |
+| gifi | escala musical |
+| gifo | escala pentatônica |
+| gifu | arpejo |
+| gofa | consonância |
+| gofi | harmonia dos sons |
+| gofu | dissonância |
+| gufa | melodia ascendente |
+| gufi | melodia |
+| gufu | melodia descendente |
+| gifuvi | arpejar |
+| gofivi | harmonizar |
+| gonihivi | dedilhar |
+
+## Mente
+
+| Palavra | Português |
+|---|---|
+| kama | iluminação |
+| kami | compreensão |
+| kamo | compreender, entender |
+| kemi | percepção |
+| kemo | perceber |
+| kemu | atenção |
+| kime | ideia |
+| kimi | razão |
+| kimo | pensar |
+| kimu | pensamento |
+| komi | imaginação |
+| komo | sonhar |
+| komu | sonho |
+| kume | ilusão |
+| kumi | inconsciente |
+| kumu | sono |
+| ogivi | paciência |
+| imivi | decisão |
+| akihi | memória, lembrança |
+| migivi | ter vontade de |
+| akehi | conhecimento |
+| komivi | imaginar |
+| kemuvi | observar |
+| kema | intuição |
+| keme | lógica |
+| koma | criatividade |
+| kome | fantasia |
+| kimuvi | refletir, pensar com calma |
+
+## Mercado e economia
+
+| Palavra | Português |
+|---|---|
+| noba | inflação |
+| nobe | juro |
+| nobi | câmbio |
+| nobu | falência |
+| neba | ação da bolsa |
+| nebi | bolsa de valores |
+| niba | exportação |
+| nibi | distribuição |
+| nibu | importação |
+| nibivi | distribuir |
+| nibavi | exportar |
+| nibuvi | importar |
+| naba | investidor |
+| nabe | fornecedor |
+| nabi | consumidor |
+| nabo | intermediário |
+| nabu | credor |
+
+## Mercados
+
+| Palavra | Português |
+|---|---|
+| nada | banco central |
+| nade | banco de investimento |
+| nadi | instituição financeira |
+| nado | corretora |
+| nadu | casa de câmbio |
+| neda | opção de compra |
+| nede | contrato futuro |
+| nedi | derivativo |
+| nedu | opção de venda |
+| nida | criptomoeda |
+| nide | commodity |
+| nidi | ativo financeiro |
+| nido | renda fixa |
+| nidu | poupança |
+| noda | expansão econômica |
+| nodi | ciclo econômico |
+| nodo | desaceleração econômica |
+| nodu | recessão |
+| nuda | PIB |
+| nudi | indicador econômico |
+
+## Metais
+
+| Palavra | Português |
+|---|---|
+| pasi | metal |
+| pasa | ouro |
+| pase | prata |
+| pasusi | aço |
+| pasosi | bronze |
+| paso | cobre |
+| pasu | ferro |
+| pasose | latão |
+| pasuso | chumbo |
+| pasisi | liga metálica |
+| pasivi | minerar, garimpar |
+| pasidi | mina, garimpo |
+
+## Militar
+
+| Palavra | Português |
+|---|---|
+| vaga | bomba |
+| vage | canhão |
+| vagi | armamento |
+| vago | pistola |
+| vagu | munição |
+| vega | explosão |
+| vege | tiro |
+| vegi | golpe |
+| vego | soco |
+| vegu | empurrão |
+| viga | exército |
+| vige | tropa |
+| vigi | militar |
+| vigo | patrulha |
+| vigu | recruta |
+| vegavi | explodir |
+| vegevi | atirar, com arma |
+| voga | coronel |
+| voge | major |
+| vogi | patente militar |
+| vogo | tenente |
+| vogu | sargento |
+| vagasa | míssil |
+
+## Modo de dizer
+
+| Palavra | Português |
+|---|---|
+| faha | felizmente |
+| fahi | aparentemente |
+| fahu | infelizmente |
+| feha | obviamente, claramente |
+| fehe | sinceramente |
+| fehi | supostamente, suposto |
+| fiha | absolutamente |
+| fihe | consideravelmente |
+| fihi | relativamente |
+| fiho | ligeiramente |
+| foha | diretamente |
+| fohe | pessoalmente |
+| fohu | indiretamente |
+
+## Molhar e secar
+
+| Palavra | Português |
+|---|---|
+| pifa | encharcar |
+| pifi | umedecer |
+| pifu | ressecar |
+| pifo | secar |
+| pife | molhar |
+
+## Moradia
+
+| Palavra | Português |
+|---|---|
+| domo | quarto |
+| dema | hotel |
+| dama | palácio |
+| dame | castelo |
+| dami | residência |
+| damo | apartamento |
+| damu | cabana |
+| doma | salão, sala principal |
+| domi | cômodo |
+| domu | banheiro |
+| damosi | condomínio |
+| deme | pousada |
+| demi | alojamento |
+| demo | abrigo |
+| demu | barraco |
+
+## Movimento
+
+| Palavra | Português |
+|---|---|
+| ixe | ir para a direita |
+| exi | voltar da direita |
+| ixo | ir para a esquerda |
+| oxi | voltar da esquerda |
+| iye | ir em frente |
+| eyi | voltar |
+| iyo | ir para trás |
+| oyi | voltar de trás |
+| ize | subir, levantar-se |
+| ezi | voltar de cima |
+| izo | descer, abaixar, baixar |
+| beza | levantar voo, decolar |
+| beze | planar |
+| bezi | flutuar |
+| bezo | pousar |
+| bezu | afundar |
+| ozi | voltar de baixo |
+| izu | cair |
+| oxe | ir da esquerda à direita |
+| exo | ir da direita à esquerda |
+| bizu | mergulhar |
+| bizi | nadar |
+| bize | boiar |
+
+## Movimento dos astros
+
+| Palavra | Português |
+|---|---|
+| zata | translação |
+| zati | órbita |
+| zatu | rotação |
+| zeta | ano-luz |
+| zativi | orbitar |
+| zatuva | torque |
+
+## Mundo digital
+
+| Palavra | Português |
+|---|---|
+| kola | internet |
+| kulo | telefone, celular |
+| kala | online |
+| kali | conexão |
+| kalu | offline |
+| kela | upload |
+| keli | transferência |
+| kelu | download |
+| kila | instalação |
+| kile | atualização |
+| kili | configuração |
+| kilu | desinstalação |
+| kole | plataforma |
+| koli | link |
+| kule | gravação |
+| kuli | áudio |
+| kulevi | gravar, som ou imagem |
+| kilavi | instalar |
+| kilevi | atualizar |
+| kulovi | telefonar, ligar por telefone |
+| kelivi | transferir |
+| kelavi | subir arquivo |
+| keluvi | baixar, da internet |
+
+## Mundo vivo
+
+| Palavra | Português |
+|---|---|
+| tera | biodiversidade |
+| tere | ecossistema |
+| teri | meio ambiente |
+| tero | poluição |
+| teru | desmatamento |
+| pruva | reino biológico |
+| pruve | família biológica |
+| pruvi | taxonomia |
+| pruvo | gênero biológico |
+| pruvu | subespécie |
+| pruta | mamífero |
+| prute | ave |
+| pruti | vertebrado |
+| pruto | anfíbio |
+| prutu | invertebrado |
+| tara | predador |
+| tare | onívoro |
+| tari | cadeia alimentar |
+| taro | herbívoro |
+| taru | decompositor |
+
+## Música em grupo
+
+| Palavra | Português |
+|---|---|
+| gana | orquestra |
+| gane | banda |
+| gani | conjunto musical |
+| gano | dueto |
+| ganu | solo |
+| gina | rock |
+| gine | samba |
+| gini | gênero musical |
+| gino | jazz |
+| ginu | valsa |
+| ganuvi | adubar |
+| ganusi | adubo, fertilizante |
+| ganuva | arar |
+
+## Natureza
+
+| Palavra | Português |
+|---|---|
+| pedividi | poço |
+| dara | universo |
+| dare | sol |
+| dari | céu |
+| daro | lua |
+| pugivadi | vulcão |
+| dira | floresta |
+| diri | natureza |
+| diro | galho |
+| ivodu | canteiro |
+| aridi | leste |
+| iradi | oeste |
+| izedi | norte |
+| izodi | sul |
+| uresu | pingente de gelo |
+| dire | árvore |
+| diru | folha |
+| dirari | lobo |
+| dirara | lobisomem |
+| dareri | erva-de-são-joão |
+| diruro | trevo |
+| dirihi | paisagem |
+| direbi | druida |
+| dareru | camomila |
+| utifavi | apodrecer |
+| dirovi | podar |
+| darera | girassol |
+| durava | marinha |
+| durabu | pirata |
+| duraba | almirante |
+| dirare | onça |
+| durera | hipopótamo |
+| durara | polvo |
+| dureri | capivara |
+| pabiru | cupim |
+| diruru | lagarta |
+| durare | lagosta |
+| durahi | concha do mar |
+| duraru | estrela-do-mar |
+| durari | água-viva |
+| diruri | samambaia |
+| direri | orquídea |
+| direra | carvalho |
+| pugiva | lava |
+
+## No campo
+
+| Palavra | Português |
+|---|---|
+| pridivi | criar bichos |
+| daxa | estância |
+| daxi | propriedade rural |
+| daxo | chácara, sítio |
+| daxu | roça, lavoura |
+| dixa | pasto |
+| dixe | curral |
+| dixo | chiqueiro |
+| dixu | galinheiro |
+| doxa | silo |
+| doxe | celeiro |
+| daxabi | gaúcho |
+| daxe | fazenda |
+| dixi | estrebaria, estábulo |
+
+## Nome de fora
+
+| Palavra | Português |
+|---|---|
+| tra kona | Wicca |
+| tra yeruzaleni | Jerusalém |
+| tra Poritugali | Portugal |
+| tra Europa | Europa |
+| tra Amerika | América |
+| tra Afrika | África |
+| tra Azia | Ásia |
+| tra Xina | China |
+| tra Franisa | França |
+| tra Esipana | Espanha |
+| tra Iniglateha | Inglaterra |
+| tra Italia | Itália |
+| tra Alemana | Alemanha |
+| tra Yapani | Japão |
+| tra Husia | Rússia |
+| tra Ariyenitina | Argentina |
+| tra Mexiko | México |
+| tra Kanada | Canadá |
+| tra Inidia | Índia |
+| tra Isihaeli | Israel |
+| tra Anigola | Angola |
+| tra Mosanibiki | Moçambique |
+| tra Kuba | Cuba |
+| tra Uruguai | Uruguai |
+| tra Paraguai | Paraguai |
+| tra Peru | Peru |
+| tra Kolonibia | Colômbia |
+| tra Venezuela | Venezuela |
+| tra Bolivia | Bolívia |
+| tra Gresia | Grécia |
+| tra Eyito | Egito |
+| tra Turikia | Turquia |
+| tra Suisa | Suíça |
+| tra Holanida | Holanda |
+| tra Ukrania | Ucrânia |
+| tra Ausitralia | Austrália |
+| tra Lisiboa | Lisboa |
+| tra Lonidresi | Londres |
+| tra Parisi | Paris |
+| tra Homa | Roma |
+| tra Hio | Rio de Janeiro |
+| tra Sani Paulo | São Paulo |
+| tra Brasili | Brasil |
+| tra Xile | Chile |
+| tra Heali | real, a moeda |
+| tra Dolari | dólar |
+| tra Euro | euro |
+| tra Koreya | Coreia |
+| tra Iraki | Iraque |
+| tra Irana | Irã |
+| tra Siria | Síria |
+| tra Arabia | Arábia |
+| tra Suesia | Suécia |
+| tra Nohuega | Noruega |
+| tra Beliyika | Bélgica |
+| tra Polonia | Polônia |
+| tra Huniguria | Hungria |
+| tra Ausitria | Áustria |
+| tra Ekuadoro | Equador |
+| tra Vietana | Vietnã |
+| tra Inidonesia | Indonésia |
+| tra Niyeria | Nigéria |
+| tra Pakisitana | Paquistão |
+| tra Finilanidia | Finlândia |
+| tra Dinamarka | Dinamarca |
+| tra Irilanida | Irlanda |
+| tra Marokosi | Marrocos |
+| tra Palesitina | Palestina |
+| tra Tailanidia | Tailândia |
+
+## Normas e gestão
+
+| Palavra | Português |
+|---|---|
+| maka | decreto |
+| make | obrigação |
+| maki | regulamento |
+| mako | diretriz |
+| maku | critério |
+| meka | autorização |
+| meke | aprovação |
+| meki | procedimento |
+| meko | suspensão |
+| meku | proibição |
+| mika | liderança |
+| mike | coordenação |
+| miki | administração |
+| miko | supervisão |
+| miku | subordinação |
+| moki | ideologia |
+| mikevi | coordenar |
+| mikivi | administrar |
+| makivi | regulamentar |
+
+## Número
+
+| Palavra | Português |
+|---|---|
+| ana | bilhão |
+| ene | milhão |
+| ini | mil |
+| ono | cinco |
+| unu | zero |
+| uno | um, uma |
+| uni | dois |
+| une | três |
+| una | quatro |
+| anu | seis |
+| enu | sete |
+| inu | oito |
+| onu | nove |
+| duno | dez |
+| duni | vinte |
+| dune | trinta |
+| duna | quarenta |
+| dono | cinquenta |
+| danu | sessenta |
+| denu | setenta |
+| dinu | oitenta |
+| donu | noventa |
+| suno | cem |
+| suni | duzentos |
+| sune | trezentos |
+| suna | quatrocentos |
+| sono | quinhentos |
+| sanu | seiscentos |
+| senu | setecentos |
+| sinu | oitocentos |
+| sonu | novecentos |
+
+## Números
+
+| Palavra | Português |
+|---|---|
+| naka | crescimento |
+| nake | aumento |
+| naki | variação |
+| nako | redução |
+| naku | queda de valor |
+| neka | máximo |
+| neki | média |
+| neku | mínimo |
+| niki | cálculo |
+| noka | milhar |
+| noke | centena |
+| noki | número |
+| noko | dezena |
+| noku | algarismo |
+| nikivi | calcular |
+| nikisi | calculadora |
+| nikihi | tabuada |
+
+## O eu
+
+| Palavra | Português |
+|---|---|
+| baba | eu superior |
+| babe | consciência desperta |
+| babi | o eu |
+| babo | persona |
+| babu | sombra interior, sombra de Jung |
+| beba | sujeito |
+| bebi | o próximo |
+| bebu | alteridade, o Outro |
+| bibe | intelecto |
+| bibi | mente |
+| bibu | instinto |
+
+## O que o tempo deixa
+
+| Palavra | Português |
+|---|---|
+| pote | ferrugem |
+| pota | fóssil |
+| poti | resíduo |
+| poto | cinza, o que sobra do fogo |
+| potu | fuligem |
+
+## O sagrado
+
+| Palavra | Português |
+|---|---|
+| laze | panteão |
+| lazi | deus, deusa |
+| lazo | divindade |
+| leza | milagre |
+| lezi | fé |
+| lezo | templo, igreja |
+| lezu | espírito, alma |
+| liza | comunidade de fé |
+| lize | rito |
+| lizi | o sagrado |
+| lizo | altar |
+| lizu | sacerdote, sacerdotisa, padre, bispo |
+| loza | bruxa, bruxo |
+| loze | magia, bruxaria |
+| lozi | tradição |
+| lozo | amuleto |
+| lozu | ancestral |
+| luzi | luto |
+| luzo | túmulo |
+| luzu | fantasma |
+| luzosi | lápide |
+| luzodi | cemitério |
+| lezosu | capela |
+| irkadi | receptáculo |
+| lozesu | varinha |
+| lozehi | feitiço, encantamento |
+| lozevi | enfeitiçar |
+| lizisi | cruz |
+| lizibi | santo, santa |
+| lozesi | poção |
+| luzoda | catacumba |
+| luzosa | sarcófago |
+| luzovi | enterrar |
+| lizidi | santuário |
+| lezobi | monge |
+| lezosa | catedral |
+| lezoda | mosteiro, convento |
+| lezoti | missa |
+| lazihi | mitologia |
+
+## O ser
+
+| Palavra | Português |
+|---|---|
+| praza | transcendência |
+| prazi | o ser, ente |
+| prazu | imanência |
+| preza | ser em ato |
+| prezi | devir |
+| prezu | ser em potência |
+| priza | essência |
+| prizi | substância do ser |
+| prizo | atributo |
+| prizu | acidente do ser |
+| proza | o absoluto |
+| proze | necessidade absoluta |
+| prozi | contingência |
+| prozu | o nada |
+| pruza | o Uno, unidade de tudo |
+| pruzi | dualidade |
+| pruzu | multiplicidade |
+| prazavi | transcender |
+
+## Objetos
+
+| Palavra | Português |
+|---|---|
+| visodi | fechadura |
+| vasa | baú |
+| vase | balde |
+| vasi | caixa |
+| vaso | garrafa |
+| vasu | lata, pote |
+| vosa | tigela |
+| vose | prato |
+| vosi | xícara |
+| voso | copo |
+| visa | máquina |
+| visi | objeto, peça |
+| vise | martelo |
+| visu | prego |
+| vusa | faca |
+| vuse | colher |
+| vusi | garfo |
+| viso | chave |
+| prilidu | vaso de planta |
+| velasi | corrente, de elos |
+| opesi | círculo, redondo |
+| usosi | tesoura |
+| usosa | tesoura de jardim |
+| ofridi | nó |
+| bitisi | estátua |
+| udasi | bandeja |
+| irfasi | manivela, alavanca |
+| evesa | balanço |
+| vesi | panela |
+| irtasi | lixo |
+| opesu | argola |
+| vosu | pires |
+| eflisu | guarda-chuva |
+| izesa | foguete |
+| erusa | caldeira |
+| ifusa | prêmio, troféu |
+| bevidi | cabo, alça |
+| visosi | argola de chaves, chaveiro |
+| vesu | bule |
+| veso | chaleira |
+| izesabi | astronauta |
+| opesivi | arredondar |
+| visuvi | pregar |
+| vovevi | parafusar |
+| vusesa | concha |
+| vesiso | coador |
+| vesisi | utensílio de cozinha |
+| vesise | peneira |
+| vesisa | escorredor |
+| vesisovi | coar |
+| vesisevi | peneirar |
+| vese | frigideira |
+| velava | laçar |
+| vasuru | sardinha |
+| vesa | caldeirão |
+| vusasi | lâmina |
+
+## Operações
+
+| Palavra | Português |
+|---|---|
+| naha | potência matemática |
+| nahi | operação matemática |
+| nahu | raiz quadrada |
+| neha | número par |
+| nehu | número ímpar |
+| nihi | porcentagem |
+| nihu | fração |
+| nahavi | elevar à potência |
+| nata | operação de longo prazo |
+| nate | swing trade |
+| nati | operação de mercado, trade |
+| nato | day trade |
+| natu | scalping |
+| neta | ordem de entrada |
+| neti | ordem de negociação |
+| netu | ordem de saída |
+| nita | take profit, alvo de lucro |
+| nite | stop móvel |
+| niti | ponto de equilíbrio |
+| nitu | stop loss, stop |
+| nota | ordem a mercado |
+| note | ordem stop |
+| notu | ordem limitada |
+| nuti | tempo gráfico |
+| nativi | operar no mercado |
+| natibi | trader |
+| niha | múltiplo |
+| niho | vírgula decimal |
+
+## Ordem
+
+| Palavra | Português |
+|---|---|
+| sama | harmonia |
+| same | ordem das coisas |
+| sami | arranjo |
+| samo | desordem |
+| samu | caos |
+| sema | simetria |
+| semu | assimetria |
+| simi | padrão |
+| samevi | ordenar, pôr em ordem |
+
+## Ossos e músculos
+
+| Palavra | Português |
+|---|---|
+| buyusa | esqueleto |
+
+## Pagamentos
+
+| Palavra | Português |
+|---|---|
+| napa | orçamento |
+| nape | fatura |
+| napi | pagamento |
+| napo | parcela |
+| napu | troco |
+| nopa | aposentadoria |
+| nope | pensão |
+| nopi | benefício |
+| nopo | bolsa de estudo |
+| nopu | esmola |
+| nopavi | aposentar-se |
+| nopabi | aposentado |
+
+## Paisagem
+
+| Palavra | Português |
+|---|---|
+| yana | savana |
+| yane | pampa |
+| yano | estepe |
+| yanu | tundra |
+| yanera | avestruz |
+| yanedi | coxilha |
+| yaneri | quero-quero |
+
+## Palco e estilo
+
+| Palavra | Português |
+|---|---|
+| gesa | luxo |
+| gese | elegância |
+| gesi | estilo |
+| gesu | desleixo |
+| gisa | novidade |
+| gise | tendência |
+| gisi | moda |
+| giso | costume |
+| gisu | desuso |
+| gosa | clássico |
+| gose | tradicional |
+
+## Papéis
+
+| Palavra | Português |
+|---|---|
+| kopi | papel |
+| kupo | mapa |
+| kapa | diploma |
+| kape | certificado |
+| kapi | currículo |
+| kapo | formulário |
+| kapu | requerimento |
+| kepa | passaporte |
+| kepe | visto |
+| kepi | cartão |
+| kepu | ingresso |
+| kipa | enciclopédia |
+| kipe | dicionário |
+| kipi | manual |
+| kipo | tutorial |
+| kipu | instrução |
+| kupa | esquema |
+| kupe | diagrama |
+| kupi | gráfico |
+| kapuvi | requerer |
+
+## Partes do carro
+
+| Palavra | Português |
+|---|---|
+| veto | volante |
+| vata | capô |
+| vate | para-brisa |
+| vati | lataria |
+| vatu | porta-malas |
+| veta | farol |
+| vete | pisca-pisca |
+| veti | painel do carro |
+| vetu | buzina |
+
+## Partícula, altura
+
+| Palavra | Português |
+|---|---|
+| za | bem em cima |
+| ze | em cima, no alto, alto |
+| zi | no meio, na altura |
+| zo | embaixo, baixo |
+| zu | bem embaixo, fundo, som grave |
+
+## Partícula, ação
+
+| Palavra | Português |
+|---|---|
+| va | vira verbo |
+| ve | vira qualidade (-ado, -oso); com número, ordem |
+| vi | que (liga duas frases) |
+| vo | grupo de, bando |
+| vu | ênfase |
+
+## Partícula, certeza e fala
+
+| Palavra | Português |
+|---|---|
+| ha | sim |
+| he | acho que sim |
+| hi | talvez |
+| ho | acho que não |
+| hu | não |
+
+## Partícula, comparação
+
+| Palavra | Português |
+|---|---|
+| fa | o mais |
+| fe | mais |
+| fi | igual a, tão quanto |
+| fo | menos |
+| fu | o menos |
+
+## Partícula, conhecimento
+
+| Palavra | Português |
+|---|---|
+| ka | quem |
+| ke | o quê, coisa |
+| ki | onde |
+| ko | quando |
+| ku | por quê |
+
+## Partícula, dono (-m)
+
+| Palavra | Português |
+|---|---|
+| bam | meu, minha |
+| bem | seu, sua, de você |
+| bim | dele, dela |
+| dim | dele, dela, de coisa |
+| bom | deles, delas |
+| abom | nosso, nossa |
+| ebom | de vocês |
+
+## Partícula, forma e limite
+
+| Palavra | Português |
+|---|---|
+| sa | desde |
+| se | dentro do limite, menos de |
+| si | exatamente |
+| so | além, mais de |
+| su | até |
+
+## Partícula, lado
+
+| Palavra | Português |
+|---|---|
+| xa | extrema direita |
+| xe | direita, à direita |
+| xi | centro |
+| xo | esquerda, à esquerda |
+| xu | extrema esquerda |
+
+## Partícula, ligação
+
+| Palavra | Português |
+|---|---|
+| la | e, também |
+| le | portanto, então |
+| li | se (condição) |
+| lo | mas, porém, contudo, entretanto |
+| lu | ou |
+
+## Partícula, lugar
+
+| Palavra | Português |
+|---|---|
+| da | este, isto, esse |
+| de | esse, perto de você |
+| di | ele, ela (coisa), isso |
+| do | aquele |
+| du | aquele lá longe |
+
+## Partícula, lugar (-s)
+
+| Palavra | Português |
+|---|---|
+| zes | em cima de |
+| zos | embaixo de |
+| yes | na frente de, diante de |
+| yos | atrás de |
+| xis | centro de, meio de |
+
+## Partícula, pessoa
+
+| Palavra | Português |
+|---|---|
+| ba | eu, me, mim |
+| be | você |
+| bi | ele, ela (quem tem vontade) |
+| bo | eles, elas |
+| bu | todos, todo mundo |
+
+## Partícula, pessoa (-m) e coisa (-s)
+
+| Palavra | Português |
+|---|---|
+| nim | alguém |
+| num | ninguém |
+| nis | algo, alguma coisa |
+| nus | nada, nenhuma coisa |
+| nas | tudo, todas as coisas |
+
+## Partícula, profundidade
+
+| Palavra | Português |
+|---|---|
+| ya | bem à frente |
+| ye | à frente, diante |
+| yi | centro, na profundidade |
+| yo | atrás, fundo |
+| yu | bem atrás |
+
+## Partícula, quantidade
+
+| Palavra | Português |
+|---|---|
+| na | todos, tudo |
+| ne | muito, muitos |
+| ni | algum, alguns |
+| no | pouco, poucos |
+| nu | nenhum |
+
+## Partícula, relação
+
+| Palavra | Português |
+|---|---|
+| pa | de |
+| pe | sem |
+| pi | em |
+| po | com |
+| pu | para |
+
+## Partícula, ritmo
+
+| Palavra | Português |
+|---|---|
+| pra | prestes a |
+| pre | no começo de |
+| pri | em andamento (-ndo) |
+| pro | no fim de |
+| pru | concluído |
+
+## Partícula, tempo
+
+| Palavra | Português |
+|---|---|
+| ta | futuro distante |
+| te | futuro próximo (vai, vou) |
+| ti | agora |
+| to | passado próximo |
+| tu | passado distante |
+
+## Partícula, vida e estado
+
+| Palavra | Português |
+|---|---|
+| ga | tornar-se |
+| ge | permanecer, ficar |
+| gi | ser, estar |
+| go | mudar |
+| gu | deixar de ser |
+
+## Partícula, vontade e dever
+
+| Palavra | Português |
+|---|---|
+| ma | poder (liberdade de fazer) |
+| me | ter que, dever (compromisso) |
+| mi | querer |
+| mo | não dever, dever não fazer |
+| mu | proibido, não (em ordens) |
+
+## Pedaços e montes
+
+| Palavra | Português |
+|---|---|
+| pana | bloco |
+| pane | pedaço |
+| pani | fragmento |
+| pano | migalha |
+| panu | pó, poeira |
+| pona | montão |
+| pone | monte, amontoado |
+| poni | pilha, coisas empilhadas |
+| pono | montinho |
+| ponu | punhado |
+
+## Pedra e terra
+
+| Palavra | Português |
+|---|---|
+| pada | montanha |
+| pedo | lama |
+| padi | pedra |
+| pedi | terra |
+| pede | barro, argila |
+| padu | areia |
+| pade | rochedo, rocha |
+| pado | cascalho |
+| peda | torrão |
+| pedu | lodo |
+
+## Pedras preciosas
+
+| Palavra | Português |
+|---|---|
+| payiri | âmbar |
+
+## Penas e prazos
+
+| Palavra | Português |
+|---|---|
+| hata | prisão perpétua |
+| hate | regime fechado |
+| hati | pena, castigo da lei |
+| hato | liberdade condicional |
+| hatu | serviço comunitário |
+| heta | imprescritível |
+| heti | prazo legal |
+| hetu | prescrição |
+| hita | prisão preventiva |
+| hiti | prisão temporária |
+| hitu | flagrante |
+| hota | anistia |
+| hote | indulto |
+| hoti | fiança |
+| hoto | habeas corpus |
+| hotavi | anistiar |
+
+## Pessoa
+
+| Palavra | Português |
+|---|---|
+| abe | nós dois, eu e você |
+| eba | você, sem mim |
+| abi | eu e ele |
+| iba | ele, sem mim |
+| abo | nós, eu e eles |
+| oba | eles, sem mim |
+| abu | nós todos |
+| uba | todos menos eu |
+| ebi | você e ele |
+| ibe | ele, sem você |
+| ebo | vocês |
+| obe | eles, sem você |
+| ebu | todos com você |
+| ube | todos menos você |
+| ibo | ele e os outros |
+| obi | os outros, sem ele |
+| ibu | todos com ele |
+| ubi | todos menos ele |
+| obu | todos com eles |
+| ubo | todos menos eles |
+
+## Pessoas
+
+| Palavra | Português |
+|---|---|
+| bata | idosa |
+| bati | idoso ou idosa |
+| bato | idoso |
+| beta | mulher, dama |
+| beti | adulto |
+| beto | homem |
+| bita | moça |
+| biti | pessoa |
+| bito | moço, rapaz |
+| bota | menina, garota, senhorita |
+| boti | criança |
+| boto | menino, garoto |
+| buta | bebê |
+| buti | bebê |
+| buto | bebê |
+| ivobi | jardineiro |
+| disibi | mordomo |
+| prisibi | cozinheiro, cozinheira |
+| akribi | doador |
+| ohebi | mentiroso |
+| aflibi | morador |
+| ifubi | vencedor |
+| badobi | dentista |
+| adibi | visitante |
+| betari | sereia |
+| bete | senhora |
+| betu | senhor |
+| bite | adolescente |
+| bitu | gente |
+| butadi | berço |
+
+## Pessoas do tribunal
+
+| Palavra | Português |
+|---|---|
+| haba | ministro do supremo |
+| habe | desembargador |
+| habi | magistrado |
+| habo | escrivão |
+| habu | oficial de justiça |
+| heba | autor da ação |
+| hebi | parte do processo |
+| hebu | réu |
+| hiba | promotor |
+| hibi | mediador |
+| hibu | defensor público |
+| hoba | jurista |
+| hobi | perito |
+| hobo | tabelião |
+| hibivi | mediar |
+| hobivi | periciar |
+
+## Placar
+
+| Palavra | Português |
+|---|---|
+| gapa | recorde |
+| gape | medalha |
+| gapi | pontuação |
+| gapo | empate |
+| gapu | eliminação |
+| gepa | atacante |
+| gepi | meio-campo |
+| gepo | zagueiro |
+| gepu | goleiro |
+| gipa | boxe |
+| gipe | atletismo |
+| gipi | natação |
+| gipo | ciclismo |
+| gipu | golfe |
+| gopa | rúgbi |
+| gope | handebol |
+| gopi | vôlei |
+| gupi | árbitro |
+| gapova | empatar |
+| gapivi | pontuar |
+| gipobi | ciclista |
+| gupa | expulsão do jogo |
+| gupe | pênalti |
+| gupo | escanteio |
+| gupu | arremesso lateral |
+| gupive | apitar |
+| gupisi | apito |
+
+## Plantas
+
+| Palavra | Português |
+|---|---|
+| prala | selva |
+| prale | palmeira |
+| prali | pinheiro |
+| prela | buquê |
+| prele | rosa, a flor |
+| preli | flor |
+| prelo | pétala |
+| prelu | broto, botão de flor |
+| prila | arbusto |
+| prile | trepadeira, cipó |
+| prili | planta |
+| prilo | caule, talo |
+| prilu | espinho |
+| prola | gramado |
+| prole | horta, plantação |
+| proli | jardim |
+| prolo | grama |
+| prolu | alga |
+| pruli | raiz |
+| prulu | semente |
+| prilidi | estufa |
+| padiri | musgo |
+| irori | erva |
+| ivoru | muda, de planta |
+| prilosa | tronco |
+| proloso | palha |
+| preluvi | brotar |
+| prilesi | cesto |
+| prolidi | gazebo |
+| proliri | figo |
+| priluri | abacaxi |
+| pruluri | morango |
+| prolovi | capinar |
+| prelivi | florescer |
+| prelovi | murchar |
+| prolori | capim |
+| prolosi | feno |
+| prilura | cacto |
+| preliru | beija-flor |
+| pralira | araucária |
+| prolora | bambu |
+
+## Poder
+
+| Palavra | Português |
+|---|---|
+| mava | poder, o poder |
+| mave | autoridade |
+| mavu | submissão |
+| meva | responsabilidade |
+| mevi | disciplina |
+| mevo | hábito |
+| mevu | descuido |
+| miva | ordem, comando |
+| mive | exigência |
+| mivi | intenção |
+| mivo | pedido |
+| mivu | sugestão |
+| mova | domínio |
+| move | pressão |
+| movi | resistência |
+| movo | concessão |
+| movu | rendição |
+| mivavi | comandar, mandar |
+| mivovi | pedir com educação |
+| mivuvi | sugerir |
+| movevi | pressionar |
+| agisuhi | hierarquia |
+
+## Política
+
+| Palavra | Português |
+|---|---|
+| mala | democracia |
+| mali | regime político |
+| malu | ditadura |
+| mela | independência |
+| mele | autonomia |
+| melo | dependência |
+| melu | colônia |
+| mula | rebelião |
+| mule | greve |
+| muli | protesto |
+| mulo | petição |
+| mulivi | protestar |
+| meluvi | colonizar |
+| malubi | ditador |
+| mulibi | ativista, manifestante |
+
+## Ponto da comida
+
+| Palavra | Português |
+|---|---|
+| proya | passado do ponto |
+| proye | bem passado |
+| proyo | mal passado |
+| pruya | crocante |
+| pruyu | cremoso |
+| proyu | podre |
+
+## Porções
+
+| Palavra | Português |
+|---|---|
+| nuke | porção |
+| nuko | fatia |
+| nuku | pitada |
+
+## Posição e risco
+
+| Palavra | Português |
+|---|---|
+| nana | alavancagem |
+| nane | margem de garantia |
+| nani | tamanho da posição |
+| nanu | posição zerada |
+| nena | lote |
+| nene | minilote |
+| neni | unidade de negociação |
+| neno | ponto de preço |
+| nenu | pip |
+| nina | pico de capital |
+| nini | curva de capital |
+| ninu | drawdown |
+| nona | comprado, posição comprada |
+| noni | sem posição |
+| nonu | vendido, posição vendida |
+| nuna | liquidez |
+| nuni | volume negociado |
+| nuno | derrapagem de preço |
+| nunu | spread |
+| nanavi | alavancar |
+| nanuvi | zerar a posição |
+
+## Prazos
+
+| Palavra | Português |
+|---|---|
+| tasa | ciclo |
+| tase | jornada |
+| tasi | período |
+| taso | prazo |
+| tesa | calendário |
+| tese | agenda |
+| tesi | horário |
+| teso | turno |
+| tisa | estreia |
+| tise | abertura |
+| tisi | duração |
+| tiso | encerramento |
+| tosi | velocidade |
+| tosu | atraso |
+| tisavi | estrear |
+| tisevi | inaugurar |
+
+## Preço em movimento
+
+| Palavra | Português |
+|---|---|
+| nala | tendência de alta |
+| nale | recuperação de preço |
+| nali | lateralização |
+| nalo | correção de preço |
+| nalu | tendência de baixa |
+| nela | resistência de preço |
+| neli | preço atual |
+| nelu | suporte de preço |
+| nila | máxima do candle |
+| nili | candle |
+| nilu | mínima do candle |
+| nola | rompimento de preço |
+| noli | teste de nível |
+| nolu | falso rompimento |
+| nula | euforia do mercado |
+| nule | ganância |
+| nuli | sentimento do mercado |
+| nulo | medo do mercado |
+| nulu | capitulação |
+| nolavi | romper |
+| nalovi | corrigir, o preço |
+
+## Probabilidade e destaque
+
+| Palavra | Português |
+|---|---|
+| hafa | certamente |
+| hafi | possivelmente, possível |
+| hifa | principalmente |
+| hife | especialmente |
+| hifi | inclusive |
+| hifo | simplesmente |
+| hifu | sequer |
+| hefi | possibilidade |
+
+## Processo
+
+| Palavra | Português |
+|---|---|
+| gava | revolução |
+| gave | desenvolvimento |
+| gavi | processo |
+| gavo | etapa, fase |
+| gavu | passo de um processo |
+| geva | atividade |
+| geve | operação |
+| gevi | movimento |
+| gevo | função |
+| gevu | gesto |
+| giva | criação |
+| give | produção |
+| givi | ato |
+| givo | uso |
+| givu | desgaste |
+| gova | impacto |
+| gove | influência |
+| govi | efeito |
+| govo | reação |
+| govu | vestígio |
+| guva | missão |
+| guve | campanha |
+| guvo | tentativa |
+| guvu | falha |
+| gavevi | desenvolver |
+| vumevi | experimentar |
+| gevevi | operar |
+| govovi | reagir |
+| givavi | inventar |
+| givivi | exercer |
+| govevi | influenciar |
+| guvuvi | falhar |
+| guvi | meta |
+
+## Processo na justiça
+
+| Palavra | Português |
+|---|---|
+| haya | denúncia |
+| haye | inquérito |
+| hayi | processo judicial |
+| hayo | condenação |
+| hayu | detenção |
+| heya | terrorismo |
+| heye | tráfico |
+| heyi | abuso |
+| heyo | assédio |
+| heyu | ofensa |
+| hayavi | denunciar |
+| hayovi | condenar |
+| hayivi | processar, na justiça |
+| heyuvi | ofender |
+| huya | desvio de dinheiro público |
+| huye | lavagem de dinheiro |
+| huyi | crime financeiro |
+| huyo | suborno |
+| huyu | sonegação |
+| hoya | calúnia |
+| hoye | difamação |
+| hoyi | crime contra a honra |
+| hoyo | injúria |
+| huxa | organização criminosa |
+| huxi | quadrilha |
+| huxu | cúmplice |
+| huyovi | subornar |
+| huyuvi | sonegar |
+| hoyavi | caluniar |
+| hoyevi | difamar |
+| heyabi | terrorista |
+
+## Profissões
+
+| Palavra | Português |
+|---|---|
+| vapa | general |
+| vape | capitão |
+| vapi | policial, polícia |
+| vapo | soldado |
+| vapu | guarda, vigia |
+| vepa | cirurgião |
+| vepe | psicólogo |
+| vepi | enfermeiro, enfermeira |
+| vepo | farmacêutico |
+| vepu | babá |
+| vipa | engenheiro |
+| vipe | advogado |
+| vipi | funcionário |
+| vipo | contador |
+| vipu | secretário |
+| vopa | arquiteto |
+| vope | pedreiro |
+| vopi | carpinteiro |
+| vopo | mecânico |
+| vopu | pintor |
+| vupa | fazendeiro |
+| vupe | pescador |
+| vupi | pastor, de ovelhas |
+| vupo | caçador |
+| vupu | faxineiro |
+| vupovi | caçar |
+| vipevi | advogar |
+| vopeba | mestre de obras |
+| vipahi | engenharia |
+| vopahi | arquitetura |
+| vopohi | mecânica |
+| vapoba | veterano |
+
+## Programação
+
+| Palavra | Português |
+|---|---|
+| kaka | framework |
+| kake | biblioteca de código |
+| kaki | software |
+| kako | função de código |
+| kaku | linha de código |
+| keka | banco de dados |
+| keke | planilha |
+| keki | estrutura de dados |
+| keko | byte |
+| keku | bit |
+| kika | algoritmo |
+| kike | laço de repetição |
+| kiki | comando |
+| kiko | variável de código |
+| kiku | constante de código |
+| koka | pane do sistema |
+| koke | travamento |
+| koki | bug, erro de código |
+| koko | alerta do sistema |
+| kuka | requisito |
+| kuke | protótipo |
+| kuki | compilação |
+| kuko | teste beta |
+| kuku | versão final |
+| kakivi | programar |
+| kokevi | travar |
+| kukivi | compilar |
+| kakibi | programador, programadora |
+| kekibi | cientista de dados |
+
+## Publicação
+
+| Palavra | Português |
+|---|---|
+| kagasi | toca-discos |
+| kaga | coleção |
+| kage | edição |
+| kagi | publicação |
+| kago | folheto |
+| kagu | rascunho |
+| kega | autor |
+| kege | editor |
+| kegi | jornalista |
+| kego | revisor |
+| kegu | leitor |
+| kiga | relatório |
+| kige | reportagem |
+| kigi | relato |
+| kigo | resenha |
+| kigu | manchete |
+| koga | epopeia |
+| koge | novela |
+| kogi | literatura |
+| kogo | conto |
+| kogu | fábula |
+| kagivi | publicar |
+| kuga | roteiro |
+| kugi | enredo |
+| kugu | sinopse |
+| kagevi | editar |
+| kigivi | relatar |
+| kigibi | narrador, narradora |
+
+## Qualidade
+
+| Palavra | Português |
+|---|---|
+| fimi | qualidade |
+
+## Quantidade
+
+| Palavra | Português |
+|---|---|
+| ane | aumentar, crescer |
+| ena | diminuir |
+| ani | contar números, somar |
+| ina | subtrair |
+| ano | multiplicar |
+| ona | dividir, em partes iguais |
+| eno | dobro |
+| one | metade |
+| eni | sobrar |
+| ine | faltar |
+| ino | pelo menos |
+| oni | no máximo |
+
+## Quem faz música
+
+| Palavra | Português |
+|---|---|
+| gari | músico |
+| gara | maestro, regente |
+| gare | compositor, compositora |
+| garo | cantor, cantora |
+
+## Raciocínio
+
+| Palavra | Português |
+|---|---|
+| haza | axioma |
+| haze | premissa |
+| hazi | proposição |
+| hazo | inferência |
+| hazu | corolário |
+| heza | dedução |
+| hezi | raciocínio |
+| hezo | analogia |
+| hezu | indução |
+| hiza | tese |
+| hizi | síntese |
+| hizu | antítese |
+| hoza | coerência |
+| hozi | dialética |
+| hozo | paradoxo |
+| hozu | falácia |
+| hezavi | deduzir |
+| hezuvi | induzir, pelo raciocínio |
+| hizivi | sintetizar |
+| huza | teorema |
+| huzi | demonstração matemática |
+| huzu | conjectura |
+
+## Ramos do direito
+
+| Palavra | Português |
+|---|---|
+| haga | direito constitucional |
+| hage | direito administrativo |
+| hagi | ramo do direito |
+| hago | direito empresarial |
+| hagu | direito civil |
+| hega | direito penal |
+| hege | direito tributário |
+| hegi | direito do trabalho |
+| hego | direito do consumidor |
+| hegu | direito de família |
+| hogi | direito, ciência das leis |
+
+## Rede social
+
+| Palavra | Português |
+|---|---|
+| laya | celebridade |
+| laye | influenciador |
+| layi | perfil |
+| layo | usuário |
+| layu | anônimo |
+| liya | transmissão ao vivo |
+| liye | postagem |
+| liyi | página de internet |
+| liyo | curtida |
+| liyu | notificação |
+
+## Redes
+
+| Palavra | Português |
+|---|---|
+| naga | banda larga |
+| nagi | fluxo de dados |
+| nagu | conexão lenta |
+| nega | torre de celular |
+| negi | roteador |
+| negu | bluetooth |
+
+## Refeições
+
+| Palavra | Português |
+|---|---|
+| presa | almoço |
+| prese | jantar |
+| presi | refeição |
+| preso | café da manhã |
+| presu | petisco |
+| presivi | fazer a refeição |
+| presevi | jantar |
+| presavi | almoçar |
+| presihi | cardápio |
+
+## Relações
+
+| Palavra | Português |
+|---|---|
+| lilu | cônjuge, marido, esposa |
+| lala | namorado, namorada |
+| lale | companheiro |
+| lalo | vizinho |
+| lalu | convidado |
+| lela | líder |
+| lele | sócio, parceiro |
+| leli | colega |
+| lelo | membro |
+| lelu | seguidor |
+| lila | casamento |
+| lile | relacionamento |
+| lili | conhecido |
+| lilo | encontro |
+| loli | rival |
+| irbidi | esconderijo |
+| adivi | chegada |
+| akrisi | presente, dom |
+
+## Relevo
+
+| Palavra | Português |
+|---|---|
+| yadi | morro, colina |
+| yadu | ladeira, encosta |
+| yoda | cânion |
+| yodi | vale |
+| yodu | barranco, penhasco |
+| yida | planície |
+| yide | deserto |
+| yidi | campo, prado |
+| yuda | cratera |
+| yudi | caverna |
+| yudo | buraco |
+| yudu | abismo |
+| yudodu | fenda |
+| yudovi | furar |
+| yade | planalto |
+| yido | oásis |
+| yudodi | toca |
+| yada | cordilheira, serra de montanhas |
+| paduda | duna |
+| yulava | maremoto, tsunami |
+
+## Religião e lendas
+
+| Palavra | Português |
+|---|---|
+| loni | criatura fantástica |
+| leno | oração |
+| lenovi | rezar |
+| line | pecado |
+| lana | anjo |
+| lane | profeta |
+| lano | demônio |
+| lanu | diabo |
+| lena | Bíblia |
+| lene | evangelho |
+| leni | sermão |
+| lenu | heresia |
+| lina | teologia |
+| lini | religião |
+| lino | doutrina |
+| linu | seita |
+| lona | fada |
+| lone | dragão |
+| lono | vampiro |
+| lonu | monstro |
+
+## Repetição
+
+| Palavra | Português |
+|---|---|
+| prekuku | eco |
+| izuzu | cair sem parar |
+| zararu | piscar, bruxulear |
+| hikuku | ronronar |
+| bivava | sacudir |
+| ebribri | crepitar, soar sem parar |
+| bivuvu | roncar |
+| besoso | aplaudir, aplauso, palmas |
+| eruru | ferver |
+| kahehe | o Metalivro |
+
+## Reprodução
+
+| Palavra | Português |
+|---|---|
+| lire | gravidez |
+| liri | sexo |
+
+## Reuniões
+
+| Palavra | Português |
+|---|---|
+| hada | congresso |
+| hade | conferência |
+| hadi | reunião |
+| hado | comissão |
+| hadu | consulta |
+| hida | cúpula |
+| hidi | sessão |
+| haduvi | consultar |
+
+## Rodagem
+
+| Palavra | Português |
+|---|---|
+| xuve | roda |
+| xuvo | pneu |
+| xovu | engrenagem |
+| xova | polia |
+| xove | correia |
+| xovi | transmissão |
+| xovo | rolamento |
+| xuva | mola |
+| xuvi | suspensão do carro |
+| xuvu | amortecedor |
+
+## Roupa
+
+| Palavra | Português |
+|---|---|
+| vaba | capacete |
+| vabi | chapéu |
+| vabu | gola |
+| vebe | manga, de roupa |
+| vebi | luva |
+| viba | casaco |
+| vibe | camisa |
+| vibi | roupa, vestuário |
+| vibu | colete |
+| voba | vestido |
+| vobi | calça |
+| vuba | bota |
+| vubi | sapato |
+| vubu | meia |
+| ofrisu | gravata-borboleta |
+| velivi | costurar |
+| vobe | saia |
+| vibo | avental |
+| vubo | chinelo, sandália |
+| vube | tênis, o calçado |
+| vabe | coroa |
+| vabo | boné |
+| veba | cachecol |
+| vebo | cinto |
+| vobo | short |
+| vobu | roupa íntima |
+| vubivi | calçar |
+| vibidi | guarda-roupa |
+| vibidu | provador |
+
+## Roupas
+
+| Palavra | Português |
+|---|---|
+| viha | poncho |
+| vihe | jaqueta |
+| vihi | agasalho |
+| viho | moletom |
+| vihu | xale |
+| veha | blusa |
+| vehe | camiseta |
+| veho | regata |
+| voha | sutiã |
+| voho | cueca |
+| vohu | calcinha |
+| vuha | maiô |
+| vuhe | biquíni |
+| vuhi | roupa de banho |
+| vuhu | sunga |
+| vaha | gorro, touca |
+| vahe | capuz |
+| vaho | lenço |
+| vahu | véu |
+
+## Saberes
+
+| Palavra | Português |
+|---|---|
+| kada | filosofia |
+| kade | matemática |
+| kadi | matéria escolar, disciplina escolar |
+| kado | física |
+| kadu | química |
+| keda | psicologia |
+| kede | medicina |
+| kedi | biologia |
+| kedo | geografia |
+| kedu | geologia |
+| kida | doutorado |
+| kide | mestrado |
+| kidi | graduação |
+| kido | ensino médio |
+| kidu | ensino fundamental |
+| koda | doutor |
+| kode | especialista |
+| kodi | estudante |
+| kodo | iniciante |
+| kodu | leigo |
+| kadavi | filosofar |
+
+## Saúde
+
+| Palavra | Português |
+|---|---|
+| iroda | hospital |
+| bara | imortalidade |
+| baru | desmaio |
+| bera | cura |
+| bere | tratamento |
+| beri | médico |
+| bero | remédio |
+| beru | vacina |
+| bore | infecção |
+| bori | dor |
+| borivi | doer |
+| boro | febre |
+| boru | gripe, resfriado |
+| bura | ferida |
+| bure | cirurgia |
+| buri | sintoma |
+| buro | cicatriz |
+| burevi | operar, em cirurgia |
+| berovi | medicar |
+| beruvi | vacinar |
+| berevi | tratar, um doente |
+| borevi | infectar |
+| baruvi | desmaiar |
+| berebi | paciente |
+| uvirari | urubu |
+
+## Sentidos
+
+| Palavra | Português |
+|---|---|
+| praki | textura |
+| preki | som |
+| preku | ruído leve |
+| prike | cor |
+| priki | aparência |
+| priku | sombra |
+| proki | cheiro |
+| pruki | sabor, paladar |
+| irbisi | vulto |
+| ibrihi | reflexo |
+| usahi | som de fechar |
+| asuhi | som de abrir |
+| aya | sentir |
+| bosohi | som de passo |
+| irbohi | fedor |
+| prikevi | pintar (uma superfície), colorir |
+| pruka | picante |
+| pruko | azedo |
+| pruku | amargo |
+| prukari | gengibre |
+| prukusi | chimarrão |
+| prukusa | cuia |
+| prukusu | bomba de chimarrão |
+| prukuri | erva-mate |
+| prekihi | rima |
+| prokiri | gambá |
+| prikeri | arara |
+| prokira | eucalipto |
+| pruke | salgado |
+
+## Sentimentos
+
+| Palavra | Português |
+|---|---|
+| masi | humor |
+| mesi | sentimento |
+| misi | sensação |
+| miso | incômodo |
+| mosi | tensão |
+| moso | ansiedade |
+| misovi | incomodar |
+
+## Signo e simulacro
+
+| Palavra | Português |
+|---|---|
+| saha | reflexo fiel |
+| sahe | representação |
+| sahi | signo |
+| saho | simulação |
+| sahu | simulacro |
+| seha | hiper-realidade |
+| siha | fascínio |
+| sihi | sedução |
+| sihu | desencanto |
+| sahovi | simular |
+| sahevi | representar por imagem |
+| sihivi | seduzir |
+
+## Sinais à vista
+
+| Palavra | Português |
+|---|---|
+| xaka | bandeira |
+| xake | faixa |
+| xaki | cartaz |
+| xako | crachá |
+| xaku | adesivo |
+
+## Sintomas
+
+| Palavra | Português |
+|---|---|
+| praha | convulsão |
+| prahe | falta de ar |
+| prahi | mal-estar |
+| praho | tontura |
+| prahu | calafrio |
+| preha | úlcera |
+| prehi | indigestão |
+| preho | azia |
+| prehu | gases |
+| priha | queimadura |
+| prihe | inchaço |
+| prihi | erupção na pele |
+| priho | hematoma |
+| prihu | arranhão |
+| proha | vômito |
+| prohe | diarreia |
+| prohi | secreção |
+| proho | catarro |
+| pruha | insônia |
+| pruhi | distúrbio do sono |
+| pruhu | sonolência |
+| prihevi | inchar |
+| prohavi | vomitar |
+
+## Som e música
+
+| Palavra | Português |
+|---|---|
+| ebrisi | sino |
+| ebrisa | sino de torre |
+| ebrisu | sineta |
+| ebriti | badalada |
+| ebribi | sineiro |
+| gogedu | tecla |
+| gerivi | tocar, um instrumento |
+| bososi | pedal |
+| gerihi | partitura |
+| gerevu | cantarolar |
+| gogebi | pianista |
+
+## Som ou reação
+
+| Palavra | Português |
+|---|---|
+| blem | sino |
+| tek | tesoura, clique |
+| krak | estalo |
+| kak | corvo |
+| tin | vidro, louça |
+| ue | estranheza leve, ué |
+| ai | dor |
+| ei | chamar a atenção, ei |
+| ua | admiração, uau |
+| mian | miau |
+| tik | tique |
+| tak | taque |
+| tik tak | tique-taque |
+| hum | hm |
+| atix | atchim |
+| ui | susto pequeno, ih |
+| dun | baque, tombo |
+| tek tek | tec-tec de tesoura |
+
+## Substâncias
+
+| Palavra | Português |
+|---|---|
+| sipu | carvão |
+| sapa | hidrogênio |
+| sape | oxigênio |
+| sapi | elemento químico |
+| sapo | carbono |
+| sepa | vitamina |
+| sepe | proteína |
+| sepi | substância |
+| sepo | ácido |
+| sepu | veneno |
+| sipi | combustível |
+| sopa | fusão nuclear |
+| sope | fissão nuclear |
+| sopi | reação química |
+| sopo | oxidação |
+| sopu | corrosão |
+| supa | alcalino |
+| supi | pH |
+| sopovi | oxidar |
+| sopivi | reagir quimicamente |
+| sipidi | posto de gasolina |
+| sipidu | tanque, tanque de combustível |
+| sepusi | agrotóxico |
+| sepuri | escorpião |
+
+## Tabuleiro
+
+| Palavra | Português |
+|---|---|
+| xada | coluna |
+| xadi | casa do tabuleiro |
+| xadu | fileira do tabuleiro |
+| xeda | passo duplo do peão, passo duplo |
+| xedi | en passant |
+| xedu | passo simples do peão, passo simples |
+| xedavi | avançar duas casas |
+| xedivi | tomar en passant |
+
+## Tecelagem
+
+| Palavra | Português |
+|---|---|
+| vuxa | tear |
+| vuxe | tricô |
+| vuxi | tecelagem |
+| vuxo | crochê |
+| vuxivi | tecer |
+| vuxevi | tricotar |
+
+## Tecidos do corpo
+
+| Palavra | Português |
+|---|---|
+| yora | sistema do corpo |
+| yori | tecido do corpo |
+| yoru | neurônio |
+
+## Tecnologia
+
+| Palavra | Português |
+|---|---|
+| kana | inteligência artificial |
+| kane | robô |
+| kani | programa, aplicativo |
+| kano | código |
+| kanu | vírus de computador |
+| kena | rede |
+| kene | site |
+| keni | arquivo |
+| keno | pasta |
+| kenu | senha |
+| kina | servidor |
+| kine | teclado |
+| kini | dado, informação digital |
+| kino | mouse |
+| kinu | botão |
+| kona | computador, computador de mesa |
+| kone | notebook |
+| koni | equipamento de informática |
+| kono | tablet |
+| konu | relógio inteligente |
+| kuna | placa-mãe |
+| kune | placa de vídeo |
+| kuni | componente eletrônico |
+| kuno | processador |
+| kunu | chip |
+| kinevi | digitar |
+
+## Telas
+
+| Palavra | Português |
+|---|---|
+| keba | herói, heroína |
+| kebe | protagonista |
+| kebi | personagem |
+| kebo | coadjuvante |
+| kebu | vilão, vilã |
+| koba | temporada, de série |
+| kobe | episódio |
+| kobi | cena |
+| kobo | trecho |
+| kobu | legenda |
+| kuba | comédia |
+| kube | aventura |
+| kubi | gênero, de história |
+| kubo | drama |
+| kubu | tragédia |
+
+## Temperamento
+
+| Palavra | Português |
+|---|---|
+| bigi | temperamento, jeito de ser |
+
+## Tempo
+
+| Palavra | Português |
+|---|---|
+| tana | eternidade |
+| tane | milênio |
+| tani | época, era |
+| tano | século |
+| tanu | ano |
+| tena | semestre |
+| tene | mês |
+| teno | quinzena |
+| tenu | semana |
+| tina | dia |
+| tine | manhã |
+| tini | tempo |
+| tino | tarde, parte do dia |
+| tinu | noite |
+| tona | futuro distante, porvir |
+| tone | futuro |
+| toni | presente, o agora |
+| tono | passado |
+| tonu | passado distante, antiguidade |
+| tuna | hora |
+| tune | minuto |
+| tuni | momento |
+| tuno | instante |
+| tunu | segundo |
+| itisi | relógio |
+| itisa | relógio de torre |
+| itisu | relógio de pulso |
+| evesi | pêndulo |
+| tinesu | orvalho |
+| tinuti | madrugada |
+
+## Tempo dos fatos
+
+| Palavra | Português |
+|---|---|
+| tifa | futuramente |
+| tife | posteriormente |
+| tifi | atualmente |
+| tifo | recentemente |
+| tifu | antigamente |
+| taka | previsão |
+| take | expectativa |
+| takavu | adivinhar |
+
+## Tempo que faz
+
+| Palavra | Português |
+|---|---|
+| teli | chuva |
+| tali | vento |
+| taliva | pá eólica |
+| tile | relâmpago, raio |
+| tili | trovão |
+| tala | tornado |
+| talo | redemoinho |
+| tela | temporal |
+| telo | garoa, chuvisco |
+
+## Teorias da física
+
+| Palavra | Português |
+|---|---|
+| saba | cosmologia |
+| sabe | relatividade |
+| sabi | teoria física |
+| sabo | termodinâmica |
+| sabu | mecânica quântica |
+| seba | superposição quântica |
+| sebe | emaranhamento |
+| sebi | estado quântico |
+| sebu | colapso da função de onda |
+| siba | reflexão da luz |
+| sibe | refração |
+| sibi | óptica |
+| sibo | difração |
+| sibu | absorção da luz |
+| sibavi | refletir a luz |
+
+## Terra e criação
+
+| Palavra | Português |
+|---|---|
+| prapa | agricultura |
+| prape | pecuária |
+| prapi | cultivo |
+| prapo | pesca |
+| prapu | caça |
+| prepa | touro |
+| prepe | boi |
+| prepi | gado |
+| prepo | bezerro |
+| pripi | safra |
+| prapivi | cultivar |
+| pripa | colheita |
+| pripu | semeadura |
+| pripuvi | semear |
+| prapabi | agricultor |
+| prepibi | vaqueiro, tropeiro |
+| pripasa | colheitadeira |
+| prepisi | esterco |
+| prapiru | praga da lavoura |
+| prepu | cabra |
+| prapibi | camponês |
+
+## Teste e método
+
+| Palavra | Português |
+|---|---|
+| naya | conta real |
+| nayi | conta de negociação |
+| nayu | conta demo |
+| neya | teste em tempo real |
+| neyi | teste de estratégia |
+| neyu | backtest |
+| niya | setup |
+| niye | gatilho de entrada |
+| niyi | sinal de entrada |
+
+## Trabalho
+
+| Palavra | Português |
+|---|---|
+| vume | experiência |
+| vama | indústria |
+| vuma | maestria |
+| vima | obra |
+| veme | mestre |
+| voma | diretoria |
+| vome | gestão |
+| vime | projeto |
+| vema | chefe |
+| vami | empresa |
+| vimi | trabalho |
+| vumi | profissão, ofício |
+| vemi | trabalhador, peão |
+| vomi | equipe, time |
+| vimo | serviço |
+| vemo | ajudante |
+| vomo | turma |
+| vumu | aprendizado |
+| vimu | tarefa |
+| vemu | aprendiz |
+| vimevi | planejar |
+| vame | matriz de empresa |
+| vamo | filial |
+| vamu | franquia |
+| vimovi | servir |
+| vumo | prática |
+
+## Trajes e acessórios
+
+| Palavra | Português |
+|---|---|
+| vexe | óculos |
+| vaxa | uniforme |
+| vaxe | fantasia de vestir |
+| vaxi | traje |
+| vaxo | pijama |
+| vaxu | trapo |
+| vexa | máscara |
+| vexi | acessório |
+| vexo | gravata |
+| vilasu | pingente |
+
+## Transporte especial
+
+| Palavra | Português |
+|---|---|
+| vaza | nave espacial |
+| vaze | helicóptero |
+| vazi | aeronave |
+| vazo | paraquedas |
+| veza | ambulância |
+| veze | viatura |
+| vezi | táxi |
+| vezo | trator |
+| vezu | reboque |
+
+## Trigonometria
+
+| Palavra | Português |
+|---|---|
+| saya | seno |
+| sayi | trigonometria |
+| sayu | cosseno |
+| seyi | tangente |
+
+## Umidade
+
+| Palavra | Português |
+|---|---|
+| uyilara | camelo |
+| aliyuru | lesma |
+
+## Valores
+
+| Palavra | Português |
+|---|---|
+| bama | humanidade |
+| bami | ética |
+| bame | lei |
+| bime | direito |
+| bimi | valor |
+| bimo | dever, o que se deve |
+| bimu | igualdade |
+| bumi | caráter |
+| bamu | consciência |
+| bumu | dignidade |
+| eflivi | proteção |
+| umovi | violação |
+| oplivi | compromisso |
+| bima | mérito |
+| bamo | moral |
+| bimivi | valer |
+
+## Varal
+
+| Palavra | Português |
+|---|---|
+| vixesi | gancho |
+| vixa | varal |
+| vixe | cabide |
+| vixavi | pendurar |
+
+## Verdade
+
+| Palavra | Português |
+|---|---|
+| hari | opinião |
+| hera | realidade |
+| here | fato |
+| heri | caso |
+| hero | boato |
+| heru | engano |
+| hira | prova, de um fato |
+| hire | evidência |
+| hiri | argumento |
+| hiro | indício, pista |
+| hiru | palpite |
+| hore | precisão |
+| hori | resultado |
+| horo | deslize |
+| hura | revelação |
+| hure | confissão |
+| huri | segredo |
+| huro | disfarce |
+| huru | fraude |
+| hurovi | fingir |
+| heruvi | enganar |
+| hiruvi | estimar, calcular por alto |
+| herobi | fofoqueiro |
+
+## Verduras
+
+| Palavra | Português |
+|---|---|
+| prupi | legume |
+| propa | couve |
+| prope | repolho |
+| propo | alface |
+| propu | rúcula |
+| prupa | berinjela |
+| prupe | pimentão |
+| prupo | pepino |
+| prupu | beterraba |
+
+## Viagem
+
+| Palavra | Português |
+|---|---|
+| vada | avião |
+| voda | navio |
+| vadi | veículo |
+| vodo | barco |
+| vodosi | vela de barco |
+| vodu | canoa |
+| veda | trem |
+| vede | metrô |
+| vedi | bilhete de viagem, passagem |
+| vedo | ônibus |
+| vedu | bonde |
+| vida | caminhão |
+| vide | carro |
+| vidi | viagem |
+| vido | motocicleta |
+| vidu | bicicleta |
+| vuda | aeroporto |
+| vude | porto |
+| vudi | rota, trajeto |
+| vudo | estação, de trem |
+| vudu | parada, de ônibus |
+| vidivi | viajar |
+| vode | submarino |
+| vodavi | navegar |
+| videva | automobilismo |
+| vodi | embarcação |
+
+## Vias e fábricas
+
+| Palavra | Português |
+|---|---|
+| davi | caminho, estrada, via |
+| davo | rua |
+| davu | beco, ruela |
+| dava | rodovia |
+| dave | avenida |
+| dive | atalho |
+| diva | acesso |
+| divi | travessia |
+| divo | desvio |
+| divu | bloqueio |
+| divuvi | bloquear |
+
+## Vida
+
+| Palavra | Português |
+|---|---|
+| bira | nascimento |
+| bire | infância |
+| biri | vida |
+| birivi | viver |
+| biro | juventude |
+| biru | velhice |
+
+## Vida de um produto
+
+| Palavra | Português |
+|---|---|
+| taga | lançamento |
+| tagi | funcionamento |
+| tago | manutenção |
+| tagu | desativação |
+| tega | inovação |
+| tegi | fabricação |
+| tagavi | lançar um produto |
+| tagovi | fazer manutenção |
+| tegivi | fabricar |
+| tegavi | inovar |
+
+## Vida interior
+
+| Palavra | Português |
+|---|---|
+| maza | domínio de si |
+| maze | temperança |
+| mazi | escolha moral |
+| mazo | impulso |
+| meza | amor ao destino, amor fati |
+| meze | aceitação |
+| mezi | assentimento |
+| mezo | resignação |
+| mezu | revolta interior |
+| miza | impassibilidade |
+| mizi | afeto |
+| mizo | perturbação |
+| mizu | tormento |
+| moza | o bem |
+| moze | preferível, no estoicismo |
+| mozi | indiferente, no estoicismo |
+| mozo | não preferível, no estoicismo |
+| mozu | o mal |
+| muza | premeditação da adversidade |
+| muzi | atenção ao presente |
+| muzu | exame de consciência |
+| mezivi | assentir |
+| mizova | perturbar |
+
+## Visitas
+
+| Palavra | Português |
+|---|---|
+| lata | hospedagem |
+| late | estadia |
+| lati | visita |
+| latu | passagem rápida |
+
+## Vozes e notas
+
+| Palavra | Português |
+|---|---|
+| gaha | soprano |
+| gahe | contralto |
+| gahi | naipe de vozes |
+| gaho | tenor |
+| gahu | voz de baixo |
+| geha | sustenido |
+| gehi | bequadro |
+| gehu | bemol |
+| giha | som agudo |
+| gihi | nota musical |
+| gihu | som grave |
+| goha | clave de sol |
+| gohi | clave de dó |
+| gohu | clave de fá |
+| gihivi | afinar instrumento |
+| guha | sobretônica |
+| guhi | grau da escala |
+| guhu | nota sensível |
+| gehaha | dobrado sustenido |
+| gehuhu | dobrado bemol |
+
+## Vínculos legais
+
+| Palavra | Português |
+|---|---|
+| hala | vigência |
+| hale | prorrogação |
+| hali | cláusula |
+| halo | quebra de contrato |
+| halu | rescisão |
+| hela | escritura de imóvel |
+| hele | posse |
+| heli | bem jurídico |
+| helo | usufruto |
+| helu | penhora |
+| hila | testamento |
+| hili | inventário de bens |
+| hilo | partilha |
+| holi | indenização |
+| haluvi | rescindir |
+| halevi | prorrogar |
+| holivi | indenizar |
+| heluvi | penhorar |
+| hilovi | partilhar bens |
+
+## Xadrez
+
+| Palavra | Português |
+|---|---|
+| gimihi | xadrez |
+| gala | combinação no jogo, combinação |
+| gale | garfo no xadrez, ataque duplo |
+| gali | tática |
+| galo | espeto no xadrez |
+| galu | cravada |
+| gela | captura |
+| gele | ganho de qualidade |
+| geli | troca de peças |
+| gelo | gambito |
+| gelu | sacrifício |
+| gila | posição ganha |
+| gile | posição melhor |
+| gili | posição igual |
+| gilo | posição pior |
+| gilu | posição perdida |
+| gola | lance brilhante |
+| gole | lance bom |
+| golo | lance duvidoso |
+| golu | lance péssimo, capivarada |
+| gula | peão passado |
+| guli | estrutura de peões |
+| gulo | peão dobrado |
+| gulu | peão isolado |
+| gelavi | capturar |
+| gelivi | trocar peças |
+| geluvi | sacrificar |
+| galuvi | cravar |
+| galevi | dar garfo |
+| gimihibi | enxadrista, jogador de xadrez |
+| goli | lance |
+| gule | promoção do peão |
+| gulevi | promover o peão |
+
+## Água e costa
+
+| Palavra | Português |
+|---|---|
+| yula | onda, do mar |
+| yuli | costa, margem |
+| yulo | praia |
+| yala | península |
+| yale | baía |
+| yali | litoral |
+| yalo | golfo |
+| yalu | estreito de mar |
+| yela | cachoeira |
+| yele | correnteza |
+| yeli | maré |
+| yelo | lagoa |
+| yelu | pântano |
+| yila | represa |
+| yile | açude |
+| yilo | mangue |
+| yola | foz |
+| yoli | curso do rio |
+| yolo | córrego |
+
+## Água, óleo e gelo
+
+| Palavra | Português |
+|---|---|
+| pili | água |
+| pali | gelo |
+| peli | óleo |
+| pelu | gasolina |
+| pele | óleo diesel |
+| pela | petróleo |
+| palo | granizo |
+| pala | geleira |
+| pale | iceberg |
+| pila | jorro |
+| pile | jato |
+| pilo | gota |
+| pilu | gotícula, respingo |
+| pelo | querosene |
+| palu | floco de neve, floco |
+
+## Águas
+
+| Palavra | Português |
+|---|---|
+| dura | mar |
+| dure | rio |
+| duri | lago |
+| duru | poça |
+| duro | riacho |

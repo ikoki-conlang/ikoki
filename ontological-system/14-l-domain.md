@@ -1,0 +1,238 @@
+# 14. L: links and company
+
+_Version 0.041a_
+
+[Back to the ontological system](../docs/09-ontological-system.md)
+
+## In grammar
+
+### L, joining
+
+| *la* | *le* | *li* | *lo* | *lu* |
+|---|---|---|---|---|
+| and | so | if (condition) | but | or |
+
+## Actions and relations
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *ala* that is | *ale* just as | *ali* to begin with | *alo* so that | *alu* because |
+| **E** | *ela* unlike | *ele* on the other hand | *eli* for example | *elo* to connect | *elu* the more |
+| **I** | *ila* to conclude | *ile* in general |  | *ilo* to cause | *ilu* thanks to |
+| **O** | *ola* so as not to | *ole* to disconnect | *oli* to result from | *olo* anyway | *olu* both |
+| **U** | *ula* despite | *ule* the less | *uli* through the fault of | *ulo* either one or the other | *ulu* finally |
+
+## Abstract verbs
+
+| Word | Meaning | Backwards | Meaning |
+|---|---|---|---|
+| *aila* | to associate | *alia* | to dissociate |
+| *ailu* | to marry | *ulia* | to divorce |
+| *ailo* | to involve | *olia* | to isolate |
+| *aile* | to contribute | *elia* | to harm |
+| *aili* | to hire | *ilia* | to fire (dismiss) |
+
+## L-P: Living together
+
+Links and matter.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *lape* treatment | *lapi* coexistence | *lapo* prejudice | *lapu* discrimination |
+| **E** |  | *lepe* transparency | *lepi* conduct | *lepo* hypocrisy | *lepu* to betray |
+| **I** |  |  | *lipi* degree of loyalty |  |  |
+| **O** |  | *lope* compassion | *lopi* sensitivity | *lopo* coldness |  |
+| **U** | *lupa* liberation |  |  | *lupo* repression | *lupu* slavery |
+
+**Longer words:** *lapobi* racist, *lupavi* to free.
+
+## L-T: Visits
+
+Links and time.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lata* accommodation | *late* stay | *lati* visit |  | *latu* quick visit |
+| **I** |  |  | *liti* degree of satisfaction |  |  |
+| **O** | *lota* to host | *lote* to stay as a guest | *loti* to visit |  | *lotu* to drop by |
+
+## L-K: Context
+
+Links and knowledge.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laka* introduction |  | *laki* context |  | *laku* conclusion |
+| **E** | *leka* perspective | *leke* approach | *leki* aspect | *leko* focus |  |
+
+**Longer words:** *lakavi* to introduce.
+
+## L-B: Guardianship
+
+Links and person.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laba* adoption | *labe* legal guardianship | *labi* child custody |  | *labu* orphanhood |
+| **I** |  |  | *libi* humor |  |  |
+
+**Longer words:** *labavi* to adopt.
+
+## L-M: Treatment of others
+
+Links and feeling.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lama* fraternity |  | *lami* bond |  |  |
+| **E** | *lema* support |  | *lemi* interaction |  | *lemu* boycott |
+| **I** | *lima* respect | *lime* consideration | *limi* attitude |  | *limu* humiliation |
+| **O** | *loma* kiss | *lome* affection | *lomi* contact | *lomo* nudge | *lomu* slap |
+| **U** | *luma* forgiveness | *lume* reconciliation | *lumi* empathy | *lumo* help |  |
+
+**Longer words:** *lemivi* to interact, *limevi* to consider, *lomavi* to kiss.
+
+## L-G: Celebration
+
+Links and rhythm.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laga* Christmas | *lage* New Year | *lagi* celebration | *lago* Easter | *lagu* All Souls' Day |
+| **E** | *lega* baptism | *lege* graduation | *legi* ceremony | *lego* farewell | *legu* funeral |
+| **I** |  | *lige* vacation | *ligi* holiday |  |  |
+| **O** | *loga* congratulations |  | *logi* greeting |  | *logu* condolences |
+
+## L-V: Career
+
+Links and making.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lava* career | *lave* promotion | *lavi* job | *lavo* odd job | *lavu* unemployment |
+| **E** | *leva* partnership | *leve* investment | *levi* business | *levo* proposal | *levu* breakup |
+| **I** |  |  | *livi* state of freedom |  |  |
+
+**Longer words:** *levivi* to negotiate, *levovi* to propose.
+
+## L-R: Reproduction
+
+Links and life.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** | *lira* intimacy | *lire* pregnancy | *liri* sex |  |  |
+
+## L-S: Marital status and lineage
+
+Links and form.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lasa* married | *lase* fiancé | *lasi* marital status | *laso* single | *lasu* widowed |
+| **E** | *lesa* ancestor |  | *lesi* relative | *leso* heir | *lesu* descendant |
+
+## L-H: Communication
+
+Links and speech.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laha* press | *lahe* channel | *lahi* communication | *laho* interview | *lahu* message |
+| **E** | *leha* speech | *lehe* lecture | *lehi* presentation | *leho* advertisement | *lehu* motto |
+| **I** | *liha* fame | *lihe* popularity | *lihi* reputation | *liho* criticism | *lihu* scandal |
+| **O** | *loha* audience | *lohe* audience | *lohi* fan | *loho* listener |  |
+
+**Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce.
+
+## L-N: Religion and legends
+
+Links and quantity.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lana* angel | *lane* prophet |  | *lano* demon | *lanu* devil |
+| **E** | *lena* Bible | *lene* gospel | *leni* sermon | *leno* prayer | *lenu* heresy |
+| **I** | *lina* theology | *line* sin | *lini* religion | *lino* doctrine | *linu* sect |
+| **O** | *lona* fairy | *lone* dragon | *loni* fantastic creature | *lono* vampire | *lonu* monster |
+
+**Longer words:** *lenovi* to pray.
+
+## L-D: Groups of people
+
+Links and place.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lada* federation | *lade* foundation | *ladi* entity | *lado* club | *ladu* committee |
+| **E** | *leda* nation | *lede* population | *ledi* community | *ledo* tribe |  |
+| **I** | *lida* foreigner | *lide* immigrant | *lidi* inhabitant |  | *lidu* native |
+| **O** |  | *lode* collective | *lodi* civilian |  |  |
+| **U** | *luda* owner | *lude* tenant | *ludi* resident | *ludo* lodger | *ludu* refugee |
+
+## L-L: Relationships
+
+Links and links.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lala* boyfriend | *lale* companion |  | *lalo* neighbor | *lalu* guest |
+| **E** | *lela* leader | *lele* business partner | *leli* colleague | *lelo* member | *lelu* follower |
+| **I** | *lila* marriage | *lile* relationship | *lili* acquaintance | *lilo* meeting | *lilu* spouse |
+| **O** |  |  | *loli* rival |  |  |
+
+## L-X: Competition
+
+Links and side.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laxa* competition | *laxe* dispute | *laxi* public contest | *laxo* raffle | *laxu* bet |
+| **E** | *lexa* finalist |  | *lexi* participant | *lexo* quitter |  |
+| **I** |  |  | *lixi* word that falls upon someone |  |  |
+| **O** | *loxa* to compete | *loxe* to contend | *loxi* to compete for a position | *loxo* to draw lots | *loxu* to bet |
+| **U** | *luxa* monopoly |  | *luxi* market competition |  |  |
+
+## L-Y: Social media
+
+Links and depth.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laya* celebrity | *laye* influencer | *layi* profile | *layo* user | *layu* anonymous |
+| **I** | *liya* live stream | *liye* post | *liyi* web page | *liyo* like | *liyu* notification |
+
+## L-Z: The sacred
+
+Links and height.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *laze* pantheon | *lazi* god | *lazo* deity |  |
+| **E** | *leza* miracle |  | *lezi* faith | *lezo* temple | *lezu* spirit |
+| **I** | *liza* faith community | *lize* rite | *lizi* the sacred | *lizo* altar | *lizu* priest |
+| **O** | *loza* witch | *loze* magic | *lozi* tradition | *lozo* amulet | *lozu* ancestor |
+| **U** |  |  | *luzi* mourning | *luzo* tomb | *luzu* ghost |
+
+**Longer words:** *lazihi* mythology, *lezobi* monk, *lezoda* monastery, *lezosa* cathedral, *lezosu* chapel, *lezoti* mass, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzoda* catacomb, *luzodi* cemetery, *luzosa* sarcophagus, *luzosi* tombstone, *luzovi* to bury.
+
+## Opposites with L
+
+| Word | Meaning | Backwards | Meaning |
+|---|---|---|---|
+| *alimu* | brave | *umila* | afraid |
+| *akilu* | organized | *ulika* | messy |
+| *alipu* | faithful | *upila* | unfaithful |
+| *abilu* | funny | *uliba* | serious |
+| *alitu* | satisfied | *utila* | dissatisfied |
+| *alisu* | full | *usila* | empty |
+| *aliyu* | wet | *uyila* | dry |
+| *afilu* | equal | *ulifa* | different |
+| *adilu* | near | *ulida* | far |
+| *alivu* | free | *uvila* | trapped |
+| *aliru* | fertile | *urila* | sterile |
+| *alizu* | sacred | *uzila* | profane |
+| *alixu* | blessing | *uxila* | curse |
+| *agilu* | enthusiastic | *uliga* | bored |
+| *alinu* | cooperative | *unila* | opposing |
+| *ahilu* | defense | *uliha* | accusation |

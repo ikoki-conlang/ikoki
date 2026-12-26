@@ -1,0 +1,47 @@
+# Using the axes of space
+
+[Back to the index](../../INDEX.md)
+
+X is side, Y is depth and Z is height. The full explanation is in [3D spatial coordinates](../../docs/11-3D-spatial-coordinates.md).
+
+## Where it is
+
+| Ikoki | English |
+|---|---|
+| Dare gi ze. | The sun is high. |
+| Prido gi zes dosi. | The cat is on the table. |
+| Kahe gi zos dosi. | The book is under the table. |
+| Dapi gi xe pa daki. | The market is to the right of the school. |
+
+## Where it goes
+
+| Ikoki | English |
+|---|---|
+| Bi to ize. | He went up. |
+| Pili to izo. | The water went down. |
+| Ixe, uta iye. | To the right, then straight ahead. |
+
+## Which way it faces
+
+| Ikoki | English |
+|---|---|
+| *zase* | ascending |
+| *zaso* | descending |
+| *xase* | that goes right |
+| *xaso* | that goes left |
+| *yase* | that goes forward |
+| *yaso* | that goes backward |
+
+## How big it is
+
+| Ikoki | English |
+|---|---|
+| *zani* | height |
+| *xani* | width |
+| *yani* | depth |
+| *nese* | length |
+| *nesi* | size |
+
+## Practice
+
+Describe the room you are in with *zes*, *zos*, *yes*, *yos* and *xis*. Then explain how to get from your door to the nearest market with *ixe*, *ixo* and *iye*.

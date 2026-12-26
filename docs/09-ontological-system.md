@@ -1,0 +1,88 @@
+# 09. The ontological system
+
+_Version 0.041a_
+
+## Overview
+
+Each consonant stands for one subject. The first consonant of a word tells you what it is about. The second tells you which part of that subject.
+
+This is a filing system, not a theory of the world. Its test is practical: can someone who knows a few words of a family guess the others?
+
+## The 17 subjects
+
+| # | Letter | Subject | In grammar | In vocabulary |
+|---|---|---|---|---|
+| 1 | [**P**](../ontological-system/01-p-domain.md) | matter | relations: of, in, to | *pili* water, *padi* stone |
+| 2 | [**T**](../ontological-system/02-t-domain.md) | time | tense | *tizi* today, *tina* day |
+| 3 | [**K**](../ontological-system/03-k-domain.md) | knowledge | question words | *kahe* book, *koha* language |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | the person: body, family and life | people | *biti* person, *bime* right |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | will and feeling | can, must, want | *maba* people, *mero* longing |
+| 6 | [**G**](../ontological-system/06-g-domain.md) | rhythm: music, games and the course of things | becoming and being | *geri* music, *gihi* musical note |
+| 7 | [**V**](../ontological-system/07-v-domain.md) | making: action, work and what is used for it | functions: ordinals, relative clauses | *vide* car, *viso* key |
+| 8 | [**R**](../ontological-system/08-r-domain.md) | life and state | no particles of its own | *pruse* coffee, *pride* dog |
+| 9 | [**S**](../ontological-system/09-s-domain.md) | form and limit | limits: since, until | *saki* movie, *safi* red |
+| 10 | [**F**](../ontological-system/10-f-domain.md) | comparison | more, less, equal | *fape* to know, *fimi* quality |
+| 11 | [**H**](../ontological-system/11-h-domain.md) | certainty and speech | yes, no, maybe | *himi* trial, *hari* opinion |
+| 12 | [**N**](../ontological-system/12-n-domain.md) | quantity | all, some, none | *name* money, *nime* price |
+| 13 | [**D**](../ontological-system/13-d-domain.md) | place | this, that | *disi* house, *deba* country |
+| 14 | [**L**](../ontological-system/14-l-domain.md) | links and company | and, but, if | *lizi* the sacred, *lumo* help |
+| 15 | [**X**](../ontological-system/15-x-domain.md) | side | right and left | *xiva* traffic, *xeda* two-square pawn advance |
+| 16 | [**Y**](../ontological-system/16-y-domain.md) | depth | ahead and behind | *yulo* beach, *yaru* DNA |
+| 17 | [**Z**](../ontological-system/17-z-domain.md) | height | above and below | *zara* light, *zidi* planet |
+
+Each letter links to a page with every family of that subject.
+
+## The second consonant
+
+It narrows the subject. *P* is matter, so:
+
+- **P-T**, matter and time: what time leaves behind
+- **P-B**, matter and person: wood and fiber
+- **P-M**, matter and feeling: soft matter
+- **P-G**, matter and rhythm: fire
+- **P-V**, matter and making: building material, glue and paint
+- **P-S**, matter and form: metals
+- **P-F**, matter and comparison: wetting and drying
+- **P-N**, matter and quantity: pieces and heaps
+- **P-D**, matter and place: stone and earth
+- **P-L**, matter and links: water, oil and ice
+- **P-Y**, matter and depth: jewels and precious stones
+- **P-Z**, matter and height: air and smoke
+
+The same second consonant keeps its sense across the language: D as second consonant points to place or ground, N to quantity, T to time.
+
+## The matrix
+
+A family is a table of five by five: the first vowel gives the row, the last gives the degree. Few families are full, and they are not meant to be.
+
+Here is P-S, matter and form: metals. Gold is the most valued and iron the least.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *pasa* gold | *pase* silver | *pasi* metal | *paso* copper | *pasu* iron |
+| **I** |  |  | *pisi* thickness |  |  |
+
+Three tests decide whether a row is good:
+
+- **Three and a guess.** Someone who knows three words can guess the fourth.
+- **One kind.** All the words name the same sort of thing.
+- **Honest degrees.** The order from A to U is one a stranger would accept.
+
+## Keys
+
+In some families the first vowel is a key that works across the whole group.
+
+| Key | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **matter** | hard | soft or thick | liquid | loose | light |
+| **body** | head | arm and chest | trunk | leg | foot |
+| **clothes** | head | arm and chest | trunk | hip and leg | foot |
+| **family** | grandparents | parents | siblings | children | grandchildren |
+| **vehicles** | air | fixed line | road | water | where they stop |
+| **instruments** | woodwinds | brass | percussion | keyboards | strings |
+
+So *besa*, shoulder, predicts *bosa*, hip; *besi*, elbow, predicts *bosi*, knee.
+
+## R and its helper
+
+No word can start with R, so the family of life starts with *pr*: *prase* bread, *prido* cat, *preli* flower. The P is only a sound. In the tables, *prase* is R-S.

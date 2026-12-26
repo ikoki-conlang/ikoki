@@ -1,0 +1,64 @@
+# 05. Structure: system architecture
+
+_Version 0.041a_
+
+## Overview
+
+Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a word says which layer it belongs to.
+
+## The layers
+
+| Layer | Shape | What it does | Words |
+|---|---|---|---|
+| Particles | CV, CCV, CVC | grammar | 151 |
+| Actions and relations | VCV, VCCV | what happens, and where things stand | 469 |
+| Abstract verbs | aiCV, VCia | actions you cannot see | 144 |
+| Qualities with an opposite | VCVCV | what things are like | 1,186 |
+| Names | CVCV | things, people, places | 3,279 |
+| Longer words | root and ending, and others | what is more specific | 958 |
+| Compounds | two or more words | series such as months and trees | 378 |
+
+## How a two-syllable word is built
+
+Take *padi*, stone.
+
+| Part | Letter | Says |
+|---|---|---|
+| first consonant | P | the subject: matter |
+| first vowel | A | the row: here, what is hard |
+| second consonant | D | the part of the subject: place, the ground |
+| last vowel | I | the degree: the center of the row |
+
+Its row runs *pada* mountain, *pade* boulder, *padi* stone, *pado* gravel, *padu* sand.
+
+## How a quality is built
+
+Take *amiru*, happy.
+
+- The two consonants, M and R, are the subject: feeling and life.
+- The outer vowels tell the side: *a…u* is one side, *u…a* is the other.
+- The middle vowel tells the degree.
+
+Ten words come from one pair of consonants:
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **a…u** | *amaru* | *ameru* | *amiru* | *amoru* | *amuru* |
+| | extremely happy | very happy | happy | a little happy | barely happy |
+| **u…a** | *urama* | *urema* | *urima* | *uroma* | *uruma* |
+| | extremely sad | very sad | sad | a little sad | barely sad |
+
+A trick to remember the sides: on the positive side the consonants follow the alphabet (*amiru*, M before R), and on the other side they run against it (*urima*).
+
+Pairs without degrees use only the I: *arivu* alive, *uvira* dead.
+
+## How a longer word is built
+
+A root and an ending: *geri*, music, plus *-vi*, action, is *gerivi*, to play. See [the nominal lexicon](10-lexicon-nominal.md).
+
+## Structural principles
+
+- **A row gathers things of one kind.** What has an opposite goes to the mirror.
+- **A common word is never longer than a rare one** of the same family.
+- **A full family is not squeezed.** A new pair of consonants opens instead.
+- **The form shows the class.** Listeners can tell a particle from an action from a thing before they know the word.

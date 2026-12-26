@@ -1,0 +1,235 @@
+# 13. D: place
+
+_Version 0.041a_
+
+[Back to the ontological system](../docs/09-ontological-system.md)
+
+## In grammar
+
+### D, pointing
+
+| *da* | *de* | *di* | *do* | *du* |
+|---|---|---|---|---|
+| this | that (near you) | it | that | that one far away |
+
+### DR, existence
+
+| *dra* | *dre* | *dri* | *dro* | *dru* |
+|---|---|---|---|---|
+| in fact | in part | possible | unreal (would) | illusory |
+
+## Actions and relations
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *ada* here | *ade* to come | *adi* to arrive | *ado* next | *adu* to bring |
+| **E** | *eda* to go | *ede* there (near you) | *edi* to look for | *edo* to follow | *edu* to call |
+| **I** | *ida* to depart | *ide* to hand over | *idi* in that place | *ido* to chase | *idu* to find |
+| **O** |  | *ode* to guide | *odi* to flee | *odo* there | *odu* to get together |
+| **U** | *uda* to take (away) | *ude* to dismiss | *udi* to lose (something) | *udo* to say goodbye | *udu* far over there |
+
+## Abstract verbs
+
+| Word | Meaning | Backwards | Meaning |
+|---|---|---|---|
+| *aida* | to belong | *adia* | to have no place |
+| *aide* | to occupy | *edia* | to vacate |
+| *aido* | to accompany | *odia* | to abandon |
+| *aidi* | to reach | *idia* | to fall short of |
+| *aidu* | to attract | *udia* | to repel |
+
+## D-P: Shops and work: where people buy, make and eat
+
+Place and matter.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *dapa* shopping mall | *dape* supermarket | *dapi* market | *dapo* store | *dapu* kiosk |
+| **E** | *depa* power plant | *depe* factory | *depi* workplace | *depo* workshop |  |
+| **I** | *dipa* pharmacy | *dipe* bakery |  | *dipo* pastry shop | *dipu* butcher shop |
+| **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* bar |
+
+**Longer words:** *dapisi* establishment, *dapusi* stand, *dipebi* baker, *dipobi* pastry chef, *dipubi* butcher.
+
+## D-K: School: the places
+
+Place and knowledge.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *daka* university | *dake* college | *daki* school | *dako* kindergarten | *daku* daycare |
+| **I** | *dika* campus | *dike* auditorium | *diki* laboratory | *diko* studio | *diku* booth |
+
+**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakihi* enrollment, *dakiva* school dropout.
+
+## D-B: City and territory
+
+Place and person.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *daba* world | *dabe* continent | *dabi* territory |  | *dabu* island |
+| **E** | *deba* country |  | *debi* state |  |  |
+| **I** | *diba* capital |  | *dibi* city | *dibo* town | *dibu* neighborhood |
+| **O** | *doba* park |  |  | *dobo* square |  |
+| **U** | *duba* block | *dube* plot of land | *dubi* backyard | *dubo* corner | *dubu* parking space |
+
+**Longer words:** *dabuda* archipelago, *dibidu* outskirts, *dibudu* slum, *dubuvi* to park.
+
+## D-M: Homes and lodging
+
+Place and feeling.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *dama* palace | *dame* castle | *dami* residence | *damo* apartment | *damu* hut |
+| **E** | *dema* hotel | *deme* inn | *demi* lodging | *demo* shelter | *demu* shack |
+| **O** | *doma* hall |  | *domi* chamber | *domo* room | *domu* bathroom |
+
+**Longer words:** *damosi* condominium.
+
+## D-G: Sports venues
+
+Place and rhythm.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *daga* stadium | *dage* gymnasium | *dagi* court | *dago* gym | *dagu* swimming pool |
+| **I** |  |  | *digi* degree of gratitude |  |  |
+
+## D-V: Roads
+
+Place and making.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *dava* highway | *dave* avenue | *davi* way | *davo* street | *davu* alley |
+| **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
+
+**Longer words:** *divuvi* to block.
+
+## D-R: Nature
+
+Place and life.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *dara* universe | *dare* sun | *dari* sky | *daro* moon |  |
+| **I** | *dira* forest | *dire* tree | *diri* nature | *diro* branch | *diru* leaf |
+| **U** | *dura* sea | *dure* river | *duri* lake | *duro* stream | *duru* puddle |
+
+**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *dirari* wolf, *direbi* druid, *direra* oak, *direri* orchid, *dirihi* landscape, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara.
+
+## D-S: Parts of the house
+
+Place and form.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *dasa* roof | *dase* ceiling | *dasi* wall |  | *dasu* floor |
+| **E** | *desa* tower | *dese* attic | *desi* floor | *deso* mezzanine | *desu* basement |
+| **I** | *disa* building |  | *disi* house |  |  |
+| **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
+| **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
+
+**Longer words:** *dasasu* eaves, *dasiru* gecko, *dasudi* flooring, *dasuse* rug, *dasusi* broom, *dasuvi* to sweep, *disibi* butler, *disiri* sparrow, *disiru* snail, *disisi* piece of furniture, *dosasa* mattress, *dosase* bed sheet, *dosasi* blanket, *dosasu* pillow, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony, *dusisa* gate, *dusisu* hinge, *dusosa* stained glass, *dusoso* skylight.
+
+## D-H: Public buildings: who makes the law, governs, protects and serves
+
+Place and speech.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *daha* senate | *dahe* chamber | *dahi* assembly |  |  |
+| **E** | *deha* ministry | *dehe* secretariat | *dehi* institution | *deho* department | *dehu* agency |
+| **I** | *diha* barracks | *dihe* police station | *dihi* station |  | *dihu* cell |
+| **U** | *duha* bank | *duhe* notary's office |  |  | *duhu* counter |
+
+**Longer words:** *dehabi* minister, *dehisi* institute.
+
+## D-N: Opposites, without degree
+
+Place and quantity.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *dini* completeness |  |  |
+
+## D-D: Parts of a building
+
+Place and place.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *dade* slab |  | *dado* pillar | *dadu* rebar |
+| **E** | *deda* finishing work |  | *dedi* cladding | *dedo* plaster | *dedu* mortar |
+| **I** | *dida* water tank | *dide* gutter | *didi* plumbing | *dido* pipe | *didu* sewer |
+| **O** | *doda* construction | *dode* renovation | *dodi* construction site |  | *dodu* demolition |
+
+**Longer words:** *dedivi* to clad, *dodevi* to renovate, *doduvi* to demolish.
+
+## D-L: Position in space
+
+Place and links.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *dala* top | *dale* surface | *dali* middle | *dalo* base | *dalu* bottom |
+| **E** | *dela* distance |  | *deli* position | *delo* vicinity |  |
+| **I** | *dila* environment | *dile* area | *dili* place | *dilo* corner | *dilu* exact point |
+| **O** | *dola* front |  | *doli* side |  | *dolu* back |
+
+**Longer words:** *dilihi* coordinate, *dilivi* to locate, *doliri* crab.
+
+## D-X: Farm
+
+Place and side.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *daxa* ranch | *daxe* farm | *daxi* rural property | *daxo* small farm | *daxu* crop field |
+| **I** | *dixa* pasture | *dixe* corral | *dixi* stable | *dixo* pigsty | *dixu* chicken coop |
+| **O** | *doxa* silo | *doxe* barn |  |  |  |
+
+**Longer words:** *daxabi* gaucho.
+
+## D-Y: Disasters
+
+Place and depth.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *daya* earthquake | *daye* fire | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
+| **E** | *deya* rescue | *deye* aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
+| **I** |  |  | *diyi* stability |  |  |
+
+**Longer words:** *deyavi* to rescue, *deyidi* emergency room.
+
+## D-Z: Opposites, things and events
+
+Place and height.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *dizi* destiny of the soul |  |  |
+
+## Opposites with D
+
+| Word | Meaning | Backwards | Meaning |
+|---|---|---|---|
+| *adiku* | polite | *ukida* | rude |
+| *adigu* | grateful | *ugida* | ungrateful |
+| *adisu* | clean | *usida* | dirty |
+| *adiyu* | stable | *uyida* | unstable |
+| *aditu* | hot | *utida* | cold |
+| *adimu* | comfortable | *umida* | uncomfortable |
+| *adilu* | near | *ulida* | far |
+| *adifu* | available | *ufida* | unavailable |
+| *adipu* | public | *upida* | private |
+| *adihu* | present (in a place) | *uhida* | absent |
+| *adixu* | whole | *uxida* | broken |
+| *adinu* | complete | *unida* | incomplete |
+| *adizu* | paradise | *uzida* | hell |
+| *adivu* | controlled | *uvida* | uncontrolled |
+| *abidu* | young | *udiba* | elderly |
+| *adiru* | capable | *urida* | incapable |

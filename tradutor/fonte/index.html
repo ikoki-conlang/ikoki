@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="espera"><head><script>setTimeout(()=>document.documentElement.classList.remove("espera"),5000)</script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ikoki</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1000 1000%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x2=%220%22 y2=%221%22%3E%3Cstop stop-color=%22%23553069%22/%3E%3Cstop offset=%221%22 stop-color=%22%23321545%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%221000%22 height=%221000%22 rx=%22230.0%22 fill=%22url%28%23g%29%22/%3E%3Cg transform=%22translate%28500.0 760.8695652173913%29 scale%280.7453416149068323%29%22%3E%3Cpath d=%22M-793 0V-700H-661V-314L-490 -500H-333L-522 -289L-318 0H-473L-606 -194L-661 -134V0Z%22 fill=%22%23fff%22 transform=%22translate%28310 0%29%22/%3E%3Cpath d=%22M793 0V-700H661V-314L490 -500H333L522 -289L318 0H473L606 -194L661 -134V0Z%22 fill=%22%23fff%22 transform=%22translate%28-310 0%29%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="claude:search" content="Tradutor entre o inglês ou o português e o Ikoki, uma língua construída, com dicionário, jogos, textos bilíngues e um caderno de correções e a lista BIP39 de 2.048 palavras com as traduções. A pessoa digita uma frase, vê a tradução com as vogais coloridas, a leitura em voz alta e o sentido palavra por palavra, e corrige o resultado. Também: conlang translator, dictionary, parallel texts.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Piazzolla:opsz,wght@8..30,500;8..30,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191020);--ink:light-dark(#241330,#f3ecf6);--soft:light-dark(#6b5a76,#b7a6c1);--line:light-dark(#ddd3e2,#43324e);--tint:light-dark(#f5eff8,#261a30);--deep:#321545;--deep2:#45235b;--btn:light-dark(#5a2a78,#d9b8f2);--btnink:light-dark(#fff,#241330);
+--va:light-dark(#c3262f,#ff8a86);--ve:light-dark(#8a6200,#ffd95a);--vi:light-dark(#1d7a3c,#7be09a);--vo:light-dark(#1763b8,#7cc0ff);--vu:light-dark(#7a35bd,#cfa6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.dark{color-scheme:dark;background:var(--deep);color:#fff;--soft:#cdb9d9;--line:#65437c}
+.lg{font-family:Piazzolla,Georgia,serif;font-weight:500}.lg i{font-style:normal}
+i.a{color:var(--va)}i.e{color:var(--ve)}i.i{color:var(--vi)}i.o{color:var(--vo)}i.u{color:var(--vu)}
+@media(max-width:640px){body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}header nav{position:fixed;z-index:5;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);overflow:visible}header nav a,header nav a:first-child{flex:1 1 auto;margin:0;padding:18px 2px 0;height:58px;text-align:center;font-size:13px;border-bottom:0;border-top:3px solid transparent}header nav a[aria-current]{border-color:var(--btn)}}
+.w{max-width:980px;margin:auto;padding-inline:16px}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;border:1px solid var(--line);background:none;border-radius:8px;padding:8px 16px;cursor:pointer}
+button.p{background:var(--btn);color:var(--btnink);border-color:transparent;font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--vo);outline-offset:2px}
+input,select,textarea{width:100%;font-size:17px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.s{color:var(--soft);font-size:14px}
+h1{font:600 22px/1.1 Piazzolla,serif;margin:0}#nome svg{display:block;height:27px;width:auto}h2{font:600 24px/1.15 Piazzolla,serif;margin:0 0 12px}h3{font-size:16px;margin:0 0 6px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.espera body{visibility:hidden}
+html[lang=en] #res:empty::before{content:"The translation appears here."!important}
+</style></head><body>
+<style>
+@media(max-width:640px){header nav a.so-pc{display:none}}@media(min-width:641px){.so-cel{display:none}}
+header .w{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:12px 0}
+header p{margin:0;flex:1}#idioma{width:auto;font-size:15px;padding:6px 8px}@media(max-width:640px){header .w{column-gap:12px}#info{font-size:12.5px;line-height:1.25;text-wrap:balance}}
+nav{display:flex;width:100%;overflow-x:auto}
+nav a{padding:10px 14px;color:var(--soft);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap;min-height:44px}
+nav a:first-child{margin-left:-14px}
+nav a[aria-current]{color:var(--ink);font-weight:600;border-color:var(--btn)}
+</style>
+<header><div class="w"><h1 id="nome" aria-label="Ikoki"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1060 -760 2120 790" aria-hidden="true"><path d="M2 12Q-75 12 -134 -22Q-194 -55 -227 -114Q-261 -173 -261 -250Q-261 -327 -228 -386Q-195 -445 -135 -478Q-76 -512 -1 -512Q76 -512 135 -478Q194 -445 228 -386Q261 -327 261 -250Q261 -173 228 -114Q195 -55 136 -22Q77 12 2 12ZM2 -110Q38 -110 66 -128Q94 -146 110 -177Q126 -209 126 -250Q126 -291 110 -323Q94 -354 65 -372Q36 -390 0 -390Q-37 -390 -65 -372Q-94 -354 -110 -323Q-126 -291 -126 -250Q-126 -209 -110 -177Q-93 -146 -64 -128Q-36 -110 2 -110Z" fill="var(--vo)"/><path d="M-793 0V-700H-661V-314L-490 -500H-333L-522 -289L-318 0H-473L-606 -194L-661 -134V0Z" fill="currentColor"/><path d="M793 0V-700H661V-314L490 -500H333L522 -289L318 0H473L606 -194L661 -134V0Z" fill="currentColor"/><path d="M-1040 0V-500H-908V0ZM-974 -581Q-1004 -581 -1027 -604Q-1050 -626 -1050 -657Q-1050 -688 -1027 -710Q-1004 -733 -974 -733Q-943 -733 -920 -710Q-898 -688 -898 -657Q-898 -626 -920 -604Q-943 -581 -974 -581Z" fill="var(--vi)"/><path d="M1040 0V-500H908V0ZM974 -581Q1004 -581 1027 -604Q1050 -626 1050 -657Q1050 -688 1027 -710Q1004 -733 974 -733Q943 -733 920 -710Q898 -688 898 -657Q898 -626 920 -604Q943 -581 974 -581Z" fill="var(--vi)"/></svg></h1><p class="s" id="info">Carregando o dicionário…</p><select id="idioma" aria-label="Idioma da página"><option value="en" lang="en">English</option><option value="pt" lang="pt-BR">Português</option></select>
+<nav><a href="#traduzir">Traduzir</a><a href="#dicionario">Dicionário</a><a href="#estudar">Estudar</a><a href="#jogos">Jogos</a><a href="#textos">Textos</a><a href="#bitcoin" class="so-pc">2.048</a><a href="#caderno">Caderno</a></nav></div></header>
+
+<main id="v-traduzir">
+<style>
+#de{border:0;border-radius:0;padding:14px 0;font-size:22px;line-height:1.4;min-height:130px;resize:vertical;background:none;display:block}
+#de:focus-visible{outline:0}
+.dir{padding-top:18px}.dir b{font-weight:600}
+.dir button{padding:6px 14px}
+#out{min-height:230px;padding-block:24px 28px}
+#res{font-size:clamp(25px,5.6vw,38px);line-height:1.28;margin:4px 0 8px;white-space:pre-wrap;overflow-wrap:anywhere}
+#res.pt{font-family:Figtree;font-size:clamp(20px,4.4vw,28px)}
+#res:empty::before{content:"A tradução aparece aqui.";color:var(--soft);font:400 18px Figtree}
+#fix{background:var(--deep2);border-color:var(--line);font-size:20px;min-height:110px}
+.gl{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0}
+.gl button{text-align:left;padding:6px 11px;line-height:1.25;border-color:var(--line);max-width:100%}
+.gl span{display:block;font-size:14px;color:var(--soft)}
+.gl .no{border-style:dashed;border-color:#ff8a86}
+.sent{flex-basis:100%;height:0}
+.dark button.p{background:#ffd95a;color:#2a1237}
+.dark #fix{color:#fff}
+.two{display:grid;gap:28px;padding-block:28px 56px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.pair{padding:12px 0;border-top:1px solid var(--line)}.pair .lg{font-size:19px;line-height:1.35}.pair p{margin:0}
+.pair button.lg{all:unset;cursor:pointer}
+#falta{margin-top:18px;padding:14px;background:var(--deep2);border-radius:8px}#falta p{margin:0 0 8px}
+</style>
+<div class="w dir"><div class="row"><b id="d1">Português</b><button id="troca" aria-label="Trocar o sentido da tradução">⇄ trocar</button><b id="d2">Ikoki</b></div>
+<label class="s" for="de" hidden>Texto para traduzir</label>
+<textarea id="de" placeholder="Escreva ou cole um texto" spellcheck="false"></textarea>
+<div class="row" style="padding-bottom:18px"><button class="p" id="ir">Traduzir</button><button id="parar" hidden>Parar</button><button id="limpa">Limpar</button><span class="s" id="est" role="status"></span></div></div>
+<section class="dark"><div class="w" id="out"><p class="s" id="orig" style="margin:0"></p><div id="res" class="lg"></div><p class="s" id="lei" style="margin:0"></p>
+<div class="gl" id="gl"></div><div id="falta" hidden></div>
+<div id="ed" hidden style="margin-top:18px"><label class="s" for="fix">Corrija a tradução. Ela passa a valer nas próximas.</label><textarea id="fix" spellcheck="false"></textarea><label class="s" for="nota">Por quê? (opcional)</label><input id="nota" style="background:var(--deep2)"><div class="row" style="margin-top:10px"><button class="p" id="salva">Salvar correção</button><button id="cancela">Cancelar</button></div></div>
+<div class="row" id="acoes" style="margin-top:18px" hidden><button id="copia">Copiar</button><button id="corrige">Corrigir</button></div></div></section>
+<div class="w two"><section><h2>Palavras que ajudam</h2><div id="ajuda"></div></section><section><h2>Já traduzido antes</h2><div id="mem"></div></section></div>
+</main>
+
+<main id="v-dicionario" class="w" hidden>
+<style>
+#v-dicionario.w{max-width:1200px}.duas{display:grid;gap:36px}#lado{display:none}
+body.larga header .w{max-width:1200px}
+@media(min-width:960px){#v-dicionario .fil{grid-template-columns:2fr 1fr 1fr}#v-dicionario .fil>:first-child{grid-column:auto!important}.duas{grid-template-columns:minmax(0,1fr) 400px;align-items:start}#lado{display:block;position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;border-radius:14px;background:var(--deep);padding:24px}}
+.dw{font-size:44px;line-height:1.05}.dd p{margin:6px 0}.dd .mir{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.dd .lk{padding:4px 12px}.dd .ps{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.dd .ps button{padding:5px 11px;text-align:left;line-height:1.25}.dd .ps span{display:block}.dd .ps .s{font-size:13px}
+.en[aria-current]{background:var(--tint);box-shadow:-8px 0 0 var(--tint),8px 0 0 var(--tint)}
+#v-estudar,#v-jogos,#v-dicionario,#v-textos,#v-bitcoin,#v-caderno{padding-block:24px 64px}
+.fil{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:8px}
+#v-dicionario .fil>:first-child{grid-column:1/-1}
+.en{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 16px;padding:11px 0;border-top:1px solid var(--line);cursor:pointer;align-items:baseline}
+.en:focus-visible{outline:3px solid var(--vo)}.en .lg{font-size:21px;line-height:1.2}
+.en small{display:block;color:var(--soft);font-size:13px}
+</style>
+<h2>Dicionário</h2><div class="fil"><div><label class="s" for="busca">Procurar em português ou Ikoki</label><input id="busca" type="search" placeholder="casa, disi, abrir…"></div><div><label class="s" for="grupo">Assunto</label><select id="grupo"></select></div><div><label class="s" for="ordem">Ordem</label><select id="ordem"><option value="">Por assunto</option><option value="pt">Português, A a Z</option><option value="lg">Ikoki, A a Z</option><option value="uso">Mais usadas nos textos</option></select></div></div>
+<div class="duas"><div><p class="s so-cel" style="margin:0"><a href="#bitcoin" style="color:inherit;display:inline-block;padding:10px 0">Ver as 2.048 palavras do Bitcoin</a></p><p class="s" id="cont"></p><div id="lista"></div><button id="mais" hidden>Mostrar mais</button></div><aside id="lado" class="dark" aria-label="Ficha da palavra"><p class="s" style="margin:0">Escolha uma palavra para ver a ficha dela.</p></aside></div></main>
+
+<main id="v-estudar" class="w" hidden>
+<style>
+#v-estudar h3.lg{font-size:22px;margin:22px 0 8px}
+.fila{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+@media(min-width:640px){.fila{grid-template-columns:repeat(5,1fr)}}
+.fila button{padding:8px 10px;text-align:left;line-height:1.25;overflow-wrap:anywhere}.fila .lg{display:block;font-size:20px}.fila .s{display:block;font-size:13px}
+.fila [data-c="1"],.fila [data-c="2"]{border-color:var(--ve)}.fila [data-c="3"]{border-color:var(--vi)}
+#medida{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 4px}#medida b{display:block;height:100%;background:var(--vi)}
+#perg{font-size:clamp(28px,8vw,42px);line-height:1.15;margin:18px 0 4px;overflow-wrap:anywhere}
+.ops{display:grid;gap:10px;margin-top:18px}@media(min-width:560px){.ops{grid-template-columns:1fr 1fr}}
+.ops button{min-height:56px;text-align:left;font-size:18px}.ops .lg{font-size:23px}
+.ops .bom{background:#1d7a3c;color:#fff;border-color:transparent}.ops .bom i{color:#fff}.ops .mau{background:#a3202a;color:#fff;border-color:transparent}.ops .mau i{color:#fff}.ops button:disabled{opacity:1}
+.ops.junto{grid-template-columns:1fr 1fr;gap:8px}.ops.junto button{min-height:48px;font-size:16px;padding:6px 12px;line-height:1.2}
+.vagas{display:grid;gap:2px;margin-top:8px}.vagas div{display:grid;grid-template-columns:5em 1fr;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:44px}.vagas .lg{font-size:22px}
+.par{display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px}.par.cab{font-weight:600;margin-bottom:8px}.par.cab span:first-child{text-align:right}
+.par .m{display:grid;place-items:center;background:#3a1550;color:#fff;font-size:25px}
+.par button{border:0;border-radius:0;padding:7px 10px;min-height:60px;line-height:1.2;overflow-wrap:break-word}.par .t{justify-self:end;text-align:right;background:#2a5bd0;color:#fff;border-radius:8px 0 0 8px}.par .f{text-align:left;background:#ffcf3f;color:#25102f;border-radius:0 8px 8px 0}
+.par button b{display:block;font-size:21px}.par button span,.par button i{display:block;font-size:14px}.par button i{font-size:13px}.par [data-c="3"] b::after{content:" ✓";font-family:Figtree}
+#dito{min-height:28px;margin:16px 0 10px}
+</style>
+<div id="ecasa"><h2>Estudar</h2><div class="fil"><div><label class="s" for="efam">O que estudar</label><select id="efam"></select></div><div><label class="s" for="emodo">Como responder</label><select id="emodo"><option value="">Escolhendo</option><option value="1">Escrevendo</option></select></div></div>
+<div id="medida" aria-hidden="true"><b></b></div><p class="s" id="esab" style="margin:0 0 12px"></p><button class="p" id="evai">Praticar</button><div id="egrade"></div></div>
+<div id="ejogo" hidden><div class="row"><p class="s" id="econta" style="flex:1;margin:0"></p><button id="esai">Sair</button></div><p class="s" id="eped" style="margin:18px 0 0"></p><div id="perg"></div><div id="eresp"></div><p id="dito" role="status"></p><button class="p" id="eprox" hidden>Continuar</button></div></main>
+
+<main id="v-jogos" class="w" hidden>
+<style>
+#v-jogos{max-width:680px}
+.jg{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;width:100%;padding:18px 0;border-top:1px solid var(--line);cursor:pointer;align-items:center}
+.jg:focus-visible{outline:3px solid var(--vo)}.jg b{font:600 21px/1.2 Piazzolla,serif}.jg .s{grid-column:1}.jg .am{grid-area:1/2/4/3;font-size:30px;line-height:1}
+.jg .re{font-size:14px;font-weight:600}
+#jped{font-size:clamp(22px,6vw,30px);line-height:1.25;margin:20px 0 14px;text-wrap:balance}
+#jped .lgp{font:600 1.35em/1 Piazzolla,serif;white-space:nowrap}#jped i{font-style:normal}#jped .lg{font-size:clamp(52px,17vw,84px);line-height:1;letter-spacing:.02em}#jped .vz{display:inline-block;width:.62em;border-bottom:4px solid var(--soft)}
+.linha{display:flex;flex-wrap:wrap;gap:8px;min-height:116px;align-content:flex-start;padding:12px;background:var(--tint);border-radius:10px}
+.pecas button{min-width:46px}.lados.dois{grid-template-columns:1fr 1fr}.linha.letras{gap:5px;min-height:76px}.linha.letras:empty::before{content:"Toque nas letras de baixo."!important}html[lang=en] .linha:empty::before{content:"Tap the words below."}html[lang=en] .linha.letras:empty::before{content:"Tap the letters below."!important}.linha.letras button{min-width:44px;font-size:27px;padding:6px}
+.linha:empty::before{content:"Toque nas palavras de baixo.";color:var(--soft)}
+.pecas{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px;min-height:52px}
+.linha button,.pecas button{font:500 22px/1.1 Piazzolla,serif;padding:8px 14px;min-height:48px;background:var(--bg)}
+.pecas button:disabled{opacity:.18}.linha .fora{outline:3px solid #c3262f}
+.linha button{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}.linha .voa{position:fixed;z-index:9;margin:0;box-shadow:0 8px 22px #0005;pointer-events:none}.linha .vaga{opacity:.25}
+.mem{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:8px}
+.mem button{height:clamp(56px,calc((100dvh - 350px)/var(--l)),84px);padding:4px;display:grid;place-items:center;text-align:center;font-size:clamp(13px,3.7vw,16px);line-height:1.15;overflow-wrap:anywhere}.mem .lg{font-size:clamp(18px,5.6vw,25px)}
+.mem .verso{background:var(--btn);border-color:transparent;box-shadow:inset 0 0 0 5px var(--btn),inset 0 0 0 6px #ffffff40}.mem .aberta{border:2px solid var(--vo)}.mem .mau{border:2px solid #c3262f}.mem .bom{background:var(--tint);border:2px solid #1d7a3c}
+.lados{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:18px}.lados button{padding:6px 4px;font-size:14px;line-height:1.2;min-height:48px}.lados [aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:transparent}
+.ops.um{grid-template-columns:1fr;margin-top:8px}.ops.um button{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;align-content:center}
+.linha i,.pecas i,.vog i,.tec i{font-style:normal}.vog{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.vog button{font:600 32px/1 Piazzolla,serif;min-height:68px;padding:4px}
+.vog .bom,.tab .bom{background:#1d7a3c;color:#fff;border-color:transparent}.vog .bom i{color:#fff}.vog .mau{background:#a3202a;color:#fff;border-color:transparent}.vog .mau i{color:#fff}.vog button:disabled{opacity:1}
+.eixo{display:flex;justify-content:space-between;margin:6px 2px 0}
+.fr{display:grid;grid-template-columns:5.5em 1fr;gap:12px;padding:8px 10px;border-bottom:1px solid var(--line);align-items:baseline}.fr .lg{font-size:21px}.fr.eu{background:var(--tint);border-radius:8px}
+.tab{display:grid;gap:7px;margin:16px 0}.tab>div{display:grid;grid-template-columns:repeat(4,52px) minmax(0,1fr);gap:7px;align-items:center}
+.tab b{display:grid;place-items:center;height:52px;border:1px solid var(--line);border-radius:8px;font:600 26px/1 Piazzolla,serif;position:relative}
+.tab .quase{background:#ffd95a;color:#2a1237;border-color:transparent}.tab .nao{background:var(--line)}.tab b small{position:absolute;right:4px;top:3px;font:700 15px/1 Figtree}
+.tab .fim,.tec .fim{text-decoration:line-through;text-decoration-thickness:2px;color:var(--soft)}
+#v-jogos .tab i,#v-jogos .s i{font-style:normal;font-weight:700}
+@media(max-width:640px){.tab{gap:5px;margin:8px 0 10px}.tab>div{grid-template-columns:repeat(4,48px) minmax(0,1fr);gap:5px}.tab b{height:clamp(32px,5.4vh,48px);font-size:23px}.tab b small{font-size:12px;top:2px;right:3px}.tab .s{font-size:13px;line-height:1.15}#v-jogos .tec{gap:5px}#v-jogos .tec button{min-height:clamp(38px,5.6vh,46px)}#v-jogos{padding-top:12px}}
+.tab .s{padding-left:6px;line-height:1.25;overflow:hidden}
+.tec{display:grid;gap:6px;max-width:460px}.tec div{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:5px}.tec button{padding:0;min-height:46px;font:600 19px/1 Piazzolla,serif}.tec .t{font:600 15px/1 Figtree}
+.tec .bom{background:#1d7a3c;color:#fff}.tec .quase{background:#ffd95a;color:#2a1237}.tec .nao{background:var(--line);color:var(--soft)}
+#jdito{margin:14px 0 12px;min-height:28px}
+@media(max-width:360px){.tab>div{grid-template-columns:repeat(4,46px) minmax(0,1fr)}}
+</style>
+<div id="jcasa"><h2>Jogos</h2><p class="s" id="jdias" style="margin:0 0 12px"></p><label class="s" for="jniv">Palavras</label><select id="jniv" style="margin-bottom:20px"><option value="">As mais comuns</option><option value="1">O dicionário todo</option><option value="2">Só as que eu errei</option></select><div id="jlista"></div></div>
+<div id="jogo" hidden><div class="row"><p class="s" id="jconta" style="flex:1;margin:0"></p><button id="jsai">Sair</button></div><div id="jped"></div><div id="jarea"></div><p id="jdito" role="status"></p><div class="row" id="jfim"></div></div></main>
+
+<main id="v-textos" class="w" hidden>
+<style>#txt .pair{display:grid;gap:4px 28px}@media(min-width:760px){#txt .pair{grid-template-columns:1fr 1fr}}#txt u{text-decoration:none;cursor:pointer}#txt u:hover{text-decoration:underline}</style>
+<h2>Textos</h2><label class="s" for="qual">Escolha um texto. Toque em uma palavra para ver o sentido.</label><select id="qual"></select><div id="txt" style="margin-top:16px"></div><p class="s" style="max-width:62ch;margin:32px 0 0;padding-top:14px;border-top:1px solid var(--line)">O Ikoki, com suas palavras e regras, é de domínio público: use, mude e distribua à vontade.</p></main>
+
+<main id="v-bitcoin" class="w" hidden>
+<style>#bar{display:flex;height:44px;border-radius:8px;overflow:hidden;margin:14px 0 6px}#bar b{display:grid;place-items:center;color:#fff;font-size:15px}
+#v-bitcoin .en{grid-template-columns:minmax(0,7.5em) minmax(0,1fr)}</style>
+<h2>As 2.048 palavras do Bitcoin</h2><p style="max-width:62ch;margin:0">A lista em inglês que forma as frases de recuperação das carteiras (BIP39), com uma tradução única para cada palavra. Nenhuma se repete.</p>
+<div id="bar" aria-hidden="true"></div><p class="s" id="bres" style="margin:0 0 14px"></p>
+<div class="fil"><div><label class="s" for="bq">Procurar</label><input id="bq" type="search" placeholder="moon, daro, lua…"></div><div><label class="s" for="bk">Mostrar</label><select id="bk"><option value="">Todas</option><option value="tem">Já tem palavra</option><option value="expr">Sai com duas ou três palavras</option><option value="nova">Sugestão de palavra nova</option><option value="falta">Ainda falta</option></select></div></div>
+<p class="s" id="bc"></p><div id="bl"></div><button id="bm" hidden>Mostrar mais</button>
+<p class="s" style="margin-top:20px">É um exercício de vocabulário. Nunca digite aqui, nem em página alguma, a frase de uma carteira de verdade.</p></main>
+
+<main id="v-caderno" class="w" hidden>
+<h2>Caderno</h2><p id="cadp" style="max-width:62ch;margin-top:0">O que entra aqui espera a próxima atualização da língua: correções suas, palavras que faltam e ideias. As correções já valem na próxima tradução.</p>
+<label class="s" for="ideia">Anotar uma ideia ou uma palavra que falta</label><textarea id="ideia" rows="2"></textarea><div class="row" style="margin:10px 0 24px"><button class="p" id="anota">Anotar</button><span class="s" id="est2" role="status"></span></div><div id="cad"></div><button id="envia" hidden>Compartilhar o caderno</button></main>
+
+<style>dialog{border:0;border-radius:14px;padding:0;width:min(520px,calc(100vw - 24px));max-height:85vh;background:var(--deep);color:#fff}dialog::backdrop{background:#14061eb3}
+dialog>div{padding:22px}</style>
+<dialog id="dlg" class="dark" aria-label="Ficha da palavra"><div><div id="fic"></div><div class="row" style="position:sticky;bottom:0;margin:18px -22px -22px;padding:12px 22px;background:var(--deep);border-top:1px solid var(--line)"><button id="fecha" style="flex:1">Fechar</button></div></div></dialog>
+<script id="dados" type="application/json"></script>
+<script src="motor.js"></script>
+<script src="motor_en.js"></script>
+<script src="idioma.js"></script>
+<script src="tela.js"></script>
+</body></html>

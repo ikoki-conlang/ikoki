@@ -1,0 +1,65 @@
+# 03. The vowel axis
+
+_Version 0.041a_
+
+## Definition
+
+The five vowels form one scale, from the most to the least:
+
+| A | E | I | O | U |
+|---|---|---|---|---|
+| the most | one step below | the center | one step below the center | the least |
+
+## What the scale measures
+
+The same order covers any quantity. A goes with the larger, brighter, higher, stronger and later side.
+
+| Measures | A | E | I | O | U |
+|---|---|---|---|---|---|
+| duration | *tuna* hour | *tune* minute | *tuni* moment | *tuno* instant | *tunu* second |
+| frequency | *kla* always | *kle* often | *kli* sometimes | *klo* rarely | *klu* never |
+| quantity | *na* all | *ne* many | *ni* some | *no* few | *nu* no |
+| certainty | *ha* yes | *he* I think so | *hi* maybe | *ho* I think not | *hu* no |
+| size | *pada* mountain | *pade* boulder | *padi* stone | *pado* gravel | *padu* sand |
+| feeling | *gla* to love | *gle* to like | *gli* to be indifferent to | *glo* to dislike | *glu* to hate |
+
+## Properties
+
+### It never jumps
+
+Each vowel is one step from the next. If a family has no honest word for a step, the place stays empty.
+
+### The center is the general name
+
+I is the plain word: the general name of the group or its most typical case. *Pasi*, metal, is the center of gold, silver, copper and iron.
+
+### U is the least, not the opposite
+
+This is the rule most often missed. *Amuru* is barely happy. Sad is *urima*, the mirror of *amiru*. The vowel measures, and the mirror turns.
+
+In grammar words of one syllable, where there is no room for a mirror, the ends of the scale do oppose each other: *kla*, always, and *klu*, never.
+
+## Where the scale sits
+
+| Kind of word | Vowel that measures | Example |
+|---|---|---|
+| one syllable | the only one | *kla* … *klu* |
+| two syllables | the last | *tuna* … *tunu* |
+| quality with an opposite | the middle one | *amaru* … *amuru* |
+| root and ending | the ending | *-sa* large object, *-si* object, *-su* small object |
+
+In two-syllable words the first vowel has a job too. It separates the rows of a family, and in some families it is a key. In clothing, for example, it goes down the body: *vabi* hat, *vebi* glove, *vibi* clothes, *vobi* pants, *vubi* shoe.
+
+## The scale in full: two examples
+
+### Water, from a gush to a droplet
+
+| *pila* | *pile* | *pili* | *pilo* | *pilu* |
+|---|---|---|---|---|
+| gush | jet | water | drop | droplet |
+
+### Heat
+
+| *adatu* | *adetu* | *aditu* | *adotu* | *adutu* |
+|---|---|---|---|---|
+| extremely hot | very hot | hot | a little hot | barely hot |
