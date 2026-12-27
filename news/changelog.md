@@ -4,6 +4,21 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.044c (December 2026)
+
+A round of polish on the three languages of the translator, in both directions.
+
+- **English:** set phrases such as *Never mind*, *Hurry up* and *Happy New Year* get a real answer, and so do *the most beautiful*, *more than you*, *not anymore*, *I'm in love with you* and *She is pregnant*.
+- **From ikoki to English,** sentences read much more naturally: *It is important to sleep well*, *Where is my phone?*, *He doesn't know either*, *I usually get up early*.
+- **Portuguese:** *Eu vou se você for* keeps its *se*, *Ele nos ama* no longer turns into "he in loves", and *me diga isso*, *eu me chamo*, *foi feito pela minha mãe*, *tá*, *cê* and *tô* are understood.
+- **From ikoki to Portuguese,** *Não há ninguém em casa*, *Nós nos vemos amanhã* and *Ele também não sabe* now come out right.
+- **Spanish:** a second pass. Hours, days of the week, *mi hermano mayor*, *ellos son mis hermanos*, *juega al fútbol* and *cuando llegue* now come out as people say them.
+- *My parents* is now *bam beli* in the three languages, and names of languages work after more verbs, as in *I am learning Russian*.
+
+*Em português: polimento do inglês, do português e do espanhol, nos dois sentidos. Mais frases feitas, mais jeito de falar do dia a dia, e volta do ikoki bem mais natural.*
+
+*En español: pulido del inglés, del portugués y del español, en los dos sentidos. Más frases hechas, más habla cotidiana, y una vuelta del ikoki mucho más natural.*
+
 ## 0.044b (December 2026)
 
 A full review of the Spanish side.

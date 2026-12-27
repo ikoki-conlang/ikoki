@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md)*
 
-_Version 0.044b_
+_Version 0.044c_
 
 ## Where to go
 

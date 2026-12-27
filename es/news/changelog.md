@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.044c (diciembre de 2026)
+
+Una ronda de pulido en las tres lenguas del traductor, en los dos sentidos.
+
+- **Español:** segunda pasada. Entiende *nos amamos*, *se me rompió el auto*, *me rindo*, *tuve una pesadilla* y *estoy enamorado de ti*.
+- **Del ikoki al español,** las horas, los días de la semana, *mi hermano mayor*, *ellos son mis hermanos*, *juega al fútbol* y *cuando llegue* salen como habla la gente.
+- **Inglés:** las frases hechas como *Never mind* y *Hurry up* reciben una respuesta de verdad, y las frases que vuelven del ikoki son mucho más naturales.
+- **Portugués:** *Eu vou se você for* ya no pierde su *se*, y se entiende más habla cotidiana.
+- *Mis padres* es *bam beli* en las tres lenguas, y los nombres de las lenguas funcionan con más verbos, como en *Estoy aprendiendo ruso*.
+
 ## 0.044b (diciembre de 2026)
 
 Una revisión completa del lado español.

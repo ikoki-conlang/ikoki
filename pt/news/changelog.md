@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.044c (dezembro de 2026)
+
+Uma rodada de polimento nas três línguas do tradutor, nos dois sentidos.
+
+- **Português:** *Eu vou se você for* não perde mais o *se*, *Ele nos ama* não vira mais "ele em ama", e o tradutor entende *me diga isso*, *eu me chamo*, *foi feito pela minha mãe*, *tá*, *cê* e *tô*.
+- **Do ikoki para o português,** saem certas frases como *Não há ninguém em casa*, *Nós nos vemos amanhã* e *Ele também não sabe*.
+- **Inglês:** frases feitas como *Never mind*, *Hurry up* e *Happy New Year* recebem uma resposta de verdade, e também *the most beautiful*, *more than you*, *I'm in love with you* e *She is pregnant*.
+- **Do ikoki para o inglês,** as frases ficaram bem mais naturais: *It is important to sleep well*, *Where is my phone?*, *I usually get up early*.
+- **Espanhol:** segunda passada. As horas, os dias da semana, *mi hermano mayor*, *ellos son mis hermanos*, *juega al fútbol* e *cuando llegue* saem como as pessoas falam.
+- *Meus pais* agora é *bam beli* nas três línguas, e os nomes das línguas funcionam com mais verbos, como em *Eu estou aprendendo russo*.
+
 ## 0.044b (dezembro de 2026)
 
 Uma revisão completa do lado espanhol.
