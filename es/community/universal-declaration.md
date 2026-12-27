@@ -17,12 +17,12 @@ Versión simplificada de los derechos humanos. El español es un resumen en leng
 | Na biti ari alivu, la fi pi bumu la bime. Bo kre kimi la bamu, la me ivi pu ubu po lama. | Todas las personas nacen libres, e iguales en dignidad y derechos. Tienen razón y conciencia, y deben actuar unas con otras con fraternidad. |
 | Na biti kre na bime la na alivu pa da kahe. Nus ma ilo bo ulifa: lozu bili, prike, beto lu beta, koha, lizi, hari, ki bo ari, ke bo kre. | Todas las personas tienen todos los derechos y todas las libertades de este texto. Nada puede hacerlas diferentes: la raza, el color, ser hombre o mujer, la lengua, la religión, la opinión, dónde nacieron, lo que tienen. |
 | Na biti kre bime pu biri, alivu la eflivi. | Todas las personas tienen derecho a la vida, a la libertad y a la protección. |
-| Nu biti ma gi uvila pa nim. Ufa alivu gi mu: num ma ikri lu irki biti. | Ninguna persona puede estar atada a alguien. Lo opuesto a la libertad está prohibido: nadie puede comprar o vender personas. |
-| Num ma irka huma, lu hume vi irda bumu. | Nadie puede recibir tortura, ni castigo que destruye la dignidad. |
+| Nu biti ma gi uvila pa nim. Ufa alivu gi mu: num ma ikri lu irki biti. | Ninguna persona puede estar atada a nadie. Lo opuesto a la libertad está prohibido: nadie puede comprar ni vender personas. |
+| Num ma irka huma, lu hume vi irda bumu. | Nadie puede recibir tortura, ni castigo que destruya la dignidad. |
 | Apa, na biti kre bime pu gi biti yes bame. | En todas partes, todas las personas tienen el derecho de ser persona ante la ley. |
 | Na biti gi fi yes bame. Bame me efli na biti pe ulifa. | Todas las personas son iguales ante la ley. La ley debe protegerlas a todas, sin diferencia. |
 | Li nim umo bime pa biti, bi ma emo heme pu himo pa deba. | Si alguien viola un derecho de una persona, ella puede pedir reparación al tribunal del país. |
-| Nu biti ma gi uvila pe bame. Pe bame, num ma ilfi biti upa bim deba. | Ninguna persona puede ser arrestada sin ley. Sin ley, nadie puede expulsar a una persona fuera de su país. |
+| Nu biti ma gi uvila pe bame. Pe bame, num ma ilfi biti upa bim deba. | Ninguna persona puede ser arrestada sin ley. Sin ley, nadie puede expulsar a una persona de su país. |
 | Na biti kre fi bime pu agihu himi. Himi me iri asivu, la himu me iri alivu, la fi pu na biti. | Todas las personas tienen igual derecho a un juicio justo. El juicio debe ser abierto, y el juez debe ser libre, e igual para todos. |
 | Na biti gi ahivu, su himi aho uviha pa bo. Himi me akri ahilu pu bo. | Todas las personas son inocentes, hasta que el juicio afirme su culpa. El juicio debe darles defensa. |
 | Num ma irka hume alu ivi vi bame to hu omi. | Nadie puede recibir castigo por un acto que la ley no prohibía. |

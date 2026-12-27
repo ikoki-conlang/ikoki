@@ -13,7 +13,7 @@
 | Emo, asi. Mi eda ki? | Entra, por favor. ¿Adónde quieres ir? |
 | Pu daki. Bam bolo gi pi daki. | A la escuela. Mi hijo está en la escuela. |
 | Abe te adi ko? | ¿Cuándo vamos a llegar? |
-| Tuna uni. Davi gi amivu. | A las dos. El camino está fácil. |
+| Tuna uni. Davi gi amivu. | A las dos. El camino es fácil. |
 | Pi da davo, ixe. Uta, iye. | En esta calle, a la derecha. Después, adelante. |
 | Uku daki gi xo pa dobo? | ¿La escuela queda a la izquierda de la plaza? |
 | Ha. Iga ada! Oko name? | Sí. ¡Para aquí! ¿Cuánto es? |
@@ -27,7 +27,7 @@
 |---|---|
 | Ahi! Nu vika iri. | ¡Hola! No hay electricidad. |
 | Sa ko? | ¿Desde cuándo? |
-| Sa une tuna. Tade to ilko dire, zes viko. | Desde hace tres horas. La tempestad derribó un árbol, encima del cable. |
+| Sa une tuna. Tade to ilko dire, zes viko. | Desde hace tres horas. La tormenta derribó un árbol, encima del cable. |
 | Uku vika te eyi, tizi? | ¿La electricidad va a volver, hoy? |
 | Hi. Hu ake uku bo eti evu. | Tal vez. No sé si ellos ya trabajan. |
 | Vike pa bam kulo gi oro ve usila. | La batería de mi teléfono está casi vacía. |
@@ -66,7 +66,7 @@
 
 | ikoki | Español |
 |---|---|
-| Be kimo ke, opi da saki? | ¿Qué piensas, sobre esta película? |
+| Be kimo ke, opi da saki? | ¿Qué piensas de esta película? |
 | Bi gi so ne asixu, lo akiru. | Es demasiado larga, pero bonita. |
 | Ba eha. Ifa one gi fa afimu pa na. | No estoy de acuerdo. La última mitad es la mejor de todas. |
 | Ku? | ¿Por qué? |

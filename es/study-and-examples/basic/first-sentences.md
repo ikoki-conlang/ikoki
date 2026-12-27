@@ -435,7 +435,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Gi iki? | ¿Todo bien contigo? |
 | Vofi mi eda pu vuda. | El pasajero quiere ir al aeropuerto. |
 | To uda vofi su iroda. | Llevé al pasajero hasta el hospital. |
-| Xiva gi umifa, alu teli to izu. | El tráfico está malo porque llovió. |
+| Xiva gi umifa, alu teli to izu. | El tráfico está mal porque llovió. |
 | To iga vide ape dapi. | Paré el auto cerca del mercado. |
 | Ope xo uta eposi. | Gira a la izquierda después del puente. |
 | Ba evu pi tine, pi tino la pi tinu. | Trabajo por la mañana, por la tarde y por la noche. |

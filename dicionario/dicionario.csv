@@ -640,7 +640,7 @@ anisu veme,grande mestre,Expressão,,grande mestre,grandmaster,Expressions,gran 
 anitu,posterior,"Contrários, posse e tempo",,,"later, posterior","Opposites, possession and time",posterior
 anivu,liso,"Contrários, forma e matéria",,,smooth,"Opposites, form and matter",liso
 anivusi,ferro de passar,Feitio,anivu,objeto de liso,iron (for clothes),Shape,plancha (para ropa)
-anivuvi,"alisar, passar roupa",Feitio,anivu,ação de liso,"to smooth, to iron",Shape,"alisar, planchar ropa"
+anivuvi,"alisar, passar roupa",Feitio,anivu,ação de liso,"to smooth, to iron",Shape,"alisar, planchar"
 anixu,largo,"Contrários, forma e matéria",,,wide,"Opposites, form and matter",ancho
 anixusa,bombacha,Feitio,anixu,objeto de largo,"bombacha, gaucho trousers",Shape,bombacha de gaucho
 aniyu,fundo,"Contrários, forma e matéria",,,deep,"Opposites, form and matter",hondo
@@ -6464,8 +6464,8 @@ vuxivi,tecer,Tecelagem,vuxi,,to weave,Weaving,tejer
 vuxo,crochê,Tecelagem,,,crochet,Weaving,"crochet, ganchillo"
 xa,extrema direita,"Partícula, lado",,,far right,"Particle, side",extrema derecha
 xada,coluna,Tabuleiro,,,file (chess),Chessboard,columna (del tablero)
-xadi,casa do tabuleiro,Tabuleiro,,,square (on the board),Chessboard,casilla del tablero
-xadu,fileira do tabuleiro,Tabuleiro,,,rank (chess),Chessboard,fila del tablero
+xadi,casa do tabuleiro,Tabuleiro,,,square (on the board),Chessboard,casilla (del tablero)
+xadu,fileira do tabuleiro,Tabuleiro,,,rank (chess),Chessboard,fila (del tablero)
 xaka,bandeira,Sinais à vista,,,flag,Visible signs,bandera
 xake,faixa,Sinais à vista,,,"banner, stripe",Visible signs,"franja, pancarta"
 xaki,cartaz,Sinais à vista,,,poster,Visible signs,"cartel, afiche"

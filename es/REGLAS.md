@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español*
 
-Versión 0.044a. Dominio público (CC0). Esta es la edición en español de las [reglas en portugués](../REGRAS.md). Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md).
+Versión 0.044b. Dominio público (CC0). Esta es la edición en español de las [reglas en portugués](../REGRAS.md). Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md).
 
 ## El nombre
 - *Ikoki* es *iko* escribir, junto a *oki* leer. Leído al revés, es la misma palabra: la palabra simétrica guarda lo que no tiene contrario.
@@ -405,7 +405,7 @@ Versión 0.044a. Dominio público (CC0). Esta es la edición en español de las 
 - *gila* a *gilu*: la evaluación de la posición, de ganada a perdida. *gili* es la igualdad.
 - *gola* a *golu*: la nota de la jugada, de brillante a error grave. La jugada común es *goli*, en el centro.
 - Las frases del rey se parecen todas: *mabu haxu* jaque, *mabu ira* jaque mate, *mabu nimi* enroque, *mabu iga* rey ahogado.
-- *xada* columna (del tablero), *xadu* fila del tablero, *xadi* casilla del tablero. Diagonal es *xeye*. La casilla es columna y fila, en números: *xadi ono una* es e4, la quinta columna y la cuarta fila.
+- *xada* columna (del tablero), *xadu* fila, *xadi* casilla. Diagonal es *xeye*. La casilla es columna y fila, en números: *xadi ono una* es e4, la quinta columna y la cuarta fila.
 
 ## Jugadas, coronación y captura al paso
 - *goli* es la jugada, en el centro de *gola* a *golu*. *buvi* es solo pisar y un paso.
@@ -634,7 +634,7 @@ Versión 0.044a. Dominio público (CC0). Esta es la edición en español de las 
 - **F-L**, semejanza, comparación + vínculo. A lo que corresponde, I de la semejanza a la contradicción. A: *fali* correspondiente. I: *file* semejanza, *fili* comparación, *filo* contraste, *filu* contradicción.
 - **F-P**, conocer, comparación + materia. A conocer y conocido. A: *fape* conocer, *fapi* conocido (que se conoce).
 - X es el lado: lo que está o se mueve en horizontal.
-- **X-D**, tablero, lado + lugar. A la casilla, la columna y la fila, E el paso del peón. A: *xada* columna (del tablero), *xadi* casilla del tablero, *xadu* fila del tablero. E: *xeda* paso doble del peón, *xedi* al paso, *xedu* paso simple del peón. I: *xidi* estado de conservación.
+- **X-D**, tablero, lado + lugar. A la casilla, la columna y la fila, E el paso del peón. A: *xada* columna (del tablero), *xadi* casilla (del tablero), *xadu* fila (del tablero). E: *xeda* paso doble del peón, *xedi* al paso, *xedu* paso simple del peón. I: *xidi* estado de conservación.
 - **X-K**, señales a la vista, lado + conocimiento. A de la bandera a la calcomanía. A: *xaka* bandera, *xake* franja, *xaki* cartel, *xako* credencial, *xaku* calcomanía. I: *xiki* asunto por resolver.
 - **X-V**, movimiento y ruedas, lado + hacer. A la ida y la vuelta, E la dirección, I el transporte, O lo que gira, U la rueda y la suspensión. A: *xava* progreso, *xavi* desplazamiento, *xavo* retorno, *xavu* retirada. E: *xeva* rumbo, *xevi* dirección (hacia donde se va). I: *xiva* tráfico, *xivi* transporte, *xivu* aventón. O: *xova* polea, *xove* correa, *xovi* transmisión (mecánica), *xovo* rodamiento, *xovu* engranaje. U: *xuva* resorte, *xuve* rueda, *xuvi* suspensión del auto, *xuvo* neumático, *xuvu* amortiguador.
 - Y es la profundidad: el relieve de la tierra y las aguas.

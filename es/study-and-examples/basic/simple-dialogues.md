@@ -40,7 +40,7 @@ Lee las dos partes en voz alta, después cambia los nombres, el lugar y la hora.
 | Ba gi yes dapi. | Estoy frente al mercado. |
 | Te adi pi duno tune. Mi eda ki? | Voy a llegar en diez minutos. ¿Adónde quieres ir? |
 | Pu iroda. Uku ne xiva iri? | Al hospital. ¿Hay mucho tráfico? |
-| No. Abe te iye, uta ixo. | Poco. Vamos adelante, después a la izquierda. |
+| No. Abe te iye, uta ixo. | Poco. Vamos derecho, después a la izquierda. |
 | Iga ada. Igli! | Para aquí. ¡Gracias! |
 | Igli. Eyi po apizu! | Gracias. ¡Vuelve en paz! |
 

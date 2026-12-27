@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.044b (dezembro de 2026)
+
+Uma revisão completa do lado espanhol.
+
+- O tradutor do espanhol acha o sujeito escondido: *Compró un auto* agora é "ele comprou um carro", e não "eu comprei".
+- Ele entende mais jeitos de falar: *me di cuenta*, *me da miedo*, *llevo dos años aquí*, *se vende esta casa*, *me puse la chaqueta*, e também *vos querés* e *vosotros habláis*.
+- *Voy si tú vas* não perde mais o *si*, e mais de 300 palavras do dia a dia passaram a ser reconhecidas.
+- Uma palavra do dicionário digitada sozinha em espanhol recebe a resposta do próprio dicionário.
+- Do ikoki para o espanhol, o gênero e o verbo combinam bem mais: *Hay que tener paciencia*, *Es importante dormir bien*.
+- Dezenove frases dos textos agora soam como um falante de espanhol diria.
+
 ## 0.044a (dezembro de 2026)
 
 - O espanhol chegou. Escolha *Español* no alto do tradutor e tudo muda junto: menus, jogos, cartões de estudo, textos e fichas das palavras.

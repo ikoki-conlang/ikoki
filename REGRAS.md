@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md)*
 
-Versão 0.044a. Domínio público (CC0).
+Versão 0.044b. Domínio público (CC0).
 
 
 ## O nome

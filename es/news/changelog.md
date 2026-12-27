@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.044b (diciembre de 2026)
+
+Una revisión completa del lado español.
+
+- El traductor encuentra el sujeto oculto: *Compró un auto* ahora es "él compró un auto", y no "yo compré".
+- Entiende más formas de hablar: *me di cuenta*, *me da miedo*, *llevo dos años aquí*, *se vende esta casa*, *me puse la chaqueta*, y también *vos querés* y *vosotros habláis*.
+- *Voy si tú vas* ya no pierde el *si*, y se reconocen más de 300 palabras cotidianas nuevas.
+- Una palabra del diccionario escrita sola en español recibe la respuesta del propio diccionario.
+- Del ikoki al español, el género y el verbo concuerdan mucho más: *Hay que tener paciencia*, *Es importante dormir bien*.
+- Diecinueve frases de los textos ahora suenan como las diría un hablante de español.
+
 ## 0.044a (diciembre de 2026)
 
 - Llegó el español. Elige *Español* en lo alto del traductor y todo cambia con él: menús, juegos, tarjetas de estudio, textos y fichas de las palabras.

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · Español*
 
-_Versión 0.044a_
+_Versión 0.044b_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -83,7 +83,7 @@ Lado y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xada* columna |  | *xadi* casilla del tablero |  | *xadu* fila del tablero |
+| **A** | *xada* columna |  | *xadi* casilla |  | *xadu* fila |
 | **E** | *xeda* paso doble del peón, paso doble |  | *xedi* al paso |  | *xedu* paso simple del peón, paso simple |
 | **I** |  |  | *xidi* estado de conservación |  |  |
 

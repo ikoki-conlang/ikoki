@@ -4995,7 +4995,7 @@
 |---|---|
 | afisusi | tabla (de madera) |
 | anivusi | plancha (para ropa) |
-| anivuvi | alisar, planchar ropa |
+| anivuvi | alisar, planchar |
 | anixusa | bombacha de gaucho |
 | arisuru | armadillo |
 | fisi | forma |
@@ -7791,8 +7791,8 @@
 | Palabra | Español |
 |---|---|
 | xada | columna (del tablero) |
-| xadi | casilla del tablero |
-| xadu | fila del tablero |
+| xadi | casilla (del tablero) |
+| xadu | fila (del tablero) |
 | xeda | paso doble del peón, paso doble |
 | xedavi | avanzar dos casillas |
 | xedi | al paso |

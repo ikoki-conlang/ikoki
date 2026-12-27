@@ -4,6 +4,21 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.044b (December 2026)
+
+A full review of the Spanish side.
+
+- The translator from Spanish finds the hidden subject: *Compró un auto* is now "he bought a car", not "I bought a car".
+- It understands more ways of speaking: *me di cuenta*, *me da miedo*, *llevo dos años aquí*, *se vende esta casa*, *me puse la chaqueta*, and also *vos querés* and *vosotros habláis*.
+- *Voy si tú vas* no longer loses its *si*, and over 300 more everyday words are recognized.
+- A dictionary word typed alone in Spanish gives the dictionary's own answer.
+- From ikoki to Spanish, sentences agree in gender and verb much more often: *Hay que tener paciencia*, *Es importante dormir bien*.
+- Nineteen example sentences now read as a Spanish speaker would say them.
+
+*Em português: revisão completa do espanhol. O tradutor acha o sujeito escondido, entende mais expressões, o voseo e o vosotros, e as frases que voltam do ikoki saem mais naturais.*
+
+*En español: revisión completa del español. El traductor encuentra el sujeto oculto, entiende más expresiones, el voseo y el vosotros, y las frases que vuelven del ikoki salen más naturales.*
+
 ## 0.044a (December 2026)
 
 - Spanish has arrived. Choose *Español* at the top of the translator and everything changes with it: menus, games, study cards, texts and the word cards.

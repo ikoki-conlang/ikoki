@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · [Português](../../pt/docs/11-3D-spatial-coordinates.md) · Español*
 
-_Versión 0.044a_
+_Versión 0.044b_
 
 ## Los tres ejes
 
@@ -98,7 +98,7 @@ Palabras de ejes distintos van una al lado de la otra: *ze xe*, arriba y a la de
 | Emo, asi. Mi eda ki? | Entra, por favor. ¿Adónde quieres ir? |
 | Pu daki. Bam bolo gi pi daki. | A la escuela. Mi hijo está en la escuela. |
 | Abe te adi ko? | ¿Cuándo vamos a llegar? |
-| Tuna uni. Davi gi amivu. | A las dos. El camino está fácil. |
+| Tuna uni. Davi gi amivu. | A las dos. El camino es fácil. |
 | Pi da davo, ixe. Uta, iye. | En esta calle, a la derecha. Después, adelante. |
 | Uku daki gi xo pa dobo? | ¿La escuela queda a la izquierda de la plaza? |
 | Ha. Iga ada! Oko name? | Sí. ¡Para aquí! ¿Cuánto es? |

@@ -149,7 +149,7 @@
 | Ba aisu nitu zos nelu. | Pongo el stop loss debajo del soporte de precio. |
 | Nime eyi: da to gi nolu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
-| Ba udi uno nihi, ale kire. | Pierdo un uno por ciento, según el plan. |
+| Ba udi uno nihi, ale kire. | Pierdo el uno por ciento, según el plan. |
 | Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
 
 ## Armonía · Gofi

@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md)*
 
-Version 0.044a. Public domain (CC0). This is the English edition of [REGRAS.md](REGRAS.md). If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md).
+Version 0.044b. Public domain (CC0). This is the English edition of [REGRAS.md](REGRAS.md). If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md).
 
 ## The name
 - *Ikoki* is *iko*, to write, joined to *oki*, to read. Read backwards, it is the same word: a symmetrical word holds what has no opposite.
