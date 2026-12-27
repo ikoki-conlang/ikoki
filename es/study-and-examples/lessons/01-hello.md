@@ -1,0 +1,85 @@
+# Lección 1. Hola
+
+*[English](../../../study-and-examples/lessons/01-hello.md) · [Português](../../../pt/study-and-examples/lessons/01-hello.md) · Español*
+
+[Todas las lecciones](README.md)
+
+**Al final:** puedes saludar a alguien, decir tu nombre y despedirte.
+
+## Palabras nuevas
+
+| ikoki | Español |
+|---|---|
+| *ahi* | hola |
+| *iha* | adiós, chao |
+| *igli* | agradecer, gracias |
+| *ha* | sí |
+| *hu* | no |
+| *ba* | yo, me, mí |
+| *be* | tú, usted |
+| *gi* | ser, estar |
+| *bam* | mi, mío |
+| *bem* | tu, tuyo, su, suyo, de usted |
+| *kohu* | nombre |
+| *ke* | qué, cosa |
+| *iki* | cómo, como |
+| *la* | y, también |
+| *afimu* | bueno, bien |
+| *tine* | mañana (parte del día) |
+| *tinu* | noche |
+
+## Cómo funciona
+
+**Cada letra tiene un sonido.** Las vocales son las cinco del español. La G es siempre dura, como en *gato*. La H se oye, como una *j* muy suave.
+
+**Haz una pausa entre las palabras.** Las palabras de Ikoki son cortas, así que cada una necesita su espacio. Di *gi · iki*, no *giiki*.
+
+**Lee una palabra al revés.** *Ahi* es hola. Al revés es *iha*, adiós. Vas a ver ese espejo todo el tiempo.
+
+**Nada cambia de forma.** *Gi* es soy, eres, es, estoy y está. La palabra de pregunta queda en el lugar de la respuesta: *Bem kohu gi ke?* es, pieza por pieza, "¿tu nombre es qué?"
+
+## Lee en voz alta
+
+| ikoki | Español |
+|---|---|
+| Ahi! | ¡Hola! |
+| Afimu tine! | ¡Buenos días! |
+| Afimu tinu! | ¡Buenas noches! |
+| Ba gi Lara. | Soy Lara. |
+| Bam kohu gi Lara. | Mi nombre es Lara. |
+| Bem kohu gi ke? | ¿Cuál es tu nombre? |
+| Gi iki? | ¿Cómo estás? |
+| Gi afimu, igli. | Estoy bien, gracias. |
+| La be? | ¿Y tú? |
+| Iha! | ¡Adiós! |
+
+## Una conversación
+
+| ikoki | Español |
+|---|---|
+| Ahi! Bem kohu gi ke? | ¡Hola! ¿Cuál es tu nombre? |
+| Ahi! Bam kohu gi Lara. La be? | ¡Hola! Mi nombre es Lara. ¿Y tú? |
+| Bam kohu gi Tomi. Gi iki? | Mi nombre es Tomi. ¿Cómo estás? |
+| Gi afimu, igli. La be? | Estoy bien, gracias. ¿Y tú? |
+| Gi afimu. Iha, Lara! | Estoy bien. ¡Adiós, Lara! |
+| Iha! | ¡Adiós! |
+
+## Tu turno
+
+Dilo en ikoki, después abre las respuestas.
+
+- ¡Buenos días!
+- Mi nombre es …
+- ¿Cómo estás?
+- Gracias. ¡Adiós!
+
+<details><summary>Respuestas</summary>
+
+- Afimu tine!
+- Bam kohu gi …
+- Gi iki?
+- Igli. Iha!
+
+</details>
+
+[Lección 2 →](02-i-want-coffee.md)

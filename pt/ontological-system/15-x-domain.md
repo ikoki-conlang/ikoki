@@ -1,0 +1,128 @@
+# 15. X: lado
+
+*[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md)*
+
+_Versão 0.044a_
+
+[Voltar ao sistema ontológico](../docs/09-ontological-system.md)
+
+## Na gramática
+
+### X, lado
+
+| *xa* | *xe* | *xi* | *xo* | *xu* |
+|---|---|---|---|---|
+| extrema direita | direita | centro | esquerda | extrema esquerda |
+
+## Ações e relações
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** |  |  | *exi* voltar da direita | *exo* ir da direita à esquerda |  |
+| **I** |  | *ixe* ir para a direita |  | *ixo* ir para a esquerda |  |
+| **O** |  | *oxe* ir da esquerda à direita | *oxi* voltar da esquerda |  |  |
+| **U** |  |  |  |  | *uxu* exceto |
+
+## Verbos abstratos
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *aixe* | tomar partido | *exia* | ficar neutro |
+| *aixi* | canalizar, levar ao centro | *ixia* | dispersar, tirar do centro |
+
+## X-P: Eixos do espaço
+
+Lado e matéria.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *xapi* paralelo |  |  |
+
+## X-K: Sinais à vista
+
+Lado e conhecimento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *xaka* bandeira | *xake* faixa | *xaki* cartaz | *xako* crachá | *xaku* adesivo |
+| **I** |  |  | *xiki* questão |  |  |
+
+## X-V: Movimento e rodas
+
+Lado e fazer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *xava* progresso |  | *xavi* deslocamento | *xavo* retorno | *xavu* retirada |
+| **E** | *xeva* rumo |  | *xevi* direção, para onde se vai |  |  |
+| **I** | *xiva* tráfego, trânsito |  | *xivi* transporte |  | *xivu* carona |
+| **O** | *xova* polia | *xove* correia | *xovi* transmissão | *xovo* rolamento | *xovu* engrenagem |
+| **U** | *xuva* mola | *xuve* roda | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
+
+**Palavras maiores:** *xevihi* bússola, *xivivi* transportar.
+
+## X-S: Eixos do espaço
+
+Lado e forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *xase* que vai para a direita | *xasi* horizontal | *xaso* que vai para a esquerda |  |
+
+## X-N: Eixos do espaço
+
+Lado e quantidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *xani* largura |  |  |
+
+## X-D: Tabuleiro
+
+Lado e lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *xada* coluna |  | *xadi* casa do tabuleiro |  | *xadu* fileira do tabuleiro |
+| **E** | *xeda* passo duplo do peão, passo duplo |  | *xedi* en passant |  | *xedu* passo simples do peão, passo simples |
+| **I** |  |  | *xidi* estado de conservação |  |  |
+
+**Palavras maiores:** *xedavi* avançar duas casas, *xedivi* tomar en passant.
+
+## X-Y: Lugar
+
+Lado e profundidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** |  | *xeye* diagonal |  |  |  |
+| **I** |  |  | *xiyi* tipo de caminho |  |  |
+
+## X-Z: Eixos do espaço
+
+Lado e altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *xazi* inclinado |  |  |
+
+## Contrários com X
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *ahixu* | honrado | *uxiha* | desonrado |
+| *abixu* | sóbrio | *uxiba* | bêbado |
+| *anixu* | largo | *uxina* | estreito |
+| *asixu* | comprido | *uxisa* | curto |
+| *avixu* | afiado | *uxiva* | sem corte |
+| *axizu* | transparente | *uzixa* | opaco |
+| *agixu* | intenso | *uxiga* | suave |
+| *axiyu* | direto | *uyixa* | indireto |
+| *afixu* | regular | *uxifa* | irregular |
+| *apixu* | vantajoso | *uxipa* | desvantajoso |
+| *amixu* | voluntário | *uxima* | forçado |
+| *adixu* | inteiro | *uxida* | quebrado |
+| *atixu* | vitória | *uxita* | derrota |
+| *akixu* | solução | *uxika* | problema |
+| *alixu* | bênção | *uxila* | maldição |
+| *arixu* | pleno | *uxira* | sofrido, sofrimento |
