@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · [Português](../../pt/docs/12-writing-system.md) · Español*
 
-> **Borrador, versión 0.1.** La escritura es nueva y todavía puede cambiar después de que la gente la pruebe a mano. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
+> **Borrador, versión 0.2.** La escritura es nueva y todavía puede cambiar después de que la gente la pruebe a mano. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
 
 El ikoki tiene una escritura propia. Cada signo es una sílaba, y la palabra vista en un espejo se lee al revés, lo que en ikoki es su contrario.
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/12-writing-system.md) · [Español](../es/docs/12-writing-system.md)*
 
-> **Draft, version 0.1.** The script is new and may still change after people try it by hand. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
+> **Draft, version 0.2.** The script is new and may still change after people try it by hand. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
 
 Ikoki has a script of its own. Each sign is one syllable, and a word seen in a mirror reads as the word backwards, which in ikoki is its opposite.
 
