@@ -1,5 +1,7 @@
 # Manifesto for the world
 
+*English · [Português](../../pt/community/literature/manifesto.md) · [Español](../../es/community/literature/manifesto.md)*
+
 | Ikoki | English | Português |
 |---|---|---|
 | Ahi, daba. | Hello, world. | Olá, mundo. |

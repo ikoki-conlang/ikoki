@@ -1,14 +1,16 @@
 # Contributing
 
-_Version 0.043c_
+*English · [Português](pt/CONTRIBUTING.md) · [Español](es/CONTRIBUTING.md)*
 
-Issues are welcome in English or Portuguese.
+_Version 0.044a_
+
+Issues are welcome in English, Portuguese or Spanish.
 
 ## Ways to help
 
 - **Point out a mistake** in a translation, a meaning or a rule. Copy the sentence, what you got and what you expected.
 - **Suggest a missing word.** Say what it is for and, if you can, which family it belongs to.
-- **Review the English.** The English meanings are newer than the Portuguese ones.
+- **Review the Spanish.** It is the newest side of the dictionary and of the translator, and it needs native eyes.
 - **Write something** in Ikoki: a dialogue, a recipe, a letter.
 - **Say what was hard** when you started. That shows which page needs work.
 

@@ -1,5 +1,7 @@
 # Word construction
 
+*English · [Português](../../pt/study-and-examples/intermediary/word-construction.md) · [Español](../../es/study-and-examples/intermediary/word-construction.md)*
+
 [Back to the index](../../INDEX.md)
 
 A root and an ending make a more specific word. The endings are in [the nominal lexicon](../../docs/10-lexicon-nominal.md#endings).

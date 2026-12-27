@@ -1,6 +1,8 @@
 # Regras do Ikoki
 
-Versão 0.043c. Domínio público (CC0).
+*[English](RULES.md) · Português · [Español](es/REGLAS.md)*
+
+Versão 0.044a. Domínio público (CC0).
 
 
 ## O nome

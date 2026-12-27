@@ -1,5 +1,7 @@
 # Basic vocabulary
 
+*English · [Português](../../pt/study-and-examples/basic/basic-vocabulary.md) · [Español](../../es/study-and-examples/basic/basic-vocabulary.md)*
+
 [Back to the index](../../INDEX.md)
 
 Start here. Learn a group a day, and say each word aloud.

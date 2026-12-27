@@ -1,6 +1,8 @@
 # Roadmap
 
-_Version 0.043c_
+*English · [Português](../pt/news/roadmap.md) · [Español](../es/news/roadmap.md)*
+
+_Version 0.044a_
 
 This is a direction, not a promise of dates.
 
@@ -9,8 +11,8 @@ This is a direction, not a promise of dates.
 - The sound system, the vowel axis and the 17 subjects.
 - The mirror for opposites, in actions and in qualities.
 - A grammar tested on conversations, news, recipes and technical texts.
-- A dictionary of 6,666 entries, in English and Portuguese.
-- A translator for English, Portuguese and Ikoki that works without the internet, with study cards and six games.
+- A dictionary of 6,666 entries, in English, Portuguese and Spanish.
+- A translator for English, Portuguese, Spanish and Ikoki that works without the internet, with study cards and six games.
 
 ## In progress
 

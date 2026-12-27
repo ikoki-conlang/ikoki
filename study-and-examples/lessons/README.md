@@ -1,5 +1,7 @@
 # Ten lessons
 
+*English · [Português](../../pt/study-and-examples/lessons/README.md) · [Español](../../es/study-and-examples/lessons/README.md)*
+
 [Back to the index](../../INDEX.md)
 
 A short course for people starting from zero. Each lesson takes about fifteen minutes, and every word in it was taught there or in an earlier lesson. By the end you will know 183 of the [300 basic words](../basic/basic-ikoki.md) and read a small story about a dragon.

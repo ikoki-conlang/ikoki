@@ -1,5 +1,7 @@
 # Complex composition
 
+*English · [Português](../../pt/study-and-examples/advanced/complex-composition.md) · [Español](../../es/study-and-examples/advanced/complex-composition.md)*
+
 [Back to the index](../../INDEX.md)
 
 Sentences inside sentences, unreal conditions and causes.

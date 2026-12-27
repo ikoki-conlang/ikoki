@@ -1,5 +1,7 @@
 # Lesson 5. How much?
 
+*English · [Português](../../pt/study-and-examples/lessons/05-how-much.md) · [Español](../../es/study-and-examples/lessons/05-how-much.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can describe things and measure any quality.

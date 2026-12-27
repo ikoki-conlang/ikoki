@@ -1,6 +1,8 @@
 # Index
 
-_Version 0.043c_
+*English · [Português](pt/README.md) · [Español](es/README.md)*
+
+_Version 0.044a_
 
 ## Where to go
 
@@ -14,7 +16,7 @@ _Version 0.043c_
 | learn the first words | [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md) |
 | read the grammar | [Grammar system](docs/06-grammar-system.md) |
 | look up a word | [Dictionary by subject](dicionario/BY-SUBJECT.md) |
-| translate something | [The translator](tradutor/) |
+| translate something | [The translator](https://ikoki-conlang.github.io/ikoki/tradutor/) |
 | practice | [Study and examples](study-and-examples/) |
 | see what changed | [Changelog](news/changelog.md) |
 | help | [Contributing](CONTRIBUTING.md) |
@@ -36,6 +38,7 @@ _Version 0.043c_
 | [11. 3D coordinates](docs/11-3D-spatial-coordinates.md) | side, depth and height |
 | [RULES.md](RULES.md) | the complete rules and every word family |
 | [REGRAS.md](REGRAS.md) | the same rules, in Portuguese |
+| [REGLAS.md](es/REGLAS.md) | the same rules, in Spanish |
 
 ## One page for each consonant
 

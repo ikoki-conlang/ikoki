@@ -1,5 +1,7 @@
 # Using the axes of space
 
+*English · [Português](../../pt/study-and-examples/advanced/vector-usage.md) · [Español](../../es/study-and-examples/advanced/vector-usage.md)*
+
 [Back to the index](../../INDEX.md)
 
 X is side, Y is depth and Z is height. The full explanation is in [3D spatial coordinates](../../docs/11-3D-spatial-coordinates.md).

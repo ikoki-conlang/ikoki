@@ -1,5 +1,7 @@
 # Lesson 7. Yesterday and tomorrow
 
+*English · [Português](../../pt/study-and-examples/lessons/07-yesterday-and-tomorrow.md) · [Español](../../es/study-and-examples/lessons/07-yesterday-and-tomorrow.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can say when things happen.

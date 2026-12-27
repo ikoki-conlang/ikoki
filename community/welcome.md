@@ -1,6 +1,8 @@
 # Welcome to Ikoki
 
-_Version 0.043c_
+*English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md)*
+
+_Version 0.044a_
 
 Ikoki is a constructed language you learn by deduction. Here are the three ideas that carry it.
 
@@ -36,7 +38,7 @@ Now guess. If *amiru* is happy and *ameru* is very happy, what is *amaru*? And *
 
 - The [learning path](learning-path.md) goes step by step.
 - [First sentences](../study-and-examples/basic/first-sentences.md) has short sentences to read.
-- The [translator](../tradutor/) has a dictionary, study cards and six games.
+- The [translator](https://ikoki-conlang.github.io/ikoki/tradutor/) has a dictionary, study cards and six games.
 - The [FAQ](FAQ.md) answers common questions.
 
 ## Taking part

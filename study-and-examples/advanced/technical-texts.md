@@ -1,5 +1,7 @@
 # Technical texts
 
+*English · [Português](../../pt/study-and-examples/advanced/technical-texts.md) · [Español](../../es/study-and-examples/advanced/technical-texts.md)*
+
 [Back to the index](../../INDEX.md)
 
 ## Stoicism · Koze

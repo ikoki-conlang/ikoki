@@ -1,5 +1,7 @@
 # Basic ikoki: the first 300 words
 
+*English · [Português](../../pt/study-and-examples/basic/basic-ikoki.md) · [Español](../../es/study-and-examples/basic/basic-ikoki.md)*
+
 [Back to the index](../../INDEX.md)
 
 Start here. These 300 words make up about three quarters of all the ikoki written in this project's texts, so they are the ones worth knowing first. The [ten lessons](../lessons/README.md) use only them.

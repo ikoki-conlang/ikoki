@@ -1,12 +1,22 @@
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset="logo/ikoki-dark.svg"><img src="logo/ikoki-light.svg" alt="Ikoki" width="300"></picture></h1>
 
-*[Em português](README.pt.md)*
+*[Em português](README.pt.md) · [En español](README.es.md)*
 
 A constructed language made to be learned by deduction: once you know a few words, you can guess others.
 
-**Version 0.043c** · 6,666 dictionary entries · public domain
+<p>
+<a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-en.svg" alt="Open the translator online" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.044a/Ikoki.0.044a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.044a/Ikoki.0.044a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
+</p>
+
+Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.044a/Ikoki.0.044a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.044a/Ikoki.0.044a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
+
+**Version 0.044a** · 6,666 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
+
+Read the documentation in [English](INDEX.md) · [Português](pt/README.md) · [Español](es/README.md)
 
 [Index](INDEX.md) · [Phonology](docs/02-phonology.md) · [Grammar](docs/06-grammar-system.md) · [Dictionary by subject](dicionario/BY-SUBJECT.md) · [Learning path](community/learning-path.md)
 
@@ -45,19 +55,20 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [docs/](docs/): eleven documents, from the [philosophy](docs/01-philosophy.md) and the [sounds](docs/02-phonology.md) to the [grammar](docs/06-grammar-system.md) and the [vocabulary](docs/10-lexicon-nominal.md).
 - [ontological-system/](ontological-system/): one page for each of the 17 consonants, with its subject and its words.
 - [study-and-examples/](study-and-examples/): lessons and exercises in three levels.
-- [dicionario/](dicionario/): the dictionary [by subject](dicionario/BY-SUBJECT.md), as [CSV](dicionario/dicionario.csv) and as [JSON](dicionario/dicionario.json), with meanings in Portuguese and English.
+- [dicionario/](dicionario/): the dictionary [by subject](dicionario/BY-SUBJECT.md), as [CSV](dicionario/dicionario.csv) and as [JSON](dicionario/dicionario.json), with meanings in English, Portuguese and Spanish.
 - [community/](community/): a [welcome](community/welcome.md), [common questions](community/FAQ.md), a [learning path](community/learning-path.md), [sentences and conversations](community/literature/example-texts.md), the [Universal Declaration](community/universal-declaration.md) and the [manifesto](community/literature/manifesto.md).
 - [news/](news/): the [changelog](news/changelog.md) and the [roadmap](news/roadmap.md).
 - [Ten lessons](study-and-examples/lessons/README.md): a course from zero.
 - [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
-- [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English and Portuguese. To use it online, follow the website link in the *About* box of this repository. To use it offline, download [index.html](tradutor/index.html) and open it in a browser.
-- [RULES.md](RULES.md): the full rules and every word family. Also [in Portuguese](REGRAS.md).
+- [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English, Portuguese and Spanish. [Use it online](https://ikoki-conlang.github.io/ikoki/tradutor/), or download [index.html](tradutor/index.html) and open it in a browser without the internet.
+- [RULES.md](RULES.md): the full rules and every word family. Also [in Portuguese](REGRAS.md) and [in Spanish](es/REGLAS.md).
+- [pt/](pt/README.md) and [es/](es/README.md): all of this documentation, in Portuguese and in Spanish.
 
 ## Where it stands
 
-The translator handles conversations, news and short texts, in both directions, between Ikoki and English or Portuguese. It is automatic and makes mistakes, so check before you use a translation. The English side is newer: its dictionary meanings and its translator have not been fully reviewed.
+The translator handles conversations, news and short texts, in both directions, between Ikoki and English, Portuguese or Spanish. It is automatic and makes mistakes, so check before you use a translation. The Spanish side is new, in the Spanish of Latin America, and no native speaker has reviewed it yet. If you are one, your corrections are very welcome.
 
-The language itself is still changing. It has no voice of its own yet, and no community of speakers. If you find a mistake or have an idea, open an issue, in English or Portuguese. The guide is in [CONTRIBUTING.md](CONTRIBUTING.md). For anything else, write to ikoki.conlang@gmail.com.
+The language itself is still changing. It has no voice of its own yet, and no community of speakers. If you find a mistake or have an idea, open an issue, in English, Portuguese or Spanish. The guide is in [CONTRIBUTING.md](CONTRIBUTING.md). For anything else, write to ikoki.conlang@gmail.com.
 
 ## License
 

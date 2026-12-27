@@ -1,5 +1,7 @@
 # Conversations
 
+*English · [Português](../../pt/study-and-examples/intermediary/conversations.md) · [Español](../../es/study-and-examples/intermediary/conversations.md)*
+
 [Back to the index](../../INDEX.md)
 
 ## In the car

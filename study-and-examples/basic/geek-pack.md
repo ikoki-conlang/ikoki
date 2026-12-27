@@ -1,5 +1,7 @@
 # The geek pack
 
+*English · [Português](../../pt/study-and-examples/basic/geek-pack.md) · [Español](../../es/study-and-examples/basic/geek-pack.md)*
+
 [Back to the index](../../INDEX.md)
 
 Words for anime, games, fantasy and fandom. Practice them in the **Study** tab of the [translator](https://ikoki-conlang.github.io/ikoki/tradutor/), under *Geek world*.

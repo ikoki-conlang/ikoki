@@ -1,5 +1,7 @@
 # Lesson 4. The mirror
 
+*English · [Português](../../pt/study-and-examples/lessons/04-the-mirror.md) · [Español](../../es/study-and-examples/lessons/04-the-mirror.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can double your verbs for free, and give orders.

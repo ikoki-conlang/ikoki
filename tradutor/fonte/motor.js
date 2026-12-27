@@ -1,16 +1,16 @@
 // Motor da língua: dicionário, análise de palavras e memória de tradução. Sem interface.
-const Motor=(()=>{
+const criaMotor=()=>{
 const D=new Map();let T=[],S=[],R='',frases=[];
 const V='aeiou',fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const toks=s=>s.match(/[\p{L}\p{M}]+|[^\p{L}\p{M}]+/gu)||[];
 let FIM={s:'objeto',b:'pessoa',d:'lugar',t:'momento',h:'som ou informação',v:'ação',r:'vida'},TAM={a:' grande',i:'',u:' pequeno'},NIV={a:'por completo',e:'muito',o:'um pouco',u:'por um momento'};
-let EN=false;const ENF={s:'object',b:'person',d:'place',t:'moment',h:'sound or information',v:'action',r:'life'},ENT={a:'large ',i:'',u:'small '},ENN={a:'completely',e:'a lot',o:'a little',u:'for a moment'},um=r=>EN?r.pt.split(/, (?![^(]*\))/)[0].replace(/^to /,''):r.pt.split(',')[0];
+let EN=false,LX=false;const ENF={s:'object',b:'person',d:'place',t:'moment',h:'sound or information',v:'action',r:'life'},ENT={a:'large ',i:'',u:'small '},ENN={a:'completely',e:'a lot',o:'a little',u:'for a moment'},um=r=>LX?r.pt.split(/, (?![^(]*\))/)[0].replace(/^to /,''):r.pt.split(',')[0];
 // sentido de uma palavra que não está listada, pela forma
 function deduz(w){let m;
  if(m=w.match(/^([aeiou])([^aeiou]{2})([aeiou])$/)){
   const a=m[1]+m[2]+'i';if(m[3]!='i'&&D.has(a)&&NIV[m[3]])return{w,pt:D.get(a).pt+' '+(EN?ENN:NIV)[m[3]],g:'Encontro com nível',r:a};
   const b='i'+m[2]+m[3];if(m[1]!='i'&&D.has(b)&&NIV[m[1]])return{w,pt:D.get(b).pt+' '+(EN?ENN:NIV)[m[1]],g:'Encontro com nível',r:b}}
- if(m=w.match(/^(.*?([^aeiou]{1,2}[aeiou]))\2$/)){const r=D.get(m[1]);if(r&&/[aeiou].*[aeiou]/.test(m[1]))return{w,pt:/^[^aeiou]+[aeiou][^aeiou]+[au]$/.test(r.w)&&!/^Ações/.test(r.g)?(EN?'beyond ':'além de ')+um(r):um(r)+(EN?', nonstop':', sem parar'),g:'Repetição',r:m[1]}}
+ if(m=w.match(/^(.*?([^aeiou]{1,2}[aeiou]))\2$/)){const r=D.get(m[1]);if(r&&/[aeiou].*[aeiou]/.test(m[1]))return{w,pt:/^[^aeiou]+[aeiou][^aeiou]+[au]$/.test(r.w)&&!/^Ações/.test(r.g)?(EN?'beyond ':LX?'más allá de ':'além de ')+um(r):um(r)+(EN?', nonstop':LX?', sin parar':', sem parar'),g:'Repetição',r:m[1]}}
  if(m=w.match(/^(.+[aeiou])([sbdthvr])([aiu])$/)){const r=D.get(m[1]);if(r&&m[1].length>2)return{w,pt:EN?ENT[m[3]]+ENF[m[2]]+' of '+um(r):FIM[m[2]]+TAM[m[3]]+' de '+r.pt.split(',')[0],g:'Palavra longa deduzida',r:m[1],novo:1}}
  if(/^([xyz][aeiou]){2,3}$/.test(w)){const p=w.match(/../g).map(x=>D.get(x)?.pt.split(',')[0]);return{w,pt:p.join(', '),g:'Lugar em eixos'}}
  return null}
@@ -23,7 +23,7 @@ function analisa(s){const o=[],tk=toks(s);let depois=false;
   const l=t.toLowerCase(),nome=/^\p{Lu}/u.test(t)&&(!acha(t)||nomes.has(t)||depois&&!D.has(l));
   o.push(nome?{t,nome:1}:{t,e:acha(l)});depois=l=='tra'}
  return o}
-const NOMI0=new Map();const nomes=new Set(['Ezra','Lara','Lia','Davi','Tomás','Júlia','Zack','Maria','João','José','Pedro','Carlos','Fernando','Luiz','Luís','Antônio','Antonio','Francisco','Paulo','Lucas','Eduardo','Ricardo','Marcelo','Rafael','Rodrigo','Gabriel','Daniel','Miguel','Bruno','Felipe','Gustavo','Henrique','Marina','Fernanda','Juliana','Mariana','Beatriz','Camila','Amanda','Letícia','Helena','Alice','Laura','Sofia','Jorge','Sérgio','Marcos','Mateus','André','Jesus','Sêneca','Epicteto','Marco','Aurélio','Platão','Sócrates','Aristóteles','Baudrillard','Nietzsche','Zenão']);
+const NOMI0=new Map();const nomes=new Set(['Ana','Ezra','Lara','Lia','Davi','Tomás','Júlia','Zack','Maria','João','José','Pedro','Carlos','Fernando','Luiz','Luís','Antônio','Antonio','Francisco','Paulo','Lucas','Eduardo','Ricardo','Marcelo','Rafael','Rodrigo','Gabriel','Daniel','Miguel','Bruno','Felipe','Gustavo','Henrique','Marina','Fernanda','Juliana','Mariana','Beatriz','Camila','Amanda','Letícia','Helena','Alice','Laura','Sofia','Jorge','Sérgio','Marcos','Mateus','André','Jesus','Sêneca','Epicteto','Marco','Aurélio','Platão','Sócrates','Aristóteles','Baudrillard','Nietzsche','Zenão']);
 const fora=s=>[...new Set(analisa(s).filter(x=>!x.sep&&!x.fim&&!x.nome&&!x.e).map(x=>x.t.toLowerCase()))];
 const deduzidas=s=>[...new Set(analisa(s).filter(x=>x.e?.novo).map(x=>x.t.toLowerCase()))];
 // leitura: a sílaba forte em maiúsculas
@@ -794,7 +794,8 @@ function volta(txt){{const x={bam:'Meu',bem:'Seu',abom:'Nosso'}[txt.trim().toLow
  r=r.replace(/(?<!\p{L})(eu|você|ele|ela|isso|nós|eles|elas|vocês|parece)? ?como se (?:[oa] )?(\p{L}+)(?=[.,!?])/giu,(m,a,b,k,z)=>{const P={eu:'pareço',você:'parece',ele:'parece',ela:'parece',isso:'parece',nós:'parecemos',eles:'parecem',elas:'parecem',vocês:'parecem'},q=QUALN[b.toLowerCase()]||b;return !a&&k&&!/[.!?—] ?$/.test(z.slice(0,k))||a&&/[,] ?$/.test(z.slice(0,k))&&0?m:(/^ /.test(m)?' ':'')+((a?a+' '+P[a.toLowerCase()]:'parece')+' '+q)}).replace(/(?<!\p{L})(causou|causa|causam) ((?:o|a|os|as|um|uma|meu|minha|seu|sua) \p{L}+|ele|ela|você|eles|elas) (\p{L}+[aei]r)(?!\p{L})/giu,(m,a,b,c)=>({causou:'fez',causa:'faz',causam:'fazem'})[a.toLowerCase()]+' '+b+' '+c).replace(/(?<!\p{L})que (eu|você|ele|ela|nós|eles) (\p{L}+) com (ele|ela)(?=[ .,!?]|$)/giu,'com quem $1 $2').replace(/(?<!\p{L})([oa]s?) (?!(?:é|são|era|eram|foi|está|ser|não|nem) )(\p{L}+) mais (grande|pequen[oa])(?!\p{L})/giu,(m,a,b,c)=>a+' '+(c=='grande'?'maior ':'menor ')+b).replace(/(?<!\p{L})(é|era|está|foi) mais (grande|pequen[oa])(?!\p{L})/giu,(m,a,c)=>a+(c=='grande'?' maior':' menor')).replace(/(?<!\p{L})(de|para) em cima(?! d)/gu,'$1 cima').replace(/(?<!\p{L})(de|para) embaixo(?! d)/gu,'$1 baixo').replace(/(?<!\p{L})(está|estão|estava|estavam) em cima(?! d)/gu,'$1 no alto');
  return r.replace(/^([“"—– ]*)(\p{L})/u,(_,a,b)=>a+b.toUpperCase())}).join(' ')).join('')}
 /*FIM VOLTA*/
-return{curta,longa,omite,formas,rascunho,literal,volta,classe,parentes,uso,fonetica,D,acha,analisa,fora,deduzidas,leitura,le,exata,parecidas,procura,oposto,corta,chave,compacto,toks,fold,monta,
- init(d,t,r,en){if(en){EN=true;'the a an is are of to in it and i you he she we they not do does what for on at with my your this that was were be'.split(' ').forEach(x=>oco.add(x))}for(const e of d)D.set(e.w,e);for(const[w,p]of en?[['ni ka','someone'],['nu ka','nobody'],['ni ke','something'],['nu ke','nothing']]:[['ni ka','alguém'],['nu ka','ninguém'],['ni ke','algo'],['nu ke','nada']])if(!D.has(w))D.set(w,{w,pt:p,g:'Expressão'});T=t;R=r;monta()},get T(){return T},get R(){return R},exemplos(w,n=4){const r=new RegExp('(^|[^\\p{L}])'+w.replace(/ /g,'\\s')+'($|[^\\p{L}])','iu');return frases.filter(x=>x.k&&x.fc.split(' ').length>1&&r.test(x.c)).sort((a,b)=>Math.abs(a.c.length-32)-Math.abs(b.c.length-32)).slice(0,n)}}
-})();
+return{VOLTA,GL,curta,longa,omite,formas,rascunho,literal,volta,classe,parentes,uso,fonetica,D,acha,analisa,fora,deduzidas,leitura,le,exata,parecidas,procura,oposto,corta,chave,compacto,toks,fold,monta,
+ init(d,t,r,lg){const en=lg=='en';LX=lg=='en'||lg=='es';if(lg=='es'){FIM={s:'objeto',b:'persona',d:'lugar',t:'momento',h:'sonido o información',v:'acción',r:'vida'};TAM={a:' grande',i:'',u:' pequeño'};NIV={a:'por completo',e:'mucho',o:'un poco',u:'por un momento'};'el la los las un una de del al en y o que a con por para se no es son mi tu su me te lo le'.split(' ').forEach(x=>oco.add(x))}if(en){EN=true;'the a an is are of to in it and i you he she we they not do does what for on at with my your this that was were be'.split(' ').forEach(x=>oco.add(x))}for(const e of d)D.set(e.w,e);for(const[w,p]of lg=='es'?[['ni ka','alguien'],['nu ka','nadie'],['ni ke','algo'],['nu ke','nada']]:en?[['ni ka','someone'],['nu ka','nobody'],['ni ke','something'],['nu ke','nothing']]:[['ni ka','alguém'],['nu ka','ninguém'],['ni ke','algo'],['nu ke','nada']])if(!D.has(w))D.set(w,{w,pt:p,g:'Expressão'});T=t;R=r;monta()},get T(){return T},get R(){return R},exemplos(w,n=4){const r=new RegExp('(^|[^\\p{L}])'+w.replace(/ /g,'\\s')+'($|[^\\p{L}])','iu');return frases.filter(x=>x.k&&x.fc.split(' ').length>1&&r.test(x.c)).sort((a,b)=>Math.abs(a.c.length-32)-Math.abs(b.c.length-32)).slice(0,n)}}
+};
+const Motor=criaMotor();
 if(typeof module!='undefined')module.exports=Motor;

@@ -1,5 +1,7 @@
 # Time and flow
 
+*English · [Português](../../pt/study-and-examples/basic/time-and-flow.md) · [Español](../../es/study-and-examples/basic/time-and-flow.md)*
+
 [Back to the index](../../INDEX.md)
 
 Two families tell when something happens and how far along it is.

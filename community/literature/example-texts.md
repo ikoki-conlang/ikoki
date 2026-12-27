@@ -1,5 +1,7 @@
 # Example texts
 
+*English · [Português](../../pt/community/literature/example-texts.md) · [Español](../../es/community/literature/example-texts.md)*
+
 Sentences, conversations and short texts, side by side in Ikoki, English and Portuguese.
 
 ## How to speak · Iki Eko

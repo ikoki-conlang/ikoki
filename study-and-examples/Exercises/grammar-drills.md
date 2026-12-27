@@ -1,5 +1,7 @@
 # Grammar drills
 
+*English · [Português](../../pt/study-and-examples/Exercises/grammar-drills.md) · [Español](../../es/study-and-examples/Exercises/grammar-drills.md)*
+
 [Back to the index](../../INDEX.md)
 
 ## Put it in the past

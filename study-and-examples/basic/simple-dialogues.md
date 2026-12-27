@@ -1,5 +1,7 @@
 # Simple dialogues
 
+*English · [Português](../../pt/study-and-examples/basic/simple-dialogues.md) · [Español](../../es/study-and-examples/basic/simple-dialogues.md)*
+
 [Back to the index](../../INDEX.md)
 
 Read both parts aloud, then change the names, the place and the time.

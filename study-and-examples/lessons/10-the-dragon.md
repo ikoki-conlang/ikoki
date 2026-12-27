@@ -1,5 +1,7 @@
 # Lesson 10. The dragon
 
+*English · [Português](../../pt/study-and-examples/lessons/10-the-dragon.md) · [Español](../../es/study-and-examples/lessons/10-the-dragon.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can compare, count the hours and read your first story.

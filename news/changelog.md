@@ -1,6 +1,21 @@
 # Changelog
 
+*English · [Português](../pt/news/changelog.md) · [Español](../es/news/changelog.md)*
+
 Letters mark small changes and numbers mark big ones.
+
+## 0.044a (December 2026)
+
+- Spanish has arrived. Choose *Español* at the top of the translator and everything changes with it: menus, games, study cards, texts and the word cards.
+- All 6,666 dictionary entries have a meaning in Spanish, also in the CSV and in the JSON.
+- The translator works from Spanish to ikoki and back. It is the Spanish of Latin America, and it also understands words from Spain, such as *coche* and *ordenador*.
+- The search in Spanish finds words with or without accents.
+- The whole documentation now exists in three languages: English, [Portuguese](../pt/README.md) and [Spanish](../es/README.md), with the lessons, the exercises and the complete rules.
+- The first page has buttons to open the translator online and to download the Windows and Android programs.
+
+*Em português: o tradutor, o dicionário, os textos e os jogos agora existem também em espanhol, o da América Latina, e toda a documentação está em inglês, português e espanhol.*
+
+*En español: el traductor, el diccionario, los textos, los juegos y toda la documentación ahora también están en español.*
 
 ## 0.043c (December 2026)
 

@@ -1,6 +1,8 @@
 # Frequently asked questions
 
-_Version 0.043c_
+*English · [Português](../pt/community/FAQ.md) · [Español](../es/community/FAQ.md)*
+
+_Version 0.044a_
 
 ## General
 
@@ -68,7 +70,7 @@ It happens in every language, and it is not a reason to change a word.
 
 ### Is there a word list I can download?
 
-Yes: [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with English and Portuguese.
+Yes: [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with English, Portuguese and Spanish.
 
 ## Comparisons
 
@@ -88,7 +90,7 @@ Lojban aims at logical precision. Ikoki lets the context fill in what is obvious
 
 ### Can I trust it?
 
-As a draft. It is automatic, works without the internet and makes mistakes, more often in English than in Portuguese. Check the meaning of each word, shown under the translation.
+As a draft. It is automatic, works without the internet and makes mistakes, more often in English and Spanish than in Portuguese. Check the meaning of each word, shown under the translation.
 
 ### Where is my notebook kept?
 

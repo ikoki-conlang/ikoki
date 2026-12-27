@@ -1,6 +1,8 @@
 # 12. N: quantity
 
-_Version 0.043c_
+*English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md)*
+
+_Version 0.044a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 

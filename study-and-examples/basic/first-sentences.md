@@ -1,5 +1,7 @@
 # First sentences
 
+*English · [Português](../../pt/study-and-examples/basic/first-sentences.md) · [Español](../../es/study-and-examples/basic/first-sentences.md)*
+
 [Back to the index](../../INDEX.md)
 
 Cover the English column and read. Every sentence uses common words.

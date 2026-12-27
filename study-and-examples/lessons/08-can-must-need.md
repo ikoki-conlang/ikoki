@@ -1,5 +1,7 @@
 # Lesson 8. Can, must, need
 
+*English · [Português](../../pt/study-and-examples/lessons/08-can-must-need.md) · [Español](../../es/study-and-examples/lessons/08-can-must-need.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can ask for permission and say what you have to do.

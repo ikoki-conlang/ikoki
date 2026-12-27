@@ -1,5 +1,7 @@
 # Vocabulary practice
 
+*English · [Português](../../pt/study-and-examples/Exercises/vocabulary-practice.md) · [Español](../../es/study-and-examples/Exercises/vocabulary-practice.md)*
+
 [Back to the index](../../INDEX.md)
 
 ## Complete the row, from A to U
@@ -64,4 +66,4 @@
 
 </details>
 
-The **Study** and **Games** tabs of the [translator](../../tradutor/) have many more.
+The **Study** and **Games** tabs of the [translator](https://ikoki-conlang.github.io/ikoki/tradutor/) have many more.

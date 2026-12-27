@@ -1,5 +1,7 @@
 # Lesson 1. Hello
 
+*English · [Português](../../pt/study-and-examples/lessons/01-hello.md) · [Español](../../es/study-and-examples/lessons/01-hello.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can greet someone, say your name and say goodbye.

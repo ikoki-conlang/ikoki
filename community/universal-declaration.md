@@ -1,5 +1,7 @@
 # Universal Declaration
 
+*English · [Português](../pt/community/universal-declaration.md) · [Español](../es/community/universal-declaration.md)*
+
 A simplified version of human rights. The English and the Portuguese are plain-language summaries, not the official UN text.
 
 Versão simplificada dos direitos humanos. O inglês e o português são resumos em linguagem simples, não o texto oficial da ONU.

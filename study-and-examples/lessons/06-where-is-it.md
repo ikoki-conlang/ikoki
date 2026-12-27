@@ -1,5 +1,7 @@
 # Lesson 6. Where is it?
 
+*English · [Português](../../pt/study-and-examples/lessons/06-where-is-it.md) · [Español](../../es/study-and-examples/lessons/06-where-is-it.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can point at things and say where they are.

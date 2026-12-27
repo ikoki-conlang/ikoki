@@ -1,5 +1,7 @@
 # Mirror practice
 
+*English · [Português](../../pt/study-and-examples/intermediary/vcv-practice.md) · [Español](../../es/study-and-examples/intermediary/vcv-practice.md)*
+
 [Back to the index](../../INDEX.md)
 
 ## Give the opposite

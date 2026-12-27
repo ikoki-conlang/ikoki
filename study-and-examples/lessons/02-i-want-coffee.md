@@ -1,5 +1,7 @@
 # Lesson 2. I want coffee
 
+*English · [Português](../../pt/study-and-examples/lessons/02-i-want-coffee.md) · [Español](../../es/study-and-examples/lessons/02-i-want-coffee.md)*
+
 [All lessons](README.md)
 
 **By the end:** you can say what you want, refuse, and offer something.

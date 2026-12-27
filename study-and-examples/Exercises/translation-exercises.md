@@ -1,5 +1,7 @@
 # Translation exercises
 
+*English · [Português](../../pt/study-and-examples/Exercises/translation-exercises.md) · [Español](../../es/study-and-examples/Exercises/translation-exercises.md)*
+
 [Back to the index](../../INDEX.md)
 
 There is often more than one good answer. These are the ones used in the example texts.
