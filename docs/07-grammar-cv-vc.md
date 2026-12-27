@@ -1,6 +1,6 @@
 # 07. One-syllable grammar
 
-_Version 0.043b_
+_Version 0.043c_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 

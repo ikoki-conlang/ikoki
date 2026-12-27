@@ -1,6 +1,6 @@
 # Contributing
 
-_Version 0.043b_
+_Version 0.043c_
 
 Issues are welcome in English or Portuguese.
 

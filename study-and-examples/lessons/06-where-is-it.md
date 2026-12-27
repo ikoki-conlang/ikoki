@@ -10,7 +10,7 @@
 |---|---|
 | *da* | this |
 | *de* | that (near you) |
-| *do* | that |
+| *do* | that (over there) |
 | *ki* | where |
 | *odo* | there, over there |
 | *pi* | in, at, on |
@@ -25,7 +25,7 @@
 | *dosi* | table |
 | *doso* | chair |
 | *dosa* | bed |
-| *domo* | room |
+| *domo* | room, bedroom |
 
 ## How it works
 

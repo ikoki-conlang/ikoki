@@ -68,7 +68,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | ikoki | English | Backwards |
 |---|---|---|
 | *da* | this |  |
-| *do* | that |  |
+| *do* | that (over there) |  |
 | *pa* | of, from |  |
 | *pi* | in, at, on |  |
 | *pu* | to, for |  |
@@ -149,7 +149,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *uka* | to answer | *aku*, to ask |
 | *eki* | to teach | *ike*, to learn |
 | *ike* | to learn | *eki*, to teach |
-| *uda* | to take (away) | *adu*, to bring |
+| *uda* | to take (somewhere), to carry away | *adu*, to bring |
 | *adu* | to bring | *uda*, to take (away) |
 | *edi* | to look for, to seek, to fetch | *ide*, to hand over, to deliver |
 | *idu* | to find | *udi*, to lose (something) |
@@ -240,11 +240,11 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *ta* | distant future |  |
+| *ta* | far future (someday, will) |  |
 | *te* | near future (will, going to) |  |
 | *ti* | now |  |
 | *to* | recent past |  |
-| *tu* | distant past |  |
+| *tu* | far past (long ago, used to) |  |
 | *eti* | already | *ite*, still, yet |
 | *ite* | still, yet | *eti*, already |
 | *tizi* | today |  |
@@ -325,7 +325,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *disi* | house, home |  |
 | *dusi* | door |  |
 | *duso* | window |  |
-| *domo* | room |  |
+| *domo* | room, bedroom |  |
 | *dosi* | table |  |
 | *dosa* | bed |  |
 | *doso* | chair |  |
@@ -372,7 +372,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | ikoki | English | Backwards |
 |---|---|---|
 | *tina* | day |  |
-| *tinu* | night |  |
+| *tinu* | night, evening |  |
 | *tine* | morning |  |
 | *tuna* | hour |  |
 | *tenu* | week |  |

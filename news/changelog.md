@@ -2,6 +2,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.043c (December 2026)
+
+- [The complete rules](../RULES.md), with every word family, are now in English.
+- Every English meaning in the dictionary was reviewed, and 53 are now clearer. Words that shared the same English were told apart: *kodi* is a student and *ikebi* a pupil, *do* is that over there, *pro* is finishing an action and *ipa* is at the end of something.
+- *Evening* is now *tinu*, as in *Afimu tinu*. *Tino* is only the afternoon.
+- One rule for stress, without exceptions: *ikoki* has three syllables and is strong in the middle, i**ko**ki. This replaces the change made in 0.043b.
+- The translator always opens with a sentence to try, even after you find the secret.
+
+*Em português: as regras completas agora existem também em inglês, os significados em inglês do dicionário foram revisados, a regra do acento vale para todas as palavras, inclusive ikoki, e o tradutor sempre abre com uma frase para experimentar.*
+
 ## 0.043b (December 2026)
 
 - The translator between English and ikoki makes far fewer mistakes, in both directions: *Ka gi bi?* is now "Who is he?", *Teli izu* is "It rains" and *Alimu* at the start of a sentence is "Courage".

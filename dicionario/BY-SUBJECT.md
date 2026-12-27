@@ -40,7 +40,7 @@
 | aima | to control |
 | amia | to lose control |
 | aime | to demand |
-| emia | to give up, to renounce |
+| emia | to renounce, to give up (something) |
 | aimi | to focus |
 | imia | to get distracted |
 | aimo | to deserve |
@@ -210,7 +210,7 @@
 | aha | ah, I see |
 | ehe | laughter, to laugh |
 | ihi | to say |
-| oho | surprise, what a surprise |
+| oho | what a surprise, surprise |
 | uhu | hooray! |
 | ohibi | clown |
 | ohibidi | circus |
@@ -390,7 +390,7 @@
 | Word | English |
 |---|---|
 | adu | to bring |
-| uda | to take (away) |
+| uda | to take (somewhere), to carry away |
 | adi | to arrive |
 | ida | to depart |
 | ade | to come |
@@ -508,7 +508,7 @@
 | ete | while, during |
 | iti | to last |
 | utu | once upon a time |
-| atuti | eve |
+| atuti | eve (the day before) |
 | itiso | clock hand |
 
 ## Action and relation, will and duty
@@ -595,7 +595,7 @@
 | baze | to toss up |
 | bazi | to throw |
 | bazo | to spill |
-| bazu | to drop, to let fall |
+| bazu | to let go of, to let fall |
 | bava | to blow |
 | bave | to listen |
 | bavi | to look, to watch |
@@ -1525,7 +1525,7 @@
 
 | Word | English |
 |---|---|
-| fali | correspondent |
+| fali | corresponding, matching |
 
 ## Cosmos
 
@@ -1574,8 +1574,8 @@
 | huvu | dismissed, unfounded |
 | havovi | to appeal |
 | havevi | to contest |
-| hivivi | to testify, to give a statement |
-| hivavi | to swear |
+| hivivi | to give a statement, to testify |
+| hivavi | to swear (an oath) |
 
 ## Crime
 
@@ -1875,7 +1875,7 @@
 | gazu | sixteenth note |
 | geza | quadruple meter |
 | geze | triple meter |
-| gezi | measure, bar |
+| gezi | bar (music), measure |
 | gezo | duple meter |
 | giza | downbeat, strong beat |
 | gizi | beat, pulse |
@@ -2006,8 +2006,8 @@
 | na uno | each, each one |
 | la hu | nor, not even |
 | iki da | thus, so, like this |
-| da ke | that, it |
-| do ke | that (far) |
+| da ke | this thing, that, it |
+| do ke | that thing (over there), that |
 | ni efa | several, various |
 | pa toni | current |
 | pa daba | worldwide, international |
@@ -2346,7 +2346,7 @@
 | kidu | elementary school |
 | koda | doctor (PhD) |
 | kode | specialist, expert |
-| kodi | college student |
+| kodi | student, college student |
 | kodo | beginner |
 | kodu | layperson |
 | kadavi | to philosophize |
@@ -2547,7 +2547,7 @@
 | Word | English |
 |---|---|
 | taza | prosperity |
-| taze | calm, good times |
+| taze | good times, calm |
 | tazi | fortune |
 | tazo | setback |
 | tazu | adversity |
@@ -3004,7 +3004,7 @@
 | uklisi | lamp, flashlight, lantern |
 | uklisa | chandelier |
 | uklisu | candle |
-| iredi | bedroom, dormitory |
+| iredi | dormitory, sleeping quarters |
 | dasasu | eaves |
 | isisi | grille, bars, railing |
 | dusosa | stained glass |
@@ -3016,7 +3016,7 @@
 | dusidi | porch, veranda |
 | prisidi | kitchen |
 | esisa | curtain |
-| uklisudi | sconce, candlestick |
+| uklisudi | sconce, candle holder |
 | eflisi | parapet, handrail |
 | uvedi | living room |
 | erusi | oven |
@@ -3056,7 +3056,7 @@
 
 | Word | English |
 |---|---|
-| domo | room |
+| domo | room, bedroom |
 | dema | hotel |
 | dama | palace |
 | dame | castle |
@@ -3064,7 +3064,7 @@
 | damo | apartment |
 | damu | hut, cabin |
 | doma | hall, main room |
-| domi | chamber |
+| domi | chamber, any room (of a house) |
 | domu | bathroom |
 | damosi | condominium |
 | deme | inn |
@@ -3205,14 +3205,14 @@
 | mezo | resignation (acceptance) |
 | mezu | inner revolt |
 | miza | impassivity |
-| mizi | affect |
+| mizi | affect (feeling) |
 | mizo | disturbance (of the mind) |
 | mizu | torment |
 | moza | the good |
 | moze | preferred (Stoicism) |
 | mozi | indifferent (Stoicism) |
 | mozo | dispreferred (Stoicism) |
-| mozu | the evil |
+| mozu | evil, the evil |
 | muza | premeditation of adversity |
 | muzi | attention to the present |
 | muzu | examination of conscience |
@@ -3539,7 +3539,7 @@
 | heli | legal interest, legal good |
 | helo | usufruct |
 | helu | seizure of assets |
-| hila | will, testament |
+| hila | will (legal document), testament |
 | hili | inventory of an estate |
 | hilo | division of assets |
 | holi | compensation, damages |
@@ -3779,7 +3779,7 @@
 | prese | dinner |
 | presi | meal |
 | preso | breakfast |
-| presu | snack, appetizer |
+| presu | appetizer, snack |
 | presivi | to have a meal |
 | presevi | to have dinner |
 | presavi | to have lunch |
@@ -3802,7 +3802,7 @@
 | niso | centimeter |
 | nisu | millimeter |
 | nosa | ton |
-| nose | kilogram |
+| nose | kilogram, kilo |
 | nosi | weight |
 | noso | gram |
 | nosu | milligram |
@@ -3998,7 +3998,7 @@
 | kemo | to notice, to perceive |
 | kemu | attention |
 | kime | idea |
-| kimi | reason |
+| kimi | reason, being right |
 | kimo | to think |
 | kimu | thought |
 | komi | imagination |
@@ -4873,7 +4873,7 @@
 | uyuna | barely shallow |
 | asaxu | extremely long |
 | asexu | very long |
-| asixu | long |
+| asixu | long (in length) |
 | asoxu | a little long |
 | asuxu | barely long |
 | uxasa | extremely short (in length) |
@@ -5682,7 +5682,7 @@
 | ukri | to take, to grab |
 | irku | to give back, to return |
 | agri | to intensify |
-| irga | to soften, to ease |
+| irga | to ease, to soften |
 | egri | to thicken |
 | irge | to thin |
 | igri | to reinforce |
@@ -5934,7 +5934,7 @@
 | da | this |
 | de | that (near you) |
 | di | it |
-| do | that |
+| do | that (over there) |
 | du | that one far away |
 
 ## Particle, place (-s)
@@ -5972,9 +5972,9 @@
 | Word | English |
 |---|---|
 | pra | about to |
-| pre | at the start of |
+| pre | starting (an action) |
 | pri | in progress (-ing) |
-| pro | at the end of |
+| pro | finishing (an action) |
 | pru | completed |
 
 ## Particle, side
@@ -5991,11 +5991,11 @@
 
 | Word | English |
 |---|---|
-| ta | distant future |
+| ta | far future (someday, will) |
 | te | near future (will, going to) |
 | ti | now |
 | to | recent past |
-| tu | distant past |
+| tu | far past (long ago, used to) |
 
 ## Particle, will and duty
 
@@ -6442,7 +6442,7 @@
 | neli | current price |
 | nelu | price support |
 | nila | candle high |
-| nili | candle, candlestick |
+| nili | candle (price chart), candlestick |
 | nilu | candle low |
 | nola | price breakout |
 | noli | test of a level |
@@ -6459,7 +6459,7 @@
 
 | Word | English |
 |---|---|
-| hafa | certainly, surely |
+| hafa | surely, certainly |
 | hafi | possibly, possible |
 | hifa | mainly |
 | hife | especially |
@@ -6931,7 +6931,7 @@
 | kude | passing grade, passing |
 | kudi | grade (school) |
 | kudo | remedial period, second chance |
-| kudu | failing (at school) |
+| kudu | failing (at school), fail |
 | kudevi | to pass a student |
 | kuduvi | to fail a student |
 
@@ -6989,7 +6989,7 @@
 | gope | handball |
 | gopi | volleyball |
 | gupi | referee |
-| gapova | to tie, to draw |
+| gapova | to draw (a game), to tie |
 | gapivi | to score |
 | gipobi | cyclist |
 | gupa | sending-off (red card) |
@@ -7254,22 +7254,22 @@
 
 | Word | English |
 |---|---|
-| blem | bell (ding) |
-| tek | scissors, click (snip) |
-| krak | crack, snap |
-| kak | crow (caw) |
-| tin | glass, china (clink) |
-| ue | mild puzzlement, huh |
-| ai | pain, ouch |
-| ei | calling attention, hey |
-| ua | admiration, wow |
+| blem | ding (bell) |
+| tek | snip (scissors), click |
+| krak | snap, crack |
+| kak | caw (crow) |
+| tin | clink (glass, china) |
+| ue | huh (mild puzzlement) |
+| ai | ouch (pain) |
+| ei | hey (calling attention) |
+| ua | wow (admiration) |
 | mian | meow |
 | tik | tick |
 | tak | tock |
 | tik tak | tick-tock |
 | hum | hmm |
 | atix | achoo |
-| ui | small fright, oh |
+| ui | oh (small fright) |
 | dun | thud, tumble |
 | tek tek | snip-snip of scissors |
 
@@ -7292,7 +7292,7 @@
 | Word | English |
 |---|---|
 | haki | question |
-| heki | conversation |
+| heki | conversation, chat |
 | hika | shout, scream |
 | hiki | voice |
 | hiku | murmur, whisper |
@@ -7301,7 +7301,7 @@
 | eduhi | call, invitation |
 | ihehi | gossip |
 | eglihi | compliment, praise |
-| hoki | speech, manner of language |
+| hoki | manner of speaking, speech |
 | haka | interrogation |
 | hake | questionnaire |
 | heka | controversy |
@@ -7777,8 +7777,8 @@
 | tina | day |
 | tine | morning |
 | tini | time |
-| tino | afternoon, evening |
-| tinu | night |
+| tino | afternoon |
+| tinu | night, evening |
 | tona | distant future |
 | tone | future |
 | toni | present (time) |
@@ -7801,7 +7801,7 @@
 | Word | English |
 |---|---|
 | tifa | in the future |
-| tife | later, afterward |
+| tife | afterward, later |
 | tifi | currently |
 | tifo | recently |
 | tifu | formerly, in the old days |
@@ -7876,7 +7876,7 @@
 | vode | submarine |
 | vodavi | to sail, to navigate |
 | videva | motor racing |
-| vodi | vessel, craft |
+| vodi | watercraft, vessel |
 
 ## Treats and vices
 
@@ -8060,7 +8060,7 @@
 | pili | water |
 | pali | ice |
 | peli | oil |
-| pelu | gasoline |
+| pelu | gasoline, gas |
 | pele | diesel |
 | pela | petroleum |
 | palo | hail |
@@ -8112,7 +8112,7 @@
 | tili | thunder |
 | tala | tornado |
 | talo | whirlwind |
-| tela | storm |
+| tela | rainstorm, storm |
 | telo | drizzle |
 
 ## Weaving
@@ -8268,7 +8268,7 @@
 | ikodi | office |
 | ikosa | blackboard |
 | ikosu | chalk |
-| ikebi | student |
+| ikebi | pupil, student |
 | ikedi | classroom |
 | ekibi | teacher |
 | ekivi | teaching |

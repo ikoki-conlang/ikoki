@@ -28,7 +28,7 @@ Start here. Learn a group a day, and say each word aloud.
 | *duso* | window |
 | *dosi* | table |
 | *dosa* | bed |
-| *domo* | room |
+| *domo* | room, bedroom |
 | *viso* | key |
 
 ## Food and drink
@@ -86,8 +86,8 @@ Start here. Learn a group a day, and say each word aloud.
 |---|---|
 | *tina* | day |
 | *tine* | morning |
-| *tino* | afternoon, evening |
-| *tinu* | night |
+| *tino* | afternoon |
+| *tinu* | night, evening |
 | *tizi* | today |
 | *atizu* | tomorrow |
 | *uzita* | yesterday |

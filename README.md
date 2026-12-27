@@ -4,7 +4,7 @@
 
 A constructed language made to be learned by deduction: once you know a few words, you can guess others.
 
-**Version 0.043b** · 6,666 dictionary entries · public domain
+**Version 0.043c** · 6,666 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -51,7 +51,7 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [Ten lessons](study-and-examples/lessons/README.md): a course from zero.
 - [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
 - [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English and Portuguese. To use it online, follow the website link in the *About* box of this repository. To use it offline, download [index.html](tradutor/index.html) and open it in a browser.
-- [REGRAS.md](REGRAS.md): the full rules and every word family, in Portuguese.
+- [RULES.md](RULES.md): the full rules and every word family. Also [in Portuguese](REGRAS.md).
 
 ## Where it stands
 

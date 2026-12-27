@@ -8,11 +8,11 @@ Two families tell when something happens and how far along it is.
 
 | Ikoki | English |
 |---|---|
-| *ta* | distant future |
+| *ta* | far future (someday, will) |
 | *te* | near future (will, going to) |
 | *ti* | now |
 | *to* | recent past |
-| *tu* | distant past |
+| *tu* | far past (long ago, used to) |
 
 They go before the action. In the present, use nothing.
 
@@ -29,9 +29,9 @@ Tense counts until the end of the sentence. A story can open with *To.* alone an
 | Ikoki | English |
 |---|---|
 | *pra* | about to |
-| *pre* | at the start of |
+| *pre* | starting (an action) |
 | *pri* | in progress (-ing) |
-| *pro* | at the end of |
+| *pro* | finishing (an action) |
 | *pru* | completed |
 
 | Ikoki | English |

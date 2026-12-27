@@ -379,7 +379,7 @@ ahutu,minimamente urgente,"Contrários, posse e tempo",,,barely urgent,"Opposite
 ahuxu,minimamente honrado,"Contrários, emoção e jeito",,,barely honored,"Opposites, emotion and manner"
 ahuyu,minimamente imparcial,"Contrários, valor e julgamento",,,barely impartial,"Opposites, value and judgment"
 ahuzu,minimamente convicto,"Contrários, valor e julgamento",,,barely certain,"Opposites, value and judgment"
-ai,dor,Som ou reação,,,"pain, ouch",Sound or reaction
+ai,dor,Som ou reação,,,ouch (pain),Sound or reaction
 aiba,elogiar,Ação abstrata,,,to praise,Abstract action
 aibe,"consolar, confortar",Ação abstrata,,,to comfort,Abstract action
 aibi,atender,Ação abstrata,,,"to attend to, to serve",Abstract action
@@ -746,7 +746,7 @@ asidi,entrada,Casa,asi,lugar de entrar,entrance,House
 asitu,duradouro,"Contrários, posse e tempo",,,lasting,"Opposites, possession and time"
 asivu,aberto,"Contrários, sem grau",,,open,"Opposites, without degree"
 asivu kano,código aberto,Expressão,,código que se abriu,open source,Expressions
-asixu,comprido,"Contrários, forma e matéria",,,long,"Opposites, form and matter"
+asixu,comprido,"Contrários, forma e matéria",,,long (in length),"Opposites, form and matter"
 asiyu,"externo, exterior, o lado de fora","Contrários, sem grau",,,"external, outer, exterior, the outside","Opposites, without degree"
 asizu,pesado,"Contrários, forma e matéria",,,heavy,"Opposites, form and matter"
 aso,ultrapassar,"Ação e relação, forma e limite",,,"to go past, to overtake","Action and relation, form and limit"
@@ -784,7 +784,7 @@ atovu,um pouco seguro,"Contrários, valor e julgamento",,,a little safe,"Opposit
 atoyu,um pouco moderno,"Contrários, posse e tempo",,,a little modern,"Opposites, possession and time"
 atri,escolher,"Encontro, pares",,,to choose,Pairs of actions
 atu,antes,"Ação e relação, tempo",,,before,"Action and relation, time"
-atuti,véspera,"Ação e relação, tempo",atu,momento de antes,eve,"Action and relation, time"
+atuti,véspera,"Ação e relação, tempo",atu,momento de antes,eve (the day before),"Action and relation, time"
 atutu,minimamente maduro,"Contrários, emoção e jeito",,,barely mature,"Opposites, emotion and manner"
 atuvu,minimamente seguro,"Contrários, valor e julgamento",,,barely safe,"Opposites, value and judgment"
 atuyu,minimamente moderno,"Contrários, posse e tempo",,,barely modern,"Opposites, possession and time"
@@ -926,7 +926,7 @@ baze,jogar para o alto,Ações do corpo,,,to toss up,Actions of the body
 bazi,"lançar, jogar",Ações do corpo,,,to throw,Actions of the body
 baziva,saque,Ações do corpo,bazi,grande ação de lançar,withdrawal (of money),Actions of the body
 bazo,derramar,Ações do corpo,,,to spill,Actions of the body
-bazu,"largar, soltar da mão",Ações do corpo,,,"to drop, to let fall",Actions of the body
+bazu,"largar, soltar da mão",Ações do corpo,,,"to let go of, to let fall",Actions of the body
 be,você,"Partícula, pessoa",,,you,"Particle, person"
 beba,sujeito,O eu,,,subject (self),The self
 bebi,o próximo,O eu,,,"one's neighbor, the other person",The self
@@ -1101,7 +1101,7 @@ bizi,nadar,Movimento,,,to swim,Movement
 bizu,mergulhar,Movimento,,,to dive,Movement
 bla,"por inteiro, totalmente, completamente","Escala, identidade",,,"entirely, totally, completely","Scale, identity"
 ble,por natureza,"Escala, identidade",,,by nature,"Scale, identity"
-blem,sino,Som ou reação,,,bell (ding),Sound or reaction
+blem,sino,Som ou reação,,,ding (bell),Sound or reaction
 bli,no seu papel,"Escala, identidade",,,in one's role,"Scale, identity"
 blo,em parte de si,"Escala, identidade",,,in part of oneself,"Scale, identity"
 blu,fora de si,"Escala, identidade",,,beside oneself,"Scale, identity"
@@ -1207,7 +1207,7 @@ buyo,nervo,"Corpo, de fora para dentro",,,nerve,"Body, from the outside in"
 buyu,osso,"Corpo, de fora para dentro",,,bone,"Body, from the outside in"
 buyusa,esqueleto,Ossos e músculos,buyu,os ossos todos,skeleton,Bones and muscles
 da,"este, isto","Partícula, lugar",,,this,"Particle, place"
-da ke,isso,Expressão,,,"that, it",Expressions
+da ke,isso,Expressão,,,"this thing, that, it",Expressions
 daba,mundo,Cidade,,,world,City
 dabe,continente,Cidade,,,continent,City
 dabi,território,Cidade,,,territory,City
@@ -1405,8 +1405,8 @@ dixo,chiqueiro,No campo,,,pigsty,In the country
 dixu,galinheiro,No campo,,,chicken coop,In the country
 diyi,estabilidade,"Contrários, forma e matéria",,,stability,"Opposites, form and matter"
 dizi,destino da alma,"Contrários, coisas e acontecimentos",,,destiny of the soul,"Opposites, things and events"
-do,aquele,"Partícula, lugar",,,that,"Particle, place"
-do ke,aquilo,Expressão,,,that (far),Expressions
+do,aquele,"Partícula, lugar",,,that (over there),"Particle, place"
+do ke,aquilo,Expressão,,,"that thing (over there), that",Expressions
 doba,parque,Cidade,,,park,City
 dobo,praça,Cidade,,,square (plaza),City
 doda,construção,Construção,,,construction,Construction
@@ -1420,8 +1420,8 @@ doli,lado,Lugar,,,side,Place
 doliri,caranguejo,Lugar,doli,vida de lado,crab,Place
 dolu,"verso, a parte de trás",Lugar,,,back (reverse side),Place
 doma,"salão, sala principal",Moradia,,,"hall, main room",Housing
-domi,cômodo,Moradia,,,chamber,Housing
-domo,quarto,Moradia,,,room,Housing
+domi,cômodo,Moradia,,,"chamber, any room (of a house)",Housing
+domo,quarto,Moradia,,,"room, bedroom",Housing
 domu,banheiro,Moradia,,,bathroom,Housing
 dono,cinquenta,Número,,,fifty,Number
 donu,noventa,Número,,,ninety,Number
@@ -1559,7 +1559,7 @@ eho,dizer a verdade,"Ação e relação, certeza e fala",,,to tell the truth,"Ac
 ehu,gritar,"Ação e relação, certeza e fala",,,to shout,"Action and relation, certainty and speech"
 ehuri,corvo,Animais,ehu,vida que grita,"raven, crow",Animals
 ehuvu,vaiar,"Ação e relação, certeza e fala",ehu,pequena ação de gritar,to boo,"Action and relation, certainty and speech"
-ei,"chamar a atenção, ei",Som ou reação,,,"calling attention, hey",Sound or reaction
+ei,"chamar a atenção, ei",Som ou reação,,,hey (calling attention),Sound or reaction
 eka,estranhar,"Ação e relação, conhecimento",,,to find strange,"Action and relation, knowledge"
 eke,qual,"Ação e relação, conhecimento",,,which,"Action and relation, knowledge"
 eki,ensinar,"Ação e relação, conhecimento",,,to teach,"Action and relation, knowledge"
@@ -1581,7 +1581,7 @@ eloso,cadarço,"Ação e relação, ligação",elo,objeto de conectar,shoelace,"
 elu,quanto mais,"Ação e relação, ligação",,,the more,"Action and relation, linking"
 ema,desapegar-se de,"Ação e relação, vontade e dever",,,to let go of (emotionally),"Action and relation, will and duty"
 eme,tanto faz,"Ação e relação, vontade e dever",,,"whatever, it doesn't matter","Action and relation, will and duty"
-emia,"abrir mão de, renunciar",Ação abstrata,,,"to give up, to renounce",Abstract action
+emia,"abrir mão de, renunciar",Ação abstrata,,,"to renounce, to give up (something)",Abstract action
 emo,pedir,"Ação e relação, vontade e dever",,,"to ask for, please","Action and relation, will and duty"
 emo ogli,desculpa,Expressão,,,"sorry, excuse me",Expressions
 emu,precisar de,"Ação e relação, vontade e dever",,,to need,"Action and relation, will and duty"
@@ -1645,7 +1645,7 @@ fa abipu,"melhor amigo, melhor amiga",Mundo geek,,o mais amigo,best friend,Geek 
 faha,felizmente,Modo de dizer,,,fortunately,Ways of saying
 fahi,aparentemente,Modo de dizer,,,apparently,Ways of saying
 fahu,infelizmente,Modo de dizer,,,unfortunately,Ways of saying
-fali,correspondente,Correspondência,,,correspondent,Correspondence
+fali,correspondente,Correspondência,,,"corresponding, matching",Correspondence
 fape,conhecer,Condição das coisas,,,to know (a person or place),Condition of things
 fapi,"conhecido, que se conhece",Condição das coisas,,,known,Condition of things
 fe,mais,"Partícula, comparação",,,more,"Particle, comparison"
@@ -1754,7 +1754,7 @@ gape,medalha,Placar,,,medal,Scoreboard
 gapi,pontuação,Placar,,,score,Scoreboard
 gapivi,pontuar,Placar,gapi,,to score,Scoreboard
 gapo,empate,Placar,,,"tie, draw",Scoreboard
-gapova,empatar,Placar,gapo,grande ação de empate,"to tie, to draw",Scoreboard
+gapova,empatar,Placar,gapo,grande ação de empate,"to draw (a game), to tie",Scoreboard
 gapu,eliminação,Placar,,,elimination,Scoreboard
 gara,"maestro, regente",Quem faz música,,,conductor,Music makers
 gare,"compositor, compositora",Quem faz música,,,composer,Music makers
@@ -1888,7 +1888,7 @@ geyu,modo menor,Harmonia,,,minor mode,Harmony
 geyu anu,lá menor,Expressão,,modo menor da nota seis,A minor,Expressions
 geza,compasso quaternário,Duração e compasso,,,quadruple meter,Duration and meter
 geze,compasso ternário,Duração e compasso,,,triple meter,Duration and meter
-gezi,compasso,Duração e compasso,,,"measure, bar",Duration and meter
+gezi,compasso,Duração e compasso,,,"bar (music), measure",Duration and meter
 gezo,compasso binário,Duração e compasso,,,duple meter,Duration and meter
 gi,"ser, estar","Partícula, vida e estado",,,to be,"Particle, life and state"
 gi blu,"estar louco, louca",Expressão,,estar fora de si,to be crazy,Expressions
@@ -2177,7 +2177,7 @@ hadi,reunião,Reuniões,,,meeting,Meetings
 hado,comissão,Reuniões,,,commission,Meetings
 hadu,consulta,Reuniões,,,"consultation, appointment",Meetings
 haduvi,consultar,Reuniões,hadu,,to consult,Meetings
-hafa,certamente,Probabilidade e destaque,,,"certainly, surely",Probability and emphasis
+hafa,certamente,Probabilidade e destaque,,,"surely, certainly",Probability and emphasis
 hafi,"possivelmente, possível",Probabilidade e destaque,,,"possibly, possible",Probability and emphasis
 haga,direito constitucional,Ramos do direito,,,constitutional law,Branches of law
 hage,direito administrativo,Ramos do direito,,,administrative law,Branches of law
@@ -2247,7 +2247,7 @@ hego,direito do consumidor,Ramos do direito,,,consumer law,Branches of law
 hegu,direito de família,Ramos do direito,,,family law,Branches of law
 heka,polêmica,Fala,,,controversy,Speech
 heke,diálogo,Fala,,,dialogue,Speech
-heki,conversa,Fala,,,conversation,Speech
+heki,conversa,Fala,,,"conversation, chat",Speech
 hekivi,dialogar,Fala,heki,,to dialogue,Speech
 heko,bate-papo,Fala,,,chat,Speech
 heku,cochicho,Fala,,,whispering,Speech
@@ -2318,7 +2318,7 @@ hika,grito,Fala,,,"shout, scream",Speech
 hiki,voz,Fala,,,voice,Speech
 hiku,"murmúrio, sussurro",Fala,,,"murmur, whisper",Speech
 hikuku,ronronar,Repetição,hiku,"murmúrio, sem parar",to purr,Repetition
-hila,testamento,Vínculos legais,,,"will, testament",Legal ties
+hila,testamento,Vínculos legais,,,"will (legal document), testament",Legal ties
 hili,inventário de bens,Vínculos legais,,,inventory of an estate,Legal ties
 hilo,partilha,Vínculos legais,,,division of assets,Legal ties
 hilovi,partilhar bens,Vínculos legais,hilo,,to divide assets,Legal ties
@@ -2341,9 +2341,9 @@ hita,prisão preventiva,Penas e prazos,,,pretrial detention,Penalties and deadli
 hiti,prisão temporária,Penas e prazos,,,temporary detention,Penalties and deadlines
 hitu,flagrante,Penas e prazos,,,caught in the act,Penalties and deadlines
 hiva,juramento,Atos do processo,,,oath,Court proceedings
-hivavi,jurar,Atos do processo,hiva,,to swear,Court proceedings
+hivavi,jurar,Atos do processo,hiva,,to swear (an oath),Court proceedings
 hivi,depoimento,Atos do processo,,,"testimony, deposition",Court proceedings
-hivivi,depor,Atos do processo,hivi,,"to testify, to give a statement",Court proceedings
+hivivi,depor,Atos do processo,hivi,,"to give a statement, to testify",Court proceedings
 hivu,perjúrio,Atos do processo,,,perjury,Court proceedings
 hixi,grau de honra,"Contrários, emoção e jeito",,,degree of honor,"Opposites, emotion and manner"
 hiyi,postura,"Contrários, valor e julgamento",,,"posture, stance","Opposites, value and judgment"
@@ -2358,7 +2358,7 @@ hobivi,periciar,Pessoas do tribunal,hobi,,to examine as an expert,People in cour
 hobo,tabelião,Pessoas do tribunal,,,notary,People in court
 hogi,"direito, ciência das leis",Ramos do direito,,,law (the discipline),Branches of law
 hoka,oratória,Fala,,,oratory,Speech
-hoki,linguagem,Fala,,,"speech, manner of language",Speech
+hoki,linguagem,Fala,,,"manner of speaking, speech",Speech
 hoki pa kaki,linguagem de programação,Expressão,,linguagem do software,programming language,Expressions
 hoko,sotaque,Fala,,,accent,Speech
 hoku,gíria,Fala,,,slang,Speech
@@ -2488,7 +2488,7 @@ iho,falar sério,"Ação e relação, certeza e fala",,,to speak seriously,"Acti
 ihu,confiar,"Ação e relação, certeza e fala",,,to trust,"Action and relation, certainty and speech"
 ika,esquecer,"Ação e relação, conhecimento",,,to forget,"Action and relation, knowledge"
 ike,aprender,"Ação e relação, conhecimento",,,to learn,"Action and relation, knowledge"
-ikebi,aluno,Escrita e estudo,ike,,student,Writing and study
+ikebi,aluno,Escrita e estudo,ike,,"pupil, student",Writing and study
 ikedi,sala de aula,Escrita e estudo,ike,,classroom,Writing and study
 ikehi,"prova, exame de escola",Escrita e estudo,ike,informação do aprender,"test, exam",Writing and study
 iki,como,"Ação e relação, conhecimento",,,how,"Action and relation, knowledge"
@@ -2585,7 +2585,7 @@ irdi,frustrar,"Encontro, pares",,,to frustrate,Pairs of actions
 irdo,decompor,"Encontro, pares",,,to decompose,Pairs of actions
 irdu,extinguir,"Encontro, pares",,,"to extinguish, to abolish",Pairs of actions
 ire,"adormecer, dormir","Ação e relação, vida e estado",,,"to fall asleep, to sleep","Action and relation, life and state"
-iredi,dormitório,Casa,ire,,"bedroom, dormitory",House
+iredi,dormitório,Casa,ire,,"dormitory, sleeping quarters",House
 irehi,canção de ninar,"Ação e relação, vida e estado",ire,som ou saber de adormecer,lullaby,"Action and relation, life and state"
 iresi,rede de dormir,Casa,ire,objeto de dormir,hammock,House
 iretu,"soneca, cochilo",Mundo geek,ire,pequeno momento de dormir,nap,Geek world
@@ -2598,7 +2598,7 @@ irfevi,escorregar,Ações,irfe,o ato de afrouxar,to slip,Actions
 irfi,deixar cair,"Encontro, pares",,,to drop,Pairs of actions
 irfo,desamarrar,"Encontro, pares",,,to untie,Pairs of actions
 irfu,"soltar, deixar","Encontro, pares",,,"to let go, to leave",Pairs of actions
-irga,suavizar,"Encontro, pares",,,"to soften, to ease",Pairs of actions
+irga,suavizar,"Encontro, pares",,,"to ease, to soften",Pairs of actions
 irge,afinar,"Encontro, pares",,,to thin,Pairs of actions
 irgi,desgastar,"Encontro, pares",,,to wear out,Pairs of actions
 irgo,espalhar,"Encontro, pares",,,to scatter,Pairs of actions
@@ -2715,7 +2715,7 @@ kahesu,"página, folha de papel, bilhete",Escrita e estudo,kahe,pequena forma do
 kahi,poema,Escrita e estudo,,,poem,Writing and study
 kaho,capítulo,Escrita e estudo,,,chapter,Writing and study
 kahu,verso,Escrita e estudo,,,verse,Writing and study
-kak,corvo,Som ou reação,,,crow (caw),Sound or reaction
+kak,corvo,Som ou reação,,,caw (crow),Sound or reaction
 kaka,framework,Programação,,,framework,Programming
 kake,biblioteca de código,Programação,,,code library,Programming
 kaki,software,Programação,,,software,Programming
@@ -2906,7 +2906,7 @@ kilevi,atualizar,Mundo digital,kile,,to update,Digital world
 kili,configuração,Mundo digital,,,settings,Digital world
 kilu,desinstalação,Mundo digital,,,uninstallation,Digital world
 kime,ideia,Mente,,,idea,Mind
-kimi,razão,Mente,,,reason,Mind
+kimi,razão,Mente,,,"reason, being right",Mind
 kimo,pensar,Mente,,,to think,Mind
 kimu,pensamento,Mente,,,thought,Mind
 kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind
@@ -2976,7 +2976,7 @@ kobo,trecho,Telas,,,excerpt,Screens
 kobu,legenda,Telas,,,subtitle,Screens
 koda,doutor,Saberes,,,doctor (PhD),Fields of knowledge
 kode,especialista,Saberes,,,"specialist, expert",Fields of knowledge
-kodi,estudante,Saberes,,,college student,Fields of knowledge
+kodi,estudante,Saberes,,,"student, college student",Fields of knowledge
 kodo,iniciante,Saberes,,,beginner,Fields of knowledge
 kodu,leigo,Saberes,,,layperson,Fields of knowledge
 koga,epopeia,Publicação,,,epic,Publishing
@@ -3038,7 +3038,7 @@ kozi,filosofia de vida,Filosofia,,,philosophy of life,Philosophy
 kozo,epicurismo,Filosofia,,,Epicureanism,Philosophy
 kozu,hedonismo,Filosofia,,,hedonism,Philosophy
 kra,ser dono de,"Escala, posse",,,to own,"Scale, possession"
-krak,estalo,Som ou reação,,,"crack, snap",Sound or reaction
+krak,estalo,Som ou reação,,,"snap, crack",Sound or reaction
 kre,"ter, possuir","Escala, posse",,,to have,"Scale, possession"
 kre luzu,mal-assombrada,Expressão,,tem fantasmas,haunted,Expressions
 kre mava,poderoso,Expressão,,,powerful,Expressions
@@ -3059,7 +3059,7 @@ kude,aprovação na escola,Escola,,,"passing grade, passing",School
 kudevi,aprovar o aluno,Escola,kude,ação de aprovação na escola,to pass a student,School
 kudi,"nota escolar, nota da prova",Escola,,,grade (school),School
 kudo,recuperação na escola,Escola,,,"remedial period, second chance",School
-kudu,reprovação,Escola,,,failing (at school),School
+kudu,reprovação,Escola,,,"failing (at school), fail",School
 kuduvi,reprovar,Escola,kudu,ação de reprovação,to fail a student,School
 kuga,roteiro,Publicação,,,script,Publishing
 kugi,enredo,Publicação,,,plot,Publishing
@@ -3545,7 +3545,7 @@ mivuvi,sugerir,Poder,mivu,,to suggest,Power
 mixi,vontade própria,"Contrários, sem grau",,,own will,"Opposites, without degree"
 miyi,agrado,"Contrários, sentidos",,,agreeableness,"Opposites, senses"
 miza,impassibilidade,Vida interior,,,impassivity,Inner life
-mizi,afeto,Vida interior,,,affect,Inner life
+mizi,afeto,Vida interior,,,affect (feeling),Inner life
 mizo,perturbação,Vida interior,,,disturbance (of the mind),Inner life
 mizova,perturbar,Vida interior,mizo,grande ação de perturbação,to disturb,Inner life
 mizu,tormento,Vida interior,,,torment,Inner life
@@ -3582,7 +3582,7 @@ moza,o bem,Vida interior,,,the good,Inner life
 moze,"preferível, no estoicismo",Vida interior,,,preferred (Stoicism),Inner life
 mozi,"indiferente, no estoicismo",Vida interior,,,indifferent (Stoicism),Inner life
 mozo,"não preferível, no estoicismo",Vida interior,,,dispreferred (Stoicism),Inner life
-mozu,o mal,Vida interior,,,the evil,Inner life
+mozu,o mal,Vida interior,,,"evil, the evil",Inner life
 mu,"proibido, não (em ordens)","Partícula, vontade e dever",,,"forbidden, do not (in commands)","Particle, will and duty"
 mubi,participação,Governo,,,participation,Government
 mubo,voto,Governo,,,vote,Government
@@ -3787,7 +3787,7 @@ nikihi,tabuada,Números,niki,som ou saber de cálculo,multiplication table,Numbe
 nikisi,calculadora,Números,niki,,calculator,Numbers
 nikivi,calcular,Números,niki,,to calculate,Numbers
 nila,máxima do candle,Preço em movimento,,,candle high,Price in motion
-nili,candle,Preço em movimento,,,"candle, candlestick",Price in motion
+nili,candle,Preço em movimento,,,"candle (price chart), candlestick",Price in motion
 nilu,mínima do candle,Preço em movimento,,,candle low,Price in motion
 nim,alguém,"Partícula, pessoa (-m) e coisa (-s)",,"ni + -m, alguma pessoa","someone, somebody","Particle, person (-m) and thing (-s)"
 nima,economia,Comércio,,,economy,Commerce
@@ -3862,7 +3862,7 @@ nori,resultado de conta,Estado dos números,,,result (math),States of numbers
 noro,diferença de conta,Estado dos números,,,difference (math),States of numbers
 noru,quociente,Estado dos números,,,quotient,States of numbers
 nosa,tonelada,Medida,,,ton,Measure
-nose,quilo,Medida,,,kilogram,Measure
+nose,quilo,Medida,,,"kilogram, kilo",Measure
 nosi,peso,Medida,,,weight,Measure
 nosisi,halter,Medida,nosi,objeto de peso,dumbbell,Measure
 nosisu,contrapeso,Medida,nosi,pequeno objeto de peso,counterweight,Measure
@@ -3970,7 +3970,7 @@ ohibidi,circo,"Ação e relação, certeza e fala",ohibi,lugar de palhaço,circu
 ohida,campo de jogo,Cidade,ohi,grande lugar de brincar,playing field,City
 ohidi,pátio,Cidade,ohi,lugar de brincar,courtyard,City
 ohihi,"piada, brincadeira",Lazer,ohi,fala de brincar,joke,Leisure
-oho,"surpresa, que surpresa","Ação e relação, certeza e fala",,,"surprise, what a surprise","Action and relation, certainty and speech"
+oho,"surpresa, que surpresa","Ação e relação, certeza e fala",,,"what a surprise, surprise","Action and relation, certainty and speech"
 ohu,fazer as pazes,"Ação e relação, certeza e fala",,,to make peace,"Action and relation, certainty and speech"
 oka,confundir,"Ação e relação, conhecimento",,,to confuse,"Action and relation, knowledge"
 okadi,labirinto,Cidade,oka,lugar de confundir,"labyrinth, maze",City
@@ -4169,7 +4169,7 @@ pela,petróleo,"Água, óleo e gelo",,,petroleum,"Water, oil and ice"
 pele,óleo diesel,"Água, óleo e gelo",,,diesel,"Water, oil and ice"
 peli,óleo,"Água, óleo e gelo",,,oil,"Water, oil and ice"
 pelo,querosene,"Água, óleo e gelo",,,kerosene,"Water, oil and ice"
-pelu,gasolina,"Água, óleo e gelo",,,gasoline,"Water, oil and ice"
+pelu,gasolina,"Água, óleo e gelo",,,"gasoline, gas","Water, oil and ice"
 pema,plástico,Matéria mole,,,plastic,Soft matter
 peme,borracha,Matéria mole,,,rubber,Soft matter
 pemi,massa de moldar,Matéria mole,,,modeling clay,Soft matter
@@ -4316,7 +4316,7 @@ praza,transcendência,O ser,,,transcendence,Being
 prazavi,transcender,O ser,praza,,to transcend,Being
 prazi,"o ser, ente",O ser,,,"being, entity",Being
 prazu,imanência,O ser,,,immanence,Being
-pre,no começo de,"Partícula, ritmo",,,at the start of,"Particle, rhythm"
+pre,no começo de,"Partícula, ritmo",,,starting (an action),"Particle, rhythm"
 preba,toalha,Cuidado,,,towel,Personal care
 prebe,escova,Cuidado,,,brush,Personal care
 prebedu,cerda,Cuidado,prebe,parte miúda da escova,bristle,Personal care
@@ -4403,7 +4403,7 @@ presi,refeição,Refeições,,,meal,Meals
 presihi,cardápio,Refeições,presi,som ou saber de refeição,menu (food),Meals
 presivi,fazer a refeição,Refeições,presi,ação de refeição,to have a meal,Meals
 preso,café da manhã,Refeições,,,breakfast,Meals
-presu,petisco,Refeições,,,"snack, appetizer",Meals
+presu,petisco,Refeições,,,"appetizer, snack",Meals
 preta,gafanhoto,Insetos,,,grasshopper,Insects
 prete,besouro,Insetos,,,beetle,Insects
 preti,formiga,Insetos,,,ant,Insects
@@ -4544,7 +4544,7 @@ priza,essência,O ser,,,essence,Being
 prizi,substância do ser,O ser,,,substance (philosophy),Being
 prizo,atributo,O ser,,,attribute,Being
 prizu,acidente do ser,O ser,,,accident (philosophy),Being
-pro,no fim de,"Partícula, ritmo",,,at the end of,"Particle, rhythm"
+pro,no fim de,"Partícula, ritmo",,,finishing (an action),"Particle, rhythm"
 proba,perfume,Cuidado,,,perfume,Personal care
 probe,"creme de pele, hidratante",Cuidado,,,"skin cream, moisturizer",Personal care
 probi,cosmético,Cuidado,,,cosmetic,Personal care
@@ -5004,7 +5004,7 @@ sutu,isolante,Física,,,insulator,Physics
 suya,triângulo equilátero,Geometria,,,equilateral triangle,Geometry
 suyi,triângulo isósceles,Geometria,,,isosceles triangle,Geometry
 suyu,triângulo escaleno,Geometria,,,scalene triangle,Geometry
-ta,futuro distante,"Partícula, tempo",,,distant future,"Particle, time"
+ta,futuro distante,"Partícula, tempo",,,"far future (someday, will)","Particle, time"
 tabe,vida adulta,Fases da vida,,,adulthood,Stages of life
 tabi,fase da vida,Fases da vida,,,stage of life,Stages of life
 tabo,adolescência,Fases da vida,,,adolescence,Stages of life
@@ -5047,7 +5047,7 @@ tasi,período,Prazos,,,period,Deadlines
 taso,prazo,Prazos,,,"deadline, term",Deadlines
 tavo,resolver,"Ações, com problemas",,,"to solve, to resolve","Actions, with problems"
 taza,prosperidade,Fortuna e duração,,,prosperity,Fortune and duration
-taze,bonança,Fortuna e duração,,,"calm, good times",Fortune and duration
+taze,bonança,Fortuna e duração,,,"good times, calm",Fortune and duration
 tazi,fortuna,Fortuna e duração,,,fortune,Fortune and duration
 tazo,revés,Fortuna e duração,,,setback,Fortune and duration
 tazu,adversidade,Fortuna e duração,,,adversity,Fortune and duration
@@ -5061,11 +5061,11 @@ tegavi,inovar,Vida de um produto,tega,ação de inovação,to innovate,Life of a
 tegi,fabricação,Vida de um produto,,,manufacturing,Life of a product
 tegivi,fabricar,Vida de um produto,tegi,ação de fabricação,to manufacture,Life of a product
 tehi,fenômeno,Acaso,,,phenomenon,Chance
-tek,"tesoura, clique",Som ou reação,,,"scissors, click (snip)",Sound or reaction
+tek,"tesoura, clique",Som ou reação,,,"snip (scissors), click",Sound or reaction
 tek tek,tec-tec de tesoura,Som ou reação,,,snip-snip of scissors,Sound or reaction
 teki,curso,Ensino,,,course,Schooling
 teku,"aula, lição",Ensino,,,"class, lesson",Schooling
-tela,temporal,Tempo que faz,,,storm,Weather
+tela,temporal,Tempo que faz,,,"rainstorm, storm",Weather
 teli,chuva,Tempo que faz,,,rain,Weather
 telo,"garoa, chuvisco",Tempo que faz,,,drizzle,Weather
 tena,semestre,Tempo,,,semester,Time
@@ -5113,7 +5113,7 @@ tidi,clima,Clima,,,"climate, weather",Climate
 tido,céu limpo,Clima,,,clear sky,Climate
 tidu,estação do ano,Clima,,,season,Climate
 tifa,futuramente,Tempo dos fatos,,,in the future,Time of events
-tife,posteriormente,Tempo dos fatos,,,"later, afterward",Time of events
+tife,posteriormente,Tempo dos fatos,,,"afterward, later",Time of events
 tifi,atualmente,Tempo dos fatos,,,currently,Time of events
 tifo,recentemente,Tempo dos fatos,,,recently,Time of events
 tifu,antigamente,Tempo dos fatos,,,"formerly, in the old days",Time of events
@@ -5123,13 +5123,13 @@ tik,tique,Som ou reação,,,tick,Sound or reaction
 tik tak,tique-taque,Som ou reação,,,tick-tock,Sound or reaction
 tile,"relâmpago, raio",Tempo que faz,,,lightning,Weather
 tili,trovão,Tempo que faz,,,thunder,Weather
-tin,"vidro, louça",Som ou reação,,,"glass, china (clink)",Sound or reaction
+tin,"vidro, louça",Som ou reação,,,"clink (glass, china)",Sound or reaction
 tina,dia,Tempo,,,day,Time
 tine,manhã,Tempo,,,morning,Time
 tinesu,orvalho,Tempo,tine,pequeno objeto de manhã,dew,Time
 tini,tempo,Tempo,,,time,Time
-tino,"tarde, parte do dia",Tempo,,,"afternoon, evening",Time
-tinu,noite,Tempo,,,night,Time
+tino,"tarde, parte do dia",Tempo,,,afternoon,Time
+tinu,noite,Tempo,,,"night, evening",Time
 tinuti,madrugada,Tempo,tinu,momento de noite,"small hours, before dawn",Time
 tisa,estreia,Prazos,,,"premiere, debut",Deadlines
 tisavi,estrear,Prazos,tisa,,to premiere,Deadlines
@@ -5237,7 +5237,7 @@ tri ka,qualquer um,Expressão,,,"anyone, whoever",Expressions
 tri ke,qualquer coisa,Expressão,,,anything,Expressions
 tro,genérico,"Escala, definição",,,generic,"Scale, definition"
 tru,um (qualquer),"Escala, definição",,,"a, an","Scale, definition"
-tu,passado distante,"Partícula, tempo",,,distant past,"Particle, time"
+tu,passado distante,"Partícula, tempo",,,"far past (long ago, used to)","Particle, time"
 tuda,nevasca,Clima,,,blizzard,Climate
 tude,neve,Clima,,,snow,Climate
 tudeva,avalanche,Clima,tude,grande ação de neve,avalanche,Climate
@@ -5250,7 +5250,7 @@ tune,minuto,Tempo,,,minute,Time
 tuni,momento,Tempo,,,moment,Time
 tuno,instante,Tempo,,,instant,Time
 tunu,segundo,Tempo,,,second,Time
-ua,"admiração, uau",Som ou reação,,,"admiration, wow",Sound or reaction
+ua,"admiração, uau",Som ou reação,,,wow (admiration),Sound or reaction
 uba,todos menos eu,Pessoa,,,everyone but me,Person
 ubaba,extremamente louco,"Contrários, emoção e jeito",,,extremely crazy,"Opposites, emotion and manner"
 ube,todos menos você,Pessoa,,,everyone but you,Person
@@ -5266,7 +5266,7 @@ ubriri,canela,"Encontro, sentidos",ubri,vida de adoçar,cinnamon,Pairs of the se
 ubrisi,açúcar,Comida,ubri,objeto de adoçar,sugar,Food
 ubu,"uns aos outros, se","Ação e relação, pessoa",,,"each other, one another","Action and relation, person"
 ububa,minimamente louco,"Contrários, emoção e jeito",,,barely crazy,"Opposites, emotion and manner"
-uda,levar,"Ação e relação, lugar",,,to take (away),"Action and relation, place"
+uda,levar,"Ação e relação, lugar",,,"to take (somewhere), to carry away","Action and relation, place"
 udaba,extremamente idoso,"Contrários, corpo e força",,,extremely elderly,"Opposites, body and strength"
 udasi,bandeja,Objetos,uda,objeto de levar,tray,Objects
 ude,dispensar,"Ação e relação, lugar",,,to dismiss,"Action and relation, place"
@@ -5280,7 +5280,7 @@ udoba,um pouco idoso,"Contrários, corpo e força",,,a little elderly,"Opposites
 udri,fundar,"Encontro, pares",,,to found,Pairs of actions
 udu,lá longe,"Ação e relação, lugar",,,far over there,"Action and relation, place"
 uduba,minimamente idoso,"Contrários, corpo e força",,,barely elderly,"Opposites, body and strength"
-ue,"estranheza leve, ué",Som ou reação,,,"mild puzzlement, huh",Sound or reaction
+ue,"estranheza leve, ué",Som ou reação,,,huh (mild puzzlement),Sound or reaction
 ufa,oposto,"Ação e relação, comparação",,,opposite,"Action and relation, comparison"
 ufaba,"extremamente magro, esquelético","Contrários, corpo e força",,,"extremely thin (of body), skeletal","Opposites, body and strength"
 ufada,extremamente indisponível,"Contrários, posse e tempo",,,extremely unavailable,"Opposites, possession and time"
@@ -5348,7 +5348,7 @@ uhu,viva!,"Ação e relação, certeza e fala",,,hooray!,"Action and relation, c
 uhuba,minimamente falho,"Contrários, emoção e jeito",,,barely flawed,"Opposites, emotion and manner"
 uhufa,minimamente sem importância,"Contrários, valor e julgamento",,,barely unimportant,"Opposites, value and judgment"
 uhuga,minimamente injusto,"Contrários, valor e julgamento",,,barely unfair,"Opposites, value and judgment"
-ui,"susto pequeno, ih",Som ou reação,,,"small fright, oh",Sound or reaction
+ui,"susto pequeno, ih",Som ou reação,,,oh (small fright),Sound or reaction
 uka,responder,"Ação e relação, conhecimento",,,to answer,"Action and relation, knowledge"
 ukaba,extremamente ingênuo,"Contrários, emoção e jeito",,,extremely naive,"Opposites, emotion and manner"
 ukada,extremamente grosseiro,"Contrários, emoção e jeito",,,extremely rude,"Opposites, emotion and manner"
@@ -5374,7 +5374,7 @@ uklise,fósforo,"Encontro, pares",ukli,objeto de ligar,match (for fire),Pairs of
 uklisi,"lâmpada, lanterna",Casa,ukli,,"lamp, flashlight, lantern",House
 ukliso,lenha,"Encontro, pares",ukli,objeto de ligar,firewood,Pairs of actions
 uklisu,"vela, de acender",Casa,ukli,pequeno objeto de acender,candle,House
-uklisudi,"arandela, castiçal",Casa,uklisu,lugar da vela,"sconce, candlestick",House
+uklisudi,"arandela, castiçal",Casa,uklisu,lugar da vela,"sconce, candle holder",House
 uko,guardar segredo,"Ação e relação, conhecimento",,,to keep a secret,"Action and relation, knowledge"
 ukoba,um pouco ingênuo,"Contrários, emoção e jeito",,,a little naive,"Opposites, emotion and manner"
 ukoda,um pouco grosseiro,"Contrários, emoção e jeito",,,a little rude,"Opposites, emotion and manner"
@@ -6329,7 +6329,7 @@ vobu,roupa íntima,Roupa,,,underwear,Clothes
 voda,navio,Viagem,,,ship,Travel
 vodavi,navegar,Viagem,voda,,"to sail, to navigate",Travel
 vode,submarino,Viagem,,,submarine,Travel
-vodi,embarcação,Viagem,,,"vessel, craft",Travel
+vodi,embarcação,Viagem,,,"watercraft, vessel",Travel
 vodo,barco,Viagem,,,boat,Travel
 vodosi,vela de barco,Viagem,vodo,objeto de barco,sail,Travel
 vodu,canoa,Viagem,,,canoe,Travel

@@ -11,8 +11,8 @@
 | *to* | recent past |
 | *te* | near future (will, going to) |
 | *ti* | now |
-| *ta* | distant future |
-| *tu* | distant past |
+| *ta* | far future (someday, will) |
+| *tu* | far past (long ago, used to) |
 | *tizi* | today |
 | *atizu* | tomorrow |
 | *uzita* | yesterday |

@@ -1,6 +1,6 @@
 # 11. 3D spatial coordinates
 
-_Version 0.043b_
+_Version 0.043c_
 
 ## The three axes
 

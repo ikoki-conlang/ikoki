@@ -1,6 +1,6 @@
 # 15. X: side
 
-_Version 0.043b_
+_Version 0.043c_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -111,7 +111,7 @@ Side and height.
 | *ahixu* | honored | *uxiha* | dishonored |
 | *abixu* | sober | *uxiba* | drunk |
 | *anixu* | wide | *uxina* | narrow |
-| *asixu* | long | *uxisa* | short (in length) |
+| *asixu* | long (in length) | *uxisa* | short (in length) |
 | *avixu* | sharp (blade) | *uxiva* | blunt |
 | *axizu* | transparent | *uzixa* | opaque |
 | *agixu* | intense | *uxiga* | gentle |

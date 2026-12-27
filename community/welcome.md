@@ -1,6 +1,6 @@
 # Welcome to Ikoki
 
-_Version 0.043b_
+_Version 0.043c_
 
 Ikoki is a constructed language you learn by deduction. Here are the three ideas that carry it.
 

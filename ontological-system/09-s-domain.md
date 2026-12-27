@@ -1,6 +1,6 @@
 # 09. S: form and limit
 
-_Version 0.043b_
+_Version 0.043c_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -219,7 +219,7 @@ Form and height.
 | *akisu* | humble | *usika* | arrogant |
 | *agisu* | strong | *usiga* | weak |
 | *anisu* | big | *usina* | small |
-| *asixu* | long | *uxisa* | short (in length) |
+| *asixu* | long (in length) | *uxisa* | short (in length) |
 | *asizu* | heavy | *uzisa* | light (in weight) |
 | *arisu* | hard | *usira* | soft |
 | *afisu* | straight | *usifa* | crooked |

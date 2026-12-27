@@ -24,7 +24,7 @@
 | *la* | and, also |
 | *afimu* | good, well |
 | *tine* | morning |
-| *tinu* | night |
+| *tinu* | night, evening |
 
 ## How it works
 

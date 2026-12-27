@@ -1,6 +1,6 @@
 # Index
 
-_Version 0.043b_
+_Version 0.043c_
 
 ## Where to go
 
@@ -34,7 +34,8 @@ _Version 0.043b_
 | [09. Ontological system](docs/09-ontological-system.md) | the subject of each consonant |
 | [10. Nominal lexicon](docs/10-lexicon-nominal.md) | endings, compounds, new words |
 | [11. 3D coordinates](docs/11-3D-spatial-coordinates.md) | side, depth and height |
-| [REGRAS.md](REGRAS.md) | the complete rules, in Portuguese |
+| [RULES.md](RULES.md) | the complete rules and every word family |
+| [REGRAS.md](REGRAS.md) | the same rules, in Portuguese |
 
 ## One page for each consonant
 

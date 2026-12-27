@@ -1,6 +1,6 @@
 # 04. Primary and informal concepts
 
-_Version 0.043b_
+_Version 0.043c_
 
 The first words anyone needs, and how people use them in conversation.
 
@@ -90,7 +90,7 @@ The two-letter combinations of people are exact:
 | Ikoki | English |
 |---|---|
 | *aha* | ah, I see |
-| *oho* | surprise, what a surprise |
+| *oho* | what a surprise, surprise |
 | *ehe* | laughter, to laugh |
 | *uhu* | hooray! |
 | *eme* | whatever, it doesn't matter |

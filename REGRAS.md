@@ -1,11 +1,11 @@
 # Regras do Ikoki
 
-Versão 0.043b. Domínio público (CC0).
+Versão 0.043c. Domínio público (CC0).
 
 
 ## O nome
 - Ikoki é iko, escrever, junto de oki, ler. Lido ao contrário, é a mesma palavra: a palavra simétrica guarda o que não tem contrário.
-- Tem a força no primeiro som, Íkoki, e é a exceção entre as palavras de três sílabas.
+- Tem três sílabas, e por isso a força fica na do meio: iKOki.
 
 ## O norte da língua
 - A árvore: quem olha uma árvore vê primeiro as folhas, não a raiz. A palavra curta é a coisa que se vê e se diz todo dia; o nome genérico e o técnico podem ser compridos.
@@ -118,7 +118,7 @@ Versão 0.043b. Domínio público (CC0).
 
 ## Ordem da frase
 - Ele e ela são duas palavras: bi para quem tem vontade própria (pessoa, bicho, espírito), di para coisa. Inteligência artificial e robô são di: não são seres orgânicos. Bota to ukri kahe. Bi oki di. A menina pegou um livro. Ela o lê. O I é o centro, o neutro: di não aponta perto nem longe, só retoma a coisa já dita. No plural, bo serve para os dois.
-- Pessoa, tempo, adisu, dever, ação, objeto, relação. Só a ação é obrigatória.
+- Pessoa, tempo, hu, dever, andamento (pri), ação, objeto, relação. Só a ação é obrigatória.
 - Não há flexão de gênero, número nem conjugação. Não há artigo definido: "a casa" é "disi". "uno" é um, uma, e só aparece quando o número importa: ver O QUE SE OMITE.
 - Quem qualifica vem ANTES do nome: sifa prede cavalo branco, utida pili água fria, anisu beso mão grande.
 - Posse: o dono com -m, antes da coisa e das qualidades dela: bam vila, o meu colar; bam fe utifa bilo, meu irmão mais velho. Com nome, coisa + pa + dono: vide pa belo, carro do pai. Próprio do sujeito: pa ibi (ele), pa obo (eles).
@@ -278,7 +278,7 @@ GRUPOS DA VERSÃO 0.012b (o que faltava nas listas de frequência)
 - Duração: ete duna tune, por quarenta minutos. Por muito tempo é etu.
 - Taxa: pi na + tempo. Duno uni tuna pi na tina, doze horas por dia.
 - Horas: si tuna une pi tino, às três da tarde. Gi tuna duno tune dune, são dez e meia. Tuna gi oko? Que horas são?
-- "Deve" de previsão não é dever: é ahimu te. Nime ahimu te ize, o preço deve subir. Ma fica só para a obrigação.
+- "Deve" de previsão não é dever: é ahimu te. Nime ahimu te ize, o preço deve subir. Me fica só para a obrigação.
 - Mais de e menos de, com número: so ini biti, mais de mil pessoas; se duno, menos de dez.
 - Uns aos outros: ubu depois da ação. Abo hu bri ubu, a gente não se vê.
 - Tempo do clima é gi: gi aditu, faz calor; gi utida, faz frio.
@@ -436,7 +436,7 @@ GRUPOS DA VERSÃO 0.012f
 - daxa a daxu: da estância, a maior, à roça, a menor. Fazenda é daxe, e sítio é daxo, como chácara. Gaúcho é daxabi, quem é da estância.
 - dixa a dixu: onde o bicho fica, do pasto aberto ao galinheiro.
 - A flor tem seu ciclo em verbos: preluvi brotar, prelivi florescer, prelovi murchar, do broto, da flor e da pétala.
-- Ferramenta grande de obra fica em V-V; a do campo, em V-Y.
+- Ferramenta de obra fica em V-V; a que trabalha a terra, em V-R.
 
 ## Beleza e ajustes do campo (versão 0.013q)
 - daxe é a fazenda, entre a estância e a propriedade rural; dixi é a estrebaria, no centro dos lugares de bicho.
@@ -447,7 +447,7 @@ GRUPOS DA VERSÃO 0.012f
 - Parafuso é vove, entre a solda e a rosca. Cano é dido, calha dide, caixa d'água dida, pilar dado, engrenagem xovu.
 - bisisa fica com casca e couro; a pele da pessoa é buya.
 - Sentir é aya: Y é a profundidade, e o A dos dois lados é ela por inteiro. Não tem oposto, porque lida ao contrário é ela mesma.
-- Os centros vazios foram preenchidos: gumi brinquedo, sagi estado da matéria, tabi adisu da vida, loni criatura fantástica, prupi legume.
+- Os centros vazios foram preenchidos: gumi brinquedo, sagi estado da matéria, tabi fase da vida, loni criatura fantástica, prupi legume.
 - Nem todos é hu bu, nem sempre é hu kla: a negação vem antes do que ela nega.
 - Fazer sentido é kre kosi, ter significado. Fazer parte é gi naso pa. Agradar é ilo gle, fazer gostar.
 - Contrato e prazo não vencem alguém, eles acabam: ita. Quem passa na prova vence a prova: ifu hira.
@@ -487,13 +487,13 @@ GRUPOS DA VERSÃO 0.012f
 FAMÍLIAS REVISTAS (0.020a): UMA NATUREZA POR FILEIRA
 - Fazer parte do mesmo assunto não basta. Cada fileira, do A ao U, reúne coisas da mesma natureza, e só depois vem a ordem. Degrau, tapete, chão e porão são todos da casa, mas são quatro coisas diferentes: passagem, objeto, superfície e nível.
 - Ao criar palavra: primeiro a natureza, depois o grau. Se não há fileira da mesma natureza, a palavra nasce de uma raiz com final: dasuse tapete, objeto do chão; kahedi estante, lugar de livro; irkosi armário, objeto de guardar.
-- A família inteira, as duas consoantes, também é uma coisa só: Y-R é o corpo por dentro, da célula ao hormônio; B-F é o rosto; Z-L é o cabelo; X-D é o tabuleiro de xadrez.
+- A família inteira, as duas consoantes, também é uma coisa só: B-S é o corpo por fora; B-F é o rosto; X-D é o tabuleiro de xadrez.
 - Toda família responde à pergunta: isto é parte de quê? Rosto e pescoço, higiene, refeição, gramática. Se um grupo não é parte do mesmo algo, vai para outra família.
 - Vez, tihi, não é medida de tempo: conta quantas coisas aconteceram. Fica com ocasião, circunstância e acaso, em T-H. Palavra que só liga ou pretira, como uxu, exceto, é gramática e fica nas palavras curtas, fora das fileiras.
 - A primeira vogal escolhe a fileira. Ela só tem grau quando as cinco fileiras da família são a mesma coisa em graus, como o clima, do quente ao frio. A última vogal mede sempre.
 - O nome geral fica no I, ou o caso mais típico: pradi pássaro, prudi peixe, pasi metal, prefi carne.
 - Os quatro elementos ficam todos no centro da fileira deles: pugi fogo, puzi ar, pili água, pedi terra.
-- Exceção, as famílias em tabela, em que a última vogal é o papel e não o grau. Clima (T-D): A evento forte, E evento leve, I qualidade, O estado, U estação. Trabalho (V-M): A quem trabalha junto, E o que se ganha, I a ideia, O a ação, U a pessoa. O mesmo em S-K (I obra, O verbo, U pessoa) e N-M.
+- Exceção, as famílias em tabela, em que a última vogal é o papel e não o grau. Clima (T-D): A evento forte, E evento leve, I qualidade, O estado, U estação. O mesmo em S-K (I obra, O verbo, U pessoa) e em G-M.
 - A CHAVE DO LUGAR (D, consoante revista na 0.033a) vai do mais amplo ao mais perto. A primeira vogal diz a fileira, da maior à menor, e a última mede dentro dela: daba mundo, deba país, diba capital, doba parque, dubo esquina.
 - A natureza, D-R, desce: A o céu, I a mata, U a água. A casa, D-S, tem ordem própria, de fora para dentro e depois as passagens: A a casca, E os andares, I a casa, O os móveis, U por onde se passa.
 - D-B, Cidade e território. A: daba mundo, dabe continente, dabi território, dabu ilha. E: deba país, debi estado. I: diba capital, dibi cidade, dibo vila, dibu bairro. O: doba parque, dobo praça. U: duba quarteirão, dube terreno, dubi quintal, dubo esquina, dubu vaga.

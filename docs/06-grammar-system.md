@@ -1,8 +1,8 @@
 # 06. Grammar system
 
-_Version 0.043b_
+_Version 0.043c_
 
-This page has the whole grammar in one read. The complete rules, with every word family, are in [REGRAS.md](../REGRAS.md), in Portuguese.
+This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), and [in Portuguese](../REGRAS.md).
 
 For the sounds, see [phonology](02-phonology.md). For how words are built, see [structure](05-structure.md).
 

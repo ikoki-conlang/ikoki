@@ -1,6 +1,6 @@
 # 06. G: rhythm: music, games and the course of things
 
-_Version 0.043b_
+_Version 0.043c_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 

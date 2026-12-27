@@ -1,6 +1,6 @@
 # Learning path
 
-_Version 0.043b_
+_Version 0.043c_
 
 New here? Take the [ten lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
 
