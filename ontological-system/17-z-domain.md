@@ -1,6 +1,6 @@
 # 17. Z: height
 
-_Version 0.041a_
+_Version 0.043a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 

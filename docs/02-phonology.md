@@ -1,6 +1,6 @@
 # 02. Phonology: the sound system
 
-_Version 0.041a_
+_Version 0.043a_
 
 ## Overview
 

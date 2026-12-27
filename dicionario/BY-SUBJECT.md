@@ -1,6 +1,6 @@
 # Dictionary by subject
 
-6,565 entries in 325 subjects. Notes in parentheses tell two meanings apart.
+6,666 entries in 326 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -2605,6 +2605,102 @@
 | sexe | titanium |
 | sexu | uranium |
 
+## Geek world
+
+| Word | English |
+|---|---|
+| seva | anime |
+| seve | cartoon |
+| sevi | comic, comic book |
+| sevo | manga |
+| sevu | comic strip |
+| siva | cosplay |
+| sive | fan art, fanart |
+| sivi | fan work |
+| sivo | fan fiction, fanfic |
+| sivu | meme |
+| luha | otaku |
+| luhe | geek, nerd |
+| luhi | fandom member |
+| luho | casual fan |
+| luhu | newbie, beginner |
+| vera | bow (weapon) |
+| vere | spear |
+| veri | combat weapon |
+| vero | sword |
+| veru | dagger |
+| vira | archer |
+| vire | spear fighter |
+| viri | warrior |
+| viro | samurai, sword fighter |
+| viru | ninja, assassin |
+| kaba | science fiction |
+| kabe | high fantasy |
+| kabi | fiction |
+| kabo | horror (genre) |
+| kabu | slice of life |
+| alilusi | plushie, stuffed animal |
+| pridotu | kitten |
+| prigotu | bunny |
+| safivi | to blush |
+| amizubi | crush (person) |
+| iretu | nap |
+| kebibu | chibi |
+| kebihi | voice acting, dubbing |
+| kobihi | spoiler |
+| luhadi | convention |
+| lohisi | merch |
+| baxa pa siva | wig |
+| kuhisu | emoji, emote |
+| prifisa | ramen |
+| prifesu | sushi |
+| lozebi | mage, wizard, sorcerer |
+| lezuvi | to summon |
+| lozeri | mana, magic energy |
+| lozesa | magic staff |
+| lozedi | portal |
+| lozetu | magical pet, familiar |
+| lanehi | prophecy |
+| irobi | healer |
+| gerebi | bard |
+| kopisa | scroll |
+| desuda | dungeon |
+| nemasa | treasure |
+| atixusi | loot |
+| vomida | guild |
+| voriti | duel |
+| voreva | combo |
+| sezivi | to level up |
+| gimisa | game console |
+| gimisi | game item |
+| gimisu | game controller |
+| kinavu | lag |
+| kokisu | glitch |
+| kanebi | cyborg |
+| lonabi | elf |
+| pasabi | dwarf (fantasy) |
+| lonuba | orc |
+| lonubu | goblin |
+| lonuri | zombie |
+| lonusu | slime |
+| pugiri | phoenix |
+| kebaba | superhero |
+| ehehe | lol, haha |
+| vomu | party (group of adventurers) |
+| geri pa saki | soundtrack |
+| gimi pa kebi | role-playing game, RPG |
+| veme pa gimi | game master, dungeon master |
+| kuso pa kebi | character sheet |
+| egi ari | to respawn, to be reborn |
+| ve kuri | legendary |
+| agasu vore | critical hit |
+| lona prede | unicorn |
+| biti pa zada | alien |
+| vidi pa tini | time travel |
+| efa daba | another world, isekai |
+| amizu kebi | waifu, husbando, favorite character |
+| fa abipu | best friend |
+
 ## Gemstones
 
 | Word | English |
@@ -4720,6 +4816,16 @@
 | unila | opposing, opposition |
 | unola | a little opposing |
 | unula | barely opposing |
+| alalu | extremely cute |
+| alelu | very cute |
+| alilu | cute, cuteness, adorable, kawaii |
+| alolu | a little cute |
+| alulu | barely cute |
+| ulala | extremely creepy, terrifying |
+| ulela | very creepy, very scary |
+| ulila | creepy, scary |
+| ulola | a little creepy |
+| ulula | barely creepy |
 
 ## Opposites, form and matter
 
@@ -8190,4 +8296,4 @@
 | kuhavi | to teach to read and write |
 | kuhuvi | to spell |
 | kahedi | bookshelf |
-| ikoki | ikoki, the name of the language |
+| ikoki | ikoki, the name of the language, to read and write |

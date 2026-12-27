@@ -1,6 +1,6 @@
 # 09. S: form and limit
 
-_Version 0.041a_
+_Version 0.043a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -116,6 +116,8 @@ Form and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sava* sculpture | *save* painting | *savi* visual art | *savo* engraving | *savu* collage |
+| **E** | *seva* anime | *seve* cartoon | *sevi* comic | *sevo* manga | *sevu* comic strip |
+| **I** | *siva* cosplay | *sive* fan art | *sivi* fan work | *sivo* fan fiction | *sivu* meme |
 | **O** | *sova* to sculpt | *sove* to paint | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
 
 ## S-S: Geometry

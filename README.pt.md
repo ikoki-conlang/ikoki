@@ -4,7 +4,7 @@
 
 Uma língua construída, feita para ser aprendida por dedução: quem sabe algumas palavras adivinha outras.
 
-**Versão 0.041c** · 6.565 entradas no dicionário · domínio público
+**Versão 0.043a** · 6.666 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 

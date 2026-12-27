@@ -1,8 +1,8 @@
 # Learning path
 
-_Version 0.041a_
+_Version 0.043a_
 
-Six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
+New here? Take the [ten lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
 
 ## Basic
 
@@ -20,7 +20,7 @@ Read [the vowel axis](../docs/03-core-uva.md) and [structure](../docs/05-structu
 
 ### Step 3. First words and sentences
 
-Read [primary concepts](../docs/04-primary-and-informal-concepts.md). Use [basic vocabulary](../study-and-examples/basic/basic-vocabulary.md) and [first sentences](../study-and-examples/basic/first-sentences.md).
+Read [primary concepts](../docs/04-primary-and-informal-concepts.md). Learn the [basic ikoki](../study-and-examples/basic/basic-ikoki.md) groups, starting with the first one. Use [basic vocabulary](../study-and-examples/basic/basic-vocabulary.md) and [first sentences](../study-and-examples/basic/first-sentences.md).
 
 **You are ready when** you can greet someone, say your name and ask for a coffee.
 

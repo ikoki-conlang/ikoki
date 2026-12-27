@@ -1,6 +1,6 @@
 # 03. K: knowledge
 
-_Version 0.041a_
+_Version 0.043a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -92,6 +92,7 @@ Knowledge and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *kaba* science fiction | *kabe* high fantasy | *kabi* fiction | *kabo* horror (genre) | *kabu* slice of life |
 | **E** | *keba* hero | *kebe* protagonist | *kebi* character | *kebo* supporting character | *kebu* villain |
 | **I** |  |  | *kibi* shrewdness |  |  |
 | **O** | *koba* season | *kobe* episode | *kobi* scene | *kobo* excerpt | *kobu* subtitle |

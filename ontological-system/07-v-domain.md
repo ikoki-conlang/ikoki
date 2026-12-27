@@ -1,6 +1,6 @@
 # 07. V: making: action, work and what is used for it
 
-_Version 0.041a_
+_Version 0.043a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -136,6 +136,8 @@ Making and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vara* plow | *vare* sickle |  | *varo* rake | *varu* watering can |
+| **E** | *vera* bow (weapon) | *vere* spear | *veri* combat weapon | *vero* sword | *veru* dagger |
+| **I** | *vira* archer | *vire* spear fighter | *viri* warrior | *viro* samurai | *viru* ninja |
 | **O** | *vora* battle | *vore* attack | *vori* fight | *voro* retreat | *voru* escape |
 | **U** | *vura* destruction | *vure* damage | *vuri* risk | *vuro* fright | *vuru* alarm |
 

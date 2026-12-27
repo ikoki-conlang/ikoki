@@ -1,10 +1,10 @@
 # 10. The nominal lexicon
 
-_Version 0.041a_
+_Version 0.043a_
 
 ## Overview
 
-The dictionary has 6,565 entries. 3,279 are two-syllable names, 1,186 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 6,666 entries. 3,279 are two-syllable names, 1,186 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English and Portuguese

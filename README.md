@@ -4,7 +4,7 @@
 
 A constructed language made to be learned by deduction: once you know a few words, you can guess others.
 
-**Version 0.041c** · 6,565 dictionary entries · public domain
+**Version 0.043a** · 6,666 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -48,6 +48,8 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [dicionario/](dicionario/): the dictionary [by subject](dicionario/BY-SUBJECT.md), as [CSV](dicionario/dicionario.csv) and as [JSON](dicionario/dicionario.json), with meanings in Portuguese and English.
 - [community/](community/): a [welcome](community/welcome.md), [common questions](community/FAQ.md), a [learning path](community/learning-path.md), [sentences and conversations](community/literature/example-texts.md), the [Universal Declaration](community/universal-declaration.md) and the [manifesto](community/literature/manifesto.md).
 - [news/](news/): the [changelog](news/changelog.md) and the [roadmap](news/roadmap.md).
+- [Ten lessons](study-and-examples/lessons/README.md): a course from zero.
+- [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
 - [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English and Portuguese. To use it online, follow the website link in the *About* box of this repository. To use it offline, download [index.html](tradutor/index.html) and open it in a browser.
 - [REGRAS.md](REGRAS.md): the full rules and every word family, in Portuguese.
 

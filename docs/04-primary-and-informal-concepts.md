@@ -1,6 +1,6 @@
 # 04. Primary and informal concepts
 
-_Version 0.041a_
+_Version 0.043a_
 
 The first words anyone needs, and how people use them in conversation.
 
@@ -23,9 +23,9 @@ The H family is a scale of certainty.
 
 | Ikoki | English |
 |---|---|
-| *da* | this |
+| *da* | this (near me) |
 | *de* | that (near you) |
-| *do* | that |
+| *do* | that (far from both of us) |
 | *du* | that one far away |
 
 ## People

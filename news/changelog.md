@@ -2,6 +2,23 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.043a (December 2026)
+
+- [Ten lessons](../study-and-examples/lessons/README.md), from hello to a story about a dragon.
+- [The geek pack](../study-and-examples/basic/geek-pack.md): 101 new words for anime, games, RPG and fandom, with their own groups in the Study tab.
+- *Alilu*, cute, and *ulila*, creepy, join the words read backwards.
+- *Ikoki* is the name of the language and now also means to read and write.
+- There is a secret in the translator. Try the name of the language.
+
+*Em português: dez lições em inglês, um pacote de 101 palavras para o mundo geek e otaku, e um segredo no tradutor.*
+
+## 0.042a (December 2026)
+
+- [Basic ikoki](../study-and-examples/basic/basic-ikoki.md): the first 300 words, in 20 groups. The Study tab starts with them.
+- *Da* is now only "this", near me, and *de* is "that", near you. *Da* is still used for the subject of the conversation: *Da gi afimu*, this is good.
+
+*Em português: o ikoki básico reúne as 300 primeiras palavras, em 20 grupos, e a aba Estudar começa por elas. *Da* agora é só "este", e *de* é "esse", perto de você.*
+
 ## 0.041c (December 2026)
 
 - The project has an email address for contact: ikoki.conlang@gmail.com.

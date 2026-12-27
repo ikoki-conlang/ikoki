@@ -261,6 +261,7 @@ agamu,extremamente esforçado,"Contrários, emoção e jeito",,,extremely hardwo
 agapu,extremamente bem-sucedido,"Contrários, posse e tempo",,,extremely successful,"Opposites, possession and time"
 agaru,extremamente disposto,"Contrários, corpo e força",,,extremely energetic,"Opposites, body and strength"
 agasu,"extremamente forte, com força total","Contrários, corpo e força",,,"extremely strong, full force","Opposites, body and strength"
+agasu vore,golpe crítico,Mundo geek,,ataque extremamente forte,critical hit,Geek world
 agatu,extremamente sortudo,"Contrários, posse e tempo",,,extremely lucky,"Opposites, possession and time"
 agavu,extremamente decidido,"Contrários, emoção e jeito",,,extremely decisive,"Opposites, emotion and manner"
 agaxu,"extremamente intenso, extremo, excessivo","Contrários, sentidos",,,"extremely intense, extreme, excessive","Opposites, senses"
@@ -515,6 +516,7 @@ akutu,minimamente curioso,"Contrários, emoção e jeito",,,barely curious,"Oppo
 akuyu,minimamente atento,"Contrários, emoção e jeito",,,barely attentive,"Opposites, emotion and manner"
 akuzu,minimamente certo,"Contrários, valor e julgamento",,,barely right,"Opposites, value and judgment"
 ala,ou seja,"Ação e relação, ligação",,,"that is, in other words","Action and relation, linking"
+alalu,extremamente fofo,"Contrários, emoção e jeito",,,extremely cute,"Opposites, emotion and manner"
 alamu,"extremamente corajoso, heroico, heroísmo","Contrários, emoção e jeito",,,"extremely brave, heroic, heroism","Opposites, emotion and manner"
 alanu,extremamente cooperativo,"Contrários, emoção e jeito",,,extremely cooperative,"Opposites, emotion and manner"
 alapu,extremamente fiel,"Contrários, emoção e jeito",,,extremely faithful,"Opposites, emotion and manner"
@@ -522,6 +524,7 @@ alasu,"extremamente cheio, lotado","Contrários, forma e matéria",,,"extremely 
 alatu,extremamente satisfeito,"Contrários, emoção e jeito",,,extremely satisfied,"Opposites, emotion and manner"
 alayu,"extremamente molhado, encharcado","Contrários, forma e matéria",,,"extremely wet, soaked","Opposites, form and matter"
 ale,assim como,"Ação e relação, ligação",,,"just as, as well as","Action and relation, linking"
+alelu,"muito fofo, fofíssimo","Contrários, emoção e jeito",,,very cute,"Opposites, emotion and manner"
 alemu,muito corajoso,"Contrários, emoção e jeito",,,very brave,"Opposites, emotion and manner"
 alenu,muito cooperativo,"Contrários, emoção e jeito",,,very cooperative,"Opposites, emotion and manner"
 alepu,"muito fiel, leal, lealdade","Contrários, emoção e jeito",,,"very faithful, loyal, loyalty","Opposites, emotion and manner"
@@ -530,6 +533,8 @@ aletu,muito satisfeito,"Contrários, emoção e jeito",,,very satisfied,"Opposit
 aleyu,muito molhado,"Contrários, forma e matéria",,,very wet,"Opposites, form and matter"
 ali,para começar,"Ação e relação, ligação",,,to begin with,"Action and relation, linking"
 alia,dissociar,Ação abstrata,,,to dissociate,Abstract action
+alilu,"fofo, fofura, bonitinho, kawaii","Contrários, emoção e jeito",,,"cute, cuteness, adorable, kawaii","Opposites, emotion and manner"
+alilusi,"pelúcia, bichinho de pelúcia",Mundo geek,alilu,objeto fofo,"plushie, stuffed animal",Geek world
 alimu,"corajoso, coragem","Contrários, emoção e jeito",,,"brave, courage","Opposites, emotion and manner"
 alimuri,tomilho,Emoções,alimu,vida de coragem,thyme,Emotions
 alinu,"cooperativo, cooperação","Contrários, emoção e jeito",,,"cooperative, cooperation","Opposites, emotion and manner"
@@ -543,6 +548,7 @@ aliyu,"molhado, umidade","Contrários, forma e matéria",,,"wet, moisture","Oppo
 aliyuru,lesma,Umidade,aliyu,vida de molhado,slug,Humidity
 alizu,sagrado,"Contrários, sem grau",,,sacred,"Opposites, without degree"
 alo,para que,"Ação e relação, ligação",,,so that,"Action and relation, linking"
+alolu,um pouco fofo,"Contrários, emoção e jeito",,,a little cute,"Opposites, emotion and manner"
 alomu,um pouco corajoso,"Contrários, emoção e jeito",,,a little brave,"Opposites, emotion and manner"
 alonu,um pouco cooperativo,"Contrários, emoção e jeito",,,a little cooperative,"Opposites, emotion and manner"
 alopu,um pouco fiel,"Contrários, emoção e jeito",,,a little faithful,"Opposites, emotion and manner"
@@ -550,6 +556,7 @@ alosu,um pouco cheio,"Contrários, forma e matéria",,,a little full,"Opposites,
 alotu,um pouco satisfeito,"Contrários, emoção e jeito",,,a little satisfied,"Opposites, emotion and manner"
 aloyu,"um pouco molhado, úmido","Contrários, forma e matéria",,,"a little wet, damp","Opposites, form and matter"
 alu,"porque, por causa de","Ação e relação, ligação",,,"because, because of","Action and relation, linking"
+alulu,minimamente fofo,"Contrários, emoção e jeito",,,barely cute,"Opposites, emotion and manner"
 alumu,minimamente corajoso,"Contrários, emoção e jeito",,,barely brave,"Opposites, emotion and manner"
 alunu,minimamente cooperativo,"Contrários, emoção e jeito",,,barely cooperative,"Opposites, emotion and manner"
 alupu,minimamente fiel,"Contrários, emoção e jeito",,,barely faithful,"Opposites, emotion and manner"
@@ -588,6 +595,8 @@ amivu,"fácil, facilidade","Contrários, valor e julgamento",,,"easy, ease","Opp
 amixu,voluntário,"Contrários, sem grau",,,voluntary,"Opposites, without degree"
 amiyu,agradável,"Contrários, sentidos",,,pleasant,"Opposites, senses"
 amizu,"querido, afeição","Contrários, emoção e jeito",,,"dear, fondness","Opposites, emotion and manner"
+amizu kebi,"waifu, husbando, personagem favorito",Mundo geek,,personagem querido,"waifu, husbando, favorite character",Geek world
+amizubi,"crush, paixonite",Mundo geek,amizu,pessoa querida,crush (person),Geek world
 amo,ousar,"Ação e relação, vontade e dever",,,to dare,"Action and relation, will and duty"
 amomu,um pouco realista,"Contrários, emoção e jeito",,,a little realistic,"Opposites, emotion and manner"
 amonu,um pouco barato,"Contrários, posse e tempo",,,a little cheap,"Opposites, possession and time"
@@ -766,6 +775,7 @@ atitu,"maduro, maturidade","Contrários, emoção e jeito",,,"mature, maturity",
 ativu,"seguro, protegido, segurança","Contrários, valor e julgamento",,,"safe, protected, safety, security","Opposites, value and judgment"
 atix,atchim,Som ou reação,,,achoo,Sound or reaction
 atixu,vitória,"Contrários, coisas e acontecimentos",,,victory,"Opposites, things and events"
+atixusi,"saque de vitória, espólio",Mundo geek,atixu,objeto da vitória,loot,Geek world
 atiyu,moderno,"Contrários, posse e tempo",,,modern,"Opposites, possession and time"
 atizu,amanhã,"Contrários, sem grau",,,tomorrow,"Opposites, without degree"
 ato,adiantar,"Ação e relação, tempo",,,to bring forward,"Action and relation, time"
@@ -889,6 +899,7 @@ bavibi,"observador, observadora, espectador",Ações do corpo,bavi,pessoa que ol
 bavo,cheirar,Ações do corpo,,,to smell,Actions of the body
 bavu,comer,Ações do corpo,,,to eat,Actions of the body
 baxa,cabelo,"Corpo, pelos e cabelo",,,hair,Body hair
+baxa pa siva,peruca,Mundo geek,,cabelo de cosplay,wig,Geek world
 baxadu,"mecha de cabelo, mecha",Cabelo,baxa,pequeno lugar de cabelo,lock of hair,Hair
 baxasa,secador de cabelo,Cabelo,baxa,grande objeto de cabelo,hair dryer,Hair
 baxase,"xampu, shampoo",Cabelo,baxa,objeto de cabelo,shampoo,Hair
@@ -1067,6 +1078,7 @@ bisu,cintura,Corpo,,,waist,Body
 bita,moça,Pessoas,,,young woman,People
 bite,adolescente,Pessoas,,,teenager,People
 biti,pessoa,Pessoas,,,person,People
+biti pa zada,"alienígena, extraterrestre",Mundo geek,,pessoa da galáxia,alien,Geek world
 bitisi,estátua,Objetos,biti,forma de pessoa,statue,Objects
 bito,"moço, rapaz",Pessoas,,,young man,People
 bitu,gente,Pessoas,,,"people, folks",People
@@ -1194,7 +1206,7 @@ buyi,músculo,"Corpo, de fora para dentro",,,muscle,"Body, from the outside in"
 buyo,nervo,"Corpo, de fora para dentro",,,nerve,"Body, from the outside in"
 buyu,osso,"Corpo, de fora para dentro",,,bone,"Body, from the outside in"
 buyusa,esqueleto,Ossos e músculos,buyu,os ossos todos,skeleton,Bones and muscles
-da,"este, isto, esse","Partícula, lugar",,,this,"Particle, place"
+da,"este, isto","Partícula, lugar",,,this,"Particle, place"
 da ke,isso,Expressão,,,"that, it",Expressions
 daba,mundo,Cidade,,,world,City
 dabe,continente,Cidade,,,continent,City
@@ -1310,6 +1322,7 @@ dese,sótão,Casa,,,attic,House
 desi,"andar, piso de prédio",Casa,,,floor (story of a building),House
 deso,mezanino,Casa,,,mezzanine,House
 desu,porão,Casa,,,basement,House
+desuda,"masmorra, calabouço",Mundo geek,desu,grande lugar de porão,dungeon,Geek world
 deya,resgate,Desastres,,,rescue,Disasters
 deyavi,resgatar,Desastres,deya,ação de resgate,to rescue,Disasters
 deye,socorro,Desastres,,,"aid, first aid",Disasters
@@ -1510,6 +1523,7 @@ edri,expandir,"Encontro, pares",,,to expand,Pairs of actions
 edu,chamar,"Ação e relação, lugar",,,to call,"Action and relation, place"
 eduhi,"chamado, convite",Fala,edu,fala de chamar,"call, invitation",Speech
 efa,"outro, diferenciar-se","Ação e relação, comparação",,,"other, to differ","Action and relation, comparison"
+efa daba,"outro mundo, isekai",Mundo geek,,outro mundo,"another world, isekai",Geek world
 efe,do que (comparação),"Ação e relação, comparação",,,than,"Action and relation, comparison"
 efia,ofuscar,Ação abstrata,,,to overshadow,Abstract action
 efli,proteger,"Encontro, pares",,,to protect,Pairs of actions
@@ -1525,6 +1539,7 @@ efrivi,aperto,Ações,efri,o ato de apertar,"squeeze, pressure",Actions
 ege,em ciclos,"Ação e relação, ritmo",,,in cycles,"Action and relation, rhythm"
 egi,"de novo, novamente, repetir","Ação e relação, ritmo",,,"again, to repeat","Action and relation, rhythm"
 egi agi,"recomeçar, reiniciar",Expressão,,começar de novo,to restart,Expressions
+egi ari,renascer,Mundo geek,,nascer de novo,"to respawn, to be reborn",Geek world
 egi bri,rever,Expressão,,ver de novo,to see again,Expressions
 egi kro,"reciclar, reciclagem",Expressão,,usar de novo,"to recycle, recycling",Expressions
 egi ovu,reconstruir,Expressão,,construir de novo,to rebuild,Expressions
@@ -1537,6 +1552,7 @@ egri,engrossar,"Encontro, pares",,,to thicken,Pairs of actions
 egu,acelerar,"Ação e relação, ritmo",,,to speed up,"Action and relation, rhythm"
 eha,discordar,"Ação e relação, certeza e fala",,,to disagree,"Action and relation, certainty and speech"
 ehe,"riso, rir","Ação e relação, certeza e fala",,,"laughter, to laugh","Action and relation, certainty and speech"
+ehehe,"kkk, haha",Mundo geek,ehe,riso sem parar,"lol, haha",Geek world
 ehi,visto com os próprios olhos,"Ação e relação, certeza e fala",,,seen with one's own eyes,"Action and relation, certainty and speech"
 ehia,desaconselhar,Ação abstrata,,,to advise against,Abstract action
 eho,dizer a verdade,"Ação e relação, certeza e fala",,,to tell the truth,"Action and relation, certainty and speech"
@@ -1625,6 +1641,7 @@ exo,ir da direita à esquerda,Movimento,,,to go from right to left,Movement
 eyi,voltar,Movimento,,,"to come back, to return",Movement
 ezi,voltar de cima,Movimento,,,to come back from above,Movement
 fa,o mais,"Partícula, comparação",,,the most,"Particle, comparison"
+fa abipu,"melhor amigo, melhor amiga",Mundo geek,,o mais amigo,best friend,Geek world
 faha,felizmente,Modo de dizer,,,fortunately,Ways of saying
 fahi,aparentemente,Modo de dizer,,,apparently,Ways of saying
 fahu,infelizmente,Modo de dizer,,,unfortunately,Ways of saying
@@ -1834,8 +1851,10 @@ gepo,zagueiro,Placar,,,defender (soccer),Scoreboard
 gepu,goleiro,Placar,,,goalkeeper,Scoreboard
 gera,álbum,Canção,,,album,Song
 gere,canção,Canção,,,song,Song
+gerebi,bardo,Mundo geek,gere,pessoa da canção,bard,Geek world
 gerevu,cantarolar,Som e música,gere,pequena ação de canção,to hum,Sound and music
 geri,música,Canção,,,music,Song
+geri pa saki,trilha sonora,Mundo geek,,música do filme,soundtrack,Geek world
 gerihi,partitura,Som e música,geri,som ou saber de música,sheet music,Sound and music
 gerivi,"tocar, um instrumento",Som e música,geri,ação de música,to play (an instrument),Sound and music
 gero,refrão,Canção,,,"chorus, refrain",Song
@@ -1915,8 +1934,12 @@ gilu,posição perdida,Xadrez,,,losing position,Chess
 gima,"partida, de jogo",Lazer,,,match (game),Leisure
 gime,"ponto, placar",Lazer,,,"point, score",Leisure
 gimi,jogo,Lazer,,,game,Leisure
+gimi pa kebi,"RPG, jogo de RPG",Mundo geek,,jogo de personagem,"role-playing game, RPG",Geek world
 gimihi,xadrez,Xadrez,gimi,saber do jogo,chess,Chess
 gimihibi,"enxadrista, jogador de xadrez",Xadrez,gimihi,pessoa de xadrez,chess player,Chess
+gimisa,console de jogo,Mundo geek,gimi,grande objeto de jogo,game console,Geek world
+gimisi,item de jogo,Mundo geek,gimi,objeto de jogo,game item,Geek world
+gimisu,controle de jogo,Mundo geek,gimi,pequeno objeto de jogo,game controller,Geek world
 gimo,jogar,Lazer,,,to play (a game),Leisure
 gimosi,carta de baralho,Lazer,guri,objeto do baralho,playing card,Leisure
 gimu,jogador,Lazer,,,player,Leisure
@@ -2478,7 +2501,7 @@ ikodi,escritório,Escrita e estudo,iko,,office,Writing and study
 ikohe,ortografia,"Ação e relação, conhecimento",iko,som ou saber de escrever,spelling,"Action and relation, knowledge"
 ikohi,texto,Escrita e estudo,iko,,text,Writing and study
 ikohu,lista,Escrita e estudo,iko,pequeno texto,list,Writing and study
-ikoki,"ikoki, o nome da língua",Escrita e estudo,,escrever e ler,"ikoki, the name of the language",Writing and study
+ikoki,"ikoki, o nome da língua, ler e escrever",Escrita e estudo,,escrever e ler,"ikoki, the name of the language, to read and write",Writing and study
 ikosa,"quadro-negro, lousa",Escrita e estudo,iko,grande objeto de escrever,blackboard,Writing and study
 ikose,lápis,"Ação e relação, conhecimento",iko,objeto de escrever,pencil,"Action and relation, knowledge"
 ikosi,caneta,Escrita e estudo,iko,,pen,Writing and study
@@ -2565,6 +2588,7 @@ ire,"adormecer, dormir","Ação e relação, vida e estado",,,"to fall asleep, t
 iredi,dormitório,Casa,ire,,"bedroom, dormitory",House
 irehi,canção de ninar,"Ação e relação, vida e estado",ire,som ou saber de adormecer,lullaby,"Action and relation, life and state"
 iresi,rede de dormir,Casa,ire,objeto de dormir,hammock,House
+iretu,"soneca, cochilo",Mundo geek,ire,pequeno momento de dormir,nap,Geek world
 irfa,puxar,"Encontro, pares",,,to pull,Pairs of actions
 irfadi,gaveta,"Encontro, pares",irfa,lugar de puxar,drawer,Pairs of actions
 irfasi,"manivela, alavanca",Objetos,irfa,objeto de puxar,"crank, lever",Objects
@@ -2591,6 +2615,7 @@ irkosi,armário,"Encontro, pares",irko,objeto de guardar,"cupboard, cabinet",Pai
 irkosu,prateleira,"Encontro, pares",irko,pequeno objeto de guardar,shelf,Pairs of actions
 irku,devolver,"Encontro, pares",,,"to give back, to return",Pairs of actions
 iro,curar,"Ação e relação, vida e estado",,,"to heal, to cure","Action and relation, life and state"
+irobi,"curandeiro, curandeira",Mundo geek,iro,pessoa de curar,healer,Geek world
 iroda,hospital,Saúde,iro,grande lugar de curar,hospital,Health
 irodi,clínica,Cidade,iro,lugar de curar,clinic,City
 irori,erva,Plantas,iro,vida que cura,herb,Plants
@@ -2658,6 +2683,11 @@ izu,cair,Movimento,,,to fall,Movement
 izuzu,cair sem parar,Repetição,izu,"cair, e cair",to keep falling,Repetition
 ka,quem,"Partícula, conhecimento",,,who,"Particle, knowledge"
 ka fe,quem mais,Expressão,,,who else,Expressions
+kaba,ficção científica,Mundo geek,,,science fiction,Geek world
+kabe,"alta fantasia, fantasia épica",Mundo geek,,,high fantasy,Geek world
+kabi,ficção,Mundo geek,,,fiction,Geek world
+kabo,"terror, o gênero",Mundo geek,,,horror (genre),Geek world
+kabu,"cotidiano, o gênero",Mundo geek,,,slice of life,Geek world
 kada,filosofia,Saberes,,,philosophy,Fields of knowledge
 kadavi,filosofar,Saberes,kada,,to philosophize,Fields of knowledge
 kade,matemática,Saberes,,,mathematics,Fields of knowledge
@@ -2702,6 +2732,7 @@ kamo,"compreender, entender",Mente,,,to understand,Mind
 kana,inteligência artificial,Tecnologia,,,artificial intelligence,Technology
 kane,robô,Tecnologia,,,robot,Technology
 kane pa nati,"robô de operações, expert advisor",Expressão,,robô das operações,"trading bot, expert advisor",Expressions
+kanebi,ciborgue,Mundo geek,kane,pessoa robô,cyborg,Geek world
 kani,"programa, aplicativo",Tecnologia,,,"program, app",Technology
 kano,código,Tecnologia,,,code,Technology
 kanu,vírus de computador,Tecnologia,,,computer virus,Technology
@@ -2758,8 +2789,11 @@ ke fe,o que mais,Expressão,,,what else,Expressions
 ke vi aipa abu,o que depende de nós,Expressão,,o que depende de nós,what depends on us,Expressions
 ke vi hu aipa abu,o que não depende de nós,Expressão,,o que não depende de nós,what does not depend on us,Expressions
 keba,"herói, heroína",Telas,,,"hero, heroine",Screens
+kebaba,"super-herói, super-heroína",Mundo geek,keba,além de herói,superhero,Geek world
 kebe,protagonista,Telas,,,protagonist,Screens
 kebi,personagem,Telas,,,character,Screens
+kebibu,chibi,Mundo geek,kebi,pessoa pequena de personagem,chibi,Geek world
+kebihi,"dublagem, voz de personagem",Mundo geek,kebi,som de personagem,"voice acting, dubbing",Geek world
 kebo,coadjuvante,Telas,,,supporting character,Screens
 kebu,"vilão, vilã",Telas,,,villain,Screens
 keda,psicologia,Saberes,,,psychology,Fields of knowledge
@@ -2877,6 +2911,7 @@ kimo,pensar,Mente,,,to think,Mind
 kimu,pensamento,Mente,,,thought,Mind
 kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind
 kina,servidor,Tecnologia,,,server,Technology
+kinavu,"lag, atraso do servidor",Mundo geek,kina,pequena ação do servidor,lag,Geek world
 kine,teclado,Tecnologia,,,keyboard,Technology
 kinevi,digitar,Tecnologia,kine,,to type,Technology
 kini,"dado, informação digital",Tecnologia,,,data,Technology
@@ -2936,6 +2971,7 @@ ko,quando,"Partícula, conhecimento",,,when,"Particle, knowledge"
 koba,"temporada, de série",Telas,,,season (of a series),Screens
 kobe,episódio,Telas,,,episode,Screens
 kobi,cena,Telas,,,scene,Screens
+kobihi,spoiler,Mundo geek,kobi,informação de cena,spoiler,Geek world
 kobo,trecho,Telas,,,excerpt,Screens
 kobu,legenda,Telas,,,subtitle,Screens
 koda,doutor,Saberes,,,doctor (PhD),Fields of knowledge
@@ -2958,6 +2994,7 @@ koka,pane do sistema,Programação,,,system failure,Programming
 koke,travamento,Programação,,,freeze (computing),Programming
 kokevi,travar,Programação,koke,,to freeze (computing),Programming
 koki,"bug, erro de código",Programação,,,bug,Programming
+kokisu,"glitch, falha no jogo",Mundo geek,koki,pequeno objeto de bug,glitch,Geek world
 koko,alerta do sistema,Programação,,,system alert,Programming
 kola,internet,Mundo digital,,,internet,Digital world
 kole,plataforma,Mundo digital,,,platform,Digital world
@@ -2974,6 +3011,7 @@ koni,equipamento de informática,Tecnologia,,,computer equipment,Technology
 kono,tablet,Tecnologia,,,tablet,Technology
 konu,relógio inteligente,Tecnologia,,,smartwatch,Technology
 kopi,papel,Papéis,,,paper,Papers
+kopisa,pergaminho,Mundo geek,kopi,grande objeto de papel,scroll,Geek world
 kora,prioridade,Ideias,,,priority,Ideas
 kore,escolha,Ideias,,,choice,Ideas
 kori,opção,Ideias,,,option,Ideas
@@ -3030,6 +3068,7 @@ kuha,alfabeto,Escrita e estudo,,,alphabet,Writing and study
 kuhavi,alfabetizar,Escrita e estudo,kuha,ação de alfabeto,to teach to read and write,Writing and study
 kuhe,título,Escrita e estudo,,,title,Writing and study
 kuhi,"sinal, símbolo",Escrita e estudo,,,"sign, symbol",Writing and study
+kuhisu,"emoji, emote",Mundo geek,kuhi,pequeno objeto de sinal,"emoji, emote",Geek world
 kuho,palavra,Escrita e estudo,,,word,Writing and study
 kuhodi,vocabulário,Escrita e estudo,kuho,lugar de palavra,vocabulary,Writing and study
 kuhosi,"linha, de texto",Escrita e estudo,kuho,objeto de palavra,line (of text),Writing and study
@@ -3072,6 +3111,7 @@ kusi pa nati,diário de operações,Expressão,,registro das operações,trading
 kusi pa vapi,boletim de ocorrência,Expressão,,registro da polícia,police report,Expressions
 kusivi,registrar,Documentos,kusi,,to register,Documents
 kuso,ficha,Documentos,,,"form card, index card",Documents
+kuso pa kebi,ficha de personagem,Mundo geek,,ficha de personagem,character sheet,Geek world
 kusu,etiqueta,Documentos,,,label,Documents
 kuta,sistema autônomo,Inteligência artificial,,,autonomous system,Artificial intelligence
 kute,agente de IA,Inteligência artificial,,,AI agent,Artificial intelligence
@@ -3126,6 +3166,7 @@ lama,fraternidade,Laços,,,fraternity,Bonds
 lami,"relação, vínculo",Laços,,,"bond, relation",Bonds
 lana,anjo,Religião e lendas,,,angel,Religion and legends
 lane,profeta,Religião e lendas,,,prophet,Religion and legends
+lanehi,profecia,Mundo geek,lane,palavra de profeta,prophecy,Geek world
 lano,demônio,Religião e lendas,,,demon,Religion and legends
 lanu,diabo,Religião e lendas,,,devil,Religion and legends
 lape,"trato, modo de tratar os outros",Convivência,,,treatment (of others),Living together
@@ -3225,6 +3266,7 @@ lezosa,catedral,O sagrado,lezo,grande objeto de templo,cathedral,The sacred
 lezosu,capela,O sagrado,lezo,pequena forma do templo,chapel,The sacred
 lezoti,missa,O sagrado,lezo,momento de templo,mass (religious),The sacred
 lezu,"espírito, alma",O sagrado,,,"spirit, soul",The sacred
+lezuvi,invocar,Mundo geek,lezu,ação de espírito,to summon,Geek world
 li,se (condição),"Partícula, ligação",,,if (condition),"Particle, linking"
 libi,graça,"Contrários, emoção e jeito",,,humor (being funny),"Opposites, emotion and manner"
 lida,estrangeiro,Coletividade,,,"foreigner, foreign",Groups of people
@@ -3282,6 +3324,7 @@ logu,pêsames,Celebrações,,,condolences,Celebrations
 loha,"público, audiência",Comunicação,,,"audience, public",Communication
 lohe,plateia,Comunicação,,,audience (in a theater),Communication
 lohi,fã,Comunicação,,,"fan, admirer",Communication
+lohisi,produto de fã,Mundo geek,lohi,objeto de fã,merch,Geek world
 loho,ouvinte,Comunicação,,,listener,Communication
 loli,rival,Relações,,,rival,Relationships
 loma,beijo,Laços,,,kiss,Bonds
@@ -3291,10 +3334,16 @@ lomi,contato,Laços,,,contact,Bonds
 lomo,cutucão,Laços,,,"nudge, poke",Bonds
 lomu,tapa,Laços,,,slap,Bonds
 lona,fada,Religião e lendas,,,fairy,Religion and legends
+lona prede,unicórnio,Mundo geek,,cavalo fada,unicorn,Geek world
+lonabi,"elfo, elfa",Mundo geek,lona,pessoa fada,elf,Geek world
 lone,dragão,Religião e lendas,,,dragon,Religion and legends
 loni,criatura fantástica,Religião e lendas,,,fantastic creature,Religion and legends
 lono,vampiro,Religião e lendas,,,vampire,Religion and legends
 lonu,monstro,Religião e lendas,,,monster,Religion and legends
+lonuba,orc,Mundo geek,lonu,grande pessoa monstro,orc,Geek world
+lonubu,goblin,Mundo geek,lonu,pequena pessoa monstro,goblin,Geek world
+lonuri,zumbi,Mundo geek,lonu,vida de monstro,zombie,Geek world
+lonusu,"slime, monstrinho de gosma",Mundo geek,lonu,pequeno objeto monstro,slime,Geek world
 lope,compaixão,Convivência,,,compassion,Living together
 lopi,sensibilidade,Convivência,,,sensitivity,Living together
 lopo,frieza,Convivência,,,coldness (of feeling),Living together
@@ -3309,9 +3358,14 @@ loxo,sortear,Ações de disputa,,,"to draw lots, to raffle",Actions of contest
 loxu,apostar,Ações de disputa,,,to bet,Actions of contest
 loza,"bruxa, bruxo",O sagrado,,,witch,The sacred
 loze,"magia, bruxaria",O sagrado,,,"magic, witchcraft",The sacred
+lozebi,"mago, maga, feiticeiro",Mundo geek,loze,pessoa da magia,"mage, wizard, sorcerer",Geek world
+lozedi,portal mágico,Mundo geek,loze,lugar de magia,portal,Geek world
 lozehi,"feitiço, encantamento",O sagrado,loze,palavra de magia,spell,The sacred
+lozeri,"mana, energia mágica",Mundo geek,loze,vida da magia,"mana, magic energy",Geek world
+lozesa,cajado,Mundo geek,loze,grande objeto de magia,magic staff,Geek world
 lozesi,poção,O sagrado,loze,objeto de magia,potion,The sacred
 lozesu,varinha,O sagrado,loze,pequeno objeto de magia,wand,The sacred
+lozetu,"bichinho mágico, familiar",Mundo geek,loze,filhote de magia,"magical pet, familiar",Geek world
 lozevi,enfeitiçar,O sagrado,loze,ação da magia,to bewitch,The sacred
 lozi,tradição,O sagrado,,,tradition,The sacred
 lozo,amuleto,O sagrado,,,amulet,The sacred
@@ -3322,6 +3376,12 @@ lude,inquilino,Coletividade,,,tenant,Groups of people
 ludi,residente,Coletividade,,,resident (of a place),Groups of people
 ludo,hóspede,Coletividade,,,"lodger, hotel guest",Groups of people
 ludu,refugiado,Coletividade,,,refugee,Groups of people
+luha,otaku,Mundo geek,,,otaku,Geek world
+luhadi,"convenção de fãs, evento de anime",Mundo geek,luha,lugar de otaku,convention,Geek world
+luhe,"geek, nerd",Mundo geek,,,"geek, nerd",Geek world
+luhi,membro de um fandom,Mundo geek,,,fandom member,Geek world
+luho,fã de ocasião,Mundo geek,,,casual fan,Geek world
+luhu,"novato, iniciante",Mundo geek,,,"newbie, beginner",Geek world
 luma,perdão,Laços,,,forgiveness,Bonds
 lume,reconciliação,Laços,,,reconciliation,Bonds
 lumi,empatia,Laços,,,empathy,Bonds
@@ -3660,6 +3720,7 @@ nela,resistência de preço,Preço em movimento,,,price resistance,Price in moti
 neli,preço atual,Preço em movimento,,,current price,Price in motion
 nelu,suporte de preço,Preço em movimento,,,price support,Price in motion
 nema,moeda,Comércio,,,"coin, currency",Commerce
+nemasa,tesouro,Mundo geek,nema,grande objeto de moeda,treasure,Geek world
 neme,"produto, mercadoria",Comércio,,,"product, goods",Commerce
 nemi,venda,Comércio,,,sale,Commerce
 nemu,vendedor,Comércio,,,"salesperson, seller",Commerce
@@ -4062,6 +4123,7 @@ panusi,cimento,Material de obra,panu,objeto feito de pó,cement,Building materia
 papi,"matéria, material",Matéria em si,,,"matter, material",Matter itself
 pasa,ouro,Metais,,,gold,Metals
 pasa prike,dourado,Expressão,,cor de ouro,golden,Expressions
+pasabi,anão da fantasia,Mundo geek,pasa,pessoa do ouro,dwarf (fantasy),Geek world
 pase,prata,Metais,,,silver,Metals
 pasi,metal,Metais,,,metal,Metals
 pasidi,"mina, garimpo",Metais,pasi,lugar do metal,mine,Metals
@@ -4387,11 +4449,14 @@ pridito,macho,Animais,pridi,macho de animal,male,Animals
 priditu,filhote,Animais,pridi,filhote de animal,"young animal, cub, puppy",Animals
 pridivi,criar bichos,No campo,pridi,ação de bicho,to raise animals,In the country
 prido,gato,Animais,,,cat,Animals
+pridotu,"gatinho, filhote de gato",Mundo geek,prido,filhote de gato,kitten,Geek world
 pridu,hamster,Animais,,,hamster,Animals
 prifa,feijão,Comida,,,beans,Food
 prifari,soja,Comida,prifa,vida de feijão,soy,Food
 prife,arroz,Comida,,,rice,Food
+prifesu,sushi,Mundo geek,prife,pequeno objeto de arroz,sushi,Geek world
 prifi,macarrão,Comida,,,"noodles, macaroni",Food
+prifisa,lámen,Mundo geek,prifi,grande objeto de macarrão,ramen,Geek world
 prifo,ovo,Comida,,,egg,Food
 prifosa,clara de ovo,Comida,prifo,grande objeto de ovo,egg white,Food
 prifosu,"gema de ovo, gema",Comida,prifo,pequeno objeto de ovo,egg yolk,Food
@@ -4399,6 +4464,7 @@ priga,girafa,Bichos do mato,,,giraffe,Wild animals
 prige,veado,Bichos do mato,,,deer,Wild animals
 prigi,raposa,Bichos do mato,,,fox,Wild animals
 prigo,coelho,Bichos do mato,,,rabbit,Wild animals
+prigotu,coelhinho,Mundo geek,prigo,filhote de coelho,bunny,Geek world
 prigu,esquilo,Bichos do mato,,,squirrel,Wild animals
 priha,queimadura,Sintomas,,,burn,Symptoms
 prihe,inchaço,Sintomas,,,swelling,Symptoms
@@ -4659,6 +4725,7 @@ pu,para,"Partícula, relação",,,"to, for","Particle, relation"
 puga,fogueira,Fogo,,,bonfire,Fire
 puge,"chama, labareda",Fogo,,,flame,Fire
 pugi,fogo,Fogo,,,fire,Fire
+pugiri,fênix,Mundo geek,pugi,vida do fogo,phoenix,Geek world
 pugiva,lava,Natureza,pugi,grande ação de vulcão,lava,Nature
 pugivadi,vulcão,Natureza,pugiva,lugar da lava,volcano,Nature
 pugivi,queimar,Elementos,pugi,ação de fogo,to burn,Elements
@@ -4689,6 +4756,7 @@ safebi,ruivo,Cores,safe,pessoa de laranja,redheaded,Colors
 saferi,salmão,Cores,safe,vida de laranja,salmon,Colors
 safi,vermelho,Cores,,,red,Colors
 safiru,joaninha,Cores,safi,pequena vida de vermelho,ladybug,Colors
+safivi,"corar, ficar vermelho",Mundo geek,safi,ação de vermelho,to blush,Geek world
 safu,marrom,Cores,,,brown,Colors
 saga,sólido,Estados da matéria,,,solid,States of matter
 sage,pastoso,Estados da matéria,,,paste-like,States of matter
@@ -4792,12 +4860,18 @@ sete,eletromagnetismo,Física,,,electromagnetism,Physics
 seti,força fundamental,Física,,,fundamental force,Physics
 seto,força nuclear forte,Física,,,strong nuclear force,Physics
 setu,força nuclear fraca,Física,,,weak nuclear force,Physics
+seva,anime,Mundo geek,,,anime,Geek world
+seve,desenho animado,Mundo geek,,,cartoon,Geek world
+sevi,"história em quadrinhos, quadrinhos, gibi",Mundo geek,,,"comic, comic book",Geek world
+sevo,mangá,Mundo geek,,,manga,Geek world
+sevu,tirinha,Mundo geek,,,comic strip,Geek world
 sexa,alumínio,Gases e metais,,,aluminum,Gases and metals
 sexe,titânio,Gases e metais,,,titanium,Gases and metals
 sexu,urânio,Gases e metais,,,uranium,Gases and metals
 seyi,tangente,Trigonometria,,,tangent,Trigonometry
 seza,auge,Geometria,,,"height (peak moment), climax",Geometry
 sezi,"nível, grau",Geometria,,,"level, degree",Geometry
+sezivi,subir de nível,Mundo geek,sezi,ação de nível,to level up,Geek world
 si,exatamente,"Partícula, forma e limite",,,exactly,"Particle, form and limit"
 si ti,imediatamente,Expressão,,exatamente agora,immediately,Expressions
 siba,reflexão da luz,Teorias da física,,,reflection of light,Theories of physics
@@ -4849,6 +4923,11 @@ site,ultravioleta,Física,,,ultraviolet,Physics
 siti,onda física,Física,,,wave (physics),Physics
 sito,infravermelho,Física,,,infrared,Physics
 situ,onda de rádio,Física,,,radio wave,Physics
+siva,cosplay,Mundo geek,,,cosplay,Geek world
+sive,"fanart, arte de fã",Mundo geek,,,"fan art, fanart",Geek world
+sivi,criação de fã,Mundo geek,,,fan work,Geek world
+sivo,"fanfic, história de fã",Mundo geek,,,"fan fiction, fanfic",Geek world
+sivu,meme,Mundo geek,,,meme,Geek world
 siya,circunferência,Geometria,,,circumference,Geometry
 siye,diâmetro,Geometria,,,diameter,Geometry
 siyi,arco de círculo,Geometria,,,arc of a circle,Geometry
@@ -5315,12 +5394,14 @@ ulada,"extremamente longe, longínquo","Contrários, posse e tempo",,,"extremely
 ulafa,"extremamente diferente, incompatível","Contrários, valor e julgamento",,,"extremely different, incompatible","Opposites, value and judgment"
 ulaga,extremamente entediado,"Contrários, emoção e jeito",,,extremely bored,"Opposites, emotion and manner"
 ulaka,extremamente bagunceiro,"Contrários, emoção e jeito",,,extremely messy,"Opposites, emotion and manner"
+ulala,"extremamente assustador, apavorante","Contrários, emoção e jeito",,,"extremely creepy, terrifying","Opposites, emotion and manner"
 ule,quanto menos,"Ação e relação, ligação",,,the less,"Action and relation, linking"
 uleba,muito sério,"Contrários, emoção e jeito",,,very serious,"Opposites, emotion and manner"
 uleda,"muito longe, distante","Contrários, posse e tempo",,,"very far, distant","Opposites, possession and time"
 ulefa,"muito diferente, distinto","Contrários, valor e julgamento",,,"very different, distinct","Opposites, value and judgment"
 ulega,muito entediado,"Contrários, emoção e jeito",,,very bored,"Opposites, emotion and manner"
 uleka,muito bagunceiro,"Contrários, emoção e jeito",,,very messy,"Opposites, emotion and manner"
+ulela,muito assustador,"Contrários, emoção e jeito",,,"very creepy, very scary","Opposites, emotion and manner"
 uli,por culpa de,"Ação e relação, ligação",,,through the fault of,"Action and relation, linking"
 ulia,divorciar-se,Ação abstrata,,,to divorce,Abstract action
 uliba,sério,"Contrários, emoção e jeito",,,serious,"Opposites, emotion and manner"
@@ -5329,18 +5410,21 @@ ulifa,"diferente, diferença","Contrários, valor e julgamento",,,"different, di
 uliga,"entediado, tédio","Contrários, emoção e jeito",,,"bored, boredom","Opposites, emotion and manner"
 uliha,acusação,"Contrários, coisas e acontecimentos",,,accusation,"Opposites, things and events"
 ulika,"bagunceiro, bagunça","Contrários, emoção e jeito",,,"messy, mess","Opposites, emotion and manner"
+ulila,"assustador, arrepiante","Contrários, emoção e jeito",,,"creepy, scary","Opposites, emotion and manner"
 ulo,ou um ou outro,"Ação e relação, ligação",,,either one or the other,"Action and relation, linking"
 uloba,"um pouco sério, ridículo","Contrários, emoção e jeito",,,"a little serious, ridiculous","Opposites, emotion and manner"
 uloda,um pouco longe,"Contrários, posse e tempo",,,a little far,"Opposites, possession and time"
 ulofa,um pouco diferente,"Contrários, valor e julgamento",,,a little different,"Opposites, value and judgment"
 uloga,um pouco entediado,"Contrários, emoção e jeito",,,a little bored,"Opposites, emotion and manner"
 uloka,um pouco bagunceiro,"Contrários, emoção e jeito",,,a little messy,"Opposites, emotion and manner"
+ulola,um pouco assustador,"Contrários, emoção e jeito",,,a little creepy,"Opposites, emotion and manner"
 ulu,"enfim, finalmente, afinal","Ação e relação, ligação",,,"finally, after all","Action and relation, linking"
 uluba,minimamente sério,"Contrários, emoção e jeito",,,barely serious,"Opposites, emotion and manner"
 uluda,minimamente longe,"Contrários, posse e tempo",,,barely far,"Opposites, possession and time"
 ulufa,minimamente diferente,"Contrários, valor e julgamento",,,barely different,"Opposites, value and judgment"
 uluga,minimamente entediado,"Contrários, emoção e jeito",,,barely bored,"Opposites, emotion and manner"
 uluka,minimamente bagunceiro,"Contrários, emoção e jeito",,,barely messy,"Opposites, emotion and manner"
+ulula,minimamente assustador,"Contrários, emoção e jeito",,,barely creepy,"Opposites, emotion and manner"
 umaba,"extremamente maldoso, cruel, crueldade","Contrários, emoção e jeito",,,"extremely mean, cruel, cruelty","Opposites, emotion and manner"
 umada,extremamente desconfortável,"Contrários, sentidos",,,extremely uncomfortable,"Opposites, senses"
 umafa,"extremamente ruim, horrível, terrível, insuportável, fatal, assustador","Contrários, valor e julgamento",,,"extremely bad, horrible, terrible, unbearable, fatal, frightening","Opposites, value and judgment"
@@ -6007,6 +6091,7 @@ ve dare,ensolarado,Expressão,,com sol,sunny,Expressions
 ve goka,talentoso,Expressão,,com talento,talented,Expressions
 ve huri,secreto,Expressão,,com segredo,secret (adjective),Expressions
 ve koma,criativo,Expressão,,com criatividade,creative,Expressions
+ve kuri,lendário,Mundo geek,,da lenda,legendary,Geek world
 ve lome,carinhoso,Expressão,,com carinho,affectionate,Expressions
 ve lope,compassivo,Expressão,,com compaixão,compassionate,Expressions
 ve maga,apaixonado,Expressão,,com paixão,"in love, passionate",Expressions
@@ -6072,6 +6157,7 @@ velo,linha de costura,Fios,,,sewing thread,Threads
 velu,fiapo,Fios,,,lint,Threads
 vema,chefe,Trabalho,,,boss,Work
 veme,mestre,Trabalho,,,master,Work
+veme pa gimi,mestre de jogo,Mundo geek,,mestre do jogo,"game master, dungeon master",Geek world
 vemi,"trabalhador, peão",Trabalho,,,"worker, pawn",Work
 vemo,ajudante,Trabalho,,,helper,Work
 vemu,aprendiz,Trabalho,,,apprentice,Work
@@ -6086,6 +6172,11 @@ vepe,psicólogo,Profissões,,,psychologist,Professions
 vepi,"enfermeiro, enfermeira",Profissões,,,nurse,Professions
 vepo,farmacêutico,Profissões,,,pharmacist,Professions
 vepu,babá,Profissões,,,nanny,Professions
+vera,arco de atirar,Mundo geek,,,bow (weapon),Geek world
+vere,"lança, a arma",Mundo geek,,,spear,Geek world
+veri,arma de combate,Mundo geek,,,combat weapon,Geek world
+vero,espada,Mundo geek,,,sword,Geek world
+veru,adaga,Mundo geek,,,dagger,Geek world
 vesa,caldeirão,Objetos,,,cauldron,Objects
 vese,frigideira,Objetos,,,frying pan,Objects
 vesi,panela,Objetos,,,pan,Objects
@@ -6133,6 +6224,7 @@ vide,carro,Viagem,,,car,Travel
 videdi,garagem,Cidade,vide,lugar do carro,garage,City
 videva,automobilismo,Viagem,vide,grande ação de carro,motor racing,Travel
 vidi,viagem,Viagem,,,"trip, journey",Travel
+vidi pa tini,viagem no tempo,Mundo geek,,viagem do tempo,time travel,Geek world
 vidivi,viajar,Viagem,vidi,ação da viagem,to travel,Travel
 vido,motocicleta,Viagem,,,motorcycle,Travel
 vidu,bicicleta,Viagem,,,bicycle,Travel
@@ -6189,6 +6281,11 @@ vipevi,advogar,Profissões,vipe,,to practice law,Professions
 vipi,funcionário,Profissões,,,employee,Professions
 vipo,contador,Profissões,,,accountant,Professions
 vipu,secretário,Profissões,,,secretary,Professions
+vira,"arqueiro, arqueira",Mundo geek,,,archer,Geek world
+vire,lanceiro,Mundo geek,,,spear fighter,Geek world
+viri,"guerreiro, guerreira",Mundo geek,,,warrior,Geek world
+viro,"samurai, espadachim",Mundo geek,,,"samurai, sword fighter",Geek world
+viru,"ninja, assassino das sombras",Mundo geek,,,"ninja, assassin",Geek world
 visa,máquina,Objetos,,,machine,Objects
 visadi,casa de máquinas,Casa,visa,lugar de máquina,engine room,House
 vise,martelo,Objetos,,,hammer,Objects
@@ -6260,7 +6357,9 @@ volo,estojo,Bolsas e bandeiras,,,"case, pouch",Bags
 voma,diretoria,Trabalho,,,board of directors,Work
 vome,gestão,Trabalho,,,management,Work
 vomi,"equipe, time",Trabalho,,,team,Work
+vomida,guilda,Mundo geek,vomi,grande lugar da equipe,guild,Geek world
 vomo,turma,Trabalho,,,"crew, class",Work
+vomu,grupo de aventura,Mundo geek,,,party (group of adventurers),Geek world
 vona,decote,Costura,,,neckline,Sewing
 voni,molde,Costura,,,pattern (for sewing),Sewing
 vono,bolso,Costura,,,pocket,Sewing
@@ -6275,8 +6374,10 @@ vopohi,mecânica,Profissões,vopo,som ou saber de mecânico,mechanics,Profession
 vopu,pintor,Profissões,,,painter,Professions
 vora,batalha,Crime,,,battle,Crime
 vore,ataque,Crime,,,attack,Crime
+voreva,"combo, sequência de golpes",Mundo geek,vore,grande ação de ataque,combo,Geek world
 vori,luta,Crime,,,"fight, struggle",Crime
 voribi,lutador,Crime,vori,,fighter,Crime
+voriti,duelo,Mundo geek,vori,momento de luta,duel,Geek world
 voro,recuo,Crime,,,retreat,Crime
 voru,fuga,Crime,,,escape,Crime
 vosa,tigela,Objetos,,,bowl,Objects

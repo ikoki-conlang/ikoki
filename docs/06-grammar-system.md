@@ -1,6 +1,6 @@
 # 06. Grammar system
 
-_Version 0.041a_
+_Version 0.043a_
 
 This page has the whole grammar in one read. The complete rules, with every word family, are in [REGRAS.md](../REGRAS.md), in Portuguese.
 

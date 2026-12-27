@@ -1,6 +1,6 @@
 # 14. L: links and company
 
-_Version 0.041a_
+_Version 0.043a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -142,6 +142,7 @@ Links and speech.
 | **E** | *leha* speech | *lehe* lecture | *lehi* presentation | *leho* advertisement | *lehu* motto |
 | **I** | *liha* fame | *lihe* popularity | *lihi* reputation | *liho* criticism | *lihu* scandal |
 | **O** | *loha* audience | *lohe* audience | *lohi* fan | *loho* listener |  |
+| **U** | *luha* otaku | *luhe* geek | *luhi* fandom member | *luho* casual fan | *luhu* newbie |
 
 **Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce.
 

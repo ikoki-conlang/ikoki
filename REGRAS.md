@@ -1,6 +1,6 @@
 # Regras do Ikoki
 
-Versão 0.041a. Domínio público (CC0).
+Versão 0.043a. Domínio público (CC0).
 
 
 ## O nome
@@ -243,7 +243,7 @@ TEMPO
 
 - D-L, lugar + ligação, tem agora a fileira dos lados: dola frente, doli lado, dolu verso.
 - D-L, lugar, lugar + ligação. A, de cima para baixo: dala topo, dale superfície, dali meio, dalo base, dalu fundo. E, de longe para dentro: dela distância, deli posição, delo vizinhança. I, do amplo ao exato: dila ambiente, dile área, dili lugar, dilo canto, dilu ponto.
-- Meu, seu, nosso: bam, bem, abom antes da coisa; pa ba, pa be, pa abo no fim da frase. Cada: na uno. Nem: la hu. Isso: da ke. Aquilo: do ke. Vários: ni efa.
+- Meu, seu, nosso: bam, bem, abom antes da coisa; pa ba, pa be, pa abo no fim da frase. Cada: na uno. Nem: la hu. Este, perto de mim, é da; esse, perto de você, é de; aquele, longe dos dois, é do: da kahe, de kahe, do kahe. Isso, o assunto de que se fala, é da ou da ke: da gi afimu, isso é bom. Aquilo: do ke. No tempo, este ano e esta noite são da tanu e da tinu. Vários: ni efa.
 - Com fome, com sede, com medo é kre + a coisa: ba kre mega, estou com fome. Feliz, triste, rico e pobre são qualidades do molde: ba gi amiru, estou feliz; urima triste, anipu rico, upina pobre. Nacional, mundial, humano, social é pa + a coisa: pa deba, pa daba, pa biti, pa mabe.
 - Dias e meses são números: tenu uno segunda-feira, tenu enu domingo; tene uno janeiro.
 - Magia: loza bruxa, loze magia, lozehi feitiço, lozevi enfeitiçar, lozesu varinha, lozesi poção. lazi é deus, adizu paraíso, uzida inferno.
@@ -707,3 +707,11 @@ MOLDE DOS CONTRÁRIOS: DUAS CONSOANTES, DEZ PALAVRAS
 - Posse e tempo: anipu rico / upina pobre; aminu barato / unima caro; adilu perto / ulida longe; anitu posterior / utina anterior; afitu novo / utifa velho; asitu duradouro / utisa passageiro; ahitu urgente / utiha adiável; afixu regular / uxifa irregular; adifu disponível / ufida indisponível; atiyu moderno / uyita antiquado; agipu bem-sucedido / upiga fracassado; agitu sortudo / utiga azarado; apixu vantajoso / uxipa desvantajoso; abizu abundante / uziba escasso.
 - Sem grau: arivu vivo / uvira morto; ahivu inocente / uviha culpado; adipu público / upida privado; asiyu externo / uyisa interno; asivu aberto / uvisa fechado; akivu ligado / uvika desligado; alivu livre / uvila preso; adihu presente / uhida ausente; agizu positivo / uziga negativo; afinu par / unifa ímpar; aliru fértil / urila estéril; alizu sagrado / uzila profano; atizu amanhã / uzita ontem; aviyu ativo / uyiva passivo; amixu voluntário / uxima forçado; afiyu absoluto / uyifa relativo; avizu automático / uziva manual; adixu inteiro / uxida quebrado; adinu completo / unida incompleto.
 - Coisas e acontecimentos: apizu paz / uzipa guerra; atixu vitória / uxita derrota; apitu acordo / utipa conflito; akixu solução / uxika problema; aginu lucro / uniga prejuízo; alixu bênção / uxila maldição; adizu paraíso / uzida inferno; ahilu defesa / uliha acusação.
+
+## Mundo geek (versão 0.043a)
+- S-V, artes visuais, ganha as histórias desenhadas e o que o fã cria. E, do que mais se move ao que menos se move: seva anime, seve desenho animado, sevi quadrinhos, sevo mangá, sevu tirinha. I, do corpo inteiro à menor imagem: siva cosplay, sive fanart, sivi criação de fã, sivo fanfic, sivu meme.
+- L-H, comunicação, na vogal U, a força da paixão do fã: luha otaku, luhe geek, luhi membro de fandom, luho fã de ocasião, luhu novato.
+- V-R, luta. E é a arma, I é quem a usa, do que atinge mais longe ao mais perto: vera arco e vira arqueiro, vere lança e vire lanceiro, veri arma de combate e viri guerreiro, vero espada e viro samurai, veru adaga e viru ninja.
+- K-B, ficção, na vogal A, do mundo mais distante do nosso ao mais perto: kaba ficção científica, kabe alta fantasia, kabi ficção, kabo terror, kabu cotidiano.
+- Emoção e jeito: alilu fofo / ulila assustador.
+- Criaturas pelo tamanho, da raiz lonu, monstro: lonuba orc, lonubu goblin.

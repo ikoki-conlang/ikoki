@@ -1,6 +1,6 @@
 # Dicionário por assunto
 
-6.565 entradas em 325 assuntos.
+6.666 entradas em 326 assuntos.
 
 ## Acaso
 
@@ -2140,6 +2140,16 @@
 | unila | opositor, oposição |
 | unola | um pouco opositor |
 | unula | minimamente opositor |
+| alalu | extremamente fofo |
+| alelu | muito fofo, fofíssimo |
+| alilu | fofo, fofura, bonitinho, kawaii |
+| alolu | um pouco fofo |
+| alulu | minimamente fofo |
+| ulala | extremamente assustador, apavorante |
+| ulela | muito assustador |
+| ulila | assustador, arrepiante |
+| ulola | um pouco assustador |
+| ulula | minimamente assustador |
 
 ## Contrários, forma e matéria
 
@@ -3882,7 +3892,7 @@
 | kuhavi | alfabetizar |
 | kuhuvi | soletrar |
 | kahedi | estante |
-| ikoki | ikoki, o nome da língua |
+| ikoki | ikoki, o nome da língua, ler e escrever |
 
 ## Esporte
 
@@ -5755,6 +5765,102 @@
 | kelavi | subir arquivo |
 | keluvi | baixar, da internet |
 
+## Mundo geek
+
+| Palavra | Português |
+|---|---|
+| seva | anime |
+| seve | desenho animado |
+| sevi | história em quadrinhos, quadrinhos, gibi |
+| sevo | mangá |
+| sevu | tirinha |
+| siva | cosplay |
+| sive | fanart, arte de fã |
+| sivi | criação de fã |
+| sivo | fanfic, história de fã |
+| sivu | meme |
+| luha | otaku |
+| luhe | geek, nerd |
+| luhi | membro de um fandom |
+| luho | fã de ocasião |
+| luhu | novato, iniciante |
+| vera | arco de atirar |
+| vere | lança, a arma |
+| veri | arma de combate |
+| vero | espada |
+| veru | adaga |
+| vira | arqueiro, arqueira |
+| vire | lanceiro |
+| viri | guerreiro, guerreira |
+| viro | samurai, espadachim |
+| viru | ninja, assassino das sombras |
+| kaba | ficção científica |
+| kabe | alta fantasia, fantasia épica |
+| kabi | ficção |
+| kabo | terror, o gênero |
+| kabu | cotidiano, o gênero |
+| alilusi | pelúcia, bichinho de pelúcia |
+| pridotu | gatinho, filhote de gato |
+| prigotu | coelhinho |
+| safivi | corar, ficar vermelho |
+| amizubi | crush, paixonite |
+| iretu | soneca, cochilo |
+| kebibu | chibi |
+| kebihi | dublagem, voz de personagem |
+| kobihi | spoiler |
+| luhadi | convenção de fãs, evento de anime |
+| lohisi | produto de fã |
+| baxa pa siva | peruca |
+| kuhisu | emoji, emote |
+| prifisa | lámen |
+| prifesu | sushi |
+| lozebi | mago, maga, feiticeiro |
+| lezuvi | invocar |
+| lozeri | mana, energia mágica |
+| lozesa | cajado |
+| lozedi | portal mágico |
+| lozetu | bichinho mágico, familiar |
+| lanehi | profecia |
+| irobi | curandeiro, curandeira |
+| gerebi | bardo |
+| kopisa | pergaminho |
+| desuda | masmorra, calabouço |
+| nemasa | tesouro |
+| atixusi | saque de vitória, espólio |
+| vomida | guilda |
+| voriti | duelo |
+| voreva | combo, sequência de golpes |
+| sezivi | subir de nível |
+| gimisa | console de jogo |
+| gimisi | item de jogo |
+| gimisu | controle de jogo |
+| kinavu | lag, atraso do servidor |
+| kokisu | glitch, falha no jogo |
+| kanebi | ciborgue |
+| lonabi | elfo, elfa |
+| pasabi | anão da fantasia |
+| lonuba | orc |
+| lonubu | goblin |
+| lonuri | zumbi |
+| lonusu | slime, monstrinho de gosma |
+| pugiri | fênix |
+| kebaba | super-herói, super-heroína |
+| ehehe | kkk, haha |
+| vomu | grupo de aventura |
+| geri pa saki | trilha sonora |
+| gimi pa kebi | RPG, jogo de RPG |
+| veme pa gimi | mestre de jogo |
+| kuso pa kebi | ficha de personagem |
+| egi ari | renascer |
+| ve kuri | lendário |
+| agasu vore | golpe crítico |
+| lona prede | unicórnio |
+| biti pa zada | alienígena, extraterrestre |
+| vidi pa tini | viagem no tempo |
+| efa daba | outro mundo, isekai |
+| amizu kebi | waifu, husbando, personagem favorito |
+| fa abipu | melhor amigo, melhor amiga |
+
 ## Mundo vivo
 
 | Palavra | Português |
@@ -6409,7 +6515,7 @@
 
 | Palavra | Português |
 |---|---|
-| da | este, isto, esse |
+| da | este, isto |
 | de | esse, perto de você |
 | di | ele, ela (coisa), isso |
 | do | aquele |
