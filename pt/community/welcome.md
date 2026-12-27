@@ -38,7 +38,7 @@ Agora adivinhe. Se *amiru* é feliz e *ameru* é muito feliz, o que é *amaru*? 
 
 - O [caminho de estudo](learning-path.md) vai passo a passo.
 - As [primeiras frases](../study-and-examples/basic/first-sentences.md) são curtas, boas para ler.
-- O [tradutor](https://ikoki-conlang.github.io/ikoki/tradutor/) tem dicionário, cartões de estudo e seis jogos.
+- O [tradutor](https://ikoki-conlang.github.io/ikoki/tradutor/) tem dicionário, cartões de estudo e sete jogos.
 - As [perguntas frequentes](FAQ.md) respondem às dúvidas comuns.
 
 ## Participar

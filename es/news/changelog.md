@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.045a (diciembre de 2026)
+
+La escritura del ikoki ahora es oficial y vive dentro del traductor.
+
+- **Versión 1.0 de la escritura.** Las marcas de las vocales ya no se unen a los trazos de K, P y B. La escritura todavía puede ajustarse con el tiempo.
+- **Una página nueva, Escritura,** en el traductor: escribe una palabra y mira sus cuatro lecturas, con los dos alfabetos y cómo leer cada signo.
+- **Las traducciones y las fichas del diccionario** también muestran la palabra en la escritura. Un botón gira la ficha en el espejo.
+- **Un juego nuevo, Escritura,** en cuatro etapas: sílabas, alfabeto espejo, palabras enteras y girar la palabra hasta su contrario.
+- *Cómo se dice*, *Memoria* y *Contrarios* pueden mostrar las palabras en la escritura, y las tarjetas de estudio también.
+
 ## 0.044d (diciembre de 2026)
 
 - El ikoki tiene una escritura propia, todavía en borrador: mira [la escritura del ikoki](../docs/12-writing-system.md), con una fuente y una página en línea.

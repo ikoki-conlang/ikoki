@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md)*
 
-_Version 0.044d_
+_Version 0.045a_
 
 ## Where to go
 
@@ -36,7 +36,7 @@ _Version 0.044d_
 | [09. Ontological system](docs/09-ontological-system.md) | the subject of each consonant |
 | [10. Nominal lexicon](docs/10-lexicon-nominal.md) | endings, compounds, new words |
 | [11. 3D coordinates](docs/11-3D-spatial-coordinates.md) | side, depth and height |
-| [12. The ikoki script](docs/12-writing-system.md) | the signs, the mirror alphabet and the font (draft) |
+| [12. The ikoki script](docs/12-writing-system.md) | the signs, the mirror alphabet and the font |
 | [RULES.md](RULES.md) | the complete rules and every word family |
 | [REGRAS.md](REGRAS.md) | the same rules, in Portuguese |
 | [REGLAS.md](es/REGLAS.md) | the same rules, in Spanish |

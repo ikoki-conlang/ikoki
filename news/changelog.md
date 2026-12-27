@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.045a (December 2026)
+
+The ikoki script is now official, and it lives inside the translator.
+
+- **Script version 1.0.** Vowel marks no longer run into the strokes of K, P and B. The script may still be adjusted over time.
+- **A new Script page** in the translator: type a word and see its four readings, with both alphabets and how to read them.
+- **Translations and dictionary entries** also show the word in the script. A button turns the entry in the mirror.
+- **A new game, Script,** in four stages: syllables, the mirror alphabet, whole words, and turning a word into its opposite.
+- *How do you say it*, *Memory* and *Opposites* can show the words in the script, and so can the study cards.
+
 ## 0.044d (December 2026)
 
 - Ikoki has a script of its own, still a draft: see [the ikoki script](../docs/12-writing-system.md), with a font and an online page.

@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md)*
 
-> **Rascunho, versão 0.2.** A escrita é nova e ainda pode mudar depois que as pessoas a testarem à mão. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
+> **Versão 1.0.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
 
 O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista no espelho se lê ao contrário, o que em ikoki é o seu oposto.
 

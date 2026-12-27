@@ -12,11 +12,12 @@ Esto es una dirección, no una promesa de fechas.
 - El espejo para los contrarios, en las acciones y en las cualidades.
 - Una gramática probada en conversaciones, noticias, recetas y textos técnicos.
 - Un diccionario de 6666 entradas, en inglés, portugués y español.
-- Un traductor de inglés, portugués, español e Ikoki que funciona sin internet, con tarjetas de estudio y seis juegos.
+- Un traductor de inglés, portugués, español e Ikoki que funciona sin internet, con tarjetas de estudio y siete juegos.
+- Una escritura propia, con fuente, dentro del traductor.
 
 ## En curso
 
-- La escritura del ikoki, un primer borrador con fuente: aprender de quienes la prueben a mano.
+- Aprender de quienes escriben el ikoki a mano. La escritura todavía puede ajustarse.
 - Revisar los significados en inglés, empezando por las palabras más frecuentes.
 - Mejorar el traductor del inglés, sobre todo con frases largas.
 

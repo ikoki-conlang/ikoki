@@ -38,7 +38,7 @@ Now guess. If *amiru* is happy and *ameru* is very happy, what is *amaru*? And *
 
 - The [learning path](learning-path.md) goes step by step.
 - [First sentences](../study-and-examples/basic/first-sentences.md) has short sentences to read.
-- The [translator](https://ikoki-conlang.github.io/ikoki/tradutor/) has a dictionary, study cards and six games.
+- The [translator](https://ikoki-conlang.github.io/ikoki/tradutor/) has a dictionary, study cards and seven games.
 - The [FAQ](FAQ.md) answers common questions.
 
 ## Taking part

@@ -12,11 +12,12 @@ This is a direction, not a promise of dates.
 - The mirror for opposites, in actions and in qualities.
 - A grammar tested on conversations, news, recipes and technical texts.
 - A dictionary of 6,666 entries, in English, Portuguese and Spanish.
-- A translator for English, Portuguese, Spanish and Ikoki that works without the internet, with study cards and six games.
+- A translator for English, Portuguese, Spanish and Ikoki that works without the internet, with study cards and seven games.
+- A script of its own, with a font, inside the translator.
 
 ## In progress
 
-- The ikoki script, a first draft with a font: learning from people who try it by hand.
+- Learning from people who write the ikoki script by hand. It may still be adjusted.
 - Reviewing the English meanings, starting with the most frequent words.
 - Improving the English translator, above all with long sentences.
 
