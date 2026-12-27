@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español*
 
-Versión 0.044c. Dominio público (CC0). Esta es la edición en español de las [reglas en portugués](../REGRAS.md). Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md).
+Versión 0.044d. Dominio público (CC0). Esta es la edición en español de las [reglas en portugués](../REGRAS.md). Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md).
 
 ## El nombre
 - *Ikoki* es *iko* escribir, junto a *oki* leer. Leído al revés, es la misma palabra: la palabra simétrica guarda lo que no tiene contrario.

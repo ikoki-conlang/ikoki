@@ -6,13 +6,13 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-pt.svg" alt="Abrir o tradutor na internet" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.044c/Ikoki.0.044c.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.044c/Ikoki.0.044c.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.044d/Ikoki.0.044d.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.044d/Ikoki.0.044d.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
 </p>
 
-Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.044c/Ikoki.0.044c.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.044c/Ikoki.0.044c.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
+Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.044d/Ikoki.0.044d.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.044d/Ikoki.0.044d.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
-**Versão 0.044c** · 6.666 entradas no dicionário · domínio público
+**Versão 0.044d** · 6.666 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 

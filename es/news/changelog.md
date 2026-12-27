@@ -4,6 +4,11 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.044d (diciembre de 2026)
+
+- El ikoki tiene una escritura propia, todavía en borrador: mira [la escritura del ikoki](../docs/12-writing-system.md), con una fuente y una página en línea.
+- El secreto del traductor ahora usa esa escritura. Escribe solo el nombre de la lengua y juega con él.
+
 ## 0.044c (diciembre de 2026)
 
 Una ronda de pulido en las tres lenguas del traductor, en los dos sentidos.

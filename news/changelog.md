@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.044d (December 2026)
+
+- Ikoki has a script of its own, still a draft: see [the ikoki script](../docs/12-writing-system.md), with a font and an online page.
+- The secret in the translator now uses it. Type only the name of the language and play with it.
+
+*Em português: o ikoki ganhou uma escrita própria, ainda em rascunho, e o segredo do tradutor agora brinca com ela.*
+
+*En español: el ikoki tiene una escritura propia, todavía en borrador, y el secreto del traductor ahora juega con ella.*
+
 ## 0.044c (December 2026)
 
 A round of polish on the three languages of the translator, in both directions.
