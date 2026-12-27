@@ -4,7 +4,7 @@
 
 Uma língua construída, feita para ser aprendida por dedução: quem sabe algumas palavras adivinha outras.
 
-**Versão 0.041b** · 6.565 entradas no dicionário · domínio público
+**Versão 0.041c** · 6.565 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 
@@ -50,7 +50,7 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 
 O tradutor já dá conta de conversas, notícias e textos curtos, e a língua ainda muda. A tradução é automática e erra: confira antes de usar. Ainda faltam uma voz própria e gente falando.
 
-Encontrou um erro ou tem uma ideia? Abra uma *issue*. O guia está em [CONTRIBUTING.md](CONTRIBUTING.md).
+Encontrou um erro ou tem uma ideia? Abra uma *issue*. O guia está em [CONTRIBUTING.md](CONTRIBUTING.md). Para qualquer outro assunto, escreva para ikoki.conlang@gmail.com.
 
 ## Licença
 

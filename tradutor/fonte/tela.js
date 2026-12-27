@@ -141,7 +141,7 @@ $('salva').onclick=async()=>{const f=$('fix').value.trim(),o=$('de').value.trim(
 
 // caderno
 async function guarda(x){if(!db)return false;try{const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);await db.doc('caderno/'+id).set({...x,idioma:EN?'en':'pt',versao:VERSAO,em:Date.now()});return true}catch{return false}}
-const VERSAO='0.041b';
+const VERSAO='0.041c';
 function pinta(){const g=[['correcao','Correções'],['falta','Palavras que faltam'],['nota','Ideias']];
  $('cad').innerHTML=cad.length?g.map(([k,t])=>{const a=cad.filter(x=>x.tipo==k);return a.length?`<section style="margin-bottom:28px"><h3>${t}</h3>${a.map(x=>`<div class="pair row"><div style="flex:1 1 260px">${k=='correcao'?`<p class="lg">${corF(x.c)}</p><p>${esc(x.p)}</p>`+(x.nota?`<p class="s">${esc(x.nota)}</p>`:''):k=='falta'?`<p>${esc(x.sentido)}: <b class="lg">${cor(x.sugestao||'')}</b></p><p class="s">${esc(x.porque||'')}</p>`:`<p style="white-space:pre-wrap">${esc(x.texto)}</p>`}</div><button data-x="${esc(x.id)}">Apagar</button></div>`).join('')}</section>`:''}).join(''):'<p class="s">Nada anotado ainda. Ao corrigir uma tradução, ela aparece aqui.</p>';
  $('cad').querySelectorAll('[data-x]').forEach(b=>b.onclick=async()=>{if(b.dataset.s!='1'){b.dataset.s='1';b.textContent='Apagar mesmo?';return}b.disabled=true;try{await db.doc('caderno/'+b.dataset.x).delete()}catch{b.disabled=false;b.textContent='Não apagou'}})}

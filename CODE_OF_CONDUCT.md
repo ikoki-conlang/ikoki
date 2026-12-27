@@ -18,4 +18,4 @@ This is a small, open project, and everyone is welcome in it.
 
 ## Reporting
 
-Open an issue, or use GitHub's own report tools if you prefer not to do it in public. Comments that break these rules may be removed, and repeated offenders may be blocked.
+Write to ikoki.conlang@gmail.com if you prefer to do it in private, open an issue, or use GitHub's own report tools. Comments that break these rules may be removed, and repeated offenders may be blocked.

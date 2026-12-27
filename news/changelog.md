@@ -2,6 +2,12 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.041c (December 2026)
+
+- The project has an email address for contact: ikoki.conlang@gmail.com.
+
+*Em português: o projeto tem um e-mail para contato: ikoki.conlang@gmail.com.*
+
 ## 0.041b (December 2026)
 
 - The translator can be installed straight from the browser, on a phone or a computer, and works offline after the first visit.

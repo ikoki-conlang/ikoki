@@ -4,7 +4,7 @@
 
 A constructed language made to be learned by deduction: once you know a few words, you can guess others.
 
-**Version 0.041b** · 6,565 dictionary entries · public domain
+**Version 0.041c** · 6,565 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -55,7 +55,7 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 
 The translator handles conversations, news and short texts, in both directions, between Ikoki and English or Portuguese. It is automatic and makes mistakes, so check before you use a translation. The English side is newer: its dictionary meanings and its translator have not been fully reviewed.
 
-The language itself is still changing. It has no voice of its own yet, and no community of speakers. If you find a mistake or have an idea, open an issue, in English or Portuguese. The guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
+The language itself is still changing. It has no voice of its own yet, and no community of speakers. If you find a mistake or have an idea, open an issue, in English or Portuguese. The guide is in [CONTRIBUTING.md](CONTRIBUTING.md). For anything else, write to ikoki.conlang@gmail.com.
 
 ## License
 
