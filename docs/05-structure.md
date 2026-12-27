@@ -1,6 +1,6 @@
 # 05. Structure: system architecture
 
-_Version 0.043a_
+_Version 0.043b_
 
 ## Overview
 

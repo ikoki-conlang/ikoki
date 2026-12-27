@@ -1,6 +1,6 @@
 # 02. Phonology: the sound system
 
-_Version 0.043a_
+_Version 0.043b_
 
 ## Overview
 
@@ -129,7 +129,7 @@ Stress follows the shape of the word, so it is never marked.
 
 In qualities, the stressed vowel is the one that tells the degree: a**ma**ru, a**me**ru, a**mi**ru, a**mo**ru, a**mu**ru.
 
-The name of the language follows the rule for words that open with a vowel: **I**koki.
+The name of the language is the exception among words of three syllables. It opens with its strong sound: **I**koki.
 
 The translator shows the stressed syllable in capitals, as in *DIsi*.
 

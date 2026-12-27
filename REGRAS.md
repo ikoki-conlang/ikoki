@@ -1,11 +1,11 @@
 # Regras do Ikoki
 
-Versão 0.043a. Domínio público (CC0).
+Versão 0.043b. Domínio público (CC0).
 
 
 ## O nome
 - Ikoki é iko, escrever, junto de oki, ler. Lido ao contrário, é a mesma palavra: a palavra simétrica guarda o que não tem contrário.
-- Como toda palavra que começa por vogal, tem a força no começo: Íkoki.
+- Tem a força no primeiro som, Íkoki, e é a exceção entre as palavras de três sílabas.
 
 ## O norte da língua
 - A árvore: quem olha uma árvore vê primeiro as folhas, não a raiz. A palavra curta é a coisa que se vê e se diz todo dia; o nome genérico e o técnico podem ser compridos.

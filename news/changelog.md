@@ -2,6 +2,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.043b (December 2026)
+
+- The translator between English and ikoki makes far fewer mistakes, in both directions: *Ka gi bi?* is now "Who is he?", *Teli izu* is "It rains" and *Alimu* at the start of a sentence is "Courage".
+- "My father works a lot" no longer talks about getting fatter.
+- Everyday phrases such as "Let's go!", "I'm sorry", "How much is it?" and "Have you eaten yet?" come out as people say them.
+- The reading line stresses the name of the language where it belongs: *Ikoki*, strong on the first sound.
+
+*Em português: o tradutor entre inglês e ikoki erra bem menos, nos dois sentidos, e a leitura do nome da língua agora põe a força no primeiro som.*
+
 ## 0.043a (December 2026)
 
 - [Ten lessons](../study-and-examples/lessons/README.md), from hello to a story about a dragon.

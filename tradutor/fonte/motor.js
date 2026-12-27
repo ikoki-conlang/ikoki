@@ -27,7 +27,7 @@ const NOMI0=new Map();const nomes=new Set(['Ezra','Lara','Lia','Davi','Tomás','
 const fora=s=>[...new Set(analisa(s).filter(x=>!x.sep&&!x.fim&&!x.nome&&!x.e).map(x=>x.t.toLowerCase()))];
 const deduzidas=s=>[...new Set(analisa(s).filter(x=>x.e?.novo).map(x=>x.t.toLowerCase()))];
 // leitura: a sílaba forte em maiúsculas
-function le(w){const l=w.toLowerCase();if(/^[ae]bom$/.test(l))return l[0].toUpperCase()+l.slice(1);if(!/[aeiou].*[aeiou]/.test(l))return l;
+function le(w){const l=w.toLowerCase();if(l=='ikoki')return'Ikoki';if(/^[ae]bom$/.test(l))return l[0].toUpperCase()+l.slice(1);if(!/[aeiou].*[aeiou]/.test(l))return l;
  if(/^([aeiou][^aeiou]{1,2}[aeiou]|ai[^aeiou][aeiou]|[aeiou][^aeiou]ia)$/.test(l))return l[0].toUpperCase()+l.slice(1);
  if(/^[^aeiou]{1,2}[aeiou][^aeiou][aeiou]$/.test(l))return l.replace(/^[^aeiou]+[aeiou]/,x=>x.toUpperCase());
  return l.replace(/([^aeiou]?[aeiou])(?=[^aeiou]+[aeiou]$)/,x=>x.toUpperCase())}

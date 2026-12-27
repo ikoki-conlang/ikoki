@@ -4,7 +4,7 @@
 
 A constructed language made to be learned by deduction: once you know a few words, you can guess others.
 
-**Version 0.043a** · 6,666 dictionary entries · public domain
+**Version 0.043b** · 6,666 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 

@@ -1,6 +1,6 @@
 # 15. X: side
 
-_Version 0.043a_
+_Version 0.043b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
