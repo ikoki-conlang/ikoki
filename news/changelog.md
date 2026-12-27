@@ -2,6 +2,12 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.041b (December 2026)
+
+- The translator can be installed straight from the browser, on a phone or a computer, and works offline after the first visit.
+
+*Em português: o tradutor pode ser instalado direto pelo navegador, no celular ou no computador, e funciona sem internet depois da primeira visita.*
+
 ## 0.041a (December 2026)
 
 - Ikoki has a logo: the second k is turned around, so the word is its own mirror image.
