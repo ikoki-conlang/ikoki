@@ -16,7 +16,7 @@ Everything is free. The [online translator](https://ikoki-conlang.github.io/ikok
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
-Read the documentation in [English](INDEX.md) · [Português](pt/README.md) · [Español](es/README.md)
+Read the documentation in [English](README.md) · [Português](README.pt.md) · [Español](README.es.md)
 
 [Index](INDEX.md) · [Phonology](docs/02-phonology.md) · [Grammar](docs/06-grammar-system.md) · [Dictionary by subject](dicionario/BY-SUBJECT.md) · [Learning path](community/learning-path.md)
 

@@ -16,6 +16,10 @@ Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikok
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 
+Leia a documentação em [English](README.md) · [Português](README.pt.md) · [Español](README.es.md)
+
+[Índice](pt/README.md) · [Fonologia](pt/docs/02-phonology.md) · [Gramática](pt/docs/06-grammar-system.md) · [Dicionário por assunto](dicionario/POR-ASSUNTO.md) · [Caminho de estudo](pt/community/learning-path.md)
+
 ## Como funciona
 
 **O contrário é a palavra ao contrário.**
@@ -48,23 +52,23 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 
 ## O que há aqui
 
-- [pt/](pt/README.md): toda a documentação em português, com índice.
-- [As dez lições](pt/study-and-examples/lessons/README.md): um curso do zero, e depois os [exercícios e textos em três níveis](pt/community/learning-path.md).
-- [Documentos](pt/docs/01-philosophy.md): da filosofia à [fonologia](pt/docs/02-phonology.md), com o som de cada letra, e à [gramática](pt/docs/06-grammar-system.md).
-- [Sistema ontológico](pt/docs/09-ontological-system.md): uma página para cada uma das 17 consoantes.
-- [REGRAS.md](REGRAS.md): a gramática e as famílias de palavras, completas.
-- [dicionario/](dicionario/): o dicionário, com sentidos em português, inglês e espanhol, [por assunto](dicionario/POR-ASSUNTO.md), em [CSV](dicionario/dicionario.csv) e em [JSON](dicionario/dicionario.json).
+- [docs/](pt/docs/): onze documentos, da [filosofia](pt/docs/01-philosophy.md) e dos [sons](pt/docs/02-phonology.md) à [gramática](pt/docs/06-grammar-system.md) e ao [vocabulário](pt/docs/10-lexicon-nominal.md).
+- [ontological-system/](pt/ontological-system/): uma página para cada uma das 17 consoantes, com o assunto e as palavras dela.
+- [study-and-examples/](pt/study-and-examples/): lições e exercícios em três níveis.
+- [dicionario/](dicionario/): o dicionário [por assunto](dicionario/POR-ASSUNTO.md), em [CSV](dicionario/dicionario.csv) e em [JSON](dicionario/dicionario.json), com sentidos em português, inglês e espanhol.
+- [community/](pt/community/): as [boas-vindas](pt/community/welcome.md), as [perguntas frequentes](pt/community/FAQ.md), um [caminho de estudo](pt/community/learning-path.md), [frases e conversas](pt/community/literature/example-texts.md), a [Declaração Universal](pt/community/universal-declaration.md) e o [manifesto](pt/community/literature/manifesto.md).
+- [news/](pt/news/): o [histórico de mudanças](pt/news/changelog.md) e o [que vem pela frente](pt/news/roadmap.md).
+- [Dez lições](pt/study-and-examples/lessons/README.md): um curso do zero.
 - [O pacote geek](pt/study-and-examples/basic/geek-pack.md): palavras para anime, jogos e RPG.
-- [Boas-vindas](pt/community/welcome.md), [perguntas comuns](pt/community/FAQ.md), [frases e conversas](pt/community/literature/example-texts.md), a [Declaração Universal](pt/community/universal-declaration.md) e o [manifesto](pt/community/literature/manifesto.md).
-- [Novidades](pt/news/changelog.md) e [planos](pt/news/roadmap.md).
-- [tradutor/](tradutor/): o tradutor, com dicionário, estudo e jogos. [Use pela internet](https://ikoki-conlang.github.io/ikoki/tradutor/) ou baixe [index.html](tradutor/index.html) e abra no navegador, sem internet.
-- [es/](es/README.md) e [INDEX.md](INDEX.md): a mesma documentação, em espanhol e em inglês.
+- [tradutor/](tradutor/): o tradutor, com dicionário, cartões de estudo e jogos, em português, inglês e espanhol. [Use pela internet](https://ikoki-conlang.github.io/ikoki/tradutor/), ou baixe [index.html](tradutor/index.html) e abra no navegador, sem internet.
+- [REGRAS.md](REGRAS.md): as regras completas e todas as famílias de palavras. Também [em inglês](RULES.md) e [em espanhol](es/REGLAS.md).
+- [INDEX.md](INDEX.md) e [es/](es/README.md): toda esta documentação, em inglês e em espanhol.
 
 ## Em que pé está
 
-O tradutor já dá conta de conversas, notícias e textos curtos, e a língua ainda muda. A tradução é automática e erra: confira antes de usar. Ainda faltam uma voz própria e gente falando.
+O tradutor dá conta de conversas, notícias e textos curtos, nos dois sentidos, entre o Ikoki e o português, o inglês ou o espanhol. Ele é automático e erra, então confira antes de usar uma tradução. O lado espanhol é novo, no espanhol da América Latina, e nenhum falante nativo o revisou ainda. Se você é um, as suas correções são muito bem-vindas.
 
-Encontrou um erro ou tem uma ideia? Abra uma *issue*. O guia está em [como contribuir](pt/CONTRIBUTING.md). Para qualquer outro assunto, escreva para ikoki.conlang@gmail.com.
+A própria língua ainda está mudando. Ela ainda não tem uma voz própria nem uma comunidade de falantes. Se você encontrar um erro ou tiver uma ideia, abra uma *issue*, em português, inglês ou espanhol. O guia está em [como contribuir](pt/CONTRIBUTING.md). Para qualquer outro assunto, escreva para ikoki.conlang@gmail.com.
 
 ## Licença
 

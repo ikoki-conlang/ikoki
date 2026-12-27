@@ -16,6 +16,10 @@ Todo es gratis. El [traductor en línea](https://ikoki-conlang.github.io/ikoki/t
 
 El nombre junta *iko*, escribir, y *oki*, leer. Al revés, es la misma palabra. Por eso la segunda *k* del logotipo está dada vuelta: también se lee en el espejo.
 
+Lee la documentación en [English](README.md) · [Português](README.pt.md) · [Español](README.es.md)
+
+[Índice](es/README.md) · [Fonología](es/docs/02-phonology.md) · [Gramática](es/docs/06-grammar-system.md) · [Diccionario por tema](es/dicionario/POR-TEMA.md) · [Camino de estudio](es/community/learning-path.md)
+
 ## Cómo funciona
 
 **Lo contrario es la palabra al revés.**
@@ -46,29 +50,25 @@ El nombre junta *iko*, escribir, y *oki*, leer. Al revés, es la misma palabra. 
 
 Lo que el contexto ya dice, el Ikoki no lo repite: en *Hu ake*, el "yo" se entiende.
 
-## Cómo se lee
-
-Se escribe como suena, y casi todo suena como en español. Las diferencias son pocas. La *x* es la *sh* de *show*. La *y* es la *j* francesa de *jour*. La *h* se oye, como una *j* suave. La *z* vibra, como en el inglés *zoo*. La *v* se hace con los dientes en el labio y no se confunde con la *b*. La *r* es siempre suave, como en *caro*. La sílaba fuerte es la primera en las palabras de dos sílabas, la del medio en las de tres y la penúltima en las más largas: i**KO**ki.
-
 ## Qué hay aquí
 
-- [es/](es/README.md): toda la documentación en español, con índice.
-- [Las diez lecciones](es/study-and-examples/lessons/README.md): un curso desde cero, y después los [ejercicios y textos en tres niveles](es/community/learning-path.md).
-- [Documentos](es/docs/01-philosophy.md): de la filosofía a la [fonología](es/docs/02-phonology.md), con el sonido de cada letra, y a la [gramática](es/docs/06-grammar-system.md).
-- [Sistema ontológico](es/docs/09-ontological-system.md): una página para cada una de las 17 consonantes.
-- [REGLAS.md](es/REGLAS.md): la gramática y las familias de palabras, completas.
-- [dicionario/](dicionario/): el diccionario, con significados en español, inglés y portugués, [por tema](es/dicionario/POR-TEMA.md), en [CSV](dicionario/dicionario.csv) y en [JSON](dicionario/dicionario.json).
-- [El paquete geek](es/study-and-examples/basic/geek-pack.md): palabras para anime, juegos y RPG.
-- [Bienvenida](es/community/welcome.md), [preguntas frecuentes](es/community/FAQ.md), [frases y conversaciones](es/community/literature/example-texts.md), la [Declaración Universal](es/community/universal-declaration.md) y el [manifiesto](es/community/literature/manifesto.md).
-- [Novedades](es/news/changelog.md) y [planes](es/news/roadmap.md).
-- [tradutor/](tradutor/): el traductor, con diccionario, tarjetas de estudio y juegos. [Úsalo en línea](https://ikoki-conlang.github.io/ikoki/tradutor/) y elige *Español*, o descarga [index.html](tradutor/index.html) y ábrelo en el navegador, sin internet.
-- [pt/](pt/README.md) e [INDEX.md](INDEX.md): la misma documentación, en portugués y en inglés.
+- [docs/](es/docs/): once documentos, de la [filosofía](es/docs/01-philosophy.md) y los [sonidos](es/docs/02-phonology.md) a la [gramática](es/docs/06-grammar-system.md) y el [vocabulario](es/docs/10-lexicon-nominal.md).
+- [ontological-system/](es/ontological-system/): una página para cada una de las 17 consonantes, con su tema y sus palabras.
+- [study-and-examples/](es/study-and-examples/): lecciones y ejercicios en tres niveles.
+- [dicionario/](dicionario/): el diccionario [por tema](es/dicionario/POR-TEMA.md), en [CSV](dicionario/dicionario.csv) y en [JSON](dicionario/dicionario.json), con significados en español, inglés y portugués.
+- [community/](es/community/): la [bienvenida](es/community/welcome.md), las [preguntas frecuentes](es/community/FAQ.md), un [camino de estudio](es/community/learning-path.md), [frases y conversaciones](es/community/literature/example-texts.md), la [Declaración Universal](es/community/universal-declaration.md) y el [manifiesto](es/community/literature/manifesto.md).
+- [news/](es/news/): el [historial de cambios](es/news/changelog.md) y [lo que viene](es/news/roadmap.md).
+- [Diez lecciones](es/study-and-examples/lessons/README.md): un curso desde cero.
+- [El paquete geek](es/study-and-examples/basic/geek-pack.md): palabras para anime, juegos y rol.
+- [tradutor/](tradutor/): el traductor, con diccionario, tarjetas de estudio y juegos, en español, inglés y portugués. [Úsalo en línea](https://ikoki-conlang.github.io/ikoki/tradutor/), o descarga [index.html](tradutor/index.html) y ábrelo en el navegador, sin internet.
+- [REGLAS.md](es/REGLAS.md): las reglas completas y todas las familias de palabras. También [en inglés](RULES.md) y [en portugués](REGRAS.md).
+- [INDEX.md](INDEX.md) y [pt/](pt/README.md): toda esta documentación, en inglés y en portugués.
 
 ## En qué punto está
 
-El español es la parte más nueva. Es el español de América Latina, y todavía no lo ha revisado una persona que lo hable desde la cuna. La traducción es automática y se equivoca: revisa antes de usarla. Lo mismo vale para las lecciones y las reglas en español.
+El traductor se maneja bien con conversaciones, noticias y textos cortos, en los dos sentidos, entre el Ikoki y el español, el inglés o el portugués. Es automático y se equivoca, así que revisa antes de usar una traducción. El lado español es nuevo, en el español de América Latina, y ningún hablante nativo lo ha revisado todavía. Si eres uno, tus correcciones son muy bienvenidas.
 
-¿Encontraste un error o tienes una idea? Abre una *issue*, en español si quieres. La guía está en [cómo contribuir](es/CONTRIBUTING.md). Para cualquier otro asunto, escribe a ikoki.conlang@gmail.com.
+La lengua misma todavía está cambiando. Aún no tiene una voz propia ni una comunidad de hablantes. Si encuentras un error o tienes una idea, abre una *issue*, en español, inglés o portugués. La guía está en [cómo contribuir](es/CONTRIBUTING.md). Para cualquier otro asunto, escribe a ikoki.conlang@gmail.com.
 
 ## Licencia
 
