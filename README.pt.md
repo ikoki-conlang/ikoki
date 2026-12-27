@@ -52,7 +52,8 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 
 ## O que há aqui
 
-- [docs/](pt/docs/): onze documentos, da [filosofia](pt/docs/01-philosophy.md) e dos [sons](pt/docs/02-phonology.md) à [gramática](pt/docs/06-grammar-system.md) e ao [vocabulário](pt/docs/10-lexicon-nominal.md).
+- [docs/](pt/docs/): doze documentos, da [filosofia](pt/docs/01-philosophy.md) e dos [sons](pt/docs/02-phonology.md) à [gramática](pt/docs/06-grammar-system.md) e ao [vocabulário](pt/docs/10-lexicon-nominal.md).
+- [A escrita do ikoki](pt/docs/12-writing-system.md): sinais que, no espelho, se leem como a palavra oposta, com uma fonte. É um rascunho: [experimente](https://ikoki-conlang.github.io/ikoki/script/#pt).
 - [ontological-system/](pt/ontological-system/): uma página para cada uma das 17 consoantes, com o assunto e as palavras dela.
 - [study-and-examples/](pt/study-and-examples/): lições e exercícios em três níveis.
 - [dicionario/](dicionario/): o dicionário [por assunto](dicionario/POR-ASSUNTO.md), em [CSV](dicionario/dicionario.csv) e em [JSON](dicionario/dicionario.json), com sentidos em português, inglês e espanhol.

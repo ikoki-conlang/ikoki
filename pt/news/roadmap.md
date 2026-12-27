@@ -16,11 +16,14 @@ Isto é uma direção, não uma promessa de datas.
 
 ## Em andamento
 
+- A escrita do ikoki, um primeiro rascunho com fonte: aprender com quem a testar à mão.
 - Revisar os sentidos em inglês, começando pelas palavras mais frequentes.
 - Melhorar o tradutor do inglês, principalmente nas frases longas.
 
 ## Depois
 
+- O aplicativo de Android na Google Play, de graça.
+- O japonês, começando pelas 300 palavras básicas e com o katakana como guia de leitura.
 - Uma voz própria. Por enquanto o tradutor não lê em voz alta.
 - Mais textos escritos direto em Ikoki.
 - Nomes mais curtos para algumas palavras técnicas compridas.

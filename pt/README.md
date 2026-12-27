@@ -36,6 +36,7 @@ _Versão 0.044c_
 | [09. Sistema ontológico](docs/09-ontological-system.md) | o assunto de cada consoante |
 | [10. Léxico nominal](docs/10-lexicon-nominal.md) | finais, compostos, palavras novas |
 | [11. Coordenadas 3D](docs/11-3D-spatial-coordinates.md) | lado, profundidade e altura |
+| [12. A escrita do ikoki](docs/12-writing-system.md) | os sinais, o alfabeto espelho e a fonte (rascunho) |
 | [Regras](../REGRAS.md) | as regras completas e todas as famílias de palavras |
 
 ## Uma página para cada consoante

@@ -16,11 +16,14 @@ This is a direction, not a promise of dates.
 
 ## In progress
 
+- The ikoki script, a first draft with a font: learning from people who try it by hand.
 - Reviewing the English meanings, starting with the most frequent words.
 - Improving the English translator, above all with long sentences.
 
 ## Next
 
+- The Android app on Google Play, free.
+- Japanese, starting with the 300 basic words and katakana as a reading guide.
 - A voice of its own. The translator does not read aloud for now.
 - More texts written directly in Ikoki.
 - Shorter names for some long technical words.

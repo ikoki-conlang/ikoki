@@ -52,7 +52,8 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 
 ## What is here
 
-- [docs/](docs/): eleven documents, from the [philosophy](docs/01-philosophy.md) and the [sounds](docs/02-phonology.md) to the [grammar](docs/06-grammar-system.md) and the [vocabulary](docs/10-lexicon-nominal.md).
+- [docs/](docs/): twelve documents, from the [philosophy](docs/01-philosophy.md) and the [sounds](docs/02-phonology.md) to the [grammar](docs/06-grammar-system.md) and the [vocabulary](docs/10-lexicon-nominal.md).
+- [The ikoki script](docs/12-writing-system.md): signs that read as the opposite word in a mirror, with a font. A draft: [try it online](https://ikoki-conlang.github.io/ikoki/script/).
 - [ontological-system/](ontological-system/): one page for each of the 17 consonants, with its subject and its words.
 - [study-and-examples/](study-and-examples/): lessons and exercises in three levels.
 - [dicionario/](dicionario/): the dictionary [by subject](dicionario/BY-SUBJECT.md), as [CSV](dicionario/dicionario.csv) and as [JSON](dicionario/dicionario.json), with meanings in English, Portuguese and Spanish.

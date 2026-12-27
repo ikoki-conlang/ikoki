@@ -1,0 +1,60 @@
+# 12. A escrita do ikoki
+
+*[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md)*
+
+> **Rascunho, versão 0.1.** A escrita é nova e ainda pode mudar depois que as pessoas a testarem à mão. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
+
+O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista no espelho se lê ao contrário, o que em ikoki é o seu oposto.
+
+**[Experimente na internet](https://ikoki-conlang.github.io/ikoki/script/#pt)** · Baixe a fonte: [ikoki.ttf](../../script/ikoki.ttf)
+
+## Como funciona um sinal
+
+- **O corpo é a consoante.** Ele é igual dos dois lados, e igual de cabeça para baixo.
+- **Ponto à direita:** a consoante vem primeiro, *ka*.
+- **Ponto à esquerda:** a vogal vem primeiro, *ak*. É o alfabeto espelho, com as marcas também espelhadas.
+- **Uma marca curta é a vogal.** Com o ponto à direita, o *a* fica em cima à esquerda, o *e* em cima à direita, o *o* embaixo à direita e o *u* embaixo à esquerda. O *i* não tem marca.
+- **Vogal sozinha** tem um sinal próprio, sem ponto. Ele é igual visto de qualquer lado.
+- **Consoante sozinha** é só o corpo.
+
+Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, X e Y, R e H.
+
+## O alfabeto
+
+![Sinais com a consoante primeiro](../../script/alphabet.svg)
+
+## O alfabeto espelho
+
+![Sinais com a vogal primeiro](../../script/mirror.svg)
+
+## Um desenho, quatro leituras
+
+![A palavra ami, no espelho, de cabeça para baixo e girada](../../script/four-readings.svg)
+
+| Desenho | Palavra | Sentido |
+|---|---|---|
+| como se escreve | *ami* | tentar |
+| no espelho | *ima* | dar-se por vencido |
+| de cabeça para baixo | *umi* | fracassar |
+| girado meia volta | *imu* | conseguir |
+
+O espelho sempre dá a palavra ao contrário. De cabeça para baixo, dentro da sílaba, o *a* troca com o *u*, e o *e* com o *o*, mas a vogal sozinha não muda. É ela que mede o grau, então o grau se mantém: *alelu*, muito fofo, dá *ulela*, muito assustador. O resultado nem sempre é uma palavra: *amiru*, feliz, dá *urima*, triste, no espelho, mas *umira* de cabeça para baixo, que ainda não quer dizer nada.
+
+A própria palavra *ikoki* fica igual nas quatro posições.
+
+## Como separar a palavra
+
+- Em palavras como *amiru*, a vogal do meio fica sozinha: am·i·ru.
+- Em palavras como *akri*, cada metade é um sinal: ak·ri.
+- Em palavras como *asu*, a primeira vogal fica sozinha: a·su. Se a última vogal for *i*, é ela que fica sozinha: am·i.
+- No resto, a consoante se junta à vogal seguinte: *pruna* é p·ru·na.
+
+A fonte faz isso por você.
+
+## A fonte
+
+Instale [ikoki.ttf](../../script/ikoki.ttf) e digite palavras em ikoki com letras comuns. A fonte junta as sílabas sozinha. Ela precisa de um programa que aceite recursos OpenType, como os navegadores; nos que não aceitam, as letras ficam separadas.
+
+A fonte é de domínio público, sob [CC0 1.0](../../LICENSE).
+
+Se você experimentar à mão, conte quais sinais saíram confusos: abra uma *issue* ou escreva para ikoki.conlang@gmail.com.
