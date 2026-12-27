@@ -1,6 +1,8 @@
 # 08. Expanded grammar: actions and relations
 
-_Version 0.043c_
+*English · [Português](../pt/docs/08-expanded-grammar-vcv.md) · [Español](../es/docs/08-expanded-grammar-vcv.md)*
+
+_Version 0.044a_
 
 ## The shape
 

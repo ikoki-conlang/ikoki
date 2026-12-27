@@ -1,0 +1,219 @@
+# 02. Fonologia: o sistema de sons
+
+*[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md)*
+
+_Versão 0.044a_
+
+## Visão geral
+
+O Ikoki tem 22 sons: 17 consoantes e 5 vogais. Cada letra tem um som e cada som tem uma letra. Não há letra muda, acento nem sinal especial, então quem consegue ler uma palavra consegue dizê-la.
+
+Os sons foram escolhidos com três objetivos:
+
+- são comuns nas línguas do mundo
+- são fáceis de distinguir
+- podem ser digitados em qualquer teclado
+
+## Inventário completo
+
+### Consoantes: 17 sons
+
+A ordem abaixo é a ordem dos assuntos. Veja [o sistema ontológico](09-ontological-system.md).
+
+| Letra | IPA | Tipo | Voz | Como no inglês | Como no português | Exemplo |
+|---|---|---|---|---|---|---|
+| **P** | /p/ | oclusiva, lábios | surda | *p* de *spin* | *p* de *pato* | *pili*, água |
+| **T** | /t/ | oclusiva, ponta da língua | surda | *t* de *stop* | *t* de *tatu* | *tini*, tempo |
+| **K** | /k/ | oclusiva, fundo da língua | surda | *k* de *sky* | *c* de *casa* | *kahe*, livro |
+| **B** | /b/ | oclusiva, lábios | sonora | *b* de *ball* | *b* de *bola* | *bela*, mãe |
+| **M** | /m/ | nasal, lábios | sonora | *m* de *moon* | *m* de *mala* | *mera*, esperança |
+| **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gato*, nunca o de *gelo* | *geri*, música |
+| **V** | /v/ | fricativa, lábio e dentes | sonora | *v* de *van* | *v* de *vaca* | *vide*, carro |
+| **R** | /ɾ/ | um toque da língua | sonora | *tt* do *butter* americano | *r* de *caro* | *prase*, pão |
+| **S** | /s/ | fricativa, ponta da língua | surda | *s* de *sun*, nunca o de *rose* | *s* de *sapo*, nunca o de *casa* | *safi*, vermelho |
+| **F** | /f/ | fricativa, lábio e dentes | surda | *f* de *fan* | *f* de *faca* | *fape*, conhecer alguém |
+| **H** | /h/ | sopro | surda | *h* de *hat* | *rr* de *carro* | *huki*, resposta |
+| **N** | /n/ | nasal, ponta da língua | sonora | *n* de *not* | *n* de *nada* | *name*, dinheiro |
+| **D** | /d/ | oclusiva, ponta da língua | sonora | *d* de *dog* | *d* de *dado* | *disi*, casa |
+| **L** | /l/ | lateral, ponta da língua | sonora | *l* de *let* | *l* de *lata* | *lumo*, ajuda |
+| **X** | /ʃ/ | fricativa, atrás dos dentes | surda | *sh* de *ship* | *x* de *xale* | *xeye*, diagonal |
+| **Y** | /ʒ/ | fricativa, atrás dos dentes | sonora | *s* de *measure* | *j* de *já* | *yulo*, praia |
+| **Z** | /z/ | fricativa, ponta da língua | sonora | *z* de *zoo* | *z* de *zebra* | *zedi*, estrela |
+
+### Vogais: 5 sons puros
+
+| Letra | IPA | Posição | Como no inglês | Como no português |
+|---|---|---|---|---|
+| **A** | /a/ | aberta, no centro | *a* de *father* | *a* de *pá* |
+| **E** | /e/ | média, na frente | *é* de *café* | *ê* de *você* |
+| **I** | /i/ | fechada, na frente | *i* de *machine* | *i* de *vi* |
+| **O** | /o/ | média, atrás | *o* de *more* | *ô* de *avô* |
+| **U** | /u/ | fechada, atrás | *u* de *rule* | *u* de *tatu* |
+
+### Encontros de consoantes
+
+A segunda consoante só pode ser *r* ou *l*. Doze encontros podem abrir uma sílaba:
+
+| | com R | com L |
+|---|---|---|
+| **P** | *pri*, em andamento | *pla*, com decisão |
+| **T** | *tri*, qualquer | |
+| **K** | *kre*, ter, possuir | *kla*, sempre |
+| **B** | *bri*, ver | *bla*, por inteiro |
+| **G** | *gre*, bastante | *gle*, gostar de |
+| **F** | *fri*, contido | *fla*, enraizado |
+| **D** | *dra*, de fato | |
+
+Entre duas vogais o espelho também aparece: *irka*, receber, é *akri*, dar, lido ao contrário. Nessas palavras a primeira consoante fecha a sílaba: ir-ka.
+
+## Regras de combinação
+
+### Sílabas e formas de palavra
+
+| Forma | Use | Exemplo |
+|---|---|---|
+| CV | as palavras de gramática mais comuns | *ba*, eu |
+| CCV | as seguintes em frequência | *kre*, ter, possuir |
+| CVC | palavras de gramática com o final *-m* ou *-s* | *bam*, meu |
+| VCV | ações e relações | *asu*, abrir |
+| VCCV | ações em par | *akri*, dar |
+| CVCV | nomes de coisas | *disi*, casa |
+| VCVCV | qualidades com contrário | *amiru*, feliz |
+| aiCV e VCia | verbos abstratos | *aima*, controlar |
+| três sílabas ou mais | uma raiz e um final | *gerivi*, tocar música |
+
+### O que nunca acontece
+
+- **Nenhuma palavra começa com R.** Depois do silêncio, um toque leve some. A família do R recebe um P mudo de apoio: *prase*, pão, é do R, a vida. Esse P não tem sentido próprio.
+- **Nenhuma palavra do dicionário termina em consoante**, fora as palavras de gramática com *-m* e *-s* e os sons imitados, como *tik* e *krak*.
+- **Duas vogais nunca se encontram**, fora nos verbos abstratos, que abrem com *ai-* ou fecham com *-ia*.
+
+## Guia de pronúncia
+
+### Consoantes que pedem cuidado
+
+**R, um toque leve.** A língua encosta uma vez atrás dos dentes, como em *caro*. Nunca é o *rr* de *carro* nem um R enrolado. Fica igual depois de outra consoante: *kre*, *pri*.
+
+**H, sempre se ouve.** É um sopro claro, como o *rr* de *carro* em boa parte do Brasil, e diferente do R: *hu*, não.
+
+**S, nunca com voz.** Entre vogais ele fica igual: o *s* de *asu* é o de *sapo*, não o de *casa*. O som com voz tem letra própria, o Z.
+
+**G, sempre duro**, antes de qualquer vogal: *geri* começa como *guerra*.
+
+**X e Y, um par.** X é o de *xale*. Y é o mesmo movimento com a voz ligada, o *j* de *já*. Y nunca é um *i*.
+
+**T e D, sempre simples.** Muitos brasileiros dizem *tch* e *dj* antes do *i*. Em Ikoki eles têm um som só, antes de qualquer vogal: *tini*, *disi*.
+
+**M e N, sem vogal nasal.** Eles não mudam a vogal do lado. No fim da palavra, feche os lábios para terminar o *m*: *bam*, *nim*.
+
+**P, T e K sem sopro.** O inglês põe um sopro no começo da palavra. O português e o Ikoki não.
+
+### Qualidade das vogais
+
+As vogais não deslizam. O inglês diz o *e* como em *day* e o *o* como em *go*, escorregando para outra vogal; aqui a boca fica parada. Um *e* ou um *o* aberto, como em *pé* e *pó*, não muda o sentido de palavra nenhuma.
+
+A vogal fraca nunca se apaga. A última vogal muitas vezes leva o grau, então *tuna*, hora, e *tuno*, instante, precisam soar diferentes até o fim. Não troque o *o* final por *u*.
+
+## Prosódia
+
+### Sílaba forte
+
+A sílaba forte segue a forma da palavra, por isso nunca é marcada.
+
+| Forma | Sílaba forte | Exemplo |
+|---|---|---|
+| uma sílaba | nenhuma | *ba*, *kre*, *zes* |
+| CVCV | a primeira sílaba | **ka**he, **di**si |
+| VCV e VCCV | o primeiro som | **a**su, **a**kri |
+| aiCV e VCia | o primeiro som | **ai**ma, **a**mia |
+| três sílabas | a do meio | a**mi**ru, ge**ri**vi |
+| mais comprida | a penúltima | pe-di-**vi**-di, poço |
+
+Nas qualidades, a vogal forte é a que diz o grau: a**ma**ru, a**me**ru, a**mi**ru, a**mo**ru, a**mu**ru.
+
+O nome da língua segue a mesma regra: i**ko**ki.
+
+O tradutor mostra a sílaba forte em maiúsculas, como em *DIsi*.
+
+### Pausas
+
+Deixe uma pausa curta entre as palavras. As palavras são curtas e cada som conta: *bi iri*, ele existe, dito de uma vez vira *biri*, vida. As palavras de gramática, sem força, também ajudam: *bi gi* não tem sílaba forte, e *biri* tem.
+
+### Entonação
+
+A pergunta é marcada por palavras, *uku* ou uma palavra de pergunta, então a melodia da voz é livre.
+
+## Clareza de propósito
+
+- Duas palavras longas nunca diferem só numa vogal fraca, a não ser que tenham a mesma raiz e a vogal seja um grau.
+- Duas palavras do mesmo assunto nunca diferem só pela voz, como *b* e *p* ou *s* e *z*. As ações em par são a exceção, porque ali a troca é a regra: *akri* e *agri*.
+- Mais da metade das palavras possíveis de quatro letras está vazia. Um erro de ouvido quase sempre cai numa palavra que não existe, e a pessoa percebe.
+
+## Nomes estrangeiros
+
+O nome de uma pessoa fica como é. Os outros nomes se adaptam a estes sons e levam *tra*:
+
+| Som ou letra | Vira | | Som ou letra | Vira |
+|---|---|---|---|---|
+| J | Y | | LH | L |
+| CH | X | | NH | N |
+| W | V | | TCH | T |
+| R forte | H | | vogal nasal | vogal + N |
+
+Um *i* de apoio separa o que o Ikoki não consegue dizer: *tra Brasili*, Brasil. Veja [nomes estrangeiros](../dicionario/foreign-integration.md).
+
+## Prática
+
+### Uma vogal de diferença
+
+| | | | |
+|---|---|---|---|
+| *biti* | pessoa | *boti* | criança |
+| *disi* | casa | *dusi* | porta |
+| *bame* | lei | *bime* | direito |
+| *tina* | dia | *tinu* | noite |
+| *daba* | mundo | *deba* | país |
+| *bilo* | irmão | *bolo* | filho |
+| *tine* | manhã | *tini* | tempo |
+| *davi* | caminho | *davo* | rua |
+
+### Uma consoante de diferença
+
+| | | | |
+|---|---|---|---|
+| *bili* | família | *pili* | água |
+| *bolo* | filho | *boro* | febre |
+| *disi* | casa | *dixi* | estrebaria |
+| *davo* | rua | *tavo* | resolver |
+| *beri* | médico | *behi* | cantar |
+| *duna* | quarenta | *tuna* | hora |
+| *kahe* | livro | *kare* | causa |
+| *belo* | pai | *bero* | remédio |
+
+### Leia ao contrário
+
+Diga cada par em voz alta. A segunda palavra é a primeira no espelho.
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *asu* | abrir | *usa* | fechar |
+| *ade* | vir | *eda* | ir |
+| *akri* | dar | *irka* | receber |
+| *ikri* | comprar | *irki* | vender |
+| *aki* | lembrar | *ika* | esquecer |
+| *ari* | nascer | *ira* | morrer |
+| *amiru* | feliz | *urima* | triste |
+| *anisu* | grande | *usina* | pequeno, menor |
+| *aditu* | quente | *utida* | frio |
+| *afitu* | novo | *utifa* | velho |
+
+## Números
+
+| | |
+|---|---|
+| Consoantes | 17 |
+| Vogais | 5 |
+| Encontros que abrem uma sílaba | 12 |
+| Vogais entre todas as letras do dicionário | 53% |
+| Palavras possíveis na forma CVCV | 7,225 |
+| Dessas, em uso | 3,279 (45%) |

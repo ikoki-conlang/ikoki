@@ -1,6 +1,8 @@
 # Foreign names
 
-_Version 0.043c_
+*English · [Português](../pt/dicionario/foreign-integration.md) · [Español](../es/dicionario/foreign-integration.md)*
+
+_Version 0.044a_
 
 ## People
 

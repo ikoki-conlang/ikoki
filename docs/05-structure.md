@@ -1,6 +1,8 @@
 # 05. Structure: system architecture
 
-_Version 0.043c_
+*English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md)*
+
+_Version 0.044a_
 
 ## Overview
 

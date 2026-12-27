@@ -1,5 +1,7 @@
 # Dictionary by subject
 
+*English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md)*
+
 6,666 entries in 326 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action

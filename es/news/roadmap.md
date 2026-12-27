@@ -1,0 +1,34 @@
+# Lo que viene
+
+*[English](../../news/roadmap.md) · [Português](../../pt/news/roadmap.md) · Español*
+
+_Versión 0.044a_
+
+Esto es una dirección, no una promesa de fechas.
+
+## Hecho
+
+- El sistema de sonidos, el eje de las vocales y los 17 temas.
+- El espejo para los contrarios, en las acciones y en las cualidades.
+- Una gramática probada en conversaciones, noticias, recetas y textos técnicos.
+- Un diccionario de 6666 entradas, en inglés, portugués y español.
+- Un traductor de inglés, portugués, español e Ikoki que funciona sin internet, con tarjetas de estudio y seis juegos.
+
+## En curso
+
+- Revisar los significados en inglés, empezando por las palabras más frecuentes.
+- Mejorar el traductor del inglés, sobre todo con frases largas.
+
+## Después
+
+- Una voz propia. Por ahora el traductor no lee en voz alta.
+- Más textos escritos directamente en Ikoki.
+- Nombres más cortos para algunas palabras técnicas largas.
+- Juegos nuevos.
+
+## Preguntas abiertas
+
+- ¿Qué palabras faltan en las conversaciones reales?
+- ¿Qué reglas les cuestan más a quienes empiezan?
+
+Si tienes respuesta para alguna, abre una *issue*.

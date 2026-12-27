@@ -1,6 +1,8 @@
 # 09. The ontological system
 
-_Version 0.043c_
+*English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md)*
+
+_Version 0.044a_
 
 ## Overview
 

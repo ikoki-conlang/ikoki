@@ -1,6 +1,8 @@
 # 04. Primary and informal concepts
 
-_Version 0.043c_
+*English · [Português](../pt/docs/04-primary-and-informal-concepts.md) · [Español](../es/docs/04-primary-and-informal-concepts.md)*
+
+_Version 0.044a_
 
 The first words anyone needs, and how people use them in conversation.
 

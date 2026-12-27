@@ -1,0 +1,90 @@
+# Novedades
+
+*[English](../../news/changelog.md) · [Português](../../pt/news/changelog.md) · Español*
+
+Las letras marcan cambios pequeños y los números marcan cambios grandes.
+
+## 0.044a (diciembre de 2026)
+
+- Llegó el español. Elige *Español* en lo alto del traductor y todo cambia con él: menús, juegos, tarjetas de estudio, textos y fichas de las palabras.
+- Las 6666 entradas del diccionario tienen significado en español, también en el CSV y en el JSON.
+- El traductor va del español al ikoki y vuelve. Es el español de América Latina, y también entiende palabras de España, como *coche* y *ordenador*.
+- La búsqueda en español encuentra las palabras con o sin tilde.
+- Toda la documentación existe ahora en tres lenguas: inglés, [portugués](../../pt/README.md) y [español](../README.md), con las lecciones, los ejercicios y las reglas completas.
+- La primera página tiene botones para abrir el traductor en línea y para descargar los programas de Windows y de Android.
+
+## 0.043c (diciembre de 2026)
+
+- [Las reglas completas](../REGLAS.md), con todas las familias de palabras, ahora existen también en inglés.
+- Se revisaron todos los significados en inglés del diccionario, y 53 quedaron más claros. Se separaron palabras que tenían el mismo inglés: *kodi* es el estudiante e *ikebi* el alumno, *do* es aquello de allá, *pro* es terminar una acción e *ipa* es estar al final de algo.
+- En inglés, *evening* ahora es *tinu*, como en *Afimu tinu*. *Tino* es solo la tarde.
+- Una sola regla para la fuerza, sin excepciones: *ikoki* tiene tres sílabas y es fuerte en el medio, i**ko**ki. Esto reemplaza el cambio hecho en la 0.043b.
+- El traductor siempre abre con una frase para probar, incluso después de que encuentras el secreto.
+
+## 0.043b (diciembre de 2026)
+
+- El traductor entre inglés e ikoki se equivoca mucho menos, en los dos sentidos: *Ka gi bi?* ahora es "Who is he?", *Teli izu* es "It rains" y *Alimu* al comienzo de la frase es "Courage".
+- "My father works a lot" ya no habla de engordar.
+- Frases cotidianas como "Let's go!", "I'm sorry", "How much is it?" y "Have you eaten yet?" salen como la gente las dice.
+- La línea de lectura pone la fuerza del nombre de la lengua en su lugar: *Ikoki*, fuerte en el primer sonido.
+
+## 0.043a (diciembre de 2026)
+
+- [Diez lecciones](../study-and-examples/lessons/README.md), del hola a una historia con un dragón.
+- [El paquete geek](../study-and-examples/basic/geek-pack.md): 101 palabras nuevas para anime, juegos, RPG y fans, con sus propios grupos en la pestaña Estudiar.
+- *Alilu*, tierno, y *ulila*, espeluznante, se suman a las palabras que se leen al revés.
+- *Ikoki* es el nombre de la lengua y ahora también significa leer y escribir.
+- Hay un secreto en el traductor. Prueba con el nombre de la lengua.
+
+## 0.042a (diciembre de 2026)
+
+- [El ikoki básico](../study-and-examples/basic/basic-ikoki.md): las primeras 300 palabras, en 20 grupos. La pestaña Estudiar empieza por ellas.
+- *Da* ahora es solo "este", cerca de mí, y *de* es "ese", cerca de ti. *Da* sigue valiendo para el tema de la conversación: *Da gi afimu*, esto es bueno.
+
+## 0.041c (diciembre de 2026)
+
+- El proyecto tiene un correo de contacto: ikoki.conlang@gmail.com.
+
+## 0.041b (diciembre de 2026)
+
+- El traductor se puede instalar directamente desde el navegador, en el teléfono o en la computadora, y funciona sin internet después de la primera visita.
+
+## 0.041a (diciembre de 2026)
+
+- El ikoki tiene un logotipo: la segunda k está dada vuelta, y así la palabra es su propia imagen en el espejo.
+- Primeros programas de Windows y de Android para descargar.
+- Los programas ya no muestran un botón que abría una página privada.
+
+## 0.040a (diciembre de 2026)
+
+El proyecto volvió a tener su documentación completa, rehecha con las reglas actuales.
+
+- Once documentos en [docs](../docs/01-philosophy.md), de la filosofía a las coordenadas del espacio.
+- La [fonología](../docs/02-phonology.md) explica el sonido de cada una de las 17 consonantes y de las 5 vocales.
+- Una página para cada consonante en el [sistema ontológico](../ontological-system/01-p-domain.md).
+- Lecciones y ejercicios en tres niveles, un camino de estudio y una lista de preguntas frecuentes.
+- El traductor ya no tiene el botón de escuchar. Leía el ikoki con una voz hecha para otra lengua, y los sonidos salían mal.
+- El traductor de inglés conoce muchas más expresiones, y la vuelta al portugués se lee mejor.
+
+## 0.039a (diciembre de 2026)
+
+El ikoki habla inglés.
+
+- Las pantallas, los juegos, el diccionario y los textos existen en inglés y en portugués. El inglés viene por defecto, y la lengua se elige en lo alto de la página.
+- Hay un traductor entre inglés e ikoki, en los dos sentidos.
+- Cada entrada del diccionario tiene un significado en inglés.
+- El cuaderno y las correcciones quedan en el navegador de quien usa la página.
+
+## 0.038b (diciembre de 2026)
+
+La lengua recibe su nombre: Ikoki. Se rehízo desde el principio, y la numeración volvió a empezar en 0.001a. Reemplaza la versión 0.8.0 (abril de 2026).
+
+- Lo contrario de una palabra es la palabra leída al revés: *asu* abrir, *usa* cerrar.
+- La última vocal mide: A es lo máximo, U es lo mínimo. En la 0.8.0 era al revés.
+- Son 17 consonantes, cada una con un tema. J̌, Ľ y W salieron.
+- La gramática y el vocabulario usan los mismos temas.
+- Hay un traductor en los dos sentidos, con juegos, que funciona sin internet.
+
+## 0.8.0 y anteriores
+
+Aquellas versiones eran otra lengua, con otras palabras y otras reglas. Nada de ellas vale ahora.

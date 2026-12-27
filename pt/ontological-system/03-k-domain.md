@@ -1,0 +1,292 @@
+# 03. K: conhecimento
+
+*[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md)*
+
+_Versão 0.044a_
+
+[Voltar ao sistema ontológico](../docs/09-ontological-system.md)
+
+## Na gramática
+
+### K, perguntas
+
+| *ka* | *ke* | *ki* | *ko* | *ku* |
+|---|---|---|---|---|
+| quem | o quê | onde | quando | por quê |
+
+### KR, ter
+
+| *kra* | *kre* | *kri* | *kro* | *kru* |
+|---|---|---|---|---|
+| ser dono de | ter, possuir | dividir, com alguém | usar | carecer de |
+
+### KL, frequência
+
+| *kla* | *kle* | *kli* | *klo* | *klu* |
+|---|---|---|---|---|
+| sempre | com frequência | às vezes | raramente | nunca, jamais |
+
+## Ações e relações
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *aka* de quem | *ake* saber | *aki* lembrar | *ako* esclarecer | *aku* perguntar |
+| **E** | *eka* estranhar | *eke* qual | *eki* ensinar | *eko* falar | *eku* aprofundar |
+| **I** | *ika* esquecer | *ike* aprender | *iki* como | *iko* escrever | *iku* acertar |
+| **O** | *oka* confundir | *oke* ouvir | *oki* ler | *oko* quanto | *oku* compartilhar |
+| **U** | *uka* responder | *uke* resumir | *uki* errar | *uko* guardar segredo | *uku* se, será que (abre pergunta de sim ou não) |
+
+## Verbos abstratos
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *aika* | provar, demonstrar que é verdade | *akia* | refutar |
+| *aike* | investigar | *ekia* | fazer vista grossa |
+| *aiko* | reconhecer | *okia* | ignorar |
+| *aiku* | descobrir | *ukia* | encobrir |
+| *aiki* | indicar | *ikia* | despistar |
+
+## K-P: Papéis
+
+Conhecimento e matéria.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kapa* diploma | *kape* certificado | *kapi* currículo | *kapo* formulário | *kapu* requerimento |
+| **E** | *kepa* passaporte | *kepe* visto | *kepi* cartão |  | *kepu* ingresso |
+| **I** | *kipa* enciclopédia | *kipe* dicionário | *kipi* manual | *kipo* tutorial | *kipu* instrução |
+| **O** |  |  | *kopi* papel |  |  |
+| **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
+
+**Palavras maiores:** *kapuvi* requerer.
+
+## K-T: Inteligência artificial
+
+Conhecimento e tempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kata* superinteligência | *kate* modelo de linguagem | *kati* aprendizado de máquina | *kato* rede neural | *katu* parâmetro |
+| **E** | *keta* prompt |  | *keti* geração de texto |  | *ketu* saída do modelo |
+| **I** |  |  | *kiti* grau de curiosidade | *kito* viés | *kitu* alucinação de IA |
+| **O** |  |  | *koti* token |  |  |
+| **U** | *kuta* sistema autônomo | *kute* agente de IA | *kuti* automação | *kuto* assistente virtual | *kutu* tarefa manual |
+
+**Palavras maiores:** *ketivi* gerar texto, *kutivi* automatizar.
+
+## K-K: Programação
+
+Conhecimento e conhecimento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaka* framework | *kake* biblioteca de código | *kaki* software | *kako* função de código | *kaku* linha de código |
+| **E** | *keka* banco de dados | *keke* planilha | *keki* estrutura de dados | *keko* byte | *keku* bit |
+| **I** | *kika* algoritmo | *kike* laço de repetição | *kiki* comando | *kiko* variável de código | *kiku* constante de código |
+| **O** | *koka* pane do sistema | *koke* travamento | *koki* bug, erro de código | *koko* alerta do sistema |  |
+| **U** | *kuka* requisito | *kuke* protótipo | *kuki* compilação | *kuko* teste beta | *kuku* versão final |
+
+**Palavras maiores:** *kakibi* programador, programadora, *kakivi* programar, *kekibi* cientista de dados, *kokevi* travar, *kukivi* compilar.
+
+## K-B: Ficção
+
+Conhecimento e pessoa.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaba* ficção científica | *kabe* alta fantasia, fantasia épica | *kabi* ficção | *kabo* terror, o gênero | *kabu* cotidiano, o gênero |
+| **E** | *keba* herói | *kebe* protagonista | *kebi* personagem | *kebo* coadjuvante | *kebu* vilão, vilã |
+| **I** |  |  | *kibi* malícia |  |  |
+| **O** | *koba* temporada | *kobe* episódio | *kobi* cena | *kobo* trecho | *kobu* legenda |
+| **U** | *kuba* comédia | *kube* aventura | *kubi* gênero | *kubo* drama | *kubu* tragédia |
+
+## K-M: Mente
+
+Conhecimento e sentimento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kama* iluminação |  | *kami* compreensão | *kamo* compreender, entender |  |
+| **E** | *kema* intuição | *keme* lógica | *kemi* percepção | *kemo* perceber | *kemu* atenção |
+| **I** |  | *kime* ideia | *kimi* razão | *kimo* pensar | *kimu* pensamento |
+| **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
+| **U** |  | *kume* ilusão | *kumi* inconsciente |  | *kumu* sono |
+
+**Palavras maiores:** *kemuvi* observar, *kimuvi* refletir, *komivi* imaginar.
+
+## K-G: Publicações
+
+Conhecimento e ritmo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaga* coleção | *kage* edição | *kagi* publicação | *kago* folheto | *kagu* rascunho |
+| **E** | *kega* autor | *kege* editor | *kegi* jornalista | *kego* revisor | *kegu* leitor |
+| **I** | *kiga* relatório | *kige* reportagem | *kigi* relato | *kigo* resenha | *kigu* manchete |
+| **O** | *koga* epopeia | *koge* novela | *kogi* literatura | *kogo* conto | *kogu* fábula |
+| **U** | *kuga* roteiro |  | *kugi* enredo |  | *kugu* sinopse |
+
+**Palavras maiores:** *kagasi* toca-discos, *kagevi* editar, *kagivi* publicar, *kigibi* narrador, narradora, *kigivi* relatar.
+
+## K-V: Artes e cultura
+
+Conhecimento e fazer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kava* obra-prima |  | *kavi* arte | *kavo* obra de arte | *kavu* artista |
+| **I** | *kiva* patrimônio cultural | *kive* exposição | *kivi* cultura | *kivo* folclore | *kivu* artesanato |
+| **U** |  |  | *kuvi* técnica |  | *kuvu* técnico |
+
+**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavuda* teatro, *kavudi* palco, *kivevi* expor, em exposição.
+
+## K-R: Ideias
+
+Conhecimento e vida.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kara* origem | *kare* causa | *kari* motivo | *karo* propósito | *karu* consequência |
+| **E** | *kera* sistema | *kere* modelo | *keri* regra | *kero* método | *keru* detalhe |
+| **I** | *kira* teoria | *kire* plano | *kiri* conceito | *kiro* tema | *kiru* hipótese |
+| **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
+| **U** | *kura* mistério | *kure* enigma | *kuri* mito | *kuro* truque |  |
+
+**Palavras maiores:** *karivi* justificar, *kurahi* incógnita.
+
+## K-S: Documentos e sentido
+
+Conhecimento e forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kasa* constituição | *kase* contrato | *kasi* documento | *kaso* carta | *kasu* recibo |
+| **E** | *kesa* análise | *kese* debate | *kesi* estudo | *keso* comentário | *kesu* anotação |
+| **I** | *kisa* endereço | *kise* data | *kisi* identidade | *kiso* assinatura | *kisu* rubrica |
+| **O** | *kosa* tradução | *kose* explicação | *kosi* significado | *koso* resumo | *kosu* dica |
+| **U** | *kusa* catálogo | *kuse* tabela | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
+
+**Palavras maiores:** *kasobi* carteiro, *kasodi* correio, *kasosi* selo de carta, *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesivi* estudar, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisovi* assinar, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
+
+## K-F: Marcas e nomes
+
+Conhecimento e comparação.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kafa* emblema | *kafe* logotipo | *kafi* marca comercial | *kafo* sigla |  |
+| **E** | *kefa* sobrenome |  | *kefi* apelido |  |  |
+
+## K-H: Escrita
+
+Conhecimento e fala.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaha* romance, o livro | *kahe* livro | *kahi* poema | *kaho* capítulo | *kahu* verso |
+| **E** | *keha* informação | *kehe* jornal | *kehi* história | *keho* revista | *kehu* notícia |
+| **O** | *koha* língua, idioma | *kohe* frase | *kohi* mensagem |  | *kohu* nome |
+| **U** | *kuha* alfabeto | *kuhe* título | *kuhi* sinal | *kuho* palavra | *kuhu* letra |
+
+**Palavras maiores:** *kahedi* estante, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
+
+## K-N: Computador e rede
+
+Conhecimento e quantidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kana* inteligência artificial | *kane* robô | *kani* programa | *kano* código | *kanu* vírus de computador |
+| **E** | *kena* rede | *kene* site | *keni* arquivo | *keno* pasta | *kenu* senha |
+| **I** | *kina* servidor | *kine* teclado | *kini* dado, informação digital | *kino* mouse | *kinu* botão |
+| **O** | *kona* computador | *kone* notebook | *koni* equipamento de informática | *kono* tablet | *konu* relógio inteligente |
+| **U** | *kuna* placa-mãe | *kune* placa de vídeo | *kuni* componente eletrônico | *kuno* processador | *kunu* chip |
+
+**Palavras maiores:** *kinevi* digitar.
+
+## K-D: Estudos
+
+Conhecimento e lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kada* filosofia | *kade* matemática | *kadi* matéria escolar, disciplina escolar | *kado* física | *kadu* química |
+| **E** | *keda* psicologia | *kede* medicina | *kedi* biologia | *kedo* geografia | *kedu* geologia |
+| **I** | *kida* doutorado | *kide* mestrado | *kidi* graduação | *kido* ensino médio | *kidu* ensino fundamental |
+| **O** | *koda* doutor | *kode* especialista | *kodi* estudante | *kodo* iniciante | *kodu* leigo |
+| **U** | *kuda* nota máxima | *kude* aprovação na escola | *kudi* nota escolar | *kudo* recuperação na escola | *kudu* reprovação |
+
+**Palavras maiores:** *kadavi* filosofar, *kudevi* aprovar o aluno, *kuduvi* reprovar.
+
+## K-L: Mundo digital
+
+Conhecimento e vínculos.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kala* online |  | *kali* conexão |  | *kalu* offline |
+| **E** | *kela* upload |  | *keli* transferência |  | *kelu* download |
+| **I** | *kila* instalação | *kile* atualização | *kili* configuração |  | *kilu* desinstalação |
+| **O** | *kola* internet | *kole* plataforma | *koli* link |  |  |
+| **U** |  | *kule* gravação | *kuli* áudio | *kulo* telefone |  |
+
+**Palavras maiores:** *kelavi* subir arquivo, *kelivi* transferir, *keluvi* baixar, da internet, *kilavi* instalar, *kilevi* atualizar, *kulevi* gravar, som ou imagem, *kulovi* telefonar.
+
+## K-X: Tela e segurança
+
+Conhecimento e lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaxa* tela cheia | *kaxe* janela de programa | *kaxi* interface | *kaxo* menu | *kaxu* ícone |
+| **E** | *kexa* arraste |  | *kexi* clique |  |  |
+| **I** | *kixa* criptografia | *kixe* firewall | *kixi* segurança digital | *kixo* brecha de segurança | *kixu* invasão de sistema |
+| **O** | *koxa* sequestro de dados | *koxe* cavalo de troia | *koxi* programa malicioso | *koxo* golpe digital | *koxu* spam |
+| **U** | *kuxa* nuvem de dados |  | *kuxi* armazenamento digital | *kuxo* disco rígido | *kuxu* pen drive |
+
+**Palavras maiores:** *kaxibi* designer de interface, *kexavi* arrastar, *kexivi* clicar, *kixavi* criptografar, *kixubi* hacker, *kixuvi* invadir, um sistema, *kuxivi* armazenar.
+
+## K-Y: Saber e ciência
+
+Conhecimento e profundidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaya* noção |  |  | *kayo* fundamento | *kayu* princípio |
+| **E** | *keya* onisciência | *keye* erudição | *keyi* o saber |  | *keyu* ignorância |
+| **I** | *kiya* descoberta científica | *kiye* experimento | *kiyi* ciência | *kiyo* pesquisa | *kiyu* cientista |
+
+## K-Z: Filosofia
+
+Conhecimento e altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *kaza* metafísica | *kaze* ontologia | *kazi* epistemologia | *kazo* fenomenologia | *kazu* estética |
+| **E** | *keza* idealismo | *keze* racionalismo | *kezi* escola filosófica | *kezo* empirismo | *kezu* materialismo |
+| **I** | *kiza* dogmatismo | *kize* realismo | *kizi* visão de mundo | *kizo* ceticismo | *kizu* niilismo |
+| **O** | *koza* ascetismo | *koze* estoicismo | *kozi* filosofia de vida | *kozo* epicurismo | *kozu* hedonismo |
+| **U** |  | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
+
+**Palavras maiores:** *kezibi* filósofo, filósofa, *kozebi* estoico, estoica.
+
+## Contrários com K
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *akimu* | inteligente | *umika* | burro |
+| *adiku* | educado | *ukida* | grosseiro |
+| *akisu* | humilde | *usika* | arrogante |
+| *akilu* | organizado | *ulika* | bagunceiro |
+| *akitu* | curioso | *utika* | indiferente |
+| *abiku* | esperto | *ukiba* | ingênuo |
+| *akiyu* | atento | *uyika* | distraído |
+| *akiru* | bonito | *urika* | feio |
+| *ahiku* | barulhento | *ukiha* | silencioso |
+| *agiku* | interessante | *ukiga* | chato |
+| *akizu* | certo | *uzika* | errado |
+| *akinu* | simples | *unika* | complicado |
+| *afiku* | comum | *ukifa* | raro |
+| *akipu* | formal | *upika* | informal |
+| *akivu* | ligado | *uvika* | desligado |
+| *akixu* | solução | *uxika* | problema |

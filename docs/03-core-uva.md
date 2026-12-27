@@ -1,6 +1,8 @@
 # 03. The vowel axis
 
-_Version 0.043c_
+*English · [Português](../pt/docs/03-core-uva.md) · [Español](../es/docs/03-core-uva.md)*
+
+_Version 0.044a_
 
 ## Definition
 

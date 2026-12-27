@@ -1,6 +1,8 @@
 # 01. Philosophy: foundational principles
 
-_Version 0.043c_
+*English · [Português](../pt/docs/01-philosophy.md) · [Español](../es/docs/01-philosophy.md)*
+
+_Version 0.044a_
 
 ## Core mission
 

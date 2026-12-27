@@ -1,0 +1,245 @@
+# 11. H: certeza e fala
+
+*[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md)*
+
+_Versão 0.044a_
+
+[Voltar ao sistema ontológico](../docs/09-ontological-system.md)
+
+## Na gramática
+
+### H, certeza
+
+| *ha* | *he* | *hi* | *ho* | *hu* |
+|---|---|---|---|---|
+| sim | acho que sim | talvez | acho que não | não |
+
+## Ações e relações
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *aha* ah | *ahe* concordar | *ahi* olá | *aho* afirmar | *ahu* acreditar |
+| **E** | *eha* discordar | *ehe* riso | *ehi* visto com os próprios olhos | *eho* dizer a verdade | *ehu* gritar |
+| **I** | *iha* tchau | *ihe* dizem que | *ihi* dizer | *iho* falar sério | *ihu* confiar |
+| **O** | *oha* negar | *ohe* mentir | *ohi* brincar | *oho* que surpresa | *ohu* fazer as pazes |
+| **U** | *uha* duvidar | *uhe* sussurrar | *uhi* desconfiar | *uho* brigar | *uhu* viva! |
+
+## Verbos abstratos
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *aiha* | prometer | *ahia* | quebrar a promessa |
+| *aihe* | aconselhar | *ehia* | desaconselhar |
+| *aiho* | confessar | *ohia* | omitir |
+| *aihu* | informar | *uhia* | desinformar |
+| *aihi* | garantir | *ihia* | pôr em dúvida |
+
+## H-T: Pena e prazo
+
+Fala e tempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *hata* prisão perpétua | *hate* regime fechado | *hati* pena | *hato* liberdade condicional | *hatu* serviço comunitário |
+| **E** | *heta* imprescritível |  | *heti* prazo legal |  | *hetu* prescrição |
+| **I** | *hita* prisão preventiva |  | *hiti* prisão temporária |  | *hitu* flagrante |
+| **O** | *hota* anistia | *hote* indulto | *hoti* fiança | *hoto* habeas corpus |  |
+
+**Palavras maiores:** *hotavi* anistiar.
+
+## H-K: Conversa
+
+Fala e conhecimento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *haka* interrogatório | *hake* questionário | *haki* pergunta, questão |  |  |
+| **E** | *heka* polêmica | *heke* diálogo | *heki* conversa | *heko* bate-papo | *heku* cochicho |
+| **I** | *hika* grito |  | *hiki* voz |  | *hiku* murmúrio |
+| **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
+| **U** |  |  | *huki* resposta |  |  |
+
+**Palavras maiores:** *hakivi* interrogar, *hekivi* dialogar, *hikuku* ronronar.
+
+## H-B: Quem fala no tribunal
+
+Fala e pessoa.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *haba* ministro do supremo | *habe* desembargador | *habi* magistrado | *habo* escrivão | *habu* oficial de justiça |
+| **E** | *heba* autor da ação |  | *hebi* parte do processo |  | *hebu* réu |
+| **I** | *hiba* promotor |  | *hibi* mediador |  | *hibu* defensor público |
+| **O** | *hoba* jurista |  | *hobi* perito | *hobo* tabelião |  |
+
+**Palavras maiores:** *hibivi* mediar, *hobivi* periciar.
+
+## H-M: Julgamento
+
+Fala e sentimento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** | *hema* absolvição | *heme* reparação |  |  | *hemu* defensor |
+| **I** | *hima* tribunal supremo | *hime* sentença | *himi* julgamento | *himo* tribunal | *himu* juiz |
+| **O** |  | *home* multa | *homi* acusar |  | *homu* acusador |
+| **U** | *huma* tortura | *hume* castigo |  | *humo* prisão |  |
+
+**Palavras maiores:** *hemavi* absolver, *himivi* julgar, *humevi* castigar, punir, *humodu* gaiola, *humosu* coleira, *humovi* prender.
+
+## H-G: Ramos do direito
+
+Fala e ritmo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *haga* direito constitucional | *hage* direito administrativo | *hagi* ramo do direito | *hago* direito empresarial | *hagu* direito civil |
+| **E** | *hega* direito penal | *hege* direito tributário | *hegi* direito do trabalho | *hego* direito do consumidor | *hegu* direito de família |
+| **O** |  |  | *hogi* direito |  |  |
+
+## H-V: O processo
+
+Fala e fazer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *hava* petição inicial | *have* contestação na justiça | *havi* audiência | *havo* recurso na justiça, apelação | *havu* coisa julgada |
+| **E** | *heva* acórdão |  | *hevi* decisão judicial | *hevo* despacho | *hevu* liminar |
+| **I** | *hiva* juramento |  | *hivi* depoimento |  | *hivu* perjúrio |
+| **O** | *hova* dolo | *hove* imprudência | *hovi* responsabilidade legal | *hovo* negligência | *hovu* caso fortuito |
+| **U** | *huva* procedente |  | *huvi* acordo judicial |  | *huvu* improcedente |
+
+**Palavras maiores:** *havevi* contestar, *havovi* recorrer, *hivavi* jurar, *hivivi* depor.
+
+## H-R: Verdade e engano
+
+Fala e vida.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *hari* opinião |  |  |
+| **E** | *hera* realidade | *here* fato | *heri* caso | *hero* boato | *heru* engano |
+| **I** | *hira* prova, de um fato | *hire* evidência | *hiri* argumento | *hiro* indício, pista | *hiru* palpite |
+| **O** | *hora* corrigir | *hore* precisão | *hori* resultado | *horo* deslize |  |
+| **U** | *hura* revelação | *hure* confissão | *huri* segredo | *huro* disfarce | *huru* fraude |
+
+**Palavras maiores:** *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
+
+## H-S: Gramática
+
+Fala e forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *hisi* grau de resistência |  |  |
+| **O** | *hosa* verbo | *hose* advérbio | *hosi* gramática | *hoso* adjetivo | *hosu* substantivo |
+
+## H-F: Com que força se afirma
+
+Fala e comparação.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *hafa* certamente |  | *hafi* possivelmente |  |  |
+| **E** |  |  | *hefi* possibilidade |  |  |
+| **I** | *hifa* principalmente | *hife* especialmente | *hifi* inclusive | *hifo* simplesmente | *hifu* sequer |
+
+## H-N: Declarações
+
+Fala e quantidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *hana* declaração | *hane* afirmação | *hani* expressão | *hano* menção | *hanu* omissão |
+| **E** | *hena* homenagem | *hene* recomendação | *heni* avaliação | *heno* reclamação | *henu* insulto |
+| **I** |  |  | *hini* grau de necessidade |  |  |
+| **O** | *hona* declarar |  | *honi* expressar | *hono* mencionar |  |
+
+**Palavras maiores:** *henevi* recomendar, *henivi* avaliar, *henuvi* insultar.
+
+## H-D: Reuniões
+
+Fala e lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *hada* congresso | *hade* conferência | *hadi* reunião | *hado* comissão | *hadu* consulta |
+| **I** | *hida* cúpula |  | *hidi* sessão |  |  |
+
+**Palavras maiores:** *haduvi* consultar.
+
+## H-L: Contratos e propriedade
+
+Fala e vínculos.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *hala* vigência | *hale* prorrogação | *hali* cláusula | *halo* quebra de contrato | *halu* rescisão |
+| **E** | *hela* escritura de imóvel | *hele* posse | *heli* bem jurídico | *helo* usufruto | *helu* penhora |
+| **I** | *hila* testamento |  | *hili* inventário de bens | *hilo* partilha |  |
+| **O** |  |  | *holi* indenização |  |  |
+
+**Palavras maiores:** *halevi* prorrogar, *haluvi* rescindir, *heluvi* penhorar, *hilovi* partilhar bens, *holivi* indenizar.
+
+## H-X: Crime
+
+Fala e lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *haxa* massacre | *haxe* assassinato | *haxi* violência | *haxo* agressão | *haxu* ameaça |
+| **E** | *hexa* sequestro | *hexe* assalto, roubo | *hexi* crime | *hexo* furto | *hexu* infração |
+| **I** |  |  | *hixi* grau de honra |  |  |
+| **O** | *hoxa* criminoso | *hoxe* ladrão | *hoxi* suspeito | *hoxo* testemunha | *hoxu* vítima |
+| **U** | *huxa* organização criminosa |  | *huxi* quadrilha |  | *huxu* cúmplice |
+
+**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexevi* roubar, *hoxovi* testemunhar.
+
+## H-Y: O caso
+
+Fala e profundidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *haya* denúncia | *haye* inquérito | *hayi* processo judicial | *hayo* condenação | *hayu* detenção |
+| **E** | *heya* terrorismo | *heye* tráfico | *heyi* abuso | *heyo* assédio | *heyu* ofensa |
+| **I** |  |  | *hiyi* postura |  |  |
+| **O** | *hoya* calúnia | *hoye* difamação | *hoyi* crime contra a honra | *hoyo* injúria |  |
+| **U** | *huya* desvio de dinheiro público | *huye* lavagem de dinheiro | *huyi* crime financeiro | *huyo* suborno | *huyu* sonegação |
+
+**Palavras maiores:** *hayavi* denunciar, *hayivi* processar, na justiça, *hayovi* condenar, *heyabi* terrorista, *heyuvi* ofender, *hoyavi* caluniar, *hoyevi* difamar, *huyovi* subornar, *huyuvi* sonegar.
+
+## H-Z: Lógica
+
+Fala e altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *haza* axioma | *haze* premissa | *hazi* proposição | *hazo* inferência | *hazu* corolário |
+| **E** | *heza* dedução |  | *hezi* raciocínio | *hezo* analogia | *hezu* indução |
+| **I** | *hiza* tese |  | *hizi* síntese |  | *hizu* antítese |
+| **O** | *hoza* coerência |  | *hozi* dialética | *hozo* paradoxo | *hozu* falácia |
+| **U** | *huza* teorema |  | *huzi* demonstração matemática |  | *huzu* conjectura |
+
+**Palavras maiores:** *hezavi* deduzir, *hezuvi* induzir, pelo raciocínio, *hizivi* sintetizar.
+
+## Contrários com H
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *ahipu* | honesto | *upiha* | desonesto |
+| *ahixu* | honrado | *uxiha* | desonrado |
+| *ahisu* | resistente | *usiha* | frágil |
+| *ahiku* | barulhento | *ukiha* | silencioso |
+| *afihu* | importante | *uhifa* | sem importância |
+| *ahimu* | provável | *umiha* | improvável |
+| *ahiru* | verdadeiro | *uriha* | falso |
+| *agihu* | justo | *uhiga* | injusto |
+| *ahinu* | necessário | *uniha* | desnecessário |
+| *ahiyu* | imparcial | *uyiha* | parcial |
+| *ahizu* | convicto | *uziha* | em dúvida |
+| *ahitu* | urgente | *utiha* | adiável |
+| *ahivu* | inocente | *uviha* | culpado |
+| *adihu* | presente | *uhida* | ausente |
+| *abihu* | virtuoso | *uhiba* | falho |
+| *ahilu* | defesa | *uliha* | acusação |

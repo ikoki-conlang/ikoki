@@ -1,6 +1,8 @@
 # 11. 3D spatial coordinates
 
-_Version 0.043c_
+*English · [Português](../pt/docs/11-3D-spatial-coordinates.md) · [Español](../es/docs/11-3D-spatial-coordinates.md)*
+
+_Version 0.044a_
 
 ## The three axes
 

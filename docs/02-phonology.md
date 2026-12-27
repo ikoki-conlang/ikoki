@@ -1,6 +1,8 @@
 # 02. Phonology: the sound system
 
-_Version 0.043c_
+*English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md)*
+
+_Version 0.044a_
 
 ## Overview
 

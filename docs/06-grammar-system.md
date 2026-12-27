@@ -1,8 +1,10 @@
 # 06. Grammar system
 
-_Version 0.043c_
+*English · [Português](../pt/docs/06-grammar-system.md) · [Español](../es/docs/06-grammar-system.md)*
 
-This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), and [in Portuguese](../REGRAS.md).
+_Version 0.044a_
+
+This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), also [in Portuguese](../REGRAS.md) and [in Spanish](../es/REGLAS.md).
 
 For the sounds, see [phonology](02-phonology.md). For how words are built, see [structure](05-structure.md).
 

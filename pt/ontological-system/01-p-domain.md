@@ -1,0 +1,219 @@
+# 01. P: matéria
+
+*[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md)*
+
+_Versão 0.044a_
+
+[Voltar ao sistema ontológico](../docs/09-ontological-system.md)
+
+## Na gramática
+
+### P, relações
+
+| *pa* | *pe* | *pi* | *po* | *pu* |
+|---|---|---|---|---|
+| de | sem | em | com | para |
+
+### PR, o andamento de uma ação
+
+| *pra* | *pre* | *pri* | *pro* | *pru* |
+|---|---|---|---|---|
+| prestes a | no começo de | em andamento (-ndo) | no fim de | concluído |
+
+### PL, vontade
+
+| *pla* | *plo* | *plu* |
+|---|---|---|
+| com decisão | relutante | contra a vontade |
+
+## Ações e relações
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *apa* em toda parte | *ape* perto de | *api* na entrada de | *apo* em direção a | *apu* para dentro |
+| **E** | *epa* longe de | *epe* ao lado de | *epi* dentro, dentro de | *epo* atravessando | *epu* coberto de |
+| **I** | *ipa* no fim de | *ipe* fora, do lado de fora | *ipi* situar-se | *ipo* entre | *ipu* a favor de |
+| **O** | *opa* afastando-se de | *ope* virar | *opi* sobre | *opo* frente a frente com | *opu* prendendo-se a |
+| **U** | *upa* para fora | *upe* despido de | *upi* contra | *upo* soltando-se de | *upu* em algum lugar |
+
+## Verbos abstratos
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *aipa* | depender de | *apia* | bastar-se, ser independente |
+| *aipe* | respeitar | *epia* | desrespeitar |
+| *aipo* | convencer | *opia* | dissuadir |
+| *aipu* | obrigar | *upia* | deixar livre para escolher |
+| *aipi* | divulgar | *ipia* | censurar |
+
+## P-P: Matéria em si
+
+Matéria e matéria.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *papi* matéria |  |  |
+
+## P-T: O que o tempo deixa
+
+Matéria e tempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *piti* negociação |  |  |
+| **O** | *pota* fóssil | *pote* ferrugem | *poti* resíduo | *poto* cinza, o que sobra do fogo | *potu* fuligem |
+
+## P-B: Madeira e fibra
+
+Matéria e pessoa.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paba* tora | *pabe* viga | *pabi* madeira | *pabo* vara | *pabu* graveto |
+| **E** | *peba* lã | *pebe* algodão | *pebi* fibra |  | *pebu* seda |
+
+**Palavras maiores:** *pabiru* cupim.
+
+## P-M: Matéria mole
+
+Matéria e sentimento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** | *pema* plástico | *peme* borracha | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
+
+**Palavras maiores:** *pemisi* gesso.
+
+## P-G: Fogo
+
+Matéria e ritmo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *pigi* grau de sucesso |  |  |
+| **U** | *puga* fogueira | *puge* chama, labareda | *pugi* fogo | *pugo* brasa | *pugu* faísca, centelha |
+
+**Palavras maiores:** *pugiva* lava, *pugivi* queimar.
+
+## P-V: Material de obra, cola e tinta
+
+Matéria e fazer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *pava* concreto | *pave* tijolo | *pavi* cerâmica | *pavo* telha | *pavu* azulejo |
+| **E** | *peva* cera | *peve* resina | *pevi* cola | *pevo* tinta | *pevu* verniz |
+
+**Palavras maiores:** *pavisi* porcelana.
+
+## P-R: Contrários, emoção e jeito
+
+Matéria e vida.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *piri* visão do futuro |  |  |
+
+## P-S: Metais
+
+Matéria e forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
+| **I** |  |  | *pisi* espessura |  |  |
+
+**Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasusi* aço, *pasuso* chumbo.
+
+## P-F: Molhar e secar
+
+Matéria e comparação.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** | *pifa* encharcar | *pife* molhar | *pifi* umedecer | *pifo* secar | *pifu* ressecar |
+
+## P-N: Pedaços e montes
+
+Matéria e quantidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *pana* bloco | *pane* pedaço | *pani* fragmento | *pano* migalha | *panu* pó |
+| **O** | *pona* montão | *pone* monte | *poni* pilha | *pono* montinho | *ponu* punhado |
+
+**Palavras maiores:** *panusi* cimento.
+
+## P-D: Pedra e terra
+
+Matéria e lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *pada* montanha | *pade* rochedo, rocha | *padi* pedra | *pado* cascalho | *padu* areia |
+| **E** | *peda* torrão | *pede* barro, argila | *pedi* terra | *pedo* lama | *pedu* lodo |
+
+**Palavras maiores:** *padiri* musgo, *paduda* duna, *padusi* vidro, *pedivi* cavar.
+
+## P-L: Água, óleo e gelo
+
+Matéria e vínculos.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *pala* geleira | *pale* iceberg | *pali* gelo | *palo* granizo | *palu* floco de neve |
+| **E** | *pela* petróleo | *pele* óleo diesel | *peli* óleo | *pelo* querosene | *pelu* gasolina |
+| **I** | *pila* jorro | *pile* jato | *pili* água | *pilo* gota | *pilu* gotícula |
+
+**Palavras maiores:** *pilibi* encanador, *pilire* goteira, *pilivi* ondular.
+
+## P-X: Contrários, posse e tempo
+
+Matéria e lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *pixi* posição na disputa |  |  |
+
+## P-Y: Joias e pedras nobres
+
+Matéria e profundidade.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
+| **I** |  |  | *piyi* destaque |  |  |
+
+**Palavras maiores:** *payiri* âmbar.
+
+## P-Z: Ar e fumaça
+
+Matéria e altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  | *pizi* convivência entre povos |  |  |
+| **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
+
+**Palavras maiores:** *puzadi* chaminé, *puziva* ofegar.
+
+## Contrários com P
+
+| Palavra | Sentido | Ao contrário | Sentido |
+|---|---|---|---|
+| *ahipu* | honesto | *upiha* | desonesto |
+| *abipu* | amigável | *upiba* | hostil |
+| *alipu* | fiel | *upila* | infiel |
+| *apiru* | otimista | *uripa* | pessimista |
+| *apisu* | grosso | *usipa* | fino |
+| *apivu* | útil | *uvipa* | inútil |
+| *afipu* | famoso | *upifa* | desconhecido |
+| *akipu* | formal | *upika* | informal |
+| *amipu* | obrigatório | *upima* | opcional |
+| *apiyu* | especial | *uyipa* | banal |
+| *anipu* | rico | *upina* | pobre |
+| *agipu* | bem-sucedido | *upiga* | fracassado |
+| *apixu* | vantajoso | *uxipa* | desvantajoso |
+| *adipu* | público | *upida* | privado |
+| *apizu* | paz | *uzipa* | guerra |
+| *apitu* | acordo | *utipa* | conflito |

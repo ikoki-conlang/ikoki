@@ -1,0 +1,285 @@
+# 08. R: vida y estado
+
+*[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español*
+
+_Versión 0.044a_
+
+[Volver al sistema ontológico](../docs/09-ontological-system.md)
+
+Ninguna palabra empieza con R, así que estas palabras reciben una P de apoyo: *prase* es R-S. Mira la [fonología](../docs/02-phonology.md#lo-que-nunca-pasa).
+
+## Acciones y relaciones
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *are* estar cerca | *ari* nacer | *aro* evolucionar | *aru* surgir |
+| **E** | *era* estar lejos | *ere* seguir igual | *eri* despertar | *ero* endurecer | *eru* calentar |
+| **I** | *ira* morir | *ire* dormirse | *iri* existir | *iro* curar | *iru* fortalecer |
+| **O** | *ora* retroceder (en la evolución) | *ore* ablandar | *ori* enfermarse | *oro* estar casi | *oru* fundir |
+| **U** | *ura* desaparecer | *ure* enfriar | *uri* debilitar | *uro* despedazar | *uru* parecer |
+
+## Verbos abstractos
+
+| Palabra | Significado | Al revés | Significado |
+|---|---|---|---|
+| *aira* | sobrevivir | *aria* | sucumbir |
+| *aire* | soportar | *eria* | desplomarse |
+| *airi* | recuperarse | *iria* | empeorar |
+| *airo* | arriesgarse | *oria* | precaverse |
+| *airu* | generar | *uria* | eliminar |
+
+## R-P: Campo
+
+Vida y materia.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prapa* agricultura | *prape* ganadería | *prapi* cultivo | *prapo* pesca | *prapu* caza |
+| **E** | *prepa* toro | *prepe* buey | *prepi* ganado | *prepo* ternero | *prepu* cabra |
+| **I** | *pripa* cosecha |  | *pripi* zafra |  | *pripu* siembra |
+| **O** | *propa* col rizada | *prope* repollo |  | *propo* lechuga | *propu* rúcula |
+| **U** | *prupa* berenjena | *prupe* pimiento, morrón | *prupi* legumbre | *prupo* pepino | *prupu* remolacha |
+
+**Palabras más largas:** *prapabi* agricultor, *prapibi* campesino, *prapiru* plaga de los cultivos, *prapivi* cultivar, *prapovi* pescar, *prepibi* vaquero, *prepisi* estiércol, *pripasa* cosechadora, *pripuvi* sembrar.
+
+## R-T: Insectos y clases
+
+Vida y tiempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prata* libélula | *prate* mariposa | *prati* abeja | *prato* avispa | *pratu* mosquito |
+| **E** | *preta* saltamontes | *prete* escarabajo | *preti* hormiga | *preto* grillo | *pretu* pulga |
+| **I** | *prita* cigarra |  | *priti* índole | *prito* mosca |  |
+| **U** | *pruta* mamífero | *prute* ave | *pruti* vertebrado | *pruto* anfibio | *prutu* invertebrado |
+
+**Palabras más largas:** *prateri* polilla, *pratisi* colmena, *pretira* oso hormiguero, *pretivi* hormiguear.
+
+## R-K: Los cinco sentidos
+
+Vida y conocimiento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *praki* textura |  |  |
+| **E** |  |  | *preki* sonido |  | *preku* ruido leve |
+| **I** |  | *prike* color | *priki* apariencia |  | *priku* sombra |
+| **O** |  |  | *proki* olor |  |  |
+| **U** | *pruka* picante | *pruke* salado | *pruki* sabor | *pruko* agrio | *pruku* amargo |
+
+**Palabras más largas:** *prekihi* rima, *prekuku* eco, *prikeri* guacamayo, *prikevi* pintar, *prokira* eucalipto, *prokiri* zarigüeya, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
+
+## R-B: Higiene y belleza
+
+Vida y persona.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praba* baño |  | *prabi* higiene | *prabo* peinado | *prabu* maquillaje |
+| **E** | *preba* toalla | *prebe* cepillo | *prebi* jabón | *prebo* peine |  |
+| **I** | *priba* bañera, tina | *pribe* regadera | *pribi* lavabo, fregadero | *pribo* grifo | *pribu* desagüe, coladera |
+| **O** | *proba* perfume | *probe* crema para la piel | *probi* cosmético | *probo* lápiz labial | *probu* esmalte de uñas |
+| **U** | *pruba* masaje | *prube* depilación | *prubi* tratamiento de belleza | *prubo* tatuaje |  |
+
+**Palabras más largas:** *prabobi* peluquero, peluquera, *prabovi* peinar, *prabuvi* maquillar, *prebedu* cerda (de cepillo), *prebevi* cepillar, *probubi* manicurista, *prubevi* depilar.
+
+## R-M: Golosinas y vicios
+
+Vida y sentimiento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prama* miel | *prame* chocolate | *prami* golosina | *pramo* galleta | *pramu* caramelo, dulce |
+| **E** | *prema* pizza | *preme* sándwich | *premi* bocadito salado | *premo* papas fritas | *premu* maní, cacahuate |
+| **O** | *proma* cachaza | *prome* cerveza | *promi* refresco | *promo* jugo |  |
+| **U** | *pruma* droga | *prume* alcohol | *prumi* vicio | *prumo* cigarrillo |  |
+
+**Palabras más largas:** *premesa* hamburguesa, *prumovi* fumar.
+
+## R-G: Animales salvajes
+
+Vida y ritmo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praga* búho, lechuza | *prage* halcón | *pragi* paloma | *prago* loro | *pragu* murciélago |
+| **E** | *prega* elefante | *prege* oso | *pregi* león | *prego* tigre | *pregu* mono |
+| **I** | *priga* jirafa | *prige* venado, ciervo | *prigi* zorro | *prigo* conejo | *prigu* ardilla |
+| **O** | *proga* dinosaurio | *proge* tortuga | *progi* lagarto | *progo* sapo | *progu* araña |
+| **U** | *pruga* tiburón | *pruge* delfín | *prugi* foca | *prugo* pingüino | *prugu* camarón |
+
+**Palabras más largas:** *pregisa* melena, *pregivi* rugir, *progudi* telaraña.
+
+## R-V: La propia vida
+
+Vida y hacer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prava* existencia |  | *pravi* condición |  | *pravu* extinción |
+| **E** | *preva* evolución | *preve* mejora | *previ* transformación | *prevo* empeoramiento | *prevu* decadencia |
+| **I** | *priva* especie | *prive* raza | *privi* criatura | *privo* célula | *privu* gen |
+| **O** | *prova* selección natural | *prove* adaptación | *provi* herencia genética | *provo* mutación |  |
+| **U** | *pruva* reino biológico | *pruve* familia biológica | *pruvi* taxonomía | *pruvo* género biológico | *pruvu* subespecie |
+
+**Palabras más largas:** *previvi* transformar, *provovi* mutar.
+
+## R-R: Enfermedades
+
+Vida y vida.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prara* infarto | *prare* derrame cerebral, ACV | *prari* enfermedad crónica | *praro* presión alta |  |
+| **E** | *prera* obesidad | *prere* diabetes | *preri* metabolismo | *prero* desnutrición | *preru* anemia |
+| **I** | *prira* sinusitis | *prire* amigdalitis | *priri* enfermedad respiratoria | *priro* bronquitis | *priru* neumonía |
+| **O** | *prora* fractura | *prore* luxación | *prori* lesión | *proro* esguince | *proru* calambre |
+| **U** | *prura* parásito | *prure* hongo (que enferma) | *pruri* microbio | *pruro* bacteria | *pruru* virus (del cuerpo) |
+
+**Palabras más largas:** *proravi* fracturar, *prorevi* luxar.
+
+## R-S: Comidas del día
+
+Vida y forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prasa* pastel, torta | *prase* pan | *prasi* masa |  |  |
+| **E** | *presa* almuerzo | *prese* cena | *presi* comida (del día) | *preso* desayuno | *presu* aperitivo |
+| **I** | *prisa* banquete | *prise* merienda | *prisi* comida | *priso* fruta | *prisu* postre |
+| **O** | *prosa* guiso | *prose* ensalada | *prosi* sopa | *proso* salsa |  |
+| **U** | *prusa* vino | *pruse* café | *prusi* bebida | *pruso* leche | *prusu* té |
+
+**Palabras más largas:** *prasivi* amasar, *presavi* almorzar, *presevi* cenar, *presihi* carta, *presivi* comer (hacer una comida), *prisibi* cocinero, cocinera, *prisidi* cocina, *prisidu* despensa, *prisisu* pienso, *prisivi* alimentar, *prisodi* huerto de frutales, *prisohi* naturaleza muerta, *prisosu* hueso de fruta, *prusesi* cafetera, *prusosi* helado, *prusovi* ordeñar.
+
+## R-F: Ingredientes
+
+Vida y comparación.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prafa* harina | *prafe* sal | *prafi* ingrediente | *prafo* condimento | *prafu* levadura |
+| **E** | *prefa* asado, parrillada | *prefe* chorizo, salchicha | *prefi* carne | *prefo* jamón | *prefu* tocino |
+| **I** | *prifa* frijol | *prife* arroz | *prifi* fideos | *prifo* huevo |  |
+| **O** | *profa* queso | *profe* mantequilla | *profi* lácteo | *profo* nata | *profu* yogur |
+| **U** | *prufa* tarta | *prufe* flan | *prufi* receta de cocina, receta | *prufo* mermelada | *prufu* almíbar |
+
+**Palabras más largas:** *prafori* hierbas de cocina, *prafosu* clavo de olor, *prefavi* asar a la parrilla, *prifari* soja, *prifosa* clara de huevo, *prifosu* yema de huevo, yema, *profasu* queso crema, *proferi* aguacate, palta.
+
+## R-H: Malestar
+
+Vida y habla.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praha* convulsión | *prahe* falta de aire | *prahi* malestar | *praho* mareo | *prahu* escalofrío |
+| **E** | *preha* úlcera |  | *prehi* indigestión | *preho* acidez | *prehu* gases |
+| **I** | *priha* quemadura | *prihe* hinchazón | *prihi* erupción en la piel | *priho* hematoma, moretón | *prihu* rasguño |
+| **O** | *proha* vómito | *prohe* diarrea | *prohi* secreción | *proho* flema |  |
+| **U** | *pruha* insomnio |  | *pruhi* trastorno del sueño |  | *pruhu* somnolencia |
+
+**Palabras más largas:** *prihevi* hincharse, *prohavi* vomitar.
+
+## R-N: Frutas y cosecha
+
+Vida y cantidad.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prana* sandía | *prane* mango | *prani* manzana | *prano* ciruela | *pranu* cereza |
+| **E** | *prena* plátano, banana | *prene* pera | *preni* naranja | *preno* limón | *prenu* uva |
+| **I** | *prina* coco | *prine* nuez | *prini* grano | *prino* maíz | *prinu* trigo |
+| **O** | *prona* calabaza | *prone* tomate | *proni* verdura | *prono* pimienta | *pronu* aceituna |
+| **U** | *pruna* yuca, mandioca | *prune* papa | *pruni* zanahoria | *pruno* cebolla | *prunu* ajo |
+
+**Palabras más largas:** *prenudi* viñedo, *prinire* avena, *priniro* cebada, *prinosu* palomitas de maíz, *pronaru* calabacín, *pronusi* aceite de oliva.
+
+## R-D: Animales conocidos
+
+Vida y lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prada* águila | *prade* ganso | *pradi* pájaro | *prado* pato | *pradu* insecto |
+| **E** | *preda* vaca | *prede* caballo | *predi* oveja | *predo* cerdo | *predu* gallina |
+| **I** | *prida* burro (el animal) | *pride* perro | *pridi* animal, bicho | *prido* gato | *pridu* hámster |
+| **O** | *proda* caimán | *prode* serpiente, culebra | *prodi* reptil | *prodo* ratón | *produ* lombriz |
+| **U** | *pruda* ballena |  | *prudi* pez, pescado |  |  |
+
+**Palabras más largas:** *pradidi* nido, *predeta* yegua, *predetu* potro, *predeva* equitación, *predito* carnero, *preditu* cordero, *preduto* gallo, *predutu* pollito, *pridevi* ladrar, *prididi* zoológico, *pridita* hembra, *pridito* macho, *priditu* cría, *pridivi* criar animales, *prudidi* acuario.
+
+## R-L: Plantas
+
+Vida y vínculos.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prala* selva | *prale* palmera | *prali* pino |  |  |
+| **E** | *prela* ramo de flores | *prele* rosa (la flor) | *preli* flor | *prelo* pétalo | *prelu* brote |
+| **I** | *prila* arbusto | *prile* enredadera | *prili* planta | *prilo* tallo | *prilu* espina |
+| **O** | *prola* césped | *prole* huerta, plantación | *proli* jardín | *prolo* pasto (hierba), grama | *prolu* alga |
+| **U** |  |  | *pruli* raíz |  | *prulu* semilla |
+
+**Palabras más largas:** *pralira* araucaria, *preliru* colibrí, *prelivi* florecer, *prelovi* marchitarse, *preluvi* brotar, *prilesi* canasta, cesto, *prilidi* invernadero, *prilidu* maceta, *prilosa* tronco, *prilura* cactus, *priluri* piña, ananá, *prolidi* glorieta (de jardín), *proliri* higo, *prolora* bambú, *prolori* hierba alta, *prolosi* heno, *proloso* paja, *prolovi* desmalezar, *pruluri* fresa, frutilla.
+
+## R-X: Cuidados médicos
+
+Vida y lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praxa* trasplante | *praxe* cesárea | *praxi* procedimiento médico | *praxo* sutura | *praxu* vendaje |
+| **E** | *prexa* terapia intensiva | *prexe* hospitalización | *prexi* atención médica | *prexo* reposo | *prexu* alta médica |
+| **I** | *prixa* inyección | *prixe* suero | *prixi* dosis | *prixo* comprimido | *prixu* pomada |
+| **O** | *proxa* antibiótico | *proxe* antiinflamatorio | *proxi* principio activo | *proxo* analgésico | *proxu* placebo |
+| **U** | *pruxa* resonancia magnética | *pruxe* tomografía | *pruxi* examen de imagen | *pruxo* rayos X, radiografía | *pruxu* ultrasonido |
+
+**Palabras más largas:** *praxavi* trasplantar, *praxovi* suturar, *prexevi* internar, hospitalizar, *prexidi* consultorio, *prixavi* inyectar.
+
+## R-Y: Cocina
+
+Vida y profundidad.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praya* freír | *praye* hornear | *prayi* cocinar | *prayo* cocinar al vapor | *prayu* entibiar |
+| **E** | *preya* triturar | *preye* rallar | *preyi* picar | *preyo* cortar en rebanadas | *preyu* pelar |
+| **I** | *priya* batir la masa |  | *priyi* revolver | *priyo* sazonar | *priyu* espolvorear |
+| **O** | *proya* pasado de cocción | *proye* bien cocido |  | *proyo* poco cocido | *proyu* podrido |
+| **U** | *pruya* crujiente |  |  |  | *pruyu* cremoso |
+
+**Palabras más largas:** *prayavu* sofreír, *prayesi* bandeja de horno, asadera, *preyesi* rallador, *priyasi* batidora.
+
+## R-Z: El ser
+
+Vida y altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praza* trascendencia |  | *prazi* el ser |  | *prazu* inmanencia |
+| **E** | *preza* ser en acto |  | *prezi* devenir |  | *prezu* ser en potencia |
+| **I** | *priza* esencia |  | *prizi* sustancia del ser | *prizo* atributo | *prizu* accidente del ser |
+| **O** | *proza* lo absoluto | *proze* necesidad absoluta | *prozi* contingencia |  | *prozu* la nada |
+| **U** | *pruza* el Uno |  | *pruzi* dualidad |  | *pruzu* multiplicidad |
+
+**Palabras más largas:** *prazavi* trascender.
+
+## Contrarios con R
+
+| Palabra | Significado | Al revés | Significado |
+|---|---|---|---|
+| *amiru* | feliz | *urima* | triste |
+| *aritu* | manso | *utira* | salvaje |
+| *apiru* | optimista | *uripa* | pesimista |
+| *afiru* | confiado | *urifa* | desconfiado |
+| *abiru* | sano | *uriba* | enfermo |
+| *agiru* | dispuesto | *uriga* | cansado |
+| *akiru* | bonito | *urika* | feo |
+| *arisu* | duro | *usira* | blando |
+| *arizu* | visible | *uzira* | invisible |
+| *ariyu* | cocido | *uyira* | crudo |
+| *ahiru* | verdadero | *uriha* | falso |
+| *arivu* | vivo | *uvira* | muerto |
+| *aliru* | fértil | *urila* | estéril |
+| *adiru* | capaz | *urida* | incapaz |
+| *arixu* | pleno | *uxira* | sufrido, sufrimiento |

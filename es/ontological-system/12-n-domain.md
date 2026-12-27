@@ -1,0 +1,265 @@
+# 12. N: cantidad
+
+*[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español*
+
+_Versión 0.044a_
+
+[Volver al sistema ontológico](../docs/09-ontological-system.md)
+
+## En la gramática
+
+### N, cantidad
+
+| *na* | *ne* | *ni* | *no* | *nu* |
+|---|---|---|---|---|
+| todos | mucho | algún, algunos | poco | ninguno |
+
+## Acciones y relaciones
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *ana* mil millones | *ane* aumentar | *ani* contar | *ano* multiplicar | *anu* seis |
+| **E** | *ena* disminuir | *ene* millón | *eni* sobrar | *eno* doble | *enu* siete |
+| **I** | *ina* restar | *ine* faltar | *ini* mil | *ino* por lo menos, al menos | *inu* ocho |
+| **O** | *ona* dividir (en partes iguales) | *one* mitad | *oni* como máximo | *ono* cinco | *onu* nueve |
+| **U** | *una* cuatro | *une* tres | *uni* dos | *uno* uno | *unu* cero |
+
+## Verbos abstractos
+
+| Palabra | Significado | Al revés | Significado |
+|---|---|---|---|
+| *aina* | ahorrar, economizar | *ania* | derrochar |
+| *aine* | invertir | *enia* | retirar lo invertido |
+| *aino* | ganar dinero, lucrar | *onia* | tener pérdidas |
+| *aini* | obtener, conseguir | *inia* | dejar escapar |
+| *ainu* | proveer, suministrar | *unia* | privar de |
+
+## N-P: Pago
+
+Cantidad y materia.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *napa* presupuesto | *nape* factura | *napi* pago | *napo* cuota | *napu* vuelto |
+| **O** | *nopa* jubilación | *nope* pensión | *nopi* beneficio, prestación | *nopo* beca | *nopu* limosna |
+
+**Palabras más largas:** *nopabi* jubilado, *nopavi* jubilarse.
+
+## N-T: Órdenes
+
+Cantidad y tiempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nata* operación de largo plazo | *nate* swing trade | *nati* operación de mercado | *nato* day trade | *natu* scalping |
+| **E** | *neta* orden de entrada |  | *neti* orden de negociación |  | *netu* orden de salida |
+| **I** | *nita* take profit | *nite* stop móvil | *niti* punto de equilibrio |  | *nitu* stop loss, stop |
+| **O** | *nota* orden a mercado | *note* orden stop |  |  | *notu* orden limitada |
+| **U** |  |  | *nuti* temporalidad (de gráfico) |  |  |
+
+**Palabras más largas:** *natibi* trader, *nativi* operar en el mercado.
+
+## N-K: Números
+
+Cantidad y conocimiento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naka* crecimiento | *nake* aumento | *naki* variación | *nako* reducción | *naku* caída de valor |
+| **E** | *neka* máximo |  | *neki* promedio |  | *neku* mínimo |
+| **I** |  |  | *niki* cálculo |  |  |
+| **O** | *noka* millar | *noke* centena | *noki* número | *noko* decena | *noku* cifra |
+| **U** |  | *nuke* porción |  | *nuko* rebanada | *nuku* pizca |
+
+**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular.
+
+## N-B: Economía
+
+Cantidad y persona.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naba* inversor | *nabe* proveedor | *nabi* consumidor | *nabo* intermediario | *nabu* acreedor |
+| **E** | *neba* acción de la bolsa |  | *nebi* bolsa de valores |  |  |
+| **I** | *niba* exportación |  | *nibi* distribución |  | *nibu* importación |
+| **O** | *noba* inflación | *nobe* interés | *nobi* tipo de cambio |  | *nobu* quiebra |
+
+**Palabras más largas:** *nibavi* exportar, *nibivi* distribuir, *nibuvi* importar (del extranjero).
+
+## N-M: Comercio
+
+Cantidad y sentimiento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nama* salario | *name* dinero | *nami* ingreso | *namo* billete de dinero | *namu* propina |
+| **E** | *nema* moneda | *neme* producto | *nemi* venta |  | *nemu* vendedor |
+| **I** | *nima* economía | *nime* precio | *nimi* comercio |  | *nimu* comerciante |
+| **O** |  | *nome* cuenta | *nomi* compra |  | *nomu* cliente |
+| **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
+
+**Palabras más largas:** *namesi* caja fuerte, *namivi* ganar (trabajando), *nimivu* contrabando, *numivi* prestar.
+
+## N-G: Señal y red
+
+Cantidad y ritmo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naga* banda ancha |  | *nagi* flujo de datos |  | *nagu* conexión lenta |
+| **E** | *nega* torre de celular |  | *negi* router |  | *negu* bluetooth |
+| **I** |  |  | *nigi* balance de cuentas |  |  |
+
+## N-V: Activos
+
+Cantidad y hacer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nava* patrimonio | *nave* crédito | *navi* recurso | *navo* gasto |  |
+| **E** | *neva* impuesto | *neve* tasa | *nevi* costo | *nevo* descuento | *nevu* exención |
+| **I** |  | *nive* abundancia de bienes | *nivi* existencias |  | *nivu* nulo |
+| **O** | *nova* herencia | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
+
+**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *novevi* donar, *novuvi* alquilar.
+
+## N-R: Relaciones entre números
+
+Cantidad y vida.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nara* número positivo |  | *nari* módulo, valor absoluto |  | *naru* número negativo |
+| **E** | *nera* mayor que | *nere* mayor o igual que | *neri* igual a | *nero* menor o igual que | *neru* menor que |
+| **I** | *nira* ángulo llano | *nire* ángulo obtuso | *niri* ángulo recto | *niro* ángulo agudo | *niru* ángulo nulo |
+| **O** | *nora* producto | *nore* suma | *nori* resultado de una cuenta | *noro* diferencia | *noru* cociente |
+| **U** | *nura* conjunto universal | *nure* unión de conjuntos | *nuri* conjunto matemático | *nuro* intersección | *nuru* conjunto vacío |
+
+## N-S: Medida
+
+Cantidad y forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nasa* total | *nase* mayoría | *nasi* cantidad | *naso* parte | *nasu* resto |
+| **E** |  | *nese* longitud | *nesi* tamaño |  |  |
+| **I** | *nisa* kilómetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
+| **O** | *nosa* tonelada | *nose* kilo | *nosi* peso | *noso* gramo | *nosu* miligramo |
+| **U** | *nusa* multitud | *nuse* conjunto | *nusi* grupo | *nuso* pareja, par (de cosas) | *nusu* individuo |
+
+**Palabras más largas:** *nisesu* cinta métrica, *nosisi* mancuerna, *nosisu* contrapeso, *nosivi* pesar, *nusobi* pareja (de novios o esposos).
+
+## N-F: Matemática
+
+Cantidad y comparación.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nafa* análisis matemático | *nafe* álgebra | *nafi* área de la matemática | *nafo* geometría | *nafu* aritmética |
+| **E** | *nefa* fórmula | *nefe* ecuación | *nefi* expresión matemática | *nefo* término de una expresión | *nefu* símbolo matemático |
+| **I** | *nifa* número complejo | *nife* número real | *nifi* conjunto numérico | *nifo* número entero | *nifu* número natural |
+| **O** |  |  | *nofi* estadística |  |  |
+| **U** | *nufa* integral de una función |  | *nufi* función matemática |  | *nufu* derivada |
+
+## N-H: Cuentas
+
+Cantidad y habla.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naha* potencia matemática |  | *nahi* operación matemática |  | *nahu* raíz cuadrada |
+| **E** | *neha* número par |  |  |  | *nehu* número impar |
+| **I** | *niha* múltiplo |  | *nihi* porcentaje | *niho* coma decimal | *nihu* fracción |
+
+**Palabras más largas:** *nahavi* elevar a la potencia.
+
+## N-N: Posición en el mercado
+
+Cantidad y cantidad.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nana* apalancamiento | *nane* margen de garantía | *nani* tamaño de la posición |  | *nanu* posición cerrada |
+| **E** | *nena* lote | *nene* minilote | *neni* unidad de negociación | *neno* punto de precio | *nenu* pip |
+| **I** | *nina* pico de capital |  | *nini* curva de capital |  | *ninu* drawdown |
+| **O** | *nona* comprado |  | *noni* sin posición |  | *nonu* vendido |
+| **U** | *nuna* liquidez |  | *nuni* volumen negociado | *nuno* deslizamiento de precio | *nunu* spread |
+
+**Palabras más largas:** *nanavi* apalancar, *nanuvi* cerrar la posición.
+
+## N-D: Mercado financiero
+
+Cantidad y lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nada* banco central | *nade* banco de inversión | *nadi* institución financiera | *nado* corredora de bolsa | *nadu* casa de cambio |
+| **E** | *neda* opción de compra | *nede* contrato de futuros | *nedi* derivado |  | *nedu* opción de venta |
+| **I** | *nida* criptomoneda | *nide* commodity | *nidi* activo financiero | *nido* renta fija | *nidu* cuenta de ahorros |
+| **O** | *noda* expansión económica |  | *nodi* ciclo económico | *nodo* desaceleración económica | *nodu* recesión |
+| **U** | *nuda* PIB |  | *nudi* indicador económico |  |  |
+
+## N-L: Precio en movimiento
+
+Cantidad y vínculos.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *nala* tendencia alcista | *nale* recuperación de precio | *nali* lateralización | *nalo* corrección de precio | *nalu* tendencia bajista |
+| **E** | *nela* resistencia de precio |  | *neli* precio actual |  | *nelu* soporte de precio |
+| **I** | *nila* máximo de la vela |  | *nili* vela |  | *nilu* mínimo de la vela |
+| **O** | *nola* ruptura de precio |  | *noli* prueba de nivel |  | *nolu* falsa ruptura |
+| **U** | *nula* euforia del mercado | *nule* codicia | *nuli* sentimiento del mercado | *nulo* miedo del mercado | *nulu* capitulación |
+
+**Palabras más largas:** *nalovi* corregir, *nolavi* romper (superar un nivel).
+
+## N-X: Análisis
+
+Cantidad y lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naxa* análisis fundamental |  | *naxi* análisis de mercado |  | *naxu* análisis técnico |
+| **E** | *nexa* media móvil larga |  | *nexi* media móvil |  | *nexu* media móvil corta |
+| **I** | *nixa* techo del canal |  | *nixi* canal de precio |  | *nixu* piso del canal |
+| **O** | *noxa* sobrecomprado |  | *noxi* oscilador |  | *noxu* sobrevendido |
+| **U** | *nuxa* mercado agitado |  | *nuxi* volatilidad |  | *nuxu* mercado quieto |
+
+## N-Y: Prueba y cuenta
+
+Cantidad y profundidad.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naya* cuenta real | *naye* cuenta de banco | *nayi* cuenta de negociación |  | *nayu* cuenta demo |
+| **E** | *neya* prueba en tiempo real |  | *neyi* prueba de estrategia |  | *neyu* backtest |
+| **I** | *niya* setup | *niye* gatillo de entrada | *niyi* señal de entrada |  |  |
+
+## N-Z: Volumen y área
+
+Cantidad y altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *naza* metro cúbico |  | *nazi* litro |  | *nazu* mililitro |
+| **E** | *neza* kilómetro cuadrado | *neze* hectárea | *nezi* metro cuadrado |  | *nezu* centímetro cuadrado |
+
+## Contrarios con N
+
+| Palabra | Significado | Al revés | Significado |
+|---|---|---|---|
+| *abinu* | generoso | *uniba* | egoísta |
+| *anisu* | grande | *usina* | pequeño, menor |
+| *anizu* | alto | *uzina* | bajo |
+| *anixu* | ancho | *uxina* | estrecho, angosto |
+| *aniyu* | hondo | *uyina* | poco profundo |
+| *anivu* | liso | *uvina* | áspero |
+| *akinu* | simple | *unika* | complicado |
+| *ahinu* | necesario | *uniha* | innecesario |
+| *anipu* | rico | *upina* | pobre |
+| *aminu* | barato | *unima* | caro |
+| *anitu* | posterior | *utina* | anterior |
+| *afinu* | par (número) | *unifa* | impar |
+| *adinu* | completo | *unida* | incompleto |
+| *aginu* | ganancia, beneficio | *uniga* | pérdida |
+| *alinu* | cooperativo | *unila* | opositor |

@@ -1,0 +1,66 @@
+# 05. Estructura: la arquitectura del sistema
+
+*[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español*
+
+_Versión 0.044a_
+
+## Visión general
+
+Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la palabra dice a qué capa pertenece.
+
+## Las capas
+
+| Capa | Forma | Qué hace | Palabras |
+|---|---|---|---|
+| Partículas | CV, CCV, CVC | gramática | 151 |
+| Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 469 |
+| Verbos abstractos | aiCV, VCia | acciones que no se ven | 144 |
+| Cualidades con contrario | VCVCV | cómo son las cosas | 1,186 |
+| Nombres | CVCV | cosas, personas, lugares | 3,279 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 958 |
+| Compuestos | dos palabras o más | series, como meses y árboles | 378 |
+
+## Cómo se arma una palabra de dos sílabas
+
+Toma *padi*, piedra.
+
+| Parte | Letra | Dice |
+|---|---|---|
+| primera consonante | P | el tema: materia |
+| primera vocal | A | la fila: aquí, lo que es duro |
+| segunda consonante | D | la parte del tema: lugar, el suelo |
+| última vocal | I | el grado: el centro de la fila |
+
+La fila va de *pada* montaña, *pade* peñasco, *padi* piedra, *pado* grava, a *padu* arena.
+
+## Cómo se arma una cualidad
+
+Toma *amiru*, feliz.
+
+- Las dos consonantes, M y R, son el tema: sentimiento y vida.
+- Las vocales de afuera dicen el lado: *a…u* es un lado, *u…a* es el otro.
+- La vocal del medio dice el grado.
+
+Diez palabras salen de una pareja de consonantes:
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **a…u** | *amaru* | *ameru* | *amiru* | *amoru* | *amuru* |
+| | extremadamente feliz | muy feliz | feliz | un poco feliz | mínimamente feliz |
+| **u…a** | *urama* | *urema* | *urima* | *uroma* | *uruma* |
+| | extremadamente triste | muy triste | triste | un poco triste | mínimamente triste |
+
+Un truco para recordar los lados: del lado positivo las consonantes siguen el alfabeto (*amiru*, M antes de R), y del otro lado van en contra (*urima*).
+
+Las parejas sin grado usan solo la I: *arivu* vivo, *uvira* muerto.
+
+## Cómo se arma una palabra más larga
+
+Una raíz y una terminación: *geri*, música, más *-vi*, acción, es *gerivi*, tocar. Mira [el léxico nominal](10-lexicon-nominal.md).
+
+## Principios de estructura
+
+- **Una fila junta cosas del mismo tipo.** Lo que tiene contrario va al espejo.
+- **Una palabra común nunca es más larga que una rara** de la misma familia.
+- **Una familia llena no se aprieta.** Se abre una pareja nueva de consonantes.
+- **La forma muestra la clase.** Quien escucha distingue una partícula de una acción y de una cosa antes de conocer la palabra.

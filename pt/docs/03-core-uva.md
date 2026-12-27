@@ -1,0 +1,67 @@
+# 03. O eixo das vogais
+
+*[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md)*
+
+_Versão 0.044a_
+
+## Definição
+
+As cinco vogais formam uma escala, do máximo ao mínimo:
+
+| A | E | I | O | U |
+|---|---|---|---|---|
+| o máximo | um degrau abaixo | o centro | um degrau abaixo do centro | o mínimo |
+
+## O que a escala mede
+
+A mesma ordem vale para qualquer quantidade. A fica do lado do maior, mais claro, mais alto, mais forte e mais tarde.
+
+| Mede | A | E | I | O | U |
+|---|---|---|---|---|---|
+| duração | *tuna* hora | *tune* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
+| frequência | *kla* sempre | *kle* com frequência | *kli* às vezes | *klo* raramente | *klu* nunca, jamais |
+| quantidade | *na* todos | *ne* muito | *ni* algum, alguns | *no* pouco | *nu* nenhum |
+| certeza | *ha* sim | *he* acho que sim | *hi* talvez | *ho* acho que não | *hu* não |
+| tamanho | *pada* montanha | *pade* rochedo, rocha | *padi* pedra | *pado* cascalho | *padu* areia |
+| sentimento | *gla* amar | *gle* gostar de | *gli* ser indiferente a | *glo* desgostar de | *glu* odiar |
+
+## Propriedades
+
+### Ela nunca pula
+
+Cada vogal está a um degrau da próxima. Se uma família não tem palavra honesta para um degrau, o lugar fica vazio.
+
+### O centro é o nome geral
+
+I é a palavra simples: o nome geral do grupo ou o caso mais típico dele. *Pasi*, metal, é o centro de ouro, prata, cobre e ferro.
+
+### U é o mínimo, não o contrário
+
+Esta é a regra que mais se esquece. *Amuru* é minimamente feliz. Triste é *urima*, o espelho de *amiru*. A vogal mede, e o espelho vira.
+
+Nas palavras de gramática de uma sílaba, em que não cabe espelho, as pontas da escala se opõem: *kla*, sempre, e *klu*, nunca.
+
+## Onde fica a escala
+
+| Tipo de palavra | Vogal que mede | Exemplo |
+|---|---|---|
+| uma sílaba | a única | *kla* … *klu* |
+| duas sílabas | a última | *tuna* … *tunu* |
+| qualidade com contrário | a do meio | *amaru* … *amuru* |
+| raiz e final | o final | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeno |
+
+Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vabi* chapéu, *vebi* luva, *vibi* roupa, *vobi* calça, *vubi* sapato.
+
+## A escala inteira: dois exemplos
+
+### Água, do jorro à gotícula
+
+| *pila* | *pile* | *pili* | *pilo* | *pilu* |
+|---|---|---|---|---|
+| jorro | jato | água | gota | gotícula |
+
+### Calor
+
+| *adatu* | *adetu* | *aditu* | *adotu* | *adutu* |
+|---|---|---|---|---|
+| extremamente quente | muito quente | quente | um pouco quente | minimamente quente |

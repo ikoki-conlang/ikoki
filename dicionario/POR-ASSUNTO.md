@@ -1,5 +1,7 @@
 # Dicionário por assunto
 
+*[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md)*
+
 6.666 entradas em 326 assuntos.
 
 ## Acaso

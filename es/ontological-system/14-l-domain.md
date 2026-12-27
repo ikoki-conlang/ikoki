@@ -1,0 +1,241 @@
+# 14. L: vínculos y compañía
+
+*[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español*
+
+_Versión 0.044a_
+
+[Volver al sistema ontológico](../docs/09-ontological-system.md)
+
+## En la gramática
+
+### L, unir
+
+| *la* | *le* | *li* | *lo* | *lu* |
+|---|---|---|---|---|
+| y | por lo tanto | si (condición) | pero | o |
+
+## Acciones y relaciones
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *ala* o sea | *ale* así como | *ali* para empezar | *alo* para que | *alu* porque |
+| **E** | *ela* al contrario de | *ele* por otro lado | *eli* por ejemplo | *elo* conectar | *elu* cuanto más |
+| **I** | *ila* para concluir | *ile* en general |  | *ilo* causar | *ilu* gracias a |
+| **O** | *ola* para evitar que | *ole* desconectar | *oli* resultar de | *olo* de todos modos | *olu* ambos, tanto uno como otro |
+| **U** | *ula* a pesar de | *ule* cuanto menos | *uli* por culpa de | *ulo* o uno u otro | *ulu* en fin |
+
+## Verbos abstractos
+
+| Palabra | Significado | Al revés | Significado |
+|---|---|---|---|
+| *aila* | asociar | *alia* | disociar |
+| *ailu* | casarse | *ulia* | divorciarse |
+| *ailo* | involucrar, envolver | *olia* | aislar |
+| *aile* | contribuir | *elia* | perjudicar |
+| *aili* | contratar | *ilia* | despedir (del trabajo) |
+
+## L-P: Convivencia
+
+Vínculos y materia.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *lape* trato | *lapi* convivencia | *lapo* prejuicio | *lapu* discriminación |
+| **E** |  | *lepe* transparencia | *lepi* conducta | *lepo* hipocresía | *lepu* traicionar |
+| **I** |  |  | *lipi* grado de lealtad |  |  |
+| **O** |  | *lope* compasión | *lopi* sensibilidad | *lopo* frialdad |  |
+| **U** | *lupa* liberación |  |  | *lupo* represión | *lupu* esclavitud |
+
+**Palabras más largas:** *lapobi* racista, *lupavi* liberar.
+
+## L-T: Visitas
+
+Vínculos y tiempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lata* hospedaje | *late* estadía | *lati* visita |  | *latu* visita breve |
+| **I** |  |  | *liti* grado de satisfacción |  |  |
+| **O** | *lota* hospedar | *lote* hospedarse | *loti* visitar |  | *lotu* pasar rápidamente, hacer una visita breve |
+
+## L-K: Contexto
+
+Vínculos y conocimiento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laka* introducción |  | *laki* contexto |  | *laku* conclusión |
+| **E** | *leka* perspectiva | *leke* enfoque (manera de tratar) | *leki* aspecto | *leko* foco |  |
+
+**Palabras más largas:** *lakavi* introducir.
+
+## L-B: Custodia
+
+Vínculos y persona.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laba* adopción | *labe* tutela | *labi* custodia de un niño |  | *labu* orfandad |
+| **I** |  |  | *libi* gracia |  |  |
+
+**Palabras más largas:** *labavi* adoptar.
+
+## L-M: Trato con los demás
+
+Vínculos y sentimiento.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lama* fraternidad |  | *lami* relación |  |  |
+| **E** | *lema* apoyo |  | *lemi* interacción |  | *lemu* boicot |
+| **I** | *lima* respeto | *lime* consideración | *limi* actitud |  | *limu* humillación |
+| **O** | *loma* beso | *lome* cariño | *lomi* contacto | *lomo* codazo | *lomu* cachetada, bofetada |
+| **U** | *luma* perdón | *lume* reconciliación | *lumi* empatía | *lumo* ayuda |  |
+
+**Palabras más largas:** *lemivi* interactuar, *limevi* considerar, *lomavi* besar.
+
+## L-G: Celebración
+
+Vínculos y ritmo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laga* Navidad | *lage* Año Nuevo | *lagi* celebración | *lago* Pascua | *lagu* Día de los Muertos |
+| **E** | *lega* bautizo | *lege* graduación | *legi* ceremonia | *lego* despedida | *legu* funeral |
+| **I** |  | *lige* vacaciones | *ligi* día feriado |  |  |
+| **O** | *loga* felicitaciones |  | *logi* saludo |  | *logu* pésame |
+
+## L-V: Carrera profesional
+
+Vínculos y hacer.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lava* carrera profesional | *lave* ascenso | *lavi* empleo | *lavo* trabajo ocasional | *lavu* desempleo |
+| **E** | *leva* alianza de trabajo, asociación | *leve* inversión | *levi* negocio | *levo* propuesta | *levu* ruptura |
+| **I** |  |  | *livi* situación de libertad |  |  |
+
+**Palabras más largas:** *levivi* negociar, *levovi* proponer.
+
+## L-R: Reproducción
+
+Vínculos y vida.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** | *lira* intimidad | *lire* embarazo | *liri* sexo |  |  |
+
+## L-S: Estado civil y linaje
+
+Vínculos y forma.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lasa* casado | *lase* prometido | *lasi* estado civil | *laso* soltero | *lasu* viudo |
+| **E** | *lesa* antepasado |  | *lesi* pariente | *leso* heredero | *lesu* descendiente |
+
+## L-H: Comunicación
+
+Vínculos y habla.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laha* prensa | *lahe* canal | *lahi* comunicación | *laho* entrevista | *lahu* recado |
+| **E** | *leha* discurso | *lehe* charla | *lehi* presentación | *leho* anuncio | *lehu* lema |
+| **I** | *liha* fama | *lihe* popularidad | *lihi* reputación | *liho* crítica | *lihu* escándalo |
+| **O** | *loha* público | *lohe* platea | *lohi* fan | *loho* oyente |  |
+| **U** | *luha* otaku | *luhe* geek | *luhi* miembro de un fandom | *luho* fan ocasional | *luhu* novato |
+
+**Palabras más largas:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* presentador, *lehovi* anunciar.
+
+## L-N: Religión y leyendas
+
+Vínculos y cantidad.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lana* ángel | *lane* profeta |  | *lano* demonio | *lanu* diablo |
+| **E** | *lena* Biblia | *lene* evangelio | *leni* sermón | *leno* oración (religiosa) | *lenu* herejía |
+| **I** | *lina* teología | *line* pecado | *lini* religión | *lino* doctrina | *linu* secta |
+| **O** | *lona* hada | *lone* dragón | *loni* criatura fantástica | *lono* vampiro | *lonu* monstruo |
+
+**Palabras más largas:** *lenovi* rezar, orar.
+
+## L-D: Colectividad
+
+Vínculos y lugar.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lada* federación | *lade* fundación | *ladi* entidad | *lado* club | *ladu* comité |
+| **E** | *leda* nación | *lede* población | *ledi* comunidad | *ledo* tribu |  |
+| **I** | *lida* extranjero | *lide* inmigrante | *lidi* habitante |  | *lidu* nativo |
+| **O** |  | *lode* colectivo | *lodi* civil |  |  |
+| **U** | *luda* dueño, propietario | *lude* inquilino | *ludi* residente | *ludo* huésped | *ludu* refugiado |
+
+## L-L: Relaciones
+
+Vínculos y vínculos.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lala* novio | *lale* compañero |  | *lalo* vecino | *lalu* invitado |
+| **E** | *lela* líder | *lele* socio | *leli* colega | *lelo* miembro | *lelu* seguidor |
+| **I** | *lila* matrimonio | *lile* relación de pareja | *lili* conocido (persona) | *lilo* encuentro | *lilu* cónyuge |
+| **O** |  |  | *loli* rival |  |  |
+
+## L-X: Competencia
+
+Vínculos y lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laxa* competencia | *laxe* disputa | *laxi* concurso | *laxo* sorteo | *laxu* apuesta |
+| **E** | *lexa* finalista |  | *lexi* participante | *lexo* desertor |  |
+| **I** |  |  | *lixi* palabra que cae sobre alguien |  |  |
+| **O** | *loxa* competir | *loxe* disputar, contender | *loxi* concursar | *loxo* sortear | *loxu* apostar |
+| **U** | *luxa* monopolio |  | *luxi* competencia de mercado |  |  |
+
+## L-Y: Redes sociales
+
+Vínculos y profundidad.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *laya* celebridad | *laye* influencer | *layi* perfil | *layo* usuario | *layu* anónimo |
+| **I** | *liya* transmisión en vivo | *liye* publicación (en redes), posteo | *liyi* página web | *liyo* me gusta | *liyu* notificación |
+
+## L-Z: Lo sagrado
+
+Vínculos y altura.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *laze* panteón | *lazi* dios | *lazo* divinidad |  |
+| **E** | *leza* milagro |  | *lezi* fe | *lezo* templo | *lezu* espíritu |
+| **I** | *liza* comunidad de fe | *lize* rito | *lizi* lo sagrado | *lizo* altar | *lizu* sacerdote |
+| **O** | *loza* bruja, brujo | *loze* magia | *lozi* tradición | *lozo* amuleto | *lozu* ancestro |
+| **U** |  |  | *luzi* luto, duelo | *luzo* tumba | *luzu* fantasma |
+
+**Palabras más largas:** *lazihi* mitología, *lezobi* monje, *lezoda* monasterio, *lezosa* catedral, *lezosu* capilla, *lezoti* misa, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzoda* catacumba, *luzodi* cementerio, *luzosa* sarcófago, *luzosi* lápida, *luzovi* enterrar.
+
+## Contrarios con L
+
+| Palabra | Significado | Al revés | Significado |
+|---|---|---|---|
+| *alimu* | valiente | *umila* | miedoso |
+| *akilu* | organizado | *ulika* | desordenado |
+| *alipu* | fiel | *upila* | infiel |
+| *abilu* | gracioso | *uliba* | serio |
+| *alitu* | satisfecho | *utila* | insatisfecho |
+| *alisu* | lleno | *usila* | vacío |
+| *aliyu* | mojado | *uyila* | seco |
+| *afilu* | igual | *ulifa* | diferente |
+| *adilu* | cerca | *ulida* | lejos, lejano |
+| *alivu* | libre | *uvila* | preso |
+| *aliru* | fértil | *urila* | estéril |
+| *alizu* | sagrado | *uzila* | profano |
+| *alixu* | bendición | *uxila* | maldición |
+| *agilu* | entusiasmado | *uliga* | aburrido |
+| *alinu* | cooperativo | *unila* | opositor |
+| *ahilu* | defensa | *uliha* | acusación |

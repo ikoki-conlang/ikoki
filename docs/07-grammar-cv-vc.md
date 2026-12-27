@@ -1,6 +1,8 @@
 # 07. One-syllable grammar
 
-_Version 0.043c_
+*English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md)*
+
+_Version 0.044a_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 
