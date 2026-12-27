@@ -1,6 +1,6 @@
 # The geek pack
 
-*English · [Português](../../pt/study-and-examples/basic/geek-pack.md) · [Español](../../es/study-and-examples/basic/geek-pack.md)*
+*English · [Português](../../pt/study-and-examples/basic/geek-pack.md) · [Español](../../es/study-and-examples/basic/geek-pack.md) · [日本語](../../ja/study-and-examples/basic/geek-pack.md)*
 
 [Back to the index](../../INDEX.md)
 

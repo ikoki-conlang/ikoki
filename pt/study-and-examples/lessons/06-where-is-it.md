@@ -1,6 +1,6 @@
 # Lição 6. Onde está?
 
-*[English](../../../study-and-examples/lessons/06-where-is-it.md) · Português · [Español](../../../es/study-and-examples/lessons/06-where-is-it.md)*
+*[English](../../../study-and-examples/lessons/06-where-is-it.md) · Português · [Español](../../../es/study-and-examples/lessons/06-where-is-it.md) · [日本語](../../../ja/study-and-examples/lessons/06-where-is-it.md)*
 
 [Todas as lições](README.md)
 

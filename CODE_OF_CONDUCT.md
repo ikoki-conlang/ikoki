@@ -1,6 +1,6 @@
 # Code of conduct
 
-*English · [Português](pt/CODE_OF_CONDUCT.md) · [Español](es/CODE_OF_CONDUCT.md)*
+*English · [Português](pt/CODE_OF_CONDUCT.md) · [Español](es/CODE_OF_CONDUCT.md) · [日本語](ja/CODE_OF_CONDUCT.md)*
 
 This is a small, open project, and everyone is welcome in it.
 

@@ -1,6 +1,6 @@
 # 03. El eje de las vocales
 
-*[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español*
+*[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español · [日本語](../../ja/docs/03-core-uva.md)*
 
 _Versión 0.044a_
 

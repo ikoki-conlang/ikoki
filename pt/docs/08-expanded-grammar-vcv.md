@@ -1,6 +1,6 @@
 # 08. Gramática ampliada: ações e relações
 
-*[English](../../docs/08-expanded-grammar-vcv.md) · Português · [Español](../../es/docs/08-expanded-grammar-vcv.md)*
+*[English](../../docs/08-expanded-grammar-vcv.md) · Português · [Español](../../es/docs/08-expanded-grammar-vcv.md) · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
 _Versão 0.044a_
 

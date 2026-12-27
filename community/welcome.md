@@ -1,6 +1,6 @@
 # Welcome to Ikoki
 
-*English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md)*
+*English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md) · [日本語](../ja/community/welcome.md)*
 
 _Version 0.044a_
 

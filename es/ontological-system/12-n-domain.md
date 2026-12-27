@@ -1,6 +1,6 @@
 # 12. N: cantidad
 
-*[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español*
+*[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
 _Versión 0.044a_
 

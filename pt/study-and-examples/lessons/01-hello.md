@@ -1,6 +1,6 @@
 # Lição 1. Olá
 
-*[English](../../../study-and-examples/lessons/01-hello.md) · Português · [Español](../../../es/study-and-examples/lessons/01-hello.md)*
+*[English](../../../study-and-examples/lessons/01-hello.md) · Português · [Español](../../../es/study-and-examples/lessons/01-hello.md) · [日本語](../../../ja/study-and-examples/lessons/01-hello.md)*
 
 [Todas as lições](README.md)
 

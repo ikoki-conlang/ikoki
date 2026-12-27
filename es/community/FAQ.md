@@ -1,6 +1,6 @@
 # Preguntas frecuentes
 
-*[English](../../community/FAQ.md) · [Português](../../pt/community/FAQ.md) · Español*
+*[English](../../community/FAQ.md) · [Português](../../pt/community/FAQ.md) · Español · [日本語](../../ja/community/FAQ.md)*
 
 _Versión 0.044a_
 
@@ -16,7 +16,7 @@ Una lengua construida, hecha para aprenderse por deducción. Las consonantes dic
 
 ### ¿Está terminado?
 
-La gramática ya es estable para conversaciones, noticias y textos cortos. El diccionario tiene 6666 entradas. La lengua todavía cambia de versión en versión, y aún no tiene una comunidad de hablantes.
+La gramática ya es estable para conversaciones, noticias y textos cortos. El diccionario tiene 6705 entradas. La lengua todavía cambia de versión en versión, y aún no tiene una comunidad de hablantes.
 
 ### ¿Tiene relación con la versión 0.8.0 de este proyecto?
 
@@ -70,7 +70,7 @@ Eso pasa en todas las lenguas, y no es motivo para cambiar una palabra.
 
 ### ¿Hay una lista de palabras para descargar?
 
-Sí: [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), en inglés, portugués y español.
+Sí: [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), en inglés, portugués, español y japonés.
 
 ## Comparaciones
 

@@ -1,6 +1,6 @@
 # 02. T: tiempo
 
-*[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español*
+*[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
 _Versión 0.044a_
 

@@ -1,6 +1,6 @@
 # Manifesto para o mundo
 
-*[English](../../../community/literature/manifesto.md) · Português · [Español](../../../es/community/literature/manifesto.md)*
+*[English](../../../community/literature/manifesto.md) · Português · [Español](../../../es/community/literature/manifesto.md) · [日本語](../../../ja/community/literature/manifesto.md)*
 
 | Ikoki | Português |
 |---|---|

@@ -1,6 +1,6 @@
 # 10. F: comparison
 
-*English · [Português](../pt/ontological-system/10-f-domain.md) · [Español](../es/ontological-system/10-f-domain.md)*
+*English · [Português](../pt/ontological-system/10-f-domain.md) · [Español](../es/ontological-system/10-f-domain.md) · [日本語](../ja/ontological-system/10-f-domain.md)*
 
 _Version 0.044a_
 

@@ -1,6 +1,6 @@
 # 17. Z: altura
 
-*[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español*
+*[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
 _Versión 0.044a_
 

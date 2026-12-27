@@ -1,6 +1,6 @@
 # Textos técnicos
 
-*[English](../../../study-and-examples/advanced/technical-texts.md) · Português · [Español](../../../es/study-and-examples/advanced/technical-texts.md)*
+*[English](../../../study-and-examples/advanced/technical-texts.md) · Português · [Español](../../../es/study-and-examples/advanced/technical-texts.md) · [日本語](../../../ja/study-and-examples/advanced/technical-texts.md)*
 
 [Voltar ao índice](../../README.md)
 

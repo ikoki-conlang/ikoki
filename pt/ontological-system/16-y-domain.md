@@ -1,6 +1,6 @@
 # 16. Y: profundidade
 
-*[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md)*
+*[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
 _Versão 0.044a_
 

@@ -1,6 +1,6 @@
 # Conversaciones
 
-*[English](../../../study-and-examples/intermediary/conversations.md) · [Português](../../../pt/study-and-examples/intermediary/conversations.md) · Español*
+*[English](../../../study-and-examples/intermediary/conversations.md) · [Português](../../../pt/study-and-examples/intermediary/conversations.md) · Español · [日本語](../../../ja/study-and-examples/intermediary/conversations.md)*
 
 [Volver al índice](../../README.md)
 

@@ -1,6 +1,6 @@
 # Construção de palavras
 
-*[English](../../../study-and-examples/intermediary/word-construction.md) · Português · [Español](../../../es/study-and-examples/intermediary/word-construction.md)*
+*[English](../../../study-and-examples/intermediary/word-construction.md) · Português · [Español](../../../es/study-and-examples/intermediary/word-construction.md) · [日本語](../../../ja/study-and-examples/intermediary/word-construction.md)*
 
 [Voltar ao índice](../../README.md)
 

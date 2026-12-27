@@ -1,6 +1,6 @@
 # Lección 10. El dragón
 
-*[English](../../../study-and-examples/lessons/10-the-dragon.md) · [Português](../../../pt/study-and-examples/lessons/10-the-dragon.md) · Español*
+*[English](../../../study-and-examples/lessons/10-the-dragon.md) · [Português](../../../pt/study-and-examples/lessons/10-the-dragon.md) · Español · [日本語](../../../ja/study-and-examples/lessons/10-the-dragon.md)*
 
 [Todas las lecciones](README.md)
 

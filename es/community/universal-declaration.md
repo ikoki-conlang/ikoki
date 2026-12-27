@@ -1,6 +1,6 @@
 # Declaración Universal
 
-*[English](../../community/universal-declaration.md) · [Português](../../pt/community/universal-declaration.md) · Español*
+*[English](../../community/universal-declaration.md) · [Português](../../pt/community/universal-declaration.md) · Español · [日本語](../../ja/community/universal-declaration.md)*
 
 Versión simplificada de los derechos humanos. El español es un resumen en lenguaje sencillo, no el texto oficial de la ONU.
 

@@ -1,6 +1,6 @@
 # Contributing
 
-*English · [Português](pt/CONTRIBUTING.md) · [Español](es/CONTRIBUTING.md)*
+*English · [Português](pt/CONTRIBUTING.md) · [Español](es/CONTRIBUTING.md) · [日本語](ja/CONTRIBUTING.md)*
 
 _Version 0.044a_
 

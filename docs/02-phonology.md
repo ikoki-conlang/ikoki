@@ -1,6 +1,6 @@
 # 02. Phonology: the sound system
 
-*English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md)*
+*English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
 _Version 0.044a_
 
@@ -216,4 +216,4 @@ Say each pair aloud. The second word is the first one in the mirror.
 | Clusters that open a syllable | 12 |
 | Vowels among all letters of the dictionary | 53% |
 | Possible words of the shape CVCV | 7,225 |
-| Of these, in use | 3,279 (45%) |
+| Of these, in use | 3,330 (46%) |

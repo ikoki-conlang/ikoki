@@ -1,6 +1,6 @@
 # 13. D: lugar
 
-*[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md)*
+*[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
 _Versão 0.044a_
 

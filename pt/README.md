@@ -1,8 +1,8 @@
 # Índice da documentação
 
-*[English](../INDEX.md) · Português · [Español](../es/README.md)*
+*[English](../INDEX.md) · Português · [Español](../es/README.md) · [日本語](../ja/README.md)*
 
-_Versão 0.045a_
+_Versão 0.046a_
 
 ## Por onde ir
 

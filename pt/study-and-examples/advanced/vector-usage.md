@@ -1,6 +1,6 @@
 # Usar os eixos do espaço
 
-*[English](../../../study-and-examples/advanced/vector-usage.md) · Português · [Español](../../../es/study-and-examples/advanced/vector-usage.md)*
+*[English](../../../study-and-examples/advanced/vector-usage.md) · Português · [Español](../../../es/study-and-examples/advanced/vector-usage.md) · [日本語](../../../ja/study-and-examples/advanced/vector-usage.md)*
 
 [Voltar ao índice](../../README.md)
 

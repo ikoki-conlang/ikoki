@@ -1,6 +1,6 @@
 # 04. Conceitos primários e informais
 
-*[English](../../docs/04-primary-and-informal-concepts.md) · Português · [Español](../../es/docs/04-primary-and-informal-concepts.md)*
+*[English](../../docs/04-primary-and-informal-concepts.md) · Português · [Español](../../es/docs/04-primary-and-informal-concepts.md) · [日本語](../../ja/docs/04-primary-and-informal-concepts.md)*
 
 _Versão 0.044a_
 

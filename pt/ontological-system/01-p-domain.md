@@ -1,6 +1,6 @@
 # 01. P: matéria
 
-*[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md)*
+*[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
 _Versão 0.044a_
 

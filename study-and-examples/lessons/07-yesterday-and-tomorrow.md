@@ -1,6 +1,6 @@
 # Lesson 7. Yesterday and tomorrow
 
-*English · [Português](../../pt/study-and-examples/lessons/07-yesterday-and-tomorrow.md) · [Español](../../es/study-and-examples/lessons/07-yesterday-and-tomorrow.md)*
+*English · [Português](../../pt/study-and-examples/lessons/07-yesterday-and-tomorrow.md) · [Español](../../es/study-and-examples/lessons/07-yesterday-and-tomorrow.md) · [日本語](../../ja/study-and-examples/lessons/07-yesterday-and-tomorrow.md)*
 
 [All lessons](README.md)
 

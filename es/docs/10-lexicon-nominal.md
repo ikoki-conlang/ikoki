@@ -1,15 +1,15 @@
 # 10. El léxico nominal
 
-*[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español*
+*[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
 _Versión 0.044a_
 
 ## Visión general
 
-El diccionario tiene 6666 entradas. 3279 son nombres de dos sílabas, 1186 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 6705 entradas. 3330 son nombres de dos sílabas, 1196 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
-- [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués y español
+- [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés
 
 ## Largo de la palabra
 
@@ -59,7 +59,7 @@ Repetir la última sílaba dice que algo se repite, sin parar.
 | Palabra | | Repetida | |
 |---|---|---|---|
 | *izu* | caer | *izuzu* | caer sin parar |
-| *zara* | liviano | *zararu* | parpadear |
+| *zara* | luz | *zararu* | parpadear |
 | *biva* | temblar | *bivava* | sacudir |
 | *hiku* | murmullo | *hikuku* | ronronear |
 | *preku* | ruido leve | *prekuku* | eco |

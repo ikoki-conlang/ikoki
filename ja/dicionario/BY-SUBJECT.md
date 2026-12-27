@@ -1,0 +1,8342 @@
+# テーマ別辞書
+
+*[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
+
+6,705語、326のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+
+> この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
+
+## 抽象的な動作
+
+| 単語 | 日本語 |
+|---|---|
+| aizusi | 荷車、カート |
+| aipa | 頼る、～しだいである |
+| apia | 自分だけでやっていく |
+| aipe | 尊敬する、尊重する |
+| epia | 敬意を欠く |
+| aipo | 説得する、納得させる |
+| opia | 思いとどまらせる |
+| aipu | 強いる、義務づける |
+| upia | 自由に選ばせる |
+| aita | 保つ、続ける |
+| atia | 中断する、さえぎる |
+| aite | 予見する |
+| etia | 不意をつかれる |
+| aito | 慣れる、適応する |
+| otia | 習慣がなくなる |
+| aitu | 準備する |
+| utia | 即興でする、間に合わせる |
+| aika | 証明する |
+| akia | 反論する、論破する |
+| aike | 調査する、調べる |
+| ekia | 見て見ぬふりをする |
+| aiko | 気づく、見てわかる |
+| okia | 無視する、知らないでいる |
+| aiku | 発見する、つきとめる |
+| ukia | もみ消す、覆い隠す |
+| aiba | ほめる |
+| abia | 批判する |
+| aibe | 慰める |
+| ebia | 苦しめる |
+| aibo | 迎え入れる |
+| obia | 背を向ける、見捨てる |
+| aima | 制御する、管理する |
+| amia | 制御を失う |
+| aime | 要求する、求める |
+| emia | あきらめる、放棄する |
+| aimi | 集中する |
+| imia | 気が散る |
+| aimo | ～に値する |
+| omia | ～に値しない |
+| aimu | 避ける |
+| umia | 立ち向かう、直面する |
+| aiga | 祝う |
+| agia | 悼む、嘆く |
+| aigi | 釣り合いをとる |
+| igia | バランスを崩す |
+| aiva | 生産する、作り出す |
+| avia | 消費する |
+| aivi | 参加する |
+| ivia | 欠席する、その場を離れる |
+| aivo | 戦う、奮闘する |
+| ovia | 降伏する |
+| aivu | 活用する |
+| uvia | 無駄にする |
+| aira | 生き残る |
+| aria | 力尽きる、屈する |
+| aire | 耐える、我慢する |
+| eria | 壊れる、崩れる、機能しなくなる |
+| airi | 取り戻す、回復する |
+| iria | 悪化する、ぶり返す |
+| airo | 危険を冒す、思いきってやる |
+| oria | 用心する、備える |
+| aise | きれいにする、洗う |
+| esia | 汚す |
+| aisi | 定義する |
+| isia | 開けっぱなしにする |
+| aiso | 加える、足す |
+| osia | 取り除く |
+| aifa | 大切にする、評価する |
+| afia | 価値を下げる |
+| aifi | 見分ける、区別する |
+| ifia | 同じだと取り違える |
+| aifo | 張り合う、匹敵する |
+| ofia | 協力する |
+| aifu | 取りかえる、交代する |
+| ufia | 保存する、守る（失わないように） |
+| aiha | 約束する |
+| ahia | 約束を破る |
+| aihe | 助言する |
+| ehia | やめるように言う |
+| aiho | 認める、告白する |
+| ohia | 言わずに隠す |
+| aina | 節約する、貯金する |
+| ania | 浪費する、無駄にする |
+| aine | 投資する |
+| enia | 投資を引き上げる |
+| aino | もうける、利益を得る |
+| onia | 損をする |
+| aida | 属する |
+| adia | 居場所がない |
+| aide | 占める、場所をとる |
+| edia | 明け渡す、立ち退く |
+| aido | 付き添う、一緒に行く |
+| odia | 置き去りにする |
+| aila | 関連づける |
+| alia | 切り離す（結びつきを） |
+| ailu | 結婚する |
+| ulia | 離婚する、別れる |
+| aixe | どちらかの側につく |
+| exia | 中立でいる |
+| aiza | 昇進させる、推し進める |
+| azia | 格下げする、おとしめる |
+| aisu | 置く、入れる |
+| usia | 場所をずらす、よそへ移す |
+| aixi | ある方向に導く |
+| ixia | 散らばらせる、分散する |
+| aini | 手に入れる、得る |
+| inia | 逃す（機会を） |
+| aihu | 知らせる |
+| uhia | 誤った情報を伝える |
+| aive | 可能にする |
+| evia | 防ぐ、妨げる |
+| aidi | 達する、達成する |
+| idia | 届かない、及ばない |
+| aidu | 引きつける |
+| udia | 追い払う、寄せつけない |
+| aisa | 設立する、定める |
+| asia | 廃止する |
+| ailo | 巻き込む |
+| olia | 孤立させる |
+| aife | 目立たせる、強調する |
+| efia | 影を薄くする、かすませる |
+| aiki | 示す、指し示す |
+| ikia | 道を惑わせる、まく |
+| aihi | 保証する |
+| ihia | 疑問を投げかける |
+| aipi | 広める、宣伝する |
+| ipia | 検閲する |
+| airu | 生み出す、発生させる |
+| uria | 取り除く、排除する |
+| aibi | 応対する、世話をする |
+| ibia | ほったらかしにする |
+| aizu | 運ぶ、担ぐ、積む |
+| uzia | 荷を下ろす |
+| ainu | 供給する |
+| unia | ～から奪う、与えない |
+| aiti | 確認する、確かめる |
+| itia | 取り消す、中止する |
+| aibu | 励ます |
+| ubia | やる気をなくさせる |
+| aige | 刺激する、促す |
+| egia | 抑える、抑制する |
+| aile | 貢献する |
+| elia | 害を与える |
+| aili | 雇う、契約する |
+| ilia | 解雇する |
+| aisesi | フィルター |
+
+## 動作と関係：動作
+
+| 単語 | 日本語 |
+|---|---|
+| avu | する、作る |
+| uva | 元に戻す、ほどく（作ったものを） |
+| avi | 起動する、有効にする |
+| iva | 無効にする、停止する |
+| ave | 世話をする、気をつける |
+| eva | おろそかにする |
+| avo | 攻撃する |
+| ova | 守る（攻撃から） |
+| evu | 働く |
+| uve | 休む |
+| ivu | 直す、修理する、救う |
+| uvi | 壊れる、割れる |
+| ovu | 組み立てる、建てる |
+| uvo | 分解する、解体する |
+| evi | 助ける、手伝う |
+| ive | じゃまをする |
+| evo | 動作をする人 |
+| ove | 動作を受ける人 |
+| ivo | 植える |
+| ovi | 収穫する、摘む |
+| ava | 完全に、徹底的に |
+| eve | 交互に |
+| ivi | 行動する |
+| ovo | 動作の結果 |
+| uvu | 自分ひとりで、ひとりでに |
+
+## 動作と関係：確かさと話し方
+
+| 単語 | 日本語 |
+|---|---|
+| ahu | 信じる |
+| uha | 疑う |
+| ahi | こんにちは、やあ |
+| iha | さようなら |
+| ahe | 賛成する、同意する |
+| eha | 反対する、同意しない |
+| aho | 肯定する、断言する |
+| oha | 否定する |
+| ehu | 大声を出す |
+| uhe | ささやく |
+| ihu | 信用する、信頼する |
+| uhi | 信用しない、怪しむ |
+| ohu | 仲直りする |
+| uho | 言い争う、けんかする |
+| ehi | 自分の目で見たところ |
+| ihe | ～だそうだ、～と言われている |
+| eho | 本当のことを言う |
+| ohe | うそをつく |
+| iho | 真剣に話す |
+| ohi | 遊ぶ、冗談を言う |
+| aha | ああ、なるほど |
+| ehe | 笑い、笑う |
+| ihi | 言う |
+| oho | おお（驚き）、驚き |
+| uhu | やったあ！ |
+| ohibi | ピエロ、道化師 |
+| ohibidi | サーカス |
+| ehuvu | ブーイングする |
+
+## 動作と関係：比較
+
+| 単語 | 日本語 |
+|---|---|
+| ufa | 反対の、逆 |
+| afi | 最初の |
+| ifa | 最後の |
+| afe | 似る |
+| efa | ほかの、違う |
+| afo | 上回る、超える |
+| ofa | 遅れをとる |
+| ifu | 勝つ |
+| ufi | 負ける |
+| ofu | 合う、似合う |
+| ufo | ぶつかる、合わない |
+| efo | 好む、～のほうがいい |
+| ofe | 後回しにする、軽く扱う |
+| ifo | より良い |
+| ofi | もっと悪い |
+| afa | ～に似ている |
+| efe | ～より（比較） |
+| ifi | 比べる |
+| ofo | 比べものにならない |
+| ufu | ～だけ |
+| afaluse | バックアップ |
+| afahi | 同義語 |
+| ufahi | 反意語、対義語 |
+| ifudi | 表彰台 |
+
+## 動作と関係：形と限界
+
+| 単語 | 日本語 |
+|---|---|
+| asu | 開ける |
+| usa | 閉める |
+| asi | 入る |
+| isa | 出る |
+| ase | 近づける、近づく |
+| esa | 遠ざける、離れる |
+| aso | 追い越す、通り過ぎる |
+| osa | 限界から引き返す |
+| esu | 広くする |
+| use | 狭くする |
+| isu | 満たす、いっぱいにする |
+| usi | 空にする |
+| osu | 合わせる、くっつける |
+| uso | 分ける、切る |
+| esi | 覆う、かぶせる |
+| ise | 覆いを取る、明らかにする |
+| eso | 伸ばす |
+| ose | 縮む、縮める |
+| iso | 含める |
+| osi | 除外する、仲間はずれにする |
+| asa | 無限の、無限 |
+| ese | 間、休止 |
+| isi | 区切る、範囲を決める |
+| oso | 境目、国境 |
+| usu | 縁、端、瀬戸際 |
+| usosu | かみそり |
+| osovi | 制限する |
+
+## 動作と関係：知識
+
+| 単語 | 日本語 |
+|---|---|
+| aku | たずねる、質問する |
+| uka | 答える |
+| aki | 思い出す、覚えている |
+| ika | 忘れる |
+| ake | 知っている、～のしかたがわかる |
+| eka | 変だと思う |
+| ako | はっきりさせる、説明する |
+| oka | 混乱させる、取り違える |
+| eku | 深く掘り下げる |
+| uke | 要約する |
+| iku | 正解する、当てる |
+| uki | 間違える、外す |
+| oku | 共有する（知識を） |
+| uko | 秘密を守る |
+| eki | 教える |
+| ike | 学ぶ |
+| eko | 話す |
+| oke | 聞く |
+| iko | 書く |
+| oki | 読む |
+| aka | だれの |
+| eke | どれ、どの |
+| iki | どうやって |
+| oko | いくつ、どのくらい |
+| uku | ～ですか（はい・いいえの質問の始まり） |
+| ikose | 鉛筆 |
+| ikohe | つづり、正書法 |
+| ikoso | 鉛筆削り |
+| akivi | 暗記する |
+
+## 動作と関係：生と状態
+
+| 単語 | 日本語 |
+|---|---|
+| aru | 現れる |
+| ura | 消える、いなくなる |
+| ari | 生まれる |
+| ira | 死ぬ |
+| are | ～の周りにいる |
+| era | 離れている |
+| aro | 進化する、発展する |
+| ora | 後退する、退化する |
+| eru | 温める、熱くなる |
+| ure | 冷ます、冷やす |
+| iru | 強くする、鍛える |
+| uri | 弱める、衰える |
+| oru | 溶け合う、融合する |
+| uro | 粉々に壊す |
+| eri | 目を覚ます、起きる |
+| ire | 眠る、寝る |
+| ero | 硬くする、硬くなる |
+| ore | 柔らかくする |
+| iro | 治す、いやす |
+| ori | 病気になる |
+| ere | 同じままでいる |
+| iri | 存在する、もともと～である |
+| oro | 約、およそ、ほとんど |
+| uru | ～のようだ、～に見える |
+| irehi | 子守歌 |
+| iroru | 雑草 |
+| uruhi | たとえ、比喩 |
+
+## 動作と関係：つながり
+
+| 単語 | 日本語 |
+|---|---|
+| alu | なぜなら、～のせいで |
+| ula | ～にもかかわらず、～のに |
+| ali | まず、はじめに |
+| ila | 締めくくる、結論を出す |
+| ale | ～と同じように |
+| ela | ～と違って |
+| alo | ～するように、～するために |
+| ola | ～しないように |
+| elu | ～すればするほど（多く） |
+| ule | ～すればするほど（少なく） |
+| ilu | ～のおかげで |
+| uli | ～のせいで（責任） |
+| olu | 両方とも、～も～も |
+| ulo | どちらか一方 |
+| eli | たとえば |
+| ile | 一般に、ふつうは |
+| elo | つなぐ、結ぶ |
+| ole | 切り離す、接続を切る |
+| ilo | 引き起こす、～させる |
+| oli | ～から生じる |
+| ala | つまり、すなわち |
+| ele | 一方で |
+| olo | とにかく |
+| ulu | ついに、結局 |
+| elose | リボン、テープ |
+| eloso | 靴ひも |
+| elisi | 例 |
+
+## 動作と関係：人
+
+| 単語 | 日本語 |
+|---|---|
+| aba | 私自身 |
+| ebe | あなた自身 |
+| ibi | 自分自身、それ自身 |
+| obo | 彼ら自身 |
+| ubu | お互い |
+
+## 動作と関係：場所
+
+| 単語 | 日本語 |
+|---|---|
+| adu | 持ってくる、連れてくる |
+| uda | 持っていく、連れていく |
+| adi | 着く |
+| ida | 出発する |
+| ade | 来る |
+| eda | 行く |
+| ado | 次の |
+| edu | 呼ぶ |
+| ude | 帰らせる、下がらせる |
+| idu | 見つける |
+| udi | なくす、失う |
+| odu | 集まる |
+| udo | 別れを告げる |
+| edi | 探す |
+| ide | 渡す、届ける |
+| edo | ついて行く、従う |
+| ode | 導く、運転する |
+| ido | 追いかける |
+| odi | 逃げる |
+| ada | ここ |
+| ede | そこ（あなたの近く） |
+| idi | その場で、そこに |
+| odo | あそこ |
+| udu | ずっと遠くのあそこに |
+| odesu | 手綱 |
+| odebi | 案内人、ガイド |
+
+## 動作と関係：関係
+
+| 単語 | 日本語 |
+|---|---|
+| apu | 内側へ |
+| upa | 外側へ、外へ |
+| api | ～の入口に |
+| ipa | ～の終わりに |
+| ape | 近くに |
+| epa | 遠くに |
+| apo | ～の方へ |
+| opa | ～から離れて |
+| epu | ～に覆われた |
+| upe | ～をはぎ取られた、～のない |
+| ipu | ～に賛成して、味方で |
+| upi | ～に反対して、逆らって |
+| opu | ～にくっついて |
+| upo | ～を手放して |
+| epi | 中に |
+| ipe | 外に |
+| epo | ～を通って、～によって |
+| ope | 回る、向きを変える |
+| ipo | ～の間に |
+| opi | ～について、～の周りに |
+| apa | いたるところに |
+| epe | ～の横に、隣に |
+| ipi | ～にある、位置する |
+| opo | ～と向かい合って |
+| upu | どこかに |
+| opesa | 地球儀、球体 |
+| opeso | 泡、シャボン玉 |
+
+## 動作と関係：リズム
+
+| 単語 | 日本語 |
+|---|---|
+| agi | 始める、始まる |
+| iga | 止まる、やめる |
+| ago | 前へ進む |
+| oga | 後ずさりする |
+| egu | 速める、加速する |
+| uge | ブレーキをかける |
+| igu | 調子が出る、勢いに乗る |
+| ugi | 調子を失う |
+| ogu | 合わせる、同期する |
+| ugo | 足並みが乱れる |
+| egi | もう一度、くり返す |
+| ige | 変化する（いろいろに） |
+| ego | ねばり強く続ける |
+| oge | やめる、投げ出す |
+| igo | 急ぐ |
+| ogi | 待つ |
+| aga | 一度だけ |
+| ege | 周期的に |
+| igi | 起こる |
+| ogo | 休まずに、ずっと |
+| ugu | これを最後に、きっぱりと |
+| ogida | 待合室 |
+| govavi | 打つ、ぶつかる |
+
+## 動作と関係：左右
+
+| 単語 | 日本語 |
+|---|---|
+| uxu | ～以外、～を除いて |
+
+## 動作と関係：時間
+
+| 単語 | 日本語 |
+|---|---|
+| atu | 前に |
+| uta | 後で |
+| ati | 始まり、最初 |
+| ita | 終わる、終わり |
+| ate | もうすぐ |
+| eta | ずっと先に |
+| ato | 早める、前倒しする |
+| ota | 延期する、遅らせる |
+| etu | 長い間 |
+| ute | 短い間 |
+| itu | 時間を稼ぐ、時間を得する |
+| uti | 時間を無駄にする |
+| otu | 突然、一気に |
+| uto | 少しずつ、だんだん |
+| eti | もう、すでに |
+| ite | まだ |
+| ito | 早く（時間） |
+| oti | 遅く、遅れて |
+| ata | 永遠に |
+| ete | ～する間、～しながら |
+| iti | 続く（時間が） |
+| utu | 昔々、かつて一度 |
+| atuti | 前日、前夜 |
+| itiso | 時計の針 |
+
+## 動作と関係：意志と義務
+
+| 単語 | 日本語 |
+|---|---|
+| ami | やってみる |
+| ima | あきらめる、負けを認める |
+| ame | しがみつく、執着する |
+| ema | 手放す（心の） |
+| amo | 思いきってする、あえてする |
+| oma | こわがる、恐れる |
+| emu | 必要とする |
+| ume | ～なしですませる |
+| imu | うまくできる、成功する |
+| umi | 失敗する |
+| omu | 果たす、守る（約束を） |
+| umo | 破る（規則を）、侵害する |
+| emo | 頼む、お願いします |
+| ome | 申し出る、差し出す |
+| imo | 許す、許可する |
+| omi | 禁じる |
+| ama | ～だといいな、どうか～ように |
+| eme | どうでもいい、どういたしまして |
+| imi | 決める |
+| omo | 習慣で、いつものように |
+| umu | 運命によって |
+
+## 動作
+
+| 単語 | 日本語 |
+|---|---|
+| efrivi | 締めつけ |
+| irfevi | 滑る |
+| avavi | 完成させる |
+| evevi | 揺れる、揺らす |
+| isivi | 測る |
+| usovi | 破る、引き裂く |
+| gevovi | 機能する、動く（機械が） |
+
+## 争いの動作
+
+| 単語 | 日本語 |
+|---|---|
+| loxu | 賭ける |
+| loxa | 競い合う |
+| loxi | 公募試験を受ける |
+| loxo | くじを引く、抽選する |
+| loxe | 張り合う |
+
+## 液体の動作
+
+| 単語 | 日本語 |
+|---|---|
+| boya | 出血する |
+| boyu | よだれを垂らす |
+| boye | 泣く |
+| boyo | 汗をかく |
+
+## 言う動作
+
+| 単語 | 日本語 |
+|---|---|
+| hona | 宣言する |
+| honi | 表現する |
+| hono | 言及する |
+
+## 芸術の動作
+
+| 単語 | 日本語 |
+|---|---|
+| sovi | 芸術をする |
+| sovo | 版画を彫る |
+| sovu | コラージュを作る |
+| sove | 絵を描く（絵の具で） |
+| sova | 彫刻する |
+
+## 体の動作
+
+| 単語 | 日本語 |
+|---|---|
+| behi | 歌う |
+| baza | 思いきり投げる |
+| baze | 放り上げる |
+| bazi | 投げる |
+| bazo | こぼす |
+| bazu | 手を離す、落とす |
+| bava | 吹く |
+| bave | 耳をすます |
+| bavi | 目を向ける、眺める |
+| bavo | においをかぐ |
+| bavu | 食べる |
+| bevu | 抱きしめる |
+| beve | 手を振る |
+| bevi | 持つ、支える |
+| bevo | 指さす |
+| beva | 飛ぶ |
+| biva | 震える |
+| bive | 座る |
+| bivi | 動く |
+| bivo | 横になる |
+| bivu | 呼吸する |
+| bova | 走る |
+| bovu | ひざまずく |
+| bovi | 歩く |
+| bove | 跳ぶ |
+| bovo | 散歩する |
+| buva | 蹴る |
+| buve | 寄りかかる |
+| buvi | 踏む、一歩 |
+| basavi | うなずく |
+| basiva | じっと見つめる |
+| basivu | のぞく、こっそり見る |
+| bedeva | ずきずきする、脈打つ |
+| puziva | 息を切らす、あえぐ |
+| buha | ごくごく飲む |
+| buhi | 飲む |
+| buhu | 少しずつ飲む、一口 |
+| besuvi | かゆいところをかく |
+| bovevo | はずむ |
+| bahi | せきをする |
+| baha | くしゃみをする |
+| bahe | 大笑いする |
+| baho | あくびをする |
+| bahu | ため息をつく |
+| gruvi | ひく、すりつぶす |
+| gruvidu | すり鉢 |
+| bevari | つばめ |
+| beha | 叫ぶ |
+| behe | 口笛を吹く |
+| beho | うめく |
+| behu | ぶつぶつ言う |
+| onevi | 折る、曲げる |
+| pretivi | しびれる、ちくちくする |
+| biha | かむ |
+| bihe | そしゃくする |
+| bihi | 飲み込む |
+| biho | 吸う |
+| bihu | なめる |
+| boha | ひっかく |
+| bohe | つねる |
+| bohi | こする |
+| bohu | くすぐる |
+| gruvidi | 水車小屋、製粉所 |
+| baziva | 出金、引き出し |
+| bovera | カンガルー |
+| bevare | かもめ |
+| bavibi | 観察者、見物人 |
+
+## 訪問の動作
+
+| 単語 | 日本語 |
+|---|---|
+| lote | 泊まる、滞在する |
+| lotu | 立ち寄る |
+| loti | 訪ねる |
+| lota | 泊める、もてなす |
+
+## 動作：人と
+
+| 単語 | 日本語 |
+|---|---|
+| lepu | 裏切る |
+| homi | 告発する、責める |
+
+## 動作：困りごとと
+
+| 単語 | 日本語 |
+|---|---|
+| tavo | 解決する |
+| hora | 訂正する、直す |
+
+## 動作：体で
+
+| 単語 | 日本語 |
+|---|---|
+| misu | 苦しむ |
+
+## 動作：顔で
+
+| 単語 | 日本語 |
+|---|---|
+| mare | ほほえむ |
+
+## 動作：時間と
+
+| 単語 | 日本語 |
+|---|---|
+| toso | 時間がかかる |
+
+## 年齢
+
+| 単語 | 日本語 |
+|---|---|
+| fiti | 年齢 |
+| utefahi | ことわざ、格言 |
+
+## 空気と煙
+
+| 単語 | 日本語 |
+|---|---|
+| puzi | 空気 |
+| puza | 煙 |
+| puzu | 真空 |
+| puze | 蒸気、湯気 |
+
+## 動物
+
+| 単語 | 日本語 |
+|---|---|
+| prada | わし |
+| prade | がちょう |
+| prado | あひる、かも |
+| pradi | 鳥 |
+| pradu | 昆虫 |
+| preda | 牛（雌） |
+| prede | 馬 |
+| predi | 羊 |
+| predo | 豚 |
+| predu | にわとり |
+| prida | ろば |
+| pride | 犬 |
+| pridi | 動物 |
+| prido | 猫 |
+| pridu | ハムスター |
+| proda | わに |
+| prode | へび |
+| prodi | 爬虫類 |
+| prodo | ねずみ |
+| produ | みみず |
+| pruda | くじら |
+| prudi | 魚 |
+| ehuri | からす |
+| prudidi | 水族館、水槽 |
+| prididi | 動物園 |
+| priditu | 動物の子 |
+| pridita | 雌 |
+| pridito | 雄 |
+| predeva | 乗馬 |
+| preduto | おんどり |
+| predeta | 雌馬 |
+| predito | 雄羊 |
+| preputo | 雄やぎ |
+| predetu | 子馬 |
+| predutu | ひよこ |
+| preditu | 子羊 |
+| pradidi | 巣（鳥の） |
+| pridevi | ほえる（犬が） |
+
+## 人工知能
+
+| 単語 | 日本語 |
+|---|---|
+| kata | 超知能 |
+| kate | 言語モデル |
+| kati | 機械学習 |
+| kato | ニューラルネットワーク |
+| katu | パラメーター |
+| keta | プロンプト |
+| keti | 文章生成 |
+| ketu | モデルの出力 |
+| kito | 偏り、バイアス |
+| kitu | ハルシネーション（AIの） |
+| koti | トークン |
+| kuta | 自律システム |
+| kute | AIエージェント |
+| kuti | 自動化 |
+| kuto | バーチャルアシスタント |
+| kutu | 手作業 |
+| kutivi | 自動化する |
+| ketivi | 文章を生成する |
+
+## 衣装と小物
+
+| 単語 | 日本語 |
+|---|---|
+| vexe | 眼鏡 |
+| vaxa | 制服 |
+| vaxe | 衣装 |
+| vaxi | 装い |
+| vaxo | パジャマ |
+| vaxu | ぼろ布、ぞうきん |
+| vexa | 仮面、マスク |
+| vexi | 小物、アクセサリー |
+| vexo | ネクタイ |
+| vilasu | ペンダント |
+
+## 空間の軸
+
+| 単語 | 日本語 |
+|---|---|
+| zani | 高さ |
+| xani | 幅 |
+| yani | 奥行き、深さ |
+| yasi | 前後方向の |
+| zase | 上へ向かう |
+| zaso | 下へ向かう |
+| yapi | 一列に並んだ |
+| xase | 右へ進む |
+| xaso | 左へ進む |
+| yase | 前方へ向かう |
+| yaso | 後ろへ進む |
+| zasi | 縦の、垂直の |
+| xazi | 斜めに傾いた |
+| xasi | 水平の |
+| zapi | 垂直に交わる |
+| xapi | 平行な |
+
+## かばん
+
+| 単語 | 日本語 |
+|---|---|
+| vola | スーツケース |
+| vole | リュックサック |
+| vala | 荷物（旅行の） |
+| vale | かばん、バッグ |
+| vali | 包み、箱 |
+| valo | 買い物袋 |
+| valu | 財布 |
+| volo | ケース、入れ物 |
+| valari | らば |
+| voli | 袋 |
+
+## 存在すること
+
+| 単語 | 日本語 |
+|---|---|
+| praza | 超越 |
+| prazi | 存在者 |
+| prazu | 内在 |
+| preza | 現実態（哲学） |
+| prezi | 生成、なること |
+| prezu | 可能態（哲学） |
+| priza | 本質 |
+| prizi | 実体（哲学） |
+| prizo | 属性 |
+| prizu | 偶有性（哲学） |
+| proza | 絶対 |
+| proze | 絶対的必然 |
+| prozi | 偶然性、偶有 |
+| prozu | 無 |
+| pruza | 一者（万物の一体性） |
+| pruzi | 二元性 |
+| pruzu | 多数性 |
+| prazavi | 超越する |
+
+## ボードゲーム
+
+| 単語 | 日本語 |
+|---|---|
+| gure | 盤（ゲームの） |
+| gura | テレビゲーム |
+| guri | トランプ |
+| guro | パズル |
+| guru | さいころ |
+
+## 体液
+
+| 単語 | 日本語 |
+|---|---|
+| beye | 静脈 |
+| baya | 血 |
+| baye | 涙 |
+| bayi | 体液 |
+| bayo | 汗 |
+| bayu | 唾液、つば |
+| beya | 動脈 |
+| beyi | 血管 |
+| beyu | 毛細血管 |
+| biya | 母乳 |
+| biye | 精液 |
+| biyo | 尿 |
+| biyu | 便 |
+| biyavi | 授乳する |
+| bayuvi | つばを吐く |
+| bayevi | 涙ぐむ |
+| bayaru | だに |
+
+## 体
+
+| 単語 | 日本語 |
+|---|---|
+| basa | 頭 |
+| base | 耳 |
+| basi | 目 |
+| baso | 鼻 |
+| basu | 口 |
+| bevasi | 翼、羽 |
+| bese | 腕 |
+| beso | 手 |
+| besu | 指 |
+| bise | 胸 |
+| bifi | 背中 |
+| bisi | 体 |
+| biso | 腹 |
+| bose | 脚 |
+| bosi | ひざ |
+| bifisi | しっぽ |
+| boso | 足（足首から先） |
+| bosu | 足の指 |
+| bisa | 首 |
+| basusa | くちびる |
+| besa | 肩 |
+| besesu | 手首 |
+| bisisa | 皮、革 |
+| besi | ひじ |
+| besusi | 爪 |
+| bosodi | 足あと |
+| bosa | 腰（ヒップ） |
+| bosedi | 足首 |
+| bososu | かかと |
+| besuse | 親指 |
+| bifisa | こぶ（背中の） |
+| besusu | 小指 |
+| besuso | 薬指 |
+| bisu | ウエスト |
+| bosesa | 太もも |
+| bosose | 足の裏 |
+| bifa | うなじ |
+| basisa | 望遠鏡 |
+| besosu | こぶし |
+| basisu | レンズ |
+| besosi | ラケット |
+| basaru | しらみ |
+| besusa | かぎ爪 |
+| basasa | 角（つの） |
+| basuse | くちばし |
+| basosi | 鼻先（動物の） |
+| bisiso | うろこ |
+| bevasisu | ひれ |
+| bifo | 腰（後ろ側） |
+| bifu | お尻 |
+
+## 体の毛
+
+| 単語 | 日本語 |
+|---|---|
+| baxa | 髪 |
+| baxi | 体毛、羽毛 |
+| baxu | あごひげ |
+| bexa | 縮れ毛の |
+| bexe | 巻き毛の |
+| bexo | 波状の |
+| buxa | お団子（髪型） |
+| buxe | 三つ編み |
+| buxo | 前髪 |
+| buxu | はげ |
+| baxo | 口ひげ |
+| baxe | まつげ |
+
+## 体：外から内へ
+
+| 単語 | 日本語 |
+|---|---|
+| buya | 皮膚 |
+| buyu | 骨 |
+| buyo | 神経 |
+| buyi | 筋肉 |
+| buye | 脂肪 |
+
+## きずな
+
+| 単語 | 日本語 |
+|---|---|
+| lama | 友愛、兄弟愛 |
+| lumo | 助け |
+| lami | つながり、関係 |
+| lema | 支え、支援 |
+| lemi | 交流、やりとり |
+| lemu | ボイコット |
+| lima | 尊敬、敬意 |
+| lime | 思いやり、配慮 |
+| limi | 態度 |
+| limu | 屈辱 |
+| loma | キス |
+| lome | 愛情、優しさ |
+| lomi | 接触 |
+| lomo | つつくこと |
+| lomu | 平手打ち |
+| luma | 許し |
+| lume | 和解 |
+| limevi | 考慮する |
+| lemivi | 交流する、やりとりする |
+| lomavi | キスする |
+| lumi | 共感 |
+
+## 骨と筋肉
+
+| 単語 | 日本語 |
+|---|---|
+| buyusa | 骨格、骸骨 |
+
+## 法律の分野
+
+| 単語 | 日本語 |
+|---|---|
+| haga | 憲法（分野） |
+| hage | 行政法 |
+| hagi | 法の分野 |
+| hago | 商法、会社法 |
+| hagu | 民法 |
+| hega | 刑法 |
+| hege | 税法 |
+| hegi | 労働法 |
+| hego | 消費者法 |
+| hegu | 家族法 |
+| hogi | 法学 |
+
+## ブランドと名前
+
+| 単語 | 日本語 |
+|---|---|
+| kafa | 紋章 |
+| kafe | ロゴ |
+| kafi | 商標、ブランド |
+| kafo | 略語（頭文字） |
+| kefa | 名字 |
+| kefi | あだ名 |
+
+## 建築材料：接着剤と塗料
+
+| 単語 | 日本語 |
+|---|---|
+| pevi | 接着剤、のり |
+| pava | コンクリート |
+| pave | れんが |
+| pavo | 瓦 |
+| peva | ろう、ワックス |
+| pevu | ニス |
+| peve | 樹脂 |
+| pavu | タイル |
+| pevo | 絵の具、ペンキ、インク |
+| pavi | 陶磁器、セラミック |
+
+## 建築材料
+
+| 単語 | 日本語 |
+|---|---|
+| panusi | セメント |
+| padusi | ガラス |
+| pemisi | 石こう |
+| pavisi | 磁器 |
+
+## カレンダー
+
+| 単語 | 日本語 |
+|---|---|
+| tenu ono | 金曜日 |
+| tene uno | 一月 |
+| tene uni | 二月 |
+| tene une | 三月 |
+| tene una | 四月 |
+| tene ono | 五月 |
+| tene anu | 六月 |
+| tene enu | 七月 |
+| tene inu | 八月 |
+| tene onu | 九月 |
+| tene duno | 十月 |
+| tene duno uno | 十一月 |
+| tene duno uni | 十二月 |
+| tenu uno | 月曜日 |
+| tenu uni | 火曜日 |
+| tenu une | 水曜日 |
+| tenu una | 木曜日 |
+| tenu anu | 土曜日 |
+| tenu enu | 日曜日 |
+
+## 車の部品
+
+| 単語 | 日本語 |
+|---|---|
+| veto | ハンドル |
+| vata | ボンネット |
+| vate | フロントガラス |
+| vati | 車体 |
+| vatu | トランク（車の） |
+| veta | ヘッドライト |
+| vete | ウインカー |
+| veti | ダッシュボード |
+| vetu | クラクション |
+
+## キャリア
+
+| 単語 | 日本語 |
+|---|---|
+| lava | 経歴、キャリア |
+| lave | 昇進 |
+| lavi | 職、雇用 |
+| lavo | 臨時の仕事 |
+| lavu | 失業 |
+| leva | 提携 |
+| leve | 投資 |
+| levi | 取引、ビジネス |
+| levo | 提案 |
+| levu | 決裂、破局 |
+| levivi | 交渉する |
+| levovi | 提案する |
+
+## お祝い
+
+| 単語 | 日本語 |
+|---|---|
+| laga | クリスマス |
+| lage | 正月、新年 |
+| lagi | 祝祭日の行事 |
+| lago | 復活祭 |
+| lagu | 死者の日 |
+| lega | 洗礼 |
+| lege | 卒業式 |
+| legi | 式、儀式 |
+| lego | 別れの会 |
+| legu | 葬式 |
+| lige | 休暇、休み |
+| ligi | 祝日 |
+| loga | おめでとう |
+| logi | あいさつ |
+| logu | お悔やみ |
+
+## アクシデントと偶然
+
+| 単語 | 日本語 |
+|---|---|
+| tihi | 回、～度 |
+| tahe | 出来事 |
+| taha | 運命 |
+| tahi | 事情、状況 |
+| taho | 偶然の一致 |
+| tahu | 偶然 |
+| tehi | 現象 |
+
+## チェス
+
+| 単語 | 日本語 |
+|---|---|
+| gimihi | チェス |
+| gala | コンビネーション（チェス） |
+| gale | フォーク（チェス） |
+| gali | 戦術 |
+| galo | 串刺し（チェス） |
+| galu | ピン（チェス） |
+| gela | 駒を取ること |
+| gele | 得な交換（チェス） |
+| geli | 駒の交換 |
+| gelo | ギャンビット |
+| gelu | 捨て駒 |
+| gila | 勝ちの局面 |
+| gile | 優勢の局面 |
+| gili | 互角の局面 |
+| gilo | 劣勢の局面 |
+| gilu | 負けの局面 |
+| gola | 妙手（チェス） |
+| gole | 好手（チェス） |
+| golo | 疑問手（チェス） |
+| golu | 大悪手（チェス） |
+| gula | パスポーン |
+| guli | ポーンの形 |
+| gulo | 重なったポーン |
+| gulu | 孤立ポーン |
+| gelavi | 駒を取る |
+| gelivi | 駒を交換する |
+| geluvi | 犠牲にする、捨て駒をする |
+| galuvi | ピンする（チェス） |
+| galevi | フォークをかける（チェス） |
+| gimihibi | チェスをする人、棋士 |
+| goli | 手（チェスの） |
+| gule | ポーンの昇格 |
+| gulevi | ポーンを昇格させる |
+
+## チェス盤
+
+| 単語 | 日本語 |
+|---|---|
+| xada | ファイル、縦の列（チェス） |
+| xadi | マス（盤の） |
+| xadu | ランク、横の列（チェス） |
+| xeda | ポーンの二マス前進 |
+| xedi | アンパッサン |
+| xedu | ポーンの一マス前進 |
+| xedavi | 二マス進む |
+| xedivi | アンパッサンで取る |
+
+## 街
+
+| 単語 | 日本語 |
+|---|---|
+| daba | 世界 |
+| dabe | 大陸 |
+| dabi | 領土 |
+| dabu | 島 |
+| deba | 国 |
+| debi | 州、国家 |
+| diba | 首都 |
+| dibi | 町、都市 |
+| doba | 公園 |
+| dibu | 地区、近所 |
+| dobo | 広場 |
+| dibo | 町（小さめの） |
+| edadi | 歩道 |
+| epodu | 小道、山道 |
+| ohidi | 中庭 |
+| ohida | 競技場、遊び場 |
+| iflidi | 老人ホーム、養護施設 |
+| okadi | 迷路 |
+| arudi | 泉、噴水 |
+| eposi | 橋 |
+| odudi | 集合場所 |
+| kavidi | 博物館、美術館 |
+| videdi | 車庫、ガレージ |
+| izesi | エレベーター |
+| epoda | トンネル |
+| irodi | 診療所 |
+| kavidu | ギャラリー、画廊 |
+| kavudi | 舞台 |
+| kavuda | 劇場 |
+| duba | 区画（街区） |
+| dube | 土地、敷地 |
+| dubi | 庭 |
+| dubo | 角（通りの） |
+| dubu | 駐車場所 |
+| dubuvi | 駐車する |
+| dibudu | 貧民街、ファベーラ |
+| dibidu | 郊外 |
+| dabuda | 列島 |
+
+## 分類
+
+| 単語 | 日本語 |
+|---|---|
+| fika | クラス、級 |
+| fike | カテゴリー |
+| fiki | 種類 |
+| fiko | 型、バージョン |
+| fiku | 見本 |
+| fikivi | 分類する |
+
+## 気候
+
+| 単語 | 日本語 |
+|---|---|
+| tada | ハリケーン、台風 |
+| tade | 嵐 |
+| tado | 日照り、干ばつ |
+| tadu | 夏 |
+| teda | 熱波 |
+| tede | 蒸し暑さ |
+| tedu | 春 |
+| tide | 雲 |
+| tidi | 気候、天気 |
+| tido | 晴れた空 |
+| tidu | 季節 |
+| toda | 強風 |
+| tode | 霧 |
+| todo | そよ風 |
+| todu | 秋 |
+| tuda | 吹雪 |
+| tude | 雪 |
+| tudo | 霜 |
+| tudu | 冬 |
+| tudeva | なだれ |
+
+## 衣服
+
+| 単語 | 日本語 |
+|---|---|
+| vaba | ヘルメット |
+| vabi | 帽子 |
+| vabu | えり |
+| vebe | そで |
+| vebi | 手袋 |
+| viba | コート |
+| vibe | シャツ |
+| vibi | 服 |
+| vibu | ベスト |
+| voba | ワンピース、ドレス |
+| vobi | ズボン |
+| vuba | ブーツ |
+| vubi | 靴 |
+| vubu | 靴下 |
+| ofrisu | ちょうネクタイ |
+| velivi | 縫う |
+| vobe | スカート |
+| vibo | エプロン |
+| vubo | サンダル、スリッパ |
+| vube | スニーカー |
+| vabe | 冠、王冠 |
+| vabo | キャップ |
+| veba | マフラー |
+| vebo | ベルト |
+| vobo | 短パン |
+| vobu | 下着 |
+| vubivi | 靴をはく |
+| vibidi | 洋服だんす、クローゼット |
+| vibidu | 試着室 |
+
+## 洗濯物干し
+
+| 単語 | 日本語 |
+|---|---|
+| vixesi | フック、かぎ |
+| vixa | 物干し |
+| vixe | ハンガー |
+| vixavi | つるす、掛ける |
+
+## 色
+
+| 単語 | 日本語 |
+|---|---|
+| safa | 黄色 |
+| safe | オレンジ色 |
+| safi | 赤 |
+| safu | 茶色 |
+| sefa | ライムグリーン |
+| sefe | 明るい緑 |
+| sefi | 緑 |
+| sefu | 深緑 |
+| sifa | 白 |
+| sife | クリーム色 |
+| sifi | 灰色 |
+| sifu | 黒 |
+| sofa | 水色 |
+| sofe | ターコイズ |
+| sofi | 青 |
+| sofo | 藍色 |
+| sofu | 紺色 |
+| sufa | ピンク |
+| sufe | 薄紫 |
+| sufi | 紫 |
+| sufo | マゼンタ |
+| sufu | ワインレッド |
+| safiru | てんとう虫 |
+| sifaru | ジャスミン |
+| sifara | 白鳥 |
+| sufiri | ラベンダー |
+| sifari | ひな菊、デイジー |
+| safabi | 金髪の |
+| safebi | 赤毛の |
+| sifibi | 白髪の |
+| saferi | さけ、サーモン |
+| safara | イペー（花木） |
+
+## 商業
+
+| 単語 | 日本語 |
+|---|---|
+| name | お金 |
+| nami | 収入 |
+| namo | 紙幣 |
+| namivi | 稼ぐ |
+| nema | 硬貨、通貨 |
+| neme | 商品 |
+| nemi | 販売 |
+| nemu | 販売員 |
+| nima | 経済 |
+| nime | 値段、価格 |
+| nimi | 商売、商業 |
+| nimu | 商人 |
+| nome | 勘定、請求 |
+| nomi | 買い物、購入 |
+| nomu | 客、買い手 |
+| numi | 借金 |
+| nume | お金を借りている |
+| numo | 払う |
+| numu | 借り手、債務者 |
+| numivi | 貸す |
+| nama | 給料 |
+| namu | チップ（心づけ） |
+| nimivu | 密輸 |
+| naye | 銀行口座 |
+| namesi | 金庫 |
+| nemiti | 競売、オークション |
+| nimisa | 卸売 |
+| nimisu | 小売 |
+
+## コミュニケーション
+
+| 単語 | 日本語 |
+|---|---|
+| laha | 報道機関、メディア |
+| lahe | チャンネル |
+| lahi | 通信、コミュニケーション |
+| laho | インタビュー |
+| lahu | ことづて |
+| leha | 演説 |
+| lehe | 講演、講義 |
+| lehi | 発表、プレゼン |
+| leho | 広告、お知らせ |
+| lehu | 標語 |
+| liha | 名声 |
+| lihe | 人気 |
+| lihi | 評判 |
+| liho | 批判 |
+| lihu | スキャンダル |
+| loha | 観衆、世間 |
+| lohe | 客席の観客 |
+| lohi | ファン |
+| loho | 聞き手、リスナー |
+| lahivi | 伝える、連絡し合う |
+| lahovi | インタビューする、面接する |
+| lehovi | 発表する、知らせる |
+| lahevi | 放送する、伝送する |
+| lehibi | 司会者 |
+| hakihi | 世論調査 |
+
+## 比較
+
+| 単語 | 日本語 |
+|---|---|
+| file | 類似 |
+| fili | 比較 |
+| filo | 対照、対比 |
+| filu | 矛盾 |
+
+## 競技会
+
+| 単語 | 日本語 |
+|---|---|
+| laxa | 競争、大会 |
+| laxe | 争い |
+| laxi | 公募試験、コンクール |
+| laxo | 抽選 |
+| laxu | 賭け |
+| lexa | 決勝進出者 |
+| lexi | 参加者 |
+| lexo | 棄権者 |
+| luxa | 独占 |
+| luxi | 市場競争 |
+
+## 作曲と構成
+
+| 単語 | 日本語 |
+|---|---|
+| sala | 構成、組成 |
+| sali | 要素 |
+| sela | 接合、つなぎ目 |
+| seli | 混合、混ぜもの |
+| sila | 体積、音量 |
+| sili | 中身、内容 |
+| selivi | 混ぜる |
+| sola | 高分子 |
+| sole | 化合物 |
+| soli | 化学結合 |
+| solo | イオン |
+
+## 物の状態
+
+| 単語 | 日本語 |
+|---|---|
+| fapi | 知られている、有名な |
+| fape | 知っている（人・場所を） |
+
+## 建設
+
+| 単語 | 日本語 |
+|---|---|
+| dido | 管 |
+| dado | 柱 |
+| dide | 雨どい |
+| sidi | アスファルト |
+| dade | スラブ（床板） |
+| dadu | 鉄筋 |
+| deda | 仕上げ工事 |
+| dedi | 外装材 |
+| dedo | しっくい |
+| dedu | モルタル |
+| didi | 配管 |
+| didu | 下水道 |
+| doda | 建設 |
+| dode | 改修、リフォーム |
+| dodi | 工事現場 |
+| dodu | 取り壊し |
+| sida | 砕石 |
+| sidu | 石灰 |
+| dodevi | 改修する |
+| doduvi | 取り壊す |
+| dedivi | 上張りする、外装する |
+| dida | 貯水タンク |
+
+## 工事の道具
+
+| 単語 | 日本語 |
+|---|---|
+| vove | ねじ |
+| veva | つるはし |
+| veve | くわ |
+| vevi | シャベル |
+| vevo | こて |
+| vevu | へら |
+| viva | クレーン |
+| vive | ショベルカー |
+| vivi | 建設機械 |
+| vivo | コンクリートミキサー |
+| vivu | ドリル |
+| vova | 溶接 |
+| vovi | ねじ山 |
+| vovu | 継ぎ手、はめ込み |
+| vuva | 下げ振り |
+| vuvi | 直角定規 |
+| vuvu | 水準器 |
+| vovavi | 溶接する |
+| vovuvi | はめ込む |
+| vovabi | 溶接工 |
+| vovo | ナット |
+
+## 文脈
+
+| 単語 | 日本語 |
+|---|---|
+| laka | 導入、序論 |
+| laki | 文脈 |
+| laku | 結論 |
+| leka | 視点、見方 |
+| leke | 取り組み方 |
+| leki | 側面（物事の） |
+| leko | 焦点 |
+| lakavi | 導入する、紹介する（話題を） |
+
+## 郵便
+
+| 単語 | 日本語 |
+|---|---|
+| fali | 対応する |
+
+## 宇宙
+
+| 単語 | 日本語 |
+|---|---|
+| zaga | ロゴス（理性） |
+| zage | 摂理 |
+| zagi | コスモス（宇宙の秩序） |
+| zagu | 原初の混沌 |
+| zega | 共鳴 |
+| zegi | 振動、周波数 |
+| zegu | 静止 |
+| ziga | 正の極（プラス） |
+| zigi | 極性 |
+| zigu | 負の極（マイナス） |
+| zoga | 満ちること、流れ |
+| zogu | 引くこと、引き潮 |
+| zuga | 大宇宙（マクロコスモス） |
+| zugi | 対応、照応 |
+| zugu | 小宇宙（ミクロコスモス） |
+| zegivi | 振動する |
+
+## 裁判の手続き
+
+| 単語 | 日本語 |
+|---|---|
+| hava | 訴状 |
+| have | 答弁書 |
+| havi | 公判 |
+| havo | 控訴 |
+| havu | 確定判決 |
+| heva | 控訴審判決 |
+| hevi | 司法判断 |
+| hevo | 裁判所命令 |
+| hevu | 差し止め命令 |
+| hiva | 宣誓 |
+| hivi | 証言 |
+| hivu | 偽証 |
+| hova | 故意 |
+| hove | 未必の故意 |
+| hovi | 法的責任 |
+| hovo | 過失 |
+| hovu | 不可抗力 |
+| huva | 請求認容 |
+| huvi | 和解（裁判の） |
+| huvu | 請求棄却 |
+| havovi | 上訴する、控訴する |
+| havevi | 異議を唱える、反論する（法廷で） |
+| hivivi | 証言する、供述する |
+| hivavi | 誓う |
+
+## 犯罪
+
+| 単語 | 日本語 |
+|---|---|
+| haxa | 虐殺 |
+| haxe | 殺人 |
+| haxi | 暴力 |
+| haxo | 攻撃、暴行 |
+| haxu | 脅し |
+| hexa | 誘拐 |
+| hexe | 強盗 |
+| hexi | 犯罪 |
+| hexo | 盗み |
+| hexu | 違反 |
+| hoxa | 犯罪者 |
+| hoxe | 泥棒 |
+| hoxi | 容疑者 |
+| hoxo | 証人 |
+| hoxu | 被害者 |
+| vora | 戦闘 |
+| vore | 攻撃（戦いの） |
+| vori | 戦い、けんか |
+| voro | 退却 |
+| voru | 逃走 |
+| vura | 破壊 |
+| vure | 損害 |
+| vuri | 危険、リスク |
+| vuro | 驚き、びっくりすること |
+| vuru | 警報 |
+| hexevi | 盗む、奪う |
+| haxevi | 殺す |
+| haxuvi | 脅す |
+| vurovi | おどかす、びっくりさせる |
+| vuruvi | 警告する、注意を促す |
+| hoxovi | 目撃する、証人になる |
+| haxebi | 殺人犯 |
+| voribi | 戦う人、闘士 |
+
+## 文化
+
+| 単語 | 日本語 |
+|---|---|
+| kava | 傑作 |
+| kavi | 芸術 |
+| kavo | 作品、絵 |
+| kavu | 芸術家 |
+| kivi | 文化 |
+| kuvi | 技術、テクノロジー |
+| kuvu | 技術者 |
+| vavidu | 道具箱 |
+| kiva | 文化遺産 |
+| kive | 展覧会 |
+| kivo | 民間伝承 |
+| kivu | 手工芸 |
+| kivevi | 展示する |
+
+## 乳製品
+
+| 単語 | 日本語 |
+|---|---|
+| profa | チーズ |
+| profe | バター |
+| profo | 生クリーム |
+| profasu | クリームチーズ |
+| profi | 乳製品 |
+| profu | ヨーグルト |
+| proferi | アボカド |
+
+## 期限
+
+| 単語 | 日本語 |
+|---|---|
+| tasa | 周期、サイクル |
+| tase | 一日の行程、旅程 |
+| tasi | 期間 |
+| taso | 期限 |
+| tesa | カレンダー |
+| tese | 手帳、予定表 |
+| tesi | 時間割、時刻 |
+| teso | 順番、番 |
+| tisa | 初演、初登場 |
+| tise | 始まり、開会 |
+| tisi | 続く長さ |
+| tiso | 閉会、締め |
+| tosi | 速さ |
+| tosu | 遅れ |
+| tisavi | 初公開する |
+| tisevi | 開業する、除幕する |
+
+## 機器
+
+| 単語 | 日本語 |
+|---|---|
+| vika | 電気 |
+| vike | 電池、バッテリー |
+| viki | 機器、装置 |
+| viko | 電気コード |
+| viku | コンセント |
+| voka | アンテナ |
+| voke | ラジオ |
+| voki | テレビ |
+| voko | カメラ |
+| voku | マイク |
+| vaka | 冷蔵庫 |
+| vake | コンロ |
+| vaki | 家電 |
+| vako | 電子レンジ |
+| vaku | ミキサー |
+| veka | 暖房器具 |
+| veki | 扇風機 |
+| veku | エアコン |
+| vuka | プリンター |
+| vuke | モニター |
+| vuki | 周辺機器 |
+| vuko | スピーカー |
+| vuku | ヘッドホン |
+| vukavi | 印刷する |
+| vikobi | 電気工事士 |
+
+## デジタルの世界
+
+| 単語 | 日本語 |
+|---|---|
+| kola | インターネット |
+| kulo | 電話、携帯電話 |
+| kala | オンライン |
+| kali | 接続 |
+| kalu | オフライン |
+| kela | アップロード |
+| keli | 転送 |
+| kelu | ダウンロード |
+| kila | インストール |
+| kile | 更新、アップデート |
+| kili | 設定 |
+| kilu | アンインストール |
+| kole | プラットフォーム |
+| koli | リンク |
+| kule | 録音、録画 |
+| kuli | 音声 |
+| kulevi | 録音する、録画する |
+| kilavi | インストールする |
+| kilevi | 更新する |
+| kulovi | 電話をかける |
+| kelivi | 転送する、移す |
+| kelavi | アップロードする |
+| keluvi | ダウンロードする |
+| kenivi | 添付する |
+
+## 災害
+
+| 単語 | 日本語 |
+|---|---|
+| deyo | 事故 |
+| deya | 救助 |
+| deye | 手当て、救援 |
+| deyi | 緊急事態 |
+| deyu | 災害 |
+| deyavi | 救助する |
+| daya | 地震 |
+| daye | 火事 |
+| dayi | 自然災害 |
+| dayo | 洪水 |
+| dayu | 土砂崩れ |
+| deyidi | 救急外来 |
+
+## 病気
+
+| 単語 | 日本語 |
+|---|---|
+| prara | 心筋梗塞、心臓発作 |
+| prare | 脳卒中 |
+| prari | 慢性疾患 |
+| praro | 高血圧 |
+| prera | 肥満 |
+| prere | 糖尿病 |
+| preri | 代謝 |
+| prero | 栄養不良 |
+| preru | 貧血 |
+| prira | 副鼻腔炎 |
+| prire | 扁桃炎 |
+| priri | 呼吸器の病気 |
+| priro | 気管支炎 |
+| priru | 肺炎 |
+| prora | 骨折 |
+| prore | 脱臼 |
+| prori | けが、損傷 |
+| proro | ねんざ |
+| proru | 筋肉のけいれん |
+| prura | 寄生虫 |
+| prure | 菌類、かび |
+| pruri | 微生物 |
+| pruro | 細菌 |
+| pruru | ウイルス |
+| prorevi | 脱臼する |
+| proravi | 骨を折る |
+
+## 位置の移動
+
+| 単語 | 日本語 |
+|---|---|
+| xava | 前進、進歩 |
+| xavi | 移動 |
+| xavo | 戻り、復帰 |
+| xavu | 後退、撤退 |
+| xeva | 進路、針路 |
+| xevi | 方向 |
+| xiva | 交通、通行 |
+| xivi | 運送、交通手段 |
+| xivu | 車に乗せること、相乗り |
+| xivivi | 運送する、運ぶ（乗り物で） |
+| xevihi | 方位磁針、コンパス |
+| xevu | 矢、矢印 |
+
+## 書類
+
+| 単語 | 日本語 |
+|---|---|
+| kasa | 憲法（文書） |
+| kase | 契約書 |
+| kasi | 文書、書類 |
+| kaso | 手紙 |
+| kasu | 領収書 |
+| kesa | 分析 |
+| kese | 討論 |
+| kesi | 研究、勉強 |
+| keso | コメント |
+| kesu | メモ |
+| kisa | 住所 |
+| kise | 日付 |
+| kisi | 身元、アイデンティティ |
+| kiso | 署名 |
+| kisu | イニシャル |
+| kosa | 翻訳 |
+| kose | 説明 |
+| kosi | 意味 |
+| koso | 要約 |
+| kosu | ヒント、コツ |
+| kesusi | ノート（帳面） |
+| kusa | カタログ、目録 |
+| kuse | 表 |
+| kusi | 記録、登録 |
+| kuso | カード（記録用） |
+| kusu | ラベル |
+| kesevi | 討論する、話し合う |
+| kusivi | 登録する、記録する |
+| kosavi | 翻訳する |
+| kesovi | コメントする |
+| kisovi | 署名する |
+| kisivi | 特定する、身元を確かめる |
+| kosevi | 解釈する |
+| kasodi | 郵便局、郵便 |
+| kesavi | 分析する |
+| kasobi | 郵便配達員 |
+| kesabi | アナリスト、分析する人 |
+| kosabi | 翻訳者、通訳 |
+| kasosi | 切手 |
+
+## 火の通り具合
+
+| 単語 | 日本語 |
+|---|---|
+| proya | 焼きすぎの、煮すぎの |
+| proye | よく火の通った |
+| proyo | 生焼けの |
+| pruya | かりかりした |
+| pruyu | クリーミーな |
+| proyu | 腐った |
+
+## 欲求
+
+| 単語 | 日本語 |
+|---|---|
+| maga | 情熱 |
+| mage | 喜び、快楽 |
+| magi | 欲望 |
+| magu | 好み |
+| mega | 空腹 |
+| mege | のどの渇き |
+| megi | 必要 |
+| megu | 吐き気 |
+| miga | 野心 |
+| mige | 関心、興味 |
+| migi | 意志 |
+| magivi | 望む、欲する |
+| magevi | 味わい楽しむ、好む |
+| megati | 断食 |
+| mago | 魅力、ひかれること |
+| magofi | 同性愛の |
+
+## 長さと拍子
+
+| 単語 | 日本語 |
+|---|---|
+| gaza | 全音符 |
+| gaze | 二分音符 |
+| gazi | 四分音符 |
+| gazo | 八分音符 |
+| gazu | 十六分音符 |
+| geza | 四拍子 |
+| geze | 三拍子 |
+| gezi | 小節 |
+| gezo | 二拍子 |
+| giza | 強拍 |
+| gizi | 拍 |
+| gizo | 裏拍 |
+| gizu | 弱拍 |
+| goza | 楽章 |
+| goze | 部分（楽曲の） |
+| gozi | 楽節 |
+| gozo | フレーズ（音楽） |
+| gozu | 動機（音楽） |
+| guza | トリル |
+| guze | ターン（音楽） |
+| guzi | 装飾音 |
+| guzo | モルデント |
+| guzu | 前打音 |
+| guzivi | 飾りをつける、装飾する |
+| gizisi | メトロノーム |
+| gazaza | 倍全音符 |
+| gazuzu | 三十二分音符 |
+| gazuzuzu | 六十四分音符 |
+
+## 元素
+
+| 単語 | 日本語 |
+|---|---|
+| pilivi | 波立つ、さざ波を立てる |
+| pedivi | 掘る |
+| pilire | 水漏れ、したたる |
+| pugivi | 燃やす、焼ける |
+| pilibi | 配管工 |
+| pilirevi | 漏れる |
+
+## 気持ち
+
+| 単語 | 日本語 |
+|---|---|
+| mera | 希望 |
+| meri | 驚き |
+| mire | 魅惑 |
+| miri | 感動、感情の動き |
+| mero | 恋しさ、なつかしさ |
+| mere | 心配 |
+| meru | 後悔 |
+| alimuri | タイム（ハーブ） |
+| merori | ローズマリー |
+| urimahi | 嘆き |
+| merevi | 心配する |
+| merivi | 驚かせる |
+| mirevi | 魅了する |
+| apizuri | パッションフルーツ |
+| meruvi | 後悔する |
+| urimari | しだれ柳 |
+
+## 存在
+
+| 単語 | 日本語 |
+|---|---|
+| prava | 生存、存在 |
+| pravi | 条件、状態 |
+| pravu | 絶滅 |
+| preva | 進化 |
+| preve | 改善 |
+| previ | 変化、変身 |
+| prevo | 悪化 |
+| prevu | 衰え、腐敗 |
+| priva | 種（生物の） |
+| prive | 品種 |
+| privi | 生き物 |
+| privo | 細胞 |
+| privu | 遺伝子 |
+| previvi | 変える、変身させる |
+| prova | 自然選択 |
+| prove | 適応 |
+| provi | 遺伝 |
+| provo | 突然変異 |
+| provovi | 突然変異する |
+
+## 決まった表現
+
+| 単語 | 日本語 |
+|---|---|
+| gra disi | 豪邸、屋敷 |
+| tuna unu | 真夜中、零時 |
+| bisisa pa dire | 樹皮 |
+| afimu bre kohu | 美しい名前 |
+| uxida vela | 切れた弦 |
+| tudo preli | 霜の花 |
+| afimu bra | 手ざわりのよい |
+| zo dasi | 低い塀 |
+| kre luzu | おばけの出る |
+| pe name | 無料の |
+| pi iki pa obo | 彼らなりに |
+| uno uta uno | 一つずつ |
+| bu ve osu | みんな一緒に |
+| afimu bre | 耳に心地よい |
+| umifa bre | 耳ざわりな |
+| afimu bro | いい香りの |
+| umifa bro | いやなにおいの |
+| afimu bru | おいしい |
+| umifa bru | まずい |
+| tri ka | だれでも |
+| tri ke | 何でも |
+| so ne | 多すぎる、～すぎる |
+| na tina | 毎日 |
+| udi davi | 道に迷う |
+| idu davi | 道を見つける |
+| pa ibi | 自分の、それ自身の |
+| pa obo | 彼ら自身の |
+| emo ogli | ごめんなさい、すみません |
+| ipo da la do | あれこれの間に |
+| pi vimo pa be | 何なりとお申しつけください |
+| pe igo | ゆっくり、急がずに |
+| ka fe | ほかにだれが |
+| ke fe | ほかに何が |
+| afimu kimi | 良識、常識 |
+| ope haki | 話題を変える |
+| ise vibi | 服を脱ぐ |
+| afimu tino | こんにちは（午後） |
+| afitu baya | 若い力（若い血） |
+| mabu ira | チェックメイト、詰み |
+| mabu nimi | キャスリング |
+| adibi domo | 客間 |
+| hu ine | 十分に、足りている |
+| duno tanu | 十年間 |
+| pa ba | 私のもの（文の終わりで） |
+| pa be | あなたのもの（文の終わりで） |
+| pa abo | 私たちのもの（文の終わりで） |
+| na uno | それぞれ、一人ひとり |
+| la hu | ～も～ない |
+| iki da | このように、こうやって |
+| da ke | このこと、それ |
+| do ke | あのこと、あれ |
+| ni efa | いろいろな、さまざまな |
+| pa toni | 現在の、今の |
+| pa daba | 世界的な、国際的な |
+| pa deba | 国の、全国の |
+| pa mabe | 社会の、社会的な |
+| pa biti | 人間の |
+| kre mega | おなかがすいた |
+| kre mege | のどがかわいた |
+| pa diri | 自然の |
+| pa maba | 民衆の、大衆的な |
+| kre meva | 責任感のある |
+| pa lava | 職業の、プロの |
+| pe meva | 無責任な |
+| kre mava | 力のある、強大な |
+| pe mava | 無力な、無防備な |
+| pi ahiru | 実は、本当は |
+| po ahizu | もちろん、確かに |
+| padi vosa | 石の流し台、石の水盤 |
+| gi blu | 正気を失っている |
+| diro pa vodo | マスト、帆柱 |
+| ga pili | 溶ける |
+| ga pali | 凍る |
+| gru pabi | おがくず |
+| gibi pa tude | 雪玉 |
+| daro alisu | 満月 |
+| afimu tine | おはようございます |
+| upe vubi | はだしで |
+| pasa prike | 金色の |
+| prolo vabi | 麦わら帽子 |
+| afimu ade | ようこそ |
+| one tuna | 三十分（半時間） |
+| pa bame | 法律の、合法的な |
+| pe bame | 違法な |
+| si ti | 今すぐ |
+| pa xi | 中央の |
+| pa tanu | 毎年の、年間の |
+| pa tina | 毎日の、日常の |
+| pa mebi | 政治の、政治的な |
+| pa bili | 家族の |
+| pa dili | 地元の、その場所の |
+| pa nimi | 商業の |
+| pa nima | 経済の、経済的な |
+| pa kivi | 文化の |
+| pa dibi | 都市の |
+| pa yidi | 田舎の、農村の |
+| pa dila | 環境の |
+| pa kiyi | 科学の、科学的な |
+| pa kehi | 歴史の、歴史的な |
+| pa beta | 女性の、女性的な |
+| pa beto | 男性の、男性的な |
+| pa liri | 性的な |
+| beta mabu | 女王 |
+| pa lini | 宗教の |
+| moki pa name | 資本主義 |
+| moki pa mabe | 社会主義 |
+| moki pa beta | フェミニズム |
+| lapu pa prive | 人種差別 |
+| vo bame | 法令集、法制 |
+| gra dura | 大洋 |
+| pa name | お金の、金融の |
+| pa vama | 工業の、産業の |
+| pa bisi | 体の、身体的な |
+| pa kimi | 理性的な |
+| pa miri | 感情の、感情的な |
+| pa lezu | 精神的な、霊的な |
+| pa disi | 家の、家庭の |
+| pa eki | 教育の |
+| pa vika | 電気の |
+| pa tenu | 毎週の |
+| pa tene | 毎月の |
+| pa kera | 体系的な |
+| ke vi aipa abu | 私たちしだいのもの |
+| ke vi hu aipa abu | 私たちしだいではないもの |
+| beri pa bede | 心臓の専門医 |
+| beri pa boti | 小児科医 |
+| beri pa basi | 眼科医 |
+| beri pa buya | 皮膚科医 |
+| beri pa kimu | 精神科医 |
+| beri pa buyu | 整形外科医 |
+| beri pa boda | 婦人科医 |
+| beri pa buyo | 神経内科医 |
+| beri pa pridi | 獣医 |
+| bere pa kimu | 心理療法 |
+| abiru pa kimu | 心の健康 |
+| move pa baya | 血圧 |
+| himo pa maba | 陪審裁判 |
+| kusi pa vapi | 被害届 |
+| kasi pa mebu | 委任状 |
+| vo bame pa hega | 刑法典 |
+| vo bame pa hagu | 民法典 |
+| huri pa himi | 捜査・裁判の秘密 |
+| ova ibi | 正当防衛 |
+| nope pa boti | 養育費 |
+| asivu kano | オープンソース |
+| kera pa kona | オペレーティングシステム、OS |
+| dru hera | 仮想現実、VR |
+| hoki pa kaki | プログラミング言語 |
+| zidi uno | 水星 |
+| zidi uni | 金星 |
+| zidi une | 地球 |
+| zidi una | 火星 |
+| zidi ono | 木星 |
+| zidi anu | 土星 |
+| zidi enu | 天王星 |
+| zidi inu | 海王星 |
+| afi vega | ビッグバン |
+| usiba papi | 暗黒物質、ダークマター |
+| usiba sigi | 暗黒エネルギー、ダークエネルギー |
+| afi noki | 素数 |
+| meki pa kiyi | 科学的方法 |
+| kusi pa nati | 取引日誌 |
+| kane pa nati | 自動売買ボット |
+| nuso nema | 通貨ペア |
+| vuri pu aginu | リスクリワード比 |
+| afahu nobe | 政策金利 |
+| ilgo nati | リベンジトレード |
+| gihi sisi | 五線譜 |
+| gaye une | 長三度 |
+| gayo une | 短三度 |
+| gayi ono | 完全五度 |
+| gaya una | 増四度、三全音 |
+| gayi inu | 完全八度 |
+| geya uno | ハ長調 |
+| geyu anu | イ短調 |
+| geha una | 嬰ヘ（ファのシャープ） |
+| gehu enu | 変ロ（シのフラット） |
+| gro gixe | メゾフォルテ |
+| gro gixo | メゾピアノ |
+| xi noki | 中央値 |
+| kle noki | 最頻値（統計） |
+| simi ulifa | 標準偏差 |
+| kuse pa noki | 行列（数学） |
+| fi nihu | 割合、比例した |
+| keri pa une | 比例計算（三の法則） |
+| neku niha | 最小公倍数 |
+| nese pa usu | 周の長さ |
+| oso pa nufi | 関数の極限 |
+| sesi ono | 五角形 |
+| sesi anu | 六角形 |
+| sesi inu | 八角形 |
+| niha une | 三倍 |
+| niha una | 四倍 |
+| uno nihu uni | 二分の一 |
+| nihu une | 三分の一 |
+| uni tene | 二か月間 |
+| une tene | 三か月、四半期 |
+| nuse duno uni | 一ダース |
+| nara asa | 正の無限大 |
+| naru asa | 負の無限大 |
+| mabu haxu | チェック、王手 |
+| mabu iga | ステイルメイト |
+| haxu asu | ディスカバードチェック |
+| me goli | ツークツワンク、強制手 |
+| dali gimi | 中盤（チェス） |
+| ita gimi | 終盤（チェス） |
+| ahilu pa tra Sisilia | シシリアン・ディフェンス（チェス） |
+| ahilu pa tra Franisa | フレンチ・ディフェンス（チェス） |
+| tise pa tra Italia | イタリア定跡 |
+| tise pa tra Esipana | スペイン定跡（ルイ・ロペス） |
+| beta gelo | クイーンズ・ギャンビット |
+| mabu gelo | キングズ・ギャンビット |
+| anisu veme | グランドマスター |
+| xe mabu | キングサイド |
+| xe beta | クイーンサイド |
+| gu pali | 解凍する |
+| hu bimu | 不平等 |
+| ilo gle | 気に入られる、喜ばせる |
+| egi agi | 再開する、再起動する |
+| egi ovu | 建て直す |
+| egi bri | また会う、見直す |
+| izedi aridi | 北東 |
+| izodi aridi | 南東 |
+| izedi iradi | 北西 |
+| izodi iradi | 南西 |
+| ibi amazu | 自己肯定感、自尊心 |
+| egi kro | 再利用する、リサイクル |
+| egi ukri | 再び始める、取りかかり直す |
+| eda epo | 旅して回る |
+| gi odo | 姿を見せる |
+| ilo alitu | 満足させる |
+| ilo afitu | 新しくする、更新する |
+| ilo uriga | 疲れさせる |
+| ve huri | 秘密の |
+| hu ika | 忘れられない |
+| ve mere | 心配している |
+| ve muri | 傷ついた（心が） |
+| ve meru | 後悔している |
+| ve meri | 驚いた |
+| ve mero | 恋しがっている、なつかしい |
+| ve mera | 希望に満ちた |
+| ve maga | 恋している、情熱的な |
+| ve mura | 嫉妬している |
+| ve mure | うらやんでいる |
+| ve miga | 野心的な |
+| ve mige | 興味のある |
+| ve masi | 機嫌のいい |
+| ve muro | がっかりした |
+| ve mesi | 敏感な、繊細な |
+| ve mosi | 緊張した |
+| ve moso | 不安な |
+| ve mizo | 悩んでいる、動揺した |
+| ve mazo | 衝動的な |
+| ve lome | 愛情深い、優しい |
+| ve lope | 思いやりのある |
+| ve tevu | ほっとした |
+| ve vuro | びっくりした、おびえた |
+| ve buko | ストレスのたまった |
+| ve mavu | 従順な |
+| ve mova | 支配的な |
+| ve goka | 才能のある |
+| ve melo | 依存した、頼っている |
+| ve mevi | 規律正しい |
+| ve mevu | 不注意な、だらしない |
+| pe mesi | 無神経な、鈍感な |
+| emu amazu | 甘えんぼうの、愛情に飢えた |
+| ve koma | 創造的な |
+| so ye | オフサイド |
+| prani dire | りんごの木 |
+| preni dire | オレンジの木 |
+| prena dire | バナナの木 |
+| preno dire | レモンの木 |
+| prene dire | 洋なしの木 |
+| prenu dire | ぶどうの木 |
+| proliri dire | いちじくの木 |
+| pranu dire | 桜の木（さくらんぼの） |
+| prano dire | プラムの木 |
+| prina dire | ココやし |
+| prine dire | くるみの木 |
+| proferi dire | アボカドの木 |
+| pronu dire | オリーブの木 |
+| vo prudi | 群れ（魚の） |
+| vo prati | 群れ（虫の） |
+| vo dirari | 群れ（犬・おおかみの） |
+| vo prede | 群れ（家畜の） |
+| ve tide | 曇りの |
+| ve dare | 晴れた、日当たりのよい |
+| deba bili | 国籍 |
+| ve vimu | 忙しい |
+| ve tahu | ランダムな、無作為の |
+| pe take | 思いがけない、予想外の |
+| ve give | 生産的な |
+| ve sepu | 有毒な、毒のある |
+| ve heka | 議論を呼ぶ |
+| ve bori | 苦痛な |
+| ve keri | 厳しい、厳格な |
+| upe disi | 住む家のない |
+| irka novo | 借りる |
+| vidi pa voda | 船旅、クルーズ |
+| novo pa disi | 住宅ローン |
+
+## 家族
+
+| 単語 | 日本語 |
+|---|---|
+| bala | 祖母、おばあさん |
+| bali | 祖父母 |
+| balo | 祖父、おじいさん |
+| bela | お母さん、母 |
+| beli | 親 |
+| belo | お父さん、父 |
+| bila | 姉、妹 |
+| bili | 家族 |
+| bilo | 兄、弟 |
+| bola | 娘 |
+| boli | 子（息子・娘） |
+| bolo | 息子 |
+| bula | 孫娘 |
+| buli | 孫 |
+| bulo | 孫息子 |
+| bena | おば |
+| beni | おじ・おば |
+| beno | おじ |
+| bina | いとこ（女性） |
+| bini | いとこ |
+| bino | いとこ（男性） |
+| bona | めい |
+| boni | おい・めい |
+| bono | おい |
+| bana | 義理の母（しゅうとめ） |
+| bani | 義理の親 |
+| bano | 義理の父（しゅうと） |
+| buna | 息子の妻、嫁 |
+| buni | 子の配偶者 |
+| buno | 娘の夫、婿 |
+| bale | 曽祖母 |
+| balu | 曽祖父 |
+| bele | 継母 |
+| belu | 継父 |
+| bole | 継娘 |
+| bolu | 継息子 |
+| bile | 義理の姉妹 |
+| bilu | 義理の兄弟 |
+| bule | ひ孫（女の子） |
+| bulu | ひ孫（男の子） |
+| bane | 代母 |
+| banu | 代父 |
+| bone | 代娘 |
+| bonu | 代息子 |
+| bilofi | 双子（の一人） |
+
+## 農業と畜産
+
+| 単語 | 日本語 |
+|---|---|
+| prapovi | 釣りをする、魚をとる |
+
+## 感情
+
+| 単語 | 日本語 |
+|---|---|
+| masi | 気分、機嫌 |
+| mesi | 感情、気持ち |
+| misi | 感覚 |
+| miso | 不快、迷惑 |
+| mosi | 緊張 |
+| moso | 不安 |
+| misovi | じゃまをする、不快にする |
+
+## 畑の道具
+
+| 単語 | 日本語 |
+|---|---|
+| vara | すき（農具） |
+| vare | かま（農具） |
+| varo | くま手 |
+| varu | じょうろ |
+| varuvi | 水をやる |
+| varusa | ホース |
+
+## 学問
+
+| 単語 | 日本語 |
+|---|---|
+| kada | 哲学 |
+| kade | 数学 |
+| kadi | 教科 |
+| kado | 物理学 |
+| kadu | 化学 |
+| keda | 心理学 |
+| kede | 医学 |
+| kedi | 生物学 |
+| kedo | 地理 |
+| kedu | 地質学 |
+| kida | 博士課程、博士号 |
+| kide | 修士課程 |
+| kidi | 大学の学部課程 |
+| kido | 高校の課程 |
+| kidu | 小・中学校の課程 |
+| koda | 博士 |
+| kode | 専門家 |
+| kodi | 学生、生徒 |
+| kodo | 初心者 |
+| kodu | 素人 |
+| kadavi | 哲学する |
+
+## 金融
+
+| 単語 | 日本語 |
+|---|---|
+| nava | 財産 |
+| nave | 信用、クレジット |
+| navi | 資源 |
+| navo | 支出 |
+| neva | 税金 |
+| neve | 手数料、料金 |
+| nevi | 費用 |
+| nevo | 割引 |
+| nevu | 免除 |
+| nive | 豊富、豊かさ |
+| nivi | 在庫 |
+| nova | 遺産 |
+| nove | 寄付 |
+| novi | 所有地、財産 |
+| novo | 貸し借り、ローン |
+| novu | 賃貸、レンタル |
+| novevi | 寄付する |
+| novuvi | 賃借りする、賃貸しする |
+| nivu | 無効、空っぽ |
+| navevi | 資金を出す、融資する |
+| nevivi | 代金を請求する |
+
+## 火
+
+| 単語 | 日本語 |
+|---|---|
+| pugi | 火 |
+| pugo | 炭火、燃えさし |
+| pugu | 火花 |
+| puga | たき火 |
+| puge | 炎 |
+
+## 食べ物
+
+| 単語 | 日本語 |
+|---|---|
+| prasa | ケーキ |
+| prase | パン |
+| prasi | 生地、パスタ |
+| prefi | 肉 |
+| prifo | 卵 |
+| prifa | 豆 |
+| prife | 米、ごはん |
+| prisa | ごちそう、宴会 |
+| priso | 果物 |
+| prisi | 食べ物 |
+| prise | おやつ、軽食 |
+| prisu | デザート |
+| prosa | 煮込み |
+| prose | サラダ |
+| prosi | スープ |
+| proso | ソース |
+| prusa | ワイン |
+| pruse | コーヒー |
+| prusi | 飲み物 |
+| pruso | 牛乳 |
+| prusu | お茶 |
+| ubrisi | 砂糖 |
+| prusosi | アイスクリーム |
+| prisohi | 静物画 |
+| prisodi | 果樹園 |
+| prefa | バーベキュー |
+| prefe | ソーセージ |
+| prefo | ハム |
+| prefu | ベーコン |
+| prifi | 麺、マカロニ |
+| prisivi | 食べさせる、養う |
+| prufa | パイ |
+| prufe | プリン |
+| prufi | レシピ |
+| prufo | ジャム |
+| prufu | シロップ |
+| prasivi | 生地をこねる |
+| prusesi | コーヒーメーカー |
+| prifosu | 卵の黄身 |
+| prifosa | 卵の白身 |
+| prisosu | 果物の種（大きな） |
+| prifari | 大豆 |
+| prusovi | 乳をしぼる |
+| prisisu | 飼料、えさ |
+
+## 食べ物の店
+
+| 単語 | 日本語 |
+|---|---|
+| dipubi | 肉屋の人 |
+| dipobi | 菓子職人 |
+
+## 外国の名前
+
+| 単語 | 日本語 |
+|---|---|
+| tra kona | ウィッカ |
+| tra yeruzaleni | エルサレム |
+| tra Poritugali | ポルトガル |
+| tra Europa | ヨーロッパ |
+| tra Amerika | アメリカ |
+| tra Afrika | アフリカ |
+| tra Azia | アジア |
+| tra Xina | 中国 |
+| tra Franisa | フランス |
+| tra Esipana | スペイン |
+| tra Iniglateha | イギリス、イングランド |
+| tra Italia | イタリア |
+| tra Alemana | ドイツ |
+| tra Yapani | 日本 |
+| tra Husia | ロシア |
+| tra Ariyenitina | アルゼンチン |
+| tra Mexiko | メキシコ |
+| tra Kanada | カナダ |
+| tra Inidia | インド |
+| tra Isihaeli | イスラエル |
+| tra Anigola | アンゴラ |
+| tra Mosanibiki | モザンビーク |
+| tra Kuba | キューバ |
+| tra Uruguai | ウルグアイ |
+| tra Paraguai | パラグアイ |
+| tra Peru | ペルー |
+| tra Kolonibia | コロンビア |
+| tra Venezuela | ベネズエラ |
+| tra Bolivia | ボリビア |
+| tra Gresia | ギリシャ |
+| tra Eyito | エジプト |
+| tra Turikia | トルコ |
+| tra Suisa | スイス |
+| tra Holanida | オランダ |
+| tra Ukrania | ウクライナ |
+| tra Ausitralia | オーストラリア |
+| tra Lisiboa | リスボン |
+| tra Lonidresi | ロンドン |
+| tra Parisi | パリ |
+| tra Homa | ローマ |
+| tra Hio | リオデジャネイロ |
+| tra Sani Paulo | サンパウロ |
+| tra Brasili | ブラジル |
+| tra Xile | チリ |
+| tra Heali | レアル（ブラジルの通貨） |
+| tra Dolari | ドル |
+| tra Euro | ユーロ |
+| tra Koreya | 韓国・朝鮮 |
+| tra Iraki | イラク |
+| tra Irana | イラン |
+| tra Siria | シリア |
+| tra Arabia | アラビア |
+| tra Suesia | スウェーデン |
+| tra Nohuega | ノルウェー |
+| tra Beliyika | ベルギー |
+| tra Polonia | ポーランド |
+| tra Huniguria | ハンガリー |
+| tra Ausitria | オーストリア |
+| tra Ekuadoro | エクアドル |
+| tra Vietana | ベトナム |
+| tra Inidonesia | インドネシア |
+| tra Niyeria | ナイジェリア |
+| tra Pakisitana | パキスタン |
+| tra Finilanidia | フィンランド |
+| tra Dinamarka | デンマーク |
+| tra Irilanida | アイルランド |
+| tra Marokosi | モロッコ |
+| tra Palesitina | パレスチナ |
+| tra Tailanidia | タイ |
+
+## 形式と様式
+
+| 単語 | 日本語 |
+|---|---|
+| gata | オペラ |
+| gate | 交響曲 |
+| gati | 楽曲 |
+| gato | ソナタ |
+| gatu | 前奏曲 |
+| geta | ポリフォニー |
+| gete | 対位法 |
+| geti | 音楽の織り方 |
+| geto | ホモフォニー |
+| getu | モノフォニー |
+| gita | 近代音楽 |
+| gite | ロマン派 |
+| giti | 時代様式 |
+| gito | 古典派 |
+| gitu | バロック |
+| gota | 練習曲 |
+| gote | バラード |
+| goti | 小品（音楽） |
+| goto | 夜想曲 |
+| gotu | 子守歌（器楽の） |
+
+## 運と長さ
+
+| 単語 | 日本語 |
+|---|---|
+| taza | 繁栄 |
+| taze | 順調な時期 |
+| tazi | 運勢、巡り合わせ |
+| tazo | つまずき、後退 |
+| tazu | 逆境 |
+| teza | 永劫回帰 |
+| tezi | 持続、永続 |
+| tezo | 無常 |
+| tezu | 有限性 |
+
+## 土台
+
+| 単語 | 日本語 |
+|---|---|
+| kaya | 概念、見当 |
+| kayo | 根拠、基礎 |
+| kayu | 原理、原則 |
+| keya | 全知 |
+| keye | 博識 |
+| keyi | 知ること |
+| keyu | 無知 |
+
+## 服の種類
+
+| 単語 | 日本語 |
+|---|---|
+| viha | ポンチョ |
+| vihe | ジャケット |
+| vihi | 防寒着 |
+| viho | スウェット、トレーナー |
+| vihu | ショール |
+| veha | ブラウス |
+| vehe | Tシャツ |
+| veho | タンクトップ |
+| voha | ブラジャー |
+| voho | 男性用下着 |
+| vohu | ショーツ（女性用下着） |
+| vuha | ワンピース水着 |
+| vuhe | ビキニ |
+| vuhi | 水着 |
+| vuhu | 水泳パンツ |
+| vaha | ニット帽 |
+| vahe | フード |
+| vaho | ハンカチ、スカーフ |
+| vahu | ベール |
+
+## 気体と金属
+
+| 単語 | 日本語 |
+|---|---|
+| saxa | ヘリウム |
+| saxe | 窒素 |
+| saxi | 空気中の気体 |
+| saxo | 二酸化炭素 |
+| saxu | 塩素 |
+| sexa | アルミニウム |
+| sexe | チタン |
+| sexu | ウラン |
+
+## オタクの世界
+
+| 単語 | 日本語 |
+|---|---|
+| seva | アニメ |
+| seve | カートゥーン（西洋アニメ） |
+| sevi | コミック |
+| sevo | 漫画 |
+| sevu | 四コマなどの短い漫画 |
+| siva | コスプレ |
+| sive | ファンアート |
+| sivi | 二次創作、同人 |
+| sivo | 二次創作小説 |
+| sivu | ミーム（ネットの） |
+| luha | オタク |
+| luhe | ギーク |
+| luhi | ファン仲間 |
+| luho | ライトなファン |
+| luhu | 新人、初心者（趣味の） |
+| vera | 弓 |
+| vere | やり |
+| veri | 武器（戦いの） |
+| vero | 剣、刀 |
+| veru | 短剣 |
+| vira | 弓使い |
+| vire | やり使い |
+| viri | 戦士 |
+| viro | 侍、剣士 |
+| viru | 忍者 |
+| kaba | SF |
+| kabe | ハイファンタジー |
+| kabi | フィクション |
+| kabo | ホラー |
+| kabu | 日常系 |
+| alilusi | ぬいぐるみ |
+| pridotu | 子猫 |
+| prigotu | 子うさぎ |
+| safivi | 顔を赤らめる |
+| amizubi | 片思いの相手、気になる人 |
+| iretu | 昼寝 |
+| kebibu | ちびキャラ |
+| kebihi | 声優の演技、吹き替え |
+| kobihi | ネタバレ |
+| luhadi | 同人イベント、コンベンション |
+| lohisi | グッズ（ファン向けの） |
+| baxa pa siva | かつら |
+| kuhisu | 絵文字、スタンプ |
+| prifisa | ラーメン |
+| prifesu | 寿司 |
+| lozebi | 魔法使い |
+| lezuvi | 召喚する、呼び出す（霊を） |
+| lozeri | マナ、魔力 |
+| lozesa | 魔法の杖（長い） |
+| lozedi | ポータル、転移門 |
+| lozetu | 使い魔 |
+| lanehi | 予言 |
+| irobi | 治療師、ヒーラー |
+| gerebi | 吟遊詩人 |
+| kopisa | 巻物 |
+| desuda | ダンジョン、地下牢 |
+| nemasa | 宝物 |
+| atixusi | 戦利品 |
+| vomida | ギルド |
+| voriti | 決闘 |
+| voreva | コンボ、連続技 |
+| sezivi | レベルアップする |
+| gimisa | ゲーム機 |
+| gimisi | アイテム（ゲームの） |
+| gimisu | コントローラー（ゲームの） |
+| kinavu | ラグ、遅延（通信の） |
+| kokisu | グリッチ、一瞬の乱れ |
+| kanebi | サイボーグ |
+| lonabi | エルフ |
+| pasabi | ドワーフ（空想の） |
+| lonuba | オーク（怪物） |
+| lonubu | ゴブリン |
+| lonuri | ゾンビ |
+| lonusu | スライム |
+| pugiri | 不死鳥、フェニックス |
+| kebaba | スーパーヒーロー |
+| ehehe | ははは、笑（ネット用語） |
+| vomu | パーティー（冒険の仲間） |
+| geri pa saki | サウンドトラック |
+| gimi pa kebi | ロールプレイングゲーム、RPG |
+| veme pa gimi | ゲームマスター |
+| kuso pa kebi | キャラクターシート |
+| egi ari | 復活する、生まれ変わる |
+| ve kuri | 伝説の |
+| agasu vore | 会心の一撃、クリティカルヒット |
+| lona prede | ユニコーン |
+| biti pa zada | 宇宙人 |
+| vidi pa tini | 時間旅行、タイムトラベル |
+| efa daba | 異世界 |
+| amizu kebi | 推しキャラ、嫁・旦那（オタク用語） |
+| fa abipu | 親友 |
+| hikibi | 声優 |
+| lonubi | 鬼 |
+| kubebi | 冒険者 |
+
+## 宝石
+
+| 単語 | 日本語 |
+|---|---|
+| payiri | 琥珀 |
+
+## 幾何学
+
+| 単語 | 日本語 |
+|---|---|
+| sesu | 四角、正方形 |
+| sisu | 楕円 |
+| sasa | 球 |
+| sase | 立方体 |
+| sasi | 図形 |
+| saso | ピラミッド、角錐 |
+| sasu | 円錐 |
+| sesa | 長方形 |
+| sesi | 多角形 |
+| seso | 三角形 |
+| sisa | 直線 |
+| sisi | 線 |
+| siso | 曲線 |
+| sosi | 角、角度 |
+| seza | 頂点、最高潮 |
+| sezi | 水準、レベル |
+| siya | 円、円周 |
+| siye | 直径 |
+| siyi | 弧 |
+| siyo | 半径 |
+| siyu | 円の中心 |
+| soya | 四次元 |
+| soye | 三次元空間 |
+| soyi | 次元 |
+| soyo | 平面 |
+| soyu | 点（幾何） |
+| suya | 正三角形 |
+| suyi | 二等辺三角形 |
+| suyu | 不等辺三角形 |
+| susa | 斜辺 |
+| susi | 辺 |
+| suso | 直角をはさむ辺 |
+| susu | 頂点（図形の） |
+| sisiva | ベクトル |
+| sese | ひし形 |
+| sisasi | 定規 |
+| xazidi | スロープ、傾斜路 |
+
+## 政府
+
+| 単語 | 日本語 |
+|---|---|
+| maba | 民、国民 |
+| mabe | 社会 |
+| mabi | 主権 |
+| mabo | 選挙 |
+| mabu | 支配者、王 |
+| meba | 国会、議会 |
+| mebe | 内閣 |
+| mebi | 政治 |
+| mebo | 評議会 |
+| mebu | 代表者 |
+| miba | 帝国 |
+| mibe | 共和国 |
+| mibi | 政府 |
+| mibo | 市役所 |
+| moba | 政党 |
+| mobe | 同盟 |
+| mobi | 協会、組合 |
+| mobo | 労働組合 |
+| mubi | 参加 |
+| mubo | 投票 |
+| mubu | 市民 |
+| eflisa | よろい |
+| mibivi | 統治する |
+| imohi | 免許、許可証 |
+| ovasi | 盾 |
+| irbasi | 武器 |
+| mubovi | 投票する |
+| mebuvi | 代表する |
+| mabovi | 選出する |
+| mubodu | 投票箱 |
+
+## 文法
+
+| 単語 | 日本語 |
+|---|---|
+| hosa | 動詞 |
+| hose | 副詞 |
+| hosi | 文法 |
+| hoso | 形容詞 |
+| hosu | 名詞 |
+
+## 人の集まり
+
+| 単語 | 日本語 |
+|---|---|
+| lada | 連盟 |
+| lade | 財団 |
+| ladi | 団体 |
+| lado | クラブ |
+| ladu | 委員会（組織） |
+| leda | 国民、民族 |
+| lede | 人口 |
+| ledi | 共同体、コミュニティー |
+| ledo | 部族 |
+| lida | 外国人 |
+| lide | 移民 |
+| lidi | 住民 |
+| lidu | その土地生まれの人 |
+| lode | 集団の、共同の |
+| lodi | 市民の、民間の |
+| luda | 所有者 |
+| lude | 借り主 |
+| ludi | 住人 |
+| ludo | 宿泊客 |
+| ludu | 難民 |
+
+## 保護と監督
+
+| 単語 | 日本語 |
+|---|---|
+| laba | 養子縁組 |
+| labe | 後見 |
+| labi | 親権 |
+| labu | 孤児であること |
+| labavi | 養子にする、採用する |
+
+## 髪
+
+| 単語 | 日本語 |
+|---|---|
+| baxasi | ヘアピン、髪どめ |
+| baxadu | 髪の房 |
+| baxase | シャンプー |
+| baxaso | リンス、コンディショナー |
+| baxasa | ドライヤー |
+| baxasu | 染毛剤 |
+
+## できごと
+
+| 単語 | 日本語 |
+|---|---|
+| tevo | 休戦、一休み |
+| tiva | 機会、チャンス |
+| tevu | 安堵 |
+| tive | 変化 |
+| tivi | 状況 |
+| teve | 挑戦、課題 |
+| tivo | 障害、妨げ |
+| tivu | 危機 |
+
+## 和声
+
+| 単語 | 日本語 |
+|---|---|
+| gaya | 増音程 |
+| gaye | 長音程 |
+| gayi | 音程、完全音程 |
+| gayo | 短音程 |
+| gayu | 減音程 |
+| geya | 長調 |
+| geyi | 調（音楽） |
+| geyu | 短調 |
+| giya | 属音 |
+| giyi | 主音 |
+| giyu | 下属音 |
+| goya | 九の和音 |
+| goye | 七の和音 |
+| goyi | 和音 |
+| goyo | 三和音 |
+| goyu | 二音の和音 |
+| guya | 完全終止 |
+| guye | 変終止 |
+| guyi | 終止形 |
+| guyo | 半終止 |
+| guyu | 偽終止 |
+| geyivi | 転調する |
+| giye | 中音 |
+| giyo | 下中音 |
+| gayaya | 重増音程 |
+| gayuyu | 重減音程 |
+
+## 収穫
+
+| 単語 | 日本語 |
+|---|---|
+| prana | すいか |
+| prane | マンゴー |
+| prani | りんご |
+| prano | プラム、すもも |
+| pranu | さくらんぼ |
+| prena | バナナ |
+| prene | 洋なし |
+| preni | オレンジ |
+| preno | レモン、ライム |
+| prenu | ぶどう |
+| prina | ココナッツ |
+| prine | くるみ、ナッツ |
+| prini | 穀物、粒 |
+| prino | とうもろこし |
+| prinu | 小麦 |
+| prona | かぼちゃ |
+| prone | トマト |
+| proni | 葉物野菜 |
+| prono | とうがらし、こしょう |
+| pronu | オリーブ |
+| pruna | キャッサバ |
+| prune | じゃがいも |
+| pruni | にんじん |
+| pruno | 玉ねぎ |
+| prunu | にんにく |
+| pronusi | オリーブオイル |
+| pronaru | ズッキーニ |
+| prinire | オート麦 |
+| priniro | 大麦 |
+| prenudi | ぶどう園 |
+| prinosu | ポップコーン |
+
+## 健康
+
+| 単語 | 日本語 |
+|---|---|
+| iroda | 病院 |
+| bara | 不死 |
+| baru | 失神 |
+| bera | 完治 |
+| bere | 治療 |
+| beri | 医者 |
+| bero | 薬 |
+| beru | ワクチン |
+| bore | 感染症 |
+| bori | 痛み |
+| borivi | 痛む、痛い |
+| boro | 熱（病気の） |
+| boru | 風邪、インフルエンザ |
+| bura | 傷、けが |
+| bure | 手術 |
+| buri | 症状 |
+| buro | 傷あと |
+| burevi | 手術する |
+| berovi | 薬を与える |
+| beruvi | 予防接種をする |
+| berevi | 治療する |
+| borevi | 感染させる |
+| baruvi | 気を失う |
+| berebi | 患者 |
+| uvirari | はげわし |
+
+## 医療機器
+
+| 単語 | 日本語 |
+|---|---|
+| vaya | メス（手術の） |
+| vaye | 注射器 |
+| vayi | 医療器具 |
+| vayo | カテーテル |
+| vayu | 体温計、温度計 |
+| veya | 担架 |
+| veye | 車いす |
+| veyo | 松葉づえ |
+| veyu | つえ |
+
+## ホルモン
+
+| 単語 | 日本語 |
+|---|---|
+| yura | アドレナリン |
+| yure | ドーパミン |
+| yuri | ホルモン |
+| yuro | セロトニン |
+| yuru | メラトニン |
+
+## 家
+
+| 単語 | 日本語 |
+|---|---|
+| desa | 塔 |
+| dasa | 屋根 |
+| dese | 屋根裏 |
+| dase | 天井 |
+| deso | 中二階 |
+| dusa | 廊下 |
+| desi | 階（建物の） |
+| dasi | 壁 |
+| duso | 窓 |
+| disa | 建物、ビル |
+| dosi | テーブル、机 |
+| disi | 家 |
+| duse | 階段 |
+| dusi | ドア |
+| dose | ソファ |
+| dosa | ベッド |
+| iresi | ハンモック |
+| doso | いす |
+| dosu | スツール、ベンチ |
+| dasuse | じゅうたん |
+| desu | 地下室 |
+| dasu | 床、地面 |
+| dusu | 段（階段の） |
+| uklisi | ランプ、電球、懐中電灯 |
+| uklisa | シャンデリア |
+| uklisu | ろうそく |
+| iredi | 寝室（共同の）、寮 |
+| dasasu | 軒 |
+| isisi | 格子、鉄柵 |
+| dusosa | ステンドグラス |
+| usasi | 南京錠 |
+| usasu | 掛け金 |
+| usasa | かんぬき |
+| asidi | 入口（場所） |
+| isadi | 出口 |
+| dusidi | 玄関先、ベランダ（一階の） |
+| prisidi | 台所 |
+| esisa | カーテン |
+| uklisudi | 燭台、壁つけ照明 |
+| eflisi | 手すり、欄干 |
+| uvedi | 居間、リビング |
+| erusi | オーブン |
+| eruda | 暖炉 |
+| okidi | 図書館 |
+| vavidi | 物置、倉庫 |
+| uvidu | ひび、割れ目 |
+| asusu | 弁、バルブ |
+| prisidu | 食料庫 |
+| asusi | ドアノブ |
+| puzadi | 煙突 |
+| dosasi | 毛布 |
+| dosasu | 枕 |
+| visadi | 機関室 |
+| dasusi | ほうき |
+| dasuvi | ほうきで掃く |
+| dusisa | 門 |
+| duside | 戸口、敷居 |
+| dasudi | 床材、床 |
+| disisi | 家具 |
+| dusisu | ちょうつがい |
+| dusidu | バルコニー |
+| dusesa | 大階段 |
+| dusoso | 天窓 |
+| duseso | らせん階段 |
+| disiru | かたつむり |
+| dusedi | 足場（工事の） |
+| dosisi | ナプキン |
+| dosase | シーツ |
+| dososu | 鞍 |
+| dosasa | マットレス |
+| dososa | 王座 |
+| disiri | すずめ |
+| dasiru | やもり |
+| potosi | 灰皿 |
+| sikisa | 額縁 |
+
+## 住まい
+
+| 単語 | 日本語 |
+|---|---|
+| domo | 部屋 |
+| dema | ホテル |
+| dama | 宮殿 |
+| dame | 城 |
+| dami | 住まい |
+| damo | アパート、マンション |
+| damu | 小屋 |
+| doma | 広間 |
+| domi | 室、部屋全般 |
+| domu | 浴室、トイレ |
+| damosi | 集合住宅、マンション（管理組合のある） |
+| deme | 宿屋、旅館 |
+| demi | 宿泊 |
+| demo | 避難所 |
+| demu | あばら屋 |
+
+## 人のようす
+
+| 単語 | 日本語 |
+|---|---|
+| ufibavi | やせる |
+
+## 湿り気
+
+| 単語 | 日本語 |
+|---|---|
+| uyilara | らくだ |
+| aliyuru | なめくじ |
+
+## 人から受ける痛み
+
+| 単語 | 日本語 |
+|---|---|
+| muru | 孤独 |
+| muri | 心の傷つき |
+| mura | 嫉妬 |
+| mure | うらやみ |
+| muro | 失望 |
+
+## 考え
+
+| 単語 | 日本語 |
+|---|---|
+| kara | 起源 |
+| kare | 原因 |
+| kari | 理由、動機 |
+| karo | 目的 |
+| karu | 帰結 |
+| kera | 仕組み、体系、構造 |
+| kere | モデル、手本 |
+| keri | 規則、ルール |
+| kero | 方法、やり方 |
+| keru | 細部、詳細 |
+| kira | 理論 |
+| kire | 計画、戦略 |
+| kiri | 概念 |
+| kiro | テーマ、話題 |
+| kiru | 仮説 |
+| kora | 優先 |
+| kore | 選択 |
+| kori | 選択肢 |
+| koro | 例外 |
+| kura | 謎、神秘 |
+| kure | なぞなぞ、難問 |
+| kuri | 神話、伝説 |
+| kuro | トリック、仕掛け |
+| karivi | 正当化する、理由を示す |
+| kurahi | 未知数 |
+
+## 映像
+
+| 単語 | 日本語 |
+|---|---|
+| saka | 連続ドラマ、シリーズ |
+| sake | 映画館 |
+| saki | 映画 |
+| saku | 俳優 |
+| seke | 画面 |
+| seki | 動画 |
+| sike | 鏡 |
+| siki | 画像、像 |
+| soki | 絵、イラスト |
+| soko | 絵をかく |
+| soku | イラストレーター |
+| suki | 写真 |
+| suko | 写真をとる |
+| suku | 写真家 |
+| siko | 彫る |
+| siku | 彫刻家 |
+| sako | 撮影する |
+| sakihi | ドキュメンタリー |
+| sakibi | 映画監督 |
+
+## 田舎で
+
+| 単語 | 日本語 |
+|---|---|
+| pridivi | 飼育する |
+| daxa | 農場 |
+| daxi | 農地 |
+| daxo | 小さな農場 |
+| daxu | 畑 |
+| dixa | 牧場 |
+| dixe | 柵（家畜の囲い） |
+| dixo | 豚小屋 |
+| dixu | 鶏小屋 |
+| doxa | サイロ |
+| doxe | 納屋 |
+| daxabi | ガウチョ（南米の牧童） |
+| daxe | 大農園 |
+| dixi | 馬小屋 |
+
+## 材料（料理）
+
+| 単語 | 日本語 |
+|---|---|
+| prafe | 塩 |
+| prafosu | クローブ |
+| prafa | 小麦粉、粉 |
+| prafi | 材料（料理の） |
+| prafo | 調味料、香辛料 |
+| prafu | イースト、ベーキングパウダー |
+| prefavi | 網焼きにする |
+| prafori | 香味野菜、料理用ハーブ |
+
+## 心の動作
+
+| 単語 | 日本語 |
+|---|---|
+| moya | 空想にふける |
+| moyo | 自分の内を見つめる |
+| moyu | トランス状態に入る |
+| moyi | 瞑想する |
+| moye | じっと眺める、観想する |
+
+## 内なる生活
+
+| 単語 | 日本語 |
+|---|---|
+| maza | 自制、自己統御 |
+| maze | 節制 |
+| mazi | 道徳的選択 |
+| mazo | 衝動 |
+| meza | 運命愛 |
+| meze | 受け入れること |
+| mezi | 同意（哲学の） |
+| mezo | あきらめ、諦観 |
+| mezu | 心の反抗 |
+| miza | 不動心 |
+| mizi | 情動 |
+| mizo | 心の乱れ |
+| mizu | 苦悩 |
+| moza | 善 |
+| moze | 望ましいもの（ストア派） |
+| mozi | どちらでもないもの（ストア派） |
+| mozo | 望ましくないもの（ストア派） |
+| mozu | 悪（ストア派） |
+| muza | 逆境の予想（ストア派） |
+| muzi | 今への集中 |
+| muzu | 良心の点検 |
+| mezivi | 同意を与える（心の中で） |
+| mizova | 心を乱す |
+
+## 虫
+
+| 単語 | 日本語 |
+|---|---|
+| prata | とんぼ |
+| prate | ちょう |
+| prati | みつばち |
+| prato | すずめばち |
+| pratu | 蚊 |
+| preta | ばった |
+| prete | 甲虫 |
+| preti | あり |
+| preto | こおろぎ |
+| pretu | のみ（虫） |
+| prita | せみ |
+| prito | はえ |
+| prateri | 蛾 |
+| pratisi | はちの巣（箱） |
+| pretira | ありくい |
+
+## 体の中
+
+| 単語 | 日本語 |
+|---|---|
+| bede | 心臓 |
+| bado | 歯 |
+| bedevi | 鼓動する |
+| bade | 脳 |
+| bada | 頭蓋骨 |
+| badi | 舌 |
+| beda | 肺 |
+| bedi | 肋骨 |
+| bida | 胃 |
+| bide | 肝臓 |
+| bidi | 臓器 |
+| bido | 腎臓 |
+| bidu | 腸 |
+| boda | 子宮 |
+| bodi | 腺 |
+| badu | のど |
+| bedevisi | 聴診器 |
+| bode | 膀胱 |
+
+## 細胞の中
+
+| 単語 | 日本語 |
+|---|---|
+| yara | 細胞膜 |
+| yare | 細胞質 |
+| yari | 細胞小器官 |
+| yaro | 細胞核 |
+| yaru | DNA |
+| yera | ゲノム |
+| yere | 染色体 |
+
+## 楽器
+
+| 単語 | 日本語 |
+|---|---|
+| goge | ピアノ |
+| gori | 楽器 |
+| guga | バイオリン |
+| guge | ビオラ |
+| gugi | 弦楽器 |
+| gugo | チェロ |
+| gugu | コントラバス |
+| gaga | フルート |
+| gage | オーボエ |
+| gagi | 管楽器 |
+| gago | クラリネット |
+| gagu | ファゴット |
+| gega | トランペット |
+| gege | ホルン |
+| gegi | 金管楽器 |
+| gego | トロンボーン |
+| gegu | チューバ |
+| giga | シンバル |
+| gige | スネアドラム |
+| gigi | 打楽器 |
+| gigo | 太鼓、ドラム |
+| gigu | バスドラム |
+| goga | パイプオルガン |
+| gogo | アコーディオン |
+| gogi | 鍵盤楽器 |
+| gogu | チェンバロ |
+| gona | ハープ |
+| gone | アコースティックギター |
+| goni | 弦をはじく楽器 |
+| gonusi | マンドリン |
+| gonu | カヴァキーニョ（小型ギター） |
+| gugabi | バイオリニスト |
+| gonosi | エレキギター |
+| gora | ドラムセット |
+| gore | 電子キーボード |
+| goro | タンバリン |
+| goru | ハーモニカ |
+| gono | ギター |
+
+## 画面と安全
+
+| 単語 | 日本語 |
+|---|---|
+| kaxa | 全画面 |
+| kaxe | ウィンドウ |
+| kaxi | インターフェース |
+| kaxo | メニュー（画面の） |
+| kaxu | アイコン |
+| kexa | ドラッグ |
+| kexi | クリック |
+| kixa | 暗号化 |
+| kixe | ファイアウォール |
+| kixi | 情報セキュリティ |
+| kixo | 脆弱性 |
+| kixu | 不正侵入 |
+| koxa | ランサムウェア攻撃 |
+| koxe | トロイの木馬 |
+| koxi | マルウェア |
+| koxo | ネット詐欺 |
+| koxu | スパム |
+| kuxa | クラウド（データの） |
+| kuxi | 記憶装置 |
+| kuxo | ハードディスク |
+| kuxu | USBメモリー |
+| kexivi | クリックする |
+| kexavi | ドラッグする |
+| kixavi | 暗号化する |
+| kixuvi | 不正に侵入する |
+| kuxivi | 保存する（データを） |
+| kixubi | ハッカー、侵入者 |
+| kaxibi | インターフェースデザイナー |
+
+## 内面性
+
+| 単語 | 日本語 |
+|---|---|
+| maya | 空想にふけること |
+| maye | 観想 |
+| mayi | 瞑想 |
+| mayo | 内省 |
+| mayu | トランス状態 |
+
+## アクセサリー
+
+| 単語 | 日本語 |
+|---|---|
+| vila | 首飾り、ネックレス |
+| vili | 宝石、宝飾品 |
+| vilu | イヤリング |
+| vile | 腕輪、ブレスレット |
+| vilo | 指輪 |
+
+## 宝飾品と宝石
+
+| 単語 | 日本語 |
+|---|---|
+| paya | ダイヤモンド |
+| paye | 真珠 |
+| payi | 水晶、クリスタル |
+| payu | 大理石 |
+| payo | 象牙 |
+
+## 職務
+
+| 単語 | 日本語 |
+|---|---|
+| vafa | 部長、重役 |
+| vafe | 課長、マネージャー |
+| vafi | まとめ役 |
+| vafo | 補佐、助手（事務の） |
+| vafu | 実習生、インターン |
+| vefa | パイロット、操縦士 |
+| vefe | 消防士 |
+| vefi | 係員、店員 |
+| vefo | ウェイター |
+| vefu | 受付、管理人 |
+| vifa | 銀行家 |
+| vife | 実業家 |
+| vifi | 仲介人 |
+| vifu | 露天商 |
+| vofa | 機長 |
+| vofe | 運転手 |
+| vofi | 乗客 |
+| vofu | 密航者 |
+
+## 裁き
+
+| 単語 | 日本語 |
+|---|---|
+| hema | 無罪判決 |
+| heme | 賠償 |
+| hemu | 弁護人 |
+| hima | 最高裁判所 |
+| hime | 判決 |
+| himi | 裁判 |
+| himo | 裁判所 |
+| himu | 判事 |
+| home | 罰金 |
+| homu | 告発者 |
+| huma | 拷問 |
+| hume | 罰 |
+| humo | 刑務所 |
+| himivi | 裁く、判断する |
+| humovi | 逮捕する、閉じ込める |
+| humevi | 罰する |
+| hemavi | 無罪にする |
+| humodu | おり、鳥かご |
+| humosu | 首輪 |
+
+## 台所の動作
+
+| 単語 | 日本語 |
+|---|---|
+| praya | 揚げる、炒める |
+| praye | オーブンで焼く |
+| prayo | 蒸す |
+| prayu | 軽く温める |
+| preya | 押しつぶす |
+| preye | すりおろす |
+| preyi | 刻む |
+| preyo | 薄切りにする |
+| preyu | 皮をむく |
+| priya | 生地を泡立てる |
+| priyi | かき混ぜる |
+| priyo | 味つけする |
+| priyu | ふりかける |
+| prayi | 料理する、煮る |
+| prukivi | 味わう、味見する |
+| prayesi | 焼き型、天板 |
+| priyasi | ハンドミキサー、泡立て器 |
+| preyesi | おろし金 |
+| prayavu | さっと炒める |
+
+## 土地と家畜
+
+| 単語 | 日本語 |
+|---|---|
+| prapa | 農業 |
+| prape | 牧畜 |
+| prapi | 栽培 |
+| prapo | 漁業、釣り |
+| prapu | 狩り |
+| prepa | 雄牛 |
+| prepe | 去勢牛 |
+| prepi | 牛の群れ |
+| prepo | 子牛 |
+| pripi | 収穫量、作物 |
+| prapivi | 栽培する |
+| pripa | 収穫 |
+| pripu | 種まき |
+| pripuvi | 種をまく |
+| prapabi | 農業をする人、耕作者 |
+| prepibi | カウボーイ、牛追い |
+| pripasa | コンバイン（収穫機） |
+| prepisi | 牛ふん、堆肥 |
+| prapiru | 害虫（作物の） |
+| prepu | やぎ |
+| prapibi | 農民、小作農 |
+
+## 景色
+
+| 単語 | 日本語 |
+|---|---|
+| yana | サバンナ |
+| yane | パンパ（草原） |
+| yano | ステップ（草原） |
+| yanu | ツンドラ |
+| yanera | だちょう |
+| yanedi | なだらかな丘 |
+| yaneri | なんべいたげり（鳥） |
+
+## 訴訟
+
+| 単語 | 日本語 |
+|---|---|
+| haya | 起訴 |
+| haye | 捜査 |
+| hayi | 裁判、訴訟 |
+| hayo | 有罪判決 |
+| hayu | 拘留 |
+| heya | テロ |
+| heye | 密売 |
+| heyi | 虐待、乱用 |
+| heyo | 嫌がらせ、ハラスメント |
+| heyu | 侮辱行為 |
+| hayavi | 告発する、通報する |
+| hayovi | 有罪にする |
+| hayivi | 訴える（裁判に） |
+| heyuvi | 気分を害する、侮辱する |
+| huya | 公金横領 |
+| huye | マネーロンダリング |
+| huyi | 金融犯罪 |
+| huyo | わいろ |
+| huyu | 脱税 |
+| hoya | 中傷（犯罪をしたと偽ること） |
+| hoye | 名誉毀損 |
+| hoyi | 名誉に対する罪 |
+| hoyo | 侮辱罪 |
+| huxa | 犯罪組織 |
+| huxi | ギャング |
+| huxu | 共犯者 |
+| huyovi | わいろを渡す |
+| huyuvi | 脱税する |
+| hoyavi | 中傷する、無実の罪を着せる |
+| hoyevi | 名誉を傷つける |
+| heyabi | テロリスト |
+
+## 法的な関係
+
+| 単語 | 日本語 |
+|---|---|
+| hala | 有効（法的な） |
+| hale | 延長（期限の） |
+| hali | 条項 |
+| halo | 契約違反 |
+| halu | 契約の解除 |
+| hela | 権利証（不動産） |
+| hele | 占有 |
+| heli | 法益 |
+| helo | 用益権 |
+| helu | 差し押さえ |
+| hila | 遺言書 |
+| hili | 財産目録 |
+| hilo | 財産の分割 |
+| holi | 賠償金 |
+| haluvi | 契約を解除する |
+| halevi | 期限を延ばす |
+| holivi | 賠償する、補償する |
+| heluvi | 差し押さえる |
+| hilovi | 財産を分ける |
+
+## 余暇
+
+| 単語 | 日本語 |
+|---|---|
+| gama | フェスティバル |
+| game | カーニバル |
+| gami | パーティー、祭り |
+| gamo | 誕生日 |
+| gamu | 乾杯 |
+| gemi | 踊り、ダンス |
+| gemo | 踊る |
+| gemu | 踊り手、ダンサー |
+| gime | 点、ポイント |
+| gimi | ゲーム |
+| gimo | 遊ぶ（ゲームをする） |
+| gimu | プレーヤー、選手 |
+| gomi | お出かけ |
+| gomo | 出かける（遊びに） |
+| gomu | 観光客 |
+| ohihi | 冗談 |
+| gimosi | トランプの札、カード |
+| gima | 試合 |
+| omesi | 特売、セール |
+| gemidi | ナイトクラブ |
+| gamivi | 楽しむ |
+| gema | 舞踏会 |
+| goma | 観光 |
+| gome | 遠足、小旅行 |
+| prabadi | 温泉 |
+| behidi | カラオケ |
+
+## 生命
+
+| 単語 | 日本語 |
+|---|---|
+| bira | 誕生 |
+| bire | 子ども時代 |
+| biri | 命、人生 |
+| birivi | 生きる、暮らす |
+| biro | 青春 |
+| biru | 老年 |
+
+## 製品の一生
+
+| 単語 | 日本語 |
+|---|---|
+| taga | 発売、打ち上げ |
+| tagi | 稼働 |
+| tago | 保守、メンテナンス |
+| tagu | 運用停止 |
+| tega | 革新 |
+| tegi | 製造 |
+| tagavi | 発売する |
+| tagovi | 整備する、手入れする |
+| tegivi | 製造する |
+| tegavi | 革新する |
+
+## 光
+
+| 単語 | 日本語 |
+|---|---|
+| zara | 光 |
+| usibari | きのこ |
+| zaravi | 光る、輝く |
+| zarare | ほたる |
+| ziri | 目に見える |
+| ziro | 隠れた |
+| zarava | 光合成 |
+| usibaru | ゴキブリ |
+
+## 共に暮らす
+
+| 単語 | 日本語 |
+|---|---|
+| lape | 人への接し方 |
+| lapi | 共に暮らすこと |
+| lapo | 偏見 |
+| lapu | 差別 |
+| lepe | 透明性 |
+| lepi | 行い、ふるまい |
+| lepo | 偽善 |
+| lira | 親密さ |
+| lope | 同情、思いやり |
+| lopi | 感受性 |
+| lopo | 冷たさ（心の） |
+| lupa | 解放 |
+| lupo | 抑圧 |
+| lupu | 奴隷状態 |
+| lupavi | 解放する |
+| lapobi | 人種差別主義者、偏見のある人 |
+
+## 生き物の世界
+
+| 単語 | 日本語 |
+|---|---|
+| tera | 生物多様性 |
+| tere | 生態系 |
+| teri | 自然環境 |
+| tero | 汚染、公害 |
+| teru | 森林破壊 |
+| pruva | 界（生物の分類） |
+| pruve | 科（生物の分類） |
+| pruvi | 生物の分類 |
+| pruvo | 属（生物の分類） |
+| pruvu | 亜種 |
+| pruta | 哺乳類 |
+| prute | 鳥類 |
+| pruti | 脊椎動物 |
+| pruto | 両生類 |
+| prutu | 無脊椎動物 |
+| tara | 捕食者 |
+| tare | 雑食動物 |
+| tari | 食物連鎖 |
+| taro | 草食動物 |
+| taru | 分解者 |
+
+## 見た目
+
+| 単語 | 日本語 |
+|---|---|
+| bafi | 顔 |
+| bafu | あご |
+| bafisi | 肖像画 |
+| bafihi | 魅力、愛嬌 |
+| bafa | 額 |
+| bafe | 眉 |
+| bafo | 頬 |
+| bisasi | 鎖骨 |
+| akirudi | 美容院 |
+| bafisu | しわ（顔の） |
+| bafiso | にきび |
+| bafidi | 建物の正面 |
+
+## 婚姻と血筋
+
+| 単語 | 日本語 |
+|---|---|
+| lasa | 既婚の |
+| lase | 婚約者 |
+| lasi | 婚姻状況 |
+| laso | 独身の |
+| lasu | 配偶者を亡くした人 |
+| lesa | 先祖 |
+| lesi | 親戚 |
+| leso | 相続人 |
+| lesu | 子孫 |
+
+## 市場と経済
+
+| 単語 | 日本語 |
+|---|---|
+| noba | インフレ |
+| nobe | 利息、金利 |
+| nobi | 為替レート |
+| nobu | 破産、倒産 |
+| neba | 株、株式 |
+| nebi | 証券取引所 |
+| niba | 輸出 |
+| nibi | 流通、分配 |
+| nibu | 輸入 |
+| nibivi | 配る、分配する |
+| nibavi | 輸出する |
+| nibuvi | 輸入する |
+| naba | 投資家 |
+| nabe | 供給者 |
+| nabi | 消費者 |
+| nabo | 仲介者 |
+| nabu | 債権者 |
+
+## 市場
+
+| 単語 | 日本語 |
+|---|---|
+| nada | 中央銀行 |
+| nade | 投資銀行 |
+| nadi | 金融機関 |
+| nado | 証券会社、ブローカー |
+| nadu | 両替所 |
+| neda | コールオプション |
+| nede | 先物契約 |
+| nedi | 金融派生商品 |
+| nedu | プットオプション |
+| nida | 暗号資産 |
+| nide | 商品（コモディティ） |
+| nidi | 金融資産 |
+| nido | 債券（固定収益） |
+| nidu | 普通預金、貯蓄 |
+| noda | 好況（景気の拡大） |
+| nodi | 景気循環 |
+| nodo | 景気の減速 |
+| nodu | 不況 |
+| nuda | 国内総生産（GDP） |
+| nudi | 経済指標 |
+
+## 数学
+
+| 単語 | 日本語 |
+|---|---|
+| nafa | 微積分、解析 |
+| nafe | 代数 |
+| nafi | 数学の分野 |
+| nafo | 幾何学 |
+| nafu | 算数 |
+| nefa | 公式 |
+| nefe | 方程式 |
+| nefi | 数式 |
+| nefo | 項（式の） |
+| nefu | 数学記号 |
+| nifa | 複素数 |
+| nife | 実数 |
+| nifi | 数の集合 |
+| nifo | 整数 |
+| nifu | 自然数 |
+| nofi | 統計 |
+| nufa | 積分 |
+| nufi | 関数（数学） |
+| nufu | 微分、導関数 |
+
+## 物質そのもの
+
+| 単語 | 日本語 |
+|---|---|
+| papi | 物質、材料 |
+
+## 食事
+
+| 単語 | 日本語 |
+|---|---|
+| presa | 昼食 |
+| prese | 夕食 |
+| presi | 食事 |
+| preso | 朝食 |
+| presu | おつまみ、間食 |
+| presivi | 食事をする |
+| presevi | 夕食をとる |
+| presavi | 昼食をとる |
+| presihi | メニュー、献立 |
+| presasu | 弁当 |
+
+## 尺度
+
+| 単語 | 日本語 |
+|---|---|
+| nasa | 合計、全体 |
+| nase | 大部分、多数 |
+| nasi | 量 |
+| naso | 部分 |
+| nasu | 残り |
+| nese | 長さ |
+| nesi | 大きさ、サイズ |
+| nisa | キロメートル |
+| nise | メートル |
+| nisi | 尺度、測定 |
+| niso | センチメートル |
+| nisu | ミリメートル |
+| nosa | トン |
+| nose | キログラム |
+| nosi | 重さ |
+| noso | グラム |
+| nosu | ミリグラム |
+| nusa | 群衆 |
+| nuse | 一そろい、集まり |
+| nusi | グループ |
+| nuso | ペア、一組 |
+| nusu | 個人 |
+| nosisu | おもり、釣り合いおもり |
+| nisesu | 巻き尺 |
+| nosivi | 重さを量る |
+| nusobi | カップル、夫婦（二人組） |
+| nosisi | ダンベル |
+
+## 空間の測り方
+
+| 単語 | 日本語 |
+|---|---|
+| naza | 立方メートル |
+| nazi | リットル |
+| nazu | ミリリットル |
+| neza | 平方キロメートル |
+| neze | ヘクタール |
+| nezi | 平方メートル |
+| nezu | 平方センチメートル |
+
+## 機械
+
+| 単語 | 日本語 |
+|---|---|
+| voti | エンジン |
+| vita | アクセル |
+| vite | ギア（車の） |
+| viti | 変速機 |
+| vito | クラッチ |
+| vitu | ブレーキ |
+| vota | ピストン |
+| vote | コンロッド |
+| voto | シリンダー |
+| votu | クランクシャフト |
+| vuta | 排気管 |
+| vuti | 冷却装置 |
+| vutu | ラジエーター |
+| vitevi | ギアを変える |
+
+## 医療
+
+| 単語 | 日本語 |
+|---|---|
+| praxa | 移植 |
+| praxe | 帝王切開 |
+| praxi | 医療処置 |
+| praxo | 縫合 |
+| praxu | 包帯、ガーゼ |
+| prexa | 集中治療 |
+| prexe | 入院 |
+| prexi | 医療 |
+| prexo | 安静 |
+| prexu | 退院 |
+| prixa | 注射 |
+| prixe | 点滴、生理食塩水 |
+| prixi | 服用量 |
+| prixo | 錠剤 |
+| prixu | 軟膏 |
+| proxa | 抗生物質 |
+| proxe | 抗炎症薬 |
+| proxi | 有効成分 |
+| proxo | 鎮痛剤 |
+| proxu | 偽薬 |
+| pruxa | MRI検査 |
+| pruxe | CT検査 |
+| pruxi | 画像検査 |
+| pruxo | レントゲン |
+| pruxu | 超音波検査 |
+| prexevi | 入院させる |
+| prixavi | 注射する |
+| praxavi | 移植する（臓器を） |
+| praxovi | 傷を縫う |
+| prexidi | 診察室、医院 |
+| vepivi | 看護する、看護 |
+
+## 医学
+
+| 単語 | 日本語 |
+|---|---|
+| baka | パンデミック、世界的流行 |
+| bake | 流行病 |
+| baki | 集団発生 |
+| bako | 感染 |
+| beke | 健康診断 |
+| beki | 診断 |
+| beko | 処方箋 |
+| bika | 失明 |
+| biki | 障害 |
+| biko | 難聴 |
+| boka | がん |
+| boke | 腫瘍 |
+| boki | 不調、障害（健康） |
+| boko | アレルギー |
+| boku | かゆみ |
+| buke | 心の傷、トラウマ |
+| buki | 心の状態 |
+| buko | ストレス |
+| bekivi | 診断する |
+| bekovi | 処方する |
+
+## 集まり
+
+| 単語 | 日本語 |
+|---|---|
+| hada | 大会、学会 |
+| hade | 講演会、会議 |
+| hadi | 会合、会議 |
+| hado | 委員会 |
+| hadu | 相談、診察の予約 |
+| hida | 首脳会談 |
+| hidi | 会期、セッション |
+| haduvi | 相談する、診察を受ける |
+
+## 旋律と音階
+
+| 単語 | 日本語 |
+|---|---|
+| gefi | リズム |
+| gonihi | 運指、指弾き |
+| gifa | 半音階 |
+| gife | 全音階 |
+| gifi | 音階 |
+| gifo | 五音音階 |
+| gifu | アルペジオ |
+| gofa | 協和音 |
+| gofi | 和声、ハーモニー |
+| gofu | 不協和音 |
+| gufa | 上行する旋律 |
+| gufi | メロディー、旋律 |
+| gufu | 下行する旋律 |
+| gifuvi | アルペジオで弾く |
+| gofivi | 調和させる、和音をつける |
+| gonihivi | 指で弾く（弦を） |
+
+## 金属
+
+| 単語 | 日本語 |
+|---|---|
+| pasi | 金属 |
+| pasa | 金 |
+| pase | 銀 |
+| pasusi | 鋼鉄 |
+| pasosi | 青銅、ブロンズ |
+| paso | 銅 |
+| pasu | 鉄 |
+| pasose | 真ちゅう |
+| pasuso | 鉛 |
+| pasisi | 合金 |
+| pasivi | 採掘する |
+| pasidi | 鉱山 |
+
+## 軍隊
+
+| 単語 | 日本語 |
+|---|---|
+| vaga | 爆弾 |
+| vage | 大砲 |
+| vagi | 兵器 |
+| vago | ピストル、銃 |
+| vagu | 弾薬 |
+| vega | 爆発 |
+| vege | 銃撃、発砲 |
+| vegi | 一撃、打撃 |
+| vego | パンチ |
+| vegu | 押すこと、突き飛ばし |
+| viga | 陸軍 |
+| vige | 部隊 |
+| vigi | 軍人、軍の |
+| vigo | 巡回、パトロール |
+| vigu | 新兵 |
+| vegavi | 爆発する |
+| vegevi | 撃つ、発砲する |
+| voga | 大佐 |
+| voge | 少佐 |
+| vogi | 階級（軍の） |
+| vogo | 中尉 |
+| vogu | 軍曹 |
+| vagasa | ミサイル |
+| vagosu | 引き金 |
+
+## 思考
+
+| 単語 | 日本語 |
+|---|---|
+| kama | 悟り |
+| kami | 理解 |
+| kamo | 理解する、わかる |
+| kemi | 知覚 |
+| kemo | 気づく |
+| kemu | 注意、注目 |
+| kime | 考え、アイデア |
+| kimi | 理性、言い分 |
+| kimo | 考える |
+| kimu | 思考 |
+| komi | 想像力 |
+| komo | 夢を見る |
+| komu | 夢 |
+| kume | 幻想、錯覚 |
+| kumi | 無意識 |
+| kumu | 眠り、眠気 |
+| ogivi | 忍耐、辛抱 |
+| imivi | 決定、決断 |
+| akihi | 記憶、思い出 |
+| migivi | ～したい気分である |
+| akehi | 知識 |
+| komivi | 想像する |
+| kemuvi | 観察する |
+| kema | 直感 |
+| keme | 論理 |
+| koma | 創造力 |
+| kome | 空想 |
+| kimuvi | じっくり考える |
+
+## 天体の動き
+
+| 単語 | 日本語 |
+|---|---|
+| zata | 公転 |
+| zati | 軌道 |
+| zatu | 自転 |
+| zeta | 光年 |
+| zativi | 軌道を回る |
+| zatuva | トルク、回転力 |
+
+## 動き
+
+| 単語 | 日本語 |
+|---|---|
+| ixe | 右へ行く |
+| exi | 右から戻る |
+| ixo | 左へ行く |
+| oxi | 左から戻る |
+| iye | 前へ行く |
+| eyi | 戻る、帰る |
+| iyo | 後ろへ行く |
+| oyi | 後ろから戻る |
+| ize | 上がる、のぼる |
+| ezi | 上から戻る |
+| izo | 下りる、下げる |
+| beza | 飛び立つ |
+| beze | 滑空する |
+| bezi | 漂う、浮かぶ |
+| bezo | 着地する |
+| bezu | 沈む |
+| ozi | 下から戻る |
+| izu | 落ちる、転ぶ |
+| oxe | 左から右へ動く |
+| exo | 右から左へ動く |
+| bizu | 潜る |
+| bizi | 泳ぐ |
+| bize | 水に浮く |
+
+## 合奏と合唱
+
+| 単語 | 日本語 |
+|---|---|
+| gana | オーケストラ |
+| gane | バンド |
+| gani | 合奏団 |
+| gano | 二重奏 |
+| ganu | 独奏、ソロ |
+| gina | ロック（音楽） |
+| gine | サンバ |
+| gini | 音楽のジャンル |
+| gino | ジャズ |
+| ginu | ワルツ |
+| ganuvi | 肥料をやる |
+| ganusi | 肥料 |
+| ganuva | 耕す |
+
+## 音楽をする人
+
+| 単語 | 日本語 |
+|---|---|
+| gari | 音楽家 |
+| gara | 指揮者 |
+| gare | 作曲家 |
+| garo | 歌手 |
+
+## 自然
+
+| 単語 | 日本語 |
+|---|---|
+| pedividi | 井戸 |
+| dara | 宇宙 |
+| dare | 太陽 |
+| dari | 空 |
+| daro | 月（空の） |
+| pugivadi | 火山 |
+| dira | 森 |
+| diri | 自然 |
+| diro | 枝 |
+| ivodu | 花壇 |
+| aridi | 東 |
+| iradi | 西 |
+| izedi | 北 |
+| izodi | 南 |
+| uresu | つらら |
+| dire | 木 |
+| diru | 葉 |
+| dirari | おおかみ |
+| dirara | 狼男 |
+| dareri | セントジョーンズワート |
+| diruro | クローバー |
+| dirihi | 景色 |
+| direbi | ドルイド |
+| dareru | カモミール |
+| utifavi | 腐る |
+| dirovi | 剪定する |
+| darera | ひまわり |
+| durava | 海軍 |
+| durabu | 海賊 |
+| duraba | 提督 |
+| dirare | ジャガー |
+| durera | かば |
+| durara | たこ（動物） |
+| dureri | カピバラ |
+| pabiru | 白あり |
+| diruru | いも虫、毛虫 |
+| durare | ロブスター |
+| durahi | 貝がら |
+| duraru | ひとで |
+| durari | くらげ |
+| diruri | しだ |
+| direri | らん（花） |
+| direra | オーク（かしの木） |
+| pugiva | 溶岩 |
+
+## ネットワーク
+
+| 単語 | 日本語 |
+|---|---|
+| naga | 高速回線 |
+| nagi | データの流れ |
+| nagu | 遅い回線 |
+| nega | 携帯電話の基地局 |
+| negi | ルーター |
+| negu | ブルートゥース |
+
+## 数（かず）
+
+| 単語 | 日本語 |
+|---|---|
+| ana | 十億 |
+| ene | 百万 |
+| ini | 千 |
+| ono | 五 |
+| unu | ゼロ |
+| uno | 一、ひとつの |
+| uni | 二 |
+| une | 三 |
+| una | 四 |
+| anu | 六 |
+| enu | 七 |
+| inu | 八 |
+| onu | 九 |
+| duno | 十 |
+| duni | 二十 |
+| dune | 三十 |
+| duna | 四十 |
+| dono | 五十 |
+| danu | 六十 |
+| denu | 七十 |
+| dinu | 八十 |
+| donu | 九十 |
+| suno | 百 |
+| suni | 二百 |
+| sune | 三百 |
+| suna | 四百 |
+| sono | 五百 |
+| sanu | 六百 |
+| senu | 七百 |
+| sinu | 八百 |
+| sonu | 九百 |
+
+## 数字
+
+| 単語 | 日本語 |
+|---|---|
+| naka | 成長 |
+| nake | 増加 |
+| naki | 変動 |
+| nako | 減少 |
+| naku | 値下がり |
+| neka | 最大 |
+| neki | 平均 |
+| neku | 最小 |
+| niki | 計算 |
+| noka | 千の位 |
+| noke | 百の位 |
+| noki | 数 |
+| noko | 十の位 |
+| noku | 数字（一桁） |
+| nikivi | 計算する |
+| nikisi | 計算機、電卓 |
+| nikihi | 九九の表 |
+
+## 物
+
+| 単語 | 日本語 |
+|---|---|
+| visodi | 錠、鍵穴 |
+| vasa | トランク、大箱 |
+| vase | バケツ |
+| vasi | 箱 |
+| vaso | 瓶、ボトル |
+| vasu | 缶 |
+| vosa | どんぶり、鉢 |
+| vose | 皿 |
+| vosi | カップ |
+| voso | コップ |
+| visa | 機械 |
+| visi | 物、部品 |
+| vise | 金づち |
+| visu | くぎ |
+| vusa | ナイフ |
+| vuse | スプーン |
+| vusi | フォーク |
+| viso | 鍵 |
+| prilidu | 植木鉢 |
+| velasi | 鎖 |
+| opesi | 円、丸い |
+| usosi | はさみ |
+| usosa | 植木ばさみ |
+| ofridi | 結び目 |
+| bitisi | 像、彫像 |
+| udasi | お盆 |
+| irfasi | レバー、ハンドル（回す） |
+| evesa | ぶらんこ |
+| vesi | 鍋 |
+| irtasi | ごみ |
+| opesu | 輪（わ） |
+| vosu | 受け皿 |
+| eflisu | 傘 |
+| izesa | ロケット |
+| erusa | ボイラー、釜 |
+| ifusa | 賞、トロフィー |
+| bevidi | 取っ手、柄 |
+| visosi | キーホルダー |
+| vesu | ティーポット、急須 |
+| veso | やかん |
+| izesabi | 宇宙飛行士 |
+| opesivi | 丸くする、四捨五入する |
+| visuvi | くぎを打つ |
+| vovevi | ねじで締める |
+| vusesa | お玉、ひしゃく |
+| vesiso | こし器 |
+| vesisi | 台所用品 |
+| vesise | ふるい |
+| vesisa | 水切りざる |
+| vesisovi | こす |
+| vesisevi | ふるいにかける |
+| vese | フライパン |
+| velava | 投げ縄で捕まえる |
+| vasuru | いわし |
+| vesa | 大釜 |
+| vusasi | 刃 |
+| vuso | 箸 |
+
+## 役職と領地
+
+| 単語 | 日本語 |
+|---|---|
+| mada | 大統領 |
+| made | 知事 |
+| madi | 公職 |
+| mado | 市長 |
+| madu | 市議会議員 |
+| meda | 上院議員 |
+| mede | 下院議員 |
+| medi | 国会議員 |
+| medo | 候補者 |
+| medu | 有権者 |
+| mida | 皇帝 |
+| mide | 王子、王女 |
+| midi | 貴族 |
+| midu | 召使い |
+| moda | 大使 |
+| mode | 外交官 |
+| modi | 警察署長、代表者 |
+| modo | 使者 |
+| modu | スパイ |
+| muda | 王国 |
+| mude | 県、州 |
+| mudi | 地方 |
+| mudo | 市町村 |
+| mudu | 地区、区域 |
+| mido | 騎士 |
+| modadi | 大使館 |
+
+## 操作
+
+| 単語 | 日本語 |
+|---|---|
+| naha | 指数、べき乗 |
+| nahi | 計算、演算 |
+| nahu | 平方根 |
+| neha | 偶数 |
+| nehu | 奇数 |
+| nihi | 百分率、パーセント |
+| nihu | 分数 |
+| nahavi | 累乗する |
+| nata | 長期トレード |
+| nate | スイングトレード |
+| nati | トレード（売買） |
+| nato | デイトレード |
+| natu | スキャルピング |
+| neta | 買い・売りの注文（開始） |
+| neti | 取引注文 |
+| netu | 決済注文 |
+| nita | 利益確定（目標） |
+| nite | トレーリングストップ |
+| niti | 損益分岐点 |
+| nitu | 損切り（ストップロス） |
+| nota | 成行注文 |
+| note | 逆指値注文 |
+| notu | 指値注文 |
+| nuti | 時間足 |
+| nativi | 売買する、トレードする |
+| natibi | トレーダー |
+| niha | 倍数 |
+| niho | 小数点 |
+
+## 反対語：体と力
+
+| 単語 | 日本語 |
+|---|---|
+| abaru | きわめて健康な |
+| aberu | とても健康な |
+| abiru | 健康な、健康 |
+| aboru | 少し健康な |
+| aburu | ほんのわずかに健康な |
+| uraba | 瀕死の、重い病気の |
+| ureba | とても病気の |
+| uriba | 病気の、病気 |
+| uroba | 少し病気の、体調のすぐれない |
+| uruba | ほんのわずかに病気の |
+| agasu | きわめて強い、全力 |
+| agesu | とても強い、力強さ、たくましい |
+| agisu | 強い、強さ |
+| agosu | 少し強い |
+| agusu | ほんのわずかに強い |
+| usaga | きわめて弱い |
+| usega | とても弱い |
+| usiga | 弱い、弱さ |
+| usoga | 少し弱い |
+| usuga | ほんのわずかに弱い |
+| agaru | きわめてやる気のある |
+| ageru | とてもやる気のある |
+| agiru | やる気のある、元気いっぱいの |
+| agoru | 少しやる気のある |
+| aguru | ほんのわずかにやる気のある |
+| uraga | へとへとの、疲れ切った、極度の疲労 |
+| urega | とても疲れた |
+| uriga | 疲れた |
+| uroga | 少し疲れた |
+| uruga | ほんのわずかに疲れた |
+| giri | スタミナ、息 |
+| abafu | きわめて太った、肥満の |
+| abefu | とても太った、でっぷりした |
+| abifu | 太った |
+| abofu | 少し太った |
+| abufu | ほんのわずかに太った |
+| ufaba | がりがりにやせた |
+| ufeba | とてもやせた |
+| ufiba | やせた（体が） |
+| ufoba | 少しやせた、すらりとした |
+| ufuba | ほんのわずかにやせた |
+| akaru | 最高に美しい、息をのむほどきれいな |
+| akeru | とても美しい、とてもきれいな |
+| akiru | 美しい、きれい |
+| akoru | 少し美しい |
+| akuru | ほんのわずかに美しい |
+| uraka | きわめてみにくい、見るにたえない |
+| ureka | とてもみにくい |
+| urika | みにくい |
+| uroka | 少しみにくい |
+| uruka | ほんのわずかにみにくい |
+| abavu | きわめて速い |
+| abevu | とても速い |
+| abivu | 速い、すばやい |
+| abovu | 少し速い |
+| abuvu | ほんのわずかに速い |
+| uvaba | きわめて遅い、ほとんど止まっている |
+| uveba | とても遅い |
+| uviba | 遅い、のろい |
+| uvoba | 少し遅い |
+| uvuba | ほんのわずかに遅い |
+| abaxu | きわめてしらふの |
+| abexu | とてもしらふの |
+| abixu | しらふの、酔っていない |
+| aboxu | 少ししらふの |
+| abuxu | ほんのわずかにしらふの |
+| uxaba | きわめて酔った |
+| uxeba | とても酔った |
+| uxiba | 酔った、酔い |
+| uxoba | ほろ酔いの、ふらふらする |
+| uxuba | ほんのわずかに酔った |
+| bixi | 感覚の状態 |
+| abadu | きわめて若い |
+| abedu | とても若い |
+| abidu | 若い |
+| abodu | 少し若い |
+| abudu | ほんのわずかに若い |
+| udaba | きわめて年をとった |
+| udeba | とても年をとった |
+| udiba | 年をとった |
+| udoba | 少し年をとった |
+| uduba | ほんのわずかに年をとった |
+| adaru | きわめて能力のある |
+| aderu | とても能力のある |
+| adiru | 能力のある、有能な |
+| adoru | 少し能力のある |
+| aduru | ほんのわずかに能力のある |
+| urada | きわめて能力のない |
+| ureda | とても能力のない |
+| urida | 能力のない、～できない |
+| uroda | 少し能力のない |
+| uruda | ほんのわずかに能力のない |
+| araxu | きわめてよく育っている |
+| arexu | とてもよく育っている |
+| arixu | よく育っている、健やかさ |
+| aroxu | 少しよく育っている |
+| aruxu | ほんのわずかによく育っている |
+| uxara | きわめて苦しんでいる |
+| uxera | とても苦しんでいる |
+| uxira | 苦しんでいる、苦しみ |
+| uxora | 少し苦しんでいる |
+| uxura | ほんのわずかに苦しんでいる |
+
+## 反対語：気持ちと性格
+
+| 単語 | 日本語 |
+|---|---|
+| amaru | 最高に幸せ、有頂天 |
+| ameru | とてもうれしい、晴れやかな |
+| amiru | うれしい、幸せ |
+| amoru | 少しうれしい、ほがらかな |
+| amuru | ほんのわずかにうれしい |
+| urama | きわめて悲しい、絶望的な、絶望 |
+| urema | とても悲しい、ふさぎこんだ、憂うつ |
+| urima | 悲しい、悲しみ |
+| uroma | 少し悲しい、しょんぼりした、もの悲しさ |
+| uruma | ほんのわずかに悲しい |
+| amazu | 最愛の、愛 |
+| amezu | とてもいとしい、大のお気に入りの |
+| amizu | いとしい、好意 |
+| amozu | 少しいとしい |
+| amuzu | ほんのわずかにいとしい |
+| uzama | ひどく嫌われた、憎しみ |
+| uzema | とても嫌われた、軽蔑 |
+| uzima | 嫌われた、嫌悪 |
+| uzoma | 少し嫌われた |
+| uzuma | ほんのわずかに嫌われた |
+| abagu | きわめて落ち着いた、静穏 |
+| abegu | とても落ち着いた、平穏 |
+| abigu | 落ち着いた |
+| abogu | 少し落ち着いた、気の長い |
+| abugu | ほんのわずかに落ち着いた |
+| ugaba | 激怒している、激しい怒り |
+| ugeba | とても怒っている |
+| ugiba | 怒っている、怒り |
+| ugoba | 少し怒っている、いらいらした、いら立ち |
+| uguba | ほんのわずかに怒っている |
+| alamu | きわめて勇敢な、英雄的な、英雄らしさ |
+| alemu | とても勇敢な |
+| alimu | 勇敢な、勇気 |
+| alomu | 少し勇敢な |
+| alumu | ほんのわずかに勇敢な |
+| umala | 恐怖におののいている、恐怖、パニック |
+| umela | とてもこわがっている、臆病な |
+| umila | こわがっている、恐れ |
+| umola | 少しこわがっている、心もとない、気がかり |
+| umula | ほんのわずかにこわがっている、自信のなさ |
+| abamu | きわめて親切な |
+| abemu | とても親切な、面倒見のいい、思いやり |
+| abimu | 親切な、優しい、優しさ |
+| abomu | 少し親切な |
+| abumu | ほんのわずかに親切な |
+| umaba | きわめて意地悪な、残酷な、残酷さ |
+| umeba | とても意地悪な |
+| umiba | 意地悪な、邪悪な |
+| umoba | 少し意地悪な |
+| umuba | ほんのわずかに意地悪な |
+| abanu | きわめて気前のよい |
+| abenu | とても気前のよい |
+| abinu | 気前のよい、気前のよさ |
+| abonu | 少し気前のよい |
+| abunu | ほんのわずかに気前のよい |
+| unaba | きわめて自分勝手な、けちな |
+| uneba | とても自分勝手な |
+| uniba | 自分勝手な、わがまま |
+| unoba | 少し自分勝手な |
+| unuba | ほんのわずかに自分勝手な |
+| agamu | きわめて勤勉な |
+| agemu | とても勤勉な |
+| agimu | 努力家の、勤勉な、努力 |
+| agomu | 少し勤勉な |
+| agumu | ほんのわずかに勤勉な |
+| umaga | きわめて怠け者の |
+| umega | とても怠け者の |
+| umiga | 怠け者の、怠惰 |
+| umoga | 少し怠け者の |
+| umuga | ほんのわずかに怠け者の |
+| akamu | きわめて頭のいい、すばらしく優秀な |
+| akemu | とても頭のいい、かしこい、知恵 |
+| akimu | 頭のいい、知性 |
+| akomu | 少し頭のいい |
+| akumu | ほんのわずかに頭のいい |
+| umaka | きわめてばかな |
+| umeka | とてもばかな |
+| umika | ばかな、愚かさ |
+| umoka | 少しばかな |
+| umuka | ほんのわずかにばかな |
+| ahapu | きわめて正直な、高潔な、誠実な人柄 |
+| ahepu | とても正直な、信頼できる |
+| ahipu | 正直な、正直さ |
+| ahopu | 少し正直な、率直な、率直さ |
+| ahupu | ほんのわずかに正直な |
+| upaha | きわめて不正直な、腐敗した、汚職 |
+| upeha | とても不正直な |
+| upiha | 不正直な、ずるい |
+| upoha | 少し不正直な、にせの、見せかけ |
+| upuha | ほんのわずかに不正直な |
+| adaku | きわめて礼儀正しい |
+| adeku | とても礼儀正しい、物腰の柔らかい、柔らかな物腰 |
+| adiku | 礼儀正しい、礼儀 |
+| adoku | 少し礼儀正しい |
+| aduku | ほんのわずかに礼儀正しい |
+| ukada | きわめて失礼な |
+| ukeda | とても失礼な |
+| ukida | 失礼な、無作法 |
+| ukoda | 少し失礼な |
+| ukuda | ほんのわずかに失礼な |
+| akasu | きわめて控えめな |
+| akesu | とても控えめな |
+| akisu | 控えめな、謙虚な |
+| akosu | 少し控えめな、つつましい |
+| akusu | ほんのわずかに控えめな |
+| usaka | きわめていばった |
+| useka | とてもいばった |
+| usika | いばった、傲慢 |
+| usoka | 少しいばった、うぬぼれた、虚栄心 |
+| usuka | ほんのわずかにいばった |
+| abatu | きわめて社交的な |
+| abetu | とても社交的な |
+| abitu | 社交的な、外向的 |
+| abotu | 少し社交的な、おしゃべりな |
+| abutu | ほんのわずかに社交的な |
+| utaba | きわめて恥ずかしがりの |
+| uteba | とても恥ずかしがりの、内向的な |
+| utiba | 恥ずかしがりの、内気 |
+| utoba | 少し恥ずかしがりの、口数の少ない、控えめで目立たない |
+| utuba | ほんのわずかに恥ずかしがりの |
+| abapu | きわめて親しい |
+| abepu | とても親しみやすい、魅力的な |
+| abipu | 親しい、友だち |
+| abopu | 少し親しい |
+| abupu | ほんのわずかに親しい |
+| upaba | きわめて敵対的な |
+| upeba | とても敵対的な |
+| upiba | 敵の、敵 |
+| upoba | 少し敵対的な |
+| upuba | ほんのわずかに敵対的な |
+| agavu | きわめて決断力のある |
+| agevu | とても決断力のある、頑固な |
+| agivu | 決断力のある |
+| agovu | 少し決断力のある |
+| aguvu | ほんのわずかに決断力のある |
+| uvaga | きわめて優柔不断な |
+| uvega | とても優柔不断な |
+| uviga | 優柔不断な、迷い |
+| uvoga | 少し優柔不断な |
+| uvuga | ほんのわずかに優柔不断な |
+| akalu | きわめて整った |
+| akelu | とても整った |
+| akilu | 整った、整理された |
+| akolu | 少し整った |
+| akulu | ほんのわずかに整った |
+| ulaka | きわめて散らかった |
+| uleka | とても散らかった |
+| ulika | 散らかった、乱雑さ |
+| uloka | 少し散らかった |
+| uluka | ほんのわずかに散らかった |
+| ababu | きわめて正気の |
+| abebu | とても正気の |
+| abibu | 正気の、頭がはっきりした |
+| abobu | 少し正気の、意識のある |
+| abubu | ほんのわずかに正気の |
+| ubaba | きわめて正気でない |
+| ubeba | とても正気でない |
+| ubiba | 正気でない、狂気 |
+| uboba | 少し正気でない、混乱した、混乱 |
+| ububa | ほんのわずかに正気でない |
+| alapu | きわめて忠実な |
+| alepu | とても忠実な、義理堅い、忠誠 |
+| alipu | 忠実な、誠実さ |
+| alopu | 少し忠実な |
+| alupu | ほんのわずかに忠実な |
+| upala | きわめて裏切りの |
+| upela | とても裏切りの |
+| upila | 裏切りの、不誠実さ |
+| upola | 少し裏切りの |
+| upula | ほんのわずかに裏切りの |
+| lipi | 忠誠の度合い |
+| abalu | きわめておもしろい（笑える） |
+| abelu | とてもおもしろい（笑える） |
+| abilu | おもしろい、おかしい |
+| abolu | 少しおもしろい（笑える） |
+| abulu | ほんのわずかにおもしろい（笑える） |
+| ulaba | きわめて真面目な |
+| uleba | とても真面目な |
+| uliba | 真面目な、真剣な |
+| uloba | ふざけた、こっけいな |
+| uluba | ほんのわずかに真面目な |
+| libi | おかしさ、ユーモア |
+| abayu | きわめて感じのよい |
+| abeyu | とても感じのよい |
+| abiyu | 感じのよい |
+| aboyu | 少し感じのよい |
+| abuyu | ほんのわずかに感じのよい |
+| uyaba | きわめて感じの悪い |
+| uyeba | とても感じの悪い |
+| uyiba | 感じの悪い、反感 |
+| uyoba | 少し感じの悪い |
+| uyuba | ほんのわずかに感じの悪い |
+| biyi | 親しさの度合い |
+| amatu | きわめて寛容な |
+| ametu | とても寛容な |
+| amitu | 寛容な、寛容さ |
+| amotu | 少し寛容な |
+| amutu | ほんのわずかに寛容な |
+| utama | 復讐に燃えている、復讐 |
+| utema | とても恨んでいる、苦々しい思い |
+| utima | 恨んでいる、恨み |
+| utoma | 少し恨んでいる |
+| utuma | ほんのわずかに恨んでいる |
+| miti | 人づき合い |
+| aratu | きわめておとなしい |
+| aretu | とてもおとなしい |
+| aritu | おとなしい、人になれた |
+| arotu | 少しおとなしい、飼いならされた |
+| arutu | ほんのわずかにおとなしい |
+| utara | きわめて荒々しい、どう猛な |
+| utera | とても野生の |
+| utira | 野生の、荒々しい |
+| utora | 少し野生の |
+| utura | ほんのわずかに野生の |
+| priti | 性分、性向 |
+| atatu | きわめて成熟した |
+| atetu | とても成熟した |
+| atitu | 成熟した、大人びた |
+| atotu | 少し成熟した |
+| atutu | ほんのわずかに成熟した |
+| utata | きわめて子どもっぽい |
+| uteta | とても子どもっぽい |
+| utita | 子どもっぽい、未熟さ |
+| utota | 少し子どもっぽい |
+| ututa | ほんのわずかに子どもっぽい |
+| titi | 成熟の度合い |
+| akatu | きわめて好奇心の強い |
+| aketu | とても好奇心の強い |
+| akitu | 好奇心の強い、好奇心 |
+| akotu | 少し好奇心の強い |
+| akutu | ほんのわずかに好奇心の強い |
+| utaka | きわめて無関心な |
+| uteka | とても無関心な |
+| utika | 無関心な、無関心 |
+| utoka | 少し無関心な |
+| utuka | ほんのわずかに無関心な |
+| kiti | 好奇心の度合い |
+| amamu | きわめて現実的な |
+| amemu | とても現実的な |
+| amimu | 現実的な |
+| amomu | 少し現実的な |
+| amumu | ほんのわずかに現実的な |
+| umama | きわめて夢見がちな |
+| umema | とても夢見がちな |
+| umima | 夢見がちな、夢想家 |
+| umoma | 少し夢見がちな |
+| umuma | ほんのわずかに夢見がちな |
+| mimi | 考え方 |
+| abaku | きわめて機転のきく、抜け目のない、くせ者 |
+| abeku | とても賢い |
+| abiku | 賢い、機転のきく |
+| aboku | 少し賢い |
+| abuku | ほんのわずかに賢い |
+| ukaba | きわめて世間知らずの |
+| ukeba | とても世間知らずの |
+| ukiba | 世間知らずの、うぶな |
+| ukoba | 少し世間知らずの |
+| ukuba | ほんのわずかに世間知らずの |
+| kibi | 抜け目なさ |
+| akayu | きわめて注意深い |
+| akeyu | とても注意深い |
+| akiyu | 注意深い |
+| akoyu | 少し注意深い |
+| akuyu | ほんのわずかに注意深い |
+| uyaka | きわめてぼんやりした |
+| uyeka | とてもぼんやりした |
+| uyika | ぼんやりした、不注意な |
+| uyoka | 少しぼんやりした |
+| uyuka | ほんのわずかにぼんやりした |
+| yiki | 注意の度合い |
+| alatu | きわめて満足した |
+| aletu | とても満足した |
+| alitu | 満足した、満足 |
+| alotu | 少し満足した |
+| alutu | ほんのわずかに満足した |
+| utala | きわめて不満な |
+| utela | とても不満な |
+| utila | 不満な、不満 |
+| utola | 少し不満な |
+| utula | ほんのわずかに不満な |
+| liti | 満足の度合い |
+| aparu | きわめて楽観的な |
+| aperu | とても楽観的な |
+| apiru | 楽観的な、楽観 |
+| aporu | 少し楽観的な |
+| apuru | ほんのわずかに楽観的な |
+| urapa | きわめて悲観的な |
+| urepa | とても悲観的な |
+| uripa | 悲観的な、悲観 |
+| uropa | 少し悲観的な |
+| urupa | ほんのわずかに悲観的な |
+| piri | 未来の見通し |
+| agayu | きわめて誇らしい |
+| ageyu | とても誇らしい |
+| agiyu | 誇りに思っている、誇り |
+| agoyu | 少し誇らしい |
+| aguyu | ほんのわずかに誇らしい |
+| uyaga | きわめて恥じている |
+| uyega | とても恥じている |
+| uyiga | 恥じている、恥、気まずい |
+| uyoga | 少し恥じている |
+| uyuga | ほんのわずかに恥じている |
+| yigi | 自分への見方 |
+| afaru | きわめて信頼している |
+| aferu | とても信頼している |
+| afiru | 信頼している、自信、信頼 |
+| aforu | 少し信頼している |
+| afuru | ほんのわずかに信頼している |
+| urafa | きわめて疑い深い |
+| urefa | とても疑い深い |
+| urifa | 疑い深い、不信 |
+| urofa | 少し疑い深い |
+| urufa | ほんのわずかに疑い深い |
+| firi | 信頼の度合い |
+| adagu | きわめて感謝している |
+| adegu | とても感謝している |
+| adigu | 感謝している、感謝の気持ち |
+| adogu | 少し感謝している |
+| adugu | ほんのわずかに感謝している |
+| ugada | きわめて恩知らずな |
+| ugeda | とても恩知らずな |
+| ugida | 恩知らずな |
+| ugoda | 少し恩知らずな |
+| uguda | ほんのわずかに恩知らずな |
+| digi | 感謝の度合い |
+| ahaxu | きわめて名誉ある |
+| ahexu | とても名誉ある |
+| ahixu | 名誉ある、名誉 |
+| ahoxu | 少し名誉ある |
+| ahuxu | ほんのわずかに名誉ある |
+| uxaha | きわめて不名誉な |
+| uxeha | とても不名誉な |
+| uxiha | 不名誉な、不名誉 |
+| uxoha | 少し不名誉な |
+| uxuha | ほんのわずかに不名誉な |
+| hixi | 名誉の度合い |
+| abahu | きわめて徳のある |
+| abehu | とても徳のある |
+| abihu | 徳のある、徳 |
+| abohu | 少し徳のある |
+| abuhu | ほんのわずかに徳のある |
+| uhaba | きわめて欠点のある |
+| uheba | とても欠点のある |
+| uhiba | 欠点のある、欠点 |
+| uhoba | 少し欠点のある |
+| uhuba | ほんのわずかに欠点のある |
+| agalu | きわめてわくわくしている |
+| agelu | とてもわくわくしている |
+| agilu | わくわくしている、熱意 |
+| agolu | 少しわくわくしている |
+| agulu | ほんのわずかにわくわくしている |
+| ulaga | きわめて退屈した |
+| ulega | とても退屈した |
+| uliga | 退屈した、飽きた |
+| uloga | 少し退屈した |
+| uluga | ほんのわずかに退屈した |
+| adavu | きわめて管理された |
+| adevu | とても管理された |
+| adivu | 管理された、制御された |
+| adovu | 少し管理された |
+| aduvu | ほんのわずかに管理された |
+| uvada | きわめて抑えのきかない |
+| uveda | とても抑えのきかない |
+| uvida | 抑えのきかない、制御できない |
+| uvoda | 少し抑えのきかない |
+| uvuda | ほんのわずかに抑えのきかない |
+| alanu | きわめて協力的な |
+| alenu | とても協力的な |
+| alinu | 協力的な、協力 |
+| alonu | 少し協力的な |
+| alunu | ほんのわずかに協力的な |
+| unala | きわめて対立する |
+| unela | とても対立する |
+| unila | 対立する、反対 |
+| unola | 少し対立する |
+| unula | ほんのわずかに対立する |
+| alalu | きわめてかわいい |
+| alelu | とてもかわいい |
+| alilu | かわいい、かわいさ |
+| alolu | 少しかわいい |
+| alulu | ほんのわずかにかわいい |
+| ulala | 身の毛もよだつ |
+| ulela | とても不気味な |
+| ulila | ぞっとする、不気味な |
+| ulola | 少しぞっとする |
+| ulula | ほんのわずかにぞっとする |
+
+## 反対語：形と物質
+
+| 単語 | 日本語 |
+|---|---|
+| anasu | きわめて大きい、巨大な |
+| anesu | とても大きい |
+| anisu | 大きい |
+| anosu | 少し大きい |
+| anusu | ほんのわずかに大きい |
+| usana | きわめて小さい、顕微鏡でしか見えない |
+| usena | とても小さい、ちっちゃな |
+| usina | 小さい |
+| usona | 少し小さい |
+| usuna | ほんのわずかに小さい |
+| anazu | きわめて背の高い |
+| anezu | とても背の高い |
+| anizu | 背の高い、高い |
+| anozu | 少し背の高い |
+| anuzu | ほんのわずかに背の高い |
+| uzana | きわめて低い（高さが） |
+| uzena | とても低い（高さが） |
+| uzina | 背の低い、低い（高さが） |
+| uzona | 少し低い（高さが） |
+| uzuna | ほんのわずかに低い（高さが） |
+| anaxu | きわめて幅の広い |
+| anexu | とても幅の広い、ゆったりした |
+| anixu | 幅の広い |
+| anoxu | 少し幅の広い |
+| anuxu | ほんのわずかに幅の広い |
+| uxana | きわめて狭い |
+| uxena | とても狭い、きつい |
+| uxina | 狭い |
+| uxona | 少し狭い |
+| uxuna | ほんのわずかに狭い |
+| anayu | きわめて深い |
+| aneyu | とても深い、奥深い |
+| aniyu | 深い |
+| anoyu | 少し深い |
+| anuyu | ほんのわずかに深い |
+| uyana | きわめて浅い |
+| uyena | とても浅い |
+| uyina | 浅い |
+| uyona | 少し浅い |
+| uyuna | ほんのわずかに浅い |
+| asaxu | きわめて長い |
+| asexu | とても長い |
+| asixu | 長い |
+| asoxu | 少し長い |
+| asuxu | ほんのわずかに長い |
+| uxasa | きわめて短い |
+| uxesa | とても短い |
+| uxisa | 短い（長さが） |
+| uxosa | 少し短い |
+| uxusa | ほんのわずかに短い |
+| asazu | きわめて重い |
+| asezu | とても重い |
+| asizu | 重い |
+| asozu | 少し重い |
+| asuzu | ほんのわずかに重い |
+| uzasa | きわめて軽い |
+| uzesa | とても軽い |
+| uzisa | 軽い、軽さ |
+| uzosa | 少し軽い |
+| uzusa | ほんのわずかに軽い |
+| arasu | きわめて硬い |
+| aresu | とても硬い |
+| arisu | 硬い、硬さ |
+| arosu | 少し硬い |
+| arusu | ほんのわずかに硬い |
+| usara | きわめて柔らかい |
+| usera | とても柔らかい |
+| usira | 柔らかい、柔らかさ |
+| usora | 少し柔らかい |
+| usura | ほんのわずかに柔らかい |
+| afasu | きわめてまっすぐな |
+| afesu | とてもまっすぐな |
+| afisu | まっすぐな |
+| afosu | 少しまっすぐな |
+| afusu | ほんのわずかにまっすぐな |
+| usafa | きわめて曲がった |
+| usefa | とても曲がった |
+| usifa | 曲がった、ゆがんだ |
+| usofa | 少し曲がった |
+| usufa | ほんのわずかに曲がった |
+| anavu | きわめてなめらかな |
+| anevu | とてもなめらかな |
+| anivu | なめらかな |
+| anovu | 少しなめらかな |
+| anuvu | ほんのわずかになめらかな |
+| uvana | きわめてざらざらした |
+| uvena | とてもざらざらした、ごつごつした |
+| uvina | ざらざらした、でこぼこの |
+| uvona | 少しざらざらした |
+| uvuna | ほんのわずかにざらざらした |
+| alasu | ぎゅうぎゅうの、満杯の |
+| alesu | とてもいっぱいの |
+| alisu | いっぱいの、満ちた |
+| alosu | 少しいっぱいの |
+| alusu | ほんのわずかにいっぱいの |
+| usala | きわめて空の |
+| usela | とても空の |
+| usila | 空の、空っぽの |
+| usola | 少し空の |
+| usula | ほんのわずかに空の |
+| adasu | きわめて清潔な、しみひとつない |
+| adesu | とても清潔な |
+| adisu | 清潔な、きれいな（汚れのない） |
+| adosu | 少し清潔な |
+| adusu | ほんのわずかに清潔な |
+| usada | きわめて汚い、不潔きわまる |
+| useda | とても汚い |
+| usida | 汚い、汚れ |
+| usoda | 少し汚い |
+| usuda | ほんのわずかに汚い |
+| alayu | びしょぬれの |
+| aleyu | とても湿った |
+| aliyu | 湿った、湿り気 |
+| aloyu | 少し湿った、しっとりした |
+| aluyu | ほんのわずかに湿った |
+| uyala | からからに乾いた、乾ききった |
+| uyela | とても乾いた |
+| uyila | 乾いた、乾燥 |
+| uyola | 少し乾いた |
+| uyula | ほんのわずかに乾いた |
+| apasu | きわめて厚い |
+| apesu | とても厚い |
+| apisu | 厚い |
+| aposu | 少し厚い |
+| apusu | ほんのわずかに厚い |
+| usapa | きわめて薄い |
+| usepa | とても薄い |
+| usipa | 薄い、細い |
+| usopa | 少し薄い |
+| usupa | ほんのわずかに薄い |
+| pisi | 厚さ |
+| ahasu | きわめて丈夫な |
+| ahesu | とても丈夫な |
+| ahisu | 丈夫な、しっかりした |
+| ahosu | 少し丈夫な |
+| ahusu | ほんのわずかに丈夫な |
+| usaha | きわめて壊れやすい |
+| useha | とても壊れやすい |
+| usiha | 壊れやすい、もろさ |
+| usoha | 少し壊れやすい |
+| usuha | ほんのわずかに壊れやすい |
+| hisi | 抵抗力の度合い |
+| avaxu | きわめて鋭い |
+| avexu | とても鋭い |
+| avixu | 鋭い（刃が） |
+| avoxu | 少し鋭い |
+| avuxu | ほんのわずかに鋭い |
+| uxava | きわめて切れ味の悪い |
+| uxeva | とても切れ味の悪い |
+| uxiva | 切れ味の悪い |
+| uxova | 少し切れ味の悪い |
+| uxuva | ほんのわずかに切れ味の悪い |
+| vixi | 切り口、縁 |
+| axazu | きわめて透明な |
+| axezu | とても透明な |
+| axizu | 透明な |
+| axozu | 少し透明な |
+| axuzu | ほんのわずかに透明な |
+| uzaxa | きわめて不透明な |
+| uzexa | とても不透明な |
+| uzixa | 不透明な |
+| uzoxa | 少し不透明な |
+| uzuxa | ほんのわずかに不透明な |
+| zixi | 透明さの度合い |
+| adayu | きわめて安定した |
+| adeyu | とても安定した |
+| adiyu | 安定した |
+| adoyu | 少し安定した |
+| aduyu | ほんのわずかに安定した |
+| uyada | きわめて不安定な |
+| uyeda | とても不安定な |
+| uyida | 不安定な |
+| uyoda | 少し不安定な |
+| uyuda | ほんのわずかに不安定な |
+| diyi | 安定性 |
+
+## 反対語：所有と時間
+
+| 単語 | 日本語 |
+|---|---|
+| anapu | 大富豪の、億万長者 |
+| anepu | とてもお金持ちの、百万長者 |
+| anipu | お金持ちの、豊かな、富 |
+| anopu | 少しお金持ちの、暮らし向きのよい |
+| anupu | ほんのわずかにお金持ちの |
+| upana | 極貧の、悲惨な暮らし |
+| upena | とても貧しい |
+| upina | 貧しい、貧困 |
+| upona | 少し貧しい |
+| upuna | ほんのわずかに貧しい |
+| amanu | きわめて安い、ただ同然の |
+| amenu | とても安い |
+| aminu | 安い |
+| amonu | 少し安い |
+| amunu | ほんのわずかに安い |
+| unama | きわめて高い（値段が）、貴重な |
+| unema | とても高い（値段が）、高価な |
+| unima | 高い（値段が） |
+| unoma | 少し高い（値段が） |
+| unuma | ほとんど値打ちのない |
+| adalu | すぐそばの、ぴったりくっついた |
+| adelu | とても近い |
+| adilu | 近い、近所の |
+| adolu | 少し近い |
+| adulu | ほんのわずかに近い |
+| ulada | きわめて遠い、人里離れた |
+| uleda | とても遠い、はるかな |
+| ulida | 遠くの、遠い |
+| uloda | 少し遠くの |
+| uluda | ほんのわずかに遠くの |
+| anatu | ずっとあとの、遠い未来 |
+| anetu | とてもあとの |
+| anitu | あとの、後ろの（時間） |
+| anotu | 少しあとの |
+| anutu | もうすぐあとの、もうじき |
+| utana | ずっと前の、遠い過去 |
+| utena | とても前の |
+| utina | 前の、以前の |
+| utona | 少し前の |
+| utuna | ほんの少し前の、たった今 |
+| afatu | 真新しい、新品の |
+| afetu | とても新しい |
+| afitu | 新しい |
+| afotu | 少し新しい、最近の |
+| afutu | ほんのわずかに新しい |
+| utafa | きわめて古い、大昔からの |
+| utefa | とても古い、古代の |
+| utifa | 古い |
+| utofa | 少し古い |
+| utufa | ほんのわずかに古い |
+| asatu | 永遠に続く、不滅の |
+| asetu | とても長持ちする、恒久の |
+| asitu | 長持ちする |
+| asotu | 少し長持ちする |
+| asutu | ほんのわずかに長持ちする |
+| utasa | きわめてつかの間の |
+| utesa | とてもはかない、一瞬の |
+| utisa | つかの間の、はかない |
+| utosa | 少しはかない、一時的な |
+| utusa | ほんのわずかにつかの間の |
+| ahatu | きわめて緊急の |
+| ahetu | とても緊急の |
+| ahitu | 緊急の、急ぎの |
+| ahotu | 少し緊急の |
+| ahutu | ほんのわずかに緊急の |
+| utaha | きわめて急がない |
+| uteha | とても急がない |
+| utiha | 急がない、後回しにできる |
+| utoha | 少し急がない |
+| utuha | ほんのわずかに急がない |
+| afaxu | きわめて規則的な、途切れない |
+| afexu | とても規則的な |
+| afixu | 規則的な |
+| afoxu | 少し規則的な |
+| afuxu | ほんのわずかに規則的な |
+| uxafa | きわめて不規則な、途切れ途切れの |
+| uxefa | とても不規則な |
+| uxifa | 不規則な |
+| uxofa | 少し不規則な |
+| uxufa | ほんのわずかに不規則な |
+| fixi | 規則正しさ |
+| adafu | きわめて利用できる |
+| adefu | とても利用できる |
+| adifu | 利用できる、空いている |
+| adofu | 少し利用できる |
+| adufu | ほんのわずかに利用できる |
+| ufada | きわめて利用できない |
+| ufeda | とても利用できない |
+| ufida | 利用できない、空いていない |
+| ufoda | 少し利用できない |
+| ufuda | ほんのわずかに利用できない |
+| fidi | 空き具合 |
+| atayu | きわめて現代的な |
+| ateyu | とても現代的な |
+| atiyu | 現代的な |
+| atoyu | 少し現代的な |
+| atuyu | ほんのわずかに現代的な |
+| uyata | きわめて時代遅れの、原始的な |
+| uyeta | とても時代遅れの、すたれた |
+| uyita | 古くさい、時代遅れの |
+| uyota | 少し古くさい |
+| uyuta | ほんのわずかに古くさい |
+| tiyi | 新しさの度合い |
+| agapu | きわめて成功した |
+| agepu | とても成功した |
+| agipu | 成功した、成功 |
+| agopu | 少し成功した |
+| agupu | ほんのわずかに成功した |
+| upaga | きわめて失敗した |
+| upega | とても失敗した |
+| upiga | 失敗した、失敗 |
+| upoga | 少し失敗した |
+| upuga | ほんのわずかに失敗した |
+| pigi | 成功の度合い |
+| agatu | きわめて運のいい |
+| agetu | とても運のいい |
+| agitu | 運のいい、幸運 |
+| agotu | 少し運のいい |
+| agutu | ほんのわずかに運のいい |
+| utaga | きわめて運の悪い |
+| utega | とても運の悪い |
+| utiga | 運の悪い、不運 |
+| utoga | 少し運の悪い |
+| utuga | ほんのわずかに運の悪い |
+| tigi | 運の良さの度合い |
+| apaxu | きわめて有利な |
+| apexu | とても有利な |
+| apixu | 有利な、利点 |
+| apoxu | 少し有利な |
+| apuxu | ほんのわずかに有利な |
+| uxapa | きわめて不都合な |
+| uxepa | とても不都合な |
+| uxipa | 不利な、欠点（条件の） |
+| uxopa | 少し不都合な |
+| uxupa | ほんのわずかに不都合な |
+| pixi | 勝負での位置 |
+| abazu | きわめて豊富な |
+| abezu | とても豊富な |
+| abizu | 豊富な、たっぷりの |
+| abozu | 少し豊富な |
+| abuzu | ほんのわずかに豊富な |
+| uzaba | きわめて乏しい |
+| uzeba | とても乏しい |
+| uziba | 乏しい、不足 |
+| uzoba | 少し乏しい |
+| uzuba | ほんのわずかに乏しい |
+| zibi | 豊かさの度合い |
+
+## 反対語：感覚
+
+| 単語 | 日本語 |
+|---|---|
+| adatu | きわめて熱い、煮えたぎった |
+| adetu | とても熱い |
+| aditu | 熱い、暑い |
+| adotu | 少し熱い、暖かい、ぬるい |
+| adutu | ほんのわずかに熱い |
+| utada | きわめて冷たい、凍えるほど寒い |
+| uteda | とても冷たい、氷のような |
+| utida | 冷たい、寒い |
+| utoda | 少し冷たい、涼しい |
+| utuda | ほんのわずかに冷たい |
+| abasu | まぶしいほど明るい |
+| abesu | とても明るい、輝かしい、輝き |
+| abisu | 明るい |
+| abosu | 少し明るい |
+| abusu | ほんのわずかに明るい |
+| usaba | 真っ暗な |
+| useba | とても暗い |
+| usiba | 暗い |
+| usoba | 少し暗い、薄暗い、薄明かり |
+| usuba | ほんのわずかに暗い |
+| arazu | きわめてよく見える、明白な |
+| arezu | とても見える |
+| arizu | 見える、目に見える |
+| arozu | 少し見える |
+| aruzu | ほんのわずかに見える |
+| uzara | きわめて見えない |
+| uzera | とても見えない |
+| uzira | 見えない、目に見えない |
+| uzora | 少し見えない |
+| uzura | ほんのわずかに見えない |
+| ahaku | 耳をつんざくほどうるさい |
+| aheku | とても音の大きい |
+| ahiku | 音の大きい、うるさい |
+| ahoku | 少し音の大きい |
+| ahuku | ほんのわずかに音の大きい |
+| ukaha | きわめて静かな |
+| ukeha | とても静かな |
+| ukiha | 静かな、静けさ |
+| ukoha | 少し静かな |
+| ukuha | ほんのわずかに静かな |
+| agaxu | きわめて激しい、極端な、過度の |
+| agexu | とても激しい、活気に満ちた |
+| agixu | 激しい、激しさ |
+| agoxu | 少し激しい |
+| aguxu | ほんのわずかに激しい |
+| uxaga | きわめて穏やかな |
+| uxega | とても穏やかな |
+| uxiga | 穏やかな、弱めの |
+| uxoga | 少し穏やかな、ほのかな、ほどほどの |
+| uxuga | ほんのわずかに穏やかな |
+| arayu | きわめて火の通った |
+| areyu | とても火の通った |
+| ariyu | 火の通った |
+| aroyu | 少し火の通った |
+| aruyu | ほんのわずかに火の通った |
+| uyara | きわめて生の |
+| uyera | とても生の |
+| uyira | 生の（火の通っていない） |
+| uyora | 少し生の |
+| uyura | ほんのわずかに生の |
+| adamu | きわめて心地よい |
+| ademu | とても心地よい |
+| adimu | 心地よい、快適さ |
+| adomu | 少し心地よい |
+| adumu | ほんのわずかに心地よい |
+| umada | きわめて居心地の悪い |
+| umeda | とても居心地の悪い |
+| umida | 居心地の悪い、不快な |
+| umoda | 少し居心地の悪い |
+| umuda | ほんのわずかに居心地の悪い |
+| amayu | きわめて快い |
+| ameyu | とても快い、居心地のよい |
+| amiyu | 快い |
+| amoyu | 少し快い |
+| amuyu | ほんのわずかに快い |
+| uyama | きわめて不愉快な、気持ち悪い、嫌気 |
+| uyema | とても不愉快な、いやらしい |
+| uyima | 不愉快な、不快 |
+| uyoma | 少し不愉快な |
+| uyuma | ほんのわずかに不愉快な |
+| miyi | 快さの度合い |
+
+## 反対語：物とできごと
+
+| 単語 | 日本語 |
+|---|---|
+| apizu | 平和 |
+| uzipa | 戦争 |
+| pizi | 民族どうしの共存 |
+| atixu | 勝利 |
+| uxita | 敗北 |
+| tixi | 勝負の結果 |
+| apitu | 合意、約束 |
+| utipa | 対立、争いごと |
+| piti | 交渉 |
+| akixu | 解決、答え |
+| uxika | 問題、トラブル |
+| xiki | 問題（論点） |
+| aginu | 利益 |
+| uniga | 損失、赤字 |
+| nigi | 収支 |
+| alixu | 祝福 |
+| uxila | 呪い |
+| lixi | だれかにかかることば（祝福・呪い） |
+| adizu | 楽園、天国 |
+| uzida | 地獄 |
+| dizi | 魂の行き先 |
+| ahilu | 守り、防御 |
+| uliha | 非難、告発 |
+
+## 反対語：価値と判断
+
+| 単語 | 日本語 |
+|---|---|
+| afamu | 完ぺきな、最高の、すばらしい |
+| afemu | とても良い、とてもよく |
+| afimu | 良い、よく |
+| afomu | 少し良い、まあまあの、ほどよい |
+| afumu | ほんのわずかに良い |
+| umafa | 最悪の、ひどい、恐ろしい、致命的な |
+| umefa | とても悪い、深刻な、危険度の高い |
+| umifa | 悪い、悪 |
+| umofa | 少し悪い |
+| umufa | ほんのわずかに悪い |
+| afahu | きわめて重要な、欠かせない |
+| afehu | とても重要な、意義深い |
+| afihu | 重要な、大切さ |
+| afohu | 少し重要な、関連のある、関連性 |
+| afuhu | ほんのわずかに重要な |
+| uhafa | まったく重要でない、取るに足りない、ささいさ |
+| uhefa | ほとんど重要でない、ささいな |
+| uhifa | 重要でない |
+| uhofa | 少し重要でない |
+| uhufa | ほんのわずかに重要でない |
+| apavu | きわめて役に立つ |
+| apevu | とても役に立つ |
+| apivu | 役に立つ、便利さ |
+| apovu | 少し役に立つ |
+| apuvu | ほんのわずかに役に立つ |
+| uvapa | きわめて役に立たない |
+| uvepa | とても役に立たない |
+| uvipa | 役に立たない、無駄 |
+| uvopa | 少し役に立たない |
+| uvupa | ほんのわずかに役に立たない |
+| agaku | きわめて興味深い、魅力あふれる、印象的な |
+| ageku | とても興味深い、わくわくさせる |
+| agiku | 興味深い、おもしろい（興味をひく） |
+| agoku | 少しおもしろい、楽しい |
+| aguku | ほんのわずかに興味深い |
+| ukaga | 死ぬほど退屈な、うんざりする |
+| ukega | とてもつまらない |
+| ukiga | つまらない、退屈な（物事が） |
+| ukoga | 少しつまらない |
+| ukuga | ほんのわずかにつまらない |
+| ahamu | ほぼ確実な、保証された |
+| ahemu | とてもありそうな |
+| ahimu | ありそうな、たぶん（確率が高い） |
+| ahomu | 少しありそうな |
+| ahumu | ほんのわずかにありそうな |
+| umaha | ありえない、不可能な、不可能 |
+| umeha | とてもありそうもない |
+| umiha | ありそうもない、まず～ない |
+| umoha | 少しありそうもない、疑わしい |
+| umuha | ほんのわずかにありそうもない |
+| aharu | きわめて本当の |
+| aheru | まぎれもない、正真正銘の |
+| ahiru | 本当の、真実 |
+| ahoru | 少し本当の |
+| ahuru | ほんのわずかに本当の |
+| uraha | きわめて偽りの |
+| ureha | とても事実と違う、架空の |
+| uriha | うその、うそ |
+| uroha | 少し偽りの |
+| uruha | ほんのわずかに偽りの |
+| akazu | きわめて正しい |
+| akezu | とても正しい |
+| akizu | 正しい |
+| akozu | 少し正しい |
+| akuzu | ほんのわずかに正しい |
+| uzaka | きわめて間違った |
+| uzeka | とても間違った |
+| uzika | 間違った、間違い |
+| uzoka | 少し間違った |
+| uzuka | ほんのわずかに間違った |
+| agahu | きわめて公正な |
+| agehu | とても公正な |
+| agihu | 公正な、正義 |
+| agohu | 少し公正な |
+| aguhu | ほんのわずかに公正な |
+| uhaga | きわめて不公平な |
+| uhega | とても不公平な |
+| uhiga | 不公平な、不正 |
+| uhoga | 少し不公平な |
+| uhuga | ほんのわずかに不公平な |
+| atavu | きわめて安全な |
+| atevu | とても安全な |
+| ativu | 安全な、安全 |
+| atovu | 少し安全な |
+| atuvu | ほんのわずかに安全な |
+| uvata | きわめて危ない |
+| uveta | とても危ない |
+| uvita | 危ない、危険な |
+| uvota | 少し危ない、危険をはらんだ、無防備な |
+| uvuta | ほんのわずかに危ない |
+| akanu | きわめて単純な |
+| akenu | とても単純な、基本的な |
+| akinu | 単純な、シンプルな |
+| akonu | 少し単純な |
+| akunu | ほんのわずかに単純な |
+| unaka | きわめて複雑な、難解な |
+| uneka | とても複雑な、手の込んだ |
+| unika | 複雑な、込み入った |
+| unoka | 少し複雑な |
+| unuka | ほんのわずかに複雑な |
+| amavu | きわめて簡単な |
+| amevu | とても簡単な |
+| amivu | 簡単な、やさしい |
+| amovu | 少し簡単な |
+| amuvu | ほんのわずかに簡単な |
+| uvama | きわめて難しい |
+| uvema | とても難しい |
+| uvima | 難しい |
+| uvoma | 少し難しい |
+| uvuma | ほんのわずかに難しい |
+| afaku | きわめてよくある、普遍的な |
+| afeku | とてもよくある、典型的な |
+| afiku | よくある、ふつうの |
+| afoku | 少しよくある |
+| afuku | ほんのわずかによくある |
+| ukafa | きわめて珍しい |
+| ukefa | とても珍しい |
+| ukifa | 珍しい、まれな |
+| ukofa | 少し珍しい |
+| ukufa | ほんのわずかに珍しい |
+| amasu | きわめてふつうの |
+| amesu | とてもふつうの |
+| amisu | ふつうの、正常な |
+| amosu | 少しふつうの |
+| amusu | ほんのわずかにふつうの |
+| usama | きわめて変な、奇怪な |
+| usema | とても変な、ばかげた |
+| usima | 変な、奇妙な |
+| usoma | 少し変な |
+| usuma | ほんのわずかに変な |
+| afalu | まったく同じ、同一の |
+| afelu | ほぼ等しい、同等の |
+| afilu | 等しい、同じ |
+| afolu | 少し等しい、似ている |
+| afulu | ほんのわずかに等しい |
+| ulafa | まったく異なる、相いれない |
+| ulefa | とても異なる、別個の |
+| ulifa | 異なる、違い |
+| ulofa | 少し異なる |
+| ulufa | ほんのわずかに異なる |
+| afapu | きわめて有名な |
+| afepu | とても有名な |
+| afipu | 有名な |
+| afopu | 少し有名な、人気のある |
+| afupu | ほんのわずかに有名な |
+| upafa | きわめて無名の |
+| upefa | とても無名の |
+| upifa | 無名の、知られていない |
+| upofa | 少し無名の |
+| upufa | ほんのわずかに無名の |
+| akapu | きわめて形式ばった |
+| akepu | とても改まった、公式の |
+| akipu | 形式ばった、改まった |
+| akopu | 少し形式ばった |
+| akupu | ほんのわずかに形式ばった |
+| upaka | きわめてくだけた |
+| upeka | とてもくだけた |
+| upika | くだけた、カジュアルな |
+| upoka | 少しくだけた |
+| upuka | ほんのわずかにくだけた |
+| afagu | この上なくふさわしい、理想的な |
+| afegu | とても適切な |
+| afigu | 適切な、ふさわしい |
+| afogu | 少しふさわしい、まずまずの |
+| afugu | ほんのわずかに適切な |
+| ugafa | きわめてふさわしくない |
+| ugefa | とてもふさわしくない |
+| ugifa | ふさわしくない |
+| ugofa | 少しふさわしくない、不十分な |
+| ugufa | ほんのわずかにふさわしくない |
+| figi | ふさわしさ |
+| afavu | きわめて好意的な |
+| afevu | とても好意的な |
+| afivu | 好意的な、有利な |
+| afovu | 少し好意的な |
+| afuvu | ほんのわずかに好意的な |
+| uvafa | きわめて不利な |
+| uvefa | とても不利な |
+| uvifa | 不利な、好ましくない |
+| uvofa | 少し不利な |
+| uvufa | ほんのわずかに不利な |
+| fivi | 物事への立場 |
+| amapu | きわめて義務の |
+| amepu | とても義務的な、規則で決められた |
+| amipu | 義務の、必須の |
+| amopu | 少し義務的な、望ましい |
+| amupu | ほんのわずかに義務の |
+| upama | きわめて任意の |
+| upema | とても任意の、なくても済む |
+| upima | 任意の、選べる |
+| upoma | 少し任意の |
+| upuma | ほんのわずかに任意の |
+| mipi | 厳しさの度合い |
+| azazu | きわめて上位の |
+| azezu | とても上位の |
+| azizu | 上位の、より優れた |
+| azozu | 少し上位の |
+| azuzu | ほんのわずかに上位の |
+| uzaza | きわめて下位の |
+| uzeza | とても下位の |
+| uziza | 下位の、劣った |
+| uzoza | 少し下位の |
+| uzuza | ほんのわずかに下位の |
+| zizi | 順位、位（尺度の中の） |
+| afazu | きわめて中心的な |
+| afezu | とても中心的な |
+| afizu | 主な、中心の |
+| afozu | 少し中心的な |
+| afuzu | ほんのわずかに中心的な |
+| uzafa | きわめて二次的な |
+| uzefa | とても二次的な |
+| uzifa | 二次的な、副次的な |
+| uzofa | 少し二次的な |
+| uzufa | ほんのわずかに二次的な |
+| fizi | 優先度 |
+| afafu | きわめて一般的な |
+| afefu | とても一般的な |
+| afifu | 一般的な、全般の |
+| afofu | 少し一般的な |
+| afufu | ほんのわずかに一般的な |
+| ufafa | きわめて個別の、専用の |
+| ufefa | とても個別の |
+| ufifa | 個別の、特定の |
+| ufofa | 少し個別の |
+| ufufa | ほんのわずかに個別の |
+| fifi | 範囲 |
+| ahanu | 絶対に必要な、必要不可欠な |
+| ahenu | とても必要な |
+| ahinu | 必要な |
+| ahonu | 少し必要な |
+| ahunu | ほんのわずかに必要な |
+| unaha | きわめて不要な |
+| uneha | とても不要な |
+| uniha | 不要な |
+| unoha | 少し不要な |
+| unuha | ほんのわずかに不要な |
+| hini | 必要性の度合い |
+| ahayu | きわめて公平な |
+| aheyu | とても公平な |
+| ahiyu | 公平な、中立の |
+| ahoyu | 少し公平な |
+| ahuyu | ほんのわずかに公平な |
+| uyaha | きわめて偏った |
+| uyeha | とても偏った |
+| uyiha | 偏った、不公平な |
+| uyoha | 少し偏った |
+| uyuha | ほんのわずかに偏った |
+| hiyi | 姿勢、立場 |
+| axayu | きわめて直接の |
+| axeyu | とても直接の |
+| axiyu | 直接の |
+| axoyu | 少し直接の |
+| axuyu | ほんのわずかに直接の |
+| uyaxa | きわめて間接の |
+| uyexa | とても間接の |
+| uyixa | 間接の |
+| uyoxa | 少し間接の |
+| uyuxa | ほんのわずかに間接の |
+| xiyi | 道の種類 |
+| apayu | きわめて特別な、並外れた |
+| apeyu | とても特別な、注目すべき |
+| apiyu | 特別な |
+| apoyu | 少し特別な |
+| apuyu | ほんのわずかに特別な |
+| uyapa | きわめてありふれた |
+| uyepa | とてもありふれた |
+| uyipa | ありふれた、平凡な |
+| uyopa | 少しありふれた |
+| uyupa | ほんのわずかにありふれた |
+| piyi | 目立ち具合 |
+| ahazu | きわめて確信している |
+| ahezu | 強く確信している、信念 |
+| ahizu | 確信している、確実さ |
+| ahozu | 少し確信している |
+| ahuzu | ほんのわずかに確信している |
+| uzaha | きわめて自信のない |
+| uzeha | とても自信のない |
+| uziha | 自信のない、疑い、迷い |
+| uzoha | 少し自信のない、疑念 |
+| uzuha | ほんのわずかに自信のない |
+| zihi | 確実さの度合い |
+| ayazu | きわめて洗練された、優雅な、上品な |
+| ayezu | とても洗練された |
+| ayizu | 洗練された |
+| ayozu | 少し洗練された |
+| ayuzu | ほんのわずかに洗練された |
+| uzaya | きわめて粗野な |
+| uzeya | とても粗野な |
+| uziya | 粗野な、がさつな |
+| uzoya | 少し粗野な |
+| uzuya | ほんのわずかに粗野な |
+| yizi | 洗練の度合い |
+
+## 反対語：度合いなし
+
+| 単語 | 日本語 |
+|---|---|
+| arivu | 生きている |
+| uvira | 死んだ、死 |
+| ahivu | 無罪の、無実 |
+| uviha | 罪のある、罪、責任 |
+| adipu | 公の、公共の |
+| upida | 私的な、個人の |
+| asiyu | 外の、外側 |
+| uyisa | 内部の、内側 |
+| asivu | 開いている |
+| uvisa | 閉まっている |
+| akivu | 電源の入った |
+| uvika | 電源の切れた |
+| alivu | 自由な、自由 |
+| uvila | 閉じ込められた、動けない |
+| livi | 自由の状態 |
+| adihu | 出席している、その場にいる |
+| uhida | 欠席している、不在 |
+| agizu | 肯定的な、プラスの |
+| uziga | 否定的な、マイナスの |
+| afinu | 偶数の |
+| unifa | 奇数の |
+| aliru | 肥えた、豊かに実る |
+| urila | 不毛な、実らない |
+| alizu | 神聖な |
+| uzila | 世俗の |
+| atezu | あさって |
+| atizu | 明日 |
+| uzeta | おととい |
+| uzita | 昨日 |
+| tizi | 今日 |
+| aviyu | 活動的な、有効な |
+| uyiva | 受け身の、受動的な |
+| viyi | ふるまい方 |
+| amixu | 自発的な、自由意志の |
+| uxima | 強制された、無理な |
+| mixi | 自分の意志 |
+| afiyu | 絶対的な |
+| uyifa | 相対的な |
+| fiyi | 参照、手がかり |
+| avizu | 自動の |
+| uziva | 手動の |
+| vizi | 運転の状態、モード |
+| adixu | 無傷の、丸ごとの |
+| uxida | 壊れた、欠けた |
+| xidi | 手入れの状態 |
+| adinu | 完成した、準備のできた |
+| unida | 不完全な、未完成の |
+| dini | 完成度 |
+
+## 順序
+
+| 単語 | 日本語 |
+|---|---|
+| sama | 調和 |
+| same | 物事の秩序 |
+| sami | 配置、並べ方 |
+| samo | 無秩序、散らかり |
+| samu | 混沌 |
+| sema | 対称 |
+| semu | 非対称 |
+| simi | 型、パターン、標準 |
+| samevi | 並べる、整頓する |
+
+## 組になる動作
+
+| 単語 | 日本語 |
+|---|---|
+| apri | 片づける、整える |
+| irpa | 散らかす |
+| epri | 飾る |
+| irpe | はぎ取る、裸にする |
+| ipri | 磨き上げる、改善する |
+| irpi | 傷める、だめにする |
+| opri | 統一する、標準化する |
+| irpo | 自分好みに変える、カスタマイズする |
+| upri | 下書きする、スケッチする |
+| irpu | 仕上げる |
+| atri | 選ぶ |
+| irta | 捨てる |
+| etri | くわしく述べる |
+| irte | 簡単にする |
+| itri | 解読する |
+| irti | 符号化する、暗号にする |
+| otri | 一般化する |
+| irto | 具体的に示す |
+| utri | しるしをつける |
+| irtu | 消す（文字などを） |
+| adri | 創る、生み出す |
+| irda | 破壊する、壊す |
+| edri | 広げる、拡大する |
+| irde | 減らす、縮める |
+| idri | 実現する、成しとげる |
+| irdi | 台なしにする、くじく |
+| odri | 作曲する、組み立てる |
+| irdo | 分解する、腐る |
+| udri | 創設する |
+| irdu | 消滅させる、廃絶する |
+| akri | あげる、与える |
+| irka | もらう、受け取る |
+| ekri | ためる、積み重ねる |
+| irke | 使う（お金を） |
+| ikri | 買う |
+| irki | 売る |
+| okri | 分ける、分配する |
+| irko | 引き止める、保持する |
+| ukri | 取る、つかむ |
+| irku | 返す |
+| agri | 強める、激しくする |
+| irga | やわらげる |
+| egri | 太くする、濃くする |
+| irge | 細くする、薄くする |
+| igri | 補強する |
+| irgi | すり減らす、消耗させる |
+| ogri | 濃縮する、凝縮する |
+| irgo | 散らす、まき散らす |
+| ugri | ほとばしる、わっとあふれる |
+| irgu | 消え散る、薄れる |
+| afri | 押す |
+| irfa | 引っ張る |
+| efri | 締めつける、握りしめる |
+| irfe | ゆるめる |
+| ifri | つかまえる |
+| irfi | 落とす、手から離す |
+| ofri | 結ぶ、しばる |
+| irfo | ほどく |
+| ufri | さわる |
+| irfu | 放す、置いていく |
+| apli | 受け入れる |
+| ilpa | 断る、拒む |
+| epli | 努力する、がんばる |
+| ilpe | 力を抜く、くつろぐ |
+| ipli | 希望する、期待して待つ |
+| ilpi | 絶望する |
+| opli | 約束して引き受ける、責任を持つ |
+| ilpo | 手を引く、考え直してやめる |
+| upli | 元気づける |
+| ilpu | 飽きる、うんざりする |
+| abli | 本当の自分を見せる |
+| ilba | 変装する |
+| ebli | 誇りに思う |
+| ilbe | 恥ずかしく思う |
+| ibli | 自分を見いだす |
+| ilbi | 自分を見失う |
+| obli | 仲間に入る、とけこむ |
+| ilbo | 孤立する、引きこもる |
+| ubli | 役割を引き受ける |
+| ilbu | 役割を捨てる |
+| akli | 活力を与える |
+| ilka | 使い果たす、へとへとにする |
+| ekli | 揺り動かす、かき立てる |
+| ilke | 落ち着かせる、落ち着く |
+| ikli | 抵抗する |
+| ilki | 譲る、折れる |
+| okli | 支える、応援する |
+| ilko | 倒す |
+| ukli | つける（電気・火を） |
+| ilku | 消す（電気・火を）、電源を切る |
+| agli | 喜ばせる |
+| ilga | 悲しませる |
+| egli | 感心する、あこがれる |
+| ilge | 見下す、軽んじる |
+| igli | ありがとう、感謝する |
+| ilgi | 文句を言う |
+| ogli | 許す（罪を） |
+| ilgo | 仕返しする |
+| ugli | 恋に落ちる |
+| ilgu | 幻滅する |
+| afli | 住む |
+| ilfa | さまよう |
+| efli | 守る、保護する |
+| ilfe | さらす、無防備にする |
+| ifli | かくまう、泊める場所を与える |
+| ilfi | 追い出す |
+| ofli | 同居する、共に暮らす |
+| ilfo | 一人で暮らす |
+| ufli | 住みつく、腰をすえる |
+| ilfu | 引っ越す |
+| agra | 大げさに言う、誇張する |
+| irkosi | 戸棚、たんす |
+| irfesu | グリース、潤滑油 |
+| irkosu | 棚 |
+| ukliso | たきぎ、まき |
+| irfadi | 引き出し |
+| irguri | たばこ（植物） |
+| uklise | マッチ |
+| irdadi | 廃墟、遺跡 |
+| eflihe | 保険、保険証券 |
+
+## 組になる感覚
+
+| 単語 | 日本語 |
+|---|---|
+| abri | なでる |
+| irba | 傷つける、けがをさせる |
+| ebri | 鳴る、響く |
+| irbe | 黙らせる、黙る |
+| ibri | 見せる、紹介する |
+| irbi | 隠す、隠れる |
+| obri | 香りをつける、よい香りがする |
+| irbo | いやなにおいがする |
+| ubri | 甘くする、甘い |
+| irbu | 苦くする |
+| ebrida | 鐘楼 |
+| ubriri | シナモン |
+| irbiva | わな |
+
+## 紙類
+
+| 単語 | 日本語 |
+|---|---|
+| kopi | 紙 |
+| kupo | 地図 |
+| kapa | 卒業証書、学位記 |
+| kape | 証明書、修了証 |
+| kapi | 履歴書 |
+| kapo | 記入用紙 |
+| kapu | 申請書 |
+| kepa | パスポート |
+| kepe | ビザ |
+| kepi | カード |
+| kepu | 入場券 |
+| kipa | 百科事典 |
+| kipe | 辞書 |
+| kipi | 説明書 |
+| kipo | チュートリアル |
+| kipu | 指示 |
+| kupa | 概要図、図式 |
+| kupe | 図解 |
+| kupi | グラフ |
+| kapuvi | 申請する |
+
+## 小辞：動作
+
+| 単語 | 日本語 |
+|---|---|
+| va | 動詞を作ることば |
+| ve | 「～された」「～のある」を作る。数につくと「～番目」 |
+| vi | ～ということ（文をつなぐ） |
+| vo | ～の群れ、～の集まり |
+| vu | 強調のことば（～こそ） |
+
+## 小辞：確かさと話し方
+
+| 単語 | 日本語 |
+|---|---|
+| ha | はい |
+| he | ～だと思う、たぶんそう |
+| hi | たぶん、もしかして |
+| ho | たぶん違う、～ないと思う |
+| hu | いいえ、～ない |
+
+## 小辞：比較
+
+| 単語 | 日本語 |
+|---|---|
+| fa | いちばん（多く） |
+| fe | もっと |
+| fi | 同じくらい |
+| fo | もっと少なく |
+| fu | いちばん少なく |
+
+## 小辞：奥行き
+
+| 単語 | 日本語 |
+|---|---|
+| ya | ずっと前方、最前 |
+| ye | 前に、前方 |
+| yi | 中間（奥行きの） |
+| yo | 後ろに、後方 |
+| yu | ずっと後方、最後尾 |
+
+## 小辞：形と限界
+
+| 単語 | 日本語 |
+|---|---|
+| sa | ～以来、～から（時間） |
+| se | ～以内で、～より少なく |
+| si | ちょうど、ぴったり |
+| so | ～を超えて、～以上 |
+| su | ～まで |
+
+## 小辞：高さ
+
+| 単語 | 日本語 |
+|---|---|
+| za | いちばん上に、最上部 |
+| ze | 上に、高い |
+| zi | 中ほどに（高さの） |
+| zo | 下に、低い |
+| zu | いちばん下に、底、低い音の |
+
+## 小辞：知識
+
+| 単語 | 日本語 |
+|---|---|
+| ka | だれ |
+| ke | 何、もの |
+| ki | どこ |
+| ko | いつ、～するとき |
+| ku | なぜ |
+
+## 小辞：生と状態
+
+| 単語 | 日本語 |
+|---|---|
+| ga | ～になる |
+| ge | ～のままでいる |
+| gi | ～です、～である |
+| go | 変わる |
+| gu | ～でなくなる |
+
+## 小辞：つながり
+
+| 単語 | 日本語 |
+|---|---|
+| la | と、そして、～も |
+| le | だから、それなら |
+| li | もし |
+| lo | でも、しかし |
+| lu | または、それとも |
+
+## 小辞：持ち主（-m）
+
+| 単語 | 日本語 |
+|---|---|
+| bam | 私の |
+| bem | あなたの |
+| bim | 彼の、彼女の |
+| dim | それの |
+| bom | 彼らの |
+| abom | 私たちの |
+| ebom | あなたたちの |
+
+## 小辞：人
+
+| 単語 | 日本語 |
+|---|---|
+| ba | 私 |
+| be | あなた |
+| bi | 彼、彼女（意志のある人） |
+| bo | 彼ら、彼女たち |
+| bu | みんな |
+
+## 小辞：人（-m）と物（-s）
+
+| 単語 | 日本語 |
+|---|---|
+| nim | だれか |
+| num | だれも～ない |
+| nis | 何か |
+| nus | 何も～ない |
+| nas | すべてのもの、全部 |
+
+## 小辞：場所
+
+| 単語 | 日本語 |
+|---|---|
+| da | これ、この |
+| de | それ、その（あなたの近く） |
+| di | それ（物や機械） |
+| do | あれ、あの |
+| du | ずっと遠くのあれ |
+
+## 小辞：場所（-s）
+
+| 単語 | 日本語 |
+|---|---|
+| zes | ～の上に（のっている） |
+| zos | ～の下に（ある） |
+| yes | 前に（位置） |
+| yos | 後ろに |
+| xis | ～の真ん中に |
+
+## 小辞：量
+
+| 単語 | 日本語 |
+|---|---|
+| na | すべて、どの～も |
+| ne | たくさん、とても |
+| ni | いくつかの |
+| no | 少し、あまり～ない |
+| nu | ひとつも～ない |
+
+## 小辞：関係
+
+| 単語 | 日本語 |
+|---|---|
+| pa | ～の、～から |
+| pe | ～なしで |
+| pi | ～に、～で（場所） |
+| po | ～と一緒に、～で |
+| pu | ～のために、～へ |
+
+## 小辞：リズム
+
+| 単語 | 日本語 |
+|---|---|
+| pra | 今にも～しそう、～するところ |
+| pre | ～し始める |
+| pri | ～している（進行中） |
+| pro | ～し終わる |
+| pru | ～し終えた、完了 |
+
+## 小辞：左右
+
+| 単語 | 日本語 |
+|---|---|
+| xa | いちばん右、右端 |
+| xe | 右 |
+| xi | 中心 |
+| xo | 左 |
+| xu | いちばん左、左端 |
+
+## 小辞：時間
+
+| 単語 | 日本語 |
+|---|---|
+| ta | いつか～する（遠い未来） |
+| te | これから～する（近い未来） |
+| ti | 今 |
+| to | さっき～した（近い過去） |
+| tu | 昔～した（遠い過去） |
+
+## 小辞：意志と義務
+
+| 単語 | 日本語 |
+|---|---|
+| ma | ～できる、～してもいい（自由） |
+| me | ～しなければならない（約束・義務） |
+| mi | ほしい、～したい |
+| mo | ～しないほうがいい、～すべきではない |
+| mu | ～してはいけない |
+
+## 支払い
+
+| 単語 | 日本語 |
+|---|---|
+| napa | 予算、見積もり |
+| nape | 請求書 |
+| napi | 支払い |
+| napo | 分割払い（一回分） |
+| napu | おつり |
+| nopa | 退職年金 |
+| nope | 年金（遺族などの） |
+| nopi | 手当、給付 |
+| nopo | 奨学金 |
+| nopu | 施し |
+| nopavi | 定年退職する |
+| nopabi | 年金生活者、退職者 |
+
+## 刑罰と期限
+
+| 単語 | 日本語 |
+|---|---|
+| hata | 終身刑 |
+| hate | 閉鎖処遇（刑） |
+| hati | 刑罰、判決 |
+| hato | 仮釈放 |
+| hatu | 社会奉仕 |
+| heta | 時効にかからない |
+| heti | 法的な期限 |
+| hetu | 時効 |
+| hita | 未決勾留 |
+| hiti | 一時拘束 |
+| hitu | 現行犯 |
+| hota | 恩赦（大赦） |
+| hote | 特赦 |
+| hoti | 保釈金 |
+| hoto | 人身保護令状 |
+| hotavi | 恩赦を与える |
+
+## 人々
+
+| 単語 | 日本語 |
+|---|---|
+| bata | おばあさん（高齢の女性） |
+| bati | お年寄り |
+| bato | おじいさん（高齢の男性） |
+| beta | 女の人 |
+| beti | 大人 |
+| beto | 男の人 |
+| bita | 若い女性 |
+| biti | 人 |
+| bito | 若い男性 |
+| bota | 女の子 |
+| boti | 子ども |
+| boto | 男の子 |
+| buta | 赤ちゃん（女の子） |
+| buti | 赤ちゃん |
+| buto | 赤ちゃん（男の子） |
+| ivobi | 庭師 |
+| disibi | 執事 |
+| prisibi | 料理人、コック |
+| akribi | 寄付する人、提供者 |
+| ohebi | うそつき |
+| aflibi | 住民、居住者 |
+| ifubi | 勝者 |
+| badobi | 歯医者 |
+| adibi | 訪問者 |
+| betari | 人魚 |
+| bete | 奥様、ご婦人 |
+| betu | 紳士、だんな様 |
+| bite | 十代の若者 |
+| bitu | 人々 |
+| butadi | ゆりかご、ベビーベッド |
+
+## 法廷の人
+
+| 単語 | 日本語 |
+|---|---|
+| haba | 最高裁判事 |
+| habe | 高裁判事 |
+| habi | 裁判官 |
+| habo | 裁判所書記官 |
+| habu | 廷吏 |
+| heba | 原告 |
+| hebi | 当事者 |
+| hebu | 被告 |
+| hiba | 検察官 |
+| hibi | 調停人 |
+| hibu | 公選弁護人 |
+| hoba | 法学者 |
+| hobi | 鑑定人 |
+| hobo | 公証人 |
+| hibivi | 仲裁する、調停する |
+| hobivi | 鑑定する |
+
+## 仕事の遂行
+
+| 単語 | 日本語 |
+|---|---|
+| gaka | 発案 |
+| gake | 計画 |
+| gaki | 組織、準備 |
+| gako | 実行 |
+| gaku | 見直し |
+| geka | 調査 |
+| geke | 点検 |
+| geki | 試験、テスト |
+| geko | 確認 |
+| gika | 優秀さ |
+| gike | 効率 |
+| giki | 成果、出来 |
+| giko | 平凡さ |
+| goka | 才能 |
+| goke | 技能、能力 |
+| gakivi | 組織する、準備する |
+| gakovi | 実行する |
+| gakuvi | 見直す、復習する |
+| gekivi | 試す、テストする |
+| gekovi | 確かめる、点検する |
+| goki | 適性 |
+| gokabi | 天才 |
+| gekabi | 探偵、捜査官 |
+
+## 人
+
+| 単語 | 日本語 |
+|---|---|
+| abe | 私たち二人（あなたと私） |
+| eba | あなただけ（私は含まない） |
+| abi | 彼と私 |
+| iba | 彼だけ（私は含まない） |
+| abo | 私たち（あなたを含まない） |
+| oba | 彼らだけ（私は含まない） |
+| abu | 私たちみんな |
+| uba | 私以外のみんな |
+| ebi | あなたと彼 |
+| ibe | 彼だけ（あなたは含まない） |
+| ebo | あなたたち |
+| obe | 彼らだけ（あなたは含まない） |
+| ebu | あなたとみんな |
+| ube | あなた以外のみんな |
+| ibo | 彼とほかの人たち |
+| obi | ほかの人たち（彼は含まない） |
+| ibu | 彼とみんな |
+| ubi | 彼以外のみんな |
+| obu | 彼らとみんな |
+| ubo | 彼ら以外のみんな |
+
+## 身だしなみ
+
+| 単語 | 日本語 |
+|---|---|
+| praba | 入浴、シャワー |
+| prabi | 衛生、身だしなみ |
+| prabo | 髪型 |
+| prabu | 化粧 |
+| prebe | ブラシ |
+| prebo | くし |
+| preba | タオル |
+| prebi | 石けん |
+| priba | 浴槽 |
+| pribe | シャワー（器具） |
+| pribi | 洗面台、流し |
+| pribo | 蛇口 |
+| pribu | 排水口 |
+| proba | 香水 |
+| probe | 保湿クリーム |
+| probi | 化粧品 |
+| probo | 口紅 |
+| probu | マニキュア |
+| pruba | マッサージ |
+| prubo | 入れ墨、タトゥー |
+| prube | 脱毛 |
+| prubi | 美容の手入れ |
+| prabovi | 髪をとかす |
+| baxuvi | ひげをそる |
+| prabuvi | 化粧する |
+| prubevi | 脱毛する |
+| prabobi | 美容師 |
+| baxubi | 理髪師 |
+| probubi | ネイリスト |
+| baxudi | 床屋 |
+| prebevi | ブラシをかける、歯をみがく |
+| prebedu | 剛毛、ブラシの毛 |
+
+## 哲学
+
+| 単語 | 日本語 |
+|---|---|
+| kaza | 形而上学 |
+| kaze | 存在論 |
+| kazi | 認識論 |
+| kazo | 現象学 |
+| kazu | 美学 |
+| keza | 観念論 |
+| keze | 合理論 |
+| kezi | 哲学の学派 |
+| kezo | 経験論 |
+| kezu | 唯物論 |
+| kiza | 独断論 |
+| kize | 実在論 |
+| kizi | 世界観 |
+| kizo | 懐疑論 |
+| kizu | ニヒリズム |
+| koza | 禁欲主義 |
+| koze | ストア哲学 |
+| kozi | 人生哲学 |
+| kozo | エピクロス主義 |
+| kozu | 快楽主義 |
+| kuze | 人文主義、ヒューマニズム |
+| kuzi | 実存主義 |
+| kuzo | 不条理主義 |
+| kozebi | ストア派の人 |
+| kezibi | 哲学者 |
+
+## 物理
+
+| 単語 | 日本語 |
+|---|---|
+| sata | 加速度 |
+| sate | 力積 |
+| sati | 力（物理） |
+| sato | 摩擦 |
+| seta | 重力 |
+| sete | 電磁気力 |
+| seti | 基本相互作用 |
+| seto | 強い力（物理） |
+| setu | 弱い力（物理） |
+| sita | ガンマ線 |
+| site | 紫外線 |
+| siti | 波（物理） |
+| sito | 赤外線 |
+| situ | 電波 |
+| sota | 中性子 |
+| sote | 陽子 |
+| soti | 素粒子、亜原子粒子 |
+| soto | 電子 |
+| sotu | 光子 |
+| suta | 電圧 |
+| sute | 電流 |
+| suti | 電気回路 |
+| suto | 電気抵抗 |
+| sutu | 絶縁体 |
+| satavi | 加速させる |
+
+## かけらと山
+
+| 単語 | 日本語 |
+|---|---|
+| pana | かたまり（大きな） |
+| pane | 一つ、一片 |
+| pani | 破片、かけら |
+| pano | パンくず |
+| panu | ほこり、粉 |
+| pona | 大きな山（物の） |
+| pone | 山積み、盛り |
+| poni | 積み重ね |
+| pono | 小さな山（物の） |
+| ponu | ひとにぎり |
+
+## 場所
+
+| 単語 | 日本語 |
+|---|---|
+| dala | 頂上、てっぺん |
+| dale | 表面 |
+| dali | 中間 |
+| dalo | 土台 |
+| dalu | 底 |
+| dela | 距離 |
+| deli | 位置 |
+| delo | 付近 |
+| dila | 環境、周囲 |
+| dile | 地域、区域 |
+| dili | 場所 |
+| dilo | すみ |
+| dilu | 正確な地点 |
+| dola | 正面、表 |
+| doli | 側面 |
+| dolu | 裏 |
+| dilivi | 位置を特定する |
+| dilihi | 座標 |
+| xeye | 対角の、斜め |
+| doliri | かに |
+
+## 植物
+
+| 単語 | 日本語 |
+|---|---|
+| prala | ジャングル |
+| prale | やしの木 |
+| prali | 松の木 |
+| prela | 花束 |
+| prele | ばら |
+| preli | 花 |
+| prelo | 花びら |
+| prelu | つぼみ、芽 |
+| prila | やぶ、低木 |
+| prile | つる植物 |
+| prili | 植物 |
+| prilo | 茎 |
+| prilu | とげ |
+| prola | 芝生 |
+| prole | 菜園 |
+| proli | 庭園 |
+| prolo | 草 |
+| prolu | 海藻 |
+| pruli | 根 |
+| prulu | 種（植物の） |
+| prilidi | 温室 |
+| padiri | こけ |
+| irori | ハーブ、薬草 |
+| ivoru | 苗 |
+| prilosa | 木の幹 |
+| proloso | わら |
+| preluvi | 芽を出す |
+| prilesi | かご |
+| prolidi | あずまや |
+| proliri | いちじく |
+| priluri | パイナップル |
+| pruluri | いちご |
+| prolovi | 草取りをする |
+| prelivi | 花が咲く |
+| prelovi | しおれる |
+| prolori | 草むら、背の高い草 |
+| prolosi | 干し草 |
+| prilura | サボテン |
+| preliru | はちどり |
+| pralira | パラナマツ（アラウカリア） |
+| prolora | 竹 |
+
+## 指し手とプレー
+
+| 単語 | 日本語 |
+|---|---|
+| gida | ヘディング |
+| gide | シュート、投げ |
+| gido | ドリブル |
+| gidu | スライディングタックル |
+| gidavi | ヘディングする |
+| gidovi | ドリブルする |
+
+## 政治
+
+| 単語 | 日本語 |
+|---|---|
+| mala | 民主主義 |
+| mali | 政治体制 |
+| malu | 独裁 |
+| mela | 独立 |
+| mele | 自治、自律 |
+| melo | 依存 |
+| melu | 植民地 |
+| mula | 反乱 |
+| mule | ストライキ |
+| muli | 抗議 |
+| mulo | 嘆願書 |
+| mulivi | 抗議する |
+| meluvi | 植民地にする |
+| malubi | 独裁者 |
+| mulibi | 活動家、抗議する人 |
+
+## 分量
+
+| 単語 | 日本語 |
+|---|---|
+| nuke | 一人前、分量 |
+| nuko | 一切れ |
+| nuku | ひとつまみ |
+
+## ポジションとリスク
+
+| 単語 | 日本語 |
+|---|---|
+| nana | レバレッジ |
+| nane | 証拠金 |
+| nani | 取引サイズ |
+| nanu | ポジションなし |
+| nena | ロット（取引単位） |
+| nene | ミニロット |
+| neni | 取引の単位 |
+| neno | ポイント（価格の） |
+| nenu | ピップ |
+| nina | 資産の最高点 |
+| nini | 資産曲線 |
+| ninu | ドローダウン |
+| nona | ロング（買い持ち） |
+| noni | ポジションを持たないこと |
+| nonu | ショート（売り持ち） |
+| nuna | 流動性 |
+| nuni | 出来高 |
+| nuno | スリッページ |
+| nunu | スプレッド（価格差） |
+| nanavi | レバレッジをかける |
+| nanuvi | ポジションをすべて閉じる |
+
+## 権力
+
+| 単語 | 日本語 |
+|---|---|
+| mava | 権力 |
+| mave | 権威 |
+| mavu | 服従 |
+| meva | 責任感 |
+| mevi | 規律 |
+| mevo | 習慣、くせ |
+| mevu | 不注意 |
+| miva | 命令 |
+| mive | 要求 |
+| mivi | 意図 |
+| mivo | 依頼、頼み |
+| mivu | 提案、おすすめ |
+| mova | 支配、熟達 |
+| move | 圧力、プレッシャー |
+| movi | 抵抗 |
+| movo | 譲歩 |
+| movu | 降伏 |
+| mivavi | 命令する |
+| mivovi | ていねいに頼む |
+| mivuvi | すすめる、提案する |
+| movevi | 圧力をかける |
+| agisuhi | 階層、ヒエラルキー |
+
+## 値動き
+
+| 単語 | 日本語 |
+|---|---|
+| nala | 上昇トレンド |
+| nale | 反発（価格の） |
+| nali | 横ばい相場 |
+| nalo | 調整（価格の） |
+| nalu | 下降トレンド |
+| nela | 抵抗線 |
+| neli | 現在の価格 |
+| nelu | 支持線 |
+| nila | ローソク足の高値 |
+| nili | ローソク足 |
+| nilu | ローソク足の安値 |
+| nola | ブレイクアウト（価格の） |
+| noli | 価格帯の試し |
+| nolu | だまし（偽のブレイクアウト） |
+| nula | 熱狂相場 |
+| nule | 強欲（市場の） |
+| nuli | 市場心理 |
+| nulo | 恐怖（市場の） |
+| nulu | 投げ売り |
+| nolavi | ブレイクアウトする |
+| nalovi | 調整する（価格が） |
+
+## 確率と強調
+
+| 単語 | 日本語 |
+|---|---|
+| hafa | きっと、確かに |
+| hafi | もしかすると、ありうる |
+| hifa | 主に |
+| hife | 特に |
+| hifi | ～さえ、～も含めて |
+| hifo | 単に |
+| hifu | ～すら（～ない） |
+| hefi | 可能性 |
+
+## 手順
+
+| 単語 | 日本語 |
+|---|---|
+| gava | 革命 |
+| gave | 発展 |
+| gavi | 過程 |
+| gavo | 段階 |
+| gavu | 手順（一つの） |
+| geva | 活動 |
+| geve | 操作 |
+| gevi | 運動、動き |
+| gevo | 働き、機能 |
+| gevu | 身ぶり |
+| giva | 創造 |
+| give | 生産 |
+| givi | 行為 |
+| givo | 使用 |
+| givu | 消耗 |
+| gova | 衝撃、インパクト |
+| gove | 影響 |
+| govi | 結果、効果 |
+| govo | 反応 |
+| govu | 名残、痕跡 |
+| guva | 使命 |
+| guve | キャンペーン |
+| guvo | 試み |
+| guvu | 失敗、不具合 |
+| gavevi | 発展させる、開発する |
+| vumevi | 試してみる、体験する |
+| gevevi | 操作する、運用する |
+| govovi | 反応する |
+| givavi | 発明する |
+| givivi | 実践する、行使する |
+| govevi | 影響を与える |
+| guvuvi | 誤作動する、失敗する（機械が） |
+| guvi | 目標 |
+
+## 職業
+
+| 単語 | 日本語 |
+|---|---|
+| vapa | 将軍 |
+| vape | 大尉 |
+| vapi | 警察官 |
+| vapo | 兵士 |
+| vapu | 警備員、見張り |
+| vepa | 外科医 |
+| vepe | 心理士 |
+| vepi | 看護師 |
+| vepo | 薬剤師 |
+| vepu | ベビーシッター |
+| vipa | 技術者、エンジニア |
+| vipe | 弁護士 |
+| vipi | 社員、従業員 |
+| vipo | 会計士 |
+| vipu | 秘書 |
+| vopa | 建築家 |
+| vope | れんが職人、建設作業員 |
+| vopi | 大工 |
+| vopo | 整備士 |
+| vopu | 塗装工、画家 |
+| vupa | 農家 |
+| vupe | 漁師 |
+| vupi | 羊飼い |
+| vupo | 猟師 |
+| vupu | 清掃員 |
+| vupovi | 狩りをする |
+| vipevi | 弁護士として働く |
+| vopeba | 現場監督 |
+| vipahi | 工学 |
+| vopahi | 建築（学） |
+| vopohi | 整備技術 |
+| vapoba | 古参兵、ベテラン |
+| depebi | メーカー、製造業者 |
+| xivibi | 運送業者 |
+| gekebi | 検査官 |
+
+## プログラミング
+
+| 単語 | 日本語 |
+|---|---|
+| kaka | フレームワーク |
+| kake | ライブラリ（コード） |
+| kaki | ソフトウェア |
+| kako | 関数（コード） |
+| kaku | コードの一行 |
+| keka | データベース |
+| keke | 表計算シート |
+| keki | データ構造 |
+| keko | バイト |
+| keku | ビット |
+| kika | アルゴリズム |
+| kike | ループ |
+| kiki | 命令、コマンド |
+| kiko | 変数 |
+| kiku | 定数 |
+| koka | システム障害 |
+| koke | フリーズ |
+| koki | バグ |
+| koko | システム警告 |
+| kuka | 要件 |
+| kuke | 試作品、プロトタイプ |
+| kuki | コンパイル |
+| kuko | ベータテスト |
+| kuku | 正式版 |
+| kakivi | プログラムを書く |
+| kokevi | 固まる、フリーズする（機械が） |
+| kukivi | コンパイルする |
+| kakibi | プログラマー |
+| kekibi | データサイエンティスト |
+
+## 公共の建物
+
+| 単語 | 日本語 |
+|---|---|
+| duha | 銀行 |
+| deha | 省、省庁 |
+| dehisi | 研究所、機関 |
+| dehi | 公的機関 |
+| deho | 部、部門 |
+| dehu | 支所、代理店 |
+| daha | 上院 |
+| dahe | 下院 |
+| dahi | 議会 |
+| duhe | 公証役場 |
+| duhu | 窓口、カウンター |
+| diha | 兵舎 |
+| dihe | 警察署 |
+| dihi | 詰所、署 |
+| dihu | 独房 |
+| dehe | 局（役所の） |
+| dehabi | 大臣 |
+
+## 出版
+
+| 単語 | 日本語 |
+|---|---|
+| kagasi | レコードプレーヤー |
+| kaga | コレクション、全集 |
+| kage | 版 |
+| kagi | 出版物 |
+| kago | ちらし |
+| kagu | 下書き |
+| kega | 著者 |
+| kege | 編集者 |
+| kegi | ジャーナリスト |
+| kego | 校正者 |
+| kegu | 読者 |
+| kiga | 報告書 |
+| kige | 記事、ルポ |
+| kigi | 語り、話 |
+| kigo | レビュー、批評 |
+| kigu | 見出し |
+| koga | 叙事詩 |
+| koge | 中編小説、連続ドラマ |
+| kogi | 文学 |
+| kogo | 短編小説 |
+| kogu | 寓話 |
+| kagivi | 出版する、公開する |
+| kuga | 脚本 |
+| kugi | 筋書き |
+| kugu | あらすじ |
+| kagevi | 編集する |
+| kigivi | 語る、記述する |
+| kigibi | 語り手、ナレーター |
+
+## 質
+
+| 単語 | 日本語 |
+|---|---|
+| fimi | 質、品質 |
+
+## 量
+
+| 単語 | 日本語 |
+|---|---|
+| ane | 増やす、増える |
+| ena | 減らす、減る |
+| ani | 数える、加える |
+| ina | 引く（数を） |
+| ano | 掛ける（数を）、何倍にもする |
+| ona | 割る（数を）、等しく分ける |
+| eno | 二倍 |
+| one | 半分 |
+| eni | 余る、残る |
+| ine | 足りない、欠けている |
+| ino | 少なくとも |
+| oni | 多くても |
+
+## 推論
+
+| 単語 | 日本語 |
+|---|---|
+| haza | 公理 |
+| haze | 前提 |
+| hazi | 命題 |
+| hazo | 推論 |
+| hazu | 系（数学） |
+| heza | 演繹 |
+| hezi | 推論、理屈 |
+| hezo | 類推 |
+| hezu | 帰納 |
+| hiza | 正（テーゼ） |
+| hizi | 合（ジンテーゼ） |
+| hizu | 反（アンチテーゼ） |
+| hoza | 一貫性 |
+| hozi | 弁証法 |
+| hozo | 逆説、パラドックス |
+| hozu | 詭弁 |
+| hezavi | 演繹する、推し量る |
+| hezuvi | 帰納する |
+| hizivi | 総合する、まとめ上げる |
+| huza | 定理 |
+| huzi | 数学の証明 |
+| huzu | 予想（数学） |
+| kiruvi | 仮定する |
+
+## 人間関係
+
+| 単語 | 日本語 |
+|---|---|
+| lilu | 配偶者（夫・妻） |
+| lala | 恋人 |
+| lale | 仲間、パートナー |
+| lalo | 隣人（近所の人） |
+| lalu | 客、招待客 |
+| lela | リーダー |
+| lele | 共同経営者 |
+| leli | 同僚、仲間 |
+| lelo | 会員、メンバー |
+| lelu | フォロワー、信奉者 |
+| lila | 結婚 |
+| lile | 恋愛関係、関係 |
+| lili | 知り合い |
+| lilo | 待ち合わせ、デート |
+| loli | ライバル |
+| irbidi | 隠れ場所 |
+| adivi | 到着 |
+| akrisi | 贈り物、プレゼント |
+
+## 地形
+
+| 単語 | 日本語 |
+|---|---|
+| yadi | 丘 |
+| yadu | 坂、斜面 |
+| yoda | 峡谷 |
+| yodi | 谷 |
+| yodu | がけ |
+| yida | 平野 |
+| yide | 砂漠 |
+| yidi | 野原 |
+| yuda | 噴火口、クレーター |
+| yudi | 洞窟 |
+| yudo | 穴 |
+| yudu | 深い淵 |
+| yudodu | 裂け目 |
+| yudovi | 穴をあける |
+| yade | 高原 |
+| yido | オアシス |
+| yudodi | 巣穴 |
+| yada | 山脈 |
+| paduda | 砂丘 |
+| yulava | 津波 |
+
+## 宗教と伝説
+
+| 単語 | 日本語 |
+|---|---|
+| loni | 空想の生き物 |
+| leno | 祈り |
+| lenovi | 祈る |
+| line | 罪（宗教の） |
+| lana | 天使 |
+| lane | 預言者 |
+| lano | 悪魔（悪霊） |
+| lanu | 魔王、サタン |
+| lena | 聖書 |
+| lene | 福音 |
+| leni | 説教 |
+| lenu | 異端 |
+| lina | 神学 |
+| lini | 宗教 |
+| lino | 教義 |
+| linu | 宗派 |
+| lona | 妖精 |
+| lone | ドラゴン、竜 |
+| lono | 吸血鬼 |
+| lonu | モンスター |
+
+## くり返し
+
+| 単語 | 日本語 |
+|---|---|
+| prekuku | こだま、エコー |
+| izuzu | 落ち続ける |
+| zararu | 点滅する、ちらつく |
+| hikuku | のどを鳴らす（猫が） |
+| bivava | 振る、揺さぶる |
+| ebribri | ぱちぱち音を立てる |
+| bivuvu | いびきをかく |
+| besoso | 拍手する、拍手 |
+| eruru | 沸騰する |
+| kahehe | メタブック（書物についての書物） |
+
+## 生殖
+
+| 単語 | 日本語 |
+|---|---|
+| lire | 妊娠 |
+| liri | 性行為 |
+
+## 道路と工場
+
+| 単語 | 日本語 |
+|---|---|
+| davi | 道、道のり |
+| davo | 通り、道 |
+| davu | 路地 |
+| dava | 高速道路 |
+| dave | 大通り |
+| dive | 近道 |
+| diva | 入口、アクセス |
+| divi | 交差点 |
+| divo | 回り道 |
+| divu | 通行止め |
+| divuvi | ふさぐ、ブロックする |
+| vedadi | 鉄道 |
+
+## 規則と管理
+
+| 単語 | 日本語 |
+|---|---|
+| maka | 法令、布告 |
+| make | 義務（契約などの） |
+| maki | 規則、規約 |
+| mako | 指針 |
+| maku | 基準 |
+| meka | 許可 |
+| meke | 承認 |
+| meki | 手続き |
+| meko | 停止、保留 |
+| meku | 禁止 |
+| mika | 指導力 |
+| mike | 調整、まとめること |
+| miki | 管理、経営 |
+| miko | 監督 |
+| miku | 従属 |
+| moki | イデオロギー |
+| mikevi | 調整する、まとめる |
+| mikivi | 管理する、経営する |
+| makivi | 規制する、規則を定める |
+
+## 度合い：つながりと自由
+
+| 単語 | 日本語 |
+|---|---|
+| fre | 余裕を持って |
+| fri | ほどよく収まって |
+| fro | 限られて |
+
+## 度合い：特定
+
+| 単語 | 日本語 |
+|---|---|
+| tra | 固有名詞のしるし |
+| tre | 特定の |
+| tri | どんな～でも |
+| tro | 総称的な、一般的な |
+| tru | ある～、ひとつの |
+
+## 度合い：住まい
+
+| 単語 | 日本語 |
+|---|---|
+| fla | 根を下ろして |
+| fle | しっかり落ち着いて |
+| fli | 住みついて |
+| flo | 一時的にいて、通りがかりで |
+| flu | 居場所のない |
+
+## 度合い：気持ち
+
+| 単語 | 日本語 |
+|---|---|
+| gla | 愛する |
+| gle | 好き、気に入る |
+| gli | 何とも思わない |
+| glo | あまり好きではない |
+| glu | 憎む、大嫌い |
+
+## 度合い：存在
+
+| 単語 | 日本語 |
+|---|---|
+| dra | 実際に、本当に |
+| dre | ある程度、部分的に |
+| dri | ～かもしれない、可能性として |
+| dro | もし～なら…だろう（現実ではないこと） |
+| dru | 見せかけの、幻の |
+
+## 度合い：回数
+
+| 単語 | 日本語 |
+|---|---|
+| kla | いつも |
+| kle | よく、しばしば |
+| kli | ときどき |
+| klo | めったに～ない |
+| klu | 決して～ない |
+
+## 度合い：自分らしさ
+
+| 単語 | 日本語 |
+|---|---|
+| bla | まるごと、すっかり |
+| ble | 生まれつき、本来 |
+| bli | 自分の役割で |
+| blo | 自分の一部で |
+| blu | 我を忘れて |
+
+## 度合い：強さ
+
+| 単語 | 日本語 |
+|---|---|
+| gra | ものすごく、非常に |
+| gre | かなり、とても |
+| gri | 中くらい |
+| gro | 少し、ちょっと |
+| gru | ほとんど～ない |
+
+## 度合い：所有
+
+| 単語 | 日本語 |
+|---|---|
+| kra | 所有する |
+| kre | 持っている |
+| kri | 一緒に使う、分け合って持つ |
+| kro | 使う |
+| kru | 持っていない、欠いている |
+
+## 度合い：感覚
+
+| 単語 | 日本語 |
+|---|---|
+| bra | 触覚、手ざわり |
+| bre | 聴覚 |
+| bri | 見る |
+| bro | 嗅覚 |
+| bru | 味覚 |
+
+## 度合い：意志
+
+| 単語 | 日本語 |
+|---|---|
+| pla | 断固として、きっぱり |
+| plo | しぶしぶ |
+| plu | 意に反して、無理やり |
+
+## 学校
+
+| 単語 | 日本語 |
+|---|---|
+| kuda | 満点 |
+| kude | 合格点、合格 |
+| kudi | 成績 |
+| kudo | 補習、再試験 |
+| kudu | 落第 |
+| kudevi | 進級させる、合格させる |
+| kuduvi | 落第させる |
+
+## 学校教育
+
+| 単語 | 日本語 |
+|---|---|
+| daki | 学校 |
+| daka | 大学 |
+| dake | 単科大学 |
+| teki | 講座、コース |
+| teku | 授業 |
+| dika | キャンパス |
+| dike | 講堂 |
+| diki | 研究室、実験室 |
+| diko | スタジオ |
+| diku | ブース |
+| dakaba | 学長 |
+| dakahi | 大学入試 |
+| dakihi | 入学手続き、登録 |
+| dakiva | 学校中退 |
+| dako | 幼稚園 |
+| daku | 保育園 |
+| dakihivi | 入学手続きをする、登録する |
+| dakiba | 先輩 |
+| dakibu | 後輩 |
+
+## 科学
+
+| 単語 | 日本語 |
+|---|---|
+| kiyi | 科学 |
+| kiyo | 研究（科学の） |
+| kiyu | 科学者 |
+| kiya | 科学的発見 |
+| kiye | 実験 |
+
+## 得点
+
+| 単語 | 日本語 |
+|---|---|
+| gapa | 記録（最高の） |
+| gape | メダル |
+| gapi | 得点、スコア |
+| gapo | 引き分け |
+| gapu | 敗退 |
+| gepa | フォワード |
+| gepi | ミッドフィルダー |
+| gepo | ディフェンダー |
+| gepu | ゴールキーパー |
+| gipa | ボクシング |
+| gipe | 陸上競技 |
+| gipi | 水泳 |
+| gipo | 自転車競技 |
+| gipu | ゴルフ |
+| gopa | ラグビー |
+| gope | ハンドボール |
+| gopi | バレーボール |
+| gupi | 審判 |
+| gapova | 引き分ける |
+| gapivi | 得点する |
+| gipobi | 自転車に乗る人、自転車選手 |
+| gupa | 退場（レッドカード） |
+| gupe | ペナルティーキック |
+| gupo | コーナーキック |
+| gupu | スローイン |
+| gupive | 笛を吹く（審判が） |
+| gupisi | ホイッスル、笛（審判の） |
+
+## スクリーン
+
+| 単語 | 日本語 |
+|---|---|
+| keba | ヒーロー |
+| kebe | 主人公 |
+| kebi | 登場人物 |
+| kebo | 脇役 |
+| kebu | 悪役 |
+| koba | シーズン（番組の） |
+| kobe | エピソード、話 |
+| kobi | 場面、シーン |
+| kobo | 抜粋 |
+| kobu | 字幕 |
+| kuba | コメディー、喜劇 |
+| kube | 冒険もの |
+| kubi | ジャンル（物語の） |
+| kubo | ドラマ |
+| kubu | 悲劇 |
+
+## さがす
+
+| 単語 | 日本語 |
+|---|---|
+| yaki | 探検 |
+| yakivi | 探検する |
+
+## 感覚
+
+| 単語 | 日本語 |
+|---|---|
+| praki | 手ざわり、質感 |
+| preki | 音 |
+| preku | かさかさいう音 |
+| prike | 色 |
+| priki | 見た目、外見 |
+| priku | 影 |
+| proki | におい |
+| pruki | 味 |
+| irbisi | 人影、シルエット |
+| ibrihi | 反射、映った姿 |
+| usahi | 閉まる音 |
+| asuhi | 開く音 |
+| aya | 感じる |
+| bosohi | 足音 |
+| irbohi | 悪臭 |
+| prikevi | 塗る、色をつける |
+| pruka | 辛い |
+| pruko | すっぱい |
+| pruku | 苦い |
+| prukari | しょうが |
+| prukusi | マテ茶 |
+| prukusa | マテ茶の器（ひょうたん） |
+| prukusu | マテ茶のストロー |
+| prukuri | マテの葉 |
+| prekihi | 韻、脚韻 |
+| prokiri | スカンク、オポッサム |
+| prikeri | こんごういんこ |
+| prokira | ユーカリ |
+| pruke | 塩辛い |
+
+## 応対
+
+| 単語 | 日本語 |
+|---|---|
+| dapisi | 店舗、事業所 |
+| dipebi | パン職人 |
+
+## 裁縫
+
+| 単語 | 日本語 |
+|---|---|
+| vinidi | 衣装ラック |
+| vanisi | 針 |
+| vini | 布 |
+| vinisa | スーツ、背広 |
+| vono | ポケット |
+| vinivi | 着る、服を着せる |
+| viniso | フェルト |
+| vanidu | 縫い目、ステッチ（一針） |
+| vanisu | 指ぬき |
+| vinibi | ミイラ |
+| vana | 刺しゅう |
+| vane | レース（布） |
+| vani | 縫い目、裁縫 |
+| vano | 継ぎ当て |
+| vanu | 破れ |
+| vena | ファスナー |
+| vene | バックル |
+| veni | 留め具 |
+| veno | ボタン（服の） |
+| venu | ピン |
+| vina | ジーンズ |
+| vine | ビロード |
+| vinu | ニット生地 |
+| vino | リネン（麻） |
+| vona | 襟ぐり |
+| voni | 型紙 |
+| vonu | すそ |
+| vuna | 色鮮やかな |
+| vuni | 模様、柄 |
+| vuno | しま模様 |
+| venovi | ボタンをとめる |
+| vanavi | 刺しゅうする |
+| vanovi | 継ぎを当てる |
+| vanibi | 仕立て屋、裁縫師 |
+| vanisa | ミシン |
+| vinisu | 端切れ |
+| vinide | テント、露店 |
+| vinida | 野営地、キャンプ場 |
+| vunora | しまうま |
+
+## 形
+
+| 単語 | 日本語 |
+|---|---|
+| fisi | 形 |
+| afisusi | 板 |
+| uvenasi | 紙やすり |
+| anivuvi | なめらかにする、アイロンをかける |
+| anivusi | アイロン |
+| anixusa | ボンバーシャ（ガウチョのズボン） |
+| arisuru | アルマジロ |
+
+## 店と仕事
+
+| 単語 | 日本語 |
+|---|---|
+| dapi | 市場 |
+| dopi | レストラン |
+| dapo | 店 |
+| depa | 発電所 |
+| depe | 工場 |
+| depi | 職場 |
+| depo | 作業場 |
+| dapusi | 屋台 |
+| dapa | ショッピングモール |
+| dape | スーパー |
+| dipa | 薬局 |
+| dopu | バー |
+| dopo | 軽食店 |
+| dipe | パン屋 |
+| dapu | 売店 |
+| dopa | ステーキ店 |
+| dope | ピザ屋 |
+| dipo | ケーキ屋 |
+| dipu | 肉屋 |
+
+## 公演
+
+| 単語 | 日本語 |
+|---|---|
+| guna | ショー、公演 |
+| gune | コンサート |
+| guni | ライブ |
+| guno | リハーサル |
+| gunu | 即興 |
+| gunovi | リハーサルをする |
+| gunuvi | 即興で演奏する |
+
+## 記号とシミュラークル
+
+| 単語 | 日本語 |
+|---|---|
+| saha | 忠実な反映 |
+| sahe | 表象、表現 |
+| sahi | 記号（記号論） |
+| saho | シミュレーション |
+| sahu | シミュラークル |
+| seha | 超現実（ハイパーリアル） |
+| siha | 夢中にさせること |
+| sihi | 誘惑 |
+| sihu | 幻滅 |
+| sahovi | シミュレーションする |
+| sahevi | 表現する、描き出す |
+| sihivi | 誘惑する |
+
+## 空
+
+| 単語 | 日本語 |
+|---|---|
+| zada | 銀河 |
+| zade | 星座 |
+| zadi | 宇宙空間 |
+| zedi | 星 |
+| zedo | 彗星 |
+| zedu | 流れ星 |
+| zidi | 惑星 |
+| zido | 衛星 |
+| zidu | 小惑星 |
+| zoda | 夜明け、日の出 |
+| zode | 虹 |
+| zodi | 地平線、水平線 |
+| zodu | 夕暮れ、日の入り |
+| zuda | 日食、月食 |
+| zudu | ブラックホール |
+| zado | 星雲 |
+| zeda | 超新星 |
+| zida | 太陽系 |
+
+## SNS
+
+| 単語 | 日本語 |
+|---|---|
+| laya | 有名人 |
+| laye | インフルエンサー |
+| layi | プロフィール |
+| layo | ユーザー |
+| layu | 匿名の人 |
+| liya | ライブ配信 |
+| liye | 投稿 |
+| liyi | ウェブページ |
+| liyo | いいね |
+| liyu | 通知 |
+
+## 柔らかい物質
+
+| 単語 | 日本語 |
+|---|---|
+| pema | プラスチック |
+| peme | ゴム |
+| pemi | 工作用粘土 |
+| pemo | ジェル |
+| pemu | 泡、フォーム |
+
+## 歌
+
+| 単語 | 日本語 |
+|---|---|
+| geri | 音楽 |
+| gere | 歌 |
+| gera | アルバム（音楽） |
+| gero | サビ、リフレイン |
+| geru | 節（歌の） |
+
+## 音と音楽
+
+| 単語 | 日本語 |
+|---|---|
+| ebrisi | 鐘、ベル |
+| ebrisa | 大きな鐘 |
+| ebrisu | 鈴、小さなベル |
+| ebriti | 鐘の音、一打ち |
+| ebribi | 鐘を鳴らす人 |
+| gogedu | 鍵（鍵盤の） |
+| gerivi | 演奏する |
+| bososi | ペダル |
+| gerihi | 楽譜 |
+| gerevu | 鼻歌を歌う |
+| gogebi | ピアニスト |
+
+## 音と反応
+
+| 単語 | 日本語 |
+|---|---|
+| blem | ゴーン（鐘の音） |
+| tek | かちっ、ちょきん |
+| krak | ぱきっ、ばりっ |
+| kak | カー（からすの声） |
+| tin | ちりん、かちん（ガラスの音） |
+| ue | あれ？（軽い疑問） |
+| ai | 痛い！ |
+| ei | おい、ねえ |
+| ua | わあ（感心） |
+| mian | にゃあ |
+| tik | ちく（時計の音の片方） |
+| tak | たく（時計の音の片方） |
+| tik tak | チクタク |
+| hum | うーん、ふむ |
+| atix | はくしょん |
+| ui | うわっ（軽い驚き） |
+| dun | どすん |
+| tek tek | ちょきちょき |
+
+## 特別な乗り物
+
+| 単語 | 日本語 |
+|---|---|
+| vaza | 宇宙船 |
+| vaze | ヘリコプター |
+| vazi | 航空機 |
+| vazo | パラシュート |
+| veza | 救急車 |
+| veze | パトカー |
+| vezi | タクシー |
+| vezo | トラクター |
+| vezu | トレーラー、レッカー車 |
+
+## 話すこと
+
+| 単語 | 日本語 |
+|---|---|
+| haki | 質問 |
+| heki | 会話 |
+| hika | 叫び声 |
+| hiki | 声 |
+| hiku | つぶやき、ささやき声 |
+| huki | 答え |
+| eflihi | 警告、お知らせ |
+| eduhi | 呼びかけ、招待 |
+| ihehi | うわさ話、ゴシップ |
+| eglihi | ほめことば |
+| hoki | 話し方 |
+| haka | 尋問 |
+| hake | アンケート |
+| heka | 論争 |
+| heke | 対話 |
+| heko | おしゃべり |
+| heku | ささやき |
+| hoka | 雄弁術 |
+| hoko | なまり |
+| hoku | スラング、俗語 |
+| hakivi | 尋問する |
+| hekivi | 対話する |
+
+## スポーツ（基本）
+
+| 単語 | 日本語 |
+|---|---|
+| gaba | 選手権 |
+| gabe | トーナメント |
+| gabi | スポーツ |
+| gabo | 練習、トレーニング |
+| gabu | 準備運動 |
+| geba | チャンピオン |
+| gebe | 監督、コーチ |
+| gebi | 運動選手 |
+| gebo | ファン（スポーツの） |
+| gebu | 控え選手 |
+| giba | バスケットボール |
+| gibe | サッカー |
+| gibi | ボール |
+| gibo | テニス |
+| gibu | 卓球 |
+| goba | ゴール（得点） |
+| gobe | キック |
+| gobi | プレー |
+| gobo | パス |
+| gobu | 反則、ファウル |
+| guba | 競走、レース |
+| gube | 筋力トレーニング |
+| gubi | 運動 |
+| gubo | 散歩、歩くこと |
+| gubu | ストレッチ |
+| gubivi | 運動する |
+| gabovi | 練習する、トレーニングする |
+| gebovi | 応援する（チームを） |
+| gabuvi | 準備運動をする |
+| gubuvi | 体を伸ばす |
+| gobadi | ゴールポスト |
+| gibadu | バスケットのゴール |
+| gebova | 応援団、サポーターの群れ |
+| gabidi | 更衣室 |
+| gubava | マラソン |
+| gebiba | 先発選手 |
+
+## スポーツ（種目と用語）
+
+| 単語 | 日本語 |
+|---|---|
+| gada | 登山 |
+| gade | スキー |
+| gadi | アドベンチャースポーツ |
+| gado | スケートボード |
+| gadu | サーフィン |
+| geda | 空手 |
+| gede | カポエイラ |
+| gedi | 武道、格闘技 |
+| gedo | 柔道 |
+| gedu | 柔術 |
+| gaduvi | サーフィンをする |
+| gadavi | 登る（よじ登る） |
+
+## スポーツの場所
+
+| 単語 | 日本語 |
+|---|---|
+| daga | スタジアム |
+| dage | 体育館 |
+| dagi | コート（競技の） |
+| dago | ジム |
+| dagu | プール |
+
+## 舞台とスタイル
+
+| 単語 | 日本語 |
+|---|---|
+| gesa | 豪華さ |
+| gese | 上品さ |
+| gesi | スタイル |
+| gesu | だらしなさ |
+| gisa | 新しさ |
+| gise | 流行の動き |
+| gisi | ファッション、流行 |
+| giso | 習慣 |
+| gisu | すたれること |
+| gosa | クラシックな、古典的な |
+| gose | 伝統的な |
+
+## 人生の段階
+
+| 単語 | 日本語 |
+|---|---|
+| tabi | 人生の段階 |
+| tabe | 成人期 |
+| tabo | 思春期 |
+| tebi | 世代 |
+
+## 供述
+
+| 単語 | 日本語 |
+|---|---|
+| hana | 宣言、声明 |
+| hane | 主張 |
+| hani | 表現 |
+| hano | 言及 |
+| hanu | 省略、言い落とし |
+| hena | 賛辞、敬意 |
+| hene | 推薦 |
+| heni | 評価 |
+| heno | 苦情 |
+| henu | 侮辱 |
+| henevi | 勧める、推薦する |
+| henivi | 評価する |
+| henuvi | 侮辱する、ののしる |
+
+## 物質の状態
+
+| 単語 | 日本語 |
+|---|---|
+| sagi | 物質の状態 |
+| saga | 固体 |
+| sage | ペースト状の |
+| sago | 液体 |
+| sagu | 気体 |
+| sega | 沸騰 |
+| sege | 融解 |
+| segi | 温度 |
+| sego | 冷却 |
+| segu | 凍結 |
+| siga | 仕事率（物理） |
+| sigi | エネルギー |
+| sigu | 慣性 |
+| sige | 放射、放射線 |
+| suga | 分子 |
+| suge | 原子 |
+| sugi | 粒子 |
+
+## 数の状態
+
+| 単語 | 日本語 |
+|---|---|
+| nara | 正の数 |
+| nari | 絶対値 |
+| naru | 負の数 |
+| nera | より大きい |
+| nere | 以上 |
+| neri | 等しい |
+| nero | 以下 |
+| neru | より小さい |
+| nira | 平角 |
+| nire | 鈍角 |
+| niri | 直角 |
+| niro | 鋭角 |
+| niru | 零角 |
+| nora | 積（数学） |
+| nore | 和（数学） |
+| nori | 計算結果 |
+| noro | 差（数学） |
+| noru | 商（数学） |
+| nura | 全体集合 |
+| nure | 和集合 |
+| nuri | 集合（数学） |
+| nuro | 共通部分（集合） |
+| nuru | 空集合 |
+
+## 石と土
+
+| 単語 | 日本語 |
+|---|---|
+| pada | 山 |
+| pedo | 泥 |
+| padi | 石、岩 |
+| pedi | 土、大地 |
+| pede | 粘土 |
+| padu | 砂 |
+| pade | 大岩 |
+| pado | 砂利 |
+| peda | 土くれ |
+| pedu | ぬかるみ、ヘドロ |
+
+## 構造
+
+| 単語 | 日本語 |
+|---|---|
+| sada | 先、端 |
+| sade | 層 |
+| sadi | 軸 |
+| sado | 側面、横 |
+| sadu | 基礎（建物の） |
+| seda | 城壁 |
+| sede | ダム、堤防 |
+| sedi | 障害物、仕切り |
+| sedo | 柵、フェンス |
+
+## 物質の種類
+
+| 単語 | 日本語 |
+|---|---|
+| sipu | 炭、石炭 |
+| sapa | 水素 |
+| sape | 酸素 |
+| sapi | 元素 |
+| sapo | 炭素 |
+| sepa | ビタミン |
+| sepe | たんぱく質 |
+| sepi | 物質（化学） |
+| sepo | 酸 |
+| sepu | 毒 |
+| sipi | 燃料 |
+| sopa | 核融合 |
+| sope | 核分裂 |
+| sopi | 化学反応 |
+| sopo | 酸化 |
+| sopu | 腐食 |
+| supa | アルカリ性の |
+| supi | pH |
+| sopovi | 酸化する |
+| sopivi | 化学反応を起こす |
+| sipidi | ガソリンスタンド |
+| sipidu | 燃料タンク |
+| sepusi | 農薬 |
+| sepuri | さそり |
+
+## 症状
+
+| 単語 | 日本語 |
+|---|---|
+| praha | けいれん発作 |
+| prahe | 息切れ |
+| prahi | 体調不良 |
+| praho | めまい |
+| prahu | 寒気、震え |
+| preha | 潰瘍 |
+| prehi | 消化不良 |
+| preho | 胸やけ |
+| prehu | ガス（おなかの） |
+| priha | やけど |
+| prihe | 腫れ |
+| prihi | 発疹 |
+| priho | あざ |
+| prihu | すり傷 |
+| proha | 嘔吐 |
+| prohe | 下痢 |
+| prohi | 分泌物 |
+| proho | たん（のどの） |
+| pruha | 不眠症 |
+| pruhi | 睡眠障害 |
+| pruhu | 眠気 |
+| prihevi | 腫れる |
+| prohavi | 吐く（食べた物を） |
+
+## テクニカル分析
+
+| 単語 | 日本語 |
+|---|---|
+| naxa | ファンダメンタル分析 |
+| naxi | 市場分析 |
+| naxu | テクニカル分析 |
+| nexa | 長期移動平均線 |
+| nexi | 移動平均線 |
+| nexu | 短期移動平均線 |
+| nixa | チャネルの上限 |
+| nixi | 価格チャネル |
+| nixu | チャネルの下限 |
+| noxa | 買われすぎ |
+| noxi | オシレーター |
+| noxu | 売られすぎ |
+| nuxa | 荒い値動き |
+| nuxi | 値動きの大きさ（ボラティリティ） |
+| nuxu | 動きのない相場 |
+
+## 技術
+
+| 単語 | 日本語 |
+|---|---|
+| kana | 人工知能 |
+| kane | ロボット |
+| kani | プログラム、アプリ |
+| kano | コード |
+| kanu | コンピューターウイルス |
+| kena | ネットワーク |
+| kene | ウェブサイト |
+| keni | ファイル |
+| keno | フォルダー |
+| kenu | パスワード |
+| kina | サーバー |
+| kine | キーボード |
+| kini | データ |
+| kino | マウス（パソコンの） |
+| kinu | キー、ボタン |
+| kona | コンピューター、デスクトップ |
+| kone | ノートパソコン |
+| koni | コンピューター機器 |
+| kono | タブレット |
+| konu | スマートウォッチ |
+| kuna | マザーボード |
+| kune | グラフィックボード |
+| kuni | 電子部品 |
+| kuno | プロセッサー、CPU |
+| kunu | チップ |
+| kinevi | 文字を打つ、入力する |
+
+## 気質
+
+| 単語 | 日本語 |
+|---|---|
+| bigi | 気質 |
+
+## 速さと表情（音楽）
+
+| 単語 | 日本語 |
+|---|---|
+| gaxa | プレスト |
+| gaxe | アレグロ |
+| gaxi | モデラート |
+| gaxo | アダージョ |
+| gaxu | ラルゴ |
+| gexa | アッチェレランド |
+| gexi | ア・テンポ |
+| gexu | リタルダンド |
+| gixa | フォルティッシモ |
+| gixe | フォルテ |
+| gixi | 強弱（音楽） |
+| gixo | ピアノ（弱く） |
+| gixu | ピアニッシモ |
+| goxa | クレッシェンド |
+| goxu | デクレッシェンド |
+| guxa | スタッカート |
+| guxe | アクセント（音楽） |
+| guxi | アーティキュレーション |
+| guxo | テヌート |
+| guxu | レガート |
+| gexavi | テンポを速める |
+| gexuvi | テンポを遅くする |
+| gixaxa | フォルティッシッシモ |
+| gixuxu | ピアニッシッシモ |
+| gaxaxa | プレスティッシモ |
+| gaxuxu | ラルギッシモ |
+
+## 任期
+
+| 単語 | 日本語 |
+|---|---|
+| mata | 再選 |
+| mati | 任期 |
+| matu | 辞任 |
+
+## 検査と方法
+
+| 単語 | 日本語 |
+|---|---|
+| naya | 本番口座 |
+| nayi | 取引口座 |
+| nayu | デモ口座 |
+| neya | フォワードテスト |
+| neyi | 戦略テスト |
+| neyu | バックテスト |
+| niya | セットアップ（取引の形） |
+| niye | エントリーのきっかけ |
+| niyi | エントリーの合図 |
+
+## 聖なるもの
+
+| 単語 | 日本語 |
+|---|---|
+| laze | 神々（パンテオン） |
+| lazi | 神 |
+| lazo | 神性、神格 |
+| leza | 奇跡 |
+| lezi | 信仰 |
+| lezo | 寺院、教会 |
+| lezu | 霊、魂 |
+| liza | 教会（信者の集まり） |
+| lize | 儀式（宗教の） |
+| lizi | 聖なるもの |
+| lizo | 祭壇 |
+| lizu | 司祭、聖職者 |
+| loza | 魔女 |
+| loze | 魔法 |
+| lozi | 伝統 |
+| lozo | お守り |
+| lozu | ご先祖さま |
+| luzi | 喪、悲しみに服すこと |
+| luzo | 墓 |
+| luzu | おばけ、幽霊 |
+| luzosi | 墓石 |
+| luzodi | 墓地 |
+| lezosu | 礼拝堂 |
+| irkadi | 容器、入れ物 |
+| lozesu | 魔法の杖（短い） |
+| lozehi | 呪文 |
+| lozevi | 魔法をかける |
+| lizisi | 十字架 |
+| lizibi | 聖人 |
+| lozesi | ポーション、魔法の薬 |
+| luzoda | 地下墓地 |
+| luzosa | 石棺 |
+| luzovi | 埋葬する |
+| lizidi | 聖域、聖地 |
+| lezobi | 修道士、僧 |
+| lezosa | 大聖堂 |
+| lezoda | 修道院、寺 |
+| lezoti | ミサ |
+| lazihi | 神話の体系 |
+
+## 自分
+
+| 単語 | 日本語 |
+|---|---|
+| baba | 高次の自己 |
+| babe | 目覚めた意識 |
+| babi | 自己 |
+| babo | ペルソナ |
+| babu | 影（心の） |
+| beba | 自分（主体） |
+| bebi | 隣人、相手 |
+| bebu | 他者性 |
+| bibe | 知性 |
+| bibi | 心、精神 |
+| bibu | 本能 |
+
+## 物理の理論
+
+| 単語 | 日本語 |
+|---|---|
+| saba | 宇宙論 |
+| sabe | 相対性理論 |
+| sabi | 物理理論 |
+| sabo | 熱力学 |
+| sabu | 量子力学 |
+| seba | 重ね合わせ（量子の） |
+| sebe | 量子もつれ |
+| sebi | 量子状態 |
+| sebu | 波動関数の収縮 |
+| siba | 反射（光の） |
+| sibe | 屈折 |
+| sibi | 光学 |
+| sibo | 回折 |
+| sibu | 吸収（光の） |
+| sibavi | 光を反射する |
+
+## 糸
+
+| 単語 | 日本語 |
+|---|---|
+| vela | ロープ |
+| veli | 糸 |
+| vele | ひも |
+| velo | 縫い糸 |
+| velu | 糸くず |
+
+## 時間
+
+| 単語 | 日本語 |
+|---|---|
+| tana | 永遠 |
+| tane | 千年紀 |
+| tani | 時代 |
+| tano | 世紀 |
+| tanu | 年 |
+| tena | 学期（半年） |
+| tene | 月（ひと月） |
+| teno | 二週間 |
+| tenu | 週 |
+| tina | 日、昼 |
+| tine | 朝 |
+| tini | 時（とき）、時間 |
+| tino | 午後 |
+| tinu | 夜 |
+| tona | 遠い未来 |
+| tone | 未来 |
+| toni | 現在 |
+| tono | 過去 |
+| tonu | 大昔、古代 |
+| tuna | 時間（一時間） |
+| tune | 分（ふん） |
+| tuni | 瞬間（ひととき） |
+| tuno | 一瞬 |
+| tunu | 秒 |
+| itisi | 時計 |
+| itisa | 塔の時計 |
+| itisu | 腕時計 |
+| evesi | 振り子 |
+| tinesu | 露、朝露 |
+| tinuti | 明け方前、深夜 |
+
+## できごとの時
+
+| 単語 | 日本語 |
+|---|---|
+| tifa | 将来 |
+| tife | 後ほど |
+| tifi | 現在は |
+| tifo | 最近 |
+| tifu | 昔、かつて |
+| taka | 予報、予測 |
+| take | 期待 |
+| takavu | 言い当てる、推測で当てる |
+
+## 体の組織
+
+| 単語 | 日本語 |
+|---|---|
+| yora | 器官系（体の） |
+| yori | 組織（体の） |
+| yoru | 神経細胞 |
+
+## 道具
+
+| 単語 | 日本語 |
+|---|---|
+| vavi | 道具 |
+| vava | おの |
+| vave | のこぎり |
+| vavo | ペンチ |
+| vavu | ドライバー（工具） |
+
+## 大会の段階
+
+| 単語 | 日本語 |
+|---|---|
+| goda | 決勝 |
+| gode | 準決勝 |
+| godi | 回戦、ラウンド |
+| godo | 準々決勝 |
+| godu | 決勝トーナメント |
+
+## おもちゃ
+
+| 単語 | 日本語 |
+|---|---|
+| gumi | おもちゃ |
+| guma | たこ（遊び） |
+| gume | 風船 |
+| gumo | 人形 |
+| gumu | こま |
+
+## 旅行
+
+| 単語 | 日本語 |
+|---|---|
+| vada | 飛行機 |
+| voda | 船 |
+| vadi | 乗り物 |
+| vodo | ボート |
+| vodosi | 帆 |
+| vodu | カヌー |
+| veda | 電車、列車 |
+| vede | 地下鉄 |
+| vedi | 切符 |
+| vedo | バス |
+| vedu | 路面電車 |
+| vida | トラック |
+| vide | 車 |
+| vidi | 旅、旅行 |
+| vido | オートバイ |
+| vidu | 自転車 |
+| vuda | 空港 |
+| vude | 港 |
+| vudi | 路線、ルート |
+| vudo | 駅 |
+| vudu | 停留所 |
+| vidivi | 旅行する |
+| vode | 潜水艦 |
+| vodavi | 航海する、帆走する |
+| videva | モータースポーツ |
+| vodi | 船舶 |
+
+## お菓子と嗜好品
+
+| 単語 | 日本語 |
+|---|---|
+| prama | はちみつ |
+| prame | チョコレート |
+| prami | お菓子、ごちそう |
+| pramo | クッキー、ビスケット |
+| pramu | あめ |
+| prema | ピザ |
+| preme | サンドイッチ |
+| premi | 塩味の軽食 |
+| premo | フライドポテト |
+| premu | ピーナッツ |
+| proma | カシャッサ（ブラジルの蒸留酒） |
+| prome | ビール |
+| promi | 炭酸飲料 |
+| promo | ジュース |
+| pruma | 麻薬 |
+| prume | アルコール、酒 |
+| prumi | 依存、悪い癖 |
+| prumo | たばこ |
+| prumovi | たばこを吸う |
+| premesa | ハンバーガー |
+
+## 三角法
+
+| 単語 | 日本語 |
+|---|---|
+| saya | サイン（正弦） |
+| sayi | 三角法 |
+| sayu | コサイン（余弦） |
+| seyi | タンジェント（正接） |
+
+## 真実
+
+| 単語 | 日本語 |
+|---|---|
+| hari | 意見 |
+| hera | 現実 |
+| here | 事実 |
+| heri | 事例、件 |
+| hero | うわさ |
+| heru | 思い違い |
+| hira | 証拠（決定的な） |
+| hire | 根拠 |
+| hiri | 論拠、議論 |
+| hiro | 手がかり |
+| hiru | 当て推量 |
+| hore | 正確さ |
+| hori | 結果 |
+| horo | うっかりミス |
+| hura | 啓示、暴露 |
+| hure | 告白、白状 |
+| huri | 秘密 |
+| huro | 変装、見せかけ |
+| huru | 詐欺、不正 |
+| hurovi | ふりをする、装う |
+| heruvi | だます |
+| hiruvi | 見積もる、推測する |
+| herobi | うわさ好きな人 |
+
+## 価値観
+
+| 単語 | 日本語 |
+|---|---|
+| bama | 人類 |
+| bami | 倫理 |
+| bame | 法律 |
+| bime | 権利 |
+| bimi | 価値 |
+| bimo | 務め、義務 |
+| bimu | 平等 |
+| bumi | 性格、人格 |
+| bamu | 良心 |
+| bumu | 尊厳 |
+| eflivi | 保護 |
+| umovi | 侵害、違反行為 |
+| oplivi | 取り決め、約束、用事 |
+| bima | 功績 |
+| bamo | 道徳 |
+| bimivi | 価値がある |
+
+## 野菜
+
+| 単語 | 日本語 |
+|---|---|
+| prupi | 野菜、豆類 |
+| propa | ケール |
+| prope | キャベツ |
+| propo | レタス |
+| propu | ルッコラ |
+| prupa | なす |
+| prupe | ピーマン、パプリカ |
+| prupo | きゅうり |
+| prupu | ビーツ |
+
+## 目に見えるしるし
+
+| 単語 | 日本語 |
+|---|---|
+| xaka | 旗 |
+| xake | 横断幕、帯 |
+| xaki | ポスター |
+| xako | バッジ |
+| xaku | シール、ステッカー |
+
+## 訪問
+
+| 単語 | 日本語 |
+|---|---|
+| lata | 宿泊させること |
+| late | 滞在 |
+| lati | 訪問 |
+| latu | 短い訪問 |
+
+## 美術
+
+| 単語 | 日本語 |
+|---|---|
+| sava | 彫刻 |
+| save | 絵画 |
+| savi | 視覚芸術 |
+| savo | 版画 |
+| savu | コラージュ |
+
+## 声と音符
+
+| 単語 | 日本語 |
+|---|---|
+| gaha | ソプラノ |
+| gahe | アルト |
+| gahi | 声種（合唱の） |
+| gaho | テノール |
+| gahu | バス（声） |
+| geha | シャープ（音楽） |
+| gehi | ナチュラル（音楽） |
+| gehu | フラット（音楽） |
+| giha | 高い音 |
+| gihi | 音（音符の） |
+| gihu | 低い音 |
+| goha | ト音記号 |
+| gohi | ハ音記号 |
+| gohu | ヘ音記号 |
+| gihivi | 調律する、チューニングする |
+| guha | 上主音 |
+| guhi | 音度 |
+| guhu | 導音 |
+| gehaha | ダブルシャープ |
+| gehuhu | ダブルフラット |
+
+## 水と海岸
+
+| 単語 | 日本語 |
+|---|---|
+| yula | 波（海の） |
+| yuli | 海岸 |
+| yulo | 浜辺 |
+| yala | 半島 |
+| yale | 湾 |
+| yali | 海辺、沿岸 |
+| yalo | 入り江、大きな湾 |
+| yalu | 海峡 |
+| yela | 滝 |
+| yele | 水の流れ |
+| yeli | 潮、潮の満ち引き |
+| yelo | 潟 |
+| yelu | 沼 |
+| yila | 貯水池 |
+| yile | ため池 |
+| yilo | マングローブ |
+| yola | 河口 |
+| yoli | 川の流れ、流路 |
+| yolo | 小さな沢 |
+
+## 水・油・氷
+
+| 単語 | 日本語 |
+|---|---|
+| pili | 水 |
+| pali | 氷 |
+| peli | 油 |
+| pelu | ガソリン |
+| pele | ディーゼル油 |
+| pela | 石油 |
+| palo | ひょう、あられ |
+| pala | 氷河 |
+| pale | 氷山 |
+| pila | 噴き出し、ほとばしり |
+| pile | 噴流 |
+| pilo | しずく |
+| pilu | しぶき |
+| pelo | 灯油 |
+| palu | 雪のひとひら |
+
+## 水辺
+
+| 単語 | 日本語 |
+|---|---|
+| dura | 海 |
+| dure | 川 |
+| duri | 湖 |
+| duru | 水たまり |
+| duro | 小川 |
+
+## 言い方
+
+| 単語 | 日本語 |
+|---|---|
+| faha | 幸いにも |
+| fahi | どうやら |
+| fahu | 残念ながら |
+| feha | 明らかに |
+| fehe | 率直に、心から |
+| fehi | おそらくは、～とされる |
+| fiha | 絶対に |
+| fihe | かなり |
+| fihi | 比較的 |
+| fiho | わずかに |
+| foha | 直接 |
+| fohe | 本人が、直接会って |
+| fohu | 間接的に |
+
+## 天気
+
+| 単語 | 日本語 |
+|---|---|
+| teli | 雨 |
+| tali | 風 |
+| taliva | 風車の羽根 |
+| tile | 稲妻 |
+| tili | 雷鳴 |
+| tala | 竜巻 |
+| talo | つむじ風 |
+| tela | 大雨 |
+| telo | 霧雨 |
+
+## 織物
+
+| 単語 | 日本語 |
+|---|---|
+| vuxa | 織機 |
+| vuxe | 編み物 |
+| vuxi | 織物 |
+| vuxo | かぎ針編み |
+| vuxivi | 織る |
+| vuxevi | 編み物をする |
+
+## ぬらす・乾かす
+
+| 単語 | 日本語 |
+|---|---|
+| pifa | ずぶぬれにする |
+| pifi | 湿らせる |
+| pifu | からからに乾かす |
+| pifo | 乾かす |
+| pife | ぬらす |
+
+## 時が残すもの
+
+| 単語 | 日本語 |
+|---|---|
+| pote | さび |
+| pota | 化石 |
+| poti | 残りかす、廃棄物 |
+| poto | 灰 |
+| potu | すす |
+
+## 車輪と変速
+
+| 単語 | 日本語 |
+|---|---|
+| xuve | 車輪、タイヤのホイール |
+| xuvo | タイヤ |
+| xovu | 歯車 |
+| xova | 滑車 |
+| xove | 伝動ベルト |
+| xovi | 動力伝達装置 |
+| xovo | 軸受け |
+| xuva | ばね |
+| xuvi | サスペンション（車の） |
+| xuvu | 緩衝装置 |
+
+## 野生の動物
+
+| 単語 | 日本語 |
+|---|---|
+| praga | ふくろう |
+| prage | はやぶさ、たか |
+| pragi | はと |
+| prago | おうむ |
+| pragu | こうもり |
+| prega | 象 |
+| prege | 熊 |
+| pregi | ライオン |
+| prego | 虎 |
+| pregu | 猿 |
+| priga | きりん |
+| prige | しか |
+| prigi | きつね |
+| prigo | うさぎ |
+| prigu | りす |
+| proga | 恐竜 |
+| proge | かめ |
+| progi | とかげ |
+| progo | かえる |
+| progu | くも |
+| pruga | さめ |
+| pruge | いるか |
+| prugi | あざらし |
+| prugo | ペンギン |
+| prugu | えび |
+| pregisa | たてがみ |
+| pregivi | ほえる（ライオンなどが） |
+| progudi | くもの巣 |
+
+## 木と繊維
+
+| 単語 | 日本語 |
+|---|---|
+| pebu | 絹 |
+| pebe | 綿、コットン |
+| peba | 羊毛、ウール |
+| pabe | 梁、角材 |
+| paba | 丸太 |
+| pabi | 木材 |
+| pabo | 棒 |
+| pabu | 小枝 |
+| pebi | 繊維 |
+
+## 仕事
+
+| 単語 | 日本語 |
+|---|---|
+| vume | 経験 |
+| vama | 産業、工業 |
+| vuma | 熟練、名人芸 |
+| vima | 作品、著作 |
+| veme | 親方、名人 |
+| voma | 取締役会、役員会 |
+| vome | 経営、管理 |
+| vime | 企画、プロジェクト |
+| vema | 上司、ボス |
+| vami | 会社 |
+| vimi | 仕事 |
+| vumi | 職業 |
+| vemi | 働く人、労働者 |
+| vomi | チーム |
+| vimo | サービス |
+| vemo | 手伝い、助手 |
+| vomo | 一団、クラス |
+| vumu | 習い始め、学び |
+| vimu | 作業、課題 |
+| vemu | 見習い |
+| vimevi | 計画する、企画する |
+| vame | 本社 |
+| vamo | 支社 |
+| vamu | フランチャイズ |
+| vimovi | 給仕する、サービスする |
+| vumo | 練習、実践 |
+| yapisi | 行列 |
+| yapivi | 並ぶ、列を作る |
+
+## 書くことと勉強
+
+| 単語 | 日本語 |
+|---|---|
+| kaha | 小説 |
+| kaho | 章 |
+| kahi | 詩 |
+| kahu | 詩の一行 |
+| kehe | 新聞 |
+| kehi | 物語、歴史 |
+| keho | 雑誌 |
+| kehu | ニュース |
+| kahe | 本 |
+| keha | 情報 |
+| koha | 言語、ことば |
+| kohe | 文、フレーズ |
+| kohi | 伝言、メッセージ |
+| kohu | 名前 |
+| kuha | アルファベット |
+| kuhu | 文字 |
+| kuhi | 記号 |
+| kuhe | 題名、タイトル |
+| kuho | 単語 |
+| ikosi | ペン |
+| ikohi | 文章、テキスト |
+| ikobi | 作家、書き手 |
+| ikodi | 事務所、オフィス |
+| ikosa | 黒板 |
+| ikosu | チョーク |
+| ikebi | 生徒、教え子 |
+| ikedi | 教室 |
+| ekibi | 先生、教師 |
+| ekivi | 教育、教えること |
+| ibrisi | 看板、標識 |
+| utrihi | しるし、跡 |
+| kahesu | ページ、紙一枚 |
+| afisi | 原物、オリジナル |
+| afalusi | コピー、写し |
+| afaluvi | コピーする、写す |
+| ikohu | リスト、一覧 |
+| ikehi | 試験、テスト（学校の） |
+| aprihi | 列、順序、順番 |
+| kosivi | 意味する |
+| kesivi | 勉強する、研究する |
+| kohivi | 送る |
+| kehivi | 物語る |
+| kahesa | 表紙 |
+| kuhosi | 行（文章の） |
+| keheri | 伝記 |
+| kohuvi | 名づける |
+| kehuvi | 報道する |
+| kehibi | 歴史家 |
+| kuhusu | 音節 |
+| kuhodi | 語彙 |
+| kuhavi | 読み書きを教える |
+| kuhuvi | つづりを言う |
+| kahedi | 本棚 |
+| ikoki | ikoki（この言語の名前）、読み書きする |
+| kuhohi | 発音 |

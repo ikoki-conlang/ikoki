@@ -1,6 +1,6 @@
 # Mirror practice
 
-*English · [Português](../../pt/study-and-examples/intermediary/vcv-practice.md) · [Español](../../es/study-and-examples/intermediary/vcv-practice.md)*
+*English · [Português](../../pt/study-and-examples/intermediary/vcv-practice.md) · [Español](../../es/study-and-examples/intermediary/vcv-practice.md) · [日本語](../../ja/study-and-examples/intermediary/vcv-practice.md)*
 
 [Back to the index](../../INDEX.md)
 

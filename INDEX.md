@@ -1,8 +1,8 @@
 # Index
 
-*English · [Português](pt/README.md) · [Español](es/README.md)*
+*English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.045a_
+_Version 0.046a_
 
 ## Where to go
 

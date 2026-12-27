@@ -1,6 +1,6 @@
 # 11. Coordenadas espaciais 3D
 
-*[English](../../docs/11-3D-spatial-coordinates.md) · Português · [Español](../../es/docs/11-3D-spatial-coordinates.md)*
+*[English](../../docs/11-3D-spatial-coordinates.md) · Português · [Español](../../es/docs/11-3D-spatial-coordinates.md) · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
 _Versão 0.044a_
 

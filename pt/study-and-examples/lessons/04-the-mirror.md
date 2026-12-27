@@ -1,6 +1,6 @@
 # Lição 4. O espelho
 
-*[English](../../../study-and-examples/lessons/04-the-mirror.md) · Português · [Español](../../../es/study-and-examples/lessons/04-the-mirror.md)*
+*[English](../../../study-and-examples/lessons/04-the-mirror.md) · Português · [Español](../../../es/study-and-examples/lessons/04-the-mirror.md) · [日本語](../../../ja/study-and-examples/lessons/04-the-mirror.md)*
 
 [Todas as lições](README.md)
 

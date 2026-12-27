@@ -1,6 +1,6 @@
 # 15. X: lado
 
-*[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md)*
+*[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
 _Versão 0.044a_
 

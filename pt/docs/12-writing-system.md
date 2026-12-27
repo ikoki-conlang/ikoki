@@ -1,6 +1,6 @@
 # 12. A escrita do ikoki
 
-*[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md)*
+*[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md) · [日本語](../../ja/docs/12-writing-system.md)*
 
 > **Versão 1.0.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
 

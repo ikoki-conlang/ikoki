@@ -1,6 +1,6 @@
 # Lição 5. Quanto?
 
-*[English](../../../study-and-examples/lessons/05-how-much.md) · Português · [Español](../../../es/study-and-examples/lessons/05-how-much.md)*
+*[English](../../../study-and-examples/lessons/05-how-much.md) · Português · [Español](../../../es/study-and-examples/lessons/05-how-much.md) · [日本語](../../../ja/study-and-examples/lessons/05-how-much.md)*
 
 [Todas as lições](README.md)
 

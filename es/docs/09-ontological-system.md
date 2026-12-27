@@ -1,6 +1,6 @@
 # 09. El sistema ontológico
 
-*[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · Español*
+*[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · Español · [日本語](../../ja/docs/09-ontological-system.md)*
 
 _Versión 0.044a_
 

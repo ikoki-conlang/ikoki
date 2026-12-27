@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-*English · [Português](../pt/community/FAQ.md) · [Español](../es/community/FAQ.md)*
+*English · [Português](../pt/community/FAQ.md) · [Español](../es/community/FAQ.md) · [日本語](../ja/community/FAQ.md)*
 
 _Version 0.044a_
 
@@ -16,7 +16,7 @@ A constructed language made to be learned by deduction. Its consonants tell the 
 
 ### Is it finished?
 
-The grammar is stable enough for conversations, news and short texts. The dictionary has 6,666 entries. The language still changes from version to version, and it does not have a community of speakers yet.
+The grammar is stable enough for conversations, news and short texts. The dictionary has 6,705 entries. The language still changes from version to version, and it does not have a community of speakers yet.
 
 ### Is it related to the 0.8.0 version of this project?
 
@@ -70,7 +70,7 @@ It happens in every language, and it is not a reason to change a word.
 
 ### Is there a word list I can download?
 
-Yes: [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with English, Portuguese and Spanish.
+Yes: [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with English, Portuguese, Spanish and Japanese.
 
 ## Comparisons
 

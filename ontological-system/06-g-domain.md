@@ -1,6 +1,6 @@
 # 06. G: rhythm: music, games and the course of things
 
-*English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md)*
+*English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
 _Version 0.044a_
 

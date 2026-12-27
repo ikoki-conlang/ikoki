@@ -1,6 +1,6 @@
 # 09. S: forma e limite
 
-*[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md)*
+*[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
 _Versão 0.044a_
 

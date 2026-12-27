@@ -1,8 +1,22 @@
 # Changelog
 
-*English · [Português](../pt/news/changelog.md) · [Español](../es/news/changelog.md)*
+*English · [Português](../pt/news/changelog.md) · [Español](../es/news/changelog.md) · [日本語](../ja/news/changelog.md)*
 
 Letters mark small changes and numbers mark big ones.
+
+## 0.046a (December 2026)
+
+Ikoki now speaks Japanese.
+
+- **Japanese in the translator,** in both directions. It is a rule-based draft and makes mistakes, more often than the other languages. The screens, the study cards and the seven games are in Japanese too.
+- **All 6,705 dictionary entries have a Japanese meaning.** Words written in kanji can also be searched in hiragana.
+- **The documentation in Japanese:** the [ten lessons](../ja/study-and-examples/lessons/README.md), the grammar, a page for each consonant, the example texts and the exercises. The [index](../ja/README.md) lists everything. The complete rules are not in Japanese yet.
+- **A [page to learn the 300 basic words](https://ikoki-conlang.github.io/ikoki/ja/),** with cards and katakana as a reading guide.
+
+No native speaker has reviewed the Japanese yet. If something sounds wrong, please open an issue.
+
+- **39 new everyday words**, such as *vuso* chopsticks, *xevu* arrow, *ve vimu* busy and *dakiba* senpai.
+- **The four translators were checked against new sentences.** Comparisons, "makes me happy", "the best of all", relative clauses and more than 500 common English words now come out right.
 
 ## 0.045a (December 2026)
 

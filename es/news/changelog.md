@@ -1,8 +1,22 @@
 # Novedades
 
-*[English](../../news/changelog.md) · [Português](../../pt/news/changelog.md) · Español*
+*[English](../../news/changelog.md) · [Português](../../pt/news/changelog.md) · Español · [日本語](../../ja/news/changelog.md)*
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
+
+## 0.046a (diciembre de 2026)
+
+El ikoki ahora habla japonés.
+
+- **Japonés en el traductor,** en los dos sentidos. Es un borrador hecho con reglas y se equivoca, más que en las otras lenguas. Las pantallas, las tarjetas de estudio y los siete juegos también están en japonés.
+- **Las 6705 entradas del diccionario tienen significado en japonés.** Las palabras en kanji también se pueden buscar en hiragana.
+- **Los documentos en japonés:** las [diez lecciones](../../ja/study-and-examples/lessons/README.md), la gramática, una página para cada consonante, los textos de ejemplo y los ejercicios. El [índice](../../ja/README.md) lo muestra todo. Las reglas completas todavía no están en japonés.
+- **Una [página para aprender las 300 palabras básicas](https://ikoki-conlang.github.io/ikoki/ja/),** con tarjetas y el katakana como guía de lectura.
+
+Ningún hablante nativo ha revisado el japonés todavía. Si algo suena mal, abre una issue.
+
+- **39 palabras nuevas de todos los días**, como *vuso* palillos, *xevu* flecha, *ve vimu* ocupado y *dakiba* senpai.
+- **Los cuatro traductores se revisaron con frases nuevas.** Las comparaciones, "me hace feliz", "el mejor de todos", las frases con "que" y más de 500 palabras comunes del inglés ahora salen bien.
 
 ## 0.045a (diciembre de 2026)
 

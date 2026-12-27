@@ -1,6 +1,6 @@
 # Ikoki básico: as primeiras 300 palavras
 
-*[English](../../../study-and-examples/basic/basic-ikoki.md) · Português · [Español](../../../es/study-and-examples/basic/basic-ikoki.md)*
+*[English](../../../study-and-examples/basic/basic-ikoki.md) · Português · [Español](../../../es/study-and-examples/basic/basic-ikoki.md) · [日本語](../../../ja/study-and-examples/basic/basic-ikoki.md)*
 
 [Voltar ao índice](../../README.md)
 
@@ -334,7 +334,7 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *vibi* | roupa, vestuário |  |
 | *kahe* | livro |  |
 | *name* | dinheiro |  |
-| *zara* | leve |  |
+| *zara* | luz |  |
 | *koha* | língua, idioma |  |
 | *kuho* | palavra |  |
 | *geri* | música |  |

@@ -1,6 +1,6 @@
 # 05. Estructura: la arquitectura del sistema
 
-*[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español*
+*[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español · [日本語](../../ja/docs/05-structure.md)*
 
 _Versión 0.044a_
 
@@ -12,13 +12,13 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 
 | Capa | Forma | Qué hace | Palabras |
 |---|---|---|---|
-| Partículas | CV, CCV, CVC | gramática | 151 |
+| Partículas | CV, CCV, CVC | gramática | 164 |
 | Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 469 |
 | Verbos abstractos | aiCV, VCia | acciones que no se ven | 144 |
-| Cualidades con contrario | VCVCV | cómo son las cosas | 1,186 |
-| Nombres | CVCV | cosas, personas, lugares | 3,279 |
-| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 958 |
-| Compuestos | dos palabras o más | series, como meses y árboles | 378 |
+| Cualidades con contrario | VCVCV | cómo son las cosas | 1,196 |
+| Nombres | CVCV | cosas, personas, lugares | 3,330 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 998 |
+| Compuestos | dos palabras o más | series, como meses y árboles | 404 |
 
 ## Cómo se arma una palabra de dos sílabas
 

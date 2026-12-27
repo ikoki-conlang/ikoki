@@ -1,6 +1,6 @@
 # Práctica de gramática
 
-*[English](../../../study-and-examples/Exercises/grammar-drills.md) · [Português](../../../pt/study-and-examples/Exercises/grammar-drills.md) · Español*
+*[English](../../../study-and-examples/Exercises/grammar-drills.md) · [Português](../../../pt/study-and-examples/Exercises/grammar-drills.md) · Español · [日本語](../../../ja/study-and-examples/Exercises/grammar-drills.md)*
 
 [Volver al índice](../../README.md)
 

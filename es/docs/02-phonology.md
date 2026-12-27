@@ -1,6 +1,6 @@
 # 02. Fonología: el sistema de sonidos
 
-*[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español*
+*[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
 _Versión 0.044a_
 
@@ -216,4 +216,4 @@ Di cada pareja en voz alta. La segunda palabra es la primera en el espejo.
 | Grupos que abren una sílaba | 12 |
 | Vocales entre todas las letras del diccionario | 53% |
 | Palabras posibles con la forma CVCV | 7,225 |
-| De ellas, en uso | 3,279 (45%) |
+| De ellas, en uso | 3,330 (46%) |

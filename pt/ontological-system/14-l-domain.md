@@ -1,6 +1,6 @@
 # 14. L: vínculos e companhia
 
-*[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md)*
+*[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
 _Versão 0.044a_
 

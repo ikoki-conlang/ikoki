@@ -1,6 +1,6 @@
 # Lição 2. Eu quero café
 
-*[English](../../../study-and-examples/lessons/02-i-want-coffee.md) · Português · [Español](../../../es/study-and-examples/lessons/02-i-want-coffee.md)*
+*[English](../../../study-and-examples/lessons/02-i-want-coffee.md) · Português · [Español](../../../es/study-and-examples/lessons/02-i-want-coffee.md) · [日本語](../../../ja/study-and-examples/lessons/02-i-want-coffee.md)*
 
 [Todas as lições](README.md)
 

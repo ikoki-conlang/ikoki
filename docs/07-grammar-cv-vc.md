@@ -1,6 +1,6 @@
 # 07. One-syllable grammar
 
-*English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md)*
+*English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md) · [日本語](../ja/docs/07-grammar-cv-vc.md)*
 
 _Version 0.044a_
 

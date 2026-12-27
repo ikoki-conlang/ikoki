@@ -1,6 +1,6 @@
 # 07. Gramática de una sílaba
 
-*[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español*
+*[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
 _Versión 0.044a_
 

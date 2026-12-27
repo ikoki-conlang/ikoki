@@ -1,6 +1,6 @@
 # Lesson 9. Because, but, if
 
-*English · [Português](../../pt/study-and-examples/lessons/09-because-but-if.md) · [Español](../../es/study-and-examples/lessons/09-because-but-if.md)*
+*English · [Português](../../pt/study-and-examples/lessons/09-because-but-if.md) · [Español](../../es/study-and-examples/lessons/09-because-but-if.md) · [日本語](../../ja/study-and-examples/lessons/09-because-but-if.md)*
 
 [All lessons](README.md)
 

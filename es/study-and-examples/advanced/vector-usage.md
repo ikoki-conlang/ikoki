@@ -1,6 +1,6 @@
 # Usar los ejes del espacio
 
-*[English](../../../study-and-examples/advanced/vector-usage.md) · [Português](../../../pt/study-and-examples/advanced/vector-usage.md) · Español*
+*[English](../../../study-and-examples/advanced/vector-usage.md) · [Português](../../../pt/study-and-examples/advanced/vector-usage.md) · Español · [日本語](../../../ja/study-and-examples/advanced/vector-usage.md)*
 
 [Volver al índice](../../README.md)
 

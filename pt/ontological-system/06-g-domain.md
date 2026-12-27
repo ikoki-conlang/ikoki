@@ -1,6 +1,6 @@
 # 06. G: ritmo: música, jogos e o andar das coisas
 
-*[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md)*
+*[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md) · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
 _Versão 0.044a_
 

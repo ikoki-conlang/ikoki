@@ -1,6 +1,6 @@
 # Lição 8. Poder, dever, precisar
 
-*[English](../../../study-and-examples/lessons/08-can-must-need.md) · Português · [Español](../../../es/study-and-examples/lessons/08-can-must-need.md)*
+*[English](../../../study-and-examples/lessons/08-can-must-need.md) · Português · [Español](../../../es/study-and-examples/lessons/08-can-must-need.md) · [日本語](../../../ja/study-and-examples/lessons/08-can-must-need.md)*
 
 [Todas as lições](README.md)
 

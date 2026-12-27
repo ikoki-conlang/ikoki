@@ -1,6 +1,6 @@
 # Tempo e andamento
 
-*[English](../../../study-and-examples/basic/time-and-flow.md) · Português · [Español](../../../es/study-and-examples/basic/time-and-flow.md)*
+*[English](../../../study-and-examples/basic/time-and-flow.md) · Português · [Español](../../../es/study-and-examples/basic/time-and-flow.md) · [日本語](../../../ja/study-and-examples/basic/time-and-flow.md)*
 
 [Voltar ao índice](../../README.md)
 

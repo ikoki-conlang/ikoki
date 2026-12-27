@@ -1,0 +1,285 @@
+# 08. R：命と状態
+
+*[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
+
+_バージョン0.044a_
+
+[存在論の体系に戻る](../docs/09-ontological-system.md)
+
+Rで始まる単語はないので、これらの単語は前に助けのPをつけます。*prase* は R-S です。[発音](../docs/02-phonology.md)を見てください。
+
+## 動作と関係
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  | *are* ～の周りにいる | *ari* 生まれる | *aro* 進化する | *aru* 現れる |
+| **E** | *era* 離れている | *ere* 同じままでいる | *eri* 目を覚ます | *ero* 硬くする | *eru* 温める |
+| **I** | *ira* 死ぬ | *ire* 眠る | *iri* 存在する | *iro* 治す | *iru* 強くする |
+| **O** | *ora* 後退する | *ore* 柔らかくする | *ori* 病気になる | *oro* 約 | *oru* 溶け合う |
+| **U** | *ura* 消える | *ure* 冷ます | *uri* 弱める | *uro* 粉々に壊す | *uru* ～のようだ |
+
+## 抽象的な動詞
+
+| 単語 | 意味 | 逆から | 意味 |
+|---|---|---|---|
+| *aira* | 生き残る | *aria* | 力尽きる |
+| *aire* | 耐える | *eria* | 壊れる |
+| *airi* | 取り戻す | *iria* | 悪化する |
+| *airo* | 危険を冒す | *oria* | 用心する |
+| *airu* | 生み出す | *uria* | 取り除く |
+
+## R-P：田舎
+
+命と物質。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prapa* 農業 | *prape* 牧畜 | *prapi* 栽培 | *prapo* 漁業 | *prapu* 狩り |
+| **E** | *prepa* 雄牛 | *prepe* 去勢牛 | *prepi* 牛の群れ | *prepo* 子牛 | *prepu* やぎ |
+| **I** | *pripa* 収穫 |  | *pripi* 収穫量 |  | *pripu* 種まき |
+| **O** | *propa* ケール | *prope* キャベツ |  | *propo* レタス | *propu* ルッコラ |
+| **U** | *prupa* なす | *prupe* ピーマン | *prupi* 野菜 | *prupo* きゅうり | *prupu* ビーツ |
+
+**もっと長い単語：** *prapabi* 農業をする人、*prapibi* 農民、*prapiru* 害虫（作物の）、*prapivi* 栽培する、*prapovi* 釣りをする、*prepibi* カウボーイ、*prepisi* 牛ふん、*pripasa* コンバイン（収穫機）、*pripuvi* 種をまく。
+
+## R-T：虫と分類
+
+命と時間。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prata* とんぼ | *prate* ちょう | *prati* みつばち | *prato* すずめばち | *pratu* 蚊 |
+| **E** | *preta* ばった | *prete* 甲虫 | *preti* あり | *preto* こおろぎ | *pretu* のみ（虫） |
+| **I** | *prita* せみ |  | *priti* 性分 | *prito* はえ |  |
+| **U** | *pruta* 哺乳類 | *prute* 鳥類 | *pruti* 脊椎動物 | *pruto* 両生類 | *prutu* 無脊椎動物 |
+
+**もっと長い単語：** *prateri* 蛾、*pratisi* はちの巣（箱）、*pretira* ありくい、*pretivi* しびれる。
+
+## R-K：五感
+
+命と知識。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  | *praki* 手ざわり |  |  |
+| **E** |  |  | *preki* 音 |  | *preku* かさかさいう音 |
+| **I** |  | *prike* 色 | *priki* 見た目 |  | *priku* 影 |
+| **O** |  |  | *proki* におい |  |  |
+| **U** | *pruka* 辛い | *pruke* 塩辛い | *pruki* 味 | *pruko* すっぱい | *pruku* 苦い |
+
+**もっと長い単語：** *prekihi* 韻、*prekuku* こだま、*prikeri* こんごういんこ、*prikevi* 塗る、*prokira* ユーカリ、*prokiri* スカンク、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
+
+## R-B：清潔と美容
+
+命と人。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praba* 入浴 |  | *prabi* 衛生 | *prabo* 髪型 | *prabu* 化粧 |
+| **E** | *preba* タオル | *prebe* ブラシ | *prebi* 石けん | *prebo* くし |  |
+| **I** | *priba* 浴槽 | *pribe* シャワー（器具） | *pribi* 洗面台 | *pribo* 蛇口 | *pribu* 排水口 |
+| **O** | *proba* 香水 | *probe* 保湿クリーム | *probi* 化粧品 | *probo* 口紅 | *probu* マニキュア |
+| **U** | *pruba* マッサージ | *prube* 脱毛 | *prubi* 美容の手入れ | *prubo* 入れ墨 |  |
+
+**もっと長い単語：** *prabobi* 美容師、*prabovi* 髪をとかす、*prabuvi* 化粧する、*prebedu* 剛毛、*prebevi* ブラシをかける、*probubi* ネイリスト、*prubevi* 脱毛する。
+
+## R-M：お菓子と嗜好品
+
+命と気持ち。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prama* はちみつ | *prame* チョコレート | *prami* お菓子 | *pramo* クッキー | *pramu* あめ |
+| **E** | *prema* ピザ | *preme* サンドイッチ | *premi* 塩味の軽食 | *premo* フライドポテト | *premu* ピーナッツ |
+| **O** | *proma* カシャッサ（ブラジルの蒸留酒） | *prome* ビール | *promi* 炭酸飲料 | *promo* ジュース |  |
+| **U** | *pruma* 麻薬 | *prume* アルコール | *prumi* 依存 | *prumo* たばこ |  |
+
+**もっと長い単語：** *premesa* ハンバーガー、*prumovi* たばこを吸う。
+
+## R-G：野生の動物
+
+命とリズム。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praga* ふくろう | *prage* はやぶさ | *pragi* はと | *prago* おうむ | *pragu* こうもり |
+| **E** | *prega* 象 | *prege* 熊 | *pregi* ライオン | *prego* 虎 | *pregu* 猿 |
+| **I** | *priga* きりん | *prige* しか | *prigi* きつね | *prigo* うさぎ | *prigu* りす |
+| **O** | *proga* 恐竜 | *proge* かめ | *progi* とかげ | *progo* かえる | *progu* くも |
+| **U** | *pruga* さめ | *pruge* いるか | *prugi* あざらし | *prugo* ペンギン | *prugu* えび |
+
+**もっと長い単語：** *pregisa* たてがみ、*pregivi* ほえる（ライオンなどが）、*progudi* くもの巣。
+
+## R-V：命
+
+命と作ること。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prava* 生存 |  | *pravi* 条件 |  | *pravu* 絶滅 |
+| **E** | *preva* 進化 | *preve* 改善 | *previ* 変化 | *prevo* 悪化 | *prevu* 衰え |
+| **I** | *priva* 種（生物の） | *prive* 品種 | *privi* 生き物 | *privo* 細胞 | *privu* 遺伝子 |
+| **O** | *prova* 自然選択 | *prove* 適応 | *provi* 遺伝 | *provo* 突然変異 |  |
+| **U** | *pruva* 界（生物の分類） | *pruve* 科（生物の分類） | *pruvi* 生物の分類 | *pruvo* 属（生物の分類） | *pruvu* 亜種 |
+
+**もっと長い単語：** *previvi* 変える、*provovi* 突然変異する。
+
+## R-R：病気
+
+命と命。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prara* 心筋梗塞 | *prare* 脳卒中 | *prari* 慢性疾患 | *praro* 高血圧 |  |
+| **E** | *prera* 肥満 | *prere* 糖尿病 | *preri* 代謝 | *prero* 栄養不良 | *preru* 貧血 |
+| **I** | *prira* 副鼻腔炎 | *prire* 扁桃炎 | *priri* 呼吸器の病気 | *priro* 気管支炎 | *priru* 肺炎 |
+| **O** | *prora* 骨折 | *prore* 脱臼 | *prori* けが | *proro* ねんざ | *proru* 筋肉のけいれん |
+| **U** | *prura* 寄生虫 | *prure* 菌類 | *pruri* 微生物 | *pruro* 細菌 | *pruru* ウイルス |
+
+**もっと長い単語：** *proravi* 骨を折る、*prorevi* 脱臼する。
+
+## R-S：食事
+
+命と形。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prasa* ケーキ | *prase* パン | *prasi* 生地 |  |  |
+| **E** | *presa* 昼食 | *prese* 夕食 | *presi* 食事 | *preso* 朝食 | *presu* おつまみ |
+| **I** | *prisa* ごちそう | *prise* おやつ | *prisi* 食べ物 | *priso* 果物 | *prisu* デザート |
+| **O** | *prosa* 煮込み | *prose* サラダ | *prosi* スープ | *proso* ソース |  |
+| **U** | *prusa* ワイン | *pruse* コーヒー | *prusi* 飲み物 | *pruso* 牛乳 | *prusu* お茶 |
+
+**もっと長い単語：** *prasivi* 生地をこねる、*presavi* 昼食をとる、*presevi* 夕食をとる、*presihi* メニュー、*presivi* 食事をする、*prisibi* 料理人、*prisidi* 台所、*prisidu* 食料庫、*prisisu* 飼料、*prisivi* 食べさせる、*prisodi* 果樹園、*prisohi* 静物画、*prisosu* 果物の種（大きな）、*prusesi* コーヒーメーカー、*prusosi* アイスクリーム、*prusovi* 乳をしぼる。
+
+## R-F：材料（料理）
+
+命と比較。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prafa* 小麦粉 | *prafe* 塩 | *prafi* 材料（料理の） | *prafo* 調味料 | *prafu* イースト |
+| **E** | *prefa* バーベキュー | *prefe* ソーセージ | *prefi* 肉 | *prefo* ハム | *prefu* ベーコン |
+| **I** | *prifa* 豆 | *prife* 米 | *prifi* 麺 | *prifo* 卵 |  |
+| **O** | *profa* チーズ | *profe* バター | *profi* 乳製品 | *profo* 生クリーム | *profu* ヨーグルト |
+| **U** | *prufa* パイ | *prufe* プリン | *prufi* レシピ | *prufo* ジャム | *prufu* シロップ |
+
+**もっと長い単語：** *prafori* 香味野菜、*prafosu* クローブ、*prefavi* 網焼きにする、*prifari* 大豆、*prifosa* 卵の白身、*prifosu* 卵の黄身、*profasu* クリームチーズ、*proferi* アボカド。
+
+## R-H：体の不調
+
+命と話すこと。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praha* けいれん発作 | *prahe* 息切れ | *prahi* 体調不良 | *praho* めまい | *prahu* 寒気 |
+| **E** | *preha* 潰瘍 |  | *prehi* 消化不良 | *preho* 胸やけ | *prehu* ガス（おなかの） |
+| **I** | *priha* やけど | *prihe* 腫れ | *prihi* 発疹 | *priho* あざ | *prihu* すり傷 |
+| **O** | *proha* 嘔吐 | *prohe* 下痢 | *prohi* 分泌物 | *proho* たん（のどの） |  |
+| **U** | *pruha* 不眠症 |  | *pruhi* 睡眠障害 |  | *pruhu* 眠気 |
+
+**もっと長い単語：** *prihevi* 腫れる、*prohavi* 吐く（食べた物を）。
+
+## R-N：果物と収穫
+
+命と量。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prana* すいか | *prane* マンゴー | *prani* りんご | *prano* プラム | *pranu* さくらんぼ |
+| **E** | *prena* バナナ | *prene* 洋なし | *preni* オレンジ | *preno* レモン | *prenu* ぶどう |
+| **I** | *prina* ココナッツ | *prine* くるみ | *prini* 穀物 | *prino* とうもろこし | *prinu* 小麦 |
+| **O** | *prona* かぼちゃ | *prone* トマト | *proni* 葉物野菜 | *prono* とうがらし | *pronu* オリーブ |
+| **U** | *pruna* キャッサバ | *prune* じゃがいも | *pruni* にんじん | *pruno* 玉ねぎ | *prunu* にんにく |
+
+**もっと長い単語：** *prenudi* ぶどう園、*prinire* オート麦、*priniro* 大麦、*prinosu* ポップコーン、*pronaru* ズッキーニ、*pronusi* オリーブオイル。
+
+## R-D：身近な動物
+
+命と場所。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prada* わし | *prade* がちょう | *pradi* 鳥 | *prado* あひる | *pradu* 昆虫 |
+| **E** | *preda* 牛（雌） | *prede* 馬 | *predi* 羊 | *predo* 豚 | *predu* にわとり |
+| **I** | *prida* ろば | *pride* 犬 | *pridi* 動物 | *prido* 猫 | *pridu* ハムスター |
+| **O** | *proda* わに | *prode* へび | *prodi* 爬虫類 | *prodo* ねずみ | *produ* みみず |
+| **U** | *pruda* くじら |  | *prudi* 魚 |  |  |
+
+**もっと長い単語：** *pradidi* 巣（鳥の）、*predeta* 雌馬、*predetu* 子馬、*predeva* 乗馬、*predito* 雄羊、*preditu* 子羊、*preduto* おんどり、*predutu* ひよこ、*pridevi* ほえる（犬が）、*prididi* 動物園、*pridita* 雌、*pridito* 雄、*priditu* 動物の子、*pridivi* 飼育する、*prudidi* 水族館。
+
+## R-L：植物
+
+命とつながり。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *prala* ジャングル | *prale* やしの木 | *prali* 松の木 |  |  |
+| **E** | *prela* 花束 | *prele* ばら | *preli* 花 | *prelo* 花びら | *prelu* つぼみ |
+| **I** | *prila* やぶ | *prile* つる植物 | *prili* 植物 | *prilo* 茎 | *prilu* とげ |
+| **O** | *prola* 芝生 | *prole* 菜園 | *proli* 庭園 | *prolo* 草 | *prolu* 海藻 |
+| **U** |  |  | *pruli* 根 |  | *prulu* 種（植物の） |
+
+**もっと長い単語：** *pralira* パラナマツ（アラウカリア）、*preliru* はちどり、*prelivi* 花が咲く、*prelovi* しおれる、*preluvi* 芽を出す、*prilesi* かご、*prilidi* 温室、*prilidu* 植木鉢、*prilosa* 木の幹、*prilura* サボテン、*priluri* パイナップル、*prolidi* あずまや、*proliri* いちじく、*prolora* 竹、*prolori* 草むら、*prolosi* 干し草、*proloso* わら、*prolovi* 草取りをする、*pruluri* いちご。
+
+## R-X：医療
+
+命と左右。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praxa* 移植 | *praxe* 帝王切開 | *praxi* 医療処置 | *praxo* 縫合 | *praxu* 包帯 |
+| **E** | *prexa* 集中治療 | *prexe* 入院 | *prexi* 医療 | *prexo* 安静 | *prexu* 退院 |
+| **I** | *prixa* 注射 | *prixe* 点滴 | *prixi* 服用量 | *prixo* 錠剤 | *prixu* 軟膏 |
+| **O** | *proxa* 抗生物質 | *proxe* 抗炎症薬 | *proxi* 有効成分 | *proxo* 鎮痛剤 | *proxu* 偽薬 |
+| **U** | *pruxa* MRI検査 | *pruxe* CT検査 | *pruxi* 画像検査 | *pruxo* レントゲン | *pruxu* 超音波検査 |
+
+**もっと長い単語：** *praxavi* 移植する（臓器を）、*praxovi* 傷を縫う、*prexevi* 入院させる、*prexidi* 診察室、*prixavi* 注射する。
+
+## R-Y：料理する
+
+命と奥行き。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praya* 揚げる | *praye* オーブンで焼く | *prayi* 料理する | *prayo* 蒸す | *prayu* 軽く温める |
+| **E** | *preya* 押しつぶす | *preye* すりおろす | *preyi* 刻む | *preyo* 薄切りにする | *preyu* 皮をむく |
+| **I** | *priya* 生地を泡立てる |  | *priyi* かき混ぜる | *priyo* 味つけする | *priyu* ふりかける |
+| **O** | *proya* 焼きすぎの | *proye* よく火の通った |  | *proyo* 生焼けの | *proyu* 腐った |
+| **U** | *pruya* かりかりした |  |  |  | *pruyu* クリーミーな |
+
+**もっと長い単語：** *prayavu* さっと炒める、*prayesi* 焼き型、*preyesi* おろし金、*priyasi* ハンドミキサー。
+
+## R-Z：存在すること
+
+命と高さ。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *praza* 超越 |  | *prazi* 存在者 |  | *prazu* 内在 |
+| **E** | *preza* 現実態（哲学） |  | *prezi* 生成 |  | *prezu* 可能態（哲学） |
+| **I** | *priza* 本質 |  | *prizi* 実体（哲学） | *prizo* 属性 | *prizu* 偶有性（哲学） |
+| **O** | *proza* 絶対 | *proze* 絶対的必然 | *prozi* 偶然性 |  | *prozu* 無 |
+| **U** | *pruza* 一者（万物の一体性） |  | *pruzi* 二元性 |  | *pruzu* 多数性 |
+
+**もっと長い単語：** *prazavi* 超越する。
+
+## Rのある反対語
+
+| 単語 | 意味 | 逆から | 意味 |
+|---|---|---|---|
+| *amiru* | うれしい | *urima* | 悲しい |
+| *aritu* | おとなしい | *utira* | 野生の |
+| *apiru* | 楽観的な | *uripa* | 悲観的な |
+| *afiru* | 信頼している | *urifa* | 疑い深い |
+| *abiru* | 健康な | *uriba* | 病気の |
+| *agiru* | やる気のある | *uriga* | 疲れた |
+| *akiru* | 美しい | *urika* | みにくい |
+| *arisu* | 硬い | *usira* | 柔らかい |
+| *arizu* | 見える | *uzira* | 見えない |
+| *ariyu* | 火の通った | *uyira* | 生の（火の通っていない） |
+| *ahiru* | 本当の | *uriha* | うその |
+| *arivu* | 生きている | *uvira* | 死んだ |
+| *aliru* | 肥えた | *urila* | 不毛な |
+| *adiru* | 能力のある | *urida* | 能力のない |
+| *arixu* | よく育っている | *uxira* | 苦しんでいる |

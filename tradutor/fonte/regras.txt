@@ -1,4 +1,4 @@
-REGRAS DO IKOKI (versão 0.045a)
+REGRAS DO IKOKI (versão 0.046a)
 O Ikoki, com suas palavras e regras, é de domínio público: qualquer pessoa pode usar, mudar e distribuir.
 
 O NOME
@@ -205,7 +205,7 @@ PALAVRAS LONGAS (raiz + final)
 - Verbo comum pode ter duas sílabas, sem -vi, quando há vaga na família dele: buhi beber, boye chorar, loti visitar. Sem vaga perto da raiz, fica comprido: kesivi estudar, vidivi viajar.
 - DE A PARA O, O NOME VIRA AÇÃO. Em algumas famílias, o nome tem A na primeira vogal e a ação tem O; a última vogal não muda: baye lágrima, boye chorar; laxu aposta, loxu apostar. Vale para a família, nunca para uma palavra solta, e só onde a fileira do O estava vazia.
 - Famílias com essa troca: B-Y fluidos, H-N dizer, M-Y interior, F-R água, S-V artes, P-G disputa, P-T visita.
-- Finais que não valem, pela última consoante da raiz CVCV: B: s, t, r. D: s, b, r. F: t. M: b, r. R: s, d. T: d. V: s. Raiz VCV aceita qualquer final: eruda, eduhi.
+- Finais que não valem, pela última consoante da raiz CVCV: B: s, t, r. D: s, b, r. F: t. M: b, r. R: s, d. T: d. V: s. Raiz VCV aceita qualquer final: eruda, eduhi. Vale para palavra nova: ficam como estão as que já existiam, como padusi vidro e pavisi porcelana.
 - Final -t no bicho é sexo e idade: -ta fêmea, -to macho, -tu filhote.
 - No final -b, a vogal mede o posto: duraba almirante, durabu pirata; vopeba mestre de obras, vope pedreiro.
 - Duas palavras do mesmo assunto não podem diferir só em b e p, d e t, g e k, v e f, z e s. Os pares de ação, como akri e agri, ficam de fora: neles a troca é a própria regra.
@@ -713,3 +713,14 @@ MUNDO GEEK (versão 0.043a)
 - K-B, ficção, na vogal A, do mundo mais distante do nosso ao mais perto: kaba ficção científica, kabe alta fantasia, kabi ficção, kabo terror, kabu cotidiano.
 - Emoção e jeito: alilu fofo / ulila assustador.
 - Criaturas pelo tamanho, da raiz lonu, monstro: lonuba orc, lonubu goblin.
+
+PALAVRAS DO DIA A DIA (0.046a)
+- V-S, utensílio que leva à boca, ganha o último: vuso hashi, depois de vusa faca, vuse colher e vusi garfo.
+- X-V, direção: xevu é a flecha e também a seta que aponta.
+- Quem está acima e quem está abaixo na escola: dakiba veterano, dakibu calouro. É o -b que mede o posto, como em duraba almirante e durabu pirata.
+- Criaturas pelo tamanho: entre lonuba orc e lonubu goblin fica lonubi ogro.
+- nimisa é o atacado e nimisu o varejo: o comércio grande e o pequeno.
+- Qualidade tirada de um nome é ve ou pe: ve vimu ocupado, com tarefas; ve tahu aleatório, com acaso; ve sepu venenoso; ve bori doloroso; pe take inesperado, sem expectativa. Sem casa é upe disi, como upe vibi é nu.
+- Emprestar é numivi, dar emprestado. Pegar emprestado é irka novo, receber um empréstimo.
+- Fazer alguém ficar de um jeito é ilo: geri ilo ba amiru, a música me deixa feliz. O melhor de todos é fa afimu; ifo é melhor do que outro.
+- A negação vem antes do modo: ba hu dro avu, eu não faria.

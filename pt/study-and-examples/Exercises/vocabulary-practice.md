@@ -1,6 +1,6 @@
 # Prática de vocabulário
 
-*[English](../../../study-and-examples/Exercises/vocabulary-practice.md) · Português · [Español](../../../es/study-and-examples/Exercises/vocabulary-practice.md)*
+*[English](../../../study-and-examples/Exercises/vocabulary-practice.md) · Português · [Español](../../../es/study-and-examples/Exercises/vocabulary-practice.md) · [日本語](../../../ja/study-and-examples/Exercises/vocabulary-practice.md)*
 
 [Voltar ao índice](../../README.md)
 

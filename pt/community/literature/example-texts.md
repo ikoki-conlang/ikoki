@@ -1,6 +1,6 @@
 # Textos de exemplo
 
-*[English](../../../community/literature/example-texts.md) · Português · [Español](../../../es/community/literature/example-texts.md)*
+*[English](../../../community/literature/example-texts.md) · Português · [Español](../../../es/community/literature/example-texts.md) · [日本語](../../../ja/community/literature/example-texts.md)*
 
 Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
@@ -450,7 +450,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba evu pi tine, pi tino la pi tinu. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno uxika, ba ma evi. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | Se fizer frio, feche a janela. |
-| Alimu gi anisu efe umila. | A coragem é maior do que o medo. |
+| Alimu gi fe anisu efe umila. | A coragem é maior do que o medo. |
 | Ukiha pa tinu ilke ba. | O silêncio da noite me acalma. |
 | Bi to mare, ko to bri bolo. | Ela sorriu quando viu o filho. |
 | Bi kre ne name, lo hu iri amiru. | Ele tem muito dinheiro, mas não é feliz. |
@@ -635,7 +635,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba ufu ake vi ake nus. | Só sei que nada sei. |
 | Num ari ake. | Ninguém nasce sabendo. |
 | Ke hu haxevi ba iru ba. | O que não me mata me fortalece. |
-| Li ba dro gi be, ba dro hu avu da ke. | Se eu fosse você, eu não faria isso. |
+| Li ba dro gi be, ba hu dro avu da ke. | Se eu fosse você, eu não faria isso. |
 | Ike koha emu tini. | Aprender uma língua leva tempo. |
 | Kana te go daba. | A inteligência artificial vai mudar o mundo. |
 

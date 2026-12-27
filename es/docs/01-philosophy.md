@@ -1,6 +1,6 @@
 # 01. Filosofía: principios de base
 
-*[English](../../docs/01-philosophy.md) · [Português](../../pt/docs/01-philosophy.md) · Español*
+*[English](../../docs/01-philosophy.md) · [Português](../../pt/docs/01-philosophy.md) · Español · [日本語](../../ja/docs/01-philosophy.md)*
 
 _Versión 0.044a_
 

@@ -1,6 +1,6 @@
 # 08. R: vida e estado
 
-*[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md)*
+*[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
 _Versão 0.044a_
 

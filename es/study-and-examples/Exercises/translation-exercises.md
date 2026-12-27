@@ -1,6 +1,6 @@
 # Ejercicios de traducción
 
-*[English](../../../study-and-examples/Exercises/translation-exercises.md) · [Português](../../../pt/study-and-examples/Exercises/translation-exercises.md) · Español*
+*[English](../../../study-and-examples/Exercises/translation-exercises.md) · [Português](../../../pt/study-and-examples/Exercises/translation-exercises.md) · Español · [日本語](../../../ja/study-and-examples/Exercises/translation-exercises.md)*
 
 [Volver al índice](../../README.md)
 

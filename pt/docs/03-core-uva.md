@@ -1,6 +1,6 @@
 # 03. O eixo das vogais
 
-*[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md)*
+*[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md) · [日本語](../../ja/docs/03-core-uva.md)*
 
 _Versão 0.044a_
 

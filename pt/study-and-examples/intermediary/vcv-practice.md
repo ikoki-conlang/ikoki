@@ -1,6 +1,6 @@
 # Prática do espelho
 
-*[English](../../../study-and-examples/intermediary/vcv-practice.md) · Português · [Español](../../../es/study-and-examples/intermediary/vcv-practice.md)*
+*[English](../../../study-and-examples/intermediary/vcv-practice.md) · Português · [Español](../../../es/study-and-examples/intermediary/vcv-practice.md) · [日本語](../../../ja/study-and-examples/intermediary/vcv-practice.md)*
 
 [Voltar ao índice](../../README.md)
 

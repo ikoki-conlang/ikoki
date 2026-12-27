@@ -1,6 +1,6 @@
 # Lesson 8. Can, must, need
 
-*English · [Português](../../pt/study-and-examples/lessons/08-can-must-need.md) · [Español](../../es/study-and-examples/lessons/08-can-must-need.md)*
+*English · [Português](../../pt/study-and-examples/lessons/08-can-must-need.md) · [Español](../../es/study-and-examples/lessons/08-can-must-need.md) · [日本語](../../ja/study-and-examples/lessons/08-can-must-need.md)*
 
 [All lessons](README.md)
 

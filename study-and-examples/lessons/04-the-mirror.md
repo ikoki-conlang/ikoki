@@ -1,6 +1,6 @@
 # Lesson 4. The mirror
 
-*English · [Português](../../pt/study-and-examples/lessons/04-the-mirror.md) · [Español](../../es/study-and-examples/lessons/04-the-mirror.md)*
+*English · [Português](../../pt/study-and-examples/lessons/04-the-mirror.md) · [Español](../../es/study-and-examples/lessons/04-the-mirror.md) · [日本語](../../ja/study-and-examples/lessons/04-the-mirror.md)*
 
 [All lessons](README.md)
 

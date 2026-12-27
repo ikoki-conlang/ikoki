@@ -1,6 +1,6 @@
 # 12. The ikoki script
 
-*English · [Português](../pt/docs/12-writing-system.md) · [Español](../es/docs/12-writing-system.md)*
+*English · [Português](../pt/docs/12-writing-system.md) · [Español](../es/docs/12-writing-system.md) · [日本語](../ja/docs/12-writing-system.md)*
 
 > **Version 1.0.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
 

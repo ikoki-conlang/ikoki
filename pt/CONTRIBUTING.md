@@ -1,6 +1,6 @@
 # Como contribuir
 
-*[English](../CONTRIBUTING.md) · Português · [Español](../es/CONTRIBUTING.md)*
+*[English](../CONTRIBUTING.md) · Português · [Español](../es/CONTRIBUTING.md) · [日本語](../ja/CONTRIBUTING.md)*
 
 _Versão 0.044a_
 

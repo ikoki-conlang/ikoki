@@ -1,15 +1,15 @@
 # 10. O léxico nominal
 
-*[English](../../docs/10-lexicon-nominal.md) · Português · [Español](../../es/docs/10-lexicon-nominal.md)*
+*[English](../../docs/10-lexicon-nominal.md) · Português · [Español](../../es/docs/10-lexicon-nominal.md) · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
 _Versão 0.044a_
 
 ## Visão geral
 
-O dicionário tem 6.666 entradas. 3.279 são nomes de duas sílabas, 1.186 são qualidades em pares de contrários, e o resto é gramática, ações, palavras maiores e compostos.
+O dicionário tem 6.705 entradas. 3.330 são nomes de duas sílabas, 1.196 são qualidades em pares de contrários, e o resto é gramática, ações, palavras maiores e compostos.
 
 - [Por assunto](../../dicionario/POR-ASSUNTO.md)
-- [CSV](../../dicionario/dicionario.csv) e [JSON](../../dicionario/dicionario.json), com sentidos em inglês, português e espanhol
+- [CSV](../../dicionario/dicionario.csv) e [JSON](../../dicionario/dicionario.json), com sentidos em inglês, português, espanhol e japonês
 
 ## Tamanho da palavra
 
@@ -47,7 +47,7 @@ Nos seres vivos o final com *-t* diz sexo e idade: *-ta* fêmea, *-to* macho, *-
 
 Um nome vira ação com *-vi*: *geri*, música, e *gerivi*, tocar. Em algumas famílias a mudança é dentro da palavra: o nome tem A e a ação tem O.
 
-| Name | | Ação | |
+| Nome | | Ação | |
 |---|---|---|---|
 | *baye* | lágrima | *boye* | chorar |
 | *laxu* | aposta | *loxu* | apostar |
@@ -59,7 +59,7 @@ Repetir a última sílaba diz que algo se repete, sem parar.
 | Palavra | | Repetida | |
 |---|---|---|---|
 | *izu* | cair | *izuzu* | cair sem parar |
-| *zara* | leve | *zararu* | piscar |
+| *zara* | luz | *zararu* | piscar |
 | *biva* | tremer | *bivava* | sacudir |
 | *hiku* | murmúrio | *hikuku* | ronronar |
 | *preku* | ruído leve | *prekuku* | eco |

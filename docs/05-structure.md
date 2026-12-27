@@ -1,6 +1,6 @@
 # 05. Structure: system architecture
 
-*English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md)*
+*English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
 _Version 0.044a_
 
@@ -12,13 +12,13 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 
 | Layer | Shape | What it does | Words |
 |---|---|---|---|
-| Particles | CV, CCV, CVC | grammar | 151 |
+| Particles | CV, CCV, CVC | grammar | 164 |
 | Actions and relations | VCV, VCCV | what happens, and where things stand | 469 |
 | Abstract verbs | aiCV, VCia | actions you cannot see | 144 |
-| Qualities with an opposite | VCVCV | what things are like | 1,186 |
-| Names | CVCV | things, people, places | 3,279 |
-| Longer words | root and ending, and others | what is more specific | 958 |
-| Compounds | two or more words | series such as months and trees | 378 |
+| Qualities with an opposite | VCVCV | what things are like | 1,196 |
+| Names | CVCV | things, people, places | 3,330 |
+| Longer words | root and ending, and others | what is more specific | 998 |
+| Compounds | two or more words | series such as months and trees | 404 |
 
 ## How a two-syllable word is built
 

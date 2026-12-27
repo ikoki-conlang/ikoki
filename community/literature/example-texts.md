@@ -1,6 +1,6 @@
 # Example texts
 
-*English · [Português](../../pt/community/literature/example-texts.md) · [Español](../../es/community/literature/example-texts.md)*
+*English · [Português](../../pt/community/literature/example-texts.md) · [Español](../../es/community/literature/example-texts.md) · [日本語](../../ja/community/literature/example-texts.md)*
 
 Sentences, conversations and short texts, side by side in Ikoki, English and Portuguese.
 
@@ -450,7 +450,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba evu pi tine, pi tino la pi tinu. | I work in the morning, in the afternoon and at night. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno uxika, ba ma evi. | If you have a problem, I can help. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | If it is cold, close the window. | Se fizer frio, feche a janela. |
-| Alimu gi anisu efe umila. | Courage is greater than fear. | A coragem é maior do que o medo. |
+| Alimu gi fe anisu efe umila. | Courage is greater than fear. | A coragem é maior do que o medo. |
 | Ukiha pa tinu ilke ba. | The silence of the night calms me. | O silêncio da noite me acalma. |
 | Bi to mare, ko to bri bolo. | She smiled when she saw her son. | Ela sorriu quando viu o filho. |
 | Bi kre ne name, lo hu iri amiru. | He has a lot of money, but he is not happy. | Ele tem muito dinheiro, mas não é feliz. |
@@ -635,7 +635,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba ufu ake vi ake nus. | I only know that I know nothing. | Só sei que nada sei. |
 | Num ari ake. | Nobody is born knowing. | Ninguém nasce sabendo. |
 | Ke hu haxevi ba iru ba. | What does not kill me makes me stronger. | O que não me mata me fortalece. |
-| Li ba dro gi be, ba dro hu avu da ke. | If I were you, I would not do this. | Se eu fosse você, eu não faria isso. |
+| Li ba dro gi be, ba hu dro avu da ke. | If I were you, I would not do this. | Se eu fosse você, eu não faria isso. |
 | Ike koha emu tini. | Learning a language takes time. | Aprender uma língua leva tempo. |
 | Kana te go daba. | Artificial intelligence is going to change the world. | A inteligência artificial vai mudar o mundo. |
 

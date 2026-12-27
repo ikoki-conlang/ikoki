@@ -1,6 +1,6 @@
 # 06. Sistema gramatical
 
-*[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · Español*
+*[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · Español · [日本語](../../ja/docs/06-grammar-system.md)*
 
 _Versión 0.044a_
 

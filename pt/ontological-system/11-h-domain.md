@@ -1,6 +1,6 @@
 # 11. H: certeza e fala
 
-*[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md)*
+*[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
 _Versão 0.044a_
 

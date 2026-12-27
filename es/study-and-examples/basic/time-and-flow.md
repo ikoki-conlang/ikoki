@@ -1,6 +1,6 @@
 # Tiempo y transcurso
 
-*[English](../../../study-and-examples/basic/time-and-flow.md) · [Português](../../../pt/study-and-examples/basic/time-and-flow.md) · Español*
+*[English](../../../study-and-examples/basic/time-and-flow.md) · [Português](../../../pt/study-and-examples/basic/time-and-flow.md) · Español · [日本語](../../../ja/study-and-examples/basic/time-and-flow.md)*
 
 [Volver al índice](../../README.md)
 

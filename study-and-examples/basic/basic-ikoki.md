@@ -1,6 +1,6 @@
 # Basic ikoki: the first 300 words
 
-*English · [Português](../../pt/study-and-examples/basic/basic-ikoki.md) · [Español](../../es/study-and-examples/basic/basic-ikoki.md)*
+*English · [Português](../../pt/study-and-examples/basic/basic-ikoki.md) · [Español](../../es/study-and-examples/basic/basic-ikoki.md) · [日本語](../../ja/study-and-examples/basic/basic-ikoki.md)*
 
 [Back to the index](../../INDEX.md)
 

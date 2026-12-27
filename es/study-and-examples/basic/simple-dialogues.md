@@ -1,6 +1,6 @@
 # Diálogos simples
 
-*[English](../../../study-and-examples/basic/simple-dialogues.md) · [Português](../../../pt/study-and-examples/basic/simple-dialogues.md) · Español*
+*[English](../../../study-and-examples/basic/simple-dialogues.md) · [Português](../../../pt/study-and-examples/basic/simple-dialogues.md) · Español · [日本語](../../../ja/study-and-examples/basic/simple-dialogues.md)*
 
 [Volver al índice](../../README.md)
 

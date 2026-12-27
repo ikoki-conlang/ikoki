@@ -1,8 +1,8 @@
 # Diccionario por tema
 
-*[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español*
+*[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-6666 entradas en 326 temas. Las notas entre paréntesis separan dos significados.
+6705 entradas en 326 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -1283,6 +1283,8 @@
 | uvidu | grieta |
 | vavidi | galpón, depósito |
 | visadi | cuarto de máquinas |
+| potosi | cenicero |
+| sikisa | marco (de cuadro) |
 
 ## Celebraciones
 
@@ -1507,6 +1509,9 @@
 | numivi | prestar |
 | numo | pagar |
 | numu | deudor |
+| nemiti | subasta |
+| nimisa | venta al por mayor |
+| nimisu | venta al por menor |
 
 ## Comercio y trabajo
 
@@ -1594,6 +1599,7 @@
 | presivi | comer (hacer una comida) |
 | preso | desayuno |
 | presu | bocadillo, aperitivo |
+| presasu | lonchera, bento |
 
 ## Cómo está la persona
 
@@ -1669,6 +1675,7 @@
 | lohe | platea |
 | lohi | fan |
 | loho | oyente |
+| hakihi | encuesta (de opinión) |
 
 ## Condición de las cosas
 
@@ -3359,6 +3366,7 @@
 | pruxi | examen de imagen |
 | pruxo | rayos X, radiografía |
 | pruxu | ultrasonido |
+| vepivi | cuidar enfermos, enfermería |
 
 ## Cultura
 
@@ -3508,6 +3516,7 @@
 | xivi | transporte |
 | xivivi | transportar |
 | xivu | aventón, llevar a alguien en auto |
+| xevu | flecha |
 
 ## Documentos
 
@@ -3959,6 +3968,8 @@
 | diku | cabina |
 | teki | curso |
 | teku | clase, lección |
+| dakiba | alumno mayor, senpai |
+| dakibu | alumno menor, novato de la escuela |
 
 ## Equipo de salud
 
@@ -4154,6 +4165,7 @@
 | kuhusu | sílaba |
 | kuhuvi | deletrear |
 | utrihi | marca, rastro |
+| kuhohi | pronunciación |
 
 ## Escuela
 
@@ -4524,7 +4536,7 @@
 | umifa bro | maloliente |
 | umifa bru | de mal sabor |
 | une tene | trimestre |
-| uni tene | bimestre |
+| uni tene | dos meses, bimestre |
 | uno nihu uni | medio (en número), un medio |
 | uno uta uno | uno por uno |
 | upe vubi | descalzo |
@@ -4584,6 +4596,18 @@
 | zidi uni | Venus |
 | zidi uno | Mercurio |
 | zo dasi | muro bajo |
+| ve vimu | ocupado (con tareas), atareado |
+| ve tahu | aleatorio, al azar |
+| pe take | inesperado |
+| ve give | productivo |
+| ve sepu | tóxico, venenoso |
+| ve heka | polémico |
+| ve bori | doloroso, adolorido |
+| ve keri | estricto, riguroso |
+| upe disi | sin hogar |
+| irka novo | pedir prestado, tomar prestado |
+| vidi pa voda | crucero (viaje en barco) |
+| novo pa disi | hipoteca |
 
 ## Familia
 
@@ -5882,6 +5906,7 @@
 | vogi | rango militar |
 | vogo | teniente |
 | vogu | sargento |
+| vagosu | gatillo (de arma) |
 
 ## Modo de decir
 
@@ -5977,6 +6002,7 @@
 | kuli | audio |
 | kulo | teléfono, celular |
 | kulovi | telefonear, llamar por teléfono |
+| kenivi | adjuntar (un archivo) |
 
 ## Mundo geek
 
@@ -6073,6 +6099,9 @@
 | vomu | grupo de aventura |
 | voreva | combo, secuencia de golpes |
 | voriti | duelo (combate) |
+| hikibi | actor de voz, doblador |
+| lonubi | ogro, oni |
+| kubebi | aventurero, aventurera |
 
 ## Mundo vivo
 
@@ -6382,6 +6411,7 @@
 | vuse | cuchara |
 | vusesa | cucharón |
 | vusi | tenedor |
+| vuso | palillos (para comer) |
 
 ## Ocio
 
@@ -6411,6 +6441,8 @@
 | gomu | turista |
 | ohihi | chiste, broma |
 | omesi | oferta |
+| prabadi | baños termales, onsen |
+| behidi | karaoke |
 
 ## Operaciones
 
@@ -7220,6 +7252,9 @@
 | vupo | cazador |
 | vupovi | cazar |
 | vupu | limpiador, personal de limpieza |
+| depebi | fabricante |
+| xivibi | transportista |
+| gekebi | inspector, inspectora |
 
 ## Programación
 
@@ -7364,6 +7399,7 @@
 | huza | teorema |
 | huzi | demostración matemática |
 | huzu | conjetura matemática |
+| kiruvi | suponer |
 
 ## Redes
 
@@ -8019,6 +8055,8 @@
 | vumi | profesión, oficio |
 | vumo | práctica |
 | vumu | aprendizaje |
+| yapisi | fila (de gente) |
+| yapivi | hacer fila |
 
 ## Trajes y accesorios
 
@@ -8167,6 +8205,7 @@
 | divo | desvío |
 | divu | bloqueo |
 | divuvi | bloquear |
+| vedadi | vía férrea, ferrocarril |
 
 ## Vida
 

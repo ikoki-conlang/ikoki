@@ -1,6 +1,6 @@
 # Diez lecciones
 
-*[English](../../../study-and-examples/lessons/README.md) · [Português](../../../pt/study-and-examples/lessons/README.md) · Español*
+*[English](../../../study-and-examples/lessons/README.md) · [Português](../../../pt/study-and-examples/lessons/README.md) · Español · [日本語](../../../ja/study-and-examples/lessons/README.md)*
 
 [Volver al índice](../../README.md)
 

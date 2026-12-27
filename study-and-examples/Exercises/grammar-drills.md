@@ -1,6 +1,6 @@
 # Grammar drills
 
-*English · [Português](../../pt/study-and-examples/Exercises/grammar-drills.md) · [Español](../../es/study-and-examples/Exercises/grammar-drills.md)*
+*English · [Português](../../pt/study-and-examples/Exercises/grammar-drills.md) · [Español](../../es/study-and-examples/Exercises/grammar-drills.md) · [日本語](../../ja/study-and-examples/Exercises/grammar-drills.md)*
 
 [Back to the index](../../INDEX.md)
 

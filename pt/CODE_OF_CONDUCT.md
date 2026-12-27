@@ -1,6 +1,6 @@
 # Código de conduta
 
-*[English](../CODE_OF_CONDUCT.md) · Português · [Español](../es/CODE_OF_CONDUCT.md)*
+*[English](../CODE_OF_CONDUCT.md) · Português · [Español](../es/CODE_OF_CONDUCT.md) · [日本語](../ja/CODE_OF_CONDUCT.md)*
 
 Este é um projeto pequeno e aberto, e todo mundo é bem-vindo nele.
 

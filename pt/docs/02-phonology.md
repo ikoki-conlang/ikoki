@@ -1,6 +1,6 @@
 # 02. Fonologia: o sistema de sons
 
-*[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md)*
+*[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
 _Versão 0.044a_
 
@@ -216,4 +216,4 @@ Diga cada par em voz alta. A segunda palavra é a primeira no espelho.
 | Encontros que abrem uma sílaba | 12 |
 | Vogais entre todas as letras do dicionário | 53% |
 | Palavras possíveis na forma CVCV | 7,225 |
-| Dessas, em uso | 3,279 (45%) |
+| Dessas, em uso | 3,330 (46%) |

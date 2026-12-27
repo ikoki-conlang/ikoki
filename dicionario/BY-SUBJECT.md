@@ -1,8 +1,8 @@
 # Dictionary by subject
 
-*English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md)*
+*English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-6,666 entries in 326 subjects. Notes in parentheses tell two meanings apart.
+6,705 entries in 326 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -1380,6 +1380,9 @@
 | nimivu | smuggling |
 | naye | bank account |
 | namesi | safe |
+| nemiti | auction |
+| nimisa | wholesale |
+| nimisu | retail |
 
 ## Communication
 
@@ -1409,6 +1412,7 @@
 | lehovi | to announce |
 | lahevi | to broadcast, to transmit |
 | lehibi | host, presenter |
+| hakihi | poll, opinion survey |
 
 ## Comparison
 
@@ -1725,6 +1729,7 @@
 | kelivi | to transfer |
 | kelavi | to upload |
 | keluvi | to download |
+| kenivi | to attach (a file) |
 
 ## Disasters
 
@@ -1789,6 +1794,7 @@
 | xivu | ride, lift |
 | xivivi | to transport |
 | xevihi | compass |
+| xevu | arrow |
 
 ## Documents
 
@@ -2247,6 +2253,18 @@
 | ve tide | cloudy |
 | ve dare | sunny |
 | deba bili | nationality |
+| ve vimu | busy |
+| ve tahu | random |
+| pe take | unexpected |
+| ve give | productive |
+| ve sepu | toxic, poisonous |
+| ve heka | controversial |
+| ve bori | painful, sore |
+| ve keri | strict |
+| upe disi | homeless |
+| irka novo | to borrow |
+| vidi pa voda | cruise |
+| novo pa disi | mortgage |
 
 ## Family
 
@@ -2702,6 +2720,9 @@
 | efa daba | another world, isekai |
 | amizu kebi | waifu, husbando, favorite character |
 | fa abipu | best friend |
+| hikibi | voice actor |
+| lonubi | ogre, oni |
+| kubebi | adventurer |
 
 ## Gemstones
 
@@ -3053,6 +3074,8 @@
 | dososa | throne |
 | disiri | sparrow |
 | dasiru | gecko |
+| potosi | ashtray |
+| sikisa | picture frame, frame |
 
 ## Housing
 
@@ -3579,6 +3602,8 @@
 | gema | ball (dance) |
 | goma | tourism |
 | gome | excursion |
+| prabadi | bathhouse, hot spring, onsen |
+| behidi | karaoke |
 
 ## Life
 
@@ -3786,6 +3811,7 @@
 | presevi | to have dinner |
 | presavi | to have lunch |
 | presihi | menu (food) |
+| presasu | lunch box, bento |
 
 ## Measure
 
@@ -3884,6 +3910,7 @@
 | praxavi | to transplant |
 | praxovi | to suture |
 | prexidi | doctor's office |
+| vepivi | to nurse, nursing |
 
 ## Medicine
 
@@ -3988,6 +4015,7 @@
 | vogo | lieutenant |
 | vogu | sergeant |
 | vagasa | missile |
+| vagosu | trigger (of a gun) |
 
 ## Mind
 
@@ -4266,6 +4294,7 @@
 | vasuru | sardine |
 | vesa | cauldron |
 | vusasi | blade |
+| vuso | chopsticks |
 
 ## Offices and territories
 
@@ -6544,6 +6573,9 @@
 | vopahi | architecture |
 | vopohi | mechanics |
 | vapoba | veteran |
+| depebi | manufacturer, maker |
+| xivibi | carrier, hauler |
+| gekebi | inspector |
 
 ## Programming
 
@@ -6683,6 +6715,7 @@
 | huza | theorem |
 | huzi | mathematical proof |
 | huzu | conjecture |
+| kiruvi | to assume, to suppose |
 
 ## Relationships
 
@@ -6794,6 +6827,7 @@
 | divo | detour |
 | divu | blockage |
 | divuvi | to block |
+| vedadi | railway, railroad |
 
 ## Rules and management
 
@@ -6958,6 +6992,8 @@
 | dako | kindergarten, preschool |
 | daku | daycare |
 | dakihivi | to enroll |
+| dakiba | senior student, senpai |
+| dakibu | junior student, freshman |
 
 ## Science
 
@@ -8240,6 +8276,8 @@
 | vamu | franchise |
 | vimovi | to serve |
 | vumo | practice |
+| yapisi | line (of people), queue |
+| yapivi | to line up, to queue |
 
 ## Writing and study
 
@@ -8299,3 +8337,4 @@
 | kuhuvi | to spell |
 | kahedi | bookshelf |
 | ikoki | ikoki, the name of the language, to read and write |
+| kuhohi | pronunciation |

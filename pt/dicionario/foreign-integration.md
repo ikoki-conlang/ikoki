@@ -1,6 +1,6 @@
 # Nomes estrangeiros
 
-*[English](../../dicionario/foreign-integration.md) · Português · [Español](../../es/dicionario/foreign-integration.md)*
+*[English](../../dicionario/foreign-integration.md) · Português · [Español](../../es/dicionario/foreign-integration.md) · [日本語](../../ja/dicionario/foreign-integration.md)*
 
 _Versão 0.044a_
 

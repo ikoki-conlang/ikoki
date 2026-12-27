@@ -1,6 +1,6 @@
 # Textos de ejemplo
 
-*[English](../../../community/literature/example-texts.md) · [Português](../../../pt/community/literature/example-texts.md) · Español*
+*[English](../../../community/literature/example-texts.md) · [Português](../../../pt/community/literature/example-texts.md) · Español · [日本語](../../../ja/community/literature/example-texts.md)*
 
 Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
@@ -450,7 +450,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ba evu pi tine, pi tino la pi tinu. | Trabajo por la mañana, por la tarde y por la noche. |
 | Li be kre uno uxika, ba ma evi. | Si tienes un problema, puedo ayudar. |
 | Li gi utida, usa duso. | Si hace frío, cierra la ventana. |
-| Alimu gi anisu efe umila. | La valentía es más grande que el miedo. |
+| Alimu gi fe anisu efe umila. | La valentía es más grande que el miedo. |
 | Ukiha pa tinu ilke ba. | El silencio de la noche me calma. |
 | Bi to mare, ko to bri bolo. | Ella sonrió cuando vio a su hijo. |
 | Bi kre ne name, lo hu iri amiru. | Él tiene mucho dinero, pero no es feliz. |
@@ -635,7 +635,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ba ufu ake vi ake nus. | Solo sé que nada sé. |
 | Num ari ake. | Nadie nace sabiendo. |
 | Ke hu haxevi ba iru ba. | Lo que no me mata me fortalece. |
-| Li ba dro gi be, ba dro hu avu da ke. | Si yo fuera tú, no haría esto. |
+| Li ba dro gi be, ba hu dro avu da ke. | Si yo fuera tú, no haría esto. |
 | Ike koha emu tini. | Aprender una lengua lleva tiempo. |
 | Kana te go daba. | La inteligencia artificial va a cambiar el mundo. |
 

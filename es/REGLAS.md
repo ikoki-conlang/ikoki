@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español*
 
-Versión 0.045a. Dominio público (CC0). Esta es la edición en español de las [reglas en portugués](../REGRAS.md). Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md).
+Versión 0.046a. Dominio público (CC0). Esta es la edición en español de las [reglas en portugués](../REGRAS.md). Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md).
 
 ## El nombre
 - *Ikoki* es *iko* escribir, junto a *oki* leer. Leído al revés, es la misma palabra: la palabra simétrica guarda lo que no tiene contrario.
@@ -208,7 +208,7 @@ Versión 0.045a. Dominio público (CC0). Esta es la edición en español de las 
 - Un verbo común puede tener dos sílabas, sin *-vi*, cuando hay lugar en su familia: *buhi* beber, *boye* llorar, *loti* visitar. Sin lugar cerca de la raíz, queda largo: *kesivi* estudiar, *vidivi* viajar.
 - DE A A O, EL NOMBRE SE VUELVE ACCIÓN. En algunas familias, el nombre tiene A en la primera vocal y la acción tiene O; la última vocal no cambia: *baye* lágrima, *boye* llorar; *laxu* apuesta, *loxu* apostar. Vale para la familia, nunca para una palabra suelta, y solo donde la fila de la O estaba vacía.
 - Familias con este cambio: B-Y fluidos, H-N decir, M-Y el interior, F-R agua, S-V artes, P-G disputa, P-T visita.
-- Terminaciones que no valen, según la última consonante de la raíz CVCV: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. La raíz VCV acepta cualquier terminación: *eruda*, *eduhi*.
+- Terminaciones que no valen, según la última consonante de la raíz CVCV: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. La raíz VCV acepta cualquier terminación: *eruda*, *eduhi*. Vale para palabras nuevas: las que ya existían quedan como están, como *padusi* vidrio y *pavisi* porcelana.
 - La terminación *-t* en un animal es sexo y edad: *-ta* hembra, *-to* macho, *-tu* cría.
 - En la terminación *-b*, la vocal mide el rango: *duraba* almirante, *durabu* pirata; *vopeba* maestro de obras, *vope* albañil.
 - Dos palabras del mismo tema no pueden distinguirse solo por *b* y *p*, *d* y *t*, *g* y *k*, *v* y *f*, *z* y *s*. Las parejas de acciones, como *akri* y *agri*, quedan fuera: ahí el cambio es la propia regla.
@@ -716,3 +716,15 @@ Versión 0.045a. Dominio público (CC0). Esta es la edición en español de las 
 - K-B, ficción, en la vocal A, del mundo más lejano al nuestro al más cercano: *kaba* ciencia ficción, *kabe* alta fantasía, *kabi* ficción, *kabo* terror (el género), *kabu* vida cotidiana (el género).
 - Emoción y manera: *alilu* tierno / *ulila* espeluznante.
 - Criaturas por tamaño, desde la raíz *lonu* monstruo: *lonuba* orco, *lonubu* duende.
+
+## Palabras de todos los días
+
+- V-S, utensilios que van a la boca, gana el último: *vuso* palillos, después de *vusa* cuchillo, *vuse* cuchara y *vusi* tenedor.
+- X-V, dirección: *xevu* es la flecha, la que se dispara y la que señala.
+- Quién está arriba y quién está abajo en la escuela: *dakiba* alumno mayor, *dakibu* alumno menor. La -b mide el rango, como en *duraba* almirante y *durabu* pirata.
+- Criaturas por tamaño: entre *lonuba* orco y *lonubu* goblin está *lonubi* ogro.
+- *nimisa* es la venta al por mayor y *nimisu* la venta al por menor: el comercio grande y el pequeño.
+- La cualidad que sale de un nombre lleva *ve* o *pe*: *ve vimu* ocupado, con tareas; *ve tahu* aleatorio, con azar; *ve sepu* venenoso; *ve bori* doloroso; *pe take* inesperado, sin expectativa. Sin hogar es *upe disi*, igual que *upe vibi* es desnudo.
+- Prestar es *numivi*. Pedir prestado es *irka novo*, recibir un préstamo.
+- Hacer que alguien esté de un modo es *ilo*: *geri ilo ba amiru*, la música me hace feliz. El mejor de todos es *fa afimu*; *ifo* es mejor que otro.
+- La negación va antes del modo: *ba hu dro avu*, yo no lo haría.

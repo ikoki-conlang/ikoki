@@ -1,6 +1,6 @@
 # Seguridad
 
-*[English](../SECURITY.md) · [Português](../pt/SECURITY.md) · Español*
+*[English](../SECURITY.md) · [Português](../pt/SECURITY.md) · Español · [日本語](../ja/SECURITY.md)*
 
 Ikoki es un proyecto de lengua. El traductor funciona por completo en el navegador. No tiene cuentas y no envía a ningún servidor de este proyecto lo que escribes. El cuaderno queda guardado en el navegador de quien lee.
 

@@ -1,6 +1,6 @@
 # Lição 9. Porque, mas, se
 
-*[English](../../../study-and-examples/lessons/09-because-but-if.md) · Português · [Español](../../../es/study-and-examples/lessons/09-because-but-if.md)*
+*[English](../../../study-and-examples/lessons/09-because-but-if.md) · Português · [Español](../../../es/study-and-examples/lessons/09-because-but-if.md) · [日本語](../../../ja/study-and-examples/lessons/09-because-but-if.md)*
 
 [Todas as lições](README.md)
 

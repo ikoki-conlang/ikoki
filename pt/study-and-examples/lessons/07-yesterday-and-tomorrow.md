@@ -1,6 +1,6 @@
 # Lição 7. Ontem e amanhã
 
-*[English](../../../study-and-examples/lessons/07-yesterday-and-tomorrow.md) · Português · [Español](../../../es/study-and-examples/lessons/07-yesterday-and-tomorrow.md)*
+*[English](../../../study-and-examples/lessons/07-yesterday-and-tomorrow.md) · Português · [Español](../../../es/study-and-examples/lessons/07-yesterday-and-tomorrow.md) · [日本語](../../../ja/study-and-examples/lessons/07-yesterday-and-tomorrow.md)*
 
 [Todas as lições](README.md)
 

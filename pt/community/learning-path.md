@@ -1,6 +1,6 @@
 # Caminho de estudo
 
-*[English](../../community/learning-path.md) · Português · [Español](../../es/community/learning-path.md)*
+*[English](../../community/learning-path.md) · Português · [Español](../../es/community/learning-path.md) · [日本語](../../ja/community/learning-path.md)*
 
 _Versão 0.044a_
 

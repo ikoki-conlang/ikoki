@@ -1,6 +1,6 @@
 # Using the axes of space
 
-*English · [Português](../../pt/study-and-examples/advanced/vector-usage.md) · [Español](../../es/study-and-examples/advanced/vector-usage.md)*
+*English · [Português](../../pt/study-and-examples/advanced/vector-usage.md) · [Español](../../es/study-and-examples/advanced/vector-usage.md) · [日本語](../../ja/study-and-examples/advanced/vector-usage.md)*
 
 [Back to the index](../../INDEX.md)
 

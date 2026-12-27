@@ -1,8 +1,8 @@
 # Dicionário por assunto
 
-*[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md)*
+*[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-6.666 entradas em 326 assuntos.
+6.705 entradas em 326 assuntos.
 
 ## Acaso
 
@@ -1209,6 +1209,8 @@
 | dososa | trono |
 | disiri | pardal |
 | dasiru | lagartixa |
+| potosi | cinzeiro |
+| sikisa | moldura |
 
 ## Casas públicas
 
@@ -1525,6 +1527,7 @@
 | lehovi | anunciar |
 | lahevi | transmitir |
 | lehibi | apresentador |
+| hakihi | enquete, pesquisa de opinião |
 
 ## Comércio
 
@@ -1555,6 +1558,9 @@
 | nimivu | contrabando |
 | naye | conta de banco |
 | namesi | cofre |
+| nemiti | leilão |
+| nimisa | atacado |
+| nimisu | varejo |
 
 ## Comércio e trabalho
 
@@ -3264,6 +3270,7 @@
 | praxavi | transplantar |
 | praxovi | suturar |
 | prexidi | consultório |
+| vepivi | cuidar de doente, enfermagem |
 
 ## Cultura
 
@@ -3368,6 +3375,7 @@
 | xivu | carona |
 | xivivi | transportar |
 | xevihi | bússola |
+| xevu | flecha, seta |
 
 ## Documentos
 
@@ -3704,6 +3712,8 @@
 | dako | jardim de infância, pré-escola |
 | daku | creche |
 | dakihivi | matricular, inscrever |
+| dakiba | veterano da escola, senpai |
+| dakibu | calouro, novato da escola, kouhai |
 
 ## Equipamento de saúde
 
@@ -3895,6 +3905,7 @@
 | kuhuvi | soletrar |
 | kahedi | estante |
 | ikoki | ikoki, o nome da língua, ler e escrever |
+| kuhohi | pronúncia |
 
 ## Esporte
 
@@ -4283,7 +4294,7 @@
 | niha una | quádruplo |
 | uno nihu uni | meio em número, um meio |
 | nihu une | terço |
-| uni tene | bimestre |
+| uni tene | dois meses, bimestre |
 | une tene | trimestre |
 | nuse duno uni | dúzia |
 | nara asa | mais infinito |
@@ -4376,6 +4387,18 @@
 | ve tide | nublado |
 | ve dare | ensolarado |
 | deba bili | nacionalidade |
+| ve vimu | ocupado, atarefado |
+| ve tahu | aleatório, ao acaso |
+| pe take | inesperado |
+| ve give | produtivo |
+| ve sepu | venenoso, tóxico |
+| ve heka | polêmico |
+| ve bori | dolorido, doloroso |
+| ve keri | rigoroso, severo |
+| upe disi | sem-teto |
+| irka novo | pegar emprestado |
+| vidi pa voda | cruzeiro, viagem de navio |
+| novo pa disi | hipoteca, financiamento da casa |
 
 ## Fala
 
@@ -5239,6 +5262,8 @@
 | gema | baile |
 | goma | turismo |
 | gome | excursão |
+| prabadi | casa de banhos, termas, onsen |
+| behidi | karaokê |
 
 ## Laços
 
@@ -5651,6 +5676,7 @@
 | vogo | tenente |
 | vogu | sargento |
 | vagasa | míssil |
+| vagosu | gatilho, de arma |
 
 ## Modo de dizer
 
@@ -5766,6 +5792,7 @@
 | kelivi | transferir |
 | kelavi | subir arquivo |
 | keluvi | baixar, da internet |
+| kenivi | anexar, um arquivo |
 
 ## Mundo geek
 
@@ -5862,6 +5889,9 @@
 | efa daba | outro mundo, isekai |
 | amizu kebi | waifu, husbando, personagem favorito |
 | fa abipu | melhor amigo, melhor amiga |
+| hikibi | dublador, dubladora |
+| lonubi | ogro, oni |
+| kubebi | aventureiro, aventureira |
 
 ## Mundo vivo
 
@@ -6283,6 +6313,7 @@
 | vasuru | sardinha |
 | vesa | caldeirão |
 | vusasi | lâmina |
+| vuso | hashi, pauzinhos de comer |
 
 ## Operações
 
@@ -7101,6 +7132,9 @@
 | vopahi | arquitetura |
 | vopohi | mecânica |
 | vapoba | veterano |
+| depebi | fabricante |
+| xivibi | transportador, transportadora |
+| gekebi | inspetor, inspetora |
 
 ## Programação
 
@@ -7227,6 +7261,7 @@
 | huza | teorema |
 | huzi | demonstração matemática |
 | huzu | conjectura |
+| kiruvi | supor |
 
 ## Ramos do direito
 
@@ -7283,6 +7318,7 @@
 | presevi | jantar |
 | presavi | almoçar |
 | presihi | cardápio |
+| presasu | marmita, bentô |
 
 ## Relações
 
@@ -7931,6 +7967,8 @@
 | vamu | franquia |
 | vimovi | servir |
 | vumo | prática |
+| yapisi | fila, de gente |
+| yapivi | ficar em fila, enfileirar |
 
 ## Trajes e acessórios
 
@@ -8095,6 +8133,7 @@
 | divo | desvio |
 | divu | bloqueio |
 | divuvi | bloquear |
+| vedadi | ferrovia |
 
 ## Vida
 

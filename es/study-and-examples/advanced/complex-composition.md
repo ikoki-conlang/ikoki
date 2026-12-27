@@ -1,6 +1,6 @@
 # Composición compleja
 
-*[English](../../../study-and-examples/advanced/complex-composition.md) · [Português](../../../pt/study-and-examples/advanced/complex-composition.md) · Español*
+*[English](../../../study-and-examples/advanced/complex-composition.md) · [Português](../../../pt/study-and-examples/advanced/complex-composition.md) · Español · [日本語](../../../ja/study-and-examples/advanced/complex-composition.md)*
 
 [Volver al índice](../../README.md)
 

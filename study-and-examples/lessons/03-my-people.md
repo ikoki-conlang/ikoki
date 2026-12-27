@@ -1,6 +1,6 @@
 # Lesson 3. My people
 
-*English · [Português](../../pt/study-and-examples/lessons/03-my-people.md) · [Español](../../es/study-and-examples/lessons/03-my-people.md)*
+*English · [Português](../../pt/study-and-examples/lessons/03-my-people.md) · [Español](../../es/study-and-examples/lessons/03-my-people.md) · [日本語](../../ja/study-and-examples/lessons/03-my-people.md)*
 
 [All lessons](README.md)
 

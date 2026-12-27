@@ -1,6 +1,6 @@
 # 05. M: voluntad y sentimiento
 
-*[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español*
+*[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
 _Versión 0.044a_
 

@@ -1,6 +1,6 @@
 # 04. B: the person: body, family and life
 
-*English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md)*
+*English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
 _Version 0.044a_
 

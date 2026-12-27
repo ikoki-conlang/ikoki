@@ -1,6 +1,6 @@
 # Security
 
-*English · [Português](pt/SECURITY.md) · [Español](es/SECURITY.md)*
+*English · [Português](pt/SECURITY.md) · [Español](es/SECURITY.md) · [日本語](ja/SECURITY.md)*
 
 Ikoki is a language project. The translator runs entirely in the browser. It has no account and sends nothing you type to a server of this project. The notebook is kept in the reader's own browser.
 

@@ -1,6 +1,6 @@
 # Vocabulário básico
 
-*[English](../../../study-and-examples/basic/basic-vocabulary.md) · Português · [Español](../../../es/study-and-examples/basic/basic-vocabulary.md)*
+*[English](../../../study-and-examples/basic/basic-vocabulary.md) · Português · [Español](../../../es/study-and-examples/basic/basic-vocabulary.md) · [日本語](../../../ja/study-and-examples/basic/basic-vocabulary.md)*
 
 [Voltar ao índice](../../README.md)
 

@@ -1,6 +1,6 @@
 # Time and flow
 
-*English · [Português](../../pt/study-and-examples/basic/time-and-flow.md) · [Español](../../es/study-and-examples/basic/time-and-flow.md)*
+*English · [Português](../../pt/study-and-examples/basic/time-and-flow.md) · [Español](../../es/study-and-examples/basic/time-and-flow.md) · [日本語](../../ja/study-and-examples/basic/time-and-flow.md)*
 
 [Back to the index](../../INDEX.md)
 

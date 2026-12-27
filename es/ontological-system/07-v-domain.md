@@ -1,6 +1,6 @@
 # 07. V: hacer: acción, trabajo y lo que se usa en él
 
-*[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español*
+*[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
 _Versión 0.044a_
 

@@ -1,6 +1,6 @@
 # Lesson 6. Where is it?
 
-*English · [Português](../../pt/study-and-examples/lessons/06-where-is-it.md) · [Español](../../es/study-and-examples/lessons/06-where-is-it.md)*
+*English · [Português](../../pt/study-and-examples/lessons/06-where-is-it.md) · [Español](../../es/study-and-examples/lessons/06-where-is-it.md) · [日本語](../../ja/study-and-examples/lessons/06-where-is-it.md)*
 
 [All lessons](README.md)
 

@@ -1,6 +1,6 @@
 # Lección 3. Mi gente
 
-*[English](../../../study-and-examples/lessons/03-my-people.md) · [Português](../../../pt/study-and-examples/lessons/03-my-people.md) · Español*
+*[English](../../../study-and-examples/lessons/03-my-people.md) · [Português](../../../pt/study-and-examples/lessons/03-my-people.md) · Español · [日本語](../../../ja/study-and-examples/lessons/03-my-people.md)*
 
 [Todas las lecciones](README.md)
 

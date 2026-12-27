@@ -1,6 +1,6 @@
 # 05. Estrutura: a arquitetura do sistema
 
-*[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md)*
+*[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
 _Versão 0.044a_
 
@@ -12,13 +12,13 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 
 | Camada | Forma | O que faz | Palavras |
 |---|---|---|---|
-| Partículas | CV, CCV, CVC | gramática | 151 |
+| Partículas | CV, CCV, CVC | gramática | 164 |
 | Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 469 |
 | Verbos abstratos | aiCV, VCia | ações que não se veem | 144 |
-| Qualidades com contrário | VCVCV | como as coisas são | 1,186 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3,279 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 958 |
-| Compostos | duas palavras ou mais | séries, como meses e árvores | 378 |
+| Qualidades com contrário | VCVCV | como as coisas são | 1,196 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3,330 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 998 |
+| Compostos | duas palavras ou mais | séries, como meses e árvores | 404 |
 
 ## Como se monta uma palavra de duas sílabas
 

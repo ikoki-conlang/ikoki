@@ -1,6 +1,6 @@
 # Primeiras frases
 
-*[English](../../../study-and-examples/basic/first-sentences.md) · Português · [Español](../../../es/study-and-examples/basic/first-sentences.md)*
+*[English](../../../study-and-examples/basic/first-sentences.md) · Português · [Español](../../../es/study-and-examples/basic/first-sentences.md) · [日本語](../../../ja/study-and-examples/basic/first-sentences.md)*
 
 [Voltar ao índice](../../README.md)
 

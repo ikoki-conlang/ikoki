@@ -1,6 +1,6 @@
 # Learning path
 
-*English · [Português](../pt/community/learning-path.md) · [Español](../es/community/learning-path.md)*
+*English · [Português](../pt/community/learning-path.md) · [Español](../es/community/learning-path.md) · [日本語](../ja/community/learning-path.md)*
 
 _Version 0.044a_
 

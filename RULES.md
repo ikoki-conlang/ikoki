@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md)*
 
-Version 0.045a. Public domain (CC0). This is the English edition of [REGRAS.md](REGRAS.md). If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md).
+Version 0.046a. Public domain (CC0). This is the English edition of [REGRAS.md](REGRAS.md). If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md).
 
 ## The name
 - *Ikoki* is *iko*, to write, joined to *oki*, to read. Read backwards, it is the same word: a symmetrical word holds what has no opposite.
@@ -208,7 +208,7 @@ Version 0.045a. Public domain (CC0). This is the English edition of [REGRAS.md](
 - A common verb may have two syllables, without *-vi*, when there is a slot in its family: *buhi* to drink, *boye* to cry, *loti* to visit. Without a slot near the root, it stays long: *kesivi* to study, *vidivi* to travel.
 - FROM A TO O, THE NOUN BECOMES AN ACTION. In some families, the noun has A as its first vowel and the action has O; the last vowel does not change: *baye* tear (from crying), *boye* to cry; *laxu* bet, *loxu* to bet. It applies to the family, never to a loose word, and only where the O row was empty.
 - Families with this swap: B-Y fluids, H-N saying, M-Y the inner life, F-R water, S-V arts, P-G contests, P-T visits.
-- Endings that are not allowed, by the last consonant of the CVCV root: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. A VCV root accepts any ending: *eruda*, *eduhi*.
+- Endings that are not allowed, by the last consonant of the CVCV root: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. A VCV root accepts any ending: *eruda*, *eduhi*. This is for new words: the older ones stay as they are, such as *padusi* glass and *pavisi* porcelain.
 - The ending *-t* on an animal is sex and age: *-ta* female, *-to* male, *-tu* young.
 - In the ending *-b*, the vowel measures the rank: *duraba* admiral, *durabu* pirate; *vopeba* foreman (construction), *vope* bricklayer.
 - Two words of the same subject cannot differ only in *b* and *p*, *d* and *t*, *g* and *k*, *v* and *f*, *z* and *s*. Pairs of actions, such as *akri* and *agri*, are not included: there, the swap is the rule itself.
@@ -716,3 +716,15 @@ Version 0.045a. Public domain (CC0). This is the English edition of [REGRAS.md](
 - K-B, fiction, in the vowel A, from the world farthest from ours to the nearest: *kaba* science fiction, *kabe* high fantasy, *kabi* fiction, *kabo* horror (genre), *kabu* slice of life.
 - Emotion and manner: *alilu* cute / *ulila* creepy.
 - Creatures by size, from the root *lonu*, monster: *lonuba* orc, *lonubu* goblin.
+
+## Everyday words
+
+- V-S, utensils that go to the mouth, gains its last one: *vuso* chopsticks, after *vusa* knife, *vuse* spoon and *vusi* fork.
+- X-V, direction: *xevu* is the arrow, both the one you shoot and the one that points.
+- Who is above and who is below at school: *dakiba* senior student, *dakibu* junior student. The -b measures rank, as in *duraba* admiral and *durabu* pirate.
+- Creatures by size: between *lonuba* orc and *lonubu* goblin comes *lonubi* ogre.
+- *nimisa* is wholesale and *nimisu* is retail: big trade and small trade.
+- A quality made from a noun takes *ve* or *pe*: *ve vimu* busy, with tasks; *ve tahu* random, with chance; *ve sepu* poisonous; *ve bori* painful; *pe take* unexpected, without expectation. Homeless is *upe disi*, just as *upe vibi* is naked.
+- To lend is *numivi*. To borrow is *irka novo*, to receive a loan.
+- To make someone be some way is *ilo*: *geri ilo ba amiru*, music makes me happy. The best of all is *fa afimu*; *ifo* is better than another.
+- Negation comes before the mood: *ba hu dro avu*, I would not do it.
