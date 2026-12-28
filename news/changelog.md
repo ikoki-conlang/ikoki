@@ -14,7 +14,6 @@ Five-letter words now have clear shapes, and palindromes have a job.
 - **O..O has an opposite but no degrees:** *osivo* open, *oviso* closed. 52 words changed shape, and that made room for 26 new pairs, such as *atixu* patient and *uxita* impatient.
 - 39 four-letter words that only repeated a quality are gone, such as *diyi* stability, because *adiyu* already says it.
 - **Some old words now mean something else.** *akivu* was "on" and is now "experienced"; "on" is *okivo*. The study app moves your progress to the new words by itself.
-- The online translator is already on this version. The Windows and Android programs are still 0.046a.
 
 ## 0.046b (December 2026)
 

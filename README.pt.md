@@ -6,11 +6,11 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-pt.svg" alt="Abrir o tradutor na internet" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
 </p>
 
-Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
+Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
 **Versão 0.047a** · 7.821 entradas no dicionário · domínio público
 

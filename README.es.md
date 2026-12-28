@@ -6,11 +6,11 @@ Una lengua construida, hecha para aprenderse por deducción: quien sabe algunas 
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-es.svg" alt="Abrir el traductor en línea" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.exe"><img src="logo/btn-windows-es.svg" alt="Descargar para Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.apk"><img src="logo/btn-android-es.svg" alt="Descargar para Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.exe"><img src="logo/btn-windows-es.svg" alt="Descargar para Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.apk"><img src="logo/btn-android-es.svg" alt="Descargar para Android" height="46"></a>
 </p>
 
-Todo es gratis. El [traductor en línea](https://ikoki-conlang.github.io/ikoki/tradutor/) no necesita instalación. Los programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.046a/Ikoki.0.046a.apk), funcionan sin internet. No tienen firma de pago, y por eso el sistema puede mostrar un aviso: en Windows, elige *Más información* y después *Ejecutar de todas formas*; en Android, permite la instalación desde el navegador.
+Todo es gratis. El [traductor en línea](https://ikoki-conlang.github.io/ikoki/tradutor/) no necesita instalación. Los programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047a/Ikoki.0.047a.apk), funcionan sin internet. No tienen firma de pago, y por eso el sistema puede mostrar un aviso: en Windows, elige *Más información* y después *Ejecutar de todas formas*; en Android, permite la instalación desde el navegador.
 
 **Versión 0.047a** · 7821 entradas en el diccionario · dominio público
 

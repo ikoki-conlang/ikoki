@@ -14,7 +14,6 @@ Las palabras de cinco letras ahora tienen formas claras, y los palíndromos tien
 - **O..O tiene contrario, pero no grado:** *osivo* abierto, *oviso* cerrado. 52 palabras cambiaron de forma, y eso abrió espacio para 26 parejas nuevas, como *atixu* paciente y *uxita* impaciente.
 - Salieron 39 palabras de cuatro letras que solo repetían una cualidad, como *diyi* estabilidad, porque *adiyu* ya lo dice.
 - **Algunas palabras antiguas ahora significan otra cosa.** *akivu* era "encendido" y ahora es "experimentado"; "encendido" es *okivo*. El estudio de la aplicación pasa tu progreso a las palabras nuevas por sí solo.
-- El traductor en línea ya está en esta versión. Los programas de Windows y Android siguen en la 0.046a.
 
 ## 0.046b (diciembre de 2026)
 
