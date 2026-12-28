@@ -25,9 +25,9 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Hu ake. | I don't know. | Eu não sei. |
 | Ba buhi pili. | I drink water. | Eu bebo água. |
 | Mi pruse. | I want coffee. | Eu quero café. |
-| Kre mega. | I am hungry. | Eu tenho fome. |
-| Kre mege. | I am thirsty. | Eu tenho sede. |
-| Kre kumu. | I am sleepy. | Eu tenho sono. |
+| Kre epibo. | I am hungry. | Eu tenho fome. |
+| Kre esibo. | I am thirsty. | Eu tenho sede. |
+| Kre etibo. | I am sleepy. | Eu tenho sono. |
 | Kre umila. | I am afraid. | Eu tenho medo. |
 | Ba gla be. | I love you. | Eu amo você. |
 | Ba gle be. | I like you. | Eu gosto de você. |
@@ -98,10 +98,10 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Pride pridevi. | The dog barks. | O cachorro late. |
 | Pradi behi. | The bird sings. | O pássaro canta. |
 | Boti ohi. | The child plays. | A criança brinca. |
-| Dusi gi asivu. | The door is open. | A porta está aberta. |
-| Duso gi uvisa. | The window is closed. | A janela está fechada. |
+| Dusi gi osivo. | The door is open. | A porta está aberta. |
+| Duso gi oviso. | The window is closed. | A janela está fechada. |
 | Prosi gi aditu. | The soup is hot. | A sopa está quente. |
-| Prisi gi adinu. | The food is ready. | A comida está pronta. |
+| Prisi gi odino. | The food is ready. | A comida está pronta. |
 | Davo gi asixu. | The street is long. | A rua é longa. |
 | Dosi gi usina. | The table is small. | A mesa é pequena. |
 | Kahe gi afimu. | The book is good. | O livro é bom. |
@@ -118,7 +118,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi ahiru. | This is true. | Isso é verdade. |
 | Kre ahizu. | I am certain. | Eu tenho certeza. |
 | Kre alimu. | I have courage. | Eu tenho coragem. |
-| Ba aya mero. | I feel longing. | Eu sinto saudade. |
+| Ba aya erimo. | I feel longing. | Eu sinto saudade. |
 | Kre mera. | I have hope. | Eu tenho esperança. |
 | Bi gi abinu. | She is generous. | Ela é generosa. |
 | Bi gi umiga. | He is lazy. | Ele é preguiçoso. |
@@ -136,7 +136,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vusa uso. | The knife cuts. | A faca corta. |
 | Gami to ita. | The party ended. | A festa acabou. |
 | Ukiha gi afimu. | Silence is good. | O silêncio é bom. |
-| Gra meri! | What a surprise! | Que surpresa! |
+| Gra emifo! | What a surprise! | Que surpresa! |
 | Gra agitu! | How lucky! | Que sorte! |
 | Afimu agitu! | Good luck! | Boa sorte! |
 | Iga vide! | Stop the car! | Pare o carro! |
@@ -171,9 +171,9 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Te ire. | I am going to sleep. | Eu vou dormir. |
 | Bi hu gi ada. | He is not here. | Ele não está aqui. |
 | Vide gi afitu. | The car is new. | O carro é novo. |
-| Dusi gi asivu. | The door is open. | A porta está aberta. |
-| Dapo gi uvisa. | The shop is closed. | A loja está fechada. |
-| Pride kre mega. | The dog is hungry. | O cachorro está com fome. |
+| Dusi gi osivo. | The door is open. | A porta está aberta. |
+| Dapo gi oviso. | The shop is closed. | A loja está fechada. |
+| Pride kre epibo. | The dog is hungry. | O cachorro está com fome. |
 | Boto buhi promo. | The boy drinks juice. | O menino bebe suco. |
 | Bi buhi utida pruso. | She drinks cold milk. | Ela bebe leite frio. |
 | To ikri kahe. | I bought a book. | Eu comprei um livro. |
@@ -195,7 +195,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bam kahe gi ki? | Where is my book? | Onde está o meu livro? |
 | Domu gi ki? | Where is the bathroom? | Onde está o banheiro? |
 | Uku ake prayi? | Do you know how to cook? | Você sabe cozinhar? |
-| Uku kre mega? | Are you hungry? | Você tem fome? |
+| Uku kre epibo? | Are you hungry? | Você tem fome? |
 | Uku be gle prusu? | Do you like tea? | Você gosta de chá? |
 | Uku te isa tizi? | Are you going out today? | Você vai sair hoje? |
 | Uku ma ogi? | Can you wait? | Você pode esperar? |
@@ -220,7 +220,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba buhi pruse pi tine. | I drink coffee in the morning. | Eu bebo café de manhã. |
 | Ba evu pi tinu. | I work at night. | Eu trabalho à noite. |
 | Ba oki atu ire. | I read before sleeping. | Eu leio antes de dormir. |
-| Kre mero pa be. | I miss you. | Eu estou com saudade de você. |
+| Kre erimo pa be. | I miss you. | Eu estou com saudade de você. |
 | Kre uni bilo. | I have two brothers. | Eu tenho dois irmãos. |
 | Kre umila pa pride. | I am afraid of dogs. | Eu tenho medo de cachorro. |
 | Bi kre bola. | She has a daughter. | Ela tem uma filha. |
@@ -247,7 +247,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Prido gi zes dosi. | The cat is on the table. | O gato está em cima da mesa. |
 | Prido buhi pruso. | The cat drinks milk. | O gato bebe leite. |
 | Pride gi pi davo. | The dog is in the street. | O cachorro está na rua. |
-| Buta kre kumu. | The baby is sleepy. | O bebê está com sono. |
+| Buta kre etibo. | The baby is sleepy. | O bebê está com sono. |
 | Pruse gi adetu. | The coffee is very hot. | O café está muito quente. |
 | Prase gi zes dosi. | The bread is on the table. | O pão está em cima da mesa. |
 | Beri to adi ito. | The doctor arrived early. | O médico chegou cedo. |
@@ -286,18 +286,18 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vide gi pe pelu. | The car is out of gas. | O carro está sem gasolina. |
 | Kuhi gi safi. | The traffic light is red. | O semáforo está vermelho. |
 | Ope xe pi dubo. | Turn right at the corner. | Vire à direita na esquina. |
-| Ado davo gi uvisa. | The next street is closed. | A próxima rua está fechada. |
+| Ado davo gi oviso. | The next street is closed. | A próxima rua está fechada. |
 | Vuda gi epa ada. | The airport is far from here. | O aeroporto fica longe daqui. |
 | Ba ode pi tinu. | I drive at night. | Eu dirijo à noite. |
 | Ba gle ode. | I like driving. | Eu gosto de dirigir. |
 | Nime gi anezu. | The price is very high. | O preço é muito alto. |
 | Name to ita. | The money ran out. | O dinheiro acabou. |
-| Bi to tavo uxika. | She solved the problem. | Ela resolveu o problema. |
+| Bi to tavo oxiko. | She solved the problem. | Ela resolveu o problema. |
 | Bi to toso gre. | He took a long time. | Ele demorou muito. |
 | To hora uzika. | I corrected the mistake. | Eu corrigi o erro. |
 | Ahiru gi akinu. | The truth is simple. | A verdade é simples. |
 | Umila gi amisu. | Fear is normal. | O medo é normal. |
-| Apizu gi afihu. | Peace is important. | A paz é importante. |
+| Opizo gi afihu. | Peace is important. | A paz é importante. |
 | Bam abipu gi agiyu. | My friend is proud. | Meu amigo está orgulhoso. |
 | Bam bila gi akemu. | My sister is very intelligent. | Minha irmã é muito inteligente. |
 | Ba ihu pi be. | I trust you. | Eu confio em você. |
@@ -321,9 +321,9 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba iko na tina. | I write every day. | Eu escrevo todos os dias. |
 | Geri gi akiru. | The music is beautiful. | A música é bonita. |
 | To irka name tizi. | I received money today. | Eu recebi dinheiro hoje. |
-| Be ahimu kre mega. | You must be hungry. | Você deve estar com fome. |
+| Be ahimu kre epibo. | You must be hungry. | Você deve estar com fome. |
 | Ba fape davi. | I know the way. | Eu conheço o caminho. |
-| Bam boso borivi. | My foot hurts. | Meu pé dói. |
+| Bam boso eribovi. | My foot hurts. | Meu pé dói. |
 | Bi kre naye pi duha. | She has a bank account. | Ela tem uma conta no banco. |
 | Ba ipli vi be eyi. | I hope you come back. | Eu espero que você volte. |
 | Ba gi amiru biti. | I am a happy person. | Eu sou uma pessoa feliz. |
@@ -364,11 +364,11 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Hu ake ka to asu dusi. | I don't know who opened the door. | Eu não sei quem abriu a porta. |
 | To ikri prase la pruso pi dapi. | I bought bread and milk at the market. | Eu comprei pão e leite no mercado. |
 | Ba gle pruse, lo hu gle prusu. | I like coffee, but I don't like tea. | Eu gosto de café, mas não gosto de chá. |
-| To eda pu dapi, lo di to gi uvisa. | I went to the market, but it was closed. | Eu fui ao mercado, mas ele estava fechado. |
+| To eda pu dapi, lo di to gi oviso. | I went to the market, but it was closed. | Eu fui ao mercado, mas ele estava fechado. |
 | Gi uriga, alu to evu gre. | I am tired because I worked a lot. | Eu estou cansado porque trabalhei muito. |
-| To hu isa, alu to kre kumu. | I didn't go out because I was sleepy. | Eu não saí porque estava com sono. |
+| To hu isa, alu to kre etibo. | I didn't go out because I was sleepy. | Eu não saí porque estava com sono. |
 | Te oki kahe atu ire. | I am going to read a book before sleeping. | Eu vou ler um livro antes de dormir. |
-| Ba buhi pili, ko kre mege. | I drink water when I am thirsty. | Eu bebo água quando tenho sede. |
+| Ba buhi pili, ko kre esibo. | I drink water when I am thirsty. | Eu bebo água quando tenho sede. |
 | Ba ire, ko gi uriga. | I sleep when I am tired. | Eu durmo quando estou cansado. |
 | Emu ikri akrisi pu bam bela. | I need to buy a present for my mother. | Eu preciso comprar um presente para minha mãe. |
 | To bri bem bilo pi davo uzita. | I saw your brother in the street yesterday. | Eu vi seu irmão na rua ontem. |
@@ -422,7 +422,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Beto vi afli ada gi beri. | The man who lives here is a doctor. | O homem que mora aqui é médico. |
 | Bota to iko kaso pu belo. | The girl wrote a letter to her father. | A menina escreveu uma carta para o pai. |
 | Beta vi behi gi bam bela. | The woman who sings is my mother. | A mulher que canta é minha mãe. |
-| Duso pa domo gi asivu. | The bedroom window is open. | A janela do quarto está aberta. |
+| Duso pa domo gi osivo. | The bedroom window is open. | A janela do quarto está aberta. |
 | Pili pa dure gi uteda. | The river water is very cold. | A água do rio está muito fria. |
 | Daki gi epa bam disi. | The school is far from my house. | A escola fica longe da minha casa. |
 | Viso gi zos kahe. | The key is under the book. | A chave está embaixo do livro. |
@@ -434,7 +434,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Tizi mi ge pi disi. | Today I want to stay home. | Hoje eu quero ficar em casa. |
 | Mu ika viso pi disi! | Don't forget the key at home! | Não esqueça a chave em casa! |
 | Aisu voso zes dosi. | Put the glass on the table. | Coloque o copo em cima da mesa. |
-| Irfu dusi asivu, emo. | Leave the door open, please. | Deixe a porta aberta, por favor. |
+| Irfu dusi osivo, emo. | Leave the door open, please. | Deixe a porta aberta, por favor. |
 | Prike pa bem vide gi ke? | What color is your car? | Qual é a cor do seu carro? |
 | Oko bolo be kre? | How many children do you have? | Quantos filhos você tem? |
 | Oko tanu bi kre? | How old is he? | Quantos anos ele tem? |
@@ -448,14 +448,14 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | To iga vide ape dapi. | I stopped the car near the market. | Eu parei o carro perto do mercado. |
 | Ope xo uta eposi. | Turn left after the bridge. | Vire à esquerda depois da ponte. |
 | Ba evu pi tine, pi tino la pi tinu. | I work in the morning, in the afternoon and at night. | Eu trabalho de manhã, de tarde e de noite. |
-| Li be kre uno uxika, ba ma evi. | If you have a problem, I can help. | Se você tem um problema, eu posso ajudar. |
+| Li be kre uno oxiko, ba ma evi. | If you have a problem, I can help. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | If it is cold, close the window. | Se fizer frio, feche a janela. |
 | Alimu gi fe anisu efe umila. | Courage is greater than fear. | A coragem é maior do que o medo. |
 | Ukiha pa tinu ilke ba. | The silence of the night calms me. | O silêncio da noite me acalma. |
 | Bi to mare, ko to bri bolo. | She smiled when she saw her son. | Ela sorriu quando viu o filho. |
 | Bi kre ne name, lo hu iri amiru. | He has a lot of money, but he is not happy. | Ele tem muito dinheiro, mas não é feliz. |
 | Kre ahizu vi bi te adi. | I am certain that she will arrive. | Eu tenho certeza de que ela vai chegar. |
-| Abo to tavo uxika pe lumo. | We solved the problem without help. | Nós resolvemos o problema sem ajuda. |
+| Abo to tavo oxiko pe lumo. | We solved the problem without help. | Nós resolvemos o problema sem ajuda. |
 | Bi kesivi geri, la bi gerivi goge afemu. | She studies music and plays the piano very well. | Ela estuda música e toca piano muito bem. |
 | Bam bolo mi gimo gimihi po ba. | My son wants to play chess with me. | Meu filho quer jogar xadrez comigo. |
 | Fa anizu boto pa daki gi bam bilo. | The tallest boy in the school is my brother. | O menino mais alto da escola é meu irmão. |
@@ -464,7 +464,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi hu ake vi ba gi ada. | He doesn't know that I am here. | Ele não sabe que eu estou aqui. |
 | Bi to aku pu ba ki be to gi. | She asked me where you were. | Ela me perguntou onde você estava. |
 | Ba klu to bri iki da akiru dibi. | I have never seen such a beautiful city. | Eu nunca vi uma cidade tão bonita. |
-| Bu mi apizu. | Everyone wants peace. | Todos querem paz. |
+| Bu mi opizo. | Everyone wants peace. | Todos querem paz. |
 | Num ake ahiru. | Nobody knows the truth. | Ninguém sabe a verdade. |
 | To oke uno ahiku pi proli. | I heard a noise in the garden. | Eu ouvi um barulho no jardim. |
 | Biri gi uxisa, lo di gi akiru. | Life is short, but it is beautiful. | A vida é curta, mas é bonita. |
@@ -477,7 +477,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Te ire, alu atizu ba eri ito. | I am going to sleep because tomorrow I wake up early. | Eu vou dormir porque amanhã eu acordo cedo. |
 | Vada to adi uno tuna fe oti. | The plane arrived one hour late. | O avião chegou uma hora mais tarde. |
 | Preli pa proli gi safi la safa. | The flowers in the garden are red and yellow. | As flores do jardim são vermelhas e amarelas. |
-| Bu mi birivi pi apizu. | Everyone wants to live in peace. | Todos querem viver em paz. |
+| Bu mi birivi pi opizo. | Everyone wants to live in peace. | Todos querem viver em paz. |
 | Mi birivi gre. | I want to live a long time. | Eu quero viver muito. |
 | Bi iri abigu, lo tizi bi gi ugiba. | He is a calm person, but today he is angry. | Ele é calmo, mas hoje está bravo. |
 
@@ -502,7 +502,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bam kulo to ge pe vike. | My phone ran out of battery. | Meu celular ficou sem bateria. |
 | Be dro me gro uve. | You should rest a little. | Você deveria descansar um pouco. |
 | Ba klu to bavu uno iki da afimu bru prisi. | I have never eaten such tasty food. | Nunca comi uma comida tão gostosa. |
-| Ka to irfu dusi asivu? | Who left the door open? | Quem deixou a porta aberta? |
+| Ka to irfu dusi osivo? | Who left the door open? | Quem deixou a porta aberta? |
 | Pili to ita. | The water ran out. | A água acabou. |
 | Uku abo te presevi ipe tizi? | Shall we have dinner out today? | Vamos jantar fora hoje? |
 
@@ -516,7 +516,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vefe to deyavi une biti la uno pride. | The firefighters rescued three people and a dog. | Os bombeiros resgataram três pessoas e um cachorro. |
 | Ale vapi, num to ira. | According to the police, nobody died. | Segundo a polícia, ninguém morreu. |
 | Pili to agi izo tizi pi tine. | The water began to go down this morning. | A água começou a baixar hoje de manhã. |
-| Daki te ge uvisa su tenu ono. | The schools will stay closed until Friday. | As escolas ficarão fechadas até sexta-feira. |
+| Daki te ge oviso su tenu ono. | The schools will stay closed until Friday. | As escolas ficarão fechadas até sexta-feira. |
 | Mibi pa debi to aiha kohivi prisi, pili la bero. | The state government promised to send food, water and medicine. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibi pu dage. | Anyone who wants to help can take clothes to the gymnasium. | Quem quiser ajudar pode levar roupas ao ginásio. |
 | Taka gi fe teli pi ita pa tenu. | The forecast is for more rain over the weekend. | A previsão é de mais chuva para o fim de semana. |
@@ -526,7 +526,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vomi pa Brasili to ifu gimi, uni pu uno. | The Brazilian team won the game, two to one. | O time brasileiro venceu o jogo, dois a um. |
 | Daye to irda depe pi tinuti pa tenu enu. | A fire destroyed a factory in the early hours of Sunday. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
 | Kare ite gi upifa. | The causes are still unknown. | As causas ainda são desconhecidas. |
-| Mada to vidivi pu tra Xina, ki te kisovi uno apitu. | The president traveled to China, where he will sign an agreement. | O presidente viajou para a China, onde vai assinar um acordo. |
+| Mada to vidivi pu tra Xina, ki te kisovi uno opito. | The president traveled to China, where he will sign an agreement. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | The unemployment rate fell for the third time in a row. | A taxa de desemprego caiu pela terceira vez seguida. |
 | Made to tisevi iroda. | The hospital was inaugurated by the governor. | O hospital foi inaugurado pelo governador. |
 | Ekibi to agi mule, pu ifo nama. | The teachers began a strike, for better wages. | Os professores começaram uma greve, por salários melhores. |
@@ -546,8 +546,8 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Priyi pe igo su ge anivu. | Stir slowly until it is smooth. | Mexa devagar até ficar liso. |
 | Ifa, aisu vuse pa prafu. | Last, add a spoon of baking powder. | Por último, coloque uma colher de fermento. |
 | Praye pi aditu erusi ete duna tune. | Bake in a hot oven for forty minutes. | Asse no forno quente por quarenta minutos. |
-| Pu ake uku di gi adinu, aisu vusi pi dali pa prasa. | To know if it is ready, stick a fork in the middle of the cake. | Para saber se está pronto, enfie um garfo no meio do bolo. |
-| Li vusi isa uyila, prasa gi adinu. | If the fork comes out dry, the cake is ready. | Se o garfo sair seco, o bolo está pronto. |
+| Pu ake uku di gi odino, aisu vusi pi dali pa prasa. | To know if it is ready, stick a fork in the middle of the cake. | Para saber se está pronto, enfie um garfo no meio do bolo. |
+| Li vusi isa uyila, prasa gi odino. | If the fork comes out dry, the cake is ready. | Se o garfo sair seco, o bolo está pronto. |
 | Imo ure atu uso. | Let it cool before cutting. | Deixe esfriar antes de cortar. |
 | Ga pili prame po gro pruso, la bazo ze. | Melt the chocolate with a little milk, and pour it on top. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
 
@@ -578,7 +578,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ahi, be gi iki? | Hi, how are you? | Oi, tudo bem com você? |
 | Nas gi afemu, la be? | Everything is great, and you? | Tudo ótimo, e você? |
 | Sa ne tini, abo hu bri ubu. | It has been a long time since we saw each other. | Faz tempo que a gente não se vê. |
-| To kre mero pa be. | I missed you. | Eu tive saudade de você. |
+| To kre erimo pa be. | I missed you. | Eu tive saudade de você. |
 | To avu pi ita pa tenu ke? | What did you do at the weekend? | O que você fez no fim de semana? |
 | To eda pu yulo po bam bolo. | I went to the beach with my son. | Fui à praia com meu filho. |
 | Kulovi ba ko adi pi disi. | Call me when you get home. | Me liga quando chegar em casa. |
@@ -587,7 +587,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Iki bu ihi da ke pi bem koha? | How do you say this in your language? | Como se diz isso na sua língua? |
 | Tuna gi oko? | What time is it? | Que horas são? |
 | Gi tuna duno tune dune pi tine. | It is half past ten in the morning. | São dez e meia da manhã. |
-| Kre kumu. | I am sleepy. | Estou com sono. |
+| Kre etibo. | I am sleepy. | Estou com sono. |
 | Be kre kimi. | You are right. | Você tem razão. |
 | Eme. | Whatever. | Tanto faz. |
 | Te avu da. | I am going to do this. | Eu vou fazer isso. |
@@ -607,7 +607,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Nevi pa vidi to gi duni tra Heali. | The trip cost twenty reais. | A viagem custou vinte reais. |
 | Uku apli kepi? | Do you accept cards? | Aceita cartão? |
 | Ba eda epo fe uxisa davi. | I take the shortest way. | Vou pelo caminho mais curto. |
-| Uku bato efo utida puzi lu asivu duso? | Do you prefer cold air or an open window, sir? | O senhor prefere ar frio ou janela aberta? |
+| Uku bato efo utida puzi lu osivo duso? | Do you prefer cold air or an open window, sir? | O senhor prefere ar frio ou janela aberta? |
 | Aisu vebo, emo. | Put on your seat belt, please. | Coloque o cinto, por favor. |
 | Abo to adi. | We have arrived. | Nós chegamos. |
 
@@ -629,7 +629,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Ka kre umila hu eda epa. | Those who are afraid do not go far. | Quem tem medo não vai longe. |
-| Alivu gi fe afihu efe name. | Freedom is more important than money. | A liberdade é mais importante do que o dinheiro. |
+| Olivo gi fe afihu efe name. | Freedom is more important than money. | A liberdade é mais importante do que o dinheiro. |
 | Tini iro oro nas. | Time heals almost everything. | O tempo cura quase tudo. |
 | Gi ifo udi uno tune pi biri efe biri pi uno tune. | It is better to lose a minute in life than life in a minute. | É melhor perder um minuto na vida do que a vida em um minuto. |
 | Ba ufu ake vi ake nus. | I only know that I know nothing. | Só sei que nada sei. |
@@ -652,7 +652,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi meza. | This is the love of fate. | Isso é o amor ao destino. |
 | Pi tine, bi komivi uvima pa tina. | In the morning, she imagines the difficulties of the day. | De manhã, ela imagina as dificuldades do dia. |
 | Pi tinu, bi gekovi ke vi bi to avu. | At night, she examines what she did. | De noite, ela verifica o que ela fez. |
-| Uvira hu gi mozu: di gi naso pa diri. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
+| Oviro hu gi mozu: di gi naso pa diri. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Nasu gi mozi. | Virtue is the only good. The rest is indifferent. | A virtude é o único bem. O resto é indiferente. |
 
 ## The map and the territory · Kudi La Dabi
@@ -688,7 +688,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | — Afimu tine. Be aya ke? | — Good morning. What do you feel? | — Bom dia. O que você sente? |
-| — Kre bori pi bise, la hu bivu afimu. | — I have a pain in my chest, and I am not breathing well. | — Eu tenho dor no peito, e eu não respiro bem. |
+| — Kre eribo pi bise, la hu bivu afimu. | — I have a pain in my chest, and I am not breathing well. | — Eu tenho dor no peito, e eu não respiro bem. |
 | — Sa ko? | — Since when? | — Desde quando? |
 | — Sa une tina. | — For three days. | — Há três dias. |
 | — Uku kre boro? | — Do you have a fever? | — Você tem febre? |
@@ -736,9 +736,9 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vipe ova hebu: nu hira iri. | The lawyer defends the defendant: there is no proof. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | The witness swears to tell the truth. | A testemunha jura dizer a verdade. |
 | Hobi ako kasi. | The expert explains the document. | O perito explica o documento. |
-| Himu oki hevi: hebu gi ahivu. | The judge reads the ruling: the defendant is innocent. | O juiz lê a decisão judicial: o réu é inocente. |
+| Himu oki hevi: hebu gi ohivo. | The judge reads the ruling: the defendant is innocent. | O juiz lê a decisão judicial: o réu é inocente. |
 | Hiba te havovi. | The prosecutor is going to appeal. | O promotor vai recorrer. |
-| Num gi uviha atu ita pa hayi. | Nobody is guilty before the end of the case. | Ninguém é culpado antes do fim do processo judicial. |
+| Num gi oviho atu ita pa hayi. | Nobody is guilty before the end of the case. | Ninguém é culpado antes do fim do processo judicial. |
 | Bame gi fi pu bu. | The law is equal for everyone. | A lei é igual para todos. |
 
 ## Coding with AI · Kakivi Po Kana
@@ -823,7 +823,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Nime avu une ke: di ize, di izo, lu di ge pi nali. | The price does three things: it goes up, it goes down, or it moves sideways. | O preço faz três coisas: ele sobe, ele desce, ou ele fica em lateralização. |
-| Nana ane aginu, la ane uniga. | Leverage increases the profit, and increases the loss. | A alavancagem aumenta o lucro, e aumenta o prejuízo. |
+| Nana ane ogino, la ane onigo. | Leverage increases the profit, and increases the loss. | A alavancagem aumenta o lucro, e aumenta o prejuízo. |
 | Neyu hu gi tone. | A backtest is not the future. | Um backtest não é o futuro. |
 | Ka hu kre mevi udi. | Those who have no discipline lose. | Quem não tem disciplina perde. |
 | Dapi hu ake ka be gi. | The market does not know who you are. | O mercado não sabe quem você é. |
@@ -892,7 +892,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Naru uni neru unu. | Minus two is less than zero. | Menos dois é menor que zero. |
 | Niri gi xi: di ona nira pi uni. | The right angle is the center: it divides the straight angle in two. | O ângulo reto é o centro: ele divide o ângulo raso em dois. |
 | Nore pa sosi pa seso gi nira. | The sum of the angles of a triangle is a straight angle. | A soma dos ângulos de um triângulo é um ângulo raso. |
-| Kurahi gi haki: nefe irbi huki. | The unknown is a question: the equation hides the answer. | A incógnita é uma pergunta: a equação esconde a resposta. |
+| Erikohi gi haki: nefe irbi huki. | The unknown is a question: the equation hides the answer. | A incógnita é uma pergunta: a equação esconde a resposta. |
 
 ## Everyday measures · Nazi
 
@@ -906,7 +906,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Sifa agi gima. | White starts the game. | As brancas começam a partida. |
-| Sifu uka po ahilu pa tra Sisilia. | Black answers with the Sicilian Defense. | As pretas respondem com a defesa siciliana. |
+| Sifu uka po ohilo pa tra Sisilia. | Black answers with the Sicilian Defense. | As pretas respondem com a defesa siciliana. |
 | Prede avo beta la desa: da gi gale. | The knight attacks the queen and the rook: this is a fork. | O cavalo ataca a dama e a torre: isso é um garfo. |
 | Lizu galuvi prede. | The bishop pins the knight. | O bispo crava o cavalo. |
 | Sifa geluvi uno desa: gola. | White sacrifices a rook: a brilliant move. | As brancas sacrificam uma torre: um lance brilhante. |
@@ -1009,7 +1009,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi kre moso tizi, lo bi hu gi ve moso. | He is anxious today, but he is not an anxious person. | Ele está ansioso hoje, mas ele não é ansioso. |
 | Bam bila gi abitu: bi eko po na biti. | My sister is outgoing: she talks to everyone. | Minha irmã é extrovertida: ela fala com todas as pessoas. |
 | Bam bilo gi amimu, la ba gi umima. | My brother is realistic, and I am a dreamer. | Meu irmão é realista, e eu sou sonhador. |
-| Ko bi kre mura, bi irbe. | When she is jealous, she goes silent. | Quando ela está com ciúme, ela se cala. |
+| Ko bi kre emilo, bi irbe. | When she is jealous, she goes silent. | Quando ela está com ciúme, ela se cala. |
 | Lumi gi ake ke efa biti aya. | Empathy is knowing what another person feels. | Empatia é saber o que outra pessoa sente. |
 
 ## Exam day · Kifi
@@ -1034,7 +1034,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Preduto ehu, la dare ize zes yanedi. | The rooster crows, and the sun rises over the hill. | O galo canta, e o sol sobe em cima da coxilha. |
 | Dureri gi epe yile, po une buti. | The capybara is beside the pond, with three pups. | A capivara está ao lado do açude, com três filhotes. |
-| Uvirari ope, ze. | A vulture circles, up high. | Um urubu gira, no alto. |
+| Ovirori ope, ze. | A vulture circles, up high. | Um urubu gira, no alto. |
 | Uta telo adi, la na pridi eyi pu dixi. | Then the drizzle arrives, and all the animals return to the stable. | Depois a garoa chega, e todos os bichos voltam para a estrebaria. |
 
 ## Conversations · Introducing yourself
@@ -1073,7 +1073,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Pu iroda. Uku ne xiva iri? | To the hospital. Is there a lot of traffic? | Para o hospital. Tem muito trânsito? |
 | No. Abe te iye, uta ixo. | Little. We will go forward, then left. | Pouco. Vamos em frente, depois à esquerda. |
 | Iga ada. Igli! | Stop here. Thank you! | Pare aqui. Obrigada! |
-| Igli. Eyi po apizu! | Thank you. Go back in peace! | Obrigado. Volte em paz! |
+| Igli. Eyi po opizo! | Thank you. Go back in peace! | Obrigado. Volte em paz! |
 
 ## Conversations · Talking about the weather
 
@@ -1083,7 +1083,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ha. La tali gi agisu. | Yes. And the wind is strong. | Sim. E o vento está forte. |
 | Atizu, teli te adi. | Tomorrow, the rain will arrive. | Amanhã, a chuva vai chegar. |
 | Ba gle tadu. Be gle ke? | I like summer. What do you like? | Eu gosto do verão. Do que você gosta? |
-| Ba gle tudu, prosi la apizu pi disi. | I like winter, soup and peace at home. | Gosto do inverno, de sopa e de paz em casa. |
+| Ba gle tudu, prosi la opizo pi disi. | I like winter, soup and peace at home. | Gosto do inverno, de sopa e de paz em casa. |
 
 ## Conversations · Family and goodbye
 
@@ -1094,7 +1094,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba gle geri. | I like music. | Eu gosto de música. |
 | Uku ma ade atizu, pi tino? | Can you come tomorrow, in the afternoon? | Você pode vir amanhã, à tarde? |
 | Ha, igli. Su atizu! | Yes, thank you. See you tomorrow! | Sim, obrigado. Até amanhã! |
-| Su atizu. Apizu pu be! | See you tomorrow. Peace to you! | Até amanhã. Paz para você! |
+| Su atizu. Opizo pu be! | See you tomorrow. Peace to you! | Até amanhã. Paz para você! |
 
 ## Conversations · In the car
 
@@ -1111,7 +1111,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ha. Iga ada! Oko name? | Yes. Stop here! How much is it? | Sim. Pare aqui! Quanto é? |
 | Duni ono. | Twenty-five. | Vinte e cinco. |
 | Ba akri dune. Irku ono. | I give thirty. Give five back. | Eu dou trinta. Devolva cinco. |
-| Igli. Apizu pu be. Iha! | Thank you. Peace to you. Bye! | Obrigado. Paz para você. Tchau! |
+| Igli. Opizo pu be. Iha! | Thank you. Peace to you. Bye! | Obrigado. Paz para você. Tchau! |
 
 ## Conversations · Power cut
 
@@ -1131,7 +1131,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Afimu tine. Be aya ke? | Good morning. What do you feel? | Bom dia. O que você sente? |
-| Bam basa borivi, la ba kre boro. | My head hurts, and I have a fever. | Minha cabeça dói, e eu tenho febre. |
+| Bam basa eribovi, la ba kre boro. | My head hurts, and I have a fever. | Minha cabeça dói, e eu tenho febre. |
 | Sa ko? | Since when? | Desde quando? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | For two days. At night, it is stronger. | Há dois dias. À noite, isso é mais forte. |
 | Uku buhi hu ine pili? | Do you drink enough water? | Você bebe água suficiente? |
@@ -1162,7 +1162,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi gi so ne asixu, lo akiru. | It is too long, but beautiful. | Ele é comprido demais, mas bonito. |
 | Ba eha. Ifa one gi fa afimu pa na. | I disagree. The last half is the best of all. | Eu discordo. A última metade é a melhor de todas. |
 | Ku? | Why? | Por quê? |
-| Alu beta aimu uxika, pi na saki. Pi ita, bi umia bi. | Because the woman avoids the problem, in the whole movie. In the end, she faces it. | Porque a mulher evita o problema, no filme todo. No fim, ela o enfrenta. |
+| Alu beta aimu oxiko, pi na saki. Pi ita, bi umia bi. | Because the woman avoids the problem, in the whole movie. In the end, she faces it. | Porque a mulher evita o problema, no filme todo. No fim, ela o enfrenta. |
 | Da gi ahiru. Ba to hu kemo da. | That is true. I did not notice that. | Isso é verdade. Eu não percebi isso. |
 | Elu be bavi bi, elu bi gi afimu. | The more you look at it, the better it gets. | Quanto mais você olha para ele, melhor ele fica. |
 | Le, abe te egi bri bi, ha? | Then, we will see it again, right? | Então, nós vamos ver de novo, não vamos? |
@@ -1188,7 +1188,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ama teli hu adi! | I hope the rain does not arrive! | Tomara que a chuva não chegue! |
 | Li ba dro gi anipu, ba dro ikri disi ape yula. | If I were rich, I would buy a house near the waves. | Se eu tivesse riqueza, eu compraria uma casa perto das ondas. |
 | Uku iho? | Are you serious? | Você fala sério? |
-| Ha. Lo apizu gi ifo efe anipu. | Yes. But peace is better than wealth. | Sim. Mas a paz é melhor do que a riqueza. |
+| Ha. Lo opizo gi ifo efe anipu. | Yes. But peace is better than wealth. | Sim. Mas a paz é melhor do que a riqueza. |
 
 ## Conversations · A piece of news
 
@@ -1227,7 +1227,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Uku mi pruse? | Do you want coffee? | Você quer café? |
 | Belo ti pri evu. | The father is working. | O pai está trabalhando. |
 | Daro gi zes dasa. | The moon is on top of the roof. | A lua está em cima do telhado. |
-| Kre mero pa be. | I miss you. | Eu tenho saudade de você. |
+| Kre erimo pa be. | I miss you. | Eu tenho saudade de você. |
 | Bam pride gi pi davo. | My dog is in the street. | Meu cachorro está na rua. |
 | Te ikri prase pi dapi. | I am going to buy bread at the market. | Eu vou comprar pão no mercado. |
 | Da tinu abe te asi pi dibi. | Tonight the two of us are going to enter the city. | Esta noite nós dois vamos entrar na cidade. |

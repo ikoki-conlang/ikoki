@@ -40,14 +40,6 @@ _Versión 0.044a_
 | *aitu* | preparar | *utia* | improvisar |
 | *aiti* | confirmar | *itia* | cancelar |
 
-## T-T: Contrarios, emoción y carácter
-
-Tiempo y tiempo.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *titi* grado de madurez |  |  |
-
 ## T-K: Pronóstico y estudio
 
 Tiempo y conocimiento.
@@ -76,7 +68,6 @@ Tiempo y ritmo.
 |---|---|---|---|---|---|
 | **A** | *taga* lanzamiento |  | *tagi* funcionamiento | *tago* mantenimiento | *tagu* desactivación |
 | **E** | *tega* innovación |  | *tegi* fabricación |  |  |
-| **I** |  |  | *tigi* grado de suerte |  |  |
 
 **Palabras más largas:** *tagavi* lanzar un producto, *tagovi* dar mantenimiento, *tegavi* innovar, *tegivi* fabricar.
 
@@ -87,7 +78,7 @@ Tiempo y hacer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *tavo* resolver |  |
-| **E** |  | *teve* desafío |  | *tevo* tregua | *tevu* alivio |
+| **E** |  | *teve* desafío |  | *tevo* tregua |  |
 | **I** | *tiva* oportunidad | *tive* cambio | *tivi* situación | *tivo* obstáculo | *tivu* crisis |
 
 ## T-R: El ciclo de la naturaleza
@@ -170,22 +161,6 @@ Tiempo y vínculos.
 
 **Palabras más largas:** *taliva* aspa eólica.
 
-## T-X: Contrarios, cosas y sucesos
-
-Tiempo y lado.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *tixi* resultado de una disputa |  |  |
-
-## T-Y: Contrarios, posesión y tiempo
-
-Tiempo y profundidad.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *tiyi* grado de actualidad |  |  |
-
 ## T-Z: Suerte y permanencia
 
 Tiempo y altura.
@@ -215,5 +190,7 @@ Tiempo y altura.
 | *atiyu* | moderno | *uyita* | anticuado |
 | *agitu* | afortunado | *utiga* | desafortunado |
 | *atizu* | mañana (el día siguiente) | *uzita* | ayer |
-| *atixu* | victoria | *uxita* | derrota |
-| *apitu* | acuerdo | *utipa* | conflicto |
+| *otixo* | victoria | *oxito* | derrota |
+| *opito* | acuerdo | *otipo* | conflicto |
+| *apitu* | fresco | *utipa* | podrido |
+| *atixu* | paciente (que espera) | *uxita* | impaciente |

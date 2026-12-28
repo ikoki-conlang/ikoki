@@ -26,7 +26,7 @@ Uma raiz e um final formam uma palavra mais específica. Os finais estão no [l�
 6. *efli* é proteger. O que pode ser *eflivi*?
 7. *ibri* é mostrar. O que pode ser *ibrihi*?
 8. *opli* é comprometer-se. O que pode ser *oplivi*?
-9. *mega* é fome. O que pode ser *megati*?
+9. *epibo* é fome. O que pode ser *epiboti*?
 10. *vusa* é faca. O que pode ser *vusasi*?
 11. *kaso* é carta. O que pode ser *kasodi*?
 12. *hibi* é mediador. O que pode ser *hibivi*?
@@ -41,7 +41,7 @@ Uma raiz e um final formam uma palavra mais específica. Os finais estão no [l�
 6. *eflivi*, proteger e ação: proteção
 7. *ibrihi*, mostrar e som ou informação: reflexo
 8. *oplivi*, comprometer-se e ação: compromisso
-9. *megati*, fome e momento: jejum
+9. *epiboti*, fome e momento: jejum
 10. *vusasi*, faca e objeto: lâmina
 11. *kasodi*, carta e lugar: correio
 12. *hibivi*, mediador e ação: mediar

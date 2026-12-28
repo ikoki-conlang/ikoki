@@ -17,7 +17,7 @@
 | Da gi meza. | This is the love of fate. |
 | Pi tine, bi komivi uvima pa tina. | In the morning, she imagines the difficulties of the day. |
 | Pi tinu, bi gekovi ke vi bi to avu. | At night, she examines what she did. |
-| Uvira hu gi mozu: di gi naso pa diri. | Death is not an evil: it is part of nature. |
+| Oviro hu gi mozu: di gi naso pa diri. | Death is not an evil: it is part of nature. |
 | Abihu gi ufu moza. Nasu gi mozi. | Virtue is the only good. The rest is indifferent. |
 
 ## The map and the territory · Kudi La Dabi
@@ -70,9 +70,9 @@
 | Vipe ova hebu: nu hira iri. | The lawyer defends the defendant: there is no proof. |
 | Hoxo hivavi eho. | The witness swears to tell the truth. |
 | Hobi ako kasi. | The expert explains the document. |
-| Himu oki hevi: hebu gi ahivu. | The judge reads the ruling: the defendant is innocent. |
+| Himu oki hevi: hebu gi ohivo. | The judge reads the ruling: the defendant is innocent. |
 | Hiba te havovi. | The prosecutor is going to appeal. |
-| Num gi uviha atu ita pa hayi. | Nobody is guilty before the end of the case. |
+| Num gi oviho atu ita pa hayi. | Nobody is guilty before the end of the case. |
 | Bame gi fi pu bu. | The law is equal for everyone. |
 
 ## Coding with AI · Kakivi Po Kana
@@ -172,14 +172,14 @@
 | Naru uni neru unu. | Minus two is less than zero. |
 | Niri gi xi: di ona nira pi uni. | The right angle is the center: it divides the straight angle in two. |
 | Nore pa sosi pa seso gi nira. | The sum of the angles of a triangle is a straight angle. |
-| Kurahi gi haki: nefe irbi huki. | The unknown is a question: the equation hides the answer. |
+| Erikohi gi haki: nefe irbi huki. | The unknown is a question: the equation hides the answer. |
 
 ## A short game · Mabu ira
 
 | Ikoki | English |
 |---|---|
 | Sifa agi gima. | White starts the game. |
-| Sifu uka po ahilu pa tra Sisilia. | Black answers with the Sicilian Defense. |
+| Sifu uka po ohilo pa tra Sisilia. | Black answers with the Sicilian Defense. |
 | Prede avo beta la desa: da gi gale. | The knight attacks the queen and the rook: this is a fork. |
 | Lizu galuvi prede. | The bishop pins the knight. |
 | Sifa geluvi uno desa: gola. | White sacrifices a rook: a brilliant move. |

@@ -131,7 +131,6 @@ Habla y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *hisi* grado de resistencia |  |  |
 | **O** | *hosa* verbo | *hose* adverbio | *hosi* gramática | *hoso* adjetivo | *hosu* sustantivo |
 
 ## H-F: Con qué fuerza se afirma
@@ -152,7 +151,6 @@ Habla y cantidad.
 |---|---|---|---|---|---|
 | **A** | *hana* declaración | *hane* afirmación | *hani* expresión | *hano* mención | *hanu* omisión |
 | **E** | *hena* homenaje | *hene* recomendación | *heni* evaluación | *heno* queja, reclamo | *henu* insulto |
-| **I** |  |  | *hini* grado de necesidad |  |  |
 | **O** | *hona* declarar |  | *honi* expresar | *hono* mencionar |  |
 
 **Palabras más largas:** *henevi* recomendar, *henivi* evaluar, *henuvi* insultar.
@@ -189,7 +187,6 @@ Habla y lado.
 |---|---|---|---|---|---|
 | **A** | *haxa* masacre | *haxe* asesinato | *haxi* violencia | *haxo* agresión | *haxu* amenaza |
 | **E** | *hexa* secuestro | *hexe* asalto, robo | *hexi* crimen, delito | *hexo* hurto | *hexu* infracción |
-| **I** |  |  | *hixi* grado de honor |  |  |
 | **O** | *hoxa* criminal | *hoxe* ladrón | *hoxi* sospechoso | *hoxo* testigo | *hoxu* víctima |
 | **U** | *huxa* organización criminal |  | *huxi* pandilla, banda (de criminales) |  | *huxu* cómplice |
 
@@ -239,7 +236,10 @@ Habla y altura.
 | *ahiyu* | imparcial | *uyiha* | parcial |
 | *ahizu* | convencido | *uziha* | en duda |
 | *ahitu* | urgente | *utiha* | aplazable |
-| *ahivu* | inocente | *uviha* | culpable |
-| *adihu* | presente | *uhida* | ausente |
+| *ohivo* | inocente | *oviho* | culpable |
+| *odiho* | presente | *ohido* | ausente |
 | *abihu* | virtuoso | *uhiba* | defectuoso |
-| *ahilu* | defensa | *uliha* | acusación |
+| *ohilo* | defensa | *oliho* | acusación |
+| *ahivu* | responsable | *uviha* | irresponsable |
+| *ahilu* | obediente | *uliha* | desobediente |
+| *adihu* | sabroso | *uhida* | soso |

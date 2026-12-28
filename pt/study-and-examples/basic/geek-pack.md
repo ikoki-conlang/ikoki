@@ -165,7 +165,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *sezivi* | subir de nível |
 | *vema* | chefe |
 | *giri* | fôlego |
-| *atixusi* | saque de vitória, espólio |
+| *otixosi* | saque de vitória, espólio |
 | *egi ari* | renascer |
 | *ifu* | vencer, ganhar o jogo |
 | *ufi* | perder (disputa) |

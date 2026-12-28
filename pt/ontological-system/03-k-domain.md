@@ -96,7 +96,6 @@ Conhecimento e pessoa.
 |---|---|---|---|---|---|
 | **A** | *kaba* ficção científica | *kabe* alta fantasia, fantasia épica | *kabi* ficção | *kabo* terror, o gênero | *kabu* cotidiano, o gênero |
 | **E** | *keba* herói | *kebe* protagonista | *kebi* personagem | *kebo* coadjuvante | *kebu* vilão, vilã |
-| **I** |  |  | *kibi* malícia |  |  |
 | **O** | *koba* temporada | *kobe* episódio | *kobi* cena | *kobo* trecho | *kobu* legenda |
 | **U** | *kuba* comédia | *kube* aventura | *kubi* gênero | *kubo* drama | *kubu* tragédia |
 
@@ -110,7 +109,7 @@ Conhecimento e sentimento.
 | **E** | *kema* intuição | *keme* lógica | *kemi* percepção | *kemo* perceber | *kemu* atenção |
 | **I** |  | *kime* ideia | *kimi* razão | *kimo* pensar | *kimu* pensamento |
 | **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
-| **U** |  | *kume* ilusão | *kumi* inconsciente |  | *kumu* sono |
+| **U** |  | *kume* ilusão | *kumi* inconsciente |  |  |
 
 **Palavras maiores:** *kemuvi* observar, *kimuvi* refletir, *komivi* imaginar.
 
@@ -150,9 +149,9 @@ Conhecimento e vida.
 | **E** | *kera* sistema | *kere* modelo | *keri* regra | *kero* método | *keru* detalhe |
 | **I** | *kira* teoria | *kire* plano | *kiri* conceito | *kiro* tema | *kiru* hipótese |
 | **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
-| **U** | *kura* mistério | *kure* enigma | *kuri* mito | *kuro* truque |  |
+| **U** |  | *kure* enigma | *kuri* mito | *kuro* truque |  |
 
-**Palavras maiores:** *karivi* justificar, *kurahi* incógnita.
+**Palavras maiores:** *karivi* justificar, *erikohi* incógnita.
 
 ## K-S: Documentos e sentido
 
@@ -288,5 +287,7 @@ Conhecimento e altura.
 | *akinu* | simples | *unika* | complicado |
 | *afiku* | comum | *ukifa* | raro |
 | *akipu* | formal | *upika* | informal |
-| *akivu* | ligado | *uvika* | desligado |
-| *akixu* | solução | *uxika* | problema |
+| *okivo* | ligado | *oviko* | desligado |
+| *okixo* | solução | *oxiko* | problema |
+| *akivu* | experiente | *uvika* | inexperiente |
+| *akixu* | preciso | *uxika* | impreciso |

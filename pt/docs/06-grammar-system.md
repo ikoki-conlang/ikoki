@@ -70,7 +70,7 @@ Eles vêm antes da ação: *Te ire*, eu vou dormir. No presente, não se usa nad
 
 - *Gi* é "ser" e "estar", para quase tudo: *Bi gi urima*, ela está triste (agora).
 - *Iri* com uma qualidade quer dizer por natureza: *Bi iri urima*, ela é uma pessoa triste. Sozinho, é existir.
-- *Kre* é "ter". Fome, sede e medo são coisas que se têm: *Kre mega*, eu tenho fome.
+- *Kre* é "ter". Fome, sede e medo são coisas que se têm: *Kre epibo*, eu tenho fome.
 
 ## Não e perguntas
 

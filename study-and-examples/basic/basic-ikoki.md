@@ -192,11 +192,11 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *uzika* | wrong, incorrect, mistake, error | *akizu*, right, correct |
 | *abipu* | friendly, friend, friendship | *upiba*, hostile, enemy, enmity |
 | *upiba* | hostile, enemy, enmity | *abipu*, friendly, friend, friendship |
-| *apizu* | peace | *uzipa*, war |
-| *uzipa* | war | *apizu*, peace |
+| *opizo* | peace | *ozipo*, war |
+| *ozipo* | war | *opizo*, peace |
 | *abiru* | healthy, health | *uriba*, sick, ill, disease, illness |
 | *uriba* | sick, ill, disease, illness | *abiru*, healthy, health |
-| *alivu* | free, freedom | *uvila*, trapped, imprisoned, stuck |
+| *olivo* | free, freedom | *ovilo*, trapped, imprisoned, stuck |
 | *uriga* | tired, tiredness | *agiru*, energetic, willing, willingness |
 | *umila* | afraid, fearful, fear | *alimu*, brave, courage |
 | *ugiba* | angry, anger | *abigu*, calm |

@@ -279,7 +279,9 @@ Life and height.
 | *arizu* | visible | *uzira* | invisible |
 | *ariyu* | cooked | *uyira* | raw |
 | *ahiru* | true | *uriha* | false |
-| *arivu* | alive | *uvira* | dead |
-| *aliru* | fertile | *urila* | sterile |
+| *orivo* | alive | *oviro* | dead |
+| *oliro* | fertile | *orilo* | sterile |
 | *adiru* | capable | *urida* | incapable |
 | *arixu* | thriving | *uxira* | suffering |
+| *aliru* | sociable | *urila* | solitary |
+| *arivu* | awake | *uvira* | sleepy |

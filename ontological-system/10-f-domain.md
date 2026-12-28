@@ -80,30 +80,6 @@ Comparison and feeling.
 |---|---|---|---|---|---|
 | **I** |  |  | *fimi* quality |  |  |
 
-## F-G: Intensity and measure
-
-Comparison and rhythm.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *figi* suitability |  |  |
-
-## F-V: State and duration
-
-Comparison and making.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fivi* stance on something |  |  |
-
-## F-R: Living being: health and nature
-
-Comparison and life.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *firi* degree of trust |  |  |
-
 ## F-S: Shape of things
 
 Comparison and form.
@@ -131,14 +107,6 @@ Comparison and speech.
 | **I** | *fiha* absolutely | *fihe* considerably | *fihi* relatively | *fiho* slightly |  |
 | **O** | *foha* directly | *fohe* personally |  |  | *fohu* indirectly |
 
-## F-D: Opposites, possession and time
-
-Comparison and place.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fidi* availability |  |  |
-
 ## F-L: Similarity
 
 Comparison and links.
@@ -148,14 +116,6 @@ Comparison and links.
 | **A** |  |  | *fali* correspondent |  |  |
 | **I** |  | *file* similarity | *fili* comparison | *filo* contrast | *filu* contradiction |
 
-## F-X: Opposites, possession and time
-
-Comparison and side.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fixi* regularity |  |  |
-
 ## F-Y: Opposites, without degree
 
 Comparison and depth.
@@ -163,14 +123,6 @@ Comparison and depth.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** |  |  | *fiyi* reference |  |  |
-
-## F-Z: Weight and value
-
-Comparison and height.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fizi* degree of priority |  |  |
 
 ## Opposites with F
 
@@ -191,5 +143,7 @@ Comparison and height.
 | *afitu* | new | *utifa* | old |
 | *afixu* | regular | *uxifa* | irregular |
 | *adifu* | available | *ufida* | unavailable |
-| *afinu* | even (number) | *unifa* | odd (number) |
-| *afiyu* | absolute | *uyifa* | relative (not absolute) |
+| *ofino* | even (number) | *onifo* | odd (number) |
+| *ofiyo* | absolute | *oyifo* | relative (not absolute) |
+| *afinu* | balanced | *unifa* | unbalanced |
+| *afiyu* | discreet | *uyifa* | flashy |

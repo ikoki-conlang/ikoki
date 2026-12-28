@@ -15,10 +15,14 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | Particles | CV, CCV, CVC | grammar | 164 |
 | Actions and relations | VCV, VCCV | what happens, and where things stand | 469 |
 | Abstract verbs | aiCV, VCia | actions you cannot see | 144 |
-| Qualities with an opposite | VCVCV | what things are like | 1,196 |
-| Names | CVCV | things, people, places | 3,330 |
-| Longer words | root and ending, and others | what is more specific | 998 |
-| Compounds | two or more words | series such as months and trees | 404 |
+| Qualities with an opposite | VCVCV | what things are like | 1,404 |
+| Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 765 |
+| What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 115 |
+| Opposite without degree | oCiCo | open and closed | 52 |
+| Palindromes | the same backwards | ideas with no opposite and no degree | 38 |
+| Names | CVCV | things, people, places | 3,280 |
+| Longer words | root and ending, and others | what is more specific | 996 |
+| Compounds | two or more words | series such as months and trees | 394 |
 
 ## How a two-syllable word is built
 
@@ -52,7 +56,7 @@ Ten words come from one pair of consonants:
 
 A trick to remember the sides: on the positive side the consonants follow the alphabet (*amiru*, M before R), and on the other side they run against it (*urima*).
 
-Pairs without degrees use only the I: *arivu* alive, *uvira* dead.
+Pairs without degrees use only the I: *orivo* alive, *oviro* dead.
 
 ## How a longer word is built
 

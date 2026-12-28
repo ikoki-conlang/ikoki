@@ -288,6 +288,8 @@ Rhythm and height.
 | *afigu* | suitable | *ugifa* | unsuitable |
 | *agipu* | successful | *upiga* | unsuccessful |
 | *agitu* | lucky | *utiga* | unlucky |
-| *agizu* | positive | *uziga* | negative |
-| *aginu* | profit | *uniga* | loss (financial) |
+| *ogizo* | positive | *ozigo* | negative |
+| *ogino* | profit | *onigo* | loss (financial) |
 | *agilu* | enthusiastic | *uliga* | bored |
+| *aginu* | creative | *uniga* | repetitive |
+| *agizu* | agile | *uziga* | clumsy |

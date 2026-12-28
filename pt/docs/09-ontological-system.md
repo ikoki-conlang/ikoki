@@ -18,7 +18,7 @@ Isto é um jeito de arquivar, não uma teoria do mundo. O teste é prático: que
 | 2 | [**T**](../ontological-system/02-t-domain.md) | tempo | tempo do verbo | *tizi* hoje, *tina* dia |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | conhecimento | palavras de pergunta | *kahe* livro, *koha* língua, idioma |
 | 4 | [**B**](../ontological-system/04-b-domain.md) | a pessoa: corpo, família e vida | pessoas | *biti* pessoa, *bime* direito |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | vontade e sentimento | poder, dever, querer | *maba* povo, *mero* saudade |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | vontade e sentimento | poder, dever, querer | *maba* povo, *erimo* saudade |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | ritmo: música, jogos e o andar das coisas | tornar-se e ser | *geri* música, *gihi* nota musical |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | fazer: ação, trabalho e o que se usa nele | funções: ordinais, orações com "que" | *vide* carro, *viso* chave |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | vida e estado | sem partículas próprias | *pruse* café, *pride* cachorro |
@@ -62,7 +62,6 @@ Aqui está P-S, matéria e forma: os metais. O ouro é o mais valioso e o ferro 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
-| **I** |  |  | *pisi* espessura |  |  |
 
 Três testes decidem se uma fileira é boa:
 

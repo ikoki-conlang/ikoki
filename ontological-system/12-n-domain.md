@@ -259,7 +259,10 @@ Quantity and height.
 | *anipu* | rich | *upina* | poor |
 | *aminu* | cheap | *unima* | expensive |
 | *anitu* | later | *utina* | previous |
-| *afinu* | even (number) | *unifa* | odd (number) |
-| *adinu* | complete | *unida* | incomplete |
-| *aginu* | profit | *uniga* | loss (financial) |
+| *ofino* | even (number) | *onifo* | odd (number) |
+| *odino* | complete | *onido* | incomplete |
+| *ogino* | profit | *onigo* | loss (financial) |
 | *alinu* | cooperative | *unila* | opposing |
+| *afinu* | balanced | *unifa* | unbalanced |
+| *adinu* | dense | *unida* | sparse |
+| *aginu* | creative | *uniga* | repetitive |

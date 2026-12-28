@@ -55,4 +55,4 @@ Se alguém fez, essa pessoa é o sujeito. Se ninguém é citado, use *nim*, algu
 | ikoki | Português |
 |---|---|
 | Nim to aili ba. | Eu fui contratado. |
-| Dusi gi uvisa. | A porta está fechada. |
+| Dusi gi oviso. | A porta está fechada. |

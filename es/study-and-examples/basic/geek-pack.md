@@ -165,7 +165,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *sezivi* | subir de nivel |
 | *vema* | jefe |
 | *giri* | aliento |
-| *atixusi* | botín |
+| *otixosi* | botín |
 | *egi ari* | renacer, reaparecer |
 | *ifu* | vencer, ganar el juego |
 | *ufi* | perder (una disputa) |

@@ -97,7 +97,6 @@ Place and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* stadium | *dage* gymnasium | *dagi* court | *dago* gym | *dagu* swimming pool |
-| **I** |  |  | *digi* degree of gratitude |  |  |
 
 ## D-V: Roads
 
@@ -203,7 +202,6 @@ Place and depth.
 |---|---|---|---|---|---|
 | **A** | *daya* earthquake | *daye* fire | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
 | **E** | *deya* rescue | *deye* aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
-| **I** |  |  | *diyi* stability |  |  |
 
 **Longer words:** *deyavi* to rescue, *deyidi* emergency room.
 
@@ -227,11 +225,16 @@ Place and height.
 | *adimu* | comfortable | *umida* | uncomfortable |
 | *adilu* | near | *ulida* | far |
 | *adifu* | available | *ufida* | unavailable |
-| *adipu* | public | *upida* | private |
-| *adihu* | present (in a place) | *uhida* | absent |
-| *adixu* | whole | *uxida* | broken |
-| *adinu* | complete | *unida* | incomplete |
-| *adizu* | paradise | *uzida* | hell |
+| *odipo* | public | *opido* | private |
+| *odiho* | present (in a place) | *ohido* | absent |
+| *odixo* | whole | *oxido* | broken |
+| *odino* | complete | *onido* | incomplete |
+| *odizo* | paradise | *ozido* | hell |
 | *adivu* | controlled | *uvida* | uncontrolled |
 | *abidu* | young | *udiba* | elderly |
 | *adiru* | capable | *urida* | incapable |
+| *adixu* | natural | *uxida* | artificial |
+| *adinu* | dense | *unida* | sparse |
+| *adizu* | permissive | *uzida* | strict |
+| *adipu* | accessible | *upida* | inaccessible |
+| *adihu* | tasty | *uhida* | bland |

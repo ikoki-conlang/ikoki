@@ -16,9 +16,9 @@
 | Hu ake. | 知りません。 |
 | Ba buhi pili. | 私は水を飲みます。 |
 | Mi pruse. | コーヒーがほしいです。 |
-| Kre mega. | おなかがすきました。 |
-| Kre mege. | のどがかわきました。 |
-| Kre kumu. | 眠いです。 |
+| Kre epibo. | おなかがすきました。 |
+| Kre esibo. | のどがかわきました。 |
+| Kre etibo. | 眠いです。 |
 | Kre umila. | こわいです。 |
 | Ba gla be. | あなたを愛しています。 |
 | Ba gle be. | あなたが好きです。 |
@@ -89,10 +89,10 @@
 | Pride pridevi. | 犬がほえます。 |
 | Pradi behi. | 鳥が歌います。 |
 | Boti ohi. | 子どもが遊びます。 |
-| Dusi gi asivu. | ドアは開いています。 |
-| Duso gi uvisa. | 窓は閉まっています。 |
+| Dusi gi osivo. | ドアは開いています。 |
+| Duso gi oviso. | 窓は閉まっています。 |
 | Prosi gi aditu. | スープは熱いです。 |
-| Prisi gi adinu. | 食べ物はできています。 |
+| Prisi gi odino. | 食べ物はできています。 |
 | Davo gi asixu. | 通りは長いです。 |
 | Dosi gi usina. | テーブルは小さいです。 |
 | Kahe gi afimu. | この本はいいです。 |
@@ -109,7 +109,7 @@
 | Da gi ahiru. | これは本当です。 |
 | Kre ahizu. | 確信があります。 |
 | Kre alimu. | 勇気があります。 |
-| Ba aya mero. | 恋しいです。 |
+| Ba aya erimo. | 恋しいです。 |
 | Kre mera. | 希望があります。 |
 | Bi gi abinu. | 彼女は気前がいいです。 |
 | Bi gi umiga. | 彼は怠け者です。 |
@@ -127,7 +127,7 @@
 | Vusa uso. | ナイフは切れます。 |
 | Gami to ita. | パーティーは終わりました。 |
 | Ukiha gi afimu. | 静けさはいいです。 |
-| Gra meri! | びっくりした！ |
+| Gra emifo! | びっくりした！ |
 | Gra agitu! | なんて幸運！ |
 | Afimu agitu! | 幸運を！ |
 | Iga vide! | 車を止めて！ |
@@ -162,9 +162,9 @@
 | Te ire. | これから眠ります。 |
 | Bi hu gi ada. | 彼はここにいません。 |
 | Vide gi afitu. | 車は新しいです。 |
-| Dusi gi asivu. | ドアは開いています。 |
-| Dapo gi uvisa. | 店は閉まっています。 |
-| Pride kre mega. | 犬はおなかがすいています。 |
+| Dusi gi osivo. | ドアは開いています。 |
+| Dapo gi oviso. | 店は閉まっています。 |
+| Pride kre epibo. | 犬はおなかがすいています。 |
 | Boto buhi promo. | 男の子がジュースを飲みます。 |
 | Bi buhi utida pruso. | 彼女は冷たい牛乳を飲みます。 |
 | To ikri kahe. | 本を買いました。 |
@@ -186,7 +186,7 @@
 | Bam kahe gi ki? | 私の本はどこですか？ |
 | Domu gi ki? | お手洗いはどこですか？ |
 | Uku ake prayi? | 料理はできますか？ |
-| Uku kre mega? | おなかがすいていますか？ |
+| Uku kre epibo? | おなかがすいていますか？ |
 | Uku be gle prusu? | お茶は好きですか？ |
 | Uku te isa tizi? | 今日は出かけますか？ |
 | Uku ma ogi? | 待ってもらえますか？ |
@@ -211,7 +211,7 @@
 | Ba buhi pruse pi tine. | 私は朝にコーヒーを飲みます。 |
 | Ba evu pi tinu. | 私は夜に働きます。 |
 | Ba oki atu ire. | 私は眠る前に読みます。 |
-| Kre mero pa be. | あなたが恋しいです。 |
+| Kre erimo pa be. | あなたが恋しいです。 |
 | Kre uni bilo. | 兄弟が二人います。 |
 | Kre umila pa pride. | 犬がこわいです。 |
 | Bi kre bola. | 彼女には娘がいます。 |
@@ -238,7 +238,7 @@
 | Prido gi zes dosi. | 猫はテーブルの上にいます。 |
 | Prido buhi pruso. | 猫が牛乳を飲みます。 |
 | Pride gi pi davo. | 犬は通りにいます。 |
-| Buta kre kumu. | 赤ちゃんは眠いです。 |
+| Buta kre etibo. | 赤ちゃんは眠いです。 |
 | Pruse gi adetu. | コーヒーはとても熱いです。 |
 | Prase gi zes dosi. | パンはテーブルの上にあります。 |
 | Beri to adi ito. | 医者は早く着きました。 |
@@ -277,18 +277,18 @@
 | Vide gi pe pelu. | 車はガソリンがありません。 |
 | Kuhi gi safi. | 信号は赤です。 |
 | Ope xe pi dubo. | 角を右に曲がって。 |
-| Ado davo gi uvisa. | 次の通りは通れません。 |
+| Ado davo gi oviso. | 次の通りは通れません。 |
 | Vuda gi epa ada. | 空港はここから遠いです。 |
 | Ba ode pi tinu. | 私は夜に運転します。 |
 | Ba gle ode. | 私は運転が好きです。 |
 | Nime gi anezu. | 値段はとても高いです。 |
 | Name to ita. | お金がなくなりました。 |
-| Bi to tavo uxika. | 彼女は問題を解決しました。 |
+| Bi to tavo oxiko. | 彼女は問題を解決しました。 |
 | Bi to toso gre. | 彼はとても遅れました。 |
 | To hora uzika. | 間違いを直しました。 |
 | Ahiru gi akinu. | 真実は単純です。 |
 | Umila gi amisu. | 恐れはふつうのことです。 |
-| Apizu gi afihu. | 平和は大切です。 |
+| Opizo gi afihu. | 平和は大切です。 |
 | Bam abipu gi agiyu. | 私の友だちは誇らしげです。 |
 | Bam bila gi akemu. | 私の妹はとても頭がいいです。 |
 | Ba ihu pi be. | あなたを信頼しています。 |
@@ -312,9 +312,9 @@
 | Ba iko na tina. | 私は毎日書きます。 |
 | Geri gi akiru. | 音楽は美しいです。 |
 | To irka name tizi. | 今日、お金を受け取りました。 |
-| Be ahimu kre mega. | おなかがすいているでしょう。 |
+| Be ahimu kre epibo. | おなかがすいているでしょう。 |
 | Ba fape davi. | 道を知っています。 |
-| Bam boso borivi. | 足が痛いです。 |
+| Bam boso eribovi. | 足が痛いです。 |
 | Bi kre naye pi duha. | 彼女は銀行に口座があります。 |
 | Ba ipli vi be eyi. | あなたが戻ってくることを願っています。 |
 | Ba gi amiru biti. | 私は幸せな人です。 |
@@ -355,11 +355,11 @@
 | Hu ake ka to asu dusi. | だれがドアを開けたのか知りません。 |
 | To ikri prase la pruso pi dapi. | 市場でパンと牛乳を買いました。 |
 | Ba gle pruse, lo hu gle prusu. | コーヒーは好きですが、お茶は好きではありません。 |
-| To eda pu dapi, lo di to gi uvisa. | 市場に行きましたが、閉まっていました。 |
+| To eda pu dapi, lo di to gi oviso. | 市場に行きましたが、閉まっていました。 |
 | Gi uriga, alu to evu gre. | たくさん働いたので、疲れています。 |
-| To hu isa, alu to kre kumu. | 眠かったので、出かけませんでした。 |
+| To hu isa, alu to kre etibo. | 眠かったので、出かけませんでした。 |
 | Te oki kahe atu ire. | 眠る前に本を読みます。 |
-| Ba buhi pili, ko kre mege. | のどがかわくと、水を飲みます。 |
+| Ba buhi pili, ko kre esibo. | のどがかわくと、水を飲みます。 |
 | Ba ire, ko gi uriga. | 疲れると、眠ります。 |
 | Emu ikri akrisi pu bam bela. | 母にプレゼントを買う必要があります。 |
 | To bri bem bilo pi davo uzita. | 昨日、通りであなたのお兄さんを見ました。 |
@@ -413,7 +413,7 @@
 | Beto vi afli ada gi beri. | ここに住んでいる男の人は医者です。 |
 | Bota to iko kaso pu belo. | 女の子は父に手紙を書きました。 |
 | Beta vi behi gi bam bela. | 歌っている女の人は私の母です。 |
-| Duso pa domo gi asivu. | 寝室の窓は開いています。 |
+| Duso pa domo gi osivo. | 寝室の窓は開いています。 |
 | Pili pa dure gi uteda. | 川の水はとても冷たいです。 |
 | Daki gi epa bam disi. | 学校は私の家から遠いです。 |
 | Viso gi zos kahe. | かぎは本の下にあります。 |
@@ -425,7 +425,7 @@
 | Tizi mi ge pi disi. | 今日は家にいたいです。 |
 | Mu ika viso pi disi! | 家にかぎを忘れないで！ |
 | Aisu voso zes dosi. | コップをテーブルの上に置いて。 |
-| Irfu dusi asivu, emo. | ドアを開けたままにしてください。 |
+| Irfu dusi osivo, emo. | ドアを開けたままにしてください。 |
 | Prike pa bem vide gi ke? | あなたの車は何色ですか？ |
 | Oko bolo be kre? | 子どもは何人いますか？ |
 | Oko tanu bi kre? | 彼は何歳ですか？ |
@@ -439,14 +439,14 @@
 | To iga vide ape dapi. | 市場の近くに車を止めました。 |
 | Ope xo uta eposi. | 橋のあとで左に曲がって。 |
 | Ba evu pi tine, pi tino la pi tinu. | 私は朝も、午後も、夜も働きます。 |
-| Li be kre uno uxika, ba ma evi. | 問題があれば、手伝えます。 |
+| Li be kre uno oxiko, ba ma evi. | 問題があれば、手伝えます。 |
 | Li gi utida, usa duso. | 寒ければ、窓を閉めて。 |
 | Alimu gi anisu efe umila. | 勇気は恐れより大きいです。 |
 | Ukiha pa tinu ilke ba. | 夜の静けさは私を落ち着かせます。 |
 | Bi to mare, ko to bri bolo. | 彼女は息子を見て、ほほえみました。 |
 | Bi kre ne name, lo hu iri amiru. | 彼はお金をたくさん持っていますが、幸せではありません。 |
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 |
-| Abo to tavo uxika pe lumo. | 私たちは助けなしで問題を解決しました。 |
+| Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 |
 | Bi kesivi geri, la bi gerivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 |
 | Bam bolo mi gimo gimihi po ba. | 息子は私とチェスをしたがっています。 |
 | Fa anizu boto pa daki gi bam bilo. | 学校でいちばん背の高い男の子は私の弟です。 |
@@ -455,7 +455,7 @@
 | Bi hu ake vi ba gi ada. | 彼は私がここにいることを知りません。 |
 | Bi to aku pu ba ki be to gi. | 彼女は私に、あなたがどこにいたか聞きました。 |
 | Ba klu to bri iki da akiru dibi. | こんなに美しい街は見たことがありません。 |
-| Bu mi apizu. | みんな平和を望んでいます。 |
+| Bu mi opizo. | みんな平和を望んでいます。 |
 | Num ake ahiru. | だれも真実を知りません。 |
 | To oke uno ahiku pi proli. | 庭で物音を聞きました。 |
 | Biri gi uxisa, lo di gi akiru. | 人生は短いですが、美しいです。 |
@@ -468,6 +468,6 @@
 | Te ire, alu atizu ba eri ito. | 明日は早く起きるので、もう眠ります。 |
 | Vada to adi uno tuna fe oti. | 飛行機は一時間遅れて着きました。 |
 | Preli pa proli gi safi la safa. | 庭の花は赤と黄色です。 |
-| Bu mi birivi pi apizu. | みんな平和に暮らしたいと思っています。 |
+| Bu mi birivi pi opizo. | みんな平和に暮らしたいと思っています。 |
 | Mi birivi gre. | 長生きしたいです。 |
 | Bi iri abigu, lo tizi bi gi ugiba. | 彼は落ち着いた人ですが、今日は怒っています。 |

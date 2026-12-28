@@ -11,7 +11,7 @@ Isto é uma direção, não uma promessa de datas.
 - O sistema de sons, o eixo das vogais e os 17 assuntos.
 - O espelho para os contrários, nas ações e nas qualidades.
 - Uma gramática testada em conversas, notícias, receitas e textos técnicos.
-- Um dicionário de 6.705 entradas, em inglês, português, espanhol e japonês.
+- Um dicionário de 7.821 entradas, em inglês, português, espanhol e japonês.
 - Um tradutor de inglês, português, espanhol, japonês e Ikoki que funciona sem internet, com cartões de estudo e sete jogos.
 - Uma escrita própria, com fonte, dentro do tradutor.
 - O japonês: o dicionário, o tradutor com os jogos, os documentos, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).

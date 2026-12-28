@@ -244,7 +244,6 @@ Making and depth.
 |---|---|---|---|---|---|
 | **A** | *vaya* scalpel | *vaye* syringe | *vayi* medical instrument | *vayo* probe | *vayu* thermometer |
 | **E** | *veya* stretcher | *veye* wheelchair |  | *veyo* crutch | *veyu* cane |
-| **I** |  |  | *viyi* way of acting |  |  |
 
 ## V-Z: Special vehicles
 
@@ -254,7 +253,6 @@ Making and height.
 |---|---|---|---|---|---|
 | **A** | *vaza* spaceship | *vaze* helicopter | *vazi* aircraft | *vazo* parachute |  |
 | **E** | *veza* ambulance | *veze* patrol car | *vezi* taxi | *vezo* tractor | *vezu* trailer |
-| **I** |  |  | *vizi* mode of operation |  |  |
 
 ## Opposites with V
 
@@ -268,11 +266,18 @@ Making and height.
 | *ativu* | safe | *uvita* | dangerous |
 | *amivu* | easy | *uvima* | difficult |
 | *afivu* | favorable | *uvifa* | unfavorable |
-| *arivu* | alive | *uvira* | dead |
-| *ahivu* | innocent | *uviha* | guilty |
-| *asivu* | open | *uvisa* | closed |
-| *akivu* | on (switched on) | *uvika* | off (switched off) |
-| *alivu* | free | *uvila* | trapped |
-| *aviyu* | active | *uyiva* | passive |
-| *avizu* | automatic | *uziva* | manual (by hand) |
+| *orivo* | alive | *oviro* | dead |
+| *ohivo* | innocent | *oviho* | guilty |
+| *osivo* | open | *oviso* | closed |
+| *okivo* | on (switched on) | *oviko* | off (switched off) |
+| *olivo* | free | *ovilo* | trapped |
+| *oviyo* | active | *oyivo* | passive |
+| *ovizo* | automatic | *ozivo* | manual (by hand) |
 | *adivu* | controlled | *uvida* | uncontrolled |
+| *akivu* | experienced | *uvika* | inexperienced |
+| *aviyu* | efficient | *uyiva* | inefficient |
+| *alivu* | affectionate | *uvila* | cold (person) |
+| *arivu* | awake | *uvira* | sleepy |
+| *ahivu* | responsible | *uviha* | irresponsible |
+| *avizu* | professional | *uziva* | amateur |
+| *asivu* | shiny | *uvisa* | matte |

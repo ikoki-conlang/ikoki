@@ -232,5 +232,7 @@ Forma y altura.
 | *abisu* | claro | *usiba* | oscuro |
 | *amisu* | normal | *usima* | extraño |
 | *asitu* | duradero | *utisa* | pasajero, fugaz |
-| *asiyu* | externo | *uyisa* | interno |
-| *asivu* | abierto | *uvisa* | cerrado |
+| *osiyo* | externo | *oyiso* | interno |
+| *osivo* | abierto | *oviso* | cerrado |
+| *asivu* | brillante | *uvisa* | sin brillo |
+| *asiyu* | nítido | *uyisa* | borroso |

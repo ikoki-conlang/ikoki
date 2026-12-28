@@ -11,7 +11,7 @@
 3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
 4. *pala* 氷河、*pale* 氷山、*pali* 氷、**?**、*palu* 雪のひとひら
 5. *vefa* パイロット、**?**、*vefi* 係員、*vefo* ウェイター、*vefu* 受付
-6. *mura* 嫉妬、**?**、*muri* 心の傷つき、*muro* 失望、*muru* 孤独
+6. *emilo* 嫉妬、**?**、*emiho* 心の傷つき、*muro* 失望、*muru* 孤独
 7. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
 8. *tana* 永遠、*tane* 千年紀、*tani* 時代、**?**、*tanu* 年
 
@@ -22,7 +22,7 @@
 3. *prafo*、調味料
 4. *palo*、ひょう
 5. *vefe*、消防士
-6. *mure*、うらやみ
+6. *enimo*、うらやみ
 7. *sufe*、薄紫
 8. *tano*、世紀
 

@@ -244,7 +244,6 @@ Fazer e profundidade.
 |---|---|---|---|---|---|
 | **A** | *vaya* bisturi | *vaye* seringa | *vayi* instrumento médico | *vayo* sonda | *vayu* termômetro |
 | **E** | *veya* maca | *veye* cadeira de rodas |  | *veyo* muleta | *veyu* bengala |
-| **I** |  |  | *viyi* modo de agir |  |  |
 
 ## V-Z: Veículos especiais
 
@@ -254,7 +253,6 @@ Fazer e altura.
 |---|---|---|---|---|---|
 | **A** | *vaza* nave espacial | *vaze* helicóptero | *vazi* aeronave | *vazo* paraquedas |  |
 | **E** | *veza* ambulância | *veze* viatura | *vezi* táxi | *vezo* trator | *vezu* reboque |
-| **I** |  |  | *vizi* modo de funcionar |  |  |
 
 ## Contrários com V
 
@@ -268,11 +266,18 @@ Fazer e altura.
 | *ativu* | seguro | *uvita* | perigoso |
 | *amivu* | fácil | *uvima* | difícil |
 | *afivu* | favorável | *uvifa* | desfavorável |
-| *arivu* | vivo | *uvira* | morto |
-| *ahivu* | inocente | *uviha* | culpado |
-| *asivu* | aberto | *uvisa* | fechado |
-| *akivu* | ligado | *uvika* | desligado |
-| *alivu* | livre | *uvila* | preso |
-| *aviyu* | ativo | *uyiva* | passivo |
-| *avizu* | automático | *uziva* | manual |
+| *orivo* | vivo | *oviro* | morto |
+| *ohivo* | inocente | *oviho* | culpado |
+| *osivo* | aberto | *oviso* | fechado |
+| *okivo* | ligado | *oviko* | desligado |
+| *olivo* | livre | *ovilo* | preso |
+| *oviyo* | ativo | *oyivo* | passivo |
+| *ovizo* | automático | *ozivo* | manual |
 | *adivu* | controlado | *uvida* | descontrolado |
+| *akivu* | experiente | *uvika* | inexperiente |
+| *aviyu* | eficiente | *uyiva* | ineficiente |
+| *alivu* | afetuoso | *uvila* | distante |
+| *arivu* | acordado | *uvira* | sonolento |
+| *ahivu* | responsável | *uviha* | irresponsável |
+| *avizu* | profissional | *uziva* | amador |
+| *asivu* | brilhante | *uvisa* | fosco |

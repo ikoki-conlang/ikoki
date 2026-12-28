@@ -55,7 +55,7 @@ Muchas veces hay más de una buena respuesta. Estas son las que se usan en los t
 4. *To bri bem bilo pi davo uzita.*
 5. *Da gi ahiru.*
 6. *Ba ode vide.*
-7. *Uku kre mega?*
+7. *Uku kre epibo?*
 8. *Ope xe pi dubo.*
 9. *Uku be gi afimu?*
 10. *Ope xo uta eposi.*

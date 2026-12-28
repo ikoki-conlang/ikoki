@@ -42,7 +42,6 @@ Links and matter.
 |---|---|---|---|---|---|
 | **A** |  | *lape* treatment | *lapi* coexistence | *lapo* prejudice | *lapu* discrimination |
 | **E** |  | *lepe* transparency | *lepi* conduct | *lepo* hypocrisy | *lepu* to betray |
-| **I** |  |  | *lipi* degree of loyalty |  |  |
 | **O** |  | *lope* compassion | *lopi* sensitivity | *lopo* coldness |  |
 | **U** | *lupa* liberation |  |  | *lupo* repression | *lupu* slavery |
 
@@ -55,7 +54,6 @@ Links and time.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lata* accommodation | *late* stay | *lati* visit |  | *latu* quick visit |
-| **I** |  |  | *liti* degree of satisfaction |  |  |
 | **O** | *lota* to host | *lote* to stay as a guest | *loti* to visit |  | *lotu* to drop by |
 
 ## L-K: Context
@@ -90,7 +88,7 @@ Links and feeling.
 | **E** | *lema* support |  | *lemi* interaction |  | *lemu* boycott |
 | **I** | *lima* respect | *lime* consideration | *limi* attitude |  | *limu* humiliation |
 | **O** | *loma* kiss | *lome* affection | *lomi* contact | *lomo* nudge | *lomu* slap |
-| **U** | *luma* forgiveness | *lume* reconciliation | *lumi* empathy | *lumo* help |  |
+| **U** |  | *lume* reconciliation | *lumi* empathy | *lumo* help |  |
 
 **Longer words:** *lemivi* to interact, *limevi* to consider, *lomavi* to kiss.
 
@@ -113,7 +111,6 @@ Links and making.
 |---|---|---|---|---|---|
 | **A** | *lava* career | *lave* promotion | *lavi* job | *lavo* odd job | *lavu* unemployment |
 | **E** | *leva* partnership | *leve* investment | *levi* business | *levo* proposal | *levu* breakup |
-| **I** |  |  | *livi* state of freedom |  |  |
 
 **Longer words:** *levivi* to negotiate, *levovi* to propose.
 
@@ -232,10 +229,15 @@ Links and height.
 | *aliyu* | wet | *uyila* | dry |
 | *afilu* | equal | *ulifa* | different |
 | *adilu* | near | *ulida* | far |
-| *alivu* | free | *uvila* | trapped |
-| *aliru* | fertile | *urila* | sterile |
-| *alizu* | sacred | *uzila* | profane |
-| *alixu* | blessing | *uxila* | curse |
+| *olivo* | free | *ovilo* | trapped |
+| *oliro* | fertile | *orilo* | sterile |
+| *olizo* | sacred | *ozilo* | profane |
+| *olixo* | blessing | *oxilo* | curse |
 | *agilu* | enthusiastic | *uliga* | bored |
 | *alinu* | cooperative | *unila* | opposing |
-| *ahilu* | defense | *uliha* | accusation |
+| *ohilo* | defense | *oliho* | accusation |
+| *aliru* | sociable | *urila* | solitary |
+| *alivu* | affectionate | *uvila* | cold (person) |
+| *ahilu* | obedient | *uliha* | disobedient |
+| *alizu* | delicate | *uzila* | brutish |
+| *alixu* | well-groomed | *uxila* | slovenly |

@@ -12,5 +12,5 @@
 | Bota, boto, beta, beto, bata, bato: da koha gi pa be. | Niña, niño, mujer, hombre, anciana, anciano: esta lengua es tuya. |
 | Ike. Eki. Akri. | Aprende. Enseña. Da. |
 | Ta ira, lo koha ge. | Yo voy a morir, pero la lengua permanece. |
-| Apizu pu na biti. Amazu pu daba. | Paz para todas las personas. Amor para el mundo. |
+| Opizo pu na biti. Amazu pu daba. | Paz para todas las personas. Amor para el mundo. |
 | Ti, elo. | Ahora, conecta. |

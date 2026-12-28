@@ -42,7 +42,6 @@ Vínculos e matéria.
 |---|---|---|---|---|---|
 | **A** |  | *lape* trato | *lapi* convivência | *lapo* preconceito | *lapu* discriminação |
 | **E** |  | *lepe* transparência | *lepi* conduta | *lepo* hipocrisia | *lepu* trair |
-| **I** |  |  | *lipi* grau de lealdade |  |  |
 | **O** |  | *lope* compaixão | *lopi* sensibilidade | *lopo* frieza |  |
 | **U** | *lupa* libertação |  |  | *lupo* repressão | *lupu* escravidão |
 
@@ -55,7 +54,6 @@ Vínculos e tempo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lata* hospedagem | *late* estadia | *lati* visita |  | *latu* passagem rápida |
-| **I** |  |  | *liti* grau de satisfação |  |  |
 | **O** | *lota* hospedar | *lote* ficar hospedado | *loti* visitar |  | *lotu* passar rapidamente, dar uma passada |
 
 ## L-K: Contexto
@@ -90,7 +88,7 @@ Vínculos e sentimento.
 | **E** | *lema* apoio |  | *lemi* interação |  | *lemu* boicote |
 | **I** | *lima* respeito | *lime* consideração | *limi* atitude |  | *limu* humilhação |
 | **O** | *loma* beijo | *lome* carinho | *lomi* contato | *lomo* cutucão | *lomu* tapa |
-| **U** | *luma* perdão | *lume* reconciliação | *lumi* empatia | *lumo* ajuda |  |
+| **U** |  | *lume* reconciliação | *lumi* empatia | *lumo* ajuda |  |
 
 **Palavras maiores:** *lemivi* interagir, *limevi* considerar, *lomavi* beijar.
 
@@ -113,7 +111,6 @@ Vínculos e fazer.
 |---|---|---|---|---|---|
 | **A** | *lava* carreira | *lave* promoção no trabalho | *lavi* emprego | *lavo* trabalho avulso | *lavu* desemprego |
 | **E** | *leva* parceria | *leve* investimento | *levi* negócio | *levo* proposta | *levu* rompimento |
-| **I** |  |  | *livi* situação de liberdade |  |  |
 
 **Palavras maiores:** *levivi* negociar, *levovi* propor.
 
@@ -232,10 +229,15 @@ Vínculos e altura.
 | *aliyu* | molhado | *uyila* | seco |
 | *afilu* | igual | *ulifa* | diferente |
 | *adilu* | perto | *ulida* | longe |
-| *alivu* | livre | *uvila* | preso |
-| *aliru* | fértil | *urila* | estéril |
-| *alizu* | sagrado | *uzila* | profano |
-| *alixu* | bênção | *uxila* | maldição |
+| *olivo* | livre | *ovilo* | preso |
+| *oliro* | fértil | *orilo* | estéril |
+| *olizo* | sagrado | *ozilo* | profano |
+| *olixo* | bênção | *oxilo* | maldição |
 | *agilu* | entusiasmado | *uliga* | entediado |
 | *alinu* | cooperativo | *unila* | opositor |
-| *ahilu* | defesa | *uliha* | acusação |
+| *ohilo* | defesa | *oliho* | acusação |
+| *aliru* | sociável | *urila* | solitário |
+| *alivu* | afetuoso | *uvila* | distante |
+| *ahilu* | obediente | *uliha* | desobediente |
+| *alizu* | delicado | *uzila* | bruto |
+| *alixu* | elegante no vestir | *uxila* | desleixado |

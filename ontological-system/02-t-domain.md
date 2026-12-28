@@ -40,14 +40,6 @@ _Version 0.044a_
 | *aitu* | to prepare | *utia* | to improvise |
 | *aiti* | to confirm | *itia* | to cancel |
 
-## T-T: Opposites, emotion and manner
-
-Time and time.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *titi* degree of maturity |  |  |
-
 ## T-K: Forecast and study
 
 Time and knowledge.
@@ -76,7 +68,6 @@ Time and rhythm.
 |---|---|---|---|---|---|
 | **A** | *taga* launch |  | *tagi* functioning | *tago* maintenance | *tagu* decommissioning |
 | **E** | *tega* innovation |  | *tegi* manufacturing |  |  |
-| **I** |  |  | *tigi* degree of luck |  |  |
 
 **Longer words:** *tagavi* to launch a product, *tagovi* to do maintenance, *tegavi* to innovate, *tegivi* to manufacture.
 
@@ -87,7 +78,7 @@ Time and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *tavo* to solve |  |
-| **E** |  | *teve* challenge |  | *tevo* truce | *tevu* relief |
+| **E** |  | *teve* challenge |  | *tevo* truce |  |
 | **I** | *tiva* opportunity | *tive* change | *tivi* situation | *tivo* obstacle | *tivu* crisis |
 
 ## T-R: The cycle of nature
@@ -170,22 +161,6 @@ Time and links.
 
 **Longer words:** *taliva* wind turbine blade.
 
-## T-X: Opposites, things and events
-
-Time and side.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *tixi* outcome of a contest |  |  |
-
-## T-Y: Opposites, possession and time
-
-Time and depth.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *tiyi* degree of up-to-dateness |  |  |
-
 ## T-Z: Luck and permanence
 
 Time and height.
@@ -215,5 +190,7 @@ Time and height.
 | *atiyu* | modern | *uyita* | old-fashioned |
 | *agitu* | lucky | *utiga* | unlucky |
 | *atizu* | tomorrow | *uzita* | yesterday |
-| *atixu* | victory | *uxita* | defeat |
-| *apitu* | agreement | *utipa* | conflict |
+| *otixo* | victory | *oxito* | defeat |
+| *opito* | agreement | *otipo* | conflict |
+| *apitu* | fresh | *utipa* | spoiled |
+| *atixu* | patient (not in a hurry) | *uxita* | impatient |

@@ -127,10 +127,10 @@ Person and life.
 | **A** | *bara* immortality |  |  |  | *baru* faint |
 | **E** | *bera* cure | *bere* treatment | *beri* doctor | *bero* medicine | *beru* vaccine |
 | **I** | *bira* birth | *bire* childhood | *biri* life | *biro* youth | *biru* old age |
-| **O** |  | *bore* infection | *bori* pain | *boro* fever | *boru* flu |
+| **O** |  | *bore* infection |  | *boro* fever | *boru* flu |
 | **U** | *bura* wound | *bure* surgery | *buri* symptom | *buro* scar |  |
 
-**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *berovi* to medicate, *beruvi* to vaccinate, *birivi* to live, *borevi* to infect, *borivi* to hurt, *burevi* to operate.
+**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *berovi* to medicate, *beruvi* to vaccinate, *birivi* to live, *borevi* to infect, *eribovi* to hurt, *burevi* to operate.
 
 ## B-S: Outside of the body
 
@@ -215,7 +215,6 @@ Person and side.
 |---|---|---|---|---|---|
 | **A** | *baxa* hair | *baxe* eyelash | *baxi* body hair | *baxo* mustache | *baxu* beard |
 | **E** | *bexa* frizzy | *bexe* curly |  | *bexo* wavy |  |
-| **I** |  |  | *bixi* state of the senses |  |  |
 | **U** | *buxa* bun | *buxe* braid |  | *buxo* bangs | *buxu* bald spot |
 
 **Longer words:** *baxadu* lock of hair, *baxasa* hair dryer, *baxase* shampoo, *baxasi* hair clip, *baxaso* conditioner, *baxasu* hair dye, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave.

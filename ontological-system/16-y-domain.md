@@ -38,17 +38,8 @@ Depth and knowledge.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *yaki* exploration |  |  |
-| **I** |  |  | *yiki* degree of attention |  |  |
 
 **Longer words:** *yakivi* to explore.
-
-## Y-G: Opposites, emotion and manner
-
-Depth and rhythm.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *yigi* self-regard |  |  |
 
 ## Y-R: The body up close
 
@@ -106,14 +97,6 @@ Depth and links.
 
 **Longer words:** *yulava* tsunami.
 
-## Y-Z: Opposites, value and judgment
-
-Depth and height.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *yizi* degree of refinement |  |  |
-
 ## Opposites with Y
 
 | Word | Meaning | Backwards | Meaning |
@@ -131,6 +114,9 @@ Depth and height.
 | *apiyu* | special | *uyipa* | ordinary |
 | *ayizu* | refined | *uziya* | crude |
 | *atiyu* | modern | *uyita* | old-fashioned |
-| *asiyu* | external | *uyisa* | internal |
-| *aviyu* | active | *uyiva* | passive |
-| *afiyu* | absolute | *uyifa* | relative (not absolute) |
+| *osiyo* | external | *oyiso* | internal |
+| *oviyo* | active | *oyivo* | passive |
+| *ofiyo* | absolute | *oyifo* | relative (not absolute) |
+| *aviyu* | efficient | *uyiva* | inefficient |
+| *afiyu* | discreet | *uyifa* | flashy |
+| *asiyu* | sharp (image) | *uyisa* | blurry |

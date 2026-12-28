@@ -48,14 +48,6 @@ Height and time.
 
 **Longer words:** *zativi* to orbit, *zatuva* torque.
 
-## Z-B: Opposites, possession and time
-
-Height and person.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zibi* degree of plenty |  |  |
-
 ## Z-G: Cosmos
 
 Height and rhythm.
@@ -89,14 +81,6 @@ Height and form.
 |---|---|---|---|---|---|
 | **A** |  | *zase* ascending | *zasi* vertical | *zaso* descending |  |
 
-## Z-H: Opposites, value and judgment
-
-Height and speech.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zihi* degree of certainty |  |  |
-
 ## Z-N: Axes of space
 
 Height and quantity.
@@ -117,22 +101,6 @@ Height and place.
 | **O** | *zoda* dawn | *zode* rainbow | *zodi* horizon |  | *zodu* dusk |
 | **U** | *zuda* eclipse |  |  |  | *zudu* black hole |
 
-## Z-X: Opposites, form and matter
-
-Height and side.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zixi* degree of transparency |  |  |
-
-## Z-Z: Opposites, value and judgment
-
-Height and height.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zizi* position on the scale |  |  |
-
 ## Opposites with Z
 
 | Word | Meaning | Backwards | Meaning |
@@ -148,9 +116,14 @@ Height and height.
 | *ahizu* | certain | *uziha* | unsure |
 | *ayizu* | refined | *uziya* | crude |
 | *abizu* | abundant | *uziba* | scarce |
-| *agizu* | positive | *uziga* | negative |
-| *alizu* | sacred | *uzila* | profane |
+| *ogizo* | positive | *ozigo* | negative |
+| *olizo* | sacred | *ozilo* | profane |
 | *atizu* | tomorrow | *uzita* | yesterday |
-| *avizu* | automatic | *uziva* | manual (by hand) |
-| *apizu* | peace | *uzipa* | war |
-| *adizu* | paradise | *uzida* | hell |
+| *ovizo* | automatic | *ozivo* | manual (by hand) |
+| *opizo* | peace | *ozipo* | war |
+| *odizo* | paradise | *ozido* | hell |
+| *apizu* | pure | *uzipa* | impure |
+| *alizu* | delicate | *uzila* | brutish |
+| *avizu* | professional | *uziva* | amateur |
+| *adizu* | permissive | *uzida* | strict |
+| *agizu* | agile | *uziga* | clumsy |

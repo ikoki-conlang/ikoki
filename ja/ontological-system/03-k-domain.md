@@ -96,7 +96,6 @@ _バージョン0.044a_
 |---|---|---|---|---|---|
 | **A** | *kaba* SF | *kabe* ハイファンタジー | *kabi* フィクション | *kabo* ホラー | *kabu* 日常系 |
 | **E** | *keba* ヒーロー | *kebe* 主人公 | *kebi* 登場人物 | *kebo* 脇役 | *kebu* 悪役 |
-| **I** |  |  | *kibi* 抜け目なさ |  |  |
 | **O** | *koba* シーズン（番組の） | *kobe* エピソード | *kobi* 場面 | *kobo* 抜粋 | *kobu* 字幕 |
 | **U** | *kuba* コメディー | *kube* 冒険もの | *kubi* ジャンル（物語の） | *kubo* ドラマ | *kubu* 悲劇 |
 
@@ -110,7 +109,7 @@ _バージョン0.044a_
 | **E** | *kema* 直感 | *keme* 論理 | *kemi* 知覚 | *kemo* 気づく | *kemu* 注意 |
 | **I** |  | *kime* 考え | *kimi* 理性 | *kimo* 考える | *kimu* 思考 |
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
-| **U** |  | *kume* 幻想 | *kumi* 無意識 |  | *kumu* 眠り |
+| **U** |  | *kume* 幻想 | *kumi* 無意識 |  |  |
 
 **もっと長い単語：** *kemuvi* 観察する、*kimuvi* じっくり考える、*komivi* 想像する。
 
@@ -150,9 +149,9 @@ _バージョン0.044a_
 | **E** | *kera* 仕組み | *kere* モデル | *keri* 規則 | *kero* 方法 | *keru* 細部 |
 | **I** | *kira* 理論 | *kire* 計画 | *kiri* 概念 | *kiro* テーマ | *kiru* 仮説 |
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
-| **U** | *kura* 謎 | *kure* なぞなぞ | *kuri* 神話 | *kuro* トリック |  |
+| **U** |  | *kure* なぞなぞ | *kuri* 神話 | *kuro* トリック |  |
 
-**もっと長い単語：** *karivi* 正当化する、*kurahi* 未知数。
+**もっと長い単語：** *karivi* 正当化する、*erikohi* 未知数。
 
 ## K-S：書類と意味
 
@@ -288,5 +287,7 @@ _バージョン0.044a_
 | *akinu* | 単純な | *unika* | 複雑な |
 | *afiku* | よくある | *ukifa* | 珍しい |
 | *akipu* | 形式ばった | *upika* | くだけた |
-| *akivu* | 電源の入った | *uvika* | 電源の切れた |
-| *akixu* | 解決 | *uxika* | 問題 |
+| *okivo* | 電源の入った | *oviko* | 電源の切れた |
+| *okixo* | 解決 | *oxiko* | 問題 |
+| *akivu* | 経験豊かな | *uvika* | 未熟な |
+| *akixu* | 正確な | *uxika* | 不正確な |

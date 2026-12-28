@@ -19,7 +19,7 @@
 | Ha. Iga ada! Oko name? | はい。ここで止めて！いくらですか？ |
 | Duni ono. | 二十五です。 |
 | Ba akri dune. Irku ono. | 三十渡します。五のおつりをください。 |
-| Igli. Apizu pu be. Iha! | ありがとう。お元気で。さようなら！ |
+| Igli. Opizo pu be. Iha! | ありがとう。お元気で。さようなら！ |
 
 ## 停電
 
@@ -39,7 +39,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Afimu tine. Be aya ke? | おはようございます。どうしましたか？ |
-| Bam basa borivi, la ba kre boro. | 頭が痛くて、熱があります。 |
+| Bam basa eribovi, la ba kre boro. | 頭が痛くて、熱があります。 |
 | Sa ko? | いつからですか？ |
 | Sa uni tina. Pi tinu, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 |
 | Uku buhi hu ine pili? | 水は十分に飲んでいますか？ |
@@ -70,7 +70,7 @@
 | Bi gi so ne asixu, lo akiru. | 長すぎますが、美しいです。 |
 | Ba eha. Ifa one gi fa afimu pa na. | そうは思いません。最後の半分がいちばんいいです。 |
 | Ku? | どうしてですか？ |
-| Alu beta aimu uxika, pi na saki. Pi ita, bi umia bi. | 女の人が映画の間ずっと問題を避けているからです。最後に、彼女は向き合います。 |
+| Alu beta aimu oxiko, pi na saki. Pi ita, bi umia bi. | 女の人が映画の間ずっと問題を避けているからです。最後に、彼女は向き合います。 |
 | Da gi ahiru. Ba to hu kemo da. | 本当ですね。それには気づきませんでした。 |
 | Elu be bavi bi, elu bi gi afimu. | 見れば見るほど、良くなります。 |
 | Le, abe te egi bri bi, ha? | では、もう一度見ましょうね？ |
@@ -96,7 +96,7 @@
 | Ama teli hu adi! | 雨が降りませんように！ |
 | Li ba dro gi anipu, ba dro ikri disi ape yula. | お金持ちなら、波の近くに家を買うのに。 |
 | Uku iho? | 本気ですか？ |
-| Ha. Lo apizu gi ifo efe anipu. | はい。でも平和は富より良いものです。 |
+| Ha. Lo opizo gi ifo efe anipu. | はい。でも平和は富より良いものです。 |
 
 ## あるニュース
 

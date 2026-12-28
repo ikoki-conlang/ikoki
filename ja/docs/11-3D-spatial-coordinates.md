@@ -104,4 +104,4 @@ _バージョン0.044a_
 | Ha. Iga ada! Oko name? | はい。ここで止めて！いくらですか？ |
 | Duni ono. | 二十五です。 |
 | Ba akri dune. Irku ono. | 三十渡します。五のおつりをください。 |
-| Igli. Apizu pu be. Iha! | ありがとう。お元気で。さようなら！ |
+| Igli. Opizo pu be. Iha! | ありがとう。お元気で。さようなら！ |

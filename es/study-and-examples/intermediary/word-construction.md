@@ -26,7 +26,7 @@ Una raíz y una terminación forman una palabra más específica. Las terminacio
 6. *efli* es proteger. ¿Qué puede ser *eflivi*?
 7. *ibri* es mostrar. ¿Qué puede ser *ibrihi*?
 8. *opli* es comprometerse. ¿Qué puede ser *oplivi*?
-9. *mega* es hambre. ¿Qué puede ser *megati*?
+9. *epibo* es hambre. ¿Qué puede ser *epiboti*?
 10. *vusa* es cuchillo. ¿Qué puede ser *vusasi*?
 11. *kaso* es carta. ¿Qué puede ser *kasodi*?
 12. *hibi* es mediador. ¿Qué puede ser *hibivi*?
@@ -41,7 +41,7 @@ Una raíz y una terminación forman una palabra más específica. Las terminacio
 6. *eflivi*, proteger y acción: protección
 7. *ibrihi*, mostrar y sonido o información: reflejo
 8. *oplivi*, comprometerse y acción: compromiso
-9. *megati*, hambre y momento: ayuno
+9. *epiboti*, hambre y momento: ayuno
 10. *vusasi*, cuchillo y objeto: hoja, filo
 11. *kasodi*, carta y lugar: correo
 12. *hibivi*, mediador y acción: mediar

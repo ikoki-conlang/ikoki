@@ -288,6 +288,8 @@ _バージョン0.044a_
 | *afigu* | 適切な | *ugifa* | ふさわしくない |
 | *agipu* | 成功した | *upiga* | 失敗した |
 | *agitu* | 運のいい | *utiga* | 運の悪い |
-| *agizu* | 肯定的な | *uziga* | 否定的な |
-| *aginu* | 利益 | *uniga* | 損失 |
+| *ogizo* | 肯定的な | *ozigo* | 否定的な |
+| *ogino* | 利益 | *onigo* | 損失 |
 | *agilu* | わくわくしている | *uliga* | 退屈した |
+| *aginu* | 創造的な | *uniga* | 単調な |
+| *agizu* | 機敏な | *uziga* | ぎこちない |

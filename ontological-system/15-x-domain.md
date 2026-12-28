@@ -85,7 +85,6 @@ Side and place.
 |---|---|---|---|---|---|
 | **A** | *xada* file |  | *xadi* square |  | *xadu* rank |
 | **E** | *xeda* two-square pawn advance |  | *xedi* en passant |  | *xedu* one-square pawn advance |
-| **I** |  |  | *xidi* state of repair |  |  |
 
 **Longer words:** *xedavi* to advance two squares, *xedivi* to capture en passant.
 
@@ -96,7 +95,6 @@ Side and depth.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **E** |  | *xeye* diagonal |  |  |  |
-| **I** |  |  | *xiyi* kind of path |  |  |
 
 ## X-Z: Axes of space
 
@@ -120,9 +118,14 @@ Side and height.
 | *axiyu* | direct | *uyixa* | indirect |
 | *afixu* | regular | *uxifa* | irregular |
 | *apixu* | advantageous | *uxipa* | disadvantageous |
-| *amixu* | voluntary | *uxima* | forced |
-| *adixu* | whole | *uxida* | broken |
-| *atixu* | victory | *uxita* | defeat |
-| *akixu* | solution | *uxika* | problem |
-| *alixu* | blessing | *uxila* | curse |
+| *omixo* | voluntary | *oximo* | forced |
+| *odixo* | whole | *oxido* | broken |
+| *otixo* | victory | *oxito* | defeat |
+| *okixo* | solution | *oxiko* | problem |
+| *olixo* | blessing | *oxilo* | curse |
 | *arixu* | thriving | *uxira* | suffering |
+| *akixu* | precise | *uxika* | imprecise |
+| *amixu* | relaxed | *uxima* | tense |
+| *atixu* | patient (not in a hurry) | *uxita* | impatient |
+| *adixu* | natural | *uxida* | artificial |
+| *alixu* | well-groomed | *uxila* | slovenly |

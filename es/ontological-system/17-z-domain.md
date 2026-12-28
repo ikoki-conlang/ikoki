@@ -48,14 +48,6 @@ Altura y tiempo.
 
 **Palabras más largas:** *zativi* orbitar, *zatuva* torque.
 
-## Z-B: Contrarios, posesión y tiempo
-
-Altura y persona.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zibi* grado de abundancia |  |  |
-
 ## Z-G: Cosmos
 
 Altura y ritmo.
@@ -89,14 +81,6 @@ Altura y forma.
 |---|---|---|---|---|---|
 | **A** |  | *zase* ascendente, que sube | *zasi* vertical | *zaso* descendente, que baja |  |
 
-## Z-H: Contrarios, valor y juicio
-
-Altura y habla.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zihi* grado de certeza |  |  |
-
 ## Z-N: Ejes del espacio
 
 Altura y cantidad.
@@ -117,22 +101,6 @@ Altura y lugar.
 | **O** | *zoda* amanecer | *zode* arcoíris | *zodi* horizonte |  | *zodu* atardecer |
 | **U** | *zuda* eclipse |  |  |  | *zudu* agujero negro |
 
-## Z-X: Contrarios, forma y materia
-
-Altura y lado.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zixi* grado de transparencia |  |  |
-
-## Z-Z: Contrarios, valor y juicio
-
-Altura y altura.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zizi* posición en la escala |  |  |
-
 ## Contrarios con Z
 
 | Palabra | Significado | Al revés | Significado |
@@ -148,9 +116,14 @@ Altura y altura.
 | *ahizu* | convencido | *uziha* | en duda |
 | *ayizu* | refinado | *uziya* | tosco |
 | *abizu* | abundante | *uziba* | escaso |
-| *agizu* | positivo | *uziga* | negativo |
-| *alizu* | sagrado | *uzila* | profano |
+| *ogizo* | positivo | *ozigo* | negativo |
+| *olizo* | sagrado | *ozilo* | profano |
 | *atizu* | mañana (el día siguiente) | *uzita* | ayer |
-| *avizu* | automático | *uziva* | manual (hecho a mano) |
-| *apizu* | paz | *uzipa* | guerra |
-| *adizu* | paraíso | *uzida* | infierno |
+| *ovizo* | automático | *ozivo* | manual (hecho a mano) |
+| *opizo* | paz | *ozipo* | guerra |
+| *odizo* | paraíso | *ozido* | infierno |
+| *apizu* | puro | *uzipa* | impuro |
+| *alizu* | delicado | *uzila* | bruto |
+| *avizu* | profesional | *uziva* | aficionado |
+| *adizu* | permisivo | *uzida* | rígido |
+| *agizu* | ágil | *uziga* | torpe (al moverse) |

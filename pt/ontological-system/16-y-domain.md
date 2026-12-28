@@ -38,17 +38,8 @@ Profundidade e conhecimento.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *yaki* exploração |  |  |
-| **I** |  |  | *yiki* grau de atenção |  |  |
 
 **Palavras maiores:** *yakivi* explorar.
-
-## Y-G: Contrários, emoção e jeito
-
-Profundidade e ritmo.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *yigi* amor-próprio |  |  |
 
 ## Y-R: O corpo de perto
 
@@ -106,14 +97,6 @@ Profundidade e vínculos.
 
 **Palavras maiores:** *yulava* maremoto, tsunami.
 
-## Y-Z: Contrários, valor e julgamento
-
-Profundidade e altura.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *yizi* grau de refinamento |  |  |
-
 ## Contrários com Y
 
 | Palavra | Sentido | Ao contrário | Sentido |
@@ -131,6 +114,9 @@ Profundidade e altura.
 | *apiyu* | especial | *uyipa* | banal |
 | *ayizu* | refinado | *uziya* | tosco |
 | *atiyu* | moderno | *uyita* | antiquado |
-| *asiyu* | externo | *uyisa* | interno |
-| *aviyu* | ativo | *uyiva* | passivo |
-| *afiyu* | absoluto | *uyifa* | relativo |
+| *osiyo* | externo | *oyiso* | interno |
+| *oviyo* | ativo | *oyivo* | passivo |
+| *ofiyo* | absoluto | *oyifo* | relativo |
+| *aviyu* | eficiente | *uyiva* | ineficiente |
+| *afiyu* | discreto | *uyifa* | chamativo |
+| *asiyu* | nítido | *uyisa* | borrado |

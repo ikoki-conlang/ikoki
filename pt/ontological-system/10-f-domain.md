@@ -80,30 +80,6 @@ Comparação e sentimento.
 |---|---|---|---|---|---|
 | **I** |  |  | *fimi* qualidade |  |  |
 
-## F-G: Intensidade e medida
-
-Comparação e ritmo.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *figi* adequação |  |  |
-
-## F-V: Estado e duração
-
-Comparação e fazer.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fivi* posição sobre algo |  |  |
-
-## F-R: Ser vivo: saúde e natureza
-
-Comparação e vida.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *firi* grau de confiança |  |  |
-
 ## F-S: Forma das coisas
 
 Comparação e forma.
@@ -131,14 +107,6 @@ Comparação e fala.
 | **I** | *fiha* absolutamente | *fihe* consideravelmente | *fihi* relativamente | *fiho* ligeiramente |  |
 | **O** | *foha* diretamente | *fohe* pessoalmente |  |  | *fohu* indiretamente |
 
-## F-D: Contrários, posse e tempo
-
-Comparação e lugar.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fidi* disponibilidade |  |  |
-
 ## F-L: Semelhança
 
 Comparação e vínculos.
@@ -148,14 +116,6 @@ Comparação e vínculos.
 | **A** |  |  | *fali* correspondente |  |  |
 | **I** |  | *file* semelhança | *fili* comparação | *filo* contraste | *filu* contradição |
 
-## F-X: Contrários, posse e tempo
-
-Comparação e lado.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fixi* regularidade |  |  |
-
 ## F-Y: Contrários, sem grau
 
 Comparação e profundidade.
@@ -163,14 +123,6 @@ Comparação e profundidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** |  |  | *fiyi* referência |  |  |
-
-## F-Z: Peso e valor
-
-Comparação e altura.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *fizi* grau de prioridade |  |  |
 
 ## Contrários com F
 
@@ -191,5 +143,7 @@ Comparação e altura.
 | *afitu* | novo | *utifa* | velho |
 | *afixu* | regular | *uxifa* | irregular |
 | *adifu* | disponível | *ufida* | indisponível |
-| *afinu* | par | *unifa* | ímpar |
-| *afiyu* | absoluto | *uyifa* | relativo |
+| *ofino* | par | *onifo* | ímpar |
+| *ofiyo* | absoluto | *oyifo* | relativo |
+| *afinu* | equilibrado | *unifa* | desequilibrado |
+| *afiyu* | discreto | *uyifa* | chamativo |

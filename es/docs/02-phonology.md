@@ -216,4 +216,4 @@ Di cada pareja en voz alta. La segunda palabra es la primera en el espejo.
 | Grupos que abren una sílaba | 12 |
 | Vocales entre todas las letras del diccionario | 53% |
 | Palabras posibles con la forma CVCV | 7,225 |
-| De ellas, en uso | 3,330 (46%) |
+| De ellas, en uso | 3,280 (46%) |

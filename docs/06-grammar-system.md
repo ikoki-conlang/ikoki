@@ -70,7 +70,7 @@ They go before the action: *Te ire*, I am going to sleep. In the present, use no
 
 - *Gi* is "to be", for almost everything: *Bi gi urima*, she is sad (now).
 - *Iri* with a quality means by nature: *Bi iri urima*, she is a sad person. Alone, it means to exist.
-- *Kre* is "to have". Hunger, thirst and fear are things you have: *Kre mega*, I am hungry.
+- *Kre* is "to have". Hunger, thirst and fear are things you have: *Kre epibo*, I am hungry.
 
 ## No and questions
 

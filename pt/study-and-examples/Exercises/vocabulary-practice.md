@@ -11,7 +11,7 @@
 3. *prafa* farinha, *prafe* sal, *prafi* ingrediente, **?**, *prafu* fermento
 4. *pala* geleira, *pale* iceberg, *pali* gelo, **?**, *palu* floco de neve
 5. *vefa* piloto, **?**, *vefi* atendente, *vefo* garçom, *vefu* porteiro
-6. *mura* ciúme, **?**, *muri* mágoa, *muro* decepção, *muru* solidão
+6. *emilo* ciúme, **?**, *emiho* mágoa, *muro* decepção, *muru* solidão
 7. *sufa* rosa, **?**, *sufi* roxo, *sufo* magenta, *sufu* vinho
 8. *tana* eternidade, *tane* milênio, *tani* era, **?**, *tanu* ano
 
@@ -22,7 +22,7 @@
 3. *prafo*, tempero
 4. *palo*, granizo
 5. *vefe*, bombeiro
-6. *mure*, inveja
+6. *enimo*, inveja
 7. *sufe*, lilás
 8. *tano*, século
 

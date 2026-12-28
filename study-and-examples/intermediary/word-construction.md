@@ -26,7 +26,7 @@ A root and an ending make a more specific word. The endings are in [the nominal 
 6. *efli* is to protect. What could *eflivi* be?
 7. *ibri* is to show. What could *ibrihi* be?
 8. *opli* is to commit oneself. What could *oplivi* be?
-9. *mega* is hunger. What could *megati* be?
+9. *epibo* is hunger. What could *epiboti* be?
 10. *vusa* is knife. What could *vusasi* be?
 11. *kaso* is letter. What could *kasodi* be?
 12. *hibi* is mediator. What could *hibivi* be?
@@ -41,7 +41,7 @@ A root and an ending make a more specific word. The endings are in [the nominal 
 6. *eflivi*, to protect and action: protection
 7. *ibrihi*, to show and sound or information: reflection
 8. *oplivi*, to commit oneself and action: commitment
-9. *megati*, hunger and moment: fasting
+9. *epiboti*, hunger and moment: fasting
 10. *vusasi*, knife and object: blade
 11. *kasodi*, letter and place: mail
 12. *hibivi*, mediator and action: to mediate

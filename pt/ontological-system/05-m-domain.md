@@ -34,14 +34,6 @@ _Versão 0.044a_
 | *aimo* | merecer | *omia* | não fazer por merecer |
 | *aimu* | evitar | *umia* | enfrentar |
 
-## M-P: Contrários, valor e julgamento
-
-Sentimento e matéria.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *mipi* grau de exigência |  |  |
-
 ## M-T: Mandato
 
 Sentimento e tempo.
@@ -93,10 +85,10 @@ Sentimento e ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *maga* paixão | *mage* prazer | *magi* desejo | *mago* atração | *magu* gosto |
-| **E** | *mega* fome | *mege* sede | *megi* necessidade |  | *megu* enjoo |
+| **E** |  |  | *megi* necessidade |  | *megu* enjoo |
 | **I** | *miga* ambição | *mige* interesse | *migi* vontade |  |  |
 
-**Palavras maiores:** *magevi* apreciar, *magivi* desejar, *magofi* homossexual, *megati* jejum, *migivi* ter vontade de.
+**Palavras maiores:** *magevi* apreciar, *magivi* desejar, *magofi* homossexual, *epiboti* jejum, *migivi* ter vontade de.
 
 ## M-V: Poder e vontade
 
@@ -118,11 +110,11 @@ Sentimento e vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *mare* sorrir |  |  |  |
-| **E** | *mera* esperança | *mere* preocupação | *meri* surpresa | *mero* saudade | *meru* arrependimento |
+| **E** | *mera* esperança | *mere* preocupação |  |  | *meru* arrependimento |
 | **I** |  | *mire* encanto | *miri* emoção |  |  |
-| **U** | *mura* ciúme | *mure* inveja | *muri* mágoa | *muro* decepção | *muru* solidão |
+| **U** |  |  |  | *muro* decepção | *muru* solidão |
 
-**Palavras maiores:** *merevi* preocupar-se, *merivi* surpreender, *merori* alecrim, *meruvi* arrepender-se, *mirevi* encantar.
+**Palavras maiores:** *egibe* preocupar-se, *emifovi* surpreender, *erimori* alecrim, *meruvi* arrepender-se, *mirevi* encantar.
 
 ## M-S: Sentimentos
 
@@ -163,14 +155,6 @@ Sentimento e vínculos.
 
 **Palavras maiores:** *malubi* ditador, *meluvi* colonizar, *mulibi* ativista, *mulivi* protestar.
 
-## M-X: Contrários, sem grau
-
-Sentimento e lado.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *mixi* vontade própria |  |  |
-
 ## M-Y: Meditação
 
 Sentimento e profundidade.
@@ -178,7 +162,6 @@ Sentimento e profundidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *maya* devaneio | *maye* contemplação | *mayi* meditação | *mayo* introspecção | *mayu* transe |
-| **I** |  |  | *miyi* agrado |  |  |
 | **O** | *moya* devanear | *moye* contemplar | *moyi* meditar | *moyo* olhar para dentro de si | *moyu* entrar em transe |
 
 ## M-Z: Virtude
@@ -215,4 +198,5 @@ Sentimento e altura.
 | *amisu* | normal | *usima* | estranho |
 | *amipu* | obrigatório | *upima* | opcional |
 | *aminu* | barato | *unima* | caro |
-| *amixu* | voluntário | *uxima* | forçado |
+| *omixo* | voluntário | *oximo* | forçado |
+| *amixu* | relaxado | *uxima* | tenso |

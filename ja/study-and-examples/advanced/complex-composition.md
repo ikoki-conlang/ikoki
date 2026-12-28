@@ -55,4 +55,4 @@
 | ikoki | 日本語 |
 |---|---|
 | Nim to aili ba. | 私は雇われました。 |
-| Dusi gi uvisa. | ドアは閉まっています。 |
+| Dusi gi oviso. | ドアは閉まっています。 |

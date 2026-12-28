@@ -97,7 +97,6 @@ _バージョン0.044a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* スタジアム | *dage* 体育館 | *dagi* コート（競技の） | *dago* ジム | *dagu* プール |
-| **I** |  |  | *digi* 感謝の度合い |  |  |
 
 ## D-V：道
 
@@ -203,7 +202,6 @@ _バージョン0.044a_
 |---|---|---|---|---|---|
 | **A** | *daya* 地震 | *daye* 火事 | *dayi* 自然災害 | *dayo* 洪水 | *dayu* 土砂崩れ |
 | **E** | *deya* 救助 | *deye* 手当て | *deyi* 緊急事態 | *deyo* 事故 | *deyu* 災害 |
-| **I** |  |  | *diyi* 安定性 |  |  |
 
 **もっと長い単語：** *deyavi* 救助する、*deyidi* 救急外来。
 
@@ -227,11 +225,16 @@ _バージョン0.044a_
 | *adimu* | 心地よい | *umida* | 居心地の悪い |
 | *adilu* | 近い | *ulida* | 遠くの |
 | *adifu* | 利用できる | *ufida* | 利用できない |
-| *adipu* | 公の | *upida* | 私的な |
-| *adihu* | 出席している | *uhida* | 欠席している |
-| *adixu* | 無傷の | *uxida* | 壊れた |
-| *adinu* | 完成した | *unida* | 不完全な |
-| *adizu* | 楽園 | *uzida* | 地獄 |
+| *odipo* | 公の | *opido* | 私的な |
+| *odiho* | 出席している | *ohido* | 欠席している |
+| *odixo* | 無傷の | *oxido* | 壊れた |
+| *odino* | 完成した | *onido* | 不完全な |
+| *odizo* | 楽園 | *ozido* | 地獄 |
 | *adivu* | 管理された | *uvida* | 抑えのきかない |
 | *abidu* | 若い | *udiba* | 年をとった |
 | *adiru* | 能力のある | *urida* | 能力のない |
+| *adixu* | 自然な | *uxida* | 人工的な |
+| *adinu* | 濃密な | *unida* | まばらな |
+| *adizu* | 寛大な | *uzida* | 厳格な |
+| *adipu* | 利用しやすい | *upida* | 手の届かない |
+| *adihu* | 味わい深い | *uhida* | 味気ない |

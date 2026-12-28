@@ -104,4 +104,4 @@ Words for different axes sit side by side: *ze xe*, up and to the right. Used th
 | Ha. Iga ada! Oko name? | Yes. Stop here! How much is it? |
 | Duni ono. | Twenty-five. |
 | Ba akri dune. Irku ono. | I give thirty. Give five back. |
-| Igli. Apizu pu be. Iha! | Thank you. Peace to you. Bye! |
+| Igli. Opizo pu be. Iha! | Thank you. Peace to you. Bye! |

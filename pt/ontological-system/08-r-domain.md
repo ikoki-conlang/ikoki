@@ -279,7 +279,9 @@ Vida e altura.
 | *arizu* | visível | *uzira* | invisível |
 | *ariyu* | cozido | *uyira* | cru |
 | *ahiru* | verdadeiro | *uriha* | falso |
-| *arivu* | vivo | *uvira* | morto |
-| *aliru* | fértil | *urila* | estéril |
+| *orivo* | vivo | *oviro* | morto |
+| *oliro* | fértil | *orilo* | estéril |
 | *adiru* | capaz | *urida* | incapaz |
 | *arixu* | pleno | *uxira* | sofrido, sofrimento |
+| *aliru* | sociável | *urila* | solitário |
+| *arivu* | acordado | *uvira* | sonolento |

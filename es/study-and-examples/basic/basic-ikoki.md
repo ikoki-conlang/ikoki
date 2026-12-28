@@ -192,11 +192,11 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *uzika* | equivocado, incorrecto, error | *akizu*, correcto, acierto |
 | *abipu* | amigable, amigo, amistad, amiga | *upiba*, hostil, enemigo, enemistad |
 | *upiba* | hostil, enemigo, enemistad | *abipu*, amigable, amigo, amistad, amiga |
-| *apizu* | paz | *uzipa*, guerra |
-| *uzipa* | guerra | *apizu*, paz |
+| *opizo* | paz | *ozipo*, guerra |
+| *ozipo* | guerra | *opizo*, paz |
 | *abiru* | sano, salud | *uriba*, enfermo, enfermedad |
 | *uriba* | enfermo, enfermedad | *abiru*, sano, salud |
-| *alivu* | libre, libertad | *uvila*, preso, atrapado |
+| *olivo* | libre, libertad | *ovilo*, preso, atrapado |
 | *uriga* | cansado, cansancio | *agiru*, dispuesto, disposición |
 | *umila* | miedoso, miedo | *alimu*, valiente, valentía, coraje |
 | *ugiba* | enojado, bravo, enojo, rabia | *abigu*, calmado, calma |

@@ -70,7 +70,7 @@ Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 
 - *Gi* es "ser" y "estar", para casi todo: *Bi gi urima*, ella está triste (ahora).
 - *Iri* con una cualidad significa por naturaleza: *Bi iri urima*, ella es una persona triste. Solo, es existir.
-- *Kre* es "tener". El hambre, la sed y el miedo son cosas que se tienen: *Kre mega*, tengo hambre.
+- *Kre* es "tener". El hambre, la sed y el miedo son cosas que se tienen: *Kre epibo*, tengo hambre.
 
 ## No y preguntas
 

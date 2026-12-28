@@ -97,7 +97,6 @@ Lugar y ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* estadio | *dage* gimnasio | *dagi* cancha | *dago* gimnasio (de pesas) | *dagu* piscina |
-| **I** |  |  | *digi* grado de gratitud |  |  |
 
 ## D-V: Vías
 
@@ -203,7 +202,6 @@ Lugar y profundidad.
 |---|---|---|---|---|---|
 | **A** | *daya* terremoto | *daye* incendio | *dayi* desastre natural | *dayo* inundación | *dayu* deslizamiento de tierra |
 | **E** | *deya* rescate | *deye* socorro | *deyi* emergencia | *deyo* accidente | *deyu* desastre |
-| **I** |  |  | *diyi* estabilidad |  |  |
 
 **Palabras más largas:** *deyavi* rescatar, *deyidi* sala de urgencias.
 
@@ -227,11 +225,16 @@ Lugar y altura.
 | *adimu* | cómodo | *umida* | incómodo |
 | *adilu* | cerca | *ulida* | lejos, lejano |
 | *adifu* | disponible | *ufida* | no disponible |
-| *adipu* | público (cualidad) | *upida* | privado |
-| *adihu* | presente | *uhida* | ausente |
-| *adixu* | entero | *uxida* | roto |
-| *adinu* | completo | *unida* | incompleto |
-| *adizu* | paraíso | *uzida* | infierno |
+| *odipo* | público (cualidad) | *opido* | privado |
+| *odiho* | presente | *ohido* | ausente |
+| *odixo* | entero | *oxido* | roto |
+| *odino* | completo | *onido* | incompleto |
+| *odizo* | paraíso | *ozido* | infierno |
 | *adivu* | controlado | *uvida* | descontrolado |
 | *abidu* | joven | *udiba* | mayor de edad avanzada, anciano (cualidad) |
 | *adiru* | capaz | *urida* | incapaz |
+| *adixu* | natural | *uxida* | artificial |
+| *adinu* | denso | *unida* | ralo |
+| *adizu* | permisivo | *uzida* | rígido |
+| *adipu* | accesible | *upida* | inaccesible |
+| *adihu* | sabroso | *uhida* | soso |

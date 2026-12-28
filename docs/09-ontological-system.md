@@ -18,7 +18,7 @@ This is a filing system, not a theory of the world. Its test is practical: can s
 | 2 | [**T**](../ontological-system/02-t-domain.md) | time | tense | *tizi* today, *tina* day |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | knowledge | question words | *kahe* book, *koha* language |
 | 4 | [**B**](../ontological-system/04-b-domain.md) | the person: body, family and life | people | *biti* person, *bime* right |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | will and feeling | can, must, want | *maba* people, *mero* longing |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | will and feeling | can, must, want | *maba* people, *erimo* longing |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | rhythm: music, games and the course of things | becoming and being | *geri* music, *gihi* musical note |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | making: action, work and what is used for it | functions: ordinals, relative clauses | *vide* car, *viso* key |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | life and state | no particles of its own | *pruse* coffee, *pride* dog |
@@ -62,7 +62,6 @@ Here is P-S, matter and form: metals. Gold is the most valued and iron the least
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* gold | *pase* silver | *pasi* metal | *paso* copper | *pasu* iron |
-| **I** |  |  | *pisi* thickness |  |  |
 
 Three tests decide whether a row is good:
 

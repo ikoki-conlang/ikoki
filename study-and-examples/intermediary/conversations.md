@@ -19,7 +19,7 @@
 | Ha. Iga ada! Oko name? | Yes. Stop here! How much is it? |
 | Duni ono. | Twenty-five. |
 | Ba akri dune. Irku ono. | I give thirty. Give five back. |
-| Igli. Apizu pu be. Iha! | Thank you. Peace to you. Bye! |
+| Igli. Opizo pu be. Iha! | Thank you. Peace to you. Bye! |
 
 ## Power cut
 
@@ -39,7 +39,7 @@
 | Ikoki | English |
 |---|---|
 | Afimu tine. Be aya ke? | Good morning. What do you feel? |
-| Bam basa borivi, la ba kre boro. | My head hurts, and I have a fever. |
+| Bam basa eribovi, la ba kre boro. | My head hurts, and I have a fever. |
 | Sa ko? | Since when? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | For two days. At night, it is stronger. |
 | Uku buhi hu ine pili? | Do you drink enough water? |
@@ -70,7 +70,7 @@
 | Bi gi so ne asixu, lo akiru. | It is too long, but beautiful. |
 | Ba eha. Ifa one gi fa afimu pa na. | I disagree. The last half is the best of all. |
 | Ku? | Why? |
-| Alu beta aimu uxika, pi na saki. Pi ita, bi umia bi. | Because the woman avoids the problem, in the whole movie. In the end, she faces it. |
+| Alu beta aimu oxiko, pi na saki. Pi ita, bi umia bi. | Because the woman avoids the problem, in the whole movie. In the end, she faces it. |
 | Da gi ahiru. Ba to hu kemo da. | That is true. I did not notice that. |
 | Elu be bavi bi, elu bi gi afimu. | The more you look at it, the better it gets. |
 | Le, abe te egi bri bi, ha? | Then, we will see it again, right? |
@@ -96,7 +96,7 @@
 | Ama teli hu adi! | I hope the rain does not arrive! |
 | Li ba dro gi anipu, ba dro ikri disi ape yula. | If I were rich, I would buy a house near the waves. |
 | Uku iho? | Are you serious? |
-| Ha. Lo apizu gi ifo efe anipu. | Yes. But peace is better than wealth. |
+| Ha. Lo opizo gi ifo efe anipu. | Yes. But peace is better than wealth. |
 
 ## A piece of news
 

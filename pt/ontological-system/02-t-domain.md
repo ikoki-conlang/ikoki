@@ -40,14 +40,6 @@ _Versão 0.044a_
 | *aitu* | preparar | *utia* | improvisar |
 | *aiti* | confirmar | *itia* | cancelar |
 
-## T-T: Contrários, emoção e jeito
-
-Tempo e tempo.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *titi* grau de maturidade |  |  |
-
 ## T-K: Previsão e estudo
 
 Tempo e conhecimento.
@@ -76,7 +68,6 @@ Tempo e ritmo.
 |---|---|---|---|---|---|
 | **A** | *taga* lançamento |  | *tagi* funcionamento | *tago* manutenção | *tagu* desativação |
 | **E** | *tega* inovação |  | *tegi* fabricação |  |  |
-| **I** |  |  | *tigi* grau de sorte |  |  |
 
 **Palavras maiores:** *tagavi* lançar um produto, *tagovi* fazer manutenção, *tegavi* inovar, *tegivi* fabricar.
 
@@ -87,7 +78,7 @@ Tempo e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *tavo* resolver |  |
-| **E** |  | *teve* desafio |  | *tevo* trégua | *tevu* alívio |
+| **E** |  | *teve* desafio |  | *tevo* trégua |  |
 | **I** | *tiva* oportunidade | *tive* mudança | *tivi* situação | *tivo* obstáculo | *tivu* crise |
 
 ## T-R: O ciclo da natureza
@@ -170,22 +161,6 @@ Tempo e vínculos.
 
 **Palavras maiores:** *taliva* pá eólica.
 
-## T-X: Contrários, coisas e acontecimentos
-
-Tempo e lado.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *tixi* resultado de disputa |  |  |
-
-## T-Y: Contrários, posse e tempo
-
-Tempo e profundidade.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *tiyi* grau de atualidade |  |  |
-
 ## T-Z: Sorte e permanência
 
 Tempo e altura.
@@ -215,5 +190,7 @@ Tempo e altura.
 | *atiyu* | moderno | *uyita* | antiquado |
 | *agitu* | sortudo | *utiga* | azarado |
 | *atizu* | amanhã | *uzita* | ontem |
-| *atixu* | vitória | *uxita* | derrota |
-| *apitu* | acordo | *utipa* | conflito |
+| *otixo* | vitória | *oxito* | derrota |
+| *opito* | acordo | *otipo* | conflito |
+| *apitu* | fresco | *utipa* | estragado |
+| *atixu* | paciente | *uxita* | impaciente |

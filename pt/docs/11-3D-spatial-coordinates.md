@@ -104,4 +104,4 @@ Palavras de eixos diferentes ficam lado a lado: *ze xe*, em cima e à direita. A
 | Ha. Iga ada! Oko name? | Sim. Pare aqui! Quanto é? |
 | Duni ono. | Vinte e cinco. |
 | Ba akri dune. Irku ono. | Eu dou trinta. Devolva cinco. |
-| Igli. Apizu pu be. Iha! | Obrigado. Paz para você. Tchau! |
+| Igli. Opizo pu be. Iha! | Obrigado. Paz para você. Tchau! |

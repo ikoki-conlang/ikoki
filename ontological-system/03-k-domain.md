@@ -96,7 +96,6 @@ Knowledge and person.
 |---|---|---|---|---|---|
 | **A** | *kaba* science fiction | *kabe* high fantasy | *kabi* fiction | *kabo* horror (genre) | *kabu* slice of life |
 | **E** | *keba* hero | *kebe* protagonist | *kebi* character | *kebo* supporting character | *kebu* villain |
-| **I** |  |  | *kibi* shrewdness |  |  |
 | **O** | *koba* season | *kobe* episode | *kobi* scene | *kobo* excerpt | *kobu* subtitle |
 | **U** | *kuba* comedy | *kube* adventure | *kubi* genre | *kubo* drama | *kubu* tragedy |
 
@@ -110,7 +109,7 @@ Knowledge and feeling.
 | **E** | *kema* intuition | *keme* logic | *kemi* perception | *kemo* to notice | *kemu* attention |
 | **I** |  | *kime* idea | *kimi* reason | *kimo* to think | *kimu* thought |
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
-| **U** |  | *kume* illusion | *kumi* unconscious |  | *kumu* sleep |
+| **U** |  | *kume* illusion | *kumi* unconscious |  |  |
 
 **Longer words:** *kemuvi* to observe, *kimuvi* to reflect, *komivi* to imagine.
 
@@ -150,9 +149,9 @@ Knowledge and life.
 | **E** | *kera* system | *kere* model | *keri* rule | *kero* method | *keru* detail |
 | **I** | *kira* theory | *kire* plan | *kiri* concept | *kiro* theme | *kiru* hypothesis |
 | **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
-| **U** | *kura* mystery | *kure* enigma | *kuri* myth | *kuro* trick |  |
+| **U** |  | *kure* enigma | *kuri* myth | *kuro* trick |  |
 
-**Longer words:** *karivi* to justify, *kurahi* unknown.
+**Longer words:** *karivi* to justify, *erikohi* unknown.
 
 ## K-S: Documents and meaning
 
@@ -288,5 +287,7 @@ Knowledge and height.
 | *akinu* | simple | *unika* | complicated |
 | *afiku* | common | *ukifa* | rare |
 | *akipu* | formal | *upika* | informal |
-| *akivu* | on (switched on) | *uvika* | off (switched off) |
-| *akixu* | solution | *uxika* | problem |
+| *okivo* | on (switched on) | *oviko* | off (switched off) |
+| *okixo* | solution | *oxiko* | problem |
+| *akivu* | experienced | *uvika* | inexperienced |
+| *akixu* | precise | *uxika* | imprecise |

@@ -25,9 +25,9 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Hu ake. | Eu não sei. |
 | Ba buhi pili. | Eu bebo água. |
 | Mi pruse. | Eu quero café. |
-| Kre mega. | Eu tenho fome. |
-| Kre mege. | Eu tenho sede. |
-| Kre kumu. | Eu tenho sono. |
+| Kre epibo. | Eu tenho fome. |
+| Kre esibo. | Eu tenho sede. |
+| Kre etibo. | Eu tenho sono. |
 | Kre umila. | Eu tenho medo. |
 | Ba gla be. | Eu amo você. |
 | Ba gle be. | Eu gosto de você. |
@@ -98,10 +98,10 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Pride pridevi. | O cachorro late. |
 | Pradi behi. | O pássaro canta. |
 | Boti ohi. | A criança brinca. |
-| Dusi gi asivu. | A porta está aberta. |
-| Duso gi uvisa. | A janela está fechada. |
+| Dusi gi osivo. | A porta está aberta. |
+| Duso gi oviso. | A janela está fechada. |
 | Prosi gi aditu. | A sopa está quente. |
-| Prisi gi adinu. | A comida está pronta. |
+| Prisi gi odino. | A comida está pronta. |
 | Davo gi asixu. | A rua é longa. |
 | Dosi gi usina. | A mesa é pequena. |
 | Kahe gi afimu. | O livro é bom. |
@@ -118,7 +118,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Da gi ahiru. | Isso é verdade. |
 | Kre ahizu. | Eu tenho certeza. |
 | Kre alimu. | Eu tenho coragem. |
-| Ba aya mero. | Eu sinto saudade. |
+| Ba aya erimo. | Eu sinto saudade. |
 | Kre mera. | Eu tenho esperança. |
 | Bi gi abinu. | Ela é generosa. |
 | Bi gi umiga. | Ele é preguiçoso. |
@@ -136,7 +136,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vusa uso. | A faca corta. |
 | Gami to ita. | A festa acabou. |
 | Ukiha gi afimu. | O silêncio é bom. |
-| Gra meri! | Que surpresa! |
+| Gra emifo! | Que surpresa! |
 | Gra agitu! | Que sorte! |
 | Afimu agitu! | Boa sorte! |
 | Iga vide! | Pare o carro! |
@@ -171,9 +171,9 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Te ire. | Eu vou dormir. |
 | Bi hu gi ada. | Ele não está aqui. |
 | Vide gi afitu. | O carro é novo. |
-| Dusi gi asivu. | A porta está aberta. |
-| Dapo gi uvisa. | A loja está fechada. |
-| Pride kre mega. | O cachorro está com fome. |
+| Dusi gi osivo. | A porta está aberta. |
+| Dapo gi oviso. | A loja está fechada. |
+| Pride kre epibo. | O cachorro está com fome. |
 | Boto buhi promo. | O menino bebe suco. |
 | Bi buhi utida pruso. | Ela bebe leite frio. |
 | To ikri kahe. | Eu comprei um livro. |
@@ -195,7 +195,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bam kahe gi ki? | Onde está o meu livro? |
 | Domu gi ki? | Onde está o banheiro? |
 | Uku ake prayi? | Você sabe cozinhar? |
-| Uku kre mega? | Você tem fome? |
+| Uku kre epibo? | Você tem fome? |
 | Uku be gle prusu? | Você gosta de chá? |
 | Uku te isa tizi? | Você vai sair hoje? |
 | Uku ma ogi? | Você pode esperar? |
@@ -220,7 +220,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba buhi pruse pi tine. | Eu bebo café de manhã. |
 | Ba evu pi tinu. | Eu trabalho à noite. |
 | Ba oki atu ire. | Eu leio antes de dormir. |
-| Kre mero pa be. | Eu estou com saudade de você. |
+| Kre erimo pa be. | Eu estou com saudade de você. |
 | Kre uni bilo. | Eu tenho dois irmãos. |
 | Kre umila pa pride. | Eu tenho medo de cachorro. |
 | Bi kre bola. | Ela tem uma filha. |
@@ -247,7 +247,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Prido gi zes dosi. | O gato está em cima da mesa. |
 | Prido buhi pruso. | O gato bebe leite. |
 | Pride gi pi davo. | O cachorro está na rua. |
-| Buta kre kumu. | O bebê está com sono. |
+| Buta kre etibo. | O bebê está com sono. |
 | Pruse gi adetu. | O café está muito quente. |
 | Prase gi zes dosi. | O pão está em cima da mesa. |
 | Beri to adi ito. | O médico chegou cedo. |
@@ -286,18 +286,18 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vide gi pe pelu. | O carro está sem gasolina. |
 | Kuhi gi safi. | O semáforo está vermelho. |
 | Ope xe pi dubo. | Vire à direita na esquina. |
-| Ado davo gi uvisa. | A próxima rua está fechada. |
+| Ado davo gi oviso. | A próxima rua está fechada. |
 | Vuda gi epa ada. | O aeroporto fica longe daqui. |
 | Ba ode pi tinu. | Eu dirijo à noite. |
 | Ba gle ode. | Eu gosto de dirigir. |
 | Nime gi anezu. | O preço é muito alto. |
 | Name to ita. | O dinheiro acabou. |
-| Bi to tavo uxika. | Ela resolveu o problema. |
+| Bi to tavo oxiko. | Ela resolveu o problema. |
 | Bi to toso gre. | Ele demorou muito. |
 | To hora uzika. | Eu corrigi o erro. |
 | Ahiru gi akinu. | A verdade é simples. |
 | Umila gi amisu. | O medo é normal. |
-| Apizu gi afihu. | A paz é importante. |
+| Opizo gi afihu. | A paz é importante. |
 | Bam abipu gi agiyu. | Meu amigo está orgulhoso. |
 | Bam bila gi akemu. | Minha irmã é muito inteligente. |
 | Ba ihu pi be. | Eu confio em você. |
@@ -321,9 +321,9 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba iko na tina. | Eu escrevo todos os dias. |
 | Geri gi akiru. | A música é bonita. |
 | To irka name tizi. | Eu recebi dinheiro hoje. |
-| Be ahimu kre mega. | Você deve estar com fome. |
+| Be ahimu kre epibo. | Você deve estar com fome. |
 | Ba fape davi. | Eu conheço o caminho. |
-| Bam boso borivi. | Meu pé dói. |
+| Bam boso eribovi. | Meu pé dói. |
 | Bi kre naye pi duha. | Ela tem uma conta no banco. |
 | Ba ipli vi be eyi. | Eu espero que você volte. |
 | Ba gi amiru biti. | Eu sou uma pessoa feliz. |
@@ -364,11 +364,11 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Hu ake ka to asu dusi. | Eu não sei quem abriu a porta. |
 | To ikri prase la pruso pi dapi. | Eu comprei pão e leite no mercado. |
 | Ba gle pruse, lo hu gle prusu. | Eu gosto de café, mas não gosto de chá. |
-| To eda pu dapi, lo di to gi uvisa. | Eu fui ao mercado, mas ele estava fechado. |
+| To eda pu dapi, lo di to gi oviso. | Eu fui ao mercado, mas ele estava fechado. |
 | Gi uriga, alu to evu gre. | Eu estou cansado porque trabalhei muito. |
-| To hu isa, alu to kre kumu. | Eu não saí porque estava com sono. |
+| To hu isa, alu to kre etibo. | Eu não saí porque estava com sono. |
 | Te oki kahe atu ire. | Eu vou ler um livro antes de dormir. |
-| Ba buhi pili, ko kre mege. | Eu bebo água quando tenho sede. |
+| Ba buhi pili, ko kre esibo. | Eu bebo água quando tenho sede. |
 | Ba ire, ko gi uriga. | Eu durmo quando estou cansado. |
 | Emu ikri akrisi pu bam bela. | Eu preciso comprar um presente para minha mãe. |
 | To bri bem bilo pi davo uzita. | Eu vi seu irmão na rua ontem. |
@@ -422,7 +422,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Beto vi afli ada gi beri. | O homem que mora aqui é médico. |
 | Bota to iko kaso pu belo. | A menina escreveu uma carta para o pai. |
 | Beta vi behi gi bam bela. | A mulher que canta é minha mãe. |
-| Duso pa domo gi asivu. | A janela do quarto está aberta. |
+| Duso pa domo gi osivo. | A janela do quarto está aberta. |
 | Pili pa dure gi uteda. | A água do rio está muito fria. |
 | Daki gi epa bam disi. | A escola fica longe da minha casa. |
 | Viso gi zos kahe. | A chave está embaixo do livro. |
@@ -434,7 +434,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Tizi mi ge pi disi. | Hoje eu quero ficar em casa. |
 | Mu ika viso pi disi! | Não esqueça a chave em casa! |
 | Aisu voso zes dosi. | Coloque o copo em cima da mesa. |
-| Irfu dusi asivu, emo. | Deixe a porta aberta, por favor. |
+| Irfu dusi osivo, emo. | Deixe a porta aberta, por favor. |
 | Prike pa bem vide gi ke? | Qual é a cor do seu carro? |
 | Oko bolo be kre? | Quantos filhos você tem? |
 | Oko tanu bi kre? | Quantos anos ele tem? |
@@ -448,14 +448,14 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | To iga vide ape dapi. | Eu parei o carro perto do mercado. |
 | Ope xo uta eposi. | Vire à esquerda depois da ponte. |
 | Ba evu pi tine, pi tino la pi tinu. | Eu trabalho de manhã, de tarde e de noite. |
-| Li be kre uno uxika, ba ma evi. | Se você tem um problema, eu posso ajudar. |
+| Li be kre uno oxiko, ba ma evi. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | Se fizer frio, feche a janela. |
 | Alimu gi fe anisu efe umila. | A coragem é maior do que o medo. |
 | Ukiha pa tinu ilke ba. | O silêncio da noite me acalma. |
 | Bi to mare, ko to bri bolo. | Ela sorriu quando viu o filho. |
 | Bi kre ne name, lo hu iri amiru. | Ele tem muito dinheiro, mas não é feliz. |
 | Kre ahizu vi bi te adi. | Eu tenho certeza de que ela vai chegar. |
-| Abo to tavo uxika pe lumo. | Nós resolvemos o problema sem ajuda. |
+| Abo to tavo oxiko pe lumo. | Nós resolvemos o problema sem ajuda. |
 | Bi kesivi geri, la bi gerivi goge afemu. | Ela estuda música e toca piano muito bem. |
 | Bam bolo mi gimo gimihi po ba. | Meu filho quer jogar xadrez comigo. |
 | Fa anizu boto pa daki gi bam bilo. | O menino mais alto da escola é meu irmão. |
@@ -464,7 +464,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bi hu ake vi ba gi ada. | Ele não sabe que eu estou aqui. |
 | Bi to aku pu ba ki be to gi. | Ela me perguntou onde você estava. |
 | Ba klu to bri iki da akiru dibi. | Eu nunca vi uma cidade tão bonita. |
-| Bu mi apizu. | Todos querem paz. |
+| Bu mi opizo. | Todos querem paz. |
 | Num ake ahiru. | Ninguém sabe a verdade. |
 | To oke uno ahiku pi proli. | Eu ouvi um barulho no jardim. |
 | Biri gi uxisa, lo di gi akiru. | A vida é curta, mas é bonita. |
@@ -477,7 +477,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Te ire, alu atizu ba eri ito. | Eu vou dormir porque amanhã eu acordo cedo. |
 | Vada to adi uno tuna fe oti. | O avião chegou uma hora mais tarde. |
 | Preli pa proli gi safi la safa. | As flores do jardim são vermelhas e amarelas. |
-| Bu mi birivi pi apizu. | Todos querem viver em paz. |
+| Bu mi birivi pi opizo. | Todos querem viver em paz. |
 | Mi birivi gre. | Eu quero viver muito. |
 | Bi iri abigu, lo tizi bi gi ugiba. | Ele é calmo, mas hoje está bravo. |
 
@@ -502,7 +502,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bam kulo to ge pe vike. | Meu celular ficou sem bateria. |
 | Be dro me gro uve. | Você deveria descansar um pouco. |
 | Ba klu to bavu uno iki da afimu bru prisi. | Nunca comi uma comida tão gostosa. |
-| Ka to irfu dusi asivu? | Quem deixou a porta aberta? |
+| Ka to irfu dusi osivo? | Quem deixou a porta aberta? |
 | Pili to ita. | A água acabou. |
 | Uku abo te presevi ipe tizi? | Vamos jantar fora hoje? |
 
@@ -516,7 +516,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vefe to deyavi une biti la uno pride. | Os bombeiros resgataram três pessoas e um cachorro. |
 | Ale vapi, num to ira. | Segundo a polícia, ninguém morreu. |
 | Pili to agi izo tizi pi tine. | A água começou a baixar hoje de manhã. |
-| Daki te ge uvisa su tenu ono. | As escolas ficarão fechadas até sexta-feira. |
+| Daki te ge oviso su tenu ono. | As escolas ficarão fechadas até sexta-feira. |
 | Mibi pa debi to aiha kohivi prisi, pili la bero. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibi pu dage. | Quem quiser ajudar pode levar roupas ao ginásio. |
 | Taka gi fe teli pi ita pa tenu. | A previsão é de mais chuva para o fim de semana. |
@@ -526,7 +526,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vomi pa Brasili to ifu gimi, uni pu uno. | O time brasileiro venceu o jogo, dois a um. |
 | Daye to irda depe pi tinuti pa tenu enu. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
 | Kare ite gi upifa. | As causas ainda são desconhecidas. |
-| Mada to vidivi pu tra Xina, ki te kisovi uno apitu. | O presidente viajou para a China, onde vai assinar um acordo. |
+| Mada to vidivi pu tra Xina, ki te kisovi uno opito. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | A taxa de desemprego caiu pela terceira vez seguida. |
 | Made to tisevi iroda. | O hospital foi inaugurado pelo governador. |
 | Ekibi to agi mule, pu ifo nama. | Os professores começaram uma greve, por salários melhores. |
@@ -546,8 +546,8 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Priyi pe igo su ge anivu. | Mexa devagar até ficar liso. |
 | Ifa, aisu vuse pa prafu. | Por último, coloque uma colher de fermento. |
 | Praye pi aditu erusi ete duna tune. | Asse no forno quente por quarenta minutos. |
-| Pu ake uku di gi adinu, aisu vusi pi dali pa prasa. | Para saber se está pronto, enfie um garfo no meio do bolo. |
-| Li vusi isa uyila, prasa gi adinu. | Se o garfo sair seco, o bolo está pronto. |
+| Pu ake uku di gi odino, aisu vusi pi dali pa prasa. | Para saber se está pronto, enfie um garfo no meio do bolo. |
+| Li vusi isa uyila, prasa gi odino. | Se o garfo sair seco, o bolo está pronto. |
 | Imo ure atu uso. | Deixe esfriar antes de cortar. |
 | Ga pili prame po gro pruso, la bazo ze. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
 
@@ -578,7 +578,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ahi, be gi iki? | Oi, tudo bem com você? |
 | Nas gi afemu, la be? | Tudo ótimo, e você? |
 | Sa ne tini, abo hu bri ubu. | Faz tempo que a gente não se vê. |
-| To kre mero pa be. | Eu tive saudade de você. |
+| To kre erimo pa be. | Eu tive saudade de você. |
 | To avu pi ita pa tenu ke? | O que você fez no fim de semana? |
 | To eda pu yulo po bam bolo. | Fui à praia com meu filho. |
 | Kulovi ba ko adi pi disi. | Me liga quando chegar em casa. |
@@ -587,7 +587,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Iki bu ihi da ke pi bem koha? | Como se diz isso na sua língua? |
 | Tuna gi oko? | Que horas são? |
 | Gi tuna duno tune dune pi tine. | São dez e meia da manhã. |
-| Kre kumu. | Estou com sono. |
+| Kre etibo. | Estou com sono. |
 | Be kre kimi. | Você tem razão. |
 | Eme. | Tanto faz. |
 | Te avu da. | Eu vou fazer isso. |
@@ -607,7 +607,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Nevi pa vidi to gi duni tra Heali. | A viagem custou vinte reais. |
 | Uku apli kepi? | Aceita cartão? |
 | Ba eda epo fe uxisa davi. | Vou pelo caminho mais curto. |
-| Uku bato efo utida puzi lu asivu duso? | O senhor prefere ar frio ou janela aberta? |
+| Uku bato efo utida puzi lu osivo duso? | O senhor prefere ar frio ou janela aberta? |
 | Aisu vebo, emo. | Coloque o cinto, por favor. |
 | Abo to adi. | Nós chegamos. |
 
@@ -629,7 +629,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Ka kre umila hu eda epa. | Quem tem medo não vai longe. |
-| Alivu gi fe afihu efe name. | A liberdade é mais importante do que o dinheiro. |
+| Olivo gi fe afihu efe name. | A liberdade é mais importante do que o dinheiro. |
 | Tini iro oro nas. | O tempo cura quase tudo. |
 | Gi ifo udi uno tune pi biri efe biri pi uno tune. | É melhor perder um minuto na vida do que a vida em um minuto. |
 | Ba ufu ake vi ake nus. | Só sei que nada sei. |
@@ -652,7 +652,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Da gi meza. | Isso é o amor ao destino. |
 | Pi tine, bi komivi uvima pa tina. | De manhã, ela imagina as dificuldades do dia. |
 | Pi tinu, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
-| Uvira hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
+| Oviro hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Nasu gi mozi. | A virtude é o único bem. O resto é indiferente. |
 
 ## O mapa e o território · Kudi La Dabi
@@ -688,7 +688,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | — Afimu tine. Be aya ke? | — Bom dia. O que você sente? |
-| — Kre bori pi bise, la hu bivu afimu. | — Eu tenho dor no peito, e eu não respiro bem. |
+| — Kre eribo pi bise, la hu bivu afimu. | — Eu tenho dor no peito, e eu não respiro bem. |
 | — Sa ko? | — Desde quando? |
 | — Sa une tina. | — Há três dias. |
 | — Uku kre boro? | — Você tem febre? |
@@ -736,9 +736,9 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vipe ova hebu: nu hira iri. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | A testemunha jura dizer a verdade. |
 | Hobi ako kasi. | O perito explica o documento. |
-| Himu oki hevi: hebu gi ahivu. | O juiz lê a decisão judicial: o réu é inocente. |
+| Himu oki hevi: hebu gi ohivo. | O juiz lê a decisão judicial: o réu é inocente. |
 | Hiba te havovi. | O promotor vai recorrer. |
-| Num gi uviha atu ita pa hayi. | Ninguém é culpado antes do fim do processo judicial. |
+| Num gi oviho atu ita pa hayi. | Ninguém é culpado antes do fim do processo judicial. |
 | Bame gi fi pu bu. | A lei é igual para todos. |
 
 ## Programar com IA · Kakivi Po Kana
@@ -823,7 +823,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Nime avu une ke: di ize, di izo, lu di ge pi nali. | O preço faz três coisas: ele sobe, ele desce, ou ele fica em lateralização. |
-| Nana ane aginu, la ane uniga. | A alavancagem aumenta o lucro, e aumenta o prejuízo. |
+| Nana ane ogino, la ane onigo. | A alavancagem aumenta o lucro, e aumenta o prejuízo. |
 | Neyu hu gi tone. | Um backtest não é o futuro. |
 | Ka hu kre mevi udi. | Quem não tem disciplina perde. |
 | Dapi hu ake ka be gi. | O mercado não sabe quem você é. |
@@ -892,7 +892,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Naru uni neru unu. | Menos dois é menor que zero. |
 | Niri gi xi: di ona nira pi uni. | O ângulo reto é o centro: ele divide o ângulo raso em dois. |
 | Nore pa sosi pa seso gi nira. | A soma dos ângulos de um triângulo é um ângulo raso. |
-| Kurahi gi haki: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
+| Erikohi gi haki: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
 
 ## Medidas do dia · Nazi
 
@@ -906,7 +906,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Sifa agi gima. | As brancas começam a partida. |
-| Sifu uka po ahilu pa tra Sisilia. | As pretas respondem com a defesa siciliana. |
+| Sifu uka po ohilo pa tra Sisilia. | As pretas respondem com a defesa siciliana. |
 | Prede avo beta la desa: da gi gale. | O cavalo ataca a dama e a torre: isso é um garfo. |
 | Lizu galuvi prede. | O bispo crava o cavalo. |
 | Sifa geluvi uno desa: gola. | As brancas sacrificam uma torre: um lance brilhante. |
@@ -1009,7 +1009,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bi kre moso tizi, lo bi hu gi ve moso. | Ele está ansioso hoje, mas ele não é ansioso. |
 | Bam bila gi abitu: bi eko po na biti. | Minha irmã é extrovertida: ela fala com todas as pessoas. |
 | Bam bilo gi amimu, la ba gi umima. | Meu irmão é realista, e eu sou sonhador. |
-| Ko bi kre mura, bi irbe. | Quando ela está com ciúme, ela se cala. |
+| Ko bi kre emilo, bi irbe. | Quando ela está com ciúme, ela se cala. |
 | Lumi gi ake ke efa biti aya. | Empatia é saber o que outra pessoa sente. |
 
 ## Dia de prova · Kifi
@@ -1034,7 +1034,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Preduto ehu, la dare ize zes yanedi. | O galo canta, e o sol sobe em cima da coxilha. |
 | Dureri gi epe yile, po une buti. | A capivara está ao lado do açude, com três filhotes. |
-| Uvirari ope, ze. | Um urubu gira, no alto. |
+| Ovirori ope, ze. | Um urubu gira, no alto. |
 | Uta telo adi, la na pridi eyi pu dixi. | Depois a garoa chega, e todos os bichos voltam para a estrebaria. |
 
 ## Conversas · Apresentar-se
@@ -1073,7 +1073,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Pu iroda. Uku ne xiva iri? | Para o hospital. Tem muito trânsito? |
 | No. Abe te iye, uta ixo. | Pouco. Vamos em frente, depois à esquerda. |
 | Iga ada. Igli! | Pare aqui. Obrigada! |
-| Igli. Eyi po apizu! | Obrigado. Volte em paz! |
+| Igli. Eyi po opizo! | Obrigado. Volte em paz! |
 
 ## Conversas · Falar do tempo
 
@@ -1083,7 +1083,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ha. La tali gi agisu. | Sim. E o vento está forte. |
 | Atizu, teli te adi. | Amanhã, a chuva vai chegar. |
 | Ba gle tadu. Be gle ke? | Eu gosto do verão. Do que você gosta? |
-| Ba gle tudu, prosi la apizu pi disi. | Gosto do inverno, de sopa e de paz em casa. |
+| Ba gle tudu, prosi la opizo pi disi. | Gosto do inverno, de sopa e de paz em casa. |
 
 ## Conversas · Família e despedida
 
@@ -1094,7 +1094,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba gle geri. | Eu gosto de música. |
 | Uku ma ade atizu, pi tino? | Você pode vir amanhã, à tarde? |
 | Ha, igli. Su atizu! | Sim, obrigado. Até amanhã! |
-| Su atizu. Apizu pu be! | Até amanhã. Paz para você! |
+| Su atizu. Opizo pu be! | Até amanhã. Paz para você! |
 
 ## Conversas · No carro
 
@@ -1111,7 +1111,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ha. Iga ada! Oko name? | Sim. Pare aqui! Quanto é? |
 | Duni ono. | Vinte e cinco. |
 | Ba akri dune. Irku ono. | Eu dou trinta. Devolva cinco. |
-| Igli. Apizu pu be. Iha! | Obrigado. Paz para você. Tchau! |
+| Igli. Opizo pu be. Iha! | Obrigado. Paz para você. Tchau! |
 
 ## Conversas · Sem luz
 
@@ -1131,7 +1131,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Afimu tine. Be aya ke? | Bom dia. O que você sente? |
-| Bam basa borivi, la ba kre boro. | Minha cabeça dói, e eu tenho febre. |
+| Bam basa eribovi, la ba kre boro. | Minha cabeça dói, e eu tenho febre. |
 | Sa ko? | Desde quando? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | Há dois dias. À noite, isso é mais forte. |
 | Uku buhi hu ine pili? | Você bebe água suficiente? |
@@ -1162,7 +1162,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bi gi so ne asixu, lo akiru. | Ele é comprido demais, mas bonito. |
 | Ba eha. Ifa one gi fa afimu pa na. | Eu discordo. A última metade é a melhor de todas. |
 | Ku? | Por quê? |
-| Alu beta aimu uxika, pi na saki. Pi ita, bi umia bi. | Porque a mulher evita o problema, no filme todo. No fim, ela o enfrenta. |
+| Alu beta aimu oxiko, pi na saki. Pi ita, bi umia bi. | Porque a mulher evita o problema, no filme todo. No fim, ela o enfrenta. |
 | Da gi ahiru. Ba to hu kemo da. | Isso é verdade. Eu não percebi isso. |
 | Elu be bavi bi, elu bi gi afimu. | Quanto mais você olha para ele, melhor ele fica. |
 | Le, abe te egi bri bi, ha? | Então, nós vamos ver de novo, não vamos? |
@@ -1188,7 +1188,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ama teli hu adi! | Tomara que a chuva não chegue! |
 | Li ba dro gi anipu, ba dro ikri disi ape yula. | Se eu tivesse riqueza, eu compraria uma casa perto das ondas. |
 | Uku iho? | Você fala sério? |
-| Ha. Lo apizu gi ifo efe anipu. | Sim. Mas a paz é melhor do que a riqueza. |
+| Ha. Lo opizo gi ifo efe anipu. | Sim. Mas a paz é melhor do que a riqueza. |
 
 ## Conversas · Uma notícia
 
@@ -1227,7 +1227,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Uku mi pruse? | Você quer café? |
 | Belo ti pri evu. | O pai está trabalhando. |
 | Daro gi zes dasa. | A lua está em cima do telhado. |
-| Kre mero pa be. | Eu tenho saudade de você. |
+| Kre erimo pa be. | Eu tenho saudade de você. |
 | Bam pride gi pi davo. | Meu cachorro está na rua. |
 | Te ikri prase pi dapi. | Eu vou comprar pão no mercado. |
 | Da tinu abe te asi pi dibi. | Esta noite nós dois vamos entrar na cidade. |

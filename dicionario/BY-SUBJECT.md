@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-6,705 entries in 326 subjects. Notes in parentheses tell two meanings apart.
+7,821 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -990,12 +990,27 @@
 | lomi | contact |
 | lomo | nudge, poke |
 | lomu | slap |
-| luma | forgiveness |
+| ohime | forgiveness |
 | lume | reconciliation |
 | limevi | to consider |
 | lemivi | to interact |
 | lomavi | to kiss |
 | lumi | empathy |
+| ohame | extreme forgiveness |
+| oheme | a lot of forgiveness |
+| ohome | a little forgiveness |
+| ohume | hardly any forgiveness |
+| epilo | rivalry |
+| epalo | extreme rivalry |
+| epelo | a lot of rivalry |
+| epolo | a little rivalry |
+| epulo | hardly any rivalry |
+| olipe | companionship, camaraderie |
+| olape | extreme companionship |
+| olepe | a lot of companionship |
+| olope | a little companionship |
+| olupe | hardly any companionship |
+| liro | romance (love) |
 
 ## Bones and muscles
 
@@ -1859,8 +1874,8 @@
 | mage | pleasure |
 | magi | desire |
 | magu | liking, preference |
-| mega | hunger |
-| mege | thirst |
+| epibo | hunger |
+| esibo | thirst |
 | megi | necessity |
 | megu | nausea |
 | miga | ambition |
@@ -1868,9 +1883,32 @@
 | migi | will |
 | magivi | to desire |
 | magevi | to appreciate |
-| megati | fasting |
+| epiboti | fasting |
 | mago | attraction |
 | magofi | homosexual, gay, lesbian |
+| epabo | extreme hunger |
+| epebo | a lot of hunger |
+| epobo | a little hunger |
+| epubo | hardly any hunger |
+| obipe | fullness, satiety |
+| obape | extreme fullness |
+| obepe | a lot of fullness |
+| obope | a little fullness |
+| obupe | hardly any fullness |
+| esabo | extreme thirst |
+| esebo | a lot of thirst |
+| esobo | a little thirst |
+| esubo | hardly any thirst |
+| obise | quenched thirst |
+| obase | extreme quenched thirst |
+| obese | a lot of quenched thirst |
+| obose | a little quenched thirst |
+| obuse | hardly any quenched thirst |
+| obite | liveliness, feeling rested |
+| obate | extreme liveliness |
+| obete | a lot of liveliness |
+| obote | a little liveliness |
+| obute | hardly any liveliness |
 
 ## Duration and meter
 
@@ -1921,21 +1959,43 @@
 | Word | English |
 |---|---|
 | mera | hope |
-| meri | surprise, astonishment |
+| emifo | surprise, astonishment |
 | mire | enchantment, charm |
 | miri | emotion |
-| mero | longing, missing someone |
+| erimo | longing, missing someone |
 | mere | worry |
 | meru | regret, remorse |
 | alimuri | thyme |
-| merori | rosemary |
+| erimori | rosemary |
 | urimahi | lament |
-| merevi | to worry |
-| merivi | to surprise |
+| emifovi | to surprise |
 | mirevi | to enchant, to impress |
-| apizuri | passion fruit |
+| opizori | passion fruit |
 | meruvi | to regret |
 | urimari | willow |
+| eramo | extreme longing |
+| eremo | a lot of longing |
+| eromo | a little longing |
+| erumo | hardly any longing |
+| omine | inspiration from someone else |
+| omane | extreme inspiration |
+| omene | a lot of inspiration |
+| omone | a little inspiration |
+| omune | hardly any inspiration |
+| olime | security in love, trust in love |
+| olame | extreme security in love |
+| oleme | a lot of security in love |
+| olome | a little security in love |
+| olume | hardly any security in love |
+| emafo | extreme surprise |
+| emefo | a lot of surprise |
+| emofo | a little surprise |
+| emufo | hardly any surprise |
+| ofime | predictability, no surprise |
+| ofame | extreme predictability |
+| ofeme | a lot of predictability |
+| ofome | a little predictability |
+| ofume | hardly any predictability |
 
 ## Existence
 
@@ -1969,7 +2029,7 @@
 | tuna unu | midnight |
 | bisisa pa dire | tree bark |
 | afimu bre kohu | beautiful name |
-| uxida vela | broken string |
+| oxido vela | broken string |
 | tudo preli | frost flower |
 | afimu bra | soft to the touch |
 | zo dasi | low wall |
@@ -2022,13 +2082,9 @@
 | pa deba | national |
 | pa mabe | social |
 | pa biti | human |
-| kre mega | hungry |
-| kre mege | thirsty |
-| pa diri | natural |
+| kre epibo | hungry |
+| kre esibo | thirsty |
 | pa maba | popular, of the people |
-| kre meva | responsible |
-| pa lava | professional |
-| pe meva | irresponsible |
 | kre mava | powerful |
 | pe mava | powerless, defenseless |
 | pi ahiru | actually |
@@ -2109,7 +2165,7 @@
 | huri pa himi | court confidentiality |
 | ova ibi | self-defense |
 | nope pa boti | alimony, child support |
-| asivu kano | open source |
+| osivo kano | open source |
 | kera pa kona | operating system |
 | dru hera | virtual reality |
 | hoki pa kaki | programming language |
@@ -2129,7 +2185,7 @@
 | kusi pa nati | trading journal |
 | kane pa nati | trading bot, expert advisor |
 | nuso nema | currency pair |
-| vuri pu aginu | risk-reward ratio |
+| vuri pu ogino | risk-reward ratio |
 | afahu nobe | base interest rate |
 | ilgo nati | revenge trade |
 | gihi sisi | musical staff |
@@ -2171,8 +2227,8 @@
 | me goli | forced move |
 | dali gimi | middlegame |
 | ita gimi | endgame |
-| ahilu pa tra Sisilia | Sicilian Defense |
-| ahilu pa tra Franisa | French Defense |
+| ohilo pa tra Sisilia | Sicilian Defense |
+| ohilo pa tra Franisa | French Defense |
 | tise pa tra Italia | Italian Game |
 | tise pa tra Esipana | Spanish Opening, Ruy López |
 | beta gelo | Queen's Gambit |
@@ -2182,7 +2238,6 @@
 | xe beta | queenside |
 | gu pali | to thaw |
 | hu bimu | inequality |
-| ilo gle | to please |
 | egi agi | to restart |
 | egi ovu | to rebuild |
 | egi bri | to see again |
@@ -2195,32 +2250,28 @@
 | egi ukri | to resume |
 | eda epo | to travel through |
 | gi odo | to show up |
-| ilo alitu | to satisfy |
-| ilo afitu | to renew |
-| ilo uriga | to tire (someone) |
 | ve huri | secret (adjective) |
 | hu ika | unforgettable |
 | ve mere | worried |
-| ve muri | hurt (emotionally) |
+| ve emiho | hurt (emotionally) |
 | ve meru | regretful |
-| ve meri | surprised |
-| ve mero | nostalgic, longing |
+| ve emifo | surprised |
+| ve erimo | nostalgic, longing |
 | ve mera | hopeful |
 | ve maga | in love, passionate |
-| ve mura | jealous |
-| ve mure | envious |
+| ve emilo | jealous |
+| ve enimo | envious |
 | ve miga | ambitious |
 | ve mige | interested |
 | ve masi | good-humored |
 | ve muro | disappointed, frustrated |
 | ve mesi | sensitive |
-| ve mosi | tense |
 | ve moso | anxious |
 | ve mizo | distressed |
 | ve mazo | impulsive |
 | ve lome | affectionate |
 | ve lope | compassionate |
-| ve tevu | relieved |
+| ve obire | relieved |
 | ve vuro | scared |
 | ve buko | stressed |
 | ve mavu | submissive |
@@ -2231,7 +2282,6 @@
 | ve mevu | careless |
 | pe mesi | insensitive |
 | emu amazu | needy |
-| ve koma | creative |
 | so ye | offside (soccer) |
 | prani dire | apple tree |
 | preni dire | orange tree |
@@ -2259,7 +2309,7 @@
 | ve give | productive |
 | ve sepu | toxic, poisonous |
 | ve heka | controversial |
-| ve bori | painful, sore |
+| ve eribo | painful, sore |
 | ve keri | strict |
 | upe disi | homeless |
 | irka novo | to borrow |
@@ -2686,7 +2736,7 @@
 | kopisa | scroll |
 | desuda | dungeon |
 | nemasa | treasure |
-| atixusi | loot |
+| otixosi | loot |
 | vomida | guild |
 | voriti | duel |
 | voreva | combo |
@@ -2869,12 +2919,16 @@
 |---|---|
 | tevo | truce |
 | tiva | opportunity |
-| tevu | relief |
+| obire | relief |
 | tive | change |
 | tivi | situation |
 | teve | challenge |
 | tivo | obstacle |
 | tivu | crisis |
+| obare | extreme relief |
+| obere | a lot of relief |
+| obore | a little relief |
+| obure | hardly any relief |
 
 ## Harmony
 
@@ -2956,8 +3010,8 @@
 | bero | medicine, remedy |
 | beru | vaccine |
 | bore | infection |
-| bori | pain |
-| borivi | to hurt, to ache |
+| eribo | pain |
+| eribovi | to hurt, to ache |
 | boro | fever |
 | boru | flu, cold |
 | bura | wound |
@@ -2971,7 +3025,11 @@
 | borevi | to infect |
 | baruvi | to faint |
 | berebi | patient |
-| uvirari | vulture |
+| ovirori | vulture |
+| erabo | extreme pain |
+| erebo | a lot of pain |
+| erobo | a little pain |
+| erubo | hardly any pain |
 
 ## Health equipment
 
@@ -3115,10 +3173,22 @@
 | Word | English |
 |---|---|
 | muru | loneliness |
-| muri | hurt (feeling) |
-| mura | jealousy |
-| mure | envy |
+| emiho | hurt (feeling) |
+| emilo | jealousy |
+| enimo | envy |
 | muro | disappointment |
+| emaho | extreme hurt |
+| emeho | a lot of hurt |
+| emoho | a little hurt |
+| emuho | hardly any hurt |
+| enamo | extreme envy |
+| enemo | a lot of envy |
+| enomo | a little envy |
+| enumo | hardly any envy |
+| emalo | extreme jealousy |
+| emelo | a lot of jealousy |
+| emolo | a little jealousy |
+| emulo | hardly any jealousy |
 
 ## Ideas
 
@@ -3143,12 +3213,21 @@
 | kore | choice |
 | kori | option |
 | koro | exception |
-| kura | mystery |
+| eriko | mystery |
 | kure | enigma, riddle |
 | kuri | myth, legend |
 | kuro | trick |
 | karivi | to justify |
-| kurahi | unknown (in math) |
+| erikohi | unknown (in math) |
+| erako | extreme mystery |
+| ereko | a lot of mystery |
+| eroko | a little mystery |
+| eruko | hardly any mystery |
+| okire | obviousness, no mystery |
+| okare | extreme obviousness |
+| okere | a lot of obviousness |
+| okore | a little obviousness |
+| okure | hardly any obviousness |
 
 ## Image
 
@@ -4036,7 +4115,7 @@
 | komu | dream |
 | kume | illusion |
 | kumi | unconscious |
-| kumu | sleep, sleepiness |
+| etibo | sleep, sleepiness |
 | ogivi | patience |
 | imivi | decision |
 | akihi | memory |
@@ -4049,6 +4128,10 @@
 | koma | creativity |
 | kome | fantasy |
 | kimuvi | to reflect, to ponder |
+| etabo | extreme sleepiness |
+| etebo | a lot of sleepiness |
+| etobo | a little sleepiness |
+| etubo | hardly any sleepiness |
 
 ## Motion of heavenly bodies
 
@@ -4435,7 +4518,6 @@
 | uxiba | drunk, drunkenness |
 | uxoba | a little drunk, tipsy, dizzy |
 | uxuba | barely drunk |
-| bixi | state of the senses |
 | abadu | extremely young |
 | abedu | very young |
 | abidu | young |
@@ -4466,6 +4548,16 @@
 | uxira | suffering |
 | uxora | a little suffering |
 | uxura | barely suffering |
+| agazu | extremely agile |
+| agezu | very agile |
+| agizu | agile, agility |
+| agozu | a little agile |
+| aguzu | barely agile |
+| uzaga | extremely clumsy |
+| uzega | very clumsy |
+| uziga | clumsy |
+| uzoga | a little clumsy |
+| uzuga | barely clumsy |
 
 ## Opposites, emotion and manner
 
@@ -4641,7 +4733,6 @@
 | upila | unfaithful, betrayal, infidelity |
 | upola | a little unfaithful |
 | upula | barely unfaithful |
-| lipi | degree of loyalty |
 | abalu | extremely funny |
 | abelu | very funny |
 | abilu | funny, playful |
@@ -4696,7 +4787,6 @@
 | utita | childish, immaturity |
 | utota | a little childish |
 | ututa | barely childish |
-| titi | degree of maturity |
 | akatu | extremely curious |
 | aketu | very curious |
 | akitu | curious, curiosity |
@@ -4729,7 +4819,6 @@
 | ukiba | naive |
 | ukoba | a little naive |
 | ukuba | barely naive |
-| kibi | shrewdness, malice |
 | akayu | extremely attentive |
 | akeyu | very attentive |
 | akiyu | attentive |
@@ -4740,7 +4829,6 @@
 | uyika | distracted, distraction |
 | uyoka | a little distracted |
 | uyuka | barely distracted |
-| yiki | degree of attention |
 | alatu | extremely satisfied |
 | aletu | very satisfied |
 | alitu | satisfied, satisfaction, contentment |
@@ -4751,7 +4839,6 @@
 | utila | dissatisfied, dissatisfaction |
 | utola | a little dissatisfied |
 | utula | barely dissatisfied |
-| liti | degree of satisfaction |
 | aparu | extremely optimistic |
 | aperu | very optimistic |
 | apiru | optimistic, optimism |
@@ -4762,7 +4849,6 @@
 | uripa | pessimistic, pessimism |
 | uropa | a little pessimistic |
 | urupa | barely pessimistic |
-| piri | outlook on the future |
 | agayu | extremely proud |
 | ageyu | very proud |
 | agiyu | proud, pride |
@@ -4773,7 +4859,6 @@
 | uyiga | ashamed, shame, embarrassed |
 | uyoga | a little ashamed |
 | uyuga | barely ashamed |
-| yigi | self-regard |
 | afaru | extremely confident |
 | aferu | very confident |
 | afiru | confident, confidence, trust |
@@ -4784,7 +4869,6 @@
 | urifa | suspicious, distrust |
 | urofa | a little suspicious |
 | urufa | barely suspicious |
-| firi | degree of trust |
 | adagu | extremely grateful |
 | adegu | very grateful |
 | adigu | grateful, gratitude |
@@ -4795,7 +4879,6 @@
 | ugida | ungrateful, ingratitude |
 | ugoda | a little ungrateful |
 | uguda | barely ungrateful |
-| digi | degree of gratitude |
 | ahaxu | extremely honored |
 | ahexu | very honored |
 | ahixu | honored, honorable, honor |
@@ -4806,7 +4889,6 @@
 | uxiha | dishonored, dishonor |
 | uxoha | a little dishonored |
 | uxuha | barely dishonored |
-| hixi | degree of honor |
 | abahu | extremely virtuous |
 | abehu | very virtuous |
 | abihu | virtuous, virtue |
@@ -4857,6 +4939,86 @@
 | ulila | creepy, scary |
 | ulola | a little creepy |
 | ulula | barely creepy |
+| alaru | extremely sociable |
+| aleru | very sociable |
+| aliru | sociable, sociability |
+| aloru | a little sociable |
+| aluru | barely sociable |
+| urala | extremely solitary |
+| urela | very solitary |
+| urila | solitary, loner |
+| urola | a little solitary |
+| urula | barely solitary |
+| alavu | extremely affectionate |
+| alevu | very affectionate |
+| alivu | affectionate, tenderness |
+| alovu | a little affectionate |
+| aluvu | barely affectionate |
+| uvala | extremely cold |
+| uvela | very cold |
+| uvila | cold (person), aloof |
+| uvola | a little cold |
+| uvula | barely cold |
+| amaxu | extremely relaxed |
+| amexu | very relaxed |
+| amixu | relaxed, relaxation |
+| amoxu | a little relaxed |
+| amuxu | barely relaxed |
+| uxama | extremely tense |
+| uxema | very tense |
+| uxima | tense |
+| uxoma | a little tense |
+| uxuma | barely tense |
+| ahavu | extremely responsible |
+| ahevu | very responsible |
+| ahivu | responsible |
+| ahovu | a little responsible |
+| ahuvu | barely responsible |
+| uvaha | extremely irresponsible |
+| uveha | very irresponsible |
+| uviha | irresponsible, irresponsibility |
+| uvoha | a little irresponsible |
+| uvuha | barely irresponsible |
+| ahalu | extremely obedient |
+| ahelu | very obedient |
+| ahilu | obedient, obedience |
+| aholu | a little obedient |
+| ahulu | barely obedient |
+| ulaha | extremely disobedient |
+| uleha | very disobedient |
+| uliha | disobedient, disobedience |
+| uloha | a little disobedient |
+| uluha | barely disobedient |
+| alazu | extremely delicate |
+| alezu | very delicate |
+| alizu | delicate, delicacy |
+| alozu | a little delicate |
+| aluzu | barely delicate |
+| uzala | extremely brutish |
+| uzela | very brutish |
+| uzila | brutish, roughness |
+| uzola | a little brutish |
+| uzula | barely brutish |
+| ataxu | extremely patient |
+| atexu | very patient |
+| atixu | patient (not in a hurry) |
+| atoxu | a little patient |
+| atuxu | barely patient |
+| uxata | extremely impatient |
+| uxeta | very impatient |
+| uxita | impatient, impatience |
+| uxota | a little impatient |
+| uxuta | barely impatient |
+| ezilo | disenchanted |
+| ezalo | extremely disenchanted |
+| ezelo | very disenchanted |
+| ezolo | a little disenchanted |
+| ezulo | barely disenchanted |
+| olize | enchanted |
+| olaze | extremely enchanted |
+| oleze | very enchanted |
+| oloze | a little enchanted |
+| oluze | barely enchanted |
 
 ## Opposites, form and matter
 
@@ -4992,7 +5154,6 @@
 | usipa | thin (not thick), fine |
 | usopa | a little thin (not thick) |
 | usupa | barely thin (not thick) |
-| pisi | thickness |
 | ahasu | extremely sturdy |
 | ahesu | very sturdy |
 | ahisu | sturdy, firm |
@@ -5003,7 +5164,6 @@
 | usiha | fragile, fragility |
 | usoha | a little fragile |
 | usuha | barely fragile |
-| hisi | degree of resistance |
 | avaxu | extremely sharp (blade) |
 | avexu | very sharp (blade) |
 | avixu | sharp (blade) |
@@ -5025,7 +5185,6 @@
 | uzixa | opaque |
 | uzoxa | a little opaque |
 | uzuxa | barely opaque |
-| zixi | degree of transparency |
 | adayu | extremely stable |
 | adeyu | very stable |
 | adiyu | stable |
@@ -5036,7 +5195,46 @@
 | uyida | unstable |
 | uyoda | a little unstable |
 | uyuda | barely unstable |
-| diyi | stability |
+| apatu | extremely fresh |
+| apetu | very fresh |
+| apitu | fresh, freshness |
+| apotu | a little fresh |
+| aputu | barely fresh |
+| utapa | extremely spoiled |
+| utepa | very spoiled |
+| utipa | spoiled, rotten |
+| utopa | a little spoiled |
+| utupa | barely spoiled |
+| apazu | extremely pure |
+| apezu | very pure |
+| apizu | pure, purity |
+| apozu | a little pure |
+| apuzu | barely pure |
+| uzapa | extremely impure |
+| uzepa | very impure |
+| uzipa | impure, impurity |
+| uzopa | a little impure |
+| uzupa | barely impure |
+| adanu | extremely dense |
+| adenu | very dense |
+| adinu | dense, density |
+| adonu | a little dense |
+| adunu | barely dense |
+| unada | extremely sparse |
+| uneda | very sparse |
+| unida | sparse, thin (hair, soup) |
+| unoda | a little sparse |
+| unuda | barely sparse |
+| asavu | extremely shiny |
+| asevu | very shiny |
+| asivu | shiny, shine |
+| asovu | a little shiny |
+| asuvu | barely shiny |
+| uvasa | extremely matte |
+| uvesa | very matte |
+| uvisa | matte, dull (surface) |
+| uvosa | a little matte |
+| uvusa | barely matte |
 
 ## Opposites, possession and time
 
@@ -5122,7 +5320,6 @@
 | uxifa | irregular |
 | uxofa | a little irregular |
 | uxufa | barely irregular |
-| fixi | regularity |
 | adafu | extremely available |
 | adefu | very available |
 | adifu | available |
@@ -5133,7 +5330,6 @@
 | ufida | unavailable |
 | ufoda | a little unavailable |
 | ufuda | barely unavailable |
-| fidi | availability |
 | atayu | extremely modern |
 | ateyu | very modern |
 | atiyu | modern |
@@ -5144,7 +5340,6 @@
 | uyita | old-fashioned |
 | uyota | a little old-fashioned |
 | uyuta | barely old-fashioned |
-| tiyi | degree of up-to-dateness |
 | agapu | extremely successful |
 | agepu | very successful |
 | agipu | successful, success |
@@ -5155,7 +5350,6 @@
 | upiga | unsuccessful, failure |
 | upoga | a little unsuccessful |
 | upuga | barely unsuccessful |
-| pigi | degree of success |
 | agatu | extremely lucky |
 | agetu | very lucky |
 | agitu | lucky, luck |
@@ -5166,7 +5360,6 @@
 | utiga | unlucky, bad luck |
 | utoga | a little unlucky |
 | utuga | barely unlucky |
-| tigi | degree of luck |
 | apaxu | extremely advantageous |
 | apexu | very advantageous |
 | apixu | advantageous, advantage |
@@ -5188,7 +5381,6 @@
 | uziba | scarce, scarcity |
 | uzoba | a little scarce |
 | uzuba | barely scarce |
-| zibi | degree of plenty |
 
 ## Opposites, senses
 
@@ -5274,35 +5466,62 @@
 | uyima | unpleasant, displeasure |
 | uyoma | a little unpleasant |
 | uyuma | barely unpleasant |
-| miyi | agreeableness |
+| aravu | extremely awake |
+| arevu | very awake |
+| arivu | awake |
+| arovu | a little awake |
+| aruvu | barely awake |
+| uvara | extremely sleepy |
+| uvera | very sleepy |
+| uvira | sleepy, drowsiness |
+| uvora | a little sleepy |
+| uvura | barely sleepy |
+| adahu | extremely tasty |
+| adehu | very tasty |
+| adihu | tasty, flavorful |
+| adohu | a little tasty |
+| aduhu | barely tasty |
+| uhada | extremely bland |
+| uheda | very bland |
+| uhida | bland, tasteless |
+| uhoda | a little bland |
+| uhuda | barely bland |
+| asayu | extremely sharp |
+| aseyu | very sharp |
+| asiyu | sharp (image), clarity |
+| asoyu | a little sharp |
+| asuyu | barely sharp |
+| uyasa | extremely blurry |
+| uyesa | very blurry |
+| uyisa | blurry, smudged |
+| uyosa | a little blurry |
+| uyusa | barely blurry |
 
 ## Opposites, things and events
 
 | Word | English |
 |---|---|
-| apizu | peace |
-| uzipa | war |
-| pizi | coexistence between peoples |
-| atixu | victory |
-| uxita | defeat |
-| tixi | outcome of a contest |
-| apitu | agreement |
-| utipa | conflict |
+| opizo | peace |
+| ozipo | war |
+| otixo | victory |
+| oxito | defeat |
+| opito | agreement |
+| otipo | conflict |
 | piti | negotiation |
-| akixu | solution |
-| uxika | problem |
+| okixo | solution |
+| oxiko | problem |
 | xiki | issue, question |
-| aginu | profit |
-| uniga | loss (financial) |
+| ogino | profit |
+| onigo | loss (financial) |
 | nigi | balance of accounts |
-| alixu | blessing |
-| uxila | curse |
+| olixo | blessing |
+| oxilo | curse |
 | lixi | word that falls upon someone |
-| adizu | paradise, heaven |
-| uzida | hell |
+| odizo | paradise, heaven |
+| ozido | hell |
 | dizi | destiny of the soul |
-| ahilu | defense |
-| uliha | accusation |
+| ohilo | defense |
+| oliho | accusation |
 
 ## Opposites, value and judgment
 
@@ -5478,7 +5697,6 @@
 | ugifa | unsuitable, inappropriate |
 | ugofa | a little unsuitable, insufficient |
 | ugufa | barely unsuitable |
-| figi | suitability |
 | afavu | extremely favorable |
 | afevu | very favorable |
 | afivu | favorable |
@@ -5489,7 +5707,6 @@
 | uvifa | unfavorable |
 | uvofa | a little unfavorable |
 | uvufa | barely unfavorable |
-| fivi | stance on something |
 | amapu | extremely mandatory |
 | amepu | very mandatory, required by rule |
 | amipu | mandatory |
@@ -5500,7 +5717,6 @@
 | upima | optional |
 | upoma | a little optional |
 | upuma | barely optional |
-| mipi | degree of strictness |
 | azazu | extremely superior |
 | azezu | very superior |
 | azizu | superior |
@@ -5511,7 +5727,6 @@
 | uziza | inferior |
 | uzoza | a little inferior |
 | uzuza | barely inferior |
-| zizi | position on the scale |
 | afazu | extremely main |
 | afezu | very main |
 | afizu | main, principal |
@@ -5522,7 +5737,6 @@
 | uzifa | secondary |
 | uzofa | a little secondary |
 | uzufa | barely secondary |
-| fizi | degree of priority |
 | afafu | extremely general |
 | afefu | very general |
 | afifu | general |
@@ -5544,7 +5758,6 @@
 | uniha | unnecessary |
 | unoha | a little unnecessary |
 | unuha | barely unnecessary |
-| hini | degree of necessity |
 | ahayu | extremely impartial |
 | aheyu | very impartial |
 | ahiyu | impartial, neutral |
@@ -5566,7 +5779,6 @@
 | uyixa | indirect |
 | uyoxa | a little indirect |
 | uyuxa | barely indirect |
-| xiyi | kind of path |
 | apayu | extremely special, extraordinary |
 | apeyu | very special, remarkable |
 | apiyu | special |
@@ -5577,7 +5789,6 @@
 | uyipa | ordinary, banal |
 | uyopa | a little ordinary |
 | uyupa | barely ordinary |
-| piyi | prominence |
 | ahazu | extremely certain |
 | ahezu | very certain, conviction |
 | ahizu | certain, sure, certainty |
@@ -5588,7 +5799,6 @@
 | uziha | unsure, doubt |
 | uzoha | a little unsure, suspicion |
 | uzuha | barely unsure |
-| zihi | degree of certainty |
 | ayazu | extremely refined, sophisticated, elegant |
 | ayezu | very refined |
 | ayizu | refined |
@@ -5599,59 +5809,163 @@
 | uziya | crude, rough |
 | uzoya | a little crude |
 | uzuya | barely crude |
-| yizi | degree of refinement |
+| akavu | extremely experienced |
+| akevu | very experienced |
+| akivu | experienced, experience |
+| akovu | a little experienced |
+| akuvu | barely experienced |
+| uvaka | extremely inexperienced |
+| uveka | very inexperienced |
+| uvika | inexperienced, inexperience |
+| uvoka | a little inexperienced |
+| uvuka | barely inexperienced |
+| akaxu | extremely precise |
+| akexu | very precise |
+| akixu | precise, precision |
+| akoxu | a little precise |
+| akuxu | barely precise |
+| uxaka | extremely imprecise |
+| uxeka | very imprecise |
+| uxika | imprecise, imprecision |
+| uxoka | a little imprecise |
+| uxuka | barely imprecise |
+| avayu | extremely efficient |
+| aveyu | very efficient |
+| aviyu | efficient, efficiency |
+| avoyu | a little efficient |
+| avuyu | barely efficient |
+| uyava | extremely inefficient |
+| uyeva | very inefficient |
+| uyiva | inefficient, inefficiency |
+| uyova | a little inefficient |
+| uyuva | barely inefficient |
+| afanu | extremely balanced |
+| afenu | very balanced |
+| afinu | balanced |
+| afonu | a little balanced |
+| afunu | barely balanced |
+| unafa | extremely unbalanced |
+| unefa | very unbalanced |
+| unifa | unbalanced, imbalance |
+| unofa | a little unbalanced |
+| unufa | barely unbalanced |
+| adaxu | extremely natural |
+| adexu | very natural |
+| adixu | natural, naturalness |
+| adoxu | a little natural |
+| aduxu | barely natural |
+| uxada | extremely artificial |
+| uxeda | very artificial |
+| uxida | artificial, artificiality |
+| uxoda | a little artificial |
+| uxuda | barely artificial |
+| aganu | extremely creative |
+| agenu | very creative |
+| aginu | creative, inventiveness |
+| agonu | a little creative |
+| agunu | barely creative |
+| unaga | extremely repetitive |
+| unega | very repetitive |
+| uniga | repetitive |
+| unoga | a little repetitive |
+| unuga | barely repetitive |
+| afayu | extremely discreet |
+| afeyu | very discreet |
+| afiyu | discreet, discretion |
+| afoyu | a little discreet |
+| afuyu | barely discreet |
+| uyafa | extremely flashy |
+| uyefa | very flashy |
+| uyifa | flashy, eye-catching |
+| uyofa | a little flashy |
+| uyufa | barely flashy |
+| avazu | extremely professional |
+| avezu | very professional |
+| avizu | professional, professionalism |
+| avozu | a little professional |
+| avuzu | barely professional |
+| uzava | extremely amateur |
+| uzeva | very amateur |
+| uziva | amateur, amateurish |
+| uzova | a little amateur |
+| uzuva | barely amateur |
+| alaxu | extremely well-groomed |
+| alexu | very well-groomed |
+| alixu | well-groomed, neat |
+| aloxu | a little well-groomed |
+| aluxu | barely well-groomed |
+| uxala | extremely slovenly |
+| uxela | very slovenly |
+| uxila | slovenly, sloppy |
+| uxola | a little slovenly |
+| uxula | barely slovenly |
+| adazu | extremely permissive |
+| adezu | very permissive |
+| adizu | permissive, permissiveness |
+| adozu | a little permissive |
+| aduzu | barely permissive |
+| uzada | extremely strict |
+| uzeda | very strict |
+| uzida | strict, rigor |
+| uzoda | a little strict |
+| uzuda | barely strict |
+| adapu | extremely accessible |
+| adepu | very accessible |
+| adipu | accessible, accessibility |
+| adopu | a little accessible |
+| adupu | barely accessible |
+| upada | extremely inaccessible |
+| upeda | very inaccessible |
+| upida | inaccessible |
+| upoda | a little inaccessible |
+| upuda | barely inaccessible |
 
 ## Opposites, without degree
 
 | Word | English |
 |---|---|
-| arivu | alive |
-| uvira | dead, death |
-| ahivu | innocent, innocence |
-| uviha | guilty, guilt, fault |
-| adipu | public |
-| upida | private |
-| asiyu | external, outer, exterior, the outside |
-| uyisa | internal, inner, interior, the inside |
-| asivu | open |
-| uvisa | closed |
-| akivu | on (switched on) |
-| uvika | off (switched off) |
-| alivu | free, freedom |
-| uvila | trapped, imprisoned, stuck |
-| livi | state of freedom |
-| adihu | present (in a place), presence |
-| uhida | absent, absence |
-| agizu | positive |
-| uziga | negative |
-| afinu | even (number) |
-| unifa | odd (number) |
-| aliru | fertile, fertility |
-| urila | sterile, sterility |
-| alizu | sacred |
-| uzila | profane |
+| orivo | alive |
+| oviro | dead, death |
+| ohivo | innocent, innocence |
+| oviho | guilty, guilt, fault |
+| odipo | public |
+| opido | private |
+| osiyo | external, outer, exterior, the outside |
+| oyiso | internal, inner, interior, the inside |
+| osivo | open |
+| oviso | closed |
+| okivo | on (switched on) |
+| oviko | off (switched off) |
+| olivo | free, freedom |
+| ovilo | trapped, imprisoned, stuck |
+| odiho | present (in a place), presence |
+| ohido | absent, absence |
+| ogizo | positive |
+| ozigo | negative |
+| ofino | even (number) |
+| onifo | odd (number) |
+| oliro | fertile, fertility |
+| orilo | sterile, sterility |
+| olizo | sacred |
+| ozilo | profane |
 | atezu | the day after tomorrow |
 | atizu | tomorrow |
 | uzeta | the day before yesterday |
 | uzita | yesterday |
 | tizi | today |
-| aviyu | active |
-| uyiva | passive |
-| viyi | way of acting |
-| amixu | voluntary |
-| uxima | forced |
-| mixi | own will |
-| afiyu | absolute |
-| uyifa | relative (not absolute) |
+| oviyo | active |
+| oyivo | passive |
+| omixo | voluntary |
+| oximo | forced |
+| ofiyo | absolute |
+| oyifo | relative (not absolute) |
 | fiyi | reference |
-| avizu | automatic |
-| uziva | manual (by hand) |
-| vizi | mode of operation |
-| adixu | whole, intact |
-| uxida | broken |
-| xidi | state of repair |
-| adinu | complete, ready |
-| unida | incomplete, partial |
+| ovizo | automatic |
+| ozivo | manual (by hand) |
+| odixo | whole, intact |
+| oxido | broken |
+| odino | complete, ready |
+| onido | incomplete, partial |
 | dini | completeness |
 
 ## Order
@@ -8338,3 +8652,820 @@
 | kahedi | bookshelf |
 | ikoki | ikoki, the name of the language, to read and write |
 | kuhohi | pronunciation |
+
+## Making it so
+
+| Word | English |
+|---|---|
+| abada | to rejuvenate to the extreme |
+| abeda | to rejuvenate a lot |
+| abida | to rejuvenate |
+| aboda | to rejuvenate a little |
+| abuda | to rejuvenate the bare minimum |
+| adaba | to age to the extreme |
+| adeba | to age a lot |
+| adiba | to age, to grow old |
+| adoba | to age a little |
+| aduba | to age the bare minimum |
+| abafa | to gain weight to the extreme |
+| abefa | to gain weight a lot |
+| abifa | to gain weight, to fatten |
+| abofa | to gain weight a little |
+| abufa | to gain weight the bare minimum |
+| afaba | to lose weight to the extreme |
+| afeba | to lose weight a lot |
+| afiba | to make thin |
+| afoba | to lose weight a little |
+| afuba | to lose weight the bare minimum |
+| abaga | to reassure to the extreme |
+| abega | to reassure a lot |
+| abiga | to reassure |
+| aboga | to reassure a little |
+| abuga | to reassure the bare minimum |
+| agaba | to enrage to the extreme |
+| ageba | to enrage a lot |
+| agiba | to enrage |
+| agoba | to enrage a little |
+| aguba | to enrage the bare minimum |
+| abala | to amuse to the extreme |
+| abela | to amuse a lot |
+| abila | to amuse, to entertain |
+| abola | to amuse a little |
+| abula | to amuse the bare minimum |
+| abara | to heal to the extreme |
+| abera | to heal a lot |
+| abira | to make healthy |
+| abora | to heal a little |
+| abura | to heal the bare minimum |
+| araba | to fall ill to the extreme |
+| areba | to fall ill a lot |
+| ariba | to make ill |
+| aroba | to fall ill a little |
+| aruba | to fall ill the bare minimum |
+| abasa | to brighten to the extreme |
+| abesa | to brighten a lot |
+| abisa | to brighten, to lighten |
+| abosa | to brighten a little |
+| abusa | to brighten the bare minimum |
+| asaba | to darken to the extreme |
+| aseba | to darken a lot |
+| asiba | to darken |
+| asoba | to darken a little |
+| asuba | to darken the bare minimum |
+| abava | to rush to the extreme |
+| abeva | to rush a lot |
+| abiva | to rush, to hurry up |
+| abova | to rush a little |
+| abuva | to rush the bare minimum |
+| avaba | to slow down to the extreme |
+| aveba | to slow down a lot |
+| aviba | to slow down, to hold back |
+| avoba | to slow down a little |
+| avuba | to slow down the bare minimum |
+| axaba | to intoxicate to the extreme |
+| axeba | to intoxicate a lot |
+| axiba | to intoxicate |
+| axoba | to intoxicate a little |
+| axuba | to intoxicate the bare minimum |
+| adafa | to make available to the extreme |
+| adefa | to make available a lot |
+| adifa | to make available |
+| adofa | to make available a little |
+| adufa | to make available the bare minimum |
+| adaka | to bring up to the extreme |
+| adeka | to bring up a lot |
+| adika | to bring up, to educate |
+| adoka | to bring up a little |
+| aduka | to bring up the bare minimum |
+| adala | to bring closer to the extreme |
+| adela | to bring closer a lot |
+| adila | to put close |
+| adola | to bring closer a little |
+| adula | to bring closer the bare minimum |
+| alada | to move away to the extreme |
+| aleda | to move away a lot |
+| alida | to put far away |
+| aloda | to move away a little |
+| aluda | to move away the bare minimum |
+| adama | to make comfortable to the extreme |
+| adema | to make comfortable a lot |
+| adima | to make comfortable |
+| adoma | to make comfortable a little |
+| aduma | to make comfortable the bare minimum |
+| amada | to bother to the extreme |
+| ameda | to bother a lot |
+| amida | to make uncomfortable |
+| amoda | to bother a little |
+| amuda | to bother the bare minimum |
+| adara | to enable to the extreme |
+| adera | to enable a lot |
+| adira | to enable, to train |
+| adora | to enable a little |
+| adura | to enable the bare minimum |
+| arada | to disable to the extreme |
+| areda | to disable a lot |
+| arida | to disable, to incapacitate |
+| aroda | to disable a little |
+| aruda | to disable the bare minimum |
+| adasa | to clean to the extreme |
+| adesa | to clean a lot |
+| adisa | to make clean |
+| adosa | to clean a little |
+| adusa | to clean the bare minimum |
+| asada | to dirty to the extreme |
+| aseda | to dirty a lot |
+| asida | to make dirty |
+| asoda | to dirty a little |
+| asuda | to dirty the bare minimum |
+| adata | to heat to the extreme |
+| adeta | to heat a lot |
+| adita | to make hot |
+| adota | to heat a little |
+| aduta | to heat the bare minimum |
+| atada | to cool to the extreme |
+| ateda | to cool a lot |
+| atida | to make cold |
+| atoda | to cool a little |
+| atuda | to cool the bare minimum |
+| adava | to control to the extreme |
+| adeva | to control a lot |
+| adiva | to bring under control |
+| adova | to control a little |
+| aduva | to control the bare minimum |
+| avada | to throw out of control to the extreme |
+| aveda | to throw out of control a lot |
+| avida | to throw out of control |
+| avoda | to throw out of control a little |
+| avuda | to throw out of control the bare minimum |
+| adaya | to stabilize to the extreme |
+| adeya | to stabilize a lot |
+| adiya | to stabilize |
+| adoya | to stabilize a little |
+| aduya | to stabilize the bare minimum |
+| ayada | to destabilize to the extreme |
+| ayeda | to destabilize a lot |
+| ayida | to destabilize |
+| ayoda | to destabilize a little |
+| ayuda | to destabilize the bare minimum |
+| afaga | to make suitable to the extreme |
+| afega | to make suitable a lot |
+| afiga | to make suitable |
+| afoga | to make suitable a little |
+| afuga | to make suitable the bare minimum |
+| afaka | to popularize to the extreme |
+| afeka | to popularize a lot |
+| afika | to popularize |
+| afoka | to popularize a little |
+| afuka | to popularize the bare minimum |
+| afala | to equalize to the extreme |
+| afela | to equalize a lot |
+| afila | to equalize, to make equal |
+| afola | to equalize a little |
+| afula | to equalize the bare minimum |
+| alafa | to differentiate to the extreme |
+| alefa | to differentiate a lot |
+| alifa | to differentiate |
+| alofa | to differentiate a little |
+| alufa | to differentiate the bare minimum |
+| afama | to improve to the extreme |
+| afema | to improve a lot |
+| afima | to make good |
+| afoma | to improve a little |
+| afuma | to improve the bare minimum |
+| amafa | to worsen to the extreme |
+| amefa | to worsen a lot |
+| amifa | to make bad |
+| amofa | to worsen a little |
+| amufa | to worsen the bare minimum |
+| afasa | to straighten to the extreme |
+| afesa | to straighten a lot |
+| afisa | to straighten |
+| afosa | to straighten a little |
+| afusa | to straighten the bare minimum |
+| asafa | to bend out of shape to the extreme |
+| asefa | to bend out of shape a lot |
+| asifa | to bend out of shape |
+| asofa | to bend out of shape a little |
+| asufa | to bend out of shape the bare minimum |
+| afata | to renew to the extreme |
+| afeta | to renew a lot |
+| afita | to renew |
+| afota | to renew a little |
+| afuta | to renew the bare minimum |
+| atafa | to make old to the extreme |
+| atefa | to make old a lot |
+| atifa | to make old, to wear with age |
+| atofa | to make old a little |
+| atufa | to make old the bare minimum |
+| afava | to favor to the extreme |
+| afeva | to favor a lot |
+| afiva | to favor |
+| afova | to favor a little |
+| afuva | to favor the bare minimum |
+| avafa | to put at a disadvantage to the extreme |
+| avefa | to put at a disadvantage a lot |
+| avifa | to put at a disadvantage |
+| avofa | to put at a disadvantage a little |
+| avufa | to put at a disadvantage the bare minimum |
+| afaxa | to regularize to the extreme |
+| afexa | to regularize a lot |
+| afixa | to regularize |
+| afoxa | to regularize a little |
+| afuxa | to regularize the bare minimum |
+| ahaga | to wrong to the extreme |
+| ahega | to wrong a lot |
+| ahiga | to wrong |
+| ahoga | to wrong a little |
+| ahuga | to wrong the bare minimum |
+| agaka | to spark interest to the extreme |
+| ageka | to spark interest a lot |
+| agika | to spark interest |
+| agoka | to spark interest a little |
+| aguka | to spark interest the bare minimum |
+| akaga | to bore to the extreme |
+| akega | to bore a lot |
+| akiga | to bore, to annoy |
+| akoga | to bore a little |
+| akuga | to bore the bare minimum |
+| agala | to excite to the extreme |
+| agela | to excite a lot |
+| agila | to excite, to enthuse |
+| agola | to excite a little |
+| agula | to excite the bare minimum |
+| alaga | to bore to the extreme |
+| alega | to bore a lot |
+| aliga | to bore |
+| aloga | to bore a little |
+| aluga | to bore the bare minimum |
+| araga | to tire to the extreme |
+| arega | to tire a lot |
+| ariga | to tire |
+| aroga | to tire a little |
+| aruga | to tire the bare minimum |
+| agasa | to strengthen to the extreme |
+| agesa | to strengthen a lot |
+| agisa | to make strong |
+| agosa | to strengthen a little |
+| agusa | to strengthen the bare minimum |
+| asaga | to weaken to the extreme |
+| asega | to weaken a lot |
+| asiga | to make weak |
+| asoga | to weaken a little |
+| asuga | to weaken the bare minimum |
+| agaxa | to intensify to the extreme |
+| agexa | to intensify a lot |
+| agixa | to make intense |
+| agoxa | to intensify a little |
+| aguxa | to intensify the bare minimum |
+| axaga | to soften to the extreme |
+| axega | to soften a lot |
+| axiga | to make gentle |
+| axoga | to soften a little |
+| axuga | to soften the bare minimum |
+| agaya | to make proud to the extreme |
+| ageya | to make proud a lot |
+| agiya | to make proud |
+| agoya | to make proud a little |
+| aguya | to make proud the bare minimum |
+| ayaga | to embarrass to the extreme |
+| ayega | to embarrass a lot |
+| ayiga | to embarrass |
+| ayoga | to embarrass a little |
+| ayuga | to embarrass the bare minimum |
+| akaha | to silence to the extreme |
+| akeha | to silence a lot |
+| akiha | to make silent |
+| akoha | to silence a little |
+| akuha | to silence the bare minimum |
+| araha | to forge to the extreme |
+| areha | to forge a lot |
+| ariha | to forge, to fake |
+| aroha | to forge a little |
+| aruha | to forge the bare minimum |
+| ahasa | to armor to the extreme |
+| ahesa | to armor a lot |
+| ahisa | to armor, to toughen |
+| ahosa | to armor a little |
+| ahusa | to armor the bare minimum |
+| asaha | to make fragile to the extreme |
+| aseha | to make fragile a lot |
+| asiha | to make fragile |
+| asoha | to make fragile a little |
+| asuha | to make fragile the bare minimum |
+| ataha | to postpone to the extreme |
+| ateha | to postpone a lot |
+| atiha | to put off |
+| atoha | to postpone a little |
+| atuha | to postpone the bare minimum |
+| ahaxa | to honor to the extreme |
+| ahexa | to honor a lot |
+| ahixa | to honor |
+| ahoxa | to honor a little |
+| ahuxa | to honor the bare minimum |
+| axaha | to dishonor to the extreme |
+| axeha | to dishonor a lot |
+| axiha | to dishonor |
+| axoha | to dishonor a little |
+| axuha | to dishonor the bare minimum |
+| ahaza | to convince to the extreme |
+| aheza | to convince a lot |
+| ahiza | to make certain |
+| ahoza | to convince a little |
+| ahuza | to convince the bare minimum |
+| akala | to organize to the extreme |
+| akela | to organize a lot |
+| akila | to make tidy |
+| akola | to organize a little |
+| akula | to organize the bare minimum |
+| alaka | to mess up to the extreme |
+| aleka | to mess up a lot |
+| alika | to make messy |
+| aloka | to mess up a little |
+| aluka | to mess up the bare minimum |
+| akana | to simplify to the extreme |
+| akena | to simplify a lot |
+| akina | to make simple |
+| akona | to simplify a little |
+| akuna | to simplify the bare minimum |
+| anaka | to complicate to the extreme |
+| aneka | to complicate a lot |
+| anika | to complicate |
+| anoka | to complicate a little |
+| anuka | to complicate the bare minimum |
+| akapa | to formalize to the extreme |
+| akepa | to formalize a lot |
+| akipa | to formalize |
+| akopa | to formalize a little |
+| akupa | to formalize the bare minimum |
+| akara | to beautify to the extreme |
+| akera | to beautify a lot |
+| akira | to beautify |
+| akora | to beautify a little |
+| akura | to beautify the bare minimum |
+| araka | to make ugly to the extreme |
+| areka | to make ugly a lot |
+| arika | to make ugly |
+| aroka | to make ugly a little |
+| aruka | to make ugly the bare minimum |
+| akaya | to alert to the extreme |
+| akeya | to alert a lot |
+| akiya | to make attentive |
+| akoya | to alert a little |
+| akuya | to alert the bare minimum |
+| ayaka | to distract to the extreme |
+| ayeka | to distract a lot |
+| ayika | to distract |
+| ayoka | to distract a little |
+| ayuka | to distract the bare minimum |
+| alama | to encourage to the extreme |
+| alema | to encourage a lot |
+| alima | to encourage, to embolden |
+| aloma | to encourage a little |
+| aluma | to encourage the bare minimum |
+| amala | to frighten to the extreme |
+| amela | to frighten a lot |
+| amila | to frighten, to scare off |
+| amola | to frighten a little |
+| amula | to frighten the bare minimum |
+| alasa | to fill to the extreme |
+| alesa | to fill a lot |
+| alisa | to make full |
+| alosa | to fill a little |
+| alusa | to fill the bare minimum |
+| asala | to empty to the extreme |
+| asela | to empty a lot |
+| asila | to make empty |
+| asola | to empty a little |
+| asula | to empty the bare minimum |
+| alata | to satisfy to the extreme |
+| aleta | to satisfy a lot |
+| alita | to satisfy |
+| alota | to satisfy a little |
+| aluta | to satisfy the bare minimum |
+| atala | to frustrate to the extreme |
+| atela | to frustrate a lot |
+| atila | to leave unsatisfied |
+| atola | to frustrate a little |
+| atula | to frustrate the bare minimum |
+| alaya | to wet to the extreme |
+| aleya | to wet a lot |
+| aliya | to make wet |
+| aloya | to wet a little |
+| aluya | to wet the bare minimum |
+| ayala | to dry to the extreme |
+| ayela | to dry a lot |
+| ayila | to make dry |
+| ayola | to dry a little |
+| ayula | to dry the bare minimum |
+| amana | to make cheaper to the extreme |
+| amena | to make cheaper a lot |
+| amina | to make cheaper |
+| amona | to make cheaper a little |
+| amuna | to make cheaper the bare minimum |
+| anama | to raise the price of to the extreme |
+| anema | to raise the price of a lot |
+| anima | to raise the price of |
+| anoma | to raise the price of a little |
+| anuma | to raise the price of the bare minimum |
+| amapa | to force to the extreme |
+| amepa | to force a lot |
+| amipa | to make mandatory |
+| amopa | to force a little |
+| amupa | to force the bare minimum |
+| apama | to excuse from to the extreme |
+| apema | to excuse from a lot |
+| apima | to make optional |
+| apoma | to excuse from a little |
+| apuma | to excuse from the bare minimum |
+| amara | to cheer to the extreme |
+| amera | to cheer a lot |
+| amira | to make happy |
+| amora | to cheer a little |
+| amura | to cheer the bare minimum |
+| arama | to sadden to the extreme |
+| arema | to sadden a lot |
+| arima | to make sad |
+| aroma | to sadden a little |
+| aruma | to sadden the bare minimum |
+| amasa | to normalize to the extreme |
+| amesa | to normalize a lot |
+| amisa | to normalize |
+| amosa | to normalize a little |
+| amusa | to normalize the bare minimum |
+| amava | to make easier to the extreme |
+| ameva | to make easier a lot |
+| amiva | to make easier, to facilitate |
+| amova | to make easier a little |
+| amuva | to make easier the bare minimum |
+| avama | to make harder to the extreme |
+| avema | to make harder a lot |
+| avima | to make harder, to hinder |
+| avoma | to make harder a little |
+| avuma | to make harder the bare minimum |
+| amaya | to please to the extreme |
+| ameya | to please a lot |
+| amiya | to please |
+| amoya | to please a little |
+| amuya | to please the bare minimum |
+| ayama | to displease to the extreme |
+| ayema | to displease a lot |
+| ayima | to displease, to upset |
+| ayoma | to displease a little |
+| ayuma | to displease the bare minimum |
+| anapa | to enrich to the extreme |
+| anepa | to enrich a lot |
+| anipa | to enrich, to get rich |
+| anopa | to enrich a little |
+| anupa | to enrich the bare minimum |
+| apana | to impoverish to the extreme |
+| apena | to impoverish a lot |
+| apina | to impoverish |
+| apona | to impoverish a little |
+| apuna | to impoverish the bare minimum |
+| anasa | to increase to the extreme |
+| anesa | to increase a lot |
+| anisa | to make big |
+| anosa | to increase a little |
+| anusa | to increase the bare minimum |
+| asana | to reduce to the extreme |
+| asena | to reduce a lot |
+| asina | to make small |
+| asona | to reduce a little |
+| asuna | to reduce the bare minimum |
+| atana | to bring forward to the extreme |
+| atena | to bring forward a lot |
+| atina | to bring forward |
+| atona | to bring forward a little |
+| atuna | to bring forward the bare minimum |
+| anava | to smooth to the extreme |
+| aneva | to smooth a lot |
+| aniva | to make smooth |
+| anova | to smooth a little |
+| anuva | to smooth the bare minimum |
+| avana | to wrinkle to the extreme |
+| avena | to wrinkle a lot |
+| avina | to wrinkle, to roughen |
+| avona | to wrinkle a little |
+| avuna | to wrinkle the bare minimum |
+| anaxa | to widen to the extreme |
+| anexa | to widen a lot |
+| anixa | to make wide |
+| anoxa | to widen a little |
+| anuxa | to widen the bare minimum |
+| axana | to narrow to the extreme |
+| axena | to narrow a lot |
+| axina | to make narrow |
+| axona | to narrow a little |
+| axuna | to narrow the bare minimum |
+| anaya | to deepen to the extreme |
+| aneya | to deepen a lot |
+| aniya | to make deep |
+| anoya | to deepen a little |
+| anuya | to deepen the bare minimum |
+| anaza | to raise to the extreme |
+| aneza | to raise a lot |
+| aniza | to raise, to lift up |
+| anoza | to raise a little |
+| anuza | to raise the bare minimum |
+| azana | to lower to the extreme |
+| azena | to lower a lot |
+| azina | to make low |
+| azona | to lower a little |
+| azuna | to lower the bare minimum |
+| apasa | to thicken to the extreme |
+| apesa | to thicken a lot |
+| apisa | to make thick |
+| aposa | to thicken a little |
+| apusa | to thicken the bare minimum |
+| asapa | to thin to the extreme |
+| asepa | to thin a lot |
+| asipa | to make thin and fine |
+| asopa | to thin a little |
+| asupa | to thin the bare minimum |
+| avapa | to render useless to the extreme |
+| avepa | to render useless a lot |
+| avipa | to render useless |
+| avopa | to render useless a little |
+| avupa | to render useless the bare minimum |
+| apaxa | to benefit to the extreme |
+| apexa | to benefit a lot |
+| apixa | to benefit |
+| apoxa | to benefit a little |
+| apuxa | to benefit the bare minimum |
+| axapa | to harm to the extreme |
+| axepa | to harm a lot |
+| axipa | to put in a worse position |
+| axopa | to harm a little |
+| axupa | to harm the bare minimum |
+| apaya | to highlight to the extreme |
+| apeya | to highlight a lot |
+| apiya | to make special |
+| apoya | to highlight a little |
+| apuya | to highlight the bare minimum |
+| ayapa | to trivialize to the extreme |
+| ayepa | to trivialize a lot |
+| ayipa | to trivialize |
+| ayopa | to trivialize a little |
+| ayupa | to trivialize the bare minimum |
+| arasa | to harden to the extreme |
+| aresa | to harden a lot |
+| arisa | to make hard |
+| arosa | to harden a little |
+| arusa | to harden the bare minimum |
+| asara | to soften to the extreme |
+| asera | to soften a lot |
+| asira | to make soft |
+| asora | to soften a little |
+| asura | to soften the bare minimum |
+| arata | to tame to the extreme |
+| areta | to tame a lot |
+| arita | to tame |
+| arota | to tame a little |
+| aruta | to tame the bare minimum |
+| atara | to stir up to the extreme |
+| atera | to stir up a lot |
+| atira | to stir up, to provoke |
+| atora | to stir up a little |
+| atura | to stir up the bare minimum |
+| axara | to torment to the extreme |
+| axera | to torment a lot |
+| axira | to torment |
+| axora | to torment a little |
+| axura | to torment the bare minimum |
+| araya | to cook to the extreme |
+| areya | to cook a lot |
+| ariya | to cook through |
+| aroya | to cook a little |
+| aruya | to cook the bare minimum |
+| araza | to reveal to the extreme |
+| areza | to reveal a lot |
+| ariza | to reveal, to make visible |
+| aroza | to reveal a little |
+| aruza | to reveal the bare minimum |
+| azara | to conceal to the extreme |
+| azera | to conceal a lot |
+| azira | to conceal, to make invisible |
+| azora | to conceal a little |
+| azura | to conceal the bare minimum |
+| asata | to prolong to the extreme |
+| aseta | to prolong a lot |
+| asita | to prolong |
+| asota | to prolong a little |
+| asuta | to prolong the bare minimum |
+| asaxa | to lengthen to the extreme |
+| asexa | to lengthen a lot |
+| asixa | to lengthen |
+| asoxa | to lengthen a little |
+| asuxa | to lengthen the bare minimum |
+| axasa | to shorten to the extreme |
+| axesa | to shorten a lot |
+| axisa | to shorten |
+| axosa | to shorten a little |
+| axusa | to shorten the bare minimum |
+| asaza | to weigh down to the extreme |
+| aseza | to weigh down a lot |
+| asiza | to weigh down, to overload |
+| asoza | to weigh down a little |
+| asuza | to weigh down the bare minimum |
+| azasa | to lighten to the extreme |
+| azesa | to lighten a lot |
+| azisa | to lighten, to relieve |
+| azosa | to lighten a little |
+| azusa | to lighten the bare minimum |
+| atava | to protect to the extreme |
+| ateva | to protect a lot |
+| ativa | to make safe |
+| atova | to protect a little |
+| atuva | to protect the bare minimum |
+| avata | to endanger to the extreme |
+| aveta | to endanger a lot |
+| avita | to endanger |
+| avota | to endanger a little |
+| avuta | to endanger the bare minimum |
+| ataya | to modernize to the extreme |
+| ateya | to modernize a lot |
+| atiya | to modernize |
+| atoya | to modernize a little |
+| atuya | to modernize the bare minimum |
+| avaxa | to sharpen to the extreme |
+| avexa | to sharpen a lot |
+| avixa | to sharpen |
+| avoxa | to sharpen a little |
+| avuxa | to sharpen the bare minimum |
+| axava | to blunt to the extreme |
+| axeva | to blunt a lot |
+| axiva | to blunt, to dull |
+| axova | to blunt a little |
+| axuva | to blunt the bare minimum |
+| azaxa | to fog up to the extreme |
+| azexa | to fog up a lot |
+| azixa | to fog up, to blur |
+| azoxa | to fog up a little |
+| azuxa | to fog up the bare minimum |
+| ayaza | to refine to the extreme |
+| ayeza | to refine a lot |
+| ayiza | to refine |
+| ayoza | to refine a little |
+| ayuza | to refine the bare minimum |
+
+## Feeling about something
+
+| Word | English |
+|---|---|
+| egale | to like to the extreme |
+| egele | to like a lot |
+| egile | to be fond of |
+| egole | to like a little |
+| egule | to like the bare minimum |
+| elage | to dislike to the extreme |
+| elege | to dislike a lot |
+| elige | to not be fond of |
+| eloge | to dislike a little |
+| eluge | to dislike the bare minimum |
+| emaze | to hold dear to the extreme |
+| emeze | to hold dear a lot |
+| emize | to hold dear |
+| emoze | to hold dear a little |
+| emuze | to hold dear the bare minimum |
+| ezame | to detest to the extreme |
+| ezeme | to detest a lot |
+| ezime | to detest |
+| ezome | to detest a little |
+| ezume | to detest the bare minimum |
+| emaye | to be pleased to the extreme |
+| emeye | to be pleased a lot |
+| emiye | to be pleased |
+| emoye | to be pleased a little |
+| emuye | to be pleased the bare minimum |
+| eyame | to get irritated to the extreme |
+| eyeme | to get irritated a lot |
+| eyime | to get irritated |
+| eyome | to get irritated a little |
+| eyume | to get irritated the bare minimum |
+| ebage | to feel at ease to the extreme |
+| ebege | to feel at ease a lot |
+| ebige | to feel at ease |
+| eboge | to feel at ease a little |
+| ebuge | to feel at ease the bare minimum |
+| egabe | to worry to the extreme |
+| egebe | to worry a lot |
+| egibe | to worry |
+| egobe | to worry a little |
+| egube | to worry the bare minimum |
+| egake | to take an interest to the extreme |
+| egeke | to take an interest a lot |
+| egike | to take an interest |
+| egoke | to take an interest a little |
+| eguke | to take an interest the bare minimum |
+| ekage | to lose interest to the extreme |
+| ekege | to lose interest a lot |
+| ekige | to lose interest |
+| ekoge | to lose interest a little |
+| ekuge | to lose interest the bare minimum |
+| elate | to be content to the extreme |
+| elete | to be content a lot |
+| elite | to be content |
+| elote | to be content a little |
+| elute | to be content the bare minimum |
+| etale | to be disappointed to the extreme |
+| etele | to be disappointed a lot |
+| etile | to be disappointed |
+| etole | to be disappointed a little |
+| etule | to be disappointed the bare minimum |
+| efahe | to care to the extreme |
+| efehe | to care a lot |
+| efihe | to care, to mind |
+| efohe | to care a little |
+| efuhe | to care the bare minimum |
+| ehafe | to not care to the extreme |
+| ehefe | to not care a lot |
+| ehife | to not care, to let it go |
+| ehofe | to not care a little |
+| ehufe | to not care the bare minimum |
+| ebame | to feel compassion to the extreme |
+| ebeme | to feel compassion a lot |
+| ebime | to feel compassion |
+| ebome | to feel compassion a little |
+| ebume | to feel compassion the bare minimum |
+| emabe | to be cruel to the extreme |
+| emebe | to be cruel a lot |
+| emibe | to be cruel |
+| emobe | to be cruel a little |
+| emube | to be cruel the bare minimum |
+| edale | to get attached to the extreme |
+| edele | to get attached a lot |
+| edile | to get attached |
+| edole | to get attached a little |
+| edule | to get attached the bare minimum |
+| elade | to grow distant to the extreme |
+| elede | to grow distant a lot |
+| elide | to grow distant |
+| elode | to grow distant a little |
+| elude | to grow distant the bare minimum |
+| ekare | to be enchanted to the extreme |
+| ekere | to be enchanted a lot |
+| ekire | to be enchanted |
+| ekore | to be enchanted a little |
+| ekure | to be enchanted the bare minimum |
+| erake | to be disgusted to the extreme |
+| ereke | to be disgusted a lot |
+| erike | to be disgusted |
+| eroke | to be disgusted a little |
+| eruke | to be disgusted the bare minimum |
+| erate | to be patient with to the extreme |
+| erete | to be patient with a lot |
+| erite | to be patient with |
+| erote | to be patient with a little |
+| erute | to be patient with the bare minimum |
+| etare | to lose patience to the extreme |
+| etere | to lose patience a lot |
+| etire | to lose patience |
+| etore | to lose patience a little |
+| eture | to lose patience the bare minimum |
+| omare | to fully satisfy a longing |
+| omere | to really satisfy a longing |
+| omire | to satisfy a longing, to catch up at last |
+| omore | to satisfy a longing a little |
+| omure | to barely satisfy a longing |
+
+## Palindromes
+
+| Word | English |
+|---|---|
+| ivovi | karma |
+| arira | a whole lifetime |
+| irari | rebirth |
+| isusi | breathing, breath |
+| idadi | round trip, journey |
+| akika | memory that comes and goes |
+| ekike | master and apprentice |
+| ekoke | heart-to-heart, real dialogue |
+| akuka | questions and answers, quiz |
+| emome | reciprocity, give and take |
+| ihohi | irony |
+| ehohe | half-truth |
+| okuko | confidence, shared secret |
+| uvivu | kintsugi, broken and more beautiful |
+| udidu | reunion, finding again |
+| edide | quest, fetch quest |
+| avova | one-on-one fight |
+| ifufi | sportsmanship |
+| idodi | tag (the game) |
+| uraru | hide-and-seek |
+| ovuvo | building blocks |
+| ikuki | trial and error |
+| amoma | butterflies in the stomach |
+| ahiha | hello and goodbye |
+| odudo | convention, fan event |
+| atita | from start to finish |
+| erire | from waking to sleeping |
+| evuve | routine |
+| agiga | traffic jam, stop and go |
+| iloli | cause and effect |
+| imomi | the rules of the game |
+| izi | balance, equilibrium |
+| iyi | yin-yang |
+| ili | oneness, unity |
+| ara | aura |
+| eze | zen |
+| aza | nirvana |

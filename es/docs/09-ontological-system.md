@@ -18,7 +18,7 @@ Esto es una manera de archivar, no una teoría del mundo. La prueba es práctica
 | 2 | [**T**](../ontological-system/02-t-domain.md) | tiempo | tiempo verbal | *tizi* hoy, *tina* día |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | conocimiento | palabras de pregunta | *kahe* libro, *koha* lengua, idioma |
 | 4 | [**B**](../ontological-system/04-b-domain.md) | la persona: cuerpo, familia y vida | personas | *biti* persona, *bime* derecho |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | voluntad y sentimiento | poder, deber, querer | *maba* pueblo, *mero* nostalgia |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | voluntad y sentimiento | poder, deber, querer | *maba* pueblo, *erimo* nostalgia |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | ritmo: música, juegos y el andar de las cosas | volverse y ser | *geri* música, *gihi* nota musical |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | hacer: acción, trabajo y lo que se usa en él | funciones: ordinales, oraciones con "que" | *vide* auto, carro, *viso* llave |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | vida y estado | sin partículas propias | *pruse* café, *pride* perro |
@@ -62,7 +62,6 @@ Aquí está P-S, materia y forma: los metales. El oro es el más valioso y el hi
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* oro | *pase* plata | *pasi* metal | *paso* cobre | *pasu* hierro |
-| **I** |  |  | *pisi* espesor |  |  |
 
 Tres pruebas deciden si una fila es buena:
 

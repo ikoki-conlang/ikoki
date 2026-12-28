@@ -17,7 +17,7 @@
 | Da gi meza. | Isso é o amor ao destino. |
 | Pi tine, bi komivi uvima pa tina. | De manhã, ela imagina as dificuldades do dia. |
 | Pi tinu, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
-| Uvira hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
+| Oviro hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Nasu gi mozi. | A virtude é o único bem. O resto é indiferente. |
 
 ## O mapa e o território · Kudi La Dabi
@@ -70,9 +70,9 @@
 | Vipe ova hebu: nu hira iri. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | A testemunha jura dizer a verdade. |
 | Hobi ako kasi. | O perito explica o documento. |
-| Himu oki hevi: hebu gi ahivu. | O juiz lê a decisão judicial: o réu é inocente. |
+| Himu oki hevi: hebu gi ohivo. | O juiz lê a decisão judicial: o réu é inocente. |
 | Hiba te havovi. | O promotor vai recorrer. |
-| Num gi uviha atu ita pa hayi. | Ninguém é culpado antes do fim do processo judicial. |
+| Num gi oviho atu ita pa hayi. | Ninguém é culpado antes do fim do processo judicial. |
 | Bame gi fi pu bu. | A lei é igual para todos. |
 
 ## Programar com IA · Kakivi Po Kana
@@ -172,14 +172,14 @@
 | Naru uni neru unu. | Menos dois é menor que zero. |
 | Niri gi xi: di ona nira pi uni. | O ângulo reto é o centro: ele divide o ângulo raso em dois. |
 | Nore pa sosi pa seso gi nira. | A soma dos ângulos de um triângulo é um ângulo raso. |
-| Kurahi gi haki: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
+| Erikohi gi haki: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
 
 ## Uma partida curta · Mabu ira
 
 | ikoki | Português |
 |---|---|
 | Sifa agi gima. | As brancas começam a partida. |
-| Sifu uka po ahilu pa tra Sisilia. | As pretas respondem com a defesa siciliana. |
+| Sifu uka po ohilo pa tra Sisilia. | As pretas respondem com a defesa siciliana. |
 | Prede avo beta la desa: da gi gale. | O cavalo ataca a dama e a torre: isso é um garfo. |
 | Lizu galuvi prede. | O bispo crava o cavalo. |
 | Sifa geluvi uno desa: gola. | As brancas sacrificam uma torre: um lance brilhante. |

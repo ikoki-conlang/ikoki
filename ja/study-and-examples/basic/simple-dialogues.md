@@ -42,7 +42,7 @@
 | Pu iroda. Uku ne xiva iri? | 病院へ。道は混んでいますか？ |
 | No. Abe te iye, uta ixo. | 少し。まっすぐ行って、それから左です。 |
 | Iga ada. Igli! | ここで止めて。ありがとう！ |
-| Igli. Eyi po apizu! | ありがとう。気をつけて帰ってください！ |
+| Igli. Eyi po opizo! | ありがとう。気をつけて帰ってください！ |
 
 ## 天気の話
 
@@ -52,7 +52,7 @@
 | Ha. La tali gi agisu. | はい。風も強いです。 |
 | Atizu, teli te adi. | 明日は雨になります。 |
 | Ba gle tadu. Be gle ke? | 私は夏が好きです。あなたは何が好きですか？ |
-| Ba gle tudu, prosi la apizu pi disi. | 私は冬と、スープと、家の静けさが好きです。 |
+| Ba gle tudu, prosi la opizo pi disi. | 私は冬と、スープと、家の静けさが好きです。 |
 
 ## 家族とお別れ
 
@@ -63,4 +63,4 @@
 | Ba gle geri. | 私は音楽が好きです。 |
 | Uku ma ade atizu, pi tino? | 明日の午後、来られますか？ |
 | Ha, igli. Su atizu! | はい、ありがとう。また明日！ |
-| Su atizu. Apizu pu be! | また明日。お元気で！ |
+| Su atizu. Opizo pu be! | また明日。お元気で！ |

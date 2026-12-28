@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-6,705語、326のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+7,821語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -992,12 +992,27 @@
 | lomi | 接触 |
 | lomo | つつくこと |
 | lomu | 平手打ち |
-| luma | 許し |
+| ohime | 許し |
 | lume | 和解 |
 | limevi | 考慮する |
 | lemivi | 交流する、やりとりする |
 | lomavi | キスする |
 | lumi | 共感 |
+| ohame | 最高の許し |
+| oheme | 強い許し |
+| ohome | 少しの許し |
+| ohume | ほんのわずかな許し |
+| epilo | 対抗心 |
+| epalo | 激しい対抗心 |
+| epelo | 強い対抗心 |
+| epolo | 少しの対抗心 |
+| epulo | ほんのわずかな対抗心 |
+| olipe | 仲間意識 |
+| olape | 最高の仲間意識 |
+| olepe | 強い仲間意識 |
+| olope | 少しの仲間意識 |
+| olupe | ほんのわずかな仲間意識 |
+| liro | 恋愛 |
 
 ## 骨と筋肉
 
@@ -1861,8 +1876,8 @@
 | mage | 喜び、快楽 |
 | magi | 欲望 |
 | magu | 好み |
-| mega | 空腹 |
-| mege | のどの渇き |
+| epibo | 空腹 |
+| esibo | のどの渇き |
 | megi | 必要 |
 | megu | 吐き気 |
 | miga | 野心 |
@@ -1870,9 +1885,32 @@
 | migi | 意志 |
 | magivi | 望む、欲する |
 | magevi | 味わい楽しむ、好む |
-| megati | 断食 |
+| epiboti | 断食 |
 | mago | 魅力、ひかれること |
 | magofi | 同性愛の |
+| epabo | 激しい空腹 |
+| epebo | 強い空腹 |
+| epobo | 少しの空腹 |
+| epubo | ほんのわずかな空腹 |
+| obipe | 満腹 |
+| obape | 最高の満腹 |
+| obepe | 強い満腹 |
+| obope | 少しの満腹 |
+| obupe | ほんのわずかな満腹 |
+| esabo | 激しいのどの渇き |
+| esebo | 強いのどの渇き |
+| esobo | 少しののどの渇き |
+| esubo | ほんのわずかなのどの渇き |
+| obise | のどの潤い |
+| obase | 最高ののどの潤い |
+| obese | 強いのどの潤い |
+| obose | 少しののどの潤い |
+| obuse | ほんのわずかなのどの潤い |
+| obite | 元気さ |
+| obate | 最高の元気さ |
+| obete | 強い元気さ |
+| obote | 少しの元気さ |
+| obute | ほんのわずかな元気さ |
 
 ## 長さと拍子
 
@@ -1923,21 +1961,43 @@
 | 単語 | 日本語 |
 |---|---|
 | mera | 希望 |
-| meri | 驚き |
+| emifo | 驚き |
 | mire | 魅惑 |
 | miri | 感動、感情の動き |
-| mero | 恋しさ、なつかしさ |
+| erimo | 恋しさ、なつかしさ |
 | mere | 心配 |
 | meru | 後悔 |
 | alimuri | タイム（ハーブ） |
-| merori | ローズマリー |
+| erimori | ローズマリー |
 | urimahi | 嘆き |
-| merevi | 心配する |
-| merivi | 驚かせる |
+| emifovi | 驚かせる |
 | mirevi | 魅了する |
-| apizuri | パッションフルーツ |
+| opizori | パッションフルーツ |
 | meruvi | 後悔する |
 | urimari | しだれ柳 |
+| eramo | 激しい恋しさ |
+| eremo | 強い恋しさ |
+| eromo | 少しの恋しさ |
+| erumo | ほんのわずかな恋しさ |
+| omine | 人から受ける刺激 |
+| omane | 最高の刺激 |
+| omene | 強い刺激 |
+| omone | 少しの刺激 |
+| omune | ほんのわずかな刺激 |
+| olime | 愛の安心感 |
+| olame | 最高の愛の安心感 |
+| oleme | 強い愛の安心感 |
+| olome | 少しの愛の安心感 |
+| olume | ほんのわずかな愛の安心感 |
+| emafo | 激しい驚き |
+| emefo | 強い驚き |
+| emofo | 少しの驚き |
+| emufo | ほんのわずかな驚き |
+| ofime | 予想通り |
+| ofame | 最高の予想通り |
+| ofeme | 強い予想通り |
+| ofome | 少しの予想通り |
+| ofume | ほんのわずかな予想通り |
 
 ## 存在
 
@@ -1971,7 +2031,7 @@
 | tuna unu | 真夜中、零時 |
 | bisisa pa dire | 樹皮 |
 | afimu bre kohu | 美しい名前 |
-| uxida vela | 切れた弦 |
+| oxido vela | 切れた弦 |
 | tudo preli | 霜の花 |
 | afimu bra | 手ざわりのよい |
 | zo dasi | 低い塀 |
@@ -2024,13 +2084,9 @@
 | pa deba | 国の、全国の |
 | pa mabe | 社会の、社会的な |
 | pa biti | 人間の |
-| kre mega | おなかがすいた |
-| kre mege | のどがかわいた |
-| pa diri | 自然の |
+| kre epibo | おなかがすいた |
+| kre esibo | のどがかわいた |
 | pa maba | 民衆の、大衆的な |
-| kre meva | 責任感のある |
-| pa lava | 職業の、プロの |
-| pe meva | 無責任な |
 | kre mava | 力のある、強大な |
 | pe mava | 無力な、無防備な |
 | pi ahiru | 実は、本当は |
@@ -2111,7 +2167,7 @@
 | huri pa himi | 捜査・裁判の秘密 |
 | ova ibi | 正当防衛 |
 | nope pa boti | 養育費 |
-| asivu kano | オープンソース |
+| osivo kano | オープンソース |
 | kera pa kona | オペレーティングシステム、OS |
 | dru hera | 仮想現実、VR |
 | hoki pa kaki | プログラミング言語 |
@@ -2131,7 +2187,7 @@
 | kusi pa nati | 取引日誌 |
 | kane pa nati | 自動売買ボット |
 | nuso nema | 通貨ペア |
-| vuri pu aginu | リスクリワード比 |
+| vuri pu ogino | リスクリワード比 |
 | afahu nobe | 政策金利 |
 | ilgo nati | リベンジトレード |
 | gihi sisi | 五線譜 |
@@ -2173,8 +2229,8 @@
 | me goli | ツークツワンク、強制手 |
 | dali gimi | 中盤（チェス） |
 | ita gimi | 終盤（チェス） |
-| ahilu pa tra Sisilia | シシリアン・ディフェンス（チェス） |
-| ahilu pa tra Franisa | フレンチ・ディフェンス（チェス） |
+| ohilo pa tra Sisilia | シシリアン・ディフェンス（チェス） |
+| ohilo pa tra Franisa | フレンチ・ディフェンス（チェス） |
 | tise pa tra Italia | イタリア定跡 |
 | tise pa tra Esipana | スペイン定跡（ルイ・ロペス） |
 | beta gelo | クイーンズ・ギャンビット |
@@ -2184,7 +2240,6 @@
 | xe beta | クイーンサイド |
 | gu pali | 解凍する |
 | hu bimu | 不平等 |
-| ilo gle | 気に入られる、喜ばせる |
 | egi agi | 再開する、再起動する |
 | egi ovu | 建て直す |
 | egi bri | また会う、見直す |
@@ -2197,32 +2252,28 @@
 | egi ukri | 再び始める、取りかかり直す |
 | eda epo | 旅して回る |
 | gi odo | 姿を見せる |
-| ilo alitu | 満足させる |
-| ilo afitu | 新しくする、更新する |
-| ilo uriga | 疲れさせる |
 | ve huri | 秘密の |
 | hu ika | 忘れられない |
 | ve mere | 心配している |
-| ve muri | 傷ついた（心が） |
+| ve emiho | 傷ついた（心が） |
 | ve meru | 後悔している |
-| ve meri | 驚いた |
-| ve mero | 恋しがっている、なつかしい |
+| ve emifo | 驚いた |
+| ve erimo | 恋しがっている、なつかしい |
 | ve mera | 希望に満ちた |
 | ve maga | 恋している、情熱的な |
-| ve mura | 嫉妬している |
-| ve mure | うらやんでいる |
+| ve emilo | 嫉妬している |
+| ve enimo | うらやんでいる |
 | ve miga | 野心的な |
 | ve mige | 興味のある |
 | ve masi | 機嫌のいい |
 | ve muro | がっかりした |
 | ve mesi | 敏感な、繊細な |
-| ve mosi | 緊張した |
 | ve moso | 不安な |
 | ve mizo | 悩んでいる、動揺した |
 | ve mazo | 衝動的な |
 | ve lome | 愛情深い、優しい |
 | ve lope | 思いやりのある |
-| ve tevu | ほっとした |
+| ve obire | ほっとした |
 | ve vuro | びっくりした、おびえた |
 | ve buko | ストレスのたまった |
 | ve mavu | 従順な |
@@ -2233,7 +2284,6 @@
 | ve mevu | 不注意な、だらしない |
 | pe mesi | 無神経な、鈍感な |
 | emu amazu | 甘えんぼうの、愛情に飢えた |
-| ve koma | 創造的な |
 | so ye | オフサイド |
 | prani dire | りんごの木 |
 | preni dire | オレンジの木 |
@@ -2261,7 +2311,7 @@
 | ve give | 生産的な |
 | ve sepu | 有毒な、毒のある |
 | ve heka | 議論を呼ぶ |
-| ve bori | 苦痛な |
+| ve eribo | 苦痛な |
 | ve keri | 厳しい、厳格な |
 | upe disi | 住む家のない |
 | irka novo | 借りる |
@@ -2688,7 +2738,7 @@
 | kopisa | 巻物 |
 | desuda | ダンジョン、地下牢 |
 | nemasa | 宝物 |
-| atixusi | 戦利品 |
+| otixosi | 戦利品 |
 | vomida | ギルド |
 | voriti | 決闘 |
 | voreva | コンボ、連続技 |
@@ -2871,12 +2921,16 @@
 |---|---|
 | tevo | 休戦、一休み |
 | tiva | 機会、チャンス |
-| tevu | 安堵 |
+| obire | 安堵 |
 | tive | 変化 |
 | tivi | 状況 |
 | teve | 挑戦、課題 |
 | tivo | 障害、妨げ |
 | tivu | 危機 |
+| obare | 最高の安堵 |
+| obere | 強い安堵 |
+| obore | 少しの安堵 |
+| obure | ほんのわずかな安堵 |
 
 ## 和声
 
@@ -2958,8 +3012,8 @@
 | bero | 薬 |
 | beru | ワクチン |
 | bore | 感染症 |
-| bori | 痛み |
-| borivi | 痛む、痛い |
+| eribo | 痛み |
+| eribovi | 痛む、痛い |
 | boro | 熱（病気の） |
 | boru | 風邪、インフルエンザ |
 | bura | 傷、けが |
@@ -2973,7 +3027,11 @@
 | borevi | 感染させる |
 | baruvi | 気を失う |
 | berebi | 患者 |
-| uvirari | はげわし |
+| ovirori | はげわし |
+| erabo | 激しい痛み |
+| erebo | 強い痛み |
+| erobo | 少しの痛み |
+| erubo | ほんのわずかな痛み |
 
 ## 医療機器
 
@@ -3117,10 +3175,22 @@
 | 単語 | 日本語 |
 |---|---|
 | muru | 孤独 |
-| muri | 心の傷つき |
-| mura | 嫉妬 |
-| mure | うらやみ |
+| emiho | 心の傷つき |
+| emilo | 嫉妬 |
+| enimo | うらやみ |
 | muro | 失望 |
+| emaho | 激しい心の傷 |
+| emeho | 強い心の傷 |
+| emoho | 少しの心の傷 |
+| emuho | ほんのわずかな心の傷 |
+| enamo | 激しいうらやみ |
+| enemo | 強いうらやみ |
+| enomo | 少しのうらやみ |
+| enumo | ほんのわずかなうらやみ |
+| emalo | 激しい嫉妬 |
+| emelo | 強い嫉妬 |
+| emolo | 少しの嫉妬 |
+| emulo | ほんのわずかな嫉妬 |
 
 ## 考え
 
@@ -3145,12 +3215,21 @@
 | kore | 選択 |
 | kori | 選択肢 |
 | koro | 例外 |
-| kura | 謎、神秘 |
+| eriko | 謎、神秘 |
 | kure | なぞなぞ、難問 |
 | kuri | 神話、伝説 |
 | kuro | トリック、仕掛け |
 | karivi | 正当化する、理由を示す |
-| kurahi | 未知数 |
+| erikohi | 未知数 |
+| erako | 激しい謎 |
+| ereko | 強い謎 |
+| eroko | 少しの謎 |
+| eruko | ほんのわずかな謎 |
+| okire | 明白さ |
+| okare | 最高の明白さ |
+| okere | 強い明白さ |
+| okore | 少しの明白さ |
+| okure | ほんのわずかな明白さ |
 
 ## 映像
 
@@ -4038,7 +4117,7 @@
 | komu | 夢 |
 | kume | 幻想、錯覚 |
 | kumi | 無意識 |
-| kumu | 眠り、眠気 |
+| etibo | 眠り、眠気 |
 | ogivi | 忍耐、辛抱 |
 | imivi | 決定、決断 |
 | akihi | 記憶、思い出 |
@@ -4051,6 +4130,10 @@
 | koma | 創造力 |
 | kome | 空想 |
 | kimuvi | じっくり考える |
+| etabo | 激しい眠気 |
+| etebo | 強い眠気 |
+| etobo | 少しの眠気 |
+| etubo | ほんのわずかな眠気 |
 
 ## 天体の動き
 
@@ -4437,7 +4520,6 @@
 | uxiba | 酔った、酔い |
 | uxoba | ほろ酔いの、ふらふらする |
 | uxuba | ほんのわずかに酔った |
-| bixi | 感覚の状態 |
 | abadu | きわめて若い |
 | abedu | とても若い |
 | abidu | 若い |
@@ -4468,6 +4550,16 @@
 | uxira | 苦しんでいる、苦しみ |
 | uxora | 少し苦しんでいる |
 | uxura | ほんのわずかに苦しんでいる |
+| agazu | きわめて機敏な |
+| agezu | とても機敏な |
+| agizu | 機敏な |
+| agozu | 少し機敏な |
+| aguzu | ほんのわずかに機敏な |
+| uzaga | きわめてぎこちない |
+| uzega | とてもぎこちない |
+| uziga | ぎこちない |
+| uzoga | 少しぎこちない |
+| uzuga | ほんのわずかにぎこちない |
 
 ## 反対語：気持ちと性格
 
@@ -4643,7 +4735,6 @@
 | upila | 裏切りの、不誠実さ |
 | upola | 少し裏切りの |
 | upula | ほんのわずかに裏切りの |
-| lipi | 忠誠の度合い |
 | abalu | きわめておもしろい（笑える） |
 | abelu | とてもおもしろい（笑える） |
 | abilu | おもしろい、おかしい |
@@ -4698,7 +4789,6 @@
 | utita | 子どもっぽい、未熟さ |
 | utota | 少し子どもっぽい |
 | ututa | ほんのわずかに子どもっぽい |
-| titi | 成熟の度合い |
 | akatu | きわめて好奇心の強い |
 | aketu | とても好奇心の強い |
 | akitu | 好奇心の強い、好奇心 |
@@ -4731,7 +4821,6 @@
 | ukiba | 世間知らずの、うぶな |
 | ukoba | 少し世間知らずの |
 | ukuba | ほんのわずかに世間知らずの |
-| kibi | 抜け目なさ |
 | akayu | きわめて注意深い |
 | akeyu | とても注意深い |
 | akiyu | 注意深い |
@@ -4742,7 +4831,6 @@
 | uyika | ぼんやりした、不注意な |
 | uyoka | 少しぼんやりした |
 | uyuka | ほんのわずかにぼんやりした |
-| yiki | 注意の度合い |
 | alatu | きわめて満足した |
 | aletu | とても満足した |
 | alitu | 満足した、満足 |
@@ -4753,7 +4841,6 @@
 | utila | 不満な、不満 |
 | utola | 少し不満な |
 | utula | ほんのわずかに不満な |
-| liti | 満足の度合い |
 | aparu | きわめて楽観的な |
 | aperu | とても楽観的な |
 | apiru | 楽観的な、楽観 |
@@ -4764,7 +4851,6 @@
 | uripa | 悲観的な、悲観 |
 | uropa | 少し悲観的な |
 | urupa | ほんのわずかに悲観的な |
-| piri | 未来の見通し |
 | agayu | きわめて誇らしい |
 | ageyu | とても誇らしい |
 | agiyu | 誇りに思っている、誇り |
@@ -4775,7 +4861,6 @@
 | uyiga | 恥じている、恥、気まずい |
 | uyoga | 少し恥じている |
 | uyuga | ほんのわずかに恥じている |
-| yigi | 自分への見方 |
 | afaru | きわめて信頼している |
 | aferu | とても信頼している |
 | afiru | 信頼している、自信、信頼 |
@@ -4786,7 +4871,6 @@
 | urifa | 疑い深い、不信 |
 | urofa | 少し疑い深い |
 | urufa | ほんのわずかに疑い深い |
-| firi | 信頼の度合い |
 | adagu | きわめて感謝している |
 | adegu | とても感謝している |
 | adigu | 感謝している、感謝の気持ち |
@@ -4797,7 +4881,6 @@
 | ugida | 恩知らずな |
 | ugoda | 少し恩知らずな |
 | uguda | ほんのわずかに恩知らずな |
-| digi | 感謝の度合い |
 | ahaxu | きわめて名誉ある |
 | ahexu | とても名誉ある |
 | ahixu | 名誉ある、名誉 |
@@ -4808,7 +4891,6 @@
 | uxiha | 不名誉な、不名誉 |
 | uxoha | 少し不名誉な |
 | uxuha | ほんのわずかに不名誉な |
-| hixi | 名誉の度合い |
 | abahu | きわめて徳のある |
 | abehu | とても徳のある |
 | abihu | 徳のある、徳 |
@@ -4859,6 +4941,86 @@
 | ulila | ぞっとする、不気味な |
 | ulola | 少しぞっとする |
 | ulula | ほんのわずかにぞっとする |
+| alaru | きわめて社交的な |
+| aleru | とても社交的な |
+| aliru | 社交的な |
+| aloru | 少し社交的な |
+| aluru | ほんのわずかに社交的な |
+| urala | きわめて孤独な |
+| urela | とても孤独な |
+| urila | 孤独な |
+| urola | 少し孤独な |
+| urula | ほんのわずかに孤独な |
+| alavu | きわめて愛情深い |
+| alevu | とても愛情深い |
+| alivu | 愛情深い |
+| alovu | 少し愛情深い |
+| aluvu | ほんのわずかに愛情深い |
+| uvala | きわめてよそよそしい |
+| uvela | とてもよそよそしい |
+| uvila | よそよそしい |
+| uvola | 少しよそよそしい |
+| uvula | ほんのわずかによそよそしい |
+| amaxu | きわめてリラックスした |
+| amexu | とてもリラックスした |
+| amixu | リラックスした |
+| amoxu | 少しリラックスした |
+| amuxu | ほんのわずかにリラックスした |
+| uxama | きわめて緊張した |
+| uxema | とても緊張した |
+| uxima | 緊張した |
+| uxoma | 少し緊張した |
+| uxuma | ほんのわずかに緊張した |
+| ahavu | きわめて責任感のある |
+| ahevu | とても責任感のある |
+| ahivu | 責任感のある |
+| ahovu | 少し責任感のある |
+| ahuvu | ほんのわずかに責任感のある |
+| uvaha | きわめて無責任な |
+| uveha | とても無責任な |
+| uviha | 無責任な |
+| uvoha | 少し無責任な |
+| uvuha | ほんのわずかに無責任な |
+| ahalu | きわめて従順な |
+| ahelu | とても従順な |
+| ahilu | 従順な |
+| aholu | 少し従順な |
+| ahulu | ほんのわずかに従順な |
+| ulaha | きわめて反抗的な |
+| uleha | とても反抗的な |
+| uliha | 反抗的な |
+| uloha | 少し反抗的な |
+| uluha | ほんのわずかに反抗的な |
+| alazu | きわめて繊細な |
+| alezu | とても繊細な |
+| alizu | 繊細な |
+| alozu | 少し繊細な |
+| aluzu | ほんのわずかに繊細な |
+| uzala | きわめて荒っぽい |
+| uzela | とても荒っぽい |
+| uzila | 荒っぽい |
+| uzola | 少し荒っぽい |
+| uzula | ほんのわずかに荒っぽい |
+| ataxu | きわめて忍耐強い |
+| atexu | とても忍耐強い |
+| atixu | 忍耐強い |
+| atoxu | 少し忍耐強い |
+| atuxu | ほんのわずかに忍耐強い |
+| uxata | きわめてせっかちな |
+| uxeta | とてもせっかちな |
+| uxita | せっかちな |
+| uxota | 少しせっかちな |
+| uxuta | ほんのわずかにせっかちな |
+| ezilo | 魔法の解けた |
+| ezalo | きわめて魔法の解けた |
+| ezelo | とても魔法の解けた |
+| ezolo | 少し魔法の解けた |
+| ezulo | ほんのわずかに魔法の解けた |
+| olize | 魔法にかかった |
+| olaze | きわめて魔法にかかった |
+| oleze | とても魔法にかかった |
+| oloze | 少し魔法にかかった |
+| oluze | ほんのわずかに魔法にかかった |
 
 ## 反対語：形と物質
 
@@ -4994,7 +5156,6 @@
 | usipa | 薄い、細い |
 | usopa | 少し薄い |
 | usupa | ほんのわずかに薄い |
-| pisi | 厚さ |
 | ahasu | きわめて丈夫な |
 | ahesu | とても丈夫な |
 | ahisu | 丈夫な、しっかりした |
@@ -5005,7 +5166,6 @@
 | usiha | 壊れやすい、もろさ |
 | usoha | 少し壊れやすい |
 | usuha | ほんのわずかに壊れやすい |
-| hisi | 抵抗力の度合い |
 | avaxu | きわめて鋭い |
 | avexu | とても鋭い |
 | avixu | 鋭い（刃が） |
@@ -5027,7 +5187,6 @@
 | uzixa | 不透明な |
 | uzoxa | 少し不透明な |
 | uzuxa | ほんのわずかに不透明な |
-| zixi | 透明さの度合い |
 | adayu | きわめて安定した |
 | adeyu | とても安定した |
 | adiyu | 安定した |
@@ -5038,7 +5197,46 @@
 | uyida | 不安定な |
 | uyoda | 少し不安定な |
 | uyuda | ほんのわずかに不安定な |
-| diyi | 安定性 |
+| apatu | きわめて新鮮な |
+| apetu | とても新鮮な |
+| apitu | 新鮮な |
+| apotu | 少し新鮮な |
+| aputu | ほんのわずかに新鮮な |
+| utapa | きわめて腐った |
+| utepa | とても腐った |
+| utipa | 腐った |
+| utopa | 少し腐った |
+| utupa | ほんのわずかに腐った |
+| apazu | きわめて純粋な |
+| apezu | とても純粋な |
+| apizu | 純粋な |
+| apozu | 少し純粋な |
+| apuzu | ほんのわずかに純粋な |
+| uzapa | きわめて不純な |
+| uzepa | とても不純な |
+| uzipa | 不純な |
+| uzopa | 少し不純な |
+| uzupa | ほんのわずかに不純な |
+| adanu | きわめて濃密な |
+| adenu | とても濃密な |
+| adinu | 濃密な |
+| adonu | 少し濃密な |
+| adunu | ほんのわずかに濃密な |
+| unada | きわめてまばらな |
+| uneda | とてもまばらな |
+| unida | まばらな |
+| unoda | 少しまばらな |
+| unuda | ほんのわずかにまばらな |
+| asavu | きわめてつやつやした |
+| asevu | とてもつやつやした |
+| asivu | つやつやした |
+| asovu | 少しつやつやした |
+| asuvu | ほんのわずかにつやつやした |
+| uvasa | きわめてつや消しの |
+| uvesa | とてもつや消しの |
+| uvisa | つや消しの |
+| uvosa | 少しつや消しの |
+| uvusa | ほんのわずかにつや消しの |
 
 ## 反対語：所有と時間
 
@@ -5124,7 +5322,6 @@
 | uxifa | 不規則な |
 | uxofa | 少し不規則な |
 | uxufa | ほんのわずかに不規則な |
-| fixi | 規則正しさ |
 | adafu | きわめて利用できる |
 | adefu | とても利用できる |
 | adifu | 利用できる、空いている |
@@ -5135,7 +5332,6 @@
 | ufida | 利用できない、空いていない |
 | ufoda | 少し利用できない |
 | ufuda | ほんのわずかに利用できない |
-| fidi | 空き具合 |
 | atayu | きわめて現代的な |
 | ateyu | とても現代的な |
 | atiyu | 現代的な |
@@ -5146,7 +5342,6 @@
 | uyita | 古くさい、時代遅れの |
 | uyota | 少し古くさい |
 | uyuta | ほんのわずかに古くさい |
-| tiyi | 新しさの度合い |
 | agapu | きわめて成功した |
 | agepu | とても成功した |
 | agipu | 成功した、成功 |
@@ -5157,7 +5352,6 @@
 | upiga | 失敗した、失敗 |
 | upoga | 少し失敗した |
 | upuga | ほんのわずかに失敗した |
-| pigi | 成功の度合い |
 | agatu | きわめて運のいい |
 | agetu | とても運のいい |
 | agitu | 運のいい、幸運 |
@@ -5168,7 +5362,6 @@
 | utiga | 運の悪い、不運 |
 | utoga | 少し運の悪い |
 | utuga | ほんのわずかに運の悪い |
-| tigi | 運の良さの度合い |
 | apaxu | きわめて有利な |
 | apexu | とても有利な |
 | apixu | 有利な、利点 |
@@ -5190,7 +5383,6 @@
 | uziba | 乏しい、不足 |
 | uzoba | 少し乏しい |
 | uzuba | ほんのわずかに乏しい |
-| zibi | 豊かさの度合い |
 
 ## 反対語：感覚
 
@@ -5276,35 +5468,62 @@
 | uyima | 不愉快な、不快 |
 | uyoma | 少し不愉快な |
 | uyuma | ほんのわずかに不愉快な |
-| miyi | 快さの度合い |
+| aravu | きわめて目覚めた |
+| arevu | とても目覚めた |
+| arivu | 目覚めた |
+| arovu | 少し目覚めた |
+| aruvu | ほんのわずかに目覚めた |
+| uvara | きわめてうとうとした |
+| uvera | とてもうとうとした |
+| uvira | うとうとした |
+| uvora | 少しうとうとした |
+| uvura | ほんのわずかにうとうとした |
+| adahu | きわめて味わい深い |
+| adehu | とても味わい深い |
+| adihu | 味わい深い |
+| adohu | 少し味わい深い |
+| aduhu | ほんのわずかに味わい深い |
+| uhada | きわめて味気ない |
+| uheda | とても味気ない |
+| uhida | 味気ない |
+| uhoda | 少し味気ない |
+| uhuda | ほんのわずかに味気ない |
+| asayu | きわめて鮮明な |
+| aseyu | とても鮮明な |
+| asiyu | 鮮明な |
+| asoyu | 少し鮮明な |
+| asuyu | ほんのわずかに鮮明な |
+| uyasa | きわめてぼやけた |
+| uyesa | とてもぼやけた |
+| uyisa | ぼやけた |
+| uyosa | 少しぼやけた |
+| uyusa | ほんのわずかにぼやけた |
 
 ## 反対語：物とできごと
 
 | 単語 | 日本語 |
 |---|---|
-| apizu | 平和 |
-| uzipa | 戦争 |
-| pizi | 民族どうしの共存 |
-| atixu | 勝利 |
-| uxita | 敗北 |
-| tixi | 勝負の結果 |
-| apitu | 合意、約束 |
-| utipa | 対立、争いごと |
+| opizo | 平和 |
+| ozipo | 戦争 |
+| otixo | 勝利 |
+| oxito | 敗北 |
+| opito | 合意、約束 |
+| otipo | 対立、争いごと |
 | piti | 交渉 |
-| akixu | 解決、答え |
-| uxika | 問題、トラブル |
+| okixo | 解決、答え |
+| oxiko | 問題、トラブル |
 | xiki | 問題（論点） |
-| aginu | 利益 |
-| uniga | 損失、赤字 |
+| ogino | 利益 |
+| onigo | 損失、赤字 |
 | nigi | 収支 |
-| alixu | 祝福 |
-| uxila | 呪い |
+| olixo | 祝福 |
+| oxilo | 呪い |
 | lixi | だれかにかかることば（祝福・呪い） |
-| adizu | 楽園、天国 |
-| uzida | 地獄 |
+| odizo | 楽園、天国 |
+| ozido | 地獄 |
 | dizi | 魂の行き先 |
-| ahilu | 守り、防御 |
-| uliha | 非難、告発 |
+| ohilo | 守り、防御 |
+| oliho | 非難、告発 |
 
 ## 反対語：価値と判断
 
@@ -5480,7 +5699,6 @@
 | ugifa | ふさわしくない |
 | ugofa | 少しふさわしくない、不十分な |
 | ugufa | ほんのわずかにふさわしくない |
-| figi | ふさわしさ |
 | afavu | きわめて好意的な |
 | afevu | とても好意的な |
 | afivu | 好意的な、有利な |
@@ -5491,7 +5709,6 @@
 | uvifa | 不利な、好ましくない |
 | uvofa | 少し不利な |
 | uvufa | ほんのわずかに不利な |
-| fivi | 物事への立場 |
 | amapu | きわめて義務の |
 | amepu | とても義務的な、規則で決められた |
 | amipu | 義務の、必須の |
@@ -5502,7 +5719,6 @@
 | upima | 任意の、選べる |
 | upoma | 少し任意の |
 | upuma | ほんのわずかに任意の |
-| mipi | 厳しさの度合い |
 | azazu | きわめて上位の |
 | azezu | とても上位の |
 | azizu | 上位の、より優れた |
@@ -5513,7 +5729,6 @@
 | uziza | 下位の、劣った |
 | uzoza | 少し下位の |
 | uzuza | ほんのわずかに下位の |
-| zizi | 順位、位（尺度の中の） |
 | afazu | きわめて中心的な |
 | afezu | とても中心的な |
 | afizu | 主な、中心の |
@@ -5524,7 +5739,6 @@
 | uzifa | 二次的な、副次的な |
 | uzofa | 少し二次的な |
 | uzufa | ほんのわずかに二次的な |
-| fizi | 優先度 |
 | afafu | きわめて一般的な |
 | afefu | とても一般的な |
 | afifu | 一般的な、全般の |
@@ -5546,7 +5760,6 @@
 | uniha | 不要な |
 | unoha | 少し不要な |
 | unuha | ほんのわずかに不要な |
-| hini | 必要性の度合い |
 | ahayu | きわめて公平な |
 | aheyu | とても公平な |
 | ahiyu | 公平な、中立の |
@@ -5568,7 +5781,6 @@
 | uyixa | 間接の |
 | uyoxa | 少し間接の |
 | uyuxa | ほんのわずかに間接の |
-| xiyi | 道の種類 |
 | apayu | きわめて特別な、並外れた |
 | apeyu | とても特別な、注目すべき |
 | apiyu | 特別な |
@@ -5579,7 +5791,6 @@
 | uyipa | ありふれた、平凡な |
 | uyopa | 少しありふれた |
 | uyupa | ほんのわずかにありふれた |
-| piyi | 目立ち具合 |
 | ahazu | きわめて確信している |
 | ahezu | 強く確信している、信念 |
 | ahizu | 確信している、確実さ |
@@ -5590,7 +5801,6 @@
 | uziha | 自信のない、疑い、迷い |
 | uzoha | 少し自信のない、疑念 |
 | uzuha | ほんのわずかに自信のない |
-| zihi | 確実さの度合い |
 | ayazu | きわめて洗練された、優雅な、上品な |
 | ayezu | とても洗練された |
 | ayizu | 洗練された |
@@ -5601,59 +5811,163 @@
 | uziya | 粗野な、がさつな |
 | uzoya | 少し粗野な |
 | uzuya | ほんのわずかに粗野な |
-| yizi | 洗練の度合い |
+| akavu | きわめて経験豊かな |
+| akevu | とても経験豊かな |
+| akivu | 経験豊かな |
+| akovu | 少し経験豊かな |
+| akuvu | ほんのわずかに経験豊かな |
+| uvaka | きわめて未熟な |
+| uveka | とても未熟な |
+| uvika | 未熟な |
+| uvoka | 少し未熟な |
+| uvuka | ほんのわずかに未熟な |
+| akaxu | きわめて正確な |
+| akexu | とても正確な |
+| akixu | 正確な |
+| akoxu | 少し正確な |
+| akuxu | ほんのわずかに正確な |
+| uxaka | きわめて不正確な |
+| uxeka | とても不正確な |
+| uxika | 不正確な |
+| uxoka | 少し不正確な |
+| uxuka | ほんのわずかに不正確な |
+| avayu | きわめて効率的な |
+| aveyu | とても効率的な |
+| aviyu | 効率的な |
+| avoyu | 少し効率的な |
+| avuyu | ほんのわずかに効率的な |
+| uyava | きわめて非効率な |
+| uyeva | とても非効率な |
+| uyiva | 非効率な |
+| uyova | 少し非効率な |
+| uyuva | ほんのわずかに非効率な |
+| afanu | きわめて釣り合いのとれた |
+| afenu | とても釣り合いのとれた |
+| afinu | 釣り合いのとれた |
+| afonu | 少し釣り合いのとれた |
+| afunu | ほんのわずかに釣り合いのとれた |
+| unafa | きわめて不均衡な |
+| unefa | とても不均衡な |
+| unifa | 不均衡な |
+| unofa | 少し不均衡な |
+| unufa | ほんのわずかに不均衡な |
+| adaxu | きわめて自然な |
+| adexu | とても自然な |
+| adixu | 自然な |
+| adoxu | 少し自然な |
+| aduxu | ほんのわずかに自然な |
+| uxada | きわめて人工的な |
+| uxeda | とても人工的な |
+| uxida | 人工的な |
+| uxoda | 少し人工的な |
+| uxuda | ほんのわずかに人工的な |
+| aganu | きわめて創造的な |
+| agenu | とても創造的な |
+| aginu | 創造的な |
+| agonu | 少し創造的な |
+| agunu | ほんのわずかに創造的な |
+| unaga | きわめて単調な |
+| unega | とても単調な |
+| uniga | 単調な |
+| unoga | 少し単調な |
+| unuga | ほんのわずかに単調な |
+| afayu | きわめて控えめな |
+| afeyu | とても控えめな |
+| afiyu | 控えめな |
+| afoyu | 少し控えめな |
+| afuyu | ほんのわずかに控えめな |
+| uyafa | きわめて派手な |
+| uyefa | とても派手な |
+| uyifa | 派手な |
+| uyofa | 少し派手な |
+| uyufa | ほんのわずかに派手な |
+| avazu | きわめてプロらしい |
+| avezu | とてもプロらしい |
+| avizu | プロらしい |
+| avozu | 少しプロらしい |
+| avuzu | ほんのわずかにプロらしい |
+| uzava | きわめて素人っぽい |
+| uzeva | とても素人っぽい |
+| uziva | 素人っぽい |
+| uzova | 少し素人っぽい |
+| uzuva | ほんのわずかに素人っぽい |
+| alaxu | きわめて身ぎれいな |
+| alexu | とても身ぎれいな |
+| alixu | 身ぎれいな |
+| aloxu | 少し身ぎれいな |
+| aluxu | ほんのわずかに身ぎれいな |
+| uxala | きわめてだらしない |
+| uxela | とてもだらしない |
+| uxila | だらしない |
+| uxola | 少しだらしない |
+| uxula | ほんのわずかにだらしない |
+| adazu | きわめて寛大な |
+| adezu | とても寛大な |
+| adizu | 寛大な |
+| adozu | 少し寛大な |
+| aduzu | ほんのわずかに寛大な |
+| uzada | きわめて厳格な |
+| uzeda | とても厳格な |
+| uzida | 厳格な |
+| uzoda | 少し厳格な |
+| uzuda | ほんのわずかに厳格な |
+| adapu | きわめて利用しやすい |
+| adepu | とても利用しやすい |
+| adipu | 利用しやすい |
+| adopu | 少し利用しやすい |
+| adupu | ほんのわずかに利用しやすい |
+| upada | きわめて手の届かない |
+| upeda | とても手の届かない |
+| upida | 手の届かない |
+| upoda | 少し手の届かない |
+| upuda | ほんのわずかに手の届かない |
 
 ## 反対語：度合いなし
 
 | 単語 | 日本語 |
 |---|---|
-| arivu | 生きている |
-| uvira | 死んだ、死 |
-| ahivu | 無罪の、無実 |
-| uviha | 罪のある、罪、責任 |
-| adipu | 公の、公共の |
-| upida | 私的な、個人の |
-| asiyu | 外の、外側 |
-| uyisa | 内部の、内側 |
-| asivu | 開いている |
-| uvisa | 閉まっている |
-| akivu | 電源の入った |
-| uvika | 電源の切れた |
-| alivu | 自由な、自由 |
-| uvila | 閉じ込められた、動けない |
-| livi | 自由の状態 |
-| adihu | 出席している、その場にいる |
-| uhida | 欠席している、不在 |
-| agizu | 肯定的な、プラスの |
-| uziga | 否定的な、マイナスの |
-| afinu | 偶数の |
-| unifa | 奇数の |
-| aliru | 肥えた、豊かに実る |
-| urila | 不毛な、実らない |
-| alizu | 神聖な |
-| uzila | 世俗の |
+| orivo | 生きている |
+| oviro | 死んだ、死 |
+| ohivo | 無罪の、無実 |
+| oviho | 罪のある、罪、責任 |
+| odipo | 公の、公共の |
+| opido | 私的な、個人の |
+| osiyo | 外の、外側 |
+| oyiso | 内部の、内側 |
+| osivo | 開いている |
+| oviso | 閉まっている |
+| okivo | 電源の入った |
+| oviko | 電源の切れた |
+| olivo | 自由な、自由 |
+| ovilo | 閉じ込められた、動けない |
+| odiho | 出席している、その場にいる |
+| ohido | 欠席している、不在 |
+| ogizo | 肯定的な、プラスの |
+| ozigo | 否定的な、マイナスの |
+| ofino | 偶数の |
+| onifo | 奇数の |
+| oliro | 肥えた、豊かに実る |
+| orilo | 不毛な、実らない |
+| olizo | 神聖な |
+| ozilo | 世俗の |
 | atezu | あさって |
 | atizu | 明日 |
 | uzeta | おととい |
 | uzita | 昨日 |
 | tizi | 今日 |
-| aviyu | 活動的な、有効な |
-| uyiva | 受け身の、受動的な |
-| viyi | ふるまい方 |
-| amixu | 自発的な、自由意志の |
-| uxima | 強制された、無理な |
-| mixi | 自分の意志 |
-| afiyu | 絶対的な |
-| uyifa | 相対的な |
+| oviyo | 活動的な、有効な |
+| oyivo | 受け身の、受動的な |
+| omixo | 自発的な、自由意志の |
+| oximo | 強制された、無理な |
+| ofiyo | 絶対的な |
+| oyifo | 相対的な |
 | fiyi | 参照、手がかり |
-| avizu | 自動の |
-| uziva | 手動の |
-| vizi | 運転の状態、モード |
-| adixu | 無傷の、丸ごとの |
-| uxida | 壊れた、欠けた |
-| xidi | 手入れの状態 |
-| adinu | 完成した、準備のできた |
-| unida | 不完全な、未完成の |
+| ovizo | 自動の |
+| ozivo | 手動の |
+| odixo | 無傷の、丸ごとの |
+| oxido | 壊れた、欠けた |
+| odino | 完成した、準備のできた |
+| onido | 不完全な、未完成の |
 | dini | 完成度 |
 
 ## 順序
@@ -8340,3 +8654,820 @@
 | kahedi | 本棚 |
 | ikoki | ikoki（この言語の名前）、読み書きする |
 | kuhohi | 発音 |
+
+## そうさせる動作
+
+| 単語 | 日本語 |
+|---|---|
+| abada | 極限まで若返らせる |
+| abeda | とても若返らせる |
+| abida | 若返らせる |
+| aboda | 少し若返らせる |
+| abuda | ほんのわずかに若返らせる |
+| adaba | 極限まで老いる |
+| adeba | とても老いる |
+| adiba | 老いる |
+| adoba | 少し老いる |
+| aduba | ほんのわずかに老いる |
+| abafa | 極限まで太る |
+| abefa | とても太る |
+| abifa | 太る |
+| abofa | 少し太る |
+| abufa | ほんのわずかに太る |
+| afaba | 極限までやせる |
+| afeba | とてもやせる |
+| afiba | 細くする |
+| afoba | 少しやせる |
+| afuba | ほんのわずかにやせる |
+| abaga | 極限まで安心させる |
+| abega | とても安心させる |
+| abiga | 安心させる |
+| aboga | 少し安心させる |
+| abuga | ほんのわずかに安心させる |
+| agaba | 極限まで激怒させる |
+| ageba | とても激怒させる |
+| agiba | 激怒させる |
+| agoba | 少し激怒させる |
+| aguba | ほんのわずかに激怒させる |
+| abala | 極限まで楽しませる |
+| abela | とても楽しませる |
+| abila | 楽しませる |
+| abola | 少し楽しませる |
+| abula | ほんのわずかに楽しませる |
+| abara | 極限まで治す |
+| abera | とても治す |
+| abira | 健康にする |
+| abora | 少し治す |
+| abura | ほんのわずかに治す |
+| araba | 極限まで病む |
+| areba | とても病む |
+| ariba | 病気にする |
+| aroba | 少し病む |
+| aruba | ほんのわずかに病む |
+| abasa | 極限まで明るくする |
+| abesa | とても明るくする |
+| abisa | 明るくする |
+| abosa | 少し明るくする |
+| abusa | ほんのわずかに明るくする |
+| asaba | 極限まで暗くする |
+| aseba | とても暗くする |
+| asiba | 暗くする |
+| asoba | 少し暗くする |
+| asuba | ほんのわずかに暗くする |
+| abava | 極限まで急がせる |
+| abeva | とても急がせる |
+| abiva | 急がせる |
+| abova | 少し急がせる |
+| abuva | ほんのわずかに急がせる |
+| avaba | 極限まで遅らせる |
+| aveba | とても遅らせる |
+| aviba | 遅らせる |
+| avoba | 少し遅らせる |
+| avuba | ほんのわずかに遅らせる |
+| axaba | 極限まで酔わせる |
+| axeba | とても酔わせる |
+| axiba | 酔わせる |
+| axoba | 少し酔わせる |
+| axuba | ほんのわずかに酔わせる |
+| adafa | 極限まで利用可能にする |
+| adefa | とても利用可能にする |
+| adifa | 利用可能にする |
+| adofa | 少し利用可能にする |
+| adufa | ほんのわずかに利用可能にする |
+| adaka | 極限までしつける |
+| adeka | とてもしつける |
+| adika | しつける |
+| adoka | 少ししつける |
+| aduka | ほんのわずかにしつける |
+| adala | 極限まで近づける |
+| adela | とても近づける |
+| adila | 近くにする |
+| adola | 少し近づける |
+| adula | ほんのわずかに近づける |
+| alada | 極限まで遠ざける |
+| aleda | とても遠ざける |
+| alida | 遠くにする |
+| aloda | 少し遠ざける |
+| aluda | ほんのわずかに遠ざける |
+| adama | 極限までくつろがせる |
+| adema | とてもくつろがせる |
+| adima | くつろがせる |
+| adoma | 少しくつろがせる |
+| aduma | ほんのわずかにくつろがせる |
+| amada | 極限までわずらわせる |
+| ameda | とてもわずらわせる |
+| amida | 不快にする |
+| amoda | 少しわずらわせる |
+| amuda | ほんのわずかにわずらわせる |
+| adara | 極限まで能力をつけさせる |
+| adera | とても能力をつけさせる |
+| adira | 能力をつけさせる |
+| adora | 少し能力をつけさせる |
+| adura | ほんのわずかに能力をつけさせる |
+| arada | 極限まで無力にする |
+| areda | とても無力にする |
+| arida | 無力にする |
+| aroda | 少し無力にする |
+| aruda | ほんのわずかに無力にする |
+| adasa | 極限まで掃除する |
+| adesa | とても掃除する |
+| adisa | きれいにする |
+| adosa | 少し掃除する |
+| adusa | ほんのわずかに掃除する |
+| asada | 極限まで汚す |
+| aseda | とても汚す |
+| asida | 汚くする |
+| asoda | 少し汚す |
+| asuda | ほんのわずかに汚す |
+| adata | 極限まで温める |
+| adeta | とても温める |
+| adita | 熱くする |
+| adota | 少し温める |
+| aduta | ほんのわずかに温める |
+| atada | 極限まで冷やす |
+| ateda | とても冷やす |
+| atida | 冷たくする |
+| atoda | 少し冷やす |
+| atuda | ほんのわずかに冷やす |
+| adava | 極限まで制御する |
+| adeva | とても制御する |
+| adiva | 管理下に置く |
+| adova | 少し制御する |
+| aduva | ほんのわずかに制御する |
+| avada | 極限まで制御不能にする |
+| aveda | とても制御不能にする |
+| avida | 制御不能にする |
+| avoda | 少し制御不能にする |
+| avuda | ほんのわずかに制御不能にする |
+| adaya | 極限まで安定させる |
+| adeya | とても安定させる |
+| adiya | 安定させる |
+| adoya | 少し安定させる |
+| aduya | ほんのわずかに安定させる |
+| ayada | 極限まで不安定にする |
+| ayeda | とても不安定にする |
+| ayida | 不安定にする |
+| ayoda | 少し不安定にする |
+| ayuda | ほんのわずかに不安定にする |
+| afaga | 極限まで適合させる |
+| afega | とても適合させる |
+| afiga | 適合させる |
+| afoga | 少し適合させる |
+| afuga | ほんのわずかに適合させる |
+| afaka | 極限まで普及させる |
+| afeka | とても普及させる |
+| afika | 普及させる |
+| afoka | 少し普及させる |
+| afuka | ほんのわずかに普及させる |
+| afala | 極限まで等しくする |
+| afela | とても等しくする |
+| afila | 等しくする |
+| afola | 少し等しくする |
+| afula | ほんのわずかに等しくする |
+| alafa | 極限まで差をつける |
+| alefa | とても差をつける |
+| alifa | 差をつける |
+| alofa | 少し差をつける |
+| alufa | ほんのわずかに差をつける |
+| afama | 極限まで改善する |
+| afema | とても改善する |
+| afima | 良くする |
+| afoma | 少し改善する |
+| afuma | ほんのわずかに改善する |
+| amafa | 極限まで悪化させる |
+| amefa | とても悪化させる |
+| amifa | 悪くする |
+| amofa | 少し悪化させる |
+| amufa | ほんのわずかに悪化させる |
+| afasa | 極限までまっすぐにする |
+| afesa | とてもまっすぐにする |
+| afisa | まっすぐにする |
+| afosa | 少しまっすぐにする |
+| afusa | ほんのわずかにまっすぐにする |
+| asafa | 極限まで曲げる |
+| asefa | とても曲げる |
+| asifa | 曲げる |
+| asofa | 少し曲げる |
+| asufa | ほんのわずかに曲げる |
+| afata | 極限まで新しくする |
+| afeta | とても新しくする |
+| afita | 新しくする |
+| afota | 少し新しくする |
+| afuta | ほんのわずかに新しくする |
+| atafa | 極限まで古くする |
+| atefa | とても古くする |
+| atifa | 古くする |
+| atofa | 少し古くする |
+| atufa | ほんのわずかに古くする |
+| afava | 極限まで有利にする |
+| afeva | とても有利にする |
+| afiva | 有利にする |
+| afova | 少し有利にする |
+| afuva | ほんのわずかに有利にする |
+| avafa | 極限まで不利にする |
+| avefa | とても不利にする |
+| avifa | 不利にする |
+| avofa | 少し不利にする |
+| avufa | ほんのわずかに不利にする |
+| afaxa | 極限まで規則正しくする |
+| afexa | とても規則正しくする |
+| afixa | 規則正しくする |
+| afoxa | 少し規則正しくする |
+| afuxa | ほんのわずかに規則正しくする |
+| ahaga | 極限まで不当に扱う |
+| ahega | とても不当に扱う |
+| ahiga | 不当に扱う |
+| ahoga | 少し不当に扱う |
+| ahuga | ほんのわずかに不当に扱う |
+| agaka | 極限まで興味を引く |
+| ageka | とても興味を引く |
+| agika | 興味を引く |
+| agoka | 少し興味を引く |
+| aguka | ほんのわずかに興味を引く |
+| akaga | 極限までうんざりさせる |
+| akega | とてもうんざりさせる |
+| akiga | うんざりさせる |
+| akoga | 少しうんざりさせる |
+| akuga | ほんのわずかにうんざりさせる |
+| agala | 極限まで熱中させる |
+| agela | とても熱中させる |
+| agila | 熱中させる |
+| agola | 少し熱中させる |
+| agula | ほんのわずかに熱中させる |
+| alaga | 極限まで退屈させる |
+| alega | とても退屈させる |
+| aliga | 退屈させる |
+| aloga | 少し退屈させる |
+| aluga | ほんのわずかに退屈させる |
+| araga | 極限まで疲れさせる |
+| arega | とても疲れさせる |
+| ariga | 疲れさせる |
+| aroga | 少し疲れさせる |
+| aruga | ほんのわずかに疲れさせる |
+| agasa | 極限まで強化する |
+| agesa | とても強化する |
+| agisa | 強くする |
+| agosa | 少し強化する |
+| agusa | ほんのわずかに強化する |
+| asaga | 極限まで弱める |
+| asega | とても弱める |
+| asiga | 弱くする |
+| asoga | 少し弱める |
+| asuga | ほんのわずかに弱める |
+| agaxa | 極限まで強める |
+| agexa | とても強める |
+| agixa | 激しくする |
+| agoxa | 少し強める |
+| aguxa | ほんのわずかに強める |
+| axaga | 極限まで和らげる |
+| axega | とても和らげる |
+| axiga | 穏やかにする |
+| axoga | 少し和らげる |
+| axuga | ほんのわずかに和らげる |
+| agaya | 極限まで誇らしくさせる |
+| ageya | とても誇らしくさせる |
+| agiya | 誇らしくさせる |
+| agoya | 少し誇らしくさせる |
+| aguya | ほんのわずかに誇らしくさせる |
+| ayaga | 極限まで恥をかかせる |
+| ayega | とても恥をかかせる |
+| ayiga | 恥をかかせる |
+| ayoga | 少し恥をかかせる |
+| ayuga | ほんのわずかに恥をかかせる |
+| akaha | 極限まで黙らせる |
+| akeha | とても黙らせる |
+| akiha | 静かにする |
+| akoha | 少し黙らせる |
+| akuha | ほんのわずかに黙らせる |
+| araha | 極限まで偽造する |
+| areha | とても偽造する |
+| ariha | 偽造する |
+| aroha | 少し偽造する |
+| aruha | ほんのわずかに偽造する |
+| ahasa | 極限まで頑丈にする |
+| ahesa | とても頑丈にする |
+| ahisa | 頑丈にする |
+| ahosa | 少し頑丈にする |
+| ahusa | ほんのわずかに頑丈にする |
+| asaha | 極限までもろくする |
+| aseha | とてももろくする |
+| asiha | もろくする |
+| asoha | 少しもろくする |
+| asuha | ほんのわずかにもろくする |
+| ataha | 極限まで延期する |
+| ateha | とても延期する |
+| atiha | 後回しにする |
+| atoha | 少し延期する |
+| atuha | ほんのわずかに延期する |
+| ahaxa | 極限まで名誉を与える |
+| ahexa | とても名誉を与える |
+| ahixa | 名誉を与える |
+| ahoxa | 少し名誉を与える |
+| ahuxa | ほんのわずかに名誉を与える |
+| axaha | 極限まで名誉を傷つける |
+| axeha | とても名誉を傷つける |
+| axiha | 名誉を傷つける |
+| axoha | 少し名誉を傷つける |
+| axuha | ほんのわずかに名誉を傷つける |
+| ahaza | 極限まで説得する |
+| aheza | とても説得する |
+| ahiza | 確信させる |
+| ahoza | 少し説得する |
+| ahuza | ほんのわずかに説得する |
+| akala | 極限まで整理する |
+| akela | とても整理する |
+| akila | 整然とさせる |
+| akola | 少し整理する |
+| akula | ほんのわずかに整理する |
+| alaka | 極限まで散らかす |
+| aleka | とても散らかす |
+| alika | 乱雑にする |
+| aloka | 少し散らかす |
+| aluka | ほんのわずかに散らかす |
+| akana | 極限まで簡素化する |
+| akena | とても簡素化する |
+| akina | 簡単な形にする |
+| akona | 少し簡素化する |
+| akuna | ほんのわずかに簡素化する |
+| anaka | 極限まで複雑にする |
+| aneka | とても複雑にする |
+| anika | 複雑にする |
+| anoka | 少し複雑にする |
+| anuka | ほんのわずかに複雑にする |
+| akapa | 極限まで正式にする |
+| akepa | とても正式にする |
+| akipa | 正式にする |
+| akopa | 少し正式にする |
+| akupa | ほんのわずかに正式にする |
+| akara | 極限まで美しくする |
+| akera | とても美しくする |
+| akira | 美しくする |
+| akora | 少し美しくする |
+| akura | ほんのわずかに美しくする |
+| araka | 極限まで醜くする |
+| areka | とても醜くする |
+| arika | 醜くする |
+| aroka | 少し醜くする |
+| aruka | ほんのわずかに醜くする |
+| akaya | 極限まで警戒させる |
+| akeya | とても警戒させる |
+| akiya | 注意深くさせる |
+| akoya | 少し警戒させる |
+| akuya | ほんのわずかに警戒させる |
+| ayaka | 極限まで気を散らす |
+| ayeka | とても気を散らす |
+| ayika | 気を散らす |
+| ayoka | 少し気を散らす |
+| ayuka | ほんのわずかに気を散らす |
+| alama | 極限まで勇気づける |
+| alema | とても勇気づける |
+| alima | 勇気づける |
+| aloma | 少し勇気づける |
+| aluma | ほんのわずかに勇気づける |
+| amala | 極限まで怖がらせる |
+| amela | とても怖がらせる |
+| amila | 怖がらせる |
+| amola | 少し怖がらせる |
+| amula | ほんのわずかに怖がらせる |
+| alasa | 極限まで満たす |
+| alesa | とても満たす |
+| alisa | いっぱいにする |
+| alosa | 少し満たす |
+| alusa | ほんのわずかに満たす |
+| asala | 極限まで空ける |
+| asela | とても空ける |
+| asila | 空っぽにする |
+| asola | 少し空ける |
+| asula | ほんのわずかに空ける |
+| alata | 極限まで満足させる |
+| aleta | とても満足させる |
+| alita | 満足させる |
+| alota | 少し満足させる |
+| aluta | ほんのわずかに満足させる |
+| atala | 極限までがっかりさせる |
+| atela | とてもがっかりさせる |
+| atila | 不満にさせる |
+| atola | 少しがっかりさせる |
+| atula | ほんのわずかにがっかりさせる |
+| alaya | 極限まで濡らす |
+| aleya | とても濡らす |
+| aliya | びしょびしょにする |
+| aloya | 少し濡らす |
+| aluya | ほんのわずかに濡らす |
+| ayala | 極限まで乾かす |
+| ayela | とても乾かす |
+| ayila | からからにする |
+| ayola | 少し乾かす |
+| ayula | ほんのわずかに乾かす |
+| amana | 極限まで安くする |
+| amena | とても安くする |
+| amina | 安くする |
+| amona | 少し安くする |
+| amuna | ほんのわずかに安くする |
+| anama | 極限まで値上げする |
+| anema | とても値上げする |
+| anima | 値上げする |
+| anoma | 少し値上げする |
+| anuma | ほんのわずかに値上げする |
+| amapa | 極限まで強制する |
+| amepa | とても強制する |
+| amipa | 必須にする |
+| amopa | 少し強制する |
+| amupa | ほんのわずかに強制する |
+| apama | 極限まで免除する |
+| apema | とても免除する |
+| apima | 任意にする |
+| apoma | 少し免除する |
+| apuma | ほんのわずかに免除する |
+| amara | 極限まで喜ばせる |
+| amera | とても喜ばせる |
+| amira | 幸せにする |
+| amora | 少し喜ばせる |
+| amura | ほんのわずかに喜ばせる |
+| arama | 極限まで悲しませる |
+| arema | とても悲しませる |
+| arima | 悲しい気持ちにする |
+| aroma | 少し悲しませる |
+| aruma | ほんのわずかに悲しませる |
+| amasa | 極限まで正常にする |
+| amesa | とても正常にする |
+| amisa | 正常にする |
+| amosa | 少し正常にする |
+| amusa | ほんのわずかに正常にする |
+| amava | 極限まで容易にする |
+| ameva | とても容易にする |
+| amiva | 容易にする |
+| amova | 少し容易にする |
+| amuva | ほんのわずかに容易にする |
+| avama | 極限まで難しくする |
+| avema | とても難しくする |
+| avima | 難しくする |
+| avoma | 少し難しくする |
+| avuma | ほんのわずかに難しくする |
+| amaya | 極限まで気に入られる |
+| ameya | とても気に入られる |
+| amiya | 気に入られる |
+| amoya | 少し気に入られる |
+| amuya | ほんのわずかに気に入られる |
+| ayama | 極限まで嫌がらせる |
+| ayema | とても嫌がらせる |
+| ayima | 嫌がらせる |
+| ayoma | 少し嫌がらせる |
+| ayuma | ほんのわずかに嫌がらせる |
+| anapa | 極限まで豊かにする |
+| anepa | とても豊かにする |
+| anipa | 豊かにする |
+| anopa | 少し豊かにする |
+| anupa | ほんのわずかに豊かにする |
+| apana | 極限まで貧しくする |
+| apena | とても貧しくする |
+| apina | 貧しくする |
+| apona | 少し貧しくする |
+| apuna | ほんのわずかに貧しくする |
+| anasa | 極限まで増やす |
+| anesa | とても増やす |
+| anisa | 大きくする |
+| anosa | 少し増やす |
+| anusa | ほんのわずかに増やす |
+| asana | 極限まで減らす |
+| asena | とても減らす |
+| asina | 小さくする |
+| asona | 少し減らす |
+| asuna | ほんのわずかに減らす |
+| atana | 極限まで早める |
+| atena | とても早める |
+| atina | 早める |
+| atona | 少し早める |
+| atuna | ほんのわずかに早める |
+| anava | 極限までならす |
+| aneva | とてもならす |
+| aniva | なめらかにする |
+| anova | 少しならす |
+| anuva | ほんのわずかにならす |
+| avana | 極限までしわにする |
+| avena | とてもしわにする |
+| avina | しわにする |
+| avona | 少ししわにする |
+| avuna | ほんのわずかにしわにする |
+| anaxa | 極限まで広げる |
+| anexa | とても広げる |
+| anixa | 幅広くする |
+| anoxa | 少し広げる |
+| anuxa | ほんのわずかに広げる |
+| axana | 極限まで狭める |
+| axena | とても狭める |
+| axina | 狭くする |
+| axona | 少し狭める |
+| axuna | ほんのわずかに狭める |
+| anaya | 極限まで深める |
+| aneya | とても深める |
+| aniya | 深くする |
+| anoya | 少し深める |
+| anuya | ほんのわずかに深める |
+| anaza | 極限まで高くする |
+| aneza | とても高くする |
+| aniza | 高くする |
+| anoza | 少し高くする |
+| anuza | ほんのわずかに高くする |
+| azana | 極限まで下げる |
+| azena | とても下げる |
+| azina | 低くする |
+| azona | 少し下げる |
+| azuna | ほんのわずかに下げる |
+| apasa | 極限まで厚くする |
+| apesa | とても厚くする |
+| apisa | 分厚くする |
+| aposa | 少し厚くする |
+| apusa | ほんのわずかに厚くする |
+| asapa | 極限まで薄くする |
+| asepa | とても薄くする |
+| asipa | 薄っぺらくする |
+| asopa | 少し薄くする |
+| asupa | ほんのわずかに薄くする |
+| avapa | 極限まで役に立たなくする |
+| avepa | とても役に立たなくする |
+| avipa | 役に立たなくする |
+| avopa | 少し役に立たなくする |
+| avupa | ほんのわずかに役に立たなくする |
+| apaxa | 極限まで利益を与える |
+| apexa | とても利益を与える |
+| apixa | 利益を与える |
+| apoxa | 少し利益を与える |
+| apuxa | ほんのわずかに利益を与える |
+| axapa | 極限まで害する |
+| axepa | とても害する |
+| axipa | 損な立場にする |
+| axopa | 少し害する |
+| axupa | ほんのわずかに害する |
+| apaya | 極限まで目立たせる |
+| apeya | とても目立たせる |
+| apiya | 特別にする |
+| apoya | 少し目立たせる |
+| apuya | ほんのわずかに目立たせる |
+| ayapa | 極限までありふれたものにする |
+| ayepa | とてもありふれたものにする |
+| ayipa | ありふれたものにする |
+| ayopa | 少しありふれたものにする |
+| ayupa | ほんのわずかにありふれたものにする |
+| arasa | 極限まで硬くする |
+| aresa | とても硬くする |
+| arisa | 硬い状態にする |
+| arosa | 少し硬くする |
+| arusa | ほんのわずかに硬くする |
+| asara | 極限まで柔らかくする |
+| asera | とても柔らかくする |
+| asira | ふにゃふにゃにする |
+| asora | 少し柔らかくする |
+| asura | ほんのわずかに柔らかくする |
+| arata | 極限まで手なずける |
+| areta | とても手なずける |
+| arita | 手なずける |
+| arota | 少し手なずける |
+| aruta | ほんのわずかに手なずける |
+| atara | 極限までけしかける |
+| atera | とてもけしかける |
+| atira | けしかける |
+| atora | 少しけしかける |
+| atura | ほんのわずかにけしかける |
+| axara | 極限まで苦しめる |
+| axera | とても苦しめる |
+| axira | 苦しめる |
+| axora | 少し苦しめる |
+| axura | ほんのわずかに苦しめる |
+| araya | 極限まで煮る |
+| areya | とても煮る |
+| ariya | 火を通す |
+| aroya | 少し煮る |
+| aruya | ほんのわずかに煮る |
+| araza | 極限まで見えるようにする |
+| areza | とても見えるようにする |
+| ariza | 見えるようにする |
+| aroza | 少し見えるようにする |
+| aruza | ほんのわずかに見えるようにする |
+| azara | 極限まで見えなくする |
+| azera | とても見えなくする |
+| azira | 見えなくする |
+| azora | 少し見えなくする |
+| azura | ほんのわずかに見えなくする |
+| asata | 極限まで長引かせる |
+| aseta | とても長引かせる |
+| asita | 長引かせる |
+| asota | 少し長引かせる |
+| asuta | ほんのわずかに長引かせる |
+| asaxa | 極限まで長くする |
+| asexa | とても長くする |
+| asixa | 長くする |
+| asoxa | 少し長くする |
+| asuxa | ほんのわずかに長くする |
+| axasa | 極限まで短くする |
+| axesa | とても短くする |
+| axisa | 短くする |
+| axosa | 少し短くする |
+| axusa | ほんのわずかに短くする |
+| asaza | 極限まで重くする |
+| aseza | とても重くする |
+| asiza | 重くする |
+| asoza | 少し重くする |
+| asuza | ほんのわずかに重くする |
+| azasa | 極限まで軽くする |
+| azesa | とても軽くする |
+| azisa | 軽くする |
+| azosa | 少し軽くする |
+| azusa | ほんのわずかに軽くする |
+| atava | 極限まで守る |
+| ateva | とても守る |
+| ativa | 安全にする |
+| atova | 少し守る |
+| atuva | ほんのわずかに守る |
+| avata | 極限まで危険にさらす |
+| aveta | とても危険にさらす |
+| avita | 危険にさらす |
+| avota | 少し危険にさらす |
+| avuta | ほんのわずかに危険にさらす |
+| ataya | 極限まで近代化する |
+| ateya | とても近代化する |
+| atiya | 近代化する |
+| atoya | 少し近代化する |
+| atuya | ほんのわずかに近代化する |
+| avaxa | 極限まで研ぐ |
+| avexa | とても研ぐ |
+| avixa | 研ぐ |
+| avoxa | 少し研ぐ |
+| avuxa | ほんのわずかに研ぐ |
+| axava | 極限まで切れ味を鈍らせる |
+| axeva | とても切れ味を鈍らせる |
+| axiva | 切れ味を鈍らせる |
+| axova | 少し切れ味を鈍らせる |
+| axuva | ほんのわずかに切れ味を鈍らせる |
+| azaxa | 極限まで曇らせる |
+| azexa | とても曇らせる |
+| azixa | 曇らせる |
+| azoxa | 少し曇らせる |
+| azuxa | ほんのわずかに曇らせる |
+| ayaza | 極限まで洗練させる |
+| ayeza | とても洗練させる |
+| ayiza | 洗練させる |
+| ayoza | 少し洗練させる |
+| ayuza | ほんのわずかに洗練させる |
+
+## 気持ちの動作
+
+| 単語 | 日本語 |
+|---|---|
+| egale | 極限まで好む |
+| egele | とても好む |
+| egile | 好む |
+| egole | 少し好む |
+| egule | ほんのわずかに好む |
+| elage | 極限まで嫌がる |
+| elege | とても嫌がる |
+| elige | 好まない |
+| eloge | 少し嫌がる |
+| eluge | ほんのわずかに嫌がる |
+| emaze | 極限まで大切に思う |
+| emeze | とても大切に思う |
+| emize | 大切に思う |
+| emoze | 少し大切に思う |
+| emuze | ほんのわずかに大切に思う |
+| ezame | 極限までひどく嫌う |
+| ezeme | とてもひどく嫌う |
+| ezime | ひどく嫌う |
+| ezome | 少しひどく嫌う |
+| ezume | ほんのわずかにひどく嫌う |
+| emaye | 極限まで気に入る |
+| emeye | とても気に入る |
+| emiye | 気に入る |
+| emoye | 少し気に入る |
+| emuye | ほんのわずかに気に入る |
+| eyame | 極限までいらいらする |
+| eyeme | とてもいらいらする |
+| eyime | いらいらする |
+| eyome | 少しいらいらする |
+| eyume | ほんのわずかにいらいらする |
+| ebage | 極限まで安心する |
+| ebege | とても安心する |
+| ebige | 安心する |
+| eboge | 少し安心する |
+| ebuge | ほんのわずかに安心する |
+| egabe | 極限まで心配する |
+| egebe | とても心配する |
+| egibe | 心配する |
+| egobe | 少し心配する |
+| egube | ほんのわずかに心配する |
+| egake | 極限まで興味を持つ |
+| egeke | とても興味を持つ |
+| egike | 興味を持つ |
+| egoke | 少し興味を持つ |
+| eguke | ほんのわずかに興味を持つ |
+| ekage | 極限まで興味をなくす |
+| ekege | とても興味をなくす |
+| ekige | 興味をなくす |
+| ekoge | 少し興味をなくす |
+| ekuge | ほんのわずかに興味をなくす |
+| elate | 極限まで満足する |
+| elete | とても満足する |
+| elite | 満足する |
+| elote | 少し満足する |
+| elute | ほんのわずかに満足する |
+| etale | 極限までがっかりする |
+| etele | とてもがっかりする |
+| etile | がっかりする |
+| etole | 少しがっかりする |
+| etule | ほんのわずかにがっかりする |
+| efahe | 極限まで気にかける |
+| efehe | とても気にかける |
+| efihe | 気にかける |
+| efohe | 少し気にかける |
+| efuhe | ほんのわずかに気にかける |
+| ehafe | 極限まで気にしない |
+| ehefe | とても気にしない |
+| ehife | 気にしない |
+| ehofe | 少し気にしない |
+| ehufe | ほんのわずかに気にしない |
+| ebame | 極限まで同情する |
+| ebeme | とても同情する |
+| ebime | 同情する |
+| ebome | 少し同情する |
+| ebume | ほんのわずかに同情する |
+| emabe | 極限まで残酷に振る舞う |
+| emebe | とても残酷に振る舞う |
+| emibe | 残酷に振る舞う |
+| emobe | 少し残酷に振る舞う |
+| emube | ほんのわずかに残酷に振る舞う |
+| edale | 極限まで愛着を持つ |
+| edele | とても愛着を持つ |
+| edile | 愛着を持つ |
+| edole | 少し愛着を持つ |
+| edule | ほんのわずかに愛着を持つ |
+| elade | 極限まで心が離れる |
+| elede | とても心が離れる |
+| elide | 心が離れる |
+| elode | 少し心が離れる |
+| elude | ほんのわずかに心が離れる |
+| ekare | 極限までうっとりする |
+| ekere | とてもうっとりする |
+| ekire | うっとりする |
+| ekore | 少しうっとりする |
+| ekure | ほんのわずかにうっとりする |
+| erake | 極限まで嫌悪する |
+| ereke | とても嫌悪する |
+| erike | 嫌悪する |
+| eroke | 少し嫌悪する |
+| eruke | ほんのわずかに嫌悪する |
+| erate | 極限まで辛抱する |
+| erete | とても辛抱する |
+| erite | 辛抱する |
+| erote | 少し辛抱する |
+| erute | ほんのわずかに辛抱する |
+| etare | 極限までしびれを切らす |
+| etere | とてもしびれを切らす |
+| etire | しびれを切らす |
+| etore | 少ししびれを切らす |
+| eture | ほんのわずかにしびれを切らす |
+| omare | 恋しさをすっかり晴らす |
+| omere | 恋しさを十分に晴らす |
+| omire | 恋しさを晴らす |
+| omore | 恋しさを少し晴らす |
+| omure | 恋しさをほんの少し晴らす |
+
+## 回文の単語
+
+| 単語 | 日本語 |
+|---|---|
+| ivovi | カルマ、因果 |
+| arira | 一生 |
+| irari | 生まれ変わり |
+| isusi | 呼吸 |
+| idadi | 往復の旅 |
+| akika | 移ろう記憶 |
+| ekike | 師弟の学び |
+| ekoke | 語り合い |
+| akuka | 質疑応答、クイズ |
+| emome | お互いさま |
+| ihohi | 皮肉 |
+| ehohe | 半分本当の話 |
+| okuko | 打ち明け話 |
+| uvivu | 金継ぎ |
+| udidu | 再会 |
+| edide | クエスト |
+| avova | 一騎打ち |
+| ifufi | スポーツマンシップ |
+| idodi | 鬼ごっこ |
+| uraru | かくれんぼ |
+| ovuvo | 組み立てブロック |
+| ikuki | 試行錯誤 |
+| amoma | どきどき |
+| ahiha | やあ、またね |
+| odudo | 大会、ファンイベント |
+| atita | 始めから終わりまで |
+| erire | 起きてから寝るまで |
+| evuve | 日課 |
+| agiga | 渋滞 |
+| iloli | 原因と結果 |
+| imomi | 決まりごと |
+| izi | 均衡 |
+| iyi | 陰陽 |
+| ili | 一体 |
+| ara | オーラ |
+| eze | 禅 |
+| aza | 涅槃 |

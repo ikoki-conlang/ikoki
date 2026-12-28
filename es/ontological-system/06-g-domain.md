@@ -288,6 +288,8 @@ Ritmo y altura.
 | *afigu* | adecuado | *ugifa* | inadecuado |
 | *agipu* | exitoso | *upiga* | fracasado |
 | *agitu* | afortunado | *utiga* | desafortunado |
-| *agizu* | positivo | *uziga* | negativo |
-| *aginu* | ganancia, beneficio | *uniga* | pérdida |
+| *ogizo* | positivo | *ozigo* | negativo |
+| *ogino* | ganancia, beneficio | *onigo* | pérdida |
 | *agilu* | entusiasmado | *uliga* | aburrido |
+| *aginu* | creativo | *uniga* | repetitivo |
+| *agizu* | ágil | *uziga* | torpe (al moverse) |

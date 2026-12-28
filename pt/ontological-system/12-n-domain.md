@@ -259,7 +259,10 @@ Quantidade e altura.
 | *anipu* | rico | *upina* | pobre |
 | *aminu* | barato | *unima* | caro |
 | *anitu* | posterior | *utina* | anterior |
-| *afinu* | par | *unifa* | ímpar |
-| *adinu* | completo | *unida* | incompleto |
-| *aginu* | lucro | *uniga* | prejuízo |
+| *ofino* | par | *onifo* | ímpar |
+| *odino* | completo | *onido* | incompleto |
+| *ogino* | lucro | *onigo* | prejuízo |
 | *alinu* | cooperativo | *unila* | opositor |
+| *afinu* | equilibrado | *unifa* | desequilibrado |
+| *adinu* | denso | *unida* | ralo |
+| *aginu* | criativo | *uniga* | repetitivo |

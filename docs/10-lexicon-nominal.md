@@ -6,7 +6,7 @@ _Version 0.044a_
 
 ## Overview
 
-The dictionary has 6,705 entries. 3,330 are two-syllable names, 1,196 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 7,821 entries. 3,280 are two-syllable names, 1,404 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese

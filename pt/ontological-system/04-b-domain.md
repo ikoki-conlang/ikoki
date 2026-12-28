@@ -127,10 +127,10 @@ Pessoa e vida.
 | **A** | *bara* imortalidade |  |  |  | *baru* desmaio |
 | **E** | *bera* cura | *bere* tratamento | *beri* médico | *bero* remédio | *beru* vacina |
 | **I** | *bira* nascimento | *bire* infância | *biri* vida | *biro* juventude | *biru* velhice |
-| **O** |  | *bore* infecção | *bori* dor | *boro* febre | *boru* gripe |
+| **O** |  | *bore* infecção |  | *boro* febre | *boru* gripe |
 | **U** | *bura* ferida | *bure* cirurgia | *buri* sintoma | *buro* cicatriz |  |
 
-**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *berovi* medicar, *beruvi* vacinar, *birivi* viver, *borevi* infectar, *borivi* doer, *burevi* operar.
+**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *berovi* medicar, *beruvi* vacinar, *birivi* viver, *borevi* infectar, *eribovi* doer, *burevi* operar.
 
 ## B-S: O corpo por fora
 
@@ -215,7 +215,6 @@ Pessoa e lado.
 |---|---|---|---|---|---|
 | **A** | *baxa* cabelo | *baxe* cílio | *baxi* pelo | *baxo* bigode | *baxu* barba |
 | **E** | *bexa* crespo | *bexe* cacheado |  | *bexo* ondulado |  |
-| **I** |  |  | *bixi* estado dos sentidos |  |  |
 | **U** | *buxa* coque | *buxe* trança |  | *buxo* franja | *buxu* careca |
 
 **Palavras maiores:** *baxadu* mecha de cabelo, mecha, *baxasa* secador de cabelo, *baxase* xampu, shampoo, *baxasi* presilha, *baxaso* condicionador, *baxasu* tintura de cabelo, *baxubi* barbeiro, *baxudi* barbearia, *baxuvi* barbear.

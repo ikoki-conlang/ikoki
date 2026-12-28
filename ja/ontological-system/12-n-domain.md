@@ -259,7 +259,10 @@ _バージョン0.044a_
 | *anipu* | お金持ちの | *upina* | 貧しい |
 | *aminu* | 安い | *unima* | 高い（値段が） |
 | *anitu* | あとの | *utina* | 前の |
-| *afinu* | 偶数の | *unifa* | 奇数の |
-| *adinu* | 完成した | *unida* | 不完全な |
-| *aginu* | 利益 | *uniga* | 損失 |
+| *ofino* | 偶数の | *onifo* | 奇数の |
+| *odino* | 完成した | *onido* | 不完全な |
+| *ogino* | 利益 | *onigo* | 損失 |
 | *alinu* | 協力的な | *unila* | 対立する |
+| *afinu* | 釣り合いのとれた | *unifa* | 不均衡な |
+| *adinu* | 濃密な | *unida* | まばらな |
+| *aginu* | 創造的な | *uniga* | 単調な |

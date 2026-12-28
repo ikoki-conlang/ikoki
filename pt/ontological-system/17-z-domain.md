@@ -48,14 +48,6 @@ Altura e tempo.
 
 **Palavras maiores:** *zativi* orbitar, *zatuva* torque.
 
-## Z-B: Contrários, posse e tempo
-
-Altura e pessoa.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zibi* grau de fartura |  |  |
-
 ## Z-G: Cosmos
 
 Altura e ritmo.
@@ -89,14 +81,6 @@ Altura e forma.
 |---|---|---|---|---|---|
 | **A** |  | *zase* ascendente, que sobe | *zasi* vertical | *zaso* que desce, em direção descendente |  |
 
-## Z-H: Contrários, valor e julgamento
-
-Altura e fala.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zihi* grau de certeza |  |  |
-
 ## Z-N: Eixos do espaço
 
 Altura e quantidade.
@@ -117,22 +101,6 @@ Altura e lugar.
 | **O** | *zoda* amanhecer | *zode* arco-íris | *zodi* horizonte |  | *zodu* entardecer |
 | **U** | *zuda* eclipse |  |  |  | *zudu* buraco negro |
 
-## Z-X: Contrários, forma e matéria
-
-Altura e lado.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zixi* grau de transparência |  |  |
-
-## Z-Z: Contrários, valor e julgamento
-
-Altura e altura.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *zizi* posição na escala |  |  |
-
 ## Contrários com Z
 
 | Palavra | Sentido | Ao contrário | Sentido |
@@ -148,9 +116,14 @@ Altura e altura.
 | *ahizu* | convicto | *uziha* | em dúvida |
 | *ayizu* | refinado | *uziya* | tosco |
 | *abizu* | abundante | *uziba* | escasso |
-| *agizu* | positivo | *uziga* | negativo |
-| *alizu* | sagrado | *uzila* | profano |
+| *ogizo* | positivo | *ozigo* | negativo |
+| *olizo* | sagrado | *ozilo* | profano |
 | *atizu* | amanhã | *uzita* | ontem |
-| *avizu* | automático | *uziva* | manual |
-| *apizu* | paz | *uzipa* | guerra |
-| *adizu* | paraíso | *uzida* | inferno |
+| *ovizo* | automático | *ozivo* | manual |
+| *opizo* | paz | *ozipo* | guerra |
+| *odizo* | paraíso | *ozido* | inferno |
+| *apizu* | puro | *uzipa* | impuro |
+| *alizu* | delicado | *uzila* | bruto |
+| *avizu* | profissional | *uziva* | amador |
+| *adizu* | permissivo | *uzida* | rígido |
+| *agizu* | ágil | *uziga* | desajeitado |

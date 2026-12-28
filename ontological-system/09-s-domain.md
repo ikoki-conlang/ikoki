@@ -232,5 +232,7 @@ Form and height.
 | *abisu* | light (not dark) | *usiba* | dark |
 | *amisu* | normal | *usima* | strange |
 | *asitu* | lasting | *utisa* | fleeting |
-| *asiyu* | external | *uyisa* | internal |
-| *asivu* | open | *uvisa* | closed |
+| *osiyo* | external | *oyiso* | internal |
+| *osivo* | open | *oviso* | closed |
+| *asivu* | shiny | *uvisa* | matte |
+| *asiyu* | sharp (image) | *uyisa* | blurry |

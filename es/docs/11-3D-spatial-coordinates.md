@@ -104,4 +104,4 @@ Palabras de ejes distintos van una al lado de la otra: *ze xe*, arriba y a la de
 | Ha. Iga ada! Oko name? | Sí. ¡Para aquí! ¿Cuánto es? |
 | Duni ono. | Veinticinco. |
 | Ba akri dune. Irku ono. | Doy treinta. Devuelve cinco. |
-| Igli. Apizu pu be. Iha! | Gracias. Paz para ti. ¡Chao! |
+| Igli. Opizo pu be. Iha! | Gracias. Paz para ti. ¡Chao! |

@@ -42,7 +42,7 @@ Read both parts aloud, then change the names, the place and the time.
 | Pu iroda. Uku ne xiva iri? | To the hospital. Is there a lot of traffic? |
 | No. Abe te iye, uta ixo. | Little. We will go forward, then left. |
 | Iga ada. Igli! | Stop here. Thank you! |
-| Igli. Eyi po apizu! | Thank you. Go back in peace! |
+| Igli. Eyi po opizo! | Thank you. Go back in peace! |
 
 ## Talking about the weather
 
@@ -52,7 +52,7 @@ Read both parts aloud, then change the names, the place and the time.
 | Ha. La tali gi agisu. | Yes. And the wind is strong. |
 | Atizu, teli te adi. | Tomorrow, the rain will arrive. |
 | Ba gle tadu. Be gle ke? | I like summer. What do you like? |
-| Ba gle tudu, prosi la apizu pi disi. | I like winter, soup and peace at home. |
+| Ba gle tudu, prosi la opizo pi disi. | I like winter, soup and peace at home. |
 
 ## Family and goodbye
 
@@ -63,4 +63,4 @@ Read both parts aloud, then change the names, the place and the time.
 | Ba gle geri. | I like music. |
 | Uku ma ade atizu, pi tino? | Can you come tomorrow, in the afternoon? |
 | Ha, igli. Su atizu! | Yes, thank you. See you tomorrow! |
-| Su atizu. Apizu pu be! | See you tomorrow. Peace to you! |
+| Su atizu. Opizo pu be! | See you tomorrow. Peace to you! |

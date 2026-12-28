@@ -4,6 +4,18 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.047a (December 2026)
+
+Five-letter words now have clear shapes, and palindromes have a job.
+
+- **Palindromes are for ideas with no opposite and no degree.** Most of them join two halves that complete each other, the way *ikoki* joins *iko* to write and *oki* to read: *ivovi* karma, to plant and to harvest; *uvivu* kintsugi, to break and to repair; *isusi* breathing. There are 37 new ones.
+- **A..A makes it so:** *amira* to make happy, *arima* to make sad. **E..E is what you feel:** *egile* to be fond of, *egibe* to worry.
+- **E..O tightens and O..E completes:** *epibo* hunger and *obipe* fullness, *eribo* pain and *obire* relief, *emiho* hurt and *ohime* forgiveness. They are two halves, not opposites, and both have degrees: *epebo* is a lot of hunger.
+- **O..O has an opposite but no degrees:** *osivo* open, *oviso* closed. 52 words changed shape, and that made room for 26 new pairs, such as *atixu* patient and *uxita* impatient.
+- 39 four-letter words that only repeated a quality are gone, such as *diyi* stability, because *adiyu* already says it.
+- **Some old words now mean something else.** *akivu* was "on" and is now "experienced"; "on" is *okivo*. The study app moves your progress to the new words by itself.
+- The online translator is already on this version. The Windows and Android programs are still 0.046a.
+
 ## 0.046b (December 2026)
 
 - The translator now puts the degree before liking, loving and needing, in all four languages: `Ba gre gle isa`, I really like going out. It used to give `Ba gle gre pa isa`, which is wrong.

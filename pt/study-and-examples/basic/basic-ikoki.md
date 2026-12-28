@@ -192,11 +192,11 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *uzika* | errado, incorreto, erro | *akizu*, certo, acerto |
 | *abipu* | amigável, amigo, amizade, amiga | *upiba*, hostil, inimigo, inimizade |
 | *upiba* | hostil, inimigo, inimizade | *abipu*, amigável, amigo, amizade, amiga |
-| *apizu* | paz | *uzipa*, guerra |
-| *uzipa* | guerra | *apizu*, paz |
+| *opizo* | paz | *ozipo*, guerra |
+| *ozipo* | guerra | *opizo*, paz |
 | *abiru* | saudável, saúde | *uriba*, doente, doença |
 | *uriba* | doente, doença | *abiru*, saudável, saúde |
-| *alivu* | livre, liberdade | *uvila*, preso |
+| *olivo* | livre, liberdade | *ovilo*, preso |
 | *uriga* | cansado, esgotado, cansaço | *agiru*, disposto, disposição |
 | *umila* | medroso, medo | *alimu*, corajoso, coragem |
 | *ugiba* | bravo, zangado, furioso, raiva | *abigu*, calmo, calma |

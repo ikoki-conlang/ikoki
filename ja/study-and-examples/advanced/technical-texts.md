@@ -17,7 +17,7 @@
 | Da gi meza. | これが運命への愛です。 |
 | Pi tine, bi komivi uvima pa tina. | 朝、彼女は一日の困難を想像します。 |
 | Pi tinu, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 |
-| Uvira hu gi mozu: di gi naso pa diri. | 死は悪ではありません：自然の一部です。 |
+| Oviro hu gi mozu: di gi naso pa diri. | 死は悪ではありません：自然の一部です。 |
 | Abihu gi ufu moza. Nasu gi mozi. | 徳だけが善です。残りはどちらでもないものです。 |
 
 ## 地図と領土 · Kudi La Dabi
@@ -70,9 +70,9 @@
 | Vipe ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 |
 | Hobi ako kasi. | 鑑定人が書類を説明します。 |
-| Himu oki hevi: hebu gi ahivu. | 裁判官が判決を読みます：被告は無罪です。 |
+| Himu oki hevi: hebu gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 |
 | Hiba te havovi. | 検察官は控訴します。 |
-| Num gi uviha atu ita pa hayi. | 裁判が終わるまで、だれも有罪ではありません。 |
+| Num gi oviho atu ita pa hayi. | 裁判が終わるまで、だれも有罪ではありません。 |
 | Bame gi fi pu bu. | 法はだれにとっても等しいです。 |
 
 ## AIでプログラミング · Kakivi Po Kana
@@ -172,14 +172,14 @@
 | Naru uni neru unu. | マイナス二はゼロより小さいです。 |
 | Niri gi xi: di ona nira pi uni. | 直角は中心です：平角を二つに分けます。 |
 | Nore pa sosi pa seso gi nira. | 三角形の角の和は平角です。 |
-| Kurahi gi haki: nefe irbi huki. | 未知数は問いです：方程式が答えを隠しています。 |
+| Erikohi gi haki: nefe irbi huki. | 未知数は問いです：方程式が答えを隠しています。 |
 
 ## 短い対局 · Mabu ira
 
 | ikoki | 日本語 |
 |---|---|
 | Sifa agi gima. | 白がゲームを始めます。 |
-| Sifu uka po ahilu pa tra Sisilia. | 黒はシシリアン・ディフェンスで答えます。 |
+| Sifu uka po ohilo pa tra Sisilia. | 黒はシシリアン・ディフェンスで答えます。 |
 | Prede avo beta la desa: da gi gale. | ナイトがクイーンとルークを攻めます：これがフォークです。 |
 | Lizu galuvi prede. | ビショップがナイトをピンします。 |
 | Sifa geluvi uno desa: gola. | 白がルークを捨てます：すばらしい手です。 |

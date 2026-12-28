@@ -90,7 +90,6 @@ Matter and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *pigi* degree of success |  |  |
 | **U** | *puga* bonfire | *puge* flame | *pugi* fire | *pugo* ember | *pugu* spark |
 
 **Longer words:** *pugiva* lava, *pugivi* to burn.
@@ -106,14 +105,6 @@ Matter and making.
 
 **Longer words:** *pavisi* porcelain.
 
-## P-R: Opposites, emotion and manner
-
-Matter and life.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *piri* outlook on the future |  |  |
-
 ## P-S: Metals
 
 Matter and form.
@@ -121,7 +112,6 @@ Matter and form.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* gold | *pase* silver | *pasi* metal | *paso* copper | *pasu* iron |
-| **I** |  |  | *pisi* thickness |  |  |
 
 **Longer words:** *pasidi* mine, *pasisi* metal alloy, *pasivi* to mine, *pasose* brass, *pasosi* bronze, *pasusi* steel, *pasuso* lead.
 
@@ -182,7 +172,6 @@ Matter and depth.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *paya* diamond | *paye* pearl | *payi* crystal | *payo* ivory | *payu* marble |
-| **I** |  |  | *piyi* prominence |  |  |
 
 **Longer words:** *payiri* amber.
 
@@ -192,7 +181,6 @@ Matter and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *pizi* coexistence between peoples |  |  |
 | **U** | *puza* smoke | *puze* steam | *puzi* air |  | *puzu* vacuum |
 
 **Longer words:** *puzadi* chimney, *puziva* to pant.
@@ -214,6 +202,9 @@ Matter and height.
 | *anipu* | rich | *upina* | poor |
 | *agipu* | successful | *upiga* | unsuccessful |
 | *apixu* | advantageous | *uxipa* | disadvantageous |
-| *adipu* | public | *upida* | private |
-| *apizu* | peace | *uzipa* | war |
-| *apitu* | agreement | *utipa* | conflict |
+| *odipo* | public | *opido* | private |
+| *opizo* | peace | *ozipo* | war |
+| *opito* | agreement | *otipo* | conflict |
+| *apitu* | fresh | *utipa* | spoiled |
+| *apizu* | pure | *uzipa* | impure |
+| *adipu* | accessible | *upida* | inaccessible |

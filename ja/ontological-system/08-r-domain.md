@@ -279,7 +279,9 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | *arizu* | 見える | *uzira* | 見えない |
 | *ariyu* | 火の通った | *uyira* | 生の（火の通っていない） |
 | *ahiru* | 本当の | *uriha* | うその |
-| *arivu* | 生きている | *uvira* | 死んだ |
-| *aliru* | 肥えた | *urila* | 不毛な |
+| *orivo* | 生きている | *oviro* | 死んだ |
+| *oliro* | 肥えた | *orilo* | 不毛な |
 | *adiru* | 能力のある | *urida* | 能力のない |
 | *arixu* | よく育っている | *uxira* | 苦しんでいる |
+| *aliru* | 社交的な | *urila* | 孤独な |
+| *arivu* | 目覚めた | *uvira* | うとうとした |

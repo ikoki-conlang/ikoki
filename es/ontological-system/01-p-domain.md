@@ -90,7 +90,6 @@ Materia y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *pigi* grado de éxito |  |  |
 | **U** | *puga* fogata | *puge* llama (del fuego) | *pugi* fuego | *pugo* brasa | *pugu* chispa |
 
 **Palabras más largas:** *pugiva* lava, *pugivi* quemar.
@@ -106,14 +105,6 @@ Materia y hacer.
 
 **Palabras más largas:** *pavisi* porcelana.
 
-## P-R: Contrarios, emoción y carácter
-
-Materia y vida.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *piri* visión del futuro |  |  |
-
 ## P-S: Metales
 
 Materia y forma.
@@ -121,7 +112,6 @@ Materia y forma.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* oro | *pase* plata | *pasi* metal | *paso* cobre | *pasu* hierro |
-| **I** |  |  | *pisi* espesor |  |  |
 
 **Palabras más largas:** *pasidi* mina, *pasisi* aleación, *pasivi* minar, extraer mineral, *pasose* latón, *pasosi* bronce, *pasusi* acero, *pasuso* plomo.
 
@@ -182,7 +172,6 @@ Materia y profundidad.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* perla | *payi* cristal | *payo* marfil | *payu* mármol |
-| **I** |  |  | *piyi* realce, prominencia |  |  |
 
 **Palabras más largas:** *payiri* ámbar.
 
@@ -192,7 +181,6 @@ Materia y altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *pizi* convivencia entre pueblos |  |  |
 | **U** | *puza* humo | *puze* vapor | *puzi* aire |  | *puzu* vacío (sin aire) |
 
 **Palabras más largas:** *puzadi* chimenea (conducto de humo), *puziva* jadear.
@@ -214,6 +202,9 @@ Materia y altura.
 | *anipu* | rico | *upina* | pobre |
 | *agipu* | exitoso | *upiga* | fracasado |
 | *apixu* | ventajoso | *uxipa* | desventajoso |
-| *adipu* | público (cualidad) | *upida* | privado |
-| *apizu* | paz | *uzipa* | guerra |
-| *apitu* | acuerdo | *utipa* | conflicto |
+| *odipo* | público (cualidad) | *opido* | privado |
+| *opizo* | paz | *ozipo* | guerra |
+| *opito* | acuerdo | *otipo* | conflicto |
+| *apitu* | fresco | *utipa* | podrido |
+| *apizu* | puro | *uzipa* | impuro |
+| *adipu* | accesible | *upida* | inaccesible |

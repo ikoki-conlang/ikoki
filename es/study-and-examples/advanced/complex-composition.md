@@ -55,4 +55,4 @@ Si alguien lo hizo, esa persona es el sujeto. Si no se nombra a nadie, usa *nim*
 | ikoki | Español |
 |---|---|
 | Nim to aili ba. | Me contrataron. |
-| Dusi gi uvisa. | La puerta está cerrada. |
+| Dusi gi oviso. | La puerta está cerrada. |

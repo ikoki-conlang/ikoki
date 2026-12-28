@@ -17,7 +17,7 @@
 | Da gi meza. | Esto es el amor al destino. |
 | Pi tine, bi komivi uvima pa tina. | Por la mañana, ella imagina las dificultades del día. |
 | Pi tinu, bi gekovi ke vi bi to avu. | Por la noche, ella verifica lo que hizo. |
-| Uvira hu gi mozu: di gi naso pa diri. | La muerte no es un mal: es parte de la naturaleza. |
+| Oviro hu gi mozu: di gi naso pa diri. | La muerte no es un mal: es parte de la naturaleza. |
 | Abihu gi ufu moza. Nasu gi mozi. | La virtud es el único bien. El resto es indiferente. |
 
 ## El mapa y el territorio · Kudi La Dabi
@@ -70,9 +70,9 @@
 | Vipe ova hebu: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
 | Hoxo hivavi eho. | El testigo jura decir la verdad. |
 | Hobi ako kasi. | El perito explica el documento. |
-| Himu oki hevi: hebu gi ahivu. | El juez lee la decisión judicial: el reo es inocente. |
+| Himu oki hevi: hebu gi ohivo. | El juez lee la decisión judicial: el reo es inocente. |
 | Hiba te havovi. | El fiscal va a apelar. |
-| Num gi uviha atu ita pa hayi. | Nadie es culpable antes del fin del proceso judicial. |
+| Num gi oviho atu ita pa hayi. | Nadie es culpable antes del fin del proceso judicial. |
 | Bame gi fi pu bu. | La ley es igual para todos. |
 
 ## Programar con IA · Kakivi Po Kana
@@ -172,14 +172,14 @@
 | Naru uni neru unu. | Menos dos es menor que cero. |
 | Niri gi xi: di ona nira pi uni. | El ángulo recto es el centro: divide el ángulo llano en dos. |
 | Nore pa sosi pa seso gi nira. | La suma de los ángulos de un triángulo es un ángulo llano. |
-| Kurahi gi haki: nefe irbi huki. | La incógnita es una pregunta: la ecuación esconde la respuesta. |
+| Erikohi gi haki: nefe irbi huki. | La incógnita es una pregunta: la ecuación esconde la respuesta. |
 
 ## Una partida corta · Mabu ira
 
 | ikoki | Español |
 |---|---|
 | Sifa agi gima. | Las blancas empiezan la partida. |
-| Sifu uka po ahilu pa tra Sisilia. | Las negras responden con la defensa siciliana. |
+| Sifu uka po ohilo pa tra Sisilia. | Las negras responden con la defensa siciliana. |
 | Prede avo beta la desa: da gi gale. | El caballo ataca la dama y la torre: esto es una horquilla. |
 | Lizu galuvi prede. | El alfil clava el caballo. |
 | Sifa geluvi uno desa: gola. | Las blancas sacrifican una torre: una jugada brillante. |

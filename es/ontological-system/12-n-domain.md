@@ -259,7 +259,10 @@ Cantidad y altura.
 | *anipu* | rico | *upina* | pobre |
 | *aminu* | barato | *unima* | caro |
 | *anitu* | posterior | *utina* | anterior |
-| *afinu* | par (número) | *unifa* | impar |
-| *adinu* | completo | *unida* | incompleto |
-| *aginu* | ganancia, beneficio | *uniga* | pérdida |
+| *ofino* | par (número) | *onifo* | impar |
+| *odino* | completo | *onido* | incompleto |
+| *ogino* | ganancia, beneficio | *onigo* | pérdida |
 | *alinu* | cooperativo | *unila* | opositor |
+| *afinu* | equilibrado | *unifa* | desequilibrado |
+| *adinu* | denso | *unida* | ralo |
+| *aginu* | creativo | *uniga* | repetitivo |

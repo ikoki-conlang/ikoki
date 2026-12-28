@@ -15,10 +15,14 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Partículas | CV, CCV, CVC | gramática | 164 |
 | Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 469 |
 | Verbos abstractos | aiCV, VCia | acciones que no se ven | 144 |
-| Cualidades con contrario | VCVCV | cómo son las cosas | 1,196 |
-| Nombres | CVCV | cosas, personas, lugares | 3,330 |
-| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 998 |
-| Compuestos | dos palabras o más | series, como meses y árboles | 404 |
+| Cualidades con contrario | VCVCV | cómo son las cosas | 1,404 |
+| Volver y sentir | aCVCa, eCVCe | hacer que sea así, sentir algo | 765 |
+| Lo que aprieta y lo que completa | eCVCo, oCVCe | hambre y saciedad, dolor y alivio | 115 |
+| Contrario sin grado | oCiCo | abierto y cerrado | 52 |
+| Palíndromos | igual al revés | ideas sin contrario y sin grado | 38 |
+| Nombres | CVCV | cosas, personas, lugares | 3,280 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 996 |
+| Compuestos | dos palabras o más | series, como meses y árboles | 394 |
 
 ## Cómo se arma una palabra de dos sílabas
 
@@ -52,7 +56,7 @@ Diez palabras salen de una pareja de consonantes:
 
 Un truco para recordar los lados: del lado positivo las consonantes siguen el alfabeto (*amiru*, M antes de R), y del otro lado van en contra (*urima*).
 
-Las parejas sin grado usan solo la I: *arivu* vivo, *uvira* muerto.
+Las parejas sin grado usan solo la I: *orivo* vivo, *oviro* muerto.
 
 ## Cómo se arma una palabra más larga
 

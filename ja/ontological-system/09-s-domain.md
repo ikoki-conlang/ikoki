@@ -232,5 +232,7 @@ _バージョン0.044a_
 | *abisu* | 明るい | *usiba* | 暗い |
 | *amisu* | ふつうの | *usima* | 変な |
 | *asitu* | 長持ちする | *utisa* | つかの間の |
-| *asiyu* | 外の | *uyisa* | 内部の |
-| *asivu* | 開いている | *uvisa* | 閉まっている |
+| *osiyo* | 外の | *oyiso* | 内部の |
+| *osivo* | 開いている | *oviso* | 閉まっている |
+| *asivu* | つやつやした | *uvisa* | つや消しの |
+| *asiyu* | 鮮明な | *uyisa* | ぼやけた |

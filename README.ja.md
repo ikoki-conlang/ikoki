@@ -48,7 +48,7 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 - [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/)：300語をカードで覚えるページ
 - [十のレッスン](ja/study-and-examples/lessons/README.md)：ゼロから、ドラゴンの小さな物語まで
 - [文法の体系](ja/docs/06-grammar-system.md)と[発音](ja/docs/02-phonology.md)
-- [テーマ別辞書](ja/dicionario/BY-SUBJECT.md)：6,705語
+- [テーマ別辞書](ja/dicionario/BY-SUBJECT.md)：7,821語
 - [オタクの単語集](ja/study-and-examples/basic/geek-pack.md)：アニメ、ゲーム、ファンタジー
 - [日本語の目次](ja/README.md)：すべてのページ
 

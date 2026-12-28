@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-6.705 entradas em 326 assuntos.
+7.821 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -22,12 +22,16 @@
 |---|---|
 | tevo | trégua |
 | tiva | oportunidade |
-| tevu | alívio |
+| obire | alívio |
 | tive | mudança |
 | tivi | situação |
 | teve | desafio |
 | tivo | obstáculo |
 | tivu | crise |
+| obare | alívio extremo |
+| obere | muito alívio |
+| obore | um pouco de alívio |
+| obure | quase nada de alívio |
 
 ## Agricultura e pecuária
 
@@ -1637,29 +1641,27 @@
 
 | Palavra | Português |
 |---|---|
-| apizu | paz |
-| uzipa | guerra |
-| pizi | convivência entre povos |
-| atixu | vitória |
-| uxita | derrota |
-| tixi | resultado de disputa |
-| apitu | acordo |
-| utipa | conflito |
+| opizo | paz |
+| ozipo | guerra |
+| otixo | vitória |
+| oxito | derrota |
+| opito | acordo |
+| otipo | conflito |
 | piti | negociação |
-| akixu | solução |
-| uxika | problema |
+| okixo | solução |
+| oxiko | problema |
 | xiki | questão |
-| aginu | lucro |
-| uniga | prejuízo |
+| ogino | lucro |
+| onigo | prejuízo |
 | nigi | balanço de contas |
-| alixu | bênção |
-| uxila | maldição |
+| olixo | bênção |
+| oxilo | maldição |
 | lixi | palavra que cai sobre alguém |
-| adizu | paraíso |
-| uzida | inferno |
+| odizo | paraíso |
+| ozido | inferno |
 | dizi | destino da alma |
-| ahilu | defesa |
-| uliha | acusação |
+| ohilo | defesa |
+| oliho | acusação |
 
 ## Contrários, corpo e força
 
@@ -1687,7 +1689,7 @@
 | usuga | minimamente fraco |
 | agaru | extremamente disposto |
 | ageru | muito disposto |
-| agiru | disposto, disposição |
+| agiru | disposto |
 | agoru | um pouco disposto |
 | aguru | minimamente disposto |
 | uraga | extremamente cansado, exausto, exaustão |
@@ -1736,7 +1738,6 @@
 | uxiba | bêbado, embriaguez |
 | uxoba | um pouco bêbado, tonto |
 | uxuba | minimamente bêbado |
-| bixi | estado dos sentidos |
 | abadu | extremamente jovem |
 | abedu | muito jovem |
 | abidu | jovem |
@@ -1767,6 +1768,16 @@
 | uxira | sofrido, sofrimento |
 | uxora | um pouco sofrido |
 | uxura | minimamente sofrido |
+| agazu | extremamente ágil |
+| agezu | muito ágil |
+| agizu | ágil, agilidade |
+| agozu | um pouco ágil |
+| aguzu | minimamente ágil |
+| uzaga | extremamente desajeitado |
+| uzega | muito desajeitado |
+| uziga | desajeitado |
+| uzoga | um pouco desajeitado |
+| uzuga | minimamente desajeitado |
 
 ## Contrários, emoção e jeito
 
@@ -1942,7 +1953,6 @@
 | upila | infiel, traição, infidelidade |
 | upola | um pouco infiel |
 | upula | minimamente infiel |
-| lipi | grau de lealdade |
 | abalu | extremamente engraçado |
 | abelu | muito engraçado |
 | abilu | engraçado, brincalhão |
@@ -1997,7 +2007,6 @@
 | utita | infantil, imaturidade |
 | utota | um pouco infantil |
 | ututa | minimamente infantil |
-| titi | grau de maturidade |
 | akatu | extremamente curioso |
 | aketu | muito curioso |
 | akitu | curioso, curiosidade |
@@ -2030,7 +2039,6 @@
 | ukiba | ingênuo |
 | ukoba | um pouco ingênuo |
 | ukuba | minimamente ingênuo |
-| kibi | malícia |
 | akayu | extremamente atento |
 | akeyu | muito atento |
 | akiyu | atento |
@@ -2041,7 +2049,6 @@
 | uyika | distraído, distração |
 | uyoka | um pouco distraído |
 | uyuka | minimamente distraído |
-| yiki | grau de atenção |
 | alatu | extremamente satisfeito |
 | aletu | muito satisfeito |
 | alitu | satisfeito, satisfação, contentamento, contente |
@@ -2052,7 +2059,6 @@
 | utila | insatisfeito, insatisfação |
 | utola | um pouco insatisfeito |
 | utula | minimamente insatisfeito |
-| liti | grau de satisfação |
 | aparu | extremamente otimista |
 | aperu | muito otimista |
 | apiru | otimista, otimismo |
@@ -2063,7 +2069,6 @@
 | uripa | pessimista, pessimismo |
 | uropa | um pouco pessimista |
 | urupa | minimamente pessimista |
-| piri | visão do futuro |
 | agayu | extremamente orgulhoso |
 | ageyu | muito orgulhoso |
 | agiyu | orgulhoso, orgulho |
@@ -2074,7 +2079,6 @@
 | uyiga | envergonhado, vergonha, constrangido |
 | uyoga | um pouco envergonhado |
 | uyuga | minimamente envergonhado |
-| yigi | amor-próprio |
 | afaru | extremamente confiante |
 | aferu | muito confiante |
 | afiru | confiante, confiança |
@@ -2085,7 +2089,6 @@
 | urifa | desconfiado, desconfiança |
 | urofa | um pouco desconfiado |
 | urufa | minimamente desconfiado |
-| firi | grau de confiança |
 | adagu | extremamente grato |
 | adegu | muito grato |
 | adigu | grato, gratidão, agradecido |
@@ -2096,7 +2099,6 @@
 | ugida | ingrato, ingratidão |
 | ugoda | um pouco ingrato |
 | uguda | minimamente ingrato |
-| digi | grau de gratidão |
 | ahaxu | extremamente honrado |
 | ahexu | muito honrado |
 | ahixu | honrado, honra |
@@ -2107,7 +2109,6 @@
 | uxiha | desonrado, desonra |
 | uxoha | um pouco desonrado |
 | uxuha | minimamente desonrado |
-| hixi | grau de honra |
 | abahu | extremamente virtuoso |
 | abehu | muito virtuoso |
 | abihu | virtuoso, virtude |
@@ -2158,6 +2159,86 @@
 | ulila | assustador, arrepiante |
 | ulola | um pouco assustador |
 | ulula | minimamente assustador |
+| alaru | extremamente sociável |
+| aleru | muito sociável |
+| aliru | sociável, sociabilidade |
+| aloru | um pouco sociável |
+| aluru | minimamente sociável |
+| urala | extremamente solitário |
+| urela | muito solitário |
+| urila | solitário |
+| urola | um pouco solitário |
+| urula | minimamente solitário |
+| alavu | extremamente afetuoso |
+| alevu | muito afetuoso |
+| alivu | afetuoso, ternura |
+| alovu | um pouco afetuoso |
+| aluvu | minimamente afetuoso |
+| uvala | extremamente distante |
+| uvela | muito distante |
+| uvila | distante, frieza de gesto |
+| uvola | um pouco distante |
+| uvula | minimamente distante |
+| amaxu | extremamente relaxado |
+| amexu | muito relaxado |
+| amixu | relaxado, relaxamento |
+| amoxu | um pouco relaxado |
+| amuxu | minimamente relaxado |
+| uxama | extremamente tenso |
+| uxema | muito tenso |
+| uxima | tenso |
+| uxoma | um pouco tenso |
+| uxuma | minimamente tenso |
+| ahavu | extremamente responsável |
+| ahevu | muito responsável |
+| ahivu | responsável, senso de responsabilidade |
+| ahovu | um pouco responsável |
+| ahuvu | minimamente responsável |
+| uvaha | extremamente irresponsável |
+| uveha | muito irresponsável |
+| uviha | irresponsável, irresponsabilidade |
+| uvoha | um pouco irresponsável |
+| uvuha | minimamente irresponsável |
+| ahalu | extremamente obediente |
+| ahelu | muito obediente |
+| ahilu | obediente, obediência |
+| aholu | um pouco obediente |
+| ahulu | minimamente obediente |
+| ulaha | extremamente desobediente |
+| uleha | muito desobediente |
+| uliha | desobediente, desobediência |
+| uloha | um pouco desobediente |
+| uluha | minimamente desobediente |
+| alazu | extremamente delicado |
+| alezu | muito delicado |
+| alizu | delicado, delicadeza |
+| alozu | um pouco delicado |
+| aluzu | minimamente delicado |
+| uzala | extremamente bruto |
+| uzela | muito bruto |
+| uzila | bruto, brutalidade |
+| uzola | um pouco bruto |
+| uzula | minimamente bruto |
+| ataxu | extremamente paciente |
+| atexu | muito paciente |
+| atixu | paciente, que tem paciência |
+| atoxu | um pouco paciente |
+| atuxu | minimamente paciente |
+| uxata | extremamente impaciente |
+| uxeta | muito impaciente |
+| uxita | impaciente, impaciência |
+| uxota | um pouco impaciente |
+| uxuta | minimamente impaciente |
+| ezilo | desencantado |
+| ezalo | extremamente desencantado |
+| ezelo | muito desencantado |
+| ezolo | um pouco desencantado |
+| ezulo | minimamente desencantado |
+| olize | encantado |
+| olaze | extremamente encantado |
+| oleze | muito encantado |
+| oloze | um pouco encantado |
+| oluze | minimamente encantado |
 
 ## Contrários, forma e matéria
 
@@ -2293,7 +2374,6 @@
 | usipa | fino |
 | usopa | um pouco fino |
 | usupa | minimamente fino |
-| pisi | espessura |
 | ahasu | extremamente resistente |
 | ahesu | muito resistente |
 | ahisu | resistente, firme |
@@ -2304,7 +2384,6 @@
 | usiha | frágil, fragilidade |
 | usoha | um pouco frágil |
 | usuha | minimamente frágil |
-| hisi | grau de resistência |
 | avaxu | extremamente afiado |
 | avexu | muito afiado |
 | avixu | afiado |
@@ -2326,7 +2405,6 @@
 | uzixa | opaco |
 | uzoxa | um pouco opaco |
 | uzuxa | minimamente opaco |
-| zixi | grau de transparência |
 | adayu | extremamente estável |
 | adeyu | muito estável |
 | adiyu | estável |
@@ -2337,7 +2415,46 @@
 | uyida | instável |
 | uyoda | um pouco instável |
 | uyuda | minimamente instável |
-| diyi | estabilidade |
+| apatu | extremamente fresco |
+| apetu | muito fresco |
+| apitu | fresco, frescor |
+| apotu | um pouco fresco |
+| aputu | minimamente fresco |
+| utapa | extremamente estragado |
+| utepa | muito estragado |
+| utipa | estragado |
+| utopa | um pouco estragado |
+| utupa | minimamente estragado |
+| apazu | extremamente puro |
+| apezu | muito puro |
+| apizu | puro, pureza |
+| apozu | um pouco puro |
+| apuzu | minimamente puro |
+| uzapa | extremamente impuro |
+| uzepa | muito impuro |
+| uzipa | impuro, impureza |
+| uzopa | um pouco impuro |
+| uzupa | minimamente impuro |
+| adanu | extremamente denso |
+| adenu | muito denso |
+| adinu | denso, densidade |
+| adonu | um pouco denso |
+| adunu | minimamente denso |
+| unada | extremamente ralo |
+| uneda | muito ralo |
+| unida | ralo |
+| unoda | um pouco ralo |
+| unuda | minimamente ralo |
+| asavu | extremamente brilhante |
+| asevu | muito brilhante |
+| asivu | brilhante, brilho |
+| asovu | um pouco brilhante |
+| asuvu | minimamente brilhante |
+| uvasa | extremamente fosco |
+| uvesa | muito fosco |
+| uvisa | fosco |
+| uvosa | um pouco fosco |
+| uvusa | minimamente fosco |
 
 ## Contrários, posse e tempo
 
@@ -2423,7 +2540,6 @@
 | uxifa | irregular |
 | uxofa | um pouco irregular |
 | uxufa | minimamente irregular |
-| fixi | regularidade |
 | adafu | extremamente disponível |
 | adefu | muito disponível |
 | adifu | disponível |
@@ -2434,7 +2550,6 @@
 | ufida | indisponível |
 | ufoda | um pouco indisponível |
 | ufuda | minimamente indisponível |
-| fidi | disponibilidade |
 | atayu | extremamente moderno |
 | ateyu | muito moderno |
 | atiyu | moderno |
@@ -2445,7 +2560,6 @@
 | uyita | antiquado |
 | uyota | um pouco antiquado |
 | uyuta | minimamente antiquado |
-| tiyi | grau de atualidade |
 | agapu | extremamente bem-sucedido |
 | agepu | muito bem-sucedido |
 | agipu | bem-sucedido, sucesso |
@@ -2456,7 +2570,6 @@
 | upiga | fracassado, fracasso |
 | upoga | um pouco fracassado |
 | upuga | minimamente fracassado |
-| pigi | grau de sucesso |
 | agatu | extremamente sortudo |
 | agetu | muito sortudo |
 | agitu | sortudo, sorte |
@@ -2467,7 +2580,6 @@
 | utiga | azarado, azar |
 | utoga | um pouco azarado |
 | utuga | minimamente azarado |
-| tigi | grau de sorte |
 | apaxu | extremamente vantajoso |
 | apexu | muito vantajoso |
 | apixu | vantajoso, vantagem |
@@ -2489,59 +2601,53 @@
 | uziba | escasso, escassez |
 | uzoba | um pouco escasso |
 | uzuba | minimamente escasso |
-| zibi | grau de fartura |
 
 ## Contrários, sem grau
 
 | Palavra | Português |
 |---|---|
-| arivu | vivo |
-| uvira | morto, morte |
-| ahivu | inocente, inocência |
-| uviha | culpado, culpa |
-| adipu | público |
-| upida | privado |
-| asiyu | externo, exterior, o lado de fora |
-| uyisa | interno, interior, o lado de dentro |
-| asivu | aberto |
-| uvisa | fechado |
-| akivu | ligado |
-| uvika | desligado |
-| alivu | livre, liberdade |
-| uvila | preso |
-| livi | situação de liberdade |
-| adihu | presente, presença |
-| uhida | ausente, ausência |
-| agizu | positivo |
-| uziga | negativo |
-| afinu | par |
-| unifa | ímpar |
-| aliru | fértil, fertilidade |
-| urila | estéril, esterilidade |
-| alizu | sagrado |
-| uzila | profano |
+| orivo | vivo |
+| oviro | morto, morte |
+| ohivo | inocente, inocência |
+| oviho | culpado, culpa |
+| odipo | público |
+| opido | privado |
+| osiyo | externo, exterior, o lado de fora |
+| oyiso | interno, interior, o lado de dentro |
+| osivo | aberto |
+| oviso | fechado |
+| okivo | ligado |
+| oviko | desligado |
+| olivo | livre, liberdade |
+| ovilo | preso |
+| odiho | presente, presença |
+| ohido | ausente, ausência |
+| ogizo | positivo |
+| ozigo | negativo |
+| ofino | par |
+| onifo | ímpar |
+| oliro | fértil, fertilidade |
+| orilo | estéril, esterilidade |
+| olizo | sagrado |
+| ozilo | profano |
 | atezu | depois de amanhã |
 | atizu | amanhã |
 | uzeta | anteontem |
 | uzita | ontem |
 | tizi | hoje |
-| aviyu | ativo |
-| uyiva | passivo |
-| viyi | modo de agir |
-| amixu | voluntário |
-| uxima | forçado |
-| mixi | vontade própria |
-| afiyu | absoluto |
-| uyifa | relativo |
+| oviyo | ativo |
+| oyivo | passivo |
+| omixo | voluntário |
+| oximo | forçado |
+| ofiyo | absoluto |
+| oyifo | relativo |
 | fiyi | referência |
-| avizu | automático |
-| uziva | manual |
-| vizi | modo de funcionar |
-| adixu | inteiro |
-| uxida | quebrado |
-| xidi | estado de conservação |
-| adinu | completo, pronto |
-| unida | incompleto, parcial |
+| ovizo | automático |
+| ozivo | manual |
+| odixo | inteiro |
+| oxido | quebrado |
+| odino | completo, pronto |
+| onido | incompleto, parcial |
 | dini | completude |
 
 ## Contrários, sentidos
@@ -2628,7 +2734,36 @@
 | uyima | desagradável, desagrado |
 | uyoma | um pouco desagradável |
 | uyuma | minimamente desagradável |
-| miyi | agrado |
+| aravu | extremamente acordado |
+| arevu | muito acordado |
+| arivu | acordado, desperto |
+| arovu | um pouco acordado |
+| aruvu | minimamente acordado |
+| uvara | extremamente sonolento |
+| uvera | muito sonolento |
+| uvira | sonolento, sonolência |
+| uvora | um pouco sonolento |
+| uvura | minimamente sonolento |
+| adahu | extremamente saboroso |
+| adehu | muito saboroso |
+| adihu | saboroso, sabor bom |
+| adohu | um pouco saboroso |
+| aduhu | minimamente saboroso |
+| uhada | extremamente sem gosto |
+| uheda | muito sem gosto |
+| uhida | sem gosto, insosso |
+| uhoda | um pouco sem gosto |
+| uhuda | minimamente sem gosto |
+| asayu | extremamente nítido |
+| aseyu | muito nítido |
+| asiyu | nítido, nitidez |
+| asoyu | um pouco nítido |
+| asuyu | minimamente nítido |
+| uyasa | extremamente borrado |
+| uyesa | muito borrado |
+| uyisa | borrado |
+| uyosa | um pouco borrado |
+| uyusa | minimamente borrado |
 
 ## Contrários, valor e julgamento
 
@@ -2804,7 +2939,6 @@
 | ugifa | inadequado |
 | ugofa | um pouco inadequado, insuficiente |
 | ugufa | minimamente inadequado |
-| figi | adequação |
 | afavu | extremamente favorável |
 | afevu | muito favorável |
 | afivu | favorável |
@@ -2815,7 +2949,6 @@
 | uvifa | desfavorável |
 | uvofa | um pouco desfavorável |
 | uvufa | minimamente desfavorável |
-| fivi | posição sobre algo |
 | amapu | extremamente obrigatório |
 | amepu | muito obrigatório, necessário por regra |
 | amipu | obrigatório |
@@ -2826,7 +2959,6 @@
 | upima | opcional |
 | upoma | um pouco opcional |
 | upuma | minimamente opcional |
-| mipi | grau de exigência |
 | azazu | extremamente superior |
 | azezu | muito superior |
 | azizu | superior |
@@ -2837,7 +2969,6 @@
 | uziza | inferior |
 | uzoza | um pouco inferior |
 | uzuza | minimamente inferior |
-| zizi | posição na escala |
 | afazu | extremamente principal |
 | afezu | muito principal |
 | afizu | principal |
@@ -2848,7 +2979,6 @@
 | uzifa | secundário |
 | uzofa | um pouco secundário |
 | uzufa | minimamente secundário |
-| fizi | grau de prioridade |
 | afafu | extremamente geral |
 | afefu | muito geral |
 | afifu | geral |
@@ -2870,7 +3000,6 @@
 | uniha | desnecessário |
 | unoha | um pouco desnecessário |
 | unuha | minimamente desnecessário |
-| hini | grau de necessidade |
 | ahayu | extremamente imparcial |
 | aheyu | muito imparcial |
 | ahiyu | imparcial, neutro |
@@ -2892,7 +3021,6 @@
 | uyixa | indireto |
 | uyoxa | um pouco indireto |
 | uyuxa | minimamente indireto |
-| xiyi | tipo de caminho |
 | apayu | extremamente especial, extraordinário |
 | apeyu | muito especial, notável |
 | apiyu | especial |
@@ -2903,7 +3031,6 @@
 | uyipa | banal |
 | uyopa | um pouco banal |
 | uyupa | minimamente banal |
-| piyi | destaque |
 | ahazu | extremamente convicto |
 | ahezu | muito convicto, convicção |
 | ahizu | convicto, certeza |
@@ -2914,7 +3041,6 @@
 | uziha | em dúvida, dúvida |
 | uzoha | um pouco em dúvida, suspeita |
 | uzuha | minimamente em dúvida |
-| zihi | grau de certeza |
 | ayazu | extremamente refinado, sofisticado, elegante |
 | ayezu | muito refinado |
 | ayizu | refinado |
@@ -2925,7 +3051,116 @@
 | uziya | tosco, bruto |
 | uzoya | um pouco tosco |
 | uzuya | minimamente tosco |
-| yizi | grau de refinamento |
+| akavu | extremamente experiente |
+| akevu | muito experiente |
+| akivu | experiente, experiência |
+| akovu | um pouco experiente |
+| akuvu | minimamente experiente |
+| uvaka | extremamente inexperiente |
+| uveka | muito inexperiente |
+| uvika | inexperiente, inexperiência |
+| uvoka | um pouco inexperiente |
+| uvuka | minimamente inexperiente |
+| akaxu | extremamente preciso |
+| akexu | muito preciso |
+| akixu | preciso, precisão |
+| akoxu | um pouco preciso |
+| akuxu | minimamente preciso |
+| uxaka | extremamente impreciso |
+| uxeka | muito impreciso |
+| uxika | impreciso, imprecisão |
+| uxoka | um pouco impreciso |
+| uxuka | minimamente impreciso |
+| avayu | extremamente eficiente |
+| aveyu | muito eficiente |
+| aviyu | eficiente, eficiência |
+| avoyu | um pouco eficiente |
+| avuyu | minimamente eficiente |
+| uyava | extremamente ineficiente |
+| uyeva | muito ineficiente |
+| uyiva | ineficiente, ineficiência |
+| uyova | um pouco ineficiente |
+| uyuva | minimamente ineficiente |
+| afanu | extremamente equilibrado |
+| afenu | muito equilibrado |
+| afinu | equilibrado |
+| afonu | um pouco equilibrado |
+| afunu | minimamente equilibrado |
+| unafa | extremamente desequilibrado |
+| unefa | muito desequilibrado |
+| unifa | desequilibrado, desequilíbrio |
+| unofa | um pouco desequilibrado |
+| unufa | minimamente desequilibrado |
+| adaxu | extremamente natural |
+| adexu | muito natural |
+| adixu | natural, naturalidade |
+| adoxu | um pouco natural |
+| aduxu | minimamente natural |
+| uxada | extremamente artificial |
+| uxeda | muito artificial |
+| uxida | artificial, artificialidade |
+| uxoda | um pouco artificial |
+| uxuda | minimamente artificial |
+| aganu | extremamente criativo |
+| agenu | muito criativo |
+| aginu | criativo, inventividade |
+| agonu | um pouco criativo |
+| agunu | minimamente criativo |
+| unaga | extremamente repetitivo |
+| unega | muito repetitivo |
+| uniga | repetitivo |
+| unoga | um pouco repetitivo |
+| unuga | minimamente repetitivo |
+| afayu | extremamente discreto |
+| afeyu | muito discreto |
+| afiyu | discreto, discrição |
+| afoyu | um pouco discreto |
+| afuyu | minimamente discreto |
+| uyafa | extremamente chamativo |
+| uyefa | muito chamativo |
+| uyifa | chamativo |
+| uyofa | um pouco chamativo |
+| uyufa | minimamente chamativo |
+| avazu | extremamente profissional |
+| avezu | muito profissional |
+| avizu | profissional, profissionalismo |
+| avozu | um pouco profissional |
+| avuzu | minimamente profissional |
+| uzava | extremamente amador |
+| uzeva | muito amador |
+| uziva | amador, amadorismo |
+| uzova | um pouco amador |
+| uzuva | minimamente amador |
+| alaxu | extremamente elegante no vestir |
+| alexu | muito elegante no vestir |
+| alixu | elegante no vestir, capricho |
+| aloxu | um pouco elegante no vestir |
+| aluxu | minimamente elegante no vestir |
+| uxala | extremamente desleixado |
+| uxela | muito desleixado |
+| uxila | desleixado |
+| uxola | um pouco desleixado |
+| uxula | minimamente desleixado |
+| adazu | extremamente permissivo |
+| adezu | muito permissivo |
+| adizu | permissivo, permissividade |
+| adozu | um pouco permissivo |
+| aduzu | minimamente permissivo |
+| uzada | extremamente rígido |
+| uzeda | muito rígido |
+| uzida | rígido, rigor |
+| uzoda | um pouco rígido |
+| uzuda | minimamente rígido |
+| adapu | extremamente acessível |
+| adepu | muito acessível |
+| adipu | acessível, acessibilidade |
+| adopu | um pouco acessível |
+| adupu | minimamente acessível |
+| upada | extremamente inacessível |
+| upeda | muito inacessível |
+| upida | inacessível |
+| upoda | um pouco inacessível |
+| upuda | minimamente inacessível |
 
 ## Convivência
 
@@ -3215,7 +3450,7 @@
 | pribe | chuveiro |
 | pribi | pia |
 | pribo | torneira |
-| pribu | ralo |
+| pribu | ralo (caldo) |
 | proba | perfume |
 | probe | creme de pele, hidratante |
 | probi | cosmético |
@@ -3457,10 +3692,22 @@
 | Palavra | Português |
 |---|---|
 | muru | solidão |
-| muri | mágoa |
-| mura | ciúme |
-| mure | inveja |
+| emiho | mágoa |
+| emilo | ciúme |
+| enimo | inveja |
 | muro | decepção |
+| emaho | mágoa extrema |
+| emeho | muita mágoa |
+| emoho | um pouco de mágoa |
+| emuho | quase nada de mágoa |
+| enamo | inveja extrema |
+| enemo | muita inveja |
+| enomo | um pouco de inveja |
+| enumo | quase nada de inveja |
+| emalo | ciúme extremo |
+| emelo | muito ciúme |
+| emolo | um pouco de ciúme |
+| emulo | quase nada de ciúme |
 
 ## Duração e compasso
 
@@ -3532,21 +3779,43 @@
 | Palavra | Português |
 |---|---|
 | mera | esperança |
-| meri | surpresa, espanto |
+| emifo | surpresa, espanto |
 | mire | encanto |
 | miri | emoção |
-| mero | saudade |
+| erimo | saudade |
 | mere | preocupação |
 | meru | arrependimento, remorso |
 | alimuri | tomilho |
-| merori | alecrim |
+| erimori | alecrim |
 | urimahi | lamento |
-| merevi | preocupar-se |
-| merivi | surpreender |
+| emifovi | surpreender |
 | mirevi | encantar, impressionar |
-| apizuri | maracujá |
+| opizori | maracujá |
 | meruvi | arrepender-se |
 | urimari | salgueiro |
+| eramo | saudade extrema |
+| eremo | muita saudade |
+| eromo | um pouco de saudade |
+| erumo | quase nada de saudade |
+| omine | inspiração no outro |
+| omane | inspiração extrema |
+| omene | muita inspiração |
+| omone | um pouco de inspiração |
+| omune | quase nada de inspiração |
+| olime | segurança no amor |
+| olame | segurança no amor extrema |
+| oleme | muita segurança no amor |
+| olome | um pouco de segurança no amor |
+| olume | quase nada de segurança no amor |
+| emafo | surpresa extrema |
+| emefo | muita surpresa |
+| emofo | um pouco de surpresa |
+| emufo | quase nada de surpresa |
+| ofime | previsibilidade, sem surpresa |
+| ofame | previsibilidade extrema |
+| ofeme | muita previsibilidade |
+| ofome | um pouco de previsibilidade |
+| ofume | quase nada de previsibilidade |
 
 ## Encontro, pares
 
@@ -4103,7 +4372,7 @@
 | tuna unu | meia-noite |
 | bisisa pa dire | casca de árvore |
 | afimu bre kohu | nome bonito |
-| uxida vela | corda arrebentada |
+| oxido vela | corda arrebentada |
 | tudo preli | flor de geada |
 | afimu bra | macio |
 | zo dasi | muro baixo |
@@ -4156,13 +4425,9 @@
 | pa deba | nacional |
 | pa mabe | social |
 | pa biti | humano |
-| kre mega | com fome |
-| kre mege | com sede |
-| pa diri | natural |
+| kre epibo | com fome |
+| kre esibo | com sede |
 | pa maba | do povo |
-| kre meva | responsável |
-| pa lava | profissional |
-| pe meva | irresponsável |
 | kre mava | poderoso |
 | pe mava | sem poder, indefeso |
 | pi ahiru | na verdade |
@@ -4243,7 +4508,7 @@
 | huri pa himi | segredo de justiça |
 | ova ibi | legítima defesa |
 | nope pa boti | pensão alimentícia |
-| asivu kano | código aberto |
+| osivo kano | código aberto |
 | kera pa kona | sistema operacional |
 | dru hera | realidade virtual |
 | hoki pa kaki | linguagem de programação |
@@ -4263,7 +4528,7 @@
 | kusi pa nati | diário de operações |
 | kane pa nati | robô de operações, expert advisor |
 | nuso nema | par de moedas |
-| vuri pu aginu | relação risco-retorno |
+| vuri pu ogino | relação risco-retorno |
 | afahu nobe | taxa básica de juros |
 | ilgo nati | operação por vingança |
 | gihi sisi | pauta musical |
@@ -4305,8 +4570,8 @@
 | me goli | lance forçado |
 | dali gimi | meio-jogo |
 | ita gimi | final de jogo, final de partida |
-| ahilu pa tra Sisilia | defesa siciliana |
-| ahilu pa tra Franisa | defesa francesa |
+| ohilo pa tra Sisilia | defesa siciliana |
+| ohilo pa tra Franisa | defesa francesa |
 | tise pa tra Italia | abertura italiana |
 | tise pa tra Esipana | abertura espanhola, Ruy López |
 | beta gelo | gambito da dama |
@@ -4316,7 +4581,6 @@
 | xe beta | ala da dama |
 | gu pali | descongelar |
 | hu bimu | desigualdade |
-| ilo gle | agradar |
 | egi agi | recomeçar, reiniciar |
 | egi ovu | reconstruir |
 | egi bri | rever |
@@ -4329,32 +4593,28 @@
 | egi ukri | retomar |
 | eda epo | percorrer |
 | gi odo | comparecer |
-| ilo alitu | satisfazer |
-| ilo afitu | renovar |
-| ilo uriga | cansar |
 | ve huri | secreto |
 | hu ika | inesquecível |
 | ve mere | preocupado |
-| ve muri | magoado |
+| ve emiho | magoado |
 | ve meru | arrependido |
-| ve meri | surpreso |
-| ve mero | nostálgico, saudoso |
+| ve emifo | surpreso |
+| ve erimo | nostálgico, saudoso |
 | ve mera | esperançoso |
 | ve maga | apaixonado |
-| ve mura | ciumento |
-| ve mure | invejoso |
+| ve emilo | ciumento |
+| ve enimo | invejoso |
 | ve miga | ambicioso |
 | ve mige | interessado |
 | ve masi | bem-humorado |
 | ve muro | decepcionado, frustrado |
 | ve mesi | sensível |
-| ve mosi | tenso |
 | ve moso | ansioso |
 | ve mizo | aflito |
 | ve mazo | impulsivo |
 | ve lome | carinhoso |
 | ve lope | compassivo |
-| ve tevu | aliviado |
+| ve obire | aliviado |
 | ve vuro | assustado |
 | ve buko | estressado |
 | ve mavu | submisso |
@@ -4365,7 +4625,6 @@
 | ve mevu | descuidado |
 | pe mesi | insensível |
 | emu amazu | carente |
-| ve koma | criativo |
 | so ye | impedimento no futebol |
 | prani dire | macieira |
 | preni dire | laranjeira |
@@ -4393,7 +4652,7 @@
 | ve give | produtivo |
 | ve sepu | venenoso, tóxico |
 | ve heka | polêmico |
-| ve bori | dolorido, doloroso |
+| ve eribo | dolorido, doloroso |
 | ve keri | rigoroso, severo |
 | upe disi | sem-teto |
 | irka novo | pegar emprestado |
@@ -4963,12 +5222,21 @@
 | kore | escolha |
 | kori | opção |
 | koro | exceção |
-| kura | mistério |
+| eriko | mistério |
 | kure | enigma |
 | kuri | mito, lenda |
 | kuro | truque |
 | karivi | justificar |
-| kurahi | incógnita |
+| erikohi | incógnita |
+| erako | mistério extremo |
+| ereko | muito mistério |
+| eroko | um pouco de mistério |
+| eruko | quase nada de mistério |
+| okire | obviedade, sem mistério |
+| okare | obviedade extrema |
+| okere | muita obviedade |
+| okore | um pouco de obviedade |
+| okure | quase nada de obviedade |
 
 ## Imagem
 
@@ -5002,8 +5270,8 @@
 | mage | prazer |
 | magi | desejo |
 | magu | gosto, preferência |
-| mega | fome |
-| mege | sede |
+| epibo | fome |
+| esibo | sede |
 | megi | necessidade |
 | megu | enjoo |
 | miga | ambição |
@@ -5011,9 +5279,32 @@
 | migi | vontade |
 | magivi | desejar |
 | magevi | apreciar |
-| megati | jejum |
+| epiboti | jejum |
 | mago | atração |
 | magofi | homossexual, gay, lésbica |
+| epabo | fome extrema |
+| epebo | muita fome |
+| epobo | um pouco de fome |
+| epubo | quase nada de fome |
+| obipe | saciedade, barriga cheia |
+| obape | saciedade extrema |
+| obepe | muita saciedade |
+| obope | um pouco de saciedade |
+| obupe | quase nada de saciedade |
+| esabo | sede extrema |
+| esebo | muita sede |
+| esobo | um pouco de sede |
+| esubo | quase nada de sede |
+| obise | sede matada, saciedade de bebida |
+| obase | sede matada extrema |
+| obese | muita sede matada |
+| obose | um pouco de sede matada |
+| obuse | quase nada de sede matada |
+| obite | disposição |
+| obate | disposição extrema |
+| obete | muita disposição |
+| obote | um pouco de disposição |
+| obute | quase nada de disposição |
 
 ## Ingredientes
 
@@ -5284,12 +5575,27 @@
 | lomi | contato |
 | lomo | cutucão |
 | lomu | tapa |
-| luma | perdão |
+| ohime | perdão |
 | lume | reconciliação |
 | limevi | considerar |
 | lemivi | interagir |
 | lomavi | beijar |
 | lumi | empatia |
+| ohame | perdão extremo |
+| oheme | muito perdão |
+| ohome | um pouco de perdão |
+| ohume | quase nada de perdão |
+| epilo | rivalidade |
+| epalo | rivalidade extrema |
+| epelo | muita rivalidade |
+| epolo | um pouco de rivalidade |
+| epulo | quase nada de rivalidade |
+| olipe | companheirismo, parceria de vida |
+| olape | companheirismo extremo |
+| olepe | muito companheirismo |
+| olope | um pouco de companheirismo |
+| olupe | quase nada de companheirismo |
+| liro | romance, o namoro |
 
 ## Lugar
 
@@ -5571,7 +5877,7 @@
 | komu | sonho |
 | kume | ilusão |
 | kumi | inconsciente |
-| kumu | sono |
+| etibo | sono |
 | ogivi | paciência |
 | imivi | decisão |
 | akihi | memória, lembrança |
@@ -5584,6 +5890,10 @@
 | koma | criatividade |
 | kome | fantasia |
 | kimuvi | refletir, pensar com calma |
+| etabo | sono extremo |
+| etebo | muito sono |
+| etobo | um pouco de sono |
+| etubo | quase nada de sono |
 
 ## Mercado e economia
 
@@ -5855,7 +6165,7 @@
 | kopisa | pergaminho |
 | desuda | masmorra, calabouço |
 | nemasa | tesouro |
-| atixusi | saque de vitória, espólio |
+| otixosi | saque de vitória, espólio |
 | vomida | guilda |
 | voriti | duelo |
 | voreva | combo, sequência de golpes |
@@ -7540,8 +7850,8 @@
 | bero | remédio |
 | beru | vacina |
 | bore | infecção |
-| bori | dor |
-| borivi | doer |
+| eribo | dor |
+| eribovi | doer |
 | boro | febre |
 | boru | gripe, resfriado |
 | bura | ferida |
@@ -7555,7 +7865,11 @@
 | borevi | infectar |
 | baruvi | desmaiar |
 | berebi | paciente |
-| uvirari | urubu |
+| ovirori | urubu |
+| erabo | dor extrema |
+| erebo | muita dor |
+| erobo | um pouco de dor |
+| erubo | quase nada de dor |
 
 ## Sentidos
 
@@ -8338,3 +8652,820 @@
 | duri | lago |
 | duru | poça |
 | duro | riacho |
+
+## Ações de tornar
+
+| Palavra | Português |
+|---|---|
+| abada | rejuvenescer ao extremo |
+| abeda | rejuvenescer muito |
+| abida | rejuvenescer |
+| aboda | rejuvenescer um pouco |
+| abuda | rejuvenescer só o mínimo |
+| adaba | envelhecer ao extremo |
+| adeba | envelhecer muito |
+| adiba | envelhecer |
+| adoba | envelhecer um pouco |
+| aduba | envelhecer só o mínimo |
+| abafa | engordar ao extremo |
+| abefa | engordar muito |
+| abifa | engordar |
+| abofa | engordar um pouco |
+| abufa | engordar só o mínimo |
+| afaba | emagrecer ao extremo |
+| afeba | emagrecer muito |
+| afiba | deixar magro |
+| afoba | emagrecer um pouco |
+| afuba | emagrecer só o mínimo |
+| abaga | tranquilizar ao extremo |
+| abega | tranquilizar muito |
+| abiga | tranquilizar |
+| aboga | tranquilizar um pouco |
+| abuga | tranquilizar só o mínimo |
+| agaba | enfurecer ao extremo |
+| ageba | enfurecer muito |
+| agiba | enfurecer |
+| agoba | enfurecer um pouco |
+| aguba | enfurecer só o mínimo |
+| abala | divertir ao extremo |
+| abela | divertir muito |
+| abila | divertir |
+| abola | divertir um pouco |
+| abula | divertir só o mínimo |
+| abara | curar ao extremo |
+| abera | curar muito |
+| abira | deixar saudável |
+| abora | curar um pouco |
+| abura | curar só o mínimo |
+| araba | adoecer ao extremo |
+| areba | adoecer muito |
+| ariba | deixar doente |
+| aroba | adoecer um pouco |
+| aruba | adoecer só o mínimo |
+| abasa | clarear ao extremo |
+| abesa | clarear muito |
+| abisa | clarear |
+| abosa | clarear um pouco |
+| abusa | clarear só o mínimo |
+| asaba | escurecer ao extremo |
+| aseba | escurecer muito |
+| asiba | escurecer |
+| asoba | escurecer um pouco |
+| asuba | escurecer só o mínimo |
+| abava | apressar ao extremo |
+| abeva | apressar muito |
+| abiva | apressar |
+| abova | apressar um pouco |
+| abuva | apressar só o mínimo |
+| avaba | retardar ao extremo |
+| aveba | retardar muito |
+| aviba | retardar |
+| avoba | retardar um pouco |
+| avuba | retardar só o mínimo |
+| axaba | embebedar ao extremo |
+| axeba | embebedar muito |
+| axiba | embebedar |
+| axoba | embebedar um pouco |
+| axuba | embebedar só o mínimo |
+| adafa | disponibilizar ao extremo |
+| adefa | disponibilizar muito |
+| adifa | disponibilizar |
+| adofa | disponibilizar um pouco |
+| adufa | disponibilizar só o mínimo |
+| adaka | educar ao extremo |
+| adeka | educar muito |
+| adika | educar |
+| adoka | educar um pouco |
+| aduka | educar só o mínimo |
+| adala | aproximar ao extremo |
+| adela | aproximar muito |
+| adila | deixar perto |
+| adola | aproximar um pouco |
+| adula | aproximar só o mínimo |
+| alada | afastar ao extremo |
+| aleda | afastar muito |
+| alida | deixar longe |
+| aloda | afastar um pouco |
+| aluda | afastar só o mínimo |
+| adama | acomodar ao extremo |
+| adema | acomodar muito |
+| adima | acomodar |
+| adoma | acomodar um pouco |
+| aduma | acomodar só o mínimo |
+| amada | incomodar ao extremo |
+| ameda | incomodar muito |
+| amida | deixar desconfortável |
+| amoda | incomodar um pouco |
+| amuda | incomodar só o mínimo |
+| adara | capacitar ao extremo |
+| adera | capacitar muito |
+| adira | capacitar |
+| adora | capacitar um pouco |
+| adura | capacitar só o mínimo |
+| arada | incapacitar ao extremo |
+| areda | incapacitar muito |
+| arida | incapacitar |
+| aroda | incapacitar um pouco |
+| aruda | incapacitar só o mínimo |
+| adasa | limpar ao extremo |
+| adesa | limpar muito |
+| adisa | deixar limpo |
+| adosa | limpar um pouco |
+| adusa | limpar só o mínimo |
+| asada | sujar ao extremo |
+| aseda | sujar muito |
+| asida | deixar sujo |
+| asoda | sujar um pouco |
+| asuda | sujar só o mínimo |
+| adata | esquentar ao extremo |
+| adeta | esquentar muito |
+| adita | deixar quente |
+| adota | esquentar um pouco |
+| aduta | esquentar só o mínimo |
+| atada | esfriar ao extremo |
+| ateda | esfriar muito |
+| atida | deixar frio |
+| atoda | esfriar um pouco |
+| atuda | esfriar só o mínimo |
+| adava | controlar ao extremo |
+| adeva | controlar muito |
+| adiva | deixar sob controle |
+| adova | controlar um pouco |
+| aduva | controlar só o mínimo |
+| avada | descontrolar ao extremo |
+| aveda | descontrolar muito |
+| avida | descontrolar |
+| avoda | descontrolar um pouco |
+| avuda | descontrolar só o mínimo |
+| adaya | estabilizar ao extremo |
+| adeya | estabilizar muito |
+| adiya | estabilizar |
+| adoya | estabilizar um pouco |
+| aduya | estabilizar só o mínimo |
+| ayada | desestabilizar ao extremo |
+| ayeda | desestabilizar muito |
+| ayida | desestabilizar |
+| ayoda | desestabilizar um pouco |
+| ayuda | desestabilizar só o mínimo |
+| afaga | adequar ao extremo |
+| afega | adequar muito |
+| afiga | adequar |
+| afoga | adequar um pouco |
+| afuga | adequar só o mínimo |
+| afaka | popularizar ao extremo |
+| afeka | popularizar muito |
+| afika | popularizar |
+| afoka | popularizar um pouco |
+| afuka | popularizar só o mínimo |
+| afala | igualar ao extremo |
+| afela | igualar muito |
+| afila | igualar |
+| afola | igualar um pouco |
+| afula | igualar só o mínimo |
+| alafa | diferenciar ao extremo |
+| alefa | diferenciar muito |
+| alifa | diferenciar |
+| alofa | diferenciar um pouco |
+| alufa | diferenciar só o mínimo |
+| afama | melhorar ao extremo |
+| afema | melhorar muito |
+| afima | deixar bom |
+| afoma | melhorar um pouco |
+| afuma | melhorar só o mínimo |
+| amafa | piorar ao extremo |
+| amefa | piorar muito |
+| amifa | deixar ruim |
+| amofa | piorar um pouco |
+| amufa | piorar só o mínimo |
+| afasa | endireitar ao extremo |
+| afesa | endireitar muito |
+| afisa | endireitar |
+| afosa | endireitar um pouco |
+| afusa | endireitar só o mínimo |
+| asafa | entortar ao extremo |
+| asefa | entortar muito |
+| asifa | entortar |
+| asofa | entortar um pouco |
+| asufa | entortar só o mínimo |
+| afata | renovar ao extremo |
+| afeta | renovar muito |
+| afita | renovar |
+| afota | renovar um pouco |
+| afuta | renovar só o mínimo |
+| atafa | deixar velho ao extremo |
+| atefa | deixar velho muito |
+| atifa | deixar velho |
+| atofa | deixar velho um pouco |
+| atufa | deixar velho só o mínimo |
+| afava | favorecer ao extremo |
+| afeva | favorecer muito |
+| afiva | favorecer |
+| afova | favorecer um pouco |
+| afuva | favorecer só o mínimo |
+| avafa | desfavorecer ao extremo |
+| avefa | desfavorecer muito |
+| avifa | desfavorecer |
+| avofa | desfavorecer um pouco |
+| avufa | desfavorecer só o mínimo |
+| afaxa | regularizar ao extremo |
+| afexa | regularizar muito |
+| afixa | regularizar |
+| afoxa | regularizar um pouco |
+| afuxa | regularizar só o mínimo |
+| ahaga | injustiçar ao extremo |
+| ahega | injustiçar muito |
+| ahiga | injustiçar |
+| ahoga | injustiçar um pouco |
+| ahuga | injustiçar só o mínimo |
+| agaka | despertar interesse ao extremo |
+| ageka | despertar interesse muito |
+| agika | despertar interesse |
+| agoka | despertar interesse um pouco |
+| aguka | despertar interesse só o mínimo |
+| akaga | chatear ao extremo |
+| akega | chatear muito |
+| akiga | chatear |
+| akoga | chatear um pouco |
+| akuga | chatear só o mínimo |
+| agala | entusiasmar ao extremo |
+| agela | entusiasmar muito |
+| agila | entusiasmar |
+| agola | entusiasmar um pouco |
+| agula | entusiasmar só o mínimo |
+| alaga | entediar ao extremo |
+| alega | entediar muito |
+| aliga | entediar |
+| aloga | entediar um pouco |
+| aluga | entediar só o mínimo |
+| araga | cansar ao extremo |
+| arega | cansar muito |
+| ariga | cansar |
+| aroga | cansar um pouco |
+| aruga | cansar só o mínimo |
+| agasa | fortalecer ao extremo |
+| agesa | fortalecer muito |
+| agisa | deixar forte |
+| agosa | fortalecer um pouco |
+| agusa | fortalecer só o mínimo |
+| asaga | enfraquecer ao extremo |
+| asega | enfraquecer muito |
+| asiga | deixar fraco |
+| asoga | enfraquecer um pouco |
+| asuga | enfraquecer só o mínimo |
+| agaxa | intensificar ao extremo |
+| agexa | intensificar muito |
+| agixa | deixar intenso |
+| agoxa | intensificar um pouco |
+| aguxa | intensificar só o mínimo |
+| axaga | suavizar ao extremo |
+| axega | suavizar muito |
+| axiga | deixar suave |
+| axoga | suavizar um pouco |
+| axuga | suavizar só o mínimo |
+| agaya | encher de orgulho ao extremo |
+| ageya | encher de orgulho muito |
+| agiya | encher de orgulho |
+| agoya | encher de orgulho um pouco |
+| aguya | encher de orgulho só o mínimo |
+| ayaga | envergonhar ao extremo |
+| ayega | envergonhar muito |
+| ayiga | envergonhar |
+| ayoga | envergonhar um pouco |
+| ayuga | envergonhar só o mínimo |
+| akaha | silenciar ao extremo |
+| akeha | silenciar muito |
+| akiha | deixar em silêncio |
+| akoha | silenciar um pouco |
+| akuha | silenciar só o mínimo |
+| araha | falsificar ao extremo |
+| areha | falsificar muito |
+| ariha | falsificar |
+| aroha | falsificar um pouco |
+| aruha | falsificar só o mínimo |
+| ahasa | blindar ao extremo |
+| ahesa | blindar muito |
+| ahisa | blindar |
+| ahosa | blindar um pouco |
+| ahusa | blindar só o mínimo |
+| asaha | fragilizar ao extremo |
+| aseha | fragilizar muito |
+| asiha | fragilizar |
+| asoha | fragilizar um pouco |
+| asuha | fragilizar só o mínimo |
+| ataha | adiar ao extremo |
+| ateha | adiar muito |
+| atiha | deixar para depois |
+| atoha | adiar um pouco |
+| atuha | adiar só o mínimo |
+| ahaxa | honrar ao extremo |
+| ahexa | honrar muito |
+| ahixa | honrar |
+| ahoxa | honrar um pouco |
+| ahuxa | honrar só o mínimo |
+| axaha | desonrar ao extremo |
+| axeha | desonrar muito |
+| axiha | desonrar |
+| axoha | desonrar um pouco |
+| axuha | desonrar só o mínimo |
+| ahaza | convencer ao extremo |
+| aheza | convencer muito |
+| ahiza | dar certeza |
+| ahoza | convencer um pouco |
+| ahuza | convencer só o mínimo |
+| akala | organizar ao extremo |
+| akela | organizar muito |
+| akila | deixar organizado |
+| akola | organizar um pouco |
+| akula | organizar só o mínimo |
+| alaka | bagunçar ao extremo |
+| aleka | bagunçar muito |
+| alika | deixar bagunçado |
+| aloka | bagunçar um pouco |
+| aluka | bagunçar só o mínimo |
+| akana | simplificar ao extremo |
+| akena | simplificar muito |
+| akina | deixar simples |
+| akona | simplificar um pouco |
+| akuna | simplificar só o mínimo |
+| anaka | complicar ao extremo |
+| aneka | complicar muito |
+| anika | complicar |
+| anoka | complicar um pouco |
+| anuka | complicar só o mínimo |
+| akapa | formalizar ao extremo |
+| akepa | formalizar muito |
+| akipa | formalizar |
+| akopa | formalizar um pouco |
+| akupa | formalizar só o mínimo |
+| akara | embelezar ao extremo |
+| akera | embelezar muito |
+| akira | embelezar |
+| akora | embelezar um pouco |
+| akura | embelezar só o mínimo |
+| araka | enfear ao extremo |
+| areka | enfear muito |
+| arika | enfear |
+| aroka | enfear um pouco |
+| aruka | enfear só o mínimo |
+| akaya | alertar ao extremo |
+| akeya | alertar muito |
+| akiya | deixar atento |
+| akoya | alertar um pouco |
+| akuya | alertar só o mínimo |
+| ayaka | distrair ao extremo |
+| ayeka | distrair muito |
+| ayika | distrair |
+| ayoka | distrair um pouco |
+| ayuka | distrair só o mínimo |
+| alama | encorajar ao extremo |
+| alema | encorajar muito |
+| alima | encorajar |
+| aloma | encorajar um pouco |
+| aluma | encorajar só o mínimo |
+| amala | amedrontar ao extremo |
+| amela | amedrontar muito |
+| amila | amedrontar |
+| amola | amedrontar um pouco |
+| amula | amedrontar só o mínimo |
+| alasa | encher ao extremo |
+| alesa | encher muito |
+| alisa | deixar cheio |
+| alosa | encher um pouco |
+| alusa | encher só o mínimo |
+| asala | esvaziar ao extremo |
+| asela | esvaziar muito |
+| asila | deixar vazio |
+| asola | esvaziar um pouco |
+| asula | esvaziar só o mínimo |
+| alata | satisfazer ao extremo |
+| aleta | satisfazer muito |
+| alita | satisfazer |
+| alota | satisfazer um pouco |
+| aluta | satisfazer só o mínimo |
+| atala | frustrar ao extremo |
+| atela | frustrar muito |
+| atila | deixar insatisfeito |
+| atola | frustrar um pouco |
+| atula | frustrar só o mínimo |
+| alaya | molhar ao extremo |
+| aleya | molhar muito |
+| aliya | deixar molhado |
+| aloya | molhar um pouco |
+| aluya | molhar só o mínimo |
+| ayala | secar ao extremo |
+| ayela | secar muito |
+| ayila | deixar seco |
+| ayola | secar um pouco |
+| ayula | secar só o mínimo |
+| amana | baratear ao extremo |
+| amena | baratear muito |
+| amina | baratear |
+| amona | baratear um pouco |
+| amuna | baratear só o mínimo |
+| anama | encarecer ao extremo |
+| anema | encarecer muito |
+| anima | encarecer |
+| anoma | encarecer um pouco |
+| anuma | encarecer só o mínimo |
+| amapa | obrigar ao extremo |
+| amepa | obrigar muito |
+| amipa | deixar obrigatório |
+| amopa | obrigar um pouco |
+| amupa | obrigar só o mínimo |
+| apama | dispensar ao extremo |
+| apema | dispensar muito |
+| apima | deixar opcional |
+| apoma | dispensar um pouco |
+| apuma | dispensar só o mínimo |
+| amara | alegrar ao extremo |
+| amera | alegrar muito |
+| amira | deixar feliz |
+| amora | alegrar um pouco |
+| amura | alegrar só o mínimo |
+| arama | entristecer ao extremo |
+| arema | entristecer muito |
+| arima | deixar triste |
+| aroma | entristecer um pouco |
+| aruma | entristecer só o mínimo |
+| amasa | normalizar ao extremo |
+| amesa | normalizar muito |
+| amisa | normalizar |
+| amosa | normalizar um pouco |
+| amusa | normalizar só o mínimo |
+| amava | facilitar ao extremo |
+| ameva | facilitar muito |
+| amiva | facilitar |
+| amova | facilitar um pouco |
+| amuva | facilitar só o mínimo |
+| avama | dificultar ao extremo |
+| avema | dificultar muito |
+| avima | dificultar |
+| avoma | dificultar um pouco |
+| avuma | dificultar só o mínimo |
+| amaya | agradar ao extremo |
+| ameya | agradar muito |
+| amiya | agradar |
+| amoya | agradar um pouco |
+| amuya | agradar só o mínimo |
+| ayama | aborrecer ao extremo |
+| ayema | aborrecer muito |
+| ayima | aborrecer |
+| ayoma | aborrecer um pouco |
+| ayuma | aborrecer só o mínimo |
+| anapa | enriquecer ao extremo |
+| anepa | enriquecer muito |
+| anipa | enriquecer |
+| anopa | enriquecer um pouco |
+| anupa | enriquecer só o mínimo |
+| apana | empobrecer ao extremo |
+| apena | empobrecer muito |
+| apina | empobrecer |
+| apona | empobrecer um pouco |
+| apuna | empobrecer só o mínimo |
+| anasa | aumentar ao extremo |
+| anesa | aumentar muito |
+| anisa | deixar grande |
+| anosa | aumentar um pouco |
+| anusa | aumentar só o mínimo |
+| asana | diminuir ao extremo |
+| asena | diminuir muito |
+| asina | deixar pequeno |
+| asona | diminuir um pouco |
+| asuna | diminuir só o mínimo |
+| atana | antecipar ao extremo |
+| atena | antecipar muito |
+| atina | antecipar |
+| atona | antecipar um pouco |
+| atuna | antecipar só o mínimo |
+| anava | alisar ao extremo |
+| aneva | alisar muito |
+| aniva | deixar liso |
+| anova | alisar um pouco |
+| anuva | alisar só o mínimo |
+| avana | enrugar ao extremo |
+| avena | enrugar muito |
+| avina | enrugar |
+| avona | enrugar um pouco |
+| avuna | enrugar só o mínimo |
+| anaxa | alargar ao extremo |
+| anexa | alargar muito |
+| anixa | deixar largo |
+| anoxa | alargar um pouco |
+| anuxa | alargar só o mínimo |
+| axana | estreitar ao extremo |
+| axena | estreitar muito |
+| axina | deixar estreito |
+| axona | estreitar um pouco |
+| axuna | estreitar só o mínimo |
+| anaya | aprofundar ao extremo |
+| aneya | aprofundar muito |
+| aniya | deixar fundo |
+| anoya | aprofundar um pouco |
+| anuya | aprofundar só o mínimo |
+| anaza | erguer ao extremo |
+| aneza | erguer muito |
+| aniza | erguer |
+| anoza | erguer um pouco |
+| anuza | erguer só o mínimo |
+| azana | rebaixar ao extremo |
+| azena | rebaixar muito |
+| azina | deixar baixo |
+| azona | rebaixar um pouco |
+| azuna | rebaixar só o mínimo |
+| apasa | engrossar ao extremo |
+| apesa | engrossar muito |
+| apisa | deixar grosso |
+| aposa | engrossar um pouco |
+| apusa | engrossar só o mínimo |
+| asapa | afinar ao extremo |
+| asepa | afinar muito |
+| asipa | deixar fino |
+| asopa | afinar um pouco |
+| asupa | afinar só o mínimo |
+| avapa | inutilizar ao extremo |
+| avepa | inutilizar muito |
+| avipa | inutilizar |
+| avopa | inutilizar um pouco |
+| avupa | inutilizar só o mínimo |
+| apaxa | beneficiar ao extremo |
+| apexa | beneficiar muito |
+| apixa | beneficiar |
+| apoxa | beneficiar um pouco |
+| apuxa | beneficiar só o mínimo |
+| axapa | prejudicar ao extremo |
+| axepa | prejudicar muito |
+| axipa | pôr em desvantagem |
+| axopa | prejudicar um pouco |
+| axupa | prejudicar só o mínimo |
+| apaya | destacar ao extremo |
+| apeya | destacar muito |
+| apiya | deixar especial |
+| apoya | destacar um pouco |
+| apuya | destacar só o mínimo |
+| ayapa | banalizar ao extremo |
+| ayepa | banalizar muito |
+| ayipa | banalizar |
+| ayopa | banalizar um pouco |
+| ayupa | banalizar só o mínimo |
+| arasa | endurecer ao extremo |
+| aresa | endurecer muito |
+| arisa | deixar duro |
+| arosa | endurecer um pouco |
+| arusa | endurecer só o mínimo |
+| asara | amolecer ao extremo |
+| asera | amolecer muito |
+| asira | deixar mole |
+| asora | amolecer um pouco |
+| asura | amolecer só o mínimo |
+| arata | amansar ao extremo |
+| areta | amansar muito |
+| arita | amansar |
+| arota | amansar um pouco |
+| aruta | amansar só o mínimo |
+| atara | atiçar ao extremo |
+| atera | atiçar muito |
+| atira | atiçar |
+| atora | atiçar um pouco |
+| atura | atiçar só o mínimo |
+| axara | fazer sofrer ao extremo |
+| axera | fazer sofrer muito |
+| axira | fazer sofrer |
+| axora | fazer sofrer um pouco |
+| axura | fazer sofrer só o mínimo |
+| araya | cozinhar ao extremo |
+| areya | cozinhar muito |
+| ariya | deixar cozido |
+| aroya | cozinhar um pouco |
+| aruya | cozinhar só o mínimo |
+| araza | revelar ao extremo |
+| areza | revelar muito |
+| ariza | revelar |
+| aroza | revelar um pouco |
+| aruza | revelar só o mínimo |
+| azara | ocultar ao extremo |
+| azera | ocultar muito |
+| azira | ocultar |
+| azora | ocultar um pouco |
+| azura | ocultar só o mínimo |
+| asata | prolongar ao extremo |
+| aseta | prolongar muito |
+| asita | prolongar |
+| asota | prolongar um pouco |
+| asuta | prolongar só o mínimo |
+| asaxa | alongar ao extremo |
+| asexa | alongar muito |
+| asixa | alongar |
+| asoxa | alongar um pouco |
+| asuxa | alongar só o mínimo |
+| axasa | encurtar ao extremo |
+| axesa | encurtar muito |
+| axisa | encurtar |
+| axosa | encurtar um pouco |
+| axusa | encurtar só o mínimo |
+| asaza | sobrecarregar ao extremo |
+| aseza | sobrecarregar muito |
+| asiza | sobrecarregar |
+| asoza | sobrecarregar um pouco |
+| asuza | sobrecarregar só o mínimo |
+| azasa | aliviar ao extremo |
+| azesa | aliviar muito |
+| azisa | aliviar |
+| azosa | aliviar um pouco |
+| azusa | aliviar só o mínimo |
+| atava | proteger ao extremo |
+| ateva | proteger muito |
+| ativa | deixar seguro |
+| atova | proteger um pouco |
+| atuva | proteger só o mínimo |
+| avata | pôr em perigo ao extremo |
+| aveta | pôr em perigo muito |
+| avita | pôr em perigo |
+| avota | pôr em perigo um pouco |
+| avuta | pôr em perigo só o mínimo |
+| ataya | modernizar ao extremo |
+| ateya | modernizar muito |
+| atiya | modernizar |
+| atoya | modernizar um pouco |
+| atuya | modernizar só o mínimo |
+| avaxa | afiar ao extremo |
+| avexa | afiar muito |
+| avixa | afiar |
+| avoxa | afiar um pouco |
+| avuxa | afiar só o mínimo |
+| axava | cegar a lâmina ao extremo |
+| axeva | cegar a lâmina muito |
+| axiva | cegar a lâmina |
+| axova | cegar a lâmina um pouco |
+| axuva | cegar a lâmina só o mínimo |
+| azaxa | embaçar ao extremo |
+| azexa | embaçar muito |
+| azixa | embaçar |
+| azoxa | embaçar um pouco |
+| azuxa | embaçar só o mínimo |
+| ayaza | refinar ao extremo |
+| ayeza | refinar muito |
+| ayiza | refinar |
+| ayoza | refinar um pouco |
+| ayuza | refinar só o mínimo |
+
+## Ações de sentir
+
+| Palavra | Português |
+|---|---|
+| egale | gostar ao extremo |
+| egele | gostar muito |
+| egile | gostar com gosto |
+| egole | gostar um pouco |
+| egule | gostar só o mínimo |
+| elage | desgostar ao extremo |
+| elege | desgostar muito |
+| elige | não gostar |
+| eloge | desgostar um pouco |
+| eluge | desgostar só o mínimo |
+| emaze | querer bem ao extremo |
+| emeze | querer bem muito |
+| emize | querer bem |
+| emoze | querer bem um pouco |
+| emuze | querer bem só o mínimo |
+| ezame | detestar ao extremo |
+| ezeme | detestar muito |
+| ezime | detestar |
+| ezome | detestar um pouco |
+| ezume | detestar só o mínimo |
+| emaye | agradar-se ao extremo |
+| emeye | agradar-se muito |
+| emiye | agradar-se |
+| emoye | agradar-se um pouco |
+| emuye | agradar-se só o mínimo |
+| eyame | irritar-se ao extremo |
+| eyeme | irritar-se muito |
+| eyime | irritar-se |
+| eyome | irritar-se um pouco |
+| eyume | irritar-se só o mínimo |
+| ebage | tranquilizar-se ao extremo |
+| ebege | tranquilizar-se muito |
+| ebige | tranquilizar-se |
+| eboge | tranquilizar-se um pouco |
+| ebuge | tranquilizar-se só o mínimo |
+| egabe | preocupar-se ao extremo |
+| egebe | preocupar-se muito |
+| egibe | preocupar-se |
+| egobe | preocupar-se um pouco |
+| egube | preocupar-se só o mínimo |
+| egake | interessar-se ao extremo |
+| egeke | interessar-se muito |
+| egike | interessar-se |
+| egoke | interessar-se um pouco |
+| eguke | interessar-se só o mínimo |
+| ekage | desinteressar-se ao extremo |
+| ekege | desinteressar-se muito |
+| ekige | desinteressar-se |
+| ekoge | desinteressar-se um pouco |
+| ekuge | desinteressar-se só o mínimo |
+| elate | contentar-se ao extremo |
+| elete | contentar-se muito |
+| elite | contentar-se |
+| elote | contentar-se um pouco |
+| elute | contentar-se só o mínimo |
+| etale | decepcionar-se ao extremo |
+| etele | decepcionar-se muito |
+| etile | decepcionar-se |
+| etole | decepcionar-se um pouco |
+| etule | decepcionar-se só o mínimo |
+| efahe | importar-se ao extremo |
+| efehe | importar-se muito |
+| efihe | importar-se |
+| efohe | importar-se um pouco |
+| efuhe | importar-se só o mínimo |
+| ehafe | deixar pra lá ao extremo |
+| ehefe | deixar pra lá muito |
+| ehife | deixar pra lá |
+| ehofe | deixar pra lá um pouco |
+| ehufe | deixar pra lá só o mínimo |
+| ebame | compadecer-se ao extremo |
+| ebeme | compadecer-se muito |
+| ebime | compadecer-se |
+| ebome | compadecer-se um pouco |
+| ebume | compadecer-se só o mínimo |
+| emabe | ser cruel ao extremo |
+| emebe | ser cruel muito |
+| emibe | ser cruel |
+| emobe | ser cruel um pouco |
+| emube | ser cruel só o mínimo |
+| edale | afeiçoar-se ao extremo |
+| edele | afeiçoar-se muito |
+| edile | afeiçoar-se |
+| edole | afeiçoar-se um pouco |
+| edule | afeiçoar-se só o mínimo |
+| elade | distanciar-se ao extremo |
+| elede | distanciar-se muito |
+| elide | distanciar-se |
+| elode | distanciar-se um pouco |
+| elude | distanciar-se só o mínimo |
+| ekare | encantar-se ao extremo |
+| ekere | encantar-se muito |
+| ekire | encantar-se |
+| ekore | encantar-se um pouco |
+| ekure | encantar-se só o mínimo |
+| erake | ter nojo ao extremo |
+| ereke | ter nojo muito |
+| erike | ter nojo |
+| eroke | ter nojo um pouco |
+| eruke | ter nojo só o mínimo |
+| erate | ter paciência ao extremo |
+| erete | ter paciência muito |
+| erite | ter paciência |
+| erote | ter paciência um pouco |
+| erute | ter paciência só o mínimo |
+| etare | impacientar-se ao extremo |
+| etere | impacientar-se muito |
+| etire | impacientar-se |
+| etore | impacientar-se um pouco |
+| eture | impacientar-se só o mínimo |
+| omare | matar de vez a saudade |
+| omere | matar bem a saudade |
+| omire | matar a saudade |
+| omore | matar um pouco a saudade |
+| omure | mal matar a saudade |
+
+## Palíndromos
+
+| Palavra | Português |
+|---|---|
+| ivovi | karma |
+| arira | a vida inteira |
+| irari | renascimento, renascer |
+| isusi | respiração |
+| idadi | ida e volta, jornada |
+| akika | memória da vida, lembranças que vão e vêm |
+| ekike | mestre e aprendiz |
+| ekoke | conversa de verdade, troca de ideias |
+| akuka | perguntas e respostas, quiz |
+| emome | reciprocidade |
+| ihohi | ironia |
+| ehohe | meia-verdade |
+| okuko | confidência |
+| uvivu | kintsugi, quebrar e ficar mais bonito |
+| udidu | reencontro |
+| edide | quest, missão de buscar e entregar |
+| avova | combate um contra um |
+| ifufi | espírito esportivo |
+| idodi | pega-pega |
+| uraru | esconde-esconde |
+| ovuvo | blocos de montar |
+| ikuki | tentativa e erro |
+| amoma | frio na barriga |
+| ahiha | oi e tchau |
+| odudo | convenção, evento de fãs |
+| atita | do começo ao fim |
+| erire | de sol a sol, o dia inteiro acordado |
+| evuve | rotina |
+| agiga | engarrafamento, anda e para |
+| iloli | causa e efeito |
+| imomi | as regras do jogo |
+| izi | equilíbrio |
+| iyi | yin-yang |
+| ili | unidade, o que é um só |
+| ara | aura |
+| eze | zen |
+| aza | nirvana |

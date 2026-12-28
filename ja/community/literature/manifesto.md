@@ -12,5 +12,5 @@
 | Bota, boto, beta, beto, bata, bato: da koha gi pa be. | 女の子、男の子、女、男、おばあさん、おじいさん：この言語はあなたのものです。 | Girl, boy, woman, man, old woman, old man: this language is yours. |
 | Ike. Eki. Akri. | 学ぶ。教える。与える。 | Learn. Teach. Give. |
 | Ta ira, lo koha ge. | 私は死にますが、言語は残ります。 | I will die, but the language remains. |
-| Apizu pu na biti. Amazu pu daba. | すべての人に平和を。世界に愛を。 | Peace for all people. Love for the world. |
+| Opizo pu na biti. Amazu pu daba. | すべての人に平和を。世界に愛を。 | Peace for all people. Love for the world. |
 | Ti, elo. | さあ、つながろう。 | Now, connect. |

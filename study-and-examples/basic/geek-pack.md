@@ -165,7 +165,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *sezivi* | to level up |
 | *vema* | boss |
 | *giri* | breath, stamina |
-| *atixusi* | loot |
+| *otixosi* | loot |
 | *egi ari* | to respawn, to be reborn |
 | *ifu* | to win |
 | *ufi* | to lose (a contest) |

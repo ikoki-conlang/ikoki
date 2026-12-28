@@ -131,7 +131,6 @@ Speech and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *hisi* degree of resistance |  |  |
 | **O** | *hosa* verb | *hose* adverb | *hosi* grammar | *hoso* adjective | *hosu* noun |
 
 ## H-F: How strongly one claims
@@ -152,7 +151,6 @@ Speech and quantity.
 |---|---|---|---|---|---|
 | **A** | *hana* declaration | *hane* affirmation | *hani* expression | *hano* mention | *hanu* omission |
 | **E** | *hena* tribute | *hene* recommendation | *heni* evaluation | *heno* complaint | *henu* insult |
-| **I** |  |  | *hini* degree of necessity |  |  |
 | **O** | *hona* to declare |  | *honi* to express | *hono* to mention |  |
 
 **Longer words:** *henevi* to recommend, *henivi* to evaluate, *henuvi* to insult.
@@ -189,7 +187,6 @@ Speech and side.
 |---|---|---|---|---|---|
 | **A** | *haxa* massacre | *haxe* murder | *haxi* violence | *haxo* aggression | *haxu* threat |
 | **E** | *hexa* kidnapping | *hexe* robbery | *hexi* crime | *hexo* theft | *hexu* infraction |
-| **I** |  |  | *hixi* degree of honor |  |  |
 | **O** | *hoxa* criminal | *hoxe* thief | *hoxi* suspect | *hoxo* witness | *hoxu* victim |
 | **U** | *huxa* criminal organization |  | *huxi* gang |  | *huxu* accomplice |
 
@@ -239,7 +236,10 @@ Speech and height.
 | *ahiyu* | impartial | *uyiha* | biased |
 | *ahizu* | certain | *uziha* | unsure |
 | *ahitu* | urgent | *utiha* | postponable |
-| *ahivu* | innocent | *uviha* | guilty |
-| *adihu* | present (in a place) | *uhida* | absent |
+| *ohivo* | innocent | *oviho* | guilty |
+| *odiho* | present (in a place) | *ohido* | absent |
 | *abihu* | virtuous | *uhiba* | flawed |
-| *ahilu* | defense | *uliha* | accusation |
+| *ohilo* | defense | *oliho* | accusation |
+| *ahivu* | responsible | *uviha* | irresponsible |
+| *ahilu* | obedient | *uliha* | disobedient |
+| *adihu* | tasty | *uhida* | bland |

@@ -34,14 +34,6 @@ _Version 0.044a_
 | *aimo* | to deserve | *omia* | to not deserve |
 | *aimu* | to avoid | *umia* | to face |
 
-## M-P: Opposites, value and judgment
-
-Feeling and matter.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *mipi* degree of strictness |  |  |
-
 ## M-T: Term of office
 
 Feeling and time.
@@ -93,10 +85,10 @@ Feeling and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *maga* passion | *mage* pleasure | *magi* desire | *mago* attraction | *magu* liking |
-| **E** | *mega* hunger | *mege* thirst | *megi* necessity |  | *megu* nausea |
+| **E** |  |  | *megi* necessity |  | *megu* nausea |
 | **I** | *miga* ambition | *mige* interest | *migi* will |  |  |
 
-**Longer words:** *magevi* to appreciate, *magivi* to desire, *magofi* homosexual, *megati* fasting, *migivi* to feel like.
+**Longer words:** *magevi* to appreciate, *magivi* to desire, *magofi* homosexual, *epiboti* fasting, *migivi* to feel like.
 
 ## M-V: Power and will
 
@@ -118,11 +110,11 @@ Feeling and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *mare* to smile |  |  |  |
-| **E** | *mera* hope | *mere* worry | *meri* surprise | *mero* longing | *meru* regret |
+| **E** | *mera* hope | *mere* worry |  |  | *meru* regret |
 | **I** |  | *mire* enchantment | *miri* emotion |  |  |
-| **U** | *mura* jealousy | *mure* envy | *muri* hurt | *muro* disappointment | *muru* loneliness |
+| **U** |  |  |  | *muro* disappointment | *muru* loneliness |
 
-**Longer words:** *merevi* to worry, *merivi* to surprise, *merori* rosemary, *meruvi* to regret, *mirevi* to enchant.
+**Longer words:** *egibe* to worry, *emifovi* to surprise, *erimori* rosemary, *meruvi* to regret, *mirevi* to enchant.
 
 ## M-S: Feelings
 
@@ -163,14 +155,6 @@ Feeling and links.
 
 **Longer words:** *malubi* dictator, *meluvi* to colonize, *mulibi* activist, *mulivi* to protest.
 
-## M-X: Opposites, without degree
-
-Feeling and side.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *mixi* own will |  |  |
-
 ## M-Y: Meditation
 
 Feeling and depth.
@@ -178,7 +162,6 @@ Feeling and depth.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *maya* daydream | *maye* contemplation | *mayi* meditation | *mayo* introspection | *mayu* trance |
-| **I** |  |  | *miyi* agreeableness |  |  |
 | **O** | *moya* to daydream | *moye* to contemplate | *moyi* to meditate | *moyo* to look within | *moyu* to enter a trance |
 
 ## M-Z: Virtue
@@ -215,4 +198,5 @@ Feeling and height.
 | *amisu* | normal | *usima* | strange |
 | *amipu* | mandatory | *upima* | optional |
 | *aminu* | cheap | *unima* | expensive |
-| *amixu* | voluntary | *uxima* | forced |
+| *omixo* | voluntary | *oximo* | forced |
+| *amixu* | relaxed | *uxima* | tense |

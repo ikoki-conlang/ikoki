@@ -15,10 +15,14 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Partículas | CV, CCV, CVC | gramática | 164 |
 | Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 469 |
 | Verbos abstratos | aiCV, VCia | ações que não se veem | 144 |
-| Qualidades com contrário | VCVCV | como as coisas são | 1,196 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3,330 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 998 |
-| Compostos | duas palavras ou mais | séries, como meses e árvores | 404 |
+| Qualidades com contrário | VCVCV | como as coisas são | 1,404 |
+| Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 765 |
+| O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 115 |
+| Contrário sem grau | oCiCo | aberto e fechado | 52 |
+| Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 38 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3,280 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 996 |
+| Compostos | duas palavras ou mais | séries, como meses e árvores | 394 |
 
 ## Como se monta uma palavra de duas sílabas
 
@@ -52,7 +56,7 @@ Dez palavras saem de um par de consoantes:
 
 Um truque para lembrar os lados: do lado positivo as consoantes seguem o alfabeto (*amiru*, M antes de R), e do outro lado elas vão contra (*urima*).
 
-Os pares sem grau usam só o I: *arivu* vivo, *uvira* morto.
+Os pares sem grau usam só o I: *orivo* vivo, *oviro* morto.
 
 ## Como se monta uma palavra maior
 

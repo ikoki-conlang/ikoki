@@ -42,7 +42,7 @@ Leia as duas partes em voz alta, depois troque os nomes, o lugar e a hora.
 | Pu iroda. Uku ne xiva iri? | Para o hospital. Tem muito trânsito? |
 | No. Abe te iye, uta ixo. | Pouco. Vamos em frente, depois à esquerda. |
 | Iga ada. Igli! | Pare aqui. Obrigada! |
-| Igli. Eyi po apizu! | Obrigado. Volte em paz! |
+| Igli. Eyi po opizo! | Obrigado. Volte em paz! |
 
 ## Falar do tempo
 
@@ -52,7 +52,7 @@ Leia as duas partes em voz alta, depois troque os nomes, o lugar e a hora.
 | Ha. La tali gi agisu. | Sim. E o vento está forte. |
 | Atizu, teli te adi. | Amanhã, a chuva vai chegar. |
 | Ba gle tadu. Be gle ke? | Eu gosto do verão. Do que você gosta? |
-| Ba gle tudu, prosi la apizu pi disi. | Gosto do inverno, de sopa e de paz em casa. |
+| Ba gle tudu, prosi la opizo pi disi. | Gosto do inverno, de sopa e de paz em casa. |
 
 ## Família e despedida
 
@@ -63,4 +63,4 @@ Leia as duas partes em voz alta, depois troque os nomes, o lugar e a hora.
 | Ba gle geri. | Eu gosto de música. |
 | Uku ma ade atizu, pi tino? | Você pode vir amanhã, à tarde? |
 | Ha, igli. Su atizu! | Sim, obrigado. Até amanhã! |
-| Su atizu. Apizu pu be! | Até amanhã. Paz para você! |
+| Su atizu. Opizo pu be! | Até amanhã. Paz para você! |

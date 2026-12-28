@@ -96,7 +96,6 @@ Conocimiento y persona.
 |---|---|---|---|---|---|
 | **A** | *kaba* ciencia ficción | *kabe* alta fantasía, fantasía épica | *kabi* ficción | *kabo* terror (el género) | *kabu* vida cotidiana (el género) |
 | **E** | *keba* héroe | *kebe* protagonista | *kebi* personaje | *kebo* personaje secundario | *kebu* villano, villana |
-| **I** |  |  | *kibi* malicia |  |  |
 | **O** | *koba* temporada | *kobe* episodio | *kobi* escena | *kobo* fragmento de una obra | *kobu* subtítulo |
 | **U** | *kuba* comedia | *kube* aventura | *kubi* género | *kubo* drama | *kubu* tragedia |
 
@@ -110,7 +109,7 @@ Conocimiento y sentimiento.
 | **E** | *kema* intuición | *keme* lógica | *kemi* percepción | *kemo* percibir | *kemu* atención |
 | **I** |  | *kime* idea | *kimi* razón | *kimo* pensar | *kimu* pensamiento |
 | **O** | *koma* creatividad | *kome* fantasía | *komi* imaginación | *komo* soñar | *komu* sueño (al dormir) |
-| **U** |  | *kume* ilusión | *kumi* inconsciente |  | *kumu* sueño |
+| **U** |  | *kume* ilusión | *kumi* inconsciente |  |  |
 
 **Palabras más largas:** *kemuvi* observar, *kimuvi* reflexionar, *komivi* imaginar.
 
@@ -150,9 +149,9 @@ Conocimiento y vida.
 | **E** | *kera* sistema | *kere* modelo | *keri* regla | *kero* método | *keru* detalle |
 | **I** | *kira* teoría | *kire* plan | *kiri* concepto | *kiro* tema | *kiru* hipótesis |
 | **O** | *kora* prioridad | *kore* elección (acto de elegir) | *kori* opción | *koro* excepción |  |
-| **U** | *kura* misterio | *kure* enigma | *kuri* mito | *kuro* truco |  |
+| **U** |  | *kure* enigma | *kuri* mito | *kuro* truco |  |
 
-**Palabras más largas:** *karivi* justificar, *kurahi* incógnita.
+**Palabras más largas:** *karivi* justificar, *erikohi* incógnita.
 
 ## K-S: Documentos y significado
 
@@ -288,5 +287,7 @@ Conocimiento y altura.
 | *akinu* | simple | *unika* | complicado |
 | *afiku* | común | *ukifa* | raro, poco común |
 | *akipu* | formal | *upika* | informal |
-| *akivu* | encendido | *uvika* | apagado |
-| *akixu* | solución | *uxika* | problema |
+| *okivo* | encendido | *oviko* | apagado |
+| *okixo* | solución | *oxiko* | problema |
+| *akivu* | experimentado | *uvika* | inexperto |
+| *akixu* | preciso | *uxika* | impreciso |

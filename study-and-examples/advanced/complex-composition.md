@@ -55,4 +55,4 @@ If someone did it, that person is the subject. If nobody is named, use *nim*, so
 | Ikoki | English |
 |---|---|
 | Nim to aili ba. | I was hired. |
-| Dusi gi uvisa. | The door is closed. |
+| Dusi gi oviso. | The door is closed. |

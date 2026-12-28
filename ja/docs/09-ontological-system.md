@@ -18,7 +18,7 @@ _バージョン0.044a_
 | 2 | [**T**](../ontological-system/02-t-domain.md) | 時間 | 時の印 | *tizi* 今日、*tina* 日 |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | 知識 | 質問の言葉 | *kahe* 本、*koha* 言語 |
 | 4 | [**B**](../ontological-system/04-b-domain.md) | 人：体、家族、人生 | 人 | *biti* 人、*bime* 権利 |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | 意志と気持ち | できる、しなければならない、したい | *maba* 民衆、*mero* 恋しさ |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | 意志と気持ち | できる、しなければならない、したい | *maba* 民衆、*erimo* 恋しさ |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | リズム：音楽、ゲーム、物事の進み方 | なること、あること | *geri* 音楽、*gihi* 音符 |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | 作ること：動作、仕事、そのための道具 | 働き：順番、説明する文 | *vide* 車、*viso* かぎ |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | 命と状態 | 自分の小辞はない | *pruse* コーヒー、*pride* 犬 |
@@ -62,7 +62,6 @@ _バージョン0.044a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* 金 | *pase* 銀 | *pasi* 金属 | *paso* 銅 | *pasu* 鉄 |
-| **I** |  |  | *pisi* 厚さ |  |  |
 
 列が良いかどうかは、三つの方法で確かめます：
 

@@ -216,4 +216,4 @@ Diga cada par em voz alta. A segunda palavra é a primeira no espelho.
 | Encontros que abrem uma sílaba | 12 |
 | Vogais entre todas as letras do dicionário | 53% |
 | Palavras possíveis na forma CVCV | 7,225 |
-| Dessas, em uso | 3,330 (46%) |
+| Dessas, em uso | 3,280 (46%) |

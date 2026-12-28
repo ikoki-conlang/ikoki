@@ -4,6 +4,18 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.047a (diciembre de 2026)
+
+Las palabras de cinco letras ahora tienen formas claras, y los palíndromos tienen una función.
+
+- **El palíndromo es para ideas sin contrario y sin grado.** La mayoría une dos mitades que se completan, como *ikoki* une *iko* escribir y *oki* leer: *ivovi* karma, plantar y cosechar; *uvivu* kintsugi, romper y reparar; *isusi* respiración. Son 37 nuevos.
+- **A..A es volver así:** *amira* poner feliz, *arima* poner triste. **E..E es lo que se siente:** *egile* tener gusto por, *egibe* preocuparse.
+- **E..O aprieta y O..E completa:** *epibo* hambre y *obipe* saciedad, *eribo* dolor y *obire* alivio, *emiho* resentimiento y *ohime* perdón. Son dos mitades, no contrarios, y las dos tienen grado: *epebo* es mucha hambre.
+- **O..O tiene contrario, pero no grado:** *osivo* abierto, *oviso* cerrado. 52 palabras cambiaron de forma, y eso abrió espacio para 26 parejas nuevas, como *atixu* paciente y *uxita* impaciente.
+- Salieron 39 palabras de cuatro letras que solo repetían una cualidad, como *diyi* estabilidad, porque *adiyu* ya lo dice.
+- **Algunas palabras antiguas ahora significan otra cosa.** *akivu* era "encendido" y ahora es "experimentado"; "encendido" es *okivo*. El estudio de la aplicación pasa tu progreso a las palabras nuevas por sí solo.
+- El traductor en línea ya está en esta versión. Los programas de Windows y Android siguen en la 0.046a.
+
 ## 0.046b (diciembre de 2026)
 
 - El traductor ahora pone el grado antes de gustar, amar y necesitar, en las cuatro lenguas: `Ba gre gle isa`, me gusta mucho salir. Antes daba `Ba gle gre pa isa`, que está mal.

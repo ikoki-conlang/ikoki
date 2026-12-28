@@ -85,7 +85,6 @@ Lado y lugar.
 |---|---|---|---|---|---|
 | **A** | *xada* columna |  | *xadi* casilla |  | *xadu* fila |
 | **E** | *xeda* paso doble del peón, paso doble |  | *xedi* al paso |  | *xedu* paso simple del peón, paso simple |
-| **I** |  |  | *xidi* estado de conservación |  |  |
 
 **Palabras más largas:** *xedavi* avanzar dos casillas, *xedivi* capturar al paso.
 
@@ -96,7 +95,6 @@ Lado y profundidad.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **E** |  | *xeye* diagonal |  |  |  |
-| **I** |  |  | *xiyi* tipo de camino |  |  |
 
 ## X-Z: Ejes del espacio
 
@@ -120,9 +118,14 @@ Lado y altura.
 | *axiyu* | directo | *uyixa* | indirecto |
 | *afixu* | regular | *uxifa* | irregular |
 | *apixu* | ventajoso | *uxipa* | desventajoso |
-| *amixu* | voluntario | *uxima* | forzado |
-| *adixu* | entero | *uxida* | roto |
-| *atixu* | victoria | *uxita* | derrota |
-| *akixu* | solución | *uxika* | problema |
-| *alixu* | bendición | *uxila* | maldición |
+| *omixo* | voluntario | *oximo* | forzado |
+| *odixo* | entero | *oxido* | roto |
+| *otixo* | victoria | *oxito* | derrota |
+| *okixo* | solución | *oxiko* | problema |
+| *olixo* | bendición | *oxilo* | maldición |
 | *arixu* | pleno | *uxira* | sufrido, sufrimiento |
+| *akixu* | preciso | *uxika* | impreciso |
+| *amixu* | relajado | *uxima* | tenso |
+| *atixu* | paciente (que espera) | *uxita* | impaciente |
+| *adixu* | natural | *uxida* | artificial |
+| *alixu* | arreglado | *uxila* | desaliñado |

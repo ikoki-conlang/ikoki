@@ -127,10 +127,10 @@ _バージョン0.044a_
 | **A** | *bara* 不死 |  |  |  | *baru* 失神 |
 | **E** | *bera* 完治 | *bere* 治療 | *beri* 医者 | *bero* 薬 | *beru* ワクチン |
 | **I** | *bira* 誕生 | *bire* 子ども時代 | *biri* 命 | *biro* 青春 | *biru* 老年 |
-| **O** |  | *bore* 感染症 | *bori* 痛み | *boro* 熱（病気の） | *boru* 風邪 |
+| **O** |  | *bore* 感染症 |  | *boro* 熱（病気の） | *boru* 風邪 |
 | **U** | *bura* 傷 | *bure* 手術 | *buri* 症状 | *buro* 傷あと |  |
 
-**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*berovi* 薬を与える、*beruvi* 予防接種をする、*birivi* 生きる、*borevi* 感染させる、*borivi* 痛む、*burevi* 手術する。
+**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*berovi* 薬を与える、*beruvi* 予防接種をする、*birivi* 生きる、*borevi* 感染させる、*eribovi* 痛む、*burevi* 手術する。
 
 ## B-S：体の外側
 
@@ -215,7 +215,6 @@ _バージョン0.044a_
 |---|---|---|---|---|---|
 | **A** | *baxa* 髪 | *baxe* まつげ | *baxi* 体毛 | *baxo* 口ひげ | *baxu* あごひげ |
 | **E** | *bexa* 縮れ毛の | *bexe* 巻き毛の |  | *bexo* 波状の |  |
-| **I** |  |  | *bixi* 感覚の状態 |  |  |
 | **U** | *buxa* お団子（髪型） | *buxe* 三つ編み |  | *buxo* 前髪 | *buxu* はげ |
 
 **もっと長い単語：** *baxadu* 髪の房、*baxasa* ドライヤー、*baxase* シャンプー、*baxasi* ヘアピン、*baxaso* リンス、*baxasu* 染毛剤、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる。

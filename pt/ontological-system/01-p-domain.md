@@ -90,7 +90,6 @@ Matéria e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *pigi* grau de sucesso |  |  |
 | **U** | *puga* fogueira | *puge* chama, labareda | *pugi* fogo | *pugo* brasa | *pugu* faísca, centelha |
 
 **Palavras maiores:** *pugiva* lava, *pugivi* queimar.
@@ -106,14 +105,6 @@ Matéria e fazer.
 
 **Palavras maiores:** *pavisi* porcelana.
 
-## P-R: Contrários, emoção e jeito
-
-Matéria e vida.
-
-| | A | E | I | O | U |
-|---|---|---|---|---|---|
-| **I** |  |  | *piri* visão do futuro |  |  |
-
 ## P-S: Metais
 
 Matéria e forma.
@@ -121,7 +112,6 @@ Matéria e forma.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
-| **I** |  |  | *pisi* espessura |  |  |
 
 **Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasusi* aço, *pasuso* chumbo.
 
@@ -182,7 +172,6 @@ Matéria e profundidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
-| **I** |  |  | *piyi* destaque |  |  |
 
 **Palavras maiores:** *payiri* âmbar.
 
@@ -192,7 +181,6 @@ Matéria e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *pizi* convivência entre povos |  |  |
 | **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
 
 **Palavras maiores:** *puzadi* chaminé, *puziva* ofegar.
@@ -214,6 +202,9 @@ Matéria e altura.
 | *anipu* | rico | *upina* | pobre |
 | *agipu* | bem-sucedido | *upiga* | fracassado |
 | *apixu* | vantajoso | *uxipa* | desvantajoso |
-| *adipu* | público | *upida* | privado |
-| *apizu* | paz | *uzipa* | guerra |
-| *apitu* | acordo | *utipa* | conflito |
+| *odipo* | público | *opido* | privado |
+| *opizo* | paz | *ozipo* | guerra |
+| *opito* | acordo | *otipo* | conflito |
+| *apitu* | fresco | *utipa* | estragado |
+| *apizu* | puro | *uzipa* | impuro |
+| *adipu* | acessível | *upida* | inacessível |

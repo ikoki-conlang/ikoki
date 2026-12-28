@@ -42,7 +42,6 @@ _バージョン0.044a_
 |---|---|---|---|---|---|
 | **A** |  | *lape* 人への接し方 | *lapi* 共に暮らすこと | *lapo* 偏見 | *lapu* 差別 |
 | **E** |  | *lepe* 透明性 | *lepi* 行い | *lepo* 偽善 | *lepu* 裏切る |
-| **I** |  |  | *lipi* 忠誠の度合い |  |  |
 | **O** |  | *lope* 同情 | *lopi* 感受性 | *lopo* 冷たさ（心の） |  |
 | **U** | *lupa* 解放 |  |  | *lupo* 抑圧 | *lupu* 奴隷状態 |
 
@@ -55,7 +54,6 @@ _バージョン0.044a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lata* 宿泊させること | *late* 滞在 | *lati* 訪問 |  | *latu* 短い訪問 |
-| **I** |  |  | *liti* 満足の度合い |  |  |
 | **O** | *lota* 泊める | *lote* 泊まる | *loti* 訪ねる |  | *lotu* 立ち寄る |
 
 ## L-K：文脈
@@ -90,7 +88,7 @@ _バージョン0.044a_
 | **E** | *lema* 支え |  | *lemi* 交流 |  | *lemu* ボイコット |
 | **I** | *lima* 尊敬 | *lime* 思いやり | *limi* 態度 |  | *limu* 屈辱 |
 | **O** | *loma* キス | *lome* 愛情 | *lomi* 接触 | *lomo* つつくこと | *lomu* 平手打ち |
-| **U** | *luma* 許し | *lume* 和解 | *lumi* 共感 | *lumo* 助け |  |
+| **U** |  | *lume* 和解 | *lumi* 共感 | *lumo* 助け |  |
 
 **もっと長い単語：** *lemivi* 交流する、*limevi* 考慮する、*lomavi* キスする。
 
@@ -113,7 +111,6 @@ _バージョン0.044a_
 |---|---|---|---|---|---|
 | **A** | *lava* 経歴 | *lave* 昇進 | *lavi* 職 | *lavo* 臨時の仕事 | *lavu* 失業 |
 | **E** | *leva* 提携 | *leve* 投資 | *levi* 取引 | *levo* 提案 | *levu* 決裂 |
-| **I** |  |  | *livi* 自由の状態 |  |  |
 
 **もっと長い単語：** *levivi* 交渉する、*levovi* 提案する。
 
@@ -232,10 +229,15 @@ _バージョン0.044a_
 | *aliyu* | 湿った | *uyila* | 乾いた |
 | *afilu* | 等しい | *ulifa* | 異なる |
 | *adilu* | 近い | *ulida* | 遠くの |
-| *alivu* | 自由な | *uvila* | 閉じ込められた |
-| *aliru* | 肥えた | *urila* | 不毛な |
-| *alizu* | 神聖な | *uzila* | 世俗の |
-| *alixu* | 祝福 | *uxila* | 呪い |
+| *olivo* | 自由な | *ovilo* | 閉じ込められた |
+| *oliro* | 肥えた | *orilo* | 不毛な |
+| *olizo* | 神聖な | *ozilo* | 世俗の |
+| *olixo* | 祝福 | *oxilo* | 呪い |
 | *agilu* | わくわくしている | *uliga* | 退屈した |
 | *alinu* | 協力的な | *unila* | 対立する |
-| *ahilu* | 守り | *uliha* | 非難 |
+| *ohilo* | 守り | *oliho* | 非難 |
+| *aliru* | 社交的な | *urila* | 孤独な |
+| *alivu* | 愛情深い | *uvila* | よそよそしい |
+| *ahilu* | 従順な | *uliha* | 反抗的な |
+| *alizu* | 繊細な | *uzila* | 荒っぽい |
+| *alixu* | 身ぎれいな | *uxila* | だらしない |

@@ -6,7 +6,7 @@ _Versión 0.044a_
 
 ## Visión general
 
-El diccionario tiene 6705 entradas. 3330 son nombres de dos sílabas, 1196 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 7821 entradas. 3280 son nombres de dos sílabas, 1404 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
 - [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés
