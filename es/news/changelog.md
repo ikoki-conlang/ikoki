@@ -4,6 +4,12 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.046b (diciembre de 2026)
+
+- El traductor ahora pone el grado antes de gustar, amar y necesitar, en las cuatro lenguas: `Ba gre gle isa`, me gusta mucho salir. Antes daba `Ba gle gre pa isa`, que está mal.
+- La vuelta también se corrigió: `Ba gro gle prido` es "Me gusta un poco el gato".
+- Solo cambió el traductor en línea. Los programas de Windows y Android siguen en la 0.046a.
+
 ## 0.046a (diciembre de 2026)
 
 El ikoki ahora habla japonés.

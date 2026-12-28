@@ -4,6 +4,12 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.046b (December 2026)
+
+- The translator now puts the degree before liking, loving and needing, in all four languages: `Ba gre gle isa`, I really like going out. It used to give `Ba gle gre pa isa`, which is wrong.
+- Reading back is fixed too: `Ba gro gle prido` is "I like the cat a little".
+- Only the online translator changed. The Windows and Android programs are still 0.046a.
+
 ## 0.046a (December 2026)
 
 Ikoki now speaks Japanese.
