@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/12-writing-system.md) · [Español](../es/docs/12-writing-system.md) · [日本語](../ja/docs/12-writing-system.md)*
 
-> **Version 1.1.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
+> **Version 1.2.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
 
 Ikoki has a script of its own. Each sign is one syllable, and a word seen in a mirror reads as the word backwards, which in ikoki is its opposite.
 
@@ -46,7 +46,8 @@ The mirror always gives the word backwards. Upside down, inside a syllable, *a* 
 
 - In words like *amiru*, the vowel in the middle stands alone: am·i·ru.
 - In words like *akri*, each half is a sign: ak·ri.
-- In words like *asu*, the first vowel stands alone: a·su. If the last vowel is *i*, it is the one that stands alone: am·i.
+- In three-letter words like *ame*, one vowel stands alone: the one that comes first in the order **I, A, E, O, U**. The consonant joins the other one: a·me, em·a, am·i, i·ma. That way the mirror always matches the writing.
+- If the two vowels are the same, everything stands alone: *ada* is a·d·a and *oko* is o·k·o. These words look the same in all four positions, like *ikoki*.
 - In the rest, the consonant joins the vowel after it: *pruna* is p·ru·na.
 
 The font does this for you.

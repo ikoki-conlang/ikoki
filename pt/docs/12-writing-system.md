@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md) · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versão 1.1.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
+> **Versão 1.2.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
 
 O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista no espelho se lê ao contrário, o que em ikoki é o seu oposto.
 
@@ -46,7 +46,8 @@ A própria palavra *ikoki* fica igual nas quatro posições.
 
 - Em palavras como *amiru*, a vogal do meio fica sozinha: am·i·ru.
 - Em palavras como *akri*, cada metade é um sinal: ak·ri.
-- Em palavras como *asu*, a primeira vogal fica sozinha: a·su. Se a última vogal for *i*, é ela que fica sozinha: am·i.
+- Em palavras de três letras como *ame*, uma vogal fica sozinha: a que vem primeiro na ordem **I, A, E, O, U**. A consoante se junta à outra: a·me, em·a, am·i, i·ma. Assim o espelho sempre bate com a escrita.
+- Se as duas vogais forem iguais, tudo fica separado: *ada* é a·d·a e *oko* é o·k·o. Essas palavras ficam iguais nas quatro posições, como *ikoki*.
 - No resto, a consoante se junta à vogal seguinte: *pruna* é p·ru·na.
 
 A fonte faz isso por você.

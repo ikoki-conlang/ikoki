@@ -4,6 +4,12 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.047c (diciembre de 2026)
+
+- **Una reglita para separar las palabras de tres letras en la escritura.** Queda sola la vocal que va primero en el orden I, A, E, O, U. Así *ame* es a·me y *ema* es em·a, y el espejo coincide con la escritura. Antes fallaba en 80 parejas.
+- **Si las dos vocales son iguales, todo queda separado:** *ada* es a·d·a, *oko* es o·k·o. Esas palabras se ven iguales en las cuatro posiciones.
+- **La fuente ahora es la versión 1.2:** [descárgala de nuevo](../../script/ikoki.ttf). Los programas de Windows y Android siguen en la 0.047b y todavía separan esas palabras de la forma antigua.
+
 ## 0.047b (diciembre de 2026)
 
 - **Versión 1.1 de la escritura,** más fácil de hacer a mano. Trece de las 17 consonantes tienen un signo nuevo, y también las cinco vocales solas. Se fueron el cuadrado, el rombo y los trazos separados.
