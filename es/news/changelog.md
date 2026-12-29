@@ -8,7 +8,7 @@ Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
 - **Una reglita para separar las palabras de tres letras en la escritura.** Queda sola la vocal que va primero en el orden I, A, E, O, U. Así *ame* es a·me y *ema* es em·a, y el espejo coincide con la escritura. Antes fallaba en 80 parejas.
 - **Si las dos vocales son iguales, todo queda separado:** *ada* es a·d·a, *oko* es o·k·o. Esas palabras se ven iguales en las cuatro posiciones.
-- **La fuente ahora es la versión 1.2:** [descárgala de nuevo](../../script/ikoki.ttf). Los programas de Windows y Android siguen en la 0.047b y todavía separan esas palabras de la forma antigua.
+- **La fuente ahora es la versión 1.2:** [descárgala de nuevo](../../script/ikoki.ttf). Los nuevos programas de Windows y Android ya siguen la regla.
 
 ## 0.047b (diciembre de 2026)
 

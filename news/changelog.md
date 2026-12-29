@@ -8,7 +8,7 @@ Letters mark small changes and numbers mark big ones.
 
 - **A small rule for splitting three-letter words in the script.** One vowel stands alone: the one that comes first in the order I, A, E, O, U. So *ame* is a·me and *ema* is em·a, and the mirror matches the writing. Before, it failed in 80 pairs.
 - **If the two vowels are the same, everything stands alone:** *ada* is a·d·a, *oko* is o·k·o. These words look the same in all four positions.
-- **The font is now version 1.2:** [download it again](../script/ikoki.ttf). The Windows and Android programs stay at 0.047b and still split these words the old way.
+- **The font is now version 1.2:** [download it again](../script/ikoki.ttf). The new Windows and Android programs already follow the rule.
 
 ## 0.047b (December 2026)
 
