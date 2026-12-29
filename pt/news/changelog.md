@@ -9,7 +9,7 @@ Letras marcam mudanças pequenas e números marcam mudanças grandes.
 - **Versão 1.1 da escrita,** mais fácil de fazer à mão. Treze das 17 consoantes têm sinal novo, e também as cinco vogais sozinhas. O quadrado, o losango e os traços separados saíram.
 - **As vogais agora são uma família:** um círculo, vazio ou cortado por traços.
 - **As consoantes andam em pares por som:** P e B, T e D, K e G, F e V, S e Z, X e Y, M e N, R e L. Na maioria dos pares, o som sem voz fica deitado e o som com voz fica em pé. O H fica sozinho.
-- **Se você instalou a fonte, baixe de novo:** [ikoki.ttf](../../script/ikoki.ttf). Os programas de Windows e Android continuam na 0.047a e ainda mostram a versão 1.0 da escrita.
+- **Se você instalou a fonte, baixe de novo:** [ikoki.ttf](../../script/ikoki.ttf). Os novos programas de Windows e Android já têm os sinais novos.
 
 ## 0.047a (dezembro de 2026)
 

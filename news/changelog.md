@@ -9,7 +9,7 @@ Letters mark small changes and numbers mark big ones.
 - **Version 1.1 of the script,** easier to write by hand. Thirteen of the 17 consonants have a new sign, and so do the five vowels when they stand alone. The square, the diamond and the broken lines are gone.
 - **The vowels are now one family:** a circle, empty or crossed by lines.
 - **The consonants go in pairs by sound:** P and B, T and D, K and G, F and V, S and Z, X and Y, M and N, R and L. In most pairs the sound without voice lies down and the one with voice stands up. H stands alone.
-- **If you installed the font, download it again:** [ikoki.ttf](../script/ikoki.ttf). The Windows and Android programs stay at 0.047a and still show version 1.0 of the script.
+- **If you installed the font, download it again:** [ikoki.ttf](../script/ikoki.ttf). The new Windows and Android programs already have the new signs.
 
 ## 0.047a (December 2026)
 
