@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · [Português](../../pt/docs/12-writing-system.md) · Español · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versión 1.0.** Esta es la escritura oficial del ikoki. Puede cambiar con el tiempo, si el uso muestra que algún signo necesita un ajuste. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
+> **Versión 1.1.** Esta es la escritura oficial del ikoki. Puede cambiar con el tiempo, si el uso muestra que algún signo necesita un ajuste. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
 
 El ikoki tiene una escritura propia. Cada signo es una sílaba, y la palabra vista en un espejo se lee al revés, lo que en ikoki es su contrario.
 
@@ -14,10 +14,10 @@ El ikoki tiene una escritura propia. Cada signo es una sílaba, y la palabra vis
 - **Punto a la derecha:** la consonante va primero, *ka*.
 - **Punto a la izquierda:** la vocal va primero, *ak*. Es el alfabeto espejo, con las marcas también reflejadas.
 - **Una marca corta es la vocal.** Con el punto a la derecha, la *a* va arriba a la izquierda, la *e* arriba a la derecha, la *o* abajo a la derecha y la *u* abajo a la izquierda. La *i* no lleva marca.
-- **Una vocal sola** tiene su propio signo, sin punto. Se ve igual desde cualquier lado.
+- **Una vocal sola** tiene su propio signo, sin punto. Se ve igual desde cualquier lado. Las cinco son un círculo: la *I* está vacía, la *E* tiene un trazo de pie, la *O* un trazo acostado, la *A* una cruz y la *U* una x.
 - **Una consonante sola** es solo el cuerpo.
 
-Muchas consonantes son el mismo dibujo girado: T y D, K y G, P y B, F y V, X y Y, R y H.
+Muchas consonantes son el mismo dibujo girado: T y D, K y G, P y B, F y V, S y Z, X y Y, M y N, R y L. Las parejas siguen el sonido. En P y B, T y D, F y V, S y Z, X y Y, el sonido sin voz está acostado y el sonido con voz está de pie. M y N salen por la nariz, y R y L van juntas. La H es solo un soplo y no tiene pareja: es el círculo con un punto adentro.
 
 ## El alfabeto
 

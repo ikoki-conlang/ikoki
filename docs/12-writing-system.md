@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/12-writing-system.md) · [Español](../es/docs/12-writing-system.md) · [日本語](../ja/docs/12-writing-system.md)*
 
-> **Version 1.0.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
+> **Version 1.1.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
 
 Ikoki has a script of its own. Each sign is one syllable, and a word seen in a mirror reads as the word backwards, which in ikoki is its opposite.
 
@@ -14,10 +14,10 @@ Ikoki has a script of its own. Each sign is one syllable, and a word seen in a m
 - **A dot on the right** means the consonant comes first: *ka*.
 - **A dot on the left** means the vowel comes first: *ak*. This is the mirror alphabet, and its marks are mirrored too.
 - **One short mark is the vowel.** With the dot on the right, *a* is at the top left, *e* at the top right, *o* at the bottom right and *u* at the bottom left. *I* has no mark.
-- **A vowel alone** has its own sign, without a dot. It looks the same from every side.
+- **A vowel alone** has its own sign, without a dot. It looks the same from every side. All five are a circle: *I* is empty, *E* has a standing line, *O* a lying one, *A* a cross and *U* an x.
 - **A consonant alone** is only the body.
 
-Many consonants are the same shape turned: T and D, K and G, P and B, F and V, X and Y, R and H.
+Many consonants are the same shape turned: T and D, K and G, P and B, F and V, S and Z, X and Y, M and N, R and L. The pairs follow the sound. In P and B, T and D, F and V, S and Z, X and Y, the sound without voice lies down and the one with voice stands up. M and N come out through the nose, and R and L go together. H is only breath and has no pair: it is the circle with a dot inside.
 
 ## The alphabet
 

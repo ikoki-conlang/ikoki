@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md) · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versão 1.0.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
+> **Versão 1.1.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
 
 O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista no espelho se lê ao contrário, o que em ikoki é o seu oposto.
 
@@ -14,10 +14,10 @@ O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista n
 - **Ponto à direita:** a consoante vem primeiro, *ka*.
 - **Ponto à esquerda:** a vogal vem primeiro, *ak*. É o alfabeto espelho, com as marcas também espelhadas.
 - **Uma marca curta é a vogal.** Com o ponto à direita, o *a* fica em cima à esquerda, o *e* em cima à direita, o *o* embaixo à direita e o *u* embaixo à esquerda. O *i* não tem marca.
-- **Vogal sozinha** tem um sinal próprio, sem ponto. Ele é igual visto de qualquer lado.
+- **Vogal sozinha** tem um sinal próprio, sem ponto. Ele é igual visto de qualquer lado. As cinco são um círculo: o *I* é vazio, o *E* tem um traço em pé, o *O* um traço deitado, o *A* uma cruz e o *U* um x.
 - **Consoante sozinha** é só o corpo.
 
-Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, X e Y, R e H.
+Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, S e Z, X e Y, M e N, R e L. Os pares seguem o som. Em P e B, T e D, F e V, S e Z, X e Y, o som sem voz fica deitado e o som com voz fica em pé. M e N saem pelo nariz, e R e L andam juntos. O H é só um sopro e não tem par: é o círculo com um ponto dentro.
 
 ## O alfabeto
 
