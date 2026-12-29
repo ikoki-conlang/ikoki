@@ -658,9 +658,9 @@ bito,"moço, rapaz",Pessoas,,,young man,People,muchacho,若い男性
 bota,"menina, garota, senhorita",Pessoas,,,girl,People,"niña, chica",女の子
 boti,criança,Pessoas,,,child,People,niño o niña,子ども
 boto,"menino, garoto",Pessoas,,,boy,People,"niño, chico",男の子
-buta,bebê,Pessoas,,,baby (girl),People,bebé (niña),赤ちゃん（女の子）
+buta,bebê (menina),Pessoas,,,baby (girl),People,bebé (niña),赤ちゃん（女の子）
 buti,bebê,Pessoas,,,baby,People,bebé,赤ちゃん
-buto,bebê,Pessoas,,,baby (boy),People,bebé (niño),赤ちゃん（男の子）
+buto,bebê (menino),Pessoas,,,baby (boy),People,bebé (niño),赤ちゃん（男の子）
 ivobi,jardineiro,Pessoas,ivo,,gardener,People,jardinero,庭師
 disibi,mordomo,Pessoas,disi,pessoa da casa,butler,People,mayordomo,執事
 prisibi,"cozinheiro, cozinheira",Pessoas,prisi,pessoa da comida,cook,People,"cocinero, cocinera",料理人、コック
@@ -2003,13 +2003,13 @@ aiza,promover,Ação abstrata,,,to promote,Abstract action,"ascender (a alguien)
 azia,rebaixar,Ação abstrata,,,"to demote, to belittle",Abstract action,degradar (de rango),格下げする、おとしめる
 aisu,"pôr, colocar",Ação abstrata,,,"to put, to place",Abstract action,"poner, colocar",置く、入れる
 usia,tirar do lugar,Ação abstrata,,,to take out of place,Abstract action,sacar de su lugar,場所をずらす、よそへ移す
-blem,sino,Som ou reação,,,ding (bell),Sound or reaction,talán (campana),ゴーン（鐘の音）
+blem,blém (sino),Som ou reação,,,ding (bell),Sound or reaction,talán (campana),ゴーン（鐘の音）
 tek,"tesoura, clique",Som ou reação,,,"snip (scissors), click",Sound or reaction,"tijeretazo, clic",かちっ、ちょきん
 krak,estalo,Som ou reação,,,"snap, crack",Sound or reaction,crujido,ぱきっ、ばりっ
-kak,corvo,Som ou reação,,,caw (crow),Sound or reaction,graznido del cuervo,カー（からすの声）
-tin,"vidro, louça",Som ou reação,,,"clink (glass, china)",Sound or reaction,"tintineo (vidrio, loza)",ちりん、かちん（ガラスの音）
+kak,crá (corvo),Som ou reação,,,caw (crow),Sound or reaction,graznido del cuervo,カー（からすの声）
+tin,"tim (vidro, louça)",Som ou reação,,,"clink (glass, china)",Sound or reaction,"tintineo (vidrio, loza)",ちりん、かちん（ガラスの音）
 ue,"estranheza leve, ué",Som ou reação,,,huh (mild puzzlement),Sound or reaction,"extrañeza leve, eh",あれ？（軽い疑問）
-ai,dor,Som ou reação,,,ouch (pain),Sound or reaction,ay (dolor),痛い！
+ai,ai (dor),Som ou reação,,,ouch (pain),Sound or reaction,ay (dolor),痛い！
 ei,"chamar a atenção, ei",Som ou reação,,,hey (calling attention),Sound or reaction,oye (para llamar la atención),おい、ねえ
 ua,"admiração, uau",Som ou reação,,,wow (admiration),Sound or reaction,guau (admiración),わあ（感心）
 mian,miau,Som ou reação,,,meow,Sound or reaction,miau,にゃあ
@@ -5425,16 +5425,16 @@ ukeba,muito ingênuo,"Contrários, emoção e jeito",,,very naive,"Opposites, em
 ukiba,ingênuo,"Contrários, emoção e jeito",,,naive,"Opposites, emotion and manner",ingenuo,世間知らずの、うぶな
 ukoba,um pouco ingênuo,"Contrários, emoção e jeito",,,a little naive,"Opposites, emotion and manner",un poco ingenuo,少し世間知らずの
 ukuba,minimamente ingênuo,"Contrários, emoção e jeito",,,barely naive,"Opposites, emotion and manner",mínimamente ingenuo,ほんのわずかに世間知らずの
-akayu,extremamente atento,"Contrários, emoção e jeito",,,extremely attentive,"Opposites, emotion and manner",extremadamente atento,きわめて注意深い
-akeyu,muito atento,"Contrários, emoção e jeito",,,very attentive,"Opposites, emotion and manner",muy atento,とても注意深い
-akiyu,atento,"Contrários, emoção e jeito",,,attentive,"Opposites, emotion and manner",atento,注意深い
-akoyu,um pouco atento,"Contrários, emoção e jeito",,,a little attentive,"Opposites, emotion and manner",un poco atento,少し注意深い
-akuyu,minimamente atento,"Contrários, emoção e jeito",,,barely attentive,"Opposites, emotion and manner",mínimamente atento,ほんのわずかに注意深い
-uyaka,extremamente distraído,"Contrários, emoção e jeito",,,extremely distracted,"Opposites, emotion and manner",extremadamente distraído,きわめてぼんやりした
-uyeka,muito distraído,"Contrários, emoção e jeito",,,very distracted,"Opposites, emotion and manner",muy distraído,とてもぼんやりした
-uyika,"distraído, distração","Contrários, emoção e jeito",,,"distracted, distraction","Opposites, emotion and manner","distraído, distracción",ぼんやりした、不注意な
-uyoka,um pouco distraído,"Contrários, emoção e jeito",,,a little distracted,"Opposites, emotion and manner",un poco distraído,少しぼんやりした
-uyuka,minimamente distraído,"Contrários, emoção e jeito",,,barely distracted,"Opposites, emotion and manner",mínimamente distraído,ほんのわずかにぼんやりした
+akaku,extremamente atento,"Contrários, emoção e jeito",,,extremely attentive,"Opposites, emotion and manner",extremadamente atento,きわめて注意深い
+akeku,muito atento,"Contrários, emoção e jeito",,,very attentive,"Opposites, emotion and manner",muy atento,とても注意深い
+akiku,atento,"Contrários, emoção e jeito",,,attentive,"Opposites, emotion and manner",atento,注意深い
+akoku,um pouco atento,"Contrários, emoção e jeito",,,a little attentive,"Opposites, emotion and manner",un poco atento,少し注意深い
+akuku,minimamente atento,"Contrários, emoção e jeito",,,barely attentive,"Opposites, emotion and manner",mínimamente atento,ほんのわずかに注意深い
+ukaka,extremamente distraído,"Contrários, emoção e jeito",,,extremely distracted,"Opposites, emotion and manner",extremadamente distraído,きわめてぼんやりした
+ukeka,muito distraído,"Contrários, emoção e jeito",,,very distracted,"Opposites, emotion and manner",muy distraído,とてもぼんやりした
+ukika,"distraído, distração","Contrários, emoção e jeito",,,"distracted, distraction","Opposites, emotion and manner","distraído, distracción",ぼんやりした、不注意な
+ukoka,um pouco distraído,"Contrários, emoção e jeito",,,a little distracted,"Opposites, emotion and manner",un poco distraído,少しぼんやりした
+ukuka,minimamente distraído,"Contrários, emoção e jeito",,,barely distracted,"Opposites, emotion and manner",mínimamente distraído,ほんのわずかにぼんやりした
 alatu,extremamente satisfeito,"Contrários, emoção e jeito",,,extremely satisfied,"Opposites, emotion and manner",extremadamente satisfecho,きわめて満足した
 aletu,muito satisfeito,"Contrários, emoção e jeito",,,very satisfied,"Opposites, emotion and manner",muy satisfecho,とても満足した
 alitu,"satisfeito, satisfação, contentamento, contente","Contrários, emoção e jeito",,,"satisfied, satisfaction, contentment","Opposites, emotion and manner","satisfecho, satisfacción, contento",満足した、満足
@@ -6879,11 +6879,11 @@ ageka,despertar interesse muito,Ações de tornar,,,to spark interest a lot,Maki
 agika,despertar interesse,Ações de tornar,,,to spark interest,Making it so,despertar interés,興味を引く
 agoka,despertar interesse um pouco,Ações de tornar,,,to spark interest a little,Making it so,despertar interés un poco,少し興味を引く
 aguka,despertar interesse só o mínimo,Ações de tornar,,,to spark interest the bare minimum,Making it so,despertar interés lo mínimo,ほんのわずかに興味を引く
-akaga,chatear ao extremo,Ações de tornar,,,to bore to the extreme,Making it so,fastidiar al extremo,極限までうんざりさせる
-akega,chatear muito,Ações de tornar,,,to bore a lot,Making it so,fastidiar mucho,とてもうんざりさせる
-akiga,chatear,Ações de tornar,,,"to bore, to annoy",Making it so,fastidiar,うんざりさせる
-akoga,chatear um pouco,Ações de tornar,,,to bore a little,Making it so,fastidiar un poco,少しうんざりさせる
-akuga,chatear só o mínimo,Ações de tornar,,,to bore the bare minimum,Making it so,fastidiar lo mínimo,ほんのわずかにうんざりさせる
+akaga,chatear ao extremo,Ações de tornar,,,to annoy to the extreme,Making it so,fastidiar al extremo,極限までうんざりさせる
+akega,chatear muito,Ações de tornar,,,to annoy a lot,Making it so,fastidiar mucho,とてもうんざりさせる
+akiga,chatear,Ações de tornar,,,"to annoy, to bore",Making it so,fastidiar,うんざりさせる
+akoga,chatear um pouco,Ações de tornar,,,to annoy a little,Making it so,fastidiar un poco,少しうんざりさせる
+akuga,chatear só o mínimo,Ações de tornar,,,to annoy the bare minimum,Making it so,fastidiar lo mínimo,ほんのわずかにうんざりさせる
 agala,entusiasmar ao extremo,Ações de tornar,,,to excite to the extreme,Making it so,entusiasmar al extremo,極限まで熱中させる
 agela,entusiasmar muito,Ações de tornar,,,to excite a lot,Making it so,entusiasmar mucho,とても熱中させる
 agila,entusiasmar,Ações de tornar,,,"to excite, to enthuse",Making it so,entusiasmar,熱中させる
@@ -7479,11 +7479,11 @@ alevu,muito afetuoso,"Contrários, emoção e jeito",,,very affectionate,"Opposi
 alivu,"afetuoso, ternura","Contrários, emoção e jeito",,,"affectionate, tenderness","Opposites, emotion and manner","afectuoso, ternura",愛情深い
 alovu,um pouco afetuoso,"Contrários, emoção e jeito",,,a little affectionate,"Opposites, emotion and manner",un poco afectuoso,少し愛情深い
 aluvu,minimamente afetuoso,"Contrários, emoção e jeito",,,barely affectionate,"Opposites, emotion and manner",mínimamente afectuoso,ほんのわずかに愛情深い
-uvala,extremamente distante,"Contrários, emoção e jeito",,,extremely cold,"Opposites, emotion and manner",extremadamente distante,きわめてよそよそしい
-uvela,muito distante,"Contrários, emoção e jeito",,,very cold,"Opposites, emotion and manner",muy distante,とてもよそよそしい
-uvila,"distante, frieza de gesto","Contrários, emoção e jeito",,,"cold (person), aloof","Opposites, emotion and manner","distante, frío de trato",よそよそしい
-uvola,um pouco distante,"Contrários, emoção e jeito",,,a little cold,"Opposites, emotion and manner",un poco distante,少しよそよそしい
-uvula,minimamente distante,"Contrários, emoção e jeito",,,barely cold,"Opposites, emotion and manner",mínimamente distante,ほんのわずかによそよそしい
+uvala,extremamente distante,"Contrários, emoção e jeito",,,extremely aloof,"Opposites, emotion and manner",extremadamente distante,きわめてよそよそしい
+uvela,muito distante,"Contrários, emoção e jeito",,,very aloof,"Opposites, emotion and manner",muy distante,とてもよそよそしい
+uvila,"distante, frieza de gesto","Contrários, emoção e jeito",,,"aloof, cold (person)","Opposites, emotion and manner","distante, frío de trato",よそよそしい
+uvola,um pouco distante,"Contrários, emoção e jeito",,,a little aloof,"Opposites, emotion and manner",un poco distante,少しよそよそしい
+uvula,minimamente distante,"Contrários, emoção e jeito",,,barely aloof,"Opposites, emotion and manner",mínimamente distante,ほんのわずかによそよそしい
 amaxu,extremamente relaxado,"Contrários, emoção e jeito",,,extremely relaxed,"Opposites, emotion and manner",extremadamente relajado,きわめてリラックスした
 amexu,muito relaxado,"Contrários, emoção e jeito",,,very relaxed,"Opposites, emotion and manner",muy relajado,とてもリラックスした
 amixu,"relaxado, relaxamento","Contrários, emoção e jeito",,,"relaxed, relaxation","Opposites, emotion and manner","relajado, relajación",リラックスした
@@ -7711,6 +7711,8 @@ ili,"unidade, o que é um só",Palíndromos,,,"oneness, unity",Palindromes,"unid
 ara,aura,Palíndromos,,,aura,Palindromes,aura,オーラ
 eze,zen,Palíndromos,,,zen,Palindromes,zen,禅
 aza,nirvana,Palíndromos,,,nirvana,Palindromes,nirvana,涅槃
+ikeki,falar e escutar,Palíndromos,,,to speak and listen,Palindromes,hablar y escuchar,話したり聞いたりする
+ikiki,prestar atenção,Palíndromos,,,to pay attention,Palindromes,prestar atención,注意を払う
 eramo,saudade extrema,Emoções,,,extreme longing,Emotions,nostalgia extrema,激しい恋しさ
 eremo,muita saudade,Emoções,,,a lot of longing,Emotions,mucha nostalgia,強い恋しさ
 eromo,um pouco de saudade,Emoções,,,a little longing,Emotions,un poco de nostalgia,少しの恋しさ

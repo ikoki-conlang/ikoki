@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.044a_
+_Version 0.047d_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -102,7 +102,6 @@ Depth and links.
 | Word | Meaning | Backwards | Meaning |
 |---|---|---|---|
 | *abiyu* | likable | *uyiba* | unlikable |
-| *akiyu* | attentive | *uyika* | distracted |
 | *agiyu* | proud | *uyiga* | ashamed |
 | *aniyu* | deep | *uyina* | shallow |
 | *aliyu* | wet | *uyila* | dry |

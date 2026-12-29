@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.044a_
+_Version 0.047d_
 
 ## Overview
 
@@ -19,7 +19,7 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 765 |
 | What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 115 |
 | Opposite without degree | oCiCo | open and closed | 52 |
-| Palindromes | the same backwards | ideas with no opposite and no degree | 38 |
+| Palindromes | the same backwards | ideas with no opposite and no degree | 40 |
 | Names | CVCV | things, people, places | 3,280 |
 | Longer words | root and ending, and others | what is more specific | 996 |
 | Compounds | two or more words | series such as months and trees | 394 |

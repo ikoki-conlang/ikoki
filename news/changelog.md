@@ -4,6 +4,24 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.047d (December 2026)
+
+- **Version 1.3 of the script: new vowels.** The mark of the vowel is now on the side where you hear it, so signs no longer need the dot that showed the order. *A* and *u* are a lying line, *e* and *o* a standing one, and *i* is a dot. A vowel alone is the same line with a dot.
+- **P and B are now a circle cut by a line,** lying for *p*, standing for *b*. A line alone looked too much like the mark of a vowel.
+- **The signs of a word stand closer together,** so the wide space appears only between words.
+- **Upside down now follows the scale of degree:** *ada*, here, becomes *udu*, far away.
+- **If you installed the font, download it again:** [ikoki.ttf](../script/ikoki.ttf).
+- **The secret in the translator is new.** Type only the name of the language, turn the word with your finger, read its signs and talk to the two characters. The old one still showed a sign from the first version of the script.
+- The Script screen explains the vowels, the pairs by sound and the rule for splitting words. Its table follows the order of the sounds.
+- *Abom* and *ebom* are now split in two halves, ab·om and eb·om, and *kak* in three. The mirror matches the writing in every word of the dictionary.
+- **Two new words:** *ikeki*, to speak and listen, is *ikoki* seen upside down. *Ikiki*, to pay attention, looks the same in all four positions.
+- **Attentive is now *akiku* and distracted is *ukika*,** with *ikiki* at the center. Before, they were *akiyu* and *uyika*. The ten degrees changed together, and the study section moves your progress by itself.
+- **The translator reads digits well on the way back.** *Ba kre 3 kahe* is now "I have 3 books". Before, it came out as "I have3 the book", and in Japanese the number disappeared.
+- **Repeated verbs keep their meaning:** *bi bizizi* is "he swims nonstop", in all four languages.
+- In Spanish, some 190 uncommon words no longer come back with Portuguese in the middle.
+- Fixed: "she is attentive" came out as "she attacks" in Portuguese, the superlative lost its article, and some Japanese negatives lost the verb.
+- The new Windows and Android programs already have all of this.
+
 ## 0.047c (December 2026)
 
 - **A small rule for splitting three-letter words in the script.** One vowel stands alone: the one that comes first in the order I, A, E, O, U. So *ame* is a·me and *ema* is em·a, and the mirror matches the writing. Before, it failed in 80 pairs.
@@ -21,7 +39,7 @@ Letters mark small changes and numbers mark big ones.
 
 Five-letter words now have clear shapes, and palindromes have a job.
 
-- **Palindromes are for ideas with no opposite and no degree.** Most of them join two halves that complete each other, the way *ikoki* joins *iko* to write and *oki* to read: *ivovi* karma, to plant and to harvest; *uvivu* kintsugi, to break and to repair; *isusi* breathing. There are 37 new ones.
+- **Palindromes are for ideas with no opposite and no degree.** Most of them join two halves that complete each other, the way *ikoki* joins *iko* to write and *oki* to read: *ivovi* karma, to plant and to harvest; *uvivu* kintsugi, to break and to repair; *isusi* breathing. There are 39 new ones.
 - **A..A makes it so:** *amira* to make happy, *arima* to make sad. **E..E is what you feel:** *egile* to be fond of, *egibe* to worry.
 - **E..O tightens and O..E completes:** *epibo* hunger and *obipe* fullness, *eribo* pain and *obire* relief, *emiho* hurt and *ohime* forgiveness. They are two halves, not opposites, and both have degrees: *epebo* is a lot of hunger.
 - **O..O has an opposite but no degrees:** *osivo* open, *oviso* closed. 52 words changed shape, and that made room for 26 new pairs, such as *atixu* patient and *uxita* impatient.

@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.044a_
+_Versão 0.047d_
 
 ## Visão geral
 
@@ -19,7 +19,7 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 765 |
 | O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 115 |
 | Contrário sem grau | oCiCo | aberto e fechado | 52 |
-| Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 38 |
+| Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 40 |
 | Nomes | CVCV | coisas, pessoas, lugares | 3,280 |
 | Palavras maiores | raiz e final, e outras | o que é mais específico | 996 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 394 |

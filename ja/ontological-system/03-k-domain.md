@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.044a_
+_バージョン0.047d_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -279,7 +279,7 @@ _バージョン0.044a_
 | *akilu* | 整った | *ulika* | 散らかった |
 | *akitu* | 好奇心の強い | *utika* | 無関心な |
 | *abiku* | 賢い | *ukiba* | 世間知らずの |
-| *akiyu* | 注意深い | *uyika* | ぼんやりした |
+| *akiku* | 注意深い | *ukika* | ぼんやりした |
 | *akiru* | 美しい | *urika* | みにくい |
 | *ahiku* | 音の大きい | *ukiha* | 静かな |
 | *agiku* | 興味深い | *ukiga* | つまらない |

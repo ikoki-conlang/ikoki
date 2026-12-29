@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versión 0.044a_
+_Versión 0.047d_
 
 ## Visión general
 
-El diccionario tiene 7821 entradas. 3280 son nombres de dos sílabas, 1404 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 7823 entradas. 3280 son nombres de dos sílabas, 1404 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
 - [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés

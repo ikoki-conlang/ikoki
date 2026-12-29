@@ -4,6 +4,24 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.047d (dezembro de 2026)
+
+- **Versão 1.3 da escrita: vogais novas.** A marca da vogal agora fica do lado em que ela soa, e os sinais não precisam mais do ponto que mostrava a ordem. *A* e *u* são um risco deitado, *e* e *o* um risco em pé, e o *i* é um ponto. A vogal sozinha é o mesmo risco com um ponto.
+- **P e B agora são um círculo cortado por um risco,** deitado no *p* e em pé no *b*. Um risco sozinho se confundia com a marca da vogal.
+- **Os sinais de uma palavra ficam mais juntos,** e o espaço largo só aparece entre as palavras.
+- **De cabeça para baixo, a palavra segue a escala de grau:** *ada*, aqui, vira *udu*, lá longe.
+- **Se você instalou a fonte, baixe de novo:** [ikoki.ttf](../../script/ikoki.ttf).
+- **O segredo do tradutor é novo.** Digite só o nome da língua, vire a palavra com o dedo, leia os sinais e fale com os dois personagens. O antigo ainda mostrava um sinal da primeira versão da escrita.
+- A tela Escrita explica as vogais, os pares por som e a regra para separar as palavras. A tabela segue a ordem dos sons.
+- *Abom* e *ebom* agora se separam em duas metades, ab·om e eb·om, e *kak* em três. O espelho bate com a escrita em todas as palavras do dicionário.
+- **Duas palavras novas:** *ikeki*, falar e escutar, é *ikoki* de cabeça para baixo. *Ikiki*, prestar atenção, fica igual nas quatro posições.
+- **Atento agora é *akiku* e distraído é *ukika*,** com *ikiki* no centro. Antes eram *akiyu* e *uyika*. Os dez graus mudaram juntos, e o estudo passa o seu progresso sozinho.
+- **O tradutor lê bem os algarismos na volta.** *Ba kre 3 kahe* agora é "Eu tenho 3 livros". Antes saía "Eu tenho 3 o livro", e em japonês o número sumia.
+- **O verbo repetido mantém o sentido:** *bi bizizi* é "ele nada sem parar", nas quatro línguas.
+- Em espanhol, umas 190 palavras pouco comuns não voltam mais com português no meio.
+- Corrigido: "ela está atenta" saía como "ela ataca", "o mais feliz" perdia o "o", e algumas negativas em japonês perdiam o verbo.
+- Os novos programas de Windows e Android já têm tudo isso.
+
 ## 0.047c (dezembro de 2026)
 
 - **Uma regrinha para separar as palavras de três letras na escrita.** Fica sozinha a vogal que vem primeiro na ordem I, A, E, O, U. Assim *ame* é a·me e *ema* é em·a, e o espelho bate com a escrita. Antes, ele falhava em 80 pares.
@@ -21,7 +39,7 @@ Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
 As palavras de cinco letras agora têm formatos claros, e os palíndromos ganharam uma função.
 
-- **Palíndromo é para ideia sem contrário e sem grau.** A maioria junta duas metades que se completam, como *ikoki* junta *iko* escrever e *oki* ler: *ivovi* karma, plantar e colher; *uvivu* kintsugi, quebrar e consertar; *isusi* respiração. São 37 novos.
+- **Palíndromo é para ideia sem contrário e sem grau.** A maioria junta duas metades que se completam, como *ikoki* junta *iko* escrever e *oki* ler: *ivovi* karma, plantar e colher; *uvivu* kintsugi, quebrar e consertar; *isusi* respiração. São 39 novos.
 - **A..A é tornar assim:** *amira* deixar feliz, *arima* deixar triste. **E..E é o que se sente:** *egile* gostar, *egibe* preocupar-se.
 - **E..O aperta e O..E completa:** *epibo* fome e *obipe* saciedade, *eribo* dor e *obire* alívio, *emiho* mágoa e *ohime* perdão. São duas metades, não contrários, e as duas têm grau: *epebo* é muita fome.
 - **O..O tem contrário, mas não tem grau:** *osivo* aberto, *oviso* fechado. 52 palavras mudaram de forma, e isso abriu espaço para 26 pares novos, como *atixu* paciente e *uxita* impaciente.

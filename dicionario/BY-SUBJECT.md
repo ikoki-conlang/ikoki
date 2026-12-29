@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-7,821 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+7,823 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -4819,16 +4819,16 @@
 | ukiba | naive |
 | ukoba | a little naive |
 | ukuba | barely naive |
-| akayu | extremely attentive |
-| akeyu | very attentive |
-| akiyu | attentive |
-| akoyu | a little attentive |
-| akuyu | barely attentive |
-| uyaka | extremely distracted |
-| uyeka | very distracted |
-| uyika | distracted, distraction |
-| uyoka | a little distracted |
-| uyuka | barely distracted |
+| akaku | extremely attentive |
+| akeku | very attentive |
+| akiku | attentive |
+| akoku | a little attentive |
+| akuku | barely attentive |
+| ukaka | extremely distracted |
+| ukeka | very distracted |
+| ukika | distracted, distraction |
+| ukoka | a little distracted |
+| ukuka | barely distracted |
 | alatu | extremely satisfied |
 | aletu | very satisfied |
 | alitu | satisfied, satisfaction, contentment |
@@ -4954,11 +4954,11 @@
 | alivu | affectionate, tenderness |
 | alovu | a little affectionate |
 | aluvu | barely affectionate |
-| uvala | extremely cold |
-| uvela | very cold |
-| uvila | cold (person), aloof |
-| uvola | a little cold |
-| uvula | barely cold |
+| uvala | extremely aloof |
+| uvela | very aloof |
+| uvila | aloof, cold (person) |
+| uvola | a little aloof |
+| uvula | barely aloof |
 | amaxu | extremely relaxed |
 | amexu | very relaxed |
 | amixu | relaxed, relaxation |
@@ -8882,11 +8882,11 @@
 | agika | to spark interest |
 | agoka | to spark interest a little |
 | aguka | to spark interest the bare minimum |
-| akaga | to bore to the extreme |
-| akega | to bore a lot |
-| akiga | to bore, to annoy |
-| akoga | to bore a little |
-| akuga | to bore the bare minimum |
+| akaga | to annoy to the extreme |
+| akega | to annoy a lot |
+| akiga | to annoy, to bore |
+| akoga | to annoy a little |
+| akuga | to annoy the bare minimum |
 | agala | to excite to the extreme |
 | agela | to excite a lot |
 | agila | to excite, to enthuse |
@@ -9469,3 +9469,5 @@
 | ara | aura |
 | eze | zen |
 | aza | nirvana |
+| ikeki | to speak and listen |
+| ikiki | to pay attention |

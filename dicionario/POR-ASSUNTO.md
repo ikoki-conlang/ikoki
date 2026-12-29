@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-7.821 entradas em 329 assuntos.
+7.823 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -2039,16 +2039,16 @@
 | ukiba | ingênuo |
 | ukoba | um pouco ingênuo |
 | ukuba | minimamente ingênuo |
-| akayu | extremamente atento |
-| akeyu | muito atento |
-| akiyu | atento |
-| akoyu | um pouco atento |
-| akuyu | minimamente atento |
-| uyaka | extremamente distraído |
-| uyeka | muito distraído |
-| uyika | distraído, distração |
-| uyoka | um pouco distraído |
-| uyuka | minimamente distraído |
+| akaku | extremamente atento |
+| akeku | muito atento |
+| akiku | atento |
+| akoku | um pouco atento |
+| akuku | minimamente atento |
+| ukaka | extremamente distraído |
+| ukeka | muito distraído |
+| ukika | distraído, distração |
+| ukoka | um pouco distraído |
+| ukuka | minimamente distraído |
 | alatu | extremamente satisfeito |
 | aletu | muito satisfeito |
 | alitu | satisfeito, satisfação, contentamento, contente |
@@ -7062,9 +7062,9 @@
 | bota | menina, garota, senhorita |
 | boti | criança |
 | boto | menino, garoto |
-| buta | bebê |
+| buta | bebê (menina) |
 | buti | bebê |
-| buto | bebê |
+| buto | bebê (menino) |
 | ivobi | jardineiro |
 | disibi | mordomo |
 | prisibi | cozinheiro, cozinheira |
@@ -7992,13 +7992,13 @@
 
 | Palavra | Português |
 |---|---|
-| blem | sino |
+| blem | blém (sino) |
 | tek | tesoura, clique |
 | krak | estalo |
-| kak | corvo |
-| tin | vidro, louça |
+| kak | crá (corvo) |
+| tin | tim (vidro, louça) |
 | ue | estranheza leve, ué |
-| ai | dor |
+| ai | ai (dor) |
 | ei | chamar a atenção, ei |
 | ua | admiração, uau |
 | mian | miau |
@@ -9469,3 +9469,5 @@
 | ara | aura |
 | eze | zen |
 | aza | nirvana |
+| ikeki | falar e escutar |
+| ikiki | prestar atenção |

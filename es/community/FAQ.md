@@ -2,7 +2,7 @@
 
 *[English](../../community/FAQ.md) · [Português](../../pt/community/FAQ.md) · Español · [日本語](../../ja/community/FAQ.md)*
 
-_Versión 0.044a_
+_Versión 0.047d_
 
 ## General
 
@@ -16,7 +16,7 @@ Una lengua construida, hecha para aprenderse por deducción. Las consonantes dic
 
 ### ¿Está terminado?
 
-La gramática ya es estable para conversaciones, noticias y textos cortos. El diccionario tiene 7821 entradas. La lengua todavía cambia de versión en versión, y aún no tiene una comunidad de hablantes.
+La gramática ya es estable para conversaciones, noticias y textos cortos. El diccionario tiene 7823 entradas. La lengua todavía cambia de versión en versión, y aún no tiene una comunidad de hablantes.
 
 ### ¿Tiene relación con la versión 0.8.0 de este proyecto?
 

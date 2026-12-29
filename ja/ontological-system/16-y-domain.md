@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.044a_
+_バージョン0.047d_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -102,7 +102,6 @@ _バージョン0.044a_
 | 単語 | 意味 | 逆から | 意味 |
 |---|---|---|---|
 | *abiyu* | 感じのよい | *uyiba* | 感じの悪い |
-| *akiyu* | 注意深い | *uyika* | ぼんやりした |
 | *agiyu* | 誇りに思っている | *uyiga* | 恥じている |
 | *aniyu* | 深い | *uyina* | 浅い |
 | *aliyu* | 湿った | *uyila* | 乾いた |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.044a_
+_Versão 0.047d_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -102,7 +102,6 @@ Profundidade e vínculos.
 | Palavra | Sentido | Ao contrário | Sentido |
 |---|---|---|---|
 | *abiyu* | simpático | *uyiba* | antipático |
-| *akiyu* | atento | *uyika* | distraído |
 | *agiyu* | orgulhoso | *uyiga* | envergonhado |
 | *aniyu* | fundo | *uyina* | raso |
 | *aliyu* | molhado | *uyila* | seco |

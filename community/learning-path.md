@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/community/learning-path.md) · [Español](../es/community/learning-path.md) · [日本語](../ja/community/learning-path.md)*
 
-_Version 0.044a_
+_Version 0.047d_
 
 New here? Take the [ten lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
 

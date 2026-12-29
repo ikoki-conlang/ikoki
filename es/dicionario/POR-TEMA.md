@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-7821 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
+7823 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -1974,27 +1974,27 @@
 | akamu | extremadamente inteligente, genial (de inteligencia) |
 | akasu | extremadamente humilde |
 | akatu | extremadamente curioso |
-| akayu | extremadamente atento |
+| akaku | extremadamente atento |
 | akelu | muy organizado |
 | akemu | muy inteligente, sabio, sabiduría |
 | akesu | muy humilde |
 | aketu | muy curioso |
-| akeyu | muy atento |
+| akeku | muy atento |
 | akilu | organizado |
 | akimu | inteligente, inteligencia |
 | akisu | humilde, humildad |
 | akitu | curioso, curiosidad |
-| akiyu | atento |
+| akiku | atento |
 | akolu | un poco organizado |
 | akomu | un poco inteligente |
 | akosu | un poco humilde, modesto |
 | akotu | un poco curioso |
-| akoyu | un poco atento |
+| akoku | un poco atento |
 | akulu | mínimamente organizado |
 | akumu | mínimamente inteligente |
 | akusu | mínimamente humilde |
 | akutu | mínimamente curioso |
-| akuyu | mínimamente atento |
+| akuku | mínimamente atento |
 | alalu | extremadamente tierno |
 | alamu | extremadamente valiente, heroico, heroísmo |
 | alanu | extremadamente cooperativo |
@@ -2228,19 +2228,19 @@
 | uxuha | mínimamente deshonrado |
 | uyaba | extremadamente antipático |
 | uyaga | extremadamente avergonzado |
-| uyaka | extremadamente distraído |
+| ukaka | extremadamente distraído |
 | uyeba | muy antipático |
 | uyega | muy avergonzado |
-| uyeka | muy distraído |
+| ukeka | muy distraído |
 | uyiba | antipático, antipatía |
 | uyiga | avergonzado, vergüenza |
-| uyika | distraído, distracción |
+| ukika | distraído, distracción |
 | uyoba | un poco antipático |
 | uyoga | un poco avergonzado |
-| uyoka | un poco distraído |
+| ukoka | un poco distraído |
 | uyuba | mínimamente antipático |
 | uyuga | mínimamente avergonzado |
-| uyuka | mínimamente distraído |
+| ukuka | mínimamente distraído |
 | uzama | extremadamente detestado, odiado, odio |
 | uzema | muy detestado, despreciado, desprecio |
 | uzima | detestado, aversión |
@@ -9469,3 +9469,5 @@
 | ara | aura |
 | eze | zen |
 | aza | nirvana |
+| ikeki | hablar y escuchar |
+| ikiki | prestar atención |

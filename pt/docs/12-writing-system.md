@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md) · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versão 1.2.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
+> **Versão 1.3.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
 
 O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista no espelho se lê ao contrário, o que em ikoki é o seu oposto.
 
@@ -11,13 +11,14 @@ O ikoki tem uma escrita própria. Cada sinal é uma sílaba, e a palavra vista n
 ## Como funciona um sinal
 
 - **O corpo é a consoante.** Ele é igual dos dois lados, e igual de cabeça para baixo.
-- **Ponto à direita:** a consoante vem primeiro, *ka*.
-- **Ponto à esquerda:** a vogal vem primeiro, *ak*. É o alfabeto espelho, com as marcas também espelhadas.
-- **Uma marca curta é a vogal.** Com o ponto à direita, o *a* fica em cima à esquerda, o *e* em cima à direita, o *o* embaixo à direita e o *u* embaixo à esquerda. O *i* não tem marca.
-- **Vogal sozinha** tem um sinal próprio, sem ponto. Ele é igual visto de qualquer lado. As cinco são um círculo: o *I* é vazio, o *E* tem um traço em pé, o *O* um traço deitado, o *A* uma cruz e o *U* um x.
+- **Uma marca pequena é a vogal, do lado em que ela soa.** À direita, a consoante vem primeiro: *ka*. À esquerda, a vogal vem primeiro: *ak*. É o alfabeto espelho.
+- **Risco deitado** é o *a* em cima e o *u* embaixo.
+- **Risco em pé** é o *e* em cima e o *o* embaixo.
+- **Ponto no meio** é o *i*.
+- **Vogal sozinha** é o mesmo risco, maior, com um ponto do outro lado: o *a* e o *e* têm o risco em cima, o *o* e o *u* têm o risco embaixo. O *i* sozinho é um círculo.
 - **Consoante sozinha** é só o corpo.
 
-Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, S e Z, X e Y, M e N, R e L. Os pares seguem o som. Em P e B, T e D, F e V, S e Z, X e Y, o som sem voz fica deitado e o som com voz fica em pé. M e N saem pelo nariz, e R e L andam juntos. O H é só um sopro e não tem par: é o círculo com um ponto dentro.
+Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, S e Z, X e Y, M e N, R e L. Os pares seguem o som. Em P e B, T e D, F e V, S e Z, X e Y, o som sem voz fica deitado e o som com voz fica em pé. P, B, F e V se fazem com os lábios, e os quatro são um círculo com riscos: em P e B um risco corta o círculo, em F e V há um risco de cada lado. M e N saem pelo nariz, e R e L andam juntos. O H é só um sopro e não tem par: é o círculo com um ponto dentro.
 
 ## O alfabeto
 
@@ -38,16 +39,16 @@ Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, S e Z
 | de cabeça para baixo | *umi* | fracassar |
 | girado meia volta | *imu* | conseguir |
 
-O espelho sempre dá a palavra ao contrário. De cabeça para baixo, dentro da sílaba, o *a* troca com o *u*, e o *e* com o *o*, mas a vogal sozinha não muda. É ela que mede o grau, então o grau se mantém: *alelu*, muito fofo, dá *ulela*, muito assustador. O resultado nem sempre é uma palavra: *amiru*, feliz, dá *urima*, triste, no espelho, mas *umira* de cabeça para baixo, que ainda não quer dizer nada.
+O espelho sempre dá a palavra ao contrário. De cabeça para baixo, o *a* troca com o *u*, o *e* troca com o *o*, e o *i* não muda. É a escala de grau da língua vista pela outra ponta: *ada*, aqui, dá *udu*, lá longe, e *alelu*, muito fofo, dá *ulola*, um pouco assustador. O resultado nem sempre é uma palavra: *amiru*, feliz, dá *urima*, triste, no espelho, mas *umira* de cabeça para baixo, que ainda não quer dizer nada.
 
-A própria palavra *ikoki* fica igual nas quatro posições.
+A própria palavra *ikoki* fica igual no espelho. De cabeça para baixo, ela se lê *ikeki*, falar e escutar. E *ikiki*, prestar atenção, fica igual nas quatro posições.
 
 ## Como separar a palavra
 
 - Em palavras como *amiru*, a vogal do meio fica sozinha: am·i·ru.
 - Em palavras como *akri*, cada metade é um sinal: ak·ri.
 - Em palavras de três letras como *ame*, uma vogal fica sozinha: a que vem primeiro na ordem **I, A, E, O, U**. A consoante se junta à outra: a·me, em·a, am·i, i·ma. Assim o espelho sempre bate com a escrita.
-- Se as duas vogais forem iguais, tudo fica separado: *ada* é a·d·a e *oko* é o·k·o. Essas palavras ficam iguais nas quatro posições, como *ikoki*.
+- Se as duas vogais forem iguais, tudo fica separado: *ada* é a·d·a e *oko* é o·k·o. Essas palavras ficam iguais no espelho, como *ikoki*.
 - No resto, a consoante se junta à vogal seguinte: *pruna* é p·ru·na.
 
 A fonte faz isso por você.

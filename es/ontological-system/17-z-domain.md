@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.044a_
+_Versión 0.047d_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 

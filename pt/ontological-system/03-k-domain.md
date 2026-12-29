@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.044a_
+_Versão 0.047d_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -279,7 +279,7 @@ Conhecimento e altura.
 | *akilu* | organizado | *ulika* | bagunceiro |
 | *akitu* | curioso | *utika* | indiferente |
 | *abiku* | esperto | *ukiba* | ingênuo |
-| *akiyu* | atento | *uyika* | distraído |
+| *akiku* | atento | *ukika* | distraído |
 | *akiru* | bonito | *urika* | feio |
 | *ahiku* | barulhento | *ukiha* | silencioso |
 | *agiku* | interessante | *ukiga* | chato |
