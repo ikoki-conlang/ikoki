@@ -20,7 +20,7 @@
 | Oviro hu gi mozu: di gi naso pa diri. | 死は悪ではありません：自然の一部です。 |
 | Abihu gi ufu moza. Nasu gi mozi. | 徳だけが善です。残りはどちらでもないものです。 |
 
-## 地図と領土 · Kudi La Dabi
+## 地図と領土 · Kupo La Dabi
 
 | ikoki | 日本語 |
 |---|---|
@@ -48,7 +48,7 @@
 | Kuhi hu gi visi. | 記号は物そのものではありません。 |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
 
-## 病院で · Pi Dibe
+## 病院で · Pi Iroda
 
 | ikoki | 日本語 |
 |---|---|
@@ -114,7 +114,7 @@
 | Hifu zara hu odi pa di. | 光さえもそこから逃げられません。 |
 | Dara ane. | 宇宙は大きくなっています。 |
 
-## 細胞 · Rivo
+## 細胞 · Privo
 
 | ikoki | 日本語 |
 |---|---|
@@ -126,7 +126,7 @@
 | Kli, provo evi priva. | 突然変異は、ときどき種を助けます。 |
 | Pi ne tanu, priva aro. | 長い年月をかけて、種は進化します。 |
 
-## 科学的方法 · Meki Pa Kovi
+## 科学的方法 · Meki Pa Kiyi
 
 | ikoki | 日本語 |
 |---|---|

@@ -535,7 +535,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vami te aili suni vipi. | The company is going to hire two hundred employees. | A empresa vai contratar duzentos funcionários. |
 | Afitu saki te tisavi pi ado tenu una. | The new movie premieres next Thursday. | O novo filme estreia na próxima quinta-feira. |
 
-## Recipe: Carrot cake · Rasa Pa Runi
+## Recipe: Carrot cake · Prasa Pa Pruni
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -571,7 +571,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Uku eti to ita? | Have you finished yet? | Você já terminou? |
 | Ite hu. | Not yet. | Ainda não. |
 
-## Short conversation · Fudu Heki
+## Short conversation · Uxisa Heki
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -655,7 +655,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Oviro hu gi mozu: di gi naso pa diri. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Nasu gi mozi. | Virtue is the only good. The rest is indifferent. | A virtude é o único bem. O resto é indiferente. |
 
-## The map and the territory · Kudi La Dabi
+## The map and the territory · Kupo La Dabi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -683,7 +683,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kuhi hu gi visi. | The symbol is not the thing. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. | Quem conhece a própria sombra conhece a si mesmo. |
 
-## At the doctor's office · Pi Rexidi
+## At the doctor's office · Pi Prexidi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -700,7 +700,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | — Buhi ne pili, la uve. | — Drink a lot of water, and rest. | — Beba muita água, e descanse. |
 | — Li boro hu izu, eyi. | — If the fever does not go down, come back. | — Se a febre não cair, volte. |
 
-## At the hospital · Pi Dibe
+## At the hospital · Pi Iroda
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -780,7 +780,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Hifu zara hu odi pa di. | Not even light escapes it. | Nem a luz foge dele. |
 | Dara ane. | The universe is growing. | O universo cresce. |
 
-## The cell · Rivo
+## The cell · Privo
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -792,7 +792,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kli, provo evi priva. | Sometimes, the mutation helps the species. | Às vezes, a mutação ajuda a espécie. |
 | Pi ne tanu, priva aro. | Over many years, the species evolves. | Em muitos anos, a espécie evolui. |
 
-## The scientific method · Meki Pa Kovi
+## The scientific method · Meki Pa Kiyi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -829,7 +829,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Dapi hu ake ka be gi. | The market does not know who you are. | O mercado não sabe quem você é. |
 | Nani aipa ba. Nime hu aipa. | The size of the position depends on me. The price does not. | O tamanho da posição depende de mim. O preço não depende. |
 
-## Piano lesson · Daku Pa Keva
+## Piano lesson · Teku Pa Goge
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -913,7 +913,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Beta avu mabu haxu. | The queen gives check. | A dama dá xeque. |
 | Mabu hu kre xadi pu eda: mabu ira. | The king has no square to go to: checkmate. | O rei não tem casa para ir: xeque-mate. |
 
-## How the pawn moves · Guda
+## How the pawn moves · Vemi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -934,7 +934,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vopo aifu xuvu la xove. | The mechanic changes the shock absorber and the belt. | O mecânico troca o amortecedor e a correia. |
 | Utifa disi ga okidi. | The old house becomes a library. | A casa velha vira uma biblioteca. |
 
-## Recipe of the day · Rufi
+## Recipe of the day · Prufi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -944,14 +944,14 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Nuku pa prafe gi hu ine. | A pinch of salt is enough. | Uma pitada de sal é suficiente. |
 | Prosi gi pruko: emu ubrisi. | The soup is sour: it needs sugar. | A sopa está azeda: precisa de açúcar. |
 
-## Chimarrão · Ruku Rusu
+## Chimarrão · Prukusi
 
 | Ikoki | English | Português |
 |---|---|---|
 | Na tine, bo buhi prukusi. | Every morning, they drink mate. | Toda manhã, eles bebem chimarrão. |
 | Prukusa eda epo na beso. | The gourd passes through every hand. | A cuia passa por todas as mãos. |
 
-## Clothes on the line · Viza
+## Clothes on the line · Vixa
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -961,7 +961,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vanibi vanovi vanu pa vobe. | The seamstress mends the tear in the skirt. | A costureira remenda o rasgo da saia. |
 | Pi tudu, bi vinivi viha la anixusa. | In winter, he wears a poncho and gaucho trousers. | No inverno, ele veste poncho e bombacha. |
 
-## The ranch · Dexa
+## The ranch · Daxa
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -970,14 +970,14 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Prapabi pripuvi prino atu teli. | The farmer sows the corn before the rain. | O agricultor semeia o milho antes da chuva. |
 | Pripa to gi afimu pi da tanu. | The harvest was good this year. | A colheita foi boa neste ano. |
 
-## The garden · Roli
+## The garden · Proli
 
 | Ikoki | English | Português |
 |---|---|---|
 | Ivobi varuvi prele na tina. | The gardener waters the roses every day. | O jardineiro rega as rosas todos os dias. |
 | Prele prelivi pi tedu, la prelovi pi tudu. | Roses bloom in spring, and wither in winter. | As rosas florescem na primavera, e murcham no inverno. |
 
-## At the salon · Bafa Doma
+## At the salon · Pi Akirudi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -993,7 +993,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba aya proki pa peli pi baxa la pi buya. | I smell oil in my hair and on my skin. | Eu sinto o cheiro de óleo no cabelo e na pele. |
 | Bim bafi gi amiru: vide egi agi. | His face is happy: the car starts again. | O rosto dele está feliz: o carro começa de novo. |
 
-## The pirate and the guide · Dura Vire
+## The pirate and the guide · Durabu La Odebi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -1012,7 +1012,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ko bi kre emilo, bi irbe. | When she is jealous, she goes silent. | Quando ela está com ciúme, ela se cala. |
 | Lumi gi ake ke efa biti aya. | Empathy is knowing what another person feels. | Empatia é saber o que outra pessoa sente. |
 
-## Exam day · Kifi
+## Exam day · Tina Pa Ikehi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -1020,7 +1020,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ekibi to iko kohe pi ikosa. | The teacher wrote a sentence on the blackboard. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi kade. | He got a perfect score in mathematics. | Ele tirou nota dez em matemática. |
 
-## The final · Guta
+## The final · Goda
 
 | Ikoki | English | Português |
 |---|---|---|

@@ -535,7 +535,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vami te aili suni vipi. | A empresa vai contratar duzentos funcionários. |
 | Afitu saki te tisavi pi ado tenu una. | O novo filme estreia na próxima quinta-feira. |
 
-## Receita: Bolo de cenoura · Rasa Pa Runi
+## Receita: Bolo de cenoura · Prasa Pa Pruni
 
 | Ikoki | Português |
 |---|---|
@@ -571,7 +571,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Uku eti to ita? | Você já terminou? |
 | Ite hu. | Ainda não. |
 
-## Conversa curta · Fudu Heki
+## Conversa curta · Uxisa Heki
 
 | Ikoki | Português |
 |---|---|
@@ -655,7 +655,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Oviro hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Nasu gi mozi. | A virtude é o único bem. O resto é indiferente. |
 
-## O mapa e o território · Kudi La Dabi
+## O mapa e o território · Kupo La Dabi
 
 | Ikoki | Português |
 |---|---|
@@ -683,7 +683,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kuhi hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
-## No consultório · Pi Rexidi
+## No consultório · Pi Prexidi
 
 | Ikoki | Português |
 |---|---|
@@ -700,7 +700,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | — Buhi ne pili, la uve. | — Beba muita água, e descanse. |
 | — Li boro hu izu, eyi. | — Se a febre não cair, volte. |
 
-## No hospital · Pi Dibe
+## No hospital · Pi Iroda
 
 | Ikoki | Português |
 |---|---|
@@ -780,7 +780,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Hifu zara hu odi pa di. | Nem a luz foge dele. |
 | Dara ane. | O universo cresce. |
 
-## A célula · Rivo
+## A célula · Privo
 
 | Ikoki | Português |
 |---|---|
@@ -792,7 +792,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kli, provo evi priva. | Às vezes, a mutação ajuda a espécie. |
 | Pi ne tanu, priva aro. | Em muitos anos, a espécie evolui. |
 
-## O método científico · Meki Pa Kovi
+## O método científico · Meki Pa Kiyi
 
 | Ikoki | Português |
 |---|---|
@@ -829,7 +829,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Dapi hu ake ka be gi. | O mercado não sabe quem você é. |
 | Nani aipa ba. Nime hu aipa. | O tamanho da posição depende de mim. O preço não depende. |
 
-## Aula de piano · Daku Pa Keva
+## Aula de piano · Teku Pa Goge
 
 | Ikoki | Português |
 |---|---|
@@ -913,7 +913,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Beta avu mabu haxu. | A dama dá xeque. |
 | Mabu hu kre xadi pu eda: mabu ira. | O rei não tem casa para ir: xeque-mate. |
 
-## O andar do peão · Guda
+## O andar do peão · Vemi
 
 | Ikoki | Português |
 |---|---|
@@ -934,7 +934,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vopo aifu xuvu la xove. | O mecânico troca o amortecedor e a correia. |
 | Utifa disi ga okidi. | A casa velha vira uma biblioteca. |
 
-## Receita do dia · Rufi
+## Receita do dia · Prufi
 
 | Ikoki | Português |
 |---|---|
@@ -944,14 +944,14 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Nuku pa prafe gi hu ine. | Uma pitada de sal é suficiente. |
 | Prosi gi pruko: emu ubrisi. | A sopa está azeda: precisa de açúcar. |
 
-## Chimarrão · Ruku Rusu
+## Chimarrão · Prukusi
 
 | Ikoki | Português |
 |---|---|
 | Na tine, bo buhi prukusi. | Toda manhã, eles bebem chimarrão. |
 | Prukusa eda epo na beso. | A cuia passa por todas as mãos. |
 
-## Roupa no varal · Viza
+## Roupa no varal · Vixa
 
 | Ikoki | Português |
 |---|---|
@@ -961,7 +961,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Vanibi vanovi vanu pa vobe. | A costureira remenda o rasgo da saia. |
 | Pi tudu, bi vinivi viha la anixusa. | No inverno, ele veste poncho e bombacha. |
 
-## A estância · Dexa
+## A estância · Daxa
 
 | Ikoki | Português |
 |---|---|
@@ -970,14 +970,14 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Prapabi pripuvi prino atu teli. | O agricultor semeia o milho antes da chuva. |
 | Pripa to gi afimu pi da tanu. | A colheita foi boa neste ano. |
 
-## O jardim · Roli
+## O jardim · Proli
 
 | Ikoki | Português |
 |---|---|
 | Ivobi varuvi prele na tina. | O jardineiro rega as rosas todos os dias. |
 | Prele prelivi pi tedu, la prelovi pi tudu. | As rosas florescem na primavera, e murcham no inverno. |
 
-## No salão · Bafa Doma
+## No salão · Pi Akirudi
 
 | Ikoki | Português |
 |---|---|
@@ -993,7 +993,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba aya proki pa peli pi baxa la pi buya. | Eu sinto o cheiro de óleo no cabelo e na pele. |
 | Bim bafi gi amiru: vide egi agi. | O rosto dele está feliz: o carro começa de novo. |
 
-## O pirata e o guia · Dura Vire
+## O pirata e o guia · Durabu La Odebi
 
 | Ikoki | Português |
 |---|---|
@@ -1012,7 +1012,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ko bi kre emilo, bi irbe. | Quando ela está com ciúme, ela se cala. |
 | Lumi gi ake ke efa biti aya. | Empatia é saber o que outra pessoa sente. |
 
-## Dia de prova · Kifi
+## Dia de prova · Tina Pa Ikehi
 
 | Ikoki | Português |
 |---|---|
@@ -1020,7 +1020,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ekibi to iko kohe pi ikosa. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi kade. | Ele tirou nota dez em matemática. |
 
-## A final · Guta
+## A final · Goda
 
 | Ikoki | Português |
 |---|---|

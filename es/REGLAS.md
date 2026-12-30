@@ -1,6 +1,6 @@
 # Las reglas del ikoki
 
-*[English](../RULES.md) · [Português](../REGRAS.md) · Español*
+*[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
 Versión 0.048a. Dominio público (CC0).
 

@@ -1,6 +1,6 @@
 # The rules of ikoki
 
-*English · [Português](REGRAS.md) · [Español](es/REGLAS.md)*
+*English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
 Version 0.048a. Public domain (CC0).
 

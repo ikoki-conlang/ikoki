@@ -20,7 +20,7 @@
 | Oviro hu gi mozu: di gi naso pa diri. | Death is not an evil: it is part of nature. |
 | Abihu gi ufu moza. Nasu gi mozi. | Virtue is the only good. The rest is indifferent. |
 
-## The map and the territory · Kudi La Dabi
+## The map and the territory · Kupo La Dabi
 
 | Ikoki | English |
 |---|---|
@@ -48,7 +48,7 @@
 | Kuhi hu gi visi. | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. |
 
-## At the hospital · Pi Dibe
+## At the hospital · Pi Iroda
 
 | Ikoki | English |
 |---|---|
@@ -114,7 +114,7 @@
 | Hifu zara hu odi pa di. | Not even light escapes it. |
 | Dara ane. | The universe is growing. |
 
-## The cell · Rivo
+## The cell · Privo
 
 | Ikoki | English |
 |---|---|
@@ -126,7 +126,7 @@
 | Kli, provo evi priva. | Sometimes, the mutation helps the species. |
 | Pi ne tanu, priva aro. | Over many years, the species evolves. |
 
-## The scientific method · Meki Pa Kovi
+## The scientific method · Meki Pa Kiyi
 
 | Ikoki | English |
 |---|---|

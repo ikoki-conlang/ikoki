@@ -14,7 +14,7 @@ This is a direction, not a promise of dates.
 - A dictionary of 7,823 entries, in English, Portuguese, Spanish and Japanese.
 - A translator for English, Portuguese, Spanish, Japanese and Ikoki that works without the internet, with study cards and seven games.
 - A script of its own, with digits, punctuation and a font, inside the translator.
-- Japanese: the dictionary, the translator with its games, the documentation, the ten lessons and a [page to practice](https://ikoki-conlang.github.io/ikoki/ja/).
+- Japanese: the dictionary, the translator with its games, the documentation, the complete rules, the ten lessons and a [page to practice](https://ikoki-conlang.github.io/ikoki/ja/).
 
 ## In progress
 
@@ -26,7 +26,7 @@ This is a direction, not a promise of dates.
 
 - Workbooks to print, in three levels: basic, intermediate and advanced.
 - The Android app on Google Play, free.
-- Japanese: a review by native speakers, and the complete rules.
+- Reviews by native speakers of Spanish and Japanese.
 - A voice of its own. The translator does not read aloud for now.
 - More texts written directly in Ikoki.
 - Shorter names for some long technical words.

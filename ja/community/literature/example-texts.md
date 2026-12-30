@@ -535,7 +535,7 @@
 | Vami te aili suni vipi. | 会社は社員を二百人雇います。 | The company is going to hire two hundred employees. |
 | Afitu saki te tisavi pi ado tenu una. | 新しい映画は来週の木曜日に公開されます。 | The new movie premieres next Thursday. |
 
-## レシピ：にんじんケーキ · Rasa Pa Runi
+## レシピ：にんじんケーキ · Prasa Pa Pruni
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -571,7 +571,7 @@
 | Uku eti to ita? | もう終わりましたか？ | Have you finished yet? |
 | Ite hu. | まだです。 | Not yet. |
 
-## 短い会話 · Fudu Heki
+## 短い会話 · Uxisa Heki
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -655,7 +655,7 @@
 | Oviro hu gi mozu: di gi naso pa diri. | 死は悪ではありません：自然の一部です。 | Death is not an evil: it is part of nature. |
 | Abihu gi ufu moza. Nasu gi mozi. | 徳だけが善です。残りはどちらでもないものです。 | Virtue is the only good. The rest is indifferent. |
 
-## 地図と領土 · Kudi La Dabi
+## 地図と領土 · Kupo La Dabi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -683,7 +683,7 @@
 | Kuhi hu gi visi. | 記号は物そのものではありません。 | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 | Those who know their own shadow know themselves. |
 
-## 診察室で · Pi Rexidi
+## 診察室で · Pi Prexidi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -700,7 +700,7 @@
 | — Buhi ne pili, la uve. | — 水をたくさん飲んで、休んでください。 | — Drink a lot of water, and rest. |
 | — Li boro hu izu, eyi. | — 熱が下がらなければ、また来てください。 | — If the fever does not go down, come back. |
 
-## 病院で · Pi Dibe
+## 病院で · Pi Iroda
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -780,7 +780,7 @@
 | Hifu zara hu odi pa di. | 光さえもそこから逃げられません。 | Not even light escapes it. |
 | Dara ane. | 宇宙は大きくなっています。 | The universe is growing. |
 
-## 細胞 · Rivo
+## 細胞 · Privo
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -792,7 +792,7 @@
 | Kli, provo evi priva. | 突然変異は、ときどき種を助けます。 | Sometimes, the mutation helps the species. |
 | Pi ne tanu, priva aro. | 長い年月をかけて、種は進化します。 | Over many years, the species evolves. |
 
-## 科学的方法 · Meki Pa Kovi
+## 科学的方法 · Meki Pa Kiyi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -829,7 +829,7 @@
 | Dapi hu ake ka be gi. | 市場はあなたがだれか知りません。 | The market does not know who you are. |
 | Nani aipa ba. Nime hu aipa. | ポジションの大きさは私しだいです。価格は違います。 | The size of the position depends on me. The price does not. |
 
-## ピアノのレッスン · Daku Pa Keva
+## ピアノのレッスン · Teku Pa Goge
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -913,7 +913,7 @@
 | Beta avu mabu haxu. | クイーンがチェックをかけます。 | The queen gives check. |
 | Mabu hu kre xadi pu eda: mabu ira. | キングの行くマスがありません：チェックメイトです。 | The king has no square to go to: checkmate. |
 
-## ポーンの動き · Guda
+## ポーンの動き · Vemi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -934,7 +934,7 @@
 | Vopo aifu xuvu la xove. | 整備士がショックアブソーバーとベルトを交換します。 | The mechanic changes the shock absorber and the belt. |
 | Utifa disi ga okidi. | 古い家が図書館になります。 | The old house becomes a library. |
 
-## 今日のレシピ · Rufi
+## 今日のレシピ · Prufi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -944,14 +944,14 @@
 | Nuku pa prafe gi hu ine. | 塩ひとつまみで十分です。 | A pinch of salt is enough. |
 | Prosi gi pruko: emu ubrisi. | スープがすっぱいです：砂糖が必要です。 | The soup is sour: it needs sugar. |
 
-## マテ茶 · Ruku Rusu
+## マテ茶 · Prukusi
 
 | ikoki | 日本語 | English |
 |---|---|---|
 | Na tine, bo buhi prukusi. | 毎朝、彼らはマテ茶を飲みます。 | Every morning, they drink mate. |
 | Prukusa eda epo na beso. | 器が手から手へと回ります。 | The gourd passes through every hand. |
 
-## 物干しの服 · Viza
+## 物干しの服 · Vixa
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -961,7 +961,7 @@
 | Vanibi vanovi vanu pa vobe. | 仕立て屋がスカートの破れを繕います。 | The seamstress mends the tear in the skirt. |
 | Pi tudu, bi vinivi viha la anixusa. | 冬、彼はポンチョとガウチョのズボンを身につけます。 | In winter, he wears a poncho and gaucho trousers. |
 
-## 牧場 · Dexa
+## 牧場 · Daxa
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -970,14 +970,14 @@
 | Prapabi pripuvi prino atu teli. | 農夫は雨の前にとうもろこしをまきます。 | The farmer sows the corn before the rain. |
 | Pripa to gi afimu pi da tanu. | 今年は豊作でした。 | The harvest was good this year. |
 
-## 庭 · Roli
+## 庭 · Proli
 
 | ikoki | 日本語 | English |
 |---|---|---|
 | Ivobi varuvi prele na tina. | 庭師は毎日ばらに水をやります。 | The gardener waters the roses every day. |
 | Prele prelivi pi tedu, la prelovi pi tudu. | ばらは春に咲いて、冬に枯れます。 | Roses bloom in spring, and wither in winter. |
 
-## 美容院で · Bafa Doma
+## 美容院で · Pi Akirudi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -993,7 +993,7 @@
 | Ba aya proki pa peli pi baxa la pi buya. | 髪にも肌にも油のにおいがします。 | I smell oil in my hair and on my skin. |
 | Bim bafi gi amiru: vide egi agi. | 彼の顔はうれしそうです：車がまた動きます。 | His face is happy: the car starts again. |
 
-## 海賊と案内人 · Dura Vire
+## 海賊と案内人 · Durabu La Odebi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -1012,7 +1012,7 @@
 | Ko bi kre emilo, bi irbe. | 彼女は嫉妬すると、黙ります。 | When she is jealous, she goes silent. |
 | Lumi gi ake ke efa biti aya. | 共感とは、ほかの人が何を感じているか知ることです。 | Empathy is knowing what another person feels. |
 
-## 試験の日 · Kifi
+## 試験の日 · Tina Pa Ikehi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -1020,7 +1020,7 @@
 | Ekibi to iko kohe pi ikosa. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
 | Bi to ukri kuda pi kade. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
 
-## 決勝 · Guta
+## 決勝 · Goda
 
 | ikoki | 日本語 | English |
 |---|---|---|

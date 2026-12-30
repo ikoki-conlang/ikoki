@@ -38,8 +38,7 @@
 | [10. 名詞の語彙](docs/10-lexicon-nominal.md) | 語尾、複合語、新しい単語 |
 | [11. 3Dの座標](docs/11-3D-spatial-coordinates.md) | 左右、奥行き、高さ |
 | [12. ikoki文字](docs/12-writing-system.md) | 字、数字、句読点、フォント |
-
-完全な規則は、まだ日本語になっていません：[英語](../RULES.md)、[ポルトガル語](../REGRAS.md)、[スペイン語](../es/REGLAS.md)。
+| [規則](KISOKU.md) | 完全な規則と、すべての単語の家族 |
 
 ## 子音ごとのページ
 
@@ -75,5 +74,11 @@
 - [例文集](community/literature/example-texts.md)
 - [世界宣言](community/universal-declaration.md)
 - [世界へのマニフェスト](community/literature/manifesto.md)
+- [学習の道すじ](community/learning-path.md)
 - [外国の名前](dicionario/foreign-integration.md)
 - [行動の約束](CODE_OF_CONDUCT.md)と[安全について](SECURITY.md)
+
+## お知らせ
+
+- [更新の記録](news/changelog.md)
+- [これからの予定](news/roadmap.md)

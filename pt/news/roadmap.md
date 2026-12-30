@@ -14,7 +14,7 @@ Isto é uma direção, não uma promessa de datas.
 - Um dicionário de 7.823 entradas, em inglês, português, espanhol e japonês.
 - Um tradutor de inglês, português, espanhol, japonês e Ikoki que funciona sem internet, com cartões de estudo e sete jogos.
 - Uma escrita própria, com algarismos, pontuação e fonte, dentro do tradutor.
-- O japonês: o dicionário, o tradutor com os jogos, os documentos, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
+- O japonês: o dicionário, o tradutor com os jogos, os documentos, as regras completas, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
 
 ## Em andamento
 
@@ -26,7 +26,7 @@ Isto é uma direção, não uma promessa de datas.
 
 - Apostilas para imprimir, em três níveis: básico, intermediário e avançado.
 - O aplicativo de Android na Google Play, de graça.
-- O japonês: revisão por falantes nativos e as regras completas.
+- Revisões do espanhol e do japonês por falantes nativos.
 - Uma voz própria. Por enquanto o tradutor não lê em voz alta.
 - Mais textos escritos direto em Ikoki.
 - Nomes mais curtos para algumas palavras técnicas compridas.

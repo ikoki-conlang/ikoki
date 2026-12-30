@@ -1,6 +1,6 @@
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset="logo/ikoki-dark.svg"><img src="logo/ikoki-light.svg" alt="Ikoki" width="300"></picture></h1>
 
-*[In English](README.md) · [En español](README.es.md)*
+*[In English](README.md) · [En español](README.es.md) · [日本語](README.ja.md)*
 
 Uma língua construída, feita para ser aprendida por dedução: quem sabe algumas palavras adivinha outras.
 
@@ -62,7 +62,7 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 - [Dez lições](pt/study-and-examples/lessons/README.md): um curso do zero.
 - [O pacote geek](pt/study-and-examples/basic/geek-pack.md): palavras para anime, jogos e RPG.
 - [tradutor/](tradutor/): o tradutor, com dicionário, cartões de estudo e jogos, em português, inglês, espanhol e japonês. [Use pela internet](https://ikoki-conlang.github.io/ikoki/tradutor/), ou baixe [index.html](tradutor/index.html) e abra no navegador, sem internet.
-- [REGRAS.md](REGRAS.md): as regras completas e todas as famílias de palavras. Também [em inglês](RULES.md) e [em espanhol](es/REGLAS.md).
+- [REGRAS.md](REGRAS.md): as regras completas e todas as famílias de palavras. Também em [inglês](RULES.md), [espanhol](es/REGLAS.md) e [japonês](ja/KISOKU.md).
 - [INDEX.md](INDEX.md), [es/](es/README.md) e [ja/](ja/README.md): toda esta documentação, em inglês, espanhol e japonês.
 
 ## Em que pé está

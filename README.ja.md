@@ -4,11 +4,23 @@
 
 ikoki（イコキ）は、推理しながら学べるように作られた人工言語です。いくつかの単語を知っていれば、ほかの単語の意味も見当がつきます。
 
+<p>
+<a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-ja.svg" alt="翻訳機をひらく" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
+</p>
+
+すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
+
+**バージョン0.048a** · 辞書7,823語 · パブリックドメイン
+
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 
-名前は、*iko*（書く）と *oki*（読む）を合わせたものです。逆から読んでも同じ単語になります。
+名前は、*iko*（書く）と *oki*（読む）を合わせたものです。逆から読んでも同じ単語になります。ロゴの二つ目の *k* が裏返しなのは、そのためです。ロゴも鏡で読めます。
 
 ほかの言語で読む：[English](README.md) · [Português](README.pt.md) · [Español](README.es.md) · [日本語](README.ja.md)
+
+[目次](ja/README.md) · [発音](ja/docs/02-phonology.md) · [文法](ja/docs/06-grammar-system.md) · [テーマ別辞書](ja/dicionario/BY-SUBJECT.md) · [学習の道すじ](ja/community/learning-path.md)
 
 ## しくみ
 
@@ -42,21 +54,28 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 語順は「だれが・する・何を」です。日本語の「は」「が」「を」にあたることばはありません。話の流れでわかることは、日本語と同じように省略できます。
 
-## 日本語で読めるもの
+## ここにあるもの
 
-- [翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)：日本語とikokiの翻訳、辞書、学習カード、七つのゲーム。右上の言語で「日本語」を選んでください。[Windows版とAndroid版](https://github.com/ikoki-conlang/ikoki/releases/latest)もあります。
-- [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/)：300語をカードで覚えるページ
+- [説明のページ](ja/docs/)：[哲学](ja/docs/01-philosophy.md)、[発音](ja/docs/02-phonology.md)、[文法](ja/docs/06-grammar-system.md)、[語彙](ja/docs/10-lexicon-nominal.md)など、十二のページ
+- [ikoki文字](ja/docs/12-writing-system.md)：鏡に映すと反対の単語になる字。数字、句読点、フォントもあります。[オンラインで試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
+- [子音ごとのページ](ja/ontological-system/)：17の子音の話題と単語
 - [十のレッスン](ja/study-and-examples/lessons/README.md)：ゼロから、ドラゴンの小さな物語まで
-- [文法の体系](ja/docs/06-grammar-system.md)と[発音](ja/docs/02-phonology.md)
-- [テーマ別辞書](ja/dicionario/BY-SUBJECT.md)：7,823語
+- [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/)：300語をカードで覚えるページ
+- [学習と例文](ja/study-and-examples/)：初級、中級、上級のレッスンと練習問題
 - [オタクの単語集](ja/study-and-examples/basic/geek-pack.md)：アニメ、ゲーム、ファンタジー
-- [日本語の目次](ja/README.md)：すべてのページ
+- 辞書：[テーマ別](ja/dicionario/BY-SUBJECT.md)、[CSV](dicionario/dicionario.csv)、[JSON](dicionario/dicionario.json)。意味は日本語、英語、ポルトガル語、スペイン語
+- コミュニティ：[ようこそ](ja/community/welcome.md)、[よくある質問](ja/community/FAQ.md)、[学習の道すじ](ja/community/learning-path.md)、[例文集](ja/community/literature/example-texts.md)、[世界宣言](ja/community/universal-declaration.md)、[マニフェスト](ja/community/literature/manifesto.md)
+- お知らせ：[更新の記録](ja/news/changelog.md)と[これからの予定](ja/news/roadmap.md)
+- [翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)：辞書、学習カード、七つのゲームつき
+- [規則](ja/KISOKU.md)：完全な規則と、すべての単語の家族。[英語](RULES.md)、[ポルトガル語](REGRAS.md)、[スペイン語](es/REGLAS.md)でも読めます
 
-翻訳機の日本語は、規則で作る下書きです。まちがえることがあるので、下に出る単語の意味を確かめてください。
+## 今のようす
 
-> 日本語版は、まだ日本語を母語とする人のチェックを受けていません。不自然なところがあれば、ぜひ教えてください。
+翻訳機は、会話、ニュース、短い文章を、ikokiと日本語、英語、ポルトガル語、スペイン語の間で、両方向に訳します。規則で作る自動の下書きで、まちがえることがあります。使う前に、下に出る単語の意味を確かめてください。
 
-連絡先は ikoki.conlang@gmail.com です。GitHubの *issue* でもかまいません。
+日本語は、まだ日本語を母語とする人のチェックを受けていません。不自然なところがあれば、ぜひ教えてください。
+
+言語そのものも、まだ変わっています。自分の声も、話す人の集まりもまだありません。まちがいや考えがあれば、日本語、英語、ポルトガル語、スペイン語のどれでも、*issue* を開いてください。くわしくは[参加のしかた](ja/CONTRIBUTING.md)にあります。ほかのことは ikoki.conlang@gmail.com まで。
 
 ## ライセンス
 

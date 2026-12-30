@@ -40,6 +40,7 @@ _Version 0.048a_
 | [RULES.md](RULES.md) | the complete rules and every word family |
 | [REGRAS.md](REGRAS.md) | the same rules, in Portuguese |
 | [REGLAS.md](es/REGLAS.md) | the same rules, in Spanish |
+| [KISOKU.md](ja/KISOKU.md) | the same rules, in Japanese |
 
 ## One page for each consonant
 

@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.048b (December 2026)
+
+The documentation is now complete in the four languages. The Windows and Android programs are still 0.048a.
+
+- **[The complete rules in Japanese](../ja/KISOKU.md),** with every word family.
+- **The Japanese [phonology](../ja/docs/02-phonology.md) is no longer a summary,** and keeps its table in katakana.
+- The first page, the older entries of this list and the [privacy policy](https://ikoki-conlang.github.io/ikoki/privacy/#ja) are in Japanese too.
+- Fixed: the titles of 18 texts still had old ikoki words, such as *Roli* for *Proli*, garden.
+
 ## 0.048a (December 2026)
 
 - **Version 1.4 of the script.** Every letter now follows the same box, in the golden ratio: standing for some, lying for others. F, V, K, H and the *i* alone use a square box. If you installed the font, download it again: [ikoki.ttf](../script/ikoki.ttf).

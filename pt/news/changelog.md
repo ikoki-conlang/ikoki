@@ -4,6 +4,15 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.048b (dezembro de 2026)
+
+A documentação agora está completa nas quatro línguas. Os programas de Windows e Android continuam na 0.048a.
+
+- **[As regras completas em japonês](../../ja/KISOKU.md),** com todas as famílias de palavras.
+- **A [fonologia](../../ja/docs/02-phonology.md) em japonês deixou de ser um resumo,** e mantém a tabela em katakana.
+- A primeira página, os itens antigos desta lista e a [política de privacidade](https://ikoki-conlang.github.io/ikoki/privacy/#ja) também estão em japonês.
+- Corrigido: os títulos de 18 textos ainda tinham palavras antigas do ikoki, como *Roli* no lugar de *Proli*, jardim.
+
 ## 0.048a (dezembro de 2026)
 
 - **Versão 1.4 da escrita.** Todas as letras agora seguem a mesma caixa, na proporção áurea: em pé para umas, deitada para outras. F, V, K, H e o *i* sozinho usam uma caixa quadrada. Se você instalou a fonte, baixe de novo: [ikoki.ttf](../../script/ikoki.ttf).

@@ -1,6 +1,6 @@
 # Regras do ikoki
 
-*[English](RULES.md) · Português · [Español](es/REGLAS.md)*
+*[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
 Versão 0.048a. Domínio público (CC0).
 
@@ -763,7 +763,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - *kuda* a *kudu*: a nota de prova vai da máxima à reprovação, com a nota, *kudi*, no centro.
 - *hosa* a *hosu* são as classes da palavra: do verbo, que é ação pura, ao substantivo, que é a coisa. A gramática, *hosi*, fica no centro.
-- *goda* a *godu* é o torneio que afunila: eliminatória, quartas, rodada, semifinal, final.
+- *goda* a *godu* é o torneio que afunila, da última etapa à primeira: final, semifinal, rodada, quartas, eliminatória.
 - *gada* a *gadu* vai da montanha à água: escalada, esqui, skate, surfe. *geda* a *gedu* vai do golpe em pé à luta no chão.
 - *gida* a *gidu* segue a altura do corpo: cabeçada, arremesso, drible, carrinho.
 - Quem está acima e quem está abaixo na escola: *dakiba* veterano, *dakibu* calouro. É o -b que mede o posto, como em *duraba* almirante e *durabu* pirata.
