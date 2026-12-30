@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -192,6 +192,9 @@ Vínculos y lado.
 | **I** |  |  | *lixi* palabra que cae sobre alguien |  |  |
 | **O** | *loxa* competir | *loxe* disputar, contender | *loxi* concursar | *loxo* sortear | *loxu* apostar |
 | **U** | *luxa* monopolio |  | *luxi* competencia de mercado |  |  |
+
+**Palabras más largas:** *laxudi* casino.
+
 
 ## L-Y: Redes sociales
 

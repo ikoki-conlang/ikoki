@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -37,10 +37,10 @@ Life and matter.
 | **A** | *prapa* agriculture | *prape* livestock farming | *prapi* cultivation | *prapo* fishing | *prapu* hunting |
 | **E** | *prepa* bull | *prepe* ox | *prepi* cattle | *prepo* calf | *prepu* goat |
 | **I** | *pripa* harvest |  | *pripi* crop |  | *pripu* sowing |
-| **O** | *propa* kale | *prope* cabbage |  | *propo* lettuce | *propu* arugula |
+| **O** | *propa* kale | *prope* cabbage | *propi* spinach | *propo* lettuce | *propu* arugula |
 | **U** | *prupa* eggplant | *prupe* bell pepper | *prupi* legume | *prupo* cucumber | *prupu* beet |
 
-**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *prapovi* to fish, *prepibi* cowboy, *prepisi* manure, *pripasa* combine harvester, *pripuvi* to sow.
+**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *praposi* fishhook, *prapovi* to fish, *prepera* buffalo, *prepibi* cowboy, *prepisi* manure, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery, *propuri* parsley.
 
 ## R-T: Insects and classes
 
@@ -108,7 +108,7 @@ Life and rhythm.
 | **O** | *proga* dinosaur | *proge* turtle | *progi* lizard | *progo* frog | *progu* spider |
 | **U** | *pruga* shark | *pruge* dolphin | *prugi* seal | *prugo* penguin | *prugu* shrimp |
 
-**Longer words:** *pregisa* mane, *pregivi* to roar, *progudi* web.
+**Longer words:** *pregisa* mane, *pregivi* to roar, *pregori* leopard, *pregura* gorilla, *prigiru* weasel, ferret, *progeri* tortoise, *progudi* web.
 
 ## R-V: Life itself
 
@@ -150,7 +150,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* soup | *proso* sauce |  |
 | **U** | *prusa* wine | *pruse* coffee | *prusi* drink | *pruso* milk | *prusu* tea |
 
-**Longer words:** *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prusesi* coffee maker, *prusosi* ice cream, *prusovi* to milk.
+**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prusasi* vinegar, *prusesi* coffee maker, *prusosi* ice cream, *prusovi* to milk.
 
 ## R-F: Ingredients
 
@@ -160,11 +160,11 @@ Life and comparison.
 |---|---|---|---|---|---|
 | **A** | *prafa* flour | *prafe* salt | *prafi* ingredient | *prafo* seasoning | *prafu* yeast |
 | **E** | *prefa* barbecue | *prefe* sausage | *prefi* meat | *prefo* ham | *prefu* bacon |
-| **I** | *prifa* beans | *prife* rice | *prifi* noodles | *prifo* egg |  |
+| **I** | *prifa* beans | *prife* rice | *prifi* noodles | *prifo* egg | *prifu* lentil |
 | **O** | *profa* cheese | *profe* butter | *profi* dairy product | *profo* cream | *profu* yogurt |
 | **U** | *prufa* pie | *prufe* pudding | *prufi* recipe | *prufo* jam | *prufu* syrup |
 
-**Longer words:** *prafori* cooking herbs, *prafosu* clove, *prefavi* to grill, *prifari* soy, *prifosa* egg white, *prifosu* egg yolk, *profasu* cream cheese, *proferi* avocado.
+**Longer words:** *prafori* cooking herbs, *prafosu* clove, *prefavi* to grill, *prifari* soy, *prifosa* egg white, *prifosu* egg yolk, *profasu* cream cheese, *proferi* avocado, *profosi* mayonnaise, *prufuri* maple.
 
 ## R-H: Feeling unwell
 
@@ -175,7 +175,7 @@ Life and speech.
 | **A** | *praha* seizure | *prahe* shortness of breath | *prahi* feeling unwell | *praho* dizziness | *prahu* chill |
 | **E** | *preha* ulcer |  | *prehi* indigestion | *preho* heartburn | *prehu* gas |
 | **I** | *priha* burn | *prihe* swelling | *prihi* rash | *priho* bruise | *prihu* scratch |
-| **O** | *proha* vomit | *prohe* diarrhea | *prohi* discharge | *proho* phlegm |  |
+| **O** | *proha* vomit | *prohe* diarrhea | *prohi* discharge | *proho* phlegm | *prohu* constipation |
 | **U** | *pruha* insomnia |  | *pruhi* sleep disorder |  | *pruhu* drowsiness |
 
 **Longer words:** *prihevi* to swell, *prohavi* to vomit.
@@ -192,7 +192,7 @@ Life and quantity.
 | **O** | *prona* pumpkin | *prone* tomato | *proni* leafy vegetable | *prono* pepper | *pronu* olive |
 | **U** | *pruna* cassava | *prune* potato | *pruni* carrot | *pruno* onion | *prunu* garlic |
 
-**Longer words:** *prenudi* vineyard, *prinire* oats, *priniro* barley, *prinosu* popcorn, *pronaru* zucchini, *pronusi* olive oil.
+**Longer words:** *pranari* melon, *prenudi* vineyard, *prinire* oats, *priniro* barley, *prinisi* cereal, *prinosu* popcorn, *pronaru* zucchini, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil.
 
 ## R-D: Familiar animals
 
@@ -220,7 +220,7 @@ Life and links.
 | **O** | *prola* lawn | *prole* vegetable garden | *proli* garden | *prolo* grass | *prolu* seaweed |
 | **U** |  |  | *pruli* root |  | *prulu* seed |
 
-**Longer words:** *pralira* araucaria, *preliru* hummingbird, *prelivi* to bloom, *prelovi* to wither, *preluvi* to sprout, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilosa* trunk, *prilura* cactus, *priluri* pineapple, *prolidi* gazebo, *proliri* fig, *prolora* bamboo, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruluri* strawberry.
+**Longer words:** *pralira* araucaria, *prelari* lily, *preliru* hummingbird, *prelivi* to bloom, *prelovi* to wither, *preluvi* to sprout, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilosa* trunk, *prilura* cactus, *priluri* pineapple, *prolidi* gazebo, *proliri* fig, *prolivi* to garden, gardening, *prolora* bamboo, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruluri* strawberry.
 
 ## R-X: Medical care
 

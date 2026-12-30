@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma e matéria.
 | **O** | *sopa* fusão nuclear | *sope* fissão nuclear | *sopi* reação química | *sopo* oxidação | *sopu* corrosão |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sepuri* escorpião, *sepusi* agrotóxico, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
+**Palavras maiores:** *sapesi* ozônio, *sepuri* escorpião, *sepusi* agrotóxico, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -80,6 +80,9 @@ Tempo e fazer.
 | **A** |  |  |  | *tavo* resolver |  |
 | **E** |  | *teve* desafio |  | *tevo* trégua |  |
 | **I** | *tiva* oportunidade | *tive* mudança | *tivi* situação | *tivo* obstáculo | *tivu* crise |
+
+**Palavras maiores:** *tivovi* entupir, obstruir.
+
 
 ## T-R: O ciclo da natureza
 

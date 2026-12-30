@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Cantidad y sentimiento.
 | **O** |  | *nome* cuenta | *nomi* compra |  | *nomu* cliente |
 | **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
 
-**Palabras más largas:** *namesi* caja fuerte, *namivi* ganar (trabajando), *nimivu* contrabando, *numivi* prestar.
+**Palabras más largas:** *namesi* caja fuerte, *namivi* ganar (trabajando), *nemasi* caja registradora, *nimivu* contrabando, *numivi* prestar, *numodi* peaje, caja de la tienda.
 
 ## N-G: Señal y red
 
@@ -121,7 +121,7 @@ Cantidad y hacer.
 | **I** |  | *nive* abundancia de bienes | *nivi* existencias |  | *nivu* nulo |
 | **O** | *nova* herencia | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
 
-**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *novevi* donar, *novuvi* alquilar.
+**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *novavi* heredar, *novevi* donar, *novuvi* alquilar.
 
 ## N-R: Relaciones entre números
 
@@ -147,7 +147,7 @@ Cantidad y forma.
 | **O** | *nosa* tonelada | *nose* kilo | *nosi* peso | *noso* gramo | *nosu* miligramo |
 | **U** | *nusa* multitud | *nuse* conjunto | *nusi* grupo | *nuso* pareja, par (de cosas) | *nusu* individuo |
 
-**Palabras más largas:** *nisesu* cinta métrica, *nosisi* mancuerna, *nosisu* contrapeso, *nosivi* pesar, *nusobi* pareja (de novios o esposos).
+**Palabras más largas:** *nisesu* cinta métrica, *nosidi* balanza, báscula, *nosisi* mancuerna, *nosisu* contrapeso, *nosivi* pesar, *nusobi* pareja (de novios o esposos).
 
 ## N-F: Matemática
 

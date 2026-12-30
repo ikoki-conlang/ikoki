@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.048h_
 | **O** | *sopa* 核融合 | *sope* 核分裂 | *sopi* 化学反応 | *sopo* 酸化 | *sopu* 腐食 |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sepuri* さそり、*sepusi* 農薬、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
+**もっと長い単語：** *sapesi* オゾン、*sepuri* さそり、*sepusi* 農薬、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
 
 ## S-T：力と波
 

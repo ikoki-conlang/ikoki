@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-7.823 entradas em 329 assuntos.
+7.977 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -112,6 +112,7 @@
 | preditu | cordeiro |
 | pradidi | ninho |
 | pridevi | latir |
+| bosusa | casco (de animal) |
 
 ## Análise técnica
 
@@ -162,6 +163,11 @@
 | vuku | fone de ouvido |
 | vukavi | imprimir |
 | vikobi | eletricista |
+| ilkusi | interruptor |
+| puzusi | aspirador, aspirador de pó |
+| erisi | despertador |
+| vikesi | carregador |
+| bezesi | drone |
 
 ## Aparência
 
@@ -210,6 +216,8 @@
 | savi | arte visual |
 | savo | gravura |
 | savu | colagem |
+| prebe pa save | pincel |
+| seke pa save | tela de pintura |
 
 ## Atendimento
 
@@ -395,7 +403,7 @@
 | aile | contribuir |
 | elia | prejudicar |
 | aili | contratar |
-| ilia | demitir |
+| ilia | demitir, demissão |
 | aisesi | filtro |
 
 ## Ação e relação, ação
@@ -549,7 +557,7 @@
 | iso | incluir |
 | osi | excluir |
 | asa | infinito |
-| ese | pausa, intervalo |
+| ese | pausa, intervalo, recreio |
 | isi | delimitar |
 | oso | fronteira, umbral |
 | usu | beira |
@@ -793,6 +801,9 @@
 | isivi | medir |
 | usovi | rasgar |
 | gevovi | funcionar |
+| visovi | trancar |
+| ponuvi | amassar (papel, roupa) |
+| asu po viso | destrancar |
 
 ## Ações da cozinha
 
@@ -926,6 +937,14 @@
 | bovera | canguru |
 | bevare | gaivota |
 | bavibi | observador, observadora, espectador |
+| bosovi | tropeçar |
+| basihi | piscar o olho, piscadela |
+| ehehu | risadinha |
+| opevi | rolar |
+| bosivi | engatinhar |
+| bosevi | agachar-se |
+| irevu | cochilar |
+| afrivu | cutucar |
 
 ## Ações do interior
 
@@ -983,7 +1002,7 @@
 | Palavra | Português |
 |---|---|
 | praga | coruja |
-| prage | falcão |
+| prage | falcão, gavião |
 | pragi | pombo |
 | prago | papagaio |
 | pragu | morcego |
@@ -1010,6 +1029,28 @@
 | pregisa | juba |
 | pregivi | rugir |
 | progudi | teia |
+| payeri | ostra |
+| vasura | atum |
+| pregori | leopardo |
+| basasari | rinoceronte |
+| ireri | coala |
+| basiri | panda |
+| pregura | gorila |
+| diraru | coiote |
+| vexari | guaxinim |
+| prigiru | doninha, furão |
+| visuri | ouriço |
+| vaveri | castor |
+| dureru | lontra |
+| prepera | búfalo |
+| valeri | pelicano |
+| progeri | jabuti |
+| pevori | lula (o molusco) |
+| payuri | coral (do mar) |
+| vunari | pavão |
+| bovari | ema |
+| bovori | bicho-preguiça |
+| bihari | piranha |
 
 ## Bolsas e bandeiras
 
@@ -1173,7 +1214,7 @@
 | usasi | cadeado |
 | usasu | trinco |
 | usasa | tranca |
-| asidi | entrada |
+| asidi | entrada, recepção |
 | isadi | saída |
 | dusidi | varanda |
 | prisidi | cozinha |
@@ -1215,6 +1256,16 @@
 | dasiru | lagartixa |
 | potosi | cinzeiro |
 | sikisa | moldura |
+| prasesi | torradeira |
+| palidi | congelador, freezer |
+| pifesi | esponja |
+| pemusi | detergente |
+| irtadi | lixeira, lata de lixo |
+| domusi | vaso sanitário |
+| aisedi | lavanderia |
+| dosesu | poltrona |
+| kopi pa domu | papel higiênico |
+| dosi pa iko | escrivaninha |
 
 ## Casas públicas
 
@@ -1237,6 +1288,9 @@
 | dihu | cela |
 | dehe | secretaria |
 | dehabi | ministro, ministra |
+| dipi | mercearia |
+| laxudi | cassino |
+| dapo pa kahe | livraria |
 
 ## Celebrações
 
@@ -1257,6 +1311,8 @@
 | loga | parabéns |
 | logi | saudação |
 | logu | pêsames |
+| pugihi | fogos de artifício |
+| boviti | desfile |
 
 ## Cidade
 
@@ -1300,6 +1356,9 @@
 | dibudu | favela |
 | dibidu | periferia |
 | dabuda | arquipélago |
+| numodi | pedágio, caixa de pagamento |
+| disasa | arranha-céu |
+| dubudi | estacionamento |
 
 ## Ciência
 
@@ -1407,6 +1466,9 @@
 | priniro | cevada |
 | prenudi | vinhedo, parreiral |
 | prinosu | pipoca |
+| vineri | pêssego |
+| baxiri | kiwi |
+| pranari | melão |
 
 ## Comida
 
@@ -1456,6 +1518,11 @@
 | prifari | soja |
 | prusovi | ordenhar |
 | prisisu | ração |
+| propuri | salsinha, salsa |
+| bavori | manjericão |
+| prifu | lentilha |
+| prinisi | cereal |
+| prasasu | panqueca |
 
 ## Como a pessoa está
 
@@ -1565,6 +1632,8 @@
 | nemiti | leilão |
 | nimisa | atacado |
 | nimisu | varejo |
+| novavi | herdar |
+| nemasi | caixa registradora |
 
 ## Comércio e trabalho
 
@@ -1623,6 +1692,7 @@
 | doduvi | demolir |
 | dedivi | revestir |
 | dida | caixa d'água |
+| irtasa | entulho |
 
 ## Contexto
 
@@ -2046,7 +2116,7 @@
 | akuku | minimamente atento |
 | ukaka | extremamente distraído |
 | ukeka | muito distraído |
-| ukika | distraído, distração |
+| ukika | distraído, distração, esquecido |
 | ukoka | um pouco distraído |
 | ukuka | minimamente distraído |
 | alatu | extremamente satisfeito |
@@ -3182,6 +3252,9 @@
 | lupu | escravidão |
 | lupavi | libertar |
 | lapobi | racista, preconceituoso |
+| besovi | apertar a mão, aperto de mão |
+| kurovi | pregar uma peça, provocar brincando |
+| ehevi | zombar, debochar |
 
 ## Cores
 
@@ -3240,7 +3313,7 @@
 | bose | perna |
 | bosi | joelho |
 | bifisi | rabo, cauda |
-| boso | pé |
+| boso | pé, pata |
 | bosu | dedo do pé |
 | bisa | pescoço |
 | basusa | lábio |
@@ -3274,6 +3347,7 @@
 | bevasisu | barbatana |
 | bifo | lombar |
 | bifu | nádega, bunda |
+| bisodi | umbigo |
 
 ## Corpo por dentro
 
@@ -3297,6 +3371,7 @@
 | badu | garganta |
 | bedevisi | estetoscópio |
 | bode | bexiga |
+| badodi | gengiva |
 
 ## Corpo, de fora para dentro
 
@@ -3395,6 +3470,10 @@
 | vinide | barraca |
 | vinida | acampamento |
 | vunora | zebra |
+| vune | estampa xadrez, tecido xadrez |
+| vunu | estampa de bolinhas |
+| ve vuno | listrado |
+| ve vuni | estampado |
 
 ## Crime
 
@@ -3470,6 +3549,11 @@
 | baxudi | barbearia |
 | prebevi | escovar |
 | prebedu | cerda |
+| butasi | fralda |
+| bihosi | chupeta |
+| biyasi | mamadeira |
+| prebe pa bado | escova de dentes |
+| pemo pa bado | pasta de dente |
 
 ## Cuidados médicos
 
@@ -3655,6 +3739,7 @@
 | kesabi | analista |
 | kosabi | tradutor, tradutora, intérprete |
 | kasosi | selo de carta |
+| kohisi | envelope |
 
 ## Doenças
 
@@ -3686,6 +3771,7 @@
 | pruru | vírus do corpo |
 | prorevi | luxar |
 | proravi | fraturar |
+| bivuhi | asma |
 
 ## Dor que vem dos outros
 
@@ -3997,6 +4083,7 @@
 | veye | cadeira de rodas |
 | veyo | muleta |
 | veyu | bengala |
+| okesi | aparelho auditivo |
 
 ## Escala, contato e liberdade
 
@@ -4154,7 +4241,7 @@
 | kahesu | página, folha de papel, bilhete |
 | afisi | original |
 | afalusi | cópia |
-| afaluvi | copiar |
+| afaluvi | copiar, imitar |
 | ikohu | lista |
 | ikehi | prova, exame de escola |
 | aprihi | fileira, sequência, ordem |
@@ -4175,6 +4262,8 @@
 | kahedi | estante |
 | ikoki | ikoki, o nome da língua, ler e escrever |
 | kuhohi | pronúncia |
+| visusi | grampeador |
+| kopisi | clipe de papel |
 
 ## Esporte
 
@@ -4189,7 +4278,7 @@
 | gebe | treinador |
 | gebi | atleta |
 | gebo | torcedor |
-| gebu | reserva, que espera no banco |
+| gebu | jogador reserva |
 | giba | basquete |
 | gibe | futebol |
 | gibi | bola |
@@ -4233,6 +4322,7 @@
 | gedu | jiu-jítsu |
 | gaduvi | surfar |
 | gadavi | escalar |
+| irfesi | patins |
 
 ## Estado civil e linhagem
 
@@ -4685,6 +4775,7 @@
 | hoku | gíria |
 | hakivi | interrogar |
 | hekivi | dialogar |
+| emovi | implorar, suplicar |
 
 ## Família
 
@@ -5028,6 +5119,7 @@
 | sexa | alumínio |
 | sexe | titânio |
 | sexu | urânio |
+| sapesi | ozônio |
 
 ## Geometria
 
@@ -5150,6 +5242,7 @@
 | prumo | cigarro |
 | prumovi | fumar |
 | premesa | hambúrguer |
+| bihesi | chiclete |
 
 ## Harmonia
 
@@ -5318,6 +5411,11 @@
 | prafu | fermento |
 | prefavi | grelhar |
 | prafori | erva de tempero, tempero verde |
+| ufiasi | conservante |
+| prusasi | vinagre |
+| profosi | maionese |
+| pronesi | ketchup |
+| pronosi | mostarda |
 
 ## Insetos
 
@@ -5338,6 +5436,8 @@
 | prateri | mariposa |
 | pratisi | colmeia |
 | pretira | tamanduá |
+| bosuru | centopeia |
+| pebudi | casulo |
 
 ## Instrumentos
 
@@ -5555,6 +5655,11 @@
 | gome | excursão |
 | prabadi | casa de banhos, termas, onsen |
 | behidi | karaokê |
+| bavudi | piquenique |
+| prolivi | jardinar, jardinagem |
+| gamida | parque de diversões |
+| izuzusa | montanha-russa |
+| praposi | anzol |
 
 ## Laços
 
@@ -6245,6 +6350,7 @@
 | ganuvi | adubar |
 | ganusi | adubo, fertilizante |
 | ganuva | arar |
+| gani pa behi | coro (de vozes) |
 
 ## Natureza
 
@@ -6624,6 +6730,17 @@
 | vesa | caldeirão |
 | vusasi | lâmina |
 | vuso | hashi, pauzinhos de comer |
+| vasusi | tampa |
+| vasosi | rolha |
+| magosi | ímã |
+| nosidi | balança |
+| pilosi | funil |
+| vasesa | barril |
+| pugesi | tocha |
+| visi pa bavu | talher |
+| visi pa asu | abridor |
+| voso pa prusa | taça de vinho, taça |
+| buhisu | canudo (de beber) |
 
 ## Operações
 
@@ -6761,6 +6878,7 @@
 | vete | pisca-pisca |
 | veti | painel do carro |
 | vetu | buzina |
+| vebo pa vide | cinto de segurança |
 
 ## Partícula, altura
 
@@ -7080,6 +7198,7 @@
 | bite | adolescente |
 | bitu | gente |
 | butadi | berço |
+| botu | criança pequena |
 
 ## Pessoas do tribunal
 
@@ -7179,6 +7298,9 @@
 | preliru | beija-flor |
 | pralira | araucária |
 | prolora | bambu |
+| prufuri | bordo (a árvore) |
+| vosiri | tulipa |
+| prelari | lírio |
 
 ## Poder
 
@@ -7369,6 +7491,7 @@
 | govevi | influenciar |
 | guvuvi | falhar |
 | guvi | meta |
+| tivovi | entupir, obstruir |
 
 ## Processo na justiça
 
@@ -7512,6 +7635,7 @@
 | kagevi | editar |
 | kigivi | relatar |
 | kigibi | narrador, narradora |
+| kahibi | poeta |
 
 ## Qualidade
 
@@ -7793,7 +7917,7 @@
 |---|---|
 | viha | poncho |
 | vihe | jaqueta |
-| vihi | agasalho |
+| vihi | agasalho, suéter, blusa de frio |
 | viho | moletom |
 | vihu | xale |
 | veha | blusa |
@@ -7971,12 +8095,16 @@
 | pruhu | sonolência |
 | prihevi | inchar |
 | prohavi | vomitar |
+| prohu | prisão de ventre, intestino preso |
+| bihihi | soluço |
+| buyasu | verruga |
+| eribo pa basa | dor de cabeça |
 
 ## Som e música
 
 | Palavra | Português |
 |---|---|
-| ebrisi | sino |
+| ebrisi | sino, campainha |
 | ebrisa | sino de torre |
 | ebrisu | sineta |
 | ebriti | badalada |
@@ -7987,6 +8115,7 @@
 | gerihi | partitura |
 | gerevu | cantarolar |
 | gogebi | pianista |
+| vezahi | sirene |
 
 ## Som ou reação
 
@@ -8102,6 +8231,7 @@
 | kuno | processador |
 | kunu | chip |
 | kinevi | digitar |
+| kena pe veli | rede sem fio, wi-fi |
 
 ## Telas
 
@@ -8128,6 +8258,7 @@
 | Palavra | Português |
 |---|---|
 | bigi | temperamento, jeito de ser |
+| ve nule | ganancioso |
 
 ## Tempo
 
@@ -8163,6 +8294,7 @@
 | evesi | pêndulo |
 | tinesu | orvalho |
 | tinuti | madrugada |
+| ita pa tenu | fim de semana |
 
 ## Tempo dos fatos
 
@@ -8283,6 +8415,9 @@
 | vumo | prática |
 | yapisi | fila, de gente |
 | yapivi | ficar em fila, enfileirar |
+| ponivi | empilhar |
+| kopivi | embrulhar |
+| pevivi | colar com cola |
 
 ## Trajes e acessórios
 
@@ -8298,6 +8433,9 @@
 | vexi | acessório |
 | vexo | gravata |
 | vilasu | pingente |
+| vexe pa dare | óculos de sol |
+| viba pa teli | capa de chuva |
+| anizu bososu | salto alto |
 
 ## Transporte especial
 
@@ -8400,6 +8538,9 @@
 | prupe | pimentão |
 | prupo | pepino |
 | prupu | beterraba |
+| propi | espinafre |
+| properi | brócolis |
+| propori | aipo, salsão |
 
 ## Viagem
 
@@ -8431,6 +8572,15 @@
 | vodavi | navegar |
 | videva | automobilismo |
 | vodi | embarcação |
+| izeti | embarque |
+| bevati | voo |
+| atrihi | reserva (de hotel ou mesa) |
+| atrivi | reservar |
+| osodi | alfândega |
+| bezusi | âncora |
+| afrisi | remo |
+| voduvi | remar |
+| vale pa ire | saco de dormir |
 
 ## Vias e fábricas
 
@@ -8448,6 +8598,10 @@
 | divu | bloqueio |
 | divuvi | bloquear |
 | vedadi | ferrovia |
+| pasudi | trilho |
+| bovibi | pedestre |
+| kuhi pa xiva | semáforo |
+| xake pa bovi | faixa de pedestres |
 
 ## Vida
 

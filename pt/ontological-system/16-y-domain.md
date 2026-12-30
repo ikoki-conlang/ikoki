@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 

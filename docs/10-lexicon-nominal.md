@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 ## Overview
 
-The dictionary has 7,823 entries. 3,280 are two-syllable names, 1,404 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 7,977 entries. 3,287 are two-syllable names, 1,404 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese

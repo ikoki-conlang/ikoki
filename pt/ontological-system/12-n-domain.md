@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta | *nomi* compra |  | *nomu* cliente |
 | **U** |  | *nume* dever dinheiro | *numi* dívida | *numo* pagar | *numu* devedor |
 
-**Palavras maiores:** *namesi* cofre, *namivi* ganhar pelo trabalho, *nimivu* contrabando, *numivi* emprestar.
+**Palavras maiores:** *namesi* cofre, *namivi* ganhar pelo trabalho, *nemasi* caixa registradora, *nimivu* contrabando, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
 
 ## N-G: Sinal e rede
 
@@ -121,7 +121,7 @@ Quantidade e fazer.
 | **I** |  | *nive* fartura | *nivi* estoque |  | *nivu* nulo |
 | **O** | *nova* herança | *nove* doação | *novi* propriedade | *novo* empréstimo | *novu* aluguel |
 
-**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *novevi* doar, *novuvi* alugar.
+**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *novavi* herdar, *novevi* doar, *novuvi* alugar.
 
 ## N-R: Relações entre números
 
@@ -147,7 +147,7 @@ Quantidade e forma.
 | **O** | *nosa* tonelada | *nose* quilo | *nosi* peso | *noso* grama, medida de peso | *nosu* miligrama |
 | **U** | *nusa* multidão | *nuse* conjunto | *nusi* grupo | *nuso* dupla, par | *nusu* indivíduo |
 
-**Palavras maiores:** *nisesu* fita métrica, *nosisi* halter, *nosisu* contrapeso, *nosivi* pesar, *nusobi* casal.
+**Palavras maiores:** *nisesu* fita métrica, *nosidi* balança, *nosisi* halter, *nosisu* contrapeso, *nosivi* pesar, *nusobi* casal.
 
 ## N-F: Matemática
 

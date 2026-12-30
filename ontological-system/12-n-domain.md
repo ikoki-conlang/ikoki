@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantity and feeling.
 | **O** |  | *nome* bill | *nomi* purchase |  | *nomu* customer |
 | **U** |  | *nume* to owe money | *numi* debt | *numo* to pay | *numu* debtor |
 
-**Longer words:** *namesi* safe, *namivi* to earn, *nimivu* smuggling, *numivi* to lend.
+**Longer words:** *namesi* safe, *namivi* to earn, *nemasi* cash register, *nimivu* smuggling, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
 
 ## N-G: Signal and network
 
@@ -121,7 +121,7 @@ Quantity and making.
 | **I** |  | *nive* abundance | *nivi* stock |  | *nivu* null |
 | **O** | *nova* inheritance | *nove* donation | *novi* property | *novo* loan | *novu* rent |
 
-**Longer words:** *navevi* to finance, *nevivi* to charge, *novevi* to donate, *novuvi* to rent.
+**Longer words:** *navevi* to finance, *nevivi* to charge, *novavi* to inherit, *novevi* to donate, *novuvi* to rent.
 
 ## N-R: Relations between numbers
 
@@ -147,7 +147,7 @@ Quantity and form.
 | **O** | *nosa* ton | *nose* kilogram | *nosi* weight | *noso* gram | *nosu* milligram |
 | **U** | *nusa* crowd | *nuse* set | *nusi* group | *nuso* pair | *nusu* individual |
 
-**Longer words:** *nisesu* tape measure, *nosisi* dumbbell, *nosisu* counterweight, *nosivi* to weigh, *nusobi* couple.
+**Longer words:** *nisesu* tape measure, *nosidi* weighing scale, *nosisi* dumbbell, *nosisu* counterweight, *nosivi* to weigh, *nusobi* couple.
 
 ## N-F: Mathematics
 

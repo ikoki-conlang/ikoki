@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -72,7 +72,7 @@ Materia y persona.
 | **A** | *paba* tronco cortado | *pabe* viga | *pabi* madera | *pabo* vara | *pabu* ramita |
 | **E** | *peba* lana | *pebe* algodón | *pebi* fibra |  | *pebu* seda |
 
-**Palabras más largas:** *pabiru* termita.
+**Palabras más largas:** *pabiru* termita, *pebudi* capullo (de insecto).
 
 ## P-M: Materia blanda
 
@@ -82,7 +82,7 @@ Materia y sentimiento.
 |---|---|---|---|---|---|
 | **E** | *pema* plástico | *peme* goma, caucho | *pemi* plastilina | *pemo* gel | *pemu* espuma |
 
-**Palabras más largas:** *pemisi* yeso.
+**Palabras más largas:** *pemisi* yeso, *pemusi* detergente, lavavajillas.
 
 ## P-G: Fuego
 
@@ -92,7 +92,7 @@ Materia y ritmo.
 |---|---|---|---|---|---|
 | **U** | *puga* fogata | *puge* llama (del fuego) | *pugi* fuego | *pugo* brasa | *pugu* chispa |
 
-**Palabras más largas:** *pugiva* lava, *pugivi* quemar.
+**Palabras más largas:** *pugesi* antorcha, *pugihi* fuegos artificiales, *pugiva* lava, *pugivi* quemar.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -103,7 +103,7 @@ Materia y hacer.
 | **A** | *pava* concreto, hormigón | *pave* ladrillo | *pavi* cerámica | *pavo* teja | *pavu* azulejo |
 | **E** | *peva* cera | *peve* resina | *pevi* pegamento | *pevo* pintura | *pevu* barniz |
 
-**Palabras más largas:** *pavisi* porcelana.
+**Palabras más largas:** *pavisi* porcelana, *pevivi* pegar con pegamento, *pevori* calamar.
 
 ## P-S: Metales
 
@@ -113,7 +113,7 @@ Materia y forma.
 |---|---|---|---|---|---|
 | **A** | *pasa* oro | *pase* plata | *pasi* metal | *paso* cobre | *pasu* hierro |
 
-**Palabras más largas:** *pasidi* mina, *pasisi* aleación, *pasivi* minar, extraer mineral, *pasose* latón, *pasosi* bronce, *pasusi* acero, *pasuso* plomo.
+**Palabras más largas:** *pasidi* mina, *pasisi* aleación, *pasivi* minar, extraer mineral, *pasose* latón, *pasosi* bronce, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo.
 
 ## P-F: Mojar y secar
 
@@ -122,6 +122,9 @@ Materia y comparación.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *pifa* empapar | *pife* mojar | *pifi* humedecer | *pifo* secar | *pifu* resecar |
+
+**Palabras más largas:** *pifesi* esponja.
+
 
 ## P-N: Pedazos y montones
 
@@ -132,7 +135,7 @@ Materia y cantidad.
 | **A** | *pana* bloque | *pane* pedazo | *pani* fragmento | *pano* migaja | *panu* polvo |
 | **O** | *pona* montón grande | *pone* montón | *poni* pila | *pono* montoncito | *ponu* puñado |
 
-**Palabras más largas:** *panusi* cemento.
+**Palabras más largas:** *panusi* cemento, *ponivi* apilar, amontonar, *ponuvi* arrugar papel.
 
 ## P-D: Piedra y tierra
 
@@ -155,7 +158,7 @@ Materia y vínculos.
 | **E** | *pela* petróleo | *pele* diésel | *peli* aceite | *pelo* queroseno | *pelu* gasolina |
 | **I** | *pila* borbotón | *pile* chorro | *pili* agua | *pilo* gota | *pilu* gotita |
 
-**Palabras más largas:** *pilibi* plomero, *pilire* gotera, *pilivi* ondular.
+**Palabras más largas:** *palidi* congelador, *pilibi* plomero, *pilire* gotera, *pilivi* ondular, *pilosi* embudo.
 
 ## P-X: Posición en la disputa
 
@@ -173,7 +176,7 @@ Materia y profundidad.
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* perla | *payi* cristal | *payo* marfil | *payu* mármol |
 
-**Palabras más largas:** *payiri* ámbar.
+**Palabras más largas:** *payeri* ostra, *payiri* ámbar, *payuri* coral (marino).
 
 ## P-Z: Aire y humo
 
@@ -183,7 +186,7 @@ Materia y altura.
 |---|---|---|---|---|---|
 | **U** | *puza* humo | *puze* vapor | *puzi* aire |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puziva* jadear.
+**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puziva* jadear, *puzusi* aspiradora.
 
 ## Contrarios con P
 

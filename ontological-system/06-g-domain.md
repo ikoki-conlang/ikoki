@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -108,7 +108,7 @@ Rhythm and feeling.
 | **O** | *goma* tourism | *gome* excursion | *gomi* outing | *gomo* to go for an outing | *gomu* tourist |
 | **U** | *guma* kite | *gume* balloon | *gumi* toy | *gumo* doll | *gumu* spinning top |
 
-**Longer words:** *gamivi* to have fun, *gemidi* nightclub, *gimihi* chess.
+**Longer words:** *gamida* amusement park, *gamivi* to have fun, *gemidi* nightclub, *gimihi* chess.
 
 ## G-G: Musical instruments
 

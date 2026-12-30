@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.048h_
 | **O** |  |  | *kopi* 紙 |  |  |
 | **U** | *kupa* 概要図 | *kupe* 図解 | *kupi* グラフ | *kupo* 地図 |  |
 
-**もっと長い単語：** *kapuvi* 申請する。
+**もっと長い単語：** *kapuvi* 申請する、*kopisi* クリップ、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -151,7 +151,7 @@ _バージョン0.048h_
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
 | **U** |  | *kure* なぞなぞ | *kuri* 神話 | *kuro* トリック |  |
 
-**もっと長い単語：** *karivi* 正当化する、*erikohi* 未知数。
+**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*kurovi* からかう、いたずらする。
 
 ## K-S：書類と意味
 
@@ -187,7 +187,7 @@ _バージョン0.048h_
 | **O** | *koha* 言語 | *kohe* 文 | *kohi* 伝言 |  | *kohu* 名前 |
 | **U** | *kuha* アルファベット | *kuhe* 題名 | *kuhi* 記号 | *kuho* 単語 | *kuhu* 文字 |
 
-**もっと長い単語：** *kahedi* 本棚、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
+**もっと長い単語：** *kahedi* 本棚、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohisi* 封筒、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
 
 ## K-N：コンピューターとネットワーク
 

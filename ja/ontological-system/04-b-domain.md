@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -55,10 +55,10 @@ _バージョン0.048h_
 | **A** | *bata* おばあさん（高齢の女性） |  | *bati* お年寄り | *bato* おじいさん（高齢の男性） |  |
 | **E** | *beta* 女の人 | *bete* 奥様 | *beti* 大人 | *beto* 男の人 | *betu* 紳士 |
 | **I** | *bita* 若い女性 | *bite* 十代の若者 | *biti* 人 | *bito* 若い男性 | *bitu* 人々 |
-| **O** | *bota* 女の子 |  | *boti* 子ども | *boto* 男の子 |  |
+| **O** | *bota* 女の子 |  | *boti* 子ども | *boto* 男の子 | *botu* 幼児 |
 | **U** | *buta* 赤ちゃん（女の子） |  | *buti* 赤ちゃん | *buto* 赤ちゃん（男の子） |  |
 
-**もっと長い単語：** *betari* 人魚、*bitisi* 像、*butadi* ゆりかご。
+**もっと長い単語：** *betari* 人魚、*bitisi* 像、*butadi* ゆりかご、*butasi* おむつ。
 
 ## B-K：病気と診断
 
@@ -116,7 +116,7 @@ _バージョン0.048h_
 | **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する | *bovu* ひざまずく |
 | **U** | *buva* 蹴る | *buve* 寄りかかる | *buvi* 踏む |  |  |
 
-**もっと長い単語：** *bavibi* 観察者、*bevare* かもめ、*bevari* つばめ、*bevasi* 翼、*bevidi* 取っ手、*bivava* 振る、*bivuvu* いびきをかく、*bovera* カンガルー、*bovevo* はずむ。
+**もっと長い単語：** *bavibi* 観察者、*bavori* バジル、*bavudi* ピクニック、*bevare* かもめ、*bevari* つばめ、*bevasi* 翼、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovori* ナマケモノ（動物）。
 
 ## B-R：健康と命
 
@@ -143,7 +143,7 @@ _バージョン0.048h_
 | **I** | *bisa* 首 | *bise* 胸 | *bisi* 体 | *biso* 腹 | *bisu* ウエスト |
 | **O** | *bosa* 腰（ヒップ） | *bose* 脚 | *bosi* ひざ | *boso* 足（足首から先） | *bosu* 足の指 |
 
-**もっと長い単語：** *basaru* しらみ、*basasa* 角（つの）、*basavi* うなずく、*basisa* 望遠鏡、*basisu* レンズ、*basiva* じっと見つめる、*basivu* のぞく、*basosi* 鼻先（動物の）、*basusa* くちびる、*basuse* くちばし、*besesu* 手首、*besosi* ラケット、*besoso* 拍手する、*besosu* こぶし、*besusa* かぎ爪、*besuse* 親指、*besusi* 爪、*besuso* 薬指、*besusu* 小指、*besuvi* かゆいところをかく、*bisasi* 鎖骨、*bisisa* 皮、*bisiso* うろこ、*bosedi* 足首、*bosesa* 太もも、*bosodi* 足あと、*bosohi* 足音、*bosose* 足の裏、*bososi* ペダル、*bososu* かかと。
+**もっと長い単語：** *basaru* しらみ、*basasa* 角（つの）、*basasari* サイ、*basavi* うなずく、*basihi* ウインクする、ウインク、*basiri* パンダ、*basisa* 望遠鏡、*basisu* レンズ、*basiva* じっと見つめる、*basivu* のぞく、*basosi* 鼻先（動物の）、*basusa* くちびる、*basuse* くちばし、*besesu* 手首、*besosi* ラケット、*besoso* 拍手する、*besosu* こぶし、*besovi* 握手する、握手、*besusa* かぎ爪、*besuse* 親指、*besusi* 爪、*besuso* 薬指、*besusu* 小指、*besuvi* かゆいところをかく、*bisasi* 鎖骨、*bisisa* 皮、*bisiso* うろこ、*bisodi* へそ、*bosedi* 足首、*bosesa* 太もも、*bosevi* しゃがむ、*bosivi* 這う、はいはいする、*bosodi* 足あと、*bosohi* 足音、*bosose* 足の裏、*bososi* ペダル、*bososu* かかと、*bosovi* つまずく、*bosuru* ムカデ、*bosusa* ひづめ。
 
 ## B-F：顔と背中側
 
@@ -168,6 +168,9 @@ _バージョン0.048h_
 | **O** | *boha* ひっかく | *bohe* つねる | *bohi* こする |  | *bohu* くすぐる |
 | **U** | *buha* ごくごく飲む |  | *buhi* 飲む |  | *buhu* 少しずつ飲む |
 
+**もっと長い単語：** *bihari* ピラニア、*bihesi* ガム、*bihihi* しゃっくり、*bihosi* おしゃぶり、*buhisu* ストロー。
+
+
 ## B-N：おじ・いとこ・義理の家族・名づけ親
 
 人と量。
@@ -191,7 +194,7 @@ _バージョン0.048h_
 | **I** | *bida* 胃 | *bide* 肝臓 | *bidi* 臓器 | *bido* 腎臓 | *bidu* 腸 |
 | **O** | *boda* 子宮 | *bode* 膀胱 | *bodi* 腺 |  |  |
 
-**もっと長い単語：** *badobi* 歯医者、*bedeva* ずきずきする、*bedevi* 鼓動する。
+**もっと長い単語：** *badobi* 歯医者、*badodi* 歯ぐき、*bedeva* ずきずきする、*bedevi* 鼓動する。
 
 ## B-L：血のつながった家族、世代順
 
@@ -217,7 +220,7 @@ _バージョン0.048h_
 | **E** | *bexa* 縮れ毛の | *bexe* 巻き毛の |  | *bexo* 波状の |  |
 | **U** | *buxa* お団子（髪型） | *buxe* 三つ編み |  | *buxo* 前髪 | *buxu* はげ |
 
-**もっと長い単語：** *baxadu* 髪の房、*baxasa* ドライヤー、*baxase* シャンプー、*baxasi* ヘアピン、*baxaso* リンス、*baxasu* 染毛剤、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる。
+**もっと長い単語：** *baxadu* 髪の房、*baxasa* ドライヤー、*baxase* シャンプー、*baxasi* ヘアピン、*baxaso* リンス、*baxasu* 染毛剤、*baxiri* キウイ、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる。
 
 ## B-Y：体の層と体液
 
@@ -231,7 +234,7 @@ _バージョン0.048h_
 | **O** | *boya* 出血する | *boye* 泣く |  | *boyo* 汗をかく | *boyu* よだれを垂らす |
 | **U** | *buya* 皮膚 | *buye* 脂肪 | *buyi* 筋肉 | *buyo* 神経 | *buyu* 骨 |
 
-**もっと長い単語：** *bayaru* だに、*bayevi* 涙ぐむ、*bayuvi* つばを吐く、*biyavi* 授乳する、*buyusa* 骨格。
+**もっと長い単語：** *bayaru* だに、*bayevi* 涙ぐむ、*bayuvi* つばを吐く、*biyasi* 哺乳瓶、*biyavi* 授乳する、*buyasu* いぼ、*buyusa* 骨格。
 
 ## B-Z：空と水の中の動き
 
@@ -243,7 +246,7 @@ _バージョン0.048h_
 | **E** | *beza* 飛び立つ | *beze* 滑空する | *bezi* 漂う | *bezo* 着地する | *bezu* 沈む |
 | **I** |  | *bize* 水に浮く | *bizi* 泳ぐ |  | *bizu* 潜る |
 
-**もっと長い単語：** *baziva* 出金。
+**もっと長い単語：** *baziva* 出金、*bezesi* ドローン、*bezusi* いかり。
 
 ## Bのある反対語
 

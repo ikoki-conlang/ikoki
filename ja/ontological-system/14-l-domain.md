@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -192,6 +192,9 @@ _バージョン0.048h_
 | **I** |  |  | *lixi* だれかにかかることば（祝福・呪い） |  |  |
 | **O** | *loxa* 競い合う | *loxe* 張り合う | *loxi* 公募試験を受ける | *loxo* くじを引く | *loxu* 賭ける |
 | **U** | *luxa* 独占 |  | *luxi* 市場競争 |  |  |
+
+**もっと長い単語：** *laxudi* カジノ。
+
 
 ## L-Y：SNS
 

@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.049a (December 2026)
+
+New words by subject, and everyday conversations that use them.
+
+- **154 new entries in the dictionary,** now with 7,977. Kitchen, house, travel, health, school and work, nature, people, leisure, clothes and everyday actions. Each word was made from the family it belongs to: *prasesi* toaster comes from *prase* bread, *vexari* raccoon from *vexa* mask, *okesi* hearing aid from *oke* to hear.
+- **Ten new conversations,** in the four languages: in the kitchen, cleaning the house, at the hotel, at the airport, with the baby, at the zoo, at the amusement park, buying clothes, at the office and in the city.
+- **The list of the 2,048 Bitcoin words** went from 1,426 to 1,685 words with a translation of their own.
+- Some words have clearer meanings, such as *ebrisi*, bell and doorbell, and *irkosi*, cupboard and closet.
+- The translator now tells apart a reservation and a promise, the oar and to row, the envelope and "on" in Spanish, and red wine from the color of the glass.
+- Fixed: "There is a store near here" lost its meaning in Portuguese, "turn right" could be read as a turn in a game, and "the line is long" was a line in geometry.
+
 ## 0.048h (December 2026)
 
 A round of tests on false friends: words that look alike in two languages and mean different things.

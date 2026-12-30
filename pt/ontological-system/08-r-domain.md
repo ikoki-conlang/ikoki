@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -37,10 +37,10 @@ Vida e matéria.
 | **A** | *prapa* agricultura | *prape* pecuária | *prapi* cultivo | *prapo* pesca | *prapu* caça |
 | **E** | *prepa* touro | *prepe* boi | *prepi* gado | *prepo* bezerro | *prepu* cabra |
 | **I** | *pripa* colheita |  | *pripi* safra |  | *pripu* semeadura |
-| **O** | *propa* couve | *prope* repolho |  | *propo* alface | *propu* rúcula |
+| **O** | *propa* couve | *prope* repolho | *propi* espinafre | *propo* alface | *propu* rúcula |
 | **U** | *prupa* berinjela | *prupe* pimentão | *prupi* legume | *prupo* pepino | *prupu* beterraba |
 
-**Palavras maiores:** *prapabi* agricultor, *prapibi* camponês, *prapiru* praga da lavoura, *prapivi* cultivar, *prapovi* pescar, *prepibi* vaqueiro, *prepisi* esterco, *pripasa* colheitadeira, *pripuvi* semear.
+**Palavras maiores:** *prapabi* agricultor, *prapibi* camponês, *prapiru* praga da lavoura, *prapivi* cultivar, *praposi* anzol, *prapovi* pescar, *prepera* búfalo, *prepibi* vaqueiro, *prepisi* esterco, *pripasa* colheitadeira, *pripuvi* semear, *properi* brócolis, *propori* aipo, salsão, *propuri* salsinha, salsa.
 
 ## R-T: Insetos e classes
 
@@ -108,7 +108,7 @@ Vida e ritmo.
 | **O** | *proga* dinossauro | *proge* tartaruga | *progi* lagarto | *progo* sapo | *progu* aranha |
 | **U** | *pruga* tubarão | *pruge* golfinho | *prugi* foca | *prugo* pinguim | *prugu* camarão |
 
-**Palavras maiores:** *pregisa* juba, *pregivi* rugir, *progudi* teia.
+**Palavras maiores:** *pregisa* juba, *pregivi* rugir, *pregori* leopardo, *pregura* gorila, *prigiru* doninha, furão, *progeri* jabuti, *progudi* teia.
 
 ## R-V: A própria vida
 
@@ -150,7 +150,7 @@ Vida e forma.
 | **O** | *prosa* ensopado | *prose* salada | *prosi* sopa | *proso* molho |  |
 | **U** | *prusa* vinho, a bebida | *pruse* café | *prusi* bebida | *pruso* leite | *prusu* chá |
 
-**Palavras maiores:** *prasivi* amassar a massa, sovar, *presavi* almoçar, *presevi* jantar, *presihi* cardápio, *presivi* fazer a refeição, *prisibi* cozinheiro, cozinheira, *prisidi* cozinha, *prisidu* despensa, *prisisu* ração, *prisivi* alimentar, *prisodi* pomar, *prisohi* natureza-morta, *prisosu* caroço, *prusesi* cafeteira, *prusosi* sorvete, *prusovi* ordenhar.
+**Palavras maiores:** *prasasu* panqueca, *prasesi* torradeira, *prasivi* amassar a massa, sovar, *presavi* almoçar, *presevi* jantar, *presihi* cardápio, *presivi* fazer a refeição, *prisibi* cozinheiro, cozinheira, *prisidi* cozinha, *prisidu* despensa, *prisisu* ração, *prisivi* alimentar, *prisodi* pomar, *prisohi* natureza-morta, *prisosu* caroço, *prusasi* vinagre, *prusesi* cafeteira, *prusosi* sorvete, *prusovi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -160,11 +160,11 @@ Vida e comparação.
 |---|---|---|---|---|---|
 | **A** | *prafa* farinha | *prafe* sal | *prafi* ingrediente | *prafo* tempero | *prafu* fermento |
 | **E** | *prefa* churrasco | *prefe* linguiça | *prefi* carne | *prefo* presunto | *prefu* bacon |
-| **I** | *prifa* feijão | *prife* arroz | *prifi* macarrão | *prifo* ovo |  |
+| **I** | *prifa* feijão | *prife* arroz | *prifi* macarrão | *prifo* ovo | *prifu* lentilha |
 | **O** | *profa* queijo | *profe* manteiga | *profi* laticínio | *profo* nata | *profu* iogurte |
 | **U** | *prufa* torta | *prufe* pudim | *prufi* receita, receita de cozinha | *prufo* geleia | *prufu* calda |
 
-**Palavras maiores:** *prafori* erva de tempero, tempero verde, *prafosu* cravo, *prefavi* grelhar, *prifari* soja, *prifosa* clara de ovo, *prifosu* gema de ovo, gema, *profasu* requeijão, *proferi* abacate.
+**Palavras maiores:** *prafori* erva de tempero, tempero verde, *prafosu* cravo, *prefavi* grelhar, *prifari* soja, *prifosa* clara de ovo, *prifosu* gema de ovo, gema, *profasu* requeijão, *proferi* abacate, *profosi* maionese, *prufuri* bordo (a árvore).
 
 ## R-H: Mal-estar
 
@@ -175,7 +175,7 @@ Vida e fala.
 | **A** | *praha* convulsão | *prahe* falta de ar | *prahi* mal-estar | *praho* tontura | *prahu* calafrio |
 | **E** | *preha* úlcera |  | *prehi* indigestão | *preho* azia | *prehu* gases |
 | **I** | *priha* queimadura | *prihe* inchaço | *prihi* erupção na pele | *priho* hematoma | *prihu* arranhão |
-| **O** | *proha* vômito | *prohe* diarreia | *prohi* secreção | *proho* catarro |  |
+| **O** | *proha* vômito | *prohe* diarreia | *prohi* secreção | *proho* catarro | *prohu* prisão de ventre, intestino preso |
 | **U** | *pruha* insônia |  | *pruhi* distúrbio do sono |  | *pruhu* sonolência |
 
 **Palavras maiores:** *prihevi* inchar, *prohavi* vomitar.
@@ -192,7 +192,7 @@ Vida e quantidade.
 | **O** | *prona* abóbora | *prone* tomate | *proni* verdura | *prono* pimenta | *pronu* azeitona |
 | **U** | *pruna* mandioca | *prune* batata | *pruni* cenoura | *pruno* cebola | *prunu* alho |
 
-**Palavras maiores:** *prenudi* vinhedo, parreiral, *prinire* aveia, *priniro* cevada, *prinosu* pipoca, *pronaru* abobrinha, *pronusi* azeite.
+**Palavras maiores:** *pranari* melão, *prenudi* vinhedo, parreiral, *prinire* aveia, *priniro* cevada, *prinisi* cereal, *prinosu* pipoca, *pronaru* abobrinha, *pronesi* ketchup, *pronosi* mostarda, *pronusi* azeite.
 
 ## R-D: Animais conhecidos
 
@@ -220,7 +220,7 @@ Vida e vínculos.
 | **O** | *prola* gramado | *prole* horta, plantação | *proli* jardim | *prolo* grama | *prolu* alga |
 | **U** |  |  | *pruli* raiz |  | *prulu* semente |
 
-**Palavras maiores:** *pralira* araucária, *preliru* beija-flor, *prelivi* florescer, *prelovi* murchar, *preluvi* brotar, *prilesi* cesto, *prilidi* estufa, *prilidu* vaso de planta, *prilosa* tronco, *prilura* cacto, *priluri* abacaxi, *prolidi* gazebo, *proliri* figo, *prolora* bambu, *prolori* capim, *prolosi* feno, *proloso* palha, *prolovi* capinar, *pruluri* morango.
+**Palavras maiores:** *pralira* araucária, *prelari* lírio, *preliru* beija-flor, *prelivi* florescer, *prelovi* murchar, *preluvi* brotar, *prilesi* cesto, *prilidi* estufa, *prilidu* vaso de planta, *prilosa* tronco, *prilura* cacto, *priluri* abacaxi, *prolidi* gazebo, *proliri* figo, *prolivi* jardinar, jardinagem, *prolora* bambu, *prolori* capim, *prolosi* feno, *proloso* palha, *prolovi* capinar, *pruluri* morango.
 
 ## R-X: Cuidados médicos
 

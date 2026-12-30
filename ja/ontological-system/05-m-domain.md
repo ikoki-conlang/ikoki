@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -88,7 +88,7 @@ _バージョン0.048h_
 | **E** |  |  | *megi* 必要 |  | *megu* 吐き気 |
 | **I** | *miga* 野心 | *mige* 関心 | *migi* 意志 |  |  |
 
-**もっと長い単語：** *magevi* 味わい楽しむ、*magivi* 望む、*magofi* 同性愛の、*epiboti* 断食、*migivi* ～したい気分である。
+**もっと長い単語：** *epiboti* 断食、*magevi* 味わい楽しむ、*magivi* 望む、*magofi* 同性愛の、*magosi* 磁石、*migivi* ～したい気分である。
 
 ## M-V：力と意志
 

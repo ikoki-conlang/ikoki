@@ -111,3 +111,111 @@
 | Num kre bura. Da to gi ufu uno vuro. | Ninguém está ferido. Foi só um susto. |
 | Bam hari gi da: ne kehu gi hero. | Minha opinião é esta: muitas notícias são boato. |
 | Ha. Ogi hira, uta ahu. | Sim. Espere a prova, depois acredite. |
+
+## Na cozinha
+
+| ikoki | Português |
+|---|---|
+| Visi pa asu gi ki? | Onde está o abridor? |
+| Di gi pi irfadi, po visi pa bavu. | Está na gaveta, com os talheres. |
+| Te avu prasasu po vineri. | Eu vou fazer panqueca com pêssego. |
+| Vasusi pa da vaso hu asu. | A tampa desta garrafa não abre. |
+| Uku pronosi la profosi iri pi vaka? | Tem mostarda e maionese na geladeira? |
+| Iri pronosi, lo hu iri pronesi. | Tem mostarda, mas não tem ketchup. |
+| Prosi emu propuri. | A sopa precisa de salsinha. |
+
+## Arrumar a casa
+
+| ikoki | Português |
+|---|---|
+| Puzusi gi oxido. | O aspirador está quebrado. |
+| Le kro dasusi. | Então use a vassoura. |
+| Emu pifesi la pemusi. | Preciso de uma esponja e de detergente. |
+| Bazi da pi irtadi. | Jogue isso na lixeira. |
+| Te ponivi kahe. | Eu vou empilhar os livros. |
+| Ve ave, mu bosovi pi vasi. | Cuidado, não tropece na caixa. |
+
+## No hotel
+
+| ikoki | Português |
+|---|---|
+| Afimu tinu. Kre atrihi. | Boa noite. Eu tenho uma reserva. |
+| Bem kohu gi ke? | Qual é o seu nome? |
+| Uku domo kre kena pe veli? | O quarto tem rede sem fio? |
+| Ha. Kenu gi pi kepi. | Sim. A senha está no cartão. |
+| Mi atrivi uno fe tinu. | Eu quero reservar mais uma noite. |
+| Kopi pa domu to ita. | O papel higiênico acabou. |
+
+## No aeroporto
+
+| ikoki | Português |
+|---|---|
+| Abom bevati gi ve ota. | O nosso voo está atrasado. |
+| Osodi gi ki? | Onde é a alfândega? |
+| Uta asidi, xo. | Depois da recepção, à esquerda. |
+| Izeti agi si tuna onu. | O embarque começa às nove. |
+| To udi vikesi pa kulo. | Eu perdi o carregador do celular. |
+| Iri dapo ape ada. | Tem uma loja perto daqui. |
+
+## Com o bebê
+
+| ikoki | Português |
+|---|---|
+| Buta pri boye. | O bebê está chorando. |
+| Aifu bim butasi. | Troque a fralda dele. |
+| Eti to aifu. Bi mi biyasi. | Eu já troquei. Ele quer a mamadeira. |
+| Bihosi to izu zes dasu. | A chupeta caiu no chão. |
+| Uku bi eti bosivi? | Ele já engatinha? |
+| Ha, la uzita bi to akri ehehu. | Sim, e ontem ele deu uma risadinha. |
+
+## No zoológico
+
+| ikoki | Português |
+|---|---|
+| Bavi, basiri pri bavu prolora. | Olhe, o panda está comendo bambu. |
+| Pregori gi fe abivu efe basasari. | O leopardo é mais rápido do que o rinoceronte. |
+| Ireri ire odixo tina. | O coala dorme o dia inteiro. |
+| Dureru bizi pi dure. | A lontra nada no rio. |
+| Pregura gi agesu. | O gorila é muito forte. |
+| Vunari to asu bifisi. | O pavão abriu a cauda. |
+
+## No parque de diversões
+
+| ikoki | Português |
+|---|---|
+| Uku kre umila pa izuzusa? | Você tem medo da montanha-russa? |
+| Gro, lo ba mi eda. | Um pouco, mas eu quero ir. |
+| Yapisi gi asixu. | A fila é longa. |
+| Pi tinu, iri pugihi. | À noite tem fogos de artifício. |
+| Pi ita pa tenu, abo to avu bavudi. | No fim de semana nós fizemos um piquenique. |
+
+## Comprar roupa
+
+| ikoki | Português |
+|---|---|
+| Ba edi viba pa teli. | Eu procuro uma capa de chuva. |
+| Da gi ve vuno, la do gi sofi. | Esta é listrada, e aquela é azul. |
+| Uku ba ma vumevi di? | Posso experimentar? |
+| Vexe pa dare gi unima. | Os óculos de sol são caros. |
+| Uku apli kepi pa nave? | O senhor aceita cartão de crédito? |
+| Ha. Uku mi vi ba kopivi di? | Sim. Quer que eu embrulhe? |
+
+## No escritório
+
+| ikoki | Português |
+|---|---|
+| Visusi gi ki? | Onde está o grampeador? |
+| Di gi zes dosi pa iko pa be. | Está na sua escrivaninha. |
+| Emu kohisi la kopisi. | Eu preciso de um envelope e de um clipe de papel. |
+| Kre eribo pa basa. | Estou com dor de cabeça. |
+| Visovi dusi ko be isa. | Tranque a porta quando você sair. |
+
+## Na cidade
+
+| ikoki | Português |
+|---|---|
+| Emo, dapo pa kahe gi ki? | Com licença, onde fica a livraria? |
+| Eda su kuhi pa xiva, la ope xe. | Vá até o semáforo e vire à direita. |
+| Eda epo pi xake pa bovi. | Atravesse na faixa de pedestres. |
+| Dubudi gi yos dipi. | O estacionamento fica atrás da mercearia. |
+| Igli. Do disasa gi akiru. | Obrigado. Aquele arranha-céu é bonito. |

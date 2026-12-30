@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -108,7 +108,7 @@ Ritmo y sentimiento.
 | **O** | *goma* turismo | *gome* excursión | *gomi* paseo | *gomo* pasear | *gomu* turista |
 | **U** | *guma* cometa, papalote | *gume* globo | *gumi* juguete | *gumo* muñeca | *gumu* trompo |
 
-**Palabras más largas:** *gamivi* divertirse, *gemidi* discoteca, *gimihi* ajedrez.
+**Palabras más largas:** *gamida* parque de diversiones, parque de atracciones, *gamivi* divertirse, *gemidi* discoteca, *gimihi* ajedrez.
 
 ## G-G: Instrumentos musicales
 

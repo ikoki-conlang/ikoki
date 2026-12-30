@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conocimiento y materia.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
 
-**Palabras más largas:** *kapuvi* solicitar.
+**Palabras más largas:** *kapuvi* solicitar, *kopisi* clip (para papel), *kopivi* envolver en papel.
 
 ## K-T: Inteligencia artificial
 
@@ -151,7 +151,7 @@ Conocimiento y vida.
 | **O** | *kora* prioridad | *kore* elección (acto de elegir) | *kori* opción | *koro* excepción |  |
 | **U** |  | *kure* enigma | *kuri* mito | *kuro* truco |  |
 
-**Palabras más largas:** *karivi* justificar, *erikohi* incógnita.
+**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *kurovi* gastar una broma, tomar el pelo.
 
 ## K-S: Documentos y significado
 
@@ -187,7 +187,7 @@ Conocimiento y habla.
 | **O** | *koha* lengua, idioma | *kohe* frase | *kohi* mensaje |  | *kohu* nombre |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* señal | *kuho* palabra | *kuhu* letra |
 
-**Palabras más largas:** *kahedi* estantería, librero, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *keheri* biografía, *kehibi* historiador, *kehivi* contar, *kehuvi* dar la noticia, *kohivi* enviar, *kohuvi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea, *kuhusu* sílaba, *kuhuvi* deletrear.
+**Palabras más largas:** *kahedi* estantería, librero, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehibi* historiador, *kehivi* contar, *kehuvi* dar la noticia, *kohisi* sobre (de carta), *kohivi* enviar, *kohuvi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea, *kuhusu* sílaba, *kuhuvi* deletrear.
 
 ## K-N: Computadora y red
 

@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.049a (diciembre de 2026)
+
+Palabras nuevas por tema, y conversaciones cotidianas que las usan.
+
+- **154 entradas nuevas en el diccionario,** que ahora tiene 7977. Cocina, casa, viajes, salud, escuela y trabajo, naturaleza, personas, ocio, ropa y acciones cotidianas. Cada palabra nació de su familia: *prasesi* tostadora viene de *prase* pan, *vexari* mapache viene de *vexa* máscara, *okesi* audífono viene de *oke* oír.
+- **Diez conversaciones nuevas,** en las cuatro lenguas: en la cocina, ordenar la casa, en el hotel, en el aeropuerto, con el bebé, en el zoológico, en el parque de diversiones, comprar ropa, en la oficina y en la ciudad.
+- **La lista de las 2048 palabras de Bitcoin** pasó de 1426 a 1685 palabras con traducción propia.
+- Algunas palabras tienen un sentido más claro, como *ebrisi*, campana y timbre, y *vihi*, ropa de abrigo y suéter.
+- El traductor ahora separa la reserva de la promesa, el remo de remar, el sobre de "sobre", y el vino tinto del color de la copa.
+- Corregido: "La fila es larga" salía como una fila de ajedrez, "Ve hasta el semáforo" se leía como el verbo ver, y "Tropecé" no tenía traducción.
+
 ## 0.048h (diciembre de 2026)
 
 Una ronda de pruebas de falsos amigos: palabras parecidas en dos lenguas, con sentidos diferentes.

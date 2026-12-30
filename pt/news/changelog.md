@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.049a (dezembro de 2026)
+
+Palavras novas por assunto, e conversas do dia a dia que usam essas palavras.
+
+- **154 entradas novas no dicionário,** que agora tem 7.977. Cozinha, casa, viagem, saúde, escola e trabalho, natureza, pessoas, lazer, roupa e ações do dia a dia. Cada palavra nasceu da família dela: *prasesi* torradeira vem de *prase* pão, *vexari* guaxinim vem de *vexa* máscara, *okesi* aparelho auditivo vem de *oke* ouvir.
+- **Dez conversas novas,** nas quatro línguas: na cozinha, arrumar a casa, no hotel, no aeroporto, com o bebê, no zoológico, no parque de diversões, comprar roupa, no escritório e na cidade.
+- **A lista das 2.048 palavras do Bitcoin** passou de 1.426 para 1.685 palavras com tradução própria.
+- Algumas palavras têm o sentido mais claro, como *ebrisi*, sino e campainha, e *vihi*, agasalho e suéter.
+- O tradutor agora separa a reserva da promessa, o remo de remar, o envelope do "sobre" em espanhol, e o vinho tinto da cor do copo.
+- Corrigido: "Tem uma loja perto daqui" virava "eu tenho uma loja", a pessoa que "tropeçou" ficava sem tradução, e "trancar" não era diferente de fechar.
+
 ## 0.048h (dezembro de 2026)
 
 Uma rodada de testes de falsos cognatos: palavras parecidas em duas línguas, com sentidos diferentes.

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -72,7 +72,7 @@ Matéria e pessoa.
 | **A** | *paba* tora | *pabe* viga | *pabi* madeira | *pabo* vara | *pabu* graveto |
 | **E** | *peba* lã | *pebe* algodão | *pebi* fibra |  | *pebu* seda |
 
-**Palavras maiores:** *pabiru* cupim.
+**Palavras maiores:** *pabiru* cupim, *pebudi* casulo.
 
 ## P-M: Matéria mole
 
@@ -82,7 +82,7 @@ Matéria e sentimento.
 |---|---|---|---|---|---|
 | **E** | *pema* plástico | *peme* borracha | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
 
-**Palavras maiores:** *pemisi* gesso.
+**Palavras maiores:** *pemisi* gesso, *pemusi* detergente.
 
 ## P-G: Fogo
 
@@ -92,7 +92,7 @@ Matéria e ritmo.
 |---|---|---|---|---|---|
 | **U** | *puga* fogueira | *puge* chama, labareda | *pugi* fogo | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pugiva* lava, *pugivi* queimar.
+**Palavras maiores:** *pugesi* tocha, *pugihi* fogos de artifício, *pugiva* lava, *pugivi* queimar.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -103,7 +103,7 @@ Matéria e fazer.
 | **A** | *pava* concreto | *pave* tijolo | *pavi* cerâmica | *pavo* telha | *pavu* azulejo |
 | **E** | *peva* cera | *peve* resina | *pevi* cola | *pevo* tinta | *pevu* verniz |
 
-**Palavras maiores:** *pavisi* porcelana.
+**Palavras maiores:** *pavisi* porcelana, *pevivi* colar com cola, *pevori* lula (o molusco).
 
 ## P-S: Metais
 
@@ -113,7 +113,7 @@ Matéria e forma.
 |---|---|---|---|---|---|
 | **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
 
-**Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasusi* aço, *pasuso* chumbo.
+**Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo.
 
 ## P-F: Molhar e secar
 
@@ -122,6 +122,9 @@ Matéria e comparação.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *pifa* encharcar | *pife* molhar | *pifi* umedecer | *pifo* secar | *pifu* ressecar |
+
+**Palavras maiores:** *pifesi* esponja.
+
 
 ## P-N: Pedaços e montes
 
@@ -132,7 +135,7 @@ Matéria e quantidade.
 | **A** | *pana* bloco | *pane* pedaço | *pani* fragmento | *pano* migalha | *panu* pó |
 | **O** | *pona* montão | *pone* monte | *poni* pilha | *pono* montinho | *ponu* punhado |
 
-**Palavras maiores:** *panusi* cimento.
+**Palavras maiores:** *panusi* cimento, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
 
 ## P-D: Pedra e terra
 
@@ -155,7 +158,7 @@ Matéria e vínculos.
 | **E** | *pela* petróleo | *pele* óleo diesel | *peli* óleo | *pelo* querosene | *pelu* gasolina |
 | **I** | *pila* jorro | *pile* jato | *pili* água | *pilo* gota | *pilu* gotícula |
 
-**Palavras maiores:** *pilibi* encanador, *pilire* goteira, *pilivi* ondular.
+**Palavras maiores:** *palidi* congelador, freezer, *pilibi* encanador, *pilire* goteira, *pilivi* ondular, *pilosi* funil.
 
 ## P-X: Posição na disputa
 
@@ -173,7 +176,7 @@ Matéria e profundidade.
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
 
-**Palavras maiores:** *payiri* âmbar.
+**Palavras maiores:** *payeri* ostra, *payiri* âmbar, *payuri* coral (do mar).
 
 ## P-Z: Ar e fumaça
 
@@ -183,7 +186,7 @@ Matéria e altura.
 |---|---|---|---|---|---|
 | **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
 
-**Palavras maiores:** *puzadi* chaminé, *puziva* ofegar.
+**Palavras maiores:** *puzadi* chaminé, *puziva* ofegar, *puzusi* aspirador, aspirador de pó.
 
 ## Contrários com P
 

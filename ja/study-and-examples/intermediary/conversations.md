@@ -111,3 +111,111 @@
 | Num kre bura. Da to gi ufu uno vuro. | けが人はいません。びっくりしただけです。 |
 | Bam hari gi da: ne kehu gi hero. | 私の意見はこうです：ニュースの多くはうわさです。 |
 | Ha. Ogi hira, uta ahu. | はい。証拠を待って、それから信じましょう。 |
+
+## 台所で
+
+| ikoki | 日本語 |
+|---|---|
+| Visi pa asu gi ki? | 栓抜きはどこですか？ |
+| Di gi pi irfadi, po visi pa bavu. | 引き出しの中に、カトラリーといっしょにあります。 |
+| Te avu prasasu po vineri. | 桃のパンケーキを作ります。 |
+| Vasusi pa da vaso hu asu. | このびんのふたが開きません。 |
+| Uku pronosi la profosi iri pi vaka? | 冷蔵庫にマスタードとマヨネーズはありますか？ |
+| Iri pronosi, lo hu iri pronesi. | マスタードはありますが、ケチャップはありません。 |
+| Prosi emu propuri. | スープにはパセリが必要です。 |
+
+## 家の片づけ
+
+| ikoki | 日本語 |
+|---|---|
+| Puzusi gi oxido. | 掃除機がこわれています。 |
+| Le kro dasusi. | それなら、ほうきを使ってください。 |
+| Emu pifesi la pemusi. | スポンジと洗剤が必要です。 |
+| Bazi da pi irtadi. | これをごみ箱に捨ててください。 |
+| Te ponivi kahe. | 本を積み重ねます。 |
+| Ve ave, mu bosovi pi vasi. | 気をつけて、箱につまずかないでください。 |
+
+## ホテルで
+
+| ikoki | 日本語 |
+|---|---|
+| Afimu tinu. Kre atrihi. | こんばんは。予約があります。 |
+| Bem kohu gi ke? | お名前は何ですか？ |
+| Uku domo kre kena pe veli? | 部屋に無線LANはありますか？ |
+| Ha. Kenu gi pi kepi. | はい。パスワードはカードにあります。 |
+| Mi atrivi uno fe tinu. | もう一泊予約したいです。 |
+| Kopi pa domu to ita. | トイレットペーパーがなくなりました。 |
+
+## 空港で
+
+| ikoki | 日本語 |
+|---|---|
+| Abom bevati gi ve ota. | 私たちのフライトは遅れています。 |
+| Osodi gi ki? | 税関はどこですか？ |
+| Uta asidi, xo. | 受付の先、左です。 |
+| Izeti agi si tuna onu. | 搭乗は九時に始まります。 |
+| To udi vikesi pa kulo. | 携帯電話の充電器をなくしました。 |
+| Iri dapo ape ada. | この近くに店があります。 |
+
+## 赤ちゃんと
+
+| ikoki | 日本語 |
+|---|---|
+| Buta pri boye. | 赤ちゃんが泣いています。 |
+| Aifu bim butasi. | おむつを替えてください。 |
+| Eti to aifu. Bi mi biyasi. | もう替えました。哺乳瓶がほしいのです。 |
+| Bihosi to izu zes dasu. | おしゃぶりが床に落ちました。 |
+| Uku bi eti bosivi? | もうはいはいしますか？ |
+| Ha, la uzita bi to akri ehehu. | はい、それに昨日くすくす笑いました。 |
+
+## 動物園で
+
+| ikoki | 日本語 |
+|---|---|
+| Bavi, basiri pri bavu prolora. | 見て、パンダが竹を食べています。 |
+| Pregori gi fe abivu efe basasari. | ヒョウはサイより速いです。 |
+| Ireri ire odixo tina. | コアラは一日中寝ています。 |
+| Dureru bizi pi dure. | カワウソは川で泳ぎます。 |
+| Pregura gi agesu. | ゴリラはとても強いです。 |
+| Vunari to asu bifisi. | クジャクが尾を広げました。 |
+
+## 遊園地で
+
+| ikoki | 日本語 |
+|---|---|
+| Uku kre umila pa izuzusa? | ジェットコースターがこわいですか？ |
+| Gro, lo ba mi eda. | 少しこわいですが、行きたいです。 |
+| Yapisi gi asixu. | 列が長いです。 |
+| Pi tinu, iri pugihi. | 夜には花火があります。 |
+| Pi ita pa tenu, abo to avu bavudi. | 週末にピクニックをしました。 |
+
+## 服を買う
+
+| ikoki | 日本語 |
+|---|---|
+| Ba edi viba pa teli. | レインコートをさがしています。 |
+| Da gi ve vuno, la do gi sofi. | これはしま模様で、あれは青です。 |
+| Uku ba ma vumevi di? | 試着してもいいですか？ |
+| Vexe pa dare gi unima. | サングラスは高いです。 |
+| Uku apli kepi pa nave? | クレジットカードは使えますか？ |
+| Ha. Uku mi vi ba kopivi di? | はい。包みましょうか？ |
+
+## オフィスで
+
+| ikoki | 日本語 |
+|---|---|
+| Visusi gi ki? | ホッチキスはどこですか？ |
+| Di gi zes dosi pa iko pa be. | あなたの机の上にあります。 |
+| Emu kohisi la kopisi. | 封筒とクリップが必要です。 |
+| Kre eribo pa basa. | 頭痛がします。 |
+| Visovi dusi ko be isa. | 出るときはドアに鍵をかけてください。 |
+
+## 町で
+
+| ikoki | 日本語 |
+|---|---|
+| Emo, dapo pa kahe gi ki? | すみません、本屋はどこですか？ |
+| Eda su kuhi pa xiva, la ope xe. | 信号機まで行って、右に曲がってください。 |
+| Eda epo pi xake pa bovi. | 横断歩道を渡ってください。 |
+| Dubudi gi yos dipi. | 駐車場は食料品店の後ろです。 |
+| Igli. Do disasa gi akiru. | ありがとうございます。あの超高層ビルはきれいですね。 |

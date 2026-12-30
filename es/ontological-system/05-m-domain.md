@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -88,7 +88,7 @@ Sentimiento y ritmo.
 | **E** |  |  | *megi* necesidad |  | *megu* náusea |
 | **I** | *miga* ambición | *mige* interés | *migi* voluntad |  |  |
 
-**Palabras más largas:** *magevi* apreciar, *magivi* desear, *magofi* homosexual, *epiboti* ayuno, *migivi* tener ganas de.
+**Palabras más largas:** *epiboti* ayuno, *magevi* apreciar, *magivi* desear, *magofi* homosexual, *magosi* imán, *migivi* tener ganas de.
 
 ## M-V: Poder y voluntad
 

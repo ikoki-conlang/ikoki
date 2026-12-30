@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conhecimento e matéria.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
 
-**Palavras maiores:** *kapuvi* requerer.
+**Palavras maiores:** *kapuvi* requerer, *kopisi* clipe de papel, *kopivi* embrulhar.
 
 ## K-T: Inteligência artificial
 
@@ -151,7 +151,7 @@ Conhecimento e vida.
 | **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
 | **U** |  | *kure* enigma | *kuri* mito | *kuro* truque |  |
 
-**Palavras maiores:** *karivi* justificar, *erikohi* incógnita.
+**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *kurovi* pregar uma peça, provocar brincando.
 
 ## K-S: Documentos e sentido
 
@@ -187,7 +187,7 @@ Conhecimento e fala.
 | **O** | *koha* língua, idioma | *kohe* frase | *kohi* mensagem |  | *kohu* nome |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* sinal | *kuho* palavra | *kuhu* letra |
 
-**Palavras maiores:** *kahedi* estante, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
+**Palavras maiores:** *kahedi* estante, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohisi* envelope, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
 
 ## K-N: Computador e rede
 

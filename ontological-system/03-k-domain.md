@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper |  |  |
 | **U** | *kupa* outline | *kupe* diagram | *kupi* chart | *kupo* map |  |
 
-**Longer words:** *kapuvi* to apply for.
+**Longer words:** *kapuvi* to apply for, *kopisi* paper clip, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -151,7 +151,7 @@ Knowledge and life.
 | **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
 | **U** |  | *kure* enigma | *kuri* myth | *kuro* trick |  |
 
-**Longer words:** *karivi* to justify, *erikohi* unknown.
+**Longer words:** *erikohi* unknown, *karivi* to justify, *kurovi* to tease, to prank.
 
 ## K-S: Documents and meaning
 
@@ -187,7 +187,7 @@ Knowledge and speech.
 | **O** | *koha* language | *kohe* sentence | *kohi* message |  | *kohu* name |
 | **U** | *kuha* alphabet | *kuhe* title | *kuhi* sign | *kuho* word | *kuhu* letter |
 
-**Longer words:** *kahedi* bookshelf, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *keheri* biography, *kehibi* historian, *kehivi* to tell, *kehuvi* to report, *kohivi* to send, *kohuvi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line, *kuhusu* syllable, *kuhuvi* to spell.
+**Longer words:** *kahedi* bookshelf, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehibi* historian, *kehivi* to tell, *kehuvi* to report, *kohisi* envelope, *kohivi* to send, *kohuvi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line, *kuhusu* syllable, *kuhuvi* to spell.
 
 ## K-N: Computer and network
 

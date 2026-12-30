@@ -111,3 +111,111 @@
 | Num kre bura. Da to gi ufu uno vuro. | Nobody is hurt. It was only a scare. |
 | Bam hari gi da: ne kehu gi hero. | My opinion is this: many news stories are rumors. |
 | Ha. Ogi hira, uta ahu. | Yes. Wait for proof, then believe. |
+
+## In the kitchen
+
+| Ikoki | English |
+|---|---|
+| Visi pa asu gi ki? | Where is the opener? |
+| Di gi pi irfadi, po visi pa bavu. | It is in the drawer, with the cutlery. |
+| Te avu prasasu po vineri. | I am going to make pancakes with peach. |
+| Vasusi pa da vaso hu asu. | The lid of this bottle does not open. |
+| Uku pronosi la profosi iri pi vaka? | Is there mustard and mayonnaise in the fridge? |
+| Iri pronosi, lo hu iri pronesi. | There is mustard, but there is no ketchup. |
+| Prosi emu propuri. | The soup needs parsley. |
+
+## Cleaning the house
+
+| Ikoki | English |
+|---|---|
+| Puzusi gi oxido. | The vacuum cleaner is broken. |
+| Le kro dasusi. | Then use the broom. |
+| Emu pifesi la pemusi. | I need a sponge and dish soap. |
+| Bazi da pi irtadi. | Throw this in the trash can. |
+| Te ponivi kahe. | I am going to stack the books. |
+| Ve ave, mu bosovi pi vasi. | Careful, do not trip on the box. |
+
+## At the hotel
+
+| Ikoki | English |
+|---|---|
+| Afimu tinu. Kre atrihi. | Good evening. I have a reservation. |
+| Bem kohu gi ke? | What is your name? |
+| Uku domo kre kena pe veli? | Does the room have a wireless network? |
+| Ha. Kenu gi pi kepi. | Yes. The password is on the card. |
+| Mi atrivi uno fe tinu. | I want to book one more night. |
+| Kopi pa domu to ita. | The toilet paper ran out. |
+
+## At the airport
+
+| Ikoki | English |
+|---|---|
+| Abom bevati gi ve ota. | Our flight is late. |
+| Osodi gi ki? | Where is customs? |
+| Uta asidi, xo. | After the reception, on the left. |
+| Izeti agi si tuna onu. | Boarding starts at nine. |
+| To udi vikesi pa kulo. | I lost the phone charger. |
+| Iri dapo ape ada. | There is a store near here. |
+
+## With the baby
+
+| Ikoki | English |
+|---|---|
+| Buta pri boye. | The baby is crying. |
+| Aifu bim butasi. | Change his diaper. |
+| Eti to aifu. Bi mi biyasi. | I already changed it. He wants the baby bottle. |
+| Bihosi to izu zes dasu. | The pacifier fell on the floor. |
+| Uku bi eti bosivi? | Does he crawl already? |
+| Ha, la uzita bi to akri ehehu. | Yes, and yesterday he gave a giggle. |
+
+## At the zoo
+
+| Ikoki | English |
+|---|---|
+| Bavi, basiri pri bavu prolora. | Look, the panda is eating bamboo. |
+| Pregori gi fe abivu efe basasari. | The leopard is faster than the rhinoceros. |
+| Ireri ire odixo tina. | The koala sleeps all day. |
+| Dureru bizi pi dure. | The otter swims in the river. |
+| Pregura gi agesu. | The gorilla is very strong. |
+| Vunari to asu bifisi. | The peacock opened its tail. |
+
+## At the amusement park
+
+| Ikoki | English |
+|---|---|
+| Uku kre umila pa izuzusa? | Are you afraid of the roller coaster? |
+| Gro, lo ba mi eda. | A little, but I want to go. |
+| Yapisi gi asixu. | The line is long. |
+| Pi tinu, iri pugihi. | At night there are fireworks. |
+| Pi ita pa tenu, abo to avu bavudi. | On the weekend we had a picnic. |
+
+## Buying clothes
+
+| Ikoki | English |
+|---|---|
+| Ba edi viba pa teli. | I am looking for a raincoat. |
+| Da gi ve vuno, la do gi sofi. | This one is striped, and that one is blue. |
+| Uku ba ma vumevi di? | Can I try it on? |
+| Vexe pa dare gi unima. | The sunglasses are expensive. |
+| Uku apli kepi pa nave? | Do you accept credit cards? |
+| Ha. Uku mi vi ba kopivi di? | Yes. Do you want me to wrap it? |
+
+## At the office
+
+| Ikoki | English |
+|---|---|
+| Visusi gi ki? | Where is the stapler? |
+| Di gi zes dosi pa iko pa be. | It is on your desk. |
+| Emu kohisi la kopisi. | I need an envelope and a paper clip. |
+| Kre eribo pa basa. | I have a headache. |
+| Visovi dusi ko be isa. | Lock the door when you leave. |
+
+## In the city
+
+| Ikoki | English |
+|---|---|
+| Emo, dapo pa kahe gi ki? | Excuse me, where is the bookstore? |
+| Eda su kuhi pa xiva, la ope xe. | Go to the traffic light and turn right. |
+| Eda epo pi xake pa bovi. | Cross at the crosswalk. |
+| Dubudi gi yos dipi. | The parking lot is behind the grocery store. |
+| Igli. Do disasa gi akiru. | Thank you. That skyscraper is beautiful. |

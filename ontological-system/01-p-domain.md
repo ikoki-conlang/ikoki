@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -72,7 +72,7 @@ Matter and person.
 | **A** | *paba* log | *pabe* beam | *pabi* wood | *pabo* rod | *pabu* twig |
 | **E** | *peba* wool | *pebe* cotton | *pebi* fiber |  | *pebu* silk |
 
-**Longer words:** *pabiru* termite.
+**Longer words:** *pabiru* termite, *pebudi* cocoon.
 
 ## P-M: Soft matter
 
@@ -82,7 +82,7 @@ Matter and feeling.
 |---|---|---|---|---|---|
 | **E** | *pema* plastic | *peme* rubber | *pemi* modeling clay | *pemo* gel | *pemu* foam |
 
-**Longer words:** *pemisi* gypsum.
+**Longer words:** *pemisi* gypsum, *pemusi* dish soap, detergent.
 
 ## P-G: Fire
 
@@ -92,7 +92,7 @@ Matter and rhythm.
 |---|---|---|---|---|---|
 | **U** | *puga* bonfire | *puge* flame | *pugi* fire | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pugiva* lava, *pugivi* to burn.
+**Longer words:** *pugesi* torch, *pugihi* fireworks, *pugiva* lava, *pugivi* to burn.
 
 ## P-V: Building material, glue and paint
 
@@ -103,7 +103,7 @@ Matter and making.
 | **A** | *pava* concrete | *pave* brick | *pavi* ceramic | *pavo* roof tile | *pavu* tile |
 | **E** | *peva* wax | *peve* resin | *pevi* glue | *pevo* paint | *pevu* varnish |
 
-**Longer words:** *pavisi* porcelain.
+**Longer words:** *pavisi* porcelain, *pevivi* to glue, to paste, *pevori* squid.
 
 ## P-S: Metals
 
@@ -113,7 +113,7 @@ Matter and form.
 |---|---|---|---|---|---|
 | **A** | *pasa* gold | *pase* silver | *pasi* metal | *paso* copper | *pasu* iron |
 
-**Longer words:** *pasidi* mine, *pasisi* metal alloy, *pasivi* to mine, *pasose* brass, *pasosi* bronze, *pasusi* steel, *pasuso* lead.
+**Longer words:** *pasidi* mine, *pasisi* metal alloy, *pasivi* to mine, *pasose* brass, *pasosi* bronze, *pasudi* railway track, *pasusi* steel, *pasuso* lead.
 
 ## P-F: Wetting and drying
 
@@ -122,6 +122,9 @@ Matter and comparison.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *pifa* to drench | *pife* to wet | *pifi* to dampen | *pifo* to dry | *pifu* to parch |
+
+**Longer words:** *pifesi* sponge.
+
 
 ## P-N: Pieces and heaps
 
@@ -132,7 +135,7 @@ Matter and quantity.
 | **A** | *pana* block | *pane* piece | *pani* fragment | *pano* crumb | *panu* dust |
 | **O** | *pona* big heap | *pone* heap | *poni* pile | *pono* small heap | *ponu* handful |
 
-**Longer words:** *panusi* cement.
+**Longer words:** *panusi* cement, *ponivi* to stack, to pile up, *ponuvi* to crumple.
 
 ## P-D: Stone and earth
 
@@ -155,7 +158,7 @@ Matter and links.
 | **E** | *pela* petroleum | *pele* diesel | *peli* oil | *pelo* kerosene | *pelu* gasoline |
 | **I** | *pila* gush | *pile* jet | *pili* water | *pilo* drop | *pilu* droplet |
 
-**Longer words:** *pilibi* plumber, *pilire* leak, *pilivi* to ripple.
+**Longer words:** *palidi* freezer, *pilibi* plumber, *pilire* leak, *pilivi* to ripple, *pilosi* funnel.
 
 ## P-X: Position in a contest
 
@@ -173,7 +176,7 @@ Matter and depth.
 |---|---|---|---|---|---|
 | **A** | *paya* diamond | *paye* pearl | *payi* crystal | *payo* ivory | *payu* marble |
 
-**Longer words:** *payiri* amber.
+**Longer words:** *payeri* oyster, *payiri* amber, *payuri* coral.
 
 ## P-Z: Air and smoke
 
@@ -183,7 +186,7 @@ Matter and height.
 |---|---|---|---|---|---|
 | **U** | *puza* smoke | *puze* steam | *puzi* air |  | *puzu* vacuum |
 
-**Longer words:** *puzadi* chimney, *puziva* to pant.
+**Longer words:** *puzadi* chimney, *puziva* to pant, *puzusi* vacuum cleaner.
 
 ## Opposites with P
 

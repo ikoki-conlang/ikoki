@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.048h_
 | **O** | *voka* アンテナ | *voke* ラジオ | *voki* テレビ | *voko* カメラ | *voku* マイク |
 | **U** | *vuka* プリンター | *vuke* モニター | *vuki* 周辺機器 | *vuko* スピーカー | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vikobi* 電気工事士、*vukavi* 印刷する。
+**もっと長い単語：** *vikesi* 充電器、*vikobi* 電気工事士、*vukavi* 印刷する。
 
 ## V-B：服の種類
 
@@ -129,7 +129,7 @@ _バージョン0.048h_
 | **O** | *vova* 溶接 | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手 |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
+**もっと長い単語：** *vaveri* ビーバー、*vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
 
 ## V-R：栽培・戦い・危険
 
@@ -157,7 +157,7 @@ _バージョン0.048h_
 | **O** | *vosa* どんぶり | *vose* 皿 | *vosi* カップ | *voso* コップ | *vosu* 受け皿 |
 | **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク |  |  |
 
-**もっと長い単語：** *vasuru* いわし、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*visodi* 錠、*visosi* キーホルダー、*visuvi* くぎを打つ、*vusasi* 刃、*vusesa* お玉。
+**もっと長い単語：** *vasesa* 樽、*vasosi* コルク栓、*vasura* マグロ、*vasuru* いわし、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*visodi* 錠、*visosi* キーホルダー、*visovi* 鍵をかける、*visuri* ハリネズミ、*visusi* ホッチキス、*visuvi* くぎを打つ、*vosiri* チューリップ、*vusasi* 刃、*vusesa* お玉。
 
 ## V-F：職務
 
@@ -192,9 +192,9 @@ _バージョン0.048h_
 | **E** | *vena* ファスナー | *vene* バックル | *veni* 留め具 | *veno* ボタン（服の） | *venu* ピン |
 | **I** | *vina* ジーンズ | *vine* ビロード | *vini* 布 | *vino* リネン（麻） | *vinu* ニット生地 |
 | **O** | *vona* 襟ぐり |  | *voni* 型紙 | *vono* ポケット | *vonu* すそ |
-| **U** | *vuna* 色鮮やかな |  | *vuni* 模様 | *vuno* しま模様 |  |
+| **U** | *vuna* 色鮮やかな | *vune* チェック柄 | *vuni* 模様 | *vuno* しま模様 | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanisa* ミシン、*vanisi* 針、*vanisu* 指ぬき、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunora* しまうま。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanisa* ミシン、*vanisi* 針、*vanisu* 指ぬき、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vineri* 桃、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunari* クジャク、*vunora* しまうま。
 
 ## V-D：旅行
 
@@ -208,7 +208,7 @@ _バージョン0.048h_
 | **O** | *voda* 船 | *vode* 潜水艦 | *vodi* 船舶 | *vodo* ボート | *vodu* カヌー |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線 | *vudo* 駅 | *vudu* 停留所 |
 
-**もっと長い単語：** *videdi* 車庫、*videva* モータースポーツ、*vidivi* 旅行する、*vodavi* 航海する、*vodosi* 帆。
+**もっと長い単語：** *videdi* 車庫、*videva* モータースポーツ、*vidivi* 旅行する、*vodavi* 航海する、*vodosi* 帆、*voduvi* こぐ。
 
 ## V-L：糸・宝石・かばん
 
@@ -221,7 +221,7 @@ _バージョン0.048h_
 | **I** | *vila* 首飾り | *vile* 腕輪 | *vili* 宝石 | *vilo* 指輪 | *vilu* イヤリング |
 | **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース |  |
 
-**もっと長い単語：** *valari* らば、*velasi* 鎖、*velava* 投げ縄で捕まえる、*velivi* 縫う、*vilasu* ペンダント。
+**もっと長い単語：** *valari* らば、*valeri* ペリカン、*velasi* 鎖、*velava* 投げ縄で捕まえる、*velivi* 縫う、*vilasu* ペンダント。
 
 ## V-X：衣装と織物
 
@@ -234,7 +234,7 @@ _バージョン0.048h_
 | **I** | *vixa* 物干し | *vixe* ハンガー | *vixi* 切り口 |  |  |
 | **U** | *vuxa* 織機 | *vuxe* 編み物 | *vuxi* 織物 | *vuxo* かぎ針編み |  |
 
-**もっと長い単語：** *vixavi* つるす、*vixesi* フック、*vuxevi* 編み物をする、*vuxivi* 織る。
+**もっと長い単語：** *vexari* アライグマ、*vixavi* つるす、*vixesi* フック、*vuxevi* 編み物をする、*vuxivi* 織る。
 
 ## V-Y：医療機器
 
@@ -253,6 +253,9 @@ _バージョン0.048h_
 |---|---|---|---|---|---|
 | **A** | *vaza* 宇宙船 | *vaze* ヘリコプター | *vazi* 航空機 | *vazo* パラシュート |  |
 | **E** | *veza* 救急車 | *veze* パトカー | *vezi* タクシー | *vezo* トラクター | *vezu* トレーラー |
+
+**もっと長い単語：** *vezahi* サイレン。
+
 
 ## Vのある反対語
 

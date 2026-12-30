@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.048h_
+_Versão 0.049a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Fazer e conhecimento.
 | **O** | *voka* antena | *voke* rádio | *voki* televisão | *voko* câmera | *voku* microfone |
 | **U** | *vuka* impressora | *vuke* monitor | *vuki* periférico | *vuko* caixa de som | *vuku* fone de ouvido |
 
-**Palavras maiores:** *vikobi* eletricista, *vukavi* imprimir.
+**Palavras maiores:** *vikesi* carregador, *vikobi* eletricista, *vukavi* imprimir.
 
 ## V-B: Roupas
 
@@ -129,7 +129,7 @@ Fazer e fazer.
 | **O** | *vova* solda | *vove* parafuso | *vovi* rosca | *vovo* porca de parafuso | *vovu* encaixe |
 | **U** | *vuva* prumo |  | *vuvi* esquadro |  | *vuvu* nível de bolha |
 
-**Palavras maiores:** *vavidi* galpão, *vavidu* caixa de ferramentas, *vovabi* soldador, *vovavi* soldar, *vovevi* parafusar, *vovuvi* encaixar.
+**Palavras maiores:** *vaveri* castor, *vavidi* galpão, *vavidu* caixa de ferramentas, *vovabi* soldador, *vovavi* soldar, *vovevi* parafusar, *vovuvi* encaixar.
 
 ## V-R: Lavoura, luta e perigo
 
@@ -157,7 +157,7 @@ Fazer e forma.
 | **O** | *vosa* tigela | *vose* prato | *vosi* xícara | *voso* copo | *vosu* pires |
 | **U** | *vusa* faca | *vuse* colher | *vusi* garfo |  |  |
 
-**Palavras maiores:** *vasuru* sardinha, *vesisa* escorredor, *vesise* peneira, *vesisi* utensílio de cozinha, *vesiso* coador, *visadi* casa de máquinas, *visodi* fechadura, *visosi* argola de chaves, chaveiro, *visuvi* pregar, *vusasi* lâmina, *vusesa* concha.
+**Palavras maiores:** *vasesa* barril, *vasosi* rolha, *vasura* atum, *vasuru* sardinha, *vasusi* tampa, *vesisa* escorredor, *vesise* peneira, *vesisi* utensílio de cozinha, *vesiso* coador, *visadi* casa de máquinas, *visodi* fechadura, *visosi* argola de chaves, chaveiro, *visovi* trancar, *visuri* ouriço, *visusi* grampeador, *visuvi* pregar, *vosiri* tulipa, *vusasi* lâmina, *vusesa* concha.
 
 ## V-F: Funções
 
@@ -192,9 +192,9 @@ Fazer e quantidade.
 | **E** | *vena* zíper | *vene* fivela | *veni* fecho | *veno* botão de roupa | *venu* alfinete |
 | **I** | *vina* jeans | *vine* veludo | *vini* tecido | *vino* linho | *vinu* malha |
 | **O** | *vona* decote |  | *voni* molde | *vono* bolso | *vonu* bainha |
-| **U** | *vuna* roupa colorida |  | *vuni* estampa | *vuno* listra |  |
+| **U** | *vuna* roupa colorida | *vune* estampa xadrez, tecido xadrez | *vuni* estampa | *vuno* listra | *vunu* estampa de bolinhas |
 
-**Palavras maiores:** *vanavi* bordar, *vanibi* costureira, *vanidu* ponto, de costura, *vanisa* máquina de costura, *vanisi* agulha, *vanisu* dedal, *vanovi* remendar, *venovi* abotoar, *vinibi* múmia, *vinida* acampamento, *vinide* barraca, *vinidi* cabideiro, *vinisa* terno, *viniso* feltro, *vinisu* retalho, *vinivi* vestir, *vunora* zebra.
+**Palavras maiores:** *vanavi* bordar, *vanibi* costureira, *vanidu* ponto, de costura, *vanisa* máquina de costura, *vanisi* agulha, *vanisu* dedal, *vanovi* remendar, *venovi* abotoar, *vineri* pêssego, *vinibi* múmia, *vinida* acampamento, *vinide* barraca, *vinidi* cabideiro, *vinisa* terno, *viniso* feltro, *vinisu* retalho, *vinivi* vestir, *vunari* pavão, *vunora* zebra.
 
 ## V-D: Viagem
 
@@ -208,7 +208,7 @@ Fazer e lugar.
 | **O** | *voda* navio | *vode* submarino | *vodi* embarcação | *vodo* barco | *vodu* canoa |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto | *vudo* estação, de trem | *vudu* parada |
 
-**Palavras maiores:** *videdi* garagem, *videva* automobilismo, *vidivi* viajar, *vodavi* navegar, *vodosi* vela de barco.
+**Palavras maiores:** *videdi* garagem, *videva* automobilismo, *vidivi* viajar, *vodavi* navegar, *vodosi* vela de barco, *voduvi* remar.
 
 ## V-L: Fios, joias e bolsas
 
@@ -221,7 +221,7 @@ Fazer e vínculos.
 | **I** | *vila* colar | *vile* pulseira | *vili* joia | *vilo* anel | *vilu* brinco |
 | **O** | *vola* mala | *vole* mochila | *voli* saco | *volo* estojo |  |
 
-**Palavras maiores:** *valari* mula, *velasi* corrente, de elos, *velava* laçar, *velivi* costurar, *vilasu* pingente.
+**Palavras maiores:** *valari* mula, *valeri* pelicano, *velasi* corrente, de elos, *velava* laçar, *velivi* costurar, *vilasu* pingente.
 
 ## V-X: Roupas e tecelagem
 
@@ -234,7 +234,7 @@ Fazer e lado.
 | **I** | *vixa* varal | *vixe* cabide | *vixi* corte |  |  |
 | **U** | *vuxa* tear | *vuxe* tricô | *vuxi* tecelagem | *vuxo* crochê |  |
 
-**Palavras maiores:** *vixavi* pendurar, *vixesi* gancho, *vuxevi* tricotar, *vuxivi* tecer.
+**Palavras maiores:** *vexari* guaxinim, *vixavi* pendurar, *vixesi* gancho, *vuxevi* tricotar, *vuxivi* tecer.
 
 ## V-Y: Equipamento de saúde
 
@@ -253,6 +253,9 @@ Fazer e altura.
 |---|---|---|---|---|---|
 | **A** | *vaza* nave espacial | *vaze* helicóptero | *vazi* aeronave | *vazo* paraquedas |  |
 | **E** | *veza* ambulância | *veze* viatura | *vezi* táxi | *vezo* trator | *vezu* reboque |
+
+**Palavras maiores:** *vezahi* sirene.
+
 
 ## Contrários com V
 

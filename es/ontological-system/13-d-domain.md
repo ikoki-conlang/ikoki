@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.048h_
+_Versión 0.049a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -48,7 +48,7 @@ Lugar y materia.
 |---|---|---|---|---|---|
 | **A** | *dapa* centro comercial | *dape* supermercado | *dapi* mercado | *dapo* tienda | *dapu* quiosco |
 | **E** | *depa* central eléctrica | *depe* fábrica | *depi* lugar de trabajo | *depo* taller |  |
-| **I** | *dipa* farmacia | *dipe* panadería |  | *dipo* pastelería, confitería | *dipu* carnicería |
+| **I** | *dipa* farmacia | *dipe* panadería | *dipi* almacén, tienda de comestibles | *dipo* pastelería, confitería | *dipu* carnicería |
 | **O** | *dopa* parrilla (restaurante) | *dope* pizzería | *dopi* restaurante | *dopo* cafetería | *dopu* bar |
 
 **Palabras más largas:** *dapisi* establecimiento, *dapusi* puesto de venta, *dipebi* panadero, *dipobi* pastelero, *dipubi* carnicero.
@@ -76,7 +76,7 @@ Lugar y persona.
 | **O** | *doba* parque |  |  | *dobo* plaza |  |
 | **U** | *duba* cuadra | *dube* terreno | *dubi* patio trasero | *dubo* esquina | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *dabuda* archipiélago, *dibidu* periferia, *dibudu* barrio marginal, villa miseria, *dubuvi* estacionar.
+**Palabras más largas:** *dabuda* archipiélago, *dibidu* periferia, *dibudu* barrio marginal, villa miseria, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -88,7 +88,7 @@ Lugar y sentimiento.
 | **E** | *dema* hotel | *deme* posada | *demi* alojamiento | *demo* refugio | *demu* choza |
 | **O** | *doma* salón |  | *domi* ambiente | *domo* cuarto | *domu* baño (cuarto de baño) |
 
-**Palabras más largas:** *damosi* condominio.
+**Palabras más largas:** *damosi* condominio, *domusi* inodoro, retrete.
 
 ## D-G: Lugares deportivos
 
@@ -119,7 +119,7 @@ Lugar y vida.
 | **I** | *dira* bosque | *dire* árbol | *diri* naturaleza | *diro* rama | *diru* hoja (de planta) |
 | **U** | *dura* mar | *dure* río | *duri* lago | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *darera* girasol, *dareri* hierba de San Juan, *dareru* manzanilla, *dirara* hombre lobo, *dirare* jaguar, *dirari* lobo, *direbi* druida, *direra* roble, *direri* orquídea, *dirihi* paisaje, *dirovi* podar, *diruri* helecho, *diruro* trébol, *diruru* oruga, *duraba* almirante, *durabu* pirata, *durahi* concha de mar, *durara* pulpo, *durare* langosta (de mar), *durari* medusa, *duraru* estrella de mar, *durava* marina, armada, *durera* hipopótamo, *dureri* carpincho, capibara.
+**Palabras más largas:** *darera* girasol, *dareri* hierba de San Juan, *dareru* manzanilla, *dirara* hombre lobo, *dirare* jaguar, *dirari* lobo, *diraru* coyote, *direbi* druida, *direra* roble, *direri* orquídea, *dirihi* paisaje, *dirovi* podar, *diruri* helecho, *diruro* trébol, *diruru* oruga, *duraba* almirante, *durabu* pirata, *durahi* concha de mar, *durara* pulpo, *durare* langosta (de mar), *durari* medusa, *duraru* estrella de mar, *durava* marina, armada, *durera* hipopótamo, *dureri* carpincho, capibara, *dureru* nutria.
 
 ## D-S: Partes de la casa
 
@@ -133,7 +133,7 @@ Lugar y forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* silla | *dosu* banqueta |
 | **U** | *dusa* pasillo | *duse* escalera | *dusi* puerta | *duso* ventana | *dusu* escalón |
 
-**Palabras más largas:** *dasasu* alero, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuse* alfombra, *dasusi* escoba, *dasuvi* barrer, *disibi* mayordomo, *disiri* gorrión, *disiru* caracol, *disisi* mueble, mobiliario, *dosasa* colchón, *dosase* sábana, *dosasi* manta, cobija, *dosasu* almohada, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón, *dusisa* portón, *dusisu* bisagra, *dusosa* vitral, *dusoso* claraboya.
+**Palabras más largas:** *dasasu* alero, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuse* alfombra, *dasusi* escoba, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disiri* gorrión, *disiru* caracol, *disisi* mueble, mobiliario, *dosasa* colchón, *dosase* sábana, *dosasi* manta, cobija, *dosasu* almohada, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón, *dusisa* portón, *dusisu* bisagra, *dusosa* vitral, *dusoso* claraboya.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 

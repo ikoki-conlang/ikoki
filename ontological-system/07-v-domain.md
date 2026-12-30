@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** | *voka* antenna | *voke* radio | *voki* television | *voko* camera | *voku* microphone |
 | **U** | *vuka* printer | *vuke* monitor | *vuki* peripheral | *vuko* speaker | *vuku* headphones |
 
-**Longer words:** *vikobi* electrician, *vukavi* to print.
+**Longer words:** *vikesi* charger, *vikobi* electrician, *vukavi* to print.
 
 ## V-B: Garments
 
@@ -129,7 +129,7 @@ Making and making.
 | **O** | *vova* weld | *vove* screw | *vovi* thread | *vovo* nut | *vovu* fitting |
 | **U** | *vuva* plumb line |  | *vuvi* square |  | *vuvu* spirit level |
 
-**Longer words:** *vavidi* shed, *vavidu* toolbox, *vovabi* welder, *vovavi* to weld, *vovevi* to screw, *vovuvi* to fit together.
+**Longer words:** *vaveri* beaver, *vavidi* shed, *vavidu* toolbox, *vovabi* welder, *vovavi* to weld, *vovevi* to screw, *vovuvi* to fit together.
 
 ## V-R: Farming, fighting and danger
 
@@ -157,7 +157,7 @@ Making and form.
 | **O** | *vosa* bowl | *vose* plate | *vosi* cup | *voso* glass | *vosu* saucer |
 | **U** | *vusa* knife | *vuse* spoon | *vusi* fork |  |  |
 
-**Longer words:** *vasuru* sardine, *vesisa* colander, *vesise* sieve, *vesisi* kitchen utensil, *vesiso* strainer, *visadi* engine room, *visodi* lock, *visosi* key ring, *visuvi* to nail, *vusasi* blade, *vusesa* ladle.
+**Longer words:** *vasesa* barrel, *vasosi* cork, *vasura* tuna, *vasuru* sardine, *vasusi* lid, *vesisa* colander, *vesise* sieve, *vesisi* kitchen utensil, *vesiso* strainer, *visadi* engine room, *visodi* lock, *visosi* key ring, *visovi* to lock, *visuri* hedgehog, *visusi* stapler, *visuvi* to nail, *vosiri* tulip, *vusasi* blade, *vusesa* ladle.
 
 ## V-F: Job roles
 
@@ -192,9 +192,9 @@ Making and quantity.
 | **E** | *vena* zipper | *vene* buckle | *veni* clasp | *veno* button | *venu* pin |
 | **I** | *vina* jeans | *vine* velvet | *vini* fabric | *vino* linen | *vinu* knit fabric |
 | **O** | *vona* neckline |  | *voni* pattern | *vono* pocket | *vonu* hem |
-| **U** | *vuna* colorful clothes |  | *vuni* print | *vuno* stripe |  |
+| **U** | *vuna* colorful clothes | *vune* plaid, checkered pattern | *vuni* print | *vuno* stripe | *vunu* polka dots |
 
-**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *vanisa* sewing machine, *vanisi* needle, *vanisu* thimble, *vanovi* to patch, *venovi* to button, *vinibi* mummy, *vinida* camp, *vinide* tent, *vinidi* clothes rack, *vinisa* suit, *viniso* felt, *vinisu* scrap of fabric, *vinivi* to dress, *vunora* zebra.
+**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *vanisa* sewing machine, *vanisi* needle, *vanisu* thimble, *vanovi* to patch, *venovi* to button, *vineri* peach, *vinibi* mummy, *vinida* camp, *vinide* tent, *vinidi* clothes rack, *vinisa* suit, *viniso* felt, *vinisu* scrap of fabric, *vinivi* to dress, *vunari* peacock, *vunora* zebra.
 
 ## V-D: Travel
 
@@ -208,7 +208,7 @@ Making and place.
 | **O** | *voda* ship | *vode* submarine | *vodi* vessel | *vodo* boat | *vodu* canoe |
 | **U** | *vuda* airport | *vude* port | *vudi* route | *vudo* station | *vudu* stop |
 
-**Longer words:** *videdi* garage, *videva* motor racing, *vidivi* to travel, *vodavi* to sail, *vodosi* sail.
+**Longer words:** *videdi* garage, *videva* motor racing, *vidivi* to travel, *vodavi* to sail, *vodosi* sail, *voduvi* to row.
 
 ## V-L: Threads, jewels and bags
 
@@ -221,7 +221,7 @@ Making and links.
 | **I** | *vila* necklace | *vile* bracelet | *vili* jewel | *vilo* ring | *vilu* earring |
 | **O** | *vola* suitcase | *vole* backpack | *voli* sack | *volo* case |  |
 
-**Longer words:** *valari* mule, *velasi* chain, *velava* to lasso, *velivi* to sew, *vilasu* pendant.
+**Longer words:** *valari* mule, *valeri* pelican, *velasi* chain, *velava* to lasso, *velivi* to sew, *vilasu* pendant.
 
 ## V-X: Garments and weaving
 
@@ -234,7 +234,7 @@ Making and side.
 | **I** | *vixa* clothesline | *vixe* coat hanger | *vixi* cut |  |  |
 | **U** | *vuxa* loom | *vuxe* knitting | *vuxi* weaving | *vuxo* crochet |  |
 
-**Longer words:** *vixavi* to hang, *vixesi* hook, *vuxevi* to knit, *vuxivi* to weave.
+**Longer words:** *vexari* raccoon, *vixavi* to hang, *vixesi* hook, *vuxevi* to knit, *vuxivi* to weave.
 
 ## V-Y: Health equipment
 
@@ -253,6 +253,9 @@ Making and height.
 |---|---|---|---|---|---|
 | **A** | *vaza* spaceship | *vaze* helicopter | *vazi* aircraft | *vazo* parachute |  |
 | **E** | *veza* ambulance | *veze* patrol car | *vezi* taxi | *vezo* tractor | *vezu* trailer |
+
+**Longer words:** *vezahi* siren.
+
 
 ## Opposites with V
 

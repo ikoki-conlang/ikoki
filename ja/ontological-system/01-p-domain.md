@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -72,7 +72,7 @@ _バージョン0.048h_
 | **A** | *paba* 丸太 | *pabe* 梁 | *pabi* 木材 | *pabo* 棒 | *pabu* 小枝 |
 | **E** | *peba* 羊毛 | *pebe* 綿 | *pebi* 繊維 |  | *pebu* 絹 |
 
-**もっと長い単語：** *pabiru* 白あり。
+**もっと長い単語：** *pabiru* 白あり、*pebudi* 繭。
 
 ## P-M：柔らかい物質
 
@@ -82,7 +82,7 @@ _バージョン0.048h_
 |---|---|---|---|---|---|
 | **E** | *pema* プラスチック | *peme* ゴム | *pemi* 工作用粘土 | *pemo* ジェル | *pemu* 泡 |
 
-**もっと長い単語：** *pemisi* 石こう。
+**もっと長い単語：** *pemisi* 石こう、*pemusi* 洗剤。
 
 ## P-G：火
 
@@ -92,7 +92,7 @@ _バージョン0.048h_
 |---|---|---|---|---|---|
 | **U** | *puga* たき火 | *puge* 炎 | *pugi* 火 | *pugo* 炭火 | *pugu* 火花 |
 
-**もっと長い単語：** *pugiva* 溶岩、*pugivi* 燃やす。
+**もっと長い単語：** *pugesi* 松明、たいまつ、*pugihi* 花火、*pugiva* 溶岩、*pugivi* 燃やす。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -103,7 +103,7 @@ _バージョン0.048h_
 | **A** | *pava* コンクリート | *pave* れんが | *pavi* 陶磁器 | *pavo* 瓦 | *pavu* タイル |
 | **E** | *peva* ろう | *peve* 樹脂 | *pevi* 接着剤 | *pevo* 絵の具 | *pevu* ニス |
 
-**もっと長い単語：** *pavisi* 磁器。
+**もっと長い単語：** *pavisi* 磁器、*pevivi* のりで貼る、*pevori* イカ。
 
 ## P-S：金属
 
@@ -113,7 +113,7 @@ _バージョン0.048h_
 |---|---|---|---|---|---|
 | **A** | *pasa* 金 | *pase* 銀 | *pasi* 金属 | *paso* 銅 | *pasu* 鉄 |
 
-**もっと長い単語：** *pasidi* 鉱山、*pasisi* 合金、*pasivi* 採掘する、*pasose* 真ちゅう、*pasosi* 青銅、*pasusi* 鋼鉄、*pasuso* 鉛。
+**もっと長い単語：** *pasidi* 鉱山、*pasisi* 合金、*pasivi* 採掘する、*pasose* 真ちゅう、*pasosi* 青銅、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛。
 
 ## P-F：ぬらす・乾かす
 
@@ -122,6 +122,9 @@ _バージョン0.048h_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *pifa* ずぶぬれにする | *pife* ぬらす | *pifi* 湿らせる | *pifo* 乾かす | *pifu* からからに乾かす |
+
+**もっと長い単語：** *pifesi* スポンジ。
+
 
 ## P-N：かけらと山
 
@@ -132,7 +135,7 @@ _バージョン0.048h_
 | **A** | *pana* かたまり（大きな） | *pane* 一つ | *pani* 破片 | *pano* パンくず | *panu* ほこり |
 | **O** | *pona* 大きな山（物の） | *pone* 山積み | *poni* 積み重ね | *pono* 小さな山（物の） | *ponu* ひとにぎり |
 
-**もっと長い単語：** *panusi* セメント。
+**もっと長い単語：** *panusi* セメント、*ponivi* 積み重ねる、*ponuvi* くしゃくしゃにする。
 
 ## P-D：石と土
 
@@ -155,7 +158,7 @@ _バージョン0.048h_
 | **E** | *pela* 石油 | *pele* ディーゼル油 | *peli* 油 | *pelo* 灯油 | *pelu* ガソリン |
 | **I** | *pila* 噴き出し | *pile* 噴流 | *pili* 水 | *pilo* しずく | *pilu* しぶき |
 
-**もっと長い単語：** *pilibi* 配管工、*pilire* 水漏れ、*pilivi* 波立つ。
+**もっと長い単語：** *palidi* 冷凍庫、*pilibi* 配管工、*pilire* 水漏れ、*pilivi* 波立つ、*pilosi* じょうご。
 
 ## P-X：勝負での位置
 
@@ -173,7 +176,7 @@ _バージョン0.048h_
 |---|---|---|---|---|---|
 | **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶 | *payo* 象牙 | *payu* 大理石 |
 
-**もっと長い単語：** *payiri* 琥珀。
+**もっと長い単語：** *payeri* 牡蠣、*payiri* 琥珀、*payuri* サンゴ。
 
 ## P-Z：空気と煙
 
@@ -183,7 +186,7 @@ _バージョン0.048h_
 |---|---|---|---|---|---|
 | **U** | *puza* 煙 | *puze* 蒸気 | *puzi* 空気 |  | *puzu* 真空 |
 
-**もっと長い単語：** *puzadi* 煙突、*puziva* 息を切らす。
+**もっと長い単語：** *puzadi* 煙突、*puziva* 息を切らす、*puzusi* 掃除機。
 
 ## Pのある反対語
 

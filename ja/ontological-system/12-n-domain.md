@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ _バージョン0.048h_
 | **O** |  | *nome* 勘定 | *nomi* 買い物 |  | *nomu* 客 |
 | **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手 |
 
-**もっと長い単語：** *namesi* 金庫、*namivi* 稼ぐ、*nimivu* 密輸、*numivi* 貸す。
+**もっと長い単語：** *namesi* 金庫、*namivi* 稼ぐ、*nemasi* レジスター、*nimivu* 密輸、*numivi* 貸す、*numodi* 料金所、レジ。
 
 ## N-G：信号と通信
 
@@ -121,7 +121,7 @@ _バージョン0.048h_
 | **I** |  | *nive* 豊富 | *nivi* 在庫 |  | *nivu* 無効 |
 | **O** | *nova* 遺産 | *nove* 寄付 | *novi* 所有地 | *novo* 貸し借り | *novu* 賃貸 |
 
-**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*novevi* 寄付する、*novuvi* 賃借りする。
+**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*novavi* 相続する、*novevi* 寄付する、*novuvi* 賃借りする。
 
 ## N-R：数どうしの関係
 
@@ -147,7 +147,7 @@ _バージョン0.048h_
 | **O** | *nosa* トン | *nose* キログラム | *nosi* 重さ | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 | *nuse* 一そろい | *nusi* グループ | *nuso* ペア | *nusu* 個人 |
 
-**もっと長い単語：** *nisesu* 巻き尺、*nosisi* ダンベル、*nosisu* おもり、*nosivi* 重さを量る、*nusobi* カップル。
+**もっと長い単語：** *nisesu* 巻き尺、*nosidi* はかり、*nosisi* ダンベル、*nosisu* おもり、*nosivi* 重さを量る、*nusobi* カップル。
 
 ## N-F：数学
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -108,7 +108,7 @@ _バージョン0.048h_
 | **O** | *goma* 観光 | *gome* 遠足 | *gomi* お出かけ | *gomo* 出かける（遊びに） | *gomu* 観光客 |
 | **U** | *guma* たこ（遊び） | *gume* 風船 | *gumi* おもちゃ | *gumo* 人形 | *gumu* こま |
 
-**もっと長い単語：** *gamivi* 楽しむ、*gemidi* ナイトクラブ、*gimihi* チェス。
+**もっと長い単語：** *gamida* 遊園地、*gamivi* 楽しむ、*gemidi* ナイトクラブ、*gimihi* チェス。
 
 ## G-G：楽器
 

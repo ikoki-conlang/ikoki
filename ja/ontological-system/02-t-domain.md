@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.048h_
+_バージョン0.049a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -80,6 +80,9 @@ _バージョン0.048h_
 | **A** |  |  |  | *tavo* 解決する |  |
 | **E** |  | *teve* 挑戦 |  | *tevo* 休戦 |  |
 | **I** | *tiva* 機会 | *tive* 変化 | *tivi* 状況 | *tivo* 障害 | *tivu* 危機 |
+
+**もっと長い単語：** *tivovi* 詰まらせる。
+
 
 ## T-R：自然のめぐり
 

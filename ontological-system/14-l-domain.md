@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.048h_
+_Version 0.049a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -192,6 +192,9 @@ Links and side.
 | **I** |  |  | *lixi* word that falls upon someone |  |  |
 | **O** | *loxa* to compete | *loxe* to contend | *loxi* to compete for a position | *loxo* to draw lots | *loxu* to bet |
 | **U** | *luxa* monopoly |  | *luxi* market competition |  |  |
+
+**Longer words:** *laxudi* casino.
+
 
 ## L-Y: Social media
 
