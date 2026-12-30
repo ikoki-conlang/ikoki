@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · Español · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versión 0.051a_
+_Versión 0.052a_
 
 ## La forma
 
@@ -201,27 +201,31 @@ Las filas son la primera vocal. Las columnas son la última.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *exi* volver de la derecha | *exo* ir de derecha a izquierda |  |
-| **I** |  | *ixe* ir a la derecha |  | *ixo* ir a la izquierda |  |
-| **O** |  | *oxe* ir de izquierda a derecha | *oxi* volver de la izquierda |  |  |
-| **U** |  |  |  |  | *uxu* excepto |
+| **A** | *axa* quedarse en la extrema derecha | *axe* ir de la extrema derecha a la derecha | *axi* ir de la extrema derecha al centro | *axo* ir de la extrema derecha a la izquierda | *axu* ir de la extrema derecha a la extrema izquierda |
+| **E** | *exa* ir de la derecha a la extrema derecha | *exe* quedarse a la derecha | *exi* volver de la derecha | *exo* ir de derecha a izquierda | *exu* ir de la derecha a la extrema izquierda |
+| **I** | *ixa* ir del centro a la extrema derecha | *ixe* ir a la derecha | *ixi* quedarse en el centro (de lado a lado) | *ixo* ir a la izquierda | *ixu* ir del centro a la extrema izquierda |
+| **O** | *oxa* ir de la izquierda a la extrema derecha | *oxe* ir de izquierda a derecha | *oxi* volver de la izquierda | *oxo* quedarse a la izquierda | *oxu* ir de la izquierda a la extrema izquierda |
+| **U** | *uxa* ir de la extrema izquierda a la extrema derecha | *uxe* ir de la extrema izquierda a la derecha | *uxi* ir de la extrema izquierda al centro | *uxo* ir de la extrema izquierda a la izquierda | *uxu* quedarse en la extrema izquierda |
 
 ### Y, profundidad
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* sentir |  |  |  |  |
-| **E** |  |  | *eyi* volver |  |  |
-| **I** |  | *iye* seguir adelante |  | *iyo* ir hacia atrás |  |
-| **O** |  |  | *oyi* volver de atrás |  |  |
+| **A** | *aya* quedarse en el extremo de adelante | *aye* retroceder del extremo de adelante hacia adelante | *ayi* retroceder del extremo de adelante al centro | *ayo* retroceder del extremo de adelante hacia atrás | *ayu* retroceder del extremo de adelante al extremo de atrás |
+| **E** | *eya* avanzar de adelante al extremo de adelante | *eye* quedarse adelante | *eyi* volver | *eyo* retroceder de adelante hacia atrás | *eyu* retroceder de adelante al extremo de atrás |
+| **I** | *iya* avanzar del centro al extremo de adelante | *iye* seguir adelante | *iyi* quedarse en el centro (entre adelante y atrás) | *iyo* ir hacia atrás | *iyu* retroceder del centro al extremo de atrás |
+| **O** | *oya* avanzar de atrás al extremo de adelante | *oye* avanzar de atrás hacia adelante | *oyi* volver de atrás | *oyo* quedarse atrás | *oyu* retroceder de atrás al extremo de atrás |
+| **U** | *uya* avanzar del extremo de atrás al extremo de adelante | *uye* avanzar del extremo de atrás hacia adelante | *uyi* avanzar del extremo de atrás al centro | *uyo* avanzar del extremo de atrás hacia atrás | *uyu* quedarse en el extremo de atrás |
 
 ### Z, altura
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *ezi* volver de arriba |  |  |
-| **I** |  | *ize* subir |  | *izo* bajar | *izu* caer |
-| **O** |  |  | *ozi* volver de abajo |  |  |
+| **A** | *aza* quedarse en lo más alto | *aze* bajar de lo más alto hasta arriba | *azi* bajar de lo más alto al medio | *azo* bajar de lo más alto hasta abajo | *azu* bajar de lo más alto al fondo |
+| **E** | *eza* subir de arriba a lo más alto | *eze* quedarse arriba | *ezi* volver de arriba | *ezo* bajar de arriba hasta abajo | *ezu* bajar de arriba al fondo |
+| **I** | *iza* subir del medio a lo más alto | *ize* subir | *izi* equilibrio | *izo* bajar | *izu* caer |
+| **O** | *oza* subir de abajo a lo más alto | *oze* subir de abajo hasta arriba | *ozi* volver de abajo | *ozo* quedarse abajo | *ozu* bajar de abajo al fondo |
+| **U** | *uza* subir del fondo a lo más alto | *uze* subir del fondo hasta arriba | *uzi* subir del fondo al medio | *uzo* subir del fondo hasta abajo | *uzu* quedarse en el fondo |
 
 ## Acciones en pareja
 
@@ -291,7 +295,7 @@ Cada pareja de consonantes tiene su espejo: KR y RK, PL y LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *abri* acariciar |  |  |
+| **A** | *abra* sentir |  | *abri* acariciar |  |  |
 | **E** |  |  | *ebri* sonar |  |  |
 | **I** |  |  | *ibri* mostrar |  |  |
 | **O** |  |  | *obri* perfumar |  |  |
@@ -377,7 +381,7 @@ Cada pareja de consonantes tiene su espejo: KR y RK, PL y LP.
 | **E** |  |  | *efri* apretar |  |  |
 | **I** |  |  | *ifri* atrapar |  |  |
 | **O** |  |  | *ofri* atar, amarrar |  |  |
-| **U** |  |  | *ufri* tocar |  |  |
+| **U** |  |  | *ufri* tocar |  | *ufru* excepto |
 
 ### DR
 

@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.052a (diciembre de 2026)
+
+El sistema axial está de vuelta, entero: una sola palabra cuenta un camino en el espacio.
+
+- **Los 25 caminos de cada eje,** lado (X), profundidad (Y) y altura (Z). La primera vocal es de dónde sale, la segunda es adónde llega: *axu*, de la extrema derecha a la extrema izquierda. Leída al revés, *uxa* es el camino de vuelta. De las 75 palabras, 54 son nuevas.
+- **Quince palabras para de dónde viene la cosa:** *ex* de la derecha, *oy* de atrás, *ez* de arriba. Son la posición leída al revés: *xe*, *ex*. *Ez dosi* es de encima de la mesa.
+- **Cualquier punto del espacio en una palabra,** con los tres ejes juntos: *xiyizi* centro absoluto, *xayaza* el rincón de la derecha, de adelante y de arriba.
+- **Cinco palabras dejaron los lugares de los ejes:** sentir ahora es *abra* (era *aya*), excepto es *ufru* (*uxu*), nirvana es *aziza* (*aza*), zen es *eyiye* (*eze*) y yin-yang es *azuza* (*iyi*). Las tres últimas nacen de los propios ejes.
+- El traductor lee y escribe el sistema entero, en las cuatro lenguas, y el diccionario ahora tiene 8488 entradas.
+
 ## 0.051a (diciembre de 2026)
 
 La tercera ronda de palabras por tema.

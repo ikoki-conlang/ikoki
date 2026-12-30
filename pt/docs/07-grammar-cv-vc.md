@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · Português · [Español](../../es/docs/07-grammar-cv-vc.md) · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versão 0.051a_
+_Versão 0.052a_
 
 Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma vogal. Cada família é uma escala de A a U. Para as frases, veja [o sistema gramatical](06-grammar-system.md).
 
@@ -164,17 +164,29 @@ Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma 
 |---|---|---|---|---|
 | extrema direita | direita | centro | esquerda | extrema esquerda |
 
+| *ax* | *ex* | *ix* | *ox* | *ux* |
+|---|---|---|---|---|
+| vindo da extrema direita | vindo da direita | vindo do centro (de lado a lado) | vindo da esquerda | vindo da extrema esquerda |
+
 ### Y, profundidade
 
 | *ya* | *ye* | *yi* | *yo* | *yu* |
 |---|---|---|---|---|
 | bem à frente | à frente | centro, na profundidade | atrás | bem atrás |
 
+| *ay* | *ey* | *iy* | *oy* | *uy* |
+|---|---|---|---|---|
+| vindo da extrema frente | vindo da frente | vindo do centro (na profundidade) | vindo de trás | vindo do extremo de trás |
+
 ### Z, altura
 
 | *za* | *ze* | *zi* | *zo* | *zu* |
 |---|---|---|---|---|
 | bem em cima | em cima | no meio, na altura | embaixo | bem embaixo |
+
+| *az* | *ez* | *iz* | *oz* | *uz* |
+|---|---|---|---|---|
+| vindo do topo | vindo de cima | vindo do meio (na altura) | vindo de baixo | vindo do fundo |
 
 ## Palavras com final: -M e -S
 
@@ -216,4 +228,4 @@ O dono vem antes da coisa e das qualidades dela, e depois do número: *uni bam b
 | *nus* | nada, nenhuma coisa |
 | *nas* | tudo, todas as coisas |
 
-A lista é fechada. Só *-m* e *-s* fecham uma palavra, e só na gramática. Isso ajuda a ouvir onde uma palavra para e a outra começa.
+A lista é fechada. Só *-m* e *-s* fecham uma palavra, e só na gramática. Fora elas, terminam em consoante as quinze palavras dos eixos, como *ex*, vindo da direita. Isso ajuda a ouvir onde uma palavra para e a outra começa.

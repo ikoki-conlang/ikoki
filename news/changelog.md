@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.052a (December 2026)
+
+The axial system is back, whole: one word tells a whole path in space.
+
+- **All 25 paths on each axis,** side (X), depth (Y) and height (Z). The first vowel is where it starts, the second is where it arrives: *axu*, from the far right to the far left. Read backwards, *uxa* is the way back. Of the 75 words, 54 are new.
+- **Fifteen words for where a thing comes from:** *ex* from the right, *oy* from the back, *ez* from above. They are the position read backwards: *xe*, *ex*. *Ez dosi* is off the table.
+- **Any point in space in one word,** three axes together: *xiyizi* absolute center, *xayaza* the right, front, top corner.
+- **Five words left the places of the axes:** to feel is now *abra* (it was *aya*), except is *ufru* (*uxu*), nirvana is *aziza* (*aza*), zen is *eyiye* (*eze*) and yin-yang is *azuza* (*iyi*). The last three are born from the axes themselves.
+- The translator reads and writes the whole system, in the four languages, and the dictionary now has 8,488 entries.
+
 ## 0.051a (December 2026)
 
 A third round of words by subject.

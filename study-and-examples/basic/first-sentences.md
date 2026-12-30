@@ -109,7 +109,7 @@ Cover the English column and read. Every sentence uses common words.
 | Da gi ahiru. | This is true. |
 | Kre ahizu. | I am certain. |
 | Kre alimu. | I have courage. |
-| Ba aya erimo. | I feel longing. |
+| Ba abra erimo. | I feel longing. |
 | Kre mera. | I have hope. |
 | Bi gi abinu. | She is generous. |
 | Bi gi umiga. | He is lazy. |

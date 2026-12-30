@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.052a (dezembro de 2026)
+
+O sistema axial está de volta, inteiro: uma palavra só conta um caminho no espaço.
+
+- **Os 25 caminhos de cada eixo,** lado (X), profundidade (Y) e altura (Z). A primeira vogal é de onde sai, a segunda é aonde chega: *axu*, da extrema direita à extrema esquerda. Lida ao contrário, *uxa* é o caminho de volta. Das 75 palavras, 54 são novas.
+- **Quinze palavras para de onde a coisa vem:** *ex* da direita, *oy* de trás, *ez* de cima. São a posição lida ao contrário: *xe*, *ex*. *Ez dosi* é de cima da mesa.
+- **Qualquer ponto do espaço numa palavra,** com os três eixos juntos: *xiyizi* centro absoluto, *xayaza* o canto da direita, da frente e do alto.
+- **Cinco palavras saíram das vagas dos eixos:** sentir agora é *abra* (era *aya*), exceto é *ufru* (*uxu*), nirvana é *aziza* (*aza*), zen é *eyiye* (*eze*) e yin-yang é *azuza* (*iyi*). As três últimas nascem dos próprios eixos.
+- O tradutor lê e escreve o sistema inteiro, nas quatro línguas, e o dicionário agora tem 8.488 entradas.
+
 ## 0.051a (dezembro de 2026)
 
 A terceira rodada de palavras por assunto.

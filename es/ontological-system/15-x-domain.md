@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · Español · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versión 0.051a_
+_Versión 0.052a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -14,14 +14,19 @@ _Versión 0.051a_
 |---|---|---|---|---|
 | extrema derecha | derecha | centro | izquierda | extrema izquierda |
 
+| *ax* | *ex* | *ix* | *ox* | *ux* |
+|---|---|---|---|---|
+| desde la extrema derecha | desde la derecha | desde el centro (de lado a lado) | desde la izquierda | desde la extrema izquierda |
+
 ## Acciones y relaciones
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *exi* volver de la derecha | *exo* ir de derecha a izquierda |  |
-| **I** |  | *ixe* ir a la derecha |  | *ixo* ir a la izquierda |  |
-| **O** |  | *oxe* ir de izquierda a derecha | *oxi* volver de la izquierda |  |  |
-| **U** |  |  |  |  | *uxu* excepto |
+| **A** | *axa* quedarse en la extrema derecha | *axe* ir de la extrema derecha a la derecha | *axi* ir de la extrema derecha al centro | *axo* ir de la extrema derecha a la izquierda | *axu* ir de la extrema derecha a la extrema izquierda |
+| **E** | *exa* ir de la derecha a la extrema derecha | *exe* quedarse a la derecha | *exi* volver de la derecha | *exo* ir de derecha a izquierda | *exu* ir de la derecha a la extrema izquierda |
+| **I** | *ixa* ir del centro a la extrema derecha | *ixe* ir a la derecha | *ixi* quedarse en el centro (de lado a lado) | *ixo* ir a la izquierda | *ixu* ir del centro a la extrema izquierda |
+| **O** | *oxa* ir de la izquierda a la extrema derecha | *oxe* ir de izquierda a derecha | *oxi* volver de la izquierda | *oxo* quedarse a la izquierda | *oxu* ir de la izquierda a la extrema izquierda |
+| **U** | *uxa* ir de la extrema izquierda a la extrema derecha | *uxe* ir de la extrema izquierda a la derecha | *uxi* ir de la extrema izquierda al centro | *uxo* ir de la extrema izquierda a la izquierda | *uxu* quedarse en la extrema izquierda |
 
 ## Verbos abstractos
 

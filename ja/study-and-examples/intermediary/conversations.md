@@ -38,7 +38,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Afimu tine. Be aya ke? | おはようございます。どうしましたか？ |
+| Afimu tine. Be abra ke? | おはようございます。どうしましたか？ |
 | Bam basa eribovi, la ba kre boro. | 頭が痛くて、熱があります。 |
 | Sa ko? | いつからですか？ |
 | Sa uni tina. Pi tinu, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 |
@@ -435,3 +435,14 @@
 | Ufu kepi lu kopi pa napi. | カードか払込票だけです。 |
 | Vali to adi tizi. | 今日、小包が届きました。 |
 | Bri kano pa sisi pi kasu pa nemi. | 領収証のバーコードを見てください。 |
+
+## エレベーターで
+
+| ikoki | 日本語 |
+|---|---|
+| Izesi uza. | エレベーターは底から最上部へ上がります。 |
+| Preki ade ez. | 音は上から来ます。 |
+| Pradi axu pi dari. | 鳥は空で右端から左端へ動きます。 |
+| Prido to izo ez dosi. | 猫はテーブルの上から下りました。 |
+| Gibi to ade oy. | ボールは後ろから来ました。 |
+| Ba oxo. | 私は左にとどまります。 |

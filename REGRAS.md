@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.051a. Domínio público (CC0).
+Versão 0.052a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 
@@ -98,7 +98,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - NENHUMA PALAVRA COMEÇA COM R. Dito sozinho, depois do silêncio, o R leve some. Por isso a fileira R, a da vida, leva um P de apoio na frente, o mesmo de *pra*, *pre*, *pri*, *pro* e *pru*: *prase* pão, *prido* gato, *pruse* café, *preli* flor. O P ali é só som, não traz sentido: quem manda no assunto continua sendo o R, e a palavra continua com duas sílabas. Nas listas, a família se chama pelo sentido: R-S são as refeições. Os sons são os do português em prato e preto.
 - S é sempre o de sapo, G sempre o de gato, X é o de xale, Y é o de já.
 - Uma ou outra palavra vai lembrar gíria de algum idioma. Faz parte, e não é motivo para trocar.
-- Toda palavra do léxico termina em vogal. Terminam em consoante só os sufixos *-m* e *-s* da gramática, uma lista fechada (ver OS SUFIXOS -M E -S), e os sons imitados (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*).
+- Toda palavra do léxico termina em vogal. Terminam em consoante só os sufixos *-m* e *-s* da gramática, uma lista fechada (ver OS SUFIXOS -M E -S), as quinze palavras dos eixos que dizem de onde a coisa vem (*ax*, *ey*, *oz*) e os sons imitados (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*).
 - Palavra de duas sílabas ou mais tem um som forte. CVCV: a primeira sílaba. VCV, VCCV e AI-/-IA: o primeiro som. Três sílabas: a do meio.
 - Partícula não tem acento. Por isso *bi gi* (ele é) não se confunde com *BIri* (vida), nem *pa di* (da coisa) com *PAdi* (pedra).
 - A pausa entre as palavras é obrigatória. A língua já nasce comprimida: a palavra é curta, e cada som conta. Na fala do português, as palavras se grudam e nada se perde; aqui, *bi iri* dito de uma vez vira *biri*, vida. Fale palavra por palavra, com uma pausa pequena, sem juntar a vogal do fim com a do começo da próxima.
@@ -158,7 +158,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - A..A é tornar assim, com as consoantes da qualidade: *amiru* feliz, *amira* deixar feliz; *urima* triste, *arima* deixar triste. A vogal do meio é o grau: *amera* alegrar muito. A palavra curta continua: *agli* alegrar, *aise* limpar. *Ilo* + qualidade também continua certo.
 - E..E é o que se sente por algo: *egile* gostar, *elige* não gostar, *egibe* preocupar-se, *ebige* tranquilizar-se. *gle*, *gla* e *glu* continuam sendo as mais usadas; com grau, *egele* é o mesmo que *gre gle*.
 - Palavra de consoante dobrada não entra em A..A nem em E..E, porque ao contrário seria ela mesma.
-- Sentir é *aya*: Y é a profundidade, e o A dos dois lados é ela por inteiro. Não tem oposto, porque lida ao contrário é ela mesma.
+- Sentir é *abra*: BR são os sentidos, e o A dos dois lados é sentir por inteiro. Não tem oposto, porque lida ao contrário é ela mesma.
 
 ### Verbos abstratos: ai- e -ia
 
@@ -206,6 +206,13 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Eixo + N é a medida: *zani* altura, *xani* largura, *yani* profundidade. Comprimento, *nese*, e tamanho, *nesi*, continuam em N-S, porque não dependem de um eixo.
 - O teste do assunto: se se fala da direção, a palavra começa pelo eixo: *zasi*, *zani*. Se se fala do lugar, começa por D: *dala* topo, *dali* meio, *dalo* base, *dola* frente, *doli* lado, *dolu* verso. Se se fala do movimento, o eixo fica no meio, entre as vogais: *ize* subir, *izo* descer, *ixe* ir para a direita, *iye* ir em frente.
 - O que mistura dois eixos leva as duas consoantes: *xazi* inclinado, lado e altura; *xeye* diagonal, lado e profundidade. A rampa é *xazidi*.
+- O SISTEMA AXIAL. X, Y e Z entre vogais, antes delas ou depois delas são só espaço. Nenhuma outra palavra ocupa essas vagas.
+- Consoante e vogal, onde está: *xa* na extrema direita. Vogal e consoante, de onde vem: *ax* vindo da extrema direita. As duas juntas, o caminho inteiro: *axu* da extrema direita à extrema esquerda.
+- Lida ao contrário, é o caminho de volta: *axu*, *uxa*. Com vogais iguais, a coisa fica no lugar: *oxo* ficar à esquerda, *izi* ficar no meio, que é também o equilíbrio.
+- Três eixos numa palavra dão um ponto no espaço, na ordem lado, profundidade, altura: *xiyizi* centro absoluto, *xayaza* o canto da direita, da frente e do alto. Não vão para o dicionário, porque se leem pelas partes.
+- Movimento em mais de um eixo: uma palavra para cada um, na mesma ordem: *axu uya uza*.
+- *Ez dosi*, de cima da mesa: antes de uma coisa, diz de que parte dela.
+- Três palíndromos nascem dos eixos: *azuza* yin-yang, descer e subir de volta; *aziza* nirvana, do topo ao centro e do centro ao topo; *eyiye* zen, voltar ao centro e seguir em frente.
 
 ### Para criar uma palavra nova
 
@@ -213,7 +220,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Ao criar palavra: primeiro a natureza, depois o grau. Se não há fileira da mesma natureza, a palavra nasce de uma raiz com final: *dasuse* tapete, objeto do chão; *kahedi* estante, lugar de livro; *irkosi* armário, objeto de guardar.
 - A família inteira, as duas consoantes, também é uma coisa só: B-S é o corpo por fora; B-F é o rosto; X-D é o tabuleiro de xadrez.
 - Toda família responde à pergunta: isto é parte de quê? Rosto e pescoço, higiene, refeição, gramática. Se um grupo não é parte do mesmo algo, vai para outra família.
-- Vez, *tihi*, não é medida de tempo: conta quantas coisas aconteceram. Fica com ocasião, circunstância e acaso, em T-H. Palavra que só liga ou pretira, como *uxu*, exceto, é gramática e fica nas palavras curtas, fora das fileiras.
+- Vez, *tihi*, não é medida de tempo: conta quantas coisas aconteceram. Fica com ocasião, circunstância e acaso, em T-H. Palavra que só liga ou pretira, como *ufru*, exceto, é gramática e fica nas palavras curtas, fora das fileiras.
 - A primeira vogal escolhe a fileira. Ela só tem grau quando as cinco fileiras da família são a mesma coisa em graus, como o clima, do quente ao frio. A última vogal mede sempre.
 - O nome geral fica no I, ou o caso mais típico: *pradi* pássaro, *prudi* peixe, *pasi* metal, *prefi* carne.
 - Os quatro elementos ficam todos no centro da fileira deles: *pugi* fogo, *puzi* ar, *pili* água, *pedi* terra.

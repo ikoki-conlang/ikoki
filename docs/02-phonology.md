@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.051a_
+_Version 0.052a_
 
 ## Overview
 
@@ -74,6 +74,7 @@ Between two vowels the mirror also appears: *irka*, to receive, is *akri*, to gi
 |---|---|---|
 | CV | the most common grammar words | *ba*, I |
 | CCV | the next most common | *kre*, to have |
+| VC | where a thing comes from, on the three axes | *ex*, from the right |
 | CVC | grammar words with the ending *-m* or *-s* | *bam*, my |
 | VCV | actions and relations | *asu*, to open |
 | VCCV | paired actions | *akri*, to give |
@@ -85,7 +86,7 @@ Between two vowels the mirror also appears: *irka*, to receive, is *akri*, to gi
 ### What never happens
 
 - **No word starts with R.** After a silence, a light tap disappears. The R family takes a silent helper P: *prase*, bread, belongs to R, life. That P carries no meaning.
-- **No word of the dictionary ends in a consonant**, except the grammar words with *-m* and *-s* and the imitated sounds, such as *tik* and *krak*.
+- **No word of the dictionary ends in a consonant**, except the grammar words with *-m* and *-s*, the fifteen axis words, such as *ex* and *oz*, and the imitated sounds, such as *tik* and *krak*.
 - **No two vowels meet**, except in the abstract verbs, which open with *ai-* or close with *-ia*.
 
 ## Pronunciation guide

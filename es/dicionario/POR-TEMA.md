@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-8413 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
+8488 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -346,12 +346,12 @@
 | uso | separar, cortar |
 | usosu | rasuradora, hoja de afeitar |
 | usu | borde, orilla |
+| ufru | excepto |
 
 ## Acción y relación, lado
 
 | Palabra | Español |
 |---|---|
-| uxu | excepto |
 
 ## Acción y relación, lugar
 
@@ -4225,6 +4225,7 @@
 | zase | ascendente, que sube |
 | zasi | vertical |
 | zaso | descendente, que baja |
+| xiyizi | centro absoluto |
 
 ## El ser
 
@@ -4480,6 +4481,7 @@
 | obri | perfumar |
 | ubri | endulzar, dulce (sabor) |
 | ubriri | canela |
+| abra | sentir |
 
 ## Enfermedades
 
@@ -6678,6 +6680,65 @@
 | oxi | volver de la izquierda |
 | oyi | volver de atrás |
 | ozi | volver de abajo |
+| axa | quedarse en la extrema derecha |
+| axe | ir de la extrema derecha a la derecha |
+| axi | ir de la extrema derecha al centro |
+| axo | ir de la extrema derecha a la izquierda |
+| axu | ir de la extrema derecha a la extrema izquierda |
+| exa | ir de la derecha a la extrema derecha |
+| exe | quedarse a la derecha |
+| exu | ir de la derecha a la extrema izquierda |
+| ixa | ir del centro a la extrema derecha |
+| ixi | quedarse en el centro (de lado a lado) |
+| ixu | ir del centro a la extrema izquierda |
+| oxa | ir de la izquierda a la extrema derecha |
+| oxo | quedarse a la izquierda |
+| oxu | ir de la izquierda a la extrema izquierda |
+| uxa | ir de la extrema izquierda a la extrema derecha |
+| uxe | ir de la extrema izquierda a la derecha |
+| uxi | ir de la extrema izquierda al centro |
+| uxo | ir de la extrema izquierda a la izquierda |
+| uxu | quedarse en la extrema izquierda |
+| aya | quedarse en el extremo de adelante |
+| aye | retroceder del extremo de adelante hacia adelante |
+| ayi | retroceder del extremo de adelante al centro |
+| ayo | retroceder del extremo de adelante hacia atrás |
+| ayu | retroceder del extremo de adelante al extremo de atrás |
+| eya | avanzar de adelante al extremo de adelante |
+| eye | quedarse adelante |
+| eyo | retroceder de adelante hacia atrás |
+| eyu | retroceder de adelante al extremo de atrás |
+| iya | avanzar del centro al extremo de adelante |
+| iyi | quedarse en el centro (entre adelante y atrás) |
+| iyu | retroceder del centro al extremo de atrás |
+| oya | avanzar de atrás al extremo de adelante |
+| oye | avanzar de atrás hacia adelante |
+| oyo | quedarse atrás |
+| oyu | retroceder de atrás al extremo de atrás |
+| uya | avanzar del extremo de atrás al extremo de adelante |
+| uye | avanzar del extremo de atrás hacia adelante |
+| uyi | avanzar del extremo de atrás al centro |
+| uyo | avanzar del extremo de atrás hacia atrás |
+| uyu | quedarse en el extremo de atrás |
+| aza | quedarse en lo más alto |
+| aze | bajar de lo más alto hasta arriba |
+| azi | bajar de lo más alto al medio |
+| azo | bajar de lo más alto hasta abajo |
+| azu | bajar de lo más alto al fondo |
+| eza | subir de arriba a lo más alto |
+| eze | quedarse arriba |
+| ezo | bajar de arriba hasta abajo |
+| ezu | bajar de arriba al fondo |
+| iza | subir del medio a lo más alto |
+| oza | subir de abajo a lo más alto |
+| oze | subir de abajo hasta arriba |
+| ozo | quedarse abajo |
+| ozu | bajar de abajo al fondo |
+| uza | subir del fondo a lo más alto |
+| uze | subir del fondo hasta arriba |
+| uzi | subir del fondo al medio |
+| uzo | subir del fondo hasta abajo |
+| uzu | quedarse en el fondo |
 
 ## Movimiento de los astros
 
@@ -7380,6 +7441,11 @@
 | zi | en el medio (en altura) |
 | zo | abajo, bajo |
 | zu | muy abajo, fondo, sonido grave |
+| az | desde lo más alto |
+| ez | desde arriba |
+| iz | desde el medio (en altura) |
+| oz | desde abajo |
+| uz | desde el fondo |
 
 ## Partícula, cantidad
 
@@ -7462,6 +7528,11 @@
 | xi | centro |
 | xo | izquierda, a la izquierda |
 | xu | extrema izquierda |
+| ax | desde la extrema derecha |
+| ex | desde la derecha |
+| ix | desde el centro (de lado a lado) |
+| ox | desde la izquierda |
+| ux | desde la extrema izquierda |
 
 ## Partícula, lugar
 
@@ -7512,6 +7583,11 @@
 | yi | centro (en la profundidad) |
 | yo | atrás, detrás |
 | yu | muy atrás |
+| ay | desde el extremo de adelante |
+| ey | desde adelante |
+| iy | desde el centro (en la profundidad) |
+| oy | desde atrás |
+| uy | desde el extremo de atrás |
 
 ## Partícula, relación
 
@@ -8482,7 +8558,6 @@
 | Palabra | Español |
 |---|---|
 | asuhi | sonido de abrir |
-| aya | sentir |
 | bosohi | sonido de pasos |
 | ibrihi | reflejo |
 | irbisi | silueta, bulto |
@@ -10053,11 +10128,11 @@
 | agiga | embotellamiento, tranque |
 | iloli | causa y efecto |
 | imomi | las reglas del juego |
-| izi | equilibrio |
-| iyi | yin-yang |
+| izi | equilibrio, quedarse en el medio |
+| azuza | yin-yang |
 | ili | unidad, lo que es uno solo |
 | ara | aura |
-| eze | zen |
-| aza | nirvana |
+| eyiye | zen |
+| aziza | nirvana |
 | ikeki | hablar y escuchar |
 | ikiki | prestar atención |

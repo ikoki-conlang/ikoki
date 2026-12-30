@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.051a_
+_Versão 0.052a_
 
 ## Visão geral
 
@@ -12,8 +12,8 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 
 | Camada | Forma | O que faz | Palavras |
 |---|---|---|---|
-| Partículas | CV, CCV, CVC | gramática | 164 |
-| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 469 |
+| Partículas | CV, CCV, VC, CVC | gramática | 179 |
+| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 528 |
 | Verbos abstratos | aiCV, VCia | ações que não se veem | 144 |
 | Qualidades com contrário | VCVCV | como as coisas são | 1.404 |
 | Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 765 |
@@ -21,7 +21,7 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Contrário sem grau | oCiCo | aberto e fechado | 52 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 40 |
 | Nomes | CVCV | coisas, pessoas, lugares | 3.280 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 996 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 997 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 394 |
 
 ## Como se monta uma palavra de duas sílabas

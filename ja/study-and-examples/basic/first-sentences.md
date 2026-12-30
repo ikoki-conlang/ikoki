@@ -109,7 +109,7 @@
 | Da gi ahiru. | これは本当です。 |
 | Kre ahizu. | 確信があります。 |
 | Kre alimu. | 勇気があります。 |
-| Ba aya erimo. | 恋しいです。 |
+| Ba abra erimo. | 恋しいです。 |
 | Kre mera. | 希望があります。 |
 | Bi gi abinu. | 彼女は気前がいいです。 |
 | Bi gi umiga. | 彼は怠け者です。 |

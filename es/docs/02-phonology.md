@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.051a_
+_Versión 0.052a_
 
 ## Visión general
 
@@ -74,6 +74,7 @@ Entre dos vocales también aparece el espejo: *irka*, recibir, es *akri*, dar, l
 |---|---|---|
 | CV | las palabras de gramática más comunes | *ba*, yo |
 | CCV | las siguientes en frecuencia | *kre*, tener, poseer |
+| VC | de dónde viene la cosa, en los tres ejes | *ex*, desde la derecha |
 | CVC | palabras de gramática con la terminación *-m* o *-s* | *bam*, mi |
 | VCV | acciones y relaciones | *asu*, abrir |
 | VCCV | acciones en pareja | *akri*, dar |
@@ -85,7 +86,7 @@ Entre dos vocales también aparece el espejo: *irka*, recibir, es *akri*, dar, l
 ### Lo que nunca pasa
 
 - **Ninguna palabra empieza con R.** Después del silencio, un toque suave se pierde. La familia de la R recibe una P de apoyo: *prase*, pan, es de la R, la vida. Esa P no tiene significado propio.
-- **Ninguna palabra del diccionario termina en consonante**, salvo las palabras de gramática con *-m* y *-s* y los sonidos imitados, como *tik* y *krak*.
+- **Ninguna palabra del diccionario termina en consonante**, salvo las palabras de gramática con *-m* y *-s*, las quince de los ejes, como *ex* y *oz*, y los sonidos imitados, como *tik* y *krak*.
 - **Dos vocales nunca se juntan**, salvo en los verbos abstractos, que abren con *ai-* o cierran con *-ia*.
 
 ## Guía de pronunciación

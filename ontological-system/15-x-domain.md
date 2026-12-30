@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.051a_
+_Version 0.052a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -14,14 +14,19 @@ _Version 0.051a_
 |---|---|---|---|---|
 | far right | right | center | left | far left |
 
+| *ax* | *ex* | *ix* | *ox* | *ux* |
+|---|---|---|---|---|
+| from the far right | from the right | from the center (side to side) | from the left | from the far left |
+
 ## Actions and relations
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *exi* to come back from the right | *exo* to go from right to left |  |
-| **I** |  | *ixe* to go right |  | *ixo* to go left |  |
-| **O** |  | *oxe* to go from left to right | *oxi* to come back from the left |  |  |
-| **U** |  |  |  |  | *uxu* except |
+| **A** | *axa* to stay on the far right | *axe* to go from the far right to the right | *axi* to go from the far right to the center | *axo* to go from the far right to the left | *axu* to go from the far right to the far left |
+| **E** | *exa* to go from the right to the far right | *exe* to stay on the right | *exi* to come back from the right | *exo* to go from right to left | *exu* to go from the right to the far left |
+| **I** | *ixa* to go from the center to the far right | *ixe* to go right | *ixi* to stay in the center (side to side) | *ixo* to go left | *ixu* to go from the center to the far left |
+| **O** | *oxa* to go from the left to the far right | *oxe* to go from left to right | *oxi* to come back from the left | *oxo* to stay on the left | *oxu* to go from the left to the far left |
+| **U** | *uxa* to go from the far left to the far right | *uxe* to go from the far left to the right | *uxi* to go from the far left to the center | *uxo* to go from the far left to the left | *uxu* to stay on the far left |
 
 ## Abstract verbs
 

@@ -118,7 +118,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi ahiru. | This is true. | Isso é verdade. |
 | Kre ahizu. | I am certain. | Eu tenho certeza. |
 | Kre alimu. | I have courage. | Eu tenho coragem. |
-| Ba aya erimo. | I feel longing. | Eu sinto saudade. |
+| Ba abra erimo. | I feel longing. | Eu sinto saudade. |
 | Kre mera. | I have hope. | Eu tenho esperança. |
 | Bi gi abinu. | She is generous. | Ela é generosa. |
 | Bi gi umiga. | He is lazy. | Ele é preguiçoso. |
@@ -687,7 +687,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| — Afimu tine. Be aya ke? | — Good morning. What do you feel? | — Bom dia. O que você sente? |
+| — Afimu tine. Be abra ke? | — Good morning. What do you feel? | — Bom dia. O que você sente? |
 | — Kre eribo pi bise, la hu bivu afimu. | — I have a pain in my chest, and I am not breathing well. | — Eu tenho dor no peito, e eu não respiro bem. |
 | — Sa ko? | — Since when? | — Desde quando? |
 | — Sa une tina. | — For three days. | — Há três dias. |
@@ -835,7 +835,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Agi po xe beso. | Start with your right hand. | Comece com a mão direita. |
 | Gerivi gifi pa geya uno, pe igo. | Play the C major scale, without hurry. | Toque a escala musical de dó maior, sem pressa. |
-| Aya gizi: uno, uni, une, una. | Feel the pulse: one, two, three, four. | Sinta o pulso musical: um, dois, três, quatro. |
+| Abra gizi: uno, uni, une, una. | Feel the pulse: one, two, three, four. | Sinta o pulso musical: um, dois, três, quatro. |
 | Gazi iti uno gizi, la gaze iti uni. | The quarter note lasts one beat, and the half note lasts two. | A semínima dura um pulso musical, e a mínima dura dois. |
 | Ti, gerivi gixu, la avu goxa. | Now, play pianissimo, and make a crescendo. | Agora, toque pianíssimo, e faça um crescendo. |
 | Gihi una gi geha pi da geyi. | F is sharp in this key. | O fá é sustenido nesta tonalidade. |
@@ -990,7 +990,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Voti avu utefa preki. | The engine makes an old sound. | O motor faz um som antigo. |
 | Vopo osia vove, la bavi voto. | The mechanic removes a screw, and looks at the cylinder. | O mecânico tira um parafuso, e olha o cilindro. |
-| Ba aya proki pa peli pi baxa la pi buya. | I smell oil in my hair and on my skin. | Eu sinto o cheiro de óleo no cabelo e na pele. |
+| Ba abra proki pa peli pi baxa la pi buya. | I smell oil in my hair and on my skin. | Eu sinto o cheiro de óleo no cabelo e na pele. |
 | Bim bafi gi amiru: vide egi agi. | His face is happy: the car starts again. | O rosto dele está feliz: o carro começa de novo. |
 
 ## The pirate and the guide · Durabu La Odebi
@@ -1010,7 +1010,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bam bila gi abitu: bi eko po na biti. | My sister is outgoing: she talks to everyone. | Minha irmã é extrovertida: ela fala com todas as pessoas. |
 | Bam bilo gi amimu, la ba gi umima. | My brother is realistic, and I am a dreamer. | Meu irmão é realista, e eu sou sonhador. |
 | Ko bi kre emilo, bi irbe. | When she is jealous, she goes silent. | Quando ela está com ciúme, ela se cala. |
-| Lumi gi ake ke efa biti aya. | Empathy is knowing what another person feels. | Empatia é saber o que outra pessoa sente. |
+| Lumi gi ake ke efa biti abra. | Empathy is knowing what another person feels. | Empatia é saber o que outra pessoa sente. |
 
 ## Exam day · Tina Pa Ikehi
 
@@ -1130,7 +1130,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Afimu tine. Be aya ke? | Good morning. What do you feel? | Bom dia. O que você sente? |
+| Afimu tine. Be abra ke? | Good morning. What do you feel? | Bom dia. O que você sente? |
 | Bam basa eribovi, la ba kre boro. | My head hurts, and I have a fever. | Minha cabeça dói, e eu tenho febre. |
 | Sa ko? | Since when? | Desde quando? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | For two days. At night, it is stronger. | Há dois dias. À noite, isso é mais forte. |

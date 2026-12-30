@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · Português · [Español](../../es/docs/08-expanded-grammar-vcv.md) · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versão 0.051a_
+_Versão 0.052a_
 
 ## A forma
 
@@ -201,27 +201,31 @@ As linhas são a primeira vogal. As colunas são a última.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *exi* voltar da direita | *exo* ir da direita à esquerda |  |
-| **I** |  | *ixe* ir para a direita |  | *ixo* ir para a esquerda |  |
-| **O** |  | *oxe* ir da esquerda à direita | *oxi* voltar da esquerda |  |  |
-| **U** |  |  |  |  | *uxu* exceto |
+| **A** | *axa* ficar na extrema direita | *axe* ir da extrema direita à direita | *axi* ir da extrema direita ao centro | *axo* ir da extrema direita à esquerda | *axu* ir da extrema direita à extrema esquerda |
+| **E** | *exa* ir da direita à extrema direita | *exe* ficar à direita | *exi* voltar da direita | *exo* ir da direita à esquerda | *exu* ir da direita à extrema esquerda |
+| **I** | *ixa* ir do centro à extrema direita | *ixe* ir para a direita | *ixi* ficar no centro (de lado a lado) | *ixo* ir para a esquerda | *ixu* ir do centro à extrema esquerda |
+| **O** | *oxa* ir da esquerda à extrema direita | *oxe* ir da esquerda à direita | *oxi* voltar da esquerda | *oxo* ficar à esquerda | *oxu* ir da esquerda à extrema esquerda |
+| **U** | *uxa* ir da extrema esquerda à extrema direita | *uxe* ir da extrema esquerda à direita | *uxi* ir da extrema esquerda ao centro | *uxo* ir da extrema esquerda à esquerda | *uxu* ficar na extrema esquerda |
 
 ### Y, profundidade
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* sentir |  |  |  |  |
-| **E** |  |  | *eyi* voltar |  |  |
-| **I** |  | *iye* ir em frente |  | *iyo* ir para trás |  |
-| **O** |  |  | *oyi* voltar de trás |  |  |
+| **A** | *aya* ficar na extrema frente | *aye* recuar da extrema frente para a frente | *ayi* recuar da extrema frente ao centro | *ayo* recuar da extrema frente para trás | *ayu* recuar da extrema frente ao extremo de trás |
+| **E** | *eya* avançar da frente à extrema frente | *eye* ficar na frente | *eyi* voltar | *eyo* recuar da frente para trás | *eyu* recuar da frente ao extremo de trás |
+| **I** | *iya* avançar do centro à extrema frente | *iye* ir em frente | *iyi* ficar no centro (entre a frente e o fundo) | *iyo* ir para trás | *iyu* recuar do centro ao extremo de trás |
+| **O** | *oya* avançar de trás à extrema frente | *oye* avançar de trás para a frente | *oyi* voltar de trás | *oyo* ficar atrás | *oyu* recuar de trás ao extremo de trás |
+| **U** | *uya* avançar do extremo de trás à extrema frente | *uye* avançar do extremo de trás para a frente | *uyi* avançar do extremo de trás ao centro | *uyo* avançar do extremo de trás para trás | *uyu* ficar no extremo de trás |
 
 ### Z, altura
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *ezi* voltar de cima |  |  |
-| **I** |  | *ize* subir |  | *izo* descer | *izu* cair |
-| **O** |  |  | *ozi* voltar de baixo |  |  |
+| **A** | *aza* ficar no topo | *aze* descer do topo até em cima | *azi* descer do topo ao meio | *azo* descer do topo até embaixo | *azu* descer do topo ao fundo |
+| **E** | *eza* subir de cima ao topo | *eze* ficar em cima | *ezi* voltar de cima | *ezo* descer de cima até embaixo | *ezu* descer de cima ao fundo |
+| **I** | *iza* subir do meio ao topo | *ize* subir | *izi* equilíbrio | *izo* descer | *izu* cair |
+| **O** | *oza* subir de baixo ao topo | *oze* subir de baixo até em cima | *ozi* voltar de baixo | *ozo* ficar embaixo | *ozu* descer de baixo ao fundo |
+| **U** | *uza* subir do fundo ao topo | *uze* subir do fundo até em cima | *uzi* subir do fundo ao meio | *uzo* subir do fundo até embaixo | *uzu* ficar no fundo |
 
 ## Ações em par
 
@@ -291,7 +295,7 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *abri* acariciar |  |  |
+| **A** | *abra* sentir |  | *abri* acariciar |  |  |
 | **E** |  |  | *ebri* soar |  |  |
 | **I** |  |  | *ibri* mostrar |  |  |
 | **O** |  |  | *obri* perfumar |  |  |
@@ -377,7 +381,7 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 | **E** |  |  | *efri* apertar |  |  |
 | **I** |  |  | *ifri* apanhar |  |  |
 | **O** |  |  | *ofri* amarrar |  |  |
-| **U** |  |  | *ufri* tocar |  |  |
+| **U** |  |  | *ufri* tocar |  | *ufru* exceto |
 
 ### DR
 

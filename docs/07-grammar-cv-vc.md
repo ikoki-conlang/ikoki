@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md) · [日本語](../ja/docs/07-grammar-cv-vc.md)*
 
-_Version 0.051a_
+_Version 0.052a_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 
@@ -164,17 +164,29 @@ These are the most common words of the language: one consonant or cluster, and o
 |---|---|---|---|---|
 | far right | right | center | left | far left |
 
+| *ax* | *ex* | *ix* | *ox* | *ux* |
+|---|---|---|---|---|
+| from the far right | from the right | from the center (side to side) | from the left | from the far left |
+
 ### Y, depth
 
 | *ya* | *ye* | *yi* | *yo* | *yu* |
 |---|---|---|---|---|
 | far ahead | ahead | center (in depth) | behind | far behind |
 
+| *ay* | *ey* | *iy* | *oy* | *uy* |
+|---|---|---|---|---|
+| from the far front | from the front | from the center (in depth) | from the back | from the far back |
+
 ### Z, height
 
 | *za* | *ze* | *zi* | *zo* | *zu* |
 |---|---|---|---|---|
 | at the very top | above | in the middle (in height) | below | at the very bottom |
+
+| *az* | *ez* | *iz* | *oz* | *uz* |
+|---|---|---|---|---|
+| from the very top | from above | from the middle (in height) | from below | from the very bottom |
 
 ## Words with an ending: -M and -S
 
@@ -216,4 +228,4 @@ The owner comes before the thing and its qualities, and after a number: *uni bam
 | *nus* | nothing |
 | *nas* | everything |
 
-The list is closed. Only *-m* and *-s* close a word, and only in grammar. This helps you hear where one word stops and the next begins.
+The list is closed. Only *-m* and *-s* close a word, and only in grammar. Besides them, the fifteen axis words end in a consonant, such as *ex*, from the right. This helps you hear where one word stops and the next begins.

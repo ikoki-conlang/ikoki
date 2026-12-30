@@ -118,7 +118,7 @@
 | Da gi ahiru. | これは本当です。 | This is true. |
 | Kre ahizu. | 確信があります。 | I am certain. |
 | Kre alimu. | 勇気があります。 | I have courage. |
-| Ba aya erimo. | 恋しいです。 | I feel longing. |
+| Ba abra erimo. | 恋しいです。 | I feel longing. |
 | Kre mera. | 希望があります。 | I have hope. |
 | Bi gi abinu. | 彼女は気前がいいです。 | She is generous. |
 | Bi gi umiga. | 彼は怠け者です。 | He is lazy. |
@@ -687,7 +687,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| — Afimu tine. Be aya ke? | — おはようございます。どうしましたか？ | — Good morning. What do you feel? |
+| — Afimu tine. Be abra ke? | — おはようございます。どうしましたか？ | — Good morning. What do you feel? |
 | — Kre eribo pi bise, la hu bivu afimu. | — 胸が痛くて、うまく息ができません。 | — I have a pain in my chest, and I am not breathing well. |
 | — Sa ko? | — いつからですか？ | — Since when? |
 | — Sa une tina. | — 三日前からです。 | — For three days. |
@@ -835,7 +835,7 @@
 |---|---|---|
 | Agi po xe beso. | 右手から始めて。 | Start with your right hand. |
 | Gerivi gifi pa geya uno, pe igo. | ハ長調の音階を、急がずに弾いて。 | Play the C major scale, without hurry. |
-| Aya gizi: uno, uni, une, una. | 拍を感じて：一、二、三、四。 | Feel the pulse: one, two, three, four. |
+| Abra gizi: uno, uni, une, una. | 拍を感じて：一、二、三、四。 | Feel the pulse: one, two, three, four. |
 | Gazi iti uno gizi, la gaze iti uni. | 四分音符は一拍、二分音符は二拍続きます。 | The quarter note lasts one beat, and the half note lasts two. |
 | Ti, gerivi gixu, la avu goxa. | 今度はピアニッシモで弾いて、クレッシェンドして。 | Now, play pianissimo, and make a crescendo. |
 | Gihi una gi geha pi da geyi. | この調ではファにシャープがつきます。 | F is sharp in this key. |
@@ -990,7 +990,7 @@
 |---|---|---|
 | Voti avu utefa preki. | エンジンがとても古い音を立てます。 | The engine makes an old sound. |
 | Vopo osia vove, la bavi voto. | 整備士がねじを外して、シリンダーを見ます。 | The mechanic removes a screw, and looks at the cylinder. |
-| Ba aya proki pa peli pi baxa la pi buya. | 髪にも肌にも油のにおいがします。 | I smell oil in my hair and on my skin. |
+| Ba abra proki pa peli pi baxa la pi buya. | 髪にも肌にも油のにおいがします。 | I smell oil in my hair and on my skin. |
 | Bim bafi gi amiru: vide egi agi. | 彼の顔はうれしそうです：車がまた動きます。 | His face is happy: the car starts again. |
 
 ## 海賊と案内人 · Durabu La Odebi
@@ -1010,7 +1010,7 @@
 | Bam bila gi abitu: bi eko po na biti. | 私の妹は社交的です：だれとでも話します。 | My sister is outgoing: she talks to everyone. |
 | Bam bilo gi amimu, la ba gi umima. | 私の兄は現実的で、私は夢想家です。 | My brother is realistic, and I am a dreamer. |
 | Ko bi kre emilo, bi irbe. | 彼女は嫉妬すると、黙ります。 | When she is jealous, she goes silent. |
-| Lumi gi ake ke efa biti aya. | 共感とは、ほかの人が何を感じているか知ることです。 | Empathy is knowing what another person feels. |
+| Lumi gi ake ke efa biti abra. | 共感とは、ほかの人が何を感じているか知ることです。 | Empathy is knowing what another person feels. |
 
 ## 試験の日 · Tina Pa Ikehi
 
@@ -1130,7 +1130,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Afimu tine. Be aya ke? | おはようございます。どうしましたか？ | Good morning. What do you feel? |
+| Afimu tine. Be abra ke? | おはようございます。どうしましたか？ | Good morning. What do you feel? |
 | Bam basa eribovi, la ba kre boro. | 頭が痛くて、熱があります。 | My head hurts, and I have a fever. |
 | Sa ko? | いつからですか？ | Since when? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 | For two days. At night, it is stronger. |

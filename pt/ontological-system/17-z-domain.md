@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · Português · [Español](../../es/ontological-system/17-z-domain.md) · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versão 0.051a_
+_Versão 0.052a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -14,13 +14,19 @@ _Versão 0.051a_
 |---|---|---|---|---|
 | bem em cima | em cima | no meio, na altura | embaixo | bem embaixo |
 
+| *az* | *ez* | *iz* | *oz* | *uz* |
+|---|---|---|---|---|
+| vindo do topo | vindo de cima | vindo do meio (na altura) | vindo de baixo | vindo do fundo |
+
 ## Ações e relações
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** |  |  | *ezi* voltar de cima |  |  |
-| **I** |  | *ize* subir |  | *izo* descer | *izu* cair |
-| **O** |  |  | *ozi* voltar de baixo |  |  |
+| **A** | *aza* ficar no topo | *aze* descer do topo até em cima | *azi* descer do topo ao meio | *azo* descer do topo até embaixo | *azu* descer do topo ao fundo |
+| **E** | *eza* subir de cima ao topo | *eze* ficar em cima | *ezi* voltar de cima | *ezo* descer de cima até embaixo | *ezu* descer de cima ao fundo |
+| **I** | *iza* subir do meio ao topo | *ize* subir | *izi* equilíbrio | *izo* descer | *izu* cair |
+| **O** | *oza* subir de baixo ao topo | *oze* subir de baixo até em cima | *ozi* voltar de baixo | *ozo* ficar embaixo | *ozu* descer de baixo ao fundo |
+| **U** | *uza* subir do fundo ao topo | *uze* subir do fundo até em cima | *uzi* subir do fundo ao meio | *uzo* subir do fundo até embaixo | *uzu* ficar no fundo |
 
 ## Verbos abstratos
 

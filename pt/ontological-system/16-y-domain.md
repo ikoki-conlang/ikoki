@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.051a_
+_Versão 0.052a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -14,14 +14,19 @@ _Versão 0.051a_
 |---|---|---|---|---|
 | bem à frente | à frente | centro, na profundidade | atrás | bem atrás |
 
+| *ay* | *ey* | *iy* | *oy* | *uy* |
+|---|---|---|---|---|
+| vindo da extrema frente | vindo da frente | vindo do centro (na profundidade) | vindo de trás | vindo do extremo de trás |
+
 ## Ações e relações
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* sentir |  |  |  |  |
-| **E** |  |  | *eyi* voltar |  |  |
-| **I** |  | *iye* ir em frente |  | *iyo* ir para trás |  |
-| **O** |  |  | *oyi* voltar de trás |  |  |
+| **A** | *aya* ficar na extrema frente | *aye* recuar da extrema frente para a frente | *ayi* recuar da extrema frente ao centro | *ayo* recuar da extrema frente para trás | *ayu* recuar da extrema frente ao extremo de trás |
+| **E** | *eya* avançar da frente à extrema frente | *eye* ficar na frente | *eyi* voltar | *eyo* recuar da frente para trás | *eyu* recuar da frente ao extremo de trás |
+| **I** | *iya* avançar do centro à extrema frente | *iye* ir em frente | *iyi* ficar no centro (entre a frente e o fundo) | *iyo* ir para trás | *iyu* recuar do centro ao extremo de trás |
+| **O** | *oya* avançar de trás à extrema frente | *oye* avançar de trás para a frente | *oyi* voltar de trás | *oyo* ficar atrás | *oyu* recuar de trás ao extremo de trás |
+| **U** | *uya* avançar do extremo de trás à extrema frente | *uye* avançar do extremo de trás para a frente | *uyi* avançar do extremo de trás ao centro | *uyo* avançar do extremo de trás para trás | *uyu* ficar no extremo de trás |
 
 ## Y-P: Eixos do espaço
 

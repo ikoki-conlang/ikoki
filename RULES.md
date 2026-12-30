@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.051a. Public domain (CC0).
+Version 0.052a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -98,7 +98,7 @@ These are the rules of the language as it is today, with every word family. It i
 - NO WORD STARTS WITH R. Said alone, after silence, the light R disappears. That is why the R row, the row of life, takes a supporting P in front, the same one as in *pra*, *pre*, *pri*, *pro* and *pru*: *prase* bread, *prido* cat, *pruse* coffee, *preli* flower. That P is only a sound and carries no meaning: R still rules the subject, and the word still has two syllables. In the lists, the family is named by its meaning: R-S are the meals.
 - S is always the S of *sun*, G is always the G of *go*, X is the SH of *shoe*, and Y is a soft sound like the S of *measure*.
 - Some words will remind you of slang in some language. That is part of it, and it is no reason to change them.
-- Every word of the lexicon ends in a vowel. Only the grammar endings *-m* and *-s*, a closed list (see THE ENDINGS -M AND -S), and imitated sounds (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*) end in a consonant.
+- Every word of the lexicon ends in a vowel. Only the grammar endings *-m* and *-s*, a closed list (see THE ENDINGS -M AND -S), the fifteen axis words that tell where a thing comes from (*ax*, *ey*, *oz*), and imitated sounds (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*) end in a consonant.
 - A word with two or more syllables has one strong sound. CVCV: the first syllable. VCV, VCCV and AI-/-IA: the first sound. Three syllables: the middle one. Longer words: the one before the last.
 - A particle has no stress. That is why *bi gi* (he is) is not confused with *BIri* (life), nor *pa di* (of the thing) with *PAdi* (stone).
 - The pause between words is required. The language is born compressed: words are short, and every sound counts. In English, words run together and nothing is lost; here, *bi iri* said in one breath becomes *biri*, life. Speak word by word, with a small pause, without joining the last vowel to the first one of the next word.
@@ -158,7 +158,7 @@ These are the rules of the language as it is today, with every word family. It i
 - A..A means to make it so, with the consonants of the quality: *amiru* happy, *amira* to make someone happy; *urima* sad, *arima* to make someone sad. The middle vowel is the degree: *amera* to cheer up a lot. The short word stays: *agli* to cheer up, *aise* to clean. *Ilo* + quality is still right too.
 - E..E is what you feel about something: *egile* to be fond of, *elige* to not be fond of, *egibe* to worry, *ebige* to feel at ease. *gle*, *gla* and *glu* are still the most used; with degree, *egele* is the same as *gre gle*.
 - A pair with a doubled consonant does not enter A..A or E..E, because backwards it would be the same word.
-- To feel is *aya*: Y is depth, and the A on both sides is the whole of it. It has no opposite, because read backwards it is itself.
+- To feel is *abra*: BR is the senses, and the A on both sides is feeling with the whole self. It has no opposite, because read backwards it is itself.
 
 ### Abstract verbs: ai- and -ia
 
@@ -206,6 +206,13 @@ These are the rules of the language as it is today, with every word family. It i
 - Axis + N is the measure: *zani* height, *xani* width, *yani* depth. Length, *nese*, and size, *nesi*, stay in N-S, because they do not depend on an axis.
 - The subject test: if you are talking about direction, the word starts with the axis: *zasi*, *zani*. If you are talking about a place, it starts with D: *dala* top, *dali* middle, *dalo* base, *dola* front, *doli* side, *dolu* back (reverse side). If you are talking about movement, the axis goes in the middle, between the vowels: *ize* to go up, *izo* to go down, *ixe* to go right, *iye* to go forward.
 - What mixes two axes takes both consonants: *xazi* slanted, side and height; *xeye* diagonal, side and depth. A ramp is *xazidi*.
+- THE AXIAL SYSTEM. X, Y and Z between vowels, before them or after them are only space. No other word takes those places.
+- Consonant and vowel, where it is: *xa* at the far right. Vowel and consonant, where it comes from: *ax* from the far right. The two together, the whole path: *axu* from the far right to the far left.
+- Read backwards, it is the way back: *axu*, *uxa*. With equal vowels, the thing stays in place: *oxo* to stay on the left, *izi* to stay in the middle, which is also balance.
+- Three axes in one word give a point in space, in the order side, depth, height: *xiyizi* absolute center, *xayaza* the right, front, top corner. They are not in the dictionary, because they are read by their parts.
+- Movement on more than one axis: one word for each, in the same order: *axu uya uza*.
+- *Ez dosi*, off the table: before a thing, it tells which part of it.
+- Three palindromes are born from the axes: *azuza* yin-yang, to go down and up again; *aziza* nirvana, from the top to the center and from the center to the top; *eyiye* zen, to come back to the center and go on ahead.
 
 ### To make a new word
 
@@ -213,7 +220,7 @@ These are the rules of the language as it is today, with every word family. It i
 - To create a word: first the nature, then the degree. If there is no row of the same nature, the word is born from a root with an ending: *dasuse* rug, an object of the floor; *kahedi* bookshelf, a place for books; *irkosi* cupboard, an object for keeping things.
 - The whole family, the two consonants, is also a single thing: B-S is the body from outside; B-F is the face; X-D is the chessboard.
 - Every family answers the question: what is this a part of? The face, hygiene, a meal, grammar. If a group is not part of the same thing, it goes to another family.
-- An occasion, *tihi*, is not a measure of time: it counts how many times something happened. It stays with circumstance and chance, in T-H. A word that only connects or sets aside, such as *uxu*, except, is grammar and stays among the short words, outside the rows.
+- An occasion, *tihi*, is not a measure of time: it counts how many times something happened. It stays with circumstance and chance, in T-H. A word that only connects or sets aside, such as *ufru*, except, is grammar and stays among the short words, outside the rows.
 - The first vowel chooses the row. It only has a degree when the five rows of the family are the same thing in degrees, such as the climate, from hot to cold. The last vowel always measures.
 - The general name is in I, or the most typical case: *pradi* bird, *prudi* fish, *pasi* metal, *prefi* meat.
 - The four elements are all at the center of their row: *pugi* fire, *puzi* air, *pili* water, *pedi* earth.

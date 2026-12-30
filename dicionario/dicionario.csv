@@ -1124,7 +1124,7 @@ hera,realidade,Verdade,,,reality,Truth,realidad,現実
 here,fato,Verdade,,,fact,Truth,hecho,事実
 heri,caso,Verdade,,,case,Truth,caso,事例、件
 hero,boato,Verdade,,,rumor,Truth,rumor,うわさ
-heru,engano,Verdade,,,misunderstanding, mistaken belief,Truth,"equivocación, malentendido",思い違い
+heru,engano,Verdade,,,misunderstanding,Truth,Truth,"equivocación, malentendido",思い違い
 hira,"prova, de um fato",Verdade,,,proof,Truth,prueba (de un hecho),証拠（決定的な）
 hire,evidência,Verdade,,,evidence,Truth,evidencia,根拠
 hiri,argumento,Verdade,,,argument,Truth,argumento,論拠、議論
@@ -1485,7 +1485,7 @@ irbisi,vulto,Sentidos,irbi,objeto que se esconde,"silhouette, figure",Senses,"si
 ibrihi,reflexo,Sentidos,ibri,informação de mostrar,reflection,Senses,reflejo,反射、映った姿
 usahi,som de fechar,Sentidos,usa,som de fechar,sound of closing,Senses,sonido de cerrar,閉まる音
 asuhi,som de abrir,Sentidos,asu,som de abrir,sound of opening,Senses,sonido de abrir,開く音
-aya,sentir,Sentidos,,,to feel,Senses,sentir,感じる
+abra,sentir,"Encontro, sentidos",,,to feel,Pairs of the senses,sentir,感じる
 zaravi,brilhar,Luz,zara,ação de luz,to shine,Light,brillar,光る、輝く
 bosohi,som de passo,Sentidos,boso,som do pé,sound of footsteps,Senses,sonido de pasos,足音
 irbohi,fedor,Sentidos,irbo,,stench,Senses,hedor,悪臭
@@ -2813,7 +2813,7 @@ fiho,ligeiramente,Modo de dizer,,,slightly,Ways of saying,ligeramente,わずか�
 foha,diretamente,Modo de dizer,,,directly,Ways of saying,directamente,直接
 fohe,pessoalmente,Modo de dizer,,,personally,Ways of saying,personalmente,本人が、直接会って
 fohu,indiretamente,Modo de dizer,,,indirectly,Ways of saying,indirectamente,間接的に
-uxu,exceto,"Ação e relação, lado",,,except,"Action and relation, side",excepto,～以外、～を除いて
+ufru,exceto,"Ação e relação, forma e limite",,,except,"Action and relation, form and limit",excepto,～以外、～を除いて
 maka,decreto,Normas e gestão,,,decree,Rules and management,decreto,法令、布告
 make,obrigação,Normas e gestão,,,obligation,Rules and management,obligación,義務（契約などの）
 maki,"regulamento, estatuto",Normas e gestão,,,"regulations, statute",Rules and management,"reglamento, estatuto",規則、規約
@@ -7705,12 +7705,12 @@ evuve,rotina,Palíndromos,,trabalhar e descansar,routine,Palindromes,rutina,日�
 agiga,"engarrafamento, anda e para",Palíndromos,,começar e parar,"traffic jam, stop and go",Palindromes,"embotellamiento, tranque",渋滞
 iloli,causa e efeito,Palíndromos,,causar e resultar,cause and effect,Palindromes,causa y efecto,原因と結果
 imomi,as regras do jogo,Palíndromos,,permitir e proibir,the rules of the game,Palindromes,las reglas del juego,決まりごと
-izi,equilíbrio,Palíndromos,,,"balance, equilibrium",Palindromes,equilibrio,均衡
-iyi,yin-yang,Palíndromos,,,yin-yang,Palindromes,yin-yang,陰陽
+izi,"equilíbrio, ficar no meio",Palíndromos,,,"balance, equilibrium, to stay in the middle",Palindromes,"equilibrio, quedarse en el medio",均衡、中ほどにとどまる
+azuza,yin-yang,Palíndromos,,,yin-yang,Palindromes,yin-yang,陰陽
 ili,"unidade, o que é um só",Palíndromos,,,"oneness, unity",Palindromes,"unidad, lo que es uno solo",一体
 ara,aura,Palíndromos,,,aura,Palindromes,aura,オーラ
-eze,zen,Palíndromos,,,zen,Palindromes,zen,禅
-aza,nirvana,Palíndromos,,,nirvana,Palindromes,nirvana,涅槃
+eyiye,zen,Palíndromos,,,zen,Palindromes,zen,禅
+aziza,nirvana,Palíndromos,,,nirvana,Palindromes,nirvana,涅槃
 ikeki,falar e escutar,Palíndromos,,,to speak and listen,Palindromes,hablar y escuchar,話したり聞いたりする
 ikiki,prestar atenção,Palíndromos,,,to pay attention,Palindromes,prestar atención,注意を払う
 eramo,saudade extrema,Emoções,,,extreme longing,Emotions,nostalgia extrema,激しい恋しさ
@@ -8412,3 +8412,78 @@ legevi,formar-se,Ensino,lege,ação de formatura,to graduate,Schooling,graduarse
 prodovi,roer,Animais,prodo,ação de rato,to gnaw,Animals,roer,かじる
 aixo,obedecer,Ação abstrata,,,to obey,Abstract action,obedecer,従う
 oxia,desobedecer,Ação abstrata,,,to disobey,Abstract action,desobedecer,逆らう、背く
+ax,vindo da extrema direita,"Partícula, lado",,,from the far right,"Particle, side",desde la extrema derecha,右端から
+ex,vindo da direita,"Partícula, lado",,,from the right,"Particle, side",desde la derecha,右から
+ix,vindo do centro (de lado a lado),"Partícula, lado",,,from the center (side to side),"Particle, side",desde el centro (de lado a lado),中心から（左右の）
+ox,vindo da esquerda,"Partícula, lado",,,from the left,"Particle, side",desde la izquierda,左から
+ux,vindo da extrema esquerda,"Partícula, lado",,,from the far left,"Particle, side",desde la extrema izquierda,左端から
+ay,vindo da extrema frente,"Partícula, profundidade",,,from the far front,"Particle, depth",desde el extremo de adelante,最前から
+ey,vindo da frente,"Partícula, profundidade",,,from the front,"Particle, depth",desde adelante,前から
+iy,vindo do centro (na profundidade),"Partícula, profundidade",,,from the center (in depth),"Particle, depth",desde el centro (en la profundidad),中間から（奥行きの）
+oy,vindo de trás,"Partícula, profundidade",,,from the back,"Particle, depth",desde atrás,後ろから
+uy,vindo do extremo de trás,"Partícula, profundidade",,,from the far back,"Particle, depth",desde el extremo de atrás,最後尾から
+az,vindo do topo,"Partícula, altura",,,from the very top,"Particle, height",desde lo más alto,最上部から
+ez,vindo de cima,"Partícula, altura",,,from above,"Particle, height",desde arriba,上から
+iz,vindo do meio (na altura),"Partícula, altura",,,from the middle (in height),"Particle, height",desde el medio (en altura),中ほどから（高さの）
+oz,vindo de baixo,"Partícula, altura",,,from below,"Particle, height",desde abajo,下から
+uz,vindo do fundo,"Partícula, altura",,,from the very bottom,"Particle, height",desde el fondo,底から
+axa,ficar na extrema direita,Movimento,,,to stay on the far right,Movement,quedarse en la extrema derecha,右端にとどまる
+axe,ir da extrema direita à direita,Movimento,,,to go from the far right to the right,Movement,ir de la extrema derecha a la derecha,右端から右へ動く
+axi,ir da extrema direita ao centro,Movimento,,,to go from the far right to the center,Movement,ir de la extrema derecha al centro,右端から中心へ動く
+axo,ir da extrema direita à esquerda,Movimento,,,to go from the far right to the left,Movement,ir de la extrema derecha a la izquierda,右端から左へ動く
+axu,ir da extrema direita à extrema esquerda,Movimento,,,to go from the far right to the far left,Movement,ir de la extrema derecha a la extrema izquierda,右端から左端へ動く
+exa,ir da direita à extrema direita,Movimento,,,to go from the right to the far right,Movement,ir de la derecha a la extrema derecha,右から右端へ動く
+exe,ficar à direita,Movimento,,,to stay on the right,Movement,quedarse a la derecha,右にとどまる
+exu,ir da direita à extrema esquerda,Movimento,,,to go from the right to the far left,Movement,ir de la derecha a la extrema izquierda,右から左端へ動く
+ixa,ir do centro à extrema direita,Movimento,,,to go from the center to the far right,Movement,ir del centro a la extrema derecha,中心から右端へ動く
+ixi,ficar no centro (de lado a lado),Movimento,,,to stay in the center (side to side),Movement,quedarse en el centro (de lado a lado),左右の中心にとどまる
+ixu,ir do centro à extrema esquerda,Movimento,,,to go from the center to the far left,Movement,ir del centro a la extrema izquierda,中心から左端へ動く
+oxa,ir da esquerda à extrema direita,Movimento,,,to go from the left to the far right,Movement,ir de la izquierda a la extrema derecha,左から右端へ動く
+oxo,ficar à esquerda,Movimento,,,to stay on the left,Movement,quedarse a la izquierda,左にとどまる
+oxu,ir da esquerda à extrema esquerda,Movimento,,,to go from the left to the far left,Movement,ir de la izquierda a la extrema izquierda,左から左端へ動く
+uxa,ir da extrema esquerda à extrema direita,Movimento,,,to go from the far left to the far right,Movement,ir de la extrema izquierda a la extrema derecha,左端から右端へ動く
+uxe,ir da extrema esquerda à direita,Movimento,,,to go from the far left to the right,Movement,ir de la extrema izquierda a la derecha,左端から右へ動く
+uxi,ir da extrema esquerda ao centro,Movimento,,,to go from the far left to the center,Movement,ir de la extrema izquierda al centro,左端から中心へ動く
+uxo,ir da extrema esquerda à esquerda,Movimento,,,to go from the far left to the left,Movement,ir de la extrema izquierda a la izquierda,左端から左へ動く
+uxu,ficar na extrema esquerda,Movimento,,,to stay on the far left,Movement,quedarse en la extrema izquierda,左端にとどまる
+aya,ficar na extrema frente,Movimento,,,to stay at the far front,Movement,quedarse en el extremo de adelante,最前にとどまる
+aye,recuar da extrema frente para a frente,Movimento,,,to go back from the far front to the front,Movement,retroceder del extremo de adelante hacia adelante,最前から前へ下がる
+ayi,recuar da extrema frente ao centro,Movimento,,,to go back from the far front to the center,Movement,retroceder del extremo de adelante al centro,最前から中間へ下がる
+ayo,recuar da extrema frente para trás,Movimento,,,to go back from the far front to the back,Movement,retroceder del extremo de adelante hacia atrás,最前から後ろへ下がる
+ayu,recuar da extrema frente ao extremo de trás,Movimento,,,to go back from the far front to the far back,Movement,retroceder del extremo de adelante al extremo de atrás,最前から最後尾へ下がる
+eya,avançar da frente à extrema frente,Movimento,,,to go forward from the front to the far front,Movement,avanzar de adelante al extremo de adelante,前から最前へ進む
+eye,ficar na frente,Movimento,,,to stay at the front,Movement,quedarse adelante,前にとどまる
+eyo,recuar da frente para trás,Movimento,,,to go back from the front to the back,Movement,retroceder de adelante hacia atrás,前から後ろへ下がる
+eyu,recuar da frente ao extremo de trás,Movimento,,,to go back from the front to the far back,Movement,retroceder de adelante al extremo de atrás,前から最後尾へ下がる
+iya,avançar do centro à extrema frente,Movimento,,,to go forward from the center to the far front,Movement,avanzar del centro al extremo de adelante,中間から最前へ進む
+iyi,ficar no centro (entre a frente e o fundo),Movimento,,,to stay in the center (front to back),Movement,quedarse en el centro (entre adelante y atrás),奥行きの中間にとどまる
+iyu,recuar do centro ao extremo de trás,Movimento,,,to go back from the center to the far back,Movement,retroceder del centro al extremo de atrás,中間から最後尾へ下がる
+oya,avançar de trás à extrema frente,Movimento,,,to go forward from the back to the far front,Movement,avanzar de atrás al extremo de adelante,後ろから最前へ進む
+oye,avançar de trás para a frente,Movimento,,,to go forward from the back to the front,Movement,avanzar de atrás hacia adelante,後ろから前へ進む
+oyo,ficar atrás,Movimento,,,to stay at the back,Movement,quedarse atrás,後ろにとどまる
+oyu,recuar de trás ao extremo de trás,Movimento,,,to go back from the back to the far back,Movement,retroceder de atrás al extremo de atrás,後ろから最後尾へ下がる
+uya,avançar do extremo de trás à extrema frente,Movimento,,,to go forward from the far back to the far front,Movement,avanzar del extremo de atrás al extremo de adelante,最後尾から最前へ進む
+uye,avançar do extremo de trás para a frente,Movimento,,,to go forward from the far back to the front,Movement,avanzar del extremo de atrás hacia adelante,最後尾から前へ進む
+uyi,avançar do extremo de trás ao centro,Movimento,,,to go forward from the far back to the center,Movement,avanzar del extremo de atrás al centro,最後尾から中間へ進む
+uyo,avançar do extremo de trás para trás,Movimento,,,to go forward from the far back to the back,Movement,avanzar del extremo de atrás hacia atrás,最後尾から後ろへ進む
+uyu,ficar no extremo de trás,Movimento,,,to stay at the far back,Movement,quedarse en el extremo de atrás,最後尾にとどまる
+aza,ficar no topo,Movimento,,,to stay at the very top,Movement,quedarse en lo más alto,最上部にとどまる
+aze,descer do topo até em cima,Movimento,,,to go down from the very top to near the top,Movement,bajar de lo más alto hasta arriba,最上部から上へ下りる
+azi,descer do topo ao meio,Movimento,,,to go down from the very top to the middle,Movement,bajar de lo más alto al medio,最上部から中ほどへ下りる
+azo,descer do topo até embaixo,Movimento,,,to go down from the very top to near the bottom,Movement,bajar de lo más alto hasta abajo,最上部から下へ下りる
+azu,descer do topo ao fundo,Movimento,,,to go down from the very top to the very bottom,Movement,bajar de lo más alto al fondo,最上部から底へ下りる
+eza,subir de cima ao topo,Movimento,,,to go up from above to the very top,Movement,subir de arriba a lo más alto,上から最上部へ上がる
+eze,ficar em cima,Movimento,,,to stay up above,Movement,quedarse arriba,上にとどまる
+ezo,descer de cima até embaixo,Movimento,,,to go down from above to near the bottom,Movement,bajar de arriba hasta abajo,上から下へ下りる
+ezu,descer de cima ao fundo,Movimento,,,to go down from above to the very bottom,Movement,bajar de arriba al fondo,上から底へ下りる
+iza,subir do meio ao topo,Movimento,,,to go up from the middle to the very top,Movement,subir del medio a lo más alto,中ほどから最上部へ上がる
+oza,subir de baixo ao topo,Movimento,,,to go up from below to the very top,Movement,subir de abajo a lo más alto,下から最上部へ上がる
+oze,subir de baixo até em cima,Movimento,,,to go up from below to near the top,Movement,subir de abajo hasta arriba,下から上へ上がる
+ozo,ficar embaixo,Movimento,,,to stay down below,Movement,quedarse abajo,下にとどまる
+ozu,descer de baixo ao fundo,Movimento,,,to go down from below to the very bottom,Movement,bajar de abajo al fondo,下から底へ下りる
+uza,subir do fundo ao topo,Movimento,,,to go up from the very bottom to the very top,Movement,subir del fondo a lo más alto,底から最上部へ上がる
+uze,subir do fundo até em cima,Movimento,,,to go up from the very bottom to near the top,Movement,subir del fondo hasta arriba,底から上へ上がる
+uzi,subir do fundo ao meio,Movimento,,,to go up from the very bottom to the middle,Movement,subir del fondo al medio,底から中ほどへ上がる
+uzo,subir do fundo até embaixo,Movimento,,,to go up from the very bottom to near the bottom,Movement,subir del fondo hasta abajo,底から下へ上がる
+uzu,ficar no fundo,Movimento,,,to stay at the very bottom,Movement,quedarse en el fondo,底にとどまる
+xiyizi,centro absoluto,Eixos do espaço,,,absolute center,Axes of space,centro absoluto,絶対の中心

@@ -109,7 +109,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Da gi ahiru. | Esto es verdad. |
 | Kre ahizu. | Estoy seguro. |
 | Kre alimu. | Tengo valor. |
-| Ba aya erimo. | Siento nostalgia. |
+| Ba abra erimo. | Siento nostalgia. |
 | Kre mera. | Tengo esperanza. |
 | Bi gi abinu. | Ella es generosa. |
 | Bi gi umiga. | Él es perezoso. |

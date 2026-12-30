@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versión 0.051a_
+_Versión 0.052a_
 
 Estas son las palabras más comunes de la lengua: una consonante o grupo, y una vocal. Cada familia es una escala de A a U. Para las frases, mira [el sistema gramatical](06-grammar-system.md).
 
@@ -164,17 +164,29 @@ Estas son las palabras más comunes de la lengua: una consonante o grupo, y una 
 |---|---|---|---|---|
 | extrema derecha | derecha | centro | izquierda | extrema izquierda |
 
+| *ax* | *ex* | *ix* | *ox* | *ux* |
+|---|---|---|---|---|
+| desde la extrema derecha | desde la derecha | desde el centro (de lado a lado) | desde la izquierda | desde la extrema izquierda |
+
 ### Y, profundidad
 
 | *ya* | *ye* | *yi* | *yo* | *yu* |
 |---|---|---|---|---|
 | muy adelante | adelante | centro (en la profundidad) | atrás | muy atrás |
 
+| *ay* | *ey* | *iy* | *oy* | *uy* |
+|---|---|---|---|---|
+| desde el extremo de adelante | desde adelante | desde el centro (en la profundidad) | desde atrás | desde el extremo de atrás |
+
 ### Z, altura
 
 | *za* | *ze* | *zi* | *zo* | *zu* |
 |---|---|---|---|---|
 | en lo más alto | encima | en el medio (en altura) | abajo | muy abajo |
+
+| *az* | *ez* | *iz* | *oz* | *uz* |
+|---|---|---|---|---|
+| desde lo más alto | desde arriba | desde el medio (en altura) | desde abajo | desde el fondo |
 
 ## Palabras con terminación: -M y -S
 
@@ -216,4 +228,4 @@ El dueño va antes de la cosa y de sus cualidades, y después del número: *uni 
 | *nus* | nada, ninguna cosa |
 | *nas* | todo, todas las cosas |
 
-La lista es cerrada. Solo *-m* y *-s* cierran una palabra, y solo en la gramática. Eso ayuda a oír dónde termina una palabra y empieza la otra.
+La lista es cerrada. Solo *-m* y *-s* cierran una palabra, y solo en la gramática. Aparte de ellas, terminan en consonante las quince palabras de los ejes, como *ex*, desde la derecha. Eso ayuda a oír dónde termina una palabra y empieza la otra.

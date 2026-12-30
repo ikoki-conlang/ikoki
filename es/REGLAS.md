@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.051a. Dominio público (CC0).
+Versión 0.052a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -98,7 +98,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - NINGUNA PALABRA EMPIEZA CON R. Dicha sola, después del silencio, la R suave se pierde. Por eso la fila de la R, la de la vida, recibe una P de apoyo adelante, la misma de *pra*, *pre*, *pri*, *pro* y *pru*: *prase* pan, *prido* gato, *pruse* café, *preli* flor. Esa P es solo un sonido y no significa nada: la R sigue mandando en el tema, y la palabra sigue teniendo dos sílabas. En las listas, la familia se nombra por su significado: R-S son las comidas.
 - S es siempre la S de *sapo*, G es siempre la G de *gato*, X es la SH de *show* y Y es un sonido suave, como la J francesa de *jour*.
 - Alguna palabra va a recordar una jerga de alguna lengua. Es parte del juego, y no es motivo para cambiarla.
-- Toda palabra del léxico termina en vocal. Solo las terminaciones de gramática *-m* y *-s*, una lista cerrada (mira LAS TERMINACIONES -M Y -S), y los sonidos imitados (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*) terminan en consonante.
+- Toda palabra del léxico termina en vocal. Solo las terminaciones de gramática *-m* y *-s*, una lista cerrada (mira LAS TERMINACIONES -M Y -S), las quince palabras de los ejes que dicen de dónde viene la cosa (*ax*, *ey*, *oz*) y los sonidos imitados (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*) terminan en consonante.
 - La palabra de dos sílabas o más tiene un sonido fuerte. CVCV: la primera sílaba. VCV, VCCV y AI-/-IA: el primer sonido. Tres sílabas: la del medio. Más largas: la penúltima.
 - La partícula no tiene fuerza. Por eso *bi gi* (él está) no se confunde con *BIri* (vida), ni *pa di* (de la cosa) con *PAdi* (piedra).
 - La pausa entre las palabras es obligatoria. La lengua nace comprimida: las palabras son cortas y cada sonido cuenta. En español las palabras se pegan y no se pierde nada; aquí, *bi iri* dicho de un tirón se vuelve *biri* vida. Habla palabra por palabra, con una pausa pequeña, sin unir la última vocal con la primera de la palabra siguiente.
@@ -158,7 +158,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - A..A es volver así, con las consonantes de la cualidad: *amiru* feliz, *amira* poner feliz; *urima* triste, *arima* poner triste. La vocal del medio es el grado: *amera* alegrar mucho. La palabra corta sigue: *agli* alegrar, *aise* limpiar. *Ilo* + cualidad también sigue siendo correcto.
 - E..E es lo que se siente por algo: *egile* tener gusto por, *elige* no tener gusto por, *egibe* preocuparse, *ebige* tranquilizarse. *gle*, *gla* y *glu* siguen siendo las más usadas; con grado, *egele* es lo mismo que *gre gle*.
 - Un par con consonante doble no entra en A..A ni en E..E, porque al revés sería la misma palabra.
-- Sentir es *aya*: Y es la profundidad, y la A de los dos lados es el todo. No tiene contrario, porque leído al revés es él mismo.
+- Sentir es *abra*: BR son los sentidos, y la A de los dos lados es sentir por entero. No tiene contrario, porque leído al revés es él mismo.
 
 ### Verbos abstractos: ai- y -ia
 
@@ -206,6 +206,13 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - Eje + N es la medida: *zani* altura, *xani* anchura, *yani* profundidad. El largo, *nese*, y el tamaño, *nesi*, quedan en N-S, porque no dependen de un eje.
 - La prueba del tema: si se habla de dirección, la palabra empieza con el eje: *zasi*, *zani*. Si se habla de un lugar, empieza con D: *dala* cima, *dali* medio, *dalo* base, *dola* frente, *doli* lado, *dolu* reverso. Si se habla de movimiento, el eje va en el medio, entre las vocales: *ize* subir, *izo* bajar, *ixe* ir a la derecha, *iye* seguir adelante.
 - Lo que mezcla dos ejes lleva las dos consonantes: *xazi* inclinado, lado y altura; *xeye* diagonal, lado y profundidad. La rampa es *xazidi*.
+- EL SISTEMA AXIAL. X, Y y Z entre vocales, antes de ellas o después de ellas son solo espacio. Ninguna otra palabra ocupa esos lugares.
+- Consonante y vocal, dónde está: *xa* en la extrema derecha. Vocal y consonante, de dónde viene: *ax* desde la extrema derecha. Las dos juntas, todo el camino: *axu* de la extrema derecha a la extrema izquierda.
+- Leída al revés, es el camino de vuelta: *axu*, *uxa*. Con vocales iguales, la cosa se queda en su lugar: *oxo* quedarse a la izquierda, *izi* quedarse en el medio, que es también el equilibrio.
+- Tres ejes en una palabra dan un punto en el espacio, en el orden lado, profundidad, altura: *xiyizi* centro absoluto, *xayaza* el rincón de la derecha, de adelante y de arriba. No van al diccionario, porque se leen por sus partes.
+- Movimiento en más de un eje: una palabra para cada uno, en el mismo orden: *axu uya uza*.
+- *Ez dosi*, de encima de la mesa: antes de una cosa, dice de qué parte de ella.
+- Tres palíndromos nacen de los ejes: *azuza* yin-yang, bajar y volver a subir; *aziza* nirvana, de lo más alto al centro y del centro a lo más alto; *eyiye* zen, volver al centro y seguir adelante.
 
 ### Para crear una palabra nueva
 
@@ -213,7 +220,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - Para crear una palabra: primero la naturaleza, después el grado. Si no hay una fila de la misma naturaleza, la palabra nace de una raíz con terminación: *dasuse* alfombra, un objeto del suelo; *kahedi* estantería, un lugar de libros; *irkosi* armario, un objeto para guardar.
 - La familia entera, las dos consonantes, también es una sola cosa: B-S es el cuerpo por fuera; B-F es el rostro; X-D es el tablero de ajedrez.
 - Toda familia responde a la pregunta: ¿de qué es parte esto? El rostro, la higiene, una comida, la gramática. Si un grupo no es parte de la misma cosa, va a otra familia.
-- La vez, *tihi*, no es una medida de tiempo: cuenta cuántas veces pasó algo. Queda con la circunstancia y el azar, en T-H. Una palabra que solo une o aparta, como *uxu* excepto, es gramática y queda entre las palabras cortas, fuera de las filas.
+- La vez, *tihi*, no es una medida de tiempo: cuenta cuántas veces pasó algo. Queda con la circunstancia y el azar, en T-H. Una palabra que solo une o aparta, como *ufru* excepto, es gramática y queda entre las palabras cortas, fuera de las filas.
 - La primera vocal elige la fila. Solo tiene grado cuando las cinco filas de la familia son la misma cosa en grados, como el clima, del caliente al frío. La última vocal siempre mide.
 - El nombre general está en I, o el caso más típico: *pradi* pájaro, *prudi* pez, *pasi* metal, *prefi* carne.
 - Los cuatro elementos están todos en el centro de su fila: *pugi* fuego, *puzi* aire, *pili* agua, *pedi* tierra.

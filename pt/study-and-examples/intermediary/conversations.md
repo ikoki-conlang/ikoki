@@ -38,7 +38,7 @@
 
 | ikoki | Português |
 |---|---|
-| Afimu tine. Be aya ke? | Bom dia. O que você sente? |
+| Afimu tine. Be abra ke? | Bom dia. O que você sente? |
 | Bam basa eribovi, la ba kre boro. | Minha cabeça dói, e eu tenho febre. |
 | Sa ko? | Desde quando? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | Há dois dias. À noite, isso é mais forte. |
@@ -435,3 +435,14 @@
 | Ufu kepi lu kopi pa napi. | Só cartão ou boleto. |
 | Vali to adi tizi. | A encomenda chegou hoje. |
 | Bri kano pa sisi pi kasu pa nemi. | Veja o código de barras na nota fiscal. |
+
+## No elevador
+
+| ikoki | Português |
+|---|---|
+| Izesi uza. | O elevador sobe do fundo ao topo. |
+| Preki ade ez. | O som vem de cima. |
+| Pradi axu pi dari. | O pássaro vai da extrema direita à extrema esquerda no céu. |
+| Prido to izo ez dosi. | O gato desceu de cima da mesa. |
+| Gibi to ade oy. | A bola veio de trás. |
+| Ba oxo. | Eu fico à esquerda. |

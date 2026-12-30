@@ -109,7 +109,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Da gi ahiru. | Isso é verdade. |
 | Kre ahizu. | Eu tenho certeza. |
 | Kre alimu. | Eu tenho coragem. |
-| Ba aya erimo. | Eu sinto saudade. |
+| Ba abra erimo. | Eu sinto saudade. |
 | Kre mera. | Eu tenho esperança. |
 | Bi gi abinu. | Ela é generosa. |
 | Bi gi umiga. | Ele é preguiçoso. |

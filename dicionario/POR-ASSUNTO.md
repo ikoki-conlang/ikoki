@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.413 entradas em 329 assuntos.
+8.488 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -594,12 +594,12 @@
 | usu | beira |
 | usosu | barbeador, gilete, lâmina de barbear |
 | osovi | limitar |
+| ufru | exceto |
 
 ## Ação e relação, lado
 
 | Palavra | Português |
 |---|---|
-| uxu | exceto |
 
 ## Ação e relação, ligação
 
@@ -4052,6 +4052,7 @@
 | xasi | horizontal |
 | zapi | perpendicular |
 | xapi | paralelo |
+| xiyizi | centro absoluto |
 
 ## Elementos
 
@@ -4249,6 +4250,7 @@
 | ebrida | campanário |
 | ubriri | canela |
 | irbiva | armadilha, cilada |
+| abra | sentir |
 
 ## Ensino
 
@@ -6473,6 +6475,65 @@
 | bizu | mergulhar |
 | bizi | nadar |
 | bize | boiar |
+| axa | ficar na extrema direita |
+| axe | ir da extrema direita à direita |
+| axi | ir da extrema direita ao centro |
+| axo | ir da extrema direita à esquerda |
+| axu | ir da extrema direita à extrema esquerda |
+| exa | ir da direita à extrema direita |
+| exe | ficar à direita |
+| exu | ir da direita à extrema esquerda |
+| ixa | ir do centro à extrema direita |
+| ixi | ficar no centro (de lado a lado) |
+| ixu | ir do centro à extrema esquerda |
+| oxa | ir da esquerda à extrema direita |
+| oxo | ficar à esquerda |
+| oxu | ir da esquerda à extrema esquerda |
+| uxa | ir da extrema esquerda à extrema direita |
+| uxe | ir da extrema esquerda à direita |
+| uxi | ir da extrema esquerda ao centro |
+| uxo | ir da extrema esquerda à esquerda |
+| uxu | ficar na extrema esquerda |
+| aya | ficar na extrema frente |
+| aye | recuar da extrema frente para a frente |
+| ayi | recuar da extrema frente ao centro |
+| ayo | recuar da extrema frente para trás |
+| ayu | recuar da extrema frente ao extremo de trás |
+| eya | avançar da frente à extrema frente |
+| eye | ficar na frente |
+| eyo | recuar da frente para trás |
+| eyu | recuar da frente ao extremo de trás |
+| iya | avançar do centro à extrema frente |
+| iyi | ficar no centro (entre a frente e o fundo) |
+| iyu | recuar do centro ao extremo de trás |
+| oya | avançar de trás à extrema frente |
+| oye | avançar de trás para a frente |
+| oyo | ficar atrás |
+| oyu | recuar de trás ao extremo de trás |
+| uya | avançar do extremo de trás à extrema frente |
+| uye | avançar do extremo de trás para a frente |
+| uyi | avançar do extremo de trás ao centro |
+| uyo | avançar do extremo de trás para trás |
+| uyu | ficar no extremo de trás |
+| aza | ficar no topo |
+| aze | descer do topo até em cima |
+| azi | descer do topo ao meio |
+| azo | descer do topo até embaixo |
+| azu | descer do topo ao fundo |
+| eza | subir de cima ao topo |
+| eze | ficar em cima |
+| ezo | descer de cima até embaixo |
+| ezu | descer de cima ao fundo |
+| iza | subir do meio ao topo |
+| oza | subir de baixo ao topo |
+| oze | subir de baixo até em cima |
+| ozo | ficar embaixo |
+| ozu | descer de baixo ao fundo |
+| uza | subir do fundo ao topo |
+| uze | subir do fundo até em cima |
+| uzi | subir do fundo ao meio |
+| uzo | subir do fundo até embaixo |
+| uzu | ficar no fundo |
 
 ## Movimento dos astros
 
@@ -7243,6 +7304,11 @@
 | zi | no meio, na altura |
 | zo | embaixo, baixo |
 | zu | bem embaixo, fundo, som grave |
+| az | vindo do topo |
+| ez | vindo de cima |
+| iz | vindo do meio (na altura) |
+| oz | vindo de baixo |
+| uz | vindo do fundo |
 
 ## Partícula, ação
 
@@ -7315,6 +7381,11 @@
 | xi | centro |
 | xo | esquerda, à esquerda |
 | xu | extrema esquerda |
+| ax | vindo da extrema direita |
+| ex | vindo da direita |
+| ix | vindo do centro (de lado a lado) |
+| ox | vindo da esquerda |
+| ux | vindo da extrema esquerda |
 
 ## Partícula, ligação
 
@@ -7375,6 +7446,11 @@
 | yi | centro, na profundidade |
 | yo | atrás, fundo |
 | yu | bem atrás |
+| ay | vindo da extrema frente |
+| ey | vindo da frente |
+| iy | vindo do centro (na profundidade) |
+| oy | vindo de trás |
+| uy | vindo do extremo de trás |
 
 ## Partícula, quantidade
 
@@ -8403,7 +8479,6 @@
 | ibrihi | reflexo |
 | usahi | som de fechar |
 | asuhi | som de abrir |
-| aya | sentir |
 | bosohi | som de passo |
 | irbohi | fedor |
 | prikevi | pintar (uma superfície), colorir |
@@ -10053,11 +10128,11 @@
 | agiga | engarrafamento, anda e para |
 | iloli | causa e efeito |
 | imomi | as regras do jogo |
-| izi | equilíbrio |
-| iyi | yin-yang |
+| izi | equilíbrio, ficar no meio |
+| azuza | yin-yang |
 | ili | unidade, o que é um só |
 | ara | aura |
-| eze | zen |
-| aza | nirvana |
+| eyiye | zen |
+| aziza | nirvana |
 | ikeki | falar e escutar |
 | ikiki | prestar atenção |

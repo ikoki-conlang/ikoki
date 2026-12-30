@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,413 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,488 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -280,6 +280,7 @@
 | usu | edge, brink |
 | usosu | razor, razor blade |
 | osovi | to limit |
+| ufru | except |
 
 ## Action and relation, knowledge
 
@@ -484,7 +485,6 @@
 
 | Word | English |
 |---|---|
-| uxu | except |
 
 ## Action and relation, time
 
@@ -852,6 +852,7 @@
 | xasi | horizontal |
 | zapi | perpendicular |
 | xapi | parallel |
+| xiyizi | absolute center |
 
 ## Bags
 
@@ -4458,6 +4459,65 @@
 | bizu | to dive |
 | bizi | to swim |
 | bize | to float on water |
+| axa | to stay on the far right |
+| axe | to go from the far right to the right |
+| axi | to go from the far right to the center |
+| axo | to go from the far right to the left |
+| axu | to go from the far right to the far left |
+| exa | to go from the right to the far right |
+| exe | to stay on the right |
+| exu | to go from the right to the far left |
+| ixa | to go from the center to the far right |
+| ixi | to stay in the center (side to side) |
+| ixu | to go from the center to the far left |
+| oxa | to go from the left to the far right |
+| oxo | to stay on the left |
+| oxu | to go from the left to the far left |
+| uxa | to go from the far left to the far right |
+| uxe | to go from the far left to the right |
+| uxi | to go from the far left to the center |
+| uxo | to go from the far left to the left |
+| uxu | to stay on the far left |
+| aya | to stay at the far front |
+| aye | to go back from the far front to the front |
+| ayi | to go back from the far front to the center |
+| ayo | to go back from the far front to the back |
+| ayu | to go back from the far front to the far back |
+| eya | to go forward from the front to the far front |
+| eye | to stay at the front |
+| eyo | to go back from the front to the back |
+| eyu | to go back from the front to the far back |
+| iya | to go forward from the center to the far front |
+| iyi | to stay in the center (front to back) |
+| iyu | to go back from the center to the far back |
+| oya | to go forward from the back to the far front |
+| oye | to go forward from the back to the front |
+| oyo | to stay at the back |
+| oyu | to go back from the back to the far back |
+| uya | to go forward from the far back to the far front |
+| uye | to go forward from the far back to the front |
+| uyi | to go forward from the far back to the center |
+| uyo | to go forward from the far back to the back |
+| uyu | to stay at the far back |
+| aza | to stay at the very top |
+| aze | to go down from the very top to near the top |
+| azi | to go down from the very top to the middle |
+| azo | to go down from the very top to near the bottom |
+| azu | to go down from the very top to the very bottom |
+| eza | to go up from above to the very top |
+| eze | to stay up above |
+| ezo | to go down from above to near the bottom |
+| ezu | to go down from above to the very bottom |
+| iza | to go up from the middle to the very top |
+| oza | to go up from below to the very top |
+| oze | to go up from below to near the top |
+| ozo | to stay down below |
+| ozu | to go down from below to the very bottom |
+| uza | to go up from the very bottom to the very top |
+| uze | to go up from the very bottom to near the top |
+| uzi | to go up from the very bottom to the middle |
+| uzo | to go up from the very bottom to near the bottom |
+| uzu | to stay at the very bottom |
 
 ## Music in groups
 
@@ -6461,6 +6521,7 @@
 | ebrida | bell tower |
 | ubriri | cinnamon |
 | irbiva | trap |
+| abra | to feel |
 
 ## Papers
 
@@ -6527,6 +6588,11 @@
 | yi | center (in depth) |
 | yo | behind, back |
 | yu | far behind |
+| ay | from the far front |
+| ey | from the front |
+| iy | from the center (in depth) |
+| oy | from the back |
+| uy | from the far back |
 
 ## Particle, form and limit
 
@@ -6547,6 +6613,11 @@
 | zi | in the middle (in height) |
 | zo | below, down, low |
 | zu | at the very bottom, deep, low-pitched |
+| az | from the very top |
+| ez | from above |
+| iz | from the middle (in height) |
+| oz | from below |
+| uz | from the very bottom |
 
 ## Particle, knowledge
 
@@ -6669,6 +6740,11 @@
 | xi | center |
 | xo | left, to the left |
 | xu | far left |
+| ax | from the far right |
+| ex | from the right |
+| ix | from the center (side to side) |
+| ox | from the left |
+| ux | from the far left |
 
 ## Particle, time
 
@@ -7803,7 +7879,6 @@
 | ibrihi | reflection |
 | usahi | sound of closing |
 | asuhi | sound of opening |
-| aya | to feel |
 | bosohi | sound of footsteps |
 | irbohi | stench |
 | prikevi | to paint (a surface), to color |
@@ -10053,11 +10128,11 @@
 | agiga | traffic jam, stop and go |
 | iloli | cause and effect |
 | imomi | the rules of the game |
-| izi | balance, equilibrium |
-| iyi | yin-yang |
+| izi | balance, equilibrium, to stay in the middle |
+| azuza | yin-yang |
 | ili | oneness, unity |
 | ara | aura |
-| eze | zen |
-| aza | nirvana |
+| eyiye | zen |
+| aziza | nirvana |
 | ikeki | to speak and listen |
 | ikiki | to pay attention |

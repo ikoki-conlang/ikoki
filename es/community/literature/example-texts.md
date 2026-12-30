@@ -118,7 +118,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Da gi ahiru. | Esto es verdad. |
 | Kre ahizu. | Estoy seguro. |
 | Kre alimu. | Tengo valor. |
-| Ba aya erimo. | Siento nostalgia. |
+| Ba abra erimo. | Siento nostalgia. |
 | Kre mera. | Tengo esperanza. |
 | Bi gi abinu. | Ella es generosa. |
 | Bi gi umiga. | Él es perezoso. |
@@ -687,7 +687,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| — Afimu tine. Be aya ke? | — Buenos días. ¿Qué siente? |
+| — Afimu tine. Be abra ke? | — Buenos días. ¿Qué siente? |
 | — Kre eribo pi bise, la hu bivu afimu. | — Tengo dolor en el pecho, y no respiro bien. |
 | — Sa ko? | — ¿Desde cuándo? |
 | — Sa une tina. | — Desde hace tres días. |
@@ -835,7 +835,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Agi po xe beso. | Empieza con la mano derecha. |
 | Gerivi gifi pa geya uno, pe igo. | Toca la escala musical de do mayor, sin prisa. |
-| Aya gizi: uno, uni, une, una. | Siente el pulso musical: uno, dos, tres, cuatro. |
+| Abra gizi: uno, uni, une, una. | Siente el pulso musical: uno, dos, tres, cuatro. |
 | Gazi iti uno gizi, la gaze iti uni. | La negra dura un pulso musical, y la blanca dura dos. |
 | Ti, gerivi gixu, la avu goxa. | Ahora, toca pianissimo, y haz un crescendo. |
 | Gihi una gi geha pi da geyi. | El fa es sostenido en esta tonalidad. |
@@ -990,7 +990,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Voti avu utefa preki. | El motor hace un sonido antiguo. |
 | Vopo osia vove, la bavi voto. | El mecánico quita un tornillo, y mira el cilindro. |
-| Ba aya proki pa peli pi baxa la pi buya. | Siento el olor a aceite en el cabello y en la piel. |
+| Ba abra proki pa peli pi baxa la pi buya. | Siento el olor a aceite en el cabello y en la piel. |
 | Bim bafi gi amiru: vide egi agi. | Su rostro está feliz: el auto empieza de nuevo. |
 
 ## El pirata y el guía
@@ -1010,7 +1010,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Bam bila gi abitu: bi eko po na biti. | Mi hermana es extrovertida: habla con todas las personas. |
 | Bam bilo gi amimu, la ba gi umima. | Mi hermano es realista, y yo soy soñador. |
 | Ko bi kre emilo, bi irbe. | Cuando ella está celosa, se calla. |
-| Lumi gi ake ke efa biti aya. | Empatía es saber lo que otra persona siente. |
+| Lumi gi ake ke efa biti abra. | Empatía es saber lo que otra persona siente. |
 
 ## Día de examen
 
@@ -1130,7 +1130,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Afimu tine. Be aya ke? | Buenos días. ¿Qué sientes? |
+| Afimu tine. Be abra ke? | Buenos días. ¿Qué sientes? |
 | Bam basa eribovi, la ba kre boro. | Me duele la cabeza, y tengo fiebre. |
 | Sa ko? | ¿Desde cuándo? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | Desde hace dos días. Por la noche, es más fuerte. |

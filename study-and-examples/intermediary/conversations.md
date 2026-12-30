@@ -38,7 +38,7 @@
 
 | Ikoki | English |
 |---|---|
-| Afimu tine. Be aya ke? | Good morning. What do you feel? |
+| Afimu tine. Be abra ke? | Good morning. What do you feel? |
 | Bam basa eribovi, la ba kre boro. | My head hurts, and I have a fever. |
 | Sa ko? | Since when? |
 | Sa uni tina. Pi tinu, da gi fe agisu. | For two days. At night, it is stronger. |
@@ -435,3 +435,14 @@
 | Ufu kepi lu kopi pa napi. | Only card or payment slip. |
 | Vali to adi tizi. | The package arrived today. |
 | Bri kano pa sisi pi kasu pa nemi. | Look at the barcode on the sales receipt. |
+
+## In the elevator
+
+| Ikoki | English |
+|---|---|
+| Izesi uza. | The elevator goes up from the very bottom to the very top. |
+| Preki ade ez. | The sound comes from above. |
+| Pradi axu pi dari. | The bird goes from the far right to the far left in the sky. |
+| Prido to izo ez dosi. | The cat went down off the table. |
+| Gibi to ade oy. | The ball came from behind. |
+| Ba oxo. | I stay on the left. |
