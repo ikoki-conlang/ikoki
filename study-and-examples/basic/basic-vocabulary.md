@@ -44,7 +44,7 @@ Start here. Learn a group a day, and say each word aloud.
 | *prife* | rice |
 | *prefi* | meat |
 | *prosi* | soup |
-| *prani* | apple |
+| *prene* | apple |
 
 ## City and travel
 

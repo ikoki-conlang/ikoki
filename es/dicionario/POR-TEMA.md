@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-8606 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
+8609 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -1590,7 +1590,7 @@
 | sefu | verde oscuro |
 | sifa | blanco |
 | sifara | cisne |
-| sifari | margarita |
+| prelu | margarita |
 | sifaru | jazmín |
 | sife | crema (el color) |
 | sifi | gris |
@@ -1700,10 +1700,10 @@
 | prisi | comida |
 | prisisu | pienso |
 | prisivi | alimentar |
-| priso | fruta |
-| prisodi | huerto de frutales |
-| prisohi | naturaleza muerta |
-| prisosu | hueso de fruta, carozo |
+| prani | fruta |
+| pranidi | huerto de frutales |
+| pranihi | naturaleza muerta |
+| pranisu | hueso de fruta, carozo |
 | prisu | postre, dulce |
 | prosa | guiso |
 | prose | ensalada |
@@ -1736,7 +1736,7 @@
 | prifisu | ñoquis |
 | apusi | relleno |
 | esisi | cobertura |
-| prosisu | caldo |
+| prosu | caldo |
 
 ## Comidas del día
 
@@ -3595,25 +3595,25 @@
 
 | Palabra | Español |
 |---|---|
-| prana | sandía |
-| prane | mango |
-| prani | manzana |
-| prano | ciruela |
-| pranu | cereza |
+| pranira | sandía |
+| prano | mango |
+| prene | manzana |
+| pranuru | ciruela |
+| praniru | cereza |
 | prena | plátano, banana |
-| prene | pera |
+| preneri | pera |
 | preni | naranja (la fruta) |
 | preno | limón |
 | prenu | uva |
 | prenudi | viñedo |
-| prina | coco |
+| prane | coco |
 | prine | nuez |
 | prini | grano |
-| prinire | avena |
+| prinu | avena |
 | priniro | cebada |
-| prino | maíz |
-| prinosu | palomitas de maíz |
-| prinu | trigo |
+| prina | maíz |
+| prinasu | palomitas de maíz |
+| prino | trigo |
 | prona | calabaza, zapallo |
 | pronaru | calabacín |
 | prone | tomate |
@@ -3626,9 +3626,9 @@
 | pruni | zanahoria |
 | pruno | cebolla |
 | prunu | ajo |
-| vineri | durazno, melocotón |
+| pranu | durazno, melocotón |
 | baxiri | kiwi |
-| pranari | melón |
+| praniri | melón |
 | prineri | almendra |
 | prineru | avellana |
 | prinera | castaña |
@@ -3638,8 +3638,8 @@
 | pruluru | frambuesa |
 | priluru | mora, zarzamora |
 | sofiru | arándano |
-| pranera | papaya |
-| prinari | castaña de cajú, anacardo |
+| pranora | papaya |
+| praneri | castaña de cajú, anacardo |
 | preniri | mandarina |
 | viliri | granada (la fruta) |
 | pronera | caqui |
@@ -5197,15 +5197,15 @@
 | pi iki pa obo | a su manera (de ellos) |
 | pi vimo pa be | a su servicio |
 | po ahizu | con certeza |
-| prani dire | manzano |
-| prano dire | ciruelo |
-| pranu dire | cerezo |
+| prene dire | manzano |
+| pranuru dire | ciruelo |
+| praniru dire | cerezo |
 | prena dire | bananero |
-| prene dire | peral |
+| preneri dire | peral |
 | preni dire | naranjo |
 | preno dire | limonero |
 | prenu dire | vid, parra |
-| prina dire | cocotero |
+| prane dire | cocotero |
 | prine dire | nogal |
 | proferi dire | aguacate (árbol) |
 | proliri dire | higuera |
@@ -5652,7 +5652,7 @@
 | prama | miel |
 | prame | chocolate |
 | prami | golosina |
-| pramo | galleta |
+| praso | galleta |
 | pramu | caramelo, dulce |
 | prema | pizza |
 | preme | sándwich |
@@ -5951,7 +5951,7 @@
 | safari | azafrán |
 | paluri | menta, hierbabuena |
 | propuru | cilantro |
-| prinuri | comino |
+| prinori | comino |
 
 ## Insectos
 
@@ -7029,6 +7029,9 @@
 | proteki | arácnido |
 | protiki | molusco |
 | pruguki | crustáceo |
+| prenoki | cítrico |
+| pruneki | tubérculo |
+| praliki | conífera |
 
 ## Música en grupo
 
@@ -7056,7 +7059,7 @@
 | aridi | este (punto cardinal) |
 | dara | universo |
 | dare | sol |
-| darera | girasol |
+| prela | girasol |
 | dareri | hierba de San Juan |
 | dareru | manzanilla |
 | dari | cielo |
@@ -7067,7 +7070,7 @@
 | prego | lobo |
 | dire | árbol |
 | direbi | druida |
-| direra | roble |
+| prala | roble |
 | direri | orquídea |
 | diri | naturaleza |
 | dirihi | paisaje |
@@ -7896,49 +7899,49 @@
 | dera | hierba |
 | deri | plantín, planta joven |
 | padiri | musgo |
-| prala | selva |
+| prola | selva |
 | prale | palmera |
 | prali | pino |
 | pralira | araucaria |
-| prela | ramo de flores |
+| prelisa | ramo de flores |
 | prele | rosa (la flor) |
 | preli | flor |
 | preliru | colibrí |
 | prelivi | florecer |
-| prelo | pétalo |
+| prelisi | pétalo |
 | prelovi | marchitarse |
-| prelu | brote, botón de flor |
-| preluvi | brotar |
-| prila | arbusto |
-| prile | enredadera, liana |
+| prilo | brote, botón de flor |
+| prilovi | brotar |
+| pralu | arbusto |
+| izeri | enredadera, liana |
 | prilesi | canasta, cesto |
 | prili | planta |
 | prilidi | invernadero |
-| prilo | tallo |
-| prilosa | tronco |
+| prile | tallo |
+| prila | tronco |
 | prilu | espina |
 | prilura | cactus |
-| priluri | piña, ananá |
-| prola | césped |
+| prana | piña, ananá |
+| prolodi | césped |
 | prole | huerta, plantación |
 | proli | jardín |
 | prolidi | glorieta (de jardín) |
 | proliri | higo |
 | prolo | pasto (hierba), grama |
-| prolora | bambú |
+| pralo | bambú |
 | prolori | hierba alta |
 | prolosi | heno |
 | proloso | paja |
 | prolovi | desmalezar |
-| prolu | alga |
+| yeliri | alga |
 | pruli | raíz |
 | prulu | semilla |
 | pruluri | fresa, frutilla |
 | prufuri | arce |
 | vosiri | tulipán |
-| prelari | lirio, azucena |
+| prelo | lirio, azucena |
 | prelisu | polen |
-| direrasu | bellota |
+| pralasu | bellota |
 | pralisi | piña de pino |
 
 ## Plazos
@@ -9205,10 +9208,10 @@
 | propi | espinaca |
 | properi | brócoli |
 | propori | apio |
-| preluri | espárrago |
+| prilori | espárrago |
 | pruliri | nabo |
 | pruliru | rábano |
-| prelora | alcachofa |
+| prelira | alcachofa |
 | pruperi | quimbombó, okra |
 | prupori | chayote |
 

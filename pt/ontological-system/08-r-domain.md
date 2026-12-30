@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.054a_
+_Versão 0.055a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Vida e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prama* mel | *prame* chocolate | *prami* guloseima | *pramo* bolacha | *pramu* bala, caramelo |
+| **A** | *prama* mel | *prame* chocolate | *prami* guloseima |  | *pramu* bala, caramelo |
 | **E** | *prema* pizza | *preme* sanduíche | *premi* salgadinho, salgado de festa | *premo* batata frita | *premu* amendoim |
 | **I** | *prima* sorvete | *prime* rosquinha | *primi* açúcar | *primo* pirulito | *primu* chiclete |
 | **O** | *proma* cachaça | *prome* cerveja | *promi* refrigerante | *promo* suco |  |
@@ -146,13 +146,13 @@ Vida e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prasa* bolo | *prase* pão | *prasi* massa |  |  |
+| **A** | *prasa* bolo | *prase* pão | *prasi* massa | *praso* bolacha, biscoito |  |
 | **E** | *presa* almoço | *prese* jantar | *presi* refeição | *preso* café da manhã | *presu* petisco |
-| **I** | *prisa* banquete | *prise* lanche | *prisi* comida | *priso* fruta | *prisu* sobremesa |
-| **O** | *prosa* ensopado | *prose* salada | *prosi* sopa | *proso* molho |  |
+| **I** | *prisa* banquete | *prise* lanche | *prisi* comida |  | *prisu* sobremesa, doce |
+| **O** | *prosa* ensopado | *prose* salada | *prosi* sopa | *proso* molho | *prosu* caldo |
 | **U** | *prusa* vinho, a bebida | *pruse* café | *prusi* bebida | *pruso* leite | *prusu* chá |
 
-**Palavras maiores:** *prasasu* panqueca, *prasesi* torradeira, *prasivi* amassar a massa, sovar, *presavi* almoçar, *presevi* jantar, *presihi* cardápio, *presivi* fazer a refeição, *prisibi* cozinheiro, cozinheira, *prisidi* cozinha, *prisidu* despensa, *prisisu* ração, *prisivi* alimentar, *prisodi* pomar, *prisohi* natureza-morta, *prisosu* caroço, *prosisu* caldo, *prusasi* vinagre, *prusesi* cafeteira, *prusovi* ordenhar.
+**Palavras maiores:** *prasasu* panqueca, *prasesi* torradeira, *prasivi* amassar a massa, sovar, *presavi* almoçar, *presevi* jantar, *presihi* cardápio, *presivi* fazer a refeição, *prisibi* cozinheiro, cozinheira, *prisidi* cozinha, *prisidu* despensa, *prisisu* ração, *prisivi* alimentar, *prusasi* vinagre, *prusesi* cafeteira, *prusovi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -188,13 +188,13 @@ Vida e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prana* melancia | *prane* manga, a fruta | *prani* maçã | *prano* ameixa | *pranu* cereja |
-| **E** | *prena* banana | *prene* pera | *preni* laranja | *preno* limão | *prenu* uva |
-| **I** | *prina* coco | *prine* noz | *prini* grão | *prino* milho | *prinu* trigo |
+| **A** | *prana* abacaxi | *prane* coco | *prani* fruta | *prano* manga, a fruta | *pranu* pêssego |
+| **E** | *prena* banana | *prene* maçã | *preni* laranja, a fruta | *preno* limão | *prenu* uva |
+| **I** | *prina* milho | *prine* noz | *prini* grão | *prino* trigo | *prinu* aveia |
 | **O** | *prona* abóbora | *prone* tomate | *proni* verdura | *prono* pimenta | *pronu* azeitona |
 | **U** | *pruna* mandioca | *prune* batata | *pruni* cenoura | *pruno* cebola | *prunu* alho |
 
-**Palavras maiores:** *pranari* melão, *pranera* mamão, *preniri* tangerina, bergamota, *prenosi* limonada, *prenudi* vinhedo, parreiral, *prenusu* uva-passa, passa, *prinari* caju, *prinera* castanha, *prineri* amêndoa, *prineru* avelã, *prinire* aveia, *priniro* cevada, *prinisi* cereal, *prinosu* pipoca, *prinuri* cominho, *pronaru* abobrinha, *pronera* caqui, *pronesi* ketchup, *pronosi* mostarda, *pronusi* azeite, *prunesi* purê.
+**Palavras maiores:** *praneri* caju, *pranidi* pomar, *pranihi* natureza-morta, *pranira* melancia, *praniri* melão, *praniru* cereja, *pranisu* caroço, *pranora* mamão, *pranuru* ameixa, *preneri* pera, *preniri* tangerina, bergamota, *prenoki* cítrico, *prenosi* limonada, *prenudi* vinhedo, parreiral, *prenusu* uva-passa, passa, *prinasu* pipoca, *prinera* castanha, *prineri* amêndoa, *prineru* avelã, *priniro* cevada, *prinisi* cereal, *prinori* cominho, *pronaru* abobrinha, *pronera* caqui, *pronesi* ketchup, *pronosi* mostarda, *pronusi* azeite, *pruneki* tubérculo, *prunesi* purê.
 
 ## R-D: Bichos conhecidos
 
@@ -216,13 +216,13 @@ Vida e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prala* selva | *prale* palmeira | *prali* pinheiro |  |  |
-| **E** | *prela* buquê | *prele* rosa, a flor | *preli* flor | *prelo* pétala | *prelu* broto |
-| **I** | *prila* arbusto | *prile* trepadeira | *prili* planta | *prilo* caule | *prilu* espinho |
-| **O** | *prola* gramado | *prole* horta, plantação | *proli* jardim | *prolo* grama | *prolu* alga |
+| **A** | *prala* carvalho | *prale* palmeira | *prali* pinheiro | *pralo* bambu | *pralu* arbusto |
+| **E** | *prela* girassol | *prele* rosa, a flor | *preli* flor | *prelo* lírio | *prelu* margarida |
+| **I** | *prila* tronco | *prile* caule, talo | *prili* planta | *prilo* broto, botão de flor | *prilu* espinho |
+| **O** | *prola* selva | *prole* horta, plantação | *proli* jardim | *prolo* grama |  |
 | **U** |  |  | *pruli* raiz |  | *prulu* semente |
 
-**Palavras maiores:** *pralira* araucária, *pralisi* pinha, *prelari* lírio, *preliru* beija-flor, *prelisu* pólen, *prelivi* florescer, *prelora* alcachofra, *prelovi* murchar, *preluri* aspargo, *preluvi* brotar, *prilesi* cesto, *prilidi* estufa, *prilidu* vaso de planta, *prilosa* tronco, *prilura* cacto, *priluri* abacaxi, *priluru* amora, *prolidi* gazebo, *proliri* figo, *prolivi* jardinar, jardinagem, *prolora* bambu, *prolori* capim, *prolosi* feno, *proloso* palha, *prolovi* capinar, *pruliri* nabo, *pruliru* rabanete, *prulura* goiaba, *pruluri* morango, *pruluru* framboesa.
+**Palavras maiores:** *pralasu* bolota (do carvalho), *praliki* conífera, *pralira* araucária, *pralisi* pinha, *prelira* alcachofra, *preliru* beija-flor, *prelisa* buquê, *prelisi* pétala, *prelisu* pólen, *prelivi* florescer, *prelovi* murchar, *prilesi* cesto, *prilidi* estufa, *prilidu* vaso de planta, *prilori* aspargo, *prilovi* brotar, *prilura* cacto, *priluru* amora, *prolidi* gazebo, *proliri* figo, *prolivi* jardinar, jardinagem, *prolodi* gramado, *prolori* capim, *prolosi* feno, *proloso* palha, *prolovi* capinar, *pruliri* nabo, *pruliru* rabanete, *prulura* goiaba, *pruluri* morango, *pruluru* framboesa.
 
 ## R-X: Cuidados médicos
 

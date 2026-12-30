@@ -210,7 +210,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba hu gle prudi. | I don't like fish. | Eu não gosto de peixe. |
 | Hu kre name. | I don't have money. | Eu não tenho dinheiro. |
 | Ba to hu bri prido. | I didn't see the cat. | Eu não vi o gato. |
-| To bavu prani. | I ate an apple. | Eu comi uma maçã. |
+| To bavu prene. | I ate an apple. | Eu comi uma maçã. |
 | To udi viso. | I lost the key. | Eu perdi a chave. |
 | To ika bem kohu. | I forgot your name. | Eu esqueci o seu nome. |
 | To idu kahe. | I found the book. | Eu encontrei o livro. |
@@ -938,7 +938,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Aise priso, la preyi pruno. | Wash the fruit, and chop the onion. | Lave as frutas, e pique a cebola. |
+| Aise prani, la preyi pruno. | Wash the fruit, and chop the onion. | Lave as frutas, e pique a cebola. |
 | Praya prefi, po gro pa pronusi. | Fry the meat, with a little olive oil. | Frite a carne, com um pouco de azeite. |
 | Prife eti gi ariyu, lo prefi ite gi uyira. | The rice is already cooked, but the meat is still raw. | O arroz já está cozido, mas a carne ainda está crua. |
 | Nuku pa prafe gi hu ine. | A pinch of salt is enough. | Uma pitada de sal é suficiente. |
@@ -967,7 +967,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Pi tine, daxabi eda pu dixa. | In the morning, the gaucho goes to the pasture. | De manhã, o gaúcho vai para o pasto. |
 | Prepibi prusovi, epe dixe. | The cowboy milks, beside the corral. | O vaqueiro ordenha, ao lado do curral. |
-| Prapabi pripuvi prino atu teli. | The farmer sows the corn before the rain. | O agricultor semeia o milho antes da chuva. |
+| Prapabi pripuvi prina atu teli. | The farmer sows the corn before the rain. | O agricultor semeia o milho antes da chuva. |
 | Pripa to gi afimu pi da tanu. | The harvest was good this year. | A colheita foi boa neste ano. |
 
 ## The garden · Proli

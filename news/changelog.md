@@ -4,6 +4,14 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.055a (December 2026)
+
+Plants and food are in order too.
+
+- **Nine rows with a single kind each:** trees, flowers, parts of the plant, green areas, two rows of fruit, grains, baked goods and what comes from the pot. *prana* pineapple, *prane* coconut, *prani* fruit, *prano* mango, *pranu* peach.
+- **The less common ones gained a syllable,** the same way in the four languages: *pranira* watermelon, *praniri* melon and *praniru* cherry are a big, a medium and a small fruit.
+- **Three more mothers with *-ki*:** *prenoki* citrus, *pruneki* tuber and *praliki* conifer.
+
 ## 0.054a (December 2026)
 
 The animals are in order, and every row has a mother.

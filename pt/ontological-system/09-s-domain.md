@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.054a_
+_Versão 0.055a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Forma e comparação.
 | **O** | *sofa* azul-claro | *sofe* turquesa | *sofi* azul | *sofo* anil | *sofu* azul-escuro |
 | **U** | *sufa* rosa, a cor | *sufe* lilás | *sufi* roxo | *sufo* magenta | *sufu* vinho, a cor |
 
-**Palavras maiores:** *safabi* loiro, *safara* ipê, *safari* açafrão, *safebi* ruivo, *safiru* joaninha, *safusu* sarda, *seferi* pistache, *sifara* cisne, *sifari* margarida, *sifaru* jasmim, *sifasi* alvejante, água sanitária, *sifibi* grisalho, *sofiru* mirtilo, *sufari* flamingo, *sufiri* lavanda.
+**Palavras maiores:** *safabi* loiro, *safara* ipê, *safari* açafrão, *safebi* ruivo, *safiru* joaninha, *safusu* sarda, *seferi* pistache, *sifara* cisne, *sifaru* jasmim, *sifasi* alvejante, água sanitária, *sifibi* grisalho, *sofiru* mirtilo, *sufari* flamingo, *sufiri* lavanda.
 
 ## S-H: Sinais
 

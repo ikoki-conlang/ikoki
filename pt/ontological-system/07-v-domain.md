@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.054a_
+_Versão 0.055a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -194,7 +194,7 @@ Fazer e quantidade.
 | **O** | *vona* decote |  | *voni* molde | *vono* bolso | *vonu* bainha |
 | **U** | *vuna* roupa colorida | *vune* estampa xadrez, tecido xadrez | *vuni* estampa | *vuno* listra | *vunu* estampa de bolinhas |
 
-**Palavras maiores:** *vanavi* bordar, *vanibi* costureira, *vanidu* ponto, de costura, *vanovi* remendar, *venovi* abotoar, *vineri* pêssego, *vinibi* múmia, *vinida* acampamento, *vinide* barraca, *vinidi* cabideiro, *vinisa* terno, *viniso* feltro, *vinisu* retalho, *vinivi* vestir, *vunari* pavão, *vunora* zebra, *vunoru* texugo.
+**Palavras maiores:** *vanavi* bordar, *vanibi* costureira, *vanidu* ponto, de costura, *vanovi* remendar, *venovi* abotoar, *vinibi* múmia, *vinida* acampamento, *vinide* barraca, *vinidi* cabideiro, *vinisa* terno, *viniso* feltro, *vinisu* retalho, *vinivi* vestir, *vunari* pavão, *vunora* zebra, *vunoru* texugo.
 
 ## V-D: Viagem
 

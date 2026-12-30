@@ -118,7 +118,7 @@
 |---|---|
 | Visi pa asu gi ki? | ¿Dónde está el abridor? |
 | Di gi pi dazu, po visi pa bavu. | Está en el cajón, con los cubiertos. |
-| Te avu prasasu po vineri. | Voy a hacer panqueques con durazno. |
+| Te avu prasasu po pranu. | Voy a hacer panqueques con durazno. |
 | Vasusi pa da vaso hu asu. | La tapa de esta botella no se abre. |
 | Uku pronosi la profosi iri pi vaka? | ¿Hay mostaza y mayonesa en la heladera? |
 | Iri pronosi, lo hu iri pronesi. | Hay mostaza, pero no hay kétchup. |
@@ -172,7 +172,7 @@
 
 | ikoki | Español |
 |---|---|
-| Bavi, basiri pri bavu prolora. | Mira, el panda está comiendo bambú. |
+| Bavi, basiri pri bavu pralo. | Mira, el panda está comiendo bambú. |
 | Pregeri gi fe abivu efe basasari. | El leopardo es más rápido que el rinoceronte. |
 | Ireri ire odixo tina. | El koala duerme todo el día. |
 | Dureru bizi pi dure. | La nutria nada en el río. |
@@ -225,8 +225,8 @@
 | ikoki | Español |
 |---|---|
 | Oko nevi duno uni preniri? | ¿Cuánto cuesta la docena de mandarinas? |
-| Duno tra Heali. La pranera gi afimu. | Diez reales. La papaya también está buena. |
-| Mi uno pranera, uni prulura la une pronera. | Quiero una papaya, dos guayabas y tres caquis. |
+| Duno tra Heali. La pranora gi afimu. | Diez reales. La papaya también está buena. |
+| Mi uno pranora, uni prulura la une pronera. | Quiero una papaya, dos guayabas y tres caquis. |
 | Uku kre propuru lu paluri? | ¿Tienes cilantro o menta? |
 | Tizi, ufu iri paluri. | Hoy solo hay menta. |
 | Gi afimu. Uku ubri prune gi apitu? | Está bien. ¿La batata dulce está fresca? |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.054a_
+_バージョン0.055a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ _バージョン0.054a_
 | **O** | *sofa* 水色 | *sofe* ターコイズ | *sofi* 青 | *sofo* 藍色 | *sofu* 紺色 |
 | **U** | *sufa* ピンク | *sufe* 薄紫 | *sufi* 紫 | *sufo* マゼンタ | *sufu* ワインレッド |
 
-**もっと長い単語：** *safabi* 金髪の、*safara* イペー（花木）、*safari* サフラン、*safebi* 赤毛の、*safiru* てんとう虫、*safusu* そばかす、*seferi* ピスタチオ、*sifara* 白鳥、*sifari* ひな菊、*sifaru* ジャスミン、*sifasi* 漂白剤、*sifibi* 白髪の、*sofiru* ブルーベリー、*sufari* フラミンゴ、*sufiri* ラベンダー。
+**もっと長い単語：** *safabi* 金髪の、*safara* イペー（花木）、*safari* サフラン、*safebi* 赤毛の、*safiru* てんとう虫、*safusu* そばかす、*seferi* ピスタチオ、*sifara* 白鳥、*sifaru* ジャスミン、*sifasi* 漂白剤、*sifibi* 白髪の、*sofiru* ブルーベリー、*sufari* フラミンゴ、*sufiri* ラベンダー。
 
 ## S-H：記号
 

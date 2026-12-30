@@ -44,7 +44,7 @@ Empieza aquí. Aprende un grupo por día, y di cada palabra en voz alta.
 | *prife* | arroz |
 | *prefi* | carne |
 | *prosi* | sopa |
-| *prani* | manzana |
+| *prene* | manzana |
 
 ## Ciudad y viaje
 

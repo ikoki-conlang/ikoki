@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.054a_
+_Versión 0.055a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Forma y comparación.
 | **O** | *sofa* celeste, azul claro | *sofe* turquesa | *sofi* azul | *sofo* añil | *sofu* azul oscuro |
 | **U** | *sufa* rosado | *sufe* lila | *sufi* morado | *sufo* magenta | *sufu* vino (el color) |
 
-**Palabras más largas:** *safabi* rubio, *safara* lapacho, *safari* azafrán, *safebi* pelirrojo, *safiru* mariquita, catarina, *safusu* peca, *seferi* pistacho, *sifara* cisne, *sifari* margarita, *sifaru* jazmín, *sifasi* lavandina, lejía, *sifibi* canoso, *sofiru* arándano, *sufari* flamenco, *sufiri* lavanda.
+**Palabras más largas:** *safabi* rubio, *safara* lapacho, *safari* azafrán, *safebi* pelirrojo, *safiru* mariquita, catarina, *safusu* peca, *seferi* pistacho, *sifara* cisne, *sifaru* jazmín, *sifasi* lavandina, lejía, *sifibi* canoso, *sofiru* arándano, *sufari* flamenco, *sufiri* lavanda.
 
 ## S-H: Signos
 

@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.054a_
+_Version 0.055a_
 
 ## Overview
 
-The dictionary has 8,606 entries. 3,422 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 8,609 entries. 3,423 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese
@@ -70,7 +70,7 @@ Two words make a compound only when each keeps its own meaning and one of them c
 
 - **days**: *tenu uno* Monday, *tenu uni* Tuesday, *tenu une* Wednesday
 - **months**: *tene uno* January, *tene uni* February
-- **trees, from the fruit**: *prani dire* apple tree, *prena dire* banana tree
+- **trees, from the fruit**: *prene dire* apple tree, *prena dire* banana tree
 - **doctors, from the organ**: *beri pa basi* ophthalmologist, *beri pa bede* cardiologist
 - **groups of animals**: *vo prudi* school of fish, *vo prati* swarm
 

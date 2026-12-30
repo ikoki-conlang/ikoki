@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.054a_
+_Version 0.055a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -124,7 +124,7 @@ Place and life.
 | **I** | *dira* forest | *dire* tree | *diri* nature | *diro* branch | *diru* leaf |
 | **U** | *dura* sea | *dure* river | *duri* lake | *duro* stream | *duru* puddle |
 
-**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *diraru* coyote, *direbi* druid, *direra* oak, *direrasu* acorn, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
+**Longer words:** *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *diraru* coyote, *direbi* druid, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
 
 ## D-S: Parts of the house
 

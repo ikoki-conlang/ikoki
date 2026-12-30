@@ -118,7 +118,7 @@
 |---|---|
 | Visi pa asu gi ki? | Where is the opener? |
 | Di gi pi dazu, po visi pa bavu. | It is in the drawer, with the cutlery. |
-| Te avu prasasu po vineri. | I am going to make pancakes with peach. |
+| Te avu prasasu po pranu. | I am going to make pancakes with peach. |
 | Vasusi pa da vaso hu asu. | The lid of this bottle does not open. |
 | Uku pronosi la profosi iri pi vaka? | Is there mustard and mayonnaise in the fridge? |
 | Iri pronosi, lo hu iri pronesi. | There is mustard, but there is no ketchup. |
@@ -172,7 +172,7 @@
 
 | Ikoki | English |
 |---|---|
-| Bavi, basiri pri bavu prolora. | Look, the panda is eating bamboo. |
+| Bavi, basiri pri bavu pralo. | Look, the panda is eating bamboo. |
 | Pregeri gi fe abivu efe basasari. | The leopard is faster than the rhinoceros. |
 | Ireri ire odixo tina. | The koala sleeps all day. |
 | Dureru bizi pi dure. | The otter swims in the river. |
@@ -225,8 +225,8 @@
 | Ikoki | English |
 |---|---|
 | Oko nevi duno uni preniri? | How much is a dozen tangerines? |
-| Duno tra Heali. La pranera gi afimu. | Ten reais. The papaya is also good. |
-| Mi uno pranera, uni prulura la une pronera. | I want a papaya, two guavas and three persimmons. |
+| Duno tra Heali. La pranora gi afimu. | Ten reais. The papaya is also good. |
+| Mi uno pranora, uni prulura la une pronera. | I want a papaya, two guavas and three persimmons. |
 | Uku kre propuru lu paluri? | Do you have cilantro or mint? |
 | Tizi, ufu iri paluri. | Today there is only mint. |
 | Gi afimu. Uku ubri prune gi apitu? | All right. Is the sweet potato fresh? |

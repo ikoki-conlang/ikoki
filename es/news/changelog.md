@@ -4,6 +4,14 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.055a (diciembre de 2026)
+
+Las plantas y la comida también están en orden.
+
+- **Nueve filas de un solo tipo cada una:** árboles, flores, partes de la planta, áreas verdes, dos de frutas, granos, lo que sale del horno y lo que sale de la olla. *prana* piña, *prane* coco, *prani* fruta, *prano* mango, *pranu* durazno.
+- **Las menos comunes ganaron una sílaba,** de la misma manera en las cuatro lenguas: *pranira* sandía, *praniri* melón y *praniru* cereza son una fruta grande, una mediana y una pequeña.
+- **Tres madres más con *-ki*:** *prenoki* cítrico, *pruneki* tubérculo y *praliki* conífera.
+
 ## 0.054a (diciembre de 2026)
 
 Los animales están en orden, y toda fila tiene una madre.

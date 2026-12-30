@@ -836,24 +836,24 @@ puza,fumaça,Ar e fumaça,,,smoke,Air and smoke,humo,煙
 uresu,pingente de gelo,Natureza,ure,pequeno objeto do frio,icicle,Nature,carámbano,つらら
 dire,árvore,Natureza,,,tree,Nature,árbol,木
 diru,folha,Natureza,,,leaf,Nature,hoja (de planta),葉
-prala,selva,Plantas,,,jungle,Plants,selva,ジャングル
+prola,selva,Plantas,,,jungle,Plants,selva,ジャングル
 prale,palmeira,Plantas,,,palm tree,Plants,palmera,やしの木
 prali,pinheiro,Plantas,,,"pine tree, pine",Plants,pino,松の木
-prela,buquê,Plantas,,,bouquet,Plants,ramo de flores,花束
+prelisa,buquê,Plantas,preli,,bouquet,Plants,ramo de flores,花束
 prele,"rosa, a flor",Plantas,,,rose,Plants,rosa (la flor),ばら
 preli,flor,Plantas,,,flower,Plants,flor,花
-prelo,pétala,Plantas,,,petal,Plants,pétalo,花びら
-prelu,"broto, botão de flor",Plantas,,,"bud, sprout",Plants,"brote, botón de flor",つぼみ、芽
-prila,arbusto,Plantas,,,bush,Plants,arbusto,やぶ、低木
-prile,"trepadeira, cipó",Plantas,,,"vine, creeper",Plants,"enredadera, liana",つる植物
+prelisi,pétala,Plantas,preli,,petal,Plants,pétalo,花びら
+prilo,"broto, botão de flor",Plantas,,,"bud, sprout",Plants,"brote, botón de flor",つぼみ、芽
+pralu,arbusto,Plantas,,,bush,Plants,arbusto,やぶ、低木
+izeri,"trepadeira, cipó",Plantas,,,"vine, creeper",Plants,"enredadera, liana",つる植物
 prili,planta,Plantas,,,plant,Plants,planta,植物
-prilo,"caule, talo",Plantas,,,"stem, stalk",Plants,tallo,茎
+prile,"caule, talo",Plantas,,,"stem, stalk",Plants,tallo,茎
 prilu,espinho,Plantas,,,thorn,Plants,espina,とげ
-prola,gramado,Plantas,,,lawn,Plants,césped,芝生
+prolodi,gramado,Plantas,prolo,,lawn,Plants,césped,芝生
 prole,"horta, plantação",Plantas,,,vegetable garden,Plants,"huerta, plantación",菜園
 proli,jardim,Plantas,,,garden,Plants,jardín,庭園
 prolo,grama,Plantas,,,grass,Plants,"pasto (hierba), grama",草
-prolu,alga,Plantas,,,seaweed,Plants,alga,海藻
+yeliri,alga,Plantas,yeli,,seaweed,Plants,alga,海藻
 pruli,raiz,Plantas,,,root,Plants,raíz,根
 prulu,semente,Plantas,,,seed,Plants,semilla,種（植物の）
 prilidi,estufa,Plantas,prili,lugar das plantas,greenhouse,Plants,invernadero,温室
@@ -1298,7 +1298,7 @@ prife,arroz,Comida,,,rice,Food,arroz,米、ごはん
 profa,queijo,Laticínios,,,cheese,Dairy,queso,チーズ
 profe,manteiga,Laticínios,,,butter,Dairy,mantequilla,バター
 prisa,banquete,Comida,,,banquet,Food,banquete,ごちそう、宴会
-priso,fruta,Comida,,,fruit,Food,fruta,果物
+prani,fruta,Comida,,,fruit,Food,fruta,果物
 prisi,comida,Comida,,,food,Food,comida,食べ物
 prise,lanche,Comida,,,snack,Food,merienda,おやつ、軽食
 prisu,"sobremesa, doce",Comida,,,"dessert, sweet",Food,"postre, dulce",デザート
@@ -1851,7 +1851,7 @@ afimu kimi,bom senso,Expressão,,boa razão,common sense,Expressions,sentido com
 ope haki,desconversar,Expressão,,contornar a pergunta,to change the subject,Expressions,cambiar de tema,話題を変える
 ise vibi,"tirar a roupa, despir",Expressão,,destapar a roupa,to undress,Expressions,"quitarse la ropa, desvestir",服を脱ぐ
 ukliso,lenha,"Encontro, pares",ukli,objeto de ligar,firewood,Pairs of actions,leña,たきぎ、まき
-prilosa,tronco,Plantas,prilo,grande objeto de caule,trunk,Plants,tronco,木の幹
+prila,tronco,Plantas,,,trunk,Plants,tronco,木の幹
 gimihi,xadrez,Xadrez,gimi,saber do jogo,chess,Chess,ajedrez,チェス
 afimu tino,boa tarde,Expressão,,boa tarde,good afternoon,Expressions,buenas tardes,こんにちは（午後）
 afitu baya,sangue jovem,Expressão,,sangue novo,young blood,Expressions,sangre joven,若い力（若い血）
@@ -2170,21 +2170,21 @@ teve,desafio,Acontecimentos,,,challenge,Happenings,desafío,挑戦、課題
 deyo,acidente,Desastres,,,accident,Disasters,accidente,事故
 tivo,obstáculo,Acontecimentos,,,obstacle,Happenings,obstáculo,障害、妨げ
 tivu,crise,Acontecimentos,,,crisis,Happenings,crisis,危機
-prana,melancia,Colheita,,,watermelon,Harvest,sandía,すいか
-prane,"manga, a fruta",Colheita,,,mango,Harvest,mango,マンゴー
-prani,maçã,Colheita,,,apple,Harvest,manzana,りんご
-prano,ameixa,Colheita,,,plum,Harvest,ciruela,プラム、すもも
-pranu,cereja,Colheita,,,cherry,Harvest,cereza,さくらんぼ
+pranira,melancia,Colheita,prani,,watermelon,Harvest,sandía,すいか
+prano,"manga, a fruta",Colheita,,,mango,Harvest,mango,マンゴー
+prene,maçã,Colheita,,,apple,Harvest,manzana,りんご
+pranuru,ameixa,Colheita,pranu,,plum,Harvest,ciruela,プラム、すもも
+praniru,cereja,Colheita,prani,,cherry,Harvest,cereza,さくらんぼ
 prena,banana,Colheita,,,banana,Harvest,"plátano, banana",バナナ
-prene,pera,Colheita,,,pear,Harvest,pera,洋なし
+preneri,pera,Colheita,prene,,pear,Harvest,pera,洋なし
 preni,"laranja, a fruta",Colheita,,,orange (fruit),Harvest,naranja (la fruta),オレンジ
 preno,limão,Colheita,,,"lemon, lime",Harvest,limón,レモン、ライム
 prenu,uva,Colheita,,,grape,Harvest,uva,ぶどう
-prina,coco,Colheita,,,coconut,Harvest,coco,ココナッツ
+prane,coco,Colheita,,,coconut,Harvest,coco,ココナッツ
 prine,noz,Colheita,,,"nut, walnut",Harvest,nuez,くるみ、ナッツ
 prini,grão,Colheita,,,grain,Harvest,grano,穀物、粒
-prino,milho,Colheita,,,corn,Harvest,maíz,とうもろこし
-prinu,trigo,Colheita,,,wheat,Harvest,trigo,小麦
+prina,milho,Colheita,,,corn,Harvest,maíz,とうもろこし
+prino,trigo,Colheita,,,wheat,Harvest,trigo,小麦
 prona,abóbora,Colheita,,,"pumpkin, squash",Harvest,"calabaza, zapallo",かぼちゃ
 prone,tomate,Colheita,,,tomato,Harvest,tomate,トマト
 proni,verdura,Colheita,,,"leafy vegetable, greens",Harvest,verdura,葉物野菜
@@ -2225,7 +2225,7 @@ dun,"baque, tombo",Som ou reação,,,"thud, tumble",Sound or reaction,"golpe sor
 ga pili,derreter,Expressão,,tornar-se água,to melt,Expressions,derretirse,溶ける
 ga pali,congelar,Expressão,,tornar-se gelo,to freeze,Expressions,congelarse,凍る
 diruro,trevo,Natureza,diru,vida de folha,clover,Nature,trébol,クローバー
-preluvi,brotar,Plantas,prelu,ação de broto,to sprout,Plants,brotar,芽を出す
+prilovi,brotar,Plantas,prilo,,to sprout,Plants,brotar,芽を出す
 bahi,tossir,Ações do corpo,,,to cough,Actions of the body,toser,せきをする
 baha,espirrar,Ações do corpo,,,to sneeze,Actions of the body,estornudar,くしゃみをする
 bahe,gargalhar,Ações do corpo,,,to laugh out loud,Actions of the body,reír a carcajadas,大笑いする
@@ -2242,7 +2242,7 @@ tek tek,tec-tec de tesoura,Som ou reação,,,snip-snip of scissors,Sound or reac
 pugu,"faísca, centelha",Fogo,,,spark,Fire,chispa,火花
 bafisi,retrato,Aparência,bafi,objeto de rosto,portrait,Looks,retrato,肖像画
 dirihi,paisagem,Natureza,diri,som ou saber de natureza,"landscape, scenery",Nature,paisaje,景色
-prisohi,natureza-morta,Comida,priso,som ou saber de fruta,still life,Food,naturaleza muerta,静物画
+pranihi,natureza-morta,Comida,prani,,still life,Food,naturaleza muerta,静物画
 peva,cera,"Material de obra, cola e tinta",,,wax,"Building material, glue and paint",cera,ろう、ワックス
 besuse,polegar,Corpo,besu,objeto de dedo,thumb,Body,pulgar,親指
 vanidu,"ponto, de costura",Costura,vani,pequeno lugar da costura,stitch,Sewing,puntada,縫い目、ステッチ（一針）
@@ -2278,11 +2278,11 @@ bize,boiar,Movimento,,,to float on water,Movement,flotar en el agua,水に浮く
 vubo,"chinelo, sandália",Roupa,,,"slipper, sandal, flip-flop",Clothes,"sandalia, chancleta",サンダル、スリッパ
 vube,"tênis, o calçado",Roupa,,,sneaker,Clothes,"zapatilla deportiva, tenis (calzado)",スニーカー
 pugivi,queimar,Elementos,pugi,ação de fogo,to burn,Elements,quemar,燃やす、焼ける
-prilesi,cesto,Plantas,prile,objeto de trepadeira,basket,Plants,"canasta, cesto",かご
+prilesi,cesto,Plantas,izeri,objeto de trepadeira,basket,Plants,"canasta, cesto",かご
 prolo vabi,chapéu de palha,Expressão,,chapéu de grama,straw hat,Expressions,sombrero de paja,麦わら帽子
 prolidi,gazebo,Plantas,proli,lugar de jardim,gazebo,Plants,glorieta (de jardín),あずまや
 afimu ade,"bem-vindo, bem-vinda",Expressão,,bem vir,welcome,Expressions,"bienvenido, bienvenida",ようこそ
-prisodi,pomar,Comida,priso,lugar de fruta,orchard,Food,huerto de frutales,果樹園
+pranidi,pomar,Comida,prani,,orchard,Food,huerto de frutales,果樹園
 proliri,figo,Plantas,proli,vida de jardim,fig,Plants,higo,いちじく
 opeso,bolha,"Ação e relação, relação",ope,objeto de virar,bubble,"Action and relation, relation",burbuja,泡、シャボン玉
 bepe,corcova,Corpo,,,hump,Body,joroba,こぶ（背中の）
@@ -2651,7 +2651,7 @@ deyu,desastre,Desastres,,,disaster,Disasters,desastre,災害
 prama,mel,Guloseimas e vícios,,,honey,Treats and vices,miel,はちみつ
 prame,chocolate,Guloseimas e vícios,,,chocolate,Treats and vices,chocolate,チョコレート
 prami,guloseima,Guloseimas e vícios,,,"treat, delicacy",Treats and vices,golosina,お菓子、ごちそう
-pramo,"bolacha, biscoito",Guloseimas e vícios,,,"cookie, cracker",Treats and vices,galleta,クッキー、ビスケット
+praso,"bolacha, biscoito",Guloseimas e vícios,,,"cookie, cracker",Treats and vices,galleta,クッキー、ビスケット
 pramu,"bala, caramelo",Guloseimas e vícios,,,candy,Treats and vices,"caramelo, dulce",あめ
 prema,pizza,Guloseimas e vícios,,,pizza,Treats and vices,pizza,ピザ
 preme,sanduíche,Guloseimas e vícios,,,sandwich,Treats and vices,sándwich,サンドイッチ
@@ -4684,7 +4684,7 @@ priyasi,batedeira,Ações da cozinha,priya,,mixer,Kitchen actions,batidora,ハ�
 preyesi,ralador,Ações da cozinha,preye,,grater,Kitchen actions,rallador,おろし金
 prusesi,cafeteira,Comida,pruse,,coffee maker,Food,cafetera,コーヒーメーカー
 prafori,"erva de tempero, tempero verde",Ingredientes,prafo,,cooking herbs,Ingredients,hierbas de cocina,香味野菜、料理用ハーブ
-priluri,abacaxi,Plantas,prilu,,pineapple,Plants,"piña, ananá",パイナップル
+prana,abacaxi,Plantas,,,pineapple,Plants,"piña, ananá",パイナップル
 proferi,abacate,Laticínios,profe,vida de manteiga,avocado,Dairy,"aguacate, palta",アボカド
 pruluri,morango,Plantas,prulu,,strawberry,Plants,"fresa, frutilla",いちご
 opizori,maracujá,Emoções,opizo,vida de paz,passion fruit,Emotions,maracuyá,パッションフルーツ
@@ -4692,7 +4692,7 @@ prayavu,refogar,Ações da cozinha,praya,pequena ação de fritar,to sauté,Kitc
 gu pali,descongelar,Expressão,,deixar de ser gelo,to thaw,Expressions,descongelar,解凍する
 prifosu,"gema de ovo, gema",Comida,prifo,pequeno objeto de ovo,egg yolk,Food,"yema de huevo, yema",卵の黄身
 prifosa,clara de ovo,Comida,prifo,grande objeto de ovo,egg white,Food,clara de huevo,卵の白身
-prisosu,caroço,Comida,priso,pequeno objeto de fruta,"pit, stone (of fruit)",Food,"hueso de fruta, carozo",果物の種（大きな）
+pranisu,caroço,Comida,prani,,"pit, stone (of fruit)",Food,"hueso de fruta, carozo",果物の種（大きな）
 premesa,hambúrguer,Guloseimas e vícios,preme,grande objeto de sanduíche,hamburger,Treats and vices,hamburguesa,ハンバーガー
 prukari,gengibre,Sentidos,pruka,vida de picante,ginger,Senses,jengibre,しょうが
 pronaru,abobrinha,Colheita,prona,pequena vida de abóbora,zucchini,Harvest,calabacín,ズッキーニ
@@ -4791,7 +4791,7 @@ ganuvi,adubar,Música em grupo,ganu,,to fertilize,Music in groups,abonar la tier
 dirovi,podar,Natureza,diro,,to prune,Nature,podar,剪定する
 prolovi,capinar,Plantas,prolo,,to weed,Plants,desmalezar,草取りをする
 prelivi,florescer,Plantas,preli,,to bloom,Plants,florecer,花が咲く
-prelovi,murchar,Plantas,prelo,,to wither,Plants,marchitarse,しおれる
+prelovi,murchar,Plantas,prelisi,,to wither,Plants,marchitarse,しおれる
 ganusi,"adubo, fertilizante",Música em grupo,ganu,,fertilizer,Music in groups,"abono, fertilizante",肥料
 prapabi,agricultor,Terra e criação,prapa,,farmer (crops),Land and livestock,agricultor,農業をする人、耕作者
 prepibi,"vaqueiro, tropeiro",Terra e criação,prepi,,"cowboy, drover",Land and livestock,"vaquero, tropero",カウボーイ、牛追い
@@ -4804,14 +4804,14 @@ prapiru,praga da lavoura,Terra e criação,prapi,pequena vida de cultivo,crop pe
 sepusi,agrotóxico,Substâncias,sepu,objeto de veneno,pesticide,Substances,pesticida,農薬
 deru,erva daninha,"Ação e relação, vida e estado",,,weed,"Action and relation, life and state",mala hierba,雑草
 prifari,soja,Comida,prifa,vida de feijão,soy,Food,soja,大豆
-prinire,aveia,Colheita,prini,vida de grão,oats,Harvest,avena,オート麦
+prinu,aveia,Colheita,,,oats,Harvest,avena,オート麦
 priniro,cevada,Colheita,prini,vida de grão,barley,Harvest,cebada,大麦
 prolori,capim,Plantas,prolo,vida de grama,tall grass,Plants,hierba alta,草むら、背の高い草
 prolosi,feno,Plantas,prolo,objeto de grama,hay,Plants,heno,干し草
 prenudi,"vinhedo, parreiral",Colheita,prenu,lugar de uva,vineyard,Harvest,viñedo,ぶどう園
 pratisi,colmeia,Insetos,prati,objeto de abelha,beehive,Insects,colmena,はちの巣（箱）
-darera,girassol,Natureza,dare,grande vida de sol,sunflower,Nature,girasol,ひまわり
-sifari,margarida,Cores,sifa,vida de branco,daisy,Colors,margarita,ひな菊、デイジー
+prela,girassol,Natureza,,,sunflower,Nature,girasol,ひまわり
+prelu,margarida,Cores,,,daisy,Colors,margarita,ひな菊、デイジー
 prilura,cacto,Plantas,prilu,grande vida de espinho,cactus,Plants,cactus,サボテン
 prusovi,ordenhar,Comida,pruso,ação de leite,to milk,Food,ordeñar,乳をしぼる
 predu,cabra,Terra e criação,,,goat,Land and livestock,cabra,やぎ
@@ -4873,7 +4873,7 @@ kiho,lápis,"Ação e relação, conhecimento",,,pencil,"Action and relation, kn
 deza,colchão,Casa,,,mattress,House,colchón,マットレス
 vinide,barraca,Costura,vini,lugar de tecido,"tent, stall",Sewing,"carpa, tienda de campaña",テント、露店
 vinida,acampamento,Costura,vini,grande lugar de tecido,"camp, camping",Sewing,campamento,野営地、キャンプ場
-prinosu,pipoca,Colheita,prino,pequeno objeto de milho,popcorn,Harvest,palomitas de maíz,ポップコーン
+prinasu,pipoca,Colheita,prina,,popcorn,Harvest,palomitas de maíz,ポップコーン
 epiboti,jejum,Impulsos,epibo,momento de fome,fasting,Drives,ayuno,断食
 betari,sereia,Pessoas,beta,vida de mulher,mermaid,People,sirena,人魚
 utefahi,"ditado, provérbio",Idade,utefa,som ou saber de muito velho,"saying, proverb",Age,"refrán, proverbio",ことわざ、格言
@@ -5117,16 +5117,16 @@ pradidi,ninho,Animais,pradi,lugar de pássaro,nest,Animals,nido,巣（鳥の）
 yudodi,toca,Relevo,yudo,lugar de buraco,"burrow, den",Relief,madriguera,巣穴
 humodu,gaiola,Julgamento,humo,pequeno lugar de prisão,cage,Judgment,jaula,おり、鳥かご
 humosu,coleira,Julgamento,humo,pequeno objeto de prisão,collar (for animals),Judgment,collar (de animal),首輪
-prani dire,macieira,Expressão,,árvore de maçã,apple tree,Expressions,manzano,りんごの木
+prene dire,macieira,Expressão,,árvore de maçã,apple tree,Expressions,manzano,りんごの木
 preni dire,laranjeira,Expressão,,árvore de laranja,orange tree,Expressions,naranjo,オレンジの木
 prena dire,bananeira,Expressão,,árvore de banana,banana tree,Expressions,bananero,バナナの木
 preno dire,limoeiro,Expressão,,árvore de limão,lemon tree,Expressions,limonero,レモンの木
-prene dire,pereira,Expressão,,árvore de pera,pear tree,Expressions,peral,洋なしの木
+preneri dire,pereira,Expressão,,árvore de pera,pear tree,Expressions,peral,洋なしの木
 prenu dire,videira,Expressão,,árvore de uva,grapevine,Expressions,"vid, parra",ぶどうの木
 proliri dire,figueira,Expressão,,árvore de figo,fig tree,Expressions,higuera,いちじくの木
-pranu dire,cerejeira,Expressão,,árvore de cereja,cherry tree,Expressions,cerezo,桜の木（さくらんぼの）
-prano dire,ameixeira,Expressão,,árvore de ameixa,plum tree,Expressions,ciruelo,プラムの木
-prina dire,coqueiro,Expressão,,árvore de coco,coconut tree,Expressions,cocotero,ココやし
+praniru dire,cerejeira,Expressão,,árvore de cereja,cherry tree,Expressions,cerezo,桜の木（さくらんぼの）
+pranuru dire,ameixeira,Expressão,,árvore de ameixa,plum tree,Expressions,ciruelo,プラムの木
+prane dire,coqueiro,Expressão,,árvore de coco,coconut tree,Expressions,cocotero,ココやし
 prine dire,nogueira,Expressão,,árvore de noz,walnut tree,Expressions,nogal,くるみの木
 proferi dire,abacateiro,Expressão,,árvore de abacate,avocado tree,Expressions,aguacate (árbol),アボカドの木
 pronu dire,oliveira,Expressão,,árvore de azeitona,olive tree,Expressions,olivo,オリーブの木
@@ -5136,10 +5136,10 @@ vo prego,"matilha, alcateia",Expressão,,grupo de lobos,"pack (of dogs, wolves)"
 vo prede,manada,Expressão,,grupo de cavalos,herd,Expressions,"tropilla, manada de caballos",群れ（家畜の）
 pregivi,rugir,Bichos do mato,pregi,ação de leão,to roar,Wild animals,rugir,ほえる（ライオンなどが）
 pralira,araucária,Plantas,prali,grande vida de pinheiro,araucaria,Plants,araucaria,パラナマツ（アラウカリア）
-prolora,bambu,Plantas,prolo,grande vida de grama,bamboo,Plants,bambú,竹
+pralo,bambu,Plantas,,,bamboo,Plants,bambú,竹
 diruri,samambaia,Natureza,diru,vida de folha,fern,Nature,helecho,しだ
 direri,orquídea,Natureza,dire,vida de árvore,orchid,Nature,orquídea,らん（花）
-direra,carvalho,Natureza,dire,grande vida de árvore,oak,Nature,roble,オーク（かしの木）
+prala,carvalho,Natureza,,,oak,Nature,roble,オーク（かしの木）
 prokira,eucalipto,Sentidos,proki,grande vida de cheiro,eucalyptus,Senses,eucalipto,ユーカリ
 safara,ipê,Cores,safa,grande vida de amarelo,ipê tree,Colors,lapacho,イペー（花木）
 urimari,salgueiro,Emoções,urima,vida de tristeza,willow,Emotions,sauce,しだれ柳
@@ -7836,9 +7836,9 @@ prifu,lentilha,Comida,,,lentil,Food,lenteja,レンズ豆
 prinisi,cereal,Comida,prini,objeto de grão,cereal,Food,cereal,シリアル
 prasasu,panqueca,Comida,prasa,pequeno objeto de bolo,pancake,Food,panqueque,パンケーキ
 primu,chiclete,Guloseimas e vícios,,,"chewing gum, gum",Treats and vices,chicle,ガム
-vineri,pêssego,Colheita,vine,ser vivo de veludo,peach,Harvest,"durazno, melocotón",桃
+pranu,pêssego,Colheita,,,peach,Harvest,"durazno, melocotón",桃
 baxiri,kiwi,Colheita,baxi,ser vivo de pelo,kiwi,Harvest,kiwi,キウイ
-pranari,melão,Colheita,prana,ser vivo de melancia,melon,Harvest,melón,メロン
+praniri,melão,Colheita,prani,,melon,Harvest,melón,メロン
 payeri,ostra,Bichos do mato,paye,ser vivo de pérola,oyster,Wild animals,ostra,牡蠣
 prude,atum,Bichos do mato,,,tuna,Wild animals,atún,マグロ
 bosovi,tropeçar,Ações do corpo,boso,ação de pé,"to stumble, to trip",Actions of the body,tropezar,つまずく
@@ -7913,7 +7913,7 @@ bosuru,centopeia,Insetos,boso,,centipede,Insects,ciempiés,ムカデ
 pebudi,casulo,Insetos,pebu,lugar de seda,cocoon,Insects,capullo (de insecto),繭
 prufuri,bordo (a árvore),Plantas,prufu,ser vivo de calda,maple,Plants,arce,カエデ
 vosiri,tulipa,Plantas,vosi,ser vivo de xícara,tulip,Plants,tulipán,チューリップ
-prelari,lírio,Plantas,prela,ser vivo de buquê,lily,Plants,"lirio, azucena",ユリ
+prelo,lírio,Plantas,,,lily,Plants,"lirio, azucena",ユリ
 bosusa,casco (de animal),Animais,bosu,grande objeto de dedo do pé,hoof,Animals,"pezuña, casco de animal",ひづめ
 sapesi,ozônio,Gases e metais,sape,objeto de oxigênio,ozone,Gases and metals,ozono,オゾン
 besovi,"apertar a mão, aperto de mão",Convivência,beso,ação de mão,"to shake hands, handshake",Living together,"dar la mano, apretón de manos",握手する、握手
@@ -8007,7 +8007,7 @@ payi sefi,esmeralda,Pedras preciosas,,,emerald,Gemstones,esmeralda,エメラル�
 payi safi,rubi,Pedras preciosas,,,ruby,Gemstones,rubí,ルビー
 payi sofi,safira,Pedras preciosas,,,sapphire,Gemstones,zafiro,サファイア
 prelisu,pólen,Plantas,preli,pequeno objeto de flor,pollen,Plants,polen,花粉
-direrasu,bolota (do carvalho),Plantas,direra,pequeno objeto de carvalho,acorn,Plants,bellota,どんぐり
+pralasu,bolota (do carvalho),Plantas,prala,,acorn,Plants,bellota,どんぐり
 pralisi,pinha,Plantas,prali,objeto de pinheiro,pinecone,Plants,piña de pino,松ぼっくり
 prititu,larva,Insetos,priti,,larva,Insects,larva,幼虫
 bihoru,sanguessuga,Bichos do mato,biho,pequeno ser vivo de chupar,leech,Wild animals,sanguijuela,ヒル（動物）
@@ -8049,7 +8049,7 @@ apusi,recheio,Comida,,,filling,Food,relleno,詰め物、具
 esisi,cobertura (de bolo),Comida,,,"frosting, topping",Food,cobertura,トッピング
 pemu pa profo,chantilly,Laticínios,,,whipped cream,Dairy,"crema batida, nata montada",ホイップクリーム
 ubri pruso,leite condensado,Laticínios,,,condensed milk,Dairy,leche condensada,練乳
-prosisu,caldo,Comida,prosi,pequeno objeto de sopa,broth,Food,caldo,だし、ブイヨン
+prosu,caldo,Comida,,,broth,Food,caldo,だし、ブイヨン
 prime,rosquinha,Guloseimas e vícios,,,donut,Treats and vices,"dona, rosquilla",ドーナツ
 primo,pirulito,Guloseimas e vícios,,,lollipop,Treats and vices,"chupetín, piruleta",棒つきキャンディー
 prineri,amêndoa,Colheita,prine,ser vivo de noz,almond,Harvest,almendra,アーモンド
@@ -8061,15 +8061,15 @@ prulura,goiaba,Colheita,prulu,grande ser vivo de semente,guava,Harvest,guayaba,�
 pruluru,framboesa,Colheita,prulu,pequeno ser vivo de semente,raspberry,Harvest,frambuesa,ラズベリー
 priluru,amora,Colheita,prilu,pequeno ser vivo de espinho,blackberry,Harvest,"mora, zarzamora",ブラックベリー
 sofiru,mirtilo,Colheita,sofi,pequeno ser vivo de azul,blueberry,Harvest,arándano,ブルーベリー
-pranera,mamão,Colheita,prane,grande ser vivo de manga,papaya,Harvest,papaya,パパイヤ
-prinari,caju,Colheita,prina,ser vivo de coco,cashew,Harvest,"castaña de cajú, anacardo",カシューナッツ
+pranora,mamão,Colheita,prano,,papaya,Harvest,papaya,パパイヤ
+praneri,caju,Colheita,prane,,cashew,Harvest,"castaña de cajú, anacardo",カシューナッツ
 preniri,"tangerina, bergamota",Colheita,preni,ser vivo de laranja,tangerine,Harvest,mandarina,みかん
 viliri,romã,Colheita,vili,ser vivo de joia,pomegranate,Harvest,granada (la fruta),ざくろ
 pronera,caqui,Colheita,prone,grande ser vivo de tomate,persimmon,Harvest,caqui,柿
-preluri,aspargo,Verduras,prelu,ser vivo de broto,asparagus,Vegetables,espárrago,アスパラガス
+prilori,aspargo,Verduras,prilo,,asparagus,Vegetables,espárrago,アスパラガス
 pruliri,nabo,Verduras,pruli,ser vivo de raiz,turnip,Vegetables,nabo,かぶ
 pruliru,rabanete,Verduras,pruli,pequeno ser vivo de raiz,radish,Vegetables,rábano,ラディッシュ
-prelora,alcachofra,Verduras,prelo,grande ser vivo de pétala,artichoke,Vegetables,alcachofa,アーティチョーク
+prelira,alcachofra,Verduras,preli,,artichoke,Vegetables,alcachofa,アーティチョーク
 prifaru,ervilha,Colheita,prifa,pequeno ser vivo de feijão,pea,Harvest,"arveja, guisante",えんどう豆
 prifara,grão-de-bico,Colheita,prifa,grande ser vivo de feijão,chickpea,Harvest,garbanzo,ひよこ豆
 pruperi,quiabo,Verduras,prupe,ser vivo de pimentão,okra,Vegetables,"quimbombó, okra",オクラ
@@ -8080,7 +8080,7 @@ prafora,louro (o tempero),Ingredientes,prafo,grande ser vivo de tempero,bay leaf
 safari,açafrão,Ingredientes,safa,ser vivo de amarelo,saffron,Ingredients,azafrán,サフラン
 paluri,hortelã,Ingredientes,palu,ser vivo de floco de neve,mint,Ingredients,"menta, hierbabuena",ミント
 propuru,coentro,Ingredientes,propu,pequeno ser vivo de rúcula,cilantro,Ingredients,cilantro,コリアンダー、パクチー
-prinuri,cominho,Ingredientes,prinu,ser vivo de trigo,cumin,Ingredients,comino,クミン
+prinori,cominho,Ingredientes,prino,,cumin,Ingredients,comino,クミン
 promasi,rum,Guloseimas e vícios,proma,objeto de cachaça,rum,Treats and vices,ron,ラム酒
 puzasi,uísque,Guloseimas e vícios,puza,objeto de fumaça,whiskey,Treats and vices,whisky,ウイスキー
 utidasi,vodca,Guloseimas e vícios,utida,objeto de frio,vodka,Treats and vices,vodka,ウォッカ
@@ -8605,3 +8605,6 @@ protiki,molusco,Mundo vivo,proti,classe de caracol,mollusk,Living world,molusco,
 pruguki,crustáceo,Mundo vivo,prugu,classe de camarão,crustacean,Living world,crustáceo,甲殻類
 orito,ovíparo,"Contrários, sem grau",,,egg-laying,"Opposites, without degree",ovíparo,卵生の
 otiro,vivíparo,"Contrários, sem grau",,,live-bearing,"Opposites, without degree",vivíparo,胎生の
+prenoki,cítrico,Mundo vivo,preno,classe de limão,citrus,Living world,cítrico,かんきつ類
+pruneki,tubérculo,Mundo vivo,prune,classe de batata,tuber,Living world,tubérculo,いも類
+praliki,conífera,Mundo vivo,prali,classe de pinheiro,conifer,Living world,conífera,針葉樹

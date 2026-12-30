@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · Português · [Español](../../es/docs/04-primary-and-informal-concepts.md) · [日本語](../../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Versão 0.054a_
+_Versão 0.055a_
 
 As primeiras palavras de que qualquer um precisa, e como as pessoas as usam na conversa.
 

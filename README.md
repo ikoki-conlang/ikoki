@@ -6,13 +6,13 @@ A constructed language made to be learned by deduction: once you know a few word
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-en.svg" alt="Open the translator online" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.054a/Ikoki.0.054a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.054a/Ikoki.0.054a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.055a/Ikoki.0.055a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.055a/Ikoki.0.055a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
 </p>
 
-Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.054a/Ikoki.0.054a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.054a/Ikoki.0.054a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
+Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.055a/Ikoki.0.055a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.055a/Ikoki.0.055a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
 
-**Version 0.054a** · 8,606 dictionary entries · public domain
+**Version 0.055a** · 8,609 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 

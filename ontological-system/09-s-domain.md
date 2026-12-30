@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.054a_
+_Version 0.055a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Form and comparison.
 | **O** | *sofa* light blue | *sofe* turquoise | *sofi* blue | *sofo* indigo | *sofu* dark blue |
 | **U** | *sufa* pink | *sufe* lilac | *sufi* purple | *sufo* magenta | *sufu* burgundy |
 
-**Longer words:** *safabi* blond, *safara* ipê tree, *safari* saffron, *safebi* redheaded, *safiru* ladybug, *safusu* freckle, *seferi* pistachio, *sifara* swan, *sifari* daisy, *sifaru* jasmine, *sifasi* bleach, *sifibi* gray-haired, *sofiru* blueberry, *sufari* flamingo, *sufiri* lavender.
+**Longer words:** *safabi* blond, *safara* ipê tree, *safari* saffron, *safebi* redheaded, *safiru* ladybug, *safusu* freckle, *seferi* pistachio, *sifara* swan, *sifaru* jasmine, *sifasi* bleach, *sifibi* gray-haired, *sofiru* blueberry, *sufari* flamingo, *sufiri* lavender.
 
 ## S-H: Signs
 

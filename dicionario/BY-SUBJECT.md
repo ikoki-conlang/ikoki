@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,606 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,609 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -1419,7 +1419,7 @@
 | sifaru | jasmine |
 | sifara | swan |
 | sufiri | lavender |
-| sifari | daisy |
+| prelu | daisy |
 | safabi | blond |
 | safebi | redheaded, redhead |
 | sifibi | gray-haired |
@@ -2409,16 +2409,16 @@
 | ve mevu | careless |
 | emu amazu | needy |
 | so ye | offside (soccer) |
-| prani dire | apple tree |
+| prene dire | apple tree |
 | preni dire | orange tree |
 | prena dire | banana tree |
 | preno dire | lemon tree |
-| prene dire | pear tree |
+| preneri dire | pear tree |
 | prenu dire | grapevine |
 | proliri dire | fig tree |
-| pranu dire | cherry tree |
-| prano dire | plum tree |
-| prina dire | coconut tree |
+| praniru dire | cherry tree |
+| pranuru dire | plum tree |
+| prane dire | coconut tree |
 | prine dire | walnut tree |
 | proferi dire | avocado tree |
 | pronu dire | olive tree |
@@ -2601,7 +2601,7 @@
 | prifa | bean, beans |
 | prife | rice |
 | prisa | banquet |
-| priso | fruit |
+| prani | fruit |
 | prisi | food |
 | prise | snack |
 | prisu | dessert, sweet |
@@ -2616,8 +2616,8 @@
 | prusu | tea |
 | primi | sugar |
 | prima | ice cream |
-| prisohi | still life |
-| prisodi | orchard |
+| pranihi | still life |
+| pranidi | orchard |
 | prefa | barbecue |
 | prefe | sausage |
 | prefo | ham |
@@ -2633,7 +2633,7 @@
 | prusesi | coffee maker |
 | prifosu | egg yolk |
 | prifosa | egg white |
-| prisosu | pit, stone (of fruit) |
+| pranisu | pit, stone (of fruit) |
 | prifari | soy |
 | prusovi | to milk |
 | prisisu | animal feed |
@@ -2650,7 +2650,7 @@
 | prifisu | gnocchi |
 | apusi | filling |
 | esisi | frosting, topping |
-| prosisu | broth |
+| prosu | broth |
 
 ## Food shops
 
@@ -3125,21 +3125,21 @@
 
 | Word | English |
 |---|---|
-| prana | watermelon |
-| prane | mango |
-| prani | apple |
-| prano | plum |
-| pranu | cherry |
+| pranira | watermelon |
+| prano | mango |
+| prene | apple |
+| pranuru | plum |
+| praniru | cherry |
 | prena | banana |
-| prene | pear |
+| preneri | pear |
 | preni | orange (fruit) |
 | preno | lemon, lime |
 | prenu | grape |
-| prina | coconut |
+| prane | coconut |
 | prine | nut, walnut |
 | prini | grain |
-| prino | corn |
-| prinu | wheat |
+| prina | corn |
+| prino | wheat |
 | prona | pumpkin, squash |
 | prone | tomato |
 | proni | leafy vegetable, greens |
@@ -3152,13 +3152,13 @@
 | prunu | garlic |
 | pronusi | olive oil |
 | pronaru | zucchini |
-| prinire | oats |
+| prinu | oats |
 | priniro | barley |
 | prenudi | vineyard |
-| prinosu | popcorn |
-| vineri | peach |
+| prinasu | popcorn |
+| pranu | peach |
 | baxiri | kiwi |
-| pranari | melon |
+| praniri | melon |
 | prineri | almond |
 | prineru | hazelnut |
 | prinera | chestnut |
@@ -3168,8 +3168,8 @@
 | pruluru | raspberry |
 | priluru | blackberry |
 | sofiru | blueberry |
-| pranera | papaya |
-| prinari | cashew |
+| pranora | papaya |
+| praneri | cashew |
 | preniri | tangerine |
 | viliri | pomegranate |
 | pronera | persimmon |
@@ -3499,7 +3499,7 @@
 | safari | saffron |
 | paluri | mint |
 | propuru | cilantro |
-| prinuri | cumin |
+| prinori | cumin |
 
 ## Inner actions
 
@@ -4019,6 +4019,9 @@
 | proteki | arachnid |
 | protiki | mollusk |
 | pruguki | crustacean |
+| prenoki | citrus |
+| pruneki | tuber |
+| praliki | conifer |
 
 ## Looks
 
@@ -4560,7 +4563,7 @@
 | dareru | chamomile |
 | utifavi | to rot |
 | dirovi | to prune |
-| darera | sunflower |
+| prela | sunflower |
 | durava | navy |
 | durabu | pirate |
 | duraba | admiral |
@@ -4576,7 +4579,7 @@
 | durari | jellyfish |
 | diruri | fern |
 | direri | orchid |
-| direra | oak |
+| prala | oak |
 | pugiva | lava |
 
 ## Networks
@@ -7186,37 +7189,37 @@
 
 | Word | English |
 |---|---|
-| prala | jungle |
+| prola | jungle |
 | prale | palm tree |
 | prali | pine tree, pine |
-| prela | bouquet |
+| prelisa | bouquet |
 | prele | rose |
 | preli | flower |
-| prelo | petal |
-| prelu | bud, sprout |
-| prila | bush |
-| prile | vine, creeper |
+| prelisi | petal |
+| prilo | bud, sprout |
+| pralu | bush |
+| izeri | vine, creeper |
 | prili | plant |
-| prilo | stem, stalk |
+| prile | stem, stalk |
 | prilu | thorn |
-| prola | lawn |
+| prolodi | lawn |
 | prole | vegetable garden |
 | proli | garden |
 | prolo | grass |
-| prolu | seaweed |
+| yeliri | seaweed |
 | pruli | root |
 | prulu | seed |
 | prilidi | greenhouse |
 | padiri | moss |
 | dera | herb |
 | deri | seedling |
-| prilosa | trunk |
+| prila | trunk |
 | proloso | straw |
-| preluvi | to sprout |
+| prilovi | to sprout |
 | prilesi | basket |
 | prolidi | gazebo |
 | proliri | fig |
-| priluri | pineapple |
+| prana | pineapple |
 | pruluri | strawberry |
 | prolovi | to weed |
 | prelivi | to bloom |
@@ -7226,12 +7229,12 @@
 | prilura | cactus |
 | preliru | hummingbird |
 | pralira | araucaria |
-| prolora | bamboo |
+| pralo | bamboo |
 | prufuri | maple |
 | vosiri | tulip |
-| prelari | lily |
+| prelo | lily |
 | prelisu | pollen |
-| direrasu | acorn |
+| pralasu | acorn |
 | pralisi | pinecone |
 
 ## Plays
@@ -8914,7 +8917,7 @@
 | prama | honey |
 | prame | chocolate |
 | prami | treat, delicacy |
-| pramo | cookie, cracker |
+| praso | cookie, cracker |
 | pramu | candy |
 | prema | pizza |
 | preme | sandwich |
@@ -9013,10 +9016,10 @@
 | propi | spinach |
 | properi | broccoli |
 | propori | celery |
-| preluri | asparagus |
+| prilori | asparagus |
 | pruliri | turnip |
 | pruliru | radish |
-| prelora | artichoke |
+| prelira | artichoke |
 | pruperi | okra |
 | prupori | chayote |
 

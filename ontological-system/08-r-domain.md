@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.054a_
+_Version 0.055a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -90,11 +90,11 @@ Life and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prama* honey | *prame* chocolate | *prami* treat | *pramo* cookie | *pramu* candy |
+| **A** | *prama* honey | *prame* chocolate | *prami* treat, delicacy |  | *pramu* candy |
 | **E** | *prema* pizza | *preme* sandwich | *premi* savory snack | *premo* French fries | *premu* peanut |
 | **I** | *prima* ice cream | *prime* donut | *primi* sugar | *primo* lollipop | *primu* chewing gum, gum |
-| **O** | *proma* cachaça | *prome* beer | *promi* soda | *promo* juice |  |
-| **U** | *pruma* drug | *prume* alcohol | *prumi* addiction | *prumo* cigarette |  |
+| **O** | *proma* cachaça, sugarcane liquor | *prome* beer | *promi* soda, soft drink | *promo* juice |  |
+| **U** | *pruma* drug | *prume* alcohol | *prumi* addiction, vice | *prumo* cigarette |  |
 
 **Longer words:** *premesa* hamburger, *promasi* rum, *prumovi* to smoke.
 
@@ -146,13 +146,13 @@ Life and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prasa* cake | *prase* bread | *prasi* pasta |  |  |
-| **E** | *presa* lunch | *prese* dinner | *presi* meal | *preso* breakfast | *presu* snack |
-| **I** | *prisa* banquet | *prise* snack | *prisi* food | *priso* fruit | *prisu* dessert |
-| **O** | *prosa* stew | *prose* salad | *prosi* soup | *proso* sauce |  |
-| **U** | *prusa* wine | *pruse* coffee | *prusi* drink | *pruso* milk | *prusu* tea |
+| **A** | *prasa* cake | *prase* bread | *prasi* pasta, dough | *praso* cookie, cracker |  |
+| **E** | *presa* lunch | *prese* dinner | *presi* meal | *preso* breakfast | *presu* appetizer, snack |
+| **I** | *prisa* banquet | *prise* snack | *prisi* food |  | *prisu* dessert, sweet |
+| **O** | *prosa* stew | *prose* salad | *prosi* soup | *proso* sauce | *prosu* broth |
+| **U** | *prusa* wine | *pruse* coffee | *prusi* drink, beverage | *pruso* milk | *prusu* tea |
 
-**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prosisu* broth, *prusasi* vinegar, *prusesi* coffee maker, *prusovi* to milk.
+**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prusasi* vinegar, *prusesi* coffee maker, *prusovi* to milk.
 
 ## R-F: Ingredients
 
@@ -188,13 +188,13 @@ Life and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prana* watermelon | *prane* mango | *prani* apple | *prano* plum | *pranu* cherry |
-| **E** | *prena* banana | *prene* pear | *preni* orange | *preno* lemon | *prenu* grape |
-| **I** | *prina* coconut | *prine* nut | *prini* grain | *prino* corn | *prinu* wheat |
-| **O** | *prona* pumpkin | *prone* tomato | *proni* leafy vegetable | *prono* pepper | *pronu* olive |
+| **A** | *prana* pineapple | *prane* coconut | *prani* fruit | *prano* mango | *pranu* peach |
+| **E** | *prena* banana | *prene* apple | *preni* orange (fruit) | *preno* lemon, lime | *prenu* grape |
+| **I** | *prina* corn | *prine* nut, walnut | *prini* grain | *prino* wheat | *prinu* oats |
+| **O** | *prona* pumpkin, squash | *prone* tomato | *proni* leafy vegetable, greens | *prono* pepper, chili | *pronu* olive |
 | **U** | *pruna* cassava | *prune* potato | *pruni* carrot | *pruno* onion | *prunu* garlic |
 
-**Longer words:** *pranari* melon, *pranera* papaya, *preniri* tangerine, *prenosi* lemonade, *prenudi* vineyard, *prenusu* raisin, *prinari* cashew, *prinera* chestnut, *prineri* almond, *prineru* hazelnut, *prinire* oats, *priniro* barley, *prinisi* cereal, *prinosu* popcorn, *prinuri* cumin, *pronaru* zucchini, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil, *prunesi* mashed potatoes, puree.
+**Longer words:** *praneri* cashew, *pranidi* orchard, *pranihi* still life, *pranira* watermelon, *praniri* melon, *praniru* cherry, *pranisu* pit, stone (of fruit), *pranora* papaya, *pranuru* plum, *preneri* pear, *preniri* tangerine, *prenoki* citrus, *prenosi* lemonade, *prenudi* vineyard, *prenusu* raisin, *prinasu* popcorn, *prinera* chestnut, *prineri* almond, *prineru* hazelnut, *priniro* barley, *prinisi* cereal, *prinori* cumin, *pronaru* zucchini, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil, *pruneki* tuber, *prunesi* mashed potatoes, puree.
 
 ## R-D: Familiar animals
 
@@ -216,13 +216,13 @@ Life and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prala* jungle | *prale* palm tree | *prali* pine tree |  |  |
-| **E** | *prela* bouquet | *prele* rose | *preli* flower | *prelo* petal | *prelu* bud |
-| **I** | *prila* bush | *prile* vine | *prili* plant | *prilo* stem | *prilu* thorn |
-| **O** | *prola* lawn | *prole* vegetable garden | *proli* garden | *prolo* grass | *prolu* seaweed |
+| **A** | *prala* oak | *prale* palm tree | *prali* pine tree, pine | *pralo* bamboo | *pralu* bush |
+| **E** | *prela* sunflower | *prele* rose | *preli* flower | *prelo* lily | *prelu* daisy |
+| **I** | *prila* trunk | *prile* stem, stalk | *prili* plant | *prilo* bud, sprout | *prilu* thorn |
+| **O** | *prola* jungle | *prole* vegetable garden | *proli* garden | *prolo* grass |  |
 | **U** |  |  | *pruli* root |  | *prulu* seed |
 
-**Longer words:** *pralira* araucaria, *pralisi* pinecone, *prelari* lily, *preliru* hummingbird, *prelisu* pollen, *prelivi* to bloom, *prelora* artichoke, *prelovi* to wither, *preluri* asparagus, *preluvi* to sprout, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilosa* trunk, *prilura* cactus, *priluri* pineapple, *priluru* blackberry, *prolidi* gazebo, *proliri* fig, *prolivi* to garden, gardening, *prolora* bamboo, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruliri* turnip, *pruliru* radish, *prulura* guava, *pruluri* strawberry, *pruluru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *prelira* artichoke, *preliru* hummingbird, *prelisa* bouquet, *prelisi* petal, *prelisu* pollen, *prelivi* to bloom, *prelovi* to wither, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilori* asparagus, *prilovi* to sprout, *prilura* cactus, *priluru* blackberry, *prolidi* gazebo, *proliri* fig, *prolivi* to garden, gardening, *prolodi* lawn, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruliri* turnip, *pruliru* radish, *prulura* guava, *pruluri* strawberry, *pruluru* raspberry.
 
 ## R-X: Medical care
 

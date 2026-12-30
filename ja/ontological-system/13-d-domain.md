@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.054a_
+_バージョン0.055a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -124,7 +124,7 @@ _バージョン0.054a_
 | **I** | *dira* 森 | *dire* 木 | *diri* 自然 | *diro* 枝 | *diru* 葉 |
 | **U** | *dura* 海 | *dure* 川 | *duri* 湖 | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *darera* ひまわり、*dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirare* ジャガー、*diraru* コヨーテ、*direbi* ドルイド、*direra* オーク（かしの木）、*direrasu* どんぐり、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
+**もっと長い単語：** *dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirare* ジャガー、*diraru* コヨーテ、*direbi* ドルイド、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
 
 ## D-S：家の部分
 

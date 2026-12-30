@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.054a_
+_Versión 0.055a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,11 +90,11 @@ Vida y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prama* miel | *prame* chocolate | *prami* golosina | *pramo* galleta | *pramu* caramelo, dulce |
+| **A** | *prama* miel | *prame* chocolate | *prami* golosina |  | *pramu* caramelo, dulce |
 | **E** | *prema* pizza | *preme* sándwich | *premi* bocadito salado | *premo* papas fritas | *premu* maní, cacahuate |
 | **I** | *prima* helado | *prime* dona, rosquilla | *primi* azúcar | *primo* chupetín, piruleta | *primu* chicle |
-| **O** | *proma* cachaza | *prome* cerveza | *promi* refresco | *promo* jugo |  |
-| **U** | *pruma* droga | *prume* alcohol | *prumi* vicio | *prumo* cigarrillo |  |
+| **O** | *proma* cachaza | *prome* cerveza | *promi* refresco, gaseosa | *promo* jugo |  |
+| **U** | *pruma* droga | *prume* alcohol | *prumi* vicio, adicción | *prumo* cigarrillo |  |
 
 **Palabras más largas:** *premesa* hamburguesa, *promasi* ron, *prumovi* fumar.
 
@@ -146,13 +146,13 @@ Vida y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prasa* pastel, torta | *prase* pan | *prasi* masa |  |  |
-| **E** | *presa* almuerzo | *prese* cena | *presi* comida (del día) | *preso* desayuno | *presu* aperitivo |
-| **I** | *prisa* banquete | *prise* merienda | *prisi* comida | *priso* fruta | *prisu* postre |
-| **O** | *prosa* guiso | *prose* ensalada | *prosi* sopa | *proso* salsa |  |
+| **A** | *prasa* pastel, torta | *prase* pan | *prasi* masa, pasta | *praso* galleta |  |
+| **E** | *presa* almuerzo | *prese* cena | *presi* comida (del día) | *preso* desayuno | *presu* bocadillo, aperitivo |
+| **I** | *prisa* banquete | *prise* merienda | *prisi* comida |  | *prisu* postre, dulce |
+| **O** | *prosa* guiso | *prose* ensalada | *prosi* sopa | *proso* salsa | *prosu* caldo |
 | **U** | *prusa* vino | *pruse* café | *prusi* bebida | *pruso* leche | *prusu* té |
 
-**Palabras más largas:** *prasasu* panqueque, *prasesi* tostadora, *prasivi* amasar, *presavi* almorzar, *presevi* cenar, *presihi* carta, *presivi* comer (hacer una comida), *prisibi* cocinero, cocinera, *prisidi* cocina, *prisidu* despensa, *prisisu* pienso, *prisivi* alimentar, *prisodi* huerto de frutales, *prisohi* naturaleza muerta, *prisosu* hueso de fruta, *prosisu* caldo, *prusasi* vinagre, *prusesi* cafetera, *prusovi* ordeñar.
+**Palabras más largas:** *prasasu* panqueque, *prasesi* tostadora, *prasivi* amasar, *presavi* almorzar, *presevi* cenar, *presihi* carta, *presivi* comer (hacer una comida), *prisibi* cocinero, cocinera, *prisidi* cocina, *prisidu* despensa, *prisisu* pienso, *prisivi* alimentar, *prusasi* vinagre, *prusesi* cafetera, *prusovi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -188,13 +188,13 @@ Vida y cantidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prana* sandía | *prane* mango | *prani* manzana | *prano* ciruela | *pranu* cereza |
-| **E** | *prena* plátano, banana | *prene* pera | *preni* naranja | *preno* limón | *prenu* uva |
-| **I** | *prina* coco | *prine* nuez | *prini* grano | *prino* maíz | *prinu* trigo |
-| **O** | *prona* calabaza | *prone* tomate | *proni* verdura | *prono* pimienta | *pronu* aceituna |
+| **A** | *prana* piña, ananá | *prane* coco | *prani* fruta | *prano* mango | *pranu* durazno, melocotón |
+| **E** | *prena* plátano, banana | *prene* manzana | *preni* naranja (la fruta) | *preno* limón | *prenu* uva |
+| **I** | *prina* maíz | *prine* nuez | *prini* grano | *prino* trigo | *prinu* avena |
+| **O** | *prona* calabaza, zapallo | *prone* tomate | *proni* verdura | *prono* pimienta, ají | *pronu* aceituna |
 | **U** | *pruna* yuca, mandioca | *prune* papa | *pruni* zanahoria | *pruno* cebolla | *prunu* ajo |
 
-**Palabras más largas:** *pranari* melón, *pranera* papaya, *preniri* mandarina, *prenosi* limonada, *prenudi* viñedo, *prenusu* pasa de uva, *prinari* castaña de cajú, anacardo, *prinera* castaña, *prineri* almendra, *prineru* avellana, *prinire* avena, *priniro* cebada, *prinisi* cereal, *prinosu* palomitas de maíz, *prinuri* comino, *pronaru* calabacín, *pronera* caqui, *pronesi* kétchup, *pronosi* mostaza, *pronusi* aceite de oliva, *prunesi* puré.
+**Palabras más largas:** *praneri* castaña de cajú, anacardo, *pranidi* huerto de frutales, *pranihi* naturaleza muerta, *pranira* sandía, *praniri* melón, *praniru* cereza, *pranisu* hueso de fruta, carozo, *pranora* papaya, *pranuru* ciruela, *preneri* pera, *preniri* mandarina, *prenoki* cítrico, *prenosi* limonada, *prenudi* viñedo, *prenusu* pasa de uva, *prinasu* palomitas de maíz, *prinera* castaña, *prineri* almendra, *prineru* avellana, *priniro* cebada, *prinisi* cereal, *prinori* comino, *pronaru* calabacín, *pronera* caqui, *pronesi* kétchup, *pronosi* mostaza, *pronusi* aceite de oliva, *pruneki* tubérculo, *prunesi* puré.
 
 ## R-D: Animales conocidos
 
@@ -216,13 +216,13 @@ Vida y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prala* selva | *prale* palmera | *prali* pino |  |  |
-| **E** | *prela* ramo de flores | *prele* rosa (la flor) | *preli* flor | *prelo* pétalo | *prelu* brote |
-| **I** | *prila* arbusto | *prile* enredadera | *prili* planta | *prilo* tallo | *prilu* espina |
-| **O** | *prola* césped | *prole* huerta, plantación | *proli* jardín | *prolo* pasto (hierba), grama | *prolu* alga |
+| **A** | *prala* roble | *prale* palmera | *prali* pino | *pralo* bambú | *pralu* arbusto |
+| **E** | *prela* girasol | *prele* rosa (la flor) | *preli* flor | *prelo* lirio, azucena | *prelu* margarita |
+| **I** | *prila* tronco | *prile* tallo | *prili* planta | *prilo* brote, botón de flor | *prilu* espina |
+| **O** | *prola* selva | *prole* huerta, plantación | *proli* jardín | *prolo* pasto (hierba), grama |  |
 | **U** |  |  | *pruli* raíz |  | *prulu* semilla |
 
-**Palabras más largas:** *pralira* araucaria, *pralisi* piña de pino, *prelari* lirio, azucena, *preliru* colibrí, *prelisu* polen, *prelivi* florecer, *prelora* alcachofa, *prelovi* marchitarse, *preluri* espárrago, *preluvi* brotar, *prilesi* canasta, cesto, *prilidi* invernadero, *prilidu* maceta, *prilosa* tronco, *prilura* cactus, *priluri* piña, ananá, *priluru* mora, zarzamora, *prolidi* glorieta (de jardín), *proliri* higo, *prolivi* jardinería, *prolora* bambú, *prolori* hierba alta, *prolosi* heno, *proloso* paja, *prolovi* desmalezar, *pruliri* nabo, *pruliru* rábano, *prulura* guayaba, *pruluri* fresa, frutilla, *pruluru* frambuesa.
+**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *prelira* alcachofa, *preliru* colibrí, *prelisa* ramo de flores, *prelisi* pétalo, *prelisu* polen, *prelivi* florecer, *prelovi* marchitarse, *prilesi* canasta, cesto, *prilidi* invernadero, *prilidu* maceta, *prilori* espárrago, *prilovi* brotar, *prilura* cactus, *priluru* mora, zarzamora, *prolidi* glorieta (de jardín), *proliri* higo, *prolivi* jardinería, *prolodi* césped, *prolori* hierba alta, *prolosi* heno, *proloso* paja, *prolovi* desmalezar, *pruliri* nabo, *pruliru* rábano, *prulura* guayaba, *pruluri* fresa, frutilla, *pruluru* frambuesa.
 
 ## R-X: Cuidados médicos
 

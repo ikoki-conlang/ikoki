@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.054a_
+_バージョン0.055a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -194,7 +194,7 @@ _バージョン0.054a_
 | **O** | *vona* 襟ぐり |  | *voni* 型紙 | *vono* ポケット | *vonu* すそ |
 | **U** | *vuna* 色鮮やかな | *vune* チェック柄 | *vuni* 模様 | *vuno* しま模様 | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vineri* 桃、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
 
 ## V-D：旅行
 

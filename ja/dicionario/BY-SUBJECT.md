@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,606語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,609語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -1421,7 +1421,7 @@
 | sifaru | ジャスミン |
 | sifara | 白鳥 |
 | sufiri | ラベンダー |
-| sifari | ひな菊、デイジー |
+| prelu | ひな菊、デイジー |
 | safabi | 金髪の |
 | safebi | 赤毛の |
 | sifibi | 白髪の |
@@ -2411,16 +2411,16 @@
 | ve mevu | 不注意な、だらしない |
 | emu amazu | 甘えんぼうの、愛情に飢えた |
 | so ye | オフサイド |
-| prani dire | りんごの木 |
+| prene dire | りんごの木 |
 | preni dire | オレンジの木 |
 | prena dire | バナナの木 |
 | preno dire | レモンの木 |
-| prene dire | 洋なしの木 |
+| preneri dire | 洋なしの木 |
 | prenu dire | ぶどうの木 |
 | proliri dire | いちじくの木 |
-| pranu dire | 桜の木（さくらんぼの） |
-| prano dire | プラムの木 |
-| prina dire | ココやし |
+| praniru dire | 桜の木（さくらんぼの） |
+| pranuru dire | プラムの木 |
+| prane dire | ココやし |
 | prine dire | くるみの木 |
 | proferi dire | アボカドの木 |
 | pronu dire | オリーブの木 |
@@ -2603,7 +2603,7 @@
 | prifa | 豆 |
 | prife | 米、ごはん |
 | prisa | ごちそう、宴会 |
-| priso | 果物 |
+| prani | 果物 |
 | prisi | 食べ物 |
 | prise | おやつ、軽食 |
 | prisu | デザート |
@@ -2618,8 +2618,8 @@
 | prusu | お茶 |
 | primi | 砂糖 |
 | prima | アイスクリーム |
-| prisohi | 静物画 |
-| prisodi | 果樹園 |
+| pranihi | 静物画 |
+| pranidi | 果樹園 |
 | prefa | バーベキュー |
 | prefe | ソーセージ |
 | prefo | ハム |
@@ -2635,7 +2635,7 @@
 | prusesi | コーヒーメーカー |
 | prifosu | 卵の黄身 |
 | prifosa | 卵の白身 |
-| prisosu | 果物の種（大きな） |
+| pranisu | 果物の種（大きな） |
 | prifari | 大豆 |
 | prusovi | 乳をしぼる |
 | prisisu | 飼料、えさ |
@@ -2652,7 +2652,7 @@
 | prifisu | ニョッキ |
 | apusi | 詰め物、具 |
 | esisi | トッピング |
-| prosisu | だし、ブイヨン |
+| prosu | だし、ブイヨン |
 
 ## 食べ物の店
 
@@ -3127,21 +3127,21 @@
 
 | 単語 | 日本語 |
 |---|---|
-| prana | すいか |
-| prane | マンゴー |
-| prani | りんご |
-| prano | プラム、すもも |
-| pranu | さくらんぼ |
+| pranira | すいか |
+| prano | マンゴー |
+| prene | りんご |
+| pranuru | プラム、すもも |
+| praniru | さくらんぼ |
 | prena | バナナ |
-| prene | 洋なし |
+| preneri | 洋なし |
 | preni | オレンジ |
 | preno | レモン、ライム |
 | prenu | ぶどう |
-| prina | ココナッツ |
+| prane | ココナッツ |
 | prine | くるみ、ナッツ |
 | prini | 穀物、粒 |
-| prino | とうもろこし |
-| prinu | 小麦 |
+| prina | とうもろこし |
+| prino | 小麦 |
 | prona | かぼちゃ |
 | prone | トマト |
 | proni | 葉物野菜 |
@@ -3154,13 +3154,13 @@
 | prunu | にんにく |
 | pronusi | オリーブオイル |
 | pronaru | ズッキーニ |
-| prinire | オート麦 |
+| prinu | オート麦 |
 | priniro | 大麦 |
 | prenudi | ぶどう園 |
-| prinosu | ポップコーン |
-| vineri | 桃 |
+| prinasu | ポップコーン |
+| pranu | 桃 |
 | baxiri | キウイ |
-| pranari | メロン |
+| praniri | メロン |
 | prineri | アーモンド |
 | prineru | ヘーゼルナッツ |
 | prinera | 栗 |
@@ -3170,8 +3170,8 @@
 | pruluru | ラズベリー |
 | priluru | ブラックベリー |
 | sofiru | ブルーベリー |
-| pranera | パパイヤ |
-| prinari | カシューナッツ |
+| pranora | パパイヤ |
+| praneri | カシューナッツ |
 | preniri | みかん |
 | viliri | ざくろ |
 | pronera | 柿 |
@@ -3501,7 +3501,7 @@
 | safari | サフラン |
 | paluri | ミント |
 | propuru | コリアンダー、パクチー |
-| prinuri | クミン |
+| prinori | クミン |
 
 ## 心の動作
 
@@ -4021,6 +4021,9 @@
 | proteki | クモ類 |
 | protiki | 軟体動物 |
 | pruguki | 甲殻類 |
+| prenoki | かんきつ類 |
+| pruneki | いも類 |
+| praliki | 針葉樹 |
 
 ## 見た目
 
@@ -4562,7 +4565,7 @@
 | dareru | カモミール |
 | utifavi | 腐る |
 | dirovi | 剪定する |
-| darera | ひまわり |
+| prela | ひまわり |
 | durava | 海軍 |
 | durabu | 海賊 |
 | duraba | 提督 |
@@ -4578,7 +4581,7 @@
 | durari | くらげ |
 | diruri | しだ |
 | direri | らん（花） |
-| direra | オーク（かしの木） |
+| prala | オーク（かしの木） |
 | pugiva | 溶岩 |
 
 ## ネットワーク
@@ -7188,37 +7191,37 @@
 
 | 単語 | 日本語 |
 |---|---|
-| prala | ジャングル |
+| prola | ジャングル |
 | prale | やしの木 |
 | prali | 松の木 |
-| prela | 花束 |
+| prelisa | 花束 |
 | prele | ばら |
 | preli | 花 |
-| prelo | 花びら |
-| prelu | つぼみ、芽 |
-| prila | やぶ、低木 |
-| prile | つる植物 |
+| prelisi | 花びら |
+| prilo | つぼみ、芽 |
+| pralu | やぶ、低木 |
+| izeri | つる植物 |
 | prili | 植物 |
-| prilo | 茎 |
+| prile | 茎 |
 | prilu | とげ |
-| prola | 芝生 |
+| prolodi | 芝生 |
 | prole | 菜園 |
 | proli | 庭園 |
 | prolo | 草 |
-| prolu | 海藻 |
+| yeliri | 海藻 |
 | pruli | 根 |
 | prulu | 種（植物の） |
 | prilidi | 温室 |
 | padiri | こけ |
 | dera | ハーブ、薬草 |
 | deri | 苗 |
-| prilosa | 木の幹 |
+| prila | 木の幹 |
 | proloso | わら |
-| preluvi | 芽を出す |
+| prilovi | 芽を出す |
 | prilesi | かご |
 | prolidi | あずまや |
 | proliri | いちじく |
-| priluri | パイナップル |
+| prana | パイナップル |
 | pruluri | いちご |
 | prolovi | 草取りをする |
 | prelivi | 花が咲く |
@@ -7228,12 +7231,12 @@
 | prilura | サボテン |
 | preliru | はちどり |
 | pralira | パラナマツ（アラウカリア） |
-| prolora | 竹 |
+| pralo | 竹 |
 | prufuri | カエデ |
 | vosiri | チューリップ |
-| prelari | ユリ |
+| prelo | ユリ |
 | prelisu | 花粉 |
-| direrasu | どんぐり |
+| pralasu | どんぐり |
 | pralisi | 松ぼっくり |
 
 ## 指し手とプレー
@@ -8916,7 +8919,7 @@
 | prama | はちみつ |
 | prame | チョコレート |
 | prami | お菓子、ごちそう |
-| pramo | クッキー、ビスケット |
+| praso | クッキー、ビスケット |
 | pramu | あめ |
 | prema | ピザ |
 | preme | サンドイッチ |
@@ -9015,10 +9018,10 @@
 | propi | ほうれん草 |
 | properi | ブロッコリー |
 | propori | セロリ |
-| preluri | アスパラガス |
+| prilori | アスパラガス |
 | pruliri | かぶ |
 | pruliru | ラディッシュ |
-| prelora | アーティチョーク |
+| prelira | アーティチョーク |
 | pruperi | オクラ |
 | prupori | ハヤトウリ |
 

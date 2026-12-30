@@ -201,7 +201,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Ba hu gle prudi. | Eu não gosto de peixe. |
 | Hu kre name. | Eu não tenho dinheiro. |
 | Ba to hu bri prido. | Eu não vi o gato. |
-| To bavu prani. | Eu comi uma maçã. |
+| To bavu prene. | Eu comi uma maçã. |
 | To udi viso. | Eu perdi a chave. |
 | To ika bem kohu. | Eu esqueci o seu nome. |
 | To idu kahe. | Eu encontrei o livro. |

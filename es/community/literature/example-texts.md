@@ -210,7 +210,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ba hu gle prudi. | No me gusta el pescado. |
 | Hu kre name. | No tengo dinero. |
 | Ba to hu bri prido. | No vi al gato. |
-| To bavu prani. | Comí una manzana. |
+| To bavu prene. | Comí una manzana. |
 | To udi viso. | Perdí la llave. |
 | To ika bem kohu. | Olvidé tu nombre. |
 | To idu kahe. | Encontré el libro. |
@@ -938,7 +938,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Aise priso, la preyi pruno. | Lava las frutas, y pica la cebolla. |
+| Aise prani, la preyi pruno. | Lava las frutas, y pica la cebolla. |
 | Praya prefi, po gro pa pronusi. | Fríe la carne, con un poco de aceite de oliva. |
 | Prife eti gi ariyu, lo prefi ite gi uyira. | El arroz ya está cocido, pero la carne todavía está cruda. |
 | Nuku pa prafe gi hu ine. | Una pizca de sal es suficiente. |
@@ -967,7 +967,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Pi tine, daxabi eda pu dixa. | Por la mañana, el gaucho va al pasto. |
 | Prepibi prusovi, epe dixe. | El vaquero ordeña, al lado del corral. |
-| Prapabi pripuvi prino atu teli. | El agricultor siembra el maíz antes de la lluvia. |
+| Prapabi pripuvi prina atu teli. | El agricultor siembra el maíz antes de la lluvia. |
 | Pripa to gi afimu pi da tanu. | La cosecha fue buena este año. |
 
 ## El jardín

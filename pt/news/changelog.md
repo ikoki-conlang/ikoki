@@ -4,6 +4,14 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.055a (dezembro de 2026)
+
+Plantas e comida também estão em ordem.
+
+- **Nove fileiras de um tipo só cada uma:** árvores, flores, partes da planta, áreas verdes, duas de frutas, grãos, o que sai do forno e o que sai da panela. *prana* abacaxi, *prane* coco, *prani* fruta, *prano* manga, *pranu* pêssego.
+- **As menos comuns ganharam uma sílaba,** do mesmo jeito nas quatro línguas: *pranira* melancia, *praniri* melão e *praniru* cereja são uma fruta grande, uma média e uma pequena.
+- **Mais três mães com *-ki*:** *prenoki* cítrico, *pruneki* tubérculo e *praliki* conífera.
+
 ## 0.054a (dezembro de 2026)
 
 Os bichos estão em ordem, e toda fileira tem uma mãe.

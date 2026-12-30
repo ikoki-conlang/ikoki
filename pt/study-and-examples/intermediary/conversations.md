@@ -118,7 +118,7 @@
 |---|---|
 | Visi pa asu gi ki? | Onde está o abridor? |
 | Di gi pi dazu, po visi pa bavu. | Está na gaveta, com os talheres. |
-| Te avu prasasu po vineri. | Eu vou fazer panqueca com pêssego. |
+| Te avu prasasu po pranu. | Eu vou fazer panqueca com pêssego. |
 | Vasusi pa da vaso hu asu. | A tampa desta garrafa não abre. |
 | Uku pronosi la profosi iri pi vaka? | Tem mostarda e maionese na geladeira? |
 | Iri pronosi, lo hu iri pronesi. | Tem mostarda, mas não tem ketchup. |
@@ -172,7 +172,7 @@
 
 | ikoki | Português |
 |---|---|
-| Bavi, basiri pri bavu prolora. | Olhe, o panda está comendo bambu. |
+| Bavi, basiri pri bavu pralo. | Olhe, o panda está comendo bambu. |
 | Pregeri gi fe abivu efe basasari. | O leopardo é mais rápido do que o rinoceronte. |
 | Ireri ire odixo tina. | O coala dorme o dia inteiro. |
 | Dureru bizi pi dure. | A lontra nada no rio. |
@@ -225,8 +225,8 @@
 | ikoki | Português |
 |---|---|
 | Oko nevi duno uni preniri? | Quanto custa a dúzia de tangerinas? |
-| Duno tra Heali. La pranera gi afimu. | Dez reais. O mamão também está bom. |
-| Mi uno pranera, uni prulura la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
+| Duno tra Heali. La pranora gi afimu. | Dez reais. O mamão também está bom. |
+| Mi uno pranora, uni prulura la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
 | Uku kre propuru lu paluri? | Tem coentro ou hortelã? |
 | Tizi, ufu iri paluri. | Hoje só tem hortelã. |
 | Gi afimu. Uku ubri prune gi apitu? | Tudo bem. A batata-doce está fresca? |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.054a_
+_Versão 0.055a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -124,7 +124,7 @@ Lugar e vida.
 | **I** | *dira* floresta | *dire* árvore | *diri* natureza | *diro* galho | *diru* folha |
 | **U** | *dura* mar | *dure* rio | *duri* lago | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *darera* girassol, *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirare* onça, *diraru* coiote, *direbi* druida, *direra* carvalho, *direrasu* bolota (do carvalho), *direri* orquídea, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra, *durori* truta.
+**Palavras maiores:** *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirare* onça, *diraru* coiote, *direbi* druida, *direri* orquídea, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra, *durori* truta.
 
 ## D-S: Partes da casa
 

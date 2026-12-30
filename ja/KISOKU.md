@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.054a。パブリックドメイン（CC0）。
+バージョン0.055a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -183,7 +183,7 @@
 - **まず一語で。** 固有の名前を持つものは、長くなっても、家族の語根に語尾をつけた一語です：*durari* くらげ、*prukusi* マテ茶。まず、正しい列に CVCV の空きをさがします。空きがないときだけ、語尾をつけます。
 - **複合語が合うとき。** 二つの単語がどちらも自分の意味を保ち、片方を入れかえて続き物が作れるときだけです：*beri pa basi* 眼科医、*beri pa bede* 心臓の専門医；*vo prudi* 群れ（魚の）、*vo prati* 群れ（虫の）；*tenu uno* 月曜日、*tenu uni* 火曜日。
 - **入れかえのテスト。** 片方を入れかえてみます。同じ種類の別のものになれば、複合語です。「川の馬」のように、きれいなたとえが残るだけなら、一語にします。
-- 今ある続き物：日、月、惑星＋数；*beri pa*＋体の器官；*moki pa*＋考え；*vo*＋動物；果物＋*dire*（その実がなる木）：*prani dire* りんごの木；*ohilo* と *tise pa tra*＋場所；*mabu*＋チェスのキングに起こること；音、度、調＋数；東西南北の間の四つの方角。
+- 今ある続き物：日、月、惑星＋数；*beri pa*＋体の器官；*moki pa*＋考え；*vo*＋動物；果物＋*dire*（その実がなる木）：*prene dire* りんごの木；*ohilo* と *tise pa tra*＋場所；*mabu*＋チェスのキングに起こること；音、度、調＋数；東西南北の間の四つの方角。
 - 次のものは複合語ではなく、文法です：*ve*・*pe*＋性質、*gra*・*gro*＋程度、*gru*＋ほんの一かけら、所有の *pa*、「～にする」の *ilo*、*afimu*・*umifa*＋感覚。
 - 複合語に入る中身のある単語は、二つまでです。説明するほうは、文の語順に従います。新しい続き物は、少なくとも三つの名前があるときだけ生まれます。
 - 限度：複合語は、辞書の十分の一までです。
@@ -421,7 +421,7 @@
 ## 第3部：子音ごとの家族
 
 - それぞれの家族では、一つの列に一つの話題があります。どの行も、まず A から U までの列が何かを言い、それから単語を並べます。
-- **家族全体に働く鍵。** 大きいほうから小さいほうへ：K-H、作品から文字へ。木の上から根へ：PR-L と PR-N。上から底へ：Y-D。遠くから近くへ：Z-D。目ざめから眠りへ：K-M。動物が動く場所：PR-D と PR-G では、A は飛び、O ははい、U は水のもの。季節：T-D。体の感覚：PR-K。色：S-F。
+- **家族全体に働く鍵。** 大きいほうから小さいほうへ：K-H、作品から文字へ。木の上から根へ：PR-L と PR-N。上から底へ：Y-D。遠くから近くへ：Z-D。目ざめから眠りへ：K-M。動物が動く場所：PR-D と PR-G では、A は鳥、U は水のもの。季節：T-D。体の感覚：PR-K。色：S-F。
 
 ### P：物質
 
@@ -465,7 +465,7 @@
 
 - K は知識です：知っていること、書くこと、プログラムすること。
 - **K-B**、フィクション、知識＋人。A 世界、E 登場人物、O シリーズの部分、U ジャンル。E：*keba* ヒーロー、*kebe* 主人公、*kebi* 登場人物、*kebo* 脇役、*kebu* 悪役。O：*koba* シーズン（番組の）、*kobe* エピソード、*kobi* 場面、*kobo* 抜粋、*kobu* 字幕。U：*kuba* コメディー、*kube* 冒険もの、*kubi* ジャンル（物語の）、*kubo* ドラマ、*kubu* 悲劇。
-- K-B、フィクションの A の列は、私たちの世界から遠いものから近いものへ：*kaba* SF、*kabe* ハイファンタジー、*kabi* フィクション、*kabo* ホラー、*kabu* 日常系。
+- **K-B**、フィクションの A の列は、私たちの世界から遠いものから近いものへ：*kaba* SF、*kabe* ハイファンタジー、*kabi* フィクション、*kabo* ホラー、*kabu* 日常系。
 - **K-D**、勉強、知識＋場所。A 数や物の科学、E 命と地球の科学、I 学位、O 知っている人（博士から素人まで）、U 学年と成績。A：*kada* 哲学、*kade* 数学、*kadi* 教科、*kado* 物理学、*kadu* 化学。E：*keda* 心理学、*kede* 医学、*kedi* 生物学、*kedo* 地理、*kedu* 地質学。I：*kida* 博士課程、*kide* 修士課程、*kidi* 大学の学部課程、*kido* 高校の課程、*kidu* 小・中学校の課程。O：*koda* 博士、*kode* 専門家、*kodi* 学生、*kodo* 初心者、*kodu* 素人。U：*kuda* 満点、*kude* 合格点、*kudi* 成績、*kudo* 補習、*kudu* 落第。
 - **K-F**、ブランドと名前、知識＋比較。A ブランド、E 人の名前。A：*kafa* 紋章、*kafe* ロゴ、*kafi* 商標、*kafo* 略語（頭文字）。E：*kefa* 名字、*kefi* あだ名。
 - **K-G**、出版物、知識＋リズム。A 出版物（全集から下書きまで）、E 出版する人、I 記録、O ジャンル、U 筋。A：*kaga* コレクション、*kage* 版、*kagi* 出版物、*kago* ちらし、*kagu* 下書き。E：*kega* 著者、*kege* 編集者、*kegi* ジャーナリスト、*kego* 校正者、*kegu* 読者。I：*kiga* 報告書、*kige* 記事、*kigi* 語り、*kigo* レビュー、*kigu* 見出し。O：*koga* 叙事詩、*koge* 中編小説、*kogi* 文学、*kogo* 短編小説、*kogu* 寓話。U：*kuga* 脚本、*kugi* 筋書き、*kugu* あらすじ。
@@ -563,7 +563,7 @@
 - **V-N**、裁縫と布、作ること＋量。A：*vana* 刺しゅう、*vane* レース（布）、*vani* 縫い目、*vano* 継ぎ当て、*vanu* 破れ。E：*vena* ファスナー、*vene* バックル、*veni* 留め具、*veno* ボタン（服の）、*venu* ピン。I：*vina* ジーンズ、*vine* ビロード、*vini* 布、*vino* リネン（麻）、*vinu* ニット生地。O：*vona* 襟ぐり、*voni* 型紙、*vono* ポケット、*vonu* すそ。U：*vuna* 色鮮やかな、*vune* チェック柄、*vuni* 模様、*vuno* しま模様、*vunu* 水玉模様。
 - **V-P**、職業、作ること＋物質。ほかの人のために何かをする人。A：*vapa* 将軍、*vape* 大尉、*vapi* 警察官、*vapo* 兵士、*vapu* 警備員。E：*vepa* 外科医、*vepe* 心理士、*vepi* 看護師、*vepo* 薬剤師、*vepu* ベビーシッター。I：*vipa* 技術者、*vipe* 弁護士、*vipi* 社員、*vipo* 会計士、*vipu* 秘書。O：*vopa* 建築家、*vope* れんが職人、*vopi* 大工、*vopo* 整備士、*vopu* 塗装工。U：*vupa* 農家、*vupe* 漁師、*vupi* 羊飼い、*vupo* 猟師、*vupu* 清掃員。
 - **V-R**、栽培・戦い・危険、作ること＋命。A 土を耕すもの、O 戦い、U 危険。A：*vara* すき（農具）、*vare* かま（農具）、*varo* くま手、*varu* じょうろ。O：*vora* 戦闘、*vore* 攻撃（戦いの）、*vori* 戦い、*voro* 退却、*voru* 逃走。U：*vura* 破壊、*vure* 損害、*vuri* 危険、*vuro* 驚き、*vuru* 警報。
-- V-R、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*vera* 弓と *vira* 弓使い、*vere* やりと *vire* やり使い、*veri* 武器（戦いの）と *viri* 戦士、*vero* 剣と *viro* 侍、*veru* 短剣と *viru* 忍者。
+- **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*vera* 弓と *vira* 弓使い、*vere* やりと *vire* やり使い、*veri* 武器（戦いの）と *viri* 戦士、*vero* 剣と *viro* 侍、*veru* 短剣と *viru* 忍者。
 - **V-S**、用具、作ること＋形。A：*vasa* トランク、*vase* バケツ、*vasi* 箱、*vaso* 瓶、*vasu* 缶。E：*vesa* 大釜、*vese* フライパン、*vesi* 鍋、*veso* やかん、*vesu* ティーポット。I：*visa* 機械、*vise* 金づち、*visi* 物、*viso* 鍵、*visu* くぎ。O：*vosa* どんぶり、*vose* 皿、*vosi* カップ、*voso* コップ、*vosu* 受け皿。U：*vusa* ナイフ、*vuse* スプーン、*vusi* フォーク、*vusu* つまようじ。
 - V-S には *vuso* 箸もあります。*vusa* ナイフ、*vuse* スプーン、*vusi* フォークの仲間です。
 - **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vate* フロントガラス、*vati* 車体、*vatu* トランク（車の）。E：*veta* ヘッドライト、*vete* ウインカー、*veti* ダッシュボード、*veto* ハンドル、*vetu* クラクション。I：*vita* アクセル、*vite* ギア（車の）、*viti* 変速機、*vito* クラッチ、*vitu* ブレーキ。O：*vota* ピストン、*vote* コンロッド、*voti* エンジン、*voto* シリンダー、*votu* クランクシャフト。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
@@ -581,12 +581,12 @@
 - **PR-G**、野生の動物、命＋リズム。A 野の鳥、E 狩りをするもの、I 葉を食べるもの、O 猿の仲間、U 海のもの。A：*praga* ふくろう、*prage* はやぶさ、*pragi* はと、*prago* おうむ、*pragu* すずめ。E：*prega* 熊、*prege* 虎、*pregi* ライオン、*prego* おおかみ、*pregu* きつね。I：*priga* 象、*prige* きりん、*prigi* 鹿、*prigo* うさぎ。O：*proga* ゴリラ、*proge* チンパンジー、*progi* 猿。U：*pruga* くじら、*pruge* いるか、*prugi* あざらし、*prugo* ペンギン、*prugu* えび。
 - **PR-H**、体の不調、命＋話すこと。体がうったえること。A 体全体、E おなか、I 皮ふ、O 出るもの、U 眠り。A：*praha* けいれん発作、*prahe* 息切れ、*prahi* 体調不良、*praho* めまい、*prahu* 寒気。E：*preha* 潰瘍、*prehi* 消化不良、*preho* 胸やけ、*prehu* ガス（おなかの）。I：*priha* やけど、*prihe* 腫れ、*prihi* 発疹、*priho* あざ、*prihu* すり傷。O：*proha* 嘔吐、*prohe* 下痢、*prohi* 分泌物、*proho* たん（のどの）、*prohu* 便秘。U：*pruha* 不眠症、*pruhi* 睡眠障害、*pruhu* 眠気。
 - **PR-K**、五感、命＋知識。A 触覚、E 聴覚、I 視覚、O 嗅覚、U 味覚。A：*praki* 手ざわり。E：*preki* 音、*preku* かさかさいう音。I：*prike* 色、*priki* 見た目、*priku* 影。O：*proki* におい。U：*pruka* 辛い、*pruke* 塩辛い、*pruki* 味、*pruko* すっぱい、*pruku* 苦い。
-- **PR-L**、植物、命＋つながり。地面についた命。木の上から根へ：A 木、E 花、I 植物、O 庭、U 根と種。A：*prala* ジャングル、*prale* やしの木、*prali* 松の木。E：*prela* 花束、*prele* ばら、*preli* 花、*prelo* 花びら、*prelu* つぼみ。I：*prila* やぶ、*prile* つる植物、*prili* 植物、*prilo* 茎、*prilu* とげ。O：*prola* 芝生、*prole* 菜園、*proli* 庭園、*prolo* 草、*prolu* 海藻。U：*pruli* 根、*prulu* 種（植物の）。
-- **PR-M**、お菓子と嗜好品、命＋気持ち。A 甘いもの、E 塩味のもの、O 飲み物、U くせになるもの。A：*prama* はちみつ、*prame* チョコレート、*prami* お菓子、*pramo* クッキー、*pramu* あめ。E：*prema* ピザ、*preme* サンドイッチ、*premi* 塩味の軽食、*premo* フライドポテト、*premu* ピーナッツ。I、甘いもの：*prima* アイスクリーム、*prime* ドーナツ、*primi* 砂糖、*primo* 棒つきキャンディー、*primu* ガム。O：*proma* カシャッサ（ブラジルの蒸留酒）、*prome* ビール、*promi* 炭酸飲料、*promo* ジュース。U：*pruma* 麻薬、*prume* アルコール、*prumi* 依存、*prumo* たばこ。
-- **PR-N**、果物と収穫、命＋量。木の上の甘いものから土の中で育つものへ：A と E 果物、I 穀物、O 青菜、U 根菜。A：*prana* すいか、*prane* マンゴー、*prani* りんご、*prano* プラム、*pranu* さくらんぼ。E：*prena* バナナ、*prene* 洋なし、*preni* オレンジ、*preno* レモン、*prenu* ぶどう。I：*prina* ココナッツ、*prine* くるみ、*prini* 穀物、*prino* とうもろこし、*prinu* 小麦。O：*prona* かぼちゃ、*prone* トマト、*proni* 葉物野菜、*prono* とうがらし、*pronu* オリーブ。U：*pruna* キャッサバ、*prune* じゃがいも、*pruni* にんじん、*pruno* 玉ねぎ、*prunu* にんにく。
+- **PR-L**、植物、命＋つながり。地面についた命。A 木、E 花、I 植物の部分、O 緑の場所、U 根と種。A：*prala* オーク（かしの木）、*prale* やしの木、*prali* 松の木、*pralo* 竹、*pralu* やぶ。E：*prela* ひまわり、*prele* ばら、*preli* 花、*prelo* ユリ、*prelu* ひな菊。I：*prila* 木の幹、*prile* 茎、*prili* 植物、*prilo* つぼみ、*prilu* とげ。O：*prola* ジャングル、*prole* 菜園、*proli* 庭園、*prolo* 草。U：*pruli* 根、*prulu* 種（植物の）。
+- **PR-M**、お菓子と嗜好品、命＋気持ち。A 甘いもの、E 塩味のもの、O 飲み物、U くせになるもの。A：*prama* はちみつ、*prame* チョコレート、*prami* お菓子、*pramu* あめ。E：*prema* ピザ、*preme* サンドイッチ、*premi* 塩味の軽食、*premo* フライドポテト、*premu* ピーナッツ。I、甘いもの：*prima* アイスクリーム、*prime* ドーナツ、*primi* 砂糖、*primo* 棒つきキャンディー、*primu* ガム。O：*proma* カシャッサ（ブラジルの蒸留酒）、*prome* ビール、*promi* 炭酸飲料、*promo* ジュース。U：*pruma* 麻薬、*prume* アルコール、*prumi* 依存、*prumo* たばこ。
+- **PR-N**、果物と収穫、命＋量。木の上の甘いものから土の中で育つものへ：A と E 果物、I 穀物、O 青菜、U 根菜。A：*prana* パイナップル、*prane* ココナッツ、*prani* 果物、*prano* マンゴー、*pranu* 桃。E：*prena* バナナ、*prene* りんご、*preni* オレンジ、*preno* レモン、*prenu* ぶどう。I：*prina* とうもろこし、*prine* くるみ、*prini* 穀物、*prino* 小麦、*prinu* オート麦。O：*prona* かぼちゃ、*prone* トマト、*proni* 葉物野菜、*prono* とうがらし、*pronu* オリーブ。U：*pruna* キャッサバ、*prune* じゃがいも、*pruni* にんじん、*pruno* 玉ねぎ、*prunu* にんにく。
 - **PR-P**、田舎、命＋物質。A 仕事、E 牛の群れ、I 収穫、O 葉、U 野菜。A：*prapa* 農業、*prape* 牧畜、*prapi* 栽培、*prapo* 漁業、*prapu* 狩り。E：*prepa* 雄牛、*prepe* 去勢牛、*prepi* 牛の群れ、*prepo* 子牛。I：*pripa* 収穫、*pripi* 収穫量、*pripu* 種まき。O：*propa* ケール、*prope* キャベツ、*propi* ほうれん草、*propo* レタス、*propu* ルッコラ。U：*prupa* なす、*prupe* ピーマン、*prupi* 野菜、*prupo* きゅうり、*prupu* ビーツ。
 - **PR-R**、病気、命＋命。A 心臓の病気、E 代謝の病気、I 呼吸の病気、O けが、U 微生物。A：*prara* 心筋梗塞、*prare* 脳卒中、*prari* 慢性疾患、*praro* 高血圧。E：*prera* 肥満、*prere* 糖尿病、*preri* 代謝、*prero* 栄養不良、*preru* 貧血。I：*prira* 副鼻腔炎、*prire* 扁桃炎、*priri* 呼吸器の病気、*priro* 気管支炎、*priru* 肺炎。O：*prora* 骨折、*prore* 脱臼、*prori* けが、*proro* ねんざ、*proru* 筋肉のけいれん。U：*prura* 寄生虫、*prure* 菌類、*pruri* 微生物、*pruro* 細菌、*pruru* ウイルス。
-- **PR-S**、食事、命＋形。A 粉のもの、E 一日の食事、I 食べ物、O スープとサラダ、U 飲み物。A：*prasa* ケーキ、*prase* パン、*prasi* 生地。E：*presa* 昼食、*prese* 夕食、*presi* 食事、*preso* 朝食、*presu* おつまみ。I：*prisa* ごちそう、*prise* おやつ、*prisi* 食べ物、*priso* 果物、*prisu* デザート。O：*prosa* 煮込み、*prose* サラダ、*prosi* スープ、*proso* ソース。U：*prusa* ワイン、*pruse* コーヒー、*prusi* 飲み物、*pruso* 牛乳、*prusu* お茶。
+- **PR-S**、食事、命＋形。A 粉のもの、E 一日の食事、I 食べ物、O スープとサラダ、U 飲み物。A：*prasa* ケーキ、*prase* パン、*prasi* 生地、*praso* クッキー。E：*presa* 昼食、*prese* 夕食、*presi* 食事、*preso* 朝食、*presu* おつまみ。I：*prisa* ごちそう、*prise* おやつ、*prisi* 食べ物、*prisu* デザート。O：*prosa* 煮込み、*prose* サラダ、*prosi* スープ、*proso* ソース、*prosu* だし。U：*prusa* ワイン、*pruse* コーヒー、*prusi* 飲み物、*pruso* 牛乳、*prusu* お茶。
 - **PR-T**、虫と小さな生き物、命＋時間。短い命。A 飛ぶ虫、E 地面の虫、I ほかの虫、O はうもの、U げっ歯類。A：*prata* とんぼ、*prate* ちょう、*prati* みつばち、*prato* すずめばち、*pratu* 蚊。E：*preta* ばった、*prete* 甲虫、*preti* あり、*preto* こおろぎ、*pretu* のみ（虫）。I：*prita* せみ、*prite* ゴキブリ、*priti* 昆虫、*prito* はえ。O：*prota* かえる、*prote* くも、*proti* かたつむり、*proto* みみず、*protu* しらみ。U：*pruta* ビーバー、*prute* りす、*pruti* ねずみ。
 - **PR-V**、命、命＋作ること。A 存在すること、E 変わること、I 生き物、O 遺伝、U 分類学。A：*prava* 生存、*pravi* 条件、*pravu* 絶滅。E：*preva* 進化、*preve* 改善、*previ* 変化、*prevo* 悪化、*prevu* 衰え。I：*priva* 種（生物の）、*prive* 品種、*privi* 生き物、*privo* 細胞、*privu* 遺伝子。O：*prova* 自然選択、*prove* 適応、*provi* 遺伝、*provo* 突然変異。U：*pruva* 界（生物の分類）、*pruve* 科（生物の分類）、*pruvi* 生物の分類、*pruvo* 属（生物の分類）、*pruvu* 亜種。
 - **PR-X**、医療、命＋左右。A 手術、E 看護、I 薬の量、O 有効成分、U 検査。A：*praxa* 移植、*praxe* 帝王切開、*praxi* 医療処置、*praxo* 縫合、*praxu* 包帯。E：*prexa* 集中治療、*prexe* 入院、*prexi* 医療、*prexo* 安静、*prexu* 退院。I：*prixa* 注射、*prixe* 点滴、*prixi* 服用量、*prixo* 錠剤、*prixu* 軟膏。O：*proxa* 抗生物質、*proxe* 抗炎症薬、*proxi* 有効成分、*proxo* 鎮痛剤、*proxu* 偽薬。U：*pruxa* MRI検査、*pruxe* CT検査、*pruxi* 画像検査、*pruxo* レントゲン、*pruxu* 超音波検査。
@@ -609,7 +609,7 @@
 - **S-S**、幾何学、形＋形。A 立体、E 多角形、I 線、O 角、U 三角形の部分。A：*sasa* 球、*sase* 立方体、*sasi* 図形、*saso* ピラミッド、*sasu* 円錐。E：*sesa* 長方形、*sese* ひし形、*sesi* 多角形、*seso* 三角形、*sesu* 四角。I：*sisa* 直線、*sisi* 線、*siso* 曲線、*sisu* 楕円。O：*sosi* 角。U：*susa* 斜辺、*susi* 辺、*suso* 直角をはさむ辺、*susu* 頂点（図形の）。
 - **S-T**、力と波、形＋時間。A 力、E 宇宙の力、I 波、O 粒子、U 回路。A：*sata* 加速度、*sate* 力積、*sati* 力（物理）、*sato* 摩擦。E：*seta* 重力、*sete* 電磁気力、*seti* 基本相互作用、*seto* 強い力（物理）、*setu* 弱い力（物理）。I：*sita* ガンマ線、*site* 紫外線、*siti* 波（物理）、*sito* 赤外線、*situ* 電波。O：*sota* 中性子、*sote* 陽子、*soti* 素粒子、*soto* 電子、*sotu* 光子。U：*suta* 電圧、*sute* 電流、*suti* 電気回路、*suto* 電気抵抗、*sutu* 絶縁体。
 - **S-V**、美術、形＋作ること。A 作品、O 動作。A：*sava* 彫刻、*save* 絵画、*savi* 視覚芸術、*savo* 版画、*savu* コラージュ。O：*sova* 彫刻する、*sove* 絵を描く（絵の具で）、*sovi* 芸術をする、*sovo* 版画を彫る、*sovu* コラージュを作る。
-- S-V、視覚芸術には、絵で語る物語とファンの作品もあります。E は、よく動くものから動かないものへ：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*sevu* 四コマなどの短い漫画。I は、体全体からいちばん小さい絵へ：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。
+- **S-V**、視覚芸術には、絵で語る物語とファンの作品もあります。E は、よく動くものから動かないものへ：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*sevu* 四コマなどの短い漫画。I は、体全体からいちばん小さい絵へ：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。
 - **S-X**、気体と軽い金属、形＋左右。A 気体、E 金属。A：*saxa* ヘリウム、*saxe* 窒素、*saxi* 空気中の気体、*saxo* 二酸化炭素、*saxu* 塩素。E：*sexa* アルミニウム、*sexe* チタン、*sexu* ウラン。
 - **S-Y**、円と寸法、形＋奥行き。A 三角法、E 接線、I 円、O 次元、U 三角形。A：*saya* サイン（正弦）、*sayi* 三角法、*sayu* コサイン（余弦）。E：*seyi* タンジェント（正接）。I：*siya* 円、*siye* 直径、*siyi* 弧、*siyo* 半径、*siyu* 円の中心。O：*soya* 四次元、*soye* 三次元空間、*soyi* 次元、*soyo* 平面、*soyu* 点（幾何）。U：*suya* 正三角形、*suyi* 二等辺三角形、*suyu* 不等辺三角形。
 - **S-Z**、段階、形＋高さ。E は頂上から下りていく。E：*seza* 頂点、*sezi* 水準。
@@ -688,7 +688,7 @@
 - **L-D**、人の集まり、つながり＋場所。A 団体、E その土地の人、I 出身、O みんなのもの、U 住んでいる人。A：*lada* 連盟、*lade* 財団、*ladi* 団体、*lado* クラブ、*ladu* 委員会（組織）。E：*leda* 国民、*lede* 人口、*ledi* 共同体、*ledo* 部族。I：*lide* 移民、*lidi* 住民、*lidu* その土地生まれの人。O：*lode* 集団の、*lodi* 市民の。U：*luda* 所有者、*lude* 借り主、*ludi* 住人、*ludo* 宿泊客、*ludu* 難民。
 - **L-G**、お祝い、つながり＋リズム。A 日、E 儀式、I 休日、O 祝いのことば。A：*laga* クリスマス、*lage* 正月、*lagi* 祝祭日の行事、*lago* 復活祭、*lagu* 死者の日。E：*lega* 洗礼、*lege* 卒業式、*legi* 式、*lego* 別れの会、*legu* 葬式。I：*lige* 休暇、*ligi* 祝日。O：*loga* おめでとう、*logi* あいさつ、*logu* お悔やみ。
 - **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A メディア、E 発表、I 評判、O 聞くこと。A：*laha* 報道機関、*lahe* チャンネル、*lahi* 通信、*laho* インタビュー、*lahu* ことづて。E：*leha* 演説、*lehe* 講演、*lehi* 発表、*leho* 広告、*lehu* 標語。I：*liha* 名声、*lihe* 人気、*lihi* 評判、*liho* 批判、*lihu* スキャンダル。O：*loha* 観衆、*lohe* 客席の観客、*lohi* ファン、*loho* 聞き手。
-- L-H、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhe* ギーク、*luhi* ファン仲間、*luho* ライトなファン、*luhu* 新人。
+- **L-H**、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhe* ギーク、*luhi* ファン仲間、*luho* ライトなファン、*luhu* 新人。
 - **L-K**、文脈、つながり＋知識。A 導入から結論へ、E 見方。A：*laka* 導入、*laki* 文脈、*laku* 結論。E：*leka* 視点、*leke* 取り組み方、*leki* 側面（物事の）、*leko* 焦点。
 - **L-L**、人間関係、つながり＋つながり。A 親しいほうから遠いほうへ、E 集まり、I 二人、O 競い合い。A：*lala* 恋人、*lale* 仲間、*lalo* 隣人（近所の人）、*lalu* 客。E：*lela* リーダー、*lele* 共同経営者、*leli* 同僚、*lelo* 会員、*lelu* フォロワー。I：*lila* 結婚、*lile* 恋愛関係、*lili* 知り合い、*lilo* 待ち合わせ、*lilu* 配偶者（夫・妻）。O：*loli* ライバル。
 - **L-M**、人への接し方、つながり＋気持ち。A 関係、E 支え、I 尊敬、O ふれること（キスから平手打ちまで）、U 許しと助け。A：*lama* 友愛、*lami* つながり。E：*lema* 支え、*lemi* 交流、*lemu* ボイコット。I：*lima* 尊敬、*lime* 思いやり、*limi* 態度、*limu* 屈辱。O：*loma* キス、*lome* 愛情、*lomi* 接触、*lomo* つつくこと、*lomu* 平手打ち。U：*lume* 和解、*lumi* 共感、*lumo* 助け。
@@ -739,7 +739,7 @@
 ### 料理
 
 - ブラジル南部のマテ茶シマロンは、*pruku*（苦い）から来ています：*prukusi* シマロン、*prukusa* 大きいマテ茶のうつわ、*prukusu* 細い金属のストロー、*prukuri* マテ茶の木。
-- 果物は、そのようすで名づけます：*priluri* パイナップルはとげ、*proferi* アボカドはバター、*pruluri* いちごは種、*opizori* パッションフルーツは平和から。
+- 果物は、そのようすで名づけます：*proferi* アボカドはバター、*pruluri* いちごは種、*opizori* パッションフルーツは平和から。
 - 「こおる」は *ga pali*、氷になること。「とける」は *gu pali*、氷でなくなることです。
 
 ### 服と裁縫
@@ -761,7 +761,7 @@
 - *pripa* から *pripu* へ：収穫は満ちたはし、種まきは最小のはしで、作物の実り *pripi* が中心です。
 - *daxa* から *daxu* へ：いちばん大きい牧場から、いちばん小さい畑まで。農場は *daxe*、小さい農場は *daxo*。ガウチョは *daxabi*、牧場の人です。
 - *dixa* から *dixu* へ：動物のいる場所が、開けた牧草地から鳥小屋まで進みます。
-- 花の一生は動詞になります：*preluvi* 芽を出す、*prelivi* 花が咲く、*prelovi* しおれる。つぼみ、花、花びらから作ります。
+- 花の一生は動詞になります：*prilovi* 芽を出す、*prelivi* 花が咲く、*prelovi* しおれる。
 - 工事の道具は V-V、土を耕す道具は V-R です。
 - *daxe* は農場で、牧場と農地の間にあります。*dixi* は馬小屋で、動物の場所の中心です。
 

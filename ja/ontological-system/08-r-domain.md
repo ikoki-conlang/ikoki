@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.054a_
+_バージョン0.055a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -90,11 +90,11 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prama* はちみつ | *prame* チョコレート | *prami* お菓子 | *pramo* クッキー | *pramu* あめ |
+| **A** | *prama* はちみつ | *prame* チョコレート | *prami* お菓子、ごちそう |  | *pramu* あめ |
 | **E** | *prema* ピザ | *preme* サンドイッチ | *premi* 塩味の軽食 | *premo* フライドポテト | *premu* ピーナッツ |
 | **I** | *prima* アイスクリーム | *prime* ドーナツ | *primi* 砂糖 | *primo* 棒つきキャンディー | *primu* ガム |
 | **O** | *proma* カシャッサ（ブラジルの蒸留酒） | *prome* ビール | *promi* 炭酸飲料 | *promo* ジュース |  |
-| **U** | *pruma* 麻薬 | *prume* アルコール | *prumi* 依存 | *prumo* たばこ |  |
+| **U** | *pruma* 麻薬 | *prume* アルコール、酒 | *prumi* 依存、悪い癖 | *prumo* たばこ |  |
 
 **もっと長い単語：** *premesa* ハンバーガー、*promasi* ラム酒、*prumovi* たばこを吸う。
 
@@ -146,13 +146,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prasa* ケーキ | *prase* パン | *prasi* 生地 |  |  |
-| **E** | *presa* 昼食 | *prese* 夕食 | *presi* 食事 | *preso* 朝食 | *presu* おつまみ |
-| **I** | *prisa* ごちそう | *prise* おやつ | *prisi* 食べ物 | *priso* 果物 | *prisu* デザート |
-| **O** | *prosa* 煮込み | *prose* サラダ | *prosi* スープ | *proso* ソース |  |
+| **A** | *prasa* ケーキ | *prase* パン | *prasi* 生地、パスタ | *praso* クッキー、ビスケット |  |
+| **E** | *presa* 昼食 | *prese* 夕食 | *presi* 食事 | *preso* 朝食 | *presu* おつまみ、間食 |
+| **I** | *prisa* ごちそう、宴会 | *prise* おやつ、軽食 | *prisi* 食べ物 |  | *prisu* デザート |
+| **O** | *prosa* 煮込み | *prose* サラダ | *prosi* スープ | *proso* ソース | *prosu* だし、ブイヨン |
 | **U** | *prusa* ワイン | *pruse* コーヒー | *prusi* 飲み物 | *pruso* 牛乳 | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* パンケーキ、*prasesi* トースター、*prasivi* 生地をこねる、*presavi* 昼食をとる、*presevi* 夕食をとる、*presihi* メニュー、*presivi* 食事をする、*prisibi* 料理人、*prisidi* 台所、*prisidu* 食料庫、*prisisu* 飼料、*prisivi* 食べさせる、*prisodi* 果樹園、*prisohi* 静物画、*prisosu* 果物の種（大きな）、*prosisu* だし、ブイヨン、*prusasi* 酢、*prusesi* コーヒーメーカー、*prusovi* 乳をしぼる。
+**もっと長い単語：** *prasasu* パンケーキ、*prasesi* トースター、*prasivi* 生地をこねる、*presavi* 昼食をとる、*presevi* 夕食をとる、*presihi* メニュー、*presivi* 食事をする、*prisibi* 料理人、*prisidi* 台所、*prisidu* 食料庫、*prisisu* 飼料、*prisivi* 食べさせる、*prusasi* 酢、*prusesi* コーヒーメーカー、*prusovi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -188,13 +188,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prana* すいか | *prane* マンゴー | *prani* りんご | *prano* プラム | *pranu* さくらんぼ |
-| **E** | *prena* バナナ | *prene* 洋なし | *preni* オレンジ | *preno* レモン | *prenu* ぶどう |
-| **I** | *prina* ココナッツ | *prine* くるみ | *prini* 穀物 | *prino* とうもろこし | *prinu* 小麦 |
-| **O** | *prona* かぼちゃ | *prone* トマト | *proni* 葉物野菜 | *prono* とうがらし | *pronu* オリーブ |
+| **A** | *prana* パイナップル | *prane* ココナッツ | *prani* 果物 | *prano* マンゴー | *pranu* 桃 |
+| **E** | *prena* バナナ | *prene* りんご | *preni* オレンジ | *preno* レモン、ライム | *prenu* ぶどう |
+| **I** | *prina* とうもろこし | *prine* くるみ、ナッツ | *prini* 穀物、粒 | *prino* 小麦 | *prinu* オート麦 |
+| **O** | *prona* かぼちゃ | *prone* トマト | *proni* 葉物野菜 | *prono* とうがらし、こしょう | *pronu* オリーブ |
 | **U** | *pruna* キャッサバ | *prune* じゃがいも | *pruni* にんじん | *pruno* 玉ねぎ | *prunu* にんにく |
 
-**もっと長い単語：** *pranari* メロン、*pranera* パパイヤ、*preniri* みかん、*prenosi* レモネード、*prenudi* ぶどう園、*prenusu* レーズン、*prinari* カシューナッツ、*prinera* 栗、*prineri* アーモンド、*prineru* ヘーゼルナッツ、*prinire* オート麦、*priniro* 大麦、*prinisi* シリアル、*prinosu* ポップコーン、*prinuri* クミン、*pronaru* ズッキーニ、*pronera* 柿、*pronesi* ケチャップ、*pronosi* マスタード、からし、*pronusi* オリーブオイル、*prunesi* マッシュポテト。
+**もっと長い単語：** *praneri* カシューナッツ、*pranidi* 果樹園、*pranihi* 静物画、*pranira* すいか、*praniri* メロン、*praniru* さくらんぼ、*pranisu* 果物の種（大きな）、*pranora* パパイヤ、*pranuru* プラム、すもも、*preneri* 洋なし、*preniri* みかん、*prenoki* かんきつ類、*prenosi* レモネード、*prenudi* ぶどう園、*prenusu* レーズン、*prinasu* ポップコーン、*prinera* 栗、*prineri* アーモンド、*prineru* ヘーゼルナッツ、*priniro* 大麦、*prinisi* シリアル、*prinori* クミン、*pronaru* ズッキーニ、*pronera* 柿、*pronesi* ケチャップ、*pronosi* マスタード、からし、*pronusi* オリーブオイル、*pruneki* いも類、*prunesi* マッシュポテト。
 
 ## R-D：身近な動物
 
@@ -216,13 +216,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prala* ジャングル | *prale* やしの木 | *prali* 松の木 |  |  |
-| **E** | *prela* 花束 | *prele* ばら | *preli* 花 | *prelo* 花びら | *prelu* つぼみ |
-| **I** | *prila* やぶ | *prile* つる植物 | *prili* 植物 | *prilo* 茎 | *prilu* とげ |
-| **O** | *prola* 芝生 | *prole* 菜園 | *proli* 庭園 | *prolo* 草 | *prolu* 海藻 |
+| **A** | *prala* オーク（かしの木） | *prale* やしの木 | *prali* 松の木 | *pralo* 竹 | *pralu* やぶ、低木 |
+| **E** | *prela* ひまわり | *prele* ばら | *preli* 花 | *prelo* ユリ | *prelu* ひな菊、デイジー |
+| **I** | *prila* 木の幹 | *prile* 茎 | *prili* 植物 | *prilo* つぼみ、芽 | *prilu* とげ |
+| **O** | *prola* ジャングル | *prole* 菜園 | *proli* 庭園 | *prolo* 草 |  |
 | **U** |  |  | *pruli* 根 |  | *prulu* 種（植物の） |
 
-**もっと長い単語：** *pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*prelari* ユリ、*preliru* はちどり、*prelisu* 花粉、*prelivi* 花が咲く、*prelora* アーティチョーク、*prelovi* しおれる、*preluri* アスパラガス、*preluvi* 芽を出す、*prilesi* かご、*prilidi* 温室、*prilidu* 植木鉢、*prilosa* 木の幹、*prilura* サボテン、*priluri* パイナップル、*priluru* ブラックベリー、*prolidi* あずまや、*proliri* いちじく、*prolivi* 庭いじりをする、園芸、*prolora* 竹、*prolori* 草むら、*prolosi* 干し草、*proloso* わら、*prolovi* 草取りをする、*pruliri* かぶ、*pruliru* ラディッシュ、*prulura* グアバ、*pruluri* いちご、*pruluru* ラズベリー。
+**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*prelira* アーティチョーク、*preliru* はちどり、*prelisa* 花束、*prelisi* 花びら、*prelisu* 花粉、*prelivi* 花が咲く、*prelovi* しおれる、*prilesi* かご、*prilidi* 温室、*prilidu* 植木鉢、*prilori* アスパラガス、*prilovi* 芽を出す、*prilura* サボテン、*priluru* ブラックベリー、*prolidi* あずまや、*proliri* いちじく、*prolivi* 庭いじりをする、園芸、*prolodi* 芝生、*prolori* 草むら、*prolosi* 干し草、*proloso* わら、*prolovi* 草取りをする、*pruliri* かぶ、*pruliru* ラディッシュ、*prulura* グアバ、*pruluri* いちご、*pruluru* ラズベリー。
 
 ## R-X：医療
 

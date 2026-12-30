@@ -201,7 +201,7 @@
 | Ba hu gle prudi. | 私は魚が好きではありません。 |
 | Hu kre name. | お金がありません。 |
 | Ba to hu bri prido. | 私は猫を見ませんでした。 |
-| To bavu prani. | りんごを食べました。 |
+| To bavu prene. | りんごを食べました。 |
 | To udi viso. | かぎをなくしました。 |
 | To ika bem kohu. | あなたの名前を忘れました。 |
 | To idu kahe. | 本を見つけました。 |

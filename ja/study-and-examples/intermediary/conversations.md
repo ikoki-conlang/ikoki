@@ -118,7 +118,7 @@
 |---|---|
 | Visi pa asu gi ki? | 栓抜きはどこですか？ |
 | Di gi pi dazu, po visi pa bavu. | 引き出しの中に、カトラリーといっしょにあります。 |
-| Te avu prasasu po vineri. | 桃のパンケーキを作ります。 |
+| Te avu prasasu po pranu. | 桃のパンケーキを作ります。 |
 | Vasusi pa da vaso hu asu. | このびんのふたが開きません。 |
 | Uku pronosi la profosi iri pi vaka? | 冷蔵庫にマスタードとマヨネーズはありますか？ |
 | Iri pronosi, lo hu iri pronesi. | マスタードはありますが、ケチャップはありません。 |
@@ -172,7 +172,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Bavi, basiri pri bavu prolora. | 見て、パンダが竹を食べています。 |
+| Bavi, basiri pri bavu pralo. | 見て、パンダが竹を食べています。 |
 | Pregeri gi fe abivu efe basasari. | ヒョウはサイより速いです。 |
 | Ireri ire odixo tina. | コアラは一日中寝ています。 |
 | Dureru bizi pi dure. | カワウソは川で泳ぎます。 |
@@ -225,8 +225,8 @@
 | ikoki | 日本語 |
 |---|---|
 | Oko nevi duno uni preniri? | みかん十二個でいくらですか？ |
-| Duno tra Heali. La pranera gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
-| Mi uno pranera, uni prulura la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
+| Duno tra Heali. La pranora gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
+| Mi uno pranora, uni prulura la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
 | Uku kre propuru lu paluri? | パクチーかミントはありますか？ |
 | Tizi, ufu iri paluri. | 今日はミントだけです。 |
 | Gi afimu. Uku ubri prune gi apitu? | わかりました。さつまいもは新鮮ですか？ |

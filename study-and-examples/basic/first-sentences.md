@@ -201,7 +201,7 @@ Cover the English column and read. Every sentence uses common words.
 | Ba hu gle prudi. | I don't like fish. |
 | Hu kre name. | I don't have money. |
 | Ba to hu bri prido. | I didn't see the cat. |
-| To bavu prani. | I ate an apple. |
+| To bavu prene. | I ate an apple. |
 | To udi viso. | I lost the key. |
 | To ika bem kohu. | I forgot your name. |
 | To idu kahe. | I found the book. |

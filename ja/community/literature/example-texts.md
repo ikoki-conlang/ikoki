@@ -210,7 +210,7 @@
 | Ba hu gle prudi. | 私は魚が好きではありません。 | I don't like fish. |
 | Hu kre name. | お金がありません。 | I don't have money. |
 | Ba to hu bri prido. | 私は猫を見ませんでした。 | I didn't see the cat. |
-| To bavu prani. | りんごを食べました。 | I ate an apple. |
+| To bavu prene. | りんごを食べました。 | I ate an apple. |
 | To udi viso. | かぎをなくしました。 | I lost the key. |
 | To ika bem kohu. | あなたの名前を忘れました。 | I forgot your name. |
 | To idu kahe. | 本を見つけました。 | I found the book. |
@@ -938,7 +938,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Aise priso, la preyi pruno. | 果物を洗って、玉ねぎを切ります。 | Wash the fruit, and chop the onion. |
+| Aise prani, la preyi pruno. | 果物を洗って、玉ねぎを切ります。 | Wash the fruit, and chop the onion. |
 | Praya prefi, po gro pa pronusi. | 少しのオリーブオイルで肉をいためます。 | Fry the meat, with a little olive oil. |
 | Prife eti gi ariyu, lo prefi ite gi uyira. | ご飯はもう炊けましたが、肉はまだ生です。 | The rice is already cooked, but the meat is still raw. |
 | Nuku pa prafe gi hu ine. | 塩ひとつまみで十分です。 | A pinch of salt is enough. |
@@ -967,7 +967,7 @@
 |---|---|---|
 | Pi tine, daxabi eda pu dixa. | 朝、ガウチョは牧草地へ行きます。 | In the morning, the gaucho goes to the pasture. |
 | Prepibi prusovi, epe dixe. | 牛飼いは囲いのそばで乳をしぼります。 | The cowboy milks, beside the corral. |
-| Prapabi pripuvi prino atu teli. | 農夫は雨の前にとうもろこしをまきます。 | The farmer sows the corn before the rain. |
+| Prapabi pripuvi prina atu teli. | 農夫は雨の前にとうもろこしをまきます。 | The farmer sows the corn before the rain. |
 | Pripa to gi afimu pi da tanu. | 今年は豊作でした。 | The harvest was good this year. |
 
 ## 庭 · Proli

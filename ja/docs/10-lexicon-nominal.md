@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · [Español](../../es/docs/10-lexicon-nominal.md) · 日本語*
 
-_バージョン0.054a_
+_バージョン0.055a_
 
 ## 概要
 
-辞書には8,606語あります。3,422語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
+辞書には8,609語あります。3,423語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
 
 - [テーマ別辞書](../dicionario/BY-SUBJECT.md)
 - [CSV](../../dicionario/dicionario.csv) と [JSON](../../dicionario/dicionario.json)。英語、ポルトガル語、スペイン語、日本語の意味がついています。
@@ -70,7 +70,7 @@ _バージョン0.054a_
 
 - **曜日**：*tenu uno* 月曜日、*tenu uni* 火曜日、*tenu une* 水曜日
 - **月**：*tene uno* 一月、*tene uni* 二月
-- **木（実の名前から）**：*prani dire* りんごの木、*prena dire* バナナの木
+- **木（実の名前から）**：*prene dire* りんごの木、*prena dire* バナナの木
 - **医者（体の部分から）**：*beri pa basi* 眼科医、*beri pa bede* 心臓の専門医
 - **動物の群れ**：*vo prudi* 魚の群れ、*vo prati* 虫の群れ
 

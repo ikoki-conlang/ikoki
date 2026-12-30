@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.054a_
+_Version 0.055a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -194,7 +194,7 @@ Making and quantity.
 | **O** | *vona* neckline |  | *voni* pattern | *vono* pocket | *vonu* hem |
 | **U** | *vuna* colorful clothes | *vune* plaid, checkered pattern | *vuni* print | *vuno* stripe | *vunu* polka dots |
 
-**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *vanovi* to patch, *venovi* to button, *vineri* peach, *vinibi* mummy, *vinida* camp, *vinide* tent, *vinidi* clothes rack, *vinisa* suit, *viniso* felt, *vinisu* scrap of fabric, *vinivi* to dress, *vunari* peacock, *vunora* zebra, *vunoru* badger.
+**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *vanovi* to patch, *venovi* to button, *vinibi* mummy, *vinida* camp, *vinide* tent, *vinidi* clothes rack, *vinisa* suit, *viniso* felt, *vinisu* scrap of fabric, *vinivi* to dress, *vunari* peacock, *vunora* zebra, *vunoru* badger.
 
 ## V-D: Travel
 
