@@ -20,7 +20,7 @@ function analisa(s){const o=[],tk=toks(s);let depois=false;
  for(let i=0;i<tk.length;i++){const t=tk[i];if(!/\p{L}/u.test(t)){o.push({t,sep:1});if(/[.?!\n]/.test(t))o.push({t:'',fim:1});continue}
   let hit=null;for(let n=4;n>1&&!hit;n--){const p=tk.slice(i,i+2*n-1);if(p.length<2*n-1||p.some((x,k)=>k%2&&x!=' '))continue;const e=D.get(p.join('').toLowerCase());if(e)hit={t:p.join(''),e,n:2*n-1}}
   if(hit){o.push(hit);i+=hit.n-1;depois=false;continue}
-  const l=t.toLowerCase(),nome=/^\p{Lu}/u.test(t)&&(!acha(t)||nomes.has(t)||depois&&!D.has(l));
+  const l=t.toLowerCase(),nome=/^\p{Lu}/u.test(t)&&(!acha(t)||nomes.has(t)||depois);
   o.push(nome?{t,nome:1}:{t,e:acha(l)});depois=l=='tra'}
  return o}
 const NOMI0=new Map();const nomes=new Set(['Ana','Ezra','Lara','Lia','Davi','Tomás','Júlia','Zack','Maria','João','José','Pedro','Carlos','Fernando','Luiz','Luís','Antônio','Antonio','Francisco','Paulo','Lucas','Eduardo','Ricardo','Marcelo','Rafael','Rodrigo','Gabriel','Daniel','Miguel','Bruno','Felipe','Gustavo','Henrique','Marina','Fernanda','Juliana','Mariana','Beatriz','Camila','Amanda','Letícia','Helena','Alice','Laura','Sofia','Jorge','Sérgio','Marcos','Mateus','André','Jesus','Sêneca','Epicteto','Marco','Aurélio','Platão','Sócrates','Aristóteles','Baudrillard','Nietzsche','Zenão']);

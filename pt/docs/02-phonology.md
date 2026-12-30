@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.048e_
+_Versão 0.048f_
 
 ## Visão geral
 

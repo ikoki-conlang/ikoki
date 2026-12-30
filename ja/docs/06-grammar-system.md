@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · [Español](../../es/docs/06-grammar-system.md) · 日本語*
 
-_バージョン0.048e_
+_バージョン0.048f_
 
 このページで、文法の全体を一度に読めます。すべての単語の家族までふくむ完全な規則は、[規則](../KISOKU.md)にあります。
 

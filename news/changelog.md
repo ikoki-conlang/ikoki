@@ -4,6 +4,14 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.048f (December 2026)
+
+- **Holiday greetings now come out the same in the four languages, both ways.** *Afimu lage!* is "Happy New Year!", *Afimu laga!* is "Merry Christmas!", *Afimu lagi!* is "Happy holidays!", *Afimu gamo!* is "Happy birthday!" and *Afimu lago!* is "Happy Easter!".
+- They also work with a name, a year, a wish or another greeting: *Afimu laga la afimu lage, tra Maria!* is "Merry Christmas and happy New Year, Maria!".
+- Fixed: the Japanese New Year greeting, あけましておめでとう, gave the wrong words.
+- Fixed: a person's name that is also an ikoki word, such as Ema, was translated as the word. After *tra*, a capital letter now always means a name.
+- Fixed: in Japanese, some names were cut in the middle. マリア is now *tra Maria*.
+
 ## 0.048e (December 2026)
 
 - **ikoki opens in your language.** On the first visit, the translator and the script page use your device's language: English, Portuguese, Spanish or Japanese. For any other language, they open in English. The choice you make in the menu always wins.

@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · [Español](../../es/docs/09-ontological-system.md) · 日本語*
 
-_バージョン0.048e_
+_バージョン0.048f_
 
 ## 概要
 

@@ -4,6 +4,14 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.048f (diciembre de 2026)
+
+- **Los saludos de fiesta ahora salen iguales en las cuatro lenguas, de ida y de vuelta.** *Afimu lage!* es "¡Feliz Año Nuevo!", *Afimu laga!* es "¡Feliz Navidad!", *Afimu lagi!* es "¡Felices fiestas!", *Afimu gamo!* es "¡Feliz cumpleaños!" y *Afimu lago!* es "¡Felices Pascuas!".
+- También funcionan con un nombre, un año, un deseo u otro saludo: *Afimu laga la afimu lage, tra Maria!* es "¡Feliz Navidad y feliz Año Nuevo, Maria!".
+- Corregido: el saludo japonés de Año Nuevo, あけましておめでとう, salía con las palabras equivocadas.
+- Corregido: el nombre de una persona que también es palabra en ikoki, como Ema, se traducía como la palabra. Después de *tra*, la mayúscula ahora siempre indica un nombre.
+- Corregido: en japonés, algunos nombres se cortaban por la mitad. マリア ahora es *tra Maria*.
+
 ## 0.048e (diciembre de 2026)
 
 - **El ikoki se abre en tu lengua.** En la primera visita, el traductor y la página de la escritura usan la lengua de tu dispositivo: español, inglés, portugués o japonés. Para cualquier otra, se abren en inglés. Lo que elijas en el menú siempre tiene prioridad.

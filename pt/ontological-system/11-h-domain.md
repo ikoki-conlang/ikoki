@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.048e_
+_Versão 0.048f_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
