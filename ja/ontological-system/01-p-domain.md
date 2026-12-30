@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -92,7 +92,7 @@ _バージョン0.049a_
 |---|---|---|---|---|---|
 | **U** | *puga* たき火 | *puge* 炎 | *pugi* 火 | *pugo* 炭火 | *pugu* 火花 |
 
-**もっと長い単語：** *pugesi* 松明、たいまつ、*pugihi* 花火、*pugiva* 溶岩、*pugivi* 燃やす。
+**もっと長い単語：** *pugesi* 松明、たいまつ、*pugesu* ライター、*pugihi* 花火、*pugiva* 溶岩、*pugivi* 燃やす。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -113,7 +113,7 @@ _バージョン0.049a_
 |---|---|---|---|---|---|
 | **A** | *pasa* 金 | *pase* 銀 | *pasi* 金属 | *paso* 銅 | *pasu* 鉄 |
 
-**もっと長い単語：** *pasidi* 鉱山、*pasisi* 合金、*pasivi* 採掘する、*pasose* 真ちゅう、*pasosi* 青銅、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛。
+**もっと長い単語：** *pasidi* 鉱山、*pasisi* 合金、*pasivi* 採掘する、*pasose* 真ちゅう、*pasosi* 青銅、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛。
 
 ## P-F：ぬらす・乾かす
 
@@ -158,7 +158,7 @@ _バージョン0.049a_
 | **E** | *pela* 石油 | *pele* ディーゼル油 | *peli* 油 | *pelo* 灯油 | *pelu* ガソリン |
 | **I** | *pila* 噴き出し | *pile* 噴流 | *pili* 水 | *pilo* しずく | *pilu* しぶき |
 
-**もっと長い単語：** *palidi* 冷凍庫、*pilibi* 配管工、*pilire* 水漏れ、*pilivi* 波立つ、*pilosi* じょうご。
+**もっと長い単語：** *palidi* 冷凍庫、*paluri* ミント、*pilevi* すすぐ、*pilibi* 配管工、*pilire* 水漏れ、*pilivi* 波立つ、*pilosi* じょうご、*piluvi* はねかける。
 
 ## P-X：勝負での位置
 
@@ -176,7 +176,7 @@ _バージョン0.049a_
 |---|---|---|---|---|---|
 | **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶 | *payo* 象牙 | *payu* 大理石 |
 
-**もっと長い単語：** *payeri* 牡蠣、*payiri* 琥珀、*payuri* サンゴ。
+**もっと長い単語：** *payeri* 牡蠣、*payeru* ムール貝、*payiri* 琥珀、*payosi* きば、*payuda* さんご礁、*payuri* サンゴ。
 
 ## P-Z：空気と煙
 
@@ -186,7 +186,7 @@ _バージョン0.049a_
 |---|---|---|---|---|---|
 | **U** | *puza* 煙 | *puze* 蒸気 | *puzi* 空気 |  | *puzu* 真空 |
 
-**もっと長い単語：** *puzadi* 煙突、*puziva* 息を切らす、*puzusi* 掃除機。
+**もっと長い単語：** *puzadi* 煙突、*puzasi* ウイスキー、*puziva* 息を切らす、*puzusi* 掃除機。
 
 ## Pのある反対語
 
@@ -211,3 +211,5 @@ _バージョン0.049a_
 | *apitu* | 新鮮な | *utipa* | 腐った |
 | *apizu* | 純粋な | *uzipa* | 不純な |
 | *adipu* | 利用しやすい | *upida* | 手の届かない |
+| *apinu* | 中身の詰まった | *unipa* | 空洞の |
+| *apilu* | べたべたした | *ulipa* | つるつるした、滑りやすい |

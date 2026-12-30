@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.049a_
 | **O** |  |  | *soki* 絵 | *soko* 絵をかく | *soku* イラストレーター |
 | **U** |  |  | *suki* 写真 | *suko* 写真をとる | *suku* 写真家 |
 
-**もっと長い単語：** *sakibi* 映画監督、*sakihi* ドキュメンタリー。
+**もっと長い単語：** *sakibi* 映画監督、*sakihi* ドキュメンタリー、*sokivu* 落書きする、落書き、*sukisi* 写真立て。
 
 ## S-B：物理
 
@@ -134,7 +134,7 @@ _バージョン0.049a_
 | **O** |  |  | *sosi* 角 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sisasi* 定規、*sisiva* ベクトル。
+**もっと長い単語：** *sisasi* 定規、*sisiva* ベクトル、*sisivi* 下線を引く。
 
 ## S-F：色
 
@@ -148,7 +148,7 @@ _バージョン0.049a_
 | **O** | *sofa* 水色 | *sofe* ターコイズ | *sofi* 青 | *sofo* 藍色 | *sofu* 紺色 |
 | **U** | *sufa* ピンク | *sufe* 薄紫 | *sufi* 紫 | *sufo* マゼンタ | *sufu* ワインレッド |
 
-**もっと長い単語：** *safabi* 金髪の、*safara* イペー（花木）、*safebi* 赤毛の、*saferi* さけ、*safiru* てんとう虫、*sifara* 白鳥、*sifari* ひな菊、*sifaru* ジャスミン、*sifibi* 白髪の、*sufiri* ラベンダー。
+**もっと長い単語：** *safabi* 金髪の、*safara* イペー（花木）、*safari* サフラン、*safebi* 赤毛の、*saferi* さけ、*safiru* てんとう虫、*safusu* そばかす、*seferi* ピスタチオ、*sifara* 白鳥、*sifari* ひな菊、*sifaru* ジャスミン、*sifasi* 漂白剤、*sifibi* 白髪の、*sofiru* ブルーベリー、*sufari* フラミンゴ、*sufiri* ラベンダー。
 
 ## S-H：記号
 

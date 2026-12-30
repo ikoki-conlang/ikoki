@@ -219,3 +219,110 @@
 | Eda epo pi xake pa bovi. | Cross at the crosswalk. |
 | Dubudi gi yos dipi. | The parking lot is behind the grocery store. |
 | Igli. Do disasa gi akiru. | Thank you. That skyscraper is beautiful. |
+
+## At the market
+
+| Ikoki | English |
+|---|---|
+| Oko nevi duno uni preniri? | How much is a dozen tangerines? |
+| Duno tra Heali. La pranera gi afimu. | Ten reais. The papaya is also good. |
+| Mi uno pranera, uni prulura la une pronera. | I want a papaya, two guavas and three persimmons. |
+| Uku kre propuru lu paluri? | Do you have cilantro or mint? |
+| Tizi, ufu iri paluri. | Today there is only mint. |
+| Gi afimu. Uku ubri prune gi apitu? | All right. Is the sweet potato fresh? |
+
+## At the dentist
+
+| Ikoki | English |
+|---|---|
+| Kre eribo pa bado. | I have a toothache. |
+| Asu basu, emo. | Open your mouth, please. |
+| Be kre badodu. | You have a cavity. |
+| Uku te eribovi? | Will it hurt? |
+| Hu. Bem basu te gi pe misi. | No. Your mouth will be numb. |
+| Kro veli pa bado na tina. | Use dental floss every day. |
+
+## At the car repair shop
+
+| Ikoki | English |
+|---|---|
+| Vatesu hu gevovi. | The windshield wiper does not work. |
+| La sike pa vide gi oxido. | And the rearview mirror is broken. |
+| Uku kre xuvo pa gebu? | Do you have a spare tire? |
+| Ha, pi vatu, po izesu. | Yes, in the trunk, with the car jack. |
+| Vide te gi odino atizu. | The car will be ready tomorrow. |
+
+## Fixing up the house
+
+| Ikoki | English |
+|---|---|
+| Emu vise la uvenasi. | I need a hammer and sandpaper. |
+| Ve uno, vavevi afisusi. | First, saw the board. |
+| Ve ave, dasu gi ulipa. | Careful, the floor is slippery. |
+| Kro aliyusi, emo. | Use the mop, please. |
+| Pevi ite gi apilu. | The glue is still sticky. |
+| Uku da seda gi apinu lu unipa? | Is this wall solid or hollow? |
+
+## At the wedding
+
+| Ikoki | English |
+|---|---|
+| Lilabi gi akiru. | The bride is beautiful. |
+| Lilabi to ika vilo pa lila! | The groom forgot the wedding ring! |
+| Abo te gamuvi po opesosi. | Let's toast with champagne. |
+| Bo te vidivi pi lige pa lila. | They are going to travel on their honeymoon. |
+| Bu to besoso. | Everyone applauded. |
+| Atizu, te kre uxibati. | Tomorrow I am going to have a hangover. |
+
+## On the farm
+
+| Ikoki | English |
+|---|---|
+| Prido pridovi, la preda predavi. | The cat meows and the cow moos. |
+| Viseri avu yudo pi dire. | The woodpecker makes a hole in the tree. |
+| Dasuru birivi zos pedi. | The mole lives under the ground. |
+| Prifo pa prifori gi usina. | The quail egg is small. |
+| Pi tinu, dirari to dirarivi. | At night, a wolf howled. |
+| Vide pa beso gi alisu pa prinera. | The wheelbarrow is full of chestnuts. |
+
+## At the playground
+
+| Ikoki | English |
+|---|---|
+| Uku mi eda pu irfesa lu evesu? | Do you want to go on the slide or the seesaw? |
+| Ba mi evesa! | I want the swing! |
+| Bam izize to uvi. | My yo-yo broke. |
+| Mu boye. Kre pramusi. | Do not cry. I have a lollipop. |
+| Abo gimo gibi pa padusi. | We play marbles. |
+
+## Jobs
+
+| Ikoki | English |
+|---|---|
+| Bem vimi gi ke? | What do you do? |
+| Ba gi okidibi. La be? | I am a librarian. And you? |
+| Bam belo gi vubibi, la bam bilo gi evibi. | My father is a shoemaker and my brother is a lifeguard. |
+| To mi gi kubabi. | I wanted to be a comedian. |
+| Uku be gi ve tesi? | Are you punctual? |
+| Ha, lo bam vema gi behubi. | Yes, but my boss is grumpy. |
+
+## Packing
+
+| Ikoki | English |
+|---|---|
+| Uku eti to volavi? | Did you already pack? |
+| Oro. Ine vaso pa aditu. | Almost. The thermos is missing. |
+| Ukri basisi la vusasu. | Take the binoculars and the pocketknife. |
+| Vusasu hu ma eda pi vada. | The pocketknife cannot go on the plane. |
+| Le ukri ufu basisi. | Then take only the binoculars. |
+
+## At the restaurant
+
+| Ikoki | English |
+|---|---|
+| Mi prefisa po prunesi. | I want a steak with mashed potatoes. |
+| Pu ba, profasi. | For me, the lasagna. |
+| Pu buhi, vososa pa prenosi. | To drink, a pitcher of lemonade. |
+| Prefi gi ve promo. | The meat is juicy. |
+| Uku kre vusu? | Do you have a toothpick? |
+| Pu prisu, ba mi pramosa po esisi. | For dessert, I want a donut with frosting. |

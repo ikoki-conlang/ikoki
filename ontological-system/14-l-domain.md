@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -103,6 +103,9 @@ Links and rhythm.
 | **I** |  | *lige* vacation | *ligi* holiday |  |  |
 | **O** | *loga* congratulations |  | *logi* greeting |  | *logu* condolences |
 
+**Longer words:** *legusi* coffin.
+
+
 ## L-V: Career
 
 Links and making.
@@ -181,6 +184,9 @@ Links and links.
 | **I** | *lila* marriage | *lile* relationship | *lili* acquaintance | *lilo* meeting | *lilu* spouse |
 | **O** |  |  | *loli* rival |  |  |
 
+**Longer words:** *lilabi* bride, groom.
+
+
 ## L-X: Competition
 
 Links and side.
@@ -244,3 +250,4 @@ Links and height.
 | *ahilu* | obedient | *uliha* | disobedient |
 | *alizu* | delicate | *uzila* | brutish |
 | *alixu* | well-groomed | *uxila* | slovenly |
+| *apilu* | sticky | *ulipa* | slippery |

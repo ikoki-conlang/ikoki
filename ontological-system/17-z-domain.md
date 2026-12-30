@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Height and rhythm.
 | **O** | *zoga* flow |  |  |  | *zogu* ebb |
 | **U** | *zuga* macrocosm |  | *zugi* correspondence |  | *zugu* microcosm |
 
-**Longer words:** *zegivi* to vibrate.
+**Longer words:** *zegivi* to vibrate, *zugusi* microscope.
 
 ## Z-R: Light
 
@@ -80,6 +80,9 @@ Height and form.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zase* ascending | *zasi* vertical | *zaso* descending |  |
+
+**Longer words:** *zasiri* seahorse.
+
 
 ## Z-N: Axes of space
 

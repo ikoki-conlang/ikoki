@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Place and person.
 | **O** | *doba* park |  |  | *dobo* square |  |
 | **U** | *duba* block | *dube* plot of land | *dubi* backyard | *dubo* corner | *dubu* parking space |
 
-**Longer words:** *dabuda* archipelago, *dibidu* outskirts, *dibudu* slum, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabuda* archipelago, *dibidu* outskirts, *dibudu* slum, *dubodi* intersection, crossroads, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -107,7 +107,7 @@ Place and making.
 | **A** | *dava* highway | *dave* avenue | *davi* way | *davo* street | *davu* alley |
 | **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
 
-**Longer words:** *divuvi* to block.
+**Longer words:** *davidu* road shoulder, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -119,7 +119,7 @@ Place and life.
 | **I** | *dira* forest | *dire* tree | *diri* nature | *diro* branch | *diru* leaf |
 | **U** | *dura* sea | *dure* river | *duri* lake | *duro* stream | *duru* puddle |
 
-**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *dirari* wolf, *diraru* coyote, *direbi* druid, *direra* oak, *direri* orchid, *dirihi* landscape, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter.
+**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *dirari* wolf, *dirarivi* to howl, *diraru* coyote, *direbi* druid, *direra* oak, *direrasu* acorn, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -133,7 +133,7 @@ Place and form.
 | **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
 | **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
 
-**Longer words:** *dasasu* eaves, *dasiru* gecko, *dasudi* flooring, *dasuse* rug, *dasusi* broom, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disiru* snail, *disisi* piece of furniture, *dosasa* mattress, *dosase* bed sheet, *dosasi* blanket, *dosasu* pillow, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony, *dusisa* gate, *dusisu* hinge, *dusosa* stained glass, *dusoso* skylight.
+**Longer words:** *dasasu* eaves, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasusi* broom, *dasusu* squeegee, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disiru* snail, *disisi* piece of furniture, *dosasa* mattress, *dosase* bed sheet, *dosasi* blanket, *dosasu* pillow, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony, *dusisa* gate, *dusisu* hinge, *dusosa* stained glass, *dusoso* skylight.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 

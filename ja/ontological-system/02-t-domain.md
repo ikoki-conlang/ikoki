@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ _バージョン0.049a_
 | **O** | *tona* 遠い未来 | *tone* 未来 | *toni* 現在 | *tono* 過去 | *tonu* 大昔 |
 | **U** | *tuna* 時間（一時間） | *tune* 分（ふん） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
 
-**もっと長い単語：** *tinesu* 露、*tinuti* 明け方前。
+**もっと長い単語：** *tinesu* 露、*tinuti* 明け方前、*tunusi* ストップウォッチ。
 
 ## T-D：気候と季節
 
@@ -162,7 +162,7 @@ _バージョン0.049a_
 | **E** | *tela* 大雨 |  | *teli* 雨 | *telo* 霧雨 |  |
 | **I** |  | *tile* 稲妻 | *tili* 雷鳴 |  |  |
 
-**もっと長い単語：** *taliva* 風車の羽根。
+**もっと長い単語：** *talisu* 扇子、*taliva* 風車の羽根。
 
 ## T-Z：運と永続
 

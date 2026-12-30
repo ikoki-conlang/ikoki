@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta | *nomi* compra |  | *nomu* cliente |
 | **U** |  | *nume* dever dinheiro | *numi* dívida | *numo* pagar | *numu* devedor |
 
-**Palavras maiores:** *namesi* cofre, *namivi* ganhar pelo trabalho, *nemasi* caixa registradora, *nimivu* contrabando, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
+**Palavras maiores:** *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemasi* caixa registradora, *nimivu* contrabando, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
 
 ## N-G: Sinal e rede
 
@@ -121,7 +121,7 @@ Quantidade e fazer.
 | **I** |  | *nive* fartura | *nivi* estoque |  | *nivu* nulo |
 | **O** | *nova* herança | *nove* doação | *novi* propriedade | *novo* empréstimo | *novu* aluguel |
 
-**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *novavi* herdar, *novevi* doar, *novuvi* alugar.
+**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *nevovi* pechinchar, *novavi* herdar, *novevi* doar, *novuvi* alugar.
 
 ## N-R: Relações entre números
 
@@ -266,3 +266,4 @@ Quantidade e altura.
 | *afinu* | equilibrado | *unifa* | desequilibrado |
 | *adinu* | denso | *unida* | ralo |
 | *aginu* | criativo | *uniga* | repetitivo |
+| *apinu* | maciço, sólido por dentro | *unipa* | oco |

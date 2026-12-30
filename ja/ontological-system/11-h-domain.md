@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ _バージョン0.049a_
 | **O** | *hoka* 雄弁術 |  | *hoki* 話し方 | *hoko* なまり | *hoku* スラング |
 | **U** |  |  | *huki* 答え |  |  |
 
-**もっと長い単語：** *hakivi* 尋問する、*hekivi* 対話する、*hikuku* のどを鳴らす（猫が）。
+**もっと長い単語：** *hakivi* 尋問する、*hekivi* 対話する、*hikisa* メガホン、*hikuku* のどを鳴らす（猫が）。
 
 ## H-B：法廷で話す人
 

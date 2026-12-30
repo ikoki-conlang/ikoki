@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -92,7 +92,7 @@ Matéria e ritmo.
 |---|---|---|---|---|---|
 | **U** | *puga* fogueira | *puge* chama, labareda | *pugi* fogo | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pugesi* tocha, *pugihi* fogos de artifício, *pugiva* lava, *pugivi* queimar.
+**Palavras maiores:** *pugesi* tocha, *pugesu* isqueiro, *pugihi* fogos de artifício, *pugiva* lava, *pugivi* queimar.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -113,7 +113,7 @@ Matéria e forma.
 |---|---|---|---|---|---|
 | **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
 
-**Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo.
+**Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo.
 
 ## P-F: Molhar e secar
 
@@ -158,7 +158,7 @@ Matéria e vínculos.
 | **E** | *pela* petróleo | *pele* óleo diesel | *peli* óleo | *pelo* querosene | *pelu* gasolina |
 | **I** | *pila* jorro | *pile* jato | *pili* água | *pilo* gota | *pilu* gotícula |
 
-**Palavras maiores:** *palidi* congelador, freezer, *pilibi* encanador, *pilire* goteira, *pilivi* ondular, *pilosi* funil.
+**Palavras maiores:** *palidi* congelador, freezer, *paluri* hortelã, *pilevi* enxaguar, *pilibi* encanador, *pilire* goteira, *pilivi* ondular, *pilosi* funil, *piluvi* respingar.
 
 ## P-X: Posição na disputa
 
@@ -176,7 +176,7 @@ Matéria e profundidade.
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
 
-**Palavras maiores:** *payeri* ostra, *payiri* âmbar, *payuri* coral (do mar).
+**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payosi* presa de elefante, marfim do bicho, *payuda* recife, *payuri* coral (do mar).
 
 ## P-Z: Ar e fumaça
 
@@ -186,7 +186,7 @@ Matéria e altura.
 |---|---|---|---|---|---|
 | **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
 
-**Palavras maiores:** *puzadi* chaminé, *puziva* ofegar, *puzusi* aspirador, aspirador de pó.
+**Palavras maiores:** *puzadi* chaminé, *puzasi* uísque, *puziva* ofegar, *puzusi* aspirador, aspirador de pó.
 
 ## Contrários com P
 
@@ -211,3 +211,5 @@ Matéria e altura.
 | *apitu* | fresco | *utipa* | estragado |
 | *apizu* | puro | *uzipa* | impuro |
 | *adipu* | acessível | *upida* | inacessível |
+| *apinu* | maciço, sólido por dentro | *unipa* | oco |
+| *apilu* | pegajoso, grudento | *ulipa* | escorregadio |

@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.050a (December 2026)
+
+A second round of words by subject.
+
+- **237 new entries in the dictionary,** now with 8,214: jobs, body and health, animals, fruit and vegetables, drinks, weddings, the car and the road, tools, toys, qualities and everyday actions. *visuri* hedgehog now has a neighbor in the sea, *visuru* sea urchin; *zasiri* seahorse comes from *zasi* vertical; *izize* yo-yo goes up again and again.
+- **Two new pairs of opposites:** *apinu* solid and *unipa* hollow; *apilu* sticky and *ulipa* slippery, each with its five degrees.
+- **Ten new conversations,** in the four languages: at the market, at the dentist, at the car repair shop, fixing up the house, at the wedding, on the farm, at the playground, jobs, packing and at the restaurant.
+- Clearer meanings for words such as *prure*, fungus and mold, and *vixe*, hanger.
+- Fixed: "Open your mouth" was read as an open mouth, the trunk of a car was the trunk of a tree, and "solid" was always a state of matter.
+
 ## 0.049a (December 2026)
 
 New words by subject, and everyday conversations that use them.

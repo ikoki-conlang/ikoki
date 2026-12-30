@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.050a (dezembro de 2026)
+
+A segunda rodada de palavras por assunto.
+
+- **237 entradas novas no dicionário,** que agora tem 8.214: profissões, corpo e saúde, animais, frutas e verduras, bebidas, casamento, carro e estrada, ferramentas, brinquedos, qualidades e ações do dia a dia. *visuri*, ouriço, ganhou um vizinho no mar, *visuru*, ouriço-do-mar; *zasiri*, cavalo-marinho, vem de *zasi*, vertical; *izize*, ioiô, sobe e sobe de novo.
+- **Dois pares novos de contrários:** *apinu*, maciço, e *unipa*, oco; *apilu*, pegajoso, e *ulipa*, escorregadio, cada um com os cinco graus.
+- **Dez conversas novas,** nas quatro línguas: na feira, no dentista, na oficina do carro, reforma em casa, no casamento, na fazenda, no parquinho, profissões, fazer a mala e no restaurante.
+- Sentidos mais claros em palavras como *prure*, fungo e mofo, e *viti*, câmbio e marcha.
+- Corrigido: "noivo" e "noiva" no casamento não saem mais como namorados, e "A seca foi longa" não é mais uma coisa seca.
+
 ## 0.049a (dezembro de 2026)
 
 Palavras novas por assunto, e conversas do dia a dia que usam essas palavras.

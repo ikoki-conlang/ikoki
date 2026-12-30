@@ -219,3 +219,110 @@
 | Eda epo pi xake pa bovi. | 横断歩道を渡ってください。 |
 | Dubudi gi yos dipi. | 駐車場は食料品店の後ろです。 |
 | Igli. Do disasa gi akiru. | ありがとうございます。あの超高層ビルはきれいですね。 |
+
+## 市場で
+
+| ikoki | 日本語 |
+|---|---|
+| Oko nevi duno uni preniri? | みかん十二個でいくらですか？ |
+| Duno tra Heali. La pranera gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
+| Mi uno pranera, uni prulura la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
+| Uku kre propuru lu paluri? | パクチーかミントはありますか？ |
+| Tizi, ufu iri paluri. | 今日はミントだけです。 |
+| Gi afimu. Uku ubri prune gi apitu? | わかりました。さつまいもは新鮮ですか？ |
+
+## 歯医者で
+
+| ikoki | 日本語 |
+|---|---|
+| Kre eribo pa bado. | 歯が痛いです。 |
+| Asu basu, emo. | 口を開けてください。 |
+| Be kre badodu. | 虫歯がありますね。 |
+| Uku te eribovi? | 痛いですか？ |
+| Hu. Bem basu te gi pe misi. | いいえ。口がしびれますから。 |
+| Kro veli pa bado na tina. | 毎日、デンタルフロスを使ってください。 |
+
+## 自動車の修理工場で
+
+| ikoki | 日本語 |
+|---|---|
+| Vatesu hu gevovi. | ワイパーが動きません。 |
+| La sike pa vide gi oxido. | それに、バックミラーがこわれています。 |
+| Uku kre xuvo pa gebu? | スペアタイヤはありますか？ |
+| Ha, pi vatu, po izesu. | はい、トランクの中に、ジャッキといっしょにあります。 |
+| Vide te gi odino atizu. | 車は明日できます。 |
+
+## 家の修理
+
+| ikoki | 日本語 |
+|---|---|
+| Emu vise la uvenasi. | 金づちと紙やすりが必要です。 |
+| Ve uno, vavevi afisusi. | まず、板をのこぎりで切ってください。 |
+| Ve ave, dasu gi ulipa. | 気をつけて、床が滑りやすいです。 |
+| Kro aliyusi, emo. | モップを使ってください。 |
+| Pevi ite gi apilu. | のりがまだべたべたしています。 |
+| Uku da seda gi apinu lu unipa? | この壁は中が詰まっていますか、空洞ですか？ |
+
+## 結婚式で
+
+| ikoki | 日本語 |
+|---|---|
+| Lilabi gi akiru. | 花嫁がきれいです。 |
+| Lilabi to ika vilo pa lila! | 花婿が結婚指輪を忘れました！ |
+| Abo te gamuvi po opesosi. | シャンパンで乾杯しましょう。 |
+| Bo te vidivi pi lige pa lila. | 二人は新婚旅行に行きます。 |
+| Bu to besoso. | みんなが拍手しました。 |
+| Atizu, te kre uxibati. | 明日は二日酔いです。 |
+
+## 農場で
+
+| ikoki | 日本語 |
+|---|---|
+| Prido pridovi, la preda predavi. | 猫はニャーと鳴き、牛はモーと鳴きます。 |
+| Viseri avu yudo pi dire. | キツツキが木に穴をあけます。 |
+| Dasuru birivi zos pedi. | モグラは土の下に住んでいます。 |
+| Prifo pa prifori gi usina. | ウズラの卵は小さいです。 |
+| Pi tinu, dirari to dirarivi. | 夜、おおかみが遠ぼえしました。 |
+| Vide pa beso gi alisu pa prinera. | 手押し車は栗でいっぱいです。 |
+
+## 公園の遊び場で
+
+| ikoki | 日本語 |
+|---|---|
+| Uku mi eda pu irfesa lu evesu? | すべり台とシーソー、どちらがいいですか？ |
+| Ba mi evesa! | ブランコがいい！ |
+| Bam izize to uvi. | ヨーヨーがこわれました。 |
+| Mu boye. Kre pramusi. | 泣かないで。棒つきキャンディーがありますよ。 |
+| Abo gimo gibi pa padusi. | 私たちはビー玉で遊びます。 |
+
+## 仕事
+
+| ikoki | 日本語 |
+|---|---|
+| Bem vimi gi ke? | お仕事は何ですか？ |
+| Ba gi okidibi. La be? | 司書です。あなたは？ |
+| Bam belo gi vubibi, la bam bilo gi evibi. | 父は靴職人で、兄はライフガードです。 |
+| To mi gi kubabi. | 私はコメディアンになりたかったです。 |
+| Uku be gi ve tesi? | あなたは時間を守りますか？ |
+| Ha, lo bam vema gi behubi. | はい、でも上司は気難しい人です。 |
+
+## 荷造り
+
+| ikoki | 日本語 |
+|---|---|
+| Uku eti to volavi? | もう荷造りしましたか？ |
+| Oro. Ine vaso pa aditu. | もう少しです。魔法瓶がまだです。 |
+| Ukri basisi la vusasu. | 双眼鏡とポケットナイフを持って行ってください。 |
+| Vusasu hu ma eda pi vada. | ポケットナイフは飛行機に持ち込めません。 |
+| Le ukri ufu basisi. | それなら、双眼鏡だけ持って行ってください。 |
+
+## レストランで
+
+| ikoki | 日本語 |
+|---|---|
+| Mi prefisa po prunesi. | ステーキとマッシュポテトをください。 |
+| Pu ba, profasi. | 私はラザニアをください。 |
+| Pu buhi, vososa pa prenosi. | 飲み物は、レモネードを水差しでお願いします。 |
+| Prefi gi ve promo. | 肉は汁気が多いです。 |
+| Uku kre vusu? | つまようじはありますか？ |
+| Pu prisu, ba mi pramosa po esisi. | デザートは、トッピングつきのドーナツがいいです。 |

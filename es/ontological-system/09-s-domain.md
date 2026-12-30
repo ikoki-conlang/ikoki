@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.049a_
+_Versión 0.050a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** |  |  | *soki* dibujo | *soko* dibujar | *soku* dibujante |
 | **U** |  |  | *suki* foto | *suko* fotografiar | *suku* fotógrafo |
 
-**Palabras más largas:** *sakibi* cineasta, *sakihi* documental.
+**Palabras más largas:** *sakibi* cineasta, *sakihi* documental, *sokivu* garabatear, garabato, *sukisi* portarretratos.
 
 ## S-B: Física
 
@@ -134,7 +134,7 @@ Forma y forma.
 | **O** |  |  | *sosi* ángulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de una figura | *suso* cateto | *susu* vértice |
 
-**Palabras más largas:** *sisasi* regla (para medir), *sisiva* vector.
+**Palabras más largas:** *sisasi* regla (para medir), *sisiva* vector, *sisivi* subrayar.
 
 ## S-F: Colores
 
@@ -148,7 +148,7 @@ Forma y comparación.
 | **O** | *sofa* celeste, azul claro | *sofe* turquesa | *sofi* azul | *sofo* añil | *sofu* azul oscuro |
 | **U** | *sufa* rosado | *sufe* lila | *sufi* morado | *sufo* magenta | *sufu* vino (el color) |
 
-**Palabras más largas:** *safabi* rubio, *safara* lapacho, *safebi* pelirrojo, *saferi* salmón, *safiru* mariquita, catarina, *sifara* cisne, *sifari* margarita, *sifaru* jazmín, *sifibi* canoso, *sufiri* lavanda.
+**Palabras más largas:** *safabi* rubio, *safara* lapacho, *safari* azafrán, *safebi* pelirrojo, *saferi* salmón, *safiru* mariquita, catarina, *safusu* peca, *seferi* pistacho, *sifara* cisne, *sifari* margarita, *sifaru* jazmín, *sifasi* lavandina, lejía, *sifibi* canoso, *sofiru* arándano, *sufari* flamenco, *sufiri* lavanda.
 
 ## S-H: Signos
 

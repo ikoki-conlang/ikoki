@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -92,7 +92,7 @@ Matter and rhythm.
 |---|---|---|---|---|---|
 | **U** | *puga* bonfire | *puge* flame | *pugi* fire | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pugesi* torch, *pugihi* fireworks, *pugiva* lava, *pugivi* to burn.
+**Longer words:** *pugesi* torch, *pugesu* lighter, *pugihi* fireworks, *pugiva* lava, *pugivi* to burn.
 
 ## P-V: Building material, glue and paint
 
@@ -113,7 +113,7 @@ Matter and form.
 |---|---|---|---|---|---|
 | **A** | *pasa* gold | *pase* silver | *pasi* metal | *paso* copper | *pasu* iron |
 
-**Longer words:** *pasidi* mine, *pasisi* metal alloy, *pasivi* to mine, *pasose* brass, *pasosi* bronze, *pasudi* railway track, *pasusi* steel, *pasuso* lead.
+**Longer words:** *pasidi* mine, *pasisi* metal alloy, *pasivi* to mine, *pasose* brass, *pasosi* bronze, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead.
 
 ## P-F: Wetting and drying
 
@@ -158,7 +158,7 @@ Matter and links.
 | **E** | *pela* petroleum | *pele* diesel | *peli* oil | *pelo* kerosene | *pelu* gasoline |
 | **I** | *pila* gush | *pile* jet | *pili* water | *pilo* drop | *pilu* droplet |
 
-**Longer words:** *palidi* freezer, *pilibi* plumber, *pilire* leak, *pilivi* to ripple, *pilosi* funnel.
+**Longer words:** *palidi* freezer, *paluri* mint, *pilevi* to rinse, *pilibi* plumber, *pilire* leak, *pilivi* to ripple, *pilosi* funnel, *piluvi* to splash.
 
 ## P-X: Position in a contest
 
@@ -176,7 +176,7 @@ Matter and depth.
 |---|---|---|---|---|---|
 | **A** | *paya* diamond | *paye* pearl | *payi* crystal | *payo* ivory | *payu* marble |
 
-**Longer words:** *payeri* oyster, *payiri* amber, *payuri* coral.
+**Longer words:** *payeri* oyster, *payeru* mussel, *payiri* amber, *payosi* tusk, *payuda* reef, *payuri* coral.
 
 ## P-Z: Air and smoke
 
@@ -186,7 +186,7 @@ Matter and height.
 |---|---|---|---|---|---|
 | **U** | *puza* smoke | *puze* steam | *puzi* air |  | *puzu* vacuum |
 
-**Longer words:** *puzadi* chimney, *puziva* to pant, *puzusi* vacuum cleaner.
+**Longer words:** *puzadi* chimney, *puzasi* whiskey, *puziva* to pant, *puzusi* vacuum cleaner.
 
 ## Opposites with P
 
@@ -211,3 +211,5 @@ Matter and height.
 | *apitu* | fresh | *utipa* | spoiled |
 | *apizu* | pure | *uzipa* | impure |
 | *adipu* | accessible | *upida* | inaccessible |
+| *apinu* | solid (not hollow) | *unipa* | hollow |
+| *apilu* | sticky | *ulipa* | slippery |

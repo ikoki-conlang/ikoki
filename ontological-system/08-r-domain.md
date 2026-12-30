@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,7 +40,7 @@ Life and matter.
 | **O** | *propa* kale | *prope* cabbage | *propi* spinach | *propo* lettuce | *propu* arugula |
 | **U** | *prupa* eggplant | *prupe* bell pepper | *prupi* legume | *prupo* cucumber | *prupu* beet |
 
-**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *praposi* fishhook, *prapovi* to fish, *prepera* buffalo, *prepibi* cowboy, *prepisi* manure, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery, *propuri* parsley.
+**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *praposi* fishhook, *prapovi* to fish, *prepera* buffalo, *prepibi* cowboy, *prepisi* manure, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery, *propuri* parsley, *propuru* cilantro, *pruperi* okra, *prupori* chayote.
 
 ## R-T: Insects and classes
 
@@ -81,7 +81,7 @@ Life and person.
 | **O** | *proba* perfume | *probe* skin cream | *probi* cosmetic | *probo* lipstick | *probu* nail polish |
 | **U** | *pruba* massage | *prube* hair removal | *prubi* beauty treatment | *prubo* tattoo |  |
 
-**Longer words:** *prabobi* hairdresser, *prabovi* to comb, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *probubi* manicurist, *prubevi* to remove hair.
+**Longer words:** *prabobi* hairdresser, *prabovi* to comb, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *probubi* manicurist, *prubavi* to massage, *prubevi* to remove hair.
 
 ## R-M: Treats and vices
 
@@ -94,7 +94,7 @@ Life and feeling.
 | **O** | *proma* cachaça | *prome* beer | *promi* soda | *promo* juice |  |
 | **U** | *pruma* drug | *prume* alcohol | *prumi* addiction | *prumo* cigarette |  |
 
-**Longer words:** *premesa* hamburger, *prumovi* to smoke.
+**Longer words:** *pramosa* donut, *pramusi* lollipop, *premesa* hamburger, *promasi* rum, *prumovi* to smoke.
 
 ## R-G: Wild animals
 
@@ -108,7 +108,7 @@ Life and rhythm.
 | **O** | *proga* dinosaur | *proge* turtle | *progi* lizard | *progo* frog | *progu* spider |
 | **U** | *pruga* shark | *pruge* dolphin | *prugi* seal | *prugo* penguin | *prugu* shrimp |
 
-**Longer words:** *pregisa* mane, *pregivi* to roar, *pregori* leopard, *pregura* gorilla, *prigiru* weasel, ferret, *progeri* tortoise, *progudi* web.
+**Longer words:** *pregisa* mane, *pregivi* to roar, *pregori* leopard, *pregura* gorilla, *preguri* chimpanzee, *prigera* moose, elk, *prigeru* antelope, *prigiru* weasel, ferret, *progeri* tortoise, *progudi* web, *prugira* walrus.
 
 ## R-V: Life itself
 
@@ -150,7 +150,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* soup | *proso* sauce |  |
 | **U** | *prusa* wine | *pruse* coffee | *prusi* drink | *pruso* milk | *prusu* tea |
 
-**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prusasi* vinegar, *prusesi* coffee maker, *prusosi* ice cream, *prusovi* to milk.
+**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prosisu* broth, *prusasi* vinegar, *prusesi* coffee maker, *prusosi* ice cream, *prusovi* to milk.
 
 ## R-F: Ingredients
 
@@ -164,7 +164,7 @@ Life and comparison.
 | **O** | *profa* cheese | *profe* butter | *profi* dairy product | *profo* cream | *profu* yogurt |
 | **U** | *prufa* pie | *prufe* pudding | *prufi* recipe | *prufo* jam | *prufu* syrup |
 
-**Longer words:** *prafori* cooking herbs, *prafosu* clove, *prefavi* to grill, *prifari* soy, *prifosa* egg white, *prifosu* egg yolk, *profasu* cream cheese, *proferi* avocado, *profosi* mayonnaise, *prufuri* maple.
+**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefavi* to grill, *prefisa* steak, *prefisu* meatball, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifori* quail, *prifosa* egg white, *prifosi* omelet, *prifosu* egg yolk, *profasi* lasagna, *profasu* cream cheese, *proferi* avocado, *profosi* mayonnaise, *prufuri* maple.
 
 ## R-H: Feeling unwell
 
@@ -192,7 +192,7 @@ Life and quantity.
 | **O** | *prona* pumpkin | *prone* tomato | *proni* leafy vegetable | *prono* pepper | *pronu* olive |
 | **U** | *pruna* cassava | *prune* potato | *pruni* carrot | *pruno* onion | *prunu* garlic |
 
-**Longer words:** *pranari* melon, *prenudi* vineyard, *prinire* oats, *priniro* barley, *prinisi* cereal, *prinosu* popcorn, *pronaru* zucchini, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil.
+**Longer words:** *pranari* melon, *pranera* papaya, *preniri* tangerine, *prenosi* lemonade, *prenudi* vineyard, *prenusu* raisin, *prinari* cashew, *prinera* chestnut, *prineri* almond, *prineru* hazelnut, *prinire* oats, *priniro* barley, *prinisi* cereal, *prinosu* popcorn, *prinuri* cumin, *pronaru* zucchini, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil, *prunesi* mashed potatoes, puree.
 
 ## R-D: Familiar animals
 
@@ -206,7 +206,7 @@ Life and place.
 | **O** | *proda* alligator | *prode* snake | *prodi* reptile | *prodo* mouse | *produ* earthworm |
 | **U** | *pruda* whale |  | *prudi* fish |  |  |
 
-**Longer words:** *pradidi* nest, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* rooster, *predutu* chick, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *prudidi* aquarium.
+**Longer words:** *pradidi* nest, *pradutu* larva, *predavi* to moo, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* rooster, *predutu* chick, *preduvi* to cluck, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *pridovi* to meow, *prudidi* aquarium.
 
 ## R-L: Plants
 
@@ -220,7 +220,7 @@ Life and links.
 | **O** | *prola* lawn | *prole* vegetable garden | *proli* garden | *prolo* grass | *prolu* seaweed |
 | **U** |  |  | *pruli* root |  | *prulu* seed |
 
-**Longer words:** *pralira* araucaria, *prelari* lily, *preliru* hummingbird, *prelivi* to bloom, *prelovi* to wither, *preluvi* to sprout, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilosa* trunk, *prilura* cactus, *priluri* pineapple, *prolidi* gazebo, *proliri* fig, *prolivi* to garden, gardening, *prolora* bamboo, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruluri* strawberry.
+**Longer words:** *pralira* araucaria, *pralisi* pinecone, *prelari* lily, *preliru* hummingbird, *prelisu* pollen, *prelivi* to bloom, *prelora* artichoke, *prelovi* to wither, *preluri* asparagus, *preluvi* to sprout, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilosa* trunk, *prilura* cactus, *priluri* pineapple, *priluru* blackberry, *prolidi* gazebo, *proliri* fig, *prolivi* to garden, gardening, *prolora* bamboo, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruliri* turnip, *pruliru* radish, *prulura* guava, *pruluri* strawberry, *pruluru* raspberry.
 
 ## R-X: Medical care
 

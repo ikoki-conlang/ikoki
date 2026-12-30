@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma e conhecimento.
 | **O** |  |  | *soki* desenho | *soko* desenhar | *soku* desenhista |
 | **U** |  |  | *suki* foto | *suko* fotografar | *suku* fotógrafo |
 
-**Palavras maiores:** *sakibi* cineasta, *sakihi* documentário.
+**Palavras maiores:** *sakibi* cineasta, *sakihi* documentário, *sokivu* rabiscar, rabisco, *sukisi* porta-retrato.
 
 ## S-B: Física
 
@@ -134,7 +134,7 @@ Forma e forma.
 | **O** |  |  | *sosi* ângulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
 
-**Palavras maiores:** *sisasi* régua, *sisiva* vetor.
+**Palavras maiores:** *sisasi* régua, *sisiva* vetor, *sisivi* sublinhar.
 
 ## S-F: Cores
 
@@ -148,7 +148,7 @@ Forma e comparação.
 | **O** | *sofa* azul-claro | *sofe* turquesa | *sofi* azul | *sofo* anil | *sofu* azul-escuro |
 | **U** | *sufa* rosa, a cor | *sufe* lilás | *sufi* roxo | *sufo* magenta | *sufu* vinho, a cor |
 
-**Palavras maiores:** *safabi* loiro, *safara* ipê, *safebi* ruivo, *saferi* salmão, *safiru* joaninha, *sifara* cisne, *sifari* margarida, *sifaru* jasmim, *sifibi* grisalho, *sufiri* lavanda.
+**Palavras maiores:** *safabi* loiro, *safara* ipê, *safari* açafrão, *safebi* ruivo, *saferi* salmão, *safiru* joaninha, *safusu* sarda, *seferi* pistache, *sifara* cisne, *sifari* margarida, *sifaru* jasmim, *sifasi* alvejante, água sanitária, *sifibi* grisalho, *sofiru* mirtilo, *sufari* flamingo, *sufiri* lavanda.
 
 ## S-H: Sinais
 

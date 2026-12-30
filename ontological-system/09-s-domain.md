@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** |  |  | *soki* drawing | *soko* to draw | *soku* illustrator |
 | **U** |  |  | *suki* photo | *suko* to photograph | *suku* photographer |
 
-**Longer words:** *sakibi* filmmaker, *sakihi* documentary.
+**Longer words:** *sakibi* filmmaker, *sakihi* documentary, *sokivu* to scribble, scribble, *sukisi* photo frame.
 
 ## S-B: Physics
 
@@ -134,7 +134,7 @@ Form and form.
 | **O** |  |  | *sosi* angle |  |  |
 | **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg | *susu* vertex |
 
-**Longer words:** *sisasi* ruler, *sisiva* vector.
+**Longer words:** *sisasi* ruler, *sisiva* vector, *sisivi* to underline.
 
 ## S-F: Colors
 
@@ -148,7 +148,7 @@ Form and comparison.
 | **O** | *sofa* light blue | *sofe* turquoise | *sofi* blue | *sofo* indigo | *sofu* dark blue |
 | **U** | *sufa* pink | *sufe* lilac | *sufi* purple | *sufo* magenta | *sufu* burgundy |
 
-**Longer words:** *safabi* blond, *safara* ipê tree, *safebi* redheaded, *saferi* salmon, *safiru* ladybug, *sifara* swan, *sifari* daisy, *sifaru* jasmine, *sifibi* gray-haired, *sufiri* lavender.
+**Longer words:** *safabi* blond, *safara* ipê tree, *safari* saffron, *safebi* redheaded, *saferi* salmon, *safiru* ladybug, *safusu* freckle, *seferi* pistachio, *sifara* swan, *sifari* daisy, *sifaru* jasmine, *sifasi* bleach, *sifibi* gray-haired, *sofiru* blueberry, *sufari* flamingo, *sufiri* lavender.
 
 ## S-H: Signs
 

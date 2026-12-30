@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Fala e conhecimento.
 | **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
 | **U** |  |  | *huki* resposta |  |  |
 
-**Palavras maiores:** *hakivi* interrogar, *hekivi* dialogar, *hikuku* ronronar.
+**Palavras maiores:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megafone, *hikuku* ronronar.
 
 ## H-B: Quem fala no tribunal
 

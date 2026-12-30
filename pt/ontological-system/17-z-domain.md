@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · Português · [Español](../../es/ontological-system/17-z-domain.md) · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Altura e ritmo.
 | **O** | *zoga* fluxo |  |  |  | *zogu* refluxo |
 | **U** | *zuga* macrocosmo |  | *zugi* correspondência |  | *zugu* microcosmo |
 
-**Palavras maiores:** *zegivi* vibrar.
+**Palavras maiores:** *zegivi* vibrar, *zugusi* microscópio.
 
 ## Z-R: Luz
 
@@ -80,6 +80,9 @@ Altura e forma.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zase* ascendente, que sobe | *zasi* vertical | *zaso* que desce, em direção descendente |  |
+
+**Palavras maiores:** *zasiri* cavalo-marinho.
+
 
 ## Z-N: Eixos do espaço
 

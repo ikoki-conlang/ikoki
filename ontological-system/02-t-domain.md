@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Time and quantity.
 | **O** | *tona* distant future | *tone* future | *toni* present | *tono* past | *tonu* distant past |
 | **U** | *tuna* hour | *tune* minute | *tuni* moment | *tuno* instant | *tunu* second |
 
-**Longer words:** *tinesu* dew, *tinuti* small hours.
+**Longer words:** *tinesu* dew, *tinuti* small hours, *tunusi* stopwatch.
 
 ## T-D: Climate and seasons
 
@@ -162,7 +162,7 @@ Time and links.
 | **E** | *tela* storm |  | *teli* rain | *telo* drizzle |  |
 | **I** |  | *tile* lightning | *tili* thunder |  |  |
 
-**Longer words:** *taliva* wind turbine blade.
+**Longer words:** *talisu* hand fan, *taliva* wind turbine blade.
 
 ## T-Z: Luck and permanence
 

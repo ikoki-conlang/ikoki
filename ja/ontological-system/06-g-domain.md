@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -108,7 +108,7 @@ _バージョン0.049a_
 | **O** | *goma* 観光 | *gome* 遠足 | *gomi* お出かけ | *gomo* 出かける（遊びに） | *gomu* 観光客 |
 | **U** | *guma* たこ（遊び） | *gume* 風船 | *gumi* おもちゃ | *gumo* 人形 | *gumu* こま |
 
-**もっと長い単語：** *gamida* 遊園地、*gamivi* 楽しむ、*gemidi* ナイトクラブ、*gimihi* チェス。
+**もっと長い単語：** *gamida* 遊園地、*gamivi* 楽しむ、*gamuvi* 乾杯する、*gemidi* ナイトクラブ、*gimihi* チェス、*gumosi* 人形劇の人形、あやつり人形。
 
 ## G-G：楽器
 
@@ -122,7 +122,7 @@ _バージョン0.049a_
 | **O** | *goga* パイプオルガン | *goge* ピアノ | *gogi* 鍵盤楽器 | *gogo* アコーディオン | *gogu* チェンバロ |
 | **U** | *guga* バイオリン | *guge* ビオラ | *gugi* 弦楽器 | *gugo* チェロ | *gugu* コントラバス |
 
-**もっと長い単語：** *gogebi* ピアニスト、*gogedu* 鍵（鍵盤の）、*gugabi* バイオリニスト。
+**もっと長い単語：** *gagosa* サックス、*gogebi* ピアニスト、*gogedu* 鍵（鍵盤の）、*gugabi* バイオリニスト。
 
 ## G-V：手順
 
@@ -213,7 +213,7 @@ _バージョン0.049a_
 | **I** | *gida* ヘディング | *gide* シュート |  | *gido* ドリブル | *gidu* スライディングタックル |
 | **O** | *goda* 決勝 | *gode* 準決勝 | *godi* 回戦 | *godo* 準々決勝 | *godu* 決勝トーナメント |
 
-**もっと長い単語：** *gadavi* 登る（よじ登る）、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidovi* ドリブルする。
+**もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidovi* ドリブルする。
 
 ## G-L：チェスの対局
 

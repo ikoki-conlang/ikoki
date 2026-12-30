@@ -219,3 +219,110 @@
 | Eda epo pi xake pa bovi. | Atravesse na faixa de pedestres. |
 | Dubudi gi yos dipi. | O estacionamento fica atrás da mercearia. |
 | Igli. Do disasa gi akiru. | Obrigado. Aquele arranha-céu é bonito. |
+
+## Na feira
+
+| ikoki | Português |
+|---|---|
+| Oko nevi duno uni preniri? | Quanto custa a dúzia de tangerinas? |
+| Duno tra Heali. La pranera gi afimu. | Dez reais. O mamão também está bom. |
+| Mi uno pranera, uni prulura la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
+| Uku kre propuru lu paluri? | Tem coentro ou hortelã? |
+| Tizi, ufu iri paluri. | Hoje só tem hortelã. |
+| Gi afimu. Uku ubri prune gi apitu? | Tudo bem. A batata-doce está fresca? |
+
+## No dentista
+
+| ikoki | Português |
+|---|---|
+| Kre eribo pa bado. | Eu estou com dor de dente. |
+| Asu basu, emo. | Abra a boca, por favor. |
+| Be kre badodu. | Você tem uma cárie. |
+| Uku te eribovi? | Vai doer? |
+| Hu. Bem basu te gi pe misi. | Não. A sua boca vai ficar dormente. |
+| Kro veli pa bado na tina. | Use fio dental todos os dias. |
+
+## Na oficina do carro
+
+| ikoki | Português |
+|---|---|
+| Vatesu hu gevovi. | O limpador de para-brisa não funciona. |
+| La sike pa vide gi oxido. | E o retrovisor está quebrado. |
+| Uku kre xuvo pa gebu? | Você tem um estepe? |
+| Ha, pi vatu, po izesu. | Sim, no porta-malas, com o macaco hidráulico. |
+| Vide te gi odino atizu. | O carro fica pronto amanhã. |
+
+## Reforma em casa
+
+| ikoki | Português |
+|---|---|
+| Emu vise la uvenasi. | Eu preciso de um martelo e de uma lixa. |
+| Ve uno, vavevi afisusi. | Primeiro, serre a tábua. |
+| Ve ave, dasu gi ulipa. | Cuidado, o chão está escorregadio. |
+| Kro aliyusi, emo. | Passe o esfregão, por favor. |
+| Pevi ite gi apilu. | A cola ainda está pegajosa. |
+| Uku da seda gi apinu lu unipa? | Este muro é maciço ou oco? |
+
+## No casamento
+
+| ikoki | Português |
+|---|---|
+| Lilabi gi akiru. | A noiva está linda. |
+| Lilabi to ika vilo pa lila! | O noivo esqueceu a aliança! |
+| Abo te gamuvi po opesosi. | Vamos brindar com champanhe. |
+| Bo te vidivi pi lige pa lila. | Eles vão viajar na lua de mel. |
+| Bu to besoso. | Todos aplaudiram. |
+| Atizu, te kre uxibati. | Amanhã eu vou ter ressaca. |
+
+## Na fazenda
+
+| ikoki | Português |
+|---|---|
+| Prido pridovi, la preda predavi. | O gato mia e a vaca muge. |
+| Viseri avu yudo pi dire. | O pica-pau faz um buraco na árvore. |
+| Dasuru birivi zos pedi. | A toupeira vive embaixo da terra. |
+| Prifo pa prifori gi usina. | O ovo de codorna é pequeno. |
+| Pi tinu, dirari to dirarivi. | À noite, um lobo uivou. |
+| Vide pa beso gi alisu pa prinera. | O carrinho de mão está cheio de castanhas. |
+
+## No parquinho
+
+| ikoki | Português |
+|---|---|
+| Uku mi eda pu irfesa lu evesu? | Você quer ir no escorregador ou na gangorra? |
+| Ba mi evesa! | Eu quero o balanço! |
+| Bam izize to uvi. | Meu ioiô quebrou. |
+| Mu boye. Kre pramusi. | Não chore. Eu tenho um pirulito. |
+| Abo gimo gibi pa padusi. | Nós jogamos bolinha de gude. |
+
+## Profissões
+
+| ikoki | Português |
+|---|---|
+| Bem vimi gi ke? | O que você faz? |
+| Ba gi okidibi. La be? | Eu sou bibliotecária. E você? |
+| Bam belo gi vubibi, la bam bilo gi evibi. | Meu pai é sapateiro e meu irmão é salva-vidas. |
+| To mi gi kubabi. | Eu queria ser comediante. |
+| Uku be gi ve tesi? | Você é pontual? |
+| Ha, lo bam vema gi behubi. | Sim, mas meu chefe é ranzinza. |
+
+## Fazer a mala
+
+| ikoki | Português |
+|---|---|
+| Uku eti to volavi? | Você já fez a mala? |
+| Oro. Ine vaso pa aditu. | Quase. Falta a garrafa térmica. |
+| Ukri basisi la vusasu. | Leve o binóculo e o canivete. |
+| Vusasu hu ma eda pi vada. | O canivete não pode ir no avião. |
+| Le ukri ufu basisi. | Então leve só o binóculo. |
+
+## No restaurante
+
+| ikoki | Português |
+|---|---|
+| Mi prefisa po prunesi. | Eu quero um bife com purê. |
+| Pu ba, profasi. | Para mim, a lasanha. |
+| Pu buhi, vososa pa prenosi. | Para beber, uma jarra de limonada. |
+| Prefi gi ve promo. | A carne está suculenta. |
+| Uku kre vusu? | Você tem um palito de dente? |
+| Pu prisu, ba mi pramosa po esisi. | De sobremesa, eu quero uma rosquinha com cobertura. |

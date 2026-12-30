@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ _バージョン0.049a_
 | **O** | *vota* ピストン | *vote* コンロッド | *voti* エンジン | *voto* シリンダー | *votu* クランクシャフト |
 | **U** | *vuta* 排気管 |  | *vuti* 冷却装置 |  | *vutu* ラジエーター |
 
-**もっと長い単語：** *vitevi* ギアを変える。
+**もっと長い単語：** *vatesu* ワイパー、*vetasa* スポットライト、*vetuvi* クラクションを鳴らす、*vitevi* ギアを変える。
 
 ## V-K：電気製品
 
@@ -74,7 +74,7 @@ _バージョン0.049a_
 | **O** | *voka* アンテナ | *voke* ラジオ | *voki* テレビ | *voko* カメラ | *voku* マイク |
 | **U** | *vuka* プリンター | *vuke* モニター | *vuki* 周辺機器 | *vuko* スピーカー | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vikesi* 充電器、*vikobi* 電気工事士、*vukavi* 印刷する。
+**もっと長い単語：** *vakusi* スムージー、*vikari* うなぎ、*vikasu* ヒューズ、*vikesi* 充電器、*vikobi* 電気工事士、*vukavi* 印刷する。
 
 ## V-B：服の種類
 
@@ -88,7 +88,7 @@ _バージョン0.049a_
 | **O** | *voba* ワンピース | *vobe* スカート | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
 | **U** | *vuba* ブーツ | *vube* スニーカー | *vubi* 靴 | *vubo* サンダル | *vubu* 靴下 |
 
-**もっと長い単語：** *vibidi* 洋服だんす、*vibidu* 試着室、*vubivi* 靴をはく。
+**もっと長い単語：** *vibidi* 洋服だんす、*vibidu* 試着室、*vubibi* 靴職人、*vubivi* 靴をはく。
 
 ## V-M：仕事
 
@@ -129,7 +129,7 @@ _バージョン0.049a_
 | **O** | *vova* 溶接 | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手 |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vaveri* ビーバー、*vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
+**もっと長い単語：** *vaveri* ビーバー、*vavevi* のこぎりで切る、*vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
 
 ## V-R：栽培・戦い・危険
 
@@ -155,9 +155,9 @@ _バージョン0.049a_
 | **E** | *vesa* 大釜 | *vese* フライパン | *vesi* 鍋 | *veso* やかん | *vesu* ティーポット |
 | **I** | *visa* 機械 | *vise* 金づち | *visi* 物 | *viso* 鍵 | *visu* くぎ |
 | **O** | *vosa* どんぶり | *vose* 皿 | *vosi* カップ | *voso* コップ | *vosu* 受け皿 |
-| **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク |  |  |
+| **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク |  | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasosi* コルク栓、*vasura* マグロ、*vasuru* いわし、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*visodi* 錠、*visosi* キーホルダー、*visovi* 鍵をかける、*visuri* ハリネズミ、*visusi* ホッチキス、*visuvi* くぎを打つ、*vosiri* チューリップ、*vusasi* 刃、*vusesa* お玉。
+**もっと長い単語：** *vasesa* 樽、*vasosi* コルク栓、*vasura* マグロ、*vasuru* いわし、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*viseri* キツツキ、*visevi* 金づちで打つ、*visodi* 錠、*visosi* キーホルダー、*visovi* 鍵をかける、*visuri* ハリネズミ、*visuru* ウニ、*visusi* ホッチキス、*visusu* 画びょう、*visuvi* くぎを打つ、*vosesa* 食洗機、*vosiri* チューリップ、*vososa* 水差し、*vusasi* 刃、*vusasu* ポケットナイフ、*vusesa* お玉。
 
 ## V-F：職務
 
@@ -194,7 +194,7 @@ _バージョン0.049a_
 | **O** | *vona* 襟ぐり |  | *voni* 型紙 | *vono* ポケット | *vonu* すそ |
 | **U** | *vuna* 色鮮やかな | *vune* チェック柄 | *vuni* 模様 | *vuno* しま模様 | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanisa* ミシン、*vanisi* 針、*vanisu* 指ぬき、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vineri* 桃、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunari* クジャク、*vunora* しまうま。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanisa* ミシン、*vanisi* 針、*vanisu* 指ぬき、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vineri* 桃、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
 
 ## V-D：旅行
 
@@ -221,7 +221,7 @@ _バージョン0.049a_
 | **I** | *vila* 首飾り | *vile* 腕輪 | *vili* 宝石 | *vilo* 指輪 | *vilu* イヤリング |
 | **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース |  |
 
-**もっと長い単語：** *valari* らば、*valeri* ペリカン、*velasi* 鎖、*velava* 投げ縄で捕まえる、*velivi* 縫う、*vilasu* ペンダント。
+**もっと長い単語：** *valari* らば、*valeri* ペリカン、*velasi* 鎖、*velava* 投げ縄で捕まえる、*velivi* 縫う、*vilasu* ペンダント、*vilibi* 宝石商、*viliri* ざくろ、*volavi* 荷造りする。
 
 ## V-X：衣装と織物
 
@@ -234,7 +234,7 @@ _バージョン0.049a_
 | **I** | *vixa* 物干し | *vixe* ハンガー | *vixi* 切り口 |  |  |
 | **U** | *vuxa* 織機 | *vuxe* 編み物 | *vuxi* 織物 | *vuxo* かぎ針編み |  |
 
-**もっと長い単語：** *vexari* アライグマ、*vixavi* つるす、*vixesi* フック、*vuxevi* 編み物をする、*vuxivi* 織る。
+**もっと長い単語：** *vexari* アライグマ、*vixasu* 洗濯ばさみ、*vixavi* つるす、*vixesi* フック、*vuxevi* 編み物をする、*vuxivi* 織る。
 
 ## V-Y：医療機器
 

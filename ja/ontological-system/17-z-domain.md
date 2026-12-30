@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ _バージョン0.049a_
 | **O** | *zoga* 満ちること |  |  |  | *zogu* 引くこと |
 | **U** | *zuga* 大宇宙（マクロコスモス） |  | *zugi* 対応 |  | *zugu* 小宇宙（ミクロコスモス） |
 
-**もっと長い単語：** *zegivi* 振動する。
+**もっと長い単語：** *zegivi* 振動する、*zugusi* 顕微鏡。
 
 ## Z-R：光
 
@@ -80,6 +80,9 @@ _バージョン0.049a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zase* 上へ向かう | *zasi* 縦の | *zaso* 下へ向かう |  |
+
+**もっと長い単語：** *zasiri* タツノオトシゴ。
+
 
 ## Z-N：空間の軸
 

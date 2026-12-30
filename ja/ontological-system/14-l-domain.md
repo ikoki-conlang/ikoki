@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -103,6 +103,9 @@ _バージョン0.049a_
 | **I** |  | *lige* 休暇 | *ligi* 祝日 |  |  |
 | **O** | *loga* おめでとう |  | *logi* あいさつ |  | *logu* お悔やみ |
 
+**もっと長い単語：** *legusi* ひつぎ。
+
+
 ## L-V：キャリア
 
 つながりと作ること。
@@ -181,6 +184,9 @@ _バージョン0.049a_
 | **I** | *lila* 結婚 | *lile* 恋愛関係 | *lili* 知り合い | *lilo* 待ち合わせ | *lilu* 配偶者（夫・妻） |
 | **O** |  |  | *loli* ライバル |  |  |
 
+**もっと長い単語：** *lilabi* 花嫁、花婿。
+
+
 ## L-X：競技会
 
 つながりと左右。
@@ -244,3 +250,4 @@ _バージョン0.049a_
 | *ahilu* | 従順な | *uliha* | 反抗的な |
 | *alizu* | 繊細な | *uzila* | 荒っぽい |
 | *alixu* | 身ぎれいな | *uxila* | だらしない |
+| *apilu* | べたべたした | *ulipa* | つるつるした、滑りやすい |

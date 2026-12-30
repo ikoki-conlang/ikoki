@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.049a_
+_Versión 0.050a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Lugar y persona.
 | **O** | *doba* parque |  |  | *dobo* plaza |  |
 | **U** | *duba* cuadra | *dube* terreno | *dubi* patio trasero | *dubo* esquina | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *dabuda* archipiélago, *dibidu* periferia, *dibudu* barrio marginal, villa miseria, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
+**Palabras más largas:** *dabuda* archipiélago, *dibidu* periferia, *dibudu* barrio marginal, villa miseria, *dubodi* cruce de calles, intersección, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -107,7 +107,7 @@ Lugar y hacer.
 | **A** | *dava* autopista, carretera | *dave* avenida | *davi* camino | *davo* calle | *davu* callejón |
 | **I** | *diva* acceso | *dive* atajo | *divi* travesía | *divo* desvío | *divu* bloqueo |
 
-**Palabras más largas:** *divuvi* bloquear.
+**Palabras más largas:** *davidu* arcén, banquina, *divuvi* bloquear.
 
 ## D-R: Naturaleza
 
@@ -119,7 +119,7 @@ Lugar y vida.
 | **I** | *dira* bosque | *dire* árbol | *diri* naturaleza | *diro* rama | *diru* hoja (de planta) |
 | **U** | *dura* mar | *dure* río | *duri* lago | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *darera* girasol, *dareri* hierba de San Juan, *dareru* manzanilla, *dirara* hombre lobo, *dirare* jaguar, *dirari* lobo, *diraru* coyote, *direbi* druida, *direra* roble, *direri* orquídea, *dirihi* paisaje, *dirovi* podar, *diruri* helecho, *diruro* trébol, *diruru* oruga, *duraba* almirante, *durabu* pirata, *durahi* concha de mar, *durara* pulpo, *durare* langosta (de mar), *durari* medusa, *duraru* estrella de mar, *durava* marina, armada, *durera* hipopótamo, *dureri* carpincho, capibara, *dureru* nutria.
+**Palabras más largas:** *darera* girasol, *dareri* hierba de San Juan, *dareru* manzanilla, *dirara* hombre lobo, *dirare* jaguar, *dirari* lobo, *dirarivi* aullar, *diraru* coyote, *direbi* druida, *direra* roble, *direrasu* bellota, *direri* orquídea, *dirihi* paisaje, *dirora* orangután, *dirovi* podar, *diruri* helecho, *diruro* trébol, *diruru* oruga, *duraba* almirante, *durabu* pirata, *durahi* concha de mar, *durara* pulpo, *durare* langosta (de mar), *durari* medusa, *duraru* estrella de mar, *durava* marina, armada, *durera* hipopótamo, *dureri* carpincho, capibara, *dureru* nutria, *durori* trucha.
 
 ## D-S: Partes de la casa
 
@@ -133,7 +133,7 @@ Lugar y forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* silla | *dosu* banqueta |
 | **U** | *dusa* pasillo | *duse* escalera | *dusi* puerta | *duso* ventana | *dusu* escalón |
 
-**Palabras más largas:** *dasasu* alero, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuse* alfombra, *dasusi* escoba, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disiri* gorrión, *disiru* caracol, *disisi* mueble, mobiliario, *dosasa* colchón, *dosase* sábana, *dosasi* manta, cobija, *dosasu* almohada, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón, *dusisa* portón, *dusisu* bisagra, *dusosa* vitral, *dusoso* claraboya.
+**Palabras más largas:** *dasasu* alero, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasusi* escoba, *dasusu* secador de piso, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disiri* gorrión, *disiru* caracol, *disisi* mueble, mobiliario, *dosasa* colchón, *dosase* sábana, *dosasi* manta, cobija, *dosasu* almohada, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón, *dusisa* portón, *dusisu* bisagra, *dusosa* vitral, *dusoso* claraboya.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 

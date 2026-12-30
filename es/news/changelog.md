@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.050a (diciembre de 2026)
+
+La segunda ronda de palabras por tema.
+
+- **237 entradas nuevas en el diccionario,** que ahora tiene 8214: profesiones, cuerpo y salud, animales, frutas y verduras, bebidas, bodas, el auto y la carretera, herramientas, juguetes, cualidades y acciones cotidianas. *visuri*, erizo, tiene ahora un vecino en el mar, *visuru*, erizo de mar; *zasiri*, caballito de mar, viene de *zasi*, vertical; *izize*, yoyó, sube y vuelve a subir.
+- **Dos parejas nuevas de contrarios:** *apinu*, macizo, y *unipa*, hueco; *apilu*, pegajoso, y *ulipa*, resbaloso, cada una con sus cinco grados.
+- **Diez conversaciones nuevas,** en las cuatro lenguas: en la feria, en el dentista, en el taller del auto, reforma en casa, en la boda, en la granja, en la plaza de juegos, profesiones, hacer la maleta y en el restaurante.
+- Sentidos más claros en palabras como *prure*, hongo y moho, y *prilidu*, maceta y florero.
+- Corregido: "dolor de muelas" se entiende como dolor de dientes, y la novia de la boda se distingue de la novia de alguien.
+
 ## 0.049a (diciembre de 2026)
 
 Palabras nuevas por tema, y conversaciones cotidianas que las usan.

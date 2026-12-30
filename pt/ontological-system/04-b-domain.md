@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Pessoa e tempo.
 | **O** | *bota* menina, garota, senhorita |  | *boti* criança | *boto* menino, garoto | *botu* criança pequena |
 | **U** | *buta* bebê |  | *buti* bebê | *buto* bebê |  |
 
-**Palavras maiores:** *betari* sereia, *bitisi* estátua, *butadi* berço, *butasi* fralda.
+**Palavras maiores:** *betari* sereia, *bitisi* estátua, *butadi* berço, *butari* cegonha, *butasi* fralda.
 
 ## B-K: Doença e diagnóstico
 
@@ -116,7 +116,7 @@ Pessoa e fazer.
 | **O** | *bova* correr | *bove* pular | *bovi* andar | *bovo* andar devagar | *bovu* ajoelhar-se |
 | **U** | *buva* chutar | *buve* inclinar-se | *buvi* pisar |  |  |
 
-**Palavras maiores:** *bavibi* observador, *bavori* manjericão, *bavudi* piquenique, *bevare* gaivota, *bevari* andorinha, *bevasi* asa, *bevati* voo, *bevidi* cabo, alça, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovari* ema, *bovera* canguru, *bovevo* quicar, *bovibi* pedestre, *boviti* desfile, *bovori* bicho-preguiça.
+**Palavras maiores:** *bavibi* observador, *bavori* manjericão, *bavudi* piquenique, *bevabi* aeromoça, comissário de bordo, *bevare* gaivota, *bevari* andorinha, *bevasi* asa, *bevati* voo, *bevidi* cabo, alça, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovari* ema, *bovera* canguru, *bovevo* quicar, *bovibi* pedestre, *boviti* desfile, *bovivu* mancar, *bovori* bicho-preguiça.
 
 ## B-R: Saúde e vida
 
@@ -143,7 +143,7 @@ Pessoa e forma.
 | **I** | *bisa* pescoço | *bise* peito | *bisi* corpo | *biso* barriga | *bisu* cintura |
 | **O** | *bosa* quadril | *bose* perna | *bosi* joelho | *boso* pé | *bosu* dedo do pé |
 
-**Palavras maiores:** *basaru* piolho, *basasa* chifre, *basasari* rinoceronte, *basavi* acenar com a cabeça, *basihi* piscar o olho, piscadela, *basiri* panda, *basisa* telescópio, *basisu* lente, *basiva* encarar, *basivu* espiar, *basosi* focinho, *basusa* lábio, *basuse* bico de ave, *besesu* pulso, *besosi* raquete, *besoso* aplaudir, *besosu* punho, *besovi* apertar a mão, aperto de mão, *besusa* garra, *besuse* polegar, *besusi* unha, *besuso* dedo anelar, *besusu* dedo mindinho, *besuvi* coçar, *bisasi* clavícula, *bisisa* casca, *bisiso* escama, *bisodi* umbigo, *bosedi* tornozelo, *bosesa* coxa, *bosevi* agachar-se, *bosivi* engatinhar, *bosodi* pegada, *bosohi* som de passo, *bosose* sola do pé, *bososi* pedal, *bososu* calcanhar, *bosovi* tropeçar, *bosuru* centopeia, *bosusa* casco (de animal).
+**Palavras maiores:** *basaru* piolho, *basasa* chifre, *basasari* rinoceronte, *basavi* acenar com a cabeça, *basidi* pálpebra, *basidu* pupila (do olho), *basihi* piscar o olho, piscadela, *basiri* panda, *basisa* telescópio, *basisi* binóculo, *basisu* lente, *basiva* encarar, *basivu* espiar, *basodi* narina, *basora* anta, *basosi* focinho, *basusa* lábio, *basuse* bico de ave, *basuseri* tucano, *besadi* axila, sovaco, *besesu* pulso, *besodi* palma da mão, *besosi* raquete, *besoso* aplaudir, *besosu* punho, *besovi* apertar a mão, aperto de mão, *besusa* garra, *besuse* polegar, *besusi* unha, *besuso* dedo anelar, *besusu* dedo mindinho, *besuvi* coçar, *bisari* lhama, *bisasi* clavícula, *bisisa* casca, *bisiso* escama, *bisodi* umbigo, *bosadi* virilha, *bosedi* tornozelo, *boseri* garça, *bosesa* coxa, *bosesi* panturrilha, *bosevi* agachar-se, *bosivi* engatinhar, *bosodi* pegada, *bosohi* som de passo, *bosose* sola do pé, *bososi* pedal, *bososu* calcanhar, *bosovi* tropeçar, *bosuru* centopeia, *bosusa* casco (de animal).
 
 ## B-F: Rosto e costas
 
@@ -154,7 +154,7 @@ Pessoa e comparação.
 | **A** | *bafa* testa | *bafe* sobrancelha | *bafi* rosto | *bafo* bochecha | *bafu* queixo |
 | **I** | *bifa* nuca |  | *bifi* costas | *bifo* lombar | *bifu* nádega |
 
-**Palavras maiores:** *bafidi* fachada, *bafihi* charme, *bafisi* retrato, *bafiso* espinha, *bafisu* ruga, *bifisa* corcova, *bifisi* rabo, cauda.
+**Palavras maiores:** *bafidi* fachada, *bafihi* charme, *bafisi* retrato, *bafiso* espinha, *bafisu* ruga, *bifidi* coluna vertebral, *bifisa* corcova, *bifisi* rabo, cauda.
 
 ## B-H: O que a boca e as mãos fazem
 
@@ -168,7 +168,7 @@ Pessoa e fala.
 | **O** | *boha* arranhar | *bohe* beliscar | *bohi* esfregar |  | *bohu* fazer cócegas |
 | **U** | *buha* beber de uma vez |  | *buhi* beber |  | *buhu* bebericar |
 
-**Palavras maiores:** *bihari* piranha, *bihesi* chiclete, *bihihi* soluço, *bihosi* chupeta, *buhisu* canudo (de beber).
+**Palavras maiores:** *behubi* resmungão, ranzinza, *bihari* piranha, *bihesi* chiclete, *bihihi* soluço, *bihoru* sanguessuga, *bihosi* chupeta, *buhisu* canudo (de beber).
 
 
 ## B-N: Tios, primos, sogros e padrinhos
@@ -194,7 +194,7 @@ Pessoa e lugar.
 | **I** | *bida* estômago | *bide* fígado | *bidi* órgão | *bido* rim | *bidu* intestino |
 | **O** | *boda* útero | *bode* bexiga | *bodi* glândula |  |  |
 
-**Palavras maiores:** *badobi* dentista, *badodi* gengiva, *bedeva* palpitar, *bedevi* bater.
+**Palavras maiores:** *badobi* dentista, *badodi* gengiva, *badodu* cárie, *baduvi* engasgar, *bedeva* palpitar, *bedevi* bater, *bidavi* arrotar, arroto.
 
 ## B-L: Parentes de sangue, por geração
 
@@ -234,7 +234,7 @@ Pessoa e profundidade.
 | **O** | *boya* sangrar | *boye* chorar |  | *boyo* suar | *boyu* babar, salivar |
 | **U** | *buya* pele | *buye* gordura | *buyi* músculo | *buyo* nervo | *buyu* osso |
 
-**Palavras maiores:** *bayaru* carrapato, *bayevi* lacrimejar, *bayuvi* cuspir, *biyasi* mamadeira, *biyavi* amamentar, *buyasu* verruga, *buyusa* esqueleto.
+**Palavras maiores:** *bayaru* carrapato, *bayevi* lacrimejar, *bayuvi* cuspir, *biyasi* mamadeira, *biyavi* amamentar, *buyasa* bolha na pele, *buyasi* calo, *buyasu* verruga, *buyusa* esqueleto.
 
 ## B-Z: Movimento no ar e na água
 
@@ -246,7 +246,7 @@ Pessoa e altura.
 | **E** | *beza* levantar voo | *beze* planar | *bezi* flutuar | *bezo* pousar | *bezu* afundar |
 | **I** |  | *bize* boiar | *bizi* nadar |  | *bizu* mergulhar |
 
-**Palavras maiores:** *baziva* saque, *bezesi* drone, *bezusi* âncora.
+**Palavras maiores:** *baziva* saque, *bezeri* arraia, *bezesi* drone, *bezodi* pista de pouso, *bezusi* âncora, *bizubi* mergulhador.
 
 ## Contrários com B
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.049a_
+_Versión 0.050a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -92,7 +92,7 @@ Materia y ritmo.
 |---|---|---|---|---|---|
 | **U** | *puga* fogata | *puge* llama (del fuego) | *pugi* fuego | *pugo* brasa | *pugu* chispa |
 
-**Palabras más largas:** *pugesi* antorcha, *pugihi* fuegos artificiales, *pugiva* lava, *pugivi* quemar.
+**Palabras más largas:** *pugesi* antorcha, *pugesu* encendedor, *pugihi* fuegos artificiales, *pugiva* lava, *pugivi* quemar.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -113,7 +113,7 @@ Materia y forma.
 |---|---|---|---|---|---|
 | **A** | *pasa* oro | *pase* plata | *pasi* metal | *paso* cobre | *pasu* hierro |
 
-**Palabras más largas:** *pasidi* mina, *pasisi* aleación, *pasivi* minar, extraer mineral, *pasose* latón, *pasosi* bronce, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo.
+**Palabras más largas:** *pasidi* mina, *pasisi* aleación, *pasivi* minar, extraer mineral, *pasose* latón, *pasosi* bronce, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo.
 
 ## P-F: Mojar y secar
 
@@ -158,7 +158,7 @@ Materia y vínculos.
 | **E** | *pela* petróleo | *pele* diésel | *peli* aceite | *pelo* queroseno | *pelu* gasolina |
 | **I** | *pila* borbotón | *pile* chorro | *pili* agua | *pilo* gota | *pilu* gotita |
 
-**Palabras más largas:** *palidi* congelador, *pilibi* plomero, *pilire* gotera, *pilivi* ondular, *pilosi* embudo.
+**Palabras más largas:** *palidi* congelador, *paluri* menta, hierbabuena, *pilevi* enjuagar, *pilibi* plomero, *pilire* gotera, *pilivi* ondular, *pilosi* embudo, *piluvi* salpicar.
 
 ## P-X: Posición en la disputa
 
@@ -176,7 +176,7 @@ Materia y profundidad.
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* perla | *payi* cristal | *payo* marfil | *payu* mármol |
 
-**Palabras más largas:** *payeri* ostra, *payiri* ámbar, *payuri* coral (marino).
+**Palabras más largas:** *payeri* ostra, *payeru* mejillón, *payiri* ámbar, *payosi* colmillo, *payuda* arrecife, *payuri* coral (marino).
 
 ## P-Z: Aire y humo
 
@@ -186,7 +186,7 @@ Materia y altura.
 |---|---|---|---|---|---|
 | **U** | *puza* humo | *puze* vapor | *puzi* aire |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puziva* jadear, *puzusi* aspiradora.
+**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puzasi* whisky, *puziva* jadear, *puzusi* aspiradora.
 
 ## Contrarios con P
 
@@ -211,3 +211,5 @@ Materia y altura.
 | *apitu* | fresco | *utipa* | podrido |
 | *apizu* | puro | *uzipa* | impuro |
 | *adipu* | accesible | *upida* | inaccesible |
+| *apinu* | macizo | *unipa* | hueco |
+| *apilu* | pegajoso | *ulipa* | resbaloso, resbaladizo |

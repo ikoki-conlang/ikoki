@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.049a_
+_Versión 0.050a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -108,7 +108,7 @@ Ritmo y sentimiento.
 | **O** | *goma* turismo | *gome* excursión | *gomi* paseo | *gomo* pasear | *gomu* turista |
 | **U** | *guma* cometa, papalote | *gume* globo | *gumi* juguete | *gumo* muñeca | *gumu* trompo |
 
-**Palabras más largas:** *gamida* parque de diversiones, parque de atracciones, *gamivi* divertirse, *gemidi* discoteca, *gimihi* ajedrez.
+**Palabras más largas:** *gamida* parque de diversiones, parque de atracciones, *gamivi* divertirse, *gamuvi* brindar, *gemidi* discoteca, *gimihi* ajedrez, *gumosi* marioneta, títere.
 
 ## G-G: Instrumentos musicales
 
@@ -122,7 +122,7 @@ Ritmo y ritmo.
 | **O** | *goga* órgano de tubos | *goge* piano | *gogi* instrumento de teclado | *gogo* acordeón | *gogu* clavecín |
 | **U** | *guga* violín | *guge* viola | *gugi* instrumento de cuerdas | *gugo* violonchelo | *gugu* contrabajo |
 
-**Palabras más largas:** *gogebi* pianista, *gogedu* tecla, *gugabi* violinista.
+**Palabras más largas:** *gagosa* saxofón, *gogebi* pianista, *gogedu* tecla, *gugabi* violinista.
 
 ## G-V: Proceso
 
@@ -213,7 +213,7 @@ Ritmo y lugar.
 | **I** | *gida* cabezazo | *gide* lanzamiento |  | *gido* regate, gambeta | *gidu* barrida (en fútbol) |
 | **O** | *goda* final del campeonato | *gode* semifinal | *godi* ronda | *godo* cuartos de final | *godu* eliminatoria |
 
-**Palabras más largas:** *gadavi* escalar, *gaduvi* surfear, *gidavi* cabecear, *gidovi* regatear, gambetear.
+**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gidavi* cabecear, *gidovi* regatear, gambetear.
 
 ## G-L: Partida de ajedrez
 

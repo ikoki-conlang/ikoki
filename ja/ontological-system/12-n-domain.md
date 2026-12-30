@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ _バージョン0.049a_
 | **O** |  | *nome* 勘定 | *nomi* 買い物 |  | *nomu* 客 |
 | **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手 |
 
-**もっと長い単語：** *namesi* 金庫、*namivi* 稼ぐ、*nemasi* レジスター、*nimivu* 密輸、*numivi* 貸す、*numodi* 料金所、レジ。
+**もっと長い単語：** *namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemasi* レジスター、*nimivu* 密輸、*numivi* 貸す、*numodi* 料金所、レジ。
 
 ## N-G：信号と通信
 
@@ -121,7 +121,7 @@ _バージョン0.049a_
 | **I** |  | *nive* 豊富 | *nivi* 在庫 |  | *nivu* 無効 |
 | **O** | *nova* 遺産 | *nove* 寄付 | *novi* 所有地 | *novo* 貸し借り | *novu* 賃貸 |
 
-**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*novavi* 相続する、*novevi* 寄付する、*novuvi* 賃借りする。
+**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*nevovi* 値切る、*novavi* 相続する、*novevi* 寄付する、*novuvi* 賃借りする。
 
 ## N-R：数どうしの関係
 
@@ -266,3 +266,4 @@ _バージョン0.049a_
 | *afinu* | 釣り合いのとれた | *unifa* | 不均衡な |
 | *adinu* | 濃密な | *unida* | まばらな |
 | *aginu* | 創造的な | *uniga* | 単調な |
+| *apinu* | 中身の詰まった | *unipa* | 空洞の |

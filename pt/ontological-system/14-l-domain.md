@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -103,6 +103,9 @@ Vínculos e ritmo.
 | **I** |  | *lige* férias | *ligi* feriado |  |  |
 | **O** | *loga* parabéns |  | *logi* saudação |  | *logu* pêsames |
 
+**Palavras maiores:** *legusi* caixão.
+
+
 ## L-V: Carreira
 
 Vínculos e fazer.
@@ -181,6 +184,9 @@ Vínculos e vínculos.
 | **I** | *lila* casamento | *lile* relacionamento | *lili* conhecido | *lilo* encontro | *lilu* cônjuge |
 | **O** |  |  | *loli* rival |  |  |
 
+**Palavras maiores:** *lilabi* noiva (no casamento), noivo (no casamento).
+
+
 ## L-X: Competição
 
 Vínculos e lado.
@@ -244,3 +250,4 @@ Vínculos e altura.
 | *ahilu* | obediente | *uliha* | desobediente |
 | *alizu* | delicado | *uzila* | bruto |
 | *alixu* | elegante no vestir | *uxila* | desleixado |
+| *apilu* | pegajoso, grudento | *ulipa* | escorregadio |

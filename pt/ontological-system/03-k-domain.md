@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conhecimento e matéria.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
 
-**Palavras maiores:** *kapuvi* requerer, *kopisi* clipe de papel, *kopivi* embrulhar.
+**Palavras maiores:** *kapuvi* requerer, *kepudi* bilheteria, *kopisi* clipe de papel, *kopivi* embrulhar.
 
 ## K-T: Inteligência artificial
 
@@ -98,6 +98,9 @@ Conhecimento e pessoa.
 | **E** | *keba* herói | *kebe* protagonista | *kebi* personagem | *kebo* coadjuvante | *kebu* vilão, vilã |
 | **O** | *koba* temporada | *kobe* episódio | *kobi* cena | *kobo* trecho | *kobu* legenda |
 | **U** | *kuba* comédia | *kube* aventura | *kubi* gênero | *kubo* drama | *kubu* tragédia |
+
+**Palavras maiores:** *kubabi* comediante.
+
 
 ## K-M: Mente
 
@@ -151,7 +154,7 @@ Conhecimento e vida.
 | **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
 | **U** |  | *kure* enigma | *kuri* mito | *kuro* truque |  |
 
-**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *kurovi* pregar uma peça, provocar brincando.
+**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *kurobi* mágico (artista), *kurovi* pregar uma peça, provocar brincando.
 
 ## K-S: Documentos e sentido
 
@@ -165,7 +168,7 @@ Conhecimento e forma.
 | **O** | *kosa* tradução | *kose* explicação | *kosi* significado | *koso* resumo | *kosu* dica |
 | **U** | *kusa* catálogo | *kuse* tabela | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
 
-**Palavras maiores:** *kasobi* carteiro, *kasodi* correio, *kasosi* selo de carta, *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesivi* estudar, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisovi* assinar, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
+**Palavras maiores:** *kasobi* carteiro, *kasodi* correio, *kasosi* selo de carta, *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesivi* estudar, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisosi* carimbo, *kisosivi* carimbar, *kisovi* assinar, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
 
 ## K-F: Marcas e nomes
 
@@ -201,7 +204,7 @@ Conhecimento e quantidade.
 | **O** | *kona* computador | *kone* notebook | *koni* equipamento de informática | *kono* tablet | *konu* relógio inteligente |
 | **U** | *kuna* placa-mãe | *kune* placa de vídeo | *kuni* componente eletrônico | *kuno* processador | *kunu* chip |
 
-**Palavras maiores:** *kinevi* digitar.
+**Palavras maiores:** *kinevi* digitar, *kinivi* digitalizar.
 
 ## K-D: Estudos
 

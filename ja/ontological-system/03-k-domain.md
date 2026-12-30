@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.049a_
 | **O** |  |  | *kopi* 紙 |  |  |
 | **U** | *kupa* 概要図 | *kupe* 図解 | *kupi* グラフ | *kupo* 地図 |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kopisi* クリップ、*kopivi* 包む。
+**もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopisi* クリップ、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -98,6 +98,9 @@ _バージョン0.049a_
 | **E** | *keba* ヒーロー | *kebe* 主人公 | *kebi* 登場人物 | *kebo* 脇役 | *kebu* 悪役 |
 | **O** | *koba* シーズン（番組の） | *kobe* エピソード | *kobi* 場面 | *kobo* 抜粋 | *kobu* 字幕 |
 | **U** | *kuba* コメディー | *kube* 冒険もの | *kubi* ジャンル（物語の） | *kubo* ドラマ | *kubu* 悲劇 |
+
+**もっと長い単語：** *kubabi* コメディアン。
+
 
 ## K-M：思考
 
@@ -151,7 +154,7 @@ _バージョン0.049a_
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
 | **U** |  | *kure* なぞなぞ | *kuri* 神話 | *kuro* トリック |  |
 
-**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*kurovi* からかう、いたずらする。
+**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*kurobi* 手品師、*kurovi* からかう、いたずらする。
 
 ## K-S：書類と意味
 
@@ -165,7 +168,7 @@ _バージョン0.049a_
 | **O** | *kosa* 翻訳 | *kose* 説明 | *kosi* 意味 | *koso* 要約 | *kosu* ヒント |
 | **U** | *kusa* カタログ | *kuse* 表 | *kusi* 記録 | *kuso* カード（記録用） | *kusu* ラベル |
 
-**もっと長い単語：** *kasobi* 郵便配達員、*kasodi* 郵便局、*kasosi* 切手、*kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisovi* 署名する、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusivi* 登録する。
+**もっと長い単語：** *kasobi* 郵便配達員、*kasodi* 郵便局、*kasosi* 切手、*kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisosi* はんこ、スタンプ、*kisosivi* はんこを押す、*kisovi* 署名する、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusivi* 登録する。
 
 ## K-F：ブランドと名前
 
@@ -201,7 +204,7 @@ _バージョン0.049a_
 | **O** | *kona* コンピューター | *kone* ノートパソコン | *koni* コンピューター機器 | *kono* タブレット | *konu* スマートウォッチ |
 | **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* プロセッサー | *kunu* チップ |
 
-**もっと長い単語：** *kinevi* 文字を打つ。
+**もっと長い単語：** *kinevi* 文字を打つ、*kinivi* スキャンする。
 
 ## K-D：勉強
 

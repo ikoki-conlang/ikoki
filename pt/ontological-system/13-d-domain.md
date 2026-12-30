@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.049a_
+_Versão 0.050a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  |  | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* esquina | *dubu* vaga |
 
-**Palavras maiores:** *dabuda* arquipélago, *dibidu* periferia, *dibudu* favela, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabuda* arquipélago, *dibidu* periferia, *dibudu* favela, *dubodi* cruzamento de ruas, cruzamento, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -107,7 +107,7 @@ Lugar e fazer.
 | **A** | *dava* rodovia | *dave* avenida | *davi* caminho | *davo* rua | *davu* beco, ruela |
 | **I** | *diva* acesso | *dive* atalho | *divi* travessia | *divo* desvio | *divu* bloqueio |
 
-**Palavras maiores:** *divuvi* bloquear.
+**Palavras maiores:** *davidu* acostamento, *divuvi* bloquear.
 
 ## D-R: Natureza
 
@@ -119,7 +119,7 @@ Lugar e vida.
 | **I** | *dira* floresta | *dire* árvore | *diri* natureza | *diro* galho | *diru* folha |
 | **U** | *dura* mar | *dure* rio | *duri* lago | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *darera* girassol, *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirare* onça, *dirari* lobo, *diraru* coiote, *direbi* druida, *direra* carvalho, *direri* orquídea, *dirihi* paisagem, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra.
+**Palavras maiores:** *darera* girassol, *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirare* onça, *dirari* lobo, *dirarivi* uivar, *diraru* coiote, *direbi* druida, *direra* carvalho, *direrasu* bolota (do carvalho), *direri* orquídea, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra, *durori* truta.
 
 ## D-S: Partes da casa
 
@@ -133,7 +133,7 @@ Lugar e forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* cadeira | *dosu* banqueta |
 | **U** | *dusa* corredor | *duse* escada | *dusi* porta | *duso* janela | *dusu* degrau |
 
-**Palavras maiores:** *dasasu* beiral, *dasiru* lagartixa, *dasudi* assoalho, *dasuse* tapete, *dasusi* vassoura, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disiri* pardal, *disiru* caracol, caramujo, *disisi* móvel, mobília, *dosasa* colchão, *dosase* lençol, *dosasi* manta, cobertor, *dosasu* travesseiro, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada, *dusisa* portão, *dusisu* dobradiça, *dusosa* vitral, *dusoso* claraboia.
+**Palavras maiores:** *dasasu* beiral, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasusi* vassoura, *dasusu* rodo, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disiri* pardal, *disiru* caracol, caramujo, *disisi* móvel, mobília, *dosasa* colchão, *dosase* lençol, *dosasi* manta, cobertor, *dosasu* travesseiro, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada, *dusisa* portão, *dusisu* dobradiça, *dusosa* vitral, *dusoso* claraboia.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 

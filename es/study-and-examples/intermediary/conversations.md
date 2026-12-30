@@ -219,3 +219,110 @@
 | Eda epo pi xake pa bovi. | Cruza por el paso de peatones. |
 | Dubudi gi yos dipi. | El estacionamiento está detrás del almacén. |
 | Igli. Do disasa gi akiru. | Gracias. Ese rascacielos es bonito. |
+
+## En la feria
+
+| ikoki | Español |
+|---|---|
+| Oko nevi duno uni preniri? | ¿Cuánto cuesta la docena de mandarinas? |
+| Duno tra Heali. La pranera gi afimu. | Diez reales. La papaya también está buena. |
+| Mi uno pranera, uni prulura la une pronera. | Quiero una papaya, dos guayabas y tres caquis. |
+| Uku kre propuru lu paluri? | ¿Tienes cilantro o menta? |
+| Tizi, ufu iri paluri. | Hoy solo hay menta. |
+| Gi afimu. Uku ubri prune gi apitu? | Está bien. ¿La batata dulce está fresca? |
+
+## En el dentista
+
+| ikoki | Español |
+|---|---|
+| Kre eribo pa bado. | Tengo dolor de muelas. |
+| Asu basu, emo. | Abre la boca, por favor. |
+| Be kre badodu. | Tienes una caries. |
+| Uku te eribovi? | ¿Va a doler? |
+| Hu. Bem basu te gi pe misi. | No. Tu boca va a quedar dormida. |
+| Kro veli pa bado na tina. | Usa hilo dental todos los días. |
+
+## En el taller del auto
+
+| ikoki | Español |
+|---|---|
+| Vatesu hu gevovi. | El limpiaparabrisas no funciona. |
+| La sike pa vide gi oxido. | Y el espejo retrovisor está roto. |
+| Uku kre xuvo pa gebu? | ¿Tienes una rueda de repuesto? |
+| Ha, pi vatu, po izesu. | Sí, en el maletero, con el gato hidráulico. |
+| Vide te gi odino atizu. | El auto estará listo mañana. |
+
+## Reforma en casa
+
+| ikoki | Español |
+|---|---|
+| Emu vise la uvenasi. | Necesito un martillo y una lija. |
+| Ve uno, vavevi afisusi. | Primero, serrucha la tabla. |
+| Ve ave, dasu gi ulipa. | Cuidado, el piso está resbaloso. |
+| Kro aliyusi, emo. | Usa el trapeador, por favor. |
+| Pevi ite gi apilu. | El pegamento todavía está pegajoso. |
+| Uku da seda gi apinu lu unipa? | ¿Este muro es macizo o hueco? |
+
+## En la boda
+
+| ikoki | Español |
+|---|---|
+| Lilabi gi akiru. | La novia está hermosa. |
+| Lilabi to ika vilo pa lila! | ¡El novio olvidó el anillo de boda! |
+| Abo te gamuvi po opesosi. | Vamos a brindar con champán. |
+| Bo te vidivi pi lige pa lila. | Van a viajar en la luna de miel. |
+| Bu to besoso. | Todos aplaudieron. |
+| Atizu, te kre uxibati. | Mañana voy a tener resaca. |
+
+## En la granja
+
+| ikoki | Español |
+|---|---|
+| Prido pridovi, la preda predavi. | El gato maúlla y la vaca muge. |
+| Viseri avu yudo pi dire. | El pájaro carpintero hace un hueco en el árbol. |
+| Dasuru birivi zos pedi. | El topo vive debajo de la tierra. |
+| Prifo pa prifori gi usina. | El huevo de codorniz es pequeño. |
+| Pi tinu, dirari to dirarivi. | Por la noche, un lobo aulló. |
+| Vide pa beso gi alisu pa prinera. | La carretilla está llena de castañas. |
+
+## En la plaza de juegos
+
+| ikoki | Español |
+|---|---|
+| Uku mi eda pu irfesa lu evesu? | ¿Quieres ir al tobogán o al subibaja? |
+| Ba mi evesa! | ¡Quiero el columpio! |
+| Bam izize to uvi. | Mi yoyó se rompió. |
+| Mu boye. Kre pramusi. | No llores. Tengo un chupetín. |
+| Abo gimo gibi pa padusi. | Jugamos a las canicas. |
+
+## Profesiones
+
+| ikoki | Español |
+|---|---|
+| Bem vimi gi ke? | ¿A qué te dedicas? |
+| Ba gi okidibi. La be? | Soy bibliotecaria. ¿Y tú? |
+| Bam belo gi vubibi, la bam bilo gi evibi. | Mi padre es zapatero y mi hermano es salvavidas. |
+| To mi gi kubabi. | Yo quería ser comediante. |
+| Uku be gi ve tesi? | ¿Eres puntual? |
+| Ha, lo bam vema gi behubi. | Sí, pero mi jefe es gruñón. |
+
+## Hacer la maleta
+
+| ikoki | Español |
+|---|---|
+| Uku eti to volavi? | ¿Ya hiciste la maleta? |
+| Oro. Ine vaso pa aditu. | Casi. Falta el termo. |
+| Ukri basisi la vusasu. | Lleva los binoculares y la navaja. |
+| Vusasu hu ma eda pi vada. | La navaja no puede ir en el avión. |
+| Le ukri ufu basisi. | Entonces lleva solo los binoculares. |
+
+## En el restaurante
+
+| ikoki | Español |
+|---|---|
+| Mi prefisa po prunesi. | Quiero un bistec con puré. |
+| Pu ba, profasi. | Para mí, la lasaña. |
+| Pu buhi, vososa pa prenosi. | Para beber, una jarra de limonada. |
+| Prefi gi ve promo. | La carne está jugosa. |
+| Uku kre vusu? | ¿Tienes un palillo de dientes? |
+| Pu prisu, ba mi pramosa po esisi. | De postre, quiero una dona con cobertura. |

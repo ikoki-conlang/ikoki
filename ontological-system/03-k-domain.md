@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper |  |  |
 | **U** | *kupa* outline | *kupe* diagram | *kupi* chart | *kupo* map |  |
 
-**Longer words:** *kapuvi* to apply for, *kopisi* paper clip, *kopivi* to wrap.
+**Longer words:** *kapuvi* to apply for, *kepudi* ticket office, box office, *kopisi* paper clip, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -98,6 +98,9 @@ Knowledge and person.
 | **E** | *keba* hero | *kebe* protagonist | *kebi* character | *kebo* supporting character | *kebu* villain |
 | **O** | *koba* season | *kobe* episode | *kobi* scene | *kobo* excerpt | *kobu* subtitle |
 | **U** | *kuba* comedy | *kube* adventure | *kubi* genre | *kubo* drama | *kubu* tragedy |
+
+**Longer words:** *kubabi* comedian.
+
 
 ## K-M: Mind
 
@@ -151,7 +154,7 @@ Knowledge and life.
 | **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
 | **U** |  | *kure* enigma | *kuri* myth | *kuro* trick |  |
 
-**Longer words:** *erikohi* unknown, *karivi* to justify, *kurovi* to tease, to prank.
+**Longer words:** *erikohi* unknown, *karivi* to justify, *kurobi* magician, *kurovi* to tease, to prank.
 
 ## K-S: Documents and meaning
 
@@ -165,7 +168,7 @@ Knowledge and form.
 | **O** | *kosa* translation | *kose* explanation | *kosi* meaning | *koso* summary | *kosu* tip |
 | **U** | *kusa* catalog | *kuse* table | *kusi* record | *kuso* form card | *kusu* label |
 
-**Longer words:** *kasobi* mail carrier, *kasodi* mail, *kasosi* postage stamp, *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesivi* to study, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisovi* to sign, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusivi* to register.
+**Longer words:** *kasobi* mail carrier, *kasodi* mail, *kasosi* postage stamp, *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesivi* to study, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisosi* rubber stamp, *kisosivi* to stamp, *kisovi* to sign, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusivi* to register.
 
 ## K-F: Brands and names
 
@@ -201,7 +204,7 @@ Knowledge and quantity.
 | **O** | *kona* computer | *kone* laptop | *koni* computer equipment | *kono* tablet | *konu* smartwatch |
 | **U** | *kuna* motherboard | *kune* graphics card | *kuni* electronic component | *kuno* processor | *kunu* chip |
 
-**Longer words:** *kinevi* to type.
+**Longer words:** *kinevi* to type, *kinivi* to scan.
 
 ## K-D: Studies
 

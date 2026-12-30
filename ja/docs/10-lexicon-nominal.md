@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · [Español](../../es/docs/10-lexicon-nominal.md) · 日本語*
 
-_バージョン0.049a_
+_バージョン0.050a_
 
 ## 概要
 
-辞書には7,977語あります。3,287語は二音節の名前、1,404語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
+辞書には8,214語あります。3,288語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
 
 - [テーマ別辞書](../dicionario/BY-SUBJECT.md)
 - [CSV](../../dicionario/dicionario.csv) と [JSON](../../dicionario/dicionario.json)。英語、ポルトガル語、スペイン語、日本語の意味がついています。

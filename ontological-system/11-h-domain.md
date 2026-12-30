@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.049a_
+_Version 0.050a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** | *hoka* oratory |  | *hoki* speech | *hoko* accent | *hoku* slang |
 | **U** |  |  | *huki* answer |  |  |
 
-**Longer words:** *hakivi* to interrogate, *hekivi* to dialogue, *hikuku* to purr.
+**Longer words:** *hakivi* to interrogate, *hekivi* to dialogue, *hikisa* megaphone, *hikuku* to purr.
 
 ## H-B: Who speaks in court
 
