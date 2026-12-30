@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.047d_
+_Versão 0.048a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Sentimento e pessoa.
 
 **Palavras maiores:** *mabovi* eleger, *mebuvi* representar, *mibivi* governar, *mubodu* urna, *mubovi* votar.
 
-## M-M: Contrários, emoção e jeito
+## M-M: Mentalidade
 
 Sentimento e sentimento.
 

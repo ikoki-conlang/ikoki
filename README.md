@@ -6,13 +6,13 @@ A constructed language made to be learned by deduction: once you know a few word
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-en.svg" alt="Open the translator online" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
 </p>
 
-Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
+Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
 
-**Version 0.047d** · 7,823 dictionary entries · public domain
+**Version 0.048a** · 7,823 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -53,7 +53,7 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 ## What is here
 
 - [docs/](docs/): twelve documents, from the [philosophy](docs/01-philosophy.md) and the [sounds](docs/02-phonology.md) to the [grammar](docs/06-grammar-system.md) and the [vocabulary](docs/10-lexicon-nominal.md).
-- [The ikoki script](docs/12-writing-system.md): signs that read as the opposite word in a mirror, with a font. [Try it online](https://ikoki-conlang.github.io/ikoki/script/).
+- [The ikoki script](docs/12-writing-system.md): signs that read as the opposite word in a mirror, with digits, punctuation and a font of its own. [Try it online](https://ikoki-conlang.github.io/ikoki/script/).
 - [ontological-system/](ontological-system/): one page for each of the 17 consonants, with its subject and its words.
 - [study-and-examples/](study-and-examples/): lessons and exercises in three levels.
 - [dicionario/](dicionario/): the dictionary [by subject](dicionario/BY-SUBJECT.md), as [CSV](dicionario/dicionario.csv) and as [JSON](dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese.
@@ -63,13 +63,13 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
 - [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English, Portuguese, Spanish and Japanese. [Use it online](https://ikoki-conlang.github.io/ikoki/tradutor/), or download [index.html](tradutor/index.html) and open it in a browser without the internet.
 - [RULES.md](RULES.md): the full rules and every word family. Also [in Portuguese](REGRAS.md) and [in Spanish](es/REGLAS.md).
-- [pt/](pt/README.md) and [es/](es/README.md): all of this documentation, in Portuguese and in Spanish.
+- [pt/](pt/README.md), [es/](es/README.md) and [ja/](ja/README.md): all of this documentation, in Portuguese, Spanish and Japanese.
 
 ## Where it stands
 
-The translator handles conversations, news and short texts, in both directions, between Ikoki and English, Portuguese or Spanish. It is automatic and makes mistakes, so check before you use a translation. The Spanish side is new, in the Spanish of Latin America, and no native speaker has reviewed it yet. If you are one, your corrections are very welcome.
+The translator handles conversations, news and short texts, in both directions, between Ikoki and English, Portuguese, Spanish or Japanese. It is automatic and makes mistakes, so check before you use a translation. No native speaker has reviewed the Spanish, which is that of Latin America, or the Japanese, which is the newest side. If you are one, your corrections are very welcome.
 
-The language itself is still changing. It has no voice of its own yet, and no community of speakers. If you find a mistake or have an idea, open an issue, in English, Portuguese or Spanish. The guide is in [CONTRIBUTING.md](CONTRIBUTING.md). For anything else, write to ikoki.conlang@gmail.com.
+The language itself is still changing. It has no voice of its own yet, and no community of speakers. If you find a mistake or have an idea, open an issue, in English, Portuguese, Spanish or Japanese. The guide is in [CONTRIBUTING.md](CONTRIBUTING.md). For anything else, write to ikoki.conlang@gmail.com.
 
 ## License
 

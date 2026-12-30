@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.047d_
+_バージョン0.048a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -148,7 +148,7 @@ _バージョン0.047d_
 
 **もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所。
 
-## D-N：反対語：度合いなし
+## D-N：完全さ
 
 場所と量。
 
@@ -205,7 +205,7 @@ _バージョン0.047d_
 
 **もっと長い単語：** *deyavi* 救助する、*deyidi* 救急外来。
 
-## D-Z：反対語：物とできごと
+## D-Z：魂の行き先
 
 場所と高さ。
 

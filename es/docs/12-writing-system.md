@@ -2,9 +2,9 @@
 
 *[English](../../docs/12-writing-system.md) · [Português](../../pt/docs/12-writing-system.md) · Español · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versión 1.3.** Esta es la escritura oficial del ikoki. Puede cambiar con el tiempo, si el uso muestra que algún signo necesita un ajuste. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
+> **Versión 1.4.** Esta es la escritura oficial del ikoki. Puede cambiar con el tiempo, si el uso muestra que algún signo necesita un ajuste. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
 
-El ikoki tiene una escritura propia. Cada signo es una sílaba, y la palabra vista en un espejo se lee al revés, lo que en ikoki es su contrario.
+El ikoki tiene una escritura propia. Cada signo une la consonante con la vocal que tiene al lado, y la palabra vista en un espejo se lee al revés, lo que en ikoki es su contrario.
 
 **[Pruébala en línea](https://ikoki-conlang.github.io/ikoki/script/#es)** · Descarga la fuente: [ikoki.ttf](../../script/ikoki.ttf)
 
@@ -17,6 +17,7 @@ El ikoki tiene una escritura propia. Cada signo es una sílaba, y la palabra vis
 - **El punto en el medio** es la *i*.
 - **Una vocal sola** es el mismo trazo, más grande, con un punto del otro lado: la *a* y la *e* tienen el trazo arriba, la *o* y la *u* lo tienen abajo. La *i* sola es un círculo.
 - **Una consonante sola** es solo el cuerpo.
+- **El tamaño:** todas las letras caben en la misma caja, en proporción áurea, 1 por 1,6, de pie o acostada. F, V, K, H y la *i* sola caben en un cuadrado. A mano no hace falta medir: lo alto queda alto y lo ancho queda ancho.
 
 Muchas consonantes son el mismo dibujo girado: T y D, K y G, P y B, F y V, S y Z, X y Y, M y N, R y L. Las parejas siguen el sonido. En P y B, T y D, F y V, S y Z, X y Y, el sonido sin voz está acostado y el sonido con voz está de pie. P, B, F y V se hacen con los labios, y las cuatro son un círculo con trazos: en P y B un trazo corta el círculo, en F y V hay un trazo de cada lado. M y N salen por la nariz, y R y L van juntas. La H es solo un soplo y no tiene pareja: es el círculo con un punto adentro.
 
@@ -45,13 +46,48 @@ La propia palabra *ikoki* se ve igual en el espejo. De cabeza, se lee *ikeki*, h
 
 ## Cómo separar la palabra
 
+Hay dos estilos, y los dos son correctos.
+
+- **Libre:** separa la palabra como quieras, siempre que los sonidos queden en orden. *Ame* puede ser un solo signo, a·me, am·e o a·m·e, y se lee igual. Es la forma fácil de escribir a mano.
+- **Rebuscado:** sigue las reglas de abajo. Así escriben el diccionario, el traductor y la fuente, y la palabra en el espejo queda idéntica a su contrario escrito.
+
+### El estilo rebuscado
+
+- Una palabra como *uno* o *ame*, con vocal, consonante y vocal, es **un solo signo**: la consonante en el medio, con una vocal pequeña de cada lado. En el espejo, *uno* se vuelve *onu* en un solo dibujo.
 - En palabras como *amiru*, la vocal del medio queda sola: am·i·ru.
 - En palabras como *akri*, cada mitad es un signo: ak·ri.
-- En palabras de tres letras como *ame*, una vocal queda sola: la que va primero en el orden **I, A, E, O, U**. La consonante se une a la otra: a·me, em·a, am·i, i·ma. Así el espejo siempre coincide con la escritura.
-- Si las dos vocales son iguales, todo queda separado: *ada* es a·d·a y *oko* es o·k·o. Esas palabras se ven iguales en el espejo, como *ikoki*.
 - En las demás, la consonante se une a la vocal que sigue: *pruna* es p·ru·na.
 
 La fuente lo hace por ti.
+
+## Números
+
+![Las diez cifras](../../script/numbers.svg)
+
+- **0** es el suelo, un trazo acostado.
+- **Del 1 al 4,** cada número gana un trazo: un trazo inclinado, una flecha, un triángulo, un triángulo con barra. Apuntan a la derecha.
+- **5** es el medio, un rombo.
+- **Del 6 al 9,** los mismos dibujos vuelven apuntando a la izquierda, y cada uno pierde un trazo.
+
+En el espejo, cada número se vuelve su contrario, y la palabra también: 1 *uno* y 9 *onu*, 2 *uni* y 8 *inu*, 3 *une* y 7 *enu*, 4 *una* y 6 *anu*. Cada pareja suma 10. El 5 *ono* y el 0 *unu* son su propio contrario.
+
+Las cifras van de izquierda a derecha, como siempre. En el 82 y el 28, deja un espacio ancho entre los signos, para que el 82 no parezca un 5.
+
+## Puntuación
+
+![Los signos de puntuación](../../script/punctuation.svg)
+
+Arriba: pregunta, exclamación, coma, dos puntos, punto. Abajo: puntos suspensivos, comillas, paréntesis, por ciento, voz baja.
+
+- **Los círculos son pausa.** Sueltos, son la coma. Unidos, el punto. Apoyados en un trazo, los dos puntos. Tres en línea, los puntos suspensivos.
+- **Las puntas son el tono de la voz.** Sueltas, preguntan. Unidas, exclaman. Van al principio y al final de la frase.
+- **Las comillas** son dos esquinas: una arriba para abrir, una abajo para cerrar.
+- **Para destacar,** haz un trazo encima de la palabra y otro debajo. Déjalos lejos de los signos, para que no parezcan la *a* o la *u*.
+- **La voz baja** es un extra. Es la exclamación con las puntas hacia adentro, para algo dicho bajito o con cariño. En letras comunes, escribe ~ al final.
+
+En letras comunes, escribe solo el signo del final, como en *Gi iki?* El traductor pone el signo de apertura en la escritura. Con la fuente en otro programa, escribe ¿ o ¡ para abrir.
+
+Los círculos, las puntas y la voz baja quedan iguales en el espejo y de cabeza.
 
 ## La fuente
 

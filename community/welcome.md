@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md) · [日本語](../ja/community/welcome.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
 Ikoki is a constructed language you learn by deduction. Here are the three ideas that carry it.
 
@@ -43,4 +43,4 @@ Now guess. If *amiru* is happy and *ameru* is very happy, what is *amaru*? And *
 
 ## Taking part
 
-Ikoki is young and in the public domain. If you find a mistake, a missing word or a rule that is hard to follow, open an issue. English and Portuguese are both welcome. See [contributing](../CONTRIBUTING.md).
+Ikoki is young and in the public domain. If you find a mistake, a missing word or a rule that is hard to follow, open an issue. English, Portuguese, Spanish and Japanese are all welcome. See [contributing](../CONTRIBUTING.md).

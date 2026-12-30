@@ -2,15 +2,16 @@
 
 *[English](../CONTRIBUTING.md) · Português · [Español](../es/CONTRIBUTING.md) · [日本語](../ja/CONTRIBUTING.md)*
 
-_Versão 0.047d_
+_Versão 0.048a_
 
-Pode abrir *issues* em inglês, português ou espanhol.
+Pode abrir *issues* em inglês, português, espanhol ou japonês.
 
 ## Jeitos de ajudar
 
 - **Aponte um erro** numa tradução, num sentido ou numa regra. Copie a frase, o que saiu e o que você esperava.
 - **Sugira uma palavra que falta.** Diga para que ela serve e, se puder, de que família ela é.
-- **Revise o espanhol.** É a parte mais nova do dicionário e do tradutor, e precisa do olho de quem fala desde o berço.
+- **Revise o japonês e o espanhol.** São as partes mais novas do dicionário e do tradutor, e nenhum falante nativo as revisou ainda.
+- **Escreva à mão** com a [escrita do ikoki](docs/12-writing-system.md) e conte que sinais ficaram confusos.
 - **Escreva alguma coisa** em Ikoki: um diálogo, uma receita, uma carta.
 - **Conte o que foi difícil** no começo. Isso mostra que página precisa melhorar.
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.047d_
+_バージョン0.048a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ _バージョン0.047d_
 
 **もっと長い単語：** *mabovi* 選出する、*mebuvi* 代表する、*mibivi* 統治する、*mubodu* 投票箱、*mubovi* 投票する。
 
-## M-M：反対語：気持ちと性格
+## M-M：考え方
 
 気持ちと気持ち。
 

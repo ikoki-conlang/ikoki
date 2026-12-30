@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · Português · [Español](../../es/news/roadmap.md) · [日本語](../../ja/news/roadmap.md)*
 
-_Versão 0.047d_
+_Versão 0.048a_
 
 Isto é uma direção, não uma promessa de datas.
 
@@ -13,7 +13,7 @@ Isto é uma direção, não uma promessa de datas.
 - Uma gramática testada em conversas, notícias, receitas e textos técnicos.
 - Um dicionário de 7.823 entradas, em inglês, português, espanhol e japonês.
 - Um tradutor de inglês, português, espanhol, japonês e Ikoki que funciona sem internet, com cartões de estudo e sete jogos.
-- Uma escrita própria, com fonte, dentro do tradutor.
+- Uma escrita própria, com algarismos, pontuação e fonte, dentro do tradutor.
 - O japonês: o dicionário, o tradutor com os jogos, os documentos, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
 
 ## Em andamento
@@ -24,6 +24,7 @@ Isto é uma direção, não uma promessa de datas.
 
 ## Depois
 
+- Apostilas para imprimir, em três níveis: básico, intermediário e avançado.
 - O aplicativo de Android na Google Play, de graça.
 - O japonês: revisão por falantes nativos e as regras completas.
 - Uma voz própria. Por enquanto o tradutor não lê em voz alta.

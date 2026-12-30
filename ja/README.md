@@ -37,7 +37,7 @@
 | [09. 存在論の体系](docs/09-ontological-system.md) | それぞれの子音の話題 |
 | [10. 名詞の語彙](docs/10-lexicon-nominal.md) | 語尾、複合語、新しい単語 |
 | [11. 3Dの座標](docs/11-3D-spatial-coordinates.md) | 左右、奥行き、高さ |
-| [12. ikoki文字](docs/12-writing-system.md) | 字、鏡の文字セット、フォント |
+| [12. ikoki文字](docs/12-writing-system.md) | 字、数字、句読点、フォント |
 
 完全な規則は、まだ日本語になっていません：[英語](../RULES.md)、[ポルトガル語](../REGRAS.md)、[スペイン語](../es/REGLAS.md)。
 
@@ -63,7 +63,7 @@
 
 ## 学習と例文
 
-- **初級**：[基本の単語](study-and-examples/basic/basic-vocabulary.md)、[はじめての文](study-and-examples/basic/first-sentences.md)、[かんたんな会話](study-and-examples/basic/simple-dialogues.md)、[時間と流れ](study-and-examples/basic/time-and-flow.md)
+- **初級**：[十のレッスン](study-and-examples/lessons/README.md)、[最初の300語](study-and-examples/basic/basic-ikoki.md)、[基本の単語](study-and-examples/basic/basic-vocabulary.md)、[はじめての文](study-and-examples/basic/first-sentences.md)、[かんたんな会話](study-and-examples/basic/simple-dialogues.md)、[時間と流れ](study-and-examples/basic/time-and-flow.md)
 - **中級**：[会話](study-and-examples/intermediary/conversations.md)、[鏡の練習](study-and-examples/intermediary/vcv-practice.md)、[単語の作り方](study-and-examples/intermediary/word-construction.md)
 - **上級**：[複雑な文](study-and-examples/advanced/complex-composition.md)、[専門的な文章](study-and-examples/advanced/technical-texts.md)、[空間の軸を使う](study-and-examples/advanced/vector-usage.md)
 - **練習問題**：[文法](study-and-examples/Exercises/grammar-drills.md)、[翻訳](study-and-examples/Exercises/translation-exercises.md)、[語彙](study-and-examples/Exercises/vocabulary-practice.md)

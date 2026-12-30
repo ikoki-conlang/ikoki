@@ -2,7 +2,7 @@
 
 *[English](../../community/welcome.md) · [Português](../../pt/community/welcome.md) · Español · [日本語](../../ja/community/welcome.md)*
 
-_Versión 0.047d_
+_Versión 0.048a_
 
 Ikoki es una lengua construida que se aprende por deducción. Aquí están las tres ideas que la sostienen.
 
@@ -43,4 +43,4 @@ Ahora adivina. Si *amiru* es feliz y *ameru* es muy feliz, ¿qué es *amaru*? ¿
 
 ## Participar
 
-Ikoki es joven y de dominio público. Si encuentras un error, una palabra que falta o una regla difícil de seguir, abre una *issue*, en inglés, portugués o español. Mira [cómo contribuir](../CONTRIBUTING.md).
+Ikoki es joven y de dominio público. Si encuentras un error, una palabra que falta o una regla difícil de seguir, abre una *issue*, en inglés, portugués, español o japonés. Mira [cómo contribuir](../CONTRIBUTING.md).

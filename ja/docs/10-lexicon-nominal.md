@@ -2,7 +2,7 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · [Español](../../es/docs/10-lexicon-nominal.md) · 日本語*
 
-_バージョン0.047d_
+_バージョン0.048a_
 
 ## 概要
 

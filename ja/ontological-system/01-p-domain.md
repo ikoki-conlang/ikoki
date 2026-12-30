@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.047d_
+_バージョン0.048a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ _バージョン0.047d_
 
 **もっと長い単語：** *pilibi* 配管工、*pilire* 水漏れ、*pilivi* 波立つ。
 
-## P-X：反対語：所有と時間
+## P-X：勝負での位置
 
 物質と左右。
 

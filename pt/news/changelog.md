@@ -4,6 +4,24 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.048a (dezembro de 2026)
+
+- **Versão 1.4 da escrita.** Todas as letras agora seguem a mesma caixa, na proporção áurea: em pé para umas, deitada para outras. F, V, K, H e o *i* sozinho usam uma caixa quadrada. Se você instalou a fonte, baixe de novo: [ikoki.ttf](../../script/ikoki.ttf).
+- **X e Y são novos.** O *y* são dois riscos em pé com uma barra em cima e outra embaixo, e o *x* é o mesmo desenho deitado. As curvas soltas de antes não combinavam com as outras letras.
+- **M, N, R e L têm barras mais curtas,** para o M não parecer o Y nem o N parecer o X. O Z tem o mesmo tamanho do S, e o ponto do H aparece melhor.
+- **Uma palavra como *uno* ou *ame* agora é um sinal só,** com uma vogal pequena de cada lado da consoante. No espelho, ela vira o seu contrário num desenho só.
+- **Há dois jeitos de separar a palavra:** o livre, como você quiser, e o rebuscado, como no dicionário e no tradutor.
+- **O ikoki tem algarismos próprios.** Do 1 ao 4, cada um ganha um risco; o 5 é o meio; do 6 ao 9, eles voltam virados. No espelho, cada algarismo vira o seu contrário, igual à palavra dele.
+- **O ikoki tem pontuação própria.** Círculos são pausa, pontas são o tom da voz e cantos são as aspas. A pergunta e a exclamação abrem e fecham a frase, e o tradutor abre sozinho.
+- A tela Escrita e o [guia da escrita](../docs/12-writing-system.md) explicam os algarismos, a pontuação e os dois jeitos de separar.
+- **A volta do ikoki melhorou na tela.** *Ba kre 3 kahe* agora dá "Eu tenho 3 livros". A 0.047d anunciou essa correção, mas a tela ainda usava o jeito antigo. Por cento, falas entre aspas e a voz baixa também voltam certos: *50 nihi pa biti gle geri* é "50% das pessoas gostam de música", e *abo te eko la oke* é "nós vamos falar e ouvir".
+- Corrigido: números com ponto, vírgula, dois-pontos ou barra, como 3,5, 12:30 e datas, ficam inteiros.
+- Corrigido no tradutor: a aspa que fecha não gruda mais na palavra seguinte. Em português, a frase depois de uma fala entre aspas sai certa, e "ele fala" é *bi eko* mesmo depois de uma frase sobre uma coisa.
+- **As falas entre aspas continuam entre aspas.** Agora também a partir do japonês: 「はい！」 é *"Ha!"*. A exclamação também fica, e um comentário como "(é ótimo)" não perde mais o sujeito: *(di gi afemu)*.
+- **As [regras](../../REGRAS.md) agora são um texto de consulta.** Elas seguem por tema: como as palavras são feitas, a frase, as famílias de cada consoante e notas por assunto. O que era história ficou só nesta lista.
+- O resto da documentação foi revisto nas quatro línguas: as contas, a parte japonesa, a página de [estrutura](../docs/05-structure.md), que agora mostra todas as molduras de cinco letras, e uma fileira de exercício que não funcionava mais.
+- Os novos programas de Windows e Android já têm tudo isso.
+
 ## 0.047d (dezembro de 2026)
 
 - **Versão 1.3 da escrita: vogais novas.** A marca da vogal agora fica do lado em que ela soa, e os sinais não precisam mais do ponto que mostrava a ordem. *A* e *u* são um risco deitado, *e* e *o* um risco em pé, e o *i* é um ponto. A vogal sozinha é o mesmo risco com um ponto.

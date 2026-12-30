@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.047d_
+_Versão 0.048a_
 
 ## Visão geral
 
@@ -15,12 +15,12 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Partículas | CV, CCV, CVC | gramática | 164 |
 | Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 469 |
 | Verbos abstratos | aiCV, VCia | ações que não se veem | 144 |
-| Qualidades com contrário | VCVCV | como as coisas são | 1,404 |
+| Qualidades com contrário | VCVCV | como as coisas são | 1.404 |
 | Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 765 |
 | O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 115 |
 | Contrário sem grau | oCiCo | aberto e fechado | 52 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 40 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3,280 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3.280 |
 | Palavras maiores | raiz e final, e outras | o que é mais específico | 996 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 394 |
 
@@ -57,6 +57,18 @@ Dez palavras saem de um par de consoantes:
 Um truque para lembrar os lados: do lado positivo as consoantes seguem o alfabeto (*amiru*, M antes de R), e do outro lado elas vão contra (*urima*).
 
 Os pares sem grau usam só o I: *orivo* vivo, *oviro* morto.
+
+## As outras molduras de cinco letras
+
+As vogais de fora mudam o que a palavra faz. As consoantes continuam dizendo o assunto, e a vogal do meio continua medindo.
+
+| Moldura | O que diz | Exemplo |
+|---|---|---|
+| **a…a** | tornar assim | *amiru* feliz, *amira* deixar feliz |
+| **e…e** | sentir algo por | *egile* gostar, *elige* não gostar |
+| **e…o** e **o…e** | o que aperta e o que completa | *epibo* fome, *obipe* saciedade |
+| **o…o** | contrário sem grau | *osivo* aberto, *oviso* fechado |
+| **igual de trás para a frente** | sem contrário e sem grau | *isusi* respiração |
 
 ## Como se monta uma palavra maior
 

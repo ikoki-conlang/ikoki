@@ -4,6 +4,24 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.048a (December 2026)
+
+- **Version 1.4 of the script.** Every letter now follows the same box, in the golden ratio: standing for some, lying for others. F, V, K, H and the *i* alone use a square box. If you installed the font, download it again: [ikoki.ttf](../script/ikoki.ttf).
+- **X and Y are new.** The *y* is two standing lines with a bar at the top and at the bottom, and the *x* is the same drawing lying down. The old loose curves did not match the other letters.
+- **M, N, R and L have shorter bars,** so M does not look like Y and N does not look like X. Z has the same size as S, and the dot in the H is easier to see.
+- **A word like *uno* or *ame* is now a single sign,** with a small vowel on each side of the consonant. In the mirror, it becomes its opposite as one drawing.
+- **There are two ways to split a word:** free, as you like, and ornate, as in the dictionary and the translator.
+- **Ikoki has its own digits.** From 1 to 4 each one gains a line, 5 is the middle, and from 6 to 9 they come back facing the other way. In the mirror each digit becomes its opposite, just like its word.
+- **Ikoki has its own punctuation.** Circles are a pause, points are the tone of voice, and corners are quotation marks. Questions and exclamations open and close the sentence, and the translator opens them for you.
+- The Script screen and the [writing guide](../docs/12-writing-system.md) explain the digits, the punctuation and the two ways to split.
+- **Translating from ikoki is better on the screen.** *Ba kre 3 kahe* now gives "I have 3 books". Version 0.047d announced this fix, but the screen was still using the old way. Percentages, quoted speech and the soft voice also come back right: *50 nihi pa biti gle geri* is "50% of people like music".
+- Fixed: numbers with a point, comma, colon or slash, such as 3.5, 12:30 and dates, stay in one piece.
+- Fixed in the translator: a closing quotation mark no longer sticks to the next word. In Portuguese, a sentence after quoted speech is translated correctly, and "he speaks" is *bi eko* even after a sentence about a thing.
+- **Quoted speech stays quoted.** This now works from Japanese too: 「はい！」 is *"Ha!"*. Exclamation marks stay as well, and a remark such as "(it is great)" keeps its subject in Portuguese and Spanish: *(di gi afemu)*.
+- **The [rules](../RULES.md) are now a reference.** They read by topic: how words are made, the sentence, the families of each consonant, and notes by subject. What was history lives only in this list.
+- The rest of the documentation was reviewed in the four languages: counts, the Japanese side, the page on [structure](../docs/05-structure.md), which now shows every five-letter frame, and a practice row that no longer worked.
+- The new Windows and Android programs already have all of this.
+
 ## 0.047d (December 2026)
 
 - **Version 1.3 of the script: new vowels.** The mark of the vowel is now on the side where you hear it, so signs no longer need the dot that showed the order. *A* and *u* are a lying line, *e* and *o* a standing one, and *i* is a dot. A vowel alone is the same line with a dot.

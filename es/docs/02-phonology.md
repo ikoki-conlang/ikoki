@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.047d_
+_Versión 0.048a_
 
 ## Visión general
 
@@ -215,5 +215,5 @@ Di cada pareja en voz alta. La segunda palabra es la primera en el espejo.
 | Vocales | 5 |
 | Grupos que abren una sílaba | 12 |
 | Vocales entre todas las letras del diccionario | 53% |
-| Palabras posibles con la forma CVCV | 7,225 |
-| De ellas, en uso | 3,280 (46%) |
+| Palabras posibles con la forma CVCV | 7225 |
+| De ellas, en uso | 3280 (45%) |

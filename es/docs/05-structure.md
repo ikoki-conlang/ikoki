@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español · [日本語](../../ja/docs/05-structure.md)*
 
-_Versión 0.047d_
+_Versión 0.048a_
 
 ## Visión general
 
@@ -15,12 +15,12 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Partículas | CV, CCV, CVC | gramática | 164 |
 | Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 469 |
 | Verbos abstractos | aiCV, VCia | acciones que no se ven | 144 |
-| Cualidades con contrario | VCVCV | cómo son las cosas | 1,404 |
+| Cualidades con contrario | VCVCV | cómo son las cosas | 1404 |
 | Volver y sentir | aCVCa, eCVCe | hacer que sea así, sentir algo | 765 |
 | Lo que aprieta y lo que completa | eCVCo, oCVCe | hambre y saciedad, dolor y alivio | 115 |
 | Contrario sin grado | oCiCo | abierto y cerrado | 52 |
 | Palíndromos | igual al revés | ideas sin contrario y sin grado | 40 |
-| Nombres | CVCV | cosas, personas, lugares | 3,280 |
+| Nombres | CVCV | cosas, personas, lugares | 3280 |
 | Palabras más largas | raíz y terminación, y otras | lo que es más específico | 996 |
 | Compuestos | dos palabras o más | series, como meses y árboles | 394 |
 
@@ -57,6 +57,18 @@ Diez palabras salen de una pareja de consonantes:
 Un truco para recordar los lados: del lado positivo las consonantes siguen el alfabeto (*amiru*, M antes de R), y del otro lado van en contra (*urima*).
 
 Las parejas sin grado usan solo la I: *orivo* vivo, *oviro* muerto.
+
+## Los otros marcos de cinco letras
+
+Las vocales de afuera cambian lo que hace la palabra. Las consonantes siguen diciendo el tema, y la vocal del medio sigue midiendo.
+
+| Marco | Qué dice | Ejemplo |
+|---|---|---|
+| **a…a** | volver así | *amiru* feliz, *amira* hacer feliz |
+| **e…e** | sentir algo por | *egile* gustar, *elige* no gustar |
+| **e…o** y **o…e** | lo que aprieta y lo que completa | *epibo* hambre, *obipe* saciedad |
+| **o…o** | contrario sin grado | *osivo* abierto, *oviso* cerrado |
+| **igual al revés** | sin contrario y sin grado | *isusi* respiración |
 
 ## Cómo se arma una palabra más larga
 

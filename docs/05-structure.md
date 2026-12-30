@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
 ## Overview
 
@@ -57,6 +57,18 @@ Ten words come from one pair of consonants:
 A trick to remember the sides: on the positive side the consonants follow the alphabet (*amiru*, M before R), and on the other side they run against it (*urima*).
 
 Pairs without degrees use only the I: *orivo* alive, *oviro* dead.
+
+## The other five-letter frames
+
+The outer vowels change what the word does. The consonants still tell the subject, and the vowel in the middle still measures.
+
+| Frame | What it says | Example |
+|---|---|---|
+| **a…a** | to make it so | *amiru* happy, *amira* to make happy |
+| **e…e** | to feel something for | *egile* to like, *elige* to dislike |
+| **e…o** and **o…e** | what tightens, and what completes it | *epibo* hunger, *obipe* satiety |
+| **o…o** | an opposite with no degree | *osivo* open, *oviso* closed |
+| **the same backwards** | no opposite and no degree | *isusi* breathing |
 
 ## How a longer word is built
 

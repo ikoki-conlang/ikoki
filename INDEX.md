@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
 ## Where to go
 
@@ -36,7 +36,7 @@ _Version 0.047d_
 | [09. Ontological system](docs/09-ontological-system.md) | the subject of each consonant |
 | [10. Nominal lexicon](docs/10-lexicon-nominal.md) | endings, compounds, new words |
 | [11. 3D coordinates](docs/11-3D-spatial-coordinates.md) | side, depth and height |
-| [12. The ikoki script](docs/12-writing-system.md) | the signs, the mirror alphabet and the font |
+| [12. The ikoki script](docs/12-writing-system.md) | the signs, the digits, the punctuation and the font |
 | [RULES.md](RULES.md) | the complete rules and every word family |
 | [REGRAS.md](REGRAS.md) | the same rules, in Portuguese |
 | [REGLAS.md](es/REGLAS.md) | the same rules, in Spanish |
@@ -63,7 +63,7 @@ _Version 0.047d_
 
 ## Study and examples
 
-- **Basic**: [Basic vocabulary](study-and-examples/basic/basic-vocabulary.md), [First sentences](study-and-examples/basic/first-sentences.md), [Simple dialogues](study-and-examples/basic/simple-dialogues.md), [Time and flow](study-and-examples/basic/time-and-flow.md)
+- **Basic**: [Ten lessons](study-and-examples/lessons/README.md), [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md), [Basic vocabulary](study-and-examples/basic/basic-vocabulary.md), [First sentences](study-and-examples/basic/first-sentences.md), [Simple dialogues](study-and-examples/basic/simple-dialogues.md), [Time and flow](study-and-examples/basic/time-and-flow.md)
 - **Intermediate**: [Conversations](study-and-examples/intermediary/conversations.md), [Mirror practice](study-and-examples/intermediary/vcv-practice.md), [Word construction](study-and-examples/intermediary/word-construction.md)
 - **Advanced**: [Complex composition](study-and-examples/advanced/complex-composition.md), [Technical texts](study-and-examples/advanced/technical-texts.md), [Using the axes of space](study-and-examples/advanced/vector-usage.md)
 - **Exercises**: [Grammar drills](study-and-examples/Exercises/grammar-drills.md), [Translation exercises](study-and-examples/Exercises/translation-exercises.md), [Vocabulary practice](study-and-examples/Exercises/vocabulary-practice.md)

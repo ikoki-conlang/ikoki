@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.047d_
+_Versão 0.048a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -148,7 +148,7 @@ Lugar e fala.
 
 **Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto.
 
-## D-N: Contrários, sem grau
+## D-N: Completude
 
 Lugar e quantidade.
 
@@ -205,7 +205,7 @@ Lugar e profundidade.
 
 **Palavras maiores:** *deyavi* resgatar, *deyidi* pronto-socorro.
 
-## D-Z: Contrários, coisas e acontecimentos
+## D-Z: Destino da alma
 
 Lugar e altura.
 

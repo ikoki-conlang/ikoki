@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · Português · [Español](../../es/ontological-system/10-f-domain.md) · [日本語](../../ja/ontological-system/10-f-domain.md)*
 
-_Versão 0.047d_
+_Versão 0.048a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -88,7 +88,7 @@ Comparação e forma.
 |---|---|---|---|---|---|
 | **I** |  |  | *fisi* forma |  |  |
 
-## F-F: Contrários, valor e julgamento
+## F-F: Alcance
 
 Comparação e comparação.
 
@@ -116,7 +116,7 @@ Comparação e vínculos.
 | **A** |  |  | *fali* correspondente |  |  |
 | **I** |  | *file* semelhança | *fili* comparação | *filo* contraste | *filu* contradição |
 
-## F-Y: Contrários, sem grau
+## F-Y: Referência
 
 Comparação e profundidade.
 

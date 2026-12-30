@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -148,7 +148,7 @@ Place and speech.
 
 **Longer words:** *dehabi* minister, *dehisi* institute.
 
-## D-N: Opposites, without degree
+## D-N: Completeness
 
 Place and quantity.
 
@@ -205,7 +205,7 @@ Place and depth.
 
 **Longer words:** *deyavi* to rescue, *deyidi* emergency room.
 
-## D-Z: Opposites, things and events
+## D-Z: Destiny of the soul
 
 Place and height.
 

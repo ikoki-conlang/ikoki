@@ -6,13 +6,13 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-pt.svg" alt="Abrir o tradutor na internet" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
 </p>
 
-Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.047d/Ikoki.0.047d.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
+Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048a/Ikoki.0.048a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
-**Versão 0.047d** · 7.823 entradas no dicionário · domínio público
+**Versão 0.048a** · 7.823 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 
@@ -53,7 +53,7 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 ## O que há aqui
 
 - [docs/](pt/docs/): doze documentos, da [filosofia](pt/docs/01-philosophy.md) e dos [sons](pt/docs/02-phonology.md) à [gramática](pt/docs/06-grammar-system.md) e ao [vocabulário](pt/docs/10-lexicon-nominal.md).
-- [A escrita do ikoki](pt/docs/12-writing-system.md): sinais que, no espelho, se leem como a palavra oposta, com uma fonte. [Experimente na internet](https://ikoki-conlang.github.io/ikoki/script/#pt).
+- [A escrita do ikoki](pt/docs/12-writing-system.md): sinais que, no espelho, se leem como a palavra oposta, com algarismos, pontuação e fonte próprios. [Experimente na internet](https://ikoki-conlang.github.io/ikoki/script/#pt).
 - [ontological-system/](pt/ontological-system/): uma página para cada uma das 17 consoantes, com o assunto e as palavras dela.
 - [study-and-examples/](pt/study-and-examples/): lições e exercícios em três níveis.
 - [dicionario/](dicionario/): o dicionário [por assunto](dicionario/POR-ASSUNTO.md), em [CSV](dicionario/dicionario.csv) e em [JSON](dicionario/dicionario.json), com sentidos em português, inglês, espanhol e japonês.
@@ -63,13 +63,13 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 - [O pacote geek](pt/study-and-examples/basic/geek-pack.md): palavras para anime, jogos e RPG.
 - [tradutor/](tradutor/): o tradutor, com dicionário, cartões de estudo e jogos, em português, inglês, espanhol e japonês. [Use pela internet](https://ikoki-conlang.github.io/ikoki/tradutor/), ou baixe [index.html](tradutor/index.html) e abra no navegador, sem internet.
 - [REGRAS.md](REGRAS.md): as regras completas e todas as famílias de palavras. Também [em inglês](RULES.md) e [em espanhol](es/REGLAS.md).
-- [INDEX.md](INDEX.md) e [es/](es/README.md): toda esta documentação, em inglês e em espanhol.
+- [INDEX.md](INDEX.md), [es/](es/README.md) e [ja/](ja/README.md): toda esta documentação, em inglês, espanhol e japonês.
 
 ## Em que pé está
 
-O tradutor dá conta de conversas, notícias e textos curtos, nos dois sentidos, entre o Ikoki e o português, o inglês ou o espanhol. Ele é automático e erra, então confira antes de usar uma tradução. O lado espanhol é novo, no espanhol da América Latina, e nenhum falante nativo o revisou ainda. Se você é um, as suas correções são muito bem-vindas.
+O tradutor dá conta de conversas, notícias e textos curtos, nos dois sentidos, entre o Ikoki e o português, o inglês, o espanhol ou o japonês. Ele é automático e erra, então confira antes de usar uma tradução. Nenhum falante nativo revisou ainda o espanhol, que é o da América Latina, nem o japonês, que é a parte mais nova. Se você é um, as suas correções são muito bem-vindas.
 
-A própria língua ainda está mudando. Ela ainda não tem uma voz própria nem uma comunidade de falantes. Se você encontrar um erro ou tiver uma ideia, abra uma *issue*, em português, inglês ou espanhol. O guia está em [como contribuir](pt/CONTRIBUTING.md). Para qualquer outro assunto, escreva para ikoki.conlang@gmail.com.
+A própria língua ainda está mudando. Ela ainda não tem uma voz própria nem uma comunidade de falantes. Se você encontrar um erro ou tiver uma ideia, abra uma *issue*, em português, inglês, espanhol ou japonês. O guia está em [como contribuir](pt/CONTRIBUTING.md). Para qualquer outro assunto, escreva para ikoki.conlang@gmail.com.
 
 ## Licença
 

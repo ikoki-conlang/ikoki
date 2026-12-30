@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Feeling and person.
 
 **Longer words:** *mabovi* to elect, *mebuvi* to represent, *mibivi* to govern, *mubodu* ballot box, *mubovi* to vote.
 
-## M-M: Opposites, emotion and manner
+## M-M: Way of thinking
 
 Feeling and feeling.
 

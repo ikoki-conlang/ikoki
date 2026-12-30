@@ -2,15 +2,16 @@
 
 *English · [Português](pt/CONTRIBUTING.md) · [Español](es/CONTRIBUTING.md) · [日本語](ja/CONTRIBUTING.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
-Issues are welcome in English, Portuguese or Spanish.
+Issues are welcome in English, Portuguese, Spanish or Japanese.
 
 ## Ways to help
 
 - **Point out a mistake** in a translation, a meaning or a rule. Copy the sentence, what you got and what you expected.
 - **Suggest a missing word.** Say what it is for and, if you can, which family it belongs to.
-- **Review the Spanish.** It is the newest side of the dictionary and of the translator, and it needs native eyes.
+- **Review the Japanese and the Spanish.** They are the newest sides of the dictionary and of the translator, and no native speaker has reviewed them yet.
+- **Write by hand** in the [ikoki script](docs/12-writing-system.md) and say which signs came out confusing.
 - **Write something** in Ikoki: a dialogue, a recipe, a letter.
 - **Say what was hard** when you started. That shows which page needs work.
 

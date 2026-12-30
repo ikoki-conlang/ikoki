@@ -4,6 +4,24 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.048a (diciembre de 2026)
+
+- **Versión 1.4 de la escritura.** Todas las letras siguen ahora la misma caja, en proporción áurea: de pie para unas, acostada para otras. F, V, K, H y la *i* sola usan una caja cuadrada. Si instalaste la fuente, descárgala de nuevo: [ikoki.ttf](../../script/ikoki.ttf).
+- **X e Y son nuevas.** La *y* son dos trazos de pie con una barra arriba y otra abajo, y la *x* es el mismo dibujo acostado. Las curvas sueltas de antes no combinaban con las otras letras.
+- **M, N, R y L tienen barras más cortas,** para que la M no parezca la Y ni la N parezca la X. La Z tiene el mismo tamaño que la S, y el punto de la H se ve mejor.
+- **Una palabra como *uno* o *ame* ahora es un solo signo,** con una vocal pequeña a cada lado de la consonante. En el espejo se vuelve su contrario en un solo dibujo.
+- **Hay dos maneras de separar la palabra:** la libre, como quieras, y la rebuscada, como en el diccionario y el traductor.
+- **El ikoki tiene cifras propias.** Del 1 al 4, cada una gana un trazo; el 5 es el medio; del 6 al 9, vuelven volteadas. En el espejo, cada cifra se vuelve su contrario, igual que su palabra.
+- **El ikoki tiene puntuación propia.** Los círculos son pausa, las puntas son el tono de la voz y las esquinas son las comillas. La pregunta y la exclamación abren y cierran la frase, y el traductor la abre solo.
+- La pantalla Escritura y la [guía de la escritura](../docs/12-writing-system.md) explican las cifras, la puntuación y las dos maneras de separar.
+- **La vuelta desde el ikoki mejoró en la pantalla.** *Ba kre 3 kahe* ahora da "Tengo 3 libros". La 0.047d anunció esa corrección, pero la pantalla seguía usando la forma antigua. Los porcentajes, los diálogos entre comillas y la voz baja también vuelven bien: *50 nihi pa biti gle geri* es "Al 50% de las personas le gusta la música".
+- Corregido: los números con punto, coma, dos puntos o barra, como 3,5, 12:30 y las fechas, quedan enteros.
+- Corregido en el traductor: la comilla de cierre ya no se pega a la palabra siguiente. En portugués, la frase después de un diálogo entre comillas sale bien, y "él habla" es *bi eko* incluso después de una frase sobre una cosa.
+- **Lo dicho entre comillas sigue entre comillas.** Ahora también desde el japonés: 「はい！」 es *"Ha!"*. La exclamación también se queda, y un comentario como "(es excelente)" ya no pierde el sujeto: *(di gi afamu)*.
+- **Las [reglas](../REGLAS.md) ahora son un texto de consulta.** Siguen por tema: cómo se hacen las palabras, la frase, las familias de cada consonante y notas por tema. Lo que era historia quedó solo en esta lista.
+- El resto de la documentación se revisó en las cuatro lenguas: las cuentas, la parte japonesa, la página de [estructura](../docs/05-structure.md), que ahora muestra todos los marcos de cinco letras, y una fila de ejercicio que ya no funcionaba.
+- Los nuevos programas de Windows y Android ya tienen todo esto.
+
 ## 0.047d (diciembre de 2026)
 
 - **Versión 1.3 de la escritura: vocales nuevas.** La marca de la vocal ahora va del lado en que suena, y los signos ya no necesitan el punto que mostraba el orden. *A* y *u* son un trazo acostado, *e* y *o* un trazo de pie, y la *i* es un punto. La vocal sola es el mismo trazo con un punto.

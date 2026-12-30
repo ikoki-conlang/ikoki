@@ -11,7 +11,7 @@
 3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
 4. *pala* glacier, *pale* iceberg, *pali* ice, **?**, *palu* snowflake
 5. *vefa* pilot, **?**, *vefi* attendant, *vefo* waiter, *vefu* doorman
-6. *emilo* jealousy, **?**, *emiho* hurt, *muro* disappointment, *muru* loneliness
+6. *kaha* novel, *kahe* book, *kahi* poem, **?**, *kahu* verse
 7. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
 8. *tana* eternity, *tane* millennium, *tani* era, **?**, *tanu* year
 
@@ -22,7 +22,7 @@
 3. *prafo*, seasoning
 4. *palo*, hail
 5. *vefe*, firefighter
-6. *enimo*, envy
+6. *kaho*, chapter
 7. *sufe*, lilac
 8. *tano*, century
 

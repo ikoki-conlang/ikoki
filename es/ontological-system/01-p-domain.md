@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.047d_
+_Versión 0.048a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ Materia y vínculos.
 
 **Palabras más largas:** *pilibi* plomero, *pilire* gotera, *pilivi* ondular.
 
-## P-X: Contrarios, posesión y tiempo
+## P-X: Posición en la disputa
 
 Materia y lado.
 

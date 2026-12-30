@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.047d_
+_Version 0.048a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ Matter and links.
 
 **Longer words:** *pilibi* plumber, *pilire* leak, *pilivi* to ripple.
 
-## P-X: Opposites, possession and time
+## P-X: Position in a contest
 
 Matter and side.
 

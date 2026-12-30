@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · [Português](../../pt/ontological-system/10-f-domain.md) · [Español](../../es/ontological-system/10-f-domain.md) · 日本語*
 
-_バージョン0.047d_
+_バージョン0.048a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -88,7 +88,7 @@ _バージョン0.047d_
 |---|---|---|---|---|---|
 | **I** |  |  | *fisi* 形 |  |  |
 
-## F-F：反対語：価値と判断
+## F-F：範囲
 
 比較と比較。
 
@@ -116,7 +116,7 @@ _バージョン0.047d_
 | **A** |  |  | *fali* 対応する |  |  |
 | **I** |  | *file* 類似 | *fili* 比較 | *filo* 対照 | *filu* 矛盾 |
 
-## F-Y：反対語：度合いなし
+## F-Y：参照
 
 比較と奥行き。
 

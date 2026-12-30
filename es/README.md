@@ -2,7 +2,7 @@
 
 *[English](../INDEX.md) · [Português](../pt/README.md) · Español · [日本語](../ja/README.md)*
 
-_Versión 0.047d_
+_Versión 0.048a_
 
 ## Adónde ir
 
@@ -36,7 +36,7 @@ _Versión 0.047d_
 | [09. Sistema ontológico](docs/09-ontological-system.md) | el tema de cada consonante |
 | [10. Léxico nominal](docs/10-lexicon-nominal.md) | terminaciones, compuestos, palabras nuevas |
 | [11. Coordenadas 3D](docs/11-3D-spatial-coordinates.md) | lado, profundidad y altura |
-| [12. La escritura del ikoki](docs/12-writing-system.md) | los signos, el alfabeto espejo y la fuente |
+| [12. La escritura del ikoki](docs/12-writing-system.md) | los signos, las cifras, la puntuación y la fuente |
 | [Reglas](REGLAS.md) | las reglas completas y todas las familias de palabras |
 
 ## Una página para cada consonante
@@ -61,7 +61,7 @@ _Versión 0.047d_
 
 ## Estudio y ejemplos
 
-- **Básico**: [Vocabulario básico](study-and-examples/basic/basic-vocabulary.md), [Primeras frases](study-and-examples/basic/first-sentences.md), [Diálogos simples](study-and-examples/basic/simple-dialogues.md), [Tiempo y transcurso](study-and-examples/basic/time-and-flow.md)
+- **Básico**: [Diez lecciones](study-and-examples/lessons/README.md), [Ikoki básico, 300 palabras](study-and-examples/basic/basic-ikoki.md), [Vocabulario básico](study-and-examples/basic/basic-vocabulary.md), [Primeras frases](study-and-examples/basic/first-sentences.md), [Diálogos simples](study-and-examples/basic/simple-dialogues.md), [Tiempo y transcurso](study-and-examples/basic/time-and-flow.md)
 - **Intermedio**: [Conversaciones](study-and-examples/intermediary/conversations.md), [Práctica del espejo](study-and-examples/intermediary/vcv-practice.md), [Construcción de palabras](study-and-examples/intermediary/word-construction.md)
 - **Avanzado**: [Composición compleja](study-and-examples/advanced/complex-composition.md), [Textos técnicos](study-and-examples/advanced/technical-texts.md), [Usar los ejes del espacio](study-and-examples/advanced/vector-usage.md)
 - **Ejercicios**: [Práctica de gramática](study-and-examples/Exercises/grammar-drills.md), [Ejercicios de traducción](study-and-examples/Exercises/translation-exercises.md), [Práctica de vocabulario](study-and-examples/Exercises/vocabulary-practice.md)
