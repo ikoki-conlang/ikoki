@@ -3619,7 +3619,7 @@
 | hoya | slander, calumny |
 | hoye | defamation |
 | hoyi | crime against honor |
-| hoyo | verbal injury, insult (legal) |
+| hoyo | insult (legal offense) |
 | huxa | criminal organization |
 | huxi | gang |
 | huxu | accomplice |
@@ -8273,7 +8273,7 @@
 | here | fact |
 | heri | case |
 | hero | rumor |
-| heru | mistake (deception) |
+| heru | misunderstanding, mistaken belief |
 | hira | proof |
 | hire | evidence |
 | hiri | argument |

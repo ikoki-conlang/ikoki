@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · [Português](../../pt/news/roadmap.md) · Español · [日本語](../../ja/news/roadmap.md)*
 
-_Versión 0.048f_
+_Versión 0.048h_
 
 Esto es una dirección, no una promesa de fechas.
 

@@ -4,6 +4,28 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.048h (dezembro de 2026)
+
+Uma rodada de testes de falsos cognatos: palavras parecidas em duas línguas, com sentidos diferentes.
+
+- Corrigido em português: *cara* pode ser um homem, o rosto ou "caro"; *legal* pode ser "bom" ou "da lei"; *cola* pode ser a de papel ou a da prova; *manga* pode ser a da camisa ou a fruta; e *livraria* é uma loja de livros.
+- Corrigido em espanhol: *presunto ladrón* é o suposto ladrão, e não o presunto; *vino* é vinho; *cola* pode ser fila; *librería* é livraria; *brincar* é pular; e também *sobremesa*, *asistir a*, *pretender* e *exquisito*.
+- Corrigido em inglês: "That is my house" perdia o verbo. O tradutor agora entende "actually", "eventually", "sympathetic", "sensible", "stranger", "compromise", "resume" e "pass the exam".
+- Corrigido em japonês: palavras que vieram do inglês e mudaram de sentido, como スマート, サイダー, クレーム, ストーブ e バイク.
+- Algumas palavras em português não escapam mais para as traduções em espanhol.
+- Dois significados do dicionário ficaram mais claros: *heru* e *hoyo*.
+
+## 0.048g (dezembro de 2026)
+
+Uma rodada de testes no projeto inteiro.
+
+- Corrigido: um til (~) no meio da frase travava o tradutor.
+- Traduções melhores de frases do dia a dia: "Prazer em conhecer você", "Tenho orgulho de você", "Tem gente demais aqui", "Onde fica a estação de trem?", "Vire à esquerda e depois siga reto", "Que bom te ver de novo".
+- Corrigido: "lição de casa" saía como a aula de uma casa.
+- O tradutor de japonês entende mais jeitos de falar, como はじめまして, お会計をお願いします, 一日中, 友だちと公園に行きました e 今何時ですか.
+- Em japonês, a palavra que não está no dicionário agora aparece na tradução, entre « ».
+- A tela do dicionário agora mostra o mesmo número de palavras que o topo da página.
+
 ## 0.048f (dezembro de 2026)
 
 - **As saudações de festa agora saem iguais nas quatro línguas, na ida e na volta.** *Afimu lage!* é "Feliz Ano-Novo!", *Afimu laga!* é "Feliz Natal!", *Afimu lagi!* é "Boas festas!", *Afimu gamo!* é "Feliz aniversário!" e *Afimu lago!* é "Feliz Páscoa!".

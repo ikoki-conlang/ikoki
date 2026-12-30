@@ -8441,7 +8441,7 @@
 | heri | caso |
 | hero | rumor |
 | herobi | chismoso |
-| heru | engaño, equivocación |
+| heru | equivocación, malentendido |
 | heruvi | engañar |
 | hira | prueba (de un hecho) |
 | hire | evidencia |

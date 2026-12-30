@@ -4,6 +4,28 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.048h (diciembre de 2026)
+
+Una ronda de pruebas de falsos amigos: palabras parecidas en dos lenguas, con sentidos diferentes.
+
+- Corregido en español: *presunto ladrón* ya no sale como jamón; *vino* es la bebida; *cola* puede ser una fila; *librería* es una tienda de libros; *brincar* es saltar; y también *sobremesa*, *asistir a*, *pretender* y *exquisito*.
+- Corregido en portugués: *cara*, *legal*, *cola*, *manga* y *livraria* ahora se entienden según la frase.
+- Corregido en inglés: "That is my house" perdía el verbo. El traductor ahora entiende "actually", "eventually", "sympathetic", "sensible", "stranger", "compromise", "resume" y "pass the exam".
+- Corregido en japonés: palabras que vinieron del inglés y cambiaron de sentido, como スマート, サイダー, クレーム, ストーブ y バイク.
+- Algunas palabras en portugués ya no se cuelan en las traducciones al español.
+- Dos significados del diccionario quedaron más claros: *heru* y *hoyo*.
+
+## 0.048g (diciembre de 2026)
+
+Una ronda de pruebas en todo el proyecto.
+
+- Corregido: una tilde (~) en medio de la frase detenía el traductor.
+- Mejores traducciones de frases de todos los días: "Mucho gusto en conocerte", "¿Cuánto tiempo llevas viviendo aquí?", "Hay demasiada gente aquí", "¿Dónde está la estación de tren?", "Gira a la izquierda y luego sigue recto", "Ella lee un libro todas las noches".
+- Corregido: "la comida estaba salada" salía como si la comida fuera una ensalada.
+- El traductor de japonés entiende más formas de hablar, como はじめまして, お会計をお願いします, 一日中, 友だちと公園に行きました y 今何時ですか.
+- En japonés, la palabra que no está en el diccionario ahora aparece en la traducción, entre « ».
+- La pantalla del diccionario ahora muestra el mismo número de palabras que la parte de arriba de la página.
+
 ## 0.048f (diciembre de 2026)
 
 - **Los saludos de fiesta ahora salen iguales en las cuatro lenguas, de ida y de vuelta.** *Afimu lage!* es "¡Feliz Año Nuevo!", *Afimu laga!* es "¡Feliz Navidad!", *Afimu lagi!* es "¡Felices fiestas!", *Afimu gamo!* es "¡Feliz cumpleaños!" y *Afimu lago!* es "¡Felices Pascuas!".

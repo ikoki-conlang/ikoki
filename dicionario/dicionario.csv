@@ -1124,7 +1124,7 @@ hera,realidade,Verdade,,,reality,Truth,realidad,現実
 here,fato,Verdade,,,fact,Truth,hecho,事実
 heri,caso,Verdade,,,case,Truth,caso,事例、件
 hero,boato,Verdade,,,rumor,Truth,rumor,うわさ
-heru,engano,Verdade,,,mistake (deception),Truth,"engaño, equivocación",思い違い
+heru,engano,Verdade,,,misunderstanding, mistaken belief,Truth,"equivocación, malentendido",思い違い
 hira,"prova, de um fato",Verdade,,,proof,Truth,prueba (de un hecho),証拠（決定的な）
 hire,evidência,Verdade,,,evidence,Truth,evidencia,根拠
 hiri,argumento,Verdade,,,argument,Truth,argumento,論拠、議論
@@ -3836,7 +3836,7 @@ huyu,sonegação,Processo na justiça,,,tax evasion,Legal proceedings,evasión d
 hoya,calúnia,Processo na justiça,,,"slander, calumny",Legal proceedings,calumnia,中傷（犯罪をしたと偽ること）
 hoye,difamação,Processo na justiça,,,defamation,Legal proceedings,difamación,名誉毀損
 hoyi,crime contra a honra,Processo na justiça,,,crime against honor,Legal proceedings,delito contra el honor,名誉に対する罪
-hoyo,injúria,Processo na justiça,,,"verbal injury, insult (legal)",Legal proceedings,injuria,侮辱罪
+hoyo,injúria,Processo na justiça,,,"insult (legal offense)",Legal proceedings,injuria,侮辱罪
 huxa,organização criminosa,Processo na justiça,,,criminal organization,Legal proceedings,organización criminal,犯罪組織
 huxi,quadrilha,Processo na justiça,,,gang,Legal proceedings,"pandilla, banda (de criminales)",ギャング
 huxu,cúmplice,Processo na justiça,,,accomplice,Legal proceedings,cómplice,共犯者

@@ -4,6 +4,28 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.048h (December 2026)
+
+A round of tests on false friends: words that look alike in two languages and mean different things.
+
+- Fixed in Spanish: *presunto ladrón* is an alleged thief, not a ham; *vino* is wine; *cola* can be a line of people; *librería* is a bookstore; *brincar* is to jump; *sobremesa*, *asistir a*, *pretender* and *exquisito* too.
+- Fixed in Portuguese: *cara* can be a guy, a face or "expensive"; *legal* can be "nice" or "legal"; *cola* can be glue or cheating on a test; *manga* can be a sleeve or a mango; *livraria* is a bookstore.
+- Fixed in English: "That is my house" lost its verb. "Actually", "eventually", "sympathetic", "sensible", "stranger", "compromise", "resume" and "pass the exam" are now understood.
+- Fixed in Japanese: words that came from English and changed their meaning, such as スマート, サイダー, クレーム, ストーブ and バイク.
+- Some Portuguese words no longer slip into the Spanish translations.
+- Two dictionary meanings are now clearer: *heru* and *hoyo*.
+
+## 0.048g (December 2026)
+
+A round of tests on the whole project.
+
+- Fixed: a tilde (~) in the middle of a sentence stopped the translator.
+- Better translations of everyday sentences: "Nice to meet you", "Can I have the bill, please?", "Where is the train station?", "How long have you lived here?", "There are too many people here", "Turn left and then go straight".
+- Fixed: "homework" had no translation.
+- The Japanese translator understands more ways of speaking, such as はじめまして, お会計をお願いします, 一日中, 友だちと公園に行きました and 今何時ですか.
+- In Japanese, a word that is not in the dictionary now shows up in the translation, between « ».
+- The dictionary screen now shows the same number of words as the top of the page.
+
 ## 0.048f (December 2026)
 
 - **Holiday greetings now come out the same in the four languages, both ways.** *Afimu lage!* is "Happy New Year!", *Afimu laga!* is "Merry Christmas!", *Afimu lagi!* is "Happy holidays!", *Afimu gamo!* is "Happy birthday!" and *Afimu lago!* is "Happy Easter!".
