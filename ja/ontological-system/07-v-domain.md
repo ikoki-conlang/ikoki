@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.055a_
+_バージョン0.056a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.055a_
 | **O** | *voka* アンテナ | *voke* ラジオ | *voki* テレビ | *voko* カメラ | *voku* マイク |
 | **U** | *vuka* プリンター | *vuke* モニター | *vuki* 周辺機器 | *vuko* スピーカー | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vakusi* スムージー、*vikari* うなぎ、*vikasu* ヒューズ、*vikesi* 充電器、*vikobi* 電気工事士、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
+**もっと長い単語：** *vakusi* スムージー、*vakuso* ジューサー、*vikari* うなぎ、*vikasu* ヒューズ、*vikesi* 充電器、*vikobi* 電気工事士、*vikusi* 差し込みプラグ、*vokisu* リモコン、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
 
 ## V-B：服の種類
 
@@ -123,13 +123,13 @@ _バージョン0.055a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vava* おの | *vave* のこぎり | *vavi* 道具 | *vavo* ペンチ | *vavu* ドライバー（工具） |
+| **A** | *vava* 金づち | *vave* のこぎり | *vavi* 道具 | *vavo* 斧、おの | *vavu* ドライバー（工具） |
 | **E** | *veva* つるはし | *veve* くわ | *vevi* シャベル | *vevo* こて | *vevu* へら |
 | **I** | *viva* クレーン | *vive* ショベルカー | *vivi* 建設機械 | *vivo* コンクリートミキサー | *vivu* ドリル |
-| **O** | *vova* 溶接 | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手 |
+| **O** | *vova* くぎ | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手、はめ込み |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vavevi* のこぎりで切る、*vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
+**もっと長い単語：** *vavara* 大ハンマー、*vavari* キツツキ、*vavavi* 金づちで打つ、*vaveru* 手のこぎり、*vavevi* のこぎりで切る、*vavidi* 物置、*vavidu* 道具箱、*vavira* ノミ（大工道具）、*vavire* ペンチ、*vaviro* かんな、*vavure* レンチ、スパナ、*vivuru* 電動ドライバー、*vovari* ハリネズミ、*vovaru* ウニ、*vovase* ホチキスの針、*vovasi* ホッチキス、*vovasu* 画びょう、*vovavi* くぎを打つ、*vovevi* ねじで締める、*vovura* 溶接、*vovurabi* 溶接工、*vovuravi* 溶接する、*vovuvi* はめ込む。
 
 ## V-R：栽培・戦い・危険
 
@@ -151,13 +151,13 @@ _バージョン0.055a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vasa* トランク | *vase* バケツ | *vasi* 箱 | *vaso* 瓶 | *vasu* 缶 |
-| **E** | *vesa* 大釜 | *vese* フライパン | *vesi* 鍋 | *veso* やかん | *vesu* ティーポット |
-| **I** | *visa* 機械 | *vise* 金づち | *visi* 物 | *viso* 鍵 | *visu* くぎ |
-| **O** | *vosa* どんぶり | *vose* 皿 | *vosi* カップ | *voso* コップ | *vosu* 受け皿 |
-| **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク |  | *vusu* つまようじ |
+| **A** | *vasa* トランク、大箱 | *vase* バケツ | *vasi* 箱 | *vaso* 瓶、ボトル | *vasu* 缶 |
+| **E** | *vesa* 大釜 | *vese* フライパン | *vesi* 鍋 | *veso* やかん | *vesu* ティーポット、急須 |
+| **I** | *visa* 機械 |  | *visi* 物、部品 | *viso* 鍵 |  |
+| **O** | *vosa* どんぶり、鉢 | *vose* 皿 | *vosi* カップ | *voso* コップ | *vosu* 受け皿 |
+| **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク | *vuso* 箸 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasosi* コルク栓、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*viseri* キツツキ、*visevi* 金づちで打つ、*visosi* キーホルダー、*visovi* 鍵をかける、*visuri* ハリネズミ、*visuru* ウニ、*visusi* ホッチキス、*visusu* 画びょう、*visuvi* くぎを打つ、*vosesa* 食洗機、*vosiri* チューリップ、*vososa* 水差し、*vusasi* 刃、*vusasu* ポケットナイフ、*vusesa* お玉。
+**もっと長い単語：** *vasesa* 樽、*vasiki* 入れ物、*vasisa* 木箱、*vasosi* コルク栓、*vasoso* ポリタンク、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*vesisu* 圧力鍋、*visadi* 機関室、*visosi* キーホルダー、*visovi* 鍵をかける、*vosesa* 食洗機、*vosese* 大皿、*vosesi* 深皿、*vosiki* 食器、*vosiri* チューリップ、*vosisa* マグカップ、*vososa* 水差し、*vusasi* 刃、*vusasu* ポケットナイフ、*vusesa* お玉、*vusiki* カトラリー。
 
 ## V-F：職務
 
@@ -216,10 +216,10 @@ _バージョン0.055a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vala* 荷物（旅行の） | *vale* かばん | *vali* 包み | *valo* 買い物袋 | *valu* 財布 |
+| **A** | *vala* 荷物（旅行の） | *vale* かばん、バッグ | *vali* 包み、箱 | *valo* 買い物袋 | *valu* 財布 |
 | **E** | *vela* ロープ | *vele* ひも | *veli* 糸 | *velo* 縫い糸 | *velu* 糸くず |
-| **I** | *vila* 首飾り | *vile* 腕輪 | *vili* 宝石 | *vilo* 指輪 | *vilu* イヤリング |
-| **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース |  |
+| **I** | *vila* 首飾り、ネックレス | *vile* 腕輪、ブレスレット | *vili* 宝石、宝飾品 | *vilo* 指輪 | *vilu* イヤリング |
+| **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース、入れ物 | *volu* 小銭入れ |
 | **U** | *vula* ミシン | *vule* はさみ | *vuli* 針 | *vulo* 指ぬき |  |
 
 **もっと長い単語：** *valari* らば、*valeri* ペリカン、*velava* 投げ縄で捕まえる、*velivi* 縫う、*vilasu* ペンダント、*vilibi* 宝石商、*viliri* ざくろ、*volavi* 荷造りする。

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.055a_
+_Versión 0.056a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -119,14 +119,18 @@ Materia y forma.
 
 **Palabras más largas:** *pasidi* mina, *pasisi* aleación, *pasivi* minar, extraer mineral, *pasose* latón, *pasosi* bronce, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo.
 
-## P-F: Mojar y secar
+## P-F: Limpieza
 
 Materia y comparación.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *pafa* lavadora | *pafe* secadora | *pafi* detergente en polvo, jabón en polvo | *pafo* plancha (para ropa) | *pafu* suavizante de ropa, suavizante |
 | **E** | *pefa* aspiradora | *pefe* escoba | *pefi* secador de piso | *pefo* esponja | *pefu* detergente, lavavajillas |
 | **I** | *pifa* empapar | *pife* mojar | *pifi* humedecer | *pifo* secar | *pifu* resecar |
+| **O** | *pofa* trapo de piso | *pofe* trapeador, fregona | *pofi* paño de limpieza | *pofo* paño de cocina, repasador | *pofu* plumero |
+
+**Palabras más largas:** *pefesi* recogedor, *pefiki* artículo de limpieza.
 
 
 

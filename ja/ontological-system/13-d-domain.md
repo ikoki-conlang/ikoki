@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.055a_
+_バージョン0.056a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -101,6 +101,8 @@ _バージョン0.055a_
 | **I** | *diga* かんぬき |  | *digi* 南京錠 |  | *digu* 掛け金 |
 | **O** | *doga* ステンドグラス |  | *dogi* カーテン |  | *dogu* 天窓 |
 
+**もっと長い単語：** *dogise* ブラインド。
+
 ## D-V：道
 
 場所と作ること。
@@ -138,7 +140,7 @@ _バージョン0.055a_
 | **O** | *dosa* ベッド | *dose* ソファ | *dosi* テーブル | *doso* いす | *dosu* スツール |
 | **U** | *dusa* 廊下 | *duse* 階段 | *dusi* ドア | *duso* 窓 | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasari* 陸がめ、*dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disisi* 家具、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー。
+**もっと長い単語：** *dasari* 陸がめ、*dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disisi* 家具、*dosasa* 二段ベッド、*dosesu* ひじ掛け椅子、*dosisa* テーブルクロス、*dosise* ランチョンマット、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -220,6 +222,8 @@ _バージョン0.055a_
 | **A** | *daza* 戸棚、たんす | *daze* 洋服だんす、クローゼット | *dazi* 本棚 | *dazo* 棚 | *dazu* 引き出し |
 | **E** | *deza* マットレス | *deze* 毛布 | *dezi* シーツ | *dezo* 枕 | *dezu* ゆりかご、ベビーベッド |
 | **I** |  |  | *dizi* 魂の行き先 |  |  |
+
+**もっと長い単語：** *dazusa* 整理だんす、*dazusu* ナイトテーブル、*dezesa* 掛け布団、*dezosi* 枕カバー、*dezosu* クッション。
 
 ## Dのある反対語
 

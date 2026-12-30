@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.055a_
+_Versión 0.056a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Hacer y conocimiento.
 | **O** | *voka* antena | *voke* radio (el aparato) | *voki* televisión | *voko* cámara (de fotos) | *voku* micrófono |
 | **U** | *vuka* impresora | *vuke* monitor | *vuki* periférico | *vuko* altavoz, parlante | *vuku* audífonos |
 
-**Palabras más largas:** *vakusi* batido, licuado, *vikari* anguila, *vikasu* fusible, *vikesi* cargador, *vikobi* electricista, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
+**Palabras más largas:** *vakusi* batido, licuado, *vakuso* exprimidor, *vikari* anguila, *vikasu* fusible, *vikesi* cargador, *vikobi* electricista, *vikusi* clavija, *vokisu* control remoto, mando a distancia, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
 
 ## V-B: Prendas
 
@@ -123,13 +123,13 @@ Hacer y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vava* hacha | *vave* sierra | *vavi* herramienta | *vavo* alicate, pinza | *vavu* destornillador |
+| **A** | *vava* martillo | *vave* sierra | *vavi* herramienta | *vavo* hacha | *vavu* destornillador |
 | **E** | *veva* pico (herramienta) | *veve* azada | *vevi* pala | *vevo* llana, cuchara de albañil | *vevu* espátula |
 | **I** | *viva* grúa | *vive* excavadora | *vivi* máquina de obra | *vivo* hormigonera | *vivu* taladro |
-| **O** | *vova* soldadura | *vove* tornillo | *vovi* rosca | *vovo* tuerca | *vovu* encaje de piezas |
+| **O** | *vova* clavo (metal) | *vove* tornillo | *vovi* rosca | *vovo* tuerca | *vovu* encaje de piezas |
 | **U** | *vuva* plomada |  | *vuvi* escuadra |  | *vuvu* nivel de burbuja |
 
-**Palabras más largas:** *vavevi* serruchar, aserrar, *vavidi* galpón, *vavidu* caja de herramientas, *vovabi* soldador, *vovavi* soldar, *vovevi* atornillar, *vovuvi* encajar.
+**Palabras más largas:** *vavara* mazo, almádena, *vavari* pájaro carpintero, *vavavi* martillar, *vaveru* serrucho, *vavevi* serruchar, aserrar, *vavidi* galpón, *vavidu* caja de herramientas, *vavira* formón, *vavire* alicate, pinza, *vaviro* cepillo de carpintero, *vavure* llave inglesa, *vivuru* atornillador eléctrico, *vovari* erizo, *vovaru* erizo de mar, *vovase* grapa, *vovasi* engrapadora, grapadora, *vovasu* chincheta, *vovavi* clavar, *vovevi* atornillar, *vovura* soldadura, *vovurabi* soldador, *vovuravi* soldar, *vovuvi* encajar.
 
 ## V-R: Labranza, lucha y peligro
 
@@ -151,13 +151,13 @@ Hacer y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vasa* baúl | *vase* balde, cubeta | *vasi* caja | *vaso* botella | *vasu* lata |
+| **A** | *vasa* baúl, cofre | *vase* balde, cubeta | *vasi* caja | *vaso* botella | *vasu* lata, frasco |
 | **E** | *vesa* caldero | *vese* sartén | *vesi* olla | *veso* pava, hervidor | *vesu* tetera |
-| **I** | *visa* máquina | *vise* martillo | *visi* objeto | *viso* llave | *visu* clavo |
+| **I** | *visa* máquina |  | *visi* objeto, pieza | *viso* llave |  |
 | **O** | *vosa* tazón | *vose* plato | *vosi* taza | *voso* vaso | *vosu* platillo (de taza) |
-| **U** | *vusa* cuchillo | *vuse* cuchara | *vusi* tenedor |  | *vusu* palillo de dientes, mondadientes |
+| **U** | *vusa* cuchillo | *vuse* cuchara | *vusi* tenedor | *vuso* palillos (para comer) | *vusu* palillo de dientes, mondadientes |
 
-**Palabras más largas:** *vasesa* barril, *vasosi* corcho, *vasusi* tapa, *vesisa* escurridor, *vesise* cernidor, *vesisi* utensilio de cocina, *vesiso* colador fino, *visadi* cuarto de máquinas, *viseri* pájaro carpintero, *visevi* martillar, *visosi* llavero, *visovi* cerrar con llave, *visuri* erizo, *visuru* erizo de mar, *visusi* engrapadora, grapadora, *visusu* chincheta, *visuvi* clavar, *vosesa* lavaplatos, *vosiri* tulipán, *vososa* jarra, *vusasi* cuchilla, hoja, *vusasu* navaja, cortaplumas, *vusesa* cucharón.
+**Palabras más largas:** *vasesa* barril, *vasiki* recipiente, *vasisa* cajón de madera, *vasosi* corcho, *vasoso* bidón, garrafón, *vasusi* tapa, *vesisa* escurridor, *vesise* cernidor, *vesisi* utensilio de cocina, *vesiso* colador fino, *vesisu* olla a presión, *visadi* cuarto de máquinas, *visosi* llavero, *visovi* cerrar con llave, *vosesa* lavaplatos, *vosese* fuente de servir, *vosesi* plato hondo, *vosiki* vajilla, *vosiri* tulipán, *vosisa* taza grande, *vososa* jarra, *vusasi* cuchilla, hoja, *vusasu* navaja, cortaplumas, *vusesa* cucharón, *vusiki* cubiertos.
 
 ## V-F: Funciones
 
@@ -216,10 +216,10 @@ Hacer y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vala* equipaje | *vale* bolso | *vali* paquete | *valo* bolsa de compras | *valu* billetera |
-| **E** | *vela* cuerda | *vele* cordel | *veli* hilo | *velo* hilo de coser | *velu* pelusa |
+| **A** | *vala* equipaje | *vale* bolso, cartera | *vali* paquete, encomienda | *valo* bolsa de compras | *valu* billetera |
+| **E** | *vela* cuerda | *vele* cordel | *veli* hilo, alambre | *velo* hilo de coser | *velu* pelusa |
 | **I** | *vila* collar | *vile* pulsera | *vili* joya | *vilo* anillo | *vilu* arete, aro |
-| **O** | *vola* maleta | *vole* mochila | *voli* saco, costal | *volo* estuche |  |
+| **O** | *vola* maleta | *vole* mochila | *voli* saco, costal | *volo* estuche | *volu* monedero |
 | **U** | *vula* máquina de coser | *vule* tijera | *vuli* aguja | *vulo* dedal |  |
 
 **Palabras más largas:** *valari* mula, *valeri* pelícano, *velava* enlazar, *velivi* coser, *vilasu* colgante, *vilibi* joyero, *viliri* granada (la fruta), *volavi* hacer la maleta, empacar.

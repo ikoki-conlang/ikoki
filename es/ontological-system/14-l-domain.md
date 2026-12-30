@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.055a_
+_Versión 0.056a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -236,6 +236,8 @@ Vínculo y comparación.
 |---|---|---|---|---|---|
 | **A** | *lafa* cadena | *lafe* gancho | *lafi* imán | *lafo* goma elástica, elástico | *lafu* clip (para papel) |
 | **E** |  |  | *lefi* cinta | *lefo* cordón (del zapato) |  |
+
+**Palabras más largas:** *lefisi* cinta adhesiva.
 
 ## Contrarios con L
 

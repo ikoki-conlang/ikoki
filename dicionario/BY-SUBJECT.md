@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,609 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,650 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -1593,15 +1593,15 @@
 | vivi | construction machine |
 | vivo | concrete mixer |
 | vivu | drill |
-| vova | weld |
+| vovura | weld |
 | vovi | thread (of a screw) |
 | vovu | fitting, joint |
 | vuva | plumb line |
 | vuvi | square (tool) |
 | vuvu | spirit level |
-| vovavi | to weld |
+| vovuravi | to weld |
 | vovuvi | to fit together |
-| vovabi | welder |
+| vovurabi | welder |
 | vovo | nut (hardware) |
 | vide pa beso | wheelbarrow |
 | vave pa vika | chainsaw |
@@ -1819,6 +1819,11 @@
 | sekesa | projector |
 | vukusu | earbuds |
 | vuka pa visi | 3D printer |
+| pafa | washing machine, washer |
+| pafe | clothes dryer, dryer |
+| vakuso | juicer |
+| vikusi | electrical plug |
+| vokisu | remote control |
 
 ## Digital world
 
@@ -3263,7 +3268,7 @@
 | desu | basement |
 | dasu | floor, ground |
 | dusu | step (stair) |
-| zeri | lamp, light bulb, bulb, flashlight, lantern |
+| zeri | lamp, light bulb, bulb, lantern |
 | zera | chandelier |
 | zero | candle |
 | iredi | dormitory, sleeping quarters |
@@ -3293,6 +3298,7 @@
 | dezo | pillow |
 | visadi | engine room |
 | pefe | broom |
+| pafo | clothes iron, iron (for clothes) |
 | dasuvi | to sweep |
 | dega | gate |
 | duside | doorway, threshold |
@@ -3324,13 +3330,32 @@
 | dosesu | armchair |
 | kopi pa domu | toilet paper |
 | dosi pa iko | desk |
-| aliyusi | mop |
+| pofe | mop |
 | pefi | squeegee |
 | adisusi | disinfectant |
 | sifasi | bleach |
 | irbivasu | mousetrap |
 | prilesi pa vibi | laundry basket |
 | sepu pa priti | insecticide |
+| pefiki | cleaning supplies |
+| pafi | laundry detergent, washing powder |
+| pafu | fabric softener |
+| pofa | floor cloth |
+| pofi | cleaning cloth, dustcloth |
+| pofo | dish towel, dishcloth |
+| pofu | feather duster, duster |
+| dosisa | tablecloth |
+| dosise | placemat |
+| dosasa | bunk bed |
+| dazusa | chest of drawers, dresser |
+| dazusu | nightstand, bedside table |
+| dezesa | duvet, comforter |
+| dezosu | cushion |
+| dezosi | pillowcase |
+| dogise | window blind, blinds |
+| zerire | table lamp, bedside lamp |
+| zeriru | flashlight |
+| pefesi | dustpan |
 
 ## Housing
 
@@ -4667,8 +4692,8 @@
 | voso | glass |
 | visa | machine |
 | visi | object, piece |
-| vise | hammer |
-| visu | nail (metal) |
+| vava | hammer |
+| vova | nail (metal) |
 | vusa | knife |
 | vuse | spoon |
 | vusi | fork |
@@ -4696,7 +4721,7 @@
 | veso | kettle |
 | izesabi | astronaut |
 | opesivi | to round |
-| visuvi | to nail |
+| vovavi | to nail |
 | vovevi | to screw |
 | vusesa | ladle |
 | vesiso | strainer |
@@ -4718,7 +4743,7 @@
 | pilosi | funnel |
 | vasesa | barrel |
 | zere | torch |
-| visi pa bavu | cutlery |
+| vusiki | cutlery |
 | visi pa asu | opener |
 | voso pa prusa | wine glass |
 | buhisu | drinking straw |
@@ -4740,6 +4765,17 @@
 | vebi pa erusi | oven mitt |
 | diro pa xaka | flagpole |
 | lafo | rubber band, elastic |
+| vasiki | container |
+| vosiki | tableware, crockery |
+| vovase | staple |
+| vosisa | mug |
+| vosesi | soup plate |
+| vosese | platter, serving dish |
+| vasisa | crate |
+| vasoso | jerry can, water jug |
+| vesisu | pressure cooker |
+| lefisi | adhesive tape, sticky tape |
+| volu | coin purse |
 
 ## Offices and territories
 
@@ -8068,7 +8104,6 @@
 | afisusi | board, plank |
 | uvenasi | sandpaper |
 | anivuvi | to smooth, to iron |
-| anivusi | iron (for clothes) |
 | anixusa | bombacha, gaucho trousers |
 | arisuru | armadillo |
 
@@ -8831,10 +8866,16 @@
 | Word | English |
 |---|---|
 | vavi | tool |
-| vava | ax |
+| vavo | ax |
 | vave | saw |
-| vavo | pliers |
+| vavire | pliers |
 | vavu | screwdriver |
+| vavara | sledgehammer |
+| vaveru | handsaw |
+| vavira | chisel |
+| vaviro | hand plane |
+| vavure | wrench, spanner |
+| vivuru | electric screwdriver, power screwdriver |
 
 ## Tournament stages
 
@@ -9263,7 +9304,7 @@
 | diraru | coyote |
 | vexari | raccoon |
 | preguru | weasel, ferret |
-| visuri | hedgehog |
+| vovari | hedgehog |
 | pruta | beaver |
 | dureru | otter |
 | prepera | buffalo |
@@ -9282,7 +9323,7 @@
 | bezeri | stingray |
 | zasiri | seahorse |
 | payeru | mussel |
-| visuru | sea urchin |
+| vovaru | sea urchin |
 | bisari | llama |
 | prigira | moose, elk |
 | prigiru | antelope |
@@ -9293,7 +9334,7 @@
 | dasuru | mole |
 | basora | tapir |
 | prugira | walrus |
-| viseri | woodpecker |
+| vavari | woodpecker |
 | basuseri | toucan |
 | sufari | flamingo |
 | boseri | heron |
@@ -9349,7 +9390,7 @@
 | ponivi | to stack, to pile up |
 | kopivi | to wrap |
 | pevivi | to glue, to paste |
-| visevi | to hammer |
+| vavavi | to hammer |
 | vavevi | to saw |
 
 ## Writing and study
@@ -9411,14 +9452,14 @@
 | dazi | bookshelf |
 | ikoki | ikoki, the name of the language, to read and write |
 | kuhohi | pronunciation |
-| visusi | stapler |
+| vovasi | stapler |
 | lafu | paper clip |
 | kinivi | to scan |
 | kisosi | rubber stamp |
 | kisosivi | to stamp |
 | sokivu | to scribble, scribble |
 | sisivi | to underline |
-| visusu | thumbtack |
+| vovasu | thumbtack |
 | kihe pa peva | crayon |
 | kiho pa prike | colored pencil |
 | kihi pa zara | highlighter |

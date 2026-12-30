@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.055a_
+_Version 0.056a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -119,14 +119,18 @@ Matter and form.
 
 **Longer words:** *pasidi* mine, *pasisi* metal alloy, *pasivi* to mine, *pasose* brass, *pasosi* bronze, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead.
 
-## P-F: Wetting and drying
+## P-F: Cleaning
 
 Matter and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *pafa* washing machine, washer | *pafe* clothes dryer, dryer | *pafi* laundry detergent, washing powder | *pafo* clothes iron, iron (for clothes) | *pafu* fabric softener |
 | **E** | *pefa* vacuum cleaner | *pefe* broom | *pefi* squeegee | *pefo* sponge | *pefu* dish soap, detergent |
 | **I** | *pifa* to drench | *pife* to wet | *pifi* to dampen | *pifo* to dry | *pifu* to parch |
+| **O** | *pofa* floor cloth | *pofe* mop | *pofi* cleaning cloth, dustcloth | *pofo* dish towel, dishcloth | *pofu* feather duster, duster |
+
+**Longer words:** *pefesi* dustpan, *pefiki* cleaning supplies.
 
 
 

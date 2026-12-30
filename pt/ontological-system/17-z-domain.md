@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · Português · [Español](../../es/ontological-system/17-z-domain.md) · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versão 0.055a_
+_Versão 0.056a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -75,10 +75,10 @@ Altura e vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zara* luz |  |  |  |  |
-| **E** | *zera* lustre | *zere* tocha | *zeri* lâmpada, lanterna | *zero* vela, de acender | *zeru* fósforo |
+| **E** | *zera* lustre | *zere* tocha | *zeri* lâmpada | *zero* vela, de acender | *zeru* fósforo |
 | **I** |  |  | *ziri* aparente | *ziro* oculto |  |
 
-**Palavras maiores:** *zarare* vaga-lume, *zararu* piscar, *zarava* fotossíntese, *zaravi* brilhar.
+**Palavras maiores:** *zarare* vaga-lume, *zararu* piscar, *zarava* fotossíntese, *zaravi* brilhar, *zerire* abajur, *zeriru* lanterna.
 
 ## Z-S: Eixos do espaço
 

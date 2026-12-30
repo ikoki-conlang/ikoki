@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.055a_
+_Version 0.056a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -75,10 +75,10 @@ Height and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zara* light |  |  |  |  |
-| **E** | *zera* chandelier | *zere* torch | *zeri* lamp, light bulb, bulb, flashlight, lantern | *zero* candle | *zeru* match (for fire) |
+| **E** | *zera* chandelier | *zere* torch | *zeri* lamp, light bulb, bulb, lantern | *zero* candle | *zeru* match (for fire) |
 | **I** |  |  | *ziri* apparent | *ziro* hidden |  |
 
-**Longer words:** *zarare* firefly, *zararu* to blink, *zarava* photosynthesis, *zaravi* to shine.
+**Longer words:** *zarare* firefly, *zararu* to blink, *zarava* photosynthesis, *zaravi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight.
 
 ## Z-S: Axes of space
 

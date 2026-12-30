@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.609 entradas em 329 assuntos.
+8.650 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -188,6 +188,11 @@
 | sekesa | projetor |
 | vukusu | fone sem fio |
 | vuka pa visi | impressora 3D |
+| pafa | máquina de lavar, lavadora |
+| pafe | secadora |
+| vakuso | espremedor |
+| vikusi | plugue |
+| vokisu | controle remoto |
 
 ## Aparência
 
@@ -1073,7 +1078,7 @@
 | diraru | coiote |
 | vexari | guaxinim |
 | preguru | doninha, furão |
-| visuri | ouriço |
+| vovari | ouriço |
 | pruta | castor |
 | dureru | lontra |
 | prepera | búfalo |
@@ -1092,7 +1097,7 @@
 | bezeri | arraia |
 | zasiri | cavalo-marinho |
 | payeru | mexilhão |
-| visuru | ouriço-do-mar |
+| vovaru | ouriço-do-mar |
 | bisari | lhama |
 | prigira | alce |
 | prigiru | antílope |
@@ -1103,7 +1108,7 @@
 | dasuru | toupeira |
 | basora | anta |
 | prugira | morsa |
-| viseri | pica-pau |
+| vavari | pica-pau |
 | basuseri | tucano |
 | sufari | flamingo |
 | boseri | garça |
@@ -1268,7 +1273,7 @@
 | desu | porão |
 | dasu | chão |
 | dusu | degrau |
-| zeri | lâmpada, lanterna |
+| zeri | lâmpada |
 | zera | lustre |
 | zero | vela, de acender |
 | iredi | dormitório |
@@ -1298,6 +1303,7 @@
 | dezo | travesseiro |
 | visadi | casa de máquinas |
 | pefe | vassoura |
+| pafo | ferro de passar |
 | dasuvi | varrer |
 | dega | portão |
 | duside | umbral |
@@ -1329,13 +1335,32 @@
 | dosesu | poltrona |
 | kopi pa domu | papel higiênico |
 | dosi pa iko | escrivaninha |
-| aliyusi | esfregão |
+| pofe | esfregão |
 | pefi | rodo |
 | adisusi | desinfetante |
 | sifasi | alvejante, água sanitária |
 | irbivasu | ratoeira |
 | prilesi pa vibi | cesto de roupa |
 | sepu pa priti | inseticida |
+| pefiki | material de limpeza |
+| pafi | sabão em pó |
+| pafu | amaciante |
+| pofa | pano de chão |
+| pofi | pano de limpeza |
+| pofo | pano de prato |
+| pofu | espanador |
+| dosisa | toalha de mesa |
+| dosise | jogo americano |
+| dosasa | beliche |
+| dazusa | cômoda |
+| dazusu | criado-mudo |
+| dezesa | edredom |
+| dezosu | almofada |
+| dezosi | fronha |
+| dogise | persiana |
+| zerire | abajur |
+| zeriru | lanterna |
+| pefesi | pá de lixo |
 
 ## Casas públicas
 
@@ -4584,14 +4609,14 @@
 | dazi | estante |
 | ikoki | ikoki, o nome da língua, ler e escrever |
 | kuhohi | pronúncia |
-| visusi | grampeador |
+| vovasi | grampeador |
 | lafu | clipe de papel |
 | kinivi | digitalizar |
 | kisosi | carimbo |
 | kisosivi | carimbar |
 | sokivu | rabiscar, rabisco |
 | sisivi | sublinhar |
-| visusu | tachinha, percevejo de parede |
+| vovasu | tachinha, percevejo de parede |
 | kihe pa peva | giz de cera |
 | kiho pa prike | lápis de cor |
 | kihi pa zara | marca-texto |
@@ -5198,7 +5223,6 @@
 | afisusi | tábua |
 | uvenasi | lixa |
 | anivuvi | alisar, passar roupa |
-| anivusi | ferro de passar |
 | anixusa | bombacha |
 | arisuru | tatu |
 
@@ -5207,10 +5231,16 @@
 | Palavra | Português |
 |---|---|
 | vavi | ferramenta |
-| vava | machado |
+| vavo | machado |
 | vave | serra |
-| vavo | alicate |
+| vavire | alicate |
 | vavu | chave de fenda |
+| vavara | marreta |
+| vaveru | serrote |
+| vavira | formão |
+| vaviro | plaina |
+| vavure | chave inglesa |
+| vivuru | parafusadeira |
 
 ## Ferramentas de obra
 
@@ -5227,15 +5257,15 @@
 | vivi | máquina de obra |
 | vivo | betoneira |
 | vivu | furadeira |
-| vova | solda |
+| vovura | solda |
 | vovi | rosca |
 | vovu | encaixe |
 | vuva | prumo |
 | vuvi | esquadro |
 | vuvu | nível de bolha |
-| vovavi | soldar |
+| vovuravi | soldar |
 | vovuvi | encaixar |
-| vovabi | soldador |
+| vovurabi | soldador |
 | vovo | porca de parafuso |
 | vide pa beso | carrinho de mão |
 | vave pa vika | motosserra, serra elétrica |
@@ -7184,8 +7214,8 @@
 | voso | copo |
 | visa | máquina |
 | visi | objeto, peça |
-| vise | martelo |
-| visu | prego |
+| vava | martelo |
+| vova | prego |
 | vusa | faca |
 | vuse | colher |
 | vusi | garfo |
@@ -7213,7 +7243,7 @@
 | veso | chaleira |
 | izesabi | astronauta |
 | opesivi | arredondar |
-| visuvi | pregar |
+| vovavi | pregar |
 | vovevi | parafusar |
 | vusesa | concha |
 | vesiso | coador |
@@ -7235,7 +7265,7 @@
 | pilosi | funil |
 | vasesa | barril |
 | zere | tocha |
-| visi pa bavu | talher |
+| vusiki | talher |
 | visi pa asu | abridor |
 | voso pa prusa | taça de vinho, taça |
 | buhisu | canudo (de beber) |
@@ -7257,6 +7287,17 @@
 | vebi pa erusi | luva de forno |
 | diro pa xaka | mastro de bandeira |
 | lafo | elástico |
+| vasiki | recipiente |
+| vosiki | louça |
+| vovase | grampo de grampeador |
+| vosisa | caneca |
+| vosesi | prato fundo |
+| vosese | travessa |
+| vasisa | caixote |
+| vasoso | galão |
+| vesisu | panela de pressão |
+| lefisi | fita adesiva |
+| volu | porta-moedas |
 
 ## Operações
 
@@ -9009,7 +9050,7 @@
 | ponivi | empilhar |
 | kopivi | embrulhar |
 | pevivi | colar com cola |
-| visevi | martelar |
+| vavavi | martelar |
 | vavevi | serrar |
 
 ## Trajes e acessórios

@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español · [日本語](../../ja/docs/05-structure.md)*
 
-_Versión 0.055a_
+_Versión 0.056a_
 
 ## Visión general
 
@@ -20,9 +20,9 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Lo que aprieta y lo que completa | eCVCo, oCVCe | hambre y saciedad, dolor y alivio | 121 |
 | Contrario sin grado | oCiCo | abierto y cerrado | 66 |
 | Palíndromos | igual al revés | ideas sin contrario y sin grado | 52 |
-| Nombres | CVCV | cosas, personas, lugares | 3423 |
-| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 1247 |
-| Compuestos | dos palabras o más | series, como meses y árboles | 554 |
+| Nombres | CVCV | cosas, personas, lugares | 3432 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 1280 |
+| Compuestos | dos palabras o más | series, como meses y árboles | 553 |
 
 ## Cómo se arma una palabra de dos sílabas
 

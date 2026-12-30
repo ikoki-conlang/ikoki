@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.055a_
+_Version 0.056a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -101,6 +101,8 @@ Place and rhythm.
 | **I** | *diga* bolt |  | *digi* padlock |  | *digu* latch |
 | **O** | *doga* stained glass |  | *dogi* curtain |  | *dogu* skylight |
 
+**Longer words:** *dogise* window blind, blinds.
+
 ## D-V: Roads
 
 Place and making.
@@ -138,7 +140,7 @@ Place and form.
 | **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
 | **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
 
-**Longer words:** *dasari* tortoise, *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disisi* piece of furniture, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony.
+**Longer words:** *dasari* tortoise, *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disisi* piece of furniture, *dosasa* bunk bed, *dosesu* armchair, *dosisa* tablecloth, *dosise* placemat, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -220,6 +222,8 @@ Place and height.
 | **A** | *daza* cupboard, cabinet, closet | *daze* wardrobe | *dazi* bookshelf | *dazo* shelf | *dazu* drawer |
 | **E** | *deza* mattress | *deze* blanket | *dezi* bed sheet | *dezo* pillow | *dezu* cradle, crib |
 | **I** |  |  | *dizi* destiny of the soul |  |  |
+
+**Longer words:** *dazusa* chest of drawers, dresser, *dazusu* nightstand, bedside table, *dezesa* duvet, comforter, *dezosi* pillowcase, *dezosu* cushion.
 
 ## Opposites with D
 

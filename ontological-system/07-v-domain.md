@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.055a_
+_Version 0.056a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** | *voka* antenna | *voke* radio | *voki* television | *voko* camera | *voku* microphone |
 | **U** | *vuka* printer | *vuke* monitor | *vuki* peripheral | *vuko* speaker | *vuku* headphones |
 
-**Longer words:** *vakusi* smoothie, *vikari* eel, *vikasu* fuse, *vikesi* charger, *vikobi* electrician, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
+**Longer words:** *vakusi* smoothie, *vakuso* juicer, *vikari* eel, *vikasu* fuse, *vikesi* charger, *vikobi* electrician, *vikusi* electrical plug, *vokisu* remote control, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
 
 ## V-B: Garments
 
@@ -123,13 +123,13 @@ Making and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vava* ax | *vave* saw | *vavi* tool | *vavo* pliers | *vavu* screwdriver |
+| **A** | *vava* hammer | *vave* saw | *vavi* tool | *vavo* ax | *vavu* screwdriver |
 | **E** | *veva* pickaxe | *veve* hoe | *vevi* shovel | *vevo* trowel | *vevu* spatula |
 | **I** | *viva* crane | *vive* excavator | *vivi* construction machine | *vivo* concrete mixer | *vivu* drill |
-| **O** | *vova* weld | *vove* screw | *vovi* thread | *vovo* nut | *vovu* fitting |
-| **U** | *vuva* plumb line |  | *vuvi* square |  | *vuvu* spirit level |
+| **O** | *vova* nail (metal) | *vove* screw | *vovi* thread (of a screw) | *vovo* nut (hardware) | *vovu* fitting, joint |
+| **U** | *vuva* plumb line |  | *vuvi* square (tool) |  | *vuvu* spirit level |
 
-**Longer words:** *vavevi* to saw, *vavidi* shed, *vavidu* toolbox, *vovabi* welder, *vovavi* to weld, *vovevi* to screw, *vovuvi* to fit together.
+**Longer words:** *vavara* sledgehammer, *vavari* woodpecker, *vavavi* to hammer, *vaveru* handsaw, *vavevi* to saw, *vavidi* shed, *vavidu* toolbox, *vavira* chisel, *vavire* pliers, *vaviro* hand plane, *vavure* wrench, spanner, *vivuru* electric screwdriver, power screwdriver, *vovari* hedgehog, *vovaru* sea urchin, *vovase* staple, *vovasi* stapler, *vovasu* thumbtack, *vovavi* to nail, *vovevi* to screw, *vovura* weld, *vovurabi* welder, *vovuravi* to weld, *vovuvi* to fit together.
 
 ## V-R: Farming, fighting and danger
 
@@ -151,13 +151,13 @@ Making and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vasa* chest | *vase* bucket | *vasi* box | *vaso* bottle | *vasu* can |
+| **A** | *vasa* chest, trunk | *vase* bucket | *vasi* box | *vaso* bottle | *vasu* can, pot |
 | **E** | *vesa* cauldron | *vese* frying pan | *vesi* pan | *veso* kettle | *vesu* teapot |
-| **I** | *visa* machine | *vise* hammer | *visi* object | *viso* key | *visu* nail |
-| **O** | *vosa* bowl | *vose* plate | *vosi* cup | *voso* glass | *vosu* saucer |
-| **U** | *vusa* knife | *vuse* spoon | *vusi* fork |  | *vusu* toothpick |
+| **I** | *visa* machine |  | *visi* object, piece | *viso* key |  |
+| **O** | *vosa* bowl | *vose* plate, dish | *vosi* cup | *voso* glass | *vosu* saucer |
+| **U** | *vusa* knife | *vuse* spoon | *vusi* fork | *vuso* chopsticks | *vusu* toothpick |
 
-**Longer words:** *vasesa* barrel, *vasosi* cork, *vasusi* lid, *vesisa* colander, *vesise* sieve, *vesisi* kitchen utensil, *vesiso* strainer, *visadi* engine room, *viseri* woodpecker, *visevi* to hammer, *visosi* key ring, *visovi* to lock, *visuri* hedgehog, *visuru* sea urchin, *visusi* stapler, *visusu* thumbtack, *visuvi* to nail, *vosesa* dishwasher, *vosiri* tulip, *vososa* pitcher, jug, *vusasi* blade, *vusasu* pocketknife, *vusesa* ladle.
+**Longer words:** *vasesa* barrel, *vasiki* container, *vasisa* crate, *vasosi* cork, *vasoso* jerry can, water jug, *vasusi* lid, *vesisa* colander, *vesise* sieve, *vesisi* kitchen utensil, *vesiso* strainer, *vesisu* pressure cooker, *visadi* engine room, *visosi* key ring, *visovi* to lock, *vosesa* dishwasher, *vosese* platter, serving dish, *vosesi* soup plate, *vosiki* tableware, crockery, *vosiri* tulip, *vosisa* mug, *vososa* pitcher, jug, *vusasi* blade, *vusasu* pocketknife, *vusesa* ladle, *vusiki* cutlery.
 
 ## V-F: Job roles
 
@@ -216,10 +216,10 @@ Making and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vala* luggage | *vale* purse | *vali* package | *valo* shopping bag | *valu* wallet |
-| **E** | *vela* rope | *vele* string | *veli* thread | *velo* sewing thread | *velu* lint |
+| **A** | *vala* luggage | *vale* purse, bag | *vali* package, parcel | *valo* shopping bag | *valu* wallet |
+| **E** | *vela* rope | *vele* string, twine | *veli* thread, wire | *velo* sewing thread | *velu* lint |
 | **I** | *vila* necklace | *vile* bracelet | *vili* jewel | *vilo* ring | *vilu* earring |
-| **O** | *vola* suitcase | *vole* backpack | *voli* sack | *volo* case |  |
+| **O** | *vola* suitcase | *vole* backpack | *voli* sack | *volo* case, pouch | *volu* coin purse |
 | **U** | *vula* sewing machine | *vule* scissors | *vuli* needle | *vulo* thimble |  |
 
 **Longer words:** *valari* mule, *valeri* pelican, *velava* to lasso, *velivi* to sew, *vilasu* pendant, *vilibi* jeweler, *viliri* pomegranate, *volavi* to pack a suitcase, to pack.

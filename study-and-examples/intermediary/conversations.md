@@ -117,7 +117,7 @@
 | Ikoki | English |
 |---|---|
 | Visi pa asu gi ki? | Where is the opener? |
-| Di gi pi dazu, po visi pa bavu. | It is in the drawer, with the cutlery. |
+| Di gi pi dazu, po vusiki. | It is in the drawer, with the cutlery. |
 | Te avu prasasu po pranu. | I am going to make pancakes with peach. |
 | Vasusi pa da vaso hu asu. | The lid of this bottle does not open. |
 | Uku pronosi la profosi iri pi vaka? | Is there mustard and mayonnaise in the fridge? |
@@ -204,7 +204,7 @@
 
 | Ikoki | English |
 |---|---|
-| Visusi gi ki? | Where is the stapler? |
+| Vovasi gi ki? | Where is the stapler? |
 | Di gi zes dosi pa iko pa be. | It is on your desk. |
 | Emu kohisi la lafu. | I need an envelope and a paper clip. |
 | Kre eribo pa basa. | I have a headache. |
@@ -256,10 +256,10 @@
 
 | Ikoki | English |
 |---|---|
-| Emu vise la uvenasi. | I need a hammer and sandpaper. |
+| Emu vava la uvenasi. | I need a hammer and sandpaper. |
 | Ve uno, vavevi afisusi. | First, saw the board. |
 | Ve ave, dasu gi ulipa. | Careful, the floor is slippery. |
-| Kro aliyusi, emo. | Use the mop, please. |
+| Kro pofe, emo. | Use the mop, please. |
 | Pevi ite gi apilu. | The glue is still sticky. |
 | Uku da seda gi apinu lu unipa? | Is this wall solid or hollow? |
 
@@ -279,7 +279,7 @@
 | Ikoki | English |
 |---|---|
 | Prido pridovi, la preda predavi. | The cat meows and the cow moos. |
-| Viseri avu yudo pi dire. | The woodpecker makes a hole in the tree. |
+| Vavari avu yudo pi dire. | The woodpecker makes a hole in the tree. |
 | Dasuru birivi zos pedi. | The mole lives under the ground. |
 | Prifo pa prifori gi usina. | The quail egg is small. |
 | Pi tinu, prego to pregovi. | At night, a wolf howled. |

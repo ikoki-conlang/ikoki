@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,609語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,650語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -1595,15 +1595,15 @@
 | vivi | 建設機械 |
 | vivo | コンクリートミキサー |
 | vivu | ドリル |
-| vova | 溶接 |
+| vovura | 溶接 |
 | vovi | ねじ山 |
 | vovu | 継ぎ手、はめ込み |
 | vuva | 下げ振り |
 | vuvi | 直角定規 |
 | vuvu | 水準器 |
-| vovavi | 溶接する |
+| vovuravi | 溶接する |
 | vovuvi | はめ込む |
-| vovabi | 溶接工 |
+| vovurabi | 溶接工 |
 | vovo | ナット |
 | vide pa beso | 手押し車 |
 | vave pa vika | チェーンソー |
@@ -1821,6 +1821,11 @@
 | sekesa | プロジェクター |
 | vukusu | ワイヤレスイヤホン |
 | vuka pa visi | 3Dプリンター |
+| pafa | 洗濯機 |
+| pafe | 乾燥機 |
+| vakuso | ジューサー |
+| vikusi | 差し込みプラグ |
+| vokisu | リモコン |
 
 ## デジタルの世界
 
@@ -3265,7 +3270,7 @@
 | desu | 地下室 |
 | dasu | 床、地面 |
 | dusu | 段（階段の） |
-| zeri | ランプ、電球、懐中電灯 |
+| zeri | ランプ、電球 |
 | zera | シャンデリア |
 | zero | ろうそく |
 | iredi | 寝室（共同の）、寮 |
@@ -3295,6 +3300,7 @@
 | dezo | 枕 |
 | visadi | 機関室 |
 | pefe | ほうき |
+| pafo | アイロン |
 | dasuvi | ほうきで掃く |
 | dega | 門 |
 | duside | 戸口、敷居 |
@@ -3326,13 +3332,32 @@
 | dosesu | ひじ掛け椅子 |
 | kopi pa domu | トイレットペーパー |
 | dosi pa iko | 書き物机、勉強机 |
-| aliyusi | モップ |
+| pofe | モップ |
 | pefi | 水切りワイパー |
 | adisusi | 消毒剤 |
 | sifasi | 漂白剤 |
 | irbivasu | ねずみ捕り |
 | prilesi pa vibi | 洗濯かご |
 | sepu pa priti | 殺虫剤 |
+| pefiki | 掃除用品 |
+| pafi | 粉せっけん |
+| pafu | 柔軟剤 |
+| pofa | 雑巾 |
+| pofi | クリーニングクロス |
+| pofo | ふきん |
+| pofu | はたき |
+| dosisa | テーブルクロス |
+| dosise | ランチョンマット |
+| dosasa | 二段ベッド |
+| dazusa | 整理だんす |
+| dazusu | ナイトテーブル |
+| dezesa | 掛け布団 |
+| dezosu | クッション |
+| dezosi | 枕カバー |
+| dogise | ブラインド |
+| zerire | 電気スタンド |
+| zeriru | 懐中電灯 |
+| pefesi | ちりとり |
 
 ## 住まい
 
@@ -4669,8 +4694,8 @@
 | voso | コップ |
 | visa | 機械 |
 | visi | 物、部品 |
-| vise | 金づち |
-| visu | くぎ |
+| vava | 金づち |
+| vova | くぎ |
 | vusa | ナイフ |
 | vuse | スプーン |
 | vusi | フォーク |
@@ -4698,7 +4723,7 @@
 | veso | やかん |
 | izesabi | 宇宙飛行士 |
 | opesivi | 丸くする、四捨五入する |
-| visuvi | くぎを打つ |
+| vovavi | くぎを打つ |
 | vovevi | ねじで締める |
 | vusesa | お玉、ひしゃく |
 | vesiso | こし器 |
@@ -4720,7 +4745,7 @@
 | pilosi | じょうご |
 | vasesa | 樽 |
 | zere | 松明、たいまつ |
-| visi pa bavu | カトラリー、食器 |
+| vusiki | カトラリー |
 | visi pa asu | 栓抜き、缶切り |
 | voso pa prusa | ワイングラス |
 | buhisu | ストロー |
@@ -4742,6 +4767,17 @@
 | vebi pa erusi | 鍋つかみ |
 | diro pa xaka | 旗ざお |
 | lafo | 輪ゴム |
+| vasiki | 入れ物 |
+| vosiki | 食器 |
+| vovase | ホチキスの針 |
+| vosisa | マグカップ |
+| vosesi | 深皿 |
+| vosese | 大皿 |
+| vasisa | 木箱 |
+| vasoso | ポリタンク |
+| vesisu | 圧力鍋 |
+| lefisi | 粘着テープ |
+| volu | 小銭入れ |
 
 ## 役職と領地
 
@@ -8070,7 +8106,6 @@
 | afisusi | 板 |
 | uvenasi | 紙やすり |
 | anivuvi | なめらかにする、アイロンをかける |
-| anivusi | アイロン |
 | anixusa | ボンバーシャ（ガウチョのズボン） |
 | arisuru | アルマジロ |
 
@@ -8833,10 +8868,16 @@
 | 単語 | 日本語 |
 |---|---|
 | vavi | 道具 |
-| vava | おの |
+| vavo | 斧、おの |
 | vave | のこぎり |
-| vavo | ペンチ |
+| vavire | ペンチ |
 | vavu | ドライバー（工具） |
+| vavara | 大ハンマー |
+| vaveru | 手のこぎり |
+| vavira | ノミ（大工道具） |
+| vaviro | かんな |
+| vavure | レンチ、スパナ |
+| vivuru | 電動ドライバー |
 
 ## 大会の段階
 
@@ -9265,7 +9306,7 @@
 | diraru | コヨーテ |
 | vexari | アライグマ |
 | preguru | イタチ、フェレット |
-| visuri | ハリネズミ |
+| vovari | ハリネズミ |
 | pruta | ビーバー |
 | dureru | カワウソ |
 | prepera | 水牛、バッファロー |
@@ -9284,7 +9325,7 @@
 | bezeri | エイ |
 | zasiri | タツノオトシゴ |
 | payeru | ムール貝 |
-| visuru | ウニ |
+| vovaru | ウニ |
 | bisari | ラマ |
 | prigira | ヘラジカ |
 | prigiru | レイヨウ |
@@ -9295,7 +9336,7 @@
 | dasuru | モグラ |
 | basora | バク |
 | prugira | セイウチ |
-| viseri | キツツキ |
+| vavari | キツツキ |
 | basuseri | オオハシ |
 | sufari | フラミンゴ |
 | boseri | サギ |
@@ -9351,7 +9392,7 @@
 | ponivi | 積み重ねる |
 | kopivi | 包む |
 | pevivi | のりで貼る |
-| visevi | 金づちで打つ |
+| vavavi | 金づちで打つ |
 | vavevi | のこぎりで切る |
 
 ## 書くことと勉強
@@ -9413,14 +9454,14 @@
 | dazi | 本棚 |
 | ikoki | ikoki（この言語の名前）、読み書きする |
 | kuhohi | 発音 |
-| visusi | ホッチキス |
+| vovasi | ホッチキス |
 | lafu | クリップ |
 | kinivi | スキャンする |
 | kisosi | はんこ、スタンプ |
 | kisosivi | はんこを押す |
 | sokivu | 落書きする、落書き |
 | sisivi | 下線を引く |
-| visusu | 画びょう |
+| vovasu | 画びょう |
 | kihe pa peva | クレヨン |
 | kiho pa prike | 色鉛筆 |
 | kihi pa zara | 蛍光ペン |

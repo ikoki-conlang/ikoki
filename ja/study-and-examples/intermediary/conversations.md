@@ -117,7 +117,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Visi pa asu gi ki? | 栓抜きはどこですか？ |
-| Di gi pi dazu, po visi pa bavu. | 引き出しの中に、カトラリーといっしょにあります。 |
+| Di gi pi dazu, po vusiki. | 引き出しの中に、カトラリーといっしょにあります。 |
 | Te avu prasasu po pranu. | 桃のパンケーキを作ります。 |
 | Vasusi pa da vaso hu asu. | このびんのふたが開きません。 |
 | Uku pronosi la profosi iri pi vaka? | 冷蔵庫にマスタードとマヨネーズはありますか？ |
@@ -204,7 +204,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Visusi gi ki? | ホッチキスはどこですか？ |
+| Vovasi gi ki? | ホッチキスはどこですか？ |
 | Di gi zes dosi pa iko pa be. | あなたの机の上にあります。 |
 | Emu kohisi la lafu. | 封筒とクリップが必要です。 |
 | Kre eribo pa basa. | 頭痛がします。 |
@@ -256,10 +256,10 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Emu vise la uvenasi. | 金づちと紙やすりが必要です。 |
+| Emu vava la uvenasi. | 金づちと紙やすりが必要です。 |
 | Ve uno, vavevi afisusi. | まず、板をのこぎりで切ってください。 |
 | Ve ave, dasu gi ulipa. | 気をつけて、床が滑りやすいです。 |
-| Kro aliyusi, emo. | モップを使ってください。 |
+| Kro pofe, emo. | モップを使ってください。 |
 | Pevi ite gi apilu. | のりがまだべたべたしています。 |
 | Uku da seda gi apinu lu unipa? | この壁は中が詰まっていますか、空洞ですか？ |
 
@@ -279,7 +279,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Prido pridovi, la preda predavi. | 猫はニャーと鳴き、牛はモーと鳴きます。 |
-| Viseri avu yudo pi dire. | キツツキが木に穴をあけます。 |
+| Vavari avu yudo pi dire. | キツツキが木に穴をあけます。 |
 | Dasuru birivi zos pedi. | モグラは土の下に住んでいます。 |
 | Prifo pa prifori gi usina. | ウズラの卵は小さいです。 |
 | Pi tinu, prego to pregovi. | 夜、おおかみが遠ぼえしました。 |

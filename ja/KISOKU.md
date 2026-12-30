@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.055a。パブリックドメイン（CC0）。
+バージョン0.056a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -431,7 +431,7 @@
 - *papi* 物質は総称です。
 - **P-B**、木と繊維、物質＋人。生き物から来たもの。A：*paba* 丸太、*pabe* 梁、*pabi* 木材、*pabo* 棒、*pabu* 小枝。E：*peba* 羊毛、*pebe* 綿、*pebi* 繊維、*pebu* 絹。
 - **P-D**、石と土、物質＋場所。地面。A：*pada* 山、*pade* 大岩、*padi* 石、*pado* 砂利、*padu* 砂。E：*peda* 土くれ、*pede* 粘土、*pedi* 土、*pedo* 泥、*pedu* ぬかるみ。
-- **P-F**、ぬらす・乾かす、物質＋比較。I は、いちばんぬれたものからいちばん乾いたものへ。E、掃除道具：*pefa* 掃除機、*pefe* ほうき、*pefi* 水切りワイパー、*pefo* スポンジ、*pefu* 洗剤。I：*pifa* ずぶぬれにする、*pife* ぬらす、*pifi* 湿らせる、*pifo* 乾かす、*pifu* からからに乾かす。
+- **P-F**、掃除と洗濯、物質＋比較。A 服の手入れ、E 家をきれいにするもの、I いちばんぬれたものからいちばん乾いたものへ、O ふくもの。A：*pafa* 洗濯機、*pafe* 乾燥機、*pafi* 粉せっけん、*pafo* アイロン、*pafu* 柔軟剤。E：*pefa* 掃除機、*pefe* ほうき、*pefi* 水切りワイパー、*pefo* スポンジ、*pefu* 洗剤。I：*pifa* ずぶぬれにする、*pife* ぬらす、*pifi* 湿らせる、*pifo* 乾かす、*pifu* からからに乾かす。O：*pofa* 雑巾、*pofe* モップ、*pofi* クリーニングクロス、*pofo* ふきん、*pofu* はたき。
 - **P-G**、火、物質＋リズム。U：*puga* たき火、*puge* 炎、*pugi* 火、*pugo* 炭火、*pugu* 火花。
 - **P-L**、水・油・氷、物質＋つながり。流れるもの。A：*pala* 氷河、*pale* 氷山、*pali* 氷、*palo* ひょう、*palu* 雪のひとひら。E：*pela* 石油、*pele* ディーゼル油、*peli* 油、*pelo* 灯油、*pelu* ガソリン。I：*pila* 噴き出し、*pile* 噴流、*pili* 水、*pilo* しずく、*pilu* しぶき。
 - **P-M**、柔らかい物質、物質＋気持ち。さわるとへこむもの。E：*pema* プラスチック、*peme* ゴム、*pemi* 工作用粘土、*pemo* ジェル、*pemu* 泡。
@@ -558,16 +558,15 @@
 - **V-G**、軍隊、作ること＋リズム。行進。A：*vaga* 爆弾、*vage* 大砲、*vagi* 兵器、*vago* ピストル、*vagu* 弾薬。E：*vega* 爆発、*vege* 銃撃、*vegi* 一撃、*vego* パンチ、*vegu* 押すこと。I：*viga* 陸軍、*vige* 部隊、*vigi* 軍人、*vigo* 巡回、*vigu* 新兵。O：*voga* 大佐、*voge* 少佐、*vogi* 階級（軍の）、*vogo* 中尉、*vogu* 軍曹。
 - **V-H**、上着・下着・水着、作ること＋話すこと。A 頭、E 胸、I 胴、O 腰、U 水の中で着るもの。A：*vaha* ニット帽、*vahe* フード、*vaho* ハンカチ、*vahu* ベール。E：*veha* ブラウス、*vehe* Tシャツ、*veho* タンクトップ。I：*viha* ポンチョ、*vihe* ジャケット、*vihi* 防寒着、*viho* スウェット、*vihu* ショール。O：*voha* ブラジャー、*voho* 男性用下着、*vohu* ショーツ（女性用下着）。U：*vuha* ワンピース水着、*vuhe* ビキニ、*vuhi* 水着、*vuhu* 水泳パンツ。
 - **V-K**、電気製品、作ること＋知識。A：*vaka* 冷蔵庫、*vake* コンロ、*vaki* 家電、*vako* 電子レンジ、*vaku* ミキサー。E：*veka* 暖房器具、*veki* 扇風機、*veku* エアコン。I：*vika* 電気、*vike* 電池、*viki* 機器、*viko* 電気コード、*viku* コンセント。O：*voka* アンテナ、*voke* ラジオ、*voki* テレビ、*voko* カメラ、*voku* マイク。U：*vuka* プリンター、*vuke* モニター、*vuki* 周辺機器、*vuko* スピーカー、*vuku* ヘッドホン。
-- **V-L**、糸・宝石・かばん、作ること＋つながり。結ぶもの、飾るもの、運ぶもの。A：*vala* 荷物（旅行の）、*vale* かばん、*vali* 包み、*valo* 買い物袋、*valu* 財布。E：*vela* ロープ、*vele* ひも、*veli* 糸、*velo* 縫い糸、*velu* 糸くず。I：*vila* 首飾り、*vile* 腕輪、*vili* 宝石、*vilo* 指輪、*vilu* イヤリング。O：*vola* スーツケース、*vole* リュックサック、*voli* 袋、*volo* ケース。U、縫い物の道具：*vula* ミシン、*vule* はさみ、*vuli* 針、*vulo* 指ぬき。
+- **V-L**、糸・宝石・かばん、作ること＋つながり。結ぶもの、飾るもの、運ぶもの。A：*vala* 荷物（旅行の）、*vale* かばん、*vali* 包み、*valo* 買い物袋、*valu* 財布。E：*vela* ロープ、*vele* ひも、*veli* 糸、*velo* 縫い糸、*velu* 糸くず。I：*vila* 首飾り、*vile* 腕輪、*vili* 宝石、*vilo* 指輪、*vilu* イヤリング。O：*vola* スーツケース、*vole* リュックサック、*voli* 袋、*volo* ケース、*volu* 小銭入れ。U、縫い物の道具：*vula* ミシン、*vule* はさみ、*vuli* 針、*vulo* 指ぬき。
 - **V-M**、仕事、作ること＋気持ち。A 会社、E 働く人、I 仕事、O 組織する人、U 技術。A：*vama* 産業、*vame* 本社、*vami* 会社、*vamo* 支社、*vamu* フランチャイズ。E：*vema* 上司、*veme* 親方、*vemi* 働く人、*vemo* 手伝い、*vemu* 見習い。I：*vima* 作品、*vime* 企画、*vimi* 仕事、*vimo* サービス、*vimu* 作業。O：*voma* 取締役会、*vome* 経営、*vomi* チーム、*vomo* 一団。U：*vuma* 熟練、*vume* 経験、*vumi* 職業、*vumo* 練習、*vumu* 習い始め。
 - **V-N**、裁縫と布、作ること＋量。A：*vana* 刺しゅう、*vane* レース（布）、*vani* 縫い目、*vano* 継ぎ当て、*vanu* 破れ。E：*vena* ファスナー、*vene* バックル、*veni* 留め具、*veno* ボタン（服の）、*venu* ピン。I：*vina* ジーンズ、*vine* ビロード、*vini* 布、*vino* リネン（麻）、*vinu* ニット生地。O：*vona* 襟ぐり、*voni* 型紙、*vono* ポケット、*vonu* すそ。U：*vuna* 色鮮やかな、*vune* チェック柄、*vuni* 模様、*vuno* しま模様、*vunu* 水玉模様。
 - **V-P**、職業、作ること＋物質。ほかの人のために何かをする人。A：*vapa* 将軍、*vape* 大尉、*vapi* 警察官、*vapo* 兵士、*vapu* 警備員。E：*vepa* 外科医、*vepe* 心理士、*vepi* 看護師、*vepo* 薬剤師、*vepu* ベビーシッター。I：*vipa* 技術者、*vipe* 弁護士、*vipi* 社員、*vipo* 会計士、*vipu* 秘書。O：*vopa* 建築家、*vope* れんが職人、*vopi* 大工、*vopo* 整備士、*vopu* 塗装工。U：*vupa* 農家、*vupe* 漁師、*vupi* 羊飼い、*vupo* 猟師、*vupu* 清掃員。
 - **V-R**、栽培・戦い・危険、作ること＋命。A 土を耕すもの、O 戦い、U 危険。A：*vara* すき（農具）、*vare* かま（農具）、*varo* くま手、*varu* じょうろ。O：*vora* 戦闘、*vore* 攻撃（戦いの）、*vori* 戦い、*voro* 退却、*voru* 逃走。U：*vura* 破壊、*vure* 損害、*vuri* 危険、*vuro* 驚き、*vuru* 警報。
 - **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*vera* 弓と *vira* 弓使い、*vere* やりと *vire* やり使い、*veri* 武器（戦いの）と *viri* 戦士、*vero* 剣と *viro* 侍、*veru* 短剣と *viru* 忍者。
-- **V-S**、用具、作ること＋形。A：*vasa* トランク、*vase* バケツ、*vasi* 箱、*vaso* 瓶、*vasu* 缶。E：*vesa* 大釜、*vese* フライパン、*vesi* 鍋、*veso* やかん、*vesu* ティーポット。I：*visa* 機械、*vise* 金づち、*visi* 物、*viso* 鍵、*visu* くぎ。O：*vosa* どんぶり、*vose* 皿、*vosi* カップ、*voso* コップ、*vosu* 受け皿。U：*vusa* ナイフ、*vuse* スプーン、*vusi* フォーク、*vusu* つまようじ。
-- V-S には *vuso* 箸もあります。*vusa* ナイフ、*vuse* スプーン、*vusi* フォークの仲間です。
+- **V-S**、用具、作ること＋形。A 入れておくもの、E 火にかけるもの、I 物、O 食器、U ナイフやフォーク。A：*vasa* トランク、*vase* バケツ、*vasi* 箱、*vaso* 瓶、*vasu* 缶。E：*vesa* 大釜、*vese* フライパン、*vesi* 鍋、*veso* やかん、*vesu* ティーポット。I：*visa* 機械、*visi* 物、*viso* 鍵。O：*vosa* どんぶり、*vose* 皿、*vosi* カップ、*voso* コップ、*vosu* 受け皿。U：*vusa* ナイフ、*vuse* スプーン、*vusi* フォーク、*vuso* 箸、*vusu* つまようじ。
 - **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vate* フロントガラス、*vati* 車体、*vatu* トランク（車の）。E：*veta* ヘッドライト、*vete* ウインカー、*veti* ダッシュボード、*veto* ハンドル、*vetu* クラクション。I：*vita* アクセル、*vite* ギア（車の）、*viti* 変速機、*vito* クラッチ、*vitu* ブレーキ。O：*vota* ピストン、*vote* コンロッド、*voti* エンジン、*voto* シリンダー、*votu* クランクシャフト。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
-- **V-V**、道具、作ること＋作ること。A：*vava* おの、*vave* のこぎり、*vavi* 道具、*vavo* ペンチ、*vavu* ドライバー（工具）。E：*veva* つるはし、*veve* くわ、*vevi* シャベル、*vevo* こて、*vevu* へら。I：*viva* クレーン、*vive* ショベルカー、*vivi* 建設機械、*vivo* コンクリートミキサー、*vivu* ドリル。O：*vova* 溶接、*vove* ねじ、*vovi* ねじ山、*vovo* ナット、*vovu* 継ぎ手。U：*vuva* 下げ振り、*vuvi* 直角定規、*vuvu* 水準器。
+- **V-V**、道具、作ること＋作ること。A 手で使う道具、E 掘る道具とならす道具、I 工事の機械、O とめるもの、U 測る道具。A：*vava* 金づち、*vave* のこぎり、*vavi* 道具、*vavo* 斧、*vavu* ドライバー（工具）。E：*veva* つるはし、*veve* くわ、*vevi* シャベル、*vevo* こて、*vevu* へら。I：*viva* クレーン、*vive* ショベルカー、*vivi* 建設機械、*vivo* コンクリートミキサー、*vivu* ドリル。O：*vova* くぎ、*vove* ねじ、*vovi* ねじ山、*vovo* ナット、*vovu* 継ぎ手。U：*vuva* 下げ振り、*vuvi* 直角定規、*vuvu* 水準器。
 - **V-X**、衣装と織物、作ること＋左右。A：*vaxa* 制服、*vaxe* 衣装、*vaxi* 装い、*vaxo* パジャマ、*vaxu* ぼろ布。E：*vexa* 仮面、*vexe* 眼鏡、*vexi* 小物、*vexo* ネクタイ。I：*vixa* 物干し、*vixe* ハンガー、*vixi* 切り口。O、手で開くもの：*voxa* 傘、*voxu* 扇子。U：*vuxa* 織機、*vuxe* 編み物、*vuxi* 織物、*vuxo* かぎ針編み。
 - **V-Y**、医療機器、作ること＋奥行き。A：*vaya* メス（手術の）、*vaye* 注射器、*vayi* 医療器具、*vayo* カテーテル、*vayu* 体温計。E：*veya* 担架、*veye* 車いす、*veyo* 松葉づえ、*veyu* つえ。I、見る道具と身だしなみの道具：*viya* 望遠鏡、*viye* 双眼鏡、*viyi* 顕微鏡、*viyu* レンズ。O：*voya* ドライヤー、*voye* かみそり、*voyi* ピンセット。
 - **V-Z**、特別な乗り物、作ること＋高さ。A：*vaza* 宇宙船、*vaze* ヘリコプター、*vazi* 航空機、*vazo* パラシュート。E：*veza* 救急車、*veze* パトカー、*vezi* タクシー、*vezo* トラクター、*vezu* トレーラー。
@@ -771,7 +770,7 @@
 - *doda* と *dodu* は工事の両はしで、建てることとこわすことです。工事現場の *dodi* が真ん中です。
 - *vuva* から *vuvu* へ：下げ振りは立つものを、水準器は横になったものを、直角定規 *vuvi* はその間の角を測ります。
 - *xuva* ばねと *xuvu* 緩衝装置は反対の働きです。一方は衝撃を返し、もう一方は消します。
-- 「する人」は、物＋*bi*：*vikobi* 電気工事士、*vovabi* 溶接工。配管工は *pilibi*、水の人です。
+- 「する人」は、物＋*bi*：*vikobi* 電気工事士、*vovurabi* 溶接工。配管工は *pilibi*、水の人です。
 - 「回る」は *ope*、「別のものになる」は *ga* です。
 - *voti* エンジンは家族の中心で、まわりに *vota* ピストン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフトがあります。
 - *vove* ねじは溶接とねじ山の間にあります。*dido* 管、*dide* 雨どい、*dida* 貯水タンク、*dado* 柱、*xovu* 歯車。

@@ -4,6 +4,15 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.056a (dezembro de 2026)
+
+A casa e os objetos dela estão em ordem.
+
+- **Fileiras de um tipo só cada uma:** ferramentas de mão (*vava* martelo, *vave* serra, *vavi* ferramenta, *vavo* machado, *vavu* chave de fenda), o que prende (*vova* prego, *vove* parafuso), o cuidado da roupa (*pafa* máquina de lavar, *pafe* secadora, *pafo* ferro de passar) e os panos (*pofa* pano de chão, *pofo* pano de prato).
+- **As menos comuns ganharam uma sílaba:** *vavara* marreta, *vavire* alicate, *vavure* chave inglesa, *dezosu* almofada, *zeriru* lanterna, *vesisu* panela de pressão.
+- **Mais quatro mães com *-ki*:** *vasiki* recipiente, *vosiki* louça, *vusiki* talher e *pefiki* material de limpeza.
+- **41 palavras novas** para a casa.
+
 ## 0.055a (dezembro de 2026)
 
 Plantas e comida também estão em ordem.

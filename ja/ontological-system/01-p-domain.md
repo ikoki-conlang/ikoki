@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.055a_
+_バージョン0.056a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -119,14 +119,18 @@ _バージョン0.055a_
 
 **もっと長い単語：** *pasidi* 鉱山、*pasisi* 合金、*pasivi* 採掘する、*pasose* 真ちゅう、*pasosi* 青銅、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛。
 
-## P-F：ぬらす・乾かす
+## P-F：掃除と洗濯
 
 物質と比較。
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *pafa* 洗濯機 | *pafe* 乾燥機 | *pafi* 粉せっけん | *pafo* アイロン | *pafu* 柔軟剤 |
 | **E** | *pefa* 掃除機 | *pefe* ほうき | *pefi* 水切りワイパー | *pefo* スポンジ | *pefu* 洗剤 |
 | **I** | *pifa* ずぶぬれにする | *pife* ぬらす | *pifi* 湿らせる | *pifo* 乾かす | *pifu* からからに乾かす |
+| **O** | *pofa* 雑巾 | *pofe* モップ | *pofi* クリーニングクロス | *pofo* ふきん | *pofu* はたき |
+
+**もっと長い単語：** *pefesi* ちりとり、*pefiki* 掃除用品。
 
 
 

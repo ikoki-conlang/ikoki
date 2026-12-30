@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.056a (December 2026)
+
+The house and its objects are in order.
+
+- **Rows with a single kind each:** hand tools (*vava* hammer, *vave* saw, *vavi* tool, *vavo* ax, *vavu* screwdriver), what holds things together (*vova* nail, *vove* screw), care of clothes (*pafa* washing machine, *pafe* clothes dryer, *pafo* iron) and cloths (*pofa* floor cloth, *pofo* dish towel).
+- **The less common ones gained a syllable:** *vavara* sledgehammer, *vavire* pliers, *vavure* wrench, *dezosu* cushion, *zeriru* flashlight, *vesisu* pressure cooker.
+- **Four more mothers with *-ki*:** *vasiki* container, *vosiki* tableware, *vusiki* cutlery and *pefiki* cleaning supplies.
+- **41 new words** for the home.
+
 ## 0.055a (December 2026)
 
 Plants and food are in order too.

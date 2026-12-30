@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.055a_
+_Versão 0.056a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Fazer e conhecimento.
 | **O** | *voka* antena | *voke* rádio | *voki* televisão | *voko* câmera | *voku* microfone |
 | **U** | *vuka* impressora | *vuke* monitor | *vuki* periférico | *vuko* caixa de som | *vuku* fone de ouvido |
 
-**Palavras maiores:** *vakusi* vitamina batida, *vikari* enguia, *vikasu* fusível, *vikesi* carregador, *vikobi* eletricista, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* fone sem fio.
+**Palavras maiores:** *vakusi* vitamina batida, *vakuso* espremedor, *vikari* enguia, *vikasu* fusível, *vikesi* carregador, *vikobi* eletricista, *vikusi* plugue, *vokisu* controle remoto, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* fone sem fio.
 
 ## V-B: Roupas
 
@@ -123,13 +123,13 @@ Fazer e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vava* machado | *vave* serra | *vavi* ferramenta | *vavo* alicate | *vavu* chave de fenda |
+| **A** | *vava* martelo | *vave* serra | *vavi* ferramenta | *vavo* machado | *vavu* chave de fenda |
 | **E** | *veva* picareta | *veve* enxada | *vevi* pá | *vevo* colher de pedreiro | *vevu* espátula |
 | **I** | *viva* guindaste | *vive* escavadeira | *vivi* máquina de obra | *vivo* betoneira | *vivu* furadeira |
-| **O** | *vova* solda | *vove* parafuso | *vovi* rosca | *vovo* porca de parafuso | *vovu* encaixe |
+| **O** | *vova* prego | *vove* parafuso | *vovi* rosca | *vovo* porca de parafuso | *vovu* encaixe |
 | **U** | *vuva* prumo |  | *vuvi* esquadro |  | *vuvu* nível de bolha |
 
-**Palavras maiores:** *vavevi* serrar, *vavidi* galpão, *vavidu* caixa de ferramentas, *vovabi* soldador, *vovavi* soldar, *vovevi* parafusar, *vovuvi* encaixar.
+**Palavras maiores:** *vavara* marreta, *vavari* pica-pau, *vavavi* martelar, *vaveru* serrote, *vavevi* serrar, *vavidi* galpão, *vavidu* caixa de ferramentas, *vavira* formão, *vavire* alicate, *vaviro* plaina, *vavure* chave inglesa, *vivuru* parafusadeira, *vovari* ouriço, *vovaru* ouriço-do-mar, *vovase* grampo de grampeador, *vovasi* grampeador, *vovasu* tachinha, percevejo de parede, *vovavi* pregar, *vovevi* parafusar, *vovura* solda, *vovurabi* soldador, *vovuravi* soldar, *vovuvi* encaixar.
 
 ## V-R: Lavoura, luta e perigo
 
@@ -151,13 +151,13 @@ Fazer e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vasa* baú | *vase* balde | *vasi* caixa | *vaso* garrafa | *vasu* lata |
+| **A** | *vasa* baú | *vase* balde | *vasi* caixa | *vaso* garrafa | *vasu* lata, pote |
 | **E** | *vesa* caldeirão | *vese* frigideira | *vesi* panela | *veso* chaleira | *vesu* bule |
-| **I** | *visa* máquina | *vise* martelo | *visi* objeto | *viso* chave | *visu* prego |
+| **I** | *visa* máquina |  | *visi* objeto, peça | *viso* chave |  |
 | **O** | *vosa* tigela | *vose* prato | *vosi* xícara | *voso* copo | *vosu* pires |
-| **U** | *vusa* faca | *vuse* colher | *vusi* garfo |  | *vusu* palito de dente |
+| **U** | *vusa* faca | *vuse* colher | *vusi* garfo | *vuso* hashi, pauzinhos de comer | *vusu* palito de dente |
 
-**Palavras maiores:** *vasesa* barril, *vasosi* rolha, *vasusi* tampa, *vesisa* escorredor, *vesise* peneira, *vesisi* utensílio de cozinha, *vesiso* coador, *visadi* casa de máquinas, *viseri* pica-pau, *visevi* martelar, *visosi* argola de chaves, chaveiro, *visovi* trancar, *visuri* ouriço, *visuru* ouriço-do-mar, *visusi* grampeador, *visusu* tachinha, percevejo de parede, *visuvi* pregar, *vosesa* lava-louças, *vosiri* tulipa, *vososa* jarra, *vusasi* lâmina, *vusasu* canivete, *vusesa* concha.
+**Palavras maiores:** *vasesa* barril, *vasiki* recipiente, *vasisa* caixote, *vasosi* rolha, *vasoso* galão, *vasusi* tampa, *vesisa* escorredor, *vesise* peneira, *vesisi* utensílio de cozinha, *vesiso* coador, *vesisu* panela de pressão, *visadi* casa de máquinas, *visosi* argola de chaves, chaveiro, *visovi* trancar, *vosesa* lava-louças, *vosese* travessa, *vosesi* prato fundo, *vosiki* louça, *vosiri* tulipa, *vosisa* caneca, *vososa* jarra, *vusasi* lâmina, *vusasu* canivete, *vusesa* concha, *vusiki* talher.
 
 ## V-F: Funções
 
@@ -216,10 +216,10 @@ Fazer e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vala* bagagem | *vale* bolsa | *vali* pacote | *valo* sacola | *valu* carteira |
+| **A** | *vala* bagagem | *vale* bolsa | *vali* pacote, encomenda | *valo* sacola | *valu* carteira |
 | **E** | *vela* corda | *vele* barbante | *veli* fio | *velo* linha de costura | *velu* fiapo |
 | **I** | *vila* colar | *vile* pulseira | *vili* joia | *vilo* anel | *vilu* brinco |
-| **O** | *vola* mala | *vole* mochila | *voli* saco | *volo* estojo |  |
+| **O** | *vola* mala | *vole* mochila | *voli* saco | *volo* estojo | *volu* porta-moedas |
 | **U** | *vula* máquina de costura | *vule* tesoura | *vuli* agulha | *vulo* dedal |  |
 
 **Palavras maiores:** *valari* mula, *valeri* pelicano, *velava* laçar, *velivi* costurar, *vilasu* pingente, *vilibi* joalheiro, *viliri* romã, *volavi* fazer a mala, empacotar.

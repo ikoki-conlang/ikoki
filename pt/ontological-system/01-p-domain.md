@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.055a_
+_Versão 0.056a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -119,14 +119,18 @@ Matéria e forma.
 
 **Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo.
 
-## P-F: Molhar e secar
+## P-F: Limpeza
 
 Matéria e comparação.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *pafa* máquina de lavar, lavadora | *pafe* secadora | *pafi* sabão em pó | *pafo* ferro de passar | *pafu* amaciante |
 | **E** | *pefa* aspirador, aspirador de pó | *pefe* vassoura | *pefi* rodo | *pefo* esponja | *pefu* detergente |
 | **I** | *pifa* encharcar | *pife* molhar | *pifi* umedecer | *pifo* secar | *pifu* ressecar |
+| **O** | *pofa* pano de chão | *pofe* esfregão | *pofi* pano de limpeza | *pofo* pano de prato | *pofu* espanador |
+
+**Palavras maiores:** *pefesi* pá de lixo, *pefiki* material de limpeza.
 
 
 

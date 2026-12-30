@@ -117,7 +117,7 @@
 | ikoki | Português |
 |---|---|
 | Visi pa asu gi ki? | Onde está o abridor? |
-| Di gi pi dazu, po visi pa bavu. | Está na gaveta, com os talheres. |
+| Di gi pi dazu, po vusiki. | Está na gaveta, com os talheres. |
 | Te avu prasasu po pranu. | Eu vou fazer panqueca com pêssego. |
 | Vasusi pa da vaso hu asu. | A tampa desta garrafa não abre. |
 | Uku pronosi la profosi iri pi vaka? | Tem mostarda e maionese na geladeira? |
@@ -204,7 +204,7 @@
 
 | ikoki | Português |
 |---|---|
-| Visusi gi ki? | Onde está o grampeador? |
+| Vovasi gi ki? | Onde está o grampeador? |
 | Di gi zes dosi pa iko pa be. | Está na sua escrivaninha. |
 | Emu kohisi la lafu. | Eu preciso de um envelope e de um clipe de papel. |
 | Kre eribo pa basa. | Estou com dor de cabeça. |
@@ -256,10 +256,10 @@
 
 | ikoki | Português |
 |---|---|
-| Emu vise la uvenasi. | Eu preciso de um martelo e de uma lixa. |
+| Emu vava la uvenasi. | Eu preciso de um martelo e de uma lixa. |
 | Ve uno, vavevi afisusi. | Primeiro, serre a tábua. |
 | Ve ave, dasu gi ulipa. | Cuidado, o chão está escorregadio. |
-| Kro aliyusi, emo. | Passe o esfregão, por favor. |
+| Kro pofe, emo. | Passe o esfregão, por favor. |
 | Pevi ite gi apilu. | A cola ainda está pegajosa. |
 | Uku da seda gi apinu lu unipa? | Este muro é maciço ou oco? |
 
@@ -279,7 +279,7 @@
 | ikoki | Português |
 |---|---|
 | Prido pridovi, la preda predavi. | O gato mia e a vaca muge. |
-| Viseri avu yudo pi dire. | O pica-pau faz um buraco na árvore. |
+| Vavari avu yudo pi dire. | O pica-pau faz um buraco na árvore. |
 | Dasuru birivi zos pedi. | A toupeira vive embaixo da terra. |
 | Prifo pa prifori gi usina. | O ovo de codorna é pequeno. |
 | Pi tinu, prego to pregovi. | À noite, um lobo uivou. |

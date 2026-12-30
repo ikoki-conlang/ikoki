@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.055a_
+_Versão 0.056a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -101,6 +101,8 @@ Lugar e ritmo.
 | **I** | *diga* tranca |  | *digi* cadeado |  | *digu* trinco |
 | **O** | *doga* vitral |  | *dogi* cortina |  | *dogu* claraboia |
 
+**Palavras maiores:** *dogise* persiana.
+
 ## D-V: Vias
 
 Lugar e fazer.
@@ -138,7 +140,7 @@ Lugar e forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* cadeira | *dosu* banqueta |
 | **U** | *dusa* corredor | *duse* escada | *dusi* porta | *duso* janela | *dusu* degrau |
 
-**Palavras maiores:** *dasari* jabuti, *dasasu* beiral, *dasihi* grafite, pichação, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disisi* móvel, mobília, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada.
+**Palavras maiores:** *dasari* jabuti, *dasasu* beiral, *dasihi* grafite, pichação, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disisi* móvel, mobília, *dosasa* beliche, *dosesu* poltrona, *dosisa* toalha de mesa, *dosise* jogo americano, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -220,6 +222,8 @@ Lugar e altura.
 | **A** | *daza* armário | *daze* guarda-roupa | *dazi* estante | *dazo* prateleira | *dazu* gaveta |
 | **E** | *deza* colchão | *deze* manta, cobertor | *dezi* lençol | *dezo* travesseiro | *dezu* berço |
 | **I** |  |  | *dizi* destino da alma |  |  |
+
+**Palavras maiores:** *dazusa* cômoda, *dazusu* criado-mudo, *dezesa* edredom, *dezosi* fronha, *dezosu* almofada.
 
 ## Contrários com D
 

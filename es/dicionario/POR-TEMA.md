@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-8609 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
+8650 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -1003,7 +1003,7 @@
 | diraru | coyote |
 | vexari | mapache |
 | preguru | comadreja, hurón |
-| visuri | erizo |
+| vovari | erizo |
 | pruta | castor |
 | dureru | nutria |
 | prepera | búfalo |
@@ -1022,7 +1022,7 @@
 | bezeri | raya (el pez), mantarraya |
 | zasiri | caballito de mar |
 | payeru | mejillón |
-| visuru | erizo de mar |
+| vovaru | erizo de mar |
 | bisari | llama (el animal) |
 | prigira | alce |
 | prigiru | antílope |
@@ -1033,7 +1033,7 @@
 | dasuru | topo |
 | basora | tapir |
 | prugira | morsa |
-| viseri | pájaro carpintero |
+| vavari | pájaro carpintero |
 | basuseri | tucán |
 | sufari | flamenco |
 | boseri | garza |
@@ -1085,6 +1085,11 @@
 | sekesa | proyector |
 | vukusu | auriculares inalámbricos |
 | vuka pa visi | impresora 3D |
+| pafa | lavadora |
+| pafe | secadora |
+| vakuso | exprimidor |
+| vikusi | clavija |
+| vokisu | control remoto, mando a distancia |
 
 ## Apariencia
 
@@ -1321,6 +1326,7 @@
 | dasudi | entablado, piso de madera |
 | dasuse | alfombra |
 | pefe | escoba |
+| pafo | plancha (para ropa) |
 | dasuvi | barrer |
 | desa | torre |
 | dese | ático, desván |
@@ -1372,7 +1378,7 @@
 | prisidu | despensa |
 | puzadi | chimenea (conducto de humo) |
 | zera | candelabro de techo, araña de luces |
-| zeri | lámpara, bombilla, linterna |
+| zeri | lámpara, bombilla |
 | zero | vela |
 | uklisudi | aplique de pared, candelero |
 | diga | tranca |
@@ -1394,13 +1400,32 @@
 | dosesu | sillón |
 | kopi pa domu | papel higiénico |
 | dosi pa iko | escritorio (el mueble) |
-| aliyusi | trapeador, fregona |
+| pofe | trapeador, fregona |
 | pefi | secador de piso |
 | adisusi | desinfectante |
 | sifasi | lavandina, lejía |
 | irbivasu | ratonera, trampa para ratones |
 | prilesi pa vibi | cesto de ropa |
 | sepu pa priti | insecticida |
+| pefiki | artículo de limpieza |
+| pafi | detergente en polvo, jabón en polvo |
+| pafu | suavizante de ropa, suavizante |
+| pofa | trapo de piso |
+| pofi | paño de limpieza |
+| pofo | paño de cocina, repasador |
+| pofu | plumero |
+| dosisa | mantel |
+| dosise | mantel individual |
+| dosasa | litera |
+| dazusa | cómoda |
+| dazusu | mesita de noche |
+| dezesa | edredón |
+| dezosu | cojín |
+| dezosi | funda de almohada |
+| dogise | persiana |
+| zerire | lámpara de mesa |
+| zeriru | linterna |
+| pefesi | recogedor |
 
 ## Celebraciones
 
@@ -4864,14 +4889,14 @@
 | kuhuvi | deletrear |
 | utrihi | marca, rastro |
 | kuhohi | pronunciación |
-| visusi | engrapadora, grapadora |
+| vovasi | engrapadora, grapadora |
 | lafu | clip (para papel) |
 | kinivi | escanear, digitalizar |
 | kisosi | sello de goma |
 | kisosivi | sellar |
 | sokivu | garabatear, garabato |
 | sisivi | subrayar |
-| visusu | chincheta |
+| vovasu | chincheta |
 | kihe pa peva | crayón, crayola |
 | kiho pa prike | lápiz de color |
 | kihi pa zara | resaltador |
@@ -5731,7 +5756,6 @@
 | Palabra | Español |
 |---|---|
 | afisusi | tabla (de madera) |
-| anivusi | plancha (para ropa) |
 | anivuvi | alisar, planchar |
 | anixusa | bombacha de gaucho |
 | arisuru | armadillo |
@@ -5742,11 +5766,17 @@
 
 | Palabra | Español |
 |---|---|
-| vava | hacha |
+| vavo | hacha |
 | vave | sierra |
 | vavi | herramienta |
-| vavo | alicate, pinza |
+| vavire | alicate, pinza |
 | vavu | destornillador |
+| vavara | mazo, almádena |
+| vaveru | serrucho |
+| vavira | formón |
+| vaviro | cepillo de carpintero |
+| vavure | llave inglesa |
+| vivuru | atornillador eléctrico |
 
 ## Herramientas de obra
 
@@ -5762,9 +5792,9 @@
 | vivi | máquina de obra |
 | vivo | hormigonera |
 | vivu | taladro |
-| vova | soldadura |
-| vovabi | soldador |
-| vovavi | soldar |
+| vovura | soldadura |
+| vovurabi | soldador |
+| vovuravi | soldar |
 | vove | tornillo |
 | vovi | rosca |
 | vovo | tuerca |
@@ -7298,13 +7328,13 @@
 | veso | pava, hervidor |
 | vesu | tetera |
 | visa | máquina |
-| vise | martillo |
+| vava | martillo |
 | visi | objeto, pieza |
 | viso | llave |
 | degi | cerradura |
 | visosi | llavero |
-| visu | clavo (metal) |
-| visuvi | clavar |
+| vova | clavo (metal) |
+| vovavi | clavar |
 | vosa | tazón |
 | vose | plato |
 | vosi | taza |
@@ -7324,7 +7354,7 @@
 | pilosi | embudo |
 | vasesa | barril |
 | zere | antorcha |
-| visi pa bavu | cubiertos |
+| vusiki | cubiertos |
 | visi pa asu | abridor, abrelatas |
 | voso pa prusa | copa de vino, copa |
 | buhisu | pajita, popote, sorbete |
@@ -7346,6 +7376,17 @@
 | vebi pa erusi | guante de cocina |
 | diro pa xaka | asta de bandera |
 | lafo | goma elástica, elástico |
+| vasiki | recipiente |
+| vosiki | vajilla |
+| vovase | grapa |
+| vosisa | taza grande |
+| vosesi | plato hondo |
+| vosese | fuente de servir |
+| vasisa | cajón de madera |
+| vasoso | bidón, garrafón |
+| vesisu | olla a presión |
+| lefisi | cinta adhesiva |
+| volu | monedero |
 
 ## Ocio
 
@@ -9099,7 +9140,7 @@
 | ponivi | apilar, amontonar |
 | kopivi | envolver en papel |
 | pevivi | pegar con pegamento |
-| visevi | martillar |
+| vavavi | martillar |
 | vavevi | serruchar, aserrar |
 
 ## Trajes y accesorios

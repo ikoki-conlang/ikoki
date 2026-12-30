@@ -726,7 +726,7 @@ dasuse,tapete,Casa,dasu,objeto do chão,"rug, carpet",House,alfombra,じゅう�
 desu,porão,Casa,,,basement,House,sótano,地下室
 dasu,chão,Casa,,,"floor, ground",House,"suelo, piso",床、地面
 dusu,degrau,Casa,,,step (stair),House,escalón,段（階段の）
-zeri,"lâmpada, lanterna",Casa,,,"lamp, light bulb, bulb, flashlight, lantern",House,"lámpara, bombilla, linterna",ランプ、電球、懐中電灯
+zeri,lâmpada,Casa,,,"lamp, light bulb, bulb, lantern",House,"lámpara, bombilla",ランプ、電球
 zera,lustre,Casa,,,chandelier,House,"candelabro de techo, araña de luces",シャンデリア
 zero,"vela, de acender",Casa,,,candle,House,vela,ろうそく
 iredi,dormitório,Casa,ire,,"dormitory, sleeping quarters",House,dormitorio,寝室（共同の）、寮
@@ -1351,8 +1351,8 @@ vosi,xícara,Objetos,,,cup,Objects,taza,カップ
 voso,copo,Objetos,,,glass,Objects,vaso,コップ
 visa,máquina,Objetos,,,machine,Objects,máquina,機械
 visi,"objeto, peça",Objetos,,,"object, piece",Objects,"objeto, pieza",物、部品
-vise,martelo,Objetos,,,hammer,Objects,martillo,金づち
-visu,prego,Objetos,,,nail (metal),Objects,clavo (metal),くぎ
+vava,martelo,Objetos,,,hammer,Objects,martillo,金づち
+vova,prego,Objetos,,,nail (metal),Objects,clavo (metal),くぎ
 vusa,faca,Objetos,,,knife,Objects,cuchillo,ナイフ
 vuse,colher,Objetos,,,spoon,Objects,cuchara,スプーン
 vusi,garfo,Objetos,,,fork,Objects,tenedor,フォーク
@@ -3380,9 +3380,9 @@ vilu,brinco,Joias,,,earring,Jewelry,"arete, aro",イヤリング
 vexi,acessório,Trajes e acessórios,,,accessory,Attire and accessories,accesorio,小物、アクセサリー
 vexo,gravata,Trajes e acessórios,,,necktie,Attire and accessories,corbata,ネクタイ
 vile,pulseira,Joias,,,bracelet,Jewelry,pulsera,腕輪、ブレスレット
-vava,machado,Ferramentas,,,ax,Tools,hacha,おの
+vavo,machado,Ferramentas,,,ax,Tools,hacha,斧、おの
 vave,serra,Ferramentas,,,saw,Tools,sierra,のこぎり
-vavo,alicate,Ferramentas,,,pliers,Tools,"alicate, pinza",ペンチ
+vavire,alicate,Ferramentas,vavi,ferramenta de apertar,pliers,Tools,"alicate, pinza",ペンチ
 vavu,chave de fenda,Ferramentas,,,screwdriver,Tools,destornillador,ドライバー（工具）
 yaki,exploração,Busca,,,exploration,Search,exploración,探検
 fikivi,classificar,Classificação,fiki,,to classify,Classification,clasificar,分類する
@@ -4571,7 +4571,7 @@ vive,escavadeira,Ferramentas de obra,,,excavator,Construction tools,excavadora,�
 vivi,máquina de obra,Ferramentas de obra,,,construction machine,Construction tools,máquina de obra,建設機械
 vivo,betoneira,Ferramentas de obra,,,concrete mixer,Construction tools,hormigonera,コンクリートミキサー
 vivu,furadeira,Ferramentas de obra,,,drill,Construction tools,taladro,ドリル
-vova,solda,Ferramentas de obra,,,weld,Construction tools,soldadura,溶接
+vovura,solda,Ferramentas de obra,vovu,encaixe de metal derretido,weld,Construction tools,soldadura,溶接
 vovi,rosca,Ferramentas de obra,,,thread (of a screw),Construction tools,rosca,ねじ山
 vovu,encaixe,Ferramentas de obra,,,"fitting, joint",Construction tools,encaje de piezas,継ぎ手、はめ込み
 vuva,prumo,Ferramentas de obra,,,plumb line,Construction tools,plomada,下げ振り
@@ -4609,9 +4609,9 @@ xuvu,amortecedor,Rodagem,,,shock absorber,Wheels and transmission,amortiguador,�
 dodevi,reformar,Construção,dode,,to renovate,Construction,remodelar,改修する
 doduvi,demolir,Construção,dodu,,to demolish,Construction,demoler,取り壊す
 yudovi,furar,Relevo,yudo,,"to pierce, to drill",Relief,"perforar, agujerear",穴をあける
-visuvi,pregar,Objetos,visu,,to nail,Objects,clavar,くぎを打つ
+vovavi,pregar,Objetos,vova,,to nail,Objects,clavar,くぎを打つ
 vovevi,parafusar,Objetos,vove,,to screw,Objects,atornillar,ねじで締める
-vovavi,soldar,Ferramentas de obra,vova,,to weld,Construction tools,soldar,溶接する
+vovuravi,soldar,Ferramentas de obra,vovura,,to weld,Construction tools,soldar,溶接する
 vovuvi,encaixar,Ferramentas de obra,vovu,,to fit together,Construction tools,encajar,はめ込む
 vitevi,trocar de marcha,Mecânica,vite,,to shift gears,Mechanics,cambiar de marcha,ギアを変える
 dubuvi,estacionar,Cidade,dubu,ação de vaga,to park,City,estacionar,駐車する
@@ -4621,7 +4621,7 @@ guvuvi,falhar,Processo,guvu,,to malfunction,Process,fallar (dejar de funcionar),
 afisusi,tábua,Feitio,afisu,objeto de reto,"board, plank",Shape,tabla (de madera),板
 vikobi,eletricista,Aparelhos,viko,pessoa de cabo elétrico,electrician,Devices,electricista,電気工事士
 pilibi,encanador,Elementos,pili,pessoa de água,plumber,Elements,plomero,配管工
-vovabi,soldador,Ferramentas de obra,vova,,welder,Construction tools,soldador,溶接工
+vovurabi,soldador,Ferramentas de obra,vovura,,welder,Construction tools,soldador,溶接工
 xazidi,rampa,Geometria,,,ramp,Geometry,rampa,スロープ、傾斜路
 sipidi,posto de gasolina,Substâncias,sipi,,gas station,Substances,gasolinera,ガソリンスタンド
 vetu,buzina,Partes do carro,,,horn (of a car),Car parts,bocina,クラクション
@@ -4761,7 +4761,7 @@ vixavi,pendurar,Varal,vixa,ação de varal,to hang,Clothesline,colgar,つるす�
 vuxivi,tecer,Tecelagem,vuxi,,to weave,Weaving,tejer,織る
 vuxevi,tricotar,Tecelagem,vuxe,,to knit,Weaving,tejer con agujas,編み物をする
 vanibi,"costureira, costureiro, alfaiate",Costura,vani,,"seamstress, tailor",Sewing,"costurera, costurero, sastre",仕立て屋、裁縫師
-anivusi,ferro de passar,Feitio,anivu,objeto de liso,iron (for clothes),Shape,plancha (para ropa),アイロン
+pafo,ferro de passar,Casa,,,"clothes iron, iron (for clothes)",House,plancha (para ropa),アイロン
 anixusa,bombacha,Feitio,anixu,objeto de largo,"bombacha, gaucho trousers",Shape,bombacha de gaucho,ボンバーシャ（ガウチョのズボン）
 lefo,cadarço,"Ação e relação, ligação",,,shoelace,"Action and relation, linking",cordón (del zapato),靴ひも
 vula,máquina de costura,Costura,,,sewing machine,Sewing,máquina de coser,ミシン
@@ -7883,7 +7883,7 @@ bago,gengiva,Corpo por dentro,,,gums (of the mouth),Inside the body,encía,歯�
 bisodi,umbigo,Corpo,biso,lugar de barriga,"navel, belly button",Body,ombligo,へそ
 bihihi,soluço,Sintomas,bihi,som de engolir,hiccup,Symptoms,hipo,しゃっくり
 buyasu,verruga,Sintomas,buya,pequeno objeto de pele,wart,Symptoms,verruga,いぼ
-visusi,grampeador,Escrita e estudo,visu,objeto de prego,stapler,Writing and study,"engrapadora, grapadora",ホッチキス
+vovasi,grampeador,Escrita e estudo,vova,,stapler,Writing and study,"engrapadora, grapadora",ホッチキス
 lafu,clipe de papel,Escrita e estudo,,,paper clip,Writing and study,clip (para papel),クリップ
 vikesi,carregador,Aparelhos,vike,objeto de bateria,charger,Devices,cargador,充電器
 bezesi,drone,Aparelhos,beze,objeto de planar,drone,Devices,dron,ドローン
@@ -7897,7 +7897,7 @@ proga,gorila,Bichos do mato,,,gorilla,Wild animals,gorila,ゴリラ
 diraru,coiote,Bichos do mato,dira,pequeno ser vivo de floresta,coyote,Wild animals,coyote,コヨーテ
 vexari,guaxinim,Bichos do mato,vexa,ser vivo de máscara,raccoon,Wild animals,mapache,アライグマ
 preguru,"doninha, furão",Bichos do mato,pregu,,"weasel, ferret",Wild animals,"comadreja, hurón",イタチ、フェレット
-visuri,ouriço,Bichos do mato,visu,ser vivo de prego,hedgehog,Wild animals,erizo,ハリネズミ
+vovari,ouriço,Bichos do mato,vova,,hedgehog,Wild animals,erizo,ハリネズミ
 pruta,castor,Bichos do mato,,,beaver,Wild animals,castor,ビーバー
 dureru,lontra,Bichos do mato,dure,pequeno ser vivo de rio,otter,Wild animals,nutria,カワウソ
 prepera,búfalo,Bichos do mato,prepe,grande ser vivo de boi,buffalo,Wild animals,búfalo,水牛、バッファロー
@@ -7944,7 +7944,7 @@ irevu,cochilar,Ações do corpo,,,to nap,Actions of the body,echar una siesta,�
 afrivu,cutucar,Ações do corpo,afri,pequeno ação de empurrar,to poke,Actions of the body,"dar un toquecito, pinchar con el dedo",つつく
 dosesu,poltrona,Casa,dose,pequeno objeto de sofá,armchair,House,sillón,ひじ掛け椅子
 bovibi,pedestre,Vias e fábricas,bovi,pessoa de andar,pedestrian,Roads and factories,peatón,歩行者
-visi pa bavu,talher,Objetos,,,cutlery,Objects,cubiertos,カトラリー、食器
+vusiki,talher,Objetos,vusi,classe de garfo,cutlery,Objects,cubiertos,カトラリー
 visi pa asu,abridor,Objetos,,,opener,Objects,"abridor, abrelatas",栓抜き、缶切り
 prebe pa bado,escova de dentes,Cuidado,,,toothbrush,Personal care,cepillo de dientes,歯ブラシ
 pemo pa bado,pasta de dente,Cuidado,,,toothpaste,Personal care,"pasta de dientes, dentífrico",歯磨き粉
@@ -8017,7 +8017,7 @@ durori,truta,Bichos do mato,duro,ser vivo de riacho,trout,Wild animals,trucha,�
 bezeri,arraia,Bichos do mato,beze,ser vivo de planar,stingray,Wild animals,"raya (el pez), mantarraya",エイ
 zasiri,cavalo-marinho,Bichos do mato,zasi,ser vivo de vertical,seahorse,Wild animals,caballito de mar,タツノオトシゴ
 payeru,mexilhão,Bichos do mato,paye,pequeno ser vivo de pérola,mussel,Wild animals,mejillón,ムール貝
-visuru,ouriço-do-mar,Bichos do mato,visu,pequeno ser vivo de prego,sea urchin,Wild animals,erizo de mar,ウニ
+vovaru,ouriço-do-mar,Bichos do mato,vova,,sea urchin,Wild animals,erizo de mar,ウニ
 bisari,lhama,Bichos do mato,bisa,ser vivo de pescoço,llama,Wild animals,llama (el animal),ラマ
 prigira,alce,Bichos do mato,prigi,,"moose, elk",Wild animals,alce,ヘラジカ
 prigiru,antílope,Bichos do mato,prigi,,antelope,Wild animals,antílope,レイヨウ
@@ -8028,7 +8028,7 @@ vunoru,texugo,Bichos do mato,vuno,pequeno ser vivo de listra,badger,Wild animals
 dasuru,toupeira,Bichos do mato,dasu,pequeno ser vivo de chão,mole,Wild animals,topo,モグラ
 basora,anta,Bichos do mato,baso,grande ser vivo de nariz,tapir,Wild animals,tapir,バク
 prugira,morsa,Bichos do mato,prugi,grande ser vivo de foca,walrus,Wild animals,morsa,セイウチ
-viseri,pica-pau,Bichos do mato,vise,ser vivo de martelo,woodpecker,Wild animals,pájaro carpintero,キツツキ
+vavari,pica-pau,Bichos do mato,vava,,woodpecker,Wild animals,pájaro carpintero,キツツキ
 basuseri,tucano,Bichos do mato,bapu,ser vivo de bico de ave,toucan,Wild animals,tucán,オオハシ
 sufari,flamingo,Bichos do mato,sufa,ser vivo de rosa,flamingo,Wild animals,flamenco,フラミンゴ
 boseri,garça,Bichos do mato,bose,ser vivo de perna,heron,Wild animals,garza,サギ
@@ -8106,7 +8106,7 @@ vidu pa boso,patinete,Viagem,,,scooter,Travel,"patín del diablo, monopatín",�
 xuvo pa gebu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
 bezodi,pista de pouso,Viagem,bezo,lugar de pousar,runway,Travel,pista de aterrizaje,滑走路
 duse pa vika,escada rolante,Construção,,,escalator,Construction,escalera mecánica,エスカレーター
-aliyusi,esfregão,Casa,aliyu,objeto de molhado,mop,House,"trapeador, fregona",モップ
+pofe,esfregão,Casa,,,mop,House,"trapeador, fregona",モップ
 pefi,rodo,Casa,,,squeegee,House,secador de piso,水切りワイパー
 adisusi,desinfetante,Casa,adisu,objeto de limpo,disinfectant,House,desinfectante,消毒剤
 sifasi,"alvejante, água sanitária",Casa,sifa,objeto de branco,bleach,House,"lavandina, lejía",漂白剤
@@ -8138,7 +8138,7 @@ ve tesi,pontual,Temperamento,,,punctual,Temperament,puntual,時間を守る
 ofridivi,dar nó,Ações,ofridi,ação de nó,"to tie a knot, to knot",Actions,anudar,結び目を作る
 pilevi,enxaguar,Ações,pile,ação de jato,to rinse,Actions,enjuagar,すすぐ
 piluvi,respingar,Ações dos fluidos,pilu,ação de gotícula,to splash,Actions of fluids,salpicar,はねかける
-visevi,martelar,Trabalho,vise,ação de martelo,to hammer,Work,martillar,金づちで打つ
+vavavi,martelar,Trabalho,vava,,to hammer,Work,martillar,金づちで打つ
 vavevi,serrar,Trabalho,vave,ação de serra,to saw,Work,"serruchar, aserrar",のこぎりで切る
 volavi,"fazer a mala, empacotar",Viagem,vola,ação de mala,"to pack a suitcase, to pack",Travel,"hacer la maleta, empacar",荷造りする
 usi vola,"desfazer a mala, desempacotar",Viagem,,,to unpack,Travel,"deshacer la maleta, desempacar",荷ほどきする
@@ -8182,7 +8182,7 @@ vale pa prusu,"sachê de chá, sachê",Objetos,,,tea bag,Objects,bolsita de té,
 vosa pa primi,açucareiro,Objetos,,,sugar bowl,Objects,azucarero,砂糖入れ
 vososa,jarra,Objetos,voso,grande objeto de copo,"pitcher, jug",Objects,jarra,水差し
 vebi pa erusi,luva de forno,Objetos,,,oven mitt,Objects,guante de cocina,鍋つかみ
-visusu,"tachinha, percevejo de parede",Escrita e estudo,visu,pequeno objeto de prego,thumbtack,Writing and study,chincheta,画びょう
+vovasu,"tachinha, percevejo de parede",Escrita e estudo,vova,,thumbtack,Writing and study,chincheta,画びょう
 opevu,enrolar,Ações,,,to roll up,Actions,enrollar,巻く
 ve promo,suculento,Ponto da comida,,,juicy,Doneness of food,jugoso,汁気の多い
 sepu pa priti,inseticida,Casa,,,insecticide,House,insecticida,殺虫剤
@@ -8608,3 +8608,44 @@ otiro,vivíparo,"Contrários, sem grau",,,live-bearing,"Opposites, without degre
 prenoki,cítrico,Mundo vivo,preno,classe de limão,citrus,Living world,cítrico,かんきつ類
 pruneki,tubérculo,Mundo vivo,prune,classe de batata,tuber,Living world,tubérculo,いも類
 praliki,conífera,Mundo vivo,prali,classe de pinheiro,conifer,Living world,conífera,針葉樹
+vasiki,recipiente,Objetos,vasi,classe de caixa,container,Objects,recipiente,入れ物
+vosiki,louça,Objetos,vosi,classe de xícara,"tableware, crockery",Objects,vajilla,食器
+pefiki,material de limpeza,Casa,pefi,classe de rodo,cleaning supplies,House,artículo de limpieza,掃除用品
+pafa,"máquina de lavar, lavadora",Aparelhos,,,"washing machine, washer",Devices,lavadora,洗濯機
+pafe,secadora,Aparelhos,,,"clothes dryer, dryer",Devices,secadora,乾燥機
+pafi,sabão em pó,Casa,,,"laundry detergent, washing powder",House,"detergente en polvo, jabón en polvo",粉せっけん
+pafu,amaciante,Casa,,,fabric softener,House,"suavizante de ropa, suavizante",柔軟剤
+pofa,pano de chão,Casa,,,floor cloth,House,trapo de piso,雑巾
+pofi,pano de limpeza,Casa,,,"cleaning cloth, dustcloth",House,paño de limpieza,クリーニングクロス
+pofo,pano de prato,Casa,,,"dish towel, dishcloth",House,"paño de cocina, repasador",ふきん
+pofu,espanador,Casa,,,"feather duster, duster",House,plumero,はたき
+dosisa,toalha de mesa,Casa,dosi,pano grande da mesa,tablecloth,House,mantel,テーブルクロス
+dosise,jogo americano,Casa,dosi,pano de um lugar da mesa,placemat,House,mantel individual,ランチョンマット
+dosasa,beliche,Casa,dosa,cama alta,bunk bed,House,litera,二段ベッド
+dazusa,cômoda,Casa,dazu,móvel grande de gavetas,"chest of drawers, dresser",House,cómoda,整理だんす
+dazusu,criado-mudo,Casa,dazu,móvel pequeno de gaveta,"nightstand, bedside table",House,mesita de noche,ナイトテーブル
+dezesa,edredom,Casa,deze,manta grossa,"duvet, comforter",House,edredón,掛け布団
+dezosu,almofada,Casa,dezo,travesseiro pequeno,cushion,House,cojín,クッション
+dezosi,fronha,Casa,dezo,objeto do travesseiro,pillowcase,House,funda de almohada,枕カバー
+dogise,persiana,Casa,dogi,cortina de lâminas,"window blind, blinds",House,persiana,ブラインド
+zerire,abajur,Casa,zeri,lâmpada de mesa,"table lamp, bedside lamp",House,lámpara de mesa,電気スタンド
+zeriru,lanterna,Casa,zeri,"lâmpada pequena, de mão",flashlight,House,linterna,懐中電灯
+vavara,marreta,Ferramentas,vava,martelo grande,sledgehammer,Tools,"mazo, almádena",大ハンマー
+vaveru,serrote,Ferramentas,vave,"serra pequena, de mão",handsaw,Tools,serrucho,手のこぎり
+vavira,formão,Ferramentas,vavi,ferramenta de entalhar,chisel,Tools,formón,ノミ（大工道具）
+vaviro,plaina,Ferramentas,vavi,ferramenta de aplainar,hand plane,Tools,cepillo de carpintero,かんな
+vavure,chave inglesa,Ferramentas,vavu,chave de porca,"wrench, spanner",Tools,llave inglesa,レンチ、スパナ
+vivuru,parafusadeira,Ferramentas,vivu,furadeira pequena,"electric screwdriver, power screwdriver",Tools,atornillador eléctrico,電動ドライバー
+vovase,grampo de grampeador,Objetos,vova,prego de papel,staple,Objects,grapa,ホチキスの針
+vosisa,caneca,Objetos,vosi,xícara grande,mug,Objects,taza grande,マグカップ
+vosesi,prato fundo,Objetos,vose,prato de sopa,soup plate,Objects,plato hondo,深皿
+vosese,travessa,Objetos,vose,prato de servir,"platter, serving dish",Objects,fuente de servir,大皿
+vasisa,caixote,Objetos,vasi,caixa grande,crate,Objects,cajón de madera,木箱
+vasoso,galão,Objetos,vaso,garrafa grande,"jerry can, water jug",Objects,"bidón, garrafón",ポリタンク
+vesisu,panela de pressão,Objetos,vesi,panela fechada,pressure cooker,Objects,olla a presión,圧力鍋
+vakuso,espremedor,Aparelhos,vaku,aparelho de suco,juicer,Devices,exprimidor,ジューサー
+vikusi,plugue,Aparelhos,viku,objeto da tomada,electrical plug,Devices,clavija,差し込みプラグ
+vokisu,controle remoto,Aparelhos,voki,objeto pequeno da televisão,remote control,Devices,"control remoto, mando a distancia",リモコン
+lefisi,fita adesiva,Objetos,lefi,fita que cola,"adhesive tape, sticky tape",Objects,cinta adhesiva,粘着テープ
+pefesi,pá de lixo,Casa,pefe,objeto da vassoura,dustpan,House,recogedor,ちりとり
+volu,porta-moedas,Objetos,,,coin purse,Objects,monedero,小銭入れ

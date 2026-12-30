@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.055a_
+_Versión 0.056a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -101,6 +101,8 @@ Lugar y ritmo.
 | **I** | *diga* tranca |  | *digi* candado |  | *digu* pestillo |
 | **O** | *doga* vitral |  | *dogi* cortina |  | *dogu* claraboya |
 
+**Palabras más largas:** *dogise* persiana.
+
 ## D-V: Vías
 
 Lugar y hacer.
@@ -138,7 +140,7 @@ Lugar y forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* silla | *dosu* banqueta |
 | **U** | *dusa* pasillo | *duse* escalera | *dusi* puerta | *duso* ventana | *dusu* escalón |
 
-**Palabras más largas:** *dasari* tortuga terrestre, *dasasu* alero, *dasihi* grafiti, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disisi* mueble, mobiliario, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón.
+**Palabras más largas:** *dasari* tortuga terrestre, *dasasu* alero, *dasihi* grafiti, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disisi* mueble, mobiliario, *dosasa* litera, *dosesu* sillón, *dosisa* mantel, *dosise* mantel individual, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 
@@ -220,6 +222,8 @@ Lugar y altura.
 | **A** | *daza* armario, clóset | *daze* ropero | *dazi* estantería, librero | *dazo* estante | *dazu* cajón |
 | **E** | *deza* colchón | *deze* manta, cobija | *dezi* sábana | *dezo* almohada | *dezu* cuna |
 | **I** |  |  | *dizi* destino del alma |  |  |
+
+**Palabras más largas:** *dazusa* cómoda, *dazusu* mesita de noche, *dezesa* edredón, *dezosi* funda de almohada, *dezosu* cojín.
 
 ## Contrarios con D
 
