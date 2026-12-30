@@ -1,0 +1,31 @@
+name: "A better phrase · Uma frase melhor · Una frase mejor · もっと自然な言い方"
+description: "For native speakers: something that sounds unnatural"
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: "English, português, español, 日本語: write in the one you prefer."
+  - type: dropdown
+    id: lang
+    attributes:
+      label: "Language · Língua · Lengua · 言語"
+      options:
+        - "English"
+        - "Português"
+        - "Español"
+        - "日本語"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: "How it is now · Como está · Cómo está · 今の文"
+      description: "Paste the sentence and the link to the page."
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: "How you would say it · Como você diria · Cómo lo dirías · あなたなら"
+    validations:
+      required: true

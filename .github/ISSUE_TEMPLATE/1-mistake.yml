@@ -1,0 +1,50 @@
+name: "A mistake · Um erro · Un error · まちがい"
+description: "In a translation, a meaning, a rule or a page"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "English, português, español, 日本語: write in the one you prefer."
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Where? · Onde? · ¿Dónde? · どこで？"
+      options:
+        - "Translator · Tradutor · Traductor · 翻訳機"
+        - "Dictionary · Dicionário · Diccionario · 辞書"
+        - "Rules or documentation · Regras ou documentos · Reglas o documentos · 規則か説明"
+        - "Script or font · Escrita ou fonte · Escritura o fuente · ikoki文字かフォント"
+        - "Windows or Android program · Programa · Programa · プログラム"
+        - "Something else · Outra coisa · Otra cosa · そのほか"
+    validations:
+      required: true
+  - type: dropdown
+    id: lang
+    attributes:
+      label: "Language · Língua · Lengua · 言語"
+      options:
+        - "English"
+        - "Português"
+        - "Español"
+        - "日本語"
+    validations:
+      required: false
+  - type: textarea
+    id: what
+    attributes:
+      label: "What you typed or read · O que você digitou ou leu · Lo que escribiste o leíste · 入力した文、読んだ文"
+      description: "Copy the sentence. For a page, paste the link."
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: "What came out · O que saiu · Lo que salió · 出た結果"
+    validations:
+      required: false
+  - type: textarea
+    id: want
+    attributes:
+      label: "What you expected · O que você esperava · Lo que esperabas · 思っていた結果"
+    validations:
+      required: false

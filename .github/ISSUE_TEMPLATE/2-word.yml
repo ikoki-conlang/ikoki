@@ -1,0 +1,35 @@
+name: "A missing word · Uma palavra que falta · Una palabra que falta · 足りない単語"
+description: "Suggest an idea that ikoki cannot say yet"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "English, português, español, 日本語: write in the one you prefer."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "The idea · A ideia · La idea · 考え"
+      description: "Say what it is for, with an example sentence."
+    validations:
+      required: true
+  - type: input
+    id: family
+    attributes:
+      label: "The family, if you know · A família, se souber · La familia, si la sabes · 家族（わかれば）"
+      description: "For example: B-T, people by age."
+    validations:
+      required: false
+  - type: input
+    id: word
+    attributes:
+      label: "The word you would use · A palavra que você usaria · La palabra que usarías · 使いたい単語"
+      description: "Optional."
+    validations:
+      required: false
+  - type: checkboxes
+    id: ck
+    attributes:
+      label: "Before sending · Antes de enviar · Antes de enviar · 送る前に"
+      options:
+        - label: "I looked for the idea in the dictionary · Procurei a ideia no dicionário · Busqué la idea en el diccionario · 辞書で探しました"
+          required: true

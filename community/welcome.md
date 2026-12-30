@@ -43,4 +43,4 @@ Now guess. If *amiru* is happy and *ameru* is very happy, what is *amaru*? And *
 
 ## Taking part
 
-Ikoki is young and in the public domain. If you find a mistake, a missing word or a rule that is hard to follow, open an issue. English, Portuguese, Spanish and Japanese are all welcome. See [contributing](../CONTRIBUTING.md).
+Ikoki is young and in the public domain. If you find a mistake, a missing word or a rule that is hard to follow, open an issue. For questions, or to show something you wrote, there are the [discussions](https://github.com/ikoki-conlang/ikoki/discussions). English, Portuguese, Spanish and Japanese are all welcome. See [contributing](../CONTRIBUTING.md).

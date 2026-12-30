@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Questions and conversation · Dúvidas e conversa · Dudas y conversación · 質問と会話"
+    url: https://github.com/ikoki-conlang/ikoki/discussions
+    about: "Ask, share something you wrote in ikoki, or just say ahi."
+  - name: "Translator · Tradutor · Traductor · 翻訳機"
+    url: https://ikoki-conlang.github.io/ikoki/tradutor/
+    about: "Dictionary, study cards and games, free."

@@ -74,6 +74,7 @@ _Versão 0.048a_
 - [Declaração Universal](community/universal-declaration.md)
 - [Frases e conversas](community/literature/example-texts.md)
 - [Manifesto para o mundo](community/literature/manifesto.md)
+- [Acessibilidade](ACCESSIBILITY.md)
 
 ## Notícias
 

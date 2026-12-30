@@ -43,4 +43,4 @@ Agora adivinhe. Se *amiru* é feliz e *ameru* é muito feliz, o que é *amaru*? 
 
 ## Participar
 
-O Ikoki é novo e de domínio público. Se você encontrar um erro, uma palavra que falta ou uma regra difícil de seguir, abra uma *issue*, em inglês, português, espanhol ou japonês. Veja [como contribuir](../CONTRIBUTING.md).
+O Ikoki é novo e de domínio público. Se você encontrar um erro, uma palavra que falta ou uma regra difícil de seguir, abra uma *issue*, em inglês, português, espanhol ou japonês. Para tirar dúvidas, ou mostrar algo que você escreveu, há as [discussões](https://github.com/ikoki-conlang/ikoki/discussions). Veja [como contribuir](../CONTRIBUTING.md).

@@ -77,6 +77,7 @@
 - [学習の道すじ](community/learning-path.md)
 - [外国の名前](dicionario/foreign-integration.md)
 - [行動の約束](CODE_OF_CONDUCT.md)と[安全について](SECURITY.md)
+- [アクセシビリティ](ACCESSIBILITY.md)
 
 ## お知らせ
 
