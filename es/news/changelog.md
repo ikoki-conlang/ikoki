@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.054a (diciembre de 2026)
+
+Los animales están en orden, y toda fila tiene una madre.
+
+- **La regla general:** cuanto más principal, más corta la palabra. Los animales principales tienen cuatro letras, y los menos comunes tienen raíz y terminación: *prege* tigre, *pregeri* leopardo.
+- **Quince filas de animales, cada una de un solo tipo:** *pruda* tiburón, *prude* atún, *prudi* pez, *prudo* salmón, *prudu* sardina. De los 68 de cuatro letras, 40 se quedaron donde estaban.
+- **Una terminación nueva, *-ki*,** la clase de: *prido* gato, *pridoki* felino; *pruti* ratón, *prutiki* roedor; *biya* leche materna, *biyaki* mamífero.
+- *orito* ovíparo y *otiro* vivíparo, una pareja nueva de contrarios.
+- Lo que ya estudiaste en la aplicación acompaña a las palabras en sus lugares nuevos.
+
 ## 0.053a (diciembre de 2026)
 
 Una ronda de reubicación: la forma de la palabra ahora dice mejor qué tipo de idea es.

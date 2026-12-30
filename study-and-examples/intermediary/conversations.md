@@ -173,10 +173,10 @@
 | Ikoki | English |
 |---|---|
 | Bavi, basiri pri bavu prolora. | Look, the panda is eating bamboo. |
-| Pregori gi fe abivu efe basasari. | The leopard is faster than the rhinoceros. |
+| Pregeri gi fe abivu efe basasari. | The leopard is faster than the rhinoceros. |
 | Ireri ire odixo tina. | The koala sleeps all day. |
 | Dureru bizi pi dure. | The otter swims in the river. |
-| Pregura gi agesu. | The gorilla is very strong. |
+| Proga gi agesu. | The gorilla is very strong. |
 | Vunari to asu bepi. | The peacock opened its tail. |
 
 ## At the amusement park
@@ -282,7 +282,7 @@
 | Viseri avu yudo pi dire. | The woodpecker makes a hole in the tree. |
 | Dasuru birivi zos pedi. | The mole lives under the ground. |
 | Prifo pa prifori gi usina. | The quail egg is small. |
-| Pi tinu, dora to dirarivi. | At night, a wolf howled. |
+| Pi tinu, prego to pregovi. | At night, a wolf howled. |
 | Vide pa beso gi alisu pa prinera. | The wheelbarrow is full of chestnuts. |
 
 ## At the playground
@@ -422,7 +422,7 @@
 | Ba ake. Ba lumovi bi so ne. | I know. I spoil him too much. |
 | Uku bi aixo? | Does he obey? |
 | Hu. Bi kla oxia. | No. He always disobeys. |
-| Uzita, bi to prodovi bam vubi. | Yesterday he gnawed my shoe. |
+| Uzita, bi to prutivi bam vubi. | Yesterday he gnawed my shoe. |
 | Bi basovi nas pi davo. | He sniffs everything in the street. |
 
 ## Shopping online

@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,594語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,606語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -743,13 +743,13 @@
 | prade | がちょう |
 | prado | あひる、かも |
 | pradi | 鳥 |
-| pradu | 昆虫 |
+| priti | 昆虫 |
 | preda | 牛（雌） |
 | prede | 馬 |
 | predi | 羊 |
 | predo | 豚 |
-| predu | にわとり |
-| prida | ろば |
+| pradu | にわとり |
+| xiviri | ろば |
 | pride | 犬 |
 | pridi | 動物 |
 | prido | 猫 |
@@ -757,36 +757,36 @@
 | proda | わに |
 | prode | へび |
 | prodi | 爬虫類 |
-| prodo | ねずみ |
-| produ | みみず |
-| pruda | くじら |
+| pruti | ねずみ |
+| proto | みみず |
+| pruga | くじら |
 | prudi | 魚 |
-| doro | からす |
+| ehuri | からす |
 | prudidi | 水族館、水槽 |
 | prididi | 動物園 |
 | priditu | 動物の子 |
 | pridita | 雌 |
 | pridito | 雄 |
 | predeva | 乗馬 |
-| preduto | おんどり |
+| praduto | おんどり |
 | predeta | 雌馬 |
 | predito | 雄羊 |
-| preputo | 雄やぎ |
+| preduto | 雄やぎ |
 | predetu | 子馬 |
-| predutu | ひよこ |
+| pradutu | ひよこ |
 | preditu | 子羊 |
 | pradidi | 巣（鳥の） |
 | pridevi | ほえる（犬が） |
 | bosusa | ひづめ |
 | bapo | きば |
 | pridovi | ニャーと鳴く |
-| dirarivi | 遠ぼえする |
+| pregovi | 遠ぼえする |
 | predavi | モーと鳴く |
-| preduvi | コッコッと鳴く |
+| praduvi | コッコッと鳴く |
 | prifovi | 卵を産む、卵を温める |
 | basovi | くんくんかぐ |
 | prativi | ぶんぶん鳴る |
-| prodovi | かじる |
+| prutivi | かじる |
 
 ## 人工知能
 
@@ -1425,7 +1425,7 @@
 | safabi | 金髪の |
 | safebi | 赤毛の |
 | sifibi | 白髪の |
-| saferi | さけ、サーモン |
+| prudo | さけ、サーモン |
 | safara | イペー（花木） |
 
 ## 商業
@@ -2426,7 +2426,7 @@
 | pronu dire | オリーブの木 |
 | vo prudi | 群れ（魚の） |
 | vo prati | 群れ（虫の） |
-| vo dora | 群れ（犬・おおかみの） |
+| vo prego | 群れ（犬・おおかみの） |
 | vo prede | 群れ（家畜の） |
 | ve tide | 曇りの |
 | ve dare | 晴れた、日当たりのよい |
@@ -3312,7 +3312,7 @@
 | dososu | 鞍 |
 | deza | マットレス |
 | dososa | 王座 |
-| disiri | すずめ |
+| pragu | すずめ |
 | dasiru | やもり |
 | potosi | 灰皿 |
 | sikisa | 額縁 |
@@ -3332,7 +3332,7 @@
 | sifasi | 漂白剤 |
 | irbivasu | ねずみ捕り |
 | prilesi pa vibi | 洗濯かご |
-| sepu pa pradu | 殺虫剤 |
+| sepu pa priti | 殺虫剤 |
 
 ## 住まい
 
@@ -3560,9 +3560,9 @@
 | prateri | 蛾 |
 | pratisi | はちの巣（箱） |
 | pretira | ありくい |
-| prote | ムカデ |
+| bosuru | ムカデ |
 | pebudi | 繭 |
-| pradutu | 幼虫 |
+| prititu | 幼虫 |
 
 ## 体の中
 
@@ -3805,7 +3805,7 @@
 | pripasa | コンバイン（収穫機） |
 | prepisi | 牛ふん、堆肥 |
 | prapiru | 害虫（作物の） |
-| prepu | やぎ |
+| predu | やぎ |
 | prapibi | 農民、小作農 |
 
 ## 景色
@@ -3959,7 +3959,7 @@
 | ziri | 目に見える |
 | ziro | 隠れた |
 | zarava | 光合成 |
-| usibaru | ゴキブリ |
+| prite | ゴキブリ |
 
 ## 共に暮らす
 
@@ -4001,16 +4001,26 @@
 | pruvi | 生物の分類 |
 | pruvo | 属（生物の分類） |
 | pruvu | 亜種 |
-| pruta | 哺乳類 |
-| prute | 鳥類 |
-| pruti | 脊椎動物 |
-| pruto | 両生類 |
-| prutu | 無脊椎動物 |
+| biyaki | 哺乳類 |
+| pradiki | 鳥類 |
+| bugeki | 脊椎動物 |
+| protaki | 両生類 |
+| pe bugeki | 無脊椎動物 |
 | tara | 捕食者 |
 | tare | 雑食動物 |
 | tari | 食物連鎖 |
 | taro | 草食動物 |
 | taru | 分解者 |
+| prideki | イヌ科の動物 |
+| pridoki | ネコ科の動物 |
+| predaki | 牛類 |
+| predeki | 馬類 |
+| prutiki | げっ歯類 |
+| progiki | 霊長類 |
+| prugaki | くじら類 |
+| proteki | クモ類 |
+| protiki | 軟体動物 |
+| pruguki | 甲殻類 |
 
 ## 見た目
 
@@ -4543,7 +4553,7 @@
 | uresu | つらら |
 | dire | 木 |
 | diru | 葉 |
-| dora | おおかみ |
+| prego | おおかみ |
 | dirara | 狼男 |
 | dareri | セントジョーンズワート |
 | diruro | クローバー |
@@ -4556,7 +4566,7 @@
 | durava | 海軍 |
 | durabu | 海賊 |
 | duraba | 提督 |
-| dore | ジャガー |
+| dirare | ジャガー |
 | durera | かば |
 | durara | たこ（動物） |
 | dureri | カピバラ |
@@ -4696,7 +4706,7 @@
 | vesisevi | ふるいにかける |
 | vese | フライパン |
 | velava | 投げ縄で捕まえる |
-| vasuru | いわし |
+| prudu | いわし |
 | vesa | 大釜 |
 | vusasi | 刃 |
 | vuso | 箸 |
@@ -5137,7 +5147,7 @@
 | utira | 野生の、荒々しい |
 | utora | 少し野生の |
 | utura | ほんのわずかに野生の |
-| priti | 性分、性向 |
+| bige | 性分、性向 |
 | atatu | きわめて成熟した |
 | atetu | とても成熟した |
 | atitu | 成熟した、大人びた |
@@ -6460,6 +6470,8 @@
 | oliko | オフラインの |
 | oriho | 秘密の |
 | oxibo | 左利きの |
+| orito | 卵生の |
+| otiro | 胎生の |
 
 ## 順序
 
@@ -8502,7 +8514,7 @@
 | sipidi | ガソリンスタンド |
 | sipidu | 燃料タンク |
 | sepusi | 農薬 |
-| prota | さそり |
+| sepuri | さそり |
 
 ## 症状
 
@@ -9216,46 +9228,46 @@
 | prage | はやぶさ、たか |
 | pragi | はと |
 | prago | おうむ |
-| pragu | こうもり |
-| prega | 象 |
-| prege | 熊 |
+| tinuri | こうもり |
+| priga | 象 |
+| prega | 熊 |
 | pregi | ライオン |
-| prego | 虎 |
-| pregu | 猿 |
-| priga | きりん |
-| prige | しか |
-| prigi | きつね |
+| prege | 虎 |
+| progi | 猿 |
+| prige | きりん |
+| prigi | 鹿 |
+| pregu | きつね |
 | prigo | うさぎ |
-| prigu | りす |
-| proga | 恐竜 |
-| proge | かめ |
-| progi | とかげ |
-| progo | かえる |
-| progu | くも |
-| pruga | さめ |
+| prute | りす |
+| tonora | 恐竜 |
+| prodo | かめ |
+| produ | とかげ |
+| prota | かえる |
+| prote | くも |
+| pruda | さめ |
 | pruge | いるか |
 | prugi | あざらし |
 | prugo | ペンギン |
 | prugu | えび |
 | bape | たてがみ |
 | pregivi | ほえる（ライオンなどが） |
-| progudi | くもの巣 |
+| protedi | くもの巣 |
 | payeri | 牡蠣 |
-| vasura | マグロ |
-| pregori | ヒョウ |
+| prude | マグロ |
+| pregeri | ヒョウ |
 | basasari | サイ |
 | ireri | コアラ |
 | basiri | パンダ |
-| pregura | ゴリラ |
+| proga | ゴリラ |
 | diraru | コヨーテ |
 | vexari | アライグマ |
-| prigiru | イタチ、フェレット |
+| preguru | イタチ、フェレット |
 | visuri | ハリネズミ |
-| vaveri | ビーバー |
+| pruta | ビーバー |
 | dureru | カワウソ |
 | prepera | 水牛、バッファロー |
 | valeri | ペリカン |
-| progeri | 陸がめ |
+| dasari | 陸がめ |
 | pevori | イカ |
 | payuri | サンゴ |
 | vunari | クジャク |
@@ -9271,10 +9283,10 @@
 | payeru | ムール貝 |
 | visuru | ウニ |
 | bisari | ラマ |
-| prigera | ヘラジカ |
-| prigeru | レイヨウ |
-| dori | ハイエナ |
-| preguri | チンパンジー |
+| prigira | ヘラジカ |
+| prigiru | レイヨウ |
+| eheri | ハイエナ |
+| proge | チンパンジー |
 | dirora | オランウータン |
 | vunoru | アナグマ |
 | dasuru | モグラ |

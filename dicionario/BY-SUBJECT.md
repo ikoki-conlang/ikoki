@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,594 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,606 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -741,13 +741,13 @@
 | prade | goose |
 | prado | duck |
 | pradi | bird |
-| pradu | insect |
+| priti | insect |
 | preda | cow |
 | prede | horse |
 | predi | sheep |
 | predo | pig |
-| predu | chicken, hen |
-| prida | donkey |
+| pradu | chicken, hen |
+| xiviri | donkey |
 | pride | dog |
 | pridi | animal |
 | prido | cat |
@@ -755,36 +755,36 @@
 | proda | alligator, caiman |
 | prode | snake |
 | prodi | reptile |
-| prodo | mouse, rat |
-| produ | earthworm, worm |
-| pruda | whale |
+| pruti | mouse, rat |
+| proto | earthworm, worm |
+| pruga | whale |
 | prudi | fish |
-| doro | raven, crow |
+| ehuri | raven, crow |
 | prudidi | aquarium |
 | prididi | zoo |
 | priditu | young animal, cub, puppy |
 | pridita | female |
 | pridito | male |
 | predeva | horseback riding, horse riding |
-| preduto | rooster |
+| praduto | rooster |
 | predeta | mare |
 | predito | ram |
-| preputo | billy goat |
+| preduto | billy goat |
 | predetu | foal |
-| predutu | chick |
+| pradutu | chick |
 | preditu | lamb |
 | pradidi | nest |
 | pridevi | to bark |
 | bosusa | hoof |
 | bapo | tusk |
 | pridovi | to meow |
-| dirarivi | to howl |
+| pregovi | to howl |
 | predavi | to moo |
-| preduvi | to cluck |
+| praduvi | to cluck |
 | prifovi | to lay eggs, to hatch eggs |
 | basovi | to sniff |
 | prativi | to buzz |
-| prodovi | to gnaw |
+| prutivi | to gnaw |
 
 ## Artificial intelligence
 
@@ -1423,7 +1423,7 @@
 | safabi | blond |
 | safebi | redheaded, redhead |
 | sifibi | gray-haired |
-| saferi | salmon |
+| prudo | salmon |
 | safara | ipê tree |
 
 ## Commerce
@@ -2424,7 +2424,7 @@
 | pronu dire | olive tree |
 | vo prudi | school of fish |
 | vo prati | swarm |
-| vo dora | pack (of dogs, wolves) |
+| vo prego | pack (of dogs, wolves) |
 | vo prede | herd |
 | ve tide | cloudy |
 | ve dare | sunny |
@@ -3310,7 +3310,7 @@
 | dososu | saddle |
 | deza | mattress |
 | dososa | throne |
-| disiri | sparrow |
+| pragu | sparrow |
 | dasiru | gecko |
 | potosi | ashtray |
 | sikisa | picture frame, frame |
@@ -3330,7 +3330,7 @@
 | sifasi | bleach |
 | irbivasu | mousetrap |
 | prilesi pa vibi | laundry basket |
-| sepu pa pradu | insecticide |
+| sepu pa priti | insecticide |
 
 ## Housing
 
@@ -3558,9 +3558,9 @@
 | prateri | moth |
 | pratisi | beehive |
 | pretira | anteater |
-| prote | centipede |
+| bosuru | centipede |
 | pebudi | cocoon |
-| pradutu | larva |
+| prititu | larva |
 
 ## Inside the body
 
@@ -3803,7 +3803,7 @@
 | pripasa | combine harvester |
 | prepisi | manure |
 | prapiru | crop pest |
-| prepu | goat |
+| predu | goat |
 | prapibi | peasant |
 
 ## Landscape
@@ -3957,7 +3957,7 @@
 | ziri | apparent |
 | ziro | hidden |
 | zarava | photosynthesis |
-| usibaru | cockroach |
+| prite | cockroach |
 
 ## Living together
 
@@ -3999,16 +3999,26 @@
 | pruvi | taxonomy |
 | pruvo | genus |
 | pruvu | subspecies |
-| pruta | mammal |
-| prute | bird (class) |
-| pruti | vertebrate |
-| pruto | amphibian |
-| prutu | invertebrate |
+| biyaki | mammal |
+| pradiki | bird (class) |
+| bugeki | vertebrate |
+| protaki | amphibian |
+| pe bugeki | invertebrate |
 | tara | predator |
 | tare | omnivore |
 | tari | food chain |
 | taro | herbivore |
 | taru | decomposer |
+| prideki | canine, canid |
+| pridoki | feline |
+| predaki | bovine |
+| predeki | equine |
+| prutiki | rodent |
+| progiki | primate |
+| prugaki | cetacean |
+| proteki | arachnid |
+| protiki | mollusk |
+| pruguki | crustacean |
 
 ## Looks
 
@@ -4541,7 +4551,7 @@
 | uresu | icicle |
 | dire | tree |
 | diru | leaf |
-| dora | wolf |
+| prego | wolf |
 | dirara | werewolf |
 | dareri | St. John's wort |
 | diruro | clover |
@@ -4554,7 +4564,7 @@
 | durava | navy |
 | durabu | pirate |
 | duraba | admiral |
-| dore | jaguar |
+| dirare | jaguar |
 | durera | hippopotamus |
 | durara | octopus |
 | dureri | capybara |
@@ -4694,7 +4704,7 @@
 | vesisevi | to sift |
 | vese | frying pan |
 | velava | to lasso |
-| vasuru | sardine |
+| prudu | sardine |
 | vesa | cauldron |
 | vusasi | blade |
 | vuso | chopsticks |
@@ -5135,7 +5145,7 @@
 | utira | wild |
 | utora | a little wild |
 | utura | barely wild |
-| priti | disposition |
+| bige | disposition |
 | atatu | extremely mature |
 | atetu | very mature |
 | atitu | mature, maturity |
@@ -6458,6 +6468,8 @@
 | oliko | offline |
 | oriho | secret |
 | oxibo | left-handed |
+| orito | egg-laying |
+| otiro | live-bearing |
 
 ## Order
 
@@ -8500,7 +8512,7 @@
 | sipidi | gas station |
 | sipidu | tank, fuel tank |
 | sepusi | pesticide |
-| prota | scorpion |
+| sepuri | scorpion |
 
 ## Symptoms
 
@@ -9214,46 +9226,46 @@
 | prage | falcon, hawk |
 | pragi | pigeon, dove |
 | prago | parrot |
-| pragu | bat (animal) |
-| prega | elephant |
-| prege | bear |
+| tinuri | bat (animal) |
+| priga | elephant |
+| prega | bear |
 | pregi | lion |
-| prego | tiger |
-| pregu | monkey |
-| priga | giraffe |
-| prige | deer |
-| prigi | fox |
+| prege | tiger |
+| progi | monkey |
+| prige | giraffe |
+| prigi | deer |
+| pregu | fox |
 | prigo | rabbit |
-| prigu | squirrel |
-| proga | dinosaur |
-| proge | turtle |
-| progi | lizard |
-| progo | frog, toad |
-| progu | spider |
-| pruga | shark |
+| prute | squirrel |
+| tonora | dinosaur |
+| prodo | turtle |
+| produ | lizard |
+| prota | frog, toad |
+| prote | spider |
+| pruda | shark |
 | pruge | dolphin |
 | prugi | seal (animal) |
 | prugo | penguin |
 | prugu | shrimp |
 | bape | mane |
 | pregivi | to roar |
-| progudi | web (of a spider) |
+| protedi | web (of a spider) |
 | payeri | oyster |
-| vasura | tuna |
-| pregori | leopard |
+| prude | tuna |
+| pregeri | leopard |
 | basasari | rhinoceros |
 | ireri | koala |
 | basiri | panda |
-| pregura | gorilla |
+| proga | gorilla |
 | diraru | coyote |
 | vexari | raccoon |
-| prigiru | weasel, ferret |
+| preguru | weasel, ferret |
 | visuri | hedgehog |
-| vaveri | beaver |
+| pruta | beaver |
 | dureru | otter |
 | prepera | buffalo |
 | valeri | pelican |
-| progeri | tortoise |
+| dasari | tortoise |
 | pevori | squid |
 | payuri | coral |
 | vunari | peacock |
@@ -9269,10 +9281,10 @@
 | payeru | mussel |
 | visuru | sea urchin |
 | bisari | llama |
-| prigera | moose, elk |
-| prigeru | antelope |
-| dori | hyena |
-| preguri | chimpanzee |
+| prigira | moose, elk |
+| prigiru | antelope |
+| eheri | hyena |
+| proge | chimpanzee |
 | dirora | orangutan |
 | vunoru | badger |
 | dasuru | mole |

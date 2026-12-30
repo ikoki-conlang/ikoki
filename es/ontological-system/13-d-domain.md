@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.053a_
+_Versión 0.054a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -122,10 +122,9 @@ Lugar y vida.
 | **A** | *dara* universo | *dare* sol | *dari* cielo | *daro* luna |  |
 | **E** | *dera* hierba |  | *deri* plantín, planta joven |  | *deru* mala hierba |
 | **I** | *dira* bosque | *dire* árbol | *diri* naturaleza | *diro* rama | *diru* hoja (de planta) |
-| **O** | *dora* lobo | *dore* jaguar | *dori* hiena | *doro* cuervo |  |
 | **U** | *dura* mar | *dure* río | *duri* lago | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *darera* girasol, *dareri* hierba de San Juan, *dareru* manzanilla, *dirara* hombre lobo, *dirarivi* aullar, *diraru* coyote, *direbi* druida, *direra* roble, *direrasu* bellota, *direri* orquídea, *dirihi* paisaje, *dirora* orangután, *dirovi* podar, *diruri* helecho, *diruro* trébol, *diruru* oruga, *duraba* almirante, *durabu* pirata, *durahi* concha de mar, *durara* pulpo, *durare* langosta (de mar), *durari* medusa, *duraru* estrella de mar, *durava* marina, armada, *durera* hipopótamo, *dureri* carpincho, capibara, *dureru* nutria, *durori* trucha.
+**Palabras más largas:** *darera* girasol, *dareri* hierba de San Juan, *dareru* manzanilla, *dirara* hombre lobo, *dirare* jaguar, *diraru* coyote, *direbi* druida, *direra* roble, *direrasu* bellota, *direri* orquídea, *dirihi* paisaje, *dirora* orangután, *dirovi* podar, *diruri* helecho, *diruro* trébol, *diruru* oruga, *duraba* almirante, *durabu* pirata, *durahi* concha de mar, *durara* pulpo, *durare* langosta (de mar), *durari* medusa, *duraru* estrella de mar, *durava* marina, armada, *durera* hipopótamo, *dureri* carpincho, capibara, *dureru* nutria, *durori* trucha.
 
 ## D-S: Partes de la casa
 
@@ -139,7 +138,7 @@ Lugar y forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* silla | *dosu* banqueta |
 | **U** | *dusa* pasillo | *duse* escalera | *dusi* puerta | *duso* ventana | *dusu* escalón |
 
-**Palabras más largas:** *dasasu* alero, *dasihi* grafiti, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disiri* gorrión, *disisi* mueble, mobiliario, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón.
+**Palabras más largas:** *dasari* tortuga terrestre, *dasasu* alero, *dasihi* grafiti, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disisi* mueble, mobiliario, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 

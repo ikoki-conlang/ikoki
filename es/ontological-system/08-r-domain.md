@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.053a_
+_Versión 0.054a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -35,14 +35,14 @@ Vida y materia.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prapa* agricultura | *prape* ganadería | *prapi* cultivo | *prapo* pesca | *prapu* caza |
-| **E** | *prepa* toro | *prepe* buey | *prepi* ganado | *prepo* ternero | *prepu* cabra |
+| **E** | *prepa* toro | *prepe* buey | *prepi* ganado | *prepo* ternero |  |
 | **I** | *pripa* cosecha |  | *pripi* zafra |  | *pripu* siembra |
 | **O** | *propa* col rizada | *prope* repollo | *propi* espinaca | *propo* lechuga | *propu* rúcula |
-| **U** | *prupa* berenjena | *prupe* pimiento, morrón | *prupi* legumbre | *prupo* pepino | *prupu* remolacha |
+| **U** | *prupa* berenjena | *prupe* pimiento, morrón | *prupi* legumbre, hortaliza | *prupo* pepino | *prupu* remolacha |
 
 **Palabras más largas:** *prapabi* agricultor, *prapibi* campesino, *prapiru* plaga de los cultivos, *prapivi* cultivar, *praposi* anzuelo, *prapovi* pescar, *prepera* búfalo, *prepibi* vaquero, *prepisi* estiércol, *pripasa* cosechadora, *pripuvi* sembrar, *properi* brócoli, *propori* apio, *propuri* perejil, *propuru* cilantro, *pruperi* quimbombó, okra, *prupori* chayote.
 
-## R-T: Insectos y clases
+## R-T: Insectos y bichos pequeños
 
 Vida y tiempo.
 
@@ -50,11 +50,11 @@ Vida y tiempo.
 |---|---|---|---|---|---|
 | **A** | *prata* libélula | *prate* mariposa | *prati* abeja | *prato* avispa | *pratu* mosquito |
 | **E** | *preta* saltamontes | *prete* escarabajo | *preti* hormiga | *preto* grillo | *pretu* pulga |
-| **I** | *prita* cigarra |  | *priti* índole | *prito* mosca |  |
-| **O** | *prota* escorpión, alacrán | *prote* ciempiés | *proti* caracol |  | *protu* piojo |
-| **U** | *pruta* mamífero | *prute* ave | *pruti* vertebrado | *pruto* anfibio | *prutu* invertebrado |
+| **I** | *prita* cigarra | *prite* cucaracha | *priti* insecto | *prito* mosca |  |
+| **O** | *prota* sapo, rana | *prote* araña | *proti* caracol | *proto* lombriz | *protu* piojo |
+| **U** | *pruta* castor | *prute* ardilla | *pruti* ratón, rata |  |  |
 
-**Palabras más largas:** *prateri* polilla, *pratisi* colmena, *prativi* zumbar, *pretira* oso hormiguero, *pretivi* hormiguear.
+**Palabras más largas:** *prateri* polilla, *pratisi* colmena, *prativi* zumbar, *pretira* oso hormiguero, *pretivi* hormiguear, *prititu* larva, *protaki* anfibio, *protedi* telaraña, *proteki* arácnido, *protiki* molusco, *prutiki* roedor, *prutivi* roer.
 
 ## R-K: Los cinco sentidos
 
@@ -104,13 +104,13 @@ Vida y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praga* búho, lechuza | *prage* halcón | *pragi* paloma | *prago* loro | *pragu* murciélago |
-| **E** | *prega* elefante | *prege* oso | *pregi* león | *prego* tigre | *pregu* mono |
-| **I** | *priga* jirafa | *prige* venado, ciervo | *prigi* zorro | *prigo* conejo | *prigu* ardilla |
-| **O** | *proga* dinosaurio | *proge* tortuga | *progi* lagarto | *progo* sapo | *progu* araña |
-| **U** | *pruga* tiburón | *pruge* delfín | *prugi* foca | *prugo* pingüino | *prugu* camarón |
+| **A** | *praga* búho, lechuza | *prage* halcón, gavilán | *pragi* paloma | *prago* loro | *pragu* gorrión |
+| **E** | *prega* oso | *prege* tigre | *pregi* león | *prego* lobo | *pregu* zorro |
+| **I** | *priga* elefante | *prige* jirafa | *prigi* venado, ciervo | *prigo* conejo |  |
+| **O** | *proga* gorila | *proge* chimpancé | *progi* mono |  |  |
+| **U** | *pruga* ballena | *pruge* delfín | *prugi* foca | *prugo* pingüino | *prugu* camarón |
 
-**Palabras más largas:** *pregivi* rugir, *pregori* leopardo, *pregura* gorila, *preguri* chimpancé, *prigera* alce, *prigeru* antílope, *prigiru* comadreja, hurón, *progeri* tortuga terrestre, *progudi* telaraña, *prugira* morsa.
+**Palabras más largas:** *pregeri* leopardo, *pregivi* rugir, *pregovi* aullar, *preguru* comadreja, hurón, *prigira* alce, *prigiru* antílope, *progiki* primate, *prugaki* cetáceo, *prugira* morsa, *pruguki* crustáceo.
 
 ## R-V: La propia vida
 
@@ -202,13 +202,13 @@ Vida y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prada* águila | *prade* ganso | *pradi* pájaro | *prado* pato | *pradu* insecto |
-| **E** | *preda* vaca | *prede* caballo | *predi* oveja | *predo* cerdo | *predu* gallina |
-| **I** | *prida* burro (el animal) | *pride* perro | *pridi* animal, bicho | *prido* gato | *pridu* hámster |
-| **O** | *proda* caimán | *prode* serpiente, culebra | *prodi* reptil | *prodo* ratón | *produ* lombriz |
-| **U** | *pruda* ballena |  | *prudi* pez, pescado |  |  |
+| **A** | *prada* águila | *prade* ganso | *pradi* pájaro | *prado* pato | *pradu* gallina |
+| **E** | *preda* vaca | *prede* caballo | *predi* oveja | *predo* cerdo | *predu* cabra |
+| **I** |  | *pride* perro | *pridi* animal, bicho | *prido* gato | *pridu* hámster |
+| **O** | *proda* caimán, yacaré | *prode* serpiente, culebra | *prodi* reptil | *prodo* tortuga | *produ* lagarto |
+| **U** | *pruda* tiburón | *prude* atún | *prudi* pez, pescado | *prudo* salmón | *prudu* sardina |
 
-**Palabras más largas:** *pradidi* nido, *pradutu* larva, *predavi* mugir, *predeta* yegua, *predetu* potro, *predeva* equitación, *predito* carnero, *preditu* cordero, *preduto* gallo, *predutu* pollito, *preduvi* cacarear, *pridevi* ladrar, *prididi* zoológico, *pridita* hembra, *pridito* macho, *priditu* cría, *pridivi* criar animales, *pridovi* maullar, *prodovi* roer, *prudidi* acuario.
+**Palabras más largas:** *pradidi* nido, *pradiki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predaki* bovino, res, *predavi* mugir, *predeki* equino, *predeta* yegua, *predetu* potro, *predeva* equitación, *predito* carnero, *preditu* cordero, *preduto* chivo, *prideki* canino, cánido, *pridevi* ladrar, *prididi* zoológico, *pridita* hembra, *pridito* macho, *priditu* cría, *pridivi* criar animales, *pridoki* felino, félido, *pridovi* maullar, *prudidi* acuario.
 
 ## R-L: Plantas
 
@@ -284,6 +284,7 @@ Vida y altura.
 | *orivo* | vivo | *oviro* | muerto |
 | *oliro* | fértil | *orilo* | estéril |
 | *ohiro* | revelado | *oriho* | secreto |
+| *orito* | ovíparo | *otiro* | vivíparo |
 | *adiru* | capaz | *urida* | incapaz |
 | *arixu* | pleno | *uxira* | sufrido, sufrimiento |
 | *aliru* | sociable | *urila* | solitario |

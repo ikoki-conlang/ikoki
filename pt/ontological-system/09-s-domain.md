@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.053a_
+_Versão 0.054a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma e matéria.
 | **O** | *sopa* fusão nuclear | *sope* fissão nuclear | *sopi* reação química | *sopo* oxidação | *sopu* corrosão |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sapesi* ozônio, *sepusi* agrotóxico, *sepuvi* envenenar, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
+**Palavras maiores:** *sapesi* ozônio, *sepuri* escorpião, *sepusi* agrotóxico, *sepuvi* envenenar, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 
@@ -151,7 +151,7 @@ Forma e comparação.
 | **O** | *sofa* azul-claro | *sofe* turquesa | *sofi* azul | *sofo* anil | *sofu* azul-escuro |
 | **U** | *sufa* rosa, a cor | *sufe* lilás | *sufi* roxo | *sufo* magenta | *sufu* vinho, a cor |
 
-**Palavras maiores:** *safabi* loiro, *safara* ipê, *safari* açafrão, *safebi* ruivo, *saferi* salmão, *safiru* joaninha, *safusu* sarda, *seferi* pistache, *sifara* cisne, *sifari* margarida, *sifaru* jasmim, *sifasi* alvejante, água sanitária, *sifibi* grisalho, *sofiru* mirtilo, *sufari* flamingo, *sufiri* lavanda.
+**Palavras maiores:** *safabi* loiro, *safara* ipê, *safari* açafrão, *safebi* ruivo, *safiru* joaninha, *safusu* sarda, *seferi* pistache, *sifara* cisne, *sifari* margarida, *sifaru* jasmim, *sifasi* alvejante, água sanitária, *sifibi* grisalho, *sofiru* mirtilo, *sufari* flamingo, *sufiri* lavanda.
 
 ## S-H: Sinais
 

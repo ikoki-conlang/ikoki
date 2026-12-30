@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.594 entradas em 329 assuntos.
+8.606 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -78,13 +78,13 @@
 | prade | ganso |
 | prado | pato |
 | pradi | pássaro |
-| pradu | inseto |
+| priti | inseto |
 | preda | vaca |
 | prede | cavalo |
 | predi | ovelha |
 | predo | porco |
-| predu | galinha |
-| prida | burro, o animal |
+| pradu | galinha |
+| xiviri | burro, o animal |
 | pride | cachorro |
 | pridi | animal, bicho |
 | prido | gato |
@@ -92,36 +92,36 @@
 | proda | jacaré |
 | prode | cobra |
 | prodi | réptil |
-| prodo | rato |
-| produ | minhoca |
-| pruda | baleia |
+| pruti | rato |
+| proto | minhoca |
+| pruga | baleia |
 | prudi | peixe |
-| doro | corvo |
+| ehuri | corvo |
 | prudidi | aquário |
 | prididi | zoológico |
 | priditu | filhote |
 | pridita | fêmea |
 | pridito | macho |
 | predeva | hipismo |
-| preduto | galo |
+| praduto | galo |
 | predeta | égua |
 | predito | carneiro |
-| preputo | bode |
+| preduto | bode |
 | predetu | potro |
-| predutu | pintinho |
+| pradutu | pintinho |
 | preditu | cordeiro |
 | pradidi | ninho |
 | pridevi | latir |
 | bosusa | casco (de animal) |
 | bapo | presa de elefante, marfim do bicho |
 | pridovi | miar |
-| dirarivi | uivar |
+| pregovi | uivar |
 | predavi | mugir |
-| preduvi | cacarejar |
+| praduvi | cacarejar |
 | prifovi | chocar ovos, botar ovo |
 | basovi | farejar |
 | prativi | zumbir |
-| prodovi | roer |
+| prutivi | roer |
 
 ## Análise técnica
 
@@ -1039,46 +1039,46 @@
 | prage | falcão, gavião |
 | pragi | pombo |
 | prago | papagaio |
-| pragu | morcego |
-| prega | elefante |
-| prege | urso |
+| tinuri | morcego |
+| priga | elefante |
+| prega | urso |
 | pregi | leão |
-| prego | tigre |
-| pregu | macaco |
-| priga | girafa |
-| prige | veado |
-| prigi | raposa |
+| prege | tigre |
+| progi | macaco |
+| prige | girafa |
+| prigi | veado |
+| pregu | raposa |
 | prigo | coelho |
-| prigu | esquilo |
-| proga | dinossauro |
-| proge | tartaruga |
-| progi | lagarto |
-| progo | sapo |
-| progu | aranha |
-| pruga | tubarão |
+| prute | esquilo |
+| tonora | dinossauro |
+| prodo | tartaruga |
+| produ | lagarto |
+| prota | sapo |
+| prote | aranha |
+| pruda | tubarão |
 | pruge | golfinho |
 | prugi | foca |
 | prugo | pinguim |
 | prugu | camarão |
 | bape | juba |
 | pregivi | rugir |
-| progudi | teia |
+| protedi | teia |
 | payeri | ostra |
-| vasura | atum |
-| pregori | leopardo |
+| prude | atum |
+| pregeri | leopardo |
 | basasari | rinoceronte |
 | ireri | coala |
 | basiri | panda |
-| pregura | gorila |
+| proga | gorila |
 | diraru | coiote |
 | vexari | guaxinim |
-| prigiru | doninha, furão |
+| preguru | doninha, furão |
 | visuri | ouriço |
-| vaveri | castor |
+| pruta | castor |
 | dureru | lontra |
 | prepera | búfalo |
 | valeri | pelicano |
-| progeri | jabuti |
+| dasari | jabuti |
 | pevori | lula (o molusco) |
 | payuri | coral (do mar) |
 | vunari | pavão |
@@ -1094,10 +1094,10 @@
 | payeru | mexilhão |
 | visuru | ouriço-do-mar |
 | bisari | lhama |
-| prigera | alce |
-| prigeru | antílope |
-| dori | hiena |
-| preguri | chimpanzé |
+| prigira | alce |
+| prigiru | antílope |
+| eheri | hiena |
+| proge | chimpanzé |
 | dirora | orangotango |
 | vunoru | texugo |
 | dasuru | toupeira |
@@ -1315,7 +1315,7 @@
 | dososu | sela |
 | deza | colchão |
 | dososa | trono |
-| disiri | pardal |
+| pragu | pardal |
 | dasiru | lagartixa |
 | potosi | cinzeiro |
 | sikisa | moldura |
@@ -1335,7 +1335,7 @@
 | sifasi | alvejante, água sanitária |
 | irbivasu | ratoeira |
 | prilesi pa vibi | cesto de roupa |
-| sepu pa pradu | inseticida |
+| sepu pa priti | inseticida |
 
 ## Casas públicas
 
@@ -2197,7 +2197,7 @@
 | utira | selvagem |
 | utora | um pouco selvagem |
 | utura | minimamente selvagem |
-| priti | índole |
+| bige | índole |
 | atatu | extremamente maduro |
 | atetu | muito maduro |
 | atitu | maduro, maturidade |
@@ -2952,6 +2952,8 @@
 | oliko | offline |
 | oriho | secreto |
 | oxibo | canhoto |
+| orito | ovíparo |
+| otiro | vivíparo |
 
 ## Contrários, sentidos
 
@@ -3555,7 +3557,7 @@
 | safabi | loiro |
 | safebi | ruivo |
 | sifibi | grisalho |
-| saferi | salmão |
+| prudo | salmão |
 | safara | ipê |
 
 ## Corpo
@@ -5073,7 +5075,7 @@
 | pronu dire | oliveira |
 | vo prudi | cardume |
 | vo prati | enxame |
-| vo dora | matilha, alcateia |
+| vo prego | matilha, alcateia |
 | vo prede | manada |
 | ve tide | nublado |
 | ve dare | ensolarado |
@@ -5811,9 +5813,9 @@
 | prateri | mariposa |
 | pratisi | colmeia |
 | pretira | tamanduá |
-| prote | centopeia |
+| bosuru | centopeia |
 | pebudi | casulo |
-| pradutu | larva |
+| prititu | larva |
 
 ## Instrumentos
 
@@ -6149,7 +6151,7 @@
 | ziri | aparente |
 | ziro | oculto |
 | zarava | fotossíntese |
-| usibaru | barata |
+| prite | barata |
 
 ## Madeira e fibra
 
@@ -6802,16 +6804,26 @@
 | pruvi | taxonomia |
 | pruvo | gênero biológico |
 | pruvu | subespécie |
-| pruta | mamífero |
-| prute | ave |
-| pruti | vertebrado |
-| pruto | anfíbio |
-| prutu | invertebrado |
+| biyaki | mamífero |
+| pradiki | ave |
+| bugeki | vertebrado |
+| protaki | anfíbio |
+| pe bugeki | invertebrado |
 | tara | predador |
 | tare | onívoro |
 | tari | cadeia alimentar |
 | taro | herbívoro |
 | taru | decompositor |
+| prideki | canino, canídeo |
+| pridoki | felino |
+| predaki | bovino |
+| predeki | equino |
+| prutiki | roedor |
+| progiki | primata |
+| prugaki | cetáceo |
+| proteki | aracnídeo |
+| protiki | molusco |
+| pruguki | crustáceo |
 
 ## Música em grupo
 
@@ -6853,7 +6865,7 @@
 | uresu | pingente de gelo |
 | dire | árvore |
 | diru | folha |
-| dora | lobo |
+| prego | lobo |
 | dirara | lobisomem |
 | dareri | erva-de-são-joão |
 | diruro | trevo |
@@ -6866,7 +6878,7 @@
 | durava | marinha |
 | durabu | pirata |
 | duraba | almirante |
-| dore | onça |
+| dirare | onça |
 | durera | hipopótamo |
 | durara | polvo |
 | dureri | capivara |
@@ -7209,7 +7221,7 @@
 | vesisevi | peneirar |
 | vese | frigideira |
 | velava | laçar |
-| vasuru | sardinha |
+| prudu | sardinha |
 | vesa | caldeirão |
 | vusasi | lâmina |
 | vuso | hashi, pauzinhos de comer |
@@ -8735,7 +8747,7 @@
 | sipidi | posto de gasolina |
 | sipidu | tanque, tanque de combustível |
 | sepusi | agrotóxico |
-| prota | escorpião |
+| sepuri | escorpião |
 
 ## Tabuleiro
 
@@ -8942,7 +8954,7 @@
 | pripasa | colheitadeira |
 | prepisi | esterco |
 | prapiru | praga da lavoura |
-| prepu | cabra |
+| predu | cabra |
 | prapibi | camponês |
 
 ## Teste e método

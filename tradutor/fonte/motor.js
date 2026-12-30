@@ -329,7 +329,7 @@ function rascunho(txt,cru){if(!FN)return null;if(!cru){const x=soUma(txt);if(x){
    if(p.w===undefined&&/^(cardume|enxame|manada|matilha|alcateia|bando)s?$/.test(p)&&pro=='de'){o.push({w:'vo'});i++;conta++;continue}
    if(/^bicos?$/.test(p)&&/(pássaro|\bave|\bgal(o|inha)|pato|papagaio|coruja|águia|arara|asas?\b|penas\b)/i.test(txt)){o.push({w:'bapu',n:1,k:'c'});conta++;continue}
    if(/^baratas?$/.test(p)&&!/^(a|as|uma|umas|da|das|duas|muitas|essa|esta|matar|matei|matou|de)$/.test(ant||'')&&ant){o.push({w:FN.get('barato')?.w||'aminu',q:1});conta++;continue}
-   if(/^barata(s)?$/.test(p)&&/^(a|as|uma|umas|da|das|duas|muitas|essa|esta|matar|matei|matou)$/.test(ant||'')){o.push({w:'usibaru',n:1,k:'c'});conta++;continue}
+   if(/^barata(s)?$/.test(p)&&/^(a|as|uma|umas|da|das|duas|muitas|essa|esta|matar|matei|matou)$/.test(ant||'')){o.push({w:'prite',n:1,k:'c'});conta++;continue}
    if(p=='serra'&&/^(a|na|da|à|pela|uma)$/.test(ant||'')&&!/(cort|madeira|martelo|ferramenta|elétrica|marceneir|carpinteir|lâmina)/i.test(txt)){o.push({w:'yada',n:1,k:'c'});conta++;continue}
    if(/^larg[oa]s?$/.test(p)&&!(/^(o|a|os|as|esse|isso|ele|ela|eu|me|te|não)$/.test(ant||''))&&ant&&!/^(o|a|os|as|esse|essa|isso|meu|minha|tudo|do|da)$/.test(pro||'')){o.push({w:'anixu',q:1});conta++;continue}
    if(ant=='de'&&o.at(-1)?.w=='pa'&&!FV.has(p)&&/^pa /.test(FN.get(p)?.w||'')){o.push({w:FN.get(p).w.slice(3),n:1,k:'c'});conta++;continue}

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.053a_
+_Versão 0.054a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -129,7 +129,7 @@ Fazer e fazer.
 | **O** | *vova* solda | *vove* parafuso | *vovi* rosca | *vovo* porca de parafuso | *vovu* encaixe |
 | **U** | *vuva* prumo |  | *vuvi* esquadro |  | *vuvu* nível de bolha |
 
-**Palavras maiores:** *vaveri* castor, *vavevi* serrar, *vavidi* galpão, *vavidu* caixa de ferramentas, *vovabi* soldador, *vovavi* soldar, *vovevi* parafusar, *vovuvi* encaixar.
+**Palavras maiores:** *vavevi* serrar, *vavidi* galpão, *vavidu* caixa de ferramentas, *vovabi* soldador, *vovavi* soldar, *vovevi* parafusar, *vovuvi* encaixar.
 
 ## V-R: Lavoura, luta e perigo
 
@@ -157,7 +157,7 @@ Fazer e forma.
 | **O** | *vosa* tigela | *vose* prato | *vosi* xícara | *voso* copo | *vosu* pires |
 | **U** | *vusa* faca | *vuse* colher | *vusi* garfo |  | *vusu* palito de dente |
 
-**Palavras maiores:** *vasesa* barril, *vasosi* rolha, *vasura* atum, *vasuru* sardinha, *vasusi* tampa, *vesisa* escorredor, *vesise* peneira, *vesisi* utensílio de cozinha, *vesiso* coador, *visadi* casa de máquinas, *viseri* pica-pau, *visevi* martelar, *visosi* argola de chaves, chaveiro, *visovi* trancar, *visuri* ouriço, *visuru* ouriço-do-mar, *visusi* grampeador, *visusu* tachinha, percevejo de parede, *visuvi* pregar, *vosesa* lava-louças, *vosiri* tulipa, *vososa* jarra, *vusasi* lâmina, *vusasu* canivete, *vusesa* concha.
+**Palavras maiores:** *vasesa* barril, *vasosi* rolha, *vasusi* tampa, *vesisa* escorredor, *vesise* peneira, *vesisi* utensílio de cozinha, *vesiso* coador, *visadi* casa de máquinas, *viseri* pica-pau, *visevi* martelar, *visosi* argola de chaves, chaveiro, *visovi* trancar, *visuri* ouriço, *visuru* ouriço-do-mar, *visusi* grampeador, *visusu* tachinha, percevejo de parede, *visuvi* pregar, *vosesa* lava-louças, *vosiri* tulipa, *vososa* jarra, *vusasi* lâmina, *vusasu* canivete, *vusesa* concha.
 
 ## V-F: Funções
 

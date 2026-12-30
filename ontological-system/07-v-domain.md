@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -129,7 +129,7 @@ Making and making.
 | **O** | *vova* weld | *vove* screw | *vovi* thread | *vovo* nut | *vovu* fitting |
 | **U** | *vuva* plumb line |  | *vuvi* square |  | *vuvu* spirit level |
 
-**Longer words:** *vaveri* beaver, *vavevi* to saw, *vavidi* shed, *vavidu* toolbox, *vovabi* welder, *vovavi* to weld, *vovevi* to screw, *vovuvi* to fit together.
+**Longer words:** *vavevi* to saw, *vavidi* shed, *vavidu* toolbox, *vovabi* welder, *vovavi* to weld, *vovevi* to screw, *vovuvi* to fit together.
 
 ## V-R: Farming, fighting and danger
 
@@ -157,7 +157,7 @@ Making and form.
 | **O** | *vosa* bowl | *vose* plate | *vosi* cup | *voso* glass | *vosu* saucer |
 | **U** | *vusa* knife | *vuse* spoon | *vusi* fork |  | *vusu* toothpick |
 
-**Longer words:** *vasesa* barrel, *vasosi* cork, *vasura* tuna, *vasuru* sardine, *vasusi* lid, *vesisa* colander, *vesise* sieve, *vesisi* kitchen utensil, *vesiso* strainer, *visadi* engine room, *viseri* woodpecker, *visevi* to hammer, *visosi* key ring, *visovi* to lock, *visuri* hedgehog, *visuru* sea urchin, *visusi* stapler, *visusu* thumbtack, *visuvi* to nail, *vosesa* dishwasher, *vosiri* tulip, *vososa* pitcher, jug, *vusasi* blade, *vusasu* pocketknife, *vusesa* ladle.
+**Longer words:** *vasesa* barrel, *vasosi* cork, *vasusi* lid, *vesisa* colander, *vesise* sieve, *vesisi* kitchen utensil, *vesiso* strainer, *visadi* engine room, *viseri* woodpecker, *visevi* to hammer, *visosi* key ring, *visovi* to lock, *visuri* hedgehog, *visuru* sea urchin, *visusi* stapler, *visusu* thumbtack, *visuvi* to nail, *vosesa* dishwasher, *vosiri* tulip, *vososa* pitcher, jug, *vusasi* blade, *vusasu* pocketknife, *vusesa* ladle.
 
 ## V-F: Job roles
 

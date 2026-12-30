@@ -14,7 +14,7 @@ A root and an ending make a more specific word. The endings are in [the nominal 
 | **-ti** | moment | *tinu* night | *tinuti* small hours |
 | **-hi** | sound or information | *daki* school | *dakihi* enrollment |
 | **-vi** | action | *geri* music | *gerivi* to play |
-| **-ri** | life | *disi* house | *disiri* sparrow |
+| **-ri** | life | *disi* house | *pragu* sparrow |
 
 ## Guess the meaning
 

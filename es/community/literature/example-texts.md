@@ -1032,7 +1032,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Preduto ehu, la dare ize zes yanedi. | El gallo canta, y el sol sube sobre la loma. |
+| Praduto ehu, la dare ize zes yanedi. | El gallo canta, y el sol sube sobre la loma. |
 | Dureri gi epe yile, po une buti. | El carpincho está al lado del estanque, con tres crías. |
 | Ovirori ope, ze. | Un buitre gira, en lo alto. |
 | Uta telo adi, la na pridi eyi pu dixi. | Después llega la llovizna, y todos los animales vuelven al establo. |

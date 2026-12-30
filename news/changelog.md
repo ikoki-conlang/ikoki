@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.054a (December 2026)
+
+The animals are in order, and every row has a mother.
+
+- **The general rule:** the more central the word, the shorter. The main animals have four letters, the less common ones have a root and an ending: *prege* tiger, *pregeri* leopard.
+- **Fifteen rows of animals, each one of a single kind:** *pruda* shark, *prude* tuna, *prudi* fish, *prudo* salmon, *prudu* sardine. Of the 68 in four letters, 40 stayed where they were.
+- **A new ending, *-ki*,** the class of: *prido* cat, *pridoki* feline; *pruti* mouse, *prutiki* rodent; *biya* breast milk, *biyaki* mammal.
+- *orito* egg-laying and *otiro* live-bearing, a new pair of opposites.
+- What you have already studied in the app follows the words to their new places.
+
 ## 0.053a (December 2026)
 
 A round of moving words: the shape of a word now tells better what kind of idea it is.

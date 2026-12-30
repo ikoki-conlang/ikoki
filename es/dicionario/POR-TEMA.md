@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-8594 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
+8606 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -912,13 +912,13 @@
 
 | Palabra | Español |
 |---|---|
-| doro | cuervo |
+| ehuri | cuervo |
 | prada | águila |
 | prade | ganso |
 | pradi | pájaro |
 | pradidi | nido |
 | prado | pato |
-| pradu | insecto |
+| priti | insecto |
 | preda | vaca |
 | prede | caballo |
 | predeta | yegua |
@@ -928,11 +928,11 @@
 | predito | carnero |
 | preditu | cordero |
 | predo | cerdo |
-| predu | gallina |
-| preduto | gallo |
-| predutu | pollito |
-| preputo | chivo |
-| prida | burro (el animal) |
+| pradu | gallina |
+| praduto | gallo |
+| pradutu | pollito |
+| preduto | chivo |
+| xiviri | burro (el animal) |
 | pride | perro |
 | pridevi | ladrar |
 | pridi | animal, bicho |
@@ -945,21 +945,21 @@
 | proda | caimán, yacaré |
 | prode | serpiente, culebra |
 | prodi | reptil |
-| prodo | ratón, rata |
-| produ | lombriz |
-| pruda | ballena |
+| pruti | ratón, rata |
+| proto | lombriz |
+| pruga | ballena |
 | prudi | pez, pescado |
 | prudidi | acuario |
 | bosusa | pezuña, casco de animal |
 | bapo | colmillo |
 | pridovi | maullar |
-| dirarivi | aullar |
+| pregovi | aullar |
 | predavi | mugir |
-| preduvi | cacarear |
+| praduvi | cacarear |
 | prifovi | poner huevos, empollar huevos |
 | basovi | olfatear |
 | prativi | zumbar |
-| prodovi | roer |
+| prutivi | roer |
 
 ## Animales salvajes
 
@@ -969,46 +969,46 @@
 | prage | halcón, gavilán |
 | pragi | paloma |
 | prago | loro |
-| pragu | murciélago |
-| prega | elefante |
-| prege | oso |
+| tinuri | murciélago |
+| priga | elefante |
+| prega | oso |
 | pregi | león |
 | bape | melena |
 | pregivi | rugir |
-| prego | tigre |
-| pregu | mono |
-| priga | jirafa |
-| prige | venado, ciervo |
-| prigi | zorro |
+| prege | tigre |
+| progi | mono |
+| prige | jirafa |
+| prigi | venado, ciervo |
+| pregu | zorro |
 | prigo | conejo |
-| prigu | ardilla |
-| proga | dinosaurio |
-| proge | tortuga |
-| progi | lagarto |
-| progo | sapo, rana |
-| progu | araña |
-| progudi | telaraña |
-| pruga | tiburón |
+| prute | ardilla |
+| tonora | dinosaurio |
+| prodo | tortuga |
+| produ | lagarto |
+| prota | sapo, rana |
+| prote | araña |
+| protedi | telaraña |
+| pruda | tiburón |
 | pruge | delfín |
 | prugi | foca |
 | prugo | pingüino |
 | prugu | camarón |
 | payeri | ostra |
-| vasura | atún |
-| pregori | leopardo |
+| prude | atún |
+| pregeri | leopardo |
 | basasari | rinoceronte |
 | ireri | koala |
 | basiri | panda |
-| pregura | gorila |
+| proga | gorila |
 | diraru | coyote |
 | vexari | mapache |
-| prigiru | comadreja, hurón |
+| preguru | comadreja, hurón |
 | visuri | erizo |
-| vaveri | castor |
+| pruta | castor |
 | dureru | nutria |
 | prepera | búfalo |
 | valeri | pelícano |
-| progeri | tortuga terrestre |
+| dasari | tortuga terrestre |
 | pevori | calamar |
 | payuri | coral (marino) |
 | vunari | pavo real |
@@ -1024,10 +1024,10 @@
 | payeru | mejillón |
 | visuru | erizo de mar |
 | bisari | llama (el animal) |
-| prigera | alce |
-| prigeru | antílope |
-| dori | hiena |
-| preguri | chimpancé |
+| prigira | alce |
+| prigiru | antílope |
+| eheri | hiena |
+| proge | chimpancé |
 | dirora | orangután |
 | vunoru | tejón |
 | dasuru | topo |
@@ -1329,7 +1329,7 @@
 | desu | sótano |
 | disa | edificio |
 | disi | casa |
-| disiri | gorrión |
+| pragu | gorrión |
 | proti | caracol |
 | disisi | mueble, mobiliario |
 | dosa | cama |
@@ -1400,7 +1400,7 @@
 | sifasi | lavandina, lejía |
 | irbivasu | ratonera, trampa para ratones |
 | prilesi pa vibi | cesto de ropa |
-| sepu pa pradu | insecticida |
+| sepu pa priti | insecticida |
 
 ## Celebraciones
 
@@ -1580,7 +1580,7 @@
 | safara | lapacho |
 | safe | anaranjado (el color) |
 | safebi | pelirrojo |
-| saferi | salmón |
+| prudo | salmón |
 | safi | rojo |
 | safiru | mariquita, catarina |
 | safu | marrón, café (el color) |
@@ -2236,7 +2236,7 @@
 | libi | gracia (de lo gracioso) |
 | mimi | modo de pensar |
 | miti | trato con los demás |
-| priti | índole |
+| bige | índole |
 | ubaba | extremadamente loco |
 | ubeba | muy loco |
 | ubiba | loco, locura |
@@ -3139,6 +3139,8 @@
 | oliko | sin conexión |
 | oriho | secreto |
 | oxibo | zurdo |
+| orito | ovíparo |
+| otiro | vivíparo |
 
 ## Contrarios, valor y juicio
 
@@ -5264,7 +5266,7 @@
 | vo bame | legislación |
 | vo bame pa hagu | código civil |
 | vo bame pa hega | código penal |
-| vo dora | jauría, manada de lobos |
+| vo prego | jauría, manada de lobos |
 | vo prati | enjambre |
 | vo prede | tropilla, manada de caballos |
 | vo prudi | cardumen |
@@ -5970,9 +5972,9 @@
 | pretu | pulga |
 | prita | cigarra |
 | prito | mosca |
-| prote | ciempiés |
+| bosuru | ciempiés |
 | pebudi | capullo (de insecto) |
-| pradutu | larva |
+| prititu | larva |
 
 ## Instrumentos
 
@@ -6336,7 +6338,7 @@
 | Palabra | Español |
 |---|---|
 | usibari | hongo, seta |
-| usibaru | cucaracha |
+| prite | cucaracha |
 | zara | luz |
 | zarare | luciérnaga |
 | zarava | fotosíntesis |
@@ -6997,11 +6999,11 @@
 
 | Palabra | Español |
 |---|---|
-| pruta | mamífero |
-| prute | ave |
-| pruti | vertebrado |
-| pruto | anfibio |
-| prutu | invertebrado |
+| biyaki | mamífero |
+| pradiki | ave |
+| bugeki | vertebrado |
+| protaki | anfibio |
+| pe bugeki | invertebrado |
 | pruva | reino biológico |
 | pruve | familia biológica |
 | pruvi | taxonomía |
@@ -7017,6 +7019,16 @@
 | teri | medio ambiente |
 | tero | contaminación |
 | teru | deforestación |
+| prideki | canino, cánido |
+| pridoki | felino, félido |
+| predaki | bovino, res |
+| predeki | equino |
+| prutiki | roedor |
+| progiki | primate |
+| prugaki | cetáceo |
+| proteki | arácnido |
+| protiki | molusco |
+| pruguki | crustáceo |
 
 ## Música en grupo
 
@@ -7051,8 +7063,8 @@
 | daro | luna |
 | dira | bosque |
 | dirara | hombre lobo |
-| dore | jaguar |
-| dora | lobo |
+| dirare | jaguar |
+| prego | lobo |
 | dire | árbol |
 | direbi | druida |
 | direra | roble |
@@ -7268,7 +7280,7 @@
 | vasi | caja |
 | vaso | botella |
 | vasu | lata, frasco |
-| vasuru | sardina |
+| prudu | sardina |
 | lafa | cadena |
 | velava | enlazar |
 | vesa | caldero |
@@ -8818,7 +8830,7 @@
 | sepi | sustancia |
 | sepo | ácido |
 | sepu | veneno |
-| prota | escorpión, alacrán |
+| sepuri | escorpión, alacrán |
 | sepusi | pesticida |
 | sipi | combustible |
 | sipidi | gasolinera |
@@ -9042,7 +9054,7 @@
 | prepibi | vaquero, tropero |
 | prepisi | estiércol |
 | prepo | ternero |
-| prepu | cabra |
+| predu | cabra |
 | pripa | cosecha |
 | pripasa | cosechadora |
 | pripi | zafra |

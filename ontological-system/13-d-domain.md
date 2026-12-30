@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -122,10 +122,9 @@ Place and life.
 | **A** | *dara* universe | *dare* sun | *dari* sky | *daro* moon |  |
 | **E** | *dera* herb |  | *deri* seedling |  | *deru* weed |
 | **I** | *dira* forest | *dire* tree | *diri* nature | *diro* branch | *diru* leaf |
-| **O** | *dora* wolf | *dore* jaguar | *dori* hyena | *doro* raven, crow |  |
 | **U** | *dura* sea | *dure* river | *duri* lake | *duro* stream | *duru* puddle |
 
-**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirarivi* to howl, *diraru* coyote, *direbi* druid, *direra* oak, *direrasu* acorn, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
+**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *diraru* coyote, *direbi* druid, *direra* oak, *direrasu* acorn, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -139,7 +138,7 @@ Place and form.
 | **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
 | **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
 
-**Longer words:** *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disisi* piece of furniture, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony.
+**Longer words:** *dasari* tortoise, *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disisi* piece of furniture, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.053a_
+_バージョン0.054a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -129,7 +129,7 @@ _バージョン0.053a_
 | **O** | *vova* 溶接 | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手 |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vaveri* ビーバー、*vavevi* のこぎりで切る、*vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
+**もっと長い単語：** *vavevi* のこぎりで切る、*vavidi* 物置、*vavidu* 道具箱、*vovabi* 溶接工、*vovavi* 溶接する、*vovevi* ねじで締める、*vovuvi* はめ込む。
 
 ## V-R：栽培・戦い・危険
 
@@ -157,7 +157,7 @@ _バージョン0.053a_
 | **O** | *vosa* どんぶり | *vose* 皿 | *vosi* カップ | *voso* コップ | *vosu* 受け皿 |
 | **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク |  | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasosi* コルク栓、*vasura* マグロ、*vasuru* いわし、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*viseri* キツツキ、*visevi* 金づちで打つ、*visosi* キーホルダー、*visovi* 鍵をかける、*visuri* ハリネズミ、*visuru* ウニ、*visusi* ホッチキス、*visusu* 画びょう、*visuvi* くぎを打つ、*vosesa* 食洗機、*vosiri* チューリップ、*vososa* 水差し、*vusasi* 刃、*vusasu* ポケットナイフ、*vusesa* お玉。
+**もっと長い単語：** *vasesa* 樽、*vasosi* コルク栓、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*visadi* 機関室、*viseri* キツツキ、*visevi* 金づちで打つ、*visosi* キーホルダー、*visovi* 鍵をかける、*visuri* ハリネズミ、*visuru* ウニ、*visusi* ホッチキス、*visusu* 画びょう、*visuvi* くぎを打つ、*vosesa* 食洗機、*vosiri* チューリップ、*vososa* 水差し、*vusasi* 刃、*vusasu* ポケットナイフ、*vusesa* お玉。
 
 ## V-F：職務
 

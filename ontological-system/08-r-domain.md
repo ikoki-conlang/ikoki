@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -35,14 +35,14 @@ Life and matter.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prapa* agriculture | *prape* livestock farming | *prapi* cultivation | *prapo* fishing | *prapu* hunting |
-| **E** | *prepa* bull | *prepe* ox | *prepi* cattle | *prepo* calf | *prepu* goat |
-| **I** | *pripa* harvest |  | *pripi* crop |  | *pripu* sowing |
+| **E** | *prepa* bull | *prepe* ox | *prepi* cattle | *prepo* calf |  |
+| **I** | *pripa* harvest |  | *pripi* crop, harvest yield |  | *pripu* sowing |
 | **O** | *propa* kale | *prope* cabbage | *propi* spinach | *propo* lettuce | *propu* arugula |
-| **U** | *prupa* eggplant | *prupe* bell pepper | *prupi* legume | *prupo* cucumber | *prupu* beet |
+| **U** | *prupa* eggplant | *prupe* bell pepper | *prupi* legume, vegetable | *prupo* cucumber | *prupu* beet |
 
 **Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *praposi* fishhook, *prapovi* to fish, *prepera* buffalo, *prepibi* cowboy, *prepisi* manure, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery, *propuri* parsley, *propuru* cilantro, *pruperi* okra, *prupori* chayote.
 
-## R-T: Insects and classes
+## R-T: Insects and small creatures
 
 Life and time.
 
@@ -50,11 +50,11 @@ Life and time.
 |---|---|---|---|---|---|
 | **A** | *prata* dragonfly | *prate* butterfly | *prati* bee | *prato* wasp | *pratu* mosquito |
 | **E** | *preta* grasshopper | *prete* beetle | *preti* ant | *preto* cricket | *pretu* flea |
-| **I** | *prita* cicada |  | *priti* disposition | *prito* fly |  |
-| **O** | *prota* scorpion | *prote* centipede | *proti* snail |  | *protu* louse |
-| **U** | *pruta* mammal | *prute* bird | *pruti* vertebrate | *pruto* amphibian | *prutu* invertebrate |
+| **I** | *prita* cicada | *prite* cockroach | *priti* insect | *prito* fly |  |
+| **O** | *prota* frog, toad | *prote* spider | *proti* snail | *proto* earthworm, worm | *protu* louse |
+| **U** | *pruta* beaver | *prute* squirrel | *pruti* mouse, rat |  |  |
 
-**Longer words:** *prateri* moth, *pratisi* beehive, *prativi* to buzz, *pretira* anteater, *pretivi* to tingle.
+**Longer words:** *prateri* moth, *pratisi* beehive, *prativi* to buzz, *pretira* anteater, *pretivi* to tingle, *prititu* larva, *protaki* amphibian, *protedi* web (of a spider), *proteki* arachnid, *protiki* mollusk, *prutiki* rodent, *prutivi* to gnaw.
 
 ## R-K: The five senses
 
@@ -104,13 +104,13 @@ Life and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praga* owl | *prage* falcon | *pragi* pigeon | *prago* parrot | *pragu* bat |
-| **E** | *prega* elephant | *prege* bear | *pregi* lion | *prego* tiger | *pregu* monkey |
-| **I** | *priga* giraffe | *prige* deer | *prigi* fox | *prigo* rabbit | *prigu* squirrel |
-| **O** | *proga* dinosaur | *proge* turtle | *progi* lizard | *progo* frog | *progu* spider |
-| **U** | *pruga* shark | *pruge* dolphin | *prugi* seal | *prugo* penguin | *prugu* shrimp |
+| **A** | *praga* owl | *prage* falcon, hawk | *pragi* pigeon, dove | *prago* parrot | *pragu* sparrow |
+| **E** | *prega* bear | *prege* tiger | *pregi* lion | *prego* wolf | *pregu* fox |
+| **I** | *priga* elephant | *prige* giraffe | *prigi* deer | *prigo* rabbit |  |
+| **O** | *proga* gorilla | *proge* chimpanzee | *progi* monkey |  |  |
+| **U** | *pruga* whale | *pruge* dolphin | *prugi* seal (animal) | *prugo* penguin | *prugu* shrimp |
 
-**Longer words:** *pregivi* to roar, *pregori* leopard, *pregura* gorilla, *preguri* chimpanzee, *prigera* moose, elk, *prigeru* antelope, *prigiru* weasel, ferret, *progeri* tortoise, *progudi* web, *prugira* walrus.
+**Longer words:** *pregeri* leopard, *pregivi* to roar, *pregovi* to howl, *preguru* weasel, ferret, *prigira* moose, elk, *prigiru* antelope, *progiki* primate, *prugaki* cetacean, *prugira* walrus, *pruguki* crustacean.
 
 ## R-V: Life itself
 
@@ -202,13 +202,13 @@ Life and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prada* eagle | *prade* goose | *pradi* bird | *prado* duck | *pradu* insect |
-| **E** | *preda* cow | *prede* horse | *predi* sheep | *predo* pig | *predu* chicken |
-| **I** | *prida* donkey | *pride* dog | *pridi* animal | *prido* cat | *pridu* hamster |
-| **O** | *proda* alligator | *prode* snake | *prodi* reptile | *prodo* mouse | *produ* earthworm |
-| **U** | *pruda* whale |  | *prudi* fish |  |  |
+| **A** | *prada* eagle | *prade* goose | *pradi* bird | *prado* duck | *pradu* chicken, hen |
+| **E** | *preda* cow | *prede* horse | *predi* sheep | *predo* pig | *predu* goat |
+| **I** |  | *pride* dog | *pridi* animal | *prido* cat | *pridu* hamster |
+| **O** | *proda* alligator, caiman | *prode* snake | *prodi* reptile | *prodo* turtle | *produ* lizard |
+| **U** | *pruda* shark | *prude* tuna | *prudi* fish | *prudo* salmon | *prudu* sardine |
 
-**Longer words:** *pradidi* nest, *pradutu* larva, *predavi* to moo, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* rooster, *predutu* chick, *preduvi* to cluck, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *pridovi* to meow, *prodovi* to gnaw, *prudidi* aquarium.
+**Longer words:** *pradidi* nest, *pradiki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predaki* bovine, *predavi* to moo, *predeki* equine, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* billy goat, *prideki* canine, canid, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *pridoki* feline, *pridovi* to meow, *prudidi* aquarium.
 
 ## R-L: Plants
 
@@ -284,6 +284,7 @@ Life and height.
 | *orivo* | alive | *oviro* | dead |
 | *oliro* | fertile | *orilo* | sterile |
 | *ohiro* | revealed | *oriho* | secret |
+| *orito* | egg-laying | *otiro* | live-bearing |
 | *adiru* | capable | *urida* | incapable |
 | *arixu* | thriving | *uxira* | suffering |
 | *aliru* | sociable | *urila* | solitary |

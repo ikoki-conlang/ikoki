@@ -14,7 +14,7 @@
 | **-ti** | 時 | *tinu* 夜 | *tinuti* 明け方前 |
 | **-hi** | 音・情報 | *daki* 学校 | *dakihi* 入学手続き |
 | **-vi** | 動作 | *geri* 音楽 | *gerivi* 演奏する |
-| **-ri** | 生き物 | *disi* 家 | *disiri* すずめ |
+| **-ri** | 生き物 | *dure* 川 | *dureri* カピバラ |
 
 ## 意味を推理する
 

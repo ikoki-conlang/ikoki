@@ -1032,7 +1032,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Preduto ehu, la dare ize zes yanedi. | O galo canta, e o sol sobe em cima da coxilha. |
+| Praduto ehu, la dare ize zes yanedi. | O galo canta, e o sol sobe em cima da coxilha. |
 | Dureri gi epe yile, po une buti. | A capivara está ao lado do açude, com três filhotes. |
 | Ovirori ope, ze. | Um urubu gira, no alto. |
 | Uta telo adi, la na pridi eyi pu dixi. | Depois a garoa chega, e todos os bichos voltam para a estrebaria. |

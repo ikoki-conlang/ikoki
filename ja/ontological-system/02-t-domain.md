@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.053a_
+_バージョン0.054a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ _バージョン0.053a_
 | **O** | *tona* 遠い未来 | *tone* 未来 | *toni* 現在 | *tono* 過去 | *tonu* 大昔 |
 | **U** | *tuna* 時間（一時間） | *tune* 分（ふん） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
 
-**もっと長い単語：** *tinesu* 露、*tinuti* 明け方前。
+**もっと長い単語：** *tinesu* 露、*tinuri* こうもり、*tinuti* 明け方前、*tonora* 恐竜。
 
 ## T-D：気候と季節
 
@@ -203,5 +203,6 @@ _バージョン0.053a_
 | *atizu* | 明日 | *uzita* | 昨日 |
 | *otixo* | 勝利 | *oxito* | 敗北 |
 | *opito* | 合意 | *otipo* | 対立 |
+| *orito* | 卵生の | *otiro* | 胎生の |
 | *apitu* | 新鮮な | *utipa* | 腐った |
 | *atixu* | 忍耐強い | *uxita* | せっかちな |

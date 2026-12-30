@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.053a_
+_Versão 0.054a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Tempo e quantidade.
 | **O** | *tona* futuro distante, porvir | *tone* futuro | *toni* presente | *tono* passado | *tonu* passado distante |
 | **U** | *tuna* hora | *tune* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palavras maiores:** *tinesu* orvalho, *tinuti* madrugada.
+**Palavras maiores:** *tinesu* orvalho, *tinuri* morcego, *tinuti* madrugada, *tonora* dinossauro.
 
 ## T-D: Clima e estações
 
@@ -203,5 +203,6 @@ Tempo e tempo.
 | *atizu* | amanhã | *uzita* | ontem |
 | *otixo* | vitória | *oxito* | derrota |
 | *opito* | acordo | *otipo* | conflito |
+| *orito* | ovíparo | *otiro* | vivíparo |
 | *apitu* | fresco | *utipa* | estragado |
 | *atixu* | paciente | *uxita* | impaciente |

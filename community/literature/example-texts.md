@@ -1032,7 +1032,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Preduto ehu, la dare ize zes yanedi. | The rooster crows, and the sun rises over the hill. | O galo canta, e o sol sobe em cima da coxilha. |
+| Praduto ehu, la dare ize zes yanedi. | The rooster crows, and the sun rises over the hill. | O galo canta, e o sol sobe em cima da coxilha. |
 | Dureri gi epe yile, po une buti. | The capybara is beside the pond, with three pups. | A capivara está ao lado do açude, com três filhotes. |
 | Ovirori ope, ze. | A vulture circles, up high. | Um urubu gira, no alto. |
 | Uta telo adi, la na pridi eyi pu dixi. | Then the drizzle arrives, and all the animals return to the stable. | Depois a garoa chega, e todos os bichos voltam para a estrebaria. |

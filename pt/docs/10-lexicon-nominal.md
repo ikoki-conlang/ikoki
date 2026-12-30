@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · Português · [Español](../../es/docs/10-lexicon-nominal.md) · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versão 0.053a_
+_Versão 0.054a_
 
 ## Visão geral
 
-O dicionário tem 8.594 entradas. 3.427 são nomes de duas sílabas, 1.424 são qualidades em pares de contrários, e o resto é gramática, ações, palavras maiores e compostos.
+O dicionário tem 8.606 entradas. 3.422 são nomes de duas sílabas, 1.424 são qualidades em pares de contrários, e o resto é gramática, ações, palavras maiores e compostos.
 
 - [Por assunto](../../dicionario/POR-ASSUNTO.md)
 - [CSV](../../dicionario/dicionario.csv) e [JSON](../../dicionario/dicionario.json), com sentidos em inglês, português, espanhol e japonês
@@ -29,7 +29,7 @@ O dicionário tem 8.594 entradas. 3.427 são nomes de duas sílabas, 1.424 são 
 | **-ti** | momento | *tinu* noite | *tinuti* madrugada |
 | **-hi** | som ou informação | *daki* escola, colégio | *dakihi* matrícula, inscrição |
 | **-vi** | ação | *geri* música | *gerivi* tocar |
-| **-ri** | vida | *disi* casa | *disiri* pardal |
+| **-ri** | vida | *dure* rio | *dureri* capivara |
 
 A vogal do final mede: *a* grande, *i* normal, *u* pequeno.
 

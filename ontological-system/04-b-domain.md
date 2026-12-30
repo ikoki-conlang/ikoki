@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -107,9 +107,11 @@ Person and rhythm.
 |---|---|---|---|---|---|
 | **A** | *baga* eyelid | *bage* pupil of the eye | *bagi* nostril | *bago* gums (of the mouth) | *bagu* lip |
 | **E** | *bega* armpit |  | *begi* fist | *bego* palm of the hand, palm | *begu* nail, fingernail |
-| **I** |  |  | *bigi* temperament |  |  |
+| **I** |  | *bige* disposition | *bigi* temperament |  |  |
 | **O** | *boga* thigh | *boge* calf of the leg | *bogi* ankle | *bogo* heel | *bogu* sole of the foot |
 | **U** | *buga* skeleton | *buge* spine, backbone | *bugi* collarbone |  |  |
+
+**Longer words:** *bugeki* vertebrate.
 
 ## B-V: Gestures and senses
 
@@ -150,7 +152,7 @@ Person and form.
 | **I** | *bisa* neck | *bise* chest | *bisi* body | *biso* belly | *bisu* waist |
 | **O** | *bosa* hip | *bose* leg | *bosi* knee | *boso* foot | *bosu* toe |
 
-**Longer words:** *basasari* rhinoceros, *basavi* to nod, *basihi* to wink, wink, *basiri* panda, *basiva* to stare, *basivu* to peek, *basora* tapir, *basovi* to sniff, *basuseri* toucan, *besesu* wrist, *besevi* to do push-ups, push-up, *besosi* racket, *besoso* to applaud, *besovi* to shake hands, handshake, *besuse* thumb, *besuso* ring finger, *besusu* little finger, *besuvi* to scratch an itch, *bisari* llama, *bisisa* bark, *bisisi* prosthesis, *bisodi* navel, belly button, *bisovi* to do sit-ups, sit-up, *bosadi* groin, *boseri* heron, *bosevi* to crouch, to squat, *bosisi* knee pad, *bosivi* to crawl, *bosodi* footprint, *bosohi* sound of footsteps, *bososi* pedal, *bosovi* to stumble, to trip, *bosusa* hoof.
+**Longer words:** *basasari* rhinoceros, *basavi* to nod, *basihi* to wink, wink, *basiri* panda, *basiva* to stare, *basivu* to peek, *basora* tapir, *basovi* to sniff, *basuseri* toucan, *besesu* wrist, *besevi* to do push-ups, push-up, *besosi* racket, *besoso* to applaud, *besovi* to shake hands, handshake, *besuse* thumb, *besuso* ring finger, *besusu* little finger, *besuvi* to scratch an itch, *bisari* llama, *bisisa* bark, *bisisi* prosthesis, *bisodi* navel, belly button, *bisovi* to do sit-ups, sit-up, *bosadi* groin, *boseri* heron, *bosevi* to crouch, to squat, *bosisi* knee pad, *bosivi* to crawl, *bosodi* footprint, *bosohi* sound of footsteps, *bososi* pedal, *bosovi* to stumble, to trip, *bosuru* centipede, *bosusa* hoof.
 
 ## B-F: Face and back
 
@@ -241,7 +243,7 @@ Person and depth.
 | **O** | *boya* to bleed | *boye* to cry |  | *boyo* to sweat | *boyu* to drool |
 | **U** | *buya* skin | *buye* fat | *buyi* muscle | *buyo* nerve | *buyu* bone |
 
-**Longer words:** *bayaru* tick, *bayasi* sanitary pad, *bayati* menstruation, menstrual period, *bayevi* to water, *bayosi* deodorant, *bayuvi* to spit, *beyesa* varicose veins, *biyasi* baby bottle, *biyavi* to breastfeed, *buyasa* blister, *buyasi* callus, *buyasu* wart.
+**Longer words:** *bayaru* tick, *bayasi* sanitary pad, *bayati* menstruation, menstrual period, *bayevi* to water, *bayosi* deodorant, *bayuvi* to spit, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *buyasa* blister, *buyasi* callus, *buyasu* wart.
 
 ## B-Z: Movement in air and water
 

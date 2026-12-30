@@ -173,10 +173,10 @@
 | ikoki | 日本語 |
 |---|---|
 | Bavi, basiri pri bavu prolora. | 見て、パンダが竹を食べています。 |
-| Pregori gi fe abivu efe basasari. | ヒョウはサイより速いです。 |
+| Pregeri gi fe abivu efe basasari. | ヒョウはサイより速いです。 |
 | Ireri ire odixo tina. | コアラは一日中寝ています。 |
 | Dureru bizi pi dure. | カワウソは川で泳ぎます。 |
-| Pregura gi agesu. | ゴリラはとても強いです。 |
+| Proga gi agesu. | ゴリラはとても強いです。 |
 | Vunari to asu bepi. | クジャクが尾を広げました。 |
 
 ## 遊園地で
@@ -282,7 +282,7 @@
 | Viseri avu yudo pi dire. | キツツキが木に穴をあけます。 |
 | Dasuru birivi zos pedi. | モグラは土の下に住んでいます。 |
 | Prifo pa prifori gi usina. | ウズラの卵は小さいです。 |
-| Pi tinu, dora to dirarivi. | 夜、おおかみが遠ぼえしました。 |
+| Pi tinu, prego to pregovi. | 夜、おおかみが遠ぼえしました。 |
 | Vide pa beso gi alisu pa prinera. | 手押し車は栗でいっぱいです。 |
 
 ## 公園の遊び場で
@@ -422,7 +422,7 @@
 | Ba ake. Ba lumovi bi so ne. | そうなんです。甘やかしすぎです。 |
 | Uku bi aixo? | 言うことを聞きますか？ |
 | Hu. Bi kla oxia. | いいえ。いつも逆らいます。 |
-| Uzita, bi to prodovi bam vubi. | 昨日、私の靴をかじりました。 |
+| Uzita, bi to prutivi bam vubi. | 昨日、私の靴をかじりました。 |
 | Bi basovi nas pi davo. | 道で何でもくんくんかぎます。 |
 
 ## ネットで買い物

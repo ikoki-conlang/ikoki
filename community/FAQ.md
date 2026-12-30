@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/community/FAQ.md) · [Español](../es/community/FAQ.md) · [日本語](../ja/community/FAQ.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 ## General
 
@@ -16,7 +16,7 @@ A constructed language made to be learned by deduction. Its consonants tell the 
 
 ### Is it finished?
 
-The grammar is stable enough for conversations, news and short texts. The dictionary has 8,594 entries. The language still changes from version to version, and it does not have a community of speakers yet.
+The grammar is stable enough for conversations, news and short texts. The dictionary has 8,606 entries. The language still changes from version to version, and it does not have a community of speakers yet.
 
 ### Is it related to the 0.8.0 version of this project?
 

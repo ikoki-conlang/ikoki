@@ -14,7 +14,7 @@ Una raíz y una terminación forman una palabra más específica. Las terminacio
 | **-ti** | momento | *tinu* noche | *tinuti* madrugada |
 | **-hi** | sonido o información | *daki* escuela, colegio | *dakihi* matrícula, inscripción |
 | **-vi** | acción | *geri* música | *gerivi* tocar |
-| **-ri** | vida | *disi* casa | *disiri* gorrión |
+| **-ri** | vida | *dure* río | *dureri* carpincho |
 
 ## Adivina el significado
 

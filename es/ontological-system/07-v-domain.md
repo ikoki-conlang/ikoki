@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.053a_
+_Versión 0.054a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -129,7 +129,7 @@ Hacer y hacer.
 | **O** | *vova* soldadura | *vove* tornillo | *vovi* rosca | *vovo* tuerca | *vovu* encaje de piezas |
 | **U** | *vuva* plomada |  | *vuvi* escuadra |  | *vuvu* nivel de burbuja |
 
-**Palabras más largas:** *vaveri* castor, *vavevi* serruchar, aserrar, *vavidi* galpón, *vavidu* caja de herramientas, *vovabi* soldador, *vovavi* soldar, *vovevi* atornillar, *vovuvi* encajar.
+**Palabras más largas:** *vavevi* serruchar, aserrar, *vavidi* galpón, *vavidu* caja de herramientas, *vovabi* soldador, *vovavi* soldar, *vovevi* atornillar, *vovuvi* encajar.
 
 ## V-R: Labranza, lucha y peligro
 
@@ -157,7 +157,7 @@ Hacer y forma.
 | **O** | *vosa* tazón | *vose* plato | *vosi* taza | *voso* vaso | *vosu* platillo (de taza) |
 | **U** | *vusa* cuchillo | *vuse* cuchara | *vusi* tenedor |  | *vusu* palillo de dientes, mondadientes |
 
-**Palabras más largas:** *vasesa* barril, *vasosi* corcho, *vasura* atún, *vasuru* sardina, *vasusi* tapa, *vesisa* escurridor, *vesise* cernidor, *vesisi* utensilio de cocina, *vesiso* colador fino, *visadi* cuarto de máquinas, *viseri* pájaro carpintero, *visevi* martillar, *visosi* llavero, *visovi* cerrar con llave, *visuri* erizo, *visuru* erizo de mar, *visusi* engrapadora, grapadora, *visusu* chincheta, *visuvi* clavar, *vosesa* lavaplatos, *vosiri* tulipán, *vososa* jarra, *vusasi* cuchilla, hoja, *vusasu* navaja, cortaplumas, *vusesa* cucharón.
+**Palabras más largas:** *vasesa* barril, *vasosi* corcho, *vasusi* tapa, *vesisa* escurridor, *vesise* cernidor, *vesisi* utensilio de cocina, *vesiso* colador fino, *visadi* cuarto de máquinas, *viseri* pájaro carpintero, *visevi* martillar, *visosi* llavero, *visovi* cerrar con llave, *visuri* erizo, *visuru* erizo de mar, *visusi* engrapadora, grapadora, *visusu* chincheta, *visuvi* clavar, *vosesa* lavaplatos, *vosiri* tulipán, *vososa* jarra, *vusasi* cuchilla, hoja, *vusasu* navaja, cortaplumas, *vusesa* cucharón.
 
 ## V-F: Funciones
 

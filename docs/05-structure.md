@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 ## Overview
 
@@ -18,11 +18,11 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | Qualities with an opposite | VCVCV | what things are like | 1,534 |
 | Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 760 |
 | What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 121 |
-| Opposite without degree | oCiCo | open and closed | 64 |
+| Opposite without degree | oCiCo | open and closed | 66 |
 | Palindromes | the same backwards | ideas with no opposite and no degree | 52 |
-| Names | CVCV | things, people, places | 3,427 |
-| Longer words | root and ending, and others | what is more specific | 1,231 |
-| Compounds | two or more words | series such as months and trees | 553 |
+| Names | CVCV | things, people, places | 3,422 |
+| Longer words | root and ending, and others | what is more specific | 1,245 |
+| Compounds | two or more words | series such as months and trees | 554 |
 
 ## How a two-syllable word is built
 

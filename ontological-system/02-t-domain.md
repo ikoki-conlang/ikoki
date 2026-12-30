@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Time and quantity.
 | **O** | *tona* distant future | *tone* future | *toni* present | *tono* past | *tonu* distant past |
 | **U** | *tuna* hour | *tune* minute | *tuni* moment | *tuno* instant | *tunu* second |
 
-**Longer words:** *tinesu* dew, *tinuti* small hours.
+**Longer words:** *tinesu* dew, *tinuri* bat (animal), *tinuti* small hours, *tonora* dinosaur.
 
 ## T-D: Climate and seasons
 
@@ -203,5 +203,6 @@ Time and time.
 | *atizu* | tomorrow | *uzita* | yesterday |
 | *otixo* | victory | *oxito* | defeat |
 | *opito* | agreement | *otipo* | conflict |
+| *orito* | egg-laying | *otiro* | live-bearing |
 | *apitu* | fresh | *utipa* | spoiled |
 | *atixu* | patient (not in a hurry) | *uxita* | impatient |

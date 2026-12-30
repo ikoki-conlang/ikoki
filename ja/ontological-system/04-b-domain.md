@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.053a_
+_バージョン0.054a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -107,9 +107,11 @@ _バージョン0.053a_
 |---|---|---|---|---|---|
 | **A** | *baga* まぶた | *bage* 瞳孔 | *bagi* 鼻の穴 | *bago* 歯ぐき | *bagu* くちびる |
 | **E** | *bega* わきの下 |  | *begi* こぶし | *bego* 手のひら | *begu* 爪 |
-| **I** |  |  | *bigi* 気質 |  |  |
+| **I** |  | *bige* 性分、性向 | *bigi* 気質 |  |  |
 | **O** | *boga* 太もも | *boge* ふくらはぎ | *bogi* 足首 | *bogo* かかと | *bogu* 足の裏 |
 | **U** | *buga* 骨格、骸骨 | *buge* 背骨 | *bugi* 鎖骨 |  |  |
+
+**もっと長い単語：** *bugeki* 脊椎動物。
 
 ## B-V：しぐさと感覚
 
@@ -150,7 +152,7 @@ _バージョン0.053a_
 | **I** | *bisa* 首 | *bise* 胸 | *bisi* 体 | *biso* 腹 | *bisu* ウエスト |
 | **O** | *bosa* 腰（ヒップ） | *bose* 脚 | *bosi* ひざ | *boso* 足（足首から先） | *bosu* 足の指 |
 
-**もっと長い単語：** *basasari* サイ、*basavi* うなずく、*basihi* ウインクする、ウインク、*basiri* パンダ、*basiva* じっと見つめる、*basivu* のぞく、*basora* バク、*basovi* くんくんかぐ、*basuseri* オオハシ、*besesu* 手首、*besevi* 腕立て伏せをする、腕立て伏せ、*besosi* ラケット、*besoso* 拍手する、*besovi* 握手する、握手、*besuse* 親指、*besuso* 薬指、*besusu* 小指、*besuvi* かゆいところをかく、*bisari* ラマ、*bisisa* 皮、*bisisi* 人工装具、*bisodi* へそ、*bisovi* 腹筋をする、腹筋運動、*bosadi* 股のつけ根、*boseri* サギ、*bosevi* しゃがむ、*bosisi* ひざ当て、*bosivi* 這う、はいはいする、*bosodi* 足あと、*bosohi* 足音、*bososi* ペダル、*bosovi* つまずく、*bosusa* ひづめ。
+**もっと長い単語：** *basasari* サイ、*basavi* うなずく、*basihi* ウインクする、ウインク、*basiri* パンダ、*basiva* じっと見つめる、*basivu* のぞく、*basora* バク、*basovi* くんくんかぐ、*basuseri* オオハシ、*besesu* 手首、*besevi* 腕立て伏せをする、腕立て伏せ、*besosi* ラケット、*besoso* 拍手する、*besovi* 握手する、握手、*besuse* 親指、*besuso* 薬指、*besusu* 小指、*besuvi* かゆいところをかく、*bisari* ラマ、*bisisa* 皮、*bisisi* 人工装具、*bisodi* へそ、*bisovi* 腹筋をする、腹筋運動、*bosadi* 股のつけ根、*boseri* サギ、*bosevi* しゃがむ、*bosisi* ひざ当て、*bosivi* 這う、はいはいする、*bosodi* 足あと、*bosohi* 足音、*bososi* ペダル、*bosovi* つまずく、*bosuru* ムカデ、*bosusa* ひづめ。
 
 ## B-F：顔と背中側
 
@@ -241,7 +243,7 @@ _バージョン0.053a_
 | **O** | *boya* 出血する | *boye* 泣く |  | *boyo* 汗をかく | *boyu* よだれを垂らす |
 | **U** | *buya* 皮膚 | *buye* 脂肪 | *buyi* 筋肉 | *buyo* 神経 | *buyu* 骨 |
 
-**もっと長い単語：** *bayaru* だに、*bayasi* 生理用ナプキン、*bayati* 月経、生理、*bayevi* 涙ぐむ、*bayosi* デオドラント、*bayuvi* つばを吐く、*beyesa* 静脈瘤、*biyasi* 哺乳瓶、*biyavi* 授乳する、*buyasa* 水ぶくれ、*buyasi* 皮膚のたこ、*buyasu* いぼ。
+**もっと長い単語：** *bayaru* だに、*bayasi* 生理用ナプキン、*bayati* 月経、生理、*bayevi* 涙ぐむ、*bayosi* デオドラント、*bayuvi* つばを吐く、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*buyasa* 水ぶくれ、*buyasi* 皮膚のたこ、*buyasu* いぼ。
 
 ## B-Z：空と水の中の動き
 

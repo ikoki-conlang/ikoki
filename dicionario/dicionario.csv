@@ -865,14 +865,14 @@ prada,águia,Animais,,,eagle,Animals,águila,わし
 prade,ganso,Animais,,,goose,Animals,ganso,がちょう
 prado,pato,Animais,,,duck,Animals,pato,あひる、かも
 pradi,pássaro,Animais,,,bird,Animals,pájaro,鳥
-pradu,inseto,Animais,,,insect,Animals,insecto,昆虫
+priti,inseto,Animais,,,insect,Animals,insecto,昆虫
 preda,vaca,Animais,,,cow,Animals,vaca,牛（雌）
 prede,cavalo,Animais,,,horse,Animals,caballo,馬
 predi,ovelha,Animais,,,sheep,Animals,oveja,羊
 predo,porco,Animais,,,pig,Animals,cerdo,豚
-predu,galinha,Animais,,,"chicken, hen",Animals,gallina,にわとり
+pradu,galinha,Animais,,,"chicken, hen",Animals,gallina,にわとり
 pridivi,criar bichos,No campo,pridi,ação de bicho,to raise animals,In the country,criar animales,飼育する
-prida,"burro, o animal",Animais,,,donkey,Animals,burro (el animal),ろば
+xiviri,"burro, o animal",Animais,xivi,,donkey,Animals,burro (el animal),ろば
 pride,cachorro,Animais,,,dog,Animals,perro,犬
 pridi,"animal, bicho",Animais,,,animal,Animals,"animal, bicho",動物
 prido,gato,Animais,,,cat,Animals,gato,猫
@@ -880,12 +880,12 @@ pridu,hamster,Animais,,,hamster,Animals,hámster,ハムスター
 proda,jacaré,Animais,,,"alligator, caiman",Animals,"caimán, yacaré",わに
 prode,cobra,Animais,,,snake,Animals,"serpiente, culebra",へび
 prodi,réptil,Animais,,,reptile,Animals,reptil,爬虫類
-prodo,rato,Animais,,,"mouse, rat",Animals,"ratón, rata",ねずみ
-produ,minhoca,Animais,,"animal do chão, mínimo","earthworm, worm",Animals,lombriz,みみず
-pruda,baleia,Animais,,,whale,Animals,ballena,くじら
+pruti,rato,Animais,,,"mouse, rat",Animals,"ratón, rata",ねずみ
+proto,minhoca,Animais,,,"earthworm, worm",Animals,lombriz,みみず
+pruga,baleia,Animais,,,whale,Animals,ballena,くじら
 prudi,peixe,Animais,,,fish,Animals,"pez, pescado",魚
-doro,corvo,Animais,,,"raven, crow",Animals,cuervo,からす
-dora,lobo,Natureza,,,wolf,Nature,lobo,おおかみ
+ehuri,corvo,Animais,,,"raven, crow",Animals,cuervo,からす
+prego,lobo,Natureza,,,wolf,Nature,lobo,おおかみ
 dirara,lobisomem,Natureza,dira,grande lobo,werewolf,Nature,hombre lobo,狼男
 tana,eternidade,Tempo,,,eternity,Time,eternidad,永遠
 tane,milênio,Tempo,,,millennium,Time,milenio,千年紀
@@ -2068,23 +2068,23 @@ praga,coruja,Bichos do mato,,,owl,Wild animals,"búho, lechuza",ふくろう
 prage,"falcão, gavião",Bichos do mato,,,"falcon, hawk",Wild animals,"halcón, gavilán",はやぶさ、たか
 pragi,pombo,Bichos do mato,,,"pigeon, dove",Wild animals,paloma,はと
 prago,papagaio,Bichos do mato,,,parrot,Wild animals,loro,おうむ
-pragu,morcego,Bichos do mato,,,bat (animal),Wild animals,murciélago,こうもり
-prega,elefante,Bichos do mato,,,elephant,Wild animals,elefante,象
-prege,urso,Bichos do mato,,,bear,Wild animals,oso,熊
+tinuri,morcego,Bichos do mato,tinu,,bat (animal),Wild animals,murciélago,こうもり
+priga,elefante,Bichos do mato,,,elephant,Wild animals,elefante,象
+prega,urso,Bichos do mato,,,bear,Wild animals,oso,熊
 pregi,leão,Bichos do mato,,,lion,Wild animals,león,ライオン
-prego,tigre,Bichos do mato,,,tiger,Wild animals,tigre,虎
-pregu,macaco,Bichos do mato,,,monkey,Wild animals,mono,猿
-priga,girafa,Bichos do mato,,,giraffe,Wild animals,jirafa,きりん
-prige,veado,Bichos do mato,,,deer,Wild animals,"venado, ciervo",しか
-prigi,raposa,Bichos do mato,,,fox,Wild animals,zorro,きつね
+prege,tigre,Bichos do mato,,,tiger,Wild animals,tigre,虎
+progi,macaco,Bichos do mato,,,monkey,Wild animals,mono,猿
+prige,girafa,Bichos do mato,,,giraffe,Wild animals,jirafa,きりん
+prigi,veado,Bichos do mato,,,deer,Wild animals,"venado, ciervo",鹿
+pregu,raposa,Bichos do mato,,,fox,Wild animals,zorro,きつね
 prigo,coelho,Bichos do mato,,,rabbit,Wild animals,conejo,うさぎ
-prigu,esquilo,Bichos do mato,,,squirrel,Wild animals,ardilla,りす
-proga,dinossauro,Bichos do mato,,,dinosaur,Wild animals,dinosaurio,恐竜
-proge,tartaruga,Bichos do mato,,,turtle,Wild animals,tortuga,かめ
-progi,lagarto,Bichos do mato,,,lizard,Wild animals,lagarto,とかげ
-progo,sapo,Bichos do mato,,,"frog, toad",Wild animals,"sapo, rana",かえる
-progu,aranha,Bichos do mato,,,spider,Wild animals,araña,くも
-pruga,tubarão,Bichos do mato,,,shark,Wild animals,tiburón,さめ
+prute,esquilo,Bichos do mato,,,squirrel,Wild animals,ardilla,りす
+tonora,dinossauro,Bichos do mato,tono,,dinosaur,Wild animals,dinosaurio,恐竜
+prodo,tartaruga,Bichos do mato,,,turtle,Wild animals,tortuga,かめ
+produ,lagarto,Bichos do mato,,,lizard,Wild animals,lagarto,とかげ
+prota,sapo,Bichos do mato,,,"frog, toad",Wild animals,"sapo, rana",かえる
+prote,aranha,Bichos do mato,,,spider,Wild animals,araña,くも
+pruda,tubarão,Bichos do mato,,,shark,Wild animals,tiburón,さめ
 pruge,golfinho,Bichos do mato,,,dolphin,Wild animals,delfín,いるか
 prugi,foca,Bichos do mato,,,seal (animal),Wild animals,foca,あざらし
 prugo,pinguim,Bichos do mato,,,penguin,Wild animals,pingüino,ペンギン
@@ -4077,11 +4077,11 @@ yaro,núcleo da célula,Dentro da célula,,,cell nucleus,Inside the cell,núcleo
 yaru,DNA,Dentro da célula,,,DNA,Inside the cell,ADN,DNA
 yera,genoma,Dentro da célula,,,genome,Inside the cell,genoma,ゲノム
 yere,cromossomo,Dentro da célula,,,chromosome,Inside the cell,cromosoma,染色体
-pruta,mamífero,Mundo vivo,,,mammal,Living world,mamífero,哺乳類
-prute,ave,Mundo vivo,,,bird (class),Living world,ave,鳥類
-pruti,vertebrado,Mundo vivo,,,vertebrate,Living world,vertebrado,脊椎動物
-pruto,anfíbio,Mundo vivo,,,amphibian,Living world,anfibio,両生類
-prutu,invertebrado,Mundo vivo,,,invertebrate,Living world,invertebrado,無脊椎動物
+biyaki,mamífero,Mundo vivo,biya,,mammal,Living world,mamífero,哺乳類
+pradiki,ave,Mundo vivo,pradi,,bird (class),Living world,ave,鳥類
+bugeki,vertebrado,Mundo vivo,buge,,vertebrate,Living world,vertebrado,脊椎動物
+protaki,anfíbio,Mundo vivo,prota,,amphibian,Living world,anfibio,両生類
+pe bugeki,invertebrado,Mundo vivo,,,invertebrate,Living world,invertebrado,無脊椎動物
 tara,predador,Mundo vivo,,,predator,Living world,depredador,捕食者
 tare,onívoro,Mundo vivo,,,omnivore,Living world,omnívoro,雑食動物
 tari,cadeia alimentar,Mundo vivo,,,food chain,Living world,cadena alimentaria,食物連鎖
@@ -4814,7 +4814,7 @@ darera,girassol,Natureza,dare,grande vida de sol,sunflower,Nature,girasol,ひま
 sifari,margarida,Cores,sifa,vida de branco,daisy,Colors,margarita,ひな菊、デイジー
 prilura,cacto,Plantas,prilu,grande vida de espinho,cactus,Plants,cactus,サボテン
 prusovi,ordenhar,Comida,pruso,ação de leite,to milk,Food,ordeñar,乳をしぼる
-prepu,cabra,Terra e criação,,,goat,Land and livestock,cabra,やぎ
+predu,cabra,Terra e criação,,,goat,Land and livestock,cabra,やぎ
 dososu,sela,Casa,doso,pequeno objeto de cadeira,saddle,House,silla de montar,鞍
 odesu,rédea,"Ação e relação, lugar",ode,pequeno objeto de guiar,rein,"Action and relation, place",rienda,手綱
 velava,laçar,Objetos,vela,grande ação de corda,to lasso,Objects,enlazar,投げ縄で捕まえる
@@ -5067,15 +5067,15 @@ yano,estepe,Paisagem,,,steppe,Landscape,estepa,ステップ（草原）
 yanu,tundra,Paisagem,,,tundra,Landscape,tundra,ツンドラ
 yade,planalto,Relevo,,,plateau,Relief,meseta,高原
 yido,oásis,Relevo,,,oasis,Relief,oasis,オアシス
-preduto,galo,Animais,predu,macho de galinha,rooster,Animals,gallo,おんどり
+praduto,galo,Animais,pradu,,rooster,Animals,gallo,おんどり
 predeta,égua,Animais,prede,fêmea de cavalo,mare,Animals,yegua,雌馬
 predito,carneiro,Animais,predi,macho de ovelha,ram,Animals,carnero,雄羊
-preputo,bode,Animais,,,billy goat,Animals,chivo,雄やぎ
+preduto,bode,Animais,predu,,billy goat,Animals,chivo,雄やぎ
 predetu,potro,Animais,prede,filhote de cavalo,foal,Animals,potro,子馬
-predutu,pintinho,Animais,predu,filhote de galinha,chick,Animals,pollito,ひよこ
+pradutu,pintinho,Animais,pradu,,chick,Animals,pollito,ひよこ
 preditu,cordeiro,Animais,predi,filhote de ovelha,lamb,Animals,cordero,子羊
 valari,mula,Bolsas e bandeiras,vala,vida de bagagem,mule,Bags,mula,らば
-dore,onça,Natureza,,,jaguar,Nature,jaguar,ジャガー
+dirare,onça,Natureza,dira,,jaguar,Nature,jaguar,ジャガー
 vunora,zebra,Costura,vuno,grande vida de listra,zebra,Sewing,cebra,しまうま
 uyilara,camelo,Umidade,uyila,vida de seco,camel,Humidity,camello,らくだ
 durera,hipopótamo,Natureza,dure,grande vida de rio,hippopotamus,Nature,hipopótamo,かば
@@ -5089,11 +5089,11 @@ preliru,beija-flor,Plantas,preli,pequena vida de flor,hummingbird,Plants,colibr�
 bevare,gaivota,Ações do corpo,beva,vida de voar,seagull,Actions of the body,gaviota,かもめ
 prikeri,arara,Sentidos,prike,vida de cor,macaw,Senses,guacamayo,こんごういんこ
 ovirori,urubu,Saúde,oviro,vida de morte,vulture,Health,buitre,はげわし
-disiri,pardal,Casa,disi,vida de casa,sparrow,House,gorrión,すずめ
+pragu,pardal,Casa,,,sparrow,House,gorrión,すずめ
 yanera,avestruz,Paisagem,yane,grande vida de pampa,ostrich,Landscape,avestruz,だちょう
 pabiru,cupim,Natureza,pabi,pequena vida de madeira,termite,Nature,termita,白あり
-usibaru,barata,Luz,usiba,vida de escuro,cockroach,Light,cucaracha,ゴキブリ
-prota,escorpião,Substâncias,,,scorpion,Substances,"escorpión, alacrán",さそり
+prite,barata,Luz,,,cockroach,Light,cucaracha,ゴキブリ
+sepuri,escorpião,Substâncias,sepu,,scorpion,Substances,"escorpión, alacrán",さそり
 protu,piolho,Corpo,,,louse,Body,piojo,しらみ
 bayaru,carrapato,Fluidos do corpo,baya,pequena vida de sangue,tick (animal),Bodily fluids,garrapata,だに
 diruru,lagarta,Natureza,diru,pequena vida de folha,caterpillar,Nature,oruga,いも虫、毛虫
@@ -5103,8 +5103,8 @@ durare,lagosta,Natureza,dura,vida de mar,lobster,Nature,langosta (de mar),ロブ
 durahi,concha do mar,Natureza,dura,som ou saber de mar,seashell,Nature,concha de mar,貝がら
 duraru,estrela-do-mar,Natureza,dura,pequena vida de mar,starfish,Nature,estrella de mar,ひとで
 durari,água-viva,Natureza,dura,vida de mar,jellyfish,Nature,medusa,くらげ
-saferi,salmão,Cores,safe,vida de laranja,salmon,Colors,salmón,さけ、サーモン
-vasuru,sardinha,Objetos,vasu,pequena vida de lata,sardine,Objects,sardina,いわし
+prudo,salmão,Cores,,,salmon,Colors,salmón,さけ、サーモン
+prudu,sardinha,Objetos,,,sardine,Objects,sardina,いわし
 dasiru,lagartixa,Casa,dasi,pequena vida de parede,gecko,House,"lagartija de pared, gecko",やもり
 bepu,garra,Corpo,,,claw,Body,garra,かぎ爪
 bapa,chifre,Corpo,,,horn,Body,cuerno,角（つの）
@@ -5132,7 +5132,7 @@ proferi dire,abacateiro,Expressão,,árvore de abacate,avocado tree,Expressions,
 pronu dire,oliveira,Expressão,,árvore de azeitona,olive tree,Expressions,olivo,オリーブの木
 vo prudi,cardume,Expressão,,grupo de peixes,school of fish,Expressions,cardumen,群れ（魚の）
 vo prati,enxame,Expressão,,grupo de abelhas,swarm,Expressions,enjambre,群れ（虫の）
-vo dora,"matilha, alcateia",Expressão,,grupo de lobos,"pack (of dogs, wolves)",Expressions,"jauría, manada de lobos",群れ（犬・おおかみの）
+vo prego,"matilha, alcateia",Expressão,,grupo de lobos,"pack (of dogs, wolves)",Expressions,"jauría, manada de lobos",群れ（犬・おおかみの）
 vo prede,manada,Expressão,,grupo de cavalos,herd,Expressions,"tropilla, manada de caballos",群れ（家畜の）
 pregivi,rugir,Bichos do mato,pregi,ação de leão,to roar,Wild animals,rugir,ほえる（ライオンなどが）
 pralira,araucária,Plantas,prali,grande vida de pinheiro,araucaria,Plants,araucaria,パラナマツ（アラウカリア）
@@ -5153,7 +5153,7 @@ pugiva,lava,Natureza,pugi,grande ação de vulcão,lava,Nature,lava,溶岩
 tudeva,avalanche,Clima,tude,grande ação de neve,avalanche,Climate,avalancha,なだれ
 yulava,"maremoto, tsunami",Relevo,yula,grande ação de onda,tsunami,Relief,"maremoto, tsunami",津波
 yaneri,quero-quero,Paisagem,yane,vida de pampa,southern lapwing,Landscape,tero (ave),なんべいたげり（鳥）
-progudi,teia,Bichos do mato,progu,lugar da aranha,web (of a spider),Wild animals,telaraña,くもの巣
+protedi,teia,Bichos do mato,prote,,web (of a spider),Wild animals,telaraña,くもの巣
 vilasu,pingente,Trajes e acessórios,vila,colar pequeno,pendant,Attire and accessories,colgante,ペンダント
 prebedu,cerda,Cuidado,prebe,parte miúda da escova,bristle,Personal care,cerda (de cepillo),剛毛、ブラシの毛
 pade,"rochedo, rocha",Pedra e terra,,,boulder,Stone and earth,"peñasco, roca",大岩
@@ -5376,7 +5376,7 @@ utera,muito selvagem,"Contrários, emoção e jeito",,,very wild,"Opposites, emo
 utira,selvagem,"Contrários, emoção e jeito",,,wild,"Opposites, emotion and manner",salvaje,野生の、荒々しい
 utora,um pouco selvagem,"Contrários, emoção e jeito",,,a little wild,"Opposites, emotion and manner",un poco salvaje,少し野生の
 utura,minimamente selvagem,"Contrários, emoção e jeito",,,barely wild,"Opposites, emotion and manner",mínimamente salvaje,ほんのわずかに野生の
-priti,índole,"Contrários, emoção e jeito",,,disposition,"Opposites, emotion and manner",índole,性分、性向
+bige,índole,"Contrários, emoção e jeito",,,disposition,"Opposites, emotion and manner",índole,性分、性向
 atatu,extremamente maduro,"Contrários, emoção e jeito",,,extremely mature,"Opposites, emotion and manner",extremadamente maduro,きわめて成熟した
 atetu,muito maduro,"Contrários, emoção e jeito",,,very mature,"Opposites, emotion and manner",muy maduro,とても成熟した
 atitu,"maduro, maturidade","Contrários, emoção e jeito",,,"mature, maturity","Opposites, emotion and manner","maduro, madurez",成熟した、大人びた
@@ -7840,7 +7840,7 @@ vineri,pêssego,Colheita,vine,ser vivo de veludo,peach,Harvest,"durazno, melocot
 baxiri,kiwi,Colheita,baxi,ser vivo de pelo,kiwi,Harvest,kiwi,キウイ
 pranari,melão,Colheita,prana,ser vivo de melancia,melon,Harvest,melón,メロン
 payeri,ostra,Bichos do mato,paye,ser vivo de pérola,oyster,Wild animals,ostra,牡蠣
-vasura,atum,Bichos do mato,vasu,grande ser vivo de lata,tuna,Wild animals,atún,マグロ
+prude,atum,Bichos do mato,,,tuna,Wild animals,atún,マグロ
 bosovi,tropeçar,Ações do corpo,boso,ação de pé,"to stumble, to trip",Actions of the body,tropezar,つまずく
 ilkusi,interruptor,Aparelhos,ilku,objeto de desligar,"light switch, switch",Devices,interruptor,スイッチ
 pefa,"aspirador, aspirador de pó",Aparelhos,,,vacuum cleaner,Devices,aspiradora,掃除機
@@ -7889,27 +7889,27 @@ vikesi,carregador,Aparelhos,vike,objeto de bateria,charger,Devices,cargador,充�
 bezesi,drone,Aparelhos,beze,objeto de planar,drone,Devices,dron,ドローン
 novavi,herdar,Comércio,nova,ação de herança,to inherit,Commerce,heredar,相続する
 ita pa tenu,fim de semana,Tempo,,,weekend,Time,fin de semana,週末
-pregori,leopardo,Bichos do mato,prego,ser vivo de tigre,leopard,Wild animals,leopardo,ヒョウ
+pregeri,leopardo,Bichos do mato,prege,,leopard,Wild animals,leopardo,ヒョウ
 basasari,rinoceronte,Bichos do mato,bapa,ser vivo de chifre,rhinoceros,Wild animals,rinoceronte,サイ
 ireri,coala,Bichos do mato,,,koala,Wild animals,koala,コアラ
 basiri,panda,Bichos do mato,basi,ser vivo de olho,panda,Wild animals,panda,パンダ
-pregura,gorila,Bichos do mato,pregu,grande ser vivo de macaco,gorilla,Wild animals,gorila,ゴリラ
+proga,gorila,Bichos do mato,,,gorilla,Wild animals,gorila,ゴリラ
 diraru,coiote,Bichos do mato,dira,pequeno ser vivo de floresta,coyote,Wild animals,coyote,コヨーテ
 vexari,guaxinim,Bichos do mato,vexa,ser vivo de máscara,raccoon,Wild animals,mapache,アライグマ
-prigiru,"doninha, furão",Bichos do mato,prigi,pequeno ser vivo de raposa,"weasel, ferret",Wild animals,"comadreja, hurón",イタチ、フェレット
+preguru,"doninha, furão",Bichos do mato,pregu,,"weasel, ferret",Wild animals,"comadreja, hurón",イタチ、フェレット
 visuri,ouriço,Bichos do mato,visu,ser vivo de prego,hedgehog,Wild animals,erizo,ハリネズミ
-vaveri,castor,Bichos do mato,vave,ser vivo de serra,beaver,Wild animals,castor,ビーバー
+pruta,castor,Bichos do mato,,,beaver,Wild animals,castor,ビーバー
 dureru,lontra,Bichos do mato,dure,pequeno ser vivo de rio,otter,Wild animals,nutria,カワウソ
 prepera,búfalo,Bichos do mato,prepe,grande ser vivo de boi,buffalo,Wild animals,búfalo,水牛、バッファロー
 valeri,pelicano,Bichos do mato,vale,ser vivo de bolsa,pelican,Wild animals,pelícano,ペリカン
-progeri,jabuti,Bichos do mato,proge,ser vivo de tartaruga,tortoise,Wild animals,tortuga terrestre,陸がめ
+dasari,jabuti,Bichos do mato,dasa,,tortoise,Wild animals,tortuga terrestre,陸がめ
 pevori,lula (o molusco),Bichos do mato,pevo,ser vivo de tinta,squid,Wild animals,calamar,イカ
 payuri,coral (do mar),Bichos do mato,payu,ser vivo de mármore,coral,Wild animals,coral (marino),サンゴ
 vunari,pavão,Bichos do mato,vuna,ser vivo de roupa colorida,peacock,Wild animals,pavo real,クジャク
 bovari,ema,Bichos do mato,bova,ser vivo de correr,rhea,Wild animals,ñandú,レア（鳥）
 bovori,bicho-preguiça,Bichos do mato,bovo,ser vivo de andar devagar,sloth,Wild animals,oso perezoso,ナマケモノ（動物）
 bihari,piranha,Bichos do mato,biha,ser vivo de morder,piranha,Wild animals,piraña,ピラニア
-prote,centopeia,Insetos,,,centipede,Insects,ciempiés,ムカデ
+bosuru,centopeia,Insetos,boso,,centipede,Insects,ciempiés,ムカデ
 pebudi,casulo,Insetos,pebu,lugar de seda,cocoon,Insects,capullo (de insecto),繭
 prufuri,bordo (a árvore),Plantas,prufu,ser vivo de calda,maple,Plants,arce,カエデ
 vosiri,tulipa,Plantas,vosi,ser vivo de xícara,tulip,Plants,tulipán,チューリップ
@@ -8009,7 +8009,7 @@ payi sofi,safira,Pedras preciosas,,,sapphire,Gemstones,zafiro,サファイア
 prelisu,pólen,Plantas,preli,pequeno objeto de flor,pollen,Plants,polen,花粉
 direrasu,bolota (do carvalho),Plantas,direra,pequeno objeto de carvalho,acorn,Plants,bellota,どんぐり
 pralisi,pinha,Plantas,prali,objeto de pinheiro,pinecone,Plants,piña de pino,松ぼっくり
-pradutu,larva,Insetos,pradu,pequeno momento de inseto,larva,Insects,larva,幼虫
+prititu,larva,Insetos,priti,,larva,Insects,larva,幼虫
 bihoru,sanguessuga,Bichos do mato,biho,pequeno ser vivo de chupar,leech,Wild animals,sanguijuela,ヒル（動物）
 vikari,enguia,Bichos do mato,vika,ser vivo de eletricidade,eel,Wild animals,anguila,うなぎ
 praferi,bacalhau,Bichos do mato,prafe,ser vivo de sal,cod,Wild animals,bacalao,タラ（魚）
@@ -8019,10 +8019,10 @@ zasiri,cavalo-marinho,Bichos do mato,zasi,ser vivo de vertical,seahorse,Wild ani
 payeru,mexilhão,Bichos do mato,paye,pequeno ser vivo de pérola,mussel,Wild animals,mejillón,ムール貝
 visuru,ouriço-do-mar,Bichos do mato,visu,pequeno ser vivo de prego,sea urchin,Wild animals,erizo de mar,ウニ
 bisari,lhama,Bichos do mato,bisa,ser vivo de pescoço,llama,Wild animals,llama (el animal),ラマ
-prigera,alce,Bichos do mato,prige,grande ser vivo de veado,"moose, elk",Wild animals,alce,ヘラジカ
-prigeru,antílope,Bichos do mato,prige,pequeno ser vivo de veado,antelope,Wild animals,antílope,レイヨウ
-dori,hiena,Bichos do mato,,,hyena,Wild animals,hiena,ハイエナ
-preguri,chimpanzé,Bichos do mato,pregu,ser vivo de macaco,chimpanzee,Wild animals,chimpancé,チンパンジー
+prigira,alce,Bichos do mato,prigi,,"moose, elk",Wild animals,alce,ヘラジカ
+prigiru,antílope,Bichos do mato,prigi,,antelope,Wild animals,antílope,レイヨウ
+eheri,hiena,Bichos do mato,,,hyena,Wild animals,hiena,ハイエナ
+proge,chimpanzé,Bichos do mato,,,chimpanzee,Wild animals,chimpancé,チンパンジー
 dirora,orangotango,Bichos do mato,diro,grande ser vivo de galho,orangutan,Wild animals,orangután,オランウータン
 vunoru,texugo,Bichos do mato,vuno,pequeno ser vivo de listra,badger,Wild animals,tejón,アナグマ
 dasuru,toupeira,Bichos do mato,dasu,pequeno ser vivo de chão,mole,Wild animals,topo,モグラ
@@ -8036,9 +8036,9 @@ butari,cegonha,Bichos do mato,buta,ser vivo de bebê,stork,Wild animals,cigüeñ
 prifori,codorna,Bichos do mato,prifo,ser vivo de ovo,quail,Wild animals,codorniz,ウズラ
 bapo,"presa de elefante, marfim do bicho",Animais,,,tusk,Animals,colmillo,きば
 pridovi,miar,Animais,prido,ação de gato,to meow,Animals,maullar,ニャーと鳴く
-dirarivi,uivar,Animais,dora,ação de lobo,to howl,Animals,aullar,遠ぼえする
+pregovi,uivar,Animais,prego,,to howl,Animals,aullar,遠ぼえする
 predavi,mugir,Animais,preda,ação de vaca,to moo,Animals,mugir,モーと鳴く
-preduvi,cacarejar,Animais,predu,ação de galinha,to cluck,Animals,cacarear,コッコッと鳴く
+praduvi,cacarejar,Animais,pradu,,to cluck,Animals,cacarear,コッコッと鳴く
 prefisa,bife,Comida,prefi,grande objeto de carne,steak,Food,"bistec, bife",ステーキ
 prefisu,almôndega,Comida,prefi,pequeno objeto de carne,meatball,Food,albóndiga,ミートボール
 prunesi,purê,Comida,prune,objeto de batata,"mashed potatoes, puree",Food,puré,マッシュポテト
@@ -8185,7 +8185,7 @@ vebi pa erusi,luva de forno,Objetos,,,oven mitt,Objects,guante de cocina,鍋つ�
 visusu,"tachinha, percevejo de parede",Escrita e estudo,visu,pequeno objeto de prego,thumbtack,Writing and study,chincheta,画びょう
 opevu,enrolar,Ações,,,to roll up,Actions,enrollar,巻く
 ve promo,suculento,Ponto da comida,,,juicy,Doneness of food,jugoso,汁気の多い
-sepu pa pradu,inseticida,Casa,,,insecticide,House,insecticida,殺虫剤
+sepu pa priti,inseticida,Casa,,,insecticide,House,insecticida,殺虫剤
 apanu,extremamente maciço,"Contrários, forma e matéria",,,extremely solid,"Opposites, form and matter",extremadamente macizo,きわめて中身の詰まった
 apenu,muito maciço,"Contrários, forma e matéria",,,very solid,"Opposites, form and matter",muy macizo,とても中身の詰まった
 aponu,um pouco maciço,"Contrários, forma e matéria",,,a little solid,"Opposites, form and matter",un poco macizo,少し中身の詰まった
@@ -8403,7 +8403,7 @@ isusu,transbordar,Ações dos fluidos,,,to overflow,Actions of fluids,"desbordar
 prativi,zumbir,Animais,prati,ação de abelha,to buzz,Animals,zumbar,ぶんぶん鳴る
 otixovi,conquistar,Militar,otixo,ação de vitória,to conquer,Military,conquistar,征服する
 legevi,formar-se,Ensino,lege,ação de formatura,to graduate,Schooling,graduarse,卒業する
-prodovi,roer,Animais,prodo,ação de rato,to gnaw,Animals,roer,かじる
+prutivi,roer,Animais,pruti,,to gnaw,Animals,roer,かじる
 aixo,obedecer,Ação abstrata,,,to obey,Abstract action,obedecer,従う
 oxia,desobedecer,Ação abstrata,,,to disobey,Abstract action,desobedecer,逆らう、背く
 ax,vindo da extrema direita,"Partícula, lado",,,from the far right,"Particle, side",desde la extrema derecha,右端から
@@ -8593,3 +8593,15 @@ amema,amar e deixar ir,Palíndromos,,apegar-se e desapegar-se,loving and letting
 uvovu,metamorfose,Palíndromos,,desmontar e montar,metamorphosis,Palindromes,metamorfosis,変身
 ebabe,alma gêmea,Palíndromos,,você e nós dois,soulmate,Palindromes,alma gemela,運命の人
 arora,altos e baixos,Palíndromos,,evoluir e regredir,ups and downs,Palindromes,altibajos,浮き沈み
+prideki,"canino, canídeo",Mundo vivo,pride,classe de cachorro,"canine, canid",Living world,"canino, cánido",イヌ科の動物
+pridoki,felino,Mundo vivo,prido,classe de gato,feline,Living world,"felino, félido",ネコ科の動物
+predaki,bovino,Mundo vivo,preda,classe de vaca,bovine,Living world,"bovino, res",牛類
+predeki,equino,Mundo vivo,prede,classe de cavalo,equine,Living world,equino,馬類
+prutiki,roedor,Mundo vivo,pruti,classe de rato,rodent,Living world,roedor,げっ歯類
+progiki,primata,Mundo vivo,progi,classe de macaco,primate,Living world,primate,霊長類
+prugaki,cetáceo,Mundo vivo,pruga,classe de baleia,cetacean,Living world,cetáceo,くじら類
+proteki,aracnídeo,Mundo vivo,prote,classe de aranha,arachnid,Living world,arácnido,クモ類
+protiki,molusco,Mundo vivo,proti,classe de caracol,mollusk,Living world,molusco,軟体動物
+pruguki,crustáceo,Mundo vivo,prugu,classe de camarão,crustacean,Living world,crustáceo,甲殻類
+orito,ovíparo,"Contrários, sem grau",,,egg-laying,"Opposites, without degree",ovíparo,卵生の
+otiro,vivíparo,"Contrários, sem grau",,,live-bearing,"Opposites, without degree",vivíparo,胎生の

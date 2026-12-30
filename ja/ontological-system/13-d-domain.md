@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.053a_
+_バージョン0.054a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -122,10 +122,9 @@ _バージョン0.053a_
 | **A** | *dara* 宇宙 | *dare* 太陽 | *dari* 空 | *daro* 月（空の） |  |
 | **E** | *dera* ハーブ、薬草 |  | *deri* 苗 |  | *deru* 雑草 |
 | **I** | *dira* 森 | *dire* 木 | *diri* 自然 | *diro* 枝 | *diru* 葉 |
-| **O** | *dora* おおかみ | *dore* ジャガー | *dori* ハイエナ | *doro* からす |  |
 | **U** | *dura* 海 | *dure* 川 | *duri* 湖 | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *darera* ひまわり、*dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirarivi* 遠ぼえする、*diraru* コヨーテ、*direbi* ドルイド、*direra* オーク（かしの木）、*direrasu* どんぐり、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
+**もっと長い単語：** *darera* ひまわり、*dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirare* ジャガー、*diraru* コヨーテ、*direbi* ドルイド、*direra* オーク（かしの木）、*direrasu* どんぐり、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
 
 ## D-S：家の部分
 
@@ -139,7 +138,7 @@ _バージョン0.053a_
 | **O** | *dosa* ベッド | *dose* ソファ | *dosi* テーブル | *doso* いす | *dosu* スツール |
 | **U** | *dusa* 廊下 | *duse* 階段 | *dusi* ドア | *duso* 窓 | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disiri* すずめ、*disisi* 家具、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー。
+**もっと長い単語：** *dasari* 陸がめ、*dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disisi* 家具、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 

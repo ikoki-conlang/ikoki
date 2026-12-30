@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.053a_
+_Version 0.054a_
 
 ## Overview
 
-The dictionary has 8,594 entries. 3,427 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 8,606 entries. 3,422 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese
@@ -29,7 +29,7 @@ The dictionary has 8,594 entries. 3,427 are two-syllable names, 1,424 are qualit
 | **-ti** | moment | *tinu* night | *tinuti* small hours |
 | **-hi** | sound or information | *daki* school | *dakihi* enrollment |
 | **-vi** | action | *geri* music | *gerivi* to play |
-| **-ri** | life | *disi* house | *disiri* sparrow |
+| **-ri** | life | *dure* river | *dureri* capybara |
 
 The vowel of the ending measures: *a* large, *i* normal, *u* small.
 

@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.054a (dezembro de 2026)
+
+Os bichos estão em ordem, e toda fileira tem uma mãe.
+
+- **A regra geral:** quanto mais principal, mais curta a palavra. Os bichos principais têm quatro letras, e os menos comuns têm raiz e final: *prege* tigre, *pregeri* leopardo.
+- **Quinze fileiras de bichos, cada uma de um tipo só:** *pruda* tubarão, *prude* atum, *prudi* peixe, *prudo* salmão, *prudu* sardinha. Dos 68 em quatro letras, 40 ficaram onde estavam.
+- **Um final novo, *-ki*,** a classe de: *prido* gato, *pridoki* felino; *pruti* rato, *prutiki* roedor; *biya* leite materno, *biyaki* mamífero.
+- *orito* ovíparo e *otiro* vivíparo, um par novo de contrários.
+- O que você já estudou no aplicativo acompanha as palavras nos lugares novos.
+
 ## 0.053a (dezembro de 2026)
 
 Uma rodada de realocação: a forma da palavra agora diz melhor que tipo de ideia ela é.

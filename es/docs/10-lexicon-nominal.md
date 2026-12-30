@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versión 0.053a_
+_Versión 0.054a_
 
 ## Visión general
 
-El diccionario tiene 8594 entradas. 3427 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 8606 entradas. 3422 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
 - [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés
@@ -29,7 +29,7 @@ El diccionario tiene 8594 entradas. 3427 son nombres de dos sílabas, 1424 son c
 | **-ti** | momento | *tinu* noche | *tinuti* madrugada |
 | **-hi** | sonido o información | *daki* escuela, colegio | *dakihi* matrícula, inscripción |
 | **-vi** | acción | *geri* música | *gerivi* tocar |
-| **-ri** | vida | *disi* casa | *disiri* gorrión |
+| **-ri** | vida | *dure* río | *dureri* carpincho |
 
 La vocal de la terminación mide: *a* grande, *i* normal, *u* pequeño.
 

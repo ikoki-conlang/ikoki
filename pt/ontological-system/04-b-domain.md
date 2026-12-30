@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.053a_
+_Versão 0.054a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -107,9 +107,11 @@ Pessoa e ritmo.
 |---|---|---|---|---|---|
 | **A** | *baga* pálpebra | *bage* pupila (do olho) | *bagi* narina | *bago* gengiva | *bagu* lábio |
 | **E** | *bega* axila, sovaco |  | *begi* punho | *bego* palma da mão | *begu* unha |
-| **I** |  |  | *bigi* temperamento, jeito de ser |  |  |
+| **I** |  | *bige* índole | *bigi* temperamento, jeito de ser |  |  |
 | **O** | *boga* coxa | *boge* panturrilha | *bogi* tornozelo | *bogo* calcanhar | *bogu* sola do pé |
 | **U** | *buga* esqueleto | *buge* coluna vertebral | *bugi* clavícula |  |  |
+
+**Palavras maiores:** *bugeki* vertebrado.
 
 ## B-V: Gestos e sentidos
 
@@ -150,7 +152,7 @@ Pessoa e forma.
 | **I** | *bisa* pescoço | *bise* peito | *bisi* corpo | *biso* barriga | *bisu* cintura |
 | **O** | *bosa* quadril | *bose* perna | *bosi* joelho | *boso* pé | *bosu* dedo do pé |
 
-**Palavras maiores:** *basasari* rinoceronte, *basavi* acenar com a cabeça, *basihi* piscar o olho, piscadela, *basiri* panda, *basiva* encarar, *basivu* espiar, *basora* anta, *basovi* farejar, *basuseri* tucano, *besesu* pulso, *besevi* fazer flexão, flexão de braço, *besosi* raquete, *besoso* aplaudir, *besovi* apertar a mão, aperto de mão, *besuse* polegar, *besuso* dedo anelar, *besusu* dedo mindinho, *besuvi* coçar, *bisari* lhama, *bisisa* casca, *bisisi* prótese, *bisodi* umbigo, *bisovi* fazer abdominal, abdominal, *bosadi* virilha, *boseri* garça, *bosevi* agachar-se, *bosisi* joelheira, *bosivi* engatinhar, *bosodi* pegada, *bosohi* som de passo, *bososi* pedal, *bosovi* tropeçar, *bosusa* casco (de animal).
+**Palavras maiores:** *basasari* rinoceronte, *basavi* acenar com a cabeça, *basihi* piscar o olho, piscadela, *basiri* panda, *basiva* encarar, *basivu* espiar, *basora* anta, *basovi* farejar, *basuseri* tucano, *besesu* pulso, *besevi* fazer flexão, flexão de braço, *besosi* raquete, *besoso* aplaudir, *besovi* apertar a mão, aperto de mão, *besuse* polegar, *besuso* dedo anelar, *besusu* dedo mindinho, *besuvi* coçar, *bisari* lhama, *bisisa* casca, *bisisi* prótese, *bisodi* umbigo, *bisovi* fazer abdominal, abdominal, *bosadi* virilha, *boseri* garça, *bosevi* agachar-se, *bosisi* joelheira, *bosivi* engatinhar, *bosodi* pegada, *bosohi* som de passo, *bososi* pedal, *bosovi* tropeçar, *bosuru* centopeia, *bosusa* casco (de animal).
 
 ## B-F: Rosto e costas
 
@@ -241,7 +243,7 @@ Pessoa e profundidade.
 | **O** | *boya* sangrar | *boye* chorar |  | *boyo* suar | *boyu* babar, salivar |
 | **U** | *buya* pele | *buye* gordura | *buyi* músculo | *buyo* nervo | *buyu* osso |
 
-**Palavras maiores:** *bayaru* carrapato, *bayasi* absorvente, *bayati* menstruação, *bayevi* lacrimejar, *bayosi* desodorante, *bayuvi* cuspir, *beyesa* varizes, *biyasi* mamadeira, *biyavi* amamentar, *buyasa* bolha na pele, *buyasi* calo, *buyasu* verruga.
+**Palavras maiores:** *bayaru* carrapato, *bayasi* absorvente, *bayati* menstruação, *bayevi* lacrimejar, *bayosi* desodorante, *bayuvi* cuspir, *beyesa* varizes, *biyaki* mamífero, *biyasi* mamadeira, *biyavi* amamentar, *buyasa* bolha na pele, *buyasi* calo, *buyasu* verruga.
 
 ## B-Z: Movimento no ar e na água
 

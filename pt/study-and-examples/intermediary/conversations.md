@@ -173,10 +173,10 @@
 | ikoki | Português |
 |---|---|
 | Bavi, basiri pri bavu prolora. | Olhe, o panda está comendo bambu. |
-| Pregori gi fe abivu efe basasari. | O leopardo é mais rápido do que o rinoceronte. |
+| Pregeri gi fe abivu efe basasari. | O leopardo é mais rápido do que o rinoceronte. |
 | Ireri ire odixo tina. | O coala dorme o dia inteiro. |
 | Dureru bizi pi dure. | A lontra nada no rio. |
-| Pregura gi agesu. | O gorila é muito forte. |
+| Proga gi agesu. | O gorila é muito forte. |
 | Vunari to asu bepi. | O pavão abriu a cauda. |
 
 ## No parque de diversões
@@ -282,7 +282,7 @@
 | Viseri avu yudo pi dire. | O pica-pau faz um buraco na árvore. |
 | Dasuru birivi zos pedi. | A toupeira vive embaixo da terra. |
 | Prifo pa prifori gi usina. | O ovo de codorna é pequeno. |
-| Pi tinu, dora to dirarivi. | À noite, um lobo uivou. |
+| Pi tinu, prego to pregovi. | À noite, um lobo uivou. |
 | Vide pa beso gi alisu pa prinera. | O carrinho de mão está cheio de castanhas. |
 
 ## No parquinho
@@ -422,7 +422,7 @@
 | Ba ake. Ba lumovi bi so ne. | Eu sei. Eu mimo demais. |
 | Uku bi aixo? | Ele obedece? |
 | Hu. Bi kla oxia. | Não. Ele desobedece sempre. |
-| Uzita, bi to prodovi bam vubi. | Ontem ele roeu o meu sapato. |
+| Uzita, bi to prutivi bam vubi. | Ontem ele roeu o meu sapato. |
 | Bi basovi nas pi davo. | Ele fareja tudo na rua. |
 
 ## Compras pela internet

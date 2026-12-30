@@ -14,7 +14,7 @@ Uma raiz e um final formam uma palavra mais específica. Os finais estão no [l�
 | **-ti** | momento | *tinu* noite | *tinuti* madrugada |
 | **-hi** | som ou informação | *daki* escola, colégio | *dakihi* matrícula, inscrição |
 | **-vi** | ação | *geri* música | *gerivi* tocar |
-| **-ri** | vida | *disi* casa | *disiri* pardal |
+| **-ri** | vida | *dure* rio | *dureri* capivara |
 
 ## Adivinhe o sentido
 

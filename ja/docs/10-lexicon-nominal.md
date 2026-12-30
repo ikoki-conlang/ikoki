@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · [Español](../../es/docs/10-lexicon-nominal.md) · 日本語*
 
-_バージョン0.053a_
+_バージョン0.054a_
 
 ## 概要
 
-辞書には8,594語あります。3,427語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
+辞書には8,606語あります。3,422語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
 
 - [テーマ別辞書](../dicionario/BY-SUBJECT.md)
 - [CSV](../../dicionario/dicionario.csv) と [JSON](../../dicionario/dicionario.json)。英語、ポルトガル語、スペイン語、日本語の意味がついています。
@@ -29,7 +29,7 @@ _バージョン0.053a_
 | **-ti** | 時 | *tinu* 夜 | *tinuti* 明け方前 |
 | **-hi** | 音・情報 | *daki* 学校 | *dakihi* 入学手続き |
 | **-vi** | 動作 | *geri* 音楽 | *gerivi* 演奏する |
-| **-ri** | 生き物 | *disi* 家 | *disiri* すずめ |
+| **-ri** | 生き物 | *dure* 川 | *dureri* カピバラ |
 
 語尾の母音は大きさを測ります：*a* 大きい、*i* ふつう、*u* 小さい。
 

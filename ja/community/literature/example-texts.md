@@ -1032,7 +1032,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Preduto ehu, la dare ize zes yanedi. | おんどりが鳴いて、太陽が丘の上に昇ります。 | The rooster crows, and the sun rises over the hill. |
+| Praduto ehu, la dare ize zes yanedi. | おんどりが鳴いて、太陽が丘の上に昇ります。 | The rooster crows, and the sun rises over the hill. |
 | Dureri gi epe yile, po une buti. | カピバラが三匹の子どもと、池のそばにいます。 | The capybara is beside the pond, with three pups. |
 | Ovirori ope, ze. | はげわしが高いところで回っています。 | A vulture circles, up high. |
 | Uta telo adi, la na pridi eyi pu dixi. | それから霧雨が来て、動物たちはみんな馬小屋に戻ります。 | Then the drizzle arrives, and all the animals return to the stable. |

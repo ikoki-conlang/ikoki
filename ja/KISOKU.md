@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.053a。パブリックドメイン（CC0）。
+バージョン0.054a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -144,7 +144,7 @@
 - 感覚：*aditu* 熱い / *utida* 冷たい；*abisu* 明るい / *usiba* 暗い；*arizu* 見える / *uzira* 見えない；*ahiku* 音の大きい / *ukiha* 静かな；*agixu* 激しい / *uxiga* 穏やかな；*ariyu* 火の通った / *uyira* 生の（火の通っていない）；*adimu* 心地よい / *umida* 居心地の悪い；*amiyu* 快い / *uyima* 不愉快な；*agigu* 調子の合った / *ugiga* 音の外れた。
 - 価値と判断：*afimu* 良い / *umifa* 悪い；*afihu* 重要な / *uhifa* 重要でない；*apivu* 役に立つ / *uvipa* 役に立たない；*agiku* 興味深い / *ukiga* つまらない；*ahimu* ありそうな / *umiha* ありそうもない；*ahiru* 本当の / *uriha* うその；*akizu* 正しい / *uzika* 間違った；*agihu* 公正な / *uhiga* 不公平な；*ativu* 安全な / *uvita* 危ない；*akinu* 単純な / *unika* 複雑な；*amivu* 簡単な / *uvima* 難しい；*afiku* よくある / *ukifa* 珍しい；*amisu* ふつうの / *usima* 変な；*afilu* 等しい / *ulifa* 異なる；*afipu* 有名な / *upifa* 無名の；*akipu* 形式ばった / *upika* くだけた；*afigu* 適切な / *ugifa* ふさわしくない；*afivu* 好意的な / *uvifa* 不利な；*amipu* 義務の / *upima* 任意の；*azizu* 上位の / *uziza* 下位の；*afizu* 主な / *uzifa* 二次的な；*afifu* 一般的な / *ufifa* 個別の；*ahinu* 必要な / *uniha* 不要な；*ahiyu* 公平な / *uyiha* 偏った；*axiyu* 直接の / *uyixa* 間接の；*apiyu* 特別な / *uyipa* ありふれた；*ahizu* 確信している / *uziha* 自信のない；*ayizu* 洗練された / *uziya* 粗野な；*ahihu* 流ちょうな / *uhiha* たどたどしい；*aninu* 生産的な / *unina* 非生産的な。
 - 所有と時間：*anipu* お金持ちの / *upina* 貧しい；*aminu* 安い / *unima* 高い（値段が）；*adilu* 近い / *ulida* 遠くの；*anitu* あとの / *utina* 前の；*afitu* 新しい / *utifa* 古い；*asitu* 長持ちする / *utisa* つかの間の；*ahitu* 緊急の / *utiha* 急がない；*afixu* 規則的な / *uxifa* 不規則な；*adifu* 利用できる / *ufida* 利用できない；*atiyu* 現代的な / *uyita* 古くさい；*agipu* 成功した / *upiga* 失敗した；*agitu* 運のいい / *utiga* 運の悪い；*apixu* 有利な / *uxipa* 不利な；*abizu* 豊富な / *uziba* 乏しい；*avivu* 忙しい / *uviva* ひまな。
-- 度合いなし：*orivo* 生きている / *oviro* 死んだ；*ohivo* 無罪の / *oviho* 罪のある；*odipo* 公の / *opido* 私的な；*osiyo* 外の / *oyiso* 内部の；*osivo* 開いている / *oviso* 閉まっている；*okivo* 電源の入った / *oviko* 電源の切れた；*olivo* 自由な / *ovilo* 閉じ込められた；*odiho* 出席している / *ohido* 欠席している；*ogizo* 肯定的な / *ozigo* 否定的な；*ofino* 偶数の / *onifo* 奇数の；*oliro* 肥えた / *orilo* 不毛な；*olizo* 神聖な / *ozilo* 世俗の；*atizu* 明日 / *uzita* 昨日；*oviyo* 活動的な / *oyivo* 受け身の；*omixo* 自発的な / *oximo* 強制された；*ofiyo* 絶対的な / *oyifo* 相対的な；*ovizo* 自動の / *ozivo* 手動の；*odixo* 無傷の / *oxido* 壊れた；*odino* 完成した / *onido* 不完全な；*okilo* オンラインの / *oliko* オフラインの；*ohiro* 明かされた / *oriho* 秘密の；*obimo* 合法の / *omibo* 違法の；*obixo* 右利きの / *oxibo* 左利きの；*odiyo* 都会の / *oyido* 田舎の；*odilo* 国内の / *olido* 外国の。
+- 度合いなし：*orivo* 生きている / *oviro* 死んだ；*ohivo* 無罪の / *oviho* 罪のある；*odipo* 公の / *opido* 私的な；*osiyo* 外の / *oyiso* 内部の；*osivo* 開いている / *oviso* 閉まっている；*okivo* 電源の入った / *oviko* 電源の切れた；*olivo* 自由な / *ovilo* 閉じ込められた；*odiho* 出席している / *ohido* 欠席している；*ogizo* 肯定的な / *ozigo* 否定的な；*ofino* 偶数の / *onifo* 奇数の；*oliro* 肥えた / *orilo* 不毛な；*olizo* 神聖な / *ozilo* 世俗の；*atizu* 明日 / *uzita* 昨日；*oviyo* 活動的な / *oyivo* 受け身の；*omixo* 自発的な / *oximo* 強制された；*ofiyo* 絶対的な / *oyifo* 相対的な；*ovizo* 自動の / *ozivo* 手動の；*odixo* 無傷の / *oxido* 壊れた；*odino* 完成した / *onido* 不完全な；*okilo* オンラインの / *oliko* オフラインの；*ohiro* 明かされた / *oriho* 秘密の；*obimo* 合法の / *omibo* 違法の；*obixo* 右利きの / *oxibo* 左利きの；*odiyo* 都会の / *oyido* 田舎の；*odilo* 国内の / *olido* 外国の；*orito* 卵生の / *otiro* 胎生の。
 - 物とできごと：*opizo* 平和 / *ozipo* 戦争；*otixo* 勝利 / *oxito* 敗北；*opito* 合意 / *otipo* 対立；*okixo* 解決 / *oxiko* 問題；*ogino* 利益 / *onigo* 損失；*olixo* 祝福 / *oxilo* 呪い；*odizo* 楽園 / *ozido* 地獄；*ohilo* 守り / *oliho* 非難。
 
 ### 五文字の枠
@@ -187,7 +187,7 @@
 - 次のものは複合語ではなく、文法です：*ve*・*pe*＋性質、*gra*・*gro*＋程度、*gru*＋ほんの一かけら、所有の *pa*、「～にする」の *ilo*、*afimu*・*umifa*＋感覚。
 - 複合語に入る中身のある単語は、二つまでです。説明するほうは、文の語順に従います。新しい続き物は、少なくとも三つの名前があるときだけ生まれます。
 - 限度：複合語は、辞書の十分の一までです。
-- *-si* 物、*-bi* 人、*-di* 場所、*-ti* 時、*-hi* 音・情報、*-vi* 動作、*-ri* 命。語尾の母音は大きさです：*a* 大きい、*i* ふつう、*u* 小さい。
+- *-si* 物、*-bi* 人、*-di* 場所、*-ti* 時、*-hi* 音・情報、*-vi* 動作、*-ri* 命、*-ki* 類。語尾の母音は大きさです：*a* 大きい、*i* ふつう、*u* 小さい。
 - 語彙の単語に *-vi* をつけると動作になります：*geri* 音楽、*gerivi* 演奏する。
 - よく使う動詞は、家族に場所があれば、*-vi* なしの二音節でかまいません：*buhi* 飲む、*boye* 泣く、*loti* 訪ねる。語根の近くに場所がなければ、長いままです：*kesivi* 勉強する、*vidivi* 旅行する。
 - **A から O へ、名詞が動作になります。** いくつかの家族では、名詞の最初の母音が A で、動作は O です。最後の母音は変わりません：*baye* 涙、*boye* 泣く；*laxu* 賭け、*loxu* 賭ける。これは家族全体の決まりで、一語だけには使いません。O の列が空いていたところだけです。
@@ -197,6 +197,8 @@
 - 語尾 *-b* の母音は位を示します：*duraba* 提督、*durabu* 海賊；*vopeba* 現場監督、*vope* れんが職人。
 - 同じ話題の二つの単語が、*b* と *p*、*d* と *t*、*g* と *k*、*v* と *f*、*z* と *s* だけでちがうことはありません。*akri* と *agri* のような動作の組は別です。そこでは、その入れかわりが規則だからです。
 - 節約：よく使う単語は二音節の一語で、語彙の一つのグループに入ります。細かい単語は語根＋語尾。めずらしい単語や種の名前も、長くなっても語根＋語尾です。複合語の決まりは上にあります。
+- 中心にあるものほど短く。どのテーマでも、主なものは四文字、あまり使わないものは語根＋語尾、めずらしいものと種の名前はもっと長くなります：*prege* 虎、*pregeri* ヒョウ。
+- 列の母。どの列も、同じ母の子を集めます。よく使う母は I に入ります：*pradi* 鳥、*prudi* 魚、*priti* 昆虫。専門的な母は、いちばん代表的な子＋*-ki* です。K は知識で、「～の類」を表します：*prido* 猫、*pridoki* ネコ科の動物。*pruti* ねずみ、*prutiki* げっ歯類。その類の特徴から作ることもあります：*biya* 母乳、*biyaki* 哺乳類。*buge* 背骨、*bugeki* 脊椎動物。
 - 話の流れでもうわかっていれば、前の部分を省けます：*dasudi* は *dasu* になります。
 - 話の流れは単語を短くします。カラスの話なら、*basu* だけで「くちばし」です。
 - 特別な名前のある「する人」には *bi* をつけます：*haxebi* 殺人犯、*sakibi* 映画監督、*odebi* 案内人。
@@ -357,7 +359,7 @@
 ### つなぐことばと前置詞
 
 - *la* そして（*la ba*、私も）；*lo* でも；*le* だから；*lu* または；*li* もし；*vi* ～と、～という（二つの文をつなぐ）；*alo* ～するように；*alu* なぜなら；*pu*＋動作＝～するために。
-- *afa*＋物＝～のような：*afa prodo*、ネズミのように。*uru*＋文＝まるで～ようだ：*uru bi ake*、彼は知っているようです。
+- *afa*＋物＝～のような：*afa pruti*、ネズミのように。*uru*＋文＝まるで～ようだ：*uru bi ake*、彼は知っているようです。
 - 「ほかの」は、名詞の前に *efa*：*efa dusi*、ほかのドア。
 - 比較：性質＋*efe*：*ba gi anisu efe be*、私はあなたより大きいです。性質の前の *fe* は、あってもなくてもかまいません：*gi fe anisu efe be* も同じ意味です。「より少なく」は *fo* で、これは省けません。*so ne* は「多すぎる」です。
 - 同じくらい：性質か動作＋*fi*：*ba gi anisu fi be*、私はあなたと同じくらい大きいです；*be eko fi ba*、あなたは私と同じくらい話します。
@@ -504,7 +506,7 @@
 - **B-Y**、体の層と体液、人＋奥行き。U は外から中へ。A：*baya* 血、*baye* 涙、*bayi* 体液、*bayo* 汗、*bayu* 唾液。E：*beya* 動脈、*beye* 静脈、*beyi* 血管、*beyu* 毛細血管。I：*biya* 母乳、*biye* 精液、*biyi* 親しさの度合い、*biyo* 尿、*biyu* 便。O：*boya* 出血する、*boye* 泣く、*boyo* 汗をかく、*boyu* よだれを垂らす。U：*buya* 皮膚、*buye* 脂肪、*buyi* 筋肉、*buyo* 神経、*buyu* 骨。
 - **B-Z**、空と水の中の動き、人＋高さ。A：*baza* 思いきり投げる、*baze* 放り上げる、*bazi* 投げる、*bazo* こぼす、*bazu* 手を離す。E：*beza* 飛び立つ、*beze* 滑空する、*bezi* 漂う、*bezo* 着地する、*bezu* 沈む。I：*bize* 水に浮く、*bizi* 泳ぐ、*bizu* 潜る。
 - **B-P**、動物の体の部分、人＋物質。A：*bapa* 角（つの）、*bape* たてがみ、*bapi* 鼻先（動物の）、*bapo* きば、*bapu* くちばし。E：*bepa* 翼、*bepe* こぶ（背中の）、*bepi* しっぽ、*bepo* うろこ、*bepu* かぎ爪。
-- **B-G**、体の細かい部分、人＋リズム。A：*baga* まぶた、*bage* 瞳孔、*bagi* 鼻の穴、*bago* 歯ぐき、*bagu* くちびる。E：*bega* わきの下、*begi* こぶし、*bego* 手のひら、*begu* 爪。O：*boga* 太もも、*boge* ふくらはぎ、*bogi* 足首、*bogo* かかと、*bogu* 足の裏。U：*buga* 骨格、*buge* 背骨、*bugi* 鎖骨。
+- **B-G**、体の細かい部分、人＋リズム。A：*baga* まぶた、*bage* 瞳孔、*bagi* 鼻の穴、*bago* 歯ぐき、*bagu* くちびる。E：*bega* わきの下、*begi* こぶし、*bego* 手のひら、*begu* 爪。I：*bige* 性分、*bigi* 気質。O：*boga* 太もも、*boge* ふくらはぎ、*bogi* 足首、*bogo* かかと、*bogu* 足の裏。U：*buga* 骨格、*buge* 背骨、*bugi* 鎖骨。
 
 ### M：意志
 
@@ -574,18 +576,18 @@
 
 - PR は命です：動物、植物、食べ物、健康。
 - **PR-B**、清潔と美容、命＋人。A 清潔と顔、E お風呂で使うもの、I 洗う場所、O 化粧品、U 手入れ。A：*praba* 入浴、*prabi* 衛生、*prabo* 髪型、*prabu* 化粧。E：*preba* タオル、*prebe* ブラシ、*prebi* 石けん、*prebo* くし。I：*priba* 浴槽、*pribe* シャワー（器具）、*pribi* 洗面台、*pribo* 蛇口、*pribu* 排水口。O：*proba* 香水、*probe* 保湿クリーム、*probi* 化粧品、*probo* 口紅、*probu* マニキュア。U：*pruba* マッサージ、*prube* 脱毛、*prubi* 美容の手入れ、*prubo* 入れ墨。
-- **PR-D**、身近な動物、命＋場所。A 飛ぶもの、E 農場のもの、I 家のもの、O 爬虫類とはうもの、U 水のもの。A：*prada* わし、*prade* がちょう、*pradi* 鳥、*prado* あひる、*pradu* 昆虫。E：*preda* 牛（雌）、*prede* 馬、*predi* 羊、*predo* 豚、*predu* にわとり。I：*prida* ろば、*pride* 犬、*pridi* 動物、*prido* 猫、*pridu* ハムスター。O：*proda* わに、*prode* へび、*prodi* 爬虫類、*prodo* ねずみ、*produ* みみず。U：*pruda* くじら、*prudi* 魚。
+- **PR-D**、身近な動物、命＋場所。A 鳥、E 農場のもの、I 家のもの、O 爬虫類、U 魚。A：*prada* わし、*prade* がちょう、*pradi* 鳥、*prado* あひる、*pradu* にわとり。E：*preda* 牛（雌）、*prede* 馬、*predi* 羊、*predo* 豚、*predu* やぎ。I：*pride* 犬、*pridi* 動物、*prido* 猫、*pridu* ハムスター。O：*proda* わに、*prode* へび、*prodi* 爬虫類、*prodo* かめ、*produ* とかげ。U：*pruda* さめ、*prude* マグロ、*prudi* 魚、*prudo* さけ、*prudu* いわし。
 - **PR-F**、材料（料理）、命＋比較。A もとになるものと調味料、E 肉、I 皿の上のもの、O 乳製品、U 甘い料理。A：*prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、*prafo* 調味料、*prafu* イースト。E：*prefa* バーベキュー、*prefe* ソーセージ、*prefi* 肉、*prefo* ハム、*prefu* ベーコン。I：*prifa* 豆、*prife* 米、*prifi* 麺、*prifo* 卵、*prifu* レンズ豆。O：*profa* チーズ、*profe* バター、*profi* 乳製品、*profo* 生クリーム、*profu* ヨーグルト。U：*prufa* パイ、*prufe* プリン、*prufi* レシピ、*prufo* ジャム、*prufu* シロップ。
-- **PR-G**、野生の動物、命＋リズム。A 飛ぶもの、E 大きいもの、I すばしこいもの、O 爬虫類とはうもの、U 水のもの。A：*praga* ふくろう、*prage* はやぶさ、*pragi* はと、*prago* おうむ、*pragu* こうもり。E：*prega* 象、*prege* 熊、*pregi* ライオン、*prego* 虎、*pregu* 猿。I：*priga* きりん、*prige* しか、*prigi* きつね、*prigo* うさぎ、*prigu* りす。O：*proga* 恐竜、*proge* かめ、*progi* とかげ、*progo* かえる、*progu* くも。U：*pruga* さめ、*pruge* いるか、*prugi* あざらし、*prugo* ペンギン、*prugu* えび。
+- **PR-G**、野生の動物、命＋リズム。A 野の鳥、E 狩りをするもの、I 葉を食べるもの、O 猿の仲間、U 海のもの。A：*praga* ふくろう、*prage* はやぶさ、*pragi* はと、*prago* おうむ、*pragu* すずめ。E：*prega* 熊、*prege* 虎、*pregi* ライオン、*prego* おおかみ、*pregu* きつね。I：*priga* 象、*prige* きりん、*prigi* 鹿、*prigo* うさぎ。O：*proga* ゴリラ、*proge* チンパンジー、*progi* 猿。U：*pruga* くじら、*pruge* いるか、*prugi* あざらし、*prugo* ペンギン、*prugu* えび。
 - **PR-H**、体の不調、命＋話すこと。体がうったえること。A 体全体、E おなか、I 皮ふ、O 出るもの、U 眠り。A：*praha* けいれん発作、*prahe* 息切れ、*prahi* 体調不良、*praho* めまい、*prahu* 寒気。E：*preha* 潰瘍、*prehi* 消化不良、*preho* 胸やけ、*prehu* ガス（おなかの）。I：*priha* やけど、*prihe* 腫れ、*prihi* 発疹、*priho* あざ、*prihu* すり傷。O：*proha* 嘔吐、*prohe* 下痢、*prohi* 分泌物、*proho* たん（のどの）、*prohu* 便秘。U：*pruha* 不眠症、*pruhi* 睡眠障害、*pruhu* 眠気。
 - **PR-K**、五感、命＋知識。A 触覚、E 聴覚、I 視覚、O 嗅覚、U 味覚。A：*praki* 手ざわり。E：*preki* 音、*preku* かさかさいう音。I：*prike* 色、*priki* 見た目、*priku* 影。O：*proki* におい。U：*pruka* 辛い、*pruke* 塩辛い、*pruki* 味、*pruko* すっぱい、*pruku* 苦い。
 - **PR-L**、植物、命＋つながり。地面についた命。木の上から根へ：A 木、E 花、I 植物、O 庭、U 根と種。A：*prala* ジャングル、*prale* やしの木、*prali* 松の木。E：*prela* 花束、*prele* ばら、*preli* 花、*prelo* 花びら、*prelu* つぼみ。I：*prila* やぶ、*prile* つる植物、*prili* 植物、*prilo* 茎、*prilu* とげ。O：*prola* 芝生、*prole* 菜園、*proli* 庭園、*prolo* 草、*prolu* 海藻。U：*pruli* 根、*prulu* 種（植物の）。
 - **PR-M**、お菓子と嗜好品、命＋気持ち。A 甘いもの、E 塩味のもの、O 飲み物、U くせになるもの。A：*prama* はちみつ、*prame* チョコレート、*prami* お菓子、*pramo* クッキー、*pramu* あめ。E：*prema* ピザ、*preme* サンドイッチ、*premi* 塩味の軽食、*premo* フライドポテト、*premu* ピーナッツ。I、甘いもの：*prima* アイスクリーム、*prime* ドーナツ、*primi* 砂糖、*primo* 棒つきキャンディー、*primu* ガム。O：*proma* カシャッサ（ブラジルの蒸留酒）、*prome* ビール、*promi* 炭酸飲料、*promo* ジュース。U：*pruma* 麻薬、*prume* アルコール、*prumi* 依存、*prumo* たばこ。
 - **PR-N**、果物と収穫、命＋量。木の上の甘いものから土の中で育つものへ：A と E 果物、I 穀物、O 青菜、U 根菜。A：*prana* すいか、*prane* マンゴー、*prani* りんご、*prano* プラム、*pranu* さくらんぼ。E：*prena* バナナ、*prene* 洋なし、*preni* オレンジ、*preno* レモン、*prenu* ぶどう。I：*prina* ココナッツ、*prine* くるみ、*prini* 穀物、*prino* とうもろこし、*prinu* 小麦。O：*prona* かぼちゃ、*prone* トマト、*proni* 葉物野菜、*prono* とうがらし、*pronu* オリーブ。U：*pruna* キャッサバ、*prune* じゃがいも、*pruni* にんじん、*pruno* 玉ねぎ、*prunu* にんにく。
-- **PR-P**、田舎、命＋物質。A 仕事、E 牛の群れ、I 収穫、O 葉、U 野菜。A：*prapa* 農業、*prape* 牧畜、*prapi* 栽培、*prapo* 漁業、*prapu* 狩り。E：*prepa* 雄牛、*prepe* 去勢牛、*prepi* 牛の群れ、*prepo* 子牛、*prepu* やぎ。I：*pripa* 収穫、*pripi* 収穫量、*pripu* 種まき。O：*propa* ケール、*prope* キャベツ、*propi* ほうれん草、*propo* レタス、*propu* ルッコラ。U：*prupa* なす、*prupe* ピーマン、*prupi* 野菜、*prupo* きゅうり、*prupu* ビーツ。
+- **PR-P**、田舎、命＋物質。A 仕事、E 牛の群れ、I 収穫、O 葉、U 野菜。A：*prapa* 農業、*prape* 牧畜、*prapi* 栽培、*prapo* 漁業、*prapu* 狩り。E：*prepa* 雄牛、*prepe* 去勢牛、*prepi* 牛の群れ、*prepo* 子牛。I：*pripa* 収穫、*pripi* 収穫量、*pripu* 種まき。O：*propa* ケール、*prope* キャベツ、*propi* ほうれん草、*propo* レタス、*propu* ルッコラ。U：*prupa* なす、*prupe* ピーマン、*prupi* 野菜、*prupo* きゅうり、*prupu* ビーツ。
 - **PR-R**、病気、命＋命。A 心臓の病気、E 代謝の病気、I 呼吸の病気、O けが、U 微生物。A：*prara* 心筋梗塞、*prare* 脳卒中、*prari* 慢性疾患、*praro* 高血圧。E：*prera* 肥満、*prere* 糖尿病、*preri* 代謝、*prero* 栄養不良、*preru* 貧血。I：*prira* 副鼻腔炎、*prire* 扁桃炎、*priri* 呼吸器の病気、*priro* 気管支炎、*priru* 肺炎。O：*prora* 骨折、*prore* 脱臼、*prori* けが、*proro* ねんざ、*proru* 筋肉のけいれん。U：*prura* 寄生虫、*prure* 菌類、*pruri* 微生物、*pruro* 細菌、*pruru* ウイルス。
 - **PR-S**、食事、命＋形。A 粉のもの、E 一日の食事、I 食べ物、O スープとサラダ、U 飲み物。A：*prasa* ケーキ、*prase* パン、*prasi* 生地。E：*presa* 昼食、*prese* 夕食、*presi* 食事、*preso* 朝食、*presu* おつまみ。I：*prisa* ごちそう、*prise* おやつ、*prisi* 食べ物、*priso* 果物、*prisu* デザート。O：*prosa* 煮込み、*prose* サラダ、*prosi* スープ、*proso* ソース。U：*prusa* ワイン、*pruse* コーヒー、*prusi* 飲み物、*pruso* 牛乳、*prusu* お茶。
-- **PR-T**、虫と分類、命＋時間。短い命。A 飛ぶもの、E 地面のもの、I 声の聞こえるもの、U 動物の分類。A：*prata* とんぼ、*prate* ちょう、*prati* みつばち、*prato* すずめばち、*pratu* 蚊。E：*preta* ばった、*prete* 甲虫、*preti* あり、*preto* こおろぎ、*pretu* のみ（虫）。I：*prita* せみ、*priti* 性分、*prito* はえ。O、小さな生き物：*prota* さそり、*prote* ムカデ、*proti* かたつむり、*protu* しらみ。U：*pruta* 哺乳類、*prute* 鳥類、*pruti* 脊椎動物、*pruto* 両生類、*prutu* 無脊椎動物。
+- **PR-T**、虫と小さな生き物、命＋時間。短い命。A 飛ぶ虫、E 地面の虫、I ほかの虫、O はうもの、U げっ歯類。A：*prata* とんぼ、*prate* ちょう、*prati* みつばち、*prato* すずめばち、*pratu* 蚊。E：*preta* ばった、*prete* 甲虫、*preti* あり、*preto* こおろぎ、*pretu* のみ（虫）。I：*prita* せみ、*prite* ゴキブリ、*priti* 昆虫、*prito* はえ。O：*prota* かえる、*prote* くも、*proti* かたつむり、*proto* みみず、*protu* しらみ。U：*pruta* ビーバー、*prute* りす、*pruti* ねずみ。
 - **PR-V**、命、命＋作ること。A 存在すること、E 変わること、I 生き物、O 遺伝、U 分類学。A：*prava* 生存、*pravi* 条件、*pravu* 絶滅。E：*preva* 進化、*preve* 改善、*previ* 変化、*prevo* 悪化、*prevu* 衰え。I：*priva* 種（生物の）、*prive* 品種、*privi* 生き物、*privo* 細胞、*privu* 遺伝子。O：*prova* 自然選択、*prove* 適応、*provi* 遺伝、*provo* 突然変異。U：*pruva* 界（生物の分類）、*pruve* 科（生物の分類）、*pruvi* 生物の分類、*pruvo* 属（生物の分類）、*pruvu* 亜種。
 - **PR-X**、医療、命＋左右。A 手術、E 看護、I 薬の量、O 有効成分、U 検査。A：*praxa* 移植、*praxe* 帝王切開、*praxi* 医療処置、*praxo* 縫合、*praxu* 包帯。E：*prexa* 集中治療、*prexe* 入院、*prexi* 医療、*prexo* 安静、*prexu* 退院。I：*prixa* 注射、*prixe* 点滴、*prixi* 服用量、*prixo* 錠剤、*prixu* 軟膏。O：*proxa* 抗生物質、*proxe* 抗炎症薬、*proxi* 有効成分、*proxo* 鎮痛剤、*proxu* 偽薬。U：*pruxa* MRI検査、*pruxe* CT検査、*pruxi* 画像検査、*pruxo* レントゲン、*pruxu* 超音波検査。
 - **PR-Y**、料理する、命＋奥行き。A 火で、E 包丁で、I 手で、O 焼きかげん、U 食感。A：*praya* 揚げる、*praye* オーブンで焼く、*prayi* 料理する、*prayo* 蒸す、*prayu* 軽く温める。E：*preya* 押しつぶす、*preye* すりおろす、*preyi* 刻む、*preyo* 薄切りにする、*preyu* 皮をむく。I：*priya* 生地を泡立てる、*priyi* かき混ぜる、*priyo* 味つけする、*priyu* ふりかける。O：*proya* 焼きすぎの、*proye* よく火の通った、*proyo* 生焼けの、*proyu* 腐った。U：*pruyu* クリーミーな。
@@ -672,7 +674,7 @@
 - **D-L**、空間の中の位置、場所＋つながり。A は上から下へ、E は遠くから中へ、I は広いところから一点へ、O は側。A：*dala* 頂上、*dale* 表面、*dali* 中間、*dalo* 土台、*dalu* 底。E：*dela* 距離、*deli* 位置、*delo* 付近。I：*dila* 環境、*dile* 地域、*dili* 場所、*dilo* すみ、*dilu* 正確な地点。O：*dola* 正面、*doli* 側面、*dolu* 裏。
 - **D-M**、住まいと宿、場所＋気持ち。A 住むところ、E しばらくいるところ、O 部屋。A：*dama* 宮殿、*dame* 城、*dami* 住まい、*damo* アパート、*damu* 小屋。E：*dema* ホテル、*deme* 宿屋、*demi* 宿泊、*demo* 避難所、*demu* あばら屋。O：*doma* 広間、*domi* 室、*domo* 部屋、*domu* 浴室。
 - **D-P**、店と仕事：買う・作る・食べる所、場所＋物質。A 買い物、E 生産、I 一つの物の店、O 食べるところ。A：*dapa* ショッピングモール、*dape* スーパー、*dapi* 市場、*dapo* 店、*dapu* 売店。E：*depa* 発電所、*depe* 工場、*depi* 職場、*depo* 作業場。I：*dipa* 薬局、*dipe* パン屋、*dipi* 食料品店、*dipo* ケーキ屋、*dipu* 肉屋。O：*dopa* ステーキ店、*dope* ピザ屋、*dopi* レストラン、*dopo* 軽食店、*dopu* バー。
-- **D-R**、自然、場所＋命。A：*dara* 宇宙、*dare* 太陽、*dari* 空、*daro* 月（空の）。E、野の草と獣：*dera* ハーブ、*deri* 苗、*deru* 雑草。I：*dira* 森、*dire* 木、*diri* 自然、*diro* 枝、*diru* 葉。O：*dora* おおかみ、*dore* ジャガー、*dori* ハイエナ、*doro* からす。U：*dura* 海、*dure* 川、*duri* 湖、*duro* 小川、*duru* 水たまり。
+- **D-R**、自然、場所＋命。A：*dara* 宇宙、*dare* 太陽、*dari* 空、*daro* 月（空の）。E、草と苗：*dera* ハーブ、*deri* 苗、*deru* 雑草。I：*dira* 森、*dire* 木、*diri* 自然、*diro* 枝、*diru* 葉。U：*dura* 海、*dure* 川、*duri* 湖、*duro* 小川、*duru* 水たまり。
 - **D-S**、家の部分、場所＋形。A：*dasa* 屋根、*dase* 天井、*dasi* 壁、*dasu* 床。E：*desa* 塔、*dese* 屋根裏、*desi* 階（建物の）、*deso* 中二階、*desu* 地下室。I：*disa* 建物、*disi* 家。O：*dosa* ベッド、*dose* ソファ、*dosi* テーブル、*doso* いす、*dosu* スツール。U：*dusa* 廊下、*duse* 階段、*dusi* ドア、*duso* 窓、*dusu* 段（階段の）。
 - **D-V**、道、場所＋作ること。A：*dava* 高速道路、*dave* 大通り、*davi* 道、*davo* 通り、*davu* 路地。E、道の部分：*deva* 橋、*deve* トンネル、*devi* 歩道、*devo* 小道、*devu* 減速帯。I：*diva* 入口、*dive* 近道、*divi* 交差点、*divo* 回り道、*divu* 通行止め。
 - **D-X**、農場、場所＋左右。A 土地、I 動物のいるところ、O 収穫をしまうところ。A：*daxa* 農場、*daxe* 大農園、*daxi* 農地、*daxo* 小さな農場、*daxu* 畑。I：*dixa* 牧場、*dixe* 柵（家畜の囲い）、*dixi* 馬小屋、*dixo* 豚小屋、*dixu* 鶏小屋。O：*doxa* サイロ、*doxe* 納屋。
@@ -750,11 +752,11 @@
 ### 自然と農場
 
 - 身近な動物と植物の名前は二音節です。ほかは三音節で、住む場所か特徴の語根に、*-r*＋大きさを示す母音をつけます。川の *dure* から：*durera* かば、*dureri* カピバラ。森の *dira* から：*dirara* 狼男。
-- めす、おす、子どもは *-ta*、*-to*、*-tu*。*beta*、*beto*、*buta* と同じです：*predeta* 雌馬、*predetu* 子馬、*preduto* おんどり、*predutu* ひよこ。*Pridita*、*pridito*、*priditu* は、どの動物にも使えます。
+- めす、おす、子どもは *-ta*、*-to*、*-tu*。*beta*、*beto*、*buta* と同じです：*predeta* 雌馬、*predetu* 子馬、*praduto* おんどり、*pradutu* ひよこ。*Pridita*、*pridito*、*priditu* は、どの動物にも使えます。
 - 群れは *vo*＋動物：*vo prudi* 群れ（魚の）、*vo prati* 群れ（虫の）。
 - *yana* から *yanu* へ：開けた土地が、いちばん暑いところから寒いところへ、サバンナからツンドラへ進みます。パンパの *yane* はサバンナのすぐあとで、なだらかな丘は *yanedi*、パンパの中の場所です。
 - 生き物の分類は PR の *prut-* と *pruv-* に、食物連鎖と環境は T の *tar-* と *ter-* にあります。自然のめぐりだからです。
-- *progudi* くもの巣はクモの場所、*pradidi* 巣（鳥の）は鳥の場所です。*vilasu* ペンダントは小さな飾りで、*vili* 宝石のとなりにあります。*prebedu* 剛毛はブラシの毛、*baxadu* 髪の房は髪の毛のたば。*palu* 雪のひとひらは、氷の列でいちばん小さいものです。
+- *protedi* くもの巣はクモの場所、*pradidi* 巣（鳥の）は鳥の場所です。*vilasu* ペンダントは小さな飾りで、*vili* 宝石のとなりにあります。*prebedu* 剛毛はブラシの毛、*baxadu* 髪の房は髪の毛のたば。*palu* 雪のひとひらは、氷の列でいちばん小さいものです。
 - 温室は *prilidi*、植物の場所です。
 - *pripa* から *pripu* へ：収穫は満ちたはし、種まきは最小のはしで、作物の実り *pripi* が中心です。
 - *daxa* から *daxu* へ：いちばん大きい牧場から、いちばん小さい畑まで。農場は *daxe*、小さい農場は *daxo*。ガウチョは *daxabi*、牧場の人です。
