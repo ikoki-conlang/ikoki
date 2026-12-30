@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -56,7 +56,7 @@ _バージョン0.050a_
 | **O** | *gopa* ラグビー | *gope* ハンドボール | *gopi* バレーボール |  |  |
 | **U** | *gupa* 退場（レッドカード） | *gupe* ペナルティーキック | *gupi* 審判 | *gupo* コーナーキック | *gupu* スローイン |
 
-**もっと長い単語：** *gapivi* 得点する、*gapova* 引き分ける、*gipobi* 自転車に乗る人、*gupisi* ホイッスル、*gupive* 笛を吹く（審判が）。
+**もっと長い単語：** *gapivi* 得点する、*gapova* 引き分ける、*gipadi* ボクシングのリング、*gipobi* 自転車に乗る人、*gupisi* ホイッスル、*gupive* 笛を吹く（審判が）。
 
 ## G-T：音楽の形式
 
@@ -68,6 +68,7 @@ _バージョン0.050a_
 | **E** | *geta* ポリフォニー | *gete* 対位法 | *geti* 音楽の織り方 | *geto* ホモフォニー | *getu* モノフォニー |
 | **I** | *gita* 近代音楽 | *gite* ロマン派 | *giti* 時代様式 | *gito* 古典派 | *gitu* バロック |
 | **O** | *gota* 練習曲 | *gote* バラード | *goti* 小品（音楽） | *goto* 夜想曲 | *gotu* 子守歌（器楽の） |
+| **U** | *guta* 野球 | *gute* ホッケー | *guti* バット（球技の） | *guto* ビリヤード |  |
 
 ## G-K：計画の実行
 
@@ -94,7 +95,7 @@ _バージョン0.050a_
 | **O** | *goba* ゴール（得点） | *gobe* キック | *gobi* プレー | *gobo* パス | *gobu* 反則 |
 | **U** | *guba* 競走 | *gube* 筋力トレーニング | *gubi* 運動 | *gubo* 散歩 | *gubu* ストレッチ |
 
-**もっと長い単語：** *gabidi* 更衣室、*gabovi* 練習する、*gabuvi* 準備運動をする、*gebiba* 先発選手、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gobadi* ゴールポスト、*gubava* マラソン、*gubivi* 運動する、*gubuvi* 体を伸ばす。
+**もっと長い単語：** *gabidi* 更衣室、*gabovi* 練習する、*gabuvi* 準備運動をする、*gebiba* 先発選手、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gobabi* 得点王、*gobadi* ゴールポスト、*gubava* マラソン、*gubivi* 運動する、*gubodi* ランニングマシン、*gubuvi* 体を伸ばす。
 
 ## G-M：パーティー・遊び・おでかけ
 
@@ -122,7 +123,7 @@ _バージョン0.050a_
 | **O** | *goga* パイプオルガン | *goge* ピアノ | *gogi* 鍵盤楽器 | *gogo* アコーディオン | *gogu* チェンバロ |
 | **U** | *guga* バイオリン | *guge* ビオラ | *gugi* 弦楽器 | *gugo* チェロ | *gugu* コントラバス |
 
-**もっと長い単語：** *gagosa* サックス、*gogebi* ピアニスト、*gogedu* 鍵（鍵盤の）、*gugabi* バイオリニスト。
+**もっと長い単語：** *gagosa* サックス、*gigisu* がらがら、マラカス、*gogebi* ピアニスト、*gogedu* 鍵（鍵盤の）、*gugabi* バイオリニスト。
 
 ## G-V：手順
 
@@ -150,7 +151,7 @@ _バージョン0.050a_
 | **O** | *gora* ドラムセット | *gore* 電子キーボード | *gori* 楽器 | *goro* タンバリン | *goru* ハーモニカ |
 | **U** | *gura* テレビゲーム | *gure* 盤（ゲームの） | *guri* トランプ | *guro* パズル | *guru* さいころ |
 
-**もっと長い単語：** *gerevu* 鼻歌を歌う、*gerihi* 楽譜、*gerivi* 演奏する、*gimosi* トランプの札。
+**もっと長い単語：** *gerevu* 鼻歌を歌う、*gerihi* 楽譜、*gerivi* 演奏する、*gimosi* トランプの札、*gurivi* カードを切る、シャッフルする。
 
 ## G-S：スタイルと流行
 
@@ -161,6 +162,7 @@ _バージョン0.050a_
 | **E** | *gesa* 豪華さ | *gese* 上品さ | *gesi* スタイル |  | *gesu* だらしなさ |
 | **I** | *gisa* 新しさ | *gise* 流行の動き | *gisi* ファッション | *giso* 習慣 | *gisu* すたれること |
 | **O** | *gosa* クラシックな | *gose* 伝統的な |  |  |  |
+| **U** | *gusa* ボウリング |  | *gusi* 射的 | *guso* ダーツ |  |
 
 ## G-F：リズム・旋律・音階
 
@@ -200,7 +202,7 @@ _バージョン0.050a_
 | **O** | *gona* ハープ | *gone* アコースティックギター | *goni* 弦をはじく楽器 | *gono* ギター | *gonu* カヴァキーニョ（小型ギター） |
 | **U** | *guna* ショー | *gune* コンサート | *guni* ライブ | *guno* リハーサル | *gunu* 即興 |
 
-**もっと長い単語：** *ganusi* 肥料、*ganuva* 耕す、*ganuvi* 肥料をやる、*gonihi* 運指、*gonosi* エレキギター、*gonusi* マンドリン、*gunovi* リハーサルをする、*gunuvi* 即興で演奏する。
+**もっと長い単語：** *ganusi* 肥料、*ganuva* 耕す、*ganuvi* 肥料をやる、*gonesa* バンジョー、*gonesu* ギターのピック、*gonihi* 運指、*gonosi* エレキギター、*gonusi* マンドリン、*gunovi* リハーサルをする、*gunuvi* 即興で演奏する。
 
 ## G-D：競技とプレー
 
@@ -213,7 +215,7 @@ _バージョン0.050a_
 | **I** | *gida* ヘディング | *gide* シュート |  | *gido* ドリブル | *gidu* スライディングタックル |
 | **O** | *goda* 決勝 | *gode* 準決勝 | *godi* 回戦 | *godo* 準々決勝 | *godu* 決勝トーナメント |
 
-**もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidovi* ドリブルする。
+**もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gedehi* ビリンバウ、*gidavi* ヘディングする、*gidovi* ドリブルする。
 
 ## G-L：チェスの対局
 

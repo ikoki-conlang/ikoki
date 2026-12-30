@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.051a (diciembre de 2026)
+
+La tercera ronda de palabras por tema.
+
+- **199 entradas nuevas en el diccionario,** que ahora tiene 8413: escuela y ciencias, puntuación, dinero y documentos, deportes, música y arte, tecnología, salud, personalidad y noticias. *esesu*, coma, y *esesa*, punto final, vienen de *ese*, pausa: una pequeña y una grande. *gedehi*, berimbau, viene de *gede*, capoeira.
+- **Una pareja nueva de verbos:** *aixo*, obedecer, y *oxia*, la misma palabra leída al revés, desobedecer.
+- **Diez conversaciones nuevas,** en las cuatro lenguas: en el gimnasio, en el banco, en la clase de lengua, en la computadora, una consulta médica, en la clase de música, en el campeonato, una noticia triste, el perro mimado y compras por internet.
+- Sentidos más claros, como *lelu*, seguidor y suscriptor, y *umia*, enfrentar y desafiar.
+- Corregido: "una sola cuerda" salía como una cuerda del sol, y "La voy a afinar" perdía el orden.
+
 ## 0.050a (diciembre de 2026)
 
 La segunda ronda de palabras por tema.

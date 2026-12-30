@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -133,7 +133,7 @@ _バージョン0.050a_
 | **O** | *dosa* ベッド | *dose* ソファ | *dosi* テーブル | *doso* いす | *dosu* スツール |
 | **U** | *dusa* 廊下 | *duse* 階段 | *dusi* ドア | *duso* 窓 | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasasu* 軒、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasusi* ほうき、*dasusu* 水切りワイパー、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disiri* すずめ、*disiru* かたつむり、*disisi* 家具、*dosasa* マットレス、*dosase* シーツ、*dosasi* 毛布、*dosasu* 枕、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー、*dusisa* 門、*dusisu* ちょうつがい、*dusosa* ステンドグラス、*dusoso* 天窓。
+**もっと長い単語：** *dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasusi* ほうき、*dasusu* 水切りワイパー、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disiri* すずめ、*disiru* かたつむり、*disisi* 家具、*dosasa* マットレス、*dosase* シーツ、*dosasi* 毛布、*dosasu* 枕、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー、*dusisa* 門、*dusisu* ちょうつがい、*dusosa* ステンドグラス、*dusoso* 天窓。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -146,7 +146,7 @@ _バージョン0.050a_
 | **I** | *diha* 兵舎 | *dihe* 警察署 | *dihi* 詰所 |  | *dihu* 独房 |
 | **U** | *duha* 銀行 | *duhe* 公証役場 |  |  | *duhu* 窓口 |
 
-**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所。
+**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）。
 
 ## D-N：完全さ
 
@@ -203,7 +203,7 @@ _バージョン0.050a_
 | **A** | *daya* 地震 | *daye* 火事 | *dayi* 自然災害 | *dayo* 洪水 | *dayu* 土砂崩れ |
 | **E** | *deya* 救助 | *deye* 手当て | *deyi* 緊急事態 | *deyo* 事故 | *deyu* 災害 |
 
-**もっと長い単語：** *deyavi* 救助する、*deyidi* 救急外来。
+**もっと長い単語：** *deyavi* 救助する、*deyidi* 救急外来、*deyovi* 衝突する。
 
 ## D-Z：魂の行き先
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -53,7 +53,7 @@ Life and time.
 | **I** | *prita* cicada |  | *priti* disposition | *prito* fly |  |
 | **U** | *pruta* mammal | *prute* bird | *pruti* vertebrate | *pruto* amphibian | *prutu* invertebrate |
 
-**Longer words:** *prateri* moth, *pratisi* beehive, *pretira* anteater, *pretivi* to tingle.
+**Longer words:** *prateri* moth, *pratisi* beehive, *prativi* to buzz, *pretira* anteater, *pretivi* to tingle.
 
 ## R-K: The five senses
 
@@ -81,7 +81,7 @@ Life and person.
 | **O** | *proba* perfume | *probe* skin cream | *probi* cosmetic | *probo* lipstick | *probu* nail polish |
 | **U** | *pruba* massage | *prube* hair removal | *prubi* beauty treatment | *prubo* tattoo |  |
 
-**Longer words:** *prabobi* hairdresser, *prabovi* to comb, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *probubi* manicurist, *prubavi* to massage, *prubevi* to remove hair.
+**Longer words:** *prabobi* hairdresser, *prabovi* to comb, *prabubi* makeup artist, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *probubi* manicurist, *prubavi* to massage, *prubevi* to remove hair.
 
 ## R-M: Treats and vices
 
@@ -164,7 +164,7 @@ Life and comparison.
 | **O** | *profa* cheese | *profe* butter | *profi* dairy product | *profo* cream | *profu* yogurt |
 | **U** | *prufa* pie | *prufe* pudding | *prufi* recipe | *prufo* jam | *prufu* syrup |
 
-**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefavi* to grill, *prefisa* steak, *prefisu* meatball, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifori* quail, *prifosa* egg white, *prifosi* omelet, *prifosu* egg yolk, *profasi* lasagna, *profasu* cream cheese, *proferi* avocado, *profosi* mayonnaise, *prufuri* maple.
+**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefavi* to grill, *prefisa* steak, *prefisu* meatball, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifori* quail, *prifosa* egg white, *prifosi* omelet, *prifosu* egg yolk, *prifovi* to lay eggs, to hatch eggs, *profasi* lasagna, *profasu* cream cheese, *proferi* avocado, *profosi* mayonnaise, *prufuri* maple.
 
 ## R-H: Feeling unwell
 
@@ -206,7 +206,7 @@ Life and place.
 | **O** | *proda* alligator | *prode* snake | *prodi* reptile | *prodo* mouse | *produ* earthworm |
 | **U** | *pruda* whale |  | *prudi* fish |  |  |
 
-**Longer words:** *pradidi* nest, *pradutu* larva, *predavi* to moo, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* rooster, *predutu* chick, *preduvi* to cluck, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *pridovi* to meow, *prudidi* aquarium.
+**Longer words:** *pradidi* nest, *pradutu* larva, *predavi* to moo, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* rooster, *predutu* chick, *preduvi* to cluck, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *pridovi* to meow, *prodovi* to gnaw, *prudidi* aquarium.
 
 ## R-L: Plants
 

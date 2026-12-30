@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -43,7 +43,7 @@ Cantidad y materia.
 | **A** | *napa* presupuesto | *nape* factura | *napi* pago | *napo* cuota | *napu* vuelto |
 | **O** | *nopa* jubilación | *nope* pensión | *nopi* beneficio, prestación | *nopo* beca | *nopu* limosna |
 
-**Palabras más largas:** *nopabi* jubilado, *nopavi* jubilarse.
+**Palabras más largas:** *napihi* cheque, *nopabi* jubilado, *nopavi* jubilarse.
 
 ## N-T: Órdenes
 
@@ -234,6 +234,9 @@ Cantidad y profundidad.
 | **A** | *naya* cuenta real | *naye* cuenta de banco | *nayi* cuenta de negociación |  | *nayu* cuenta demo |
 | **E** | *neya* prueba en tiempo real |  | *neyi* prueba de estrategia |  | *neyu* backtest |
 | **I** | *niya* setup | *niye* gatillo de entrada | *niyi* señal de entrada |  |  |
+
+**Palabras más largas:** *nayehi* extracto bancario.
+
 
 ## N-Z: Volumen y área
 

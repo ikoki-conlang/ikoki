@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -53,7 +53,7 @@ Vida e tempo.
 | **I** | *prita* cigarra |  | *priti* índole | *prito* mosca |  |
 | **U** | *pruta* mamífero | *prute* ave | *pruti* vertebrado | *pruto* anfíbio | *prutu* invertebrado |
 
-**Palavras maiores:** *prateri* mariposa, *pratisi* colmeia, *pretira* tamanduá, *pretivi* formigar.
+**Palavras maiores:** *prateri* mariposa, *pratisi* colmeia, *prativi* zumbir, *pretira* tamanduá, *pretivi* formigar.
 
 ## R-K: Os cinco sentidos
 
@@ -81,7 +81,7 @@ Vida e pessoa.
 | **O** | *proba* perfume | *probe* creme de pele | *probi* cosmético | *probo* batom | *probu* esmalte |
 | **U** | *pruba* massagem | *prube* depilação | *prubi* tratamento de beleza | *prubo* tatuagem |  |
 
-**Palavras maiores:** *prabobi* cabeleireiro, cabeleireira, *prabovi* pentear, *prabuvi* maquiar, *prebedu* cerda, *prebevi* escovar, *probubi* manicure, *prubavi* massagear, *prubevi* depilar.
+**Palavras maiores:** *prabobi* cabeleireiro, cabeleireira, *prabovi* pentear, *prabubi* maquiador, *prabuvi* maquiar, *prebedu* cerda, *prebevi* escovar, *probubi* manicure, *prubavi* massagear, *prubevi* depilar.
 
 ## R-M: Guloseimas e vícios
 
@@ -164,7 +164,7 @@ Vida e comparação.
 | **O** | *profa* queijo | *profe* manteiga | *profi* laticínio | *profo* nata | *profu* iogurte |
 | **U** | *prufa* torta | *prufe* pudim | *prufi* receita, receita de cozinha | *prufo* geleia | *prufu* calda |
 
-**Palavras maiores:** *praferi* bacalhau, *prafora* louro (o tempero), *prafori* erva de tempero, tempero verde, *praforu* orégano, *prafosu* cravo, *prefavi* grelhar, *prefisa* bife, *prefisu* almôndega, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifori* codorna, *prifosa* clara de ovo, *prifosi* omelete, *prifosu* gema de ovo, gema, *profasi* lasanha, *profasu* requeijão, *proferi* abacate, *profosi* maionese, *prufuri* bordo (a árvore).
+**Palavras maiores:** *praferi* bacalhau, *prafora* louro (o tempero), *prafori* erva de tempero, tempero verde, *praforu* orégano, *prafosu* cravo, *prefavi* grelhar, *prefisa* bife, *prefisu* almôndega, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifori* codorna, *prifosa* clara de ovo, *prifosi* omelete, *prifosu* gema de ovo, gema, *prifovi* chocar ovos, botar ovo, *profasi* lasanha, *profasu* requeijão, *proferi* abacate, *profosi* maionese, *prufuri* bordo (a árvore).
 
 ## R-H: Mal-estar
 
@@ -206,7 +206,7 @@ Vida e lugar.
 | **O** | *proda* jacaré | *prode* cobra | *prodi* réptil | *prodo* rato | *produ* minhoca |
 | **U** | *pruda* baleia |  | *prudi* peixe |  |  |
 
-**Palavras maiores:** *pradidi* ninho, *pradutu* larva, *predavi* mugir, *predeta* égua, *predetu* potro, *predeva* hipismo, *predito* carneiro, *preditu* cordeiro, *preduto* galo, *predutu* pintinho, *preduvi* cacarejar, *pridevi* latir, *prididi* zoológico, *pridita* fêmea, *pridito* macho, *priditu* filhote, *pridivi* criar bichos, *pridovi* miar, *prudidi* aquário.
+**Palavras maiores:** *pradidi* ninho, *pradutu* larva, *predavi* mugir, *predeta* égua, *predetu* potro, *predeva* hipismo, *predito* carneiro, *preditu* cordeiro, *preduto* galo, *predutu* pintinho, *preduvi* cacarejar, *pridevi* latir, *prididi* zoológico, *pridita* fêmea, *pridito* macho, *priditu* filhote, *pridivi* criar bichos, *pridovi* miar, *prodovi* roer, *prudidi* aquário.
 
 ## R-L: Plantas
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -176,7 +176,7 @@ Sentimiento y altura.
 | **O** | *moza* el bien | *moze* preferible | *mozi* indiferente | *mozo* no preferible | *mozu* el mal |
 | **U** | *muza* premeditación de la adversidad |  | *muzi* atención al presente |  | *muzu* examen de conciencia |
 
-**Palabras más largas:** *mezivi* consentir, dar asentimiento, *mizova* perturbar.
+**Palabras más largas:** *mezivi* consentir, dar asentimiento, *mizova* perturbar, *mizuvi* torturar.
 
 ## Contrarios con M
 

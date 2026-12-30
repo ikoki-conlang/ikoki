@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.051a (December 2026)
+
+A third round of words by subject.
+
+- **199 new entries in the dictionary,** now with 8,413: school and sciences, punctuation, money and documents, sports, music and art, technology, health, personality and news. *esesu* comma and *esesa* period come from *ese*, pause: a small one and a big one. *gedehi* berimbau comes from *gede*, capoeira.
+- **A new pair of verbs:** *aixo* to obey, and *oxia*, the same word read backwards, to disobey.
+- **Ten new conversations,** in the four languages: at the gym, at the bank, in language class, on the computer, a medical appointment, in music class, at the championship, sad news, the spoiled dog and shopping online.
+- Clearer meanings, such as *lelu*, follower and subscriber, and *gime*, point, score and scoreboard.
+- Fixed: "Close that tab" was read as something near, and "my username" split the word in two.
+
 ## 0.050a (December 2026)
 
 A second round of words by subject.

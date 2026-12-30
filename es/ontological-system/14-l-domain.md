@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Vínculos y sentimiento.
 | **O** | *loma* beso | *lome* cariño | *lomi* contacto | *lomo* codazo | *lomu* cachetada, bofetada |
 | **U** |  | *lume* reconciliación | *lumi* empatía | *lumo* ayuda |  |
 
-**Palabras más largas:** *lemivi* interactuar, *limevi* considerar, *lomavi* besar.
+**Palabras más largas:** *lemivi* interactuar, *limevi* considerar, *lomavi* besar, *lumovi* mimar, consentir.
 
 ## L-G: Celebración
 
@@ -103,7 +103,7 @@ Vínculos y ritmo.
 | **I** |  | *lige* vacaciones | *ligi* día feriado |  |  |
 | **O** | *loga* felicitaciones |  | *logi* saludo |  | *logu* pésame |
 
-**Palabras más largas:** *legusi* ataúd.
+**Palabras más largas:** *legavi* bautizar, *legevi* graduarse, *legusi* ataúd.
 
 
 ## L-V: Carrera profesional
@@ -124,6 +124,9 @@ Vínculos y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *lira* intimidad | *lire* embarazo | *liri* sexo |  |  |
+
+**Palabras más largas:** *lirevi* quedar embarazada, embarazarse, *lirovi* coquetear, flirtear.
+
 
 ## L-S: Estado civil y linaje
 
@@ -146,7 +149,7 @@ Vínculos y habla.
 | **O** | *loha* público | *lohe* platea | *lohi* fan | *loho* oyente |  |
 | **U** | *luha* otaku | *luhe* geek | *luhi* miembro de un fandom | *luho* fan ocasional | *luhu* novato |
 
-**Palabras más largas:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* presentador, *lehovi* anunciar.
+**Palabras más largas:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* presentador, *lehovi* anunciar, *lohedi* gradas, tribuna.
 
 ## L-N: Religión y leyendas
 
@@ -223,7 +226,7 @@ Vínculos y altura.
 | **O** | *loza* bruja, brujo | *loze* magia | *lozi* tradición | *lozo* amuleto | *lozu* ancestro |
 | **U** |  |  | *luzi* luto, duelo | *luzo* tumba | *luzu* fantasma |
 
-**Palabras más largas:** *lazihi* mitología, *lezobi* monje, *lezoda* monasterio, *lezosa* catedral, *lezosu* capilla, *lezoti* misa, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzoda* catacumba, *luzodi* cementerio, *luzosa* sarcófago, *luzosi* lápida, *luzovi* enterrar.
+**Palabras más largas:** *lazihi* mitología, *lezisu* superstición, *lezobi* monje, *lezoda* monasterio, *lezosa* catedral, *lezosu* capilla, *lezoti* misa, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzoda* catacumba, *luzodi* cementerio, *luzosa* sarcófago, *luzosi* lápida, *luzovi* enterrar.
 
 ## Contrarios con L
 

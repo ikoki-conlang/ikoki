@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · [Português](../../pt/docs/11-3D-spatial-coordinates.md) · Español · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 ## Los tres ejes
 

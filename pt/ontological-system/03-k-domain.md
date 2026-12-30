@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -190,7 +190,7 @@ Conhecimento e fala.
 | **O** | *koha* língua, idioma | *kohe* frase | *kohi* mensagem |  | *kohu* nome |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* sinal | *kuho* palavra | *kuhu* letra |
 
-**Palavras maiores:** *kahedi* estante, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohisi* envelope, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
+**Palavras maiores:** *kahedi* estante, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohesa* parágrafo, *kohisi* envelope, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
 
 ## K-N: Computador e rede
 
@@ -204,7 +204,7 @@ Conhecimento e quantidade.
 | **O** | *kona* computador | *kone* notebook | *koni* equipamento de informática | *kono* tablet | *konu* relógio inteligente |
 | **U** | *kuna* placa-mãe | *kune* placa de vídeo | *kuni* componente eletrônico | *kuno* processador | *kunu* chip |
 
-**Palavras maiores:** *kinevi* digitar, *kinivi* digitalizar.
+**Palavras maiores:** *kinevi* digitar, *kinisi* scanner, *kinivi* digitalizar.
 
 ## K-D: Estudos
 
@@ -232,7 +232,7 @@ Conhecimento e vínculos.
 | **O** | *kola* internet | *kole* plataforma | *koli* link |  |  |
 | **U** |  | *kule* gravação | *kuli* áudio | *kulo* telefone |  |
 
-**Palavras maiores:** *kelavi* subir arquivo, *kelivi* transferir, *keluvi* baixar, da internet, *kilavi* instalar, *kilevi* atualizar, *kulevi* gravar, som ou imagem, *kulovi* telefonar.
+**Palavras maiores:** *kelavi* subir arquivo, *kelivi* transferir, *keluvi* baixar, da internet, *kilavi* instalar, *kilevi* atualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinil, vinil, *kulevi* gravar, som ou imagem, *kulovi* telefonar.
 
 ## K-X: Tela e segurança
 
@@ -246,7 +246,7 @@ Conhecimento e lado.
 | **O** | *koxa* sequestro de dados | *koxe* cavalo de troia | *koxi* programa malicioso | *koxo* golpe digital | *koxu* spam |
 | **U** | *kuxa* nuvem de dados |  | *kuxi* armazenamento digital | *kuxo* disco rígido | *kuxu* pen drive |
 
-**Palavras maiores:** *kaxibi* designer de interface, *kexavi* arrastar, *kexivi* clicar, *kixavi* criptografar, *kixubi* hacker, *kixuvi* invadir, um sistema, *kuxivi* armazenar.
+**Palavras maiores:** *kaxesu* aba do navegador, *kaxibi* designer de interface, *kexavi* arrastar, *kexivi* clicar, *kixavi* criptografar, *kixubi* hacker, *kixuvi* invadir, um sistema, *kuxivi* armazenar.
 
 ## K-Y: Saber e ciência
 

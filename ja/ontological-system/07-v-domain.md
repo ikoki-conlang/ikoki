@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.050a_
 | **O** | *voka* アンテナ | *voke* ラジオ | *voki* テレビ | *voko* カメラ | *voku* マイク |
 | **U** | *vuka* プリンター | *vuke* モニター | *vuki* 周辺機器 | *vuko* スピーカー | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vakusi* スムージー、*vikari* うなぎ、*vikasu* ヒューズ、*vikesi* 充電器、*vikobi* 電気工事士、*vukavi* 印刷する。
+**もっと長い単語：** *vakusi* スムージー、*vikari* うなぎ、*vikasu* ヒューズ、*vikesi* 充電器、*vikobi* 電気工事士、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
 
 ## V-B：服の種類
 
@@ -88,7 +88,7 @@ _バージョン0.050a_
 | **O** | *voba* ワンピース | *vobe* スカート | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
 | **U** | *vuba* ブーツ | *vube* スニーカー | *vubi* 靴 | *vubo* サンダル | *vubu* 靴下 |
 
-**もっと長い単語：** *vibidi* 洋服だんす、*vibidu* 試着室、*vubibi* 靴職人、*vubivi* 靴をはく。
+**もっと長い単語：** *vabevi* 王冠を授ける、*vibidi* 洋服だんす、*vibidu* 試着室、*vubibi* 靴職人、*vubivi* 靴をはく。
 
 ## V-M：仕事
 
@@ -143,7 +143,7 @@ _バージョン0.050a_
 | **O** | *vora* 戦闘 | *vore* 攻撃（戦いの） | *vori* 戦い | *voro* 退却 | *voru* 逃走 |
 | **U** | *vura* 破壊 | *vure* 損害 | *vuri* 危険 | *vuro* 驚き | *vuru* 警報 |
 
-**もっと長い単語：** *varusa* ホース、*varuvi* 水をやる、*voribi* 戦う人、*vurovi* おどかす、*vuruvi* 警告する。
+**もっと長い単語：** *varusa* ホース、*varuvi* 水をやる、*veravi* 弓を射る、アーチェリー、*verovi* フェンシングをする、フェンシング、*voribi* 戦う人、*vurovi* おどかす、*vuruvi* 警告する。
 
 ## V-S：用具
 

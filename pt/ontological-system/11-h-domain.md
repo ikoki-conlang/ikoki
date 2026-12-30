@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Fala e conhecimento.
 | **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
 | **U** |  |  | *huki* resposta |  |  |
 
-**Palavras maiores:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megafone, *hikuku* ronronar.
+**Palavras maiores:** *hakisi* ponto de interrogação, *hakivi* interrogar, *hekivi* dialogar, *hikasi* ponto de exclamação, *hikisa* megafone, *hikuku* ronronar.
 
 ## H-B: Quem fala no tribunal
 
@@ -85,7 +85,7 @@ Fala e sentimento.
 | **O** |  | *home* multa | *homi* acusar |  | *homu* acusador |
 | **U** | *huma* tortura | *hume* castigo |  | *humo* prisão |  |
 
-**Palavras maiores:** *hemavi* absolver, *himivi* julgar, *humevi* castigar, punir, *humodu* gaiola, *humosu* coleira, *humovi* prender.
+**Palavras maiores:** *hemavi* absolver, *himivi* julgar, *humevi* castigar, punir, *humodu* gaiola, *humosi* algemas, *humosu* coleira, *humovi* prender.
 
 ## H-G: Ramos do direito
 
@@ -123,7 +123,7 @@ Fala e vida.
 | **O** | *hora* corrigir | *hore* precisão | *hori* resultado | *horo* deslize |  |
 | **U** | *hura* revelação | *hure* confissão | *huri* segredo | *huro* disfarce | *huru* fraude |
 
-**Palavras maiores:** *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
+**Palavras maiores:** *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurivi* chantagear, *hurovi* fingir.
 
 ## H-S: Gramática
 
@@ -190,7 +190,7 @@ Fala e lado.
 | **O** | *hoxa* criminoso | *hoxe* ladrão | *hoxi* suspeito | *hoxo* testemunha | *hoxu* vítima |
 | **U** | *huxa* organização criminosa |  | *huxi* quadrilha |  | *huxu* cúmplice |
 
-**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexevi* roubar, *hoxovi* testemunhar.
+**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexabi* sequestrador, *hexabu* refém, *hexavi* sequestrar, *hexevi* roubar, *hoxivi* suspeitar, *hoxovi* testemunhar.
 
 ## H-Y: O caso
 

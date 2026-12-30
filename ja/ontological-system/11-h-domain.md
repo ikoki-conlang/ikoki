@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ _バージョン0.050a_
 | **O** | *hoka* 雄弁術 |  | *hoki* 話し方 | *hoko* なまり | *hoku* スラング |
 | **U** |  |  | *huki* 答え |  |  |
 
-**もっと長い単語：** *hakivi* 尋問する、*hekivi* 対話する、*hikisa* メガホン、*hikuku* のどを鳴らす（猫が）。
+**もっと長い単語：** *hakisi* 疑問符、*hakivi* 尋問する、*hekivi* 対話する、*hikasi* 感嘆符、*hikisa* メガホン、*hikuku* のどを鳴らす（猫が）。
 
 ## H-B：法廷で話す人
 
@@ -85,7 +85,7 @@ _バージョン0.050a_
 | **O** |  | *home* 罰金 | *homi* 告発する |  | *homu* 告発者 |
 | **U** | *huma* 拷問 | *hume* 罰 |  | *humo* 刑務所 |  |
 
-**もっと長い単語：** *hemavi* 無罪にする、*himivi* 裁く、*humevi* 罰する、*humodu* おり、*humosu* 首輪、*humovi* 逮捕する。
+**もっと長い単語：** *hemavi* 無罪にする、*himivi* 裁く、*humevi* 罰する、*humodu* おり、*humosi* 手錠、*humosu* 首輪、*humovi* 逮捕する。
 
 ## H-G：法律の分野
 
@@ -123,7 +123,7 @@ _バージョン0.050a_
 | **O** | *hora* 訂正する | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
 | **U** | *hura* 啓示 | *hure* 告白 | *huri* 秘密 | *huro* 変装 | *huru* 詐欺 |
 
-**もっと長い単語：** *herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
+**もっと長い単語：** *herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurivi* ゆする、脅迫する、*hurovi* ふりをする。
 
 ## H-S：文法
 
@@ -190,7 +190,7 @@ _バージョン0.050a_
 | **O** | *hoxa* 犯罪者 | *hoxe* 泥棒 | *hoxi* 容疑者 | *hoxo* 証人 | *hoxu* 被害者 |
 | **U** | *huxa* 犯罪組織 |  | *huxi* ギャング |  | *huxu* 共犯者 |
 
-**もっと長い単語：** *haxebi* 殺人犯、*haxevi* 殺す、*haxuvi* 脅す、*hexevi* 盗む、*hoxovi* 目撃する。
+**もっと長い単語：** *haxebi* 殺人犯、*haxevi* 殺す、*haxuvi* 脅す、*hexabi* 誘拐犯、*hexabu* 人質、*hexavi* 誘拐する、*hexevi* 盗む、*hoxivi* 疑いをかける、*hoxovi* 目撃する。
 
 ## H-Y：事件
 

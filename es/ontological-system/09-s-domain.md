@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma y materia.
 | **O** | *sopa* fusión nuclear | *sope* fisión nuclear | *sopi* reacción química | *sopo* oxidación | *sopu* corrosión |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palabras más largas:** *sapesi* ozono, *sepuri* escorpión, alacrán, *sepusi* pesticida, *sipidi* gasolinera, *sipidu* tanque, *sopivi* reaccionar químicamente, *sopovi* oxidar.
+**Palabras más largas:** *sapesi* ozono, *sepuri* escorpión, alacrán, *sepusi* pesticida, *sepuvi* envenenar, *sipidi* gasolinera, *sipidu* tanque, *sopivi* reaccionar químicamente, *sopovi* oxidar.
 
 ## S-T: Fuerzas y ondas
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** |  |  | *soki* dibujo | *soko* dibujar | *soku* dibujante |
 | **U** |  |  | *suki* foto | *suko* fotografiar | *suku* fotógrafo |
 
-**Palabras más largas:** *sakibi* cineasta, *sakihi* documental, *sokivu* garabatear, garabato, *sukisi* portarretratos.
+**Palabras más largas:** *sakibi* cineasta, *sakihi* documental, *sakisu* tráiler de película, *sakubu* extra de cine, figurante, *sekesa* proyector, *sekesu* píxel, *sokivu* garabatear, garabato, *sukisi* portarretratos.
 
 ## S-B: Física
 
@@ -122,6 +122,9 @@ Forma y hacer.
 | **I** | *siva* cosplay | *sive* fanart | *sivi* creación de fan | *sivo* fanfic | *sivu* meme |
 | **O** | *sova* esculpir | *sove* pintar | *sovi* hacer arte | *sovo* grabar (en madera o metal) | *sovu* hacer un collage |
 
+**Palabras más largas:** *savedi* caballete.
+
+
 ## S-S: Geometría
 
 Forma y forma.
@@ -134,7 +137,7 @@ Forma y forma.
 | **O** |  |  | *sosi* ángulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de una figura | *suso* cateto | *susu* vértice |
 
-**Palabras más largas:** *sisasi* regla (para medir), *sisiva* vector, *sisivi* subrayar.
+**Palabras más largas:** *sisasi* regla (para medir), *sisiva* vector, *sisivi* subrayar, *sosisi* transportador (de ángulos).
 
 ## S-F: Colores
 

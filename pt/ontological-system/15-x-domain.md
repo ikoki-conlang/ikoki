@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -29,6 +29,7 @@ _Versão 0.050a_
 |---|---|---|---|
 | *aixe* | tomar partido | *exia* | ficar neutro |
 | *aixi* | canalizar, levar ao centro | *ixia* | dispersar, tirar do centro |
+| *aixo* | obedecer | *oxia* | desobedecer |
 
 ## X-P: Eixos do espaço
 
@@ -59,7 +60,7 @@ Lado e fazer.
 | **O** | *xova* polia | *xove* correia | *xovi* transmissão | *xovo* rolamento | *xovu* engrenagem |
 | **U** | *xuva* mola | *xuve* roda | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
 
-**Palavras maiores:** *xevihi* bússola, *xivivi* transportar.
+**Palavras maiores:** *xevihi* bússola, *xivivi* transportar, *xuvovi* derrapar.
 
 ## X-S: Eixos do espaço
 

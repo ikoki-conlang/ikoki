@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -62,6 +62,9 @@ Matter and time.
 |---|---|---|---|---|---|
 | **I** |  |  | *piti* negotiation |  |  |
 | **O** | *pota* fossil | *pote* rust | *poti* residue | *poto* ash | *potu* soot |
+
+**Longer words:** *potevi* to rust.
+
 
 ## P-B: Wood and fiber
 
@@ -186,7 +189,7 @@ Matter and height.
 |---|---|---|---|---|---|
 | **U** | *puza* smoke | *puze* steam | *puzi* air |  | *puzu* vacuum |
 
-**Longer words:** *puzadi* chimney, *puzasi* whiskey, *puziva* to pant, *puzusi* vacuum cleaner.
+**Longer words:** *puzadi* chimney, *puzasi* whiskey, *puzevi* to evaporate, *puziva* to pant, *puzusi* vacuum cleaner.
 
 ## Opposites with P
 

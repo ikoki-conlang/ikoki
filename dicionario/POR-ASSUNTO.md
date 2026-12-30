@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.214 entradas em 329 assuntos.
+8.413 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -118,6 +118,10 @@
 | dirarivi | uivar |
 | predavi | mugir |
 | preduvi | cacarejar |
+| prifovi | chocar ovos, botar ovo |
+| basovi | farejar |
+| prativi | zumbir |
+| prodovi | roer |
 
 ## Análise técnica
 
@@ -179,6 +183,11 @@
 | tunusi | cronômetro |
 | vetasa | holofote |
 | hikisa | megafone |
+| vukasu | cartucho de tinta |
+| kinisi | scanner |
+| sekesa | projetor |
+| vukusu | fone sem fio |
+| vuka pa visi | impressora 3D |
 
 ## Aparência
 
@@ -230,6 +239,14 @@
 | savu | colagem |
 | prebe pa save | pincel |
 | seke pa save | tela de pintura |
+| savedi | cavalete de pintura, cavalete |
+| bafisi pa ibi | autorretrato |
+| soki pa ohihi | caricatura |
+| savi pa pavu | mosaico |
+| dasihi | grafite, pichação |
+| save pa pili | aquarela |
+| pevo pa peli | tinta a óleo |
+| kopi pa onevi | dobradura de papel, origami |
 
 ## Atendimento
 
@@ -311,7 +328,7 @@
 | aimo | merecer |
 | omia | não fazer por merecer |
 | aimu | evitar |
-| umia | enfrentar |
+| umia | enfrentar, desafiar |
 | aiga | celebrar |
 | agia | lamentar |
 | aigi | equilibrar |
@@ -397,7 +414,7 @@
 | aihi | garantir |
 | ihia | pôr em dúvida |
 | aipi | divulgar |
-| ipia | censurar |
+| ipia | censurar, censura |
 | airu | gerar |
 | uria | eliminar |
 | aibi | atender |
@@ -417,6 +434,8 @@
 | aili | contratar |
 | ilia | demitir, demissão |
 | aisesi | filtro |
+| aixo | obedecer |
+| oxia | desobedecer |
 
 ## Ação e relação, ação
 
@@ -889,7 +908,7 @@
 | baza | arremessar |
 | baze | jogar para o alto |
 | bazi | lançar, jogar |
-| bazo | derramar |
+| bazo | derramar, despejar |
 | bazu | largar, soltar da mão |
 | bava | soprar |
 | bave | escutar |
@@ -983,6 +1002,7 @@
 | boye | chorar |
 | boyo | suar |
 | piluvi | respingar |
+| isusu | transbordar |
 
 ## Ações, com o corpo
 
@@ -1103,7 +1123,7 @@
 | vole | mochila |
 | vala | bagagem |
 | vale | bolsa |
-| vali | pacote |
+| vali | pacote, encomenda |
 | valo | sacola |
 | valu | carteira |
 | volo | estojo |
@@ -1124,6 +1144,7 @@
 | gibi pa padusi | bolinha de gude |
 | irfesa | escorregador |
 | evesu | gangorra |
+| bovedi | cama elástica, trampolim |
 
 ## Busca
 
@@ -1467,6 +1488,7 @@
 | tudo | geada |
 | tudu | inverno |
 | tudeva | avalanche |
+| adita pa daba | aquecimento global |
 
 ## Coletividade
 
@@ -1623,6 +1645,8 @@
 | pe oke | surdo |
 | pe eko | mudo |
 | pe bri | cego |
+| ve bike | míope |
+| ve biku | daltônico |
 
 ## Comparação
 
@@ -1730,6 +1754,12 @@
 | nemasi | caixa registradora |
 | nevovi | pechinchar |
 | namevi | patrocinar |
+| kasu pa nemi | nota fiscal |
+| aihibi | fiador |
+| aihihi | garantia (do produto) |
+| fiku pe name | amostra grátis |
+| kano pa sisi | código de barras |
+| kusu pa nevi | etiqueta de preço |
 
 ## Comércio e trabalho
 
@@ -1763,6 +1793,7 @@
 | fape | conhecer |
 | ve pote | enferrujado |
 | ve panu | empoeirado |
+| ve seli | híbrido, misturado |
 
 ## Construção
 
@@ -3362,7 +3393,7 @@
 | lepe | transparência |
 | lepi | conduta |
 | lepo | hipocrisia |
-| lira | intimidade |
+| lira | intimidade, privacidade |
 | lope | compaixão |
 | lopi | sensibilidade |
 | lopo | frieza |
@@ -3374,6 +3405,8 @@
 | besovi | apertar a mão, aperto de mão |
 | kurovi | pregar uma peça, provocar brincando |
 | ehevi | zombar, debochar |
+| vimo pa omixo | voluntariado, trabalho voluntário |
+| lumovi | mimar |
 
 ## Cores
 
@@ -3475,6 +3508,7 @@
 | basidu | pupila (do olho) |
 | bifidi | coluna vertebral |
 | besodi | palma da mão |
+| bado pa akimu | dente do siso, siso |
 
 ## Corpo por dentro
 
@@ -3482,7 +3516,7 @@
 |---|---|
 | bede | coração |
 | bado | dente |
-| bedevi | bater, o coração |
+| bedevi | bater, o coração, latejar |
 | bade | cérebro |
 | bada | crânio |
 | badi | língua, da boca |
@@ -3640,6 +3674,14 @@
 | hoxovi | testemunhar |
 | haxebi | assassino, assassina |
 | voribi | lutador |
+| humosi | algemas |
+| hexabi | sequestrador |
+| hexabu | refém |
+| hexavi | sequestrar |
+| hurivi | chantagear |
+| sepuvi | envenenar |
+| hoxivi | suspeitar |
+| mizuvi | torturar |
 
 ## Cuidado
 
@@ -3686,6 +3728,13 @@
 | veli pa bado | fio dental |
 | prubavi | massagear |
 | vide pa buta | carrinho de bebê |
+| bayasi | absorvente |
+| vebi pa liri | camisinha, preservativo |
+| bayosi | desodorante |
+| probe pa dare | protetor solar |
+| usosi pa besusi | cortador de unha |
+| bohesi | pinça |
+| viki pa baxu | barbeador elétrico |
 
 ## Cuidados médicos
 
@@ -3722,6 +3771,12 @@
 | praxovi | suturar |
 | prexidi | consultório |
 | vepivi | cuidar de doente, enfermagem |
+| bado pa pema | dentadura |
+| pasi pa bado | aparelho nos dentes |
+| bisisi | prótese |
+| bere pa buyi | fisioterapia |
+| bere pa vanisi | acupuntura |
+| praxu pa aliyu | compressa |
 
 ## Cultura
 
@@ -3810,6 +3865,7 @@
 | dayo | enchente |
 | dayu | deslizamento |
 | deyidi | pronto-socorro |
+| deyo pa voda | naufrágio |
 
 ## Deslocamento
 
@@ -3872,6 +3928,9 @@
 | kosabi | tradutor, tradutora, intérprete |
 | kasosi | selo de carta, selo |
 | kohisi | envelope |
+| kape pa bira | certidão de nascimento |
+| kepi pa kisi | carteira de identidade |
+| kape pa beri | atestado médico |
 
 ## Doenças
 
@@ -3905,6 +3964,18 @@
 | proravi | fraturar |
 | bivuhi | asma |
 | badodu | cárie |
+| bore pa guxi | artrite |
+| bore pa bida | gastrite |
+| bore pa bide | hepatite |
+| bore pa beda | tuberculose |
+| bore pa basi | conjuntivite |
+| boro pa boku | catapora |
+| boro pa prihi | sarampo |
+| boro pa bafo | caxumba |
+| boro pa pratu | dengue |
+| boro pa yelu | malária |
+| erebo pa basa | enxaqueca |
+| beyesa | varizes |
 
 ## Dor que vem dos outros
 
@@ -4079,7 +4150,7 @@
 | okri | partilhar |
 | irko | reter |
 | ukri | pegar |
-| irku | devolver |
+| irku | devolver, retribuir |
 | agri | intensificar |
 | irga | suavizar |
 | egri | engrossar |
@@ -4202,6 +4273,7 @@
 | dakihivi | matricular, inscrever |
 | dakiba | veterano da escola, senpai |
 | dakibu | calouro, novato da escola, kouhai |
+| legevi | formar-se |
 
 ## Equipamento de saúde
 
@@ -4403,6 +4475,9 @@
 | sokivu | rabiscar, rabisco |
 | sisivi | sublinhar |
 | visusu | tachinha, percevejo de parede |
+| ikosu pa peva | giz de cera |
+| ikose pa prike | lápis de cor |
+| ikosi pa zara | marca-texto |
 
 ## Esporte
 
@@ -4444,6 +4519,16 @@
 | gabidi | vestiário |
 | gubava | maratona |
 | gebiba | titular |
+| guta | beisebol |
+| gute | hóquei |
+| guti | taco (de bater na bola) |
+| guto | sinuca, bilhar |
+| gusa | boliche |
+| gusi | tiro ao alvo |
+| guso | dardos |
+| baxisi | peteca |
+| gobabi | artilheiro, goleador |
+| gebe pa uno | treinador particular |
 
 ## Esportes
 
@@ -4464,6 +4549,19 @@
 | irfesi | patins |
 | irfesivi | patinar |
 | gadevi | esquiar |
+| verovi | esgrimir, esgrima |
+| bazevi | fazer acrobacia, acrobacia |
+| gubi pa baze | ginástica olímpica |
+| ize pa nosi | levantamento de peso |
+| veravi | atirar com arco, tiro com arco |
+| afisusi pa gadu | prancha de surfe, prancha |
+| irfesivi pi pali | patinação no gelo |
+| guba pa aifu | corrida de revezamento, revezamento |
+| gubodi | esteira de corrida, esteira |
+| besevi | fazer flexão, flexão de braço |
+| bisovi | fazer abdominal, abdominal |
+| mayi pa bisi | ioga |
+| bosisi | joelheira |
 
 ## Estado civil e linhagem
 
@@ -5105,6 +5203,10 @@
 | nivu | nulo |
 | navevi | financiar |
 | nevivi | cobrar |
+| tra Bitikoini | bitcoin |
+| duhasi | caixa eletrônico |
+| nayehi | extrato bancário |
+| duhahi | depósito bancário |
 
 ## Fios
 
@@ -5251,6 +5353,8 @@
 | suto | resistência elétrica |
 | sutu | isolante |
 | satavi | acelerar um corpo |
+| sigi pa dare | energia solar |
+| sigi pa tali | energia eólica |
 
 ## Gases e metais
 
@@ -5307,6 +5411,8 @@
 | sese | losango |
 | sisasi | régua |
 | xazidi | rampa |
+| sosisi | transferidor |
+| visi pa opesi | compasso de desenho |
 
 ## Governo
 
@@ -5342,6 +5448,7 @@
 | mebuvi | representar |
 | mabovi | eleger |
 | mubodu | urna |
+| vabevi | coroar |
 
 ## Gramática
 
@@ -5352,6 +5459,15 @@
 | hosi | gramática |
 | hoso | adjetivo |
 | hosu | substantivo |
+| esesu | vírgula |
+| esesi | ponto e vírgula |
+| esesa | ponto final |
+| ekosi | aspas |
+| hakisi | ponto de interrogação |
+| hikasi | ponto de exclamação |
+| osivo kuhu | vogal |
+| oviso kuhu | consoante |
+| kohesa | parágrafo |
 
 ## Guarda
 
@@ -5505,6 +5621,8 @@
 | sako | filmar |
 | sakihi | documentário |
 | sakibi | cineasta |
+| sakisu | trailer de filme, trailer |
+| sakubu | figurante |
 
 ## Impulsos
 
@@ -5640,6 +5758,10 @@
 | goru | gaita |
 | gono | guitarra |
 | gagosa | saxofone |
+| gigisu | chocalho |
+| gonesa | banjo |
+| gonesu | palheta (de violão) |
+| gedehi | berimbau |
 
 ## Inteligência artificial
 
@@ -5727,6 +5849,7 @@
 | guri | baralho |
 | guro | quebra-cabeça |
 | guru | dado de jogo |
+| gurivi | embaralhar |
 
 ## Joias
 
@@ -5824,6 +5947,7 @@
 | opeda | carrossel |
 | xuve pa gami | roda-gigante |
 | kepudi | bilheteria |
+| gemi pa bosu | balé |
 
 ## Laços
 
@@ -5866,6 +5990,7 @@
 | olupe | quase nada de companheirismo |
 | liro | romance, o namoro |
 | lilabi | noiva (no casamento), noivo (no casamento) |
+| lirovi | flertar, paquerar |
 
 ## Lugar
 
@@ -5891,6 +6016,7 @@
 | dilihi | coordenada |
 | xeye | diagonal |
 | doliri | caranguejo |
+| one daba | hemisfério |
 
 ## Lugares de comida
 
@@ -5908,6 +6034,9 @@
 | dagi | quadra |
 | dago | academia de ginástica |
 | dagu | piscina |
+| lohedi | arquibancada |
+| sisi pa ita | linha de chegada |
+| gipadi | ringue |
 
 ## Luz
 
@@ -6063,6 +6192,13 @@
 | buko | estresse |
 | bekivi | diagnosticar |
 | bekovi | receitar |
+| baku | quarentena |
+| buye pa baya | colesterol |
+| bike | miopia |
+| biku | daltonismo |
+| karu pa bero | efeito colateral |
+| bayati | menstruação |
+| ita pa bayati | menopausa |
 
 ## Medida
 
@@ -6072,7 +6208,7 @@
 | nase | maioria |
 | nasi | quantidade |
 | naso | parte |
-| nasu | resto |
+| nasu | resto, saldo |
 | nese | comprimento |
 | nesi | tamanho |
 | nisa | quilômetro |
@@ -6165,6 +6301,7 @@
 | etebo | muito sono |
 | etobo | um pouco de sono |
 | etubo | quase nada de sono |
+| ulila komu | pesadelo |
 
 ## Mercado e economia
 
@@ -6258,6 +6395,7 @@
 | vogu | sargento |
 | vagasa | míssil |
 | vagosu | gatilho, de arma |
+| otixovi | conquistar |
 
 ## Modo de dizer
 
@@ -6276,6 +6414,7 @@
 | foha | diretamente |
 | fohe | pessoalmente |
 | fohu | indiretamente |
+| avixuhi | sarcasmo |
 
 ## Molhar e secar
 
@@ -6374,6 +6513,24 @@
 | kelavi | subir arquivo |
 | keluvi | baixar, da internet |
 | kenivi | anexar, um arquivo |
+| kano pa sesu | código QR |
+| irtasi pa viki | lixo eletrônico |
+| sekesu | pixel |
+| kolasi | navegador de internet |
+| kaxesu | aba do navegador |
+| kiluvi | desinstalar |
+| gu divuvi | desbloquear |
+| suki pa seke | captura de tela |
+| kusu pa kola | hashtag |
+| seke pa ufri | tela sensível ao toque |
+| kohu pa layi | nome de usuário |
+| asi pi layi | entrar na conta, fazer login |
+| isa pa layi | sair da conta, fazer logout |
+| kulo pa seki | videochamada, chamada de vídeo |
+| geri pa kulo | toque do celular |
+| kohi pa hiki | mensagem de voz, correio de voz |
+| usiba kaxi | modo escuro |
+| kili pa vada | modo avião |
 
 ## Mundo geek
 
@@ -6666,12 +6823,12 @@
 |---|---|
 | maka | decreto |
 | make | obrigação |
-| maki | regulamento |
+| maki | regulamento, estatuto |
 | mako | diretriz |
 | maku | critério |
 | meka | autorização |
 | meke | aprovação |
-| meki | procedimento |
+| meki | procedimento, protocolo |
 | meko | suspensão |
 | meku | proibição |
 | mika | liderança |
@@ -6811,6 +6968,10 @@
 | lezoda | mosteiro, convento |
 | lezoti | missa |
 | lazihi | mitologia |
+| lezisu | superstição |
+| olixovi | abençoar |
+| oxilovi | amaldiçoar |
+| legavi | batizar |
 
 ## O ser
 
@@ -6991,10 +7152,15 @@
 | nopa | aposentadoria |
 | nope | pensão |
 | nopi | benefício |
-| nopo | bolsa de estudo |
+| nopo | bolsa de estudo, bolsa de estudos |
 | nopu | esmola |
 | nopavi | aposentar-se |
 | nopabi | aposentado |
+| napi pa tene | mensalidade |
+| kopi pa napi | boleto |
+| napi pa xivi | frete |
+| kepi pa naye | cartão de débito |
+| napihi | cheque |
 
 ## Paisagem
 
@@ -7048,6 +7214,7 @@
 | kupe | diagrama |
 | kupi | gráfico |
 | kapuvi | requerer |
+| kupo pa daba | mapa-múndi |
 
 ## Partes do carro
 
@@ -7389,6 +7556,7 @@
 | bitu | gente |
 | butadi | berço |
 | botu | criança pequena |
+| emobi | mendigo, pedinte |
 
 ## Pessoas do tribunal
 
@@ -7541,6 +7709,7 @@
 | meluvi | colonizar |
 | malubi | ditador |
 | mulibi | ativista, manifestante |
+| muli pa davo | passeata |
 
 ## Ponto da comida
 
@@ -7561,6 +7730,8 @@
 | nuke | porção |
 | nuko | fatia |
 | nuku | pitada |
+| vuse pa prusu | colher de chá |
+| vuse pa prosi | colher de sopa |
 
 ## Posição e risco
 
@@ -7686,6 +7857,9 @@
 | guvuvi | falhar |
 | guvi | meta |
 | tivovi | entupir, obstruir |
+| potevi | enferrujar |
+| ga ubiba | enlouquecer, ficar louco |
+| puzevi | evaporar |
 
 ## Processo na justiça
 
@@ -7773,6 +7947,8 @@
 | evibi | salva-vidas |
 | kubabi | comediante |
 | kurobi | mágico (artista) |
+| prabubi | maquiador |
+| birabi | parteira, parteiro |
 
 ## Programação
 
@@ -7841,6 +8017,8 @@
 | kigivi | relatar |
 | kigibi | narrador, narradora |
 | kahibi | poeta |
+| uriha kehu | notícia falsa |
+| laho pa kehu | entrevista coletiva |
 
 ## Qualidade
 
@@ -7901,6 +8079,7 @@
 | huzi | demonstração matemática |
 | huzu | conjectura |
 | kiruvi | supor |
+| uvima kore | dilema |
 
 ## Ramos do direito
 
@@ -7975,7 +8154,7 @@
 | lele | sócio, parceiro |
 | leli | colega |
 | lelo | membro |
-| lelu | seguidor |
+| lelu | seguidor, inscrito |
 | lila | casamento |
 | lile | relacionamento |
 | lili | conhecido |
@@ -8056,6 +8235,7 @@
 |---|---|
 | lire | gravidez |
 | liri | sexo |
+| lirevi | engravidar |
 
 ## Reuniões
 
@@ -8168,6 +8348,10 @@
 | kodo | iniciante |
 | kodu | leigo |
 | kadavi | filosofar |
+| kiyi pa kane | robótica |
+| kiyi pa tono | arqueologia |
+| kiyi pa mabe | sociologia |
+| kiyi pa dari | astronomia |
 
 ## Saúde
 
@@ -8330,6 +8514,10 @@
 | gerevu | cantarolar |
 | gogebi | pianista |
 | vezahi | sirene |
+| ve gofi | afinado |
+| pe gofi | desafinado |
+| kulesi | disco de vinil, vinil |
+| gere pa deba | hino nacional, hino |
 
 ## Som ou reação
 
@@ -8476,6 +8664,12 @@
 | ve miva | mandão |
 | behubi | resmungão, ranzinza |
 | ve tesi | pontual |
+| ve lezisu | supersticioso |
+| ve lumovi | mimado |
+| babobi | hipócrita |
+| ve keyu | ignorante |
+| ve ave | cauteloso, cuidadoso |
+| ve ego | persistente, insistente |
 
 ## Tempo
 
@@ -8813,6 +9007,8 @@
 | bezodi | pista de pouso |
 | volavi | fazer a mala, empacotar |
 | usi vola | desfazer a mala, desempacotar |
+| deyovi | colidir, bater o carro |
+| xuvovi | derrapar |
 
 ## Vias e fábricas
 
@@ -8838,6 +9034,7 @@
 | opedi | rotatória |
 | dubodi | cruzamento de ruas, cruzamento |
 | ugesu | lombada, quebra-molas |
+| depa pa sopo | usina nuclear |
 
 ## Vida
 
@@ -8920,7 +9117,7 @@
 | goha | clave de sol |
 | gohi | clave de dó |
 | gohu | clave de fá |
-| gihivi | afinar instrumento |
+| gihivi | afinar instrumento, afinar o som |
 | guha | sobretônica |
 | guhi | grau da escala |
 | guhu | nota sensível |
@@ -8950,6 +9147,8 @@
 | holivi | indenizar |
 | heluvi | penhorar |
 | hilovi | partilhar bens |
+| bime pa biti | direitos humanos |
+| bime pa mubu | cidadania |
 
 ## Xadrez
 
@@ -9095,7 +9294,7 @@
 | aruba | adoecer só o mínimo |
 | abasa | clarear ao extremo |
 | abesa | clarear muito |
-| abisa | clarear |
+| abisa | clarear, iluminar |
 | abosa | clarear um pouco |
 | abusa | clarear só o mínimo |
 | asaba | escurecer ao extremo |
@@ -9610,7 +9809,7 @@
 | asura | amolecer só o mínimo |
 | arata | amansar ao extremo |
 | areta | amansar muito |
-| arita | amansar |
+| arita | amansar, domar |
 | arota | amansar um pouco |
 | aruta | amansar só o mínimo |
 | atara | atiçar ao extremo |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Links and feeling.
 | **O** | *loma* kiss | *lome* affection | *lomi* contact | *lomo* nudge | *lomu* slap |
 | **U** |  | *lume* reconciliation | *lumi* empathy | *lumo* help |  |
 
-**Longer words:** *lemivi* to interact, *limevi* to consider, *lomavi* to kiss.
+**Longer words:** *lemivi* to interact, *limevi* to consider, *lomavi* to kiss, *lumovi* to spoil (a child), to pamper.
 
 ## L-G: Celebration
 
@@ -103,7 +103,7 @@ Links and rhythm.
 | **I** |  | *lige* vacation | *ligi* holiday |  |  |
 | **O** | *loga* congratulations |  | *logi* greeting |  | *logu* condolences |
 
-**Longer words:** *legusi* coffin.
+**Longer words:** *legavi* to baptize, *legevi* to graduate, *legusi* coffin.
 
 
 ## L-V: Career
@@ -124,6 +124,9 @@ Links and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *lira* intimacy | *lire* pregnancy | *liri* sex |  |  |
+
+**Longer words:** *lirevi* to get pregnant, *lirovi* to flirt.
+
 
 ## L-S: Marital status and lineage
 
@@ -146,7 +149,7 @@ Links and speech.
 | **O** | *loha* audience | *lohe* audience | *lohi* fan | *loho* listener |  |
 | **U** | *luha* otaku | *luhe* geek | *luhi* fandom member | *luho* casual fan | *luhu* newbie |
 
-**Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce.
+**Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce, *lohedi* bleachers, grandstand.
 
 ## L-N: Religion and legends
 
@@ -223,7 +226,7 @@ Links and height.
 | **O** | *loza* witch | *loze* magic | *lozi* tradition | *lozo* amulet | *lozu* ancestor |
 | **U** |  |  | *luzi* mourning | *luzo* tomb | *luzu* ghost |
 
-**Longer words:** *lazihi* mythology, *lezobi* monk, *lezoda* monastery, *lezosa* cathedral, *lezosu* chapel, *lezoti* mass, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzoda* catacomb, *luzodi* cemetery, *luzosa* sarcophagus, *luzosi* tombstone, *luzovi* to bury.
+**Longer words:** *lazihi* mythology, *lezisu* superstition, *lezobi* monk, *lezoda* monastery, *lezosa* cathedral, *lezosu* chapel, *lezoti* mass, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzoda* catacomb, *luzodi* cemetery, *luzosa* sarcophagus, *luzosi* tombstone, *luzovi* to bury.
 
 ## Opposites with L
 

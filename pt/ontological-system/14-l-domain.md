@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Vínculos e sentimento.
 | **O** | *loma* beijo | *lome* carinho | *lomi* contato | *lomo* cutucão | *lomu* tapa |
 | **U** |  | *lume* reconciliação | *lumi* empatia | *lumo* ajuda |  |
 
-**Palavras maiores:** *lemivi* interagir, *limevi* considerar, *lomavi* beijar.
+**Palavras maiores:** *lemivi* interagir, *limevi* considerar, *lomavi* beijar, *lumovi* mimar.
 
 ## L-G: Comemoração
 
@@ -103,7 +103,7 @@ Vínculos e ritmo.
 | **I** |  | *lige* férias | *ligi* feriado |  |  |
 | **O** | *loga* parabéns |  | *logi* saudação |  | *logu* pêsames |
 
-**Palavras maiores:** *legusi* caixão.
+**Palavras maiores:** *legavi* batizar, *legevi* formar-se, *legusi* caixão.
 
 
 ## L-V: Carreira
@@ -124,6 +124,9 @@ Vínculos e vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *lira* intimidade | *lire* gravidez | *liri* sexo |  |  |
+
+**Palavras maiores:** *lirevi* engravidar, *lirovi* flertar, paquerar.
+
 
 ## L-S: Estado civil e linhagem
 
@@ -146,7 +149,7 @@ Vínculos e fala.
 | **O** | *loha* público | *lohe* plateia | *lohi* fã | *loho* ouvinte |  |
 | **U** | *luha* otaku | *luhe* geek | *luhi* membro de um fandom | *luho* fã de ocasião | *luhu* novato |
 
-**Palavras maiores:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* apresentador, *lehovi* anunciar.
+**Palavras maiores:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* apresentador, *lehovi* anunciar, *lohedi* arquibancada.
 
 ## L-N: Religião e lendas
 
@@ -223,7 +226,7 @@ Vínculos e altura.
 | **O** | *loza* bruxa, bruxo | *loze* magia | *lozi* tradição | *lozo* amuleto | *lozu* ancestral |
 | **U** |  |  | *luzi* luto | *luzo* túmulo | *luzu* fantasma |
 
-**Palavras maiores:** *lazihi* mitologia, *lezobi* monge, *lezoda* mosteiro, *lezosa* catedral, *lezosu* capela, *lezoti* missa, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzoda* catacumba, *luzodi* cemitério, *luzosa* sarcófago, *luzosi* lápide, *luzovi* enterrar.
+**Palavras maiores:** *lazihi* mitologia, *lezisu* superstição, *lezobi* monge, *lezoda* mosteiro, *lezosa* catedral, *lezosu* capela, *lezoti* missa, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzoda* catacumba, *luzodi* cemitério, *luzosa* sarcófago, *luzosi* lápide, *luzovi* enterrar.
 
 ## Contrários com L
 

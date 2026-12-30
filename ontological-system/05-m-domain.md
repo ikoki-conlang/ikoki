@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -176,7 +176,7 @@ Feeling and height.
 | **O** | *moza* the good | *moze* preferred | *mozi* indifferent | *mozo* dispreferred | *mozu* the evil |
 | **U** | *muza* premeditation of adversity |  | *muzi* attention to the present |  | *muzu* examination of conscience |
 
-**Longer words:** *mezivi* to assent, *mizova* to disturb.
+**Longer words:** *mezivi* to assent, *mizova* to disturb, *mizuvi* to torture.
 
 ## Opposites with M
 

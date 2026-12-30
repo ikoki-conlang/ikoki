@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** | *voka* antenna | *voke* radio | *voki* television | *voko* camera | *voku* microphone |
 | **U** | *vuka* printer | *vuke* monitor | *vuki* peripheral | *vuko* speaker | *vuku* headphones |
 
-**Longer words:** *vakusi* smoothie, *vikari* eel, *vikasu* fuse, *vikesi* charger, *vikobi* electrician, *vukavi* to print.
+**Longer words:** *vakusi* smoothie, *vikari* eel, *vikasu* fuse, *vikesi* charger, *vikobi* electrician, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
 
 ## V-B: Garments
 
@@ -88,7 +88,7 @@ Making and person.
 | **O** | *voba* dress | *vobe* skirt | *vobi* pants | *vobo* shorts | *vobu* underwear |
 | **U** | *vuba* boot | *vube* sneaker | *vubi* shoe | *vubo* slipper | *vubu* sock |
 
-**Longer words:** *vibidi* wardrobe, *vibidu* fitting room, *vubibi* shoemaker, *vubivi* to put on.
+**Longer words:** *vabevi* to crown, *vibidi* wardrobe, *vibidu* fitting room, *vubibi* shoemaker, *vubivi* to put on.
 
 ## V-M: Work
 
@@ -143,7 +143,7 @@ Making and life.
 | **O** | *vora* battle | *vore* attack | *vori* fight | *voro* retreat | *voru* escape |
 | **U** | *vura* destruction | *vure* damage | *vuri* risk | *vuro* fright | *vuru* alarm |
 
-**Longer words:** *varusa* water hose, *varuvi* to water, *voribi* fighter, *vurovi* to scare, *vuruvi* to alert.
+**Longer words:** *varusa* water hose, *varuvi* to water, *veravi* to shoot a bow, archery, *verovi* to fence, fencing, *voribi* fighter, *vurovi* to scare, *vuruvi* to alert.
 
 ## V-S: Utensils
 

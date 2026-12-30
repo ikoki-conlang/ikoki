@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -43,7 +43,7 @@ Quantity and matter.
 | **A** | *napa* budget | *nape* invoice | *napi* payment | *napo* installment | *napu* change |
 | **O** | *nopa* retirement | *nope* pension | *nopi* benefit | *nopo* scholarship | *nopu* alms |
 
-**Longer words:** *nopabi* retired, *nopavi* to retire.
+**Longer words:** *napihi* bank check, cheque, *nopabi* retired, *nopavi* to retire.
 
 ## N-T: Orders
 
@@ -234,6 +234,9 @@ Quantity and depth.
 | **A** | *naya* live account | *naye* bank account | *nayi* trading account |  | *nayu* demo account |
 | **E** | *neya* real-time test |  | *neyi* strategy test |  | *neyu* backtest |
 | **I** | *niya* setup | *niye* entry trigger | *niyi* entry signal |  |  |
+
+**Longer words:** *nayehi* bank statement.
+
 
 ## N-Z: Volume and area
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -190,7 +190,7 @@ _バージョン0.050a_
 | **O** | *koha* 言語 | *kohe* 文 | *kohi* 伝言 |  | *kohu* 名前 |
 | **U** | *kuha* アルファベット | *kuhe* 題名 | *kuhi* 記号 | *kuho* 単語 | *kuhu* 文字 |
 
-**もっと長い単語：** *kahedi* 本棚、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohisi* 封筒、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
+**もっと長い単語：** *kahedi* 本棚、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohesa* 段落、*kohisi* 封筒、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
 
 ## K-N：コンピューターとネットワーク
 
@@ -204,7 +204,7 @@ _バージョン0.050a_
 | **O** | *kona* コンピューター | *kone* ノートパソコン | *koni* コンピューター機器 | *kono* タブレット | *konu* スマートウォッチ |
 | **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* プロセッサー | *kunu* チップ |
 
-**もっと長い単語：** *kinevi* 文字を打つ、*kinivi* スキャンする。
+**もっと長い単語：** *kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする。
 
 ## K-D：勉強
 
@@ -232,7 +232,7 @@ _バージョン0.050a_
 | **O** | *kola* インターネット | *kole* プラットフォーム | *koli* リンク |  |  |
 | **U** |  | *kule* 録音 | *kuli* 音声 | *kulo* 電話 |  |
 
-**もっと長い単語：** *kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kulevi* 録音する、*kulovi* 電話をかける。
+**もっと長い単語：** *kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kiluvi* アンインストールする、*kolasi* ブラウザ、*kulesi* レコード（音楽の）、*kulevi* 録音する、*kulovi* 電話をかける。
 
 ## K-X：画面と安全
 
@@ -246,7 +246,7 @@ _バージョン0.050a_
 | **O** | *koxa* ランサムウェア攻撃 | *koxe* トロイの木馬 | *koxi* マルウェア | *koxo* ネット詐欺 | *koxu* スパム |
 | **U** | *kuxa* クラウド（データの） |  | *kuxi* 記憶装置 | *kuxo* ハードディスク | *kuxu* USBメモリー |
 
-**もっと長い単語：** *kaxibi* インターフェースデザイナー、*kexavi* ドラッグする、*kexivi* クリックする、*kixavi* 暗号化する、*kixubi* ハッカー、*kixuvi* 不正に侵入する、*kuxivi* 保存する（データを）。
+**もっと長い単語：** *kaxesu* タブ、*kaxibi* インターフェースデザイナー、*kexavi* ドラッグする、*kexivi* クリックする、*kixavi* 暗号化する、*kixubi* ハッカー、*kixuvi* 不正に侵入する、*kuxivi* 保存する（データを）。
 
 ## K-Y：知識と科学
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -43,7 +43,7 @@ _バージョン0.050a_
 | **A** | *napa* 予算 | *nape* 請求書 | *napi* 支払い | *napo* 分割払い（一回分） | *napu* おつり |
 | **O** | *nopa* 退職年金 | *nope* 年金（遺族などの） | *nopi* 手当 | *nopo* 奨学金 | *nopu* 施し |
 
-**もっと長い単語：** *nopabi* 年金生活者、*nopavi* 定年退職する。
+**もっと長い単語：** *napihi* 小切手、*nopabi* 年金生活者、*nopavi* 定年退職する。
 
 ## N-T：注文
 
@@ -234,6 +234,9 @@ _バージョン0.050a_
 | **A** | *naya* 本番口座 | *naye* 銀行口座 | *nayi* 取引口座 |  | *nayu* デモ口座 |
 | **E** | *neya* フォワードテスト |  | *neyi* 戦略テスト |  | *neyu* バックテスト |
 | **I** | *niya* セットアップ（取引の形） | *niye* エントリーのきっかけ | *niyi* エントリーの合図 |  |  |
+
+**もっと長い単語：** *nayehi* 取引明細書。
+
 
 ## N-Z：体積と面積
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.050a_
 | **O** | *sopa* 核融合 | *sope* 核分裂 | *sopi* 化学反応 | *sopo* 酸化 | *sopu* 腐食 |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sapesi* オゾン、*sepuri* さそり、*sepusi* 農薬、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
+**もっと長い単語：** *sapesi* オゾン、*sepuri* さそり、*sepusi* 農薬、*sepuvi* 毒を盛る、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
 
 ## S-T：力と波
 
@@ -74,7 +74,7 @@ _バージョン0.050a_
 | **O** |  |  | *soki* 絵 | *soko* 絵をかく | *soku* イラストレーター |
 | **U** |  |  | *suki* 写真 | *suko* 写真をとる | *suku* 写真家 |
 
-**もっと長い単語：** *sakibi* 映画監督、*sakihi* ドキュメンタリー、*sokivu* 落書きする、落書き、*sukisi* 写真立て。
+**もっと長い単語：** *sakibi* 映画監督、*sakihi* ドキュメンタリー、*sakisu* 予告編、*sakubu* エキストラ、*sekesa* プロジェクター、*sekesu* ピクセル、*sokivu* 落書きする、落書き、*sukisi* 写真立て。
 
 ## S-B：物理
 
@@ -122,6 +122,9 @@ _バージョン0.050a_
 | **I** | *siva* コスプレ | *sive* ファンアート | *sivi* 二次創作 | *sivo* 二次創作小説 | *sivu* ミーム（ネットの） |
 | **O** | *sova* 彫刻する | *sove* 絵を描く（絵の具で） | *sovi* 芸術をする | *sovo* 版画を彫る | *sovu* コラージュを作る |
 
+**もっと長い単語：** *savedi* イーゼル。
+
+
 ## S-S：幾何学
 
 形と形。
@@ -134,7 +137,7 @@ _バージョン0.050a_
 | **O** |  |  | *sosi* 角 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sisasi* 定規、*sisiva* ベクトル、*sisivi* 下線を引く。
+**もっと長い単語：** *sisasi* 定規、*sisiva* ベクトル、*sisivi* 下線を引く、*sosisi* 分度器。
 
 ## S-F：色
 

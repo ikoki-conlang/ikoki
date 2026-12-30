@@ -326,3 +326,112 @@
 | Prefi gi ve promo. | The meat is juicy. |
 | Uku kre vusu? | Do you have a toothpick? |
 | Pu prisu, ba mi pramosa po esisi. | For dessert, I want a donut with frosting. |
+
+## At the gym
+
+| Ikoki | English |
+|---|---|
+| Mi kro gubodi. | I want to use the treadmill. |
+| Agi pe igo. | Start slowly. |
+| Oko besevi be avu na tina? | How many push-ups do you do every day? |
+| Duni. La ba glu bisovi. | Twenty. And I hate sit-ups. |
+| Ba efo mayi pa bisi. | I prefer yoga. |
+| Be emu bosisi. | You need a knee pad. |
+
+## At the bank
+
+| Ikoki | English |
+|---|---|
+| Duhasi gi ki? | Where is the ATM? |
+| Epe dusi. | Next to the door. |
+| Bam kepi pa naye hu gevovi. | My debit card does not work. |
+| Uku kre bem kepi pa kisi? | Do you have your ID card? |
+| Ha. La ba mi nayehi. | Yes. I also want the bank statement. |
+| Ada di gi. Kemu po uriha kehu la koxo. | Here it is. Be careful with fake news and scams. |
+
+## In language class
+
+| Ikoki | English |
+|---|---|
+| Ada ine esesu. | A comma is missing here. |
+| La pi ita pa kohe? | And at the end of the sentence? |
+| Hakisi, alu di gi haki. | A question mark, because it is a question. |
+| Da kuho kre une osivo kuhu la uni oviso kuhu. | This word has three vowels and two consonants. |
+| Oki ve uno kohesa. | Read the first paragraph. |
+
+## On the computer
+
+| Ikoki | English |
+|---|---|
+| Hu aki bam kohu pa layi. | I do not remember my username. |
+| Avu suki pa seke. | Take a screenshot. |
+| Usa de kaxesu. | Close that browser tab. |
+| Ba gle usiba kaxi. | I like dark mode. |
+| Vuka emu vukasu. | The printer needs a cartridge. |
+| Uku abo te avu kulo pa seki? | Shall we make a video call? |
+
+## A medical appointment
+
+| Ikoki | English |
+|---|---|
+| Kre erebo pa basa na tenu. | I have a migraine every week. |
+| Uku bero kre karu pa bero? | Does the medicine have a side effect? |
+| Ha, di ilo etibo. | Yes, it causes sleepiness. |
+| Bem buye pa baya gi anizu. | Your cholesterol is high. |
+| Bam bala kre bore pa guxi. | My grandmother has arthritis. |
+| Bi emu bere pa buyi. | She needs physical therapy. |
+| Bam bolo eti to kre boro pa boku. | My son already had chickenpox. |
+
+## In music class
+
+| Ikoki | English |
+|---|---|
+| Gone gi pe gofi. | The guitar is out of tune. |
+| Te gihivi di. | I am going to tune it. |
+| Uku kre gonesu? | Do you have a guitar pick? |
+| Gedehi kre ufu uno vela. | The berimbau has only one string. |
+| Bam balo irko utifa kulesi. | My grandfather keeps an old vinyl record. |
+| Bu behi gere pa deba. | Everyone sings the national anthem. |
+
+## At the championship
+
+| Ikoki | English |
+|---|---|
+| Lohedi gi alisu. | The bleachers are full. |
+| Ka gi gobabi? | Who is the top scorer? |
+| Gimu noki duno. | Player number ten. |
+| Uku be gle gute? | Do you like hockey? |
+| Ba fe gle guto la guso. | I like pool and darts more. |
+| Bi to eda epo sisi pa ita! | She crossed the finish line! |
+
+## Sad news
+
+| Ikoki | English |
+|---|---|
+| Hexabi to odi. | The kidnapper escaped. |
+| La hexabu? | And the hostage? |
+| Bi gi olivo la abiru. | He is free and healthy. |
+| Vapi hoxivi lalo. | The police suspect the neighbor. |
+| Bi to aixo, la to vinivi humosi. | He obeyed and put on the handcuffs. |
+
+## The spoiled dog
+
+| Ikoki | English |
+|---|---|
+| Bem pride gi ve lumovi! | Your dog is spoiled! |
+| Ba ake. Ba lumovi bi so ne. | I know. I spoil him too much. |
+| Uku bi aixo? | Does he obey? |
+| Hu. Bi kla oxia. | No. He always disobeys. |
+| Uzita, bi to prodovi bam vubi. | Yesterday he gnawed my shoe. |
+| Bi basovi nas pi davo. | He sniffs everything in the street. |
+
+## Shopping online
+
+| Ikoki | English |
+|---|---|
+| Uku napi pa xivi gi pe name? | Is the shipping free? |
+| Hu, lo neme kre aihihi. | No, but the product has a warranty. |
+| Uku apli tra Bitikoini? | Do you accept bitcoin? |
+| Ufu kepi lu kopi pa napi. | Only card or payment slip. |
+| Vali to adi tizi. | The package arrived today. |
+| Bri kano pa sisi pi kasu pa nemi. | Look at the barcode on the sales receipt. |

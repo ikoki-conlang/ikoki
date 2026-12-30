@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,6 +62,9 @@ Matéria e tempo.
 |---|---|---|---|---|---|
 | **I** |  |  | *piti* negociação |  |  |
 | **O** | *pota* fóssil | *pote* ferrugem | *poti* resíduo | *poto* cinza, o que sobra do fogo | *potu* fuligem |
+
+**Palavras maiores:** *potevi* enferrujar.
+
 
 ## P-B: Madeira e fibra
 
@@ -186,7 +189,7 @@ Matéria e altura.
 |---|---|---|---|---|---|
 | **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
 
-**Palavras maiores:** *puzadi* chaminé, *puzasi* uísque, *puziva* ofegar, *puzusi* aspirador, aspirador de pó.
+**Palavras maiores:** *puzadi* chaminé, *puzasi* uísque, *puzevi* evaporar, *puziva* ofegar, *puzusi* aspirador, aspirador de pó.
 
 ## Contrários com P
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Form and matter.
 | **O** | *sopa* nuclear fusion | *sope* nuclear fission | *sopi* chemical reaction | *sopo* oxidation | *sopu* corrosion |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapesi* ozone, *sepuri* scorpion, *sepusi* pesticide, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
+**Longer words:** *sapesi* ozone, *sepuri* scorpion, *sepusi* pesticide, *sepuvi* to poison, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** |  |  | *soki* drawing | *soko* to draw | *soku* illustrator |
 | **U** |  |  | *suki* photo | *suko* to photograph | *suku* photographer |
 
-**Longer words:** *sakibi* filmmaker, *sakihi* documentary, *sokivu* to scribble, scribble, *sukisi* photo frame.
+**Longer words:** *sakibi* filmmaker, *sakihi* documentary, *sakisu* movie trailer, trailer, *sakubu* extra (in a film), *sekesa* projector, *sekesu* pixel, *sokivu* to scribble, scribble, *sukisi* photo frame.
 
 ## S-B: Physics
 
@@ -122,6 +122,9 @@ Form and making.
 | **I** | *siva* cosplay | *sive* fan art | *sivi* fan work | *sivo* fan fiction | *sivu* meme |
 | **O** | *sova* to sculpt | *sove* to paint | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
 
+**Longer words:** *savedi* easel.
+
+
 ## S-S: Geometry
 
 Form and form.
@@ -134,7 +137,7 @@ Form and form.
 | **O** |  |  | *sosi* angle |  |  |
 | **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg | *susu* vertex |
 
-**Longer words:** *sisasi* ruler, *sisiva* vector, *sisivi* to underline.
+**Longer words:** *sisasi* ruler, *sisiva* vector, *sisivi* to underline, *sosisi* protractor.
 
 ## S-F: Colors
 

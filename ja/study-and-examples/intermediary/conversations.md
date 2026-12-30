@@ -326,3 +326,112 @@
 | Prefi gi ve promo. | 肉は汁気が多いです。 |
 | Uku kre vusu? | つまようじはありますか？ |
 | Pu prisu, ba mi pramosa po esisi. | デザートは、トッピングつきのドーナツがいいです。 |
+
+## ジムで
+
+| ikoki | 日本語 |
+|---|---|
+| Mi kro gubodi. | ランニングマシンを使いたいです。 |
+| Agi pe igo. | ゆっくり始めてください。 |
+| Oko besevi be avu na tina? | 一日に腕立て伏せを何回しますか？ |
+| Duni. La ba glu bisovi. | 二十回です。それに、腹筋運動は大嫌いです。 |
+| Ba efo mayi pa bisi. | 私はヨガのほうが好きです。 |
+| Be emu bosisi. | ひざ当てが必要ですね。 |
+
+## 銀行で
+
+| ikoki | 日本語 |
+|---|---|
+| Duhasi gi ki? | ATMはどこですか？ |
+| Epe dusi. | ドアの横です。 |
+| Bam kepi pa naye hu gevovi. | デビットカードが使えません。 |
+| Uku kre bem kepi pa kisi? | 身分証明書はありますか？ |
+| Ha. La ba mi nayehi. | はい。取引明細書もほしいです。 |
+| Ada di gi. Kemu po uriha kehu la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
+
+## 国語の授業で
+
+| ikoki | 日本語 |
+|---|---|
+| Ada ine esesu. | ここにコンマが足りません。 |
+| La pi ita pa kohe? | 文の終わりは？ |
+| Hakisi, alu di gi haki. | 疑問符です。質問だからです。 |
+| Da kuho kre une osivo kuhu la uni oviso kuhu. | この単語には母音が三つ、子音が二つあります。 |
+| Oki ve uno kohesa. | 最初の段落を読んでください。 |
+
+## コンピューターで
+
+| ikoki | 日本語 |
+|---|---|
+| Hu aki bam kohu pa layi. | ユーザー名を思い出せません。 |
+| Avu suki pa seke. | スクリーンショットを撮ってください。 |
+| Usa de kaxesu. | そのタブを閉じてください。 |
+| Ba gle usiba kaxi. | ダークモードが好きです。 |
+| Vuka emu vukasu. | プリンターにはインクカートリッジが必要です。 |
+| Uku abo te avu kulo pa seki? | ビデオ通話をしましょうか？ |
+
+## 診察
+
+| ikoki | 日本語 |
+|---|---|
+| Kre erebo pa basa na tenu. | 毎週、片頭痛がします。 |
+| Uku bero kre karu pa bero? | この薬には副作用がありますか？ |
+| Ha, di ilo etibo. | はい、眠くなります。 |
+| Bem buye pa baya gi anizu. | コレステロールが高いです。 |
+| Bam bala kre bore pa guxi. | 祖母は関節炎です。 |
+| Bi emu bere pa buyi. | おばあさんには理学療法が必要です。 |
+| Bam bolo eti to kre boro pa boku. | 息子はもう水ぼうそうにかかりました。 |
+
+## 音楽の授業で
+
+| ikoki | 日本語 |
+|---|---|
+| Gone gi pe gofi. | ギターの音が外れています。 |
+| Te gihivi di. | 調律します。 |
+| Uku kre gonesu? | ギターのピックはありますか？ |
+| Gedehi kre ufu uno vela. | ビリンバウの弦は一本だけです。 |
+| Bam balo irko utifa kulesi. | 祖父は古いレコードを持っています。 |
+| Bu behi gere pa deba. | みんなが国歌を歌います。 |
+
+## 選手権で
+
+| ikoki | 日本語 |
+|---|---|
+| Lohedi gi alisu. | 観客席はいっぱいです。 |
+| Ka gi gobabi? | 得点王はだれですか？ |
+| Gimu noki duno. | 十番の選手です。 |
+| Uku be gle gute? | ホッケーは好きですか？ |
+| Ba fe gle guto la guso. | ビリヤードとダーツのほうが好きです。 |
+| Bi to eda epo sisi pa ita! | 彼女がゴールラインを越えました！ |
+
+## 悲しいニュース
+
+| ikoki | 日本語 |
+|---|---|
+| Hexabi to odi. | 誘拐犯が逃げました。 |
+| La hexabu? | 人質は？ |
+| Bi gi olivo la abiru. | 無事に自由になりました。 |
+| Vapi hoxivi lalo. | 警察は隣の人に疑いをかけています。 |
+| Bi to aixo, la to vinivi humosi. | 彼は従って、手錠をかけられました。 |
+
+## 甘やかされた犬
+
+| ikoki | 日本語 |
+|---|---|
+| Bem pride gi ve lumovi! | あなたの犬は甘やかされていますね！ |
+| Ba ake. Ba lumovi bi so ne. | そうなんです。甘やかしすぎです。 |
+| Uku bi aixo? | 言うことを聞きますか？ |
+| Hu. Bi kla oxia. | いいえ。いつも逆らいます。 |
+| Uzita, bi to prodovi bam vubi. | 昨日、私の靴をかじりました。 |
+| Bi basovi nas pi davo. | 道で何でもくんくんかぎます。 |
+
+## ネットで買い物
+
+| ikoki | 日本語 |
+|---|---|
+| Uku napi pa xivi gi pe name? | 送料は無料ですか？ |
+| Hu, lo neme kre aihihi. | いいえ、でも商品には保証があります。 |
+| Uku apli tra Bitikoini? | ビットコインは使えますか？ |
+| Ufu kepi lu kopi pa napi. | カードか払込票だけです。 |
+| Vali to adi tizi. | 今日、小包が届きました。 |
+| Bri kano pa sisi pi kasu pa nemi. | 領収証のバーコードを見てください。 |

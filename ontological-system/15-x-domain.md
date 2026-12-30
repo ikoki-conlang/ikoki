@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -29,6 +29,7 @@ _Version 0.050a_
 |---|---|---|---|
 | *aixe* | to take sides | *exia* | to stay neutral |
 | *aixi* | to channel | *ixia* | to disperse |
+| *aixo* | to obey | *oxia* | to disobey |
 
 ## X-P: Axes of space
 
@@ -59,7 +60,7 @@ Side and making.
 | **O** | *xova* pulley | *xove* belt | *xovi* drivetrain | *xovo* bearing | *xovu* gear |
 | **U** | *xuva* spring | *xuve* wheel | *xuvi* car suspension | *xuvo* tire | *xuvu* shock absorber |
 
-**Longer words:** *xevihi* compass, *xivivi* to transport.
+**Longer words:** *xevihi* compass, *xivivi* to transport, *xuvovi* to skid.
 
 ## X-S: Axes of space
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ _バージョン0.050a_
 | **O** | *loma* キス | *lome* 愛情 | *lomi* 接触 | *lomo* つつくこと | *lomu* 平手打ち |
 | **U** |  | *lume* 和解 | *lumi* 共感 | *lumo* 助け |  |
 
-**もっと長い単語：** *lemivi* 交流する、*limevi* 考慮する、*lomavi* キスする。
+**もっと長い単語：** *lemivi* 交流する、*limevi* 考慮する、*lomavi* キスする、*lumovi* 甘やかす。
 
 ## L-G：お祝い
 
@@ -103,7 +103,7 @@ _バージョン0.050a_
 | **I** |  | *lige* 休暇 | *ligi* 祝日 |  |  |
 | **O** | *loga* おめでとう |  | *logi* あいさつ |  | *logu* お悔やみ |
 
-**もっと長い単語：** *legusi* ひつぎ。
+**もっと長い単語：** *legavi* 洗礼をほどこす、*legevi* 卒業する、*legusi* ひつぎ。
 
 
 ## L-V：キャリア
@@ -124,6 +124,9 @@ _バージョン0.050a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **I** | *lira* 親密さ | *lire* 妊娠 | *liri* 性行為 |  |  |
+
+**もっと長い単語：** *lirevi* 妊娠する、*lirovi* 口説く。
+
 
 ## L-S：婚姻と血筋
 
@@ -146,7 +149,7 @@ _バージョン0.050a_
 | **O** | *loha* 観衆 | *lohe* 客席の観客 | *lohi* ファン | *loho* 聞き手 |  |
 | **U** | *luha* オタク | *luhe* ギーク | *luhi* ファン仲間 | *luho* ライトなファン | *luhu* 新人 |
 
-**もっと長い単語：** *lahevi* 放送する、*lahivi* 伝える、*lahovi* インタビューする、*lehibi* 司会者、*lehovi* 発表する。
+**もっと長い単語：** *lahevi* 放送する、*lahivi* 伝える、*lahovi* インタビューする、*lehibi* 司会者、*lehovi* 発表する、*lohedi* 観客席。
 
 ## L-N：宗教と伝説
 
@@ -223,7 +226,7 @@ _バージョン0.050a_
 | **O** | *loza* 魔女 | *loze* 魔法 | *lozi* 伝統 | *lozo* お守り | *lozu* ご先祖さま |
 | **U** |  |  | *luzi* 喪 | *luzo* 墓 | *luzu* おばけ |
 
-**もっと長い単語：** *lazihi* 神話の体系、*lezobi* 修道士、*lezoda* 修道院、*lezosa* 大聖堂、*lezosu* 礼拝堂、*lezoti* ミサ、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzoda* 地下墓地、*luzodi* 墓地、*luzosa* 石棺、*luzosi* 墓石、*luzovi* 埋葬する。
+**もっと長い単語：** *lazihi* 神話の体系、*lezisu* 迷信、*lezobi* 修道士、*lezoda* 修道院、*lezosa* 大聖堂、*lezosu* 礼拝堂、*lezoti* ミサ、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzoda* 地下墓地、*luzodi* 墓地、*luzosa* 石棺、*luzosi* 墓石、*luzovi* 埋葬する。
 
 ## Lのある反対語
 

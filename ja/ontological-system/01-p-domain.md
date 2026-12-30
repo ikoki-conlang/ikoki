@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -62,6 +62,9 @@ _バージョン0.050a_
 |---|---|---|---|---|---|
 | **I** |  |  | *piti* 交渉 |  |  |
 | **O** | *pota* 化石 | *pote* さび | *poti* 残りかす | *poto* 灰 | *potu* すす |
+
+**もっと長い単語：** *potevi* さびる。
+
 
 ## P-B：木と繊維
 
@@ -186,7 +189,7 @@ _バージョン0.050a_
 |---|---|---|---|---|---|
 | **U** | *puza* 煙 | *puze* 蒸気 | *puzi* 空気 |  | *puzu* 真空 |
 
-**もっと長い単語：** *puzadi* 煙突、*puzasi* ウイスキー、*puziva* 息を切らす、*puzusi* 掃除機。
+**もっと長い単語：** *puzadi* 煙突、*puzasi* ウイスキー、*puzevi* 蒸発する、*puziva* 息を切らす、*puzusi* 掃除機。
 
 ## Pのある反対語
 

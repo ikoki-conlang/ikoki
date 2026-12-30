@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -176,7 +176,7 @@ _バージョン0.050a_
 | **O** | *moza* 善 | *moze* 望ましいもの（ストア派） | *mozi* どちらでもないもの（ストア派） | *mozo* 望ましくないもの（ストア派） | *mozu* 悪（ストア派） |
 | **U** | *muza* 逆境の予想（ストア派） |  | *muzi* 今への集中 |  | *muzu* 良心の点検 |
 
-**もっと長い単語：** *mezivi* 同意を与える（心の中で）、*mizova* 心を乱す。
+**もっと長い単語：** *mezivi* 同意を与える（心の中で）、*mizova* 心を乱す、*mizuvi* 拷問する。
 
 ## Mのある反対語
 

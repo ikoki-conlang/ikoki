@@ -326,3 +326,112 @@
 | Prefi gi ve promo. | A carne está suculenta. |
 | Uku kre vusu? | Você tem um palito de dente? |
 | Pu prisu, ba mi pramosa po esisi. | De sobremesa, eu quero uma rosquinha com cobertura. |
+
+## Na academia
+
+| ikoki | Português |
+|---|---|
+| Mi kro gubodi. | Eu quero usar a esteira. |
+| Agi pe igo. | Comece devagar. |
+| Oko besevi be avu na tina? | Quantas flexões você faz por dia? |
+| Duni. La ba glu bisovi. | Vinte. E eu odeio abdominal. |
+| Ba efo mayi pa bisi. | Eu prefiro ioga. |
+| Be emu bosisi. | Você precisa de uma joelheira. |
+
+## No banco
+
+| ikoki | Português |
+|---|---|
+| Duhasi gi ki? | Onde fica o caixa eletrônico? |
+| Epe dusi. | Ao lado da porta. |
+| Bam kepi pa naye hu gevovi. | Meu cartão de débito não funciona. |
+| Uku kre bem kepi pa kisi? | Você tem a carteira de identidade? |
+| Ha. La ba mi nayehi. | Sim. Eu também quero o extrato bancário. |
+| Ada di gi. Kemu po uriha kehu la koxo. | Aqui está. Cuidado com notícia falsa e com golpes. |
+
+## Na aula de português
+
+| ikoki | Português |
+|---|---|
+| Ada ine esesu. | Aqui falta uma vírgula. |
+| La pi ita pa kohe? | E no fim da frase? |
+| Hakisi, alu di gi haki. | Um ponto de interrogação, porque é uma pergunta. |
+| Da kuho kre une osivo kuhu la uni oviso kuhu. | Esta palavra tem três vogais e duas consoantes. |
+| Oki ve uno kohesa. | Leia o primeiro parágrafo. |
+
+## No computador
+
+| ikoki | Português |
+|---|---|
+| Hu aki bam kohu pa layi. | Eu não lembro o meu nome de usuário. |
+| Avu suki pa seke. | Faça uma captura de tela. |
+| Usa de kaxesu. | Feche essa aba do navegador. |
+| Ba gle usiba kaxi. | Eu gosto do modo escuro. |
+| Vuka emu vukasu. | A impressora precisa de um cartucho. |
+| Uku abo te avu kulo pa seki? | Vamos fazer uma videochamada? |
+
+## Uma consulta
+
+| ikoki | Português |
+|---|---|
+| Kre erebo pa basa na tenu. | Eu tenho enxaqueca toda semana. |
+| Uku bero kre karu pa bero? | O remédio tem efeito colateral? |
+| Ha, di ilo etibo. | Sim, dá sono. |
+| Bem buye pa baya gi anizu. | O seu colesterol está alto. |
+| Bam bala kre bore pa guxi. | Minha avó tem artrite. |
+| Bi emu bere pa buyi. | Ela precisa de fisioterapia. |
+| Bam bolo eti to kre boro pa boku. | Meu filho já teve catapora. |
+
+## Na aula de música
+
+| ikoki | Português |
+|---|---|
+| Gone gi pe gofi. | O violão está desafinado. |
+| Te gihivi di. | Eu vou afinar. |
+| Uku kre gonesu? | Você tem uma palheta? |
+| Gedehi kre ufu uno vela. | O berimbau tem uma corda só. |
+| Bam balo irko utifa kulesi. | Meu avô guarda um disco de vinil antigo. |
+| Bu behi gere pa deba. | Todos cantam o hino nacional. |
+
+## No campeonato
+
+| ikoki | Português |
+|---|---|
+| Lohedi gi alisu. | A arquibancada está cheia. |
+| Ka gi gobabi? | Quem é o artilheiro? |
+| Gimu noki duno. | O jogador número dez. |
+| Uku be gle gute? | Você gosta de hóquei? |
+| Ba fe gle guto la guso. | Eu gosto mais de sinuca e de dardos. |
+| Bi to eda epo sisi pa ita! | Ela cruzou a linha de chegada! |
+
+## Uma notícia triste
+
+| ikoki | Português |
+|---|---|
+| Hexabi to odi. | O sequestrador fugiu. |
+| La hexabu? | E o refém? |
+| Bi gi olivo la abiru. | Ele está livre e saudável. |
+| Vapi hoxivi lalo. | A polícia suspeita do vizinho. |
+| Bi to aixo, la to vinivi humosi. | Ele obedeceu e colocou as algemas. |
+
+## O cachorro mimado
+
+| ikoki | Português |
+|---|---|
+| Bem pride gi ve lumovi! | Seu cachorro é mimado! |
+| Ba ake. Ba lumovi bi so ne. | Eu sei. Eu mimo demais. |
+| Uku bi aixo? | Ele obedece? |
+| Hu. Bi kla oxia. | Não. Ele desobedece sempre. |
+| Uzita, bi to prodovi bam vubi. | Ontem ele roeu o meu sapato. |
+| Bi basovi nas pi davo. | Ele fareja tudo na rua. |
+
+## Compras pela internet
+
+| ikoki | Português |
+|---|---|
+| Uku napi pa xivi gi pe name? | O frete é grátis? |
+| Hu, lo neme kre aihihi. | Não, mas o produto tem garantia. |
+| Uku apli tra Bitikoini? | Você aceita bitcoin? |
+| Ufu kepi lu kopi pa napi. | Só cartão ou boleto. |
+| Vali to adi tizi. | A encomenda chegou hoje. |
+| Bri kano pa sisi pi kasu pa nemi. | Veja o código de barras na nota fiscal. |

@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.050a。パブリックドメイン（CC0）。
+バージョン0.051a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -483,7 +483,7 @@
 - **B-D**、体の中、上から下へ、人＋場所。A：*bada* 頭蓋骨、*bade* 脳、*badi* 舌、*bado* 歯、*badu* のど。E：*beda* 肺、*bede* 心臓、*bedi* 肋骨。I：*bida* 胃、*bide* 肝臓、*bidi* 臓器、*bido* 腎臓、*bidu* 腸。O：*boda* 子宮、*bode* 膀胱、*bodi* 腺。
 - **B-F**、顔と背中側、人＋比較。一人一人を見分けるところ。A：*bafa* 額、*bafe* 眉、*bafi* 顔、*bafo* 頬、*bafu* あご。I：*bifa* うなじ、*bifi* 背中、*bifo* 腰（後ろ側）、*bifu* お尻。
 - **B-H**、口と手がすること、人＋話すこと。A：*baha* くしゃみをする、*bahe* 大笑いする、*bahi* せきをする、*baho* あくびをする、*bahu* ため息をつく。E：*beha* 叫ぶ、*behe* 口笛を吹く、*behi* 歌う、*beho* うめく、*behu* ぶつぶつ言う。I：*biha* かむ、*bihe* そしゃくする、*bihi* 飲み込む、*biho* 吸う、*bihu* なめる。O：*boha* ひっかく、*bohe* つねる、*bohi* こする、*bohu* くすぐる。U：*buha* ごくごく飲む、*buhi* 飲む、*buhu* 少しずつ飲む。
-- **B-K**、病気と診断、人＋知識。医者が見つけるもの。A：*baka* パンデミック、*bake* 流行病、*baki* 集団発生、*bako* 感染。E：*beke* 健康診断、*beki* 診断、*beko* 処方箋。I：*bika* 失明、*biki* 障害、*biko* 難聴。O：*boka* がん、*boke* 腫瘍、*boki* 不調、*boko* アレルギー、*boku* かゆみ。U：*buke* 心の傷、*buki* 心の状態、*buko* ストレス。
+- **B-K**、病気と診断、人＋知識。医者が見つけるもの。A：*baka* パンデミック、*bake* 流行病、*baki* 集団発生、*bako* 感染、*baku* 隔離期間。E：*beke* 健康診断、*beki* 診断、*beko* 処方箋。I：*bika* 失明、*bike* 近視、*biki* 障害、*biko* 難聴、*biku* 色覚異常。O：*boka* がん、*boke* 腫瘍、*boki* 不調、*boko* アレルギー、*boku* かゆみ。U：*buke* 心の傷、*buki* 心の状態、*buko* ストレス。
 - **B-L**、血のつながった家族、世代順、人＋つながり。A：*bala* 祖母、*bale* 曽祖母、*bali* 祖父母、*balo* 祖父、*balu* 曽祖父。E：*bela* お母さん、*bele* 継母、*beli* 親、*belo* お父さん、*belu* 継父。I：*bila* 姉、*bile* 義理の姉妹、*bili* 家族、*bilo* 兄、*bilu* 義理の兄弟。O：*bola* 娘、*bole* 継娘、*boli* 子（息子・娘）、*bolo* 息子、*bolu* 継息子。U：*bula* 孫娘、*bule* ひ孫（女の子）、*buli* 孫、*bulo* 孫息子、*bulu* ひ孫（男の子）。
 - **B-M**、価値観、人＋気持ち。A：*bama* 人類、*bame* 法律、*bami* 倫理、*bamo* 道徳、*bamu* 良心。I：*bima* 功績、*bime* 権利、*bimi* 価値、*bimo* 務め、*bimu* 平等。U：*bumi* 性格、*bumu* 尊厳。
 - **B-N**、おじ・いとこ・義理の家族・名づけ親、人＋量。A：*bana* 義理の母（しゅうとめ）、*bane* 代母、*bani* 義理の親、*bano* 義理の父（しゅうと）、*banu* 代父。E：*bena* おば、*beni* おじ・おば、*beno* おじ。I：*bina* いとこ（女性）、*bini* いとこ、*bino* いとこ（男性）。O：*bona* めい、*bone* 代娘、*boni* おい・めい、*bono* おい、*bonu* 代息子。U：*buna* 息子の妻、*buni* 子の配偶者、*buno* 娘の夫。
@@ -526,8 +526,8 @@
 - **G-N**、生の音楽、リズム＋量。A：*gana* オーケストラ、*gane* バンド、*gani* 合奏団、*gano* 二重奏、*ganu* 独奏。I：*gina* ロック（音楽）、*gine* サンバ、*gini* 音楽のジャンル、*gino* ジャズ、*ginu* ワルツ。O：*gona* ハープ、*gone* アコースティックギター、*goni* 弦をはじく楽器、*gono* ギター、*gonu* カヴァキーニョ（小型ギター）。U：*guna* ショー、*gune* コンサート、*guni* ライブ、*guno* リハーサル、*gunu* 即興。
 - **G-P**、試合：得点・チーム・審判、リズム＋物質。A：*gapa* 記録（最高の）、*gape* メダル、*gapi* 得点、*gapo* 引き分け、*gapu* 敗退。E：*gepa* フォワード、*gepi* ミッドフィルダー、*gepo* ディフェンダー、*gepu* ゴールキーパー。I：*gipa* ボクシング、*gipe* 陸上競技、*gipi* 水泳、*gipo* 自転車競技、*gipu* ゴルフ。O：*gopa* ラグビー、*gope* ハンドボール、*gopi* バレーボール。U：*gupa* 退場（レッドカード）、*gupe* ペナルティーキック、*gupi* 審判、*gupo* コーナーキック、*gupu* スローイン。
 - **G-R**、音楽：作品・作る人・ボードゲーム、リズム＋命。A 音楽を作る人、E 作品、O 民衆の楽器、U 盤のゲーム。A：*gara* 指揮者、*gare* 作曲家、*gari* 音楽家、*garo* 歌手。E：*gera* アルバム（音楽）、*gere* 歌、*geri* 音楽、*gero* サビ、*geru* 節（歌の）。I：*giri* スタミナ。O：*gora* ドラムセット、*gore* 電子キーボード、*gori* 楽器、*goro* タンバリン、*goru* ハーモニカ。U：*gura* テレビゲーム、*gure* 盤（ゲームの）、*guri* トランプ、*guro* パズル、*guru* さいころ。
-- **G-S**、スタイルと流行、リズム＋形。好みのリズム。E：*gesa* 豪華さ、*gese* 上品さ、*gesi* スタイル、*gesu* だらしなさ。I：*gisa* 新しさ、*gise* 流行の動き、*gisi* ファッション、*giso* 習慣、*gisu* すたれること。O：*gosa* クラシックな、*gose* 伝統的な。
-- **G-T**、音楽の形式、リズム＋時間。A：*gata* オペラ、*gate* 交響曲、*gati* 楽曲、*gato* ソナタ、*gatu* 前奏曲。E：*geta* ポリフォニー、*gete* 対位法、*geti* 音楽の織り方、*geto* ホモフォニー、*getu* モノフォニー。I：*gita* 近代音楽、*gite* ロマン派、*giti* 時代様式、*gito* 古典派、*gitu* バロック。O：*gota* 練習曲、*gote* バラード、*goti* 小品（音楽）、*goto* 夜想曲、*gotu* 子守歌（器楽の）。
+- **G-S**、スタイルと流行、リズム＋形。好みのリズム。U ねらうゲーム。E：*gesa* 豪華さ、*gese* 上品さ、*gesi* スタイル、*gesu* だらしなさ。I：*gisa* 新しさ、*gise* 流行の動き、*gisi* ファッション、*giso* 習慣、*gisu* すたれること。O：*gosa* クラシックな、*gose* 伝統的な。U：*gusa* ボウリング、*gusi* 射的、*guso* ダーツ。
+- **G-T**、音楽の形式、リズム＋時間。U 棒で打つゲーム。A：*gata* オペラ、*gate* 交響曲、*gati* 楽曲、*gato* ソナタ、*gatu* 前奏曲。E：*geta* ポリフォニー、*gete* 対位法、*geti* 音楽の織り方、*geto* ホモフォニー、*getu* モノフォニー。I：*gita* 近代音楽、*gite* ロマン派、*giti* 時代様式、*gito* 古典派、*gitu* バロック。O：*gota* 練習曲、*gote* バラード、*goti* 小品（音楽）、*goto* 夜想曲、*gotu* 子守歌（器楽の）。U：*guta* 野球、*gute* ホッケー、*guti* バット（球技の）、*guto* ビリヤード。
 - **G-V**、手順、リズム＋作ること。物事の進み方。A：*gava* 革命、*gave* 発展、*gavi* 過程、*gavo* 段階、*gavu* 手順（一つの）。E：*geva* 活動、*geve* 操作、*gevi* 運動、*gevo* 働き、*gevu* 身ぶり。I：*giva* 創造、*give* 生産、*givi* 行為、*givo* 使用、*givu* 消耗。O：*gova* 衝撃、*gove* 影響、*govi* 結果、*govo* 反応、*govu* 名残。U：*guva* 使命、*guve* キャンペーン、*guvi* 目標、*guvo* 試み、*guvu* 失敗。
 - **G-X**、速さと音量、リズム＋左右。A：*gaxa* プレスト、*gaxe* アレグロ、*gaxi* モデラート、*gaxo* アダージョ、*gaxu* ラルゴ。E：*gexa* アッチェレランド、*gexi* ア・テンポ、*gexu* リタルダンド。I：*gixa* フォルティッシモ、*gixe* フォルテ、*gixi* 強弱（音楽）、*gixo* ピアノ（弱く）、*gixu* ピアニッシモ。O：*goxa* クレッシェンド、*goxu* デクレッシェンド。U：*guxa* スタッカート、*guxe* アクセント（音楽）、*guxi* アーティキュレーション、*guxo* テヌート、*guxu* レガート。
 - **G-Y**、和声、リズム＋奥行き。A：*gaya* 増音程、*gaye* 長音程、*gayi* 音程、*gayo* 短音程、*gayu* 減音程。E：*geya* 長調、*geyi* 調（音楽）、*geyu* 短調。I：*giya* 属音、*giye* 中音、*giyi* 主音、*giyo* 下中音、*giyu* 下属音。O：*goya* 九の和音、*goye* 七の和音、*goyi* 和音、*goyo* 三和音、*goyu* 二音の和音。U：*guya* 完全終止、*guye* 変終止、*guyi* 終止形、*guyo* 半終止、*guyu* 偽終止。

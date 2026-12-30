@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Habla y conocimiento.
 | **O** | *hoka* oratoria |  | *hoki* lenguaje | *hoko* acento (al hablar) | *hoku* jerga |
 | **U** |  |  | *huki* respuesta |  |  |
 
-**Palabras más largas:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megáfono, *hikuku* ronronear.
+**Palabras más largas:** *hakisi* signo de interrogación, *hakivi* interrogar, *hekivi* dialogar, *hikasi* signo de exclamación, *hikisa* megáfono, *hikuku* ronronear.
 
 ## H-B: Quién habla en el tribunal
 
@@ -85,7 +85,7 @@ Habla y sentimiento.
 | **O** |  | *home* multa | *homi* acusar |  | *homu* acusador |
 | **U** | *huma* tortura | *hume* castigo |  | *humo* prisión, cárcel |  |
 
-**Palabras más largas:** *hemavi* absolver, *himivi* juzgar, *humevi* castigar, *humodu* jaula, *humosu* collar, *humovi* arrestar.
+**Palabras más largas:** *hemavi* absolver, *himivi* juzgar, *humevi* castigar, *humodu* jaula, *humosi* esposas (de policía), *humosu* collar, *humovi* arrestar.
 
 ## H-G: Ramas del derecho
 
@@ -123,7 +123,7 @@ Habla y vida.
 | **O** | *hora* corregir | *hore* precisión | *hori* resultado | *horo* desliz |  |
 | **U** | *hura* revelación | *hure* confesión | *huri* secreto | *huro* disfraz (engaño) | *huru* fraude |
 
-**Palabras más largas:** *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
+**Palabras más largas:** *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurivi* chantajear, *hurovi* fingir.
 
 ## H-S: Gramática
 
@@ -190,7 +190,7 @@ Habla y lado.
 | **O** | *hoxa* criminal | *hoxe* ladrón | *hoxi* sospechoso | *hoxo* testigo | *hoxu* víctima |
 | **U** | *huxa* organización criminal |  | *huxi* pandilla, banda (de criminales) |  | *huxu* cómplice |
 
-**Palabras más largas:** *haxebi* asesino, asesina, *haxevi* matar, *haxuvi* amenazar, *hexevi* robar, *hoxovi* atestiguar.
+**Palabras más largas:** *haxebi* asesino, asesina, *haxevi* matar, *haxuvi* amenazar, *hexabi* secuestrador, *hexabu* rehén, *hexavi* secuestrar, *hexevi* robar, *hoxivi* sospechar, *hoxovi* atestiguar.
 
 ## H-Y: El caso
 

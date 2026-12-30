@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,214 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,413 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -48,7 +48,7 @@
 | aimo | to deserve |
 | omia | to not deserve |
 | aimu | to avoid |
-| umia | to face, to confront |
+| umia | to face, to confront, to challenge |
 | aiga | to celebrate |
 | agia | to mourn, to lament |
 | aigi | to balance |
@@ -134,7 +134,7 @@
 | aihi | to guarantee |
 | ihia | to call into question |
 | aipi | to publicize, to spread |
-| ipia | to censor |
+| ipia | to censor, censorship |
 | airu | to generate |
 | uria | to eliminate |
 | aibi | to attend to, to serve |
@@ -154,6 +154,8 @@
 | aili | to hire |
 | ilia | to fire (dismiss), dismissal |
 | aisesi | filter |
+| aixo | to obey |
+| oxia | to disobey |
 
 ## Action and relation, action
 
@@ -172,7 +174,7 @@
 | ivu | to repair, to save |
 | uvi | to break |
 | ovu | to assemble, to build |
-| uvo | to take apart |
+| uvo | to take apart, to disassemble |
 | evi | to help |
 | ive | to hinder |
 | evo | the one who acts |
@@ -576,6 +578,7 @@
 | boye | to cry, to weep |
 | boyo | to sweat |
 | piluvi | to splash |
+| isusu | to overflow |
 
 ## Actions of saying
 
@@ -603,7 +606,7 @@
 | baza | to hurl |
 | baze | to toss up |
 | bazi | to throw |
-| bazo | to spill |
+| bazo | to spill, to pour |
 | bazu | to let go of, to let fall |
 | bava | to blow |
 | bave | to listen |
@@ -767,7 +770,7 @@
 | priditu | young animal, cub, puppy |
 | pridita | female |
 | pridito | male |
-| predeva | horseback riding |
+| predeva | horseback riding, horse riding |
 | preduto | rooster |
 | predeta | mare |
 | predito | ram |
@@ -783,6 +786,10 @@
 | dirarivi | to howl |
 | predavi | to moo |
 | preduvi | to cluck |
+| prifovi | to lay eggs, to hatch eggs |
+| basovi | to sniff |
+| prativi | to buzz |
+| prodovi | to gnaw |
 
 ## Artificial intelligence
 
@@ -854,7 +861,7 @@
 | vole | backpack |
 | vala | luggage |
 | vale | purse, bag |
-| vali | package |
+| vali | package, parcel |
 | valo | shopping bag |
 | valu | wallet |
 | volo | case, pouch |
@@ -893,6 +900,7 @@
 | guri | deck of cards |
 | guro | puzzle |
 | guru | die, dice |
+| gurivi | to shuffle |
 
 ## Bodily fluids
 
@@ -979,6 +987,7 @@
 | basidu | pupil of the eye |
 | bifidi | spine, backbone |
 | besodi | palm of the hand, palm |
+| bado pa akimu | wisdom tooth |
 
 ## Body hair
 
@@ -1048,6 +1057,7 @@
 | olupe | hardly any companionship |
 | liro | romance (love) |
 | lilabi | bride, groom |
+| lirovi | to flirt |
 
 ## Bones and muscles
 
@@ -1337,6 +1347,7 @@
 | tudo | frost |
 | tudu | winter |
 | tudeva | avalanche |
+| adita pa daba | global warming |
 
 ## Clothes
 
@@ -1455,6 +1466,12 @@
 | nemasi | cash register |
 | nevovi | to haggle, to bargain |
 | namevi | to sponsor |
+| kasu pa nemi | sales receipt |
+| aihibi | guarantor |
+| aihihi | warranty, guarantee |
+| fiku pe name | free sample |
+| kano pa sisi | barcode |
+| kusu pa nevi | price tag |
 
 ## Communication
 
@@ -1484,7 +1501,7 @@
 | lehovi | to announce |
 | lahevi | to broadcast, to transmit |
 | lehibi | host, presenter |
-| hakihi | poll, opinion survey |
+| hakihi | poll, opinion survey, opinion poll |
 
 ## Comparison
 
@@ -1534,6 +1551,7 @@
 | fape | to know (a person or place) |
 | ve pote | rusty |
 | ve panu | dusty |
+| ve seli | hybrid, mixed |
 
 ## Construction
 
@@ -1698,6 +1716,14 @@
 | hoxovi | to testify, to witness |
 | haxebi | murderer |
 | voribi | fighter |
+| humosi | handcuffs |
+| hexabi | kidnapper |
+| hexabu | hostage |
+| hexavi | to kidnap |
+| hurivi | to blackmail |
+| sepuvi | to poison |
+| hoxivi | to suspect |
+| mizuvi | to torture |
 
 ## Culture
 
@@ -1792,6 +1818,11 @@
 | tunusi | stopwatch |
 | vetasa | spotlight, floodlight |
 | hikisa | megaphone |
+| vukasu | ink cartridge, cartridge |
+| kinisi | scanner |
+| sekesa | projector |
+| vukusu | earbuds |
+| vuka pa visi | 3D printer |
 
 ## Digital world
 
@@ -1821,6 +1852,24 @@
 | kelavi | to upload |
 | keluvi | to download |
 | kenivi | to attach (a file) |
+| kano pa sesu | QR code |
+| irtasi pa viki | e-waste, electronic waste |
+| sekesu | pixel |
+| kolasi | web browser, browser |
+| kaxesu | browser tab, tab |
+| kiluvi | to uninstall |
+| gu divuvi | to unblock |
+| suki pa seke | screenshot |
+| kusu pa kola | hashtag |
+| seke pa ufri | touchscreen, touch screen |
+| kohu pa layi | username |
+| asi pi layi | to log in |
+| isa pa layi | to log out |
+| kulo pa seki | video call |
+| geri pa kulo | ringtone |
+| kohi pa hiki | voicemail, voice message |
+| usiba kaxi | dark mode |
+| kili pa vada | airplane mode |
 
 ## Disasters
 
@@ -1838,6 +1887,7 @@
 | dayo | flood |
 | dayu | landslide |
 | deyidi | emergency room |
+| deyo pa voda | shipwreck |
 
 ## Diseases
 
@@ -1865,12 +1915,24 @@
 | prura | parasite |
 | prure | fungus, mold |
 | pruri | microbe |
-| pruro | bacteria |
+| pruro | bacteria, bacterium |
 | pruru | virus |
 | prorevi | to dislocate |
 | proravi | to fracture |
 | bivuhi | asthma |
 | badodu | tooth cavity, cavity |
+| bore pa guxi | arthritis |
+| bore pa bida | gastritis |
+| bore pa bide | hepatitis |
+| bore pa beda | tuberculosis |
+| bore pa basi | conjunctivitis |
+| boro pa boku | chickenpox |
+| boro pa prihi | measles |
+| boro pa bafo | mumps |
+| boro pa pratu | dengue |
+| boro pa yelu | malaria |
+| erebo pa basa | migraine |
+| beyesa | varicose veins |
 
 ## Displacement
 
@@ -1933,6 +1995,9 @@
 | kosabi | translator, interpreter |
 | kasosi | postage stamp, stamp |
 | kohisi | envelope |
+| kape pa bira | birth certificate |
+| kepi pa kisi | ID card, identity card |
+| kape pa beri | medical certificate |
 
 ## Doneness of food
 
@@ -1966,7 +2031,7 @@
 | epiboti | fasting |
 | mago | attraction |
 | magofi | homosexual, gay, lesbian |
-| epabo | extreme hunger |
+| epabo | extreme hunger, famine |
 | epebo | a lot of hunger |
 | epobo | a little hunger |
 | epubo | hardly any hunger |
@@ -2042,7 +2107,7 @@
 | emifo | surprise, astonishment |
 | mire | enchantment, charm |
 | miri | emotion |
-| erimo | longing, missing someone |
+| erimo | longing, missing someone, nostalgia |
 | mere | worry |
 | meru | regret, remorse |
 | alimuri | thyme |
@@ -2500,6 +2565,10 @@
 | kodo | beginner |
 | kodu | layperson |
 | kadavi | to philosophize |
+| kiyi pa kane | robotics |
+| kiyi pa tono | archaeology |
+| kiyi pa mabe | sociology |
+| kiyi pa dari | astronomy |
 
 ## Finance
 
@@ -2526,6 +2595,10 @@
 | nivu | null, void |
 | navevi | to finance |
 | nevivi | to charge (money) |
+| tra Bitikoini | bitcoin |
+| duhasi | ATM, cash machine |
+| nayehi | bank statement |
+| duhahi | bank deposit, deposit |
 
 ## Fire
 
@@ -2919,6 +2992,8 @@
 | sese | rhombus, diamond shape |
 | sisasi | ruler |
 | xazidi | ramp |
+| sosisi | protractor |
+| visi pa opesi | drawing compass |
 
 ## Government
 
@@ -2954,6 +3029,7 @@
 | mebuvi | to represent |
 | mabovi | to elect |
 | mubodu | ballot box |
+| vabevi | to crown |
 
 ## Grammar
 
@@ -2964,6 +3040,15 @@
 | hosi | grammar |
 | hoso | adjective |
 | hosu | noun |
+| esesu | comma |
+| esesi | semicolon |
+| esesa | period, full stop |
+| ekosi | quotation marks |
+| hakisi | question mark |
+| hikasi | exclamation mark, exclamation point |
+| osivo kuhu | vowel |
+| oviso kuhu | consonant |
+| kohesa | paragraph |
 
 ## Groups of people
 
@@ -3138,7 +3223,7 @@
 | buro | scar |
 | burevi | to operate (surgery) |
 | berovi | to medicate |
-| beruvi | to vaccinate |
+| beruvi | to vaccinate, vaccination |
 | berevi | to treat (a patient) |
 | borevi | to infect |
 | baruvi | to faint |
@@ -3302,6 +3387,8 @@
 | pe oke | deaf |
 | pe eko | mute |
 | pe bri | blind |
+| ve bike | nearsighted |
+| ve biku | colorblind |
 
 ## Humidity
 
@@ -3394,6 +3481,8 @@
 | sako | to film |
 | sakihi | documentary |
 | sakibi | filmmaker |
+| sakisu | movie trailer, trailer |
+| sakubu | extra (in a film) |
 
 ## In the country
 
@@ -3569,7 +3658,7 @@
 | gone | acoustic guitar |
 | goni | plucked instrument |
 | gonusi | mandolin |
-| gonu | cavaquinho, small guitar |
+| gonu | cavaquinho, small guitar, ukulele |
 | gugabi | violinist |
 | gonosi | electric guitar |
 | gora | drum kit |
@@ -3578,6 +3667,10 @@
 | goru | harmonica |
 | gono | guitar |
 | gagosa | saxophone |
+| gigisu | rattle, maraca |
+| gonesa | banjo |
+| gonesu | guitar pick |
+| gedehi | berimbau |
 
 ## Interface and security
 
@@ -3598,7 +3691,7 @@
 | koxa | ransomware attack |
 | koxe | Trojan horse (malware) |
 | koxi | malware |
-| koxo | online scam |
+| koxo | online scam, scam |
 | koxu | spam |
 | kuxa | data cloud |
 | kuxi | digital storage |
@@ -3810,6 +3903,8 @@
 | holivi | to compensate, to indemnify |
 | heluvi | to seize assets |
 | hilovi | to divide assets |
+| bime pa biti | human rights |
+| bime pa mubu | citizenship |
 
 ## Leisure
 
@@ -3823,7 +3918,7 @@
 | gemi | dance |
 | gemo | to dance |
 | gemu | dancer |
-| gime | point, score |
+| gime | point, score, scoreboard |
 | gimi | game |
 | gimo | to play (a game) |
 | gimu | player |
@@ -3849,6 +3944,7 @@
 | opeda | carousel, merry-go-round |
 | xuve pa gami | Ferris wheel |
 | kepudi | ticket office, box office |
+| gemi pa bosu | ballet |
 
 ## Life
 
@@ -3900,7 +3996,7 @@
 | lepe | transparency |
 | lepi | conduct |
 | lepo | hypocrisy |
-| lira | intimacy |
+| lira | intimacy, privacy |
 | lope | compassion |
 | lopi | sensitivity |
 | lopo | coldness (of feeling) |
@@ -3912,6 +4008,8 @@
 | besovi | to shake hands, handshake |
 | kurovi | to tease, to prank |
 | ehevi | to mock, to make fun of |
+| vimo pa omixo | volunteering, volunteer work |
+| lumovi | to spoil (a child), to pamper |
 
 ## Living world
 
@@ -4073,7 +4171,7 @@
 | nase | majority |
 | nasi | quantity |
 | naso | part |
-| nasu | rest, remainder |
+| nasu | rest, remainder, balance (of an account) |
 | nese | length |
 | nesi | size |
 | nisa | kilometer |
@@ -4164,6 +4262,12 @@
 | praxovi | to suture |
 | prexidi | doctor's office |
 | vepivi | to nurse, nursing |
+| bado pa pema | dentures |
+| pasi pa bado | dental braces, braces |
+| bisisi | prosthesis |
+| bere pa buyi | physical therapy, physiotherapy |
+| bere pa vanisi | acupuncture |
+| praxu pa aliyu | compress |
 
 ## Medicine
 
@@ -4189,6 +4293,13 @@
 | buko | stress |
 | bekivi | to diagnose |
 | bekovi | to prescribe |
+| baku | quarantine |
+| buye pa baya | cholesterol |
+| bike | nearsightedness |
+| biku | color blindness |
+| karu pa bero | side effect |
+| bayati | menstruation, menstrual period |
+| ita pa bayati | menopause |
 
 ## Meetings
 
@@ -4269,6 +4380,7 @@
 | vogu | sergeant |
 | vagasa | missile |
 | vagosu | trigger (of a gun) |
+| otixovi | to conquer |
 
 ## Mind
 
@@ -4306,6 +4418,7 @@
 | etebo | a lot of sleepiness |
 | etobo | a little sleepiness |
 | etubo | hardly any sleepiness |
+| ulila komu | nightmare |
 
 ## Motion of heavenly bodies
 
@@ -4803,7 +4916,7 @@
 | alomu | a little brave |
 | alumu | barely brave |
 | umala | extremely afraid, terrified, terror, panic |
-| umela | very afraid, cowardly |
+| umela | very afraid, cowardly, coward |
 | umila | afraid, fearful, fear |
 | umola | a little afraid, apprehensive, apprehension |
 | umula | barely afraid, insecure, insecurity |
@@ -6249,7 +6362,7 @@
 | okri | to share out |
 | irko | to retain |
 | ukri | to take, to grab |
-| irku | to give back, to return |
+| irku | to give back, to return, to repay |
 | agri | to intensify |
 | irga | to ease, to soften |
 | egri | to thicken |
@@ -6281,7 +6394,7 @@
 | upli | to cheer up |
 | ilpu | to grow tired of |
 | abli | to reveal oneself |
-| ilba | to disguise oneself |
+| ilba | to disguise oneself, to disguise |
 | ebli | to be proud |
 | ilbe | to be ashamed |
 | ibli | to find oneself |
@@ -6320,7 +6433,7 @@
 | ilfo | to live alone |
 | ufli | to settle in |
 | ilfu | to move (house) |
-| agra | to exaggerate |
+| agra | to exaggerate, exaggeration |
 | irkosi | cupboard, cabinet, closet |
 | irfesu | grease |
 | irkosu | shelf |
@@ -6338,7 +6451,7 @@
 | abri | to caress |
 | irba | to hurt, to injure |
 | ebri | to sound |
-| irbe | to silence |
+| irbe | to silence, to mute |
 | ibri | to show, to present |
 | irbi | to hide |
 | obri | to perfume |
@@ -6373,6 +6486,7 @@
 | kupe | diagram |
 | kupi | chart, graph |
 | kapuvi | to apply for, to request formally |
+| kupo pa daba | world map |
 
 ## Particle, action
 
@@ -6592,6 +6706,11 @@
 | nopu | alms |
 | nopavi | to retire |
 | nopabi | retired, retiree |
+| napi pa tene | monthly fee, tuition |
+| kopi pa napi | payment slip |
+| napi pa xivi | shipping cost, freight |
+| kepi pa naye | debit card |
+| napihi | bank check, cheque |
 
 ## Penalties and deadlines
 
@@ -6649,6 +6768,7 @@
 | bitu | people, folks |
 | butadi | cradle, crib |
 | botu | toddler |
+| emobi | beggar |
 
 ## People in court
 
@@ -6769,6 +6889,13 @@
 | veli pa bado | dental floss |
 | prubavi | to massage |
 | vide pa buta | baby stroller, stroller |
+| bayasi | sanitary pad |
+| vebi pa liri | condom |
+| bayosi | deodorant |
+| probe pa dare | sunscreen |
+| usosi pa besusi | nail clipper, nail clippers |
+| bohesi | tweezers |
+| viki pa baxu | electric shaver, shaver |
 
 ## Philosophy
 
@@ -6829,6 +6956,8 @@
 | suto | electrical resistance |
 | sutu | insulator |
 | satavi | to accelerate a body |
+| sigi pa dare | solar energy, solar power |
+| sigi pa tali | wind power, wind energy |
 
 ## Pieces and heaps
 
@@ -6869,6 +6998,7 @@
 | dilihi | coordinate |
 | xeye | diagonal |
 | doliri | crab |
+| one daba | hemisphere |
 
 ## Plants
 
@@ -6952,6 +7082,7 @@
 | meluvi | to colonize |
 | malubi | dictator |
 | mulibi | activist, protester |
+| muli pa davo | protest march |
 
 ## Portions
 
@@ -6960,6 +7091,8 @@
 | nuke | portion, serving |
 | nuko | slice |
 | nuku | pinch (small amount) |
+| vuse pa prusu | teaspoon |
+| vuse pa prosi | tablespoon |
 
 ## Position and risk
 
@@ -7091,6 +7224,9 @@
 | guvuvi | to malfunction |
 | guvi | goal, target |
 | tivovi | to clog, to obstruct |
+| potevi | to rust |
+| ga ubiba | to go crazy, to go mad |
+| puzevi | to evaporate |
 
 ## Professions
 
@@ -7142,6 +7278,8 @@
 | evibi | lifeguard |
 | kubabi | comedian |
 | kurobi | magician |
+| prabubi | makeup artist |
+| birabi | midwife |
 
 ## Programming
 
@@ -7172,7 +7310,7 @@
 | kuko | beta test |
 | kuku | final release |
 | kakivi | to program |
-| kokevi | to freeze (computing) |
+| kokevi | to freeze (computing), to crash (computing) |
 | kukivi | to compile |
 | kakibi | programmer |
 | kekibi | data scientist |
@@ -7235,6 +7373,8 @@
 | kigivi | to give an account of |
 | kigibi | narrator |
 | kahibi | poet |
+| uriha kehu | fake news |
+| laho pa kehu | press conference |
 
 ## Quality
 
@@ -7249,8 +7389,8 @@
 | ane | to increase, to grow |
 | ena | to decrease |
 | ani | to count, to add |
-| ina | to subtract |
-| ano | to multiply |
+| ina | to subtract, subtraction |
+| ano | to multiply, multiplication |
 | ona | to divide (into equal parts) |
 | eno | double |
 | one | half |
@@ -7286,6 +7426,7 @@
 | huzi | mathematical proof |
 | huzu | conjecture |
 | kiruvi | to assume, to suppose |
+| uvima kore | dilemma |
 
 ## Relationships
 
@@ -7300,7 +7441,7 @@
 | lele | business partner, partner |
 | leli | colleague |
 | lelo | member |
-| lelu | follower |
+| lelu | follower, subscriber |
 | lila | marriage, wedding |
 | lile | relationship |
 | lili | acquaintance |
@@ -7381,6 +7522,7 @@
 |---|---|
 | lire | pregnancy |
 | liri | sex |
+| lirevi | to get pregnant |
 
 ## Roads and factories
 
@@ -7406,6 +7548,7 @@
 | opedi | roundabout |
 | dubodi | intersection, crossroads |
 | ugesu | speed bump |
+| depa pa sopo | nuclear plant, nuclear power plant |
 
 ## Rules and management
 
@@ -7413,12 +7556,12 @@
 |---|---|
 | maka | decree |
 | make | obligation |
-| maki | regulations |
+| maki | regulations, statute |
 | mako | guideline |
 | maku | criterion |
 | meka | authorization |
 | meke | approval |
-| meki | procedure |
+| meki | procedure, protocol |
 | meko | suspension |
 | meku | prohibition |
 | mika | leadership |
@@ -7564,7 +7707,7 @@
 | diko | studio |
 | diku | booth, cabin |
 | dakaba | rector |
-| dakahi | college entrance exam |
+| dakahi | college entrance exam, entrance exam |
 | dakihi | enrollment |
 | dakiva | school dropout |
 | dako | kindergarten, preschool |
@@ -7572,6 +7715,7 @@
 | dakihivi | to enroll |
 | dakiba | senior student, senpai |
 | dakibu | junior student, freshman |
+| legevi | to graduate |
 
 ## Science
 
@@ -7872,6 +8016,10 @@
 | gerevu | to hum |
 | gogebi | pianist |
 | vezahi | siren |
+| ve gofi | in tune |
+| pe gofi | out of tune |
+| kulesi | vinyl record, record album |
+| gere pa deba | national anthem, anthem |
 
 ## Sound or reaction
 
@@ -7980,6 +8128,16 @@
 | gabidi | locker room |
 | gubava | marathon |
 | gebiba | starter (player) |
+| guta | baseball |
+| gute | hockey |
+| guti | bat, stick (for games) |
+| guto | pool, billiards, snooker |
+| gusa | bowling |
+| gusi | target shooting |
+| guso | darts |
+| baxisi | shuttlecock |
+| gobabi | top scorer, goal scorer |
+| gebe pa uno | personal trainer |
 
 ## Sports
 
@@ -8000,6 +8158,19 @@
 | irfesi | skates |
 | irfesivi | to skate |
 | gadevi | to ski |
+| verovi | to fence, fencing |
+| bazevi | to do acrobatics, acrobatics |
+| gubi pa baze | gymnastics |
+| ize pa nosi | weightlifting |
+| veravi | to shoot a bow, archery |
+| afisusi pa gadu | surfboard |
+| irfesivi pi pali | ice skating |
+| guba pa aifu | relay race, relay |
+| gubodi | treadmill |
+| besevi | to do push-ups, push-up |
+| bisovi | to do sit-ups, sit-up |
+| mayi pa bisi | yoga |
+| bosisi | knee pad |
 
 ## Sports venues
 
@@ -8010,6 +8181,9 @@
 | dagi | court (sports) |
 | dago | gym |
 | dagu | swimming pool |
+| lohedi | bleachers, grandstand |
+| sisi pa ita | finish line |
+| gipadi | boxing ring |
 
 ## Stage and style
 
@@ -8261,6 +8435,12 @@
 | ve miva | bossy |
 | behubi | grumpy person, grumpy |
 | ve tesi | punctual |
+| ve lezisu | superstitious |
+| ve lumovi | spoiled (child) |
+| babobi | hypocrite |
+| ve keyu | ignorant |
+| ve ave | cautious, careful |
+| ve ego | persistent, insistent |
 
 ## Tempo and expression
 
@@ -8358,6 +8538,10 @@
 | lezoda | monastery, convent |
 | lezoti | mass (religious) |
 | lazihi | mythology |
+| lezisu | superstition |
+| olixovi | to bless |
+| oxilovi | to curse |
+| legavi | to baptize |
 
 ## The self
 
@@ -8496,6 +8680,7 @@
 | gibi pa padusi | glass marble |
 | irfesa | playground slide |
 | evesu | seesaw |
+| bovedi | trampoline |
 
 ## Travel
 
@@ -8542,6 +8727,8 @@
 | bezodi | runway |
 | volavi | to pack a suitcase, to pack |
 | usi vola | to unpack |
+| deyovi | to collide, to crash into |
+| xuvovi | to skid |
 
 ## Treats and vices
 
@@ -8686,6 +8873,14 @@
 | savu | collage |
 | prebe pa save | paintbrush |
 | seke pa save | canvas |
+| savedi | easel |
+| bafisi pa ibi | self-portrait |
+| soki pa ohihi | caricature |
+| savi pa pavu | mosaic |
+| dasihi | graffiti |
+| save pa pili | watercolor |
+| pevo pa peli | oil paint |
+| kopi pa onevi | origami |
 
 ## Voices and notes
 
@@ -8705,7 +8900,7 @@
 | goha | treble clef |
 | gohi | C clef |
 | gohu | bass clef |
-| gihivi | to tune an instrument |
+| gihivi | to tune an instrument, to tune |
 | guha | supertonic |
 | guhi | scale degree |
 | guhu | leading tone |
@@ -8784,6 +8979,7 @@
 | foha | directly |
 | fohe | personally |
 | fohu | indirectly |
+| avixuhi | sarcasm |
 
 ## Weather
 
@@ -9043,6 +9239,9 @@
 | sokivu | to scribble, scribble |
 | sisivi | to underline |
 | visusu | thumbtack |
+| ikosu pa peva | crayon |
+| ikose pa prike | colored pencil |
+| ikosi pa zara | highlighter |
 
 ## Making it so
 
@@ -9095,7 +9294,7 @@
 | aruba | to fall ill the bare minimum |
 | abasa | to brighten to the extreme |
 | abesa | to brighten a lot |
-| abisa | to brighten, to lighten |
+| abisa | to brighten, to lighten, to light up, to illuminate |
 | abosa | to brighten a little |
 | abusa | to brighten the bare minimum |
 | asaba | to darken to the extreme |
@@ -9825,7 +10024,7 @@
 |---|---|
 | ivovi | karma |
 | arira | a whole lifetime |
-| irari | rebirth |
+| irari | rebirth, to be reborn |
 | isusi | breathing, breath |
 | idadi | round trip, journey |
 | akika | memory that comes and goes |

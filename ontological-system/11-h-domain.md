@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** | *hoka* oratory |  | *hoki* speech | *hoko* accent | *hoku* slang |
 | **U** |  |  | *huki* answer |  |  |
 
-**Longer words:** *hakivi* to interrogate, *hekivi* to dialogue, *hikisa* megaphone, *hikuku* to purr.
+**Longer words:** *hakisi* question mark, *hakivi* to interrogate, *hekivi* to dialogue, *hikasi* exclamation mark, exclamation point, *hikisa* megaphone, *hikuku* to purr.
 
 ## H-B: Who speaks in court
 
@@ -85,7 +85,7 @@ Speech and feeling.
 | **O** |  | *home* fine | *homi* to accuse |  | *homu* accuser |
 | **U** | *huma* torture | *hume* punishment |  | *humo* prison |  |
 
-**Longer words:** *hemavi* to acquit, *himivi* to judge, *humevi* to punish, *humodu* cage, *humosu* collar, *humovi* to arrest.
+**Longer words:** *hemavi* to acquit, *himivi* to judge, *humevi* to punish, *humodu* cage, *humosi* handcuffs, *humosu* collar, *humovi* to arrest.
 
 ## H-G: Branches of law
 
@@ -123,7 +123,7 @@ Speech and life.
 | **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
 | **U** | *hura* revelation | *hure* confession | *huri* secret | *huro* disguise | *huru* fraud |
 
-**Longer words:** *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
+**Longer words:** *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurivi* to blackmail, *hurovi* to pretend.
 
 ## H-S: Grammar
 
@@ -190,7 +190,7 @@ Speech and side.
 | **O** | *hoxa* criminal | *hoxe* thief | *hoxi* suspect | *hoxo* witness | *hoxu* victim |
 | **U** | *huxa* criminal organization |  | *huxi* gang |  | *huxu* accomplice |
 
-**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexevi* to steal, *hoxovi* to testify.
+**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexabi* kidnapper, *hexabu* hostage, *hexavi* to kidnap, *hexevi* to steal, *hoxivi* to suspect, *hoxovi* to testify.
 
 ## H-Y: The case
 

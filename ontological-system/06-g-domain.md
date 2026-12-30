@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -56,7 +56,7 @@ Rhythm and matter.
 | **O** | *gopa* rugby | *gope* handball | *gopi* volleyball |  |  |
 | **U** | *gupa* sending-off | *gupe* penalty kick | *gupi* referee | *gupo* corner kick | *gupu* throw-in |
 
-**Longer words:** *gapivi* to score, *gapova* to tie, *gipobi* cyclist, *gupisi* whistle, *gupive* to blow the whistle.
+**Longer words:** *gapivi* to score, *gapova* to tie, *gipadi* boxing ring, *gipobi* cyclist, *gupisi* whistle, *gupive* to blow the whistle.
 
 ## G-T: Forms of music
 
@@ -68,6 +68,7 @@ Rhythm and time.
 | **E** | *geta* polyphony | *gete* counterpoint | *geti* musical texture | *geto* homophony | *getu* monophony |
 | **I** | *gita* modern music | *gite* Romanticism | *giti* period style | *gito* Classicism | *gitu* Baroque |
 | **O** | *gota* étude | *gote* ballad | *goti* miniature | *goto* nocturne | *gotu* berceuse |
+| **U** | *guta* baseball | *gute* hockey | *guti* bat, stick (for games) | *guto* pool, billiards, snooker |  |
 
 ## G-K: Carrying out a plan
 
@@ -94,7 +95,7 @@ Rhythm and person.
 | **O** | *goba* goal | *gobe* kick | *gobi* play | *gobo* pass | *gobu* foul |
 | **U** | *guba* race | *gube* weight training | *gubi* exercise | *gubo* walk | *gubu* stretching |
 
-**Longer words:** *gabidi* locker room, *gabovi* to train, *gabuvi* to warm up, *gebiba* starter, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gobadi* goalpost, *gubava* marathon, *gubivi* to work out, *gubuvi* to stretch the body.
+**Longer words:** *gabidi* locker room, *gabovi* to train, *gabuvi* to warm up, *gebiba* starter, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gobabi* top scorer, goal scorer, *gobadi* goalpost, *gubava* marathon, *gubivi* to work out, *gubodi* treadmill, *gubuvi* to stretch the body.
 
 ## G-M: Party, games and outings
 
@@ -122,7 +123,7 @@ Rhythm and rhythm.
 | **O** | *goga* pipe organ | *goge* piano | *gogi* keyboard instrument | *gogo* accordion | *gogu* harpsichord |
 | **U** | *guga* violin | *guge* viola | *gugi* stringed instrument | *gugo* cello | *gugu* double bass |
 
-**Longer words:** *gagosa* saxophone, *gogebi* pianist, *gogedu* key, *gugabi* violinist.
+**Longer words:** *gagosa* saxophone, *gigisu* rattle, maraca, *gogebi* pianist, *gogedu* key, *gugabi* violinist.
 
 ## G-V: Process
 
@@ -150,7 +151,7 @@ Rhythm and life.
 | **O** | *gora* drum kit | *gore* electronic keyboard | *gori* musical instrument | *goro* tambourine | *goru* harmonica |
 | **U** | *gura* video game | *gure* board | *guri* deck of cards | *guro* puzzle | *guru* die |
 
-**Longer words:** *gerevu* to hum, *gerihi* sheet music, *gerivi* to play, *gimosi* playing card.
+**Longer words:** *gerevu* to hum, *gerihi* sheet music, *gerivi* to play, *gimosi* playing card, *gurivi* to shuffle.
 
 ## G-S: Style and fashion
 
@@ -161,6 +162,7 @@ Rhythm and form.
 | **E** | *gesa* luxury | *gese* elegance | *gesi* style |  | *gesu* sloppiness |
 | **I** | *gisa* novelty | *gise* trend | *gisi* fashion | *giso* custom | *gisu* disuse |
 | **O** | *gosa* classic | *gose* traditional |  |  |  |
+| **U** | *gusa* bowling |  | *gusi* target shooting | *guso* darts |  |
 
 ## G-F: Rhythm, melody and scale
 
@@ -200,7 +202,7 @@ Rhythm and quantity.
 | **O** | *gona* harp | *gone* acoustic guitar | *goni* plucked instrument | *gono* guitar | *gonu* cavaquinho |
 | **U** | *guna* show | *gune* concert | *guni* live show | *guno* rehearsal | *gunu* improvisation |
 
-**Longer words:** *ganusi* fertilizer, *ganuva* to plow, *ganuvi* to fertilize, *gonihi* fingering, *gonosi* electric guitar, *gonusi* mandolin, *gunovi* to rehearse, *gunuvi* to improvise music.
+**Longer words:** *ganusi* fertilizer, *ganuva* to plow, *ganuvi* to fertilize, *gonesa* banjo, *gonesu* guitar pick, *gonihi* fingering, *gonosi* electric guitar, *gonusi* mandolin, *gunovi* to rehearse, *gunuvi* to improvise music.
 
 ## G-D: Sports and plays
 
@@ -213,7 +215,7 @@ Rhythm and place.
 | **I** | *gida* header | *gide* throw |  | *gido* dribble | *gidu* slide tackle |
 | **O** | *goda* final | *gode* semifinal | *godi* round | *godo* quarterfinals | *godu* knockout stage |
 
-**Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gidavi* to head the ball, *gidovi* to dribble.
+**Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gedehi* berimbau, *gidavi* to head the ball, *gidovi* to dribble.
 
 ## G-L: Chess game
 

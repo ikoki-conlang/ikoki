@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.050a_
+_バージョン0.051a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -53,7 +53,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **I** | *prita* せみ |  | *priti* 性分 | *prito* はえ |  |
 | **U** | *pruta* 哺乳類 | *prute* 鳥類 | *pruti* 脊椎動物 | *pruto* 両生類 | *prutu* 無脊椎動物 |
 
-**もっと長い単語：** *prateri* 蛾、*pratisi* はちの巣（箱）、*pretira* ありくい、*pretivi* しびれる。
+**もっと長い単語：** *prateri* 蛾、*pratisi* はちの巣（箱）、*prativi* ぶんぶん鳴る、*pretira* ありくい、*pretivi* しびれる。
 
 ## R-K：五感
 
@@ -81,7 +81,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proba* 香水 | *probe* 保湿クリーム | *probi* 化粧品 | *probo* 口紅 | *probu* マニキュア |
 | **U** | *pruba* マッサージ | *prube* 脱毛 | *prubi* 美容の手入れ | *prubo* 入れ墨 |  |
 
-**もっと長い単語：** *prabobi* 美容師、*prabovi* 髪をとかす、*prabuvi* 化粧する、*prebedu* 剛毛、*prebevi* ブラシをかける、*probubi* ネイリスト、*prubavi* マッサージする、*prubevi* 脱毛する。
+**もっと長い単語：** *prabobi* 美容師、*prabovi* 髪をとかす、*prabubi* メイク係、*prabuvi* 化粧する、*prebedu* 剛毛、*prebevi* ブラシをかける、*probubi* ネイリスト、*prubavi* マッサージする、*prubevi* 脱毛する。
 
 ## R-M：お菓子と嗜好品
 
@@ -164,7 +164,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *profa* チーズ | *profe* バター | *profi* 乳製品 | *profo* 生クリーム | *profu* ヨーグルト |
 | **U** | *prufa* パイ | *prufe* プリン | *prufi* レシピ | *prufo* ジャム | *prufu* シロップ |
 
-**もっと長い単語：** *praferi* タラ（魚）、*prafora* ローリエ、*prafori* 香味野菜、*praforu* オレガノ、*prafosu* クローブ、*prefavi* 網焼きにする、*prefisa* ステーキ、*prefisu* ミートボール、*prifara* ひよこ豆、*prifari* 大豆、*prifaru* えんどう豆、*prifisu* ニョッキ、*prifori* ウズラ、*prifosa* 卵の白身、*prifosi* オムレツ、*prifosu* 卵の黄身、*profasi* ラザニア、*profasu* クリームチーズ、*proferi* アボカド、*profosi* マヨネーズ、*prufuri* カエデ。
+**もっと長い単語：** *praferi* タラ（魚）、*prafora* ローリエ、*prafori* 香味野菜、*praforu* オレガノ、*prafosu* クローブ、*prefavi* 網焼きにする、*prefisa* ステーキ、*prefisu* ミートボール、*prifara* ひよこ豆、*prifari* 大豆、*prifaru* えんどう豆、*prifisu* ニョッキ、*prifori* ウズラ、*prifosa* 卵の白身、*prifosi* オムレツ、*prifosu* 卵の黄身、*prifovi* 卵を産む、卵を温める、*profasi* ラザニア、*profasu* クリームチーズ、*proferi* アボカド、*profosi* マヨネーズ、*prufuri* カエデ。
 
 ## R-H：体の不調
 
@@ -206,7 +206,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proda* わに | *prode* へび | *prodi* 爬虫類 | *prodo* ねずみ | *produ* みみず |
 | **U** | *pruda* くじら |  | *prudi* 魚 |  |  |
 
-**もっと長い単語：** *pradidi* 巣（鳥の）、*pradutu* 幼虫、*predavi* モーと鳴く、*predeta* 雌馬、*predetu* 子馬、*predeva* 乗馬、*predito* 雄羊、*preditu* 子羊、*preduto* おんどり、*predutu* ひよこ、*preduvi* コッコッと鳴く、*pridevi* ほえる（犬が）、*prididi* 動物園、*pridita* 雌、*pridito* 雄、*priditu* 動物の子、*pridivi* 飼育する、*pridovi* ニャーと鳴く、*prudidi* 水族館。
+**もっと長い単語：** *pradidi* 巣（鳥の）、*pradutu* 幼虫、*predavi* モーと鳴く、*predeta* 雌馬、*predetu* 子馬、*predeva* 乗馬、*predito* 雄羊、*preditu* 子羊、*preduto* おんどり、*predutu* ひよこ、*preduvi* コッコッと鳴く、*pridevi* ほえる（犬が）、*prididi* 動物園、*pridita* 雌、*pridito* 雄、*priditu* 動物の子、*pridivi* 飼育する、*pridovi* ニャーと鳴く、*prodovi* かじる、*prudidi* 水族館。
 
 ## R-L：植物
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -190,7 +190,7 @@ Knowledge and speech.
 | **O** | *koha* language | *kohe* sentence | *kohi* message |  | *kohu* name |
 | **U** | *kuha* alphabet | *kuhe* title | *kuhi* sign | *kuho* word | *kuhu* letter |
 
-**Longer words:** *kahedi* bookshelf, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehibi* historian, *kehivi* to tell, *kehuvi* to report, *kohisi* envelope, *kohivi* to send, *kohuvi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line, *kuhusu* syllable, *kuhuvi* to spell.
+**Longer words:** *kahedi* bookshelf, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehibi* historian, *kehivi* to tell, *kehuvi* to report, *kohesa* paragraph, *kohisi* envelope, *kohivi* to send, *kohuvi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line, *kuhusu* syllable, *kuhuvi* to spell.
 
 ## K-N: Computer and network
 
@@ -204,7 +204,7 @@ Knowledge and quantity.
 | **O** | *kona* computer | *kone* laptop | *koni* computer equipment | *kono* tablet | *konu* smartwatch |
 | **U** | *kuna* motherboard | *kune* graphics card | *kuni* electronic component | *kuno* processor | *kunu* chip |
 
-**Longer words:** *kinevi* to type, *kinivi* to scan.
+**Longer words:** *kinevi* to type, *kinisi* scanner, *kinivi* to scan.
 
 ## K-D: Studies
 
@@ -232,7 +232,7 @@ Knowledge and links.
 | **O** | *kola* internet | *kole* platform | *koli* link |  |  |
 | **U** |  | *kule* recording | *kuli* audio | *kulo* telephone |  |
 
-**Longer words:** *kelavi* to upload, *kelivi* to transfer, *keluvi* to download, *kilavi* to install, *kilevi* to update, *kulevi* to record, *kulovi* to phone.
+**Longer words:** *kelavi* to upload, *kelivi* to transfer, *keluvi* to download, *kilavi* to install, *kilevi* to update, *kiluvi* to uninstall, *kolasi* web browser, browser, *kulesi* vinyl record, record album, *kulevi* to record, *kulovi* to phone.
 
 ## K-X: Screen and security
 
@@ -246,7 +246,7 @@ Knowledge and side.
 | **O** | *koxa* ransomware attack | *koxe* Trojan horse | *koxi* malware | *koxo* online scam | *koxu* spam |
 | **U** | *kuxa* data cloud |  | *kuxi* digital storage | *kuxo* hard drive | *kuxu* flash drive |
 
-**Longer words:** *kaxibi* interface designer, *kexavi* to drag, *kexivi* to click, *kixavi* to encrypt, *kixubi* hacker, *kixuvi* to hack into, *kuxivi* to store.
+**Longer words:** *kaxesu* browser tab, tab, *kaxibi* interface designer, *kexavi* to drag, *kexivi* to click, *kixavi* to encrypt, *kixubi* hacker, *kixuvi* to hack into, *kuxivi* to store.
 
 ## K-Y: Knowledge and science
 

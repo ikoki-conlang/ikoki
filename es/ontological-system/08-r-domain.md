@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -53,7 +53,7 @@ Vida y tiempo.
 | **I** | *prita* cigarra |  | *priti* índole | *prito* mosca |  |
 | **U** | *pruta* mamífero | *prute* ave | *pruti* vertebrado | *pruto* anfibio | *prutu* invertebrado |
 
-**Palabras más largas:** *prateri* polilla, *pratisi* colmena, *pretira* oso hormiguero, *pretivi* hormiguear.
+**Palabras más largas:** *prateri* polilla, *pratisi* colmena, *prativi* zumbar, *pretira* oso hormiguero, *pretivi* hormiguear.
 
 ## R-K: Los cinco sentidos
 
@@ -81,7 +81,7 @@ Vida y persona.
 | **O** | *proba* perfume | *probe* crema para la piel | *probi* cosmético | *probo* lápiz labial | *probu* esmalte de uñas |
 | **U** | *pruba* masaje | *prube* depilación | *prubi* tratamiento de belleza | *prubo* tatuaje |  |
 
-**Palabras más largas:** *prabobi* peluquero, peluquera, *prabovi* peinar, *prabuvi* maquillar, *prebedu* cerda (de cepillo), *prebevi* cepillar, *probubi* manicurista, *prubavi* masajear, *prubevi* depilar.
+**Palabras más largas:** *prabobi* peluquero, peluquera, *prabovi* peinar, *prabubi* maquillador, *prabuvi* maquillar, *prebedu* cerda (de cepillo), *prebevi* cepillar, *probubi* manicurista, *prubavi* masajear, *prubevi* depilar.
 
 ## R-M: Golosinas y vicios
 
@@ -164,7 +164,7 @@ Vida y comparación.
 | **O** | *profa* queso | *profe* mantequilla | *profi* lácteo | *profo* nata | *profu* yogur |
 | **U** | *prufa* tarta | *prufe* flan | *prufi* receta de cocina, receta | *prufo* mermelada | *prufu* almíbar |
 
-**Palabras más largas:** *praferi* bacalao, *prafora* laurel, *prafori* hierbas de cocina, *praforu* orégano, *prafosu* clavo de olor, *prefavi* asar a la parrilla, *prefisa* bistec, bife, *prefisu* albóndiga, *prifara* garbanzo, *prifari* soja, *prifaru* arveja, guisante, *prifisu* ñoquis, *prifori* codorniz, *prifosa* clara de huevo, *prifosi* omelette, tortilla de huevo, *prifosu* yema de huevo, yema, *profasi* lasaña, *profasu* queso crema, *proferi* aguacate, palta, *profosi* mayonesa, *prufuri* arce.
+**Palabras más largas:** *praferi* bacalao, *prafora* laurel, *prafori* hierbas de cocina, *praforu* orégano, *prafosu* clavo de olor, *prefavi* asar a la parrilla, *prefisa* bistec, bife, *prefisu* albóndiga, *prifara* garbanzo, *prifari* soja, *prifaru* arveja, guisante, *prifisu* ñoquis, *prifori* codorniz, *prifosa* clara de huevo, *prifosi* omelette, tortilla de huevo, *prifosu* yema de huevo, yema, *prifovi* poner huevos, empollar huevos, *profasi* lasaña, *profasu* queso crema, *proferi* aguacate, palta, *profosi* mayonesa, *prufuri* arce.
 
 ## R-H: Malestar
 
@@ -206,7 +206,7 @@ Vida y lugar.
 | **O** | *proda* caimán | *prode* serpiente, culebra | *prodi* reptil | *prodo* ratón | *produ* lombriz |
 | **U** | *pruda* ballena |  | *prudi* pez, pescado |  |  |
 
-**Palabras más largas:** *pradidi* nido, *pradutu* larva, *predavi* mugir, *predeta* yegua, *predetu* potro, *predeva* equitación, *predito* carnero, *preditu* cordero, *preduto* gallo, *predutu* pollito, *preduvi* cacarear, *pridevi* ladrar, *prididi* zoológico, *pridita* hembra, *pridito* macho, *priditu* cría, *pridivi* criar animales, *pridovi* maullar, *prudidi* acuario.
+**Palabras más largas:** *pradidi* nido, *pradutu* larva, *predavi* mugir, *predeta* yegua, *predetu* potro, *predeva* equitación, *predito* carnero, *preditu* cordero, *preduto* gallo, *predutu* pollito, *preduvi* cacarear, *pridevi* ladrar, *prididi* zoológico, *pridita* hembra, *pridito* macho, *priditu* cría, *pridivi* criar animales, *pridovi* maullar, *prodovi* roer, *prudidi* acuario.
 
 ## R-L: Plantas
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.050a_
+_Version 0.051a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -133,7 +133,7 @@ Place and form.
 | **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
 | **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
 
-**Longer words:** *dasasu* eaves, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasusi* broom, *dasusu* squeegee, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disiru* snail, *disisi* piece of furniture, *dosasa* mattress, *dosase* bed sheet, *dosasi* blanket, *dosasu* pillow, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony, *dusisa* gate, *dusisu* hinge, *dusosa* stained glass, *dusoso* skylight.
+**Longer words:** *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasusi* broom, *dasusu* squeegee, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disiru* snail, *disisi* piece of furniture, *dosasa* mattress, *dosase* bed sheet, *dosasi* blanket, *dosasu* pillow, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony, *dusisa* gate, *dusisu* hinge, *dusosa* stained glass, *dusoso* skylight.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -146,7 +146,7 @@ Place and speech.
 | **I** | *diha* barracks | *dihe* police station | *dihi* station |  | *dihu* cell |
 | **U** | *duha* bank | *duhe* notary's office |  |  | *duhu* counter |
 
-**Longer words:** *dehabi* minister, *dehisi* institute.
+**Longer words:** *dehabi* minister, *dehisi* institute, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine.
 
 ## D-N: Completeness
 
@@ -203,7 +203,7 @@ Place and depth.
 | **A** | *daya* earthquake | *daye* fire | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
 | **E** | *deya* rescue | *deye* aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
 
-**Longer words:** *deyavi* to rescue, *deyidi* emergency room.
+**Longer words:** *deyavi* to rescue, *deyidi* emergency room, *deyovi* to collide, to crash into.
 
 ## D-Z: Destiny of the soul
 

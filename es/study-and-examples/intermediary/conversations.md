@@ -326,3 +326,112 @@
 | Prefi gi ve promo. | La carne está jugosa. |
 | Uku kre vusu? | ¿Tienes un palillo de dientes? |
 | Pu prisu, ba mi pramosa po esisi. | De postre, quiero una dona con cobertura. |
+
+## En el gimnasio
+
+| ikoki | Español |
+|---|---|
+| Mi kro gubodi. | Quiero usar la cinta de correr. |
+| Agi pe igo. | Empieza despacio. |
+| Oko besevi be avu na tina? | ¿Cuántas flexiones haces por día? |
+| Duni. La ba glu bisovi. | Veinte. Y odio los abdominales. |
+| Ba efo mayi pa bisi. | Prefiero el yoga. |
+| Be emu bosisi. | Necesitas una rodillera. |
+
+## En el banco
+
+| ikoki | Español |
+|---|---|
+| Duhasi gi ki? | ¿Dónde está el cajero automático? |
+| Epe dusi. | Al lado de la puerta. |
+| Bam kepi pa naye hu gevovi. | Mi tarjeta de débito no funciona. |
+| Uku kre bem kepi pa kisi? | ¿Tienes la cédula de identidad? |
+| Ha. La ba mi nayehi. | Sí. También quiero el extracto bancario. |
+| Ada di gi. Kemu po uriha kehu la koxo. | Aquí está. Cuidado con las noticias falsas y las estafas. |
+
+## En la clase de lengua
+
+| ikoki | Español |
+|---|---|
+| Ada ine esesu. | Aquí falta una coma. |
+| La pi ita pa kohe? | ¿Y al final de la frase? |
+| Hakisi, alu di gi haki. | Un signo de interrogación, porque es una pregunta. |
+| Da kuho kre une osivo kuhu la uni oviso kuhu. | Esta palabra tiene tres vocales y dos consonantes. |
+| Oki ve uno kohesa. | Lee el primer párrafo. |
+
+## En la computadora
+
+| ikoki | Español |
+|---|---|
+| Hu aki bam kohu pa layi. | No recuerdo mi nombre de usuario. |
+| Avu suki pa seke. | Haz una captura de pantalla. |
+| Usa de kaxesu. | Cierra esa pestaña del navegador. |
+| Ba gle usiba kaxi. | Me gusta el modo oscuro. |
+| Vuka emu vukasu. | La impresora necesita un cartucho. |
+| Uku abo te avu kulo pa seki? | ¿Hacemos una videollamada? |
+
+## Una consulta médica
+
+| ikoki | Español |
+|---|---|
+| Kre erebo pa basa na tenu. | Tengo migraña todas las semanas. |
+| Uku bero kre karu pa bero? | ¿El remedio tiene algún efecto secundario? |
+| Ha, di ilo etibo. | Sí, da sueño. |
+| Bem buye pa baya gi anizu. | Tu colesterol está alto. |
+| Bam bala kre bore pa guxi. | Mi abuela tiene artritis. |
+| Bi emu bere pa buyi. | Ella necesita fisioterapia. |
+| Bam bolo eti to kre boro pa boku. | Mi hijo ya tuvo varicela. |
+
+## En la clase de música
+
+| ikoki | Español |
+|---|---|
+| Gone gi pe gofi. | La guitarra está desafinada. |
+| Te gihivi di. | La voy a afinar. |
+| Uku kre gonesu? | ¿Tienes una púa de guitarra? |
+| Gedehi kre ufu uno vela. | El berimbau tiene una sola cuerda. |
+| Bam balo irko utifa kulesi. | Mi abuelo guarda un disco de vinilo antiguo. |
+| Bu behi gere pa deba. | Todos cantan el himno nacional. |
+
+## En el campeonato
+
+| ikoki | Español |
+|---|---|
+| Lohedi gi alisu. | Las gradas están llenas. |
+| Ka gi gobabi? | ¿Quién es el goleador? |
+| Gimu noki duno. | El jugador número diez. |
+| Uku be gle gute? | ¿Te gusta el hockey? |
+| Ba fe gle guto la guso. | Me gustan más el billar y los dardos. |
+| Bi to eda epo sisi pa ita! | ¡Ella cruzó la línea de meta! |
+
+## Una noticia triste
+
+| ikoki | Español |
+|---|---|
+| Hexabi to odi. | El secuestrador huyó. |
+| La hexabu? | ¿Y el rehén? |
+| Bi gi olivo la abiru. | Está libre y sano. |
+| Vapi hoxivi lalo. | La policía sospecha del vecino. |
+| Bi to aixo, la to vinivi humosi. | Obedeció y se puso las esposas. |
+
+## El perro mimado
+
+| ikoki | Español |
+|---|---|
+| Bem pride gi ve lumovi! | ¡Tu perro está mimado! |
+| Ba ake. Ba lumovi bi so ne. | Lo sé. Lo mimo demasiado. |
+| Uku bi aixo? | ¿Obedece? |
+| Hu. Bi kla oxia. | No. Siempre desobedece. |
+| Uzita, bi to prodovi bam vubi. | Ayer royó mi zapato. |
+| Bi basovi nas pi davo. | Olfatea todo en la calle. |
+
+## Compras por internet
+
+| ikoki | Español |
+|---|---|
+| Uku napi pa xivi gi pe name? | ¿El flete es gratis? |
+| Hu, lo neme kre aihihi. | No, pero el producto tiene garantía. |
+| Uku apli tra Bitikoini? | ¿Aceptas bitcóin? |
+| Ufu kepi lu kopi pa napi. | Solo tarjeta o boleta de pago. |
+| Vali to adi tizi. | El paquete llegó hoy. |
+| Bri kano pa sisi pi kasu pa nemi. | Mira el código de barras en la factura de venta. |

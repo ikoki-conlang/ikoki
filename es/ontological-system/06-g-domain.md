@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -56,7 +56,7 @@ Ritmo y materia.
 | **O** | *gopa* rugby | *gope* balonmano | *gopi* voleibol |  |  |
 | **U** | *gupa* expulsión del juego | *gupe* penal, penalti | *gupi* árbitro | *gupo* tiro de esquina | *gupu* saque de banda |
 
-**Palabras más largas:** *gapivi* anotar puntos, *gapova* empatar, *gipobi* ciclista, *gupisi* silbato, *gupive* pitar.
+**Palabras más largas:** *gapivi* anotar puntos, *gapova* empatar, *gipadi* ring, cuadrilátero, *gipobi* ciclista, *gupisi* silbato, *gupive* pitar.
 
 ## G-T: Formas de música
 
@@ -68,6 +68,7 @@ Ritmo y tiempo.
 | **E** | *geta* polifonía | *gete* contrapunto | *geti* textura musical | *geto* homofonía | *getu* monofonía |
 | **I** | *gita* música moderna | *gite* romanticismo | *giti* estilo de época | *gito* clasicismo | *gitu* barroco |
 | **O** | *gota* estudio musical | *gote* balada | *goti* miniatura musical | *goto* nocturno musical | *gotu* berceuse |
+| **U** | *guta* béisbol | *gute* hockey | *guti* palo de juego, bate de béisbol | *guto* billar |  |
 
 ## G-K: Llevar a cabo un plan
 
@@ -94,7 +95,7 @@ Ritmo y persona.
 | **O** | *goba* gol | *gobe* patada, tiro | *gobi* jugada | *gobo* pase | *gobu* falta (en el juego) |
 | **U** | *guba* carrera | *gube* musculación | *gubi* ejercicio | *gubo* caminata | *gubu* estiramiento |
 
-**Palabras más largas:** *gabidi* vestuario, vestidor, *gabovi* entrenar, *gabuvi* calentar antes del juego, *gebiba* titular, *gebova* hinchada, *gebovi* alentar, *gibadu* aro de baloncesto, *gobadi* arco, portería, *gubava* maratón, *gubivi* ejercitarse, *gubuvi* estirar el cuerpo.
+**Palabras más largas:** *gabidi* vestuario, vestidor, *gabovi* entrenar, *gabuvi* calentar antes del juego, *gebiba* titular, *gebova* hinchada, *gebovi* alentar, *gibadu* aro de baloncesto, *gobabi* goleador, *gobadi* arco, portería, *gubava* maratón, *gubivi* ejercitarse, *gubodi* cinta de correr, *gubuvi* estirar el cuerpo.
 
 ## G-M: Fiesta, juegos y paseos
 
@@ -122,7 +123,7 @@ Ritmo y ritmo.
 | **O** | *goga* órgano de tubos | *goge* piano | *gogi* instrumento de teclado | *gogo* acordeón | *gogu* clavecín |
 | **U** | *guga* violín | *guge* viola | *gugi* instrumento de cuerdas | *gugo* violonchelo | *gugu* contrabajo |
 
-**Palabras más largas:** *gagosa* saxofón, *gogebi* pianista, *gogedu* tecla, *gugabi* violinista.
+**Palabras más largas:** *gagosa* saxofón, *gigisu* sonajero, maraca, *gogebi* pianista, *gogedu* tecla, *gugabi* violinista.
 
 ## G-V: Proceso
 
@@ -150,7 +151,7 @@ Ritmo y vida.
 | **O** | *gora* batería (de música) | *gore* teclado (de música) | *gori* instrumento musical, instrumento | *goro* pandereta | *goru* armónica |
 | **U** | *gura* videojuego | *gure* tablero | *guri* baraja | *guro* rompecabezas | *guru* dado |
 
-**Palabras más largas:** *gerevu* tararear, *gerihi* partitura, *gerivi* tocar, *gimosi* carta (de baraja).
+**Palabras más largas:** *gerevu* tararear, *gerihi* partitura, *gerivi* tocar, *gimosi* carta (de baraja), *gurivi* barajar.
 
 ## G-S: Estilo y moda
 
@@ -161,6 +162,7 @@ Ritmo y forma.
 | **E** | *gesa* lujo | *gese* elegancia | *gesi* estilo |  | *gesu* descuido (al hacer algo) |
 | **I** | *gisa* novedad | *gise* tendencia | *gisi* moda | *giso* costumbre | *gisu* desuso |
 | **O** | *gosa* clásico | *gose* tradicional |  |  |  |
+| **U** | *gusa* bolos, boliche |  | *gusi* tiro al blanco | *guso* dardos |  |
 
 ## G-F: Ritmo, melodía y escala
 
@@ -200,7 +202,7 @@ Ritmo y cantidad.
 | **O** | *gona* arpa | *gone* guitarra acústica | *goni* instrumento de cuerda pulsada | *gono* guitarra | *gonu* cavaquinho |
 | **U** | *guna* espectáculo | *gune* concierto | *guni* show | *guno* ensayo (de una obra) | *gunu* improvisación |
 
-**Palabras más largas:** *ganusi* abono, fertilizante, *ganuva* arar, *ganuvi* abonar la tierra, *gonihi* digitación, *gonosi* guitarra eléctrica, *gonusi* mandolina, *gunovi* ensayar, *gunuvi* improvisar música.
+**Palabras más largas:** *ganusi* abono, fertilizante, *ganuva* arar, *ganuvi* abonar la tierra, *gonesa* banyo (el instrumento), *gonesu* púa de guitarra, *gonihi* digitación, *gonosi* guitarra eléctrica, *gonusi* mandolina, *gunovi* ensayar, *gunuvi* improvisar música.
 
 ## G-D: Deportes y jugadas
 
@@ -213,7 +215,7 @@ Ritmo y lugar.
 | **I** | *gida* cabezazo | *gide* lanzamiento |  | *gido* regate, gambeta | *gidu* barrida (en fútbol) |
 | **O** | *goda* final del campeonato | *gode* semifinal | *godi* ronda | *godo* cuartos de final | *godu* eliminatoria |
 
-**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gidavi* cabecear, *gidovi* regatear, gambetear.
+**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gedehi* berimbau, *gidavi* cabecear, *gidovi* regatear, gambetear.
 
 ## G-L: Partida de ajedrez
 

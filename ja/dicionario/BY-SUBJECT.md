@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,214語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,413語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -156,6 +156,8 @@
 | aili | 雇う、契約する |
 | ilia | 解雇する、解雇 |
 | aisesi | フィルター |
+| aixo | 従う |
+| oxia | 逆らう、背く |
 
 ## 動作と関係：動作
 
@@ -578,6 +580,7 @@
 | boye | 泣く |
 | boyo | 汗をかく |
 | piluvi | はねかける |
+| isusu | あふれる |
 
 ## 言う動作
 
@@ -785,6 +788,10 @@
 | dirarivi | 遠ぼえする |
 | predavi | モーと鳴く |
 | preduvi | コッコッと鳴く |
+| prifovi | 卵を産む、卵を温める |
+| basovi | くんくんかぐ |
+| prativi | ぶんぶん鳴る |
+| prodovi | かじる |
 
 ## 人工知能
 
@@ -895,6 +902,7 @@
 | guri | トランプ |
 | guro | パズル |
 | guru | さいころ |
+| gurivi | カードを切る、シャッフルする |
 
 ## 体液
 
@@ -981,6 +989,7 @@
 | basidu | 瞳孔 |
 | bifidi | 背骨 |
 | besodi | 手のひら |
+| bado pa akimu | 親知らず |
 
 ## 体の毛
 
@@ -1050,6 +1059,7 @@
 | olupe | ほんのわずかな仲間意識 |
 | liro | 恋愛 |
 | lilabi | 花嫁、花婿 |
+| lirovi | 口説く |
 
 ## 骨と筋肉
 
@@ -1339,6 +1349,7 @@
 | tudo | 霜 |
 | tudu | 冬 |
 | tudeva | なだれ |
+| adita pa daba | 地球温暖化 |
 
 ## 衣服
 
@@ -1457,6 +1468,12 @@
 | nemasi | レジスター |
 | nevovi | 値切る |
 | namevi | 後援する |
+| kasu pa nemi | 領収証 |
+| aihibi | 保証人 |
+| aihihi | 保証 |
+| fiku pe name | 試供品 |
+| kano pa sisi | バーコード |
+| kusu pa nevi | 値札 |
 
 ## コミュニケーション
 
@@ -1536,6 +1553,7 @@
 | fape | 知っている（人・場所を） |
 | ve pote | さびた |
 | ve panu | ほこりっぽい |
+| ve seli | 混ざった、ハイブリッドの |
 
 ## 建設
 
@@ -1700,6 +1718,14 @@
 | hoxovi | 目撃する、証人になる |
 | haxebi | 殺人犯 |
 | voribi | 戦う人、闘士 |
+| humosi | 手錠 |
+| hexabi | 誘拐犯 |
+| hexabu | 人質 |
+| hexavi | 誘拐する |
+| hurivi | ゆする、脅迫する |
+| sepuvi | 毒を盛る |
+| hoxivi | 疑いをかける |
+| mizuvi | 拷問する |
 
 ## 文化
 
@@ -1794,6 +1820,11 @@
 | tunusi | ストップウォッチ |
 | vetasa | スポットライト |
 | hikisa | メガホン |
+| vukasu | インクカートリッジ |
+| kinisi | スキャナー |
+| sekesa | プロジェクター |
+| vukusu | ワイヤレスイヤホン |
+| vuka pa visi | 3Dプリンター |
 
 ## デジタルの世界
 
@@ -1823,6 +1854,24 @@
 | kelavi | アップロードする |
 | keluvi | ダウンロードする |
 | kenivi | 添付する |
+| kano pa sesu | QRコード |
+| irtasi pa viki | 電子ごみ |
+| sekesu | ピクセル |
+| kolasi | ブラウザ |
+| kaxesu | タブ |
+| kiluvi | アンインストールする |
+| gu divuvi | ブロックを解除する |
+| suki pa seke | スクリーンショット |
+| kusu pa kola | ハッシュタグ |
+| seke pa ufri | タッチパネル |
+| kohu pa layi | ユーザー名 |
+| asi pi layi | ログインする |
+| isa pa layi | ログアウトする |
+| kulo pa seki | ビデオ通話 |
+| geri pa kulo | 着信音 |
+| kohi pa hiki | 留守番電話、ボイスメッセージ |
+| usiba kaxi | ダークモード |
+| kili pa vada | 機内モード |
 
 ## 災害
 
@@ -1840,6 +1889,7 @@
 | dayo | 洪水 |
 | dayu | 土砂崩れ |
 | deyidi | 救急外来 |
+| deyo pa voda | 難破 |
 
 ## 病気
 
@@ -1873,6 +1923,18 @@
 | proravi | 骨を折る |
 | bivuhi | ぜんそく |
 | badodu | 虫歯 |
+| bore pa guxi | 関節炎 |
+| bore pa bida | 胃炎 |
+| bore pa bide | 肝炎 |
+| bore pa beda | 結核 |
+| bore pa basi | 結膜炎 |
+| boro pa boku | 水ぼうそう |
+| boro pa prihi | はしか |
+| boro pa bafo | おたふくかぜ |
+| boro pa pratu | デング熱 |
+| boro pa yelu | マラリア |
+| erebo pa basa | 片頭痛 |
+| beyesa | 静脈瘤 |
 
 ## 位置の移動
 
@@ -1935,6 +1997,9 @@
 | kosabi | 翻訳者、通訳 |
 | kasosi | 切手 |
 | kohisi | 封筒 |
+| kape pa bira | 出生証明書 |
+| kepi pa kisi | 身分証明書 |
+| kape pa beri | 診断書 |
 
 ## 火の通り具合
 
@@ -2502,6 +2567,10 @@
 | kodo | 初心者 |
 | kodu | 素人 |
 | kadavi | 哲学する |
+| kiyi pa kane | ロボット工学 |
+| kiyi pa tono | 考古学 |
+| kiyi pa mabe | 社会学 |
+| kiyi pa dari | 天文学 |
 
 ## 金融
 
@@ -2528,6 +2597,10 @@
 | nivu | 無効、空っぽ |
 | navevi | 資金を出す、融資する |
 | nevivi | 代金を請求する |
+| tra Bitikoini | ビットコイン |
+| duhasi | ATM（現金自動預け払い機） |
+| nayehi | 取引明細書 |
+| duhahi | 預け入れ |
 
 ## 火
 
@@ -2921,6 +2994,8 @@
 | sese | ひし形 |
 | sisasi | 定規 |
 | xazidi | スロープ、傾斜路 |
+| sosisi | 分度器 |
+| visi pa opesi | コンパス（製図の） |
 
 ## 政府
 
@@ -2956,6 +3031,7 @@
 | mebuvi | 代表する |
 | mabovi | 選出する |
 | mubodu | 投票箱 |
+| vabevi | 王冠を授ける |
 
 ## 文法
 
@@ -2966,6 +3042,15 @@
 | hosi | 文法 |
 | hoso | 形容詞 |
 | hosu | 名詞 |
+| esesu | コンマ、読点 |
+| esesi | セミコロン |
+| esesa | 終止符、句点 |
+| ekosi | 引用符、かぎかっこ |
+| hakisi | 疑問符 |
+| hikasi | 感嘆符 |
+| osivo kuhu | 母音 |
+| oviso kuhu | 子音 |
+| kohesa | 段落 |
 
 ## 人の集まり
 
@@ -3304,6 +3389,8 @@
 | pe oke | 耳の聞こえない |
 | pe eko | 口のきけない |
 | pe bri | 目の見えない |
+| ve bike | 近視の |
+| ve biku | 色覚異常の |
 
 ## 湿り気
 
@@ -3396,6 +3483,8 @@
 | sako | 撮影する |
 | sakihi | ドキュメンタリー |
 | sakibi | 映画監督 |
+| sakisu | 予告編 |
+| sakubu | エキストラ |
 
 ## 田舎で
 
@@ -3580,6 +3669,10 @@
 | goru | ハーモニカ |
 | gono | ギター |
 | gagosa | サックス |
+| gigisu | がらがら、マラカス |
+| gonesa | バンジョー |
+| gonesu | ギターのピック |
+| gedehi | ビリンバウ |
 
 ## 画面と安全
 
@@ -3812,6 +3905,8 @@
 | holivi | 賠償する、補償する |
 | heluvi | 差し押さえる |
 | hilovi | 財産を分ける |
+| bime pa biti | 人権 |
+| bime pa mubu | 市民権 |
 
 ## 余暇
 
@@ -3851,6 +3946,7 @@
 | opeda | メリーゴーラウンド |
 | xuve pa gami | 観覧車 |
 | kepudi | 切符売り場 |
+| gemi pa bosu | バレエ |
 
 ## 生命
 
@@ -3914,6 +4010,8 @@
 | besovi | 握手する、握手 |
 | kurovi | からかう、いたずらする |
 | ehevi | あざける、ばかにする |
+| vimo pa omixo | ボランティア活動 |
+| lumovi | 甘やかす |
 
 ## 生き物の世界
 
@@ -4166,6 +4264,12 @@
 | praxovi | 傷を縫う |
 | prexidi | 診察室、医院 |
 | vepivi | 看護する、看護 |
+| bado pa pema | 入れ歯 |
+| pasi pa bado | 歯の矯正器具 |
+| bisisi | 人工装具 |
+| bere pa buyi | 理学療法 |
+| bere pa vanisi | はり治療 |
+| praxu pa aliyu | 湿布 |
 
 ## 医学
 
@@ -4191,6 +4295,13 @@
 | buko | ストレス |
 | bekivi | 診断する |
 | bekovi | 処方する |
+| baku | 隔離期間 |
+| buye pa baya | コレステロール |
+| bike | 近視 |
+| biku | 色覚異常 |
+| karu pa bero | 副作用 |
+| bayati | 月経、生理 |
+| ita pa bayati | 閉経 |
 
 ## 集まり
 
@@ -4271,6 +4382,7 @@
 | vogu | 軍曹 |
 | vagasa | ミサイル |
 | vagosu | 引き金 |
+| otixovi | 征服する |
 
 ## 思考
 
@@ -4308,6 +4420,7 @@
 | etebo | 強い眠気 |
 | etobo | 少しの眠気 |
 | etubo | ほんのわずかな眠気 |
+| ulila komu | 悪夢 |
 
 ## 天体の動き
 
@@ -6375,6 +6488,7 @@
 | kupe | 図解 |
 | kupi | グラフ |
 | kapuvi | 申請する |
+| kupo pa daba | 世界地図 |
 
 ## 小辞：動作
 
@@ -6594,6 +6708,11 @@
 | nopu | 施し |
 | nopavi | 定年退職する |
 | nopabi | 年金生活者、退職者 |
+| napi pa tene | 月謝 |
+| kopi pa napi | 払込票 |
+| napi pa xivi | 送料 |
+| kepi pa naye | デビットカード |
+| napihi | 小切手 |
 
 ## 刑罰と期限
 
@@ -6651,6 +6770,7 @@
 | bitu | 人々 |
 | butadi | ゆりかご、ベビーベッド |
 | botu | 幼児 |
+| emobi | 物乞い |
 
 ## 法廷の人
 
@@ -6771,6 +6891,13 @@
 | veli pa bado | デンタルフロス |
 | prubavi | マッサージする |
 | vide pa buta | ベビーカー |
+| bayasi | 生理用ナプキン |
+| vebi pa liri | コンドーム |
+| bayosi | デオドラント |
+| probe pa dare | 日焼け止め |
+| usosi pa besusi | 爪切り |
+| bohesi | ピンセット |
+| viki pa baxu | 電気かみそり |
 
 ## 哲学
 
@@ -6831,6 +6958,8 @@
 | suto | 電気抵抗 |
 | sutu | 絶縁体 |
 | satavi | 加速させる |
+| sigi pa dare | 太陽エネルギー |
+| sigi pa tali | 風力 |
 
 ## かけらと山
 
@@ -6871,6 +7000,7 @@
 | dilihi | 座標 |
 | xeye | 対角の、斜め |
 | doliri | かに |
+| one daba | 半球 |
 
 ## 植物
 
@@ -6954,6 +7084,7 @@
 | meluvi | 植民地にする |
 | malubi | 独裁者 |
 | mulibi | 活動家、抗議する人 |
+| muli pa davo | デモ行進 |
 
 ## 分量
 
@@ -6962,6 +7093,8 @@
 | nuke | 一人前、分量 |
 | nuko | 一切れ |
 | nuku | ひとつまみ |
+| vuse pa prusu | 小さじ、ティースプーン |
+| vuse pa prosi | 大さじ、スープスプーン |
 
 ## ポジションとリスク
 
@@ -7093,6 +7226,9 @@
 | guvuvi | 誤作動する、失敗する（機械が） |
 | guvi | 目標 |
 | tivovi | 詰まらせる |
+| potevi | さびる |
+| ga ubiba | 気が狂う |
+| puzevi | 蒸発する |
 
 ## 職業
 
@@ -7144,6 +7280,8 @@
 | evibi | ライフガード |
 | kubabi | コメディアン |
 | kurobi | 手品師 |
+| prabubi | メイク係 |
+| birabi | 助産師 |
 
 ## プログラミング
 
@@ -7237,6 +7375,8 @@
 | kigivi | 語る、記述する |
 | kigibi | 語り手、ナレーター |
 | kahibi | 詩人 |
+| uriha kehu | 偽ニュース |
+| laho pa kehu | 記者会見 |
 
 ## 質
 
@@ -7288,6 +7428,7 @@
 | huzi | 数学の証明 |
 | huzu | 予想（数学） |
 | kiruvi | 仮定する |
+| uvima kore | 板ばさみ、ジレンマ |
 
 ## 人間関係
 
@@ -7383,6 +7524,7 @@
 |---|---|
 | lire | 妊娠 |
 | liri | 性行為 |
+| lirevi | 妊娠する |
 
 ## 道路と工場
 
@@ -7408,6 +7550,7 @@
 | opedi | 環状交差点 |
 | dubodi | 交差点 |
 | ugesu | 減速帯 |
+| depa pa sopo | 原子力発電所 |
 
 ## 規則と管理
 
@@ -7574,6 +7717,7 @@
 | dakihivi | 入学手続きをする、登録する |
 | dakiba | 先輩 |
 | dakibu | 後輩 |
+| legevi | 卒業する |
 
 ## 科学
 
@@ -7874,6 +8018,10 @@
 | gerevu | 鼻歌を歌う |
 | gogebi | ピアニスト |
 | vezahi | サイレン |
+| ve gofi | 音の合った |
+| pe gofi | 音の外れた |
+| kulesi | レコード（音楽の） |
+| gere pa deba | 国歌 |
 
 ## 音と反応
 
@@ -7982,6 +8130,16 @@
 | gabidi | 更衣室 |
 | gubava | マラソン |
 | gebiba | 先発選手 |
+| guta | 野球 |
+| gute | ホッケー |
+| guti | バット（球技の） |
+| guto | ビリヤード |
+| gusa | ボウリング |
+| gusi | 射的 |
+| guso | ダーツ |
+| baxisi | バドミントンの羽根 |
+| gobabi | 得点王 |
+| gebe pa uno | パーソナルトレーナー |
 
 ## スポーツ（種目と用語）
 
@@ -8002,6 +8160,19 @@
 | irfesi | スケート靴、ローラースケート |
 | irfesivi | スケートをする |
 | gadevi | スキーをする |
+| verovi | フェンシングをする、フェンシング |
+| bazevi | 曲芸をする、曲芸 |
+| gubi pa baze | 体操競技 |
+| ize pa nosi | 重量挙げ |
+| veravi | 弓を射る、アーチェリー |
+| afisusi pa gadu | サーフボード |
+| irfesivi pi pali | アイススケート |
+| guba pa aifu | リレー |
+| gubodi | ランニングマシン |
+| besevi | 腕立て伏せをする、腕立て伏せ |
+| bisovi | 腹筋をする、腹筋運動 |
+| mayi pa bisi | ヨガ |
+| bosisi | ひざ当て |
 
 ## スポーツの場所
 
@@ -8012,6 +8183,9 @@
 | dagi | コート（競技の） |
 | dago | ジム |
 | dagu | プール |
+| lohedi | 観客席 |
+| sisi pa ita | ゴールライン |
+| gipadi | ボクシングのリング |
 
 ## 舞台とスタイル
 
@@ -8263,6 +8437,12 @@
 | ve miva | いばった |
 | behubi | 気難しい人 |
 | ve tesi | 時間を守る |
+| ve lezisu | 迷信深い |
+| ve lumovi | 甘やかされた |
+| babobi | 偽善者 |
+| ve keyu | 無知な |
+| ve ave | 用心深い |
+| ve ego | 粘り強い |
 
 ## 速さと表情（音楽）
 
@@ -8360,6 +8540,10 @@
 | lezoda | 修道院、寺 |
 | lezoti | ミサ |
 | lazihi | 神話の体系 |
+| lezisu | 迷信 |
+| olixovi | 祝福する |
+| oxilovi | 呪う |
+| legavi | 洗礼をほどこす |
 
 ## 自分
 
@@ -8498,6 +8682,7 @@
 | gibi pa padusi | ビー玉 |
 | irfesa | すべり台 |
 | evesu | シーソー |
+| bovedi | トランポリン |
 
 ## 旅行
 
@@ -8544,6 +8729,8 @@
 | bezodi | 滑走路 |
 | volavi | 荷造りする |
 | usi vola | 荷ほどきする |
+| deyovi | 衝突する |
+| xuvovi | スリップする |
 
 ## お菓子と嗜好品
 
@@ -8688,6 +8875,14 @@
 | savu | コラージュ |
 | prebe pa save | 絵筆 |
 | seke pa save | カンバス |
+| savedi | イーゼル |
+| bafisi pa ibi | 自画像 |
+| soki pa ohihi | 風刺画 |
+| savi pa pavu | モザイク |
+| dasihi | 壁の落書き |
+| save pa pili | 水彩画 |
+| pevo pa peli | 油絵の具 |
+| kopi pa onevi | 折り紙 |
 
 ## 声と音符
 
@@ -8786,6 +8981,7 @@
 | foha | 直接 |
 | fohe | 本人が、直接会って |
 | fohu | 間接的に |
+| avixuhi | 皮肉、嫌味 |
 
 ## 天気
 
@@ -9045,6 +9241,9 @@
 | sokivu | 落書きする、落書き |
 | sisivi | 下線を引く |
 | visusu | 画びょう |
+| ikosu pa peva | クレヨン |
+| ikose pa prike | 色鉛筆 |
+| ikosi pa zara | 蛍光ペン |
 
 ## そうさせる動作
 

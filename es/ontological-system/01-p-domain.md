@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,6 +62,9 @@ Materia y tiempo.
 |---|---|---|---|---|---|
 | **I** |  |  | *piti* negociación |  |  |
 | **O** | *pota* fósil | *pote* óxido, herrumbre | *poti* residuo | *poto* ceniza | *potu* hollín |
+
+**Palabras más largas:** *potevi* oxidarse.
+
 
 ## P-B: Madera y fibra
 
@@ -186,7 +189,7 @@ Materia y altura.
 |---|---|---|---|---|---|
 | **U** | *puza* humo | *puze* vapor | *puzi* aire |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puzasi* whisky, *puziva* jadear, *puzusi* aspiradora.
+**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puzasi* whisky, *puzevi* evaporarse, *puziva* jadear, *puzusi* aspiradora.
 
 ## Contrarios con P
 

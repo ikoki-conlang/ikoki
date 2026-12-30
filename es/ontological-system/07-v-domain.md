@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Hacer y conocimiento.
 | **O** | *voka* antena | *voke* radio (el aparato) | *voki* televisión | *voko* cámara (de fotos) | *voku* micrófono |
 | **U** | *vuka* impresora | *vuke* monitor | *vuki* periférico | *vuko* altavoz, parlante | *vuku* audífonos |
 
-**Palabras más largas:** *vakusi* batido, licuado, *vikari* anguila, *vikasu* fusible, *vikesi* cargador, *vikobi* electricista, *vukavi* imprimir.
+**Palabras más largas:** *vakusi* batido, licuado, *vikari* anguila, *vikasu* fusible, *vikesi* cargador, *vikobi* electricista, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
 
 ## V-B: Prendas
 
@@ -88,7 +88,7 @@ Hacer y persona.
 | **O** | *voba* vestido | *vobe* falda | *vobi* pantalón | *vobo* pantalón corto, short | *vobu* ropa interior |
 | **U** | *vuba* bota | *vube* zapatilla deportiva, tenis (calzado) | *vubi* zapato | *vubo* sandalia | *vubu* media, calcetín |
 
-**Palabras más largas:** *vibidi* ropero, *vibidu* probador, *vubibi* zapatero, *vubivi* calzar.
+**Palabras más largas:** *vabevi* coronar, *vibidi* ropero, *vibidu* probador, *vubibi* zapatero, *vubivi* calzar.
 
 ## V-M: Trabajo
 
@@ -143,7 +143,7 @@ Hacer y vida.
 | **O** | *vora* batalla | *vore* ataque | *vori* lucha | *voro* repliegue, retirada | *voru* fuga |
 | **U** | *vura* destrucción | *vure* daño | *vuri* riesgo | *vuro* susto | *vuru* alarma |
 
-**Palabras más largas:** *varusa* manguera, *varuvi* regar, *voribi* luchador, *vurovi* asustar, *vuruvi* alertar.
+**Palabras más largas:** *varusa* manguera, *varuvi* regar, *veravi* tirar con arco, tiro con arco, *verovi* esgrimir, esgrima, *voribi* luchador, *vurovi* asustar, *vuruvi* alertar.
 
 ## V-S: Utensilios
 

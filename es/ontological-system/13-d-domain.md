@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.050a_
+_Versión 0.051a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -133,7 +133,7 @@ Lugar y forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* silla | *dosu* banqueta |
 | **U** | *dusa* pasillo | *duse* escalera | *dusi* puerta | *duso* ventana | *dusu* escalón |
 
-**Palabras más largas:** *dasasu* alero, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasusi* escoba, *dasusu* secador de piso, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disiri* gorrión, *disiru* caracol, *disisi* mueble, mobiliario, *dosasa* colchón, *dosase* sábana, *dosasi* manta, cobija, *dosasu* almohada, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón, *dusisa* portón, *dusisu* bisagra, *dusosa* vitral, *dusoso* claraboya.
+**Palabras más largas:** *dasasu* alero, *dasihi* grafiti, *dasiru* lagartija de pared, gecko, *dasudi* entablado, piso de madera, *dasuru* topo, *dasuse* alfombra, *dasusi* escoba, *dasusu* secador de piso, *dasuvi* barrer, *disasa* rascacielos, *disibi* mayordomo, *disiri* gorrión, *disiru* caracol, *disisi* mueble, mobiliario, *dosasa* colchón, *dosase* sábana, *dosasi* manta, cobija, *dosasu* almohada, *dosesu* sillón, *dosisi* servilleta, *dososa* trono, *dososu* silla de montar, *dusedi* andamio, *dusesa* escalinata, *duseso* escalera de caracol, *duside* umbral de la puerta, *dusidi* galería, *dusidu* balcón, *dusisa* portón, *dusisu* bisagra, *dusosa* vitral, *dusoso* claraboya.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 
@@ -146,7 +146,7 @@ Lugar y habla.
 | **I** | *diha* cuartel | *dihe* comisaría | *dihi* puesto |  | *dihu* celda |
 | **U** | *duha* banco (de dinero) | *duhe* notaría |  |  | *duhu* ventanilla |
 
-**Palabras más largas:** *dehabi* ministro, ministra, *dehisi* instituto.
+**Palabras más largas:** *dehabi* ministro, ministra, *dehisi* instituto, *duhahi* depósito bancario, *duhasi* cajero automático.
 
 ## D-N: Completitud
 
@@ -203,7 +203,7 @@ Lugar y profundidad.
 | **A** | *daya* terremoto | *daye* incendio | *dayi* desastre natural | *dayo* inundación | *dayu* deslizamiento de tierra |
 | **E** | *deya* rescate | *deye* socorro | *deyi* emergencia | *deyo* accidente | *deyu* desastre |
 
-**Palabras más largas:** *deyavi* rescatar, *deyidi* sala de urgencias.
+**Palabras más largas:** *deyavi* rescatar, *deyidi* sala de urgencias, *deyovi* chocar, colisionar.
 
 ## D-Z: Destino del alma
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma e matéria.
 | **O** | *sopa* fusão nuclear | *sope* fissão nuclear | *sopi* reação química | *sopo* oxidação | *sopu* corrosão |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sapesi* ozônio, *sepuri* escorpião, *sepusi* agrotóxico, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
+**Palavras maiores:** *sapesi* ozônio, *sepuri* escorpião, *sepusi* agrotóxico, *sepuvi* envenenar, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 
@@ -74,7 +74,7 @@ Forma e conhecimento.
 | **O** |  |  | *soki* desenho | *soko* desenhar | *soku* desenhista |
 | **U** |  |  | *suki* foto | *suko* fotografar | *suku* fotógrafo |
 
-**Palavras maiores:** *sakibi* cineasta, *sakihi* documentário, *sokivu* rabiscar, rabisco, *sukisi* porta-retrato.
+**Palavras maiores:** *sakibi* cineasta, *sakihi* documentário, *sakisu* trailer de filme, trailer, *sakubu* figurante, *sekesa* projetor, *sekesu* pixel, *sokivu* rabiscar, rabisco, *sukisi* porta-retrato.
 
 ## S-B: Física
 
@@ -122,6 +122,9 @@ Forma e fazer.
 | **I** | *siva* cosplay | *sive* fanart | *sivi* criação de fã | *sivo* fanfic | *sivu* meme |
 | **O** | *sova* esculpir | *sove* pintar | *sovi* fazer arte, praticar arte | *sovo* fazer gravura, gravar em madeira ou metal | *sovu* fazer colagem |
 
+**Palavras maiores:** *savedi* cavalete de pintura, cavalete.
+
+
 ## S-S: Geometria
 
 Forma e forma.
@@ -134,7 +137,7 @@ Forma e forma.
 | **O** |  |  | *sosi* ângulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
 
-**Palavras maiores:** *sisasi* régua, *sisiva* vetor, *sisivi* sublinhar.
+**Palavras maiores:** *sisasi* régua, *sisiva* vetor, *sisivi* sublinhar, *sosisi* transferidor.
 
 ## S-F: Cores
 

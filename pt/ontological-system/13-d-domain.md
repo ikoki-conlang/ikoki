@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.050a_
+_Versão 0.051a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -133,7 +133,7 @@ Lugar e forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* cadeira | *dosu* banqueta |
 | **U** | *dusa* corredor | *duse* escada | *dusi* porta | *duso* janela | *dusu* degrau |
 
-**Palavras maiores:** *dasasu* beiral, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasusi* vassoura, *dasusu* rodo, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disiri* pardal, *disiru* caracol, caramujo, *disisi* móvel, mobília, *dosasa* colchão, *dosase* lençol, *dosasi* manta, cobertor, *dosasu* travesseiro, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada, *dusisa* portão, *dusisu* dobradiça, *dusosa* vitral, *dusoso* claraboia.
+**Palavras maiores:** *dasasu* beiral, *dasihi* grafite, pichação, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasusi* vassoura, *dasusu* rodo, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disiri* pardal, *disiru* caracol, caramujo, *disisi* móvel, mobília, *dosasa* colchão, *dosase* lençol, *dosasi* manta, cobertor, *dosasu* travesseiro, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada, *dusisa* portão, *dusisu* dobradiça, *dusosa* vitral, *dusoso* claraboia.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -146,7 +146,7 @@ Lugar e fala.
 | **I** | *diha* quartel | *dihe* delegacia | *dihi* posto |  | *dihu* cela |
 | **U** | *duha* banco, de dinheiro | *duhe* cartório |  |  | *duhu* guichê |
 
-**Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto.
+**Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto, *duhahi* depósito bancário, *duhasi* caixa eletrônico.
 
 ## D-N: Completude
 
@@ -203,7 +203,7 @@ Lugar e profundidade.
 | **A** | *daya* terremoto | *daye* incêndio | *dayi* desastre natural | *dayo* enchente | *dayu* deslizamento |
 | **E** | *deya* resgate | *deye* socorro | *deyi* emergência | *deyo* acidente | *deyu* desastre |
 
-**Palavras maiores:** *deyavi* resgatar, *deyidi* pronto-socorro.
+**Palavras maiores:** *deyavi* resgatar, *deyidi* pronto-socorro, *deyovi* colidir, bater o carro.
 
 ## D-Z: Destino da alma
 
