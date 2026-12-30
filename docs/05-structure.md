@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 ## Overview
 
@@ -12,17 +12,17 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 
 | Layer | Shape | What it does | Words |
 |---|---|---|---|
-| Particles | CV, CCV, VC, CVC | grammar | 179 |
-| Actions and relations | VCV, VCCV | what happens, and where things stand | 528 |
-| Abstract verbs | aiCV, VCia | actions you cannot see | 144 |
-| Qualities with an opposite | VCVCV | what things are like | 1,404 |
-| Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 765 |
-| What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 115 |
-| Opposite without degree | oCiCo | open and closed | 52 |
-| Palindromes | the same backwards | ideas with no opposite and no degree | 40 |
-| Names | CVCV | things, people, places | 3,280 |
-| Longer words | root and ending, and others | what is more specific | 997 |
-| Compounds | two or more words | series such as months and trees | 394 |
+| Particles | CV, CCV, VC, CVC | grammar | 175 |
+| Actions and relations | VCV, VCCV | what happens, and where things stand | 531 |
+| Abstract verbs | aiCV, VCia | actions you cannot see | 146 |
+| Qualities with an opposite | VCVCV | what things are like | 1,534 |
+| Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 760 |
+| What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 121 |
+| Opposite without degree | oCiCo | open and closed | 64 |
+| Palindromes | the same backwards | ideas with no opposite and no degree | 52 |
+| Names | CVCV | things, people, places | 3,427 |
+| Longer words | root and ending, and others | what is more specific | 1,231 |
+| Compounds | two or more words | series such as months and trees | 553 |
 
 ## How a two-syllable word is built
 

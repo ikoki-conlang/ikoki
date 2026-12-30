@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conhecimento e matéria.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
 
-**Palavras maiores:** *kapuvi* requerer, *kepudi* bilheteria, *kopisi* clipe de papel, *kopivi* embrulhar.
+**Palavras maiores:** *kapuvi* requerer, *kepudi* bilheteria, *kopivi* embrulhar.
 
 ## K-T: Inteligência artificial
 
@@ -187,10 +187,11 @@ Conhecimento e fala.
 |---|---|---|---|---|---|
 | **A** | *kaha* romance, o livro | *kahe* livro | *kahi* poema | *kaho* capítulo | *kahu* verso |
 | **E** | *keha* informação | *kehe* jornal | *kehi* história | *keho* revista | *kehu* notícia |
+| **I** | *kiha* quadro-negro, lousa | *kihe* giz | *kihi* caneta | *kiho* lápis | *kihu* apontador |
 | **O** | *koha* língua, idioma | *kohe* frase | *kohi* mensagem |  | *kohu* nome |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* sinal | *kuho* palavra | *kuhu* letra |
 
-**Palavras maiores:** *kahedi* estante, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohesa* parágrafo, *kohisi* envelope, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
+**Palavras maiores:** *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehibi* historiador, *kehivi* contar, *kehuvi* noticiar, *kohesa* parágrafo, *kohisi* envelope, *kohivi* enviar, *kohuvi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha, *kuhusu* sílaba, *kuhuvi* soletrar.
 
 ## K-N: Computador e rede
 
@@ -226,7 +227,7 @@ Conhecimento e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kala* online |  | *kali* conexão |  | *kalu* offline |
+| **A** |  |  | *kali* conexão |  |  |
 | **E** | *kela* upload |  | *keli* transferência |  | *kelu* download |
 | **I** | *kila* instalação | *kile* atualização | *kili* configuração |  | *kilu* desinstalação |
 | **O** | *kola* internet | *kole* plataforma | *koli* link |  |  |
@@ -292,5 +293,7 @@ Conhecimento e altura.
 | *akipu* | formal | *upika* | informal |
 | *okivo* | ligado | *oviko* | desligado |
 | *okixo* | solução | *oxiko* | problema |
+| *okilo* | online | *oliko* | offline |
 | *akivu* | experiente | *uvika* | inexperiente |
 | *akixu* | preciso | *uxika* | impreciso |
+| *akiyu* | erudito | *uyika* | ignorante |

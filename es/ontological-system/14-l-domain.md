@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -172,7 +172,7 @@ Vínculos y lugar.
 |---|---|---|---|---|---|
 | **A** | *lada* federación | *lade* fundación | *ladi* entidad | *lado* club | *ladu* comité |
 | **E** | *leda* nación | *lede* población | *ledi* comunidad | *ledo* tribu |  |
-| **I** | *lida* extranjero | *lide* inmigrante | *lidi* habitante |  | *lidu* nativo |
+| **I** |  | *lide* inmigrante | *lidi* habitante |  | *lidu* nativo |
 | **O** |  | *lode* colectivo | *lodi* civil |  |  |
 | **U** | *luda* dueño, propietario | *lude* inquilino | *ludi* residente | *ludo* huésped | *ludu* refugiado |
 
@@ -228,6 +228,15 @@ Vínculos y altura.
 
 **Palabras más largas:** *lazihi* mitología, *lezisu* superstición, *lezobi* monje, *lezoda* monasterio, *lezosa* catedral, *lezosu* capilla, *lezoti* misa, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzoda* catacumba, *luzodi* cementerio, *luzosa* sarcófago, *luzosi* lápida, *luzovi* enterrar.
 
+## L-F: Lo que sujeta
+
+Vínculo y comparación.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lafa* cadena | *lafe* gancho | *lafi* imán | *lafo* goma elástica, elástico | *lafu* clip (para papel) |
+| **E** |  |  | *lefi* cinta | *lefo* cordón (del zapato) |  |
+
 ## Contrarios con L
 
 | Palabra | Significado | Al revés | Significado |
@@ -248,6 +257,8 @@ Vínculos y altura.
 | *agilu* | entusiasmado | *uliga* | aburrido |
 | *alinu* | cooperativo | *unila* | opositor |
 | *ohilo* | defensa | *oliho* | acusación |
+| *okilo* | en línea | *oliko* | sin conexión |
+| *odilo* | nacional | *olido* | extranjero |
 | *aliru* | sociable | *urila* | solitario |
 | *alivu* | afectuoso | *uvila* | distante |
 | *ahilu* | obediente | *uliha* | desobediente |

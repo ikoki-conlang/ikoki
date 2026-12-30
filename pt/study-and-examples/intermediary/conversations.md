@@ -31,7 +31,7 @@
 | Uku vika te eyi, tizi? | A eletricidade vai voltar, hoje? |
 | Hi. Hu ake uku bo eti evu. | Talvez. Não sei se eles já trabalham. |
 | Vike pa bam kulo gi oro ve usila. | A bateria do meu telefone está quase vazia. |
-| Aina di. Kre uklisu. | Economize-a. Eu tenho velas. |
+| Aina di. Kre zero. | Economize-a. Eu tenho velas. |
 | Igli. Pe vika, nim egi bri zedi. | Obrigado. Sem eletricidade, a gente volta a ver as estrelas. |
 
 ## No médico
@@ -117,7 +117,7 @@
 | ikoki | Português |
 |---|---|
 | Visi pa asu gi ki? | Onde está o abridor? |
-| Di gi pi irfadi, po visi pa bavu. | Está na gaveta, com os talheres. |
+| Di gi pi dazu, po visi pa bavu. | Está na gaveta, com os talheres. |
 | Te avu prasasu po vineri. | Eu vou fazer panqueca com pêssego. |
 | Vasusi pa da vaso hu asu. | A tampa desta garrafa não abre. |
 | Uku pronosi la profosi iri pi vaka? | Tem mostarda e maionese na geladeira? |
@@ -128,9 +128,9 @@
 
 | ikoki | Português |
 |---|---|
-| Puzusi gi oxido. | O aspirador está quebrado. |
-| Le kro dasusi. | Então use a vassoura. |
-| Emu pifesi la pemusi. | Preciso de uma esponja e de detergente. |
+| Pefa gi oxido. | O aspirador está quebrado. |
+| Le kro pefe. | Então use a vassoura. |
+| Emu pefo la pefu. | Preciso de uma esponja e de detergente. |
 | Bazi da pi irtadi. | Jogue isso na lixeira. |
 | Te ponivi kahe. | Eu vou empilhar os livros. |
 | Ve ave, mu bosovi pi vasi. | Cuidado, não tropece na caixa. |
@@ -177,7 +177,7 @@
 | Ireri ire odixo tina. | O coala dorme o dia inteiro. |
 | Dureru bizi pi dure. | A lontra nada no rio. |
 | Pregura gi agesu. | O gorila é muito forte. |
-| Vunari to asu bifisi. | O pavão abriu a cauda. |
+| Vunari to asu bepi. | O pavão abriu a cauda. |
 
 ## No parque de diversões
 
@@ -206,7 +206,7 @@
 |---|---|
 | Visusi gi ki? | Onde está o grampeador? |
 | Di gi zes dosi pa iko pa be. | Está na sua escrivaninha. |
-| Emu kohisi la kopisi. | Eu preciso de um envelope e de um clipe de papel. |
+| Emu kohisi la lafu. | Eu preciso de um envelope e de um clipe de papel. |
 | Kre eribo pa basa. | Estou com dor de cabeça. |
 | Visovi dusi ko be isa. | Tranque a porta quando você sair. |
 
@@ -282,17 +282,17 @@
 | Viseri avu yudo pi dire. | O pica-pau faz um buraco na árvore. |
 | Dasuru birivi zos pedi. | A toupeira vive embaixo da terra. |
 | Prifo pa prifori gi usina. | O ovo de codorna é pequeno. |
-| Pi tinu, dirari to dirarivi. | À noite, um lobo uivou. |
+| Pi tinu, dora to dirarivi. | À noite, um lobo uivou. |
 | Vide pa beso gi alisu pa prinera. | O carrinho de mão está cheio de castanhas. |
 
 ## No parquinho
 
 | ikoki | Português |
 |---|---|
-| Uku mi eda pu irfesa lu evesu? | Você quer ir no escorregador ou na gangorra? |
-| Ba mi evesa! | Eu quero o balanço! |
-| Bam izize to uvi. | Meu ioiô quebrou. |
-| Mu boye. Kre pramusi. | Não chore. Eu tenho um pirulito. |
+| Uku mi eda pu gudo lu gude? | Você quer ir no escorregador ou na gangorra? |
+| Ba mi gudi! | Eu quero o balanço! |
+| Bam gudu to uvi. | Meu ioiô quebrou. |
+| Mu boye. Kre primo. | Não chore. Eu tenho um pirulito. |
 | Abo gimo gibi pa padusi. | Nós jogamos bolinha de gude. |
 
 ## Profissões
@@ -312,9 +312,9 @@
 |---|---|
 | Uku eti to volavi? | Você já fez a mala? |
 | Oro. Ine vaso pa aditu. | Quase. Falta a garrafa térmica. |
-| Ukri basisi la vusasu. | Leve o binóculo e o canivete. |
+| Ukri viye la vusasu. | Leve o binóculo e o canivete. |
 | Vusasu hu ma eda pi vada. | O canivete não pode ir no avião. |
-| Le ukri ufu basisi. | Então leve só o binóculo. |
+| Le ukri ufu viye. | Então leve só o binóculo. |
 
 ## No restaurante
 
@@ -325,7 +325,7 @@
 | Pu buhi, vososa pa prenosi. | Para beber, uma jarra de limonada. |
 | Prefi gi ve promo. | A carne está suculenta. |
 | Uku kre vusu? | Você tem um palito de dente? |
-| Pu prisu, ba mi pramosa po esisi. | De sobremesa, eu quero uma rosquinha com cobertura. |
+| Pu prisu, ba mi prime po esisi. | De sobremesa, eu quero uma rosquinha com cobertura. |
 
 ## Na academia
 
@@ -353,9 +353,9 @@
 
 | ikoki | Português |
 |---|---|
-| Ada ine esesu. | Aqui falta uma vírgula. |
+| Ada ine hasu. | Aqui falta uma vírgula. |
 | La pi ita pa kohe? | E no fim da frase? |
-| Hakisi, alu di gi haki. | Um ponto de interrogação, porque é uma pergunta. |
+| Hesu, alu di gi haki. | Um ponto de interrogação, porque é uma pergunta. |
 | Da kuho kre une osivo kuhu la uni oviso kuhu. | Esta palavra tem três vogais e duas consoantes. |
 | Oki ve uno kohesa. | Leia o primeiro parágrafo. |
 
@@ -386,10 +386,10 @@
 
 | ikoki | Português |
 |---|---|
-| Gone gi pe gofi. | O violão está desafinado. |
+| Gone gi ugiga. | O violão está desafinado. |
 | Te gihivi di. | Eu vou afinar. |
 | Uku kre gonesu? | Você tem uma palheta? |
-| Gedehi kre ufu uno vela. | O berimbau tem uma corda só. |
+| Geno kre ufu uno vela. | O berimbau tem uma corda só. |
 | Bam balo irko utifa kulesi. | Meu avô guarda um disco de vinil antigo. |
 | Bu behi gere pa deba. | Todos cantam o hino nacional. |
 
@@ -446,3 +446,14 @@
 | Prido to izo ez dosi. | O gato desceu de cima da mesa. |
 | Gibi to ade oy. | A bola veio de trás. |
 | Ba oxo. | Eu fico à esquerda. |
+
+## Arrumando a casa
+
+| ikoki | Português |
+|---|---|
+| Pefe gi ki? | Onde está a vassoura? |
+| Yos dusi, epe peti. | Atrás da porta, ao lado do lixo. |
+| Ba gi avevu. Uku ma evi? | Estou muito ocupado. Você pode ajudar? |
+| Ha. Aisu dezi pi daza. | Sim. Ponha o lençol no armário. |
+| La vule? | E a tesoura? |
+| Pi dazu, epe kihi. | Na gaveta, ao lado da caneta. |

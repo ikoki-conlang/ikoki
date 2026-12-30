@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** | *hoka* oratory |  | *hoki* speech | *hoko* accent | *hoku* slang |
 | **U** |  |  | *huki* answer |  |  |
 
-**Longer words:** *hakisi* question mark, *hakivi* to interrogate, *hekivi* to dialogue, *hikasi* exclamation mark, exclamation point, *hikisa* megaphone, *hikuku* to purr.
+**Longer words:** *hakivi* to interrogate, *hekivi* to dialogue, *hikisa* megaphone, *hikuku* to purr.
 
 ## H-B: Who speaks in court
 
@@ -131,6 +131,8 @@ Speech and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *hasa* period, full stop | *hase* semicolon |  |  | *hasu* comma |
+| **E** | *hesa* exclamation mark, exclamation point |  | *hesi* quotation marks |  | *hesu* question mark |
 | **O** | *hosa* verb | *hose* adverb | *hosi* grammar | *hoso* adjective | *hosu* noun |
 
 ## H-F: How strongly one claims
@@ -240,6 +242,8 @@ Speech and height.
 | *odiho* | present (in a place) | *ohido* | absent |
 | *abihu* | virtuous | *uhiba* | flawed |
 | *ohilo* | defense | *oliho* | accusation |
+| *ohiro* | revealed | *oriho* | secret |
 | *ahivu* | responsible | *uviha* | irresponsible |
 | *ahilu* | obedient | *uliha* | disobedient |
 | *adihu* | tasty | *uhida* | bland |
+| *ahihu* | fluent | *uhiha* | halting |

@@ -10,7 +10,7 @@ A root and an ending make a more specific word. The endings are in [the nominal 
 |---|---|---|---|
 | **-si** | object | *biti* person | *bitisi* statue |
 | **-bi** | person | *disi* house | *disibi* butler |
-| **-di** | place | *kahe* book | *kahedi* bookshelf |
+| **-di** | place | *kahe* book | *dazi* bookshelf |
 | **-ti** | moment | *tinu* night | *tinuti* small hours |
 | **-hi** | sound or information | *daki* school | *dakihi* enrollment |
 | **-vi** | action | *geri* music | *gerivi* to play |

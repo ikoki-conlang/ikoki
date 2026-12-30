@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · Português · [Español](../../es/docs/10-lexicon-nominal.md) · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 ## Visão geral
 
-O dicionário tem 8.488 entradas. 3.298 são nomes de duas sílabas, 1.424 são qualidades em pares de contrários, e o resto é gramática, ações, palavras maiores e compostos.
+O dicionário tem 8.594 entradas. 3.427 são nomes de duas sílabas, 1.424 são qualidades em pares de contrários, e o resto é gramática, ações, palavras maiores e compostos.
 
 - [Por assunto](../../dicionario/POR-ASSUNTO.md)
 - [CSV](../../dicionario/dicionario.csv) e [JSON](../../dicionario/dicionario.json), com sentidos em inglês, português, espanhol e japonês
@@ -25,7 +25,7 @@ O dicionário tem 8.488 entradas. 3.298 são nomes de duas sílabas, 1.424 são 
 |---|---|---|---|
 | **-si** | objeto | *biti* pessoa | *bitisi* estátua |
 | **-bi** | pessoa | *disi* casa | *disibi* mordomo |
-| **-di** | lugar | *kahe* livro | *kahedi* estante |
+| **-di** | lugar | *behi* cantar | *behidi* karaokê |
 | **-ti** | momento | *tinu* noite | *tinuti* madrugada |
 | **-hi** | som ou informação | *daki* escola, colégio | *dakihi* matrícula, inscrição |
 | **-vi** | ação | *geri* música | *gerivi* tocar |
@@ -35,11 +35,9 @@ A vogal do final mede: *a* grande, *i* normal, *u* pequeno.
 
 | Raiz | *-sa*, grande | *-si*, normal | *-su*, pequeno |
 |---|---|---|---|
-| *usa* fechar | *usasa* tranca | *usasi* cadeado | *usasu* trinco |
-| *efli* proteger | *eflisa* armadura | *eflisi* parapeito | *eflisu* guarda-chuva |
-| *iko* escrever | *ikosa* quadro-negro, lousa | *ikosi* caneta | *ikosu* giz |
+| *gimi* jogo | *gimisa* console de jogo | *gimisi* item de jogo | *gimisu* controle de jogo |
+| *loze* magia | *lozesa* cajado | *lozesi* poção | *lozesu* varinha |
 | *ope* virar | *opesa* globo | *opesi* círculo | *opesu* argola |
-| *uso* separar | *usosa* tesoura de jardim | *usosi* tesoura | *usosu* barbeador |
 
 Nos seres vivos o final com *-t* diz sexo e idade: *-ta* fêmea, *-to* macho, *-tu* filhote. Depois de *-b*, a vogal diz a posição: *duraba*, almirante.
 

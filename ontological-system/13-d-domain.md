@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -97,6 +97,9 @@ Place and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* stadium | *dage* gymnasium | *dagi* court | *dago* gym | *dagu* swimming pool |
+| **E** | *dega* gate |  | *degi* lock | *dego* doorknob | *degu* hinge |
+| **I** | *diga* bolt |  | *digi* padlock |  | *digu* latch |
+| **O** | *doga* stained glass |  | *dogi* curtain |  | *dogu* skylight |
 
 ## D-V: Roads
 
@@ -105,6 +108,7 @@ Place and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dava* highway | *dave* avenue | *davi* way | *davo* street | *davu* alley |
+| **E** | *deva* bridge | *deve* tunnel | *devi* sidewalk | *devo* trail | *devu* speed bump |
 | **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
 
 **Longer words:** *davidu* road shoulder, *divuvi* to block.
@@ -116,10 +120,12 @@ Place and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dara* universe | *dare* sun | *dari* sky | *daro* moon |  |
+| **E** | *dera* herb |  | *deri* seedling |  | *deru* weed |
 | **I** | *dira* forest | *dire* tree | *diri* nature | *diro* branch | *diru* leaf |
+| **O** | *dora* wolf | *dore* jaguar | *dori* hyena | *doro* raven, crow |  |
 | **U** | *dura* sea | *dure* river | *duri* lake | *duro* stream | *duru* puddle |
 
-**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *dirari* wolf, *dirarivi* to howl, *diraru* coyote, *direbi* druid, *direra* oak, *direrasu* acorn, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
+**Longer words:** *darera* sunflower, *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirarivi* to howl, *diraru* coyote, *direbi* druid, *direra* oak, *direrasu* acorn, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -133,7 +139,7 @@ Place and form.
 | **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
 | **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
 
-**Longer words:** *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasusi* broom, *dasusu* squeegee, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disiru* snail, *disisi* piece of furniture, *dosasa* mattress, *dosase* bed sheet, *dosasi* blanket, *dosasu* pillow, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony, *dusisa* gate, *dusisu* hinge, *dusosa* stained glass, *dusoso* skylight.
+**Longer words:** *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disiri* sparrow, *disisi* piece of furniture, *dosesu* armchair, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -202,8 +208,9 @@ Place and depth.
 |---|---|---|---|---|---|
 | **A** | *daya* earthquake | *daye* fire | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
 | **E** | *deya* rescue | *deye* aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
+| **I** | *diya* hospital | *diye* emergency room | *diyi* clinic | *diyo* doctor's office |  |
 
-**Longer words:** *deyavi* to rescue, *deyidi* emergency room, *deyovi* to collide, to crash into.
+**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into.
 
 ## D-Z: Destiny of the soul
 
@@ -211,6 +218,8 @@ Place and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *daza* cupboard, cabinet, closet | *daze* wardrobe | *dazi* bookshelf | *dazo* shelf | *dazu* drawer |
+| **E** | *deza* mattress | *deze* blanket | *dezi* bed sheet | *dezo* pillow | *dezu* cradle, crib |
 | **I** |  |  | *dizi* destiny of the soul |  |  |
 
 ## Opposites with D
@@ -230,6 +239,8 @@ Place and height.
 | *odixo* | whole | *oxido* | broken |
 | *odino* | complete | *onido* | incomplete |
 | *odizo* | paradise | *ozido* | hell |
+| *odiyo* | urban | *oyido* | rural |
+| *odilo* | national | *olido* | foreign, foreigner |
 | *adivu* | controlled | *uvida* | uncontrolled |
 | *abidu* | young | *udiba* | elderly |
 | *adiru* | capable | *urida* | incapable |
@@ -238,3 +249,4 @@ Place and height.
 | *adizu* | permissive | *uzida* | strict |
 | *adipu* | accessible | *upida* | inaccessible |
 | *adihu* | tasty | *uhida* | bland |
+| *adidu* | central | *udida* | peripheral |

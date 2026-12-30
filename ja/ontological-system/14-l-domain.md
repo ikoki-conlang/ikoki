@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -172,7 +172,7 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **A** | *lada* 連盟 | *lade* 財団 | *ladi* 団体 | *lado* クラブ | *ladu* 委員会（組織） |
 | **E** | *leda* 国民 | *lede* 人口 | *ledi* 共同体 | *ledo* 部族 |  |
-| **I** | *lida* 外国人 | *lide* 移民 | *lidi* 住民 |  | *lidu* その土地生まれの人 |
+| **I** |  | *lide* 移民 | *lidi* 住民 |  | *lidu* その土地生まれの人 |
 | **O** |  | *lode* 集団の | *lodi* 市民の |  |  |
 | **U** | *luda* 所有者 | *lude* 借り主 | *ludi* 住人 | *ludo* 宿泊客 | *ludu* 難民 |
 
@@ -228,6 +228,15 @@ _バージョン0.052a_
 
 **もっと長い単語：** *lazihi* 神話の体系、*lezisu* 迷信、*lezobi* 修道士、*lezoda* 修道院、*lezosa* 大聖堂、*lezosu* 礼拝堂、*lezoti* ミサ、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzoda* 地下墓地、*luzodi* 墓地、*luzosa* 石棺、*luzosi* 墓石、*luzovi* 埋葬する。
 
+## L-F：留めるもの
+
+つながりと比較。
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lafa* 鎖 | *lafe* フック、かぎ | *lafi* 磁石 | *lafo* 輪ゴム | *lafu* クリップ |
+| **E** |  |  | *lefi* リボン、テープ | *lefo* 靴ひも |  |
+
 ## Lのある反対語
 
 | 単語 | 意味 | 逆から | 意味 |
@@ -248,6 +257,8 @@ _バージョン0.052a_
 | *agilu* | わくわくしている | *uliga* | 退屈した |
 | *alinu* | 協力的な | *unila* | 対立する |
 | *ohilo* | 守り | *oliho* | 非難 |
+| *okilo* | オンラインの | *oliko* | オフラインの |
+| *odilo* | 国内の | *olido* | 外国の、外国人 |
 | *aliru* | 社交的な | *urila* | 孤独な |
 | *alivu* | 愛情深い | *uvila* | よそよそしい |
 | *ahilu* | 従順な | *uliha* | 反抗的な |

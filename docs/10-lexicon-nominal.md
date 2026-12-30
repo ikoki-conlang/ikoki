@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 ## Overview
 
-The dictionary has 8,488 entries. 3,298 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 8,594 entries. 3,427 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese
@@ -25,7 +25,7 @@ The dictionary has 8,488 entries. 3,298 are two-syllable names, 1,424 are qualit
 |---|---|---|---|
 | **-si** | object | *biti* person | *bitisi* statue |
 | **-bi** | person | *disi* house | *disibi* butler |
-| **-di** | place | *kahe* book | *kahedi* bookshelf |
+| **-di** | place | *behi* to sing | *behidi* karaoke |
 | **-ti** | moment | *tinu* night | *tinuti* small hours |
 | **-hi** | sound or information | *daki* school | *dakihi* enrollment |
 | **-vi** | action | *geri* music | *gerivi* to play |
@@ -35,11 +35,9 @@ The vowel of the ending measures: *a* large, *i* normal, *u* small.
 
 | Root | *-sa*, large | *-si*, normal | *-su*, small |
 |---|---|---|---|
-| *usa* to close | *usasa* bolt | *usasi* padlock | *usasu* latch |
-| *efli* to protect | *eflisa* armor | *eflisi* parapet | *eflisu* umbrella |
-| *iko* to write | *ikosa* blackboard | *ikosi* pen | *ikosu* chalk |
+| *gimi* game | *gimisa* game console | *gimisi* game item | *gimisu* game controller |
+| *loze* magic | *lozesa* magic staff | *lozesi* potion | *lozesu* wand |
 | *ope* to turn | *opesa* globe | *opesi* circle | *opesu* ring |
-| *uso* to separate | *usosa* garden shears | *usosi* scissors | *usosu* razor |
 
 On living things the ending *-t* tells sex and age: *-ta* female, *-to* male, *-tu* young. After *-b*, the vowel tells rank: *duraba*, admiral.
 

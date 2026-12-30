@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -51,6 +51,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **A** | *prata* とんぼ | *prate* ちょう | *prati* みつばち | *prato* すずめばち | *pratu* 蚊 |
 | **E** | *preta* ばった | *prete* 甲虫 | *preti* あり | *preto* こおろぎ | *pretu* のみ（虫） |
 | **I** | *prita* せみ |  | *priti* 性分 | *prito* はえ |  |
+| **O** | *prota* さそり | *prote* ムカデ | *proti* かたつむり |  | *protu* しらみ |
 | **U** | *pruta* 哺乳類 | *prute* 鳥類 | *pruti* 脊椎動物 | *pruto* 両生類 | *prutu* 無脊椎動物 |
 
 **もっと長い単語：** *prateri* 蛾、*pratisi* はちの巣（箱）、*prativi* ぶんぶん鳴る、*pretira* ありくい、*pretivi* しびれる。
@@ -91,10 +92,11 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 |---|---|---|---|---|---|
 | **A** | *prama* はちみつ | *prame* チョコレート | *prami* お菓子 | *pramo* クッキー | *pramu* あめ |
 | **E** | *prema* ピザ | *preme* サンドイッチ | *premi* 塩味の軽食 | *premo* フライドポテト | *premu* ピーナッツ |
+| **I** | *prima* アイスクリーム | *prime* ドーナツ | *primi* 砂糖 | *primo* 棒つきキャンディー | *primu* ガム |
 | **O** | *proma* カシャッサ（ブラジルの蒸留酒） | *prome* ビール | *promi* 炭酸飲料 | *promo* ジュース |  |
 | **U** | *pruma* 麻薬 | *prume* アルコール | *prumi* 依存 | *prumo* たばこ |  |
 
-**もっと長い単語：** *pramosa* ドーナツ、*pramusi* 棒つきキャンディー、*premesa* ハンバーガー、*promasi* ラム酒、*prumovi* たばこを吸う。
+**もっと長い単語：** *premesa* ハンバーガー、*promasi* ラム酒、*prumovi* たばこを吸う。
 
 ## R-G：野生の動物
 
@@ -108,7 +110,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proga* 恐竜 | *proge* かめ | *progi* とかげ | *progo* かえる | *progu* くも |
 | **U** | *pruga* さめ | *pruge* いるか | *prugi* あざらし | *prugo* ペンギン | *prugu* えび |
 
-**もっと長い単語：** *pregisa* たてがみ、*pregivi* ほえる（ライオンなどが）、*pregori* ヒョウ、*pregura* ゴリラ、*preguri* チンパンジー、*prigera* ヘラジカ、*prigeru* レイヨウ、*prigiru* イタチ、フェレット、*progeri* 陸がめ、*progudi* くもの巣、*prugira* セイウチ。
+**もっと長い単語：** *pregivi* ほえる（ライオンなどが）、*pregori* ヒョウ、*pregura* ゴリラ、*preguri* チンパンジー、*prigera* ヘラジカ、*prigeru* レイヨウ、*prigiru* イタチ、フェレット、*progeri* 陸がめ、*progudi* くもの巣、*prugira* セイウチ。
 
 ## R-V：命
 
@@ -150,7 +152,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prosa* 煮込み | *prose* サラダ | *prosi* スープ | *proso* ソース |  |
 | **U** | *prusa* ワイン | *pruse* コーヒー | *prusi* 飲み物 | *pruso* 牛乳 | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* パンケーキ、*prasesi* トースター、*prasivi* 生地をこねる、*presavi* 昼食をとる、*presevi* 夕食をとる、*presihi* メニュー、*presivi* 食事をする、*prisibi* 料理人、*prisidi* 台所、*prisidu* 食料庫、*prisisu* 飼料、*prisivi* 食べさせる、*prisodi* 果樹園、*prisohi* 静物画、*prisosu* 果物の種（大きな）、*prosisu* だし、ブイヨン、*prusasi* 酢、*prusesi* コーヒーメーカー、*prusosi* アイスクリーム、*prusovi* 乳をしぼる。
+**もっと長い単語：** *prasasu* パンケーキ、*prasesi* トースター、*prasivi* 生地をこねる、*presavi* 昼食をとる、*presevi* 夕食をとる、*presihi* メニュー、*presivi* 食事をする、*prisibi* 料理人、*prisidi* 台所、*prisidu* 食料庫、*prisisu* 飼料、*prisivi* 食べさせる、*prisodi* 果樹園、*prisohi* 静物画、*prisosu* 果物の種（大きな）、*prosisu* だし、ブイヨン、*prusasi* 酢、*prusesi* コーヒーメーカー、*prusovi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -234,7 +236,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proxa* 抗生物質 | *proxe* 抗炎症薬 | *proxi* 有効成分 | *proxo* 鎮痛剤 | *proxu* 偽薬 |
 | **U** | *pruxa* MRI検査 | *pruxe* CT検査 | *pruxi* 画像検査 | *pruxo* レントゲン | *pruxu* 超音波検査 |
 
-**もっと長い単語：** *praxavi* 移植する（臓器を）、*praxovi* 傷を縫う、*prexevi* 入院させる、*prexidi* 診察室、*prixavi* 注射する。
+**もっと長い単語：** *praxavi* 移植する（臓器を）、*praxovi* 傷を縫う、*prexevi* 入院させる、*prixavi* 注射する。
 
 ## R-Y：料理する
 
@@ -246,7 +248,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **E** | *preya* 押しつぶす | *preye* すりおろす | *preyi* 刻む | *preyo* 薄切りにする | *preyu* 皮をむく |
 | **I** | *priya* 生地を泡立てる |  | *priyi* かき混ぜる | *priyo* 味つけする | *priyu* ふりかける |
 | **O** | *proya* 焼きすぎの | *proye* よく火の通った |  | *proyo* 生焼けの | *proyu* 腐った |
-| **U** | *pruya* かりかりした |  |  |  | *pruyu* クリーミーな |
+| **U** |  |  |  |  | *pruyu* クリーミーな |
 
 **もっと長い単語：** *prayavu* さっと炒める、*prayesi* 焼き型、*preyesi* おろし金、*priyasi* ハンドミキサー。
 
@@ -281,7 +283,9 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | *ahiru* | 本当の | *uriha* | うその |
 | *orivo* | 生きている | *oviro* | 死んだ |
 | *oliro* | 肥えた | *orilo* | 不毛な |
+| *ohiro* | 明かされた | *oriho* | 秘密の |
 | *adiru* | 能力のある | *urida* | 能力のない |
 | *arixu* | よく育っている | *uxira* | 苦しんでいる |
 | *aliru* | 社交的な | *urila* | 孤独な |
 | *arivu* | 目覚めた | *uvira* | うとうとした |
+| *ariru* | 希望に満ちた | *urira* | 絶望した |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md) · [日本語](../ja/community/welcome.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 Ikoki is a constructed language you learn by deduction. Here are the three ideas that carry it.
 

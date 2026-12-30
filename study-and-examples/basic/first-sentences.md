@@ -216,7 +216,7 @@ Cover the English column and read. Every sentence uses common words.
 | Kre umila pa pride. | I am afraid of dogs. |
 | Bi kre bola. | She has a daughter. |
 | Bi gerivi goge. | She plays the piano. |
-| Bi evu pi iroda. | She works at the hospital. |
+| Bi evu pi diya. | She works at the hospital. |
 | Bi to ikri safi voba. | She bought a red dress. |
 | Bi kre ugiba. | She is angry. |
 | Bi kla adi ito. | She always arrives early. |
@@ -434,10 +434,10 @@ Cover the English column and read. Every sentence uses common words.
 | Ku be to hu kulovi ba? | Why didn't you call me? |
 | Gi iki? | How are you doing? |
 | Vofi mi eda pu vuda. | The passenger wants to go to the airport. |
-| To uda vofi su iroda. | I took the passenger to the hospital. |
+| To uda vofi su diya. | I took the passenger to the hospital. |
 | Xiva gi umifa, alu teli to izu. | The traffic is bad because it rained. |
 | To iga vide ape dapi. | I stopped the car near the market. |
-| Ope xo uta eposi. | Turn left after the bridge. |
+| Ope xo uta deva. | Turn left after the bridge. |
 | Ba evu pi tine, pi tino la pi tinu. | I work in the morning, in the afternoon and at night. |
 | Li be kre uno oxiko, ba ma evi. | If you have a problem, I can help. |
 | Li gi utida, usa duso. | If it is cold, close the window. |

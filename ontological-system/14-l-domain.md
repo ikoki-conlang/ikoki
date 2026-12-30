@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -172,7 +172,7 @@ Links and place.
 |---|---|---|---|---|---|
 | **A** | *lada* federation | *lade* foundation | *ladi* entity | *lado* club | *ladu* committee |
 | **E** | *leda* nation | *lede* population | *ledi* community | *ledo* tribe |  |
-| **I** | *lida* foreigner | *lide* immigrant | *lidi* inhabitant |  | *lidu* native |
+| **I** |  | *lide* immigrant | *lidi* inhabitant |  | *lidu* native |
 | **O** |  | *lode* collective | *lodi* civilian |  |  |
 | **U** | *luda* owner | *lude* tenant | *ludi* resident | *ludo* lodger | *ludu* refugee |
 
@@ -228,6 +228,15 @@ Links and height.
 
 **Longer words:** *lazihi* mythology, *lezisu* superstition, *lezobi* monk, *lezoda* monastery, *lezosa* cathedral, *lezosu* chapel, *lezoti* mass, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzoda* catacomb, *luzodi* cemetery, *luzosa* sarcophagus, *luzosi* tombstone, *luzovi* to bury.
 
+## L-F: What holds things
+
+Connection and comparison.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lafa* chain | *lafe* hook | *lafi* magnet | *lafo* rubber band, elastic | *lafu* paper clip |
+| **E** |  |  | *lefi* ribbon, tape | *lefo* shoelace |  |
+
 ## Opposites with L
 
 | Word | Meaning | Backwards | Meaning |
@@ -248,6 +257,8 @@ Links and height.
 | *agilu* | enthusiastic | *uliga* | bored |
 | *alinu* | cooperative | *unila* | opposing |
 | *ohilo* | defense | *oliho* | accusation |
+| *okilo* | online | *oliko* | offline |
+| *odilo* | national | *olido* | foreign, foreigner |
 | *aliru* | sociable | *urila* | solitary |
 | *alivu* | affectionate | *uvila* | cold (person) |
 | *ahilu* | obedient | *uliha* | disobedient |

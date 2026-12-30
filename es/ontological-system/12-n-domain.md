@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -147,7 +147,7 @@ Cantidad y forma.
 | **O** | *nosa* tonelada | *nose* kilo | *nosi* peso | *noso* gramo | *nosu* miligramo |
 | **U** | *nusa* multitud | *nuse* conjunto | *nusi* grupo | *nuso* pareja, par (de cosas) | *nusu* individuo |
 
-**Palabras más largas:** *nisesu* cinta métrica, *nosidi* balanza, báscula, *nosisi* mancuerna, *nosisu* contrapeso, *nosivi* pesar, *nusobi* pareja (de novios o esposos).
+**Palabras más largas:** *nosisi* mancuerna, *nosisu* contrapeso, *nosivi* pesar, *nusobi* pareja (de novios o esposos).
 
 ## N-F: Matemática
 
@@ -246,6 +246,7 @@ Cantidad y altura.
 |---|---|---|---|---|---|
 | **A** | *naza* metro cúbico |  | *nazi* litro |  | *nazu* mililitro |
 | **E** | *neza* kilómetro cuadrado | *neze* hectárea | *nezi* metro cuadrado |  | *nezu* centímetro cuadrado |
+| **I** | *niza* balanza, báscula | *nize* cinta métrica | *nizi* regla (para medir) | *nizo* cronómetro | *nizu* transportador (de ángulos) |
 
 ## Contrarios con N
 
@@ -270,3 +271,4 @@ Cantidad y altura.
 | *adinu* | denso | *unida* | ralo |
 | *aginu* | creativo | *uniga* | repetitivo |
 | *apinu* | macizo | *unipa* | hueco |
+| *aninu* | productivo | *unina* | improductivo |

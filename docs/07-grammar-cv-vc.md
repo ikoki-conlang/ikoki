@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md) · [日本語](../ja/docs/07-grammar-cv-vc.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 

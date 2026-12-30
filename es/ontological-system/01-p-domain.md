@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -60,6 +60,7 @@ Materia y tiempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *peta* escombros |  | *peti* basura |  |  |
 | **I** |  |  | *piti* negociación |  |  |
 | **O** | *pota* fósil | *pote* óxido, herrumbre | *poti* residuo | *poto* ceniza | *potu* hollín |
 
@@ -85,7 +86,7 @@ Materia y sentimiento.
 |---|---|---|---|---|---|
 | **E** | *pema* plástico | *peme* goma, caucho | *pemi* plastilina | *pemo* gel | *pemu* espuma |
 
-**Palabras más largas:** *pemisi* yeso, *pemusi* detergente, lavavajillas.
+**Palabras más largas:** *pemisi* yeso.
 
 ## P-G: Fuego
 
@@ -95,7 +96,7 @@ Materia y ritmo.
 |---|---|---|---|---|---|
 | **U** | *puga* fogata | *puge* llama (del fuego) | *pugi* fuego | *pugo* brasa | *pugu* chispa |
 
-**Palabras más largas:** *pugesi* antorcha, *pugesu* encendedor, *pugihi* fuegos artificiales, *pugiva* lava, *pugivi* quemar.
+**Palabras más largas:** *pugesu* encendedor, *pugihi* fuegos artificiales, *pugiva* lava, *pugivi* quemar.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -124,9 +125,9 @@ Materia y comparación.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *pefa* aspiradora | *pefe* escoba | *pefi* secador de piso | *pefo* esponja | *pefu* detergente, lavavajillas |
 | **I** | *pifa* empapar | *pife* mojar | *pifi* humedecer | *pifo* secar | *pifu* resecar |
 
-**Palabras más largas:** *pifesi* esponja.
 
 
 ## P-N: Pedazos y montones
@@ -179,7 +180,7 @@ Materia y profundidad.
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* perla | *payi* cristal | *payo* marfil | *payu* mármol |
 
-**Palabras más largas:** *payeri* ostra, *payeru* mejillón, *payiri* ámbar, *payosi* colmillo, *payuda* arrecife, *payuri* coral (marino).
+**Palabras más largas:** *payeri* ostra, *payeru* mejillón, *payiri* ámbar, *payuda* arrecife, *payuri* coral (marino).
 
 ## P-Z: Aire y humo
 
@@ -189,7 +190,7 @@ Materia y altura.
 |---|---|---|---|---|---|
 | **U** | *puza* humo | *puze* vapor | *puzi* aire |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puzasi* whisky, *puzevi* evaporarse, *puziva* jadear, *puzusi* aspiradora.
+**Palabras más largas:** *puzadi* chimenea (conducto de humo), *puzasi* whisky, *puzevi* evaporarse, *puziva* jadear.
 
 ## Contrarios con P
 
@@ -216,3 +217,4 @@ Materia y altura.
 | *adipu* | accesible | *upida* | inaccesible |
 | *apinu* | macizo | *unipa* | hueco |
 | *apilu* | pegajoso | *ulipa* | resbaloso, resbaladizo |
+| *apipu* | crujiente | *upipa* | mustio |

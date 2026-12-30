@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -51,6 +51,7 @@ Vida e tempo.
 | **A** | *prata* libélula | *prate* borboleta | *prati* abelha | *prato* vespa | *pratu* mosquito |
 | **E** | *preta* gafanhoto | *prete* besouro | *preti* formiga | *preto* grilo | *pretu* pulga |
 | **I** | *prita* cigarra |  | *priti* índole | *prito* mosca |  |
+| **O** | *prota* escorpião | *prote* centopeia | *proti* caracol, caramujo |  | *protu* piolho |
 | **U** | *pruta* mamífero | *prute* ave | *pruti* vertebrado | *pruto* anfíbio | *prutu* invertebrado |
 
 **Palavras maiores:** *prateri* mariposa, *pratisi* colmeia, *prativi* zumbir, *pretira* tamanduá, *pretivi* formigar.
@@ -91,10 +92,11 @@ Vida e sentimento.
 |---|---|---|---|---|---|
 | **A** | *prama* mel | *prame* chocolate | *prami* guloseima | *pramo* bolacha | *pramu* bala, caramelo |
 | **E** | *prema* pizza | *preme* sanduíche | *premi* salgadinho, salgado de festa | *premo* batata frita | *premu* amendoim |
+| **I** | *prima* sorvete | *prime* rosquinha | *primi* açúcar | *primo* pirulito | *primu* chiclete |
 | **O** | *proma* cachaça | *prome* cerveja | *promi* refrigerante | *promo* suco |  |
 | **U** | *pruma* droga | *prume* álcool | *prumi* vício | *prumo* cigarro |  |
 
-**Palavras maiores:** *pramosa* rosquinha, *pramusi* pirulito, *premesa* hambúrguer, *promasi* rum, *prumovi* fumar.
+**Palavras maiores:** *premesa* hambúrguer, *promasi* rum, *prumovi* fumar.
 
 ## R-G: Bichos do mato
 
@@ -108,7 +110,7 @@ Vida e ritmo.
 | **O** | *proga* dinossauro | *proge* tartaruga | *progi* lagarto | *progo* sapo | *progu* aranha |
 | **U** | *pruga* tubarão | *pruge* golfinho | *prugi* foca | *prugo* pinguim | *prugu* camarão |
 
-**Palavras maiores:** *pregisa* juba, *pregivi* rugir, *pregori* leopardo, *pregura* gorila, *preguri* chimpanzé, *prigera* alce, *prigeru* antílope, *prigiru* doninha, furão, *progeri* jabuti, *progudi* teia, *prugira* morsa.
+**Palavras maiores:** *pregivi* rugir, *pregori* leopardo, *pregura* gorila, *preguri* chimpanzé, *prigera* alce, *prigeru* antílope, *prigiru* doninha, furão, *progeri* jabuti, *progudi* teia, *prugira* morsa.
 
 ## R-V: A própria vida
 
@@ -150,7 +152,7 @@ Vida e forma.
 | **O** | *prosa* ensopado | *prose* salada | *prosi* sopa | *proso* molho |  |
 | **U** | *prusa* vinho, a bebida | *pruse* café | *prusi* bebida | *pruso* leite | *prusu* chá |
 
-**Palavras maiores:** *prasasu* panqueca, *prasesi* torradeira, *prasivi* amassar a massa, sovar, *presavi* almoçar, *presevi* jantar, *presihi* cardápio, *presivi* fazer a refeição, *prisibi* cozinheiro, cozinheira, *prisidi* cozinha, *prisidu* despensa, *prisisu* ração, *prisivi* alimentar, *prisodi* pomar, *prisohi* natureza-morta, *prisosu* caroço, *prosisu* caldo, *prusasi* vinagre, *prusesi* cafeteira, *prusosi* sorvete, *prusovi* ordenhar.
+**Palavras maiores:** *prasasu* panqueca, *prasesi* torradeira, *prasivi* amassar a massa, sovar, *presavi* almoçar, *presevi* jantar, *presihi* cardápio, *presivi* fazer a refeição, *prisibi* cozinheiro, cozinheira, *prisidi* cozinha, *prisidu* despensa, *prisisu* ração, *prisivi* alimentar, *prisodi* pomar, *prisohi* natureza-morta, *prisosu* caroço, *prosisu* caldo, *prusasi* vinagre, *prusesi* cafeteira, *prusovi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -234,7 +236,7 @@ Vida e lado.
 | **O** | *proxa* antibiótico | *proxe* anti-inflamatório | *proxi* princípio ativo | *proxo* analgésico | *proxu* placebo |
 | **U** | *pruxa* ressonância magnética | *pruxe* tomografia | *pruxi* exame de imagem | *pruxo* raio X | *pruxu* ultrassom |
 
-**Palavras maiores:** *praxavi* transplantar, *praxovi* suturar, *prexevi* internar, *prexidi* consultório, *prixavi* injetar.
+**Palavras maiores:** *praxavi* transplantar, *praxovi* suturar, *prexevi* internar, *prixavi* injetar.
 
 ## R-Y: Cozinha
 
@@ -246,7 +248,7 @@ Vida e profundidade.
 | **E** | *preya* triturar | *preye* ralar | *preyi* picar | *preyo* fatiar | *preyu* descascar |
 | **I** | *priya* bater a massa |  | *priyi* mexer | *priyo* temperar | *priyu* polvilhar |
 | **O** | *proya* passado do ponto | *proye* bem passado |  | *proyo* mal passado | *proyu* podre |
-| **U** | *pruya* crocante |  |  |  | *pruyu* cremoso |
+| **U** |  |  |  |  | *pruyu* cremoso |
 
 **Palavras maiores:** *prayavu* refogar, *prayesi* assadeira, *preyesi* ralador, *priyasi* batedeira.
 
@@ -281,7 +283,9 @@ Vida e altura.
 | *ahiru* | verdadeiro | *uriha* | falso |
 | *orivo* | vivo | *oviro* | morto |
 | *oliro* | fértil | *orilo* | estéril |
+| *ohiro* | revelado | *oriho* | secreto |
 | *adiru* | capaz | *urida* | incapaz |
 | *arixu* | pleno | *uxira* | sofrido, sofrimento |
 | *aliru* | sociável | *urila* | solitário |
 | *arivu* | acordado | *uvira* | sonolento |
+| *ariru* | esperançoso | *urira* | desesperançado |

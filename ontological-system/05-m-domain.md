@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -88,7 +88,7 @@ Feeling and rhythm.
 | **E** |  |  | *megi* necessity |  | *megu* nausea |
 | **I** | *miga* ambition | *mige* interest | *migi* will |  |  |
 
-**Longer words:** *epiboti* fasting, *magevi* to appreciate, *magivi* to desire, *magofi* homosexual, *magosi* magnet, *migivi* to feel like.
+**Longer words:** *epiboti* fasting, *magevi* to appreciate, *magivi* to desire, *magofi* homosexual, *migivi* to feel like.
 
 ## M-V: Power and will
 
@@ -199,4 +199,5 @@ Feeling and height.
 | *amipu* | mandatory | *upima* | optional |
 | *aminu* | cheap | *unima* | expensive |
 | *omixo* | voluntary | *oximo* | forced |
+| *obimo* | legal | *omibo* | illegal |
 | *amixu* | relaxed | *uxima* | tense |

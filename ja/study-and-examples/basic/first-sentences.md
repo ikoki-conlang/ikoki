@@ -216,7 +216,7 @@
 | Kre umila pa pride. | 犬がこわいです。 |
 | Bi kre bola. | 彼女には娘がいます。 |
 | Bi gerivi goge. | 彼女はピアノを弾きます。 |
-| Bi evu pi iroda. | 彼女は病院で働いています。 |
+| Bi evu pi diya. | 彼女は病院で働いています。 |
 | Bi to ikri safi voba. | 彼女は赤いドレスを買いました。 |
 | Bi kre ugiba. | 彼女は怒っています。 |
 | Bi kla adi ito. | 彼女はいつも早く着きます。 |
@@ -434,10 +434,10 @@
 | Ku be to hu kulovi ba? | どうして私に電話しなかったのですか？ |
 | Gi iki? | 調子はどうですか？ |
 | Vofi mi eda pu vuda. | 乗客は空港に行きたがっています。 |
-| To uda vofi su iroda. | 乗客を病院まで乗せました。 |
+| To uda vofi su diya. | 乗客を病院まで乗せました。 |
 | Xiva gi umifa, alu teli to izu. | 雨が降ったので、道が混んでいます。 |
 | To iga vide ape dapi. | 市場の近くに車を止めました。 |
-| Ope xo uta eposi. | 橋のあとで左に曲がって。 |
+| Ope xo uta deva. | 橋のあとで左に曲がって。 |
 | Ba evu pi tine, pi tino la pi tinu. | 私は朝も、午後も、夜も働きます。 |
 | Li be kre uno oxiko, ba ma evi. | 問題があれば、手伝えます。 |
 | Li gi utida, usa duso. | 寒ければ、窓を閉めて。 |

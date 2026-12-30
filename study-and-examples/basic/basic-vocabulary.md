@@ -55,7 +55,7 @@ Start here. Learn a group a day, and say each word aloud.
 | *davi* | way, road, path |
 | *dapi* | market, fair |
 | *daki* | school |
-| *iroda* | hospital |
+| *diya* | hospital |
 | *vide* | car |
 | *vedo* | bus |
 

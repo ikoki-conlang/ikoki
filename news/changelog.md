@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.053a (December 2026)
+
+A round of moving words: the shape of a word now tells better what kind of idea it is.
+
+- **134 things moved to four letters,** CVCV, the shape for the names of things: *tati* clock, *vule* scissors, *kihi* pen, *deva* bridge, *primi* sugar, *geno* berimbau. They sit in rows that make sense: *tata* tower clock, *tate* pendulum, *tati* clock, *tato* alarm clock, *tatu* wristwatch. New families: animal parts, details of the body, furniture, clocks and what holds things.
+- **Eleven new pairs of opposites, with five degrees on each side,** 110 words: *avivu* busy and *uviva* idle, *agigu* in tune and *ugiga* out of tune, *ayiyu* sensitive and *uyiya* insensitive, *akiyu* learned and *uyika* ignorant.
+- **Six pairs without degree:** *obixo* right-handed and *oxibo* left-handed, *obimo* legal and *omibo* illegal, *odiyo* urban and *oyido* rural, and others.
+- **Eleven palindromes for ideas that stand alone:** *okako* epiphany, *ovivo* sustainability, *uvovu* metamorphosis, *efofe* dilemma, *ebabe* soulmate, *ekake* déjà vu.
+- What you have already studied in the app follows the words to their new names.
+
 ## 0.052a (December 2026)
 
 The axial system is back, whole: one word tells a whole path in space.

@@ -48,11 +48,11 @@
 | Kuhi hu gi visi. | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. |
 
-## At the hospital · Pi Iroda
+## At the hospital · Pi Diya
 
 | Ikoki | English |
 |---|---|
-| Veza to adi pu deyidi, po beto pa danu tanu. | The ambulance arrived at the emergency room, with a sixty-year-old man. |
+| Veza to adi pu diye, po beto pa danu tanu. | The ambulance arrived at the emergency room, with a sixty-year-old man. |
 | Bi to kre prara. | He had a heart attack. |
 | Vepa to burevi bim bede, ete una tuna. | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi prexa. | Now, he is in intensive care. |

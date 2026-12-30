@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md) · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -198,11 +198,12 @@ Ritmo e quantidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gana* orquestra | *gane* banda | *gani* conjunto musical | *gano* dueto | *ganu* solo |
+| **E** | *gena* guitarra elétrica | *gene* banjo | *geni* bandolim | *geno* berimbau |  |
 | **I** | *gina* rock | *gine* samba | *gini* gênero musical | *gino* jazz | *ginu* valsa |
 | **O** | *gona* harpa | *gone* violão | *goni* instrumento dedilhado | *gono* guitarra | *gonu* cavaquinho |
 | **U** | *guna* espetáculo | *gune* concerto | *guni* show | *guno* ensaio | *gunu* improviso |
 
-**Palavras maiores:** *ganusi* adubo, fertilizante, *ganuva* arar, *ganuvi* adubar, *gonesa* banjo, *gonesu* palheta (de violão), *gonihi* dedilhado, *gonosi* guitarra elétrica, *gonusi* bandolim, *gunovi* ensaiar, *gunuvi* improvisar música.
+**Palavras maiores:** *ganusi* adubo, fertilizante, *ganuva* arar, *ganuvi* adubar, *gonesu* palheta (de violão), *gonihi* dedilhado, *gunovi* ensaiar, *gunuvi* improvisar música.
 
 ## G-D: Esportes e jogadas
 
@@ -214,8 +215,9 @@ Ritmo e lugar.
 | **E** | *geda* caratê | *gede* capoeira | *gedi* arte marcial | *gedo* judô | *gedu* jiu-jítsu |
 | **I** | *gida* cabeçada | *gide* arremesso |  | *gido* drible | *gidu* carrinho no futebol |
 | **O** | *goda* final do campeonato | *gode* semifinal | *godi* rodada | *godo* quartas de final | *godu* eliminatória |
+| **U** | *guda* carrossel | *gude* gangorra | *gudi* balanço | *gudo* escorregador | *gudu* ioiô |
 
-**Palavras maiores:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfar, *gedehi* berimbau, *gidavi* cabecear, *gidovi* driblar.
+**Palavras maiores:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfar, *gidavi* cabecear, *gidovi* driblar.
 
 ## G-L: Partida de xadrez
 
@@ -295,3 +297,4 @@ Ritmo e altura.
 | *agilu* | entusiasmado | *uliga* | entediado |
 | *aginu* | criativo | *uniga* | repetitivo |
 | *agizu* | ágil | *uziga* | desajeitado |
+| *agigu* | afinado | *ugiga* | desafinado |

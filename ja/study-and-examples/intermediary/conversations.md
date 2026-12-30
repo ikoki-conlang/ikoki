@@ -31,7 +31,7 @@
 | Uku vika te eyi, tizi? | 今日、電気は戻りますか？ |
 | Hi. Hu ake uku bo eti evu. | たぶん。もう作業しているかどうかはわかりません。 |
 | Vike pa bam kulo gi oro ve usila. | 電話の電池がほとんどありません。 |
-| Aina di. Kre uklisu. | 節約して。ろうそくがあります。 |
+| Aina di. Kre zero. | 節約して。ろうそくがあります。 |
 | Igli. Pe vika, nim egi bri zedi. | ありがとう。電気がないと、また星が見えますね。 |
 
 ## 医者で
@@ -117,7 +117,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Visi pa asu gi ki? | 栓抜きはどこですか？ |
-| Di gi pi irfadi, po visi pa bavu. | 引き出しの中に、カトラリーといっしょにあります。 |
+| Di gi pi dazu, po visi pa bavu. | 引き出しの中に、カトラリーといっしょにあります。 |
 | Te avu prasasu po vineri. | 桃のパンケーキを作ります。 |
 | Vasusi pa da vaso hu asu. | このびんのふたが開きません。 |
 | Uku pronosi la profosi iri pi vaka? | 冷蔵庫にマスタードとマヨネーズはありますか？ |
@@ -128,9 +128,9 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Puzusi gi oxido. | 掃除機がこわれています。 |
-| Le kro dasusi. | それなら、ほうきを使ってください。 |
-| Emu pifesi la pemusi. | スポンジと洗剤が必要です。 |
+| Pefa gi oxido. | 掃除機がこわれています。 |
+| Le kro pefe. | それなら、ほうきを使ってください。 |
+| Emu pefo la pefu. | スポンジと洗剤が必要です。 |
 | Bazi da pi irtadi. | これをごみ箱に捨ててください。 |
 | Te ponivi kahe. | 本を積み重ねます。 |
 | Ve ave, mu bosovi pi vasi. | 気をつけて、箱につまずかないでください。 |
@@ -177,7 +177,7 @@
 | Ireri ire odixo tina. | コアラは一日中寝ています。 |
 | Dureru bizi pi dure. | カワウソは川で泳ぎます。 |
 | Pregura gi agesu. | ゴリラはとても強いです。 |
-| Vunari to asu bifisi. | クジャクが尾を広げました。 |
+| Vunari to asu bepi. | クジャクが尾を広げました。 |
 
 ## 遊園地で
 
@@ -206,7 +206,7 @@
 |---|---|
 | Visusi gi ki? | ホッチキスはどこですか？ |
 | Di gi zes dosi pa iko pa be. | あなたの机の上にあります。 |
-| Emu kohisi la kopisi. | 封筒とクリップが必要です。 |
+| Emu kohisi la lafu. | 封筒とクリップが必要です。 |
 | Kre eribo pa basa. | 頭痛がします。 |
 | Visovi dusi ko be isa. | 出るときはドアに鍵をかけてください。 |
 
@@ -282,17 +282,17 @@
 | Viseri avu yudo pi dire. | キツツキが木に穴をあけます。 |
 | Dasuru birivi zos pedi. | モグラは土の下に住んでいます。 |
 | Prifo pa prifori gi usina. | ウズラの卵は小さいです。 |
-| Pi tinu, dirari to dirarivi. | 夜、おおかみが遠ぼえしました。 |
+| Pi tinu, dora to dirarivi. | 夜、おおかみが遠ぼえしました。 |
 | Vide pa beso gi alisu pa prinera. | 手押し車は栗でいっぱいです。 |
 
 ## 公園の遊び場で
 
 | ikoki | 日本語 |
 |---|---|
-| Uku mi eda pu irfesa lu evesu? | すべり台とシーソー、どちらがいいですか？ |
-| Ba mi evesa! | ブランコがいい！ |
-| Bam izize to uvi. | ヨーヨーがこわれました。 |
-| Mu boye. Kre pramusi. | 泣かないで。棒つきキャンディーがありますよ。 |
+| Uku mi eda pu gudo lu gude? | すべり台とシーソー、どちらがいいですか？ |
+| Ba mi gudi! | ブランコがいい！ |
+| Bam gudu to uvi. | ヨーヨーがこわれました。 |
+| Mu boye. Kre primo. | 泣かないで。棒つきキャンディーがありますよ。 |
 | Abo gimo gibi pa padusi. | 私たちはビー玉で遊びます。 |
 
 ## 仕事
@@ -312,9 +312,9 @@
 |---|---|
 | Uku eti to volavi? | もう荷造りしましたか？ |
 | Oro. Ine vaso pa aditu. | もう少しです。魔法瓶がまだです。 |
-| Ukri basisi la vusasu. | 双眼鏡とポケットナイフを持って行ってください。 |
+| Ukri viye la vusasu. | 双眼鏡とポケットナイフを持って行ってください。 |
 | Vusasu hu ma eda pi vada. | ポケットナイフは飛行機に持ち込めません。 |
-| Le ukri ufu basisi. | それなら、双眼鏡だけ持って行ってください。 |
+| Le ukri ufu viye. | それなら、双眼鏡だけ持って行ってください。 |
 
 ## レストランで
 
@@ -325,7 +325,7 @@
 | Pu buhi, vososa pa prenosi. | 飲み物は、レモネードを水差しでお願いします。 |
 | Prefi gi ve promo. | 肉は汁気が多いです。 |
 | Uku kre vusu? | つまようじはありますか？ |
-| Pu prisu, ba mi pramosa po esisi. | デザートは、トッピングつきのドーナツがいいです。 |
+| Pu prisu, ba mi prime po esisi. | デザートは、トッピングつきのドーナツがいいです。 |
 
 ## ジムで
 
@@ -353,9 +353,9 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Ada ine esesu. | ここにコンマが足りません。 |
+| Ada ine hasu. | ここにコンマが足りません。 |
 | La pi ita pa kohe? | 文の終わりは？ |
-| Hakisi, alu di gi haki. | 疑問符です。質問だからです。 |
+| Hesu, alu di gi haki. | 疑問符です。質問だからです。 |
 | Da kuho kre une osivo kuhu la uni oviso kuhu. | この単語には母音が三つ、子音が二つあります。 |
 | Oki ve uno kohesa. | 最初の段落を読んでください。 |
 
@@ -386,10 +386,10 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Gone gi pe gofi. | ギターの音が外れています。 |
+| Gone gi ugiga. | ギターの音が外れています。 |
 | Te gihivi di. | 調律します。 |
 | Uku kre gonesu? | ギターのピックはありますか？ |
-| Gedehi kre ufu uno vela. | ビリンバウの弦は一本だけです。 |
+| Geno kre ufu uno vela. | ビリンバウの弦は一本だけです。 |
 | Bam balo irko utifa kulesi. | 祖父は古いレコードを持っています。 |
 | Bu behi gere pa deba. | みんなが国歌を歌います。 |
 
@@ -446,3 +446,14 @@
 | Prido to izo ez dosi. | 猫はテーブルの上から下りました。 |
 | Gibi to ade oy. | ボールは後ろから来ました。 |
 | Ba oxo. | 私は左にとどまります。 |
+
+## 家の片づけ
+
+| ikoki | 日本語 |
+|---|---|
+| Pefe gi ki? | ほうきはどこですか？ |
+| Yos dusi, epe peti. | ドアの後ろ、ごみの横です。 |
+| Ba gi avevu. Uku ma evi? | とても忙しいです。手伝えますか？ |
+| Ha. Aisu dezi pi daza. | はい。シーツを戸棚に入れてください。 |
+| La vule? | はさみは？ |
+| Pi dazu, epe kihi. | 引き出しの中、ペンの横です。 |

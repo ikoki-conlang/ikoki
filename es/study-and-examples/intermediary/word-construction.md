@@ -10,7 +10,7 @@ Una raíz y una terminación forman una palabra más específica. Las terminacio
 |---|---|---|---|
 | **-si** | objeto | *biti* persona | *bitisi* estatua |
 | **-bi** | persona | *disi* casa | *disibi* mayordomo |
-| **-di** | lugar | *kahe* libro | *kahedi* estantería, librero |
+| **-di** | lugar | *kahe* libro | *dazi* estantería, librero |
 | **-ti** | momento | *tinu* noche | *tinuti* madrugada |
 | **-hi** | sonido o información | *daki* escuela, colegio | *dakihi* matrícula, inscripción |
 | **-vi** | acción | *geri* música | *gerivi* tocar |

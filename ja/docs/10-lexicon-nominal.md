@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · [Español](../../es/docs/10-lexicon-nominal.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 ## 概要
 
-辞書には8,488語あります。3,298語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
+辞書には8,594語あります。3,427語は二音節の名前、1,424語は反対のある性質で、残りは文法、動作、もっと長い単語、複合語です。
 
 - [テーマ別辞書](../dicionario/BY-SUBJECT.md)
 - [CSV](../../dicionario/dicionario.csv) と [JSON](../../dicionario/dicionario.json)。英語、ポルトガル語、スペイン語、日本語の意味がついています。
@@ -25,7 +25,7 @@ _バージョン0.052a_
 |---|---|---|---|
 | **-si** | 物 | *biti* 人 | *bitisi* 像 |
 | **-bi** | 人 | *disi* 家 | *disibi* 執事 |
-| **-di** | 場所 | *kahe* 本 | *kahedi* 本棚 |
+| **-di** | 場所 | *behi* 歌う | *behidi* カラオケ |
 | **-ti** | 時 | *tinu* 夜 | *tinuti* 明け方前 |
 | **-hi** | 音・情報 | *daki* 学校 | *dakihi* 入学手続き |
 | **-vi** | 動作 | *geri* 音楽 | *gerivi* 演奏する |
@@ -35,11 +35,9 @@ _バージョン0.052a_
 
 | 語根 | *-sa*、大きい | *-si*、ふつう | *-su*、小さい |
 |---|---|---|---|
-| *usa* 閉める | *usasa* かんぬき | *usasi* 南京錠 | *usasu* 掛け金 |
-| *efli* 守る | *eflisa* よろい | *eflisi* 手すり | *eflisu* 傘 |
-| *iko* 書く | *ikosa* 黒板 | *ikosi* ペン | *ikosu* チョーク |
+| *gimi* ゲーム | *gimisa* ゲーム機 | *gimisi* アイテム（ゲームの） | *gimisu* コントローラー（ゲームの） |
+| *loze* 魔法 | *lozesa* 魔法の杖（長い） | *lozesi* ポーション | *lozesu* 魔法の杖（短い） |
 | *ope* 回る | *opesa* 地球儀 | *opesi* 円 | *opesu* 輪（わ） |
-| *uso* 分ける | *usosa* 植木ばさみ | *usosi* はさみ | *usosu* かみそり |
 
 生き物では、語尾 *-t* が性別と年齢を表します：*-ta* 雌、*-to* 雄、*-tu* 子ども。*-b* の後では、母音が地位を表します：*duraba*、提督。
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper |  |  |
 | **U** | *kupa* outline | *kupe* diagram | *kupi* chart | *kupo* map |  |
 
-**Longer words:** *kapuvi* to apply for, *kepudi* ticket office, box office, *kopisi* paper clip, *kopivi* to wrap.
+**Longer words:** *kapuvi* to apply for, *kepudi* ticket office, box office, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -187,10 +187,11 @@ Knowledge and speech.
 |---|---|---|---|---|---|
 | **A** | *kaha* novel | *kahe* book | *kahi* poem | *kaho* chapter | *kahu* verse |
 | **E** | *keha* information | *kehe* newspaper | *kehi* story | *keho* magazine | *kehu* news |
+| **I** | *kiha* blackboard | *kihe* chalk | *kihi* pen | *kiho* pencil | *kihu* pencil sharpener |
 | **O** | *koha* language | *kohe* sentence | *kohi* message |  | *kohu* name |
 | **U** | *kuha* alphabet | *kuhe* title | *kuhi* sign | *kuho* word | *kuhu* letter |
 
-**Longer words:** *kahedi* bookshelf, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehibi* historian, *kehivi* to tell, *kehuvi* to report, *kohesa* paragraph, *kohisi* envelope, *kohivi* to send, *kohuvi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line, *kuhusu* syllable, *kuhuvi* to spell.
+**Longer words:** *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehibi* historian, *kehivi* to tell, *kehuvi* to report, *kohesa* paragraph, *kohisi* envelope, *kohivi* to send, *kohuvi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line, *kuhusu* syllable, *kuhuvi* to spell.
 
 ## K-N: Computer and network
 
@@ -226,7 +227,7 @@ Knowledge and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kala* online |  | *kali* connection |  | *kalu* offline |
+| **A** |  |  | *kali* connection |  |  |
 | **E** | *kela* upload |  | *keli* transfer |  | *kelu* download |
 | **I** | *kila* installation | *kile* update | *kili* settings |  | *kilu* uninstallation |
 | **O** | *kola* internet | *kole* platform | *koli* link |  |  |
@@ -292,5 +293,7 @@ Knowledge and height.
 | *akipu* | formal | *upika* | informal |
 | *okivo* | on (switched on) | *oviko* | off (switched off) |
 | *okixo* | solution | *oxiko* | problem |
+| *okilo* | online | *oliko* | offline |
 | *akivu* | experienced | *uvika* | inexperienced |
 | *akixu* | precise | *uxika* | imprecise |
+| *akiyu* | learned | *uyika* | ignorant |

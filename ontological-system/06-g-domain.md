@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -198,11 +198,12 @@ Rhythm and quantity.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gana* orchestra | *gane* band | *gani* musical ensemble | *gano* duet | *ganu* solo |
+| **E** | *gena* electric guitar | *gene* banjo | *geni* mandolin | *geno* berimbau |  |
 | **I** | *gina* rock | *gine* samba | *gini* musical genre | *gino* jazz | *ginu* waltz |
 | **O** | *gona* harp | *gone* acoustic guitar | *goni* plucked instrument | *gono* guitar | *gonu* cavaquinho |
 | **U** | *guna* show | *gune* concert | *guni* live show | *guno* rehearsal | *gunu* improvisation |
 
-**Longer words:** *ganusi* fertilizer, *ganuva* to plow, *ganuvi* to fertilize, *gonesa* banjo, *gonesu* guitar pick, *gonihi* fingering, *gonosi* electric guitar, *gonusi* mandolin, *gunovi* to rehearse, *gunuvi* to improvise music.
+**Longer words:** *ganusi* fertilizer, *ganuva* to plow, *ganuvi* to fertilize, *gonesu* guitar pick, *gonihi* fingering, *gunovi* to rehearse, *gunuvi* to improvise music.
 
 ## G-D: Sports and plays
 
@@ -214,8 +215,9 @@ Rhythm and place.
 | **E** | *geda* karate | *gede* capoeira | *gedi* martial art | *gedo* judo | *gedu* jiu-jitsu |
 | **I** | *gida* header | *gide* throw |  | *gido* dribble | *gidu* slide tackle |
 | **O** | *goda* final | *gode* semifinal | *godi* round | *godo* quarterfinals | *godu* knockout stage |
+| **U** | *guda* carousel, merry-go-round | *gude* seesaw | *gudi* swing | *gudo* playground slide | *gudu* yo-yo |
 
-**Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gedehi* berimbau, *gidavi* to head the ball, *gidovi* to dribble.
+**Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gidavi* to head the ball, *gidovi* to dribble.
 
 ## G-L: Chess game
 
@@ -295,3 +297,4 @@ Rhythm and height.
 | *agilu* | enthusiastic | *uliga* | bored |
 | *aginu* | creative | *uniga* | repetitive |
 | *agizu* | agile | *uziga* | clumsy |
+| *agigu* | in tune | *ugiga* | out of tune |

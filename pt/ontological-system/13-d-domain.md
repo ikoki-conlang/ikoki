@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -97,6 +97,9 @@ Lugar e ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* estádio | *dage* ginásio | *dagi* quadra | *dago* academia de ginástica | *dagu* piscina |
+| **E** | *dega* portão |  | *degi* fechadura | *dego* maçaneta | *degu* dobradiça |
+| **I** | *diga* tranca |  | *digi* cadeado |  | *digu* trinco |
+| **O** | *doga* vitral |  | *dogi* cortina |  | *dogu* claraboia |
 
 ## D-V: Vias
 
@@ -105,6 +108,7 @@ Lugar e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dava* rodovia | *dave* avenida | *davi* caminho | *davo* rua | *davu* beco, ruela |
+| **E** | *deva* ponte | *deve* túnel | *devi* calçada | *devo* trilha | *devu* lombada, quebra-molas |
 | **I** | *diva* acesso | *dive* atalho | *divi* travessia | *divo* desvio | *divu* bloqueio |
 
 **Palavras maiores:** *davidu* acostamento, *divuvi* bloquear.
@@ -116,10 +120,12 @@ Lugar e vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dara* universo | *dare* sol | *dari* céu | *daro* lua |  |
+| **E** | *dera* erva |  | *deri* muda, de planta |  | *deru* erva daninha |
 | **I** | *dira* floresta | *dire* árvore | *diri* natureza | *diro* galho | *diru* folha |
+| **O** | *dora* lobo | *dore* onça | *dori* hiena | *doro* corvo |  |
 | **U** | *dura* mar | *dure* rio | *duri* lago | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *darera* girassol, *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirare* onça, *dirari* lobo, *dirarivi* uivar, *diraru* coiote, *direbi* druida, *direra* carvalho, *direrasu* bolota (do carvalho), *direri* orquídea, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra, *durori* truta.
+**Palavras maiores:** *darera* girassol, *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirarivi* uivar, *diraru* coiote, *direbi* druida, *direra* carvalho, *direrasu* bolota (do carvalho), *direri* orquídea, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra, *durori* truta.
 
 ## D-S: Partes da casa
 
@@ -133,7 +139,7 @@ Lugar e forma.
 | **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* cadeira | *dosu* banqueta |
 | **U** | *dusa* corredor | *duse* escada | *dusi* porta | *duso* janela | *dusu* degrau |
 
-**Palavras maiores:** *dasasu* beiral, *dasihi* grafite, pichação, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasusi* vassoura, *dasusu* rodo, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disiri* pardal, *disiru* caracol, caramujo, *disisi* móvel, mobília, *dosasa* colchão, *dosase* lençol, *dosasi* manta, cobertor, *dosasu* travesseiro, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada, *dusisa* portão, *dusisu* dobradiça, *dusosa* vitral, *dusoso* claraboia.
+**Palavras maiores:** *dasasu* beiral, *dasihi* grafite, pichação, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disiri* pardal, *disisi* móvel, mobília, *dosesu* poltrona, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -202,8 +208,9 @@ Lugar e profundidade.
 |---|---|---|---|---|---|
 | **A** | *daya* terremoto | *daye* incêndio | *dayi* desastre natural | *dayo* enchente | *dayu* deslizamento |
 | **E** | *deya* resgate | *deye* socorro | *deyi* emergência | *deyo* acidente | *deyu* desastre |
+| **I** | *diya* hospital | *diye* pronto-socorro | *diyi* clínica | *diyo* consultório |  |
 
-**Palavras maiores:** *deyavi* resgatar, *deyidi* pronto-socorro, *deyovi* colidir, bater o carro.
+**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro.
 
 ## D-Z: Destino da alma
 
@@ -211,6 +218,8 @@ Lugar e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *daza* armário | *daze* guarda-roupa | *dazi* estante | *dazo* prateleira | *dazu* gaveta |
+| **E** | *deza* colchão | *deze* manta, cobertor | *dezi* lençol | *dezo* travesseiro | *dezu* berço |
 | **I** |  |  | *dizi* destino da alma |  |  |
 
 ## Contrários com D
@@ -230,6 +239,8 @@ Lugar e altura.
 | *odixo* | inteiro | *oxido* | quebrado |
 | *odino* | completo | *onido* | incompleto |
 | *odizo* | paraíso | *ozido* | inferno |
+| *odiyo* | urbano | *oyido* | rural |
+| *odilo* | nacional | *olido* | estrangeiro, exótico |
 | *adivu* | controlado | *uvida* | descontrolado |
 | *abidu* | jovem | *udiba* | idoso |
 | *adiru* | capaz | *urida* | incapaz |
@@ -238,3 +249,4 @@ Lugar e altura.
 | *adizu* | permissivo | *uzida* | rígido |
 | *adipu* | acessível | *upida* | inacessível |
 | *adihu* | saboroso | *uhida* | sem gosto |
+| *adidu* | central | *udida* | periférico, afastado do centro |

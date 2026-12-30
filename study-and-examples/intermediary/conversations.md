@@ -31,7 +31,7 @@
 | Uku vika te eyi, tizi? | Will the electricity come back, today? |
 | Hi. Hu ake uku bo eti evu. | Maybe. I don't know if they are already working. |
 | Vike pa bam kulo gi oro ve usila. | My phone battery is almost empty. |
-| Aina di. Kre uklisu. | Save it. I have candles. |
+| Aina di. Kre zero. | Save it. I have candles. |
 | Igli. Pe vika, nim egi bri zedi. | Thank you. Without electricity, we see the stars again. |
 
 ## At the doctor
@@ -117,7 +117,7 @@
 | Ikoki | English |
 |---|---|
 | Visi pa asu gi ki? | Where is the opener? |
-| Di gi pi irfadi, po visi pa bavu. | It is in the drawer, with the cutlery. |
+| Di gi pi dazu, po visi pa bavu. | It is in the drawer, with the cutlery. |
 | Te avu prasasu po vineri. | I am going to make pancakes with peach. |
 | Vasusi pa da vaso hu asu. | The lid of this bottle does not open. |
 | Uku pronosi la profosi iri pi vaka? | Is there mustard and mayonnaise in the fridge? |
@@ -128,9 +128,9 @@
 
 | Ikoki | English |
 |---|---|
-| Puzusi gi oxido. | The vacuum cleaner is broken. |
-| Le kro dasusi. | Then use the broom. |
-| Emu pifesi la pemusi. | I need a sponge and dish soap. |
+| Pefa gi oxido. | The vacuum cleaner is broken. |
+| Le kro pefe. | Then use the broom. |
+| Emu pefo la pefu. | I need a sponge and dish soap. |
 | Bazi da pi irtadi. | Throw this in the trash can. |
 | Te ponivi kahe. | I am going to stack the books. |
 | Ve ave, mu bosovi pi vasi. | Careful, do not trip on the box. |
@@ -177,7 +177,7 @@
 | Ireri ire odixo tina. | The koala sleeps all day. |
 | Dureru bizi pi dure. | The otter swims in the river. |
 | Pregura gi agesu. | The gorilla is very strong. |
-| Vunari to asu bifisi. | The peacock opened its tail. |
+| Vunari to asu bepi. | The peacock opened its tail. |
 
 ## At the amusement park
 
@@ -206,7 +206,7 @@
 |---|---|
 | Visusi gi ki? | Where is the stapler? |
 | Di gi zes dosi pa iko pa be. | It is on your desk. |
-| Emu kohisi la kopisi. | I need an envelope and a paper clip. |
+| Emu kohisi la lafu. | I need an envelope and a paper clip. |
 | Kre eribo pa basa. | I have a headache. |
 | Visovi dusi ko be isa. | Lock the door when you leave. |
 
@@ -282,17 +282,17 @@
 | Viseri avu yudo pi dire. | The woodpecker makes a hole in the tree. |
 | Dasuru birivi zos pedi. | The mole lives under the ground. |
 | Prifo pa prifori gi usina. | The quail egg is small. |
-| Pi tinu, dirari to dirarivi. | At night, a wolf howled. |
+| Pi tinu, dora to dirarivi. | At night, a wolf howled. |
 | Vide pa beso gi alisu pa prinera. | The wheelbarrow is full of chestnuts. |
 
 ## At the playground
 
 | Ikoki | English |
 |---|---|
-| Uku mi eda pu irfesa lu evesu? | Do you want to go on the slide or the seesaw? |
-| Ba mi evesa! | I want the swing! |
-| Bam izize to uvi. | My yo-yo broke. |
-| Mu boye. Kre pramusi. | Do not cry. I have a lollipop. |
+| Uku mi eda pu gudo lu gude? | Do you want to go on the slide or the seesaw? |
+| Ba mi gudi! | I want the swing! |
+| Bam gudu to uvi. | My yo-yo broke. |
+| Mu boye. Kre primo. | Do not cry. I have a lollipop. |
 | Abo gimo gibi pa padusi. | We play marbles. |
 
 ## Jobs
@@ -312,9 +312,9 @@
 |---|---|
 | Uku eti to volavi? | Did you already pack? |
 | Oro. Ine vaso pa aditu. | Almost. The thermos is missing. |
-| Ukri basisi la vusasu. | Take the binoculars and the pocketknife. |
+| Ukri viye la vusasu. | Take the binoculars and the pocketknife. |
 | Vusasu hu ma eda pi vada. | The pocketknife cannot go on the plane. |
-| Le ukri ufu basisi. | Then take only the binoculars. |
+| Le ukri ufu viye. | Then take only the binoculars. |
 
 ## At the restaurant
 
@@ -325,7 +325,7 @@
 | Pu buhi, vososa pa prenosi. | To drink, a pitcher of lemonade. |
 | Prefi gi ve promo. | The meat is juicy. |
 | Uku kre vusu? | Do you have a toothpick? |
-| Pu prisu, ba mi pramosa po esisi. | For dessert, I want a donut with frosting. |
+| Pu prisu, ba mi prime po esisi. | For dessert, I want a donut with frosting. |
 
 ## At the gym
 
@@ -353,9 +353,9 @@
 
 | Ikoki | English |
 |---|---|
-| Ada ine esesu. | A comma is missing here. |
+| Ada ine hasu. | A comma is missing here. |
 | La pi ita pa kohe? | And at the end of the sentence? |
-| Hakisi, alu di gi haki. | A question mark, because it is a question. |
+| Hesu, alu di gi haki. | A question mark, because it is a question. |
 | Da kuho kre une osivo kuhu la uni oviso kuhu. | This word has three vowels and two consonants. |
 | Oki ve uno kohesa. | Read the first paragraph. |
 
@@ -386,10 +386,10 @@
 
 | Ikoki | English |
 |---|---|
-| Gone gi pe gofi. | The guitar is out of tune. |
+| Gone gi ugiga. | The guitar is out of tune. |
 | Te gihivi di. | I am going to tune it. |
 | Uku kre gonesu? | Do you have a guitar pick? |
-| Gedehi kre ufu uno vela. | The berimbau has only one string. |
+| Geno kre ufu uno vela. | The berimbau has only one string. |
 | Bam balo irko utifa kulesi. | My grandfather keeps an old vinyl record. |
 | Bu behi gere pa deba. | Everyone sings the national anthem. |
 
@@ -446,3 +446,14 @@
 | Prido to izo ez dosi. | The cat went down off the table. |
 | Gibi to ade oy. | The ball came from behind. |
 | Ba oxo. | I stay on the left. |
+
+## Tidying the house
+
+| Ikoki | English |
+|---|---|
+| Pefe gi ki? | Where is the broom? |
+| Yos dusi, epe peti. | Behind the door, next to the trash. |
+| Ba gi avevu. Uku ma evi? | I am very busy. Can you help? |
+| Ha. Aisu dezi pi daza. | Yes. Put the sheet in the cupboard. |
+| La vule? | And the scissors? |
+| Pi dazu, epe kihi. | In the drawer, next to the pen. |

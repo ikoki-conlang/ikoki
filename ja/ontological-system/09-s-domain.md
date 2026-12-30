@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.052a_
 | **O** | *sopa* 核融合 | *sope* 核分裂 | *sopi* 化学反応 | *sopo* 酸化 | *sopu* 腐食 |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sapesi* オゾン、*sepuri* さそり、*sepusi* 農薬、*sepuvi* 毒を盛る、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
+**もっと長い単語：** *sapesi* オゾン、*sepusi* 農薬、*sepuvi* 毒を盛る、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
 
 ## S-T：力と波
 
@@ -137,7 +137,7 @@ _バージョン0.052a_
 | **O** |  |  | *sosi* 角 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sisasi* 定規、*sisiva* ベクトル、*sisivi* 下線を引く、*sosisi* 分度器。
+**もっと長い単語：** *sisiva* ベクトル、*sisivi* 下線を引く。
 
 ## S-F：色
 
@@ -239,3 +239,4 @@ _バージョン0.052a_
 | *osivo* | 開いている | *oviso* | 閉まっている |
 | *asivu* | つやつやした | *uvisa* | つや消しの |
 | *asiyu* | 鮮明な | *uyisa* | ぼやけた |
+| *asisu* | 対称的な | *usisa* | 非対称の |

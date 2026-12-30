@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -121,6 +121,9 @@ Depth and links.
 | *osiyo* | external | *oyiso* | internal |
 | *oviyo* | active | *oyivo* | passive |
 | *ofiyo* | absolute | *oyifo* | relative (not absolute) |
+| *odiyo* | urban | *oyido* | rural |
 | *aviyu* | efficient | *uyiva* | inefficient |
 | *afiyu* | discreet | *uyifa* | flashy |
 | *asiyu* | sharp (image) | *uyisa* | blurry |
+| *ayiyu* | sensitive | *uyiya* | insensitive |
+| *akiyu* | learned | *uyika* | ignorant |

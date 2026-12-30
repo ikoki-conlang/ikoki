@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ _バージョン0.052a_
 | **O** | *hoka* 雄弁術 |  | *hoki* 話し方 | *hoko* なまり | *hoku* スラング |
 | **U** |  |  | *huki* 答え |  |  |
 
-**もっと長い単語：** *hakisi* 疑問符、*hakivi* 尋問する、*hekivi* 対話する、*hikasi* 感嘆符、*hikisa* メガホン、*hikuku* のどを鳴らす（猫が）。
+**もっと長い単語：** *hakivi* 尋問する、*hekivi* 対話する、*hikisa* メガホン、*hikuku* のどを鳴らす（猫が）。
 
 ## H-B：法廷で話す人
 
@@ -131,6 +131,8 @@ _バージョン0.052a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *hasa* 終止符、句点 | *hase* セミコロン |  |  | *hasu* コンマ、読点 |
+| **E** | *hesa* 感嘆符 |  | *hesi* 引用符、かぎかっこ |  | *hesu* 疑問符 |
 | **O** | *hosa* 動詞 | *hose* 副詞 | *hosi* 文法 | *hoso* 形容詞 | *hosu* 名詞 |
 
 ## H-F：どのくらい言い切るか
@@ -240,6 +242,8 @@ _バージョン0.052a_
 | *odiho* | 出席している | *ohido* | 欠席している |
 | *abihu* | 徳のある | *uhiba* | 欠点のある |
 | *ohilo* | 守り | *oliho* | 非難 |
+| *ohiro* | 明かされた | *oriho* | 秘密の |
 | *ahivu* | 責任感のある | *uviha* | 無責任な |
 | *ahilu* | 従順な | *uliha* | 反抗的な |
 | *adihu* | 味わい深い | *uhida* | 味気ない |
+| *ahihu* | 流ちょうな | *uhiha* | たどたどしい |

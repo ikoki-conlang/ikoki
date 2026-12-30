@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -198,11 +198,12 @@ _バージョン0.052a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gana* オーケストラ | *gane* バンド | *gani* 合奏団 | *gano* 二重奏 | *ganu* 独奏 |
+| **E** | *gena* エレキギター | *gene* バンジョー | *geni* マンドリン | *geno* ビリンバウ |  |
 | **I** | *gina* ロック（音楽） | *gine* サンバ | *gini* 音楽のジャンル | *gino* ジャズ | *ginu* ワルツ |
 | **O** | *gona* ハープ | *gone* アコースティックギター | *goni* 弦をはじく楽器 | *gono* ギター | *gonu* カヴァキーニョ（小型ギター） |
 | **U** | *guna* ショー | *gune* コンサート | *guni* ライブ | *guno* リハーサル | *gunu* 即興 |
 
-**もっと長い単語：** *ganusi* 肥料、*ganuva* 耕す、*ganuvi* 肥料をやる、*gonesa* バンジョー、*gonesu* ギターのピック、*gonihi* 運指、*gonosi* エレキギター、*gonusi* マンドリン、*gunovi* リハーサルをする、*gunuvi* 即興で演奏する。
+**もっと長い単語：** *ganusi* 肥料、*ganuva* 耕す、*ganuvi* 肥料をやる、*gonesu* ギターのピック、*gonihi* 運指、*gunovi* リハーサルをする、*gunuvi* 即興で演奏する。
 
 ## G-D：競技とプレー
 
@@ -214,8 +215,9 @@ _バージョン0.052a_
 | **E** | *geda* 空手 | *gede* カポエイラ | *gedi* 武道 | *gedo* 柔道 | *gedu* 柔術 |
 | **I** | *gida* ヘディング | *gide* シュート |  | *gido* ドリブル | *gidu* スライディングタックル |
 | **O** | *goda* 決勝 | *gode* 準決勝 | *godi* 回戦 | *godo* 準々決勝 | *godu* 決勝トーナメント |
+| **U** | *guda* メリーゴーラウンド | *gude* シーソー | *gudi* ぶらんこ | *gudo* すべり台 | *gudu* ヨーヨー |
 
-**もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gedehi* ビリンバウ、*gidavi* ヘディングする、*gidovi* ドリブルする。
+**もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidovi* ドリブルする。
 
 ## G-L：チェスの対局
 
@@ -295,3 +297,4 @@ _バージョン0.052a_
 | *agilu* | わくわくしている | *uliga* | 退屈した |
 | *aginu* | 創造的な | *uniga* | 単調な |
 | *agizu* | 機敏な | *uziga* | ぎこちない |
+| *agigu* | 調子の合った | *ugiga* | 音の外れた |

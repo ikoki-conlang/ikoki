@@ -8,8 +8,8 @@ There is often more than one good answer. These are the ones used in the example
 
 ## From Ikoki
 
-1. *Bi evu pi iroda.*
-2. *To uda vofi su iroda.*
+1. *Bi evu pi diya.*
+2. *To uda vofi su diya.*
 3. *Domu gi ki?*
 4. *Gami to ita.*
 5. *Vedo to iga ada.*
@@ -58,6 +58,6 @@ There is often more than one good answer. These are the ones used in the example
 7. *Uku kre epibo?*
 8. *Ope xe pi dubo.*
 9. *Uku be gi afimu?*
-10. *Ope xo uta eposi.*
+10. *Ope xo uta deva.*
 
 </details>

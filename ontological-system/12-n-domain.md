@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -147,7 +147,7 @@ Quantity and form.
 | **O** | *nosa* ton | *nose* kilogram | *nosi* weight | *noso* gram | *nosu* milligram |
 | **U** | *nusa* crowd | *nuse* set | *nusi* group | *nuso* pair | *nusu* individual |
 
-**Longer words:** *nisesu* tape measure, *nosidi* weighing scale, *nosisi* dumbbell, *nosisu* counterweight, *nosivi* to weigh, *nusobi* couple.
+**Longer words:** *nosisi* dumbbell, *nosisu* counterweight, *nosivi* to weigh, *nusobi* couple.
 
 ## N-F: Mathematics
 
@@ -246,6 +246,7 @@ Quantity and height.
 |---|---|---|---|---|---|
 | **A** | *naza* cubic meter |  | *nazi* liter |  | *nazu* milliliter |
 | **E** | *neza* square kilometer | *neze* hectare | *nezi* square meter |  | *nezu* square centimeter |
+| **I** | *niza* weighing scale | *nize* tape measure | *nizi* ruler | *nizo* stopwatch | *nizu* protractor |
 
 ## Opposites with N
 
@@ -270,3 +271,4 @@ Quantity and height.
 | *adinu* | dense | *unida* | sparse |
 | *aginu* | creative | *uniga* | repetitive |
 | *apinu* | solid (not hollow) | *unipa* | hollow |
+| *aninu* | productive | *unina* | unproductive |

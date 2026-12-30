@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Habla y conocimiento.
 | **O** | *hoka* oratoria |  | *hoki* lenguaje | *hoko* acento (al hablar) | *hoku* jerga |
 | **U** |  |  | *huki* respuesta |  |  |
 
-**Palabras más largas:** *hakisi* signo de interrogación, *hakivi* interrogar, *hekivi* dialogar, *hikasi* signo de exclamación, *hikisa* megáfono, *hikuku* ronronear.
+**Palabras más largas:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megáfono, *hikuku* ronronear.
 
 ## H-B: Quién habla en el tribunal
 
@@ -131,6 +131,8 @@ Habla y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *hasa* punto final | *hase* punto y coma |  |  | *hasu* coma (el signo) |
+| **E** | *hesa* signo de exclamación |  | *hesi* comillas |  | *hesu* signo de interrogación |
 | **O** | *hosa* verbo | *hose* adverbio | *hosi* gramática | *hoso* adjetivo | *hosu* sustantivo |
 
 ## H-F: Con qué fuerza se afirma
@@ -240,6 +242,8 @@ Habla y altura.
 | *odiho* | presente | *ohido* | ausente |
 | *abihu* | virtuoso | *uhiba* | defectuoso |
 | *ohilo* | defensa | *oliho* | acusación |
+| *ohiro* | revelado | *oriho* | secreto |
 | *ahivu* | responsable | *uviha* | irresponsable |
 | *ahilu* | obediente | *uliha* | desobediente |
 | *adihu* | sabroso | *uhida* | soso |
+| *ahihu* | fluido | *uhiha* | titubeante |

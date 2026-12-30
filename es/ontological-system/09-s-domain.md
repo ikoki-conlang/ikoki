@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma y materia.
 | **O** | *sopa* fusión nuclear | *sope* fisión nuclear | *sopi* reacción química | *sopo* oxidación | *sopu* corrosión |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palabras más largas:** *sapesi* ozono, *sepuri* escorpión, alacrán, *sepusi* pesticida, *sepuvi* envenenar, *sipidi* gasolinera, *sipidu* tanque, *sopivi* reaccionar químicamente, *sopovi* oxidar.
+**Palabras más largas:** *sapesi* ozono, *sepusi* pesticida, *sepuvi* envenenar, *sipidi* gasolinera, *sipidu* tanque, *sopivi* reaccionar químicamente, *sopovi* oxidar.
 
 ## S-T: Fuerzas y ondas
 
@@ -137,7 +137,7 @@ Forma y forma.
 | **O** |  |  | *sosi* ángulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de una figura | *suso* cateto | *susu* vértice |
 
-**Palabras más largas:** *sisasi* regla (para medir), *sisiva* vector, *sisivi* subrayar, *sosisi* transportador (de ángulos).
+**Palabras más largas:** *sisiva* vector, *sisivi* subrayar.
 
 ## S-F: Colores
 
@@ -239,3 +239,4 @@ Forma y altura.
 | *osivo* | abierto | *oviso* | cerrado |
 | *asivu* | brillante | *uvisa* | sin brillo |
 | *asiyu* | nítido | *uyisa* | borroso |
+| *asisu* | simétrico | *usisa* | asimétrico |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -97,6 +97,9 @@ _バージョン0.052a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* スタジアム | *dage* 体育館 | *dagi* コート（競技の） | *dago* ジム | *dagu* プール |
+| **E** | *dega* 門 |  | *degi* 錠、鍵穴 | *dego* ドアノブ | *degu* ちょうつがい |
+| **I** | *diga* かんぬき |  | *digi* 南京錠 |  | *digu* 掛け金 |
+| **O** | *doga* ステンドグラス |  | *dogi* カーテン |  | *dogu* 天窓 |
 
 ## D-V：道
 
@@ -105,6 +108,7 @@ _バージョン0.052a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dava* 高速道路 | *dave* 大通り | *davi* 道 | *davo* 通り | *davu* 路地 |
+| **E** | *deva* 橋 | *deve* トンネル | *devi* 歩道 | *devo* 小道、山道 | *devu* 減速帯 |
 | **I** | *diva* 入口 | *dive* 近道 | *divi* 交差点 | *divo* 回り道 | *divu* 通行止め |
 
 **もっと長い単語：** *davidu* 路肩、*divuvi* ふさぐ。
@@ -116,10 +120,12 @@ _バージョン0.052a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dara* 宇宙 | *dare* 太陽 | *dari* 空 | *daro* 月（空の） |  |
+| **E** | *dera* ハーブ、薬草 |  | *deri* 苗 |  | *deru* 雑草 |
 | **I** | *dira* 森 | *dire* 木 | *diri* 自然 | *diro* 枝 | *diru* 葉 |
+| **O** | *dora* おおかみ | *dore* ジャガー | *dori* ハイエナ | *doro* からす |  |
 | **U** | *dura* 海 | *dure* 川 | *duri* 湖 | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *darera* ひまわり、*dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirare* ジャガー、*dirari* おおかみ、*dirarivi* 遠ぼえする、*diraru* コヨーテ、*direbi* ドルイド、*direra* オーク（かしの木）、*direrasu* どんぐり、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
+**もっと長い単語：** *darera* ひまわり、*dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirarivi* 遠ぼえする、*diraru* コヨーテ、*direbi* ドルイド、*direra* オーク（かしの木）、*direrasu* どんぐり、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
 
 ## D-S：家の部分
 
@@ -133,7 +139,7 @@ _バージョン0.052a_
 | **O** | *dosa* ベッド | *dose* ソファ | *dosi* テーブル | *doso* いす | *dosu* スツール |
 | **U** | *dusa* 廊下 | *duse* 階段 | *dusi* ドア | *duso* 窓 | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasusi* ほうき、*dasusu* 水切りワイパー、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disiri* すずめ、*disiru* かたつむり、*disisi* 家具、*dosasa* マットレス、*dosase* シーツ、*dosasi* 毛布、*dosasu* 枕、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー、*dusisa* 門、*dusisu* ちょうつがい、*dusosa* ステンドグラス、*dusoso* 天窓。
+**もっと長い単語：** *dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disiri* すずめ、*disisi* 家具、*dosesu* ひじ掛け椅子、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -202,8 +208,9 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **A** | *daya* 地震 | *daye* 火事 | *dayi* 自然災害 | *dayo* 洪水 | *dayu* 土砂崩れ |
 | **E** | *deya* 救助 | *deye* 手当て | *deyi* 緊急事態 | *deyo* 事故 | *deyu* 災害 |
+| **I** | *diya* 病院 | *diye* 救急外来 | *diyi* 診療所 | *diyo* 診察室、医院 |  |
 
-**もっと長い単語：** *deyavi* 救助する、*deyidi* 救急外来、*deyovi* 衝突する。
+**もっと長い単語：** *deyavi* 救助する、*deyovi* 衝突する。
 
 ## D-Z：魂の行き先
 
@@ -211,6 +218,8 @@ _バージョン0.052a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *daza* 戸棚、たんす | *daze* 洋服だんす、クローゼット | *dazi* 本棚 | *dazo* 棚 | *dazu* 引き出し |
+| **E** | *deza* マットレス | *deze* 毛布 | *dezi* シーツ | *dezo* 枕 | *dezu* ゆりかご、ベビーベッド |
 | **I** |  |  | *dizi* 魂の行き先 |  |  |
 
 ## Dのある反対語
@@ -230,6 +239,8 @@ _バージョン0.052a_
 | *odixo* | 無傷の | *oxido* | 壊れた |
 | *odino* | 完成した | *onido* | 不完全な |
 | *odizo* | 楽園 | *ozido* | 地獄 |
+| *odiyo* | 都会の | *oyido* | 田舎の |
+| *odilo* | 国内の | *olido* | 外国の、外国人 |
 | *adivu* | 管理された | *uvida* | 抑えのきかない |
 | *abidu* | 若い | *udiba* | 年をとった |
 | *adiru* | 能力のある | *urida* | 能力のない |
@@ -238,3 +249,4 @@ _バージョン0.052a_
 | *adizu* | 寛大な | *uzida* | 厳格な |
 | *adipu* | 利用しやすい | *upida* | 手の届かない |
 | *adihu* | 味わい深い | *uhida* | 味気ない |
+| *adidu* | 中央の | *udida* | 周辺の |

@@ -10,7 +10,7 @@
 |---|---|---|---|
 | **-si** | 物 | *biti* 人 | *bitisi* 像 |
 | **-bi** | 人 | *disi* 家 | *disibi* 執事 |
-| **-di** | 場所 | *kahe* 本 | *kahedi* 本棚 |
+| **-di** | 場所 | *kahe* 本 | *dazi* 本棚 |
 | **-ti** | 時 | *tinu* 夜 | *tinuti* 明け方前 |
 | **-hi** | 音・情報 | *daki* 学校 | *dakihi* 入学手続き |
 | **-vi** | 動作 | *geri* 音楽 | *gerivi* 演奏する |

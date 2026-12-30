@@ -48,11 +48,11 @@
 | Kuhi hu gi visi. | 記号は物そのものではありません。 |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
 
-## 病院で · Pi Iroda
+## 病院で · Pi Diya
 
 | ikoki | 日本語 |
 |---|---|
-| Veza to adi pu deyidi, po beto pa danu tanu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 |
+| Veza to adi pu diye, po beto pa danu tanu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 |
 | Vepa to burevi bim bede, ete una tuna. | 外科医は四時間かけて、彼の心臓を手術しました。 |
 | Ti, bi gi pi prexa. | 今、彼は集中治療室にいます。 |

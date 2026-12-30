@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -129,9 +129,11 @@ Side and height.
 | *otixo* | victory | *oxito* | defeat |
 | *okixo* | solution | *oxiko* | problem |
 | *olixo* | blessing | *oxilo* | curse |
+| *obixo* | right-handed | *oxibo* | left-handed |
 | *arixu* | thriving | *uxira* | suffering |
 | *akixu* | precise | *uxika* | imprecise |
 | *amixu* | relaxed | *uxima* | tense |
 | *atixu* | patient (not in a hurry) | *uxita* | impatient |
 | *adixu* | natural | *uxida* | artificial |
 | *alixu* | well-groomed | *uxila* | slovenly |
+| *axixu* | compassionate | *uxixa* | merciless |

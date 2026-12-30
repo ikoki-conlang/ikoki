@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -88,7 +88,7 @@ Sentimento e ritmo.
 | **E** |  |  | *megi* necessidade |  | *megu* enjoo |
 | **I** | *miga* ambição | *mige* interesse | *migi* vontade |  |  |
 
-**Palavras maiores:** *epiboti* jejum, *magevi* apreciar, *magivi* desejar, *magofi* homossexual, *magosi* ímã, *migivi* ter vontade de.
+**Palavras maiores:** *epiboti* jejum, *magevi* apreciar, *magivi* desejar, *magofi* homossexual, *migivi* ter vontade de.
 
 ## M-V: Poder e vontade
 
@@ -199,4 +199,5 @@ Sentimento e altura.
 | *amipu* | obrigatório | *upima* | opcional |
 | *aminu* | barato | *unima* | caro |
 | *omixo* | voluntário | *oximo* | forçado |
+| *obimo* | legal, conforme a lei | *omibo* | ilegal |
 | *amixu* | relaxado | *uxima* | tenso |

@@ -10,7 +10,7 @@ Uma raiz e um final formam uma palavra mais específica. Os finais estão no [l�
 |---|---|---|---|
 | **-si** | objeto | *biti* pessoa | *bitisi* estátua |
 | **-bi** | pessoa | *disi* casa | *disibi* mordomo |
-| **-di** | lugar | *kahe* livro | *kahedi* estante |
+| **-di** | lugar | *kahe* livro | *dazi* estante |
 | **-ti** | momento | *tinu* noite | *tinuti* madrugada |
 | **-hi** | som ou informação | *daki* escola, colégio | *dakihi* matrícula, inscrição |
 | **-vi** | ação | *geri* música | *gerivi* tocar |

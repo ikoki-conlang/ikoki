@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -60,6 +60,7 @@ _バージョン0.052a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *peta* がれき |  | *peti* ごみ |  |  |
 | **I** |  |  | *piti* 交渉 |  |  |
 | **O** | *pota* 化石 | *pote* さび | *poti* 残りかす | *poto* 灰 | *potu* すす |
 
@@ -85,7 +86,7 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **E** | *pema* プラスチック | *peme* ゴム | *pemi* 工作用粘土 | *pemo* ジェル | *pemu* 泡 |
 
-**もっと長い単語：** *pemisi* 石こう、*pemusi* 洗剤。
+**もっと長い単語：** *pemisi* 石こう。
 
 ## P-G：火
 
@@ -95,7 +96,7 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **U** | *puga* たき火 | *puge* 炎 | *pugi* 火 | *pugo* 炭火 | *pugu* 火花 |
 
-**もっと長い単語：** *pugesi* 松明、たいまつ、*pugesu* ライター、*pugihi* 花火、*pugiva* 溶岩、*pugivi* 燃やす。
+**もっと長い単語：** *pugesu* ライター、*pugihi* 花火、*pugiva* 溶岩、*pugivi* 燃やす。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -124,9 +125,9 @@ _バージョン0.052a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *pefa* 掃除機 | *pefe* ほうき | *pefi* 水切りワイパー | *pefo* スポンジ | *pefu* 洗剤 |
 | **I** | *pifa* ずぶぬれにする | *pife* ぬらす | *pifi* 湿らせる | *pifo* 乾かす | *pifu* からからに乾かす |
 
-**もっと長い単語：** *pifesi* スポンジ。
 
 
 ## P-N：かけらと山
@@ -179,7 +180,7 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶 | *payo* 象牙 | *payu* 大理石 |
 
-**もっと長い単語：** *payeri* 牡蠣、*payeru* ムール貝、*payiri* 琥珀、*payosi* きば、*payuda* さんご礁、*payuri* サンゴ。
+**もっと長い単語：** *payeri* 牡蠣、*payeru* ムール貝、*payiri* 琥珀、*payuda* さんご礁、*payuri* サンゴ。
 
 ## P-Z：空気と煙
 
@@ -189,7 +190,7 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **U** | *puza* 煙 | *puze* 蒸気 | *puzi* 空気 |  | *puzu* 真空 |
 
-**もっと長い単語：** *puzadi* 煙突、*puzasi* ウイスキー、*puzevi* 蒸発する、*puziva* 息を切らす、*puzusi* 掃除機。
+**もっと長い単語：** *puzadi* 煙突、*puzasi* ウイスキー、*puzevi* 蒸発する、*puziva* 息を切らす。
 
 ## Pのある反対語
 
@@ -216,3 +217,4 @@ _バージョン0.052a_
 | *adipu* | 利用しやすい | *upida* | 手の届かない |
 | *apinu* | 中身の詰まった | *unipa* | 空洞の |
 | *apilu* | べたべたした | *ulipa* | つるつるした、滑りやすい |
+| *apipu* | ぱりぱりの | *upipa* | ふにゃふにゃの |

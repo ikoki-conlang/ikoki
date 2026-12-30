@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Person and time.
 | **O** | *bota* girl |  | *boti* child | *boto* boy | *botu* toddler |
 | **U** | *buta* baby |  | *buti* baby | *buto* baby |  |
 
-**Longer words:** *betari* mermaid, *bitisi* statue, *butadi* cradle, *butari* stork, *butasi* diaper.
+**Longer words:** *betari* mermaid, *bitisi* statue, *butari* stork, *butasi* diaper.
 
 ## B-K: Disease and diagnosis
 
@@ -99,13 +99,17 @@ Person and feeling.
 
 **Longer words:** *bimivi* to be worth.
 
-## B-G: Temperament
+## B-G: Details of the body and temperament
 
 Person and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *baga* eyelid | *bage* pupil of the eye | *bagi* nostril | *bago* gums (of the mouth) | *bagu* lip |
+| **E** | *bega* armpit |  | *begi* fist | *bego* palm of the hand, palm | *begu* nail, fingernail |
 | **I** |  |  | *bigi* temperament |  |  |
+| **O** | *boga* thigh | *boge* calf of the leg | *bogi* ankle | *bogo* heel | *bogu* sole of the foot |
+| **U** | *buga* skeleton | *buge* spine, backbone | *bugi* collarbone |  |  |
 
 ## B-V: Gestures and senses
 
@@ -119,7 +123,7 @@ Person and making.
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly | *bovu* to kneel |
 | **U** | *buva* to kick | *buve* to lean | *buvi* to step on |  |  |
 
-**Longer words:** *bavibi* observer, *bavori* basil, *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevasi* wing, *bevati* flight, *bevidi* handle, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *boviti* parade, *bovivu* to limp, *bovori* sloth.
+**Longer words:** *bavibi* observer, *bavori* basil, *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *boviti* parade, *bovivu* to limp, *bovori* sloth.
 
 ## B-R: Health and life
 
@@ -146,7 +150,7 @@ Person and form.
 | **I** | *bisa* neck | *bise* chest | *bisi* body | *biso* belly | *bisu* waist |
 | **O** | *bosa* hip | *bose* leg | *bosi* knee | *boso* foot | *bosu* toe |
 
-**Longer words:** *basaru* louse, *basasa* horn, *basasari* rhinoceros, *basavi* to nod, *basidi* eyelid, *basidu* pupil of the eye, *basihi* to wink, wink, *basiri* panda, *basisa* telescope, *basisi* binoculars, *basisu* lens, *basiva* to stare, *basivu* to peek, *basodi* nostril, *basora* tapir, *basosi* snout, *basovi* to sniff, *basusa* lip, *basuse* beak, *basuseri* toucan, *besadi* armpit, *besesu* wrist, *besevi* to do push-ups, push-up, *besodi* palm of the hand, palm, *besosi* racket, *besoso* to applaud, *besosu* fist, *besovi* to shake hands, handshake, *besusa* claw, *besuse* thumb, *besusi* nail, *besuso* ring finger, *besusu* little finger, *besuvi* to scratch an itch, *bisari* llama, *bisasi* collarbone, *bisisa* bark, *bisisi* prosthesis, *bisiso* scale, *bisodi* navel, belly button, *bisovi* to do sit-ups, sit-up, *bosadi* groin, *bosedi* ankle, *boseri* heron, *bosesa* thigh, *bosesi* calf of the leg, *bosevi* to crouch, to squat, *bosisi* knee pad, *bosivi* to crawl, *bosodi* footprint, *bosohi* sound of footsteps, *bosose* sole of the foot, *bososi* pedal, *bososu* heel, *bosovi* to stumble, to trip, *bosuru* centipede, *bosusa* hoof.
+**Longer words:** *basasari* rhinoceros, *basavi* to nod, *basihi* to wink, wink, *basiri* panda, *basiva* to stare, *basivu* to peek, *basora* tapir, *basovi* to sniff, *basuseri* toucan, *besesu* wrist, *besevi* to do push-ups, push-up, *besosi* racket, *besoso* to applaud, *besovi* to shake hands, handshake, *besuse* thumb, *besuso* ring finger, *besusu* little finger, *besuvi* to scratch an itch, *bisari* llama, *bisisa* bark, *bisisi* prosthesis, *bisodi* navel, belly button, *bisovi* to do sit-ups, sit-up, *bosadi* groin, *boseri* heron, *bosevi* to crouch, to squat, *bosisi* knee pad, *bosivi* to crawl, *bosodi* footprint, *bosohi* sound of footsteps, *bososi* pedal, *bosovi* to stumble, to trip, *bosusa* hoof.
 
 ## B-F: Face and back
 
@@ -157,7 +161,7 @@ Person and comparison.
 | **A** | *bafa* forehead | *bafe* eyebrow | *bafi* face | *bafo* cheek | *bafu* chin |
 | **I** | *bifa* nape |  | *bifi* back | *bifo* lower back | *bifu* buttock |
 
-**Longer words:** *bafidi* facade, *bafihi* charm, *bafisi* portrait, *bafiso* pimple, *bafisu* wrinkle, *bifidi* spine, backbone, *bifisa* hump, *bifisi* tail.
+**Longer words:** *bafidi* facade, *bafihi* charm, *bafisi* portrait, *bafiso* pimple, *bafisu* wrinkle.
 
 ## B-H: What the mouth and hands do
 
@@ -171,7 +175,7 @@ Person and speech.
 | **O** | *boha* to scratch | *bohe* to pinch | *bohi* to rub |  | *bohu* to tickle |
 | **U** | *buha* to gulp down |  | *buhi* to drink |  | *buhu* to sip |
 
-**Longer words:** *behubi* grumpy person, grumpy, *bihari* piranha, *bihesi* chewing gum, gum, *bihihi* hiccup, *bihoru* leech, *bihosi* pacifier, *bohesi* tweezers, *buhisu* drinking straw.
+**Longer words:** *behubi* grumpy person, grumpy, *bihari* piranha, *bihihi* hiccup, *bihoru* leech, *bihosi* pacifier, *buhisu* drinking straw.
 
 
 ## B-N: Uncles, cousins, in-laws and godparents
@@ -197,7 +201,7 @@ Person and place.
 | **I** | *bida* stomach | *bide* liver | *bidi* organ | *bido* kidney | *bidu* intestine |
 | **O** | *boda* uterus | *bode* bladder | *bodi* gland |  |  |
 
-**Longer words:** *badobi* dentist, *badodi* gums (of the mouth), *badodu* tooth cavity, cavity, *baduvi* to choke, *bedeva* to throb, *bedevi* to beat, *bidavi* to burp, burp.
+**Longer words:** *badobi* dentist, *badodu* tooth cavity, cavity, *baduvi* to choke, *bedeva* to throb, *bedevi* to beat, *bidavi* to burp, burp.
 
 ## B-L: Blood relatives, by generation
 
@@ -223,7 +227,7 @@ Person and side.
 | **E** | *bexa* frizzy | *bexe* curly |  | *bexo* wavy |  |
 | **U** | *buxa* bun | *buxe* braid |  | *buxo* bangs | *buxu* bald spot |
 
-**Longer words:** *baxadu* lock of hair, *baxasa* hair dryer, *baxase* shampoo, *baxasi* hair clip, *baxaso* conditioner, *baxasu* hair dye, *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave.
+**Longer words:** *baxadu* lock of hair, *baxase* shampoo, *baxasi* hair clip, *baxaso* conditioner, *baxasu* hair dye, *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave.
 
 ## B-Y: Layers and fluids of the body
 
@@ -237,7 +241,7 @@ Person and depth.
 | **O** | *boya* to bleed | *boye* to cry |  | *boyo* to sweat | *boyu* to drool |
 | **U** | *buya* skin | *buye* fat | *buyi* muscle | *buyo* nerve | *buyu* bone |
 
-**Longer words:** *bayaru* tick, *bayasi* sanitary pad, *bayati* menstruation, menstrual period, *bayevi* to water, *bayosi* deodorant, *bayuvi* to spit, *beyesa* varicose veins, *biyasi* baby bottle, *biyavi* to breastfeed, *buyasa* blister, *buyasi* callus, *buyasu* wart, *buyusa* skeleton.
+**Longer words:** *bayaru* tick, *bayasi* sanitary pad, *bayati* menstruation, menstrual period, *bayevi* to water, *bayosi* deodorant, *bayuvi* to spit, *beyesa* varicose veins, *biyasi* baby bottle, *biyavi* to breastfeed, *buyasa* blister, *buyasi* callus, *buyasu* wart.
 
 ## B-Z: Movement in air and water
 
@@ -250,6 +254,15 @@ Person and height.
 | **I** |  | *bize* to float on water | *bizi* to swim |  | *bizu* to dive |
 
 **Longer words:** *bazevi* to do acrobatics, acrobatics, *baziva* withdrawal, *bezeri* stingray, *bezesi* drone, *bezodi* runway, *bezusi* anchor, *bizubi* diver.
+
+## B-P: Animal parts
+
+Person and matter.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *bapa* horn | *bape* mane | *bapi* snout | *bapo* tusk | *bapu* beak |
+| **E** | *bepa* wing | *bepe* hump | *bepi* tail | *bepo* scale (of an animal) | *bepu* claw |
 
 ## Opposites with B
 
@@ -272,3 +285,5 @@ Person and height.
 | *abizu* | abundant | *uziba* | scarce |
 | *abihu* | virtuous | *uhiba* | flawed |
 | *abidu* | young | *udiba* | elderly |
+| *obimo* | legal | *omibo* | illegal |
+| *obixo* | right-handed | *oxibo* | left-handed |

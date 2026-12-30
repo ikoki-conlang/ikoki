@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Tiempo y cantidad.
 | **O** | *tona* futuro distante, porvenir | *tone* futuro | *toni* el presente | *tono* pasado | *tonu* pasado distante |
 | **U** | *tuna* hora | *tune* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palabras más largas:** *tinesu* rocío, *tinuti* madrugada, *tunusi* cronómetro.
+**Palabras más largas:** *tinesu* rocío, *tinuti* madrugada.
 
 ## T-D: Clima y estaciones
 
@@ -162,7 +162,7 @@ Tiempo y vínculos.
 | **E** | *tela* temporal |  | *teli* lluvia | *telo* llovizna |  |
 | **I** |  | *tile* relámpago, rayo | *tili* trueno |  |  |
 
-**Palabras más largas:** *talisu* abanico, *taliva* aspa eólica.
+**Palabras más largas:** *taliva* aspa eólica.
 
 ## T-Z: Suerte y permanencia
 
@@ -171,8 +171,16 @@ Tiempo y altura.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *taza* prosperidad | *taze* bonanza | *tazi* fortuna | *tazo* revés, contratiempo de la vida | *tazu* adversidad |
-| **E** | *teza* eterno retorno |  | *tezi* permanencia | *tezo* impermanencia | *tezu* finitud |
+| **E** |  |  | *tezi* permanencia | *tezo* impermanencia | *tezu* finitud |
 | **I** |  |  | *tizi* hoy |  |  |
+
+## T-T: Relojes
+
+Tiempo y tiempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *tata* reloj de torre | *tate* péndulo | *tati* reloj | *tato* despertador | *tatu* reloj de pulsera |
 
 ## Contrarios con T
 

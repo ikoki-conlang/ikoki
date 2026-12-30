@@ -225,7 +225,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kre umila pa pride. | Eu tenho medo de cachorro. |
 | Bi kre bola. | Ela tem uma filha. |
 | Bi gerivi goge. | Ela toca piano. |
-| Bi evu pi iroda. | Ela trabalha no hospital. |
+| Bi evu pi diya. | Ela trabalha no hospital. |
 | Bi to ikri safi voba. | Ela comprou um vestido vermelho. |
 | Bi kre ugiba. | Ela está com raiva. |
 | Bi kla adi ito. | Ela sempre chega cedo. |
@@ -443,10 +443,10 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ku be to hu kulovi ba? | Por que você não me ligou? |
 | Gi iki? | Tudo bem com você? |
 | Vofi mi eda pu vuda. | O passageiro quer ir para o aeroporto. |
-| To uda vofi su iroda. | Eu levei o passageiro até o hospital. |
+| To uda vofi su diya. | Eu levei o passageiro até o hospital. |
 | Xiva gi umifa, alu teli to izu. | O trânsito está ruim porque choveu. |
 | To iga vide ape dapi. | Eu parei o carro perto do mercado. |
-| Ope xo uta eposi. | Vire à esquerda depois da ponte. |
+| Ope xo uta deva. | Vire à esquerda depois da ponte. |
 | Ba evu pi tine, pi tino la pi tinu. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | Se fizer frio, feche a janela. |
@@ -528,7 +528,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kare ite gi upifa. | As causas ainda são desconhecidas. |
 | Mada to vidivi pu tra Xina, ki te kisovi uno opito. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | A taxa de desemprego caiu pela terceira vez seguida. |
-| Made to tisevi iroda. | O hospital foi inaugurado pelo governador. |
+| Made to tisevi diya. | O hospital foi inaugurado pelo governador. |
 | Ekibi to agi mule, pu ifo nama. | Os professores começaram uma greve, por salários melhores. |
 | So ini biti to aivi pi muli. | Mais de mil pessoas participaram do protesto. |
 | Nim to humovi hoxi, lo bi oha hexi. | O suspeito foi preso, mas nega o crime. |
@@ -542,7 +542,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Prasa pa pruni. | Bolo de cenoura. |
 | Priya pi vaku une pruni, una prifo la uno vosi pa peli. | Bata no liquidificador três cenouras, quatro ovos e uma xícara de óleo. |
 | Aisu seli pi vosa. | Coloque a mistura em uma tigela. |
-| Osu uni vosi pa ubrisi la uni pa prafa. | Junte duas xícaras de açúcar e duas de farinha. |
+| Osu uni vosi pa primi la uni pa prafa. | Junte duas xícaras de açúcar e duas de farinha. |
 | Priyi pe igo su ge anivu. | Mexa devagar até ficar liso. |
 | Ifa, aisu vuse pa prafu. | Por último, coloque uma colher de fermento. |
 | Praye pi aditu erusi ete duna tune. | Asse no forno quente por quarenta minutos. |
@@ -683,7 +683,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kuhi hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
-## No consultório · Pi Prexidi
+## No consultório · Pi Diyo
 
 | Ikoki | Português |
 |---|---|
@@ -700,11 +700,11 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | — Buhi ne pili, la uve. | — Beba muita água, e descanse. |
 | — Li boro hu izu, eyi. | — Se a febre não cair, volte. |
 
-## No hospital · Pi Iroda
+## No hospital · Pi Diya
 
 | Ikoki | Português |
 |---|---|
-| Veza to adi pu deyidi, po beto pa danu tanu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
+| Veza to adi pu diye, po beto pa danu tanu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
 | Vepa to burevi bim bede, ete una tuna. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi prexa. | Agora, ele está na terapia intensiva. |
@@ -942,7 +942,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Praya prefi, po gro pa pronusi. | Frite a carne, com um pouco de azeite. |
 | Prife eti gi ariyu, lo prefi ite gi uyira. | O arroz já está cozido, mas a carne ainda está crua. |
 | Nuku pa prafe gi hu ine. | Uma pitada de sal é suficiente. |
-| Prosi gi pruko: emu ubrisi. | A sopa está azeda: precisa de açúcar. |
+| Prosi gi pruko: emu primi. | A sopa está azeda: precisa de açúcar. |
 
 ## Chimarrão · Prukusi
 
@@ -1017,7 +1017,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Kodi to akivi hosa. | O estudante memorizou os verbos. |
-| Ekibi to iko kohe pi ikosa. | A professora escreveu uma frase na lousa. |
+| Ekibi to iko kohe pi kiha. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi kade. | Ele tirou nota dez em matemática. |
 
 ## A final · Goda
@@ -1070,7 +1070,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ha. Gi ki? | Sim. Onde você está? |
 | Ba gi yes dapi. | Estou na frente do mercado. |
 | Te adi pi duno tune. Mi eda ki? | Vou chegar em dez minutos. Aonde você quer ir? |
-| Pu iroda. Uku ne xiva iri? | Para o hospital. Tem muito trânsito? |
+| Pu diya. Uku ne xiva iri? | Para o hospital. Tem muito trânsito? |
 | No. Abe te iye, uta ixo. | Pouco. Vamos em frente, depois à esquerda. |
 | Iga ada. Igli! | Pare aqui. Obrigada! |
 | Igli. Eyi po opizo! | Obrigado. Volte em paz! |
@@ -1123,7 +1123,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Uku vika te eyi, tizi? | A eletricidade vai voltar, hoje? |
 | Hi. Hu ake uku bo eti evu. | Talvez. Não sei se eles já trabalham. |
 | Vike pa bam kulo gi oro ve usila. | A bateria do meu telefone está quase vazia. |
-| Aina di. Kre uklisu. | Economize-a. Eu tenho velas. |
+| Aina di. Kre zero. | Economize-a. Eu tenho velas. |
 | Igli. Pe vika, nim egi bri zedi. | Obrigado. Sem eletricidade, a gente volta a ver as estrelas. |
 
 ## Conversas · No médico

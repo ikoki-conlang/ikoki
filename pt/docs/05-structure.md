@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 ## Visão geral
 
@@ -12,17 +12,17 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 
 | Camada | Forma | O que faz | Palavras |
 |---|---|---|---|
-| Partículas | CV, CCV, VC, CVC | gramática | 179 |
-| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 528 |
-| Verbos abstratos | aiCV, VCia | ações que não se veem | 144 |
-| Qualidades com contrário | VCVCV | como as coisas são | 1.404 |
-| Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 765 |
-| O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 115 |
-| Contrário sem grau | oCiCo | aberto e fechado | 52 |
-| Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 40 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3.280 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 997 |
-| Compostos | duas palavras ou mais | séries, como meses e árvores | 394 |
+| Partículas | CV, CCV, VC, CVC | gramática | 175 |
+| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 531 |
+| Verbos abstratos | aiCV, VCia | ações que não se veem | 146 |
+| Qualidades com contrário | VCVCV | como as coisas são | 1.534 |
+| Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 760 |
+| O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 121 |
+| Contrário sem grau | oCiCo | aberto e fechado | 64 |
+| Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 52 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3.427 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.231 |
+| Compostos | duas palavras ou mais | séries, como meses e árvores | 553 |
 
 ## Como se monta uma palavra de duas sílabas
 

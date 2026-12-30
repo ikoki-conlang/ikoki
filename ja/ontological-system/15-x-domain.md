@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · [Español](../../es/ontological-system/15-x-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -129,9 +129,11 @@ _バージョン0.052a_
 | *otixo* | 勝利 | *oxito* | 敗北 |
 | *okixo* | 解決 | *oxiko* | 問題 |
 | *olixo* | 祝福 | *oxilo* | 呪い |
+| *obixo* | 右利きの | *oxibo* | 左利きの |
 | *arixu* | よく育っている | *uxira* | 苦しんでいる |
 | *akixu* | 正確な | *uxika* | 不正確な |
 | *amixu* | リラックスした | *uxima* | 緊張した |
 | *atixu* | 忍耐強い | *uxita* | せっかちな |
 | *adixu* | 自然な | *uxida* | 人工的な |
 | *alixu* | 身ぎれいな | *uxila* | だらしない |
+| *axixu* | 情け深い | *uxixa* | 無慈悲な |

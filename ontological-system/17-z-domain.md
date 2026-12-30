@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -66,7 +66,7 @@ Height and rhythm.
 | **O** | *zoga* flow |  |  |  | *zogu* ebb |
 | **U** | *zuga* macrocosm |  | *zugi* correspondence |  | *zugu* microcosm |
 
-**Longer words:** *zegivi* to vibrate, *zugusi* microscope.
+**Longer words:** *zegivi* to vibrate.
 
 ## Z-R: Light
 
@@ -75,6 +75,7 @@ Height and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zara* light |  |  |  |  |
+| **E** | *zera* chandelier | *zere* torch | *zeri* lamp, light bulb, bulb, flashlight, lantern | *zero* candle | *zeru* match (for fire) |
 | **I** |  |  | *ziri* apparent | *ziro* hidden |  |
 
 **Longer words:** *zarare* firefly, *zararu* to blink, *zarava* photosynthesis, *zaravi* to shine.

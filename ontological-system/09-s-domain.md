@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Form and matter.
 | **O** | *sopa* nuclear fusion | *sope* nuclear fission | *sopi* chemical reaction | *sopo* oxidation | *sopu* corrosion |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapesi* ozone, *sepuri* scorpion, *sepusi* pesticide, *sepuvi* to poison, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
+**Longer words:** *sapesi* ozone, *sepusi* pesticide, *sepuvi* to poison, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -137,7 +137,7 @@ Form and form.
 | **O** |  |  | *sosi* angle |  |  |
 | **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg | *susu* vertex |
 
-**Longer words:** *sisasi* ruler, *sisiva* vector, *sisivi* to underline, *sosisi* protractor.
+**Longer words:** *sisiva* vector, *sisivi* to underline.
 
 ## S-F: Colors
 
@@ -239,3 +239,4 @@ Form and height.
 | *osivo* | open | *oviso* | closed |
 | *asivu* | shiny | *uvisa* | matte |
 | *asiyu* | sharp (image) | *uyisa* | blurry |
+| *asisu* | symmetrical | *usisa* | asymmetrical |

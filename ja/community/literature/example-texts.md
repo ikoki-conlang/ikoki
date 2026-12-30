@@ -225,7 +225,7 @@
 | Kre umila pa pride. | 犬がこわいです。 | I am afraid of dogs. |
 | Bi kre bola. | 彼女には娘がいます。 | She has a daughter. |
 | Bi gerivi goge. | 彼女はピアノを弾きます。 | She plays the piano. |
-| Bi evu pi iroda. | 彼女は病院で働いています。 | She works at the hospital. |
+| Bi evu pi diya. | 彼女は病院で働いています。 | She works at the hospital. |
 | Bi to ikri safi voba. | 彼女は赤いドレスを買いました。 | She bought a red dress. |
 | Bi kre ugiba. | 彼女は怒っています。 | She is angry. |
 | Bi kla adi ito. | 彼女はいつも早く着きます。 | She always arrives early. |
@@ -443,10 +443,10 @@
 | Ku be to hu kulovi ba? | どうして私に電話しなかったのですか？ | Why didn't you call me? |
 | Gi iki? | 調子はどうですか？ | How are you doing? |
 | Vofi mi eda pu vuda. | 乗客は空港に行きたがっています。 | The passenger wants to go to the airport. |
-| To uda vofi su iroda. | 乗客を病院まで乗せました。 | I took the passenger to the hospital. |
+| To uda vofi su diya. | 乗客を病院まで乗せました。 | I took the passenger to the hospital. |
 | Xiva gi umifa, alu teli to izu. | 雨が降ったので、道が混んでいます。 | The traffic is bad because it rained. |
 | To iga vide ape dapi. | 市場の近くに車を止めました。 | I stopped the car near the market. |
-| Ope xo uta eposi. | 橋のあとで左に曲がって。 | Turn left after the bridge. |
+| Ope xo uta deva. | 橋のあとで左に曲がって。 | Turn left after the bridge. |
 | Ba evu pi tine, pi tino la pi tinu. | 私は朝も、午後も、夜も働きます。 | I work in the morning, in the afternoon and at night. |
 | Li be kre uno oxiko, ba ma evi. | 問題があれば、手伝えます。 | If you have a problem, I can help. |
 | Li gi utida, usa duso. | 寒ければ、窓を閉めて。 | If it is cold, close the window. |
@@ -528,7 +528,7 @@
 | Kare ite gi upifa. | 原因はまだわかっていません。 | The causes are still unknown. |
 | Mada to vidivi pu tra Xina, ki te kisovi uno opito. | 大統領は中国へ行き、そこで合意に署名します。 | The president traveled to China, where he will sign an agreement. |
 | Neve pa lavu to izu ve une tihi ogo. | 失業率は三回続けて下がりました。 | The unemployment rate fell for the third time in a row. |
-| Made to tisevi iroda. | 知事が病院の開院式を行いました。 | The hospital was inaugurated by the governor. |
+| Made to tisevi diya. | 知事が病院の開院式を行いました。 | The hospital was inaugurated by the governor. |
 | Ekibi to agi mule, pu ifo nama. | 先生たちは、より良い給料を求めてストライキを始めました。 | The teachers began a strike, for better wages. |
 | So ini biti to aivi pi muli. | 千人以上が抗議に参加しました。 | More than a thousand people took part in the protest. |
 | Nim to humovi hoxi, lo bi oha hexi. | 容疑者は逮捕されましたが、罪を否定しています。 | The suspect was arrested, but denies the crime. |
@@ -542,7 +542,7 @@
 | Prasa pa pruni. | にんじんケーキ。 | Carrot cake. |
 | Priya pi vaku une pruni, una prifo la uno vosi pa peli. | にんじん三本、卵四個、油カップ一杯をミキサーにかけます。 | Blend three carrots, four eggs and a cup of oil in the blender. |
 | Aisu seli pi vosa. | 生地をボウルに入れます。 | Put the mixture in a bowl. |
-| Osu uni vosi pa ubrisi la uni pa prafa. | 砂糖カップ二杯と小麦粉カップ二杯を加えます。 | Add two cups of sugar and two of flour. |
+| Osu uni vosi pa primi la uni pa prafa. | 砂糖カップ二杯と小麦粉カップ二杯を加えます。 | Add two cups of sugar and two of flour. |
 | Priyi pe igo su ge anivu. | なめらかになるまで、ゆっくり混ぜます。 | Stir slowly until it is smooth. |
 | Ifa, aisu vuse pa prafu. | 最後に、ベーキングパウダーをスプーン一杯入れます。 | Last, add a spoon of baking powder. |
 | Praye pi aditu erusi ete duna tune. | 熱いオーブンで四十分焼きます。 | Bake in a hot oven for forty minutes. |
@@ -683,7 +683,7 @@
 | Kuhi hu gi visi. | 記号は物そのものではありません。 | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 | Those who know their own shadow know themselves. |
 
-## 診察室で · Pi Prexidi
+## 診察室で · Pi Diyo
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -700,11 +700,11 @@
 | — Buhi ne pili, la uve. | — 水をたくさん飲んで、休んでください。 | — Drink a lot of water, and rest. |
 | — Li boro hu izu, eyi. | — 熱が下がらなければ、また来てください。 | — If the fever does not go down, come back. |
 
-## 病院で · Pi Iroda
+## 病院で · Pi Diya
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Veza to adi pu deyidi, po beto pa danu tanu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 | The ambulance arrived at the emergency room, with a sixty-year-old man. |
+| Veza to adi pu diye, po beto pa danu tanu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 | The ambulance arrived at the emergency room, with a sixty-year-old man. |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 | He had a heart attack. |
 | Vepa to burevi bim bede, ete una tuna. | 外科医は四時間かけて、彼の心臓を手術しました。 | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi prexa. | 今、彼は集中治療室にいます。 | Now, he is in intensive care. |
@@ -942,7 +942,7 @@
 | Praya prefi, po gro pa pronusi. | 少しのオリーブオイルで肉をいためます。 | Fry the meat, with a little olive oil. |
 | Prife eti gi ariyu, lo prefi ite gi uyira. | ご飯はもう炊けましたが、肉はまだ生です。 | The rice is already cooked, but the meat is still raw. |
 | Nuku pa prafe gi hu ine. | 塩ひとつまみで十分です。 | A pinch of salt is enough. |
-| Prosi gi pruko: emu ubrisi. | スープがすっぱいです：砂糖が必要です。 | The soup is sour: it needs sugar. |
+| Prosi gi pruko: emu primi. | スープがすっぱいです：砂糖が必要です。 | The soup is sour: it needs sugar. |
 
 ## マテ茶 · Prukusi
 
@@ -1017,7 +1017,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Kodi to akivi hosa. | 生徒は動詞を覚えました。 | The student memorized the verbs. |
-| Ekibi to iko kohe pi ikosa. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
+| Ekibi to iko kohe pi kiha. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
 | Bi to ukri kuda pi kade. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
 
 ## 決勝 · Goda
@@ -1070,7 +1070,7 @@
 | Ha. Gi ki? | はい。どこにいますか？ | Yes. Where are you? |
 | Ba gi yes dapi. | 市場の前にいます。 | I am in front of the market. |
 | Te adi pi duno tune. Mi eda ki? | 十分で着きます。どこへ行きますか？ | I will arrive in ten minutes. Where do you want to go? |
-| Pu iroda. Uku ne xiva iri? | 病院へ。道は混んでいますか？ | To the hospital. Is there a lot of traffic? |
+| Pu diya. Uku ne xiva iri? | 病院へ。道は混んでいますか？ | To the hospital. Is there a lot of traffic? |
 | No. Abe te iye, uta ixo. | 少し。まっすぐ行って、それから左です。 | Little. We will go forward, then left. |
 | Iga ada. Igli! | ここで止めて。ありがとう！ | Stop here. Thank you! |
 | Igli. Eyi po opizo! | ありがとう。気をつけて帰ってください！ | Thank you. Go back in peace! |
@@ -1123,7 +1123,7 @@
 | Uku vika te eyi, tizi? | 今日、電気は戻りますか？ | Will the electricity come back, today? |
 | Hi. Hu ake uku bo eti evu. | たぶん。もう作業しているかどうかはわかりません。 | Maybe. I don't know if they are already working. |
 | Vike pa bam kulo gi oro ve usila. | 電話の電池がほとんどありません。 | My phone battery is almost empty. |
-| Aina di. Kre uklisu. | 節約して。ろうそくがあります。 | Save it. I have candles. |
+| Aina di. Kre zero. | 節約して。ろうそくがあります。 | Save it. I have candles. |
 | Igli. Pe vika, nim egi bri zedi. | ありがとう。電気がないと、また星が見えますね。 | Thank you. Without electricity, we see the stars again. |
 
 ## 会話 · 医者で

@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 ## Visión general
 
-El diccionario tiene 8488 entradas. 3298 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 8594 entradas. 3427 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
 - [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés
@@ -25,7 +25,7 @@ El diccionario tiene 8488 entradas. 3298 son nombres de dos sílabas, 1424 son c
 |---|---|---|---|
 | **-si** | objeto | *biti* persona | *bitisi* estatua |
 | **-bi** | persona | *disi* casa | *disibi* mayordomo |
-| **-di** | lugar | *kahe* libro | *kahedi* estantería, librero |
+| **-di** | lugar | *behi* cantar | *behidi* karaoke |
 | **-ti** | momento | *tinu* noche | *tinuti* madrugada |
 | **-hi** | sonido o información | *daki* escuela, colegio | *dakihi* matrícula, inscripción |
 | **-vi** | acción | *geri* música | *gerivi* tocar |
@@ -35,11 +35,9 @@ La vocal de la terminación mide: *a* grande, *i* normal, *u* pequeño.
 
 | Raíz | *-sa*, grande | *-si*, normal | *-su*, pequeño |
 |---|---|---|---|
-| *usa* cerrar | *usasa* tranca | *usasi* candado | *usasu* pestillo |
-| *efli* proteger | *eflisa* armadura | *eflisi* parapeto | *eflisu* paraguas |
-| *iko* escribir | *ikosa* pizarra, pizarrón | *ikosi* bolígrafo, lapicera | *ikosu* tiza |
+| *gimi* juego | *gimisa* consola de juegos | *gimisi* objeto de juego | *gimisu* control de juego |
+| *loze* magia | *lozesa* báculo | *lozesi* poción | *lozesu* varita mágica |
 | *ope* girar | *opesa* globo terráqueo | *opesi* círculo | *opesu* argolla |
-| *uso* separar | *usosa* tijera de podar | *usosi* tijera | *usosu* rasuradora |
 
 En los seres vivos la terminación con *-t* dice sexo y edad: *-ta* hembra, *-to* macho, *-tu* cría. Después de *-b*, la vocal dice el rango: *duraba*, almirante.
 

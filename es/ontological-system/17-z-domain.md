@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -66,7 +66,7 @@ Altura y ritmo.
 | **O** | *zoga* flujo |  |  |  | *zogu* reflujo |
 | **U** | *zuga* macrocosmos |  | *zugi* correspondencia |  | *zugu* microcosmos |
 
-**Palabras más largas:** *zegivi* vibrar, *zugusi* microscopio.
+**Palabras más largas:** *zegivi* vibrar.
 
 ## Z-R: Luz
 
@@ -75,6 +75,7 @@ Altura y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zara* luz |  |  |  |  |
+| **E** | *zera* candelabro de techo, araña de luces | *zere* antorcha | *zeri* lámpara, bombilla, linterna | *zero* vela | *zeru* fósforo |
 | **I** |  |  | *ziri* aparente | *ziro* oculto |  |
 
 **Palabras más largas:** *zarare* luciérnaga, *zararu* parpadear, *zarava* fotosíntesis, *zaravi* brillar.

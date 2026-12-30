@@ -225,7 +225,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kre umila pa pride. | I am afraid of dogs. | Eu tenho medo de cachorro. |
 | Bi kre bola. | She has a daughter. | Ela tem uma filha. |
 | Bi gerivi goge. | She plays the piano. | Ela toca piano. |
-| Bi evu pi iroda. | She works at the hospital. | Ela trabalha no hospital. |
+| Bi evu pi diya. | She works at the hospital. | Ela trabalha no hospital. |
 | Bi to ikri safi voba. | She bought a red dress. | Ela comprou um vestido vermelho. |
 | Bi kre ugiba. | She is angry. | Ela está com raiva. |
 | Bi kla adi ito. | She always arrives early. | Ela sempre chega cedo. |
@@ -443,10 +443,10 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ku be to hu kulovi ba? | Why didn't you call me? | Por que você não me ligou? |
 | Gi iki? | How are you doing? | Tudo bem com você? |
 | Vofi mi eda pu vuda. | The passenger wants to go to the airport. | O passageiro quer ir para o aeroporto. |
-| To uda vofi su iroda. | I took the passenger to the hospital. | Eu levei o passageiro até o hospital. |
+| To uda vofi su diya. | I took the passenger to the hospital. | Eu levei o passageiro até o hospital. |
 | Xiva gi umifa, alu teli to izu. | The traffic is bad because it rained. | O trânsito está ruim porque choveu. |
 | To iga vide ape dapi. | I stopped the car near the market. | Eu parei o carro perto do mercado. |
-| Ope xo uta eposi. | Turn left after the bridge. | Vire à esquerda depois da ponte. |
+| Ope xo uta deva. | Turn left after the bridge. | Vire à esquerda depois da ponte. |
 | Ba evu pi tine, pi tino la pi tinu. | I work in the morning, in the afternoon and at night. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | If you have a problem, I can help. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | If it is cold, close the window. | Se fizer frio, feche a janela. |
@@ -528,7 +528,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kare ite gi upifa. | The causes are still unknown. | As causas ainda são desconhecidas. |
 | Mada to vidivi pu tra Xina, ki te kisovi uno opito. | The president traveled to China, where he will sign an agreement. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | The unemployment rate fell for the third time in a row. | A taxa de desemprego caiu pela terceira vez seguida. |
-| Made to tisevi iroda. | The hospital was inaugurated by the governor. | O hospital foi inaugurado pelo governador. |
+| Made to tisevi diya. | The hospital was inaugurated by the governor. | O hospital foi inaugurado pelo governador. |
 | Ekibi to agi mule, pu ifo nama. | The teachers began a strike, for better wages. | Os professores começaram uma greve, por salários melhores. |
 | So ini biti to aivi pi muli. | More than a thousand people took part in the protest. | Mais de mil pessoas participaram do protesto. |
 | Nim to humovi hoxi, lo bi oha hexi. | The suspect was arrested, but denies the crime. | O suspeito foi preso, mas nega o crime. |
@@ -542,7 +542,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Prasa pa pruni. | Carrot cake. | Bolo de cenoura. |
 | Priya pi vaku une pruni, una prifo la uno vosi pa peli. | Blend three carrots, four eggs and a cup of oil in the blender. | Bata no liquidificador três cenouras, quatro ovos e uma xícara de óleo. |
 | Aisu seli pi vosa. | Put the mixture in a bowl. | Coloque a mistura em uma tigela. |
-| Osu uni vosi pa ubrisi la uni pa prafa. | Add two cups of sugar and two of flour. | Junte duas xícaras de açúcar e duas de farinha. |
+| Osu uni vosi pa primi la uni pa prafa. | Add two cups of sugar and two of flour. | Junte duas xícaras de açúcar e duas de farinha. |
 | Priyi pe igo su ge anivu. | Stir slowly until it is smooth. | Mexa devagar até ficar liso. |
 | Ifa, aisu vuse pa prafu. | Last, add a spoon of baking powder. | Por último, coloque uma colher de fermento. |
 | Praye pi aditu erusi ete duna tune. | Bake in a hot oven for forty minutes. | Asse no forno quente por quarenta minutos. |
@@ -683,7 +683,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kuhi hu gi visi. | The symbol is not the thing. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. | Quem conhece a própria sombra conhece a si mesmo. |
 
-## At the doctor's office · Pi Prexidi
+## At the doctor's office · Pi Diyo
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -700,11 +700,11 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | — Buhi ne pili, la uve. | — Drink a lot of water, and rest. | — Beba muita água, e descanse. |
 | — Li boro hu izu, eyi. | — If the fever does not go down, come back. | — Se a febre não cair, volte. |
 
-## At the hospital · Pi Iroda
+## At the hospital · Pi Diya
 
 | Ikoki | English | Português |
 |---|---|---|
-| Veza to adi pu deyidi, po beto pa danu tanu. | The ambulance arrived at the emergency room, with a sixty-year-old man. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
+| Veza to adi pu diye, po beto pa danu tanu. | The ambulance arrived at the emergency room, with a sixty-year-old man. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | He had a heart attack. | Ele teve um infarto. |
 | Vepa to burevi bim bede, ete una tuna. | The surgeon operated on his heart, for four hours. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi prexa. | Now, he is in intensive care. | Agora, ele está na terapia intensiva. |
@@ -942,7 +942,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Praya prefi, po gro pa pronusi. | Fry the meat, with a little olive oil. | Frite a carne, com um pouco de azeite. |
 | Prife eti gi ariyu, lo prefi ite gi uyira. | The rice is already cooked, but the meat is still raw. | O arroz já está cozido, mas a carne ainda está crua. |
 | Nuku pa prafe gi hu ine. | A pinch of salt is enough. | Uma pitada de sal é suficiente. |
-| Prosi gi pruko: emu ubrisi. | The soup is sour: it needs sugar. | A sopa está azeda: precisa de açúcar. |
+| Prosi gi pruko: emu primi. | The soup is sour: it needs sugar. | A sopa está azeda: precisa de açúcar. |
 
 ## Chimarrão · Prukusi
 
@@ -1017,7 +1017,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Kodi to akivi hosa. | The student memorized the verbs. | O estudante memorizou os verbos. |
-| Ekibi to iko kohe pi ikosa. | The teacher wrote a sentence on the blackboard. | A professora escreveu uma frase na lousa. |
+| Ekibi to iko kohe pi kiha. | The teacher wrote a sentence on the blackboard. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi kade. | He got a perfect score in mathematics. | Ele tirou nota dez em matemática. |
 
 ## The final · Goda
@@ -1070,7 +1070,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ha. Gi ki? | Yes. Where are you? | Sim. Onde você está? |
 | Ba gi yes dapi. | I am in front of the market. | Estou na frente do mercado. |
 | Te adi pi duno tune. Mi eda ki? | I will arrive in ten minutes. Where do you want to go? | Vou chegar em dez minutos. Aonde você quer ir? |
-| Pu iroda. Uku ne xiva iri? | To the hospital. Is there a lot of traffic? | Para o hospital. Tem muito trânsito? |
+| Pu diya. Uku ne xiva iri? | To the hospital. Is there a lot of traffic? | Para o hospital. Tem muito trânsito? |
 | No. Abe te iye, uta ixo. | Little. We will go forward, then left. | Pouco. Vamos em frente, depois à esquerda. |
 | Iga ada. Igli! | Stop here. Thank you! | Pare aqui. Obrigada! |
 | Igli. Eyi po opizo! | Thank you. Go back in peace! | Obrigado. Volte em paz! |
@@ -1123,7 +1123,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Uku vika te eyi, tizi? | Will the electricity come back, today? | A eletricidade vai voltar, hoje? |
 | Hi. Hu ake uku bo eti evu. | Maybe. I don't know if they are already working. | Talvez. Não sei se eles já trabalham. |
 | Vike pa bam kulo gi oro ve usila. | My phone battery is almost empty. | A bateria do meu telefone está quase vazia. |
-| Aina di. Kre uklisu. | Save it. I have candles. | Economize-a. Eu tenho velas. |
+| Aina di. Kre zero. | Save it. I have candles. | Economize-a. Eu tenho velas. |
 | Igli. Pe vika, nim egi bri zedi. | Thank you. Without electricity, we see the stars again. | Obrigado. Sem eletricidade, a gente volta a ver as estrelas. |
 
 ## Conversations · At the doctor

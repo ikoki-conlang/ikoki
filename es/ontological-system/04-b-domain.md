@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Persona y tiempo.
 | **O** | *bota* niña, chica |  | *boti* niño o niña | *boto* niño, chico | *botu* niño pequeño |
 | **U** | *buta* bebé |  | *buti* bebé | *buto* bebé |  |
 
-**Palabras más largas:** *betari* sirena, *bitisi* estatua, *butadi* cuna, *butari* cigüeña, *butasi* pañal.
+**Palabras más largas:** *betari* sirena, *bitisi* estatua, *butari* cigüeña, *butasi* pañal.
 
 ## B-K: Enfermedad y diagnóstico
 
@@ -99,13 +99,17 @@ Persona y sentimiento.
 
 **Palabras más largas:** *bimivi* valer.
 
-## B-G: Temperamento
+## B-G: Detalles del cuerpo y temperamento
 
 Persona y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *baga* párpado | *bage* pupila | *bagi* fosa nasal | *bago* encía | *bagu* labio |
+| **E** | *bega* axila |  | *begi* puño | *bego* palma de la mano | *begu* uña |
 | **I** |  |  | *bigi* temperamento, forma de ser |  |  |
+| **O** | *boga* muslo | *boge* pantorrilla | *bogi* tobillo | *bogo* talón | *bogu* planta del pie |
+| **U** | *buga* esqueleto | *buge* columna vertebral, espina dorsal | *bugi* clavícula |  |  |
 
 ## B-V: Gestos y sentidos
 
@@ -119,7 +123,7 @@ Persona y hacer.
 | **O** | *bova* correr | *bove* saltar | *bovi* caminar | *bovo* caminar despacio | *bovu* arrodillarse |
 | **U** | *buva* patear | *buve* inclinarse | *buvi* pisar |  |  |
 
-**Palabras más largas:** *bavibi* observador, *bavori* albahaca, *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevasi* ala, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso.
+**Palabras más largas:** *bavibi* observador, *bavori* albahaca, *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso.
 
 ## B-R: Salud y vida
 
@@ -146,7 +150,7 @@ Persona y forma.
 | **I** | *bisa* cuello | *bise* pecho | *bisi* cuerpo | *biso* barriga | *bisu* cintura |
 | **O** | *bosa* cadera | *bose* pierna | *bosi* rodilla | *boso* pie | *bosu* dedo del pie |
 
-**Palabras más largas:** *basaru* piojo, *basasa* cuerno, *basasari* rinoceronte, *basavi* asentir con la cabeza, *basidi* párpado, *basidu* pupila, *basihi* guiñar el ojo, guiño, *basiri* panda, *basisa* telescopio, *basisi* binoculares, prismáticos, *basisu* lente, *basiva* mirar fijamente, *basivu* espiar, *basodi* fosa nasal, *basora* tapir, *basosi* hocico, *basovi* olfatear, *basusa* labio, *basuse* pico de ave, *basuseri* tucán, *besadi* axila, *besesu* muñeca (de la mano), *besevi* hacer flexiones, flexión de brazos, *besodi* palma de la mano, *besosi* raqueta, *besoso* aplaudir, *besosu* puño, *besovi* dar la mano, apretón de manos, *besusa* garra, *besuse* pulgar, *besusi* uña, *besuso* dedo anular, *besusu* dedo meñique, *besuvi* rascar, *bisari* llama (el animal), *bisasi* clavícula, *bisisa* corteza, *bisisi* prótesis, *bisiso* escama, *bisodi* ombligo, *bisovi* hacer abdominales, abdominal, *bosadi* ingle, *bosedi* tobillo, *boseri* garza, *bosesa* muslo, *bosesi* pantorrilla, *bosevi* agacharse, ponerse en cuclillas, *bosisi* rodillera, *bosivi* gatear, *bosodi* huella, *bosohi* sonido de pasos, *bosose* planta del pie, *bososi* pedal, *bososu* talón, *bosovi* tropezar, *bosuru* ciempiés, *bosusa* pezuña, casco de animal.
+**Palabras más largas:** *basasari* rinoceronte, *basavi* asentir con la cabeza, *basihi* guiñar el ojo, guiño, *basiri* panda, *basiva* mirar fijamente, *basivu* espiar, *basora* tapir, *basovi* olfatear, *basuseri* tucán, *besesu* muñeca (de la mano), *besevi* hacer flexiones, flexión de brazos, *besosi* raqueta, *besoso* aplaudir, *besovi* dar la mano, apretón de manos, *besuse* pulgar, *besuso* dedo anular, *besusu* dedo meñique, *besuvi* rascar, *bisari* llama (el animal), *bisisa* corteza, *bisisi* prótesis, *bisodi* ombligo, *bisovi* hacer abdominales, abdominal, *bosadi* ingle, *boseri* garza, *bosevi* agacharse, ponerse en cuclillas, *bosisi* rodillera, *bosivi* gatear, *bosodi* huella, *bosohi* sonido de pasos, *bososi* pedal, *bosovi* tropezar, *bosusa* pezuña, casco de animal.
 
 ## B-F: Rostro y espalda
 
@@ -157,7 +161,7 @@ Persona y comparación.
 | **A** | *bafa* frente (de la cara) | *bafe* ceja | *bafi* rostro | *bafo* mejilla | *bafu* mentón |
 | **I** | *bifa* nuca |  | *bifi* espalda | *bifo* zona lumbar | *bifu* nalga |
 
-**Palabras más largas:** *bafidi* fachada, *bafihi* encanto (de una persona), *bafisi* retrato, *bafiso* espinilla, *bafisu* arruga, *bifidi* columna vertebral, espina dorsal, *bifisa* joroba, *bifisi* cola, rabo.
+**Palabras más largas:** *bafidi* fachada, *bafihi* encanto (de una persona), *bafisi* retrato, *bafiso* espinilla, *bafisu* arruga.
 
 ## B-H: Lo que hacen la boca y las manos
 
@@ -171,7 +175,7 @@ Persona y habla.
 | **O** | *boha* arañar | *bohe* pellizcar | *bohi* frotar |  | *bohu* hacer cosquillas |
 | **U** | *buha* beber de un trago |  | *buhi* beber |  | *buhu* beber a sorbos |
 
-**Palabras más largas:** *behubi* gruñón, cascarrabias, *bihari* piraña, *bihesi* chicle, *bihihi* hipo, *bihoru* sanguijuela, *bihosi* chupete, *bohesi* pinzas, *buhisu* pajita, popote, sorbete.
+**Palabras más largas:** *behubi* gruñón, cascarrabias, *bihari* piraña, *bihihi* hipo, *bihoru* sanguijuela, *bihosi* chupete, *buhisu* pajita, popote, sorbete.
 
 
 ## B-N: Tíos, primos, suegros y padrinos
@@ -197,7 +201,7 @@ Persona y lugar.
 | **I** | *bida* estómago | *bide* hígado | *bidi* órgano | *bido* riñón | *bidu* intestino |
 | **O** | *boda* útero | *bode* vejiga | *bodi* glándula |  |  |
 
-**Palabras más largas:** *badobi* dentista, *badodi* encía, *badodu* caries, *baduvi* atragantarse, *bedeva* palpitar, *bedevi* latir, *bidavi* eructar, eructo.
+**Palabras más largas:** *badobi* dentista, *badodu* caries, *baduvi* atragantarse, *bedeva* palpitar, *bedevi* latir, *bidavi* eructar, eructo.
 
 ## B-L: Parientes de sangre, por generación
 
@@ -223,7 +227,7 @@ Persona y lado.
 | **E** | *bexa* cabello crespo | *bexe* rizado |  | *bexo* ondulado |  |
 | **U** | *buxa* moño | *buxe* trenza |  | *buxo* flequillo | *buxu* calva |
 
-**Palabras más largas:** *baxadu* mechón de cabello, mechón, *baxasa* secador de cabello, *baxase* champú, *baxasi* broche para el cabello, *baxaso* acondicionador, *baxasu* tinte para el cabello, *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar.
+**Palabras más largas:** *baxadu* mechón de cabello, mechón, *baxase* champú, *baxasi* broche para el cabello, *baxaso* acondicionador, *baxasu* tinte para el cabello, *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar.
 
 ## B-Y: Capas y fluidos del cuerpo
 
@@ -237,7 +241,7 @@ Persona y profundidad.
 | **O** | *boya* sangrar | *boye* llorar |  | *boyo* sudar | *boyu* babear, salivar |
 | **U** | *buya* piel | *buye* grasa | *buyi* músculo | *buyo* nervio | *buyu* hueso |
 
-**Palabras más largas:** *bayaru* garrapata, *bayasi* toalla sanitaria, compresa higiénica, *bayati* menstruación, *bayevi* lagrimear, *bayosi* desodorante, *bayuvi* escupir, *beyesa* várices, varices, *biyasi* biberón, mamadera, *biyavi* amamantar, *buyasa* ampolla, *buyasi* callo, *buyasu* verruga, *buyusa* esqueleto.
+**Palabras más largas:** *bayaru* garrapata, *bayasi* toalla sanitaria, compresa higiénica, *bayati* menstruación, *bayevi* lagrimear, *bayosi* desodorante, *bayuvi* escupir, *beyesa* várices, varices, *biyasi* biberón, mamadera, *biyavi* amamantar, *buyasa* ampolla, *buyasi* callo, *buyasu* verruga.
 
 ## B-Z: Movimiento en el aire y en el agua
 
@@ -250,6 +254,15 @@ Persona y altura.
 | **I** |  | *bize* flotar en el agua | *bizi* nadar |  | *bizu* bucear, zambullirse |
 
 **Palabras más largas:** *bazevi* hacer acrobacias, acrobacia, *baziva* retiro, *bezeri* raya (el pez), mantarraya, *bezesi* dron, *bezodi* pista de aterrizaje, *bezusi* ancla, *bizubi* buzo.
+
+## B-P: Partes de animales
+
+Persona y materia.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *bapa* cuerno | *bape* melena | *bapi* hocico | *bapo* colmillo | *bapu* pico de ave |
+| **E** | *bepa* ala | *bepe* joroba | *bepi* cola, rabo | *bepo* escama | *bepu* garra |
 
 ## Contrarios con B
 
@@ -272,3 +285,5 @@ Persona y altura.
 | *abizu* | abundante | *uziba* | escaso |
 | *abihu* | virtuoso | *uhiba* | defectuoso |
 | *abidu* | joven | *udiba* | mayor de edad avanzada, anciano (cualidad) |
+| *obimo* | legal | *omibo* | ilegal |
+| *obixo* | diestro | *oxibo* | zurdo |

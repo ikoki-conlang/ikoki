@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conocimiento y materia.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
 
-**Palabras más largas:** *kapuvi* solicitar, *kepudi* taquilla, boletería, *kopisi* clip (para papel), *kopivi* envolver en papel.
+**Palabras más largas:** *kapuvi* solicitar, *kepudi* taquilla, boletería, *kopivi* envolver en papel.
 
 ## K-T: Inteligencia artificial
 
@@ -187,10 +187,11 @@ Conocimiento y habla.
 |---|---|---|---|---|---|
 | **A** | *kaha* novela (el libro) | *kahe* libro | *kahi* poema | *kaho* capítulo | *kahu* verso |
 | **E** | *keha* información | *kehe* periódico, diario | *kehi* historia | *keho* revista | *kehu* noticia |
+| **I** | *kiha* pizarra, pizarrón | *kihe* tiza | *kihi* bolígrafo, lapicera | *kiho* lápiz | *kihu* sacapuntas |
 | **O** | *koha* lengua, idioma | *kohe* frase | *kohi* mensaje |  | *kohu* nombre |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* señal | *kuho* palabra | *kuhu* letra |
 
-**Palabras más largas:** *kahedi* estantería, librero, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehibi* historiador, *kehivi* contar, *kehuvi* dar la noticia, *kohesa* párrafo, *kohisi* sobre (de carta), *kohivi* enviar, *kohuvi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea, *kuhusu* sílaba, *kuhuvi* deletrear.
+**Palabras más largas:** *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehibi* historiador, *kehivi* contar, *kehuvi* dar la noticia, *kohesa* párrafo, *kohisi* sobre (de carta), *kohivi* enviar, *kohuvi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea, *kuhusu* sílaba, *kuhuvi* deletrear.
 
 ## K-N: Computadora y red
 
@@ -226,7 +227,7 @@ Conocimiento y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kala* en línea |  | *kali* conexión |  | *kalu* sin conexión |
+| **A** |  |  | *kali* conexión |  |  |
 | **E** | *kela* subida de archivo |  | *keli* transferencia |  | *kelu* descarga |
 | **I** | *kila* instalación | *kile* actualización | *kili* configuración |  | *kilu* desinstalación |
 | **O** | *kola* internet | *kole* plataforma | *koli* enlace, link |  |  |
@@ -292,5 +293,7 @@ Conocimiento y altura.
 | *akipu* | formal | *upika* | informal |
 | *okivo* | encendido | *oviko* | apagado |
 | *okixo* | solución | *oxiko* | problema |
+| *okilo* | en línea | *oliko* | sin conexión |
 | *akivu* | experimentado | *uvika* | inexperto |
 | *akixu* | preciso | *uxika* | impreciso |
+| *akiyu* | erudito | *uyika* | ignorante |

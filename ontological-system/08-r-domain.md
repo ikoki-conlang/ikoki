@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -51,6 +51,7 @@ Life and time.
 | **A** | *prata* dragonfly | *prate* butterfly | *prati* bee | *prato* wasp | *pratu* mosquito |
 | **E** | *preta* grasshopper | *prete* beetle | *preti* ant | *preto* cricket | *pretu* flea |
 | **I** | *prita* cicada |  | *priti* disposition | *prito* fly |  |
+| **O** | *prota* scorpion | *prote* centipede | *proti* snail |  | *protu* louse |
 | **U** | *pruta* mammal | *prute* bird | *pruti* vertebrate | *pruto* amphibian | *prutu* invertebrate |
 
 **Longer words:** *prateri* moth, *pratisi* beehive, *prativi* to buzz, *pretira* anteater, *pretivi* to tingle.
@@ -91,10 +92,11 @@ Life and feeling.
 |---|---|---|---|---|---|
 | **A** | *prama* honey | *prame* chocolate | *prami* treat | *pramo* cookie | *pramu* candy |
 | **E** | *prema* pizza | *preme* sandwich | *premi* savory snack | *premo* French fries | *premu* peanut |
+| **I** | *prima* ice cream | *prime* donut | *primi* sugar | *primo* lollipop | *primu* chewing gum, gum |
 | **O** | *proma* cachaça | *prome* beer | *promi* soda | *promo* juice |  |
 | **U** | *pruma* drug | *prume* alcohol | *prumi* addiction | *prumo* cigarette |  |
 
-**Longer words:** *pramosa* donut, *pramusi* lollipop, *premesa* hamburger, *promasi* rum, *prumovi* to smoke.
+**Longer words:** *premesa* hamburger, *promasi* rum, *prumovi* to smoke.
 
 ## R-G: Wild animals
 
@@ -108,7 +110,7 @@ Life and rhythm.
 | **O** | *proga* dinosaur | *proge* turtle | *progi* lizard | *progo* frog | *progu* spider |
 | **U** | *pruga* shark | *pruge* dolphin | *prugi* seal | *prugo* penguin | *prugu* shrimp |
 
-**Longer words:** *pregisa* mane, *pregivi* to roar, *pregori* leopard, *pregura* gorilla, *preguri* chimpanzee, *prigera* moose, elk, *prigeru* antelope, *prigiru* weasel, ferret, *progeri* tortoise, *progudi* web, *prugira* walrus.
+**Longer words:** *pregivi* to roar, *pregori* leopard, *pregura* gorilla, *preguri* chimpanzee, *prigera* moose, elk, *prigeru* antelope, *prigiru* weasel, ferret, *progeri* tortoise, *progudi* web, *prugira* walrus.
 
 ## R-V: Life itself
 
@@ -150,7 +152,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* soup | *proso* sauce |  |
 | **U** | *prusa* wine | *pruse* coffee | *prusi* drink | *pruso* milk | *prusu* tea |
 
-**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prosisu* broth, *prusasi* vinegar, *prusesi* coffee maker, *prusosi* ice cream, *prusovi* to milk.
+**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prisodi* orchard, *prisohi* still life, *prisosu* pit, *prosisu* broth, *prusasi* vinegar, *prusesi* coffee maker, *prusovi* to milk.
 
 ## R-F: Ingredients
 
@@ -234,7 +236,7 @@ Life and side.
 | **O** | *proxa* antibiotic | *proxe* anti-inflammatory | *proxi* active ingredient | *proxo* painkiller | *proxu* placebo |
 | **U** | *pruxa* MRI | *pruxe* CT scan | *pruxi* imaging exam | *pruxo* X-ray | *pruxu* ultrasound |
 
-**Longer words:** *praxavi* to transplant, *praxovi* to suture, *prexevi* to hospitalize, *prexidi* doctor's office, *prixavi* to inject.
+**Longer words:** *praxavi* to transplant, *praxovi* to suture, *prexevi* to hospitalize, *prixavi* to inject.
 
 ## R-Y: Cooking
 
@@ -246,7 +248,7 @@ Life and depth.
 | **E** | *preya* to crush | *preye* to grate | *preyi* to chop | *preyo* to slice | *preyu* to peel |
 | **I** | *priya* to beat the batter |  | *priyi* to stir | *priyo* to season | *priyu* to sprinkle |
 | **O** | *proya* overcooked | *proye* well done |  | *proyo* rare | *proyu* rotten |
-| **U** | *pruya* crispy |  |  |  | *pruyu* creamy |
+| **U** |  |  |  |  | *pruyu* creamy |
 
 **Longer words:** *prayavu* to sauté, *prayesi* baking pan, *preyesi* grater, *priyasi* mixer.
 
@@ -281,7 +283,9 @@ Life and height.
 | *ahiru* | true | *uriha* | false |
 | *orivo* | alive | *oviro* | dead |
 | *oliro* | fertile | *orilo* | sterile |
+| *ohiro* | revealed | *oriho* | secret |
 | *adiru* | capable | *urida* | incapable |
 | *arixu* | thriving | *uxira* | suffering |
 | *aliru* | sociable | *urila* | solitary |
 | *arivu* | awake | *uvira* | sleepy |
+| *ariru* | hopeful | *urira* | hopeless |

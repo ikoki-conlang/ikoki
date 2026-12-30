@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Fala e conhecimento.
 | **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
 | **U** |  |  | *huki* resposta |  |  |
 
-**Palavras maiores:** *hakisi* ponto de interrogação, *hakivi* interrogar, *hekivi* dialogar, *hikasi* ponto de exclamação, *hikisa* megafone, *hikuku* ronronar.
+**Palavras maiores:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megafone, *hikuku* ronronar.
 
 ## H-B: Quem fala no tribunal
 
@@ -131,6 +131,8 @@ Fala e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *hasa* ponto final | *hase* ponto e vírgula |  |  | *hasu* vírgula |
+| **E** | *hesa* ponto de exclamação |  | *hesi* aspas |  | *hesu* ponto de interrogação |
 | **O** | *hosa* verbo | *hose* advérbio | *hosi* gramática | *hoso* adjetivo | *hosu* substantivo |
 
 ## H-F: Com que força se afirma
@@ -240,6 +242,8 @@ Fala e altura.
 | *odiho* | presente | *ohido* | ausente |
 | *abihu* | virtuoso | *uhiba* | falho |
 | *ohilo* | defesa | *oliho* | acusação |
+| *ohiro* | revelado | *oriho* | secreto |
 | *ahivu* | responsável | *uviha* | irresponsável |
 | *ahilu* | obediente | *uliha* | desobediente |
 | *adihu* | saboroso | *uhida* | sem gosto |
+| *ahihu* | fluente | *uhiha* | hesitante, travado ao falar |

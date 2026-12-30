@@ -675,7 +675,7 @@ base,"ouvido, orelha",Corpo,,,ear,Body,"oído, oreja",耳
 basi,olho,Corpo,,,eye,Body,ojo,目
 baso,nariz,Corpo,,,nose,Body,nariz,鼻
 basu,boca,Corpo,,"boca; do corvo, pelo contexto",mouth,Body,boca,口
-bevasi,asa,Corpo,beva,objeto de voar,wing,Body,ala,翼、羽
+bepa,asa,Corpo,,,wing,Body,ala,翼、羽
 bese,braço,Corpo,,,arm,Body,brazo,腕
 bede,coração,Corpo por dentro,,,heart,Inside the body,corazón,心臓
 beso,mão,Corpo,,,hand,Body,mano,手
@@ -687,27 +687,27 @@ biso,barriga,Corpo,,,belly,Body,barriga,腹
 bose,perna,Corpo,,,leg,Body,pierna,脚
 bosi,joelho,Corpo,,,knee,Body,rodilla,ひざ
 buyu,osso,"Corpo, de fora para dentro",,,bone,"Body, from the outside in",hueso,骨
-bifisi,"rabo, cauda",Corpo,bifi,objeto das costas,tail,Body,"cola, rabo",しっぽ
+bepi,"rabo, cauda",Corpo,,,tail,Body,"cola, rabo",しっぽ
 boso,"pé, pata",Corpo,,,"foot, paw",Body,"pie, pata",足（足首から先）
 bosu,dedo do pé,Corpo,,,toe,Body,dedo del pie,足の指
 bisa,pescoço,Corpo,,,neck,Body,cuello,首
 baxa,cabelo,"Corpo, pelos e cabelo",,,hair,Body hair,cabello,髪
 bafi,"rosto, feição, fisionomia",Aparência,,,"face, features",Looks,"rostro, cara, facción",顔
-basusa,lábio,Corpo,basu,,lip,Body,labio,くちびる
+bagu,lábio,Corpo,,,lip,Body,labio,くちびる
 bado,dente,Corpo por dentro,,,tooth,Inside the body,diente,歯
 besa,ombro,Corpo,,,shoulder,Body,hombro,肩
 besesu,pulso,Corpo,bese,,wrist,Body,muñeca (de la mano),手首
 bisisa,"casca, couro",Corpo,bisi,,"bark, hide, leather",Body,"corteza, cuero",皮、革
 baxi,"pelo, pena de pássaro","Corpo, pelos e cabelo",,,"body hair, feather",Body hair,"vello, pluma de ave",体毛、羽毛
 besi,cotovelo,Corpo,,,elbow,Body,codo,ひじ
-besusi,unha,Corpo,besu,objeto do dedo,"nail, fingernail",Body,uña,爪
+begu,unha,Corpo,,,"nail, fingernail",Body,uña,爪
 desa,torre,Casa,,,tower,House,torre,塔
 dasa,telhado,Casa,,,roof,House,"techo, tejado",屋根
 dese,sótão,Casa,,,attic,House,"ático, desván",屋根裏
 dase,teto,Casa,,,ceiling,House,cielo raso,天井
 deso,mezanino,Casa,,,mezzanine,House,entrepiso,中二階
 dusa,corredor,Casa,,,"corridor, hallway",House,pasillo,廊下
-irkosi,armário,"Encontro, pares",irko,objeto de guardar,"cupboard, cabinet, closet",Pairs of actions,"armario, clóset",戸棚、たんす
+daza,armário,"Encontro, pares",,,"cupboard, cabinet, closet",Pairs of actions,"armario, clóset",戸棚、たんす
 desi,"andar, piso de prédio",Casa,,,floor (story of a building),House,piso (de un edificio),階（建物の）
 dasi,parede,Casa,,,wall,House,pared,壁
 duso,janela,Casa,,,window,House,ventana,窓
@@ -726,24 +726,24 @@ dasuse,tapete,Casa,dasu,objeto do chão,"rug, carpet",House,alfombra,じゅう�
 desu,porão,Casa,,,basement,House,sótano,地下室
 dasu,chão,Casa,,,"floor, ground",House,"suelo, piso",床、地面
 dusu,degrau,Casa,,,step (stair),House,escalón,段（階段の）
-uklisi,"lâmpada, lanterna",Casa,ukli,,"lamp, light bulb, bulb, flashlight, lantern",House,"lámpara, bombilla, linterna",ランプ、電球、懐中電灯
-uklisa,lustre,Casa,ukli,,chandelier,House,"candelabro de techo, araña de luces",シャンデリア
-uklisu,"vela, de acender",Casa,ukli,pequeno objeto de acender,candle,House,vela,ろうそく
+zeri,"lâmpada, lanterna",Casa,,,"lamp, light bulb, bulb, flashlight, lantern",House,"lámpara, bombilla, linterna",ランプ、電球、懐中電灯
+zera,lustre,Casa,,,chandelier,House,"candelabro de techo, araña de luces",シャンデリア
+zero,"vela, de acender",Casa,,,candle,House,vela,ろうそく
 iredi,dormitório,Casa,ire,,"dormitory, sleeping quarters",House,dormitorio,寝室（共同の）、寮
 dasasu,beiral,Casa,dasa,pequeno objeto de telhado,eaves,House,alero,軒
 isisi,grade,Casa,isi,objeto de delimitar,"grille, bars, railing",House,reja,格子、鉄柵
-dusosa,vitral,Casa,duso,grande objeto de janela,stained glass,House,vitral,ステンドグラス
-usasi,cadeado,Casa,usa,objeto de fechar,padlock,House,candado,南京錠
-usasu,trinco,Casa,usa,pequeno objeto de fechar,latch,House,pestillo,掛け金
-usasa,tranca,Casa,usa,grande objeto de fechar,bolt,House,tranca,かんぬき
+doga,vitral,Casa,,,stained glass,House,vitral,ステンドグラス
+digi,cadeado,Casa,,,padlock,House,candado,南京錠
+digu,trinco,Casa,,,latch,House,pestillo,掛け金
+diga,tranca,Casa,,,bolt,House,tranca,かんぬき
 asidi,"entrada, recepção",Casa,asi,lugar de entrar,"entrance, reception",House,"entrada, recepción",入口（場所）、受付
 isadi,saída,Casa,isa,lugar de sair,exit,House,salida,出口
 dusidi,varanda,Casa,dusi,lugar de porta,"porch, veranda",House,"galería, porche",玄関先、ベランダ（一階の）
-visodi,fechadura,Objetos,viso,lugar de chave,lock,Objects,cerradura,錠、鍵穴
+degi,fechadura,Objetos,,,lock,Objects,cerradura,錠、鍵穴
 prisidi,cozinha,Casa,prisi,lugar da comida,kitchen,House,cocina,台所
-esisa,cortina,Casa,esi,grande objeto de cobrir,curtain,House,cortina,カーテン
+dogi,cortina,Casa,,,curtain,House,cortina,カーテン
 vinidi,cabideiro,Costura,vini,lugar de tecido,clothes rack,Sewing,perchero,衣装ラック
-uklisudi,"arandela, castiçal",Casa,uklisu,lugar da vela,"sconce, candle holder",House,"aplique de pared, candelero",燭台、壁つけ照明
+uklisudi,"arandela, castiçal",Casa,zero,lugar da vela,"sconce, candle holder",House,"aplique de pared, candelero",燭台、壁つけ照明
 eflisi,"parapeito, corrimão",Casa,efli,objeto de proteger,"parapet, handrail",House,"parapeto, pasamanos",手すり、欄干
 uvedi,sala de estar,Casa,uve,lugar de descansar,living room,House,"sala de estar, sala",居間、リビング
 erusi,forno,Casa,eru,objeto de esquentar,oven,House,horno,オーブン
@@ -752,14 +752,14 @@ okidi,biblioteca,Casa,oki,lugar de ler,library,House,biblioteca,図書館
 ogida,sala de espera,"Ação e relação, ritmo",ogi,grande lugar de esperar,waiting room,"Action and relation, rhythm",sala de espera,待合室
 vavidi,"galpão, depósito",Casa,vavi,lugar das ferramentas,"shed, warehouse",House,"galpón, depósito",物置、倉庫
 uvidu,rachadura,Casa,uvi,pequeno lugar quebrado,crack,House,grieta,ひび、割れ目
-asusu,válvula,Casa,asu,pequeno objeto de abrir,valve,House,válvula,弁、バルブ
+asusu,minimamente simétrico,"Contrários, forma e matéria",,,barely symmetrical,"Opposites, form and matter",mínimamente simétrico,ほんのわずかに対称的な
 dido,cano,Construção,,,pipe,Construction,"tubo, caño",管
 dado,pilar,Construção,,,pillar,Construction,pilar,柱
 prisidu,despensa,Casa,prisi,pequeno lugar da comida,pantry,House,despensa,食料庫
-asusi,maçaneta,Casa,asu,objeto de abrir,doorknob,House,manija de puerta,ドアノブ
+dego,maçaneta,Casa,,,doorknob,House,manija de puerta,ドアノブ
 puzadi,chaminé,Casa,puza,lugar da fumaça,chimney,House,chimenea (conducto de humo),煙突
-dosasi,"manta, cobertor",Casa,dosa,objeto de cama,blanket,House,"manta, cobija",毛布
-dosasu,travesseiro,Casa,dosa,pequeno objeto de cama,pillow,House,almohada,枕
+deze,"manta, cobertor",Casa,,,blanket,House,"manta, cobija",毛布
+dezo,travesseiro,Casa,,,pillow,House,almohada,枕
 visadi,casa de máquinas,Casa,visa,lugar de máquina,engine room,House,cuarto de máquinas,機関室
 daba,mundo,Cidade,,,world,City,mundo,世界
 dabe,continente,Cidade,,,continent,City,continente,大陸
@@ -769,7 +769,7 @@ deba,país,Cidade,,,country,City,país,国
 debi,estado,Cidade,,,state,City,estado,州、国家
 davi,"caminho, estrada, via",Vias e fábricas,,,"way, road, path",Roads and factories,"camino, carretera, vía",道、道のり
 diba,capital,Cidade,,,capital (city),City,capital (ciudad),首都
-iroda,hospital,Saúde,iro,grande lugar de curar,hospital,Health,hospital,病院
+diya,hospital,Saúde,,,hospital,Health,hospital,病院
 dibi,cidade,Cidade,,,city,City,ciudad,町、都市
 davo,rua,Vias e fábricas,,,street,Roads and factories,calle,通り、道
 davu,"beco, ruela",Vias e fábricas,,,alley,Roads and factories,callejón,路地
@@ -784,21 +784,21 @@ dibo,vila,Cidade,,,town,City,"villa, pueblo (lugar)",町（小さめの）
 duha,"banco, de dinheiro",Casas públicas,,,bank,Public buildings,banco (de dinero),銀行
 dapo,loja,Comércio e trabalho,,,"store, shop",Shops and work,tienda,店
 ebrida,campanário,"Encontro, sentidos",ebri,grande lugar de soar,bell tower,Pairs of the senses,campanario,鐘楼
-edadi,calçada,Cidade,eda,lugar de ir,sidewalk,City,"acera, vereda",歩道
-epodu,trilha,Cidade,epo,pequeno lugar de atravessar,trail,City,sendero,小道、山道
+devi,calçada,Cidade,,,sidewalk,City,"acera, vereda",歩道
+devo,trilha,Cidade,,,trail,City,sendero,小道、山道
 ohidi,pátio,Cidade,ohi,lugar de brincar,courtyard,City,patio,中庭
 ohida,campo de jogo,Cidade,ohi,grande lugar de brincar,playing field,City,"cancha, campo de juego",競技場、遊び場
 iflidi,asilo,Cidade,ifli,,nursing home,City,asilo,老人ホーム、養護施設
 okadi,labirinto,Cidade,oka,lugar de confundir,"labyrinth, maze",City,laberinto,迷路
 arudi,"fonte, nascente",Cidade,aru,lugar de surgir,"fountain, spring",City,"fuente, manantial",泉、噴水
 pedividi,poço,Natureza,pedivi,lugar de cavar,well,Nature,pozo,井戸
-eposi,ponte,Cidade,epo,objeto de atravessando,bridge,City,puente,橋
+deva,ponte,Cidade,,,bridge,City,puente,橋
 odudi,ponto de encontro,Cidade,odu,lugar de reunir-se,meeting point,City,punto de encuentro,集合場所
 kavidi,museu,Cidade,kavi,lugar da arte,museum,City,museo,博物館、美術館
 videdi,garagem,Cidade,vide,lugar do carro,garage,City,"garaje, cochera",車庫、ガレージ
 izesi,elevador,Cidade,ize,objeto de subir,elevator,City,"ascensor, elevador",エレベーター
-epoda,túnel,Cidade,epo,grande corredor,tunnel,City,túnel,トンネル
-irodi,clínica,Cidade,iro,lugar de curar,clinic,City,clínica,診療所
+deve,túnel,Cidade,,,tunnel,City,túnel,トンネル
+diyi,clínica,Cidade,,,clinic,City,clínica,診療所
 kavidu,galeria,Cidade,kavi,pequeno lugar da arte,gallery,City,galería de arte,ギャラリー、画廊
 kavudi,palco,Cidade,kavu,lugar do artista,stage,City,escenario,舞台
 kavuda,"teatro, anfiteatro",Cidade,kavu,grande lugar do artista,"theater, amphitheater",City,"teatro, anfiteatro",劇場
@@ -859,8 +859,8 @@ prulu,semente,Plantas,,,seed,Plants,semilla,種（植物の）
 prilidi,estufa,Plantas,prili,lugar das plantas,greenhouse,Plants,invernadero,温室
 usibari,cogumelo,Luz,usiba,vida de escuro,mushroom,Light,"hongo, seta",きのこ
 padiri,musgo,Plantas,padi,vida da pedra,moss,Plants,musgo,こけ
-irori,erva,Plantas,iro,vida que cura,herb,Plants,hierba,ハーブ、薬草
-ivoru,"muda, de planta",Plantas,ivo,pequena vida plantada,seedling,Plants,"plantín, planta joven",苗
+dera,erva,Plantas,,,herb,Plants,hierba,ハーブ、薬草
+deri,"muda, de planta",Plantas,,,seedling,Plants,"plantín, planta joven",苗
 prada,águia,Animais,,,eagle,Animals,águila,わし
 prade,ganso,Animais,,,goose,Animals,ganso,がちょう
 prado,pato,Animais,,,duck,Animals,pato,あひる、かも
@@ -884,8 +884,8 @@ prodo,rato,Animais,,,"mouse, rat",Animals,"ratón, rata",ねずみ
 produ,minhoca,Animais,,"animal do chão, mínimo","earthworm, worm",Animals,lombriz,みみず
 pruda,baleia,Animais,,,whale,Animals,ballena,くじら
 prudi,peixe,Animais,,,fish,Animals,"pez, pescado",魚
-ehuri,corvo,Animais,ehu,vida que grita,"raven, crow",Animals,cuervo,からす
-dirari,lobo,Natureza,dira,vida da floresta,wolf,Nature,lobo,おおかみ
+doro,corvo,Animais,,,"raven, crow",Animals,cuervo,からす
+dora,lobo,Natureza,,,wolf,Nature,lobo,おおかみ
 dirara,lobisomem,Natureza,dira,grande lobo,werewolf,Nature,hombre lobo,狼男
 tana,eternidade,Tempo,,,eternity,Time,eternidad,永遠
 tane,milênio,Tempo,,,millennium,Time,milenio,千年紀
@@ -912,10 +912,10 @@ tune,minuto,Tempo,,,minute,Time,minuto,分（ふん）
 tuni,momento,Tempo,,,moment,Time,momento,瞬間（ひととき）
 tuno,instante,Tempo,,,instant,Time,instante,一瞬
 tunu,segundo,Tempo,,,second,Time,segundo,秒
-itisi,relógio,Tempo,iti,,clock,Time,reloj,時計
-itisa,relógio de torre,Tempo,iti,grande objeto de durar,tower clock,Time,reloj de torre,塔の時計
-itisu,relógio de pulso,Tempo,iti,,wristwatch,Time,reloj de pulsera,腕時計
-evesi,pêndulo,Tempo,eve,objeto que alterna,pendulum,Time,péndulo,振り子
+tati,relógio,Tempo,,,clock,Time,reloj,時計
+tata,relógio de torre,Tempo,,,tower clock,Time,reloj de torre,塔の時計
+tatu,relógio de pulso,Tempo,,,wristwatch,Time,reloj de pulsera,腕時計
+tate,pêndulo,Tempo,,,pendulum,Time,péndulo,振り子
 tenu ono,sexta-feira,Calendário,,dia 5 da semana,Friday,Calendar,viernes,金曜日
 tene uno,janeiro,Calendário,,mês 1,January,Calendar,enero,一月
 tene uni,fevereiro,Calendário,,mês 2,February,Calendar,febrero,二月
@@ -963,12 +963,12 @@ kuhu,letra,Escrita e estudo,,,letter (character),Writing and study,letra,文字
 kuhi,"sinal, símbolo",Escrita e estudo,,,"sign, symbol",Writing and study,"señal, símbolo",記号
 kuhe,título,Escrita e estudo,,,title,Writing and study,título,題名、タイトル
 kuho,palavra,Escrita e estudo,,,word,Writing and study,palabra,単語
-ikosi,caneta,Escrita e estudo,iko,,pen,Writing and study,"bolígrafo, lapicera",ペン
+kihi,caneta,Escrita e estudo,,,pen,Writing and study,"bolígrafo, lapicera",ペン
 ikohi,texto,Escrita e estudo,iko,,text,Writing and study,texto,文章、テキスト
 ikobi,escritor,Escrita e estudo,iko,,writer,Writing and study,escritor,作家、書き手
 ikodi,escritório,Escrita e estudo,iko,,office,Writing and study,oficina,事務所、オフィス
-ikosa,"quadro-negro, lousa",Escrita e estudo,iko,grande objeto de escrever,blackboard,Writing and study,"pizarra, pizarrón",黒板
-ikosu,giz,Escrita e estudo,iko,pequeno objeto de escrever,chalk,Writing and study,tiza,チョーク
+kiha,"quadro-negro, lousa",Escrita e estudo,,,blackboard,Writing and study,"pizarra, pizarrón",黒板
+kihe,giz,Escrita e estudo,,,chalk,Writing and study,tiza,チョーク
 ikebi,aluno,Escrita e estudo,ike,,"pupil, student",Writing and study,alumno,生徒、教え子
 ikedi,sala de aula,Escrita e estudo,ike,,classroom,Writing and study,"aula, salón de clases",教室
 ekibi,professor,Escrita e estudo,eki,,teacher,Writing and study,"profesor, maestro",先生、教師
@@ -1124,7 +1124,7 @@ hera,realidade,Verdade,,,reality,Truth,realidad,現実
 here,fato,Verdade,,,fact,Truth,hecho,事実
 heri,caso,Verdade,,,case,Truth,caso,事例、件
 hero,boato,Verdade,,,rumor,Truth,rumor,うわさ
-heru,engano,Verdade,,,misunderstanding,Truth,Truth,"equivocación, malentendido",思い違い
+heru,engano,Verdade,,,"misunderstanding, mistaken belief",Truth,"equivocación, malentendido",思い違い
 hira,"prova, de um fato",Verdade,,,proof,Truth,prueba (de un hecho),証拠（決定的な）
 hire,evidência,Verdade,,,evidence,Truth,evidencia,根拠
 hiri,argumento,Verdade,,,argument,Truth,argumento,論拠、議論
@@ -1312,8 +1312,8 @@ pruse,café,Comida,,,coffee,Food,café,コーヒー
 prusi,bebida,Comida,,,"drink, beverage",Food,bebida,飲み物
 pruso,leite,Comida,,,milk,Food,leche,牛乳
 prusu,chá,Comida,,bebida de folha,tea,Food,té,お茶
-ubrisi,açúcar,Comida,ubri,objeto de adoçar,sugar,Food,azúcar,砂糖
-prusosi,sorvete,Comida,pruso,objeto de leite,ice cream,Food,helado,アイスクリーム
+primi,açúcar,Comida,,,sugar,Food,azúcar,砂糖
+prima,sorvete,Comida,,,ice cream,Food,helado,アイスクリーム
 vada,avião,Viagem,,,airplane,Travel,avión,飛行機
 voda,navio,Viagem,,,ship,Travel,"barco grande, buque",船
 vadi,veículo,Viagem,,,vehicle,Travel,vehículo,乗り物
@@ -1361,33 +1361,33 @@ prebo,pente,Cuidado,,,comb,Personal care,peine,くし
 preba,toalha,Cuidado,,,towel,Personal care,toalla,タオル
 kopi,papel,Papéis,,,paper,Papers,papel,紙
 prebi,"sabão, sabonete",Cuidado,,,soap,Personal care,jabón,石けん
-vanisi,agulha,Costura,vani,objeto de costura,needle,Sewing,aguja,針
+vuli,agulha,Costura,,,needle,Sewing,aguja,針
 viso,chave,Objetos,,,key,Objects,llave,鍵
 veto,volante,Partes do carro,,,steering wheel,Car parts,volante,ハンドル
 prilidu,vaso de planta,Objetos,prili,pequeno lugar da planta,"flowerpot, vase",Objects,"maceta, florero",植木鉢
 vela,corda,Fios,,,rope,Threads,cuerda,ロープ
-velasi,"corrente, de elos",Objetos,vela,objeto parecido com corda,chain,Objects,cadena,鎖
+lafa,"corrente, de elos",Objetos,,,chain,Objects,cadena,鎖
 veli,fio,Fios,,,"thread, wire",Threads,"hilo, alambre",糸
 vole,mochila,Bolsas e bandeiras,,,backpack,Bags,mochila,リュックサック
 opesi,"círculo, redondo",Objetos,ope,forma de contornar,"circle, round",Objects,"círculo, redondo",円、丸い
-usosi,tesoura,Objetos,uso,objeto de separar,scissors,Objects,tijera,はさみ
-usosa,tesoura de jardim,Objetos,uso,grande objeto de separar,garden shears,Objects,tijera de podar,植木ばさみ
+vule,tesoura,Objetos,,,scissors,Objects,tijera,はさみ
+usosa,um pouco assimétrico,"Contrários, forma e matéria",,,a little asymmetrical,"Opposites, form and matter",un poco asimétrico,少し非対称の
 ofridi,nó,Objetos,ofri,lugar de amarrar,knot,Objects,nudo,結び目
 bitisi,estátua,Objetos,biti,forma de pessoa,statue,Objects,estatua,像、彫像
 peli,óleo,"Água, óleo e gelo",,,oil,"Water, oil and ice",aceite,油
 udasi,bandeja,Objetos,uda,objeto de levar,tray,Objects,bandeja,お盆
 irfasi,"manivela, alavanca",Objetos,irfa,objeto de puxar,"crank, lever",Objects,"manivela, palanca",レバー、ハンドル（回す）
-evesa,balanço,Objetos,eve,grande objeto de ir e vir,swing,Objects,columpio,ぶらんこ
+gudi,balanço,Objetos,,,swing,Objects,columpio,ぶらんこ
 vexe,óculos,Trajes e acessórios,,,"glasses, eyeglasses",Attire and accessories,"anteojos, lentes",眼鏡
 vesi,panela,Objetos,,,pan,Objects,olla,鍋
 pevi,cola,"Material de obra, cola e tinta",,,glue,"Building material, glue and paint",pegamento,接着剤、のり
 gumi,brinquedo,Brinquedos,,,toy,Toys,juguete,おもちゃ
-irtasi,lixo,Objetos,irta,objeto de descartar,"trash, garbage",Objects,basura,ごみ
+peti,lixo,Objetos,,,"trash, garbage",Objects,basura,ごみ
 opesu,argola,Objetos,ope,pequeno círculo,ring (loop),Objects,argolla,輪（わ）
 vosu,pires,Objetos,,,saucer,Objects,platillo (de taza),受け皿
-eflisu,guarda-chuva,Objetos,efli,pequeno objeto de proteger,umbrella,Objects,paraguas,傘
+voxa,guarda-chuva,Objetos,,,umbrella,Objects,paraguas,傘
 izesa,foguete,Objetos,ize,grande objeto de subir,rocket,Objects,cohete,ロケット
-dasusi,vassoura,Casa,dasu,"objeto do chão, de limpar",broom,House,escoba,ほうき
+pefe,vassoura,Casa,,,broom,House,escoba,ほうき
 vove,parafuso,Ferramentas de obra,,,screw,Construction tools,tornillo,ねじ
 erusa,caldeira,Objetos,eru,grande objeto de esquentar,boiler,Objects,caldera,ボイラー、釜
 ifusa,"prêmio, troféu",Objetos,ifu,grande objeto ganho,"prize, trophy",Objects,"premio, trofeo",賞、トロフィー
@@ -1801,7 +1801,7 @@ usovi,rasgar,Ações,uso,ação de separar,to tear,Actions,rasgar,破る、引�
 gevovi,funcionar,Ações,gevo,ação da função,"to work, to function",Actions,funcionar,機能する、動く（機械が）
 gra disi,mansão,Expressão,,casa grande,mansion,Expressions,mansión,豪邸、屋敷
 tuna unu,meia-noite,Expressão,,hora zero,midnight,Expressions,medianoche,真夜中、零時
-dusisa,portão,Casa,dusi,grande objeto de porta,gate,House,portón,門
+dega,portão,Casa,,,gate,House,portón,門
 alimuri,tomilho,Emoções,alimu,vida de coragem,thyme,Emotions,tomillo,タイム（ハーブ）
 dareri,erva-de-são-joão,Natureza,dare,vida de sol,St. John's wort,Nature,hierba de San Juan,セントジョーンズワート
 irfesu,graxa,"Encontro, pares",irfe,pequeno objeto de afrouxar,grease,Pairs of actions,grasa (lubricante),グリース、潤滑油
@@ -1813,7 +1813,7 @@ lizisi,cruz,O sagrado,lizi,objeto de o sagrado,cross,The sacred,cruz,十字架
 bosodi,pegada,Corpo,boso,lugar de pé,footprint,Body,huella,足あと
 duru,poça,Águas,,,puddle,Waters,charco,水たまり
 erimori,alecrim,Emoções,erimo,vida de saudade,rosemary,Emotions,romero,ローズマリー
-irkosu,prateleira,"Encontro, pares",irko,pequeno objeto de guardar,shelf,Pairs of actions,estante,棚
+dazo,prateleira,"Encontro, pares",,,shelf,Pairs of actions,estante,棚
 oxido vela,corda arrebentada,Expressão,,corda quebrada,broken string,Expressions,cuerda rota,切れた弦
 atuti,véspera,"Ação e relação, tempo",atu,momento de antes,eve (the day before),"Action and relation, time",víspera,前日、前夜
 tudo preli,flor de geada,Expressão,,flor de geada,frost flower,Expressions,flor de escarcha,霜の花
@@ -1860,7 +1860,7 @@ disisi,"móvel, mobília",Casa,disi,objeto de casa,piece of furniture,House,"mue
 mabu nimi,"roque, no xadrez",Expressão,,troca do rei,castling (chess),Expressions,enroque,キャスリング
 proloso,palha,Plantas,prolo,objeto de grama,straw,Plants,paja,わら
 xovu,engrenagem,Rodagem,,,gear (cogwheel),Wheels and transmission,engranaje,歯車
-dusisu,dobradiça,Casa,dusi,pequeno objeto de porta,hinge,House,bisagra,ちょうつがい
+degu,dobradiça,Casa,,,hinge,House,bisagra,ちょうつがい
 vavidu,caixa de ferramentas,Cultura,vavi,pequeno lugar de ferramenta,toolbox,Culture,caja de herramientas,道具箱
 adibi domo,quarto de visitas,Expressão,,quarto de visita,guest room,Expressions,cuarto de huéspedes,客間
 pasose,latão,Metais,paso,cobre claro,brass,Metals,latón,真ちゅう
@@ -1889,7 +1889,6 @@ do ke,aquilo,Expressão,,,"that thing (over there), that",Expressions,aquello,�
 ni efa,"vários, diversos",Expressão,,,"several, various",Expressions,"varios, diversos",いろいろな、さまざまな
 pa toni,atual,Expressão,,,current,Expressions,actual,現在の、今の
 pa daba,"mundial, internacional",Expressão,,,"worldwide, international",Expressions,"mundial, internacional",世界的な、国際的な
-pa deba,nacional,Expressão,,,national,Expressions,nacional,国の、全国の
 pa mabe,social,Expressão,,,social,Expressions,social,社会の、社会的な
 pa biti,humano,Expressão,,,human,Expressions,humano,人間の
 kre epibo,com fome,Expressão,,,hungry,Expressions,con hambre,おなかがすいた
@@ -2128,9 +2127,9 @@ bido,rim,Corpo por dentro,,,kidney,Inside the body,riñón,腎臓
 bidu,intestino,Corpo por dentro,,,intestine,Inside the body,intestino,腸
 bosa,quadril,Corpo,,,hip,Body,cadera,腰（ヒップ）
 buyi,músculo,"Corpo, de fora para dentro",,,muscle,"Body, from the outside in",músculo,筋肉
-buyusa,esqueleto,Ossos e músculos,buyu,os ossos todos,skeleton,Bones and muscles,esqueleto,骨格、骸骨
-bosedi,tornozelo,Corpo,bose,lugar da perna,ankle,Body,tobillo,足首
-bososu,calcanhar,Corpo,boso,a parte pequena do pé,heel,Body,talón,かかと
+buga,esqueleto,Ossos e músculos,,,skeleton,Bones and muscles,esqueleto,骨格、骸骨
+bogi,tornozelo,Corpo,,,ankle,Body,tobillo,足首
+bogo,calcanhar,Corpo,,,heel,Body,talón,かかと
 vapa,general,Profissões,,,general (military),Professions,general (militar),将軍
 vape,capitão,Profissões,,,captain,Professions,capitán,大尉
 vapi,"policial, polícia",Profissões,,,"police officer, police",Professions,policía,警察官
@@ -2208,7 +2207,7 @@ vibo,avental,Roupa,,,apron,Clothes,delantal,エプロン
 bivuvu,roncar,Repetição,bivu,"respirar, e respirar",to snore,Repetition,roncar,いびきをかく
 yudodu,fenda,Relevo,yudo,pequeno lugar de buraco,"rift, crevice",Relief,grieta profunda,裂け目
 ubriri,canela,"Encontro, sentidos",ubri,vida de adoçar,cinnamon,Pairs of the senses,canela,シナモン
-irfadi,gaveta,"Encontro, pares",irfa,lugar de puxar,drawer,Pairs of actions,cajón,引き出し
+dazu,gaveta,"Encontro, pares",,,drawer,Pairs of actions,cajón,引き出し
 padi vosa,pia de pedra,Expressão,,tigela de pedra,stone sink,Expressions,pileta de piedra,石の流し台、石の水盤
 gi blu,"estar louco, louca",Expressão,,estar fora de si,to be crazy,Expressions,"estar loco, estar loca",正気を失っている
 dola,"frente, a parte da frente",Lugar,,,front,Place,"frente, la parte delantera",正面、表
@@ -2238,7 +2237,7 @@ viniso,feltro,Costura,vini,objeto de tecido,felt,Sewing,fieltro,フェルト
 irguri,tabaco,"Encontro, pares",irgu,vida de dissipar-se,tobacco,Pairs of actions,tabaco,たばこ（植物）
 gru pabi,serragem,Expressão,,pó de madeira,sawdust,Expressions,aserrín,おがくず
 baxadu,"mecha de cabelo, mecha",Cabelo,baxa,pequeno lugar de cabelo,lock of hair,Hair,"mechón de cabello, mechón",髪の房
-dusoso,claraboia,Casa,duso,objeto de janela,skylight,House,claraboya,天窓
+dogu,claraboia,Casa,,,skylight,House,claraboya,天窓
 tek tek,tec-tec de tesoura,Som ou reação,,,snip-snip of scissors,Sound or reaction,chas chas de tijera,ちょきちょき
 pugu,"faísca, centelha",Fogo,,,spark,Fire,chispa,火花
 bafisi,retrato,Aparência,bafi,objeto de rosto,portrait,Looks,retrato,肖像画
@@ -2249,14 +2248,14 @@ besuse,polegar,Corpo,besu,objeto de dedo,thumb,Body,pulgar,親指
 vanidu,"ponto, de costura",Costura,vani,pequeno lugar da costura,stitch,Sewing,puntada,縫い目、ステッチ（一針）
 gruvi,moer,Ações do corpo,gru,fazer grão,to grind,Actions of the body,moler,ひく、すりつぶす
 gruvidu,pilão,Ações do corpo,gruvi,pequeno lugar de moer,mortar and pestle,Actions of the body,mortero (de cocina),すり鉢
-vanisu,dedal,Costura,vani,pequeno objeto de costura,thimble,Sewing,dedal,指ぬき
+vulo,dedal,Costura,,,thimble,Sewing,dedal,指ぬき
 direbi,druida,Natureza,dire,pessoa das árvores,druid,Nature,druida,ドルイド
 gibi pa tude,bola de neve,Expressão,,bola de neve,snowball,Expressions,bola de nieve,雪玉
 bevari,andorinha,Ações do corpo,beva,vida de voar,swallow (bird),Actions of the body,golondrina,つばめ
 daro alisu,lua cheia,Expressão,,lua cheia,full moon,Expressions,luna llena,満月
 lape,"trato, modo de tratar os outros",Convivência,,,treatment (of others),Living together,trato (modo de tratar a los demás),人への接し方
-vixesi,gancho,Varal,vixe,objeto de cabide,hook,Clothesline,gancho,フック、かぎ
-uklise,fósforo,"Encontro, pares",ukli,objeto de ligar,match (for fire),Pairs of actions,fósforo,マッチ
+lafe,gancho,Varal,,,hook,Clothesline,gancho,フック、かぎ
+zeru,fósforo,"Encontro, pares",,,match (for fire),Pairs of actions,fósforo,マッチ
 duseso,escada em caracol,Casa,duse,objeto de escada,spiral staircase,House,escalera de caracol,らせん階段
 vesu,bule,Objetos,,,teapot,Objects,tetera,ティーポット、急須
 dareru,camomila,Natureza,dare,pequena vida de sol,chamomile,Nature,manzanilla,カモミール
@@ -2286,10 +2285,10 @@ afimu ade,"bem-vindo, bem-vinda",Expressão,,bem vir,welcome,Expressions,"bienve
 prisodi,pomar,Comida,priso,lugar de fruta,orchard,Food,huerto de frutales,果樹園
 proliri,figo,Plantas,proli,vida de jardim,fig,Plants,higo,いちじく
 opeso,bolha,"Ação e relação, relação",ope,objeto de virar,bubble,"Action and relation, relation",burbuja,泡、シャボン玉
-bifisa,corcova,Corpo,bifi,grande objeto de costas,hump,Body,joroba,こぶ（背中の）
-disiru,"caracol, caramujo",Casa,disi,pequena vida de casa,snail,House,caracol,かたつむり
+bepe,corcova,Corpo,,,hump,Body,joroba,こぶ（背中の）
+proti,"caracol, caramujo",Casa,,,snail,House,caracol,かたつむり
 dide,calha,Construção,,,gutter,Construction,canaleta,雨どい
-elose,fita,"Ação e relação, ligação",elo,objeto de conectar,"ribbon, tape","Action and relation, linking",cinta,リボン、テープ
+lefi,fita,"Ação e relação, ligação",,,"ribbon, tape","Action and relation, linking",cinta,リボン、テープ
 behu,resmungar,Ações do corpo,,,to grumble,Actions of the body,refunfuñar,ぶつぶつ言う
 kagasi,toca-discos,Publicação,kaga,objeto de coleção,record player,Publishing,tocadiscos,レコードプレーヤー
 besusu,"dedo mindinho, mindinho",Corpo,besu,pequeno objeto de dedo,"little finger, pinky",Body,"dedo meñique, meñique",小指
@@ -2304,7 +2303,7 @@ tinesu,orvalho,Tempo,tine,pequeno objeto de manhã,dew,Time,rocío,露、朝露
 siko,entalhar,Imagem,,,to carve,Image,tallar,彫る
 siku,"entalhador, escultor",Imagem,,,"carver, sculptor",Image,"tallador, escultor",彫刻家
 pretivi,formigar,Ações do corpo,preti,ação de formiga,to tingle,Actions of the body,hormiguear,しびれる、ちくちくする
-nisesu,"fita métrica, trena",Medida,nise,pequeno objeto de metro,tape measure,Measure,cinta métrica,巻き尺
+nize,"fita métrica, trena",Medida,,,tape measure,Measure,cinta métrica,巻き尺
 sufiri,lavanda,Cores,sufi,vida de roxo,lavender,Colors,lavanda,ラベンダー
 kesusi,caderno,Documentos,kesu,objeto de anotação,notebook,Documents,cuaderno,ノート（帳面）
 kahehe,o Metalivro,Repetição,kahe,"livro, e livro: livro de livros",the Metabook,Repetition,el Metalibro,メタブック（書物についての書物）
@@ -2621,7 +2620,7 @@ leda,nação,Coletividade,,,nation,Groups of people,nación,国民、民族
 lede,população,Coletividade,,,population,Groups of people,población,人口
 ledi,comunidade,Coletividade,,,community,Groups of people,comunidad,共同体、コミュニティー
 ledo,tribo,Coletividade,,,tribe,Groups of people,tribu,部族
-lida,"estrangeiro, exótico",Coletividade,,,"foreigner, foreign, exotic",Groups of people,"extranjero, exótico",外国人
+olido,"estrangeiro, exótico","Contrários, sem grau",,,"foreign, foreigner","Opposites, without degree",extranjero,外国の、外国人
 lide,imigrante,Coletividade,,,immigrant,Groups of people,inmigrante,移民
 lidi,habitante,Coletividade,,,inhabitant,Groups of people,habitante,住民
 lidu,nativo,Coletividade,,,native,Groups of people,nativo,その土地生まれの人
@@ -2779,10 +2778,7 @@ loxe,"disputar, contender",Ações de disputa,,,to contend,Actions of contest,"d
 tisavi,estrear,Prazos,tisa,,to premiere,Deadlines,estrenar,初公開する
 xivivi,transportar,Deslocamento,xivi,,to transport,Displacement,transportar,運送する、運ぶ（乗り物で）
 prumovi,fumar,Guloseimas e vícios,prumo,,to smoke,Treats and vices,fumar,たばこを吸う
-pa bame,"legal, conforme a lei",Expressão,,da lei,"legal, lawful",Expressions,"legal, conforme a la ley",法律の、合法的な
-pe bame,ilegal,Expressão,,sem lei,illegal,Expressions,ilegal,違法な
 si ti,imediatamente,Expressão,,exatamente agora,immediately,Expressions,inmediatamente,今すぐ
-pa xi,central,Expressão,,do centro,central,Expressions,central,中央の
 pa tanu,anual,Expressão,,do ano,"yearly, annual",Expressions,anual,毎年の、年間の
 pa tina,diário,Expressão,,do dia,daily,Expressions,diario (de cada día),毎日の、日常の
 pa mebi,político,Expressão,,da política,political,Expressions,político,政治の、政治的な
@@ -2791,8 +2787,6 @@ pa dili,"local, do lugar",Expressão,,do lugar,local,Expressions,"local, del lug
 pa nimi,comercial,Expressão,,do comércio,commercial,Expressions,comercial,商業の
 pa nima,econômico,Expressão,,da economia,economic,Expressions,económico,経済の、経済的な
 pa kivi,cultural,Expressão,,da cultura,cultural,Expressions,cultural,文化の
-pa dibi,urbano,Expressão,,da cidade,urban,Expressions,urbano,都市の
-pa yidi,rural,Expressão,,do campo,rural,Expressions,rural,田舎の、農村の
 pa dila,ambiental,Expressão,,do ambiente,environmental,Expressions,ambiental,環境の
 pa kiyi,científico,Expressão,,da ciência,scientific,Expressions,científico,科学の、科学的な
 pa kehi,histórico,Expressão,,da história,historical,Expressions,histórico,歴史の、歴史的な
@@ -2937,9 +2931,9 @@ keheri,biografia,Escrita e estudo,kehe,história de vida,biography,Writing and s
 kupa,esquema,Papéis,,,"outline, scheme",Papers,esquema,概要図、図式
 kupe,diagrama,Papéis,,,diagram,Papers,diagrama,図解
 kupi,gráfico,Papéis,,,"chart, graph",Papers,gráfico,グラフ
-kala,online,Mundo digital,,,online,Digital world,en línea,オンライン
+okilo,online,"Contrários, sem grau",,,online,"Opposites, without degree",en línea,オンラインの
 kali,conexão,Mundo digital,,,connection,Digital world,conexión,接続
-kalu,offline,Mundo digital,,,offline,Digital world,sin conexión,オフライン
+oliko,offline,"Contrários, sem grau",,,offline,"Opposites, without degree",sin conexión,オフラインの
 kela,upload,Mundo digital,,,upload,Digital world,subida de archivo,アップロード
 keli,transferência,Mundo digital,,,transfer,Digital world,transferencia,転送
 kelu,download,Mundo digital,,,download,Digital world,descarga,ダウンロード
@@ -3016,8 +3010,8 @@ veka,aquecedor,Aparelhos,,,heater,Devices,calentador,暖房器具
 veki,ventilador,Aparelhos,,,fan,Devices,ventilador,扇風機
 veku,ar-condicionado,Aparelhos,,,air conditioner,Devices,aire acondicionado,エアコン
 bisu,cintura,Corpo,,,waist,Body,cintura,ウエスト
-bosesa,coxa,Corpo,bose,a parte grande da perna,thigh,Body,muslo,太もも
-bosose,sola do pé,Corpo,boso,a peça do pé,sole of the foot,Body,planta del pie,足の裏
+boga,coxa,Corpo,,,thigh,Body,muslo,太もも
+bogu,sola do pé,Corpo,,,sole of the foot,Body,planta del pie,足の裏
 boda,útero,Corpo por dentro,,,uterus,Inside the body,útero,子宮
 bodi,glândula,Corpo por dentro,,,gland,Inside the body,glándula,腺
 buye,gordura,"Corpo, de fora para dentro",,,fat (substance),"Body, from the outside in",grasa,脂肪
@@ -3588,7 +3582,7 @@ taze,bonança,Fortuna e duração,,,"good times, calm",Fortune and duration,bona
 tazi,fortuna,Fortuna e duração,,,fortune,Fortune and duration,fortuna,運勢、巡り合わせ
 tazo,revés,Fortuna e duração,,,setback,Fortune and duration,"revés, contratiempo de la vida",つまずき、後退
 tazu,adversidade,Fortuna e duração,,,adversity,Fortune and duration,adversidad,逆境
-teza,eterno retorno,Fortuna e duração,,,eternal return,Fortune and duration,eterno retorno,永劫回帰
+utatu,eterno retorno,Palíndromos,,depois e antes,eternal return,Palindromes,eterno retorno,永劫回帰
 tezi,permanência,Fortuna e duração,,,permanence,Fortune and duration,permanencia,持続、永続
 tezo,impermanência,Fortuna e duração,,,impermanence,Fortune and duration,impermanencia,無常
 tezu,finitude,Fortuna e duração,,,finitude,Fortune and duration,finitud,有限性
@@ -3700,7 +3694,7 @@ bafe,sobrancelha,Aparência,,,eyebrow,Looks,ceja,眉
 bafo,bochecha,Aparência,,,cheek,Looks,mejilla,頬
 bifa,nuca,Corpo,,,nape,Body,nuca,うなじ
 badu,garganta,Corpo por dentro,,,throat,Inside the body,garganta,のど
-bisasi,clavícula,Aparência,bisa,a peça do pescoço,collarbone,Looks,clavícula,鎖骨
+bugi,clavícula,Aparência,,,collarbone,Looks,clavícula,鎖骨
 yora,sistema do corpo,Tecidos do corpo,,,body system,Tissues of the body,sistema del cuerpo,器官系（体の）
 yori,tecido do corpo,Tecidos do corpo,,,body tissue,Tissues of the body,tejido del cuerpo,組織（体の）
 yoru,neurônio,Tecidos do corpo,,,neuron,Tissues of the body,neurona,神経細胞
@@ -3740,8 +3734,8 @@ prorevi,luxar,Doenças,prore,,to dislocate,Diseases,luxar,脱臼する
 proravi,fraturar,Doenças,prora,,to fracture,Diseases,fracturar,骨を折る
 berebi,paciente,Saúde,bere,,patient,Health,paciente,患者
 bedevisi,estetoscópio,Corpo por dentro,bedevi,objeto do bater do coração,stethoscope,Inside the body,estetoscopio,聴診器
-prexidi,consultório,Cuidados médicos,prexi,,doctor's office,Medical care,consultorio,診察室、医院
-deyidi,pronto-socorro,Desastres,deyi,lugar de emergência,emergency room,Disasters,sala de urgencias,救急外来
+diyo,consultório,Cuidados médicos,,,doctor's office,Medical care,consultorio,診察室、医院
+diye,pronto-socorro,Desastres,,,emergency room,Disasters,sala de urgencias,救急外来
 beri pa bede,cardiologista,Expressão,,médico do coração,cardiologist,Expressions,cardiólogo,心臓の専門医
 beri pa boti,pediatra,Expressão,,médico de criança,pediatrician,Expressions,pediatra,小児科医
 beri pa basi,oftalmologista,Expressão,,médico do olho,ophthalmologist,Expressions,oftalmólogo,眼科医
@@ -4113,7 +4107,7 @@ usiba papi,matéria escura,Expressão,,matéria escura,dark matter,Expressions,m
 usiba sigi,energia escura,Expressão,,energia escura,dark energy,Expressions,energía oscura,暗黒エネルギー、ダークエネルギー
 zarava,fotossíntese,Luz,zara,grande ação de luz,photosynthesis,Light,fotosíntesis,光合成
 afi noki,número primo,Expressão,,primeiro número,prime number,Expressions,número primo,素数
-basisa,telescópio,Corpo,basi,grande objeto de olho,telescope,Body,telescopio,望遠鏡
+viya,telescópio,Corpo,,,telescope,Body,telescopio,望遠鏡
 izesabi,astronauta,Objetos,izesa,pessoa de foguete,astronaut,Objects,astronauta,宇宙飛行士
 meki pa kiyi,método científico,Expressão,,procedimento da ciência,scientific method,Expressions,método científico,科学的方法
 nala,tendência de alta,Preço em movimento,,,uptrend,Price in motion,tendencia alcista,上昇トレンド
@@ -4352,7 +4346,7 @@ gogu,cravo de tocar,Instrumentos,,,harpsichord,Instruments,clavecín,チェン�
 gona,harpa,Instrumentos,,,harp,Instruments,arpa,ハープ
 gone,violão,Instrumentos,,,acoustic guitar,Instruments,guitarra acústica,アコースティックギター
 goni,instrumento dedilhado,Instrumentos,,,plucked instrument,Instruments,instrumento de cuerda pulsada,弦をはじく楽器
-gonusi,bandolim,Instrumentos,goni,pequeno instrumento dedilhado,mandolin,Instruments,mandolina,マンドリン
+geni,bandolim,Instrumentos,,,mandolin,Instruments,mandolina,マンドリン
 gonu,cavaquinho,Instrumentos,,,"cavaquinho, small guitar, ukulele",Instruments,cavaquinho,カヴァキーニョ（小型ギター）
 gonihi,dedilhado,Melodia e escala,goni,fala do dedilhado,"fingering, fingerpicking",Melody and scale,digitación,運指、指弾き
 gifa,escala cromática,Melodia e escala,,,chromatic scale,Melody and scale,escala cromática,半音階
@@ -4381,7 +4375,7 @@ gare,"compositor, compositora",Quem faz música,,,composer,Music makers,"composi
 gugabi,violinista,Instrumentos,guga,,violinist,Instruments,violinista,バイオリニスト
 gizisi,metrônomo,Duração e compasso,gizi,,metronome,Duration and meter,metrónomo,メトロノーム
 gihi sisi,pauta musical,Expressão,,linhas das notas,musical staff,Expressions,pentagrama,五線譜
-gonosi,guitarra elétrica,Instrumentos,gono,,electric guitar,Instruments,guitarra eléctrica,エレキギター
+gena,guitarra elétrica,Instrumentos,,,electric guitar,Instruments,guitarra eléctrica,エレキギター
 gaye une,terça maior,Expressão,,intervalo maior de três,major third,Expressions,tercera mayor,長三度
 gayo une,terça menor,Expressão,,intervalo menor de três,minor third,Expressions,tercera menor,短三度
 gayi ono,quinta justa,Expressão,,intervalo justo de cinco,perfect fifth,Expressions,quinta justa,完全五度
@@ -4484,7 +4478,7 @@ nezu,centímetro quadrado,Medidas de espaço,,,square centimeter,Measures of spa
 zapi,perpendicular,Eixos do espaço,,,perpendicular,Axes of space,perpendicular,垂直に交わる
 xapi,paralelo,Eixos do espaço,,,parallel,Axes of space,paralelo,平行な
 sese,losango,Geometria,,,"rhombus, diamond shape",Geometry,rombo,ひし形
-sisasi,régua,Geometria,sisa,,ruler,Geometry,regla (para medir),定規
+nizi,régua,Geometria,,,ruler,Geometry,regla (para medir),定規
 nikisi,calculadora,Números,niki,,calculator,Numbers,calculadora,計算機、電卓
 nikihi,tabuada,Números,niki,som ou saber de cálculo,multiplication table,Numbers,tabla de multiplicar,九九の表
 niha une,triplo,Expressão,,múltiplo três,triple,Expressions,triple,三倍
@@ -4649,7 +4643,7 @@ pruku,amargo,Sentidos,,,bitter,Senses,amargo,苦い
 proya,passado do ponto,Ponto da comida,,,overcooked,Doneness of food,pasado de cocción,焼きすぎの、煮すぎの
 proye,bem passado,Ponto da comida,,,well done (cooked),Doneness of food,bien cocido,よく火の通った
 proyo,mal passado,Ponto da comida,,,rare (undercooked),Doneness of food,poco cocido,生焼けの
-pruya,crocante,Ponto da comida,,,"crispy, crunchy",Doneness of food,crujiente,かりかりした
+apipu,crocante,"Contrários, forma e matéria",,,crunchy,"Opposites, form and matter",crujiente,ぱりぱりの
 pruyu,cremoso,Ponto da comida,,,creamy,Doneness of food,cremoso,クリーミーな
 profo,nata,Laticínios,,,cream (dairy),Dairy,"nata, crema de leche",生クリーム
 profasu,requeijão,Laticínios,profa,"queijo pequeno, mole",cream cheese,Dairy,queso crema,クリームチーズ
@@ -4769,11 +4763,11 @@ vuxevi,tricotar,Tecelagem,vuxe,,to knit,Weaving,tejer con agujas,編み物をす
 vanibi,"costureira, costureiro, alfaiate",Costura,vani,,"seamstress, tailor",Sewing,"costurera, costurero, sastre",仕立て屋、裁縫師
 anivusi,ferro de passar,Feitio,anivu,objeto de liso,iron (for clothes),Shape,plancha (para ropa),アイロン
 anixusa,bombacha,Feitio,anixu,objeto de largo,"bombacha, gaucho trousers",Shape,bombacha de gaucho,ボンバーシャ（ガウチョのズボン）
-eloso,cadarço,"Ação e relação, ligação",elo,objeto de conectar,shoelace,"Action and relation, linking",cordón (del zapato),靴ひも
-vanisa,máquina de costura,Costura,vani,grande objeto de costura,sewing machine,Sewing,máquina de coser,ミシン
+lefo,cadarço,"Ação e relação, ligação",,,shoelace,"Action and relation, linking",cordón (del zapato),靴ひも
+vula,máquina de costura,Costura,,,sewing machine,Sewing,máquina de coser,ミシン
 vinisu,retalho,Costura,vini,pequeno objeto de tecido,scrap of fabric,Sewing,retazo,端切れ
-vibidi,guarda-roupa,Roupa,vibi,lugar de roupa,wardrobe,Clothes,ropero,洋服だんす、クローゼット
-dosase,lençol,Casa,dosa,objeto de cama,bed sheet,House,sábana,シーツ
+daze,guarda-roupa,Roupa,,,wardrobe,Clothes,ropero,洋服だんす、クローゼット
+dezi,lençol,Casa,,,bed sheet,House,sábana,シーツ
 vibidu,provador,Roupa,vibi,pequeno lugar de roupa,fitting room,Clothes,probador,試着室
 pripa,colheita,Terra e criação,,,harvest,Land and livestock,cosecha,収穫
 pripu,semeadura,Terra e criação,,,sowing,Land and livestock,siembra,種まき
@@ -4808,7 +4802,7 @@ varusa,"mangueira de água, mangueira",Ferramentas do campo,varu,o que rega de l
 prepisi,esterco,Terra e criação,prepi,objeto de gado,manure,Land and livestock,estiércol,牛ふん、堆肥
 prapiru,praga da lavoura,Terra e criação,prapi,pequena vida de cultivo,crop pest,Land and livestock,plaga de los cultivos,害虫（作物の）
 sepusi,agrotóxico,Substâncias,sepu,objeto de veneno,pesticide,Substances,pesticida,農薬
-iroru,erva daninha,"Ação e relação, vida e estado",iro,pequena vida de curar,weed,"Action and relation, life and state",mala hierba,雑草
+deru,erva daninha,"Ação e relação, vida e estado",,,weed,"Action and relation, life and state",mala hierba,雑草
 prifari,soja,Comida,prifa,vida de feijão,soy,Food,soja,大豆
 prinire,aveia,Colheita,prini,vida de grão,oats,Harvest,avena,オート麦
 priniro,cevada,Colheita,prini,vida de grão,barley,Harvest,cebada,大麦
@@ -4845,14 +4839,14 @@ baxubi,barbeiro,Cuidado,baxu,,barber,Personal care,barbero,理髪師
 probubi,manicure,Cuidado,probu,,manicurist,Personal care,manicurista,ネイリスト
 akirudi,salão de beleza,Aparência,akiru,lugar de beleza,beauty salon,Looks,salón de belleza,美容院
 baxudi,barbearia,Cuidado,baxu,lugar de barba,barbershop,Personal care,barbería,床屋
-usosu,"barbeador, gilete, lâmina de barbear","Ação e relação, forma e limite",uso,pequeno objeto de separar,"razor, razor blade","Action and relation, form and limit","rasuradora, hoja de afeitar",かみそり
+voye,"barbeador, gilete, lâmina de barbear","Ação e relação, forma e limite",,,"razor, razor blade","Action and relation, form and limit","rasuradora, hoja de afeitar",かみそり
 baxo,bigode,"Corpo, pelos e cabelo",,,mustache,Body hair,bigote,口ひげ
 baxe,cílio,"Corpo, pelos e cabelo",,,eyelash,Body hair,pestaña,まつげ
 bafisu,ruga,Aparência,bafi,pequeno objeto de rosto,wrinkle,Looks,arruga,しわ（顔の）
 bafiso,"espinha, acne",Aparência,bafi,objeto do rosto,"pimple, acne",Looks,"espinilla, grano, acné",にきび
 baxase,"xampu, shampoo",Cabelo,baxa,objeto de cabelo,shampoo,Hair,champú,シャンプー
 baxaso,condicionador,Cabelo,baxa,objeto de cabelo,conditioner,Hair,acondicionador,リンス、コンディショナー
-baxasa,secador de cabelo,Cabelo,baxa,grande objeto de cabelo,hair dryer,Hair,secador de cabello,ドライヤー
+voya,secador de cabelo,Cabelo,,,hair dryer,Hair,secador de cabello,ドライヤー
 baxasu,tintura de cabelo,Cabelo,baxa,pequeno objeto de cabelo,hair dye,Hair,tinte para el cabello,染毛剤
 safabi,loiro,Cores,safa,pessoa de amarelo,blond,Colors,rubio,金髪の
 safebi,ruivo,Cores,safe,pessoa de laranja,"redheaded, redhead",Colors,pelirrojo,赤毛の
@@ -4875,8 +4869,8 @@ gruvidi,moinho,Ações do corpo,gruvi,,mill,Actions of the body,molino,水車小
 ohibi,palhaço,"Ação e relação, certeza e fala",ohi,,clown,"Action and relation, certainty and speech",payaso,ピエロ、道化師
 ohibidi,circo,"Ação e relação, certeza e fala",ohibi,lugar de palhaço,circus,"Action and relation, certainty and speech",circo,サーカス
 kasodi,correio,Documentos,kaso,lugar de carta,"mail, post office",Documents,correo,郵便局、郵便
-ikose,lápis,"Ação e relação, conhecimento",iko,objeto de escrever,pencil,"Action and relation, knowledge",lápiz,鉛筆
-dosasa,colchão,Casa,dosa,grande objeto de cama,mattress,House,colchón,マットレス
+kiho,lápis,"Ação e relação, conhecimento",,,pencil,"Action and relation, knowledge",lápiz,鉛筆
+deza,colchão,Casa,,,mattress,House,colchón,マットレス
 vinide,barraca,Costura,vini,lugar de tecido,"tent, stall",Sewing,"carpa, tienda de campaña",テント、露店
 vinida,acampamento,Costura,vini,grande lugar de tecido,"camp, camping",Sewing,campamento,野営地、キャンプ場
 prinosu,pipoca,Colheita,prino,pequeno objeto de milho,popcorn,Harvest,palomitas de maíz,ポップコーン
@@ -4887,8 +4881,8 @@ afahi,sinônimo,"Ação e relação, comparação",afa,som ou saber de parecido 
 ufahi,antônimo,"Ação e relação, comparação",ufa,som ou saber de oposto,antonym,"Action and relation, comparison",antónimo,反意語、対義語
 uruhi,metáfora,"Ação e relação, vida e estado",uru,som ou saber de parecer,metaphor,"Action and relation, life and state",metáfora,たとえ、比喩
 prekihi,rima,Sentidos,preki,som ou saber de som,rhyme,Senses,rima,韻、脚韻
-besosu,punho,Corpo,beso,pequeno objeto de mão,fist,Body,puño,こぶし
-hu bimu,desigualdade,Expressão,,não igualdade,inequality,Expressions,desigualdad,不平等
+begi,punho,Corpo,,,fist,Body,puño,こぶし
+enine,desigualdade,Palíndromos,,sobrar e faltar,inequality,Palindromes,desigualdad,不平等
 nusobi,casal,Medida,nuso,pessoa de dupla,couple,Measure,pareja (de novios o esposos),カップル、夫婦（二人組）
 durava,marinha,Natureza,dura,grande ação de mar,navy,Nature,"marina, armada",海軍
 dososa,trono,Casa,doso,grande objeto de cadeira,throne,House,trono,王座
@@ -4932,7 +4926,7 @@ namesi,cofre,Comércio,name,objeto de dinheiro,safe,Commerce,caja fuerte,金庫
 mubodu,urna,Governo,mubo,pequeno lugar de voto,ballot box,Government,urna,投票箱
 irdadi,ruína,"Encontro, pares",irda,lugar de destruir,ruin,Pairs of actions,ruina,廃墟、遺跡
 xevihi,bússola,Deslocamento,xevi,som ou saber de direção,compass,Displacement,brújula,方位磁針、コンパス
-basisu,lente,Corpo,basi,pequeno objeto de olho,lens,Body,lente,レンズ
+viyu,lente,Corpo,,,lens,Body,lente,レンズ
 bafidi,fachada,Aparência,bafi,lugar de rosto,facade,Looks,fachada,建物の正面
 dibidu,periferia,Cidade,dibi,pequeno lugar de cidade,outskirts,City,periferia,郊外
 dabuda,arquipélago,Cidade,dabu,grande lugar de ilha,archipelago,City,archipiélago,列島
@@ -4949,7 +4943,7 @@ egi kro,"reciclar, reciclagem",Expressão,,usar de novo,"to recycle, recycling",
 egi ukri,retomar,Expressão,,pegar de novo,to resume,Expressions,retomar,再び始める、取りかかり直す
 eda epo,percorrer,Expressão,,ir através,to travel through,Expressions,recorrer,旅して回る
 gi odo,comparecer,Expressão,,estar lá,to show up,Expressions,comparecer,姿を見せる
-ve huri,secreto,Expressão,,com segredo,secret (adjective),Expressions,secreto (cualidad),秘密の
+oriho,secreto,"Contrários, sem grau",,,secret,"Opposites, without degree",secreto,秘密の
 hu ika,inesquecível,Expressão,,que não se esquece,unforgettable,Expressions,inolvidable,忘れられない
 eflihe,"seguro do carro, apólice","Encontro, pares",efli,som ou saber de proteger,"car insurance, policy",Pairs of actions,"seguro del auto, póliza",保険、保険証券
 mago,atração,Impulsos,,,attraction,Drives,atracción,魅力、ひかれること
@@ -4959,7 +4953,7 @@ ve emiho,magoado,Expressão,,com mágoa,hurt (emotionally),Expressions,dolido,�
 ve meru,arrependido,Expressão,,com arrependimento,regretful,Expressions,arrepentido,後悔している
 ve emifo,surpreso,Expressão,,com surpresa,surprised,Expressions,sorprendido,驚いた
 ve erimo,"nostálgico, saudoso",Expressão,,com saudade,"nostalgic, longing",Expressions,nostálgico,恋しがっている、なつかしい
-ve mera,esperançoso,Expressão,,com esperança,hopeful,Expressions,esperanzado,希望に満ちた
+ariru,esperançoso,"Contrários, emoção e jeito",,,hopeful,"Opposites, emotion and manner",esperanzado,希望に満ちた
 ve maga,apaixonado,Expressão,,com paixão,"in love, passionate",Expressions,enamorado,恋している、情熱的な
 ve emilo,ciumento,Expressão,,com ciúme,jealous,Expressions,celoso,嫉妬している
 ve enimo,invejoso,Expressão,,com inveja,envious,Expressions,envidioso,うらやんでいる
@@ -4967,12 +4961,12 @@ ve miga,ambicioso,Expressão,,com ambição,ambitious,Expressions,ambicioso,野�
 ve mige,interessado,Expressão,,com interesse,interested,Expressions,interesado,興味のある
 ve masi,bem-humorado,Expressão,,com humor,good-humored,Expressions,de buen humor,機嫌のいい
 ve muro,"decepcionado, frustrado",Expressão,,com decepção,"disappointed, frustrated",Expressions,"decepcionado, frustrado",がっかりした
-ve mesi,sensível,Expressão,,com sentimento,sensitive,Expressions,sensible,敏感な、繊細な
+ayiyu,sensível,"Contrários, emoção e jeito",,,sensitive,"Opposites, emotion and manner",sensible,敏感な
 ve moso,ansioso,Expressão,,com ansiedade,anxious,Expressions,ansioso,不安な
 ve mizo,aflito,Expressão,,com perturbação,distressed,Expressions,afligido,悩んでいる、動揺した
 ve mazo,impulsivo,Expressão,,com impulso,impulsive,Expressions,impulsivo,衝動的な
 ve lome,carinhoso,Expressão,,com carinho,affectionate,Expressions,cariñoso,愛情深い、優しい
-ve lope,compassivo,Expressão,,com compaixão,compassionate,Expressions,compasivo,思いやりのある
+axixu,compassivo,"Contrários, emoção e jeito",,,compassionate,"Opposites, emotion and manner",compasivo,情け深い
 ve obire,aliviado,Expressão,,com alívio,relieved,Expressions,aliviado,ほっとした
 ve vuro,assustado,Expressão,,com susto,scared,Expressions,asustado,びっくりした、おびえた
 ve buko,estressado,Expressão,,com estresse,stressed,Expressions,estresado,ストレスのたまった
@@ -4982,7 +4976,7 @@ ve goka,talentoso,Expressão,,com talento,talented,Expressions,talentoso,才能�
 ve melo,dependente,Expressão,,com dependência,dependent,Expressions,dependiente,依存した、頼っている
 ve mevi,disciplinado,Expressão,,com disciplina,disciplined,Expressions,disciplinado,規律正しい
 ve mevu,descuidado,Expressão,,com descuido,careless,Expressions,descuidado,不注意な、だらしない
-pe mesi,insensível,Expressão,,sem sentimento,insensitive,Expressions,insensible,無神経な、鈍感な
+uyiya,insensível,"Contrários, emoção e jeito",,,insensitive,"Opposites, emotion and manner",insensible,鈍感な
 lumi,empatia,Laços,,,empathy,Bonds,empatía,共感
 emu amazu,carente,Expressão,,que precisa de amor,needy,Expressions,necesitado de cariño,甘えんぼうの、愛情に飢えた
 kuda,"nota máxima, nota dez",Escola,,,"top grade, perfect score",School,"nota máxima, nota diez",満点
@@ -5036,7 +5030,7 @@ gupisi,apito,Placar,gupi,,whistle,Scoreboard,silbato,ホイッスル、笛（審
 kuhusu,sílaba,Escrita e estudo,kuhu,pequeno objeto de letra,syllable,Writing and study,sílaba,音節
 ikohe,ortografia,"Ação e relação, conhecimento",iko,som ou saber de escrever,spelling,"Action and relation, knowledge",ortografía,つづり、正書法
 kuhodi,vocabulário,Escrita e estudo,kuho,lugar de palavra,vocabulary,Writing and study,vocabulario,語彙
-ikoso,apontador,"Ação e relação, conhecimento",iko,objeto de escrever,pencil sharpener,"Action and relation, knowledge",sacapuntas,鉛筆削り
+kihu,apontador,"Ação e relação, conhecimento",,,pencil sharpener,"Action and relation, knowledge",sacapuntas,鉛筆削り
 volo,estojo,Bolsas e bandeiras,,,"case, pouch",Bags,estuche,ケース、入れ物
 akivi,"memorizar, decorar","Ação e relação, conhecimento",aki,ação de lembrar,to memorize,"Action and relation, knowledge",memorizar,暗記する
 kuhavi,alfabetizar,Escrita e estudo,kuha,ação de alfabeto,to teach to read and write,Writing and study,alfabetizar,読み書きを教える
@@ -5081,7 +5075,7 @@ predetu,potro,Animais,prede,filhote de cavalo,foal,Animals,potro,子馬
 predutu,pintinho,Animais,predu,filhote de galinha,chick,Animals,pollito,ひよこ
 preditu,cordeiro,Animais,predi,filhote de ovelha,lamb,Animals,cordero,子羊
 valari,mula,Bolsas e bandeiras,vala,vida de bagagem,mule,Bags,mula,らば
-dirare,onça,Natureza,dira,vida de floresta,jaguar,Nature,jaguar,ジャガー
+dore,onça,Natureza,,,jaguar,Nature,jaguar,ジャガー
 vunora,zebra,Costura,vuno,grande vida de listra,zebra,Sewing,cebra,しまうま
 uyilara,camelo,Umidade,uyila,vida de seco,camel,Humidity,camello,らくだ
 durera,hipopótamo,Natureza,dure,grande vida de rio,hippopotamus,Nature,hipopótamo,かば
@@ -5099,8 +5093,8 @@ disiri,pardal,Casa,disi,vida de casa,sparrow,House,gorrión,すずめ
 yanera,avestruz,Paisagem,yane,grande vida de pampa,ostrich,Landscape,avestruz,だちょう
 pabiru,cupim,Natureza,pabi,pequena vida de madeira,termite,Nature,termita,白あり
 usibaru,barata,Luz,usiba,vida de escuro,cockroach,Light,cucaracha,ゴキブリ
-sepuri,escorpião,Substâncias,sepu,vida de veneno,scorpion,Substances,"escorpión, alacrán",さそり
-basaru,piolho,Corpo,basa,pequena vida de cabeça,louse,Body,piojo,しらみ
+prota,escorpião,Substâncias,,,scorpion,Substances,"escorpión, alacrán",さそり
+protu,piolho,Corpo,,,louse,Body,piojo,しらみ
 bayaru,carrapato,Fluidos do corpo,baya,pequena vida de sangue,tick (animal),Bodily fluids,garrapata,だに
 diruru,lagarta,Natureza,diru,pequena vida de folha,caterpillar,Nature,oruga,いも虫、毛虫
 aliyuru,lesma,Umidade,aliyu,vida de molhado,slug,Humidity,babosa,なめくじ
@@ -5112,13 +5106,13 @@ durari,água-viva,Natureza,dura,vida de mar,jellyfish,Nature,medusa,くらげ
 saferi,salmão,Cores,safe,vida de laranja,salmon,Colors,salmón,さけ、サーモン
 vasuru,sardinha,Objetos,vasu,pequena vida de lata,sardine,Objects,sardina,いわし
 dasiru,lagartixa,Casa,dasi,pequena vida de parede,gecko,House,"lagartija de pared, gecko",やもり
-besusa,garra,Corpo,besu,grande objeto de dedo,claw,Body,garra,かぎ爪
-basasa,chifre,Corpo,basa,grande objeto de cabeça,horn,Body,cuerno,角（つの）
-basuse,bico de ave,Corpo,basu,objeto de boca,beak,Body,pico de ave,くちばし
-basosi,focinho,Corpo,baso,objeto de nariz,snout,Body,hocico,鼻先（動物の）
-pregisa,juba,Bichos do mato,pregi,grande objeto de leão,mane,Wild animals,melena,たてがみ
-bisiso,escama,Corpo,bisi,objeto de corpo,scale (of an animal),Body,escama,うろこ
-bevasisu,barbatana,Corpo,bevasi,pequeno objeto de asa,fin,Body,aleta,ひれ
+bepu,garra,Corpo,,,claw,Body,garra,かぎ爪
+bapa,chifre,Corpo,,,horn,Body,cuerno,角（つの）
+bapu,bico de ave,Corpo,,,beak,Body,pico de ave,くちばし
+bapi,focinho,Corpo,,,snout,Body,hocico,鼻先（動物の）
+bape,juba,Bichos do mato,,,mane,Wild animals,melena,たてがみ
+bepo,escama,Corpo,,,scale (of an animal),Body,escama,うろこ
+bevasisu,barbatana,Corpo,bepa,pequeno objeto de asa,fin,Body,aleta,ひれ
 pradidi,ninho,Animais,pradi,lugar de pássaro,nest,Animals,nido,巣（鳥の）
 yudodi,toca,Relevo,yudo,lugar de buraco,"burrow, den",Relief,madriguera,巣穴
 humodu,gaiola,Julgamento,humo,pequeno lugar de prisão,cage,Judgment,jaula,おり、鳥かご
@@ -5138,7 +5132,7 @@ proferi dire,abacateiro,Expressão,,árvore de abacate,avocado tree,Expressions,
 pronu dire,oliveira,Expressão,,árvore de azeitona,olive tree,Expressions,olivo,オリーブの木
 vo prudi,cardume,Expressão,,grupo de peixes,school of fish,Expressions,cardumen,群れ（魚の）
 vo prati,enxame,Expressão,,grupo de abelhas,swarm,Expressions,enjambre,群れ（虫の）
-vo dirari,"matilha, alcateia",Expressão,,grupo de lobos,"pack (of dogs, wolves)",Expressions,"jauría, manada de lobos",群れ（犬・おおかみの）
+vo dora,"matilha, alcateia",Expressão,,grupo de lobos,"pack (of dogs, wolves)",Expressions,"jauría, manada de lobos",群れ（犬・おおかみの）
 vo prede,manada,Expressão,,grupo de cavalos,herd,Expressions,"tropilla, manada de caballos",群れ（家畜の）
 pregivi,rugir,Bichos do mato,pregi,ação de leão,to roar,Wild animals,rugir,ほえる（ライオンなどが）
 pralira,araucária,Plantas,prali,grande vida de pinheiro,araucaria,Plants,araucaria,パラナマツ（アラウカリア）
@@ -5163,7 +5157,7 @@ progudi,teia,Bichos do mato,progu,lugar da aranha,web (of a spider),Wild animals
 vilasu,pingente,Trajes e acessórios,vila,colar pequeno,pendant,Attire and accessories,colgante,ペンダント
 prebedu,cerda,Cuidado,prebe,parte miúda da escova,bristle,Personal care,cerda (de cepillo),剛毛、ブラシの毛
 pade,"rochedo, rocha",Pedra e terra,,,boulder,Stone and earth,"peñasco, roca",大岩
-kahedi,estante,Escrita e estudo,kahe,lugar de livro,bookshelf,Writing and study,"estantería, librero",本棚
+dazi,estante,Escrita e estudo,,,bookshelf,Writing and study,"estantería, librero",本棚
 mare,sorrir,"Ações, com o rosto",,,to smile,"Actions, with the face",sonreír,ほほえむ
 tavo,resolver,"Ações, com problemas",,,"to solve, to resolve","Actions, with problems",resolver,解決する
 toso,demorar,"Ações, com o tempo",,,to take long,"Actions, with time","demorar, tardar",時間がかかる
@@ -6486,7 +6480,7 @@ bavibi,"observador, observadora, espectador",Ações do corpo,bavi,pessoa que ol
 mulibi,"ativista, manifestante",Política,muli,pessoa do protesto,"activist, protester",Politics,"activista, manifestante",活動家、抗議する人
 lapobi,"racista, preconceituoso",Convivência,lapo,pessoa do preconceito,"racist, prejudiced",Living together,"racista, prejuicioso",人種差別主義者、偏見のある人
 magofi,"homossexual, gay, lésbica",Impulsos,mago,atração pelo igual,"homosexual, gay, lesbian",Drives,"homosexual, gay, lesbiana",同性愛の
-butadi,berço,Pessoas,buta,lugar do bebê,"cradle, crib",People,cuna,ゆりかご、ベビーベッド
+dezu,berço,Pessoas,,,"cradle, crib",People,cuna,ゆりかご、ベビーベッド
 kasosi,"selo de carta, selo",Documentos,kaso,peça da carta,"postage stamp, stamp",Documents,"estampilla, sello postal",切手
 vusasi,lâmina,Objetos,vusa,a peça da faca,blade,Objects,"cuchilla, hoja",刃
 pasivi,"minerar, garimpar",Metais,pasi,tirar o metal,to mine,Metals,"minar, extraer mineral",採掘する
@@ -6642,10 +6636,10 @@ nimisu,varejo,Comércio,nimi,pequeno objeto do comércio,retail,Commerce,venta a
 depebi,fabricante,Profissões,depe,pessoa da fábrica,"manufacturer, maker",Professions,fabricante,メーカー、製造業者
 xivibi,"transportador, transportadora",Profissões,xivi,pessoa do transporte,"carrier, hauler",Professions,transportista,運送業者
 gekebi,"inspetor, inspetora",Profissões,geke,pessoa da inspeção,inspector,Professions,"inspector, inspectora",検査官
-ve vimu,"ocupado, atarefado",Expressão,,com tarefas,busy,Expressions,"ocupado (con tareas), atareado",忙しい
+avivu,"ocupado, atarefado","Contrários, posse e tempo",,,busy,"Opposites, possession and time",ocupado,忙しい
 ve tahu,"aleatório, ao acaso",Expressão,,com acaso,random,Expressions,"aleatorio, al azar",ランダムな、無作為の
 pe take,inesperado,Expressão,,sem expectativa,unexpected,Expressions,inesperado,思いがけない、予想外の
-ve give,produtivo,Expressão,,com produção,productive,Expressions,productivo,生産的な
+aninu,produtivo,"Contrários, valor e julgamento",,,productive,"Opposites, value and judgment",productivo,生産的な
 ve sepu,"venenoso, tóxico",Expressão,,com veneno,"toxic, poisonous",Expressions,"tóxico, venenoso",有毒な、毒のある
 ve heka,polêmico,Expressão,,com polêmica,controversial,Expressions,polémico,議論を呼ぶ
 ve eribo,"dolorido, doloroso",Expressão,,com dor,"painful, sore",Expressions,"doloroso, adolorido",苦痛な
@@ -7825,8 +7819,8 @@ liro,"romance, o namoro",Laços,,,romance (love),Bonds,romance (amor),恋愛
 ufiasi,conservante,Ingredientes,ufia,objeto de conservar,preservative,Ingredients,conservante,保存料
 prasesi,torradeira,Casa,prase,objeto de pão,toaster,House,tostadora,トースター
 palidi,"congelador, freezer",Casa,pali,lugar de gelo,freezer,House,congelador,冷凍庫
-pifesi,esponja,Casa,pife,objeto de molhar,sponge,House,esponja,スポンジ
-pemusi,detergente,Casa,pemu,objeto de espuma,"dish soap, detergent",House,"detergente, lavavajillas",洗剤
+pefo,esponja,Casa,,,sponge,House,esponja,スポンジ
+pefu,detergente,Casa,,,"dish soap, detergent",House,"detergente, lavavajillas",洗剤
 vasusi,tampa,Objetos,vasu,objeto de lata,lid,Objects,tapa,ふた
 vasosi,rolha,Objetos,vaso,objeto de garrafa,cork,Objects,corcho,コルク栓
 propuri,"salsinha, salsa",Comida,propu,ser vivo de rúcula,parsley,Food,perejil,パセリ
@@ -7841,7 +7835,7 @@ pronosi,mostarda,Ingredientes,prono,objeto de pimenta,mustard,Ingredients,mostaz
 prifu,lentilha,Comida,,,lentil,Food,lenteja,レンズ豆
 prinisi,cereal,Comida,prini,objeto de grão,cereal,Food,cereal,シリアル
 prasasu,panqueca,Comida,prasa,pequeno objeto de bolo,pancake,Food,panqueque,パンケーキ
-bihesi,chiclete,Guloseimas e vícios,bihe,objeto de mastigar,"chewing gum, gum",Treats and vices,chicle,ガム
+primu,chiclete,Guloseimas e vícios,,,"chewing gum, gum",Treats and vices,chicle,ガム
 vineri,pêssego,Colheita,vine,ser vivo de veludo,peach,Harvest,"durazno, melocotón",桃
 baxiri,kiwi,Colheita,baxi,ser vivo de pelo,kiwi,Harvest,kiwi,キウイ
 pranari,melão,Colheita,prana,ser vivo de melancia,melon,Harvest,melón,メロン
@@ -7849,21 +7843,21 @@ payeri,ostra,Bichos do mato,paye,ser vivo de pérola,oyster,Wild animals,ostra,�
 vasura,atum,Bichos do mato,vasu,grande ser vivo de lata,tuna,Wild animals,atún,マグロ
 bosovi,tropeçar,Ações do corpo,boso,ação de pé,"to stumble, to trip",Actions of the body,tropezar,つまずく
 ilkusi,interruptor,Aparelhos,ilku,objeto de desligar,"light switch, switch",Devices,interruptor,スイッチ
-puzusi,"aspirador, aspirador de pó",Aparelhos,puzu,objeto de vácuo,vacuum cleaner,Devices,aspiradora,掃除機
+pefa,"aspirador, aspirador de pó",Aparelhos,,,vacuum cleaner,Devices,aspiradora,掃除機
 irtadi,"lixeira, lata de lixo",Casa,irta,lugar de descartar,"trash can, garbage can",House,"basurero, cubo de basura",ごみ箱
-irtasa,entulho,Construção,irta,grande objeto de descartar,"debris, rubble",Construction,escombros,がれき
-erisi,despertador,Aparelhos,,,alarm clock,Devices,despertador,目覚まし時計
+peta,entulho,Construção,,,"debris, rubble",Construction,escombros,がれき
+tato,despertador,Aparelhos,,,alarm clock,Devices,despertador,目覚まし時計
 tivovi,"entupir, obstruir",Processo,tivo,ação de obstáculo,"to clog, to obstruct",Process,"obstruir, atascar",詰まらせる
 ponivi,empilhar,Trabalho,poni,ação de pilha,"to stack, to pile up",Work,"apilar, amontonar",積み重ねる
 kopivi,embrulhar,Trabalho,kopi,ação de papel,to wrap,Work,envolver en papel,包む
 kohisi,envelope,Documentos,kohi,objeto de mensagem,envelope,Documents,sobre (de carta),封筒
 domusi,vaso sanitário,Casa,domu,objeto de banheiro,toilet bowl,House,"inodoro, retrete",便器
 aisedi,lavanderia,Casa,aise,lugar de limpar,"laundry room, laundromat",House,lavandería,洗濯室、コインランドリー
-magosi,ímã,Objetos,mago,objeto de atração,magnet,Objects,imán,磁石
-nosidi,balança,Objetos,nosi,lugar de peso,weighing scale,Objects,"balanza, báscula",はかり
+lafi,ímã,Objetos,,,magnet,Objects,imán,磁石
+niza,balança,Objetos,,,weighing scale,Objects,"balanza, báscula",はかり
 pilosi,funil,Objetos,pilo,objeto de gota,funnel,Objects,embudo,じょうご
 vasesa,barril,Objetos,vase,grande objeto de balde,barrel,Objects,barril,樽
-pugesi,tocha,Objetos,puge,objeto de chama,torch,Objects,antorcha,松明、たいまつ
+zere,tocha,Objetos,,,torch,Objects,antorcha,松明、たいまつ
 izeti,embarque,Viagem,,,boarding,Travel,embarque,搭乗
 bevati,voo,Viagem,beva,momento de voar,flight,Travel,vuelo,フライト、飛行便
 atrihi,reserva (de hotel ou mesa),Viagem,atri,som de escolher,"reservation, booking",Travel,"reserva, reservación",予約
@@ -7885,18 +7879,18 @@ okesi,aparelho auditivo,Equipamento de saúde,,,hearing aid,Health equipment,aud
 butasi,fralda,Cuidado,buta,objeto de bebê,diaper,Personal care,pañal,おむつ
 bihosi,chupeta,Cuidado,biho,objeto de chupar,pacifier,Personal care,chupete,おしゃぶり
 biyasi,mamadeira,Cuidado,biya,objeto de leite materno,baby bottle,Personal care,"biberón, mamadera",哺乳瓶
-badodi,gengiva,Corpo por dentro,bado,lugar de dente,gums (of the mouth),Inside the body,encía,歯ぐき
+bago,gengiva,Corpo por dentro,,,gums (of the mouth),Inside the body,encía,歯ぐき
 bisodi,umbigo,Corpo,biso,lugar de barriga,"navel, belly button",Body,ombligo,へそ
 bihihi,soluço,Sintomas,bihi,som de engolir,hiccup,Symptoms,hipo,しゃっくり
 buyasu,verruga,Sintomas,buya,pequeno objeto de pele,wart,Symptoms,verruga,いぼ
 visusi,grampeador,Escrita e estudo,visu,objeto de prego,stapler,Writing and study,"engrapadora, grapadora",ホッチキス
-kopisi,clipe de papel,Escrita e estudo,kopi,objeto de papel,paper clip,Writing and study,clip (para papel),クリップ
+lafu,clipe de papel,Escrita e estudo,,,paper clip,Writing and study,clip (para papel),クリップ
 vikesi,carregador,Aparelhos,vike,objeto de bateria,charger,Devices,cargador,充電器
 bezesi,drone,Aparelhos,beze,objeto de planar,drone,Devices,dron,ドローン
 novavi,herdar,Comércio,nova,ação de herança,to inherit,Commerce,heredar,相続する
 ita pa tenu,fim de semana,Tempo,,,weekend,Time,fin de semana,週末
 pregori,leopardo,Bichos do mato,prego,ser vivo de tigre,leopard,Wild animals,leopardo,ヒョウ
-basasari,rinoceronte,Bichos do mato,basasa,ser vivo de chifre,rhinoceros,Wild animals,rinoceronte,サイ
+basasari,rinoceronte,Bichos do mato,bapa,ser vivo de chifre,rhinoceros,Wild animals,rinoceronte,サイ
 ireri,coala,Bichos do mato,,,koala,Wild animals,koala,コアラ
 basiri,panda,Bichos do mato,basi,ser vivo de olho,panda,Wild animals,panda,パンダ
 pregura,gorila,Bichos do mato,pregu,grande ser vivo de macaco,gorilla,Wild animals,gorila,ゴリラ
@@ -7915,7 +7909,7 @@ vunari,pavão,Bichos do mato,vuna,ser vivo de roupa colorida,peacock,Wild animal
 bovari,ema,Bichos do mato,bova,ser vivo de correr,rhea,Wild animals,ñandú,レア（鳥）
 bovori,bicho-preguiça,Bichos do mato,bovo,ser vivo de andar devagar,sloth,Wild animals,oso perezoso,ナマケモノ（動物）
 bihari,piranha,Bichos do mato,biha,ser vivo de morder,piranha,Wild animals,piraña,ピラニア
-bosuru,centopeia,Insetos,bosu,pequeno ser vivo de dedo do pé,centipede,Insects,ciempiés,ムカデ
+prote,centopeia,Insetos,,,centipede,Insects,ciempiés,ムカデ
 pebudi,casulo,Insetos,pebu,lugar de seda,cocoon,Insects,capullo (de insecto),繭
 prufuri,bordo (a árvore),Plantas,prufu,ser vivo de calda,maple,Plants,arce,カエデ
 vosiri,tulipa,Plantas,vosi,ser vivo de xícara,tulip,Plants,tulipán,チューリップ
@@ -7966,7 +7960,7 @@ kena pe veli,"rede sem fio, wi-fi",Tecnologia,,,"wireless network, wi-fi, wifi",
 dosi pa iko,escrivaninha,Casa,,,desk,House,escritorio (el mueble),書き物机、勉強机
 vexe pa dare,óculos de sol,Trajes e acessórios,,,sunglasses,Attire and accessories,"gafas de sol, lentes de sol",サングラス
 viba pa teli,capa de chuva,Trajes e acessórios,,,raincoat,Attire and accessories,impermeable,レインコート
-anizu bososu,salto alto,Trajes e acessórios,,,high heel,Attire and accessories,tacón alto,ハイヒール
+anizu bogo,salto alto,Trajes e acessórios,,,high heel,Attire and accessories,tacón alto,ハイヒール
 seke pa save,tela de pintura,Artes visuais,,,canvas,Visual arts,lienzo,カンバス
 asu po viso,destrancar,Ações,,,to unlock,Actions,abrir con llave,鍵を開ける
 ve nule,ganancioso,Temperamento,,,greedy,Temperament,codicioso,欲張りな
@@ -7981,7 +7975,7 @@ asidibi,recepcionista,Profissões,asidi,pessoa de entrada,receptionist,Professio
 bevabi,"aeromoça, comissário de bordo",Profissões,beva,pessoa de voar,flight attendant,Professions,"azafata, auxiliar de vuelo",客室乗務員
 pasubi,ferreiro,Profissões,pasu,pessoa de ferro,blacksmith,Professions,herrero,鍛冶屋
 vubibi,sapateiro,Profissões,vubi,pessoa de sapato,shoemaker,Professions,zapatero,靴職人
-itisibi,relojoeiro,Profissões,itisi,pessoa de relógio,watchmaker,Professions,relojero,時計職人
+itisibi,relojoeiro,Profissões,tati,pessoa de relógio,watchmaker,Professions,relojero,時計職人
 vilibi,joalheiro,Profissões,vili,pessoa de joia,jeweler,Professions,joyero,宝石商
 bizubi,mergulhador,Profissões,bizu,pessoa de mergulhar,diver,Professions,buzo,ダイバー
 evibi,salva-vidas,Profissões,,,lifeguard,Professions,"salvavidas, socorrista",ライフガード
@@ -7991,14 +7985,14 @@ badodu,cárie,Doenças,bado,pequeno lugar de dente,"tooth cavity, cavity",Diseas
 safusu,sarda,Aparência,safu,pequeno objeto de marrom,freckle,Looks,peca,そばかす
 panu pa baxa,caspa,Sintomas,,,dandruff,Symptoms,caspa,ふけ
 uvina hiki,"voz rouca, rouco",Sintomas,,,"hoarse voice, hoarse",Symptoms,"voz ronca, ronco",しわがれ声
-bosesi,panturrilha,Corpo,bose,objeto de perna,calf of the leg,Body,pantorrilla,ふくらはぎ
-besadi,"axila, sovaco",Corpo,besa,lugar de ombro,armpit,Body,axila,わきの下
+boge,panturrilha,Corpo,,,calf of the leg,Body,pantorrilla,ふくらはぎ
+bega,"axila, sovaco",Corpo,,,armpit,Body,axila,わきの下
 bosadi,virilha,Corpo,bosa,lugar de quadril,groin,Body,ingle,股のつけ根
-basodi,narina,Corpo,baso,lugar de nariz,nostril,Body,fosa nasal,鼻の穴
-basidi,pálpebra,Corpo,basi,lugar de olho,eyelid,Body,párpado,まぶた
-basidu,pupila (do olho),Corpo,basi,pequeno lugar de olho,pupil of the eye,Body,pupila,瞳孔
-bifidi,coluna vertebral,Corpo,bifi,lugar de costas,"spine, backbone",Body,"columna vertebral, espina dorsal",背骨
-besodi,palma da mão,Corpo,beso,lugar de mão,"palm of the hand, palm",Body,palma de la mano,手のひら
+bagi,narina,Corpo,,,nostril,Body,fosa nasal,鼻の穴
+baga,pálpebra,Corpo,,,eyelid,Body,párpado,まぶた
+bage,pupila (do olho),Corpo,,,pupil of the eye,Body,pupila,瞳孔
+buge,coluna vertebral,Corpo,,,"spine, backbone",Body,"columna vertebral, espina dorsal",背骨
+bego,palma da mão,Corpo,,,"palm of the hand, palm",Body,palma de la mano,手のひら
 buyasi,calo,Sintomas,buya,objeto de pele,callus,Symptoms,callo,皮膚のたこ
 buyasa,bolha na pele,Sintomas,buya,grande objeto de pele,blister,Symptoms,ampolla,水ぶくれ
 pe misi,"dormente, sem sensação",Sintomas,,,numb,Symptoms,"entumecido, dormido (sin sensación)",しびれた
@@ -8027,7 +8021,7 @@ visuru,ouriço-do-mar,Bichos do mato,visu,pequeno ser vivo de prego,sea urchin,W
 bisari,lhama,Bichos do mato,bisa,ser vivo de pescoço,llama,Wild animals,llama (el animal),ラマ
 prigera,alce,Bichos do mato,prige,grande ser vivo de veado,"moose, elk",Wild animals,alce,ヘラジカ
 prigeru,antílope,Bichos do mato,prige,pequeno ser vivo de veado,antelope,Wild animals,antílope,レイヨウ
-eheri,hiena,Bichos do mato,,,hyena,Wild animals,hiena,ハイエナ
+dori,hiena,Bichos do mato,,,hyena,Wild animals,hiena,ハイエナ
 preguri,chimpanzé,Bichos do mato,pregu,ser vivo de macaco,chimpanzee,Wild animals,chimpancé,チンパンジー
 dirora,orangotango,Bichos do mato,diro,grande ser vivo de galho,orangutan,Wild animals,orangután,オランウータン
 vunoru,texugo,Bichos do mato,vuno,pequeno ser vivo de listra,badger,Wild animals,tejón,アナグマ
@@ -8035,14 +8029,14 @@ dasuru,toupeira,Bichos do mato,dasu,pequeno ser vivo de chão,mole,Wild animals,
 basora,anta,Bichos do mato,baso,grande ser vivo de nariz,tapir,Wild animals,tapir,バク
 prugira,morsa,Bichos do mato,prugi,grande ser vivo de foca,walrus,Wild animals,morsa,セイウチ
 viseri,pica-pau,Bichos do mato,vise,ser vivo de martelo,woodpecker,Wild animals,pájaro carpintero,キツツキ
-basuseri,tucano,Bichos do mato,basuse,ser vivo de bico de ave,toucan,Wild animals,tucán,オオハシ
+basuseri,tucano,Bichos do mato,bapu,ser vivo de bico de ave,toucan,Wild animals,tucán,オオハシ
 sufari,flamingo,Bichos do mato,sufa,ser vivo de rosa,flamingo,Wild animals,flamenco,フラミンゴ
 boseri,garça,Bichos do mato,bose,ser vivo de perna,heron,Wild animals,garza,サギ
 butari,cegonha,Bichos do mato,buta,ser vivo de bebê,stork,Wild animals,cigüeña,コウノトリ
 prifori,codorna,Bichos do mato,prifo,ser vivo de ovo,quail,Wild animals,codorniz,ウズラ
-payosi,"presa de elefante, marfim do bicho",Animais,payo,objeto de marfim,tusk,Animals,colmillo,きば
+bapo,"presa de elefante, marfim do bicho",Animais,,,tusk,Animals,colmillo,きば
 pridovi,miar,Animais,prido,ação de gato,to meow,Animals,maullar,ニャーと鳴く
-dirarivi,uivar,Animais,dirari,ação de lobo,to howl,Animals,aullar,遠ぼえする
+dirarivi,uivar,Animais,dora,ação de lobo,to howl,Animals,aullar,遠ぼえする
 predavi,mugir,Animais,preda,ação de vaca,to moo,Animals,mugir,モーと鳴く
 preduvi,cacarejar,Animais,predu,ação de galinha,to cluck,Animals,cacarear,コッコッと鳴く
 prefisa,bife,Comida,prefi,grande objeto de carne,steak,Food,"bistec, bife",ステーキ
@@ -8056,8 +8050,8 @@ esisi,cobertura (de bolo),Comida,,,"frosting, topping",Food,cobertura,トッピ�
 pemu pa profo,chantilly,Laticínios,,,whipped cream,Dairy,"crema batida, nata montada",ホイップクリーム
 ubri pruso,leite condensado,Laticínios,,,condensed milk,Dairy,leche condensada,練乳
 prosisu,caldo,Comida,prosi,pequeno objeto de sopa,broth,Food,caldo,だし、ブイヨン
-pramosa,rosquinha,Guloseimas e vícios,pramo,grande objeto de bolacha,donut,Treats and vices,"dona, rosquilla",ドーナツ
-pramusi,pirulito,Guloseimas e vícios,pramu,objeto de bala,lollipop,Treats and vices,"chupetín, piruleta",棒つきキャンディー
+prime,rosquinha,Guloseimas e vícios,,,donut,Treats and vices,"dona, rosquilla",ドーナツ
+primo,pirulito,Guloseimas e vícios,,,lollipop,Treats and vices,"chupetín, piruleta",棒つきキャンディー
 prineri,amêndoa,Colheita,prine,ser vivo de noz,almond,Harvest,almendra,アーモンド
 prineru,avelã,Colheita,prine,pequeno ser vivo de noz,hazelnut,Harvest,avellana,ヘーゼルナッツ
 prinera,castanha,Colheita,prine,grande ser vivo de noz,chestnut,Harvest,castaña,栗
@@ -8105,7 +8099,7 @@ izesu,macaco hidráulico,Mecânica,,,car jack,Mechanics,gato hidráulico,ジャ�
 davidu,acostamento,Vias e fábricas,davi,pequeno lugar de caminho,road shoulder,Roads and factories,"arcén, banquina",路肩
 opedi,rotatória,Vias e fábricas,,,roundabout,Roads and factories,rotonda,環状交差点
 dubodi,"cruzamento de ruas, cruzamento",Vias e fábricas,dubo,lugar de esquina,"intersection, crossroads",Roads and factories,"cruce de calles, intersección",交差点
-ugesu,"lombada, quebra-molas",Vias e fábricas,,,speed bump,Roads and factories,"lomo de burro, badén",減速帯
+devu,"lombada, quebra-molas",Vias e fábricas,,,speed bump,Roads and factories,"lomo de burro, badén",減速帯
 vetuvi,buzinar,Viagem,vetu,ação de buzina,to honk,Travel,tocar la bocina,クラクションを鳴らす
 vodo pa vide,balsa,Viagem,,,ferry,Travel,"transbordador, ferri",フェリー
 vidu pa boso,patinete,Viagem,,,scooter,Travel,"patín del diablo, monopatín",キックボード
@@ -8113,7 +8107,7 @@ xuvo pa gebu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda
 bezodi,pista de pouso,Viagem,bezo,lugar de pousar,runway,Travel,pista de aterrizaje,滑走路
 duse pa vika,escada rolante,Construção,,,escalator,Construction,escalera mecánica,エスカレーター
 aliyusi,esfregão,Casa,aliyu,objeto de molhado,mop,House,"trapeador, fregona",モップ
-dasusu,rodo,Casa,dasu,pequeno objeto de chão,squeegee,House,secador de piso,水切りワイパー
+pefi,rodo,Casa,,,squeegee,House,secador de piso,水切りワイパー
 adisusi,desinfetante,Casa,adisu,objeto de limpo,disinfectant,House,desinfectante,消毒剤
 sifasi,"alvejante, água sanitária",Casa,sifa,objeto de branco,bleach,House,"lavandina, lejía",漂白剤
 irbivasu,ratoeira,Casa,irbiva,pequeno objeto de armadilha,mousetrap,House,"ratonera, trampa para ratones",ねずみ捕り
@@ -8135,8 +8129,8 @@ ve panu,empoeirado,Condição das coisas,,,dusty,Condition of things,polvoriento
 ve miva,mandão,Temperamento,,,bossy,Temperament,mandón,いばった
 behubi,"resmungão, ranzinza",Temperamento,behu,pessoa de resmungar,"grumpy person, grumpy",Temperament,"gruñón, cascarrabias",気難しい人
 pa olu beso,ambidestro,Como a pessoa está,,,ambidextrous,How a person is,ambidiestro,両利きの
-pa xe beso,destro,Como a pessoa está,,,right-handed,How a person is,diestro,右利きの
-pa xo beso,canhoto,Como a pessoa está,,,left-handed,How a person is,zurdo,左利きの
+obixo,destro,"Contrários, sem grau",,,right-handed,"Opposites, without degree",diestro,右利きの
+oxibo,canhoto,"Contrários, sem grau",,,left-handed,"Opposites, without degree",zurdo,左利きの
 pe oke,surdo,Como a pessoa está,,,deaf,How a person is,sordo,耳の聞こえない
 pe eko,mudo,Como a pessoa está,,,mute,How a person is,mudo,口のきけない
 pe bri,cego,Como a pessoa está,,,blind,How a person is,ciego,目の見えない
@@ -8159,33 +8153,33 @@ ekoko,gaguejar,Fala,,,to stutter,Speech,tartamudear,どもる
 ihehivi,fofocar,Fala,ihehi,ação de fofoca,to gossip,Speech,chismear,うわさ話をする
 nevovi,pechinchar,Comércio,nevo,ação de desconto,"to haggle, to bargain",Commerce,regatear,値切る
 namevi,patrocinar,Comércio,name,ação de dinheiro,to sponsor,Commerce,patrocinar,後援する
-basisi,binóculo,Objetos,basi,objeto de olho,binoculars,Objects,"binoculares, prismáticos",双眼鏡
-basisu pa beso,lupa,Objetos,,,magnifying glass,Objects,lupa,虫眼鏡
-zugusi,microscópio,Ciência,zugu,objeto de microcosmo,microscope,Science,microscopio,顕微鏡
-itisi pa padu,ampulheta,Objetos,,,hourglass,Objects,reloj de arena,砂時計
-tunusi,cronômetro,Aparelhos,tunu,objeto de segundo,stopwatch,Devices,cronómetro,ストップウォッチ
+viye,binóculo,Objetos,,,binoculars,Objects,"binoculares, prismáticos",双眼鏡
+viyu pa beso,lupa,Objetos,,,magnifying glass,Objects,lupa,虫眼鏡
+viyi,microscópio,Ciência,,,microscope,Science,microscopio,顕微鏡
+tati pa padu,ampulheta,Objetos,,,hourglass,Objects,reloj de arena,砂時計
+nizo,cronômetro,Aparelhos,,,stopwatch,Devices,cronómetro,ストップウォッチ
 gibi pa peba,novelo de lã,Costura,,,ball of yarn,Sewing,ovillo de lana,毛糸玉
-talisu,leque,Objetos,tali,pequeno objeto de vento,hand fan,Objects,abanico,扇子
+voxu,leque,Objetos,,,hand fan,Objects,abanico,扇子
 gumosi,"marionete, fantoche",Brinquedos,gumo,objeto de boneca,puppet,Toys,"marioneta, títere",人形劇の人形、あやつり人形
-izize,ioiô,Brinquedos,,,yo-yo,Toys,yoyó,ヨーヨー
+gudu,ioiô,Brinquedos,,,yo-yo,Toys,yoyó,ヨーヨー
 gibi pa padusi,bolinha de gude,Brinquedos,,,glass marble,Toys,"canica, bolita",ビー玉
 vide pa buta,carrinho de bebê,Cuidado,,,"baby stroller, stroller",Personal care,cochecito de bebé,ベビーカー
-irfesa,escorregador,Brinquedos,irfe,grande objeto de afrouxar,playground slide,Toys,tobogán,すべり台
-evesu,gangorra,Brinquedos,,,seesaw,Toys,"subibaja, balancín",シーソー
-opeda,carrossel,Lazer,,,"carousel, merry-go-round",Leisure,"carrusel, calesita",メリーゴーラウンド
+gudo,escorregador,Brinquedos,,,playground slide,Toys,tobogán,すべり台
+gude,gangorra,Brinquedos,,,seesaw,Toys,"subibaja, balancín",シーソー
+guda,carrossel,Lazer,,,"carousel, merry-go-round",Leisure,"carrusel, calesita",メリーゴーラウンド
 xuve pa gami,roda-gigante,Lazer,,,Ferris wheel,Leisure,"noria, rueda de la fortuna",観覧車
 kepudi,bilheteria,Lazer,kepu,lugar de ingresso,"ticket office, box office",Leisure,"taquilla, boletería",切符売り場
 vetasa,holofote,Aparelhos,veta,grande objeto de farol,"spotlight, floodlight",Devices,"reflector (la luz), foco",スポットライト
 hikisa,megafone,Aparelhos,hiki,grande objeto de voz,megaphone,Devices,megáfono,メガホン
 gagosa,saxofone,Instrumentos,gago,grande objeto de clarinete,saxophone,Instruments,saxofón,サックス
-veli pa uklisu,pavio,Objetos,,,wick,Objects,mecha de vela,ろうそくの芯
+veli pa zero,pavio,Objetos,,,wick,Objects,mecha de vela,ろうそくの芯
 vusu,palito de dente,Objetos,,,toothpick,Objects,"palillo de dientes, mondadientes",つまようじ
 vusasu,canivete,Objetos,vusa,pequeno objeto de faca,pocketknife,Objects,"navaja, cortaplumas",ポケットナイフ
 vaso pa aditu,garrafa térmica,Objetos,,,"thermos, thermos bottle",Objects,termo,魔法瓶
 visi pa vasosi,saca-rolhas,Objetos,,,corkscrew,Objects,sacacorchos,コルク抜き
 kopi pa sexa,papel-alumínio,Objetos,,,aluminum foil,Objects,papel de aluminio,アルミホイル
 vale pa prusu,"sachê de chá, sachê",Objetos,,,tea bag,Objects,bolsita de té,ティーバッグ
-vosa pa ubrisi,açucareiro,Objetos,,,sugar bowl,Objects,azucarero,砂糖入れ
+vosa pa primi,açucareiro,Objetos,,,sugar bowl,Objects,azucarero,砂糖入れ
 vososa,jarra,Objetos,voso,grande objeto de copo,"pitcher, jug",Objects,jarra,水差し
 vebi pa erusi,luva de forno,Objetos,,,oven mitt,Objects,guante de cocina,鍋つかみ
 visusu,"tachinha, percevejo de parede",Escrita e estudo,visu,pequeno objeto de prego,thumbtack,Writing and study,chincheta,画びょう
@@ -8210,7 +8204,7 @@ ulopa,um pouco escorregadio,"Contrários, forma e matéria",,,a little slippery,
 ulupa,minimamente escorregadio,"Contrários, forma e matéria",,,barely slippery,"Opposites, form and matter",mínimamente resbaloso,ほんのわずかにつるつるした
 diro pa xaka,mastro de bandeira,Objetos,,,flagpole,Objects,asta de bandera,旗ざお
 eprisi,"enfeite, adorno",Celebrações,epri,objeto de enfeitar,"decoration, ornament",Celebrations,"adorno, decoración",飾り
-elosu,elástico,Objetos,,,"rubber band, elastic",Objects,"goma elástica, elástico",輪ゴム
+lafo,elástico,Objetos,,,"rubber band, elastic",Objects,"goma elástica, elástico",輪ゴム
 gamuvi,brindar,Celebrações,gamu,ação de brinde,"to toast, to make a toast",Celebrations,brindar,乾杯する
 pili po sagu,água com gás,Refeições,,,sparkling water,Meals,agua con gas,炭酸水
 guta,beisebol,Esporte,,,baseball,Sport,béisbol,野球
@@ -8241,11 +8235,11 @@ bosisi,joelheira,Esportes,bosi,objeto de joelho,knee pad,Sports,rodillera,ひざ
 gipadi,ringue,Lugares de esporte,gipa,lugar de boxe,boxing ring,Sports venues,"ring, cuadrilátero",ボクシングのリング
 bovedi,"cama elástica, trampolim",Brinquedos,bove,lugar de pular,trampoline,Toys,"cama elástica, trampolín",トランポリン
 gigisu,chocalho,Instrumentos,gigi,pequeno objeto de percussão,"rattle, maraca",Instruments,"sonajero, maraca",がらがら、マラカス
-gonesa,banjo,Instrumentos,gone,grande objeto de violão,banjo,Instruments,banyo (el instrumento),バンジョー
+gene,banjo,Instrumentos,,,banjo,Instruments,banyo (el instrumento),バンジョー
 gonesu,palheta (de violão),Instrumentos,gone,pequeno objeto de violão,guitar pick,Instruments,púa de guitarra,ギターのピック
-gedehi,berimbau,Instrumentos,gede,som de capoeira,berimbau,Instruments,berimbau,ビリンバウ
-ve gofi,afinado,Som e música,,,in tune,Sound and music,afinado (en el tono),音の合った
-pe gofi,desafinado,Som e música,,,out of tune,Sound and music,desafinado,音の外れた
+geno,berimbau,Instrumentos,,,berimbau,Instruments,berimbau,ビリンバウ
+agigu,afinado,"Contrários, sentidos",,,in tune,"Opposites, senses",afinado,調子の合った
+ugiga,desafinado,"Contrários, sentidos",,,out of tune,"Opposites, senses",desafinado,音の外れた
 kulesi,"disco de vinil, vinil",Som e música,kule,objeto de gravação,"vinyl record, record album",Sound and music,disco de vinilo,レコード（音楽の）
 gemi pa bosu,balé,Lazer,,,ballet,Leisure,ballet,バレエ
 gere pa deba,"hino nacional, hino",Som e música,,,"national anthem, anthem",Sound and music,"himno nacional, himno",国歌
@@ -8256,23 +8250,23 @@ savi pa pavu,mosaico,Artes visuais,,,mosaic,Visual arts,mosaico,モザイク
 dasihi,"grafite, pichação",Artes visuais,dasi,som de parede,graffiti,Visual arts,grafiti,壁の落書き
 save pa pili,aquarela,Artes visuais,,,watercolor,Visual arts,acuarela,水彩画
 pevo pa peli,tinta a óleo,Artes visuais,,,oil paint,Visual arts,pintura al óleo,油絵の具
-ikosu pa peva,giz de cera,Escrita e estudo,,,crayon,Writing and study,"crayón, crayola",クレヨン
-ikose pa prike,lápis de cor,Escrita e estudo,,,colored pencil,Writing and study,lápiz de color,色鉛筆
-ikosi pa zara,marca-texto,Escrita e estudo,,,highlighter,Writing and study,resaltador,蛍光ペン
+kihe pa peva,giz de cera,Escrita e estudo,,,crayon,Writing and study,"crayón, crayola",クレヨン
+kiho pa prike,lápis de cor,Escrita e estudo,,,colored pencil,Writing and study,lápiz de color,色鉛筆
+kihi pa zara,marca-texto,Escrita e estudo,,,highlighter,Writing and study,resaltador,蛍光ペン
 kopi pa onevi,"dobradura de papel, origami",Artes visuais,,,origami,Visual arts,origami,折り紙
 sakisu,"trailer de filme, trailer",Imagem,saki,pequeno objeto de filme,"movie trailer, trailer",Image,tráiler de película,予告編
 prabubi,maquiador,Profissões,prabu,pessoa de maquiagem,makeup artist,Professions,maquillador,メイク係
 sakubu,figurante,Imagem,saku,pequeno pessoa de ator,extra (in a film),Image,"extra de cine, figurante",エキストラ
-sosisi,transferidor,Geometria,sosi,objeto de ângulo,protractor,Geometry,transportador (de ángulos),分度器
+nizu,transferidor,Geometria,,,protractor,Geometry,transportador (de ángulos),分度器
 visi pa opesi,compasso de desenho,Geometria,,,drawing compass,Geometry,compás de dibujo,コンパス（製図の）
 kupo pa daba,mapa-múndi,Papéis,,,world map,Papers,mapamundi,世界地図
 one daba,hemisfério,Lugar,,,hemisphere,Place,hemisferio,半球
-esesu,vírgula,Gramática,,,comma,Grammar,coma (el signo),コンマ、読点
-esesi,ponto e vírgula,Gramática,,,semicolon,Grammar,punto y coma,セミコロン
-esesa,ponto final,Gramática,,,"period, full stop",Grammar,punto final,終止符、句点
-ekosi,aspas,Gramática,,,quotation marks,Grammar,comillas,引用符、かぎかっこ
-hakisi,ponto de interrogação,Gramática,haki,objeto de pergunta,question mark,Grammar,signo de interrogación,疑問符
-hikasi,ponto de exclamação,Gramática,hika,objeto de grito,"exclamation mark, exclamation point",Grammar,signo de exclamación,感嘆符
+hasu,vírgula,Gramática,,,comma,Grammar,coma (el signo),コンマ、読点
+hase,ponto e vírgula,Gramática,,,semicolon,Grammar,punto y coma,セミコロン
+hasa,ponto final,Gramática,,,"period, full stop",Grammar,punto final,終止符、句点
+hesi,aspas,Gramática,,,quotation marks,Grammar,comillas,引用符、かぎかっこ
+hesu,ponto de interrogação,Gramática,,,question mark,Grammar,signo de interrogación,疑問符
+hesa,ponto de exclamação,Gramática,,,"exclamation mark, exclamation point",Grammar,signo de exclamación,感嘆符
 osivo kuhu,vogal,Gramática,,,vowel,Grammar,vocal (la letra),母音
 oviso kuhu,consoante,Gramática,,,consonant,Grammar,consonante,子音
 kohesa,parágrafo,Gramática,kohe,grande objeto de frase,paragraph,Grammar,párrafo,段落
@@ -8310,7 +8304,7 @@ vimo pa omixo,"voluntariado, trabalho voluntário",Convivência,,,"volunteering,
 sigi pa dare,energia solar,Física,,,"solar energy, solar power",Physics,energía solar,太陽エネルギー
 sigi pa tali,energia eólica,Física,,,"wind power, wind energy",Physics,energía eólica,風力
 depa pa sopo,usina nuclear,Vias e fábricas,,,"nuclear plant, nuclear power plant",Roads and factories,central nuclear,原子力発電所
-irtasi pa viki,lixo eletrônico,Mundo digital,,,"e-waste, electronic waste",Digital world,basura electrónica,電子ごみ
+peti pa viki,lixo eletrônico,Mundo digital,,,"e-waste, electronic waste",Digital world,basura electrónica,電子ごみ
 adita pa daba,aquecimento global,Clima,,,global warming,Climate,calentamiento global,地球温暖化
 bime pa biti,direitos humanos,Vínculos legais,,,human rights,Legal ties,derechos humanos,人権
 bime pa mubu,cidadania,Vínculos legais,,,citizenship,Legal ties,ciudadanía,市民権
@@ -8359,7 +8353,7 @@ bado pa akimu,"dente do siso, siso",Corpo,,,wisdom tooth,Body,muela del juicio,�
 pasi pa bado,aparelho nos dentes,Cuidados médicos,,,"dental braces, braces",Medical care,"frenos dentales, brackets",歯の矯正器具
 bisisi,prótese,Cuidados médicos,bisi,objeto de corpo,prosthesis,Medical care,prótesis,人工装具
 bere pa buyi,fisioterapia,Cuidados médicos,,,"physical therapy, physiotherapy",Medical care,fisioterapia,理学療法
-bere pa vanisi,acupuntura,Cuidados médicos,,,acupuncture,Medical care,acupuntura,はり治療
+bere pa vuli,acupuntura,Cuidados médicos,,,acupuncture,Medical care,acupuntura,はり治療
 birabi,"parteira, parteiro",Profissões,bira,pessoa de nascimento,midwife,Professions,"partera, matrona",助産師
 karu pa bero,efeito colateral,Medicina,,,side effect,Medicine,efecto secundario,副作用
 praxu pa aliyu,compressa,Cuidados médicos,,,compress,Medical care,compresa húmeda,湿布
@@ -8369,8 +8363,8 @@ bayasi,absorvente,Cuidado,baya,objeto de sangue,sanitary pad,Personal care,"toal
 vebi pa liri,"camisinha, preservativo",Cuidado,,,condom,Personal care,"condón, preservativo",コンドーム
 bayosi,desodorante,Cuidado,bayo,objeto de suor,deodorant,Personal care,desodorante,デオドラント
 probe pa dare,protetor solar,Cuidado,,,sunscreen,Personal care,"protector solar, bloqueador solar",日焼け止め
-usosi pa besusi,cortador de unha,Cuidado,,,"nail clipper, nail clippers",Personal care,cortaúñas,爪切り
-bohesi,pinça,Cuidado,bohe,objeto de beliscar,tweezers,Personal care,pinzas,ピンセット
+vule pa begu,cortador de unha,Cuidado,,,"nail clipper, nail clippers",Personal care,cortaúñas,爪切り
+voyi,pinça,Cuidado,,,tweezers,Personal care,pinzas,ピンセット
 viki pa baxu,barbeador elétrico,Cuidado,,,"electric shaver, shaver",Personal care,"afeitadora eléctrica, afeitadora",電気かみそり
 ulila komu,pesadelo,Mente,,,nightmare,Mind,pesadilla,悪夢
 vuse pa prusu,colher de chá,Porções,,,teaspoon,Portions,cucharadita,小さじ、ティースプーン
@@ -8381,11 +8375,11 @@ lumovi,mimar,Convivência,lumo,ação de ajuda,"to spoil (a child), to pamper",L
 ve lumovi,mimado,Temperamento,,,spoiled (child),Temperament,"mimado, consentido",甘やかされた
 ve seli,"híbrido, misturado",Condição das coisas,,,"hybrid, mixed",Condition of things,"híbrido, mezclado",混ざった、ハイブリッドの
 babobi,hipócrita,Temperamento,babo,pessoa de persona,hypocrite,Temperament,hipócrita,偽善者
-ve keyu,ignorante,Temperamento,,,ignorant,Temperament,ignorante,無知な
+uyika,ignorante,"Contrários, corpo e força",,,ignorant,"Opposites, body and strength",ignorante,無知な
 ve ave,"cauteloso, cuidadoso",Temperamento,,,"cautious, careful",Temperament,"cauteloso, cuidadoso",用心深い
 ve ego,"persistente, insistente",Temperamento,,,"persistent, insistent",Temperament,"persistente, insistente",粘り強い
 avixuhi,sarcasmo,Modo de dizer,avixu,som de afiado,sarcasm,Ways of saying,sarcasmo,皮肉、嫌味
-uvima kore,dilema,Raciocínio,,,dilemma,Reasoning,dilema,板ばさみ、ジレンマ
+efofe,dilema,Palíndromos,,preferir e preterir,dilemma,Palindromes,dilema,板挟み
 olixovi,abençoar,O sagrado,olixo,ação de bênção,to bless,The sacred,bendecir,祝福する
 oxilovi,amaldiçoar,O sagrado,oxilo,ação de maldição,to curse,The sacred,maldecir,呪う
 legavi,batizar,O sagrado,lega,ação de batizado,to baptize,The sacred,bautizar,洗礼をほどこす
@@ -8487,3 +8481,115 @@ uzi,subir do fundo ao meio,Movimento,,,to go up from the very bottom to the midd
 uzo,subir do fundo até embaixo,Movimento,,,to go up from the very bottom to near the bottom,Movement,subir del fondo hasta abajo,底から下へ上がる
 uzu,ficar no fundo,Movimento,,,to stay at the very bottom,Movement,quedarse en el fondo,底にとどまる
 xiyizi,centro absoluto,Eixos do espaço,,,absolute center,Axes of space,centro absoluto,絶対の中心
+adadu,extremamente central,"Contrários, forma e matéria",,,extremely central,"Opposites, form and matter",extremadamente central,きわめて中央の
+adedu,muito central,"Contrários, forma e matéria",,,very central,"Opposites, form and matter",muy central,とても中央の
+adidu,central,"Contrários, forma e matéria",,,central,"Opposites, form and matter",central,中央の
+adodu,um pouco central,"Contrários, forma e matéria",,,a little central,"Opposites, form and matter",un poco central,少し中央の
+adudu,minimamente central,"Contrários, forma e matéria",,,barely central,"Opposites, form and matter",mínimamente central,ほんのわずかに中央の
+udada,extremamente periférico,"Contrários, forma e matéria",,,extremely peripheral,"Opposites, form and matter",extremadamente periférico,きわめて周辺の
+udeda,muito periférico,"Contrários, forma e matéria",,,very peripheral,"Opposites, form and matter",muy periférico,とても周辺の
+udida,"periférico, afastado do centro","Contrários, forma e matéria",,,peripheral,"Opposites, form and matter",periférico,周辺の
+udoda,um pouco periférico,"Contrários, forma e matéria",,,a little peripheral,"Opposites, form and matter",un poco periférico,少し周辺の
+ududa,minimamente periférico,"Contrários, forma e matéria",,,barely peripheral,"Opposites, form and matter",mínimamente periférico,ほんのわずかに周辺の
+agagu,extremamente afinado,"Contrários, sentidos",,,extremely in tune,"Opposites, senses",extremadamente afinado,きわめて調子の合った
+agegu,muito afinado,"Contrários, sentidos",,,very in tune,"Opposites, senses",muy afinado,とても調子の合った
+agogu,um pouco afinado,"Contrários, sentidos",,,a little in tune,"Opposites, senses",un poco afinado,少し調子の合った
+agugu,minimamente afinado,"Contrários, sentidos",,,barely in tune,"Opposites, senses",mínimamente afinado,ほんのわずかに調子の合った
+ugaga,extremamente desafinado,"Contrários, sentidos",,,extremely out of tune,"Opposites, senses",extremadamente desafinado,きわめて音の外れた
+ugega,muito desafinado,"Contrários, sentidos",,,very out of tune,"Opposites, senses",muy desafinado,とても音の外れた
+ugoga,um pouco desafinado,"Contrários, sentidos",,,a little out of tune,"Opposites, senses",un poco desafinado,少し音の外れた
+uguga,minimamente desafinado,"Contrários, sentidos",,,barely out of tune,"Opposites, senses",mínimamente desafinado,ほんのわずかに音の外れた
+ahahu,extremamente fluente,"Contrários, valor e julgamento",,,extremely fluent,"Opposites, value and judgment",extremadamente fluido,きわめて流ちょうな
+ahehu,muito fluente,"Contrários, valor e julgamento",,,very fluent,"Opposites, value and judgment",muy fluido,とても流ちょうな
+ahihu,fluente,"Contrários, valor e julgamento",,,fluent,"Opposites, value and judgment",fluido,流ちょうな
+ahohu,um pouco fluente,"Contrários, valor e julgamento",,,a little fluent,"Opposites, value and judgment",un poco fluido,少し流ちょうな
+ahuhu,minimamente fluente,"Contrários, valor e julgamento",,,barely fluent,"Opposites, value and judgment",mínimamente fluido,ほんのわずかに流ちょうな
+uhaha,extremamente hesitante,"Contrários, valor e julgamento",,,extremely halting,"Opposites, value and judgment",extremadamente titubeante,きわめてたどたどしい
+uheha,muito hesitante,"Contrários, valor e julgamento",,,very halting,"Opposites, value and judgment",muy titubeante,とてもたどたどしい
+uhiha,"hesitante, travado ao falar","Contrários, valor e julgamento",,,halting,"Opposites, value and judgment",titubeante,たどたどしい
+uhoha,um pouco hesitante,"Contrários, valor e julgamento",,,a little halting,"Opposites, value and judgment",un poco titubeante,少したどたどしい
+uhuha,minimamente hesitante,"Contrários, valor e julgamento",,,barely halting,"Opposites, value and judgment",mínimamente titubeante,ほんのわずかにたどたどしい
+ananu,extremamente produtivo,"Contrários, valor e julgamento",,,extremely productive,"Opposites, value and judgment",extremadamente productivo,きわめて生産的な
+anenu,muito produtivo,"Contrários, valor e julgamento",,,very productive,"Opposites, value and judgment",muy productivo,とても生産的な
+anonu,um pouco produtivo,"Contrários, valor e julgamento",,,a little productive,"Opposites, value and judgment",un poco productivo,少し生産的な
+anunu,minimamente produtivo,"Contrários, valor e julgamento",,,barely productive,"Opposites, value and judgment",mínimamente productivo,ほんのわずかに生産的な
+unana,extremamente improdutivo,"Contrários, valor e julgamento",,,extremely unproductive,"Opposites, value and judgment",extremadamente improductivo,きわめて非生産的な
+unena,muito improdutivo,"Contrários, valor e julgamento",,,very unproductive,"Opposites, value and judgment",muy improductivo,とても非生産的な
+unina,improdutivo,"Contrários, valor e julgamento",,,unproductive,"Opposites, value and judgment",improductivo,非生産的な
+unona,um pouco improdutivo,"Contrários, valor e julgamento",,,a little unproductive,"Opposites, value and judgment",un poco improductivo,少し非生産的な
+ununa,minimamente improdutivo,"Contrários, valor e julgamento",,,barely unproductive,"Opposites, value and judgment",mínimamente improductivo,ほんのわずかに非生産的な
+apapu,extremamente crocante,"Contrários, forma e matéria",,,extremely crunchy,"Opposites, form and matter",extremadamente crujiente,きわめてぱりぱりの
+apepu,muito crocante,"Contrários, forma e matéria",,,very crunchy,"Opposites, form and matter",muy crujiente,とてもぱりぱりの
+apopu,um pouco crocante,"Contrários, forma e matéria",,,a little crunchy,"Opposites, form and matter",un poco crujiente,少しぱりぱりの
+apupu,minimamente crocante,"Contrários, forma e matéria",,,barely crunchy,"Opposites, form and matter",mínimamente crujiente,ほんのわずかにぱりぱりの
+upapa,extremamente murcho,"Contrários, forma e matéria",,,extremely limp,"Opposites, form and matter",extremadamente mustio,きわめてふにゃふにゃの
+upepa,muito murcho,"Contrários, forma e matéria",,,very limp,"Opposites, form and matter",muy mustio,とてもふにゃふにゃの
+upipa,murcho,"Contrários, forma e matéria",,,limp,"Opposites, form and matter",mustio,ふにゃふにゃの
+upopa,um pouco murcho,"Contrários, forma e matéria",,,a little limp,"Opposites, form and matter",un poco mustio,少しふにゃふにゃの
+upupa,minimamente murcho,"Contrários, forma e matéria",,,barely limp,"Opposites, form and matter",mínimamente mustio,ほんのわずかにふにゃふにゃの
+araru,extremamente esperançoso,"Contrários, emoção e jeito",,,extremely hopeful,"Opposites, emotion and manner",extremadamente esperanzado,きわめて希望に満ちた
+areru,muito esperançoso,"Contrários, emoção e jeito",,,very hopeful,"Opposites, emotion and manner",muy esperanzado,とても希望に満ちた
+aroru,um pouco esperançoso,"Contrários, emoção e jeito",,,a little hopeful,"Opposites, emotion and manner",un poco esperanzado,少し希望に満ちた
+aruru,minimamente esperançoso,"Contrários, emoção e jeito",,,barely hopeful,"Opposites, emotion and manner",mínimamente esperanzado,ほんのわずかに希望に満ちた
+urara,extremamente desesperançado,"Contrários, emoção e jeito",,,extremely hopeless,"Opposites, emotion and manner",extremadamente desesperanzado,きわめて絶望した
+urera,muito desesperançado,"Contrários, emoção e jeito",,,very hopeless,"Opposites, emotion and manner",muy desesperanzado,とても絶望した
+urira,desesperançado,"Contrários, emoção e jeito",,,hopeless,"Opposites, emotion and manner",desesperanzado,絶望した
+urora,um pouco desesperançado,"Contrários, emoção e jeito",,,a little hopeless,"Opposites, emotion and manner",un poco desesperanzado,少し絶望した
+urura,minimamente desesperançado,"Contrários, emoção e jeito",,,barely hopeless,"Opposites, emotion and manner",mínimamente desesperanzado,ほんのわずかに絶望した
+asasu,extremamente simétrico,"Contrários, forma e matéria",,,extremely symmetrical,"Opposites, form and matter",extremadamente simétrico,きわめて対称的な
+asesu,muito simétrico,"Contrários, forma e matéria",,,very symmetrical,"Opposites, form and matter",muy simétrico,とても対称的な
+asisu,simétrico,"Contrários, forma e matéria",,,symmetrical,"Opposites, form and matter",simétrico,対称的な
+asosu,um pouco simétrico,"Contrários, forma e matéria",,,a little symmetrical,"Opposites, form and matter",un poco simétrico,少し対称的な
+usasa,extremamente assimétrico,"Contrários, forma e matéria",,,extremely asymmetrical,"Opposites, form and matter",extremadamente asimétrico,きわめて非対称の
+usesa,muito assimétrico,"Contrários, forma e matéria",,,very asymmetrical,"Opposites, form and matter",muy asimétrico,とても非対称の
+usisa,assimétrico,"Contrários, forma e matéria",,,asymmetrical,"Opposites, form and matter",asimétrico,非対称の
+ususa,minimamente assimétrico,"Contrários, forma e matéria",,,barely asymmetrical,"Opposites, form and matter",mínimamente asimétrico,ほんのわずかに非対称の
+avavu,extremamente ocupado,"Contrários, posse e tempo",,,extremely busy,"Opposites, possession and time",extremadamente ocupado,きわめて忙しい
+avevu,muito ocupado,"Contrários, posse e tempo",,,very busy,"Opposites, possession and time",muy ocupado,とても忙しい
+avovu,um pouco ocupado,"Contrários, posse e tempo",,,a little busy,"Opposites, possession and time",un poco ocupado,少し忙しい
+avuvu,minimamente ocupado,"Contrários, posse e tempo",,,barely busy,"Opposites, possession and time",mínimamente ocupado,ほんのわずかに忙しい
+uvava,extremamente desocupado,"Contrários, posse e tempo",,,extremely idle,"Opposites, possession and time",extremadamente desocupado,きわめてひまな
+uveva,muito desocupado,"Contrários, posse e tempo",,,very idle,"Opposites, possession and time",muy desocupado,とてもひまな
+uviva,desocupado,"Contrários, posse e tempo",,,idle,"Opposites, possession and time",desocupado,ひまな
+uvova,um pouco desocupado,"Contrários, posse e tempo",,,a little idle,"Opposites, possession and time",un poco desocupado,少しひまな
+uvuva,minimamente desocupado,"Contrários, posse e tempo",,,barely idle,"Opposites, possession and time",mínimamente desocupado,ほんのわずかにひまな
+axaxu,extremamente compassivo,"Contrários, emoção e jeito",,,extremely compassionate,"Opposites, emotion and manner",extremadamente compasivo,きわめて情け深い
+axexu,muito compassivo,"Contrários, emoção e jeito",,,very compassionate,"Opposites, emotion and manner",muy compasivo,とても情け深い
+axoxu,um pouco compassivo,"Contrários, emoção e jeito",,,a little compassionate,"Opposites, emotion and manner",un poco compasivo,少し情け深い
+axuxu,minimamente compassivo,"Contrários, emoção e jeito",,,barely compassionate,"Opposites, emotion and manner",mínimamente compasivo,ほんのわずかに情け深い
+uxaxa,extremamente impiedoso,"Contrários, emoção e jeito",,,extremely merciless,"Opposites, emotion and manner",extremadamente despiadado,きわめて無慈悲な
+uxexa,muito impiedoso,"Contrários, emoção e jeito",,,very merciless,"Opposites, emotion and manner",muy despiadado,とても無慈悲な
+uxixa,impiedoso,"Contrários, emoção e jeito",,,merciless,"Opposites, emotion and manner",despiadado,無慈悲な
+uxoxa,um pouco impiedoso,"Contrários, emoção e jeito",,,a little merciless,"Opposites, emotion and manner",un poco despiadado,少し無慈悲な
+uxuxa,minimamente impiedoso,"Contrários, emoção e jeito",,,barely merciless,"Opposites, emotion and manner",mínimamente despiadado,ほんのわずかに無慈悲な
+ayayu,extremamente sensível,"Contrários, emoção e jeito",,,extremely sensitive,"Opposites, emotion and manner",extremadamente sensible,きわめて敏感な
+ayeyu,muito sensível,"Contrários, emoção e jeito",,,very sensitive,"Opposites, emotion and manner",muy sensible,とても敏感な
+ayoyu,um pouco sensível,"Contrários, emoção e jeito",,,a little sensitive,"Opposites, emotion and manner",un poco sensible,少し敏感な
+ayuyu,minimamente sensível,"Contrários, emoção e jeito",,,barely sensitive,"Opposites, emotion and manner",mínimamente sensible,ほんのわずかに敏感な
+uyaya,extremamente insensível,"Contrários, emoção e jeito",,,extremely insensitive,"Opposites, emotion and manner",extremadamente insensible,きわめて鈍感な
+uyeya,muito insensível,"Contrários, emoção e jeito",,,very insensitive,"Opposites, emotion and manner",muy insensible,とても鈍感な
+uyoya,um pouco insensível,"Contrários, emoção e jeito",,,a little insensitive,"Opposites, emotion and manner",un poco insensible,少し鈍感な
+uyuya,minimamente insensível,"Contrários, emoção e jeito",,,barely insensitive,"Opposites, emotion and manner",mínimamente insensible,ほんのわずかに鈍感な
+akayu,extremamente erudito,"Contrários, corpo e força",,,extremely learned,"Opposites, body and strength",extremadamente erudito,きわめて博識な
+akeyu,muito erudito,"Contrários, corpo e força",,,very learned,"Opposites, body and strength",muy erudito,とても博識な
+akiyu,erudito,"Contrários, corpo e força",,,learned,"Opposites, body and strength",erudito,博識な
+akoyu,um pouco erudito,"Contrários, corpo e força",,,a little learned,"Opposites, body and strength",un poco erudito,少し博識な
+akuyu,minimamente erudito,"Contrários, corpo e força",,,barely learned,"Opposites, body and strength",mínimamente erudito,ほんのわずかに博識な
+uyaka,extremamente ignorante,"Contrários, corpo e força",,,extremely ignorant,"Opposites, body and strength",extremadamente ignorante,きわめて無知な
+uyeka,muito ignorante,"Contrários, corpo e força",,,very ignorant,"Opposites, body and strength",muy ignorante,とても無知な
+uyoka,um pouco ignorante,"Contrários, corpo e força",,,a little ignorant,"Opposites, body and strength",un poco ignorante,少し無知な
+uyuka,minimamente ignorante,"Contrários, corpo e força",,,barely ignorant,"Opposites, body and strength",mínimamente ignorante,ほんのわずかに無知な
+ohiro,revelado,"Contrários, sem grau",,,revealed,"Opposites, without degree",revelado,明かされた
+obimo,"legal, conforme a lei","Contrários, sem grau",,,legal,"Opposites, without degree",legal,合法の
+omibo,ilegal,"Contrários, sem grau",,,illegal,"Opposites, without degree",ilegal,違法の
+odiyo,urbano,"Contrários, sem grau",,,urban,"Opposites, without degree",urbano,都会の
+oyido,rural,"Contrários, sem grau",,,rural,"Opposites, without degree",rural,田舎の
+odilo,nacional,"Contrários, sem grau",,,national,"Opposites, without degree",nacional,国内の
+ovivo,sustentabilidade,Palíndromos,,colher e plantar,sustainability,Palindromes,sostenibilidad,持続可能性
+oriro,resiliência,Palíndromos,,adoecer e curar,resilience,Palindromes,resiliencia,立ち直る力
+okako,epifania,Palíndromos,,confundir e esclarecer,epiphany,Palindromes,epifanía,突然のひらめき
+ekake,déjà-vu,Palíndromos,,estranhar e saber,déjà vu,Palindromes,déjà vu,デジャヴ
+amema,amar e deixar ir,Palíndromos,,apegar-se e desapegar-se,loving and letting go,Palindromes,amar y dejar ir,愛して手放すこと
+uvovu,metamorfose,Palíndromos,,desmontar e montar,metamorphosis,Palindromes,metamorfosis,変身
+ebabe,alma gêmea,Palíndromos,,você e nós dois,soulmate,Palindromes,alma gemela,運命の人
+arora,altos e baixos,Palíndromos,,evoluir e regredir,ups and downs,Palindromes,altibajos,浮き沈み

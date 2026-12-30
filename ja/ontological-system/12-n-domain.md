@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -147,7 +147,7 @@ _バージョン0.052a_
 | **O** | *nosa* トン | *nose* キログラム | *nosi* 重さ | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 | *nuse* 一そろい | *nusi* グループ | *nuso* ペア | *nusu* 個人 |
 
-**もっと長い単語：** *nisesu* 巻き尺、*nosidi* はかり、*nosisi* ダンベル、*nosisu* おもり、*nosivi* 重さを量る、*nusobi* カップル。
+**もっと長い単語：** *nosisi* ダンベル、*nosisu* おもり、*nosivi* 重さを量る、*nusobi* カップル。
 
 ## N-F：数学
 
@@ -246,6 +246,7 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **A** | *naza* 立方メートル |  | *nazi* リットル |  | *nazu* ミリリットル |
 | **E** | *neza* 平方キロメートル | *neze* ヘクタール | *nezi* 平方メートル |  | *nezu* 平方センチメートル |
+| **I** | *niza* はかり | *nize* 巻き尺 | *nizi* 定規 | *nizo* ストップウォッチ | *nizu* 分度器 |
 
 ## Nのある反対語
 
@@ -270,3 +271,4 @@ _バージョン0.052a_
 | *adinu* | 濃密な | *unida* | まばらな |
 | *aginu* | 創造的な | *uniga* | 単調な |
 | *apinu* | 中身の詰まった | *unipa* | 空洞の |
+| *aninu* | 生産的な | *unina* | 非生産的な |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -147,7 +147,7 @@ Quantidade e forma.
 | **O** | *nosa* tonelada | *nose* quilo | *nosi* peso | *noso* grama, medida de peso | *nosu* miligrama |
 | **U** | *nusa* multidão | *nuse* conjunto | *nusi* grupo | *nuso* dupla, par | *nusu* indivíduo |
 
-**Palavras maiores:** *nisesu* fita métrica, *nosidi* balança, *nosisi* halter, *nosisu* contrapeso, *nosivi* pesar, *nusobi* casal.
+**Palavras maiores:** *nosisi* halter, *nosisu* contrapeso, *nosivi* pesar, *nusobi* casal.
 
 ## N-F: Matemática
 
@@ -246,6 +246,7 @@ Quantidade e altura.
 |---|---|---|---|---|---|
 | **A** | *naza* metro cúbico |  | *nazi* litro |  | *nazu* mililitro |
 | **E** | *neza* quilômetro quadrado | *neze* hectare | *nezi* metro quadrado |  | *nezu* centímetro quadrado |
+| **I** | *niza* balança | *nize* fita métrica, trena | *nizi* régua | *nizo* cronômetro | *nizu* transferidor |
 
 ## Contrários com N
 
@@ -270,3 +271,4 @@ Quantidade e altura.
 | *adinu* | denso | *unida* | ralo |
 | *aginu* | criativo | *uniga* | repetitivo |
 | *apinu* | maciço, sólido por dentro | *unipa* | oco |
+| *aninu* | produtivo | *unina* | improdutivo |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -172,7 +172,7 @@ Vínculos e lugar.
 |---|---|---|---|---|---|
 | **A** | *lada* federação | *lade* fundação | *ladi* entidade | *lado* clube | *ladu* comitê |
 | **E** | *leda* nação | *lede* população | *ledi* comunidade | *ledo* tribo |  |
-| **I** | *lida* estrangeiro | *lide* imigrante | *lidi* habitante |  | *lidu* nativo |
+| **I** |  | *lide* imigrante | *lidi* habitante |  | *lidu* nativo |
 | **O** |  | *lode* coletivo | *lodi* civil |  |  |
 | **U** | *luda* dono, proprietário | *lude* inquilino | *ludi* residente | *ludo* hóspede | *ludu* refugiado |
 
@@ -228,6 +228,15 @@ Vínculos e altura.
 
 **Palavras maiores:** *lazihi* mitologia, *lezisu* superstição, *lezobi* monge, *lezoda* mosteiro, *lezosa* catedral, *lezosu* capela, *lezoti* missa, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzoda* catacumba, *luzodi* cemitério, *luzosa* sarcófago, *luzosi* lápide, *luzovi* enterrar.
 
+## L-F: O que prende
+
+Ligação e comparação.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *lafa* corrente, de elos | *lafe* gancho | *lafi* ímã | *lafo* elástico | *lafu* clipe de papel |
+| **E** |  |  | *lefi* fita | *lefo* cadarço |  |
+
 ## Contrários com L
 
 | Palavra | Sentido | Ao contrário | Sentido |
@@ -248,6 +257,8 @@ Vínculos e altura.
 | *agilu* | entusiasmado | *uliga* | entediado |
 | *alinu* | cooperativo | *unila* | opositor |
 | *ohilo* | defesa | *oliho* | acusação |
+| *okilo* | online | *oliko* | offline |
+| *odilo* | nacional | *olido* | estrangeiro, exótico |
 | *aliru* | sociável | *urila* | solitário |
 | *alivu* | afetuoso | *uvila* | distante |
 | *ahilu* | obediente | *uliha* | desobediente |

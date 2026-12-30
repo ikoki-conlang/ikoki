@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · Español · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -121,6 +121,9 @@ Profundidad y vínculos.
 | *osiyo* | externo | *oyiso* | interno |
 | *oviyo* | activo | *oyivo* | pasivo |
 | *ofiyo* | absoluto | *oyifo* | relativo |
+| *odiyo* | urbano | *oyido* | rural |
 | *aviyu* | eficiente | *uyiva* | ineficiente |
 | *afiyu* | discreto | *uyifa* | llamativo |
 | *asiyu* | nítido | *uyisa* | borroso |
+| *ayiyu* | sensible | *uyiya* | insensible |
+| *akiyu* | erudito | *uyika* | ignorante |

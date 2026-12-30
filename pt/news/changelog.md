@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.053a (dezembro de 2026)
+
+Uma rodada de realocação: a forma da palavra agora diz melhor que tipo de ideia ela é.
+
+- **134 coisas passaram para quatro letras,** CVCV, a forma dos nomes de coisas: *tati* relógio, *vule* tesoura, *kihi* caneta, *deva* ponte, *primi* açúcar, *geno* berimbau. Elas ficam em fileiras que fazem sentido: *tata* relógio de torre, *tate* pêndulo, *tati* relógio, *tato* despertador, *tatu* relógio de pulso. Famílias novas: partes de bicho, detalhes do corpo, móveis, relógios e o que prende.
+- **Onze pares novos de contrários, com cinco graus de cada lado,** 110 palavras: *avivu* ocupado e *uviva* desocupado, *agigu* afinado e *ugiga* desafinado, *ayiyu* sensível e *uyiya* insensível, *akiyu* erudito e *uyika* ignorante.
+- **Seis pares sem grau:** *obixo* destro e *oxibo* canhoto, *obimo* legal e *omibo* ilegal, *odiyo* urbano e *oyido* rural, e outros.
+- **Onze palíndromos para ideias que ficam sozinhas:** *okako* epifania, *ovivo* sustentabilidade, *uvovu* metamorfose, *efofe* dilema, *ebabe* alma gêmea, *ekake* déjà-vu.
+- O que você já estudou no aplicativo acompanha as palavras nos nomes novos.
+
 ## 0.052a (dezembro de 2026)
 
 O sistema axial está de volta, inteiro: uma palavra só conta um caminho no espaço.

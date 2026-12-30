@@ -216,7 +216,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Kre umila pa pride. | Eu tenho medo de cachorro. |
 | Bi kre bola. | Ela tem uma filha. |
 | Bi gerivi goge. | Ela toca piano. |
-| Bi evu pi iroda. | Ela trabalha no hospital. |
+| Bi evu pi diya. | Ela trabalha no hospital. |
 | Bi to ikri safi voba. | Ela comprou um vestido vermelho. |
 | Bi kre ugiba. | Ela está com raiva. |
 | Bi kla adi ito. | Ela sempre chega cedo. |
@@ -434,10 +434,10 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Ku be to hu kulovi ba? | Por que você não me ligou? |
 | Gi iki? | Tudo bem com você? |
 | Vofi mi eda pu vuda. | O passageiro quer ir para o aeroporto. |
-| To uda vofi su iroda. | Eu levei o passageiro até o hospital. |
+| To uda vofi su diya. | Eu levei o passageiro até o hospital. |
 | Xiva gi umifa, alu teli to izu. | O trânsito está ruim porque choveu. |
 | To iga vide ape dapi. | Eu parei o carro perto do mercado. |
-| Ope xo uta eposi. | Vire à esquerda depois da ponte. |
+| Ope xo uta deva. | Vire à esquerda depois da ponte. |
 | Ba evu pi tine, pi tino la pi tinu. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa duso. | Se fizer frio, feche a janela. |

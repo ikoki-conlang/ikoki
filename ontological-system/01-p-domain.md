@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.052a_
+_Version 0.053a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -60,6 +60,7 @@ Matter and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *peta* debris, rubble |  | *peti* trash, garbage |  |  |
 | **I** |  |  | *piti* negotiation |  |  |
 | **O** | *pota* fossil | *pote* rust | *poti* residue | *poto* ash | *potu* soot |
 
@@ -85,7 +86,7 @@ Matter and feeling.
 |---|---|---|---|---|---|
 | **E** | *pema* plastic | *peme* rubber | *pemi* modeling clay | *pemo* gel | *pemu* foam |
 
-**Longer words:** *pemisi* gypsum, *pemusi* dish soap, detergent.
+**Longer words:** *pemisi* gypsum.
 
 ## P-G: Fire
 
@@ -95,7 +96,7 @@ Matter and rhythm.
 |---|---|---|---|---|---|
 | **U** | *puga* bonfire | *puge* flame | *pugi* fire | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pugesi* torch, *pugesu* lighter, *pugihi* fireworks, *pugiva* lava, *pugivi* to burn.
+**Longer words:** *pugesu* lighter, *pugihi* fireworks, *pugiva* lava, *pugivi* to burn.
 
 ## P-V: Building material, glue and paint
 
@@ -124,9 +125,9 @@ Matter and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *pefa* vacuum cleaner | *pefe* broom | *pefi* squeegee | *pefo* sponge | *pefu* dish soap, detergent |
 | **I** | *pifa* to drench | *pife* to wet | *pifi* to dampen | *pifo* to dry | *pifu* to parch |
 
-**Longer words:** *pifesi* sponge.
 
 
 ## P-N: Pieces and heaps
@@ -179,7 +180,7 @@ Matter and depth.
 |---|---|---|---|---|---|
 | **A** | *paya* diamond | *paye* pearl | *payi* crystal | *payo* ivory | *payu* marble |
 
-**Longer words:** *payeri* oyster, *payeru* mussel, *payiri* amber, *payosi* tusk, *payuda* reef, *payuri* coral.
+**Longer words:** *payeri* oyster, *payeru* mussel, *payiri* amber, *payuda* reef, *payuri* coral.
 
 ## P-Z: Air and smoke
 
@@ -189,7 +190,7 @@ Matter and height.
 |---|---|---|---|---|---|
 | **U** | *puza* smoke | *puze* steam | *puzi* air |  | *puzu* vacuum |
 
-**Longer words:** *puzadi* chimney, *puzasi* whiskey, *puzevi* to evaporate, *puziva* to pant, *puzusi* vacuum cleaner.
+**Longer words:** *puzadi* chimney, *puzasi* whiskey, *puzevi* to evaporate, *puziva* to pant.
 
 ## Opposites with P
 
@@ -216,3 +217,4 @@ Matter and height.
 | *adipu* | accessible | *upida* | inaccessible |
 | *apinu* | solid (not hollow) | *unipa* | hollow |
 | *apilu* | sticky | *ulipa* | slippery |
+| *apipu* | crunchy | *upipa* | limp |

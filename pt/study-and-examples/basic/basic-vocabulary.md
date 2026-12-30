@@ -55,7 +55,7 @@ Comece aqui. Aprenda um grupo por dia, e diga cada palavra em voz alta.
 | *davi* | caminho, estrada, via |
 | *dapi* | mercado, feira |
 | *daki* | escola, colégio |
-| *iroda* | hospital |
+| *diya* | hospital |
 | *vide* | carro |
 | *vedo* | ônibus |
 

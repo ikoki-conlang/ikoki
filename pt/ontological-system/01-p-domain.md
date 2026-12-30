@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.052a_
+_Versão 0.053a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -60,6 +60,7 @@ Matéria e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *peta* entulho |  | *peti* lixo |  |  |
 | **I** |  |  | *piti* negociação |  |  |
 | **O** | *pota* fóssil | *pote* ferrugem | *poti* resíduo | *poto* cinza, o que sobra do fogo | *potu* fuligem |
 
@@ -85,7 +86,7 @@ Matéria e sentimento.
 |---|---|---|---|---|---|
 | **E** | *pema* plástico | *peme* borracha | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
 
-**Palavras maiores:** *pemisi* gesso, *pemusi* detergente.
+**Palavras maiores:** *pemisi* gesso.
 
 ## P-G: Fogo
 
@@ -95,7 +96,7 @@ Matéria e ritmo.
 |---|---|---|---|---|---|
 | **U** | *puga* fogueira | *puge* chama, labareda | *pugi* fogo | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pugesi* tocha, *pugesu* isqueiro, *pugihi* fogos de artifício, *pugiva* lava, *pugivi* queimar.
+**Palavras maiores:** *pugesu* isqueiro, *pugihi* fogos de artifício, *pugiva* lava, *pugivi* queimar.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -124,9 +125,9 @@ Matéria e comparação.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** | *pefa* aspirador, aspirador de pó | *pefe* vassoura | *pefi* rodo | *pefo* esponja | *pefu* detergente |
 | **I** | *pifa* encharcar | *pife* molhar | *pifi* umedecer | *pifo* secar | *pifu* ressecar |
 
-**Palavras maiores:** *pifesi* esponja.
 
 
 ## P-N: Pedaços e montes
@@ -179,7 +180,7 @@ Matéria e profundidade.
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
 
-**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payosi* presa de elefante, marfim do bicho, *payuda* recife, *payuri* coral (do mar).
+**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payuda* recife, *payuri* coral (do mar).
 
 ## P-Z: Ar e fumaça
 
@@ -189,7 +190,7 @@ Matéria e altura.
 |---|---|---|---|---|---|
 | **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
 
-**Palavras maiores:** *puzadi* chaminé, *puzasi* uísque, *puzevi* evaporar, *puziva* ofegar, *puzusi* aspirador, aspirador de pó.
+**Palavras maiores:** *puzadi* chaminé, *puzasi* uísque, *puzevi* evaporar, *puziva* ofegar.
 
 ## Contrários com P
 
@@ -216,3 +217,4 @@ Matéria e altura.
 | *adipu* | acessível | *upida* | inacessível |
 | *apinu* | maciço, sólido por dentro | *unipa* | oco |
 | *apilu* | pegajoso, grudento | *ulipa* | escorregadio |
+| *apipu* | crocante | *upipa* | murcho |

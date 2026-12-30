@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -121,6 +121,9 @@ _バージョン0.052a_
 | *osiyo* | 外の | *oyiso* | 内部の |
 | *oviyo* | 活動的な | *oyivo* | 受け身の |
 | *ofiyo* | 絶対的な | *oyifo* | 相対的な |
+| *odiyo* | 都会の | *oyido* | 田舎の |
 | *aviyu* | 効率的な | *uyiva* | 非効率な |
 | *afiyu* | 控えめな | *uyifa* | 派手な |
 | *asiyu* | 鮮明な | *uyisa* | ぼやけた |
+| *ayiyu* | 敏感な | *uyiya* | 鈍感な |
+| *akiyu* | 博識な | *uyika* | 無知な |

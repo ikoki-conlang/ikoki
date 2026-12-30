@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.052a_
+_Versión 0.053a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -198,11 +198,12 @@ Ritmo y cantidad.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gana* orquesta | *gane* banda (de música) | *gani* conjunto musical | *gano* dueto | *ganu* solo (en música) |
+| **E** | *gena* guitarra eléctrica | *gene* banyo (el instrumento) | *geni* mandolina | *geno* berimbau |  |
 | **I** | *gina* rock | *gine* samba | *gini* género musical | *gino* jazz | *ginu* vals |
 | **O** | *gona* arpa | *gone* guitarra acústica | *goni* instrumento de cuerda pulsada | *gono* guitarra | *gonu* cavaquinho |
 | **U** | *guna* espectáculo | *gune* concierto | *guni* show | *guno* ensayo (de una obra) | *gunu* improvisación |
 
-**Palabras más largas:** *ganusi* abono, fertilizante, *ganuva* arar, *ganuvi* abonar la tierra, *gonesa* banyo (el instrumento), *gonesu* púa de guitarra, *gonihi* digitación, *gonosi* guitarra eléctrica, *gonusi* mandolina, *gunovi* ensayar, *gunuvi* improvisar música.
+**Palabras más largas:** *ganusi* abono, fertilizante, *ganuva* arar, *ganuvi* abonar la tierra, *gonesu* púa de guitarra, *gonihi* digitación, *gunovi* ensayar, *gunuvi* improvisar música.
 
 ## G-D: Deportes y jugadas
 
@@ -214,8 +215,9 @@ Ritmo y lugar.
 | **E** | *geda* karate | *gede* capoeira | *gedi* arte marcial | *gedo* judo | *gedu* jiu-jitsu |
 | **I** | *gida* cabezazo | *gide* lanzamiento |  | *gido* regate, gambeta | *gidu* barrida (en fútbol) |
 | **O** | *goda* final del campeonato | *gode* semifinal | *godi* ronda | *godo* cuartos de final | *godu* eliminatoria |
+| **U** | *guda* carrusel, calesita | *gude* subibaja, balancín | *gudi* columpio | *gudo* tobogán | *gudu* yoyó |
 
-**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gedehi* berimbau, *gidavi* cabecear, *gidovi* regatear, gambetear.
+**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gidavi* cabecear, *gidovi* regatear, gambetear.
 
 ## G-L: Partida de ajedrez
 
@@ -295,3 +297,4 @@ Ritmo y altura.
 | *agilu* | entusiasmado | *uliga* | aburrido |
 | *aginu* | creativo | *uniga* | repetitivo |
 | *agizu* | ágil | *uziga* | torpe (al moverse) |
+| *agigu* | afinado | *ugiga* | desafinado |

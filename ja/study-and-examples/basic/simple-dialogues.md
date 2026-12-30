@@ -39,7 +39,7 @@
 | Ha. Gi ki? | はい。どこにいますか？ |
 | Ba gi yes dapi. | 市場の前にいます。 |
 | Te adi pi duno tune. Mi eda ki? | 十分で着きます。どこへ行きますか？ |
-| Pu iroda. Uku ne xiva iri? | 病院へ。道は混んでいますか？ |
+| Pu diya. Uku ne xiva iri? | 病院へ。道は混んでいますか？ |
 | No. Abe te iye, uta ixo. | 少し。まっすぐ行って、それから左です。 |
 | Iga ada. Igli! | ここで止めて。ありがとう！ |
 | Igli. Eyi po opizo! | ありがとう。気をつけて帰ってください！ |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.052a_
 | **O** | *bota* 女の子 |  | *boti* 子ども | *boto* 男の子 | *botu* 幼児 |
 | **U** | *buta* 赤ちゃん（女の子） |  | *buti* 赤ちゃん | *buto* 赤ちゃん（男の子） |  |
 
-**もっと長い単語：** *betari* 人魚、*bitisi* 像、*butadi* ゆりかご、*butari* コウノトリ、*butasi* おむつ。
+**もっと長い単語：** *betari* 人魚、*bitisi* 像、*butari* コウノトリ、*butasi* おむつ。
 
 ## B-K：病気と診断
 
@@ -99,13 +99,17 @@ _バージョン0.052a_
 
 **もっと長い単語：** *bimivi* 価値がある。
 
-## B-G：気質
+## B-G：体の細かい部分と気質
 
 人とリズム。
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *baga* まぶた | *bage* 瞳孔 | *bagi* 鼻の穴 | *bago* 歯ぐき | *bagu* くちびる |
+| **E** | *bega* わきの下 |  | *begi* こぶし | *bego* 手のひら | *begu* 爪 |
 | **I** |  |  | *bigi* 気質 |  |  |
+| **O** | *boga* 太もも | *boge* ふくらはぎ | *bogi* 足首 | *bogo* かかと | *bogu* 足の裏 |
+| **U** | *buga* 骨格、骸骨 | *buge* 背骨 | *bugi* 鎖骨 |  |  |
 
 ## B-V：しぐさと感覚
 
@@ -119,7 +123,7 @@ _バージョン0.052a_
 | **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する | *bovu* ひざまずく |
 | **U** | *buva* 蹴る | *buve* 寄りかかる | *buvi* 踏む |  |  |
 
-**もっと長い単語：** *bavibi* 観察者、*bavori* バジル、*bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevasi* 翼、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）。
+**もっと長い単語：** *bavibi* 観察者、*bavori* バジル、*bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）。
 
 ## B-R：健康と命
 
@@ -146,7 +150,7 @@ _バージョン0.052a_
 | **I** | *bisa* 首 | *bise* 胸 | *bisi* 体 | *biso* 腹 | *bisu* ウエスト |
 | **O** | *bosa* 腰（ヒップ） | *bose* 脚 | *bosi* ひざ | *boso* 足（足首から先） | *bosu* 足の指 |
 
-**もっと長い単語：** *basaru* しらみ、*basasa* 角（つの）、*basasari* サイ、*basavi* うなずく、*basidi* まぶた、*basidu* 瞳孔、*basihi* ウインクする、ウインク、*basiri* パンダ、*basisa* 望遠鏡、*basisi* 双眼鏡、*basisu* レンズ、*basiva* じっと見つめる、*basivu* のぞく、*basodi* 鼻の穴、*basora* バク、*basosi* 鼻先（動物の）、*basovi* くんくんかぐ、*basusa* くちびる、*basuse* くちばし、*basuseri* オオハシ、*besadi* わきの下、*besesu* 手首、*besevi* 腕立て伏せをする、腕立て伏せ、*besodi* 手のひら、*besosi* ラケット、*besoso* 拍手する、*besosu* こぶし、*besovi* 握手する、握手、*besusa* かぎ爪、*besuse* 親指、*besusi* 爪、*besuso* 薬指、*besusu* 小指、*besuvi* かゆいところをかく、*bisari* ラマ、*bisasi* 鎖骨、*bisisa* 皮、*bisisi* 人工装具、*bisiso* うろこ、*bisodi* へそ、*bisovi* 腹筋をする、腹筋運動、*bosadi* 股のつけ根、*bosedi* 足首、*boseri* サギ、*bosesa* 太もも、*bosesi* ふくらはぎ、*bosevi* しゃがむ、*bosisi* ひざ当て、*bosivi* 這う、はいはいする、*bosodi* 足あと、*bosohi* 足音、*bosose* 足の裏、*bososi* ペダル、*bososu* かかと、*bosovi* つまずく、*bosuru* ムカデ、*bosusa* ひづめ。
+**もっと長い単語：** *basasari* サイ、*basavi* うなずく、*basihi* ウインクする、ウインク、*basiri* パンダ、*basiva* じっと見つめる、*basivu* のぞく、*basora* バク、*basovi* くんくんかぐ、*basuseri* オオハシ、*besesu* 手首、*besevi* 腕立て伏せをする、腕立て伏せ、*besosi* ラケット、*besoso* 拍手する、*besovi* 握手する、握手、*besuse* 親指、*besuso* 薬指、*besusu* 小指、*besuvi* かゆいところをかく、*bisari* ラマ、*bisisa* 皮、*bisisi* 人工装具、*bisodi* へそ、*bisovi* 腹筋をする、腹筋運動、*bosadi* 股のつけ根、*boseri* サギ、*bosevi* しゃがむ、*bosisi* ひざ当て、*bosivi* 這う、はいはいする、*bosodi* 足あと、*bosohi* 足音、*bososi* ペダル、*bosovi* つまずく、*bosusa* ひづめ。
 
 ## B-F：顔と背中側
 
@@ -157,7 +161,7 @@ _バージョン0.052a_
 | **A** | *bafa* 額 | *bafe* 眉 | *bafi* 顔 | *bafo* 頬 | *bafu* あご |
 | **I** | *bifa* うなじ |  | *bifi* 背中 | *bifo* 腰（後ろ側） | *bifu* お尻 |
 
-**もっと長い単語：** *bafidi* 建物の正面、*bafihi* 魅力、*bafisi* 肖像画、*bafiso* にきび、*bafisu* しわ（顔の）、*bifidi* 背骨、*bifisa* こぶ（背中の）、*bifisi* しっぽ。
+**もっと長い単語：** *bafidi* 建物の正面、*bafihi* 魅力、*bafisi* 肖像画、*bafiso* にきび、*bafisu* しわ（顔の）。
 
 ## B-H：口と手がすること
 
@@ -171,7 +175,7 @@ _バージョン0.052a_
 | **O** | *boha* ひっかく | *bohe* つねる | *bohi* こする |  | *bohu* くすぐる |
 | **U** | *buha* ごくごく飲む |  | *buhi* 飲む |  | *buhu* 少しずつ飲む |
 
-**もっと長い単語：** *behubi* 気難しい人、*bihari* ピラニア、*bihesi* ガム、*bihihi* しゃっくり、*bihoru* ヒル（動物）、*bihosi* おしゃぶり、*bohesi* ピンセット、*buhisu* ストロー。
+**もっと長い単語：** *behubi* 気難しい人、*bihari* ピラニア、*bihihi* しゃっくり、*bihoru* ヒル（動物）、*bihosi* おしゃぶり、*buhisu* ストロー。
 
 
 ## B-N：おじ・いとこ・義理の家族・名づけ親
@@ -197,7 +201,7 @@ _バージョン0.052a_
 | **I** | *bida* 胃 | *bide* 肝臓 | *bidi* 臓器 | *bido* 腎臓 | *bidu* 腸 |
 | **O** | *boda* 子宮 | *bode* 膀胱 | *bodi* 腺 |  |  |
 
-**もっと長い単語：** *badobi* 歯医者、*badodi* 歯ぐき、*badodu* 虫歯、*baduvi* のどを詰まらせる、*bedeva* ずきずきする、*bedevi* 鼓動する、*bidavi* げっぷする、げっぷ。
+**もっと長い単語：** *badobi* 歯医者、*badodu* 虫歯、*baduvi* のどを詰まらせる、*bedeva* ずきずきする、*bedevi* 鼓動する、*bidavi* げっぷする、げっぷ。
 
 ## B-L：血のつながった家族、世代順
 
@@ -223,7 +227,7 @@ _バージョン0.052a_
 | **E** | *bexa* 縮れ毛の | *bexe* 巻き毛の |  | *bexo* 波状の |  |
 | **U** | *buxa* お団子（髪型） | *buxe* 三つ編み |  | *buxo* 前髪 | *buxu* はげ |
 
-**もっと長い単語：** *baxadu* 髪の房、*baxasa* ドライヤー、*baxase* シャンプー、*baxasi* ヘアピン、*baxaso* リンス、*baxasu* 染毛剤、*baxiri* キウイ、*baxisi* バドミントンの羽根、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる。
+**もっと長い単語：** *baxadu* 髪の房、*baxase* シャンプー、*baxasi* ヘアピン、*baxaso* リンス、*baxasu* 染毛剤、*baxiri* キウイ、*baxisi* バドミントンの羽根、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる。
 
 ## B-Y：体の層と体液
 
@@ -237,7 +241,7 @@ _バージョン0.052a_
 | **O** | *boya* 出血する | *boye* 泣く |  | *boyo* 汗をかく | *boyu* よだれを垂らす |
 | **U** | *buya* 皮膚 | *buye* 脂肪 | *buyi* 筋肉 | *buyo* 神経 | *buyu* 骨 |
 
-**もっと長い単語：** *bayaru* だに、*bayasi* 生理用ナプキン、*bayati* 月経、生理、*bayevi* 涙ぐむ、*bayosi* デオドラント、*bayuvi* つばを吐く、*beyesa* 静脈瘤、*biyasi* 哺乳瓶、*biyavi* 授乳する、*buyasa* 水ぶくれ、*buyasi* 皮膚のたこ、*buyasu* いぼ、*buyusa* 骨格。
+**もっと長い単語：** *bayaru* だに、*bayasi* 生理用ナプキン、*bayati* 月経、生理、*bayevi* 涙ぐむ、*bayosi* デオドラント、*bayuvi* つばを吐く、*beyesa* 静脈瘤、*biyasi* 哺乳瓶、*biyavi* 授乳する、*buyasa* 水ぶくれ、*buyasi* 皮膚のたこ、*buyasu* いぼ。
 
 ## B-Z：空と水の中の動き
 
@@ -250,6 +254,15 @@ _バージョン0.052a_
 | **I** |  | *bize* 水に浮く | *bizi* 泳ぐ |  | *bizu* 潜る |
 
 **もっと長い単語：** *bazevi* 曲芸をする、曲芸、*baziva* 出金、*bezeri* エイ、*bezesi* ドローン、*bezodi* 滑走路、*bezusi* いかり、*bizubi* ダイバー。
+
+## B-P：動物の体の部分
+
+人と物質。
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *bapa* 角（つの） | *bape* たてがみ | *bapi* 鼻先（動物の） | *bapo* きば | *bapu* くちばし |
+| **E** | *bepa* 翼、羽 | *bepe* こぶ（背中の） | *bepi* しっぽ | *bepo* うろこ | *bepu* かぎ爪 |
 
 ## Bのある反対語
 
@@ -272,3 +285,5 @@ _バージョン0.052a_
 | *abizu* | 豊富な | *uziba* | 乏しい |
 | *abihu* | 徳のある | *uhiba* | 欠点のある |
 | *abidu* | 若い | *udiba* | 年をとった |
+| *obimo* | 合法の | *omibo* | 違法の |
+| *obixo* | 右利きの | *oxibo* | 左利きの |

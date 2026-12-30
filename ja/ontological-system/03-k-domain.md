@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.052a_
 | **O** |  |  | *kopi* 紙 |  |  |
 | **U** | *kupa* 概要図 | *kupe* 図解 | *kupi* グラフ | *kupo* 地図 |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopisi* クリップ、*kopivi* 包む。
+**もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -187,10 +187,11 @@ _バージョン0.052a_
 |---|---|---|---|---|---|
 | **A** | *kaha* 小説 | *kahe* 本 | *kahi* 詩 | *kaho* 章 | *kahu* 詩の一行 |
 | **E** | *keha* 情報 | *kehe* 新聞 | *kehi* 物語 | *keho* 雑誌 | *kehu* ニュース |
+| **I** | *kiha* 黒板 | *kihe* チョーク | *kihi* ペン | *kiho* 鉛筆 | *kihu* 鉛筆削り |
 | **O** | *koha* 言語 | *kohe* 文 | *kohi* 伝言 |  | *kohu* 名前 |
 | **U** | *kuha* アルファベット | *kuhe* 題名 | *kuhi* 記号 | *kuho* 単語 | *kuhu* 文字 |
 
-**もっと長い単語：** *kahedi* 本棚、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohesa* 段落、*kohisi* 封筒、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
+**もっと長い単語：** *kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohesa* 段落、*kohisi* 封筒、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
 
 ## K-N：コンピューターとネットワーク
 
@@ -226,7 +227,7 @@ _バージョン0.052a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kala* オンライン |  | *kali* 接続 |  | *kalu* オフライン |
+| **A** |  |  | *kali* 接続 |  |  |
 | **E** | *kela* アップロード |  | *keli* 転送 |  | *kelu* ダウンロード |
 | **I** | *kila* インストール | *kile* 更新 | *kili* 設定 |  | *kilu* アンインストール |
 | **O** | *kola* インターネット | *kole* プラットフォーム | *koli* リンク |  |  |
@@ -292,5 +293,7 @@ _バージョン0.052a_
 | *akipu* | 形式ばった | *upika* | くだけた |
 | *okivo* | 電源の入った | *oviko* | 電源の切れた |
 | *okixo* | 解決 | *oxiko* | 問題 |
+| *okilo* | オンラインの | *oliko* | オフラインの |
 | *akivu* | 経験豊かな | *uvika* | 未熟な |
 | *akixu* | 正確な | *uxika* | 不正確な |
+| *akiyu* | 博識な | *uyika* | 無知な |

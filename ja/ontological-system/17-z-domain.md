@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.052a_
+_バージョン0.053a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -66,7 +66,7 @@ _バージョン0.052a_
 | **O** | *zoga* 満ちること |  |  |  | *zogu* 引くこと |
 | **U** | *zuga* 大宇宙（マクロコスモス） |  | *zugi* 対応 |  | *zugu* 小宇宙（ミクロコスモス） |
 
-**もっと長い単語：** *zegivi* 振動する、*zugusi* 顕微鏡。
+**もっと長い単語：** *zegivi* 振動する。
 
 ## Z-R：光
 
@@ -75,6 +75,7 @@ _バージョン0.052a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zara* 光 |  |  |  |  |
+| **E** | *zera* シャンデリア | *zere* 松明、たいまつ | *zeri* ランプ、電球、懐中電灯 | *zero* ろうそく | *zeru* マッチ |
 | **I** |  |  | *ziri* 目に見える | *ziro* 隠れた |  |
 
 **もっと長い単語：** *zarare* ほたる、*zararu* 点滅する、*zarava* 光合成、*zaravi* 光る。
