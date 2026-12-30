@@ -4,6 +4,13 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.048e (dezembro de 2026)
+
+- **O ikoki abre na sua língua.** Na primeira visita, o tradutor e a página da escrita usam a língua do seu aparelho: português, inglês, espanhol ou japonês. Para qualquer outra, abrem em inglês. A escolha que você faz no menu sempre vale mais.
+- **O tradutor percebe quando o texto está em outra língua.** Se você escrever em português no tradutor de inglês, por exemplo, um botão oferece a troca.
+- Ele também percebe quando você escreve ikoki do lado da sua língua, ou a sua língua do lado do ikoki, e oferece inverter.
+- A língua é reconhecida no seu próprio aparelho. Nada do que você escreve é enviado.
+
 ## 0.048d (dezembro de 2026)
 
 - **O tradutor exporta imagens.** O botão novo **Exportar imagem** transforma a sua frase num PNG na escrita do ikoki, cortado no tamanho da frase.

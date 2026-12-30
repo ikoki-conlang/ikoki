@@ -81,7 +81,7 @@ const PS=[
 
 const fam=x=>JA?FJ[x]||GJ[x]||x:ES?FS[x]||GS[x]||x:F[x]||G[x]||x;
 function R(s){for(const[r,f]of JA?PJ:ES?PS:P){const m=r.exec(s);if(m)return f(...m.slice(1))}return(JA?FJ:ES?FS:F)[s]??null}
-let atual='en';try{atual=localStorage.getItem('idioma')||atual}catch{}{const m=/^ikoki-(pt|en|es|ja)$/.exec(window.name||'');if(m)atual=m[1]}if(atual!='pt'&&atual!='es'&&atual!='ja')atual='en';const EN=atual=='en',ES=atual=='es',JA=atual=='ja';
+let atual='en';for(const x of navigator.languages||[navigator.language||'']){const m=/^(pt|en|es|ja)\b/i.exec(x);if(m){atual=m[1].toLowerCase();break}}try{atual=localStorage.getItem('idioma')||atual}catch{}{const m=/^ikoki-(pt|en|es|ja)$/.exec(window.name||'');if(m)atual=m[1]}if(atual!='pt'&&atual!='es'&&atual!='ja')atual='en';const EN=atual=='en',ES=atual=='es',JA=atual=='ja';
 const muda=s=>{const t=s.trim();if(!t)return s;const n=T(t);return n==t?s:s.replace(t,()=>n)};
 const AT=['placeholder','aria-label','label'];
 function no(x){if(x.nodeType==3){const p=x.parentNode?.nodeName;if(p=='SCRIPT'||p=='STYLE'||p=='TEXTAREA')return;const v=muda(x.nodeValue);if(v!=x.nodeValue)x.nodeValue=v}else if(x.nodeType==1){if(x.nodeName=='SCRIPT'||x.nodeName=='STYLE')return;for(const a of AT){const v=x.getAttribute(a);if(v){const n=muda(v);if(n!=v)x.setAttribute(a,n)}}if(x.id!='idioma')for(const y of x.childNodes)no(y)}}

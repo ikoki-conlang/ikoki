@@ -18,5 +18,5 @@ function vai(){const w=$('w').value.toLowerCase().trim();$('e').textContent=/[^a
 function lg(l){L=l;document.documentElement.lang=l=='pt'?'pt-BR':l;document.title='ikoki · '+T[l].h;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[l][e.dataset.t]);T[l].v.forEach((t,i)=>$('v'+i).textContent=t);$('r').href='https://github.com/ikoki-conlang/ikoki/blob/main/'+T[l].u;document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));vai()}
 document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{history.replaceState(null,'','#'+b.dataset.l);lg(b.dataset.l)});
 for(const p of['ikoki','amiru','ami','ikri','alelu','anisu','2026']){const b=document.createElement('button');b.textContent=p;b.onclick=()=>{$('w').value=p;vai()};$('s').append(b)}
-$('w').oninput=vai;const h=location.hash.slice(1);lg(T[h]?h:'en');
+$('w').oninput=vai;const h=location.hash.slice(1);lg(T[h]?h:(navigator.languages||[]).map(x=>x.slice(0,2).toLowerCase()).find(x=>T[x])||'en');
 </script></body></html>

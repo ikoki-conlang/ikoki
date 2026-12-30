@@ -4,6 +4,13 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.048e (December 2026)
+
+- **ikoki opens in your language.** On the first visit, the translator and the script page use your device's language: English, Portuguese, Spanish or Japanese. For any other language, they open in English. The choice you make in the menu always wins.
+- **The translator notices when the text is in another language.** Type Portuguese in the English translator, for example, and a button offers to switch.
+- It also notices when you type ikoki on the side of your language, or your language on the side of ikoki, and offers to swap.
+- It recognizes the language on your own device. Nothing you type is sent anywhere.
+
 ## 0.048d (December 2026)
 
 - **The translator exports images.** The new **Export image** button turns your sentence into a PNG in the ikoki script, cut to the size of the sentence.

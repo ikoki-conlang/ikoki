@@ -26,6 +26,7 @@ input,select,textarea{width:100%;font-size:17px;background:var(--bg);border:1px 
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .s{color:var(--soft);font-size:14px}
 h1{font:600 22px/1.1 Piazzolla,serif;margin:0}#nome svg{display:block;height:27px;width:auto}h2{font:600 24px/1.15 Piazzolla,serif;margin:0 0 12px}h3{font-size:16px;margin:0 0 6px}
+#sug{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 18px;padding:8px 8px 8px 14px;border:1px solid var(--btn);border-radius:10px;background:var(--tint)}#sug span{flex:1 1 170px}#sug #sugx{margin-left:auto;border:0;background:none;font-size:24px;line-height:1;width:44px;height:44px;padding:0;color:var(--soft)}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .espera body{visibility:hidden}
@@ -71,7 +72,7 @@ nav a[aria-current]{color:var(--ink);font-weight:600;border-color:var(--btn)}
 <div class="w dir"><div class="row"><b id="d1">Português</b><button id="troca" aria-label="Trocar o sentido da tradução">⇄ trocar</button><b id="d2">Ikoki</b></div>
 <label class="s" for="de" hidden>Texto para traduzir</label>
 <textarea id="de" placeholder="Escreva ou cole um texto" spellcheck="false"></textarea>
-<div class="row" style="padding-bottom:18px"><button class="p" id="ir">Traduzir</button><button id="parar" hidden>Parar</button><button id="limpa">Limpar</button><span class="s" id="est" role="status"></span></div></div>
+<div class="row" style="padding-bottom:18px"><button class="p" id="ir">Traduzir</button><button id="parar" hidden>Parar</button><button id="limpa">Limpar</button><span class="s" id="est" role="status"></span></div><div id="sug" role="status" hidden></div></div>
 <section class="dark"><div class="w" id="out"><p class="s" id="orig" style="margin:0"></p><div id="res" class="lg"></div><p class="s" id="lei" style="margin:0"></p>
 <div class="gl" id="gl"></div><div id="falta" hidden></div>
 <div id="ed" hidden style="margin-top:18px"><label class="s" for="fix">Corrija a tradução. Ela passa a valer nas próximas.</label><textarea id="fix" spellcheck="false"></textarea><label class="s" for="nota">Por quê? (opcional)</label><input id="nota" style="background:var(--deep2)"><div class="row" style="margin-top:10px"><button class="p" id="salva">Salvar correção</button><button id="cancela">Cancelar</button></div></div>

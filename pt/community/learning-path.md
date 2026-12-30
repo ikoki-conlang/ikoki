@@ -2,7 +2,7 @@
 
 *[English](../../community/learning-path.md) · Português · [Español](../../es/community/learning-path.md) · [日本語](../../ja/community/learning-path.md)*
 
-_Versão 0.048d_
+_Versão 0.048e_
 
 Chegou agora? Faça primeiro as [dez lições](../study-and-examples/lessons/README.md). Depois volte para estes seis passos, em ordem. Vá no seu ritmo: cada passo termina com algo que você mesmo pode conferir.
 

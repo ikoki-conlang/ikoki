@@ -6,13 +6,13 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-ja.svg" alt="翻訳機をひらく" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048d/Ikoki.0.048d.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048d/Ikoki.0.048d.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048e/Ikoki.0.048e.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.048e/Ikoki.0.048e.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
 </p>
 
-すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048d/Ikoki.0.048d.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048d/Ikoki.0.048d.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
+すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048e/Ikoki.0.048e.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.048e/Ikoki.0.048e.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
 
-**バージョン0.048d** · 辞書7,823語 · パブリックドメイン
+**バージョン0.048e** · 辞書7,823語 · パブリックドメイン
 
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 

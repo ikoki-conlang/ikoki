@@ -240,9 +240,9 @@ async function traduz(){const s=$('de').value.trim();if(!s||!pronto)return;const
  }catch(e){$('est').textContent=e?.code=='rate_limited'?'Muitos pedidos agora. Espere um pouco e tente de novo.':e?.code=='not_granted'?'Sem permissão para usar o Claude nesta página.':sig.aborted?'Parado.':'Não consegui traduzir. Tente de novo.'}
  finally{$('ir').disabled=false;$('parar').hidden=true;ctl=null}}
 $('ir').onclick=traduz;$('parar').onclick=()=>ctl?.abort();
-$('limpa').onclick=()=>{$('de').value='';$('est').textContent='';lembra();local();$('de').focus()};
-$('troca').onclick=()=>{ctl?.abort();const t=res;dir=dir=='pt'?'lg':'pt';if(t)$('de').value=t;rot();$('est').textContent='';lembra();local()};
-function cresce(){const e=$('de');e.style.height='auto';e.style.height=Math.min(e.scrollHeight+2,innerHeight*.5)+'px'}let tm;$('de').oninput=()=>{ctl?.abort();$('est').textContent='';clearTimeout(tm);tm=setTimeout(()=>{lembra();local()},250)};
+$('limpa').onclick=()=>{$('de').value='';$('est').textContent='';lembra();local();avisa();$('de').focus()};
+$('troca').onclick=()=>{ctl?.abort();const t=res;dir=dir=='pt'?'lg':'pt';if(t)$('de').value=t;rot();$('est').textContent='';lembra();local();avisa()};
+function cresce(){const e=$('de');e.style.height='auto';e.style.height=Math.min(e.scrollHeight+2,innerHeight*.5)+'px'}let tm;$('de').oninput=()=>{ctl?.abort();$('est').textContent='';clearTimeout(tm);tm=setTimeout(()=>{lembra();local();avisa()},350)};
 $('de').onkeydown=e=>{if(e.key=='Enter'&&(e.ctrlKey||e.metaKey))traduz()};
 $('copia').onclick=async()=>{try{await navigator.clipboard.writeText(res);$('copia').textContent='Copiado'}catch{$('copia').textContent='Não copiou'}setTimeout(()=>$('copia').textContent='Copiar',1500)};
 // exportar imagem: a frase na escrita do ikoki, com o tamanho da frase
@@ -353,7 +353,7 @@ const volta=(M,v,l)=>{const Q=M[v];const q1=(t,a)=>{let s=t;const fim=[];
   if(S){if(TRAVA.test(t)){TRAVA.lastIndex=0;const w=TRAVA.exec(t)[0];TRAVA.lastIndex=0;r=r.replace(/xkwz/giu,w)}TRAVA.lastIndex=0;if(!r.trim()){const e=D().get(t.trim().toLowerCase());if(e)r=(e[l=='pt'?'pt':l]||e.pt).split(' (')[0].replace(/^./u,c=>c.toUpperCase())}}return r};
  M[v]=(t,...a)=>{if(typeof t!='string'||!/\p{L}|\d/u.test(t))return Q(t,...a);if(a.length)return q1(t,a);const P=t.split(/(\n+|(?<=[.!?…]["”]?)\s+)/),tm=x=>/\d|(?<!\p{L})vu(?!\p{L})/iu.test(x)||l=='es'&&R(Object.keys(ESV).join('|')).test(x)||/(\p{L}{1,2}[aeiou])\1(?!\p{L})/iu.test(x);if(P.length<3||!P.some((x,i)=>i%2==0&&tm(x)))return q1(t,a);const y=q1;const J=P.map((x,i)=>i%2||!x.trim()?x:y(x,a));return J.every(x=>typeof x=='string')?J.join(''):q1(t,a)}};
 for(const[M,i,v,l]of[[Motor,'rascunho','volta','pt'],[typeof MotorEn=='undefined'?0:MotorEn,'ida','volta','en'],[typeof MotorEs=='undefined'?0:MotorEs,'ida','volta','es'],[typeof MotorJa=='undefined'?0:MotorJa,'ida','volta','ja']])if(M){ida(M,i,l);volta(M,v,l)}}
-const VERSAO='0.048d';
+const VERSAO='0.048e';
 function pinta(){const g=[['correcao','Correções'],['falta','Palavras que faltam'],['nota','Ideias']];
  $('cad').innerHTML=cad.length?g.map(([k,t])=>{const a=cad.filter(x=>x.tipo==k);return a.length?`<section style="margin-bottom:28px"><h3>${t}</h3>${a.map(x=>`<div class="pair row"><div style="flex:1 1 260px">${k=='correcao'?`<p class="lg">${corF(x.c)}</p><p>${esc(x.p)}</p>`+(x.nota?`<p class="s">${esc(x.nota)}</p>`:''):k=='falta'?`<p>${esc(x.sentido)}: <b class="lg">${cor(x.sugestao||'')}</b></p><p class="s">${esc(x.porque||'')}</p>`:`<p style="white-space:pre-wrap">${esc(x.texto)}</p>`}</div><button data-x="${esc(x.id)}">Apagar</button></div>`).join('')}</section>`:''}).join(''):'<p class="s">Nada anotado ainda. Ao corrigir uma tradução, ela aparece aqui.</p>';
  $('cad').querySelectorAll('[data-x]').forEach(b=>b.onclick=async()=>{if(b.dataset.s!='1'){b.dataset.s='1';b.textContent='Apagar mesmo?';return}b.disabled=true;try{await db.doc('caderno/'+b.dataset.x).delete()}catch{b.disabled=false;b.textContent='Não apagou'}})}
@@ -791,17 +791,49 @@ addEventListener('keydown',ev=>{if($('v-jogos').hidden||!qual||$('dlg').open||ev
 return{abre,vai:k=>{if(cvcv.length)comeca(k)},casa:()=>{if($('jogo').hidden)casa()}}})();
 
 
+// em que lingua a pessoa escreveu: aprende com os textos e o dicionario do proprio ikoki, sem internet
+const Lingua=(()=>{let M=null,D=null;const LS=['ik','pt','en','es','ja'],CP={ik:'c',pt:'p',en:'e',es:'s'},CJK=/[\u3040-\u30ff\u3400-\u9fff\uff66-\uff9f]/g;
+const pal=t=>t.toLowerCase().normalize('NFC').replace(/[’`´]/g,"'").match(/\p{L}+(?:'\p{L}+)*/gu)||[];
+const mais={pt:'eu tu você vocês ele ela eles elas nós não sim é são está estão estou estamos era foi foram tenho tem temos têm vou vai vamos quero quer queremos gosto gosta gostamos posso pode podemos sei sabe faço faz de do da dos das no na nos nas em um uma uns umas o a os as e ou mas que quem qual quando onde como porque por pra para com sem meu minha seu sua isso isto esse essa este esta aquele muito muita mais menos bem hoje ontem amanhã agora aqui ali lá já também só obrigado obrigada oi olá tchau bom boa dia tarde noite tudo nada algo alguém ninguém ser ter fazer ir ver dizer comer beber dormir falar preciso precisa acho achei fui fiz disse comigo contigo',
+en:"i you he she we they it is are am was were be been have has had do does did don't doesn't didn't can can't could will won't would should must may the a an and or but not no yes of to in on at for with from by about my your his her our their this that these those what who which when where how why there here now then today tomorrow yesterday very much many more less good bad thanks thank hello hi bye please want like love need know think go going get make see say said me him us them i'm you're he's she's it's we're they're i'll i've let's just some any all never always",
+es:'yo tú usted ustedes él ella ellos ellas nosotros no sí es son está están estoy estamos era fue fueron tengo tiene tenemos tienen voy va vamos quiero quiere queremos gusta gustan puedo puede podemos sé sabe hago hace de del la el los las en un una unos unas y o pero que quién cuál cuándo dónde cómo porque por para con sin mi mis tu su sus eso esto ese esa este esta aquel mucho mucha más menos bien hoy ayer mañana ahora aquí allí ya también solo gracias hola adiós buen bueno buena buenos buenas día días tarde noche todo nada algo alguien nadie ser tener hacer ir ver decir comer beber dormir hablar necesito creo fui hice dijo conmigo contigo qué cuánto me te se lo le nos muy'};
+const tri=w=>{const s=' '+w+' ',o=[];for(let i=0;i<s.length-1;i++)o.push(s.slice(Math.max(0,i-1),i+2));return o};
+function treina(){M={};for(const l of LS.slice(0,4))M[l]={g:new Map(),c:new Map(),w:new Map(),n:0};
+ const poe=(l,w,k)=>{const m=M[l];m.w.set(w,(m.w.get(w)||0)+k);m.n+=k;const s=' '+w+' ';for(let i=1;i<s.length;i++){const h=s.slice(Math.max(0,i-2),i);m.g.set(h+s[i],(m.g.get(h+s[i])||0)+k);m.c.set(h,(m.c.get(h)||0)+k)}};
+ for(const x of D.t)for(const l in CP)if(x[CP[l]])for(const w of pal(x[CP[l]]))poe(l,w,1);
+ for(const e of D.d){poe('ik',e.w.toLowerCase(),1);for(const l of['pt','en','es'])for(const w of pal((e[l]||'').replace(/\([^)]*\)/g,'')))poe(l,w,1)}
+ for(const l in mais)for(const w of mais[l].split(' '))poe(l,w,12)}
+const nota=(l,w)=>{const m=M[l],s=' '+w+' ';let p=0;for(let i=1;i<s.length;i++){const h=s.slice(Math.max(0,i-2),i);p+=Math.log(((m.g.get(h+s[i])||0)+.08)/((m.c.get(h)||0)+3))}const k=m.w.get(w)||0;return k?Math.log(.75*k/m.n+.25*Math.exp(p)):p+Math.log(.25)};
+// devolve a lingua em que o texto parece estar, ou null se combina com a esperada ou nao da para ter certeza
+return{liga(d){D=d;M=null},qual(t,X,prefere){if(!D)return null;t=t.replace(/https?:\S+|\S+@\S+/g,' ');const cj=(t.match(CJK)||[]).length,lt=(t.match(/\p{Script=Latin}/gu)||[]).length;if(!cj&&!lt)return null;if(cj>lt*.4)return X=='ja'?null:'ja';
+ if(!M)treina();const W=pal(t.replace(CJK,' ')).slice(0,60);if(!W.length||W.every(w=>w=='ikoki'))return null;const N={},C={};for(const l of LS.slice(0,4)){N[l]=C[l]=0;for(const w of W){N[l]+=Math.max(nota(l,w),-40);if(M[l].w.has(w))C[l]++}C[l]/=W.length}
+ const O=LS.slice(0,4).filter(l=>l!=X).sort((a,b)=>N[b]-N[a]);let L=O[0];
+ if(L=='ik'){const q=O.filter(l=>l!='ik'&&W.length>1&&C[l]==1&&N.ik-N[l]<6);if(q.length)L=(prefere||[]).find(l=>q.includes(l))||q[0]}
+ if(C[L]<(L=='ik'?.8:W.length<3?1:.5))return null;
+ if(X!='ja'){const dif=N[L]-N[X];if(dif<4.5||C[X]>=C[L]||(W.length<3&&C[X]>0))return null}else if(W.length<2&&t.trim().length<4)return null;
+ if(L!='ik'){const q=O.filter(l=>l!='ik'&&C[l]>=C[L]&&N[L]-N[l]<3);if(q.length>1){const p=(prefere||[]).find(l=>q.includes(l));if(p)L=p}}
+ return L}}})();
+// aviso: o texto parece estar em outra lingua, ou do outro lado da traducao
+const NL=(navigator.languages||[navigator.language||'']).map(x=>String(x).slice(0,2).toLowerCase()),calado=new Set();
+function avisa(){const g=$('sug'),t=$('de').value,X=dir=='pt'?LG:'ik';let v=null;if(pronto&&t.trim()&&!exato(t,dir)){v=Lingua.qual(t,X,[LG,...NL]);if(calado.has(X+v))v=null}
+ if(!v){g.hidden=true;g.textContent='';delete g.dataset.v;return}if(g.dataset.v==v&&!g.hidden)return;g.dataset.v=v;
+ const F={pt:['Isto parece português.','Traduzir do português','Fechar aviso'],en:['This looks like English.','Translate from English','Dismiss'],es:['Esto parece español.','Traducir del español','Cerrar aviso'],ja:['日本語のようです。','日本語から翻訳','閉じる'],ik:[L3('Isto parece ikoki.','This looks like ikoki.','Esto parece ikoki.','ikokiのようです。'),L3('Traduzir do ikoki','Translate from ikoki','Traducir del ikoki','ikokiから翻訳'),L3('Fechar aviso','Dismiss','Cerrar aviso','閉じる')]}[v];
+ g.lang=v=='ik'?(LG=='pt'?'pt-BR':LG):v=='pt'?'pt-BR':v;g.innerHTML=`<span>${F[0]}</span><button type="button" class="p" id="sugs">${F[1]}</button><button type="button" id="sugx" aria-label="${F[2]}">×</button>`;g.hidden=false;
+ $('sugx').onclick=()=>{calado.add(X+v);avisa();$('de').focus()};
+ $('sugs').onclick=()=>{ctl?.abort();const tx=$('de').value;if(v=='ik'||v==LG){dir=v=='ik'?'lg':'pt';rot();$('est').textContent='';lembra();local();avisa();$('de').focus();return}
+  // o texto vai para a outra lingua, e esta volta para a frase de sempre na proxima vez
+  const k=l=>l=='pt'?'tradutor':'tradutor-'+l;try{let o={};try{o=JSON.parse(localStorage.getItem(k(v))||'{}')||{}}catch{}localStorage.setItem(k(v),JSON.stringify({...o,dir:'pt',de:tx}));localStorage.removeItem(k(LG))}catch{}Idioma.troca(v)}}
 const lembra=()=>{const s={dir,de:$('de').value,qual:$('qual').value};try{localStorage.setItem(LX?'tradutor-'+LG:'tradutor',JSON.stringify(s))}catch{}};
 vivo?.snapshot?.(()=>({dir,de:$('de').value,ideia:$('ideia').value,fix:$('ed').hidden?null:$('fix').value,nota:$('nota').value}));
 async function abre(volta){let d;try{const i=$('dados').textContent.trim();if(i)d=JSON.parse(i);else{const p=async(u,k)=>{const r=await fetch(u);if(!r.ok)throw 0;return r[k]()};const[a,b,c]=await Promise.all([p('dicionario.json','json'),p('textos.json','json'),p('regras.txt','text')]);d={d:a,t:b,r:c,f:await p('formas.json','json').catch(()=>null)}}}catch{$('info').textContent='Não consegui carregar o dicionário. Recarregue a página.';return}
- const d0=d;if(LX)d=emLingua(d,LG,EN?'e':JA?'j':'s');Motor.init(d.d,d.t,d.r,LG);if(EN)MotorEn.prepara();else if(ES)MotorEs.prepara(d0);else if(JA)MotorJa.prepara();else Motor.formas(d.f);pronto=true;if(location.hash=="#escrita")setTimeout(Esc.quatro);if(LX)for(const x of EIXOS){const f=w=>Motor.D.get(w);x.p=G0(f(x.f[2]));x.q=G0(f(x.r[2]))}const tt=[...new Set(d.t.map(x=>x.t))];
+ const d0=d;if(LX)d=emLingua(d,LG,EN?'e':JA?'j':'s');Motor.init(d.d,d.t,d.r,LG);if(EN)MotorEn.prepara();else if(ES)MotorEs.prepara(d0);else if(JA)MotorJa.prepara();else Motor.formas(d.f);Lingua.liga({d:d0.d,t:d0.t});pronto=true;if(location.hash=="#escrita")setTimeout(Esc.quatro);if(LX)for(const x of EIXOS){const f=w=>Motor.D.get(w);x.p=G0(f(x.f[2]));x.q=G0(f(x.r[2]))}const tt=[...new Set(d.t.map(x=>x.t))];
  $('info').textContent=`Versão ${VERSAO} · ${d.d.length.toLocaleString(loc)} palavras`;
  const PN=p=>LX?Idioma.fam(gs.find(g=>g.startsWith(p+','))).split(/,|：/)[0]:p;const gs=[...new Set(d.d.map(e=>e.g))],or=(a,b)=>Idioma.fam(a).localeCompare(Idioma.fam(b),LX?LG:'pt')*(LX?1:0)||a.localeCompare(b,'pt'),pai=[...new Set(gs.filter(g=>g.includes(',')).map(g=>g.split(',')[0]))].sort(or);
  $('grupo').innerHTML='<option value="">Todos</option><optgroup label="Assuntos">'+gs.filter(g=>!g.includes(',')).sort(or).map(g=>`<option value="${esc(g)}">${esc(LX?Idioma.fam(g):g)}</option>`).join('')+'</optgroup>'+pai.map(p=>`<optgroup label="${esc(PN(p))}"><option value="${esc(p)}">${esc(PN(p))}${JA?'、すべて':EN?", all":ES?", todo":", todas"}</option>${gs.filter(g=>g.startsWith(p+',')).map(g=>`<option value="${esc(g)}">${esc((LX?Idioma.fam(g):g).split(JA?'：':', ').slice(1).join(', '))}</option>`).join('')}</optgroup>`).join('');
  $('qual').innerHTML=tt.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
  let s={};try{s=JSON.parse(localStorage.getItem(LX?'tradutor-'+LG:'tradutor')||'{}')}catch{}if(volta?.de!=null)s={...s,...volta};
  if(volta?.de==null&&/^\s*(ikoki[\s.!?]*)?$/i.test(s.de??'')){delete s.de;s.dir='pt'}dir=s.dir=='lg'?'lg':'pt';$('de').value=s.de??(EN?'Do you want to have a coffee with me?':ES?'¿Quieres tomar un café conmigo?':JA?'一緒にコーヒーを飲みませんか？':'Você quer tomar um café comigo?');if(tt.includes(s.qual))$('qual').value=s.qual;if(volta?.ideia)$('ideia').value=volta.ideia;
- rot();local();lista();texto();pinta();Estudo.abre();Jogos.abre();if(volta?.fix){$('ed').hidden=false;$('fix').value=volta.fix;$('nota').value=volta.nota||''}
+ rot();local();setTimeout(avisa,400);lista();texto();pinta();Estudo.abre();Jogos.abre();if(volta?.fix){$('ed').hidden=false;$('fix').value=volta.fix;$('nota').value=volta.nota||''}
  const use=k=>window.claude?.use?window.claude.use(k).catch(()=>null):Promise.resolve(null);
  use('sample').then(x=>sample=x);
  use('db').then(x=>{db=x;if(!db){db=cadLocal();if(!db){$('est2').textContent='Este navegador não deixa salvar o caderno.';return}$('cadp').textContent='Suas correções, palavras que faltam e ideias ficam guardadas só neste navegador. As correções já valem na próxima tradução. Para sugerir algo ao idioma, copie o caderno e abra uma issue no GitHub do projeto.';const c=$('envia');c.hidden=false;c.textContent='Copiar o caderno';c.onclick=async()=>{try{await navigator.clipboard.writeText(textoCad());c.textContent='Copiado'}catch{c.textContent='Não copiou'}setTimeout(()=>c.textContent='Copiar o caderno',1500)}}
