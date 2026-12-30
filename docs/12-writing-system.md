@@ -93,6 +93,8 @@ The circles, the points and the soft voice are the same in the mirror and upside
 
 Install [ikoki.ttf](../script/ikoki.ttf) and type ikoki words in ordinary letters. The font joins the syllables by itself. It needs a program that supports OpenType features, as browsers do; in a program that does not, the letters stay separate.
 
+To get a picture of a sentence without installing anything, use **Export image** in the [translator](https://ikoki-conlang.github.io/ikoki/tradutor/). It saves a PNG with a white or transparent background.
+
 The font is in the public domain, under [CC0 1.0](../LICENSE).
 
 If you try writing by hand, tell us which signs came out confusing: open an issue, or write to ikoki.conlang@gmail.com.

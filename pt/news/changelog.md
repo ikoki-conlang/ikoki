@@ -4,6 +4,14 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.048d (dezembro de 2026)
+
+- **O tradutor exporta imagens.** O botão novo **Exportar imagem** transforma a sua frase num PNG na escrita do ikoki, cortado no tamanho da frase.
+- O fundo pode ser branco ou transparente. No transparente, o traço pode ser escuro, claro ou com contorno.
+- Dá para incluir a frase em letras comuns e a tradução.
+- Dá também para copiar a imagem e, no celular, compartilhar. As suas últimas escolhas ficam lembradas.
+- Os programas novos de Windows e Android já têm o botão. No Android, a imagem vai para a galeria, na pasta ikoki, e o aplicativo continua sem pedir permissão. No Android 9 ou mais antigo, o botão abre a tela de compartilhar.
+
 ## 0.048b (dezembro de 2026)
 
 A documentação agora está completa nas quatro línguas. Os programas de Windows e Android continuam na 0.048a.

@@ -93,6 +93,8 @@ Los círculos, las puntas y la voz baja quedan iguales en el espejo y de cabeza.
 
 Instala [ikoki.ttf](../../script/ikoki.ttf) y escribe palabras en ikoki con letras comunes. La fuente une las sílabas sola. Necesita un programa que admita funciones OpenType, como los navegadores; en los que no las admiten, las letras quedan separadas.
 
+Para tener la imagen de una frase sin instalar nada, usa **Exportar imagen** en el [traductor](https://ikoki-conlang.github.io/ikoki/tradutor/). Guarda un PNG con fondo blanco o transparente.
+
 La fuente es de dominio público, bajo [CC0 1.0](../../LICENSE).
 
 Si pruebas a escribir a mano, cuéntanos qué signos salieron confusos: abre una *issue* o escribe a ikoki.conlang@gmail.com.

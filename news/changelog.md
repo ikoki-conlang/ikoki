@@ -4,6 +4,14 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.048d (December 2026)
+
+- **The translator exports images.** The new **Export image** button turns your sentence into a PNG in the ikoki script, cut to the size of the sentence.
+- The background can be white or transparent. On a transparent background, the lines can be dark, light or outlined.
+- You can include the sentence in ordinary letters and the translation.
+- You can also copy the image, and on a phone, share it. Your last choices are remembered.
+- The new Windows and Android programs have it too. On Android, the image goes to the gallery, in the ikoki folder, and the app still asks for no permission. On Android 9 and older, the button opens the share screen instead.
+
 ## 0.048b (December 2026)
 
 The documentation is now complete in the four languages. The Windows and Android programs are still 0.048a.

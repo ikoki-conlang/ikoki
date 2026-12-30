@@ -93,6 +93,8 @@ Os círculos, as pontas e a voz baixa ficam iguais no espelho e de cabeça para 
 
 Instale [ikoki.ttf](../../script/ikoki.ttf) e digite palavras em ikoki com letras comuns. A fonte junta as sílabas sozinha. Ela precisa de um programa que aceite recursos OpenType, como os navegadores; nos que não aceitam, as letras ficam separadas.
 
+Para ter a imagem de uma frase sem instalar nada, use **Exportar imagem** no [tradutor](https://ikoki-conlang.github.io/ikoki/tradutor/). Ele salva um PNG com fundo branco ou transparente.
+
 A fonte é de domínio público, sob [CC0 1.0](../../LICENSE).
 
 Se você experimentar à mão, conte quais sinais saíram confusos: abra uma *issue* ou escreva para ikoki.conlang@gmail.com.
