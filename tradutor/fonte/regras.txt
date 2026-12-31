@@ -1,6 +1,6 @@
 REGRAS DO IKOKI
 
-Versão 0.064a. Domínio público (CC0).
+Versão 0.065a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas lições ou pela gramática numa página. O que mudou de uma versão para outra está nas novidades, e a escrita própria do ikoki tem o guia dela.
 
@@ -24,7 +24,7 @@ PARTE 1: COMO AS PALAVRAS SÃO FEITAS
 VOGAIS MEDEM, CONSOANTES DÃO O ASSUNTO
 
 - ESPECTRO DAS VOGAIS, a lei da língua: A é o máximo, E é um grau abaixo, I é o centro, O é um grau abaixo do centro, U é o mínimo. A desce até U sem pular: do maior ao menor, do claro ao escuro, do alto ao baixo, do forte ao fraco, do futuro ao passado, do começo ao fim.
-- Vale na primeira e na última vogal das palavras de duas sílabas. O I é o centro da fileira: o nome geral, ou o caso mais típico. Exemplo: tona hora, tonaru minuto, tuni momento, tuno instante, tunu segundo.
+- Vale na primeira e na última vogal das palavras de duas sílabas. O I é o centro da fileira: o nome geral, ou o caso mais típico. Exemplo: tona hora, tonaru minuto, tuni momento, tuniru instante, tunu segundo.
 - A escala vale nos finais, no molde dos contrários e nas fileiras que têm medida natural: pranera melancia, praneri melão, praneru cereja, uma fruta grande, uma média e uma pequena. Nos tijolos, a vogal não mede: ali vale o som mais distinto.
 - Ao criar palavra, primeiro se escolhe o eixo da fileira, depois se põe cada ideia no seu grau. Vaga livre não é motivo: se o grau não combina, a palavra vai para outra fileira ou fica longa.
 - Consoantes, um assunto cada: P matéria (na gramática, relação), T tempo, K conhecimento, B pessoa: o corpo, a família e a vida, M vontade e sentimento, G ritmo: a música, o jogo e o andamento das coisas, V o fazer: a ação, o trabalho e o que se usa, R vida e estado, S forma e limite, F comparação, H certeza e fala, N quantidade, D lugar, L ligação e convívio, X lado, Y profundidade, Z altura.
@@ -119,7 +119,7 @@ PALAVRAS LONGAS: RAIZ E FINAL
 - PALAVRA ÚNICA PRIMEIRO. Uma coisa com nome próprio tem uma palavra só, tirada da raiz da família com um final, mesmo que fique mais comprida: duheri água-viva, prukusi chimarrão. Primeiro se procura uma vaga CVCV na fileira certa; só sem vaga ela ganha o final.
 - AS SÉRIES SÃO COMPOSTAS. O fim da palavra é o nome da série: beri faz os médicos (bosiberi oftalmologista, badeberi cardiologista), kopi faz os papéis (berikopi atestado médico, novakopi nota fiscal), beha e boru fazem as doenças (bodabeha gastrite, protuboru dengue).
 - O PA FICA para a posse, para os nomes de lugar e para o que ainda não tem uma composta clara: kopo pa naye cartão de débito, viseru pa prusu colher de chá.
-- Séries que existem: dias, meses e planetas com número; órgão + beri; coisa + kime; vo + bicho; fruta + dire, a árvore que dá a fruta: prene dire macieira; ohilo e tise pa tra + lugar; moba + o que acontece ao rei no xadrez; notas, graus e tons com número; os quatro cantos entre norte, sul, leste e oeste.
+- Séries que existem: dias, meses e planetas com número; órgão + beri; coisa + kime; vo + bicho; fruta + dire, a árvore que dá a fruta: prene dire macieira; ohilo e asuti pa tra + lugar; moba + o que acontece ao rei no xadrez; notas, graus e tons com número; os quatro cantos entre norte, sul, leste e oeste.
 - Não são compostos, são gramática: ve e pe com qualidade, gra e gro com medida, gru com pedacinho, pa com posse, ilo com fazer ficar, afimu e umifa com sentido.
 - Composta tem no máximo três peças. Série nova já nasce como composta, sem pa.
 - A composta não tem mais limite no dicionário: ela é o caminho das palavras raras e específicas.
@@ -235,7 +235,7 @@ ANTES DO NOME
 - Número ou quantidade, efa, juízo, tamanho, cor, nome: afimu usina sifa diso, uma casa branca pequena e boa.
 - A qualidade com grau também vem antes: fe uxisa dave, caminho mais curto. Só vem depois quando traz comparação: huko fe usina efe bi to mi, uma voz menor do que ela queria.
 - akiru bonito de ver, afimu bre de ouvir, afimu bro cheiroso, afimu bru gostoso, afimu bra macio. Ruim: umifa.
-- Qualidade tirada de um nome é ve ou pe: avivu ocupado, com tarefas; ve tahu aleatório, com acaso; ve sepa venenoso; ve eribo doloroso; pe take inesperado, sem expectativa. Sem casa é upe diso, como upe vibe é nu.
+- Qualidade tirada de um nome é ve ou pe: avivu ocupado, com tarefas; ve tahu aleatório, com acaso; ve sepa venenoso; ve eribo doloroso; pe texamesi inesperado, sem expectativa. Sem casa é upe diso, como upe vibe é nu.
 
 AÇÃO COM DUAS COISAS
 
@@ -258,7 +258,7 @@ A AÇÃO COMO NOME
 
 QUANDO NINGUÉM DIZ QUEM FEZ
 
-- Voz passiva não existe. Se há quem faz, ele vira o sujeito: mibevoma to tisevi diye, o hospital foi inaugurado pelo governador. Se não há, usa-se nim: nim to aili ba, fui contratado. O estado que ficou é ve + ação, ou uma qualidade: desi gi oviso, a porta está fechada.
+- Voz passiva não existe. Se há quem faz, ele vira o sujeito: mibevoma to asutivi diye, o hospital foi inaugurado pelo governador. Se não há, usa-se nim: nim to aili ba, fui contratado. O estado que ficou é ve + ação, ou uma qualidade: desi gi oviso, a porta está fechada.
 
 ESTADO E JEITO DE SER
 
@@ -288,7 +288,7 @@ TEMPO
 - Há dez anos: sa + tempo. Ba afli ada sa duno tonu, moro aqui há dez anos; bi to iko sa ne tonu, ele escreveu há muitos anos. Daqui a: uta + tempo.
 - Duração: ete duna tonaru, por quarenta minutos. Por muito tempo é etu.
 - Taxa: pi na + tempo. Duno uni tona pi na ote, doze horas por dia.
-- Horas: si tona une pi tino, às três da tarde. Gi tona duno tonaru dune, são dez e meia. Tona gi oko? Que horas são?
+- Horas: si tona une pi tuma, às três da tarde. Gi tona duno tonaru dune, são dez e meia. Tona gi oko? Que horas são?
 - Tempo do clima é gi: gi aditu, faz calor; gi utida, faz frio.
 - Dias e meses são números: tano uno segunda-feira, tano enu domingo; tune uno janeiro.
 
@@ -378,7 +378,7 @@ CADA IDEIA, A SUA PALAVRA
   conta: nome o que se paga, naye do banco, niki o cálculo. nota: kudi da escola, gihi da música, namo de dinheiro. carta: kiso do correio, gimosi do baralho.
   vela: zuro de acender, vodisi do barco. corrente: lafa de elos, yele do rio, sute elétrica. rede: kena, e iresi de dormir. banco: duha de dinheiro, dasu de sentar. pena: baxi de pássaro, hati da lei, lope a dó.
 - Viver é birovi, a ação de vida. Morar é afli, e ere é só continuar.
-- Fazer sentido é kre kosi, ter significado. Fazer parte é gi naso pa. Agradar é ilo gle, fazer gostar.
+- Fazer sentido é kre kamu, ter significado. Fazer parte é gi naso pa. Agradar é ilo gle, fazer gostar.
 - Contrato e prazo não vencem alguém, eles acabam: ita. Quem passa na prova vence a prova: ifu hira.
 - Seguro, a qualidade, é ativu. O seguro que se paga é eflihe, o papel que protege.
 - Pronto é odino; eti é já. Ligar por telefone é kalovi; ligar a luz é ukli.
@@ -413,7 +413,7 @@ P, A MATÉRIA
 - P-P, a matéria e as porções, matéria + matéria. A: papi matéria, papu pilha. E: pepo fatia. I: pipa porção. U: pupa pedaço.
 - P-R não se usa: para e pra soam quase iguais.
 - P-S, metais e ligas, matéria + forma. A: paso metal, pasu ferro. E: peso cobre. O: posu ouro.
-- P-T, o que o tempo deixa, matéria + tempo. E: petu lixo. I: piti negociação. O: pota fóssil, pote ferrugem, poti resíduo, poto cinza, potu fuligem.
+- P-T, o que o tempo deixa, matéria + tempo. E: petu lixo. I: piti negociação. O: pote ferrugem, poto cinza.
 - P-V, material de obra, cola e tinta, matéria + ação: o que se usa para fazer. A: pava concreto, pavi cerâmica, pavu azulejo. E: peve resina, pevo tinta. I: piva cola. O: povi cera.
 - P-X, prata, matéria + lado. E: pexu prata. I: pixi posição na disputa.
 - P-Y, joias e pedras nobres, matéria + profundidade: o que vem do fundo. A: paya diamante, paye pérola, payi cristal, payu mármore. U: puyo areia.
@@ -425,14 +425,16 @@ T, O TEMPO
 - Clima (T-D) é uma tabela: a primeira vogal é a temperatura, do muito quente (A) ao frio (U); a última diz o que é: A evento forte, E evento leve, I qualidade, O estado, U estação. tadu primavera, todu outono. Os tijolos ficam fora da chave: tide verão, tedu inverno, toda nuvem, tudo neve.
 - T-B, idades, tempo + pessoa. A a fase da vida, E a geração. A: tabe vida adulta, tabi fase da vida, tabo adolescência. E: tebi geração.
 - T-D, clima e estações, tempo + lugar. A: tada furacão, tade tempestade, tado seca, tadu primavera. E: teda onda de calor, tede mormaço, tedo geada, tedu inverno. I: tida vendaval, tide verão, tidi clima, tido céu limpo, tidu estação do ano. O: toda nuvem, tode neblina, todo brisa, todu outono. U: tuda nevasca, tudo neve.
-- T-F, quando, tempo + comparação. I do futuro ao passado. I: tifa futuramente, tife posteriormente, tifi atualmente, tifo recentemente, tifu antigamente.
+- T-F, quando, tempo + comparação. I: tifa futuramente, tifi atualmente, tifu antigamente.
 - T-G, vida de um produto, tempo + ritmo. A do lançamento à desativação, E a fabricação. A: taga lançamento, tagi funcionamento, tago manutenção, tagu desativação. E: tega inovação, tegi fabricação.
 - T-H, como acontece, tempo + fala. A do destino ao acaso, E o fenômeno, I a vez. A: taha destino, tahe acontecimento, tahi circunstância, taho coincidência, tahu acaso. E: tehi fenômeno. I: tihi vez.
-- T-K, previsão e estudo, tempo + conhecimento. A o que se sabe do futuro, E o tempo de estudar. A: taka previsão, take expectativa. E: teki curso, teku aula.
+- T-K, previsão e estudo, tempo + conhecimento. A: taka previsão.
 - T-L, vento, chuva e raio, tempo + ligação. A: tala tornado, talo redemoinho. E: tela temporal, telu chuva. I: tili trovão, tilo vento. O: toli relâmpago.
-- T-N, medidas do tempo, tempo + quantidade. A: tana eternidade, tane milênio, tani época, tano semana, tanu passado distante. E: tena semestre, teni passado, teno quinzena. I: tina futuro distante, tine tempo, tino tarde. O: tona hora, toni presente, tono século, tonu ano. U: tune mês, tuni momento, tuno instante, tunu segundo.
+- T-M, o agora e a tarde, tempo + sentimento: a hora que se vive. I: timu presente. U: tuma tarde.
+- T-N, medidas do tempo, tempo + quantidade. A: tana eternidade, tani época, tano semana, tanu passado distante. E: teni passado, teno quinzena. I: tina futuro distante, tine tempo. O: tona hora, tono século, tonu ano. U: tune mês, tuni momento, tunu segundo.
+- T-P, prazo e velocidade, tempo + matéria: o tempo que se mede no que se faz. A: tapu prazo. U: tupa velocidade.
 - T-R, o ciclo da natureza, tempo + vida. A a cadeia alimentar, E o meio ambiente. A: tara predador, tare onívoro, tari cadeia alimentar, taro herbívoro, taru decompositor. E: tera biodiversidade, tere ecossistema, teri meio ambiente, tero poluição, teru desmatamento.
-- T-S, prazos e velocidade, tempo + forma. A o período, E o horário, I a duração, O a velocidade. A: tasa ciclo, tase jornada, tasi período, taso prazo. E: tesa calendário, tese agenda, tesi horário, teso turno. I: tisa estreia, tise abertura, tisi duração, tiso encerramento. O: tosi velocidade, toso demorar, tosu atraso.
+- T-S, prazos e velocidade, tempo + forma. A: tasa ciclo, tasi período. E: tese agenda, teso turno. I: tisa estreia, tisi duração. O: toso demorar.
 - T-V, acontecimentos, tempo + o fazer. A resolver, E o desafio e o alívio, I a situação, do que abre caminho ao que fecha. A: tavo resolver. E: teve desafio, tevo trégua. I: tiva oportunidade, tive mudança, tivi situação, tivo obstáculo, tivu crise.
 - T-Z, sorte e permanência, tempo + altura. A: taza prosperidade, taze bonança, tazi fortuna, tazo revés, tazu adversidade. E: tezi permanência, tezo impermanência, tezu finitude. I: tizi hoje. U: tuza manhã.
 - T-T, relógios, tempo + tempo. A: tata relógio de torre, tate relógio, tatu relógio de pulso. E: tete pêndulo.
@@ -443,21 +445,21 @@ K, O CONHECIMENTO
 - K é conhecimento: o que se sabe, se escreve e se programa.
 - K-B, ficção, conhecimento + pessoa. A: kaba ficção científica, kabe alta fantasia, kabi ficção, kabo terror, kabu cotidiano. E: keba herói, kebe protagonista, kebi personagem, kebo coadjuvante, kebu vilão. I: kibi equipamento de informática. O: koba temporada, kobe episódio, kobi cena, kobo trecho, kobu legenda. U: kuba comédia, kube aventura, kubi gênero, kubo drama, kubu tragédia.
 - K-B, ficção, na vogal A, do mundo mais distante do nosso ao mais perto: kaba ficção científica, kabe alta fantasia, kabi ficção, kabo terror, kabu cotidiano.
-- K-D, estudos, conhecimento + lugar. A as ciências exatas, E as da vida e da terra, I os graus, O quem sabe, do doutor ao leigo, U as notas. A: kada filosofia, kade matemática, kadi matéria escolar, kado física, kadu química. E: keda psicologia, kede medicina, kedi biologia, kedo geografia, kedu geologia. I: kida doutorado, kide mestrado, kidi graduação, kido ensino médio, kidu ensino fundamental. O: koda doutor, kode especialista, kodi estudante, kodo iniciante, kodu leigo. U: kuda nota máxima, kude aprovação na escola, kudi nota escolar, kudo recuperação na escola, kudu reprovação.
+- K-D, estudos, conhecimento + lugar. A: kada filosofia, kadi matéria escolar, kadu química. E: kede medicina, kedo geografia. I: kida doutorado, kidi graduação, kidu ensino fundamental. O: kode especialista, kodo iniciante. U: kuda nota máxima, kudi nota escolar, kudu reprovação.
 - K-F, marcas e nomes, conhecimento + comparação. A: kafa emblema, kafe logotipo, kafi marca comercial, kafo sigla. E: kefa sobrenome, kefe tabela, kefi apelido, kefo processador. O: kofe protótipo, kofo assinatura.
-- K-G, publicações, conhecimento + ritmo. A a publicação, da coleção ao rascunho, E quem publica, I o relato, O o gênero, U o enredo. A: kaga coleção, kage edição, kagi publicação, kago folheto, kagu rascunho. E: kega autor, kege editor, kegi jornalista, kego revisor, kegu leitor. I: kiga relatório, kige reportagem, kigi relato, kigo resenha, kigu manchete. O: koga epopeia, koge novela, kogi literatura, kogo conto, kogu fábula. U: kuga roteiro, kugi enredo, kugu sinopse.
-- K-H, escrita, conhecimento + fala. A: kaha romance, kahe livro, kahi poema, kaho capítulo, kahu verso. E: keha informação, kehe jornal, keho revista, kehu letra. I: kiha quadro-negro, kihe língua, kihi giz, kiho lápis, kihu apontador. O: koha notícia, kohi nome. U: kuha alfabeto, kuhe título, kuho palavra.
+- K-G, publicações, conhecimento + ritmo. A: kaga coleção, kagi publicação, kagu rascunho. E: kege editor, kego revisor. I: kiga relatório, kigi relato, kigu manchete. O: koge novela, kogo conto. U: kuga roteiro, kugi enredo, kugu sinopse.
+- K-H, escrita, conhecimento + fala. A: kaha romance, kahe livro, kahi poema, kahu verso. E: kehe jornal, keho revista, kehu letra. I: kiha quadro-negro, kihe língua, kihi giz, kiho lápis, kihu apontador. O: koha notícia, kohi nome. U: kuha alfabeto, kuho palavra.
 - K-K, programação, conhecimento + conhecimento. A: kaka framework, kake biblioteca de código, kaki software, kako função de código, kaku linha de código. E: keka banco de dados, keke planilha, keki estrutura de dados, keko byte, keku bit. I: kika algoritmo, kike laço de repetição, kiki comando, kiko variável de código, kiku constante de código. O: koka pane do sistema, koke travamento, koki bug, koko alerta do sistema. U: kuka requisito, kuke caneta, kuki compilação, kuko teste beta, kuku versão final.
 - K-L, mundo digital, conhecimento + ligação. A: kali conexão, kalo telefone. E: kela upload, keli transferência, kelu download. I: kila instalação, kile atualização, kili configuração, kilu desinstalação. O: kola internet, kole plataforma, koli link. U: kule gravação, kuli áudio.
-- K-M, mente, conhecimento + vontade. A: kama iluminação, kami compreensão, kamo compreender. E: kema intuição, keme lógica, kemi percepção, kemo perceber, kemu atenção. I: kime ideia, kimo pensar, kimu pensamento. O: koma criatividade, kome fantasia, komi imaginação, komo sonhar, komu sonho. U: kume ilusão, kumi inconsciente.
+- K-M, mente, conhecimento + vontade. A: kama iluminação, kami compreensão, kamo compreender, kamu significado. E: kema intuição, keme lógica, kemi percepção, kemo perceber, kemu atenção. I: kime ideia, kimo pensar, kimu pensamento. O: koma criatividade, kome fantasia, komi imaginação, komo sonhar, komu sonho. U: kuma tradução, kume ilusão, kumi inconsciente.
 - K-N, computador e rede, conhecimento + quantidade. A: kana inteligência artificial, kane computador, kanu vírus de computador. E: kena rede, kene site, keni arquivo, keno pasta, kenu senha. I: kina servidor, kine teclado, kini dado, kino mouse, kinu botão. O: kone notebook, koni código, kono tablet, konu relógio inteligente. U: kuna placa-mãe, kune placa de vídeo, kuni componente eletrônico, kuno robô, kunu chip.
 - K-P, papéis, conhecimento + matéria. A: kapa diploma, kapi currículo, kapo mapa, kapu requerimento. E: kepe visto, kepo formulário. I: kipa enciclopédia, kipi manual, kipu instrução. O: kopi papel, kopo cartão. U: kupa esquema, kupi gráfico.
 - K-R, ideias, conhecimento + vida. A: kara origem, kare causa, kari motivo, karo propósito, karu consequência. E: kera regra, kere modelo, kero método, keru detalhe. I: kira teoria, kire plano, kiri conceito, kiro tema, kiru hipótese. O: kora prioridade, kore escolha, kori opção, koro exceção. U: kura sistema, kure enigma, kuri mito, kuro truque.
-- K-S, documentos e sentido, conhecimento + forma. A: kasa constituição, kasi documento, kasu recibo. E: kesa análise, kese debate, kesi estudo, keso comentário, kesu anotação. I: kisa endereço, kise data, kisi identidade, kiso carta, kisu rubrica. O: kosa tradução, kose explicação, kosi significado, koso resumo, kosu dica. U: kusa catálogo, kuse contrato, kusi registro, kuso ficha, kusu etiqueta.
+- K-S, documentos e sentido, conhecimento + forma. A: kasa constituição, kasi documento, kasu recibo. E: kese debate, keso comentário. I: kisa endereço, kisi identidade, kiso carta, kisu rubrica. O: kose explicação, koso resumo. U: kusa catálogo, kuse contrato, kusi registro, kusu etiqueta.
 - K-T, inteligência artificial, conhecimento + tempo. A o modelo, E o que se pede e sai, U o que trabalha sozinho. A: kata superinteligência, kate modelo de linguagem, kati aprendizado de máquina, kato rede neural, katu parâmetro. E: keta prompt, keti geração de texto, ketu saída do modelo. I: kiti grau de curiosidade, kito viés, kitu alucinação de IA. O: koti token. U: kuta sistema autônomo, kute agente de IA, kuti automação, kuto assistente virtual, kutu tarefa manual.
 - K-V, artes e cultura, conhecimento + o fazer. A: kava obra-prima, kavi arte, kavo obra de arte, kavu artista. I: kiva patrimônio cultural, kive exposição, kivi cultura, kivo folclore, kivu artesanato. O: kovu teatro. U: kuvi técnica, kuvu técnico.
 - K-X, tela e segurança, conhecimento + lado. A a tela, E o gesto, I a defesa, O o ataque, U onde se guarda. A: kaxa tela cheia, kaxe janela de programa, kaxi interface, kaxo menu, kaxu ícone. E: kexa arraste, kexi clique. I: kixa criptografia, kixe firewall, kixi segurança digital, kixo brecha de segurança, kixu invasão de sistema. O: koxa sequestro de dados, koxe cavalo de troia, koxi programa malicioso, koxo golpe digital, koxu spam. U: kuxa nuvem de dados, kuxi armazenamento digital, kuxo disco rígido, kuxu pen drive.
-- K-Y, saber e ciência, conhecimento + profundidade. A: kaya noção, kayi o saber, kayo fundamento, kayu princípio. E: keya onisciência, keye erudição, keyi ciência, keyu ignorância. I: kiya descoberta científica, kiye experimento, kiyo pesquisa, kiyu cientista.
+- K-Y, saber e ciência, conhecimento + profundidade. A: kaya noção, kayi o saber, kayo fundamento, kayu princípio. E: keya onisciência, keye erudição, keyi ciência, keyu ignorância. I: kiya descoberta científica, kiyo pesquisa, kiyu cientista. O: koyo edição. U: kuya análise.
 - K-Z, filosofia, conhecimento + altura. A: kaza metafísica, kaze ontologia, kazi epistemologia, kazo fenomenologia, kazu estética. E: keza idealismo, keze racionalismo, kezi história, kezo empirismo, kezu materialismo. I: kiza dogmatismo, kize realismo, kizi visão de mundo, kizo ceticismo, kizu niilismo. O: koza ascetismo, koze estoicismo, kozi filosofia de vida, kozo epicurismo, kozu hedonismo. U: kuza escola filosófica, kuze humanismo, kuzi existencialismo, kuzo absurdismo.
 
 B, A PESSOA
@@ -647,7 +649,7 @@ D, O LUGAR
 - D-F, floresta, fronteira e torre, lugar + comparação. E: defu torre. O: dofa floresta. U: dufo fronteira.
 - D-G, lugares de esporte, lugar + ritmo. A: daga estádio, dage piscina, dagi quadra, dago academia de ginástica. E: dega telhado, dege ginásio, dego maçaneta. I: diga tranca, digi cadeado, digu trinco. U: duga portão.
 - D-H, casas públicas, lugar + fala. A: daha senado, dahi assembleia, dahu câmara. E: dehe secretaria, deho departamento. I: diha quartel, dihi posto, diho parede, dihu cela. O: dohe cartório, doho agência. U: duha banco, duhe mar, duhi instituição, duhu guichê.
-- D-K, escola, lugar + conhecimento. A: daka universidade, dake faculdade, dako escola, daku creche. I: dika campus, dike auditório, diki laboratório, diko estúdio, diku cabine.
+- D-K, escola, lugar + conhecimento. A: daka universidade, daki aula, dako escola, daku creche. I: dika campus, diki laboratório, diku cabine. U: duka aprovação na escola.
 - D-L, lugar, lugar + ligação. A: dala topo, dale superfície, dali meio, dalo base, dalu fundo. E: dela lado, deli posição, delo vizinhança. I: dila ambiente, dile área, dili lugar, dilo canto, dilu ponto exato. O: dola frente, dolu verso. U: dula distância.
 - D-M, moradia e hospedagem, lugar + vontade. A: dama palácio, dame sala, dami residência, damu cabana. E: deme pousada, demo abrigo, demu hotel. I: dima apartamento, dime banheiro, dimi cômodo, dimu barraco. O: domi castelo. U: duma alojamento, dumo quarto.
 - D-P, comércio e trabalho, lugar + relação. A: dapa shopping, dape supermercado, dapi local de trabalho, dapu quiosque. E: depa usina, depi loja, depo oficina. I: dipa farmácia, dipe padaria, dipi mercearia, dipo muro, dipu açougue. O: dopa churrascaria, dope pizzaria, dopi restaurante, dopo lanchonete, dopu mercado. U: dupa confeitaria, dupe fábrica, dupu bar.
@@ -713,6 +715,7 @@ CORPO E SAÚDE
 - A justiça e o governo andam em séries, e o final diz o tipo da coisa. Ramo do direito, bamo lei: hoxibamo direito penal, vimobamo direito do trabalho, novabamo direito tributário. Crime, hoxi: irahoxi assassinato, ukrihoxi sequestro, omahoxi terrorismo. Quem manda, moba governante e voma chefe: dobimoba prefeito, mibevoma governador, vepivoma delegado. Papel e palavra do tribunal: hamokopi acórdão, hatekuho sentença, imokopi autorização.
 - A casa e os objetos também andam em séries. Máquina, vosu: tilovosu ventilador, urevosu ar-condicionado, panovosu aspirador. Roupa, vibe: dusevibe pijama, gemivibe fantasia de vestir, yoluvibe biquíni. Tecido, voni: dusevoni lençol, datovoni cortina, bizovoni cachecol. Faca, vaso: pabevaso serra, preluvaso foice. Ferramenta, vavo: pedivavo pá, dorivavo ancinho, pudovavo picareta.
 - A comida também anda em séries. Folha, dori: pasodori espinafre, pogidori rúcula, prakedori coentro. Óleo, pule: pranepule azeite, vidopule gasolina, pedipule petróleo. Sopa, proxa: prifoproxa ensopado, piloproxa caldo. Bola, geba: promugeba pirulito, peligeba granizo. Vaca, predu: predubute touro, predunuso gado, predubi vaqueiro.
+- O tempo e o estudo também andam em séries. Ciência, keyi: nokikeyi matemática, birokeyi biologia, bibekeyi psicologia, debakeyi física. História, kezi: prodakezi fábula, luzokezi epopeia, kohakezi reportagem. Papel, kopi: nokikopi ficha, kohakopi folheto. Escola, dako: dakobi estudante, dakosa faculdade, izidako ensino médio.
 - Metabolismo vai do excesso à falta: besunesura obesidade, prere diabetes, prero desnutrição, beyabeha anemia.
 - besusa fica com casca e couro; a pele da pessoa é buye.
 

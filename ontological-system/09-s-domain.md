@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
 | **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakubu* extra (in a film), *sekikuho* sign, symbol, *sekivu* to scribble, scribble, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
+**Longer words:** *sakubu* extra (in a film), *sekikuho* sign, symbol, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
 
 ## S-B: Physics
 

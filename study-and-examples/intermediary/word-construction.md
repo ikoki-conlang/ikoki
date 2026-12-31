@@ -22,7 +22,7 @@ Two bricks also make a word: *direvavo*, tree + tool, is the ax. See the [compou
 
 1. *bise* is foot. What could *bisehi* be?
 2. *gime* is game. What could *gimehi* be?
-3. *kosi* is meaning. What could *kosivi* be?
+3. *kamu* is meaning. What could *kamuvi* be?
 4. *gori* is music. What could *gorihi* be?
 5. *pilo* is water. What could *pilovi* be?
 6. *efli* is to protect. What could *eflivi* be?
@@ -37,7 +37,7 @@ Two bricks also make a word: *direvavo*, tree + tool, is the ax. See the [compou
 
 1. *bisehi*, foot and sound or information: sound of footsteps
 2. *gimehi*, game and sound or information: chess
-3. *kosivi*, meaning and action: to mean
+3. *kamuvi*, meaning and action: to mean
 4. *gorihi*, music and sound or information: sheet music
 5. *pilovi*, water and action: to ripple
 6. *eflivi*, to protect and action: protection

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -205,7 +205,7 @@ Life and place.
 | **O** | *proda* animal | *prode* tuna | *prodi* reptile | *prodo* turtle | *produ* lizard |
 | **U** | *pruda* shark | *prude* fish |  | *prudo* salmon | *prudu* sardine |
 
-**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *predubi* cowboy, drover, *predubute* bull, *preduki* bovine, *predunuso* cattle, *predupetu* manure, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prodavimo* livestock farming, *prudebape* fin, *prudedi* aquarium, *prudesi* fishhook, *prudevi* to fish, *prudevimo* fishing.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *predubi* cowboy, drover, *predubute* bull, *preduki* bovine, *predunuso* cattle, *predupetu* manure, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodakezi* fable, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prodavimo* livestock farming, *prudebape* fin, *prudedi* aquarium, *prudesi* fishhook, *prudevi* to fish, *prudevimo* fishing.
 
 ## R-L: Plants
 

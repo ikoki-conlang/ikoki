@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.064a_
+_Versión 0.065a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -205,7 +205,7 @@ Vida y lugar.
 | **O** | *proda* animal, bicho | *prode* atún | *prodi* reptil | *prodo* tortuga | *produ* lagarto |
 | **U** | *pruda* tiburón | *prude* pez, pescado |  | *prudo* salmón | *prudu* sardina |
 
-**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *predubi* vaquero, tropero, *predubute* toro, *preduki* bovino, res, *predunuso* ganado, *predupetu* estiércol, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prodavimo* ganadería, *prudebape* aleta, *prudedi* acuario, *prudesi* anzuelo, *prudevi* pescar, *prudevimo* pesca.
+**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *predubi* vaquero, tropero, *predubute* toro, *preduki* bovino, res, *predunuso* ganado, *predupetu* estiércol, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodakezi* fábula, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prodavimo* ganadería, *prudebape* aleta, *prudedi* acuario, *prudesi* anzuelo, *prudevi* pescar, *prudevimo* pesca.
 
 ## R-L: Plantas
 

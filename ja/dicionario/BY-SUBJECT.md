@@ -1707,21 +1707,21 @@
 | 単語 | 日本語 |
 |---|---|
 | tasa | 周期、サイクル |
-| tase | 一日の行程、旅程 |
+| vimotine | 一日の行程、旅程 |
 | tasi | 期間 |
-| taso | 期限 |
-| tesa | カレンダー |
+| tapu | 期限 |
+| tunekahe | カレンダー |
 | tese | 手帳、予定表 |
-| tesi | 時間割、時刻 |
+| tonakera | 時間割、時刻 |
 | teso | 順番、番 |
 | tisa | 初演、初登場 |
-| tise | 始まり、開会 |
+| asuti | 始まり、開会 |
 | tisi | 続く長さ |
-| tiso | 閉会、締め |
-| tosi | 速さ |
-| tosu | 遅れ |
+| usati | 閉会、締め |
+| tupa | 速さ |
+| otatine | 遅れ |
 | tisavi | 初公開する |
-| tisevi | 開業する、除幕する |
+| asutivi | 開業する、除幕する |
 
 ## 機器
 
@@ -1910,39 +1910,39 @@
 | kasi | 文書、書類 |
 | kiso | 手紙 |
 | kasu | 領収書 |
-| kesa | 分析 |
+| kuya | 分析 |
 | kese | 討論 |
-| kesi | 研究、勉強 |
+| kahevimo | 研究、勉強 |
 | keso | コメント |
-| kesu | メモ |
+| kopisu | メモ |
 | kisa | 住所 |
-| kise | 日付 |
+| otenoki | 日付 |
 | kisi | 身元、アイデンティティ |
 | kofo | 署名 |
 | kisu | イニシャル |
-| kosa | 翻訳 |
+| kuma | 翻訳 |
 | kose | 説明 |
-| kosi | 意味 |
+| kamu | 意味 |
 | koso | 要約 |
-| kosu | ヒント、コツ |
-| kesusi | ノート（帳面） |
+| kimesu | ヒント、コツ |
+| kopikahe | ノート（帳面） |
 | kusa | カタログ、目録 |
 | kefe | 表 |
 | kusi | 記録、登録 |
-| kuso | カード（記録用） |
+| nokikopi | カード（記録用） |
 | kusu | ラベル |
 | kesevi | 討論する、話し合う |
 | kusivi | 登録する、記録する |
-| kosavi | 翻訳する |
+| kumavi | 翻訳する |
 | kesovi | コメントする |
 | kofovi | 署名する |
 | kisivi | 特定する、身元を確かめる |
 | kosevi | 解釈する |
 | kisodi | 郵便局、郵便 |
-| kesavi | 分析する |
+| kuyavi | 分析する |
 | kisobi | 郵便配達員 |
-| kesabi | アナリスト、分析する人 |
-| kosabi | 翻訳者、通訳 |
+| kuyabi | アナリスト、分析する人 |
+| kumabi | 翻訳者、通訳 |
 | kisosi | 切手 |
 | kisovuso | 封筒 |
 | birokopi | 出生証明書 |
@@ -2140,7 +2140,7 @@
 | afimu bibezare | 良識、常識 |
 | ope hike | 話題を変える |
 | ise vibe | 服を脱ぐ |
-| afimu tino | こんにちは（午後） |
+| afimu tuma | こんにちは（午後） |
 | afitu beya | 若い力（若い血） |
 | moba ira | チェックメイト、詰み |
 | moba nimi | キャスリング |
@@ -2156,7 +2156,7 @@
 | da ke | このこと、それ |
 | do ke | あのこと、あれ |
 | ni efa | いろいろな、さまざまな |
-| pa toni | 現在の、今の |
+| pa timu | 現在の、今の |
 | pa deba | 世界的な、国際的な |
 | pa bitonuso | 社会の、社会的な |
 | pa bito | 人間の |
@@ -2302,8 +2302,8 @@
 | ita gime | 終盤（チェス） |
 | ohilo pa tra Sisilia | シシリアン・ディフェンス（チェス） |
 | ohilo pa tra Franisa | フレンチ・ディフェンス（チェス） |
-| tise pa tra Italia | イタリア定跡 |
-| tise pa tra Esipana | スペイン定跡（ルイ・ロペス） |
+| asuti pa tra Italia | イタリア定跡 |
+| asuti pa tra Esipana | スペイン定跡（ルイ・ロペス） |
 | boti gelo | クイーンズ・ギャンビット |
 | moba gelo | キングズ・ギャンビット |
 | anisu veme | グランドマスター |
@@ -2371,7 +2371,7 @@
 | ve dure | 晴れた、日当たりのよい |
 | dabe bola | 国籍 |
 | ve tahu | ランダムな、無作為の |
-| pe take | 思いがけない、予想外の |
+| pe texamesi | 思いがけない、予想外の |
 | ve sepa | 有毒な、毒のある |
 | ve heka | 議論を呼ぶ |
 | ve eribo | 苦痛な |
@@ -2448,25 +2448,25 @@
 | 単語 | 日本語 |
 |---|---|
 | kada | 哲学 |
-| kade | 数学 |
+| nokikeyi | 数学 |
 | kadi | 教科 |
-| kado | 物理学 |
+| debakeyi | 物理学 |
 | kadu | 化学 |
-| keda | 心理学 |
+| bibekeyi | 心理学 |
 | kede | 医学 |
-| kedi | 生物学 |
+| birokeyi | 生物学 |
 | kedo | 地理 |
-| kedu | 地質学 |
+| pudokeyi | 地質学 |
 | kida | 博士課程、博士号 |
-| kide | 修士課程 |
+| ekikeyi | 修士課程 |
 | kidi | 大学の学部課程 |
-| kido | 高校の課程 |
+| izidako | 高校の課程 |
 | kidu | 小・中学校の課程 |
-| koda | 博士 |
+| keyivoma | 博士 |
 | kode | 専門家 |
-| kodi | 学生、生徒 |
+| dakobi | 学生、生徒 |
 | kodo | 初心者 |
-| kodu | 素人 |
+| keyubi | 素人 |
 | kadavi | 哲学する |
 | kunokeyi | ロボット工学 |
 | tenikeyi | 考古学 |
@@ -7446,30 +7446,30 @@
 |---|---|
 | kagasi | レコードプレーヤー |
 | kaga | コレクション、全集 |
-| kage | 版 |
+| koyo | 版 |
 | kagi | 出版物 |
-| kago | ちらし |
+| kohakopi | ちらし |
 | kagu | 下書き |
-| kega | 著者 |
+| kahebelu | 著者 |
 | kege | 編集者 |
-| kegi | ジャーナリスト |
+| kohabi | ジャーナリスト |
 | kego | 校正者 |
-| kegu | 読者 |
+| okibi | 読者 |
 | kiga | 報告書 |
-| kige | 記事、ルポ |
+| kohakezi | 記事、ルポ |
 | kigi | 語り、話 |
-| kigo | レビュー、批評 |
+| kahekuho | レビュー、批評 |
 | kigu | 見出し |
-| koga | 叙事詩 |
+| luzokezi | 叙事詩 |
 | koge | 中編小説、連続ドラマ |
-| kogi | 文学 |
+| kuhogori | 文学 |
 | kogo | 短編小説 |
-| kogu | 寓話 |
+| prodakezi | 寓話 |
 | kagivi | 出版する、公開する |
 | kuga | 脚本 |
 | kugi | 筋書き |
 | kugu | あらすじ |
-| kagevi | 編集する |
+| koyovi | 編集する |
 | kigivi | 語る、記述する |
 | kigibi | 語り手、ナレーター |
 | kahibi | 詩人 |
@@ -7783,13 +7783,13 @@
 |---|---|
 | dako | 学校 |
 | daka | 大学 |
-| dake | 単科大学 |
-| teki | 講座、コース |
-| teku | 授業 |
+| dakosa | 単科大学 |
+| dakodave | 講座、コース |
+| daki | 授業 |
 | dika | キャンパス |
-| dike | 講堂 |
+| hukodame | 講堂 |
 | diki | 研究室、実験室 |
-| diko | スタジオ |
+| sikedumo | スタジオ |
 | diku | ブース |
 | dakaba | 学長 |
 | dakahi | 大学入試 |
@@ -7802,11 +7802,11 @@
 | dakobu | 後輩 |
 | legevi | 卒業する |
 | kuda | 満点 |
-| kude | 合格点、合格 |
+| duka | 合格点、合格 |
 | kudi | 成績 |
-| kudo | 補習、再試験 |
+| dakobera | 補習、再試験 |
 | kudu | 落第 |
-| kudevi | 進級させる、合格させる |
+| dukavi | 進級させる、合格させる |
 | kuduvi | 落第させる |
 
 ## 科学
@@ -7817,7 +7817,7 @@
 | kiyo | 研究（科学の） |
 | kiyu | 科学者 |
 | kiya | 科学的発見 |
-| kiye | 実験 |
+| kiyosi | 実験 |
 | viyi | 顕微鏡 |
 
 ## 得点
@@ -8484,7 +8484,7 @@
 | ve nule | 欲張りな |
 | ve miva | いばった |
 | hukoplilgibi | 気難しい人 |
-| ve tesi | 時間を守る |
+| ve tonakera | 時間を守る |
 | ve lezisu | 迷信深い |
 | ve lumovi | 甘やかされた |
 | babobi | 偽善者 |
@@ -8625,28 +8625,28 @@
 | 単語 | 日本語 |
 |---|---|
 | tana | 永遠 |
-| tane | 千年紀 |
+| tonora | 千年紀 |
 | tani | 時代 |
 | tono | 世紀 |
 | tonu | 年 |
-| tena | 学期（半年） |
+| tunenuso | 学期（半年） |
 | tune | 月（ひと月） |
 | teno | 二週間 |
 | tano | 週 |
 | ote | 日、昼 |
 | tuza | 朝 |
 | tine | 時（とき）、時間 |
-| tino | 午後 |
+| tuma | 午後 |
 | eto | 夜 |
 | tina | 遠い未来 |
 | texa | 未来 |
-| toni | 現在 |
+| timu | 現在 |
 | teni | 過去 |
 | tanu | 大昔、古代 |
 | tona | 時間（一時間） |
 | tonaru | 分（ふん） |
 | tuni | 瞬間（ひととき） |
-| tuno | 一瞬 |
+| tuniru | 一瞬 |
 | tunu | 秒 |
 | tate | 時計 |
 | tata | 塔の時計 |
@@ -8660,12 +8660,12 @@
 | 単語 | 日本語 |
 |---|---|
 | tifa | 将来 |
-| tife | 後ほど |
+| texaru | 後ほど |
 | tifi | 現在は |
-| tifo | 最近 |
+| teniru | 最近 |
 | tifu | 昔、かつて |
 | taka | 予報、予測 |
-| take | 期待 |
+| texamesi | 期待 |
 | takavu | 言い当てる、推測で当てる |
 
 ## 道具
@@ -9043,10 +9043,10 @@
 | 単語 | 日本語 |
 |---|---|
 | pote | さび |
-| pota | 化石 |
-| poti | 残りかす、廃棄物 |
+| tenibayo | 化石 |
+| petusi | 残りかす、廃棄物 |
 | poto | 灰 |
-| potu | すす |
+| pogipano | すす |
 
 ## 車輪と変速
 
@@ -9228,7 +9228,7 @@
 | 単語 | 日本語 |
 |---|---|
 | kaha | 小説 |
-| kaho | 章 |
+| kezidumo | 章 |
 | kahi | 詩 |
 | kahu | 詩の一行 |
 | kehe | 新聞 |
@@ -9236,7 +9236,7 @@
 | keho | 雑誌 |
 | koha | ニュース |
 | kahe | 本 |
-| keha | 情報 |
+| kohasi | 情報 |
 | kihe | 言語、ことば |
 | kuhonuso | 文、フレーズ |
 | kisosu | 伝言、メッセージ |
@@ -9244,7 +9244,7 @@
 | kuha | アルファベット |
 | kehu | 文字 |
 | sekikuho | 記号 |
-| kuhe | 題名、タイトル |
+| kahekohi | 題名、タイトル |
 | kuho | 単語 |
 | kuke | ペン |
 | ikohi | 文章、テキスト |
@@ -9264,7 +9264,7 @@
 | ikohu | リスト、一覧 |
 | ikehi | 試験、テスト（学校の） |
 | aprihi | 列、順序、順番 |
-| kosivi | 意味する |
+| kamuvi | 意味する |
 | kahevi | 勉強する、研究する |
 | kisovi | 送る |
 | kezivi | 物語る |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,14 +40,31 @@ _Version 0.064a_
 | *aitu* | to prepare | *utia* | to improvise |
 | *aiti* | to confirm | *itia* | to cancel |
 
+## T-M: Now and the afternoon
+
+Time and feeling: the hour being lived.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  |  |  | *timu* present (time) |
+| **U** | *tuma* afternoon |  |  |  |  |
+
+## T-P: Deadline and speed
+
+Time and matter: time measured in what is done.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  |  |  | *tapu* deadline, term |
+| **U** | *tupa* speed |  |  |  |  |
+
 ## T-K: Forecast and study
 
 Time and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taka* forecast | *take* expectation |  |  |  |
-| **E** |  |  | *teki* course |  | *teku* class |
+| **A** | *taka* forecast, prediction |  |  |  |  |
 
 **Longer words:** *takavu* to guess.
 
@@ -99,12 +116,12 @@ Time and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tasa* cycle | *tase* journey | *tasi* period | *taso* deadline |  |
-| **E** | *tesa* calendar | *tese* agenda | *tesi* schedule | *teso* shift |  |
-| **I** | *tisa* premiere | *tise* opening | *tisi* duration | *tiso* closing |  |
-| **O** |  |  | *tosi* speed | *toso* to take long | *tosu* delay |
+| **A** | *tasa* cycle |  | *tasi* period |  |  |
+| **E** |  | *tese* agenda, planner |  | *teso* shift, turn |  |
+| **I** | *tisa* premiere, debut |  | *tisi* duration |  |  |
+| **O** |  |  |  | *toso* to take long |  |
 
-**Longer words:** *tisavi* to premiere, *tisevi* to inaugurate.
+**Longer words:** *tisavi* to premiere.
 
 ## T-F: When
 
@@ -112,7 +129,7 @@ Time and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *tifa* in the future | *tife* later | *tifi* currently | *tifo* recently | *tifu* formerly |
+| **I** | *tifa* in the future |  | *tifi* currently |  | *tifu* formerly, in the old days |
 
 ## T-H: How things happen
 
@@ -130,13 +147,13 @@ Time and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tana* eternity | *tane* millennium | *tani* era, epoch | *tano* week | *tanu* distant past, antiquity |
-| **E** | *tena* semester |  | *teni* past | *teno* fortnight |  |
-| **I** | *tina* distant future | *tine* time |  | *tino* afternoon |  |
-| **O** | *tona* hour |  | *toni* present (time) | *tono* century | *tonu* year |
-| **U** |  | *tune* month | *tuni* moment | *tuno* instant | *tunu* second |
+| **A** | *tana* eternity |  | *tani* era, epoch | *tano* week | *tanu* distant past, antiquity |
+| **E** |  |  | *teni* past | *teno* fortnight |  |
+| **I** | *tina* distant future | *tine* time |  |  |  |
+| **O** | *tona* hour |  |  | *tono* century | *tonu* year |
+| **U** |  | *tune* month | *tuni* moment |  | *tunu* second |
 
-**Longer words:** *tanosodi* weekend, *tenikeyi* archaeology, *tenira* dinosaur, *tinevade* time travel, *tonaru* minute, *tonugemi* New Year, *tunename* monthly fee, tuition.
+**Longer words:** *tanosodi* weekend, *tenibayo* fossil, *tenikeyi* archaeology, *tenira* dinosaur, *teniru* recently, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
 
 ## T-D: Climate and seasons
 
@@ -172,6 +189,8 @@ Time and side.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **E** | *texa* future |  |  |  |  |
+
+**Longer words:** *texamesi* expectation, *texaru* afterward, later.
 
 ## T-Z: Luck and permanence
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -234,7 +234,7 @@ Links and height.
 | **O** |  | *loze* magic, witchcraft | *lozi* witch | *lozo* amulet | *lozu* ancestor (revered) |
 | **U** |  |  | *luzi* mourning | *luzo* god, goddess | *luzu* ghost |
 
-**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezagube* yoga, *lezavi* to summon, *lezisu* superstition, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzohi* mythology.
+**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezagube* yoga, *lezavi* to summon, *lezisu* superstition, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzohi* mythology, *luzokezi* epic.
 
 ## L-F: What holds things
 

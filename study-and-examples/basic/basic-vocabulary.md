@@ -88,7 +88,7 @@ Start here. Learn a group a day, and say each word aloud.
 |---|---|
 | *ote* | day |
 | *tuza* | morning |
-| *tino* | afternoon |
+| *tuma* | afternoon |
 | *eto* | night, evening |
 | *tizi* | today |
 | *atizu* | tomorrow |

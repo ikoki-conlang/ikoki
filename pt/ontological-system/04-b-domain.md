@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Pessoa e pessoa.
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* filha |  |  |  |  |
 
-**Palavras maiores:** *babobi* hipócrita, *bebira* anta, *bebivi* farejar, *bibebedu* dente do siso, siso, *bibebeha* distúrbio, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibenesu* estresse, *bibetoli* trauma, *bibezare* razão.
+**Palavras maiores:** *babobi* hipócrita, *bebira* anta, *bebivi* farejar, *bibebedu* dente do siso, siso, *bibebeha* distúrbio, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibekeyi* psicologia, *bibenesu* estresse, *bibetoli* trauma, *bibezare* razão.
 
 
 ## B-M: Valores
@@ -142,7 +142,7 @@ Pessoa e vida.
 | **O** |  | *bore* infecção |  |  | *boru* febre |
 | **U** | *bura* ferida | *bure* remédio | *buri* sintoma |  | *buru* cirurgia |
 
-**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *berikopi* atestado médico, *berivimo* atendimento médico, *birabi* parteira, parteiro, *birodumo* terapia intensiva, UTI, *birokopi* certidão de nascimento, *birovi* viver, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
+**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *berikopi* atestado médico, *berivimo* atendimento médico, *birabi* parteira, parteiro, *birodumo* terapia intensiva, UTI, *birokeyi* biologia, *birokopi* certidão de nascimento, *birovi* viver, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
 
 ## B-S: O corpo por fora
 

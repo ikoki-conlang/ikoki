@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -72,10 +72,11 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daka* 大学 | *dake* 単科大学 |  | *dako* 学校 | *daku* 保育園 |
-| **I** | *dika* キャンパス | *dike* 講堂 | *diki* 研究室、実験室 | *diko* スタジオ | *diku* ブース |
+| **A** | *daka* 大学 |  | *daki* 授業 | *dako* 学校 | *daku* 保育園 |
+| **I** | *dika* キャンパス |  | *diki* 研究室、実験室 |  | *diku* ブース |
+| **U** | *duka* 合格点、合格 |  |  |  |  |
 
-**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobu* 後輩、*dakohi* 入学手続き、登録、*dakoplasi* 入学手続きをする、登録する、*dakova* 学校中退。
+**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobera* 補習、再試験、*dakobi* 学生、生徒、*dakobu* 後輩、*dakodave* 講座、コース、*dakohi* 入学手続き、登録、*dakoplasi* 入学手続きをする、登録する、*dakosa* 単科大学、*dakova* 学校中退、*dukavi* 進級させる、合格させる。
 
 ## D-B：街と領土
 
@@ -89,7 +90,7 @@ _バージョン0.064a_
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehuko* 大使、*dabehukodi* 大使館、*dabekahe* パスポート、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehuko* 大使、*dabehukodi* 大使館、*dabekahe* パスポート、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debakeyi* 物理学、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 

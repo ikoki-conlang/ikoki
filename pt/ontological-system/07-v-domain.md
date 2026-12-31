@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -102,7 +102,7 @@ Fazer e sentimento.
 | **O** | *voma* chefe | *vome* gestão |  | *vomo* turma | *vomu* grupo de aventura |
 | **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício |  | *vumu* aprendizado |
 
-**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimonuso* comissão, *vimoplikebi* aprendiz, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
+**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimonuso* comissão, *vimoplikebi* aprendiz, *vimotine* jornada, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
 
 ## V-G: Militar
 

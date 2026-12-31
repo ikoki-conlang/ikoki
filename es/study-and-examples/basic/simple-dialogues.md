@@ -61,6 +61,6 @@ Lee las dos partes en voz alta, después cambia los nombres, el lugar y la hora.
 | Bem boli gi iki? | ¿Cómo está tu hijo? |
 | Afemu! Bi ti pri ike gori. | ¡Muy bien! Está aprendiendo música. |
 | Ba gle gori. | Me gusta la música. |
-| Uku ma ade atizu, pi tino? | ¿Puedes venir mañana, por la tarde? |
+| Uku ma ade atizu, pi tuma? | ¿Puedes venir mañana, por la tarde? |
 | Ha, igli. Su atizu! | Sí, gracias. ¡Hasta mañana! |
 | Su atizu. Opizo pu be! | Hasta mañana. ¡Paz para ti! |

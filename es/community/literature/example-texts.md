@@ -9,7 +9,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Da kihe gi uxisa. | Esta lengua es corta. |
-| Na uno kuho gi usina, la kre kosi. | Cada palabra es pequeña y tiene un significado. |
+| Na uno kuho gi usina, la kre kamu. | Cada palabra es pequeña y tiene un significado. |
 | Le, aipe ese ipo kuho. | Entonces, respeta la pausa entre las palabras. |
 | Eko pe igo. | Habla sin prisa. |
 | Bi gi urima. Bi iri urima. | Él está triste. Él es triste. |
@@ -47,7 +47,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Diso gi usina. | La casa es pequeña. |
 | Priso gi aditu. | El café está caliente. |
 | Pilo gi utida. | El agua está fría. |
-| Afimu tino! | ¡Buenas tardes! |
+| Afimu tuma! | ¡Buenas tardes! |
 | Igli! | ¡Gracias! |
 | Ha, ba ake. | Sí, yo sé. |
 | Hu mi. | No quiero. |
@@ -447,7 +447,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Xiva gi umifa, alu telu to izu. | El tráfico está mal porque llovió. |
 | To iga vido ape dopu. | Paré el auto cerca del mercado. |
 | Ope xo uta dovu. | Gira a la izquierda después del puente. |
-| Ba evu pi tuza, pi tino la pi eto. | Trabajo por la mañana, por la tarde y por la noche. |
+| Ba evu pi tuza, pi tuma la pi eto. | Trabajo por la mañana, por la tarde y por la noche. |
 | Li be kre uno oxiko, ba ma evi. | Si tienes un problema, puedo ayudar. |
 | Li gi utida, usa dato. | Si hace frío, cierra la ventana. |
 | Alimu gi fe anisu efe umila. | La valentía es más grande que el miedo. |
@@ -528,7 +528,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Kare ite gi upifa. | Las causas todavía son desconocidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | El presidente viajó a China, donde va a firmar un acuerdo. |
 | Neve pa lavu to izu ve une tihi ogo. | La tasa de desempleo cayó por tercera vez seguida. |
-| Mibevoma to tisevi diye. | El hospital fue inaugurado por el gobernador. |
+| Mibevoma to asutivi diye. | El hospital fue inaugurado por el gobernador. |
 | Ekibi to agi mili, pu ifo nama. | Los profesores empezaron una huelga, por mejores salarios. |
 | So ini bito to aivi pi muli. | Más de mil personas participaron en la protesta. |
 | Nim to homavi hixi, lo bi oha hoxi. | El sospechoso fue arrestado, pero niega el crimen. |
@@ -556,7 +556,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Emu ita da kiga su atizu. | Necesito terminar este informe para mañana. |
-| Nim to ota hadi pu tano una si tona une pi tino. | La reunión fue aplazada para el jueves a las tres de la tarde. |
+| Nim to ota hadi pu tano una si tona une pi tuma. | La reunión fue aplazada para el jueves a las tres de la tarde. |
 | Voma to emo vi na adi fe ito. | El jefe pidió que todos llegaran más temprano. |
 | Oko bito evu pi da vemi? | ¿Cuántas personas trabajan en esta empresa? |
 | Ba evu uvu alu hu gle kre voma. | Trabajo por cuenta propia porque no me gusta tener jefe. |
@@ -798,7 +798,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Kiyu kre uno uziha. | El científico tiene una duda. |
 | Bi adru kiru. | Él crea una hipótesis. |
-| Bi avu kiye, la isivi nas. | Él hace un experimento, y mide todo. |
+| Bi avu kiyosi, la isivi nas. | Él hace un experimento, y mide todo. |
 | Li hori gi efa, bi go kiru, hu hori. | Si el resultado es otro, él cambia la hipótesis, no el resultado. |
 | Kira hu gi hiru: di kre hire. | Una teoría no es una corazonada: tiene evidencia. |
 | Uni la uni gi una, pi tri zido. | Dos y dos son cuatro, en cualquier planeta. |
@@ -809,7 +809,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Nema adi ape nela. | El precio llega cerca de la resistencia de precio. |
 | Di nolavi, po ze nuni. | Rompe, con volumen negociado alto. |
-| Ba ogi tiso pa nili. | Espero el cierre de la vela. |
+| Ba ogi usati pa nili. | Espero el cierre de la vela. |
 | Niyi aru pi nuti duno ono. | La señal de entrada surge en el gráfico de quince. |
 | Ba ikri nena. | Compro un lote. |
 | Ba aisu nitu zos nelu. | Pongo el stop loss debajo del soporte de precio. |
@@ -1016,9 +1016,9 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Kodi to akivi hosa. | El estudiante memorizó los verbos. |
+| Dakobi to akivi hosa. | El estudiante memorizó los verbos. |
 | Ekibi to iko kuhonuso pi kiha. | La profesora escribió una frase en la pizarra. |
-| Bi to ukri kuda pi kade. | Él sacó la nota máxima en matemática. |
+| Bi to ukri kuda pi nokikeyi. | Él sacó la nota máxima en matemática. |
 
 ## La final
 
@@ -1092,7 +1092,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Bem boli gi iki? | ¿Cómo está tu hijo? |
 | Afemu! Bi ti pri ike gori. | ¡Muy bien! Está aprendiendo música. |
 | Ba gle gori. | Me gusta la música. |
-| Uku ma ade atizu, pi tino? | ¿Puedes venir mañana, por la tarde? |
+| Uku ma ade atizu, pi tuma? | ¿Puedes venir mañana, por la tarde? |
 | Ha, igli. Su atizu! | Sí, gracias. ¡Hasta mañana! |
 | Su atizu. Opizo pu be! | Hasta mañana. ¡Paz para ti! |
 
@@ -1173,7 +1173,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Uku da kihe gi uvima? | ¿Esta lengua es difícil? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | No. Existe una regla: A es el mayor, y U es el menor. |
-| Tona, tonaru, tuni, tuno, tunu. | Hora, minuto, momento, instante, segundo. |
+| Tona, tonaru, tuni, tuniru, tunu. | Hora, minuto, momento, instante, segundo. |
 | Afimu bre! La ufa pa kuho? | ¡Bonito de oír! ¿Y el opuesto de una palabra? |
 | Oki di pa ita su ati. Asu ga usa. | Léela del fin hasta el comienzo. Abrir se vuelve cerrar. |
 | Te ike aprihi, pi na ote. | Voy a aprender una fila, todos los días. |

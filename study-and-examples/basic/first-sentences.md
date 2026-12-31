@@ -38,7 +38,7 @@ Cover the English column and read. Every sentence uses common words.
 | Diso gi usina. | The house is small. |
 | Priso gi aditu. | The coffee is hot. |
 | Pilo gi utida. | The water is cold. |
-| Afimu tino! | Good afternoon! |
+| Afimu tuma! | Good afternoon! |
 | Igli! | Thank you! |
 | Ha, ba ake. | Yes, I know. |
 | Hu mi. | I don't want to. |
@@ -438,7 +438,7 @@ Cover the English column and read. Every sentence uses common words.
 | Xiva gi umifa, alu telu to izu. | The traffic is bad because it rained. |
 | To iga vido ape dopu. | I stopped the car near the market. |
 | Ope xo uta dovu. | Turn left after the bridge. |
-| Ba evu pi tuza, pi tino la pi eto. | I work in the morning, in the afternoon and at night. |
+| Ba evu pi tuza, pi tuma la pi eto. | I work in the morning, in the afternoon and at night. |
 | Li be kre uno oxiko, ba ma evi. | If you have a problem, I can help. |
 | Li gi utida, usa dato. | If it is cold, close the window. |
 | Alimu gi anisu efe umila. | Courage is greater than fear. |

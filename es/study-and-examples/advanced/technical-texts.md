@@ -132,7 +132,7 @@
 |---|---|
 | Kiyu kre uno uziha. | El científico tiene una duda. |
 | Bi adru kiru. | Él crea una hipótesis. |
-| Bi avu kiye, la isivi nas. | Él hace un experimento, y mide todo. |
+| Bi avu kiyosi, la isivi nas. | Él hace un experimento, y mide todo. |
 | Li hori gi efa, bi go kiru, hu hori. | Si el resultado es otro, él cambia la hipótesis, no el resultado. |
 | Kira hu gi hiru: di kre hire. | Una teoría no es una corazonada: tiene evidencia. |
 | Uni la uni gi una, pi tri zido. | Dos y dos son cuatro, en cualquier planeta. |
@@ -143,7 +143,7 @@
 |---|---|
 | Nema adi ape nela. | El precio llega cerca de la resistencia de precio. |
 | Di nolavi, po ze nuni. | Rompe, con volumen negociado alto. |
-| Ba ogi tiso pa nili. | Espero el cierre de la vela. |
+| Ba ogi usati pa nili. | Espero el cierre de la vela. |
 | Niyi aru pi nuti duno ono. | La señal de entrada surge en el gráfico de quince. |
 | Ba ikri nena. | Compro un lote. |
 | Ba aisu nitu zos nelu. | Pongo el stop loss debajo del soporte de precio. |

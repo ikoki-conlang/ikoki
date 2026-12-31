@@ -22,7 +22,7 @@ Dois tijolos também formam uma palavra: *direvavo*, árvore + ferramenta, é o 
 
 1. *bise* é pé. O que pode ser *bisehi*?
 2. *gime* é jogo. O que pode ser *gimehi*?
-3. *kosi* é significado. O que pode ser *kosivi*?
+3. *kamu* é significado. O que pode ser *kamuvi*?
 4. *gori* é música. O que pode ser *gorihi*?
 5. *pilo* é água. O que pode ser *pilovi*?
 6. *efli* é proteger. O que pode ser *eflivi*?
@@ -37,7 +37,7 @@ Dois tijolos também formam uma palavra: *direvavo*, árvore + ferramenta, é o 
 
 1. *bisehi*, pé e som ou informação: som de passos
 2. *gimehi*, jogo e som ou informação: xadrez
-3. *kosivi*, sentido e ação: significar
+3. *kamuvi*, sentido e ação: significar
 4. *gorihi*, música e som ou informação: partitura
 5. *pilovi*, água e ação: ondular
 6. *eflivi*, proteger e ação: proteção

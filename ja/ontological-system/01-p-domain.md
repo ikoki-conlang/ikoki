@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -95,9 +95,9 @@ _バージョン0.064a_
 |---|---|---|---|---|---|
 | **E** |  |  |  |  | *petu* ごみ |
 | **I** |  |  | *piti* 交渉 |  |  |
-| **O** | *pota* 化石 | *pote* さび | *poti* 残りかす、廃棄物 | *poto* 灰 | *potu* すす |
+| **O** |  | *pote* さび |  | *poto* 灰 |  |
 
-**もっと長い単語：** *potevi* さびる。
+**もっと長い単語：** *petusi* 残りかす、廃棄物、*potevi* さびる。
 
 
 ## P-B：木と繊維
@@ -132,7 +132,7 @@ _バージョン0.064a_
 | **O** |  |  | *pogi* 火 |  |  |
 | **U** | *puga* たき火 | *puge* 炎 |  | *pugo* 炭火、燃えさし | *pugu* 火花 |
 
-**もっと長い単語：** *pogidori* ルッコラ、*pogihi* 花火、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
+**もっと長い単語：** *pogidori* ルッコラ、*pogihi* 花火、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -199,7 +199,7 @@ _バージョン0.064a_
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
+**もっと長い単語：** *pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.064a_
+_Versión 0.065a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Persona y persona.
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* hija |  |  |  |  |
 
-**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibenesu* estrés, *bibetoli* trauma, *bibezare* razón.
+**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibekeyi* psicología, *bibenesu* estrés, *bibetoli* trauma, *bibezare* razón.
 
 
 ## B-M: Valores
@@ -142,7 +142,7 @@ Persona y vida.
 | **O** |  | *bore* infección |  |  | *boru* fiebre |
 | **U** | *bura* herida | *bure* remedio, medicina | *buri* síntoma |  | *buru* cirugía |
 
-**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *berikopi* certificado médico, *berivimo* atención médica, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birokopi* partida de nacimiento, acta de nacimiento, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
+**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *berikopi* certificado médico, *berivimo* atención médica, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
 
 ## B-S: El cuerpo por fuera
 

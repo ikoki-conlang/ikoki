@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · [Español](../../es/docs/03-core-uva.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 ## 定義
 
@@ -18,7 +18,7 @@ _バージョン0.064a_
 
 | 測るもの | A | E | I | O | U |
 |---|---|---|---|---|---|
-| 長さ（時間） | *tona* 一時間 | *tonaru* 分 | *tuni* 瞬間 | *tuno* 一瞬 | *tunu* 秒 |
+| 長さ（時間） | *tona* 一時間 | *tonaru* 分 | *tuni* 瞬間 | *tuniru* 一瞬 | *tunu* 秒 |
 | 回数 | *kla* いつも | *kle* よく | *kli* ときどき | *klo* めったに～ない | *klu* 決して～ない |
 | 量 | *na* すべて | *ne* たくさん | *ni* いくつかの | *no* 少し | *nu* ひとつも～ない |
 | 確かさ | *ha* はい | *he* たぶんそう | *hi* もしかして | *ho* たぶん違う | *hu* いいえ |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -95,9 +95,9 @@ Matéria e tempo.
 |---|---|---|---|---|---|
 | **E** |  |  |  |  | *petu* lixo |
 | **I** |  |  | *piti* negociação |  |  |
-| **O** | *pota* fóssil | *pote* ferrugem | *poti* resíduo | *poto* cinza, o que sobra do fogo | *potu* fuligem |
+| **O** |  | *pote* ferrugem |  | *poto* cinza, o que sobra do fogo |  |
 
-**Palavras maiores:** *potevi* enferrujar.
+**Palavras maiores:** *petusi* resíduo, *potevi* enferrujar.
 
 
 ## P-B: Madeira e fibra
@@ -132,7 +132,7 @@ Matéria e ritmo.
 | **O** |  |  | *pogi* fogo |  |  |
 | **U** | *puga* fogueira | *puge* chama, labareda |  | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pogidori* rúcula, *pogihi* fogos de artifício, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
+**Palavras maiores:** *pogidori* rúcula, *pogihi* fogos de artifício, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -199,7 +199,7 @@ Matéria e lugar.
 | **O** |  |  |  |  | *podu* montanha |
 | **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedivavo* pá, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
+**Palavras maiores:** *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedivavo* pá, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudokeyi* geologia, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
 
 ## P-L: Água, óleo e gelo
 

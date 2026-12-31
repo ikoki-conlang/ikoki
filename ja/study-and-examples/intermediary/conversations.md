@@ -81,7 +81,7 @@
 |---|---|
 | Uku da kihe gi uvima? | この言語は難しいですか？ |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | いいえ。規則があります：Aがいちばん大きくて、Uがいちばん小さいです。 |
-| Tona, tonaru, tuni, tuno, tunu. | 時間、分、瞬間、一瞬、秒。 |
+| Tona, tonaru, tuni, tuniru, tunu. | 時間、分、瞬間、一瞬、秒。 |
 | Afimu bre! La ufa pa kuho? | いい響きですね！では、単語の反対は？ |
 | Oki di pa ita su ati. Asu ga usa. | 終わりから始めへ読みます。asu（開ける）は usa（閉める）になります。 |
 | Te ike aprihi, pi na ote. | 毎日、一列ずつ覚えます。 |
@@ -303,7 +303,7 @@
 | Ba gi okidibi. La be? | 司書です。あなたは？ |
 | Bam belu gi vebubi, la bam bulo gi evibi. | 父は靴職人で、兄はライフガードです。 |
 | To mi gi kubabi. | 私はコメディアンになりたかったです。 |
-| Uku be gi ve tesi? | あなたは時間を守りますか？ |
+| Uku be gi ve tonakera? | あなたは時間を守りますか？ |
 | Ha, lo bam voma gi hukoplilgibi. | はい、でも上司は気難しい人です。 |
 
 ## 荷造り

@@ -61,6 +61,6 @@ Leia as duas partes em voz alta, depois troque os nomes, o lugar e a hora.
 | Bem boli gi iki? | Como está o seu filho? |
 | Afemu! Bi ti pri ike gori. | Ótimo! Ele está aprendendo música. |
 | Ba gle gori. | Eu gosto de música. |
-| Uku ma ade atizu, pi tino? | Você pode vir amanhã, à tarde? |
+| Uku ma ade atizu, pi tuma? | Você pode vir amanhã, à tarde? |
 | Ha, igli. Su atizu! | Sim, obrigado. Até amanhã! |
 | Su atizu. Opizo pu be! | Até amanhã. Paz para você! |

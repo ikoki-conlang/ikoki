@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conhecimento e matéria.
 | **O** |  |  | *kopi* papel | *kopo* cartão |  |
 | **U** | *kupa* esquema |  | *kupi* gráfico |  |  |
 
-**Palavras maiores:** *kapuvi* requerer, *kopigido* dobradura de papel, origami, *kopiplufri* carimbar, *kopivaso* tesoura, *kopivi* embrulhar.
+**Palavras maiores:** *kapuvi* requerer, *kopigido* dobradura de papel, origami, *kopikahe* caderno, *kopiplufri* carimbar, *kopisu* anotação, *kopivaso* tesoura, *kopivi* embrulhar.
 
 ## K-T: Inteligência artificial
 
@@ -109,13 +109,13 @@ Conhecimento e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* iluminação |  | *kami* compreensão | *kamo* compreender, entender |  |
+| **A** | *kama* iluminação |  | *kami* compreensão | *kamo* compreender, entender | *kamu* significado |
 | **E** | *kema* intuição | *keme* lógica | *kemi* percepção | *kemo* perceber | *kemu* atenção |
 | **I** |  | *kime* ideia |  | *kimo* pensar | *kimu* pensamento |
 | **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
-| **U** |  | *kume* ilusão | *kumi* inconsciente |  |  |
+| **U** | *kuma* tradução | *kume* ilusão | *kumi* inconsciente |  |  |
 
-**Palavras maiores:** *kemuvi* observar, *kimedeba* ideologia, *kimeseki* diagrama, *kimuvi* refletir, *komivi* imaginar.
+**Palavras maiores:** *kamuvi* significar, *kemuvi* observar, *kimedeba* ideologia, *kimeseki* diagrama, *kimesu* dica, *kimuvi* refletir, *komivi* imaginar, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
 
 ## K-G: Publicações
 
@@ -123,13 +123,13 @@ Conhecimento e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaga* coleção | *kage* edição | *kagi* publicação | *kago* folheto | *kagu* rascunho |
-| **E** | *kega* autor | *kege* editor | *kegi* jornalista | *kego* revisor | *kegu* leitor |
-| **I** | *kiga* relatório | *kige* reportagem | *kigi* relato | *kigo* resenha | *kigu* manchete |
-| **O** | *koga* epopeia | *koge* novela | *kogi* literatura | *kogo* conto | *kogu* fábula |
+| **A** | *kaga* coleção |  | *kagi* publicação |  | *kagu* rascunho |
+| **E** |  | *kege* editor |  | *kego* revisor |  |
+| **I** | *kiga* relatório |  | *kigi* relato |  | *kigu* manchete |
+| **O** |  | *koge* novela |  | *kogo* conto |  |
 | **U** | *kuga* roteiro |  | *kugi* enredo |  | *kugu* sinopse |
 
-**Palavras maiores:** *kagasi* toca-discos, *kagevi* editar, *kagivi* publicar, *kigibi* narrador, narradora, *kigivi* relatar.
+**Palavras maiores:** *kagasi* toca-discos, *kagivi* publicar, *kigibi* narrador, narradora, *kigivi* relatar.
 
 ## K-V: Artes e cultura
 
@@ -165,12 +165,12 @@ Conhecimento e forma.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kasa* constituição |  | *kasi* documento |  | *kasu* recibo |
-| **E** | *kesa* análise | *kese* debate | *kesi* estudo | *keso* comentário | *kesu* anotação |
-| **I** | *kisa* endereço | *kise* data | *kisi* identidade | *kiso* carta | *kisu* rubrica |
-| **O** | *kosa* tradução | *kose* explicação | *kosi* significado | *koso* resumo | *kosu* dica |
-| **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
+| **E** |  | *kese* debate |  | *keso* comentário |  |
+| **I** | *kisa* endereço |  | *kisi* identidade | *kiso* carta | *kisu* rubrica |
+| **O** |  | *kose* explicação |  | *koso* resumo |  |
+| **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro |  | *kusu* etiqueta |
 
-**Palavras maiores:** *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisobi* carteiro, *kisodi* correio, *kisosi* selo de carta, selo, *kisosu* mensagem, *kisovi* enviar, *kisovuso* envelope, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusevulo* aliança de casamento, *kusivi* registrar.
+**Palavras maiores:** *kesevi* discutir, *kesovi* comentar, *kisivi* identificar, *kisobi* carteiro, *kisodi* correio, *kisosi* selo de carta, selo, *kisosu* mensagem, *kisovi* enviar, *kisovuso* envelope, *kosevi* interpretar, *kusevulo* aliança de casamento, *kusivi* registrar.
 
 ## K-F: Marcas e nomes
 
@@ -190,13 +190,13 @@ Conhecimento e fala.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaha* romance, o livro | *kahe* livro | *kahi* poema | *kaho* capítulo | *kahu* verso |
-| **E** | *keha* informação | *kehe* jornal |  | *keho* revista | *kehu* letra |
+| **A** | *kaha* romance, o livro | *kahe* livro | *kahi* poema |  | *kahu* verso |
+| **E** |  | *kehe* jornal |  | *keho* revista | *kehu* letra |
 | **I** | *kiha* quadro-negro, lousa | *kihe* língua, idioma | *kihi* giz | *kiho* lápis | *kihu* apontador |
 | **O** | *koha* notícia |  | *kohi* nome |  |  |
-| **U** | *kuha* alfabeto | *kuhe* título |  | *kuho* palavra |  |
+| **U** | *kuha* alfabeto |  |  | *kuho* palavra |  |
 
-**Palavras maiores:** *kahedepi* livraria, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohahike* entrevista coletiva, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
+**Palavras maiores:** *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohabi* jornalista, *kohahike* entrevista coletiva, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
 
 ## K-N: Computador e rede
 
@@ -218,13 +218,13 @@ Conhecimento e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kada* filosofia | *kade* matemática | *kadi* matéria escolar, disciplina escolar | *kado* física | *kadu* química |
-| **E** | *keda* psicologia | *kede* medicina | *kedi* biologia | *kedo* geografia | *kedu* geologia |
-| **I** | *kida* doutorado | *kide* mestrado | *kidi* graduação | *kido* ensino médio | *kidu* ensino fundamental |
-| **O** | *koda* doutor | *kode* especialista | *kodi* estudante | *kodo* iniciante | *kodu* leigo |
-| **U** | *kuda* nota máxima | *kude* aprovação na escola | *kudi* nota escolar | *kudo* recuperação na escola | *kudu* reprovação |
+| **A** | *kada* filosofia |  | *kadi* matéria escolar, disciplina escolar |  | *kadu* química |
+| **E** |  | *kede* medicina |  | *kedo* geografia |  |
+| **I** | *kida* doutorado |  | *kidi* graduação |  | *kidu* ensino fundamental |
+| **O** |  | *kode* especialista |  | *kodo* iniciante |  |
+| **U** | *kuda* nota máxima, nota dez |  | *kudi* nota escolar, nota da prova |  | *kudu* reprovação |
 
-**Palavras maiores:** *kadavi* filosofar, *kudevi* aprovar o aluno, *kuduvi* reprovar.
+**Palavras maiores:** *kadavi* filosofar, *kuduvi* reprovar.
 
 ## K-L: Mundo digital
 
@@ -262,9 +262,11 @@ Conhecimento e profundidade.
 |---|---|---|---|---|---|
 | **A** | *kaya* noção |  | *kayi* o saber | *kayo* fundamento | *kayu* princípio |
 | **E** | *keya* onisciência | *keye* erudição | *keyi* ciência |  | *keyu* ignorância |
-| **I** | *kiya* descoberta científica | *kiye* experimento |  | *kiyo* pesquisa | *kiyu* cientista |
+| **I** | *kiya* descoberta científica |  |  | *kiyo* pesquisa | *kiyu* cientista |
+| **O** |  |  |  | *koyo* edição |  |
+| **U** | *kuya* análise |  |  |  |  |
 
-**Palavras maiores:** *keyidave* método científico.
+**Palavras maiores:** *keyidave* método científico, *keyivoma* doutor, *keyubi* leigo, *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analisar.
 
 ## K-Z: Filosofia
 
@@ -278,7 +280,7 @@ Conhecimento e altura.
 | **O** | *koza* ascetismo | *koze* estoicismo | *kozi* filosofia de vida | *kozo* epicurismo | *kozu* hedonismo |
 | **U** | *kuza* escola filosófica | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
 
-**Palavras maiores:** *kezibi* historiador, *kezigime* RPG, jogo de RPG, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
+**Palavras maiores:** *kezibi* historiador, *kezidumo* capítulo, *kezigime* RPG, jogo de RPG, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
 
 ## Contrários com K
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.064a_
 | **O** |  |  | *kopi* 紙 | *kopo* カード |  |
 | **U** | *kupa* 概要図、図式 |  | *kupi* グラフ |  |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kopigido* 折り紙、*kopiplufri* はんこを押す、*kopivaso* はさみ、*kopivi* 包む。
+**もっと長い単語：** *kapuvi* 申請する、*kopigido* 折り紙、*kopikahe* ノート（帳面）、*kopiplufri* はんこを押す、*kopisu* メモ、*kopivaso* はさみ、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -109,13 +109,13 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* 悟り |  | *kami* 理解 | *kamo* 理解する、わかる |  |
+| **A** | *kama* 悟り |  | *kami* 理解 | *kamo* 理解する、わかる | *kamu* 意味 |
 | **E** | *kema* 直感 | *keme* 論理 | *kemi* 知覚 | *kemo* 気づく | *kemu* 注意、注目 |
 | **I** |  | *kime* 考え、アイデア |  | *kimo* 考える | *kimu* 思考 |
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
-| **U** |  | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
+| **U** | *kuma* 翻訳 | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kemuvi* 観察する、*kimedeba* イデオロギー、*kimeseki* 図解、*kimuvi* じっくり考える、*komivi* 想像する。
+**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedeba* イデオロギー、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
 
 ## K-G：出版物
 
@@ -123,13 +123,13 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaga* コレクション | *kage* 版 | *kagi* 出版物 | *kago* ちらし | *kagu* 下書き |
-| **E** | *kega* 著者 | *kege* 編集者 | *kegi* ジャーナリスト | *kego* 校正者 | *kegu* 読者 |
-| **I** | *kiga* 報告書 | *kige* 記事 | *kigi* 語り | *kigo* レビュー | *kigu* 見出し |
-| **O** | *koga* 叙事詩 | *koge* 中編小説 | *kogi* 文学 | *kogo* 短編小説 | *kogu* 寓話 |
+| **A** | *kaga* コレクション、全集 |  | *kagi* 出版物 |  | *kagu* 下書き |
+| **E** |  | *kege* 編集者 |  | *kego* 校正者 |  |
+| **I** | *kiga* 報告書 |  | *kigi* 語り、話 |  | *kigu* 見出し |
+| **O** |  | *koge* 中編小説、連続ドラマ |  | *kogo* 短編小説 |  |
 | **U** | *kuga* 脚本 |  | *kugi* 筋書き |  | *kugu* あらすじ |
 
-**もっと長い単語：** *kagasi* レコードプレーヤー、*kagevi* 編集する、*kagivi* 出版する、*kigibi* 語り手、*kigivi* 語る。
+**もっと長い単語：** *kagasi* レコードプレーヤー、*kagivi* 出版する、*kigibi* 語り手、*kigivi* 語る。
 
 ## K-V：芸術と文化
 
@@ -165,12 +165,12 @@ _バージョン0.064a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kasa* 憲法（文書） |  | *kasi* 文書、書類 |  | *kasu* 領収書 |
-| **E** | *kesa* 分析 | *kese* 討論 | *kesi* 研究、勉強 | *keso* コメント | *kesu* メモ |
-| **I** | *kisa* 住所 | *kise* 日付 | *kisi* 身元、アイデンティティ | *kiso* 手紙 | *kisu* イニシャル |
-| **O** | *kosa* 翻訳 | *kose* 説明 | *kosi* 意味 | *koso* 要約 | *kosu* ヒント、コツ |
-| **U** | *kusa* カタログ、目録 | *kuse* 契約書 | *kusi* 記録、登録 | *kuso* カード（記録用） | *kusu* ラベル |
+| **E** |  | *kese* 討論 |  | *keso* コメント |  |
+| **I** | *kisa* 住所 |  | *kisi* 身元、アイデンティティ | *kiso* 手紙 | *kisu* イニシャル |
+| **O** |  | *kose* 説明 |  | *koso* 要約 |  |
+| **U** | *kusa* カタログ、目録 | *kuse* 契約書 | *kusi* 記録、登録 |  | *kusu* ラベル |
 
-**もっと長い単語：** *kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kisosu* 伝言、メッセージ、*kisovi* 送る、*kisovuso* 封筒、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusevulo* 結婚指輪、*kusivi* 登録する。
+**もっと長い単語：** *kesevi* 討論する、*kesovi* コメントする、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kisosu* 伝言、メッセージ、*kisovi* 送る、*kisovuso* 封筒、*kosevi* 解釈する、*kusevulo* 結婚指輪、*kusivi* 登録する。
 
 ## K-F：ブランドと名前
 
@@ -190,13 +190,13 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaha* 小説 | *kahe* 本 | *kahi* 詩 | *kaho* 章 | *kahu* 詩の一行 |
-| **E** | *keha* 情報 | *kehe* 新聞 |  | *keho* 雑誌 | *kehu* 文字 |
+| **A** | *kaha* 小説 | *kahe* 本 | *kahi* 詩 |  | *kahu* 詩の一行 |
+| **E** |  | *kehe* 新聞 |  | *keho* 雑誌 | *kehu* 文字 |
 | **I** | *kiha* 黒板 | *kihe* 言語、ことば | *kihi* チョーク | *kiho* 鉛筆 | *kihu* 鉛筆削り |
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
-| **U** | *kuha* アルファベット | *kuhe* 題名、タイトル |  | *kuho* 単語 |  |
+| **U** | *kuha* アルファベット |  |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohabi* ジャーナリスト、*kohahike* 記者会見、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 
@@ -218,13 +218,13 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kada* 哲学 | *kade* 数学 | *kadi* 教科 | *kado* 物理学 | *kadu* 化学 |
-| **E** | *keda* 心理学 | *kede* 医学 | *kedi* 生物学 | *kedo* 地理 | *kedu* 地質学 |
-| **I** | *kida* 博士課程 | *kide* 修士課程 | *kidi* 大学の学部課程 | *kido* 高校の課程 | *kidu* 小・中学校の課程 |
-| **O** | *koda* 博士 | *kode* 専門家 | *kodi* 学生 | *kodo* 初心者 | *kodu* 素人 |
-| **U** | *kuda* 満点 | *kude* 合格点 | *kudi* 成績 | *kudo* 補習 | *kudu* 落第 |
+| **A** | *kada* 哲学 |  | *kadi* 教科 |  | *kadu* 化学 |
+| **E** |  | *kede* 医学 |  | *kedo* 地理 |  |
+| **I** | *kida* 博士課程、博士号 |  | *kidi* 大学の学部課程 |  | *kidu* 小・中学校の課程 |
+| **O** |  | *kode* 専門家 |  | *kodo* 初心者 |  |
+| **U** | *kuda* 満点 |  | *kudi* 成績 |  | *kudu* 落第 |
 
-**もっと長い単語：** *kadavi* 哲学する、*kudevi* 進級させる、*kuduvi* 落第させる。
+**もっと長い単語：** *kadavi* 哲学する、*kuduvi* 落第させる。
 
 ## K-L：デジタルの世界
 
@@ -262,9 +262,11 @@ _バージョン0.064a_
 |---|---|---|---|---|---|
 | **A** | *kaya* 概念、見当 |  | *kayi* 知ること | *kayo* 根拠、基礎 | *kayu* 原理、原則 |
 | **E** | *keya* 全知 | *keye* 博識 | *keyi* 科学 |  | *keyu* 無知 |
-| **I** | *kiya* 科学的発見 | *kiye* 実験 |  | *kiyo* 研究（科学の） | *kiyu* 科学者 |
+| **I** | *kiya* 科学的発見 |  |  | *kiyo* 研究（科学の） | *kiyu* 科学者 |
+| **O** |  |  |  | *koyo* 版 |  |
+| **U** | *kuya* 分析 |  |  |  |  |
 
-**もっと長い単語：** *keyidave* 科学的方法。
+**もっと長い単語：** *keyidave* 科学的方法、*keyivoma* 博士、*keyubi* 素人、*kiyosi* 実験、*koyovi* 編集する、*kuyabi* アナリスト、分析する人、*kuyavi* 分析する。
 
 ## K-Z：哲学
 
@@ -278,7 +280,7 @@ _バージョン0.064a_
 | **O** | *koza* 禁欲主義 | *koze* ストア哲学 | *kozi* 人生哲学 | *kozo* エピクロス主義 | *kozu* 快楽主義 |
 | **U** | *kuza* 哲学の学派 | *kuze* 人文主義、ヒューマニズム | *kuzi* 実存主義 | *kuzo* 不条理主義 |  |
 
-**もっと長い単語：** *kezibi* 歴史家、*kezigime* ロールプレイングゲーム、RPG、*kezivi* 物語る、*kozebi* ストア派の人、*kuzabi* 哲学者。
+**もっと長い単語：** *kezibi* 歴史家、*kezidumo* 章、*kezigime* ロールプレイングゲーム、RPG、*kezivi* 物語る、*kozebi* ストア派の人、*kuzabi* 哲学者。
 
 ## Kのある反対語
 

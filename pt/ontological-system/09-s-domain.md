@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma e conhecimento.
 | **O** | *soka* espelho | *soke* desenhista |  | *soko* desenhar | *soku* filme |
 | **U** |  |  |  | *suko* tela | *suku* fotógrafo |
 
-**Palavras maiores:** *sakubu* figurante, *sekikuho* sinal, símbolo, *sekivu* rabiscar, rabisco, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
+**Palavras maiores:** *sakubu* figurante, *sekikuho* sinal, símbolo, *sekivu* rabiscar, rabisco, *sikedumo* estúdio, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
 
 ## S-B: Física
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -102,7 +102,7 @@ _バージョン0.064a_
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vumeda* ギルド、*vumegube* リレー。
+**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vimotine* 一日の行程、旅程、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 

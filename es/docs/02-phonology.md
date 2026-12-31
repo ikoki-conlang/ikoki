@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.064a_
+_Versión 0.065a_
 
 ## Visión general
 
@@ -113,7 +113,7 @@ Entre dos vocales también aparece el espejo: *irka*, recibir, es *akri*, dar, l
 
 Las vocales no se deslizan. Son las mismas cinco del español. Una *e* o una *o* más abierta no cambia el significado de ninguna palabra.
 
-La vocal débil nunca se apaga. La última vocal muchas veces lleva el grado, así que *tona*, hora, y *tuno*, instante, tienen que sonar distintas hasta el final.
+La vocal débil nunca se apaga. La última vocal muchas veces lleva el grado, así que *tona*, hora, y *tuniru*, instante, tienen que sonar distintas hasta el final.
 
 ## Prosodia
 

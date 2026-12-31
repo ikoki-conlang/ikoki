@@ -22,7 +22,7 @@ Dos ladrillos también forman una palabra: *direvavo*, árbol + herramienta, es 
 
 1. *bise* es pie. ¿Qué puede ser *bisehi*?
 2. *gime* es juego. ¿Qué puede ser *gimehi*?
-3. *kosi* es significado. ¿Qué puede ser *kosivi*?
+3. *kamu* es significado. ¿Qué puede ser *kamuvi*?
 4. *gori* es música. ¿Qué puede ser *gorihi*?
 5. *pilo* es agua. ¿Qué puede ser *pilovi*?
 6. *efli* es proteger. ¿Qué puede ser *eflivi*?
@@ -37,7 +37,7 @@ Dos ladrillos también forman una palabra: *direvavo*, árbol + herramienta, es 
 
 1. *bisehi*, pie y sonido o información: sonido de pasos
 2. *gimehi*, juego y sonido o información: ajedrez
-3. *kosivi*, significado y acción: significar
+3. *kamuvi*, significado y acción: significar
 4. *gorihi*, música y sonido o información: partitura
 5. *pilovi*, agua y acción: ondular
 6. *eflivi*, proteger y acción: protección

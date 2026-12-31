@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · [Español](../../es/docs/04-primary-and-informal-concepts.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 だれにでも最初に必要な単語と、会話での使い方です。
 
@@ -76,7 +76,7 @@ Hの家族は、確かさの目盛りです。
 |---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ |
 | Afimu tuza! | おはようございます！ |
-| Afimu tino! | こんにちは！ |
+| Afimu tuma! | こんにちは！ |
 | Afimu eto! | おやすみなさい！ |
 | Igli. | ありがとう。 |
 | Emo. | お願いします。 |

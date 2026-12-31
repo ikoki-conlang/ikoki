@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** | *hoka* oratory |  | *hoki* manner of speaking, speech | *hoko* accent | *hoku* slang |
 | **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone, *hukovosu* microphone.
+**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone, *hukovosu* microphone.
 
 ## H-B: Who speaks in court
 

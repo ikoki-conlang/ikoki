@@ -61,6 +61,6 @@
 | Bem boli gi iki? | 息子さんは元気ですか？ |
 | Afemu! Bi ti pri ike gori. | とても元気です！今、音楽を習っています。 |
 | Ba gle gori. | 私は音楽が好きです。 |
-| Uku ma ade atizu, pi tino? | 明日の午後、来られますか？ |
+| Uku ma ade atizu, pi tuma? | 明日の午後、来られますか？ |
 | Ha, igli. Su atizu! | はい、ありがとう。また明日！ |
 | Su atizu. Opizo pu be! | また明日。お元気で！ |

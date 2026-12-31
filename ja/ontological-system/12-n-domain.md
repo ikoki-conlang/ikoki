@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ _バージョン0.064a_
 | **O** | *noka* 千の位 | *noke* 百の位 | *noki* 数 | *noko* 十の位 | *noku* 数字（一桁） |
 | **U** |  |  |  |  | *nuku* ひとつまみ |
 
-**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士。
+**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokikeyi* 数学、*nokikopi* カード（記録用）。
 
 ## N-B：経済
 

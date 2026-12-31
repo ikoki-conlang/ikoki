@@ -1451,7 +1451,7 @@
 | Palabra | Español |
 |---|---|
 | kiya | descubrimiento científico |
-| kiye | experimento |
+| kiyosi | experimento |
 | keyi | ciencia |
 | kiyo | investigación (científica) |
 | kiyu | científico (persona) |
@@ -4163,36 +4163,36 @@
 | kisodi | correo |
 | kisosi | estampilla, sello postal |
 | kasu | recibo |
-| kesa | análisis |
-| kesabi | analista |
-| kesavi | analizar |
+| kuya | análisis |
+| kuyabi | analista |
+| kuyavi | analizar |
 | kese | debate |
 | kesevi | discutir, debatir |
-| kesi | estudio |
+| kahevimo | estudio |
 | keso | comentario |
 | kesovi | comentar |
-| kesu | anotación, nota |
-| kesusi | cuaderno |
+| kopisu | anotación, nota |
+| kopikahe | cuaderno |
 | kisa | dirección (domicilio) |
-| kise | fecha |
+| otenoki | fecha |
 | kisi | identidad |
 | kisivi | identificar |
 | kofo | firma |
 | kofovi | firmar |
 | kisu | rúbrica |
-| kosa | traducción |
-| kosabi | traductor, traductora, intérprete |
-| kosavi | traducir |
+| kuma | traducción |
+| kumabi | traductor, traductora, intérprete |
+| kumavi | traducir |
 | kose | explicación |
 | kosevi | interpretar |
-| kosi | significado |
+| kamu | significado |
 | koso | resumen |
-| kosu | consejo práctico, pista |
+| kimesu | consejo práctico, pista |
 | kusa | catálogo |
 | kefe | tabla (de datos) |
 | kusi | registro |
 | kusivi | registrar |
-| kuso | ficha |
+| nokikopi | ficha |
 | kusu | etiqueta |
 | kisovuso | sobre (de carta) |
 | birokopi | partida de nacimiento, acta de nacimiento |
@@ -4626,7 +4626,7 @@
 | daka | universidad |
 | dakaba | rector |
 | dakahi | examen de ingreso a la universidad |
-| dake | facultad |
+| dakosa | facultad |
 | dako | escuela, colegio |
 | dakohi | matrícula, inscripción |
 | dakoplasi | matricular, inscribir |
@@ -4634,21 +4634,21 @@
 | botudako | jardín de infantes, preescolar |
 | daku | guardería |
 | dika | campus |
-| dike | auditorio |
+| hukodame | auditorio |
 | diki | laboratorio |
-| diko | estudio (de grabación) |
+| sikedumo | estudio (de grabación) |
 | diku | cabina |
-| teki | curso |
-| teku | clase, lección |
+| dakodave | curso |
+| daki | clase, lección |
 | dakoba | alumno mayor, senpai |
 | dakobu | alumno menor, novato de la escuela |
 | legevi | graduarse |
 | kuda | nota máxima, nota diez |
-| kude | aprobación en la escuela |
+| duka | aprobación en la escuela |
 | kudi | nota escolar, calificación |
-| kudo | recuperación en la escuela |
+| dakobera | recuperación en la escuela |
 | kudu | reprobación |
-| kudevi | aprobar al alumno |
+| dukavi | aprobar al alumno |
 | kuduvi | reprobar |
 
 ## Equipo de salud
@@ -4815,9 +4815,9 @@
 | kahesa | portada, tapa de libro |
 | kahesu | página, hoja de papel, nota escrita |
 | kahi | poema |
-| kaho | capítulo |
+| kezidumo | capítulo |
 | kahu | verso |
-| keha | información |
+| kohasi | información |
 | kehe | periódico, diario |
 | keheri | biografía |
 | kezi | historia, cuento |
@@ -4832,10 +4832,10 @@
 | kisovi | enviar |
 | kohi | nombre |
 | kohivi | nombrar |
-| kosivi | significar |
+| kamuvi | significar |
 | kuha | alfabeto |
 | kuhavi | alfabetizar |
-| kuhe | título |
+| kahekohi | título |
 | sekikuho | señal, símbolo |
 | kuho | palabra |
 | kuhodi | vocabulario |
@@ -4989,7 +4989,7 @@
 | afimu bru | sabroso, rico |
 | afimu bibezare | sentido común |
 | afimu tuza | buenos días |
-| afimu tino | buenas tardes |
+| afimu tuma | buenas tardes |
 | afitu beya | sangre joven |
 | ohilo pa tra Franisa | defensa francesa |
 | ohilo pa tra Sisilia | defensa siciliana |
@@ -5144,7 +5144,7 @@
 | pa tune | mensual |
 | pa tano | semanal |
 | pa ote | diario (de cada día) |
-| pa toni | actual |
+| pa timu | actual |
 | pa vama | industrial |
 | pa viko | eléctrico |
 | pudo proxavosi | pileta de piedra |
@@ -5177,8 +5177,8 @@
 | simi ulifa | desviación estándar |
 | so ne | demasiado |
 | so ye | fuera de juego |
-| tise pa tra Esipana | apertura española, Ruy López |
-| tise pa tra Italia | apertura italiana |
+| asuti pa tra Esipana | apertura española, Ruy López |
+| asuti pa tra Italia | apertura italiana |
 | tri ka | cualquiera (persona) |
 | tri ke | cualquier cosa |
 | tedo proli | flor de escarcha |
@@ -5243,7 +5243,7 @@
 | zido uno | Mercurio |
 | zo diho | muro bajo |
 | ve tahu | aleatorio, al azar |
-| pe take | inesperado |
+| pe texamesi | inesperado |
 | ve sepa | tóxico, venenoso |
 | ve heka | polémico |
 | ve eribo | doloroso, adolorido |
@@ -6164,11 +6164,11 @@
 
 | Palabra | Español |
 |---|---|
-| pota | fósil |
+| tenibayo | fósil |
 | pote | óxido, herrumbre |
-| poti | residuo |
+| petusi | residuo |
 | poto | ceniza |
-| potu | hollín |
+| pogipano | hollín |
 
 ## Lo sagrado
 
@@ -7837,21 +7837,21 @@
 | Palabra | Español |
 |---|---|
 | tasa | ciclo |
-| tase | jornada |
+| vimotine | jornada |
 | tasi | período |
-| taso | plazo |
-| tesa | calendario |
+| tapu | plazo |
+| tunekahe | calendario |
 | tese | agenda |
-| tesi | horario |
+| tonakera | horario |
 | teso | turno |
 | tisa | estreno |
 | tisavi | estrenar |
-| tise | apertura |
-| tisevi | inaugurar |
+| asuti | apertura |
+| asutivi | inaugurar |
 | tisi | duración |
-| tiso | cierre |
-| tosi | velocidad |
-| tosu | atraso, retraso |
+| usati | cierre |
+| tupa | velocidad |
+| otatine | atraso, retraso |
 
 ## Poder
 
@@ -8184,29 +8184,29 @@
 |---|---|
 | kaga | colección |
 | kagasi | tocadiscos |
-| kage | edición |
-| kagevi | editar |
+| koyo | edición |
+| koyovi | editar |
 | kagi | publicación |
 | kagivi | publicar |
-| kago | folleto |
+| kohakopi | folleto |
 | kagu | borrador |
-| kega | autor |
+| kahebelu | autor |
 | kege | editor |
-| kegi | periodista |
+| kohabi | periodista |
 | kego | corrector de textos |
-| kegu | lector |
+| okibi | lector |
 | kiga | informe |
-| kige | reportaje |
+| kohakezi | reportaje |
 | kigi | relato |
 | kigibi | narrador, narradora |
 | kigivi | relatar |
-| kigo | reseña |
+| kahekuho | reseña |
 | kigu | titular (de noticia) |
-| koga | epopeya |
+| luzokezi | epopeya |
 | koge | telenovela |
-| kogi | literatura |
+| kuhogori | literatura |
 | kogo | cuento |
-| kogu | fábula |
+| prodakezi | fábula |
 | kuga | guion |
 | kugi | trama |
 | kugu | sinopsis |
@@ -8493,25 +8493,25 @@
 |---|---|
 | kada | filosofía |
 | kadavi | filosofar |
-| kade | matemática |
+| nokikeyi | matemática |
 | kadi | materia escolar |
-| kado | física |
+| debakeyi | física |
 | kadu | química |
-| keda | psicología |
+| bibekeyi | psicología |
 | kede | medicina (la ciencia) |
-| kedi | biología |
+| birokeyi | biología |
 | kedo | geografía |
-| kedu | geología |
+| pudokeyi | geología |
 | kida | doctorado |
-| kide | maestría |
+| ekikeyi | maestría |
 | kidi | carrera universitaria, grado |
-| kido | escuela secundaria |
+| izidako | escuela secundaria |
 | kidu | escuela primaria |
-| koda | doctor (título) |
+| keyivoma | doctor (título) |
 | kode | especialista, experto |
-| kodi | estudiante |
+| dakobi | estudiante |
 | kodo | principiante, aprendiz inicial |
-| kodu | lego, no experto |
+| keyubi | lego, no experto |
 | kunokeyi | robótica |
 | tenikeyi | arqueología |
 | mabokeyi | sociología |
@@ -8803,7 +8803,7 @@
 | ve nule | codicioso |
 | ve miva | mandón |
 | hukoplilgibi | gruñón, cascarrabias |
-| ve tesi | puntual |
+| ve tonakera | puntual |
 | ve lezisu | supersticioso |
 | ve lumovi | mimado, consentido |
 | babobi | hipócrita |
@@ -8870,29 +8870,29 @@
 | tate | reloj |
 | tatu | reloj de pulsera |
 | tana | eternidad |
-| tane | milenio |
+| tonora | milenio |
 | tani | época, era |
 | tono | siglo |
 | tonu | año |
-| tena | semestre |
+| tunenuso | semestre |
 | tune | mes |
 | teno | quincena |
 | tano | semana |
 | ote | día |
 | tuza | mañana (parte del día) |
 | tine | tiempo |
-| tino | tarde (parte del día) |
+| tuma | tarde (parte del día) |
 | eto | noche |
 | etoti | madrugada |
 | tina | futuro distante, porvenir |
 | texa | futuro |
-| toni | el presente, el ahora |
+| timu | el presente, el ahora |
 | teni | pasado |
 | tanu | pasado distante, antigüedad |
 | tona | hora |
 | tonaru | minuto |
 | tuni | momento |
-| tuno | instante |
+| tuniru | instante |
 | tunu | segundo |
 | tanosodi | fin de semana |
 
@@ -8902,11 +8902,11 @@
 |---|---|
 | taka | pronóstico, previsión |
 | takavu | adivinar |
-| take | expectativa |
+| texamesi | expectativa |
 | tifa | en el futuro |
-| tife | posteriormente |
+| texaru | posteriormente |
 | tifi | actualmente |
-| tifo | recientemente |
+| teniru | recientemente |
 | tifu | antiguamente |
 
 ## Tierra y ganado

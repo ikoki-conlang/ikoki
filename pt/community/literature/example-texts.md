@@ -9,7 +9,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Da kihe gi uxisa. | Esta língua é curta. |
-| Na uno kuho gi usina, la kre kosi. | Cada palavra é pequena, e tem um sentido. |
+| Na uno kuho gi usina, la kre kamu. | Cada palavra é pequena, e tem um sentido. |
 | Le, aipe ese ipo kuho. | Então, respeite a pausa entre as palavras. |
 | Eko pe igo. | Fale sem pressa. |
 | Bi gi urima. Bi iri urima. | Ele está triste. Ele é triste. |
@@ -47,7 +47,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Diso gi usina. | A casa é pequena. |
 | Priso gi aditu. | O café está quente. |
 | Pilo gi utida. | A água está fria. |
-| Afimu tino! | Boa tarde! |
+| Afimu tuma! | Boa tarde! |
 | Igli! | Obrigado! |
 | Ha, ba ake. | Sim, eu sei. |
 | Hu mi. | Eu não quero. |
@@ -447,7 +447,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Xiva gi umifa, alu telu to izu. | O trânsito está ruim porque choveu. |
 | To iga vido ape dopu. | Eu parei o carro perto do mercado. |
 | Ope xo uta dovu. | Vire à esquerda depois da ponte. |
-| Ba evu pi tuza, pi tino la pi eto. | Eu trabalho de manhã, de tarde e de noite. |
+| Ba evu pi tuza, pi tuma la pi eto. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa dato. | Se fizer frio, feche a janela. |
 | Alimu gi fe anisu efe umila. | A coragem é maior do que o medo. |
@@ -528,7 +528,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kare ite gi upifa. | As causas ainda são desconhecidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | A taxa de desemprego caiu pela terceira vez seguida. |
-| Mibevoma to tisevi diye. | O hospital foi inaugurado pelo governador. |
+| Mibevoma to asutivi diye. | O hospital foi inaugurado pelo governador. |
 | Ekibi to agi mili, pu ifo nama. | Os professores começaram uma greve, por salários melhores. |
 | So ini bito to aivi pi muli. | Mais de mil pessoas participaram do protesto. |
 | Nim to homavi hixi, lo bi oha hoxi. | O suspeito foi preso, mas nega o crime. |
@@ -556,7 +556,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Emu ita da kiga su atizu. | Preciso terminar este relatório até amanhã. |
-| Nim to ota hadi pu tano una si tona une pi tino. | A reunião foi adiada para quinta-feira às três da tarde. |
+| Nim to ota hadi pu tano una si tona une pi tuma. | A reunião foi adiada para quinta-feira às três da tarde. |
 | Voma to emo vi na adi fe ito. | O chefe pediu que todos chegassem mais cedo. |
 | Oko bito evu pi da vemi? | Quantas pessoas trabalham nesta empresa? |
 | Ba evu uvu alu hu gle kre voma. | Trabalho por conta própria porque não gosto de ter chefe. |
@@ -798,7 +798,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Kiyu kre uno uziha. | O cientista tem uma dúvida. |
 | Bi adru kiru. | Ele cria uma hipótese. |
-| Bi avu kiye, la isivi nas. | Ele faz um experimento, e mede tudo. |
+| Bi avu kiyosi, la isivi nas. | Ele faz um experimento, e mede tudo. |
 | Li hori gi efa, bi go kiru, hu hori. | Se o resultado é outro, ele muda a hipótese, não o resultado. |
 | Kira hu gi hiru: di kre hire. | Uma teoria não é um palpite: ela tem evidência. |
 | Uni la uni gi una, pi tri zido. | Dois e dois são quatro, em qualquer planeta. |
@@ -809,7 +809,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Nema adi ape nela. | O preço chega perto da resistência de preço. |
 | Di nolavi, po ze nuni. | Ele rompe, com volume negociado alto. |
-| Ba ogi tiso pa nili. | Eu espero o encerramento do candle. |
+| Ba ogi usati pa nili. | Eu espero o encerramento do candle. |
 | Niyi aru pi nuti duno ono. | O sinal de entrada surge no tempo gráfico de quinze. |
 | Ba ikri nena. | Eu compro um lote. |
 | Ba aisu nitu zos nelu. | Eu coloco o stop loss embaixo do suporte de preço. |
@@ -829,7 +829,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Dopu hu ake ka be gi. | O mercado não sabe quem você é. |
 | Nani aipa ba. Nema hu aipa. | O tamanho da posição depende de mim. O preço não depende. |
 
-## Aula de piano · Teku Pa Goge
+## Aula de piano · Daki Pa Goge
 
 | Ikoki | Português |
 |---|---|
@@ -1016,9 +1016,9 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Kodi to akivi hosa. | O estudante memorizou os verbos. |
+| Dakobi to akivi hosa. | O estudante memorizou os verbos. |
 | Ekibi to iko kuhonuso pi kiha. | A professora escreveu uma frase na lousa. |
-| Bi to ukri kuda pi kade. | Ele tirou nota dez em matemática. |
+| Bi to ukri kuda pi nokikeyi. | Ele tirou nota dez em matemática. |
 
 ## A final · Goda
 
@@ -1092,7 +1092,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bem boli gi iki? | Como está o seu filho? |
 | Afemu! Bi ti pri ike gori. | Ótimo! Ele está aprendendo música. |
 | Ba gle gori. | Eu gosto de música. |
-| Uku ma ade atizu, pi tino? | Você pode vir amanhã, à tarde? |
+| Uku ma ade atizu, pi tuma? | Você pode vir amanhã, à tarde? |
 | Ha, igli. Su atizu! | Sim, obrigado. Até amanhã! |
 | Su atizu. Opizo pu be! | Até amanhã. Paz para você! |
 
@@ -1173,7 +1173,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Uku da kihe gi uvima? | Esta língua é difícil? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | Não. Existe uma regra: A é o maior, e U é o menor. |
-| Tona, tonaru, tuni, tuno, tunu. | Hora, minuto, momento, instante, segundo. |
+| Tona, tonaru, tuni, tuniru, tunu. | Hora, minuto, momento, instante, segundo. |
 | Afimu bre! La ufa pa kuho? | Bonito de ouvir! E o oposto de uma palavra? |
 | Oki di pa ita su ati. Asu ga usa. | Leia ela do fim até o começo. Abrir vira fechar. |
 | Te ike aprihi, pi na ote. | Vou aprender uma fileira, todos os dias. |

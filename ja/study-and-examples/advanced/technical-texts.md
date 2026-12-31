@@ -132,7 +132,7 @@
 |---|---|
 | Kiyu kre uno uziha. | 科学者は疑問を持っています。 |
 | Bi adru kiru. | 彼は仮説を立てます。 |
-| Bi avu kiye, la isivi nas. | 彼は実験をして、すべてを測ります。 |
+| Bi avu kiyosi, la isivi nas. | 彼は実験をして、すべてを測ります。 |
 | Li hori gi efa, bi go kiru, hu hori. | 結果が違えば、結果ではなく仮説を変えます。 |
 | Kira hu gi hiru: di kre hire. | 理論は推測ではありません：証拠があります。 |
 | Uni la uni gi una, pi tri zido. | どの惑星でも、二足す二は四です。 |
@@ -143,7 +143,7 @@
 |---|---|
 | Nema adi ape nela. | 価格がレジスタンスに近づきます。 |
 | Di nolavi, po ze nuni. | 高い出来高で、それを突き抜けます。 |
-| Ba ogi tiso pa nili. | 私はローソク足の終わりを待ちます。 |
+| Ba ogi usati pa nili. | 私はローソク足の終わりを待ちます。 |
 | Niyi aru pi nuti duno ono. | 十五分足にエントリーのサインが出ます。 |
 | Ba ikri nena. | 一ロット買います。 |
 | Ba aisu nitu zos nelu. | サポートの下に損切りを置きます。 |

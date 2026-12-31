@@ -2,13 +2,13 @@
 
 *[English](../../community/welcome.md) · [Português](../../pt/community/welcome.md) · Español · [日本語](../../ja/community/welcome.md)*
 
-_Versión 0.064a_
+_Versión 0.065a_
 
 Ikoki es una lengua construida que se aprende por deducción. Aquí están las tres ideas que la sostienen.
 
 **El espejo.** *Asu* es abrir. Léelo al revés: *usa*, cerrar.
 
-**La escala.** *Tona* es una hora, *tonaru* un minuto, *tuni* un momento, *tuno* un instante, *tunu* un segundo. A es el máximo y U es el mínimo.
+**La escala.** *Tona* es una hora, *tonaru* un minuto, *tuni* un momento, *tuniru* un instante, *tunu* un segundo. A es el máximo y U es el mínimo.
 
 **El tema.** *Pilo* es agua, *pudo* es piedra, *puze* es aire. P es la materia.
 

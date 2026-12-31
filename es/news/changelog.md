@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.065a (diciembre de 2026)
+
+El tiempo, los documentos y el estudio están en orden.
+
+- **57 compuestas nuevas:** *tunekahe* calendario, *tonakera* horario, *vimotine* jornada.
+- **Series que se pueden adivinar:** las ciencias terminan en *keyi* (*nokikeyi* matemática, *birokeyi* biología), y las historias en *kezi* (*prodakezi* fábula, *luzokezi* epopeya).
+- **Fáciles de recordar:** *otenoki* fecha, *kahekohi* título, *tenibayo* fósil.
+- **14 palabras cortas y expresiones** también cambiaron, como *tuma* tarde (parte del día), *tapu* plazo, *daki* clase. Buenas tardes ahora es *afimu tuma*.
+- **Dos familias nuevas:** *T-M* el ahora y la tarde, *T-P* plazo y velocidad.
+- **Traductor:** en inglés, separa el regalo (present) del tiempo presente, la nota musical del apunte y el curso de la escuela del rumbo del barco; "what does this mean?" ahora sale bien.
+
 ## 0.064a (diciembre de 2026)
 
 La comida, la cocina y el campo están en orden.

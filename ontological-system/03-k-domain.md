@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper | *kopo* card |  |
 | **U** | *kupa* outline, scheme |  | *kupi* chart, graph |  |  |
 
-**Longer words:** *kapuvi* to apply for, *kopigido* origami, *kopiplufri* to stamp, *kopivaso* scissors, *kopivi* to wrap.
+**Longer words:** *kapuvi* to apply for, *kopigido* origami, *kopikahe* notebook, *kopiplufri* to stamp, *kopisu* note, *kopivaso* scissors, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -109,13 +109,13 @@ Knowledge and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* enlightenment |  | *kami* comprehension | *kamo* to understand |  |
+| **A** | *kama* enlightenment |  | *kami* comprehension | *kamo* to understand | *kamu* meaning |
 | **E** | *kema* intuition | *keme* logic | *kemi* perception | *kemo* to notice, to perceive | *kemu* attention |
 | **I** |  | *kime* idea |  | *kimo* to think | *kimu* thought |
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
-| **U** |  | *kume* illusion | *kumi* unconscious |  |  |
+| **U** | *kuma* translation | *kume* illusion | *kumi* unconscious |  |  |
 
-**Longer words:** *kemuvi* to observe, *kimedeba* ideology, *kimeseki* diagram, *kimuvi* to reflect, *komivi* to imagine.
+**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedeba* ideology, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *kumabi* translator, interpreter, *kumavi* to translate.
 
 ## K-G: Publications
 
@@ -123,13 +123,13 @@ Knowledge and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaga* collection | *kage* edition | *kagi* publication | *kago* leaflet | *kagu* draft |
-| **E** | *kega* author | *kege* editor | *kegi* journalist | *kego* proofreader | *kegu* reader |
-| **I** | *kiga* report | *kige* news report | *kigi* account | *kigo* review | *kigu* headline |
-| **O** | *koga* epic | *koge* soap opera | *kogi* literature | *kogo* short story | *kogu* fable |
+| **A** | *kaga* collection |  | *kagi* publication |  | *kagu* draft |
+| **E** |  | *kege* editor |  | *kego* proofreader |  |
+| **I** | *kiga* report |  | *kigi* account, narrative |  | *kigu* headline |
+| **O** |  | *koge* soap opera, novella |  | *kogo* short story |  |
 | **U** | *kuga* script |  | *kugi* plot |  | *kugu* synopsis |
 
-**Longer words:** *kagasi* record player, *kagevi* to edit, *kagivi* to publish, *kigibi* narrator, *kigivi* to give an account of.
+**Longer words:** *kagasi* record player, *kagivi* to publish, *kigibi* narrator, *kigivi* to give an account of.
 
 ## K-V: Arts and culture
 
@@ -165,12 +165,12 @@ Knowledge and form.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kasa* constitution |  | *kasi* document |  | *kasu* receipt |
-| **E** | *kesa* analysis | *kese* debate | *kesi* study | *keso* comment | *kesu* note |
-| **I** | *kisa* address | *kise* date | *kisi* identity | *kiso* letter (mail) | *kisu* initials |
-| **O** | *kosa* translation | *kose* explanation | *kosi* meaning | *koso* summary | *kosu* tip, hint |
-| **U** | *kusa* catalog | *kuse* contract | *kusi* record, registration | *kuso* form card, index card | *kusu* label |
+| **E** |  | *kese* debate |  | *keso* comment |  |
+| **I** | *kisa* address |  | *kisi* identity | *kiso* letter (mail) | *kisu* initials |
+| **O** |  | *kose* explanation |  | *koso* summary |  |
+| **U** | *kusa* catalog | *kuse* contract | *kusi* record, registration |  | *kusu* label |
 
-**Longer words:** *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kisosu* message, *kisovi* to send, *kisovuso* envelope, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusevulo* wedding ring, *kusivi* to register.
+**Longer words:** *kesevi* to discuss, *kesovi* to comment, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kisosu* message, *kisovi* to send, *kisovuso* envelope, *kosevi* to interpret, *kusevulo* wedding ring, *kusivi* to register.
 
 ## K-F: Brands and names
 
@@ -190,13 +190,13 @@ Knowledge and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaha* novel | *kahe* book | *kahi* poem | *kaho* chapter | *kahu* verse |
-| **E** | *keha* information | *kehe* newspaper |  | *keho* magazine | *kehu* letter (character) |
+| **A** | *kaha* novel | *kahe* book | *kahi* poem |  | *kahu* verse |
+| **E** |  | *kehe* newspaper |  | *keho* magazine | *kehu* letter (character) |
 | **I** | *kiha* blackboard | *kihe* language | *kihi* chalk | *kiho* pencil | *kihu* pencil sharpener |
 | **O** | *koha* news |  | *kohi* name |  |  |
-| **U** | *kuha* alphabet | *kuhe* title |  | *kuho* word |  |
+| **U** | *kuha* alphabet |  |  | *kuho* word |  |
 
-**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
+**Longer words:** *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohabi* journalist, *kohahike* press conference, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
 
 ## K-N: Computer and network
 
@@ -218,13 +218,13 @@ Knowledge and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kada* philosophy | *kade* mathematics | *kadi* school subject | *kado* physics | *kadu* chemistry |
-| **E** | *keda* psychology | *kede* medicine | *kedi* biology | *kedo* geography | *kedu* geology |
-| **I** | *kida* doctorate | *kide* master's degree | *kidi* undergraduate degree | *kido* high school | *kidu* elementary school |
-| **O** | *koda* doctor | *kode* specialist | *kodi* college student | *kodo* beginner | *kodu* layperson |
-| **U** | *kuda* top grade | *kude* passing grade | *kudi* grade | *kudo* remedial period | *kudu* failing |
+| **A** | *kada* philosophy |  | *kadi* school subject |  | *kadu* chemistry |
+| **E** |  | *kede* medicine |  | *kedo* geography |  |
+| **I** | *kida* doctorate, PhD |  | *kidi* undergraduate degree |  | *kidu* elementary school |
+| **O** |  | *kode* specialist, expert |  | *kodo* beginner |  |
+| **U** | *kuda* top grade, perfect score |  | *kudi* grade (school) |  | *kudu* failing (at school), fail |
 
-**Longer words:** *kadavi* to philosophize, *kudevi* to pass a student, *kuduvi* to fail a student.
+**Longer words:** *kadavi* to philosophize, *kuduvi* to fail a student.
 
 ## K-L: Digital world
 
@@ -262,9 +262,11 @@ Knowledge and depth.
 |---|---|---|---|---|---|
 | **A** | *kaya* notion |  | *kayi* knowing (the act) | *kayo* foundation, grounds | *kayu* principle |
 | **E** | *keya* omniscience | *keye* erudition | *keyi* science |  | *keyu* ignorance |
-| **I** | *kiya* scientific discovery | *kiye* experiment |  | *kiyo* research | *kiyu* scientist |
+| **I** | *kiya* scientific discovery |  |  | *kiyo* research | *kiyu* scientist |
+| **O** |  |  |  | *koyo* edition |  |
+| **U** | *kuya* analysis |  |  |  |  |
 
-**Longer words:** *keyidave* scientific method.
+**Longer words:** *keyidave* scientific method, *keyivoma* doctor (PhD), *keyubi* layperson, *kiyosi* experiment, *koyovi* to edit, *kuyabi* analyst, *kuyavi* to analyze.
 
 ## K-Z: Philosophy
 
@@ -278,7 +280,7 @@ Knowledge and height.
 | **O** | *koza* asceticism | *koze* Stoicism | *kozi* philosophy of life | *kozo* Epicureanism | *kozu* hedonism |
 | **U** | *kuza* school of philosophy | *kuze* humanism | *kuzi* existentialism | *kuzo* absurdism |  |
 
-**Longer words:** *kezibi* historian, *kezigime* role-playing game, RPG, *kezivi* to tell, to narrate, *kozebi* Stoic, *kuzabi* philosopher.
+**Longer words:** *kezibi* historian, *kezidumo* chapter, *kezigime* role-playing game, RPG, *kezivi* to tell, to narrate, *kozebi* Stoic, *kuzabi* philosopher.
 
 ## Opposites with K
 

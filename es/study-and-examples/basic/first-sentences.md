@@ -38,7 +38,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Diso gi usina. | La casa es pequeña. |
 | Priso gi aditu. | El café está caliente. |
 | Pilo gi utida. | El agua está fría. |
-| Afimu tino! | ¡Buenas tardes! |
+| Afimu tuma! | ¡Buenas tardes! |
 | Igli! | ¡Gracias! |
 | Ha, ba ake. | Sí, yo sé. |
 | Hu mi. | No quiero. |
@@ -438,7 +438,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Xiva gi umifa, alu telu to izu. | El tráfico está mal porque llovió. |
 | To iga vido ape dopu. | Paré el auto cerca del mercado. |
 | Ope xo uta dovu. | Gira a la izquierda después del puente. |
-| Ba evu pi tuza, pi tino la pi eto. | Trabajo por la mañana, por la tarde y por la noche. |
+| Ba evu pi tuza, pi tuma la pi eto. | Trabajo por la mañana, por la tarde y por la noche. |
 | Li be kre uno oxiko, ba ma evi. | Si tienes un problema, puedo ayudar. |
 | Li gi utida, usa dato. | Si hace frío, cierra la ventana. |
 | Alimu gi anisu efe umila. | La valentía es más grande que el miedo. |

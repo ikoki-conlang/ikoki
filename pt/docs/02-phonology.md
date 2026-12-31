@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 ## Visão geral
 
@@ -113,7 +113,7 @@ Entre duas vogais o espelho também aparece: *irka*, receber, é *akri*, dar, li
 
 As vogais não deslizam. O inglês diz o *e* como em *day* e o *o* como em *go*, escorregando para outra vogal; aqui a boca fica parada. Um *e* ou um *o* aberto, como em *pé* e *pó*, não muda o sentido de palavra nenhuma.
 
-A vogal fraca nunca se apaga. A última vogal muitas vezes leva o grau, então *tona*, hora, e *tuno*, instante, precisam soar diferentes até o fim. Não troque o *o* final por *u*.
+A vogal fraca nunca se apaga. A última vogal muitas vezes leva o grau, então *tona*, hora, e *tuniru*, instante, precisam soar diferentes até o fim. Não troque o *o* final por *u*.
 
 ## Prosódia
 

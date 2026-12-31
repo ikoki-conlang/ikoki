@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Person and person.
 | **O** |  | *bobe* intellect |  |  |  |
 | **U** | *buba* daughter |  |  |  |  |
 
-**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibenesu* stress, *bibetoli* trauma, *bibezare* reason, being right.
+**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibekeyi* psychology, *bibenesu* stress, *bibetoli* trauma, *bibezare* reason, being right.
 
 
 ## B-M: Values
@@ -142,7 +142,7 @@ Person and life.
 | **O** |  | *bore* infection |  |  | *boru* fever |
 | **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom |  | *buru* surgery |
 
-**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *berikopi* medical certificate, *berivimo* medical care, *birabi* midwife, *birodumo* intensive care, ICU, *birokopi* birth certificate, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
+**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *berikopi* medical certificate, *berivimo* medical care, *birabi* midwife, *birodumo* intensive care, ICU, *birokeyi* biology, *birokopi* birth certificate, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
 
 ## B-S: Outside of the body
 

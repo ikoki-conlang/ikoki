@@ -6,7 +6,7 @@
 
 ## AからUまで、列を完成させる
 
-1. *kida* 博士課程、*kide* 修士課程、*kidi* 大学の学部課程、**?**、*kidu* 小・中学校の課程
+1. *kida* 博士課程、*ekikeyi* 修士課程、*kidi* 大学の学部課程、**?**、*kidu* 小・中学校の課程
 2. *nisa* キロメートル、*nise* メートル、*nisi* 尺度、**?**、*nisu* ミリメートル
 3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
 4. *ponesa* 大きな山（物の）、*pone* 山積み、*papu* 積み重ね、**?**、*busonesu* ひとにぎり
@@ -17,7 +17,7 @@
 
 <details><summary>答え</summary>
 
-1. *kido*、高校の課程
+1. *izidako*、高校の課程
 2. *niso*、センチメートル
 3. *puki*、調味料
 4. *pono*、小さな山（物の）

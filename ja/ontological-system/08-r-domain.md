@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -205,7 +205,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proda* 動物 | *prode* マグロ | *prodi* 爬虫類 | *prodo* かめ | *produ* とかげ |
 | **U** | *pruda* さめ | *prude* 魚 |  | *prudo* さけ、サーモン | *prudu* いわし |
 
-**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*predubi* カウボーイ、牛追い、*predubute* 雄牛、*preduki* 牛類、*predunuso* 牛の群れ、*predupetu* 牛ふん、堆肥、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodaplido* 狩りをする、*prodaplidobi* 猟師、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prodavimo* 牧畜、*prudebape* ひれ、*prudedi* 水族館、水槽、*prudesi* 釣り針、*prudevi* 釣りをする、魚をとる、*prudevimo* 漁業、釣り。
+**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*predubi* カウボーイ、牛追い、*predubute* 雄牛、*preduki* 牛類、*predunuso* 牛の群れ、*predupetu* 牛ふん、堆肥、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodakezi* 寓話、*prodaplido* 狩りをする、*prodaplidobi* 猟師、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prodavimo* 牧畜、*prudebape* ひれ、*prudedi* 水族館、水槽、*prudesi* 釣り針、*prudevi* 釣りをする、魚をとる、*prudevimo* 漁業、釣り。
 
 ## R-L：植物
 

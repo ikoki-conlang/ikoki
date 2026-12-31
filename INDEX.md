@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 ## Where to go
 
@@ -11,7 +11,7 @@ _Version 0.064a_
 | know what this is | [README](README.md) |
 | start learning | [Welcome](community/welcome.md), then the [learning path](community/learning-path.md) |
 | learn how to say the sounds | [Phonology](docs/02-phonology.md) |
-| take a course from zuro | [Ten lessons](study-and-examples/lessons/README.md) |
+| texamesi a course from zuro | [Ten lessons](study-and-examples/lessons/README.md) |
 | talk about anime, games and RPG | [The geek pack](study-and-examples/basic/geek-pack.md) |
 | learn the first words | [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md) |
 | read the grammar | [Grammar system](docs/06-grammar-system.md) |

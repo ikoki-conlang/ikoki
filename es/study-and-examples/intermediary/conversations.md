@@ -81,7 +81,7 @@
 |---|---|
 | Uku da kihe gi uvima? | ¿Esta lengua es difícil? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | No. Existe una regla: A es el mayor, y U es el menor. |
-| Tona, tonaru, tuni, tuno, tunu. | Hora, minuto, momento, instante, segundo. |
+| Tona, tonaru, tuni, tuniru, tunu. | Hora, minuto, momento, instante, segundo. |
 | Afimu bre! La ufa pa kuho? | ¡Bonito de oír! ¿Y el opuesto de una palabra? |
 | Oki di pa ita su ati. Asu ga usa. | Léela del fin hasta el comienzo. Abrir se vuelve cerrar. |
 | Te ike aprihi, pi na ote. | Voy a aprender una fila, todos los días. |
@@ -303,7 +303,7 @@
 | Ba gi okidibi. La be? | Soy bibliotecaria. ¿Y tú? |
 | Bam belu gi vebubi, la bam bulo gi evibi. | Mi padre es zapatero y mi hermano es salvavidas. |
 | To mi gi kubabi. | Yo quería ser comediante. |
-| Uku be gi ve tesi? | ¿Eres puntual? |
+| Uku be gi ve tonakera? | ¿Eres puntual? |
 | Ha, lo bam voma gi hukoplilgibi. | Sí, pero mi jefe es gruñón. |
 
 ## Hacer la maleta

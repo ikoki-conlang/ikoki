@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,14 +40,31 @@ _バージョン0.064a_
 | *aitu* | 準備する | *utia* | 即興でする |
 | *aiti* | 確認する | *itia* | 取り消す |
 
+## T-M：今と午後
+
+時間と気持ち。いま生きている時。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **I** |  |  |  |  | *timu* 現在 |
+| **U** | *tuma* 午後 |  |  |  |  |
+
+## T-P：締め切りと速さ
+
+時間と物質。することで計る時間。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  |  |  | *tapu* 期限 |
+| **U** | *tupa* 速さ |  |  |  |  |
+
 ## T-K：予想と研究
 
 時間と知識。
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taka* 予報 | *take* 期待 |  |  |  |
-| **E** |  |  | *teki* 講座 |  | *teku* 授業 |
+| **A** | *taka* 予報、予測 |  |  |  |  |
 
 **もっと長い単語：** *takavu* 言い当てる。
 
@@ -99,12 +116,12 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tasa* 周期 | *tase* 一日の行程 | *tasi* 期間 | *taso* 期限 |  |
-| **E** | *tesa* カレンダー | *tese* 手帳 | *tesi* 時間割 | *teso* 順番 |  |
-| **I** | *tisa* 初演 | *tise* 始まり | *tisi* 続く長さ | *tiso* 閉会 |  |
-| **O** |  |  | *tosi* 速さ | *toso* 時間がかかる | *tosu* 遅れ |
+| **A** | *tasa* 周期、サイクル |  | *tasi* 期間 |  |  |
+| **E** |  | *tese* 手帳、予定表 |  | *teso* 順番、番 |  |
+| **I** | *tisa* 初演、初登場 |  | *tisi* 続く長さ |  |  |
+| **O** |  |  |  | *toso* 時間がかかる |  |
 
-**もっと長い単語：** *tisavi* 初公開する、*tisevi* 開業する。
+**もっと長い単語：** *tisavi* 初公開する。
 
 ## T-F：いつ
 
@@ -112,7 +129,7 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *tifa* 将来 | *tife* 後ほど | *tifi* 現在は | *tifo* 最近 | *tifu* 昔 |
+| **I** | *tifa* 将来 |  | *tifi* 現在は |  | *tifu* 昔、かつて |
 
 ## T-H：物事の起こり方
 
@@ -130,13 +147,13 @@ _バージョン0.064a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tana* 永遠 | *tane* 千年紀 | *tani* 時代 | *tano* 週 | *tanu* 大昔、古代 |
-| **E** | *tena* 学期（半年） |  | *teni* 過去 | *teno* 二週間 |  |
-| **I** | *tina* 遠い未来 | *tine* 時（とき）、時間 |  | *tino* 午後 |  |
-| **O** | *tona* 時間（一時間） |  | *toni* 現在 | *tono* 世紀 | *tonu* 年 |
-| **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
+| **A** | *tana* 永遠 |  | *tani* 時代 | *tano* 週 | *tanu* 大昔、古代 |
+| **E** |  |  | *teni* 過去 | *teno* 二週間 |  |
+| **I** | *tina* 遠い未来 | *tine* 時（とき）、時間 |  |  |  |
+| **O** | *tona* 時間（一時間） |  |  | *tono* 世紀 | *tonu* 年 |
+| **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） |  | *tunu* 秒 |
 
-**もっと長い単語：** *tanosodi* 週末、*tenikeyi* 考古学、*tenira* 恐竜、*tinevade* 時間旅行、タイムトラベル、*tonaru* 分（ふん）、*tonugemi* 正月、新年、*tunename* 月謝。
+**もっと長い単語：** *tanosodi* 週末、*tenibayo* 化石、*tenikeyi* 考古学、*tenira* 恐竜、*teniru* 最近、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
 
 ## T-D：気候と季節
 
@@ -172,6 +189,8 @@ _バージョン0.064a_
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **E** | *texa* 未来 |  |  |  |  |
+
+**もっと長い単語：** *texamesi* 期待、*texaru* 後ほど。
 
 ## T-Z：運と永続
 

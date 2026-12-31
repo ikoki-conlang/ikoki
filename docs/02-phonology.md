@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 ## Overview
 
@@ -113,7 +113,7 @@ Between two vowels the mirror also appears: *irka*, to receive, is *akri*, to gi
 
 Vowels do not glide. English speakers tend to say *e* as in *day* and *o* as in *go*, sliding into another vowel; here the mouth stays still. An open *e* or *o*, as in *bet* or in Portuguese *pé* and *pó*, does not change the meaning of any word.
 
-An unstressed vowel is never weakened. The last vowel often carries the degree, so *tona*, hour, and *tuno*, instant, must sound different to the end.
+An unstressed vowel is never weakened. The last vowel often carries the degree, so *tona*, hour, and *tuniru*, instant, must sound different to the end.
 
 ## Prosody
 

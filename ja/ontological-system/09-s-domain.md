@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.064a_
+_バージョン0.065a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.064a_
 | **O** | *soka* 鏡 | *soke* イラストレーター |  | *soko* 絵をかく | *soku* 映画 |
 | **U** |  |  |  | *suko* 画面 | *suku* 写真家 |
 
-**もっと長い単語：** *sakubu* エキストラ、*sekikuho* 記号、*sekivu* 落書きする、落書き、*sikekoni* QRコード、*sikesi* 写真立て、*sokubi* 映画監督、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
+**もっと長い単語：** *sakubu* エキストラ、*sekikuho* 記号、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekoni* QRコード、*sikesi* 写真立て、*sokubi* 映画監督、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
 
 ## S-B：物理
 

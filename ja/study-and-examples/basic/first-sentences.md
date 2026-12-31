@@ -38,7 +38,7 @@
 | Diso gi usina. | 家は小さいです。 |
 | Priso gi aditu. | コーヒーは熱いです。 |
 | Pilo gi utida. | 水は冷たいです。 |
-| Afimu tino! | こんにちは！ |
+| Afimu tuma! | こんにちは！ |
 | Igli! | ありがとう！ |
 | Ha, ba ake. | はい、知っています。 |
 | Hu mi. | いやです。 |
@@ -438,7 +438,7 @@
 | Xiva gi umifa, alu telu to izu. | 雨が降ったので、道が混んでいます。 |
 | To iga vido ape dopu. | 市場の近くに車を止めました。 |
 | Ope xo uta dovu. | 橋のあとで左に曲がって。 |
-| Ba evu pi tuza, pi tino la pi eto. | 私は朝も、午後も、夜も働きます。 |
+| Ba evu pi tuza, pi tuma la pi eto. | 私は朝も、午後も、夜も働きます。 |
 | Li be kre uno oxiko, ba ma evi. | 問題があれば、手伝えます。 |
 | Li gi utida, usa dato. | 寒ければ、窓を閉めて。 |
 | Alimu gi anisu efe umila. | 勇気は恐れより大きいです。 |

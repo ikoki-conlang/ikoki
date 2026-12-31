@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.065a (December 2026)
+
+Time, documents and study are in order.
+
+- **57 new compounds:** *tunekahe* calendar, *tonakera* schedule, *vimotine* journey.
+- **Series you can guess:** sciences end in *keyi* (*nokikeyi* mathematics, *birokeyi* biology), and stories in *kezi* (*prodakezi* fable, *luzokezi* epic).
+- **Easy to remember:** *otenoki* date, *kahekohi* title, *tenibayo* fossil.
+- **14 short words and phrases** also changed, such as *tuma* afternoon, *tapu* deadline, *daki* class. Good afternoon is now *afimu tuma*.
+- **Two new families:** *T-M* now and the afternoon, *T-P* deadline and speed.
+- **Translator:** in English it tells apart a present (gift) from the present (time), a musical note from a written one, and a course at school from a ship's course; "what does this mean?" now comes out right.
+
 ## 0.064a (December 2026)
 
 Food, the kitchen and the farm are in order.

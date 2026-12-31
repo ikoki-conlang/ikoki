@@ -88,7 +88,7 @@ Empieza aquí. Aprende un grupo por día, y di cada palabra en voz alta.
 |---|---|
 | *ote* | día |
 | *tuza* | mañana (parte del día) |
-| *tino* | tarde (parte del día) |
+| *tuma* | tarde (parte del día) |
 | *eto* | noche |
 | *tizi* | hoy |
 | *atizu* | mañana (el día siguiente) |

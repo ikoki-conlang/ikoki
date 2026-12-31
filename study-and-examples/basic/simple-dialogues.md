@@ -61,6 +61,6 @@ Read both parts aloud, then change the names, the place and the time.
 | Bem boli gi iki? | How is your son? |
 | Afemu! Bi ti pri ike gori. | Great! He is learning music. |
 | Ba gle gori. | I like music. |
-| Uku ma ade atizu, pi tino? | Can you come tomorrow, in the afternoon? |
+| Uku ma ade atizu, pi tuma? | Can you come tomorrow, in the afternoon? |
 | Ha, igli. Su atizu! | Yes, thank you. See you tomorrow! |
 | Su atizu. Opizo pu be! | See you tomorrow. Peace to you! |

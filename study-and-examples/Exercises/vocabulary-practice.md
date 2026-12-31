@@ -6,7 +6,7 @@
 
 ## Complete the row, from A to U
 
-1. *kida* doctorate, *kide* master's degree, *kidi* undergraduate degree, **?**, *kidu* elementary school
+1. *kida* doctorate, *ekikeyi* master's degree, *kidi* undergraduate degree, **?**, *kidu* elementary school
 2. *nisa* kilometer, *nise* meter, *nisi* measure, **?**, *nisu* millimeter
 3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
 4. *ponesa* big heap, *pone* heap, *papu* pile, **?**, *busonesu* handful
@@ -17,7 +17,7 @@
 
 <details><summary>Answers</summary>
 
-1. *kido*, high school
+1. *izidako*, high school
 2. *niso*, centimeter
 3. *puki*, seasoning
 4. *pono*, small heap

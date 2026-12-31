@@ -9,7 +9,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Da kihe gi uxisa. | This language is short. | Esta língua é curta. |
-| Na uno kuho gi usina, la kre kosi. | Every word is small, and has a meaning. | Cada palavra é pequena, e tem um sentido. |
+| Na uno kuho gi usina, la kre kamu. | Every word is small, and has a meaning. | Cada palavra é pequena, e tem um sentido. |
 | Le, aipe ese ipo kuho. | So, respect the pause between the words. | Então, respeite a pausa entre as palavras. |
 | Eko pe igo. | Speak without hurry. | Fale sem pressa. |
 | Bi gi urima. Bi iri urima. | He is sad. He is a sad person. | Ele está triste. Ele é triste. |
@@ -47,7 +47,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Diso gi usina. | The house is small. | A casa é pequena. |
 | Priso gi aditu. | The coffee is hot. | O café está quente. |
 | Pilo gi utida. | The water is cold. | A água está fria. |
-| Afimu tino! | Good afternoon! | Boa tarde! |
+| Afimu tuma! | Good afternoon! | Boa tarde! |
 | Igli! | Thank you! | Obrigado! |
 | Ha, ba ake. | Yes, I know. | Sim, eu sei. |
 | Hu mi. | I don't want to. | Eu não quero. |
@@ -447,7 +447,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Xiva gi umifa, alu telu to izu. | The traffic is bad because it rained. | O trânsito está ruim porque choveu. |
 | To iga vido ape dopu. | I stopped the car near the market. | Eu parei o carro perto do mercado. |
 | Ope xo uta dovu. | Turn left after the bridge. | Vire à esquerda depois da ponte. |
-| Ba evu pi tone, pi tino la pi eto. | I work in the morning, in the afternoon and at night. | Eu trabalho de manhã, de tarde e de noite. |
+| Ba evu pi tone, pi tuma la pi eto. | I work in the morning, in the afternoon and at night. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | If you have a problem, I can help. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa dato. | If it is cold, close the window. | Se fizer frio, feche a janela. |
 | Alimu gi fe anisu efe umila. | Courage is greater than fear. | A coragem é maior do que o medo. |
@@ -528,7 +528,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kare ite gi upifa. | The causes are still unknown. | As causas ainda são desconhecidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | The president traveled to China, where he will sign an agreement. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | The unemployment rate fell for the third time in a row. | A taxa de desemprego caiu pela terceira vez seguida. |
-| Made to tisevi diye. | The hospital was inaugurated by the governor. | O hospital foi inaugurado pelo governador. |
+| Made to asutivi diye. | The hospital was inaugurated by the governor. | O hospital foi inaugurado pelo governador. |
 | Ekibi to agi mule, pu ifo nama. | The teachers began a strike, for better wages. | Os professores começaram uma greve, por salários melhores. |
 | So ini bito to aivi pi muli. | More than a thousand people took part in the protest. | Mais de mil pessoas participaram do protesto. |
 | Nim to homavi hixi, lo bi oha hoxi. | The suspect was arrested, but denies the crime. | O suspeito foi preso, mas nega o crime. |
@@ -556,7 +556,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Emu ita da kiga su atizu. | I need to finish this report by tomorrow. | Preciso terminar este relatório até amanhã. |
-| Nim to ota hadi pu tano una si tona une pi tino. | The meeting was postponed to Thursday at three in the afternoon. | A reunião foi adiada para quinta-feira às três da tarde. |
+| Nim to ota hadi pu tano una si tona une pi tuma. | The meeting was postponed to Thursday at three in the afternoon. | A reunião foi adiada para quinta-feira às três da tarde. |
 | Voma to emo vi na adi fe ito. | The boss asked everyone to arrive earlier. | O chefe pediu que todos chegassem mais cedo. |
 | Oko bito evu pi da vemi? | How many people work in this company? | Quantas pessoas trabalham nesta empresa? |
 | Ba evu uvu alu hu gle kre voma. | I work for myself because I don't like having a boss. | Trabalho por conta própria porque não gosto de ter chefe. |
@@ -798,7 +798,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Kiyu kre uno uziha. | The scientist has a doubt. | O cientista tem uma dúvida. |
 | Bi adru kiru. | He creates a hypothesis. | Ele cria uma hipótese. |
-| Bi avu kiye, la isivi nas. | He does an experiment, and measures everything. | Ele faz um experimento, e mede tudo. |
+| Bi avu kiyosi, la isivi nas. | He does an experiment, and measures everything. | Ele faz um experimento, e mede tudo. |
 | Li hori gi efa, bi go kiru, hu hori. | If the result is different, he changes the hypothesis, not the result. | Se o resultado é outro, ele muda a hipótese, não o resultado. |
 | Kira hu gi hiru: di kre hire. | A theory is not a guess: it has evidence. | Uma teoria não é um palpite: ela tem evidência. |
 | Uni la uni gi una, pi tri zido. | Two and two are four, on any planet. | Dois e dois são quatro, em qualquer planeta. |
@@ -809,7 +809,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Nema adi ape nela. | The price gets close to the resistance. | O preço chega perto da resistência de preço. |
 | Di nolavi, po ze nuni. | It breaks out, with high volume. | Ele rompe, com volume negociado alto. |
-| Ba ogi tiso pa nili. | I wait for the close of the candle. | Eu espero o encerramento do candle. |
+| Ba ogi usati pa nili. | I wait for the close of the candle. | Eu espero o encerramento do candle. |
 | Niyi aru pi nuti duno ono. | The entry signal appears on the fifteen-minute time frame. | O sinal de entrada surge no tempo gráfico de quinze. |
 | Ba ikri nena. | I buy one lot. | Eu compro um lote. |
 | Ba aisu nitu zos nelu. | I place the stop loss below the support. | Eu coloco o stop loss embaixo do suporte de preço. |
@@ -829,7 +829,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Dopu hu ake ka be gi. | The market does not know who you are. | O mercado não sabe quem você é. |
 | Nani aipa ba. Nema hu aipa. | The size of the position depends on me. The price does not. | O tamanho da posição depende de mim. O preço não depende. |
 
-## Piano lesson · Teku Pa Goge
+## Piano lesson · Daki Pa Goge
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -1016,9 +1016,9 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Kodi to akivi hosa. | The student memorized the verbs. | O estudante memorizou os verbos. |
+| Dakobi to akivi hosa. | The student memorized the verbs. | O estudante memorizou os verbos. |
 | Ekibi to iko kuhonuso pi kiha. | The teacher wrote a sentence on the blackboard. | A professora escreveu uma frase na lousa. |
-| Bi to ukri kuda pi kade. | He got a perfect score in mathematics. | Ele tirou nota dez em matemática. |
+| Bi to ukri kuda pi nokikeyi. | He got a perfect score in mathematics. | Ele tirou nota dez em matemática. |
 
 ## The final · Goda
 
@@ -1092,7 +1092,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bem boli gi iki? | How is your son? | Como está o seu filho? |
 | Afemu! Bi ti pri ike gori. | Great! He is learning music. | Ótimo! Ele está aprendendo música. |
 | Ba gle gori. | I like music. | Eu gosto de música. |
-| Uku ma ade atizu, pi tino? | Can you come tomorrow, in the afternoon? | Você pode vir amanhã, à tarde? |
+| Uku ma ade atizu, pi tuma? | Can you come tomorrow, in the afternoon? | Você pode vir amanhã, à tarde? |
 | Ha, igli. Su atizu! | Yes, thank you. See you tomorrow! | Sim, obrigado. Até amanhã! |
 | Su atizu. Opizo pu be! | See you tomorrow. Peace to you! | Até amanhã. Paz para você! |
 
@@ -1173,7 +1173,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Uku da kihe gi uvima? | Is this language difficult? | Esta língua é difícil? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | No. There is a rule: A is the biggest, and U is the smallest. | Não. Existe uma regra: A é o maior, e U é o menor. |
-| Tona, tonaru, tuni, tuno, tunu. | Hour, minute, moment, instant, second. | Hora, minuto, momento, instante, segundo. |
+| Tona, tonaru, tuni, tuniru, tunu. | Hour, minute, moment, instant, second. | Hora, minuto, momento, instante, segundo. |
 | Afimu bre! La ufa pa kuho? | Beautiful to hear! And the opposite of a word? | Bonito de ouvir! E o oposto de uma palavra? |
 | Oki di pa ita su ati. Asu ga usa. | Read it from the end to the beginning. Open becomes close. | Leia ela do fim até o começo. Abrir vira fechar. |
 | Te ike aprihi, pi na ote. | I am going to learn one row, every day. | Vou aprender uma fileira, todos os dias. |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.064a_
+_Versão 0.065a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -72,10 +72,11 @@ Lugar e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daka* universidade | *dake* faculdade |  | *dako* escola, colégio | *daku* creche |
-| **I** | *dika* campus | *dike* auditório | *diki* laboratório | *diko* estúdio | *diku* cabine |
+| **A** | *daka* universidade |  | *daki* aula, lição | *dako* escola, colégio | *daku* creche |
+| **I** | *dika* campus |  | *diki* laboratório |  | *diku* cabine |
+| **U** | *duka* aprovação na escola |  |  |  |  |
 
-**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobu* calouro, novato da escola, kouhai, *dakohi* matrícula, inscrição, *dakoplasi* matricular, inscrever, *dakova* evasão escolar.
+**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobera* recuperação na escola, *dakobi* estudante, *dakobu* calouro, novato da escola, kouhai, *dakodave* curso, *dakohi* matrícula, inscrição, *dakoplasi* matricular, inscrever, *dakosa* faculdade, *dakova* evasão escolar, *dukavi* aprovar o aluno.
 
 ## D-B: Cidade e território
 
@@ -89,7 +90,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debakeyi* física, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 

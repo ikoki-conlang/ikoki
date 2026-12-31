@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.064a_
+_Versión 0.065a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ Cantidad y conocimiento.
 | **O** | *noka* millar | *noke* centena | *noki* número | *noko* decena | *noku* cifra |
 | **U** |  |  |  |  | *nuku* pizca |
 
-**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador.
+**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokikeyi* matemática, *nokikopi* ficha.
 
 ## N-B: Economía
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.064a_
+_Versión 0.065a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -95,9 +95,9 @@ Materia y tiempo.
 |---|---|---|---|---|---|
 | **E** |  |  |  |  | *petu* basura |
 | **I** |  |  | *piti* negociación |  |  |
-| **O** | *pota* fósil | *pote* óxido, herrumbre | *poti* residuo | *poto* ceniza | *potu* hollín |
+| **O** |  | *pote* óxido, herrumbre |  | *poto* ceniza |  |
 
-**Palabras más largas:** *potevi* oxidarse.
+**Palabras más largas:** *petusi* residuo, *potevi* oxidarse.
 
 
 ## P-B: Madera y fibra
@@ -132,7 +132,7 @@ Materia y ritmo.
 | **O** |  |  | *pogi* fuego |  |  |
 | **U** | *puga* fogata | *puge* llama (del fuego) |  | *pugo* brasa | *pugu* chispa |
 
-**Palabras más largas:** *pogidori* rúcula, *pogihi* fuegos artificiales, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar, *pugesu* encendedor.
+**Palabras más largas:** *pogidori* rúcula, *pogihi* fuegos artificiales, *pogipano* hollín, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar, *pugesu* encendedor.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -199,7 +199,7 @@ Materia y lugar.
 | **O** |  |  |  |  | *podu* montaña |
 | **U** |  |  |  | *pudo* piedra |  |
 
-**Palabras más largas:** *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedivavo* pala, *pedivi* cavar, *pidegeba* canica, bolita, *pudodega* losa, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudoseki* mosaico, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
+**Palabras más largas:** *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedivavo* pala, *pedivi* cavar, *pidegeba* canica, bolita, *pudodega* losa, *pudokeyi* geología, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudoseki* mosaico, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
 
 ## P-L: Agua, aceite y hielo
 

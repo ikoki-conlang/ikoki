@@ -6,7 +6,7 @@
 
 ## Completa la fila, de A a U
 
-1. *kida* doctorado, *kide* maestría, *kidi* carrera universitaria, **?**, *kidu* escuela primaria
+1. *kida* doctorado, *ekikeyi* maestría, *kidi* carrera universitaria, **?**, *kidu* escuela primaria
 2. *nisa* kilómetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
 3. *prafa* harina, *prafe* sal, *prafi* ingrediente, **?**, *prafu* levadura
 4. *ponesa* montón grande, *pone* montón, *papu* pila (de cosas), **?**, *busonesu* puñado
@@ -17,7 +17,7 @@
 
 <details><summary>Respuestas</summary>
 
-1. *kido*, escuela secundaria
+1. *izidako*, escuela secundaria
 2. *niso*, centímetro
 3. *puki*, condimento
 4. *pono*, montoncito

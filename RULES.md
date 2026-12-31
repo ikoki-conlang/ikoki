@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.064a. Public domain (CC0).
+Version 0.065a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -88,7 +88,7 @@ These are the rules of the language as it is today, with every word family. It i
 ### Vowels measure, consonants give the subject
 
 - THE SPECTRUM OF THE VOWELS, the law of the language: A is the most, E is one degree below, I is the center, O is one degree below the center, U is the least. A goes down to U without skipping: from big to small, from light to dark, from high to low, from strong to weak, from future to past, from beginning to end.
-- It works in the first and the last vowel of two-syllable words. I is the center of the row: the general name, or the most typical case. Example: *tona* hour, *tonaru* minute, *tuni* moment, *tuno* instant, *tunu* second.
+- It works in the first and the last vowel of two-syllable words. I is the center of the row: the general name, or the most typical case. Example: *tona* hour, *tonaru* minute, *tuni* moment, *tuniru* instant, *tunu* second.
 - The scale holds in the endings, in the mold of opposites and in the rows with a natural measure: *pranera* watermelon, *praneri* melon, *praneru* cherry, a big fruit, a medium one and a small one. In the bricks the vowel does not measure: there the most distinct sound wins.
 - To create a word, first choose the axis of the row, then put each idea in its degree. A free slot is not a reason: if the degree does not fit, the word goes to another row or stays long.
 - Consonants, one subject each: P matter (relation, in the grammar), T time, K knowledge, B person: the body, the family and life, M will and feeling, G rhythm: music, games and the course of things, V doing: action, work and the things people use, R life and state, S form and limit, F comparison, H certainty and speech, N quantity, D place, L connection and living together, X side, Y depth, Z height.
@@ -183,7 +183,7 @@ These are the rules of the language as it is today, with every word family. It i
 - SINGLE WORD FIRST. A thing with a name of its own has a single word, taken from the root of the family with an ending, even if it gets longer: *duheri* jellyfish, *prukusi* mate (chimarrão). First, look for a free CVCV place in the right row; only without one does it take the ending.
 - SERIES ARE COMPOUNDS. The end of the word is the name of the series: *beri* makes the doctors (*bosiberi* ophthalmologist, *badeberi* cardiologist), *kopi* makes the papers (*berikopi* medical certificate, *novakopi* sales receipt), *beha* and *boru* make the diseases (*bodabeha* gastritis, *protuboru* dengue).
 - *PA* STAYS for possession, for place names and for what does not have a clear compound yet: *kopo pa naye* debit card, *viseru pa prusu* teaspoon.
-- Existing series: days, months and planets with a number; organ + *beri*; thing + *kime*; *vo* + animal; fruit + *dire*, the tree that gives the fruit: *prene dire* apple tree; *ohilo* and *tise pa tra* + place; *moba* + what happens to the king in chess; notes, degrees and keys with a number; the four corners between north, south, east and west.
+- Existing series: days, months and planets with a number; organ + *beri*; thing + *kime*; *vo* + animal; fruit + *dire*, the tree that gives the fruit: *prene dire* apple tree; *ohilo* and *asuti pa tra* + place; *moba* + what happens to the king in chess; notes, degrees and keys with a number; the four corners between north, south, east and west.
 - These are not compounds, they are grammar: *ve* and *pe* with a quality, *gra* and *gro* with a measure, *gru* with a tiny piece, *pa* with possession, *ilo* for making something become, *afimu* and *umifa* with a sense.
 - A compound has three pieces at most. A new series is born as a compound, without *pa*.
 - Compounds no longer have a limit in the dictionary: they are the way to rare and specific words.
@@ -299,7 +299,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Number or quantity, *efa*, judgment, size, color, noun: *afimu usina sifa diso*, a good small white house.
 - A quality with a degree also comes before: *fe uxisa dave*, a shorter way. It only comes after when it brings a comparison: *huko fe usina efe bi to mi*, a smaller voice than she wanted.
 - *akiru* beautiful to see, *afimu bre* to hear, *afimu bro* good-smelling, *afimu bru* tasty, *afimu bra* soft to the touch. Bad: *umifa*.
-- A quality made from a noun takes *ve* or *pe*: *avivu* busy, with tasks; *ve tahu* random, with chance; *ve sepa* poisonous; *ve eribo* painful; *pe take* unexpected, without expectation. Homeless is *upe diso*, just as *upe vibe* is naked.
+- A quality made from a noun takes *ve* or *pe*: *avivu* busy, with tasks; *ve tahu* random, with chance; *ve sepa* poisonous; *ve eribo* painful; *pe texamesi* unexpected, without expectation. Homeless is *upe diso*, just as *upe vibe* is naked.
 
 #### An action with two things
 
@@ -322,7 +322,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 #### When nobody says who did it
 
-- There is no passive voice. If someone does it, they become the subject: *mibevoma to tisevi diye*, the hospital was inaugurated by the governor. If not, use *nim*: *nim to aili ba*, I was hired. The state that remains is *ve* + action, or a quality: *desi gi oviso*, the door is closed.
+- There is no passive voice. If someone does it, they become the subject: *mibevoma to asutivi diye*, the hospital was inaugurated by the governor. If not, use *nim*: *nim to aili ba*, I was hired. The state that remains is *ve* + action, or a quality: *desi gi oviso*, the door is closed.
 
 #### States and ways of being
 
@@ -352,7 +352,7 @@ These are the rules of the language as it is today, with every word family. It i
 - For ten years, ten years ago: *sa* + time. *Ba afli ada sa duno tonu*, I have lived here for ten years; *bi to iko sa ne tonu*, he wrote it many years ago. In some time from now: *uta* + time.
 - Duration: *ete duna tonaru*, for forty minutes. For a long time is *etu*.
 - Rate: *pi na* + time. *Duno uni tona pi na ote*, twelve hours a day.
-- Clock: *si tona une pi tino*, at three in the afternoon. *Gi tona duno tonaru dune*, it is ten thirty. *Tona gi oko?* What time is it?
+- Clock: *si tona une pi tuma*, at three in the afternoon. *Gi tona duno tonaru dune*, it is ten thirty. *Tona gi oko?* What time is it?
 - Weather takes *gi*: *gi aditu*, it is hot; *gi utida*, it is cold.
 - Days and months are numbers: *tano uno* Monday, *tano enu* Sunday; *tune uno* January.
 
@@ -442,7 +442,7 @@ These are the rules of the language as it is today, with every word family. It i
   bill: *nome* bill (to pay), *namo* the banknote. Account: *naye* at the bank. Grade: *kudi* at school. Note: *gihi* in music. Letter: *kiso* in the mail, *kehu* in the alphabet. Card: *gimosi* for playing.
   candle: *zuro* candle, *nili* on a price chart. Current: *yele* in the river, *sute* electric. Net: *kena* the network. Bank: *duha* bank; a bench is *dasu*. Light: *zare* the thing, *uzisa* not heavy, *abisu* not dark.
 - To live is *birovi*, the action of life. To reside is *afli*, and *ere* is only to stay the same.
-- To make sense is *kre kosi*, to have meaning. To be part is *gi naso pa*. To please is *ilo gle*, to make someone like.
+- To make sense is *kre kamu*, to have meaning. To be part is *gi naso pa*. To please is *ilo gle*, to make someone like.
 - Contracts and deadlines do not "expire" on someone, they end: *ita*. To pass a test is to win it: *ifu ikehi*.
 - Safe, the quality, is *ativu*. The insurance people pay for is *eflihe*, the paper that protects.
 - Ready is *odino*; *eti* is already. To call by phone is *kalovi*; to turn on the light is *ukli*.
@@ -477,7 +477,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **P-P**, matter and portions, matter + matter. A: *papi* matter, *papu* pile. E: *pepo* slice. I: *pipa* portion. U: *pupa* piece.
 - P-R is not used: *para* and *pra* sound almost the same.
 - **P-S**, metals and alloys, matter + form. An alloy is mixed metal, so it gains a syllable. A: *paso* metal, *pasu* iron. E: *peso* copper. O: *posu* gold.
-- **P-T**, what time leaves behind, matter + time. E: *petu* trash. I: *piti* negotiation. O: *pota* fossil, *pote* rust, *poti* residue, *poto* ash, *potu* soot.
+- **P-T**, what time leaves behind, matter + time. E: *petu* trash. I: *piti* negotiation. O: *pote* rust, *poto* ash.
 - **P-V**, building material, glue and paint, matter + action: what is used to make things. A: *pava* concrete, *pavi* ceramic, *pavu* tile. E: *peve* resin, *pevo* paint. I: *piva* glue. O: *povi* wax.
 - **P-X**, silver, matter + side. E: *pexu* silver. I: *pixi* position in the contest.
 - **P-Y**, jewels and precious stones, matter + depth: what comes from the depths. A: *paya* diamond, *paye* pearl, *payi* crystal, *payu* marble. U: *puyo* sand.
@@ -489,14 +489,16 @@ These are the rules of the language as it is today, with every word family. It i
 - Climate (T-D) is a table: the first vowel is the temperature, from very hot (A) to cold (U); the last one says what it is: A strong event, E mild event, I quality, O state, U season. *tadu* spring (season), *todu* autumn. The bricks stay outside the key: *tide* summer, *tedu* winter, *toda* cloud, *tudo* snow.
 - **T-B**, ages, time + person. A the stage of life, E the generation. A: *tabe* adulthood, *tabi* stage of life, *tabo* adolescence. E: *tebi* generation.
 - **T-D**, climate and seasons, time + place. A: *tada* hurricane, *tade* storm, *tado* drought, *tadu* spring (season). E: *teda* heat wave, *tede* sultry heat, *tedo* frost, *tedu* winter. I: *tida* gale, *tide* summer, *tidi* climate, *tido* clear sky, *tidu* season. O: *toda* cloud, *tode* fog, *todo* breeze, *todu* autumn. U: *tuda* blizzard, *tudo* snow.
-- **T-F**, when, time + comparison. I goes from future to past. I: *tifa* in the future, *tife* afterward, *tifi* currently, *tifo* recently, *tifu* formerly.
+- **T-F**, when, time + comparison. I: *tifa* in the future, *tifi* currently, *tifu* formerly.
 - **T-G**, the life of a product, time + rhythm. A from launch to decommissioning, E manufacturing. A: *taga* launch, *tagi* functioning, *tago* maintenance, *tagu* decommissioning. E: *tega* innovation, *tegi* manufacturing.
 - **T-H**, how things happen, time + speech. A from destiny to chance, E the phenomenon, I the occasion. A: *taha* destiny, *tahe* event, *tahi* circumstance, *taho* coincidence, *tahu* chance. E: *tehi* phenomenon. I: *tihi* time.
-- **T-K**, forecast and study, time + knowledge. A what is known about the future, E the time to study. A: *taka* forecast, *take* expectation. E: *teki* course, *teku* class.
+- **T-K**, forecast and study, time + knowledge. A: *taka* forecast.
 - **T-L**, wind, rain and lightning, time + connection. A: *tala* tornado, *talo* whirlwind. E: *tela* storm with rain, *telu* rain. I: *tili* thunder, *tilo* wind. O: *toli* lightning.
-- **T-N**, measures of time, time + quantity. A: *tana* eternity, *tane* millennium, *tani* era, *tano* week, *tanu* distant past. E: *tena* semester, *teni* past, *teno* fortnight. I: *tina* distant future, *tine* time, *tino* afternoon. O: *tona* hour, *toni* present (time), *tono* century, *tonu* year. U: *tune* month, *tuni* moment, *tuno* instant, *tunu* second.
+- **T-M**, now and the afternoon, time + feeling: the hour being lived. I: *timu* present (time). U: *tuma* afternoon.
+- **T-N**, measures of time, time + quantity. A: *tana* eternity, *tani* era, *tano* week, *tanu* distant past. E: *teni* past, *teno* fortnight. I: *tina* distant future, *tine* time. O: *tona* hour, *tono* century, *tonu* year. U: *tune* month, *tuni* moment, *tunu* second.
+- **T-P**, deadline and speed, time + matter: time measured in what is done. A: *tapu* deadline. U: *tupa* speed.
 - **T-R**, the cycle of nature, time + life. A the food chain, E the environment. A: *tara* predator, *tare* omnivore, *tari* food chain, *taro* herbivore, *taru* decomposer. E: *tera* biodiversity, *tere* ecosystem, *teri* natural environment, *tero* pollution, *teru* deforestation.
-- **T-S**, deadlines and speed, time + form. A the period, E the schedule, I duration, O speed. A: *tasa* cycle, *tase* journey, *tasi* period, *taso* deadline. E: *tesa* calendar, *tese* agenda, *tesi* schedule, *teso* shift. I: *tisa* premiere, *tise* opening, *tisi* duration, *tiso* closing. O: *tosi* speed, *toso* to take long, *tosu* delay.
+- **T-S**, deadlines and speed, time + form. A: *tasa* cycle, *tasi* period. E: *tese* agenda, *teso* shift. I: *tisa* premiere, *tisi* duration. O: *toso* to take long.
 - **T-V**, events, time + doing. A to solve, E challenge and relief, I the situation, from what opens the way to what closes it. A: *tavo* to solve. E: *teve* challenge, *tevo* truce. I: *tiva* opportunity, *tive* change, *tivi* situation, *tivo* obstacle, *tivu* crisis.
 - **T-Z**, luck and permanence, time + height. A: *taza* prosperity, *taze* good times, *tazi* fortune, *tazo* setback, *tazu* adversity. E: *tezi* permanence, *tezo* impermanence, *tezu* finitude. I: *tizi* today. U: *tuza* morning.
 - **T-T**, clocks, time + time. A: *tata* tower clock, *tate* clock, *tatu* wristwatch. E: *tete* pendulum.
@@ -507,21 +509,21 @@ These are the rules of the language as it is today, with every word family. It i
 - K is knowledge: what is known, written and programmed.
 - **K-B**, fiction, knowledge + person. A: *kaba* science fiction, *kabe* high fantasy, *kabi* fiction, *kabo* horror (genre), *kabu* slice of life. E: *keba* hero, *kebe* protagonist, *kebi* character, *kebo* supporting character, *kebu* villain. I: *kibi* computer equipment. O: *koba* season (of a series), *kobe* episode, *kobi* scene, *kobo* excerpt, *kobu* subtitle. U: *kuba* comedy, *kube* adventure, *kubi* genre (of story), *kubo* drama, *kubu* tragedy.
 - **K-B**, fiction, in the vowel A, from the world farthest from ours to the nearest: *kaba* science fiction, *kabe* high fantasy, *kabi* fiction, *kabo* horror (genre), *kabu* slice of life.
-- **K-D**, studies, knowledge + place. A the exact sciences, E the sciences of life and earth, I the degrees, O who knows, from the doctor to the layperson, U the grades. A: *kada* philosophy, *kade* mathematics, *kadi* school subject, *kado* physics, *kadu* chemistry. E: *keda* psychology, *kede* medicine, *kedi* biology, *kedo* geography, *kedu* geology. I: *kida* doctorate, *kide* master's degree, *kidi* undergraduate degree, *kido* high school, *kidu* elementary school. O: *koda* doctor (PhD), *kode* specialist, *kodi* student, *kodo* beginner, *kodu* layperson. U: *kuda* top grade, *kude* passing grade, *kudi* grade (school), *kudo* remedial period, *kudu* failing (at school).
+- **K-D**, studies, knowledge + place. A: *kada* philosophy, *kadi* school subject, *kadu* chemistry. E: *kede* medicine, *kedo* geography. I: *kida* doctorate, *kidi* undergraduate degree, *kidu* elementary school. O: *kode* specialist, *kodo* beginner. U: *kuda* top grade, *kudi* grade (school), *kudu* failing (at school).
 - **K-F**, brands and names, knowledge + comparison. A: *kafa* emblem, *kafe* logo, *kafi* trademark, *kafo* acronym. E: *kefa* surname, *kefe* table (chart), *kefi* nickname, *kefo* processor. O: *kofe* prototype, *kofo* signature.
-- **K-G**, publications, knowledge + rhythm. A the publication, from the collection to the draft, E who publishes, I the account, O the genre, U the plot. A: *kaga* collection, *kage* edition, *kagi* publication, *kago* leaflet, *kagu* draft. E: *kega* author, *kege* editor, *kegi* journalist, *kego* proofreader, *kegu* reader. I: *kiga* report, *kige* news report, *kigi* account, *kigo* review, *kigu* headline. O: *koga* epic, *koge* soap opera, *kogi* literature, *kogo* short story, *kogu* fable. U: *kuga* script, *kugi* plot, *kugu* synopsis.
-- **K-H**, writing, knowledge + speech. A: *kaha* novel, *kahe* book, *kahi* poem, *kaho* chapter, *kahu* verse. E: *keha* information, *kehe* newspaper, *keho* magazine, *kehu* letter (character). I: *kiha* blackboard, *kihe* language, *kihi* chalk, *kiho* pencil, *kihu* pencil sharpener. O: *koha* news, *kohi* name. U: *kuha* alphabet, *kuhe* title, *kuho* word.
+- **K-G**, publications, knowledge + rhythm. A: *kaga* collection, *kagi* publication, *kagu* draft. E: *kege* editor, *kego* proofreader. I: *kiga* report, *kigi* account, *kigu* headline. O: *koge* soap opera, *kogo* short story. U: *kuga* script, *kugi* plot, *kugu* synopsis.
+- **K-H**, writing, knowledge + speech. A: *kaha* novel, *kahe* book, *kahi* poem, *kahu* verse. E: *kehe* newspaper, *keho* magazine, *kehu* letter (character). I: *kiha* blackboard, *kihe* language, *kihi* chalk, *kiho* pencil, *kihu* pencil sharpener. O: *koha* news, *kohi* name. U: *kuha* alphabet, *kuho* word.
 - **K-K**, programming, knowledge + knowledge. A: *kaka* framework, *kake* code library, *kaki* software, *kako* function (code), *kaku* line of code. E: *keka* database, *keke* spreadsheet, *keki* data structure, *keko* byte, *keku* bit. I: *kika* algorithm, *kike* loop, *kiki* command (computing), *kiko* variable (code), *kiku* constant (code). O: *koka* system failure, *koke* freeze (computing), *koki* bug, *koko* system alert. U: *kuka* requirement, *kuke* pen, *kuki* compilation, *kuko* beta test, *kuku* final release.
 - **K-L**, the digital world, knowledge + connection. A: *kali* connection, *kalo* telephone. E: *kela* upload, *keli* transfer, *kelu* download. I: *kila* installation, *kile* update, *kili* settings, *kilu* uninstallation. O: *kola* internet, *kole* platform, *koli* link. U: *kule* recording, *kuli* audio.
-- **K-M**, the mind, knowledge + will. A: *kama* enlightenment, *kami* comprehension, *kamo* to understand. E: *kema* intuition, *keme* logic, *kemi* perception, *kemo* to notice, *kemu* attention. I: *kime* idea, *kimo* to think, *kimu* thought. O: *koma* creativity, *kome* fantasy, *komi* imagination, *komo* to dream, *komu* dream. U: *kume* illusion, *kumi* unconscious.
+- **K-M**, the mind, knowledge + will. A: *kama* enlightenment, *kami* comprehension, *kamo* to understand, *kamu* meaning. E: *kema* intuition, *keme* logic, *kemi* perception, *kemo* to notice, *kemu* attention. I: *kime* idea, *kimo* to think, *kimu* thought. O: *koma* creativity, *kome* fantasy, *komi* imagination, *komo* to dream, *komu* dream. U: *kuma* translation, *kume* illusion, *kumi* unconscious.
 - **K-N**, computers and networks, knowledge + quantity. A: *kana* artificial intelligence, *kane* computer, *kanu* computer virus. E: *kena* network, *kene* website, *keni* file, *keno* folder, *kenu* password. I: *kina* server, *kine* keyboard, *kini* data, *kino* computer mouse, *kinu* button (key). O: *kone* laptop, *koni* code, *kono* tablet, *konu* smartwatch. U: *kuna* motherboard, *kune* graphics card, *kuni* electronic component, *kuno* robot, *kunu* chip.
 - **K-P**, papers, knowledge + matter. A: *kapa* diploma, *kapi* résumé, *kapo* map, *kapu* application (written request). E: *kepe* visa, *kepo* form. I: *kipa* encyclopedia, *kipi* manual (book), *kipu* instruction. O: *kopi* paper, *kopo* card. U: *kupa* outline, *kupi* chart.
 - **K-R**, ideas, knowledge + life. A: *kara* origin, *kare* cause, *kari* motive, *karo* purpose, *karu* consequence. E: *kera* rule, *kere* model, *kero* method, *keru* detail. I: *kira* theory, *kire* plan, *kiri* concept, *kiro* theme, *kiru* hypothesis. O: *kora* priority, *kore* choice, *kori* option, *koro* exception. U: *kura* system, *kure* enigma, *kuri* myth, *kuro* trick.
-- **K-S**, documents and meaning, knowledge + form. A: *kasa* constitution, *kasi* document, *kasu* receipt. E: *kesa* analysis, *kese* debate, *kesi* study, *keso* comment, *kesu* note. I: *kisa* address, *kise* date, *kisi* identity, *kiso* letter (mail), *kisu* initials. O: *kosa* translation, *kose* explanation, *kosi* meaning, *koso* summary, *kosu* tip. U: *kusa* catalog, *kuse* contract, *kusi* record, *kuso* form card, *kusu* label.
+- **K-S**, documents and meaning, knowledge + form. A: *kasa* constitution, *kasi* document, *kasu* receipt. E: *kese* debate, *keso* comment. I: *kisa* address, *kisi* identity, *kiso* letter (mail), *kisu* initials. O: *kose* explanation, *koso* summary. U: *kusa* catalog, *kuse* contract, *kusi* record, *kusu* label.
 - **K-T**, artificial intelligence, knowledge + time. A the model, E what is asked and what comes out, U what works by itself. A: *kata* superintelligence, *kate* language model, *kati* machine learning, *kato* neural network, *katu* parameter. E: *keta* prompt, *keti* text generation, *ketu* model output. I: *kiti* degree of curiosity, *kito* bias, *kitu* AI hallucination. O: *koti* token. U: *kuta* autonomous system, *kute* AI agent, *kuti* automation, *kuto* virtual assistant, *kutu* manual task.
 - **K-V**, arts and culture, knowledge + doing. A: *kava* masterpiece, *kavi* art, *kavo* work of art, *kavu* artist. I: *kiva* cultural heritage, *kive* exhibition, *kivi* culture, *kivo* folklore, *kivu* handicraft. O: *kovu* theater. U: *kuvi* technique, *kuvu* technician.
 - **K-X**, screen and security, knowledge + side. A the screen, E the gesture, I the defense, O the attack, U where things are stored. A: *kaxa* full screen, *kaxe* program window, *kaxi* interface, *kaxo* menu (computing), *kaxu* icon. E: *kexa* drag, *kexi* click. I: *kixa* encryption, *kixe* firewall, *kixi* digital security, *kixo* security breach, *kixu* system intrusion. O: *koxa* ransomware attack, *koxe* Trojan horse (malware), *koxi* malware, *koxo* online scam, *koxu* spam. U: *kuxa* data cloud, *kuxi* digital storage, *kuxo* hard drive, *kuxu* flash drive.
-- **K-Y**, knowledge and science, knowledge + depth. A: *kaya* notion, *kayi* knowing (the act), *kayo* foundation, *kayu* principle. E: *keya* omniscience, *keye* erudition, *keyi* science, *keyu* ignorance. I: *kiya* scientific discovery, *kiye* experiment, *kiyo* research, *kiyu* scientist.
+- **K-Y**, knowledge and science, knowledge + depth. A: *kaya* notion, *kayi* knowing (the act), *kayo* foundation, *kayu* principle. E: *keya* omniscience, *keye* erudition, *keyi* science, *keyu* ignorance. I: *kiya* scientific discovery, *kiyo* research, *kiyu* scientist. O: *koyo* edition. U: *kuya* analysis.
 - **K-Z**, philosophy, knowledge + height. A: *kaza* metaphysics, *kaze* ontology, *kazi* epistemology, *kazo* phenomenology, *kazu* aesthetics. E: *keza* idealism, *keze* rationalism, *kezi* story, *kezo* empiricism, *kezu* materialism. I: *kiza* dogmatism, *kize* realism, *kizi* worldview, *kizo* skepticism, *kizu* nihilism. O: *koza* asceticism, *koze* Stoicism, *kozi* philosophy of life, *kozo* Epicureanism, *kozu* hedonism. U: *kuza* school of philosophy, *kuze* humanism, *kuzi* existentialism, *kuzo* absurdism.
 
 ### B, the person
@@ -711,7 +713,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **D-F**, forest, border and tower, place + comparison. E: *defu* tower. O: *dofa* forest. U: *dufo* border.
 - **D-G**, sports places, place + rhythm. A: *daga* stadium, *dage* swimming pool, *dagi* court (sports), *dago* gym. E: *dega* roof, *dege* gymnasium, *dego* doorknob. I: *diga* bolt, *digi* padlock, *digu* latch. U: *duga* gate.
 - **D-H**, public buildings, place + speech. A: *daha* senate, *dahi* assembly, *dahu* chamber (of deputies). E: *dehe* secretariat, *deho* department. I: *diha* barracks, *dihi* station, *diho* wall, *dihu* cell (prison). O: *dohe* notary's office, *doho* agency. U: *duha* bank, *duhe* sea, *duhi* institution, *duhu* counter.
-- **D-K**, school, place + knowledge. A: *daka* university, *dake* college, *dako* school, *daku* daycare. I: *dika* campus, *dike* auditorium, *diki* laboratory, *diko* studio, *diku* booth.
+- **D-K**, school, place + knowledge. A: *daka* university, *daki* class, *dako* school, *daku* daycare. I: *dika* campus, *diki* laboratory, *diku* booth. U: *duka* passing grade.
 - **D-L**, place, place + connection. A: *dala* top, *dale* surface, *dali* middle, *dalo* base, *dalu* bottom. E: *dela* side, *deli* position, *delo* vicinity. I: *dila* environment, *dile* area, *dili* place, *dilo* corner, *dilu* exact point. O: *dola* front, *dolu* back (reverse side). U: *dula* distance.
 - **D-M**, housing and lodging, place + will. A: *dama* palace, *dame* lounge, *dami* residence, *damu* hut. E: *deme* inn, *demo* shelter, *demu* hotel. I: *dima* apartment, *dime* bathroom, *dimi* chamber, *dimu* shack. O: *domi* castle. U: *duma* lodging, *dumo* room.
 - **D-P**, shops and work, place + relation. A: *dapa* shopping mall, *dape* supermarket, *dapi* workplace, *dapu* kiosk. E: *depa* power plant, *depi* store, *depo* workshop. I: *dipa* pharmacy, *dipe* bakery, *dipi* grocery store, *dipo* outer wall, *dipu* butcher shop. O: *dopa* steakhouse, *dope* pizzeria, *dopi* restaurant, *dopo* snack bar, *dopu* market. U: *dupa* pastry shop, *dupe* factory, *dupu* bar.
@@ -777,6 +779,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Justice and government run in series, and the end says the kind of thing. Branch of law, *bamo* law: *hoxibamo* criminal law, *vimobamo* labor law, *novabamo* tax law. Crime, *hoxi*: *irahoxi* murder, *ukrihoxi* kidnapping, *omahoxi* terrorism. The one in charge, *moba* ruler and *voma* chief: *dobimoba* mayor, *mibevoma* governor, *vepivoma* police chief. Papers and words of the court: *hamokopi* appellate ruling, *hatekuho* sentence (verdict), *imokopi* authorization.
 - The house and objects also run in series. Machine, *vosu*: *tilovosu* fan, *urevosu* air conditioner, *panovosu* vacuum cleaner. Clothing, *vibe*: *dusevibe* pajamas, *gemivibe* costume, *yoluvibe* bikini. Cloth, *voni*: *dusevoni* bed sheet, *datovoni* curtain, *bizovoni* scarf. Knife, *vaso*: *pabevaso* saw, *preluvaso* sickle. Tool, *vavo*: *pedivavo* shovel, *dorivavo* rake, *pudovavo* pickaxe.
 - Food also runs in series. Leaf, *dori*: *pasodori* spinach, *pogidori* arugula, *prakedori* cilantro. Oil, *pule*: *pranepule* olive oil, *vidopule* gasoline, *pedipule* petroleum. Soup, *proxa*: *prifoproxa* stew, *piloproxa* broth. Ball, *geba*: *promugeba* lollipop, *peligeba* hail. Cow, *predu*: *predubute* bull, *predunuso* cattle, *predubi* cowboy.
+- Time and study also run in series. Science, *keyi*: *nokikeyi* mathematics, *birokeyi* biology, *bibekeyi* psychology, *debakeyi* physics. Story, *kezi*: *prodakezi* fable, *luzokezi* epic, *kohakezi* news report. Paper, *kopi*: *nokikopi* form card, *kohakopi* leaflet. School, *dako*: *dakobi* student, *dakosa* college, *izidako* high school.
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
 - *besusa* means bark and leather; a person's skin is *buye*.
 

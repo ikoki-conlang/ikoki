@@ -9,7 +9,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Da kihe gi uxisa. | この言語は短いです。 | This language is short. |
-| Na uno kuho gi usina, la kre kosi. | 一つ一つの単語は小さく、意味を持っています。 | Every word is small, and has a meaning. |
+| Na uno kuho gi usina, la kre kamu. | 一つ一つの単語は小さく、意味を持っています。 | Every word is small, and has a meaning. |
 | Le, aipe ese ipo kuho. | だから、単語と単語の間を大切にしてください。 | So, respect the pause between the words. |
 | Eko pe igo. | 急がずに話してください。 | Speak without hurry. |
 | Bi gi urima. Bi iri urima. | 彼は悲しんでいます。彼は悲しい人です。 | He is sad. He is a sad person. |
@@ -47,7 +47,7 @@
 | Diso gi usina. | 家は小さいです。 | The house is small. |
 | Priso gi aditu. | コーヒーは熱いです。 | The coffee is hot. |
 | Pilo gi utida. | 水は冷たいです。 | The water is cold. |
-| Afimu tino! | こんにちは！ | Good afternoon! |
+| Afimu tuma! | こんにちは！ | Good afternoon! |
 | Igli! | ありがとう！ | Thank you! |
 | Ha, ba ake. | はい、知っています。 | Yes, I know. |
 | Hu mi. | いやです。 | I don't want to. |
@@ -447,7 +447,7 @@
 | Xiva gi umifa, alu telu to izu. | 雨が降ったので、道が混んでいます。 | The traffic is bad because it rained. |
 | To iga vido ape dopu. | 市場の近くに車を止めました。 | I stopped the car near the market. |
 | Ope xo uta dovu. | 橋のあとで左に曲がって。 | Turn left after the bridge. |
-| Ba evu pi tone, pi tino la pi eto. | 私は朝も、午後も、夜も働きます。 | I work in the morning, in the afternoon and at night. |
+| Ba evu pi tone, pi tuma la pi eto. | 私は朝も、午後も、夜も働きます。 | I work in the morning, in the afternoon and at night. |
 | Li be kre uno oxiko, ba ma evi. | 問題があれば、手伝えます。 | If you have a problem, I can help. |
 | Li gi utida, usa dato. | 寒ければ、窓を閉めて。 | If it is cold, close the window. |
 | Alimu gi fe anisu efe umila. | 勇気は恐れより大きいです。 | Courage is greater than fear. |
@@ -528,7 +528,7 @@
 | Kare ite gi upifa. | 原因はまだわかっていません。 | The causes are still unknown. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | 大統領は中国へ行き、そこで合意に署名します。 | The president traveled to China, where he will sign an agreement. |
 | Neve pa lavu to izu ve une tihi ogo. | 失業率は三回続けて下がりました。 | The unemployment rate fell for the third time in a row. |
-| Made to tisevi diye. | 知事が病院の開院式を行いました。 | The hospital was inaugurated by the governor. |
+| Made to asutivi diye. | 知事が病院の開院式を行いました。 | The hospital was inaugurated by the governor. |
 | Ekibi to agi mule, pu ifo nama. | 先生たちは、より良い給料を求めてストライキを始めました。 | The teachers began a strike, for better wages. |
 | So ini bito to aivi pi muli. | 千人以上が抗議に参加しました。 | More than a thousand people took part in the protest. |
 | Nim to homavi hixi, lo bi oha hoxi. | 容疑者は逮捕されましたが、罪を否定しています。 | The suspect was arrested, but denies the crime. |
@@ -556,7 +556,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Emu ita da kiga su atizu. | 明日までにこの報告書を終える必要があります。 | I need to finish this report by tomorrow. |
-| Nim to ota hadi pu tano una si tona une pi tino. | 会議は木曜日の午後三時に延期されました。 | The meeting was postponed to Thursday at three in the afternoon. |
+| Nim to ota hadi pu tano una si tona une pi tuma. | 会議は木曜日の午後三時に延期されました。 | The meeting was postponed to Thursday at three in the afternoon. |
 | Voma to emo vi na adi fe ito. | 上司はみんなに、もっと早く来るように頼みました。 | The boss asked everyone to arrive earlier. |
 | Oko bito evu pi da vemi? | この会社では何人が働いていますか？ | How many people work in this company? |
 | Ba evu uvu alu hu gle kre voma. | 上司がいるのが好きではないので、一人で働いています。 | I work for myself because I don't like having a boss. |
@@ -798,7 +798,7 @@
 |---|---|---|
 | Kiyu kre uno uziha. | 科学者は疑問を持っています。 | The scientist has a doubt. |
 | Bi adru kiru. | 彼は仮説を立てます。 | He creates a hypothesis. |
-| Bi avu kiye, la isivi nas. | 彼は実験をして、すべてを測ります。 | He does an experiment, and measures everything. |
+| Bi avu kiyosi, la isivi nas. | 彼は実験をして、すべてを測ります。 | He does an experiment, and measures everything. |
 | Li hori gi efa, bi go kiru, hu hori. | 結果が違えば、結果ではなく仮説を変えます。 | If the result is different, he changes the hypothesis, not the result. |
 | Kira hu gi hiru: di kre hire. | 理論は推測ではありません：証拠があります。 | A theory is not a guess: it has evidence. |
 | Uni la uni gi una, pi tri zido. | どの惑星でも、二足す二は四です。 | Two and two are four, on any planet. |
@@ -809,7 +809,7 @@
 |---|---|---|
 | Nema adi ape nela. | 価格がレジスタンスに近づきます。 | The price gets close to the resistance. |
 | Di nolavi, po ze nuni. | 高い出来高で、それを突き抜けます。 | It breaks out, with high volume. |
-| Ba ogi tiso pa nili. | 私はローソク足の終わりを待ちます。 | I wait for the close of the candle. |
+| Ba ogi usati pa nili. | 私はローソク足の終わりを待ちます。 | I wait for the close of the candle. |
 | Niyi aru pi nuti duno ono. | 十五分足にエントリーのサインが出ます。 | The entry signal appears on the fifteen-minute time frame. |
 | Ba ikri nena. | 一ロット買います。 | I buy one lot. |
 | Ba aisu nitu zos nelu. | サポートの下に損切りを置きます。 | I place the stop loss below the support. |
@@ -829,7 +829,7 @@
 | Dopu hu ake ka be gi. | 市場はあなたがだれか知りません。 | The market does not know who you are. |
 | Nani aipa ba. Nema hu aipa. | ポジションの大きさは私しだいです。価格は違います。 | The size of the position depends on me. The price does not. |
 
-## ピアノのレッスン · Teku Pa Goge
+## ピアノのレッスン · Daki Pa Goge
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -1016,9 +1016,9 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Kodi to akivi hosa. | 生徒は動詞を覚えました。 | The student memorized the verbs. |
+| Dakobi to akivi hosa. | 生徒は動詞を覚えました。 | The student memorized the verbs. |
 | Ekibi to iko kuhonuso pi kiha. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
-| Bi to ukri kuda pi kade. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
+| Bi to ukri kuda pi nokikeyi. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
 
 ## 決勝 · Goda
 
@@ -1092,7 +1092,7 @@
 | Bem boli gi iki? | 息子さんは元気ですか？ | How is your son? |
 | Afemu! Bi ti pri ike gori. | とても元気です！今、音楽を習っています。 | Great! He is learning music. |
 | Ba gle gori. | 私は音楽が好きです。 | I like music. |
-| Uku ma ade atizu, pi tino? | 明日の午後、来られますか？ | Can you come tomorrow, in the afternoon? |
+| Uku ma ade atizu, pi tuma? | 明日の午後、来られますか？ | Can you come tomorrow, in the afternoon? |
 | Ha, igli. Su atizu! | はい、ありがとう。また明日！ | Yes, thank you. See you tomorrow! |
 | Su atizu. Opizo pu be! | また明日。お元気で！ | See you tomorrow. Peace to you! |
 
@@ -1173,7 +1173,7 @@
 |---|---|---|
 | Uku da kihe gi uvima? | この言語は難しいですか？ | Is this language difficult? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | いいえ。規則があります：Aがいちばん大きくて、Uがいちばん小さいです。 | No. There is a rule: A is the biggest, and U is the smallest. |
-| Tona, tonaru, tuni, tuno, tunu. | 時間、分、瞬間、一瞬、秒。 | Hour, minute, moment, instant, second. |
+| Tona, tonaru, tuni, tuniru, tunu. | 時間、分、瞬間、一瞬、秒。 | Hour, minute, moment, instant, second. |
 | Afimu bre! La ufa pa kuho? | いい響きですね！では、単語の反対は？ | Beautiful to hear! And the opposite of a word? |
 | Oki di pa ita su ati. Asu ga usa. | 終わりから始めへ読みます。asu（開ける）は usa（閉める）になります。 | Read it from the end to the beginning. Open becomes close. |
 | Te ike aprihi, pi na ote. | 毎日、一列ずつ覚えます。 | I am going to learn one row, every day. |

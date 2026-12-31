@@ -888,11 +888,11 @@ ehuri,corvo,Animais,,,"raven, crow",Animals,cuervo,からす
 prego,lobo,Natureza,,,wolf,Nature,lobo,おおかみ
 dofara,lobisomem,Religião e lendas,dofa,grande ser vivo da floresta,werewolf,Religion and legends,hombre lobo,狼男
 tana,eternidade,Tempo,,,eternity,Time,eternidad,永遠
-tane,milênio,Tempo,,,millennium,Time,milenio,千年紀
+tonora,milênio,Tempo,tono,século + medida máxima,millennium,Time,milenio,千年紀
 tani,"época, era",Tempo,,,"era, epoch",Time,"época, era",時代
 tono,século,Tempo,,,century,Time,siglo,世紀
 tonu,ano,Tempo,,,year,Time,año,年
-tena,semestre,Tempo,,,semester,Time,semestre,学期（半年）
+tunenuso,semestre,Tempo,tune,mês + grupo,semester,Time,semestre,学期（半年）
 tune,mês,Tempo,,,month,Time,mes,月（ひと月）
 tihi,"vez, ocasião",Acaso,,,"time, occasion",Chance,"vez, ocasión",回、～度
 teno,quinzena,Tempo,,,fortnight,Time,quincena,二週間
@@ -900,17 +900,17 @@ tano,semana,Tempo,,,week,Time,semana,週
 ote,dia,Tempo,,,day,Time,día,日、昼
 tuza,manhã,Tempo,,,morning,Time,mañana (parte del día),朝
 tine,tempo,Tempo,,,time,Time,tiempo,時（とき）、時間
-tino,"tarde, parte do dia",Tempo,,,afternoon,Time,tarde (parte del día),午後
+tuma,"tarde, parte do dia",Tempo,,,afternoon,Time,tarde (parte del día),午後
 eto,noite,Tempo,,,"night, evening",Time,noche,夜
 tina,"futuro distante, porvir",Tempo,,,distant future,Time,"futuro distante, porvenir",遠い未来
 texa,futuro,Tempo,,,future,Time,futuro,未来
-toni,"presente, o agora",Tempo,,,present (time),Time,"el presente, el ahora",現在
+timu,"presente, o agora",Tempo,,,present (time),Time,"el presente, el ahora",現在
 teni,passado,Tempo,,,past,Time,pasado,過去
 tanu,"passado distante, antiguidade",Tempo,,,"distant past, antiquity",Time,"pasado distante, antigüedad",大昔、古代
 tona,hora,Tempo,,,hour,Time,hora,時間（一時間）
 tonaru,minuto,Tempo,tona,hora + medida mínima,minute,Time,minuto,分（ふん）
 tuni,momento,Tempo,,,moment,Time,momento,瞬間（ひととき）
-tuno,instante,Tempo,,,instant,Time,instante,一瞬
+tuniru,instante,Tempo,tuni,momento + medida mínima,instant,Time,instante,一瞬
 tunu,segundo,Tempo,,,second,Time,segundo,秒
 tate,relógio,Tempo,,,clock,Time,reloj,時計
 tata,relógio de torre,Tempo,,,tower clock,Time,reloj de torre,塔の時計
@@ -945,7 +945,7 @@ muru,solidão,Dor que vem dos outros,,,loneliness,Hurt caused by others,soledad,
 emiho,mágoa,Dor que vem dos outros,,,hurt (feeling),Hurt caused by others,"herida emocional, resentimiento por un dolor",心の傷つき
 meru,"arrependimento, remorso",Emoções,,,"regret, remorse",Emotions,"arrepentimiento, remordimiento",後悔
 kaha,"romance, o livro",Escrita e estudo,,,novel,Writing and study,novela (el libro),小説
-kaho,capítulo,Escrita e estudo,,,chapter,Writing and study,capítulo,章
+kezidumo,capítulo,Escrita e estudo,kezi,história + quarto,chapter,Writing and study,capítulo,章
 kahi,poema,Escrita e estudo,,,poem,Writing and study,poema,詩
 kahu,verso,Escrita e estudo,,,verse,Writing and study,verso,詩の一行
 kehe,jornal,Escrita e estudo,,,newspaper,Writing and study,"periódico, diario",新聞
@@ -953,7 +953,7 @@ kezi,história,Escrita e estudo,,,"story, history",Writing and study,"historia, 
 keho,revista,Escrita e estudo,,,magazine,Writing and study,revista,雑誌
 koha,notícia,Escrita e estudo,,,news,Writing and study,noticia,ニュース
 kahe,livro,Escrita e estudo,,,book,Writing and study,libro,本
-keha,informação,Escrita e estudo,,,information,Writing and study,información,情報
+kohasi,informação,Escrita e estudo,koha,notícia + coisa,information,Writing and study,información,情報
 kihe,"língua, idioma",Escrita e estudo,,,language,Writing and study,"lengua, idioma",言語、ことば
 kuhonuso,frase,Escrita e estudo,kuho,palavra + grupo,"sentence, phrase",Writing and study,"frase, oración",文、フレーズ
 kisosu,mensagem,Escrita e estudo,kiso,carta + objeto pequeno,message,Writing and study,mensaje,伝言、メッセージ
@@ -961,7 +961,7 @@ kohi,nome,Escrita e estudo,,,name,Writing and study,nombre,名前
 kuha,alfabeto,Escrita e estudo,,,alphabet,Writing and study,alfabeto,アルファベット
 kehu,letra,Escrita e estudo,,,letter (character),Writing and study,letra,文字
 sekikuho,"sinal, símbolo",Escrita e estudo,seki,desenho + palavra,"sign, symbol",Writing and study,"señal, símbolo",記号
-kuhe,título,Escrita e estudo,,,title,Writing and study,título,題名、タイトル
+kahekohi,título,Escrita e estudo,kahe,livro + nome,title,Writing and study,título,題名、タイトル
 kuho,palavra,Escrita e estudo,,,word,Writing and study,palabra,単語
 kuke,caneta,Escrita e estudo,,,pen,Writing and study,"bolígrafo, lapicera",ペン
 ikohi,texto,Escrita e estudo,iko,,text,Writing and study,texto,文章、テキスト
@@ -982,7 +982,7 @@ afaluvi,"copiar, imitar",Escrita e estudo,afalu,ação de extremamente igual,"to
 ikohu,lista,Escrita e estudo,iko,pequeno texto,list,Writing and study,lista,リスト、一覧
 ikehi,"prova, exame de escola",Escrita e estudo,ike,informação do aprender,"test, exam",Writing and study,"examen, prueba escolar",試験、テスト（学校の）
 aprihi,"fileira, sequência, ordem",Escrita e estudo,apri,informação arrumada,"row, sequence, order",Writing and study,"hilera, secuencia, orden",列、順序、順番
-kosivi,significar,Escrita e estudo,kosi,ação do significado,to mean,Writing and study,significar,意味する
+kamuvi,significar,Escrita e estudo,kamu,significado + ação,to mean,Writing and study,significar,意味する
 kahevi,estudar,Escrita e estudo,kahe,livro + ação,to study,Writing and study,estudiar,勉強する、研究する
 kisovi,enviar,Escrita e estudo,kiso,carta + ação,to send,Writing and study,enviar,送る
 kezivi,"contar, narrar",Escrita e estudo,kezi,ação da história,"to tell, to narrate",Writing and study,"contar, narrar",物語る
@@ -1095,25 +1095,25 @@ kuse,contrato,Documentos,,,contract,Documents,contrato,契約書
 kasi,documento,Documentos,,,document,Documents,documento,文書、書類
 kiso,carta,Documentos,,,letter (mail),Documents,carta,手紙
 kasu,recibo,Documentos,,,receipt,Documents,recibo,領収書
-kesa,análise,Documentos,,,analysis,Documents,análisis,分析
+kuya,análise,Documentos,,,analysis,Documents,análisis,分析
 kese,debate,Documentos,,,debate,Documents,debate,討論
-kesi,estudo,Documentos,,,study,Documents,estudio,研究、勉強
+kahevimo,estudo,Documentos,kahe,livro + trabalho,study,Documents,estudio,研究、勉強
 keso,comentário,Documentos,,,comment,Documents,comentario,コメント
-kesu,anotação,Documentos,,,note,Documents,"anotación, nota",メモ
+kopisu,anotação,Documentos,kopi,papel + objeto pequeno,note,Documents,"anotación, nota",メモ
 kisa,endereço,Documentos,,,address,Documents,dirección (domicilio),住所
-kise,data,Documentos,,,date,Documents,fecha,日付
+otenoki,data,Documentos,ote,dia + número,date,Documents,fecha,日付
 kisi,identidade,Documentos,,,identity,Documents,identidad,身元、アイデンティティ
 kofo,assinatura,Documentos,,,signature,Documents,firma,署名
 kisu,rubrica,Documentos,,,initials,Documents,rúbrica,イニシャル
-kosa,tradução,Documentos,,,translation,Documents,traducción,翻訳
+kuma,tradução,Documentos,,,translation,Documents,traducción,翻訳
 kose,explicação,Documentos,,,explanation,Documents,explicación,説明
-kosi,significado,Documentos,,,meaning,Documents,significado,意味
+kamu,significado,Documentos,,,meaning,Documents,significado,意味
 koso,resumo,Documentos,,,summary,Documents,resumen,要約
-kosu,dica,Documentos,,,"tip, hint",Documents,"consejo práctico, pista",ヒント、コツ
+kimesu,dica,Documentos,kime,ideia + objeto pequeno,"tip, hint",Documents,"consejo práctico, pista",ヒント、コツ
 daka,universidade,Ensino,,,university,Schooling,universidad,大学
-dake,faculdade,Ensino,,,college,Schooling,facultad,単科大学
-teki,curso,Ensino,,,course,Schooling,curso,講座、コース
-teku,"aula, lição",Ensino,,,"class, lesson",Schooling,"clase, lección",授業
+dakosa,faculdade,Ensino,dako,escola + objeto grande,college,Schooling,facultad,単科大学
+dakodave,curso,Ensino,dako,escola + caminho,course,Schooling,curso,講座、コース
+daki,"aula, lição",Ensino,,,"class, lesson",Schooling,"clase, lección",授業
 mibediso,ministério,Casas públicas,mibe,governo + casa,ministry,Public buildings,ministerio,省、省庁
 duhisi,instituto,Casas públicas,duhi,instituição + coisa,institute,Public buildings,instituto,研究所、機関
 duhi,"instituição, órgão público",Casas públicas,,,"institution, public agency",Public buildings,"institución, organismo público",公的機関
@@ -1853,7 +1853,7 @@ ise vibe,"tirar a roupa, despir",Expressão,,destapar a roupa,to undress,Express
 ukliso,lenha,"Encontro, pares",ukli,objeto de ligar,firewood,Pairs of actions,leña,たきぎ、まき
 prila,tronco,Plantas,,,trunk,Plants,tronco,木の幹
 gimehi,xadrez,Xadrez,gime,saber do jogo,chess,Chess,ajedrez,チェス
-afimu tino,boa tarde,Expressão,,boa tarde,good afternoon,Expressions,buenas tardes,こんにちは（午後）
+afimu tuma,boa tarde,Expressão,,boa tarde,good afternoon,Expressions,buenas tardes,こんにちは（午後）
 afitu beya,sangue jovem,Expressão,,sangue novo,young blood,Expressions,sangre joven,若い力（若い血）
 moba ira,xeque-mate,Expressão,,o rei morre,checkmate,Expressions,jaque mate,チェックメイト、詰み
 disosi,"móvel, mobília",Casa,diso,objeto de casa,piece of furniture,House,"mueble, mobiliario",家具
@@ -1887,7 +1887,7 @@ iki da,"assim, tão",Expressão,,,"thus, so, like this",Expressions,"así, tan",
 da ke,isso,Expressão,,,"this thing, that, it",Expressions,"esto, eso",このこと、それ
 do ke,aquilo,Expressão,,,"that thing (over there), that",Expressions,aquello,あのこと、あれ
 ni efa,"vários, diversos",Expressão,,,"several, various",Expressions,"varios, diversos",いろいろな、さまざまな
-pa toni,atual,Expressão,,,current,Expressions,actual,現在の、今の
+pa timu,atual,Expressão,,,current,Expressions,actual,現在の、今の
 pa deba,"mundial, internacional",Expressão,,,"worldwide, international",Expressions,"mundial, internacional",世界的な、国際的な
 pa bitonuso,social,Expressão,,,social,Expressions,social,社会の、社会的な
 pa bito,humano,Expressão,,,human,Expressions,humano,人間の
@@ -2305,7 +2305,7 @@ siku,"entalhador, escultor",Imagem,,,"carver, sculptor",Image,"tallador, esculto
 prativi,formigar,Ações do corpo,prati,ação de formiga,to tingle,Actions of the body,hormiguear,しびれる、ちくちくする
 nize,"fita métrica, trena",Medida,,,tape measure,Measure,cinta métrica,巻き尺
 sufiri,lavanda,Plantas,sufi,vida de roxo,lavender,Plants,lavanda,ラベンダー
-kesusi,caderno,Documentos,kesu,objeto de anotação,notebook,Documents,cuaderno,ノート（帳面）
+kopikahe,caderno,Documentos,kopi,papel + livro,notebook,Documents,cuaderno,ノート（帳面）
 kahehe,o Metalivro,Publicação,kahe,"livro, e livro: livro de livros",the Metabook,Publishing,el Metalibro,メタブック（書物についての書物）
 lezoda,catacumba,O sagrado,lezo,grande lugar de túmulo,catacomb,The sacred,catacumba,地下墓地
 lezosa,sarcófago,O sagrado,lezo,grande objeto de túmulo,sarcophagus,The sacred,sarcófago,石棺
@@ -2380,24 +2380,24 @@ hina,avaliação,Declarações,,,"evaluation, assessment",Statements,evaluación
 heno,reclamação,Declarações,,,complaint,Statements,"queja, reclamo",苦情
 hunu,insulto,Declarações,,,insult,Statements,insulto,侮辱
 tifa,futuramente,Tempo dos fatos,,,in the future,Time of events,en el futuro,将来
-tife,posteriormente,Tempo dos fatos,,,"afterward, later",Time of events,posteriormente,後ほど
+texaru,posteriormente,Tempo dos fatos,texa,futuro + medida mínima,"afterward, later",Time of events,posteriormente,後ほど
 tifi,atualmente,Tempo dos fatos,,,currently,Time of events,actualmente,現在は
-tifo,recentemente,Tempo dos fatos,,,recently,Time of events,recientemente,最近
+teniru,recentemente,Tempo dos fatos,teni,passado + medida mínima,recently,Time of events,recientemente,最近
 tifu,antigamente,Tempo dos fatos,,,"formerly, in the old days",Time of events,antiguamente,昔、かつて
 tasa,ciclo,Prazos,,,cycle,Deadlines,ciclo,周期、サイクル
-tase,jornada,Prazos,,,"journey, workday",Deadlines,jornada,一日の行程、旅程
+vimotine,jornada,Prazos,vimo,trabalho + tempo,"journey, workday",Deadlines,jornada,一日の行程、旅程
 tasi,período,Prazos,,,period,Deadlines,período,期間
-taso,prazo,Prazos,,,"deadline, term",Deadlines,plazo,期限
-tesa,calendário,Prazos,,,calendar,Deadlines,calendario,カレンダー
+tapu,prazo,Prazos,,,"deadline, term",Deadlines,plazo,期限
+tunekahe,calendário,Prazos,tune,mês + livro,calendar,Deadlines,calendario,カレンダー
 tese,agenda,Prazos,,,"agenda, planner",Deadlines,agenda,手帳、予定表
-tesi,horário,Prazos,,,"schedule, timetable",Deadlines,horario,時間割、時刻
+tonakera,horário,Prazos,tona,hora + regra,"schedule, timetable",Deadlines,horario,時間割、時刻
 teso,turno,Prazos,,,"shift, turn",Deadlines,turno,順番、番
 tisa,estreia,Prazos,,,"premiere, debut",Deadlines,estreno,初演、初登場
-tise,abertura,Prazos,,,opening,Deadlines,apertura,始まり、開会
+asuti,abertura,Prazos,asu,abrir + momento,opening,Deadlines,apertura,始まり、開会
 tisi,duração,Prazos,,,duration,Deadlines,duración,続く長さ
-tiso,encerramento,Prazos,,,closing,Deadlines,cierre,閉会、締め
-tosi,velocidade,Prazos,,,speed,Deadlines,velocidad,速さ
-tosu,atraso,Prazos,,,delay,Deadlines,"atraso, retraso",遅れ
+usati,encerramento,Prazos,usa,fechar + momento,closing,Deadlines,cierre,閉会、締め
+tupa,velocidade,Prazos,,,speed,Deadlines,velocidad,速さ
+otatine,atraso,Prazos,ota,atrasar + tempo,delay,Deadlines,"atraso, retraso",遅れ
 naka,crescimento,Números,,,growth,Numbers,crecimiento,成長
 nake,aumento,Números,,,increase,Numbers,aumento,増加
 naki,variação,Números,,,variation,Numbers,variación,変動
@@ -2429,50 +2429,50 @@ novi,propriedade,Finanças,,,property,Finance,propiedad,所有地、財産
 novo,empréstimo,Finanças,,,loan,Finance,préstamo,貸し借り、ローン
 novu,aluguel,Finanças,,,rent,Finance,alquiler,賃貸、レンタル
 kada,filosofia,Saberes,,,philosophy,Fields of knowledge,filosofía,哲学
-kade,matemática,Saberes,,,mathematics,Fields of knowledge,matemática,数学
+nokikeyi,matemática,Saberes,noki,número + ciência,mathematics,Fields of knowledge,matemática,数学
 kadi,"matéria escolar, disciplina escolar",Saberes,,,school subject,Fields of knowledge,materia escolar,教科
-kado,física,Saberes,,,physics,Fields of knowledge,física,物理学
+debakeyi,física,Saberes,deba,mundo + ciência,physics,Fields of knowledge,física,物理学
 kadu,química,Saberes,,,chemistry,Fields of knowledge,química,化学
-keda,psicologia,Saberes,,,psychology,Fields of knowledge,psicología,心理学
+bibekeyi,psicologia,Saberes,bibe,mente + ciência,psychology,Fields of knowledge,psicología,心理学
 kede,medicina,Saberes,,,medicine,Fields of knowledge,medicina (la ciencia),医学
-kedi,biologia,Saberes,,,biology,Fields of knowledge,biología,生物学
+birokeyi,biologia,Saberes,biro,vida + ciência,biology,Fields of knowledge,biología,生物学
 kedo,geografia,Saberes,,,geography,Fields of knowledge,geografía,地理
-kedu,geologia,Saberes,,,geology,Fields of knowledge,geología,地質学
+pudokeyi,geologia,Saberes,pudo,pedra + ciência,geology,Fields of knowledge,geología,地質学
 kida,doutorado,Saberes,,,"doctorate, PhD",Fields of knowledge,doctorado,博士課程、博士号
-kide,mestrado,Saberes,,,master's degree,Fields of knowledge,maestría,修士課程
+ekikeyi,mestrado,Saberes,eki,ensinar + ciência,master's degree,Fields of knowledge,maestría,修士課程
 kidi,graduação,Saberes,,,undergraduate degree,Fields of knowledge,"carrera universitaria, grado",大学の学部課程
-kido,ensino médio,Saberes,,,high school,Fields of knowledge,escuela secundaria,高校の課程
+izidako,ensino médio,Saberes,izi,meio + escola,high school,Fields of knowledge,escuela secundaria,高校の課程
 kidu,ensino fundamental,Saberes,,,elementary school,Fields of knowledge,escuela primaria,小・中学校の課程
-koda,doutor,Saberes,,,doctor (PhD),Fields of knowledge,doctor (título),博士
+keyivoma,doutor,Saberes,keyi,ciência + chefe,doctor (PhD),Fields of knowledge,doctor (título),博士
 kode,especialista,Saberes,,,"specialist, expert",Fields of knowledge,"especialista, experto",専門家
-kodi,estudante,Saberes,,,"student, college student",Fields of knowledge,estudiante,学生、生徒
+dakobi,estudante,Saberes,dako,escola + pessoa,"student, college student",Fields of knowledge,estudiante,学生、生徒
 kodo,iniciante,Saberes,,,beginner,Fields of knowledge,"principiante, aprendiz inicial",初心者
-kodu,leigo,Saberes,,,layperson,Fields of knowledge,"lego, no experto",素人
+keyubi,leigo,Saberes,keyu,ignorância + pessoa,layperson,Fields of knowledge,"lego, no experto",素人
 kapo,mapa,Papéis,,,map,Papers,mapa,地図
 kaga,coleção,Publicação,,,collection,Publishing,colección,コレクション、全集
-kage,edição,Publicação,,,edition,Publishing,edición,版
+koyo,edição,Publicação,,,edition,Publishing,edición,版
 kagi,publicação,Publicação,,,publication,Publishing,publicación,出版物
-kago,folheto,Publicação,,,leaflet,Publishing,folleto,ちらし
+kohakopi,folheto,Publicação,koha,notícia + papel,leaflet,Publishing,folleto,ちらし
 kagu,rascunho,Publicação,,,draft,Publishing,borrador,下書き
-kega,autor,Publicação,,,author,Publishing,autor,著者
+kahebelu,autor,Publicação,kahe,livro + pai,author,Publishing,autor,著者
 kege,editor,Publicação,,,editor,Publishing,editor,編集者
-kegi,jornalista,Publicação,,,journalist,Publishing,periodista,ジャーナリスト
+kohabi,jornalista,Publicação,koha,notícia + pessoa,journalist,Publishing,periodista,ジャーナリスト
 kego,revisor,Publicação,,,proofreader,Publishing,corrector de textos,校正者
-kegu,leitor,Publicação,,,reader,Publishing,lector,読者
+okibi,leitor,Publicação,oki,ler + pessoa,reader,Publishing,lector,読者
 kiga,relatório,Publicação,,,report,Publishing,informe,報告書
-kige,reportagem,Publicação,,,news report,Publishing,reportaje,記事、ルポ
+kohakezi,reportagem,Publicação,koha,notícia + história,news report,Publishing,reportaje,記事、ルポ
 kigi,relato,Publicação,,,"account, narrative",Publishing,relato,語り、話
-kigo,resenha,Publicação,,,review,Publishing,reseña,レビュー、批評
+kahekuho,resenha,Publicação,kahe,livro + palavra,review,Publishing,reseña,レビュー、批評
 kigu,manchete,Publicação,,,headline,Publishing,titular (de noticia),見出し
-koga,epopeia,Publicação,,,epic,Publishing,epopeya,叙事詩
+luzokezi,epopeia,Publicação,luzo,deus + história,epic,Publishing,epopeya,叙事詩
 koge,novela,Publicação,,,"soap opera, novella",Publishing,telenovela,中編小説、連続ドラマ
-kogi,literatura,Publicação,,,literature,Publishing,literatura,文学
+kuhogori,literatura,Publicação,kuho,palavra + música,literature,Publishing,literatura,文学
 kogo,conto,Publicação,,,short story,Publishing,cuento,短編小説
-kogu,fábula,Publicação,,,fable,Publishing,fábula,寓話
+prodakezi,fábula,Publicação,proda,animal + história,fable,Publishing,fábula,寓話
 kusa,catálogo,Documentos,,,catalog,Documents,catálogo,カタログ、目録
 kefe,tabela,Documentos,,,table (chart),Documents,tabla (de datos),表
 kusi,registro,Documentos,,,"record, registration",Documents,registro,記録、登録
-kuso,ficha,Documentos,,,"form card, index card",Documents,ficha,カード（記録用）
+nokikopi,ficha,Documentos,noki,número + papel,"form card, index card",Documents,ficha,カード（記録用）
 kusu,etiqueta,Documentos,,,label,Documents,etiqueta,ラベル
 hoki,linguagem,Fala,,,"manner of speaking, speech",Speech,lenguaje,話し方
 gaka,iniciativa,Execução,,,initiative,Performance of tasks,iniciativa,発案
@@ -3093,9 +3093,9 @@ dopo,lanchonete,Comércio e trabalho,,,snack bar,Shops and work,cafetería,軽�
 dipe,padaria,Comércio e trabalho,,,bakery,Shops and work,panadería,パン屋
 dapu,quiosque,Comércio e trabalho,,,kiosk,Shops and work,quiosco,売店
 dika,campus,Ensino,,,campus,Schooling,campus,キャンパス
-dike,auditório,Ensino,,,auditorium,Schooling,auditorio,講堂
+hukodame,auditório,Ensino,huko,voz + sala,auditorium,Schooling,auditorio,講堂
 diki,laboratório,Ensino,,,laboratory,Schooling,laboratorio,研究室、実験室
-diko,estúdio,Ensino,,,studio,Schooling,estudio (de grabación),スタジオ
+sikedumo,estúdio,Ensino,sike,foto + quarto,studio,Schooling,estudio (de grabación),スタジオ
 diku,cabine,Ensino,,,"booth, cabin",Schooling,cabina,ブース
 prapa,agricultura,Terra e criação,,,agriculture,Land and livestock,agricultura,農業
 prodavimo,pecuária,Terra e criação,proda,animal + trabalho,livestock farming,Land and livestock,ganadería,牧畜
@@ -3193,9 +3193,9 @@ hayavi,denunciar,Processo na justiça,haya,,"to denounce, to report",Legal proce
 hamohatevi,condenar,Processo na justiça,hamo,tribunal + pena + ação,"to convict, to condemn",Legal proceedings,condenar,有罪にする
 atrigemivi,eleger,Governo,atri,escolher + festa + ação,to elect,Government,elegir (por voto),選出する
 kohivi,nomear,Escrita e estudo,kohi,,to name,Writing and study,nombrar,名づける
-kosavi,traduzir,Documentos,kosa,,to translate,Documents,traducir,翻訳する
+kumavi,traduzir,Documentos,kuma,tradução + ação,to translate,Documents,traducir,翻訳する
 kesovi,comentar,Documentos,keso,,to comment,Documents,comentar,コメントする
-kagevi,editar,Publicação,kage,,to edit,Publishing,editar,編集する
+koyovi,editar,Publicação,koyo,edição + ação,to edit,Publishing,editar,編集する
 kigivi,relatar,Publicação,kigi,,to give an account of,Publishing,relatar,語る、記述する
 kohavi,noticiar,Escrita e estudo,koha,,to report (news),Writing and study,dar la noticia,報道する
 himivi,julgar,Julgamento,himi,,to judge,Judgment,juzgar,裁く、判断する
@@ -3273,7 +3273,7 @@ priyi,mexer,Ações da cozinha,,,to stir,Kitchen actions,revolver,かき混ぜ�
 pukivi,temperar,Ações da cozinha,puki,tempero + ação,to season,Kitchen actions,sazonar,味つけする
 priyu,polvilhar,Ações da cozinha,,,to sprinkle,Kitchen actions,espolvorear,ふりかける
 taka,previsão,Tempo dos fatos,,,"forecast, prediction",Time of events,"pronóstico, previsión",予報、予測
-take,expectativa,Tempo dos fatos,,,expectation,Time of events,expectativa,期待
+texamesi,expectativa,Tempo dos fatos,texa,futuro + sentimento,expectation,Time of events,expectativa,期待
 prayi,cozinhar,Ações da cozinha,,,to cook,Kitchen actions,cocinar,料理する、煮る
 prukivi,"provar, sentir o sabor",Ações da cozinha,pruki,ação de sabor,to taste,Kitchen actions,probar (el sabor),味わう、味見する
 vofa,comandante de voo,Funções,,,flight captain,Job roles,comandante de vuelo,機長
@@ -3282,7 +3282,7 @@ vofi,passageiro,Funções,,,passenger,Job roles,pasajero,乗客
 vofu,clandestino,Funções,,,stowaway,Job roles,polizón,密航者
 fapi,"conhecido, que se conhece",Condição das coisas,,,known,Condition of things,conocido (que se conoce),知られている、有名な
 fape,conhecer,Condição das coisas,,,to know (a person or place),Condition of things,conocer,知っている（人・場所を）
-tisevi,inaugurar,Prazos,tise,,to inaugurate,Deadlines,inaugurar,開業する、除幕する
+asutivi,inaugurar,Prazos,asu,abrir + momento + ação,to inaugurate,Deadlines,inaugurar,開業する、除幕する
 kalovi,"telefonar, ligar por telefone",Mundo digital,kalo,ação de telefone,"to phone, to call",Digital world,"telefonear, llamar por teléfono",電話をかける
 etoti,madrugada,Tempo,eto,momento de noite,"small hours, before dawn",Time,madrugada,明け方前、深夜
 tra Heali,"real, a moeda",Nome de fora,,,real (Brazilian currency),Foreign names,real (la moneda),レアル（ブラジルの通貨）
@@ -4069,7 +4069,7 @@ nehu,número ímpar,Operações,,,odd number,Operations,número impar,奇数
 nihi,porcentagem,Operações,,,percentage,Operations,porcentaje,百分率、パーセント
 nihu,fração,Operações,,,fraction,Operations,fracción,分数
 kiya,descoberta científica,Ciência,,,scientific discovery,Science,descubrimiento científico,科学的発見
-kiye,experimento,Ciência,,,experiment,Science,experimento,実験
+kiyosi,experimento,Ciência,kiyo,pesquisa + coisa,experiment,Science,experimento,実験
 yara,membrana celular,Dentro da célula,,,cell membrane,Inside the cell,membrana celular,細胞膜
 yare,citoplasma,Dentro da célula,,,cytoplasm,Inside the cell,citoplasma,細胞質
 yari,organela,Dentro da célula,,,organelle,Inside the cell,orgánulo,細胞小器官
@@ -4531,8 +4531,8 @@ dali gime,meio-jogo,Expressão,,meio do jogo,middlegame,Expressions,medio juego,
 ita gime,"final de jogo, final de partida",Expressão,,fim do jogo,endgame,Expressions,final de partida,終盤（チェス）
 ohilo pa tra Sisilia,defesa siciliana,Expressão,,defesa da Sicília,Sicilian Defense,Expressions,defensa siciliana,シシリアン・ディフェンス（チェス）
 ohilo pa tra Franisa,defesa francesa,Expressão,,defesa da França,French Defense,Expressions,defensa francesa,フレンチ・ディフェンス（チェス）
-tise pa tra Italia,abertura italiana,Expressão,,abertura da Itália,Italian Game,Expressions,apertura italiana,イタリア定跡
-tise pa tra Esipana,"abertura espanhola, Ruy López",Expressão,,abertura da Espanha,"Spanish Opening, Ruy López",Expressions,"apertura española, Ruy López",スペイン定跡（ルイ・ロペス）
+asuti pa tra Italia,abertura italiana,Expressão,,abertura da Itália,Italian Game,Expressions,apertura italiana,イタリア定跡
+asuti pa tra Esipana,"abertura espanhola, Ruy López",Expressão,,abertura da Espanha,"Spanish Opening, Ruy López",Expressions,"apertura española, Ruy López",スペイン定跡（ルイ・ロペス）
 boti gelo,gambito da dama,Expressão,,gambito da dama,Queen's Gambit,Expressions,gambito de dama,クイーンズ・ギャンビット
 moba gelo,gambito do rei,Expressão,,gambito do rei,King's Gambit,Expressions,gambito de rey,キングズ・ギャンビット
 anisu veme,grande mestre,Expressão,,grande mestre,grandmaster,Expressions,gran maestro,グランドマスター
@@ -4899,7 +4899,7 @@ izedi iradi,noroeste,Expressão,,norte oeste,northwest,Expressions,noroeste,北�
 izodi iradi,sudoeste,Expressão,,sul oeste,southwest,Expressions,suroeste,南西
 mibedisobi,"ministro, ministra",Casas públicas,mibe,governo + casa + pessoa,minister,Public buildings,"ministro, ministra",大臣
 nopavi,aposentar-se,Pagamentos,nopa,,to retire,Payments,jubilarse,定年退職する
-kesavi,analisar,Documentos,kesa,,to analyze,Documents,analizar,分析する
+kuyavi,analisar,Documentos,kuya,análise + ação,to analyze,Documents,analizar,分析する
 odebi,guia,"Ação e relação, lugar",ode,,guide,"Action and relation, place",guía (persona),案内人、ガイド
 irahoxibi,"assassino, assassina",Crime,ira,morte + crime + pessoa,murderer,Crime,"asesino, asesina",殺人犯
 omahoxibi,terrorista,Processo na justiça,oma,temer + crime + pessoa,terrorist,Legal proceedings,terrorista,テロリスト
@@ -4979,9 +4979,9 @@ uyiya,insensível,"Contrários, emoção e jeito",,,insensitive,"Opposites, emot
 lumi,empatia,Laços,,,empathy,Bonds,empatía,共感
 emu amazu,carente,Expressão,,que precisa de amor,needy,Expressions,necesitado de cariño,甘えんぼうの、愛情に飢えた
 kuda,"nota máxima, nota dez",Ensino,,,"top grade, perfect score",Schooling,"nota máxima, nota diez",満点
-kude,aprovação na escola,Ensino,,,"passing grade, passing",Schooling,aprobación en la escuela,合格点、合格
+duka,aprovação na escola,Ensino,,,"passing grade, passing",Schooling,aprobación en la escuela,合格点、合格
 kudi,"nota escolar, nota da prova",Ensino,,,grade (school),Schooling,"nota escolar, calificación",成績
-kudo,recuperação na escola,Ensino,,,"remedial period, second chance",Schooling,recuperación en la escuela,補習、再試験
+dakobera,recuperação na escola,Ensino,dako,escola + cura,"remedial period, second chance",Schooling,recuperación en la escuela,補習、再試験
 kudu,reprovação,Ensino,,,"failing (at school), fail",Schooling,reprobación,落第
 hosa,verbo,Gramática,,,verb,Grammar,verbo,動詞
 hose,advérbio,Gramática,,,adverb,Grammar,adverbio,副詞
@@ -5015,7 +5015,7 @@ gida,cabeçada,Jogadas,,,header (soccer),Plays,cabezazo,ヘディング
 gide,arremesso,Jogadas,,,"throw, shot",Plays,lanzamiento (en deportes),シュート、投げ
 gidi,drible,Jogadas,,,dribble,Plays,"regate, gambeta",ドリブル
 gidu,carrinho no futebol,Jogadas,,,slide tackle,Plays,barrida (en fútbol),スライディングタックル
-kudevi,aprovar o aluno,Ensino,kude,ação de aprovação na escola,to pass a student,Schooling,aprobar al alumno,進級させる、合格させる
+dukavi,aprovar o aluno,Ensino,duka,aprovação + ação,to pass a student,Schooling,aprobar al alumno,進級させる、合格させる
 kuduvi,reprovar,Ensino,kudu,ação de reprovação,to fail a student,Schooling,reprobar,落第させる
 gidavi,cabecear,Jogadas,gida,ação de cabeçada,to head the ball,Plays,cabecear,ヘディングする
 gidivi,driblar,Jogadas,gidi,ação de drible,to dribble,Plays,"regatear, gambetear",ドリブルする
@@ -6395,10 +6395,10 @@ gumopeda,massa de moldar,Matéria mole,gumo,brinquedo + lama,modeling clay,Soft 
 pemo,gel,Matéria mole,,,gel,Soft matter,gel,ジェル
 prebipuze,espuma,Matéria mole,prebi,sabão + ar,foam,Soft matter,espuma,泡、フォーム
 pavi,cerâmica,"Material de obra, cola e tinta",,,ceramic,"Building material, glue and paint",cerámica,陶磁器、セラミック
-pota,fóssil,O que o tempo deixa,,,fossil,What time leaves behind,fósil,化石
-poti,resíduo,O que o tempo deixa,,,residue,What time leaves behind,residuo,残りかす、廃棄物
+tenibayo,fóssil,O que o tempo deixa,teni,passado + osso,fossil,What time leaves behind,fósil,化石
+petusi,resíduo,O que o tempo deixa,petu,lixo + coisa,residue,What time leaves behind,residuo,残りかす、廃棄物
 poto,"cinza, o que sobra do fogo",O que o tempo deixa,,,ash,What time leaves behind,ceniza,灰
-potu,fuligem,O que o tempo deixa,,,soot,What time leaves behind,hollín,すす
+pogipano,fuligem,O que o tempo deixa,pogi,fogo + pó,soot,What time leaves behind,hollín,すす
 pavisi,porcelana,"Material de obra, cola e tinta",pavi,objeto de cerâmica,porcelain,"Building material, glue and paint",porcelana,磁器
 vovo,porca de parafuso,Ferramentas de obra,,,nut (hardware),Construction tools,tuerca,ナット
 vele,barbante,Costura,,,"string, twine",Sewing,cordel,ひも
@@ -6472,8 +6472,8 @@ dabe bola,nacionalidade,Expressão,,a família do país,nationality,Expressions,
 bulofi,"gêmeo, gêmea",Família,bulo,irmão igual,twin,Family,"gemelo, gemela",双子（の一人）
 gokabi,gênio,Execução,goka,pessoa de talento,genius,Performance of tasks,genio,天才
 gekabi,"detetive, investigador",Execução,geka,pessoa da investigação,"detective, investigator",Performance of tasks,"detective, investigador",探偵、捜査官
-kesabi,analista,Documentos,kesa,pessoa da análise,analyst,Documents,analista,アナリスト、分析する人
-kosabi,"tradutor, tradutora, intérprete",Documentos,kosa,pessoa da tradução,"translator, interpreter",Documents,"traductor, traductora, intérprete",翻訳者、通訳
+kuyabi,analista,Documentos,kuya,análise + pessoa,analyst,Documents,analista,アナリスト、分析する人
+kumabi,"tradutor, tradutora, intérprete",Documentos,kuma,tradução + pessoa,"translator, interpreter",Documents,"traductor, traductora, intérprete",翻訳者、通訳
 kigibi,"narrador, narradora",Publicação,kigi,pessoa do relato,narrator,Publishing,"narrador, narradora",語り手、ナレーター
 bosibi,"observador, observadora, espectador",Ações do corpo,bosi,pessoa do olho,"observer, spectator",Actions of the body,"observador, observadora, espectador",観察者、見物人
 mulibi,"ativista, manifestante",Política,muli,pessoa do protesto,"activist, protester",Politics,"activista, manifestante",活動家、抗議する人
@@ -6637,7 +6637,7 @@ xivibi,"transportador, transportadora",Profissões,xivi,pessoa do transporte,"ca
 gekebi,"inspetor, inspetora",Profissões,geke,pessoa da inspeção,inspector,Professions,"inspector, inspectora",検査官
 avivu,"ocupado, atarefado","Contrários, posse e tempo",,,busy,"Opposites, possession and time",ocupado,忙しい
 ve tahu,"aleatório, ao acaso",Expressão,,com acaso,random,Expressions,"aleatorio, al azar",ランダムな、無作為の
-pe take,inesperado,Expressão,,sem expectativa,unexpected,Expressions,inesperado,思いがけない、予想外の
+pe texamesi,inesperado,Expressão,,sem expectativa,unexpected,Expressions,inesperado,思いがけない、予想外の
 aninu,produtivo,"Contrários, valor e julgamento",,,productive,"Opposites, value and judgment",productivo,生産的な
 ve sepa,"venenoso, tóxico",Expressão,,com veneno,"toxic, poisonous",Expressions,"tóxico, venenoso",有毒な、毒のある
 ve heka,polêmico,Expressão,,com polêmica,controversial,Expressions,polémico,議論を呼ぶ
@@ -8133,7 +8133,7 @@ oxibo,canhoto,"Contrários, sem grau",,,left-handed,"Opposites, without degree",
 pe oke,surdo,Como a pessoa está,,,deaf,How a person is,sordo,耳の聞こえない
 pe eko,mudo,Como a pessoa está,,,mute,How a person is,mudo,口のきけない
 pe bri,cego,Como a pessoa está,,,blind,How a person is,ciego,目の見えない
-ve tesi,pontual,Temperamento,,,punctual,Temperament,puntual,時間を守る
+ve tonakera,pontual,Temperamento,,,punctual,Temperament,puntual,時間を守る
 ofridivi,dar nó,Ações,ofridi,ação de nó,"to tie a knot, to knot",Actions,anudar,結び目を作る
 pulavi,enxaguar,Ações,pula,jato + ação,to rinse,Actions,enjuagar,すすぐ
 piluvi,respingar,Ações dos fluidos,pilu,ação de gotícula,to splash,Actions of fluids,salpicar,はねかける

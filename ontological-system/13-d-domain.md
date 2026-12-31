@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -72,10 +72,11 @@ Place and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daka* university | *dake* college |  | *dako* school | *daku* daycare |
-| **I** | *dika* campus | *dike* auditorium | *diki* laboratory | *diko* studio | *diku* booth, cabin |
+| **A** | *daka* university |  | *daki* class, lesson | *dako* school | *daku* daycare |
+| **I** | *dika* campus |  | *diki* laboratory |  | *diku* booth, cabin |
+| **U** | *duka* passing grade, passing |  |  |  |  |
 
-**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobu* junior student, freshman, *dakohi* enrollment, *dakoplasi* to enroll, *dakova* school dropout.
+**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobera* remedial period, second chance, *dakobi* student, college student, *dakobu* junior student, freshman, *dakodave* course, *dakohi* enrollment, *dakoplasi* to enroll, *dakosa* college, *dakova* school dropout, *dukavi* to pass a student.
 
 ## D-B: City and territory
 
@@ -89,7 +90,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debakeyi* physics, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 

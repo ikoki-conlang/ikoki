@@ -1705,21 +1705,21 @@
 | Word | English |
 |---|---|
 | tasa | cycle |
-| tase | journey, workday |
+| vimotine | journey, workday |
 | tasi | period |
-| taso | deadline, term |
-| tesa | calendar |
+| tapu | deadline, term |
+| tunekahe | calendar |
 | tese | agenda, planner |
-| tesi | schedule, timetable |
+| tonakera | schedule, timetable |
 | teso | shift, turn |
 | tisa | premiere, debut |
-| tise | opening |
+| asuti | opening |
 | tisi | duration |
-| tiso | closing |
-| tosi | speed |
-| tosu | delay |
+| usati | closing |
+| tupa | speed |
+| otatine | delay |
 | tisavi | to premiere |
-| tisevi | to inaugurate |
+| asutivi | to inaugurate |
 
 ## Devices
 
@@ -1908,39 +1908,39 @@
 | kasi | document |
 | kiso | letter (mail) |
 | kasu | receipt |
-| kesa | analysis |
+| kuya | analysis |
 | kese | debate |
-| kesi | study |
+| kahevimo | study |
 | keso | comment |
-| kesu | note |
+| kopisu | note |
 | kisa | address |
-| kise | date |
+| otenoki | date |
 | kisi | identity |
 | kofo | signature |
 | kisu | initials |
-| kosa | translation |
+| kuma | translation |
 | kose | explanation |
-| kosi | meaning |
+| kamu | meaning |
 | koso | summary |
-| kosu | tip, hint |
-| kesusi | notebook |
+| kimesu | tip, hint |
+| kopikahe | notebook |
 | kusa | catalog |
 | kefe | table (chart) |
 | kusi | record, registration |
-| kuso | form card, index card |
+| nokikopi | form card, index card |
 | kusu | label |
 | kesevi | to discuss |
 | kusivi | to register |
-| kosavi | to translate |
+| kumavi | to translate |
 | kesovi | to comment |
 | kofovi | to sign |
 | kisivi | to identify |
 | kosevi | to interpret |
 | kisodi | mail, post office |
-| kesavi | to analyze |
+| kuyavi | to analyze |
 | kisobi | mail carrier |
-| kesabi | analyst |
-| kosabi | translator, interpreter |
+| kuyabi | analyst |
+| kumabi | translator, interpreter |
 | kisosi | postage stamp, stamp |
 | kisovuso | envelope |
 | birokopi | birth certificate |
@@ -2138,7 +2138,7 @@
 | afimu bibezare | common sense |
 | ope hike | to change the subject |
 | ise vibe | to undress |
-| afimu tino | good afternoon |
+| afimu tuma | good afternoon |
 | afitu beya | young blood |
 | moba ira | checkmate |
 | moba nimi | castling (chess) |
@@ -2154,7 +2154,7 @@
 | da ke | this thing, that, it |
 | do ke | that thing (over there), that |
 | ni efa | several, various |
-| pa toni | current |
+| pa timu | current |
 | pa deba | worldwide, international |
 | pa bitonuso | social |
 | pa bito | human |
@@ -2300,8 +2300,8 @@
 | ita gime | endgame |
 | ohilo pa tra Sisilia | Sicilian Defense |
 | ohilo pa tra Franisa | French Defense |
-| tise pa tra Italia | Italian Game |
-| tise pa tra Esipana | Spanish Opening, Ruy López |
+| asuti pa tra Italia | Italian Game |
+| asuti pa tra Esipana | Spanish Opening, Ruy López |
 | boti gelo | Queen's Gambit |
 | moba gelo | King's Gambit |
 | anisu veme | grandmaster |
@@ -2369,7 +2369,7 @@
 | ve dure | sunny |
 | dabe bola | nationality |
 | ve tahu | random |
-| pe take | unexpected |
+| pe texamesi | unexpected |
 | ve sepa | toxic, poisonous |
 | ve heka | controversial |
 | ve eribo | painful, sore |
@@ -2446,25 +2446,25 @@
 | Word | English |
 |---|---|
 | kada | philosophy |
-| kade | mathematics |
+| nokikeyi | mathematics |
 | kadi | school subject |
-| kado | physics |
+| debakeyi | physics |
 | kadu | chemistry |
-| keda | psychology |
+| bibekeyi | psychology |
 | kede | medicine |
-| kedi | biology |
+| birokeyi | biology |
 | kedo | geography |
-| kedu | geology |
+| pudokeyi | geology |
 | kida | doctorate, PhD |
-| kide | master's degree |
+| ekikeyi | master's degree |
 | kidi | undergraduate degree |
-| kido | high school |
+| izidako | high school |
 | kidu | elementary school |
-| koda | doctor (PhD) |
+| keyivoma | doctor (PhD) |
 | kode | specialist, expert |
-| kodi | student, college student |
+| dakobi | student, college student |
 | kodo | beginner |
-| kodu | layperson |
+| keyubi | layperson |
 | kadavi | to philosophize |
 | kunokeyi | robotics |
 | tenikeyi | archaeology |
@@ -7444,30 +7444,30 @@
 |---|---|
 | kagasi | record player |
 | kaga | collection |
-| kage | edition |
+| koyo | edition |
 | kagi | publication |
-| kago | leaflet |
+| kohakopi | leaflet |
 | kagu | draft |
-| kega | author |
+| kahebelu | author |
 | kege | editor |
-| kegi | journalist |
+| kohabi | journalist |
 | kego | proofreader |
-| kegu | reader |
+| okibi | reader |
 | kiga | report |
-| kige | news report |
+| kohakezi | news report |
 | kigi | account, narrative |
-| kigo | review |
+| kahekuho | review |
 | kigu | headline |
-| koga | epic |
+| luzokezi | epic |
 | koge | soap opera, novella |
-| kogi | literature |
+| kuhogori | literature |
 | kogo | short story |
-| kogu | fable |
+| prodakezi | fable |
 | kagivi | to publish |
 | kuga | script |
 | kugi | plot |
 | kugu | synopsis |
-| kagevi | to edit |
+| koyovi | to edit |
 | kigivi | to give an account of |
 | kigibi | narrator |
 | kahibi | poet |
@@ -7781,13 +7781,13 @@
 |---|---|
 | dako | school |
 | daka | university |
-| dake | college |
-| teki | course |
-| teku | class, lesson |
+| dakosa | college |
+| dakodave | course |
+| daki | class, lesson |
 | dika | campus |
-| dike | auditorium |
+| hukodame | auditorium |
 | diki | laboratory |
-| diko | studio |
+| sikedumo | studio |
 | diku | booth, cabin |
 | dakaba | rector |
 | dakahi | college entrance exam, entrance exam |
@@ -7800,11 +7800,11 @@
 | dakobu | junior student, freshman |
 | legevi | to graduate |
 | kuda | top grade, perfect score |
-| kude | passing grade, passing |
+| duka | passing grade, passing |
 | kudi | grade (school) |
-| kudo | remedial period, second chance |
+| dakobera | remedial period, second chance |
 | kudu | failing (at school), fail |
-| kudevi | to pass a student |
+| dukavi | to pass a student |
 | kuduvi | to fail a student |
 
 ## Science
@@ -7815,7 +7815,7 @@
 | kiyo | research |
 | kiyu | scientist |
 | kiya | scientific discovery |
-| kiye | experiment |
+| kiyosi | experiment |
 | viyi | microscope |
 
 ## Scoreboard
@@ -8482,7 +8482,7 @@
 | ve nule | greedy |
 | ve miva | bossy |
 | hukoplilgibi | grumpy person, grumpy |
-| ve tesi | punctual |
+| ve tonakera | punctual |
 | ve lezisu | superstitious |
 | ve lumovi | spoiled (child) |
 | babobi | hypocrite |
@@ -8623,28 +8623,28 @@
 | Word | English |
 |---|---|
 | tana | eternity |
-| tane | millennium |
+| tonora | millennium |
 | tani | era, epoch |
 | tono | century |
 | tonu | year |
-| tena | semester |
+| tunenuso | semester |
 | tune | month |
 | teno | fortnight |
 | tano | week |
 | ote | day |
 | tuza | morning |
 | tine | time |
-| tino | afternoon |
+| tuma | afternoon |
 | eto | night, evening |
 | tina | distant future |
 | texa | future |
-| toni | present (time) |
+| timu | present (time) |
 | teni | past |
 | tanu | distant past, antiquity |
 | tona | hour |
 | tonaru | minute |
 | tuni | moment |
-| tuno | instant |
+| tuniru | instant |
 | tunu | second |
 | tate | clock |
 | tata | tower clock |
@@ -8658,12 +8658,12 @@
 | Word | English |
 |---|---|
 | tifa | in the future |
-| tife | afterward, later |
+| texaru | afterward, later |
 | tifi | currently |
-| tifo | recently |
+| teniru | recently |
 | tifu | formerly, in the old days |
 | taka | forecast, prediction |
-| take | expectation |
+| texamesi | expectation |
 | takavu | to guess |
 
 ## Tools
@@ -9041,10 +9041,10 @@
 | Word | English |
 |---|---|
 | pote | rust |
-| pota | fossil |
-| poti | residue |
+| tenibayo | fossil |
+| petusi | residue |
 | poto | ash |
-| potu | soot |
+| pogipano | soot |
 
 ## Wheels and transmission
 
@@ -9226,7 +9226,7 @@
 | Word | English |
 |---|---|
 | kaha | novel |
-| kaho | chapter |
+| kezidumo | chapter |
 | kahi | poem |
 | kahu | verse |
 | kehe | newspaper |
@@ -9234,7 +9234,7 @@
 | keho | magazine |
 | koha | news |
 | kahe | book |
-| keha | information |
+| kohasi | information |
 | kihe | language |
 | kuhonuso | sentence, phrase |
 | kisosu | message |
@@ -9242,7 +9242,7 @@
 | kuha | alphabet |
 | kehu | letter (character) |
 | sekikuho | sign, symbol |
-| kuhe | title |
+| kahekohi | title |
 | kuho | word |
 | kuke | pen |
 | ikohi | text |
@@ -9262,7 +9262,7 @@
 | ikohu | list |
 | ikehi | test, exam |
 | aprihi | row, sequence, order |
-| kosivi | to mean |
+| kamuvi | to mean |
 | kahevi | to study |
 | kisovi | to send |
 | kezivi | to tell, to narrate |

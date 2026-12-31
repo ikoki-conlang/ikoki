@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.064a_
+_Version 0.065a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -95,9 +95,9 @@ Matter and time.
 |---|---|---|---|---|---|
 | **E** |  |  |  |  | *petu* trash, garbage |
 | **I** |  |  | *piti* negotiation |  |  |
-| **O** | *pota* fossil | *pote* rust | *poti* residue | *poto* ash | *potu* soot |
+| **O** |  | *pote* rust |  | *poto* ash |  |
 
-**Longer words:** *potevi* to rust.
+**Longer words:** *petusi* residue, *potevi* to rust.
 
 
 ## P-B: Wood and fiber
@@ -132,7 +132,7 @@ Matter and rhythm.
 | **O** |  |  | *pogi* fire |  |  |
 | **U** | *puga* bonfire | *puge* flame |  | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pogidori* arugula, *pogihi* fireworks, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
+**Longer words:** *pogidori* arugula, *pogihi* fireworks, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
 
 ## P-V: Building material, glue and paint
 
@@ -199,7 +199,7 @@ Matter and place.
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
+**Longer words:** *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudokeyi* geology, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
 
 ## P-L: Water, oil and ice
 

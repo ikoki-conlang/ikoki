@@ -6,7 +6,7 @@
 
 ## Complete a fileira, de A a U
 
-1. *kida* doutorado, *kide* mestrado, *kidi* graduação, **?**, *kidu* ensino fundamental
+1. *kida* doutorado, *ekikeyi* mestrado, *kidi* graduação, **?**, *kidu* ensino fundamental
 2. *nisa* quilômetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
 3. *prafa* farinha, *prafe* sal, *prafi* ingrediente, **?**, *prafu* fermento
 4. *ponesa* montão, *pone* monte, *papu* pilha, **?**, *busonesu* punhado
@@ -17,7 +17,7 @@
 
 <details><summary>Respostas</summary>
 
-1. *kido*, ensino médio
+1. *izidako*, ensino médio
 2. *niso*, centímetro
 3. *puki*, tempero
 4. *pono*, montinho
