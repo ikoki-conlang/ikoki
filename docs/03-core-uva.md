@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/03-core-uva.md) · [Español](../es/docs/03-core-uva.md) · [日本語](../ja/docs/03-core-uva.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 ## Definition
 
@@ -18,7 +18,7 @@ The same order covers any quantity. A goes with the larger, brighter, higher, st
 
 | Measures | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duration | *tona* hour | *tene* minute | *tuni* moment | *tuno* instant | *tunu* second |
+| duration | *tona* hour | *tonaru* minute | *tuni* moment | *tuno* instant | *tunu* second |
 | frequency | *kla* always | *kle* often | *kli* sometimes | *klo* rarely | *klu* never |
 | quantity | *na* all | *ne* many | *ni* some | *no* few | *nu* no |
 | certainty | *ha* yes | *he* I think so | *hi* maybe | *ho* I think not | *hu* no |

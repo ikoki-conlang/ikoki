@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -42,7 +42,7 @@ _バージョン0.060a_
 |---|---|---|---|---|---|
 | **A** | *vapa* 将軍 |  | *vapi* 看護師 |  | *vapu* 警備員、見張り |
 | **E** |  | *vepe* 心理士 | *vepi* 警察官 | *vepo* 薬剤師 |  |
-| **I** | *vipa* 技術者、エンジニア |  | *vipi* 社員、従業員 |  | *vipu* 秘書 |
+| **I** | *vipa* 技術者、エンジニア |  |  |  | *vipu* 秘書 |
 | **O** |  | *vope* れんが職人、建設作業員 |  | *vopo* 整備士 |  |
 | **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い |  | *vupu* 清掃員 |
 
@@ -84,8 +84,8 @@ _バージョン0.060a_
 |---|---|---|---|---|---|
 | **A** | *vaba* ヘルメット | *vabe* 冠、王冠 |  | *vabo* キャップ | *vabu* えり |
 | **E** | *veba* マフラー | *vebe* そで |  | *vebo* ベルト | *vebu* 靴 |
-| **I** | *viba* コート | *vibe* 服 | *vibi* シャツ | *vibo* エプロン | *vibu* ベスト |
-| **O** | *voba* ワンピース、ドレス | *vobe* スカート | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
+| **I** | *viba* コート | *vibe* 服 |  | *vibo* エプロン | *vibu* ベスト |
+| **O** | *voba* ワンピース、ドレス |  | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
 | **U** | *vuba* ブーツ | *vube* スニーカー | *vubi* サンダル、スリッパ | *vubo* 帽子 | *vubu* 靴下 |
 
 **もっと長い単語：** *vabevi* 王冠を授ける、*vebubi* 靴職人、*vebuvi* 靴をはく、*vibedu* 試着室、*vibevuso* 洗濯かご。
@@ -102,7 +102,7 @@ _バージョン0.060a_
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimoplikebi* 見習い、*vumeda* ギルド、*vumegube* リレー。
+**もっと長い単語：** *vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimoplikebi* 見習い、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 
@@ -156,9 +156,9 @@ _バージョン0.060a_
 | **E** | *vesa* コップ | *vese* フライパン |  | *veso* やかん | *vesu* ティーポット、急須 |
 | **I** | *visa* 大釜 | *vise* 鍋 | *visi* 物、部品 |  | *visu* 受け皿 |
 | **O** | *vosa* どんぶり、鉢 |  | *vosi* 皿 | *voso* 箸 | *vosu* 機械 |
-| **U** |  | *vuse* スプーン | *vusi* フォーク | *vuso* 箱 | *vusu* つまようじ |
+| **U** |  |  |  | *vuso* 箱 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusesa* お玉、*vusiki* カトラリー、*vusoki* 入れ物、*vusosa* 木箱。
+**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasopluvi* 刻む、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*viseru* スプーン、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusoki* 入れ物、*vusosa* 木箱。
 
 ## V-F：職務
 
@@ -207,7 +207,7 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vada* ピストン | *vade* 旅、旅行 | *vadi* 乗り物 |  | *vadu* カヌー |
-| **E** | *veda* 飛行機 | *vede* 地下鉄 | *vedi* 切符 | *vedo* バス | *vedu* 路面電車 |
+| **E** | *veda* 飛行機 | *vede* 地下鉄 | *vedi* 切符 |  | *vedu* 路面電車 |
 | **I** | *vida* トラック |  | *vidi* 船舶 | *vido* 車 |  |
 | **O** | *voda* 船 | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート | *vudo* 駅 | *vudu* 停留所 |
@@ -280,7 +280,6 @@ _バージョン0.060a_
 | *ativu* | 安全な | *uvita* | 危ない |
 | *amivu* | 簡単な | *uvima* | 難しい |
 | *afivu* | 好意的な | *uvifa* | 不利な |
-| *orivo* | 生きている | *oviro* | 死んだ |
 | *ohivo* | 無罪の | *oviho* | 罪のある |
 | *osivo* | 開いている | *oviso* | 閉まっている |
 | *okivo* | 電源の入った | *oviko* | 電源の切れた |

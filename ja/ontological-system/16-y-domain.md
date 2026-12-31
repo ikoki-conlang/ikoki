@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -52,8 +52,9 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* 細胞膜 | *yare* 細胞質 | *yari* 細胞小器官 | *yaro* 細胞核 | *yaru* DNA |
+| **A** | *yara* 細胞膜 | *yare* 細胞質 | *yari* 細胞小器官 |  | *yaru* DNA |
 | **E** | *yera* ゲノム | *yere* 染色体 |  |  |  |
+| **I** |  |  | *yiri* 細胞核 |  |  |
 | **O** | *yora* 器官系（体の） |  | *yori* 組織（体の） |  | *yoru* 神経細胞 |
 | **U** | *yura* アドレナリン | *yure* ドーパミン | *yuri* ホルモン | *yuro* セロトニン | *yuru* メラトニン |
 
@@ -127,3 +128,4 @@ _バージョン0.060a_
 | *asiyu* | 鮮明な | *uyisa* | ぼやけた |
 | *ayiyu* | 敏感な | *uyiya* | 鈍感な |
 | *akiyu* | 博識な | *uyika* | 無知な |
+| *aiyo* | 生み出す | *oyia* | 取り除く |

@@ -10,7 +10,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 
 | ikoki | Português |
 |---|---|
-| Afimu tone! | Bom dia! |
+| Afimu tuza! | Bom dia! |
 | Afimu eto! | Boa noite! |
 | Ba ake. | Eu sei. |
 | Hu ake. | Eu não sei. |
@@ -69,7 +69,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi gi urima. | Ela está triste. |
 | Bi gi uriba. | Ele está doente. |
 | Bi gi akiru. | Ela é bonita. |
-| Bi gi anizu. | Ele é alto. |
+| Bi gi aniru. | Ele é alto. |
 | Bi gi akimu. | Ela é inteligente. |
 | Bo to adi. | Eles chegaram. |
 | Bo ire. | Eles dormem. |
@@ -154,7 +154,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Uku mi priso? | Você quer café? |
 | Uku be gi afimu? | Você está bem? |
 | Veyu gi ki? | Onde está a chave? |
-| Oko nevi da? | Quanto custa isso? |
+| Oko namenesu da? | Quanto custa isso? |
 | Mi bavu proyu. | Eu quero comer pão. |
 | Hu mi proxa. | Eu não quero sopa. |
 | Ba gle gori. | Eu gosto de música. |
@@ -168,7 +168,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Boto buhi promo. | O menino bebe suco. |
 | Bi buhi utida pruse. | Ela bebe leite frio. |
 | To ikri kahe. | Eu comprei um livro. |
-| To udi vedo. | Eu perdi o ônibus. |
+| To udi mabovido. | Eu perdi o ônibus. |
 | Bi to asu dato. | Ela abriu a janela. |
 | To eri ito. | Eu acordei cedo. |
 | Abo eda pu diso. | Nós vamos para casa. |
@@ -208,7 +208,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | To aise vibe. | Eu lavei a roupa. |
 | To usa dato. | Eu fechei a janela. |
 | To bri sofi prado. | Eu vi um pássaro azul. |
-| Ba buhi priso pi tone. | Eu bebo café de manhã. |
+| Ba buhi priso pi tuza. | Eu bebo café de manhã. |
 | Ba evu pi eto. | Eu trabalho à noite. |
 | Ba oki atu ire. | Eu leio antes de dormir. |
 | Kre erimo pa be. | Eu tenho saudade de você. |
@@ -242,7 +242,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Priso gi adetu. | O café está muito quente. |
 | Proyu gi zes doya. | O pão está em cima da mesa. |
 | Beri to adi ito. | O médico chegou cedo. |
-| Vedo to iga ada. | O ônibus parou aqui. |
+| Mabovido to iga ada. | O ônibus parou aqui. |
 | Kahe gi ageku. | O livro é muito interessante. |
 | Dumo gi usiba. | O quarto está escuro. |
 | Dora gi sofi. | O céu está azul. |
@@ -254,7 +254,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Duse gi ademu. | A cama é muito confortável. |
 | Bam bale gi uriba. | Minha mãe está doente. |
 | Bam belu evu gre. | Meu pai trabalha muito. |
-| Bam bulo gi anizu. | Meu irmão é alto. |
+| Bam bulo gi aniru. | Meu irmão é alto. |
 | Bam buba gle gori. | Minha filha gosta de música. |
 | Bam balo kezivi kezi. | Meu avô conta histórias. |
 | Bam vido gi utifa. | Meu carro é velho. |
@@ -275,13 +275,13 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Vofi pri ogi. | O passageiro está esperando. |
 | Vofi to ika vola. | O passageiro esqueceu a mala. |
 | Vido gi pe pelu. | O carro está sem gasolina. |
-| Kuhi gi safi. | O semáforo está vermelho. |
+| Sekikuho gi safi. | O semáforo está vermelho. |
 | Ope xe pi debo. | Vire à direita na esquina. |
 | Ado devi gi oviso. | A próxima rua está fechada. |
 | Vuda gi epa ada. | O aeroporto fica longe daqui. |
 | Ba ode pi eto. | Eu dirijo à noite. |
 | Ba gle ode. | Eu gosto de dirigir. |
-| Nema gi anezu. | O preço é muito alto. |
+| Nema gi aneru. | O preço é muito alto. |
 | Name to ita. | O dinheiro acabou. |
 | Bi to tavo oxiko. | Ela resolveu o problema. |
 | Bi to toso gre. | Ele demorou muito. |
@@ -384,9 +384,9 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi to ikri afitu vibe pu gemi. | Ela comprou uma roupa nova para a festa. |
 | Bi behi, ko gi amiru. | Ela canta quando está feliz. |
 | Bi to hu ade, alu gi uriba. | Ela não veio porque está doente. |
-| Bi gi fe anizu efe bulo. | Ela é mais alta do que o irmão. |
+| Bi gi fe aniru efe bulo. | Ela é mais alta do que o irmão. |
 | Bi to ihi vi te adi oti. | Ela disse que vai chegar tarde. |
-| Bi evu pi tone la kesivi pi eto. | Ele trabalha de manhã e estuda à noite. |
+| Bi evu pi tuza la kahevi pi eto. | Ele trabalha de manhã e estuda à noite. |
 | Bi mi ike gorivi goge. | Ele quer aprender a tocar piano. |
 | Bi to udi veyu pa diso. | Ele perdeu a chave de casa. |
 | Bi to kalovi ba uzita pi eto. | Ele me ligou ontem à noite. |
@@ -438,7 +438,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Xiva gi umifa, alu telu to izu. | O trânsito está ruim porque choveu. |
 | To iga vido ape dopu. | Eu parei o carro perto do mercado. |
 | Ope xo uta dovu. | Vire à esquerda depois da ponte. |
-| Ba evu pi tone, pi tino la pi eto. | Eu trabalho de manhã, de tarde e de noite. |
+| Ba evu pi tuza, pi tino la pi eto. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | Se você tem um problema, eu posso ajudar. |
 | Li gi utida, usa dato. | Se fizer frio, feche a janela. |
 | Alimu gi anisu efe umila. | A coragem é maior do que o medo. |
@@ -447,9 +447,9 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi kre ne name, lo hu iri amiru. | Ele tem muito dinheiro, mas não é feliz. |
 | Kre ahizu vi bi te adi. | Eu tenho certeza de que ela vai chegar. |
 | Abo to tavo oxiko pe lumo. | Nós resolvemos o problema sem ajuda. |
-| Bi kesivi gori, la bi gorivi goge afemu. | Ela estuda música e toca piano muito bem. |
+| Bi kahevi gori, la bi gorivi goge afemu. | Ela estuda música e toca piano muito bem. |
 | Bam boli mi gimo gimehi po ba. | Meu filho quer jogar xadrez comigo. |
-| Fa anizu boto pa dako gi bam bulo. | O menino mais alto da escola é meu irmão. |
+| Fa aniru boto pa dako gi bam bulo. | O menino mais alto da escola é meu irmão. |
 | Da diso gi fe utifa efe devi. | Esta casa é mais velha do que a rua. |
 | To ika ki ba to aisu veyu. | Eu esqueci onde coloquei a chave. |
 | Bi hu ake vi ba gi ada. | Ele não sabe que eu estou aqui. |

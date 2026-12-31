@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Pessoa e pessoa.
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* filha |  |  |  |  |
 
-**Palavras maiores:** *babobi* hipócrita, *bebira* anta, *bebivi* farejar, *bibebedu* dente do siso, siso, *bibebeha* distúrbio, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibenesu* estresse, *bibetoli* trauma.
+**Palavras maiores:** *babobi* hipócrita, *bebira* anta, *bebivi* farejar, *bibebedu* dente do siso, siso, *bibebeha* distúrbio, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibenesu* estresse, *bibetoli* trauma, *bibezare* razão.
 
 
 ## B-M: Valores
@@ -95,10 +95,10 @@ Pessoa e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bama* humanidade |  | *bami* ética | *bamo* lei | *bamu* consciência |
+| **A** | *bama* humanidade |  | *bami* ética | *bamo* lei |  |
 | **E** |  |  |  | *bemo* moral |  |
 | **I** | *bima* mérito | *bime* direito | *bimi* valor | *bimo* dever, o que se deve | *bimu* igualdade |
-| **U** |  | *bume* perna | *bumi* caráter |  | *bumu* dignidade |
+| **U** | *buma* consciência | *bume* perna | *bumi* caráter |  | *bumu* dignidade |
 
 **Palavras maiores:** *bamobi* advogado, *bamobivi* advogar, *bimivi* valer, *bumeplizo* ajoelhar-se, *bumeri* garça, *bumevi* agachar-se.
 
@@ -122,7 +122,7 @@ Pessoa e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bava* soprar | *bave* escutar | *bavi* olhar, assistir |  | *bavu* comer |
+| **A** | *bava* soprar | *bave* escutar |  |  | *bavu* comer |
 | **E** | *beva* voar | *beve* acenar | *bevi* segurar | *bevo* apontar |  |
 | **I** | *biva* tremer | *bive* sentar-se | *bivi* mover-se | *bivo* deitar-se | *bivu* respirar |
 | **O** | *bova* correr | *bove* pular | *bovi* andar | *bovo* andar devagar |  |
@@ -136,10 +136,10 @@ Pessoa e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bara* imortalidade |  |  |  | *baru* desmaio |
+| **A** | *bara* imortalidade |  | *bari* gripe, resfriado |  | *baru* desmaio |
 | **E** | *bera* cura | *bere* tratamento | *beri* médico | *bero* juventude |  |
 | **I** | *bira* nascimento |  | *biri* infância | *biro* vida | *biru* velhice |
-| **O** |  | *bore* infecção |  | *boro* gripe, resfriado | *boru* febre |
+| **O** |  | *bore* infecção |  |  | *boru* febre |
 | **U** | *bura* ferida | *bure* remédio | *buri* sintoma |  | *buru* cirurgia |
 
 **Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *berikopi* atestado médico, *berivimo* atendimento médico, *birabi* parteira, parteiro, *birodumo* terapia intensiva, UTI, *birokopi* certidão de nascimento, *birovi* viver, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
@@ -151,12 +151,12 @@ Pessoa e forma.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *basa* quadril | *base* boca | *basi* joelho |  |  |
-| **E** |  | *bese* peito |  | *beso* cotovelo | *besu* corpo |
-| **I** |  | *bise* pé, pata |  |  | *bisu* cintura |
+| **E** |  |  |  | *beso* cotovelo | *besu* corpo |
+| **I** | *bisa* peito | *bise* pé, pata |  |  | *bisu* cintura |
 | **O** | *bosa* cabeça |  | *bosi* olho |  |  |
 | **U** |  |  |  | *buso* mão |  |
 
-**Palavras maiores:** *basadi* virilha, *baseplasu* bocejar, *baseplirfa* chupar, *baseprado* tucano, *basisi* joelheira, *basivi* engatinhar, *besugube* ginástica olímpica, *besunesura* obesidade, *besuplizo* inclinar-se, *besupogi* metabolismo, *besusa* casca, couro, *besusi* prótese, *besusike* tomografia, *besutelu* chuveiro, *besuvoni* toalha, *biseboxu* dedo do pé, *bisedi* pegada, *bisedosu* sola do pé, *bisegoma* balé, *bisehi* som de passo, *biseprotu* centopeia, *bisesase* faixa de pedestres, *bisesi* pedal, *bisevi* tropeçar, *bisevodu* patinete, *bosabeha* enxaqueca, *bosatoli* derrame cerebral, AVC, *bosavi* acenar com a cabeça, *bosaxivo* tontura, *bosibeha* conjuntivite, *bosiberi* oftalmologista, *bosihi* piscar o olho, piscadela, *bosiri* panda, *bosisipe* pupila (do olho), *bosiva* encarar, *bosivu* espiar, *busopide* lupa, *busoplirgi* esfregar, *busosi* raquete, *busoso* aplaudir, aplauso, bater palmas, *busosuko* tela sensível ao toque, *busovi* apertar a mão, aperto de mão, *busovido* carrinho de mão.
+**Palavras maiores:** *basadi* virilha, *baseplasu* bocejar, *baseplirfa* chupar, *baseprado* tucano, *basisi* joelheira, *basivi* engatinhar, *besugube* ginástica olímpica, *besunesura* obesidade, *besuplizo* inclinar-se, *besupogi* metabolismo, *besusa* casca, couro, *besusi* prótese, *besusike* tomografia, *besutelu* chuveiro, *besuvoni* toalha, *biseboxu* dedo do pé, *bisedi* pegada, *bisedosu* sola do pé, *bisegoma* balé, *bisehi* som de passo, *biseprotu* centopeia, *bisesase* faixa de pedestres, *bisesi* pedal, *bisevi* tropeçar, *bisevodu* patinete, *bosabeha* enxaqueca, *bosatoli* derrame cerebral, AVC, *bosavi* acenar com a cabeça, *bosaxivo* tontura, *bosibeha* conjuntivite, *bosiberi* oftalmologista, *bosihi* piscar o olho, piscadela, *bosiri* panda, *bosisipe* pupila (do olho), *bosiva* encarar, *bosivi* olhar, assistir, *bosivu* espiar, *busopide* lupa, *busoplirgi* esfregar, *busosi* raquete, *busoso* aplaudir, aplauso, bater palmas, *busosuko* tela sensível ao toque, *busovi* apertar a mão, aperto de mão, *busovido* carrinho de mão.
 
 ## B-F: Rosto e costas
 
@@ -169,7 +169,7 @@ Pessoa e comparação.
 | **I** | *bifa* nuca | *bife* barriga |  |  | *bifu* nádega, bunda |
 | **O** |  | *bofe* sobrancelha |  |  | *bofu* ombro |
 
-**Palavras maiores:** *bafosodi* lombar, *befidi* fachada, *befihi* charme, *befisi* retrato, *befiso* espinha, acne, *befisu* ruga, *befivosu* barbeador elétrico, *bifedi* umbigo, *bifehoma* prisão de ventre, intestino preso, *bifevaso* cesariana, *bifevi* fazer abdominal, abdominal.
+**Palavras maiores:** *bafosodi* lombar, *befidi* fachada, *befihi* charme, *befisi* retrato, *befiso* espinha, acne, *befisu* ruga, *befivosu* barbeador elétrico, *bifedi* umbigo, *bifehoma* prisão de ventre, intestino preso, *bifevaso* cesariana, *bifevi* fazer abdominal, abdominal, *bifevibe* camisa.
 
 ## B-H: O que a boca e as mãos fazem
 
@@ -238,7 +238,7 @@ Pessoa e lado.
 | **O** |  |  |  | *boxo* crespo | *boxu* dedo |
 | **U** | *buxa* coque |  |  |  | *buxu* careca |
 
-**Palavras maiores:** *baxiri* kiwi, *baxisi* peteca, *baxubi* barbeiro, *baxudi* barbearia, *baxuvi* barbear, *bexibi* cabeleireiro, cabeleireira, *bexidu* mecha de cabelo, mecha, *bexipano* caspa, *bexipludi* depilar, depilação, *bexise* xampu, shampoo, *bexiseki* penteado, *bexisi* presilha, *bexiso* condicionador, *bexisu* tintura de cabelo, *bexivavo* pinça, *boxuplebri* dedilhar, *boxuplirba* arranhar, *boxupriko* esmalte, *boxuprikobi* manicure, *boxuse* polegar, *boxuso* dedo anelar, *boxusu* dedo mindinho, mindinho, *boxuvaso* cortador de unha, *boxuvi* coçar.
+**Palavras maiores:** *baxiri* kiwi, *baxisi* peteca, *baxubi* barbeiro, *baxudi* barbearia, *baxuvi* barbear, *bexibi* cabeleireiro, cabeleireira, *bexidu* mecha de cabelo, mecha, *bexipano* caspa, *bexipludi* depilar, depilação, *bexise* xampu, shampoo, *bexiseki* penteado, *bexisi* presilha, *bexiso* condicionador, *bexisu* tintura de cabelo, *bexivavo* pinça, *boxuplebru* dedilhar, *boxuplirba* arranhar, *boxupriko* esmalte, *boxuprikobi* manicure, *boxuse* polegar, *boxuso* dedo anelar, *boxusu* dedo mindinho, mindinho, *boxuvaso* cortador de unha, *boxuvi* coçar.
 
 ## B-Y: Camadas e fluidos do corpo
 
@@ -305,3 +305,4 @@ Pessoa e matéria.
 | *abidu* | jovem | *udiba* | idoso |
 | *obimo* | legal, conforme a lei | *omibo* | ilegal |
 | *obixo* | destro | *oxibo* | canhoto |
+| *obiro* | vivo | *oribo* | morto |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Cantidad y sentimiento.
 | **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
 
-**Palabras más largas:** *namekime* capitalismo, *namekopi* boleta de pago, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
+**Palabras más largas:** *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
 
 ## N-G: Señal y red
 
@@ -117,11 +117,11 @@ Cantidad y hacer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nava* patrimonio | *nave* crédito | *navi* recurso | *navo* gasto |  |
-| **E** |  | *neve* tasa, tarifa | *nevi* costo | *nevo* descuento | *nevu* exención |
+| **E** |  | *neve* tasa, tarifa |  | *nevo* descuento | *nevu* exención |
 | **I** | *niva* herencia | *nive* abundancia de bienes | *nivi* existencias, inventario |  | *nivu* nulo |
 | **O** | *nova* impuesto | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
 
-**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *nevovi* regatear, *nivavi* heredar, *novakopi* factura de venta, *novevi* donar, *novuvi* alquilar.
+**Palabras más largas:** *navevi* financiar, *nevovi* regatear, *nivavi* heredar, *novakopi* factura de venta, *novevi* donar, *novuvi* alquilar.
 
 ## N-R: Relaciones entre números
 
@@ -141,7 +141,7 @@ Cantidad y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* mayoría | *nasi* cantidad | *naso* parte | *nasu* resto, saldo |
+| **A** | *nasa* total | *nase* mayoría | *nasi* cantidad | *naso* parte |  |
 | **E** |  | *nese* longitud | *nesi* tamaño | *neso* pareja, par (de cosas) | *nesu* peso |
 | **I** | *nisa* kilómetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
 | **O** | *nosa* tonelada | *nose* kilo |  | *noso* gramo | *nosu* miligramo |
@@ -169,7 +169,8 @@ Cantidad y habla.
 |---|---|---|---|---|---|
 | **A** | *naha* potencia matemática |  | *nahi* operación matemática |  | *nahu* raíz cuadrada |
 | **E** | *neha* número par |  |  |  | *nehu* número impar |
-| **I** | *niha* múltiplo |  | *nihi* porcentaje | *niho* coma decimal | *nihu* fracción |
+| **I** | *niha* múltiplo |  | *nihi* porcentaje |  | *nihu* fracción |
+| **U** | *nuha* coma decimal |  |  |  |  |
 
 **Palabras más largas:** *nahavi* elevar a la potencia.
 
@@ -254,7 +255,7 @@ Cantidad y altura.
 |---|---|---|---|
 | *abinu* | generoso | *uniba* | egoísta |
 | *anisu* | grande | *usina* | pequeño, menor |
-| *anizu* | alto | *uzina* | bajo |
+| *aniru* | alto | *urina* | bajo |
 | *anixu* | ancho | *uxina* | estrecho, angosto |
 | *aniyu* | hondo | *uyina* | poco profundo |
 | *anivu* | liso | *uvina* | áspero |

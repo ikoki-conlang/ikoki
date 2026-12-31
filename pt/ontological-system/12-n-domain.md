@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta, o que se paga | *nomi* moeda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* dever dinheiro | *numi* dívida | *numo* pagar | *numu* devedor |
 
-**Palavras maiores:** *namekime* capitalismo, *namekopi* boleto, *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemakopi* etiqueta de preço, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
+**Palavras maiores:** *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemakopi* etiqueta de preço, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
 
 ## N-G: Sinal e rede
 
@@ -117,11 +117,11 @@ Quantidade e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nava* patrimônio | *nave* crédito | *navi* recurso | *navo* despesa |  |
-| **E** |  | *neve* taxa | *nevi* custo | *nevo* desconto | *nevu* isenção |
+| **E** |  | *neve* taxa |  | *nevo* desconto | *nevu* isenção |
 | **I** | *niva* herança | *nive* fartura | *nivi* estoque |  | *nivu* nulo |
 | **O** | *nova* imposto | *nove* doação | *novi* propriedade | *novo* empréstimo | *novu* aluguel |
 
-**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *nevovi* pechinchar, *nivavi* herdar, *novakopi* nota fiscal, *novevi* doar, *novuvi* alugar.
+**Palavras maiores:** *navevi* financiar, *nevovi* pechinchar, *nivavi* herdar, *novakopi* nota fiscal, *novevi* doar, *novuvi* alugar.
 
 ## N-R: Relações entre números
 
@@ -141,7 +141,7 @@ Quantidade e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* maioria | *nasi* quantidade | *naso* parte | *nasu* resto, saldo |
+| **A** | *nasa* total | *nase* maioria | *nasi* quantidade | *naso* parte |  |
 | **E** |  | *nese* comprimento | *nesi* tamanho | *neso* dupla, par | *nesu* peso |
 | **I** | *nisa* quilômetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
 | **O** | *nosa* tonelada | *nose* quilo |  | *noso* grama, medida de peso | *nosu* miligrama |
@@ -169,7 +169,8 @@ Quantidade e fala.
 |---|---|---|---|---|---|
 | **A** | *naha* potência matemática |  | *nahi* operação matemática |  | *nahu* raiz quadrada |
 | **E** | *neha* número par |  |  |  | *nehu* número ímpar |
-| **I** | *niha* múltiplo |  | *nihi* porcentagem | *niho* vírgula decimal | *nihu* fração |
+| **I** | *niha* múltiplo |  | *nihi* porcentagem |  | *nihu* fração |
+| **U** | *nuha* vírgula decimal |  |  |  |  |
 
 **Palavras maiores:** *nahavi* elevar à potência.
 
@@ -254,7 +255,7 @@ Quantidade e altura.
 |---|---|---|---|
 | *abinu* | generoso | *uniba* | egoísta |
 | *anisu* | grande | *usina* | pequeno, menor |
-| *anizu* | alto | *uzina* | baixo |
+| *aniru* | alto | *urina* | baixo |
 | *anixu* | largo | *uxina* | estreito |
 | *aniyu* | fundo | *uyina* | raso |
 | *anivu* | liso | *uvina* | áspero |

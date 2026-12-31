@@ -25,7 +25,7 @@
 | *iki* | どうやって |
 | *la* | と、そして、～も |
 | *afimu* | 良い、よく |
-| *tone* | 朝 |
+| *tuza* | 朝 |
 | *eto* | 夜 |
 
 ## しくみ
@@ -43,7 +43,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Ahi! | こんにちは！ |
-| Afimu tone! | おはようございます！ |
+| Afimu tuza! | おはようございます！ |
 | Afimu eto! | おやすみなさい！ |
 | Ba gi Lara. | 私はララです。 |
 | Bam kohi gi Lara. | 私の名前はララです。 |
@@ -75,7 +75,7 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Afimu tone!
+- Afimu tuza!
 - Bam kohi gi …
 - Gi iki?
 - Igli. Iha!

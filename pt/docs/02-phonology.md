@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 ## Visão geral
 
@@ -178,7 +178,7 @@ Um *i* de apoio separa o que o Ikoki não consegue dizer: *tra Brasili*, Brasil.
 | *ote* | dia | *eto* | noite |
 | *deba* | mundo | *dabe* | país |
 | *bulo* | irmão | *boli* | filho |
-| *tone* | manhã | *tine* | tempo |
+| *tuza* | manhã | *tine* | tempo |
 | *dave* | caminho | *devi* | rua |
 
 ### Uma consoante de diferença

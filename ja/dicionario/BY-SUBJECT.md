@@ -137,8 +137,8 @@
 | ihia | 疑問を投げかける |
 | aipi | 広める、宣伝する |
 | ipia | 検閲する |
-| airu | 生み出す、発生させる |
-| uria | 取り除く、排除する |
+| aiyo | 生み出す、発生させる |
+| oyia | 取り除く、排除する |
 | aibi | 応対する、世話をする |
 | ibia | ほったらかしにする |
 | aizu | 運ぶ、担ぐ、積む |
@@ -607,7 +607,7 @@
 | bazu | 手を離す、落とす |
 | bava | 吹く |
 | bave | 耳をすます |
-| bavi | 目を向ける、眺める |
+| bosivi | 目を向ける、眺める |
 | buvu | においをかぐ |
 | bavu | 食べる |
 | bohuplefri | 抱きしめる |
@@ -827,7 +827,7 @@
 | vilasu | ペンダント |
 | durepide | サングラス |
 | teluvibe | レインコート |
-| anizu bogo | ハイヒール |
+| aniru bogo | ハイヒール |
 
 ## 空間の軸
 
@@ -935,7 +935,7 @@
 | bohu | 腕 |
 | buso | 手 |
 | boxu | 指 |
-| bese | 胸 |
+| bisa | 胸 |
 | bafo | 背中 |
 | besu | 体 |
 | bife | 腹 |
@@ -1194,7 +1194,7 @@
 | logo | お悔やみ |
 | pogihi | 花火 |
 | boviti | パレード |
-| oviroti | お通夜 |
+| oriboti | お通夜 |
 | liga pa lila | 新婚旅行 |
 | kusevulo | 結婚指輪 |
 | lugusi | ひつぎ |
@@ -1270,7 +1270,7 @@
 |---|---|
 | deba | 世界 |
 | debe | 大陸 |
-| dabi | 領土 |
+| daba | 領土 |
 | dubo | 島 |
 | dabe | 国 |
 | debi | 州、国家 |
@@ -1357,7 +1357,7 @@
 | vebe | そで |
 | vehi | 手袋 |
 | viba | コート |
-| vibi | シャツ |
+| bifevibe | シャツ |
 | vibe | 服 |
 | vibu | ベスト |
 | voba | ワンピース、ドレス |
@@ -1367,7 +1367,7 @@
 | vubu | 靴下 |
 | ofrisu | ちょうネクタイ |
 | voluvi | 縫う |
-| vobe | スカート |
+| xivovibe | スカート |
 | vibo | エプロン |
 | vubi | サンダル、スリッパ |
 | vube | スニーカー |
@@ -1641,8 +1641,8 @@
 | ziga | 正の極（プラス） |
 | zigi | 極性 |
 | zigu | 負の極（マイナス） |
-| zoga | 満ちること、流れ |
-| zogu | 引くこと、引き潮 |
+| edadave | 満ちること、流れ |
+| eyidave | 引くこと、引き潮 |
 | zuga | 大宇宙（マクロコスモス） |
 | zugi | 対応、照応 |
 | zugu | 小宇宙（ミクロコスモス） |
@@ -1995,7 +1995,7 @@
 | kesabi | アナリスト、分析する人 |
 | kosabi | 翻訳者、通訳 |
 | kisosi | 切手 |
-| kohosi | 封筒 |
+| kisovuso | 封筒 |
 | birokopi | 出生証明書 |
 | kohikopi | 身分証明書 |
 | berikopi | 診断書 |
@@ -2203,7 +2203,7 @@
 | pe igo | ゆっくり、急がずに |
 | ka fe | ほかにだれが |
 | ke fe | ほかに何が |
-| afimu kimi | 良識、常識 |
+| afimu bibezare | 良識、常識 |
 | ope hike | 話題を変える |
 | ise vibe | 服を脱ぐ |
 | afimu tino | こんにちは（午後） |
@@ -2241,7 +2241,7 @@
 | gru pabe | おがくず |
 | tudogeba | 雪玉 |
 | daro alisu | 満月 |
-| afimu tone | おはようございます |
+| afimu tuza | おはようございます |
 | upe vebu | はだしで |
 | posu priko | 金色の |
 | prelu vubo | 麦わら帽子 |
@@ -2273,7 +2273,7 @@
 | pa name | お金の、金融の |
 | pa vama | 工業の、産業の |
 | pa besu | 体の、身体的な |
-| pa kimi | 理性的な |
+| pa bibezare | 理性的な |
 | pa miri | 感情の、感情的な |
 | pa leza | 精神的な、霊的な |
 | pa diso | 家の、家庭の |
@@ -2306,7 +2306,7 @@
 | botuname | 養育費 |
 | osivo koni | オープンソース |
 | kura pa kane | オペレーティングシステム、OS |
-| dru hera | 仮想現実、VR |
+| dru haru | 仮想現実、VR |
 | kanekihe | プログラミング言語 |
 | zido uno | 水星 |
 | zido uni | 金星 |
@@ -2566,7 +2566,7 @@
 | navo | 支出 |
 | nova | 税金 |
 | neve | 手数料、料金 |
-| nevi | 費用 |
+| namenesu | 費用 |
 | nevo | 割引 |
 | nevu | 免除 |
 | nive | 豊富、豊かさ |
@@ -2580,7 +2580,7 @@
 | novuvi | 賃借りする、賃貸しする |
 | nivu | 無効、空っぽ |
 | navevi | 資金を出す、融資する |
-| nevivi | 代金を請求する |
+| namenesuvi | 代金を請求する |
 | tra Bitikoini | ビットコイン |
 | duhasi | ATM（現金自動預け払い機） |
 | nayehi | 取引明細書 |
@@ -2874,7 +2874,7 @@
 | luhadi | 同人イベント、コンベンション |
 | lohisi | グッズ（ファン向けの） |
 | vonibexi | かつら |
-| kuhisu | 絵文字、スタンプ |
+| mesiseki | 絵文字、スタンプ |
 | prifisa | ラーメン |
 | prefasu | 寿司 |
 | lozebi | 魔法使い |
@@ -2987,7 +2987,7 @@
 | mabo | 民、国民 |
 | mabe | 社会 |
 | mabi | 主権 |
-| mabu | 選挙 |
+| atrigemi | 選挙 |
 | moba | 支配者、王 |
 | meba | 国会、議会 |
 | mebe | 内閣 |
@@ -3003,17 +3003,17 @@
 | mobi | 協会、組合 |
 | mobo | 労働組合 |
 | mubi | 参加 |
-| mubo | 投票 |
+| atrikopi | 投票 |
 | mubu | 市民 |
 | eflisa | よろい |
 | mibevi | 統治する |
 | imohi | 免許、許可証 |
 | ovasi | 盾 |
 | vago | 武器 |
-| mubovi | 投票する |
+| atrikopivi | 投票する |
 | mebuvi | 代表する |
-| mabuvi | 選出する |
-| mubodu | 投票箱 |
+| atrigemivi | 選出する |
+| atrikopidu | 投票箱 |
 | vabevi | 王冠を授ける |
 
 ## 文法
@@ -3033,7 +3033,7 @@
 | hesa | 感嘆符 |
 | osivo kehu | 母音 |
 | oviso kehu | 子音 |
-| kohesa | 段落 |
+| kuhonusosa | 段落 |
 
 ## 人の集まり
 
@@ -3200,7 +3200,7 @@
 | eribo | 痛み |
 | eribovi | 痛む、痛い |
 | boru | 熱（病気の） |
-| boro | 風邪、インフルエンザ |
+| bari | 風邪、インフルエンザ |
 | bura | 傷、けが |
 | buru | 手術 |
 | buri | 症状 |
@@ -3212,7 +3212,7 @@
 | borevi | 感染させる |
 | baruvi | 気を失う |
 | berebi | 患者 |
-| ovirori | はげわし |
+| oribori | はげわし |
 | erabo | 激しい痛み |
 | erebo | 強い痛み |
 | erobo | 少しの痛み |
@@ -3498,7 +3498,7 @@
 | daxo | 小さな農場 |
 | daxu | 畑 |
 | dixa | 牧場 |
-| dixe | 柵（家畜の囲い） |
+| duxi | 柵（家畜の囲い） |
 | dixo | 豚小屋 |
 | dixu | 鶏小屋 |
 | doxa | サイロ |
@@ -3623,7 +3623,7 @@
 | yara | 細胞膜 |
 | yare | 細胞質 |
 | yari | 細胞小器官 |
-| yaro | 細胞核 |
+| yiri | 細胞核 |
 | yaru | DNA |
 | yera | ゲノム |
 | yere | 染色体 |
@@ -3791,12 +3791,12 @@
 | 単語 | 日本語 |
 |---|---|
 | praya | 揚げる、炒める |
-| praye | オーブンで焼く |
+| pruyi | オーブンで焼く |
 | prayo | 蒸す |
 | prayu | 軽く温める |
 | preya | 押しつぶす |
 | preye | すりおろす |
-| preyi | 刻む |
+| vasopluvi | 刻む |
 | preyo | 薄切りにする |
 | preyu | 皮をむく |
 | priya | 生地を泡立てる |
@@ -3805,7 +3805,7 @@
 | priyu | ふりかける |
 | prayi | 料理する、煮る |
 | prukivi | 味わう、味見する |
-| prayesi | 焼き型、天板 |
+| pruyisi | 焼き型、天板 |
 | priyasi | ハンドミキサー、泡立て器 |
 | preyesi | おろし金 |
 | prayavu | さっと炒める |
@@ -4188,7 +4188,7 @@
 | nase | 大部分、多数 |
 | nasi | 量 |
 | naso | 部分 |
-| nasu | 残り |
+| enisi | 残り |
 | nese | 長さ |
 | nesi | 大きさ、サイズ |
 | nisa | キロメートル |
@@ -4337,7 +4337,7 @@
 
 | 単語 | 日本語 |
 |---|---|
-| gefi | リズム |
+| gafi | リズム |
 | gonihi | 運指、指弾き |
 | gifa | 半音階 |
 | gife | 全音階 |
@@ -4352,7 +4352,7 @@
 | gufu | 下行する旋律 |
 | gifuvi | アルペジオで弾く |
 | gofivi | 調和させる、和音をつける |
-| boxuplebri | 指で弾く（弦を） |
+| boxuplebru | 指で弾く（弦を） |
 
 ## 金属
 
@@ -4412,7 +4412,7 @@
 | kemo | 気づく |
 | kemu | 注意、注目 |
 | kime | 考え、アイデア |
-| kimi | 理性、言い分 |
+| bibezare | 理性、言い分 |
 | kimo | 考える |
 | kimu | 思考 |
 | komi | 想像力 |
@@ -4576,7 +4576,7 @@
 | daro | 月（空の） |
 | pogipodu | 火山 |
 | dofa | 森 |
-| diri | 自然 |
+| dari | 自然 |
 | diro | 枝 |
 | ivodu | 花壇 |
 | aridi | 東 |
@@ -4590,7 +4590,7 @@
 | dofara | 狼男 |
 | dureri | セントジョーンズワート |
 | doriro | クローバー |
-| dirihi | 景色 |
+| darihi | 景色 |
 | direbi | ドルイド |
 | dureru | カモミール |
 | utifavi | 腐る |
@@ -4702,8 +4702,8 @@
 | vova | 金づち |
 | vive | くぎ |
 | vaso | ナイフ |
-| vuse | スプーン |
-| vusi | フォーク |
+| viseru | スプーン |
+| sodivavo | フォーク |
 | veyu | 鍵 |
 | priledu | 植木鉢 |
 | lafa | 鎖 |
@@ -4730,7 +4730,7 @@
 | opesivi | 丸くする、四捨五入する |
 | vivevi | くぎを打つ |
 | vovevi | ねじで締める |
-| vusesa | お玉、ひしゃく |
+| proxavesa | お玉、ひしゃく |
 | pilokena | こし器 |
 | visesi | 台所用品 |
 | panokena | ふるい |
@@ -4750,7 +4750,7 @@
 | polosi | じょうご |
 | vasesa | 樽 |
 | zere | 松明、たいまつ |
-| vusiki | カトラリー |
+| presivavo | カトラリー |
 | asuvavo | 栓抜き、缶切り |
 | prosivesa | ワイングラス |
 | buhisu | ストロー |
@@ -4846,7 +4846,7 @@
 | nativi | 売買する、トレードする |
 | natibi | トレーダー |
 | niha | 倍数 |
-| niho | 小数点 |
+| nuha | 小数点 |
 
 ## 反対語：体と力
 
@@ -5479,16 +5479,16 @@
 | usina | 小さい |
 | usona | 少し小さい |
 | usuna | ほんのわずかに小さい |
-| anazu | きわめて背の高い |
-| anezu | とても背の高い |
-| anizu | 背の高い、高い |
-| anozu | 少し背の高い |
-| anuzu | ほんのわずかに背の高い |
-| uzana | きわめて低い（高さが） |
-| uzena | とても低い（高さが） |
-| uzina | 背の低い、低い（高さが） |
-| uzona | 少し低い（高さが） |
-| uzuna | ほんのわずかに低い（高さが） |
+| anaru | きわめて背の高い |
+| aneru | とても背の高い |
+| aniru | 背の高い、高い |
+| anoru | 少し背の高い |
+| anuru | ほんのわずかに背の高い |
+| urana | きわめて低い（高さが） |
+| urena | とても低い（高さが） |
+| urina | 背の低い、低い（高さが） |
+| urona | 少し低い（高さが） |
+| uruna | ほんのわずかに低い（高さが） |
 | anaxu | きわめて幅の広い |
 | anexu | とても幅の広い、ゆったりした |
 | anixu | 幅の広い |
@@ -6459,8 +6459,8 @@
 
 | 単語 | 日本語 |
 |---|---|
-| orivo | 生きている |
-| oviro | 死んだ、死 |
+| obiro | 生きている |
+| oribo | 死んだ、死 |
 | ohivo | 無罪の、無実 |
 | oviho | 罪のある、罪、責任 |
 | odipo | 公の、公共の |
@@ -6555,8 +6555,8 @@
 | irto | 具体的に示す |
 | utri | しるしをつける |
 | irtu | 消す（文字などを） |
-| adri | 創る、生み出す |
-| irda | 破壊する、壊す |
+| adru | 創る、生み出す |
+| urda | 破壊する、壊す |
 | edri | 広げる、拡大する |
 | irde | 減らす、縮める |
 | idri | 実現する、成しとげる |
@@ -6621,8 +6621,8 @@
 | ilke | 落ち着かせる、落ち着く |
 | ikli | 抵抗する |
 | ilki | 譲る、折れる |
-| okli | 支える、応援する |
-| ilko | 倒す |
+| oklu | 支える、応援する |
+| ulko | 倒す |
 | ukli | つける（電気・火を） |
 | ilku | 消す（電気・火を）、電源を切る |
 | agli | 喜ばせる |
@@ -6653,7 +6653,7 @@
 | dazu | 引き出し |
 | irguri | たばこ（植物） |
 | zeru | マッチ |
-| irdadi | 廃墟、遺跡 |
+| urdadi | 廃墟、遺跡 |
 | eflihe | 保険、保険証券 |
 
 ## 組になる感覚
@@ -6662,15 +6662,15 @@
 |---|---|
 | abri | なでる |
 | irba | 傷つける、けがをさせる |
-| ebri | 鳴る、響く |
-| irbe | 黙らせる、黙る |
+| ebru | 鳴る、響く |
+| urbe | 黙らせる、黙る |
 | ibri | 見せる、紹介する |
 | irbi | 隠す、隠れる |
 | obri | 香りをつける、よい香りがする |
 | irbo | いやなにおいがする |
 | ubri | 甘くする、甘い |
 | irbu | 苦くする |
-| ebrida | 鐘楼 |
+| ebruda | 鐘楼 |
 | ubriri | シナモン |
 | irbiva | わな |
 | abra | 感じる |
@@ -7302,7 +7302,7 @@
 | melo | 依存 |
 | melu | 植民地 |
 | mula | 反乱 |
-| mule | ストライキ |
+| mili | ストライキ |
 | muli | 抗議 |
 | mulo | 嘆願書 |
 | mulivi | 抗議する |
@@ -7318,8 +7318,8 @@
 | nuke | 一人前、分量 |
 | nuko | 一切れ |
 | nuku | ひとつまみ |
-| vuse pa prusu | 小さじ、ティースプーン |
-| vuse pa proxa | 大さじ、スープスプーン |
+| viseru pa prusu | 小さじ、ティースプーン |
+| viseru pa proxa | 大さじ、スープスプーン |
 
 ## ポジションとリスク
 
@@ -7472,7 +7472,7 @@
 | betaplavebi | ベビーシッター |
 | vipa | 技術者、エンジニア |
 | bamobi | 弁護士 |
-| vipi | 社員、従業員 |
+| vemibi | 社員、従業員 |
 | nokibi | 会計士 |
 | vipu | 秘書 |
 | disosekibi | 建築家 |
@@ -7737,7 +7737,7 @@
 | zareru | 点滅する、ちらつく |
 | hikuku | のどを鳴らす（猫が） |
 | bivava | 振る、揺さぶる |
-| ebribri | ぱちぱち音を立てる |
+| ebrubri | ぱちぱち音を立てる |
 | bivuvu | いびきをかく |
 | busoso | 拍手する、拍手 |
 | eruru | 沸騰する |
@@ -8230,10 +8230,10 @@
 | 単語 | 日本語 |
 |---|---|
 | gobu | 鐘、ベル、呼び鈴 |
-| ebrisa | 大きな鐘 |
-| ebrisu | 鈴、小さなベル |
-| ebriti | 鐘の音、一打ち |
-| ebribi | 鐘を鳴らす人 |
+| ebrusa | 大きな鐘 |
+| ebrusu | 鈴、小さなベル |
+| ebruti | 鐘の音、一打ち |
+| ebrubi | 鐘を鳴らす人 |
 | gogedu | 鍵（鍵盤の） |
 | gorivi | 演奏する |
 | bisesi | ペダル |
@@ -8623,7 +8623,7 @@
 |---|---|
 | kana | 人工知能 |
 | kuno | ロボット |
-| kani | プログラム、アプリ |
+| kanekoni | プログラム、アプリ |
 | koni | コード |
 | kanu | コンピューターウイルス |
 | kena | ネットワーク |
@@ -8825,7 +8825,7 @@
 | teno | 二週間 |
 | tano | 週 |
 | ote | 日、昼 |
-| tone | 朝 |
+| tuza | 朝 |
 | tine | 時（とき）、時間 |
 | tino | 午後 |
 | eto | 夜 |
@@ -8835,7 +8835,7 @@
 | teni | 過去 |
 | tanu | 大昔、古代 |
 | tona | 時間（一時間） |
-| tene | 分（ふん） |
+| tonaru | 分（ふん） |
 | tuni | 瞬間（ひととき） |
 | tuno | 一瞬 |
 | tunu | 秒 |
@@ -8843,7 +8843,7 @@
 | tata | 塔の時計 |
 | tatu | 腕時計 |
 | tete | 振り子 |
-| tonesu | 露、朝露 |
+| tuzasu | 露、朝露 |
 | etoti | 明け方前、深夜 |
 | tanosodi | 週末 |
 
@@ -8924,7 +8924,7 @@
 | pasovido | 電車、列車 |
 | vede | 地下鉄 |
 | vedi | 切符 |
-| vedo | バス |
+| mabovido | バス |
 | vedu | 路面電車 |
 | vida | トラック |
 | vido | 車 |
@@ -9005,7 +9005,7 @@
 | 単語 | 日本語 |
 |---|---|
 | hari | 意見 |
-| hera | 現実 |
+| haru | 現実 |
 | here | 事実 |
 | huri | 事例、件 |
 | hero | うわさ |
@@ -9040,7 +9040,7 @@
 | bimo | 務め、義務 |
 | bimu | 平等 |
 | bumi | 性格、人格 |
-| bamu | 良心 |
+| buma | 良心 |
 | bumu | 尊厳 |
 | eflivi | 保護 |
 | umovi | 侵害、違反行為 |
@@ -9222,7 +9222,7 @@
 | tala | 竜巻 |
 | talo | つむじ風 |
 | tela | 大雨 |
-| telo | 霧雨 |
+| teluru | 霧雨 |
 
 ## 織物
 
@@ -9416,12 +9416,12 @@
 | kahe | 本 |
 | keha | 情報 |
 | kihe | 言語、ことば |
-| kohe | 文、フレーズ |
-| koho | 伝言、メッセージ |
+| kuhonuso | 文、フレーズ |
+| kisosu | 伝言、メッセージ |
 | kohi | 名前 |
 | kuha | アルファベット |
 | kehu | 文字 |
-| kuhi | 記号 |
+| sekikuho | 記号 |
 | kuhe | 題名、タイトル |
 | kuho | 単語 |
 | kuke | ペン |
@@ -9444,8 +9444,8 @@
 | ikehi | 試験、テスト（学校の） |
 | aprihi | 列、順序、順番 |
 | kosivi | 意味する |
-| kesivi | 勉強する、研究する |
-| kohovi | 送る |
+| kahevi | 勉強する、研究する |
+| kisovi | 送る |
 | kezivi | 物語る |
 | kahesa | 表紙 |
 | kuhosi | 行（文章の） |

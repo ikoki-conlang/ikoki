@@ -10,7 +10,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Afimu tone! | おはようございます！ |
+| Afimu tuza! | おはようございます！ |
 | Afimu eto! | おやすみなさい！ |
 | Ba ake. | 知っています。 |
 | Hu ake. | 知りません。 |
@@ -69,7 +69,7 @@
 | Bi gi urima. | 彼は悲しんでいます。 |
 | Bi gi uriba. | 彼は病気です。 |
 | Bi gi akiru. | 彼女は美しいです。 |
-| Bi gi anizu. | 彼は背が高いです。 |
+| Bi gi aniru. | 彼は背が高いです。 |
 | Bi gi akimu. | 彼女は頭がいいです。 |
 | Bo to adi. | 彼らは着きました。 |
 | Bo ire. | 彼らは眠ります。 |
@@ -154,7 +154,7 @@
 | Uku mi priso? | コーヒーはいかがですか？ |
 | Uku be gi afimu? | お元気ですか？ |
 | Veyu gi ki? | かぎはどこですか？ |
-| Oko nevi da? | これはいくらですか？ |
+| Oko namenesu da? | これはいくらですか？ |
 | Mi bavu proyu. | パンが食べたいです。 |
 | Hu mi proxa. | スープはいりません。 |
 | Ba gle gori. | 私は音楽が好きです。 |
@@ -168,7 +168,7 @@
 | Boto buhi promo. | 男の子がジュースを飲みます。 |
 | Bi buhi utida pruse. | 彼女は冷たい牛乳を飲みます。 |
 | To ikri kahe. | 本を買いました。 |
-| To udi vedo. | バスに乗り遅れました。 |
+| To udi mabovido. | バスに乗り遅れました。 |
 | Bi to asu dato. | 彼女は窓を開けました。 |
 | To eri ito. | 早く目が覚めました。 |
 | Abo eda pu diso. | 私たちは家に帰ります。 |
@@ -208,7 +208,7 @@
 | To aise vibe. | 服を洗いました。 |
 | To usa dato. | 窓を閉めました。 |
 | To bri sofi prado. | 青い鳥を見ました。 |
-| Ba buhi priso pi tone. | 私は朝にコーヒーを飲みます。 |
+| Ba buhi priso pi tuza. | 私は朝にコーヒーを飲みます。 |
 | Ba evu pi eto. | 私は夜に働きます。 |
 | Ba oki atu ire. | 私は眠る前に読みます。 |
 | Kre erimo pa be. | あなたが恋しいです。 |
@@ -242,7 +242,7 @@
 | Priso gi adetu. | コーヒーはとても熱いです。 |
 | Proyu gi zes doya. | パンはテーブルの上にあります。 |
 | Beri to adi ito. | 医者は早く着きました。 |
-| Vedo to iga ada. | バスがここに止まりました。 |
+| Mabovido to iga ada. | バスがここに止まりました。 |
 | Kahe gi ageku. | この本はとてもおもしろいです。 |
 | Dumo gi usiba. | 部屋は暗いです。 |
 | Dora gi sofi. | 空は青いです。 |
@@ -254,7 +254,7 @@
 | Duse gi ademu. | ベッドはとても快適です。 |
 | Bam bale gi uriba. | 母は病気です。 |
 | Bam belu evu gre. | 父はたくさん働きます。 |
-| Bam bulo gi anizu. | 私の兄は背が高いです。 |
+| Bam bulo gi aniru. | 私の兄は背が高いです。 |
 | Bam buba gle gori. | 私の娘は音楽が好きです。 |
 | Bam balo kezivi kezi. | 祖父は物語を話します。 |
 | Bam vido gi utifa. | 私の車は古いです。 |
@@ -275,13 +275,13 @@
 | Vofi pri ogi. | 乗客が待っています。 |
 | Vofi to ika vola. | 乗客がスーツケースを忘れました。 |
 | Vido gi pe pelu. | 車はガソリンがありません。 |
-| Kuhi gi safi. | 信号は赤です。 |
+| Sekikuho gi safi. | 信号は赤です。 |
 | Ope xe pi debo. | 角を右に曲がって。 |
 | Ado devi gi oviso. | 次の通りは通れません。 |
 | Vuda gi epa ada. | 空港はここから遠いです。 |
 | Ba ode pi eto. | 私は夜に運転します。 |
 | Ba gle ode. | 私は運転が好きです。 |
-| Nema gi anezu. | 値段はとても高いです。 |
+| Nema gi aneru. | 値段はとても高いです。 |
 | Name to ita. | お金がなくなりました。 |
 | Bi to tavo oxiko. | 彼女は問題を解決しました。 |
 | Bi to toso gre. | 彼はとても遅れました。 |
@@ -384,9 +384,9 @@
 | Bi to ikri afitu vibe pu gemi. | 彼女はパーティーのために新しい服を買いました。 |
 | Bi behi, ko gi amiru. | 彼女はうれしいとき、歌います。 |
 | Bi to hu ade, alu gi uriba. | 彼女は病気なので、来ませんでした。 |
-| Bi gi fe anizu efe bulo. | 彼女は兄より背が高いです。 |
+| Bi gi fe aniru efe bulo. | 彼女は兄より背が高いです。 |
 | Bi to ihi vi te adi oti. | 彼女は遅く着くと言いました。 |
-| Bi evu pi tone la kesivi pi eto. | 彼は朝に働いて、夜に勉強します。 |
+| Bi evu pi tuza la kahevi pi eto. | 彼は朝に働いて、夜に勉強します。 |
 | Bi mi ike gorivi goge. | 彼はピアノを習いたがっています。 |
 | Bi to udi veyu pa diso. | 彼は家のかぎをなくしました。 |
 | Bi to kalovi ba uzita pi eto. | 彼は昨日の夜、私に電話しました。 |
@@ -438,7 +438,7 @@
 | Xiva gi umifa, alu telu to izu. | 雨が降ったので、道が混んでいます。 |
 | To iga vido ape dopu. | 市場の近くに車を止めました。 |
 | Ope xo uta dovu. | 橋のあとで左に曲がって。 |
-| Ba evu pi tone, pi tino la pi eto. | 私は朝も、午後も、夜も働きます。 |
+| Ba evu pi tuza, pi tino la pi eto. | 私は朝も、午後も、夜も働きます。 |
 | Li be kre uno oxiko, ba ma evi. | 問題があれば、手伝えます。 |
 | Li gi utida, usa dato. | 寒ければ、窓を閉めて。 |
 | Alimu gi anisu efe umila. | 勇気は恐れより大きいです。 |
@@ -447,9 +447,9 @@
 | Bi kre ne name, lo hu iri amiru. | 彼はお金をたくさん持っていますが、幸せではありません。 |
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 |
 | Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 |
-| Bi kesivi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 |
+| Bi kahevi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 |
 | Bam boli mi gimo gimehi po ba. | 息子は私とチェスをしたがっています。 |
-| Fa anizu boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 |
+| Fa aniru boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 |
 | Da diso gi fe utifa efe devi. | この家は通りより古いです。 |
 | To ika ki ba to aisu veyu. | かぎをどこに置いたか忘れました。 |
 | Bi hu ake vi ba gi ada. | 彼は私がここにいることを知りません。 |

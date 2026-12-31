@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -42,7 +42,7 @@ Hacer y materia.
 |---|---|---|---|---|---|
 | **A** | *vapa* general (militar) |  | *vapi* enfermero, enfermera |  | *vapu* guardia, vigilante |
 | **E** |  | *vepe* psicólogo | *vepi* policía | *vepo* farmacéutico |  |
-| **I** | *vipa* ingeniero |  | *vipi* empleado |  | *vipu* secretario |
+| **I** | *vipa* ingeniero |  |  |  | *vipu* secretario |
 | **O** |  | *vope* albañil |  | *vopo* mecánico |  |
 | **U** | *vupa* hacendado | *vupe* soldado | *vupi* pastor (de ovejas) |  | *vupu* limpiador, personal de limpieza |
 
@@ -84,8 +84,8 @@ Hacer y persona.
 |---|---|---|---|---|---|
 | **A** | *vaba* casco | *vabe* corona |  | *vabo* gorra | *vabu* cuello (de ropa) |
 | **E** | *veba* bufanda | *vebe* manga (de ropa) |  | *vebo* cinturón | *vebu* zapato |
-| **I** | *viba* abrigo, saco | *vibe* ropa, vestuario | *vibi* camisa | *vibo* delantal | *vibu* chaleco |
-| **O** | *voba* vestido | *vobe* falda | *vobi* pantalón | *vobo* pantalón corto, short | *vobu* ropa interior |
+| **I** | *viba* abrigo, saco | *vibe* ropa, vestuario |  | *vibo* delantal | *vibu* chaleco |
+| **O** | *voba* vestido |  | *vobi* pantalón | *vobo* pantalón corto, short | *vobu* ropa interior |
 | **U** | *vuba* bota | *vube* zapatilla deportiva, tenis (calzado) | *vubi* sandalia, chancleta | *vubo* sombrero | *vubu* media, calcetín |
 
 **Palabras más largas:** *vabevi* coronar, *vebubi* zapatero, *vebuvi* calzar, *vibedu* probador, *vibevuso* cesto de ropa.
@@ -102,7 +102,7 @@ Hacer y sentimiento.
 | **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla | *vomu* grupo de aventura |
 | **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio |  | *vumu* aprendizaje |
 
-**Palabras más largas:** *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimoplikebi* aprendiz, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
+**Palabras más largas:** *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimoplikebi* aprendiz, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
 
 ## V-G: Militar
 
@@ -156,9 +156,9 @@ Hacer y forma.
 | **E** | *vesa* vaso | *vese* sartén |  | *veso* pava, hervidor | *vesu* tetera |
 | **I** | *visa* caldero | *vise* olla | *visi* objeto, pieza |  | *visu* platillo (de taza) |
 | **O** | *vosa* tazón |  | *vosi* plato | *voso* palillos (para comer) | *vosu* máquina |
-| **U** |  | *vuse* cuchara | *vusi* tenedor | *vuso* caja | *vusu* palillo de dientes, mondadientes |
+| **U** |  |  |  | *vuso* caja | *vusu* palillo de dientes, mondadientes |
 
-**Palabras más largas:** *vasesa* barril, *vasiki* vajilla, *vasiri* tulipán, *vasisa* taza grande, *vasoberi* cirujano, *vasosi* cuchilla, hoja, *vasosu* navaja, cortaplumas, *vasusi* tapa, *vesasa* jarra, *visesa* escurridor, *visesi* utensilio de cocina, *visesu* olla a presión, *vosisa* lavaplatos, *vosise* fuente de servir, *vosisi* plato hondo, *vosudi* cuarto de máquinas, *vusesa* cucharón, *vusiki* cubiertos, *vusoki* recipiente, *vusosa* cajón de madera.
+**Palabras más largas:** *vasesa* barril, *vasiki* vajilla, *vasiri* tulipán, *vasisa* taza grande, *vasoberi* cirujano, *vasopluvi* picar, *vasosi* cuchilla, hoja, *vasosu* navaja, cortaplumas, *vasusi* tapa, *vesasa* jarra, *viseru* cuchara, *visesa* escurridor, *visesi* utensilio de cocina, *visesu* olla a presión, *vosisa* lavaplatos, *vosise* fuente de servir, *vosisi* plato hondo, *vosudi* cuarto de máquinas, *vusoki* recipiente, *vusosa* cajón de madera.
 
 ## V-F: Funciones
 
@@ -207,7 +207,7 @@ Hacer y lugar.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vada* pistón | *vade* viaje | *vadi* vehículo |  | *vadu* canoa |
-| **E** | *veda* avión | *vede* metro (transporte), subte | *vedi* boleto de viaje, pasaje | *vedo* autobús, bus | *vedu* tranvía |
+| **E** | *veda* avión | *vede* metro (transporte), subte | *vedi* boleto de viaje, pasaje |  | *vedu* tranvía |
 | **I** | *vida* camión |  | *vidi* embarcación | *vido* auto, carro |  |
 | **O** | *voda* barco grande, buque | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto | *vudo* estación (de tren) | *vudu* parada (de autobús) |
@@ -280,7 +280,6 @@ Hacer y altura.
 | *ativu* | seguro | *uvita* | peligroso |
 | *amivu* | fácil | *uvima* | difícil |
 | *afivu* | favorable | *uvifa* | desfavorable |
-| *orivo* | vivo | *oviro* | muerto |
 | *ohivo* | inocente | *oviho* | culpable |
 | *osivo* | abierto | *oviso* | cerrado |
 | *okivo* | encendido | *oviko* | apagado |

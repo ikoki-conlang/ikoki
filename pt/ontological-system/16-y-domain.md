@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -52,8 +52,9 @@ Profundidade e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* membrana celular | *yare* citoplasma | *yari* organela | *yaro* núcleo da célula | *yaru* DNA |
+| **A** | *yara* membrana celular | *yare* citoplasma | *yari* organela |  | *yaru* DNA |
 | **E** | *yera* genoma | *yere* cromossomo |  |  |  |
+| **I** |  |  | *yiri* núcleo da célula |  |  |
 | **O** | *yora* sistema do corpo |  | *yori* tecido do corpo |  | *yoru* neurônio |
 | **U** | *yura* adrenalina | *yure* dopamina | *yuri* hormônio | *yuro* serotonina | *yuru* melatonina |
 
@@ -127,3 +128,4 @@ Profundidade e vínculos.
 | *asiyu* | nítido | *uyisa* | borrado |
 | *ayiyu* | sensível | *uyiya* | insensível |
 | *akiyu* | erudito | *uyika* | ignorante |
+| *aiyo* | gerar | *oyia* | eliminar |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -26,7 +26,6 @@ Nenhuma palavra começa com R, então estas palavras recebem um P mudo de apoio:
 | *aire* | suportar | *eria* | desabar |
 | *airi* | recuperar-se | *iria* | piorar |
 | *airo* | arriscar-se | *oria* | precaver-se |
-| *airu* | gerar | *uria* | eliminar |
 
 ## R-P: Campo
 
@@ -152,7 +151,7 @@ Vida e forma.
 | **O** | *prosa* ensopado | *prose* salada | *prosi* vinho, a bebida | *proso* molho | *prosu* caldo |
 | **U** |  | *pruse* leite | *prusi* bebida |  | *prusu* chá |
 
-**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidu* despensa, *presisu* ração, *presivi* alimentar, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusetoda* chantilly, *prusevi* ordenhar.
+**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidu* despensa, *presisu* ração, *presivavo* talher, *presivi* alimentar, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusetoda* chantilly, *prusevi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -234,7 +233,7 @@ Vida e lado.
 | **O** | *proxa* sopa | *proxe* anti-inflamatório |  | *proxo* analgésico |  |
 | **U** | *pruxa* ressonância magnética |  | *pruxi* exame de imagem |  | *pruxu* ultrassom |
 
-**Palavras maiores:** *praxavi* transplantar, *prexevi* internar, *prixavi* injetar, *prixeki* felino, *prixetu* gatinho, filhote de gato, *prixevi* miar.
+**Palavras maiores:** *praxavi* transplantar, *prexevi* internar, *prixavi* injetar, *prixeki* felino, *prixetu* gatinho, filhote de gato, *prixevi* miar, *proxavesa* concha.
 
 ## R-Y: Cozinha
 
@@ -242,13 +241,13 @@ Vida e profundidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praya* fritar | *praye* assar | *prayi* cozinhar | *prayo* cozinhar no vapor | *prayu* amornar |
-| **E** | *preya* triturar | *preye* ralar | *preyi* picar | *preyo* fatiar | *preyu* descascar |
+| **A** | *praya* fritar |  | *prayi* cozinhar | *prayo* cozinhar no vapor | *prayu* amornar |
+| **E** | *preya* triturar | *preye* ralar |  | *preyo* fatiar | *preyu* descascar |
 | **I** | *priya* bater a massa |  | *priyi* mexer | *priyo* temperar | *priyu* polvilhar |
 | **O** | *proya* passado do ponto | *proye* bem passado |  | *proyo* mal passado | *proyu* pão |
-| **U** | *pruya* podre |  |  |  | *pruyu* cremoso |
+| **U** | *pruya* podre |  | *pruyi* assar |  | *pruyu* cremoso |
 
-**Palavras maiores:** *prayavu* refogar, *prayesi* assadeira, *preyesi* ralador, *priyasi* batedeira, *proyusi* torradeira.
+**Palavras maiores:** *prayavu* refogar, *preyesi* ralador, *priyasi* batedeira, *proyusi* torradeira, *pruyisi* assadeira.
 
 ## R-Z: O ser
 
@@ -279,7 +278,7 @@ Vida e altura.
 | *arizu* | visível | *uzira* | invisível |
 | *ariyu* | cozido | *uyira* | cru |
 | *ahiru* | verdadeiro | *uriha* | falso |
-| *orivo* | vivo | *oviro* | morto |
+| *obiro* | vivo | *oribo* | morto |
 | *oliro* | fértil | *orilo* | estéril |
 | *ohiro* | revelado | *oriho* | secreto |
 | *orito* | ovíparo | *otiro* | vivíparo |
@@ -288,3 +287,4 @@ Vida e altura.
 | *aliru* | sociável | *urila* | solitário |
 | *arivu* | acordado | *uvira* | sonolento |
 | *ariru* | esperançoso | *urira* | desesperançado |
+| *aniru* | alto | *urina* | baixo |

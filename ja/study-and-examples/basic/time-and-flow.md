@@ -75,7 +75,7 @@
 |---|---|
 | Ba oki atu ire. | 私は眠る前に読みます。 |
 | Ba afli ada sa duno tonu. | 十年前からここに住んでいます。 |
-| Te adi pi duno tene. | 十分で着きます。 |
+| Te adi pi duno tonaru. | 十分で着きます。 |
 
 ## 時計とカレンダー
 

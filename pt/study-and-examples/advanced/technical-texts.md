@@ -15,23 +15,23 @@
 | Himi opi di mizova bito. | O julgamento sobre ele perturba a pessoa. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | A pessoa sábia quer o que acontece. Ela não espera o que ela quer. |
 | Da gi meza. | Isso é o amor ao destino. |
-| Pi tone, bi komivi uvima pa ote. | De manhã, ela imagina as dificuldades do dia. |
+| Pi tuza, bi komivi uvima pa ote. | De manhã, ela imagina as dificuldades do dia. |
 | Pi eto, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
-| Oviro hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
-| Abihu gi ufu moza. Nasu gi mozi. | A virtude é o único bem. O resto é indiferente. |
+| Oribo hu gi mozu: di gi naso pa dari. | A morte não é um mal: ela é parte da natureza. |
+| Abihu gi ufu moza. Enisi gi mozi. | A virtude é o único bem. O resto é indiferente. |
 
-## O mapa e o território · Kapo La Dabi
+## O mapa e o território · Kapo La Daba
 
 | ikoki | Português |
 |---|---|
-| Atu, siki to ibri hera. | Antes, a imagem mostrava a realidade. |
-| Uta, di to irbi hera. | Depois, ela escondia a realidade. |
-| Uta, di to irbi vi nu hera to iri. | Depois, ela escondia que nenhuma realidade existia. |
+| Atu, siki to ibri haru. | Antes, a imagem mostrava a realidade. |
+| Uta, di to irbi haru. | Depois, ela escondia a realidade. |
+| Uta, di to irbi vi nu haru to iri. | Depois, ela escondia que nenhuma realidade existia. |
 | Ti, di kre lami po nus. Di gi sahu. | Agora, ela não tem relação com nada. Ela é um simulacro. |
-| Kapo ade atu dabi. | O mapa vem antes do território. |
+| Kapo ade atu daba. | O mapa vem antes do território. |
 | Ka aima sahi aima magi. | Quem controla o signo controla o desejo. |
 | Ahiru mava hu aipu: di sihivi. | O poder verdadeiro não obriga: ele seduz. |
-| Di adri kezi, la bito asi epi di. | Ele cria uma história, e as pessoas entram nela. |
+| Di adru kezi, la bito asi epi di. | Ele cria uma história, e as pessoas entram nela. |
 
 ## Metafísica · Kaza
 
@@ -42,10 +42,10 @@
 | Nas go, lo nis ge. | Tudo muda, mas algo permanece. |
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
 | Ke vi gi ze ofu ke vi gi zo. | O que está em cima combina com o que está embaixo. |
-| Zuga la zugu kre fi gefi. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
+| Zuga la zugu kre fi gafi. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
 | Nas zegivi, nus gi ve iga. | Tudo vibra, nada está parado. |
-| Na yeli kre zoga la zogu. | Toda maré tem fluxo e refluxo. |
-| Kuhi hu gi visi. | O símbolo não é a coisa. |
+| Na yeli kre edadave la eyidave. | Toda maré tem fluxo e refluxo. |
+| Sekikuho hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
 ## No hospital · Pi Diye
@@ -59,7 +59,7 @@
 | Vapi isivi beyanesu, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
-| Prodabeka hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
+| Prodabeka hu gi beka: praka hu iro bari. | Bactéria não é vírus: antibiótico não cura gripe. |
 
 ## No tribunal · Pi Hamo
 
@@ -81,11 +81,11 @@
 |---|---|
 | Hu ake kakivi, lo kre kime. | Eu não sei programar, mas eu tenho ideias. |
 | Ba iko keta pu kute. | Eu escrevo um prompt para o agente de IA. |
-| Di airu koni, la ba gekivi. | Ele gera o código, e eu testo. |
-| Kani kokevi. | O programa trava. |
+| Di aiyo koni, la ba gekivi. | Ele gera o código, e eu testo. |
+| Kanekoni kokevi. | O programa trava. |
 | Ba afaluvi koki, la opu di pi heki. | Eu copio o bug, e o colo na conversa. |
 | Kute idu koki, la ivu di. | O agente de IA encontra o bug, e o conserta. |
-| Ti, kani gevovi. | Agora, o programa funciona. |
+| Ti, kanekoni gevovi. | Agora, o programa funciona. |
 | Ba avu uno afaluse. | Eu faço uma cópia de segurança. |
 | Kemu: kli, kana givavi ke. | Atenção: às vezes, a inteligência artificial inventa coisas. |
 | Alu da, ba kla gekovi hori. | Por causa disso, eu sempre verifico o resultado. |
@@ -95,8 +95,8 @@
 | ikoki | Português |
 |---|---|
 | Mu kexivi pi upifa koli. | Não clique em um link desconhecido. |
-| Duha hu emo kenu epo koho. | O banco não pede a senha por mensagem. |
-| Li koho kre igo, da dri gi koxo. | Se a mensagem tem pressa, isso pode ser um golpe digital. |
+| Duha hu emo kenu epo kisosu. | O banco não pede a senha por mensagem. |
+| Li kisosu kre igo, da dri gi koxo. | Se a mensagem tem pressa, isso pode ser um golpe digital. |
 | Kro asixu kenu, ulifa pi na uno kene. | Use uma senha comprida, diferente em cada site. |
 | Kilevi kalo la kane. | Atualize o telefone e o computador. |
 | Li nim kixuvi kane, aifu kenu. | Se alguém invadir o computador, troque a senha. |
@@ -108,7 +108,7 @@
 | Zido une zativi dure. | O planeta Terra orbita o Sol. |
 | Zata gi uno tonu, la zatu gi uno ote. | Uma translação é um ano, e uma rotação é um dia. |
 | Daro zativi zido une. | A Lua orbita o planeta Terra. |
-| Zare pa dure adi pi inu tene. | A luz do Sol chega em oito minutos. |
+| Zare pa dure adi pi inu tonaru. | A luz do Sol chega em oito minutos. |
 | Zeta hu gi uno tine: di gi dula. | Um ano-luz não é um tempo: ele é uma distância. |
 | Pi xis zada, zudu iri. | No centro da galáxia, um buraco negro existe. |
 | Hifu zare hu odi pa di. | Nem a luz foge dele. |
@@ -120,7 +120,7 @@
 |---|---|
 | Na privi kre privo. | Toda criatura tem células. |
 | Yara efli privo. | A membrana celular protege a célula. |
-| Yaro irko yaru. | O núcleo da célula guarda o DNA. |
+| Yiri irko yaru. | O núcleo da célula guarda o DNA. |
 | Yaru gi kipu pu besu. | O DNA é uma instrução para o corpo. |
 | Provo go kipu. | Uma mutação muda a instrução. |
 | Kli, provo evi priva. | Às vezes, a mutação ajuda a espécie. |
@@ -131,7 +131,7 @@
 | ikoki | Português |
 |---|---|
 | Kiyu kre uno uziha. | O cientista tem uma dúvida. |
-| Bi adri kiru. | Ele cria uma hipótese. |
+| Bi adru kiru. | Ele cria uma hipótese. |
 | Bi avu kiye, la isivi nas. | Ele faz um experimento, e mede tudo. |
 | Li hori gi efa, bi go kiru, hu hori. | Se o resultado é outro, ele muda a hipótese, não o resultado. |
 | Kira hu gi hiru: di kre hire. | Uma teoria não é um palpite: ela tem evidência. |
@@ -159,7 +159,7 @@
 | Uno goyi kre une gihi, lu fe. | Um acorde tem três notas musicais, ou mais. |
 | Sa gihi uno su gihi une, gayi gi gaye une. | De dó até mi, o intervalo é uma terça maior. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | De dó até sol, o intervalo é uma quinta justa. |
-| Giya adri mosi, la giyi tavo. | A dominante cria tensão, e a tônica resolve. |
+| Giya adru mosi, la giyi tavo. | A dominante cria tensão, e a tônica resolve. |
 | Gofu hu gi uno uzika: di emo dave. | A dissonância não é um erro: ela pede um caminho. |
 | Guyu aiha diso, la asu efa desi. | A cadência de engano promete a casa, e abre outra porta. |
 

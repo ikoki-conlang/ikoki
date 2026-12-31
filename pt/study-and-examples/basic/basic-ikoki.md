@@ -375,7 +375,7 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 |---|---|---|
 | *ote* | dia |  |
 | *eto* | noite |  |
-| *tone* | manhã |  |
+| *tuza* | manhã |  |
 | *tona* | hora |  |
 | *tano* | semana |  |
 | *tune* | mês |  |

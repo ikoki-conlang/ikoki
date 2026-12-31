@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/04-primary-and-informal-concepts.md) · [Español](../es/docs/04-primary-and-informal-concepts.md) · [日本語](../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 The first words anyone needs, and how people use them in conversation.
 
@@ -75,7 +75,7 @@ The two-letter combinations of people are exact:
 | Ikoki | English |
 |---|---|
 | Ahi! Gi iki? | Hello! How are you? |
-| Afimu tone! | Good morning! |
+| Afimu tuza! | Good morning! |
 | Afimu tino! | Good afternoon! |
 | Afimu eto! | Good night! |
 | Igli. | Thank you. |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma e conhecimento.
 | **O** | *soka* espelho | *soke* desenhista |  | *soko* desenhar | *soku* filme |
 | **U** |  |  |  | *suko* tela | *suku* fotógrafo |
 
-**Palavras maiores:** *sakubu* figurante, *sekivu* rabiscar, rabisco, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
+**Palavras maiores:** *sakubu* figurante, *sekikuho* sinal, símbolo, *sekivu* rabiscar, rabisco, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
 
 ## S-B: Física
 
@@ -177,6 +177,8 @@ Forma e lugar.
 | **E** | *seda* muralha | *sede* barragem | *sedi* barreira | *sedo* cerca |  |
 | **I** | *sida* brita |  | *sidi* asfalto |  | *sidu* cal |
 | **O** |  |  | *sodi* ponta |  |  |
+
+**Palavras maiores:** *sodivavo* garfo.
 
 ## S-L: Composição
 

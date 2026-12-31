@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -111,7 +111,7 @@ Conhecimento e sentimento.
 |---|---|---|---|---|---|
 | **A** | *kama* iluminação |  | *kami* compreensão | *kamo* compreender, entender |  |
 | **E** | *kema* intuição | *keme* lógica | *kemi* percepção | *kemo* perceber | *kemu* atenção |
-| **I** |  | *kime* ideia | *kimi* razão | *kimo* pensar | *kimu* pensamento |
+| **I** |  | *kime* ideia |  | *kimo* pensar | *kimu* pensamento |
 | **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
 | **U** |  | *kume* ilusão | *kumi* inconsciente |  |  |
 
@@ -170,7 +170,7 @@ Conhecimento e forma.
 | **O** | *kosa* tradução | *kose* explicação | *kosi* significado | *koso* resumo | *kosu* dica |
 | **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
 
-**Palavras maiores:** *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesivi* estudar, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisobi* carteiro, *kisodi* correio, *kisosi* selo de carta, selo, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusevulo* aliança de casamento, *kusivi* registrar.
+**Palavras maiores:** *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisobi* carteiro, *kisodi* correio, *kisosi* selo de carta, selo, *kisosu* mensagem, *kisovi* enviar, *kisovuso* envelope, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusevulo* aliança de casamento, *kusivi* registrar.
 
 ## K-F: Marcas e nomes
 
@@ -193,10 +193,10 @@ Conhecimento e fala.
 | **A** | *kaha* romance, o livro | *kahe* livro | *kahi* poema | *kaho* capítulo | *kahu* verso |
 | **E** | *keha* informação | *kehe* jornal |  | *keho* revista | *kehu* letra |
 | **I** | *kiha* quadro-negro, lousa | *kihe* língua, idioma | *kihi* giz | *kiho* lápis | *kihu* apontador |
-| **O** | *koha* notícia | *kohe* frase | *kohi* nome | *koho* mensagem |  |
-| **U** | *kuha* alfabeto | *kuhe* título | *kuhi* sinal, símbolo | *kuho* palavra |  |
+| **O** | *koha* notícia |  | *kohi* nome |  |  |
+| **U** | *kuha* alfabeto | *kuhe* título |  | *kuho* palavra |  |
 
-**Palavras maiores:** *kahedepi* livraria, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohahike* entrevista coletiva, *kohavi* noticiar, *kohesa* parágrafo, *kohikopi* carteira de identidade, *kohivi* nomear, *kohosi* envelope, *kohovi* enviar, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha.
+**Palavras maiores:** *kahedepi* livraria, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohahike* entrevista coletiva, *kohavi* noticiar, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
 
 ## K-N: Computador e rede
 
@@ -204,13 +204,13 @@ Conhecimento e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kana* inteligência artificial | *kane* computador, computador de mesa | *kani* programa, aplicativo |  | *kanu* vírus de computador |
+| **A** | *kana* inteligência artificial | *kane* computador, computador de mesa |  |  | *kanu* vírus de computador |
 | **E** | *kena* rede | *kene* site | *keni* arquivo | *keno* pasta | *kenu* senha |
 | **I** | *kina* servidor | *kine* teclado | *kini* dado, informação digital | *kino* mouse | *kinu* botão |
 | **O** |  | *kone* notebook | *koni* código | *kono* tablet | *konu* relógio inteligente |
 | **U** | *kuna* placa-mãe | *kune* placa de vídeo | *kuni* componente eletrônico | *kuno* robô | *kunu* chip |
 
-**Palavras maiores:** *kanekihe* linguagem de programação, *kanepetu* lixo eletrônico, *kenakohi* nome de usuário, *kenakuho* hashtag, *kinevi* digitar, *kinisi* scanner, *kinivi* digitalizar, *kunobi* ciborgue, *kunokeyi* robótica.
+**Palavras maiores:** *kanekihe* linguagem de programação, *kanekoni* programa, aplicativo, *kanepetu* lixo eletrônico, *kenakohi* nome de usuário, *kenakuho* hashtag, *kinevi* digitar, *kinisi* scanner, *kinivi* digitalizar, *kunobi* ciborgue, *kunokeyi* robótica.
 
 ## K-D: Estudos
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -26,7 +26,6 @@ Ninguna palabra empieza con R, así que estas palabras reciben una P de apoyo: *
 | *aire* | soportar | *eria* | desplomarse |
 | *airi* | recuperarse | *iria* | empeorar |
 | *airo* | arriesgarse | *oria* | precaverse |
-| *airu* | generar | *uria* | eliminar |
 
 ## R-P: Campo
 
@@ -152,7 +151,7 @@ Vida y forma.
 | **O** | *prosa* guiso | *prose* ensalada | *prosi* vino | *proso* salsa | *prosu* caldo |
 | **U** |  | *pruse* leche | *prusi* bebida |  | *prusu* té |
 
-**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidu* despensa, *presisu* pienso, *presivi* alimentar, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
+**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -234,7 +233,7 @@ Vida y lado.
 | **O** | *proxa* sopa | *proxe* antiinflamatorio |  | *proxo* analgésico |  |
 | **U** | *pruxa* resonancia magnética |  | *pruxi* examen de imagen |  | *pruxu* ultrasonido |
 
-**Palabras más largas:** *praxavi* trasplantar, *prexevi* internar, hospitalizar, *prixavi* inyectar, *prixeki* felino, félido, *prixetu* gatito, *prixevi* maullar.
+**Palabras más largas:** *praxavi* trasplantar, *prexevi* internar, hospitalizar, *prixavi* inyectar, *prixeki* felino, félido, *prixetu* gatito, *prixevi* maullar, *proxavesa* cucharón.
 
 ## R-Y: Cocina
 
@@ -242,13 +241,13 @@ Vida y profundidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praya* freír | *praye* hornear, asar | *prayi* cocinar | *prayo* cocinar al vapor | *prayu* entibiar |
-| **E** | *preya* triturar | *preye* rallar | *preyi* picar | *preyo* cortar en rebanadas | *preyu* pelar |
+| **A** | *praya* freír |  | *prayi* cocinar | *prayo* cocinar al vapor | *prayu* entibiar |
+| **E** | *preya* triturar | *preye* rallar |  | *preyo* cortar en rebanadas | *preyu* pelar |
 | **I** | *priya* batir la masa |  | *priyi* revolver | *priyo* sazonar | *priyu* espolvorear |
 | **O** | *proya* pasado de cocción | *proye* bien cocido |  | *proyo* poco cocido | *proyu* pan |
-| **U** | *pruya* podrido |  |  |  | *pruyu* cremoso |
+| **U** | *pruya* podrido |  | *pruyi* hornear, asar |  | *pruyu* cremoso |
 
-**Palabras más largas:** *prayavu* sofreír, *prayesi* bandeja de horno, asadera, *preyesi* rallador, *priyasi* batidora, *proyusi* tostadora.
+**Palabras más largas:** *prayavu* sofreír, *preyesi* rallador, *priyasi* batidora, *proyusi* tostadora, *pruyisi* bandeja de horno, asadera.
 
 ## R-Z: El ser
 
@@ -279,7 +278,7 @@ Vida y altura.
 | *arizu* | visible | *uzira* | invisible |
 | *ariyu* | cocido | *uyira* | crudo |
 | *ahiru* | verdadero | *uriha* | falso |
-| *orivo* | vivo | *oviro* | muerto |
+| *obiro* | vivo | *oribo* | muerto |
 | *oliro* | fértil | *orilo* | estéril |
 | *ohiro* | revelado | *oriho* | secreto |
 | *orito* | ovíparo | *otiro* | vivíparo |
@@ -288,3 +287,4 @@ Vida y altura.
 | *aliru* | sociable | *urila* | solitario |
 | *arivu* | despierto | *uvira* | somnoliento |
 | *ariru* | esperanzado | *urira* | desesperanzado |
+| *aniru* | alto | *urina* | bajo |

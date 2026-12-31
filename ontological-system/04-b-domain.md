@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Person and person.
 | **O** |  | *bobe* intellect |  |  |  |
 | **U** | *buba* daughter |  |  |  |  |
 
-**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibenesu* stress, *bibetoli* trauma.
+**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibenesu* stress, *bibetoli* trauma, *bibezare* reason, being right.
 
 
 ## B-M: Values
@@ -95,10 +95,10 @@ Person and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bama* humanity |  | *bami* ethics | *bamo* law | *bamu* conscience |
+| **A** | *bama* humanity |  | *bami* ethics | *bamo* law |  |
 | **E** |  |  |  | *bemo* morals |  |
 | **I** | *bima* merit | *bime* right (legal) | *bimi* value | *bimo* duty | *bimu* equality |
-| **U** |  | *bume* leg | *bumi* character (moral) |  | *bumu* dignity |
+| **U** | *buma* conscience | *bume* leg | *bumi* character (moral) |  | *bumu* dignity |
 
 **Longer words:** *bamobi* lawyer, *bamobivi* to practice law, *bimivi* to be worth, *bumeplizo* to kneel, *bumeri* heron, *bumevi* to crouch, to squat.
 
@@ -122,7 +122,7 @@ Person and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bava* to blow | *bave* to listen | *bavi* to look, to watch |  | *bavu* to eat |
+| **A** | *bava* to blow | *bave* to listen |  |  | *bavu* to eat |
 | **E** | *beva* to fly | *beve* to wave | *bevi* to hold | *bevo* to point |  |
 | **I** | *biva* to tremble | *bive* to sit down | *bivi* to move | *bivo* to lie down | *bivu* to breathe |
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly |  |
@@ -136,10 +136,10 @@ Person and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bara* immortality |  |  |  | *baru* faint |
+| **A** | *bara* immortality |  | *bari* flu, cold |  | *baru* faint |
 | **E** | *bera* cure | *bere* treatment | *beri* doctor | *bero* youth |  |
 | **I** | *bira* birth |  | *biri* childhood | *biro* life | *biru* old age |
-| **O** |  | *bore* infection |  | *boro* flu, cold | *boru* fever |
+| **O** |  | *bore* infection |  |  | *boru* fever |
 | **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom |  | *buru* surgery |
 
 **Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *berikopi* medical certificate, *berivimo* medical care, *birabi* midwife, *birodumo* intensive care, ICU, *birokopi* birth certificate, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
@@ -151,12 +151,12 @@ Person and form.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *basa* hip | *base* mouth | *basi* knee |  |  |
-| **E** |  | *bese* chest |  | *beso* elbow | *besu* body |
-| **I** |  | *bise* foot, paw |  |  | *bisu* waist |
+| **E** |  |  |  | *beso* elbow | *besu* body |
+| **I** | *bisa* chest | *bise* foot, paw |  |  | *bisu* waist |
 | **O** | *bosa* head |  | *bosi* eye |  |  |
 | **U** |  |  |  | *buso* hand |  |
 
-**Longer words:** *basadi* groin, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivu* to peek, to spy, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
+**Longer words:** *basadi* groin, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
 
 ## B-F: Face and back
 
@@ -169,7 +169,7 @@ Person and comparison.
 | **I** | *bifa* nape | *bife* belly |  |  | *bifu* buttock, bottom |
 | **O** |  | *bofe* eyebrow |  |  | *bofu* shoulder |
 
-**Longer words:** *bafosodi* lower back, *befidi* facade, *befihi* charm, *befisi* portrait, *befiso* pimple, acne, *befisu* wrinkle, *befivosu* electric shaver, shaver, *bifedi* navel, belly button, *bifehoma* constipation, *bifevaso* cesarean section, *bifevi* to do sit-ups, sit-up.
+**Longer words:** *bafosodi* lower back, *befidi* facade, *befihi* charm, *befisi* portrait, *befiso* pimple, acne, *befisu* wrinkle, *befivosu* electric shaver, shaver, *bifedi* navel, belly button, *bifehoma* constipation, *bifevaso* cesarean section, *bifevi* to do sit-ups, sit-up, *bifevibe* shirt.
 
 ## B-H: What the mouth and hands do
 
@@ -238,7 +238,7 @@ Person and side.
 | **O** |  |  |  | *boxo* frizzy | *boxu* finger |
 | **U** | *buxa* bun (hair) |  |  |  | *buxu* bald spot, bald |
 
-**Longer words:** *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave, *bexibi* hairdresser, *bexidu* lock of hair, *bexipano* dandruff, *bexipludi* to remove body hair, hair removal, *bexise* shampoo, *bexiseki* hairstyle, *bexisi* hair clip, *bexiso* conditioner, *bexisu* hair dye, *bexivavo* tweezers, *boxuplebri* to fingerpick, *boxuplirba* to scratch, *boxupriko* nail polish, *boxuprikobi* manicurist, *boxuse* thumb, *boxuso* ring finger, *boxusu* little finger, pinky, *boxuvaso* nail clipper, nail clippers, *boxuvi* to scratch an itch.
+**Longer words:** *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave, *bexibi* hairdresser, *bexidu* lock of hair, *bexipano* dandruff, *bexipludi* to remove body hair, hair removal, *bexise* shampoo, *bexiseki* hairstyle, *bexisi* hair clip, *bexiso* conditioner, *bexisu* hair dye, *bexivavo* tweezers, *boxuplebru* to fingerpick, *boxuplirba* to scratch, *boxupriko* nail polish, *boxuprikobi* manicurist, *boxuse* thumb, *boxuso* ring finger, *boxusu* little finger, pinky, *boxuvaso* nail clipper, nail clippers, *boxuvi* to scratch an itch.
 
 ## B-Y: Layers and fluids of the body
 
@@ -305,3 +305,4 @@ Person and matter.
 | *abidu* | young | *udiba* | elderly |
 | *obimo* | legal | *omibo* | illegal |
 | *obixo* | right-handed | *oxibo* | left-handed |
+| *obiro* | alive | *oribo* | dead |

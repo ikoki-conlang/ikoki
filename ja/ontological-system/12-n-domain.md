@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ _バージョン0.060a_
 | **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 | *nomu* 客、買い手 |
 | **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namekime* 資本主義、*namekopi* 払込票、*namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemakopi* 値札、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
+**もっと長い単語：** *namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemakopi* 値札、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
 
 ## N-G：信号と通信
 
@@ -117,11 +117,11 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nava* 財産 | *nave* 信用、クレジット | *navi* 資源 | *navo* 支出 |  |
-| **E** |  | *neve* 手数料、料金 | *nevi* 費用 | *nevo* 割引 | *nevu* 免除 |
+| **E** |  | *neve* 手数料、料金 |  | *nevo* 割引 | *nevu* 免除 |
 | **I** | *niva* 遺産 | *nive* 豊富、豊かさ | *nivi* 在庫 |  | *nivu* 無効、空っぽ |
 | **O** | *nova* 税金 | *nove* 寄付 | *novi* 所有地、財産 | *novo* 貸し借り、ローン | *novu* 賃貸、レンタル |
 
-**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*nevovi* 値切る、*nivavi* 相続する、*novakopi* 領収証、*novevi* 寄付する、*novuvi* 賃借りする。
+**もっと長い単語：** *navevi* 資金を出す、*nevovi* 値切る、*nivavi* 相続する、*novakopi* 領収証、*novevi* 寄付する、*novuvi* 賃借りする。
 
 ## N-R：数どうしの関係
 
@@ -141,7 +141,7 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* 合計、全体 | *nase* 大部分、多数 | *nasi* 量 | *naso* 部分 | *nasu* 残り |
+| **A** | *nasa* 合計、全体 | *nase* 大部分、多数 | *nasi* 量 | *naso* 部分 |  |
 | **E** |  | *nese* 長さ | *nesi* 大きさ、サイズ | *neso* ペア、一組 | *nesu* 重さ |
 | **I** | *nisa* キロメートル | *nise* メートル | *nisi* 尺度、測定 | *niso* センチメートル | *nisu* ミリメートル |
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
@@ -167,9 +167,10 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naha* 指数 |  | *nahi* 計算 |  | *nahu* 平方根 |
+| **A** | *naha* 指数、べき乗 |  | *nahi* 計算、演算 |  | *nahu* 平方根 |
 | **E** | *neha* 偶数 |  |  |  | *nehu* 奇数 |
-| **I** | *niha* 倍数 |  | *nihi* 百分率 | *niho* 小数点 | *nihu* 分数 |
+| **I** | *niha* 倍数 |  | *nihi* 百分率、パーセント |  | *nihu* 分数 |
+| **U** | *nuha* 小数点 |  |  |  |  |
 
 **もっと長い単語：** *nahavi* 累乗する。
 
@@ -254,7 +255,7 @@ _バージョン0.060a_
 |---|---|---|---|
 | *abinu* | 気前のよい | *uniba* | 自分勝手な |
 | *anisu* | 大きい | *usina* | 小さい |
-| *anizu* | 背の高い | *uzina* | 背の低い |
+| *aniru* | 背の高い | *urina* | 背の低い |
 | *anixu* | 幅の広い | *uxina* | 狭い |
 | *aniyu* | 深い | *uyina* | 浅い |
 | *anivu* | なめらかな | *uvina* | ざらざらした |

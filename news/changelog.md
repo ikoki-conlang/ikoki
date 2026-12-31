@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.061a (December 2026)
+
+Words that sounded too much alike are now far apart.
+
+- **New rule, twin sounds:** two words of the same subject can no longer differ only by E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N or L/R.
+- **85 words changed.** Some became compounds you can guess (*mabovido* bus, *namenesu* cost, *kanekoni* program). Others got a new short form (*tuza* morning, *bari* flu, *adru* to create).
+- **Everyday changes:** good morning is now *afimu tuza*, and tall is *aniru*.
+- **Fixed:** the titles of the example texts in the translator still had old words.
+- **Translator:** "on vacation", "the leader" and hunting, drawing and vomiting in Japanese now come back right.
+
 ## 0.060a (December 2026)
 
 People, work, relationships and celebrations are in order.

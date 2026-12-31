@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · [Español](../../es/ontological-system/15-x-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ _バージョン0.060a_
 | **O** | *xova* 滑車 | *xove* 伝動ベルト | *xovi* 動力伝達装置 | *xovo* 軸受け | *xovu* 歯車 |
 | **U** | *xuva* ばね |  | *xuvi* サスペンション（車の） | *xuvo* タイヤ | *xuvu* 緩衝装置 |
 
-**もっと長い単語：** *xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xuvovi* スリップする。
+**もっと長い単語：** *xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xivovibe* スカート、*xuvovi* スリップする。
 
 ## X-S：空間の軸
 

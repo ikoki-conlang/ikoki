@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · [Español](../../es/docs/04-primary-and-informal-concepts.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 だれにでも最初に必要な単語と、会話での使い方です。
 
@@ -75,7 +75,7 @@ Hの家族は、確かさの目盛りです。
 | Ikoki | ikoki（この言語の名前）、読み書きする |
 |---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ |
-| Afimu tone! | おはようございます！ |
+| Afimu tuza! | おはようございます！ |
 | Afimu tino! | こんにちは！ |
 | Afimu eto! | おやすみなさい！ |
 | Igli. | ありがとう。 |

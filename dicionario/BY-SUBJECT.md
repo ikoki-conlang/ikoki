@@ -135,8 +135,8 @@
 | ihia | to call into question |
 | aipi | to publicize, to spread |
 | ipia | to censor, censorship |
-| airu | to generate |
-| uria | to eliminate |
+| aiyo | to generate |
+| oyia | to eliminate |
 | aibi | to attend to, to serve |
 | ibia | to leave unattended |
 | aizu | to carry, to load |
@@ -605,7 +605,7 @@
 | bazu | to let go of, to let fall |
 | bava | to blow |
 | bave | to listen |
-| bavi | to look, to watch |
+| bosivi | to look, to watch |
 | buvu | to smell |
 | bavu | to eat |
 | bohuplefri | to hug |
@@ -825,7 +825,7 @@
 | vilasu | pendant |
 | durepide | sunglasses |
 | teluvibe | raincoat |
-| anizu bogo | high heel |
+| aniru bogo | high heel |
 
 ## Axes of space
 
@@ -933,7 +933,7 @@
 | bohu | arm |
 | buso | hand |
 | boxu | finger |
-| bese | chest |
+| bisa | chest |
 | bafo | back |
 | besu | body |
 | bife | belly |
@@ -1192,7 +1192,7 @@
 | logo | condolences |
 | pogihi | fireworks |
 | boviti | parade |
-| oviroti | wake, funeral vigil |
+| oriboti | wake, funeral vigil |
 | liga pa lila | honeymoon |
 | kusevulo | wedding ring |
 | lugusi | coffin |
@@ -1268,7 +1268,7 @@
 |---|---|
 | deba | world |
 | debe | continent |
-| dabi | territory |
+| daba | territory |
 | dubo | island |
 | dabe | country |
 | debi | state |
@@ -1355,7 +1355,7 @@
 | vebe | sleeve |
 | vehi | glove |
 | viba | coat |
-| vibi | shirt |
+| bifevibe | shirt |
 | vibe | clothes, clothing |
 | vibu | vest |
 | voba | dress |
@@ -1365,7 +1365,7 @@
 | vubu | sock |
 | ofrisu | bow tie |
 | voluvi | to sew |
-| vobe | skirt |
+| xivovibe | skirt |
 | vibo | apron |
 | vubi | slipper, sandal, flip-flop |
 | vube | sneaker |
@@ -1639,8 +1639,8 @@
 | ziga | positive pole |
 | zigi | polarity |
 | zigu | negative pole |
-| zoga | flow |
-| zogu | ebb |
+| edadave | flow |
+| eyidave | ebb |
 | zuga | macrocosm |
 | zugi | correspondence |
 | zugu | microcosm |
@@ -1993,7 +1993,7 @@
 | kesabi | analyst |
 | kosabi | translator, interpreter |
 | kisosi | postage stamp, stamp |
-| kohosi | envelope |
+| kisovuso | envelope |
 | birokopi | birth certificate |
 | kohikopi | ID card, identity card |
 | berikopi | medical certificate |
@@ -2201,7 +2201,7 @@
 | pe igo | slowly, without hurry |
 | ka fe | who else |
 | ke fe | what else |
-| afimu kimi | common sense |
+| afimu bibezare | common sense |
 | ope hike | to change the subject |
 | ise vibe | to undress |
 | afimu tino | good afternoon |
@@ -2239,7 +2239,7 @@
 | gru pabe | sawdust |
 | tudogeba | snowball |
 | daro alisu | full moon |
-| afimu tone | good morning |
+| afimu tuza | good morning |
 | upe vebu | barefoot |
 | posu priko | golden |
 | prelu vubo | straw hat |
@@ -2271,7 +2271,7 @@
 | pa name | financial |
 | pa vama | industrial |
 | pa besu | bodily, physical |
-| pa kimi | rational |
+| pa bibezare | rational |
 | pa miri | emotional |
 | pa leza | spiritual |
 | pa diso | domestic |
@@ -2304,7 +2304,7 @@
 | botuname | alimony, child support |
 | osivo koni | open source |
 | kura pa kane | operating system |
-| dru hera | virtual reality |
+| dru haru | virtual reality |
 | kanekihe | programming language |
 | zido uno | Mercury |
 | zido uni | Venus |
@@ -2564,7 +2564,7 @@
 | navo | expense |
 | nova | tax |
 | neve | fee, rate |
-| nevi | cost |
+| namenesu | cost |
 | nevo | discount |
 | nevu | exemption |
 | nive | abundance, plenty |
@@ -2578,7 +2578,7 @@
 | novuvi | to rent |
 | nivu | null, void |
 | navevi | to finance |
-| nevivi | to charge (money) |
+| namenesuvi | to charge (money) |
 | tra Bitikoini | bitcoin |
 | duhasi | ATM, cash machine |
 | nayehi | bank statement |
@@ -2872,7 +2872,7 @@
 | luhadi | convention |
 | lohisi | merch |
 | vonibexi | wig |
-| kuhisu | emoji, emote |
+| mesiseki | emoji, emote |
 | prifisa | ramen |
 | prefasu | sushi |
 | lozebi | mage, wizard, sorcerer |
@@ -2985,7 +2985,7 @@
 | mabo | people (nation) |
 | mabe | society |
 | mabi | sovereignty |
-| mabu | election |
+| atrigemi | election |
 | moba | ruler, king |
 | meba | parliament |
 | mebe | cabinet (government) |
@@ -3001,17 +3001,17 @@
 | mobi | association |
 | mobo | labor union |
 | mubi | participation |
-| mubo | vote |
+| atrikopi | vote |
 | mubu | citizen |
 | eflisa | armor |
 | mibevi | to govern |
 | imohi | license, permit |
 | ovasi | shield |
 | vago | weapon |
-| mubovi | to vote |
+| atrikopivi | to vote |
 | mebuvi | to represent |
-| mabuvi | to elect |
-| mubodu | ballot box |
+| atrigemivi | to elect |
+| atrikopidu | ballot box |
 | vabevi | to crown |
 
 ## Grammar
@@ -3031,7 +3031,7 @@
 | hesa | exclamation mark, exclamation point |
 | osivo kehu | vowel |
 | oviso kehu | consonant |
-| kohesa | paragraph |
+| kuhonusosa | paragraph |
 
 ## Groups of people
 
@@ -3198,7 +3198,7 @@
 | eribo | pain |
 | eribovi | to hurt, to ache |
 | boru | fever |
-| boro | flu, cold |
+| bari | flu, cold |
 | bura | wound |
 | buru | surgery |
 | buri | symptom |
@@ -3210,7 +3210,7 @@
 | borevi | to infect |
 | baruvi | to faint |
 | berebi | patient |
-| ovirori | vulture |
+| oribori | vulture |
 | erabo | extreme pain |
 | erebo | a lot of pain |
 | erobo | a little pain |
@@ -3496,7 +3496,7 @@
 | daxo | small farm |
 | daxu | crop field |
 | dixa | pasture |
-| dixe | corral |
+| duxi | corral |
 | dixo | pigsty |
 | dixu | chicken coop |
 | doxa | silo |
@@ -3621,7 +3621,7 @@
 | yara | cell membrane |
 | yare | cytoplasm |
 | yari | organelle |
-| yaro | cell nucleus |
+| yiri | cell nucleus |
 | yaru | DNA |
 | yera | genome |
 | yere | chromosome |
@@ -3789,12 +3789,12 @@
 | Word | English |
 |---|---|
 | praya | to fry |
-| praye | to bake, to roast |
+| pruyi | to bake, to roast |
 | prayo | to steam |
 | prayu | to warm slightly |
 | preya | to crush |
 | preye | to grate |
-| preyi | to chop |
+| vasopluvi | to chop |
 | preyo | to slice |
 | preyu | to peel |
 | priya | to beat the batter |
@@ -3803,7 +3803,7 @@
 | priyu | to sprinkle |
 | prayi | to cook |
 | prukivi | to taste |
-| prayesi | baking pan |
+| pruyisi | baking pan |
 | priyasi | mixer |
 | preyesi | grater |
 | prayavu | to sauté |
@@ -4186,7 +4186,7 @@
 | nase | majority |
 | nasi | quantity |
 | naso | part |
-| nasu | rest, remainder, balance (of an account) |
+| enisi | rest, remainder, balance (of an account) |
 | nese | length |
 | nesi | size |
 | nisa | kilometer |
@@ -4335,7 +4335,7 @@
 
 | Word | English |
 |---|---|
-| gefi | rhythm |
+| gafi | rhythm |
 | gonihi | fingering, fingerpicking |
 | gifa | chromatic scale |
 | gife | diatonic scale |
@@ -4350,7 +4350,7 @@
 | gufu | descending melody |
 | gifuvi | to arpeggiate |
 | gofivi | to harmonize |
-| boxuplebri | to fingerpick |
+| boxuplebru | to fingerpick |
 
 ## Metals
 
@@ -4410,7 +4410,7 @@
 | kemo | to notice, to perceive |
 | kemu | attention |
 | kime | idea |
-| kimi | reason, being right |
+| bibezare | reason, being right |
 | kimo | to think |
 | kimu | thought |
 | komi | imagination |
@@ -4574,7 +4574,7 @@
 | daro | moon |
 | pogipodu | volcano |
 | dofa | forest |
-| diri | nature |
+| dari | nature |
 | diro | branch |
 | ivodu | flower bed |
 | aridi | east |
@@ -4588,7 +4588,7 @@
 | dofara | werewolf |
 | dureri | St. John's wort |
 | doriro | clover |
-| dirihi | landscape, scenery |
+| darihi | landscape, scenery |
 | direbi | druid |
 | dureru | chamomile |
 | utifavi | to rot |
@@ -4700,8 +4700,8 @@
 | vova | hammer |
 | vive | nail (metal) |
 | vaso | knife |
-| vuse | spoon |
-| vusi | fork |
+| viseru | spoon |
+| sodivavo | fork |
 | veyu | key |
 | priledu | flowerpot, vase |
 | lafa | chain |
@@ -4728,7 +4728,7 @@
 | opesivi | to round |
 | vivevi | to nail |
 | vovevi | to screw |
-| vusesa | ladle |
+| proxavesa | ladle |
 | pilokena | strainer |
 | visesi | kitchen utensil |
 | panokena | sieve |
@@ -4748,7 +4748,7 @@
 | polosi | funnel |
 | vasesa | barrel |
 | zere | torch |
-| vusiki | cutlery |
+| presivavo | cutlery |
 | asuvavo | opener |
 | prosivesa | wine glass |
 | buhisu | drinking straw |
@@ -4844,7 +4844,7 @@
 | nativi | to trade (in the market) |
 | natibi | trader |
 | niha | multiple |
-| niho | decimal point |
+| nuha | decimal point |
 
 ## Opposites, body and strength
 
@@ -5477,16 +5477,16 @@
 | usina | small |
 | usona | a little small |
 | usuna | barely small |
-| anazu | extremely tall |
-| anezu | very tall |
-| anizu | tall, high |
-| anozu | a little tall |
-| anuzu | barely tall |
-| uzana | extremely short (in height) |
-| uzena | very short (in height) |
-| uzina | short (in height), low |
-| uzona | a little short (in height) |
-| uzuna | barely short (in height) |
+| anaru | extremely tall |
+| aneru | very tall |
+| aniru | tall, high |
+| anoru | a little tall |
+| anuru | barely tall |
+| urana | extremely short (in height) |
+| urena | very short (in height) |
+| urina | short (in height), low |
+| urona | a little short (in height) |
+| uruna | barely short (in height) |
 | anaxu | extremely wide |
 | anexu | very wide, broad, loose |
 | anixu | wide |
@@ -6457,8 +6457,8 @@
 
 | Word | English |
 |---|---|
-| orivo | alive |
-| oviro | dead, death |
+| obiro | alive |
+| oribo | dead, death |
 | ohivo | innocent, innocence |
 | oviho | guilty, guilt, fault |
 | odipo | public |
@@ -6553,8 +6553,8 @@
 | irto | to specify |
 | utri | to mark |
 | irtu | to erase |
-| adri | to create |
-| irda | to destroy |
+| adru | to create |
+| urda | to destroy |
 | edri | to expand |
 | irde | to reduce |
 | idri | to accomplish |
@@ -6619,8 +6619,8 @@
 | ilke | to calm down |
 | ikli | to resist |
 | ilki | to yield |
-| okli | to support |
-| ilko | to knock down |
+| oklu | to support |
+| ulko | to knock down |
 | ukli | to turn on, to light |
 | ilku | to turn off, to put out |
 | agli | to make happy |
@@ -6651,7 +6651,7 @@
 | dazu | drawer |
 | irguri | tobacco |
 | zeru | match (for fire) |
-| irdadi | ruin |
+| urdadi | ruin |
 | eflihe | car insurance, policy |
 
 ## Pairs of the senses
@@ -6660,15 +6660,15 @@
 |---|---|
 | abri | to caress |
 | irba | to hurt, to injure |
-| ebri | to sound |
-| irbe | to silence, to mute |
+| ebru | to sound |
+| urbe | to silence, to mute |
 | ibri | to show, to present |
 | irbi | to hide |
 | obri | to perfume |
 | irbo | to stink |
 | ubri | to sweeten, sweet |
 | irbu | to make bitter |
-| ebrida | bell tower |
+| ebruda | bell tower |
 | ubriri | cinnamon |
 | irbiva | trap |
 | abra | to feel |
@@ -7300,7 +7300,7 @@
 | melo | dependence |
 | melu | colony |
 | mula | rebellion |
-| mule | strike |
+| mili | strike |
 | muli | protest |
 | mulo | petition |
 | mulivi | to protest |
@@ -7316,8 +7316,8 @@
 | nuke | portion, serving |
 | nuko | slice |
 | nuku | pinch (small amount) |
-| vuse pa prusu | teaspoon |
-| vuse pa proxa | tablespoon |
+| viseru pa prusu | teaspoon |
+| viseru pa proxa | tablespoon |
 
 ## Position and risk
 
@@ -7470,7 +7470,7 @@
 | betaplavebi | nanny |
 | vipa | engineer |
 | bamobi | lawyer |
-| vipi | employee |
+| vemibi | employee |
 | nokibi | accountant |
 | vipu | secretary |
 | disosekibi | architect |
@@ -7735,7 +7735,7 @@
 | zareru | to blink, to flicker |
 | hikuku | to purr |
 | bivava | to shake |
-| ebribri | to crackle |
+| ebrubri | to crackle |
 | bivuvu | to snore |
 | busoso | to applaud, applause, to clap |
 | eruru | to boil |
@@ -8228,10 +8228,10 @@
 | Word | English |
 |---|---|
 | gobu | bell, doorbell |
-| ebrisa | tower bell |
-| ebrisu | small bell |
-| ebriti | peal, stroke of a bell |
-| ebribi | bell ringer |
+| ebrusa | tower bell |
+| ebrusu | small bell |
+| ebruti | peal, stroke of a bell |
+| ebrubi | bell ringer |
 | gogedu | key (of an instrument) |
 | gorivi | to play (an instrument) |
 | bisesi | pedal |
@@ -8621,7 +8621,7 @@
 |---|---|
 | kana | artificial intelligence |
 | kuno | robot |
-| kani | program, app |
+| kanekoni | program, app |
 | koni | code |
 | kanu | computer virus |
 | kena | network |
@@ -8823,7 +8823,7 @@
 | teno | fortnight |
 | tano | week |
 | ote | day |
-| tone | morning |
+| tuza | morning |
 | tine | time |
 | tino | afternoon |
 | eto | night, evening |
@@ -8833,7 +8833,7 @@
 | teni | past |
 | tanu | distant past, antiquity |
 | tona | hour |
-| tene | minute |
+| tonaru | minute |
 | tuni | moment |
 | tuno | instant |
 | tunu | second |
@@ -8841,7 +8841,7 @@
 | tata | tower clock |
 | tatu | wristwatch |
 | tete | pendulum |
-| tonesu | dew |
+| tuzasu | dew |
 | etoti | small hours, before dawn |
 | tanosodi | weekend |
 
@@ -8922,7 +8922,7 @@
 | pasovido | train |
 | vede | subway |
 | vedi | travel ticket |
-| vedo | bus |
+| mabovido | bus |
 | vedu | streetcar, tram |
 | vida | truck |
 | vido | car |
@@ -9003,7 +9003,7 @@
 | Word | English |
 |---|---|
 | hari | opinion |
-| hera | reality |
+| haru | reality |
 | here | fact |
 | huri | case |
 | hero | rumor |
@@ -9038,7 +9038,7 @@
 | bimo | duty |
 | bimu | equality |
 | bumi | character (moral) |
-| bamu | conscience |
+| buma | conscience |
 | bumu | dignity |
 | eflivi | protection |
 | umovi | violation |
@@ -9220,7 +9220,7 @@
 | tala | tornado |
 | talo | whirlwind |
 | tela | storm with rain, thunderstorm |
-| telo | drizzle |
+| teluru | drizzle |
 
 ## Weaving
 
@@ -9414,12 +9414,12 @@
 | kahe | book |
 | keha | information |
 | kihe | language |
-| kohe | sentence, phrase |
-| koho | message |
+| kuhonuso | sentence, phrase |
+| kisosu | message |
 | kohi | name |
 | kuha | alphabet |
 | kehu | letter (character) |
-| kuhi | sign, symbol |
+| sekikuho | sign, symbol |
 | kuhe | title |
 | kuho | word |
 | kuke | pen |
@@ -9442,8 +9442,8 @@
 | ikehi | test, exam |
 | aprihi | row, sequence, order |
 | kosivi | to mean |
-| kesivi | to study |
-| kohovi | to send |
+| kahevi | to study |
+| kisovi | to send |
 | kezivi | to tell, to narrate |
 | kahesa | cover (of a book) |
 | kuhosi | line (of text) |

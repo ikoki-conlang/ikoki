@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -61,9 +61,8 @@ Height and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zaga* logos | *zage* providence | *zagi* cosmos |  | *zagu* primordial chaos |
-| **E** | *zega* resonance |  | *zegi* vibration |  | *zegu* stillness |
+| **E** | *zega* resonance |  | *zegi* vibration, frequency |  | *zegu* stillness |
 | **I** | *ziga* positive pole |  | *zigi* polarity |  | *zigu* negative pole |
-| **O** | *zoga* flow |  |  |  | *zogu* ebb |
 | **U** | *zuga* macrocosm |  | *zugi* correspondence |  | *zugu* microcosm |
 
 **Longer words:** *zegivi* to vibrate.
@@ -119,7 +118,6 @@ Height and place.
 | Word | Meaning | Backwards | Meaning |
 |---|---|---|---|
 | *amizu* | dear | *uzima* | disliked |
-| *anizu* | tall | *uzina* | short (in height) |
 | *asizu* | heavy | *uzisa* | light (in weight) |
 | *axizu* | transparent | *uzixa* | opaque |
 | *arizu* | visible | *uzira* | invisible |

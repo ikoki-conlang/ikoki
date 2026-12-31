@@ -173,7 +173,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *koki* | bug, erro de código |
 | *kokisu* | glitch, falha no jogo |
 | *liya* | transmissão ao vivo |
-| *kuhisu* | emoji, emote |
+| *mesiseki* | emoji, emote |
 | *heko* | bate-papo |
 
 ## Mundos e ficção

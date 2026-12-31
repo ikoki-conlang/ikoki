@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -83,7 +83,7 @@ Place and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dabe* country | *dabi* territory |  |  |
+| **A** | *daba* territory | *dabe* country |  |  |  |
 | **E** | *deba* world | *debe* continent | *debi* state | *debo* corner (street) |  |
 | **I** | *diba* capital (city) |  |  | *dibo* town | *dibu* neighborhood |
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
@@ -146,13 +146,13 @@ Place and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dara* universe |  |  | *daro* moon | *daru* weed |
+| **A** | *dara* universe |  | *dari* nature | *daro* moon | *daru* weed |
 | **E** | *dera* herb |  | *deri* seedling |  | *deru* river |
-| **I** |  | *dire* tree | *diri* nature | *diro* branch |  |
+| **I** |  | *dire* tree |  | *diro* branch |  |
 | **O** | *dora* sky |  | *dori* leaf |  |  |
 | **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durori* trout.
+**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -224,9 +224,9 @@ Place and side.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daxa* ranch | *daxe* farm | *daxi* rural property | *daxo* small farm | *daxu* crop field |
-| **I** | *dixa* pasture | *dixe* corral | *dixi* stable (for horses) | *dixo* pigsty | *dixu* chicken coop |
+| **I** | *dixa* pasture |  | *dixi* stable (for horses) | *dixo* pigsty | *dixu* chicken coop |
 | **O** | *doxa* silo | *doxe* barn |  |  |  |
-| **U** |  |  |  | *duxo* lake |  |
+| **U** |  |  | *duxi* corral | *duxo* lake |  |
 
 **Longer words:** *daxabi* gaucho, *duxoboru* malaria.
 

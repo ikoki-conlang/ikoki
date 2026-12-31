@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.061a (dezembro de 2026)
+
+Palavras que soavam parecidas demais agora estão longe uma da outra.
+
+- **Regra nova, sons gêmeos:** duas palavras do mesmo assunto não podem mais se diferenciar só por E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N ou L/R.
+- **85 palavras mudaram.** Algumas viraram compostas que dá para adivinhar (*mabovido* ônibus, *namenesu* custo, *kanekoni* programa). Outras ganharam uma forma curta nova (*tuza* manhã, *bari* gripe, *adru* criar).
+- **No dia a dia:** bom dia agora é *afimu tuza*, e alto é *aniru*.
+- **Corrigido:** os títulos dos textos de exemplo no tradutor ainda tinham palavras antigas.
+- **Tradutor:** "de férias", "o líder" e "meus parabéns" agora voltam certos.
+
 ## 0.060a (dezembro de 2026)
 
 Pessoas, trabalho, relações e festas estão em ordem.

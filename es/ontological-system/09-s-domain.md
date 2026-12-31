@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** | *soka* espejo | *soke* dibujante |  | *soko* dibujar | *soku* película |
 | **U** |  |  |  | *suko* pantalla | *suku* fotógrafo |
 
-**Palabras más largas:** *sakubu* extra de cine, figurante, *sekivu* garabatear, garabato, *sikekoni* código QR, *sikesi* portarretratos, *sokubi* cineasta, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
+**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikuho* señal, símbolo, *sekivu* garabatear, garabato, *sikekoni* código QR, *sikesi* portarretratos, *sokubi* cineasta, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
 
 ## S-B: Física
 
@@ -177,6 +177,8 @@ Forma y lugar.
 | **E** | *seda* muralla | *sede* represa, dique | *sedi* barrera | *sedo* cerca, valla |  |
 | **I** | *sida* grava |  | *sidi* asfalto |  | *sidu* cal |
 | **O** |  |  | *sodi* punta |  |  |
+
+**Palabras más largas:** *sodivavo* tenedor.
 
 ## S-L: Composición
 

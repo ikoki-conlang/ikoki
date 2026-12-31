@@ -375,7 +375,7 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 |---|---|---|
 | *ote* | día |  |
 | *eto* | noche |  |
-| *tone* | mañana (parte del día) |  |
+| *tuza* | mañana (parte del día) |  |
 | *tona* | hora |  |
 | *tano* | semana |  |
 | *tune* | mes |  |

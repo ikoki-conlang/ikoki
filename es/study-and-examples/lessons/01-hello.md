@@ -25,7 +25,7 @@
 | *iki* | cómo, como |
 | *la* | y, también |
 | *afimu* | bueno, bien |
-| *tone* | mañana (parte del día) |
+| *tuza* | mañana (parte del día) |
 | *eto* | noche |
 
 ## Cómo funciona
@@ -43,7 +43,7 @@
 | ikoki | Español |
 |---|---|
 | Ahi! | ¡Hola! |
-| Afimu tone! | ¡Buenos días! |
+| Afimu tuza! | ¡Buenos días! |
 | Afimu eto! | ¡Buenas noches! |
 | Ba gi Lara. | Soy Lara. |
 | Bam kohi gi Lara. | Mi nombre es Lara. |
@@ -75,7 +75,7 @@ Dilo en ikoki, después abre las respuestas.
 
 <details><summary>Respuestas</summary>
 
-- Afimu tone!
+- Afimu tuza!
 - Bam kohi gi …
 - Gi iki?
 - Igli. Iha!

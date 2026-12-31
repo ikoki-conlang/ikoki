@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -61,10 +61,9 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zaga* ロゴス（理性） | *zage* 摂理 | *zagi* コスモス（宇宙の秩序） |  | *zagu* 原初の混沌 |
-| **E** | *zega* 共鳴 |  | *zegi* 振動 |  | *zegu* 静止 |
+| **E** | *zega* 共鳴 |  | *zegi* 振動、周波数 |  | *zegu* 静止 |
 | **I** | *ziga* 正の極（プラス） |  | *zigi* 極性 |  | *zigu* 負の極（マイナス） |
-| **O** | *zoga* 満ちること |  |  |  | *zogu* 引くこと |
-| **U** | *zuga* 大宇宙（マクロコスモス） |  | *zugi* 対応 |  | *zugu* 小宇宙（ミクロコスモス） |
+| **U** | *zuga* 大宇宙（マクロコスモス） |  | *zugi* 対応、照応 |  | *zugu* 小宇宙（ミクロコスモス） |
 
 **もっと長い単語：** *zegivi* 振動する。
 
@@ -119,7 +118,6 @@ _バージョン0.060a_
 | 単語 | 意味 | 逆から | 意味 |
 |---|---|---|---|
 | *amizu* | いとしい | *uzima* | 嫌われた |
-| *anizu* | 背の高い | *uzina* | 背の低い |
 | *asizu* | 重い | *uzisa* | 軽い |
 | *axizu* | 透明な | *uzixa* | 不透明な |
 | *arizu* | 見える | *uzira* | 見えない |

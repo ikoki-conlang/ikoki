@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · [Español](../../es/docs/06-grammar-system.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 このページで、文法の全体を一度に読めます。すべての単語の家族までふくむ完全な規則は、[規則](../KISOKU.md)にあります。
 
@@ -111,7 +111,7 @@ _バージョン0.060a_
 
 | Ikoki | ikoki（この言語の名前）、読み書きする |
 |---|---|
-| Afimu tone! | おはようございます！ |
+| Afimu tuza! | おはようございます！ |
 | Bem kohi gi ke? | あなたの名前は何ですか？ |
 | Bam kohi gi Lara. | 私の名前はララです。 |
 | Ba gla be. | あなたを愛しています。 |

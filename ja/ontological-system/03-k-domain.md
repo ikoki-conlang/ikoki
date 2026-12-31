@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -109,11 +109,11 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* 悟り |  | *kami* 理解 | *kamo* 理解する |  |
-| **E** | *kema* 直感 | *keme* 論理 | *kemi* 知覚 | *kemo* 気づく | *kemu* 注意 |
-| **I** |  | *kime* 考え | *kimi* 理性 | *kimo* 考える | *kimu* 思考 |
+| **A** | *kama* 悟り |  | *kami* 理解 | *kamo* 理解する、わかる |  |
+| **E** | *kema* 直感 | *keme* 論理 | *kemi* 知覚 | *kemo* 気づく | *kemu* 注意、注目 |
+| **I** |  | *kime* 考え、アイデア |  | *kimo* 考える | *kimu* 思考 |
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
-| **U** |  | *kume* 幻想 | *kumi* 無意識 |  |  |
+| **U** |  | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
 **もっと長い単語：** *kemuvi* 観察する、*kimuvi* じっくり考える、*komivi* 想像する。
 
@@ -170,7 +170,7 @@ _バージョン0.060a_
 | **O** | *kosa* 翻訳 | *kose* 説明 | *kosi* 意味 | *koso* 要約 | *kosu* ヒント、コツ |
 | **U** | *kusa* カタログ、目録 | *kuse* 契約書 | *kusi* 記録、登録 | *kuso* カード（記録用） | *kusu* ラベル |
 
-**もっと長い単語：** *kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusevulo* 結婚指輪、*kusivi* 登録する。
+**もっと長い単語：** *kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kisosu* 伝言、メッセージ、*kisovi* 送る、*kisovuso* 封筒、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusevulo* 結婚指輪、*kusivi* 登録する。
 
 ## K-F：ブランドと名前
 
@@ -193,10 +193,10 @@ _バージョン0.060a_
 | **A** | *kaha* 小説 | *kahe* 本 | *kahi* 詩 | *kaho* 章 | *kahu* 詩の一行 |
 | **E** | *keha* 情報 | *kehe* 新聞 |  | *keho* 雑誌 | *kehu* 文字 |
 | **I** | *kiha* 黒板 | *kihe* 言語、ことば | *kihi* チョーク | *kiho* 鉛筆 | *kihu* 鉛筆削り |
-| **O** | *koha* ニュース | *kohe* 文、フレーズ | *kohi* 名前 | *koho* 伝言、メッセージ |  |
-| **U** | *kuha* アルファベット | *kuhe* 題名、タイトル | *kuhi* 記号 | *kuho* 単語 |  |
+| **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
+| **U** | *kuha* アルファベット | *kuhe* 題名、タイトル |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohesa* 段落、*kohikopi* 身分証明書、*kohivi* 名づける、*kohosi* 封筒、*kohovi* 送る、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 
@@ -204,13 +204,13 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kana* 人工知能 | *kane* コンピューター、デスクトップ | *kani* プログラム、アプリ |  | *kanu* コンピューターウイルス |
+| **A** | *kana* 人工知能 | *kane* コンピューター、デスクトップ |  |  | *kanu* コンピューターウイルス |
 | **E** | *kena* ネットワーク | *kene* ウェブサイト | *keni* ファイル | *keno* フォルダー | *kenu* パスワード |
 | **I** | *kina* サーバー | *kine* キーボード | *kini* データ | *kino* マウス（パソコンの） | *kinu* キー、ボタン |
 | **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット | *konu* スマートウォッチ |
 | **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
 
-**もっと長い単語：** *kanekihe* プログラミング言語、*kanepetu* 電子ごみ、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ、*kunokeyi* ロボット工学。
+**もっと長い単語：** *kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanepetu* 電子ごみ、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ、*kunokeyi* ロボット工学。
 
 ## K-D：勉強
 

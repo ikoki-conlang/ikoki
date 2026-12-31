@@ -27,7 +27,7 @@
 |---|---|
 | Ahi! Nu viko iri. | こんにちは！停電しています。 |
 | Sa ko? | いつからですか？ |
-| Sa une tona. Tade to ilko dire, zes veko. | 三時間前からです。嵐で木が電線の上に倒れました。 |
+| Sa une tona. Tade to ulko dire, zes veko. | 三時間前からです。嵐で木が電線の上に倒れました。 |
 | Uku viko te eyi, tizi? | 今日、電気は戻りますか？ |
 | Hi. Hu ake uku bo eti evu. | たぶん。もう作業しているかどうかはわかりません。 |
 | Vike pa bam kalo gi oro ve usila. | 電話の電池がほとんどありません。 |
@@ -38,14 +38,14 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Afimu tone. Be abra ke? | おはようございます。どうしましたか？ |
+| Afimu tuza. Be abra ke? | おはようございます。どうしましたか？ |
 | Bam bosa eribovi, la ba kre boru. | 頭が痛くて、熱があります。 |
 | Sa ko? | いつからですか？ |
 | Sa uni ote. Pi eto, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 |
 | Uku buhi hu ine pilo? | 水は十分に飲んでいますか？ |
 | Hu. Ba kla ika. | いいえ。いつも忘れます。 |
 | Ukri da bure, une tihi pi na ote, su tanosodi. | この薬を、一日三回、週の終わりまで飲んでください。 |
-| Uku da gi boro? | インフルエンザですか？ |
+| Uku da gi bari? | インフルエンザですか？ |
 | He. Uve, la eyi li boru hu izo. | そう思います。休んで、熱が下がらなければまた来てください。 |
 
 ## 切符を買う
@@ -55,10 +55,10 @@
 | Mi vedi, pu dobi ape duhe. | 海の近くの街への切符をください。 |
 | Pu eke ote? | 何日のですか？ |
 | Ote duni, tune uno. | 一月二十日です。 |
-| Vedo, lu veda? | バスですか、飛行機ですか？ |
+| Mabovido, lu veda? | バスですか、飛行機ですか？ |
 | Eke gi fe aminu? | どちらが安いですか？ |
-| Vedo. Lo veda gi fe abivu. | バスです。でも飛行機のほうが速いです。 |
-| Le, vedo. Ba gle bavi dave. | では、バスで。道を見るのが好きなんです。 |
+| Mabovido. Lo veda gi fe abivu. | バスです。でも飛行機のほうが速いです。 |
+| Le, mabovido. Ba gle bosivi dave. | では、バスで。道を見るのが好きなんです。 |
 | Uku ba ma uda uni vola? | スーツケースを二つ持っていけますか？ |
 | Ha, li bo hu gi asizu. Afimu vade! | はい、重くなければ。よい旅を！ |
 
@@ -72,7 +72,7 @@
 | Ku? | どうしてですか？ |
 | Alu boti aimu oxiko, pi na soku. Pi ita, bi umia bi. | 女の人が映画の間ずっと問題を避けているからです。最後に、彼女は向き合います。 |
 | Da gi ahiru. Ba to hu kemo da. | 本当ですね。それには気づきませんでした。 |
-| Elu be bavi bi, elu bi gi afimu. | 見れば見るほど、良くなります。 |
+| Elu be bosivi bi, elu bi gi afimu. | 見れば見るほど、良くなります。 |
 | Le, abe te egi bri bi, ha? | では、もう一度見ましょうね？ |
 
 ## 言語を学ぶ
@@ -81,7 +81,7 @@
 |---|---|
 | Uku da kihe gi uvima? | この言語は難しいですか？ |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | いいえ。規則があります：Aがいちばん大きくて、Uがいちばん小さいです。 |
-| Tona, tene, tuni, tuno, tunu. | 時間、分、瞬間、一瞬、秒。 |
+| Tona, tonaru, tuni, tuno, tunu. | 時間、分、瞬間、一瞬、秒。 |
 | Afimu bre! La ufa pa kuho? | いい響きですね！では、単語の反対は？ |
 | Oki di pa ita su ati. Asu ga usa. | 終わりから始めへ読みます。asu（開ける）は usa（閉める）になります。 |
 | Te ike aprihi, pi na ote. | 毎日、一列ずつ覚えます。 |
@@ -104,7 +104,7 @@
 |---|---|
 | Uku to oki koha? | ニュースを読みましたか？ |
 | Hu. Ke to igi? | いいえ。何がありましたか？ |
-| Nim to hexevi duha, pi da tone. | 今朝、だれかが銀行を襲いました。 |
+| Nim to hexevi duha, pi da tuza. | 今朝、だれかが銀行を襲いました。 |
 | Uku vepi ake ka to avu da? | 警察はだれがしたか知っていますか？ |
 | Hixi iri, lo nu hira. | 容疑者はいますが、証拠がありません。 |
 | La bito vi to gi odo? | そこにいた人たちは？ |
@@ -117,7 +117,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Asuvavo gi ki? | 栓抜きはどこですか？ |
-| Di gi pi dazu, po vusiki. | 引き出しの中に、カトラリーといっしょにあります。 |
+| Di gi pi dazu, po presivavo. | 引き出しの中に、カトラリーといっしょにあります。 |
 | Te avu presasu po pranu. | 桃のパンケーキを作ります。 |
 | Vasusi pa da vaho hu asu. | このびんのふたが開きません。 |
 | Uku pronosi la profosi iri pi vaka? | 冷蔵庫にマスタードとマヨネーズはありますか？ |
@@ -172,7 +172,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Bavi, bosiri pri bavu prolo. | 見て、パンダが竹を食べています。 |
+| Bosivi, bosiri pri bavu prolo. | 見て、パンダが竹を食べています。 |
 | Pregeri gi fe abivu efe bopaproda. | ヒョウはサイより速いです。 |
 | Ireri ire odixo ote. | コアラは一日中寝ています。 |
 | Deruru bizi pi deru. | カワウソは川で泳ぎます。 |
@@ -206,7 +206,7 @@
 |---|---|
 | Vivesi gi ki? | ホッチキスはどこですか？ |
 | Di gi zes ikodoya pa be. | あなたの机の上にあります。 |
-| Emu kohosi la lafu. | 封筒とクリップが必要です。 |
+| Emu kisovuso la lafu. | 封筒とクリップが必要です。 |
 | Kre eribo pa bosa. | 頭痛がします。 |
 | Veyuvi desi ko be isa. | 出るときはドアに鍵をかけてください。 |
 
@@ -224,7 +224,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Oko nevi duno uni preniri? | みかん十二個でいくらですか？ |
+| Oko namenesu duno uni preniri? | みかん十二個でいくらですか？ |
 | Duno tra Heali. La pranora gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
 | Mi uno pranora, uni prulora la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
 | Uku kre propuru lu paluri? | パクチーかミントはありますか？ |
@@ -354,10 +354,10 @@
 | ikoki | 日本語 |
 |---|---|
 | Ada ine hasu. | ここにコンマが足りません。 |
-| La pi ita pa kohe? | 文の終わりは？ |
+| La pi ita pa kuhonuso? | 文の終わりは？ |
 | Hesu, alu di gi hike. | 疑問符です。質問だからです。 |
 | Da kuho kre une osivo kehu la uni oviso kehu. | この単語には母音が三つ、子音が二つあります。 |
-| Oki ve uno kohesa. | 最初の段落を読んでください。 |
+| Oki ve uno kuhonusosa. | 最初の段落を読んでください。 |
 
 ## コンピューターで
 
@@ -377,7 +377,7 @@
 | Kre bosabeha na tano. | 毎週、片頭痛がします。 |
 | Uku bure kre burebeha? | この薬には副作用がありますか？ |
 | Ha, di ilo etibo. | はい、眠くなります。 |
-| Bem beyapule gi anizu. | コレステロールが高いです。 |
+| Bem beyapule gi aniru. | コレステロールが高いです。 |
 | Bam bala kre bayobeha. | 祖母は関節炎です。 |
 | Bi emu boyibera. | おばあさんには理学療法が必要です。 |
 | Bam boli eti to kre buyeboru. | 息子はもう水ぼうそうにかかりました。 |

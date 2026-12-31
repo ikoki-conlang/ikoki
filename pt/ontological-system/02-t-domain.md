@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -131,12 +131,12 @@ Tempo e quantidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tana* eternidade | *tane* milênio | *tani* época, era | *tano* semana | *tanu* passado distante, antiguidade |
-| **E** | *tena* semestre | *tene* minuto | *teni* passado | *teno* quinzena |  |
+| **E** | *tena* semestre |  | *teni* passado | *teno* quinzena |  |
 | **I** | *tina* futuro distante, porvir | *tine* tempo |  | *tino* tarde, parte do dia |  |
-| **O** | *tona* hora | *tone* manhã | *toni* presente, o agora | *tono* século | *tonu* ano |
+| **O** | *tona* hora |  | *toni* presente, o agora | *tono* século | *tonu* ano |
 | **U** |  | *tune* mês | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palavras maiores:** *tanosodi* fim de semana, *tenikeyi* arqueologia, *tenira* dinossauro, *tinevade* viagem no tempo, *tonesu* orvalho, *tonugemi* Ano-Novo, *tunename* mensalidade.
+**Palavras maiores:** *tanosodi* fim de semana, *tenikeyi* arqueologia, *tenira* dinossauro, *tinevade* viagem no tempo, *tonaru* minuto, *tonugemi* Ano-Novo, *tunename* mensalidade.
 
 ## T-D: Clima e estações
 
@@ -159,11 +159,11 @@ Tempo e vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tala* tornado |  |  | *talo* redemoinho |  |
-| **E** | *tela* temporal |  |  | *telo* garoa, chuvisco | *telu* chuva |
+| **E** | *tela* temporal |  |  |  | *telu* chuva |
 | **I** |  |  | *tili* trovão | *tilo* vento |  |
 | **O** |  |  | *toli* relâmpago, raio |  |  |
 
-**Palavras maiores:** *teluvibe* capa de chuva, *tilova* pá eólica, *tiloviko* energia eólica.
+**Palavras maiores:** *teluru* garoa, chuvisco, *teluvibe* capa de chuva, *tilova* pá eólica, *tiloviko* energia eólica.
 
 ## T-X: Futuro
 
@@ -182,6 +182,9 @@ Tempo e altura.
 | **A** | *taza* prosperidade | *taze* bonança | *tazi* fortuna | *tazo* revés | *tazu* adversidade |
 | **E** |  |  | *tezi* permanência | *tezo* impermanência | *tezu* finitude |
 | **I** |  |  | *tizi* hoje |  |  |
+| **U** | *tuza* manhã |  |  |  |  |
+
+**Palavras maiores:** *tuzasu* orvalho.
 
 ## T-T: Relógios
 

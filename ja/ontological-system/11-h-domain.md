@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -118,8 +118,8 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *hari* 意見 |  |  |
-| **E** | *hera* 現実 | *here* 事実 | *heri* 秘密 | *hero* うわさ | *heru* 思い違い |
+| **A** |  |  | *hari* 意見 |  | *haru* 現実 |
+| **E** |  | *here* 事実 | *heri* 秘密 | *hero* うわさ | *heru* 思い違い |
 | **I** | *hira* 証拠（決定的な） | *hire* 根拠 | *hiri* 論拠、議論 | *hiro* 手がかり | *hiru* 当て推量 |
 | **O** | *hora* 訂正する、直す | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
 | **U** | *hura* 啓示、暴露 | *hure* 告白、白状 | *huri* 事例、件 | *huro* 変装、見せかけ | *huru* 詐欺、不正 |

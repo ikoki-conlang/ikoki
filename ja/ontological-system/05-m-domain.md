@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* 政党 | *mabe* 社会 | *mabi* 主権 | *mabo* 民、国民 | *mabu* 選挙 |
+| **A** | *maba* 政党 | *mabe* 社会 | *mabi* 主権 | *mabo* 民、国民 |  |
 | **E** | *meba* 国会、議会 | *mebe* 内閣 | *mebi* 政治 | *mebo* 評議会 | *mebu* 代表者 |
 | **I** | *miba* 帝国 | *mibe* 政府 | *mibi* 共和国 | *mibo* 市役所 |  |
 | **O** | *moba* 支配者、王 | *mobe* 同盟 | *mobi* 協会、組合 | *mobo* 労働組合 |  |
-| **U** |  |  | *mubi* 参加 | *mubo* 投票 | *mubu* 市民 |
+| **U** |  |  | *mubi* 参加 |  | *mubu* 市民 |
 
-**もっと長い単語：** *mabohamo* 陪審裁判、*mabokeyi* 社会学、*mabuvi* 選出する、*mebuvi* 代表する、*mibevi* 統治する、*mobagimebi* チェスをする人、棋士、*mubodu* 投票箱、*mubovi* 投票する。
+**もっと長い単語：** *mabohamo* 陪審裁判、*mabokeyi* 社会学、*mabovido* バス、*mebuvi* 代表する、*mibevi* 統治する、*mobagimebi* チェスをする人、棋士。
 
 ## M-M：考え方
 
@@ -127,7 +127,7 @@ _バージョン0.060a_
 | **I** |  |  | *misi* 感覚 | *miso* 不快 | *misu* 苦しむ |
 | **O** |  |  | *mosi* 緊張 | *moso* 不安 |  |
 
-**もっと長い単語：** *mesidovu* 恋愛関係、関係、*misovi* じゃまをする。
+**もっと長い単語：** *mesidovu* 恋愛関係、関係、*mesiseki* 絵文字、スタンプ、*misovi* じゃまをする。
 
 ## M-D：役職と領地
 
@@ -150,8 +150,9 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *mala* 民主主義 |  | *mali* 政治体制 |  | *malu* 独裁 |
-| **E** | *mela* 独立 | *mele* 自治 |  | *melo* 依存 | *melu* 植民地 |
-| **U** | *mula* 反乱 | *mule* ストライキ | *muli* 抗議 | *mulo* 嘆願書 |  |
+| **E** | *mela* 独立 | *mele* 自治、自律 |  | *melo* 依存 | *melu* 植民地 |
+| **I** |  |  | *mili* ストライキ |  |  |
+| **U** | *mula* 反乱 |  | *muli* 抗議 | *mulo* 嘆願書 |  |
 
 **もっと長い単語：** *malubi* 独裁者、*meluvi* 植民地にする、*mulibi* 活動家、*mulivi* 抗議する。
 

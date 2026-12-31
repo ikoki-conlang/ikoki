@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -83,7 +83,7 @@ Lugar y persona.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dabe* país | *dabi* territorio |  |  |
+| **A** | *daba* territorio | *dabe* país |  |  |  |
 | **E** | *deba* mundo | *debe* continente | *debi* estado | *debo* esquina |  |
 | **I** | *diba* capital (ciudad) |  |  | *dibo* villa, pueblo (lugar) | *dibu* barrio |
 | **O** | *doba* parque |  | *dobi* ciudad | *dobo* plaza |  |
@@ -146,13 +146,13 @@ Lugar y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dara* universo |  |  | *daro* luna | *daru* mala hierba |
+| **A** | *dara* universo |  | *dari* naturaleza | *daro* luna | *daru* mala hierba |
 | **E** | *dera* hierba |  | *deri* plantín, planta joven |  | *deru* río |
-| **I** |  | *dire* árbol | *diri* naturaleza | *diro* rama |  |
+| **I** |  | *dire* árbol |  | *diro* rama |  |
 | **O** | *dora* cielo |  | *dori* hoja (de planta) |  |  |
 | **U** |  | *dure* sol |  | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirihi* paisaje, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durori* trucha.
+**Palabras más largas:** *darihi* paisaje, *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durori* trucha.
 
 ## D-S: Partes de la casa
 
@@ -224,9 +224,9 @@ Lugar y lado.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daxa* estancia | *daxe* hacienda, granja | *daxi* propiedad rural | *daxo* chacra, finca pequeña | *daxu* campo de cultivo |
-| **I** | *dixa* pasto, pastizal | *dixe* corral | *dixi* establo, caballeriza | *dixo* chiquero | *dixu* gallinero |
+| **I** | *dixa* pasto, pastizal |  | *dixi* establo, caballeriza | *dixo* chiquero | *dixu* gallinero |
 | **O** | *doxa* silo | *doxe* granero |  |  |  |
-| **U** |  |  |  | *duxo* lago |  |
+| **U** |  |  | *duxi* corral | *duxo* lago |  |
 
 **Palabras más largas:** *daxabi* gaucho, *duxoboru* malaria.
 

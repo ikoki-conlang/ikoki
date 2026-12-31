@@ -40,7 +40,7 @@
 
 1. *akinu* é simples. Como se diz *muito simples*?
 2. *anisu* é grande. Como se diz *muito grande*?
-3. *anizu* é alto. Como se diz *muito alto*?
+3. *aniru* é alto. Como se diz *muito alto*?
 4. *amimu* é realista. Como se diz *muito realista*?
 5. *amivu* é fácil. Como se diz *muito fácil*?
 6. *akimu* é inteligente. Como se diz *um pouco inteligente*?
@@ -49,7 +49,7 @@
 
 1. *akenu*
 2. *anesu*
-3. *anezu*
+3. *aneru*
 4. *amemu*
 5. *amevu*
 6. *akomu*

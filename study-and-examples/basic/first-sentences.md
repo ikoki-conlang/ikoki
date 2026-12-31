@@ -10,7 +10,7 @@ Cover the English column and read. Every sentence uses common words.
 
 | Ikoki | English |
 |---|---|
-| Afimu tone! | Good morning! |
+| Afimu tuza! | Good morning! |
 | Afimu eto! | Good night! |
 | Ba ake. | I know. |
 | Hu ake. | I don't know. |
@@ -69,7 +69,7 @@ Cover the English column and read. Every sentence uses common words.
 | Bi gi urima. | She is sad. |
 | Bi gi uriba. | He is sick. |
 | Bi gi akiru. | She is beautiful. |
-| Bi gi anizu. | He is tall. |
+| Bi gi aniru. | He is tall. |
 | Bi gi akimu. | She is intelligent. |
 | Bo to adi. | They arrived. |
 | Bo ire. | They sleep. |
@@ -154,7 +154,7 @@ Cover the English column and read. Every sentence uses common words.
 | Uku mi priso? | Do you want coffee? |
 | Uku be gi afimu? | Are you well? |
 | Veyu gi ki? | Where is the key? |
-| Oko nevi da? | How much does this cost? |
+| Oko namenesu da? | How much does this cost? |
 | Mi bavu proyu. | I want to eat bread. |
 | Hu mi proxa. | I don't want soup. |
 | Ba gle gori. | I like music. |
@@ -168,7 +168,7 @@ Cover the English column and read. Every sentence uses common words.
 | Boto buhi promo. | The boy drinks juice. |
 | Bi buhi utida pruse. | She drinks cold milk. |
 | To ikri kahe. | I bought a book. |
-| To udi vedo. | I missed the bus. |
+| To udi mabovido. | I missed the bus. |
 | Bi to asu dato. | She opened the window. |
 | To eri ito. | I woke up early. |
 | Abo eda pu diso. | We are going home. |
@@ -208,7 +208,7 @@ Cover the English column and read. Every sentence uses common words.
 | To aise vibe. | I washed the clothes. |
 | To usa dato. | I closed the window. |
 | To bri sofi prado. | I saw a blue bird. |
-| Ba buhi priso pi tone. | I drink coffee in the morning. |
+| Ba buhi priso pi tuza. | I drink coffee in the morning. |
 | Ba evu pi eto. | I work at night. |
 | Ba oki atu ire. | I read before sleeping. |
 | Kre erimo pa be. | I miss you. |
@@ -242,7 +242,7 @@ Cover the English column and read. Every sentence uses common words.
 | Priso gi adetu. | The coffee is very hot. |
 | Proyu gi zes doya. | The bread is on the table. |
 | Beri to adi ito. | The doctor arrived early. |
-| Vedo to iga ada. | The bus stopped here. |
+| Mabovido to iga ada. | The bus stopped here. |
 | Kahe gi ageku. | The book is very interesting. |
 | Dumo gi usiba. | The room is dark. |
 | Dora gi sofi. | The sky is blue. |
@@ -254,7 +254,7 @@ Cover the English column and read. Every sentence uses common words.
 | Duse gi ademu. | The bed is very comfortable. |
 | Bam bale gi uriba. | My mother is sick. |
 | Bam belu evu gre. | My father works a lot. |
-| Bam bulo gi anizu. | My brother is tall. |
+| Bam bulo gi aniru. | My brother is tall. |
 | Bam buba gle gori. | My daughter likes music. |
 | Bam balo kezivi kezi. | My grandfather tells stories. |
 | Bam vido gi utifa. | My car is old. |
@@ -275,13 +275,13 @@ Cover the English column and read. Every sentence uses common words.
 | Vofi pri ogi. | The passenger is waiting. |
 | Vofi to ika vola. | The passenger forgot the suitcase. |
 | Vido gi pe pelu. | The car is out of gas. |
-| Kuhi gi safi. | The traffic light is red. |
+| Sekikuho gi safi. | The traffic light is red. |
 | Ope xe pi debo. | Turn right at the corner. |
 | Ado devi gi oviso. | The next street is closed. |
 | Vuda gi epa ada. | The airport is far from here. |
 | Ba ode pi eto. | I drive at night. |
 | Ba gle ode. | I like driving. |
-| Nema gi anezu. | The price is very high. |
+| Nema gi aneru. | The price is very high. |
 | Name to ita. | The money ran out. |
 | Bi to tavo oxiko. | She solved the problem. |
 | Bi to toso gre. | He took a long time. |
@@ -384,9 +384,9 @@ Cover the English column and read. Every sentence uses common words.
 | Bi to ikri afitu vibe pu gemi. | She bought new clothes for the party. |
 | Bi behi, ko gi amiru. | She sings when she is happy. |
 | Bi to hu ade, alu gi uriba. | She didn't come because she is sick. |
-| Bi gi fe anizu efe bulo. | She is taller than her brother. |
+| Bi gi fe aniru efe bulo. | She is taller than her brother. |
 | Bi to ihi vi te adi oti. | She said that she will arrive late. |
-| Bi evu pi tone la kesivi pi eto. | He works in the morning and studies at night. |
+| Bi evu pi tuza la kahevi pi eto. | He works in the morning and studies at night. |
 | Bi mi ike gorivi goge. | He wants to learn to play the piano. |
 | Bi to udi veyu pa diso. | He lost the house key. |
 | Bi to kalovi ba uzita pi eto. | He called me last night. |
@@ -438,7 +438,7 @@ Cover the English column and read. Every sentence uses common words.
 | Xiva gi umifa, alu telu to izu. | The traffic is bad because it rained. |
 | To iga vido ape dopu. | I stopped the car near the market. |
 | Ope xo uta dovu. | Turn left after the bridge. |
-| Ba evu pi tone, pi tino la pi eto. | I work in the morning, in the afternoon and at night. |
+| Ba evu pi tuza, pi tino la pi eto. | I work in the morning, in the afternoon and at night. |
 | Li be kre uno oxiko, ba ma evi. | If you have a problem, I can help. |
 | Li gi utida, usa dato. | If it is cold, close the window. |
 | Alimu gi anisu efe umila. | Courage is greater than fear. |
@@ -447,9 +447,9 @@ Cover the English column and read. Every sentence uses common words.
 | Bi kre ne name, lo hu iri amiru. | He has a lot of money, but he is not happy. |
 | Kre ahizu vi bi te adi. | I am certain that she will arrive. |
 | Abo to tavo oxiko pe lumo. | We solved the problem without help. |
-| Bi kesivi gori, la bi gorivi goge afemu. | She studies music and plays the piano very well. |
+| Bi kahevi gori, la bi gorivi goge afemu. | She studies music and plays the piano very well. |
 | Bam boli mi gimo gimehi po ba. | My son wants to play chess with me. |
-| Fa anizu boto pa dako gi bam bulo. | The tallest boy in the school is my brother. |
+| Fa aniru boto pa dako gi bam bulo. | The tallest boy in the school is my brother. |
 | Da diso gi fe utifa efe devi. | This house is older than the street. |
 | To ika ki ba to aisu veyu. | I forgot where I put the key. |
 | Bi hu ake vi ba gi ada. | He doesn't know that I am here. |

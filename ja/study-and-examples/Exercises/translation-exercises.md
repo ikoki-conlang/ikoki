@@ -12,7 +12,7 @@
 2. *To uda vofi su diye.*
 3. *Dime gi ki?*
 4. *Gemi to ita.*
-5. *Vedo to iga ada.*
+5. *Mabovido to iga ada.*
 6. *Atizu ba evu.*
 7. *Abo emu lumo.*
 8. *Ba ire, ko gi uriga.*

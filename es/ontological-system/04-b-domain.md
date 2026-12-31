@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Persona y persona.
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* hija |  |  |  |  |
 
-**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibenesu* estrés, *bibetoli* trauma.
+**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibenesu* estrés, *bibetoli* trauma, *bibezare* razón.
 
 
 ## B-M: Valores
@@ -95,10 +95,10 @@ Persona y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bama* humanidad |  | *bami* ética | *bamo* ley | *bamu* conciencia |
+| **A** | *bama* humanidad |  | *bami* ética | *bamo* ley |  |
 | **E** |  |  |  | *bemo* moral |  |
 | **I** | *bima* mérito | *bime* derecho | *bimi* valor | *bimo* deber (lo que se debe) | *bimu* igualdad |
-| **U** |  | *bume* pierna | *bumi* carácter moral |  | *bumu* dignidad |
+| **U** | *buma* conciencia | *bume* pierna | *bumi* carácter moral |  | *bumu* dignidad |
 
 **Palabras más largas:** *bamobi* abogado, *bamobivi* ejercer la abogacía, *bimivi* valer, *bumeplizo* arrodillarse, *bumeri* garza, *bumevi* agacharse, ponerse en cuclillas.
 
@@ -122,7 +122,7 @@ Persona y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bava* soplar | *bave* escuchar | *bavi* mirar, ver |  | *bavu* comer |
+| **A** | *bava* soplar | *bave* escuchar |  |  | *bavu* comer |
 | **E** | *beva* volar | *beve* saludar con la mano | *bevi* sostener, sujetar | *bevo* señalar, apuntar |  |
 | **I** | *biva* temblar | *bive* sentarse | *bivi* moverse | *bivo* acostarse | *bivu* respirar |
 | **O** | *bova* correr | *bove* saltar | *bovi* caminar | *bovo* caminar despacio |  |
@@ -136,10 +136,10 @@ Persona y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bara* inmortalidad |  |  |  | *baru* desmayo |
+| **A** | *bara* inmortalidad |  | *bari* gripe, resfriado |  | *baru* desmayo |
 | **E** | *bera* cura | *bere* tratamiento | *beri* médico | *bero* juventud |  |
 | **I** | *bira* nacimiento |  | *biri* infancia | *biro* vida | *biru* vejez |
-| **O** |  | *bore* infección |  | *boro* gripe, resfriado | *boru* fiebre |
+| **O** |  | *bore* infección |  |  | *boru* fiebre |
 | **U** | *bura* herida | *bure* remedio, medicina | *buri* síntoma |  | *buru* cirugía |
 
 **Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *berikopi* certificado médico, *berivimo* atención médica, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birokopi* partida de nacimiento, acta de nacimiento, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
@@ -151,12 +151,12 @@ Persona y forma.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *basa* cadera | *base* boca | *basi* rodilla |  |  |
-| **E** |  | *bese* pecho |  | *beso* codo | *besu* cuerpo |
-| **I** |  | *bise* pie, pata |  |  | *bisu* cintura |
+| **E** |  |  |  | *beso* codo | *besu* cuerpo |
+| **I** | *bisa* pecho | *bise* pie, pata |  |  | *bisu* cintura |
 | **O** | *bosa* cabeza |  | *bosi* ojo |  |  |
 | **U** |  |  |  | *buso* mano |  |
 
-**Palabras más largas:** *basadi* ingle, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivu* espiar, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
+**Palabras más largas:** *basadi* ingle, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
 
 ## B-F: Rostro y espalda
 
@@ -169,7 +169,7 @@ Persona y comparación.
 | **I** | *bifa* nuca | *bife* barriga |  |  | *bifu* nalga, trasero |
 | **O** |  | *bofe* ceja |  |  | *bofu* hombro |
 
-**Palabras más largas:** *bafosodi* zona lumbar, *befidi* fachada, *befihi* encanto (de una persona), *befisi* retrato, *befiso* espinilla, grano, acné, *befisu* arruga, *befivosu* afeitadora eléctrica, afeitadora, *bifedi* ombligo, *bifehoma* estreñimiento, *bifevaso* cesárea, *bifevi* hacer abdominales, abdominal.
+**Palabras más largas:** *bafosodi* zona lumbar, *befidi* fachada, *befihi* encanto (de una persona), *befisi* retrato, *befiso* espinilla, grano, acné, *befisu* arruga, *befivosu* afeitadora eléctrica, afeitadora, *bifedi* ombligo, *bifehoma* estreñimiento, *bifevaso* cesárea, *bifevi* hacer abdominales, abdominal, *bifevibe* camisa.
 
 ## B-H: Lo que hacen la boca y las manos
 
@@ -238,7 +238,7 @@ Persona y lado.
 | **O** |  |  |  | *boxo* cabello crespo | *boxu* dedo |
 | **U** | *buxa* moño |  |  |  | *buxu* calva, calvo |
 
-**Palabras más largas:** *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar, *bexibi* peluquero, peluquera, *bexidu* mechón de cabello, mechón, *bexipano* caspa, *bexipludi* depilar, depilación, *bexise* champú, *bexiseki* peinado, *bexisi* broche para el cabello, *bexiso* acondicionador, *bexisu* tinte para el cabello, *bexivavo* pinzas, *boxuplebri* puntear (las cuerdas), *boxuplirba* arañar, *boxupriko* esmalte de uñas, *boxuprikobi* manicurista, *boxuse* pulgar, *boxuso* dedo anular, *boxusu* dedo meñique, meñique, *boxuvaso* cortaúñas, *boxuvi* rascar.
+**Palabras más largas:** *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar, *bexibi* peluquero, peluquera, *bexidu* mechón de cabello, mechón, *bexipano* caspa, *bexipludi* depilar, depilación, *bexise* champú, *bexiseki* peinado, *bexisi* broche para el cabello, *bexiso* acondicionador, *bexisu* tinte para el cabello, *bexivavo* pinzas, *boxuplebru* puntear (las cuerdas), *boxuplirba* arañar, *boxupriko* esmalte de uñas, *boxuprikobi* manicurista, *boxuse* pulgar, *boxuso* dedo anular, *boxusu* dedo meñique, meñique, *boxuvaso* cortaúñas, *boxuvi* rascar.
 
 ## B-Y: Capas y fluidos del cuerpo
 
@@ -305,3 +305,4 @@ Persona y materia.
 | *abidu* | joven | *udiba* | mayor de edad avanzada, anciano (cualidad) |
 | *obimo* | legal | *omibo* | ilegal |
 | *obixo* | diestro | *oxibo* | zurdo |
+| *obiro* | vivo | *oribo* | muerto |

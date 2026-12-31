@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -170,8 +170,7 @@ Ritmo y comparación.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gafa* campeón |  |  |  |  |
-| **E** |  |  | *gefi* ritmo |  |  |
+| **A** | *gafa* campeón |  | *gafi* ritmo |  |  |
 | **I** | *gifa* escala cromática | *gife* escala diatónica | *gifi* escala musical | *gifo* escala pentatónica | *gifu* arpegio |
 | **O** | *gofa* consonancia |  | *gofi* armonía de los sonidos |  | *gofu* disonancia |
 | **U** | *gufa* melodía ascendente |  | *gufi* melodía |  | *gufu* melodía descendente |

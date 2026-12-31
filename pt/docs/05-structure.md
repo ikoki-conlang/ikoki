@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 ## Visão geral
 
@@ -20,8 +20,8 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 121 |
 | Contrário sem grau | oCiCo | aberto e fechado | 66 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 52 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3.329 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.539 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3.308 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.560 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 402 |
 
 ## Como se monta um tijolo
@@ -59,7 +59,7 @@ Dez palavras saem de um par de consoantes:
 
 Um truque para lembrar os lados: do lado positivo as consoantes seguem o alfabeto (*amiru*, M antes de R), e do outro lado elas vão contra (*urima*).
 
-Os pares sem grau usam só o I: *orivo* vivo, *oviro* morto.
+Os pares sem grau usam só o I: *obiro* vivo, *oribo* morto.
 
 ## As outras molduras de cinco letras
 

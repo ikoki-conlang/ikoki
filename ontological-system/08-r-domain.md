@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -26,7 +26,6 @@ No word starts with R, so these words take a silent helper P: *proyu* is R-S. Se
 | *aire* | to endure | *eria* | to collapse |
 | *airi* | to recover | *iria* | to get worse |
 | *airo* | to take a risk | *oria* | to take precautions |
-| *airu* | to generate | *uria* | to eliminate |
 
 ## R-P: Countryside
 
@@ -152,7 +151,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* wine | *proso* sauce | *prosu* broth |
 | **U** |  | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -234,7 +233,7 @@ Life and side.
 | **O** | *proxa* soup | *proxe* anti-inflammatory |  | *proxo* painkiller |  |
 | **U** | *pruxa* MRI |  | *pruxi* imaging exam |  | *pruxu* ultrasound |
 
-**Longer words:** *praxavi* to transplant, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow.
+**Longer words:** *praxavi* to transplant, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow, *proxavesa* ladle.
 
 ## R-Y: Cooking
 
@@ -242,13 +241,13 @@ Life and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praya* to fry | *praye* to bake, to roast | *prayi* to cook | *prayo* to steam | *prayu* to warm slightly |
-| **E** | *preya* to crush | *preye* to grate | *preyi* to chop | *preyo* to slice | *preyu* to peel |
+| **A** | *praya* to fry |  | *prayi* to cook | *prayo* to steam | *prayu* to warm slightly |
+| **E** | *preya* to crush | *preye* to grate |  | *preyo* to slice | *preyu* to peel |
 | **I** | *priya* to beat the batter |  | *priyi* to stir | *priyo* to season | *priyu* to sprinkle |
 | **O** | *proya* overcooked | *proye* well done (cooked) |  | *proyo* rare (undercooked) | *proyu* bread |
-| **U** | *pruya* rotten |  |  |  | *pruyu* creamy |
+| **U** | *pruya* rotten |  | *pruyi* to bake, to roast |  | *pruyu* creamy |
 
-**Longer words:** *prayavu* to sauté, *prayesi* baking pan, *preyesi* grater, *priyasi* mixer, *proyusi* toaster.
+**Longer words:** *prayavu* to sauté, *preyesi* grater, *priyasi* mixer, *proyusi* toaster, *pruyisi* baking pan.
 
 ## R-Z: Being
 
@@ -279,7 +278,7 @@ Life and height.
 | *arizu* | visible | *uzira* | invisible |
 | *ariyu* | cooked | *uyira* | raw |
 | *ahiru* | true | *uriha* | false |
-| *orivo* | alive | *oviro* | dead |
+| *obiro* | alive | *oribo* | dead |
 | *oliro* | fertile | *orilo* | sterile |
 | *ohiro* | revealed | *oriho* | secret |
 | *orito* | egg-laying | *otiro* | live-bearing |
@@ -288,3 +287,4 @@ Life and height.
 | *aliru* | sociable | *urila* | solitary |
 | *arivu* | awake | *uvira* | sleepy |
 | *ariru* | hopeful | *urira* | hopeless |
+| *aniru* | tall | *urina* | short (in height) |

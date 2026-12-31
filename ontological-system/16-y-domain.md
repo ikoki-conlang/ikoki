@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -52,8 +52,9 @@ Depth and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* cell membrane | *yare* cytoplasm | *yari* organelle | *yaro* cell nucleus | *yaru* DNA |
+| **A** | *yara* cell membrane | *yare* cytoplasm | *yari* organelle |  | *yaru* DNA |
 | **E** | *yera* genome | *yere* chromosome |  |  |  |
+| **I** |  |  | *yiri* cell nucleus |  |  |
 | **O** | *yora* body system |  | *yori* body tissue |  | *yoru* neuron |
 | **U** | *yura* adrenaline | *yure* dopamine | *yuri* hormone | *yuro* serotonin | *yuru* melatonin |
 
@@ -127,3 +128,4 @@ Depth and links.
 | *asiyu* | sharp (image) | *uyisa* | blurry |
 | *ayiyu* | sensitive | *uyiya* | insensitive |
 | *akiyu* | learned | *uyika* | ignorant |
+| *aiyo* | to generate | *oyia* | to eliminate |

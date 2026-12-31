@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -42,7 +42,7 @@ Fazer e matéria.
 |---|---|---|---|---|---|
 | **A** | *vapa* general |  | *vapi* enfermeiro, enfermeira |  | *vapu* guarda, vigia |
 | **E** |  | *vepe* psicólogo | *vepi* policial, polícia | *vepo* farmacêutico |  |
-| **I** | *vipa* engenheiro |  | *vipi* funcionário |  | *vipu* secretário |
+| **I** | *vipa* engenheiro |  |  |  | *vipu* secretário |
 | **O** |  | *vope* pedreiro |  | *vopo* mecânico |  |
 | **U** | *vupa* fazendeiro | *vupe* soldado | *vupi* pastor, de ovelhas |  | *vupu* faxineiro |
 
@@ -84,8 +84,8 @@ Fazer e pessoa.
 |---|---|---|---|---|---|
 | **A** | *vaba* capacete | *vabe* coroa |  | *vabo* boné | *vabu* gola |
 | **E** | *veba* cachecol | *vebe* manga, de roupa |  | *vebo* cinto | *vebu* sapato |
-| **I** | *viba* casaco | *vibe* roupa, vestuário | *vibi* camisa | *vibo* avental | *vibu* colete |
-| **O** | *voba* vestido | *vobe* saia | *vobi* calça | *vobo* short | *vobu* roupa íntima |
+| **I** | *viba* casaco | *vibe* roupa, vestuário |  | *vibo* avental | *vibu* colete |
+| **O** | *voba* vestido |  | *vobi* calça | *vobo* short | *vobu* roupa íntima |
 | **U** | *vuba* bota | *vube* tênis, o calçado | *vubi* chinelo, sandália | *vubo* chapéu | *vubu* meia |
 
 **Palavras maiores:** *vabevi* coroar, *vebubi* sapateiro, *vebuvi* calçar, *vibedu* provador, *vibevuso* cesto de roupa.
@@ -102,7 +102,7 @@ Fazer e sentimento.
 | **O** | *voma* chefe | *vome* gestão |  | *vomo* turma | *vomu* grupo de aventura |
 | **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício |  | *vumu* aprendizado |
 
-**Palavras maiores:** *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimoplikebi* aprendiz, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
+**Palavras maiores:** *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimoplikebi* aprendiz, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
 
 ## V-G: Militar
 
@@ -156,9 +156,9 @@ Fazer e forma.
 | **E** | *vesa* copo | *vese* frigideira |  | *veso* chaleira | *vesu* bule |
 | **I** | *visa* caldeirão | *vise* panela | *visi* objeto, peça |  | *visu* pires |
 | **O** | *vosa* tigela |  | *vosi* prato | *voso* hashi, pauzinhos de comer | *vosu* máquina |
-| **U** |  | *vuse* colher | *vusi* garfo | *vuso* caixa | *vusu* palito de dente |
+| **U** |  |  |  | *vuso* caixa | *vusu* palito de dente |
 
-**Palavras maiores:** *vasesa* barril, *vasiki* louça, *vasiri* tulipa, *vasisa* caneca, *vasoberi* cirurgião, *vasosi* lâmina, *vasosu* canivete, *vasusi* tampa, *vesasa* jarra, *visesa* escorredor, *visesi* utensílio de cozinha, *visesu* panela de pressão, *vosisa* lava-louças, *vosise* travessa, *vosisi* prato fundo, *vosudi* casa de máquinas, *vusesa* concha, *vusiki* talher, *vusoki* recipiente, *vusosa* caixote.
+**Palavras maiores:** *vasesa* barril, *vasiki* louça, *vasiri* tulipa, *vasisa* caneca, *vasoberi* cirurgião, *vasopluvi* picar, *vasosi* lâmina, *vasosu* canivete, *vasusi* tampa, *vesasa* jarra, *viseru* colher, *visesa* escorredor, *visesi* utensílio de cozinha, *visesu* panela de pressão, *vosisa* lava-louças, *vosise* travessa, *vosisi* prato fundo, *vosudi* casa de máquinas, *vusoki* recipiente, *vusosa* caixote.
 
 ## V-F: Funções
 
@@ -207,7 +207,7 @@ Fazer e lugar.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vada* pistão | *vade* viagem | *vadi* veículo |  | *vadu* canoa |
-| **E** | *veda* avião | *vede* metrô | *vedi* bilhete de viagem, passagem | *vedo* ônibus | *vedu* bonde |
+| **E** | *veda* avião | *vede* metrô | *vedi* bilhete de viagem, passagem |  | *vedu* bonde |
 | **I** | *vida* caminhão |  | *vidi* embarcação | *vido* carro |  |
 | **O** | *voda* navio | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto | *vudo* estação, de trem | *vudu* parada, de ônibus |
@@ -280,7 +280,6 @@ Fazer e altura.
 | *ativu* | seguro | *uvita* | perigoso |
 | *amivu* | fácil | *uvima* | difícil |
 | *afivu* | favorável | *uvifa* | desfavorável |
-| *orivo* | vivo | *oviro* | morto |
 | *ohivo* | inocente | *oviho* | culpado |
 | *osivo* | aberto | *oviso* | fechado |
 | *okivo* | ligado | *oviko* | desligado |

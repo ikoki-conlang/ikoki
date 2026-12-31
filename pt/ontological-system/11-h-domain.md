@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -118,8 +118,8 @@ Fala e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *hari* opinião |  |  |
-| **E** | *hera* realidade | *here* fato | *heri* segredo | *hero* boato | *heru* engano |
+| **A** |  |  | *hari* opinião |  | *haru* realidade |
+| **E** |  | *here* fato | *heri* segredo | *hero* boato | *heru* engano |
 | **I** | *hira* prova, de um fato | *hire* evidência | *hiri* argumento | *hiro* indício, pista | *hiru* palpite |
 | **O** | *hora* corrigir | *hore* precisão | *hori* resultado | *horo* deslize |  |
 | **U** | *hura* revelação | *hure* confissão | *huri* caso | *huro* disfarce | *huru* fraude |

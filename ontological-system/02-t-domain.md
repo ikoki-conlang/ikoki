@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -131,12 +131,12 @@ Time and quantity.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tana* eternity | *tane* millennium | *tani* era, epoch | *tano* week | *tanu* distant past, antiquity |
-| **E** | *tena* semester | *tene* minute | *teni* past | *teno* fortnight |  |
+| **E** | *tena* semester |  | *teni* past | *teno* fortnight |  |
 | **I** | *tina* distant future | *tine* time |  | *tino* afternoon |  |
-| **O** | *tona* hour | *tone* morning | *toni* present (time) | *tono* century | *tonu* year |
+| **O** | *tona* hour |  | *toni* present (time) | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment | *tuno* instant | *tunu* second |
 
-**Longer words:** *tanosodi* weekend, *tenikeyi* archaeology, *tenira* dinosaur, *tinevade* time travel, *tonesu* dew, *tonugemi* New Year, *tunename* monthly fee, tuition.
+**Longer words:** *tanosodi* weekend, *tenikeyi* archaeology, *tenira* dinosaur, *tinevade* time travel, *tonaru* minute, *tonugemi* New Year, *tunename* monthly fee, tuition.
 
 ## T-D: Climate and seasons
 
@@ -159,11 +159,11 @@ Time and links.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tala* tornado |  |  | *talo* whirlwind |  |
-| **E** | *tela* storm with rain, thunderstorm |  |  | *telo* drizzle | *telu* rain |
+| **E** | *tela* storm with rain, thunderstorm |  |  |  | *telu* rain |
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *teluvibe* raincoat, *tilova* wind turbine blade, *tiloviko* wind power, wind energy.
+**Longer words:** *teluru* drizzle, *teluvibe* raincoat, *tilova* wind turbine blade, *tiloviko* wind power, wind energy.
 
 ## T-X: The future
 
@@ -179,9 +179,12 @@ Time and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taza* prosperity | *taze* calm | *tazi* fortune | *tazo* setback | *tazu* adversity |
+| **A** | *taza* prosperity | *taze* good times, calm | *tazi* fortune | *tazo* setback | *tazu* adversity |
 | **E** |  |  | *tezi* permanence | *tezo* impermanence | *tezu* finitude |
 | **I** |  |  | *tizi* today |  |  |
+| **U** | *tuza* morning |  |  |  |  |
+
+**Longer words:** *tuzasu* dew.
 
 ## T-T: Clocks
 

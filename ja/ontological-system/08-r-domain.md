@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -26,7 +26,6 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | *aire* | 耐える | *eria* | 壊れる |
 | *airi* | 取り戻す | *iria* | 悪化する |
 | *airo* | 危険を冒す | *oria* | 用心する |
-| *airu* | 生み出す | *uria* | 取り除く |
 
 ## R-P：田舎
 
@@ -152,7 +151,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prosa* 煮込み | *prose* サラダ | *prosi* ワイン | *proso* ソース | *prosu* だし、ブイヨン |
 | **U** |  | *pruse* 牛乳 | *prusi* 飲み物 |  | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidu* 食料庫、*presisu* 飼料、えさ、*presivi* 食べさせる、養う、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prosisi* 酢、*prosivesa* ワイングラス、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
+**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidu* 食料庫、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prosisi* 酢、*prosivesa* ワイングラス、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -234,7 +233,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proxa* スープ | *proxe* 抗炎症薬 |  | *proxo* 鎮痛剤 |  |
 | **U** | *pruxa* MRI検査 |  | *pruxi* 画像検査 |  | *pruxu* 超音波検査 |
 
-**もっと長い単語：** *praxavi* 移植する（臓器を）、*prexevi* 入院させる、*prixavi* 注射する、*prixeki* ネコ科の動物、*prixetu* 子猫、*prixevi* ニャーと鳴く。
+**もっと長い単語：** *praxavi* 移植する（臓器を）、*prexevi* 入院させる、*prixavi* 注射する、*prixeki* ネコ科の動物、*prixetu* 子猫、*prixevi* ニャーと鳴く、*proxavesa* お玉、ひしゃく。
 
 ## R-Y：料理する
 
@@ -242,13 +241,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praya* 揚げる、炒める | *praye* オーブンで焼く | *prayi* 料理する、煮る | *prayo* 蒸す | *prayu* 軽く温める |
-| **E** | *preya* 押しつぶす | *preye* すりおろす | *preyi* 刻む | *preyo* 薄切りにする | *preyu* 皮をむく |
+| **A** | *praya* 揚げる、炒める |  | *prayi* 料理する、煮る | *prayo* 蒸す | *prayu* 軽く温める |
+| **E** | *preya* 押しつぶす | *preye* すりおろす |  | *preyo* 薄切りにする | *preyu* 皮をむく |
 | **I** | *priya* 生地を泡立てる |  | *priyi* かき混ぜる | *priyo* 味つけする | *priyu* ふりかける |
 | **O** | *proya* 焼きすぎの、煮すぎの | *proye* よく火の通った |  | *proyo* 生焼けの | *proyu* パン |
-| **U** | *pruya* 腐った |  |  |  | *pruyu* クリーミーな |
+| **U** | *pruya* 腐った |  | *pruyi* オーブンで焼く |  | *pruyu* クリーミーな |
 
-**もっと長い単語：** *prayavu* さっと炒める、*prayesi* 焼き型、*preyesi* おろし金、*priyasi* ハンドミキサー、*proyusi* トースター。
+**もっと長い単語：** *prayavu* さっと炒める、*preyesi* おろし金、*priyasi* ハンドミキサー、*proyusi* トースター、*pruyisi* 焼き型、天板。
 
 ## R-Z：存在すること
 
@@ -279,7 +278,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | *arizu* | 見える | *uzira* | 見えない |
 | *ariyu* | 火の通った | *uyira* | 生の（火の通っていない） |
 | *ahiru* | 本当の | *uriha* | うその |
-| *orivo* | 生きている | *oviro* | 死んだ |
+| *obiro* | 生きている | *oribo* | 死んだ |
 | *oliro* | 肥えた | *orilo* | 不毛な |
 | *ohiro* | 明かされた | *oriho* | 秘密の |
 | *orito* | 卵生の | *otiro* | 胎生の |
@@ -288,3 +287,4 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | *aliru* | 社交的な | *urila* | 孤独な |
 | *arivu* | 目覚めた | *uvira* | うとうとした |
 | *ariru* | 希望に満ちた | *urira* | 絶望した |
+| *aniru* | 背の高い | *urina* | 背の低い |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ Sentimiento y persona.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* partido (político) | *mabe* sociedad | *mabi* soberanía | *mabo* pueblo | *mabu* elección |
+| **A** | *maba* partido (político) | *mabe* sociedad | *mabi* soberanía | *mabo* pueblo |  |
 | **E** | *meba* parlamento | *mebe* gabinete (de gobierno) | *mebi* política | *mebo* consejo (órgano) | *mebu* representante |
 | **I** | *miba* imperio | *mibe* gobierno | *mibi* república | *mibo* alcaldía, municipalidad |  |
 | **O** | *moba* gobernante, rey | *mobe* alianza, unión | *mobi* asociación | *mobo* sindicato |  |
-| **U** |  |  | *mubi* participación | *mubo* voto | *mubu* ciudadano |
+| **U** |  |  | *mubi* participación |  | *mubu* ciudadano |
 
-**Palabras más largas:** *mabohamo* jurado popular, *mabokeyi* sociología, *mabuvi* elegir (por voto), *mebuvi* representar, *mibevi* gobernar, *mobagimebi* ajedrecista, jugador de ajedrez, *mubodu* urna, *mubovi* votar.
+**Palabras más largas:** *mabohamo* jurado popular, *mabokeyi* sociología, *mabovido* autobús, bus, *mebuvi* representar, *mibevi* gobernar, *mobagimebi* ajedrecista, jugador de ajedrez.
 
 ## M-M: Mentalidad
 
@@ -127,7 +127,7 @@ Sentimiento y forma.
 | **I** |  |  | *misi* sensación | *miso* molestia | *misu* sufrir |
 | **O** |  |  | *mosi* tensión | *moso* ansiedad |  |
 
-**Palabras más largas:** *mesidovu* relación de pareja, *misovi* molestar.
+**Palabras más largas:** *mesidovu* relación de pareja, *mesiseki* emoji, emote, *misovi* molestar.
 
 ## M-D: Cargos y territorios
 
@@ -151,7 +151,8 @@ Sentimiento y vínculos.
 |---|---|---|---|---|---|
 | **A** | *mala* democracia |  | *mali* régimen político |  | *malu* dictadura |
 | **E** | *mela* independencia | *mele* autonomía |  | *melo* dependencia | *melu* colonia |
-| **U** | *mula* rebelión | *mule* huelga | *muli* protesta | *mulo* petición |  |
+| **I** |  |  | *mili* huelga |  |  |
+| **U** | *mula* rebelión |  | *muli* protesta | *mulo* petición |  |
 
 **Palabras más largas:** *malubi* dictador, *meluvi* colonizar, *mulibi* activista, *mulivi* protestar.
 

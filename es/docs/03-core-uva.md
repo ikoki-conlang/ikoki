@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 ## Definición
 
@@ -18,7 +18,7 @@ El mismo orden vale para cualquier cantidad. A queda del lado de lo más grande,
 
 | Mide | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duración | *tona* hora | *tene* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
+| duración | *tona* hora | *tonaru* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
 | frecuencia | *kla* siempre | *kle* con frecuencia | *kli* a veces | *klo* raramente | *klu* nunca, jamás |
 | cantidad | *na* todos | *ne* mucho | *ni* algún, algunos | *no* poco | *nu* ninguno |
 | certeza | *ha* sí | *he* creo que sí | *hi* quizás | *ho* creo que no | *hu* no |

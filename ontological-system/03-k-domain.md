@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -110,8 +110,8 @@ Knowledge and feeling.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kama* enlightenment |  | *kami* comprehension | *kamo* to understand |  |
-| **E** | *kema* intuition | *keme* logic | *kemi* perception | *kemo* to notice | *kemu* attention |
-| **I** |  | *kime* idea | *kimi* reason | *kimo* to think | *kimu* thought |
+| **E** | *kema* intuition | *keme* logic | *kemi* perception | *kemo* to notice, to perceive | *kemu* attention |
+| **I** |  | *kime* idea |  | *kimo* to think | *kimu* thought |
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
 | **U** |  | *kume* illusion | *kumi* unconscious |  |  |
 
@@ -170,7 +170,7 @@ Knowledge and form.
 | **O** | *kosa* translation | *kose* explanation | *kosi* meaning | *koso* summary | *kosu* tip, hint |
 | **U** | *kusa* catalog | *kuse* contract | *kusi* record, registration | *kuso* form card, index card | *kusu* label |
 
-**Longer words:** *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesivi* to study, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusevulo* wedding ring, *kusivi* to register.
+**Longer words:** *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kisosu* message, *kisovi* to send, *kisovuso* envelope, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusevulo* wedding ring, *kusivi* to register.
 
 ## K-F: Brands and names
 
@@ -193,10 +193,10 @@ Knowledge and speech.
 | **A** | *kaha* novel | *kahe* book | *kahi* poem | *kaho* chapter | *kahu* verse |
 | **E** | *keha* information | *kehe* newspaper |  | *keho* magazine | *kehu* letter (character) |
 | **I** | *kiha* blackboard | *kihe* language | *kihi* chalk | *kiho* pencil | *kihu* pencil sharpener |
-| **O** | *koha* news | *kohe* sentence, phrase | *kohi* name | *koho* message |  |
-| **U** | *kuha* alphabet | *kuhe* title | *kuhi* sign, symbol | *kuho* word |  |
+| **O** | *koha* news |  | *kohi* name |  |  |
+| **U** | *kuha* alphabet | *kuhe* title |  | *kuho* word |  |
 
-**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohesa* paragraph, *kohikopi* ID card, identity card, *kohivi* to name, *kohosi* envelope, *kohovi* to send, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line.
+**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
 
 ## K-N: Computer and network
 
@@ -204,13 +204,13 @@ Knowledge and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kana* artificial intelligence | *kane* computer, desktop computer | *kani* program, app |  | *kanu* computer virus |
+| **A** | *kana* artificial intelligence | *kane* computer, desktop computer |  |  | *kanu* computer virus |
 | **E** | *kena* network | *kene* website | *keni* file | *keno* folder | *kenu* password |
 | **I** | *kina* server | *kine* keyboard | *kini* data | *kino* computer mouse | *kinu* button (key) |
 | **O** |  | *kone* laptop | *koni* code | *kono* tablet | *konu* smartwatch |
 | **U** | *kuna* motherboard | *kune* graphics card | *kuni* electronic component | *kuno* robot | *kunu* chip |
 
-**Longer words:** *kanekihe* programming language, *kanepetu* e-waste, electronic waste, *kenakohi* username, *kenakuho* hashtag, *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg, *kunokeyi* robotics.
+**Longer words:** *kanekihe* programming language, *kanekoni* program, app, *kanepetu* e-waste, electronic waste, *kenakohi* username, *kenakuho* hashtag, *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg, *kunokeyi* robotics.
 
 ## K-D: Studies
 

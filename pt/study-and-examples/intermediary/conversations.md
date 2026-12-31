@@ -27,7 +27,7 @@
 |---|---|
 | Ahi! Nu viko iri. | Olá! Não há eletricidade. |
 | Sa ko? | Desde quando? |
-| Sa une tona. Tade to ilko dire, zes veko. | Há três horas. A tempestade derrubou uma árvore, em cima do cabo. |
+| Sa une tona. Tade to ulko dire, zes veko. | Há três horas. A tempestade derrubou uma árvore, em cima do cabo. |
 | Uku viko te eyi, tizi? | A eletricidade vai voltar, hoje? |
 | Hi. Hu ake uku bo eti evu. | Talvez. Não sei se eles já trabalham. |
 | Vike pa bam kalo gi oro ve usila. | A bateria do meu telefone está quase vazia. |
@@ -38,14 +38,14 @@
 
 | ikoki | Português |
 |---|---|
-| Afimu tone. Be abra ke? | Bom dia. O que você sente? |
+| Afimu tuza. Be abra ke? | Bom dia. O que você sente? |
 | Bam bosa eribovi, la ba kre boru. | Minha cabeça dói, e eu tenho febre. |
 | Sa ko? | Desde quando? |
 | Sa uni ote. Pi eto, da gi fe agisu. | Há dois dias. À noite, isso é mais forte. |
 | Uku buhi hu ine pilo? | Você bebe água suficiente? |
 | Hu. Ba kla ika. | Não. Eu sempre esqueço. |
 | Ukri da bure, une tihi pi na ote, su tanosodi. | Tome este remédio, três vezes por dia, até o fim da semana. |
-| Uku da gi boro? | Isso é gripe? |
+| Uku da gi bari? | Isso é gripe? |
 | He. Uve, la eyi li boru hu izo. | Acho que sim. Descanse, e volte se a febre não descer. |
 
 ## Comprar uma passagem
@@ -55,10 +55,10 @@
 | Mi vedi, pu dobi ape duhe. | Quero uma passagem, para uma cidade perto do mar. |
 | Pu eke ote? | Para qual dia? |
 | Ote duni, tune uno. | Dia vinte de janeiro. |
-| Vedo, lu veda? | Ônibus, ou avião? |
+| Mabovido, lu veda? | Ônibus, ou avião? |
 | Eke gi fe aminu? | Qual é mais barato? |
-| Vedo. Lo veda gi fe abivu. | O ônibus. Mas o avião é mais rápido. |
-| Le, vedo. Ba gle bavi dave. | Então, ônibus. Eu gosto de olhar a estrada. |
+| Mabovido. Lo veda gi fe abivu. | O ônibus. Mas o avião é mais rápido. |
+| Le, mabovido. Ba gle bosivi dave. | Então, ônibus. Eu gosto de olhar a estrada. |
 | Uku ba ma uda uni vola? | Posso levar duas malas? |
 | Ha, li bo hu gi asizu. Afimu vade! | Sim, se elas não forem pesadas. Boa viagem! |
 
@@ -72,7 +72,7 @@
 | Ku? | Por quê? |
 | Alu boti aimu oxiko, pi na soku. Pi ita, bi umia bi. | Porque a mulher evita o problema, no filme todo. No fim, ela o enfrenta. |
 | Da gi ahiru. Ba to hu kemo da. | Isso é verdade. Eu não percebi isso. |
-| Elu be bavi bi, elu bi gi afimu. | Quanto mais você olha para ele, melhor ele fica. |
+| Elu be bosivi bi, elu bi gi afimu. | Quanto mais você olha para ele, melhor ele fica. |
 | Le, abe te egi bri bi, ha? | Então, nós vamos ver de novo, não vamos? |
 
 ## Estudar a língua
@@ -81,7 +81,7 @@
 |---|---|
 | Uku da kihe gi uvima? | Esta língua é difícil? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | Não. Existe uma regra: A é o maior, e U é o menor. |
-| Tona, tene, tuni, tuno, tunu. | Hora, minuto, momento, instante, segundo. |
+| Tona, tonaru, tuni, tuno, tunu. | Hora, minuto, momento, instante, segundo. |
 | Afimu bre! La ufa pa kuho? | Bonito de ouvir! E o oposto de uma palavra? |
 | Oki di pa ita su ati. Asu ga usa. | Leia ela do fim até o começo. Abrir vira fechar. |
 | Te ike aprihi, pi na ote. | Vou aprender uma fileira, todos os dias. |
@@ -104,7 +104,7 @@
 |---|---|
 | Uku to oki koha? | Você leu a notícia? |
 | Hu. Ke to igi? | Não. O que aconteceu? |
-| Nim to hexevi duha, pi da tone. | Alguém roubou o banco, hoje de manhã. |
+| Nim to hexevi duha, pi da tuza. | Alguém roubou o banco, hoje de manhã. |
 | Uku vepi ake ka to avu da? | A polícia sabe quem fez isso? |
 | Hixi iri, lo nu hira. | Existe um suspeito, mas nenhuma prova. |
 | La bito vi to gi odo? | E as pessoas que estavam lá? |
@@ -117,7 +117,7 @@
 | ikoki | Português |
 |---|---|
 | Asuvavo gi ki? | Onde está o abridor? |
-| Di gi pi dazu, po vusiki. | Está na gaveta, com os talheres. |
+| Di gi pi dazu, po presivavo. | Está na gaveta, com os talheres. |
 | Te avu presasu po pranu. | Eu vou fazer panqueca com pêssego. |
 | Vasusi pa da vaho hu asu. | A tampa desta garrafa não abre. |
 | Uku pronosi la profosi iri pi vaka? | Tem mostarda e maionese na geladeira? |
@@ -172,7 +172,7 @@
 
 | ikoki | Português |
 |---|---|
-| Bavi, bosiri pri bavu prolo. | Olhe, o panda está comendo bambu. |
+| Bosivi, bosiri pri bavu prolo. | Olhe, o panda está comendo bambu. |
 | Pregeri gi fe abivu efe bopaproda. | O leopardo é mais rápido do que o rinoceronte. |
 | Ireri ire odixo ote. | O coala dorme o dia inteiro. |
 | Deruru bizi pi deru. | A lontra nada no rio. |
@@ -206,7 +206,7 @@
 |---|---|
 | Vivesi gi ki? | Onde está o grampeador? |
 | Di gi zes ikodoya pa be. | Está na sua escrivaninha. |
-| Emu kohosi la lafu. | Eu preciso de um envelope e de um clipe de papel. |
+| Emu kisovuso la lafu. | Eu preciso de um envelope e de um clipe de papel. |
 | Kre eribo pa bosa. | Estou com dor de cabeça. |
 | Veyuvi desi ko be isa. | Tranque a porta quando você sair. |
 
@@ -224,7 +224,7 @@
 
 | ikoki | Português |
 |---|---|
-| Oko nevi duno uni preniri? | Quanto custa a dúzia de tangerinas? |
+| Oko namenesu duno uni preniri? | Quanto custa a dúzia de tangerinas? |
 | Duno tra Heali. La pranora gi afimu. | Dez reais. O mamão também está bom. |
 | Mi uno pranora, uni prulora la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
 | Uku kre propuru lu paluri? | Tem coentro ou hortelã? |
@@ -354,10 +354,10 @@
 | ikoki | Português |
 |---|---|
 | Ada ine hasu. | Aqui falta uma vírgula. |
-| La pi ita pa kohe? | E no fim da frase? |
+| La pi ita pa kuhonuso? | E no fim da frase? |
 | Hesu, alu di gi hike. | Um ponto de interrogação, porque é uma pergunta. |
 | Da kuho kre une osivo kehu la uni oviso kehu. | Esta palavra tem três vogais e duas consoantes. |
-| Oki ve uno kohesa. | Leia o primeiro parágrafo. |
+| Oki ve uno kuhonusosa. | Leia o primeiro parágrafo. |
 
 ## No computador
 
@@ -377,7 +377,7 @@
 | Kre bosabeha na tano. | Eu tenho enxaqueca toda semana. |
 | Uku bure kre burebeha? | O remédio tem efeito colateral? |
 | Ha, di ilo etibo. | Sim, dá sono. |
-| Bem beyapule gi anizu. | O seu colesterol está alto. |
+| Bem beyapule gi aniru. | O seu colesterol está alto. |
 | Bam bala kre bayobeha. | Minha avó tem artrite. |
 | Bi emu boyibera. | Ela precisa de fisioterapia. |
 | Bam boli eti to kre buyeboru. | Meu filho já teve catapora. |

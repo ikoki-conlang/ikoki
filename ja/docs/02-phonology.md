@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · [Español](../../es/docs/02-phonology.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 ## はじめに
 
@@ -184,7 +184,7 @@ ikokiで言えない並びには、*i* を入れて支えます：*tra Brasili*�
 | *ote* | 日、昼 | *eto* | 夜 |
 | *deba* | 世界 | *dabe* | 国 |
 | *bulo* | 兄、弟 | *boli* | 息子 |
-| *tone* | 朝 | *tine* | 時間 |
+| *tuza* | 朝 | *tine* | 時間 |
 | *dave* | 道 | *devi* | 通り |
 
 ### 子音が一つちがう

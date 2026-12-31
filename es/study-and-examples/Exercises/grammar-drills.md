@@ -75,7 +75,7 @@
 <details><summary>Respuestas</summary>
 
 1. *Deru gi fe anisu efe duxo.*
-2. *Bi gi anizu fi bulo.*
+2. *Bi gi aniru fi bulo.*
 3. *fa akiru dobi*
 
 </details>

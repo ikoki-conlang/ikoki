@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · Español · [日本語](../../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 Las primeras palabras que cualquiera necesita, y cómo las usa la gente al conversar.
 
@@ -75,7 +75,7 @@ Las combinaciones de personas son exactas:
 | ikoki | Español |
 |---|---|
 | Ahi! Gi iki? | ¡Hola! ¿Cómo estás? |
-| Afimu tone! | ¡Buenos días! |
+| Afimu tuza! | ¡Buenos días! |
 | Afimu tino! | ¡Buenas tardes! |
 | Afimu eto! | ¡Buenas noches! |
 | Igli. | Gracias. |

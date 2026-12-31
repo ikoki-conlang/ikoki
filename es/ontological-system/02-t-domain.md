@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -131,12 +131,12 @@ Tiempo y cantidad.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tana* eternidad | *tane* milenio | *tani* época, era | *tano* semana | *tanu* pasado distante, antigüedad |
-| **E** | *tena* semestre | *tene* minuto | *teni* pasado | *teno* quincena |  |
+| **E** | *tena* semestre |  | *teni* pasado | *teno* quincena |  |
 | **I** | *tina* futuro distante, porvenir | *tine* tiempo |  | *tino* tarde (parte del día) |  |
-| **O** | *tona* hora | *tone* mañana (parte del día) | *toni* el presente, el ahora | *tono* siglo | *tonu* año |
+| **O** | *tona* hora |  | *toni* el presente, el ahora | *tono* siglo | *tonu* año |
 | **U** |  | *tune* mes | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palabras más largas:** *tanosodi* fin de semana, *tenikeyi* arqueología, *tenira* dinosaurio, *tinevade* viaje en el tiempo, *tonesu* rocío, *tonugemi* Año Nuevo, *tunename* cuota mensual, mensualidad.
+**Palabras más largas:** *tanosodi* fin de semana, *tenikeyi* arqueología, *tenira* dinosaurio, *tinevade* viaje en el tiempo, *tonaru* minuto, *tonugemi* Año Nuevo, *tunename* cuota mensual, mensualidad.
 
 ## T-D: Clima y estaciones
 
@@ -159,11 +159,11 @@ Tiempo y vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tala* tornado |  |  | *talo* remolino |  |
-| **E** | *tela* temporal (tormenta) |  |  | *telo* llovizna | *telu* lluvia |
+| **E** | *tela* temporal (tormenta) |  |  |  | *telu* lluvia |
 | **I** |  |  | *tili* trueno | *tilo* viento |  |
 | **O** |  |  | *toli* relámpago, rayo |  |  |
 
-**Palabras más largas:** *teluvibe* impermeable, *tilova* aspa eólica, *tiloviko* energía eólica.
+**Palabras más largas:** *teluru* llovizna, *teluvibe* impermeable, *tilova* aspa eólica, *tiloviko* energía eólica.
 
 ## T-X: El futuro
 
@@ -182,6 +182,9 @@ Tiempo y altura.
 | **A** | *taza* prosperidad | *taze* bonanza | *tazi* fortuna | *tazo* revés, contratiempo de la vida | *tazu* adversidad |
 | **E** |  |  | *tezi* permanencia | *tezo* impermanencia | *tezu* finitud |
 | **I** |  |  | *tizi* hoy |  |  |
+| **U** | *tuza* mañana (parte del día) |  |  |  |  |
+
+**Palabras más largas:** *tuzasu* rocío.
 
 ## T-T: Relojes
 

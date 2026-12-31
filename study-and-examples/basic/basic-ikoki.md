@@ -375,7 +375,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 |---|---|---|
 | *ote* | day |  |
 | *eto* | night, evening |  |
-| *tone* | morning |  |
+| *tuza* | morning |  |
 | *tona* | hour |  |
 | *tano* | week |  |
 | *tune* | month |  |

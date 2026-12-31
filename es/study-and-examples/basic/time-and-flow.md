@@ -75,7 +75,7 @@ El tiempo vale hasta el final de la frase. Una historia puede abrir con *To.* so
 |---|---|
 | Ba oki atu ire. | Leo antes de dormir. |
 | Ba afli ada sa duno tonu. | Vivo aquí desde hace diez años. |
-| Te adi pi duno tene. | Voy a llegar en diez minutos. |
+| Te adi pi duno tonaru. | Voy a llegar en diez minutos. |
 
 ## Reloj y calendario
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/06-grammar-system.md) · [Español](../es/docs/06-grammar-system.md) · [日本語](../ja/docs/06-grammar-system.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), also [in Portuguese](../REGRAS.md) and [in Spanish](../es/REGLAS.md).
 
@@ -111,7 +111,7 @@ People keep their names as they are. The first time one appears in a text, it ta
 
 | Ikoki | English |
 |---|---|
-| Afimu tone! | Good morning! |
+| Afimu tuza! | Good morning! |
 | Bem kohi gi ke? | What is your name? |
 | Bam kohi gi Lara. | My name is Lara. |
 | Ba gla be. | I love you. |

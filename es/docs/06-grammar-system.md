@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · Español · [日本語](../../ja/docs/06-grammar-system.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 Esta página trae la gramática entera de una vez. Las reglas completas, con todas las familias de palabras, están en las [REGLAS](../REGLAS.md).
 
@@ -111,7 +111,7 @@ Las personas conservan su nombre. La primera vez que aparece en un texto, lleva 
 
 | ikoki | Español |
 |---|---|
-| Afimu tone! | ¡Buenos días! |
+| Afimu tuza! | ¡Buenos días! |
 | Bem kohi gi ke? | ¿Cuál es tu nombre? |
 | Bam kohi gi Lara. | Mi nombre es Lara. |
 | Ba gla be. | Te amo. |

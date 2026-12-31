@@ -65,7 +65,7 @@
 | aire | soportar, aguantar |
 | airi | recuperarse |
 | airo | arriesgarse |
-| airu | generar |
+| aiyo | generar |
 | aisa | establecer |
 | aise | limpiar, lavar |
 | aisesi | filtro |
@@ -149,7 +149,7 @@
 | umia | enfrentar, desafiar |
 | unia | privar de |
 | upia | dejar libre para elegir |
-| uria | eliminar |
+| oyia | eliminar |
 | usia | sacar de su lugar |
 | utia | improvisar |
 | uvia | desperdiciar |
@@ -578,15 +578,15 @@
 |---|---|
 | praya | freír |
 | prayavu | sofreír |
-| praye | hornear, asar |
-| prayesi | bandeja de horno, asadera |
+| pruyi | hornear, asar |
+| pruyisi | bandeja de horno, asadera |
 | prayi | cocinar |
 | prayo | cocinar al vapor |
 | prayu | entibiar |
 | preya | triturar |
 | preye | rallar |
 | preyesi | rallador |
-| preyi | picar |
+| vasopluvi | picar |
 | preyo | cortar en rebanadas |
 | preyu | pelar |
 | priya | batir la masa |
@@ -640,7 +640,7 @@
 | bosivu | espiar |
 | bava | soplar |
 | bave | escuchar |
-| bavi | mirar, ver |
+| bosivi | mirar, ver |
 | bavibi | observador, observadora, espectador |
 | buvu | oler |
 | bavu | comer |
@@ -1450,7 +1450,7 @@
 | logo | pésame |
 | pogihi | fuegos artificiales |
 | boviti | desfile |
-| oviroti | velorio |
+| oriboti | velorio |
 | liga pa lila | luna de miel |
 | kusevulo | anillo de boda, alianza |
 | lugusi | ataúd |
@@ -1498,7 +1498,7 @@
 | arudi | fuente, manantial |
 | deba | mundo |
 | debe | continente |
-| dabi | territorio |
+| daba | territorio |
 | dubo | isla |
 | duboda | archipiélago |
 | dabe | país |
@@ -2598,27 +2598,27 @@
 | anavu | extremadamente liso |
 | anaxu | extremadamente ancho |
 | anayu | extremadamente hondo |
-| anazu | extremadamente alto, altísimo |
+| anaru | extremadamente alto, altísimo |
 | anesu | muy grande |
 | anevu | muy liso |
 | anexu | muy ancho, amplio, holgado |
 | aneyu | muy hondo, profundo |
-| anezu | muy alto |
+| aneru | muy alto |
 | anisu | grande, mayor |
 | anivu | liso |
 | anixu | ancho |
 | aniyu | hondo |
-| anizu | alto |
+| aniru | alto |
 | anosu | un poco grande |
 | anovu | un poco liso |
 | anoxu | un poco ancho |
 | anoyu | un poco hondo |
-| anozu | un poco alto |
+| anoru | un poco alto |
 | anusu | mínimamente grande |
 | anuvu | mínimamente liso |
 | anuxu | mínimamente ancho |
 | anuyu | mínimamente hondo |
-| anuzu | mínimamente alto |
+| anuru | mínimamente alto |
 | apasu | extremadamente grueso |
 | apesu | muy grueso |
 | apisu | grueso |
@@ -2719,19 +2719,19 @@
 | uyuda | mínimamente inestable |
 | uyula | mínimamente seco |
 | uyuna | mínimamente poco profundo |
-| uzana | extremadamente bajo (de estatura), bajísimo |
+| urana | extremadamente bajo (de estatura), bajísimo |
 | uzasa | extremadamente liviano, levísimo |
 | uzaxa | extremadamente opaco |
-| uzena | muy bajo (de estatura) |
+| urena | muy bajo (de estatura) |
 | uzesa | muy liviano |
 | uzexa | muy opaco |
-| uzina | bajo (de estatura) |
+| urina | bajo (de estatura) |
 | uzisa | liviano, ligero, ligereza |
 | uzixa | opaco |
-| uzona | un poco bajo (de estatura) |
+| urona | un poco bajo (de estatura) |
 | uzosa | un poco liviano |
 | uzoxa | un poco opaco |
-| uzuna | mínimamente bajo (de estatura) |
+| uruna | mínimamente bajo (de estatura) |
 | uzusa | mínimamente liviano |
 | uzuxa | mínimamente opaco |
 | vixi | filo |
@@ -3124,7 +3124,7 @@
 | olivo | libre, libertad |
 | olizo | sagrado |
 | omixo | voluntario |
-| orivo | vivo |
+| obiro | vivo |
 | osivo | abierto |
 | osiyo | externo, exterior, el lado de afuera |
 | atezu | pasado mañana |
@@ -3142,7 +3142,7 @@
 | oviho | culpable, culpa |
 | oviko | apagado |
 | ovilo | preso, atrapado |
-| oviro | muerto, muerte |
+| oribo | muerto, muerte |
 | oviso | cerrado |
 | oxido | roto |
 | oximo | forzado |
@@ -3689,8 +3689,8 @@
 | ziga | polo positivo |
 | zigi | polaridad |
 | zigu | polo negativo |
-| zoga | flujo |
-| zogu | reflujo |
+| edadave | flujo |
+| eyidave | reflujo |
 | zuga | macrocosmos |
 | zugi | correspondencia |
 | zugu | microcosmos |
@@ -3834,7 +3834,7 @@
 | bafosodi | zona lumbar |
 | bifu | nalga, trasero |
 | bizo | cuello |
-| bese | pecho |
+| bisa | pecho |
 | besu | cuerpo |
 | besusa | corteza, cuero |
 | bepo | escama |
@@ -4059,7 +4059,7 @@
 | yara | membrana celular |
 | yare | citoplasma |
 | yari | orgánulo |
-| yaro | núcleo de la célula |
+| yiri | núcleo de la célula |
 | yaru | ADN |
 | yera | genoma |
 | yere | cromosoma |
@@ -4226,7 +4226,7 @@
 | kusivi | registrar |
 | kuso | ficha |
 | kusu | etiqueta |
-| kohosi | sobre (de carta) |
+| kisovuso | sobre (de carta) |
 | birokopi | partida de nacimiento, acta de nacimiento |
 | kohikopi | cédula de identidad, documento de identidad |
 | berikopi | certificado médico |
@@ -4472,7 +4472,7 @@
 | daxo | chacra, finca pequeña |
 | daxu | campo de cultivo |
 | dixa | pasto, pastizal |
-| dixe | corral |
+| duxi | corral |
 | dixi | establo, caballeriza |
 | dixo | chiquero |
 | dixu | gallinero |
@@ -4485,7 +4485,7 @@
 | Palabra | Español |
 |---|---|
 | abli | revelarse |
-| adri | crear |
+| adru | crear |
 | afli | vivir (residir) |
 | afri | empujar |
 | agli | alegrar |
@@ -4534,7 +4534,7 @@
 | ilka | agotar |
 | ilke | calmar |
 | ilki | ceder |
-| ilko | derribar |
+| ulko | derribar |
 | ilku | apagar |
 | ilpa | rechazar, rehusar |
 | ilpe | relajar |
@@ -4543,8 +4543,8 @@
 | ilpu | cansarse de |
 | ipli | tener esperanza, esperar que |
 | ipri | perfeccionar, mejorar |
-| irda | destruir |
-| irdadi | ruina |
+| urda | destruir |
+| urdadi | ruina |
 | irde | reducir |
 | irdi | frustrar |
 | irdo | descomponer |
@@ -4586,7 +4586,7 @@
 | ofri | atar, amarrar |
 | ogli | perdonar |
 | ogri | concentrar |
-| okli | apoyar |
+| oklu | apoyar |
 | okri | repartir |
 | opli | comprometerse |
 | opri | estandarizar |
@@ -4610,11 +4610,11 @@
 | Palabra | Español |
 |---|---|
 | abri | acariciar |
-| ebri | sonar |
-| ebrida | campanario |
+| ebru | sonar |
+| ebruda | campanario |
 | ibri | mostrar, presentar |
 | irba | lastimar, herir |
-| irbe | silenciar |
+| urbe | silenciar |
 | irbi | esconder |
 | irbiva | trampa |
 | irbo | apestar |
@@ -4870,18 +4870,18 @@
 | keho | revista |
 | koha | noticia |
 | kohavi | dar la noticia |
-| kesivi | estudiar |
+| kahevi | estudiar |
 | kihe | lengua, idioma |
-| kohe | frase, oración |
-| koho | mensaje |
-| kohovi | enviar |
+| kuhonuso | frase, oración |
+| kisosu | mensaje |
+| kisovi | enviar |
 | kohi | nombre |
 | kohivi | nombrar |
 | kosivi | significar |
 | kuha | alfabeto |
 | kuhavi | alfabetizar |
 | kuhe | título |
-| kuhi | señal, símbolo |
+| sekikuho | señal, símbolo |
 | kuho | palabra |
 | kuhodi | vocabulario |
 | kuhosi | línea (de texto), renglón |
@@ -4966,7 +4966,7 @@
 | talo | remolino |
 | tela | temporal (tormenta) |
 | telu | lluvia |
-| telo | llovizna |
+| teluru | llovizna |
 | toli | relámpago, rayo |
 | tili | trueno |
 
@@ -5054,8 +5054,8 @@
 | afimu bre kohi | nombre bonito |
 | afimu bro | que huele bien |
 | afimu bru | sabroso, rico |
-| afimu kimi | sentido común |
-| afimu tone | buenos días |
+| afimu bibezare | sentido común |
+| afimu tuza | buenos días |
 | afimu tino | buenas tardes |
 | afitu beya | sangre joven |
 | ohilo pa tra Franisa | defensa francesa |
@@ -5082,7 +5082,7 @@
 | dabe bola | nacionalidad |
 | vodipabe | mástil |
 | do ke | aquello |
-| dru hera | realidad virtual |
+| dru haru | realidad virtual |
 | duno tonu | década |
 | eda epo | recorrer |
 | egi agi | recomenzar, reiniciar |
@@ -5193,7 +5193,7 @@
 | pa ibi | su propio |
 | pa kezi | histórico |
 | pa kura | sistemático |
-| pa kimi | racional |
+| pa bibezare | racional |
 | pa kivi | cultural |
 | pa keyi | científico |
 | pa leza | espiritual |
@@ -5421,8 +5421,8 @@
 | navo | gasto |
 | nova | impuesto |
 | neve | tasa, tarifa |
-| nevi | costo |
-| nevivi | cobrar |
+| namenesu | costo |
+| namenesuvi | cobrar |
 | nevo | descuento |
 | nevu | exención |
 | nive | abundancia de bienes |
@@ -5645,8 +5645,8 @@
 | mabo | pueblo |
 | mabe | sociedad |
 | mabi | soberanía |
-| mabu | elección |
-| mabuvi | elegir (por voto) |
+| atrigemi | elección |
+| atrigemivi | elegir (por voto) |
 | moba | gobernante, rey |
 | meba | parlamento |
 | mebe | gabinete (de gobierno) |
@@ -5664,9 +5664,9 @@
 | mobi | asociación |
 | mobo | sindicato |
 | mubi | participación |
-| mubo | voto |
-| mubodu | urna |
-| mubovi | votar |
+| atrikopi | voto |
+| atrikopidu | urna |
+| atrikopivi | votar |
 | mubu | ciudadano |
 | ovasi | escudo |
 | vabevi | coronar |
@@ -5720,7 +5720,7 @@
 | hesa | signo de exclamación |
 | osivo kehu | vocal (la letra) |
 | oviso kehu | consonante |
-| kohesa | párrafo |
+| kuhonusosa | párrafo |
 
 ## Habla
 
@@ -6567,7 +6567,7 @@
 | nase | mayoría |
 | nasi | cantidad |
 | naso | parte |
-| nasu | resto, saldo |
+| enisi | resto, saldo |
 | nese | longitud |
 | nesi | tamaño |
 | nisa | kilómetro |
@@ -6609,7 +6609,7 @@
 
 | Palabra | Español |
 |---|---|
-| gefi | ritmo |
+| gafi | ritmo |
 | gifa | escala cromática |
 | gife | escala diatónica |
 | gifi | escala musical |
@@ -6621,7 +6621,7 @@
 | gofivi | armonizar |
 | gofu | disonancia |
 | gonihi | digitación |
-| boxuplebri | puntear (las cuerdas) |
+| boxuplebru | puntear (las cuerdas) |
 | gufa | melodía ascendente |
 | gufi | melodía |
 | gufu | melodía descendente |
@@ -6643,7 +6643,7 @@
 | kemu | atención |
 | kemuvi | observar |
 | kime | idea |
-| kimi | razón |
+| bibezare | razón |
 | kimo | pensar |
 | kimu | pensamiento |
 | kimuvi | reflexionar |
@@ -6967,7 +6967,7 @@
 | kobihi | spoiler |
 | kokisu | glitch, falla en el juego |
 | kopisa | pergamino |
-| kuhisu | emoji, emote |
+| mesiseki | emoji, emote |
 | gimekopi | hoja de personaje |
 | lanehi | profecía |
 | lezavi | invocar |
@@ -7106,8 +7106,8 @@
 | direbi | druida |
 | prala | roble |
 | direri | orquídea |
-| diri | naturaleza |
-| dirihi | paisaje |
+| dari | naturaleza |
+| darihi | paisaje |
 | diro | rama |
 | dirovi | podar |
 | dori | hoja (de planta) |
@@ -7347,9 +7347,9 @@
 | vovevi | atornillar |
 | vaso | cuchillo |
 | vasosi | cuchilla, hoja |
-| vuse | cuchara |
-| vusesa | cucharón |
-| vusi | tenedor |
+| viseru | cuchara |
+| proxavesa | cucharón |
+| sodivavo | tenedor |
 | voso | palillos (para comer) |
 | vasusi | tapa |
 | vahosi | corcho |
@@ -7358,7 +7358,7 @@
 | polosi | embudo |
 | vasesa | barril |
 | zere | antorcha |
-| vusiki | cubiertos |
+| presivavo | cubiertos |
 | asuvavo | abridor, abrelatas |
 | prosivesa | copa de vino, copa |
 | buhisu | pajita, popote, sorbete |
@@ -7454,7 +7454,7 @@
 | netu | orden de salida |
 | niha | múltiplo |
 | nihi | porcentaje |
-| niho | coma decimal |
+| nuha | coma decimal |
 | nihu | fracción |
 | nita | take profit, objetivo de ganancia |
 | nite | stop móvil |
@@ -8052,7 +8052,7 @@
 | melu | colonia |
 | meluvi | colonizar |
 | mula | rebelión |
-| mule | huelga |
+| mili | huelga |
 | muli | protesta |
 | mulibi | activista, manifestante |
 | mulivi | protestar |
@@ -8066,8 +8066,8 @@
 | nuke | porción |
 | nuko | rebanada |
 | nuku | pizca |
-| vuse pa prusu | cucharadita |
-| vuse pa proxa | cucharada |
+| viseru pa prusu | cucharadita |
+| viseru pa proxa | cucharada |
 
 ## Posición y riesgo
 
@@ -8267,7 +8267,7 @@
 | vipahi | ingeniería |
 | bamobi | abogado |
 | bamobivi | ejercer la abogacía |
-| vipi | empleado |
+| vemibi | empleado |
 | nokibi | contador |
 | vipu | secretario |
 | disosekibi | arquitecto |
@@ -8555,7 +8555,7 @@
 | busoso | aplaudir, aplauso |
 | bivava | sacudir |
 | bivuvu | roncar |
-| ebribri | crepitar, sonar sin parar |
+| ebrubri | crepitar, sonar sin parar |
 | eruru | hervir |
 | hikuku | ronronear |
 | izuzu | caer sin parar |
@@ -8615,14 +8615,14 @@
 | vebo | cinturón |
 | voluvi | coser |
 | viba | abrigo, saco |
-| vibi | camisa |
+| bifevibe | camisa |
 | vibe | ropa, vestuario |
 | daze | ropero |
 | vibedu | probador |
 | vibo | delantal |
 | vibu | chaleco |
 | voba | vestido |
-| vobe | falda |
+| xivovibe | falda |
 | vobi | pantalón |
 | vobo | pantalón corto, short |
 | vobu | ropa interior |
@@ -8684,14 +8684,14 @@
 | eribo | dolor |
 | eribovi | doler |
 | boru | fiebre |
-| boro | gripe, resfriado |
+| bari | gripe, resfriado |
 | bura | herida |
 | buru | cirugía |
 | buruvi | operar (en cirugía) |
 | buri | síntoma |
 | buyesase | cicatriz |
 | diye | hospital |
-| ovirori | buitre |
+| oribori | buitre |
 | erabo | dolor extremo |
 | erebo | mucho dolor |
 | erobo | un poco de dolor |
@@ -8836,11 +8836,11 @@
 | Palabra | Español |
 |---|---|
 | bisesi | pedal |
-| ebribi | campanero |
-| ebrisa | campana de torre |
+| ebrubi | campanero |
+| ebrusa | campana de torre |
 | gobu | campana, timbre |
-| ebrisu | campanilla |
-| ebriti | campanada |
+| ebrusu | campanilla |
+| ebruti | campanada |
 | geruvu | tararear |
 | gorihi | partitura |
 | gorivi | tocar (un instrumento) |
@@ -8915,7 +8915,7 @@
 |---|---|
 | kana | inteligencia artificial |
 | kuno | robot |
-| kani | programa, aplicación |
+| kanekoni | programa, aplicación |
 | koni | código |
 | kanu | virus de computadora |
 | kena | red |
@@ -9054,8 +9054,8 @@
 | teno | quincena |
 | tano | semana |
 | ote | día |
-| tone | mañana (parte del día) |
-| tonesu | rocío |
+| tuza | mañana (parte del día) |
+| tuzasu | rocío |
 | tine | tiempo |
 | tino | tarde (parte del día) |
 | eto | noche |
@@ -9066,7 +9066,7 @@
 | teni | pasado |
 | tanu | pasado distante, antigüedad |
 | tona | hora |
-| tene | minuto |
+| tonaru | minuto |
 | tuni | momento |
 | tuno | instante |
 | tunu | segundo |
@@ -9165,7 +9165,7 @@
 | vilasu | colgante |
 | durepide | gafas de sol, lentes de sol |
 | teluvibe | impermeable |
-| anizu bogo | tacón alto |
+| aniru bogo | tacón alto |
 
 ## Transporte especial
 
@@ -9198,7 +9198,7 @@
 | bamo | ley |
 | bami | ética |
 | bemo | moral |
-| bamu | conciencia |
+| buma | conciencia |
 | bima | mérito |
 | bime | derecho |
 | bimi | valor |
@@ -9216,7 +9216,7 @@
 | Palabra | Español |
 |---|---|
 | hari | opinión |
-| hera | realidad |
+| haru | realidad |
 | here | hecho |
 | huri | caso |
 | hero | rumor |
@@ -9271,7 +9271,7 @@
 | pasovido | tren |
 | vede | metro (transporte), subte |
 | vedi | boleto de viaje, pasaje |
-| vedo | autobús, bus |
+| mabovido | autobús, bus |
 | vedu | tranvía |
 | vida | camión |
 | vido | auto, carro |

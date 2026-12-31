@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -83,7 +83,7 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dabe* 国 | *dabi* 領土 |  |  |
+| **A** | *daba* 領土 | *dabe* 国 |  |  |  |
 | **E** | *deba* 世界 | *debe* 大陸 | *debi* 州、国家 | *debo* 角（通りの） |  |
 | **I** | *diba* 首都 |  |  | *dibo* 町（小さめの） | *dibu* 地区、近所 |
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
@@ -146,13 +146,13 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dara* 宇宙 |  |  | *daro* 月（空の） | *daru* 雑草 |
+| **A** | *dara* 宇宙 |  | *dari* 自然 | *daro* 月（空の） | *daru* 雑草 |
 | **E** | *dera* ハーブ、薬草 |  | *deri* 苗 |  | *deru* 川 |
-| **I** |  | *dire* 木 | *diri* 自然 | *diro* 枝 |  |
+| **I** |  | *dire* 木 |  | *diro* 枝 |  |
 | **O** | *dora* 空 |  | *dori* 葉 |  |  |
 | **U** |  | *dure* 太陽 |  | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivile* ティーバッグ、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durori* マス（魚）。
+**もっと長い単語：** *darihi* 景色、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivile* ティーバッグ、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durori* マス（魚）。
 
 ## D-S：家の部分
 
@@ -224,9 +224,9 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daxa* 農場 | *daxe* 大農園 | *daxi* 農地 | *daxo* 小さな農場 | *daxu* 畑 |
-| **I** | *dixa* 牧場 | *dixe* 柵（家畜の囲い） | *dixi* 馬小屋 | *dixo* 豚小屋 | *dixu* 鶏小屋 |
+| **I** | *dixa* 牧場 |  | *dixi* 馬小屋 | *dixo* 豚小屋 | *dixu* 鶏小屋 |
 | **O** | *doxa* サイロ | *doxe* 納屋 |  |  |  |
-| **U** |  |  |  | *duxo* 湖 |  |
+| **U** |  |  | *duxi* 柵（家畜の囲い） | *duxo* 湖 |  |
 
 **もっと長い単語：** *daxabi* ガウチョ（南米の牧童）、*duxoboru* マラリア。
 

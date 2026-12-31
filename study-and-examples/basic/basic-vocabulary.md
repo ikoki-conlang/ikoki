@@ -57,7 +57,7 @@ Start here. Learn a group a day, and say each word aloud.
 | *dako* | school |
 | *diye* | hospital |
 | *vido* | car |
-| *vedo* | bus |
+| *mabovido* | bus |
 
 ## Nature
 
@@ -87,7 +87,7 @@ Start here. Learn a group a day, and say each word aloud.
 | Ikoki | English |
 |---|---|
 | *ote* | day |
-| *tone* | morning |
+| *tuza* | morning |
 | *tino* | afternoon |
 | *eto* | night, evening |
 | *tizi* | today |

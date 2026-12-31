@@ -173,7 +173,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *koki* | bug |
 | *kokisu* | glitch |
 | *liya* | live stream |
-| *kuhisu* | emoji, emote |
+| *mesiseki* | emoji, emote |
 | *heko* | chat |
 
 ## Worlds and fiction

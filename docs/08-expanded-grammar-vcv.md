@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/08-expanded-grammar-vcv.md) · [Español](../es/docs/08-expanded-grammar-vcv.md) · [日本語](../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 ## The shape
 
@@ -268,7 +268,7 @@ Each pair of consonants has its mirror: KR and RK, PL and LP.
 | **A** |  |  | *akli* to energize |  |  |
 | **E** |  |  | *ekli* to stir up |  |  |
 | **I** |  |  | *ikli* to resist |  |  |
-| **O** |  |  | *okli* to support |  |  |
+| **O** |  |  | *oklu* to support |  |  |
 | **U** |  |  | *ukli* to turn on |  |  |
 
 ### KR
@@ -296,7 +296,7 @@ Each pair of consonants has its mirror: KR and RK, PL and LP.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *abra* to feel |  | *abri* to caress |  |  |
-| **E** |  |  | *ebri* to sound |  |  |
+| **E** |  |  | *ebru* to sound |  |  |
 | **I** |  |  | *ibri* to show |  |  |
 | **O** |  |  | *obri* to perfume |  |  |
 | **U** |  |  | *ubri* to sweeten |  |  |
@@ -325,13 +325,13 @@ Each pair of consonants has its mirror: KR and RK, PL and LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *irba* to hurt | *irbe* to silence | *irbi* to hide | *irbo* to stink | *irbu* to make bitter |
+| **I** | *irba* to hurt | *urbe* to silence | *irbi* to hide | *irbo* to stink | *irbu* to make bitter |
 
 ### RD
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *irda* to destroy | *irde* to reduce | *irdi* to frustrate | *irdo* to decompose | *irdu* to extinguish |
+| **I** | *urda* to destroy | *irde* to reduce | *irdi* to frustrate | *irdo* to decompose | *irdu* to extinguish |
 
 ### RF
 
@@ -387,7 +387,7 @@ Each pair of consonants has its mirror: KR and RK, PL and LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *adri* to create |  |  |
+| **A** |  |  | *adru* to create |  |  |
 | **E** |  |  | *edri* to expand |  |  |
 | **I** |  |  | *idri* to accomplish |  |  |
 | **O** |  |  | *odri* to compose |  |  |
@@ -415,7 +415,7 @@ Each pair of consonants has its mirror: KR and RK, PL and LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *ilka* to exhaust | *ilke* to calm down | *ilki* to yield | *ilko* to knock down | *ilku* to turn off |
+| **I** | *ilka* to exhaust | *ilke* to calm down | *ilki* to yield | *ulko* to knock down | *ilku* to turn off |
 
 ### LP
 

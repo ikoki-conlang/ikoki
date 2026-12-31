@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -131,12 +131,12 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tana* 永遠 | *tane* 千年紀 | *tani* 時代 | *tano* 週 | *tanu* 大昔、古代 |
-| **E** | *tena* 学期（半年） | *tene* 分（ふん） | *teni* 過去 | *teno* 二週間 |  |
+| **E** | *tena* 学期（半年） |  | *teni* 過去 | *teno* 二週間 |  |
 | **I** | *tina* 遠い未来 | *tine* 時（とき）、時間 |  | *tino* 午後 |  |
-| **O** | *tona* 時間（一時間） | *tone* 朝 | *toni* 現在 | *tono* 世紀 | *tonu* 年 |
+| **O** | *tona* 時間（一時間） |  | *toni* 現在 | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
 
-**もっと長い単語：** *tanosodi* 週末、*tenikeyi* 考古学、*tenira* 恐竜、*tinevade* 時間旅行、タイムトラベル、*tonesu* 露、朝露、*tonugemi* 正月、新年、*tunename* 月謝。
+**もっと長い単語：** *tanosodi* 週末、*tenikeyi* 考古学、*tenira* 恐竜、*tinevade* 時間旅行、タイムトラベル、*tonaru* 分（ふん）、*tonugemi* 正月、新年、*tunename* 月謝。
 
 ## T-D：気候と季節
 
@@ -159,11 +159,11 @@ _バージョン0.060a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *tala* 竜巻 |  |  | *talo* つむじ風 |  |
-| **E** | *tela* 大雨 |  |  | *telo* 霧雨 | *telu* 雨 |
+| **E** | *tela* 大雨 |  |  |  | *telu* 雨 |
 | **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
 | **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *teluvibe* レインコート、*tilova* 風車の羽根、*tiloviko* 風力。
+**もっと長い単語：** *teluru* 霧雨、*teluvibe* レインコート、*tilova* 風車の羽根、*tiloviko* 風力。
 
 ## T-X：未来
 
@@ -179,9 +179,12 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taza* 繁栄 | *taze* 順調な時期 | *tazi* 運勢 | *tazo* つまずき | *tazu* 逆境 |
-| **E** |  |  | *tezi* 持続 | *tezo* 無常 | *tezu* 有限性 |
+| **A** | *taza* 繁栄 | *taze* 順調な時期 | *tazi* 運勢、巡り合わせ | *tazo* つまずき、後退 | *tazu* 逆境 |
+| **E** |  |  | *tezi* 持続、永続 | *tezo* 無常 | *tezu* 有限性 |
 | **I** |  |  | *tizi* 今日 |  |  |
+| **U** | *tuza* 朝 |  |  |  |  |
+
+**もっと長い単語：** *tuzasu* 露、朝露。
 
 ## T-T：時計
 

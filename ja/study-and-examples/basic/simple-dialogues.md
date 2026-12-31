@@ -38,7 +38,7 @@
 | Ahi! Uku ma ade ada? | こんにちは！ここに来てもらえますか？ |
 | Ha. Gi ki? | はい。どこにいますか？ |
 | Ba gi yes dopu. | 市場の前にいます。 |
-| Te adi pi duno tene. Mi eda ki? | 十分で着きます。どこへ行きますか？ |
+| Te adi pi duno tonaru. Mi eda ki? | 十分で着きます。どこへ行きますか？ |
 | Pu diye. Uku ne xiva iri? | 病院へ。道は混んでいますか？ |
 | No. Abe te iye, uta ixo. | 少し。まっすぐ行って、それから左です。 |
 | Iga ada. Igli! | ここで止めて。ありがとう！ |

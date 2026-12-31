@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ Feeling and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* party (political) | *mabe* society | *mabi* sovereignty | *mabo* people (nation) | *mabu* election |
+| **A** | *maba* party (political) | *mabe* society | *mabi* sovereignty | *mabo* people (nation) |  |
 | **E** | *meba* parliament | *mebe* cabinet (government) | *mebi* politics | *mebo* council | *mebu* representative |
 | **I** | *miba* empire | *mibe* government | *mibi* republic | *mibo* city hall |  |
 | **O** | *moba* ruler, king | *mobe* alliance, union | *mobi* association | *mobo* labor union |  |
-| **U** |  |  | *mubi* participation | *mubo* vote | *mubu* citizen |
+| **U** |  |  | *mubi* participation |  | *mubu* citizen |
 
-**Longer words:** *mabohamo* trial by jury, *mabokeyi* sociology, *mabuvi* to elect, *mebuvi* to represent, *mibevi* to govern, *mobagimebi* chess player, *mubodu* ballot box, *mubovi* to vote.
+**Longer words:** *mabohamo* trial by jury, *mabokeyi* sociology, *mabovido* bus, *mebuvi* to represent, *mibevi* to govern, *mobagimebi* chess player.
 
 ## M-M: Way of thinking
 
@@ -127,7 +127,7 @@ Feeling and form.
 | **I** |  |  | *misi* sensation | *miso* nuisance | *misu* to suffer |
 | **O** |  |  | *mosi* tension | *moso* anxiety |  |
 
-**Longer words:** *mesidovu* relationship, *misovi* to bother.
+**Longer words:** *mesidovu* relationship, *mesiseki* emoji, emote, *misovi* to bother.
 
 ## M-D: Offices and territories
 
@@ -151,7 +151,8 @@ Feeling and links.
 |---|---|---|---|---|---|
 | **A** | *mala* democracy |  | *mali* political regime |  | *malu* dictatorship |
 | **E** | *mela* independence | *mele* autonomy |  | *melo* dependence | *melu* colony |
-| **U** | *mula* rebellion | *mule* strike | *muli* protest | *mulo* petition |  |
+| **I** |  |  | *mili* strike |  |  |
+| **U** | *mula* rebellion |  | *muli* protest | *mulo* petition |  |
 
 **Longer words:** *malubi* dictator, *meluvi* to colonize, *mulibi* activist, *mulivi* to protest.
 

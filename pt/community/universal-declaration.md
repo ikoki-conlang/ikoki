@@ -14,11 +14,11 @@ Versão simplificada dos direitos humanos. O português é um resumo em linguage
 | Na dabe to opli pu efli na bime. | Todos os países se comprometeram a proteger todos os direitos. |
 | Pu omu da, na bito me kre fi kami pa da bime. | Para cumprir isto, todas as pessoas devem ter igual compreensão destes direitos. |
 | Ti, vo dabe aho da kahe. Na bito me eki la efli da bime, pi na dako la na dabe. | Agora, o grupo de países afirma este texto. Todas as pessoas devem ensinar e proteger estes direitos, em todas as escolas e em todos os países. |
-| Na bito ari olivo, la fi pi bumu la bime. Bo kre kimi la bamu, la me ivi pu ubu po lama. | Todas as pessoas nascem livres, e iguais em dignidade e direitos. Elas têm razão e consciência, e devem agir umas para com as outras com fraternidade. |
+| Na bito ari olivo, la fi pi bumu la bime. Bo kre bibezare la buma, la me ivi pu ubu po lama. | Todas as pessoas nascem livres, e iguais em dignidade e direitos. Elas têm razão e consciência, e devem agir umas para com as outras com fraternidade. |
 | Na bito kre na bime la na olivo pa da kahe. Nus ma ilo bo ulifa: lozu bola, priko, bute lu boti, kihe, lizi, hari, ki bo ari, ke bo kre. | Todas as pessoas têm todos os direitos e todas as liberdades deste texto. Nada pode fazê-las diferentes: a raça, a cor, ser homem ou mulher, a língua, a religião, a opinião, onde nasceram, o que têm. |
 | Na bito kre bime pu biro, olivo la eflivi. | Todas as pessoas têm direito à vida, à liberdade e à proteção. |
 | Nu bito ma gi ovilo pa nim. Ufa olivo gi mu: num ma ikri lu irki bito. | Nenhuma pessoa pode ser presa a alguém. O oposto da liberdade é proibido: ninguém pode comprar ou vender pessoas. |
-| Num ma irka huma, lu hume vi irda bumu. | Ninguém pode receber tortura, nem castigo que destrói a dignidade. |
+| Num ma irka huma, lu hume vi urda bumu. | Ninguém pode receber tortura, nem castigo que destrói a dignidade. |
 | Apa, na bito kre bime pu gi bito yes bamo. | Em toda parte, todas as pessoas têm o direito de ser pessoa diante da lei. |
 | Na bito gi fi yes bamo. Bamo me efli na bito pe ulifa. | Todas as pessoas são iguais diante da lei. A lei deve proteger todas elas, sem diferença. |
 | Li nim umo bime pa bito, bi ma emo heme pu hamo pa dabe. | Se alguém violar um direito de uma pessoa, ela pode pedir reparação ao tribunal do país. |
@@ -26,16 +26,16 @@ Versão simplificada dos direitos humanos. O português é um resumo em linguage
 | Na bito kre fi bime pu agihu himi. Himi me iri osivo, la himu me iri olivo, la fi pu na bito. | Todas as pessoas têm igual direito a um julgamento justo. O julgamento deve ser aberto, e o juiz deve ser livre, e igual para todos. |
 | Na bito gi ohivo, su himi aho oviho pa bo. Himi me akri ohilo pu bo. | Todas as pessoas são inocentes, até o julgamento afirmar a culpa delas. O julgamento deve dar defesa a elas. |
 | Num ma irka hume alu ivi vi bamo to hu omi. | Ninguém pode receber castigo por um ato que a lei não proibia. |
-| Na bito ma uko. Pe bamo, num ma asi pi biro, bola, diso lu koho pa bito. Num ma irba bim bumu. | Todas as pessoas podem guardar segredo. Sem lei, ninguém pode entrar na vida, na família, na casa ou nas mensagens de uma pessoa. Ninguém pode ferir a dignidade dela. |
+| Na bito ma uko. Pe bamo, num ma asi pi biro, bola, diso lu kisosu pa bito. Num ma irba bim bumu. | Todas as pessoas podem guardar segredo. Sem lei, ninguém pode entrar na vida, na família, na casa ou nas mensagens de uma pessoa. Ninguém pode ferir a dignidade dela. |
 | Pi dabe pa obo, na bito ma eda la afli apa. Bo ma isa pa tri dabe, la eyi pu dabe pa obo. | No seu país, todas as pessoas podem ir e morar em toda parte. Podem sair de qualquer país, e voltar ao seu. |
 | Li nim ido bito, bi ma edi iflidi pi efa dabe. Lo oviho hu ma odi pa himi. | Se alguém perseguir uma pessoa, ela pode buscar abrigo em outro país. Mas o culpado não pode fugir do julgamento. |
 | Na bito kre bime pu dabe bola. Pe bamo, num ma ukri bom dabe bola. Bo ma go dabe bola. | Todas as pessoas têm direito a uma nacionalidade. Sem lei, ninguém pode tirar a nacionalidade delas. Elas podem mudar de nacionalidade. |
 | Na beti ma ga lilu, la udri bola. Bo kre fi bime. Num ma ga lilu pe apli. Dabe me efli bola. | Todos os adultos podem se casar e fundar uma família. Eles têm direitos iguais. Ninguém pode se casar sem aceitar. O país deve proteger a família. |
 | Na bito ma kra visi, uvu lu po efa bito. Pe bamo, num ma ukri bom visi. | Todas as pessoas podem ser donas de coisas, por si sós ou com outras pessoas. Sem lei, ninguém pode tirar as coisas delas. |
-| Na bito kre olivo pa kimu, bamu la lizi. Bo ma go lizi. Bo ma eki lizi, la avu lize, uvu lu po efa bito. | Todas as pessoas têm liberdade de pensamento, consciência e religião. Podem mudar de religião. Podem ensinar a religião e fazer o rito, por si sós ou com outras pessoas. |
+| Na bito kre olivo pa kimu, buma la lizi. Bo ma go lizi. Bo ma eki lizi, la avu lize, uvu lu po efa bito. | Todas as pessoas têm liberdade de pensamento, consciência e religião. Podem mudar de religião. Podem ensinar a religião e fazer o rito, por si sós ou com outras pessoas. |
 | Na bito ma ahu la eko po olivo. Bo ma edi, irka la akri keha, pe dufo. | Todas as pessoas podem acreditar e falar com liberdade. Podem buscar, receber e dar informação, sem fronteira. |
 | Na bito ma odu po opizo. Num ma ilo bito plu obli pu vo bito. | Todas as pessoas podem se reunir em paz. Ninguém pode fazer uma pessoa se integrar a um grupo contra a vontade. |
-| Na mubu ma avu mibe pa dabe pa obo, uvu lu epo mebu. Migi pa mabo gi dosu pa mibe. Na mubu kre mubo, la ma uko mubo. | Todos os cidadãos podem fazer o governo do seu país, por si sós ou através de um representante. A vontade do povo é o chão do governo. Todos os cidadãos têm um voto, e podem guardar o voto em segredo. |
+| Na mubu ma avu mibe pa dabe pa obo, uvu lu epo mebu. Migi pa mabo gi dosu pa mibe. Na mubu kre atrikopi, la ma uko atrikopi. | Todos os cidadãos podem fazer o governo do seu país, por si sós ou através de um representante. A vontade do povo é o chão do governo. Todos os cidadãos têm um voto, e podem guardar o voto em segredo. |
 | Na bito kre bime pu eflivi pa mabo. Dabe me evi bo aro po bumu la olivo. | Todas as pessoas têm direito à proteção do povo. O país deve ajudá-las a evoluir com dignidade e liberdade. |
 | Na bito kre bime pu vimo, la ma atri vimo po olivo. Fi vimo me akri fi nama. Nama me gi hu ine pu vami la bim bola. Na vami ma udri vo vami. | Todas as pessoas têm direito ao trabalho, e podem escolher o trabalho com liberdade. Trabalho igual deve dar salário igual. O salário deve ser suficiente para o trabalhador e a família dele. Todos os trabalhadores podem fundar um grupo de trabalhadores. |
 | Na vami kre bime pu uve. Bamo me isi tona pa vimo. Pi ote pa uve, vami me irka nama. | Todos os trabalhadores têm direito a descansar. A lei deve delimitar as horas de trabalho. No dia de descansar, o trabalhador deve receber salário. |
@@ -44,4 +44,4 @@ Versão simplificada dos direitos humanos. O português é um resumo em linguage
 | Na bito ma oku kivi, kavi la keyi. Kavu la kiyu kre bime pu kavo la kiyo pa obo. | Todas as pessoas podem compartilhar a cultura, a arte e a ciência. O artista e o cientista têm direito à obra e à pesquisa deles. |
 | Na bito kre bime pu deba vi akri na bime pa da kahe. | Todas as pessoas têm direito a um mundo que dá todos os direitos deste texto. |
 | Na bito kre bimo pu mabo pa obo. Bamo ma isi olivo, ufu pu efli olivo pa efa bito. | Todas as pessoas têm dever para com o seu povo. A lei pode delimitar a liberdade, só para proteger a liberdade de outras pessoas. |
-| Pi da kahe, nus akri bime pu irda bime pa nim. | Neste texto, nada dá o direito de destruir os direitos de alguém. |
+| Pi da kahe, nus akri bime pu urda bime pa nim. | Neste texto, nada dá o direito de destruir os direitos de alguém. |

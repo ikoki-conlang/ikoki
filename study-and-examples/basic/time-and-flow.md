@@ -75,7 +75,7 @@ Tense counts until the end of the sentence. A story can open with *To.* alone an
 |---|---|
 | Ba oki atu ire. | I read before sleeping. |
 | Ba afli ada sa duno tonu. | I have lived here for ten years. |
-| Te adi pi duno tene. | I will arrive in ten minutes. |
+| Te adi pi duno tonaru. | I will arrive in ten minutes. |
 
 ## Clock and calendar
 

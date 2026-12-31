@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 ## Overview
 
@@ -20,8 +20,8 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 121 |
 | Opposite without degree | oCiCo | open and closed | 66 |
 | Palindromes | the same backwards | ideas with no opposite and no degree | 52 |
-| Names | CVCV | things, people, places | 3,329 |
-| Longer words | root and ending, and others | what is more specific | 1,539 |
+| Names | CVCV | things, people, places | 3,308 |
+| Longer words | root and ending, and others | what is more specific | 1,560 |
 | Compounds | two or more words | series such as months and trees | 402 |
 
 ## How a brick is built
@@ -59,7 +59,7 @@ Ten words come from one pair of consonants:
 
 A trick to remember the sides: on the positive side the consonants follow the alphabet (*amiru*, M before R), and on the other side they run against it (*urima*).
 
-Pairs without degrees use only the I: *orivo* alive, *oviro* dead.
+Pairs without degrees use only the I: *obiro* alive, *oribo* dead.
 
 ## The other five-letter frames
 

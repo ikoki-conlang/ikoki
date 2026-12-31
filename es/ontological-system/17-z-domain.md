@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -61,9 +61,8 @@ Altura y ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zaga* logos | *zage* providencia | *zagi* cosmos |  | *zagu* caos primordial |
-| **E** | *zega* resonancia |  | *zegi* vibración |  | *zegu* inmovilidad |
+| **E** | *zega* resonancia |  | *zegi* vibración, frecuencia |  | *zegu* inmovilidad |
 | **I** | *ziga* polo positivo |  | *zigi* polaridad |  | *zigu* polo negativo |
-| **O** | *zoga* flujo |  |  |  | *zogu* reflujo |
 | **U** | *zuga* macrocosmos |  | *zugi* correspondencia |  | *zugu* microcosmos |
 
 **Palabras más largas:** *zegivi* vibrar.
@@ -119,7 +118,6 @@ Altura y lugar.
 | Palabra | Significado | Al revés | Significado |
 |---|---|---|---|
 | *amizu* | querido | *uzima* | detestado |
-| *anizu* | alto | *uzina* | bajo |
 | *asizu* | pesado | *uzisa* | liviano |
 | *axizu* | transparente | *uzixa* | opaco |
 | *arizu* | visible | *uzira* | invisible |

@@ -38,7 +38,7 @@ Read both parts aloud, then change the names, the place and the time.
 | Ahi! Uku ma ade ada? | Hello! Can you come here? |
 | Ha. Gi ki? | Yes. Where are you? |
 | Ba gi yes dopu. | I am in front of the market. |
-| Te adi pi duno tene. Mi eda ki? | I will arrive in ten minutes. Where do you want to go? |
+| Te adi pi duno tonaru. Mi eda ki? | I will arrive in ten minutes. Where do you want to go? |
 | Pu diye. Uku ne xiva iri? | To the hospital. Is there a lot of traffic? |
 | No. Abe te iye, uta ixo. | Little. We will go forward, then left. |
 | Iga ada. Igli! | Stop here. Thank you! |

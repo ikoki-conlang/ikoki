@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ Sentimento e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* partido | *mabe* sociedade | *mabi* soberania | *mabo* povo | *mabu* eleição |
+| **A** | *maba* partido | *mabe* sociedade | *mabi* soberania | *mabo* povo |  |
 | **E** | *meba* parlamento | *mebe* gabinete, de governo | *mebi* política | *mebo* conselho | *mebu* representante |
 | **I** | *miba* império | *mibe* governo | *mibi* república | *mibo* prefeitura |  |
 | **O** | *moba* governante, rei | *mobe* aliança, união | *mobi* associação | *mobo* sindicato |  |
-| **U** |  |  | *mubi* participação | *mubo* voto | *mubu* cidadão |
+| **U** |  |  | *mubi* participação |  | *mubu* cidadão |
 
-**Palavras maiores:** *mabohamo* júri popular, *mabokeyi* sociologia, *mabuvi* eleger, *mebuvi* representar, *mibevi* governar, *mobagimebi* enxadrista, jogador de xadrez, *mubodu* urna, *mubovi* votar.
+**Palavras maiores:** *mabohamo* júri popular, *mabokeyi* sociologia, *mabovido* ônibus, *mebuvi* representar, *mibevi* governar, *mobagimebi* enxadrista, jogador de xadrez.
 
 ## M-M: Mentalidade
 
@@ -127,7 +127,7 @@ Sentimento e forma.
 | **I** |  |  | *misi* sensação | *miso* incômodo | *misu* sofrer |
 | **O** |  |  | *mosi* tensão | *moso* ansiedade |  |
 
-**Palavras maiores:** *mesidovu* relacionamento, *misovi* incomodar.
+**Palavras maiores:** *mesidovu* relacionamento, *mesiseki* emoji, emote, *misovi* incomodar.
 
 ## M-D: Cargos e territórios
 
@@ -151,7 +151,8 @@ Sentimento e vínculos.
 |---|---|---|---|---|---|
 | **A** | *mala* democracia |  | *mali* regime político |  | *malu* ditadura |
 | **E** | *mela* independência | *mele* autonomia |  | *melo* dependência | *melu* colônia |
-| **U** | *mula* rebelião | *mule* greve | *muli* protesto | *mulo* petição |  |
+| **I** |  |  | *mili* greve |  |  |
+| **U** | *mula* rebelião |  | *muli* protesto | *mulo* petição |  |
 
 **Palavras maiores:** *malubi* ditador, *meluvi* colonizar, *mulibi* ativista, *mulivi* protestar.
 

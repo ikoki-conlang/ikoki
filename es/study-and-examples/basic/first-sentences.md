@@ -10,7 +10,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 
 | ikoki | Español |
 |---|---|
-| Afimu tone! | ¡Buenos días! |
+| Afimu tuza! | ¡Buenos días! |
 | Afimu eto! | ¡Buenas noches! |
 | Ba ake. | Yo sé. |
 | Hu ake. | Yo no sé. |
@@ -69,7 +69,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Bi gi urima. | Ella está triste. |
 | Bi gi uriba. | Él está enfermo. |
 | Bi gi akiru. | Ella es bonita. |
-| Bi gi anizu. | Él es alto. |
+| Bi gi aniru. | Él es alto. |
 | Bi gi akimu. | Ella es inteligente. |
 | Bo to adi. | Ellos llegaron. |
 | Bo ire. | Ellos duermen. |
@@ -154,7 +154,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Uku mi priso? | ¿Quieres café? |
 | Uku be gi afimu? | ¿Estás bien? |
 | Veyu gi ki? | ¿Dónde está la llave? |
-| Oko nevi da? | ¿Cuánto cuesta esto? |
+| Oko namenesu da? | ¿Cuánto cuesta esto? |
 | Mi bavu proyu. | Quiero comer pan. |
 | Hu mi proxa. | No quiero sopa. |
 | Ba gle gori. | Me gusta la música. |
@@ -168,7 +168,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Boto buhi promo. | El niño bebe jugo. |
 | Bi buhi utida pruse. | Ella bebe leche fría. |
 | To ikri kahe. | Compré un libro. |
-| To udi vedo. | Perdí el autobús. |
+| To udi mabovido. | Perdí el autobús. |
 | Bi to asu dato. | Ella abrió la ventana. |
 | To eri ito. | Me desperté temprano. |
 | Abo eda pu diso. | Vamos a casa. |
@@ -208,7 +208,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | To aise vibe. | Lavé la ropa. |
 | To usa dato. | Cerré la ventana. |
 | To bri sofi prado. | Vi un pájaro azul. |
-| Ba buhi priso pi tone. | Bebo café por la mañana. |
+| Ba buhi priso pi tuza. | Bebo café por la mañana. |
 | Ba evu pi eto. | Trabajo por la noche. |
 | Ba oki atu ire. | Leo antes de dormir. |
 | Kre erimo pa be. | Te extraño. |
@@ -242,7 +242,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Priso gi adetu. | El café está muy caliente. |
 | Proyu gi zes doya. | El pan está encima de la mesa. |
 | Beri to adi ito. | El médico llegó temprano. |
-| Vedo to iga ada. | El autobús se detuvo aquí. |
+| Mabovido to iga ada. | El autobús se detuvo aquí. |
 | Kahe gi ageku. | El libro es muy interesante. |
 | Dumo gi usiba. | El cuarto está oscuro. |
 | Dora gi sofi. | El cielo está azul. |
@@ -254,7 +254,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Duse gi ademu. | La cama es muy cómoda. |
 | Bam bale gi uriba. | Mi madre está enferma. |
 | Bam belu evu gre. | Mi padre trabaja mucho. |
-| Bam bulo gi anizu. | Mi hermano es alto. |
+| Bam bulo gi aniru. | Mi hermano es alto. |
 | Bam buba gle gori. | A mi hija le gusta la música. |
 | Bam balo kezivi kezi. | Mi abuelo cuenta historias. |
 | Bam vido gi utifa. | Mi auto es viejo. |
@@ -275,13 +275,13 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Vofi pri ogi. | El pasajero está esperando. |
 | Vofi to ika vola. | El pasajero olvidó la maleta. |
 | Vido gi pe pelu. | El auto no tiene gasolina. |
-| Kuhi gi safi. | El semáforo está en rojo. |
+| Sekikuho gi safi. | El semáforo está en rojo. |
 | Ope xe pi debo. | Gira a la derecha en la esquina. |
 | Ado devi gi oviso. | La próxima calle está cerrada. |
 | Vuda gi epa ada. | El aeropuerto queda lejos de aquí. |
 | Ba ode pi eto. | Conduzco de noche. |
 | Ba gle ode. | Me gusta conducir. |
-| Nema gi anezu. | El precio es muy alto. |
+| Nema gi aneru. | El precio es muy alto. |
 | Name to ita. | El dinero se acabó. |
 | Bi to tavo oxiko. | Ella resolvió el problema. |
 | Bi to toso gre. | Él tardó mucho. |
@@ -384,9 +384,9 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Bi to ikri afitu vibe pu gemi. | Ella compró ropa nueva para la fiesta. |
 | Bi behi, ko gi amiru. | Ella canta cuando está feliz. |
 | Bi to hu ade, alu gi uriba. | Ella no vino porque está enferma. |
-| Bi gi fe anizu efe bulo. | Ella es más alta que su hermano. |
+| Bi gi fe aniru efe bulo. | Ella es más alta que su hermano. |
 | Bi to ihi vi te adi oti. | Ella dijo que va a llegar tarde. |
-| Bi evu pi tone la kesivi pi eto. | Él trabaja por la mañana y estudia por la noche. |
+| Bi evu pi tuza la kahevi pi eto. | Él trabaja por la mañana y estudia por la noche. |
 | Bi mi ike gorivi goge. | Él quiere aprender a tocar el piano. |
 | Bi to udi veyu pa diso. | Él perdió la llave de casa. |
 | Bi to kalovi ba uzita pi eto. | Él me llamó anoche. |
@@ -438,7 +438,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Xiva gi umifa, alu telu to izu. | El tráfico está mal porque llovió. |
 | To iga vido ape dopu. | Paré el auto cerca del mercado. |
 | Ope xo uta dovu. | Gira a la izquierda después del puente. |
-| Ba evu pi tone, pi tino la pi eto. | Trabajo por la mañana, por la tarde y por la noche. |
+| Ba evu pi tuza, pi tino la pi eto. | Trabajo por la mañana, por la tarde y por la noche. |
 | Li be kre uno oxiko, ba ma evi. | Si tienes un problema, puedo ayudar. |
 | Li gi utida, usa dato. | Si hace frío, cierra la ventana. |
 | Alimu gi anisu efe umila. | La valentía es más grande que el miedo. |
@@ -447,9 +447,9 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Bi kre ne name, lo hu iri amiru. | Él tiene mucho dinero, pero no es feliz. |
 | Kre ahizu vi bi te adi. | Estoy seguro de que ella va a llegar. |
 | Abo to tavo oxiko pe lumo. | Resolvimos el problema sin ayuda. |
-| Bi kesivi gori, la bi gorivi goge afemu. | Ella estudia música y toca el piano muy bien. |
+| Bi kahevi gori, la bi gorivi goge afemu. | Ella estudia música y toca el piano muy bien. |
 | Bam boli mi gimo gimehi po ba. | Mi hijo quiere jugar ajedrez conmigo. |
-| Fa anizu boto pa dako gi bam bulo. | El niño más alto de la escuela es mi hermano. |
+| Fa aniru boto pa dako gi bam bulo. | El niño más alto de la escuela es mi hermano. |
 | Da diso gi fe utifa efe devi. | Esta casa es más vieja que la calle. |
 | To ika ki ba to aisu veyu. | Olvidé dónde puse la llave. |
 | Bi hu ake vi ba gi ada. | Él no sabe que estoy aquí. |

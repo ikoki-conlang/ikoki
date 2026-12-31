@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.060a_
+_Version 0.061a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantity and feeling.
 | **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase | *nomu* customer, buyer |
 | **U** |  | *nume* to owe money | *numi* debt | *numo* to pay | *numu* debtor |
 
-**Longer words:** *namekime* capitalism, *namekopi* payment slip, *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
+**Longer words:** *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
 
 ## N-G: Signal and network
 
@@ -117,11 +117,11 @@ Quantity and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nava* assets, estate | *nave* credit | *navi* resource | *navo* expense |  |
-| **E** |  | *neve* fee, rate | *nevi* cost | *nevo* discount | *nevu* exemption |
+| **E** |  | *neve* fee, rate |  | *nevo* discount | *nevu* exemption |
 | **I** | *niva* inheritance | *nive* abundance, plenty | *nivi* stock, inventory |  | *nivu* null, void |
 | **O** | *nova* tax | *nove* donation | *novi* property | *novo* loan | *novu* rent |
 
-**Longer words:** *navevi* to finance, *nevivi* to charge, *nevovi* to haggle, to bargain, *nivavi* to inherit, *novakopi* sales receipt, *novevi* to donate, *novuvi* to rent.
+**Longer words:** *navevi* to finance, *nevovi* to haggle, to bargain, *nivavi* to inherit, *novakopi* sales receipt, *novevi* to donate, *novuvi* to rent.
 
 ## N-R: Relations between numbers
 
@@ -141,7 +141,7 @@ Quantity and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* majority | *nasi* quantity | *naso* part | *nasu* rest, remainder, balance (of an account) |
+| **A** | *nasa* total | *nase* majority | *nasi* quantity | *naso* part |  |
 | **E** |  | *nese* length | *nesi* size | *neso* pair | *nesu* weight |
 | **I** | *nisa* kilometer | *nise* meter | *nisi* measure | *niso* centimeter | *nisu* millimeter |
 | **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
@@ -167,9 +167,10 @@ Quantity and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naha* exponent |  | *nahi* mathematical operation |  | *nahu* square root |
+| **A** | *naha* exponent, power (math) |  | *nahi* mathematical operation |  | *nahu* square root |
 | **E** | *neha* even number |  |  |  | *nehu* odd number |
-| **I** | *niha* multiple |  | *nihi* percentage | *niho* decimal point | *nihu* fraction |
+| **I** | *niha* multiple |  | *nihi* percentage |  | *nihu* fraction |
+| **U** | *nuha* decimal point |  |  |  |  |
 
 **Longer words:** *nahavi* to raise to a power.
 
@@ -254,7 +255,7 @@ Quantity and height.
 |---|---|---|---|
 | *abinu* | generous | *uniba* | selfish |
 | *anisu* | big | *usina* | small |
-| *anizu* | tall | *uzina* | short (in height) |
+| *aniru* | tall | *urina* | short (in height) |
 | *anixu* | wide | *uxina* | narrow |
 | *aniyu* | deep | *uyina* | shallow |
 | *anivu* | smooth | *uvina* | rough |

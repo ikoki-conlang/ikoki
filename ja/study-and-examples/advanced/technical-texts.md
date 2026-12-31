@@ -15,23 +15,23 @@
 | Himi opi di mizova bito. | それについての判断が人の心を乱します。 |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | 賢い人は起こることを望みます。望むことが起こるのを待ちません。 |
 | Da gi meza. | これが運命への愛です。 |
-| Pi tone, bi komivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 |
+| Pi tuza, bi komivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 |
-| Oviro hu gi mozu: di gi naso pa diri. | 死は悪ではありません：自然の一部です。 |
-| Abihu gi ufu moza. Nasu gi mozi. | 徳だけが善です。残りはどちらでもないものです。 |
+| Oribo hu gi mozu: di gi naso pa dari. | 死は悪ではありません：自然の一部です。 |
+| Abihu gi ufu moza. Enisi gi mozi. | 徳だけが善です。残りはどちらでもないものです。 |
 
-## 地図と領土 · Kapo La Dabi
+## 地図と領土 · Kapo La Daba
 
 | ikoki | 日本語 |
 |---|---|
-| Atu, siki to ibri hera. | はじめ、像は現実を映していました。 |
-| Uta, di to irbi hera. | 次に、像は現実を隠しました。 |
-| Uta, di to irbi vi nu hera to iri. | それから、現実がないことを隠しました。 |
+| Atu, siki to ibri haru. | はじめ、像は現実を映していました。 |
+| Uta, di to irbi haru. | 次に、像は現実を隠しました。 |
+| Uta, di to irbi vi nu haru to iri. | それから、現実がないことを隠しました。 |
 | Ti, di kre lami po nus. Di gi sahu. | 今、像は何とも関係がありません。それはシミュラークルです。 |
-| Kapo ade atu dabi. | 地図は領土に先立ちます。 |
+| Kapo ade atu daba. | 地図は領土に先立ちます。 |
 | Ka aima sahi aima magi. | 記号を操る者が欲望を操ります。 |
 | Ahiru mava hu aipu: di sihivi. | 本当の力は強いません：誘惑します。 |
-| Di adri kezi, la bito asi epi di. | 物語を作り、人々がその中に入ります。 |
+| Di adru kezi, la bito asi epi di. | 物語を作り、人々がその中に入ります。 |
 
 ## 形而上学 · Kaza
 
@@ -42,10 +42,10 @@
 | Nas go, lo nis ge. | すべては変わりますが、何かは残ります。 |
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | 種は可能性としての木です。木は現実になった種です。 |
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 |
-| Zuga la zugu kre fi gefi. | 大宇宙と小宇宙は同じリズムを持っています。 |
+| Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 |
 | Nas zegivi, nus gi ve iga. | すべては震え、止まっているものはありません。 |
-| Na yeli kre zoga la zogu. | どの潮にも、満ち引きがあります。 |
-| Kuhi hu gi visi. | 記号は物そのものではありません。 |
+| Na yeli kre edadave la eyidave. | どの潮にも、満ち引きがあります。 |
+| Sekikuho hu gi visi. | 記号は物そのものではありません。 |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
 
 ## 病院で · Pi Diye
@@ -59,7 +59,7 @@
 | Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | すべてうまくいけば、月曜日に退院します。 |
-| Prodabeka hu gi beka: praka hu iro boro. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 |
+| Prodabeka hu gi beka: praka hu iro bari. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 |
 
 ## 法廷で · Pi Hamo
 
@@ -81,11 +81,11 @@
 |---|---|
 | Hu ake kakivi, lo kre kime. | プログラミングはできませんが、アイデアがあります。 |
 | Ba iko keta pu kute. | AIエージェントにプロンプトを書きます。 |
-| Di airu koni, la ba gekivi. | それがコードを作り、私がテストします。 |
-| Kani kokevi. | プログラムが固まります。 |
+| Di aiyo koni, la ba gekivi. | それがコードを作り、私がテストします。 |
+| Kanekoni kokevi. | プログラムが固まります。 |
 | Ba afaluvi koki, la opu di pi heki. | バグをコピーして、チャットに貼りつけます。 |
 | Kute idu koki, la ivu di. | AIエージェントがバグを見つけて、直します。 |
-| Ti, kani gevovi. | 今、プログラムは動きます。 |
+| Ti, kanekoni gevovi. | 今、プログラムは動きます。 |
 | Ba avu uno afaluse. | 私はバックアップをとります。 |
 | Kemu: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 |
 | Alu da, ba kla gekovi hori. | だから、私はいつも結果を確かめます。 |
@@ -95,8 +95,8 @@
 | ikoki | 日本語 |
 |---|---|
 | Mu kexivi pi upifa koli. | 知らないリンクをクリックしないで。 |
-| Duha hu emo kenu epo koho. | 銀行はメッセージでパスワードを聞きません。 |
-| Li koho kre igo, da dri gi koxo. | 急がせるメッセージは、詐欺かもしれません。 |
+| Duha hu emo kenu epo kisosu. | 銀行はメッセージでパスワードを聞きません。 |
+| Li kisosu kre igo, da dri gi koxo. | 急がせるメッセージは、詐欺かもしれません。 |
 | Kro asixu kenu, ulifa pi na uno kene. | 長くて、サイトごとに違うパスワードを使って。 |
 | Kilevi kalo la kane. | 電話とコンピューターを更新して。 |
 | Li nim kixuvi kane, aifu kenu. | だれかがコンピューターに侵入したら、パスワードを変えて。 |
@@ -108,7 +108,7 @@
 | Zido une zativi dure. | 地球は太陽の周りを回ります。 |
 | Zata gi uno tonu, la zatu gi uno ote. | 公転一回は一年で、自転一回は一日です。 |
 | Daro zativi zido une. | 月は地球の周りを回ります。 |
-| Zare pa dure adi pi inu tene. | 太陽の光は八分で届きます。 |
+| Zare pa dure adi pi inu tonaru. | 太陽の光は八分で届きます。 |
 | Zeta hu gi uno tine: di gi dula. | 光年は時間ではありません：距離です。 |
 | Pi xis zada, zudu iri. | 銀河の中心には、ブラックホールがあります。 |
 | Hifu zare hu odi pa di. | 光さえもそこから逃げられません。 |
@@ -120,7 +120,7 @@
 |---|---|
 | Na privi kre privo. | どの生き物にも細胞があります。 |
 | Yara efli privo. | 細胞膜は細胞を守ります。 |
-| Yaro irko yaru. | 細胞核はDNAをしまっています。 |
+| Yiri irko yaru. | 細胞核はDNAをしまっています。 |
 | Yaru gi kipu pu besu. | DNAは体への指示です。 |
 | Provo go kipu. | 突然変異は指示を変えます。 |
 | Kli, provo evi priva. | 突然変異は、ときどき種を助けます。 |
@@ -131,7 +131,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Kiyu kre uno uziha. | 科学者は疑問を持っています。 |
-| Bi adri kiru. | 彼は仮説を立てます。 |
+| Bi adru kiru. | 彼は仮説を立てます。 |
 | Bi avu kiye, la isivi nas. | 彼は実験をして、すべてを測ります。 |
 | Li hori gi efa, bi go kiru, hu hori. | 結果が違えば、結果ではなく仮説を変えます。 |
 | Kira hu gi hiru: di kre hire. | 理論は推測ではありません：証拠があります。 |
@@ -159,7 +159,7 @@
 | Uno goyi kre une gihi, lu fe. | 和音には三つ以上の音があります。 |
 | Sa gihi uno su gihi une, gayi gi gaye une. | ドからミまでの音程は長三度です。 |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | ドからソまでの音程は完全五度です。 |
-| Giya adri mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 |
+| Giya adru mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 |
 | Gofu hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 |
 | Guyu aiha diso, la asu efa desi. | 偽終止は家を約束して、別のドアを開けます。 |
 

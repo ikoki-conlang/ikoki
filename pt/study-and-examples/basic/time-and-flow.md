@@ -75,7 +75,7 @@ O tempo vale até o fim da frase. Uma história pode abrir com *To.* sozinho e f
 |---|---|
 | Ba oki atu ire. | Eu leio antes de dormir. |
 | Ba afli ada sa duno tonu. | Moro aqui há dez anos. |
-| Te adi pi duno tene. | Eu vou chegar em dez minutos. |
+| Te adi pi duno tonaru. | Eu vou chegar em dez minutos. |
 
 ## Relógio e calendário
 

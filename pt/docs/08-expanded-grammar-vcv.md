@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · Português · [Español](../../es/docs/08-expanded-grammar-vcv.md) · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versão 0.060a_
+_Versão 0.061a_
 
 ## A forma
 
@@ -268,7 +268,7 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 | **A** |  |  | *akli* dar energia |  |  |
 | **E** |  |  | *ekli* agitar |  |  |
 | **I** |  |  | *ikli* resistir |  |  |
-| **O** |  |  | *okli* apoiar |  |  |
+| **O** |  |  | *oklu* apoiar |  |  |
 | **U** |  |  | *ukli* ligar |  |  |
 
 ### KR
@@ -296,7 +296,7 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *abra* sentir |  | *abri* acariciar |  |  |
-| **E** |  |  | *ebri* soar |  |  |
+| **E** |  |  | *ebru* soar |  |  |
 | **I** |  |  | *ibri* mostrar |  |  |
 | **O** |  |  | *obri* perfumar |  |  |
 | **U** |  |  | *ubri* adoçar |  |  |
@@ -325,13 +325,13 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *irba* machucar | *irbe* silenciar | *irbi* esconder | *irbo* feder | *irbu* amargar |
+| **I** | *irba* machucar | *urbe* silenciar | *irbi* esconder | *irbo* feder | *irbu* amargar |
 
 ### RD
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *irda* destruir | *irde* reduzir | *irdi* frustrar | *irdo* decompor | *irdu* extinguir |
+| **I** | *urda* destruir | *irde* reduzir | *irdi* frustrar | *irdo* decompor | *irdu* extinguir |
 
 ### RF
 
@@ -387,7 +387,7 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *adri* criar |  |  |
+| **A** |  |  | *adru* criar |  |  |
 | **E** |  |  | *edri* expandir |  |  |
 | **I** |  |  | *idri* realizar |  |  |
 | **O** |  |  | *odri* compor |  |  |
@@ -415,7 +415,7 @@ Cada par de consoantes tem o seu espelho: KR e RK, PL e LP.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *ilka* esgotar | *ilke* acalmar | *ilki* ceder | *ilko* derrubar | *ilku* desligar |
+| **I** | *ilka* esgotar | *ilke* acalmar | *ilki* ceder | *ulko* derrubar | *ilku* desligar |
 
 ### LP
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · Español · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versión 0.060a_
+_Versión 0.061a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Lado y hacer.
 | **O** | *xova* polea | *xove* correa | *xovi* transmisión (mecánica) | *xovo* rodamiento | *xovu* engranaje |
 | **U** | *xuva* resorte |  | *xuvi* suspensión del auto | *xuvo* neumático, llanta | *xuvu* amortiguador |
 
-**Palabras más largas:** *xevihi* brújula, *xiviri* burro (el animal), *xivivi* transportar, *xuvovi* derrapar, patinar con el auto.
+**Palabras más largas:** *xevihi* brújula, *xiviri* burro (el animal), *xivivi* transportar, *xivovibe* falda, *xuvovi* derrapar, patinar con el auto.
 
 ## X-S: Ejes del espacio
 

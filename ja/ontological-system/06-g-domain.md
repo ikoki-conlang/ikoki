@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.060a_
+_バージョン0.061a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -170,8 +170,7 @@ _バージョン0.060a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gafa* チャンピオン |  |  |  |  |
-| **E** |  |  | *gefi* リズム |  |  |
+| **A** | *gafa* チャンピオン |  | *gafi* リズム |  |  |
 | **I** | *gifa* 半音階 | *gife* 全音階 | *gifi* 音階 | *gifo* 五音音階 | *gifu* アルペジオ |
 | **O** | *gofa* 協和音 |  | *gofi* 和声、ハーモニー |  | *gofu* 不協和音 |
 | **U** | *gufa* 上行する旋律 |  | *gufi* メロディー、旋律 |  | *gufu* 下行する旋律 |

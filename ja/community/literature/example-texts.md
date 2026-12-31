@@ -19,7 +19,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Afimu tone! | おはようございます！ | Good morning! |
+| Afimu tuza! | おはようございます！ | Good morning! |
 | Afimu eto! | おやすみなさい！ | Good night! |
 | Ba ake. | 知っています。 | I know. |
 | Hu ake. | 知りません。 | I don't know. |
@@ -78,7 +78,7 @@
 | Bi gi urima. | 彼は悲しんでいます。 | She is sad. |
 | Bi gi uriba. | 彼は病気です。 | He is sick. |
 | Bi gi akiru. | 彼女は美しいです。 | She is beautiful. |
-| Bi gi anizu. | 彼は背が高いです。 | He is tall. |
+| Bi gi aniru. | 彼は背が高いです。 | He is tall. |
 | Bi gi akimu. | 彼女は頭がいいです。 | She is intelligent. |
 | Bo to adi. | 彼らは着きました。 | They arrived. |
 | Bo ire. | 彼らは眠ります。 | They sleep. |
@@ -163,7 +163,7 @@
 | Uku mi priso? | コーヒーはいかがですか？ | Do you want coffee? |
 | Uku be gi afimu? | お元気ですか？ | Are you well? |
 | Veyu gi ki? | かぎはどこですか？ | Where is the key? |
-| Oko nevi da? | これはいくらですか？ | How much does this cost? |
+| Oko namenesu da? | これはいくらですか？ | How much does this cost? |
 | Mi bavu proyu. | パンが食べたいです。 | I want to eat bread. |
 | Hu mi proxa. | スープはいりません。 | I don't want soup. |
 | Ba gle gori. | 私は音楽が好きです。 | I like music. |
@@ -177,7 +177,7 @@
 | Boto buhi promo. | 男の子がジュースを飲みます。 | The boy drinks juice. |
 | Bi buhi utida pruse. | 彼女は冷たい牛乳を飲みます。 | She drinks cold milk. |
 | To ikri kahe. | 本を買いました。 | I bought a book. |
-| To udi vedo. | バスに乗り遅れました。 | I missed the bus. |
+| To udi mabovido. | バスに乗り遅れました。 | I missed the bus. |
 | Bi to asu dato. | 彼女は窓を開けました。 | She opened the window. |
 | To eri ito. | 早く目が覚めました。 | I woke up early. |
 | Abo eda pu diso. | 私たちは家に帰ります。 | We are going home. |
@@ -251,7 +251,7 @@
 | Priso gi adetu. | コーヒーはとても熱いです。 | The coffee is very hot. |
 | Proyu gi zes doya. | パンはテーブルの上にあります。 | The bread is on the table. |
 | Beri to adi ito. | 医者は早く着きました。 | The doctor arrived early. |
-| Vedo to iga ada. | バスがここに止まりました。 | The bus stopped here. |
+| Mabovido to iga ada. | バスがここに止まりました。 | The bus stopped here. |
 | Kahe gi ageku. | この本はとてもおもしろいです。 | The book is very interesting. |
 | Dumo gi usiba. | 部屋は暗いです。 | The room is dark. |
 | Dora gi sofi. | 空は青いです。 | The sky is blue. |
@@ -263,7 +263,7 @@
 | Duse gi ademu. | ベッドはとても快適です。 | The bed is very comfortable. |
 | Bam bale gi uriba. | 母は病気です。 | My mother is sick. |
 | Bam belu evu gre. | 父はたくさん働きます。 | My father works a lot. |
-| Bam bulo gi anizu. | 私の兄は背が高いです。 | My brother is tall. |
+| Bam bulo gi aniru. | 私の兄は背が高いです。 | My brother is tall. |
 | Bam buba gle gori. | 私の娘は音楽が好きです。 | My daughter likes music. |
 | Bam balo kezivi kezi. | 祖父は物語を話します。 | My grandfather tells stories. |
 | Bam vido gi utifa. | 私の車は古いです。 | My car is old. |
@@ -284,13 +284,13 @@
 | Vofi pri ogi. | 乗客が待っています。 | The passenger is waiting. |
 | Vofi to ika vola. | 乗客がスーツケースを忘れました。 | The passenger forgot the suitcase. |
 | Vido gi pe pelu. | 車はガソリンがありません。 | The car is out of gas. |
-| Kuhi gi safi. | 信号は赤です。 | The traffic light is red. |
+| Sekikuho gi safi. | 信号は赤です。 | The traffic light is red. |
 | Ope xe pi debo. | 角を右に曲がって。 | Turn right at the corner. |
 | Ado devi gi oviso. | 次の通りは通れません。 | The next street is closed. |
 | Vuda gi epa ada. | 空港はここから遠いです。 | The airport is far from here. |
 | Ba ode pi eto. | 私は夜に運転します。 | I drive at night. |
 | Ba gle ode. | 私は運転が好きです。 | I like driving. |
-| Nema gi anezu. | 値段はとても高いです。 | The price is very high. |
+| Nema gi aneru. | 値段はとても高いです。 | The price is very high. |
 | Name to ita. | お金がなくなりました。 | The money ran out. |
 | Bi to tavo oxiko. | 彼女は問題を解決しました。 | She solved the problem. |
 | Bi to toso gre. | 彼はとても遅れました。 | He took a long time. |
@@ -393,9 +393,9 @@
 | Bi to ikri afitu vibe pu gemi. | 彼女はパーティーのために新しい服を買いました。 | She bought new clothes for the party. |
 | Bi behi, ko gi amiru. | 彼女はうれしいとき、歌います。 | She sings when she is happy. |
 | Bi to hu ade, alu gi uriba. | 彼女は病気なので、来ませんでした。 | She didn't come because she is sick. |
-| Bi gi fe anizu efe bulo. | 彼女は兄より背が高いです。 | She is taller than her brother. |
+| Bi gi fe aniru efe bulo. | 彼女は兄より背が高いです。 | She is taller than her brother. |
 | Bi to ihi vi te adi oti. | 彼女は遅く着くと言いました。 | She said that she will arrive late. |
-| Bi evu pi tone la kesivi pi eto. | 彼は朝に働いて、夜に勉強します。 | He works in the morning and studies at night. |
+| Bi evu pi tone la kahevi pi eto. | 彼は朝に働いて、夜に勉強します。 | He works in the morning and studies at night. |
 | Bi mi ike gorivi goge. | 彼はピアノを習いたがっています。 | He wants to learn to play the piano. |
 | Bi to udi veyu pa diso. | 彼は家のかぎをなくしました。 | He lost the house key. |
 | Bi to kalovi ba uzita pi eto. | 彼は昨日の夜、私に電話しました。 | He called me last night. |
@@ -456,9 +456,9 @@
 | Bi kre ne name, lo hu iri amiru. | 彼はお金をたくさん持っていますが、幸せではありません。 | He has a lot of money, but he is not happy. |
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 | I am certain that she will arrive. |
 | Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 | We solved the problem without help. |
-| Bi kesivi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 | She studies music and plays the piano very well. |
+| Bi kahevi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 | She studies music and plays the piano very well. |
 | Bam boli mi gimo gimehi po ba. | 息子は私とチェスをしたがっています。 | My son wants to play chess with me. |
-| Fa anizu boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 | The tallest boy in the school is my brother. |
+| Fa aniru boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 | The tallest boy in the school is my brother. |
 | Da diso gi fe utifa efe devi. | この家は通りより古いです。 | This house is older than the street. |
 | To ika ki ba to aisu veyu. | かぎをどこに置いたか忘れました。 | I forgot where I put the key. |
 | Bi hu ake vi ba gi ada. | 彼は私がここにいることを知りません。 | He doesn't know that I am here. |
@@ -488,8 +488,8 @@
 | To eri ito la to avu priso. | 早く起きて、コーヒーをいれました。 | I woke up early and made coffee. |
 | Uku mi vi ba ikri proyu? | パンを買ってきましょうか？ | Do you want me to buy bread? |
 | To ika valu pi diso. | 家に財布を忘れました。 | I forgot my wallet at home. |
-| Vedo egi gi ve ota. | バスがまた遅れています。 | The bus is late again. |
-| Oko nevi da vibi? | このシャツはいくらですか？ | How much does this shirt cost? |
+| Mabovido egi gi ve ota. | バスがまた遅れています。 | The bus is late again. |
+| Oko namenesu da bifevibe? | このシャツはいくらですか？ | How much does this shirt cost? |
 | Uku ma evi ba po da vola? | このスーツケースを手伝ってもらえますか？ | Can you help me with this suitcase? |
 | Ope xe pi ado debo. | 次の角を右に曲がって。 | Turn right at the next corner. |
 | Li telu izu, abo ge pi diso. | 雨が降ったら、私たちは家にいます。 | If it rains, we stay home. |
@@ -517,14 +517,14 @@
 | Ale vepi, num to ira. | 警察によると、死者はいません。 | According to the police, nobody died. |
 | Pilo to agi izo tizi pi tone. | 今朝、水が引き始めました。 | The water began to go down this morning. |
 | Dako te ge oviso su tano ono. | 学校は金曜日まで閉まります。 | The schools will stay closed until Friday. |
-| Mibe pa debi to aiha kohovi presi, pilo la bure. | 州政府は食料、水、薬を送ると約束しました。 | The state government promised to send food, water and medicine. |
+| Mibe pa debi to aiha kisovi presi, pilo la bure. | 州政府は食料、水、薬を送ると約束しました。 | The state government promised to send food, water and medicine. |
 | Ka mi evi ma uda vibe pu dege. | 手伝いたい人は、体育館に服を持っていけます。 | Anyone who wants to help can take clothes to the gymnasium. |
 | Taka gi fe telu pi tanosodi. | 週末はさらに雨の予報です。 | The forecast is for more rain over the weekend. |
 | Nema pa pelu ahimu te ize pi ado tune. | ガソリンの値段は来月上がりそうです。 | The price of gasoline should go up next month. |
 | Kiyu to aiku zido afa pedi. | 科学者たちは地球に似た惑星を発見しました。 | Scientists discovered a planet similar to Earth. |
-| No mubo to imi mabu. | 少ない票の差で選挙が決まりました。 | The election was decided by a few votes. |
+| No atrikopi to imi atrigemi. | 少ない票の差で選挙が決まりました。 | The election was decided by a few votes. |
 | Vume pa Brasili to ifu gime, uni pu uno. | ブラジル代表は二対一で試合に勝ちました。 | The Brazilian team won the game, two to one. |
-| Daye to irda dupe pi etoti pa tano enu. | 日曜日の明け方、火事で工場が焼けました。 | A fire destroyed a factory in the early hours of Sunday. |
+| Daye to urda dupe pi etoti pa tano enu. | 日曜日の明け方、火事で工場が焼けました。 | A fire destroyed a factory in the early hours of Sunday. |
 | Kare ite gi upifa. | 原因はまだわかっていません。 | The causes are still unknown. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | 大統領は中国へ行き、そこで合意に署名します。 | The president traveled to China, where he will sign an agreement. |
 | Neve pa lavu to izu ve une tihi ogo. | 失業率は三回続けて下がりました。 | The unemployment rate fell for the third time in a row. |
@@ -532,7 +532,7 @@
 | Ekibi to agi mule, pu ifo nama. | 先生たちは、より良い給料を求めてストライキを始めました。 | The teachers began a strike, for better wages. |
 | So ini bito to aivi pi muli. | 千人以上が抗議に参加しました。 | More than a thousand people took part in the protest. |
 | Nim to homavi hixi, lo bi oha hoxi. | 容疑者は逮捕されましたが、罪を否定しています。 | The suspect was arrested, but denies the crime. |
-| Vemi te aili suni vipi. | 会社は社員を二百人雇います。 | The company is going to hire two hundred employees. |
+| Vemi te aili suni vemibi. | 会社は社員を二百人雇います。 | The company is going to hire two hundred employees. |
 | Afitu soku te tisavi pi ado tano una. | 新しい映画は来週の木曜日に公開されます。 | The new movie premieres next Thursday. |
 
 ## レシピ：にんじんケーキ · Presa Pa Pruni
@@ -544,10 +544,10 @@
 | Aisu seli pi vosa. | 生地をボウルに入れます。 | Put the mixture in a bowl. |
 | Osu uni vasi pa promu la uni pa prafa. | 砂糖カップ二杯と小麦粉カップ二杯を加えます。 | Add two cups of sugar and two of flour. |
 | Priyi pe igo su ge anivu. | なめらかになるまで、ゆっくり混ぜます。 | Stir slowly until it is smooth. |
-| Ifa, aisu vuse pa prafu. | 最後に、ベーキングパウダーをスプーン一杯入れます。 | Last, add a spoon of baking powder. |
-| Praye pi aditu erusi ete duna tene. | 熱いオーブンで四十分焼きます。 | Bake in a hot oven for forty minutes. |
-| Pu ake uku di gi odino, aisu vusi pi dali pa presa. | 焼けたかどうかを知るには、ケーキの真ん中にフォークを刺します。 | To know if it is ready, stick a fork in the middle of the cake. |
-| Li vusi isa uyila, presa gi odino. | フォークに何もつかなければ、ケーキはできあがりです。 | If the fork comes out dry, the cake is ready. |
+| Ifa, aisu viseru pa prafu. | 最後に、ベーキングパウダーをスプーン一杯入れます。 | Last, add a spoon of baking powder. |
+| Pruyi pi aditu erusi ete duna tonaru. | 熱いオーブンで四十分焼きます。 | Bake in a hot oven for forty minutes. |
+| Pu ake uku di gi odino, aisu sodivavo pi dali pa presa. | 焼けたかどうかを知るには、ケーキの真ん中にフォークを刺します。 | To know if it is ready, stick a fork in the middle of the cake. |
+| Li sodivavo isa uyila, presa gi odino. | フォークに何もつかなければ、ケーキはできあがりです。 | If the fork comes out dry, the cake is ready. |
 | Imo ure atu uso. | 切る前に冷まします。 | Let it cool before cutting. |
 | Ga pilo prame po gro pruse, la bozo ze. | 少しの牛乳でチョコレートを溶かして、上からかけます。 | Melt the chocolate with a little milk, and pour it on top. |
 
@@ -586,9 +586,9 @@
 | Eko fe pe igo, emo. | もっとゆっくり話してください。 | Speak more slowly, please. |
 | Iki bu ihi da ke pi bem kihe? | これはあなたの言語で何と言いますか？ | How do you say this in your language? |
 | Tona gi oko? | 何時ですか？ | What time is it? |
-| Gi tona duno tene dune pi tone. | 午前十時三十分です。 | It is half past ten in the morning. |
+| Gi tona duno tonaru dune pi tone. | 午前十時三十分です。 | It is half past ten in the morning. |
 | Kre etibo. | 眠いです。 | I am sleepy. |
-| Be kre kimi. | あなたの言うとおりです。 | You are right. |
+| Be kre bibezare. | あなたの言うとおりです。 | You are right. |
 | Eme. | どうでもいいです。 | Whatever. |
 | Te avu da. | これからそうします。 | I am going to do this. |
 | Ama eda afimu. | うまくいきますように。 | I hope it works out. |
@@ -604,7 +604,7 @@
 | Bato mi vi ba iga ki? | お客さま、どこで止めましょうか？ | Where do you want me to stop, sir? |
 | Be ma iga ada si. | ここで止まっていいですよ。 | You can stop right here. |
 | Xiva gi ve iga alu deyo. | 事故で道が止まっています。 | The traffic is stopped because of an accident. |
-| Nevi pa vade to gi duni tra Heali. | 料金は二十レアルでした。 | The trip cost twenty reais. |
+| Namenesu pa vade to gi duni tra Heali. | 料金は二十レアルでした。 | The trip cost twenty reais. |
 | Uku apli kepi? | カードは使えますか？ | Do you accept cards? |
 | Ba eda epo fe uxisa dave. | いちばん短い道を通ります。 | I take the shortest way. |
 | Uku bato efo utida puze lu osivo dato? | お客さま、冷房と窓を開けるのと、どちらがいいですか？ | Do you prefer cold air or an open window, sir? |
@@ -621,7 +621,7 @@
 | Aise vosi atu ire. | 眠る前にお皿を洗って。 | Wash the dishes before sleeping. |
 | Vibe ite gi aliyu. | 服はまだぬれています。 | The clothes are still wet. |
 | Ilku zare ko isa. | 出かけるときは電気を消して。 | Turn off the light when you leave. |
-| Prixe to ilko vesa. | 猫がコップを倒しました。 | The cat knocked over the glass. |
+| Prixe to ulko vesa. | 猫がコップを倒しました。 | The cat knocked over the glass. |
 | Ka te prayi tizi? | 今日はだれが料理しますか？ | Who is going to cook today? |
 
 ## 考えとことわざ · Kime
@@ -631,7 +631,7 @@
 | Ka kre umila hu eda epa. | 恐れる者は遠くへ行けません。 | Those who are afraid do not go far. |
 | Olivo gi fe afihu efe name. | 自由はお金より大切です。 | Freedom is more important than money. |
 | Tine iro oro nas. | 時間はほとんどすべてをいやします。 | Time heals almost everything. |
-| Gi ifo udi uno tene pi biro efe biro pi uno tene. | 一分で命を失うより、人生の一分を失うほうがいいです。 | It is better to lose a minute in life than life in a minute. |
+| Gi ifo udi uno tonaru pi biro efe biro pi uno tonaru. | 一分で命を失うより、人生の一分を失うほうがいいです。 | It is better to lose a minute in life than life in a minute. |
 | Ba ufu ake vi ake nus. | 私が知っているのは、何も知らないということだけです。 | I only know that I know nothing. |
 | Num ari ake. | 知って生まれる人はいません。 | Nobody is born knowing. |
 | Ke hu haxevi ba iru ba. | 私を殺さないものは、私を強くします。 | What does not kill me makes me stronger. |
@@ -652,21 +652,21 @@
 | Da gi meza. | これが運命への愛です。 | This is the love of fate. |
 | Pi tone, bi komivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 | In the morning, she imagines the difficulties of the day. |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 | At night, she examines what she did. |
-| Oviro hu gi mozu: di gi naso pa diri. | 死は悪ではありません：自然の一部です。 | Death is not an evil: it is part of nature. |
-| Abihu gi ufu moza. Nasu gi mozi. | 徳だけが善です。残りはどちらでもないものです。 | Virtue is the only good. The rest is indifferent. |
+| Oribo hu gi mozu: di gi naso pa dari. | 死は悪ではありません：自然の一部です。 | Death is not an evil: it is part of nature. |
+| Abihu gi ufu moza. Enisi gi mozi. | 徳だけが善です。残りはどちらでもないものです。 | Virtue is the only good. The rest is indifferent. |
 
-## 地図と領土 · Kapo La Dabi
+## 地図と領土 · Kapo La Daba
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Atu, siki to ibri hera. | はじめ、像は現実を映していました。 | Before, the image showed reality. |
-| Uta, di to irbi hera. | 次に、像は現実を隠しました。 | Then, it hid reality. |
-| Uta, di to irbi vi nu hera to iri. | それから、現実がないことを隠しました。 | Then, it hid that no reality existed. |
+| Atu, siki to ibri haru. | はじめ、像は現実を映していました。 | Before, the image showed reality. |
+| Uta, di to irbi haru. | 次に、像は現実を隠しました。 | Then, it hid reality. |
+| Uta, di to irbi vi nu haru to iri. | それから、現実がないことを隠しました。 | Then, it hid that no reality existed. |
 | Ti, di kre lami po nus. Di gi sahu. | 今、像は何とも関係がありません。それはシミュラークルです。 | Now, it has no relation to anything. It is a simulacrum. |
-| Kapo ade atu dabi. | 地図は領土に先立ちます。 | The map comes before the territory. |
+| Kapo ade atu daba. | 地図は領土に先立ちます。 | The map comes before the territory. |
 | Ka aima sahi aima magi. | 記号を操る者が欲望を操ります。 | Those who control the sign control desire. |
 | Ahiru mava hu aipu: di sihivi. | 本当の力は強いません：誘惑します。 | True power does not force: it seduces. |
-| Di adri kezi, la bito asi epi di. | 物語を作り、人々がその中に入ります。 | It creates a story, and people enter it. |
+| Di adru kezi, la bito asi epi di. | 物語を作り、人々がその中に入ります。 | It creates a story, and people enter it. |
 
 ## 形而上学 · Kaza
 
@@ -677,23 +677,23 @@
 | Nas go, lo nis ge. | すべては変わりますが、何かは残ります。 | Everything changes, but something remains. |
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | 種は可能性としての木です。木は現実になった種です。 | The seed is a potential tree. The tree is an actual seed. |
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 | What is above matches what is below. |
-| Zuga la zugu kre fi gefi. | 大宇宙と小宇宙は同じリズムを持っています。 | The macrocosm and the microcosm have the same rhythm. |
+| Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 | The macrocosm and the microcosm have the same rhythm. |
 | Nas zegivi, nus gi ve iga. | すべては震え、止まっているものはありません。 | Everything vibrates, nothing stands still. |
-| Na yeli kre zoga la zogu. | どの潮にも、満ち引きがあります。 | Every tide has its flow and its ebb. |
-| Kuhi hu gi visi. | 記号は物そのものではありません。 | The symbol is not the thing. |
+| Na yeli kre edadave la eyidave. | どの潮にも、満ち引きがあります。 | Every tide has its flow and its ebb. |
+| Sekikuho hu gi visi. | 記号は物そのものではありません。 | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 | Those who know their own shadow know themselves. |
 
 ## 診察室で · Pi Beridumo
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| — Afimu tone. Be abra ke? | — おはようございます。どうしましたか？ | — Good morning. What do you feel? |
-| — Kre eribo pi bese, la hu bivu afimu. | — 胸が痛くて、うまく息ができません。 | — I have a pain in my chest, and I am not breathing well. |
+| — Afimu tuza. Be abra ke? | — おはようございます。どうしましたか？ | — Good morning. What do you feel? |
+| — Kre eribo pi bisa, la hu bivu afimu. | — 胸が痛くて、うまく息ができません。 | — I have a pain in my chest, and I am not breathing well. |
 | — Sa ko? | — いつからですか？ | — Since when? |
 | — Sa une ote. | — 三日前からです。 | — For three days. |
 | — Uku kre boru? | — 熱はありますか？ | — Do you have a fever? |
 | — Ha, la ba bahi na eto. | — はい、それに毎晩せきが出ます。 | — Yes, and I cough every night. |
-| — Te oke bem bese. Bivu zu. | — 胸の音を聞きますね。深く息をしてください。 | — I am going to listen to your chest. Breathe deeply. |
+| — Te oke bem bisa. Bivu zu. | — 胸の音を聞きますね。深く息をしてください。 | — I am going to listen to your chest. Breathe deeply. |
 | — Uku da gi umefa? | — 重い病気ですか？ | — Is it serious? |
 | — Hi, da gi puzebeha. Be me avu bayosike. | — たぶん気管支炎です。レントゲンをとらなければなりません。 | — Maybe, it is bronchitis. You have to get an X-ray. |
 | — Ukri da bure, une tihi pi na ote, ete enu ote. | — この薬を一日三回、七日間飲んでください。 | — Take this medicine, three times a day, for seven days. |
@@ -711,7 +711,7 @@
 | Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 | The nurse measures his blood pressure, and his temperature. |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 | The patient is still weak, but he can already speak. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | すべてうまくいけば、月曜日に退院します。 | If everything goes well, he will be discharged on Monday. |
-| Prodabeka hu gi beka: praka hu iro boro. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 | Bacteria are not viruses: antibiotics do not cure the flu. |
+| Prodabeka hu gi beka: praka hu iro bari. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 | Bacteria are not viruses: antibiotics do not cure the flu. |
 
 ## 弁護士の事務所で · Pi Ikodi Pa Bamobi
 
@@ -720,7 +720,7 @@
 | — Ke to igi? | — 何がありましたか？ | — What happened? |
 | — Vemi to uvi kuse, la to hu numo. | — 会社が契約を破って、お金を払いませんでした。 | — The company broke the contract, and did not pay. |
 | — Uku kre ve kofovi kuse? | — 署名した契約書はありますか？ | — Do you have the signed contract? |
-| — Ha, la ba kre koho. | — はい、メッセージもあります。 | — Yes, and I have the messages. |
+| — Ha, la ba kre kisosu. | — はい、メッセージもあります。 | — Yes, and I have the messages. |
 | — Le, abo ma avu hava. | — それなら、訴えを起こせます。 | — Then, we can file a complaint. |
 | — Oko tine da emu? | — これはどのくらいかかりますか？ | — How long does this take? |
 | — Havi te gi uta une tune. | — 審問は三か月後です。 | — The hearing will be in three months. |
@@ -747,11 +747,11 @@
 |---|---|---|
 | Hu ake kakivi, lo kre kime. | プログラミングはできませんが、アイデアがあります。 | I don't know how to code, but I have ideas. |
 | Ba iko keta pu kute. | AIエージェントにプロンプトを書きます。 | I write a prompt for the AI agent. |
-| Di airu koni, la ba gekivi. | それがコードを作り、私がテストします。 | It generates the code, and I test it. |
-| Kani kokevi. | プログラムが固まります。 | The program freezes. |
+| Di aiyo koni, la ba gekivi. | それがコードを作り、私がテストします。 | It generates the code, and I test it. |
+| Kanekoni kokevi. | プログラムが固まります。 | The program freezes. |
 | Ba afaluvi koki, la opu di pi heki. | バグをコピーして、チャットに貼りつけます。 | I copy the bug, and paste it into the chat. |
 | Kute idu koki, la ivu di. | AIエージェントがバグを見つけて、直します。 | The AI agent finds the bug, and fixes it. |
-| Ti, kani gevovi. | 今、プログラムは動きます。 | Now, the program works. |
+| Ti, kanekoni gevovi. | 今、プログラムは動きます。 | Now, the program works. |
 | Ba avu uno afaluse. | 私はバックアップをとります。 | I make a backup. |
 | Kemu: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 | Attention: sometimes, artificial intelligence makes things up. |
 | Alu da, ba kla gekovi hori. | だから、私はいつも結果を確かめます。 | Because of this, I always check the result. |
@@ -761,8 +761,8 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Mu kexivi pi upifa koli. | 知らないリンクをクリックしないで。 | Don't click on an unknown link. |
-| Duha hu emo kenu epo koho. | 銀行はメッセージでパスワードを聞きません。 | The bank does not ask for your password by message. |
-| Li koho kre igo, da dri gi koxo. | 急がせるメッセージは、詐欺かもしれません。 | If the message is in a hurry, it may be a scam. |
+| Duha hu emo kenu epo kisosu. | 銀行はメッセージでパスワードを聞きません。 | The bank does not ask for your password by message. |
+| Li kisosu kre igo, da dri gi koxo. | 急がせるメッセージは、詐欺かもしれません。 | If the message is in a hurry, it may be a scam. |
 | Kro asixu kenu, ulifa pi na uno kene. | 長くて、サイトごとに違うパスワードを使って。 | Use a long password, a different one on each site. |
 | Kilevi kalo la kane. | 電話とコンピューターを更新して。 | Update your phone and your computer. |
 | Li nim kixuvi kane, aifu kenu. | だれかがコンピューターに侵入したら、パスワードを変えて。 | If someone breaks into the computer, change the password. |
@@ -774,7 +774,7 @@
 | Zido une zativi dure. | 地球は太陽の周りを回ります。 | Planet Earth orbits the Sun. |
 | Zata gi uno tonu, la zatu gi uno ote. | 公転一回は一年で、自転一回は一日です。 | One revolution is a year, and one rotation is a day. |
 | Daro zativi zido une. | 月は地球の周りを回ります。 | The Moon orbits planet Earth. |
-| Zare pa dure adi pi inu tene. | 太陽の光は八分で届きます。 | The light of the Sun arrives in eight minutes. |
+| Zare pa dure adi pi inu tonaru. | 太陽の光は八分で届きます。 | The light of the Sun arrives in eight minutes. |
 | Zeta hu gi uno tine: di gi dula. | 光年は時間ではありません：距離です。 | A light-year is not a time: it is a distance. |
 | Pi xis zada, zudu iri. | 銀河の中心には、ブラックホールがあります。 | At the center of the galaxy, there is a black hole. |
 | Hifu zare hu odi pa di. | 光さえもそこから逃げられません。 | Not even light escapes it. |
@@ -786,7 +786,7 @@
 |---|---|---|
 | Na privi kre privo. | どの生き物にも細胞があります。 | Every creature has cells. |
 | Yara efli privo. | 細胞膜は細胞を守ります。 | The cell membrane protects the cell. |
-| Yaro irko yaru. | 細胞核はDNAをしまっています。 | The nucleus of the cell keeps the DNA. |
+| Yiri irko yaru. | 細胞核はDNAをしまっています。 | The nucleus of the cell keeps the DNA. |
 | Yaru gi kipu pu besu. | DNAは体への指示です。 | DNA is an instruction for the body. |
 | Provo go kipu. | 突然変異は指示を変えます。 | A mutation changes the instruction. |
 | Kli, provo evi priva. | 突然変異は、ときどき種を助けます。 | Sometimes, the mutation helps the species. |
@@ -797,7 +797,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Kiyu kre uno uziha. | 科学者は疑問を持っています。 | The scientist has a doubt. |
-| Bi adri kiru. | 彼は仮説を立てます。 | He creates a hypothesis. |
+| Bi adru kiru. | 彼は仮説を立てます。 | He creates a hypothesis. |
 | Bi avu kiye, la isivi nas. | 彼は実験をして、すべてを測ります。 | He does an experiment, and measures everything. |
 | Li hori gi efa, bi go kiru, hu hori. | 結果が違えば、結果ではなく仮説を変えます。 | If the result is different, he changes the hypothesis, not the result. |
 | Kira hu gi hiru: di kre hire. | 理論は推測ではありません：証拠があります。 | A theory is not a guess: it has evidence. |
@@ -839,7 +839,7 @@
 | Gazi iti uno gizi, la gaze iti uni. | 四分音符は一拍、二分音符は二拍続きます。 | The quarter note lasts one beat, and the half note lasts two. |
 | Ti, gorivi gixu, la avu goxa. | 今度はピアニッシモで弾いて、クレッシェンドして。 | Now, play pianissimo, and make a crescendo. |
 | Gihi una gi geha pi da geyi. | この調ではファにシャープがつきます。 | F is sharp in this key. |
-| Mu bavi gogedu: bave. | 鍵盤を見ないで：よく聞いて。 | Don't look at the keys: listen. |
+| Mu bosivi gogedu: bave. | 鍵盤を見ないで：よく聞いて。 | Don't look at the keys: listen. |
 | Gori la gi pi ese. | 音楽は休みの中にもあります。 | Music is also in the pause. |
 
 ## 和声 · Gofi
@@ -849,7 +849,7 @@
 | Uno goyi kre une gihi, lu fe. | 和音には三つ以上の音があります。 | A chord has three notes, or more. |
 | Sa gihi uno su gihi une, gayi gi gaye une. | ドからミまでの音程は長三度です。 | From C to E, the interval is a major third. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | ドからソまでの音程は完全五度です。 | From C to G, the interval is a perfect fifth. |
-| Giya adri mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 | The dominant creates tension, and the tonic resolves it. |
+| Giya adru mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 | The dominant creates tension, and the tonic resolves it. |
 | Gofu hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 | Dissonance is not a mistake: it asks for a path. |
 | Guyu aiha diso, la asu efa desi. | 偽終止は家を約束して、別のドアを開けます。 | The deceptive cadence promises home, and opens another door. |
 
@@ -881,7 +881,7 @@
 | Niha une pa uni gi anu. | 三かける二は六です。 | Three times two is six. |
 | Duno nihi pa suno gi duno. | 百の十パーセントは十です。 | Ten percent of one hundred is ten. |
 | Gazo gi one pa gazi. | 八分音符は四分音符の半分です。 | An eighth note is half of a quarter note. |
-| Une niho uno una: da noki hu kre ita. | 三点一四：この数に終わりはありません。 | Three point one four: this number has no end. |
+| Une nuha uno una: da noki hu kre ita. | 三点一四：この数に終わりはありません。 | Three point one four: this number has no end. |
 
 ## 記号と角度 · Neri
 
@@ -938,7 +938,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Aise prane, la preyi pruno. | 果物を洗って、玉ねぎを切ります。 | Wash the fruit, and chop the onion. |
+| Aise prane, la vasopluvi pruno. | 果物を洗って、玉ねぎを切ります。 | Wash the fruit, and chop the onion. |
 | Praya prifo, po gro pa pronusi. | 少しのオリーブオイルで肉をいためます。 | Fry the meat, with a little olive oil. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | ご飯はもう炊けましたが、肉はまだ生です。 | The rice is already cooked, but the meat is still raw. |
 | Nuku pa prafe gi hu ine. | 塩ひとつまみで十分です。 | A pinch of salt is enough. |
@@ -956,9 +956,9 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Vibe ite gi aliyu: vixavi di pi vixa. | 服はまだぬれています：物干しにかけて。 | The clothes are still wet: hang them on the clothesline. |
-| Tilo to pifo vibi. | 風がシャツを乾かしました。 | The wind dried the shirt. |
+| Tilo to pifo bifevibe. | 風がシャツを乾かしました。 | The wind dried the shirt. |
 | Te anivuvi vobi atu isa. | 出かける前に、ズボンにアイロンをかけます。 | I am going to iron the pants before going out. |
-| Vanibi vanovi vanu pa vobe. | 仕立て屋がスカートの破れを繕います。 | The seamstress mends the tear in the skirt. |
+| Vanibi vanovi vanu pa xivovibe. | 仕立て屋がスカートの破れを繕います。 | The seamstress mends the tear in the skirt. |
 | Pi tedu, bi vonivi viha la anixusa. | 冬、彼はポンチョとガウチョのズボンを身につけます。 | In winter, he wears a poncho and gaucho trousers. |
 
 ## 牧場 · Daxa
@@ -966,7 +966,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Pi tone, daxabi eda pu dixa. | 朝、ガウチョは牧草地へ行きます。 | In the morning, the gaucho goes to the pasture. |
-| Prepibi prusevi, epe dixe. | 牛飼いは囲いのそばで乳をしぼります。 | The cowboy milks, beside the corral. |
+| Prepibi prusevi, epe duxi. | 牛飼いは囲いのそばで乳をしぼります。 | The cowboy milks, beside the corral. |
 | Prapabi pripuvi prino atu telu. | 農夫は雨の前にとうもろこしをまきます。 | The farmer sows the corn before the rain. |
 | Pripa to gi afimu pi da tonu. | 今年は豊作でした。 | The harvest was good this year. |
 
@@ -989,7 +989,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Vota avu utefa preku. | エンジンがとても古い音を立てます。 | The engine makes an old sound. |
-| Vopo osia vove, la bavi voto. | 整備士がねじを外して、シリンダーを見ます。 | The mechanic removes a screw, and looks at the cylinder. |
+| Vopo osia vove, la bosivi voto. | 整備士がねじを外して、シリンダーを見ます。 | The mechanic removes a screw, and looks at the cylinder. |
 | Ba abra prake pa pule pi bexi la pi buye. | 髪にも肌にも油のにおいがします。 | I smell oil in my hair and on my skin. |
 | Bim befi gi amiru: vido egi agi. | 彼の顔はうれしそうです：車がまた動きます。 | His face is happy: the car starts again. |
 
@@ -1009,7 +1009,7 @@
 | Bi kre moso tizi, lo bi hu gi ve moso. | 彼は今日は不安ですが、不安がちな人ではありません。 | He is anxious today, but he is not an anxious person. |
 | Bam bila gi abitu: bi eko po na bito. | 私の妹は社交的です：だれとでも話します。 | My sister is outgoing: she talks to everyone. |
 | Bam bulo gi amimu, la ba gi umima. | 私の兄は現実的で、私は夢想家です。 | My brother is realistic, and I am a dreamer. |
-| Ko bi kre emilo, bi irbe. | 彼女は嫉妬すると、黙ります。 | When she is jealous, she goes silent. |
+| Ko bi kre emilo, bi urbe. | 彼女は嫉妬すると、黙ります。 | When she is jealous, she goes silent. |
 | Lumi gi ake ke efa bito abra. | 共感とは、ほかの人が何を感じているか知ることです。 | Empathy is knowing what another person feels. |
 
 ## 試験の日 · Ote Pa Ikehi
@@ -1017,7 +1017,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Kodi to akivi hosa. | 生徒は動詞を覚えました。 | The student memorized the verbs. |
-| Ekibi to iko kohe pi kiha. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
+| Ekibi to iko kuhonuso pi kiha. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
 | Bi to ukri kuda pi kade. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
 
 ## 決勝 · Goda
@@ -1034,8 +1034,8 @@
 |---|---|---|
 | Praduto ehu, la dure ize zes yanedi. | おんどりが鳴いて、太陽が丘の上に昇ります。 | The rooster crows, and the sun rises over the hill. |
 | Deruri gi epe yile, po une buti. | カピバラが三匹の子どもと、池のそばにいます。 | The capybara is beside the pond, with three pups. |
-| Ovirori ope, ze. | はげわしが高いところで回っています。 | A vulture circles, up high. |
-| Uta telo adi, la na proda eyi pu dixi. | それから霧雨が来て、動物たちはみんな馬小屋に戻ります。 | Then the drizzle arrives, and all the animals return to the stable. |
+| Oribori ope, ze. | はげわしが高いところで回っています。 | A vulture circles, up high. |
+| Uta teluru adi, la na proda eyi pu dixi. | それから霧雨が来て、動物たちはみんな馬小屋に戻ります。 | Then the drizzle arrives, and all the animals return to the stable. |
 
 ## 会話 · 自己紹介
 
@@ -1069,7 +1069,7 @@
 | Ahi! Uku ma ade ada? | こんにちは！ここに来てもらえますか？ | Hello! Can you come here? |
 | Ha. Gi ki? | はい。どこにいますか？ | Yes. Where are you? |
 | Ba gi yes dopu. | 市場の前にいます。 | I am in front of the market. |
-| Te adi pi duno tene. Mi eda ki? | 十分で着きます。どこへ行きますか？ | I will arrive in ten minutes. Where do you want to go? |
+| Te adi pi duno tonaru. Mi eda ki? | 十分で着きます。どこへ行きますか？ | I will arrive in ten minutes. Where do you want to go? |
 | Pu diye. Uku ne xiva iri? | 病院へ。道は混んでいますか？ | To the hospital. Is there a lot of traffic? |
 | No. Abe te iye, uta ixo. | 少し。まっすぐ行って、それから左です。 | Little. We will go forward, then left. |
 | Iga ada. Igli! | ここで止めて。ありがとう！ | Stop here. Thank you! |
@@ -1119,7 +1119,7 @@
 |---|---|---|
 | Ahi! Nu viko iri. | こんにちは！停電しています。 | Hello! There is no electricity. |
 | Sa ko? | いつからですか？ | Since when? |
-| Sa une tona. Tade to ilko dire, zes veko. | 三時間前からです。嵐で木が電線の上に倒れました。 | For three hours. The storm knocked down a tree, on top of the cable. |
+| Sa une tona. Tade to ulko dire, zes veko. | 三時間前からです。嵐で木が電線の上に倒れました。 | For three hours. The storm knocked down a tree, on top of the cable. |
 | Uku viko te eyi, tizi? | 今日、電気は戻りますか？ | Will the electricity come back, today? |
 | Hi. Hu ake uku bo eti evu. | たぶん。もう作業しているかどうかはわかりません。 | Maybe. I don't know if they are already working. |
 | Vike pa bam kalo gi oro ve usila. | 電話の電池がほとんどありません。 | My phone battery is almost empty. |
@@ -1130,14 +1130,14 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Afimu tone. Be abra ke? | おはようございます。どうしましたか？ | Good morning. What do you feel? |
+| Afimu tuza. Be abra ke? | おはようございます。どうしましたか？ | Good morning. What do you feel? |
 | Bam bosa eribovi, la ba kre boru. | 頭が痛くて、熱があります。 | My head hurts, and I have a fever. |
 | Sa ko? | いつからですか？ | Since when? |
 | Sa uni ote. Pi eto, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 | For two days. At night, it is stronger. |
 | Uku buhi hu ine pilo? | 水は十分に飲んでいますか？ | Do you drink enough water? |
 | Hu. Ba kla ika. | いいえ。いつも忘れます。 | No. I always forget. |
 | Ukri da bure, une tihi pi na ote, su tanosodi. | この薬を、一日三回、週の終わりまで飲んでください。 | Take this medicine, three times a day, until the end of the week. |
-| Uku da gi boro? | インフルエンザですか？ | Is it the flu? |
+| Uku da gi bari? | インフルエンザですか？ | Is it the flu? |
 | He. Uve, la eyi li boru hu izo. | そう思います。休んで、熱が下がらなければまた来てください。 | I think so. Rest, and come back if the fever does not go down. |
 
 ## 会話 · 切符を買う
@@ -1147,10 +1147,10 @@
 | Mi vedi, pu dobi ape duhe. | 海の近くの街への切符をください。 | I want a ticket, to a city near the sea. |
 | Pu eke ote? | 何日のですか？ | For which day? |
 | Ote duni, tune uno. | 一月二十日です。 | January twentieth. |
-| Vedo, lu veda? | バスですか、飛行機ですか？ | Bus, or plane? |
+| Mabovido, lu veda? | バスですか、飛行機ですか？ | Bus, or plane? |
 | Eke gi fe aminu? | どちらが安いですか？ | Which one is cheaper? |
-| Vedo. Lo veda gi fe abivu. | バスです。でも飛行機のほうが速いです。 | The bus. But the plane is faster. |
-| Le, vedo. Ba gle bavi dave. | では、バスで。道を見るのが好きなんです。 | Then, the bus. I like to look at the road. |
+| Mabovido. Lo veda gi fe abivu. | バスです。でも飛行機のほうが速いです。 | The bus. But the plane is faster. |
+| Le, mabovido. Ba gle bosivi dave. | では、バスで。道を見るのが好きなんです。 | Then, the bus. I like to look at the road. |
 | Uku ba ma uda uni vola? | スーツケースを二つ持っていけますか？ | Can I take two suitcases? |
 | Ha, li bo hu gi asizu. Afimu vade! | はい、重くなければ。よい旅を！ | Yes, if they are not heavy. Have a good trip! |
 
@@ -1164,7 +1164,7 @@
 | Ku? | どうしてですか？ | Why? |
 | Alu boti aimu oxiko, pi na soku. Pi ita, bi umia bi. | 女の人が映画の間ずっと問題を避けているからです。最後に、彼女は向き合います。 | Because the woman avoids the problem, in the whole movie. In the end, she faces it. |
 | Da gi ahiru. Ba to hu kemo da. | 本当ですね。それには気づきませんでした。 | That is true. I did not notice that. |
-| Elu be bavi bi, elu bi gi afimu. | 見れば見るほど、良くなります。 | The more you look at it, the better it gets. |
+| Elu be bosivi bi, elu bi gi afimu. | 見れば見るほど、良くなります。 | The more you look at it, the better it gets. |
 | Le, abe te egi bri bi, ha? | では、もう一度見ましょうね？ | Then, we will see it again, right? |
 
 ## 会話 · 言語を学ぶ
@@ -1173,7 +1173,7 @@
 |---|---|---|
 | Uku da kihe gi uvima? | この言語は難しいですか？ | Is this language difficult? |
 | Hu. Kera iri: A gi fa anisu, la U gi fa usina. | いいえ。規則があります：Aがいちばん大きくて、Uがいちばん小さいです。 | No. There is a rule: A is the biggest, and U is the smallest. |
-| Tona, tene, tuni, tuno, tunu. | 時間、分、瞬間、一瞬、秒。 | Hour, minute, moment, instant, second. |
+| Tona, tonaru, tuni, tuno, tunu. | 時間、分、瞬間、一瞬、秒。 | Hour, minute, moment, instant, second. |
 | Afimu bre! La ufa pa kuho? | いい響きですね！では、単語の反対は？ | Beautiful to hear! And the opposite of a word? |
 | Oki di pa ita su ati. Asu ga usa. | 終わりから始めへ読みます。asu（開ける）は usa（閉める）になります。 | Read it from the end to the beginning. Open becomes close. |
 | Te ike aprihi, pi na ote. | 毎日、一列ずつ覚えます。 | I am going to learn one row, every day. |

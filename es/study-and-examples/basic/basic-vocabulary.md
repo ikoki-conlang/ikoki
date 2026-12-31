@@ -57,7 +57,7 @@ Empieza aquí. Aprende un grupo por día, y di cada palabra en voz alta.
 | *dako* | escuela, colegio |
 | *diye* | hospital |
 | *vido* | auto, carro |
-| *vedo* | autobús, bus |
+| *mabovido* | autobús, bus |
 
 ## Naturaleza
 
@@ -87,7 +87,7 @@ Empieza aquí. Aprende un grupo por día, y di cada palabra en voz alta.
 | ikoki | Español |
 |---|---|
 | *ote* | día |
-| *tone* | mañana (parte del día) |
+| *tuza* | mañana (parte del día) |
 | *tino* | tarde (parte del día) |
 | *eto* | noche |
 | *tizi* | hoy |
