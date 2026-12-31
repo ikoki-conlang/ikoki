@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.066a_
 | **O** | *soka* 鏡 | *soke* イラストレーター |  | *soko* 絵をかく | *soku* 映画 |
 | **U** |  |  |  | *suko* 画面 | *suku* 写真家 |
 
-**もっと長い単語：** *sakubu* エキストラ、*sekikuho* 記号、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekoni* QRコード、*sikesi* 写真立て、*sokubi* 映画監督、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
+**もっと長い単語：** *sakubu* エキストラ、*sekikezi* コミック、*sekikuho* 記号、*sekisoku* アニメ、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekoni* QRコード、*sikesi* 写真立て、*sokubi* 映画監督、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
 
 ## S-B：物理
 
@@ -119,8 +119,8 @@ _バージョン0.066a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sava* 彫刻 |  | *savi* 視覚芸術 |  | *savu* コラージュ |
-| **E** | *seva* アニメ | *seve* カートゥーン（西洋アニメ） | *sevi* コミック | *sevo* 漫画 | *sevu* 絵画 |
-| **I** | *siva* コスプレ | *sive* ファンアート | *sivi* 二次創作、同人 | *sivo* 二次創作小説 | *sivu* ミーム（ネットの） |
+| **E** |  | *seve* カートゥーン（西洋アニメ） |  | *sevo* 漫画 | *sevu* 絵画 |
+| **I** | *siva* コスプレ |  | *sivi* 二次創作、同人 |  | *sivu* ミーム（ネットの） |
 | **O** |  | *sove* 絵を描く（絵の具で） |  | *sovo* 版画を彫る |  |
 | **U** |  |  |  |  | *suvu* 四コマなどの短い漫画 |
 
@@ -178,7 +178,7 @@ _バージョン0.066a_
 | **I** | *sida* 砕石 |  | *sidi* アスファルト |  | *sidu* 石灰 |
 | **O** |  |  | *sodi* 先、端 |  |  |
 
-**もっと長い単語：** *sodivavo* フォーク。
+**もっと長い単語：** *sodigeba* コーナーキック、*sodivavo* フォーク。
 
 ## S-L：作曲と構成
 

@@ -306,7 +306,7 @@
 | Gime gi uvema. | このゲームはとても難しいです。 | The game is very difficult. |
 | Abo ifu gime. | 私たちは試合に勝ちました。 | We won the game. |
 | Bo to ufi gime. | 彼らは試合に負けました。 | They lost the game. |
-| Ba gimo gimehi po bam boli. | 私は息子とチェスをします。 | I play chess with my son. |
+| Ba gimevi gimehi po bam boli. | 私は息子とチェスをします。 | I play chess with my son. |
 | Moba gi pi uvita. | キングが危険です。 | The king is in danger. |
 | Davi gi uveta. | 道はとても危ないです。 | The road is very dangerous. |
 | Tilo gi agesu. | 風はとても強いです。 | The wind is very strong. |
@@ -457,7 +457,7 @@
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 | I am certain that she will arrive. |
 | Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 | We solved the problem without help. |
 | Bi kahevi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 | She studies music and plays the piano very well. |
-| Bam boli mi gimo gimehi po ba. | 息子は私とチェスをしたがっています。 | My son wants to play chess with me. |
+| Bam boli mi gimevi gimehi po ba. | 息子は私とチェスをしたがっています。 | My son wants to play chess with me. |
 | Fa aniru boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 | The tallest boy in the school is my brother. |
 | Da diso gi fe utifa efe devi. | この家は通りより古いです。 | This house is older than the street. |
 | To ika ki ba to aisu veyu. | かぎをどこに置いたか忘れました。 | I forgot where I put the key. |
@@ -592,7 +592,7 @@
 | Eme. | どうでもいいです。 | Whatever. |
 | Te avu da. | これからそうします。 | I am going to do this. |
 | Ama eda afimu. | うまくいきますように。 | I hope it works out. |
-| Luga pu bem gamo! | お誕生日おめでとう！ | Congratulations on your birthday! |
+| Luga pu bem birogemi! | お誕生日おめでとう！ | Congratulations on your birthday! |
 | Uku mi buhi priso po ba? | 一緒にコーヒーを飲みませんか？ | Do you want to have a coffee with me? |
 | Emu eda, eti gi oti. | もう行かないと、遅いので。 | I need to go, it is already late. |
 
@@ -909,7 +909,7 @@
 | Sifu uka po ohilo pa tra Sisilia. | 黒はシシリアン・ディフェンスで答えます。 | Black answers with the Sicilian Defense. |
 | Pruve avo boti la defu: da gi gale. | ナイトがクイーンとルークを攻めます：これがフォークです。 | The knight attacks the queen and the rook: this is a fork. |
 | Lizu galuvi pruve. | ビショップがナイトをピンします。 | The bishop pins the knight. |
-| Sifa geluvi uno defu: gola. | 白がルークを捨てます：すばらしい手です。 | White sacrifices a rook: a brilliant move. |
+| Sifa gelosavi uno defu: gola. | 白がルークを捨てます：すばらしい手です。 | White sacrifices a rook: a brilliant move. |
 | Boti avu moba haxu. | クイーンがチェックをかけます。 | The queen gives check. |
 | Moba hu kre xadi pu eda: moba ira. | キングの行くマスがありません：チェックメイトです。 | The king has no square to go to: checkmate. |
 
@@ -917,11 +917,11 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Pi ve uno goli, vami ma avu xeda. | 最初の手で、ポーンは二マス進めます。 | On its first move, the pawn can go two squares. |
-| Uta, di avu ufu xedu. | そのあとは、一マスだけ進みます。 | After that, it goes only one square. |
-| Lo ufabito ma uka po xedi. | でも相手はアンパッサンで答えられます。 | But the opponent can answer with en passant. |
-| Xedi kla gi pi goli uta xeda. | アンパッサンは、いつも二マス進んだ直後の手です。 | En passant is always on the move after the two-square advance. |
-| Pi ifa xadu, vami gulevi: di ga boti. | 最後の段で、ポーンは昇格します：クイーンになります。 | On the last rank, the pawn is promoted: it becomes a queen. |
+| Pi ve uno busogime, vami ma avu unibovi. | 最初の手で、ポーンは二マス進めます。 | On its first move, the pawn can go two squares. |
+| Uta, di avu ufu unobovi. | そのあとは、一マスだけ進みます。 | After that, it goes only one square. |
+| Lo ufabito ma uka po izibovi. | でも相手はアンパッサンで答えられます。 | But the opponent can answer with en passant. |
+| Izibovi kla gi pi busogime uta unibovi. | アンパッサンは、いつも二マス進んだ直後の手です。 | En passant is always on the move after the two-square advance. |
+| Pi ifa xadu, vami gulasavi: di ga boti. | 最後の段で、ポーンは昇格します：クイーンになります。 | On the last rank, the pawn is promoted: it becomes a queen. |
 
 ## 工事現場と整備工場 · Dudi
 
@@ -1020,13 +1020,13 @@
 | Ekibi to iko kuhonuso pi kiha. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
 | Bi to ukri kuda pi nokikeyi. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
 
-## 決勝 · Goda
+## 決勝 · Itagime
 
 | ikoki | 日本語 | English |
 |---|---|---|
 | Gupi to gupive, la gebova to ehu. | 審判が笛を吹いて、応援団が叫びました。 | The referee blew the whistle, and the crowd shouted. |
-| Gepa to gidivi uni gepo, la to avu uno goba. | フォワードはディフェンダー二人をかわして、ゴールを決めました。 | The striker dribbled past two defenders, and scored a goal. |
-| Vume to ifu gode, la ti gimo goda. | チームは準決勝に勝って、これから決勝を戦います。 | The team won the semifinal, and now plays the final. |
+| Avobi to gidivi uni gepo, la to avu uno gebagaxo. | フォワードはディフェンダー二人をかわして、ゴールを決めました。 | The striker dribbled past two defenders, and scored a goal. |
+| Vume to ifu gode, la ti gimevi itagime. | チームは準決勝に勝って、これから決勝を戦います。 | The team won the semifinal, and now plays the final. |
 
 ## 草原の朝 · Yane
 
@@ -1144,7 +1144,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Mi vedi, pu dobi ape duhe. | 海の近くの街への切符をください。 | I want a ticket, to a city near the sea. |
+| Mi vadekopi, pu dobi ape duhe. | 海の近くの街への切符をください。 | I want a ticket, to a city near the sea. |
 | Pu eke ote? | 何日のですか？ | For which day? |
 | Ote duni, tune uno. | 一月二十日です。 | January twentieth. |
 | Mabovido, lu veda? | バスですか、飛行機ですか？ | Bus, or plane? |

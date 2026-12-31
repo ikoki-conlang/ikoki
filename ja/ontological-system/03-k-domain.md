@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -94,7 +94,7 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaba* SF | *kabe* ハイファンタジー | *kabi* フィクション | *kabo* ホラー | *kabu* 日常系 |
+| **A** | *kaba* SF |  | *kabi* フィクション |  | *kabu* 日常系 |
 | **E** | *keba* ヒーロー | *kebe* 主人公 | *kebi* 登場人物 | *kebo* 脇役 | *kebu* 悪役 |
 | **I** |  |  | *kibi* コンピューター機器 |  |  |
 | **O** | *koba* シーズン（番組の） | *kobe* エピソード、話 | *kobi* 場面、シーン | *kobo* 抜粋 | *kobu* 字幕 |
@@ -115,7 +115,7 @@ _バージョン0.066a_
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
 | **U** | *kuma* 翻訳 | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
+**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
 
 ## K-G：出版物
 

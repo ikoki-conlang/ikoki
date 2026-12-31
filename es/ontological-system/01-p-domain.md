@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ Materia y forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* oro |
 
-**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasodori* espinaca, *pasogori* instrumento de metal, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* cremallera, cierre de ropa, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía), *posupuze* trompeta.
+**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasodori* espinaca, *pasogaxo* medalla, *pasogori* instrumento de metal, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* cremallera, cierre de ropa, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía), *posupuze* trompeta.
 
 ## P-F: Limpieza
 
@@ -213,7 +213,7 @@ Materia y vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** | *pula* chorro | *pule* aceite |  |  |  |
 
-**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *peligeba* granizo, *pelipodu* iceberg, *pilobi* plomero, *pilodave* tubo, caño, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *pilopozavi* cocinar al vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *piluvi* salpicar, *polosi* embudo, *pulavi* enjuagar, *puleprane* aceituna, *pulepriko* pintura al óleo.
+**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *peligeba* granizo, *peligube* hockey, *pelipodu* iceberg, *pilobi* plomero, *pilodave* tubo, caño, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *pilopozavi* cocinar al vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *piluvi* salpicar, *polosi* embudo, *pulavi* enjuagar, *puleprane* aceituna, *pulepriko* pintura al óleo.
 
 ## P-X: Posición en la disputa
 

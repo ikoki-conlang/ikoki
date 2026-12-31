@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* 報道機関 | *lahe* チャンネル | *lahi* 通信 | *laho* インタビュー | *lahu* ことづて |
-| **E** | *leha* 演説 | *lehe* 講演 | *lehi* 発表 | *leho* 広告 | *lehu* 標語 |
+| **A** | *laha* 報道機関、メディア | *lahe* チャンネル、水路 | *lahi* 通信、コミュニケーション | *laho* インタビュー | *lahu* ことづて |
+| **E** | *leha* 演説 | *lehe* 講演、講義 | *lehi* 発表、プレゼン | *leho* 広告、お知らせ | *lehu* 標語 |
 | **I** | *liha* 名声 | *lihe* 人気 | *lihi* 評判 | *liho* 批判 | *lihu* スキャンダル |
-| **O** | *loha* 観衆 | *lohe* 客席の観客 | *lohi* ファン | *loho* 聞き手 |  |
-| **U** | *luha* オタク | *luhe* ギーク | *luhi* ファン仲間 | *luho* ライトなファン | *luhu* 新人 |
+| **O** | *loha* 観衆、世間 | *lohe* 客席の観客 | *lohi* ファン | *loho* 聞き手、リスナー |  |
+| **U** | *luha* オタク |  | *luhi* ファン仲間 |  | *luhu* 新人、初心者（趣味の） |
 
-**もっと長い単語：** *lahevi* 放送する、*lahivi* 伝える、*lahovi* インタビューする、*lehibi* 司会者、*lehovi* 発表する、*lohedi* 観客席。
+**もっと長い単語：** *lahevi* 放送する、*lahivi* 伝える、*lahovi* インタビューする、*lehibi* 司会者、*lehovi* 発表する、*lohedi* 観客席、*lohisu* ライトなファン、*luhasu* ギーク。
 
 ## L-N：宗教と伝説
 
@@ -204,13 +204,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laxa* 競争 | *laxe* 争い | *laxi* 公募試験 | *laxo* 抽選 | *laxu* 賭け |
-| **E** | *lexa* 決勝進出者 |  | *lexi* 参加者 | *lexo* 棄権者 |  |
+| **A** | *laxa* 競争、大会 |  | *laxi* 公募試験、コンクール |  | *laxu* 賭け |
+| **E** |  |  |  | *lexo* 棄権者 |  |
 | **I** |  |  | *lixi* だれかにかかることば（祝福・呪い） |  |  |
-| **O** | *loxa* 競い合う | *loxe* 張り合う | *loxi* 公募試験を受ける | *loxo* くじを引く | *loxu* 賭ける |
+| **O** |  | *loxe* 張り合う |  | *loxo* くじを引く、抽選する |  |
 | **U** | *luxa* 独占 |  | *luxi* 市場競争 |  |  |
 
-**もっと長い単語：** *laxudi* カジノ。
+**もっと長い単語：** *laxavi* 競い合う、*laxivi* 公募試験を受ける、*laxudi* カジノ、*laxuvi* 賭ける、*loxesi* 争い。
 
 
 ## L-Y：SNS
@@ -234,7 +234,7 @@ _バージョン0.066a_
 | **O** |  | *loze* 魔法 | *lozi* 魔女 | *lozo* お守り | *lozu* ご先祖さま |
 | **U** |  |  | *luzi* 喪、悲しみに服すこと | *luzo* 神 | *luzu* おばけ、幽霊 |
 
-**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazegori* パイプオルガン、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezagube* ヨガ、*lezavi* 召喚する、呼び出す（霊を）、*lezisu* 迷信、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzogaxo* 才能、*luzogaxobi* 天才、*luzohi* 神話の体系、*luzokezi* 叙事詩。
+**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazegori* パイプオルガン、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezagube* ヨガ、*lezavi* 召喚する、呼び出す（霊を）、*lezisu* 迷信、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*lozikezi* ハイファンタジー、*luzogaxo* 才能、*luzogaxobi* 天才、*luzohi* 神話の体系、*luzokezi* 叙事詩。
 
 ## L-F：留めるもの
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debakeyi* physics, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debakeyi* physics, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *dobivido* streetcar, tram, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -112,7 +112,7 @@ Place and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daga* stadium | *dage* swimming pool | *dagi* court (sports) | *dago* gym |  |
+| **A** | *daga* stadium | *dage* swimming pool | *dagi* court (sports) |  |  |
 | **E** | *dega* roof | *dege* gymnasium |  | *dego* doorknob |  |
 | **I** | *diga* bolt |  | *digi* padlock |  | *digu* latch |
 | **U** | *duga* gate |  |  |  |  |
@@ -140,7 +140,7 @@ Place and making.
 | **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
 | **O** |  |  |  |  | *dovu* bridge |
 
-**Longer words:** *davedu* road shoulder, *devimabo* protest march, *devizare* traffic light, *divuvi* to block.
+**Longer words:** *davedu* road shoulder, *devigemi* carnival, *devigube* skateboarding, skateboard, *devimabo* protest march, *devizare* traffic light, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -168,7 +168,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -244,7 +244,7 @@ Place and depth.
 | **I** |  | *diye* hospital | *diyi* clinic |  |  |
 | **O** | *doya* table | *doye* emergency room |  |  |  |
 
-**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into, *diyedesi* discharge (from hospital), *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
+**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into, *diyedesi* discharge (from hospital), *doyageba* pool, billiards, snooker, *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
 
 ## D-Z: Destiny of the soul
 

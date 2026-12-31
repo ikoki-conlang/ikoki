@@ -297,7 +297,7 @@ Cover the English column and read. Every sentence uses common words.
 | Gime gi uvema. | The game is very difficult. |
 | Abo ifu gime. | We won the game. |
 | Bo to ufi gime. | They lost the game. |
-| Ba gimo gimehi po bam boli. | I play chess with my son. |
+| Ba gimevi gimehi po bam boli. | I play chess with my son. |
 | Moba gi pi uvita. | The king is in danger. |
 | Dave gi uveta. | The road is very dangerous. |
 | Tilo gi agesu. | The wind is very strong. |
@@ -448,7 +448,7 @@ Cover the English column and read. Every sentence uses common words.
 | Kre ahizu vi bi te adi. | I am certain that she will arrive. |
 | Abo to tavo oxiko pe lumo. | We solved the problem without help. |
 | Bi kahevi gori, la bi gorivi goge afemu. | She studies music and plays the piano very well. |
-| Bam boli mi gimo gimehi po ba. | My son wants to play chess with me. |
+| Bam boli mi gimevi gimehi po ba. | My son wants to play chess with me. |
 | Fa aniru boto pa dako gi bam bulo. | The tallest boy in the school is my brother. |
 | Da diso gi fe utifa efe devi. | This house is older than the street. |
 | To ika ki ba to aisu veyu. | I forgot where I put the key. |

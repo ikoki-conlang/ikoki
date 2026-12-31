@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -167,7 +167,7 @@ Tempo e lugar.
 | **O** | *toda* nuvem | *tode* neblina |  | *todo* brisa | *todu* outono |
 | **U** | *tuda* nevasca |  |  | *tudo* neve |  |
 
-**Palavras maiores:** *tudogeba* bola de neve, *tudova* avalanche.
+**Palavras maiores:** *tudogeba* bola de neve, *tudogube* esqui, *tudogubevi* esquiar, *tudova* avalanche.
 
 ## T-L: Vento, chuva e raio
 

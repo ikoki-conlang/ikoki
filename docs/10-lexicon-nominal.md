@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 ## Overview
 
-The dictionary has 8,656 entries. 2,920 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 8,656 entries. 2,830 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese
@@ -47,7 +47,7 @@ A name becomes an action with *-vi*: *gori*, music, and *gorivi*, to play it. In
 | Name | | Action | |
 |---|---|---|---|
 | *hana* | declaration | *hona* | to declare |
-| *laxu* | bet | *loxu* | to bet |
+| *laxu* | bet | *laxuvi* | to bet |
 
 ## Doubling
 

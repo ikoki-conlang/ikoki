@@ -52,7 +52,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Mi vedi, pu dobi ape duhe. | 海の近くの街への切符をください。 |
+| Mi vadekopi, pu dobi ape duhe. | 海の近くの街への切符をください。 |
 | Pu eke ote? | 何日のですか？ |
 | Ote duni, tune uno. | 一月二十日です。 |
 | Mabovido, lu veda? | バスですか、飛行機ですか？ |
@@ -248,7 +248,7 @@
 |---|---|
 | Vatesu hu gevovi. | ワイパーが動きません。 |
 | La vidosoka gi oxido. | それに、バックミラーがこわれています。 |
-| Uku kre xuvo pa gebu? | スペアタイヤはありますか？ |
+| Uku kre xuvo pa gimusu? | スペアタイヤはありますか？ |
 | Ha, pi vatu, po izesu. | はい、トランクの中に、ジャッキといっしょにあります。 |
 | Vido te gi odino atizu. | 車は明日できます。 |
 
@@ -293,7 +293,7 @@
 | Ba mi gudi! | ブランコがいい！ |
 | Bam gudu to uvi. | ヨーヨーがこわれました。 |
 | Mu boye. Kre promugeba. | 泣かないで。棒つきキャンディーがありますよ。 |
-| Abo gimo pidegeba. | 私たちはビー玉で遊びます。 |
+| Abo gimevi pidegeba. | 私たちはビー玉で遊びます。 |
 
 ## 仕事
 
@@ -331,7 +331,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Mi kro gubodi. | ランニングマシンを使いたいです。 |
+| Mi kro bovagubedi. | ランニングマシンを使いたいです。 |
 | Agi pe igo. | ゆっくり始めてください。 |
 | Oko bohuvi be avu na ote? | 一日に腕立て伏せを何回しますか？ |
 | Duni. La ba glu bifevi. | 二十回です。それに、腹筋運動は大嫌いです。 |
@@ -398,10 +398,10 @@
 | ikoki | 日本語 |
 |---|---|
 | Lohedi gi alisu. | 観客席はいっぱいです。 |
-| Ka gi gobabi? | 得点王はだれですか？ |
+| Ka gi gebagaxobi? | 得点王はだれですか？ |
 | Gimu noki duno. | 十番の選手です。 |
-| Uku be gle gute? | ホッケーは好きですか？ |
-| Ba fe gle guto la guso. | ビリヤードとダーツのほうが好きです。 |
+| Uku be gle peligube? | ホッケーは好きですか？ |
+| Ba fe gle doyageba la xevagime. | ビリヤードとダーツのほうが好きです。 |
 | Bi to eda epo itasase! | 彼女がゴールラインを越えました！ |
 
 ## 悲しいニュース

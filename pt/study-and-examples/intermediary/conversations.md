@@ -52,7 +52,7 @@
 
 | ikoki | Português |
 |---|---|
-| Mi vedi, pu dobi ape duhe. | Quero uma passagem, para uma cidade perto do mar. |
+| Mi vadekopi, pu dobi ape duhe. | Quero uma passagem, para uma cidade perto do mar. |
 | Pu eke ote? | Para qual dia? |
 | Ote duni, tune uno. | Dia vinte de janeiro. |
 | Mabovido, lu veda? | Ônibus, ou avião? |
@@ -248,7 +248,7 @@
 |---|---|
 | Vatesu hu gevovi. | O limpador de para-brisa não funciona. |
 | La vidosoka gi oxido. | E o retrovisor está quebrado. |
-| Uku kre xuvo pa gebu? | Você tem um estepe? |
+| Uku kre xuvo pa gimusu? | Você tem um estepe? |
 | Ha, pi vatu, po izesu. | Sim, no porta-malas, com o macaco hidráulico. |
 | Vido te gi odino atizu. | O carro fica pronto amanhã. |
 
@@ -293,7 +293,7 @@
 | Ba mi gudi! | Eu quero o balanço! |
 | Bam gudu to uvi. | Meu ioiô quebrou. |
 | Mu boye. Kre promugeba. | Não chore. Eu tenho um pirulito. |
-| Abo gimo pidegeba. | Nós jogamos bolinha de gude. |
+| Abo gimevi pidegeba. | Nós jogamos bolinha de gude. |
 
 ## Profissões
 
@@ -331,7 +331,7 @@
 
 | ikoki | Português |
 |---|---|
-| Mi kro gubodi. | Eu quero usar a esteira. |
+| Mi kro bovagubedi. | Eu quero usar a esteira. |
 | Agi pe igo. | Comece devagar. |
 | Oko bohuvi be avu na ote? | Quantas flexões você faz por dia? |
 | Duni. La ba glu bifevi. | Vinte. E eu odeio abdominal. |
@@ -398,10 +398,10 @@
 | ikoki | Português |
 |---|---|
 | Lohedi gi alisu. | A arquibancada está cheia. |
-| Ka gi gobabi? | Quem é o artilheiro? |
+| Ka gi gebagaxobi? | Quem é o artilheiro? |
 | Gimu noki duno. | O jogador número dez. |
-| Uku be gle gute? | Você gosta de hóquei? |
-| Ba fe gle guto la guso. | Eu gosto mais de sinuca e de dardos. |
+| Uku be gle peligube? | Você gosta de hóquei? |
+| Ba fe gle doyageba la xevagime. | Eu gosto mais de sinuca e de dardos. |
 | Bi to eda epo itasase! | Ela cruzou a linha de chegada! |
 
 ## Uma notícia triste

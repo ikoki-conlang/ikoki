@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ Cantidad y conocimiento.
 | **O** | *noka* millar | *noke* centena | *noki* número | *noko* decena | *noku* cifra |
 | **U** |  |  |  |  | *nuku* pizca |
 
-**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokikeyi* matemática, *nokikopi* ficha.
+**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteo, *nokikeyi* matemática, *nokikopi* ficha.
 
 ## N-B: Economía
 
@@ -98,7 +98,7 @@ Cantidad y sentimiento.
 | **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
 
-**Palabras más largas:** *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
+**Palabras más largas:** *namedosu* margen de garantía, *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
 
 ## N-G: Señal y red
 
@@ -147,7 +147,7 @@ Cantidad y forma.
 | **O** | *nosa* tonelada | *nose* kilo |  | *noso* gramo | *nosu* miligramo |
 | **U** | *nusa* multitud | *nuse* conjunto |  | *nuso* grupo | *nusu* individuo |
 
-**Palabras más largas:** *nesobi* pareja (de novios o esposos), *nesugube* levantamiento de pesas, *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar, *nusodiso* club, *nusogori* sinfonía, *nusohuko* polifonía, *nusokime* socialismo, *nusovoma* líder.
+**Palabras más largas:** *nesobi* pareja (de novios o esposos), *nesugube* levantamiento de pesas, *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodiso* club, *nusogori* sinfonía, *nusohuko* polifonía, *nusokime* socialismo, *nusovoma* líder.
 
 ## N-F: Matemática
 
@@ -180,13 +180,12 @@ Cantidad y cantidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nana* apalancamiento | *nane* margen de garantía | *nani* tamaño de la posición |  | *nanu* posición cerrada |
-| **E** | *nena* lote | *nene* minilote | *neni* unidad de negociación | *neno* punto de precio | *nenu* pip |
+| **A** | *nana* apalancamiento |  | *nani* tamaño de la posición |  | *nanu* posición cerrada |
+| **E** |  | *nene* minilote |  | *neno* punto de precio |  |
 | **I** | *nina* pico de capital |  | *nini* curva de capital |  | *ninu* drawdown |
-| **O** | *nona* comprado |  | *noni* sin posición |  | *nonu* vendido |
-| **U** | *nuna* liquidez |  | *nuni* volumen negociado | *nuno* deslizamiento de precio | *nunu* spread |
+| **U** | *nuna* liquidez |  | *nuni* volumen negociado |  | *nunu* spread |
 
-**Palabras más largas:** *nanavi* apalancar, *nanuvi* cerrar la posición.
+**Palabras más largas:** *nanavi* apalancar, *nanuti* sin posición, *nanuvi* cerrar la posición, *nenesa* lote, *nenesi* unidad de negociación, *nenosu* pip, *nunusa* deslizamiento de precio.
 
 ## N-D: Mercado financiero
 

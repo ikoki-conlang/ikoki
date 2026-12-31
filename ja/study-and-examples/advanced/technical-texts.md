@@ -145,7 +145,7 @@
 | Di nolavi, po ze nuni. | 高い出来高で、それを突き抜けます。 |
 | Ba ogi usati pa nili. | 私はローソク足の終わりを待ちます。 |
 | Niyi aru pi nuti duno ono. | 十五分足にエントリーのサインが出ます。 |
-| Ba ikri nena. | 一ロット買います。 |
+| Ba ikri nenesa. | 一ロット買います。 |
 | Ba aisu nitu zos nelu. | サポートの下に損切りを置きます。 |
 | Nema eyi: da to gi nolu. | 価格が戻ります：だましのブレイクアウトでした。 |
 | Nitu usa nati. | 損切りで取引が閉じます。 |
@@ -180,8 +180,8 @@
 |---|---|
 | Sifa agi gima. | 白がゲームを始めます。 |
 | Sifu uka po ohilo pa tra Sisilia. | 黒はシシリアン・ディフェンスで答えます。 |
-| Pruve avo boti la defu: da gi gale. | ナイトがクイーンとルークを攻めます：これがフォークです。 |
+| Pruve avo boti la defu: da gi unixeva. | ナイトがクイーンとルークを攻めます：これがフォークです。 |
 | Lizu galuvi pruve. | ビショップがナイトをピンします。 |
-| Sifa geluvi uno defu: gola. | 白がルークを捨てます：すばらしい手です。 |
+| Sifa gelosavi uno defu: golesa. | 白がルークを捨てます：すばらしい手です。 |
 | Boti avu moba haxu. | クイーンがチェックをかけます。 |
 | Moba hu kre xadi pu eda: moba ira. | キングの行くマスがありません：チェックメイトです。 |

@@ -1217,29 +1217,29 @@ livi,negócio,Carreira,,,"business, deal",Career,negocio,取引、ビジネス
 levo,proposta,Carreira,,,proposal,Career,propuesta,提案
 luvu,rompimento,Carreira,,,"breakup, rupture",Career,ruptura,決裂、破局
 gaba,campeonato,Esporte,,,championship,Sport,campeonato,選手権
-gabe,torneio,Esporte,,,tournament,Sport,torneo,トーナメント
+gaxogime,torneio,Esporte,gaxo,prêmio + jogo,tournament,Sport,torneo,トーナメント
 gube,esporte,Esporte,,,sport,Sport,deporte,スポーツ
-gabo,treino,Esporte,,,training,Sport,entrenamiento,練習、トレーニング
+gubevimo,treino,Esporte,gube,esporte + trabalho,training,Sport,entrenamiento,練習、トレーニング
 gabu,aquecimento,Esporte,,,warm-up,Sport,calentamiento,準備運動
 gafa,campeão,Esporte,,,champion,Sport,campeón,チャンピオン
 gebe,treinador,Esporte,,,coach,Sport,entrenador,監督、コーチ
-gebi,atleta,Esporte,,,athlete,Sport,atleta,運動選手
+gubebi,atleta,Esporte,gube,esporte + pessoa,athlete,Sport,atleta,運動選手
 gebo,torcedor,Esporte,,,sports fan,Sport,hincha,ファン（スポーツの）
-gebu,jogador reserva,Esporte,,,substitute,Sport,suplente,控え選手
+gimusu,jogador reserva,Esporte,gimu,jogador + objeto pequeno,substitute,Sport,suplente,控え選手
 giba,basquete,Esporte,,,basketball,Sport,"baloncesto, básquetbol",バスケットボール
-gibe,futebol,Esporte,,,soccer,Sport,fútbol,サッカー
+bisegeba,futebol,Esporte,bise,pé + bola,soccer,Sport,fútbol,サッカー
 geba,bola,Esporte,,,ball,Sport,"pelota, balón",ボール
-gibo,"tênis, o esporte",Esporte,,,tennis,Sport,tenis (el deporte),テニス
+velageba,"tênis, o esporte",Esporte,vela,corda + bola,tennis,Sport,tenis (el deporte),テニス
 gibu,pingue-pongue,Esporte,,,table tennis,Sport,"ping-pong, tenis de mesa",卓球
-goba,gol,Esporte,,,goal (scored),Sport,gol,ゴール（得点）
+gebagaxo,gol,Esporte,geba,bola + prêmio,goal (scored),Sport,gol,ゴール（得点）
 gobe,chute,Esporte,,,kick,Sport,"patada, tiro",キック
-gobi,jogada,Esporte,,,"play, move",Sport,jugada (deporte),プレー
+gimeti,jogada,Esporte,gime,jogo + momento,"play, move",Sport,jugada (deporte),プレー
 gobo,passe de bola,Esporte,,,pass (of a ball),Sport,pase,パス
 gibi,falta no jogo,Esporte,,,foul,Sport,falta (en el juego),反則、ファウル
 guba,corrida,Esporte,,,"race, run",Sport,carrera (de correr),競走、レース
 gabi,musculação,Esporte,,,weight training,Sport,musculación,筋力トレーニング
 gubi,exercício,Esporte,,,exercise,Sport,ejercicio,運動
-gubo,caminhada,Esporte,,,"walk, hike",Sport,caminata,散歩、歩くこと
+bovigube,caminhada,Esporte,bovi,andar + esporte,"walk, hike",Sport,caminata,散歩、歩くこと
 gubu,alongamento,Esporte,,,stretching,Sport,estiramiento,ストレッチ
 gubivi,exercitar-se,Esporte,gubi,ação do exercício,to work out,Sport,ejercitarse,運動する
 praba,banho,Cuidado,,,"bath, shower",Personal care,"baño, ducha",入浴、シャワー
@@ -1315,16 +1315,16 @@ prusu,chá,Comida,,bebida de folha,tea,Food,té,お茶
 promu,açúcar,Comida,,,sugar,Food,azúcar,砂糖
 prima,sorvete,Comida,,,ice cream,Food,helado,アイスクリーム
 veda,avião,Viagem,,,airplane,Travel,avión,飛行機
-voda,navio,Viagem,,,ship,Travel,"barco grande, buque",船
+vodisa,navio,Viagem,vodi,barco + objeto grande,ship,Travel,"barco grande, buque",船
 vadi,veículo,Viagem,,,vehicle,Travel,vehículo,乗り物
 vodi,barco,Viagem,,,boat,Travel,barco,ボート
 vodisi,vela de barco,Viagem,vodi,objeto de barco,sail,Travel,vela (de barco),帆
 vadu,canoa,Viagem,,,canoe,Travel,canoa,カヌー
 pasovido,trem,Viagem,paso,metal + carro,train,Travel,tren,電車、列車
 vede,metrô,Viagem,,,subway,Travel,"metro (transporte), subte",地下鉄
-vedi,"bilhete de viagem, passagem",Viagem,,,travel ticket,Travel,"boleto de viaje, pasaje",切符
+vadekopi,"bilhete de viagem, passagem",Viagem,vade,viagem + papel,travel ticket,Travel,"boleto de viaje, pasaje",切符
 mabovido,ônibus,Viagem,mabo,povo + carro,bus,Travel,"autobús, bus",バス
-vedu,bonde,Viagem,,,"streetcar, tram",Travel,tranvía,路面電車
+dobivido,bonde,Viagem,dobi,cidade + carro,"streetcar, tram",Travel,tranvía,路面電車
 vida,caminhão,Viagem,,,truck,Travel,camión,トラック
 vido,carro,Viagem,,,car,Travel,"auto, carro",車
 vade,viagem,Viagem,,,"trip, journey",Travel,viaje,旅、旅行
@@ -1333,7 +1333,7 @@ vodu,bicicleta,Viagem,,,bicycle,Travel,bicicleta,自転車
 vuda,aeroporto,Viagem,,,airport,Travel,aeropuerto,空港
 vude,porto,Viagem,,,"port, harbor",Travel,puerto,港
 vudi,"rota, trajeto",Viagem,,,route,Travel,"ruta, trayecto",路線、ルート
-vudo,"estação, de trem",Viagem,,,station,Travel,estación (de tren),駅
+vudusa,"estação, de trem",Viagem,vudu,parada + objeto grande,station,Travel,estación (de tren),駅
 vudu,"parada, de ônibus",Viagem,,,stop (bus stop),Travel,parada (de autobús),停留所
 vota,motor,Mecânica,,,engine,Mechanics,motor,エンジン
 vadevile,mala,Bolsas e bandeiras,vade,viagem + bolsa,suitcase,Bags,maleta,スーツケース
@@ -1725,23 +1725,23 @@ irbidi,esconderijo,Lugar,irbi,,hiding place,Place,escondite,隠れ場所
 adivi,chegada,Deslocamento,adi,o ato de chegar,arrival,Displacement,llegada,到着
 akrisi,"presente, dom",Celebrações,akri,objeto de dar,"gift, present",Celebrations,"regalo, don",贈り物、プレゼント
 gama,festival,Lazer,,,festival,Leisure,festival,フェスティバル
-game,carnaval,Lazer,,,carnival,Leisure,carnaval,カーニバル
+devigemi,carnaval,Lazer,devi,rua + festa,carnival,Leisure,carnaval,カーニバル
 gemi,festa,Lazer,,,party,Leisure,fiesta,パーティー、祭り
-gamo,aniversário,Lazer,,,birthday,Leisure,cumpleaños,誕生日
+birogemi,aniversário,Lazer,biro,vida + festa,birthday,Leisure,cumpleaños,誕生日
 gamu,brinde,Lazer,,,toast (drink),Leisure,brindis,乾杯
 goma,dança,Lazer,,,dance,Leisure,"baile, danza",踊り、ダンス
 gemo,dançar,Lazer,,,to dance,Leisure,bailar,踊る
-gemu,dançarino,Lazer,,,dancer,Leisure,bailarín,踊り手、ダンサー
+gomabi,dançarino,Lazer,goma,dança + pessoa,dancer,Leisure,bailarín,踊り手、ダンサー
 gimenoki,"ponto, placar",Lazer,gime,jogo + número,"point, score, scoreboard",Leisure,"punto, marcador",点、ポイント
 gime,jogo,Lazer,,,game,Leisure,juego,ゲーム
-gimo,jogar,Lazer,,,to play (a game),Leisure,jugar (un juego),遊ぶ（ゲームをする）
+gimevi,jogar,Lazer,gime,jogo + ação,to play (a game),Leisure,jugar (un juego),遊ぶ（ゲームをする）
 gimu,jogador,Lazer,,,player,Leisure,jugador,プレーヤー、選手
-gomi,passeio,Lazer,,,outing,Leisure,paseo,お出かけ
+gomoti,passeio,Lazer,gomo,passear + momento,outing,Leisure,paseo,お出かけ
 gomo,passear,Lazer,,,to go for an outing,Leisure,pasear,出かける（遊びに）
-gomu,turista,Lazer,,,tourist,Leisure,turista,観光客
+gamibi,turista,Lazer,gami,turismo + pessoa,tourist,Leisure,turista,観光客
 liga,"férias, folga",Celebrações,,,"vacation, time off",Celebrations,vacaciones,休暇、休み
 ohihi,"piada, brincadeira",Fala,ohi,fala de brincar,joke,Speech,"chiste, broma",冗談
-gure,tabuleiro,Jogos de mesa,,,board (for games),Board games,tablero,盤（ゲームの）
+gimedoya,tabuleiro,Jogos de mesa,gime,jogo + mesa,board (for games),Board games,tablero,盤（ゲームの）
 gimosi,carta de baralho,Lazer,gime,objeto do jogo,playing card,Leisure,carta (de baraja),トランプの札、カード
 gima,"partida, de jogo",Lazer,,,match (game),Leisure,partida (de juego),試合
 omesi,oferta,Comércio,ome,objeto de oferecer,special offer,Commerce,oferta,特売、セール
@@ -2213,7 +2213,7 @@ gi blu,"estar louco, louca",Expressão,,estar fora de si,to be crazy,Expressions
 dola,"frente, a parte da frente",Lugar,,,front,Place,"frente, la parte delantera",正面、表
 dela,lado,Lugar,,,side,Place,lado,側面
 dolu,"verso, a parte de trás",Lugar,,,back (reverse side),Place,"reverso, la parte de atrás",裏
-loxu,apostar,Ações de disputa,,,to bet,Actions of contest,apostar,賭ける
+laxuvi,apostar,Ações de disputa,laxu,aposta + ação,to bet,Actions of contest,apostar,賭ける
 vimokapovi,planejar,Trabalho,vimo,trabalho + mapa + ação,to plan,Work,"planear, planificar",計画する、企画する
 govavi,bater,"Ação e relação, ritmo",gova,ação de impacto,"to beat, to hit","Action and relation, rhythm","golpear, pegar",打つ、ぶつかる
 boxuvi,coçar,Ações do corpo,boxu,ação de dedo,to scratch an itch,Actions of the body,rascar,かゆいところをかく
@@ -2559,7 +2559,7 @@ divu,bloqueio,Vias e fábricas,,,blockage,Roads and factories,bloqueo,通行止�
 daga,estádio,Lugares de esporte,,,stadium,Sports venues,estadio,スタジアム
 dege,ginásio,Lugares de esporte,,,gymnasium,Sports venues,gimnasio,体育館
 dagi,quadra,Lugares de esporte,,,court (sports),Sports venues,cancha,コート（競技の）
-dago,academia de ginástica,Lugares de esporte,,,gym,Sports venues,gimnasio (de pesas),ジム
+gubediso,academia de ginástica,Lugares de esporte,gube,esporte + casa,gym,Sports venues,gimnasio (de pesas),ジム
 dage,piscina,Lugares de esporte,,,swimming pool,Sports venues,piscina,プール
 lami,"relação, vínculo",Laços,,,"bond, relation",Bonds,"relación, vínculo",つながり、関係
 lema,apoio,Laços,,,support,Bonds,apoyo,支え、支援
@@ -2627,9 +2627,9 @@ lidu,nativo,Coletividade,,,native,Groups of people,nativo,その土地生まれ�
 lode,coletivo,Coletividade,,,collective,Groups of people,colectivo,集団の、共同の
 dobibito,civil,Coletividade,dobi,cidade + pessoa,"civilian, civil",Groups of people,civil,市民の、民間の
 laxa,competição,Competição,,,competition,Competition,competencia,競争、大会
-laxe,disputa,Competição,,,"dispute, contest",Competition,disputa,争い
+loxesi,disputa,Competição,loxe,disputar + coisa,"dispute, contest",Competition,disputa,争い
 laxi,concurso,Competição,,,public contest,Competition,concurso,公募試験、コンクール
-laxo,sorteio,Competição,,,"raffle, draw",Competition,sorteo,抽選
+nokigaxo,sorteio,Competição,noki,número + prêmio,"raffle, draw",Competition,sorteo,抽選
 laxu,aposta,Competição,,,bet,Competition,apuesta,賭け
 prava,existência,Existência,,,existence,Existence,existencia,生存、存在
 pravi,condição,Existência,,,condition,Existence,condición,条件、状態
@@ -2755,8 +2755,8 @@ pifu,ressecar,Molhar e secar,,,to parch,Wetting and drying,resecar,からから�
 kavivi,"fazer arte, praticar arte",Ações das artes,kavi,arte + ação,to make art,Actions of the arts,hacer arte,芸術をする
 sovo,"fazer gravura, gravar em madeira ou metal",Ações das artes,,,to engrave,Actions of the arts,grabar (en madera o metal),版画を彫る
 savuvi,fazer colagem,Ações das artes,savu,colagem + ação,to make a collage,Actions of the arts,hacer un collage,コラージュを作る
-loxa,competir,Ações de disputa,,,to compete,Actions of contest,competir,競い合う
-loxi,"concorrer, participar de concurso, disputar vaga, fazer prova de concurso",Ações de disputa,,,"to compete for a position, to take a competitive exam",Actions of contest,"concursar, disputar un puesto",公募試験を受ける
+laxavi,competir,Ações de disputa,laxa,competição + ação,to compete,Actions of contest,competir,競い合う
+laxivi,"concorrer, participar de concurso, disputar vaga, fazer prova de concurso",Ações de disputa,laxi,concurso + ação,"to compete for a position, to take a competitive exam",Actions of contest,"concursar, disputar un puesto",公募試験を受ける
 loxo,sortear,Ações de disputa,,,"to draw lots, to raffle",Actions of contest,sortear,くじを引く、抽選する
 lote,ficar hospedado,Ações de visita,,,to stay as a guest,Actions of visiting,hospedarse,泊まる、滞在する
 lutu,"passar rapidamente, dar uma passada",Ações de visita,,,to drop by,Actions of visiting,"pasar rápidamente, hacer una visita breve",立ち寄る
@@ -3139,22 +3139,22 @@ kafo,sigla,Marcas e nomes,,,acronym,Brands and names,sigla,略語（頭文字）
 kefa,sobrenome,Marcas e nomes,,,"surname, last name",Brands and names,apellido,名字
 kefi,apelido,Marcas e nomes,,,nickname,Brands and names,apodo,あだ名
 gapa,recorde,Placar,,,record (best result),Scoreboard,récord,記録（最高の）
-gape,medalha,Placar,,,medal,Scoreboard,medalla,メダル
+pasogaxo,medalha,Placar,paso,metal + prêmio,medal,Scoreboard,medalla,メダル
 gapi,pontuação,Placar,,,score,Scoreboard,puntaje,得点、スコア
-gapo,empate,Placar,,,"tie, draw",Scoreboard,empate,引き分け
+izigime,empate,Placar,izi,meio + jogo,"tie, draw",Scoreboard,empate,引き分け
 gapu,eliminação,Placar,,,elimination,Scoreboard,eliminación,敗退
-gepa,atacante,Placar,,,"striker, forward",Scoreboard,delantero,フォワード
-gepi,meio-campo,Placar,,,midfielder,Scoreboard,mediocampista,ミッドフィルダー
+avobi,atacante,Placar,avo,atacar + pessoa,"striker, forward",Scoreboard,delantero,フォワード
+iziyodi,meio-campo,Placar,izi,meio + campo,midfielder,Scoreboard,mediocampista,ミッドフィルダー
 gepo,zagueiro,Placar,,,defender (soccer),Scoreboard,"defensa (jugador), zaguero",ディフェンダー
-gepu,goleiro,Placar,,,goalkeeper,Scoreboard,"arquero de fútbol, portero de fútbol",ゴールキーパー
+vehibi,goleiro,Placar,vehi,luva + pessoa,goalkeeper,Scoreboard,"arquero de fútbol, portero de fútbol",ゴールキーパー
 gipa,boxe,Placar,,,boxing,Scoreboard,boxeo,ボクシング
-gipe,atletismo,Placar,,,track and field,Scoreboard,atletismo,陸上競技
+bovagube,atletismo,Placar,bova,correr + esporte,track and field,Scoreboard,atletismo,陸上競技
 gipi,natação,Placar,,,swimming,Scoreboard,natación,水泳
-gipo,ciclismo,Placar,,,cycling,Scoreboard,ciclismo,自転車競技
+vodugube,ciclismo,Placar,vodu,bicicleta + esporte,cycling,Scoreboard,ciclismo,自転車競技
 gipu,golfe,Placar,,,golf,Scoreboard,golf,ゴルフ
-gopa,rúgbi,Placar,,,rugby,Scoreboard,rugby,ラグビー
+vupegeba,rúgbi,Placar,vupe,soldado + bola,rugby,Scoreboard,rugby,ラグビー
 gope,handebol,Placar,,,handball,Scoreboard,balonmano,ハンドボール
-gopi,vôlei,Placar,,,volleyball,Scoreboard,voleibol,バレーボール
+bohugeba,vôlei,Placar,bohu,braço + bola,volleyball,Scoreboard,voleibol,バレーボール
 gupi,árbitro,Placar,,,referee,Scoreboard,árbitro,審判
 guma,pipa,Brinquedos,,,kite,Toys,"cometa, papalote",たこ（遊び）
 puzegeba,balão,Brinquedos,puze,ar + bola,balloon,Toys,globo,風船
@@ -3180,13 +3180,13 @@ ilia,"demitir, demissão",Ação abstrata,,,"to fire (dismiss), dismissal",Abstr
 gemivi,divertir-se,Lazer,gemi,,to have fun,Leisure,divertirse,楽しむ
 vohevi,experimentar,Processo,vohe,,to try out,Process,"probar (algo nuevo), experimentar",試してみる、体験する
 gevevi,operar,Processo,geve,,to operate,Process,operar,操作する、運用する
-vodavi,"navegar, velejar",Viagem,voda,,"to sail, to navigate",Travel,navegar,航海する、帆走する
+vodivi,"navegar, velejar",Viagem,vodi,barco + ação,"to sail, to navigate",Travel,navegar,航海する、帆走する
 magevi,apreciar,Impulsos,mage,,to appreciate,Drives,apreciar,味わい楽しむ、好む
 omatolivi,assustar,Crime,oma,temer + relâmpago + ação,to scare,Crime,asustar,おどかす、びっくりさせる
 kulevi,"gravar, som ou imagem",Mundo digital,kule,,to record,Digital world,grabar (sonido o imagen),録音する、録画する
 presevi,jantar,Refeições,prese,ação de jantar,to have dinner,Meals,cenar,夕食をとる
 prasavi,almoçar,Refeições,prasa,ação de almoço,to have lunch,Meals,almorzar,昼食をとる
-gabovi,treinar,Esporte,gabo,,to train,Sport,entrenar,練習する、トレーニングする
+gebevi,treinar,Esporte,gebe,treinador + ação,to train,Sport,entrenar,練習する、トレーニングする
 livivi,negociar,Carreira,livi,negócio + ação,to negotiate,Career,negociar,交渉する
 govovi,reagir,Processo,govo,,to react,Process,reaccionar,反応する
 hayavi,denunciar,Processo na justiça,haya,,"to denounce, to report",Legal proceedings,denunciar,告発する、通報する
@@ -3213,7 +3213,7 @@ hayivi,"processar, na justiça",Processo na justiça,hayi,,to sue,Legal proceedi
 nesuvi,pesar,Medida,nesu,,to weigh,Measure,pesar,重さを量る
 prapivi,cultivar,Terra e criação,prapi,,to cultivate,Land and livestock,cultivar,栽培する
 kofovi,assinar,Documentos,kofo,,to sign,Documents,firmar,署名する
-gapova,empatar,Placar,gapo,grande ação de empate,"to draw (a game), to tie",Scoreboard,empatar,引き分ける
+izigimevi,empatar,Placar,izi,meio + jogo + ação,"to draw (a game), to tie",Scoreboard,empatar,引き分ける
 mukivi,coordenar,Normas e gestão,muki,coordenação + ação,to coordinate,Rules and management,coordinar,調整する、まとめる
 mikivi,administrar,Normas e gestão,miki,,"to administer, to manage",Rules and management,administrar,管理する、経営する
 tra Poritugali,Portugal,Nome de fora,,,Portugal,Foreign names,Portugal,ポルトガル
@@ -3345,8 +3345,8 @@ nabe,fornecedor,Mercado e economia,,,supplier,Market and economy,proveedor,供�
 nabi,consumidor,Mercado e economia,,,consumer,Market and economy,consumidor,消費者
 nabo,intermediário,Mercado e economia,,,middleman,Market and economy,intermediario,仲介者
 nabu,credor,Mercado e economia,,,creditor,Market and economy,acreedor,債権者
-lexa,finalista,Competição,,,finalist,Competition,finalista,決勝進出者
-lexi,participante,Competição,,,participant,Competition,participante,参加者
+itagimebi,finalista,Competição,ita,fim + jogo + pessoa,finalist,Competition,finalista,決勝進出者
+nusobi,participante,Competição,nuso,grupo + pessoa,participant,Competition,participante,参加者
 lexo,desistente,Competição,,,"quitter, dropout",Competition,desertor (quien abandona),棄権者
 taga,lançamento,Vida de um produto,,,"launch, release",Life of a product,lanzamiento (de un producto),発売、打ち上げ
 tagi,funcionamento,Vida de um produto,,,functioning,Life of a product,funcionamiento,稼働
@@ -4146,23 +4146,23 @@ note,ordem stop,Operações,,,stop order,Operations,orden stop,逆指値注文
 notu,ordem limitada,Operações,,,limit order,Operations,orden limitada,指値注文
 nuti,tempo gráfico,Operações,,,time frame,Operations,temporalidad (de gráfico),時間足
 nana,alavancagem,Posição e risco,,,leverage,Position and risk,apalancamiento,レバレッジ
-nane,margem de garantia,Posição e risco,,,margin (collateral),Position and risk,margen de garantía,証拠金
+namedosu,margem de garantia,Posição e risco,name,dinheiro + chão,margin (collateral),Position and risk,margen de garantía,証拠金
 nani,tamanho da posição,Posição e risco,,,position size,Position and risk,tamaño de la posición,取引サイズ
 nanu,posição zerada,Posição e risco,,,flat position (closed),Position and risk,posición cerrada,ポジションなし
-nena,lote,Posição e risco,,,lot,Position and risk,lote,ロット（取引単位）
+nenesa,lote,Posição e risco,nene,minilote + objeto grande,lot,Position and risk,lote,ロット（取引単位）
 nene,minilote,Posição e risco,,,mini lot,Position and risk,minilote,ミニロット
-neni,unidade de negociação,Posição e risco,,,trading unit,Position and risk,unidad de negociación,取引の単位
+nenesi,unidade de negociação,Posição e risco,nene,minilote + coisa,trading unit,Position and risk,unidad de negociación,取引の単位
 neno,ponto de preço,Posição e risco,,,price point,Position and risk,punto de precio,ポイント（価格の）
-nenu,pip,Posição e risco,,,pip,Position and risk,pip,ピップ
+nenosu,pip,Posição e risco,neno,ponto de preço + objeto pequeno,pip,Position and risk,pip,ピップ
 nina,pico de capital,Posição e risco,,,equity peak,Position and risk,pico de capital,資産の最高点
 nini,curva de capital,Posição e risco,,,equity curve,Position and risk,curva de capital,資産曲線
 ninu,drawdown,Posição e risco,,,drawdown,Position and risk,drawdown,ドローダウン
-nona,"comprado, posição comprada",Posição e risco,,,"long, long position",Position and risk,"comprado, posición larga",ロング（買い持ち）
-noni,sem posição,Posição e risco,,,no position,Position and risk,sin posición,ポジションを持たないこと
-nonu,"vendido, posição vendida",Posição e risco,,,"short, short position",Position and risk,"vendido, posición corta",ショート（売り持ち）
+ikriti,"comprado, posição comprada",Posição e risco,ikri,comprar + momento,"long, long position",Position and risk,"comprado, posición larga",ロング（買い持ち）
+nanuti,sem posição,Posição e risco,nanu,posição zerada + momento,no position,Position and risk,sin posición,ポジションを持たないこと
+irkiti,"vendido, posição vendida",Posição e risco,irki,vender + momento,"short, short position",Position and risk,"vendido, posición corta",ショート（売り持ち）
 nuna,liquidez,Posição e risco,,,liquidity,Position and risk,liquidez,流動性
 nuni,volume negociado,Posição e risco,,,trading volume,Position and risk,volumen negociado,出来高
-nuno,derrapagem de preço,Posição e risco,,,slippage,Position and risk,deslizamiento de precio,スリッページ
+nunusa,derrapagem de preço,Posição e risco,nunu,spread + objeto grande,slippage,Position and risk,deslizamiento de precio,スリッページ
 nunu,spread,Posição e risco,,,spread,Position and risk,spread,スプレッド（価格差）
 nada,banco central,Mercado e economia,,,central bank,Market and economy,banco central,中央銀行
 nade,banco de investimento,Mercado e economia,,,investment bank,Market and economy,banco de inversión,投資銀行
@@ -4491,42 +4491,42 @@ nuse duno uni,dúzia,Expressão,,conjunto de doze,dozen,Expressions,docena,一�
 nara asa,mais infinito,Expressão,,infinito positivo,plus infinity,Expressions,más infinito,正の無限大
 naru asa,menos infinito,Expressão,,infinito negativo,minus infinity,Expressions,menos infinito,負の無限大
 gala,"combinação no jogo, combinação",Xadrez,,,combination (chess),Chess,"combinación en el juego, combinación",コンビネーション（チェス）
-gale,"garfo no xadrez, ataque duplo",Xadrez,,,"fork (chess), double attack",Chess,"horquilla (en ajedrez), ataque doble",フォーク（チェス）
+unixeva,"garfo no xadrez, ataque duplo",Xadrez,uni,dois + flecha,"fork (chess), double attack",Chess,"horquilla (en ajedrez), ataque doble",フォーク（チェス）
 gali,tática,Xadrez,,,tactic,Chess,táctica,戦術
-galo,espeto no xadrez,Xadrez,,,skewer (chess),Chess,enfilada (en ajedrez),串刺し（チェス）
+galusu,espeto no xadrez,Xadrez,galu,cravada + objeto pequeno,skewer (chess),Chess,enfilada (en ajedrez),串刺し（チェス）
 galu,cravada,Xadrez,,,pin (chess),Chess,clavada (en ajedrez),ピン（チェス）
-gela,captura,Xadrez,,,capture,Chess,captura,駒を取ること
+gelesa,captura,Xadrez,gele,ganho de qualidade + objeto grande,capture,Chess,captura,駒を取ること
 gele,ganho de qualidade,Xadrez,,,winning the exchange,Chess,ganancia de calidad,得な交換（チェス）
-geli,troca de peças,Xadrez,,,exchange of pieces,Chess,cambio de piezas,駒の交換
+aifugime,troca de peças,Xadrez,aifu,trocar + jogo,exchange of pieces,Chess,cambio de piezas,駒の交換
 gelo,gambito,Xadrez,,,gambit,Chess,gambito,ギャンビット
-gelu,sacrifício,Xadrez,,,sacrifice,Chess,sacrificio,捨て駒
+gelosa,sacrifício,Xadrez,gelo,gambito + objeto grande,sacrifice,Chess,sacrificio,捨て駒
 gila,posição ganha,Xadrez,,,winning position,Chess,posición ganada,勝ちの局面
-gile,posição melhor,Xadrez,,,better position,Chess,posición mejor,優勢の局面
+gilasu,posição melhor,Xadrez,gila,posição ganha + objeto pequeno,better position,Chess,posición mejor,優勢の局面
 gili,posição igual,Xadrez,,,equal position,Chess,posición igual,互角の局面
-gilo,posição pior,Xadrez,,,worse position,Chess,posición peor,劣勢の局面
+gilusu,posição pior,Xadrez,gilu,posição perdida + objeto pequeno,worse position,Chess,posición peor,劣勢の局面
 gilu,posição perdida,Xadrez,,,losing position,Chess,posición perdida,負けの局面
-gola,lance brilhante,Xadrez,,,brilliant move,Chess,jugada brillante,妙手（チェス）
+golesa,lance brilhante,Xadrez,gole,lance bom + objeto grande,brilliant move,Chess,jugada brillante,妙手（チェス）
 gole,lance bom,Xadrez,,,good move,Chess,buena jugada,好手（チェス）
 golo,lance duvidoso,Xadrez,,,dubious move,Chess,jugada dudosa,疑問手（チェス）
-golu,"lance péssimo, capivarada",Xadrez,,,"blunder, awful move",Chess,"jugada pésima, error grave",大悪手（チェス）
+golosa,"lance péssimo, capivarada",Xadrez,golo,lance duvidoso + objeto grande,"blunder, awful move",Chess,"jugada pésima, error grave",大悪手（チェス）
 gula,peão passado,Xadrez,,,passed pawn,Chess,peón pasado,パスポーン
 guli,estrutura de peões,Xadrez,,,pawn structure,Chess,estructura de peones,ポーンの形
-gulo,peão dobrado,Xadrez,,,doubled pawn,Chess,peón doblado,重なったポーン
+univupe,peão dobrado,Xadrez,uni,dois + soldado,doubled pawn,Chess,peón doblado,重なったポーン
 gulu,peão isolado,Xadrez,,,isolated pawn,Chess,peón aislado,孤立ポーン
 xada,coluna,Tabuleiro,,,file (chess),Chessboard,columna (del tablero),ファイル、縦の列（チェス）
 xadi,casa do tabuleiro,Tabuleiro,,,square (on the board),Chessboard,casilla (del tablero),マス（盤の）
 xadu,fileira do tabuleiro,Tabuleiro,,,rank (chess),Chessboard,fila (del tablero),ランク、横の列（チェス）
 xeye,diagonal,Lugar,,,diagonal,Place,diagonal,対角の、斜め
-gelavi,capturar,Xadrez,gela,,to capture,Chess,capturar,駒を取る
-gelivi,trocar peças,Xadrez,geli,,to trade pieces,Chess,cambiar piezas,駒を交換する
-geluvi,sacrificar,Xadrez,gelu,,to sacrifice,Chess,sacrificar,犠牲にする、捨て駒をする
+gelesavi,capturar,Xadrez,gele,ganho de qualidade + objeto grande + ação,to capture,Chess,capturar,駒を取る
+aifugimevi,trocar peças,Xadrez,aifu,trocar + jogo + ação,to trade pieces,Chess,cambiar piezas,駒を交換する
+gelosavi,sacrificar,Xadrez,gelo,gambito + objeto grande + ação,to sacrifice,Chess,sacrificar,犠牲にする、捨て駒をする
 galuvi,cravar,Xadrez,galu,,to pin,Chess,clavar (en ajedrez),ピンする（チェス）
-galevi,dar garfo,Xadrez,gale,,to fork,Chess,hacer una horquilla,フォークをかける（チェス）
+unixevavi,dar garfo,Xadrez,uni,dois + flecha + ação,to fork,Chess,hacer una horquilla,フォークをかける（チェス）
 irbiva,"armadilha, cilada","Encontro, sentidos",irbi,grande ação de esconder,trap,Pairs of the senses,trampa,わな
 moba haxu,xeque,Expressão,,ameaça ao rei,check (chess),Expressions,jaque,チェック、王手
 moba iga,"rei afogado, afogamento no xadrez",Expressão,,o rei para,stalemate,Expressions,rey ahogado,ステイルメイト
 haxu asu,xeque descoberto,Expressão,,ameaça aberta,discovered check,Expressions,jaque descubierto,ディスカバードチェック
-me goli,lance forçado,Expressão,,lance obrigado,forced move,Expressions,jugada forzada,ツークツワンク、強制手
+me busogime,lance forçado,Expressão,,lance obrigado,forced move,Expressions,jugada forzada,ツークツワンク、強制手
 dali gime,meio-jogo,Expressão,,meio do jogo,middlegame,Expressions,medio juego,中盤（チェス）
 ita gime,"final de jogo, final de partida",Expressão,,fim do jogo,endgame,Expressions,final de partida,終盤（チェス）
 ohilo pa tra Sisilia,defesa siciliana,Expressão,,defesa da Sicília,Sicilian Defense,Expressions,defensa siciliana,シシリアン・ディフェンス（チェス）
@@ -4539,14 +4539,14 @@ anisu veme,grande mestre,Expressão,,grande mestre,grandmaster,Expressions,gran 
 xe moba,ala do rei,Expressão,,lado do rei,kingside,Expressions,flanco de rey,キングサイド
 xe boti,ala da dama,Expressão,,lado da dama,queenside,Expressions,flanco de dama,クイーンサイド
 mobagimebi,"enxadrista, jogador de xadrez",Xadrez,moba,governante + jogo + pessoa,chess player,Chess,"ajedrecista, jugador de ajedrez",チェスをする人、棋士
-goli,lance,Xadrez,,,move (in chess),Chess,"jugada, movimiento",手（チェスの）
-gule,promoção do peão,Xadrez,,,pawn promotion,Chess,coronación del peón,ポーンの昇格
-xeda,"passo duplo do peão, passo duplo",Tabuleiro,,,two-square pawn advance,Chessboard,"paso doble del peón, paso doble",ポーンの二マス前進
-xedi,en passant,Tabuleiro,,,en passant,Chessboard,al paso,アンパッサン
-xedu,"passo simples do peão, passo simples",Tabuleiro,,,one-square pawn advance,Chessboard,"paso simple del peón, paso simple",ポーンの一マス前進
-gulevi,promover o peão,Xadrez,gule,,to promote the pawn,Chess,coronar el peón,ポーンを昇格させる
-xedavi,avançar duas casas,Tabuleiro,xeda,ação de passo duplo do peão,to advance two squares,Chessboard,avanzar dos casillas,二マス進む
-xedivi,tomar en passant,Tabuleiro,xedi,ação de en passant,to capture en passant,Chessboard,capturar al paso,アンパッサンで取る
+busogime,lance,Xadrez,buso,mão + jogo,move (in chess),Chess,"jugada, movimiento",手（チェスの）
+gulasa,promoção do peão,Xadrez,gula,peão passado + objeto grande,pawn promotion,Chess,coronación del peón,ポーンの昇格
+unibovi,"passo duplo do peão, passo duplo",Tabuleiro,uni,dois + andar,two-square pawn advance,Chessboard,"paso doble del peón, paso doble",ポーンの二マス前進
+izibovi,en passant,Tabuleiro,izi,meio + andar,en passant,Chessboard,al paso,アンパッサン
+unobovi,"passo simples do peão, passo simples",Tabuleiro,uno,um + andar,one-square pawn advance,Chessboard,"paso simple del peón, paso simple",ポーンの一マス前進
+gulasavi,promover o peão,Xadrez,gula,peão passado + objeto grande + ação,to promote the pawn,Chess,coronar el peón,ポーンを昇格させる
+unibovivi,avançar duas casas,Tabuleiro,uni,dois + andar + ação,to advance two squares,Chessboard,avanzar dos casillas,二マス進む
+izibovivi,tomar en passant,Tabuleiro,izi,meio + andar + ação,to capture en passant,Chessboard,capturar al paso,アンパッサンで取る
 disopabe,viga,Madeira e fibra,diso,casa + madeira,beam,Wood and fiber,viga,梁、角材
 pudodega,laje,Construção,pudo,pedra + telhado,slab,Construction,losa,スラブ（床板）
 dadu,ferragem de obra,Construção,,,rebar,Construction,hierro de obra,鉄筋
@@ -4914,7 +4914,7 @@ duhebu,pirata,Crime,duhe,pequena pessoa de mar,pirate,Crime,pirata,海賊
 duheba,almirante,Militar,duhe,grande pessoa de mar,admiral,Military,almirante,提督
 dakaba,reitor,Ensino,daka,grande pessoa de universidade,rector,Schooling,rector,学長
 prapibi,camponês,Terra e criação,prapi,pessoa de cultivo,peasant,Land and livestock,campesino,農民、小作農
-gipobi,ciclista,Esporte,gipo,pessoa de ciclismo,cyclist,Sport,ciclista,自転車に乗る人、自転車選手
+vodubi,ciclista,Esporte,vodu,bicicleta + pessoa,cyclist,Sport,ciclista,自転車に乗る人、自転車選手
 vupeba,veterano,Profissões,vupe,grande pessoa de soldado,veteran,Professions,veterano,古参兵、ベテラン
 lazesa,catedral,O sagrado,laze,grande objeto de templo,cathedral,The sacred,catedral,大聖堂
 lazeda,"mosteiro, convento",O sagrado,laze,grande lugar de templo,"monastery, convent",The sacred,"monasterio, convento",修道院、寺
@@ -4993,26 +4993,26 @@ dakova,evasão escolar,Ensino,dako,grande ação de escola,school dropout,School
 botudako,"jardim de infância, pré-escola",Ensino,botu,criança + escola,"kindergarten, preschool",Schooling,"jardín de infantes, preescolar",幼稚園
 daku,creche,Ensino,,,daycare,Schooling,guardería,保育園
 gada,"alpinismo, escalada",Esporte,,,"mountaineering, climbing",Sport,"alpinismo, escalada",登山
-gade,esqui,Esporte,,,skiing,Sport,esquí,スキー
+tudogube,esqui,Esporte,tudo,neve + esporte,skiing,Sport,esquí,スキー
 gadi,esporte de aventura,Esporte,,,adventure sport,Sport,deporte de aventura,アドベンチャースポーツ
-gado,skate,Esporte,,,"skateboarding, skateboard",Sport,"patineta, skate",スケートボード
+devigube,skate,Esporte,devi,rua + esporte,"skateboarding, skateboard",Sport,"patineta, skate",スケートボード
 gadu,surfe,Esporte,,,surfing,Sport,surf,サーフィン
-geda,caratê,Esporte,,,karate,Sport,karate,空手
+busogube,caratê,Esporte,buso,mão + esporte,karate,Sport,karate,空手
 gede,capoeira,Esporte,,,capoeira,Sport,capoeira,カポエイラ
-gedi,arte marcial,Esporte,,,martial art,Sport,arte marcial,武道、格闘技
+vupegube,arte marcial,Esporte,vupe,soldado + esporte,martial art,Sport,arte marcial,武道、格闘技
 gedo,judô,Esporte,,,judo,Sport,judo,柔道
-gedu,jiu-jítsu,Esporte,,,jiu-jitsu,Sport,jiu-jitsu,柔術
+dosugube,jiu-jítsu,Esporte,dosu,chão + esporte,jiu-jitsu,Sport,jiu-jitsu,柔術
 gupa,expulsão do jogo,Placar,,,sending-off (red card),Scoreboard,expulsión del juego,退場（レッドカード）
-gupe,pênalti,Placar,,,penalty kick,Scoreboard,"penal, penalti",ペナルティーキック
-gupo,escanteio,Placar,,,corner kick,Scoreboard,tiro de esquina,コーナーキック
+gibisa,pênalti,Placar,gibi,falta no jogo + objeto grande,penalty kick,Scoreboard,"penal, penalti",ペナルティーキック
+sodigeba,escanteio,Placar,sodi,ponta + bola,corner kick,Scoreboard,tiro de esquina,コーナーキック
 gupu,arremesso lateral,Placar,,,throw-in,Scoreboard,saque de banda,スローイン
-goda,final do campeonato,Fases do torneio,,,final (championship),Tournament stages,final del campeonato,決勝
+itagime,final do campeonato,Fases do torneio,ita,fim + jogo,final (championship),Tournament stages,final del campeonato,決勝
 gode,semifinal,Fases do torneio,,,semifinal,Tournament stages,semifinal,準決勝
-godi,"rodada, fase do torneio",Fases do torneio,,,round (of a tournament),Tournament stages,"ronda, fase del torneo",回戦、ラウンド
+gimetine,"rodada, fase do torneio",Fases do torneio,gime,jogo + tempo,round (of a tournament),Tournament stages,"ronda, fase del torneo",回戦、ラウンド
 godo,quartas de final,Fases do torneio,,,quarterfinals,Tournament stages,cuartos de final,準々決勝
-godu,eliminatória,Fases do torneio,,,knockout stage,Tournament stages,eliminatoria,決勝トーナメント
+usogime,eliminatória,Fases do torneio,uso,separar + jogo,knockout stage,Tournament stages,eliminatoria,決勝トーナメント
 gida,cabeçada,Jogadas,,,header (soccer),Plays,cabezazo,ヘディング
-gide,arremesso,Jogadas,,,"throw, shot",Plays,lanzamiento (en deportes),シュート、投げ
+busobeva,arremesso,Jogadas,buso,mão + voar,"throw, shot",Plays,lanzamiento (en deportes),シュート、投げ
 gidi,drible,Jogadas,,,dribble,Plays,"regate, gambeta",ドリブル
 gidu,carrinho no futebol,Jogadas,,,slide tackle,Plays,barrida (en fútbol),スライディングタックル
 dukavi,aprovar o aluno,Ensino,duka,aprovação + ação,to pass a student,Schooling,aprobar al alumno,進級させる、合格させる
@@ -5034,7 +5034,7 @@ volo,estojo,Bolsas e bandeiras,,,"case, pouch",Bags,estuche,ケース、入れ�
 akivi,"memorizar, decorar","Ação e relação, conhecimento",aki,ação de lembrar,to memorize,"Action and relation, knowledge",memorizar,暗記する
 kuhavi,alfabetizar,Escrita e estudo,kuha,ação de alfabeto,to teach to read and write,Writing and study,alfabetizar,読み書きを教える
 kehuvi,soletrar,Escrita e estudo,kehu,ação de letra,to spell,Writing and study,deletrear,つづりを言う
-gobadi,trave,Esporte,goba,lugar de gol,goalpost,Sport,"arco, portería",ゴールポスト
+gebadesi,trave,Esporte,geba,bola + porta,goalpost,Sport,"arco, portería",ゴールポスト
 gibadu,cesta de basquete,Esporte,giba,pequeno lugar de basquete,basketball hoop,Sport,aro de baloncesto,バスケットのゴール
 busosi,raquete,Esporte,buso,objeto de mão,racket,Sport,raqueta,ラケット
 gebova,torcida,Esporte,gebo,grande ação de torcedor,crowd of fans,Sport,hinchada,応援団、サポーターの群れ
@@ -5043,7 +5043,7 @@ nesusi,halter,Medida,nesu,objeto de peso,dumbbell,Measure,mancuerna,ダンベル
 gubava,maratona,Esporte,guba,grande ação de corrida,marathon,Sport,maratón,マラソン
 vidova,automobilismo,Viagem,vido,grande ação de carro,motor racing,Travel,automovilismo,モータースポーツ
 pruveva,hipismo,Animais,pruve,grande ação de cavalo,"horseback riding, horse riding",Animals,equitación,乗馬
-gebiba,titular,Esporte,gebi,grande pessoa de atleta,starter (player),Sport,titular (jugador),先発選手
+gimusa,titular,Esporte,gimu,jogador + objeto grande,starter (player),Sport,titular (jugador),先発選手
 so ye,impedimento no futebol,Expressão,,além da frente,offside (soccer),Expressions,fuera de juego,オフサイド
 ehuvu,vaiar,"Ação e relação, certeza e fala",ehu,pequena ação de gritar,to boo,"Action and relation, certainty and speech",abuchear,ブーイングする
 baziva,saque,Esporte,bazi,grande ação de lançar,withdrawal (of money),Sport,retiro (de dinero),出金、引き出し
@@ -6418,9 +6418,9 @@ basegori,gaita,Instrumentos,base,boca + música,harmonica,Instruments,armónica,
 gono,guitarra,Instrumentos,,,guitar,Instruments,guitarra,ギター
 gura,videogame,Jogos de mesa,,,video game,Board games,videojuego,テレビゲーム
 guri,baralho,Jogos de mesa,,,deck of cards,Board games,baraja,トランプ
-guro,quebra-cabeça,Jogos de mesa,,,puzzle,Board games,rompecabezas,パズル
+bibegime,quebra-cabeça,Jogos de mesa,bibe,mente + jogo,puzzle,Board games,rompecabezas,パズル
 guru,dado de jogo,Jogos de mesa,,,"die, dice",Board games,dado,さいころ
-gema,baile,Lazer,,,ball (dance),Leisure,baile (fiesta),舞踏会
+gomagemi,baile,Lazer,goma,dança + festa,ball (dance),Leisure,baile (fiesta),舞踏会
 gami,turismo,Lazer,,,tourism,Leisure,turismo,観光
 gome,excursão,Lazer,,,excursion,Leisure,excursión,遠足、小旅行
 guvi,meta,Processo,,,"goal, target",Process,meta,目標
@@ -6507,35 +6507,35 @@ tra Marokosi,Marrocos,Nome de fora,,,Morocco,Foreign names,Marruecos,モロッ�
 tra Palesitina,Palestina,Nome de fora,,,Palestine,Foreign names,Palestina,パレスチナ
 tra Tailanidia,Tailândia,Nome de fora,,,Thailand,Foreign names,Tailandia,タイ
 ikoki,"ikoki, o nome da língua, ler e escrever",Escrita e estudo,,escrever e ler,"ikoki, the name of the language, to read and write",Writing and study,"ikoki, el nombre de la lengua, leer y escribir",ikoki（この言語の名前）、読み書きする
-seva,anime,Mundo geek,,,anime,Geek world,anime,アニメ
+sekisoku,anime,Mundo geek,seki,desenho + filme,anime,Geek world,anime,アニメ
 seve,desenho animado,Mundo geek,,,cartoon,Geek world,dibujos animados,カートゥーン（西洋アニメ）
-sevi,"história em quadrinhos, quadrinhos, gibi",Mundo geek,,,"comic, comic book",Geek world,"historieta, cómic",コミック
+sekikezi,"história em quadrinhos, quadrinhos, gibi",Mundo geek,seki,desenho + história,"comic, comic book",Geek world,"historieta, cómic",コミック
 sevo,mangá,Mundo geek,,,manga,Geek world,manga,漫画
 suvu,tirinha,Mundo geek,,,comic strip,Geek world,tira cómica,四コマなどの短い漫画
 siva,cosplay,Mundo geek,,,cosplay,Geek world,cosplay,コスプレ
-sive,"fanart, arte de fã",Mundo geek,,,"fan art, fanart",Geek world,"fanart, arte de fan",ファンアート
+komuseki,"fanart, arte de fã",Mundo geek,komu,sonho + desenho,"fan art, fanart",Geek world,"fanart, arte de fan",ファンアート
 sivi,criação de fã,Mundo geek,,,fan work,Geek world,creación de fan,二次創作、同人
-sivo,"fanfic, história de fã",Mundo geek,,,"fan fiction, fanfic",Geek world,"fanfic, historia de fan",二次創作小説
+komukezi,"fanfic, história de fã",Mundo geek,komu,sonho + história,"fan fiction, fanfic",Geek world,"fanfic, historia de fan",二次創作小説
 sivu,meme,Mundo geek,,,meme,Geek world,meme,ミーム（ネットの）
 luha,otaku,Mundo geek,,,otaku,Geek world,otaku,オタク
-luhe,"geek, nerd",Mundo geek,,,"geek, nerd",Geek world,"geek, nerd",ギーク
+luhasu,"geek, nerd",Mundo geek,luha,otaku + objeto pequeno,"geek, nerd",Geek world,"geek, nerd",ギーク
 luhi,membro de um fandom,Mundo geek,,,fandom member,Geek world,miembro de un fandom,ファン仲間
-luho,fã de ocasião,Mundo geek,,,casual fan,Geek world,fan ocasional,ライトなファン
+lohisu,fã de ocasião,Mundo geek,lohi,fã + objeto pequeno,casual fan,Geek world,fan ocasional,ライトなファン
 luhu,"novato, iniciante",Mundo geek,,,"newbie, beginner",Geek world,"novato, principiante",新人、初心者（趣味の）
-vera,arco de atirar,Mundo geek,,,bow (weapon),Geek world,arco (de flechas),弓
+xevavela,arco de atirar,Mundo geek,xeva,flecha + corda,bow (weapon),Geek world,arco (de flechas),弓
 vere,"lança, a arma",Mundo geek,,,spear,Geek world,lanza,やり
-veri,arma de combate,Mundo geek,,,combat weapon,Geek world,arma de combate,武器（戦いの）
+vupevago,arma de combate,Mundo geek,vupe,soldado + arma,combat weapon,Geek world,arma de combate,武器（戦いの）
 vero,espada,Mundo geek,,,sword,Geek world,espada,剣、刀
-veru,adaga,Mundo geek,,,dagger,Geek world,daga,短剣
+verosu,adaga,Mundo geek,vero,espada + objeto pequeno,dagger,Geek world,daga,短剣
 vira,"arqueiro, arqueira",Mundo geek,,,archer,Geek world,"arquero, arquera",弓使い
-vire,lanceiro,Mundo geek,,,spear fighter,Geek world,lancero,やり使い
+verebi,lanceiro,Mundo geek,vere,lança + pessoa,spear fighter,Geek world,lancero,やり使い
 viri,"guerreiro, guerreira",Mundo geek,,,warrior,Geek world,"guerrero, guerrera",戦士
-viro,"samurai, espadachim",Mundo geek,,,"samurai, sword fighter",Geek world,"samurái, espadachín",侍、剣士
+verobi,"samurai, espadachim",Mundo geek,vero,espada + pessoa,"samurai, sword fighter",Geek world,"samurái, espadachín",侍、剣士
 viru,"ninja, assassino das sombras",Mundo geek,,,"ninja, assassin",Geek world,"ninja, asesino de las sombras",忍者
 kaba,ficção científica,Mundo geek,,,science fiction,Geek world,ciencia ficción,SF
-kabe,"alta fantasia, fantasia épica",Mundo geek,,,high fantasy,Geek world,"alta fantasía, fantasía épica",ハイファンタジー
+lozikezi,"alta fantasia, fantasia épica",Mundo geek,lozi,bruxa + história,high fantasy,Geek world,"alta fantasía, fantasía épica",ハイファンタジー
 kabi,ficção,Mundo geek,,,fiction,Geek world,ficción,フィクション
-kabo,"terror, o gênero",Mundo geek,,,horror (genre),Geek world,terror (el género),ホラー
+omakezi,"terror, o gênero",Mundo geek,oma,temer + história,horror (genre),Geek world,terror (el género),ホラー
 kabu,"cotidiano, o gênero",Mundo geek,,,slice of life,Geek world,vida cotidiana (el género),日常系
 alilusi,"pelúcia, bichinho de pelúcia",Mundo geek,alilu,objeto fofo,"plushie, stuffed animal",Geek world,"peluche, animalito de peluche",ぬいぐるみ
 prixetu,"gatinho, filhote de gato",Mundo geek,prixe,filhote de gato,kitten,Geek world,gatito,子猫
@@ -6584,7 +6584,7 @@ lonusu,"slime, monstrinho de gosma",Mundo geek,lonu,pequeno objeto monstro,slime
 pogiri,fênix,Mundo geek,pogi,vida do fogo,phoenix,Geek world,fénix,不死鳥、フェニックス
 kebaba,"super-herói, super-heroína",Mundo geek,keba,além de herói,superhero,Geek world,"superhéroe, superheroína",スーパーヒーロー
 ehehe,"kkk, haha",Mundo geek,ehe,riso sem parar,"lol, haha",Geek world,jaja,ははは、笑（ネット用語）
-vomu,grupo de aventura,Mundo geek,,,party (group of adventurers),Geek world,grupo de aventura,パーティー（冒険の仲間）
+vadevume,grupo de aventura,Mundo geek,vade,viagem + equipe,party (group of adventurers),Geek world,grupo de aventura,パーティー（冒険の仲間）
 sokugori,trilha sonora,Mundo geek,soku,filme + música,soundtrack,Geek world,banda sonora,サウンドトラック
 kezigime,"RPG, jogo de RPG",Mundo geek,kezi,história + jogo,"role-playing game, RPG",Geek world,"juego de rol, RPG",ロールプレイングゲーム、RPG
 gimevoma,mestre de jogo,Mundo geek,gime,jogo + chefe,"game master, dungeon master",Geek world,"director de juego, máster",ゲームマスター
@@ -8102,7 +8102,7 @@ devu,"lombada, quebra-molas",Vias e fábricas,,,speed bump,Roads and factories,"
 vetuvi,buzinar,Viagem,vetu,ação de buzina,to honk,Travel,tocar la bocina,クラクションを鳴らす
 vidovodi,balsa,Viagem,vido,carro + barco,ferry,Travel,"transbordador, ferri",フェリー
 bisevodu,patinete,Viagem,bise,pé + bicicleta,scooter,Travel,"patín del diablo, monopatín",キックボード
-xuvo pa gebu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
+xuvo pa gimusu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
 bezodi,pista de pouso,Viagem,bezo,lugar de pousar,runway,Travel,pista de aterrizaje,滑走路
 vikodosa,escada rolante,Construção,viko,eletricidade + escada,escalator,Construction,escalera mecánica,エスカレーター
 pofe,esfregão,Casa,,,mop,House,"trapeador, fregona",モップ
@@ -8142,7 +8142,7 @@ pabevasovi,serrar,Trabalho,pabe,madeira + faca + ação,to saw,Work,"serruchar, 
 vadevilevi,"fazer a mala, empacotar",Viagem,vade,viagem + bolsa + ação,"to pack a suitcase, to pack",Travel,"hacer la maleta, empacar",荷造りする
 usi vadevile,"desfazer a mala, desempacotar",Viagem,,,to unpack,Travel,"deshacer la maleta, desempacar",荷ほどきする
 irfesivi,patinar,Esporte,irfesi,ação de patins,to skate,Sport,patinar,スケートをする
-gadevi,esquiar,Esporte,gade,ação de esqui,to ski,Sport,esquiar,スキーをする
+tudogubevi,esquiar,Esporte,tudo,neve + esporte + ação,to ski,Sport,esquiar,スキーをする
 kinivi,digitalizar,Escrita e estudo,kini,ação de dado,to scan,Writing and study,"escanear, digitalizar",スキャンする
 kofosi,carimbo,Escrita e estudo,kofo,objeto de assinatura,rubber stamp,Writing and study,sello de goma,はんこ、スタンプ
 kopiplufri,carimbar,Escrita e estudo,kopi,papel + tocar,to stamp,Writing and study,sellar,はんこを押す
@@ -8207,25 +8207,25 @@ pemavulo,elástico,Objetos,pema,borracha + anel,"rubber band, elastic",Objects,"
 gamuvi,brindar,Celebrações,gamu,ação de brinde,"to toast, to make a toast",Celebrations,brindar,乾杯する
 pilo po sigo,água com gás,Refeições,,,sparkling water,Meals,agua con gas,炭酸水
 guta,beisebol,Esporte,,,baseball,Sport,béisbol,野球
-gute,hóquei,Esporte,,,hockey,Sport,hockey,ホッケー
+peligube,hóquei,Esporte,peli,gelo + esporte,hockey,Sport,hockey,ホッケー
 guti,taco (de bater na bola),Esporte,,,"bat, stick (for games)",Sport,"palo de juego, bate de béisbol",バット（球技の）
-guto,"sinuca, bilhar",Esporte,,,"pool, billiards, snooker",Sport,billar,ビリヤード
+doyageba,"sinuca, bilhar",Esporte,doya,mesa + bola,"pool, billiards, snooker",Sport,billar,ビリヤード
 gusa,boliche,Esporte,,,bowling,Sport,"bolos, boliche",ボウリング
 gusi,tiro ao alvo,Esporte,,,target shooting,Sport,tiro al blanco,射的
-guso,dardos,Esporte,,,darts,Sport,dardos,ダーツ
+xevagime,dardos,Esporte,xeva,flecha + jogo,darts,Sport,dardos,ダーツ
 verovi,"esgrimir, esgrima",Esporte,vero,ação de espada,"to fence, fencing",Sport,"esgrimir, esgrima",フェンシングをする、フェンシング
 buzavi,"fazer acrobacia, acrobacia",Esporte,buza,jogar para o alto + ação,"to do acrobatics, acrobatics",Sport,"hacer acrobacias, acrobacia",曲芸をする、曲芸
 besugube,ginástica olímpica,Esporte,besu,corpo + esporte,gymnastics,Sport,gimnasia artística,体操競技
 nesugube,levantamento de peso,Esporte,nesu,peso + esporte,weightlifting,Sport,levantamiento de pesas,重量挙げ
-veravi,"atirar com arco, tiro com arco",Esporte,vera,ação de arco de atirar,"to shoot a bow, archery",Sport,"tirar con arco, tiro con arco",弓を射る、アーチェリー
+xevavelavi,"atirar com arco, tiro com arco",Esporte,xeva,flecha + corda + ação,"to shoot a bow, archery",Sport,"tirar con arco, tiro con arco",弓を射る、アーチェリー
 duhepabe,"prancha de surfe, prancha",Esporte,duhe,mar + madeira,surfboard,Sport,tabla de surf,サーフボード
 irfesivi pi peli,patinação no gelo,Esporte,,,ice skating,Sport,patinaje sobre hielo,アイススケート
 baxisi,peteca,Esporte,baxi,objeto de pelo,shuttlecock,Sport,"volante de bádminton, peteca",バドミントンの羽根
-gobabi,"artilheiro, goleador",Esporte,goba,pessoa de gol,"top scorer, goal scorer",Sport,goleador,得点王
+gebagaxobi,"artilheiro, goleador",Esporte,geba,bola + prêmio + pessoa,"top scorer, goal scorer",Sport,goleador,得点王
 lohedi,arquibancada,Lugares de esporte,lohe,lugar de plateia,"bleachers, grandstand",Sports venues,"gradas, tribuna",観客席
 vumegube,"corrida de revezamento, revezamento",Esporte,vume,equipe + esporte,"relay race, relay",Sport,carrera de relevos,リレー
 itasase,linha de chegada,Lugares de esporte,ita,fim + linha,finish line,Sports venues,"línea de meta, meta",ゴールライン
-gubodi,"esteira de corrida, esteira",Esporte,gubo,lugar de caminhada,treadmill,Sport,cinta de correr,ランニングマシン
+bovagubedi,"esteira de corrida, esteira",Esporte,bova,correr + esporte + lugar,treadmill,Sport,cinta de correr,ランニングマシン
 bohuvi,"fazer flexão, flexão de braço",Esporte,bohu,ação de braço,"to do push-ups, push-up",Sport,"hacer flexiones, flexión de brazos",腕立て伏せをする、腕立て伏せ
 bifevi,"fazer abdominal, abdominal",Esporte,bife,ação de barriga,"to do sit-ups, sit-up",Sport,"hacer abdominales, abdominal",腹筋をする、腹筋運動
 gebe pa uno,treinador particular,Esporte,,,personal trainer,Sport,entrenador personal,パーソナルトレーナー
@@ -8395,7 +8395,7 @@ sepavi,envenenar,Crime,sepa,ação de veneno,to poison,Crime,envenenar,毒を盛
 pilopuzevi,evaporar,Processo,pilopuze,ação de vapor,to evaporate,Process,evaporarse,蒸発する
 bebivi,farejar,Animais,bebi,ação de nariz,to sniff,Animals,olfatear,くんくんかぐ
 lirovi,"flertar, paquerar",Laços,liro,ação de romance,to flirt,Bonds,"coquetear, flirtear",口説く
-deyo pa voda,naufrágio,Desastres,,,shipwreck,Disasters,naufragio,難破
+deyo pa vodisa,naufrágio,Desastres,,,shipwreck,Disasters,naufragio,難破
 hixivi,suspeitar,Crime,hixi,ação de suspeito,to suspect,Crime,sospechar,疑いをかける
 mizuvi,torturar,Crime,mizu,ação de tormento,to torture,Crime,torturar,拷問する
 isusu,transbordar,Ações dos fluidos,,,to overflow,Actions of fluids,"desbordarse, rebosar",あふれる

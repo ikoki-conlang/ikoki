@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.066a_
 | **O** |  | *vope* れんが職人、建設作業員 |  | *vopo* 整備士 |  |
 | **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い |  | *vupu* 清掃員 |
 
-**もっと長い単語：** *vapivi* 看護する、看護、*vepidiso* 警察署、*vepikiyo* 捜査、*vepikopi* 被害届、*vepivoma* 警察署長、代表者、*vipahi* 工学、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupedosa* 階級（軍の）、*vupenuso* 部隊、*vupevoma* 大尉。
+**もっと長い単語：** *vapivi* 看護する、看護、*vepidiso* 警察署、*vepikiyo* 捜査、*vepikopi* 被害届、*vepivoma* 警察署長、代表者、*vipahi* 工学、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupedosa* 階級（軍の）、*vupegeba* ラグビー、*vupegube* 武道、格闘技、*vupenuso* 部隊、*vupevago* 武器（戦いの）、*vupevoma* 大尉。
 
 ## V-T：車の部品
 
@@ -99,7 +99,7 @@ _バージョン0.066a_
 | **A** | *vama* 産業、工業 |  | *vami* 働く人、労働者 |  | *vamu* フランチャイズ |
 | **E** |  | *veme* 親方、名人 | *vemi* 会社 | *vemo* 手伝い、助手 |  |
 | **I** | *vima* 作品、著作 |  | *vimi* サービス | *vimo* 仕事 | *vimu* 作業、課題 |
-| **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
+| **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス |  |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
 **もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vimotine* 一日の行程、旅程、*vumeda* ギルド、*vumegube* リレー。
@@ -139,12 +139,12 @@ _バージョン0.066a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vara* すき（農具） |  | *vari* 戦い、けんか |  | *varu* じょうろ |
-| **E** | *vera* 弓 | *vere* やり | *veri* 武器（戦いの） | *vero* 剣、刀 | *veru* 短剣 |
-| **I** | *vira* 弓使い | *vire* やり使い | *viri* 戦士 | *viro* 侍、剣士 | *viru* 忍者 |
+| **E** |  | *vere* やり |  | *vero* 剣、刀 |  |
+| **I** | *vira* 弓使い |  | *viri* 戦士 |  | *viru* 忍者 |
 | **O** |  | *vore* 攻撃（戦いの） |  | *voro* 退却 |  |
 | **U** | *vura* 破壊 |  | *vuri* 危険、リスク |  | *vuru* 警報 |
 
-**もっと長い単語：** *varibi* 戦う人、闘士、*variti* 決闘、*varusa* ホース、*varuvi* 水をやる、*veravi* 弓を射る、アーチェリー、*verovi* フェンシングをする、フェンシング、*vuruvi* 警告する。
+**もっと長い単語：** *varibi* 戦う人、闘士、*variti* 決闘、*varusa* ホース、*varuvi* 水をやる、*verebi* やり使い、*verobi* 侍、剣士、*verosu* 短剣、*verovi* フェンシングをする、フェンシング、*vuruvi* 警告する。
 
 ## V-S：用具
 
@@ -184,7 +184,7 @@ _バージョン0.066a_
 | **O** |  | *vohe* 経験 |  | *voho* 男性用下着 |  |
 | **U** | *vuha* ワンピース水着 |  | *vuhi* 水着 |  | *vuhu* 水泳パンツ |
 
-**もっと長い単語：** *vahosa* 樽、*vahosi* コルク栓、*vahoso* ポリタンク、*vahovavo* コルク抜き、*vohevi* 試してみる、体験する。
+**もっと長い単語：** *vahosa* 樽、*vahosi* コルク栓、*vahoso* ポリタンク、*vahovavo* コルク抜き、*vehibi* ゴールキーパー、*vohevi* 試してみる、体験する。
 
 ## V-N：裁縫と布
 
@@ -207,12 +207,12 @@ _バージョン0.066a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vada* ピストン | *vade* 旅、旅行 | *vadi* 乗り物 |  | *vadu* カヌー |
-| **E** | *veda* 飛行機 | *vede* 地下鉄 | *vedi* 切符 |  | *vedu* 路面電車 |
+| **E** | *veda* 飛行機 | *vede* 地下鉄 |  |  |  |
 | **I** | *vida* トラック |  | *vidi* 船舶 | *vido* 車 |  |
-| **O** | *voda* 船 | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
-| **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート | *vudo* 駅 | *vudu* 停留所 |
+| **O** |  | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
+| **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート |  | *vudu* 停留所 |
 
-**もっと長い単語：** *vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidopule* ガソリン、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodavi* 航海する、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisi* 帆。
+**もっと長い単語：** *vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidopule* ガソリン、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
 
 ## V-L：糸・宝石・かばん
 
@@ -226,7 +226,7 @@ _バージョン0.066a_
 | **O** |  | *vole* リュックサック |  | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン |  | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velagori* ハープ、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
 
 ## V-X：衣装と織物
 

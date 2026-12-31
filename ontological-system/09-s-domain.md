@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
 | **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakubu* extra (in a film), *sekikuho* sign, symbol, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
+**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
 
 ## S-B: Physics
 
@@ -119,8 +119,8 @@ Form and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sava* sculpture |  | *savi* visual art |  | *savu* collage |
-| **E** | *seva* anime | *seve* cartoon | *sevi* comic, comic book | *sevo* manga | *sevu* painting |
-| **I** | *siva* cosplay | *sive* fan art, fanart | *sivi* fan work | *sivo* fan fiction, fanfic | *sivu* meme |
+| **E** |  | *seve* cartoon |  | *sevo* manga | *sevu* painting |
+| **I** | *siva* cosplay |  | *sivi* fan work |  | *sivu* meme |
 | **O** |  | *sove* to paint (a picture) |  | *sovo* to engrave |  |
 | **U** |  |  |  |  | *suvu* comic strip |
 
@@ -178,7 +178,7 @@ Form and place.
 | **I** | *sida* gravel (crushed stone) |  | *sidi* asphalt |  | *sidu* lime (mineral) |
 | **O** |  |  | *sodi* tip, end |  |  |
 
-**Longer words:** *sodivavo* fork.
+**Longer words:** *sodigeba* corner kick, *sodivavo* fork.
 
 ## S-L: Composition
 

@@ -226,7 +226,7 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *ire* | adormecer, dormir | *eri*, despertar |
 | *uve* | descansar | *evu*, trabalhar |
 | *evu* | trabalhar | *uve*, descansar |
-| *gimo* | jogar |  |
+| *gimevi* | jogar |  |
 | *behi* | cantar |  |
 | *bova* | correr |  |
 | *aise* | limpar, lavar | *esia*, sujar |

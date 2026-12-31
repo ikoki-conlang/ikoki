@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · [Español](../../es/ontological-system/15-x-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ _バージョン0.066a_
 | **O** | *xova* 滑車 | *xove* 伝動ベルト | *xovi* 動力伝達装置 | *xovo* 軸受け | *xovu* 歯車 |
 | **U** | *xuva* ばね |  | *xuvi* サスペンション（車の） | *xuvo* タイヤ | *xuvu* 緩衝装置 |
 
-**もっと長い単語：** *xevaprile* アスパラガス、*xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xivosase* ねじ山、*xivovibe* スカート、*xuvovi* スリップする。
+**もっと長い単語：** *xevagime* ダーツ、*xevaprile* アスパラガス、*xevavela* 弓、*xevavelavi* 弓を射る、アーチェリー、*xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xivosase* ねじ山、*xivovibe* スカート、*xuvovi* スリップする。
 
 ## X-S：空間の軸
 
@@ -92,10 +92,7 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xada* ファイル |  | *xadi* マス（盤の） |  | *xadu* ランク |
-| **E** | *xeda* ポーンの二マス前進 |  | *xedi* アンパッサン |  | *xedu* ポーンの一マス前進 |
-
-**もっと長い単語：** *xedavi* 二マス進む、*xedivi* アンパッサンで取る。
+| **A** | *xada* ファイル、縦の列（チェス） |  | *xadi* マス（盤の） |  | *xadu* ランク、横の列（チェス） |
 
 ## X-Y：場所
 

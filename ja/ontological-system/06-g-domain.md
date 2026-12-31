@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -50,13 +50,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gapa* 記録（最高の） | *gape* メダル | *gapi* 得点 | *gapo* 引き分け | *gapu* 敗退 |
-| **E** | *gepa* フォワード |  | *gepi* ミッドフィルダー | *gepo* ディフェンダー | *gepu* ゴールキーパー |
-| **I** | *gipa* ボクシング | *gipe* 陸上競技 | *gipi* 水泳 | *gipo* 自転車競技 | *gipu* ゴルフ |
-| **O** | *gopa* ラグビー | *gope* ハンドボール | *gopi* バレーボール |  |  |
-| **U** | *gupa* 退場（レッドカード） | *gupe* ペナルティーキック | *gupi* 審判 | *gupo* コーナーキック | *gupu* スローイン |
+| **A** | *gapa* 記録（最高の） |  | *gapi* 得点、スコア |  | *gapu* 敗退 |
+| **E** |  |  |  | *gepo* ディフェンダー |  |
+| **I** | *gipa* ボクシング |  | *gipi* 水泳 |  | *gipu* ゴルフ |
+| **O** |  | *gope* ハンドボール |  |  |  |
+| **U** | *gupa* 退場（レッドカード） |  | *gupi* 審判 |  | *gupu* スローイン |
 
-**もっと長い単語：** *gapivi* 得点する、*gapova* 引き分ける、*gipadi* ボクシングのリング、*gipobi* 自転車に乗る人、*gupisi* ホイッスル、*gupive* 笛を吹く（審判が）。
+**もっと長い単語：** *gapivi* 得点する、*gipadi* ボクシングのリング、*gupisi* ホイッスル、*gupive* 笛を吹く（審判が）。
 
 ## G-T：音楽の形式
 
@@ -68,7 +68,7 @@ _バージョン0.066a_
 | **E** |  | *gete* 対位法 |  | *geto* ホモフォニー |  |
 | **I** | *gita* 近代音楽 |  | *giti* 時代様式 |  | *gitu* バロック |
 | **O** |  | *gote* バラード |  | *goto* 夜想曲 |  |
-| **U** | *guta* 野球 | *gute* ホッケー | *guti* バット（球技の） | *guto* ビリヤード | *gutu* 太鼓、ドラム |
+| **U** | *guta* 野球 |  | *guti* バット（球技の） |  | *gutu* 太鼓、ドラム |
 
 **もっと長い単語：** *gatisa* ソナタ、*gatisu* 小品（音楽）。
 
@@ -92,13 +92,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaba* 選手権 | *gabe* トーナメント | *gabi* 筋力トレーニング | *gabo* 練習、トレーニング | *gabu* 準備運動 |
-| **E** | *geba* ボール | *gebe* 監督、コーチ | *gebi* 運動選手 | *gebo* ファン（スポーツの） | *gebu* 控え選手 |
-| **I** | *giba* バスケットボール | *gibe* サッカー | *gibi* 反則、ファウル | *gibo* テニス | *gibu* 卓球 |
-| **O** | *goba* ゴール（得点） | *gobe* キック | *gobi* プレー | *gobo* パス | *gobu* 鐘、ベル、呼び鈴 |
-| **U** | *guba* 競走、レース | *gube* スポーツ | *gubi* 運動 | *gubo* 散歩、歩くこと | *gubu* ストレッチ |
+| **A** | *gaba* 選手権 |  | *gabi* 筋力トレーニング |  | *gabu* 準備運動 |
+| **E** | *geba* ボール | *gebe* 監督、コーチ |  | *gebo* ファン（スポーツの） |  |
+| **I** | *giba* バスケットボール |  | *gibi* 反則、ファウル |  | *gibu* 卓球 |
+| **O** |  | *gobe* キック |  | *gobo* パス | *gobu* 鐘、ベル、呼び鈴 |
+| **U** | *guba* 競走、レース | *gube* スポーツ | *gubi* 運動 |  | *gubu* ストレッチ |
 
-**もっと長い単語：** *gabovi* 練習する、*gabuvi* 準備運動をする、*gebiba* 先発選手、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gobabi* 得点王、*gobadi* ゴールポスト、*gubava* マラソン、*gubedi* 更衣室、*gubetate* ストップウォッチ、*gubevebu* スニーカー、*gubevibe* スウェット、トレーナー、*gubivi* 運動する、*gubodi* ランニングマシン、*gubuvi* 体を伸ばす。
+**もっと長い単語：** *gabuvi* 準備運動をする、*gebadesi* ゴールポスト、*gebagaxo* ゴール（得点）、*gebagaxobi* 得点王、*gebevi* 練習する、トレーニングする、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gibisa* ペナルティーキック、*gubava* マラソン、*gubebi* 運動選手、*gubedi* 更衣室、*gubediso* ジム、*gubetate* ストップウォッチ、*gubevebu* スニーカー、*gubevibe* スウェット、トレーナー、*gubevimo* 練習、トレーニング、*gubivi* 運動する、*gubuvi* 体を伸ばす。
 
 ## G-M：パーティー・遊び・おでかけ
 
@@ -106,13 +106,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gama* フェスティバル | *game* カーニバル | *gami* 観光 | *gamo* 誕生日 | *gamu* 乾杯 |
-| **E** | *gema* 舞踏会 |  | *gemi* パーティー、祭り | *gemo* 踊る | *gemu* 踊り手、ダンサー |
-| **I** | *gima* 試合 | *gime* ゲーム |  | *gimo* 遊ぶ（ゲームをする） | *gimu* プレーヤー、選手 |
-| **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 | *gomi* お出かけ | *gomo* 出かける（遊びに） | *gomu* 観光客 |
+| **A** | *gama* フェスティバル |  | *gami* 観光 |  | *gamu* 乾杯 |
+| **E** |  |  | *gemi* パーティー、祭り | *gemo* 踊る |  |
+| **I** | *gima* 試合 | *gime* ゲーム |  |  | *gimu* プレーヤー、選手 |
+| **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 |  | *gomo* 出かける（遊びに） |  |
 | **U** | *guma* たこ（遊び） |  | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
 
-**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gomadi* ナイトクラブ、*gomageru* サンバ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
+**もっと長い単語：** *gamibi* 観光客、*gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimedoya* 盤（ゲームの）、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimeti* プレー、*gimetine* 回戦、ラウンド、*gimevi* 遊ぶ（ゲームをする）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gimusa* 先発選手、*gimusu* 控え選手、*gomabi* 踊り手、ダンサー、*gomadi* ナイトクラブ、*gomagemi* 舞踏会、*gomageru* サンバ、*gomoti* お出かけ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
 
 ## G-G：楽器
 
@@ -152,7 +152,7 @@ _バージョン0.066a_
 | **E** |  |  |  | *gero* サビ、リフレイン | *geru* 歌 |
 | **I** |  |  | *giri* スタミナ、息 |  | *giru* 節（歌の） |
 | **O** |  | *gore* 電子キーボード | *gori* 音楽 | *goro* タンバリン |  |
-| **U** | *gura* テレビゲーム | *gure* 盤（ゲームの） | *guri* トランプ | *guro* パズル | *guru* さいころ |
+| **U** | *gura* テレビゲーム |  | *guri* トランプ |  | *guru* さいころ |
 
 **もっと長い単語：** *gerubi* 吟遊詩人、*gerunuso* アルバム（音楽）、*geruvu* 鼻歌を歌う、*gimosi* トランプの札、*goribelu* 作曲家、*goridiso* 調（音楽）、*goridisovi* 転調する、*gorigemi* コンサート、*gorihi* 楽譜、*gorinuso* バンド、*gorisa* 楽章、*goritine* 小節、*gorivi* 演奏する、*gurivi* カードを切る、シャッフルする。
 
@@ -166,7 +166,7 @@ _バージョン0.066a_
 | **E** |  | *gese* 上品さ |  | *geso* スタイル |  |
 | **I** | *gisa* 新しさ |  | *gisi* ファッション、流行 |  | *gisu* すたれること |
 | **O** |  | *gose* 伝統的な |  | *goso* クラシックな、古典的な |  |
-| **U** | *gusa* ボウリング |  | *gusi* 射的 | *guso* ダーツ |  |
+| **U** | *gusa* ボウリング |  | *gusi* 射的 |  |  |
 
 **もっと長い単語：** *gesesa* 豪華さ、*gesesu* だらしなさ。
 
@@ -214,13 +214,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gada* 登山 | *gade* スキー | *gadi* アドベンチャースポーツ | *gado* スケートボード | *gadu* サーフィン |
-| **E** | *geda* 空手 | *gede* カポエイラ | *gedi* 武道、格闘技 | *gedo* 柔道 | *gedu* 柔術 |
-| **I** | *gida* ヘディング | *gide* シュート、投げ | *gidi* ドリブル | *gido* フィギュア | *gidu* スライディングタックル |
-| **O** | *goda* 決勝 | *gode* 準決勝 | *godi* 回戦、ラウンド | *godo* 準々決勝 | *godu* 決勝トーナメント |
+| **A** | *gada* 登山 |  | *gadi* アドベンチャースポーツ |  | *gadu* サーフィン |
+| **E** |  | *gede* カポエイラ |  | *gedo* 柔道 |  |
+| **I** | *gida* ヘディング |  | *gidi* ドリブル | *gido* フィギュア | *gidu* スライディングタックル |
+| **O** |  | *gode* 準決勝 |  | *godo* 準々決勝 |  |
 | **U** | *guda* メリーゴーラウンド |  | *gudi* ぶらんこ |  | *gudu* ヨーヨー |
 
-**もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidivi* ドリブルする。
+**もっと長い単語：** *gadavi* 登る（よじ登る）、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidivi* ドリブルする。
 
 ## G-L：チェスの対局
 
@@ -228,13 +228,13 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gala* コンビネーション（チェス） | *gale* フォーク（チェス） | *gali* 戦術 | *galo* 串刺し（チェス） | *galu* ピン（チェス） |
-| **E** | *gela* 駒を取ること | *gele* 得な交換（チェス） | *geli* 駒の交換 | *gelo* ギャンビット | *gelu* 捨て駒 |
-| **I** | *gila* 勝ちの局面 | *gile* 優勢の局面 | *gili* 互角の局面 | *gilo* 劣勢の局面 | *gilu* 負けの局面 |
-| **O** | *gola* 妙手（チェス） | *gole* 好手（チェス） | *goli* 手（チェスの） | *golo* 疑問手（チェス） | *golu* 大悪手（チェス） |
-| **U** | *gula* パスポーン | *gule* ポーンの昇格 | *guli* ポーンの形 | *gulo* 重なったポーン | *gulu* 孤立ポーン |
+| **A** | *gala* コンビネーション（チェス） |  | *gali* 戦術 |  | *galu* ピン（チェス） |
+| **E** |  | *gele* 得な交換（チェス） |  | *gelo* ギャンビット |  |
+| **I** | *gila* 勝ちの局面 |  | *gili* 互角の局面 |  | *gilu* 負けの局面 |
+| **O** |  | *gole* 好手（チェス） |  | *golo* 疑問手（チェス） |  |
+| **U** | *gula* パスポーン |  | *guli* ポーンの形 |  | *gulu* 孤立ポーン |
 
-**もっと長い単語：** *galevi* フォークをかける（チェス）、*galuvi* ピンする（チェス）、*gelavi* 駒を取る、*gelivi* 駒を交換する、*geluvi* 犠牲にする、*gulevi* ポーンを昇格させる。
+**もっと長い単語：** *galusu* 串刺し（チェス）、*galuvi* ピンする（チェス）、*gelesa* 駒を取ること、*gelesavi* 駒を取る、*gelosa* 捨て駒、*gelosavi* 犠牲にする、捨て駒をする、*gilasu* 優勢の局面、*gilusu* 劣勢の局面、*golesa* 妙手（チェス）、*golosa* 大悪手（チェス）、*gulasa* ポーンの昇格、*gulasavi* ポーンを昇格させる。
 
 ## G-X：速さと音量
 
@@ -247,7 +247,7 @@ _バージョン0.066a_
 | **I** | *gixa* フォルティッシモ |  | *gixi* 強弱（音楽） |  | *gixu* ピアニッシモ |
 | **U** | *guxa* スタッカート |  | *guxi* アーティキュレーション |  | *guxu* レガート |
 
-**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
+**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxogime* トーナメント、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
 
 ## G-Y：和声
 

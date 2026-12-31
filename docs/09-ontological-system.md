@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md) · [日本語](../ja/docs/09-ontological-system.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 ## Overview
 
@@ -28,7 +28,7 @@ This is a filing system, not a theory of the world. Its test is practical: can s
 | 12 | [**N**](../ontological-system/12-n-domain.md) | quantity | all, some, none | *name* money, *nema* price |
 | 13 | [**D**](../ontological-system/13-d-domain.md) | place | this, that | *diso* house, *dabe* country |
 | 14 | [**L**](../ontological-system/14-l-domain.md) | links and company | and, but, if | *lizi* the sacred, *lumo* help |
-| 15 | [**X**](../ontological-system/15-x-domain.md) | side | right and left | *xiva* traffic, *xeda* two-square pawn advance |
+| 15 | [**X**](../ontological-system/15-x-domain.md) | side | right and left | *xiva* traffic, *unibovi* two-square pawn advance |
 | 16 | [**Y**](../ontological-system/16-y-domain.md) | depth | ahead and behind | *yolu* beach, *yaru* DNA |
 | 17 | [**Z**](../ontological-system/17-z-domain.md) | height | above and below | *zare* light, *zido* planet |
 

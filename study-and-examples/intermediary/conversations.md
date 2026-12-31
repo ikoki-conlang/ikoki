@@ -52,7 +52,7 @@
 
 | Ikoki | English |
 |---|---|
-| Mi vedi, pu dobi ape duhe. | I want a ticket, to a city near the sea. |
+| Mi vadekopi, pu dobi ape duhe. | I want a ticket, to a city near the sea. |
 | Pu eke ote? | For which day? |
 | Ote duni, tune uno. | January twentieth. |
 | Mabovido, lu veda? | Bus, or plane? |
@@ -248,7 +248,7 @@
 |---|---|
 | Vatesu hu gevovi. | The windshield wiper does not work. |
 | La vidosoka gi oxido. | And the rearview mirror is broken. |
-| Uku kre xuvo pa gebu? | Do you have a spare tire? |
+| Uku kre xuvo pa gimusu? | Do you have a spare tire? |
 | Ha, pi vatu, po izesu. | Yes, in the trunk, with the car jack. |
 | Vido te gi odino atizu. | The car will be ready tomorrow. |
 
@@ -293,7 +293,7 @@
 | Ba mi gudi! | I want the swing! |
 | Bam gudu to uvi. | My yo-yo broke. |
 | Mu boye. Kre promugeba. | Do not cry. I have a lollipop. |
-| Abo gimo pidegeba. | We play marbles. |
+| Abo gimevi pidegeba. | We play marbles. |
 
 ## Jobs
 
@@ -331,7 +331,7 @@
 
 | Ikoki | English |
 |---|---|
-| Mi kro gubodi. | I want to use the treadmill. |
+| Mi kro bovagubedi. | I want to use the treadmill. |
 | Agi pe igo. | Start slowly. |
 | Oko bohuvi be avu na ote? | How many push-ups do you do every day? |
 | Duni. La ba glu bifevi. | Twenty. And I hate sit-ups. |
@@ -398,10 +398,10 @@
 | Ikoki | English |
 |---|---|
 | Lohedi gi alisu. | The bleachers are full. |
-| Ka gi gobabi? | Who is the top scorer? |
+| Ka gi gebagaxobi? | Who is the top scorer? |
 | Gimu noki duno. | Player number ten. |
-| Uku be gle gute? | Do you like hockey? |
-| Ba fe gle guto la guso. | I like pool and darts more. |
+| Uku be gle peligube? | Do you like hockey? |
+| Ba fe gle doyageba la xevagime. | I like pool and darts more. |
 | Bi to eda epo itasase! | She crossed the finish line! |
 
 ## Sad news

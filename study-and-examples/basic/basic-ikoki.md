@@ -226,7 +226,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *ire* | to fall asleep, to sleep | *eri*, to wake up |
 | *uve* | to rest | *evu*, to work |
 | *evu* | to work | *uve*, to rest |
-| *gimo* | to play (a game) |  |
+| *gimevi* | to play (a game) |  |
 | *behi* | to sing |  |
 | *bova* | to run |  |
 | *aise* | to clean, to wash | *esia*, to soil, to make dirty |

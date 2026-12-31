@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -94,7 +94,7 @@ Conocimiento y persona.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaba* ciencia ficción | *kabe* alta fantasía, fantasía épica | *kabi* ficción | *kabo* terror (el género) | *kabu* vida cotidiana (el género) |
+| **A** | *kaba* ciencia ficción |  | *kabi* ficción |  | *kabu* vida cotidiana (el género) |
 | **E** | *keba* héroe, heroína | *kebe* protagonista | *kebi* personaje | *kebo* personaje secundario | *kebu* villano, villana |
 | **I** |  |  | *kibi* equipo de informática |  |  |
 | **O** | *koba* temporada (de serie) | *kobe* episodio | *kobi* escena | *kobo* fragmento de una obra | *kobu* subtítulo |
@@ -115,7 +115,7 @@ Conocimiento y sentimiento.
 | **O** | *koma* creatividad | *kome* fantasía | *komi* imaginación | *komo* soñar | *komu* sueño (al dormir) |
 | **U** | *kuma* traducción | *kume* ilusión | *kumi* inconsciente |  |  |
 
-**Palabras más largas:** *kamuvi* significar, *kemuvi* observar, *kimedave* planificación, *kimedeba* ideología, *kimeseki* diagrama, *kimesu* consejo práctico, pista, *kimuvi* reflexionar, *komivi* imaginar, *kumabi* traductor, traductora, intérprete, *kumavi* traducir.
+**Palabras más largas:** *kamuvi* significar, *kemuvi* observar, *kimedave* planificación, *kimedeba* ideología, *kimeseki* diagrama, *kimesu* consejo práctico, pista, *kimuvi* reflexionar, *komivi* imaginar, *komukezi* fanfic, historia de fan, *komuseki* fanart, arte de fan, *kumabi* traductor, traductora, intérprete, *kumavi* traducir.
 
 ## K-G: Publicaciones
 

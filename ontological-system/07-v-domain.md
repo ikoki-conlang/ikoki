@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Making and matter.
 | **O** |  | *vope* bricklayer |  | *vopo* mechanic |  |
 | **U** | *vupa* farmer | *vupe* soldier | *vupi* shepherd |  | *vupu* cleaner, janitor |
 
-**Longer words:** *vapivi* to nurse, nursing, *vepidiso* police station, *vepikiyo* inquiry (police), *vepikopi* police report, *vepivoma* police chief, delegate, *vipahi* engineering, *vopeba* foreman, *vopohi* mechanics, *vupeba* veteran, *vupedosa* military rank, *vupenuso* troop, *vupevoma* captain.
+**Longer words:** *vapivi* to nurse, nursing, *vepidiso* police station, *vepikiyo* inquiry (police), *vepikopi* police report, *vepivoma* police chief, delegate, *vipahi* engineering, *vopeba* foreman, *vopohi* mechanics, *vupeba* veteran, *vupedosa* military rank, *vupegeba* rugby, *vupegube* martial art, *vupenuso* troop, *vupevago* combat weapon, *vupevoma* captain.
 
 ## V-T: Car parts
 
@@ -99,7 +99,7 @@ Making and feeling.
 | **A** | *vama* industry |  | *vami* worker, pawn |  | *vamu* franchise |
 | **E** |  | *veme* master | *vemi* company | *vemo* helper |  |
 | **I** | *vima* work (of a creator) |  | *vimi* service | *vimo* work, job | *vimu* task |
-| **O** | *voma* boss | *vome* management |  | *vomo* crew, class | *vomu* party (group of adventurers) |
+| **O** | *voma* boss | *vome* management |  | *vomo* crew, class |  |
 | **U** | *vuma* mastery | *vume* team | *vumi* profession, trade |  | *vumu* learning |
 
 **Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vumeda* guild, *vumegube* relay race, relay.
@@ -139,12 +139,12 @@ Making and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vara* plow |  | *vari* fight, struggle, wrestling |  | *varu* watering can |
-| **E** | *vera* bow (weapon) | *vere* spear | *veri* combat weapon | *vero* sword | *veru* dagger |
-| **I** | *vira* archer | *vire* spear fighter | *viri* warrior | *viro* samurai, sword fighter | *viru* ninja, assassin |
+| **E** |  | *vere* spear |  | *vero* sword |  |
+| **I** | *vira* archer |  | *viri* warrior |  | *viru* ninja, assassin |
 | **O** |  | *vore* attack |  | *voro* retreat |  |
 | **U** | *vura* destruction |  | *vuri* risk |  | *vuru* alarm |
 
-**Longer words:** *varibi* fighter, *variti* duel, *varusa* water hose, *varuvi* to water, *veravi* to shoot a bow, archery, *verovi* to fence, fencing, *vuruvi* to alert.
+**Longer words:** *varibi* fighter, *variti* duel, *varusa* water hose, *varuvi* to water, *verebi* spear fighter, *verobi* samurai, sword fighter, *verosu* dagger, *verovi* to fence, fencing, *vuruvi* to alert.
 
 ## V-S: Utensils
 
@@ -184,7 +184,7 @@ Making and speech.
 | **O** |  | *vohe* experience |  | *voho* men's underpants, briefs, underpants |  |
 | **U** | *vuha* one-piece swimsuit |  | *vuhi* swimwear |  | *vuhu* swim trunks |
 
-**Longer words:** *vahosa* barrel, *vahosi* cork, *vahoso* jerry can, water jug, *vahovavo* corkscrew, *vohevi* to try out.
+**Longer words:** *vahosa* barrel, *vahosi* cork, *vahoso* jerry can, water jug, *vahovavo* corkscrew, *vehibi* goalkeeper, *vohevi* to try out.
 
 ## V-N: Sewing and fabric
 
@@ -207,12 +207,12 @@ Making and place.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vada* piston | *vade* trip, journey | *vadi* vehicle |  | *vadu* canoe |
-| **E** | *veda* airplane | *vede* subway | *vedi* travel ticket |  | *vedu* streetcar, tram |
+| **E** | *veda* airplane | *vede* subway |  |  |  |
 | **I** | *vida* truck |  | *vidi* watercraft, vessel | *vido* car |  |
-| **O** | *voda* ship | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
-| **U** | *vuda* airport | *vude* port, harbor | *vudi* route | *vudo* station | *vudu* stop (bus stop) |
+| **O** |  | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
+| **U** | *vuda* airport | *vude* port, harbor | *vudi* route |  | *vudu* stop (bus stop) |
 
-**Longer words:** *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vaduvi* to row, *vidodi* garage, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodavi* to sail, *vodipabe* mast, *vodiprosi* rum, *vodisi* sail.
+**Longer words:** *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vidodi* garage, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
 
 ## V-L: Threads, jewels and bags
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velagori* harp, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 

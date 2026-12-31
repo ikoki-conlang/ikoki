@@ -297,7 +297,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Gime gi uvema. | O jogo é muito difícil. |
 | Abo ifu gime. | Nós ganhamos o jogo. |
 | Bo to ufi gime. | Eles perderam o jogo. |
-| Ba gimo gimehi po bam boli. | Eu jogo xadrez com meu filho. |
+| Ba gimevi gimehi po bam boli. | Eu jogo xadrez com meu filho. |
 | Moba gi pi uvita. | O rei está em perigo. |
 | Dave gi uveta. | A estrada é muito perigosa. |
 | Tilo gi agesu. | O vento está muito forte. |
@@ -448,7 +448,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Kre ahizu vi bi te adi. | Eu tenho certeza de que ela vai chegar. |
 | Abo to tavo oxiko pe lumo. | Nós resolvemos o problema sem ajuda. |
 | Bi kahevi gori, la bi gorivi goge afemu. | Ela estuda música e toca piano muito bem. |
-| Bam boli mi gimo gimehi po ba. | Meu filho quer jogar xadrez comigo. |
+| Bam boli mi gimevi gimehi po ba. | Meu filho quer jogar xadrez comigo. |
 | Fa aniru boto pa dako gi bam bulo. | O menino mais alto da escola é meu irmão. |
 | Da diso gi fe utifa efe devi. | Esta casa é mais velha do que a rua. |
 | To ika ki ba to aisu veyu. | Eu esqueci onde coloquei a chave. |

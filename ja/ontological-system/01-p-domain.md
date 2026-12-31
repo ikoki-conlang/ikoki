@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ _バージョン0.066a_
 | **E** |  |  |  | *peso* 銅 |  |
 | **O** |  |  |  |  | *posu* 金 |
 
-**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasogori* 金管楽器、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）、*posupuze* トランペット。
+**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasogaxo* メダル、*pasogori* 金管楽器、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）、*posupuze* トランペット。
 
 ## P-F：掃除と洗濯
 
@@ -213,7 +213,7 @@ _バージョン0.066a_
 | **O** |  |  |  | *polo* しずく |  |
 | **U** | *pula* 噴流 | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*pelipodu* 氷山、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
 
 ## P-X：勝負での位置
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -165,7 +165,7 @@ Vida e comparação.
 | **O** |  | *profe* manteiga | *profi* queijo | *profo* nata |  |
 | **U** | *prufa* torta |  | *prufi* receita, receita de cozinha | *prufo* ovo | *prufu* calda |
 
-**Palavras maiores:** *prafepresi* salgadinho, salgado de festa, *praferi* bacalhau, *prefasu* sushi, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifoproxa* ensopado, *prifosa* bife, *prifosu* almôndega, *proferi* abacate, *profisi* lasanha, *profisu* requeijão, *profosi* maionese, *prufogemi* Páscoa, *prufori* codorna, *prufosa* clara de ovo, *prufosi* omelete, *prufosu* gema de ovo, gema, *prufovi* chocar ovos, botar ovo, *prufuri* bordo (a árvore).
+**Palavras maiores:** *prafepresi* salgadinho, salgado de festa, *praferi* bacalhau, *prefasu* sushi, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifoproxa* ensopado, *prifosa* bife, *prifosu* almôndega, *proferi* abacate, *profisi* lasanha, *profisu* requeijão, *profosi* maionese, *prufogemi* Páscoa, *prufori* codorna, *prufosa* clara de ovo, *prufosi* omelete, *prufosu* gomagemi de ovo, gomagemi, *prufovi* chocar ovos, botar ovo, *prufuri* bordo (a árvore).
 
 ## R-H: Mal-estar
 

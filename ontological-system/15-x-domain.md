@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Side and making.
 | **O** | *xova* pulley | *xove* belt (of a machine) | *xovi* drivetrain | *xovo* bearing | *xovu* gear (cogwheel) |
 | **U** | *xuva* spring (coil) |  | *xuvi* car suspension | *xuvo* tire | *xuvu* shock absorber |
 
-**Longer words:** *xevaprile* asparagus, *xevihi* compass, *xiviri* donkey, *xivivi* to transport, *xivosase* thread (of a screw), *xivovibe* skirt, *xuvovi* to skid.
+**Longer words:** *xevagime* darts, *xevaprile* asparagus, *xevavela* bow (weapon), *xevavelavi* to shoot a bow, archery, *xevihi* compass, *xiviri* donkey, *xivivi* to transport, *xivosase* thread (of a screw), *xivovibe* skirt, *xuvovi* to skid.
 
 ## X-S: Axes of space
 
@@ -92,10 +92,7 @@ Side and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xada* file |  | *xadi* square |  | *xadu* rank |
-| **E** | *xeda* two-square pawn advance |  | *xedi* en passant |  | *xedu* one-square pawn advance |
-
-**Longer words:** *xedavi* to advance two squares, *xedivi* to capture en passant.
+| **A** | *xada* file (chess) |  | *xadi* square (on the board) |  | *xadu* rank (chess) |
 
 ## X-Y: Place
 

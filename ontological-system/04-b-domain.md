@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Person and person.
 | **O** |  | *bobe* intellect |  |  |  |
 | **U** | *buba* daughter |  |  |  |  |
 
-**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibekeyi* psychology, *bibenesu* stress, *bibetoli* trauma, *bibezare* reason, being right.
+**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibegime* puzzle, *bibekeyi* psychology, *bibenesu* stress, *bibetoli* trauma, *bibezare* reason, being right.
 
 
 ## B-M: Values
@@ -128,7 +128,7 @@ Person and making.
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly |  |
 | **U** | *buva* to kick |  | *buvi* to step on, step | *buvo* liver | *buvu* to smell |
 
-**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bevipreku* tenuto, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovagori* allegro, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
+**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bevipreku* tenuto, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovagori* allegro, *bovagube* track and field, *bovagubedi* treadmill, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *bovigube* walk, hike, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
 
 ## B-R: Health and life
 
@@ -142,7 +142,7 @@ Person and life.
 | **O** |  | *bore* infection |  |  | *boru* fever |
 | **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom |  | *buru* surgery |
 
-**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *berikopi* medical certificate, *berivimo* medical care, *birabi* midwife, *birodumo* intensive care, ICU, *birokeyi* biology, *birokopi* birth certificate, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
+**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *berikopi* medical certificate, *berivimo* medical care, *birabi* midwife, *birodumo* intensive care, ICU, *birogemi* birthday, *birokeyi* biology, *birokopi* birth certificate, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
 
 ## B-S: Outside of the body
 
@@ -156,7 +156,7 @@ Person and form.
 | **O** | *bosa* head |  | *bosi* eye |  |  |
 | **U** |  |  |  | *buso* hand |  |
 
-**Longer words:** *basadi* groin, *basegori* harmonica, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosavibe* hood, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosibi* observer, spectator, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busonesu* handful, *busonesuvi* to crumple, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
+**Longer words:** *basadi* groin, *basegori* harmonica, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegeba* soccer, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosavibe* hood, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosibi* observer, spectator, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busobeva* throw, shot, *busogime* move (in chess), *busogube* karate, *busonesu* handful, *busonesuvi* to crumple, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
 
 ## B-F: Face and back
 
@@ -183,7 +183,7 @@ Person and speech.
 | **O** |  | *bohe* to pinch |  | *boho* to tickle | *bohu* arm |
 | **U** | *buha* to gulp down |  | *buhi* to drink |  | *buhu* to sip, sip |
 
-**Longer words:** *behadovu* contagion, *behakohi* diagnosis, *behakohivi* to diagnose, *behapilo* discharge, *behibi* singer, *bihari* piranha, *bihepabe* cotton swab, *bihihi* hiccup, *bohuplefri* to hug, *bohusu* wrist, *bohuvi* to do push-ups, push-up, *bohuvibe* blouse, *bohuyudo* armpit, *buhisu* drinking straw.
+**Longer words:** *behadovu* contagion, *behakohi* diagnosis, *behakohivi* to diagnose, *behapilo* discharge, *behibi* singer, *bihari* piranha, *bihepabe* cotton swab, *bihihi* hiccup, *bohugeba* volleyball, *bohuplefri* to hug, *bohusu* wrist, *bohuvi* to do push-ups, push-up, *bohuvibe* blouse, *bohuyudo* armpit, *buhisu* drinking straw.
 
 
 ## B-N: Uncles, cousins, in-laws and godparents

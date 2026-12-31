@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ Quantidade e conhecimento.
 | **O** | *noka* milhar | *noke* centena | *noki* número | *noko* dezena | *noku* algarismo |
 | **U** |  |  |  |  | *nuku* pitada |
 
-**Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokikeyi* matemática, *nokikopi* ficha.
+**Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteio, *nokikeyi* matemática, *nokikopi* ficha.
 
 ## N-B: Economia
 
@@ -98,7 +98,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta, o que se paga | *nomi* moeda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* dever dinheiro | *numi* dívida | *numo* pagar | *numu* devedor |
 
-**Palavras maiores:** *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *nameprebi* lavagem de dinheiro, *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemakopi* etiqueta de preço, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
+**Palavras maiores:** *namedosu* margem de garantia, *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *nameprebi* lavagem de dinheiro, *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemakopi* etiqueta de preço, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
 
 ## N-G: Sinal e rede
 
@@ -147,7 +147,7 @@ Quantidade e forma.
 | **O** | *nosa* tonelada | *nose* quilo |  | *noso* grama, medida de peso | *nosu* miligrama |
 | **U** | *nusa* multidão | *nuse* conjunto |  | *nuso* grupo | *nusu* indivíduo |
 
-**Palavras maiores:** *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusodiso* clube, *nusogori* sinfonia, *nusohuko* polifonia, *nusokime* socialismo, *nusovoma* líder.
+**Palavras maiores:** *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodiso* clube, *nusogori* sinfonia, *nusohuko* polifonia, *nusokime* socialismo, *nusovoma* líder.
 
 ## N-F: Matemática
 
@@ -180,13 +180,12 @@ Quantidade e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nana* alavancagem | *nane* margem de garantia | *nani* tamanho da posição |  | *nanu* posição zerada |
-| **E** | *nena* lote | *nene* minilote | *neni* unidade de negociação | *neno* ponto de preço | *nenu* pip |
+| **A** | *nana* alavancagem |  | *nani* tamanho da posição |  | *nanu* posição zerada |
+| **E** |  | *nene* minilote |  | *neno* ponto de preço |  |
 | **I** | *nina* pico de capital |  | *nini* curva de capital |  | *ninu* drawdown |
-| **O** | *nona* comprado |  | *noni* sem posição |  | *nonu* vendido |
-| **U** | *nuna* liquidez |  | *nuni* volume negociado | *nuno* derrapagem de preço | *nunu* spread |
+| **U** | *nuna* liquidez |  | *nuni* volume negociado |  | *nunu* spread |
 
-**Palavras maiores:** *nanavi* alavancar, *nanuvi* zerar a posição.
+**Palavras maiores:** *nanavi* alavancar, *nanuti* sem posição, *nanuvi* zerar a posição, *nenesa* lote, *nenesi* unidade de negociação, *nenosu* pip, *nunusa* derrapagem de preço.
 
 ## N-D: Mercado financeiro
 

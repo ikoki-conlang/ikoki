@@ -22,11 +22,11 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 
 | Weapon | | Fighter | |
 |---|---|---|---|
-| *vera* | bow (weapon) | *vira* | archer |
-| *vere* | spear | *vire* | spear fighter |
-| *veri* | combat weapon | *viri* | warrior |
-| *vero* | sword | *viro* | samurai, sword fighter |
-| *veru* | dagger | *viru* | ninja, assassin |
+| *xevavela* | bow (weapon) | *vira* | archer |
+| *vere* | spear | *verebi* | spear fighter |
+| *vupevago* | combat weapon | *viri* | warrior |
+| *vero* | sword | *verobi* | samurai, sword fighter |
+| *verosu* | dagger | *viru* | ninja, assassin |
 
 ## Cuteness
 
@@ -55,9 +55,9 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 
 | ikoki | English |
 |---|---|
-| *seva* | anime |
+| *sekisoku* | anime |
 | *sevo* | manga |
-| *sevi* | comic, comic book |
+| *sekikezi* | comic, comic book |
 | *seve* | cartoon |
 | *kebi* | character |
 | *keba* | hero, heroine |
@@ -70,12 +70,12 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *sokugori* | soundtrack |
 | *kobihi* | spoiler |
 | *luha* | otaku |
-| *luhe* | geek, nerd |
+| *luhasu* | geek, nerd |
 | *lohi* | fan, admirer |
 | *luhu* | newbie, beginner |
 | *siva* | cosplay |
-| *sive* | fan art, fanart |
-| *sivo* | fan fiction, fanfic |
+| *komuseki* | fan art, fanart |
+| *komukezi* | fan fiction, fanfic |
 | *sivu* | meme |
 | *luhadi* | convention |
 | *lohisi* | merch |
@@ -92,11 +92,11 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *kezigime* | role-playing game, RPG |
 | *gimevoma* | game master, dungeon master |
 | *gimekopi* | character sheet |
-| *vomu* | party (group of adventurers) |
+| *vadevume* | party (group of adventurers) |
 | *vumeda* | guild |
 | *viri* | warrior |
 | *vira* | archer |
-| *viro* | samurai, sword fighter |
+| *verobi* | samurai, sword fighter |
 | *viru* | ninja, assassin |
 | *lozebi* | mage, wizard, sorcerer |
 | *irobi* | healer |
@@ -137,10 +137,10 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *lezavi* | to summon |
 | *lanehi* | prophecy |
 | *kopisa* | scroll |
-| *vera* | bow (weapon) |
+| *xevavela* | bow (weapon) |
 | *vere* | spear |
 | *vero* | sword |
-| *veru* | dagger |
+| *verosu* | dagger |
 | *ovasi* | shield |
 | *eflisa* | armor |
 | *vagotona* | battle |
@@ -182,8 +182,8 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 |---|---|
 | *kabi* | fiction |
 | *kaba* | science fiction |
-| *kabe* | high fantasy |
-| *kabo* | horror (genre) |
+| *lozikezi* | high fantasy |
+| *omakezi* | horror (genre) |
 | *kabu* | slice of life |
 | *kebaba* | superhero |
 | *kuri* | myth, legend |
@@ -204,7 +204,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 |---|---|
 | Da prixe gi alalu! | This cat is extremely cute! |
 | Bam prixetu gi alelu. | My kitten is very cute. |
-| Ba gle seva la sevo. | I like anime and manga. |
+| Ba gle sekisoku la sevo. | I like anime and manga. |
 | Mu eko kobihi! | No spoilers! |
 | Abo emu irobi. | We need a healer. |
 | Viri kre vero la ovasi. | The warrior has a sword and a shield. |

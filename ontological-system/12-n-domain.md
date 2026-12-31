@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ Quantity and knowledge.
 | **O** | *noka* thousands | *noke* hundreds | *noki* number | *noko* tens | *noku* digit |
 | **U** |  |  |  |  | *nuku* pinch (small amount) |
 
-**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant, *nokikeyi* mathematics, *nokikopi* form card, index card.
+**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant, *nokigaxo* raffle, draw, *nokikeyi* mathematics, *nokikopi* form card, index card.
 
 ## N-B: Economy
 
@@ -98,7 +98,7 @@ Quantity and feeling.
 | **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase | *nomu* customer, buyer |
 | **U** |  | *nume* to owe money | *numi* debt | *numo* to pay | *numu* debtor |
 
-**Longer words:** *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
+**Longer words:** *namedosu* margin (collateral), *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
 
 ## N-G: Signal and network
 
@@ -147,7 +147,7 @@ Quantity and form.
 | **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
 | **U** | *nusa* crowd | *nuse* set |  | *nuso* group | *nusu* individual |
 
-**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusovoma* leader.
+**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusobi* participant, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusovoma* leader.
 
 ## N-F: Mathematics
 
@@ -180,13 +180,12 @@ Quantity and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nana* leverage | *nane* margin | *nani* position size |  | *nanu* flat position |
-| **E** | *nena* lot | *nene* mini lot | *neni* trading unit | *neno* price point | *nenu* pip |
+| **A** | *nana* leverage |  | *nani* position size |  | *nanu* flat position (closed) |
+| **E** |  | *nene* mini lot |  | *neno* price point |  |
 | **I** | *nina* equity peak |  | *nini* equity curve |  | *ninu* drawdown |
-| **O** | *nona* long |  | *noni* no position |  | *nonu* short |
-| **U** | *nuna* liquidity |  | *nuni* trading volume | *nuno* slippage | *nunu* spread |
+| **U** | *nuna* liquidity |  | *nuni* trading volume |  | *nunu* spread |
 
-**Longer words:** *nanavi* to leverage, *nanuvi* to close out the position.
+**Longer words:** *nanavi* to leverage, *nanuti* no position, *nanuvi* to close out the position, *nenesa* lot, *nenesi* trading unit, *nenosu* pip, *nunusa* slippage.
 
 ## N-D: Financial market
 

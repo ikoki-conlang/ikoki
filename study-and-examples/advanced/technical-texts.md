@@ -145,7 +145,7 @@
 | Di nolavi, po ze nuni. | It breaks out, with high volume. |
 | Ba ogi usati pa nili. | I wait for the close of the candle. |
 | Niyi aru pi nuti duno ono. | The entry signal appears on the fifteen-minute time frame. |
-| Ba ikri nena. | I buy one lot. |
+| Ba ikri nenesa. | I buy one lot. |
 | Ba aisu nitu zos nelu. | I place the stop loss below the support. |
 | Nema eyi: da to gi nolu. | The price comes back: it was a false breakout. |
 | Nitu usa nati. | The stop loss closes the trade. |
@@ -180,8 +180,8 @@
 |---|---|
 | Sifa agi gima. | White starts the game. |
 | Sifu uka po ohilo pa tra Sisilia. | Black answers with the Sicilian Defense. |
-| Pruve avo boti la defu: da gi gale. | The knight attacks the queen and the rook: this is a fork. |
+| Pruve avo boti la defu: da gi unixeva. | The knight attacks the queen and the rook: this is a fork. |
 | Lizu galuvi pruve. | The bishop pins the knight. |
-| Sifa geluvi uno defu: gola. | White sacrifices a rook: a brilliant move. |
+| Sifa gelosavi uno defu: golesa. | White sacrifices a rook: a brilliant move. |
 | Boti avu moba haxu. | The queen gives check. |
 | Moba hu kre xadi pu eda: moba ira. | The king has no square to go to: checkmate. |

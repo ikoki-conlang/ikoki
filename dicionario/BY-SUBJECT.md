@@ -568,9 +568,9 @@
 
 | Word | English |
 |---|---|
-| loxu | to bet |
-| loxa | to compete |
-| loxi | to compete for a position, to take a competitive exam |
+| laxuvi | to bet |
+| laxavi | to compete |
+| laxivi | to compete for a position, to take a competitive exam |
 | loxo | to draw lots, to raffle |
 | loxe | to contend |
 
@@ -847,10 +847,10 @@
 
 | Word | English |
 |---|---|
-| gure | board (for games) |
+| gimedoya | board (for games) |
 | gura | video game |
 | guri | deck of cards |
-| guro | puzzle |
+| bibegime | puzzle |
 | guru | die, dice |
 | gurivi | to shuffle |
 
@@ -1095,7 +1095,7 @@
 | vidovela | seat belt |
 | vatesu | windshield wiper |
 | vidosoka | rearview mirror |
-| xuvo pa gebu | spare tire |
+| xuvo pa gimusu | spare tire |
 
 ## Career
 
@@ -1161,37 +1161,37 @@
 |---|---|
 | gimehi | chess |
 | gala | combination (chess) |
-| gale | fork (chess), double attack |
+| unixeva | fork (chess), double attack |
 | gali | tactic |
-| galo | skewer (chess) |
+| galusu | skewer (chess) |
 | galu | pin (chess) |
-| gela | capture |
+| gelesa | capture |
 | gele | winning the exchange |
-| geli | exchange of pieces |
+| aifugime | exchange of pieces |
 | gelo | gambit |
-| gelu | sacrifice |
+| gelosa | sacrifice |
 | gila | winning position |
-| gile | better position |
+| gilasu | better position |
 | gili | equal position |
-| gilo | worse position |
+| gilusu | worse position |
 | gilu | losing position |
-| gola | brilliant move |
+| golesa | brilliant move |
 | gole | good move |
 | golo | dubious move |
-| golu | blunder, awful move |
+| golosa | blunder, awful move |
 | gula | passed pawn |
 | guli | pawn structure |
-| gulo | doubled pawn |
+| univupe | doubled pawn |
 | gulu | isolated pawn |
-| gelavi | to capture |
-| gelivi | to trade pieces |
-| geluvi | to sacrifice |
+| gelesavi | to capture |
+| aifugimevi | to trade pieces |
+| gelosavi | to sacrifice |
 | galuvi | to pin |
-| galevi | to fork |
+| unixevavi | to fork |
 | mobagimebi | chess player |
-| goli | move (in chess) |
-| gule | pawn promotion |
-| gulevi | to promote the pawn |
+| busogime | move (in chess) |
+| gulasa | pawn promotion |
+| gulasavi | to promote the pawn |
 
 ## Chessboard
 
@@ -1200,11 +1200,11 @@
 | xada | file (chess) |
 | xadi | square (on the board) |
 | xadu | rank (chess) |
-| xeda | two-square pawn advance |
-| xedi | en passant |
-| xedu | one-square pawn advance |
-| xedavi | to advance two squares |
-| xedivi | to capture en passant |
+| unibovi | two-square pawn advance |
+| izibovi | en passant |
+| unobovi | one-square pawn advance |
+| unibovivi | to advance two squares |
+| izibovivi | to capture en passant |
 
 ## City
 
@@ -1468,12 +1468,12 @@
 | Word | English |
 |---|---|
 | laxa | competition |
-| laxe | dispute, contest |
+| loxesi | dispute, contest |
 | laxi | public contest |
-| laxo | raffle, draw |
+| nokigaxo | raffle, draw |
 | laxu | bet |
-| lexa | finalist |
-| lexi | participant |
+| itagimebi | finalist |
+| nusobi | participant |
 | lexo | quitter, dropout |
 | luxa | monopoly |
 | luxi | market competition |
@@ -1834,7 +1834,7 @@
 | dayo | flood |
 | dayu | landslide |
 | doye | emergency room |
-| deyo pa voda | shipwreck |
+| deyo pa vodisa | shipwreck |
 
 ## Diseases
 
@@ -2295,7 +2295,7 @@
 | moba haxu | check (chess) |
 | moba iga | stalemate |
 | haxu asu | discovered check |
-| me goli | forced move |
+| me busogime | forced move |
 | dali gime | middlegame |
 | ita gime | endgame |
 | ohilo pa tra Sisilia | Sicilian Defense |
@@ -2712,35 +2712,35 @@
 
 | Word | English |
 |---|---|
-| seva | anime |
+| sekisoku | anime |
 | seve | cartoon |
-| sevi | comic, comic book |
+| sekikezi | comic, comic book |
 | sevo | manga |
 | suvu | comic strip |
 | siva | cosplay |
-| sive | fan art, fanart |
+| komuseki | fan art, fanart |
 | sivi | fan work |
-| sivo | fan fiction, fanfic |
+| komukezi | fan fiction, fanfic |
 | sivu | meme |
 | luha | otaku |
-| luhe | geek, nerd |
+| luhasu | geek, nerd |
 | luhi | fandom member |
-| luho | casual fan |
+| lohisu | casual fan |
 | luhu | newbie, beginner |
-| vera | bow (weapon) |
+| xevavela | bow (weapon) |
 | vere | spear |
-| veri | combat weapon |
+| vupevago | combat weapon |
 | vero | sword |
-| veru | dagger |
+| verosu | dagger |
 | vira | archer |
-| vire | spear fighter |
+| verebi | spear fighter |
 | viri | warrior |
-| viro | samurai, sword fighter |
+| verobi | samurai, sword fighter |
 | viru | ninja, assassin |
 | kaba | science fiction |
-| kabe | high fantasy |
+| lozikezi | high fantasy |
 | kabi | fiction |
-| kabo | horror (genre) |
+| omakezi | horror (genre) |
 | kabu | slice of life |
 | alilusi | plushie, stuffed animal |
 | prixetu | kitten |
@@ -2789,7 +2789,7 @@
 | pogiri | phoenix |
 | kebaba | superhero |
 | ehehe | lol, haha |
-| vomu | party (group of adventurers) |
+| vadevume | party (group of adventurers) |
 | sokugori | soundtrack |
 | kezigime | role-playing game, RPG |
 | gimevoma | game master, dungeon master |
@@ -3791,25 +3791,25 @@
 | Word | English |
 |---|---|
 | gama | festival |
-| game | carnival |
+| devigemi | carnival |
 | gemi | party |
-| gamo | birthday |
+| birogemi | birthday |
 | gamu | toast (drink) |
 | goma | dance |
 | gemo | to dance |
-| gemu | dancer |
+| gomabi | dancer |
 | gimenoki | point, score, scoreboard |
 | gime | game |
-| gimo | to play (a game) |
+| gimevi | to play (a game) |
 | gimu | player |
-| gomi | outing |
+| gomoti | outing |
 | gomo | to go for an outing |
-| gomu | tourist |
+| gamibi | tourist |
 | gimosi | playing card |
 | gima | match (game) |
 | gomadi | nightclub |
 | gemivi | to have fun |
-| gema | ball (dance) |
+| gomagemi | ball (dance) |
 | gami | tourism |
 | gome | excursion |
 | prabadi | bathhouse, hot spring, onsen |
@@ -7142,7 +7142,7 @@
 | Word | English |
 |---|---|
 | gida | header (soccer) |
-| gide | throw, shot |
+| busobeva | throw, shot |
 | gidi | dribble |
 | gidu | slide tackle |
 | gidavi | to head the ball |
@@ -7184,23 +7184,23 @@
 | Word | English |
 |---|---|
 | nana | leverage |
-| nane | margin (collateral) |
+| namedosu | margin (collateral) |
 | nani | position size |
 | nanu | flat position (closed) |
-| nena | lot |
+| nenesa | lot |
 | nene | mini lot |
-| neni | trading unit |
+| nenesi | trading unit |
 | neno | price point |
-| nenu | pip |
+| nenosu | pip |
 | nina | equity peak |
 | nini | equity curve |
 | ninu | drawdown |
-| nona | long, long position |
-| noni | no position |
-| nonu | short, short position |
+| ikriti | long, long position |
+| nanuti | no position |
+| irkiti | short, short position |
 | nuna | liquidity |
 | nuni | trading volume |
-| nuno | slippage |
+| nunusa | slippage |
 | nunu | spread |
 | nanavi | to leverage |
 | nanuvi | to close out the position |
@@ -7823,28 +7823,28 @@
 | Word | English |
 |---|---|
 | gapa | record (best result) |
-| gape | medal |
+| pasogaxo | medal |
 | gapi | score |
-| gapo | tie, draw |
+| izigime | tie, draw |
 | gapu | elimination |
-| gepa | striker, forward |
-| gepi | midfielder |
+| avobi | striker, forward |
+| iziyodi | midfielder |
 | gepo | defender (soccer) |
-| gepu | goalkeeper |
+| vehibi | goalkeeper |
 | gipa | boxing |
-| gipe | track and field |
+| bovagube | track and field |
 | gipi | swimming |
-| gipo | cycling |
+| vodugube | cycling |
 | gipu | golf |
-| gopa | rugby |
+| vupegeba | rugby |
 | gope | handball |
-| gopi | volleyball |
+| bohugeba | volleyball |
 | gupi | referee |
-| gapova | to draw (a game), to tie |
+| izigimevi | to draw (a game), to tie |
 | gapivi | to score |
 | gupa | sending-off (red card) |
-| gupe | penalty kick |
-| gupo | corner kick |
+| gibisa | penalty kick |
+| sodigeba | corner kick |
 | gupu | throw-in |
 | gupive | to blow the whistle |
 | gupisi | whistle |
@@ -8151,79 +8151,79 @@
 | Word | English |
 |---|---|
 | gaba | championship |
-| gabe | tournament |
+| gaxogime | tournament |
 | gube | sport |
-| gabo | training |
+| gubevimo | training |
 | gabu | warm-up |
 | gafa | champion |
 | gebe | coach |
-| gebi | athlete |
+| gubebi | athlete |
 | gebo | sports fan |
-| gebu | substitute |
+| gimusu | substitute |
 | giba | basketball |
-| gibe | soccer |
+| bisegeba | soccer |
 | geba | ball |
-| gibo | tennis |
+| velageba | tennis |
 | gibu | table tennis |
-| goba | goal (scored) |
+| gebagaxo | goal (scored) |
 | gobe | kick |
-| gobi | play, move |
+| gimeti | play, move |
 | gobo | pass (of a ball) |
 | gibi | foul |
 | guba | race, run |
 | gabi | weight training |
 | gubi | exercise |
-| gubo | walk, hike |
+| bovigube | walk, hike |
 | gubu | stretching |
 | gubivi | to work out |
-| gabovi | to train |
+| gebevi | to train |
 | gebovi | to root for (a team) |
 | gabuvi | to warm up |
 | gubuvi | to stretch the body |
-| gobadi | goalpost |
+| gebadesi | goalpost |
 | gibadu | basketball hoop |
 | gebova | crowd of fans |
 | gubedi | locker room |
 | gubava | marathon |
-| gebiba | starter (player) |
+| gimusa | starter (player) |
 | guta | baseball |
-| gute | hockey |
+| peligube | hockey |
 | guti | bat, stick (for games) |
-| guto | pool, billiards, snooker |
+| doyageba | pool, billiards, snooker |
 | gusa | bowling |
 | gusi | target shooting |
-| guso | darts |
+| xevagime | darts |
 | baxisi | shuttlecock |
-| gobabi | top scorer, goal scorer |
+| gebagaxobi | top scorer, goal scorer |
 | gebe pa uno | personal trainer |
 | varibi | fighter |
-| gipobi | cyclist |
+| vodubi | cyclist |
 | gada | mountaineering, climbing |
-| gade | skiing |
+| tudogube | skiing |
 | gadi | adventure sport |
-| gado | skateboarding, skateboard |
+| devigube | skateboarding, skateboard |
 | gadu | surfing |
-| geda | karate |
+| busogube | karate |
 | gede | capoeira |
-| gedi | martial art |
+| vupegube | martial art |
 | gedo | judo |
-| gedu | jiu-jitsu |
+| dosugube | jiu-jitsu |
 | gaduvi | to surf |
 | gadavi | to climb |
 | busosi | racket |
 | baziva | withdrawal (of money) |
 | irfesi | skates |
 | irfesivi | to skate |
-| gadevi | to ski |
+| tudogubevi | to ski |
 | verovi | to fence, fencing |
 | buzavi | to do acrobatics, acrobatics |
 | besugube | gymnastics |
 | nesugube | weightlifting |
-| veravi | to shoot a bow, archery |
+| xevavelavi | to shoot a bow, archery |
 | duhepabe | surfboard |
 | irfesivi pi peli | ice skating |
 | vumegube | relay race, relay |
-| gubodi | treadmill |
+| bovagubedi | treadmill |
 | bohuvi | to do push-ups, push-up |
 | bifevi | to do sit-ups, sit-up |
 | lezagube | yoga |
@@ -8236,7 +8236,7 @@
 | daga | stadium |
 | dege | gymnasium |
 | dagi | court (sports) |
-| dago | gym |
+| gubediso | gym |
 | dage | swimming pool |
 | lohedi | bleachers, grandstand |
 | itasase | finish line |
@@ -8694,11 +8694,11 @@
 
 | Word | English |
 |---|---|
-| goda | final (championship) |
+| itagime | final (championship) |
 | gode | semifinal |
-| godi | round (of a tournament) |
+| gimetine | round (of a tournament) |
 | godo | quarterfinals |
-| godu | knockout stage |
+| usogime | knockout stage |
 
 ## Toys
 
@@ -8722,16 +8722,16 @@
 | Word | English |
 |---|---|
 | veda | airplane |
-| voda | ship |
+| vodisa | ship |
 | vadi | vehicle |
 | vodi | boat |
 | vodisi | sail |
 | vadu | canoe |
 | pasovido | train |
 | vede | subway |
-| vedi | travel ticket |
+| vadekopi | travel ticket |
 | mabovido | bus |
-| vedu | streetcar, tram |
+| dobivido | streetcar, tram |
 | vida | truck |
 | vido | car |
 | vade | trip, journey |
@@ -8740,11 +8740,11 @@
 | vuda | airport |
 | vude | port, harbor |
 | vudi | route |
-| vudo | station |
+| vudusa | station |
 | vudu | stop (bus stop) |
 | vadevi | to travel |
 | vode | submarine |
-| vodavi | to sail, to navigate |
+| vodivi | to sail, to navigate |
 | vidova | motor racing |
 | vidi | watercraft, vessel |
 | izeti | boarding |

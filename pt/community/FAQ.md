@@ -2,7 +2,7 @@
 
 *[English](../../community/FAQ.md) · Português · [Español](../../es/community/FAQ.md) · [日本語](../../ja/community/FAQ.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 ## Geral
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -167,7 +167,7 @@ _バージョン0.066a_
 | **O** | *toda* 雲 | *tode* 霧 |  | *todo* そよ風 | *todu* 秋 |
 | **U** | *tuda* 吹雪 |  |  | *tudo* 雪 |  |
 
-**もっと長い単語：** *tudogeba* 雪玉、*tudova* なだれ。
+**もっと長い単語：** *tudogeba* 雪玉、*tudogube* スキー、*tudogubevi* スキーをする、*tudova* なだれ。
 
 ## T-L：風・雨・雷
 

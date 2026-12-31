@@ -306,7 +306,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Gime gi uvema. | El juego es muy difícil. |
 | Abo ifu gime. | Ganamos el juego. |
 | Bo to ufi gime. | Ellos perdieron el juego. |
-| Ba gimo gimehi po bam boli. | Juego ajedrez con mi hijo. |
+| Ba gimevi gimehi po bam boli. | Juego ajedrez con mi hijo. |
 | Moba gi pi uvita. | El rey está en peligro. |
 | Dave gi uveta. | La carretera es muy peligrosa. |
 | Tilo gi agesu. | El viento está muy fuerte. |
@@ -457,7 +457,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Kre ahizu vi bi te adi. | Estoy seguro de que ella va a llegar. |
 | Abo to tavo oxiko pe lumo. | Resolvimos el problema sin ayuda. |
 | Bi kahevi gori, la bi gorivi goge afemu. | Ella estudia música y toca el piano muy bien. |
-| Bam boli mi gimo gimehi po ba. | Mi hijo quiere jugar ajedrez conmigo. |
+| Bam boli mi gimevi gimehi po ba. | Mi hijo quiere jugar ajedrez conmigo. |
 | Fa aniru boto pa dako gi bam bulo. | El niño más alto de la escuela es mi hermano. |
 | Da diso gi fe utifa efe devi. | Esta casa es más vieja que la calle. |
 | To ika ki ba to aisu veyu. | Olvidé dónde puse la llave. |
@@ -592,7 +592,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Eme. | Da igual. |
 | Te avu da. | Voy a hacer esto. |
 | Ama eda afimu. | Ojalá salga bien. |
-| Luga pu bem gamo! | ¡Felicitaciones por tu cumpleaños! |
+| Luga pu bem birogemi! | ¡Felicitaciones por tu cumpleaños! |
 | Uku mi buhi priso po ba? | ¿Quieres tomar un café conmigo? |
 | Emu eda, eti gi oti. | Tengo que irme, ya es tarde. |
 
@@ -811,7 +811,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Di nolavi, po ze nuni. | Rompe, con volumen negociado alto. |
 | Ba ogi usati pa nili. | Espero el cierre de la vela. |
 | Niyi aru pi nuti duno ono. | La señal de entrada surge en el gráfico de quince. |
-| Ba ikri nena. | Compro un lote. |
+| Ba ikri nenesa. | Compro un lote. |
 | Ba aisu nitu zos nelu. | Pongo el stop loss debajo del soporte de precio. |
 | Nema eyi: da to gi nolu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
@@ -907,9 +907,9 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Sifa agi gima. | Las blancas empiezan la partida. |
 | Sifu uka po ohilo pa tra Sisilia. | Las negras responden con la defensa siciliana. |
-| Pruve avo boti la defu: da gi gale. | El caballo ataca la dama y la torre: esto es una horquilla. |
+| Pruve avo boti la defu: da gi unixeva. | El caballo ataca la dama y la torre: esto es una horquilla. |
 | Lizu galuvi pruve. | El alfil clava el caballo. |
-| Sifa geluvi uno defu: gola. | Las blancas sacrifican una torre: una jugada brillante. |
+| Sifa gelosavi uno defu: golesa. | Las blancas sacrifican una torre: una jugada brillante. |
 | Boti avu moba haxu. | La dama da jaque. |
 | Moba hu kre xadi pu eda: moba ira. | El rey no tiene casilla adonde ir: jaque mate. |
 
@@ -917,11 +917,11 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Pi ve uno goli, vami ma avu xeda. | En la primera jugada, el peón puede dar un paso doble. |
-| Uta, di avu ufu xedu. | Después, da solo el paso simple. |
-| Lo ufabito ma uka po xedi. | Pero el rival puede responder al paso. |
-| Xedi kla gi pi goli uta xeda. | La captura al paso es siempre en la jugada después del paso doble. |
-| Pi ifa xadu, vami gulevi: di ga boti. | En la última fila, el peón corona: se vuelve dama. |
+| Pi ve uno busogime, vami ma avu unibovi. | En la primera jugada, el peón puede dar un paso doble. |
+| Uta, di avu ufu unobovi. | Después, da solo el paso simple. |
+| Lo ufabito ma uka po izibovi. | Pero el rival puede responder al paso. |
+| Izibovi kla gi pi busogime uta unibovi. | La captura al paso es siempre en la jugada después del paso doble. |
+| Pi ifa xadu, vami gulasavi: di ga boti. | En la última fila, el peón corona: se vuelve dama. |
 
 ## La obra y el taller · Dudi
 
@@ -1025,8 +1025,8 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Gupi to gupive, la gebova to ehu. | El árbitro pitó, y la hinchada gritó. |
-| Gepa to gidivi uni gepo, la to avu uno goba. | El delantero gambeteó a dos defensas, e hizo un gol. |
-| Vume to ifu gode, la ti gimo goda. | El equipo ganó la semifinal, y ahora juega la final. |
+| Avobi to gidivi uni gepo, la to avu uno gebagaxo. | El delantero gambeteó a dos defensas, e hizo un gol. |
+| Vume to ifu gode, la ti gimevi itagime. | El equipo ganó la semifinal, y ahora juega la final. |
 
 ## Mañana en la pampa · Yane
 
@@ -1144,7 +1144,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Mi vedi, pu dobi ape duhe. | Quiero un pasaje, para una ciudad cerca del mar. |
+| Mi vadekopi, pu dobi ape duhe. | Quiero un pasaje, para una ciudad cerca del mar. |
 | Pu eke ote? | ¿Para qué día? |
 | Ote duni, tune uno. | El veinte de enero. |
 | Mabovido, lu veda? | ¿Autobús, o avión? |

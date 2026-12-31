@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.067a (December 2026)
+
+Sports, games, chess and the geek world are in order.
+
+- **107 new compounds:** *bibegime* puzzle, *itagime* final (championship), *sekikezi* comic.
+- **Series you can guess:** sports end in *gube* (*vodugube* cycling, *tudogube* skiing), and ball games in *geba* (*bisegeba* soccer, *bohugeba* volleyball).
+- **Easy to remember:** *gebagaxo* goal (scored), *iziyodi* midfielder, *omakezi* horror (genre).
+- **Everyday changes:** happy birthday is now *afimu birogemi*, and to play is *gimevi*.
+- **Chess:** the pawn's steps are counted (*unobovi* one-square pawn advance, *unibovi* two-square pawn advance).
+- **Translator:** in English, scoring a goal is no longer confused with having a goal, and "station" is the train station; horror stories, weekdays in Portuguese and "X is tomorrow" in Japanese come out right.
+
 ## 0.066a (December 2026)
 
 Music, instruments and the arts are in order.

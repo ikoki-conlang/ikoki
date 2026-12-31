@@ -570,9 +570,9 @@
 
 | 単語 | 日本語 |
 |---|---|
-| loxu | 賭ける |
-| loxa | 競い合う |
-| loxi | 公募試験を受ける |
+| laxuvi | 賭ける |
+| laxavi | 競い合う |
+| laxivi | 公募試験を受ける |
 | loxo | くじを引く、抽選する |
 | loxe | 張り合う |
 
@@ -849,10 +849,10 @@
 
 | 単語 | 日本語 |
 |---|---|
-| gure | 盤（ゲームの） |
+| gimedoya | 盤（ゲームの） |
 | gura | テレビゲーム |
 | guri | トランプ |
-| guro | パズル |
+| bibegime | パズル |
 | guru | さいころ |
 | gurivi | カードを切る、シャッフルする |
 
@@ -1097,7 +1097,7 @@
 | vidovela | シートベルト |
 | vatesu | ワイパー |
 | vidosoka | バックミラー |
-| xuvo pa gebu | スペアタイヤ |
+| xuvo pa gimusu | スペアタイヤ |
 
 ## キャリア
 
@@ -1163,37 +1163,37 @@
 |---|---|
 | gimehi | チェス |
 | gala | コンビネーション（チェス） |
-| gale | フォーク（チェス） |
+| unixeva | フォーク（チェス） |
 | gali | 戦術 |
-| galo | 串刺し（チェス） |
+| galusu | 串刺し（チェス） |
 | galu | ピン（チェス） |
-| gela | 駒を取ること |
+| gelesa | 駒を取ること |
 | gele | 得な交換（チェス） |
-| geli | 駒の交換 |
+| aifugime | 駒の交換 |
 | gelo | ギャンビット |
-| gelu | 捨て駒 |
+| gelosa | 捨て駒 |
 | gila | 勝ちの局面 |
-| gile | 優勢の局面 |
+| gilasu | 優勢の局面 |
 | gili | 互角の局面 |
-| gilo | 劣勢の局面 |
+| gilusu | 劣勢の局面 |
 | gilu | 負けの局面 |
-| gola | 妙手（チェス） |
+| golesa | 妙手（チェス） |
 | gole | 好手（チェス） |
 | golo | 疑問手（チェス） |
-| golu | 大悪手（チェス） |
+| golosa | 大悪手（チェス） |
 | gula | パスポーン |
 | guli | ポーンの形 |
-| gulo | 重なったポーン |
+| univupe | 重なったポーン |
 | gulu | 孤立ポーン |
-| gelavi | 駒を取る |
-| gelivi | 駒を交換する |
-| geluvi | 犠牲にする、捨て駒をする |
+| gelesavi | 駒を取る |
+| aifugimevi | 駒を交換する |
+| gelosavi | 犠牲にする、捨て駒をする |
 | galuvi | ピンする（チェス） |
-| galevi | フォークをかける（チェス） |
+| unixevavi | フォークをかける（チェス） |
 | mobagimebi | チェスをする人、棋士 |
-| goli | 手（チェスの） |
-| gule | ポーンの昇格 |
-| gulevi | ポーンを昇格させる |
+| busogime | 手（チェスの） |
+| gulasa | ポーンの昇格 |
+| gulasavi | ポーンを昇格させる |
 
 ## チェス盤
 
@@ -1202,11 +1202,11 @@
 | xada | ファイル、縦の列（チェス） |
 | xadi | マス（盤の） |
 | xadu | ランク、横の列（チェス） |
-| xeda | ポーンの二マス前進 |
-| xedi | アンパッサン |
-| xedu | ポーンの一マス前進 |
-| xedavi | 二マス進む |
-| xedivi | アンパッサンで取る |
+| unibovi | ポーンの二マス前進 |
+| izibovi | アンパッサン |
+| unobovi | ポーンの一マス前進 |
+| unibovivi | 二マス進む |
+| izibovivi | アンパッサンで取る |
 
 ## 街
 
@@ -1470,12 +1470,12 @@
 | 単語 | 日本語 |
 |---|---|
 | laxa | 競争、大会 |
-| laxe | 争い |
+| loxesi | 争い |
 | laxi | 公募試験、コンクール |
-| laxo | 抽選 |
+| nokigaxo | 抽選 |
 | laxu | 賭け |
-| lexa | 決勝進出者 |
-| lexi | 参加者 |
+| itagimebi | 決勝進出者 |
+| nusobi | 参加者 |
 | lexo | 棄権者 |
 | luxa | 独占 |
 | luxi | 市場競争 |
@@ -1836,7 +1836,7 @@
 | dayo | 洪水 |
 | dayu | 土砂崩れ |
 | doye | 救急外来 |
-| deyo pa voda | 難破 |
+| deyo pa vodisa | 難破 |
 
 ## 病気
 
@@ -2297,7 +2297,7 @@
 | moba haxu | チェック、王手 |
 | moba iga | ステイルメイト |
 | haxu asu | ディスカバードチェック |
-| me goli | ツークツワンク、強制手 |
+| me busogime | ツークツワンク、強制手 |
 | dali gime | 中盤（チェス） |
 | ita gime | 終盤（チェス） |
 | ohilo pa tra Sisilia | シシリアン・ディフェンス（チェス） |
@@ -2714,35 +2714,35 @@
 
 | 単語 | 日本語 |
 |---|---|
-| seva | アニメ |
+| sekisoku | アニメ |
 | seve | カートゥーン（西洋アニメ） |
-| sevi | コミック |
+| sekikezi | コミック |
 | sevo | 漫画 |
 | suvu | 四コマなどの短い漫画 |
 | siva | コスプレ |
-| sive | ファンアート |
+| komuseki | ファンアート |
 | sivi | 二次創作、同人 |
-| sivo | 二次創作小説 |
+| komukezi | 二次創作小説 |
 | sivu | ミーム（ネットの） |
 | luha | オタク |
-| luhe | ギーク |
+| luhasu | ギーク |
 | luhi | ファン仲間 |
-| luho | ライトなファン |
+| lohisu | ライトなファン |
 | luhu | 新人、初心者（趣味の） |
-| vera | 弓 |
+| xevavela | 弓 |
 | vere | やり |
-| veri | 武器（戦いの） |
+| vupevago | 武器（戦いの） |
 | vero | 剣、刀 |
-| veru | 短剣 |
+| verosu | 短剣 |
 | vira | 弓使い |
-| vire | やり使い |
+| verebi | やり使い |
 | viri | 戦士 |
-| viro | 侍、剣士 |
+| verobi | 侍、剣士 |
 | viru | 忍者 |
 | kaba | SF |
-| kabe | ハイファンタジー |
+| lozikezi | ハイファンタジー |
 | kabi | フィクション |
-| kabo | ホラー |
+| omakezi | ホラー |
 | kabu | 日常系 |
 | alilusi | ぬいぐるみ |
 | prixetu | 子猫 |
@@ -2791,7 +2791,7 @@
 | pogiri | 不死鳥、フェニックス |
 | kebaba | スーパーヒーロー |
 | ehehe | ははは、笑（ネット用語） |
-| vomu | パーティー（冒険の仲間） |
+| vadevume | パーティー（冒険の仲間） |
 | sokugori | サウンドトラック |
 | kezigime | ロールプレイングゲーム、RPG |
 | gimevoma | ゲームマスター |
@@ -3793,25 +3793,25 @@
 | 単語 | 日本語 |
 |---|---|
 | gama | フェスティバル |
-| game | カーニバル |
+| devigemi | カーニバル |
 | gemi | パーティー、祭り |
-| gamo | 誕生日 |
+| birogemi | 誕生日 |
 | gamu | 乾杯 |
 | goma | 踊り、ダンス |
 | gemo | 踊る |
-| gemu | 踊り手、ダンサー |
+| gomabi | 踊り手、ダンサー |
 | gimenoki | 点、ポイント |
 | gime | ゲーム |
-| gimo | 遊ぶ（ゲームをする） |
+| gimevi | 遊ぶ（ゲームをする） |
 | gimu | プレーヤー、選手 |
-| gomi | お出かけ |
+| gomoti | お出かけ |
 | gomo | 出かける（遊びに） |
-| gomu | 観光客 |
+| gamibi | 観光客 |
 | gimosi | トランプの札、カード |
 | gima | 試合 |
 | gomadi | ナイトクラブ |
 | gemivi | 楽しむ |
-| gema | 舞踏会 |
+| gomagemi | 舞踏会 |
 | gami | 観光 |
 | gome | 遠足、小旅行 |
 | prabadi | 温泉 |
@@ -7144,7 +7144,7 @@
 | 単語 | 日本語 |
 |---|---|
 | gida | ヘディング |
-| gide | シュート、投げ |
+| busobeva | シュート、投げ |
 | gidi | ドリブル |
 | gidu | スライディングタックル |
 | gidavi | ヘディングする |
@@ -7186,23 +7186,23 @@
 | 単語 | 日本語 |
 |---|---|
 | nana | レバレッジ |
-| nane | 証拠金 |
+| namedosu | 証拠金 |
 | nani | 取引サイズ |
 | nanu | ポジションなし |
-| nena | ロット（取引単位） |
+| nenesa | ロット（取引単位） |
 | nene | ミニロット |
-| neni | 取引の単位 |
+| nenesi | 取引の単位 |
 | neno | ポイント（価格の） |
-| nenu | ピップ |
+| nenosu | ピップ |
 | nina | 資産の最高点 |
 | nini | 資産曲線 |
 | ninu | ドローダウン |
-| nona | ロング（買い持ち） |
-| noni | ポジションを持たないこと |
-| nonu | ショート（売り持ち） |
+| ikriti | ロング（買い持ち） |
+| nanuti | ポジションを持たないこと |
+| irkiti | ショート（売り持ち） |
 | nuna | 流動性 |
 | nuni | 出来高 |
-| nuno | スリッページ |
+| nunusa | スリッページ |
 | nunu | スプレッド（価格差） |
 | nanavi | レバレッジをかける |
 | nanuvi | ポジションをすべて閉じる |
@@ -7825,28 +7825,28 @@
 | 単語 | 日本語 |
 |---|---|
 | gapa | 記録（最高の） |
-| gape | メダル |
+| pasogaxo | メダル |
 | gapi | 得点、スコア |
-| gapo | 引き分け |
+| izigime | 引き分け |
 | gapu | 敗退 |
-| gepa | フォワード |
-| gepi | ミッドフィルダー |
+| avobi | フォワード |
+| iziyodi | ミッドフィルダー |
 | gepo | ディフェンダー |
-| gepu | ゴールキーパー |
+| vehibi | ゴールキーパー |
 | gipa | ボクシング |
-| gipe | 陸上競技 |
+| bovagube | 陸上競技 |
 | gipi | 水泳 |
-| gipo | 自転車競技 |
+| vodugube | 自転車競技 |
 | gipu | ゴルフ |
-| gopa | ラグビー |
+| vupegeba | ラグビー |
 | gope | ハンドボール |
-| gopi | バレーボール |
+| bohugeba | バレーボール |
 | gupi | 審判 |
-| gapova | 引き分ける |
+| izigimevi | 引き分ける |
 | gapivi | 得点する |
 | gupa | 退場（レッドカード） |
-| gupe | ペナルティーキック |
-| gupo | コーナーキック |
+| gibisa | ペナルティーキック |
+| sodigeba | コーナーキック |
 | gupu | スローイン |
 | gupive | 笛を吹く（審判が） |
 | gupisi | ホイッスル、笛（審判の） |
@@ -8153,79 +8153,79 @@
 | 単語 | 日本語 |
 |---|---|
 | gaba | 選手権 |
-| gabe | トーナメント |
+| gaxogime | トーナメント |
 | gube | スポーツ |
-| gabo | 練習、トレーニング |
+| gubevimo | 練習、トレーニング |
 | gabu | 準備運動 |
 | gafa | チャンピオン |
 | gebe | 監督、コーチ |
-| gebi | 運動選手 |
+| gubebi | 運動選手 |
 | gebo | ファン（スポーツの） |
-| gebu | 控え選手 |
+| gimusu | 控え選手 |
 | giba | バスケットボール |
-| gibe | サッカー |
+| bisegeba | サッカー |
 | geba | ボール |
-| gibo | テニス |
+| velageba | テニス |
 | gibu | 卓球 |
-| goba | ゴール（得点） |
+| gebagaxo | ゴール（得点） |
 | gobe | キック |
-| gobi | プレー |
+| gimeti | プレー |
 | gobo | パス |
 | gibi | 反則、ファウル |
 | guba | 競走、レース |
 | gabi | 筋力トレーニング |
 | gubi | 運動 |
-| gubo | 散歩、歩くこと |
+| bovigube | 散歩、歩くこと |
 | gubu | ストレッチ |
 | gubivi | 運動する |
-| gabovi | 練習する、トレーニングする |
+| gebevi | 練習する、トレーニングする |
 | gebovi | 応援する（チームを） |
 | gabuvi | 準備運動をする |
 | gubuvi | 体を伸ばす |
-| gobadi | ゴールポスト |
+| gebadesi | ゴールポスト |
 | gibadu | バスケットのゴール |
 | gebova | 応援団、サポーターの群れ |
 | gubedi | 更衣室 |
 | gubava | マラソン |
-| gebiba | 先発選手 |
+| gimusa | 先発選手 |
 | guta | 野球 |
-| gute | ホッケー |
+| peligube | ホッケー |
 | guti | バット（球技の） |
-| guto | ビリヤード |
+| doyageba | ビリヤード |
 | gusa | ボウリング |
 | gusi | 射的 |
-| guso | ダーツ |
+| xevagime | ダーツ |
 | baxisi | バドミントンの羽根 |
-| gobabi | 得点王 |
+| gebagaxobi | 得点王 |
 | gebe pa uno | パーソナルトレーナー |
 | varibi | 戦う人、闘士 |
-| gipobi | 自転車に乗る人、自転車選手 |
+| vodubi | 自転車に乗る人、自転車選手 |
 | gada | 登山 |
-| gade | スキー |
+| tudogube | スキー |
 | gadi | アドベンチャースポーツ |
-| gado | スケートボード |
+| devigube | スケートボード |
 | gadu | サーフィン |
-| geda | 空手 |
+| busogube | 空手 |
 | gede | カポエイラ |
-| gedi | 武道、格闘技 |
+| vupegube | 武道、格闘技 |
 | gedo | 柔道 |
-| gedu | 柔術 |
+| dosugube | 柔術 |
 | gaduvi | サーフィンをする |
 | gadavi | 登る（よじ登る） |
 | busosi | ラケット |
 | baziva | 出金、引き出し |
 | irfesi | スケート靴、ローラースケート |
 | irfesivi | スケートをする |
-| gadevi | スキーをする |
+| tudogubevi | スキーをする |
 | verovi | フェンシングをする、フェンシング |
 | buzavi | 曲芸をする、曲芸 |
 | besugube | 体操競技 |
 | nesugube | 重量挙げ |
-| veravi | 弓を射る、アーチェリー |
+| xevavelavi | 弓を射る、アーチェリー |
 | duhepabe | サーフボード |
 | irfesivi pi peli | アイススケート |
 | vumegube | リレー |
-| gubodi | ランニングマシン |
+| bovagubedi | ランニングマシン |
 | bohuvi | 腕立て伏せをする、腕立て伏せ |
 | bifevi | 腹筋をする、腹筋運動 |
 | lezagube | ヨガ |
@@ -8238,7 +8238,7 @@
 | daga | スタジアム |
 | dege | 体育館 |
 | dagi | コート（競技の） |
-| dago | ジム |
+| gubediso | ジム |
 | dage | プール |
 | lohedi | 観客席 |
 | itasase | ゴールライン |
@@ -8696,11 +8696,11 @@
 
 | 単語 | 日本語 |
 |---|---|
-| goda | 決勝 |
+| itagime | 決勝 |
 | gode | 準決勝 |
-| godi | 回戦、ラウンド |
+| gimetine | 回戦、ラウンド |
 | godo | 準々決勝 |
-| godu | 決勝トーナメント |
+| usogime | 決勝トーナメント |
 
 ## おもちゃ
 
@@ -8724,16 +8724,16 @@
 | 単語 | 日本語 |
 |---|---|
 | veda | 飛行機 |
-| voda | 船 |
+| vodisa | 船 |
 | vadi | 乗り物 |
 | vodi | ボート |
 | vodisi | 帆 |
 | vadu | カヌー |
 | pasovido | 電車、列車 |
 | vede | 地下鉄 |
-| vedi | 切符 |
+| vadekopi | 切符 |
 | mabovido | バス |
-| vedu | 路面電車 |
+| dobivido | 路面電車 |
 | vida | トラック |
 | vido | 車 |
 | vade | 旅、旅行 |
@@ -8742,11 +8742,11 @@
 | vuda | 空港 |
 | vude | 港 |
 | vudi | 路線、ルート |
-| vudo | 駅 |
+| vudusa | 駅 |
 | vudu | 停留所 |
 | vadevi | 旅行する |
 | vode | 潜水艦 |
-| vodavi | 航海する、帆走する |
+| vodivi | 航海する、帆走する |
 | vidova | モータースポーツ |
 | vidi | 船舶 |
 | izeti | 搭乗 |

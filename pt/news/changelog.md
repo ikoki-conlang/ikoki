@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.067a (dezembro de 2026)
+
+O esporte, os jogos, o xadrez e o mundo geek estão em ordem.
+
+- **107 compostas novas:** *bibegime* quebra-cabeça, *itagime* final do campeonato, *sekikezi* história em quadrinhos.
+- **Séries que dá para adivinhar:** os esportes terminam em *gube* (*vodugube* ciclismo, *tudogube* esqui), e os de bola em *geba* (*bisegeba* futebol, *bohugeba* vôlei).
+- **Fáceis de lembrar:** *gebagaxo* gol, *iziyodi* meio-campo, *omakezi* terror.
+- **Mudanças do dia a dia:** feliz aniversário agora é *afimu birogemi*, e jogar é *gimevi*.
+- **Xadrez:** os passos do peão são contados (*unobovi* passo simples do peão, *unibovi* passo duplo do peão).
+- **Tradutor:** em inglês, fazer um gol não se confunde mais com ter uma meta, e "station" é a estação de trem; histórias de terror, dias da semana em português e "X é amanhã" em japonês saem certos.
+
 ## 0.066a (dezembro de 2026)
 
 A música, os instrumentos e as artes estão em ordem.

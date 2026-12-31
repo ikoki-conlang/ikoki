@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · Español · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Lado y hacer.
 | **O** | *xova* polea | *xove* correa | *xovi* transmisión (mecánica) | *xovo* rodamiento | *xovu* engranaje |
 | **U** | *xuva* resorte |  | *xuvi* suspensión del auto | *xuvo* neumático, llanta | *xuvu* amortiguador |
 
-**Palabras más largas:** *xevaprile* espárrago, *xevihi* brújula, *xiviri* burro (el animal), *xivivi* transportar, *xivosase* rosca, *xivovibe* falda, *xuvovi* derrapar, patinar con el auto.
+**Palabras más largas:** *xevagime* dardos, *xevaprile* espárrago, *xevavela* arco (de flechas), *xevavelavi* tirar con arco, tiro con arco, *xevihi* brújula, *xiviri* burro (el animal), *xivivi* transportar, *xivosase* rosca, *xivovibe* falda, *xuvovi* derrapar, patinar con el auto.
 
 ## X-S: Ejes del espacio
 
@@ -92,10 +92,7 @@ Lado y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xada* columna |  | *xadi* casilla |  | *xadu* fila |
-| **E** | *xeda* paso doble del peón, paso doble |  | *xedi* al paso |  | *xedu* paso simple del peón, paso simple |
-
-**Palabras más largas:** *xedavi* avanzar dos casillas, *xedivi* capturar al paso.
+| **A** | *xada* columna (del tablero) |  | *xadi* casilla (del tablero) |  | *xadu* fila (del tablero) |
 
 ## X-Y: Lugar
 

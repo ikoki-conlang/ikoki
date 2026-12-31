@@ -226,7 +226,7 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *ire* | dormirse, dormir | *eri*, despertar |
 | *uve* | descansar | *evu*, trabajar |
 | *evu* | trabajar | *uve*, descansar |
-| *gimo* | jugar (un juego) |  |
+| *gimevi* | jugar (un juego) |  |
 | *behi* | cantar |  |
 | *bova* | correr |  |
 | *aise* | limpiar, lavar | *esia*, ensuciar |

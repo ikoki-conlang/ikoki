@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Lado e fazer.
 | **O** | *xova* polia | *xove* correia | *xovi* transmissão | *xovo* rolamento | *xovu* engrenagem |
 | **U** | *xuva* mola |  | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
 
-**Palavras maiores:** *xevaprile* aspargo, *xevihi* bússola, *xiviri* burro, o animal, *xivivi* transportar, *xivosase* rosca, *xivovibe* saia, *xuvovi* derrapar.
+**Palavras maiores:** *xevagime* dardos, *xevaprile* aspargo, *xevavela* arco de atirar, *xevavelavi* atirar com arco, tiro com arco, *xevihi* bússola, *xiviri* burro, o animal, *xivivi* transportar, *xivosase* rosca, *xivovibe* saia, *xuvovi* derrapar.
 
 ## X-S: Eixos do espaço
 
@@ -93,9 +93,6 @@ Lado e lugar.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *xada* coluna |  | *xadi* casa do tabuleiro |  | *xadu* fileira do tabuleiro |
-| **E** | *xeda* passo duplo do peão, passo duplo |  | *xedi* en passant |  | *xedu* passo simples do peão, passo simples |
-
-**Palavras maiores:** *xedavi* avançar duas casas, *xedivi* tomar en passant.
 
 ## X-Y: Lugar
 

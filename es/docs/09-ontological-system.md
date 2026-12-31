@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · Español · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 ## Visión general
 
@@ -28,7 +28,7 @@ Esto es una manera de archivar, no una teoría del mundo. La prueba es práctica
 | 12 | [**N**](../ontological-system/12-n-domain.md) | cantidad | todos, algunos, ninguno | *name* dinero, *nema* precio |
 | 13 | [**D**](../ontological-system/13-d-domain.md) | lugar | este, aquel | *diso* casa, *dabe* país |
 | 14 | [**L**](../ontological-system/14-l-domain.md) | vínculos y compañía | y, pero, si | *lizi* lo sagrado, *lumo* ayuda |
-| 15 | [**X**](../ontological-system/15-x-domain.md) | lado | derecha e izquierda | *xiva* tráfico, tránsito, *xeda* paso doble del peón, paso doble |
+| 15 | [**X**](../ontological-system/15-x-domain.md) | lado | derecha e izquierda | *xiva* tráfico, tránsito, *unibovi* paso doble del peón, paso doble |
 | 16 | [**Y**](../ontological-system/16-y-domain.md) | profundidad | adelante y atrás | *yolu* playa, *yaru* ADN |
 | 17 | [**Z**](../ontological-system/17-z-domain.md) | altura | arriba y abajo | *zare* luz, *zido* planeta |
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · [Español](../../es/docs/09-ontological-system.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 ## 概要
 
@@ -28,7 +28,7 @@ _バージョン0.066a_
 | 12 | [**N**](../ontological-system/12-n-domain.md) | 量 | すべて、いくつか、なし | *name* お金、*nema* 値段 |
 | 13 | [**D**](../ontological-system/13-d-domain.md) | 場所 | これ、あれ | *diso* 家、*dabe* 国 |
 | 14 | [**L**](../ontological-system/14-l-domain.md) | つながりと仲間 | そして、でも、もし | *lizi* 聖なるもの、*lumo* 助け |
-| 15 | [**X**](../ontological-system/15-x-domain.md) | 左右 | 右と左 | *xiva* 車の流れ、*xeda* ポーンの二マス進み |
+| 15 | [**X**](../ontological-system/15-x-domain.md) | 左右 | 右と左 | *xiva* 車の流れ、*unibovi* ポーンの二マス進み |
 | 16 | [**Y**](../ontological-system/16-y-domain.md) | 奥行き | 前と後ろ | *yolu* 浜辺、*yaru* DNA |
 | 17 | [**Z**](../ontological-system/17-z-domain.md) | 高さ | 上と下 | *zare* 光、*zido* 惑星 |
 

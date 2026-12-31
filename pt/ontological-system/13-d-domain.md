@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debakeyi* física, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debakeyi* física, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *dobivido* bonde, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -112,7 +112,7 @@ Lugar e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daga* estádio | *dage* piscina | *dagi* quadra | *dago* academia de ginástica |  |
+| **A** | *daga* estádio | *dage* piscina | *dagi* quadra |  |  |
 | **E** | *dega* telhado | *dege* ginásio |  | *dego* maçaneta |  |
 | **I** | *diga* tranca |  | *digi* cadeado |  | *digu* trinco |
 | **U** | *duga* portão |  |  |  |  |
@@ -140,7 +140,7 @@ Lugar e fazer.
 | **I** | *diva* acesso | *dive* atalho | *divi* travessia | *divo* desvio | *divu* bloqueio |
 | **O** |  |  |  |  | *dovu* ponte |
 
-**Palavras maiores:** *davedu* acostamento, *devimabo* passeata, *devizare* semáforo, *divuvi* bloquear.
+**Palavras maiores:** *davedu* acostamento, *devigemi* carnaval, *devigube* skate, *devimabo* passeata, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Natureza
 
@@ -168,7 +168,7 @@ Lugar e forma.
 | **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
 | **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosugube* jiu-jítsu, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -244,7 +244,7 @@ Lugar e profundidade.
 | **I** |  | *diye* hospital | *diyi* clínica |  |  |
 | **O** | *doya* mesa | *doye* pronto-socorro |  |  |  |
 
-**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro, *diyedesi* alta médica, *doyasa* toalha de mesa, *doyase* jogo americano, *doyasi* guardanapo.
+**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro, *diyedesi* alta médica, *doyageba* sinuca, bilhar, *doyasa* toalha de mesa, *doyase* jogo americano, *doyasi* guardanapo.
 
 ## D-Z: Destino da alma
 

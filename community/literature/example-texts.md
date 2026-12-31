@@ -306,7 +306,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Gime gi uvema. | The game is very difficult. | O jogo é muito difícil. |
 | Abo ifu gime. | We won the game. | Nós ganhamos o jogo. |
 | Bo to ufi gime. | They lost the game. | Eles perderam o jogo. |
-| Ba gimo gimehi po bam boli. | I play chess with my son. | Eu jogo xadrez com meu filho. |
+| Ba gimevi gimehi po bam boli. | I play chess with my son. | Eu jogo xadrez com meu filho. |
 | Moba gi pi uvita. | The king is in danger. | O rei está em perigo. |
 | Davi gi uveta. | The road is very dangerous. | A estrada é muito perigosa. |
 | Tilo gi agesu. | The wind is very strong. | O vento está muito forte. |
@@ -457,7 +457,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kre ahizu vi bi te adi. | I am certain that she will arrive. | Eu tenho certeza de que ela vai chegar. |
 | Abo to tavo oxiko pe lumo. | We solved the problem without help. | Nós resolvemos o problema sem ajuda. |
 | Bi kahevi gori, la bi gorivi goge afemu. | She studies music and plays the piano very well. | Ela estuda música e toca piano muito bem. |
-| Bam boli mi gimo gimehi po ba. | My son wants to play chess with me. | Meu filho quer jogar xadrez comigo. |
+| Bam boli mi gimevi gimehi po ba. | My son wants to play chess with me. | Meu filho quer jogar xadrez comigo. |
 | Fa aniru boto pa dako gi bam bulo. | The tallest boy in the school is my brother. | O menino mais alto da escola é meu irmão. |
 | Da diso gi fe utifa efe devi. | This house is older than the street. | Esta casa é mais velha do que a rua. |
 | To ika ki ba to aisu veyu. | I forgot where I put the key. | Eu esqueci onde coloquei a chave. |
@@ -592,7 +592,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Eme. | Whatever. | Tanto faz. |
 | Te avu da. | I am going to do this. | Eu vou fazer isso. |
 | Ama eda afimu. | I hope it works out. | Tomara que dê certo. |
-| Luga pu bem gamo! | Congratulations on your birthday! | Parabéns pelo seu aniversário! |
+| Luga pu bem birogemi! | Congratulations on your birthday! | Parabéns pelo seu aniversário! |
 | Uku mi buhi priso po ba? | Do you want to have a coffee with me? | Quer tomar um café comigo? |
 | Emu eda, eti gi oti. | I need to go, it is already late. | Preciso ir, já está tarde. |
 
@@ -909,7 +909,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Sifu uka po ohilo pa tra Sisilia. | Black answers with the Sicilian Defense. | As pretas respondem com a defesa siciliana. |
 | Pruve avo boti la defu: da gi gale. | The knight attacks the queen and the rook: this is a fork. | O cavalo ataca a dama e a torre: isso é um garfo. |
 | Lizu galuvi pruve. | The bishop pins the knight. | O bispo crava o cavalo. |
-| Sifa geluvi uno defu: gola. | White sacrifices a rook: a brilliant move. | As brancas sacrificam uma torre: um lance brilhante. |
+| Sifa gelosavi uno defu: gola. | White sacrifices a rook: a brilliant move. | As brancas sacrificam uma torre: um lance brilhante. |
 | Boti avu moba haxu. | The queen gives check. | A dama dá xeque. |
 | Moba hu kre xadi pu eda: moba ira. | The king has no square to go to: checkmate. | O rei não tem casa para ir: xeque-mate. |
 
@@ -917,11 +917,11 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Pi ve uno goli, vami ma avu xeda. | On its first move, the pawn can go two squares. | No primeiro lance, o peão pode fazer um passo duplo. |
-| Uta, di avu ufu xedu. | After that, it goes only one square. | Depois, ele faz só o passo simples. |
-| Lo ufabito ma uka po xedi. | But the opponent can answer with en passant. | Mas o rival pode responder com en passant. |
-| Xedi kla gi pi goli uta xeda. | En passant is always on the move after the two-square advance. | O en passant é sempre no lance depois do passo duplo. |
-| Pi ifa xadu, vami gulevi: di ga boti. | On the last rank, the pawn is promoted: it becomes a queen. | Na última fileira, o peão promove: vira dama. |
+| Pi ve uno busogime, vami ma avu unibovi. | On its first move, the pawn can go two squares. | No primeiro lance, o peão pode fazer um passo duplo. |
+| Uta, di avu ufu unobovi. | After that, it goes only one square. | Depois, ele faz só o passo simples. |
+| Lo ufabito ma uka po izibovi. | But the opponent can answer with en passant. | Mas o rival pode responder com en passant. |
+| Izibovi kla gi pi busogime uta unibovi. | En passant is always on the move after the two-square advance. | O en passant é sempre no lance depois do passo duplo. |
+| Pi ifa xadu, vami gulasavi: di ga boti. | On the last rank, the pawn is promoted: it becomes a queen. | Na última fileira, o peão promove: vira dama. |
 
 ## The building site and the workshop · Dudi
 
@@ -1020,13 +1020,13 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ekibi to iko kuhonuso pi kiha. | The teacher wrote a sentence on the blackboard. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi nokikeyi. | He got a perfect score in mathematics. | Ele tirou nota dez em matemática. |
 
-## The final · Goda
+## The final · Itagime
 
 | Ikoki | English | Português |
 |---|---|---|
 | Gupi to gupive, la gebova to ehu. | The referee blew the whistle, and the crowd shouted. | O árbitro apitou, e a torcida gritou. |
-| Gepa to gidivi uni gepo, la to avu uno goba. | The striker dribbled past two defenders, and scored a goal. | O atacante driblou dois zagueiros, e fez um gol. |
-| Vume to ifu gode, la ti gimo goda. | The team won the semifinal, and now plays the final. | O time venceu a semifinal, e agora joga a final. |
+| Avobi to gidivi uni gepo, la to avu uno gebagaxo. | The striker dribbled past two defenders, and scored a goal. | O atacante driblou dois zagueiros, e fez um gol. |
+| Vume to ifu gode, la ti gimevi itagime. | The team won the semifinal, and now plays the final. | O time venceu a semifinal, e agora joga a final. |
 
 ## Morning on the pampas · Yane
 
@@ -1144,7 +1144,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Mi vedi, pu dobi ape duhe. | I want a ticket, to a city near the sea. | Quero uma passagem, para uma cidade perto do mar. |
+| Mi vadekopi, pu dobi ape duhe. | I want a ticket, to a city near the sea. | Quero uma passagem, para uma cidade perto do mar. |
 | Pu eke ote? | For which day? | Para qual dia? |
 | Ote duni, tune uno. | January twentieth. | Dia vinte de janeiro. |
 | Mabovido, lu veda? | Bus, or plane? | Ônibus, ou avião? |

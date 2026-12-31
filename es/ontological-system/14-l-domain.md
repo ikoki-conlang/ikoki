@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ Vínculos y habla.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* prensa | *lahe* canal | *lahi* comunicación | *laho* entrevista | *lahu* recado |
-| **E** | *leha* discurso | *lehe* charla | *lehi* presentación | *leho* anuncio | *lehu* lema |
+| **A** | *laha* prensa, medios | *lahe* canal | *lahi* comunicación | *laho* entrevista | *lahu* recado |
+| **E** | *leha* discurso | *lehe* charla, conferencia | *lehi* presentación | *leho* anuncio | *lehu* lema |
 | **I** | *liha* fama | *lihe* popularidad | *lihi* reputación | *liho* crítica | *lihu* escándalo |
-| **O** | *loha* público | *lohe* platea | *lohi* fan | *loho* oyente |  |
-| **U** | *luha* otaku | *luhe* geek | *luhi* miembro de un fandom | *luho* fan ocasional | *luhu* novato |
+| **O** | *loha* público, audiencia | *lohe* platea | *lohi* fan | *loho* oyente |  |
+| **U** | *luha* otaku |  | *luhi* miembro de un fandom |  | *luhu* novato, principiante |
 
-**Palabras más largas:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* presentador, *lehovi* anunciar, *lohedi* gradas, tribuna.
+**Palabras más largas:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* presentador, *lehovi* anunciar, *lohedi* gradas, tribuna, *lohisu* fan ocasional, *luhasu* geek, nerd.
 
 ## L-N: Religión y leyendas
 
@@ -204,13 +204,13 @@ Vínculos y lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laxa* competencia | *laxe* disputa | *laxi* concurso | *laxo* sorteo | *laxu* apuesta |
-| **E** | *lexa* finalista |  | *lexi* participante | *lexo* desertor |  |
+| **A** | *laxa* competencia |  | *laxi* concurso |  | *laxu* apuesta |
+| **E** |  |  |  | *lexo* desertor (quien abandona) |  |
 | **I** |  |  | *lixi* palabra que cae sobre alguien |  |  |
-| **O** | *loxa* competir | *loxe* disputar, contender | *loxi* concursar | *loxo* sortear | *loxu* apostar |
+| **O** |  | *loxe* disputar, contender |  | *loxo* sortear |  |
 | **U** | *luxa* monopolio |  | *luxi* competencia de mercado |  |  |
 
-**Palabras más largas:** *laxudi* casino.
+**Palabras más largas:** *laxavi* competir, *laxivi* concursar, disputar un puesto, *laxudi* casino, *laxuvi* apostar, *loxesi* disputa.
 
 
 ## L-Y: Redes sociales
@@ -234,7 +234,7 @@ Vínculos y altura.
 | **O** |  | *loze* magia, brujería | *lozi* bruja, brujo | *lozo* amuleto | *lozu* ancestro |
 | **U** |  |  | *luzi* luto, duelo | *luzo* dios, diosa | *luzu* fantasma |
 
-**Palabras más largas:** *lazebi* monje, *lazeda* monasterio, convento, *lazegori* órgano de tubos, *lazesa* catedral, *lazesu* capilla, *lazeti* misa, *lezagube* yoga, *lezavi* invocar, *lezisu* superstición, *lezoda* catacumba, *lezodi* cementerio, *lezosa* sarcófago, *lezosi* lápida, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzogaxo* talento, *luzogaxobi* genio, *luzohi* mitología, *luzokezi* epopeya.
+**Palabras más largas:** *lazebi* monje, *lazeda* monasterio, convento, *lazegori* órgano de tubos, *lazesa* catedral, *lazesu* capilla, *lazeti* misa, *lezagube* yoga, *lezavi* invocar, *lezisu* superstición, *lezoda* catacumba, *lezodi* cementerio, *lezosa* sarcófago, *lezosi* lápida, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *lozikezi* alta fantasía, fantasía épica, *luzogaxo* talento, *luzogaxobi* genio, *luzohi* mitología, *luzokezi* epopeya.
 
 ## L-F: Lo que sujeta
 

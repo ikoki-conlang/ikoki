@@ -297,7 +297,7 @@
 | Gime gi uvema. | このゲームはとても難しいです。 |
 | Abo ifu gime. | 私たちは試合に勝ちました。 |
 | Bo to ufi gime. | 彼らは試合に負けました。 |
-| Ba gimo gimehi po bam boli. | 私は息子とチェスをします。 |
+| Ba gimevi gimehi po bam boli. | 私は息子とチェスをします。 |
 | Moba gi pi uvita. | キングが危険です。 |
 | Dave gi uveta. | 道はとても危ないです。 |
 | Tilo gi agesu. | 風はとても強いです。 |
@@ -448,7 +448,7 @@
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 |
 | Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 |
 | Bi kahevi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 |
-| Bam boli mi gimo gimehi po ba. | 息子は私とチェスをしたがっています。 |
+| Bam boli mi gimevi gimehi po ba. | 息子は私とチェスをしたがっています。 |
 | Fa aniru boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 |
 | Da diso gi fe utifa efe devi. | この家は通りより古いです。 |
 | To ika ki ba to aisu veyu. | かぎをどこに置いたか忘れました。 |

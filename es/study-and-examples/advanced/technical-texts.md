@@ -145,7 +145,7 @@
 | Di nolavi, po ze nuni. | Rompe, con volumen negociado alto. |
 | Ba ogi usati pa nili. | Espero el cierre de la vela. |
 | Niyi aru pi nuti duno ono. | La señal de entrada surge en el gráfico de quince. |
-| Ba ikri nena. | Compro un lote. |
+| Ba ikri nenesa. | Compro un lote. |
 | Ba aisu nitu zos nelu. | Pongo el stop loss debajo del soporte de precio. |
 | Nema eyi: da to gi nolu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
@@ -180,8 +180,8 @@
 |---|---|
 | Sifa agi gima. | Las blancas empiezan la partida. |
 | Sifu uka po ohilo pa tra Sisilia. | Las negras responden con la defensa siciliana. |
-| Pruve avo boti la defu: da gi gale. | El caballo ataca la dama y la torre: esto es una horquilla. |
+| Pruve avo boti la defu: da gi unixeva. | El caballo ataca la dama y la torre: esto es una horquilla. |
 | Lizu galuvi pruve. | El alfil clava el caballo. |
-| Sifa geluvi uno defu: gola. | Las blancas sacrifican una torre: una jugada brillante. |
+| Sifa gelosavi uno defu: golesa. | Las blancas sacrifican una torre: una jugada brillante. |
 | Boti avu moba haxu. | La dama da jaque. |
 | Moba hu kre xadi pu eda: moba ira. | El rey no tiene casilla adonde ir: jaque mate. |

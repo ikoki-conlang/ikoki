@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Persona y persona.
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* hija |  |  |  |  |
 
-**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibekeyi* psicología, *bibenesu* estrés, *bibetoli* trauma, *bibezare* razón.
+**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibegime* rompecabezas, *bibekeyi* psicología, *bibenesu* estrés, *bibetoli* trauma, *bibezare* razón.
 
 
 ## B-M: Valores
@@ -128,7 +128,7 @@ Persona y hacer.
 | **O** | *bova* correr | *bove* saltar | *bovi* caminar | *bovo* caminar despacio |  |
 | **U** | *buva* patear |  | *buvi* pisar, paso | *buvo* hígado | *buvu* oler |
 
-**Palabras más largas:** *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso, *buvobeha* hepatitis, *buvuri* albahaca.
+**Palabras más largas:** *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* cinta de correr, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *bovigube* caminata, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso, *buvobeha* hepatitis, *buvuri* albahaca.
 
 ## B-R: Salud y vida
 
@@ -142,7 +142,7 @@ Persona y vida.
 | **O** |  | *bore* infección |  |  | *boru* fiebre |
 | **U** | *bura* herida | *bure* remedio, medicina | *buri* síntoma |  | *buru* cirugía |
 
-**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *berikopi* certificado médico, *berivimo* atención médica, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
+**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *berikopi* certificado médico, *berivimo* atención médica, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birogemi* cumpleaños, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
 
 ## B-S: El cuerpo por fuera
 
@@ -156,7 +156,7 @@ Persona y forma.
 | **O** | *bosa* cabeza |  | *bosi* ojo |  |  |
 | **U** |  |  |  | *buso* mano |  |
 
-**Palabras más largas:** *basadi* ingle, *basegori* armónica, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosavibe* capucha, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosibi* observador, observadora, espectador, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busonesu* puñado, *busonesuvi* arrugar papel, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
+**Palabras más largas:** *basadi* ingle, *basegori* armónica, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegeba* fútbol, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosavibe* capucha, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosibi* observador, observadora, espectador, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busobeva* lanzamiento (en deportes), *busogime* jugada, movimiento, *busogube* karate, *busonesu* puñado, *busonesuvi* arrugar papel, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
 
 ## B-F: Rostro y espalda
 
@@ -183,7 +183,7 @@ Persona y habla.
 | **O** |  | *bohe* pellizcar |  | *boho* hacer cosquillas | *bohu* brazo |
 | **U** | *buha* beber de un trago |  | *buhi* beber |  | *buhu* beber a sorbos, sorbo |
 
-**Palabras más largas:** *behadovu* contagio, *behakohi* diagnóstico, *behakohivi* diagnosticar, *behapilo* secreción, *behibi* cantante, *bihari* piraña, *bihepabe* hisopo, bastoncillo, *bihihi* hipo, *bohuplefri* abrazar, *bohusu* muñeca (de la mano), *bohuvi* hacer flexiones, flexión de brazos, *bohuvibe* blusa, *bohuyudo* axila, *buhisu* pajita, popote, sorbete.
+**Palabras más largas:** *behadovu* contagio, *behakohi* diagnóstico, *behakohivi* diagnosticar, *behapilo* secreción, *behibi* cantante, *bihari* piraña, *bihepabe* hisopo, bastoncillo, *bihihi* hipo, *bohugeba* voleibol, *bohuplefri* abrazar, *bohusu* muñeca (de la mano), *bohuvi* hacer flexiones, flexión de brazos, *bohuvibe* blusa, *bohuyudo* axila, *buhisu* pajita, popote, sorbete.
 
 
 ## B-N: Tíos, primos, suegros y padrinos

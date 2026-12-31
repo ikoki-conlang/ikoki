@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -94,7 +94,7 @@ Knowledge and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaba* science fiction | *kabe* high fantasy | *kabi* fiction | *kabo* horror (genre) | *kabu* slice of life |
+| **A** | *kaba* science fiction |  | *kabi* fiction |  | *kabu* slice of life |
 | **E** | *keba* hero, heroine | *kebe* protagonist | *kebi* character | *kebo* supporting character | *kebu* villain |
 | **I** |  |  | *kibi* computer equipment |  |  |
 | **O** | *koba* season (of a series) | *kobe* episode | *kobi* scene | *kobo* excerpt | *kobu* subtitle |
@@ -115,7 +115,7 @@ Knowledge and feeling.
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
 | **U** | *kuma* translation | *kume* illusion | *kumi* unconscious |  |  |
 
-**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedave* planning, *kimedeba* ideology, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *kumabi* translator, interpreter, *kumavi* to translate.
+**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedave* planning, *kimedeba* ideology, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
 
 ## K-G: Publications
 

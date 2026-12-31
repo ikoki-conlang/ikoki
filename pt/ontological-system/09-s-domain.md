@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma e conhecimento.
 | **O** | *soka* espelho | *soke* desenhista |  | *soko* desenhar | *soku* filme |
 | **U** |  |  |  | *suko* tela | *suku* fotógrafo |
 
-**Palavras maiores:** *sakubu* figurante, *sekikuho* sinal, símbolo, *sekivu* rabiscar, rabisco, *sikedumo* estúdio, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
+**Palavras maiores:** *sakubu* figurante, *sekikezi* história em quadrinhos, quadrinhos, gibi, *sekikuho* sinal, símbolo, *sekisoku* anime, *sekivu* rabiscar, rabisco, *sikedumo* estúdio, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
 
 ## S-B: Física
 
@@ -119,8 +119,8 @@ Forma e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sava* escultura |  | *savi* arte visual |  | *savu* colagem |
-| **E** | *seva* anime | *seve* desenho animado | *sevi* história em quadrinhos, quadrinhos, gibi | *sevo* mangá | *sevu* pintura |
-| **I** | *siva* cosplay | *sive* fanart, arte de fã | *sivi* criação de fã | *sivo* fanfic, história de fã | *sivu* meme |
+| **E** |  | *seve* desenho animado |  | *sevo* mangá | *sevu* pintura |
+| **I** | *siva* cosplay |  | *sivi* criação de fã |  | *sivu* meme |
 | **O** |  | *sove* pintar, um quadro |  | *sovo* fazer gravura, gravar em madeira ou metal |  |
 | **U** |  |  |  |  | *suvu* tirinha |
 
@@ -178,7 +178,7 @@ Forma e lugar.
 | **I** | *sida* brita |  | *sidi* asfalto |  | *sidu* cal |
 | **O** |  |  | *sodi* ponta |  |  |
 
-**Palavras maiores:** *sodivavo* garfo.
+**Palavras maiores:** *sodigeba* escanteio, *sodivavo* garfo.
 
 ## S-L: Composição
 

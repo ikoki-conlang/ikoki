@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.066a_
+_Versão 0.067a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ Matéria e forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* ouro |
 
-**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasodori* espinafre, *pasogori* instrumento de metal, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia, *posupuze* trompete.
+**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasodori* espinafre, *pasogaxo* medalha, *pasogori* instrumento de metal, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia, *posupuze* trompete.
 
 ## P-F: Limpeza
 
@@ -213,7 +213,7 @@ Matéria e vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** | *pula* jato | *pule* óleo |  |  |  |
 
-**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *peligeba* granizo, *pelipodu* iceberg, *pilobi* encanador, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *pilopozavi* cozinhar no vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *piluvi* respingar, *polosi* funil, *pulavi* enxaguar, *puleprane* azeitona, *pulepriko* tinta a óleo.
+**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *peligeba* granizo, *peligube* hóquei, *pelipodu* iceberg, *pilobi* encanador, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *pilopozavi* cozinhar no vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *piluvi* respingar, *polosi* funil, *pulavi* enxaguar, *puleprane* azeitona, *pulepriko* tinta a óleo.
 
 ## P-X: Posição na disputa
 

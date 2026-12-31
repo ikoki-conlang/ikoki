@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -167,7 +167,7 @@ Time and place.
 | **O** | *toda* cloud | *tode* fog, mist |  | *todo* breeze | *todu* autumn, fall |
 | **U** | *tuda* blizzard |  |  | *tudo* snow |  |
 
-**Longer words:** *tudogeba* snowball, *tudova* avalanche.
+**Longer words:** *tudogeba* snowball, *tudogube* skiing, *tudogubevi* to ski, *tudova* avalanche.
 
 ## T-L: Wind, rain and lightning
 

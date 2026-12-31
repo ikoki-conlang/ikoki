@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Lugar y persona.
 | **O** | *doba* parque |  | *dobi* ciudad | *dobo* plaza |  |
 | **U** | *duba* cuadra, manzana (de casas) | *dube* terreno | *dubi* patio trasero | *dubo* isla | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *dabebamo* derecho constitucional, *dabebeha* epidemia, *dabedela* provincia, *dabegeru* himno nacional, himno, *dabehuko* embajador, *dabehukodi* embajada, *dabekahe* pasaporte, *dabeplasibi* inmigrante, *debaboru* calentamiento global, *debakapo* mapamundi, *debakeyi* física, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* alcaldía, municipalidad, *dobimoba* alcalde, *dobipedi* municipio, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
+**Palabras más largas:** *dabebamo* derecho constitucional, *dabebeha* epidemia, *dabedela* provincia, *dabegeru* himno nacional, himno, *dabehuko* embajador, *dabehukodi* embajada, *dabekahe* pasaporte, *dabeplasibi* inmigrante, *debaboru* calentamiento global, *debakapo* mapamundi, *debakeyi* física, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* alcaldía, municipalidad, *dobimoba* alcalde, *dobipedi* municipio, *dobivido* tranvía, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -112,7 +112,7 @@ Lugar y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daga* estadio | *dage* piscina | *dagi* cancha | *dago* gimnasio (de pesas) |  |
+| **A** | *daga* estadio | *dage* piscina | *dagi* cancha |  |  |
 | **E** | *dega* techo, tejado | *dege* gimnasio |  | *dego* manija de puerta |  |
 | **I** | *diga* tranca |  | *digi* candado |  | *digu* pestillo |
 | **U** | *duga* portón |  |  |  |  |
@@ -140,7 +140,7 @@ Lugar y hacer.
 | **I** | *diva* acceso | *dive* atajo | *divi* travesía | *divo* desvío | *divu* bloqueo |
 | **O** |  |  |  |  | *dovu* puente |
 
-**Palabras más largas:** *davedu* arcén, banquina, *devimabo* marcha de protesta, manifestación, *devizare* semáforo, *divuvi* bloquear.
+**Palabras más largas:** *davedu* arcén, banquina, *devigemi* carnaval, *devigube* patineta, skate, *devimabo* marcha de protesta, manifestación, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Naturaleza
 
@@ -168,7 +168,7 @@ Lugar y forma.
 | **O** | *dosa* escalera | *dose* sofá |  |  | *dosu* suelo, piso |
 | **U** | *dusa* pasillo | *duse* cama |  |  | *dusu* escalón |
 
-**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *desipaso* bisagra, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokopi* escritura de un inmueble, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disoproda* caracol, *disoprodaki* molusco, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosudumo* sótano, *dosupema* secador de piso, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dosuvoni* trapo de piso, *dusesa* litera, *dusevibe* pijama, *dusevoni* sábana.
+**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *desipaso* bisagra, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokopi* escritura de un inmueble, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disoproda* caracol, *disoprodaki* molusco, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosudumo* sótano, *dosugube* jiu-jitsu, *dosupema* secador de piso, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dosuvoni* trapo de piso, *dusesa* litera, *dusevibe* pijama, *dusevoni* sábana.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 
@@ -244,7 +244,7 @@ Lugar y profundidad.
 | **I** |  | *diye* hospital | *diyi* clínica |  |  |
 | **O** | *doya* mesa | *doye* sala de urgencias |  |  |  |
 
-**Palabras más largas:** *deyavi* rescatar, *deyovi* chocar, colisionar, *diyedesi* alta médica, *doyasa* mantel, *doyase* mantel individual, *doyasi* servilleta.
+**Palabras más largas:** *deyavi* rescatar, *deyovi* chocar, colisionar, *diyedesi* alta médica, *doyageba* billar, *doyasa* mantel, *doyase* mantel individual, *doyasi* servilleta.
 
 ## D-Z: Destino del alma
 

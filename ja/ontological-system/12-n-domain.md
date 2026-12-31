@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.066a_
+_バージョン0.067a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ _バージョン0.066a_
 | **O** | *noka* 千の位 | *noke* 百の位 | *noki* 数 | *noko* 十の位 | *noku* 数字（一桁） |
 | **U** |  |  |  |  | *nuku* ひとつまみ |
 
-**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokikeyi* 数学、*nokikopi* カード（記録用）。
+**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokigaxo* 抽選、*nokikeyi* 数学、*nokikopi* カード（記録用）。
 
 ## N-B：経済
 
@@ -98,7 +98,7 @@ _バージョン0.066a_
 | **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 | *nomu* 客、買い手 |
 | **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemakopi* 値札、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
+**もっと長い単語：** *namedosu* 証拠金、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemakopi* 値札、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
 
 ## N-G：信号と通信
 
@@ -147,7 +147,7 @@ _バージョン0.066a_
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 | *nuse* 一そろい、集まり |  | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusovoma* リーダー。
+**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusobi* 参加者、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusovoma* リーダー。
 
 ## N-F：数学
 
@@ -180,13 +180,12 @@ _バージョン0.066a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nana* レバレッジ | *nane* 証拠金 | *nani* 取引サイズ |  | *nanu* ポジションなし |
-| **E** | *nena* ロット（取引単位） | *nene* ミニロット | *neni* 取引の単位 | *neno* ポイント（価格の） | *nenu* ピップ |
+| **A** | *nana* レバレッジ |  | *nani* 取引サイズ |  | *nanu* ポジションなし |
+| **E** |  | *nene* ミニロット |  | *neno* ポイント（価格の） |  |
 | **I** | *nina* 資産の最高点 |  | *nini* 資産曲線 |  | *ninu* ドローダウン |
-| **O** | *nona* ロング（買い持ち） |  | *noni* ポジションを持たないこと |  | *nonu* ショート（売り持ち） |
-| **U** | *nuna* 流動性 |  | *nuni* 出来高 | *nuno* スリッページ | *nunu* スプレッド（価格差） |
+| **U** | *nuna* 流動性 |  | *nuni* 出来高 |  | *nunu* スプレッド（価格差） |
 
-**もっと長い単語：** *nanavi* レバレッジをかける、*nanuvi* ポジションをすべて閉じる。
+**もっと長い単語：** *nanavi* レバレッジをかける、*nanuti* ポジションを持たないこと、*nanuvi* ポジションをすべて閉じる、*nenesa* ロット（取引単位）、*nenesi* 取引の単位、*nenosu* ピップ、*nunusa* スリッページ。
 
 ## N-D：金融市場
 

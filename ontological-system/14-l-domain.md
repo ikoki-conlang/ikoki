@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ Links and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* press | *lahe* channel | *lahi* communication | *laho* interview | *lahu* message |
-| **E** | *leha* speech | *lehe* lecture | *lehi* presentation | *leho* advertisement | *lehu* motto |
+| **A** | *laha* press, media | *lahe* channel, canal | *lahi* communication | *laho* interview | *lahu* message (to pass on) |
+| **E** | *leha* speech | *lehe* lecture, talk | *lehi* presentation | *leho* advertisement, announcement | *lehu* motto |
 | **I** | *liha* fame | *lihe* popularity | *lihi* reputation | *liho* criticism | *lihu* scandal |
-| **O** | *loha* audience | *lohe* audience | *lohi* fan | *loho* listener |  |
-| **U** | *luha* otaku | *luhe* geek | *luhi* fandom member | *luho* casual fan | *luhu* newbie |
+| **O** | *loha* audience, public | *lohe* audience (in a theater) | *lohi* fan, admirer | *loho* listener |  |
+| **U** | *luha* otaku |  | *luhi* fandom member |  | *luhu* newbie, beginner |
 
-**Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce, *lohedi* bleachers, grandstand.
+**Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce, *lohedi* bleachers, grandstand, *lohisu* casual fan, *luhasu* geek, nerd.
 
 ## L-N: Religion and legends
 
@@ -204,13 +204,13 @@ Links and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laxa* competition | *laxe* dispute | *laxi* public contest | *laxo* raffle | *laxu* bet |
-| **E** | *lexa* finalist |  | *lexi* participant | *lexo* quitter |  |
+| **A** | *laxa* competition |  | *laxi* public contest |  | *laxu* bet |
+| **E** |  |  |  | *lexo* quitter, dropout |  |
 | **I** |  |  | *lixi* word that falls upon someone |  |  |
-| **O** | *loxa* to compete | *loxe* to contend | *loxi* to compete for a position | *loxo* to draw lots | *loxu* to bet |
+| **O** |  | *loxe* to contend |  | *loxo* to draw lots, to raffle |  |
 | **U** | *luxa* monopoly |  | *luxi* market competition |  |  |
 
-**Longer words:** *laxudi* casino.
+**Longer words:** *laxavi* to compete, *laxivi* to compete for a position, to take a competitive exam, *laxudi* casino, *laxuvi* to bet, *loxesi* dispute, contest.
 
 
 ## L-Y: Social media
@@ -234,7 +234,7 @@ Links and height.
 | **O** |  | *loze* magic, witchcraft | *lozi* witch | *lozo* amulet | *lozu* ancestor (revered) |
 | **U** |  |  | *luzi* mourning | *luzo* god, goddess | *luzu* ghost |
 
-**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazegori* pipe organ, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezagube* yoga, *lezavi* to summon, *lezisu* superstition, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzogaxo* talent, *luzogaxobi* genius, *luzohi* mythology, *luzokezi* epic.
+**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazegori* pipe organ, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezagube* yoga, *lezavi* to summon, *lezisu* superstition, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *lozikezi* high fantasy, *luzogaxo* talent, *luzogaxobi* genius, *luzohi* mythology, *luzokezi* epic.
 
 ## L-F: What holds things
 

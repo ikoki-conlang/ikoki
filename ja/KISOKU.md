@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.066a。パブリックドメイン（CC0）。
+バージョン0.067a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -192,7 +192,7 @@
 - *-si* 物、*-bi* 人、*-di* 場所、*-ti* 時、*-hi* 音・情報、*-vi* 動作、*-ri* 命、*-ki* 類。語尾の母音は大きさです：*a* 大きい、*i* ふつう、*u* 小さい。
 - 語彙の単語に *-vi* をつけると動作になります：*gori* 音楽、*gorivi* 演奏する。
 - よく使う動詞は、家族に場所があれば、*-vi* なしの二音節でかまいません：*buhi* 飲む、*boye* 泣く、*luti* 訪ねる。語根の近くに場所がなければ、長いままです：*kahevi* 勉強する、*vadevi* 旅行する。
-- **A から O へ、名詞が動作になります。** いくつかの家族では、名詞の最初の母音が A で、動作は O です。最後の母音は変わりません：*laxu* 賭け、*loxu* 賭ける。これは家族全体の決まりで、一語だけには使いません。O の列が空いていたところだけです。
+- **A から O へ、名詞が動作になります。** いくつかの家族では、名詞の最初の母音が A で、動作は O です。最後の母音は変わりません：*laxu* 賭け、*laxuvi* 賭ける。これは家族全体の決まりで、一語だけには使いません。O の列が空いていたところだけです。
 - この入れかわりがある家族：H-N 言うこと、L-X 争い、M-Y 心の内側、S-V 芸術。
 - 使えない語尾は、語根 CVCV の最後の子音で決まります。B：*s、t、r*。D：*s、b、r*。F：*t*。M：*b、r*。R：*s、d*。T：*d*。V：*s*。語根が VCV なら、どの語尾もつけられます：*eruda*、*eduhi*。二つのチームをまぜる単語にも、どの語尾もつけられます：*vodisi*、*bebira*。例外は二つあります：*varusa* ホース、*pavisi* 磁器。
 - 動物の語尾 *-t* は、性別と年を示します：*-ta* めす、*-to* おす、*-tu* 子ども。
@@ -439,7 +439,7 @@
   待つ、願う：*ogi* 待つ、*ipli* 希望する。
   傷つける、痛む：*irba* 傷つける、*eribovi* 痛む。
   取る、飲む：*ukri* つかむ、*uda* 持っていく、*buhi* 飲む。お風呂に入るのは *avu praba*。試す：*prukivi* 味見する、*vohevi* 試してみる。証明する：*aika*。
-  ふれる、鳴る、打つ：*ufri* さわる、*gorivi* 楽器を演奏する、*ebru* 鳴る（鐘、電話）、*govavi* 打つ、*badevi* 心臓が打つ。遊ぶのは *ohi*、ゲームをするのは *gimo*。
+  ふれる、鳴る、打つ：*ufri* さわる、*gorivi* 楽器を演奏する、*ebru* 鳴る（鐘、電話）、*govavi* 打つ、*badevi* 心臓が打つ。遊ぶのは *ohi*、ゲームをするのは *gimevi*。
   続く、出る、放す：*iti* 続く、*isa* 出る、*irfu* 放す、*odia* 見捨てる。許すのは *imo*、やめるのは *iga*。
   勘定、口座、計算：*nome* 払う勘定、*naye* 銀行の口座、*niki* 計算。点、音、札：*kudi* 学校の点、*gihi* 音符、*namo* お札。手紙、文字、カード：*kiso* 手紙、*kehu* 文字、*gimosi* トランプ。
   ろうそく、流れ、網、銀行、軽い：*zuro* ろうそく、*nili* 相場のローソク足、*yele* 川の流れ、*sute* 電流、*kena* ネットワーク、*duha* 銀行、*dasu* ベンチ、*zare* 光、*uzisa* 軽い、*abisu* 明るい。
@@ -509,8 +509,8 @@
 ### K：知識
 
 - K は知識です：知っていること、書くこと、プログラムすること。
-- **K-B**、フィクション、知識＋人。A：*kaba* SF、*kabe* ハイファンタジー、*kabi* フィクション、*kabo* ホラー、*kabu* 日常系。E：*keba* ヒーロー、*kebe* 主人公、*kebi* 登場人物、*kebo* 脇役、*kebu* 悪役。I：*kibi* コンピューター機器。O：*koba* シーズン（番組の）、*kobe* エピソード、*kobi* 場面、*kobo* 抜粋、*kobu* 字幕。U：*kuba* コメディー、*kube* 冒険もの、*kubi* ジャンル（物語の）、*kubo* ドラマ、*kubu* 悲劇。
-- **K-B**、フィクションの A の列は、私たちの世界から遠いものから近いものへ：*kaba* SF、*kabe* ハイファンタジー、*kabi* フィクション、*kabo* ホラー、*kabu* 日常系。
+- **K-B**、フィクション、知識＋人。A：*kaba* SF、*kabi* フィクション、*kabu* 日常系。E：*keba* ヒーロー、*kebe* 主人公、*kebi* 登場人物、*kebo* 脇役、*kebu* 悪役。I：*kibi* コンピューター機器。O：*koba* シーズン（番組の）、*kobe* エピソード、*kobi* 場面、*kobo* 抜粋、*kobu* 字幕。U：*kuba* コメディー、*kube* 冒険もの、*kubi* ジャンル（物語の）、*kubo* ドラマ、*kubu* 悲劇。
+- **K-B**、フィクションの A の列は、私たちの世界から遠いものから近いものへ：*kaba* SF、*lozikezi* ハイファンタジー、*kabi* フィクション、*omakezi* ホラー、*kabu* 日常系。
 - **K-D**、勉強、知識＋場所。A：*kada* 哲学、*kadi* 教科、*kadu* 化学。E：*kede* 医学、*kedo* 地理。I：*kida* 博士課程、*kidi* 大学の学部課程、*kidu* 小・中学校の課程。O：*kode* 専門家、*kodo* 初心者。U：*kuda* 満点、*kudi* 成績、*kudu* 落第。
 - **K-F**、ブランドと名前、知識＋比較。A：*kafa* 紋章、*kafe* ロゴ、*kafi* 商標、*kafo* 略語（頭文字）。E：*kefa* 名字、*kefe* 表、*kefi* あだ名、*kefo* プロセッサー。O：*kofe* 試作品、*kofo* 署名。
 - **K-G**、出版物、知識＋リズム。A：*kaga* コレクション、*kagi* 出版物、*kagu* 下書き。E：*kege* 編集者、*kego* 校正者。I：*kiga* 報告書、*kigi* 語り、*kigu* 見出し。O：*koge* 中編小説、*kogo* 短編小説。U：*kuga* 脚本、*kugi* 筋書き、*kugu* あらすじ。
@@ -573,19 +573,19 @@
 - G はリズムのあるものです：音楽、ゲーム、物事の進み方。
 - **楽器の鍵**は、オーケストラの楽譜の上から下への順です：A 木管、E 金管、I 打楽器、O 鍵盤、U 弦。
 - 仕事、裁縫、スポーツ、流行、軍事には、母音の鍵がありません。そこでは列ごとに話題があり、最後の母音が測ります。
-- **G-B**、スポーツ（基本）、リズム＋人。A：*gaba* 選手権、*gabe* トーナメント、*gabi* 筋力トレーニング、*gabo* 練習、*gabu* 準備運動。E：*geba* ボール、*gebe* 監督、*gebi* 運動選手、*gebo* ファン（スポーツの）、*gebu* 控え選手。I：*giba* バスケットボール、*gibe* サッカー、*gibi* 反則、*gibo* テニス、*gibu* 卓球。O：*goba* ゴール（得点）、*gobe* キック、*gobi* プレー、*gobo* パス、*gobu* 鐘。U：*guba* 競走、*gube* スポーツ、*gubi* 運動、*gubo* 散歩、*gubu* ストレッチ。
-- **G-D**、競技とプレー、リズム＋場所。A：*gada* 登山、*gade* スキー、*gadi* アドベンチャースポーツ、*gado* スケートボード、*gadu* サーフィン。E：*geda* 空手、*gede* カポエイラ、*gedi* 武道、*gedo* 柔道、*gedu* 柔術。I：*gida* ヘディング、*gide* シュート、*gidi* ドリブル、*gido* フィギュア、*gidu* スライディングタックル。O：*goda* 決勝、*gode* 準決勝、*godi* 回戦、*godo* 準々決勝、*godu* 決勝トーナメント。U：*guda* メリーゴーラウンド、*gudi* ぶらんこ、*gudu* ヨーヨー。
+- **G-B**、スポーツ（基本）、リズム＋人。A：*gaba* 選手権、*gabi* 筋力トレーニング、*gabu* 準備運動。E：*geba* ボール、*gebe* 監督、*gebo* ファン（スポーツの）。I：*giba* バスケットボール、*gibi* 反則、*gibu* 卓球。O：*gobe* キック、*gobo* パス、*gobu* 鐘。U：*guba* 競走、*gube* スポーツ、*gubi* 運動、*gubu* ストレッチ。
+- **G-D**、競技とプレー、リズム＋場所。A：*gada* 登山、*gadi* アドベンチャースポーツ、*gadu* サーフィン。E：*gede* カポエイラ、*gedo* 柔道。I：*gida* ヘディング、*gidi* ドリブル、*gido* フィギュア、*gidu* スライディングタックル。O：*gode* 準決勝、*godo* 準々決勝。U：*guda* メリーゴーラウンド、*gudi* ぶらんこ、*gudu* ヨーヨー。
 - **G-F**、リズム・旋律・音階、リズム＋比較。A：*gafa* チャンピオン、*gafi* リズム。I：*gifa* 半音階、*gifi* 音階、*gifu* アルペジオ。U：*gufa* 上行する旋律、*gufi* メロディー、*gufu* 下行する旋律。
 - **G-G**、楽器、リズム＋リズム。A：*gaga* フルート、*gagi* 管楽器、*gagu* ファゴット。E：*gege* ホルン、*gego* トロンボーン。I：*giga* シンバル、*gigi* 打楽器、*gigu* バスドラム。O：*goge* ピアノ、*gogo* アコーディオン。U：*guga* バイオリン、*gugi* 弦楽器、*gugu* コントラバス。
 - **G-H**、声と音符、リズム＋話すこと。A：*gaha* ソプラノ、*gahi* 声種（合唱の）、*gahu* バス（声）。I：*giha* 高い音、*gihi* 音（音符の）、*gihu* 低い音。U：*guha* 上主音、*guhi* 音度、*guhu* 導音。
 - **G-K**、計画の実行、リズム＋知識。A：*gaka* 発案、*gaki* 組織、*gaku* 見直し。E：*geke* 点検、*geko* 確認。I：*gika* 優秀さ、*giki* 成果、*giku* 試験。O：*goke* 技能。U：*guka* 実行。
-- **G-L**、チェスの対局、リズム＋つながり。どの駒もほかの駒とつながる。A：*gala* コンビネーション（チェス）、*gale* フォーク（チェス）、*gali* 戦術、*galo* 串刺し（チェス）、*galu* ピン（チェス）。E：*gela* 駒を取ること、*gele* 得な交換（チェス）、*geli* 駒の交換、*gelo* ギャンビット、*gelu* 捨て駒。I：*gila* 勝ちの局面、*gile* 優勢の局面、*gili* 互角の局面、*gilo* 劣勢の局面、*gilu* 負けの局面。O：*gola* 妙手（チェス）、*gole* 好手（チェス）、*goli* 手（チェスの）、*golo* 疑問手（チェス）、*golu* 大悪手（チェス）。U：*gula* パスポーン、*gule* ポーンの昇格、*guli* ポーンの形、*gulo* 重なったポーン、*gulu* 孤立ポーン。
-- **G-M**、パーティー・遊び・おでかけ、リズム＋気持ち。A：*gama* フェスティバル、*game* カーニバル、*gami* 観光、*gamo* 誕生日、*gamu* 乾杯。E：*gema* 舞踏会、*gemi* パーティー、*gemo* 踊る、*gemu* 踊り手。I：*gima* 試合、*gime* ゲーム、*gimo* 遊ぶ（ゲームをする）、*gimu* プレーヤー。O：*goma* 踊り、*gome* 遠足、*gomi* お出かけ、*gomo* 出かける（遊びに）、*gomu* 観光客。U：*guma* たこ（遊び）、*gumi* 人形、*gumo* おもちゃ、*gumu* こま。
+- **G-L**、チェスの対局、リズム＋つながり。どの駒もほかの駒とつながる。A：*gala* コンビネーション（チェス）、*gali* 戦術、*galu* ピン（チェス）。E：*gele* 得な交換（チェス）、*gelo* ギャンビット。I：*gila* 勝ちの局面、*gili* 互角の局面、*gilu* 負けの局面。O：*gole* 好手（チェス）、*golo* 疑問手（チェス）。U：*gula* パスポーン、*guli* ポーンの形、*gulu* 孤立ポーン。
+- **G-M**、パーティー・遊び・おでかけ、リズム＋気持ち。A：*gama* フェスティバル、*gami* 観光、*gamu* 乾杯。E：*gemi* パーティー、*gemo* 踊る。I：*gima* 試合、*gime* ゲーム、*gimu* プレーヤー。O：*goma* 踊り、*gome* 遠足、*gomo* 出かける（遊びに）。U：*guma* たこ（遊び）、*gumi* 人形、*gumo* おもちゃ、*gumu* こま。
 - **G-N**、生の音楽、リズム＋量。A：*gana* オーケストラ、*gani* 合奏団、*ganu* 独奏。E：*gene* バンジョー、*geno* ビリンバウ。I：*gina* ロック（音楽）、*gini* 音楽のジャンル、*ginu* ワルツ。O：*gone* アコースティックギター、*gono* ギター。U：*guna* ショー、*guni* ライブ、*gunu* 即興。
-- **G-P**、試合：得点・チーム・審判、リズム＋物質。A：*gapa* 記録（最高の）、*gape* メダル、*gapi* 得点、*gapo* 引き分け、*gapu* 敗退。E：*gepa* フォワード、*gepi* ミッドフィルダー、*gepo* ディフェンダー、*gepu* ゴールキーパー。I：*gipa* ボクシング、*gipe* 陸上競技、*gipi* 水泳、*gipo* 自転車競技、*gipu* ゴルフ。O：*gopa* ラグビー、*gope* ハンドボール、*gopi* バレーボール。U：*gupa* 退場（レッドカード）、*gupe* ペナルティーキック、*gupi* 審判、*gupo* コーナーキック、*gupu* スローイン。
-- **G-R**、音楽：作品・作る人・ボードゲーム、リズム＋命。A：*gara* 指揮者、*gari* 音楽家、*garu* 楽器。E：*gero* サビ、*geru* 歌。I：*giri* スタミナ、*giru* 節（歌の）。O：*gore* 電子キーボード、*gori* 音楽、*goro* タンバリン。U：*gura* テレビゲーム、*gure* 盤（ゲームの）、*guri* トランプ、*guro* パズル、*guru* さいころ。
-- **G-S**、スタイルと流行、リズム＋形。好みのリズム。A：*gasu* 習慣。E：*gese* 上品さ、*geso* スタイル。I：*gisa* 新しさ、*gisi* ファッション、*gisu* すたれること。O：*gose* 伝統的な、*goso* クラシックな。U：*gusa* ボウリング、*gusi* 射的、*guso* ダーツ。
-- **G-T**、音楽の形式、リズム＋時間。A：*gata* オペラ、*gati* 楽曲、*gatu* 前奏曲。E：*gete* 対位法、*geto* ホモフォニー。I：*gita* 近代音楽、*giti* 時代様式、*gitu* バロック。O：*gote* バラード、*goto* 夜想曲。U：*guta* 野球、*gute* ホッケー、*guti* バット（球技の）、*guto* ビリヤード、*gutu* 太鼓。
+- **G-P**、試合：得点・チーム・審判、リズム＋物質。A：*gapa* 記録（最高の）、*gapi* 得点、*gapu* 敗退。E：*gepo* ディフェンダー。I：*gipa* ボクシング、*gipi* 水泳、*gipu* ゴルフ。O：*gope* ハンドボール。U：*gupa* 退場（レッドカード）、*gupi* 審判、*gupu* スローイン。
+- **G-R**、音楽：作品・作る人・ボードゲーム、リズム＋命。A：*gara* 指揮者、*gari* 音楽家、*garu* 楽器。E：*gero* サビ、*geru* 歌。I：*giri* スタミナ、*giru* 節（歌の）。O：*gore* 電子キーボード、*gori* 音楽、*goro* タンバリン。U：*gura* テレビゲーム、*guri* トランプ、*guru* さいころ。
+- **G-S**、スタイルと流行、リズム＋形。好みのリズム。A：*gasu* 習慣。E：*gese* 上品さ、*geso* スタイル。I：*gisa* 新しさ、*gisi* ファッション、*gisu* すたれること。O：*gose* 伝統的な、*goso* クラシックな。U：*gusa* ボウリング、*gusi* 射的。
+- **G-T**、音楽の形式、リズム＋時間。A：*gata* オペラ、*gati* 楽曲、*gatu* 前奏曲。E：*gete* 対位法、*geto* ホモフォニー。I：*gita* 近代音楽、*giti* 時代様式、*gitu* バロック。O：*gote* バラード、*goto* 夜想曲。U：*guta* 野球、*guti* バット（球技の）、*gutu* 太鼓。
 - **G-V**、手順、リズム＋作ること。物事の進み方。A：*gava* 革命、*gave* 発展、*gavi* 過程、*gavo* 段階、*gavu* 手順（一つの）。E：*geva* 活動、*geve* 操作、*gevi* 運動、*gevo* 働き、*gevu* 身ぶり。I：*giva* 創造、*give* 生産、*givi* 行為、*givo* 使用、*givu* 消耗。O：*gova* 衝撃、*gove* 影響、*govi* 結果、*govo* 反応、*govu* 名残。U：*guva* 使命、*guve* キャンペーン、*guvi* 目標、*guvo* 試み、*guvu* 失敗。
 - **G-X**、速さと音量、リズム＋左右。A：*gaxa* プレスト、*gaxi* モデラート、*gaxo* 賞、*gaxu* ラルゴ。E：*gexo* アダージョ。I：*gixa* フォルティッシモ、*gixi* 強弱（音楽）、*gixu* ピアニッシモ。U：*guxa* スタッカート、*guxi* アーティキュレーション、*guxu* レガート。
 - **G-Y**、和声、リズム＋奥行き。A：*gaya* 増音程、*gayi* 音程、*gayu* 減音程。E：*geye* 和音。I：*giya* 属音、*giyi* 主音、*giyu* 下属音。O：*goye* 七の和音、*goyo* 三和音。U：*guya* 完全終止、*guyi* 終止形、*guyu* 偽終止。
@@ -598,17 +598,17 @@
 - **乗り物の鍵**は、どこを通るかです：A 空、E 決まった線、I 道路、O 水、U 止まる場所。*vadi* 乗り物は総称なので A にあります。特別な乗り物の V-Z では、A は空、E は公共の仕事です。レンガは鍵の外にあります：*veda* 飛行機、*vido* 車、*vodi* ボート、*vodu* 自転車。
 - **台所用品の鍵**は、食べ物の道すじです：A しまう、E 料理する、O 盛る、U 口に運ぶ。I は機械と部品です。レンガは鍵の外にあります：*vise* 鍋、*vosi* 皿、*vesa* コップ、*vaso* ナイフ。
 - **V-B**、服の種類、作ること＋人。A：*vaba* ヘルメット、*vabi* ワンピース、*vabu* えり。E：*vebe* そで、*vebo* ベルト、*vebu* 靴。I：*viba* コート、*vibe* 服、*vibu* ベスト。O：*vobi* ズボン、*vobo* 短パン。U：*vuba* ブーツ、*vubi* サンダル、*vubo* 帽子、*vubu* 靴下。
-- **V-D**、旅行、作ること＋場所。A：*vada* ピストン、*vade* 旅、*vadi* 乗り物、*vadu* カヌー。E：*veda* 飛行機、*vede* 地下鉄、*vedi* 切符、*vedu* 路面電車。I：*vida* トラック、*vidi* 船舶、*vido* 車。O：*voda* 船、*vode* 潜水艦、*vodi* ボート、*vodo* オートバイ、*vodu* 自転車。U：*vuda* 空港、*vude* 港、*vudi* 路線、*vudo* 駅、*vudu* 停留所。
+- **V-D**、旅行、作ること＋場所。A：*vada* ピストン、*vade* 旅、*vadi* 乗り物、*vadu* カヌー。E：*veda* 飛行機、*vede* 地下鉄。I：*vida* トラック、*vidi* 船舶、*vido* 車。O：*vode* 潜水艦、*vodi* ボート、*vodo* オートバイ、*vodu* 自転車。U：*vuda* 空港、*vude* 港、*vudi* 路線、*vudu* 停留所。
 - **V-F**、職務、作ること＋比較。A：*vafa* 部長、*vafe* 課長、*vafi* まとめ役、*vafo* 補佐、*vafu* 実習生。E：*vefa* パイロット、*vefe* 消防士、*vefi* 係員、*vefo* ウェイター、*vefu* 受付。I：*vifa* 銀行家、*vife* 実業家、*vifi* 仲介人、*vifu* 露天商。O：*vofa* 機長、*vofe* 運転手、*vofi* 乗客、*vofu* 密航者。U：*vufa* 取締役会。
 - **V-G**、軍隊、作ること＋リズム。行進。A：*vaga* ピストル、*vagi* 兵器、*vago* 武器、*vagu* 弾薬。E：*vege* 銃撃、*vego* パンチ。I：*viga* 陸軍、*vigi* 軍人、*vigu* 新兵。O：*voga* 爆弾、*voge* 少佐、*vogo* 中尉。U：*vuga* 大佐、*vugi* 一撃、*vugu* 軍曹。
 - **V-H**、上着・下着・水着、作ること＋話すこと。A：*vaha* ニット帽、*vahi* ハンカチ、*vaho* 瓶、*vahu* ベール。E：*vehe* Tシャツ、*vehi* 手袋、*veho* タンクトップ。I：*viha* ポンチョ、*vihi* 防寒着、*vihu* ショール。O：*vohe* 経験、*voho* 男性用下着。U：*vuha* ワンピース水着、*vuhi* 水着、*vuhu* 水泳パンツ。
 - **V-K**、電気製品、作ること＋知識。A：*vaka* 冷蔵庫、*vake* ラジオ、*vaki* 家電、*vaku* ミキサー。E：*veke* コンロ、*veko* 電気コード。I：*viki* 機器、*viko* 電気、*viku* コンセント。O：*voke* 漁師、*voko* カメラ。U：*vuka* プリンター、*vuki* 周辺機器、*vuku* ヘッドホン。
 - **V-L**、糸・宝石・かばん、作ること＋つながり。結ぶもの、飾るもの、運ぶもの。A：*vala* 荷物（旅行の）、*vale* 針、*vali* 包み、*valu* 財布。E：*vela* ロープ、*vele* ひも、*veli* 宝石、*velo* 縫い糸。I：*vila* 首飾り、*vile* かばん、*vili* 腕輪、*vilu* イヤリング。O：*vole* リュックサック、*volo* ケース、*volu* 糸。U：*vula* ミシン、*vuli* 指ぬき、*vulo* 指輪、*vulu* 小銭入れ。
-- **V-M**、仕事、作ること＋気持ち。A：*vama* 産業、*vami* 働く人、*vamu* フランチャイズ。E：*veme* 親方、*vemi* 会社、*vemo* 手伝い。I：*vima* 作品、*vimi* サービス、*vimo* 仕事、*vimu* 作業。O：*voma* 上司、*vome* 経営、*vomo* 一団、*vomu* パーティー（冒険の仲間）。U：*vuma* 熟練、*vume* チーム、*vumi* 職業、*vumu* 習い始め。
+- **V-M**、仕事、作ること＋気持ち。A：*vama* 産業、*vami* 働く人、*vamu* フランチャイズ。E：*veme* 親方、*vemi* 会社、*vemo* 手伝い。I：*vima* 作品、*vimi* サービス、*vimo* 仕事、*vimu* 作業。O：*voma* 上司、*vome* 経営、*vomo* 一団。U：*vuma* 熟練、*vume* チーム、*vumi* 職業、*vumu* 習い始め。
 - **V-N**、裁縫と布、作ること＋量。A：*vana* 刺しゅう、*vani* 縫い目、*vanu* 破れ。E：*vene* バックル、*veno* ボタン（服の）、*venu* ポケット。I：*vina* ジーンズ、*vini* 型紙、*vinu* ニット生地。O：*vone* ピン、*voni* 布、*vono* 継ぎ当て。U：*vuna* 色鮮やかな、*vuni* 模様、*vunu* 水玉模様。
 - **V-P**、職業、作ること＋物質。ほかの人のために何かをする人。A：*vapa* 将軍、*vapi* 看護師、*vapu* 警備員。E：*vepe* 心理士、*vepi* 警察官、*vepo* 薬剤師。I：*vipa* 技術者、*vipu* 秘書。O：*vope* れんが職人、*vopo* 整備士。U：*vupa* 農家、*vupe* 兵士、*vupi* 羊飼い、*vupu* 清掃員。
-- **V-R**、栽培・戦い・危険、作ること＋命。A：*vara* すき（農具）、*vari* 戦い、*varu* じょうろ。E：*vera* 弓、*vere* やり、*veri* 武器（戦いの）、*vero* 剣、*veru* 短剣。I：*vira* 弓使い、*vire* やり使い、*viri* 戦士、*viro* 侍、*viru* 忍者。O：*vore* 攻撃（戦いの）、*voro* 退却。U：*vura* 破壊、*vuri* 危険、*vuru* 警報。
-- **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*vera* 弓と *vira* 弓使い、*vere* やりと *vire* やり使い、*veri* 武器（戦いの）と *viri* 戦士、*vero* 剣と *viro* 侍、*veru* 短剣と *viru* 忍者。
+- **V-R**、栽培・戦い・危険、作ること＋命。A：*vara* すき（農具）、*vari* 戦い、*varu* じょうろ。E：*vere* やり、*vero* 剣。I：*vira* 弓使い、*viri* 戦士、*viru* 忍者。O：*vore* 攻撃（戦いの）、*voro* 退却。U：*vura* 破壊、*vuri* 危険、*vuru* 警報。
+- **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*xevavela* 弓と *vira* 弓使い、*vere* やりと *verebi* やり使い、*vupevago* 武器（戦いの）と *viri* 戦士、*vero* 剣と *verobi* 侍、*verosu* 短剣と *viru* 忍者。
 - **V-S**、用具、作ること＋形。A：*vasa* トランク、*vasi* カップ、*vaso* ナイフ、*vasu* 缶。E：*vesa* コップ、*vese* フライパン、*veso* やかん。I：*visa* 大釜、*vise* 鍋、*visi* 物、*visu* 受け皿。O：*vosi* 皿、*voso* 箸、*vosu* 機械。U：*vusa* バケツ、*vuso* 箱、*vusu* つまようじ。
 - **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vate* フロントガラス、*vati* 車体、*vatu* トランク（車の）。E：*veta* ヘッドライト、*vete* ウインカー、*veti* ダッシュボード、*veto* ハンドル、*vetu* クラクション。I：*vita* アクセル、*vite* ギア（車の）、*viti* 変速機、*vito* クラッチ、*vitu* ブレーキ。O：*vota* エンジン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフト。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
 - **V-V**、道具、作ること＋作ること。A：*vava* ショベルカー、*vavi* へら、*vavo* 道具、*vavu* ドライバー（工具）。E：*veve* くわ、*vevo* こて。I：*viva* クレーン、*vive* くぎ、*vivi* 建設機械、*vivu* ドリル。O：*vova* 金づち、*vove* ねじ、*vovo* ナット。U：*vuva* 下げ振り、*vuvi* 直角定規、*vuvu* 水準器。
@@ -652,8 +652,8 @@
 - **S-P**、物質の種類、形＋物質。A：*sapa* 水素、*sape* 酸素、*sapi* 元素、*sapo* 炭、*sapu* 炭素。E：*sepa* 毒、*sepe* たんぱく質、*sepi* 物質（化学）、*sepo* 酸。I：*sipa* ビタミン、*sipe* 円、*sipi* 燃料。O：*sopa* 核融合、*sope* 核分裂、*sopi* 化学反応、*sopo* 酸化、*sopu* 腐食。U：*supa* アルカリ性の、*supi* pH。
 - **S-S**、幾何学、形＋形。A：*sasa* 球、*sase* 線、*sasi* 図形、*saso* ピラミッド、*sasu* 円錐。E：*sesa* 三角形、*sese* ひし形、*sesi* 多角形、*seso* 長方形、*sesu* 四角。I：*sisa* 直線、*siso* 曲線、*sisu* 楕円。O：*sose* 立方体、*sosi* 角。U：*susa* 斜辺、*susi* 辺、*suso* 直角をはさむ辺、*susu* 頂点（図形の）。
 - **S-T**、力と波、形＋時間。A 力、E 宇宙の力、I 波、O 粒子、U 回路。A：*sata* 加速度、*sate* 力積、*sati* 力（物理）、*sato* 摩擦。E：*seta* 重力、*sete* 電磁気力、*seti* 基本相互作用、*seto* 強い力（物理）、*setu* 弱い力（物理）。I：*sita* ガンマ線、*site* 紫外線、*siti* 波（物理）、*sito* 赤外線、*situ* 電波。O：*sota* 中性子、*sote* 陽子、*soti* 素粒子、*soto* 電子、*sotu* 光子。U：*suta* 電圧、*sute* 電流、*suti* 電気回路、*suto* 電気抵抗、*sutu* 絶縁体。
-- **S-V**、美術、形＋作ること。A：*sava* 彫刻、*savi* 視覚芸術、*savu* コラージュ。E：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*sevu* 絵画。I：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。O：*sove* 絵を描く（絵の具で）、*sovo* 版画を彫る。U：*suvu* 四コマなどの短い漫画。
-- **S-V**、視覚芸術には、絵で語る物語とファンの作品もあります。E は、よく動くものから動かないものへ：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*suvu* 四コマなどの短い漫画。I は、体全体からいちばん小さい絵へ：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。
+- **S-V**、美術、形＋作ること。A：*sava* 彫刻、*savi* 視覚芸術、*savu* コラージュ。E：*seve* カートゥーン（西洋アニメ）、*sevo* 漫画、*sevu* 絵画。I：*siva* コスプレ、*sivi* 二次創作、*sivu* ミーム（ネットの）。O：*sove* 絵を描く（絵の具で）、*sovo* 版画を彫る。U：*suvu* 四コマなどの短い漫画。
+- **S-V**、視覚芸術には、絵で語る物語とファンの作品もあります。E は、よく動くものから動かないものへ：*sekisoku* アニメ、*seve* カートゥーン（西洋アニメ）、*sekikezi* コミック、*sevo* 漫画、*suvu* 四コマなどの短い漫画。I は、体全体からいちばん小さい絵へ：*siva* コスプレ、*komuseki* ファンアート、*sivi* 二次創作、*komukezi* 二次創作小説、*sivu* ミーム（ネットの）。
 - **S-X**、気体と軽い金属、形＋左右。A 気体、E 金属。A：*saxa* ヘリウム、*saxe* 窒素、*saxi* 空気中の気体、*saxo* 二酸化炭素、*saxu* 塩素。E：*sexa* アルミニウム、*sexe* チタン、*sexu* ウラン。
 - **S-Y**、円と寸法、形＋奥行き。A：*saya* サイン（正弦）、*sayi* 三角法、*sayu* コサイン（余弦）。E：*seyi* タンジェント（正接）。I：*siya* 円周、*siye* 直径、*siyi* 弧、*siyo* 半径、*siyu* 円の中心。O：*soya* 四次元、*soye* 三次元空間、*soyi* 次元、*soyo* 平面、*soyu* 点（幾何）。U：*suya* 正三角形、*suyi* 二等辺三角形、*suyu* 不等辺三角形。
 - **S-Z**、段階、形＋高さ。E は頂上から下りていく。E：*seza* 頂点、*sezi* 水準。
@@ -696,7 +696,7 @@
 - **N-K**、数字、量＋知識。A：*naka* 成長、*nake* 増加、*naki* 変動、*nako* 減少、*naku* 値下がり。E：*neka* 最大、*neki* 平均、*neku* 最小。I：*niki* 計算。O：*noka* 千の位、*noke* 百の位、*noki* 数、*noko* 十の位、*noku* 数字（一桁）。U：*nuku* ひとつまみ。
 - **N-L**、値動き、量＋つながり。A 流れ、E 限界、I ローソク足、O 突破、U 市場の気分。A：*nala* 上昇トレンド、*nale* 反発（価格の）、*nali* 横ばい相場、*nalo* 調整（価格の）、*nalu* 下降トレンド。E：*nela* 抵抗線、*neli* 現在の価格、*nelu* 支持線。I：*nila* ローソク足の高値、*nili* ローソク足、*nilu* ローソク足の安値。O：*nola* ブレイクアウト（価格の）、*noli* 価格帯の試し、*nolu* だまし（偽のブレイクアウト）。U：*nula* 熱狂相場、*nule* 強欲（市場の）、*nuli* 市場心理、*nulo* 恐怖（市場の）、*nulu* 投げ売り。
 - **N-M**、商業、量＋気持ち。A：*nama* 給料、*name* お金、*nami* 収入、*namo* 紙幣、*namu* チップ（心づけ）。E：*nema* 値段、*nemi* 販売、*nemu* 販売員。I：*nima* 経済、*nimi* 商売、*nimo* 商品、*nimu* 商人。O：*nome* 勘定、*nomi* 硬貨、*nomo* 買い物、*nomu* 客。U：*nume* お金を借りている、*numi* 借金、*numo* 払う、*numu* 借り手。
-- **N-N**、市場でのポジション、量＋量。A 大きさ、E 単位、I 資本、O 側、U 取引量。A：*nana* レバレッジ、*nane* 証拠金、*nani* 取引サイズ、*nanu* ポジションなし。E：*nena* ロット（取引単位）、*nene* ミニロット、*neni* 取引の単位、*neno* ポイント（価格の）、*nenu* ピップ。I：*nina* 資産の最高点、*nini* 資産曲線、*ninu* ドローダウン。O：*nona* ロング（買い持ち）、*noni* ポジションを持たないこと、*nonu* ショート（売り持ち）。U：*nuna* 流動性、*nuni* 出来高、*nuno* スリッページ、*nunu* スプレッド（価格差）。
+- **N-N**、市場でのポジション、量＋量。A：*nana* レバレッジ、*nani* 取引サイズ、*nanu* ポジションなし。E：*nene* ミニロット、*neno* ポイント（価格の）。I：*nina* 資産の最高点、*nini* 資産曲線、*ninu* ドローダウン。U：*nuna* 流動性、*nuni* 出来高、*nunu* スプレッド（価格差）。
 - **N-P**、支払い、量＋物質。A 払う勘定、O 権利として受け取るもの。A：*napa* 予算、*nape* 請求書、*napi* 支払い、*napo* 分割払い（一回分）、*napu* おつり。O：*nopa* 退職年金、*nope* 年金（遺族などの）、*nopi* 手当、*nopo* 奨学金、*nopu* 施し。
 - **N-R**、数どうしの関係、量＋命。A 符号、E 比較、I 角度、O 結果、U 集合。A：*nara* 正の数、*nari* 絶対値、*naru* 負の数。E：*nera* より大きい、*nere* 以上、*neri* 等しい、*nero* 以下、*neru* より小さい。I：*nira* 平角、*nire* 鈍角、*niri* 直角、*niro* 鋭角、*niru* 零角。O：*nora* 積（数学）、*nore* 和（数学）、*nori* 計算結果、*noro* 差（数学）、*noru* 商（数学）。U：*nura* 全体集合、*nure* 和集合、*nuri* 集合（数学）、*nuro* 共通部分（集合）、*nuru* 空集合。
 - **N-S**、尺度、量＋形。A：*nasa* 合計、*nase* 大部分、*nasi* 量、*naso* 部分。E：*nese* 長さ、*nesi* 大きさ、*neso* ペア、*nesu* 重さ。I：*nisa* キロメートル、*nise* メートル、*nisi* 尺度、*niso* センチメートル、*nisu* ミリメートル。O：*nosa* トン、*nose* キログラム、*noso* グラム、*nosu* ミリグラム。U：*nusa* 群衆、*nuse* 一そろい、*nuso* グループ、*nusu* 個人。
@@ -713,7 +713,7 @@
 - **D-B**、街と領土、場所＋人。A：*daba* 領土、*dabe* 国。E：*deba* 世界、*debe* 大陸、*debi* 州、*debo* 角（通りの）。I：*diba* 首都、*dibo* 町（小さめの）、*dibu* 地区。O：*doba* 公園、*dobi* 町、*dobo* 広場。U：*duba* 区画（街区）、*dube* 土地、*dubi* 庭、*dubo* 島、*dubu* 駐車場所。
 - **D-D**、建物の部分、場所＋場所。建てるもの。A：*dadi* 柱、*dadu* 鉄筋。E：*dede* 取り壊し、*dedo* しっくい。I：*dida* 貯水タンク、*didi* 配管、*didu* 下水道。O：*dode* 改修。U：*duda* 仕上げ工事、*dudi* 建設。
 - **D-F**、森と国境と塔、場所＋比較。E：*defu* 塔。O：*dofa* 森。U：*dufo* 境目。
-- **D-G**、スポーツの場所、場所＋リズム。A：*daga* スタジアム、*dage* プール、*dagi* コート（競技の）、*dago* ジム。E：*dega* 屋根、*dege* 体育館、*dego* ドアノブ。I：*diga* かんぬき、*digi* 南京錠、*digu* 掛け金。U：*duga* 門。
+- **D-G**、スポーツの場所、場所＋リズム。A：*daga* スタジアム、*dage* プール、*dagi* コート（競技の）。E：*dega* 屋根、*dege* 体育館、*dego* ドアノブ。I：*diga* かんぬき、*digi* 南京錠、*digu* 掛け金。U：*duga* 門。
 - **D-H**、公共の建物：法を作る・治める・守る・助ける所、場所＋話すこと。A：*daha* 上院、*dahi* 議会、*dahu* 下院。E：*dehe* 局（役所の）、*deho* 部。I：*diha* 兵舎、*dihi* 詰所、*diho* 壁、*dihu* 独房。O：*dohe* 公証役場、*doho* 支所。U：*duha* 銀行、*duhe* 海、*duhi* 公的機関、*duhu* 窓口。
 - **D-K**、学校：場所、場所＋知識。A：*daka* 大学、*daki* 授業、*dako* 学校、*daku* 保育園。I：*dika* キャンパス、*diki* 研究室、*diku* ブース。U：*duka* 合格点。
 - **D-L**、空間の中の位置、場所＋つながり。A：*dala* 頂上、*dale* 表面、*dali* 中間、*dalo* 土台、*dalu* 底。E：*dela* 側面、*deli* 位置、*delo* 付近。I：*dila* 環境、*dile* 地域、*dili* 場所、*dilo* すみ、*dilu* 正確な地点。O：*dola* 正面、*dolu* 裏。U：*dula* 距離。
@@ -733,8 +733,8 @@
 - **L-B**、保護と監督、つながり＋人。A：*laba* 養子縁組、*labi* 親権、*labu* 孤児であること。I：*libi* おかしさ。
 - **L-D**、人の集まり、つながり＋場所。A：*lada* 連盟、*ladi* 団体、*ladu* 委員会（組織）。E：*lede* 人口、*ledo* 部族。I：*lida* 国民、*lidi* 住民、*lidu* その土地生まれの人。O：*lode* 集団の、*lodo* 共同体。U：*luda* 所有者、*ludi* 住人、*ludu* 難民。
 - **L-G**、お祝い、つながり＋リズム。A：*laga* クリスマス、*lagi* 祝祭日の行事、*lagu* 死者の日。E：*lege* 卒業式、*lego* 別れの会。I：*liga* 休暇、*ligi* 祝日、*ligu* あいさつ。O：*loge* 洗礼、*logo* お悔やみ。U：*luga* おめでとう、*lugi* 式、*lugu* 葬式。
-- **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A メディア、E 発表、I 評判、O 聞くこと。A：*laha* 報道機関、*lahe* チャンネル、*lahi* 通信、*laho* インタビュー、*lahu* ことづて。E：*leha* 演説、*lehe* 講演、*lehi* 発表、*leho* 広告、*lehu* 標語。I：*liha* 名声、*lihe* 人気、*lihi* 評判、*liho* 批判、*lihu* スキャンダル。O：*loha* 観衆、*lohe* 客席の観客、*lohi* ファン、*loho* 聞き手。
-- **L-H**、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhe* ギーク、*luhi* ファン仲間、*luho* ライトなファン、*luhu* 新人。
+- **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A：*laha* 報道機関、*lahe* チャンネル、*lahi* 通信、*laho* インタビュー、*lahu* ことづて。E：*leha* 演説、*lehe* 講演、*lehi* 発表、*leho* 広告、*lehu* 標語。I：*liha* 名声、*lihe* 人気、*lihi* 評判、*liho* 批判、*lihu* スキャンダル。O：*loha* 観衆、*lohe* 客席の観客、*lohi* ファン、*loho* 聞き手。U：*luha* オタク、*luhi* ファン仲間、*luhu* 新人。
+- **L-H**、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhasu* ギーク、*luhi* ファン仲間、*lohisu* ライトなファン、*luhu* 新人。
 - **L-K**、文脈、つながり＋知識。A 導入から結論へ、E 見方。A：*laka* 導入、*laki* 文脈、*laku* 結論。E：*leka* 視点、*leke* 取り組み方、*leki* 側面（物事の）、*leko* 焦点。
 - **L-L**、人間関係、つながり＋つながり。A：*lala* 恋人、*lalu* 客。E：*lele* 共同経営者、*lelo* 会員。I：*lila* 結婚、*lili* 知り合い、*lilu* 配偶者（夫・妻）。O：*lole* 仲間。U：*luli* 同僚、*lulu* 待ち合わせ。
 - **L-M**、人への接し方、つながり＋気持ち。A 関係、E 支え、I 尊敬、O ふれること（キスから平手打ちまで）、U 許しと助け。A：*lama* 友愛、*lami* つながり。E：*lema* 支え、*lemi* 交流、*lemu* ボイコット。I：*lima* 尊敬、*lime* 思いやり、*limi* 態度、*limu* 屈辱。O：*loma* キス、*lome* 愛情、*lomi* 接触、*lomo* つつくこと、*lomu* 平手打ち。U：*lume* 和解、*lumi* 共感、*lumo* 助け。
@@ -744,7 +744,7 @@
 - **L-S**、婚姻と血筋、つながり＋形。A 結婚からやもめへ、E 先祖から子孫へ。A：*lasa* 既婚の、*lase* 婚約者、*lasi* 婚姻状況、*laso* 独身の、*lasu* 配偶者を亡くした人。E：*lesa* 先祖、*lesi* 親戚、*leso* 相続人、*lesu* 子孫。
 - **L-T**、訪問、つながり＋時間。A：*lata* 宿泊させること、*late* 滞在、*lati* 訪問、*latu* 短い訪問。O：*lote* 泊まる。U：*luta* 泊める、*luti* 訪ねる、*lutu* 立ち寄る。
 - **L-V**、キャリア、つながり＋作ること。A：*lava* 経歴、*lavi* 職、*lavu* 失業。E：*leve* 投資、*levo* 提案。I：*livi* 取引。U：*luvu* 決裂。
-- **L-X**、競技会、つながり＋左右。それぞれが自分の側にいる。A 名詞、E 参加する人、O 動作、U 市場の競争。A：*laxa* 競争、*laxe* 争い、*laxi* 公募試験、*laxo* 抽選、*laxu* 賭け。E：*lexa* 決勝進出者、*lexi* 参加者、*lexo* 棄権者。I：*lixi* だれかにかかることば（祝福・呪い）。O：*loxa* 競い合う、*loxe* 張り合う、*loxi* 公募試験を受ける、*loxo* くじを引く、*loxu* 賭ける。U：*luxa* 独占、*luxi* 市場競争。
+- **L-X**、競技会、つながり＋左右。それぞれが自分の側にいる。A：*laxa* 競争、*laxi* 公募試験、*laxu* 賭け。E：*lexo* 棄権者。I：*lixi* だれかにかかることば（祝福・呪い）。O：*loxe* 張り合う、*loxo* くじを引く。U：*luxa* 独占、*luxi* 市場競争。
 - **L-Y**、SNS、つながり＋奥行き。A 出る人、I 公開するもの。A：*laya* 有名人、*laye* インフルエンサー、*layi* プロフィール、*layo* ユーザー、*layu* 匿名の人。I：*liya* ライブ配信、*liye* 投稿、*liyi* ウェブページ、*liyo* いいね、*liyu* 通知。
 - **L-Z**、聖なるもの、つながり＋高さ。A：*laze* 寺院、*lazi* 伝統、*lazo* 神性。E：*leza* 霊、*leze* 神々（パンテオン）、*lezi* 信仰、*lezo* 墓、*lezu* 奇跡。I：*liza* 教会（信者の集まり）、*lize* 儀式（宗教の）、*lizi* 聖なるもの、*lizo* 祭壇、*lizu* 司祭。O：*loze* 魔法、*lozi* 魔女、*lozo* お守り、*lozu* ご先祖さま。U：*luzi* 喪、*luzo* 神、*luzu* おばけ。
 - **L-F**、留めるもの、つながり＋比較。A：*lafa* 鎖、*lafi* 磁石、*lafu* クリップ。E：*lefi* リボン、*lefo* 靴ひも。I：*lifa* フック。
@@ -752,7 +752,7 @@
 ### X：左右
 
 - X は左右です：水平にあるもの、水平に動くもの。
-- **X-D**、チェス盤、左右＋場所。A ます目、縦の列、横の列、E ポーンの歩み。A：*xada* ファイル、*xadi* マス（盤の）、*xadu* ランク。E：*xeda* ポーンの二マス前進、*xedi* アンパッサン、*xedu* ポーンの一マス前進。
+- **X-D**、チェス盤、左右＋場所。A：*xada* ファイル、*xadi* マス（盤の）、*xadu* ランク。
 - **X-K**、目に見えるしるし、左右＋知識。A：*xaki* ポスター、*xako* 旗、*xaku* シール。E：*xeko* バッジ。I：*xiki* 問題（論点）。
 - **X-V**、移動と車輪、左右＋作ること。A：*xava* 前進、*xavi* 移動、*xavo* 戻り、*xavu* 後退。E：*xeva* 矢、*xeve* 進路、*xevi* 方向。I：*xiva* 交通、*xivi* 運送、*xivo* 車輪、*xivu* 車に乗せること。O：*xova* 滑車、*xove* 伝動ベルト、*xovi* 動力伝達装置、*xovo* 軸受け、*xovu* 歯車。U：*xuva* ばね、*xuvi* サスペンション（車の）、*xuvo* タイヤ、*xuvu* 緩衝装置。
 
@@ -783,6 +783,7 @@
 - 食べ物も続き物です。葉は *dori*：*pasodori* ほうれん草、*pogidori* ルッコラ、*prakedori* コリアンダー。油は *pule*：*pranepule* オリーブオイル、*vidopule* ガソリン、*pedipule* 石油。スープは *proxa*：*prifoproxa* 煮込み、*piloproxa* だし。玉は *geba*：*promugeba* 棒つきキャンディー、*peligeba* ひょう。牛は *predu*：*predubute* 雄牛、*predunuso* 牛の群れ、*predubi* カウボーイ。
 - 時間と勉強の単語も続き物です。科学は *keyi*：*nokikeyi* 数学、*birokeyi* 生物学、*bibekeyi* 心理学、*debakeyi* 物理学。物語は *kezi*：*prodakezi* 寓話、*luzokezi* 叙事詩、*kohakezi* 記事。紙は *kopi*：*nokikopi* カード（記録用）、*kohakopi* ちらし。学校は *dako*：*dakobi* 学生、*dakosa* 単科大学、*izidako* 高校の課程。
 - 音楽の単語も続き物です。音楽は *gori*：*nusogori* 交響曲、*duregori* 長調、*darogori* 短調。音は *preku*：*osupreku* 協和音、*usopreku* 不協和音、*vovapreku* アクセント（音楽）。声は *huko*：*botihuko* アルト、*butehuko* テノール。上がるものは *ize*、下がるものは *izo*：*izepreku* シャープ（音楽）、*izopreku* フラット（音楽）、*izehuko* クレッシェンド、*izohuko* デクレッシェンド。大きい楽器は *-sa*、小さい楽器は *-su*：*gugasa* ビオラ、*gugasu* マンドリン、*gonosu* カヴァキーニョ（小型ギター）。
+- スポーツと遊びの単語も続き物です。スポーツは *gube*：*vodugube* 自転車競技、*bovagube* 陸上競技、*tudogube* スキー、*dosugube* 柔術。球は *geba*：*bisegeba* サッカー、*bohugeba* バレーボール、*doyageba* ビリヤード。試合・遊びは *gime*：*bibegime* パズル、*izigime* 引き分け、*itagime* 決勝。祭りは *gemi*：*birogemi* 誕生日、*devigemi* カーニバル、*gomagemi* 舞踏会。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
@@ -830,24 +831,24 @@
 
 - *kuda* から *kudu* へ：試験の点が、満点から不合格まで進みます。中心は点数の *kudi* です。
 - *hosa* から *hosu* へ：品詞が、動作そのものの動詞から、物である名詞へ進みます。中心は文法の *hosi* です。
-- *goda* から *godu* へ：大会のせばまり方です。*goda* 決勝、*gode* 準決勝、*godi* 回戦、*godo* 準々決勝、*godu* 決勝トーナメント。
-- *gada* から *gadu* へ：山から水へ、登山、スキー、スケートボード、サーフィン。*geda* から *gedu* へ：立って打つ技から、地面での戦いへ。
+- *itagime* から *usogime* へ：大会のせばまり方です。*itagime* 決勝、*gode* 準決勝、*gimetine* 回戦、*godo* 準々決勝、*usogime* 決勝トーナメント。
+- *gada* から *gadu* へ：山から水へ、登山、スキー、スケートボード、サーフィン。*busogube* から *dosugube* へ：立って打つ技から、地面での戦いへ。
 - *gida* から *gidu* へ：体の高さの順です。ヘディング、シュート、ドリブル、スライディング。
 - 学校の上と下：*dakoba* 先輩、*dakobu* 後輩。*duheba* 提督と *duhebu* 海賊のように、*-b* が位を測ります。
 
 ### チェス
 
-- *gimehi* はチェス、ゲームの知識です。駒：*moba* キング、*boti* クイーン、*defu* ルーク、*lizu* ビショップ、*pruve* ナイト、*vami* ポーン。*visi* 駒、*gure* 盤、*gima* 対局、*goli* 指し手。ななめは *xeye*。キャスリングは *moba nimi*、キングの交換。チェックは *moba haxu* で、指す人は *Moba!* とだけ言います。チェックメイトは *moba ira*、キングが死ぬことです。
+- *gimehi* はチェス、ゲームの知識です。駒：*moba* キング、*boti* クイーン、*defu* ルーク、*lizu* ビショップ、*pruve* ナイト、*vami* ポーン。*visi* 駒、*gimedoya* 盤、*gima* 対局、*busogime* 指し手。ななめは *xeye*。キャスリングは *moba nimi*、キングの交換。チェックは *moba haxu* で、指す人は *Moba!* とだけ言います。チェックメイトは *moba ira*、キングが死ぬことです。
 - G-L はゲーム＋つながりです。チェスでは、駒と駒のつながりがすべてです。
 - *gala* から *galu* へ：戦術が、いちばん自由な駒からいちばん動けない駒へ進みます。*gala* はいくつもの攻撃をつなぎ、*galu* は動けない駒です。
-- *gela* から *gelu* へ：得をするほうから、差し出すほうへ。*gela* は何も渡さずに取り、*geli* は同じ価値で交換し、*gelu* は取らずに差し出します。
+- *gelesa* と *gelosa*：得をするほうと、差し出すほう。駒を取る *gelesa* は渡さずに取り、交換の *aifugime* はどちらも同じ、捨て駒の *gelosa* は取らずに差し出します。
 - *gila* から *gilu* へ：局面の評価が、勝ちから負けへ進みます。*gili* は互角です。
-- *gola* から *golu* へ：指し手の点が、すばらしい手から大悪手まで進みます。ふつうの手 *goli* が中心です。
+- 指し手の点は、すばらしい手から大悪手まで進みます：*golesa* 妙手、*gole* 好手、*golo* 疑問手、*golosa* 大悪手。
 - キングの言い方は、どれも同じ形です：*moba haxu* チェック、*moba ira* チェックメイト、*moba nimi* キャスリング、*moba iga* ステイルメイト。
 - *xada* 縦の列、*xadu* 横の列、*xadi* ます目。ななめは *xeye* です。ます目は、縦の列と横の列の数で言います：*xadi ono una* は e4、五番目の縦の列と四番目の横の列です。
-- *goli* は指し手で、*gola* から *golu* の中心です。*buvi* は別のことで、「ふむ」と「一歩」です。
-- *gule* はポーンの昇格で、パスポーン *gula* のすぐ下にあります。終わりまで進むのは、パスポーンだからです。
-- *xeda* から *xedu* へ：ポーンの歩き方です。*xeda* は始めの二ます進み、*xedu* は一ます。中心の *xedi* はアンパッサンで、二ます進んだポーンを、一ます進んだものとして取ります。
+- *busogime* は指し手で、「試合の中の手」です。*buvi* は別のことで、「ふむ」と「一歩」です。
+- *gulasa* はポーンの昇格で、大きくなったパスポーン *gula* です。
+- ポーンの歩みは数えます：*unobovi* は一ます、*unibovi* は二ます。アンパッサンの *izibovi* はその間で、二ます進んだポーンを、一ます進んだものとして取ります。
 
 ### 音楽
 
@@ -885,7 +886,7 @@
 ### 経済と市場
 
 - 値段は、母音の軸そのものです：*nala* 上昇、*nale* 回復、*nali* 横ばい、*nalo* 調整、*nalu* 下落。上には抵抗線 *nela*、下には支持線 *nelu*、中心には今の値段 *neli* があります。
-- 買う人は A（*nona*）、売る人は U（*nonu*）、中心は何も持たないこと（*noni*）です。目標の *nita* と損切りの *nitu* も同じで、中心は損益の分かれ目 *niti* です。
+- 買う人は A（*ikriti*）、売る人は U（*irkiti*）、中心は何も持たないこと（*nanuti*）です。目標の *nita* と損切りの *nitu* も同じで、中心は損益の分かれ目 *niti* です。
 - 検証は時に従います：*neya* は先へ向けて、*neyu* は過去で。
 - 時間の枠は *nuti*＋分の数：*nuti duno ono*、十五分足。
 - *nimisa* 卸売と *nimisu* 小売：大きい商いと小さい商いです。

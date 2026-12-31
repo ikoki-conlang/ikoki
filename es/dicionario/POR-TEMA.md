@@ -568,11 +568,11 @@
 
 | Palabra | Español |
 |---|---|
-| loxa | competir |
+| laxavi | competir |
 | loxe | disputar, contender |
-| loxi | concursar, disputar un puesto |
+| laxivi | concursar, disputar un puesto |
 | loxo | sortear |
-| loxu | apostar |
+| laxuvi | apostar |
 
 ## Acciones de la cocina
 
@@ -813,37 +813,37 @@
 | Palabra | Español |
 |---|---|
 | gala | combinación en el juego, combinación |
-| gale | horquilla (en ajedrez), ataque doble |
-| galevi | hacer una horquilla |
+| unixeva | horquilla (en ajedrez), ataque doble |
+| unixevavi | hacer una horquilla |
 | gali | táctica |
-| galo | enfilada (en ajedrez) |
+| galusu | enfilada (en ajedrez) |
 | galu | clavada (en ajedrez) |
 | galuvi | clavar (en ajedrez) |
-| gela | captura |
-| gelavi | capturar |
+| gelesa | captura |
+| gelesavi | capturar |
 | gele | ganancia de calidad |
-| geli | cambio de piezas |
-| gelivi | cambiar piezas |
+| aifugime | cambio de piezas |
+| aifugimevi | cambiar piezas |
 | gelo | gambito |
-| gelu | sacrificio |
-| geluvi | sacrificar |
+| gelosa | sacrificio |
+| gelosavi | sacrificar |
 | gila | posición ganada |
-| gile | posición mejor |
+| gilasu | posición mejor |
 | gili | posición igual |
-| gilo | posición peor |
+| gilusu | posición peor |
 | gilu | posición perdida |
 | gimehi | ajedrez |
 | mobagimebi | ajedrecista, jugador de ajedrez |
-| gola | jugada brillante |
+| golesa | jugada brillante |
 | gole | buena jugada |
-| goli | jugada, movimiento |
+| busogime | jugada, movimiento |
 | golo | jugada dudosa |
-| golu | jugada pésima, error grave |
+| golosa | jugada pésima, error grave |
 | gula | peón pasado |
-| gule | coronación del peón |
-| gulevi | coronar el peón |
+| gulasa | coronación del peón |
+| gulasavi | coronar el peón |
 | guli | estructura de peones |
-| gulo | peón doblado |
+| univupe | peón doblado |
 | gulu | peón aislado |
 
 ## Análisis técnico
@@ -1775,12 +1775,12 @@
 | Palabra | Español |
 |---|---|
 | laxa | competencia |
-| laxe | disputa |
+| loxesi | disputa |
 | laxi | concurso |
-| laxo | sorteo |
+| nokigaxo | sorteo |
 | laxu | apuesta |
-| lexa | finalista |
-| lexi | participante |
+| itagimebi | finalista |
+| nusobi | participante |
 | lexo | desertor (quien abandona) |
 | luxa | monopolio |
 | luxi | competencia de mercado |
@@ -4037,31 +4037,31 @@
 | Palabra | Español |
 |---|---|
 | gaba | campeonato |
-| gabe | torneo |
+| gaxogime | torneo |
 | gube | deporte |
 | gubedi | vestuario, vestidor |
-| gabo | entrenamiento |
-| gabovi | entrenar |
+| gubevimo | entrenamiento |
+| gebevi | entrenar |
 | gabu | calentamiento |
 | gabuvi | calentar antes del juego |
 | gafa | campeón |
 | gebe | entrenador |
-| gebi | atleta |
-| gebiba | titular (jugador) |
+| gubebi | atleta |
+| gimusa | titular (jugador) |
 | gebo | hincha |
 | gebova | hinchada |
 | gebovi | alentar (a un equipo) |
-| gebu | suplente |
+| gimusu | suplente |
 | giba | baloncesto, básquetbol |
 | gibadu | aro de baloncesto |
-| gibe | fútbol |
+| bisegeba | fútbol |
 | geba | pelota, balón |
-| gibo | tenis (el deporte) |
+| velageba | tenis (el deporte) |
 | gibu | ping-pong, tenis de mesa |
-| goba | gol |
-| gobadi | arco, portería |
+| gebagaxo | gol |
+| gebadesi | arco, portería |
 | gobe | patada, tiro |
-| gobi | jugada (deporte) |
+| gimeti | jugada (deporte) |
 | gobo | pase |
 | gibi | falta (en el juego) |
 | guba | carrera (de correr) |
@@ -4069,47 +4069,47 @@
 | gabi | musculación |
 | gubi | ejercicio |
 | gubivi | ejercitarse |
-| gubo | caminata |
+| bovigube | caminata |
 | gubu | estiramiento |
 | gubuvi | estirar el cuerpo |
 | guta | béisbol |
-| gute | hockey |
+| peligube | hockey |
 | guti | palo de juego, bate de béisbol |
-| guto | billar |
+| doyageba | billar |
 | gusa | bolos, boliche |
 | gusi | tiro al blanco |
-| guso | dardos |
+| xevagime | dardos |
 | baxisi | volante de bádminton, peteca |
-| gobabi | goleador |
+| gebagaxobi | goleador |
 | gebe pa uno | entrenador personal |
 | varibi | luchador |
-| gipobi | ciclista |
+| vodubi | ciclista |
 | gada | alpinismo, escalada |
-| gade | esquí |
+| tudogube | esquí |
 | gadi | deporte de aventura |
-| gado | patineta, skate |
+| devigube | patineta, skate |
 | gadu | surf |
-| geda | karate |
+| busogube | karate |
 | gede | capoeira |
-| gedi | arte marcial |
+| vupegube | arte marcial |
 | gedo | judo |
-| gedu | jiu-jitsu |
+| dosugube | jiu-jitsu |
 | gaduvi | surfear |
 | gadavi | escalar |
 | busosi | raqueta |
 | baziva | retiro (de dinero) |
 | irfesi | patines |
 | irfesivi | patinar |
-| gadevi | esquiar |
+| tudogubevi | esquiar |
 | verovi | esgrimir, esgrima |
 | buzavi | hacer acrobacias, acrobacia |
 | besugube | gimnasia artística |
 | nesugube | levantamiento de pesas |
-| veravi | tirar con arco, tiro con arco |
+| xevavelavi | tirar con arco, tiro con arco |
 | duhepabe | tabla de surf |
 | irfesivi pi peli | patinaje sobre hielo |
 | vumegube | carrera de relevos |
-| gubodi | cinta de correr |
+| bovagubedi | cinta de correr |
 | bohuvi | hacer flexiones, flexión de brazos |
 | bifevi | hacer abdominales, abdominal |
 | lezagube | yoga |
@@ -4131,7 +4131,7 @@
 | doye | sala de urgencias |
 | deyo | accidente |
 | deyu | desastre |
-| deyo pa voda | naufragio |
+| deyo pa vodisa | naufragio |
 
 ## Desplazamiento
 
@@ -5087,7 +5087,7 @@
 | moba iga | rey ahogado |
 | moba ira | jaque mate |
 | moba nimi | enroque |
-| me goli | jugada forzada |
+| me busogime | jugada forzada |
 | keyidave | método científico |
 | botikime | feminismo |
 | nusokime | socialismo |
@@ -5307,11 +5307,11 @@
 
 | Palabra | Español |
 |---|---|
-| goda | final del campeonato |
+| itagime | final del campeonato |
 | gode | semifinal |
-| godi | ronda, fase del torneo |
+| gimetine | ronda, fase del torneo |
 | godo | cuartos de final |
-| godu | eliminatoria |
+| usogime | eliminatoria |
 
 ## Filosofía
 
@@ -6048,9 +6048,9 @@
 | Palabra | Español |
 |---|---|
 | gura | videojuego |
-| gure | tablero |
+| gimedoya | tablero |
 | guri | baraja |
-| guro | rompecabezas |
+| bibegime | rompecabezas |
 | guru | dado |
 | gurivi | barajar |
 
@@ -6060,7 +6060,7 @@
 |---|---|
 | gida | cabezazo |
 | gidavi | cabecear |
-| gide | lanzamiento (en deportes) |
+| busobeva | lanzamiento (en deportes) |
 | gidi | regate, gambeta |
 | gidivi | regatear, gambetear |
 | gidu | barrida (en fútbol) |
@@ -6251,7 +6251,7 @@
 | daga | estadio |
 | dege | gimnasio |
 | dagi | cancha |
-| dago | gimnasio (de pesas) |
+| gubediso | gimnasio (de pesas) |
 | dage | piscina |
 | lohedi | gradas, tribuna |
 | itasase | línea de meta, meta |
@@ -6286,30 +6286,30 @@
 | Palabra | Español |
 |---|---|
 | gapa | récord |
-| gape | medalla |
+| pasogaxo | medalla |
 | gapi | puntaje |
 | gapivi | anotar puntos |
-| gapo | empate |
-| gapova | empatar |
+| izigime | empate |
+| izigimevi | empatar |
 | gapu | eliminación |
-| gepa | delantero |
-| gepi | mediocampista |
+| avobi | delantero |
+| iziyodi | mediocampista |
 | gepo | defensa (jugador), zaguero |
-| gepu | arquero de fútbol, portero de fútbol |
+| vehibi | arquero de fútbol, portero de fútbol |
 | gipa | boxeo |
-| gipe | atletismo |
+| bovagube | atletismo |
 | gipi | natación |
-| gipo | ciclismo |
+| vodugube | ciclismo |
 | gipu | golf |
-| gopa | rugby |
+| vupegeba | rugby |
 | gope | balonmano |
-| gopi | voleibol |
+| bohugeba | voleibol |
 | gupa | expulsión del juego |
-| gupe | penal, penalti |
+| gibisa | penal, penalti |
 | gupi | árbitro |
 | gupisi | silbato |
 | gupive | pitar |
-| gupo | tiro de esquina |
+| sodigeba | tiro de esquina |
 | gupu | saque de banda |
 
 ## Marcas y nombres
@@ -6823,9 +6823,9 @@
 | iretu | siesta |
 | irobi | curandero, curandera |
 | kaba | ciencia ficción |
-| kabe | alta fantasía, fantasía épica |
+| lozikezi | alta fantasía, fantasía épica |
 | kabi | ficción |
-| kabo | terror (el género) |
+| omakezi | terror (el género) |
 | kabu | vida cotidiana (el género) |
 | kunobi | cíborg |
 | kebaba | superhéroe, superheroína |
@@ -6853,9 +6853,9 @@
 | lozetu | criatura mágica de compañía, familiar mágico |
 | luha | otaku |
 | luhadi | convención de fans, evento de anime |
-| luhe | geek, nerd |
+| luhasu | geek, nerd |
 | luhi | miembro de un fandom |
-| luho | fan ocasional |
+| lohisu | fan ocasional |
 | luhu | novato, principiante |
 | nomisa | tesoro |
 | posubi | enano (de fantasía) |
@@ -6865,32 +6865,32 @@
 | prigotu | conejito |
 | pogiri | fénix |
 | safivi | sonrojarse, ponerse rojo |
-| seva | anime |
+| sekisoku | anime |
 | seve | dibujos animados |
-| sevi | historieta, cómic |
+| sekikezi | historieta, cómic |
 | sevo | manga |
 | suvu | tira cómica |
 | sezivi | subir de nivel |
 | siva | cosplay |
-| sive | fanart, arte de fan |
+| komuseki | fanart, arte de fan |
 | sivi | creación de fan |
-| sivo | fanfic, historia de fan |
+| komukezi | fanfic, historia de fan |
 | sivu | meme |
 | ve kuri | legendario |
 | gimevoma | director de juego, máster |
-| vera | arco (de flechas) |
+| xevavela | arco (de flechas) |
 | vere | lanza |
-| veri | arma de combate |
+| vupevago | arma de combate |
 | vero | espada |
-| veru | daga |
+| verosu | daga |
 | tinevade | viaje en el tiempo |
 | vira | arquero, arquera |
-| vire | lancero |
+| verebi | lancero |
 | viri | guerrero, guerrera |
-| viro | samurái, espadachín |
+| verobi | samurái, espadachín |
 | viru | ninja, asesino de las sombras |
 | vumeda | gremio (de aventureros) |
-| vomu | grupo de aventura |
+| vadevume | grupo de aventura |
 | voreva | combo, secuencia de golpes |
 | variti | duelo (combate) |
 | hukobi | actor de voz, doblador |
@@ -7252,27 +7252,27 @@
 | Palabra | Español |
 |---|---|
 | gama | festival |
-| game | carnaval |
+| devigemi | carnaval |
 | gemi | fiesta |
 | gemivi | divertirse |
-| gamo | cumpleaños |
+| birogemi | cumpleaños |
 | gamu | brindis |
-| gema | baile (fiesta) |
+| gomagemi | baile (fiesta) |
 | goma | baile, danza |
 | gomadi | discoteca |
 | gemo | bailar |
-| gemu | bailarín |
+| gomabi | bailarín |
 | gima | partida (de juego) |
 | gimenoki | punto, marcador |
 | gime | juego |
-| gimo | jugar (un juego) |
+| gimevi | jugar (un juego) |
 | gimosi | carta (de baraja) |
 | gimu | jugador |
 | gami | turismo |
 | gome | excursión |
-| gomi | paseo |
+| gomoti | paseo |
 | gomo | pasear |
-| gomu | turista |
+| gamibi | turista |
 | prabadi | baños termales, onsen |
 | behidi | karaoke |
 | bavudi | picnic |
@@ -7427,7 +7427,7 @@
 | vidovela | cinturón de seguridad |
 | vatesu | limpiaparabrisas |
 | vidosoka | espejo retrovisor |
-| xuvo pa gebu | rueda de repuesto |
+| xuvo pa gimusu | rueda de repuesto |
 
 ## Partícula, acción
 
@@ -7918,24 +7918,24 @@
 |---|---|
 | nana | apalancamiento |
 | nanavi | apalancar |
-| nane | margen de garantía |
+| namedosu | margen de garantía |
 | nani | tamaño de la posición |
 | nanu | posición cerrada |
 | nanuvi | cerrar la posición |
-| nena | lote |
+| nenesa | lote |
 | nene | minilote |
-| neni | unidad de negociación |
+| nenesi | unidad de negociación |
 | neno | punto de precio |
-| nenu | pip |
+| nenosu | pip |
 | nina | pico de capital |
 | nini | curva de capital |
 | ninu | drawdown |
-| nona | comprado, posición larga |
-| noni | sin posición |
-| nonu | vendido, posición corta |
+| ikriti | comprado, posición larga |
+| nanuti | sin posición |
+| irkiti | vendido, posición corta |
 | nuna | liquidez |
 | nuni | volumen negociado |
-| nuno | deslizamiento de precio |
+| nunusa | deslizamiento de precio |
 | nunu | spread |
 
 ## Precio en movimiento
@@ -8746,11 +8746,11 @@
 | xada | columna (del tablero) |
 | xadi | casilla (del tablero) |
 | xadu | fila (del tablero) |
-| xeda | paso doble del peón, paso doble |
-| xedavi | avanzar dos casillas |
-| xedi | al paso |
-| xedivi | capturar al paso |
-| xedu | paso simple del peón, paso simple |
+| unibovi | paso doble del peón, paso doble |
+| unibovivi | avanzar dos casillas |
+| izibovi | al paso |
+| izibovivi | capturar al paso |
+| unobovi | paso simple del peón, paso simple |
 
 ## Tecnología
 
@@ -9090,9 +9090,9 @@
 | vadi | vehículo |
 | pasovido | tren |
 | vede | metro (transporte), subte |
-| vedi | boleto de viaje, pasaje |
+| vadekopi | boleto de viaje, pasaje |
 | mabovido | autobús, bus |
-| vedu | tranvía |
+| dobivido | tranvía |
 | vida | camión |
 | vido | auto, carro |
 | vidova | automovilismo |
@@ -9100,8 +9100,8 @@
 | vadevi | viajar |
 | vodo | motocicleta |
 | vodu | bicicleta |
-| voda | barco grande, buque |
-| vodavi | navegar |
+| vodisa | barco grande, buque |
+| vodivi | navegar |
 | vode | submarino |
 | vidi | embarcación |
 | vodi | barco |
@@ -9110,7 +9110,7 @@
 | vuda | aeropuerto |
 | vude | puerto |
 | vudi | ruta, trayecto |
-| vudo | estación (de tren) |
+| vudusa | estación (de tren) |
 | vudu | parada (de autobús) |
 | izeti | embarque |
 | bevati | vuelo |

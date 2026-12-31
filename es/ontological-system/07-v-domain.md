@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Hacer y materia.
 | **O** |  | *vope* albañil |  | *vopo* mecánico |  |
 | **U** | *vupa* hacendado | *vupe* soldado | *vupi* pastor (de ovejas) |  | *vupu* limpiador, personal de limpieza |
 
-**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepidiso* comisaría, *vepikiyo* investigación policial, *vepikopi* denuncia policial, *vepivoma* comisario, *vipahi* ingeniería, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupedosa* rango militar, *vupenuso* tropa, *vupevoma* capitán.
+**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepidiso* comisaría, *vepikiyo* investigación policial, *vepikopi* denuncia policial, *vepivoma* comisario, *vipahi* ingeniería, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupedosa* rango militar, *vupegeba* rugby, *vupegube* arte marcial, *vupenuso* tropa, *vupevago* arma de combate, *vupevoma* capitán.
 
 ## V-T: Partes del auto
 
@@ -99,7 +99,7 @@ Hacer y sentimiento.
 | **A** | *vama* industria |  | *vami* trabajador, peón |  | *vamu* franquicia |
 | **E** |  | *veme* maestro (experto) | *vemi* empresa | *vemo* ayudante |  |
 | **I** | *vima* obra |  | *vimi* servicio | *vimo* trabajo | *vimu* tarea |
-| **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla | *vomu* grupo de aventura |
+| **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla |  |
 | **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio |  | *vumu* aprendizaje |
 
 **Palabras más largas:** *vemibamo* derecho empresarial, *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimobamo* derecho laboral, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimonuso* comisión, *vimoplikebi* aprendiz, *vimotine* jornada, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
@@ -139,12 +139,12 @@ Hacer y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vara* arado |  | *vari* lucha, pelea |  | *varu* regadera (de jardín) |
-| **E** | *vera* arco (de flechas) | *vere* lanza | *veri* arma de combate | *vero* espada | *veru* daga |
-| **I** | *vira* arquero, arquera | *vire* lancero | *viri* guerrero, guerrera | *viro* samurái, espadachín | *viru* ninja, asesino de las sombras |
+| **E** |  | *vere* lanza |  | *vero* espada |  |
+| **I** | *vira* arquero, arquera |  | *viri* guerrero, guerrera |  | *viru* ninja, asesino de las sombras |
 | **O** |  | *vore* ataque |  | *voro* repliegue, retirada |  |
 | **U** | *vura* destrucción |  | *vuri* riesgo |  | *vuru* alarma |
 
-**Palabras más largas:** *varibi* luchador, *variti* duelo (combate), *varusa* manguera, *varuvi* regar, *veravi* tirar con arco, tiro con arco, *verovi* esgrimir, esgrima, *vuruvi* alertar.
+**Palabras más largas:** *varibi* luchador, *variti* duelo (combate), *varusa* manguera, *varuvi* regar, *verebi* lancero, *verobi* samurái, espadachín, *verosu* daga, *verovi* esgrimir, esgrima, *vuruvi* alertar.
 
 ## V-S: Utensilios
 
@@ -184,7 +184,7 @@ Hacer y habla.
 | **O** |  | *vohe* experiencia |  | *voho* calzoncillo |  |
 | **U** | *vuha* traje de baño de una pieza |  | *vuhi* ropa de baño |  | *vuhu* bañador de hombre |
 
-**Palabras más largas:** *vahosa* barril, *vahosi* corcho, *vahoso* bidón, garrafón, *vahovavo* sacacorchos, *vohevi* probar (algo nuevo), experimentar.
+**Palabras más largas:** *vahosa* barril, *vahosi* corcho, *vahoso* bidón, garrafón, *vahovavo* sacacorchos, *vehibi* arquero de fútbol, portero de fútbol, *vohevi* probar (algo nuevo), experimentar.
 
 ## V-N: Costura y tela
 
@@ -207,12 +207,12 @@ Hacer y lugar.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *vada* pistón | *vade* viaje | *vadi* vehículo |  | *vadu* canoa |
-| **E** | *veda* avión | *vede* metro (transporte), subte | *vedi* boleto de viaje, pasaje |  | *vedu* tranvía |
+| **E** | *veda* avión | *vede* metro (transporte), subte |  |  |  |
 | **I** | *vida* camión |  | *vidi* embarcación | *vido* auto, carro |  |
-| **O** | *voda* barco grande, buque | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
-| **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto | *vudo* estación (de tren) | *vudu* parada (de autobús) |
+| **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
+| **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto |  | *vudu* parada (de autobús) |
 
-**Palabras más largas:** *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vaduvi* remar, *vidodi* garaje, cochera, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodavi* navegar, *vodipabe* mástil, *vodiprosi* ron, *vodisi* vela (de barco).
+**Palabras más largas:** *vadekopi* boleto de viaje, pasaje, *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vadevume* grupo de aventura, *vaduvi* remar, *vidodi* garaje, cochera, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodipabe* mástil, *vodiprosi* ron, *vodisa* barco grande, buque, *vodisi* vela (de barco), *vodivi* navegar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estación (de tren).
 
 ## V-L: Hilos, joyas y bolsos
 
@@ -226,7 +226,7 @@ Hacer y vínculos.
 | **O** |  | *vole* mochila |  | *volo* estuche | *volu* hilo, alambre |
 | **U** | *vula* máquina de coser |  | *vuli* dedal | *vulo* anillo | *vulu* monedero |
 
-**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velagori* arpa, *velava* enlazar, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser, *vulopresa* dona, rosquilla.
+**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velageba* tenis (el deporte), *velagori* arpa, *velava* enlazar, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser, *vulopresa* dona, rosquilla.
 
 ## V-X: Prendas y tejido
 

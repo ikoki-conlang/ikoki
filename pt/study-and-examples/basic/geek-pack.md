@@ -22,11 +22,11 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 
 | Arma | | Lutador | |
 |---|---|---|---|
-| *vera* | arco de atirar | *vira* | arqueiro, arqueira |
-| *vere* | lança, a arma | *vire* | lanceiro |
-| *veri* | arma de combate | *viri* | guerreiro, guerreira |
-| *vero* | espada | *viro* | samurai, espadachim |
-| *veru* | adaga | *viru* | ninja, assassino das sombras |
+| *xevavela* | arco de atirar | *vira* | arqueiro, arqueira |
+| *vere* | lança, a arma | *verebi* | lanceiro |
+| *vupevago* | arma de combate | *viri* | guerreiro, guerreira |
+| *vero* | espada | *verobi* | samurai, espadachim |
+| *verosu* | adaga | *viru* | ninja, assassino das sombras |
 
 ## Fofura
 
@@ -55,9 +55,9 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 
 | ikoki | Português |
 |---|---|
-| *seva* | anime |
+| *sekisoku* | anime |
 | *sevo* | mangá |
-| *sevi* | história em quadrinhos, quadrinhos, gibi |
+| *sekikezi* | história em quadrinhos, quadrinhos, gibi |
 | *seve* | desenho animado |
 | *kebi* | personagem |
 | *keba* | herói, heroína |
@@ -70,12 +70,12 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *sokugori* | trilha sonora |
 | *kobihi* | spoiler |
 | *luha* | otaku |
-| *luhe* | geek, nerd |
+| *luhasu* | geek, nerd |
 | *lohi* | fã |
 | *luhu* | novato, iniciante |
 | *siva* | cosplay |
-| *sive* | fanart, arte de fã |
-| *sivo* | fanfic, história de fã |
+| *komuseki* | fanart, arte de fã |
+| *komukezi* | fanfic, história de fã |
 | *sivu* | meme |
 | *luhadi* | convenção de fãs, evento de anime |
 | *lohisi* | produto de fã |
@@ -92,11 +92,11 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *kezigime* | RPG, jogo de RPG |
 | *gimevoma* | mestre de jogo |
 | *gimekopi* | ficha de personagem |
-| *vomu* | grupo de aventura |
+| *vadevume* | grupo de aventura |
 | *vumeda* | guilda |
 | *viri* | guerreiro, guerreira |
 | *vira* | arqueiro, arqueira |
-| *viro* | samurai, espadachim |
+| *verobi* | samurai, espadachim |
 | *viru* | ninja, assassino das sombras |
 | *lozebi* | mago, maga, feiticeiro |
 | *irobi* | curandeiro, curandeira |
@@ -137,10 +137,10 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *lezavi* | invocar |
 | *lanehi* | profecia |
 | *kopisa* | pergaminho |
-| *vera* | arco de atirar |
+| *xevavela* | arco de atirar |
 | *vere* | lança, a arma |
 | *vero* | espada |
-| *veru* | adaga |
+| *verosu* | adaga |
 | *ovasi* | escudo |
 | *eflisa* | armadura |
 | *vagotona* | batalha |
@@ -182,8 +182,8 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 |---|---|
 | *kabi* | ficção |
 | *kaba* | ficção científica |
-| *kabe* | alta fantasia, fantasia épica |
-| *kabo* | terror, o gênero |
+| *lozikezi* | alta fantasia, fantasia épica |
+| *omakezi* | terror, o gênero |
 | *kabu* | cotidiano, o gênero |
 | *kebaba* | super-herói, super-heroína |
 | *kuri* | mito, lenda |
@@ -204,7 +204,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 |---|---|
 | Da prixe gi alalu! | Este gato é extremamente fofo! |
 | Bam prixetu gi alelu. | Meu gatinho é muito fofo. |
-| Ba gle seva la sevo. | Eu gosto de anime e mangá. |
+| Ba gle sekisoku la sevo. | Eu gosto de anime e mangá. |
 | Mu eko kobihi! | Sem spoilers! |
 | Abo emu irobi. | Nós precisamos de um curandeiro. |
 | Viri kre vero la ovasi. | O guerreiro tem uma espada e um escudo. |

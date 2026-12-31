@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.066a_
+_Version 0.067a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -157,7 +157,7 @@ Matter and form.
 | **E** |  |  |  | *peso* copper |  |
 | **O** |  |  |  |  | *posu* gold |
 
-**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasogori* brass instrument, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy), *posupuze* trumpet.
+**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasogaxo* medal, *pasogori* brass instrument, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy), *posupuze* trumpet.
 
 ## P-F: Cleaning
 
@@ -213,7 +213,7 @@ Matter and links.
 | **O** |  |  |  | *polo* drop |  |
 | **U** | *pula* jet | *pule* oil |  |  |  |
 
-**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *pelipodu* iceberg, *pilobi* plumber, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
+**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *peligube* hockey, *pelipodu* iceberg, *pilobi* plumber, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
 
 ## P-X: Position in a contest
 

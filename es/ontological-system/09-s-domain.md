@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.066a_
+_Versión 0.067a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** | *soka* espejo | *soke* dibujante |  | *soko* dibujar | *soku* película |
 | **U** |  |  |  | *suko* pantalla | *suku* fotógrafo |
 
-**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikuho* señal, símbolo, *sekivu* garabatear, garabato, *sikedumo* estudio (de grabación), *sikekoni* código QR, *sikesi* portarretratos, *sokubi* cineasta, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
+**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikezi* historieta, cómic, *sekikuho* señal, símbolo, *sekisoku* anime, *sekivu* garabatear, garabato, *sikedumo* estudio (de grabación), *sikekoni* código QR, *sikesi* portarretratos, *sokubi* cineasta, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
 
 ## S-B: Física
 
@@ -119,8 +119,8 @@ Forma y hacer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sava* escultura |  | *savi* arte visual |  | *savu* collage |
-| **E** | *seva* anime | *seve* dibujos animados | *sevi* historieta, cómic | *sevo* manga | *sevu* pintura (la obra) |
-| **I** | *siva* cosplay | *sive* fanart, arte de fan | *sivi* creación de fan | *sivo* fanfic, historia de fan | *sivu* meme |
+| **E** |  | *seve* dibujos animados |  | *sevo* manga | *sevu* pintura (la obra) |
+| **I** | *siva* cosplay |  | *sivi* creación de fan |  | *sivu* meme |
 | **O** |  | *sove* pintar (un cuadro) |  | *sovo* grabar (en madera o metal) |  |
 | **U** |  |  |  |  | *suvu* tira cómica |
 
@@ -178,7 +178,7 @@ Forma y lugar.
 | **I** | *sida* grava |  | *sidi* asfalto |  | *sidu* cal |
 | **O** |  |  | *sodi* punta |  |  |
 
-**Palabras más largas:** *sodivavo* tenedor.
+**Palabras más largas:** *sodigeba* tiro de esquina, *sodivavo* tenedor.
 
 ## S-L: Composición
 
