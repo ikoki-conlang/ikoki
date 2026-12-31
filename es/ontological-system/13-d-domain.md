@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.068a_
+_Versión 0.069a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -154,7 +154,7 @@ Lugar y vida.
 | **O** | *dora* cielo |  | *dori* hoja (de planta) |  |  |
 | **U** |  | *dure* sol |  | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *darihi* paisaje, *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *doripresi* verdura, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivavo* rastrillo, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durevubo* gorra, *durori* trucha.
+**Palabras más largas:** *darihi* paisaje, *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *dorasase* horizonte, *dorasigo* ozono, *doripresi* verdura, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivavo* rastrillo, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepogi* fusión nuclear, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durevubo* gorra, *durori* trucha.
 
 ## D-S: Partes de la casa
 

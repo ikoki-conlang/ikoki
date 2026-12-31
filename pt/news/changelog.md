@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.069a (dezembro de 2026)
+
+A matemática, a geometria, a física, o céu e o carro estão em ordem.
+
+- **84 compostas novas:** *sesadefu* pirâmide, *pedivela* gravidade, *vikoderu* corrente elétrica.
+- **Séries que dá para adivinhar:** os gases terminam em *sigo* (*birosigo* oxigênio, *puzesigo* nitrogênio), e as estrelas têm *zedi* (*izuzedi* estrela cadente, *zedinuso* constelação).
+- **Fáceis de lembrar:** *izedure* amanhecer, *izodure* entardecer, *dorasase* horizonte, *pogikeyi* termodinâmica.
+- **Regra escrita:** os números e as medidas guardam a última vogal como régua, do maior ao menor.
+- **Tradutor:** em inglês, o quadrado com lados não é mais uma praça; em japonês, nascer do sol, temperatura e respirar saem certos.
+
 ## 0.068a (dezembro de 2026)
 
 O dinheiro, o comércio, o mercado e as funções de trabalho estão em ordem.

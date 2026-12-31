@@ -42,7 +42,7 @@ X is side, Y is depth and Z is height. The full explanation is in [3D spatial co
 | *xani* | width |
 | *yani* | depth |
 | *nese* | length |
-| *nesi* | size |
+| *nusi* | size |
 
 ## Practice
 

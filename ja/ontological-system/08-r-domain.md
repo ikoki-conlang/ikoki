@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -67,7 +67,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *proke* 焼きすぎの、煮すぎの | *proki* 影 |  |  |
 | **U** | *pruka* 辛い | *pruke* 塩辛い | *pruki* 味 | *pruko* すっぱい | *pruku* 苦い |
 
-**もっと長い単語：** *prakedori* コリアンダー、パクチー、*prakepilo* 香水、*prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prekunuso* 和声、ハーモニー、*prekunusovi* 調和させる、和音をつける、*prekuvuso* スピーカー、*prikokuke* 色鉛筆、*prikopide* ステンドグラス、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
+**もっと長い単語：** *prakedori* コリアンダー、パクチー、*prakepilo* 香水、*prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prekunuso* 和声、ハーモニー、*prekunusovi* 調和させる、和音をつける、*prekuvuso* スピーカー、*prekuyule* 振動、周波数、*prekuyulevi* 振動する、*prikokuke* 色鉛筆、*prikopide* ステンドグラス、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
 
 ## R-B：清潔と美容
 

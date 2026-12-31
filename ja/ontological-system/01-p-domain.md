@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -132,7 +132,7 @@ _バージョン0.068a_
 | **O** |  |  | *pogi* 火 |  |  |
 | **U** | *puga* たき火 | *puge* 炎 |  | *pugo* 炭火、燃えさし | *pugu* 火花 |
 
-**もっと長い単語：** *pogidori* ルッコラ、*pogihi* 花火、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
+**もっと長い単語：** *pogidori* ルッコラ、*pogihi* 花火、*pogikeyi* 熱力学、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -199,7 +199,7 @@ _バージョン0.068a_
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
+**もっと長い単語：** *pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivela* 重力、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 
@@ -213,7 +213,7 @@ _バージョン0.068a_
 | **O** |  |  |  | *polo* しずく |  |
 | **U** | *pula* 噴流 | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*pilozare* 屈折、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
 
 ## P-X：勝負での位置
 
@@ -244,7 +244,7 @@ _バージョン0.068a_
 | **O** | *poza* 煙 |  |  |  |  |
 | **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzegeba* 風船、*puzehoma* 息切れ、*puzeva* 息を切らす、あえぐ。
+**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozasigo* 二酸化炭素、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzegeba* 風船、*puzehoma* 息切れ、*puzepaso* アルミニウム、*puzesigo* 窒素、*puzeva* 息を切らす、あえぐ。
 
 ## Pのある反対語
 

@@ -1064,7 +1064,7 @@
 | vosisa | lavaplatos |
 | esosi | alargador eléctrico, extensión eléctrica |
 | gubetate | cronómetro |
-| vetasa | reflector (la luz), foco |
+| zaresa | reflector (la luz), foco |
 | hukosa | megáfono |
 | vukasu | cartucho de tinta |
 | kinisi | escáner |
@@ -1435,21 +1435,21 @@
 | Palabra | Español |
 |---|---|
 | zada | galaxia |
-| zade | constelación |
+| zedinuso | constelación |
 | zadi | espacio, espacio exterior |
-| zado | nebulosa |
-| zeda | supernova |
+| zeditoda | nebulosa |
+| zedivoga | supernova |
 | zedi | estrella |
 | zedo | cometa (del cielo) |
-| zedu | estrella fugaz |
+| izuzedi | estrella fugaz |
 | zida | sistema solar |
 | zido | planeta |
 | zodo | satélite |
 | zidu | asteroide |
-| zoda | amanecer, salida del sol |
+| izedure | amanecer, salida del sol |
 | zode | arcoíris |
-| zodi | horizonte |
-| zodu | atardecer, puesta del sol |
+| dorasase | horizonte |
+| izodure | atardecer, puesta del sol |
 | zuda | eclipse |
 | zudu | agujero negro |
 
@@ -3649,13 +3649,13 @@
 | Palabra | Español |
 |---|---|
 | zaga | logos |
-| zage | providencia |
+| luzodave | providencia |
 | zagi | cosmos |
 | zagu | caos primordial |
-| zega | resonancia |
-| zegi | vibración, frecuencia |
-| zegivi | vibrar |
-| zegu | inmovilidad |
+| yulepreku | resonancia |
+| prekuyule | vibración, frecuencia |
+| prekuyulevi | vibrar |
+| esebesu | inmovilidad |
 | ziga | polo positivo |
 | zigi | polaridad |
 | zigu | polo negativo |
@@ -4895,11 +4895,11 @@
 | niri | ángulo recto |
 | niro | ángulo agudo |
 | niru | ángulo nulo |
-| nora | producto (en matemática) |
+| nihasi | producto (en matemática) |
 | nore | suma |
-| nori | resultado de una cuenta |
+| itanoki | resultado de una cuenta |
 | noro | diferencia (en matemática) |
-| noru | cociente |
+| nihusi | cociente |
 | nura | conjunto universal |
 | nure | unión de conjuntos |
 | nuri | conjunto matemático |
@@ -4923,21 +4923,21 @@
 | Palabra | Español |
 |---|---|
 | saga | sólido |
-| sage | pastoso |
+| sagusa | pastoso |
 | sagi | estado de la materia |
-| sago | líquido |
+| sagu | líquido |
 | sigo | gas |
-| sega | ebullición |
+| erupilo | ebullición |
 | sege | derretimiento |
-| segi | temperatura |
+| soge | temperatura |
 | sego | enfriamiento |
-| segu | congelamiento |
+| urepilo | congelamiento |
 | siga | potencia (en física) |
-| sige | radiación |
+| sigisa | radiación |
 | sigi | energía |
 | sigu | inercia |
 | suga | molécula |
-| suge | átomo |
+| sugasu | átomo |
 | sugi | partícula |
 | papi | materia, material |
 
@@ -5111,7 +5111,7 @@
 | niha une | triple |
 | nihu une | tercio |
 | botuname | pensión alimenticia |
-| nuse duno uni | docena |
+| nusosi duno uni | docena |
 | neso nomi | par de monedas |
 | one tona | media hora |
 | ope hike | cambiar de tema |
@@ -5177,9 +5177,9 @@
 | proliri dire | higuera |
 | prelu vubo | sombrero de paja |
 | puleprane dire | olivo |
-| sesi anu | hexágono |
-| sesi inu | octógono |
-| sesi ono | pentágono |
+| sisi anu | hexágono |
+| sisi inu | octógono |
+| sisi ono | pentágono |
 | si ti | inmediatamente |
 | simi ulifa | desviación estándar |
 | so ne | demasiado |
@@ -5386,28 +5386,28 @@
 |---|---|
 | sata | aceleración |
 | satavi | acelerar un cuerpo |
-| sate | impulso físico |
+| satasu | impulso físico |
 | sati | fuerza física |
-| sato | fricción |
-| seta | gravedad |
+| ufridosu | fricción |
+| pedivela | gravedad |
 | sete | electromagnetismo |
-| seti | fuerza fundamental |
+| satisa | fuerza fundamental |
 | seto | fuerza nuclear fuerte |
-| setu | fuerza nuclear débil |
+| setosu | fuerza nuclear débil |
 | sita | rayo gamma |
-| site | ultravioleta |
+| izezare | ultravioleta |
 | siti | onda física |
-| sito | infrarrojo |
+| izozare | infrarrojo |
 | situ | onda de radio |
-| sota | neutrón |
+| sotesi | neutrón |
 | sote | protón |
-| soti | partícula subatómica |
+| sugisu | partícula subatómica |
 | soto | electrón |
-| sotu | fotón |
+| zaresu | fotón |
 | suta | tensión eléctrica |
-| sute | corriente eléctrica |
+| vikoderu | corriente eléctrica |
 | suti | circuito eléctrico |
-| suto | resistencia eléctrica |
+| vikodipo | resistencia eléctrica |
 | sutu | aislante |
 | dureviko | energía solar |
 | tiloviko | energía eólica |
@@ -5521,14 +5521,14 @@
 | Palabra | Español |
 |---|---|
 | saxa | helio |
-| saxe | nitrógeno |
+| puzesigo | nitrógeno |
 | saxi | gas del aire |
-| saxo | dióxido de carbono |
+| pozasigo | dióxido de carbono |
 | saxu | cloro |
-| sexa | aluminio |
+| puzepaso | aluminio |
 | sexe | titanio |
-| sexu | uranio |
-| sapesi | ozono |
+| vogapaso | uranio |
+| dorasigo | ozono |
 
 ## Geometría
 
@@ -5537,35 +5537,35 @@
 | sasa | esfera |
 | sose | cubo |
 | sasi | figura geométrica |
-| saso | pirámide |
+| sesadefu | pirámide |
 | sasu | cono |
 | seso | rectángulo |
 | sese | rombo |
-| sesi | polígono |
+| sisi | polígono |
 | sesa | triángulo |
-| sesu | cuadrado |
-| seza | auge |
-| sezi | nivel, grado |
+| soso | cuadrado |
+| izesodi | auge |
+| suda | nivel, grado |
 | sisa | recta |
 | nizi | regla (para medir) |
 | sase | línea |
 | saseva | vector |
-| siso | curva |
+| sipesase | curva |
 | sisu | óvalo |
 | siya | circunferencia |
-| siye | diámetro |
+| siyusa | diámetro |
 | siyi | arco de círculo |
-| siyo | radio del círculo |
+| siyusu | radio del círculo |
 | siyu | centro del círculo |
-| sosi | ángulo |
-| soya | cuarta dimensión |
+| sodisase | ángulo |
+| seyosa | cuarta dimensión |
 | soye | espacio tridimensional |
-| soyi | dimensión |
+| seyo | dimensión |
 | soyo | plano geométrico |
-| soyu | punto geométrico |
+| soyosu | punto geométrico |
 | susa | hipotenusa |
 | susi | lado de una figura |
-| suso | cateto |
+| susasu | cateto |
 | susu | vértice |
 | suya | triángulo equilátero |
 | suyi | triángulo isósceles |
@@ -5577,7 +5577,7 @@
 | saya | seno |
 | sayi | trigonometría |
 | sayu | coseno |
-| seyi | tangente |
+| ufrisase | tangente |
 
 ## Gobierno
 
@@ -6271,7 +6271,7 @@
 | zare | luz |
 | zarevi | brillar |
 | ziri | aparente |
-| ziro | oculto |
+| herisi | oculto |
 
 ## Madera y fibra
 
@@ -6335,21 +6335,21 @@
 | Palabra | Español |
 |---|---|
 | nafa | análisis matemático |
-| nafe | álgebra |
+| kehukeyi | álgebra |
 | nafi | área de la matemática |
-| nafo | geometría |
+| sesakeyi | geometría |
 | nafu | aritmética |
-| nefa | fórmula |
+| nokikera | fórmula |
 | nefe | ecuación |
-| nefi | expresión matemática |
+| nokikuho | expresión matemática |
 | nefo | término de una expresión |
-| nefu | símbolo matemático |
+| nokikehu | símbolo matemático |
 | nifa | número complejo |
 | nife | número real |
 | nifi | conjunto numérico |
 | nifo | número entero |
 | nifu | número natural |
-| nofi | estadística |
+| nasekeyi | estadística |
 | nufa | integral de una función |
 | nufi | función matemática |
 | nufu | derivada |
@@ -6388,16 +6388,16 @@
 | Palabra | Español |
 |---|---|
 | vita | acelerador |
-| vite | marcha del auto |
-| vitevi | cambiar de marcha |
+| vitisi | marcha del auto |
+| vitivi | cambiar de marcha |
 | viti | caja de cambios |
-| vito | embrague |
+| osuxivo | embrague |
 | vitu | freno |
 | vada | pistón |
 | vote | biela |
 | vota | motor |
 | voto | cilindro |
-| votu | cigüeñal |
+| votasi | cigüeñal |
 | vuta | escape (del auto) |
 | vuti | refrigeración del motor |
 | vutu | radiador |
@@ -6442,13 +6442,13 @@
 | nasa | total |
 | nase | mayoría |
 | nasi | cantidad |
-| naso | parte |
+| nasu | parte |
 | enisi | resto, saldo |
 | nese | longitud |
-| nesi | tamaño |
+| nusi | tamaño |
 | nisa | kilómetro |
 | nise | metro |
-| nize | cinta métrica |
+| velanoki | cinta métrica |
 | nisi | medida |
 | niso | centímetro |
 | nisu | milímetro |
@@ -6461,7 +6461,7 @@
 | noso | gramo |
 | nosu | miligramo |
 | nusa | multitud |
-| nuse | conjunto |
+| nusosi | conjunto |
 | nuso | grupo |
 | neso | pareja, par (de cosas) |
 | nesobi | pareja (de novios o esposos) |
@@ -6758,7 +6758,7 @@
 | zativi | orbitar |
 | zatu | rotación |
 | zatuva | torque |
-| zeta | año luz |
+| zaretonu | año luz |
 
 ## Mundo digital
 
@@ -6877,7 +6877,7 @@
 | sekikezi | historieta, cómic |
 | sevo | manga |
 | suvu | tira cómica |
-| sezivi | subir de nivel |
+| sudavi | subir de nivel |
 | siva | cosplay |
 | komuseki | fanart, arte de fan |
 | sivi | creación de fan |
@@ -7308,8 +7308,8 @@
 | nativi | operar en el mercado |
 | otedopu | day trade |
 | natu | scalping |
-| neha | número par |
-| nehu | número impar |
+| uninoki | número par |
+| unonoki | número impar |
 | asikuse | orden de entrada |
 | emokuse | orden de negociación |
 | isakuse | orden de salida |
@@ -7423,16 +7423,16 @@
 | Palabra | Español |
 |---|---|
 | vata | capó |
-| vate | parabrisas |
+| vidopide | parabrisas |
 | vati | carrocería |
 | vatu | maletero, cajuela |
-| veta | faro |
+| vidozare | faro |
 | vete | luz direccional, intermitente |
-| veti | tablero del auto |
+| vidosuko | tablero del auto |
 | veto | volante |
-| vetu | bocina |
+| vidohuko | bocina |
 | vidovela | cinturón de seguridad |
-| vatesu | limpiaparabrisas |
+| teluvavo | limpiaparabrisas |
 | vidosoka | espejo retrovisor |
 | xuvo pa gimusu | rueda de repuesto |
 
@@ -8723,12 +8723,12 @@
 | Palabra | Español |
 |---|---|
 | sapa | hidrógeno |
-| sape | oxígeno |
+| birosigo | oxígeno |
 | sapi | elemento químico |
 | sapu | carbono |
 | sipa | vitamina |
 | sepe | proteína |
-| sepi | sustancia |
+| sapisa | sustancia |
 | sepo | ácido |
 | sepa | veneno |
 | sepasi | pesticida |
@@ -8736,13 +8736,13 @@
 | sipidi | gasolinera |
 | sipidu | tanque, tanque de combustible |
 | sapo | carbón |
-| sopa | fusión nuclear |
+| durepogi | fusión nuclear |
 | sope | fisión nuclear |
-| sopi | reacción química |
-| sopivi | reaccionar químicamente |
+| sapiti | reacción química |
+| sapivi | reaccionar químicamente |
 | sopo | oxidación |
 | sopovi | oxidar |
-| sopu | corrosión |
+| soposa | corrosión |
 | supa | alcalino |
 | supi | pH |
 
@@ -8853,19 +8853,19 @@
 | Palabra | Español |
 |---|---|
 | saba | cosmología |
-| sabe | relatividad |
+| tinedeba | relatividad |
 | sabi | teoría física |
-| sabo | termodinámica |
+| pogikeyi | termodinámica |
 | sabu | mecánica cuántica |
-| seba | superposición cuántica |
+| sebesa | superposición cuántica |
 | sebe | entrelazamiento |
-| sebi | estado cuántico |
-| sebu | colapso de la función de onda |
+| sabusi | estado cuántico |
+| sabuti | colapso de la función de onda |
 | siba | reflexión de la luz |
 | sibavi | reflejar la luz |
-| sibe | refracción |
+| pilozare | refracción |
 | sibi | óptica |
-| sibo | difracción |
+| yulezare | difracción |
 | sibu | absorción de la luz |
 
 ## Tiempo
@@ -9128,7 +9128,7 @@
 | afrisi | remo |
 | vaduvi | remar |
 | irevile | saco de dormir, bolsa de dormir |
-| vetuvi | tocar la bocina |
+| vidohukovi | tocar la bocina |
 | vidovodi | transbordador, ferri |
 | bisevodu | patín del diablo, monopatín |
 | bezodi | pista de aterrizaje |

@@ -652,7 +652,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Da gi meza. | Esto es el amor al destino. |
 | Pi tuza, bi komivi uvima pa ote. | Por la mañana, ella imagina las dificultades del día. |
 | Pi eto, bi gekovi ke vi bi to avu. | Por la noche, ella verifica lo que hizo. |
-| Oribo hu gi mozu: di gi naso pa dari. | La muerte no es un mal: es parte de la naturaleza. |
+| Oribo hu gi mozu: di gi nasu pa dari. | La muerte no es un mal: es parte de la naturaleza. |
 | Abihu gi ufu moza. Enisi gi mozi. | La virtud es el único bien. El resto es indiferente. |
 
 ## El mapa y el territorio
@@ -678,7 +678,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | La semilla es un árbol en potencia. El árbol es una semilla en acto. |
 | Ke vi gi ze ofu ke vi gi zo. | Lo que está arriba combina con lo que está abajo. |
 | Zuga la zugu kre fi gafi. | El macrocosmos y el microcosmos tienen el mismo ritmo. |
-| Nas zegivi, nus gi ve iga. | Todo vibra, nada está parado. |
+| Nas prekuyulevi, nus gi ve iga. | Todo vibra, nada está parado. |
 | Na yeli kre edadave la eyidave. | Toda marea tiene flujo y reflujo. |
 | Sekikuho hu gi visi. | El símbolo no es la cosa. |
 | Ka fape babu pa ibi fape ibi. | Quien conoce su propia sombra se conoce a sí mismo. |
@@ -708,7 +708,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Bi to kre prara. | Él tuvo un infarto. |
 | Vasoberi to buruvi bim bade, ete una tona. | El cirujano le operó el corazón, durante cuatro horas. |
 | Ti, bi gi pi birodumo. | Ahora, él está en terapia intensiva. |
-| Vapi isivi beyanesu, la segi. | El enfermero mide la presión arterial, y la temperatura. |
+| Vapi isivi beyanesu, la soge. | El enfermero mide la presión arterial, y la temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | El paciente todavía está débil, pero ya habla. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | Si todo sale bien, él recibe el alta el lunes. |
 | Prodabeka hu gi beka: praka hu iro bari. | Una bacteria no es un virus: el antibiótico no cura la gripe. |
@@ -775,7 +775,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Zata gi uno tonu, la zatu gi uno ote. | Una traslación es un año, y una rotación es un día. |
 | Daro zativi zido une. | La Luna orbita el planeta Tierra. |
 | Zare pa dure adi pi inu tonaru. | La luz del Sol llega en ocho minutos. |
-| Zeta hu gi uno tine: di gi dula. | Un año luz no es un tiempo: es una distancia. |
+| Zaretonu hu gi uno tine: di gi dula. | Un año luz no es un tiempo: es una distancia. |
 | Pi xis zada, zudu iri. | En el centro de la galaxia, existe un agujero negro. |
 | Hifu zare hu odi pa di. | Ni la luz huye de él. |
 | Dara ane. | El universo crece. |
@@ -891,7 +891,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ene gre nera uno. | Un millón es mucho mayor que uno. |
 | Naru uni neru unu. | Menos dos es menor que cero. |
 | Niri gi xi: di ona nira pi uni. | El ángulo recto es el centro: divide el ángulo llano en dos. |
-| Nore pa sosi pa sesa gi nira. | La suma de los ángulos de un triángulo es un ángulo llano. |
+| Nore pa sodisase pa sesa gi nira. | La suma de los ángulos de un triángulo es un ángulo llano. |
 | Erikohi gi hike: nefe irbi huki. | La incógnita es una pregunta: la ecuación esconde la respuesta. |
 
 ## Medidas del día · Nazi

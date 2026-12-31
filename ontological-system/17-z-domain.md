@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -49,8 +49,7 @@ Height and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zata* revolution |  | *zati* orbit |  | *zatu* rotation |
-| **E** | *zeta* light-year |  |  |  |  |
+| **A** | *zata* revolution (orbit around the sun) |  | *zati* orbit |  | *zatu* rotation |
 
 **Longer words:** *zativi* to orbit, *zatuva* torque.
 
@@ -60,12 +59,9 @@ Height and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zaga* logos | *zage* providence | *zagi* cosmos |  | *zagu* primordial chaos |
-| **E** | *zega* resonance |  | *zegi* vibration, frequency |  | *zegu* stillness |
+| **A** | *zaga* logos |  | *zagi* cosmos |  | *zagu* primordial chaos |
 | **I** | *ziga* positive pole |  | *zigi* polarity |  | *zigu* negative pole |
 | **U** | *zuga* macrocosm |  | *zugi* correspondence |  | *zugu* microcosm |
-
-**Longer words:** *zegivi* to vibrate.
 
 ## Z-R: Light
 
@@ -75,10 +71,10 @@ Height and life.
 |---|---|---|---|---|---|
 | **A** |  | *zare* light |  |  |  |
 | **E** |  | *zere* torch |  |  | *zeru* match (for fire) |
-| **I** |  |  | *ziri* apparent | *ziro* hidden |  |
+| **I** |  |  | *ziri* apparent |  |  |
 | **U** |  |  |  | *zuro* candle |  |
 
-**Longer words:** *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zareva* photosynthesis, *zarevi* to shine, *zarevubo* table lamp, bedside lamp, *zurodi* sconce, candle holder, *zurovolu* wick.
+**Longer words:** *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zaresa* spotlight, floodlight, *zaresu* photon, *zaretonu* light-year, *zareva* photosynthesis, *zarevi* to shine, *zarevubo* table lamp, bedside lamp, *zurodi* sconce, candle holder, *zurovolu* wick.
 
 ## Z-S: Axes of space
 
@@ -105,13 +101,13 @@ Height and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zada* galaxy | *zade* constellation | *zadi* outer space, space | *zado* nebula |  |
-| **E** | *zeda* supernova |  | *zedi* star | *zedo* comet | *zedu* shooting star |
+| **A** | *zada* galaxy |  | *zadi* outer space, space |  |  |
+| **E** |  |  | *zedi* star | *zedo* comet |  |
 | **I** | *zida* solar system |  |  | *zido* planet | *zidu* asteroid |
-| **O** | *zoda* dawn, sunrise | *zode* rainbow | *zodi* horizon | *zodo* satellite | *zodu* dusk, sunset |
+| **O** |  | *zode* rainbow |  | *zodo* satellite |  |
 | **U** | *zuda* eclipse |  |  |  | *zudu* black hole |
 
-**Longer words:** *zedibito* alien.
+**Longer words:** *zedibito* alien, *zedinuso* constellation, *zeditoda* nebula, *zedivoga* supernova.
 
 ## Opposites with Z
 

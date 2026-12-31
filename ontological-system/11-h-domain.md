@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ Speech and life.
 | **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
 | **U** | *hura* revelation | *hure* confession | *huri* case | *huro* disguise | *huru* fraud |
 
-**Longer words:** *heribi* stowaway, *heribosi* spy, *herikiyo* investigation, *herikiyobi* detective, investigator, *heriname* bribe, bribery, *herinamevi* to bribe, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
+**Longer words:** *heribi* stowaway, *heribosi* spy, *herikiyo* investigation, *herikiyobi* detective, investigator, *heriname* bribe, bribery, *herinamevi* to bribe, *herisi* hidden, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
 
 ## H-S: Grammar
 

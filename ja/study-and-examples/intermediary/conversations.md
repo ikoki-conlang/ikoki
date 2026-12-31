@@ -246,7 +246,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Vatesu hu gevovi. | ワイパーが動きません。 |
+| Teluvavo hu gevovi. | ワイパーが動きません。 |
 | La vidosoka gi oxido. | それに、バックミラーがこわれています。 |
 | Uku kre xuvo pa gimusu? | スペアタイヤはありますか？ |
 | Ha, pi vatu, po izesu. | はい、トランクの中に、ジャッキといっしょにあります。 |

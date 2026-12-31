@@ -42,7 +42,7 @@ X es el lado, Y es la profundidad y Z es la altura. La explicación completa est
 | *xani* | anchura |
 | *yani* | profundidad |
 | *nese* | longitud |
-| *nesi* | tamaño |
+| *nusi* | tamaño |
 
 ## Práctica
 

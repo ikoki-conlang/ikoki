@@ -1016,11 +1016,11 @@ hukovosu,microfone,Aparelhos,huko,voz + máquina,microphone,Devices,micrófono,�
 nasa,total,Medida,,,total,Measure,total,合計、全体
 nase,maioria,Medida,,,majority,Measure,mayoría,大部分、多数
 nasi,quantidade,Medida,,,quantity,Measure,cantidad,量
-naso,parte,Medida,,,part,Measure,parte,部分
+nasu,parte,Medida,,,part,Measure,parte,部分
 enisi,"resto, saldo",Medida,eni,sobrar + coisa,"rest, remainder, balance (of an account)",Measure,"resto, saldo",残り
 zani,altura,Eixos do espaço,,,height,Axes of space,altura,高さ
 nese,comprimento,Medida,,,length,Measure,longitud,長さ
-nesi,tamanho,Medida,,,size,Measure,tamaño,大きさ、サイズ
+nusi,tamanho,Medida,,,size,Measure,tamaño,大きさ、サイズ
 xani,largura,Eixos do espaço,,,width,Axes of space,anchura,幅
 yani,profundidade,Eixos do espaço,,,depth,Axes of space,profundidad,奥行き、深さ
 nisa,quilômetro,Medida,,,kilometer,Measure,kilómetro,キロメートル
@@ -1034,7 +1034,7 @@ nesu,peso,Medida,,,weight,Measure,peso,重さ
 noso,"grama, medida de peso",Medida,,,gram,Measure,gramo,グラム
 nosu,miligrama,Medida,,,milligram,Measure,miligramo,ミリグラム
 nusa,multidão,Medida,,,crowd,Measure,multitud,群衆
-nuse,conjunto,Medida,,,set,Measure,conjunto,一そろい、集まり
+nusosi,conjunto,Medida,nuso,grupo + coisa,set,Measure,conjunto,一そろい、集まり
 nuso,grupo,Medida,,,group,Measure,grupo,グループ
 neso,"dupla, par",Medida,,,pair,Measure,"pareja, par (de cosas)",ペア、一組
 nusu,indivíduo,Medida,,,individual,Measure,individuo,個人
@@ -2021,18 +2021,18 @@ ui,"susto pequeno, ih",Som ou reação,,,oh (small fright),Sound or reaction,uy 
 tra kane,Wicca,Nome de fora,,,Wicca,Foreign names,Wicca,ウィッカ
 tra yeruzaleni,Jerusalém,Nome de fora,,,Jerusalem,Foreign names,Jerusalén,エルサレム
 zada,galáxia,Céu,,,galaxy,Sky,galaxia,銀河
-zade,constelação,Céu,,,constellation,Sky,constelación,星座
+zedinuso,constelação,Céu,zedi,estrela + grupo,constellation,Sky,constelación,星座
 zadi,"espaço, espaço sideral",Céu,,,"outer space, space",Sky,"espacio, espacio exterior",宇宙空間
 zedi,estrela,Céu,,,star,Sky,estrella,星
 zedo,cometa,Céu,,,comet,Sky,cometa (del cielo),彗星
-zedu,estrela cadente,Céu,,,shooting star,Sky,estrella fugaz,流れ星
+izuzedi,estrela cadente,Céu,izu,cair + estrela,shooting star,Sky,estrella fugaz,流れ星
 zido,planeta,Céu,,,planet,Sky,planeta,惑星
 zodo,satélite,Céu,,,satellite,Sky,satélite,衛星
 zidu,asteroide,Céu,,,asteroid,Sky,asteroide,小惑星
-zoda,"amanhecer, nascer do sol",Céu,,,"dawn, sunrise",Sky,"amanecer, salida del sol",夜明け、日の出
+izedure,"amanhecer, nascer do sol",Céu,ize,subir + sol,"dawn, sunrise",Sky,"amanecer, salida del sol",夜明け、日の出
 zode,arco-íris,Céu,,,rainbow,Sky,arcoíris,虹
-zodi,horizonte,Céu,,,horizon,Sky,horizonte,地平線、水平線
-zodu,"entardecer, pôr do sol, crepúsculo",Céu,,,"dusk, sunset",Sky,"atardecer, puesta del sol",夕暮れ、日の入り
+dorasase,horizonte,Céu,dora,céu + linha,horizon,Sky,horizonte,地平線、水平線
+izodure,"entardecer, pôr do sol, crepúsculo",Céu,izo,descer + sol,"dusk, sunset",Sky,"atardecer, puesta del sol",夕暮れ、日の入り
 zuda,eclipse,Céu,,,eclipse,Sky,eclipse,日食、月食
 toli,"relâmpago, raio",Tempo que faz,,,lightning,Weather,"relámpago, rayo",稲妻
 tili,trovão,Tempo que faz,,,thunder,Weather,trueno,雷鳴
@@ -2156,7 +2156,7 @@ vupi,"pastor, de ovelhas",Profissões,,,shepherd,Professions,pastor (de ovejas),
 prodaplidobi,caçador,Profissões,proda,animal + perseguir + pessoa,hunter,Professions,cazador,猟師
 vupu,faxineiro,Profissões,,,"cleaner, janitor",Professions,"limpiador, personal de limpieza",清掃員
 prodaplido,caçar,Profissões,proda,animal + perseguir,to hunt,Professions,cazar,狩りをする
-sesu,quadrado,Geometria,,,square,Geometry,cuadrado,四角、正方形
+soso,quadrado,Geometria,,,square,Geometry,cuadrado,四角、正方形
 fisi,"forma, feitio",Geometria,,,"shape, form",Geometry,forma,形
 sisu,oval,Geometria,,,oval,Geometry,óvalo,楕円
 bigi,"temperamento, jeito de ser",Temperamento,,,temperament,Temperament,"temperamento, forma de ser",気質
@@ -2303,7 +2303,7 @@ tuzasu,orvalho,Clima,tuza,manhã + objeto pequeno,dew,Climate,rocío,露、朝�
 siko,entalhar,Imagem,,,to carve,Image,tallar,彫る
 siku,"entalhador, escultor",Imagem,,,"carver, sculptor",Image,"tallador, escultor",彫刻家
 prativi,formigar,Ações do corpo,prati,ação de formiga,to tingle,Actions of the body,hormiguear,しびれる、ちくちくする
-nize,"fita métrica, trena",Medida,,,tape measure,Measure,cinta métrica,巻き尺
+velanoki,"fita métrica, trena",Medida,vela,corda + número,tape measure,Measure,cinta métrica,巻き尺
 sufiri,lavanda,Plantas,sufi,vida de roxo,lavender,Plants,lavanda,ラベンダー
 kopikahe,caderno,Documentos,kopi,papel + livro,notebook,Documents,cuaderno,ノート（帳面）
 kahehe,o Metalivro,Publicação,kahe,"livro, e livro: livro de livros",the Metabook,Publishing,el Metalibro,メタブック（書物についての書物）
@@ -2511,14 +2511,14 @@ silu,mistura,Composição,,,mixture,Composition,mezcla,混合、混ぜもの
 sila,volume,Composição,,,volume,Composition,volumen,体積、音量
 sili,conteúdo,Composição,,,content,Composition,contenido,中身、内容
 saga,sólido,Estados da matéria,,,solid,States of matter,sólido,固体
-sage,pastoso,Estados da matéria,,,paste-like,States of matter,pastoso,ペースト状の
-sago,líquido,Estados da matéria,,,liquid,States of matter,líquido,液体
+sagusa,pastoso,Estados da matéria,sagu,líquido + objeto grande,paste-like,States of matter,pastoso,ペースト状の
+sagu,líquido,Estados da matéria,,,liquid,States of matter,líquido,液体
 sigo,gás,Estados da matéria,,,gas,States of matter,gas,気体
-sega,ebulição,Estados da matéria,,,boiling,States of matter,ebullición,沸騰
+erupilo,ebulição,Estados da matéria,eru,esquentar + água,boiling,States of matter,ebullición,沸騰
 sege,derretimento,Estados da matéria,,,melting,States of matter,derretimiento,融解
-segi,temperatura,Estados da matéria,,,temperature,States of matter,temperatura,温度
+soge,temperatura,Estados da matéria,,,temperature,States of matter,temperatura,温度
 sego,resfriamento,Estados da matéria,,,cooling,States of matter,enfriamiento,冷却
-segu,congelamento,Estados da matéria,,,freezing,States of matter,congelamiento,凍結
+urepilo,congelamento,Estados da matéria,ure,esfriar + água,freezing,States of matter,congelamiento,凍結
 siga,potência,Estados da matéria,,,power (physics),States of matter,potencia (en física),仕事率（物理）
 sigi,energia,Estados da matéria,,,energy,States of matter,energía,エネルギー
 sigu,inércia,Estados da matéria,,,inertia,States of matter,inercia,慣性
@@ -2848,18 +2848,18 @@ hiya,abuso,Processo na justiça,,,abuse,Legal proceedings,abuso,虐待、乱用
 heyo,assédio,Processo na justiça,,,harassment,Legal proceedings,acoso,嫌がらせ、ハラスメント
 irbakuho,ofensa,Processo na justiça,irba,machucar + palavra,offense,Legal proceedings,ofensa,侮辱行為
 sapa,hidrogênio,Substâncias,,,hydrogen,Substances,hidrógeno,水素
-sape,oxigênio,Substâncias,,,oxygen,Substances,oxígeno,酸素
+birosigo,oxigênio,Substâncias,biro,vida + gás,oxygen,Substances,oxígeno,酸素
 sapi,elemento químico,Substâncias,,,chemical element,Substances,elemento químico,元素
 sapu,carbono,Substâncias,,,carbon,Substances,carbono,炭素
 pasuso,chumbo,Metais,pasu,ferro mais pesado,lead,Metals,plomo,鉛
 sipa,vitamina,Substâncias,,,vitamin,Substances,vitamina,ビタミン
 sepe,proteína,Substâncias,,,protein,Substances,proteína,たんぱく質
-sepi,substância,Substâncias,,,substance,Substances,sustancia,物質（化学）
+sapisa,substância,Substâncias,sapi,elemento químico + objeto grande,substance,Substances,sustancia,物質（化学）
 sepo,ácido,Substâncias,,,acid,Substances,ácido,酸
 sepa,veneno,Substâncias,,,poison,Substances,veneno,毒
-sige,radiação,Estados da matéria,,,radiation,States of matter,radiación,放射、放射線
+sigisa,radiação,Estados da matéria,sigi,energia + objeto grande,radiation,States of matter,radiación,放射、放射線
 suga,molécula,Estados da matéria,,,molecule,States of matter,molécula,分子
-suge,átomo,Estados da matéria,,,atom,States of matter,átomo,原子
+sugasu,átomo,Estados da matéria,suga,molécula + objeto pequeno,atom,States of matter,átomo,原子
 sugi,partícula,Estados da matéria,,,particle,States of matter,partícula,粒子
 vaza,nave espacial,Transporte especial,,,spaceship,Special transport,nave espacial,宇宙船
 vaze,helicóptero,Transporte especial,,,helicopter,Special transport,helicóptero,ヘリコプター
@@ -2960,7 +2960,7 @@ kuga,roteiro,Publicação,,,script,Publishing,guion,脚本
 kugi,enredo,Publicação,,,plot,Publishing,trama,筋書き
 kugu,sinopse,Publicação,,,synopsis,Publishing,sinopsis,あらすじ
 ziri,aparente,Luz,,,apparent,Light,aparente,目に見える
-ziro,oculto,Luz,,,hidden,Light,oculto,隠れた
+herisi,oculto,Luz,heri,segredo + coisa,hidden,Light,oculto,隠れた
 nivu,nulo,Finanças,,,"null, void",Finance,nulo,無効、空っぽ
 goso,clássico,Palco e estilo,,,classic,Stage and style,clásico,クラシックな、古典的な
 gose,tradicional,Palco e estilo,,,traditional,Stage and style,tradicional,伝統的な
@@ -3046,15 +3046,15 @@ hafisi,possibilidade,Probabilidade e destaque,hafi,possivelmente + coisa,possibi
 sasa,esfera,Geometria,,,sphere,Geometry,esfera,球
 sose,cubo,Geometria,,,cube,Geometry,cubo,立方体
 sasi,figura geométrica,Geometria,,,geometric figure,Geometry,figura geométrica,図形
-saso,pirâmide,Geometria,,,pyramid,Geometry,pirámide,ピラミッド、角錐
+sesadefu,pirâmide,Geometria,sesa,triângulo + torre,pyramid,Geometry,pirámide,ピラミッド、角錐
 sasu,cone,Geometria,,,cone,Geometry,cono,円錐
 seso,retângulo,Geometria,,,rectangle,Geometry,rectángulo,長方形
-sesi,polígono,Geometria,,,polygon,Geometry,polígono,多角形
+sisi,polígono,Geometria,,,polygon,Geometry,polígono,多角形
 sesa,triângulo,Geometria,,,triangle,Geometry,triángulo,三角形
 sisa,reta,Geometria,,,straight line,Geometry,recta,直線
 sase,linha,Geometria,,,line,Geometry,línea,線
-siso,curva,Geometria,,,curve,Geometry,curva,曲線
-sosi,ângulo,Geometria,,,angle,Geometry,ángulo,角、角度
+sipesase,curva,Geometria,sipe,círculo + linha,curve,Geometry,curva,曲線
+sodisase,ângulo,Geometria,sodi,ponta + linha,angle,Geometry,ángulo,角、角度
 sodi,ponta,Estrutura,,,"tip, end",Structure,punta,先、端
 sade,camada,Estrutura,,,layer,Structure,capa,層
 sadi,eixo,Estrutura,,,axis,Structure,eje,軸
@@ -3300,8 +3300,8 @@ yaso,que vai para trás,Eixos do espaço,,,that goes backward,Axes of space,que 
 zasi,vertical,Eixos do espaço,,,vertical,Axes of space,vertical,縦の、垂直の
 xazi,inclinado,Eixos do espaço,,,slanted,Axes of space,inclinado,斜めに傾いた
 xasi,horizontal,Eixos do espaço,,,horizontal,Axes of space,horizontal,水平の
-seza,auge,Geometria,,,"height (peak moment), climax",Geometry,auge,頂点、最高潮
-sezi,"nível, grau",Geometria,,,"level, degree",Geometry,"nivel, grado",水準、レベル
+izesodi,auge,Geometria,ize,subir + ponta,"height (peak moment), climax",Geometry,auge,頂点、最高潮
+suda,"nível, grau",Geometria,,,"level, degree",Geometry,"nivel, grado",水準、レベル
 sama,harmonia,Ordem,,,harmony,Order,armonía,調和
 same,ordem das coisas,Ordem,,,order of things,Order,orden de las cosas,物事の秩序
 sami,arranjo,Ordem,,,arrangement,Order,arreglo,配置、並べ方
@@ -3551,12 +3551,12 @@ siha,fascínio,Signo e simulacro,,,fascination,Sign and simulacrum,fascinación,
 sihi,sedução,Signo e simulacro,,,seduction,Sign and simulacrum,seducción,誘惑
 sihu,desencanto,Signo e simulacro,,,disenchantment,Sign and simulacrum,desencanto,幻滅
 zaga,logos,Cosmos,,,logos,Cosmos,logos,ロゴス（理性）
-zage,providência,Cosmos,,,providence,Cosmos,providencia,摂理
+luzodave,providência,Cosmos,luzo,deus + caminho,providence,Cosmos,providencia,摂理
 zagi,cosmos,Cosmos,,,cosmos,Cosmos,cosmos,コスモス（宇宙の秩序）
 zagu,caos primordial,Cosmos,,,primordial chaos,Cosmos,caos primordial,原初の混沌
-zega,ressonância,Cosmos,,,resonance,Cosmos,resonancia,共鳴
-zegi,"vibração, frequência",Cosmos,,,"vibration, frequency",Cosmos,"vibración, frecuencia",振動、周波数
-zegu,imobilidade,Cosmos,,,stillness,Cosmos,inmovilidad,静止
+yulepreku,ressonância,Cosmos,yule,onda + som,resonance,Cosmos,resonancia,共鳴
+prekuyule,"vibração, frequência",Cosmos,preku,som + onda,"vibration, frequency",Cosmos,"vibración, frecuencia",振動、周波数
+esebesu,imobilidade,Cosmos,ese,pausa + corpo,stillness,Cosmos,inmovilidad,静止
 ziga,polo positivo,Cosmos,,,positive pole,Cosmos,polo positivo,正の極（プラス）
 zigi,polaridade,Cosmos,,,polarity,Cosmos,polaridad,極性
 zigu,polo negativo,Cosmos,,,negative pole,Cosmos,polo negativo,負の極（マイナス）
@@ -3595,7 +3595,7 @@ hizivi,sintetizar,Raciocínio,hizi,,to synthesize,Reasoning,sintetizar,総合す
 sahovi,simular,Signo e simulacro,saho,,to simulate,Sign and simulacrum,simular,シミュレーションする
 sahevi,representar por imagem,Signo e simulacro,sahe,,to represent in an image,Sign and simulacrum,representar en imagen,表現する、描き出す
 sihivi,seduzir,Signo e simulacro,sihi,,to seduce,Sign and simulacrum,seducir,誘惑する
-zegivi,vibrar,Cosmos,zegi,,to vibrate,Cosmos,vibrar,振動する
+prekuyulevi,vibrar,Cosmos,preku,som + onda + ação,to vibrate,Cosmos,vibrar,振動する
 mezivi,assentir,Vida interior,mezi,,to assent,Inner life,"consentir, dar asentimiento",同意を与える（心の中で）
 prazavi,transcender,O ser,praza,,to transcend,Being,trascender,超越する
 mizova,perturbar,Vida interior,mizo,grande ação de perturbação,to disturb,Inner life,perturbar,心を乱す
@@ -3968,63 +3968,63 @@ afaluse,"backup, cópia de segurança","Ação e relação, comparação",afalu,
 dru haru,realidade virtual,Expressão,,realidade ilusória,virtual reality,Expressions,realidad virtual,仮想現実、VR
 kanekihe,linguagem de programação,Expressão,kane,computador + língua,programming language,Expressions,lenguaje de programación,プログラミング言語
 sata,aceleração,Física,,,acceleration,Physics,aceleración,加速度
-sate,impulso físico,Física,,,"momentum, physical impulse",Physics,impulso físico,力積
+satasu,impulso físico,Física,sata,aceleração + objeto pequeno,"momentum, physical impulse",Physics,impulso físico,力積
 sati,força física,Física,,,force (physics),Physics,fuerza física,力（物理）
-sato,atrito,Física,,,friction,Physics,fricción,摩擦
-seta,gravidade,Física,,,gravity,Physics,gravedad,重力
+ufridosu,atrito,Física,ufri,tocar + chão,friction,Physics,fricción,摩擦
+pedivela,gravidade,Física,pedi,terra + corda,gravity,Physics,gravedad,重力
 sete,eletromagnetismo,Física,,,electromagnetism,Physics,electromagnetismo,電磁気力
-seti,força fundamental,Física,,,fundamental force,Physics,fuerza fundamental,基本相互作用
+satisa,força fundamental,Física,sati,força física + objeto grande,fundamental force,Physics,fuerza fundamental,基本相互作用
 seto,força nuclear forte,Física,,,strong nuclear force,Physics,fuerza nuclear fuerte,強い力（物理）
-setu,força nuclear fraca,Física,,,weak nuclear force,Physics,fuerza nuclear débil,弱い力（物理）
+setosu,força nuclear fraca,Física,seto,força nuclear forte + objeto pequeno,weak nuclear force,Physics,fuerza nuclear débil,弱い力（物理）
 sita,raio gama,Física,,,gamma ray,Physics,rayo gamma,ガンマ線
-site,ultravioleta,Física,,,ultraviolet,Physics,ultravioleta,紫外線
+izezare,ultravioleta,Física,ize,subir + luz,ultraviolet,Physics,ultravioleta,紫外線
 siti,onda física,Física,,,wave (physics),Physics,onda física,波（物理）
-sito,infravermelho,Física,,,infrared,Physics,infrarrojo,赤外線
+izozare,infravermelho,Física,izo,descer + luz,infrared,Physics,infrarrojo,赤外線
 situ,onda de rádio,Física,,,radio wave,Physics,onda de radio,電波
-sota,nêutron,Física,,,neutron,Physics,neutrón,中性子
+sotesi,nêutron,Física,sote,próton + coisa,neutron,Physics,neutrón,中性子
 sote,próton,Física,,,proton,Physics,protón,陽子
-soti,partícula subatômica,Física,,,subatomic particle,Physics,partícula subatómica,素粒子、亜原子粒子
+sugisu,partícula subatômica,Física,sugi,partícula + objeto pequeno,subatomic particle,Physics,partícula subatómica,素粒子、亜原子粒子
 soto,elétron,Física,,,electron,Physics,electrón,電子
-sotu,fóton,Física,,,photon,Physics,fotón,光子
+zaresu,fóton,Física,zare,luz + objeto pequeno,photon,Physics,fotón,光子
 suta,tensão elétrica,Física,,,voltage,Physics,tensión eléctrica,電圧
-sute,corrente elétrica,Física,,,electric current,Physics,corriente eléctrica,電流
+vikoderu,corrente elétrica,Física,viko,eletricidade + rio,electric current,Physics,corriente eléctrica,電流
 suti,circuito elétrico,Física,,,electric circuit,Physics,circuito eléctrico,電気回路
-suto,resistência elétrica,Física,,,electrical resistance,Physics,resistencia eléctrica,電気抵抗
+vikodipo,resistência elétrica,Física,viko,eletricidade + muro,electrical resistance,Physics,resistencia eléctrica,電気抵抗
 sutu,isolante,Física,,,insulator,Physics,aislante,絶縁体
 saba,cosmologia,Teorias da física,,,cosmology,Theories of physics,cosmología,宇宙論
-sabe,relatividade,Teorias da física,,,relativity,Theories of physics,relatividad,相対性理論
+tinedeba,relatividade,Teorias da física,tine,tempo + mundo,relativity,Theories of physics,relatividad,相対性理論
 sabi,teoria física,Teorias da física,,,physical theory,Theories of physics,teoría física,物理理論
-sabo,termodinâmica,Teorias da física,,,thermodynamics,Theories of physics,termodinámica,熱力学
+pogikeyi,termodinâmica,Teorias da física,pogi,fogo + ciência,thermodynamics,Theories of physics,termodinámica,熱力学
 sabu,mecânica quântica,Teorias da física,,,quantum mechanics,Theories of physics,mecánica cuántica,量子力学
-seba,superposição quântica,Teorias da física,,,quantum superposition,Theories of physics,superposición cuántica,重ね合わせ（量子の）
+sebesa,superposição quântica,Teorias da física,sebe,emaranhamento + objeto grande,quantum superposition,Theories of physics,superposición cuántica,重ね合わせ（量子の）
 sebe,emaranhamento,Teorias da física,,,entanglement,Theories of physics,entrelazamiento,量子もつれ
-sebi,estado quântico,Teorias da física,,,quantum state,Theories of physics,estado cuántico,量子状態
-sebu,colapso da função de onda,Teorias da física,,,wave function collapse,Theories of physics,colapso de la función de onda,波動関数の収縮
+sabusi,estado quântico,Teorias da física,sabu,mecânica quântica + coisa,quantum state,Theories of physics,estado cuántico,量子状態
+sabuti,colapso da função de onda,Teorias da física,sabu,mecânica quântica + momento,wave function collapse,Theories of physics,colapso de la función de onda,波動関数の収縮
 siba,reflexão da luz,Teorias da física,,,reflection of light,Theories of physics,reflexión de la luz,反射（光の）
-sibe,refração,Teorias da física,,,refraction,Theories of physics,refracción,屈折
+pilozare,refração,Teorias da física,pilo,água + luz,refraction,Theories of physics,refracción,屈折
 sibi,óptica,Teorias da física,,,optics,Theories of physics,óptica,光学
-sibo,difração,Teorias da física,,,diffraction,Theories of physics,difracción,回折
+yulezare,difração,Teorias da física,yule,onda + luz,diffraction,Theories of physics,difracción,回折
 sibu,absorção da luz,Teorias da física,,,absorption of light,Theories of physics,absorción de la luz,吸収（光の）
 solesa,polímero,Composição,sole,composto químico + objeto grande,polymer,Composition,polímero,高分子
 sole,composto químico,Composição,,,chemical compound,Composition,compuesto químico,化合物
 keyivela,ligação química,Composição,keyi,ciência + corda,chemical bond,Composition,enlace químico,化学結合
 solo,íon,Composição,,,ion,Composition,ion,イオン
-sopa,fusão nuclear,Substâncias,,,nuclear fusion,Substances,fusión nuclear,核融合
+durepogi,fusão nuclear,Substâncias,dure,sol + fogo,nuclear fusion,Substances,fusión nuclear,核融合
 sope,fissão nuclear,Substâncias,,,nuclear fission,Substances,fisión nuclear,核分裂
-sopi,reação química,Substâncias,,,chemical reaction,Substances,reacción química,化学反応
+sapiti,reação química,Substâncias,sapi,elemento químico + momento,chemical reaction,Substances,reacción química,化学反応
 sopo,oxidação,Substâncias,,,oxidation,Substances,oxidación,酸化
-sopu,corrosão,Substâncias,,,corrosion,Substances,corrosión,腐食
+soposa,corrosão,Substâncias,sopo,oxidação + objeto grande,corrosion,Substances,corrosión,腐食
 supa,alcalino,Substâncias,,,alkaline,Substances,alcalino,アルカリ性の
 supi,pH,Substâncias,,,pH,Substances,pH,pH
 saxa,hélio,Gases e metais,,,helium,Gases and metals,helio,ヘリウム
-saxe,nitrogênio,Gases e metais,,,nitrogen,Gases and metals,nitrógeno,窒素
+puzesigo,nitrogênio,Gases e metais,puze,ar + gás,nitrogen,Gases and metals,nitrógeno,窒素
 saxi,gás do ar,Gases e metais,,,gas of the air,Gases and metals,gas del aire,空気中の気体
-saxo,gás carbônico,Gases e metais,,,carbon dioxide,Gases and metals,dióxido de carbono,二酸化炭素
+pozasigo,gás carbônico,Gases e metais,poza,fumaça + gás,carbon dioxide,Gases and metals,dióxido de carbono,二酸化炭素
 saxu,cloro,Gases e metais,,,chlorine,Gases and metals,cloro,塩素
-sexa,alumínio,Gases e metais,,,aluminum,Gases and metals,aluminio,アルミニウム
+puzepaso,alumínio,Gases e metais,puze,ar + metal,aluminum,Gases and metals,aluminio,アルミニウム
 sexe,titânio,Gases e metais,,,titanium,Gases and metals,titanio,チタン
 pasosi,liga metálica,Metais,paso,metal misturado,metal alloy,Metals,aleación,合金
-sexu,urânio,Gases e metais,,,uranium,Gases and metals,uranio,ウラン
+vogapaso,urânio,Gases e metais,voga,bomba + metal,uranium,Gases and metals,uranio,ウラン
 pruva,reino biológico,Mundo vivo,,,kingdom (biology),Living world,reino biológico,界（生物の分類）
 prehe,família biológica,Mundo vivo,,,family (biology),Living world,familia biológica,科（生物の分類）
 pruvi,taxonomia,Mundo vivo,,,taxonomy,Living world,taxonomía,生物の分類
@@ -4034,38 +4034,38 @@ prova,seleção natural,Existência,,,natural selection,Existence,selección nat
 prove,adaptação,Existência,,,adaptation,Existence,adaptación,適応
 provi,hereditariedade,Existência,,,heredity,Existence,herencia genética,遺伝
 provo,mutação,Existência,,,mutation,Existence,mutación,突然変異
-zado,nebulosa,Céu,,,nebula,Sky,nebulosa,星雲
+zeditoda,nebulosa,Céu,zedi,estrela + nuvem,nebula,Sky,nebulosa,星雲
 puzu,vácuo,Ar e fumaça,,,vacuum,Air and smoke,vacío (sin aire),真空
-zeda,supernova,Céu,,,supernova,Sky,supernova,超新星
+zedivoga,supernova,Céu,zedi,estrela + bomba,supernova,Sky,supernova,超新星
 zida,sistema solar,Céu,,,solar system,Sky,sistema solar,太陽系
 zata,translação,Movimento dos astros,,,revolution (orbit around the sun),Motion of heavenly bodies,traslación,公転
 zati,órbita,Movimento dos astros,,,orbit,Motion of heavenly bodies,órbita,軌道
 zatu,rotação,Movimento dos astros,,,rotation,Motion of heavenly bodies,rotación,自転
-zeta,ano-luz,Movimento dos astros,,,light-year,Motion of heavenly bodies,año luz,光年
+zaretonu,ano-luz,Movimento dos astros,zare,luz + ano,light-year,Motion of heavenly bodies,año luz,光年
 nafa,análise matemática,Matemática,,,"calculus, mathematical analysis",Mathematics,análisis matemático,微積分、解析
-nafe,álgebra,Matemática,,,algebra,Mathematics,álgebra,代数
+kehukeyi,álgebra,Matemática,kehu,letra + ciência,algebra,Mathematics,álgebra,代数
 nafi,área da matemática,Matemática,,,branch of mathematics,Mathematics,área de la matemática,数学の分野
-nafo,geometria,Matemática,,,geometry,Mathematics,geometría,幾何学
+sesakeyi,geometria,Matemática,sesa,triângulo + ciência,geometry,Mathematics,geometría,幾何学
 nafu,aritmética,Matemática,,,arithmetic,Mathematics,aritmética,算数
-nefa,fórmula,Matemática,,,formula,Mathematics,fórmula,公式
+nokikera,fórmula,Matemática,noki,número + regra,formula,Mathematics,fórmula,公式
 nefe,equação,Matemática,,,equation,Mathematics,ecuación,方程式
-nefi,expressão matemática,Matemática,,,mathematical expression,Mathematics,expresión matemática,数式
+nokikuho,expressão matemática,Matemática,noki,número + palavra,mathematical expression,Mathematics,expresión matemática,数式
 nefo,termo de expressão,Matemática,,,term (of an expression),Mathematics,término de una expresión,項（式の）
-nefu,símbolo matemático,Matemática,,,mathematical symbol,Mathematics,símbolo matemático,数学記号
+nokikehu,símbolo matemático,Matemática,noki,número + letra,mathematical symbol,Mathematics,símbolo matemático,数学記号
 nifa,número complexo,Matemática,,,complex number,Mathematics,número complejo,複素数
 nife,número real,Matemática,,,real number,Mathematics,número real,実数
 nifi,conjunto numérico,Matemática,,,number set,Mathematics,conjunto numérico,数の集合
 nifo,número inteiro,Matemática,,,integer,Mathematics,número entero,整数
 nifu,número natural,Matemática,,,natural number,Mathematics,número natural,自然数
-nofi,estatística,Matemática,,,statistics,Mathematics,estadística,統計
+nasekeyi,estatística,Matemática,nase,maioria + ciência,statistics,Mathematics,estadística,統計
 nufa,integral de função,Matemática,,,integral,Mathematics,integral de una función,積分
 nufi,função matemática,Matemática,,,function (math),Mathematics,función matemática,関数（数学）
 nufu,derivada,Matemática,,,derivative,Mathematics,derivada,微分、導関数
 naha,potência matemática,Operações,,,"exponent, power (math)",Operations,potencia matemática,指数、べき乗
 nahi,operação matemática,Operações,,,mathematical operation,Operations,operación matemática,計算、演算
 nahu,raiz quadrada,Operações,,,square root,Operations,raíz cuadrada,平方根
-neha,número par,Operações,,,even number,Operations,número par,偶数
-nehu,número ímpar,Operações,,,odd number,Operations,número impar,奇数
+uninoki,número par,Operações,uni,dois + número,even number,Operations,número par,偶数
+unonoki,número ímpar,Operações,uno,um + número,odd number,Operations,número impar,奇数
 nihi,porcentagem,Operações,,,percentage,Operations,porcentaje,百分率、パーセント
 nihu,fração,Operações,,,fraction,Operations,fracción,分数
 kiya,descoberta científica,Ciência,,,scientific discovery,Science,descubrimiento científico,科学的発見
@@ -4089,7 +4089,7 @@ taro,herbívoro,Mundo vivo,,,herbivore,Living world,herbívoro,草食動物
 taru,decompositor,Mundo vivo,,,decomposer,Living world,descomponedor,分解者
 sibavi,refletir a luz,Teorias da física,siba,,to reflect light,Theories of physics,reflejar la luz,光を反射する
 sopovi,oxidar,Substâncias,sopo,,to oxidize,Substances,oxidar,酸化する
-sopivi,reagir quimicamente,Substâncias,sopi,,to react chemically,Substances,reaccionar químicamente,化学反応を起こす
+sapivi,reagir quimicamente,Substâncias,sapi,elemento químico + ação,to react chemically,Substances,reaccionar químicamente,化学反応を起こす
 zativi,orbitar,Movimento dos astros,zati,,to orbit,Motion of heavenly bodies,orbitar,軌道を回る
 nahavi,elevar à potência,Operações,naha,,to raise to a power,Operations,elevar a la potencia,累乗する
 provovi,sofrer mutação,Existência,provo,,to mutate,Existence,mutar,突然変異する
@@ -4416,11 +4416,11 @@ nire,ângulo obtuso,Estado dos números,,,obtuse angle,States of numbers,ángulo
 niri,ângulo reto,Estado dos números,,,right angle,States of numbers,ángulo recto,直角
 niro,ângulo agudo,Estado dos números,,,acute angle,States of numbers,ángulo agudo,鋭角
 niru,ângulo nulo,Estado dos números,,,zero angle,States of numbers,ángulo nulo,零角
-nora,produto de conta,Estado dos números,,,product (math),States of numbers,producto (en matemática),積（数学）
+nihasi,produto de conta,Estado dos números,niha,múltiplo + coisa,product (math),States of numbers,producto (en matemática),積（数学）
 nore,soma de conta,Estado dos números,,,sum,States of numbers,suma,和（数学）
-nori,resultado de conta,Estado dos números,,,result (math),States of numbers,resultado de una cuenta,計算結果
+itanoki,resultado de conta,Estado dos números,ita,fim + número,result (math),States of numbers,resultado de una cuenta,計算結果
 noro,diferença de conta,Estado dos números,,,difference (math),States of numbers,diferencia (en matemática),差（数学）
-noru,quociente,Estado dos números,,,quotient,States of numbers,cociente,商（数学）
+nihusi,quociente,Estado dos números,nihu,fração + coisa,quotient,States of numbers,cociente,商（数学）
 nura,conjunto universo,Estado dos números,,,universal set,States of numbers,conjunto universal,全体集合
 nure,união de conjuntos,Estado dos números,,,union of sets,States of numbers,unión de conjuntos,和集合
 nuri,conjunto matemático,Estado dos números,,,set (math),States of numbers,conjunto matemático,集合（数学）
@@ -4429,26 +4429,26 @@ nuru,conjunto vazio,Estado dos números,,,empty set,States of numbers,conjunto v
 niha,múltiplo,Operações,,,multiple,Operations,múltiplo,倍数
 nuha,vírgula decimal,Operações,,,decimal point,Operations,coma decimal,小数点
 siya,circunferência,Geometria,,,circumference,Geometry,circunferencia,円周
-siye,diâmetro,Geometria,,,diameter,Geometry,diámetro,直径
+siyusa,diâmetro,Geometria,siyu,centro do círculo + objeto grande,diameter,Geometry,diámetro,直径
 siyi,arco de círculo,Geometria,,,arc of a circle,Geometry,arco de círculo,弧
-siyo,raio do círculo,Geometria,,,radius,Geometry,radio del círculo,半径
+siyusu,raio do círculo,Geometria,siyu,centro do círculo + objeto pequeno,radius,Geometry,radio del círculo,半径
 siyu,centro do círculo,Geometria,,,center of a circle,Geometry,centro del círculo,円の中心
-soya,quarta dimensão,Geometria,,,fourth dimension,Geometry,cuarta dimensión,四次元
+seyosa,quarta dimensão,Geometria,seyo,dimensão + objeto grande,fourth dimension,Geometry,cuarta dimensión,四次元
 soye,espaço tridimensional,Geometria,,,three-dimensional space,Geometry,espacio tridimensional,三次元空間
-soyi,dimensão,Geometria,,,dimension,Geometry,dimensión,次元
+seyo,dimensão,Geometria,,,dimension,Geometry,dimensión,次元
 soyo,plano geométrico,Geometria,,,geometric plane,Geometry,plano geométrico,平面
-soyu,ponto geométrico,Geometria,,,geometric point,Geometry,punto geométrico,点（幾何）
+soyosu,ponto geométrico,Geometria,soyo,plano geométrico + objeto pequeno,geometric point,Geometry,punto geométrico,点（幾何）
 suya,triângulo equilátero,Geometria,,,equilateral triangle,Geometry,triángulo equilátero,正三角形
 suyi,triângulo isósceles,Geometria,,,isosceles triangle,Geometry,triángulo isósceles,二等辺三角形
 suyu,triângulo escaleno,Geometria,,,scalene triangle,Geometry,triángulo escaleno,不等辺三角形
 susa,hipotenusa,Geometria,,,hypotenuse,Geometry,hipotenusa,斜辺
 susi,lado de figura,Geometria,,,side of a figure,Geometry,lado de una figura,辺
-suso,cateto,Geometria,,,leg (of a right triangle),Geometry,cateto,直角をはさむ辺
+susasu,cateto,Geometria,susa,hipotenusa + objeto pequeno,leg (of a right triangle),Geometry,cateto,直角をはさむ辺
 susu,vértice,Geometria,,,vertex,Geometry,vértice,頂点（図形の）
 saya,seno,Geometria,,,sine,Geometry,seno,サイン（正弦）
 sayi,trigonometria,Geometria,,,trigonometry,Geometry,trigonometría,三角法
 sayu,cosseno,Geometria,,,cosine,Geometry,coseno,コサイン（余弦）
-seyi,tangente,Geometria,,,tangent,Geometry,tangente,タンジェント（正接）
+ufrisase,tangente,Geometria,ufri,tocar + linha,tangent,Geometry,tangente,タンジェント（正接）
 huza,teorema,Raciocínio,,,theorem,Reasoning,teorema,定理
 huzi,demonstração matemática,Raciocínio,,,mathematical proof,Reasoning,demostración matemática,数学の証明
 huzu,conjectura,Raciocínio,,,conjecture,Reasoning,conjetura matemática,予想（数学）
@@ -4465,9 +4465,9 @@ unekera,regra de três,Expressão,une,três + regra,rule of three,Expressions,re
 neku niha,mínimo múltiplo comum,Expressão,,menor múltiplo,least common multiple,Expressions,mínimo común múltiplo,最小公倍数
 subesase,perímetro,Expressão,sube,borda + linha,perimeter,Expressions,perímetro,周の長さ
 dufo pa nufi,limite de função,Expressão,,fronteira da função,limit of a function,Expressions,límite de una función,関数の極限
-sesi ono,pentágono,Expressão,,polígono de cinco,pentagon,Expressions,pentágono,五角形
-sesi anu,hexágono,Expressão,,polígono de seis,hexagon,Expressions,hexágono,六角形
-sesi inu,octógono,Expressão,,polígono de oito,octagon,Expressions,octógono,八角形
+sisi ono,pentágono,Expressão,,polígono de cinco,pentagon,Expressions,pentágono,五角形
+sisi anu,hexágono,Expressão,,polígono de seis,hexagon,Expressions,hexágono,六角形
+sisi inu,octógono,Expressão,,polígono de oito,octagon,Expressions,octógono,八角形
 naza,metro cúbico,Medidas de espaço,,,cubic meter,Measures of space,metro cúbico,立方メートル
 nazi,litro,Medidas de espaço,,,liter,Measures of space,litro,リットル
 nazu,mililitro,Medidas de espaço,,,milliliter,Measures of space,mililitro,ミリリットル
@@ -4487,7 +4487,7 @@ uno nihu uni,"meio em número, um meio",Expressão,,uma fração dois,one half,E
 nihu une,terço,Expressão,,fração três,third (fraction),Expressions,tercio,三分の一
 uni tune,"dois meses, bimestre",Expressão,,dois meses,two-month period,Expressions,"dos meses, bimestre",二か月間
 une tune,trimestre,Expressão,,três meses,quarter (three months),Expressions,trimestre,三か月、四半期
-nuse duno uni,dúzia,Expressão,,conjunto de doze,dozen,Expressions,docena,一ダース
+nusosi duno uni,dúzia,Expressão,,conjunto de doze,dozen,Expressions,docena,一ダース
 nara asa,mais infinito,Expressão,,infinito positivo,plus infinity,Expressions,más infinito,正の無限大
 naru asa,menos infinito,Expressão,,infinito negativo,minus infinity,Expressions,menos infinito,負の無限大
 gala,"combinação no jogo, combinação",Xadrez,,,combination (chess),Chess,"combinación en el juego, combinación",コンビネーション（チェス）
@@ -4581,24 +4581,24 @@ sida,brita,Construção,,,gravel (crushed stone),Construction,grava,砕石
 panopudo,gesso,"Material de obra, cola e tinta",pano,pó + pedra,"gypsum, plaster","Building material, glue and paint",yeso,石こう
 sidu,cal,Construção,,,lime (mineral),Construction,cal,石灰
 vita,acelerador,Mecânica,,,"accelerator, gas pedal",Mechanics,acelerador,アクセル
-vite,marcha do carro,Mecânica,,,gear (of a car),Mechanics,marcha del auto,ギア（車の）
+vitisi,marcha do carro,Mecânica,viti,câmbio do carro + coisa,gear (of a car),Mechanics,marcha del auto,ギア（車の）
 viti,"câmbio do carro, caixa de câmbio, marcha",Mecânica,,,"gearbox, transmission",Mechanics,caja de cambios,変速機
-vito,embreagem,Mecânica,,,clutch,Mechanics,embrague,クラッチ
+osuxivo,embreagem,Mecânica,osu,juntar + roda,clutch,Mechanics,embrague,クラッチ
 vitu,freio,Mecânica,,,brake,Mechanics,freno,ブレーキ
 vada,pistão,Mecânica,,,piston,Mechanics,pistón,ピストン
 vote,biela,Mecânica,,,connecting rod,Mechanics,biela,コンロッド
 voto,cilindro,Mecânica,,,cylinder,Mechanics,cilindro,シリンダー
-votu,virabrequim,Mecânica,,,crankshaft,Mechanics,cigüeñal,クランクシャフト
+votasi,virabrequim,Mecânica,vota,motor + coisa,crankshaft,Mechanics,cigüeñal,クランクシャフト
 vuta,escapamento,Mecânica,,,exhaust,Mechanics,escape (del auto),排気管
 vuti,arrefecimento,Mecânica,,,cooling system,Mechanics,refrigeración del motor,冷却装置
 vutu,radiador,Mecânica,,,radiator,Mechanics,radiador,ラジエーター
 vata,capô,Partes do carro,,,hood (of a car),Car parts,capó,ボンネット
-vate,para-brisa,Partes do carro,,,windshield,Car parts,parabrisas,フロントガラス
+vidopide,para-brisa,Partes do carro,vido,carro + vidro,windshield,Car parts,parabrisas,フロントガラス
 vati,lataria,Partes do carro,,,bodywork,Car parts,carrocería,車体
 vatu,porta-malas,Partes do carro,,,trunk (of a car),Car parts,"maletero, cajuela",トランク（車の）
-veta,farol,Partes do carro,,,headlight,Car parts,faro,ヘッドライト
+vidozare,farol,Partes do carro,vido,carro + luz,headlight,Car parts,faro,ヘッドライト
 vete,pisca-pisca,Partes do carro,,,turn signal,Car parts,"luz direccional, intermitente",ウインカー
-veti,painel do carro,Partes do carro,,,dashboard,Car parts,tablero del auto,ダッシュボード
+vidosuko,painel do carro,Partes do carro,vido,carro + tela,dashboard,Car parts,tablero del auto,ダッシュボード
 xova,polia,Rodagem,,,pulley,Wheels and transmission,polea,滑車
 xove,correia,Rodagem,,,belt (of a machine),Wheels and transmission,correa,伝動ベルト
 xovi,transmissão,Rodagem,,,drivetrain,Wheels and transmission,transmisión (mecánica),動力伝達装置
@@ -4613,7 +4613,7 @@ vivevi,pregar,Objetos,vive,,to nail,Objects,clavar,くぎを打つ
 vovevi,parafusar,Objetos,vove,,to screw,Objects,atornillar,ねじで締める
 pasopovivi,soldar,Ferramentas de obra,paso,metal + cera + ação,to weld,Construction tools,soldar,溶接する
 osuyudovi,encaixar,Ferramentas de obra,osu,juntar + buraco + ação,to fit together,Construction tools,encajar,はめ込む
-vitevi,trocar de marcha,Mecânica,vite,,to shift gears,Mechanics,cambiar de marcha,ギアを変える
+vitivi,trocar de marcha,Mecânica,viti,câmbio do carro + ação,to shift gears,Mechanics,cambiar de marcha,ギアを変える
 dubuvi,estacionar,Cidade,dubu,ação de vaga,to park,City,estacionar,駐車する
 dihobuyevi,revestir,Construção,diho,parede + pele + ação,to clad,Construction,revestir,上張りする、外装する
 prikovi,"pintar (uma superfície), colorir",Sentidos,priko,,"to paint (a surface), to color",Senses,"pintar (una superficie), colorear",塗る、色をつける
@@ -4624,7 +4624,7 @@ pilobi,encanador,Profissões,pilo,pessoa de água,plumber,Professions,plomero,�
 pasopovibi,soldador,Ferramentas de obra,paso,metal + cera + pessoa,welder,Construction tools,soldador,溶接工
 xazidi,rampa,Geometria,,,ramp,Geometry,rampa,スロープ、傾斜路
 sipidi,posto de gasolina,Substâncias,sipi,,gas station,Substances,gasolinera,ガソリンスタンド
-vetu,buzina,Partes do carro,,,horn (of a car),Car parts,bocina,クラクション
+vidohuko,buzina,Partes do carro,vido,carro + voz,horn (of a car),Car parts,bocina,クラクション
 sipidu,"tanque, tanque de combustível",Substâncias,sipi,pequeno lugar de combustível,"tank, fuel tank",Substances,"tanque, tanque de combustible",燃料タンク
 pote,ferrugem,O que o tempo deixa,,,rust,What time leaves behind,"óxido, herrumbre",さび
 uvenasi,lixa,Ferramentas,uvena,objeto de muito áspero,sandpaper,Tools,lija,紙やすり
@@ -6568,7 +6568,7 @@ otixosi,"saque de vitória, espólio",Mundo geek,otixo,objeto da vitória,loot,G
 vumeda,guilda,Mundo geek,vume,grande lugar da equipe,guild,Geek world,gremio (de aventureros),ギルド
 variti,duelo,Mundo geek,vari,luta + momento,duel,Geek world,duelo (combate),決闘
 voreva,"combo, sequência de golpes",Mundo geek,vore,grande ação de ataque,combo,Geek world,"combo, secuencia de golpes",コンボ、連続技
-sezivi,subir de nível,Mundo geek,sezi,ação de nível,to level up,Geek world,subir de nivel,レベルアップする
+sudavi,subir de nível,Mundo geek,suda,nível + ação,to level up,Geek world,subir de nivel,レベルアップする
 gimesa,console de jogo,Mundo geek,gime,grande objeto de jogo,game console,Geek world,consola de juegos,ゲーム機
 gimesi,item de jogo,Mundo geek,gime,objeto de jogo,game item,Geek world,objeto de juego,アイテム（ゲームの）
 gimesu,controle de jogo,Mundo geek,gime,pequeno objeto de jogo,game controller,Geek world,"control de juego, mando",コントローラー（ゲームの）
@@ -7914,7 +7914,7 @@ prufuri,bordo (a árvore),Plantas,prufu,ser vivo de calda,maple,Plants,arce,カ�
 vasiri,tulipa,Plantas,vasi,ser vivo de xícara,tulip,Plants,tulipán,チューリップ
 prelo,lírio,Plantas,,,lily,Plants,"lirio, azucena",ユリ
 prodabise,casco (de animal),Animais,proda,animal + pé,hoof,Animals,"pezuña, casco de animal",ひづめ
-sapesi,ozônio,Gases e metais,sape,objeto de oxigênio,ozone,Gases and metals,ozono,オゾン
+dorasigo,ozônio,Gases e metais,dora,céu + gás,ozone,Gases and metals,ozono,オゾン
 busovi,"apertar a mão, aperto de mão",Convivência,buso,ação de mão,"to shake hands, handshake",Living together,"dar la mano, apretón de manos",握手する、握手
 bosihi,"piscar o olho, piscadela",Ações do corpo,bosi,som de olho,"to wink, wink",Actions of the body,"guiñar el ojo, guiño",ウインクする、ウインク
 ehehu,risadinha,Ações do corpo,,,giggle,Actions of the body,risita,くすくす笑い
@@ -8092,14 +8092,14 @@ lilabi,"noiva (no casamento), noivo (no casamento)",Laços,lila,pessoa de casame
 liga pa lila,lua de mel,Celebrações,,,honeymoon,Celebrations,luna de miel,新婚旅行
 kusevulo,aliança de casamento,Celebrações,kuse,contrato + anel,wedding ring,Celebrations,"anillo de boda, alianza",結婚指輪
 lugusi,caixão,Celebrações,lugu,funeral + coisa,coffin,Celebrations,ataúd,ひつぎ
-vatesu,limpador de para-brisa,Partes do carro,vate,pequeno objeto de para-brisa,windshield wiper,Car parts,limpiaparabrisas,ワイパー
+teluvavo,limpador de para-brisa,Partes do carro,telu,chuva + ferramenta,windshield wiper,Car parts,limpiaparabrisas,ワイパー
 vidosoka,retrovisor,Partes do carro,vido,carro + espelho,rearview mirror,Car parts,espejo retrovisor,バックミラー
 izesu,macaco hidráulico,Mecânica,,,car jack,Mechanics,gato hidráulico,ジャッキ
 davedu,acostamento,Vias e fábricas,dave,pequeno lugar de caminho,road shoulder,Roads and factories,"arcén, banquina",路肩
 opedi,rotatória,Vias e fábricas,,,roundabout,Roads and factories,rotonda,環状交差点
 debodi,"cruzamento de ruas, cruzamento",Vias e fábricas,debo,lugar de esquina,"intersection, crossroads",Roads and factories,"cruce de calles, intersección",交差点
 devu,"lombada, quebra-molas",Vias e fábricas,,,speed bump,Roads and factories,"lomo de burro, badén",減速帯
-vetuvi,buzinar,Viagem,vetu,ação de buzina,to honk,Travel,tocar la bocina,クラクションを鳴らす
+vidohukovi,buzinar,Viagem,vido,carro + voz + ação,to honk,Travel,tocar la bocina,クラクションを鳴らす
 vidovodi,balsa,Viagem,vido,carro + barco,ferry,Travel,"transbordador, ferri",フェリー
 bisevodu,patinete,Viagem,bise,pé + bicicleta,scooter,Travel,"patín del diablo, monopatín",キックボード
 xuvo pa gimusu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
@@ -8168,7 +8168,7 @@ gumopabe,gangorra,Brinquedos,gumo,brinquedo + madeira,seesaw,Toys,"subibaja, bal
 guda,carrossel,Lazer,,,"carousel, merry-go-round",Leisure,"carrusel, calesita",メリーゴーラウンド
 gemixivo,roda-gigante,Lazer,gemi,festa + roda,Ferris wheel,Leisure,"noria, rueda de la fortuna",観覧車
 asikopidi,bilheteria,Lazer,asi,entrar + papel + lugar,"ticket office, box office",Leisure,"taquilla, boletería",切符売り場
-vetasa,holofote,Aparelhos,veta,grande objeto de farol,"spotlight, floodlight",Devices,"reflector (la luz), foco",スポットライト
+zaresa,holofote,Aparelhos,zare,luz + objeto grande,"spotlight, floodlight",Devices,"reflector (la luz), foco",スポットライト
 hukosa,megafone,Aparelhos,huko,grande objeto de voz,megaphone,Devices,megáfono,メガホン
 gagisa,saxofone,Instrumentos,gagi,instrumento de sopro + objeto grande,saxophone,Instruments,saxofón,サックス
 zurovolu,pavio,Objetos,zuro,vela + fio,wick,Objects,mecha de vela,ろうそくの芯

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -142,7 +142,7 @@ Pessoa e vida.
 | **O** |  | *bore* infecção |  |  | *boru* febre |
 | **U** | *bura* ferida | *bure* remédio | *buri* sintoma |  | *buru* cirurgia |
 
-**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *berikopi* atestado médico, *berivimo* atendimento médico, *birabi* parteira, parteiro, *birodumo* terapia intensiva, UTI, *birogemi* aniversário, *birokeyi* biologia, *birokopi* certidão de nascimento, *birovi* viver, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
+**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *berikopi* atestado médico, *berivimo* atendimento médico, *birabi* parteira, parteiro, *birodumo* terapia intensiva, UTI, *birogemi* aniversário, *birokeyi* biologia, *birokopi* certidão de nascimento, *birosigo* oxigênio, *birovi* viver, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
 
 ## B-S: O corpo por fora
 

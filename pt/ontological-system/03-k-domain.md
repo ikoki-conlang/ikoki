@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -196,7 +196,7 @@ Conhecimento e fala.
 | **O** | *koha* notícia |  | *kohi* nome |  |  |
 | **U** | *kuha* alfabeto |  |  | *kuho* palavra |  |
 
-**Palavras maiores:** *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohabi* jornalista, *kohahike* entrevista coletiva, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
+**Palavras maiores:** *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahibi* poeta, *keheri* biografia, *kehukeyi* álgebra, *kehusu* sílaba, *kehuvi* soletrar, *kohabi* jornalista, *kohahike* entrevista coletiva, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
 
 ## K-N: Computador e rede
 

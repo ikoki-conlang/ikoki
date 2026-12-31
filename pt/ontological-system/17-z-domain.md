@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · Português · [Español](../../es/ontological-system/17-z-domain.md) · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,7 +50,6 @@ Altura e tempo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zata* translação |  | *zati* órbita |  | *zatu* rotação |
-| **E** | *zeta* ano-luz |  |  |  |  |
 
 **Palavras maiores:** *zativi* orbitar, *zatuva* torque.
 
@@ -60,12 +59,9 @@ Altura e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zaga* logos | *zage* providência | *zagi* cosmos |  | *zagu* caos primordial |
-| **E** | *zega* ressonância |  | *zegi* vibração, frequência |  | *zegu* imobilidade |
+| **A** | *zaga* logos |  | *zagi* cosmos |  | *zagu* caos primordial |
 | **I** | *ziga* polo positivo |  | *zigi* polaridade |  | *zigu* polo negativo |
 | **U** | *zuga* macrocosmo |  | *zugi* correspondência |  | *zugu* microcosmo |
-
-**Palavras maiores:** *zegivi* vibrar.
 
 ## Z-R: Luz
 
@@ -75,10 +71,10 @@ Altura e vida.
 |---|---|---|---|---|---|
 | **A** |  | *zare* luz |  |  |  |
 | **E** |  | *zere* tocha |  |  | *zeru* fósforo |
-| **I** |  |  | *ziri* aparente | *ziro* oculto |  |
+| **I** |  |  | *ziri* aparente |  |  |
 | **U** |  |  |  | *zuro* vela, de acender |  |
 
-**Palavras maiores:** *zarekuke* marca-texto, *zarere* vaga-lume, *zareru* piscar, bruxulear, *zareva* fotossíntese, *zarevi* brilhar, *zarevubo* abajur, *zurodi* arandela, castiçal, *zurovolu* pavio.
+**Palavras maiores:** *zarekuke* marca-texto, *zarere* vaga-lume, *zareru* piscar, bruxulear, *zaresa* holofote, *zaresu* fóton, *zaretonu* ano-luz, *zareva* fotossíntese, *zarevi* brilhar, *zarevubo* abajur, *zurodi* arandela, castiçal, *zurovolu* pavio.
 
 ## Z-S: Eixos do espaço
 
@@ -105,13 +101,13 @@ Altura e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zada* galáxia | *zade* constelação | *zadi* espaço, espaço sideral | *zado* nebulosa |  |
-| **E** | *zeda* supernova |  | *zedi* estrela | *zedo* cometa | *zedu* estrela cadente |
+| **A** | *zada* galáxia |  | *zadi* espaço, espaço sideral |  |  |
+| **E** |  |  | *zedi* estrela | *zedo* cometa |  |
 | **I** | *zida* sistema solar |  |  | *zido* planeta | *zidu* asteroide |
-| **O** | *zoda* amanhecer, nascer do sol | *zode* arco-íris | *zodi* horizonte | *zodo* satélite | *zodu* entardecer, pôr do sol, crepúsculo |
+| **O** |  | *zode* arco-íris |  | *zodo* satélite |  |
 | **U** | *zuda* eclipse |  |  |  | *zudu* buraco negro |
 
-**Palavras maiores:** *zedibito* alienígena, extraterrestre.
+**Palavras maiores:** *zedibito* alienígena, extraterrestre, *zedinuso* constelação, *zeditoda* nebulosa, *zedivoga* supernova.
 
 ## Contrários com Z
 

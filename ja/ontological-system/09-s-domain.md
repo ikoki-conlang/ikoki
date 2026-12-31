@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sapa* 水素 | *sape* 酸素 | *sapi* 元素 | *sapo* 炭、石炭 | *sapu* 炭素 |
-| **E** | *sepa* 毒 | *sepe* たんぱく質 | *sepi* 物質（化学） | *sepo* 酸 |  |
+| **A** | *sapa* 水素 |  | *sapi* 元素 | *sapo* 炭、石炭 | *sapu* 炭素 |
+| **E** | *sepa* 毒 | *sepe* たんぱく質 |  | *sepo* 酸 |  |
 | **I** | *sipa* ビタミン | *sipe* 円 | *sipi* 燃料 |  |  |
-| **O** | *sopa* 核融合 | *sope* 核分裂 | *sopi* 化学反応 | *sopo* 酸化 | *sopu* 腐食 |
+| **O** |  | *sope* 核分裂 |  | *sopo* 酸化 |  |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sapesi* オゾン、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipevavo* コンパス（製図の）、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
+**もっと長い単語：** *sapisa* 物質（化学）、*sapiti* 化学反応、*sapivi* 化学反応を起こす、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipesase* 曲線、*sipevavo* コンパス（製図の）、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*soposa* 腐食、*sopovi* 酸化する。
 
 ## S-T：力と波
 
@@ -54,13 +54,13 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sata* 加速度 | *sate* 力積 | *sati* 力（物理） | *sato* 摩擦 |  |
-| **E** | *seta* 重力 | *sete* 電磁気力 | *seti* 基本相互作用 | *seto* 強い力（物理） | *setu* 弱い力（物理） |
-| **I** | *sita* ガンマ線 | *site* 紫外線 | *siti* 波（物理） | *sito* 赤外線 | *situ* 電波 |
-| **O** | *sota* 中性子 | *sote* 陽子 | *soti* 素粒子 | *soto* 電子 | *sotu* 光子 |
-| **U** | *suta* 電圧 | *sute* 電流 | *suti* 電気回路 | *suto* 電気抵抗 | *sutu* 絶縁体 |
+| **A** | *sata* 加速度 |  | *sati* 力（物理） |  |  |
+| **E** |  | *sete* 電磁気力 |  | *seto* 強い力（物理） |  |
+| **I** | *sita* ガンマ線 |  | *siti* 波（物理） |  | *situ* 電波 |
+| **O** |  | *sote* 陽子 |  | *soto* 電子 |  |
+| **U** | *suta* 電圧 |  | *suti* 電気回路 |  | *sutu* 絶縁体 |
 
-**もっと長い単語：** *satavi* 加速させる。
+**もっと長い単語：** *satasu* 力積、*satavi* 加速させる、*satisa* 基本相互作用、*setosu* 弱い力（物理）、*sotesi* 中性子。
 
 ## S-K：映像
 
@@ -82,12 +82,12 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saba* 宇宙論 | *sabe* 相対性理論 | *sabi* 物理理論 | *sabo* 熱力学 | *sabu* 量子力学 |
-| **E** | *seba* 重ね合わせ（量子の） | *sebe* 量子もつれ | *sebi* 量子状態 |  | *sebu* 波動関数の収縮 |
-| **I** | *siba* 反射（光の） | *sibe* 屈折 | *sibi* 光学 | *sibo* 回折 | *sibu* 吸収（光の） |
+| **A** | *saba* 宇宙論 |  | *sabi* 物理理論 |  | *sabu* 量子力学 |
+| **E** |  | *sebe* 量子もつれ |  |  |  |
+| **I** | *siba* 反射（光の） |  | *sibi* 光学 |  | *sibu* 吸収（光の） |
 | **U** |  | *sube* へり |  |  |  |
 
-**もっと長い単語：** *sibavi* 光を反射する、*subesase* 周の長さ。
+**もっと長い単語：** *sabusi* 量子状態、*sabuti* 波動関数の収縮、*sebesa* 重ね合わせ（量子の）、*sibavi* 光を反射する、*subesase* 周の長さ。
 
 ## S-M：順序
 
@@ -107,10 +107,13 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saga* 固体 | *sage* ペースト状の | *sagi* 物質の状態 | *sago* 液体 |  |
-| **E** | *sega* 沸騰 | *sege* 融解 | *segi* 温度 | *sego* 冷却 | *segu* 凍結 |
-| **I** | *siga* 仕事率（物理） | *sige* 放射、放射線 | *sigi* エネルギー | *sigo* 気体 | *sigu* 慣性 |
-| **U** | *suga* 分子 | *suge* 原子 | *sugi* 粒子 |  |  |
+| **A** | *saga* 固体 |  | *sagi* 物質の状態 |  | *sagu* 液体 |
+| **E** |  | *sege* 融解 |  | *sego* 冷却 |  |
+| **I** | *siga* 仕事率（物理） |  | *sigi* エネルギー | *sigo* 気体 | *sigu* 慣性 |
+| **O** |  | *soge* 温度 |  |  |  |
+| **U** | *suga* 分子 |  | *sugi* 粒子 |  |  |
+
+**もっと長い単語：** *sagusa* ペースト状の、*sigisa* 放射、放射線、*sugasu* 原子、*sugisu* 素粒子、亜原子粒子。
 
 ## S-V：美術
 
@@ -133,13 +136,13 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sasa* 球 | *sase* 線 | *sasi* 図形 | *saso* ピラミッド、角錐 | *sasu* 円錐 |
-| **E** | *sesa* 三角形 | *sese* ひし形 | *sesi* 多角形 | *seso* 長方形 | *sesu* 四角、正方形 |
-| **I** | *sisa* 直線 |  |  | *siso* 曲線 | *sisu* 楕円 |
-| **O** |  | *sose* 立方体 | *sosi* 角、角度 |  |  |
-| **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
+| **A** | *sasa* 球 | *sase* 線 | *sasi* 図形 |  | *sasu* 円錐 |
+| **E** | *sesa* 三角形 | *sese* ひし形 |  | *seso* 長方形 |  |
+| **I** | *sisa* 直線 |  | *sisi* 多角形 |  | *sisu* 楕円 |
+| **O** |  | *sose* 立方体 |  | *soso* 四角、正方形 |  |
+| **U** | *susa* 斜辺 |  | *susi* 辺 |  | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sasekoni* バーコード、*saseproda* アナグマ、*sasepruve* しまうま、*saseva* ベクトル、*sasevi* 下線を引く、*sasevoni* 横断幕、帯、*sasevuso* スネアドラム。
+**もっと長い単語：** *sasekoni* バーコード、*saseproda* アナグマ、*sasepruve* しまうま、*saseva* ベクトル、*sasevi* 下線を引く、*sasevoni* 横断幕、帯、*sasevuso* スネアドラム、*sesadefu* ピラミッド、角錐、*sesakeyi* 幾何学、*susasu* 直角をはさむ辺。
 
 ## S-F：色
 
@@ -177,8 +180,9 @@ _バージョン0.068a_
 | **E** | *seda* 城壁 | *sede* ダム、堤防 | *sedi* 障害物、仕切り | *sedo* 柵、フェンス |  |
 | **I** | *sida* 砕石 |  | *sidi* アスファルト |  | *sidu* 石灰 |
 | **O** |  |  | *sodi* 先、端 |  |  |
+| **U** | *suda* 水準、レベル |  |  |  |  |
 
-**もっと長い単語：** *sodigeba* コーナーキック、*sodivavo* フォーク。
+**もっと長い単語：** *sodigeba* コーナーキック、*sodisase* 角、角度、*sodivavo* フォーク、*sudavi* レベルアップする。
 
 ## S-L：作曲と構成
 
@@ -198,8 +202,8 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saxa* ヘリウム | *saxe* 窒素 | *saxi* 空気中の気体 | *saxo* 二酸化炭素 | *saxu* 塩素 |
-| **E** | *sexa* アルミニウム | *sexe* チタン |  |  | *sexu* ウラン |
+| **A** | *saxa* ヘリウム |  | *saxi* 空気中の気体 |  | *saxu* 塩素 |
+| **E** |  | *sexe* チタン |  |  |  |
 
 ## S-Y：円と寸法
 
@@ -208,10 +212,12 @@ _バージョン0.068a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *saya* サイン（正弦） |  | *sayi* 三角法 |  | *sayu* コサイン（余弦） |
-| **E** |  |  | *seyi* タンジェント（正接） |  |  |
-| **I** | *siya* 円周 | *siye* 直径 | *siyi* 弧 | *siyo* 半径 | *siyu* 円の中心 |
-| **O** | *soya* 四次元 | *soye* 三次元空間 | *soyi* 次元 | *soyo* 平面 | *soyu* 点（幾何） |
+| **E** |  |  |  | *seyo* 次元 |  |
+| **I** | *siya* 円周 |  | *siyi* 弧 |  | *siyu* 円の中心 |
+| **O** |  | *soye* 三次元空間 |  | *soyo* 平面 |  |
 | **U** | *suya* 正三角形 |  | *suyi* 二等辺三角形 |  | *suyu* 不等辺三角形 |
+
+**もっと長い単語：** *seyosa* 四次元、*siyusa* 直径、*siyusu* 半径、*soyosu* 点（幾何）。
 
 ## S-Z：段階
 
@@ -219,7 +225,6 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *seza* 頂点 |  | *sezi* 水準 |  |  |
 
 ## Sのある反対語
 

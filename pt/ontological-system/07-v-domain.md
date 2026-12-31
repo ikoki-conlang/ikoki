@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -54,13 +54,13 @@ Fazer e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vata* capô | *vate* para-brisa | *vati* lataria |  | *vatu* porta-malas |
-| **E** | *veta* farol | *vete* pisca-pisca | *veti* painel do carro | *veto* volante | *vetu* buzina |
-| **I** | *vita* acelerador | *vite* marcha do carro | *viti* câmbio do carro, caixa de câmbio, marcha | *vito* embreagem | *vitu* freio |
-| **O** | *vota* motor | *vote* biela |  | *voto* cilindro | *votu* virabrequim |
+| **A** | *vata* capô |  | *vati* lataria |  | *vatu* porta-malas |
+| **E** |  | *vete* pisca-pisca |  | *veto* volante |  |
+| **I** | *vita* acelerador |  | *viti* câmbio do carro, caixa de câmbio, marcha |  | *vitu* freio |
+| **O** | *vota* motor | *vote* biela |  | *voto* cilindro |  |
 | **U** | *vuta* escapamento |  | *vuti* arrefecimento |  | *vutu* radiador |
 
-**Palavras maiores:** *vatesu* limpador de para-brisa, *vetasa* holofote, *vetuvi* buzinar, *vitevi* trocar de marcha, *votavaso* motosserra, serra elétrica.
+**Palavras maiores:** *vitisi* marcha do carro, *vitivi* trocar de marcha, *votasi* virabrequim, *votavaso* motosserra, serra elétrica.
 
 ## V-K: Aparelhos elétricos
 
@@ -74,7 +74,7 @@ Fazer e conhecimento.
 | **O** |  | *voke* pescador |  | *voko* câmera |  |
 | **U** | *vuka* impressora |  | *vuki* periférico |  | *vuku* fone de ouvido |
 
-**Palavras maiores:** *vakesodi* antena, *vakesuko* televisão, *vakusi* vitamina batida, *vakuso* espremedor, *vekobi* eletricista, *vikodosa* escada rolante, *vikodupe* usina, *vikori* enguia, *vikosu* fusível, *vikovela* guitarra elétrica, *vikovosu* carregador, *vikovuso* bateria, *vikozare* lâmpada, *vikozareru* lanterna, *vikusi* plugue, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* fone sem fio.
+**Palavras maiores:** *vakesodi* antena, *vakesuko* televisão, *vakusi* vitamina batida, *vakuso* espremedor, *vekobi* eletricista, *vikoderu* corrente elétrica, *vikodipo* resistência elétrica, *vikodosa* escada rolante, *vikodupe* usina, *vikori* enguia, *vikosu* fusível, *vikovela* guitarra elétrica, *vikovosu* carregador, *vikovuso* bateria, *vikozare* lâmpada, *vikozareru* lanterna, *vikusi* plugue, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* fone sem fio.
 
 ## V-B: Roupas
 
@@ -116,7 +116,7 @@ Fazer e ritmo.
 | **O** | *voga* bomba | *voge* major |  | *vogo* tenente |  |
 | **U** | *vuga* coronel |  | *vugi* golpe |  | *vugu* sargento |
 
-**Palavras maiores:** *vagasu* gatilho, de arma, *vagosa* canhão, *vagotona* batalha, *vegevi* atirar, com arma, *vogasa* míssil, *vogati* explosão, *vogavi* explodir.
+**Palavras maiores:** *vagasu* gatilho, de arma, *vagosa* canhão, *vagotona* batalha, *vegevi* atirar, com arma, *vogapaso* urânio, *vogasa* míssil, *vogati* explosão, *vogavi* explodir.
 
 ## V-V: Ferramentas
 
@@ -212,7 +212,7 @@ Fazer e lugar.
 | **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto |  | *vudu* parada, de ônibus |
 
-**Palavras maiores:** *vadebi* passageiro, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidopule* gasolina, *vidosoka* retrovisor, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vodipabe* mastro, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
+**Palavras maiores:** *vadebi* passageiro, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodipabe* mastro, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
 
 ## V-L: Fios, joias e bolsas
 
@@ -226,7 +226,7 @@ Fazer e vínculos.
 | **O** |  | *vole* mochila |  | *volo* estojo | *volu* fio |
 | **U** | *vula* máquina de costura |  | *vuli* dedal | *vulo* anel | *vulu* porta-moedas |
 
-**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
+**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
 
 ## V-X: Roupas e tecelagem
 

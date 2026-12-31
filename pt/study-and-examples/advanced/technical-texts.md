@@ -17,7 +17,7 @@
 | Da gi meza. | Isso é o amor ao destino. |
 | Pi tuza, bi komivi uvima pa ote. | De manhã, ela imagina as dificuldades do dia. |
 | Pi eto, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
-| Oribo hu gi mozu: di gi naso pa dari. | A morte não é um mal: ela é parte da natureza. |
+| Oribo hu gi mozu: di gi nasu pa dari. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Enisi gi mozi. | A virtude é o único bem. O resto é indiferente. |
 
 ## O mapa e o território · Kapo La Daba
@@ -43,7 +43,7 @@
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
 | Ke vi gi ze ofu ke vi gi zo. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gafi. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
-| Nas zegivi, nus gi ve iga. | Tudo vibra, nada está parado. |
+| Nas prekuyulevi, nus gi ve iga. | Tudo vibra, nada está parado. |
 | Na yeli kre edadave la eyidave. | Toda maré tem fluxo e refluxo. |
 | Sekikuho hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
@@ -56,7 +56,7 @@
 | Bi to kre prara. | Ele teve um infarto. |
 | Vasoberi to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |
-| Vapi isivi beyanesu, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
+| Vapi isivi beyanesu, la soge. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
 | Prodabeka hu gi beka: praka hu iro bari. | Bactéria não é vírus: antibiótico não cura gripe. |
@@ -109,7 +109,7 @@
 | Zata gi uno tonu, la zatu gi uno ote. | Uma translação é um ano, e uma rotação é um dia. |
 | Daro zativi zido une. | A Lua orbita o planeta Terra. |
 | Zare pa dure adi pi inu tonaru. | A luz do Sol chega em oito minutos. |
-| Zeta hu gi uno tine: di gi dula. | Um ano-luz não é um tempo: ele é uma distância. |
+| Zaretonu hu gi uno tine: di gi dula. | Um ano-luz não é um tempo: ele é uma distância. |
 | Pi xis zada, zudu iri. | No centro da galáxia, um buraco negro existe. |
 | Hifu zare hu odi pa di. | Nem a luz foge dele. |
 | Dara ane. | O universo cresce. |
@@ -171,7 +171,7 @@
 | Ene gre nera uno. | Um milhão é muito maior que um. |
 | Naru uni neru unu. | Menos dois é menor que zero. |
 | Niri gi xi: di ona nira pi uni. | O ângulo reto é o centro: ele divide o ângulo raso em dois. |
-| Nore pa sosi pa sesa gi nira. | A soma dos ângulos de um triângulo é um ângulo raso. |
+| Nore pa sodisase pa sesa gi nira. | A soma dos ângulos de um triângulo é um ângulo raso. |
 | Erikohi gi hike: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
 
 ## Uma partida curta · Moba ira

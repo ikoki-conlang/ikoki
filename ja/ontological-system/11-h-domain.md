@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ _バージョン0.068a_
 | **O** | *hora* 訂正する、直す | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
 | **U** | *hura* 啓示、暴露 | *hure* 告白、白状 | *huri* 事例、件 | *huro* 変装、見せかけ | *huru* 詐欺、不正 |
 
-**もっと長い単語：** *heribi* 密航者、*heribosi* スパイ、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*heriname* わいろ、*herinamevi* わいろを渡す、*herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
+**もっと長い単語：** *heribi* 密航者、*heribosi* スパイ、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*heriname* わいろ、*herinamevi* わいろを渡す、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
 
 ## H-S：文法
 

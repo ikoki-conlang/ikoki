@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -196,7 +196,7 @@ Knowledge and speech.
 | **O** | *koha* news |  | *kohi* name |  |  |
 | **U** | *kuha* alphabet |  |  | *kuho* word |  |
 
-**Longer words:** *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohabi* journalist, *kohahike* press conference, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
+**Longer words:** *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahibi* poet, *keheri* biography, *kehukeyi* algebra, *kehusu* syllable, *kehuvi* to spell, *kohabi* journalist, *kohahike* press conference, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
 
 ## K-N: Computer and network
 

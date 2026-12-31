@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -152,7 +152,7 @@ _バージョン0.068a_
 | **O** | *tona* 時間（一時間） |  |  | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） |  | *tunu* 秒 |
 
-**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenikeyi* 考古学、*tenikiyo* バックテスト、*tenira* 恐竜、*teniru* 最近、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
+**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenikeyi* 考古学、*tenikiyo* バックテスト、*tenira* 恐竜、*teniru* 最近、*tinedeba* 相対性理論、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
 
 ## T-D：気候と季節
 
@@ -179,7 +179,7 @@ _バージョン0.068a_
 | **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
 | **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機。
+**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*teluvavo* ワイパー、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機。
 
 ## T-X：未来
 

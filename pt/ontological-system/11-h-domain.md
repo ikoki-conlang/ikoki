@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ Fala e vida.
 | **O** | *hora* corrigir | *hore* precisão | *hori* resultado | *horo* deslize |  |
 | **U** | *hura* revelação | *hure* confissão | *huri* caso | *huro* disfarce | *huru* fraude |
 
-**Palavras maiores:** *heribi* clandestino, *heribosi* espião, *herikiyo* investigação, *herikiyobi* detetive, investigador, *heriname* suborno, *herinamevi* subornar, *herivi* chantagear, *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
+**Palavras maiores:** *heribi* clandestino, *heribosi* espião, *herikiyo* investigação, *herikiyobi* detetive, investigador, *heriname* suborno, *herinamevi* subornar, *herisi* oculto, *herivi* chantagear, *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
 
 ## H-S: Gramática
 

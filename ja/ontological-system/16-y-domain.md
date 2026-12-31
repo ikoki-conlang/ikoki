@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -101,7 +101,7 @@ _バージョン0.068a_
 | **O** | *yola* 河口 |  | *yoli* 川の流れ、流路 | *yolo* 小さな沢 | *yolu* 浜辺 |
 | **U** |  | *yule* 波（海の） | *yuli* 海岸 |  |  |
 
-**もっと長い単語：** *yeliri* 海藻、*yoludire* やしの木、*yoluvibe* ビキニ、*yulenoki* オシレーター、*yuleva* 津波、*yulevosu* 電子レンジ。
+**もっと長い単語：** *yeliri* 海藻、*yoludire* やしの木、*yoluvibe* ビキニ、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
 
 ## Yのある反対語
 

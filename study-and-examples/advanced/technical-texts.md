@@ -17,7 +17,7 @@
 | Da gi meza. | This is the love of fate. |
 | Pi tuza, bi komivi uvima pa ote. | In the morning, she imagines the difficulties of the day. |
 | Pi eto, bi gekovi ke vi bi to avu. | At night, she examines what she did. |
-| Oribo hu gi mozu: di gi naso pa dari. | Death is not an evil: it is part of nature. |
+| Oribo hu gi mozu: di gi nasu pa dari. | Death is not an evil: it is part of nature. |
 | Abihu gi ufu moza. Enisi gi mozi. | Virtue is the only good. The rest is indifferent. |
 
 ## The map and the territory · Kapo La Daba
@@ -43,7 +43,7 @@
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | The seed is a potential tree. The tree is an actual seed. |
 | Ke vi gi ze ofu ke vi gi zo. | What is above matches what is below. |
 | Zuga la zugu kre fi gafi. | The macrocosm and the microcosm have the same rhythm. |
-| Nas zegivi, nus gi ve iga. | Everything vibrates, nothing stands still. |
+| Nas prekuyulevi, nus gi ve iga. | Everything vibrates, nothing stands still. |
 | Na yeli kre edadave la eyidave. | Every tide has its flow and its ebb. |
 | Sekikuho hu gi visi. | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. |
@@ -56,7 +56,7 @@
 | Bi to kre prara. | He had a heart attack. |
 | Vasoberi to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi birodumo. | Now, he is in intensive care. |
-| Vapi isivi beyanesu, la segi. | The nurse measures his blood pressure, and his temperature. |
+| Vapi isivi beyanesu, la soge. | The nurse measures his blood pressure, and his temperature. |
 | Berebi ite gi usiga, lo bi eti eko. | The patient is still weak, but he can already speak. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | If everything goes well, he will be discharged on Monday. |
 | Prodabeka hu gi beka: praka hu iro bari. | Bacteria are not viruses: antibiotics do not cure the flu. |
@@ -109,7 +109,7 @@
 | Zata gi uno tonu, la zatu gi uno ote. | One revolution is a year, and one rotation is a day. |
 | Daro zativi zido une. | The Moon orbits planet Earth. |
 | Zare pa dure adi pi inu tonaru. | The light of the Sun arrives in eight minutes. |
-| Zeta hu gi uno tine: di gi dula. | A light-year is not a time: it is a distance. |
+| Zaretonu hu gi uno tine: di gi dula. | A light-year is not a time: it is a distance. |
 | Pi xis zada, zudu iri. | At the center of the galaxy, there is a black hole. |
 | Hifu zare hu odi pa di. | Not even light escapes it. |
 | Dara ane. | The universe is growing. |
@@ -171,7 +171,7 @@
 | Ene gre nera uno. | A million is much greater than one. |
 | Naru uni neru unu. | Minus two is less than zero. |
 | Niri gi xi: di ona nira pi uni. | The right angle is the center: it divides the straight angle in two. |
-| Nore pa sosi pa sesa gi nira. | The sum of the angles of a triangle is a straight angle. |
+| Nore pa sodisase pa sesa gi nira. | The sum of the angles of a triangle is a straight angle. |
 | Erikohi gi hike: nefe irbi huki. | The unknown is a question: the equation hides the answer. |
 
 ## A short game · Moba ira

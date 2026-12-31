@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.068a_
+_Versión 0.069a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -152,7 +152,7 @@ Tiempo y cantidad.
 | **O** | *tona* hora |  |  | *tono* siglo | *tonu* año |
 | **U** |  | *tune* mes | *tuni* momento |  | *tunu* segundo |
 
-**Palabras más largas:** *tanodopu* swing trade, *tanosodi* fin de semana, *tenibayo* fósil, *tenikeyi* arqueología, *tenikiyo* backtest, *tenira* dinosaurio, *teniru* recientemente, *tinekiyo* prueba en tiempo real, *tinename* alquiler, *tinenamevi* alquilar, *tinenema* precio actual, *tinevade* viaje en el tiempo, *tonakera* horario, *tonaru* minuto, *tonora* milenio, *tonugemi* Año Nuevo, *tunekahe* calendario, *tunekopi* factura, *tunename* cuota mensual, mensualidad, *tunenuso* semestre, *tuniru* instante.
+**Palabras más largas:** *tanodopu* swing trade, *tanosodi* fin de semana, *tenibayo* fósil, *tenikeyi* arqueología, *tenikiyo* backtest, *tenira* dinosaurio, *teniru* recientemente, *tinedeba* relatividad, *tinekiyo* prueba en tiempo real, *tinename* alquiler, *tinenamevi* alquilar, *tinenema* precio actual, *tinevade* viaje en el tiempo, *tonakera* horario, *tonaru* minuto, *tonora* milenio, *tonugemi* Año Nuevo, *tunekahe* calendario, *tunekopi* factura, *tunename* cuota mensual, mensualidad, *tunenuso* semestre, *tuniru* instante.
 
 ## T-D: Clima y estaciones
 
@@ -179,7 +179,7 @@ Tiempo y vínculos.
 | **I** |  |  | *tili* trueno | *tilo* viento |  |
 | **O** |  |  | *toli* relámpago, rayo |  |  |
 
-**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *teluvibe* impermeable, *teluvubo* paraguas, *tilodave* tendencia, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador.
+**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *teluvavo* limpiaparabrisas, *teluvibe* impermeable, *teluvubo* paraguas, *tilodave* tendencia, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador.
 
 ## T-X: El futuro
 

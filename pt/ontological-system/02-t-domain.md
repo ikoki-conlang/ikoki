@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -152,7 +152,7 @@ Tempo e quantidade.
 | **O** | *tona* hora |  |  | *tono* século | *tonu* ano |
 | **U** |  | *tune* mês | *tuni* momento |  | *tunu* segundo |
 
-**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenikeyi* arqueologia, *tenikiyo* backtest, *tenira* dinossauro, *teniru* recentemente, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
+**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenikeyi* arqueologia, *tenikiyo* backtest, *tenira* dinossauro, *teniru* recentemente, *tinedeba* relatividade, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
 
 ## T-D: Clima e estações
 
@@ -179,7 +179,7 @@ Tempo e vínculos.
 | **I** |  |  | *tili* trovão | *tilo* vento |  |
 | **O** |  |  | *toli* relâmpago, raio |  |  |
 
-**Palavras maiores:** *teludave* calha, *teluru* garoa, chuvisco, *teluvibe* capa de chuva, *teluvubo* guarda-chuva, *tilodave* tendência, *tilokopi* leque, *tilova* pá eólica, *tilovibe* jaqueta, *tiloviko* energia eólica, *tilovosu* ventilador.
+**Palavras maiores:** *teludave* calha, *teluru* garoa, chuvisco, *teluvavo* limpador de para-brisa, *teluvibe* capa de chuva, *teluvubo* guarda-chuva, *tilodave* tendência, *tilokopi* leque, *tilova* pá eólica, *tilovibe* jaqueta, *tiloviko* energia eólica, *tilovosu* ventilador.
 
 ## T-X: Futuro
 

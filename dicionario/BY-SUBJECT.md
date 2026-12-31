@@ -1085,15 +1085,15 @@
 |---|---|
 | veto | steering wheel |
 | vata | hood (of a car) |
-| vate | windshield |
+| vidopide | windshield |
 | vati | bodywork |
 | vatu | trunk (of a car) |
-| veta | headlight |
+| vidozare | headlight |
 | vete | turn signal |
-| veti | dashboard |
-| vetu | horn (of a car) |
+| vidosuko | dashboard |
+| vidohuko | horn (of a car) |
 | vidovela | seat belt |
-| vatesu | windshield wiper |
+| teluvavo | windshield wiper |
 | vidosoka | rearview mirror |
 | xuvo pa gimusu | spare tire |
 
@@ -1579,12 +1579,12 @@
 | Word | English |
 |---|---|
 | zaga | logos |
-| zage | providence |
+| luzodave | providence |
 | zagi | cosmos |
 | zagu | primordial chaos |
-| zega | resonance |
-| zegi | vibration, frequency |
-| zegu | stillness |
+| yulepreku | resonance |
+| prekuyule | vibration, frequency |
+| esebesu | stillness |
 | ziga | positive pole |
 | zigi | polarity |
 | zigu | negative pole |
@@ -1593,7 +1593,7 @@
 | zuga | macrocosm |
 | zugi | correspondence |
 | zugu | microcosm |
-| zegivi | to vibrate |
+| prekuyulevi | to vibrate |
 
 ## Court proceedings
 
@@ -1759,7 +1759,7 @@
 | vosisa | dishwasher |
 | esosi | extension cord |
 | gubetate | stopwatch |
-| vetasa | spotlight, floodlight |
+| zaresa | spotlight, floodlight |
 | hukosa | megaphone |
 | vukasu | ink cartridge, cartridge |
 | kinisi | scanner |
@@ -2280,16 +2280,16 @@
 | neku niha | least common multiple |
 | subesase | perimeter |
 | dufo pa nufi | limit of a function |
-| sesi ono | pentagon |
-| sesi anu | hexagon |
-| sesi inu | octagon |
+| sisi ono | pentagon |
+| sisi anu | hexagon |
+| sisi inu | octagon |
 | niha une | triple |
 | niha una | quadruple |
 | uno nihu uni | one half |
 | nihu une | third (fraction) |
 | uni tune | two-month period |
 | une tune | quarter (three months) |
-| nuse duno uni | dozen |
+| nusosi duno uni | dozen |
 | nara asa | plus infinity |
 | naru asa | minus infinity |
 | moba haxu | check (chess) |
@@ -2699,14 +2699,14 @@
 | Word | English |
 |---|---|
 | saxa | helium |
-| saxe | nitrogen |
+| puzesigo | nitrogen |
 | saxi | gas of the air |
-| saxo | carbon dioxide |
+| pozasigo | carbon dioxide |
 | saxu | chlorine |
-| sexa | aluminum |
+| puzepaso | aluminum |
 | sexe | titanium |
-| sexu | uranium |
-| sapesi | ozone |
+| vogapaso | uranium |
+| dorasigo | ozone |
 
 ## Geek world
 
@@ -2773,7 +2773,7 @@
 | vumeda | guild |
 | variti | duel |
 | voreva | combo |
-| sezivi | to level up |
+| sudavi | to level up |
 | gimesa | game console |
 | gimesi | game item |
 | gimesu | game controller |
@@ -2811,38 +2811,38 @@
 
 | Word | English |
 |---|---|
-| sesu | square |
+| soso | square |
 | sisu | oval |
 | sasa | sphere |
 | sose | cube |
 | sasi | geometric figure |
-| saso | pyramid |
+| sesadefu | pyramid |
 | sasu | cone |
 | seso | rectangle |
-| sesi | polygon |
+| sisi | polygon |
 | sesa | triangle |
 | sisa | straight line |
 | sase | line |
-| siso | curve |
-| sosi | angle |
-| seza | height (peak moment), climax |
-| sezi | level, degree |
+| sipesase | curve |
+| sodisase | angle |
+| izesodi | height (peak moment), climax |
+| suda | level, degree |
 | siya | circumference |
-| siye | diameter |
+| siyusa | diameter |
 | siyi | arc of a circle |
-| siyo | radius |
+| siyusu | radius |
 | siyu | center of a circle |
-| soya | fourth dimension |
+| seyosa | fourth dimension |
 | soye | three-dimensional space |
-| soyi | dimension |
+| seyo | dimension |
 | soyo | geometric plane |
-| soyu | geometric point |
+| soyosu | geometric point |
 | suya | equilateral triangle |
 | suyi | isosceles triangle |
 | suyu | scalene triangle |
 | susa | hypotenuse |
 | susi | side of a figure |
-| suso | leg (of a right triangle) |
+| susasu | leg (of a right triangle) |
 | susu | vertex |
 | saseva | vector |
 | sese | rhombus, diamond shape |
@@ -2854,7 +2854,7 @@
 | saya | sine |
 | sayi | trigonometry |
 | sayu | cosine |
-| seyi | tangent |
+| ufrisase | tangent |
 
 ## Government
 
@@ -3870,7 +3870,7 @@
 | zare | light |
 | zarevi | to shine |
 | ziri | apparent |
-| ziro | hidden |
+| herisi | hidden |
 
 ## Living together
 
@@ -4014,21 +4014,21 @@
 | Word | English |
 |---|---|
 | nafa | calculus, mathematical analysis |
-| nafe | algebra |
+| kehukeyi | algebra |
 | nafi | branch of mathematics |
-| nafo | geometry |
+| sesakeyi | geometry |
 | nafu | arithmetic |
-| nefa | formula |
+| nokikera | formula |
 | nefe | equation |
-| nefi | mathematical expression |
+| nokikuho | mathematical expression |
 | nefo | term (of an expression) |
-| nefu | mathematical symbol |
+| nokikehu | mathematical symbol |
 | nifa | complex number |
 | nife | real number |
 | nifi | number set |
 | nifo | integer |
 | nifu | natural number |
-| nofi | statistics |
+| nasekeyi | statistics |
 | nufa | integral |
 | nufi | function (math) |
 | nufu | derivative |
@@ -4060,10 +4060,10 @@
 | nasa | total |
 | nase | majority |
 | nasi | quantity |
-| naso | part |
+| nasu | part |
 | enisi | rest, remainder, balance (of an account) |
 | nese | length |
-| nesi | size |
+| nusi | size |
 | nisa | kilometer |
 | nise | meter |
 | nisi | measure |
@@ -4075,12 +4075,12 @@
 | noso | gram |
 | nosu | milligram |
 | nusa | crowd |
-| nuse | set |
+| nusosi | set |
 | nuso | group |
 | neso | pair |
 | nusu | individual |
 | nesusu | counterweight |
-| nize | tape measure |
+| velanoki | tape measure |
 | nesuvi | to weigh |
 | nesobi | couple |
 | nesusi | dumbbell |
@@ -4105,18 +4105,18 @@
 |---|---|
 | vota | engine |
 | vita | accelerator, gas pedal |
-| vite | gear (of a car) |
+| vitisi | gear (of a car) |
 | viti | gearbox, transmission |
-| vito | clutch |
+| osuxivo | clutch |
 | vitu | brake |
 | vada | piston |
 | vote | connecting rod |
 | voto | cylinder |
-| votu | crankshaft |
+| votasi | crankshaft |
 | vuta | exhaust |
 | vuti | cooling system |
 | vutu | radiator |
-| vitevi | to shift gears |
+| vitivi | to shift gears |
 | izesu | car jack |
 
 ## Medical care
@@ -4323,7 +4323,7 @@
 | zata | revolution (orbit around the sun) |
 | zati | orbit |
 | zatu | rotation |
-| zeta | light-year |
+| zaretonu | light-year |
 | zativi | to orbit |
 | zatuva | torque |
 
@@ -4687,8 +4687,8 @@
 | naha | exponent, power (math) |
 | nahi | mathematical operation |
 | nahu | square root |
-| neha | even number |
-| nehu | odd number |
+| uninoki | even number |
+| unonoki | odd number |
 | nihi | percentage |
 | nihu | fraction |
 | nahavi | to raise to a power |
@@ -7018,28 +7018,28 @@
 | Word | English |
 |---|---|
 | sata | acceleration |
-| sate | momentum, physical impulse |
+| satasu | momentum, physical impulse |
 | sati | force (physics) |
-| sato | friction |
-| seta | gravity |
+| ufridosu | friction |
+| pedivela | gravity |
 | sete | electromagnetism |
-| seti | fundamental force |
+| satisa | fundamental force |
 | seto | strong nuclear force |
-| setu | weak nuclear force |
+| setosu | weak nuclear force |
 | sita | gamma ray |
-| site | ultraviolet |
+| izezare | ultraviolet |
 | siti | wave (physics) |
-| sito | infrared |
+| izozare | infrared |
 | situ | radio wave |
-| sota | neutron |
+| sotesi | neutron |
 | sote | proton |
-| soti | subatomic particle |
+| sugisu | subatomic particle |
 | soto | electron |
-| sotu | photon |
+| zaresu | photon |
 | suta | voltage |
-| sute | electric current |
+| vikoderu | electric current |
 | suti | electric circuit |
-| suto | electrical resistance |
+| vikodipo | electrical resistance |
 | sutu | insulator |
 | satavi | to accelerate a body |
 | dureviko | solar energy, solar power |
@@ -8013,22 +8013,22 @@
 | Word | English |
 |---|---|
 | zada | galaxy |
-| zade | constellation |
+| zedinuso | constellation |
 | zadi | outer space, space |
 | zedi | star |
 | zedo | comet |
-| zedu | shooting star |
+| izuzedi | shooting star |
 | zido | planet |
 | zodo | satellite |
 | zidu | asteroid |
-| zoda | dawn, sunrise |
+| izedure | dawn, sunrise |
 | zode | rainbow |
-| zodi | horizon |
-| zodu | dusk, sunset |
+| dorasase | horizon |
+| izodure | dusk, sunset |
 | zuda | eclipse |
 | zudu | black hole |
-| zado | nebula |
-| zeda | supernova |
+| zeditoda | nebula |
+| zedivoga | supernova |
 | zida | solar system |
 
 ## Social media
@@ -8289,20 +8289,20 @@
 |---|---|
 | sagi | state of matter |
 | saga | solid |
-| sage | paste-like |
-| sago | liquid |
+| sagusa | paste-like |
+| sagu | liquid |
 | sigo | gas |
-| sega | boiling |
+| erupilo | boiling |
 | sege | melting |
-| segi | temperature |
+| soge | temperature |
 | sego | cooling |
-| segu | freezing |
+| urepilo | freezing |
 | siga | power (physics) |
 | sigi | energy |
 | sigu | inertia |
-| sige | radiation |
+| sigisa | radiation |
 | suga | molecule |
-| suge | atom |
+| sugasu | atom |
 | sugi | particle |
 | papi | matter, material |
 
@@ -8323,11 +8323,11 @@
 | niri | right angle |
 | niro | acute angle |
 | niru | zero angle |
-| nora | product (math) |
+| nihasi | product (math) |
 | nore | sum |
-| nori | result (math) |
+| itanoki | result (math) |
 | noro | difference (math) |
-| noru | quotient |
+| nihusi | quotient |
 | nura | universal set |
 | nure | union of sets |
 | nuri | set (math) |
@@ -8369,24 +8369,24 @@
 |---|---|
 | sapo | coal, charcoal |
 | sapa | hydrogen |
-| sape | oxygen |
+| birosigo | oxygen |
 | sapi | chemical element |
 | sapu | carbon |
 | sipa | vitamin |
 | sepe | protein |
-| sepi | substance |
+| sapisa | substance |
 | sepo | acid |
 | sepa | poison |
 | sipi | fuel |
-| sopa | nuclear fusion |
+| durepogi | nuclear fusion |
 | sope | nuclear fission |
-| sopi | chemical reaction |
+| sapiti | chemical reaction |
 | sopo | oxidation |
-| sopu | corrosion |
+| soposa | corrosion |
 | supa | alkaline |
 | supi | pH |
 | sopovi | to oxidize |
-| sopivi | to react chemically |
+| sapivi | to react chemically |
 | sipidi | gas station |
 | sipidu | tank, fuel tank |
 | sepasi | pesticide |
@@ -8610,18 +8610,18 @@
 | Word | English |
 |---|---|
 | saba | cosmology |
-| sabe | relativity |
+| tinedeba | relativity |
 | sabi | physical theory |
-| sabo | thermodynamics |
+| pogikeyi | thermodynamics |
 | sabu | quantum mechanics |
-| seba | quantum superposition |
+| sebesa | quantum superposition |
 | sebe | entanglement |
-| sebi | quantum state |
-| sebu | wave function collapse |
+| sabusi | quantum state |
+| sabuti | wave function collapse |
 | siba | reflection of light |
-| sibe | refraction |
+| pilozare | refraction |
 | sibi | optics |
-| sibo | diffraction |
+| yulezare | diffraction |
 | sibu | absorption of light |
 | sibavi | to reflect light |
 
@@ -8763,7 +8763,7 @@
 | afrisi | oar, paddle |
 | vaduvi | to row |
 | irevile | sleeping bag |
-| vetuvi | to honk |
+| vidohukovi | to honk |
 | vidovodi | ferry |
 | bisevodu | scooter |
 | bezodi | runway |

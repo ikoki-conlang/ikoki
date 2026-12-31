@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -101,7 +101,7 @@ Profundidade e vínculos.
 | **O** | *yola* foz |  | *yoli* curso do rio | *yolo* córrego | *yolu* praia |
 | **U** |  | *yule* onda, do mar | *yuli* costa, margem |  |  |
 
-**Palavras maiores:** *yeliri* alga, *yoludire* palmeira, *yoluvibe* biquíni, *yulenoki* oscilador, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas.
+**Palavras maiores:** *yeliri* alga, *yoludire* palmeira, *yoluvibe* biquíni, *yulenoki* oscilador, *yulepreku* ressonância, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas, *yulezare* difração.
 
 ## Contrários com Y
 

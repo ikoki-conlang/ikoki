@@ -17,7 +17,7 @@
 | Da gi meza. | これが運命への愛です。 |
 | Pi tuza, bi komivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 |
-| Oribo hu gi mozu: di gi naso pa dari. | 死は悪ではありません：自然の一部です。 |
+| Oribo hu gi mozu: di gi nasu pa dari. | 死は悪ではありません：自然の一部です。 |
 | Abihu gi ufu moza. Enisi gi mozi. | 徳だけが善です。残りはどちらでもないものです。 |
 
 ## 地図と領土 · Kapo La Daba
@@ -43,7 +43,7 @@
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | 種は可能性としての木です。木は現実になった種です。 |
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 |
 | Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 |
-| Nas zegivi, nus gi ve iga. | すべては震え、止まっているものはありません。 |
+| Nas prekuyulevi, nus gi ve iga. | すべては震え、止まっているものはありません。 |
 | Na yeli kre edadave la eyidave. | どの潮にも、満ち引きがあります。 |
 | Sekikuho hu gi visi. | 記号は物そのものではありません。 |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
@@ -56,7 +56,7 @@
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 |
 | Vasoberi to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 |
 | Ti, bi gi pi birodumo. | 今、彼は集中治療室にいます。 |
-| Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 |
+| Vapi isivi beyanesu, la soge. | 看護師が血圧と体温を測ります。 |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | すべてうまくいけば、月曜日に退院します。 |
 | Prodabeka hu gi beka: praka hu iro bari. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 |
@@ -109,7 +109,7 @@
 | Zata gi uno tonu, la zatu gi uno ote. | 公転一回は一年で、自転一回は一日です。 |
 | Daro zativi zido une. | 月は地球の周りを回ります。 |
 | Zare pa dure adi pi inu tonaru. | 太陽の光は八分で届きます。 |
-| Zeta hu gi uno tine: di gi dula. | 光年は時間ではありません：距離です。 |
+| Zaretonu hu gi uno tine: di gi dula. | 光年は時間ではありません：距離です。 |
 | Pi xis zada, zudu iri. | 銀河の中心には、ブラックホールがあります。 |
 | Hifu zare hu odi pa di. | 光さえもそこから逃げられません。 |
 | Dara ane. | 宇宙は大きくなっています。 |
@@ -171,7 +171,7 @@
 | Ene gre nera uno. | 百万は一よりずっと大きいです。 |
 | Naru uni neru unu. | マイナス二はゼロより小さいです。 |
 | Niri gi xi: di ona nira pi uni. | 直角は中心です：平角を二つに分けます。 |
-| Nore pa sosi pa sesa gi nira. | 三角形の角の和は平角です。 |
+| Nore pa sodisase pa sesa gi nira. | 三角形の角の和は平角です。 |
 | Erikohi gi hike: nefe irbi huki. | 未知数は問いです：方程式が答えを隠しています。 |
 
 ## 短い対局 · Moba ira

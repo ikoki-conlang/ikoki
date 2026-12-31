@@ -652,7 +652,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi meza. | This is the love of fate. | Isso é o amor ao destino. |
 | Pi tone, bi komivi uvima pa ote. | In the morning, she imagines the difficulties of the day. | De manhã, ela imagina as dificuldades do dia. |
 | Pi eto, bi gekovi ke vi bi to avu. | At night, she examines what she did. | De noite, ela verifica o que ela fez. |
-| Oribo hu gi mozu: di gi naso pa dari. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
+| Oribo hu gi mozu: di gi nasu pa dari. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Enisi gi mozi. | Virtue is the only good. The rest is indifferent. | A virtude é o único bem. O resto é indiferente. |
 
 ## The map and the territory · Kapo La Daba
@@ -678,7 +678,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Prulo gi dire pi prezu. Dire gi prulo pi preza. | The seed is a potential tree. The tree is an actual seed. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
 | Ke vi gi ze ofu ke vi gi zo. | What is above matches what is below. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gafi. | The macrocosm and the microcosm have the same rhythm. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
-| Nas zegivi, nus gi ve iga. | Everything vibrates, nothing stands still. | Tudo vibra, nada está parado. |
+| Nas prekuyulevi, nus gi ve iga. | Everything vibrates, nothing stands still. | Tudo vibra, nada está parado. |
 | Na yeli kre edadave la eyidave. | Every tide has its flow and its ebb. | Toda maré tem fluxo e refluxo. |
 | Sekikuho hu gi visi. | The symbol is not the thing. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. | Quem conhece a própria sombra conhece a si mesmo. |
@@ -708,7 +708,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi to kre prara. | He had a heart attack. | Ele teve um infarto. |
 | Vasoberi to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Now, he is in intensive care. | Agora, ele está na terapia intensiva. |
-| Vapi isivi beyanesu, la segi. | The nurse measures his blood pressure, and his temperature. | O enfermeiro mede a pressão arterial, e a temperatura. |
+| Vapi isivi beyanesu, la soge. | The nurse measures his blood pressure, and his temperature. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | The patient is still weak, but he can already speak. | O paciente ainda está fraco, mas ele já fala. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | If everything goes well, he will be discharged on Monday. | Se tudo der certo, ele recebe alta na segunda-feira. |
 | Prodabeka hu gi beka: praka hu iro bari. | Bacteria are not viruses: antibiotics do not cure the flu. | Bactéria não é vírus: antibiótico não cura gripe. |
@@ -775,7 +775,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Zata gi uno tonu, la zatu gi uno ote. | One revolution is a year, and one rotation is a day. | Uma translação é um ano, e uma rotação é um dia. |
 | Daro zativi zido une. | The Moon orbits planet Earth. | A Lua orbita o planeta Terra. |
 | Zare pa dure adi pi inu tonaru. | The light of the Sun arrives in eight minutes. | A luz do Sol chega em oito minutos. |
-| Zeta hu gi uno tine: di gi dula. | A light-year is not a time: it is a distance. | Um ano-luz não é um tempo: ele é uma distância. |
+| Zaretonu hu gi uno tine: di gi dula. | A light-year is not a time: it is a distance. | Um ano-luz não é um tempo: ele é uma distância. |
 | Pi xis zada, zudu iri. | At the center of the galaxy, there is a black hole. | No centro da galáxia, um buraco negro existe. |
 | Hifu zare hu odi pa di. | Not even light escapes it. | Nem a luz foge dele. |
 | Dara ane. | The universe is growing. | O universo cresce. |
@@ -891,7 +891,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ene gre nera uno. | A million is much greater than one. | Um milhão é muito maior que um. |
 | Naru uni neru unu. | Minus two is less than zero. | Menos dois é menor que zero. |
 | Niri gi xi: di ona nira pi uni. | The right angle is the center: it divides the straight angle in two. | O ângulo reto é o centro: ele divide o ângulo raso em dois. |
-| Nore pa sosi pa sesa gi nira. | The sum of the angles of a triangle is a straight angle. | A soma dos ângulos de um triângulo é um ângulo raso. |
+| Nore pa sodisase pa sesa gi nira. | The sum of the angles of a triangle is a straight angle. | A soma dos ângulos de um triângulo é um ângulo raso. |
 | Erikohi gi hike: nefe irbi huki. | The unknown is a question: the equation hides the answer. | A incógnita é uma pergunta: a equação esconde a resposta. |
 
 ## Everyday measures · Nazi

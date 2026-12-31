@@ -246,7 +246,7 @@
 
 | Ikoki | English |
 |---|---|
-| Vatesu hu gevovi. | The windshield wiper does not work. |
+| Teluvavo hu gevovi. | The windshield wiper does not work. |
 | La vidosoka gi oxido. | And the rearview mirror is broken. |
 | Uku kre xuvo pa gimusu? | Do you have a spare tire? |
 | Ha, pi vatu, po izesu. | Yes, in the trunk, with the car jack. |

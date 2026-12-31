@@ -161,8 +161,8 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *gimesa* | consola de juegos |
 | *gimesu* | control de juego, mando |
 | *gimesi* | objeto de juego |
-| *sezi* | nivel, grado |
-| *sezivi* | subir de nivel |
+| *suda* | nivel, grado |
+| *sudavi* | subir de nivel |
 | *voma* | jefe |
 | *giri* | aliento |
 | *otixosi* | botín |

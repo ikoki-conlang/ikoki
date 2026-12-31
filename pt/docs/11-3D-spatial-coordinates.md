@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · Português · [Español](../../es/docs/11-3D-spatial-coordinates.md) · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 ## Os três eixos
 

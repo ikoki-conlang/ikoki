@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -101,7 +101,7 @@ Depth and links.
 | **O** | *yola* river mouth |  | *yoli* course of a river | *yolo* brook, creek | *yolu* beach |
 | **U** |  | *yule* wave (of the sea) | *yuli* coast, shore |  |  |
 
-**Longer words:** *yeliri* seaweed, *yoludire* palm tree, *yoluvibe* bikini, *yulenoki* oscillator, *yuleva* tsunami, *yulevosu* microwave.
+**Longer words:** *yeliri* seaweed, *yoludire* palm tree, *yoluvibe* bikini, *yulenoki* oscillator, *yulepreku* resonance, *yuleva* tsunami, *yulevosu* microwave, *yulezare* diffraction.
 
 ## Opposites with Y
 

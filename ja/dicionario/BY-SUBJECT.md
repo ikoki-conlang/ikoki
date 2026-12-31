@@ -1087,15 +1087,15 @@
 |---|---|
 | veto | ハンドル |
 | vata | ボンネット |
-| vate | フロントガラス |
+| vidopide | フロントガラス |
 | vati | 車体 |
 | vatu | トランク（車の） |
-| veta | ヘッドライト |
+| vidozare | ヘッドライト |
 | vete | ウインカー |
-| veti | ダッシュボード |
-| vetu | クラクション |
+| vidosuko | ダッシュボード |
+| vidohuko | クラクション |
 | vidovela | シートベルト |
-| vatesu | ワイパー |
+| teluvavo | ワイパー |
 | vidosoka | バックミラー |
 | xuvo pa gimusu | スペアタイヤ |
 
@@ -1581,12 +1581,12 @@
 | 単語 | 日本語 |
 |---|---|
 | zaga | ロゴス（理性） |
-| zage | 摂理 |
+| luzodave | 摂理 |
 | zagi | コスモス（宇宙の秩序） |
 | zagu | 原初の混沌 |
-| zega | 共鳴 |
-| zegi | 振動、周波数 |
-| zegu | 静止 |
+| yulepreku | 共鳴 |
+| prekuyule | 振動、周波数 |
+| esebesu | 静止 |
 | ziga | 正の極（プラス） |
 | zigi | 極性 |
 | zigu | 負の極（マイナス） |
@@ -1595,7 +1595,7 @@
 | zuga | 大宇宙（マクロコスモス） |
 | zugi | 対応、照応 |
 | zugu | 小宇宙（ミクロコスモス） |
-| zegivi | 振動する |
+| prekuyulevi | 振動する |
 
 ## 裁判の手続き
 
@@ -1761,7 +1761,7 @@
 | vosisa | 食洗機 |
 | esosi | 延長コード |
 | gubetate | ストップウォッチ |
-| vetasa | スポットライト |
+| zaresa | スポットライト |
 | hukosa | メガホン |
 | vukasu | インクカートリッジ |
 | kinisi | スキャナー |
@@ -2282,16 +2282,16 @@
 | neku niha | 最小公倍数 |
 | subesase | 周の長さ |
 | dufo pa nufi | 関数の極限 |
-| sesi ono | 五角形 |
-| sesi anu | 六角形 |
-| sesi inu | 八角形 |
+| sisi ono | 五角形 |
+| sisi anu | 六角形 |
+| sisi inu | 八角形 |
 | niha une | 三倍 |
 | niha una | 四倍 |
 | uno nihu uni | 二分の一 |
 | nihu une | 三分の一 |
 | uni tune | 二か月間 |
 | une tune | 三か月、四半期 |
-| nuse duno uni | 一ダース |
+| nusosi duno uni | 一ダース |
 | nara asa | 正の無限大 |
 | naru asa | 負の無限大 |
 | moba haxu | チェック、王手 |
@@ -2701,14 +2701,14 @@
 | 単語 | 日本語 |
 |---|---|
 | saxa | ヘリウム |
-| saxe | 窒素 |
+| puzesigo | 窒素 |
 | saxi | 空気中の気体 |
-| saxo | 二酸化炭素 |
+| pozasigo | 二酸化炭素 |
 | saxu | 塩素 |
-| sexa | アルミニウム |
+| puzepaso | アルミニウム |
 | sexe | チタン |
-| sexu | ウラン |
-| sapesi | オゾン |
+| vogapaso | ウラン |
+| dorasigo | オゾン |
 
 ## オタクの世界
 
@@ -2775,7 +2775,7 @@
 | vumeda | ギルド |
 | variti | 決闘 |
 | voreva | コンボ、連続技 |
-| sezivi | レベルアップする |
+| sudavi | レベルアップする |
 | gimesa | ゲーム機 |
 | gimesi | アイテム（ゲームの） |
 | gimesu | コントローラー（ゲームの） |
@@ -2813,38 +2813,38 @@
 
 | 単語 | 日本語 |
 |---|---|
-| sesu | 四角、正方形 |
+| soso | 四角、正方形 |
 | sisu | 楕円 |
 | sasa | 球 |
 | sose | 立方体 |
 | sasi | 図形 |
-| saso | ピラミッド、角錐 |
+| sesadefu | ピラミッド、角錐 |
 | sasu | 円錐 |
 | seso | 長方形 |
-| sesi | 多角形 |
+| sisi | 多角形 |
 | sesa | 三角形 |
 | sisa | 直線 |
 | sase | 線 |
-| siso | 曲線 |
-| sosi | 角、角度 |
-| seza | 頂点、最高潮 |
-| sezi | 水準、レベル |
+| sipesase | 曲線 |
+| sodisase | 角、角度 |
+| izesodi | 頂点、最高潮 |
+| suda | 水準、レベル |
 | siya | 円周 |
-| siye | 直径 |
+| siyusa | 直径 |
 | siyi | 弧 |
-| siyo | 半径 |
+| siyusu | 半径 |
 | siyu | 円の中心 |
-| soya | 四次元 |
+| seyosa | 四次元 |
 | soye | 三次元空間 |
-| soyi | 次元 |
+| seyo | 次元 |
 | soyo | 平面 |
-| soyu | 点（幾何） |
+| soyosu | 点（幾何） |
 | suya | 正三角形 |
 | suyi | 二等辺三角形 |
 | suyu | 不等辺三角形 |
 | susa | 斜辺 |
 | susi | 辺 |
-| suso | 直角をはさむ辺 |
+| susasu | 直角をはさむ辺 |
 | susu | 頂点（図形の） |
 | saseva | ベクトル |
 | sese | ひし形 |
@@ -2856,7 +2856,7 @@
 | saya | サイン（正弦） |
 | sayi | 三角法 |
 | sayu | コサイン（余弦） |
-| seyi | タンジェント（正接） |
+| ufrisase | タンジェント（正接） |
 
 ## 政府
 
@@ -3872,7 +3872,7 @@
 | zare | 光 |
 | zarevi | 光る、輝く |
 | ziri | 目に見える |
-| ziro | 隠れた |
+| herisi | 隠れた |
 
 ## 共に暮らす
 
@@ -4016,21 +4016,21 @@
 | 単語 | 日本語 |
 |---|---|
 | nafa | 微積分、解析 |
-| nafe | 代数 |
+| kehukeyi | 代数 |
 | nafi | 数学の分野 |
-| nafo | 幾何学 |
+| sesakeyi | 幾何学 |
 | nafu | 算数 |
-| nefa | 公式 |
+| nokikera | 公式 |
 | nefe | 方程式 |
-| nefi | 数式 |
+| nokikuho | 数式 |
 | nefo | 項（式の） |
-| nefu | 数学記号 |
+| nokikehu | 数学記号 |
 | nifa | 複素数 |
 | nife | 実数 |
 | nifi | 数の集合 |
 | nifo | 整数 |
 | nifu | 自然数 |
-| nofi | 統計 |
+| nasekeyi | 統計 |
 | nufa | 積分 |
 | nufi | 関数（数学） |
 | nufu | 微分、導関数 |
@@ -4062,10 +4062,10 @@
 | nasa | 合計、全体 |
 | nase | 大部分、多数 |
 | nasi | 量 |
-| naso | 部分 |
+| nasu | 部分 |
 | enisi | 残り |
 | nese | 長さ |
-| nesi | 大きさ、サイズ |
+| nusi | 大きさ、サイズ |
 | nisa | キロメートル |
 | nise | メートル |
 | nisi | 尺度、測定 |
@@ -4077,12 +4077,12 @@
 | noso | グラム |
 | nosu | ミリグラム |
 | nusa | 群衆 |
-| nuse | 一そろい、集まり |
+| nusosi | 一そろい、集まり |
 | nuso | グループ |
 | neso | ペア、一組 |
 | nusu | 個人 |
 | nesusu | おもり、釣り合いおもり |
-| nize | 巻き尺 |
+| velanoki | 巻き尺 |
 | nesuvi | 重さを量る |
 | nesobi | カップル、夫婦（二人組） |
 | nesusi | ダンベル |
@@ -4107,18 +4107,18 @@
 |---|---|
 | vota | エンジン |
 | vita | アクセル |
-| vite | ギア（車の） |
+| vitisi | ギア（車の） |
 | viti | 変速機 |
-| vito | クラッチ |
+| osuxivo | クラッチ |
 | vitu | ブレーキ |
 | vada | ピストン |
 | vote | コンロッド |
 | voto | シリンダー |
-| votu | クランクシャフト |
+| votasi | クランクシャフト |
 | vuta | 排気管 |
 | vuti | 冷却装置 |
 | vutu | ラジエーター |
-| vitevi | ギアを変える |
+| vitivi | ギアを変える |
 | izesu | ジャッキ |
 
 ## 医療
@@ -4325,7 +4325,7 @@
 | zata | 公転 |
 | zati | 軌道 |
 | zatu | 自転 |
-| zeta | 光年 |
+| zaretonu | 光年 |
 | zativi | 軌道を回る |
 | zatuva | トルク、回転力 |
 
@@ -4689,8 +4689,8 @@
 | naha | 指数、べき乗 |
 | nahi | 計算、演算 |
 | nahu | 平方根 |
-| neha | 偶数 |
-| nehu | 奇数 |
+| uninoki | 偶数 |
+| unonoki | 奇数 |
 | nihi | 百分率、パーセント |
 | nihu | 分数 |
 | nahavi | 累乗する |
@@ -7020,28 +7020,28 @@
 | 単語 | 日本語 |
 |---|---|
 | sata | 加速度 |
-| sate | 力積 |
+| satasu | 力積 |
 | sati | 力（物理） |
-| sato | 摩擦 |
-| seta | 重力 |
+| ufridosu | 摩擦 |
+| pedivela | 重力 |
 | sete | 電磁気力 |
-| seti | 基本相互作用 |
+| satisa | 基本相互作用 |
 | seto | 強い力（物理） |
-| setu | 弱い力（物理） |
+| setosu | 弱い力（物理） |
 | sita | ガンマ線 |
-| site | 紫外線 |
+| izezare | 紫外線 |
 | siti | 波（物理） |
-| sito | 赤外線 |
+| izozare | 赤外線 |
 | situ | 電波 |
-| sota | 中性子 |
+| sotesi | 中性子 |
 | sote | 陽子 |
-| soti | 素粒子、亜原子粒子 |
+| sugisu | 素粒子、亜原子粒子 |
 | soto | 電子 |
-| sotu | 光子 |
+| zaresu | 光子 |
 | suta | 電圧 |
-| sute | 電流 |
+| vikoderu | 電流 |
 | suti | 電気回路 |
-| suto | 電気抵抗 |
+| vikodipo | 電気抵抗 |
 | sutu | 絶縁体 |
 | satavi | 加速させる |
 | dureviko | 太陽エネルギー |
@@ -8015,22 +8015,22 @@
 | 単語 | 日本語 |
 |---|---|
 | zada | 銀河 |
-| zade | 星座 |
+| zedinuso | 星座 |
 | zadi | 宇宙空間 |
 | zedi | 星 |
 | zedo | 彗星 |
-| zedu | 流れ星 |
+| izuzedi | 流れ星 |
 | zido | 惑星 |
 | zodo | 衛星 |
 | zidu | 小惑星 |
-| zoda | 夜明け、日の出 |
+| izedure | 夜明け、日の出 |
 | zode | 虹 |
-| zodi | 地平線、水平線 |
-| zodu | 夕暮れ、日の入り |
+| dorasase | 地平線、水平線 |
+| izodure | 夕暮れ、日の入り |
 | zuda | 日食、月食 |
 | zudu | ブラックホール |
-| zado | 星雲 |
-| zeda | 超新星 |
+| zeditoda | 星雲 |
+| zedivoga | 超新星 |
 | zida | 太陽系 |
 
 ## SNS
@@ -8291,20 +8291,20 @@
 |---|---|
 | sagi | 物質の状態 |
 | saga | 固体 |
-| sage | ペースト状の |
-| sago | 液体 |
+| sagusa | ペースト状の |
+| sagu | 液体 |
 | sigo | 気体 |
-| sega | 沸騰 |
+| erupilo | 沸騰 |
 | sege | 融解 |
-| segi | 温度 |
+| soge | 温度 |
 | sego | 冷却 |
-| segu | 凍結 |
+| urepilo | 凍結 |
 | siga | 仕事率（物理） |
 | sigi | エネルギー |
 | sigu | 慣性 |
-| sige | 放射、放射線 |
+| sigisa | 放射、放射線 |
 | suga | 分子 |
-| suge | 原子 |
+| sugasu | 原子 |
 | sugi | 粒子 |
 | papi | 物質、材料 |
 
@@ -8325,11 +8325,11 @@
 | niri | 直角 |
 | niro | 鋭角 |
 | niru | 零角 |
-| nora | 積（数学） |
+| nihasi | 積（数学） |
 | nore | 和（数学） |
-| nori | 計算結果 |
+| itanoki | 計算結果 |
 | noro | 差（数学） |
-| noru | 商（数学） |
+| nihusi | 商（数学） |
 | nura | 全体集合 |
 | nure | 和集合 |
 | nuri | 集合（数学） |
@@ -8371,24 +8371,24 @@
 |---|---|
 | sapo | 炭、石炭 |
 | sapa | 水素 |
-| sape | 酸素 |
+| birosigo | 酸素 |
 | sapi | 元素 |
 | sapu | 炭素 |
 | sipa | ビタミン |
 | sepe | たんぱく質 |
-| sepi | 物質（化学） |
+| sapisa | 物質（化学） |
 | sepo | 酸 |
 | sepa | 毒 |
 | sipi | 燃料 |
-| sopa | 核融合 |
+| durepogi | 核融合 |
 | sope | 核分裂 |
-| sopi | 化学反応 |
+| sapiti | 化学反応 |
 | sopo | 酸化 |
-| sopu | 腐食 |
+| soposa | 腐食 |
 | supa | アルカリ性の |
 | supi | pH |
 | sopovi | 酸化する |
-| sopivi | 化学反応を起こす |
+| sapivi | 化学反応を起こす |
 | sipidi | ガソリンスタンド |
 | sipidu | 燃料タンク |
 | sepasi | 農薬 |
@@ -8612,18 +8612,18 @@
 | 単語 | 日本語 |
 |---|---|
 | saba | 宇宙論 |
-| sabe | 相対性理論 |
+| tinedeba | 相対性理論 |
 | sabi | 物理理論 |
-| sabo | 熱力学 |
+| pogikeyi | 熱力学 |
 | sabu | 量子力学 |
-| seba | 重ね合わせ（量子の） |
+| sebesa | 重ね合わせ（量子の） |
 | sebe | 量子もつれ |
-| sebi | 量子状態 |
-| sebu | 波動関数の収縮 |
+| sabusi | 量子状態 |
+| sabuti | 波動関数の収縮 |
 | siba | 反射（光の） |
-| sibe | 屈折 |
+| pilozare | 屈折 |
 | sibi | 光学 |
-| sibo | 回折 |
+| yulezare | 回折 |
 | sibu | 吸収（光の） |
 | sibavi | 光を反射する |
 
@@ -8765,7 +8765,7 @@
 | afrisi | オール、かい |
 | vaduvi | こぐ |
 | irevile | 寝袋 |
-| vetuvi | クラクションを鳴らす |
+| vidohukovi | クラクションを鳴らす |
 | vidovodi | フェリー |
 | bisevodu | キックボード |
 | bezodi | 滑走路 |

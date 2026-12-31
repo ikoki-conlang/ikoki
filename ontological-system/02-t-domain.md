@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -152,7 +152,7 @@ Time and quantity.
 | **O** | *tona* hour |  |  | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment |  | *tunu* second |
 
-**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenikeyi* archaeology, *tenikiyo* backtest, *tenira* dinosaur, *teniru* recently, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
+**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenikeyi* archaeology, *tenikiyo* backtest, *tenira* dinosaur, *teniru* recently, *tinedeba* relativity, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
 
 ## T-D: Climate and seasons
 
@@ -179,7 +179,7 @@ Time and links.
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *teludave* gutter, *teluru* drizzle, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan.
+**Longer words:** *teludave* gutter, *teluru* drizzle, *teluvavo* windshield wiper, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan.
 
 ## T-X: The future
 

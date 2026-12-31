@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -50,7 +50,6 @@ _バージョン0.068a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *zata* 公転 |  | *zati* 軌道 |  | *zatu* 自転 |
-| **E** | *zeta* 光年 |  |  |  |  |
 
 **もっと長い単語：** *zativi* 軌道を回る、*zatuva* トルク。
 
@@ -60,12 +59,9 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zaga* ロゴス（理性） | *zage* 摂理 | *zagi* コスモス（宇宙の秩序） |  | *zagu* 原初の混沌 |
-| **E** | *zega* 共鳴 |  | *zegi* 振動、周波数 |  | *zegu* 静止 |
+| **A** | *zaga* ロゴス（理性） |  | *zagi* コスモス（宇宙の秩序） |  | *zagu* 原初の混沌 |
 | **I** | *ziga* 正の極（プラス） |  | *zigi* 極性 |  | *zigu* 負の極（マイナス） |
 | **U** | *zuga* 大宇宙（マクロコスモス） |  | *zugi* 対応、照応 |  | *zugu* 小宇宙（ミクロコスモス） |
-
-**もっと長い単語：** *zegivi* 振動する。
 
 ## Z-R：光
 
@@ -75,10 +71,10 @@ _バージョン0.068a_
 |---|---|---|---|---|---|
 | **A** |  | *zare* 光 |  |  |  |
 | **E** |  | *zere* 松明、たいまつ |  |  | *zeru* マッチ |
-| **I** |  |  | *ziri* 目に見える | *ziro* 隠れた |  |
+| **I** |  |  | *ziri* 目に見える |  |  |
 | **U** |  |  |  | *zuro* ろうそく |  |
 
-**もっと長い単語：** *zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zareva* 光合成、*zarevi* 光る、輝く、*zarevubo* 電気スタンド、*zurodi* 燭台、壁つけ照明、*zurovolu* ろうそくの芯。
+**もっと長い単語：** *zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zaresa* スポットライト、*zaresu* 光子、*zaretonu* 光年、*zareva* 光合成、*zarevi* 光る、輝く、*zarevubo* 電気スタンド、*zurodi* 燭台、壁つけ照明、*zurovolu* ろうそくの芯。
 
 ## Z-S：空間の軸
 
@@ -105,13 +101,13 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zada* 銀河 | *zade* 星座 | *zadi* 宇宙空間 | *zado* 星雲 |  |
-| **E** | *zeda* 超新星 |  | *zedi* 星 | *zedo* 彗星 | *zedu* 流れ星 |
+| **A** | *zada* 銀河 |  | *zadi* 宇宙空間 |  |  |
+| **E** |  |  | *zedi* 星 | *zedo* 彗星 |  |
 | **I** | *zida* 太陽系 |  |  | *zido* 惑星 | *zidu* 小惑星 |
-| **O** | *zoda* 夜明け、日の出 | *zode* 虹 | *zodi* 地平線、水平線 | *zodo* 衛星 | *zodu* 夕暮れ、日の入り |
+| **O** |  | *zode* 虹 |  | *zodo* 衛星 |  |
 | **U** | *zuda* 日食、月食 |  |  |  | *zudu* ブラックホール |
 
-**もっと長い単語：** *zedibito* 宇宙人。
+**もっと長い単語：** *zedibito* 宇宙人、*zedinuso* 星座、*zeditoda* 星雲、*zedivoga* 超新星。
 
 ## Zのある反対語
 

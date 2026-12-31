@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ _バージョン0.068a_
 | **O** | *noka* 千の位 | *noke* 百の位 | *noki* 数 | *noko* 十の位 | *noku* 数字（一桁） |
 | **U** |  |  |  |  | *nuku* ひとつまみ |
 
-**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokigaxo* 抽選、*nokikeyi* 数学、*nokikopi* カード（記録用）。
+**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokigaxo* 抽選、*nokikehu* 数学記号、*nokikera* 公式、*nokikeyi* 数学、*nokikopi* カード（記録用）、*nokikuho* 数式。
 
 ## N-B：経済
 
@@ -130,7 +130,7 @@ _バージョン0.068a_
 | **A** | *nara* 正の数 |  | *nari* 絶対値 |  | *naru* 負の数 |
 | **E** | *nera* より大きい | *nere* 以上 | *neri* 等しい | *nero* 以下 | *neru* より小さい |
 | **I** | *nira* 平角 | *nire* 鈍角 | *niri* 直角 | *niro* 鋭角 | *niru* 零角 |
-| **O** | *nora* 積（数学） | *nore* 和（数学） | *nori* 計算結果 | *noro* 差（数学） | *noru* 商（数学） |
+| **O** |  | *nore* 和（数学） |  | *noro* 差（数学） |  |
 | **U** | *nura* 全体集合 | *nure* 和集合 | *nuri* 集合（数学） | *nuro* 共通部分（集合） | *nuru* 空集合 |
 
 ## N-S：尺度
@@ -139,13 +139,13 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* 合計、全体 | *nase* 大部分、多数 | *nasi* 量 | *naso* 部分 |  |
-| **E** |  | *nese* 長さ | *nesi* 大きさ、サイズ | *neso* ペア、一組 | *nesu* 重さ |
+| **A** | *nasa* 合計、全体 | *nase* 大部分、多数 | *nasi* 量 |  | *nasu* 部分 |
+| **E** |  | *nese* 長さ |  | *neso* ペア、一組 | *nesu* 重さ |
 | **I** | *nisa* キロメートル | *nise* メートル | *nisi* 尺度、測定 | *niso* センチメートル | *nisu* ミリメートル |
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
-| **U** | *nusa* 群衆 | *nuse* 一そろい、集まり |  | *nuso* グループ | *nusu* 個人 |
+| **U** | *nusa* 群衆 |  | *nusi* 大きさ、サイズ | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusobi* 参加者、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusovoma* リーダー。
+**もっと長い単語：** *nasekeyi* 統計、*nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusobi* 参加者、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusosi* 一そろい、集まり、*nusovoma* リーダー。
 
 ## N-F：数学
 
@@ -153,11 +153,10 @@ _バージョン0.068a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nafa* 微積分 | *nafe* 代数 | *nafi* 数学の分野 | *nafo* 幾何学 | *nafu* 算数 |
-| **E** | *nefa* 公式 | *nefe* 方程式 | *nefi* 数式 | *nefo* 項（式の） | *nefu* 数学記号 |
+| **A** | *nafa* 微積分、解析 |  | *nafi* 数学の分野 |  | *nafu* 算数 |
+| **E** |  | *nefe* 方程式 |  | *nefo* 項（式の） |  |
 | **I** | *nifa* 複素数 | *nife* 実数 | *nifi* 数の集合 | *nifo* 整数 | *nifu* 自然数 |
-| **O** |  |  | *nofi* 統計 |  |  |
-| **U** | *nufa* 積分 |  | *nufi* 関数（数学） |  | *nufu* 微分 |
+| **U** | *nufa* 積分 |  | *nufi* 関数（数学） |  | *nufu* 微分、導関数 |
 
 ## N-H：口座と会計
 
@@ -166,11 +165,10 @@ _バージョン0.068a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naha* 指数、べき乗 |  | *nahi* 計算、演算 |  | *nahu* 平方根 |
-| **E** | *neha* 偶数 |  |  |  | *nehu* 奇数 |
 | **I** | *niha* 倍数 |  | *nihi* 百分率、パーセント |  | *nihu* 分数 |
 | **U** | *nuha* 小数点 |  |  |  |  |
 
-**もっと長い単語：** *nahavi* 累乗する。
+**もっと長い単語：** *nahavi* 累乗する、*nihasi* 積（数学）、*nihusi* 商（数学）。
 
 ## N-N：市場でのポジション
 
@@ -240,7 +238,7 @@ _バージョン0.068a_
 |---|---|---|---|---|---|
 | **A** | *naza* 立方メートル |  | *nazi* リットル |  | *nazu* ミリリットル |
 | **E** | *neza* 平方キロメートル | *neze* ヘクタール | *nezi* 平方メートル |  | *nezu* 平方センチメートル |
-| **I** | *niza* はかり | *nize* 巻き尺 | *nizi* 定規 |  | *nizu* 分度器 |
+| **I** | *niza* はかり |  | *nizi* 定規 |  | *nizu* 分度器 |
 
 ## Nのある反対語
 

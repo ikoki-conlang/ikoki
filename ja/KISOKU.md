@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.068a。パブリックドメイン（CC0）。
+バージョン0.069a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -211,6 +211,7 @@
 - レンガは309語です。選ぶ基準は二つ、毎日の暮らしに出てくることと、ほかの単語を作る助けになることです。一覧はこの部の終わりにあります。
 - レンガはどれもチームをまぜますが、まぜている単語がすべてレンガとはまだ限りません。ほかの単語は、話題ごとに変えていきます。複合語を作らない短い単語は、同じチームの母音を使います：*luti* 訪ねる。
 - 家族と年齢の単語は例外です。母音の一つ一つが「だれか」を表す専用のきまりに従うので、チームがまざります：*bala* 祖母、*balo* 祖父、*bata* おばあさん（高齢の女性）、*bato* おじいさん（高齢の男性）。
+- 数と単位は、もう一つの例外です。最後の母音がものさしになり、大きいほうから小さいほうへ進むので、母音の組がまざります。*nisa* キロメートル、*nise* メートル、*niso* センチメートル、*nisu* ミリメートル。*nera* より大きい、*neri* 等しい、*neru* より小さい。軸の単語も同じです：*zase* 上がるもの、*zaso* 下がるもの。
 - ふたごの音。同じ話題の二つの単語を、ほとんど同じ音だけで区別してはいけません：E/I、O/U、P/B、T/D、K/G、F/V、S/Z、M/N、L/R。車は *vido* なので、バスは *vedo* にはなれません。「人々の車」、*mabovido* です。同じ考えの程度、家族と年齢のきまり、数、音楽の音と長さ、二文字と三文字の文法の単語は例外です。新しい単語にはすべてこの規則を使い、古い単語は話題ごとに変えていきます。
 - 順序。終わりがそれが何かを言い、始めがどれかを言います：*direvavo*（木＋道具）は斧、*pasovido*（金属＋車）は列車。順序を変えると、別の物になります。
 - 区別できる特徴を選びます。その物を説明することの中で、似た物といちばんよく区別できるものを残します。斧もナイフも切りますが、木と結びつくのは斧だけです。
@@ -246,7 +247,7 @@
 - それぞれの方向は、自分の軸の子音で始まり、次に形の S が来ます。Z 高さ：*zasi* 縦の。X 左右：*xasi* 水平の。Y 奥行き：*yasi* 前後方向の。
 - E と O は、小辞と同じように向きを示します：*zase* 上へ向かうと *zaso* 下へ向かうは *ze* と *zo* のように、*xase* 右へ進むと *xaso* 左へ進むは *xe* と *xo* のように、*yase* 前方へ向かうと *yaso* 後ろへ進むは *ye* と *yo* のように。
 - 軸＋P は、二つのものの関係です：*zapi* 垂直に交わるは一方がもう一方の上に立つこと、*xapi* 平行なは並んでいること、*yapi* 一列に並んだは前後に続いていること。
-- 軸＋N は大きさです：*zani* 高さ、*xani* 幅、*yani* 奥行き。*nese* 長さと *nesi* 大きさは、軸によらないので N-S にあります。
+- 軸＋N は大きさです：*zani* 高さ、*xani* 幅、*yani* 奥行き。*nese* 長さと *nusi* 大きさは、軸によらないので N-S にあります。
 - 話題のテスト：方向の話なら、単語は軸で始まります：*zasi*、*zani*。場所の話なら、D で始まります：*dala* 頂上、*dali* 中間、*dalo* 土台、*dola* 正面、*dela* 側面、*dolu* 裏。動きの話なら、軸は母音の間、真ん中に来ます：*ize* 上がる、*izo* 下りる、*ixe* 右へ行く、*iye* 前へ行く。
 - 二つの軸がまざるものは、両方の子音を使います：*xazi* 斜めに傾いたは左右と高さ、*xeye* 対角のは左右と奥行き。坂の台は *xazidi* です。
 - 軸のしくみ。X、Y、Z が母音の間、前、後ろにある短い単語は、空間だけを表します。ほかの単語はこの場所を使いません。
@@ -442,9 +443,9 @@
   ふれる、鳴る、打つ：*ufri* さわる、*gorivi* 楽器を演奏する、*ebru* 鳴る（鐘、電話）、*govavi* 打つ、*badevi* 心臓が打つ。遊ぶのは *ohi*、ゲームをするのは *gimevi*。
   続く、出る、放す：*iti* 続く、*isa* 出る、*irfu* 放す、*odia* 見捨てる。許すのは *imo*、やめるのは *iga*。
   勘定、口座、計算：*nome* 払う勘定、*nuya* 銀行の口座、*niki* 計算。点、音、札：*kudi* 学校の点、*gihi* 音符、*kopiname* お札。手紙、文字、カード：*kiso* 手紙、*kehu* 文字、*gimosi* トランプ。
-  ろうそく、流れ、網、銀行、軽い：*zuro* ろうそく、*nili* 相場のローソク足、*yele* 川の流れ、*sute* 電流、*kena* ネットワーク、*duha* 銀行、*dasu* ベンチ、*zare* 光、*uzisa* 軽い、*abisu* 明るい。
+  ろうそく、流れ、網、銀行、軽い：*zuro* ろうそく、*nili* 相場のローソク足、*yele* 川の流れ、*vikoderu* 電流、*kena* ネットワーク、*duha* 銀行、*dasu* ベンチ、*zare* 光、*uzisa* 軽い、*abisu* 明るい。
 - 「生きる」は、命の動作 *birovi* です。「住む」は *afli*、*ere* は「そのままでいる」だけです。
-- 「意味が通る」は *kre kamu*、意味を持つ。「一部である」は *gi naso pa*。「気に入られる」は *ilo gle*、好きにさせる。
+- 「意味が通る」は *kre kamu*、意味を持つ。「一部である」は *gi nasu pa*。「気に入られる」は *ilo gle*、好きにさせる。
 - 契約や期限は「切れる」のではなく、終わります：*ita*。試験に受かるのは、試験に勝つことです：*ifu ikehi*。
 - 性質の「安全な」は *ativu*。お金を払う「保険」は *eflihe*、守ってくれる書類です。
 - 「準備ができた」は *odino*、「もう」は *eti*。電話をかけるのは *kalovi*、明かりをつけるのは *ukli*。
@@ -610,7 +611,7 @@
 - **V-R**、栽培・戦い・危険、作ること＋命。A：*vara* すき（農具）、*vari* 戦い、*varu* じょうろ。E：*vere* やり、*vero* 剣。I：*vira* 弓使い、*viri* 戦士、*viru* 忍者。O：*vore* 攻撃（戦いの）、*voro* 退却。U：*vura* 破壊、*vuri* 危険、*vuru* 警報。
 - **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*xevavela* 弓と *vira* 弓使い、*vere* やりと *verebi* やり使い、*vupevago* 武器（戦いの）と *viri* 戦士、*vero* 剣と *verobi* 侍、*verosu* 短剣と *viru* 忍者。
 - **V-S**、用具、作ること＋形。A：*vasa* トランク、*vasi* カップ、*vaso* ナイフ、*vasu* 缶。E：*vesa* コップ、*vese* フライパン、*veso* やかん。I：*visa* 大釜、*vise* 鍋、*visi* 物、*visu* 受け皿。O：*vosi* 皿、*voso* 箸、*vosu* 機械。U：*vusa* バケツ、*vuso* 箱、*vusu* つまようじ。
-- **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vate* フロントガラス、*vati* 車体、*vatu* トランク（車の）。E：*veta* ヘッドライト、*vete* ウインカー、*veti* ダッシュボード、*veto* ハンドル、*vetu* クラクション。I：*vita* アクセル、*vite* ギア（車の）、*viti* 変速機、*vito* クラッチ、*vitu* ブレーキ。O：*vota* エンジン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフト。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
+- **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vati* 車体、*vatu* トランク（車の）。E：*vete* ウインカー、*veto* ハンドル。I：*vita* アクセル、*viti* 変速機、*vitu* ブレーキ。O：*vota* エンジン、*vote* コンロッド、*voto* シリンダー。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
 - **V-V**、道具、作ること＋作ること。A：*vava* ショベルカー、*vavi* へら、*vavo* 道具、*vavu* ドライバー（工具）。E：*veve* くわ、*vevo* こて。I：*viva* クレーン、*vive* くぎ、*vivi* 建設機械、*vivu* ドリル。O：*vova* 金づち、*vove* ねじ、*vovo* ナット。U：*vuva* 下げ振り、*vuvi* 直角定規、*vuvu* 水準器。
 - **V-X**、衣装と織物、作ること＋左右。A：*vaxa* 制服、*vaxi* 装い、*vaxu* ぼろ布。E：*vexe* 眼鏡、*vexo* ネクタイ。I：*vixa* 物干し、*vixi* 切り口、*vixu* ハンガー。U：*vuxa* 織機、*vuxi* 織物。
 - **V-Y**、医療機器、作ること＋奥行き。A：*vaya* メス（手術の）、*vaye* 注射器、*vayi* 医療器具、*vayo* カテーテル、*vayu* 体温計。E：*veya* 担架、*veye* 車いす、*veyo* 松葉づえ、*veyu* 鍵。I：*viya* 望遠鏡、*viyi* 顕微鏡、*viyu* レンズ。O：*voya* ドライヤー、*voye* かみそり。U：*vuyu* つえ。
@@ -640,23 +641,23 @@
 ### S：形
 
 - S は形です：測った物質、像、図形。
-- **S-B**、物理、形＋人。A：*saba* 宇宙論、*sabe* 相対性理論、*sabi* 物理理論、*sabo* 熱力学、*sabu* 量子力学。E：*seba* 重ね合わせ（量子の）、*sebe* 量子もつれ、*sebi* 量子状態、*sebu* 波動関数の収縮。I：*siba* 反射（光の）、*sibe* 屈折、*sibi* 光学、*sibo* 回折、*sibu* 吸収（光の）。U：*sube* へり。
-- **S-D**、建設、形＋場所。A：*sade* 層、*sadi* 軸、*sado* 側面、*sadu* 基礎（建物の）。E：*seda* 城壁、*sede* ダム、*sedi* 障害物、*sedo* 柵。I：*sida* 砕石、*sidi* アスファルト、*sidu* 石灰。O：*sodi* 先。
+- **S-B**、物理、形＋人。A：*saba* 宇宙論、*sabi* 物理理論、*sabu* 量子力学。E：*sebe* 量子もつれ。I：*siba* 反射（光の）、*sibi* 光学、*sibu* 吸収（光の）。U：*sube* へり。
+- **S-D**、建設、形＋場所。A：*sade* 層、*sadi* 軸、*sado* 側面、*sadu* 基礎（建物の）。E：*seda* 城壁、*sede* ダム、*sedi* 障害物、*sedo* 柵。I：*sida* 砕石、*sidi* アスファルト、*sidu* 石灰。O：*sodi* 先。U：*suda* 水準。
 - **S-F**、色、形＋比較。明るいほうから暗いほうへ。A 暖かい色、E 緑、I 中間の色、O 青、U 紫。A：*safa* 黄色、*safe* オレンジ色、*safi* 赤、*safu* 茶色。E：*sefa* ライムグリーン、*sefe* 明るい緑、*sefi* 緑、*sefu* 深緑。I：*sifa* 白、*sife* クリーム色、*sifi* 灰色、*sifu* 黒。O：*sofa* 水色、*sofe* ターコイズ、*sofi* 青、*sofo* 藍色、*sofu* 紺色。U：*sufa* ピンク、*sufe* 薄紫、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド。
-- **S-G**、物質とエネルギー、形＋リズム。A：*saga* 固体、*sage* ペースト状の、*sagi* 物質の状態、*sago* 液体。E：*sega* 沸騰、*sege* 融解、*segi* 温度、*sego* 冷却、*segu* 凍結。I：*siga* 仕事率（物理）、*sige* 放射、*sigi* エネルギー、*sigo* 気体、*sigu* 慣性。U：*suga* 分子、*suge* 原子、*sugi* 粒子。
+- **S-G**、物質とエネルギー、形＋リズム。A：*saga* 固体、*sagi* 物質の状態、*sagu* 液体。E：*sege* 融解、*sego* 冷却。I：*siga* 仕事率（物理）、*sigi* エネルギー、*sigo* 気体、*sigu* 慣性。O：*soge* 温度。U：*suga* 分子、*sugi* 粒子。
 - **S-H**、記号、形＋話すこと。A 本物から空っぽへ、E 本物をこえるもの、I 誘惑。A：*saha* 忠実な反映、*sahe* 表象、*sahi* 記号（記号論）、*saho* シミュレーション、*sahu* シミュラークル。E：*seha* 超現実（ハイパーリアル）。I：*siha* 夢中にさせること、*sihi* 誘惑、*sihu* 幻滅。
 - **S-K**、映像、形＋知識。動くものから動かないものへ。A：*saka* 連続ドラマ、*sake* 映画館、*saki* 動画、*sako* 撮影する、*saku* 俳優。E：*seki* 絵、*seko* 写真をとる。I：*sike* 写真、*siki* 画像、*siko* 彫る、*siku* 彫刻家。O：*soka* 鏡、*soke* イラストレーター、*soko* 絵をかく、*soku* 映画。U：*suko* 画面、*suku* 写真家。
 - **S-L**、作曲と構成、形＋つながり。A：*sala* 構成、*sali* 要素。I：*sila* 体積、*sili* 中身、*silu* 混合。O：*sole* 化合物、*solo* イオン。
 - **S-M**、順序、形＋気持ち。A 調和から混乱へ、E 対称、I 模様。A：*sama* 調和、*same* 物事の秩序、*sami* 配置、*samo* 無秩序、*samu* 混沌。E：*sema* 対称、*semu* 非対称。I：*simi* 型。
 - **S-N**、百の位、形＋量。A 600、E 700、I 800、O 500と900、U 400から100まで。A：*sanu* 六百。E：*senu* 七百。I：*sinu* 八百。O：*sono* 五百、*sonu* 九百。U：*suna* 四百、*sune* 三百、*suni* 二百、*suno* 百。
-- **S-P**、物質の種類、形＋物質。A：*sapa* 水素、*sape* 酸素、*sapi* 元素、*sapo* 炭、*sapu* 炭素。E：*sepa* 毒、*sepe* たんぱく質、*sepi* 物質（化学）、*sepo* 酸。I：*sipa* ビタミン、*sipe* 円、*sipi* 燃料。O：*sopa* 核融合、*sope* 核分裂、*sopi* 化学反応、*sopo* 酸化、*sopu* 腐食。U：*supa* アルカリ性の、*supi* pH。
-- **S-S**、幾何学、形＋形。A：*sasa* 球、*sase* 線、*sasi* 図形、*saso* ピラミッド、*sasu* 円錐。E：*sesa* 三角形、*sese* ひし形、*sesi* 多角形、*seso* 長方形、*sesu* 四角。I：*sisa* 直線、*siso* 曲線、*sisu* 楕円。O：*sose* 立方体、*sosi* 角。U：*susa* 斜辺、*susi* 辺、*suso* 直角をはさむ辺、*susu* 頂点（図形の）。
-- **S-T**、力と波、形＋時間。A 力、E 宇宙の力、I 波、O 粒子、U 回路。A：*sata* 加速度、*sate* 力積、*sati* 力（物理）、*sato* 摩擦。E：*seta* 重力、*sete* 電磁気力、*seti* 基本相互作用、*seto* 強い力（物理）、*setu* 弱い力（物理）。I：*sita* ガンマ線、*site* 紫外線、*siti* 波（物理）、*sito* 赤外線、*situ* 電波。O：*sota* 中性子、*sote* 陽子、*soti* 素粒子、*soto* 電子、*sotu* 光子。U：*suta* 電圧、*sute* 電流、*suti* 電気回路、*suto* 電気抵抗、*sutu* 絶縁体。
+- **S-P**、物質の種類、形＋物質。A：*sapa* 水素、*sapi* 元素、*sapo* 炭、*sapu* 炭素。E：*sepa* 毒、*sepe* たんぱく質、*sepo* 酸。I：*sipa* ビタミン、*sipe* 円、*sipi* 燃料。O：*sope* 核分裂、*sopo* 酸化。U：*supa* アルカリ性の、*supi* pH。
+- **S-S**、幾何学、形＋形。A：*sasa* 球、*sase* 線、*sasi* 図形、*sasu* 円錐。E：*sesa* 三角形、*sese* ひし形、*seso* 長方形。I：*sisa* 直線、*sisi* 多角形、*sisu* 楕円。O：*sose* 立方体、*soso* 四角。U：*susa* 斜辺、*susi* 辺、*susu* 頂点（図形の）。
+- **S-T**、力と波、形＋時間。A：*sata* 加速度、*sati* 力（物理）。E：*sete* 電磁気力、*seto* 強い力（物理）。I：*sita* ガンマ線、*siti* 波（物理）、*situ* 電波。O：*sote* 陽子、*soto* 電子。U：*suta* 電圧、*suti* 電気回路、*sutu* 絶縁体。
 - **S-V**、美術、形＋作ること。A：*sava* 彫刻、*savi* 視覚芸術、*savu* コラージュ。E：*seve* カートゥーン（西洋アニメ）、*sevo* 漫画、*sevu* 絵画。I：*siva* コスプレ、*sivi* 二次創作、*sivu* ミーム（ネットの）。O：*sove* 絵を描く（絵の具で）、*sovo* 版画を彫る。U：*suvu* 四コマなどの短い漫画。
 - **S-V**、視覚芸術には、絵で語る物語とファンの作品もあります。E は、よく動くものから動かないものへ：*sekisoku* アニメ、*seve* カートゥーン（西洋アニメ）、*sekikezi* コミック、*sevo* 漫画、*suvu* 四コマなどの短い漫画。I は、体全体からいちばん小さい絵へ：*siva* コスプレ、*komuseki* ファンアート、*sivi* 二次創作、*komukezi* 二次創作小説、*sivu* ミーム（ネットの）。
-- **S-X**、気体と軽い金属、形＋左右。A 気体、E 金属。A：*saxa* ヘリウム、*saxe* 窒素、*saxi* 空気中の気体、*saxo* 二酸化炭素、*saxu* 塩素。E：*sexa* アルミニウム、*sexe* チタン、*sexu* ウラン。
-- **S-Y**、円と寸法、形＋奥行き。A：*saya* サイン（正弦）、*sayi* 三角法、*sayu* コサイン（余弦）。E：*seyi* タンジェント（正接）。I：*siya* 円周、*siye* 直径、*siyi* 弧、*siyo* 半径、*siyu* 円の中心。O：*soya* 四次元、*soye* 三次元空間、*soyi* 次元、*soyo* 平面、*soyu* 点（幾何）。U：*suya* 正三角形、*suyi* 二等辺三角形、*suyu* 不等辺三角形。
-- **S-Z**、段階、形＋高さ。E は頂上から下りていく。E：*seza* 頂点、*sezi* 水準。
+- **S-X**、気体と軽い金属、形＋左右。A：*saxa* ヘリウム、*saxi* 空気中の気体、*saxu* 塩素。E：*sexe* チタン。
+- **S-Y**、円と寸法、形＋奥行き。A：*saya* サイン（正弦）、*sayi* 三角法、*sayu* コサイン（余弦）。E：*seyo* 次元。I：*siya* 円周、*siyi* 弧、*siyu* 円の中心。O：*soye* 三次元空間、*soyo* 平面。U：*suya* 正三角形、*suyi* 二等辺三角形、*suyu* 不等辺三角形。
+- **S-Z**、段階、形＋高さ。
 
 ### F：比較
 
@@ -690,21 +691,21 @@
 - N は量です：数、大きさ、お金。
 - **N-B**、経済、量＋人。A：*naba* 投資家、*nabi* 消費者、*nabu* 債権者。I：*niba* 輸出、*nibi* 流通、*nibu* 輸入。O：*nobe* 利息。
 - **N-D**、金融市場、量＋場所。A：*nada* 中央銀行、*nadi* 金融機関、*nadu* 両替所。E：*nede* 先物契約。I：*nida* 暗号資産、*nidi* 金融資産、*nidu* 普通預金。O：*nodo* 景気の減速。U：*nuda* 国内総生産（GDP）、*nudi* 経済指標。
-- **N-F**、数学、量＋比較。A 分野、E 式、I 数、O 統計、U 関数。A：*nafa* 微積分、*nafe* 代数、*nafi* 数学の分野、*nafo* 幾何学、*nafu* 算数。E：*nefa* 公式、*nefe* 方程式、*nefi* 数式、*nefo* 項（式の）、*nefu* 数学記号。I：*nifa* 複素数、*nife* 実数、*nifi* 数の集合、*nifo* 整数、*nifu* 自然数。O：*nofi* 統計。U：*nufa* 積分、*nufi* 関数（数学）、*nufu* 微分。
+- **N-F**、数学、量＋比較。A：*nafa* 微積分、*nafi* 数学の分野、*nafu* 算数。E：*nefe* 方程式、*nefo* 項（式の）。I：*nifa* 複素数、*nife* 実数、*nifi* 数の集合、*nifo* 整数、*nifu* 自然数。U：*nufa* 積分、*nufi* 関数（数学）、*nufu* 微分。
 - **N-G**、信号と通信、量＋リズム。A 速さ、E 機器。A：*naga* 高速回線、*nagi* データの流れ、*nagu* 遅い回線。E：*nega* 携帯電話の基地局、*negi* ルーター、*negu* ブルートゥース。I：*nigi* 収支。
-- **N-H**、口座と会計、量＋話すこと。A：*naha* 指数、*nahi* 計算、*nahu* 平方根。E：*neha* 偶数、*nehu* 奇数。I：*niha* 倍数、*nihi* 百分率、*nihu* 分数。U：*nuha* 小数点。
+- **N-H**、口座と会計、量＋話すこと。A：*naha* 指数、*nahi* 計算、*nahu* 平方根。I：*niha* 倍数、*nihi* 百分率、*nihu* 分数。U：*nuha* 小数点。
 - **N-K**、数字、量＋知識。A：*naka* 成長、*nake* 増加、*naki* 変動、*nako* 減少、*naku* 値下がり。E：*neka* 最大、*neki* 平均、*neku* 最小。I：*niki* 計算。O：*noka* 千の位、*noke* 百の位、*noki* 数、*noko* 十の位、*noku* 数字（一桁）。U：*nuku* ひとつまみ。
 - **N-L**、値動き、量＋つながり。A：*nala* 上昇トレンド、*nali* 横ばい相場、*nalu* 下降トレンド。I：*nila* ローソク足の高値、*nili* ローソク足、*nilu* ローソク足の安値。U：*nula* 熱狂相場、*nuli* 市場心理、*nulu* 投げ売り。
 - **N-M**、商業、量＋気持ち。A：*nama* 給料、*name* お金、*nami* 収入、*namu* チップ（心づけ）。E：*nema* 値段。I：*nima* 経済、*nimi* 商売、*nimo* 商品、*nimu* 商人。O：*nome* 勘定、*nomi* 硬貨、*nomo* 買い物。U：*numi* 借金、*numu* 借り手。
 - **N-N**、市場でのポジション、量＋量。A：*nana* レバレッジ、*nani* 取引サイズ、*nanu* ポジションなし。E：*nene* ミニロット、*neno* ポイント（価格の）。I：*nina* 資産の最高点、*nini* 資産曲線、*ninu* ドローダウン。U：*nuna* 流動性、*nuni* 出来高、*nunu* スプレッド（価格差）。
 - **N-P**、支払い、量＋物質。A：*napa* 予算、*napi* 支払い、*napu* おつり。O：*nope* 年金（遺族などの）、*nopo* 奨学金。
-- **N-R**、数どうしの関係、量＋命。A 符号、E 比較、I 角度、O 結果、U 集合。A：*nara* 正の数、*nari* 絶対値、*naru* 負の数。E：*nera* より大きい、*nere* 以上、*neri* 等しい、*nero* 以下、*neru* より小さい。I：*nira* 平角、*nire* 鈍角、*niri* 直角、*niro* 鋭角、*niru* 零角。O：*nora* 積（数学）、*nore* 和（数学）、*nori* 計算結果、*noro* 差（数学）、*noru* 商（数学）。U：*nura* 全体集合、*nure* 和集合、*nuri* 集合（数学）、*nuro* 共通部分（集合）、*nuru* 空集合。
-- **N-S**、尺度、量＋形。A：*nasa* 合計、*nase* 大部分、*nasi* 量、*naso* 部分。E：*nese* 長さ、*nesi* 大きさ、*neso* ペア、*nesu* 重さ。I：*nisa* キロメートル、*nise* メートル、*nisi* 尺度、*niso* センチメートル、*nisu* ミリメートル。O：*nosa* トン、*nose* キログラム、*noso* グラム、*nosu* ミリグラム。U：*nusa* 群衆、*nuse* 一そろい、*nuso* グループ、*nusu* 個人。
+- **N-R**、数どうしの関係、量＋命。A：*nara* 正の数、*nari* 絶対値、*naru* 負の数。E：*nera* より大きい、*nere* 以上、*neri* 等しい、*nero* 以下、*neru* より小さい。I：*nira* 平角、*nire* 鈍角、*niri* 直角、*niro* 鋭角、*niru* 零角。O：*nore* 和（数学）、*noro* 差（数学）。U：*nura* 全体集合、*nure* 和集合、*nuri* 集合（数学）、*nuro* 共通部分（集合）、*nuru* 空集合。
+- **N-S**、尺度、量＋形。A：*nasa* 合計、*nase* 大部分、*nasi* 量、*nasu* 部分。E：*nese* 長さ、*neso* ペア、*nesu* 重さ。I：*nisa* キロメートル、*nise* メートル、*nisi* 尺度、*niso* センチメートル、*nisu* ミリメートル。O：*nosa* トン、*nose* キログラム、*noso* グラム、*nosu* ミリグラム。U：*nusa* 群衆、*nusi* 大きさ、*nuso* グループ、*nusu* 個人。
 - **N-T**、注文、量＋時間。A：*nata* 長期トレード、*nati* トレード（売買）、*natu* スキャルピング。I：*nita* 利益確定（目標）、*niti* 損益分岐点、*nitu* 損切り（ストップロス）。O：*note* 逆指値注文。U：*nuti* 時間足。
 - **N-V**、資産、量＋作ること。A：*nava* 財産、*navi* 資源。E：*neve* 手数料、*nevo* 割引。I：*niva* 遺産、*nivi* 在庫、*nivu* 無効。O：*nova* 税金、*nove* 寄付、*novo* 貸し借り。
 - **N-X**、分析、量＋左右。A：*naxa* ファンダメンタル分析、*naxi* 市場分析、*naxu* テクニカル分析。I：*nixa* チャネルの上限、*nixi* 価格チャネル、*nixu* チャネルの下限。U：*nuxa* 荒い値動き、*nuxi* 値動きの大きさ（ボラティリティ）、*nuxu* 動きのない相場。
 - **N-Y**、検査と口座、量＋奥行き。A：*naya* 本番口座、*nayi* 取引口座、*nayu* デモ口座。I：*niya* セットアップ（取引の形）、*niyi* エントリーの合図。U：*nuya* 銀行口座。
-- **N-Z**、体積と面積、量＋高さ。A：*naza* 立方メートル、*nazi* リットル、*nazu* ミリリットル。E：*neza* 平方キロメートル、*neze* ヘクタール、*nezi* 平方メートル、*nezu* 平方センチメートル。I：*niza* はかり、*nize* 巻き尺、*nizi* 定規、*nizu* 分度器。
+- **N-Z**、体積と面積、量＋高さ。A：*naza* 立方メートル、*nazi* リットル、*nazu* ミリリットル。E：*neza* 平方キロメートル、*neze* ヘクタール、*nezi* 平方メートル、*nezu* 平方センチメートル。I：*niza* はかり、*nizi* 定規、*nizu* 分度器。
 
 ### D：場所
 
@@ -767,10 +768,10 @@
 ### Z：高さ
 
 - Z は高さです：空と宇宙。
-- **Z-D**、空、高さ＋場所。遠くから近くへ。A：*zada* 銀河、*zade* 星座、*zadi* 宇宙空間、*zado* 星雲。E：*zeda* 超新星、*zedi* 星、*zedo* 彗星、*zedu* 流れ星。I：*zida* 太陽系、*zido* 惑星、*zidu* 小惑星。O：*zoda* 夜明け、*zode* 虹、*zodi* 地平線、*zodo* 衛星、*zodu* 夕暮れ。U：*zuda* 日食、*zudu* ブラックホール。
-- **Z-G**、宇宙、高さ＋リズム。A：*zaga* ロゴス（理性）、*zage* 摂理、*zagi* コスモス（宇宙の秩序）、*zagu* 原初の混沌。E：*zega* 共鳴、*zegi* 振動、*zegu* 静止。I：*ziga* 正の極（プラス）、*zigi* 極性、*zigu* 負の極（マイナス）。U：*zuga* 大宇宙（マクロコスモス）、*zugi* 対応、*zugu* 小宇宙（ミクロコスモス）。
-- **Z-R**、光、高さ＋命。A：*zare* 光。E：*zere* 松明、*zeru* マッチ。I：*ziri* 目に見える、*ziro* 隠れた。U：*zuro* ろうそく。
-- **Z-T**、軌道、高さ＋時間。A 回転、E 距離。A：*zata* 公転、*zati* 軌道、*zatu* 自転。E：*zeta* 光年。
+- **Z-D**、空、高さ＋場所。遠くから近くへ。A：*zada* 銀河、*zadi* 宇宙空間。E：*zedi* 星、*zedo* 彗星。I：*zida* 太陽系、*zido* 惑星、*zidu* 小惑星。O：*zode* 虹、*zodo* 衛星。U：*zuda* 日食、*zudu* ブラックホール。
+- **Z-G**、宇宙、高さ＋リズム。A：*zaga* ロゴス（理性）、*zagi* コスモス（宇宙の秩序）、*zagu* 原初の混沌。I：*ziga* 正の極（プラス）、*zigi* 極性、*zigu* 負の極（マイナス）。U：*zuga* 大宇宙（マクロコスモス）、*zugi* 対応、*zugu* 小宇宙（ミクロコスモス）。
+- **Z-R**、光、高さ＋命。A：*zare* 光。E：*zere* 松明、*zeru* マッチ。I：*ziri* 目に見える。U：*zuro* ろうそく。
+- **Z-T**、軌道、高さ＋時間。A：*zata* 公転、*zati* 軌道、*zatu* 自転。
 
 ## 第4部：話題ごとの注
 
@@ -785,6 +786,7 @@
 - 音楽の単語も続き物です。音楽は *gori*：*nusogori* 交響曲、*etogori* ジャズ、*lazegori* パイプオルガン。音は *preku*：*osupreku* 協和音、*usopreku* 不協和音、*vovapreku* アクセント（音楽）。声は *huko*：*botihuko* アルト、*butehuko* テノール。上がるものは *ize*、下がるものは *izo*：*izepreku* シャープ（音楽）、*izopreku* フラット（音楽）、*izehuko* クレッシェンド、*izohuko* デクレッシェンド。大きい楽器は *-sa*、小さい楽器は *-su*：*gugasa* ビオラ、*gugasu* マンドリン、*gonosu* カヴァキーニョ（小型ギター）。
 - スポーツと遊びの単語も続き物です。スポーツは *gube*：*vodugube* 自転車競技、*bovagube* 陸上競技、*tudogube* スキー、*dosugube* 柔術。球は *geba*：*bisegeba* サッカー、*bohugeba* バレーボール、*doyageba* ビリヤード。試合・遊びは *gime*：*bibegime* パズル、*izigime* 引き分け、*itagime* 決勝。祭りは *gemi*：*birogemi* 誕生日、*devigemi* カーニバル、*gomagemi* 舞踏会。
 - お金と市場の単語も続き物です。お金は *name*：*ahuname* 信用、*isaname* 支出、*tinename* 賃貸。値段は *nema*：*deganema* 抵抗線、*dosunema* 支持線、*uvinema* ブレイクアウト（価格の）、*izenema* インフレ。紙は *kopi*：*vemikopi* 株、*tunekopi* 請求書。契約は *kuse*：*ikrikuse* コールオプション、*irkikuse* プットオプション。長は *voma*：*vimovoma* 課長、*vemivoma* 実業家。
+- 科学の単語も続き物です。数は *noki*：*uninoki* 偶数、*unonoki* 奇数、*itanoki* 計算結果。光は *zare*：*izezare* 紫外線、*izozare* 赤外線、*pilozare* 屈折。気体は *sigo*：*birosigo* 酸素、*puzesigo* 窒素、*pozasigo* 二酸化炭素。星は *zedi*：*izuzedi* 流れ星、*zeditoda* 星雲、*zedivoga* 超新星。車は *vido*：*vidozare* ヘッドライト、*vidosuko* ダッシュボード、*vidohuko* クラクション。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
@@ -825,7 +827,7 @@
 - *xuva* ばねと *xuvu* 緩衝装置は反対の働きです。一方は衝撃を返し、もう一方は消します。
 - 「する人」は、物＋*bi*：*vekobi* 電気工事士、*pasopovibi* 溶接工。配管工は *pilobi*、水の人です。
 - 「回る」は *ope*、「別のものになる」は *ga* です。
-- *vota* エンジンの仲間に、*vada* ピストン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフトがあります。
+- *vota* エンジンの仲間に、*vada* ピストン、*vote* コンロッド、*voto* シリンダー、*votasi* クランクシャフトがあります。
 - *vove* ねじは溶接とねじ山の間にあります。*pilodave* 管、*teludave* 雨どい、*dida* 貯水タンク、*dadi* 柱、*xovu* 歯車。
 
 ### 学校とスポーツ
@@ -872,7 +874,7 @@
 - 小数点は *nuha* で、数字は一つずつ読みます：*une nuha uno una*、3.14。パーセントは *nihi* です：*duno nihi*、10％。
 - 比べる記号は、*gi* の場所に置きます：*ono nera une*、五は三より大きい。ずっと大きいは *gre nera*、ずっと小さいは *gre neru*。正の無限大は *nara asa*、負の無限大は *naru asa*。
 - 負の数は *naru*＋数：*naru uni*、マイナス二。
-- 多角形は *sesi*＋辺の数：*sesi ono* 五角形、*sesi anu* 六角形。三角形には自分の名前 *sesa* があります。
+- 多角形は *sisi*＋辺の数：*sisi ono* 五角形、*sisi anu* 六角形。三角形には自分の名前 *sesa* があります。
 - 直角 *niri* が中心です：*nira* 平角、*nire* 鈍角、*niro* 鋭角、*niru* 零角。
 - 数の集まりは、ふくむものからふくまれるものへ：*nifa* 複素数、*nife* 実数、*nifo* 整数、*nifu* 自然数。
 - ふつうの言い方が先です。分数は、いつも数＋*nihu*＋数：*uno nihu une* 三分の一、*uno nihu una* 四分の一。
@@ -880,7 +882,7 @@
 
 ### 科学と技術
 
-- 力は、届く遠さの順です：*seta* 重力、*sete* 電磁気力、*seto* 強い力、*setu* 弱い力。波はエネルギーの順で、*sita* ガンマ線から *situ* 電波まで。粒子は重さの順で、*sota* 中性子、*sote* 陽子、*soto* 電子、*sotu* 光子。
+- 力は、届く遠さの順です：*pedivela* 重力、*sete* 電磁気力、*seto* 強い力、*setosu* 弱い力。波はエネルギーの順で、*sita* ガンマ線から *situ* 電波まで。粒子は重さの順で、*sotesi* 中性子、*sote* 陽子、*soto* 電子、*zaresu* 光子。
 - 惑星は、曜日と同じように、太陽からの数です：*zido une*、地球、三番目の惑星。
 - K-K と V-K は、大きさの順に下ります：*kaka* フレームワーク、*kake* ライブラリ（コード）、*kaki* ソフトウェア、*kako* 関数（コード）、*kaku* コードの一行；*kuna* マザーボードから *kunu* チップまで。
 - K-T の U の列は、自分で動く力の順です：*kuta* 自律システム、*kute* AIエージェント、*kuti* 自動化、*kuto* バーチャルアシスタント、*kutu* 手作業。

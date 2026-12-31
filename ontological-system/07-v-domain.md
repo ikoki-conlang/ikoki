@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -54,13 +54,13 @@ Making and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vata* hood (of a car) | *vate* windshield | *vati* bodywork |  | *vatu* trunk (of a car) |
-| **E** | *veta* headlight | *vete* turn signal | *veti* dashboard | *veto* steering wheel | *vetu* horn (of a car) |
-| **I** | *vita* accelerator, gas pedal | *vite* gear (of a car) | *viti* gearbox, transmission | *vito* clutch | *vitu* brake |
-| **O** | *vota* engine | *vote* connecting rod |  | *voto* cylinder | *votu* crankshaft |
+| **A** | *vata* hood (of a car) |  | *vati* bodywork |  | *vatu* trunk (of a car) |
+| **E** |  | *vete* turn signal |  | *veto* steering wheel |  |
+| **I** | *vita* accelerator, gas pedal |  | *viti* gearbox, transmission |  | *vitu* brake |
+| **O** | *vota* engine | *vote* connecting rod |  | *voto* cylinder |  |
 | **U** | *vuta* exhaust |  | *vuti* cooling system |  | *vutu* radiator |
 
-**Longer words:** *vatesu* windshield wiper, *vetasa* spotlight, floodlight, *vetuvi* to honk, *vitevi* to shift gears, *votavaso* chainsaw.
+**Longer words:** *vitisi* gear (of a car), *vitivi* to shift gears, *votasi* crankshaft, *votavaso* chainsaw.
 
 ## V-K: Electrical devices
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** |  | *voke* fisherman |  | *voko* camera |  |
 | **U** | *vuka* printer |  | *vuki* peripheral |  | *vuku* headphones |
 
-**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikodosa* escalator, *vikodupe* power plant, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
+**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikoderu* electric current, *vikodipo* electrical resistance, *vikodosa* escalator, *vikodupe* power plant, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
 
 ## V-B: Garments
 
@@ -116,7 +116,7 @@ Making and rhythm.
 | **O** | *voga* bomb | *voge* major (military) |  | *vogo* lieutenant |  |
 | **U** | *vuga* colonel |  | *vugi* blow, coup |  | *vugu* sergeant |
 
-**Longer words:** *vagasu* trigger (of a gun), *vagosa* cannon, *vagotona* battle, *vegevi* to shoot, *vogasa* missile, *vogati* explosion, *vogavi* to explode.
+**Longer words:** *vagasu* trigger (of a gun), *vagosa* cannon, *vagotona* battle, *vegevi* to shoot, *vogapaso* uranium, *vogasa* missile, *vogati* explosion, *vogavi* to explode.
 
 ## V-V: Tools
 
@@ -212,7 +212,7 @@ Making and place.
 | **O** |  | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
 | **U** | *vuda* airport | *vude* port, harbor | *vudi* route |  | *vudu* stop (bus stop) |
 
-**Longer words:** *vadebi* passenger, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
+**Longer words:** *vadebi* passenger, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
 
 ## V-L: Threads, jewels and bags
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 

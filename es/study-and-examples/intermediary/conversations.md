@@ -246,7 +246,7 @@
 
 | ikoki | Español |
 |---|---|
-| Vatesu hu gevovi. | El limpiaparabrisas no funciona. |
+| Teluvavo hu gevovi. | El limpiaparabrisas no funciona. |
 | La vidosoka gi oxido. | Y el espejo retrovisor está roto. |
 | Uku kre xuvo pa gimusu? | ¿Tienes una rueda de repuesto? |
 | Ha, pi vatu, po izesu. | Sí, en el maletero, con el gato hidráulico. |

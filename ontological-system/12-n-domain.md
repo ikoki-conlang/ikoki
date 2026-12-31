@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Quantity and knowledge.
 | **O** | *noka* thousands | *noke* hundreds | *noki* number | *noko* tens | *noku* digit |
 | **U** |  |  |  |  | *nuku* pinch (small amount) |
 
-**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant, *nokigaxo* raffle, draw, *nokikeyi* mathematics, *nokikopi* form card, index card.
+**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant, *nokigaxo* raffle, draw, *nokikehu* mathematical symbol, *nokikera* formula, *nokikeyi* mathematics, *nokikopi* form card, index card, *nokikuho* mathematical expression.
 
 ## N-B: Economy
 
@@ -128,10 +128,10 @@ Quantity and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nara* positive number |  | *nari* absolute value |  | *naru* negative number |
-| **E** | *nera* greater than | *nere* greater than or equal to | *neri* equals | *nero* less than or equal to | *neru* less than |
+| **E** | *nera* greater than | *nere* greater than or equal to | *neri* equals, equal to | *nero* less than or equal to | *neru* less than |
 | **I** | *nira* straight angle | *nire* obtuse angle | *niri* right angle | *niro* acute angle | *niru* zero angle |
-| **O** | *nora* product | *nore* sum | *nori* result | *noro* difference | *noru* quotient |
-| **U** | *nura* universal set | *nure* union of sets | *nuri* set | *nuro* intersection | *nuru* empty set |
+| **O** |  | *nore* sum |  | *noro* difference (math) |  |
+| **U** | *nura* universal set | *nure* union of sets | *nuri* set (math) | *nuro* intersection (in math) | *nuru* empty set |
 
 ## N-S: Measure
 
@@ -139,13 +139,13 @@ Quantity and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* majority | *nasi* quantity | *naso* part |  |
-| **E** |  | *nese* length | *nesi* size | *neso* pair | *nesu* weight |
+| **A** | *nasa* total | *nase* majority | *nasi* quantity |  | *nasu* part |
+| **E** |  | *nese* length |  | *neso* pair | *nesu* weight |
 | **I** | *nisa* kilometer | *nise* meter | *nisi* measure | *niso* centimeter | *nisu* millimeter |
 | **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
-| **U** | *nusa* crowd | *nuse* set |  | *nuso* group | *nusu* individual |
+| **U** | *nusa* crowd |  | *nusi* size | *nuso* group | *nusu* individual |
 
-**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusobi* participant, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusovoma* leader.
+**Longer words:** *nasekeyi* statistics, *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusobi* participant, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusosi* set, *nusovoma* leader.
 
 ## N-F: Mathematics
 
@@ -153,11 +153,10 @@ Quantity and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nafa* calculus | *nafe* algebra | *nafi* branch of mathematics | *nafo* geometry | *nafu* arithmetic |
-| **E** | *nefa* formula | *nefe* equation | *nefi* mathematical expression | *nefo* term | *nefu* mathematical symbol |
+| **A** | *nafa* calculus, mathematical analysis |  | *nafi* branch of mathematics |  | *nafu* arithmetic |
+| **E** |  | *nefe* equation |  | *nefo* term (of an expression) |  |
 | **I** | *nifa* complex number | *nife* real number | *nifi* number set | *nifo* integer | *nifu* natural number |
-| **O** |  |  | *nofi* statistics |  |  |
-| **U** | *nufa* integral |  | *nufi* function |  | *nufu* derivative |
+| **U** | *nufa* integral |  | *nufi* function (math) |  | *nufu* derivative |
 
 ## N-H: Accounts
 
@@ -166,11 +165,10 @@ Quantity and speech.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naha* exponent, power (math) |  | *nahi* mathematical operation |  | *nahu* square root |
-| **E** | *neha* even number |  |  |  | *nehu* odd number |
 | **I** | *niha* multiple |  | *nihi* percentage |  | *nihu* fraction |
 | **U** | *nuha* decimal point |  |  |  |  |
 
-**Longer words:** *nahavi* to raise to a power.
+**Longer words:** *nahavi* to raise to a power, *nihasi* product (math), *nihusi* quotient.
 
 ## N-N: Position in the market
 
@@ -240,7 +238,7 @@ Quantity and height.
 |---|---|---|---|---|---|
 | **A** | *naza* cubic meter |  | *nazi* liter |  | *nazu* milliliter |
 | **E** | *neza* square kilometer | *neze* hectare | *nezi* square meter |  | *nezu* square centimeter |
-| **I** | *niza* weighing scale | *nize* tape measure | *nizi* ruler |  | *nizu* protractor |
+| **I** | *niza* weighing scale |  | *nizi* ruler |  | *nizu* protractor |
 
 ## Opposites with N
 

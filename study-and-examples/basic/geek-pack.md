@@ -161,8 +161,8 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *gimesa* | game console |
 | *gimesu* | game controller |
 | *gimesi* | game item |
-| *sezi* | level, degree |
-| *sezivi* | to level up |
+| *suda* | level, degree |
+| *sudavi* | to level up |
 | *voma* | boss |
 | *giri* | breath, stamina |
 | *otixosi* | loot |

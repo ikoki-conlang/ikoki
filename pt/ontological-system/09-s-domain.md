@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ Forma e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sapa* hidrogênio | *sape* oxigênio | *sapi* elemento químico | *sapo* carvão | *sapu* carbono |
-| **E** | *sepa* veneno | *sepe* proteína | *sepi* substância | *sepo* ácido |  |
+| **A** | *sapa* hidrogênio |  | *sapi* elemento químico | *sapo* carvão | *sapu* carbono |
+| **E** | *sepa* veneno | *sepe* proteína |  | *sepo* ácido |  |
 | **I** | *sipa* vitamina | *sipe* círculo | *sipi* combustível |  |  |
-| **O** | *sopa* fusão nuclear | *sope* fissão nuclear | *sopi* reação química | *sopo* oxidação | *sopu* corrosão |
+| **O** |  | *sope* fissão nuclear |  | *sopo* oxidação |  |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sapesi* ozônio, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipevavo* compasso de desenho, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
+**Palavras maiores:** *sapisa* substância, *sapiti* reação química, *sapivi* reagir quimicamente, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipesase* curva, *sipevavo* compasso de desenho, *sipidi* posto de gasolina, *sipidu* tanque, *soposa* corrosão, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 
@@ -54,13 +54,13 @@ Forma e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sata* aceleração | *sate* impulso físico | *sati* força física | *sato* atrito |  |
-| **E** | *seta* gravidade | *sete* eletromagnetismo | *seti* força fundamental | *seto* força nuclear forte | *setu* força nuclear fraca |
-| **I** | *sita* raio gama | *site* ultravioleta | *siti* onda física | *sito* infravermelho | *situ* onda de rádio |
-| **O** | *sota* nêutron | *sote* próton | *soti* partícula subatômica | *soto* elétron | *sotu* fóton |
-| **U** | *suta* tensão elétrica | *sute* corrente elétrica | *suti* circuito elétrico | *suto* resistência elétrica | *sutu* isolante |
+| **A** | *sata* aceleração |  | *sati* força física |  |  |
+| **E** |  | *sete* eletromagnetismo |  | *seto* força nuclear forte |  |
+| **I** | *sita* raio gama |  | *siti* onda física |  | *situ* onda de rádio |
+| **O** |  | *sote* próton |  | *soto* elétron |  |
+| **U** | *suta* tensão elétrica |  | *suti* circuito elétrico |  | *sutu* isolante |
 
-**Palavras maiores:** *satavi* acelerar um corpo.
+**Palavras maiores:** *satasu* impulso físico, *satavi* acelerar um corpo, *satisa* força fundamental, *setosu* força nuclear fraca, *sotesi* nêutron.
 
 ## S-K: Imagem
 
@@ -82,12 +82,12 @@ Forma e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saba* cosmologia | *sabe* relatividade | *sabi* teoria física | *sabo* termodinâmica | *sabu* mecânica quântica |
-| **E** | *seba* superposição quântica | *sebe* emaranhamento | *sebi* estado quântico |  | *sebu* colapso da função de onda |
-| **I** | *siba* reflexão da luz | *sibe* refração | *sibi* óptica | *sibo* difração | *sibu* absorção da luz |
+| **A** | *saba* cosmologia |  | *sabi* teoria física |  | *sabu* mecânica quântica |
+| **E** |  | *sebe* emaranhamento |  |  |  |
+| **I** | *siba* reflexão da luz |  | *sibi* óptica |  | *sibu* absorção da luz |
 | **U** |  | *sube* borda |  |  |  |
 
-**Palavras maiores:** *sibavi* refletir a luz, *subesase* perímetro.
+**Palavras maiores:** *sabusi* estado quântico, *sabuti* colapso da função de onda, *sebesa* superposição quântica, *sibavi* refletir a luz, *subesase* perímetro.
 
 ## S-M: Ordem
 
@@ -107,10 +107,13 @@ Forma e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saga* sólido | *sage* pastoso | *sagi* estado da matéria | *sago* líquido |  |
-| **E** | *sega* ebulição | *sege* derretimento | *segi* temperatura | *sego* resfriamento | *segu* congelamento |
-| **I** | *siga* potência | *sige* radiação | *sigi* energia | *sigo* gás | *sigu* inércia |
-| **U** | *suga* molécula | *suge* átomo | *sugi* partícula |  |  |
+| **A** | *saga* sólido |  | *sagi* estado da matéria |  | *sagu* líquido |
+| **E** |  | *sege* derretimento |  | *sego* resfriamento |  |
+| **I** | *siga* potência |  | *sigi* energia | *sigo* gás | *sigu* inércia |
+| **O** |  | *soge* temperatura |  |  |  |
+| **U** | *suga* molécula |  | *sugi* partícula |  |  |
+
+**Palavras maiores:** *sagusa* pastoso, *sigisa* radiação, *sugasu* átomo, *sugisu* partícula subatômica.
 
 ## S-V: Artes visuais
 
@@ -133,13 +136,13 @@ Forma e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sasa* esfera | *sase* linha | *sasi* figura geométrica | *saso* pirâmide | *sasu* cone |
-| **E** | *sesa* triângulo | *sese* losango | *sesi* polígono | *seso* retângulo | *sesu* quadrado |
-| **I** | *sisa* reta |  |  | *siso* curva | *sisu* oval |
-| **O** |  | *sose* cubo | *sosi* ângulo |  |  |
-| **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
+| **A** | *sasa* esfera | *sase* linha | *sasi* figura geométrica |  | *sasu* cone |
+| **E** | *sesa* triângulo | *sese* losango |  | *seso* retângulo |  |
+| **I** | *sisa* reta |  | *sisi* polígono |  | *sisu* oval |
+| **O** |  | *sose* cubo |  | *soso* quadrado |  |
+| **U** | *susa* hipotenusa |  | *susi* lado de figura |  | *susu* vértice |
 
-**Palavras maiores:** *sasekoni* código de barras, *saseproda* texugo, *sasepruve* zebra, *saseva* vetor, *sasevi* sublinhar, *sasevoni* faixa, *sasevuso* caixa clara.
+**Palavras maiores:** *sasekoni* código de barras, *saseproda* texugo, *sasepruve* zebra, *saseva* vetor, *sasevi* sublinhar, *sasevoni* faixa, *sasevuso* caixa clara, *sesadefu* pirâmide, *sesakeyi* geometria, *susasu* cateto.
 
 ## S-F: Cores
 
@@ -177,8 +180,9 @@ Forma e lugar.
 | **E** | *seda* muralha | *sede* barragem | *sedi* barreira | *sedo* cerca |  |
 | **I** | *sida* brita |  | *sidi* asfalto |  | *sidu* cal |
 | **O** |  |  | *sodi* ponta |  |  |
+| **U** | *suda* nível, grau |  |  |  |  |
 
-**Palavras maiores:** *sodigeba* escanteio, *sodivavo* garfo.
+**Palavras maiores:** *sodigeba* escanteio, *sodisase* ângulo, *sodivavo* garfo, *sudavi* subir de nível.
 
 ## S-L: Composição
 
@@ -198,8 +202,8 @@ Forma e lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saxa* hélio | *saxe* nitrogênio | *saxi* gás do ar | *saxo* gás carbônico | *saxu* cloro |
-| **E** | *sexa* alumínio | *sexe* titânio |  |  | *sexu* urânio |
+| **A** | *saxa* hélio |  | *saxi* gás do ar |  | *saxu* cloro |
+| **E** |  | *sexe* titânio |  |  |  |
 
 ## S-Y: Círculo e dimensões
 
@@ -208,10 +212,12 @@ Forma e profundidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *saya* seno |  | *sayi* trigonometria |  | *sayu* cosseno |
-| **E** |  |  | *seyi* tangente |  |  |
-| **I** | *siya* circunferência | *siye* diâmetro | *siyi* arco de círculo | *siyo* raio do círculo | *siyu* centro do círculo |
-| **O** | *soya* quarta dimensão | *soye* espaço tridimensional | *soyi* dimensão | *soyo* plano geométrico | *soyu* ponto geométrico |
+| **E** |  |  |  | *seyo* dimensão |  |
+| **I** | *siya* circunferência |  | *siyi* arco de círculo |  | *siyu* centro do círculo |
+| **O** |  | *soye* espaço tridimensional |  | *soyo* plano geométrico |  |
 | **U** | *suya* triângulo equilátero |  | *suyi* triângulo isósceles |  | *suyu* triângulo escaleno |
+
+**Palavras maiores:** *seyosa* quarta dimensão, *siyusa* diâmetro, *siyusu* raio do círculo, *soyosu* ponto geométrico.
 
 ## S-Z: Nível
 
@@ -219,7 +225,6 @@ Forma e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *seza* auge |  | *sezi* nível |  |  |
 
 ## Contrários com S
 

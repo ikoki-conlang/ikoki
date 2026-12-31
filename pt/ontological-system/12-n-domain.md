@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Quantidade e conhecimento.
 | **O** | *noka* milhar | *noke* centena | *noki* número | *noko* dezena | *noku* algarismo |
 | **U** |  |  |  |  | *nuku* pitada |
 
-**Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteio, *nokikeyi* matemática, *nokikopi* ficha.
+**Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteio, *nokikehu* símbolo matemático, *nokikera* fórmula, *nokikeyi* matemática, *nokikopi* ficha, *nokikuho* expressão matemática.
 
 ## N-B: Economia
 
@@ -130,7 +130,7 @@ Quantidade e vida.
 | **A** | *nara* número positivo |  | *nari* módulo, valor absoluto |  | *naru* número negativo |
 | **E** | *nera* maior que | *nere* maior ou igual a | *neri* igual a | *nero* menor ou igual a | *neru* menor que |
 | **I** | *nira* ângulo raso | *nire* ângulo obtuso | *niri* ângulo reto | *niro* ângulo agudo | *niru* ângulo nulo |
-| **O** | *nora* produto de conta | *nore* soma de conta | *nori* resultado de conta | *noro* diferença de conta | *noru* quociente |
+| **O** |  | *nore* soma de conta |  | *noro* diferença de conta |  |
 | **U** | *nura* conjunto universo | *nure* união de conjuntos | *nuri* conjunto matemático | *nuro* interseção | *nuru* conjunto vazio |
 
 ## N-S: Medida
@@ -139,13 +139,13 @@ Quantidade e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* maioria | *nasi* quantidade | *naso* parte |  |
-| **E** |  | *nese* comprimento | *nesi* tamanho | *neso* dupla, par | *nesu* peso |
+| **A** | *nasa* total | *nase* maioria | *nasi* quantidade |  | *nasu* parte |
+| **E** |  | *nese* comprimento |  | *neso* dupla, par | *nesu* peso |
 | **I** | *nisa* quilômetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
 | **O** | *nosa* tonelada | *nose* quilo |  | *noso* grama, medida de peso | *nosu* miligrama |
-| **U** | *nusa* multidão | *nuse* conjunto |  | *nuso* grupo | *nusu* indivíduo |
+| **U** | *nusa* multidão |  | *nusi* tamanho | *nuso* grupo | *nusu* indivíduo |
 
-**Palavras maiores:** *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodiso* clube, *nusogori* sinfonia, *nusohuko* polifonia, *nusokime* socialismo, *nusovoma* líder.
+**Palavras maiores:** *nasekeyi* estatística, *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodiso* clube, *nusogori* sinfonia, *nusohuko* polifonia, *nusokime* socialismo, *nusosi* conjunto, *nusovoma* líder.
 
 ## N-F: Matemática
 
@@ -153,10 +153,9 @@ Quantidade e comparação.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nafa* análise matemática | *nafe* álgebra | *nafi* área da matemática | *nafo* geometria | *nafu* aritmética |
-| **E** | *nefa* fórmula | *nefe* equação | *nefi* expressão matemática | *nefo* termo de expressão | *nefu* símbolo matemático |
+| **A** | *nafa* análise matemática |  | *nafi* área da matemática |  | *nafu* aritmética |
+| **E** |  | *nefe* equação |  | *nefo* termo de expressão |  |
 | **I** | *nifa* número complexo | *nife* número real | *nifi* conjunto numérico | *nifo* número inteiro | *nifu* número natural |
-| **O** |  |  | *nofi* estatística |  |  |
 | **U** | *nufa* integral de função |  | *nufi* função matemática |  | *nufu* derivada |
 
 ## N-H: Contas
@@ -166,11 +165,10 @@ Quantidade e fala.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naha* potência matemática |  | *nahi* operação matemática |  | *nahu* raiz quadrada |
-| **E** | *neha* número par |  |  |  | *nehu* número ímpar |
 | **I** | *niha* múltiplo |  | *nihi* porcentagem |  | *nihu* fração |
 | **U** | *nuha* vírgula decimal |  |  |  |  |
 
-**Palavras maiores:** *nahavi* elevar à potência.
+**Palavras maiores:** *nahavi* elevar à potência, *nihasi* produto de conta, *nihusi* quociente.
 
 ## N-N: Posição no mercado
 
@@ -240,7 +238,7 @@ Quantidade e altura.
 |---|---|---|---|---|---|
 | **A** | *naza* metro cúbico |  | *nazi* litro |  | *nazu* mililitro |
 | **E** | *neza* quilômetro quadrado | *neze* hectare | *nezi* metro quadrado |  | *nezu* centímetro quadrado |
-| **I** | *niza* balança | *nize* fita métrica, trena | *nizi* régua |  | *nizu* transferidor |
+| **I** | *niza* balança |  | *nizi* régua |  | *nizu* transferidor |
 
 ## Contrários com N
 

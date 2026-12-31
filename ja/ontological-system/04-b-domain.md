@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -142,7 +142,7 @@ _バージョン0.068a_
 | **O** |  | *bore* 感染症 |  |  | *boru* 熱（病気の） |
 | **U** | *bura* 傷、けが | *bure* 薬 | *buri* 症状 |  | *buru* 手術 |
 
-**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*berikopi* 診断書、*berivimo* 医療、*birabi* 助産師、*birodumo* 集中治療、*birogemi* 誕生日、*birokeyi* 生物学、*birokopi* 出生証明書、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
+**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*berikopi* 診断書、*berivimo* 医療、*birabi* 助産師、*birodumo* 集中治療、*birogemi* 誕生日、*birokeyi* 生物学、*birokopi* 出生証明書、*birosigo* 酸素、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
 
 ## B-S：体の外側
 

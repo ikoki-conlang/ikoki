@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.069a (December 2026)
+
+Mathematics, geometry, physics, the sky and the car are in order.
+
+- **84 new compounds:** *sesadefu* pyramid, *pedivela* gravity, *vikoderu* electric current.
+- **Series you can guess:** gases end in *sigo* (*birosigo* oxygen, *puzesigo* nitrogen), and stars begin or end in *zedi* (*izuzedi* shooting star, *zedinuso* constellation).
+- **Easy to remember:** *izedure* dawn, *izodure* dusk, *dorasase* horizon, *pogikeyi* thermodynamics.
+- **Written rule:** numbers and measures keep the last vowel as a ruler, from largest to smallest.
+- **Translator:** in English, a square with sides is no longer a plaza; in Japanese, sunrise, temperature and breathing come out right.
+
 ## 0.068a (December 2026)
 
 Money, trade, the market and jobs are in order.

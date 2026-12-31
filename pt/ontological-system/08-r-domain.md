@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -67,7 +67,7 @@ Vida e conhecimento.
 | **O** |  | *proke* passado do ponto | *proki* sombra |  |  |
 | **U** | *pruka* picante | *pruke* salgado | *pruki* sabor, paladar | *pruko* azedo | *pruku* amargo |
 
-**Palavras maiores:** *prakedori* coentro, *prakepilo* perfume, *prakera* eucalipto, *prakeri* gambá, *prekuhi* rima, *prekuku* eco, *prekunuso* harmonia dos sons, *prekunusovi* harmonizar, *prekuvuso* caixa de som, *prikokuke* lápis de cor, *prikopide* vitral, *prikori* arara, *prikovi* pintar (uma superfície), colorir, *prukari* gengibre, *prukivi* provar, sentir o sabor, *prukuri* erva-mate, *prukusa* cuia, *prukusi* chimarrão, *prukusu* bomba de chimarrão.
+**Palavras maiores:** *prakedori* coentro, *prakepilo* perfume, *prakera* eucalipto, *prakeri* gambá, *prekuhi* rima, *prekuku* eco, *prekunuso* harmonia dos sons, *prekunusovi* harmonizar, *prekuvuso* caixa de som, *prekuyule* vibração, frequência, *prekuyulevi* vibrar, *prikokuke* lápis de cor, *prikopide* vitral, *prikori* arara, *prikovi* pintar (uma superfície), colorir, *prukari* gengibre, *prukivi* provar, sentir o sabor, *prukuri* erva-mate, *prukusa* cuia, *prukusi* chimarrão, *prukusu* bomba de chimarrão.
 
 ## R-B: Higiene e beleza
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.068a_
+_バージョン0.069a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -196,7 +196,7 @@ _バージョン0.068a_
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
 | **U** | *kuha* アルファベット |  |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohabi* ジャーナリスト、*kohahike* 記者会見、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahibi* 詩人、*keheri* 伝記、*kehukeyi* 代数、*kehusu* 音節、*kehuvi* つづりを言う、*kohabi* ジャーナリスト、*kohahike* 記者会見、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 

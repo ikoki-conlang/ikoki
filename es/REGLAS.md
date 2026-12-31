@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.068a. Dominio público (CC0).
+Versión 0.069a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -209,6 +209,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - Son 309 ladrillos, elegidos por dos criterios: aparecen en la vida diaria y ayudan a formar otras palabras. La lista está al final de esta parte.
 - Todo ladrillo mezcla los equipos, pero no todo lo que los mezcla es un ladrillo todavía: las otras palabras cambian tema por tema. La palabra corta que no compone usa vocales del mismo equipo: *luti* visitar.
 - La familia y las edades son la excepción: mezclan los equipos porque siguen su propia clave, en la que cada vocal ya dice quién es: *bala* abuela, *balo* abuelo, *bata* anciana, *bato* anciano.
+- Los números y las medidas son la otra excepción: en ellos la última vocal es la regla, de mayor a menor, y por eso los equipos se mezclan. *nisa* kilómetro, *nise* metro, *niso* centímetro, *nisu* milímetro; *nera* mayor que, *neri* igual a, *neru* menor que. Lo mismo en las palabras de los ejes: *zase* lo que sube, *zaso* lo que baja.
 - SONIDOS GEMELOS. Dos palabras del mismo tema no pueden diferenciarse solo por un sonido casi igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Auto es *vido*, entonces autobús no puede ser *vedo*: es *mabovido*, el auto del pueblo. Quedan afuera los grados de la misma idea, la clave de la familia y las edades, los números, las notas y los tiempos de la música y las palabras de gramática de dos y tres letras. La regla vale para toda palabra nueva; las antiguas cambian tema por tema.
 - EL ORDEN. El final dice qué es la cosa, el comienzo dice cuál: *direvavo*, árbol + herramienta, es el hacha; *pasovido*, metal + auto, es el tren. Cambiar el orden cambia la cosa.
 - ELIGE EL RASGO QUE LA SEPARA. De todo lo que describe la cosa, queda lo que mejor la separa de las parecidas. El hacha y el cuchillo cortan; el árbol es solo del hacha.
@@ -244,7 +245,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - Cada dirección empieza con la consonante de su eje, seguida de S, la forma. Z altura: *zasi* vertical. X lado: *xasi* horizontal. Y profundidad: *yasi* en profundidad.
 - E y O dan la dirección, como en las partículas: *zase* ascendente, *zaso* descendente, como *ze* y *zo*; *xase* hacia la derecha, *xaso* hacia la izquierda, como *xe* y *xo*; *yase* hacia adelante, *yaso* hacia atrás, como *ye* y *yo*.
 - Eje + P es la relación entre dos cosas: *zapi* perpendicular, una apoyada en la otra; *xapi* paralelo, una al lado de la otra; *yapi* alineado, una detrás de la otra.
-- Eje + N es la medida: *zani* altura, *xani* anchura, *yani* profundidad. El largo, *nese*, y el tamaño, *nesi*, quedan en N-S, porque no dependen de un eje.
+- Eje + N es la medida: *zani* altura, *xani* anchura, *yani* profundidad. El largo, *nese*, y el tamaño, *nusi*, quedan en N-S, porque no dependen de un eje.
 - La prueba del tema: si se habla de dirección, la palabra empieza con el eje: *zasi*, *zani*. Si se habla de un lugar, empieza con D: *dala* cima, *dali* medio, *dalo* base, *dola* frente, *dela* lado, *dolu* reverso. Si se habla de movimiento, el eje va en el medio, entre las vocales: *ize* subir, *izo* bajar, *ixe* ir a la derecha, *iye* ir hacia adelante, seguir adelante.
 - Lo que mezcla dos ejes lleva las dos consonantes: *xazi* inclinado, lado y altura; *xeye* diagonal, lado y profundidad. La rampa es *xazidi*.
 - EL SISTEMA AXIAL. X, Y y Z entre vocales, antes de ellas o después de ellas son solo espacio. Ninguna otra palabra ocupa esos lugares.
@@ -440,9 +441,9 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
   jugar y tocar: *ohi* divertirse, *gimevi* un juego, *gorivi* tocar (un instrumento), *ebru* sonar. Tocar con la mano es *ufri*. Golpear: *govavi*, y *badevi* latir.
   durar: *iti* durar. Dejar e irse: *isa* salir, *irfu* soltar, *odia* abandonar. Permitir es *imo*, y parar es *iga*.
   cuenta y nota: *nome* cuenta (lo que se paga), *kopiname* el billete. Cuenta: *nuya* en el banco. Nota: *kudi* en la escuela, *gihi* en la música. Carta y letra: *kiso* en el correo, *kehu* en el alfabeto. Carta: *gimosi* para jugar.
-  vela: *zuro* vela, *nili* en el gráfico de precios. Corriente: *yele* en el río, *sute* eléctrica. Red: *kena* la de computadoras. Banco: *duha* banco (de dinero); el de sentarse es *dasu*. Luz y liviano: *zare* la luz, *uzisa* que no pesa, *abisu* que no es oscuro.
+  vela: *zuro* vela, *nili* en el gráfico de precios. Corriente: *yele* en el río, *vikoderu* eléctrica. Red: *kena* la de computadoras. Banco: *duha* banco (de dinero); el de sentarse es *dasu*. Luz y liviano: *zare* la luz, *uzisa* que no pesa, *abisu* que no es oscuro.
 - Vivir es *birovi*, la acción de la vida. Residir es *afli*, y *ere* es solo seguir igual.
-- Tener sentido es *kre kamu*. Formar parte es *gi naso pa*. Agradar es *ilo gle*, hacer que a alguien le guste.
+- Tener sentido es *kre kamu*. Formar parte es *gi nasu pa*. Agradar es *ilo gle*, hacer que a alguien le guste.
 - Los contratos y los plazos no se le "vencen" a nadie, terminan: *ita*. Aprobar un examen es ganarlo: *ifu ikehi*.
 - Seguro, la cualidad, es *ativu*. El seguro que se paga es *eflihe*, el papel que protege.
 - Listo es *odino*; *eti* es ya. Llamar por teléfono es *kalovi*; encender la luz es *ukli*.
@@ -608,7 +609,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **V-R**, labranza, lucha y peligro, hacer + vida. A: *vara* arado, *vari* lucha, *varu* regadera (de jardín). E: *vere* lanza, *vero* espada. I: *vira* arquero, *viri* guerrero, *viru* ninja. O: *vore* ataque, *voro* repliegue. U: *vura* destrucción, *vuri* riesgo, *vuru* alarma.
 - **V-R**, la lucha. E es el arma, I es quien la usa, de la que llega más lejos a la más cercana: *xevavela* arco y *vira* arquero, *vere* lanza y *verebi* lancero, *vupevago* arma de combate y *viri* guerrero, *vero* espada y *verobi* samurái, *verosu* daga y *viru* ninja.
 - **V-S**, utensilios, hacer + forma. A: *vasa* baúl, *vasi* taza, *vaso* cuchillo, *vasu* lata. E: *vesa* vaso, *vese* sartén, *veso* pava. I: *visa* caldero, *vise* olla, *visi* objeto, *visu* platillo (de taza). O: *vosi* plato, *voso* palillos (para comer), *vosu* máquina. U: *vusa* balde, *vuso* caja, *vusu* palillo de dientes.
-- **V-T**, partes del auto, hacer + tiempo. A: *vata* capó, *vate* parabrisas, *vati* carrocería, *vatu* maletero. E: *veta* faro, *vete* luz direccional, *veti* tablero del auto, *veto* volante, *vetu* bocina. I: *vita* acelerador, *vite* marcha del auto, *viti* caja de cambios, *vito* embrague, *vitu* freno. O: *vota* motor, *vote* biela, *voto* cilindro, *votu* cigüeñal. U: *vuta* escape (del auto), *vuti* refrigeración del motor, *vutu* radiador.
+- **V-T**, partes del auto, hacer + tiempo. A: *vata* capó, *vati* carrocería, *vatu* maletero. E: *vete* luz direccional, *veto* volante. I: *vita* acelerador, *viti* caja de cambios, *vitu* freno. O: *vota* motor, *vote* biela, *voto* cilindro. U: *vuta* escape (del auto), *vuti* refrigeración del motor, *vutu* radiador.
 - **V-V**, herramientas, hacer + hacer. A: *vava* excavadora, *vavi* espátula, *vavo* herramienta, *vavu* destornillador. E: *veve* azada, *vevo* llana. I: *viva* grúa, *vive* clavo (metal), *vivi* máquina de obra, *vivu* taladro. O: *vova* martillo, *vove* tornillo, *vovo* tuerca. U: *vuva* plomada, *vuvi* escuadra, *vuvu* nivel de burbuja.
 - **V-X**, trajes y tejido, hacer + lado. A: *vaxa* uniforme, *vaxi* traje, *vaxu* trapo. E: *vexe* anteojos, *vexo* corbata. I: *vixa* tendedero, *vixi* filo, *vixu* percha. U: *vuxa* telar, *vuxi* tejeduría.
 - **V-Y**, equipo de salud, hacer + profundidad. A: *vaya* bisturí, *vaye* jeringa, *vayi* instrumento médico, *vayo* sonda, *vayu* termómetro. E: *veya* camilla, *veye* silla de ruedas, *veyo* muleta, *veyu* llave. I: *viya* telescopio, *viyi* microscopio, *viyu* lente. O: *voya* secador de cabello, *voye* rasuradora. U: *vuyu* bastón.
@@ -638,23 +639,23 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 ### S, la forma
 
 - S es la forma: la materia medida, la imagen y la figura.
-- **S-B**, física, forma + persona. A: *saba* cosmología, *sabe* relatividad, *sabi* teoría física, *sabo* termodinámica, *sabu* mecánica cuántica. E: *seba* superposición cuántica, *sebe* entrelazamiento, *sebi* estado cuántico, *sebu* colapso de la función de onda. I: *siba* reflexión de la luz, *sibe* refracción, *sibi* óptica, *sibo* difracción, *sibu* absorción de la luz. U: *sube* reborde.
-- **S-D**, estructura, forma + lugar. A: *sade* capa, *sadi* eje, *sado* lateral, *sadu* cimiento. E: *seda* muralla, *sede* represa, *sedi* barrera, *sedo* cerca. I: *sida* grava, *sidi* asfalto, *sidu* cal. O: *sodi* punta.
+- **S-B**, física, forma + persona. A: *saba* cosmología, *sabi* teoría física, *sabu* mecánica cuántica. E: *sebe* entrelazamiento. I: *siba* reflexión de la luz, *sibi* óptica, *sibu* absorción de la luz. U: *sube* reborde.
+- **S-D**, estructura, forma + lugar. A: *sade* capa, *sadi* eje, *sado* lateral, *sadu* cimiento. E: *seda* muralla, *sede* represa, *sedi* barrera, *sedo* cerca. I: *sida* grava, *sidi* asfalto, *sidu* cal. O: *sodi* punta. U: *suda* nivel.
 - **S-F**, colores, forma + comparación. De claro a oscuro: A los cálidos, E los verdes, I los neutros, O los azules, U los morados. A: *safa* amarillo, *safe* anaranjado (el color), *safi* rojo, *safu* marrón. E: *sefa* verde limón, *sefe* verde claro, *sefi* verde, *sefu* verde oscuro. I: *sifa* blanco, *sife* crema (el color), *sifi* gris, *sifu* negro. O: *sofa* celeste, *sofe* turquesa, *sofi* azul, *sofo* añil, *sofu* azul oscuro. U: *sufa* rosado, *sufe* lila, *sufi* morado, *sufo* magenta, *sufu* vino (el color).
-- **S-G**, materia y energía, forma + ritmo. A: *saga* sólido, *sage* pastoso, *sagi* estado de la materia, *sago* líquido. E: *sega* ebullición, *sege* derretimiento, *segi* temperatura, *sego* enfriamiento, *segu* congelamiento. I: *siga* potencia (en física), *sige* radiación, *sigi* energía, *sigo* gas, *sigu* inercia. U: *suga* molécula, *suge* átomo, *sugi* partícula.
+- **S-G**, materia y energía, forma + ritmo. A: *saga* sólido, *sagi* estado de la materia, *sagu* líquido. E: *sege* derretimiento, *sego* enfriamiento. I: *siga* potencia (en física), *sigi* energía, *sigo* gas, *sigu* inercia. O: *soge* temperatura. U: *suga* molécula, *sugi* partícula.
 - **S-H**, signos, forma + habla. A de lo real a lo vacío, E lo que va más allá de lo real, I la seducción. A: *saha* reflejo fiel, *sahe* representación, *sahi* signo, *saho* simulación, *sahu* simulacro. E: *seha* hiperrealidad. I: *siha* fascinación, *sihi* seducción, *sihu* desencanto.
 - **S-K**, imagen, forma + conocimiento. A: *saka* serie, *sake* cine, *saki* video, *sako* filmar, *saku* actor. E: *seki* dibujo, *seko* fotografiar. I: *sike* foto, *siki* imagen, *siko* tallar, *siku* tallador. O: *soka* espejo, *soke* dibujante, *soko* dibujar, *soku* película. U: *suko* pantalla, *suku* fotógrafo.
 - **S-L**, composición, forma + vínculo. A: *sala* composición, *sali* elemento. I: *sila* volumen, *sili* contenido, *silu* mezcla. O: *sole* compuesto químico, *solo* ion.
 - **S-M**, orden, forma + voluntad. A de la armonía al caos, E la simetría, I el patrón. A: *sama* armonía, *same* orden de las cosas, *sami* arreglo, *samo* desorden (falta de orden), *samu* caos. E: *sema* simetría, *semu* asimetría. I: *simi* patrón.
 - **S-N**, centenas, forma + cantidad. A 600, E 700, I 800, O 500 y 900, U de 400 a 100. A: *sanu* seiscientos. E: *senu* setecientos. I: *sinu* ochocientos. O: *sono* quinientos, *sonu* novecientos. U: *suna* cuatrocientos, *sune* trescientos, *suni* doscientos, *suno* cien.
-- **S-P**, sustancias, forma + materia. A: *sapa* hidrógeno, *sape* oxígeno, *sapi* elemento químico, *sapo* carbón, *sapu* carbono. E: *sepa* veneno, *sepe* proteína, *sepi* sustancia, *sepo* ácido. I: *sipa* vitamina, *sipe* círculo, *sipi* combustible. O: *sopa* fusión nuclear, *sope* fisión nuclear, *sopi* reacción química, *sopo* oxidación, *sopu* corrosión. U: *supa* alcalino, *supi* pH.
-- **S-S**, geometría, forma + forma. A: *sasa* esfera, *sase* línea, *sasi* figura geométrica, *saso* pirámide, *sasu* cono. E: *sesa* triángulo, *sese* rombo, *sesi* polígono, *seso* rectángulo, *sesu* cuadrado. I: *sisa* recta, *siso* curva, *sisu* óvalo. O: *sose* cubo, *sosi* ángulo. U: *susa* hipotenusa, *susi* lado de una figura, *suso* cateto, *susu* vértice.
-- **S-T**, fuerzas y ondas, forma + tiempo. A la fuerza, E las fuerzas del universo, I las ondas, O las partículas, U el circuito. A: *sata* aceleración, *sate* impulso físico, *sati* fuerza física, *sato* fricción. E: *seta* gravedad, *sete* electromagnetismo, *seti* fuerza fundamental, *seto* fuerza nuclear fuerte, *setu* fuerza nuclear débil. I: *sita* rayo gamma, *site* ultravioleta, *siti* onda física, *sito* infrarrojo, *situ* onda de radio. O: *sota* neutrón, *sote* protón, *soti* partícula subatómica, *soto* electrón, *sotu* fotón. U: *suta* tensión eléctrica, *sute* corriente eléctrica, *suti* circuito eléctrico, *suto* resistencia eléctrica, *sutu* aislante.
+- **S-P**, sustancias, forma + materia. A: *sapa* hidrógeno, *sapi* elemento químico, *sapo* carbón, *sapu* carbono. E: *sepa* veneno, *sepe* proteína, *sepo* ácido. I: *sipa* vitamina, *sipe* círculo, *sipi* combustible. O: *sope* fisión nuclear, *sopo* oxidación. U: *supa* alcalino, *supi* pH.
+- **S-S**, geometría, forma + forma. A: *sasa* esfera, *sase* línea, *sasi* figura geométrica, *sasu* cono. E: *sesa* triángulo, *sese* rombo, *seso* rectángulo. I: *sisa* recta, *sisi* polígono, *sisu* óvalo. O: *sose* cubo, *soso* cuadrado. U: *susa* hipotenusa, *susi* lado de una figura, *susu* vértice.
+- **S-T**, fuerzas y ondas, forma + tiempo. A: *sata* aceleración, *sati* fuerza física. E: *sete* electromagnetismo, *seto* fuerza nuclear fuerte. I: *sita* rayo gamma, *siti* onda física, *situ* onda de radio. O: *sote* protón, *soto* electrón. U: *suta* tensión eléctrica, *suti* circuito eléctrico, *sutu* aislante.
 - **S-V**, artes visuales, forma + hacer. A: *sava* escultura, *savi* arte visual, *savu* collage. E: *seve* dibujos animados, *sevo* manga, *sevu* pintura (la obra). I: *siva* cosplay, *sivi* creación de fan, *sivu* meme. O: *sove* pintar (un cuadro), *sovo* grabar (en madera o metal). U: *suvu* tira cómica.
 - **S-V**, artes visuales, también tiene las historias dibujadas y lo que crean los fans. E, de lo que más se mueve a lo que menos: *sekisoku* anime, *seve* dibujos animados, *sekikezi* historieta, *sevo* manga, *suvu* tira cómica. I, del cuerpo entero a la imagen más pequeña: *siva* cosplay, *komuseki* fanart, *sivi* creación de fan, *komukezi* fanfic, *sivu* meme.
-- **S-X**, gases y metales livianos, forma + lado. A los gases, E los metales. A: *saxa* helio, *saxe* nitrógeno, *saxi* gas del aire, *saxo* dióxido de carbono, *saxu* cloro. E: *sexa* aluminio, *sexe* titanio, *sexu* uranio.
-- **S-Y**, círculo y dimensiones, forma + profundidad. A: *saya* seno, *sayi* trigonometría, *sayu* coseno. E: *seyi* tangente. I: *siya* circunferencia, *siye* diámetro, *siyi* arco de círculo, *siyo* radio del círculo, *siyu* centro del círculo. O: *soya* cuarta dimensión, *soye* espacio tridimensional, *soyi* dimensión, *soyo* plano geométrico, *soyu* punto geométrico. U: *suya* triángulo equilátero, *suyi* triángulo isósceles, *suyu* triángulo escaleno.
-- **S-Z**, nivel, forma + altura. E baja desde la cima. E: *seza* auge, *sezi* nivel.
+- **S-X**, gases y metales livianos, forma + lado. A: *saxa* helio, *saxi* gas del aire, *saxu* cloro. E: *sexe* titanio.
+- **S-Y**, círculo y dimensiones, forma + profundidad. A: *saya* seno, *sayi* trigonometría, *sayu* coseno. E: *seyo* dimensión. I: *siya* circunferencia, *siyi* arco de círculo, *siyu* centro del círculo. O: *soye* espacio tridimensional, *soyo* plano geométrico. U: *suya* triángulo equilátero, *suyi* triángulo isósceles, *suyu* triángulo escaleno.
+- **S-Z**, nivel, forma + altura. 
 
 ### F, la comparación
 
@@ -688,21 +689,21 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - N es la cantidad: número, medida y dinero.
 - **N-B**, economía, cantidad + persona. A: *naba* inversor, *nabi* consumidor, *nabu* acreedor. I: *niba* exportación, *nibi* distribución, *nibu* importación. O: *nobe* interés (financiero).
 - **N-D**, mercado financiero, cantidad + lugar. A: *nada* banco central, *nadi* institución financiera, *nadu* casa de cambio. E: *nede* contrato de futuros. I: *nida* criptomoneda, *nidi* activo financiero, *nidu* cuenta de ahorros. O: *nodo* desaceleración económica. U: *nuda* PIB, *nudi* indicador económico.
-- **N-F**, matemática, cantidad + comparación. A las áreas, E la fórmula, I los números, O la estadística, U la función. A: *nafa* análisis matemático, *nafe* álgebra, *nafi* área de la matemática, *nafo* geometría, *nafu* aritmética. E: *nefa* fórmula, *nefe* ecuación, *nefi* expresión matemática, *nefo* término de una expresión, *nefu* símbolo matemático. I: *nifa* número complejo, *nife* número real, *nifi* conjunto numérico, *nifo* número entero, *nifu* número natural. O: *nofi* estadística. U: *nufa* integral de una función, *nufi* función matemática, *nufu* derivada.
+- **N-F**, matemática, cantidad + comparación. A: *nafa* análisis matemático, *nafi* área de la matemática, *nafu* aritmética. E: *nefe* ecuación, *nefo* término de una expresión. I: *nifa* número complejo, *nife* número real, *nifi* conjunto numérico, *nifo* número entero, *nifu* número natural. U: *nufa* integral de una función, *nufi* función matemática, *nufu* derivada.
 - **N-G**, señal y red, cantidad + ritmo. A la velocidad, E el aparato. A: *naga* banda ancha, *nagi* flujo de datos, *nagu* conexión lenta. E: *nega* torre de celular, *negi* router, *negu* bluetooth. I: *nigi* balance de cuentas.
-- **N-H**, cuentas, cantidad + habla. A: *naha* potencia matemática, *nahi* operación matemática, *nahu* raíz cuadrada. E: *neha* número par, *nehu* número impar. I: *niha* múltiplo, *nihi* porcentaje, *nihu* fracción. U: *nuha* coma decimal.
+- **N-H**, cuentas, cantidad + habla. A: *naha* potencia matemática, *nahi* operación matemática, *nahu* raíz cuadrada. I: *niha* múltiplo, *nihi* porcentaje, *nihu* fracción. U: *nuha* coma decimal.
 - **N-K**, números, cantidad + conocimiento. A: *naka* crecimiento, *nake* aumento, *naki* variación, *nako* reducción, *naku* caída de valor. E: *neka* máximo, *neki* promedio, *neku* mínimo. I: *niki* cálculo. O: *noka* millar, *noke* centena, *noki* número, *noko* decena, *noku* cifra. U: *nuku* pizca.
 - **N-L**, el precio en movimiento, cantidad + vínculo. A: *nala* tendencia alcista, *nali* lateralización, *nalu* tendencia bajista. I: *nila* máximo de la vela, *nili* vela (de gráfico), *nilu* mínimo de la vela. U: *nula* euforia del mercado, *nuli* sentimiento del mercado, *nulu* capitulación.
 - **N-M**, comercio, cantidad + voluntad. A: *nama* salario, *name* dinero, *nami* ingreso, *namu* propina. E: *nema* precio. I: *nima* economía, *nimi* comercio, *nimo* producto, *nimu* comerciante. O: *nome* cuenta (lo que se paga), *nomi* moneda, *nomo* compra. U: *numi* deuda, *numu* deudor.
 - **N-N**, posición en el mercado, cantidad + cantidad. A: *nana* apalancamiento, *nani* tamaño de la posición, *nanu* posición cerrada. E: *nene* minilote, *neno* punto de precio. I: *nina* pico de capital, *nini* curva de capital, *ninu* drawdown. U: *nuna* liquidez, *nuni* volumen negociado, *nunu* spread.
 - **N-P**, pago, cantidad + materia. A: *napa* presupuesto, *napi* pago, *napu* vuelto. O: *nope* pensión, *nopo* beca.
-- **N-R**, relaciones entre números, cantidad + vida. A el signo, E la comparación, I el ángulo, O el resultado, U el conjunto. A: *nara* número positivo, *nari* módulo, *naru* número negativo. E: *nera* mayor que, *nere* mayor o igual que, *neri* igual a, *nero* menor o igual que, *neru* menor que. I: *nira* ángulo llano, *nire* ángulo obtuso, *niri* ángulo recto, *niro* ángulo agudo, *niru* ángulo nulo. O: *nora* producto (en matemática), *nore* suma, *nori* resultado de una cuenta, *noro* diferencia (en matemática), *noru* cociente. U: *nura* conjunto universal, *nure* unión de conjuntos, *nuri* conjunto matemático, *nuro* intersección, *nuru* conjunto vacío.
-- **N-S**, medida, cantidad + forma. A: *nasa* total, *nase* mayoría, *nasi* cantidad, *naso* parte. E: *nese* longitud, *nesi* tamaño, *neso* pareja, *nesu* peso. I: *nisa* kilómetro, *nise* metro, *nisi* medida, *niso* centímetro, *nisu* milímetro. O: *nosa* tonelada, *nose* kilo, *noso* gramo, *nosu* miligramo. U: *nusa* multitud, *nuse* conjunto, *nuso* grupo, *nusu* individuo.
+- **N-R**, relaciones entre números, cantidad + vida. A: *nara* número positivo, *nari* módulo, *naru* número negativo. E: *nera* mayor que, *nere* mayor o igual que, *neri* igual a (en matemática), *nero* menor o igual que, *neru* menor que. I: *nira* ángulo llano, *nire* ángulo obtuso, *niri* ángulo recto, *niro* ángulo agudo, *niru* ángulo nulo. O: *nore* suma, *noro* diferencia (en matemática). U: *nura* conjunto universal, *nure* unión de conjuntos, *nuri* conjunto matemático, *nuro* intersección (en matemáticas), *nuru* conjunto vacío.
+- **N-S**, medida, cantidad + forma. A: *nasa* total, *nase* mayoría, *nasi* cantidad, *nasu* parte. E: *nese* longitud, *neso* pareja, *nesu* peso. I: *nisa* kilómetro, *nise* metro, *nisi* medida, *niso* centímetro, *nisu* milímetro. O: *nosa* tonelada, *nose* kilo, *noso* gramo, *nosu* miligramo. U: *nusa* multitud, *nusi* tamaño, *nuso* grupo, *nusu* individuo.
 - **N-T**, órdenes, cantidad + tiempo. A: *nata* operación de largo plazo, *nati* operación de mercado, *natu* scalping. I: *nita* take profit, *niti* punto de equilibrio, *nitu* stop loss. O: *note* orden stop. U: *nuti* temporalidad (de gráfico).
 - **N-V**, activos, cantidad + hacer. A: *nava* patrimonio, *navi* recurso. E: *neve* tasa, *nevo* descuento. I: *niva* herencia, *nivi* existencias, *nivu* nulo. O: *nova* impuesto, *nove* donación, *novo* préstamo.
 - **N-X**, análisis, cantidad + lado. A: *naxa* análisis fundamental, *naxi* análisis de mercado, *naxu* análisis técnico. I: *nixa* techo del canal, *nixi* canal de precio, *nixu* piso del canal. U: *nuxa* mercado agitado, *nuxi* volatilidad, *nuxu* mercado quieto.
 - **N-Y**, prueba y cuenta, cantidad + profundidad. A: *naya* cuenta real, *nayi* cuenta de negociación, *nayu* cuenta demo. I: *niya* setup, *niyi* señal de entrada. U: *nuya* cuenta de banco.
-- **N-Z**, volumen y área, cantidad + altura. A: *naza* metro cúbico, *nazi* litro, *nazu* mililitro. E: *neza* kilómetro cuadrado, *neze* hectárea, *nezi* metro cuadrado, *nezu* centímetro cuadrado. I: *niza* balanza, *nize* cinta métrica, *nizi* regla (para medir), *nizu* transportador (de ángulos).
+- **N-Z**, volumen y área, cantidad + altura. A: *naza* metro cúbico, *nazi* litro, *nazu* mililitro. E: *neza* kilómetro cuadrado, *neze* hectárea, *nezi* metro cuadrado, *nezu* centímetro cuadrado. I: *niza* balanza, *nizi* regla (para medir), *nizu* transportador (de ángulos).
 
 ### D, el lugar
 
@@ -765,10 +766,10 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 ### Z, la altura
 
 - Z es la altura: el cielo y el cosmos.
-- **Z-D**, cielo, altura + lugar. A: *zada* galaxia, *zade* constelación, *zadi* espacio, *zado* nebulosa. E: *zeda* supernova, *zedi* estrella, *zedo* cometa (del cielo), *zedu* estrella fugaz. I: *zida* sistema solar, *zido* planeta, *zidu* asteroide. O: *zoda* amanecer, *zode* arcoíris, *zodi* horizonte, *zodo* satélite, *zodu* atardecer. U: *zuda* eclipse, *zudu* agujero negro.
-- **Z-G**, cosmos, altura + ritmo. A: *zaga* logos, *zage* providencia, *zagi* cosmos, *zagu* caos primordial. E: *zega* resonancia, *zegi* vibración, *zegu* inmovilidad. I: *ziga* polo positivo, *zigi* polaridad, *zigu* polo negativo. U: *zuga* macrocosmos, *zugi* correspondencia, *zugu* microcosmos.
-- **Z-R**, luz, altura + vida. A: *zare* luz. E: *zere* antorcha, *zeru* fósforo. I: *ziri* aparente, *ziro* oculto. U: *zuro* vela.
-- **Z-T**, órbita, altura + tiempo. A las vueltas, E la distancia. A: *zata* traslación, *zati* órbita, *zatu* rotación. E: *zeta* año luz.
+- **Z-D**, cielo, altura + lugar. A: *zada* galaxia, *zadi* espacio. E: *zedi* estrella, *zedo* cometa (del cielo). I: *zida* sistema solar, *zido* planeta, *zidu* asteroide. O: *zode* arcoíris, *zodo* satélite. U: *zuda* eclipse, *zudu* agujero negro.
+- **Z-G**, cosmos, altura + ritmo. A: *zaga* logos, *zagi* cosmos, *zagu* caos primordial. I: *ziga* polo positivo, *zigi* polaridad, *zigu* polo negativo. U: *zuga* macrocosmos, *zugi* correspondencia, *zugu* microcosmos.
+- **Z-R**, luz, altura + vida. A: *zare* luz. E: *zere* antorcha, *zeru* fósforo. I: *ziri* aparente. U: *zuro* vela.
+- **Z-T**, órbita, altura + tiempo. A: *zata* traslación, *zati* órbita, *zatu* rotación.
 
 ## Parte 4: notas por tema
 
@@ -783,6 +784,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - La música también va en series. Música, *gori*: *nusogori* sinfonía, *etogori* jazz, *lazegori* órgano de tubos. Sonido, *preku*: *osupreku* consonancia, *usopreku* disonancia, *vovapreku* acento musical. Voz, *huko*: *botihuko* contralto, *butehuko* tenor. Lo que sube lleva *ize* y lo que baja lleva *izo*: *izepreku* sostenido, *izopreku* bemol, *izehuko* crescendo, *izohuko* decrescendo. El instrumento más grande lleva *-sa* y el más pequeño *-su*: *gugasa* viola, *gugasu* mandolina, *gonosu* cavaquinho.
 - El deporte y el juego también van en series. Deporte, *gube*: *vodugube* ciclismo, *bovagube* atletismo, *tudogube* esquí, *dosugube* jiu-jitsu. Pelota, *geba*: *bisegeba* fútbol, *bohugeba* voleibol, *doyageba* billar. Juego, *gime*: *bibegime* rompecabezas, *izigime* empate, *itagime* final del campeonato. Fiesta, *gemi*: *birogemi* cumpleaños, *devigemi* carnaval, *gomagemi* baile (fiesta).
 - El dinero y el mercado también van en series. Dinero, *name*: *ahuname* crédito, *isaname* gasto, *tinename* alquiler. Precio, *nema*: *deganema* resistencia de precio, *dosunema* soporte de precio, *uvinema* ruptura de precio, *izenema* inflación. Papel, *kopi*: *vemikopi* acción de la bolsa, *tunekopi* factura. Contrato, *kuse*: *ikrikuse* opción de compra, *irkikuse* opción de venta. Jefe, *voma*: *vimovoma* gerente, *vemivoma* empresario.
+- La ciencia también va en series. Número, *noki*: *uninoki* número par, *unonoki* número impar, *itanoki* resultado de una cuenta. Luz, *zare*: *izezare* ultravioleta, *izozare* infrarrojo, *pilozare* refracción. Gas, *sigo*: *birosigo* oxígeno, *puzesigo* nitrógeno, *pozasigo* dióxido de carbono. Estrella, *zedi*: *izuzedi* estrella fugaz, *zeditoda* nebulosa, *zedivoga* supernova. Auto, *vido*: *vidozare* faro, *vidosuko* tablero del auto, *vidohuko* bocina.
 - El metabolismo va del exceso a la falta: *besunesura* obesidad, *prere* diabetes, *prero* desnutrición, *beyabeha* anemia.
 - *besusa* es corteza y cuero; la piel de la gente es *buye*.
 
@@ -823,7 +825,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - *xuva* resorte y *xuvu* amortiguador son contrarios: uno devuelve el golpe, el otro lo absorbe.
 - Quien lo hace: la cosa + *bi*, *vekobi* electricista, *pasopovibi* soldador. El plomero es *pilobi*, la persona del agua.
 - Girar y volverse: *ope* cuando da vueltas, *ga* cuando se convierte en otra cosa.
-- El motor es *vota*, con *vada* pistón, *vote* biela, *voto* cilindro y *votu* cigüeñal.
+- El motor es *vota*, con *vada* pistón, *vote* biela, *voto* cilindro y *votasi* cigüeñal.
 - El tornillo es *vove*, entre la soldadura y la rosca. El caño es *pilodave*, la canaleta *teludave*, el tanque de agua *dida*, el pilar *dadi*, el engranaje *xovu*.
 
 ### Escuela y deportes
@@ -870,7 +872,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - La coma decimal es *nuha*, y las cifras van una por una: *une nuha uno una*, 3,14. El por ciento es *nihi*: *duno nihi*, diez por ciento.
 - Los signos toman el lugar de *gi*: *ono nera une*, cinco es mayor que tres. Mucho mayor es *gre nera*, mucho menor es *gre neru*. Más infinito es *nara asa*, menos infinito es *naru asa*.
 - El número negativo es *naru* + número: *naru uni*, menos dos.
-- El polígono es *sesi* + el número de lados: *sesi ono* pentágono, *sesi anu* hexágono. El triángulo tiene nombre propio, *sesa*.
+- El polígono es *sisi* + el número de lados: *sisi ono* pentágono, *sisi anu* hexágono. El triángulo tiene nombre propio, *sesa*.
 - El ángulo recto, *niri*, es el centro: *nira* llano, *nire* obtuso, *niro* agudo, *niru* nulo.
 - Los conjuntos numéricos bajan de lo que contiene a lo contenido: *nifa* complejo, *nife* real, *nifo* número entero, *nifu* natural.
 - Primero los términos comunes: la fracción es siempre número + *nihu* + número, *uno nihu une* un tercio, *uno nihu una* un cuarto.
@@ -878,7 +880,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 ### Ciencia y tecnología
 
-- Las fuerzas bajan en alcance: *seta* gravedad, *sete* electromagnetismo, *seto* nuclear fuerte, *setu* nuclear débil. Las ondas bajan en energía: de *sita* rayo gamma a *situ* onda de radio. Las partículas bajan en masa: *sota* neutrón, *sote* protón, *soto* electrón, *sotu* fotón.
+- Las fuerzas bajan en alcance: *pedivela* gravedad, *sete* electromagnetismo, *seto* nuclear fuerte, *setosu* nuclear débil. Las ondas bajan en energía: de *sita* rayo gamma a *situ* onda de radio. Las partículas bajan en masa: *sotesi* neutrón, *sote* protón, *soto* electrón, *zaresu* fotón.
 - Los planetas son números, contados desde el Sol, como los días de la semana: *zido une*, la Tierra, el tercer planeta.
 - En K-K y V-K baja el tamaño: *kaka* framework, *kake* biblioteca de código, *kaki* software, *kako* función de código, *kaku* línea de código; de *kuna* placa madre a *kunu* chip.
 - La autonomía baja en K-T con U: *kuta* sistema autónomo, *kute* agente de IA, *kuti* automatización, *kuto* asistente virtual, *kutu* tarea manual.

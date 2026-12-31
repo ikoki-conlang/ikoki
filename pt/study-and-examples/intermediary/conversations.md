@@ -246,7 +246,7 @@
 
 | ikoki | Português |
 |---|---|
-| Vatesu hu gevovi. | O limpador de para-brisa não funciona. |
+| Teluvavo hu gevovi. | O limpador de para-brisa não funciona. |
 | La vidosoka gi oxido. | E o retrovisor está quebrado. |
 | Uku kre xuvo pa gimusu? | Você tem um estepe? |
 | Ha, pi vatu, po izesu. | Sim, no porta-malas, com o macaco hidráulico. |

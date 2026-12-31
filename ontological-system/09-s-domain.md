@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.068a_
+_Version 0.069a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ Form and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sapa* hydrogen | *sape* oxygen | *sapi* chemical element | *sapo* coal, charcoal | *sapu* carbon |
-| **E** | *sepa* poison | *sepe* protein | *sepi* substance | *sepo* acid |  |
+| **A** | *sapa* hydrogen |  | *sapi* chemical element | *sapo* coal, charcoal | *sapu* carbon |
+| **E** | *sepa* poison | *sepe* protein |  | *sepo* acid |  |
 | **I** | *sipa* vitamin | *sipe* circle | *sipi* fuel |  |  |
-| **O** | *sopa* nuclear fusion | *sope* nuclear fission | *sopi* chemical reaction | *sopo* oxidation | *sopu* corrosion |
+| **O** |  | *sope* nuclear fission |  | *sopo* oxidation |  |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapesi* ozone, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipevavo* drawing compass, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
+**Longer words:** *sapisa* substance, *sapiti* chemical reaction, *sapivi* to react chemically, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipesase* curve, *sipevavo* drawing compass, *sipidi* gas station, *sipidu* tank, *soposa* corrosion, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -54,13 +54,13 @@ Form and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sata* acceleration | *sate* momentum | *sati* force | *sato* friction |  |
-| **E** | *seta* gravity | *sete* electromagnetism | *seti* fundamental force | *seto* strong nuclear force | *setu* weak nuclear force |
-| **I** | *sita* gamma ray | *site* ultraviolet | *siti* wave | *sito* infrared | *situ* radio wave |
-| **O** | *sota* neutron | *sote* proton | *soti* subatomic particle | *soto* electron | *sotu* photon |
-| **U** | *suta* voltage | *sute* electric current | *suti* electric circuit | *suto* electrical resistance | *sutu* insulator |
+| **A** | *sata* acceleration |  | *sati* force (physics) |  |  |
+| **E** |  | *sete* electromagnetism |  | *seto* strong nuclear force |  |
+| **I** | *sita* gamma ray |  | *siti* wave (physics) |  | *situ* radio wave |
+| **O** |  | *sote* proton |  | *soto* electron |  |
+| **U** | *suta* voltage |  | *suti* electric circuit |  | *sutu* insulator |
 
-**Longer words:** *satavi* to accelerate a body.
+**Longer words:** *satasu* momentum, physical impulse, *satavi* to accelerate a body, *satisa* fundamental force, *setosu* weak nuclear force, *sotesi* neutron.
 
 ## S-K: Image
 
@@ -82,12 +82,12 @@ Form and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saba* cosmology | *sabe* relativity | *sabi* physical theory | *sabo* thermodynamics | *sabu* quantum mechanics |
-| **E** | *seba* quantum superposition | *sebe* entanglement | *sebi* quantum state |  | *sebu* wave function collapse |
-| **I** | *siba* reflection of light | *sibe* refraction | *sibi* optics | *sibo* diffraction | *sibu* absorption of light |
+| **A** | *saba* cosmology |  | *sabi* physical theory |  | *sabu* quantum mechanics |
+| **E** |  | *sebe* entanglement |  |  |  |
+| **I** | *siba* reflection of light |  | *sibi* optics |  | *sibu* absorption of light |
 | **U** |  | *sube* rim |  |  |  |
 
-**Longer words:** *sibavi* to reflect light, *subesase* perimeter.
+**Longer words:** *sabusi* quantum state, *sabuti* wave function collapse, *sebesa* quantum superposition, *sibavi* to reflect light, *subesase* perimeter.
 
 ## S-M: Order
 
@@ -107,10 +107,13 @@ Form and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saga* solid | *sage* paste-like | *sagi* state of matter | *sago* liquid |  |
-| **E** | *sega* boiling | *sege* melting | *segi* temperature | *sego* cooling | *segu* freezing |
-| **I** | *siga* power (physics) | *sige* radiation | *sigi* energy | *sigo* gas | *sigu* inertia |
-| **U** | *suga* molecule | *suge* atom | *sugi* particle |  |  |
+| **A** | *saga* solid |  | *sagi* state of matter |  | *sagu* liquid |
+| **E** |  | *sege* melting |  | *sego* cooling |  |
+| **I** | *siga* power (physics) |  | *sigi* energy | *sigo* gas | *sigu* inertia |
+| **O** |  | *soge* temperature |  |  |  |
+| **U** | *suga* molecule |  | *sugi* particle |  |  |
+
+**Longer words:** *sagusa* paste-like, *sigisa* radiation, *sugasu* atom, *sugisu* subatomic particle.
 
 ## S-V: Visual arts
 
@@ -133,13 +136,13 @@ Form and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sasa* sphere | *sase* line | *sasi* geometric figure | *saso* pyramid | *sasu* cone |
-| **E** | *sesa* triangle | *sese* rhombus, diamond shape | *sesi* polygon | *seso* rectangle | *sesu* square |
-| **I** | *sisa* straight line |  |  | *siso* curve | *sisu* oval |
-| **O** |  | *sose* cube | *sosi* angle |  |  |
-| **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg (of a right triangle) | *susu* vertex |
+| **A** | *sasa* sphere | *sase* line | *sasi* geometric figure |  | *sasu* cone |
+| **E** | *sesa* triangle | *sese* rhombus, diamond shape |  | *seso* rectangle |  |
+| **I** | *sisa* straight line |  | *sisi* polygon |  | *sisu* oval |
+| **O** |  | *sose* cube |  | *soso* square |  |
+| **U** | *susa* hypotenuse |  | *susi* side of a figure |  | *susu* vertex |
 
-**Longer words:** *sasekoni* barcode, *saseproda* badger, *sasepruve* zebra, *saseva* vector, *sasevi* to underline, *sasevoni* banner, stripe, *sasevuso* snare drum.
+**Longer words:** *sasekoni* barcode, *saseproda* badger, *sasepruve* zebra, *saseva* vector, *sasevi* to underline, *sasevoni* banner, stripe, *sasevuso* snare drum, *sesadefu* pyramid, *sesakeyi* geometry, *susasu* leg (of a right triangle).
 
 ## S-F: Colors
 
@@ -177,8 +180,9 @@ Form and place.
 | **E** | *seda* rampart, city wall | *sede* dam | *sedi* barrier | *sedo* fence |  |
 | **I** | *sida* gravel (crushed stone) |  | *sidi* asphalt |  | *sidu* lime (mineral) |
 | **O** |  |  | *sodi* tip, end |  |  |
+| **U** | *suda* level, degree |  |  |  |  |
 
-**Longer words:** *sodigeba* corner kick, *sodivavo* fork.
+**Longer words:** *sodigeba* corner kick, *sodisase* angle, *sodivavo* fork, *sudavi* to level up.
 
 ## S-L: Composition
 
@@ -198,8 +202,8 @@ Form and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saxa* helium | *saxe* nitrogen | *saxi* gas of the air | *saxo* carbon dioxide | *saxu* chlorine |
-| **E** | *sexa* aluminum | *sexe* titanium |  |  | *sexu* uranium |
+| **A** | *saxa* helium |  | *saxi* gas of the air |  | *saxu* chlorine |
+| **E** |  | *sexe* titanium |  |  |  |
 
 ## S-Y: Circle and dimensions
 
@@ -208,10 +212,12 @@ Form and depth.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *saya* sine |  | *sayi* trigonometry |  | *sayu* cosine |
-| **E** |  |  | *seyi* tangent |  |  |
-| **I** | *siya* circumference | *siye* diameter | *siyi* arc of a circle | *siyo* radius | *siyu* center of a circle |
-| **O** | *soya* fourth dimension | *soye* three-dimensional space | *soyi* dimension | *soyo* geometric plane | *soyu* geometric point |
+| **E** |  |  |  | *seyo* dimension |  |
+| **I** | *siya* circumference |  | *siyi* arc of a circle |  | *siyu* center of a circle |
+| **O** |  | *soye* three-dimensional space |  | *soyo* geometric plane |  |
 | **U** | *suya* equilateral triangle |  | *suyi* isosceles triangle |  | *suyu* scalene triangle |
+
+**Longer words:** *seyosa* fourth dimension, *siyusa* diameter, *siyusu* radius, *soyosu* geometric point.
 
 ## S-Z: Level
 
@@ -219,7 +225,6 @@ Form and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *seza* height |  | *sezi* level |  |  |
 
 ## Opposites with S
 

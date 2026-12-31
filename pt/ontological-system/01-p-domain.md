@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.068a_
+_Versão 0.069a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -132,7 +132,7 @@ Matéria e ritmo.
 | **O** |  |  | *pogi* fogo |  |  |
 | **U** | *puga* fogueira | *puge* chama, labareda |  | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pogidori* rúcula, *pogihi* fogos de artifício, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
+**Palavras maiores:** *pogidori* rúcula, *pogihi* fogos de artifício, *pogikeyi* termodinâmica, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -199,7 +199,7 @@ Matéria e lugar.
 | **O** |  |  |  |  | *podu* montanha |
 | **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *pedinimo* commodity, *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedivavo* pá, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudokeyi* geologia, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
+**Palavras maiores:** *pedinimo* commodity, *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedivavo* pá, *pedivela* gravidade, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudokeyi* geologia, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
 
 ## P-L: Água, óleo e gelo
 
@@ -213,7 +213,7 @@ Matéria e vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** | *pula* jato | *pule* óleo |  |  |  |
 
-**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *peligeba* granizo, *peligube* hóquei, *pelipodu* iceberg, *pilobi* encanador, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *pilopozavi* cozinhar no vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *piluvi* respingar, *polosi* funil, *pulavi* enxaguar, *puleprane* azeitona, *pulepriko* tinta a óleo.
+**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *peligeba* granizo, *peligube* hóquei, *pelipodu* iceberg, *pilobi* encanador, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *pilopozavi* cozinhar no vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *pilozare* refração, *piluvi* respingar, *polosi* funil, *pulavi* enxaguar, *puleprane* azeitona, *pulepriko* tinta a óleo.
 
 ## P-X: Posição na disputa
 
@@ -244,7 +244,7 @@ Matéria e altura.
 | **O** | *poza* fumaça |  |  |  |  |
 | **U** |  | *puze* ar |  |  | *puzu* vácuo |
 
-**Palavras maiores:** *pozadi* chaminé, *pozakopi* cigarro, *pozaprifo* bacon, *pozasi* uísque, *pozavi* fumar, *puzebeha* bronquite, *puzegeba* balão, *puzehoma* falta de ar, *puzeva* ofegar.
+**Palavras maiores:** *pozadi* chaminé, *pozakopi* cigarro, *pozaprifo* bacon, *pozasi* uísque, *pozasigo* gás carbônico, *pozavi* fumar, *puzebeha* bronquite, *puzegeba* balão, *puzehoma* falta de ar, *puzepaso* alumínio, *puzesigo* nitrogênio, *puzeva* ofegar.
 
 ## Contrários com P
 
