@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *peta* がれき |  |  |  | *petu* ごみ |
+| **E** |  |  |  |  | *petu* ごみ |
 | **I** |  |  | *piti* 交渉 |  |  |
 | **O** | *pota* 化石 | *pote* さび | *poti* 残りかす、廃棄物 | *poto* 灰 | *potu* すす |
 
@@ -73,10 +73,11 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paba* 丸太 | *pabe* 木材 |  | *pabo* 棒 | *pabu* 小枝 |
-| **E** | *peba* 羊毛、ウール | *pebe* 綿、コットン | *pebi* 繊維 |  | *pebu* 絹 |
+| **A** | *paba* 丸太 | *pabe* 木材 |  |  | *pabu* 小枝 |
+| **E** |  | *pebe* 綿、コットン |  |  |  |
+| **I** | *piba* 棒 |  |  |  |  |
 
-**もっと長い単語：** *pabebi* 大工、*paberu* 白あり、*pebudi* 繭。
+**もっと長い単語：** *pabebi* 大工、*paberu* 白あり、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
 
 ## P-M：柔らかい物質
 
@@ -85,9 +86,9 @@ _バージョン0.062a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pama* プラスチック |  |  |  |  |
-| **E** | *pema* ゴム、消しゴム |  | *pemi* 工作用粘土 | *pemo* ジェル | *pemu* 泡、フォーム |
+| **E** | *pema* ゴム、消しゴム |  |  | *pemo* ジェル |  |
 
-**もっと長い単語：** *pemabedu* 入れ歯、*pemisi* 石こう。
+**もっと長い単語：** *pemabedu* 入れ歯、*pemavulo* 輪ゴム。
 
 ## P-G：火
 
@@ -106,11 +107,12 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pava* コンクリート | *pave* れんが | *pavi* 陶磁器、セラミック | *pavo* 瓦 | *pavu* タイル |
-| **E** |  | *peve* 樹脂 | *pevi* 接着剤、のり | *pevo* 絵の具、ペンキ、インク | *pevu* ニス |
+| **A** | *pava* コンクリート |  | *pavi* 陶磁器、セラミック |  | *pavu* タイル |
+| **E** |  | *peve* 樹脂 |  | *pevo* 絵の具、ペンキ、インク |  |
+| **I** | *piva* 接着剤、のり |  |  |  |  |
 | **O** |  |  | *povi* ろう、ワックス |  |  |
 
-**もっと長い単語：** *pavisi* 磁器、*pevivi* のりで貼る、*pevori* イカ、*povikuke* クレヨン。
+**もっと長い単語：** *pavisi* 磁器、*pevori* イカ、*pivavi* のりで貼る、*povikuke* クレヨン。
 
 ## P-S：金属
 
@@ -122,7 +124,7 @@ _バージョン0.062a_
 | **E** |  |  |  | *peso* 銅 |  |
 | **O** |  |  |  |  | *posu* 金 |
 
-**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）。
+**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）。
 
 ## P-F：掃除と洗濯
 
@@ -130,12 +132,13 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pafa* 洗濯機 | *pafe* 乾燥機 | *pafi* 粉せっけん | *pafo* アイロン | *pafu* 柔軟剤 |
-| **E** | *pefa* 掃除機 | *pefe* ほうき | *pefi* 水切りワイパー | *pefo* スポンジ | *pefu* 洗剤 |
+| **A** | *pafa* 洗濯機 |  | *pafi* 粉せっけん |  | *pafu* 柔軟剤 |
+| **E** |  | *pefe* ほうき |  | *pefo* スポンジ |  |
 | **I** | *pifa* ずぶぬれにする | *pife* ぬらす | *pifi* 湿らせる | *pifo* 乾かす | *pifu* からからに乾かす |
-| **O** | *pofa* 雑巾 | *pofe* モップ | *pofi* クリーニングクロス | *pofo* ふきん | *pofu* はたき |
+| **O** |  | *pofe* モップ |  | *pofo* ふきん |  |
+| **U** |  |  | *pufi* 乾燥機 |  |  |
 
-**もっと長い単語：** *pefesi* ちりとり、*pefiki* 掃除用品。
+**もっと長い単語：** *pefesi* ちりとり。
 
 
 
@@ -149,7 +152,7 @@ _バージョン0.062a_
 | **E** |  |  |  | *peno* パンくず |  |
 | **O** | *pona* 大きな山（物の） | *pone* 山積み、盛り | *poni* 積み重ね | *pono* 小さな山（物の） | *ponu* ひとにぎり |
 
-**もっと長い単語：** *panokena* ふるい、*panokenavi* ふるいにかける、*panosi* セメント、*ponivi* 積み重ねる、*ponuvi* くしゃくしゃにする。
+**もっと長い単語：** *panokena* ふるい、*panokenavi* ふるいにかける、*panopudo* 石こう、*panosi* セメント、*panovavo* はたき、*panovosu* 掃除機、*ponivi* 積み重ねる、*ponuvi* くしゃくしゃにする。
 
 ## P-D：石と土
 
@@ -163,7 +166,7 @@ _バージョン0.062a_
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pedivi* 掘る、*pidegeba* ビー玉、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク。
+**もっと長い単語：** *pedipudo* れんが、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 
@@ -177,7 +180,7 @@ _バージョン0.062a_
 | **O** |  |  |  | *polo* しずく |  |
 | **U** |  | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*pilevi* すすぐ、*pilobi* 配管工、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*piloprado* あひる、かも、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulepriko* 油絵の具。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*pilevi* すすぐ、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*piloprado* あひる、かも、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulepriko* 油絵の具。
 
 ## P-X：勝負での位置
 
@@ -194,7 +197,7 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶、クリスタル | *payo* 象牙 | *payu* 大理石 |
+| **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶、クリスタル |  | *payu* 大理石 |
 | **U** |  |  |  | *puyo* 砂 |  |
 
 **もっと長い単語：** *payeri* 牡蠣、*payeru* ムール貝、*payiri* 琥珀、*payuda* さんご礁、*payuri* サンゴ、*puyoda* 砂丘、*puyotate* 砂時計。
@@ -208,7 +211,7 @@ _バージョン0.062a_
 | **O** | *poza* 煙 |  |  |  |  |
 | **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *pozadi* 煙突、*pozasi* ウイスキー、*puzebeha* 気管支炎、*puzehoma* 息切れ、*puzeva* 息を切らす、あえぐ。
+**もっと長い単語：** *pozadi* 煙突、*pozasi* ウイスキー、*puzebeha* 気管支炎、*puzegeba* 風船、*puzehoma* 息切れ、*puzeva* 息を切らす、あえぐ。
 
 ## Pのある反対語
 

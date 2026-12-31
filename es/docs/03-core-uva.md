@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 ## Definición
 
@@ -50,7 +50,7 @@ En las palabras de gramática de una sílaba, donde no cabe un espejo, los extre
 | cualidad con contrario | la del medio | *amaru* … *amuru* |
 | raíz y terminación | la terminación | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeño |
 
-En las palabras de dos sílabas la primera vocal también trabaja. Separa las filas de una familia, y en algunas familias es una clave. En la ropa, por ejemplo, baja por el cuerpo: *vaba* casco, *veba* bufanda, *viba* abrigo, *voba* vestido, *vuba* bota. En los 309 ladrillos las vocales no miden.
+En las palabras de dos sílabas la primera vocal también trabaja. Separa las filas de una familia, y en algunas familias es una clave. En la ropa, por ejemplo, baja por el cuerpo: *vaba* casco, *bizovoni* bufanda, *viba* abrigo, *vabi* vestido, *vuba* bota. En los 309 ladrillos las vocales no miden.
 
 ## La escala completa: dos ejemplos
 

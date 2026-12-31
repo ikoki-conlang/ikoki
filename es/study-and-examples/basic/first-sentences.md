@@ -217,7 +217,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Bi kre buba. | Ella tiene una hija. |
 | Bi gorivi goge. | Ella toca el piano. |
 | Bi evu pi diye. | Ella trabaja en el hospital. |
-| Bi to ikri safi voba. | Ella compró un vestido rojo. |
+| Bi to ikri safi vabi. | Ella compró un vestido rojo. |
 | Bi kre ugiba. | Ella está enojada. |
 | Bi kla adi ito. | Ella siempre llega temprano. |
 | Bi klu buhi priso. | Ella nunca bebe café. |
@@ -273,7 +273,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Da gi afehu. | Esto es muy importante. |
 | Da gi bam boli. | Este es mi hijo. |
 | Vofi pri ogi. | El pasajero está esperando. |
-| Vofi to ika vola. | El pasajero olvidó la maleta. |
+| Vofi to ika vadevile. | El pasajero olvidó la maleta. |
 | Vido gi pe pelu. | El auto no tiene gasolina. |
 | Sekikuho gi safi. | El semáforo está en rojo. |
 | Ope xe pi debo. | Gira a la derecha en la esquina. |
@@ -306,7 +306,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Dosu pa presidi gi usida. | El piso de la cocina está sucio. |
 | Bam dumo gi usina la usiba. | Mi cuarto es pequeño y oscuro. |
 | Vuso gi usila. | La caja está vacía. |
-| Voli gi asezu. | El saco está muy pesado. |
+| Voze gi asezu. | El saco está muy pesado. |
 | Goge gi utifa. | El piano es viejo. |
 | Ba ike afitu kihe. | Aprendo una lengua nueva. |
 | Ba iko na ote. | Escribo todos los días. |

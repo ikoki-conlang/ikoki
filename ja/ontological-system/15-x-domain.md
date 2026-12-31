@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · [Español](../../es/ontological-system/15-x-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *xake* 横断幕、帯 | *xaki* ポスター | *xako* 旗 | *xaku* シール、ステッカー |
+| **A** |  |  | *xaki* ポスター | *xako* 旗 | *xaku* シール、ステッカー |
 | **E** |  |  |  | *xeko* バッジ |  |
 | **I** |  |  | *xiki* 問題（論点） |  |  |
 
@@ -68,7 +68,7 @@ _バージョン0.062a_
 | **O** | *xova* 滑車 | *xove* 伝動ベルト | *xovi* 動力伝達装置 | *xovo* 軸受け | *xovu* 歯車 |
 | **U** | *xuva* ばね |  | *xuvi* サスペンション（車の） | *xuvo* タイヤ | *xuvu* 緩衝装置 |
 
-**もっと長い単語：** *xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xivovibe* スカート、*xuvovi* スリップする。
+**もっと長い単語：** *xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xivosase* ねじ山、*xivovibe* スカート、*xuvovi* スリップする。
 
 ## X-S：空間の軸
 

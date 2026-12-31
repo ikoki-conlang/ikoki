@@ -217,7 +217,7 @@ Cover the English column and read. Every sentence uses common words.
 | Bi kre buba. | She has a daughter. |
 | Bi gorivi goge. | She plays the piano. |
 | Bi evu pi diye. | She works at the hospital. |
-| Bi to ikri safi voba. | She bought a red dress. |
+| Bi to ikri safi vabi. | She bought a red dress. |
 | Bi kre ugiba. | She is angry. |
 | Bi kla adi ito. | She always arrives early. |
 | Bi klu buhi priso. | She never drinks coffee. |
@@ -273,7 +273,7 @@ Cover the English column and read. Every sentence uses common words.
 | Da gi afehu. | This is very important. |
 | Da gi bam boli. | This is my son. |
 | Vofi pri ogi. | The passenger is waiting. |
-| Vofi to ika vola. | The passenger forgot the suitcase. |
+| Vofi to ika vadevile. | The passenger forgot the suitcase. |
 | Vido gi pe pelu. | The car is out of gas. |
 | Sekikuho gi safi. | The traffic light is red. |
 | Ope xe pi debo. | Turn right at the corner. |
@@ -306,7 +306,7 @@ Cover the English column and read. Every sentence uses common words.
 | Dosu pa presidi gi usida. | The kitchen floor is dirty. |
 | Bam dumo gi usina la usiba. | My bedroom is small and dark. |
 | Vuso gi usila. | The box is empty. |
-| Voli gi asezu. | The bag is very heavy. |
+| Voze gi asezu. | The bag is very heavy. |
 | Goge gi utifa. | The piano is old. |
 | Ba ike afitu kihe. | I am learning a new language. |
 | Ba iko na ote. | I write every day. |

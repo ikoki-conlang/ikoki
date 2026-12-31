@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,10 +50,10 @@ Vida y tiempo.
 | **A** | *prata* libélula |  | *prati* hormiga | *prato* avispa | *pratu* mosquito |
 | **E** | *preta* abeja | *prete* escarabajo | *preti* ratón, rata | *preto* grillo | *pretu* pulga |
 | **I** | *prita* cigarra | *prite* araña | *priti* saltamontes | *prito* mosca | *pritu* piojo |
-| **O** | *prota* sapo, rana | *prote* cucaracha | *proti* caracol | *proto* lombriz | *protu* insecto |
+| **O** | *prota* sapo, rana | *prote* cucaracha |  | *proto* lombriz | *protu* insecto |
 | **U** | *pruta* castor | *prute* ardilla |  | *pruto* mariposa |  |
 
-**Palabras más largas:** *pratira* oso hormiguero, *prativi* hormiguear, *pretasi* colmena, *pretavi* zumbar, *pretiki* roedor, *pretivi* roer, *pritedi* telaraña, *priteki* arácnido, *protaki* anfibio, *protiki* molusco, *protuboru* dengue, *protusepa* insecticida, *protutu* larva, *prutori* polilla.
+**Palabras más largas:** *pratira* oso hormiguero, *prativi* hormiguear, *pretasi* colmena, *pretavi* zumbar, *pretiki* roedor, *pretivi* roer, *pritedi* telaraña, *priteki* arácnido, *protaki* anfibio, *protuboru* dengue, *protusepa* insecticida, *protutu* larva, *prutodiso* capullo (de insecto), *prutori* polilla, *prutovolu* seda.
 
 ## R-K: Los cinco sentidos
 
@@ -67,7 +67,7 @@ Vida y conocimiento.
 | **O** |  |  | *proki* sombra |  |  |
 | **U** | *pruka* picante | *pruke* salado | *pruki* sabor | *pruko* agrio | *pruku* amargo |
 
-**Palabras más largas:** *prakepilo* perfume, *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prikokuke* lápiz de color, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
+**Palabras más largas:** *prakepilo* perfume, *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prekuvuso* altavoz, parlante, *prikokuke* lápiz de color, *prikopide* vitral, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
 
 ## R-B: Higiene y belleza
 
@@ -81,7 +81,7 @@ Vida y persona.
 | **O** |  | *probe* crema para la piel, hidratante |  | *probo* lápiz labial |  |
 | **U** | *pruba* masaje |  | *prubi* tratamiento de belleza |  | *prubu* grifo, llave de agua |
 
-**Palabras más largas:** *prabubi* maquillador, *prabuvi* maquillar, *prebedu* cerda (de cepillo), *prebevi* cepillar, *prebovi* peinar, *prubavi* masajear.
+**Palabras más largas:** *prabubi* maquillador, *prabuvi* maquillar, *prebedu* cerda (de cepillo), *prebevi* cepillar, *prebipuze* espuma, *prebovi* peinar, *prubavi* masajear.
 
 ## R-M: Golosinas y vicios
 
@@ -109,7 +109,7 @@ Vida y ritmo.
 | **O** | *proga* gorila | *proge* chimpancé |  | *progo* pingüino | *progu* mono |
 | **U** | *pruga* ballena | *pruge* delfín | *prugi* foca | *prugo* león | *prugu* camarón |
 
-**Palabras más largas:** *pregeri* leopardo, *pregito* carnero, *pregitu* cordero, *pregovi* aullar, *preguru* comadreja, hurón, *prigira* alce, *prigiru* antílope, *proguki* primate, *prugaki* cetáceo, *prugira* morsa, *prugovi* rugir, *pruguki* crustáceo.
+**Palabras más largas:** *pregeri* leopardo, *pregito* carnero, *pregitu* cordero, *pregivolu* lana, *pregovi* aullar, *preguru* comadreja, hurón, *prigira* alce, *prigiru* antílope, *proguki* primate, *prugaki* cetáceo, *prugira* morsa, *prugovi* rugir, *pruguki* crustáceo.
 
 ## R-V: La propia vida
 
@@ -151,7 +151,7 @@ Vida y forma.
 | **O** | *prosa* guiso | *prose* ensalada | *prosi* vino | *proso* salsa | *prosu* caldo |
 | **U** |  | *pruse* leche | *prusi* bebida |  | *prusu* té |
 
-**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
+**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -219,7 +219,7 @@ Vida y vínculos.
 | **O** | *prola* raíz | *prole* huerta, plantación | *proli* flor | *prolo* bambú |  |
 | **U** | *prula* selva |  |  | *prulo* semilla |  |
 
-**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvi* desmalezar, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilori* espárrago, *prilovi* brotar, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
+**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prilori* espárrago, *prilovi* brotar, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
 
 ## R-X: Cuidados médicos
 
@@ -233,7 +233,7 @@ Vida y lado.
 | **O** | *proxa* sopa | *proxe* antiinflamatorio |  | *proxo* analgésico |  |
 | **U** | *pruxa* resonancia magnética |  | *pruxi* examen de imagen |  | *pruxu* ultrasonido |
 
-**Palabras más largas:** *praxavi* trasplantar, *prexevi* internar, hospitalizar, *prixavi* inyectar, *prixeki* felino, félido, *prixetu* gatito, *prixevi* maullar, *proxavesa* cucharón.
+**Palabras más largas:** *praxavi* trasplantar, *prexevi* internar, hospitalizar, *prixavi* inyectar, *prixeki* felino, félido, *prixetu* gatito, *prixevi* maullar, *proxavesa* cucharón, *proxavosi* tazón.
 
 ## R-Y: Cocina
 

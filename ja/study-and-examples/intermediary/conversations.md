@@ -30,7 +30,7 @@
 | Sa une tona. Tade to ulko dire, zes veko. | 三時間前からです。嵐で木が電線の上に倒れました。 |
 | Uku viko te eyi, tizi? | 今日、電気は戻りますか？ |
 | Hi. Hu ake uku bo eti evu. | たぶん。もう作業しているかどうかはわかりません。 |
-| Vike pa bam kalo gi oro ve usila. | 電話の電池がほとんどありません。 |
+| Vikovuso pa bam kalo gi oro ve usila. | 電話の電池がほとんどありません。 |
 | Aina di. Kre zuro. | 節約して。ろうそくがあります。 |
 | Igli. Pe viko, nim egi bri zedi. | ありがとう。電気がないと、また星が見えますね。 |
 
@@ -59,7 +59,7 @@
 | Eke gi fe aminu? | どちらが安いですか？ |
 | Mabovido. Lo veda gi fe abivu. | バスです。でも飛行機のほうが速いです。 |
 | Le, mabovido. Ba gle bosivi dave. | では、バスで。道を見るのが好きなんです。 |
-| Uku ba ma uda uni vola? | スーツケースを二つ持っていけますか？ |
+| Uku ba ma uda uni vadevile? | スーツケースを二つ持っていけますか？ |
 | Ha, li bo hu gi asizu. Afimu vade! | はい、重くなければ。よい旅を！ |
 
 ## 意見を言う
@@ -128,9 +128,9 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Pefa gi oxido. | 掃除機がこわれています。 |
+| Panovosu gi oxido. | 掃除機がこわれています。 |
 | Le kro pefe. | それなら、ほうきを使ってください。 |
-| Emu pefo la pefu. | スポンジと洗剤が必要です。 |
+| Emu pefo la vosiprebi. | スポンジと洗剤が必要です。 |
 | Bazi da pi irtadi. | これをごみ箱に捨ててください。 |
 | Te ponivi kahe. | 本を積み重ねます。 |
 | Ve ave, mu bisevi pi vuso. | 気をつけて、箱につまずかないでください。 |
@@ -142,7 +142,7 @@
 | Afimu eto. Kre atrihi. | こんばんは。予約があります。 |
 | Bem kohi gi ke? | お名前は何ですか？ |
 | Uku dumo kre kena pe volu? | 部屋に無線LANはありますか？ |
-| Ha. Kenu gi pi kepi. | はい。パスワードはカードにあります。 |
+| Ha. Kenu gi pi kopo. | はい。パスワードはカードにあります。 |
 | Mi atrivi uno fe eto. | もう一泊予約したいです。 |
 | Dimekopi to ita. | トイレットペーパーがなくなりました。 |
 
@@ -154,7 +154,7 @@
 | Dufodi gi ki? | 税関はどこですか？ |
 | Uta asidi, xo. | 受付の先、左です。 |
 | Izeti agi si tona onu. | 搭乗は九時に始まります。 |
-| To udi vikesi pa kalo. | 携帯電話の充電器をなくしました。 |
+| To udi vikovosu pa kalo. | 携帯電話の充電器をなくしました。 |
 | Iri depi ape ada. | この近くに店があります。 |
 
 ## 赤ちゃんと
@@ -194,10 +194,10 @@
 | ikoki | 日本語 |
 |---|---|
 | Ba edi teluvibe. | レインコートをさがしています。 |
-| Da gi ve vuno, la do gi sofi. | これはしま模様で、あれは青です。 |
+| Da gi ve vonisase, la do gi sofi. | これはしま模様で、あれは青です。 |
 | Uku ba ma vohevi di? | 試着してもいいですか？ |
 | Durepide gi unima. | サングラスは高いです。 |
-| Uku apli kepi pa nave? | クレジットカードは使えますか？ |
+| Uku apli kopo pa nave? | クレジットカードは使えますか？ |
 | Ha. Uku mi vi ba kopivi di? | はい。包みましょうか？ |
 
 ## オフィスで
@@ -257,10 +257,10 @@
 | ikoki | 日本語 |
 |---|---|
 | Emu vova la uvenasi. | 金づちと紙やすりが必要です。 |
-| Ve uno, vavevi afisusi. | まず、板をのこぎりで切ってください。 |
+| Ve uno, pabevasovi afisusi. | まず、板をのこぎりで切ってください。 |
 | Ve ave, dosu gi ulipa. | 気をつけて、床が滑りやすいです。 |
 | Kro pofe, emo. | モップを使ってください。 |
-| Pevi ite gi apilu. | のりがまだべたべたしています。 |
+| Piva ite gi apilu. | のりがまだべたべたしています。 |
 | Uku da seda gi apinu lu unipa? | この壁は中が詰まっていますか、空洞ですか？ |
 
 ## 結婚式で
@@ -289,7 +289,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Uku mi eda pu gudo lu gude? | すべり台とシーソー、どちらがいいですか？ |
+| Uku mi eda pu izodave lu gumopabe? | すべり台とシーソー、どちらがいいですか？ |
 | Ba mi gudi! | ブランコがいい！ |
 | Bam gudu to uvi. | ヨーヨーがこわれました。 |
 | Mu boye. Kre primo. | 泣かないで。棒つきキャンディーがありますよ。 |
@@ -310,11 +310,11 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Uku eti to volavi? | もう荷造りしましたか？ |
+| Uku eti to vadevilevi? | もう荷造りしましたか？ |
 | Oro. Ine adituvaho. | もう少しです。魔法瓶がまだです。 |
-| Ukri viye la vasosu. | 双眼鏡とポケットナイフを持って行ってください。 |
+| Ukri epabosi la vasosu. | 双眼鏡とポケットナイフを持って行ってください。 |
 | Vasosu hu ma eda pi veda. | ポケットナイフは飛行機に持ち込めません。 |
-| Le ukri ufu viye. | それなら、双眼鏡だけ持って行ってください。 |
+| Le ukri ufu epabosi. | それなら、双眼鏡だけ持って行ってください。 |
 
 ## レストランで
 
@@ -344,7 +344,7 @@
 |---|---|
 | Duhasi gi ki? | ATMはどこですか？ |
 | Epe desi. | ドアの横です。 |
-| Bam kepi pa naye hu gevovi. | デビットカードが使えません。 |
+| Bam kopo pa naye hu gevovi. | デビットカードが使えません。 |
 | Uku kre bem kohikopi? | 身分証明書はありますか？ |
 | Ha. La ba mi nayehi. | はい。取引明細書もほしいです。 |
 | Ada di gi. Kemu po uriha koha la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
@@ -432,7 +432,7 @@
 | Uku vadename gi pe name? | 送料は無料ですか？ |
 | Hu, lo nimo kre aihihi. | いいえ、でも商品には保証があります。 |
 | Uku apli tra Bitikoini? | ビットコインは使えますか？ |
-| Ufu kepi lu namekopi. | カードか払込票だけです。 |
+| Ufu kopo lu namekopi. | カードか払込票だけです。 |
 | Vali to adi tizi. | 今日、小包が届きました。 |
 | Bri sasekoni pi novakopi. | 領収証のバーコードを見てください。 |
 
@@ -454,6 +454,6 @@
 | Pefe gi ki? | ほうきはどこですか？ |
 | Yos desi, epe petu. | ドアの後ろ、ごみの横です。 |
 | Ba gi avevu. Uku ma evi? | とても忙しいです。手伝えますか？ |
-| Ha. Aisu dezi pi daza. | はい。シーツを戸棚に入れてください。 |
-| La vule? | はさみは？ |
+| Ha. Aisu dusevoni pi daza. | はい。シーツを戸棚に入れてください。 |
+| La kopivaso? | はさみは？ |
 | Pi dazu, epe kuke. | 引き出しの中、ペンの横です。 |

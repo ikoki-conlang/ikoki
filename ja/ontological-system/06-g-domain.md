@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -95,7 +95,7 @@ _バージョン0.062a_
 | **O** | *goba* ゴール（得点） | *gobe* キック | *gobi* プレー | *gobo* パス | *gobu* 鐘、ベル、呼び鈴 |
 | **U** | *guba* 競走、レース | *gube* スポーツ | *gubi* 運動 | *gubo* 散歩、歩くこと | *gubu* ストレッチ |
 
-**もっと長い単語：** *gabovi* 練習する、*gabuvi* 準備運動をする、*gebiba* 先発選手、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gobabi* 得点王、*gobadi* ゴールポスト、*gubava* マラソン、*gubedi* 更衣室、*gubivi* 運動する、*gubodi* ランニングマシン、*gubuvi* 体を伸ばす。
+**もっと長い単語：** *gabovi* 練習する、*gabuvi* 準備運動をする、*gebiba* 先発選手、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gobabi* 得点王、*gobadi* ゴールポスト、*gubava* マラソン、*gubedi* 更衣室、*gubetate* ストップウォッチ、*gubevebu* スニーカー、*gubevibe* スウェット、トレーナー、*gubivi* 運動する、*gubodi* ランニングマシン、*gubuvi* 体を伸ばす。
 
 ## G-M：パーティー・遊び・おでかけ
 
@@ -107,9 +107,9 @@ _バージョン0.062a_
 | **E** | *gema* 舞踏会 |  | *gemi* パーティー、祭り | *gemo* 踊る | *gemu* 踊り手、ダンサー |
 | **I** | *gima* 試合 | *gime* ゲーム |  | *gimo* 遊ぶ（ゲームをする） | *gimu* プレーヤー、選手 |
 | **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 | *gomi* お出かけ | *gomo* 出かける（遊びに） | *gomu* 観光客 |
-| **U** | *guma* たこ（遊び） | *gume* 風船 | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
+| **U** | *guma* たこ（遊び） |  | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
 
-**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemixivo* 観覧車、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimevoma* ゲームマスター、*gomadi* ナイトクラブ、*gumisi* 人形劇の人形、あやつり人形。
+**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gomadi* ナイトクラブ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
 
 ## G-G：楽器
 
@@ -215,7 +215,7 @@ _バージョン0.062a_
 | **E** | *geda* 空手 | *gede* カポエイラ | *gedi* 武道、格闘技 | *gedo* 柔道 | *gedu* 柔術 |
 | **I** | *gida* ヘディング | *gide* シュート、投げ | *gidi* ドリブル | *gido* フィギュア | *gidu* スライディングタックル |
 | **O** | *goda* 決勝 | *gode* 準決勝 | *godi* 回戦、ラウンド | *godo* 準々決勝 | *godu* 決勝トーナメント |
-| **U** | *guda* メリーゴーラウンド | *gude* シーソー | *gudi* ぶらんこ | *gudo* すべり台 | *gudu* ヨーヨー |
+| **U** | *guda* メリーゴーラウンド |  | *gudi* ぶらんこ |  | *gudu* ヨーヨー |
 
 **もっと長い単語：** *gadavi* 登る（よじ登る）、*gadevi* スキーをする、*gaduvi* サーフィンをする、*gidavi* ヘディングする、*gidivi* ドリブルする。
 

@@ -772,12 +772,12 @@
 |---|---|
 | vexe | glasses, eyeglasses |
 | vaxa | uniform |
-| vaxe | costume |
+| gemivibe | costume |
 | vaxi | attire |
-| vaxo | pajamas |
+| dusevibe | pajamas |
 | vaxu | rag |
-| vexa | mask |
-| vexi | accessory |
+| befivibe | mask |
+| vibeveli | accessory |
 | vexo | necktie |
 | vilasu | pendant |
 | durepide | sunglasses |
@@ -810,15 +810,15 @@
 
 | Word | English |
 |---|---|
-| vola | suitcase |
+| vadevile | suitcase |
 | vole | backpack |
 | vala | luggage |
 | vile | purse, bag |
 | vali | package, parcel |
-| valo | shopping bag |
+| dopuvile | shopping bag |
 | valu | wallet |
 | volo | case, pouch |
-| voli | sack |
+| voze | sack |
 
 ## Being
 
@@ -1040,19 +1040,19 @@
 
 | Word | English |
 |---|---|
-| pevi | glue |
+| piva | glue |
 | pava | concrete |
-| pave | brick |
-| pavo | roof tile |
+| pedipudo | brick |
+| degapudo | roof tile |
 | povi | wax |
-| pevu | varnish |
+| pabezare | varnish |
 | peve | resin |
 | pavu | tile |
 | pevo | paint, ink |
 | pavi | ceramic |
 | panosi | cement |
 | pide | glass (material) |
-| pemisi | gypsum, plaster |
+| panopudo | gypsum, plaster |
 | pavisi | porcelain |
 
 ## Calendar
@@ -1306,7 +1306,7 @@
 | bifevibe | shirt |
 | vibe | clothes, clothing |
 | vibu | vest |
-| voba | dress |
+| vabi | dress |
 | vobi | pants, trousers |
 | vuba | boot |
 | vebu | shoe |
@@ -1314,35 +1314,35 @@
 | ofrisu | bow tie |
 | voluvi | to sew |
 | xivovibe | skirt |
-| vibo | apron |
+| presivibe | apron |
 | vubi | slipper, sandal, flip-flop |
-| vube | sneaker |
-| vabe | crown |
-| vabo | cap |
-| veba | scarf |
+| gubevebu | sneaker |
+| mobavubo | crown |
+| durevubo | cap |
+| bizovoni | scarf |
 | vebo | belt |
 | vobo | shorts |
-| vobu | underwear |
+| buyevibe | underwear |
 | vebuvi | to put on (shoes) |
-| daze | wardrobe |
+| vibedumo | wardrobe |
 | vibedu | fitting room |
 | viha | poncho |
-| vihe | jacket |
+| tilovibe | jacket |
 | vihi | warm clothing, sweater |
-| viho | sweatshirt |
+| gubevibe | sweatshirt |
 | vihu | shawl |
-| veha | blouse |
+| bohuvibe | blouse |
 | vehe | T-shirt |
 | veho | tank top |
-| voha | bra |
+| bofuvibe | bra |
 | voho | men's underpants, briefs, underpants |
-| vohu | panties |
+| buyevobi | panties |
 | vuha | one-piece swimsuit |
-| vuhe | bikini |
+| yoluvibe | bikini |
 | vuhi | swimwear |
 | vuhu | swim trunks |
 | vaha | beanie, bonnet |
-| vahe | hood |
+| bosavibe | hood |
 | vahi | handkerchief, headscarf |
 | vahu | veil |
 | anixusa | bombacha, gaucho trousers |
@@ -1508,29 +1508,29 @@
 
 | Word | English |
 |---|---|
-| dido | pipe |
-| dado | pillar |
-| dide | gutter |
+| pilodave | pipe |
+| dadi | pillar |
+| teludave | gutter |
 | sidi | asphalt |
-| dade | slab |
+| pudodega | slab |
 | dadu | rebar |
-| deda | finishing work |
-| dedi | cladding |
+| duda | finishing work |
+| dihobuye | cladding |
 | dedo | plaster |
-| dedu | mortar |
+| pudopeda | mortar |
 | didi | plumbing |
 | didu | sewer |
-| doda | construction |
+| dudi | construction |
 | dode | renovation |
-| dodi | construction site |
-| dodu | demolition |
+| vovayodi | construction site |
+| dede | demolition |
 | sida | gravel (crushed stone) |
 | sidu | lime (mineral) |
 | dodevi | to renovate |
-| doduvi | to demolish |
-| dedivi | to clad |
+| dedevi | to demolish |
+| dihobuyevi | to clad |
 | dida | water tank |
-| peta | debris, rubble |
+| dipopetu | debris, rubble |
 | vikodosa | escalator |
 
 ## Construction tools
@@ -1538,24 +1538,24 @@
 | Word | English |
 |---|---|
 | vove | screw |
-| veva | pickaxe |
+| pudovavo | pickaxe |
 | veve | hoe |
-| vevi | shovel |
+| pedivavo | shovel |
 | vevo | trowel |
-| vevu | spatula |
+| vavi | spatula |
 | viva | crane |
 | vava | excavator |
 | vivi | construction machine |
-| vivo | concrete mixer |
+| pudovosu | concrete mixer |
 | vivu | drill |
 | pasopovi | weld |
-| vovi | thread (of a screw) |
-| vovu | fitting, joint |
+| xivosase | thread (of a screw) |
+| osuyudo | fitting, joint |
 | vuva | plumb line |
 | vuvi | square (tool) |
 | vuvu | spirit level |
 | pasopovivi | to weld |
-| vovuvi | to fit together |
+| osuyudovi | to fit together |
 | pasopovibi | welder |
 | vovo | nut (hardware) |
 | busovido | wheelbarrow |
@@ -1726,39 +1726,39 @@
 | Word | English |
 |---|---|
 | viko | electricity |
-| vike | battery |
+| vikovuso | battery |
 | viki | device |
 | veko | electric cable |
 | viku | power outlet, outlet |
-| voka | antenna |
+| vakesodi | antenna |
 | vake | radio |
-| voki | television |
+| vakesuko | television |
 | voko | camera |
-| voku | microphone |
+| hukovosu | microphone |
 | vaka | refrigerator |
 | veke | stove |
 | vaki | home appliance |
-| vako | microwave |
+| yulevosu | microwave |
 | vaku | blender |
-| veka | heater |
-| veki | fan |
-| veku | air conditioner |
+| eruvosu | heater |
+| tilovosu | fan |
+| urevosu | air conditioner |
 | vuka | printer |
-| vuke | monitor |
+| kanesuko | monitor |
 | vuki | peripheral |
-| vuko | speaker |
+| prekuvuso | speaker |
 | vuku | headphones |
 | vukavi | to print |
 | vekobi | electrician |
 | ilkusi | light switch, switch |
-| pefa | vacuum cleaner |
-| tato | alarm clock |
-| vikesi | charger |
+| panovosu | vacuum cleaner |
+| eritate | alarm clock |
+| vikovosu | charger |
 | bezesi | drone |
 | vikosu | fuse |
 | vosisa | dishwasher |
 | esosi | extension cord |
-| nizo | stopwatch |
+| gubetate | stopwatch |
 | vetasa | spotlight, floodlight |
 | hukosa | megaphone |
 | vukasu | ink cartridge, cartridge |
@@ -1767,10 +1767,10 @@
 | vukusu | earbuds |
 | vuka pa visi | 3D printer |
 | pafa | washing machine, washer |
-| pafe | clothes dryer, dryer |
+| pufi | clothes dryer, dryer |
 | vakuso | juicer |
 | vikusi | electrical plug |
-| vokisu | remote control |
+| epaveyu | remote control |
 | tilova | wind turbine blade |
 
 ## Digital world
@@ -2165,7 +2165,7 @@
 | pe mava | powerless, defenseless |
 | pi ahiru | actually |
 | po ahizu | certainly |
-| pudo vosa | stone sink |
+| pudo proxavosi | stone sink |
 | gi blu | to be crazy |
 | vodipabe | mast |
 | ga pilo | to melt |
@@ -2767,7 +2767,7 @@
 | irobi | healer |
 | gerubi | bard |
 | kopisa | scroll |
-| desuda | dungeon |
+| domihoma | dungeon |
 | nomisa | treasure |
 | otixosi | loot |
 | vumeda | guild |
@@ -2888,7 +2888,7 @@
 | mabohukovi | to represent |
 | atrigemivi | to elect |
 | atrikopidu | ballot box |
-| vabevi | to crown |
+| mobavubovi | to crown |
 | mata | reelection |
 | mati | term of office |
 | matu | resignation |
@@ -3109,7 +3109,7 @@
 | defu | tower |
 | dega | roof |
 | dese | attic |
-| dase | ceiling |
+| dasa | ceiling |
 | deso | mezzanine |
 | dusa | corridor, hallway |
 | dasi | floor (story of a building) |
@@ -3126,16 +3126,16 @@
 | daso | chair |
 | dasu | stool, bench |
 | dosuse | rug, carpet |
-| desu | basement |
+| dosudumo | basement |
 | dosu | floor, ground |
 | dusu | step (stair) |
-| zeri | lamp, light bulb, bulb, lantern |
-| zera | chandelier |
+| vikozare | lamp, light bulb, bulb, lantern |
+| velizare | chandelier |
 | zuro | candle |
 | iredi | dormitory, sleeping quarters |
 | degasu | eaves |
 | isisi | grille, bars, railing |
-| doga | stained glass |
+| prikopide | stained glass |
 | digi | padlock |
 | digu | latch |
 | diga | bolt |
@@ -3143,7 +3143,7 @@
 | isadi | exit |
 | desidi | porch, veranda |
 | presidi | kitchen |
-| dogi | curtain |
+| datovoni | curtain |
 | zurodi | sconce, candle holder |
 | eflisi | parapet, handrail |
 | uvedi | living room |
@@ -3158,31 +3158,29 @@
 | dezo | pillow |
 | vosudi | engine room |
 | pefe | broom |
-| pafo | clothes iron, iron (for clothes) |
+| vibepaso | clothes iron, iron (for clothes) |
 | dosuvi | to sweep |
 | duga | gate |
 | deside | doorway, threshold |
 | dosudi | flooring |
 | disosi | piece of furniture |
-| degu | hinge |
+| desipaso | hinge |
 | desidu | balcony |
 | dosasa | staircase |
-| dogu | skylight |
+| degadato | skylight |
 | dosaso | spiral staircase |
-| proti | snail |
 | dosadi | scaffold, scaffolding |
 | doyasi | napkin |
-| dezi | bed sheet |
+| dusevoni | bed sheet |
 | dasosu | saddle |
-| deza | mattress |
+| duxa | mattress |
 | dasosa | throne |
-| pragu | sparrow |
 | potosi | ashtray |
 | sikisa | picture frame, frame |
 | proyusi | toaster |
 | pelidi | freezer |
 | pefo | sponge |
-| pefu | dish soap, detergent |
+| vosiprebi | dish soap, detergent |
 | irtadi | trash can, garbage can |
 | dimesi | toilet bowl |
 | aisedi | laundry room, laundromat |
@@ -3190,19 +3188,19 @@
 | dimekopi | toilet paper |
 | ikodoya | desk |
 | pofe | mop |
-| pefi | squeegee |
+| dosupema | squeegee |
 | adisusi | disinfectant |
 | sifasi | bleach |
 | irbivasu | mousetrap |
 | vibevuso | laundry basket |
 | protusepa | insecticide |
-| pefiki | cleaning supplies |
+| aisevavo | cleaning supplies |
 | pafi | laundry detergent, washing powder |
 | pafu | fabric softener |
-| pofa | floor cloth |
-| pofi | cleaning cloth, dustcloth |
+| dosuvoni | floor cloth |
+| aisevoni | cleaning cloth, dustcloth |
 | pofo | dish towel, dishcloth |
-| pofu | feather duster, duster |
+| panovavo | feather duster, duster |
 | doyasa | tablecloth |
 | doyase | placemat |
 | dusesa | bunk bed |
@@ -3211,16 +3209,16 @@
 | dezesa | duvet, comforter |
 | dezosu | cushion |
 | dezosi | pillowcase |
-| dogise | window blind, blinds |
-| zerire | table lamp, bedside lamp |
-| zeriru | flashlight |
+| datopabe | window blind, blinds |
+| zarevubo | table lamp, bedside lamp |
+| vikozareru | flashlight |
 | pefesi | dustpan |
 | dipo | outer wall |
 | dame | lounge |
-| lafe | hook |
+| lifa | hook |
 | prolidi | gazebo |
 | vixa | clothesline |
-| vixe | coat hanger, hanger |
+| vixu | coat hanger, hanger |
 | vixavi | to hang |
 | befidi | facade |
 | betaduse | cradle, crib |
@@ -3235,14 +3233,14 @@
 | dama | palace |
 | domi | castle |
 | dami | residence |
-| damo | apartment |
+| dima | apartment |
 | damu | hut, cabin |
-| doma | hall, main room |
+| damesa | hall, main room |
 | dimi | chamber, any room (of a house) |
 | dime | bathroom |
-| damosi | condominium |
+| dimasi | condominium |
 | deme | inn |
-| demi | lodging |
+| duma | lodging |
 | demo | shelter |
 | dimu | shack |
 
@@ -3452,7 +3450,7 @@
 | prutori | moth |
 | pretasi | beehive |
 | biseprotu | centipede |
-| pebudi | cocoon |
+| prutodiso | cocoon |
 | protutu | larva |
 | safiru | ladybug |
 | zarere | firefly |
@@ -3605,7 +3603,7 @@
 | paye | pearl |
 | payi | crystal |
 | payu | marble |
-| payo | ivory |
+| bedupudo | ivory |
 | vila | necklace |
 | veli | jewel |
 | payiri | amber |
@@ -3823,7 +3821,7 @@
 | praposi | fishhook |
 | guda | carousel, merry-go-round |
 | gemixivo | Ferris wheel |
-| kepudi | ticket office, box office |
+| asikopidi | ticket office, box office |
 | bisegoma | ballet |
 | ohibi | clown |
 
@@ -3925,7 +3923,7 @@
 | proguki | primate |
 | prugaki | cetacean |
 | priteki | arachnid |
-| protiki | mollusk |
+| disoprodaki | mollusk |
 | pruguki | crustacean |
 | prenoki | citrus |
 | pruneki | tuber |
@@ -4543,13 +4541,13 @@
 
 | Word | English |
 |---|---|
-| degi | lock |
+| veyuyudo | lock |
 | vasa | chest, trunk |
-| vase | bucket |
+| vusa | bucket |
 | vuso | box |
 | vaho | bottle |
 | vasu | can, pot |
-| vosa | bowl |
+| proxavosi | bowl |
 | vosi | plate, dish |
 | vasi | cup |
 | vesa | glass |
@@ -4564,7 +4562,7 @@
 | priledu | flowerpot, vase |
 | lafa | chain |
 | opesi | round |
-| vule | scissors |
+| kopivaso | scissors |
 | ofridi | knot |
 | bitosi | statue |
 | udasi | tray |
@@ -4574,12 +4572,12 @@
 | petu | trash, garbage |
 | opesu | ring (loop) |
 | visu | saucer |
-| voxa | umbrella |
+| teluvubo | umbrella |
 | erusa | boiler |
 | gaxo | prize, trophy |
 | bevidi | handle |
 | veyusi | key ring, keychain |
-| vesu | teapot |
+| prisovaho | teapot |
 | veso | kettle |
 | opesivi | to round |
 | vivevi | to nail |
@@ -4602,7 +4600,7 @@
 | lafi | magnet |
 | niza | weighing scale |
 | polosi | funnel |
-| vasesa | barrel |
+| vahosa | barrel |
 | zere | torch |
 | presivavo | cutlery |
 | asuvavo | opener |
@@ -4610,10 +4608,10 @@
 | buhisu | drinking straw |
 | pugesu | lighter |
 | sikesi | photo frame |
-| viye | binoculars |
+| epabosi | binoculars |
 | busopide | magnifying glass |
 | puyotate | hourglass |
-| voxu | hand fan |
+| tilokopi | hand fan |
 | zurovolu | wick |
 | vusu | toothpick |
 | vasosu | pocketknife |
@@ -4625,7 +4623,7 @@
 | vesasa | pitcher, jug |
 | pogivehi | oven mitt |
 | xakopabe | flagpole |
-| lafo | rubber band, elastic |
+| pemavulo | rubber band, elastic |
 | vusoki | container |
 | vasiki | tableware, crockery |
 | vivese | staple |
@@ -6542,21 +6540,21 @@
 | kopi | paper |
 | kapo | map |
 | kapa | diploma |
-| kape | certificate |
+| ikekopi | certificate |
 | kapi | résumé, CV |
 | kepo | form |
 | kapu | application (written request) |
-| kepa | passport |
+| dabekahe | passport |
 | kepe | visa |
-| kepi | card |
-| kepu | admission ticket |
+| kopo | card |
+| asikopi | admission ticket |
 | kipa | encyclopedia |
-| kipe | dictionary |
+| kuhokahe | dictionary |
 | kipi | manual (book) |
-| kipo | tutorial |
+| ekidave | tutorial |
 | kipu | instruction |
 | kupa | outline, scheme |
-| kupe | diagram |
+| kimeseki | diagram |
 | kupi | chart, graph |
 | kapuvi | to apply for, to request formally |
 | debakapo | world map |
@@ -6797,7 +6795,7 @@
 | tunename | monthly fee, tuition |
 | namekopi | payment slip |
 | vadename | shipping cost, freight |
-| kepi pa naye | debit card |
+| kopo pa naye | debit card |
 | napihi | bank check, cheque |
 
 ## Penalties and deadlines
@@ -7911,43 +7909,43 @@
 | vuli | thimble |
 | vonibi | mummy |
 | vana | embroidery |
-| vane | lace |
+| yudovoni | lace |
 | vani | seam, sewing |
-| vano | patch |
+| vono | patch |
 | vanu | tear, rip |
-| vena | zipper |
+| pasosase | zipper |
 | vene | buckle |
-| veni | clasp |
+| vibedesi | clasp |
 | veno | button (on clothes) |
 | vone | pin |
 | vina | jeans |
-| vine | velvet |
+| bexivoni | velvet |
 | vinu | knit fabric |
-| vino | linen |
-| vona | neckline |
+| prilevoni | linen |
+| bizoyudo | neckline |
 | vini | pattern (for sewing) |
-| vonu | hem |
+| vonisube | hem |
 | vuna | colorful clothes, colorful |
 | vuni | print (on fabric) |
-| vuno | stripe |
+| vonisase | stripe |
 | venovi | to button |
 | vanavi | to embroider |
-| vanovi | to patch |
+| vonovi | to patch |
 | vanibi | seamstress, tailor |
 | vula | sewing machine |
 | vonisu | scrap of fabric |
 | vonide | tent, stall |
 | vonida | camp, camping |
-| vune | plaid, checkered pattern |
+| gimevoni | plaid, checkered pattern |
 | vunu | polka dots |
-| ve vuno | striped |
+| ve vonisase | striped |
 | ve vuni | patterned |
 | volugeba | ball of yarn |
 | vela | rope |
 | volu | thread, wire |
 | vele | string, twine |
 | velo | sewing thread |
-| velu | lint |
+| voluru | lint |
 
 ## Shops and work
 
@@ -8047,9 +8045,9 @@
 |---|---|
 | pama | plastic |
 | pema | rubber, eraser |
-| pemi | modeling clay |
+| gumopeda | modeling clay |
 | pemo | gel |
-| pemu | foam |
+| prebipuze | foam |
 
 ## Song
 
@@ -8674,11 +8672,11 @@
 |---|---|
 | vavo | tool |
 | direvavo | ax |
-| vave | saw |
+| pabevaso | saw |
 | vavore | pliers |
 | vavu | screwdriver |
 | vovara | sledgehammer |
-| vaveru | handsaw |
+| pabevasoru | handsaw |
 | vavora | chisel |
 | vavoro | hand plane |
 | vavure | wrench, spanner |
@@ -8686,8 +8684,8 @@
 | vavodu | toolbox |
 | uvenasi | sandpaper |
 | vara | plow |
-| vare | sickle, scythe |
-| varo | rake |
+| preluvaso | sickle, scythe |
+| dorivavo | rake |
 | varu | watering can |
 | varuvi | to water, to irrigate |
 | varusa | water hose, hose |
@@ -8708,14 +8706,14 @@
 |---|---|
 | gumo | toy |
 | guma | kite |
-| gume | balloon |
+| puzegeba | balloon |
 | gumi | doll |
 | gumu | spinning top |
 | gumisi | puppet |
 | gudu | yo-yo |
 | pidegeba | glass marble |
-| gudo | playground slide |
-| gude | seesaw |
+| izodave | playground slide |
+| gumopabe | seesaw |
 | bovedi | trampoline |
 | gido | toy figure |
 
@@ -8762,8 +8760,8 @@
 | vidovodi | ferry |
 | bisevodu | scooter |
 | bezodi | runway |
-| volavi | to pack a suitcase, to pack |
-| usi vola | to unpack |
+| vadevilevi | to pack a suitcase, to pack |
+| usi vadevile | to unpack |
 | deyovi | to collide, to crash into |
 | xuvovi | to skid |
 | izesa | rocket |
@@ -8879,7 +8877,7 @@
 | Word | English |
 |---|---|
 | xako | flag |
-| xake | banner, stripe |
+| sasevoni | banner, stripe |
 | xaki | poster |
 | xeko | badge |
 | xaku | sticker |
@@ -9022,11 +9020,11 @@
 | Word | English |
 |---|---|
 | vuxa | loom |
-| vuxe | knitting |
+| valevoni | knitting |
 | vuxi | weaving |
-| vuxo | crochet |
+| boxuvoni | crochet |
 | vuxivi | to weave |
-| vuxevi | to knit |
+| valevonivi | to knit |
 
 ## Wetting and drying
 
@@ -9103,7 +9101,7 @@
 | bosiri | panda |
 | proga | gorilla |
 | dofaru | coyote |
-| vexari | raccoon |
+| huxeproda | raccoon |
 | preguru | weasel, ferret |
 | viveri | hedgehog |
 | pruta | beaver |
@@ -9131,7 +9129,7 @@
 | eheri | hyena |
 | proge | chimpanzee |
 | dirora | orangutan |
-| vunoru | badger |
+| saseproda | badger |
 | dosuru | mole |
 | bebira | tapir |
 | prugira | walrus |
@@ -9145,7 +9143,7 @@
 | sifara | swan |
 | bevari | swallow (bird) |
 | dofare | jaguar |
-| vunora | zebra |
+| sasepruve | zebra |
 | uyilara | camel |
 | derura | hippopotamus |
 | duhera | octopus |
@@ -9166,20 +9164,22 @@
 | duheri | jellyfish |
 | dihoru | gecko |
 | yaneri | southern lapwing |
+| disoproda | snail |
+| pragu | sparrow |
 
 ## Wood and fiber
 
 | Word | English |
 |---|---|
-| pebu | silk |
+| prutovolu | silk |
 | pebe | cotton |
-| peba | wool |
+| pregivolu | wool |
 | disopabe | beam |
 | paba | log |
 | pabe | wood |
-| pabo | rod, stick |
+| piba | rod, stick |
 | pabu | twig |
-| pebi | fiber |
+| prilevolu | fiber |
 | afisusi | board, plank |
 
 ## Work
@@ -9216,9 +9216,9 @@
 | yapivi | to line up, to queue |
 | ponivi | to stack, to pile up |
 | kopivi | to wrap |
-| pevivi | to glue, to paste |
+| pivavi | to glue, to paste |
 | vovavi | to hammer |
-| vavevi | to saw |
+| pabevasovi | to saw |
 | ikodi | office |
 
 ## Writing and study

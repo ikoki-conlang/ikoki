@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -52,13 +52,13 @@ Knowledge and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kapa* diploma | *kape* certificate | *kapi* résumé, CV | *kapo* map | *kapu* application (written request) |
-| **E** | *kepa* passport | *kepe* visa | *kepi* card | *kepo* form | *kepu* admission ticket |
-| **I** | *kipa* encyclopedia | *kipe* dictionary | *kipi* manual (book) | *kipo* tutorial | *kipu* instruction |
-| **O** |  |  | *kopi* paper |  |  |
-| **U** | *kupa* outline, scheme | *kupe* diagram | *kupi* chart, graph |  |  |
+| **A** | *kapa* diploma |  | *kapi* résumé, CV | *kapo* map | *kapu* application (written request) |
+| **E** |  | *kepe* visa |  | *kepo* form |  |
+| **I** | *kipa* encyclopedia |  | *kipi* manual (book) |  | *kipu* instruction |
+| **O** |  |  | *kopi* paper | *kopo* card |  |
+| **U** | *kupa* outline, scheme |  | *kupi* chart, graph |  |  |
 
-**Longer words:** *kapuvi* to apply for, *kepudi* ticket office, box office, *kopigido* origami, *kopiplufri* to stamp, *kopivi* to wrap.
+**Longer words:** *kapuvi* to apply for, *kopigido* origami, *kopiplufri* to stamp, *kopivaso* scissors, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -115,7 +115,7 @@ Knowledge and feeling.
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
 | **U** |  | *kume* illusion | *kumi* unconscious |  |  |
 
-**Longer words:** *kemuvi* to observe, *kimedeba* ideology, *kimuvi* to reflect, *komivi* to imagine.
+**Longer words:** *kemuvi* to observe, *kimedeba* ideology, *kimeseki* diagram, *kimuvi* to reflect, *komivi* to imagine.
 
 ## K-G: Publications
 
@@ -196,7 +196,7 @@ Knowledge and speech.
 | **O** | *koha* news |  | *kohi* name |  |  |
 | **U** | *kuha* alphabet | *kuhe* title |  | *kuho* word |  |
 
-**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
+**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
 
 ## K-N: Computer and network
 
@@ -210,7 +210,7 @@ Knowledge and quantity.
 | **O** |  | *kone* laptop | *koni* code | *kono* tablet | *konu* smartwatch |
 | **U** | *kuna* motherboard | *kune* graphics card | *kuni* electronic component | *kuno* robot | *kunu* chip |
 
-**Longer words:** *kanekihe* programming language, *kanekoni* program, app, *kanepetu* e-waste, electronic waste, *kenakohi* username, *kenakuho* hashtag, *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg, *kunokeyi* robotics.
+**Longer words:** *kanekihe* programming language, *kanekoni* program, app, *kanepetu* e-waste, electronic waste, *kanesuko* monitor, *kenakohi* username, *kenakuho* hashtag, *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg, *kunokeyi* robotics.
 
 ## K-D: Studies
 

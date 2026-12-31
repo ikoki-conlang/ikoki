@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Place and matter.
 | **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* market, fair |
 | **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapusi* stand, *dipebi* baker, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopusi* establishment, *dupabi* pastry chef, *dupebi* manufacturer, maker.
+**Longer words:** *dapusi* stand, *dipebi* baker, *dipopetu* debris, rubble, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker.
 
 ## D-K: School: the places
 
@@ -89,7 +89,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -97,13 +97,13 @@ Place and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dama* palace | *dame* lounge | *dami* residence | *damo* apartment | *damu* hut, cabin |
-| **E** |  | *deme* inn | *demi* lodging | *demo* shelter | *demu* hotel |
-| **I** |  | *dime* bathroom | *dimi* chamber, any room (of a house) |  | *dimu* shack |
-| **O** | *doma* hall, main room |  | *domi* castle |  |  |
-| **U** |  |  |  | *dumo* room, bedroom |  |
+| **A** | *dama* palace | *dame* lounge | *dami* residence |  | *damu* hut, cabin |
+| **E** |  | *deme* inn |  | *demo* shelter | *demu* hotel |
+| **I** | *dima* apartment | *dime* bathroom | *dimi* chamber, any room (of a house) |  | *dimu* shack |
+| **O** |  |  | *domi* castle |  |  |
+| **U** | *duma* lodging |  |  | *dumo* room, bedroom |  |
 
-**Longer words:** *damosi* condominium, *dimekopi* toilet paper, *dimesi* toilet bowl.
+**Longer words:** *damesa* hall, main room, *dimasi* condominium, *dimekopi* toilet paper, *dimesi* toilet bowl, *domihoma* dungeon.
 
 ## D-G: Sports venues
 
@@ -112,12 +112,11 @@ Place and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* stadium | *dage* swimming pool | *dagi* court (sports) | *dago* gym |  |
-| **E** | *dega* roof | *dege* gymnasium | *degi* lock | *dego* doorknob | *degu* hinge |
+| **E** | *dega* roof | *dege* gymnasium |  | *dego* doorknob |  |
 | **I** | *diga* bolt |  | *digi* padlock |  | *digu* latch |
-| **O** | *doga* stained glass |  | *dogi* curtain |  | *dogu* skylight |
 | **U** | *duga* gate |  |  |  |  |
 
-**Longer words:** *degari* tortoise, *degasu* eaves, *dogise* window blind, blinds.
+**Longer words:** *degadato* skylight, *degapudo* roof tile, *degari* tortoise, *degasu* eaves.
 
 ## D-T: The window
 
@@ -126,6 +125,8 @@ Place and time.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *dato* window |  |
+
+**Longer words:** *datopabe* window blind, blinds, *datovoni* curtain.
 
 ## D-V: Roads
 
@@ -152,7 +153,7 @@ Place and life.
 | **O** | *dora* sky |  | *dori* leaf |  |  |
 | **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durori* trout.
+**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -160,13 +161,13 @@ Place and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dase* ceiling | *dasi* floor (story of a building) | *daso* chair | *dasu* stool, bench |
-| **E** |  | *dese* attic | *desi* door | *deso* mezzanine | *desu* basement |
+| **A** | *dasa* ceiling |  | *dasi* floor (story of a building) | *daso* chair | *dasu* stool, bench |
+| **E** |  | *dese* attic | *desi* door | *deso* mezzanine |  |
 | **I** | *disa* building |  |  | *diso* house, home |  |
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -180,7 +181,7 @@ Place and speech.
 | **O** |  | *dohe* notary's office |  | *doho* agency |  |
 | **U** | *duha* bank | *duhe* sea | *duhi* institution, public agency |  | *duhu* counter, ticket window |
 
-**Longer words:** *dahabi* senator, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhepabe* surfboard, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise, *duhisi* institute.
+**Longer words:** *dahabi* senator, *dihobuye* cladding, *dihobuyevi* to clad, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhepabe* surfboard, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise, *duhisi* institute.
 
 ## D-N: Completeness
 
@@ -196,12 +197,13 @@ Place and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dade* slab |  | *dado* pillar | *dadu* rebar |
-| **E** | *deda* finishing work |  | *dedi* cladding | *dedo* plaster | *dedu* mortar |
-| **I** | *dida* water tank | *dide* gutter | *didi* plumbing | *dido* pipe | *didu* sewer |
-| **O** | *doda* construction | *dode* renovation | *dodi* construction site |  | *dodu* demolition |
+| **A** |  |  | *dadi* pillar |  | *dadu* rebar |
+| **E** |  | *dede* demolition |  | *dedo* plaster |  |
+| **I** | *dida* water tank |  | *didi* plumbing |  | *didu* sewer |
+| **O** |  | *dode* renovation |  |  |  |
+| **U** | *duda* finishing work |  | *dudi* construction |  |  |
 
-**Longer words:** *dedivi* to clad, *dodevi* to renovate, *doduvi* to demolish.
+**Longer words:** *dedevi* to demolish, *dodevi* to renovate.
 
 ## D-L: Position in space
 
@@ -226,7 +228,7 @@ Place and side.
 | **A** | *daxa* ranch | *daxe* farm | *daxi* rural property | *daxo* small farm | *daxu* crop field |
 | **I** | *dixa* pasture |  | *dixi* stable (for horses) | *dixo* pigsty | *dixu* chicken coop |
 | **O** | *doxa* silo | *doxe* barn |  |  |  |
-| **U** |  |  | *duxi* corral | *duxo* lake |  |
+| **U** | *duxa* mattress |  | *duxi* corral | *duxo* lake |  |
 
 **Longer words:** *daxabi* gaucho, *duxoboru* malaria.
 
@@ -249,8 +251,8 @@ Place and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daza* cupboard, cabinet, closet | *daze* wardrobe | *dazi* bookshelf | *dazo* shelf | *dazu* drawer |
-| **E** | *deza* mattress | *deze* blanket | *dezi* bed sheet | *dezo* pillow |  |
+| **A** | *daza* cupboard, cabinet, closet |  | *dazi* bookshelf | *dazo* shelf | *dazu* drawer |
+| **E** |  | *deze* blanket |  | *dezo* pillow |  |
 | **I** |  |  | *dizi* destiny of the soul |  |  |
 
 **Longer words:** *dazusa* chest of drawers, dresser, *dazusu* nightstand, bedside table, *dezesa* duvet, comforter, *dezosi* pillowcase, *dezosu* cushion.

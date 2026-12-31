@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -247,7 +247,7 @@ Quantity and height.
 |---|---|---|---|---|---|
 | **A** | *naza* cubic meter |  | *nazi* liter |  | *nazu* milliliter |
 | **E** | *neza* square kilometer | *neze* hectare | *nezi* square meter |  | *nezu* square centimeter |
-| **I** | *niza* weighing scale | *nize* tape measure | *nizi* ruler | *nizo* stopwatch | *nizu* protractor |
+| **I** | *niza* weighing scale | *nize* tape measure | *nizi* ruler |  | *nizu* protractor |
 
 ## Opposites with N
 

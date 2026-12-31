@@ -2,7 +2,7 @@
 
 *[English](../../docs/01-philosophy.md) · [Português](../../pt/docs/01-philosophy.md) · [Español](../../es/docs/01-philosophy.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 ## いちばんの目的
 

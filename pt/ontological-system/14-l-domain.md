@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -242,8 +242,9 @@ Ligação e comparação.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lafa* corrente, de elos | *lafe* gancho | *lafi* ímã | *lafo* elástico | *lafu* clipe de papel |
+| **A** | *lafa* corrente, de elos |  | *lafi* ímã |  | *lafu* clipe de papel |
 | **E** |  |  | *lefi* fita | *lefo* cadarço |  |
+| **I** | *lifa* gancho |  |  |  |  |
 
 **Palavras maiores:** *lefisi* fita adesiva.
 

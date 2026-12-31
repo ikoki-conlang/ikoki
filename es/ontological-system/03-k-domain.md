@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -52,13 +52,13 @@ Conocimiento y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kapa* diploma | *kape* certificado | *kapi* currículum | *kapo* mapa | *kapu* solicitud |
-| **E** | *kepa* pasaporte | *kepe* visa | *kepi* tarjeta | *kepo* formulario | *kepu* boleto de entrada |
-| **I** | *kipa* enciclopedia | *kipe* diccionario | *kipi* manual (libro) | *kipo* tutorial | *kipu* instrucción |
-| **O** |  |  | *kopi* papel |  |  |
-| **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico |  |  |
+| **A** | *kapa* diploma |  | *kapi* currículum | *kapo* mapa | *kapu* solicitud |
+| **E** |  | *kepe* visa |  | *kepo* formulario |  |
+| **I** | *kipa* enciclopedia |  | *kipi* manual (libro) |  | *kipu* instrucción |
+| **O** |  |  | *kopi* papel | *kopo* tarjeta |  |
+| **U** | *kupa* esquema |  | *kupi* gráfico |  |  |
 
-**Palabras más largas:** *kapuvi* solicitar, *kepudi* taquilla, boletería, *kopigido* origami, *kopiplufri* sellar, *kopivi* envolver en papel.
+**Palabras más largas:** *kapuvi* solicitar, *kopigido* origami, *kopiplufri* sellar, *kopivaso* tijera, *kopivi* envolver en papel.
 
 ## K-T: Inteligencia artificial
 
@@ -115,7 +115,7 @@ Conocimiento y sentimiento.
 | **O** | *koma* creatividad | *kome* fantasía | *komi* imaginación | *komo* soñar | *komu* sueño (al dormir) |
 | **U** |  | *kume* ilusión | *kumi* inconsciente |  |  |
 
-**Palabras más largas:** *kemuvi* observar, *kimedeba* ideología, *kimuvi* reflexionar, *komivi* imaginar.
+**Palabras más largas:** *kemuvi* observar, *kimedeba* ideología, *kimeseki* diagrama, *kimuvi* reflexionar, *komivi* imaginar.
 
 ## K-G: Publicaciones
 
@@ -196,7 +196,7 @@ Conocimiento y habla.
 | **O** | *koha* noticia |  | *kohi* nombre |  |  |
 | **U** | *kuha* alfabeto | *kuhe* título |  | *kuho* palabra |  |
 
-**Palabras más largas:** *kahedepi* librería, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahevi* estudiar, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohahike* rueda de prensa, *kohavi* dar la noticia, *kohihoxi* delito contra el honor, *kohikopi* cédula de identidad, documento de identidad, *kohivi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhonuso* frase, oración, *kuhonusosa* párrafo, *kuhosi* línea.
+**Palabras más largas:** *kahedepi* librería, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahevi* estudiar, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohahike* rueda de prensa, *kohavi* dar la noticia, *kohihoxi* delito contra el honor, *kohikopi* cédula de identidad, documento de identidad, *kohivi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhokahe* diccionario, *kuhonuso* frase, oración, *kuhonusosa* párrafo, *kuhosi* línea.
 
 ## K-N: Computadora y red
 
@@ -210,7 +210,7 @@ Conocimiento y cantidad.
 | **O** |  | *kone* computadora portátil, laptop | *koni* código | *kono* tableta (dispositivo) | *konu* reloj inteligente |
 | **U** | *kuna* placa madre | *kune* tarjeta de video | *kuni* componente electrónico | *kuno* robot | *kunu* chip |
 
-**Palabras más largas:** *kanekihe* lenguaje de programación, *kanekoni* programa, aplicación, *kanepetu* basura electrónica, *kenakohi* nombre de usuario, *kenakuho* etiqueta de internet, hashtag, *kinevi* teclear, *kinisi* escáner, *kinivi* escanear, digitalizar, *kunobi* cíborg, *kunokeyi* robótica.
+**Palabras más largas:** *kanekihe* lenguaje de programación, *kanekoni* programa, aplicación, *kanepetu* basura electrónica, *kanesuko* monitor, *kenakohi* nombre de usuario, *kenakuho* etiqueta de internet, hashtag, *kinevi* teclear, *kinisi* escáner, *kinivi* escanear, digitalizar, *kunobi* cíborg, *kunokeyi* robótica.
 
 ## K-D: Estudios
 

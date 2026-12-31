@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -247,7 +247,7 @@ _バージョン0.062a_
 |---|---|---|---|---|---|
 | **A** | *naza* 立方メートル |  | *nazi* リットル |  | *nazu* ミリリットル |
 | **E** | *neza* 平方キロメートル | *neze* ヘクタール | *nezi* 平方メートル |  | *nezu* 平方センチメートル |
-| **I** | *niza* はかり | *nize* 巻き尺 | *nizi* 定規 | *nizo* ストップウォッチ | *nizu* 分度器 |
+| **I** | *niza* はかり | *nize* 巻き尺 | *nizi* 定規 |  | *nizu* 分度器 |
 
 ## Nのある反対語
 

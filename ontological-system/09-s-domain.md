@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -139,7 +139,7 @@ Form and form.
 | **O** |  | *sose* cube | *sosi* angle |  |  |
 | **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg (of a right triangle) | *susu* vertex |
 
-**Longer words:** *sasekoni* barcode, *saseva* vector, *sasevi* to underline.
+**Longer words:** *sasekoni* barcode, *saseproda* badger, *sasepruve* zebra, *saseva* vector, *sasevi* to underline, *sasevoni* banner, stripe.
 
 ## S-F: Colors
 

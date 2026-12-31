@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -95,7 +95,7 @@ Ritmo y persona.
 | **O** | *goba* gol | *gobe* patada, tiro | *gobi* jugada (deporte) | *gobo* pase | *gobu* campana, timbre |
 | **U** | *guba* carrera (de correr) | *gube* deporte | *gubi* ejercicio | *gubo* caminata | *gubu* estiramiento |
 
-**Palabras más largas:** *gabovi* entrenar, *gabuvi* calentar antes del juego, *gebiba* titular, *gebova* hinchada, *gebovi* alentar, *gibadu* aro de baloncesto, *gobabi* goleador, *gobadi* arco, portería, *gubava* maratón, *gubedi* vestuario, vestidor, *gubivi* ejercitarse, *gubodi* cinta de correr, *gubuvi* estirar el cuerpo.
+**Palabras más largas:** *gabovi* entrenar, *gabuvi* calentar antes del juego, *gebiba* titular, *gebova* hinchada, *gebovi* alentar, *gibadu* aro de baloncesto, *gobabi* goleador, *gobadi* arco, portería, *gubava* maratón, *gubedi* vestuario, vestidor, *gubetate* cronómetro, *gubevebu* zapatilla deportiva, tenis (calzado), *gubevibe* sudadera, *gubivi* ejercitarse, *gubodi* cinta de correr, *gubuvi* estirar el cuerpo.
 
 ## G-M: Fiesta, juegos y paseos
 
@@ -107,9 +107,9 @@ Ritmo y sentimiento.
 | **E** | *gema* baile (fiesta) |  | *gemi* fiesta | *gemo* bailar | *gemu* bailarín |
 | **I** | *gima* partida (de juego) | *gime* juego |  | *gimo* jugar (un juego) | *gimu* jugador |
 | **O** | *goma* baile, danza | *gome* excursión | *gomi* paseo | *gomo* pasear | *gomu* turista |
-| **U** | *guma* cometa, papalote | *gume* globo | *gumi* muñeca | *gumo* juguete | *gumu* trompo |
+| **U** | *guma* cometa, papalote |  | *gumi* muñeca | *gumo* juguete | *gumu* trompo |
 
-**Palabras más largas:** *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemixivo* noria, rueda de la fortuna, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimevoma* director de juego, máster, *gomadi* discoteca, *gumisi* marioneta, títere.
+**Palabras más largas:** *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gomadi* discoteca, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
 
 ## G-G: Instrumentos musicales
 
@@ -215,7 +215,7 @@ Ritmo y lugar.
 | **E** | *geda* karate | *gede* capoeira | *gedi* arte marcial | *gedo* judo | *gedu* jiu-jitsu |
 | **I** | *gida* cabezazo | *gide* lanzamiento (en deportes) | *gidi* regate, gambeta | *gido* muñeco | *gidu* barrida (en fútbol) |
 | **O** | *goda* final del campeonato | *gode* semifinal | *godi* ronda, fase del torneo | *godo* cuartos de final | *godu* eliminatoria |
-| **U** | *guda* carrusel, calesita | *gude* subibaja, balancín | *gudi* columpio | *gudo* tobogán | *gudu* yoyó |
+| **U** | *guda* carrusel, calesita |  | *gudi* columpio |  | *gudu* yoyó |
 
 **Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gidavi* cabecear, *gidivi* regatear, gambetear.
 

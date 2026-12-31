@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.063a (diciembre de 2026)
+
+La casa, los objetos, los aparatos y la ropa están en orden.
+
+- **129 compuestas nuevas:** *teluvubo* paraguas, *kopivaso* tijera, *vadevile* maleta.
+- **Series que se pueden adivinar:** las máquinas terminan en *vosu* (*tilovosu* ventilador, *panovosu* aspiradora), y la ropa en *vibe* (*dusevibe* pijama, *gemivibe* disfraz).
+- **Fáciles de recordar:** *puzegeba* globo, *vikozare* lámpara, *eritate* despertador.
+- **23 palabras cortas y expresiones** también cambiaron, como *vabi* vestido, *piva* pegamento, *kopo* tarjeta.
+- **Traductor:** las zapatillas ya no se confunden con el tenis, ni el ventilador con el fan; también mejoró con pegar, bombillas fundidas y aparatos encendidos.
+
 ## 0.062a (diciembre de 2026)
 
 El gobierno, la justicia y las fuerzas armadas están en orden.

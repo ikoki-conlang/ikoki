@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 ## Visão geral
 
@@ -34,7 +34,7 @@ A ordem abaixo é a ordem dos assuntos. Veja [o sistema ontológico](09-ontologi
 | **F** | /f/ | fricativa, lábio e dentes | surda | *f* de *fan* | *f* de *faca* | *fape*, conhecer alguém |
 | **H** | /h/ | sopro | surda | *h* de *hat* | *rr* de *carro* | *huki*, resposta |
 | **N** | /n/ | nasal, ponta da língua | sonora | *n* de *not* | *n* de *nada* | *name*, dinheiro |
-| **D** | /d/ | oclusiva, ponta da língua | sonora | *d* de *dog* | *d* de *dado* | *diso*, casa |
+| **D** | /d/ | oclusiva, ponta da língua | sonora | *d* de *dog* | *d* de *dadi* | *diso*, casa |
 | **L** | /l/ | lateral, ponta da língua | sonora | *l* de *let* | *l* de *lata* | *lumo*, ajuda |
 | **X** | /ʃ/ | fricativa, atrás dos dentes | surda | *sh* de *ship* | *x* de *xale* | *xeye*, diagonal |
 | **Y** | /ʒ/ | fricativa, atrás dos dentes | sonora | *s* de *measure* | *j* de *já* | *yolu*, praia |

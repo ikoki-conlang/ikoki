@@ -226,7 +226,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi kre buba. | She has a daughter. | Ela tem uma filha. |
 | Bi gorivi goge. | She plays the piano. | Ela toca piano. |
 | Bi evu pi diye. | She works at the hospital. | Ela trabalha no hospital. |
-| Bi to ikri safi voba. | She bought a red dress. | Ela comprou um vestido vermelho. |
+| Bi to ikri safi vabi. | She bought a red dress. | Ela comprou um vestido vermelho. |
 | Bi kre ugiba. | She is angry. | Ela está com raiva. |
 | Bi kla adi ito. | She always arrives early. | Ela sempre chega cedo. |
 | Bi klu buhi priso. | She never drinks coffee. | Ela nunca bebe café. |
@@ -282,7 +282,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi afehu. | This is very important. | Isso é muito importante. |
 | Da gi bam boli. | This is my son. | Este é meu filho. |
 | Vofi pri ogi. | The passenger is waiting. | O passageiro está esperando. |
-| Vofi to ika vola. | The passenger forgot the suitcase. | O passageiro esqueceu a mala. |
+| Vofi to ika vadevile. | The passenger forgot the suitcase. | O passageiro esqueceu a mala. |
 | Vido gi pe pelu. | The car is out of gas. | O carro está sem gasolina. |
 | Sekikuho gi safi. | The traffic light is red. | O semáforo está vermelho. |
 | Ope xe pi debo. | Turn right at the corner. | Vire à direita na esquina. |
@@ -315,7 +315,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Dosu pa presidi gi usida. | The kitchen floor is dirty. | O chão da cozinha está sujo. |
 | Bam dumo gi usina la usiba. | My bedroom is small and dark. | Meu quarto é pequeno e escuro. |
 | Vuso gi usila. | The box is empty. | A caixa está vazia. |
-| Voli gi asezu. | The bag is very heavy. | O saco está muito pesado. |
+| Voze gi asezu. | The bag is very heavy. | O saco está muito pesado. |
 | Goge gi utifa. | The piano is old. | O piano é velho. |
 | Ba ike afitu kihe. | I am learning a new language. | Eu aprendo uma língua nova. |
 | Ba iko na ote. | I write every day. | Eu escrevo todos os dias. |
@@ -490,7 +490,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | To ika valu pi diso. | I forgot my wallet at home. | Esqueci a carteira em casa. |
 | Mabovido egi gi ve ota. | The bus is late again. | O ônibus está atrasado de novo. |
 | Oko namenesu da bifevibe? | How much does this shirt cost? | Quanto custa esta camisa? |
-| Uku ma evi ba po da vola? | Can you help me with this suitcase? | Pode me ajudar com esta mala? |
+| Uku ma evi ba po da vadevile? | Can you help me with this suitcase? | Pode me ajudar com esta mala? |
 | Ope xe pi ado debo. | Turn right at the next corner. | Vire à direita na próxima esquina. |
 | Li telu izu, abo ge pi diso. | If it rains, we stay home. | Se chover, a gente fica em casa. |
 | Pri edi veyu pa vido. | I am looking for the car key. | Estou procurando a chave do carro. |
@@ -499,7 +499,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Hu imu ire ko gi aditu. | I can't sleep when it is hot. | Não consigo dormir quando faz calor. |
 | Sa oko tine be afli ada? | How long have you lived here? | Há quanto tempo você mora aqui? |
 | Ba afli ada sa duno tonu. | I have lived here for ten years. | Moro aqui há dez anos. |
-| Bam kalo to ge pe vike. | My phone ran out of battery. | Meu celular ficou sem bateria. |
+| Bam kalo to ge pe vikovuso. | My phone ran out of battery. | Meu celular ficou sem bateria. |
 | Be dro me gro uve. | You should rest a little. | Você deveria descansar um pouco. |
 | Ba klu to bavu uno iki da afimu bru presi. | I have never eaten such tasty food. | Nunca comi uma comida tão gostosa. |
 | Ka to irfu desi osivo? | Who left the door open? | Quem deixou a porta aberta? |
@@ -541,7 +541,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Presa pa pruni. | Carrot cake. | Bolo de cenoura. |
 | Priya pi vaku une pruni, una prufo la uno vasi pa pule. | Blend three carrots, four eggs and a cup of oil in the blender. | Bata no liquidificador três cenouras, quatro ovos e uma xícara de óleo. |
-| Aisu seli pi vosa. | Put the mixture in a bowl. | Coloque a mistura em uma tigela. |
+| Aisu seli pi proxavosi. | Put the mixture in a bowl. | Coloque a mistura em uma tigela. |
 | Osu uni vasi pa promu la uni pa prafa. | Add two cups of sugar and two of flour. | Junte duas xícaras de açúcar e duas de farinha. |
 | Priyi pe igo su ge anivu. | Stir slowly until it is smooth. | Mexa devagar até ficar liso. |
 | Ifa, aisu viseru pa prafu. | Last, add a spoon of baking powder. | Por último, coloque uma colher de fermento. |
@@ -605,7 +605,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Be ma iga ada si. | You can stop right here. | Pode parar aqui mesmo. |
 | Xiva gi ve iga alu deyo. | The traffic is stopped because of an accident. | O trânsito está parado por causa de um acidente. |
 | Namenesu pa vade to gi duni tra Heali. | The trip cost twenty reais. | A viagem custou vinte reais. |
-| Uku apli kepi? | Do you accept cards? | Aceita cartão? |
+| Uku apli kopo? | Do you accept cards? | Aceita cartão? |
 | Ba eda epo fe uxisa dave. | I take the shortest way. | Vou pelo caminho mais curto. |
 | Uku bato efo utida puze lu osivo dato? | Do you prefer cold air or an open window, sir? | O senhor prefere ar frio ou janela aberta? |
 | Aisu vebo, emo. | Put on your seat belt, please. | Coloque o cinto, por favor. |
@@ -923,13 +923,13 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Xedi kla gi pi goli uta xeda. | En passant is always on the move after the two-square advance. | O en passant é sempre no lance depois do passo duplo. |
 | Pi ifa xadu, vami gulevi: di ga boti. | On the last rank, the pawn is promoted: it becomes a queen. | Na última fileira, o peão promove: vira dama. |
 
-## The building site and the workshop · Doda
+## The building site and the workshop · Dudi
 
 | Ikoki | English | Português |
 |---|---|---|
-| Vope osu pave la dedu. | The bricklayer joins brick and mortar. | O pedreiro junta tijolo e argamassa. |
+| Vope osu pedipudo la pudopeda. | The bricklayer joins brick and mortar. | O pedreiro junta tijolo e argamassa. |
 | Vuva ihi uku diho gi afisu. | The plumb line tells whether the wall is straight. | O prumo diz se a parede é reta. |
-| Pilobi ivu dido zos pribi. | The plumber repairs the pipe under the sink. | O encanador conserta o cano embaixo da pia. |
+| Pilobi ivu pilodave zos pribi. | The plumber repairs the pipe under the sink. | O encanador conserta o cano embaixo da pia. |
 | Vido hu iga: vitu kre uhiba. | The car does not stop: the brake has a defect. | O carro não para: o freio tem defeito. |
 | Vopo aifu xuvu la xove. | The mechanic changes the shock absorber and the belt. | O mecânico troca o amortecedor e a correia. |
 | Utifa diso ga okidi. | The old house becomes a library. | A casa velha vira uma biblioteca. |
@@ -958,7 +958,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Vibe ite gi aliyu: vixavi di pi vixa. | The clothes are still wet: hang them on the clothesline. | A roupa ainda está molhada: pendure-a no varal. |
 | Tilo to pifo bifevibe. | The wind dried the shirt. | O vento secou a camisa. |
 | Te anivuvi vobi atu isa. | I am going to iron the pants before going out. | Eu vou passar a calça antes de sair. |
-| Vanibi vanovi vanu pa xivovibe. | The seamstress mends the tear in the skirt. | A costureira remenda o rasgo da saia. |
+| Vanibi vonovi vanu pa xivovibe. | The seamstress mends the tear in the skirt. | A costureira remenda o rasgo da saia. |
 | Pi tedu, bi vonivi viha la anixusa. | In winter, he wears a poncho and gaucho trousers. | No inverno, ele veste poncho e bombacha. |
 
 ## The ranch · Daxa
@@ -1122,7 +1122,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Sa une tona. Tade to ulko dire, zes veko. | For three hours. The storm knocked down a tree, on top of the cable. | Há três horas. A tempestade derrubou uma árvore, em cima do cabo. |
 | Uku viko te eyi, tizi? | Will the electricity come back, today? | A eletricidade vai voltar, hoje? |
 | Hi. Hu ake uku bo eti evu. | Maybe. I don't know if they are already working. | Talvez. Não sei se eles já trabalham. |
-| Vike pa bam kalo gi oro ve usila. | My phone battery is almost empty. | A bateria do meu telefone está quase vazia. |
+| Vikovuso pa bam kalo gi oro ve usila. | My phone battery is almost empty. | A bateria do meu telefone está quase vazia. |
 | Aina di. Kre zuro. | Save it. I have candles. | Economize-a. Eu tenho velas. |
 | Igli. Pe viko, nim egi bri zedi. | Thank you. Without electricity, we see the stars again. | Obrigado. Sem eletricidade, a gente volta a ver as estrelas. |
 
@@ -1151,7 +1151,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Eke gi fe aminu? | Which one is cheaper? | Qual é mais barato? |
 | Mabovido. Lo veda gi fe abivu. | The bus. But the plane is faster. | O ônibus. Mas o avião é mais rápido. |
 | Le, mabovido. Ba gle bosivi dave. | Then, the bus. I like to look at the road. | Então, ônibus. Eu gosto de olhar a estrada. |
-| Uku ba ma uda uni vola? | Can I take two suitcases? | Posso levar duas malas? |
+| Uku ba ma uda uni vadevile? | Can I take two suitcases? | Posso levar duas malas? |
 | Ha, li bo hu gi asizu. Afimu vade! | Yes, if they are not heavy. Have a good trip! | Sim, se elas não forem pesadas. Boa viagem! |
 
 ## Conversations · Giving an opinion

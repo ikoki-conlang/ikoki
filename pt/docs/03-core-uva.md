@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md) · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 ## Definição
 
@@ -50,7 +50,7 @@ Nas palavras de gramática de uma sílaba, em que não cabe espelho, as pontas d
 | qualidade com contrário | a do meio | *amaru* … *amuru* |
 | raiz e final | o final | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeno |
 
-Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vaba* capacete, *veba* cachecol, *viba* casaco, *voba* vestido, *vuba* bota. Nos 309 tijolos as vogais não medem.
+Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vaba* capacete, *bizovoni* cachecol, *viba* casaco, *vabi* vestido, *vuba* bota. Nos 309 tijolos as vogais não medem.
 
 ## A escala inteira: dois exemplos
 

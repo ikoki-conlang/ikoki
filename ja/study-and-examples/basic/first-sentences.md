@@ -217,7 +217,7 @@
 | Bi kre buba. | 彼女には娘がいます。 |
 | Bi gorivi goge. | 彼女はピアノを弾きます。 |
 | Bi evu pi diye. | 彼女は病院で働いています。 |
-| Bi to ikri safi voba. | 彼女は赤いドレスを買いました。 |
+| Bi to ikri safi vabi. | 彼女は赤いドレスを買いました。 |
 | Bi kre ugiba. | 彼女は怒っています。 |
 | Bi kla adi ito. | 彼女はいつも早く着きます。 |
 | Bi klu buhi priso. | 彼女はコーヒーを決して飲みません。 |
@@ -273,7 +273,7 @@
 | Da gi afehu. | これはとても重要です。 |
 | Da gi bam boli. | こちらは私の息子です。 |
 | Vofi pri ogi. | 乗客が待っています。 |
-| Vofi to ika vola. | 乗客がスーツケースを忘れました。 |
+| Vofi to ika vadevile. | 乗客がスーツケースを忘れました。 |
 | Vido gi pe pelu. | 車はガソリンがありません。 |
 | Sekikuho gi safi. | 信号は赤です。 |
 | Ope xe pi debo. | 角を右に曲がって。 |
@@ -306,7 +306,7 @@
 | Dosu pa presidi gi usida. | 台所の床は汚いです。 |
 | Bam dumo gi usina la usiba. | 私の寝室は小さくて暗いです。 |
 | Vuso gi usila. | 箱は空です。 |
-| Voli gi asezu. | かばんはとても重いです。 |
+| Voze gi asezu. | かばんはとても重いです。 |
 | Goge gi utifa. | ピアノは古いです。 |
 | Ba ike afitu kihe. | 私は新しい言語を学んでいます。 |
 | Ba iko na ote. | 私は毎日書きます。 |

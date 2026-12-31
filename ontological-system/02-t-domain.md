@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -163,7 +163,7 @@ Time and links.
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *teluru* drizzle, *teluvibe* raincoat, *tilova* wind turbine blade, *tiloviko* wind power, wind energy.
+**Longer words:** *teludave* gutter, *teluru* drizzle, *teluvibe* raincoat, *teluvubo* umbrella, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan.
 
 ## T-X: The future
 
@@ -192,7 +192,7 @@ Time and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tata* tower clock | *tate* clock |  | *tato* alarm clock | *tatu* wristwatch |
+| **A** | *tata* tower clock | *tate* clock |  |  | *tatu* wristwatch |
 | **E** |  | *tete* pendulum |  |  |  |
 
 **Longer words:** *tatebi* watchmaker.

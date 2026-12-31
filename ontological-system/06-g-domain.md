@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -95,7 +95,7 @@ Rhythm and person.
 | **O** | *goba* goal (scored) | *gobe* kick | *gobi* play, move | *gobo* pass (of a ball) | *gobu* bell, doorbell |
 | **U** | *guba* race, run | *gube* sport | *gubi* exercise | *gubo* walk, hike | *gubu* stretching |
 
-**Longer words:** *gabovi* to train, *gabuvi* to warm up, *gebiba* starter, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gobabi* top scorer, goal scorer, *gobadi* goalpost, *gubava* marathon, *gubedi* locker room, *gubivi* to work out, *gubodi* treadmill, *gubuvi* to stretch the body.
+**Longer words:** *gabovi* to train, *gabuvi* to warm up, *gebiba* starter, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gobabi* top scorer, goal scorer, *gobadi* goalpost, *gubava* marathon, *gubedi* locker room, *gubetate* stopwatch, *gubevebu* sneaker, *gubevibe* sweatshirt, *gubivi* to work out, *gubodi* treadmill, *gubuvi* to stretch the body.
 
 ## G-M: Party, games and outings
 
@@ -107,9 +107,9 @@ Rhythm and feeling.
 | **E** | *gema* ball (dance) |  | *gemi* party | *gemo* to dance | *gemu* dancer |
 | **I** | *gima* match (game) | *gime* game |  | *gimo* to play (a game) | *gimu* player |
 | **O** | *goma* dance | *gome* excursion | *gomi* outing | *gomo* to go for an outing | *gomu* tourist |
-| **U** | *guma* kite | *gume* balloon | *gumi* doll | *gumo* toy | *gumu* spinning top |
+| **U** | *guma* kite |  | *gumi* doll | *gumo* toy | *gumu* spinning top |
 
-**Longer words:** *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemixivo* Ferris wheel, *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimevoma* game master, dungeon master, *gomadi* nightclub, *gumisi* puppet.
+**Longer words:** *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gomadi* nightclub, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
 
 ## G-G: Musical instruments
 
@@ -215,7 +215,7 @@ Rhythm and place.
 | **E** | *geda* karate | *gede* capoeira | *gedi* martial art | *gedo* judo | *gedu* jiu-jitsu |
 | **I** | *gida* header (soccer) | *gide* throw, shot | *gidi* dribble | *gido* toy figure | *gidu* slide tackle |
 | **O** | *goda* final (championship) | *gode* semifinal | *godi* round (of a tournament) | *godo* quarterfinals | *godu* knockout stage |
-| **U** | *guda* carousel, merry-go-round | *gude* seesaw | *gudi* swing | *gudo* playground slide | *gudu* yo-yo |
+| **U** | *guda* carousel, merry-go-round |  | *gudi* swing |  | *gudu* yo-yo |
 
 **Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gidavi* to head the ball, *gidivi* to dribble.
 

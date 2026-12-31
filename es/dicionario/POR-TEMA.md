@@ -960,7 +960,7 @@
 | bosiri | panda |
 | proga | gorila |
 | dofaru | coyote |
-| vexari | mapache |
+| huxeproda | mapache |
 | preguru | comadreja, hurón |
 | viveri | erizo |
 | pruta | castor |
@@ -988,7 +988,7 @@
 | eheri | hiena |
 | proge | chimpancé |
 | dirora | orangután |
-| vunoru | tejón |
+| saseproda | tejón |
 | dosuru | topo |
 | bebira | tapir |
 | prugira | morsa |
@@ -1002,7 +1002,7 @@
 | sifara | cisne |
 | bevari | golondrina |
 | dofare | jaguar |
-| vunora | cebra |
+| sasepruve | cebra |
 | uyilara | camello |
 | derura | hipopótamo |
 | duhera | pulpo |
@@ -1023,6 +1023,8 @@
 | duheri | medusa |
 | dihoru | lagartija de pared, gecko |
 | yaneri | tero (ave) |
+| pragu | gorrión |
+| disoproda | caracol |
 
 ## Aparatos
 
@@ -1031,37 +1033,37 @@
 | vaka | refrigerador |
 | veke | estufa, cocina (el aparato) |
 | vaki | electrodoméstico |
-| vako | microondas |
+| yulevosu | microondas |
 | vaku | licuadora |
-| veka | calentador |
-| veki | ventilador |
-| veku | aire acondicionado |
+| eruvosu | calentador |
+| tilovosu | ventilador |
+| urevosu | aire acondicionado |
 | viko | electricidad |
-| vike | batería |
+| vikovuso | batería |
 | viki | aparato |
 | veko | cable eléctrico |
 | vekobi | electricista |
 | viku | enchufe |
-| voka | antena |
+| vakesodi | antena |
 | vake | radio (el aparato) |
-| voki | televisión |
+| vakesuko | televisión |
 | voko | cámara (de fotos) |
-| voku | micrófono |
+| hukovosu | micrófono |
 | vuka | impresora |
 | vukavi | imprimir |
-| vuke | monitor |
+| kanesuko | monitor |
 | vuki | periférico |
-| vuko | altavoz, parlante |
+| prekuvuso | altavoz, parlante |
 | vuku | audífonos |
 | ilkusi | interruptor |
-| pefa | aspiradora |
-| tato | despertador |
-| vikesi | cargador |
+| panovosu | aspiradora |
+| eritate | despertador |
+| vikovosu | cargador |
 | bezesi | dron |
 | vikosu | fusible |
 | vosisa | lavaplatos |
 | esosi | alargador eléctrico, extensión eléctrica |
-| nizo | cronómetro |
+| gubetate | cronómetro |
 | vetasa | reflector (la luz), foco |
 | hukosa | megáfono |
 | vukasu | cartucho de tinta |
@@ -1070,10 +1072,10 @@
 | vukusu | auriculares inalámbricos |
 | vuka pa visi | impresora 3D |
 | pafa | lavadora |
-| pafe | secadora |
+| pufi | secadora |
 | vakuso | exprimidor |
 | vikusi | clavija |
-| vokisu | control remoto, mando a distancia |
+| epaveyu | control remoto, mando a distancia |
 | tilova | aspa eólica |
 
 ## Apariencia
@@ -1164,11 +1166,11 @@
 | vala | equipaje |
 | vile | bolso, cartera |
 | vali | paquete, encomienda |
-| valo | bolsa de compras |
+| dopuvile | bolsa de compras |
 | valu | billetera |
-| vola | maleta |
+| vadevile | maleta |
 | vole | mochila |
-| voli | saco, costal |
+| voze | saco, costal |
 | volo | estuche |
 
 ## Calendario
@@ -1278,27 +1280,25 @@
 | dego | manija de puerta |
 | dega | techo, tejado |
 | degasu | alero |
-| dase | cielo raso |
+| dasa | cielo raso |
 | diho | pared |
 | dosu | suelo, piso |
 | dosudi | entablado, piso de madera |
 | dosuse | alfombra |
 | pefe | escoba |
-| pafo | plancha (para ropa) |
+| vibepaso | plancha (para ropa) |
 | dosuvi | barrer |
 | defu | torre |
 | dese | ático, desván |
 | dasi | piso (de un edificio) |
 | deso | entrepiso |
-| desu | sótano |
+| dosudumo | sótano |
 | disa | edificio |
 | diso | casa |
-| pragu | gorrión |
-| proti | caracol |
 | disosi | mueble, mobiliario |
 | duse | cama |
-| deza | colchón |
-| dezi | sábana |
+| duxa | colchón |
+| dusevoni | sábana |
 | deze | manta, cobija |
 | dezo | almohada |
 | dose | sofá |
@@ -1318,15 +1318,15 @@
 | desidi | galería, porche |
 | desidu | balcón |
 | duga | portón |
-| degu | bisagra |
+| desipaso | bisagra |
 | dato | ventana |
-| doga | vitral |
-| dogu | claraboya |
+| prikopide | vitral |
+| degadato | claraboya |
 | dusu | escalón |
 | eflisi | parapeto, pasamanos |
 | eruda | chimenea, hogar |
 | erusi | horno |
-| dogi | cortina |
+| datovoni | cortina |
 | iredi | dormitorio |
 | iresi | hamaca |
 | isadi | salida |
@@ -1334,8 +1334,8 @@
 | presidi | cocina |
 | presidu | despensa |
 | pozadi | chimenea (conducto de humo) |
-| zera | candelabro de techo, araña de luces |
-| zeri | lámpara, bombilla |
+| velizare | candelabro de techo, araña de luces |
+| vikozare | lámpara, bombilla |
 | zuro | vela |
 | zurodi | aplique de pared, candelero |
 | diga | tranca |
@@ -1350,7 +1350,7 @@
 | proyusi | tostadora |
 | pelidi | congelador |
 | pefo | esponja |
-| pefu | detergente, lavavajillas |
+| vosiprebi | detergente, lavavajillas |
 | irtadi | basurero, cubo de basura |
 | dimesi | inodoro, retrete |
 | aisedi | lavandería |
@@ -1358,19 +1358,19 @@
 | dimekopi | papel higiénico |
 | ikodoya | escritorio (el mueble) |
 | pofe | trapeador, fregona |
-| pefi | secador de piso |
+| dosupema | secador de piso |
 | adisusi | desinfectante |
 | sifasi | lavandina, lejía |
 | irbivasu | ratonera, trampa para ratones |
 | vibevuso | cesto de ropa |
 | protusepa | insecticida |
-| pefiki | artículo de limpieza |
+| aisevavo | artículo de limpieza |
 | pafi | detergente en polvo, jabón en polvo |
 | pafu | suavizante de ropa, suavizante |
-| pofa | trapo de piso |
-| pofi | paño de limpieza |
+| dosuvoni | trapo de piso |
+| aisevoni | paño de limpieza |
 | pofo | paño de cocina, repasador |
-| pofu | plumero |
+| panovavo | plumero |
 | doyasa | mantel |
 | doyase | mantel individual |
 | dusesa | litera |
@@ -1379,16 +1379,16 @@
 | dezesa | edredón |
 | dezosu | cojín |
 | dezosi | funda de almohada |
-| dogise | persiana |
-| zerire | lámpara de mesa |
-| zeriru | linterna |
+| datopabe | persiana |
+| zarevubo | lámpara de mesa |
+| vikozareru | linterna |
 | pefesi | recogedor |
 | dipo | muro |
 | dame | sala |
-| lafe | gancho |
+| lifa | gancho |
 | prolidi | glorieta (de jardín) |
 | vixa | tendedero |
-| vixe | percha, gancho de ropa |
+| vixu | percha, gancho de ropa |
 | vixavi | colgar |
 | befidi | fachada |
 | betaduse | cuna |
@@ -1845,29 +1845,29 @@
 
 | Palabra | Español |
 |---|---|
-| dade | losa |
-| dado | pilar |
+| pudodega | losa |
+| dadi | pilar |
 | dadu | hierro de obra |
-| deda | terminaciones de obra |
-| dedi | revestimiento |
-| dedivi | revestir |
+| duda | terminaciones de obra |
+| dihobuye | revestimiento |
+| dihobuyevi | revestir |
 | dedo | revoque |
-| dedu | argamasa |
+| pudopeda | argamasa |
 | dida | tanque de agua |
-| dide | canaleta |
+| teludave | canaleta |
 | didi | cañería |
-| dido | tubo, caño |
+| pilodave | tubo, caño |
 | didu | alcantarilla, desagüe |
-| doda | construcción |
+| dudi | construcción |
 | dode | remodelación |
 | dodevi | remodelar |
-| dodi | obra (lugar de construcción) |
-| dodu | demolición |
-| doduvi | demoler |
+| vovayodi | obra (lugar de construcción) |
+| dede | demolición |
+| dedevi | demoler |
 | sida | grava |
 | sidi | asfalto |
 | sidu | cal |
-| peta | escombros |
+| dipopetu | escombros |
 | vikodosa | escalera mecánica |
 
 ## Contexto
@@ -3664,24 +3664,24 @@
 |---|---|
 | vana | bordado |
 | vanavi | bordar |
-| vane | encaje |
+| yudovoni | encaje |
 | vani | costura |
 | vanibi | costurera, costurero, sastre |
 | vanidu | puntada |
 | vula | máquina de coser |
 | vale | aguja |
 | vuli | dedal |
-| vano | remiendo, parche |
-| vanovi | remendar |
+| vono | remiendo, parche |
+| vonovi | remendar |
 | vanu | rasgadura |
-| vena | cremallera, cierre de ropa |
+| pasosase | cremallera, cierre de ropa |
 | vene | hebilla |
-| veni | broche (de ropa) |
+| vibedesi | broche (de ropa) |
 | veno | botón de ropa |
 | venovi | abotonar |
 | vone | alfiler |
 | vina | jeans, pantalón de mezclilla |
-| vine | terciopelo |
+| bexivoni | terciopelo |
 | voni | tela, tejido |
 | vonibi | momia |
 | vonida | campamento |
@@ -3691,25 +3691,25 @@
 | voniso | fieltro |
 | vonisu | retazo |
 | vonivi | vestir |
-| vino | lino |
+| prilevoni | lino |
 | vinu | tejido de punto |
-| vona | escote |
+| bizoyudo | escote |
 | vini | molde |
 | venu | bolsillo |
-| vonu | dobladillo |
+| vonisube | dobladillo |
 | vuna | ropa colorida, colorido |
 | vuni | estampado |
-| vuno | raya |
-| vune | tela a cuadros |
+| vonisase | raya |
+| gimevoni | tela a cuadros |
 | vunu | lunares (estampado) |
-| ve vuno | a rayas, rayado |
+| ve vonisase | a rayas, rayado |
 | ve vuni | estampado |
 | volugeba | ovillo de lana |
 | vela | cuerda |
 | volu | hilo, alambre |
 | vele | cordel |
 | velo | hilo de coser |
-| velu | pelusa |
+| voluru | pelusa |
 
 ## Crimen
 
@@ -5147,7 +5147,7 @@
 | pa toni | actual |
 | pa vama | industrial |
 | pa viko | eléctrico |
-| pudo vosa | pileta de piedra |
+| pudo proxavosi | pileta de piedra |
 | posu priko | dorado |
 | pe igo | sin prisa, despacio |
 | pe mava | sin poder, indefenso |
@@ -5604,7 +5604,7 @@
 | atrikopidu | urna |
 | atrikopivi | votar |
 | mubu | ciudadano |
-| vabevi | coronar |
+| mobavubovi | coronar |
 | mata | reelección |
 | mati | mandato |
 | matu | renuncia |
@@ -5697,12 +5697,12 @@
 | Palabra | Español |
 |---|---|
 | direvavo | hacha |
-| vave | sierra |
+| pabevaso | sierra |
 | vavo | herramienta |
 | vavore | alicate, pinza |
 | vavu | destornillador |
 | vovara | mazo, almádena |
-| vaveru | serrucho |
+| pabevasoru | serrucho |
 | vavora | formón |
 | vavoro | cepillo de carpintero |
 | vavure | llave inglesa |
@@ -5710,8 +5710,8 @@
 | vavodu | caja de herramientas |
 | uvenasi | lija |
 | vara | arado |
-| vare | hoz |
-| varo | rastrillo |
+| preluvaso | hoz |
+| dorivavo | rastrillo |
 | varu | regadera (de jardín) |
 | varuvi | regar, irrigar |
 | varusa | manguera |
@@ -5720,24 +5720,24 @@
 
 | Palabra | Español |
 |---|---|
-| veva | pico (herramienta) |
+| pudovavo | pico (herramienta) |
 | veve | azada |
-| vevi | pala |
+| pedivavo | pala |
 | vevo | llana, cuchara de albañil |
-| vevu | espátula |
+| vavi | espátula |
 | viva | grúa |
 | vava | excavadora |
 | vivi | máquina de obra |
-| vivo | hormigonera |
+| pudovosu | hormigonera |
 | vivu | taladro |
 | pasopovi | soldadura |
 | pasopovibi | soldador |
 | pasopovivi | soldar |
 | vove | tornillo |
-| vovi | rosca |
+| xivosase | rosca |
 | vovo | tuerca |
-| vovu | encaje de piezas |
-| vovuvi | encajar |
+| osuyudo | encaje de piezas |
+| osuyudovi | encajar |
 | vuva | plomada |
 | vuvi | escuadra |
 | vuvu | nivel de burbuja |
@@ -5901,7 +5901,7 @@
 | prita | cigarra |
 | prito | mosca |
 | biseprotu | ciempiés |
-| pebudi | capullo (de insecto) |
+| prutodiso | capullo (de insecto) |
 | protutu | larva |
 | safiru | mariquita, catarina |
 | zarere | luciérnaga |
@@ -6031,7 +6031,7 @@
 | paya | diamante |
 | paye | perla |
 | payi | cristal |
-| payo | marfil |
+| bedupudo | marfil |
 | payu | mármol |
 | vila | collar |
 | veli | joya |
@@ -6070,15 +6070,15 @@
 | Palabra | Español |
 |---|---|
 | guma | cometa, papalote |
-| gume | globo |
+| puzegeba | globo |
 | gumo | juguete |
 | gumi | muñeca |
 | gumu | trompo |
 | gumisi | marioneta, títere |
 | gudu | yoyó |
 | pidegeba | canica, bolita |
-| gudo | tobogán |
-| gude | subibaja, balancín |
+| izodave | tobogán |
+| gumopabe | subibaja, balancín |
 | bovedi | cama elástica, trampolín |
 | gido | muñeco |
 
@@ -6273,12 +6273,12 @@
 | paba | tronco cortado |
 | disopabe | viga |
 | pabe | madera |
-| pabo | vara |
+| piba | vara |
 | pabu | ramita |
-| peba | lana |
+| pregivolu | lana |
 | pebe | algodón |
-| pebi | fibra |
-| pebu | seda |
+| prilevolu | fibra |
+| prutovolu | seda |
 | afisusi | tabla (de madera) |
 
 ## Marcador
@@ -6353,27 +6353,27 @@
 |---|---|
 | pama | plástico |
 | pema | goma, caucho, goma de borrar |
-| pemi | plastilina |
+| gumopeda | plastilina |
 | pemo | gel |
-| pemu | espuma |
+| prebipuze | espuma |
 
 ## Material de obra, pegamento y pintura
 
 | Palabra | Español |
 |---|---|
 | pava | concreto, hormigón |
-| pave | ladrillo |
+| pedipudo | ladrillo |
 | pavi | cerámica |
-| pavo | teja |
+| degapudo | teja |
 | pavu | azulejo |
 | povi | cera |
 | peve | resina |
-| pevi | pegamento |
+| piva | pegamento |
 | pevo | pintura (material), tinta |
-| pevu | barniz |
+| pabezare | barniz |
 | panosi | cemento |
 | pide | vidrio |
-| pemisi | yeso |
+| panopudo | yeso |
 | pavisi | porcelana |
 
 ## Mecánica
@@ -6809,7 +6809,7 @@
 | otixosi | botín |
 | vonibexi | peluca |
 | zedibito | alienígena, extraterrestre |
-| desuda | mazmorra, calabozo |
+| domihoma | mazmorra, calabozo |
 | efa deba | otro mundo, isekai |
 | egi ari | renacer, reaparecer |
 | ehehe | jaja |
@@ -6929,7 +6929,7 @@
 | proguki | primate |
 | prugaki | cetáceo |
 | priteki | arácnido |
-| protiki | molusco |
+| disoprodaki | molusco |
 | pruguki | crustáceo |
 | prenoki | cítrico |
 | pruneki | tubérculo |
@@ -7148,7 +7148,7 @@
 |---|---|
 | bevidi | mango (para agarrar), asa |
 | bitosi | estatua |
-| voxa | paraguas |
+| teluvubo | paraguas |
 | erusa | caldera |
 | gudi | columpio |
 | gaxo | premio, trofeo |
@@ -7160,9 +7160,9 @@
 | opesu | argolla |
 | priledu | maceta, florero |
 | udasi | bandeja |
-| vule | tijera |
+| kopivaso | tijera |
 | vasa | baúl, cofre |
-| vase | balde, cubeta |
+| vusa | balde, cubeta |
 | vuso | caja |
 | vaho | botella |
 | vasu | lata, frasco |
@@ -7179,16 +7179,16 @@
 | pilokena | colador fino |
 | pilokenavi | colar |
 | veso | pava, hervidor |
-| vesu | tetera |
+| prisovaho | tetera |
 | vosu | máquina |
 | vova | martillo |
 | visi | objeto, pieza |
 | veyu | llave |
-| degi | cerradura |
+| veyuyudo | cerradura |
 | veyusi | llavero |
 | vive | clavo (metal) |
 | vivevi | clavar |
-| vosa | tazón |
+| proxavosi | tazón |
 | vosi | plato |
 | vasi | taza |
 | vesa | vaso |
@@ -7205,7 +7205,7 @@
 | lafi | imán |
 | niza | balanza, báscula |
 | polosi | embudo |
-| vasesa | barril |
+| vahosa | barril |
 | zere | antorcha |
 | presivavo | cubiertos |
 | asuvavo | abridor, abrelatas |
@@ -7213,10 +7213,10 @@
 | buhisu | pajita, popote, sorbete |
 | pugesu | encendedor |
 | sikesi | portarretratos |
-| viye | binoculares, prismáticos |
+| epabosi | binoculares, prismáticos |
 | busopide | lupa |
 | puyotate | reloj de arena |
-| voxu | abanico |
+| tilokopi | abanico |
 | zurovolu | mecha de vela |
 | vusu | palillo de dientes, mondadientes |
 | vasosu | navaja, cortaplumas |
@@ -7228,7 +7228,7 @@
 | vesasa | jarra |
 | pogivehi | guante de cocina |
 | xakopabe | asta de bandera |
-| lafo | goma elástica, elástico |
+| pemavulo | goma elástica, elástico |
 | vusoki | recipiente |
 | vasiki | vajilla |
 | vivese | grapa |
@@ -7282,7 +7282,7 @@
 | praposi | anzuelo |
 | guda | carrusel, calesita |
 | gemixivo | noria, rueda de la fortuna |
-| kepudi | taquilla, boletería |
+| asikopidi | taquilla, boletería |
 | bisegoma | ballet |
 | ohibi | payaso |
 
@@ -7352,7 +7352,7 @@
 | tunename | cuota mensual, mensualidad |
 | namekopi | boleta de pago |
 | vadename | flete, gastos de envío |
-| kepi pa naye | tarjeta de débito |
+| kopo pa naye | tarjeta de débito |
 | napihi | cheque |
 
 ## Paisaje
@@ -7390,23 +7390,23 @@
 | Palabra | Español |
 |---|---|
 | kapa | diploma |
-| kape | certificado |
+| ikekopi | certificado |
 | kapi | currículum |
 | kepo | formulario |
 | kapu | solicitud |
 | kapuvi | solicitar |
-| kepa | pasaporte |
+| dabekahe | pasaporte |
 | kepe | visa |
-| kepi | tarjeta |
-| kepu | boleto de entrada |
+| kopo | tarjeta |
+| asikopi | boleto de entrada |
 | kipa | enciclopedia |
-| kipe | diccionario |
+| kuhokahe | diccionario |
 | kipi | manual (libro) |
-| kipo | tutorial |
+| ekidave | tutorial |
 | kipu | instrucción |
 | kopi | papel |
 | kupa | esquema |
-| kupe | diagrama |
+| kimeseki | diagrama |
 | kupi | gráfico |
 | kapo | mapa |
 | debakapo | mapamundi |
@@ -8439,11 +8439,11 @@
 |---|---|
 | ofrisu | corbatín, moño (de ropa) |
 | vaba | casco |
-| vabe | corona |
+| mobavubo | corona |
 | vubo | sombrero |
-| vabo | gorra |
+| durevubo | gorra |
 | vabu | cuello (de ropa) |
-| veba | bufanda |
+| bizovoni | bufanda |
 | vebe | manga (de ropa) |
 | vehi | guante |
 | vebo | cinturón |
@@ -8451,38 +8451,38 @@
 | viba | abrigo, saco |
 | bifevibe | camisa |
 | vibe | ropa, vestuario |
-| daze | ropero |
+| vibedumo | ropero |
 | vibedu | probador |
-| vibo | delantal |
+| presivibe | delantal |
 | vibu | chaleco |
-| voba | vestido |
+| vabi | vestido |
 | xivovibe | falda |
 | vobi | pantalón |
 | vobo | pantalón corto, short |
-| vobu | ropa interior |
+| buyevibe | ropa interior |
 | vuba | bota |
-| vube | zapatilla deportiva, tenis (calzado) |
+| gubevebu | zapatilla deportiva, tenis (calzado) |
 | vebu | zapato |
 | vebuvi | calzar |
 | vubi | sandalia, chancleta |
 | vubu | media, calcetín |
 | viha | poncho |
-| vihe | chaqueta |
+| tilovibe | chaqueta |
 | vihi | ropa de abrigo, suéter |
-| viho | sudadera |
+| gubevibe | sudadera |
 | vihu | chal |
-| veha | blusa |
+| bohuvibe | blusa |
 | vehe | camiseta |
 | veho | camiseta sin mangas |
-| voha | sostén, brasier |
+| bofuvibe | sostén, brasier |
 | voho | calzoncillo |
-| vohu | calzón, bragas |
+| buyevobi | calzón, bragas |
 | vuha | traje de baño de una pieza |
-| vuhe | bikini |
+| yoluvibe | bikini |
 | vuhi | ropa de baño |
 | vuhu | bañador de hombre |
 | vaha | gorro |
-| vahe | capucha |
+| bosavibe | capucha |
 | vahi | pañuelo |
 | vahu | velo |
 | anixusa | bombacha de gaucho |
@@ -8556,7 +8556,7 @@
 | Palabra | Español |
 |---|---|
 | xako | bandera |
-| xake | franja, pancarta |
+| sasevoni | franja, pancarta |
 | xaki | cartel, afiche |
 | xeko | credencial, gafete |
 | xaku | calcomanía |
@@ -8789,11 +8789,11 @@
 | Palabra | Español |
 |---|---|
 | vuxa | telar |
-| vuxe | tejido con agujas |
-| vuxevi | tejer con agujas |
+| valevoni | tejido con agujas |
+| valevonivi | tejer con agujas |
 | vuxi | tejeduría |
 | vuxivi | tejer |
-| vuxo | crochet, ganchillo |
+| boxuvoni | crochet, ganchillo |
 
 ## Temperamento
 
@@ -8973,9 +8973,9 @@
 | yapivi | hacer fila |
 | ponivi | apilar, amontonar |
 | kopivi | envolver en papel |
-| pevivi | pegar con pegamento |
+| pivavi | pegar con pegamento |
 | vovavi | martillar |
-| vavevi | serruchar, aserrar |
+| pabevasovi | serruchar, aserrar |
 | ikodi | oficina |
 
 ## Trajes y accesorios
@@ -8983,13 +8983,13 @@
 | Palabra | Español |
 |---|---|
 | vaxa | uniforme |
-| vaxe | disfraz |
+| gemivibe | disfraz |
 | vaxi | traje |
-| vaxo | pijama |
+| dusevibe | pijama |
 | vaxu | trapo |
-| vexa | máscara |
+| befivibe | máscara |
 | vexe | anteojos, lentes |
-| vexi | accesorio |
+| vibeveli | accesorio |
 | vexo | corbata |
 | vilasu | colgante |
 | durepide | gafas de sol, lentes de sol |
@@ -9125,8 +9125,8 @@
 | vidovodi | transbordador, ferri |
 | bisevodu | patín del diablo, monopatín |
 | bezodi | pista de aterrizaje |
-| volavi | hacer la maleta, empacar |
-| usi vola | deshacer la maleta, desempacar |
+| vadevilevi | hacer la maleta, empacar |
+| usi vadevile | deshacer la maleta, desempacar |
 | deyovi | chocar, colisionar |
 | xuvovi | derrapar, patinar con el auto |
 | izesa | cohete |
@@ -9252,15 +9252,15 @@
 | dama | palacio |
 | domi | castillo |
 | dami | residencia |
-| damo | apartamento, departamento |
-| damosi | condominio |
+| dima | apartamento, departamento |
+| dimasi | condominio |
 | damu | cabaña |
 | demu | hotel |
 | deme | posada |
-| demi | alojamiento |
+| duma | alojamiento |
 | demo | refugio |
 | dimu | choza |
-| doma | salón, sala principal |
+| damesa | salón, sala principal |
 | dimi | ambiente (de la casa) |
 | dumo | cuarto, habitación |
 | dime | baño (cuarto de baño) |

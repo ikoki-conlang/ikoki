@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Lugar e matéria.
 | **O** | *dopa* churrascaria | *dope* pizzaria | *dopi* restaurante | *dopo* lanchonete | *dopu* mercado, feira |
 | **U** | *dupa* confeitaria | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palavras maiores:** *dapusi* banca, *dipebi* padeiro, *dipubi* açougueiro, *dopubamo* direito do consumidor, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopusi* estabelecimento, *dupabi* confeiteiro, *dupebi* fabricante.
+**Palavras maiores:** *dapusi* banca, *dipebi* padeiro, *dipopetu* entulho, *dipubi* açougueiro, *dopubamo* direito do consumidor, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopusi* estabelecimento, *dopuvile* sacola, *dupabi* confeiteiro, *dupebi* fabricante.
 
 ## D-K: Escola: os lugares
 
@@ -89,7 +89,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -97,13 +97,13 @@ Lugar e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dama* palácio | *dame* sala | *dami* residência | *damo* apartamento | *damu* cabana |
-| **E** |  | *deme* pousada | *demi* alojamento | *demo* abrigo | *demu* hotel |
-| **I** |  | *dime* banheiro | *dimi* cômodo |  | *dimu* barraco |
-| **O** | *doma* salão, sala principal |  | *domi* castelo |  |  |
-| **U** |  |  |  | *dumo* quarto |  |
+| **A** | *dama* palácio | *dame* sala | *dami* residência |  | *damu* cabana |
+| **E** |  | *deme* pousada |  | *demo* abrigo | *demu* hotel |
+| **I** | *dima* apartamento | *dime* banheiro | *dimi* cômodo |  | *dimu* barraco |
+| **O** |  |  | *domi* castelo |  |  |
+| **U** | *duma* alojamento |  |  | *dumo* quarto |  |
 
-**Palavras maiores:** *damosi* condomínio, *dimekopi* papel higiênico, *dimesi* vaso sanitário.
+**Palavras maiores:** *damesa* salão, sala principal, *dimasi* condomínio, *dimekopi* papel higiênico, *dimesi* vaso sanitário, *domihoma* masmorra, calabouço.
 
 ## D-G: Lugares de esporte
 
@@ -112,12 +112,11 @@ Lugar e ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daga* estádio | *dage* piscina | *dagi* quadra | *dago* academia de ginástica |  |
-| **E** | *dega* telhado | *dege* ginásio | *degi* fechadura | *dego* maçaneta | *degu* dobradiça |
+| **E** | *dega* telhado | *dege* ginásio |  | *dego* maçaneta |  |
 | **I** | *diga* tranca |  | *digi* cadeado |  | *digu* trinco |
-| **O** | *doga* vitral |  | *dogi* cortina |  | *dogu* claraboia |
 | **U** | *duga* portão |  |  |  |  |
 
-**Palavras maiores:** *degari* jabuti, *degasu* beiral, *dogise* persiana.
+**Palavras maiores:** *degadato* claraboia, *degapudo* telha, *degari* jabuti, *degasu* beiral.
 
 ## D-T: Janela
 
@@ -126,6 +125,8 @@ Lugar e tempo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *dato* janela |  |
+
+**Palavras maiores:** *datopabe* persiana, *datovoni* cortina.
 
 ## D-V: Vias
 
@@ -152,7 +153,7 @@ Lugar e vida.
 | **O** | *dora* céu |  | *dori* folha |  |  |
 | **U** |  | *dure* sol |  | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *darihi* paisagem, *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivile* sachê de chá, sachê, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durori* truta.
+**Palavras maiores:** *darihi* paisagem, *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivavo* ancinho, rastelo, *dorivile* sachê de chá, sachê, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durevubo* boné, *durori* truta.
 
 ## D-S: Partes da casa
 
@@ -160,13 +161,13 @@ Lugar e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dase* teto | *dasi* andar, piso de prédio | *daso* cadeira | *dasu* banqueta, banco de sentar |
-| **E** |  | *dese* sótão | *desi* porta | *deso* mezanino | *desu* porão |
+| **A** | *dasa* teto |  | *dasi* andar, piso de prédio | *daso* cadeira | *dasu* banqueta, banco de sentar |
+| **E** |  | *dese* sótão | *desi* porta | *deso* mezanino |  |
 | **I** | *disa* prédio, edifício |  |  | *diso* casa |  |
 | **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
 | **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dusesa* beliche.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -180,7 +181,7 @@ Lugar e fala.
 | **O** |  | *dohe* cartório |  | *doho* agência |  |
 | **U** | *duha* banco, de dinheiro | *duhe* mar | *duhi* instituição, órgão público |  | *duhu* guichê |
 
-**Palavras maiores:** *dahabi* senador, *dihohi* grafite, pichação, *dihoru* lagartixa, *duhahi* depósito bancário, *duhasi* caixa eletrônico, *duheba* almirante, *duhebu* pirata, *duhehi* concha do mar, *duhepabe* prancha de surfe, prancha, *duhera* polvo, *duhere* lagosta, *duheri* água-viva, *duheru* estrela-do-mar, *duheva* marinha, *duhevade* cruzeiro, viagem de navio, *duhisi* instituto.
+**Palavras maiores:** *dahabi* senador, *dihobuye* revestimento, *dihobuyevi* revestir, *dihohi* grafite, pichação, *dihoru* lagartixa, *duhahi* depósito bancário, *duhasi* caixa eletrônico, *duheba* almirante, *duhebu* pirata, *duhehi* concha do mar, *duhepabe* prancha de surfe, prancha, *duhera* polvo, *duhere* lagosta, *duheri* água-viva, *duheru* estrela-do-mar, *duheva* marinha, *duhevade* cruzeiro, viagem de navio, *duhisi* instituto.
 
 ## D-N: Completude
 
@@ -196,12 +197,13 @@ Lugar e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *dade* laje |  | *dado* pilar | *dadu* ferragem de obra |
-| **E** | *deda* acabamento de obra |  | *dedi* revestimento | *dedo* reboco | *dedu* argamassa |
-| **I** | *dida* caixa d'água | *dide* calha | *didi* encanamento | *dido* cano | *didu* esgoto |
-| **O** | *doda* construção | *dode* reforma | *dodi* canteiro de obras |  | *dodu* demolição |
+| **A** |  |  | *dadi* pilar |  | *dadu* ferragem de obra |
+| **E** |  | *dede* demolição |  | *dedo* reboco |  |
+| **I** | *dida* caixa d'água |  | *didi* encanamento |  | *didu* esgoto |
+| **O** |  | *dode* reforma |  |  |  |
+| **U** | *duda* acabamento de obra |  | *dudi* construção |  |  |
 
-**Palavras maiores:** *dedivi* revestir, *dodevi* reformar, *doduvi* demolir.
+**Palavras maiores:** *dedevi* demolir, *dodevi* reformar.
 
 ## D-L: Posição no espaço
 
@@ -226,7 +228,7 @@ Lugar e lado.
 | **A** | *daxa* estância | *daxe* fazenda | *daxi* propriedade rural | *daxo* chácara, sítio | *daxu* roça, lavoura |
 | **I** | *dixa* pasto |  | *dixi* estrebaria, estábulo | *dixo* chiqueiro | *dixu* galinheiro |
 | **O** | *doxa* silo | *doxe* celeiro |  |  |  |
-| **U** |  |  | *duxi* curral | *duxo* lago |  |
+| **U** | *duxa* colchão |  | *duxi* curral | *duxo* lago |  |
 
 **Palavras maiores:** *daxabi* gaúcho, *duxoboru* malária.
 
@@ -249,8 +251,8 @@ Lugar e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daza* armário | *daze* guarda-roupa | *dazi* estante | *dazo* prateleira | *dazu* gaveta |
-| **E** | *deza* colchão | *deze* manta, cobertor | *dezi* lençol | *dezo* travesseiro |  |
+| **A** | *daza* armário |  | *dazi* estante | *dazo* prateleira | *dazu* gaveta |
+| **E** |  | *deze* manta, cobertor |  | *dezo* travesseiro |  |
 | **I** |  |  | *dizi* destino da alma |  |  |
 
 **Palavras maiores:** *dazusa* cômoda, *dazusu* criado-mudo, *dezesa* edredom, *dezosi* fronha, *dezosu* almofada.

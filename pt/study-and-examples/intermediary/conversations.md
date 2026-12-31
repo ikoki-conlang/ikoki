@@ -30,7 +30,7 @@
 | Sa une tona. Tade to ulko dire, zes veko. | Há três horas. A tempestade derrubou uma árvore, em cima do cabo. |
 | Uku viko te eyi, tizi? | A eletricidade vai voltar, hoje? |
 | Hi. Hu ake uku bo eti evu. | Talvez. Não sei se eles já trabalham. |
-| Vike pa bam kalo gi oro ve usila. | A bateria do meu telefone está quase vazia. |
+| Vikovuso pa bam kalo gi oro ve usila. | A bateria do meu telefone está quase vazia. |
 | Aina di. Kre zuro. | Economize-a. Eu tenho velas. |
 | Igli. Pe viko, nim egi bri zedi. | Obrigado. Sem eletricidade, a gente volta a ver as estrelas. |
 
@@ -59,7 +59,7 @@
 | Eke gi fe aminu? | Qual é mais barato? |
 | Mabovido. Lo veda gi fe abivu. | O ônibus. Mas o avião é mais rápido. |
 | Le, mabovido. Ba gle bosivi dave. | Então, ônibus. Eu gosto de olhar a estrada. |
-| Uku ba ma uda uni vola? | Posso levar duas malas? |
+| Uku ba ma uda uni vadevile? | Posso levar duas malas? |
 | Ha, li bo hu gi asizu. Afimu vade! | Sim, se elas não forem pesadas. Boa viagem! |
 
 ## Dar uma opinião
@@ -128,9 +128,9 @@
 
 | ikoki | Português |
 |---|---|
-| Pefa gi oxido. | O aspirador está quebrado. |
+| Panovosu gi oxido. | O aspirador está quebrado. |
 | Le kro pefe. | Então use a vassoura. |
-| Emu pefo la pefu. | Preciso de uma esponja e de detergente. |
+| Emu pefo la vosiprebi. | Preciso de uma esponja e de detergente. |
 | Bazi da pi irtadi. | Jogue isso na lixeira. |
 | Te ponivi kahe. | Eu vou empilhar os livros. |
 | Ve ave, mu bisevi pi vuso. | Cuidado, não tropece na caixa. |
@@ -142,7 +142,7 @@
 | Afimu eto. Kre atrihi. | Boa noite. Eu tenho uma reserva. |
 | Bem kohi gi ke? | Qual é o seu nome? |
 | Uku dumo kre kena pe volu? | O quarto tem rede sem fio? |
-| Ha. Kenu gi pi kepi. | Sim. A senha está no cartão. |
+| Ha. Kenu gi pi kopo. | Sim. A senha está no cartão. |
 | Mi atrivi uno fe eto. | Eu quero reservar mais uma noite. |
 | Dimekopi to ita. | O papel higiênico acabou. |
 
@@ -154,7 +154,7 @@
 | Dufodi gi ki? | Onde é a alfândega? |
 | Uta asidi, xo. | Depois da recepção, à esquerda. |
 | Izeti agi si tona onu. | O embarque começa às nove. |
-| To udi vikesi pa kalo. | Eu perdi o carregador do celular. |
+| To udi vikovosu pa kalo. | Eu perdi o carregador do celular. |
 | Iri depi ape ada. | Tem uma loja perto daqui. |
 
 ## Com o bebê
@@ -194,10 +194,10 @@
 | ikoki | Português |
 |---|---|
 | Ba edi teluvibe. | Eu procuro uma capa de chuva. |
-| Da gi ve vuno, la do gi sofi. | Esta é listrada, e aquela é azul. |
+| Da gi ve vonisase, la do gi sofi. | Esta é listrada, e aquela é azul. |
 | Uku ba ma vohevi di? | Posso experimentar? |
 | Durepide gi unima. | Os óculos de sol são caros. |
-| Uku apli kepi pa nave? | O senhor aceita cartão de crédito? |
+| Uku apli kopo pa nave? | O senhor aceita cartão de crédito? |
 | Ha. Uku mi vi ba kopivi di? | Sim. Quer que eu embrulhe? |
 
 ## No escritório
@@ -257,10 +257,10 @@
 | ikoki | Português |
 |---|---|
 | Emu vova la uvenasi. | Eu preciso de um martelo e de uma lixa. |
-| Ve uno, vavevi afisusi. | Primeiro, serre a tábua. |
+| Ve uno, pabevasovi afisusi. | Primeiro, serre a tábua. |
 | Ve ave, dosu gi ulipa. | Cuidado, o chão está escorregadio. |
 | Kro pofe, emo. | Passe o esfregão, por favor. |
-| Pevi ite gi apilu. | A cola ainda está pegajosa. |
+| Piva ite gi apilu. | A cola ainda está pegajosa. |
 | Uku da seda gi apinu lu unipa? | Este muro é maciço ou oco? |
 
 ## No casamento
@@ -289,7 +289,7 @@
 
 | ikoki | Português |
 |---|---|
-| Uku mi eda pu gudo lu gude? | Você quer ir no escorregador ou na gangorra? |
+| Uku mi eda pu izodave lu gumopabe? | Você quer ir no escorregador ou na gangorra? |
 | Ba mi gudi! | Eu quero o balanço! |
 | Bam gudu to uvi. | Meu ioiô quebrou. |
 | Mu boye. Kre primo. | Não chore. Eu tenho um pirulito. |
@@ -310,11 +310,11 @@
 
 | ikoki | Português |
 |---|---|
-| Uku eti to volavi? | Você já fez a mala? |
+| Uku eti to vadevilevi? | Você já fez a mala? |
 | Oro. Ine adituvaho. | Quase. Falta a garrafa térmica. |
-| Ukri viye la vasosu. | Leve o binóculo e o canivete. |
+| Ukri epabosi la vasosu. | Leve o binóculo e o canivete. |
 | Vasosu hu ma eda pi veda. | O canivete não pode ir no avião. |
-| Le ukri ufu viye. | Então leve só o binóculo. |
+| Le ukri ufu epabosi. | Então leve só o binóculo. |
 
 ## No restaurante
 
@@ -344,7 +344,7 @@
 |---|---|
 | Duhasi gi ki? | Onde fica o caixa eletrônico? |
 | Epe desi. | Ao lado da porta. |
-| Bam kepi pa naye hu gevovi. | Meu cartão de débito não funciona. |
+| Bam kopo pa naye hu gevovi. | Meu cartão de débito não funciona. |
 | Uku kre bem kohikopi? | Você tem a carteira de identidade? |
 | Ha. La ba mi nayehi. | Sim. Eu também quero o extrato bancário. |
 | Ada di gi. Kemu po uriha koha la koxo. | Aqui está. Cuidado com notícia falsa e com golpes. |
@@ -432,7 +432,7 @@
 | Uku vadename gi pe name? | O frete é grátis? |
 | Hu, lo nimo kre aihihi. | Não, mas o produto tem garantia. |
 | Uku apli tra Bitikoini? | Você aceita bitcoin? |
-| Ufu kepi lu namekopi. | Só cartão ou boleto. |
+| Ufu kopo lu namekopi. | Só cartão ou boleto. |
 | Vali to adi tizi. | A encomenda chegou hoje. |
 | Bri sasekoni pi novakopi. | Veja o código de barras na nota fiscal. |
 
@@ -454,6 +454,6 @@
 | Pefe gi ki? | Onde está a vassoura? |
 | Yos desi, epe petu. | Atrás da porta, ao lado do lixo. |
 | Ba gi avevu. Uku ma evi? | Estou muito ocupado. Você pode ajudar? |
-| Ha. Aisu dezi pi daza. | Sim. Ponha o lençol no armário. |
-| La vule? | E a tesoura? |
+| Ha. Aisu dusevoni pi daza. | Sim. Ponha o lençol no armário. |
+| La kopivaso? | E a tesoura? |
 | Pi dazu, epe kuke. | Na gaveta, ao lado da caneta. |

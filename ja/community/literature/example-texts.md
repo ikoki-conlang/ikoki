@@ -226,7 +226,7 @@
 | Bi kre buba. | 彼女には娘がいます。 | She has a daughter. |
 | Bi gorivi goge. | 彼女はピアノを弾きます。 | She plays the piano. |
 | Bi evu pi diye. | 彼女は病院で働いています。 | She works at the hospital. |
-| Bi to ikri safi voba. | 彼女は赤いドレスを買いました。 | She bought a red dress. |
+| Bi to ikri safi vabi. | 彼女は赤いドレスを買いました。 | She bought a red dress. |
 | Bi kre ugiba. | 彼女は怒っています。 | She is angry. |
 | Bi kla adi ito. | 彼女はいつも早く着きます。 | She always arrives early. |
 | Bi klu buhi priso. | 彼女はコーヒーを決して飲みません。 | She never drinks coffee. |
@@ -282,7 +282,7 @@
 | Da gi afehu. | これはとても重要です。 | This is very important. |
 | Da gi bam boli. | こちらは私の息子です。 | This is my son. |
 | Vofi pri ogi. | 乗客が待っています。 | The passenger is waiting. |
-| Vofi to ika vola. | 乗客がスーツケースを忘れました。 | The passenger forgot the suitcase. |
+| Vofi to ika vadevile. | 乗客がスーツケースを忘れました。 | The passenger forgot the suitcase. |
 | Vido gi pe pelu. | 車はガソリンがありません。 | The car is out of gas. |
 | Sekikuho gi safi. | 信号は赤です。 | The traffic light is red. |
 | Ope xe pi debo. | 角を右に曲がって。 | Turn right at the corner. |
@@ -315,7 +315,7 @@
 | Dosu pa presidi gi usida. | 台所の床は汚いです。 | The kitchen floor is dirty. |
 | Bam dumo gi usina la usiba. | 私の寝室は小さくて暗いです。 | My bedroom is small and dark. |
 | Vuso gi usila. | 箱は空です。 | The box is empty. |
-| Voli gi asezu. | かばんはとても重いです。 | The bag is very heavy. |
+| Voze gi asezu. | かばんはとても重いです。 | The bag is very heavy. |
 | Goge gi utifa. | ピアノは古いです。 | The piano is old. |
 | Ba ike afitu kihe. | 私は新しい言語を学んでいます。 | I am learning a new language. |
 | Ba iko na ote. | 私は毎日書きます。 | I write every day. |
@@ -490,7 +490,7 @@
 | To ika valu pi diso. | 家に財布を忘れました。 | I forgot my wallet at home. |
 | Mabovido egi gi ve ota. | バスがまた遅れています。 | The bus is late again. |
 | Oko namenesu da bifevibe? | このシャツはいくらですか？ | How much does this shirt cost? |
-| Uku ma evi ba po da vola? | このスーツケースを手伝ってもらえますか？ | Can you help me with this suitcase? |
+| Uku ma evi ba po da vadevile? | このスーツケースを手伝ってもらえますか？ | Can you help me with this suitcase? |
 | Ope xe pi ado debo. | 次の角を右に曲がって。 | Turn right at the next corner. |
 | Li telu izu, abo ge pi diso. | 雨が降ったら、私たちは家にいます。 | If it rains, we stay home. |
 | Pri edi veyu pa vido. | 車のかぎを探しています。 | I am looking for the car key. |
@@ -499,7 +499,7 @@
 | Hu imu ire ko gi aditu. | 暑いと眠れません。 | I can't sleep when it is hot. |
 | Sa oko tine be afli ada? | いつからここに住んでいますか？ | How long have you lived here? |
 | Ba afli ada sa duno tonu. | 十年前からここに住んでいます。 | I have lived here for ten years. |
-| Bam kalo to ge pe vike. | 電話の電池が切れました。 | My phone ran out of battery. |
+| Bam kalo to ge pe vikovuso. | 電話の電池が切れました。 | My phone ran out of battery. |
 | Be dro me gro uve. | 少し休んだほうがいいですよ。 | You should rest a little. |
 | Ba klu to bavu uno iki da afimu bru presi. | こんなにおいしい食べ物は食べたことがありません。 | I have never eaten such tasty food. |
 | Ka to irfu desi osivo? | だれがドアを開けっぱなしにしましたか？ | Who left the door open? |
@@ -541,7 +541,7 @@
 |---|---|---|
 | Presa pa pruni. | にんじんケーキ。 | Carrot cake. |
 | Priya pi vaku une pruni, una prufo la uno vasi pa pule. | にんじん三本、卵四個、油カップ一杯をミキサーにかけます。 | Blend three carrots, four eggs and a cup of oil in the blender. |
-| Aisu seli pi vosa. | 生地をボウルに入れます。 | Put the mixture in a bowl. |
+| Aisu seli pi proxavosi. | 生地をボウルに入れます。 | Put the mixture in a bowl. |
 | Osu uni vasi pa promu la uni pa prafa. | 砂糖カップ二杯と小麦粉カップ二杯を加えます。 | Add two cups of sugar and two of flour. |
 | Priyi pe igo su ge anivu. | なめらかになるまで、ゆっくり混ぜます。 | Stir slowly until it is smooth. |
 | Ifa, aisu viseru pa prafu. | 最後に、ベーキングパウダーをスプーン一杯入れます。 | Last, add a spoon of baking powder. |
@@ -605,7 +605,7 @@
 | Be ma iga ada si. | ここで止まっていいですよ。 | You can stop right here. |
 | Xiva gi ve iga alu deyo. | 事故で道が止まっています。 | The traffic is stopped because of an accident. |
 | Namenesu pa vade to gi duni tra Heali. | 料金は二十レアルでした。 | The trip cost twenty reais. |
-| Uku apli kepi? | カードは使えますか？ | Do you accept cards? |
+| Uku apli kopo? | カードは使えますか？ | Do you accept cards? |
 | Ba eda epo fe uxisa dave. | いちばん短い道を通ります。 | I take the shortest way. |
 | Uku bato efo utida puze lu osivo dato? | お客さま、冷房と窓を開けるのと、どちらがいいですか？ | Do you prefer cold air or an open window, sir? |
 | Aisu vebo, emo. | シートベルトを締めてください。 | Put on your seat belt, please. |
@@ -923,13 +923,13 @@
 | Xedi kla gi pi goli uta xeda. | アンパッサンは、いつも二マス進んだ直後の手です。 | En passant is always on the move after the two-square advance. |
 | Pi ifa xadu, vami gulevi: di ga boti. | 最後の段で、ポーンは昇格します：クイーンになります。 | On the last rank, the pawn is promoted: it becomes a queen. |
 
-## 工事現場と整備工場 · Doda
+## 工事現場と整備工場 · Dudi
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Vope osu pave la dedu. | 職人がれんがとモルタルを合わせます。 | The bricklayer joins brick and mortar. |
+| Vope osu pedipudo la pudopeda. | 職人がれんがとモルタルを合わせます。 | The bricklayer joins brick and mortar. |
 | Vuva ihi uku diho gi afisu. | 下げ振りは、壁がまっすぐかどうかを教えます。 | The plumb line tells whether the wall is straight. |
-| Pilobi ivu dido zos pribi. | 配管工が流しの下の管を直します。 | The plumber repairs the pipe under the sink. |
+| Pilobi ivu pilodave zos pribi. | 配管工が流しの下の管を直します。 | The plumber repairs the pipe under the sink. |
 | Vido hu iga: vitu kre uhiba. | 車が止まりません：ブレーキに欠陥があります。 | The car does not stop: the brake has a defect. |
 | Vopo aifu xuvu la xove. | 整備士がショックアブソーバーとベルトを交換します。 | The mechanic changes the shock absorber and the belt. |
 | Utifa diso ga okidi. | 古い家が図書館になります。 | The old house becomes a library. |
@@ -958,7 +958,7 @@
 | Vibe ite gi aliyu: vixavi di pi vixa. | 服はまだぬれています：物干しにかけて。 | The clothes are still wet: hang them on the clothesline. |
 | Tilo to pifo bifevibe. | 風がシャツを乾かしました。 | The wind dried the shirt. |
 | Te anivuvi vobi atu isa. | 出かける前に、ズボンにアイロンをかけます。 | I am going to iron the pants before going out. |
-| Vanibi vanovi vanu pa xivovibe. | 仕立て屋がスカートの破れを繕います。 | The seamstress mends the tear in the skirt. |
+| Vanibi vonovi vanu pa xivovibe. | 仕立て屋がスカートの破れを繕います。 | The seamstress mends the tear in the skirt. |
 | Pi tedu, bi vonivi viha la anixusa. | 冬、彼はポンチョとガウチョのズボンを身につけます。 | In winter, he wears a poncho and gaucho trousers. |
 
 ## 牧場 · Daxa
@@ -1122,7 +1122,7 @@
 | Sa une tona. Tade to ulko dire, zes veko. | 三時間前からです。嵐で木が電線の上に倒れました。 | For three hours. The storm knocked down a tree, on top of the cable. |
 | Uku viko te eyi, tizi? | 今日、電気は戻りますか？ | Will the electricity come back, today? |
 | Hi. Hu ake uku bo eti evu. | たぶん。もう作業しているかどうかはわかりません。 | Maybe. I don't know if they are already working. |
-| Vike pa bam kalo gi oro ve usila. | 電話の電池がほとんどありません。 | My phone battery is almost empty. |
+| Vikovuso pa bam kalo gi oro ve usila. | 電話の電池がほとんどありません。 | My phone battery is almost empty. |
 | Aina di. Kre zuro. | 節約して。ろうそくがあります。 | Save it. I have candles. |
 | Igli. Pe viko, nim egi bri zedi. | ありがとう。電気がないと、また星が見えますね。 | Thank you. Without electricity, we see the stars again. |
 
@@ -1151,7 +1151,7 @@
 | Eke gi fe aminu? | どちらが安いですか？ | Which one is cheaper? |
 | Mabovido. Lo veda gi fe abivu. | バスです。でも飛行機のほうが速いです。 | The bus. But the plane is faster. |
 | Le, mabovido. Ba gle bosivi dave. | では、バスで。道を見るのが好きなんです。 | Then, the bus. I like to look at the road. |
-| Uku ba ma uda uni vola? | スーツケースを二つ持っていけますか？ | Can I take two suitcases? |
+| Uku ba ma uda uni vadevile? | スーツケースを二つ持っていけますか？ | Can I take two suitcases? |
 | Ha, li bo hu gi asizu. Afimu vade! | はい、重くなければ。よい旅を！ | Yes, if they are not heavy. Have a good trip! |
 
 ## 会話 · 意見を言う

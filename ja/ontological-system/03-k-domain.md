@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -52,13 +52,13 @@ _バージョン0.062a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kapa* 卒業証書、学位記 | *kape* 証明書、修了証 | *kapi* 履歴書 | *kapo* 地図 | *kapu* 申請書 |
-| **E** | *kepa* パスポート | *kepe* ビザ | *kepi* カード | *kepo* 記入用紙 | *kepu* 入場券 |
-| **I** | *kipa* 百科事典 | *kipe* 辞書 | *kipi* 説明書 | *kipo* チュートリアル | *kipu* 指示 |
-| **O** |  |  | *kopi* 紙 |  |  |
-| **U** | *kupa* 概要図、図式 | *kupe* 図解 | *kupi* グラフ |  |  |
+| **A** | *kapa* 卒業証書、学位記 |  | *kapi* 履歴書 | *kapo* 地図 | *kapu* 申請書 |
+| **E** |  | *kepe* ビザ |  | *kepo* 記入用紙 |  |
+| **I** | *kipa* 百科事典 |  | *kipi* 説明書 |  | *kipu* 指示 |
+| **O** |  |  | *kopi* 紙 | *kopo* カード |  |
+| **U** | *kupa* 概要図、図式 |  | *kupi* グラフ |  |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopigido* 折り紙、*kopiplufri* はんこを押す、*kopivi* 包む。
+**もっと長い単語：** *kapuvi* 申請する、*kopigido* 折り紙、*kopiplufri* はんこを押す、*kopivaso* はさみ、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -115,7 +115,7 @@ _バージョン0.062a_
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
 | **U** |  | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kemuvi* 観察する、*kimedeba* イデオロギー、*kimuvi* じっくり考える、*komivi* 想像する。
+**もっと長い単語：** *kemuvi* 観察する、*kimedeba* イデオロギー、*kimeseki* 図解、*kimuvi* じっくり考える、*komivi* 想像する。
 
 ## K-G：出版物
 
@@ -196,7 +196,7 @@ _バージョン0.062a_
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
 | **U** | *kuha* アルファベット | *kuhe* 題名、タイトル |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 
@@ -210,7 +210,7 @@ _バージョン0.062a_
 | **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット | *konu* スマートウォッチ |
 | **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
 
-**もっと長い単語：** *kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanepetu* 電子ごみ、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ、*kunokeyi* ロボット工学。
+**もっと長い単語：** *kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanepetu* 電子ごみ、*kanesuko* モニター、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ、*kunokeyi* ロボット工学。
 
 ## K-D：勉強
 

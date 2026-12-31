@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Fala e conhecimento.
 | **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
 | **U** |  |  | *huki* resposta | *huko* voz |  |
 
-**Palavras maiores:** *hekivi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukokiso* mensagem de voz, correio de voz, *hukonuso* coro (de vozes), *hukoplehe* gargalhar, *hukoplilgi* resmungar, *hukoplilgibi* resmungão, ranzinza, *hukosa* megafone.
+**Palavras maiores:** *hekivi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukokiso* mensagem de voz, correio de voz, *hukonuso* coro (de vozes), *hukoplehe* gargalhar, *hukoplilgi* resmungar, *hukoplilgibi* resmungão, ranzinza, *hukosa* megafone, *hukovosu* microfone.
 
 ## H-B: Quem fala no tribunal
 
@@ -192,7 +192,7 @@ Fala e lado.
 | **O** |  |  | *hoxi* crime | *hoxo* testemunha |  |
 | **U** | *huxa* organização criminosa | *huxe* ladrão | *huxi* quadrilha |  | *huxu* cúmplice |
 
-**Palavras maiores:** *haxuvi* ameaçar, *hexevi* roubar, *hixivi* suspeitar, *hoxibamo* direito penal, *hoxibamokahe* código penal, *hoxibi* criminoso, *hoxovi* testemunhar.
+**Palavras maiores:** *haxuvi* ameaçar, *hexevi* roubar, *hixivi* suspeitar, *hoxibamo* direito penal, *hoxibamokahe* código penal, *hoxibi* criminoso, *hoxovi* testemunhar, *huxeproda* guaxinim.
 
 ## H-Y: O caso
 

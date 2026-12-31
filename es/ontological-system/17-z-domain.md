@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,11 +74,11 @@ Altura y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zare* luz |  |  |  |
-| **E** | *zera* candelabro de techo, araña de luces | *zere* antorcha | *zeri* lámpara, bombilla |  | *zeru* fósforo |
+| **E** |  | *zere* antorcha |  |  | *zeru* fósforo |
 | **I** |  |  | *ziri* aparente | *ziro* oculto |  |
 | **U** |  |  |  | *zuro* vela |  |
 
-**Palabras más largas:** *zarekuke* resaltador, *zarere* luciérnaga, *zareru* parpadear, titilar, *zareva* fotosíntesis, *zarevi* brillar, *zerire* lámpara de mesa, *zeriru* linterna, *zurodi* aplique de pared, candelero, *zurovolu* mecha de vela.
+**Palabras más largas:** *zarekuke* resaltador, *zarere* luciérnaga, *zareru* parpadear, titilar, *zareva* fotosíntesis, *zarevi* brillar, *zarevubo* lámpara de mesa, *zurodi* aplique de pared, candelero, *zurovolu* mecha de vela.
 
 ## Z-S: Ejes del espacio
 

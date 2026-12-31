@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -247,7 +247,7 @@ Cantidad y altura.
 |---|---|---|---|---|---|
 | **A** | *naza* metro cúbico |  | *nazi* litro |  | *nazu* mililitro |
 | **E** | *neza* kilómetro cuadrado | *neze* hectárea | *nezi* metro cuadrado |  | *nezu* centímetro cuadrado |
-| **I** | *niza* balanza, báscula | *nize* cinta métrica | *nizi* regla (para medir) | *nizo* cronómetro | *nizu* transportador (de ángulos) |
+| **I** | *niza* balanza, báscula | *nize* cinta métrica | *nizi* regla (para medir) |  | *nizu* transportador (de ángulos) |
 
 ## Contrarios con N
 

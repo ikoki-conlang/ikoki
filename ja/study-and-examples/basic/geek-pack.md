@@ -115,7 +115,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *dofara* | 狼男 |
 | *lana* | 天使 |
 | *lano* | 悪魔（悪霊） |
-| *desuda* | ダンジョン、地下牢 |
+| *domihoma* | ダンジョン、地下牢 |
 | *domi* | 城 |
 | *lozedi* | ポータル、転移門 |
 | *guva* | 使命 |
@@ -209,4 +209,4 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | Abo emu irobi. | 私たちにはヒーラーが必要です。 |
 | Viri kre vero la ovasi. | 戦士は剣と盾を持っています。 |
 | Lozebi hu kre lozeri. | 魔法使いにはマナがありません。 |
-| Lone afli pi desuda. | ドラゴンはダンジョンに住んでいます。 |
+| Lone afli pi domihoma. | ドラゴンはダンジョンに住んでいます。 |

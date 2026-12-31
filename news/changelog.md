@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.063a (December 2026)
+
+The house, objects, machines and clothes are in order.
+
+- **129 new compounds:** *teluvubo* umbrella, *kopivaso* scissors, *vadevile* suitcase.
+- **Series you can guess:** machines end in *vosu* (*tilovosu* fan, *panovosu* vacuum cleaner), and clothes in *vibe* (*dusevibe* pajamas, *gemivibe* costume).
+- **Easy to remember:** *puzegeba* balloon, *vikozare* lamp, *eritate* alarm clock.
+- **23 short words and phrases** also changed, such as *vabi* dress, *piva* glue, *kopo* card.
+- **Translator:** sneakers are no longer mixed up with tennis, nor the electric fan with the admirer; it also handles gluing, burned-out bulbs and things that are switched on better.
+
 ## 0.062a (December 2026)
 
 Government, justice and the military are in order.

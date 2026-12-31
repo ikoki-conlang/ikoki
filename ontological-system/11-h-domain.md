@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** | *hoka* oratory |  | *hoki* manner of speaking, speech | *hoko* accent | *hoku* slang |
 | **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone.
+**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone, *hukovosu* microphone.
 
 ## H-B: Who speaks in court
 
@@ -192,7 +192,7 @@ Speech and side.
 | **O** |  |  | *hoxi* crime | *hoxo* witness |  |
 | **U** | *huxa* criminal organization | *huxe* thief | *huxi* gang |  | *huxu* accomplice |
 
-**Longer words:** *haxuvi* to threaten, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal law, *hoxibamokahe* criminal code, *hoxibi* criminal, *hoxovi* to testify.
+**Longer words:** *haxuvi* to threaten, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal law, *hoxibamokahe* criminal code, *hoxibi* criminal, *hoxovi* to testify, *huxeproda* raccoon.
 
 ## H-Y: The case
 

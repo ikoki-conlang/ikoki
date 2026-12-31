@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Matéria e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *peta* entulho |  |  |  | *petu* lixo |
+| **E** |  |  |  |  | *petu* lixo |
 | **I** |  |  | *piti* negociação |  |  |
 | **O** | *pota* fóssil | *pote* ferrugem | *poti* resíduo | *poto* cinza, o que sobra do fogo | *potu* fuligem |
 
@@ -73,10 +73,11 @@ Matéria e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paba* tora | *pabe* madeira |  | *pabo* vara | *pabu* graveto |
-| **E** | *peba* lã | *pebe* algodão | *pebi* fibra |  | *pebu* seda |
+| **A** | *paba* tora | *pabe* madeira |  |  | *pabu* graveto |
+| **E** |  | *pebe* algodão |  |  |  |
+| **I** | *piba* vara |  |  |  |  |
 
-**Palavras maiores:** *pabebi* carpinteiro, *paberu* cupim, *pebudi* casulo.
+**Palavras maiores:** *pabebi* carpinteiro, *paberu* cupim, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
 
 ## P-M: Matéria mole
 
@@ -85,9 +86,9 @@ Matéria e sentimento.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pama* plástico |  |  |  |  |
-| **E** | *pema* borracha |  | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
+| **E** | *pema* borracha |  |  | *pemo* gel |  |
 
-**Palavras maiores:** *pemabedu* dentadura, *pemisi* gesso.
+**Palavras maiores:** *pemabedu* dentadura, *pemavulo* elástico.
 
 ## P-G: Fogo
 
@@ -106,11 +107,12 @@ Matéria e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pava* concreto | *pave* tijolo | *pavi* cerâmica | *pavo* telha | *pavu* azulejo |
-| **E** |  | *peve* resina | *pevi* cola | *pevo* tinta | *pevu* verniz |
+| **A** | *pava* concreto |  | *pavi* cerâmica |  | *pavu* azulejo |
+| **E** |  | *peve* resina |  | *pevo* tinta |  |
+| **I** | *piva* cola |  |  |  |  |
 | **O** |  |  | *povi* cera |  |  |
 
-**Palavras maiores:** *pavisi* porcelana, *pevivi* colar com cola, *pevori* lula (o molusco), *povikuke* giz de cera.
+**Palavras maiores:** *pavisi* porcelana, *pevori* lula (o molusco), *pivavi* colar com cola, *povikuke* giz de cera.
 
 ## P-S: Metais
 
@@ -122,7 +124,7 @@ Matéria e forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* ouro |
 
-**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia.
+**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia.
 
 ## P-F: Limpeza
 
@@ -130,12 +132,13 @@ Matéria e comparação.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pafa* máquina de lavar, lavadora | *pafe* secadora | *pafi* sabão em pó | *pafo* ferro de passar | *pafu* amaciante |
-| **E** | *pefa* aspirador, aspirador de pó | *pefe* vassoura | *pefi* rodo | *pefo* esponja | *pefu* detergente |
+| **A** | *pafa* máquina de lavar, lavadora |  | *pafi* sabão em pó |  | *pafu* amaciante |
+| **E** |  | *pefe* vassoura |  | *pefo* esponja |  |
 | **I** | *pifa* encharcar | *pife* molhar | *pifi* umedecer | *pifo* secar | *pifu* ressecar |
-| **O** | *pofa* pano de chão | *pofe* esfregão | *pofi* pano de limpeza | *pofo* pano de prato | *pofu* espanador |
+| **O** |  | *pofe* esfregão |  | *pofo* pano de prato |  |
+| **U** |  |  | *pufi* secadora |  |  |
 
-**Palavras maiores:** *pefesi* pá de lixo, *pefiki* material de limpeza.
+**Palavras maiores:** *pefesi* pá de lixo.
 
 
 
@@ -149,7 +152,7 @@ Matéria e quantidade.
 | **E** |  |  |  | *peno* migalha |  |
 | **O** | *pona* montão | *pone* monte, amontoado | *poni* pilha, coisas empilhadas | *pono* montinho | *ponu* punhado |
 
-**Palavras maiores:** *panokena* peneira, *panokenavi* peneirar, *panosi* cimento, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
+**Palavras maiores:** *panokena* peneira, *panokenavi* peneirar, *panopudo* gesso, *panosi* cimento, *panovavo* espanador, *panovosu* aspirador, aspirador de pó, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
 
 ## P-D: Pedra e terra
 
@@ -163,7 +166,7 @@ Matéria e lugar.
 | **O** |  |  |  |  | *podu* montanha |
 | **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *pedivi* cavar, *pidegeba* bolinha de gude, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico.
+**Palavras maiores:** *pedipudo* tijolo, *pedivavo* pá, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
 
 ## P-L: Água, óleo e gelo
 
@@ -177,7 +180,7 @@ Matéria e vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** |  | *pule* óleo |  |  |  |
 
-**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *pilevi* enxaguar, *pilobi* encanador, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *piluvi* respingar, *polosi* funil, *pulepriko* tinta a óleo.
+**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *pilevi* enxaguar, *pilobi* encanador, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *piluvi* respingar, *polosi* funil, *pulepriko* tinta a óleo.
 
 ## P-X: Posição na disputa
 
@@ -194,7 +197,7 @@ Matéria e profundidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
+| **A** | *paya* diamante | *paye* pérola | *payi* cristal |  | *payu* mármore |
 | **U** |  |  |  | *puyo* areia |  |
 
 **Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payuda* recife, *payuri* coral (do mar), *puyoda* duna, *puyotate* ampulheta.
@@ -208,7 +211,7 @@ Matéria e altura.
 | **O** | *poza* fumaça |  |  |  |  |
 | **U** |  | *puze* ar |  |  | *puzu* vácuo |
 
-**Palavras maiores:** *pozadi* chaminé, *pozasi* uísque, *puzebeha* bronquite, *puzehoma* falta de ar, *puzeva* ofegar.
+**Palavras maiores:** *pozadi* chaminé, *pozasi* uísque, *puzebeha* bronquite, *puzegeba* balão, *puzehoma* falta de ar, *puzeva* ofegar.
 
 ## Contrários com P
 

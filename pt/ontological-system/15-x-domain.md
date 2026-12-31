@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ Lado e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *xake* faixa | *xaki* cartaz | *xako* bandeira | *xaku* adesivo |
+| **A** |  |  | *xaki* cartaz | *xako* bandeira | *xaku* adesivo |
 | **E** |  |  |  | *xeko* crachá |  |
 | **I** |  |  | *xiki* questão |  |  |
 
@@ -68,7 +68,7 @@ Lado e fazer.
 | **O** | *xova* polia | *xove* correia | *xovi* transmissão | *xovo* rolamento | *xovu* engrenagem |
 | **U** | *xuva* mola |  | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
 
-**Palavras maiores:** *xevihi* bússola, *xiviri* burro, o animal, *xivivi* transportar, *xivovibe* saia, *xuvovi* derrapar.
+**Palavras maiores:** *xevihi* bússola, *xiviri* burro, o animal, *xivivi* transportar, *xivosase* rosca, *xivovibe* saia, *xuvovi* derrapar.
 
 ## X-S: Eixos do espaço
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -242,8 +242,9 @@ _バージョン0.062a_
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lafa* 鎖 | *lafe* フック、かぎ | *lafi* 磁石 | *lafo* 輪ゴム | *lafu* クリップ |
+| **A** | *lafa* 鎖 |  | *lafi* 磁石 |  | *lafu* クリップ |
 | **E** |  |  | *lefi* リボン、テープ | *lefo* 靴ひも |  |
+| **I** | *lifa* フック、かぎ |  |  |  |  |
 
 **もっと長い単語：** *lefisi* 粘着テープ。
 

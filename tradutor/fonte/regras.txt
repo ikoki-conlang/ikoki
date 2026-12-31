@@ -1,6 +1,6 @@
 REGRAS DO IKOKI
 
-Versão 0.062a. Domínio público (CC0).
+Versão 0.063a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas lições ou pela gramática numa página. O que mudou de uma versão para outra está nas novidades, e a escrita própria do ikoki tem o guia dela.
 
@@ -118,7 +118,7 @@ PALAVRAS LONGAS: RAIZ E FINAL
 
 - PALAVRA ÚNICA PRIMEIRO. Uma coisa com nome próprio tem uma palavra só, tirada da raiz da família com um final, mesmo que fique mais comprida: duheri água-viva, prukusi chimarrão. Primeiro se procura uma vaga CVCV na fileira certa; só sem vaga ela ganha o final.
 - AS SÉRIES SÃO COMPOSTAS. O fim da palavra é o nome da série: beri faz os médicos (bosiberi oftalmologista, badeberi cardiologista), kopi faz os papéis (berikopi atestado médico, novakopi nota fiscal), beha e boru fazem as doenças (bodabeha gastrite, protuboru dengue).
-- O PA FICA para a posse, para os nomes de lugar e para o que ainda não tem uma composta clara: kepi pa naye cartão de débito, viseru pa prusu colher de chá.
+- O PA FICA para a posse, para os nomes de lugar e para o que ainda não tem uma composta clara: kopo pa naye cartão de débito, viseru pa prusu colher de chá.
 - Séries que existem: dias, meses e planetas com número; órgão + beri; coisa + kime; vo + bicho; fruta + dire, a árvore que dá a fruta: prene dire macieira; ohilo e tise pa tra + lugar; moba + o que acontece ao rei no xadrez; notas, graus e tons com número; os quatro cantos entre norte, sul, leste e oeste.
 - Não são compostos, são gramática: ve e pe com qualidade, gra e gro com medida, gru com pedacinho, pa com posse, ilo com fazer ficar, afimu e umifa com sentido.
 - Composta tem no máximo três peças. Série nova já nasce como composta, sem pa.
@@ -299,7 +299,7 @@ DEVER, PODER E QUERER
 - imu é conseguir: a pessoa é capaz. Nunca use ma para capacidade: bi hu imu bri, ele não consegue ver; be hu ma asi, você não tem permissão para entrar.
 - dri é possibilidade, de um fato: da hu dri gi ibrihi, isso não pode ser reflexo.
 - Os opostos vão pela vogal: ma poder e mu proibido; me dever e mo não dever. No meio fica mi, querer: nem a liberdade de ma, nem a obrigação de me, e sim a vontade. A fileira é ma poder, me dever, mi querer, mo não dever, mu proibido.
-- Estas palavras não têm tempo dentro. O tempo e a condição ficam de fora: to me, tive que; te ma, vou poder; dro me, deveria; dro ma, poderia; dro mo, não deveria. ki dase dro me gi, onde um teto deveria estar.
+- Estas palavras não têm tempo dentro. O tempo e a condição ficam de fora: to me, tive que; te ma, vou poder; dro me, deveria; dro ma, poderia; dro mo, não deveria. ki dasa dro me gi, onde um teto deveria estar.
 - mi querer: mi priso, quero café; hu mi, não quero. emu precisar. Não querer é hu mi. Quando alguém oferece, aceitar é apli e recusar ou rejeitar é ilpa, lido ao contrário.
 - Ordem: ação sem pessoa e sem marca: ade! Ordem negativa: mu + ação: mu ufri.
 - hu antes só nega: hu me não é obrigado, pode deixar de fazer; hu ma não tem liberdade. mo é outra coisa: o dever é não fazer. mu é a proibição.
@@ -398,22 +398,22 @@ PARTE 3: AS FAMÍLIAS, CONSOANTE POR CONSOANTE
 P, A MATÉRIA
 
 - P é a coisa física, o de que o mundo é feito. PR é a coisa viva. A segunda consoante segue a lei da língua, e a última vogal vai do maior ao menor: em tamanho na pedra, em valor no metal, em dureza na liga, em espessura no óleo.
-- O que é composto ou processado ganha uma sílaba, a partir da matéria: pavisi porcelana, de pavi cerâmica; panosi cimento, de pano pó; pemisi gesso, de pemi massa.
+- O que é composto ou processado ganha uma sílaba, a partir da matéria: pavisi porcelana, de pavi cerâmica; panosi cimento, de pano pó; panopudo gesso, de gumopeda massa.
 - A CHAVE DA MATÉRIA. A primeira vogal diz como a coisa se comporta: A duro, E mole ou grosso, I líquido, O solto, U leve. Os tijolos seguem o som, não a chave: peli gelo, pilo água. Pilopuze, vapor, é água + ar.
 - papi é matéria, material, o nome geral.
-- P-B, madeira e fibra, matéria + corpo: o que veio de um ser vivo. A: paba tora, pabe madeira, pabo vara, pabu graveto. E: peba lã, pebe algodão, pebi fibra, pebu seda.
+- P-B, madeira e fibra, matéria + corpo: o que veio de um ser vivo. A: paba tora, pabe madeira, pabu graveto. E: pebe algodão. I: piba vara.
 - P-D, pedra e terra, matéria + lugar: o chão. A: pada torrão, pade rochedo, pado cascalho. E: peda lama, pede barro, pedi terra, pedu lodo. I: pide vidro. O: podu montanha. U: pudo pedra.
-- P-F, limpeza, matéria + comparação. A o cuidado da roupa, E o que limpa a casa, I do mais molhado ao mais seco, O os panos e o que se passa. A: pafa máquina de lavar, pafe secadora, pafi sabão em pó, pafo ferro de passar, pafu amaciante. E: pefa aspirador, pefe vassoura, pefi rodo, pefo esponja, pefu detergente. I: pifa encharcar, pife molhar, pifi umedecer, pifo secar, pifu ressecar. O: pofa pano de chão, pofe esfregão, pofi pano de limpeza, pofo pano de prato, pofu espanador.
+- P-F, limpeza, matéria + comparação. A: pafa máquina de lavar, pafi sabão em pó, pafu amaciante. E: pefe vassoura, pefo esponja. I: pifa encharcar, pife molhar, pifi umedecer, pifo secar, pifu ressecar. O: pofe esfregão, pofo pano de prato. U: pufi secadora.
 - P-G, fogo, matéria + ritmo. O: pogi fogo. U: puga fogueira, puge chama, pugo brasa, pugu faísca.
 - P-L, água, óleo e gelo, matéria + ligação: o que escorre. A: pala geleira, pale iceberg, palo granizo, palu floco de neve. E: pela petróleo, pele óleo diesel, peli gelo, pelo querosene, pelu gasolina. I: pila jorro, pile jato, pilo água, pilu gotícula. O: polo gota. U: pule óleo.
-- P-M, matéria mole, matéria + sentimento: o que cede ao toque. A: pama plástico. E: pema borracha, pemi massa de moldar, pemo gel, pemu espuma.
+- P-M, matéria mole, matéria + sentimento: o que cede ao toque. A: pama plástico. E: pema borracha, pemo gel.
 - P-N, pedaços e montes, matéria + quantidade. A: pana bloco, pane pedaço, pani fragmento, pano pó. E: peno migalha. O: pona montão, pone monte, poni pilha, pono montinho, ponu punhado.
 - P-R não se usa: para e pra soam quase iguais.
 - P-S, metais e ligas, matéria + forma. A: paso metal, pasu ferro. E: peso cobre. O: posu ouro.
-- P-T, o que o tempo deixa, matéria + tempo. E: peta entulho, petu lixo. I: piti negociação. O: pota fóssil, pote ferrugem, poti resíduo, poto cinza, potu fuligem.
-- P-V, material de obra, cola e tinta, matéria + ação: o que se usa para fazer. A: pava concreto, pave tijolo, pavi cerâmica, pavo telha, pavu azulejo. E: peve resina, pevi cola, pevo tinta, pevu verniz. O: povi cera.
+- P-T, o que o tempo deixa, matéria + tempo. E: petu lixo. I: piti negociação. O: pota fóssil, pote ferrugem, poti resíduo, poto cinza, potu fuligem.
+- P-V, material de obra, cola e tinta, matéria + ação: o que se usa para fazer. A: pava concreto, pavi cerâmica, pavu azulejo. E: peve resina, pevo tinta. I: piva cola. O: povi cera.
 - P-X, prata, matéria + lado. E: pexu prata. I: pixi posição na disputa.
-- P-Y, joias e pedras nobres, matéria + profundidade: o que vem do fundo. A: paya diamante, paye pérola, payi cristal, payo marfim, payu mármore. U: puyo areia.
+- P-Y, joias e pedras nobres, matéria + profundidade: o que vem do fundo. A: paya diamante, paye pérola, payi cristal, payu mármore. U: puyo areia.
 - P-Z, ar e fumaça, matéria + altura. O: poza fumaça. U: puze ar, puzu vácuo.
 
 T, O TEMPO
@@ -432,7 +432,7 @@ T, O TEMPO
 - T-S, prazos e velocidade, tempo + forma. A o período, E o horário, I a duração, O a velocidade. A: tasa ciclo, tase jornada, tasi período, taso prazo. E: tesa calendário, tese agenda, tesi horário, teso turno. I: tisa estreia, tise abertura, tisi duração, tiso encerramento. O: tosi velocidade, toso demorar, tosu atraso.
 - T-V, acontecimentos, tempo + o fazer. A resolver, E o desafio e o alívio, I a situação, do que abre caminho ao que fecha. A: tavo resolver. E: teve desafio, tevo trégua. I: tiva oportunidade, tive mudança, tivi situação, tivo obstáculo, tivu crise.
 - T-Z, sorte e permanência, tempo + altura. A: taza prosperidade, taze bonança, tazi fortuna, tazo revés, tazu adversidade. E: tezi permanência, tezo impermanência, tezu finitude. I: tizi hoje. U: tuza manhã.
-- T-T, relógios, tempo + tempo. A: tata relógio de torre, tate relógio, tato despertador, tatu relógio de pulso. E: tete pêndulo.
+- T-T, relógios, tempo + tempo. A: tata relógio de torre, tate relógio, tatu relógio de pulso. E: tete pêndulo.
 - T-X, futuro, tempo + lado. E: texa futuro.
 
 K, O CONHECIMENTO
@@ -448,7 +448,7 @@ K, O CONHECIMENTO
 - K-L, mundo digital, conhecimento + ligação. A: kali conexão, kalo telefone. E: kela upload, keli transferência, kelu download. I: kila instalação, kile atualização, kili configuração, kilu desinstalação. O: kola internet, kole plataforma, koli link. U: kule gravação, kuli áudio.
 - K-M, mente, conhecimento + vontade. A: kama iluminação, kami compreensão, kamo compreender. E: kema intuição, keme lógica, kemi percepção, kemo perceber, kemu atenção. I: kime ideia, kimo pensar, kimu pensamento. O: koma criatividade, kome fantasia, komi imaginação, komo sonhar, komu sonho. U: kume ilusão, kumi inconsciente.
 - K-N, computador e rede, conhecimento + quantidade. A: kana inteligência artificial, kane computador, kanu vírus de computador. E: kena rede, kene site, keni arquivo, keno pasta, kenu senha. I: kina servidor, kine teclado, kini dado, kino mouse, kinu botão. O: kone notebook, koni código, kono tablet, konu relógio inteligente. U: kuna placa-mãe, kune placa de vídeo, kuni componente eletrônico, kuno robô, kunu chip.
-- K-P, papéis, conhecimento + matéria. A: kapa diploma, kape certificado, kapi currículo, kapo mapa, kapu requerimento. E: kepa passaporte, kepe visto, kepi cartão, kepo formulário, kepu ingresso. I: kipa enciclopédia, kipe dicionário, kipi manual, kipo tutorial, kipu instrução. O: kopi papel. U: kupa esquema, kupe diagrama, kupi gráfico.
+- K-P, papéis, conhecimento + matéria. A: kapa diploma, kapi currículo, kapo mapa, kapu requerimento. E: kepe visto, kepo formulário. I: kipa enciclopédia, kipi manual, kipu instrução. O: kopi papel, kopo cartão. U: kupa esquema, kupi gráfico.
 - K-R, ideias, conhecimento + vida. A: kara origem, kare causa, kari motivo, karo propósito, karu consequência. E: kera regra, kere modelo, kero método, keru detalhe. I: kira teoria, kire plano, kiri conceito, kiro tema, kiru hipótese. O: kora prioridade, kore escolha, kori opção, koro exceção. U: kura sistema, kure enigma, kuri mito, kuro truque.
 - K-S, documentos e sentido, conhecimento + forma. A: kasa constituição, kasi documento, kasu recibo. E: kesa análise, kese debate, kesi estudo, keso comentário, kesu anotação. I: kisa endereço, kise data, kisi identidade, kiso carta, kisu rubrica. O: kosa tradução, kose explicação, kosi significado, koso resumo, kosu dica. U: kusa catálogo, kuse contrato, kusi registro, kuso ficha, kusu etiqueta.
 - K-T, inteligência artificial, conhecimento + tempo. A o modelo, E o que se pede e sai, U o que trabalha sozinho. A: kata superinteligência, kate modelo de linguagem, kati aprendizado de máquina, kato rede neural, katu parâmetro. E: keta prompt, keti geração de texto, ketu saída do modelo. I: kiti grau de curiosidade, kito viés, kitu alucinação de IA. O: koti token. U: kuta sistema autônomo, kute agente de IA, kuti automação, kuto assistente virtual, kutu tarefa manual.
@@ -503,13 +503,13 @@ G, O RITMO
 - A CHAVE DOS INSTRUMENTOS é a ordem da partitura de orquestra, de cima para baixo: A madeiras, E metais, I percussão, O teclas, U cordas.
 - Trabalho, costura, esporte, moda e militar não têm chave de vogal: ali cada fileira tem um assunto, e a última vogal mede.
 - G-B, esporte, ritmo + corpo. A: gaba campeonato, gabe torneio, gabi musculação, gabo treino, gabu aquecimento. E: geba bola, gebe treinador, gebi atleta, gebo torcedor, gebu jogador reserva. I: giba basquete, gibe futebol, gibi falta no jogo, gibo tênis, gibu pingue-pongue. O: goba gol, gobe chute, gobi jogada, gobo passe de bola, gobu sino. U: guba corrida, gube esporte, gubi exercício, gubo caminhada, gubu alongamento.
-- G-D, modalidades e lances, ritmo + lugar. A: gada alpinismo, gade esqui, gadi esporte de aventura, gado skate, gadu surfe. E: geda caratê, gede capoeira, gedi arte marcial, gedo judô, gedu jiu-jítsu. I: gida cabeçada, gide arremesso, gidi drible, gido boneco, gidu carrinho no futebol. O: goda final do campeonato, gode semifinal, godi rodada, godo quartas de final, godu eliminatória. U: guda carrossel, gude gangorra, gudi balanço, gudo escorregador, gudu ioiô.
+- G-D, modalidades e lances, ritmo + lugar. A: gada alpinismo, gade esqui, gadi esporte de aventura, gado skate, gadu surfe. E: geda caratê, gede capoeira, gedi arte marcial, gedo judô, gedu jiu-jítsu. I: gida cabeçada, gide arremesso, gidi drible, gido boneco, gidu carrinho no futebol. O: goda final do campeonato, gode semifinal, godi rodada, godo quartas de final, godu eliminatória. U: guda carrossel, gudi balanço, gudu ioiô.
 - G-F, ritmo, melodia, harmonia e escala, ritmo + comparação. A: gafa campeão, gafi ritmo. I: gifa escala cromática, gife escala diatônica, gifi escala musical, gifo escala pentatônica, gifu arpejo. O: gofa consonância, gofi harmonia dos sons, gofu dissonância. U: gufa melodia ascendente, gufi melodia, gufu melodia descendente.
 - G-G, instrumentos, ritmo + ritmo. A: gaga flauta, gage oboé, gagi instrumento de sopro, gago clarinete, gagu fagote. E: gega trompete, gege trompa, gegi instrumento de metal, gego trombone, gegu tuba. I: giga pratos de música, gige caixa clara, gigi percussão, gigo tambor, gigu bumbo. O: goga órgão de tubos, goge piano, gogi instrumento de teclado, gogo acordeão, gogu cravo de tocar. U: guga violino, guge viola, gugi instrumento de cordas, gugo violoncelo, gugu contrabaixo.
 - G-H, vozes e notas, ritmo + fala. A: gaha soprano, gahe contralto, gahi naipe de vozes, gaho tenor, gahu voz de baixo. E: geha sustenido, gehi bequadro, gehu bemol. I: giha som agudo, gihi nota musical, gihu som grave. O: goha clave de sol, gohi clave de dó, gohu clave de fá. U: guha sobretônica, guhi grau da escala, guhu nota sensível.
 - G-K, execução e aptidão, ritmo + conhecimento. A: gaka iniciativa, gake planejamento, gaki organização, gako execução, gaku revisão. E: geka investigação, geke inspeção, geki teste, geko verificação. I: gika excelência, gike eficiência, giki desempenho, giko mediocridade. O: goka talento, goke habilidade, goki aptidão.
 - G-L, xadrez, ritmo + ligação: cada peça se liga às outras. A: gala combinação no jogo, gale garfo no xadrez, gali tática, galo espeto no xadrez, galu cravada. E: gela captura, gele ganho de qualidade, geli troca de peças, gelo gambito, gelu sacrifício. I: gila posição ganha, gile posição melhor, gili posição igual, gilo posição pior, gilu posição perdida. O: gola lance brilhante, gole lance bom, goli lance, golo lance duvidoso, golu lance péssimo. U: gula peão passado, gule promoção do peão, guli estrutura de peões, gulo peão dobrado, gulu peão isolado.
-- G-M, festa, jogo, dança e passeio, ritmo + vontade. A: gama festival, game carnaval, gami turismo, gamo aniversário, gamu brinde. E: gema baile, gemi festa, gemo dançar, gemu dançarino. I: gima partida, gime jogo, gimo jogar, gimu jogador. O: goma dança, gome excursão, gomi passeio, gomo passear, gomu turista. U: guma pipa, gume balão, gumi boneca, gumo brinquedo, gumu pião.
+- G-M, festa, jogo, dança e passeio, ritmo + vontade. A: gama festival, game carnaval, gami turismo, gamo aniversário, gamu brinde. E: gema baile, gemi festa, gemo dançar, gemu dançarino. I: gima partida, gime jogo, gimo jogar, gimu jogador. O: goma dança, gome excursão, gomi passeio, gomo passear, gomu turista. U: guma pipa, gumi boneca, gumo brinquedo, gumu pião.
 - G-N, música ao vivo, ritmo + quantidade. A: gana orquestra, gane banda, gani conjunto musical, gano dueto, ganu solo. E, cordas dedilhadas: gena guitarra elétrica, gene banjo, geni bandolim, geno berimbau. I: gina rock, gine samba, gini gênero musical, gino jazz, ginu valsa. O: gona harpa, gone violão, goni instrumento dedilhado, gono guitarra, gonu cavaquinho. U: guna espetáculo, gune concerto, guni show, guno ensaio, gunu improviso.
 - G-P, placar, times e juiz, ritmo + relação. A: gapa recorde, gape medalha, gapi pontuação, gapo empate, gapu eliminação. E: gepa atacante, gepi meio-campo, gepo zagueiro, gepu goleiro. I: gipa boxe, gipe atletismo, gipi natação, gipo ciclismo, gipu golfe. O: gopa rúgbi, gope handebol, gopi vôlei. U: gupa expulsão do jogo, gupe pênalti, gupi árbitro, gupo escanteio, gupu arremesso lateral.
 - G-R, ritmo + vida. A: gara maestro, gare compositor, gari músico, garo cantor, garu instrumento musical. E: gera álbum, gero refrão, geru canção. I: giri fôlego, giru estrofe. O: gora bateria de música, gore teclado de música, gori música, goro pandeiro, goru gaita. U: gura videogame, gure tabuleiro, guri baralho, guro quebra-cabeça, guru dado de jogo.
@@ -523,27 +523,27 @@ G, O RITMO
 V, O FAZER
 
 - V é a ação e tudo o que serve a ela: o trabalho, quem trabalha e o que se usa. A última vogal vai do maior ao menor: em tamanho nos objetos, em grossura nos fios, em posição nas pessoas.
-- A CHAVE DA ROUPA segue o corpo, de cima para baixo: A cabeça, E braço e peito, I tronco, O quadril e perna, U pé. vaba capacete, veba cachecol, viba casaco, voba vestido, vuba bota. Os tijolos ficam fora da chave: vubo chapéu, vehi luva, vobi calça, vebu sapato.
+- A CHAVE DA ROUPA segue o corpo, de cima para baixo: A cabeça, E braço e peito, I tronco, O quadril e perna, U pé. vaba capacete, bizovoni cachecol, viba casaco, vabi vestido, vuba bota. Os tijolos ficam fora da chave: vubo chapéu, vehi luva, vobi calça, vebu sapato.
 - A CHAVE DO VEÍCULO é por onde ele anda: A ar, E linha fixa, I estrada, O água, U onde ele para. vadi veículo fica em A por ser o nome geral. Nos especiais, V-Z, A é o ar e E é o serviço. Os tijolos ficam fora da chave: veda avião, vido carro, vodi barco, vodu bicicleta.
 - A CHAVE DO UTENSÍLIO segue a comida: A guarda, E cozinha, O serve, U leva à boca. I fica com máquinas e peças. Os tijolos ficam fora da chave: vise panela, vosi prato, vesa copo, vaso faca.
-- V-B, roupa, o fazer + corpo. A: vaba capacete, vabe coroa, vabo boné, vabu gola. E: veba cachecol, vebe manga, vebo cinto, vebu sapato. I: viba casaco, vibe roupa, vibo avental, vibu colete. O: voba vestido, vobi calça, vobo short, vobu roupa íntima. U: vuba bota, vube tênis, vubi chinelo, vubo chapéu, vubu meia.
+- V-B, roupa, o fazer + corpo. A: vaba capacete, vabi vestido, vabu gola. E: vebe manga, vebo cinto, vebu sapato. I: viba casaco, vibe roupa, vibu colete. O: vobi calça, vobo short. U: vuba bota, vubi chinelo, vubo chapéu, vubu meia.
 - V-D, viagem, o fazer + lugar. A: vada pistão, vade viagem, vadi veículo, vadu canoa. E: veda avião, vede metrô, vedi bilhete de viagem, vedu bonde. I: vida caminhão, vidi embarcação, vido carro. O: voda navio, vode submarino, vodi barco, vodo motocicleta, vodu bicicleta. U: vuda aeroporto, vude porto, vudi rota, vudo estação, vudu parada.
 - V-F, funções, o fazer + comparação. A: vafa diretor, vafe gerente, vafi coordenador, vafo assistente, vafu estagiário. E: vefa piloto, vefe bombeiro, vefi atendente, vefo garçom, vefu porteiro. I: vifa banqueiro, vife empresário, vifi corretor, vifu ambulante. O: vofa comandante de voo, vofe motorista, vofi passageiro, vofu clandestino. U: vufa diretoria.
 - V-G, militar, o fazer + ritmo, a marcha. A: vaga pistola, vagi armamento, vago arma, vagu munição. E: vege tiro, vego soco. I: viga exército, vigi militar, vigu recruta. O: voga bomba, voge major, vogo tenente. U: vuga coronel, vugi golpe, vugu sargento.
-- V-H, agasalho, roupa íntima e de banho, o fazer + fala. A: vaha gorro, vahe capuz, vahi lenço, vaho garrafa, vahu véu. E: veha blusa, vehe camiseta, vehi luva, veho regata. I: viha poncho, vihe jaqueta, vihi agasalho, viho moletom, vihu xale. O: voha sutiã, vohe experiência, voho cueca, vohu calcinha. U: vuha maiô, vuhe biquíni, vuhi roupa de banho, vuhu sunga.
-- V-K, aparelhos elétricos, o fazer + conhecimento. A: vaka geladeira, vake rádio, vaki eletrodoméstico, vako micro-ondas, vaku liquidificador. E: veka aquecedor, veke fogão, veki ventilador, veko cabo elétrico, veku ar-condicionado. I: vike bateria, viki aparelho, viko eletricidade, viku tomada. O: voka antena, voke pescador, voki televisão, voko câmera, voku microfone. U: vuka impressora, vuke monitor, vuki periférico, vuko caixa de som, vuku fone de ouvido.
-- V-L, fios, joias e bolsas, o fazer + ligação: o que amarra, enfeita e carrega. A: vala bagagem, vale agulha, vali pacote, valo sacola, valu carteira. E: vela corda, vele barbante, veli joia, velo linha de costura, velu fiapo. I: vila colar, vile bolsa, vili pulseira, vilu brinco. O: vola mala, vole mochila, voli saco, volo estojo, volu fio. U: vula máquina de costura, vule tesoura, vuli dedal, vulo anel, vulu porta-moedas.
+- V-H, agasalho, roupa íntima e de banho, o fazer + fala. A: vaha gorro, vahi lenço, vaho garrafa, vahu véu. E: vehe camiseta, vehi luva, veho regata. I: viha poncho, vihi agasalho, vihu xale. O: vohe experiência, voho cueca. U: vuha maiô, vuhi roupa de banho, vuhu sunga.
+- V-K, aparelhos elétricos, o fazer + conhecimento. A: vaka geladeira, vake rádio, vaki eletrodoméstico, vaku liquidificador. E: veke fogão, veko cabo elétrico. I: viki aparelho, viko eletricidade, viku tomada. O: voke pescador, voko câmera. U: vuka impressora, vuki periférico, vuku fone de ouvido.
+- V-L, fios, joias e bolsas, o fazer + ligação: o que amarra, enfeita e carrega. A: vala bagagem, vale agulha, vali pacote, valu carteira. E: vela corda, vele barbante, veli joia, velo linha de costura. I: vila colar, vile bolsa, vili pulseira, vilu brinco. O: vole mochila, volo estojo, volu fio. U: vula máquina de costura, vuli dedal, vulo anel, vulu porta-moedas.
 - V-M, trabalho, o fazer + vontade. A: vama indústria, vami trabalhador, vamu franquia. E: veme mestre, vemi empresa, vemo ajudante. I: vima obra, vimi serviço, vimo trabalho, vimu tarefa. O: voma chefe, vome gestão, vomo turma, vomu grupo de aventura. U: vuma maestria, vume equipe, vumi profissão, vumu aprendizado.
-- V-N, costura, o fazer + quantidade. A: vana bordado, vane renda de tecido, vani costura, vano remendo, vanu rasgo. E: vena zíper, vene fivela, veni fecho, veno botão de roupa, venu bolso. I: vina jeans, vine veludo, vini molde, vino linho, vinu malha. O: vona decote, vone alfinete, voni tecido, vonu bainha. U: vuna roupa colorida, vune estampa xadrez, vuni estampa, vuno listra, vunu estampa de bolinhas.
+- V-N, costura, o fazer + quantidade. A: vana bordado, vani costura, vanu rasgo. E: vene fivela, veno botão de roupa, venu bolso. I: vina jeans, vini molde, vinu malha. O: vone alfinete, voni tecido, vono remendo. U: vuna roupa colorida, vuni estampa, vunu estampa de bolinhas.
 - V-P, profissões, o fazer + relação: quem faz algo pelos outros. A: vapa general, vapi enfermeiro, vapu guarda. E: vepe psicólogo, vepi policial, vepo farmacêutico. I: vipa engenheiro, vipu secretário. O: vope pedreiro, vopo mecânico. U: vupa fazendeiro, vupe soldado, vupi pastor, vupu faxineiro.
-- V-R, cultivo, luta e perigo, o fazer + vida. A: vara arado, vare foice, vari luta, varo ancinho, varu regador. E: vera arco de atirar, vere lança, veri arma de combate, vero espada, veru adaga. I: vira arqueiro, vire lanceiro, viri guerreiro, viro samurai, viru ninja. O: vore ataque, voro recuo. U: vura destruição, vuri risco, vuru alarme.
+- V-R, cultivo, luta e perigo, o fazer + vida. A: vara arado, vari luta, varu regador. E: vera arco de atirar, vere lança, veri arma de combate, vero espada, veru adaga. I: vira arqueiro, vire lanceiro, viri guerreiro, viro samurai, viru ninja. O: vore ataque, voro recuo. U: vura destruição, vuri risco, vuru alarme.
 - V-R, luta. E é a arma, I é quem a usa, do que atinge mais longe ao mais perto: vera arco e vira arqueiro, vere lança e vire lanceiro, veri arma de combate e viri guerreiro, vero espada e viro samurai, veru adaga e viru ninja.
-- V-S, utensílios, o fazer + forma. A: vasa baú, vase balde, vasi xícara, vaso faca, vasu lata. E: vesa copo, vese frigideira, veso chaleira, vesu bule. I: visa caldeirão, vise panela, visi objeto, visu pires. O: vosa tigela, vosi prato, voso hashi, vosu máquina. U: vuso caixa, vusu palito de dente.
+- V-S, utensílios, o fazer + forma. A: vasa baú, vasi xícara, vaso faca, vasu lata. E: vesa copo, vese frigideira, veso chaleira. I: visa caldeirão, vise panela, visi objeto, visu pires. O: vosi prato, voso hashi, vosu máquina. U: vusa balde, vuso caixa, vusu palito de dente.
 - V-T, partes do carro, o fazer + tempo. A: vata capô, vate para-brisa, vati lataria, vatu porta-malas. E: veta farol, vete pisca-pisca, veti painel do carro, veto volante, vetu buzina. I: vita acelerador, vite marcha do carro, viti câmbio do carro, vito embreagem, vitu freio. O: vota motor, vote biela, voto cilindro, votu virabrequim. U: vuta escapamento, vuti arrefecimento, vutu radiador.
-- V-V, ferramentas, o fazer + o fazer. A: vava escavadeira, vave serra, vavo ferramenta, vavu chave de fenda. E: veva picareta, veve enxada, vevi pá, vevo colher de pedreiro, vevu espátula. I: viva guindaste, vive prego, vivi máquina de obra, vivo betoneira, vivu furadeira. O: vova martelo, vove parafuso, vovi rosca, vovo porca de parafuso, vovu encaixe. U: vuva prumo, vuvi esquadro, vuvu nível de bolha.
-- V-X, trajes e tecelagem, o fazer + lado. A: vaxa uniforme, vaxe fantasia de vestir, vaxi traje, vaxo pijama, vaxu trapo. E: vexa máscara, vexe óculos, vexi acessório, vexo gravata. I: vixa varal, vixe cabide, vixi corte. O, o que se abre na mão: voxa guarda-chuva, voxu leque. U: vuxa tear, vuxe tricô, vuxi tecelagem, vuxo crochê.
-- V-Y, equipamento de saúde, o fazer + profundidade. A: vaya bisturi, vaye seringa, vayi instrumento médico, vayo sonda, vayu termômetro. E: veya maca, veye cadeira de rodas, veyo muleta, veyu chave. I: viya telescópio, viye binóculo, viyi microscópio, viyu lente. O: voya secador de cabelo, voye barbeador. U: vuyu bengala.
-- V-Z, veículos especiais, o fazer + altura. A: vaza nave espacial, vaze helicóptero, vazi aeronave, vazo paraquedas. E: veza ambulância, veze viatura, vezi táxi, vezo trator, vezu reboque.
+- V-V, ferramentas, o fazer + o fazer. A: vava escavadeira, vavi espátula, vavo ferramenta, vavu chave de fenda. E: veve enxada, vevo colher de pedreiro. I: viva guindaste, vive prego, vivi máquina de obra, vivu furadeira. O: vova martelo, vove parafuso, vovo porca de parafuso. U: vuva prumo, vuvi esquadro, vuvu nível de bolha.
+- V-X, trajes e tecelagem, o fazer + lado. A: vaxa uniforme, vaxi traje, vaxu trapo. E: vexe óculos, vexo gravata. I: vixa varal, vixi corte, vixu cabide. U: vuxa tear, vuxi tecelagem.
+- V-Y, equipamento de saúde, o fazer + profundidade. A: vaya bisturi, vaye seringa, vayi instrumento médico, vayo sonda, vayu termômetro. E: veya maca, veye cadeira de rodas, veyo muleta, veyu chave. I: viya telescópio, viyi microscópio, viyu lente. O: voya secador de cabelo, voye barbeador. U: vuyu bengala.
+- V-Z, veículos especiais, o fazer + altura. A: vaza nave espacial, vaze helicóptero, vazi aeronave, vazo paraquedas. E: veza ambulância, veze viatura, vezi táxi, vezo trator, vezu reboque. O: voze saco.
 
 R, A VIDA (COM O P DE APOIO: PR)
 
@@ -560,7 +560,7 @@ R, A VIDA (COM O P DE APOIO: PR)
 - PR-P, campo, vida + matéria. A: prapa agricultura, prape pecuária, prapi cultivo, prapo pesca, prapu caça. E: prepa touro, prepe boi, prepi gado, prepo bezerro, prepu cobra. I: pripa colheita, pripi safra, pripu semeadura. O: propa couve, prope repolho, propi espinafre, propo alface, propu rúcula. U: prupa berinjela, prupe pimentão, prupi legume, prupo pepino, prupu beterraba.
 - PR-R, doenças, vida + vida. A: prara infarto, prari doença crônica, praru lesão. E: prere diabetes, prero desnutrição. I: prira sinusite, priri doença respiratória, priru pneumonia. O: prore luxação, proro entorse. U: prura parasita, pruri micróbio, pruru fungo.
 - PR-S, refeições, vida + forma. A: prasa almoço, prasi massa, praso bolacha. E: presa bolo, prese jantar, presi comida, preso café da manhã, presu petisco. I: prisa banquete, prise lanche, prisi refeição, priso café, prisu sobremesa. O: prosa ensopado, prose salada, prosi vinho, proso molho, prosu caldo. U: pruse leite, prusi bebida, prusu chá.
-- PR-T, insetos e bichos pequenos, vida + tempo. Vida curta. A: prata libélula, prati formiga, prato vespa, pratu mosquito. E: preta abelha, prete besouro, preti rato, preto grilo, pretu pulga. I: prita cigarra, prite aranha, priti gafanhoto, prito mosca, pritu piolho. O: prota sapo, prote barata, proti caracol, proto minhoca, protu inseto. U: pruta castor, prute esquilo, pruto borboleta.
+- PR-T, insetos e bichos pequenos, vida + tempo. Vida curta. A: prata libélula, prati formiga, prato vespa, pratu mosquito. E: preta abelha, prete besouro, preti rato, preto grilo, pretu pulga. I: prita cigarra, prite aranha, priti gafanhoto, prito mosca, pritu piolho. O: prota sapo, prote barata, proto minhoca, protu inseto. U: pruta castor, prute esquilo, pruto borboleta.
 - PR-V, a vida, vida + o fazer. A: prava existência, pravi condição, pravu extinção. E: preva evolução, preve melhoria, previ transformação, prevo piora, prevu decadência. I: priva espécie, prive raça, privi criatura, privo célula, privu gene. O: prova seleção natural, prove adaptação, provi hereditariedade, provo mutação. U: pruva reino biológico, pruve cavalo, pruvi taxonomia, pruvo gênero biológico, pruvu subespécie.
 - PR-X, cuidados médicos, vida + lado. A: praxa transplante, praxi procedimento médico, praxu curativo. E: prexe internação, prexo repouso. I: prixa injeção, prixe gato, prixi dose, prixu pomada. O: proxa sopa, proxe anti-inflamatório, proxo analgésico. U: pruxa ressonância magnética, pruxi exame de imagem, pruxu ultrassom.
 - PR-Y, cozinhar, vida + profundidade. A: praya fritar, prayi cozinhar, prayo cozinhar no vapor, prayu amornar. E: preya triturar, preye ralar, preyo fatiar, preyu descascar. I: priya bater a massa, priyi mexer, priyo temperar, priyu polvilhar. O: proya passado do ponto, proye bem passado, proyo mal passado, proyu pão. U: pruya podre, pruyi assar, pruyu cremoso.
@@ -633,28 +633,28 @@ N, A QUANTIDADE
 - N-V, patrimônio, quantidade + o fazer. A: nava patrimônio, nave crédito, navi recurso, navo despesa. E: neve taxa, nevo desconto, nevu isenção. I: niva herança, nive fartura, nivi estoque, nivu nulo. O: nova imposto, nove doação, novi propriedade, novo empréstimo, novu aluguel.
 - N-X, análise, quantidade + lado. A os tipos, E a média, I o canal, O o oscilador, U a volatilidade. A: naxa análise fundamentalista, naxi análise de mercado, naxu análise técnica. E: nexa média móvel longa, nexi média móvel, nexu média móvel curta. I: nixa topo do canal, nixi canal de preço, nixu fundo do canal. O: noxa sobrecomprado, noxi oscilador, noxu sobrevendido. U: nuxa mercado agitado, nuxi volatilidade, nuxu mercado parado.
 - N-Y, teste e conta, quantidade + profundidade. A a conta, E o teste, I o sinal. A: naya conta real, naye conta de banco, nayi conta de negociação, nayu conta demo. E: neya teste em tempo real, neyi teste de estratégia, neyu backtest. I: niya setup, niye gatilho de entrada, niyi sinal de entrada.
-- N-Z, volume e área, quantidade + altura. A o volume, E a área. A: naza metro cúbico, nazi litro, nazu mililitro. E: neza quilômetro quadrado, neze hectare, nezi metro quadrado, nezu centímetro quadrado. I, para medir: niza balança, nize fita métrica, nizi régua, nizo cronômetro, nizu transferidor.
+- N-Z, volume e área, quantidade + altura. A: naza metro cúbico, nazi litro, nazu mililitro. E: neza quilômetro quadrado, neze hectare, nezi metro quadrado, nezu centímetro quadrado. I: niza balança, nize fita métrica, nizi régua, nizu transferidor.
 
 D, O LUGAR
 
 - A CHAVE DO LUGAR vai do mais amplo ao mais perto. A primeira vogal diz a fileira, da maior à menor, e a última mede dentro dela: debe continente, debi estado, debo esquina, diba capital, dibo vila, dibu bairro, duba quarteirão, dube terreno, dubu vaga. Os tijolos ficam fora da chave: deba mundo, dabe país, dobi cidade.
 - A natureza, D-R, desce: A o céu, I a mata, U a água. A casa, D-S, tem ordem própria, de fora para dentro e depois as passagens: A a casca, E os andares, I a casa, O os móveis, U por onde se passa.
 - D-B, Cidade e território. A: daba território, dabe país. E: deba mundo, debe continente, debi estado, debo esquina. I: diba capital, dibo vila, dibu bairro. O: doba parque, dobi cidade, dobo praça. U: duba quarteirão, dube terreno, dubi quintal, dubo ilha, dubu vaga.
-- D-D, construção, lugar + lugar, o que se ergue. A: dade laje, dadu ferragem de obra. E: deda acabamento de obra, dedi revestimento, dedo reboco, dedu argamassa. I: didi encanamento, didu esgoto. O: doda construção, dode reforma, dodi canteiro de obras, dodu demolição.
+- D-D, construção, lugar + lugar, o que se ergue. A: dadi pilar, dadu ferragem de obra. E: dede demolição, dedo reboco. I: dida caixa d'água, didi encanamento, didu esgoto. O: dode reforma. U: duda acabamento de obra, dudi construção.
 - D-F, floresta, fronteira e torre, lugar + comparação. E: defu torre. O: dofa floresta. U: dufo fronteira.
-- D-G, lugares de esporte, lugar + ritmo. A: daga estádio, dage piscina, dagi quadra, dago academia de ginástica. E: dega telhado, dege ginásio, degi fechadura, dego maçaneta, degu dobradiça. I: diga tranca, digi cadeado, digu trinco. O: doga vitral, dogi cortina, dogu claraboia. U: duga portão.
+- D-G, lugares de esporte, lugar + ritmo. A: daga estádio, dage piscina, dagi quadra, dago academia de ginástica. E: dega telhado, dege ginásio, dego maçaneta. I: diga tranca, digi cadeado, digu trinco. U: duga portão.
 - D-H, casas públicas, lugar + fala. A: daha senado, dahi assembleia, dahu câmara. E: dehe secretaria, deho departamento. I: diha quartel, dihi posto, diho parede, dihu cela. O: dohe cartório, doho agência. U: duha banco, duhe mar, duhi instituição, duhu guichê.
 - D-K, escola, lugar + conhecimento. A: daka universidade, dake faculdade, dako escola, daku creche. I: dika campus, dike auditório, diki laboratório, diko estúdio, diku cabine.
 - D-L, lugar, lugar + ligação. A: dala topo, dale superfície, dali meio, dalo base, dalu fundo. E: dela lado, deli posição, delo vizinhança. I: dila ambiente, dile área, dili lugar, dilo canto, dilu ponto exato. O: dola frente, dolu verso. U: dula distância.
-- D-M, moradia e hospedagem, lugar + vontade. A: dama palácio, dame sala, dami residência, damo apartamento, damu cabana. E: deme pousada, demi alojamento, demo abrigo, demu hotel. I: dime banheiro, dimi cômodo, dimu barraco. O: doma salão, domi castelo. U: dumo quarto.
+- D-M, moradia e hospedagem, lugar + vontade. A: dama palácio, dame sala, dami residência, damu cabana. E: deme pousada, demo abrigo, demu hotel. I: dima apartamento, dime banheiro, dimi cômodo, dimu barraco. O: domi castelo. U: duma alojamento, dumo quarto.
 - D-P, comércio e trabalho, lugar + relação. A: dapa shopping, dape supermercado, dapi local de trabalho, dapu quiosque. E: depa usina, depi loja, depo oficina. I: dipa farmácia, dipe padaria, dipi mercearia, dipo muro, dipu açougue. O: dopa churrascaria, dope pizzaria, dopi restaurante, dopo lanchonete, dopu mercado. U: dupa confeitaria, dupe fábrica, dupu bar.
 - D-R, Natureza. A: dara universo, dari natureza, daro lua, daru erva daninha. E: dera erva, deri muda, deru rio. I: dire árvore, diro galho. O: dora céu, dori folha. U: dure sol, duro riacho, duru poça.
-- D-S, Partes da casa. A: dase teto, dasi andar, daso cadeira, dasu banqueta. E: dese sótão, desi porta, deso mezanino, desu porão. I: disa prédio, diso casa. O: dosa escada, dose sofá, dosu chão. U: dusa corredor, duse cama, dusu degrau.
+- D-S, Partes da casa. A: dasa teto, dasi andar, daso cadeira, dasu banqueta. E: dese sótão, desi porta, deso mezanino. I: disa prédio, diso casa. O: dosa escada, dose sofá, dosu chão. U: dusa corredor, duse cama, dusu degrau.
 - D-T, janela, lugar + tempo. A: dato janela.
 - D-V, Caminhos. A: dava rodovia, dave caminho, davi calçada, davu beco. E: deve túnel, devi rua, devo trilha, devu lombada. I: diva acesso, dive atalho, divi travessia, divo desvio, divu bloqueio. O: dovu ponte.
-- D-X, fazenda, lugar + lado. A: daxa estância, daxe fazenda, daxi propriedade rural, daxo chácara, daxu roça. I: dixa pasto, dixi estrebaria, dixo chiqueiro, dixu galinheiro. O: doxa silo, doxe celeiro. U: duxi curral, duxo lago.
+- D-X, fazenda, lugar + lado. A: daxa estância, daxe fazenda, daxi propriedade rural, daxo chácara, daxu roça. I: dixa pasto, dixi estrebaria, dixo chiqueiro, dixu galinheiro. O: doxa silo, doxe celeiro. U: duxa colchão, duxi curral, duxo lago.
 - D-Y, Desastres. A: daya terremoto, daye incêndio, dayi desastre natural, dayo enchente, dayu deslizamento. E: deya resgate, deye socorro, deyi emergência, deyo acidente, deyu desastre. I: diye hospital, diyi clínica. O: doya mesa, doye pronto-socorro.
-- D-Z, móveis, lugar + altura. A: daza armário, daze guarda-roupa, dazi estante, dazo prateleira, dazu gaveta. E: deza colchão, deze manta, dezi lençol, dezo travesseiro. I: dizi destino da alma.
+- D-Z, móveis, lugar + altura. A: daza armário, dazi estante, dazo prateleira, dazu gaveta. E: deze manta, dezo travesseiro. I: dizi destino da alma.
 
 L, A LIGAÇÃO
 
@@ -676,13 +676,13 @@ L, A LIGAÇÃO
 - L-X, competição, ligação + lado: cada um do seu lado. A o nome, E quem participa, O a ação, U a concorrência. A: laxa competição, laxe disputa, laxi concurso, laxo sorteio, laxu aposta. E: lexa finalista, lexi participante, lexo desistente. I: lixi palavra que cai sobre alguém. O: loxa competir, loxe disputar, loxi concorrer, loxo sortear, loxu apostar. U: luxa monopólio, luxi concorrência.
 - L-Y, rede social, ligação + profundidade. A quem aparece, I o que se publica. A: laya celebridade, laye influenciador, layi perfil, layo usuário, layu anônimo. I: liya transmissão ao vivo, liye postagem, liyi página de internet, liyo curtida, liyu notificação.
 - L-Z, o sagrado, ligação + altura. A: laze templo, lazi tradição, lazo divindade. E: leza espírito, leze panteão, lezi fé, lezo túmulo, lezu milagre. I: liza comunidade de fé, lize rito, lizi o sagrado, lizo altar, lizu sacerdote. O: loze magia, lozi bruxa, lozo amuleto, lozu ancestral. U: luzi luto, luzo deus, luzu fantasma.
-- L-F, o que prende, ligação + comparação. A: lafa corrente, lafe gancho, lafi ímã, lafo elástico, lafu clipe de papel. E: lefi fita, lefo cadarço.
+- L-F, o que prende, ligação + comparação. A: lafa corrente, lafi ímã, lafu clipe de papel. E: lefi fita, lefo cadarço. I: lifa gancho.
 
 X, O LADO
 
 - X é lado: o que está ou anda na horizontal.
 - X-D, tabuleiro, lado + lugar. A a casa, a coluna e a fileira, E o passo do peão. A: xada coluna, xadi casa do tabuleiro, xadu fileira do tabuleiro. E: xeda passo duplo do peão, xedi en passant, xedu passo simples do peão.
-- X-K, sinais à vista, lado + conhecimento. A: xake faixa, xaki cartaz, xako bandeira, xaku adesivo. E: xeko crachá. I: xiki questão.
+- X-K, sinais à vista, lado + conhecimento. A: xaki cartaz, xako bandeira, xaku adesivo. E: xeko crachá. I: xiki questão.
 - X-V, deslocamento e rodas, lado + o fazer. A: xava progresso, xavi deslocamento, xavo retorno, xavu retirada. E: xeva flecha, xeve rumo, xevi direção. I: xiva tráfego, xivi transporte, xivo roda, xivu carona. O: xova polia, xove correia, xovi transmissão, xovo rolamento, xovu engrenagem. U: xuva mola, xuvi suspensão do carro, xuvo pneu, xuvu amortecedor.
 
 Y, A PROFUNDIDADE
@@ -698,7 +698,7 @@ Z, A ALTURA
 - Z é altura: o céu e o cosmos.
 - Z-D, céu, altura + lugar. A: zada galáxia, zade constelação, zadi espaço, zado nebulosa. E: zeda supernova, zedi estrela, zedo cometa, zedu estrela cadente. I: zida sistema solar, zido planeta, zidu asteroide. O: zoda amanhecer, zode arco-íris, zodi horizonte, zodo satélite, zodu entardecer. U: zuda eclipse, zudu buraco negro.
 - Z-G, cosmos, altura + ritmo. A: zaga logos, zage providência, zagi cosmos, zagu caos primordial. E: zega ressonância, zegi vibração, zegu imobilidade. I: ziga polo positivo, zigi polaridade, zigu polo negativo. U: zuga macrocosmo, zugi correspondência, zugu microcosmo.
-- Z-R, luz, altura + vida. A: zare luz. E: zera lustre, zere tocha, zeri lâmpada, zeru fósforo. I: ziri aparente, ziro oculto. U: zuro vela.
+- Z-R, luz, altura + vida. A: zare luz. E: zere tocha, zeru fósforo. I: ziri aparente, ziro oculto. U: zuro vela.
 - Z-T, órbita, altura + tempo. A os giros, E a distância. A: zata translação, zati órbita, zatu rotação. E: zeta ano-luz.
 
 PARTE 4: NOTAS POR ASSUNTO
@@ -708,6 +708,7 @@ CORPO E SAÚDE
 - Especialista é a parte do corpo + beri: badeberi cardiologista, biyoberi neurologista.
 - A saúde anda em séries, e o começo diz a parte do corpo. Doença, beha: badobeha amigdalite, puzebeha bronquite, bodabeha gastrite. Golpe súbito, toli relâmpago: bosatoli derrame cerebral, boyitoli cãibra, bayotoli fratura. Exame de imagem, sike foto: bayosike raio X, besusike tomografia.
 - A justiça e o governo andam em séries, e o final diz o tipo da coisa. Ramo do direito, bamo lei: hoxibamo direito penal, vimobamo direito do trabalho, novabamo direito tributário. Crime, hoxi: irahoxi assassinato, ukrihoxi sequestro, omahoxi terrorismo. Quem manda, moba governante e voma chefe: dobimoba prefeito, mibevoma governador, vepivoma delegado. Papel e palavra do tribunal: hamokopi acórdão, hatekuho sentença, imokopi autorização.
+- A casa e os objetos também andam em séries. Máquina, vosu: tilovosu ventilador, urevosu ar-condicionado, panovosu aspirador. Roupa, vibe: dusevibe pijama, gemivibe fantasia de vestir, yoluvibe biquíni. Tecido, voni: dusevoni lençol, datovoni cortina, bizovoni cachecol. Faca, vaso: pabevaso serra, preluvaso foice. Ferramenta, vavo: pedivavo pá, dorivavo ancinho, pudovavo picareta.
 - Metabolismo vai do excesso à falta: besunesura obesidade, prere diabetes, prero desnutrição, beyabeha anemia.
 - besusa fica com casca e couro; a pele da pessoa é buye.
 
@@ -719,7 +720,7 @@ COZINHA
 
 ROUPAS E COSTURA
 
-- vana a vanu: do bordado, a mão mais fina, ao rasgo. O remendo, vano, fica entre a costura e o rasgo.
+- vana a vanu: do bordado, a mão mais fina, ao rasgo. O remendo, vono, fica entre a costura e o rasgo.
 - vani é a costura, a coisa; voluvi é costurar. Quem costura é vanibi.
 - Bombacha é anixusa, a roupa larga.
 - Passar roupa é anivuvi, deixar liso; passar por um lugar é eda epo.
@@ -742,14 +743,14 @@ NATUREZA E CAMPO
 
 CONSTRUÇÃO E MECÂNICA
 
-- deda a dedu: a parede de fora para dentro, do acabamento à argamassa.
-- doda e dodu são as duas pontas da obra: construção e demolição. dodi, o canteiro, é o meio.
+- duda a pudopeda: a parede de fora para dentro, do acabamento à argamassa.
+- dudi e dede são as duas pontas da obra: construção e demolição. vovayodi, o canteiro, é o meio.
 - vuva a vuvu: prumo mede o que está de pé, nível o que está deitado, e o esquadro, vuvi, o ângulo entre os dois.
 - xuva mola e xuvu amortecedor são opostos: uma devolve o impacto, o outro o apaga.
 - Quem faz: a coisa + bi, vekobi eletricista, pasopovibi soldador. Encanador é pilobi, a pessoa da água.
 - Virar: ope quando gira, ga quando se torna outra coisa.
 - Motor é vota, com vada pistão, vote biela, voto cilindro e votu virabrequim.
-- Parafuso é vove, entre a solda e a rosca. Cano é dido, calha dide, caixa d'água dida, pilar dado, engrenagem xovu.
+- Parafuso é vove, entre a solda e a rosca. Cano é pilodave, calha teludave, caixa d'água dida, pilar dadi, engrenagem xovu.
 
 ESCOLA E ESPORTES
 

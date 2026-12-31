@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ _バージョン0.062a_
 | **O** | *moba* 支配者、王 | *mobe* 同盟 |  | *mobo* 労働組合 |  |
 | **U** |  |  | *mubi* 参加 |  | *mubu* 市民 |
 
-**もっと長い単語：** *mabohamo* 陪審裁判、*mabohuko* 代表者、*mabohukovi* 代表する、*mabokeyi* 社会学、*mabovido* バス、*mibebamo* 行政法、*mibediso* 省、省庁、*mibedisobi* 大臣、*mibevi* 統治する、*mibevimo* 政治、*mibevoma* 知事、*mobaboli* 王子、王女、*mobagimebi* チェスをする人、棋士、*mobahuko* 権威。
+**もっと長い単語：** *mabohamo* 陪審裁判、*mabohuko* 代表者、*mabohukovi* 代表する、*mabokeyi* 社会学、*mabovido* バス、*mibebamo* 行政法、*mibediso* 省、省庁、*mibedisobi* 大臣、*mibevi* 統治する、*mibevimo* 政治、*mibevoma* 知事、*mobaboli* 王子、王女、*mobagimebi* チェスをする人、棋士、*mobahuko* 権威、*mobavubo* 冠、王冠、*mobavubovi* 王冠を授ける。
 
 ## M-M：考え方
 

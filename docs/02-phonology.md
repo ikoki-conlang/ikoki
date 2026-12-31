@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 ## Overview
 
@@ -34,7 +34,7 @@ The order below is the order of the subjects. See [the ontological system](09-on
 | **F** | /f/ | fricative, lip and teeth | voiceless | *f* in *fan* | *f* de *faca* | *fape*, to know someone |
 | **H** | /h/ | breath | voiceless | *h* in *hat* | *rr* de *carro* | *huki*, answer |
 | **N** | /n/ | nasal, tongue tip | voiced | *n* in *not* | *n* de *nada* | *name*, money |
-| **D** | /d/ | stop, tongue tip | voiced | *d* in *dog* | *d* de *dado* | *diso*, house |
+| **D** | /d/ | stop, tongue tip | voiced | *d* in *dog* | *d* de *dadi* | *diso*, house |
 | **L** | /l/ | lateral, tongue tip | voiced | *l* in *let* | *l* de *lata* | *lumo*, help |
 | **X** | /ʃ/ | fricative, behind the teeth | voiceless | *sh* in *ship* | *x* de *xale* | *xeye*, diagonal |
 | **Y** | /ʒ/ | fricative, behind the teeth | voiced | *s* in *measure* | *j* de *já* | *yolu*, beach |

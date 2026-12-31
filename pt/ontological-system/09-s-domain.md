@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -139,7 +139,7 @@ Forma e forma.
 | **O** |  | *sose* cubo | *sosi* ângulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
 
-**Palavras maiores:** *sasekoni* código de barras, *saseva* vetor, *sasevi* sublinhar.
+**Palavras maiores:** *sasekoni* código de barras, *saseproda* texugo, *sasepruve* zebra, *saseva* vetor, *sasevi* sublinhar, *sasevoni* faixa.
 
 ## S-F: Cores
 

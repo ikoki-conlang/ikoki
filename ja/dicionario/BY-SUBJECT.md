@@ -774,12 +774,12 @@
 |---|---|
 | vexe | 眼鏡 |
 | vaxa | 制服 |
-| vaxe | 衣装 |
+| gemivibe | 衣装 |
 | vaxi | 装い |
-| vaxo | パジャマ |
+| dusevibe | パジャマ |
 | vaxu | ぼろ布、ぞうきん |
-| vexa | 仮面、マスク |
-| vexi | 小物、アクセサリー |
+| befivibe | 仮面、マスク |
+| vibeveli | 小物、アクセサリー |
 | vexo | ネクタイ |
 | vilasu | ペンダント |
 | durepide | サングラス |
@@ -812,15 +812,15 @@
 
 | 単語 | 日本語 |
 |---|---|
-| vola | スーツケース |
+| vadevile | スーツケース |
 | vole | リュックサック |
 | vala | 荷物（旅行の） |
 | vile | かばん、バッグ |
 | vali | 包み、箱 |
-| valo | 買い物袋 |
+| dopuvile | 買い物袋 |
 | valu | 財布 |
 | volo | ケース、入れ物 |
-| voli | 袋 |
+| voze | 袋 |
 
 ## 存在すること
 
@@ -1042,19 +1042,19 @@
 
 | 単語 | 日本語 |
 |---|---|
-| pevi | 接着剤、のり |
+| piva | 接着剤、のり |
 | pava | コンクリート |
-| pave | れんが |
-| pavo | 瓦 |
+| pedipudo | れんが |
+| degapudo | 瓦 |
 | povi | ろう、ワックス |
-| pevu | ニス |
+| pabezare | ニス |
 | peve | 樹脂 |
 | pavu | タイル |
 | pevo | 絵の具、ペンキ、インク |
 | pavi | 陶磁器、セラミック |
 | panosi | セメント |
 | pide | ガラス |
-| pemisi | 石こう |
+| panopudo | 石こう |
 | pavisi | 磁器 |
 
 ## カレンダー
@@ -1308,7 +1308,7 @@
 | bifevibe | シャツ |
 | vibe | 服 |
 | vibu | ベスト |
-| voba | ワンピース、ドレス |
+| vabi | ワンピース、ドレス |
 | vobi | ズボン |
 | vuba | ブーツ |
 | vebu | 靴 |
@@ -1316,35 +1316,35 @@
 | ofrisu | ちょうネクタイ |
 | voluvi | 縫う |
 | xivovibe | スカート |
-| vibo | エプロン |
+| presivibe | エプロン |
 | vubi | サンダル、スリッパ |
-| vube | スニーカー |
-| vabe | 冠、王冠 |
-| vabo | キャップ |
-| veba | マフラー |
+| gubevebu | スニーカー |
+| mobavubo | 冠、王冠 |
+| durevubo | キャップ |
+| bizovoni | マフラー |
 | vebo | ベルト |
 | vobo | 短パン |
-| vobu | 下着 |
+| buyevibe | 下着 |
 | vebuvi | 靴をはく |
-| daze | 洋服だんす、クローゼット |
+| vibedumo | 洋服だんす、クローゼット |
 | vibedu | 試着室 |
 | viha | ポンチョ |
-| vihe | ジャケット |
+| tilovibe | ジャケット |
 | vihi | 防寒着、セーター |
-| viho | スウェット、トレーナー |
+| gubevibe | スウェット、トレーナー |
 | vihu | ショール |
-| veha | ブラウス |
+| bohuvibe | ブラウス |
 | vehe | Tシャツ |
 | veho | タンクトップ |
-| voha | ブラジャー |
+| bofuvibe | ブラジャー |
 | voho | 男性用下着 |
-| vohu | ショーツ（女性用下着） |
+| buyevobi | ショーツ（女性用下着） |
 | vuha | ワンピース水着 |
-| vuhe | ビキニ |
+| yoluvibe | ビキニ |
 | vuhi | 水着 |
 | vuhu | 水泳パンツ |
 | vaha | ニット帽 |
-| vahe | フード |
+| bosavibe | フード |
 | vahi | ハンカチ、スカーフ |
 | vahu | ベール |
 | anixusa | ボンバーシャ（ガウチョのズボン） |
@@ -1510,29 +1510,29 @@
 
 | 単語 | 日本語 |
 |---|---|
-| dido | 管 |
-| dado | 柱 |
-| dide | 雨どい |
+| pilodave | 管 |
+| dadi | 柱 |
+| teludave | 雨どい |
 | sidi | アスファルト |
-| dade | スラブ（床板） |
+| pudodega | スラブ（床板） |
 | dadu | 鉄筋 |
-| deda | 仕上げ工事 |
-| dedi | 外装材 |
+| duda | 仕上げ工事 |
+| dihobuye | 外装材 |
 | dedo | しっくい |
-| dedu | モルタル |
+| pudopeda | モルタル |
 | didi | 配管 |
 | didu | 下水道 |
-| doda | 建設 |
+| dudi | 建設 |
 | dode | 改修、リフォーム |
-| dodi | 工事現場 |
-| dodu | 取り壊し |
+| vovayodi | 工事現場 |
+| dede | 取り壊し |
 | sida | 砕石 |
 | sidu | 石灰 |
 | dodevi | 改修する |
-| doduvi | 取り壊す |
-| dedivi | 上張りする、外装する |
+| dedevi | 取り壊す |
+| dihobuyevi | 上張りする、外装する |
 | dida | 貯水タンク |
-| peta | がれき |
+| dipopetu | がれき |
 | vikodosa | エスカレーター |
 
 ## 工事の道具
@@ -1540,24 +1540,24 @@
 | 単語 | 日本語 |
 |---|---|
 | vove | ねじ |
-| veva | つるはし |
+| pudovavo | つるはし |
 | veve | くわ |
-| vevi | シャベル |
+| pedivavo | シャベル |
 | vevo | こて |
-| vevu | へら |
+| vavi | へら |
 | viva | クレーン |
 | vava | ショベルカー |
 | vivi | 建設機械 |
-| vivo | コンクリートミキサー |
+| pudovosu | コンクリートミキサー |
 | vivu | ドリル |
 | pasopovi | 溶接 |
-| vovi | ねじ山 |
-| vovu | 継ぎ手、はめ込み |
+| xivosase | ねじ山 |
+| osuyudo | 継ぎ手、はめ込み |
 | vuva | 下げ振り |
 | vuvi | 直角定規 |
 | vuvu | 水準器 |
 | pasopovivi | 溶接する |
-| vovuvi | はめ込む |
+| osuyudovi | はめ込む |
 | pasopovibi | 溶接工 |
 | vovo | ナット |
 | busovido | 手押し車 |
@@ -1728,39 +1728,39 @@
 | 単語 | 日本語 |
 |---|---|
 | viko | 電気 |
-| vike | 電池、バッテリー |
+| vikovuso | 電池、バッテリー |
 | viki | 機器、装置 |
 | veko | 電気コード |
 | viku | コンセント |
-| voka | アンテナ |
+| vakesodi | アンテナ |
 | vake | ラジオ |
-| voki | テレビ |
+| vakesuko | テレビ |
 | voko | カメラ |
-| voku | マイク |
+| hukovosu | マイク |
 | vaka | 冷蔵庫 |
 | veke | コンロ |
 | vaki | 家電 |
-| vako | 電子レンジ |
+| yulevosu | 電子レンジ |
 | vaku | ミキサー |
-| veka | 暖房器具 |
-| veki | 扇風機 |
-| veku | エアコン |
+| eruvosu | 暖房器具 |
+| tilovosu | 扇風機 |
+| urevosu | エアコン |
 | vuka | プリンター |
-| vuke | モニター |
+| kanesuko | モニター |
 | vuki | 周辺機器 |
-| vuko | スピーカー |
+| prekuvuso | スピーカー |
 | vuku | ヘッドホン |
 | vukavi | 印刷する |
 | vekobi | 電気工事士 |
 | ilkusi | スイッチ |
-| pefa | 掃除機 |
-| tato | 目覚まし時計 |
-| vikesi | 充電器 |
+| panovosu | 掃除機 |
+| eritate | 目覚まし時計 |
+| vikovosu | 充電器 |
 | bezesi | ドローン |
 | vikosu | ヒューズ |
 | vosisa | 食洗機 |
 | esosi | 延長コード |
-| nizo | ストップウォッチ |
+| gubetate | ストップウォッチ |
 | vetasa | スポットライト |
 | hukosa | メガホン |
 | vukasu | インクカートリッジ |
@@ -1769,10 +1769,10 @@
 | vukusu | ワイヤレスイヤホン |
 | vuka pa visi | 3Dプリンター |
 | pafa | 洗濯機 |
-| pafe | 乾燥機 |
+| pufi | 乾燥機 |
 | vakuso | ジューサー |
 | vikusi | 差し込みプラグ |
-| vokisu | リモコン |
+| epaveyu | リモコン |
 | tilova | 風車の羽根 |
 
 ## デジタルの世界
@@ -2167,7 +2167,7 @@
 | pe mava | 無力な、無防備な |
 | pi ahiru | 実は、本当は |
 | po ahizu | もちろん、確かに |
-| pudo vosa | 石の流し台、石の水盤 |
+| pudo proxavosi | 石の流し台、石の水盤 |
 | gi blu | 正気を失っている |
 | vodipabe | マスト、帆柱 |
 | ga pilo | 溶ける |
@@ -2769,7 +2769,7 @@
 | irobi | 治療師、ヒーラー |
 | gerubi | 吟遊詩人 |
 | kopisa | 巻物 |
-| desuda | ダンジョン、地下牢 |
+| domihoma | ダンジョン、地下牢 |
 | nomisa | 宝物 |
 | otixosi | 戦利品 |
 | vumeda | ギルド |
@@ -2890,7 +2890,7 @@
 | mabohukovi | 代表する |
 | atrigemivi | 選出する |
 | atrikopidu | 投票箱 |
-| vabevi | 王冠を授ける |
+| mobavubovi | 王冠を授ける |
 | mata | 再選 |
 | mati | 任期 |
 | matu | 辞任 |
@@ -3111,7 +3111,7 @@
 | defu | 塔 |
 | dega | 屋根 |
 | dese | 屋根裏 |
-| dase | 天井 |
+| dasa | 天井 |
 | deso | 中二階 |
 | dusa | 廊下 |
 | dasi | 階（建物の） |
@@ -3128,16 +3128,16 @@
 | daso | いす |
 | dasu | スツール、ベンチ |
 | dosuse | じゅうたん |
-| desu | 地下室 |
+| dosudumo | 地下室 |
 | dosu | 床、地面 |
 | dusu | 段（階段の） |
-| zeri | ランプ、電球 |
-| zera | シャンデリア |
+| vikozare | ランプ、電球 |
+| velizare | シャンデリア |
 | zuro | ろうそく |
 | iredi | 寝室（共同の）、寮 |
 | degasu | 軒 |
 | isisi | 格子、鉄柵 |
-| doga | ステンドグラス |
+| prikopide | ステンドグラス |
 | digi | 南京錠 |
 | digu | 掛け金 |
 | diga | かんぬき |
@@ -3145,7 +3145,7 @@
 | isadi | 出口 |
 | desidi | 玄関先、ベランダ（一階の） |
 | presidi | 台所 |
-| dogi | カーテン |
+| datovoni | カーテン |
 | zurodi | 燭台、壁つけ照明 |
 | eflisi | 手すり、欄干 |
 | uvedi | 居間、リビング |
@@ -3160,31 +3160,29 @@
 | dezo | 枕 |
 | vosudi | 機関室 |
 | pefe | ほうき |
-| pafo | アイロン |
+| vibepaso | アイロン |
 | dosuvi | ほうきで掃く |
 | duga | 門 |
 | deside | 戸口、敷居 |
 | dosudi | 床材、床 |
 | disosi | 家具 |
-| degu | ちょうつがい |
+| desipaso | ちょうつがい |
 | desidu | バルコニー |
 | dosasa | 大階段 |
-| dogu | 天窓 |
+| degadato | 天窓 |
 | dosaso | らせん階段 |
-| proti | かたつむり |
 | dosadi | 足場（工事の） |
 | doyasi | ナプキン |
-| dezi | シーツ |
+| dusevoni | シーツ |
 | dasosu | 鞍 |
-| deza | マットレス |
+| duxa | マットレス |
 | dasosa | 王座 |
-| pragu | すずめ |
 | potosi | 灰皿 |
 | sikisa | 額縁 |
 | proyusi | トースター |
 | pelidi | 冷凍庫 |
 | pefo | スポンジ |
-| pefu | 洗剤 |
+| vosiprebi | 洗剤 |
 | irtadi | ごみ箱 |
 | dimesi | 便器 |
 | aisedi | 洗濯室、コインランドリー |
@@ -3192,19 +3190,19 @@
 | dimekopi | トイレットペーパー |
 | ikodoya | 書き物机、勉強机 |
 | pofe | モップ |
-| pefi | 水切りワイパー |
+| dosupema | 水切りワイパー |
 | adisusi | 消毒剤 |
 | sifasi | 漂白剤 |
 | irbivasu | ねずみ捕り |
 | vibevuso | 洗濯かご |
 | protusepa | 殺虫剤 |
-| pefiki | 掃除用品 |
+| aisevavo | 掃除用品 |
 | pafi | 粉せっけん |
 | pafu | 柔軟剤 |
-| pofa | 雑巾 |
-| pofi | クリーニングクロス |
+| dosuvoni | 雑巾 |
+| aisevoni | クリーニングクロス |
 | pofo | ふきん |
-| pofu | はたき |
+| panovavo | はたき |
 | doyasa | テーブルクロス |
 | doyase | ランチョンマット |
 | dusesa | 二段ベッド |
@@ -3213,16 +3211,16 @@
 | dezesa | 掛け布団 |
 | dezosu | クッション |
 | dezosi | 枕カバー |
-| dogise | ブラインド |
-| zerire | 電気スタンド |
-| zeriru | 懐中電灯 |
+| datopabe | ブラインド |
+| zarevubo | 電気スタンド |
+| vikozareru | 懐中電灯 |
 | pefesi | ちりとり |
 | dipo | 塀 |
 | dame | ラウンジ |
-| lafe | フック、かぎ |
+| lifa | フック、かぎ |
 | prolidi | あずまや |
 | vixa | 物干し |
-| vixe | ハンガー |
+| vixu | ハンガー |
 | vixavi | つるす、掛ける |
 | befidi | 建物の正面 |
 | betaduse | ゆりかご、ベビーベッド |
@@ -3237,14 +3235,14 @@
 | dama | 宮殿 |
 | domi | 城 |
 | dami | 住まい |
-| damo | アパート、マンション |
+| dima | アパート、マンション |
 | damu | 小屋 |
-| doma | 広間 |
+| damesa | 広間 |
 | dimi | 室、部屋全般 |
 | dime | 浴室、トイレ |
-| damosi | 集合住宅、マンション（管理組合のある） |
+| dimasi | 集合住宅、マンション（管理組合のある） |
 | deme | 宿屋、旅館 |
-| demi | 宿泊 |
+| duma | 宿泊 |
 | demo | 避難所 |
 | dimu | あばら屋 |
 
@@ -3454,7 +3452,7 @@
 | prutori | 蛾 |
 | pretasi | はちの巣（箱） |
 | biseprotu | ムカデ |
-| pebudi | 繭 |
+| prutodiso | 繭 |
 | protutu | 幼虫 |
 | safiru | てんとう虫 |
 | zarere | ほたる |
@@ -3607,7 +3605,7 @@
 | paye | 真珠 |
 | payi | 水晶、クリスタル |
 | payu | 大理石 |
-| payo | 象牙 |
+| bedupudo | 象牙 |
 | vila | 首飾り、ネックレス |
 | veli | 宝石、宝飾品 |
 | payiri | 琥珀 |
@@ -3825,7 +3823,7 @@
 | praposi | 釣り針 |
 | guda | メリーゴーラウンド |
 | gemixivo | 観覧車 |
-| kepudi | 切符売り場 |
+| asikopidi | 切符売り場 |
 | bisegoma | バレエ |
 | ohibi | ピエロ、道化師 |
 
@@ -3927,7 +3925,7 @@
 | proguki | 霊長類 |
 | prugaki | くじら類 |
 | priteki | クモ類 |
-| protiki | 軟体動物 |
+| disoprodaki | 軟体動物 |
 | pruguki | 甲殻類 |
 | prenoki | かんきつ類 |
 | pruneki | いも類 |
@@ -4545,13 +4543,13 @@
 
 | 単語 | 日本語 |
 |---|---|
-| degi | 錠、鍵穴 |
+| veyuyudo | 錠、鍵穴 |
 | vasa | トランク、大箱 |
-| vase | バケツ |
+| vusa | バケツ |
 | vuso | 箱 |
 | vaho | 瓶、ボトル |
 | vasu | 缶 |
-| vosa | どんぶり、鉢 |
+| proxavosi | どんぶり、鉢 |
 | vosi | 皿 |
 | vasi | カップ |
 | vesa | コップ |
@@ -4566,7 +4564,7 @@
 | priledu | 植木鉢 |
 | lafa | 鎖 |
 | opesi | 丸い |
-| vule | はさみ |
+| kopivaso | はさみ |
 | ofridi | 結び目 |
 | bitosi | 像、彫像 |
 | udasi | お盆 |
@@ -4576,12 +4574,12 @@
 | petu | ごみ |
 | opesu | 輪（わ） |
 | visu | 受け皿 |
-| voxa | 傘 |
+| teluvubo | 傘 |
 | erusa | ボイラー、釜 |
 | gaxo | 賞、トロフィー |
 | bevidi | 取っ手、柄 |
 | veyusi | キーホルダー |
-| vesu | ティーポット、急須 |
+| prisovaho | ティーポット、急須 |
 | veso | やかん |
 | opesivi | 丸くする、四捨五入する |
 | vivevi | くぎを打つ |
@@ -4604,7 +4602,7 @@
 | lafi | 磁石 |
 | niza | はかり |
 | polosi | じょうご |
-| vasesa | 樽 |
+| vahosa | 樽 |
 | zere | 松明、たいまつ |
 | presivavo | カトラリー |
 | asuvavo | 栓抜き、缶切り |
@@ -4612,10 +4610,10 @@
 | buhisu | ストロー |
 | pugesu | ライター |
 | sikesi | 写真立て |
-| viye | 双眼鏡 |
+| epabosi | 双眼鏡 |
 | busopide | 虫眼鏡 |
 | puyotate | 砂時計 |
-| voxu | 扇子 |
+| tilokopi | 扇子 |
 | zurovolu | ろうそくの芯 |
 | vusu | つまようじ |
 | vasosu | ポケットナイフ |
@@ -4627,7 +4625,7 @@
 | vesasa | 水差し |
 | pogivehi | 鍋つかみ |
 | xakopabe | 旗ざお |
-| lafo | 輪ゴム |
+| pemavulo | 輪ゴム |
 | vusoki | 入れ物 |
 | vasiki | 食器 |
 | vivese | ホチキスの針 |
@@ -6544,21 +6542,21 @@
 | kopi | 紙 |
 | kapo | 地図 |
 | kapa | 卒業証書、学位記 |
-| kape | 証明書、修了証 |
+| ikekopi | 証明書、修了証 |
 | kapi | 履歴書 |
 | kepo | 記入用紙 |
 | kapu | 申請書 |
-| kepa | パスポート |
+| dabekahe | パスポート |
 | kepe | ビザ |
-| kepi | カード |
-| kepu | 入場券 |
+| kopo | カード |
+| asikopi | 入場券 |
 | kipa | 百科事典 |
-| kipe | 辞書 |
+| kuhokahe | 辞書 |
 | kipi | 説明書 |
-| kipo | チュートリアル |
+| ekidave | チュートリアル |
 | kipu | 指示 |
 | kupa | 概要図、図式 |
-| kupe | 図解 |
+| kimeseki | 図解 |
 | kupi | グラフ |
 | kapuvi | 申請する |
 | debakapo | 世界地図 |
@@ -6799,7 +6797,7 @@
 | tunename | 月謝 |
 | namekopi | 払込票 |
 | vadename | 送料 |
-| kepi pa naye | デビットカード |
+| kopo pa naye | デビットカード |
 | napihi | 小切手 |
 
 ## 刑罰と期限
@@ -7913,43 +7911,43 @@
 | vuli | 指ぬき |
 | vonibi | ミイラ |
 | vana | 刺しゅう |
-| vane | レース（布） |
+| yudovoni | レース（布） |
 | vani | 縫い目、裁縫 |
-| vano | 継ぎ当て |
+| vono | 継ぎ当て |
 | vanu | 破れ |
-| vena | ファスナー |
+| pasosase | ファスナー |
 | vene | バックル |
-| veni | 留め具 |
+| vibedesi | 留め具 |
 | veno | ボタン（服の） |
 | vone | ピン |
 | vina | ジーンズ |
-| vine | ビロード |
+| bexivoni | ビロード |
 | vinu | ニット生地 |
-| vino | リネン（麻） |
-| vona | 襟ぐり |
+| prilevoni | リネン（麻） |
+| bizoyudo | 襟ぐり |
 | vini | 型紙 |
-| vonu | すそ |
+| vonisube | すそ |
 | vuna | 色鮮やかな |
 | vuni | 模様、柄 |
-| vuno | しま模様 |
+| vonisase | しま模様 |
 | venovi | ボタンをとめる |
 | vanavi | 刺しゅうする |
-| vanovi | 継ぎを当てる |
+| vonovi | 継ぎを当てる |
 | vanibi | 仕立て屋、裁縫師 |
 | vula | ミシン |
 | vonisu | 端切れ |
 | vonide | テント、露店 |
 | vonida | 野営地、キャンプ場 |
-| vune | チェック柄 |
+| gimevoni | チェック柄 |
 | vunu | 水玉模様 |
-| ve vuno | しま模様の |
+| ve vonisase | しま模様の |
 | ve vuni | 柄物の |
 | volugeba | 毛糸玉 |
 | vela | ロープ |
 | volu | 糸 |
 | vele | ひも |
 | velo | 縫い糸 |
-| velu | 糸くず |
+| voluru | 糸くず |
 
 ## 店と仕事
 
@@ -8049,9 +8047,9 @@
 |---|---|
 | pama | プラスチック |
 | pema | ゴム、消しゴム |
-| pemi | 工作用粘土 |
+| gumopeda | 工作用粘土 |
 | pemo | ジェル |
-| pemu | 泡、フォーム |
+| prebipuze | 泡、フォーム |
 
 ## 歌
 
@@ -8676,11 +8674,11 @@
 |---|---|
 | vavo | 道具 |
 | direvavo | 斧、おの |
-| vave | のこぎり |
+| pabevaso | のこぎり |
 | vavore | ペンチ |
 | vavu | ドライバー（工具） |
 | vovara | 大ハンマー |
-| vaveru | 手のこぎり |
+| pabevasoru | 手のこぎり |
 | vavora | ノミ（大工道具） |
 | vavoro | かんな |
 | vavure | レンチ、スパナ |
@@ -8688,8 +8686,8 @@
 | vavodu | 道具箱 |
 | uvenasi | 紙やすり |
 | vara | すき（農具） |
-| vare | かま（農具） |
-| varo | くま手 |
+| preluvaso | かま（農具） |
+| dorivavo | くま手 |
 | varu | じょうろ |
 | varuvi | 水をやる |
 | varusa | ホース |
@@ -8710,14 +8708,14 @@
 |---|---|
 | gumo | おもちゃ |
 | guma | たこ（遊び） |
-| gume | 風船 |
+| puzegeba | 風船 |
 | gumi | 人形 |
 | gumu | こま |
 | gumisi | 人形劇の人形、あやつり人形 |
 | gudu | ヨーヨー |
 | pidegeba | ビー玉 |
-| gudo | すべり台 |
-| gude | シーソー |
+| izodave | すべり台 |
+| gumopabe | シーソー |
 | bovedi | トランポリン |
 | gido | フィギュア |
 
@@ -8764,8 +8762,8 @@
 | vidovodi | フェリー |
 | bisevodu | キックボード |
 | bezodi | 滑走路 |
-| volavi | 荷造りする |
-| usi vola | 荷ほどきする |
+| vadevilevi | 荷造りする |
+| usi vadevile | 荷ほどきする |
 | deyovi | 衝突する |
 | xuvovi | スリップする |
 | izesa | ロケット |
@@ -8881,7 +8879,7 @@
 | 単語 | 日本語 |
 |---|---|
 | xako | 旗 |
-| xake | 横断幕、帯 |
+| sasevoni | 横断幕、帯 |
 | xaki | ポスター |
 | xeko | バッジ |
 | xaku | シール、ステッカー |
@@ -9024,11 +9022,11 @@
 | 単語 | 日本語 |
 |---|---|
 | vuxa | 織機 |
-| vuxe | 編み物 |
+| valevoni | 編み物 |
 | vuxi | 織物 |
-| vuxo | かぎ針編み |
+| boxuvoni | かぎ針編み |
 | vuxivi | 織る |
-| vuxevi | 編み物をする |
+| valevonivi | 編み物をする |
 
 ## ぬらす・乾かす
 
@@ -9105,7 +9103,7 @@
 | bosiri | パンダ |
 | proga | ゴリラ |
 | dofaru | コヨーテ |
-| vexari | アライグマ |
+| huxeproda | アライグマ |
 | preguru | イタチ、フェレット |
 | viveri | ハリネズミ |
 | pruta | ビーバー |
@@ -9133,7 +9131,7 @@
 | eheri | ハイエナ |
 | proge | チンパンジー |
 | dirora | オランウータン |
-| vunoru | アナグマ |
+| saseproda | アナグマ |
 | dosuru | モグラ |
 | bebira | バク |
 | prugira | セイウチ |
@@ -9147,7 +9145,7 @@
 | sifara | 白鳥 |
 | bevari | つばめ |
 | dofare | ジャガー |
-| vunora | しまうま |
+| sasepruve | しまうま |
 | uyilara | らくだ |
 | derura | かば |
 | duhera | たこ（動物） |
@@ -9168,20 +9166,22 @@
 | duheri | くらげ |
 | dihoru | やもり |
 | yaneri | なんべいたげり（鳥） |
+| disoproda | かたつむり |
+| pragu | すずめ |
 
 ## 木と繊維
 
 | 単語 | 日本語 |
 |---|---|
-| pebu | 絹 |
+| prutovolu | 絹 |
 | pebe | 綿、コットン |
-| peba | 羊毛、ウール |
+| pregivolu | 羊毛、ウール |
 | disopabe | 梁、角材 |
 | paba | 丸太 |
 | pabe | 木材 |
-| pabo | 棒 |
+| piba | 棒 |
 | pabu | 小枝 |
-| pebi | 繊維 |
+| prilevolu | 繊維 |
 | afisusi | 板 |
 
 ## 仕事
@@ -9218,9 +9218,9 @@
 | yapivi | 並ぶ、列を作る |
 | ponivi | 積み重ねる |
 | kopivi | 包む |
-| pevivi | のりで貼る |
+| pivavi | のりで貼る |
 | vovavi | 金づちで打つ |
-| vavevi | のこぎりで切る |
+| pabevasovi | のこぎりで切る |
 | ikodi | 事務所、オフィス |
 
 ## 書くことと勉強

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Matter and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *peta* debris, rubble |  |  |  | *petu* trash, garbage |
+| **E** |  |  |  |  | *petu* trash, garbage |
 | **I** |  |  | *piti* negotiation |  |  |
 | **O** | *pota* fossil | *pote* rust | *poti* residue | *poto* ash | *potu* soot |
 
@@ -73,10 +73,11 @@ Matter and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paba* log | *pabe* wood |  | *pabo* rod, stick | *pabu* twig |
-| **E** | *peba* wool | *pebe* cotton | *pebi* fiber |  | *pebu* silk |
+| **A** | *paba* log | *pabe* wood |  |  | *pabu* twig |
+| **E** |  | *pebe* cotton |  |  |  |
+| **I** | *piba* rod, stick |  |  |  |  |
 
-**Longer words:** *pabebi* carpenter, *paberu* termite, *pebudi* cocoon.
+**Longer words:** *pabebi* carpenter, *paberu* termite, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
 
 ## P-M: Soft matter
 
@@ -85,9 +86,9 @@ Matter and feeling.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pama* plastic |  |  |  |  |
-| **E** | *pema* rubber, eraser |  | *pemi* modeling clay | *pemo* gel | *pemu* foam |
+| **E** | *pema* rubber, eraser |  |  | *pemo* gel |  |
 
-**Longer words:** *pemabedu* dentures, *pemisi* gypsum.
+**Longer words:** *pemabedu* dentures, *pemavulo* rubber band, elastic.
 
 ## P-G: Fire
 
@@ -106,11 +107,12 @@ Matter and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pava* concrete | *pave* brick | *pavi* ceramic | *pavo* roof tile | *pavu* tile |
-| **E** |  | *peve* resin | *pevi* glue | *pevo* paint, ink | *pevu* varnish |
+| **A** | *pava* concrete |  | *pavi* ceramic |  | *pavu* tile |
+| **E** |  | *peve* resin |  | *pevo* paint, ink |  |
+| **I** | *piva* glue |  |  |  |  |
 | **O** |  |  | *povi* wax |  |  |
 
-**Longer words:** *pavisi* porcelain, *pevivi* to glue, to paste, *pevori* squid, *povikuke* crayon.
+**Longer words:** *pavisi* porcelain, *pevori* squid, *pivavi* to glue, to paste, *povikuke* crayon.
 
 ## P-S: Metals
 
@@ -122,7 +124,7 @@ Matter and form.
 | **E** |  |  |  | *peso* copper |  |
 | **O** |  |  |  |  | *posu* gold |
 
-**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
+**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
 
 ## P-F: Cleaning
 
@@ -130,12 +132,13 @@ Matter and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pafa* washing machine, washer | *pafe* clothes dryer, dryer | *pafi* laundry detergent, washing powder | *pafo* clothes iron, iron (for clothes) | *pafu* fabric softener |
-| **E** | *pefa* vacuum cleaner | *pefe* broom | *pefi* squeegee | *pefo* sponge | *pefu* dish soap, detergent |
+| **A** | *pafa* washing machine, washer |  | *pafi* laundry detergent, washing powder |  | *pafu* fabric softener |
+| **E** |  | *pefe* broom |  | *pefo* sponge |  |
 | **I** | *pifa* to drench | *pife* to wet | *pifi* to dampen | *pifo* to dry | *pifu* to parch |
-| **O** | *pofa* floor cloth | *pofe* mop | *pofi* cleaning cloth, dustcloth | *pofo* dish towel, dishcloth | *pofu* feather duster, duster |
+| **O** |  | *pofe* mop |  | *pofo* dish towel, dishcloth |  |
+| **U** |  |  | *pufi* clothes dryer, dryer |  |  |
 
-**Longer words:** *pefesi* dustpan, *pefiki* cleaning supplies.
+**Longer words:** *pefesi* dustpan.
 
 
 
@@ -149,7 +152,7 @@ Matter and quantity.
 | **E** |  |  |  | *peno* crumb |  |
 | **O** | *pona* big heap | *pone* heap, mound | *poni* pile, stack | *pono* small heap | *ponu* handful |
 
-**Longer words:** *panokena* sieve, *panokenavi* to sift, *panosi* cement, *ponivi* to stack, to pile up, *ponuvi* to crumple.
+**Longer words:** *panokena* sieve, *panokenavi* to sift, *panopudo* gypsum, plaster, *panosi* cement, *panovavo* feather duster, duster, *panovosu* vacuum cleaner, *ponivi* to stack, to pile up, *ponuvi* to crumple.
 
 ## P-D: Stone and earth
 
@@ -163,7 +166,7 @@ Matter and place.
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pedivi* to dig, *pidegeba* glass marble, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic.
+**Longer words:** *pedipudo* brick, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
 
 ## P-L: Water, oil and ice
 
@@ -177,7 +180,7 @@ Matter and links.
 | **O** |  |  |  | *polo* drop |  |
 | **U** |  | *pule* oil |  |  |  |
 
-**Longer words:** *paluri* mint, *pelidi* freezer, *pilevi* to rinse, *pilobi* plumber, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *piloprado* duck, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulepriko* oil paint.
+**Longer words:** *paluri* mint, *pelidi* freezer, *pilevi* to rinse, *pilobi* plumber, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *piloprado* duck, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulepriko* oil paint.
 
 ## P-X: Position in a contest
 
@@ -194,7 +197,7 @@ Matter and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paya* diamond | *paye* pearl | *payi* crystal | *payo* ivory | *payu* marble |
+| **A** | *paya* diamond | *paye* pearl | *payi* crystal |  | *payu* marble |
 | **U** |  |  |  | *puyo* sand |  |
 
 **Longer words:** *payeri* oyster, *payeru* mussel, *payiri* amber, *payuda* reef, *payuri* coral, *puyoda* dune, *puyotate* hourglass.
@@ -208,7 +211,7 @@ Matter and height.
 | **O** | *poza* smoke |  |  |  |  |
 | **U** |  | *puze* air |  |  | *puzu* vacuum |
 
-**Longer words:** *pozadi* chimney, *pozasi* whiskey, *puzebeha* bronchitis, *puzehoma* shortness of breath, *puzeva* to pant.
+**Longer words:** *pozadi* chimney, *pozasi* whiskey, *puzebeha* bronchitis, *puzegeba* balloon, *puzehoma* shortness of breath, *puzeva* to pant.
 
 ## Opposites with P
 

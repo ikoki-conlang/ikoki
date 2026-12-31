@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -242,8 +242,9 @@ Connection and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lafa* chain | *lafe* hook | *lafi* magnet | *lafo* rubber band, elastic | *lafu* paper clip |
+| **A** | *lafa* chain |  | *lafi* magnet |  | *lafu* paper clip |
 | **E** |  |  | *lefi* ribbon, tape | *lefo* shoelace |  |
+| **I** | *lifa* hook |  |  |  |  |
 
 **Longer words:** *lefisi* adhesive tape, sticky tape.
 

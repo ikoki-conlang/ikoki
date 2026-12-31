@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -156,7 +156,7 @@ Persona y forma.
 | **O** | *bosa* cabeza |  | *bosi* ojo |  |  |
 | **U** |  |  |  | *buso* mano |  |
 
-**Palabras más largas:** *basadi* ingle, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosibi* observador, observadora, espectador, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
+**Palabras más largas:** *basadi* ingle, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosavibe* capucha, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosibi* observador, observadora, espectador, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
 
 ## B-F: Rostro y espalda
 
@@ -169,7 +169,7 @@ Persona y comparación.
 | **I** | *bifa* nuca | *bife* barriga |  |  | *bifu* nalga, trasero |
 | **O** |  | *bofe* ceja |  |  | *bofu* hombro |
 
-**Palabras más largas:** *bafosodi* zona lumbar, *befidi* fachada, *befihi* encanto (de una persona), *befisi* retrato, *befiso* espinilla, grano, acné, *befisu* arruga, *befivosu* afeitadora eléctrica, afeitadora, *bifedi* ombligo, *bifehoma* estreñimiento, *bifevaso* cesárea, *bifevi* hacer abdominales, abdominal, *bifevibe* camisa.
+**Palabras más largas:** *bafosodi* zona lumbar, *befidi* fachada, *befihi* encanto (de una persona), *befisi* retrato, *befiso* espinilla, grano, acné, *befisu* arruga, *befivibe* máscara, *befivosu* afeitadora eléctrica, afeitadora, *bifedi* ombligo, *bifehoma* estreñimiento, *bifevaso* cesárea, *bifevi* hacer abdominales, abdominal, *bifevibe* camisa, *bofuvibe* sostén, brasier.
 
 ## B-H: Lo que hacen la boca y las manos
 
@@ -183,7 +183,7 @@ Persona y habla.
 | **O** |  | *bohe* pellizcar |  | *boho* hacer cosquillas | *bohu* brazo |
 | **U** | *buha* beber de un trago |  | *buhi* beber |  | *buhu* beber a sorbos, sorbo |
 
-**Palabras más largas:** *behadovu* contagio, *behakohi* diagnóstico, *behakohivi* diagnosticar, *behapilo* secreción, *bihari* piraña, *bihepabe* hisopo, bastoncillo, *bihihi* hipo, *bohuplefri* abrazar, *bohusu* muñeca (de la mano), *bohuvi* hacer flexiones, flexión de brazos, *bohuyudo* axila, *buhisu* pajita, popote, sorbete.
+**Palabras más largas:** *behadovu* contagio, *behakohi* diagnóstico, *behakohivi* diagnosticar, *behapilo* secreción, *bihari* piraña, *bihepabe* hisopo, bastoncillo, *bihihi* hipo, *bohuplefri* abrazar, *bohusu* muñeca (de la mano), *bohuvi* hacer flexiones, flexión de brazos, *bohuvibe* blusa, *bohuyudo* axila, *buhisu* pajita, popote, sorbete.
 
 
 ## B-N: Tíos, primos, suegros y padrinos
@@ -210,7 +210,7 @@ Persona y lugar.
 | **O** | *boda* estómago | *bode* vejiga |  | *bodo* glándula |  |
 | **U** |  |  |  |  | *budu* riñón |
 
-**Palabras más largas:** *badeberi* cardiólogo, *badebihe* estetoscopio, *badeva* palpitar, *badevi* latir, *badobeha* amigdalitis, *badovi* atragantarse, *bedubi* dentista, *bedubuye* encía, *bedudu* caries, *bedupaso* frenos dentales, brackets, *bedupovi* pasta de dientes, dentífrico, *beduproda* caimán, yacaré, *beduvavo* cepillo de dientes, *beduvolu* hilo dental, *bodabeha* gastritis, *bodaplisa* vomitar, *bodaproxa* vómito, *bodapuze* gases, *bodavi* eructar, eructo, *bodayudo* úlcera.
+**Palabras más largas:** *badeberi* cardiólogo, *badebihe* estetoscopio, *badeva* palpitar, *badevi* latir, *badobeha* amigdalitis, *badovi* atragantarse, *bedubi* dentista, *bedubuye* encía, *bedudu* caries, *bedupaso* frenos dentales, brackets, *bedupovi* pasta de dientes, dentífrico, *beduproda* caimán, yacaré, *bedupudo* marfil, *beduvavo* cepillo de dientes, *beduvolu* hilo dental, *bodabeha* gastritis, *bodaplisa* vomitar, *bodaproxa* vómito, *bodapuze* gases, *bodavi* eructar, eructo, *bodayudo* úlcera.
 
 ## B-L: Parientes de sangre, por generación
 
@@ -238,7 +238,7 @@ Persona y lado.
 | **O** |  |  |  | *boxo* cabello crespo | *boxu* dedo |
 | **U** | *buxa* moño |  |  |  | *buxu* calva, calvo |
 
-**Palabras más largas:** *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar, *bexibi* peluquero, peluquera, *bexidu* mechón de cabello, mechón, *bexipano* caspa, *bexipludi* depilar, depilación, *bexise* champú, *bexiseki* peinado, *bexisi* broche para el cabello, *bexiso* acondicionador, *bexisu* tinte para el cabello, *bexivavo* pinzas, *boxuplebru* puntear (las cuerdas), *boxuplirba* arañar, *boxupriko* esmalte de uñas, *boxuprikobi* manicurista, *boxuse* pulgar, *boxuso* dedo anular, *boxusu* dedo meñique, meñique, *boxuvaso* cortaúñas, *boxuvi* rascar.
+**Palabras más largas:** *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar, *bexibi* peluquero, peluquera, *bexidu* mechón de cabello, mechón, *bexipano* caspa, *bexipludi* depilar, depilación, *bexise* champú, *bexiseki* peinado, *bexisi* broche para el cabello, *bexiso* acondicionador, *bexisu* tinte para el cabello, *bexivavo* pinzas, *bexivoni* terciopelo, *boxuplebru* puntear (las cuerdas), *boxuplirba* arañar, *boxupriko* esmalte de uñas, *boxuprikobi* manicurista, *boxuse* pulgar, *boxuso* dedo anular, *boxusu* dedo meñique, meñique, *boxuvaso* cortaúñas, *boxuvi* rascar, *boxuvoni* crochet, ganchillo.
 
 ## B-Y: Capas y fluidos del cuerpo
 
@@ -252,7 +252,7 @@ Persona y profundidad.
 | **O** |  | *boye* llorar | *boyi* músculo | *boyo* sudar |  |
 | **U** | *buya* grasa | *buye* piel |  |  | *buyu* babear, salivar |
 
-**Palabras más largas:** *bayavi* lagrimear, *bayobeha* artritis, *bayoberi* ortopedista, *bayopluvi* fracturar, *bayosike* rayos X, radiografía, *bayotoli* fractura, *bayuvi* escupir, *beyabeha* anemia, *beyadave* arteria, *beyadevi* vaso sanguíneo, *beyanesu* presión arterial, *beyanesura* presión alta, *beyaplisa* sangrar, *beyaproda* sanguijuela, *beyapule* colesterol, *beyaru* garrapata, *beyasi* toalla sanitaria, compresa higiénica, *beyati* menstruación, *beyavolu* capilar, *beyesa* várices, varices, *biyaki* mamífero, *biyasi* biberón, mamadera, *biyavi* amamantar, *biyoberi* neurólogo, *boyibera* fisioterapia, *boyitoli* calambre, *buyeberi* dermatólogo, *buyebeya* hematoma, moretón, *buyeboru* varicela, *buyebure* cosmético, *buyegeba* hinchazón, *buyegebavi* hincharse, *buyepilo* sudor, *buyepilosi* desodorante, *buyepogi* picazón, *buyesa* ampolla, *buyesase* cicatriz, *buyeseki* tatuaje, *buyesi* callo, *buyesu* verruga, *buyevolu* sutura, *buyevoluvi* suturar.
+**Palabras más largas:** *bayavi* lagrimear, *bayobeha* artritis, *bayoberi* ortopedista, *bayopluvi* fracturar, *bayosike* rayos X, radiografía, *bayotoli* fractura, *bayuvi* escupir, *beyabeha* anemia, *beyadave* arteria, *beyadevi* vaso sanguíneo, *beyanesu* presión arterial, *beyanesura* presión alta, *beyaplisa* sangrar, *beyaproda* sanguijuela, *beyapule* colesterol, *beyaru* garrapata, *beyasi* toalla sanitaria, compresa higiénica, *beyati* menstruación, *beyavolu* capilar, *beyesa* várices, varices, *biyaki* mamífero, *biyasi* biberón, mamadera, *biyavi* amamantar, *biyoberi* neurólogo, *boyibera* fisioterapia, *boyitoli* calambre, *buyeberi* dermatólogo, *buyebeya* hematoma, moretón, *buyeboru* varicela, *buyebure* cosmético, *buyegeba* hinchazón, *buyegebavi* hincharse, *buyepilo* sudor, *buyepilosi* desodorante, *buyepogi* picazón, *buyesa* ampolla, *buyesase* cicatriz, *buyeseki* tatuaje, *buyesi* callo, *buyesu* verruga, *buyevibe* ropa interior, *buyevobi* calzón, bragas, *buyevolu* sutura, *buyevoluvi* suturar.
 
 ## B-Z: Movimiento en el aire y en el agua
 
@@ -266,7 +266,7 @@ Persona y altura.
 | **O** |  |  |  | *bozo* derramar, verter |  |
 | **U** | *buza* lanzar hacia arriba |  |  |  |  |
 
-**Palabras más largas:** *baziva* retiro, *bezeri* raya (el pez), mantarraya, *bezesi* dron, *bezodi* pista de aterrizaje, *bezusi* ancla, *bizoboru* paperas, *bizori* llama (el animal), *bizubi* buzo, *buzavi* hacer acrobacias, acrobacia.
+**Palabras más largas:** *baziva* retiro, *bezeri* raya (el pez), mantarraya, *bezesi* dron, *bezodi* pista de aterrizaje, *bezusi* ancla, *bizoboru* paperas, *bizori* llama (el animal), *bizovoni* bufanda, *bizoyudo* escote, *bizubi* buzo, *buzavi* hacer acrobacias, acrobacia.
 
 ## B-P: Partes de animales
 

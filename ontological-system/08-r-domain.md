@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.062a_
+_Version 0.063a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -50,10 +50,10 @@ Life and time.
 | **A** | *prata* dragonfly |  | *prati* ant | *prato* wasp | *pratu* mosquito |
 | **E** | *preta* bee | *prete* beetle | *preti* mouse, rat | *preto* cricket | *pretu* flea |
 | **I** | *prita* cicada | *prite* spider | *priti* grasshopper | *prito* fly | *pritu* louse |
-| **O** | *prota* frog, toad | *prote* cockroach | *proti* snail | *proto* earthworm, worm | *protu* insect |
+| **O** | *prota* frog, toad | *prote* cockroach |  | *proto* earthworm, worm | *protu* insect |
 | **U** | *pruta* beaver | *prute* squirrel |  | *pruto* butterfly |  |
 
-**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protaki* amphibian, *protiki* mollusk, *protuboru* dengue, *protusepa* insecticide, *protutu* larva, *prutori* moth.
+**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protaki* amphibian, *protuboru* dengue, *protusepa* insecticide, *protutu* larva, *prutodiso* cocoon, *prutori* moth, *prutovolu* silk.
 
 ## R-K: The five senses
 
@@ -67,7 +67,7 @@ Life and knowledge.
 | **O** |  |  | *proki* shadow, shade |  |  |
 | **U** | *pruka* spicy | *pruke* salty | *pruki* flavor, taste | *pruko* sour | *pruku* bitter |
 
-**Longer words:** *prakepilo* perfume, *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prikokuke* colored pencil, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
+**Longer words:** *prakepilo* perfume, *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prekuvuso* speaker, *prikokuke* colored pencil, *prikopide* stained glass, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
 
 ## R-B: Hygiene and beauty
 
@@ -81,7 +81,7 @@ Life and person.
 | **O** |  | *probe* skin cream, moisturizer |  | *probo* lipstick |  |
 | **U** | *pruba* massage |  | *prubi* beauty treatment |  | *prubu* faucet, tap |
 
-**Longer words:** *prabubi* makeup artist, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *prebovi* to comb, *prubavi* to massage.
+**Longer words:** *prabubi* makeup artist, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *prebipuze* foam, *prebovi* to comb, *prubavi* to massage.
 
 ## R-M: Treats and vices
 
@@ -109,7 +109,7 @@ Life and rhythm.
 | **O** | *proga* gorilla | *proge* chimpanzee |  | *progo* penguin | *progu* monkey |
 | **U** | *pruga* whale | *pruge* dolphin | *prugi* seal (animal) | *prugo* lion | *prugu* shrimp |
 
-**Longer words:** *pregeri* leopard, *pregito* ram, *pregitu* lamb, *pregovi* to howl, *preguru* weasel, ferret, *prigira* moose, elk, *prigiru* antelope, *proguki* primate, *prugaki* cetacean, *prugira* walrus, *prugovi* to roar, *pruguki* crustacean.
+**Longer words:** *pregeri* leopard, *pregito* ram, *pregitu* lamb, *pregivolu* wool, *pregovi* to howl, *preguru* weasel, ferret, *prigira* moose, elk, *prigiru* antelope, *proguki* primate, *prugaki* cetacean, *prugira* walrus, *prugovi* to roar, *pruguki* crustacean.
 
 ## R-V: Life itself
 
@@ -151,7 +151,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* wine | *proso* sauce | *prosu* broth |
 | **U** |  | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -219,7 +219,7 @@ Life and links.
 | **O** | *prola* root | *prole* vegetable garden | *proli* flower | *prolo* bamboo |  |
 | **U** | *prula* jungle |  |  | *prulo* seed |  |
 
-**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvi* to weed, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilori* asparagus, *prilovi* to sprout, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prilori* asparagus, *prilovi* to sprout, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
 
 ## R-X: Medical care
 
@@ -233,7 +233,7 @@ Life and side.
 | **O** | *proxa* soup | *proxe* anti-inflammatory |  | *proxo* painkiller |  |
 | **U** | *pruxa* MRI |  | *pruxi* imaging exam |  | *pruxu* ultrasound |
 
-**Longer words:** *praxavi* to transplant, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow, *proxavesa* ladle.
+**Longer words:** *praxavi* to transplant, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow, *proxavesa* ladle, *proxavosi* bowl.
 
 ## R-Y: Cooking
 

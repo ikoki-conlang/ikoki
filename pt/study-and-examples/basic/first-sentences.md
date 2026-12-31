@@ -217,7 +217,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi kre buba. | Ela tem uma filha. |
 | Bi gorivi goge. | Ela toca piano. |
 | Bi evu pi diye. | Ela trabalha no hospital. |
-| Bi to ikri safi voba. | Ela comprou um vestido vermelho. |
+| Bi to ikri safi vabi. | Ela comprou um vestido vermelho. |
 | Bi kre ugiba. | Ela está com raiva. |
 | Bi kla adi ito. | Ela sempre chega cedo. |
 | Bi klu buhi priso. | Ela nunca bebe café. |
@@ -273,7 +273,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Da gi afehu. | Isso é muito importante. |
 | Da gi bam boli. | Este é meu filho. |
 | Vofi pri ogi. | O passageiro está esperando. |
-| Vofi to ika vola. | O passageiro esqueceu a mala. |
+| Vofi to ika vadevile. | O passageiro esqueceu a mala. |
 | Vido gi pe pelu. | O carro está sem gasolina. |
 | Sekikuho gi safi. | O semáforo está vermelho. |
 | Ope xe pi debo. | Vire à direita na esquina. |
@@ -306,7 +306,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Dosu pa presidi gi usida. | O chão da cozinha está sujo. |
 | Bam dumo gi usina la usiba. | Meu quarto é pequeno e escuro. |
 | Vuso gi usila. | A caixa está vazia. |
-| Voli gi asezu. | O saco está muito pesado. |
+| Voze gi asezu. | O saco está muito pesado. |
 | Goge gi utifa. | O piano é velho. |
 | Ba ike afitu kihe. | Eu aprendo uma língua nova. |
 | Ba iko na ote. | Eu escrevo todos os dias. |

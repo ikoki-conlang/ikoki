@@ -115,7 +115,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *dofara* | werewolf |
 | *lana* | angel |
 | *lano* | demon |
-| *desuda* | dungeon |
+| *domihoma* | dungeon |
 | *domi* | castle |
 | *lozedi* | portal |
 | *guva* | mission |
@@ -209,4 +209,4 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | Abo emu irobi. | We need a healer. |
 | Viri kre vero la ovasi. | The warrior has a sword and a shield. |
 | Lozebi hu kre lozeri. | The mage has no mana. |
-| Lone afli pi desuda. | The dragon lives in the dungeon. |
+| Lone afli pi domihoma. | The dragon lives in the dungeon. |

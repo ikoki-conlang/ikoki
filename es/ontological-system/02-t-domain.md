@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.062a_
+_Versión 0.063a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -163,7 +163,7 @@ Tiempo y vínculos.
 | **I** |  |  | *tili* trueno | *tilo* viento |  |
 | **O** |  |  | *toli* relámpago, rayo |  |  |
 
-**Palabras más largas:** *teluru* llovizna, *teluvibe* impermeable, *tilova* aspa eólica, *tiloviko* energía eólica.
+**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *teluvibe* impermeable, *teluvubo* paraguas, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador.
 
 ## T-X: El futuro
 
@@ -192,7 +192,7 @@ Tiempo y tiempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tata* reloj de torre | *tate* reloj |  | *tato* despertador | *tatu* reloj de pulsera |
+| **A** | *tata* reloj de torre | *tate* reloj |  |  | *tatu* reloj de pulsera |
 | **E** |  | *tete* péndulo |  |  |  |
 
 **Palabras más largas:** *tatebi* relojero.

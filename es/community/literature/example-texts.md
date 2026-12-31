@@ -226,7 +226,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Bi kre buba. | Ella tiene una hija. |
 | Bi gorivi goge. | Ella toca el piano. |
 | Bi evu pi diye. | Ella trabaja en el hospital. |
-| Bi to ikri safi voba. | Ella compró un vestido rojo. |
+| Bi to ikri safi vabi. | Ella compró un vestido rojo. |
 | Bi kre ugiba. | Ella está enojada. |
 | Bi kla adi ito. | Ella siempre llega temprano. |
 | Bi klu buhi priso. | Ella nunca bebe café. |
@@ -282,7 +282,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Da gi afehu. | Esto es muy importante. |
 | Da gi bam boli. | Este es mi hijo. |
 | Vofi pri ogi. | El pasajero está esperando. |
-| Vofi to ika vola. | El pasajero olvidó la maleta. |
+| Vofi to ika vadevile. | El pasajero olvidó la maleta. |
 | Vido gi pe pelu. | El auto no tiene gasolina. |
 | Sekikuho gi safi. | El semáforo está en rojo. |
 | Ope xe pi debo. | Gira a la derecha en la esquina. |
@@ -315,7 +315,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Dosu pa presidi gi usida. | El piso de la cocina está sucio. |
 | Bam dumo gi usina la usiba. | Mi cuarto es pequeño y oscuro. |
 | Vuso gi usila. | La caja está vacía. |
-| Voli gi asezu. | El saco está muy pesado. |
+| Voze gi asezu. | El saco está muy pesado. |
 | Goge gi utifa. | El piano es viejo. |
 | Ba ike afitu kihe. | Aprendo una lengua nueva. |
 | Ba iko na ote. | Escribo todos los días. |
@@ -490,7 +490,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | To ika valu pi diso. | Olvidé la billetera en casa. |
 | Mabovido egi gi ve ota. | El autobús está atrasado de nuevo. |
 | Oko namenesu da bifevibe? | ¿Cuánto cuesta esta camisa? |
-| Uku ma evi ba po da vola? | ¿Puedes ayudarme con esta maleta? |
+| Uku ma evi ba po da vadevile? | ¿Puedes ayudarme con esta maleta? |
 | Ope xe pi ado debo. | Gira a la derecha en la próxima esquina. |
 | Li telu izu, abo ge pi diso. | Si llueve, nos quedamos en casa. |
 | Pri edi veyu pa vido. | Estoy buscando la llave del auto. |
@@ -499,7 +499,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Hu imu ire ko gi aditu. | No logro dormir cuando hace calor. |
 | Sa oko tine be afli ada? | ¿Hace cuánto tiempo que vives aquí? |
 | Ba afli ada sa duno tonu. | Vivo aquí desde hace diez años. |
-| Bam kalo to ge pe vike. | Mi celular se quedó sin batería. |
+| Bam kalo to ge pe vikovuso. | Mi celular se quedó sin batería. |
 | Be dro me gro uve. | Deberías descansar un poco. |
 | Ba klu to bavu uno iki da afimu bru presi. | Nunca comí una comida tan rica. |
 | Ka to irfu desi osivo? | ¿Quién dejó la puerta abierta? |
@@ -541,7 +541,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Presa pa pruni. | Pastel de zanahoria. |
 | Priya pi vaku une pruni, una prufo la uno vasi pa pule. | Bate en la licuadora tres zanahorias, cuatro huevos y una taza de aceite. |
-| Aisu seli pi vosa. | Pon la mezcla en un tazón. |
+| Aisu seli pi proxavosi. | Pon la mezcla en un tazón. |
 | Osu uni vasi pa promu la uni pa prafa. | Agrega dos tazas de azúcar y dos de harina. |
 | Priyi pe igo su ge anivu. | Revuelve despacio hasta que quede liso. |
 | Ifa, aisu viseru pa prafu. | Por último, pon una cucharada de levadura. |
@@ -605,7 +605,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Be ma iga ada si. | Puede parar aquí mismo. |
 | Xiva gi ve iga alu deyo. | El tráfico está parado a causa de un accidente. |
 | Namenesu pa vade to gi duni tra Heali. | El viaje costó veinte reales. |
-| Uku apli kepi? | ¿Acepta tarjeta? |
+| Uku apli kopo? | ¿Acepta tarjeta? |
 | Ba eda epo fe uxisa dave. | Voy por el camino más corto. |
 | Uku bato efo utida puze lu osivo dato? | ¿Prefiere aire frío o la ventana abierta, señor? |
 | Aisu vebo, emo. | Ponte el cinturón, por favor. |
@@ -923,13 +923,13 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Xedi kla gi pi goli uta xeda. | La captura al paso es siempre en la jugada después del paso doble. |
 | Pi ifa xadu, vami gulevi: di ga boti. | En la última fila, el peón corona: se vuelve dama. |
 
-## La obra y el taller · Doda
+## La obra y el taller · Dudi
 
 | Ikoki | Español |
 |---|---|
-| Vope osu pave la dedu. | El albañil junta ladrillo y argamasa. |
+| Vope osu pedipudo la pudopeda. | El albañil junta ladrillo y argamasa. |
 | Vuva ihi uku diho gi afisu. | La plomada dice si la pared es recta. |
-| Pilobi ivu dido zos pribi. | El plomero arregla el tubo debajo del fregadero. |
+| Pilobi ivu pilodave zos pribi. | El plomero arregla el tubo debajo del fregadero. |
 | Vido hu iga: vitu kre uhiba. | El auto no para: el freno tiene un defecto. |
 | Vopo aifu xuvu la xove. | El mecánico cambia el amortiguador y la correa. |
 | Utifa diso ga okidi. | La casa vieja se convierte en una biblioteca. |
@@ -958,7 +958,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Vibe ite gi aliyu: vixavi di pi vixa. | La ropa todavía está mojada: cuélgala en el tendedero. |
 | Tilo to pifo bifevibe. | El viento secó la camisa. |
 | Te anivuvi vobi atu isa. | Voy a planchar el pantalón antes de salir. |
-| Vanibi vanovi vanu pa xivovibe. | La costurera remienda la rasgadura de la falda. |
+| Vanibi vonovi vanu pa xivovibe. | La costurera remienda la rasgadura de la falda. |
 | Pi tedu, bi vonivi viha la anixusa. | En el invierno, él viste poncho y bombacha. |
 
 ## La estancia
@@ -1122,7 +1122,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Sa une tona. Tade to ulko dire, zes veko. | Desde hace tres horas. La tormenta derribó un árbol, encima del cable. |
 | Uku viko te eyi, tizi? | ¿La electricidad va a volver, hoy? |
 | Hi. Hu ake uku bo eti evu. | Tal vez. No sé si ellos ya trabajan. |
-| Vike pa bam kalo gi oro ve usila. | La batería de mi teléfono está casi vacía. |
+| Vikovuso pa bam kalo gi oro ve usila. | La batería de mi teléfono está casi vacía. |
 | Aina di. Kre zuro. | Ahórrala. Tengo velas. |
 | Igli. Pe viko, nim egi bri zedi. | Gracias. Sin electricidad, volvemos a ver las estrellas. |
 
@@ -1151,7 +1151,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Eke gi fe aminu? | ¿Cuál es más barato? |
 | Mabovido. Lo veda gi fe abivu. | El autobús. Pero el avión es más rápido. |
 | Le, mabovido. Ba gle bosivi dave. | Entonces, autobús. Me gusta mirar el camino. |
-| Uku ba ma uda uni vola? | ¿Puedo llevar dos maletas? |
+| Uku ba ma uda uni vadevile? | ¿Puedo llevar dos maletas? |
 | Ha, li bo hu gi asizu. Afimu vade! | Sí, si no son pesadas. ¡Buen viaje! |
 
 ## Conversaciones · Dar una opinión

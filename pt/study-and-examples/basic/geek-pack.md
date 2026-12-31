@@ -115,7 +115,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *dofara* | lobisomem |
 | *lana* | anjo |
 | *lano* | demônio |
-| *desuda* | masmorra, calabouço |
+| *domihoma* | masmorra, calabouço |
 | *domi* | castelo |
 | *lozedi* | portal mágico |
 | *guva* | missão |
@@ -209,4 +209,4 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | Abo emu irobi. | Nós precisamos de um curandeiro. |
 | Viri kre vero la ovasi. | O guerreiro tem uma espada e um escudo. |
 | Lozebi hu kre lozeri. | O mago está sem mana. |
-| Lone afli pi desuda. | O dragão mora na masmorra. |
+| Lone afli pi domihoma. | O dragão mora na masmorra. |

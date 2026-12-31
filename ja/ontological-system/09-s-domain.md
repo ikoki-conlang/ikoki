@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.062a_
+_バージョン0.063a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -139,7 +139,7 @@ _バージョン0.062a_
 | **O** |  | *sose* 立方体 | *sosi* 角、角度 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sasekoni* バーコード、*saseva* ベクトル、*sasevi* 下線を引く。
+**もっと長い単語：** *sasekoni* バーコード、*saseproda* アナグマ、*sasepruve* しまうま、*saseva* ベクトル、*sasevi* 下線を引く、*sasevoni* 横断幕、帯。
 
 ## S-F：色
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.062a_
+_Versão 0.063a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ Profundidade e lugar.
 | **O** | *yoda* cânion |  | *yodi* campo, prado |  | *yodu* barranco, penhasco |
 | **U** | *yuda* cratera |  | *yudi* caverna | *yudo* buraco | *yudu* abismo |
 
-**Palavras maiores:** *yudodi* toca, *yudodu* fenda, *yudovi* furar.
+**Palavras maiores:** *yudodi* toca, *yudodu* fenda, *yudovi* furar, *yudovoni* renda de tecido.
 
 ## Y-L: Águas e costa
 
@@ -101,7 +101,7 @@ Profundidade e vínculos.
 | **O** | *yola* foz |  | *yoli* curso do rio | *yolo* córrego | *yolu* praia |
 | **U** |  | *yule* onda, do mar | *yuli* costa, margem |  |  |
 
-**Palavras maiores:** *yeliri* alga, *yuleva* maremoto, tsunami.
+**Palavras maiores:** *yeliri* alga, *yoluvibe* biquíni, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas.
 
 ## Contrários com Y
 
