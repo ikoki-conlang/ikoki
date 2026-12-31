@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.059a_
+_Versão 0.059b_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -16,17 +16,17 @@ _Versão 0.059a_
 
 | *ay* | *ey* | *iy* | *oy* | *uy* |
 |---|---|---|---|---|
-| vindo da extrema frente | vindo da frente | vindo do centro (na profundidade) | vindo de trás | vindo do extremo de trás |
+| vindo da ponta da frente | vindo da frente | vindo do centro (na profundidade) | vindo de trás | vindo da ponta de trás |
 
 ## Ações e relações
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* ficar na extrema frente | *aye* recuar da extrema frente para a frente | *ayi* recuar da extrema frente ao centro | *ayo* recuar da extrema frente para trás | *ayu* recuar da extrema frente ao extremo de trás |
-| **E** | *eya* avançar da frente à extrema frente | *eye* ficar na frente | *eyi* voltar | *eyo* recuar da frente para trás | *eyu* recuar da frente ao extremo de trás |
-| **I** | *iya* avançar do centro à extrema frente | *iye* ir em frente | *iyi* ficar no centro (entre a frente e o fundo) | *iyo* ir para trás | *iyu* recuar do centro ao extremo de trás |
-| **O** | *oya* avançar de trás à extrema frente | *oye* avançar de trás para a frente | *oyi* voltar de trás | *oyo* ficar atrás | *oyu* recuar de trás ao extremo de trás |
-| **U** | *uya* avançar do extremo de trás à extrema frente | *uye* avançar do extremo de trás para a frente | *uyi* avançar do extremo de trás ao centro | *uyo* avançar do extremo de trás para trás | *uyu* ficar no extremo de trás |
+| **A** | *aya* ficar na ponta da frente | *aye* voltar um pouco da ponta da frente | *ayi* voltar da ponta da frente | *ayo* ir da ponta da frente para trás | *ayu* ir da ponta da frente para a ponta de trás |
+| **E** | *eya* ir da frente para a ponta da frente | *eye* ficar na frente | *eyi* voltar | *eyo* ir da frente para trás | *eyu* ir da frente para a ponta de trás |
+| **I** | *iya* ir para a ponta da frente | *iye* ir para a frente, ir em frente | *iyi* ficar no centro (entre a frente e o fundo) | *iyo* ir para trás | *iyu* ir para a ponta de trás |
+| **O** | *oya* ir de trás para a ponta da frente | *oye* ir de trás para a frente | *oyi* voltar de trás | *oyo* ficar atrás | *oyu* ir de trás para a ponta de trás |
+| **U** | *uya* ir da ponta de trás para a ponta da frente | *uye* ir da ponta de trás para a frente | *uyi* voltar da ponta de trás | *uyo* voltar um pouco da ponta de trás | *uyu* ficar na ponta de trás |
 
 ## Y-P: Eixos do espaço
 

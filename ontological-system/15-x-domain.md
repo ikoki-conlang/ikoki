@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.059a_
+_Version 0.059b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -12,21 +12,21 @@ _Version 0.059a_
 
 | *xa* | *xe* | *xi* | *xo* | *xu* |
 |---|---|---|---|---|
-| far right | right | center | left | far left |
+| right edge | right | center | left | left edge |
 
 | *ax* | *ex* | *ix* | *ox* | *ux* |
 |---|---|---|---|---|
-| from the far right | from the right | from the center (side to side) | from the left | from the far left |
+| from the right edge | from the right | from the center (side to side) | from the left | from the left edge |
 
 ## Actions and relations
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *axa* to stay on the far right | *axe* to go from the far right to the right | *axi* to go from the far right to the center | *axo* to go from the far right to the left | *axu* to go from the far right to the far left |
-| **E** | *exa* to go from the right to the far right | *exe* to stay on the right | *exi* to come back from the right | *exo* to go from right to left | *exu* to go from the right to the far left |
-| **I** | *ixa* to go from the center to the far right | *ixe* to go right | *ixi* to stay in the center (side to side) | *ixo* to go left | *ixu* to go from the center to the far left |
-| **O** | *oxa* to go from the left to the far right | *oxe* to go from left to right | *oxi* to come back from the left | *oxo* to stay on the left | *oxu* to go from the left to the far left |
-| **U** | *uxa* to go from the far left to the far right | *uxe* to go from the far left to the right | *uxi* to go from the far left to the center | *uxo* to go from the far left to the left | *uxu* to stay on the far left |
+| **A** | *axa* to stay at the right edge | *axe* to come back a little from the right edge | *axi* to come back from the right edge | *axo* to go from the right edge to the left | *axu* to go from the right edge to the left edge |
+| **E** | *exa* to go from the right to the right edge | *exe* to stay on the right | *exi* to come back from the right | *exo* to go from the right to the left | *exu* to go from the right to the left edge |
+| **I** | *ixa* to go to the right edge | *ixe* to go right | *ixi* to stay in the center (side to side) | *ixo* to go left | *ixu* to go to the left edge |
+| **O** | *oxa* to go from the left to the right edge | *oxe* to go from the left to the right | *oxi* to come back from the left | *oxo* to stay on the left | *oxu* to go from the left to the left edge |
+| **U** | *uxa* to go from the left edge to the right edge | *uxe* to go from the left edge to the right | *uxi* to come back from the left edge | *uxo* to come back a little from the left edge | *uxu* to stay at the left edge |
 
 ## Abstract verbs
 

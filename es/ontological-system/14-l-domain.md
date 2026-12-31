@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.059a_
+_Versión 0.059b_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 

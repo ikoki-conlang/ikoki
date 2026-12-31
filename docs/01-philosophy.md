@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/01-philosophy.md) · [Español](../es/docs/01-philosophy.md) · [日本語](../ja/docs/01-philosophy.md)*
 
-_Version 0.059a_
+_Version 0.059b_
 
 ## Core mission
 

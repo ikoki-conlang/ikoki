@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.059a. Public domain (CC0).
+Version 0.059b. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -246,7 +246,7 @@ These are the rules of the language as it is today, with every word family. It i
 - The subject test: if you are talking about direction, the word starts with the axis: *zasi*, *zani*. If you are talking about a place, it starts with D: *dala* top, *dali* middle, *dalo* base, *dola* front, *dela* side, *dolu* back (reverse side). If you are talking about movement, the axis goes in the middle, between the vowels: *ize* to go up, *izo* to go down, *ixe* to go right, *iye* to go forward.
 - What mixes two axes takes both consonants: *xazi* slanted, side and height; *xeye* diagonal, side and depth. A ramp is *xazidi*.
 - THE AXIAL SYSTEM. X, Y and Z between vowels, before them or after them are only space. No other word takes those places.
-- Consonant and vowel, where it is: *xa* at the far right. Vowel and consonant, where it comes from: *ax* from the far right. The two together, the whole path: *axu* from the far right to the far left.
+- Consonant and vowel, where it is: *xa* at the right edge. Vowel and consonant, where it comes from: *ax* from the right edge. The two together, the whole path: *axu* from the right edge to the left edge.
 - Read backwards, it is the way back: *axu*, *uxa*. With equal vowels, the thing stays in place: *oxo* to stay on the left, *izi* to stay in the middle, which is also balance.
 - Three axes in one word give a point in space, in the order side, depth, height: *xiyizi* absolute center, *xayaza* the right, front, top corner. They are not in the dictionary, because they are read by their parts.
 - Movement on more than one axis: one word for each, in the same order: *axu uya uza*.

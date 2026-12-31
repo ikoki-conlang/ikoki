@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.059a_
+_Versão 0.059b_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 

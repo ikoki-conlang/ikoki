@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versão 0.059a_
+_Versão 0.059b_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -12,21 +12,21 @@ _Versão 0.059a_
 
 | *xa* | *xe* | *xi* | *xo* | *xu* |
 |---|---|---|---|---|
-| extrema direita | direita | centro | esquerda | extrema esquerda |
+| ponta direita | direita | centro | esquerda | ponta esquerda |
 
 | *ax* | *ex* | *ix* | *ox* | *ux* |
 |---|---|---|---|---|
-| vindo da extrema direita | vindo da direita | vindo do centro (de lado a lado) | vindo da esquerda | vindo da extrema esquerda |
+| vindo da ponta direita | vindo da direita | vindo do centro (de lado a lado) | vindo da esquerda | vindo da ponta esquerda |
 
 ## Ações e relações
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *axa* ficar na extrema direita | *axe* ir da extrema direita à direita | *axi* ir da extrema direita ao centro | *axo* ir da extrema direita à esquerda | *axu* ir da extrema direita à extrema esquerda |
-| **E** | *exa* ir da direita à extrema direita | *exe* ficar à direita | *exi* voltar da direita | *exo* ir da direita à esquerda | *exu* ir da direita à extrema esquerda |
-| **I** | *ixa* ir do centro à extrema direita | *ixe* ir para a direita | *ixi* ficar no centro (de lado a lado) | *ixo* ir para a esquerda | *ixu* ir do centro à extrema esquerda |
-| **O** | *oxa* ir da esquerda à extrema direita | *oxe* ir da esquerda à direita | *oxi* voltar da esquerda | *oxo* ficar à esquerda | *oxu* ir da esquerda à extrema esquerda |
-| **U** | *uxa* ir da extrema esquerda à extrema direita | *uxe* ir da extrema esquerda à direita | *uxi* ir da extrema esquerda ao centro | *uxo* ir da extrema esquerda à esquerda | *uxu* ficar na extrema esquerda |
+| **A** | *axa* ficar na ponta direita | *axe* voltar um pouco da ponta direita | *axi* voltar da ponta direita | *axo* ir da ponta direita para a esquerda | *axu* ir da ponta direita para a ponta esquerda |
+| **E** | *exa* ir da direita para a ponta direita | *exe* ficar à direita | *exi* voltar da direita | *exo* ir da direita para a esquerda | *exu* ir da direita para a ponta esquerda |
+| **I** | *ixa* ir para a ponta direita | *ixe* ir para a direita | *ixi* ficar no centro (de lado a lado) | *ixo* ir para a esquerda | *ixu* ir para a ponta esquerda |
+| **O** | *oxa* ir da esquerda para a ponta direita | *oxe* ir da esquerda para a direita | *oxi* voltar da esquerda | *oxo* ficar à esquerda | *oxu* ir da esquerda para a ponta esquerda |
+| **U** | *uxa* ir da ponta esquerda para a ponta direita | *uxe* ir da ponta esquerda para a direita | *uxi* voltar da ponta esquerda | *uxo* voltar um pouco da ponta esquerda | *uxu* ficar na ponta esquerda |
 
 ## Verbos abstratos
 

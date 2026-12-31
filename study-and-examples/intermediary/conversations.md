@@ -440,9 +440,9 @@
 
 | Ikoki | English |
 |---|---|
-| Izesi uza. | The elevator goes up from the very bottom to the very top. |
+| Izesi uza. | The elevator goes up from the bottom to the top. |
 | Preku ade ez. | The sound comes from above. |
-| Prado axu pi dora. | The bird goes from the far right to the far left in the sky. |
+| Prado axu pi dora. | The bird goes from the right edge to the left edge in the sky. |
 | Prixe to izo ez doya. | The cat went down off the table. |
 | Geba to ade oy. | The ball came from behind. |
 | Ba oxo. | I stay on the left. |

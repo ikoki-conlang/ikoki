@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · Português · [Español](../../es/docs/07-grammar-cv-vc.md) · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versão 0.059a_
+_Versão 0.059b_
 
 Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma vogal. Cada família é uma escala de A a U. Para as frases, veja [o sistema gramatical](06-grammar-system.md).
 
@@ -162,11 +162,11 @@ Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma 
 
 | *xa* | *xe* | *xi* | *xo* | *xu* |
 |---|---|---|---|---|
-| extrema direita | direita | centro | esquerda | extrema esquerda |
+| ponta direita | direita | centro | esquerda | ponta esquerda |
 
 | *ax* | *ex* | *ix* | *ox* | *ux* |
 |---|---|---|---|---|
-| vindo da extrema direita | vindo da direita | vindo do centro (de lado a lado) | vindo da esquerda | vindo da extrema esquerda |
+| vindo da ponta direita | vindo da direita | vindo do centro (de lado a lado) | vindo da esquerda | vindo da ponta esquerda |
 
 ### Y, profundidade
 
@@ -176,7 +176,7 @@ Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma 
 
 | *ay* | *ey* | *iy* | *oy* | *uy* |
 |---|---|---|---|---|
-| vindo da extrema frente | vindo da frente | vindo do centro (na profundidade) | vindo de trás | vindo do extremo de trás |
+| vindo da ponta da frente | vindo da frente | vindo do centro (na profundidade) | vindo de trás | vindo da ponta de trás |
 
 ### Z, altura
 

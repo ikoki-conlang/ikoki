@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versión 0.059a_
+_Versión 0.059b_
 
 Estas son las palabras más comunes de la lengua: una consonante o grupo, y una vocal. Cada familia es una escala de A a U. Para las frases, mira [el sistema gramatical](06-grammar-system.md).
 
@@ -162,11 +162,11 @@ Estas son las palabras más comunes de la lengua: una consonante o grupo, y una 
 
 | *xa* | *xe* | *xi* | *xo* | *xu* |
 |---|---|---|---|---|
-| extrema derecha | derecha | centro | izquierda | extrema izquierda |
+| punta derecha | derecha | centro | izquierda | punta izquierda |
 
 | *ax* | *ex* | *ix* | *ox* | *ux* |
 |---|---|---|---|---|
-| desde la extrema derecha | desde la derecha | desde el centro (de lado a lado) | desde la izquierda | desde la extrema izquierda |
+| desde la punta derecha | desde la derecha | desde el centro (de lado a lado) | desde la izquierda | desde la punta izquierda |
 
 ### Y, profundidad
 
@@ -176,7 +176,7 @@ Estas son las palabras más comunes de la lengua: una consonante o grupo, y una 
 
 | *ay* | *ey* | *iy* | *oy* | *uy* |
 |---|---|---|---|---|
-| desde el extremo de adelante | desde adelante | desde el centro (en la profundidad) | desde atrás | desde el extremo de atrás |
+| desde la punta de adelante | desde adelante | desde el centro (en la profundidad) | desde atrás | desde la punta de atrás |
 
 ### Z, altura
 

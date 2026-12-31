@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.059a_
+_Version 0.059b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -16,17 +16,17 @@ _Version 0.059a_
 
 | *ay* | *ey* | *iy* | *oy* | *uy* |
 |---|---|---|---|---|
-| from the far front | from the front | from the center (in depth) | from the back | from the far back |
+| from the very front | from the front | from the center (in depth) | from the back | from the very back |
 
 ## Actions and relations
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* to stay at the far front | *aye* to go back from the far front to the front | *ayi* to go back from the far front to the center | *ayo* to go back from the far front to the back | *ayu* to go back from the far front to the far back |
-| **E** | *eya* to go forward from the front to the far front | *eye* to stay at the front | *eyi* to come back | *eyo* to go back from the front to the back | *eyu* to go back from the front to the far back |
-| **I** | *iya* to go forward from the center to the far front | *iye* to go forward | *iyi* to stay in the center (front to back) | *iyo* to go backward | *iyu* to go back from the center to the far back |
-| **O** | *oya* to go forward from the back to the far front | *oye* to go forward from the back to the front | *oyi* to come back from behind | *oyo* to stay at the back | *oyu* to go back from the back to the far back |
-| **U** | *uya* to go forward from the far back to the far front | *uye* to go forward from the far back to the front | *uyi* to go forward from the far back to the center | *uyo* to go forward from the far back to the back | *uyu* to stay at the far back |
+| **A** | *aya* to stay at the very front | *aye* to come back a little from the very front | *ayi* to come back from the very front | *ayo* to go from the very front to the back | *ayu* to go from the very front to the very back |
+| **E** | *eya* to go from the front to the very front | *eye* to stay at the front | *eyi* to come back | *eyo* to go from the front to the back | *eyu* to go from the front to the very back |
+| **I** | *iya* to go to the very front | *iye* to go forward | *iyi* to stay in the center (front to back) | *iyo* to go backward | *iyu* to go to the very back |
+| **O** | *oya* to go from the back to the very front | *oye* to go from the back to the front | *oyi* to come back from behind | *oyo* to stay at the back | *oyu* to go from the back to the very back |
+| **U** | *uya* to go from the very back to the very front | *uye* to go from the very back to the front | *uyi* to come back from the very back | *uyo* to come back a little from the very back | *uyu* to stay at the very back |
 
 ## Y-P: Axes of space
 

@@ -4,6 +4,11 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.059b (diciembre de 2026)
+
+- **Direcciones más simples.** Las palabras de los tres ejes ahora se describen como se habla: *ixe* ir a la derecha, *eyi* volver, *ize* subir, *axu* ir de la punta derecha a la punta izquierda.
+- **Traductor:** "voy hacia arriba", "fui y volví" y "bajo" ahora salen bien.
+
 ## 0.059a (diciembre de 2026)
 
 El cuerpo y la salud están en orden.

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md) · [日本語](../ja/docs/07-grammar-cv-vc.md)*
 
-_Version 0.059a_
+_Version 0.059b_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 
@@ -162,11 +162,11 @@ These are the most common words of the language: one consonant or cluster, and o
 
 | *xa* | *xe* | *xi* | *xo* | *xu* |
 |---|---|---|---|---|
-| far right | right | center | left | far left |
+| right edge | right | center | left | left edge |
 
 | *ax* | *ex* | *ix* | *ox* | *ux* |
 |---|---|---|---|---|
-| from the far right | from the right | from the center (side to side) | from the left | from the far left |
+| from the right edge | from the right | from the center (side to side) | from the left | from the left edge |
 
 ### Y, depth
 
@@ -176,17 +176,17 @@ These are the most common words of the language: one consonant or cluster, and o
 
 | *ay* | *ey* | *iy* | *oy* | *uy* |
 |---|---|---|---|---|
-| from the far front | from the front | from the center (in depth) | from the back | from the far back |
+| from the very front | from the front | from the center (in depth) | from the back | from the very back |
 
 ### Z, height
 
 | *za* | *ze* | *zi* | *zo* | *zu* |
 |---|---|---|---|---|
-| at the very top | above | in the middle (in height) | below | at the very bottom |
+| at the top | above | in the middle (in height) | below | at the bottom |
 
 | *az* | *ez* | *iz* | *oz* | *uz* |
 |---|---|---|---|---|
-| from the very top | from above | from the middle (in height) | from below | from the very bottom |
+| from the top | from above | from the middle (in height) | from below | from the bottom |
 
 ## Words with an ending: -M and -S
 

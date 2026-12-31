@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · Português · [Español](../../es/docs/11-3D-spatial-coordinates.md) · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Versão 0.059a_
+_Versão 0.059b_
 
 ## Os três eixos
 
@@ -10,8 +10,8 @@ Três consoantes são as três direções do espaço. Cada uma é uma escala de 
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **X**, lado | *xa* extrema direita | *xe* direita | *xi* centro | *xo* esquerda | *xu* extrema esquerda |
-| **Y**, profundidade | *ya* bem à frente | *ye* à frente | *yi* centro | *yo* atrás | *yu* bem atrás |
+| **X**, lado | *xa* ponta direita, bem à direita | *xe* direita | *xi* centro | *xo* esquerda | *xu* ponta esquerda, bem à esquerda |
+| **Y**, profundidade | *ya* ponta da frente, bem à frente | *ye* à frente | *yi* centro | *yo* atrás | *yu* ponta de trás, bem atrás |
 | **Z**, altura | *za* no topo | *ze* em cima | *zi* no meio | *zo* embaixo | *zu* no fundo |
 
 ## Posição
@@ -43,36 +43,36 @@ Ponha o eixo entre duas vogais e ele se move. A primeira vogal é de onde sai, a
 
 | ikoki | Português |
 |---|---|
-| *ax* | vindo da extrema direita |
-| *xu* | na extrema esquerda |
-| *axu* | da extrema direita à extrema esquerda |
+| *ax* | vindo da ponta direita |
+| *xu* | na ponta esquerda |
+| *axu* | da ponta direita à ponta esquerda |
 | *uxa* | o caminho de volta |
 
 São 25 caminhos em cada eixo. Quando as duas vogais são iguais, a coisa fica onde está.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *axa* ficar na extrema direita | *axe* ir da extrema direita à direita | *axi* ir da extrema direita ao centro | *axo* ir da extrema direita à esquerda | *axu* ir da extrema direita à extrema esquerda |
-| **E** | *exa* ir da direita à extrema direita | *exe* ficar à direita | *exi* voltar da direita | *exo* ir da direita à esquerda | *exu* ir da direita à extrema esquerda |
-| **I** | *ixa* ir do centro à extrema direita | *ixe* ir para a direita | *ixi* ficar no centro (de lado a lado) | *ixo* ir para a esquerda | *ixu* ir do centro à extrema esquerda |
-| **O** | *oxa* ir da esquerda à extrema direita | *oxe* ir da esquerda à direita | *oxi* voltar da esquerda | *oxo* ficar à esquerda | *oxu* ir da esquerda à extrema esquerda |
-| **U** | *uxa* ir da extrema esquerda à extrema direita | *uxe* ir da extrema esquerda à direita | *uxi* ir da extrema esquerda ao centro | *uxo* ir da extrema esquerda à esquerda | *uxu* ficar na extrema esquerda |
+| **A** | *axa* ficar na ponta direita | *axe* voltar um pouco da ponta direita | *axi* voltar da ponta direita | *axo* ir da ponta direita para a esquerda | *axu* ir da ponta direita para a ponta esquerda |
+| **E** | *exa* ir da direita para a ponta direita | *exe* ficar à direita | *exi* voltar da direita | *exo* ir da direita para a esquerda | *exu* ir da direita para a ponta esquerda |
+| **I** | *ixa* ir para a ponta direita | *ixe* ir para a direita | *ixi* ficar no centro (de lado a lado) | *ixo* ir para a esquerda | *ixu* ir para a ponta esquerda |
+| **O** | *oxa* ir da esquerda para a ponta direita | *oxe* ir da esquerda para a direita | *oxi* voltar da esquerda | *oxo* ficar à esquerda | *oxu* ir da esquerda para a ponta esquerda |
+| **U** | *uxa* ir da ponta esquerda para a ponta direita | *uxe* ir da ponta esquerda para a direita | *uxi* voltar da ponta esquerda | *uxo* voltar um pouco da ponta esquerda | *uxu* ficar na ponta esquerda |
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* ficar na extrema frente | *aye* recuar da extrema frente para a frente | *ayi* recuar da extrema frente ao centro | *ayo* recuar da extrema frente para trás | *ayu* recuar da extrema frente ao extremo de trás |
-| **E** | *eya* avançar da frente à extrema frente | *eye* ficar na frente | *eyi* voltar | *eyo* recuar da frente para trás | *eyu* recuar da frente ao extremo de trás |
-| **I** | *iya* avançar do centro à extrema frente | *iye* ir em frente | *iyi* ficar no centro (entre a frente e o fundo) | *iyo* ir para trás | *iyu* recuar do centro ao extremo de trás |
-| **O** | *oya* avançar de trás à extrema frente | *oye* avançar de trás para a frente | *oyi* voltar de trás | *oyo* ficar atrás | *oyu* recuar de trás ao extremo de trás |
-| **U** | *uya* avançar do extremo de trás à extrema frente | *uye* avançar do extremo de trás para a frente | *uyi* avançar do extremo de trás ao centro | *uyo* avançar do extremo de trás para trás | *uyu* ficar no extremo de trás |
+| **A** | *aya* ficar na ponta da frente | *aye* voltar um pouco da ponta da frente | *ayi* voltar da ponta da frente | *ayo* ir da ponta da frente para trás | *ayu* ir da ponta da frente para a ponta de trás |
+| **E** | *eya* ir da frente para a ponta da frente | *eye* ficar na frente | *eyi* voltar | *eyo* ir da frente para trás | *eyu* ir da frente para a ponta de trás |
+| **I** | *iya* ir para a ponta da frente | *iye* ir para a frente, ir em frente | *iyi* ficar no centro (entre a frente e o fundo) | *iyo* ir para trás | *iyu* ir para a ponta de trás |
+| **O** | *oya* ir de trás para a ponta da frente | *oye* ir de trás para a frente | *oyi* voltar de trás | *oyo* ficar atrás | *oyu* ir de trás para a ponta de trás |
+| **U** | *uya* ir da ponta de trás para a ponta da frente | *uye* ir da ponta de trás para a frente | *uyi* voltar da ponta de trás | *uyo* voltar um pouco da ponta de trás | *uyu* ficar na ponta de trás |
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aza* ficar no topo | *aze* descer do topo até em cima | *azi* descer do topo ao meio | *azo* descer do topo até embaixo | *azu* descer do topo ao fundo |
-| **E** | *eza* subir de cima ao topo | *eze* ficar em cima | *ezi* voltar de cima | *ezo* descer de cima até embaixo | *ezu* descer de cima ao fundo |
-| **I** | *iza* subir do meio ao topo | *ize* subir | *izi* equilíbrio | *izo* descer | *izu* cair |
-| **O** | *oza* subir de baixo ao topo | *oze* subir de baixo até em cima | *ozi* voltar de baixo | *ozo* ficar embaixo | *ozu* descer de baixo ao fundo |
-| **U** | *uza* subir do fundo ao topo | *uze* subir do fundo até em cima | *uzi* subir do fundo ao meio | *uzo* subir do fundo até embaixo | *uzu* ficar no fundo |
+| **A** | *aza* ficar no topo | *aze* descer um pouco do topo | *azi* voltar do topo | *azo* descer do topo para baixo | *azu* descer do topo até o fundo |
+| **E** | *eza* subir de cima até o topo | *eze* ficar em cima | *ezi* voltar de cima | *ezo* descer de cima para baixo | *ezu* descer de cima até o fundo |
+| **I** | *iza* subir até o topo | *ize* subir | *izi* equilíbrio | *izo* descer | *izu* cair |
+| **O** | *oza* subir de baixo até o topo | *oze* subir de baixo para cima | *ozi* voltar de baixo | *ozo* ficar embaixo | *ozu* descer de baixo até o fundo |
+| **U** | *uza* subir do fundo até o topo | *uze* subir do fundo para cima | *uzi* voltar do fundo | *uzo* subir um pouco do fundo | *uzu* ficar no fundo |
 
 Lida ao contrário, a palavra é o caminho de volta. As que chegam ao centro são as de voltar:
 
@@ -89,9 +89,9 @@ Na frase, a palavra é uma ação como as outras:
 
 | ikoki | Português |
 |---|---|
-| Vido axu. | O carro vai da extrema direita à extrema esquerda. |
+| Vido axu. | O carro vai da ponta direita à ponta esquerda. |
 | Prado to oxe pi dora. | O pássaro foi da esquerda à direita no céu. |
-| Tilo uya. | O vento avança do extremo de trás à extrema frente. |
+| Tilo uya. | O vento avança da ponta de trás à ponta da frente. |
 | Kahe to azu. | O livro desceu do topo ao fundo. |
 | Ope xe! | Vire à direita! |
 | Ixe, uta iye. | À direita, depois em frente. |
@@ -102,14 +102,14 @@ Com o eixo depois da vogal, a palavra diz de onde a coisa vem. É a posição li
 
 | ikoki | Português |
 |---|---|
-| *ax* | vindo da extrema direita |
+| *ax* | vindo da ponta direita |
 | *ex* | vindo da direita |
 | *ox* | vindo da esquerda |
-| *ux* | vindo da extrema esquerda |
-| *ay* | vindo da extrema frente |
+| *ux* | vindo da ponta esquerda |
+| *ay* | vindo da ponta da frente |
 | *ey* | vindo da frente |
 | *oy* | vindo de trás |
-| *uy* | vindo do extremo de trás |
+| *uy* | vindo da ponta de trás |
 | *az* | vindo do topo |
 | *ez* | vindo de cima |
 | *oz* | vindo de baixo |
@@ -141,8 +141,8 @@ Uma posição no espaço junta os três eixos numa palavra só, sempre na ordem 
 | ikoki | Português |
 |---|---|
 | *xiyizi* | centro absoluto |
-| *xayaza* | extrema direita, extrema frente, topo |
-| *xuyuzu* | extrema esquerda, extremo de trás, fundo |
+| *xayaza* | ponta direita, ponta da frente, topo |
+| *xuyuzu* | ponta esquerda, ponta de trás, fundo |
 | *xeyize* | à direita, no centro, em cima |
 | *xoyozi* | à esquerda, atrás, na altura do meio |
 

@@ -4,6 +4,11 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.059b (dezembro de 2026)
+
+- **Direções mais simples.** As palavras dos três eixos agora são descritas como se fala: *ixe* ir para a direita, *eyi* voltar, *ize* subir, *axu* ir da ponta direita para a ponta esquerda.
+- **Tradutor:** "eu vou para cima", "eu fui e voltei" e "eu venho da direita" agora saem certos.
+
 ## 0.059a (dezembro de 2026)
 
 O corpo e a saúde estão em ordem.

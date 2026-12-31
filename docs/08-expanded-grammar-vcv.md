@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/08-expanded-grammar-vcv.md) · [Español](../es/docs/08-expanded-grammar-vcv.md) · [日本語](../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Version 0.059a_
+_Version 0.059b_
 
 ## The shape
 
@@ -201,31 +201,31 @@ Rows are the first vowel. Columns are the last.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *axa* to stay on the far right | *axe* to go from the far right to the right | *axi* to go from the far right to the center | *axo* to go from the far right to the left | *axu* to go from the far right to the far left |
-| **E** | *exa* to go from the right to the far right | *exe* to stay on the right | *exi* to come back from the right | *exo* to go from right to left | *exu* to go from the right to the far left |
-| **I** | *ixa* to go from the center to the far right | *ixe* to go right | *ixi* to stay in the center (side to side) | *ixo* to go left | *ixu* to go from the center to the far left |
-| **O** | *oxa* to go from the left to the far right | *oxe* to go from left to right | *oxi* to come back from the left | *oxo* to stay on the left | *oxu* to go from the left to the far left |
-| **U** | *uxa* to go from the far left to the far right | *uxe* to go from the far left to the right | *uxi* to go from the far left to the center | *uxo* to go from the far left to the left | *uxu* to stay on the far left |
+| **A** | *axa* to stay at the right edge | *axe* to come back a little from the right edge | *axi* to come back from the right edge | *axo* to go from the right edge to the left | *axu* to go from the right edge to the left edge |
+| **E** | *exa* to go from the right to the right edge | *exe* to stay on the right | *exi* to come back from the right | *exo* to go from the right to the left | *exu* to go from the right to the left edge |
+| **I** | *ixa* to go to the right edge | *ixe* to go right | *ixi* to stay in the center (side to side) | *ixo* to go left | *ixu* to go to the left edge |
+| **O** | *oxa* to go from the left to the right edge | *oxe* to go from the left to the right | *oxi* to come back from the left | *oxo* to stay on the left | *oxu* to go from the left to the left edge |
+| **U** | *uxa* to go from the left edge to the right edge | *uxe* to go from the left edge to the right | *uxi* to come back from the left edge | *uxo* to come back a little from the left edge | *uxu* to stay at the left edge |
 
 ### Y, depth
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* to stay at the far front | *aye* to go back from the far front to the front | *ayi* to go back from the far front to the center | *ayo* to go back from the far front to the back | *ayu* to go back from the far front to the far back |
-| **E** | *eya* to go forward from the front to the far front | *eye* to stay at the front | *eyi* to come back | *eyo* to go back from the front to the back | *eyu* to go back from the front to the far back |
-| **I** | *iya* to go forward from the center to the far front | *iye* to go forward | *iyi* to stay in the center (front to back) | *iyo* to go backward | *iyu* to go back from the center to the far back |
-| **O** | *oya* to go forward from the back to the far front | *oye* to go forward from the back to the front | *oyi* to come back from behind | *oyo* to stay at the back | *oyu* to go back from the back to the far back |
-| **U** | *uya* to go forward from the far back to the far front | *uye* to go forward from the far back to the front | *uyi* to go forward from the far back to the center | *uyo* to go forward from the far back to the back | *uyu* to stay at the far back |
+| **A** | *aya* to stay at the very front | *aye* to come back a little from the very front | *ayi* to come back from the very front | *ayo* to go from the very front to the back | *ayu* to go from the very front to the very back |
+| **E** | *eya* to go from the front to the very front | *eye* to stay at the front | *eyi* to come back | *eyo* to go from the front to the back | *eyu* to go from the front to the very back |
+| **I** | *iya* to go to the very front | *iye* to go forward | *iyi* to stay in the center (front to back) | *iyo* to go backward | *iyu* to go to the very back |
+| **O** | *oya* to go from the back to the very front | *oye* to go from the back to the front | *oyi* to come back from behind | *oyo* to stay at the back | *oyu* to go from the back to the very back |
+| **U** | *uya* to go from the very back to the very front | *uye* to go from the very back to the front | *uyi* to come back from the very back | *uyo* to come back a little from the very back | *uyu* to stay at the very back |
 
 ### Z, height
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aza* to stay at the very top | *aze* to go down from the very top to near the top | *azi* to go down from the very top to the middle | *azo* to go down from the very top to near the bottom | *azu* to go down from the very top to the very bottom |
-| **E** | *eza* to go up from above to the very top | *eze* to stay up above | *ezi* to come back from above | *ezo* to go down from above to near the bottom | *ezu* to go down from above to the very bottom |
-| **I** | *iza* to go up from the middle to the very top | *ize* to go up | *izi* balance | *izo* to go down | *izu* to fall |
-| **O** | *oza* to go up from below to the very top | *oze* to go up from below to near the top | *ozi* to come back from below | *ozo* to stay down below | *ozu* to go down from below to the very bottom |
-| **U** | *uza* to go up from the very bottom to the very top | *uze* to go up from the very bottom to near the top | *uzi* to go up from the very bottom to the middle | *uzo* to go up from the very bottom to near the bottom | *uzu* to stay at the very bottom |
+| **A** | *aza* to stay at the top | *aze* to go down a little from the top | *azi* to come back from the top | *azo* to go down from the top to the lower part | *azu* to go down from the top to the bottom |
+| **E** | *eza* to go up from the upper part to the top | *eze* to stay up above | *ezi* to come back from above | *ezo* to go down from the upper part to the lower part | *ezu* to go down from the upper part to the bottom |
+| **I** | *iza* to go up to the top | *ize* to go up | *izi* balance | *izo* to go down | *izu* to fall |
+| **O** | *oza* to go up from the lower part to the top | *oze* to go up from the lower part to the upper part | *ozi* to come back from below | *ozo* to stay down below | *ozu* to go down from the lower part to the bottom |
+| **U** | *uza* to go up from the bottom to the top | *uze* to go up from the bottom to the upper part | *uzi* to come back from the bottom | *uzo* to go up a little from the bottom | *uzu* to stay at the bottom |
 
 ## Paired actions
 

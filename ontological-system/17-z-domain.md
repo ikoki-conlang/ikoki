@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.059a_
+_Version 0.059b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -12,21 +12,21 @@ _Version 0.059a_
 
 | *za* | *ze* | *zi* | *zo* | *zu* |
 |---|---|---|---|---|
-| at the very top | above | in the middle (in height) | below | at the very bottom |
+| at the top | above | in the middle (in height) | below | at the bottom |
 
 | *az* | *ez* | *iz* | *oz* | *uz* |
 |---|---|---|---|---|
-| from the very top | from above | from the middle (in height) | from below | from the very bottom |
+| from the top | from above | from the middle (in height) | from below | from the bottom |
 
 ## Actions and relations
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aza* to stay at the very top | *aze* to go down from the very top to near the top | *azi* to go down from the very top to the middle | *azo* to go down from the very top to near the bottom | *azu* to go down from the very top to the very bottom |
-| **E** | *eza* to go up from above to the very top | *eze* to stay up above | *ezi* to come back from above | *ezo* to go down from above to near the bottom | *ezu* to go down from above to the very bottom |
-| **I** | *iza* to go up from the middle to the very top | *ize* to go up | *izi* balance | *izo* to go down | *izu* to fall |
-| **O** | *oza* to go up from below to the very top | *oze* to go up from below to near the top | *ozi* to come back from below | *ozo* to stay down below | *ozu* to go down from below to the very bottom |
-| **U** | *uza* to go up from the very bottom to the very top | *uze* to go up from the very bottom to near the top | *uzi* to go up from the very bottom to the middle | *uzo* to go up from the very bottom to near the bottom | *uzu* to stay at the very bottom |
+| **A** | *aza* to stay at the top | *aze* to go down a little from the top | *azi* to come back from the top | *azo* to go down from the top to the lower part | *azu* to go down from the top to the bottom |
+| **E** | *eza* to go up from the upper part to the top | *eze* to stay up above | *ezi* to come back from above | *ezo* to go down from the upper part to the lower part | *ezu* to go down from the upper part to the bottom |
+| **I** | *iza* to go up to the top | *ize* to go up | *izi* balance | *izo* to go down | *izu* to fall |
+| **O** | *oza* to go up from the lower part to the top | *oze* to go up from the lower part to the upper part | *ozi* to come back from below | *ozo* to stay down below | *ozu* to go down from the lower part to the bottom |
+| **U** | *uza* to go up from the bottom to the top | *uze* to go up from the bottom to the upper part | *uzi* to come back from the bottom | *uzo* to go up a little from the bottom | *uzu* to stay at the bottom |
 
 ## Abstract verbs
 

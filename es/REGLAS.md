@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.059a. Dominio público (CC0).
+Versión 0.059b. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -243,10 +243,10 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - E y O dan la dirección, como en las partículas: *zase* ascendente, *zaso* descendente, como *ze* y *zo*; *xase* hacia la derecha, *xaso* hacia la izquierda, como *xe* y *xo*; *yase* hacia adelante, *yaso* hacia atrás, como *ye* y *yo*.
 - Eje + P es la relación entre dos cosas: *zapi* perpendicular, una apoyada en la otra; *xapi* paralelo, una al lado de la otra; *yapi* alineado, una detrás de la otra.
 - Eje + N es la medida: *zani* altura, *xani* anchura, *yani* profundidad. El largo, *nese*, y el tamaño, *nesi*, quedan en N-S, porque no dependen de un eje.
-- La prueba del tema: si se habla de dirección, la palabra empieza con el eje: *zasi*, *zani*. Si se habla de un lugar, empieza con D: *dala* cima, *dali* medio, *dalo* base, *dola* frente, *dela* lado, *dolu* reverso. Si se habla de movimiento, el eje va en el medio, entre las vocales: *ize* subir, *izo* bajar, *ixe* ir a la derecha, *iye* seguir adelante.
+- La prueba del tema: si se habla de dirección, la palabra empieza con el eje: *zasi*, *zani*. Si se habla de un lugar, empieza con D: *dala* cima, *dali* medio, *dalo* base, *dola* frente, *dela* lado, *dolu* reverso. Si se habla de movimiento, el eje va en el medio, entre las vocales: *ize* subir, *izo* bajar, *ixe* ir a la derecha, *iye* ir hacia adelante, seguir adelante.
 - Lo que mezcla dos ejes lleva las dos consonantes: *xazi* inclinado, lado y altura; *xeye* diagonal, lado y profundidad. La rampa es *xazidi*.
 - EL SISTEMA AXIAL. X, Y y Z entre vocales, antes de ellas o después de ellas son solo espacio. Ninguna otra palabra ocupa esos lugares.
-- Consonante y vocal, dónde está: *xa* en la extrema derecha. Vocal y consonante, de dónde viene: *ax* desde la extrema derecha. Las dos juntas, todo el camino: *axu* de la extrema derecha a la extrema izquierda.
+- Consonante y vocal, dónde está: *xa* en la punta derecha. Vocal y consonante, de dónde viene: *ax* desde la punta derecha. Las dos juntas, todo el camino: *axu* de la punta derecha a la punta izquierda.
 - Leída al revés, es el camino de vuelta: *axu*, *uxa*. Con vocales iguales, la cosa se queda en su lugar: *oxo* quedarse a la izquierda, *izi* quedarse en el medio, que es también el equilibrio.
 - Tres ejes en una palabra dan un punto en el espacio, en el orden lado, profundidad, altura: *xiyizi* centro absoluto, *xayaza* el rincón de la derecha, de adelante y de arriba. No van al diccionario, porque se leen por sus partes.
 - Movimiento en más de un eje: una palabra para cada uno, en el mismo orden: *axu uya uza*.

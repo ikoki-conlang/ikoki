@@ -6590,7 +6590,7 @@
 | exi | voltar da direita |
 | ixo | ir para a esquerda |
 | oxi | voltar da esquerda |
-| iye | ir em frente |
+| iye | ir para a frente, ir em frente |
 | eyi | voltar |
 | iyo | ir para trás |
 | oyi | voltar de trás |
@@ -6604,69 +6604,69 @@
 | bezu | afundar |
 | ozi | voltar de baixo |
 | izu | cair |
-| oxe | ir da esquerda à direita |
-| exo | ir da direita à esquerda |
+| oxe | ir da esquerda para a direita |
+| exo | ir da direita para a esquerda |
 | bizu | mergulhar |
 | bizi | nadar |
 | bize | boiar |
-| axa | ficar na extrema direita |
-| axe | ir da extrema direita à direita |
-| axi | ir da extrema direita ao centro |
-| axo | ir da extrema direita à esquerda |
-| axu | ir da extrema direita à extrema esquerda |
-| exa | ir da direita à extrema direita |
+| axa | ficar na ponta direita |
+| axe | voltar um pouco da ponta direita |
+| axi | voltar da ponta direita |
+| axo | ir da ponta direita para a esquerda |
+| axu | ir da ponta direita para a ponta esquerda |
+| exa | ir da direita para a ponta direita |
 | exe | ficar à direita |
-| exu | ir da direita à extrema esquerda |
-| ixa | ir do centro à extrema direita |
+| exu | ir da direita para a ponta esquerda |
+| ixa | ir para a ponta direita |
 | ixi | ficar no centro (de lado a lado) |
-| ixu | ir do centro à extrema esquerda |
-| oxa | ir da esquerda à extrema direita |
+| ixu | ir para a ponta esquerda |
+| oxa | ir da esquerda para a ponta direita |
 | oxo | ficar à esquerda |
-| oxu | ir da esquerda à extrema esquerda |
-| uxa | ir da extrema esquerda à extrema direita |
-| uxe | ir da extrema esquerda à direita |
-| uxi | ir da extrema esquerda ao centro |
-| uxo | ir da extrema esquerda à esquerda |
-| uxu | ficar na extrema esquerda |
-| aya | ficar na extrema frente |
-| aye | recuar da extrema frente para a frente |
-| ayi | recuar da extrema frente ao centro |
-| ayo | recuar da extrema frente para trás |
-| ayu | recuar da extrema frente ao extremo de trás |
-| eya | avançar da frente à extrema frente |
+| oxu | ir da esquerda para a ponta esquerda |
+| uxa | ir da ponta esquerda para a ponta direita |
+| uxe | ir da ponta esquerda para a direita |
+| uxi | voltar da ponta esquerda |
+| uxo | voltar um pouco da ponta esquerda |
+| uxu | ficar na ponta esquerda |
+| aya | ficar na ponta da frente |
+| aye | voltar um pouco da ponta da frente |
+| ayi | voltar da ponta da frente |
+| ayo | ir da ponta da frente para trás |
+| ayu | ir da ponta da frente para a ponta de trás |
+| eya | ir da frente para a ponta da frente |
 | eye | ficar na frente |
-| eyo | recuar da frente para trás |
-| eyu | recuar da frente ao extremo de trás |
-| iya | avançar do centro à extrema frente |
+| eyo | ir da frente para trás |
+| eyu | ir da frente para a ponta de trás |
+| iya | ir para a ponta da frente |
 | iyi | ficar no centro (entre a frente e o fundo) |
-| iyu | recuar do centro ao extremo de trás |
-| oya | avançar de trás à extrema frente |
-| oye | avançar de trás para a frente |
+| iyu | ir para a ponta de trás |
+| oya | ir de trás para a ponta da frente |
+| oye | ir de trás para a frente |
 | oyo | ficar atrás |
-| oyu | recuar de trás ao extremo de trás |
-| uya | avançar do extremo de trás à extrema frente |
-| uye | avançar do extremo de trás para a frente |
-| uyi | avançar do extremo de trás ao centro |
-| uyo | avançar do extremo de trás para trás |
-| uyu | ficar no extremo de trás |
+| oyu | ir de trás para a ponta de trás |
+| uya | ir da ponta de trás para a ponta da frente |
+| uye | ir da ponta de trás para a frente |
+| uyi | voltar da ponta de trás |
+| uyo | voltar um pouco da ponta de trás |
+| uyu | ficar na ponta de trás |
 | aza | ficar no topo |
-| aze | descer do topo até em cima |
-| azi | descer do topo ao meio |
-| azo | descer do topo até embaixo |
-| azu | descer do topo ao fundo |
-| eza | subir de cima ao topo |
+| aze | descer um pouco do topo |
+| azi | voltar do topo |
+| azo | descer do topo para baixo |
+| azu | descer do topo até o fundo |
+| eza | subir de cima até o topo |
 | eze | ficar em cima |
-| ezo | descer de cima até embaixo |
-| ezu | descer de cima ao fundo |
-| iza | subir do meio ao topo |
-| oza | subir de baixo ao topo |
-| oze | subir de baixo até em cima |
+| ezo | descer de cima para baixo |
+| ezu | descer de cima até o fundo |
+| iza | subir até o topo |
+| oza | subir de baixo até o topo |
+| oze | subir de baixo para cima |
 | ozo | ficar embaixo |
-| ozu | descer de baixo ao fundo |
-| uza | subir do fundo ao topo |
-| uze | subir do fundo até em cima |
-| uzi | subir do fundo ao meio |
-| uzo | subir do fundo até embaixo |
+| ozu | descer de baixo até o fundo |
+| uza | subir do fundo até o topo |
+| uze | subir do fundo para cima |
+| uzi | voltar do fundo |
+| uzo | subir um pouco do fundo |
 | uzu | ficar no fundo |
 
 ## Movimento dos astros
@@ -7454,7 +7454,7 @@
 
 | Palavra | Português |
 |---|---|
-| za | bem em cima |
+| za | topo, bem em cima |
 | ze | em cima, no alto, alto |
 | zi | no meio, na altura |
 | zo | embaixo, baixo |
@@ -7531,16 +7531,16 @@
 
 | Palavra | Português |
 |---|---|
-| xa | extrema direita |
+| xa | ponta direita, bem à direita |
 | xe | direita, à direita |
 | xi | centro |
 | xo | esquerda, à esquerda |
-| xu | extrema esquerda |
-| ax | vindo da extrema direita |
+| xu | ponta esquerda, bem à esquerda |
+| ax | vindo da ponta direita |
 | ex | vindo da direita |
 | ix | vindo do centro (de lado a lado) |
 | ox | vindo da esquerda |
-| ux | vindo da extrema esquerda |
+| ux | vindo da ponta esquerda |
 
 ## Partícula, ligação
 
@@ -7596,16 +7596,16 @@
 
 | Palavra | Português |
 |---|---|
-| ya | bem à frente |
+| ya | ponta da frente, bem à frente |
 | ye | à frente, diante |
 | yi | centro, na profundidade |
 | yo | atrás, fundo |
-| yu | bem atrás |
-| ay | vindo da extrema frente |
+| yu | ponta de trás, bem atrás |
+| ay | vindo da ponta da frente |
 | ey | vindo da frente |
 | iy | vindo do centro (na profundidade) |
 | oy | vindo de trás |
-| uy | vindo do extremo de trás |
+| uy | vindo da ponta de trás |
 
 ## Partícula, quantidade
 

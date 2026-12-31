@@ -59,17 +59,17 @@ le,"portanto, então","Partícula, ligação",,,"so, therefore","Particle, linki
 li,se (condição),"Partícula, ligação",,,if (condition),"Particle, linking",si (condición),もし
 lo,"mas, porém, contudo, entretanto","Partícula, ligação",,,"but, however","Particle, linking","pero, sin embargo",でも、しかし
 lu,ou,"Partícula, ligação",,,or,"Particle, linking",o,または、それとも
-xa,extrema direita,"Partícula, lado",,,far right,"Particle, side",extrema derecha,いちばん右、右端
+xa,"ponta direita, bem à direita","Partícula, lado",,,"right edge, all the way right","Particle, side","punta derecha, muy a la derecha",いちばん右、右端
 xe,"direita, à direita","Partícula, lado",,,"right, to the right","Particle, side","derecha, a la derecha",右
 xi,centro,"Partícula, lado",,,center,"Particle, side",centro,中心
 xo,"esquerda, à esquerda","Partícula, lado",,,"left, to the left","Particle, side","izquierda, a la izquierda",左
-xu,extrema esquerda,"Partícula, lado",,,far left,"Particle, side",extrema izquierda,いちばん左、左端
-ya,bem à frente,"Partícula, profundidade",,,far ahead,"Particle, depth",muy adelante,ずっと前方、最前
+xu,"ponta esquerda, bem à esquerda","Partícula, lado",,,"left edge, all the way left","Particle, side","punta izquierda, muy a la izquierda",いちばん左、左端
+ya,"ponta da frente, bem à frente","Partícula, profundidade",,,"very front, far ahead","Particle, depth","punta de adelante, muy adelante",ずっと前方、最前
 ye,"à frente, diante","Partícula, profundidade",,,"ahead, in front","Particle, depth","adelante, delante",前に、前方
 yi,"centro, na profundidade","Partícula, profundidade",,,center (in depth),"Particle, depth",centro (en la profundidad),中間（奥行きの）
 yo,"atrás, fundo","Partícula, profundidade",,,"behind, back","Particle, depth","atrás, detrás",後ろに、後方
-yu,bem atrás,"Partícula, profundidade",,,far behind,"Particle, depth",muy atrás,ずっと後方、最後尾
-za,bem em cima,"Partícula, altura",,,at the very top,"Particle, height",en lo más alto,いちばん上に、最上部
+yu,"ponta de trás, bem atrás","Partícula, profundidade",,,"very back, far behind","Particle, depth","punta de atrás, muy atrás",ずっと後方、最後尾
+za,"topo, bem em cima","Partícula, altura",,,"top, at the very top","Particle, height",lo más alto,いちばん上に、最上部
 ze,"em cima, no alto, alto","Partícula, altura",,,"above, up, high","Particle, height","encima, en lo alto, arriba",上に、高い
 zi,"no meio, na altura","Partícula, altura",,,in the middle (in height),"Particle, height",en el medio (en altura),中ほどに（高さの）
 zo,"embaixo, baixo","Partícula, altura",,,"below, down, low","Particle, height","abajo, bajo",下に、低い
@@ -614,7 +614,7 @@ ixe,ir para a direita,Movimento,,,to go right,Movement,ir a la derecha,右へ行
 exi,voltar da direita,Movimento,,,to come back from the right,Movement,volver de la derecha,右から戻る
 ixo,ir para a esquerda,Movimento,,,to go left,Movement,ir a la izquierda,左へ行く
 oxi,voltar da esquerda,Movimento,,,to come back from the left,Movement,volver de la izquierda,左から戻る
-iye,ir em frente,Movimento,,,to go forward,Movement,seguir adelante,前へ行く
+iye,"ir para a frente, ir em frente",Movimento,,,to go forward,Movement,"ir hacia adelante, seguir adelante",前へ行く
 eyi,voltar,Movimento,,,"to come back, to return",Movement,"volver, regresar",戻る、帰る
 iyo,ir para trás,Movimento,,,to go backward,Movement,ir hacia atrás,後ろへ行く
 oyi,voltar de trás,Movimento,,,to come back from behind,Movement,volver de atrás,後ろから戻る
@@ -628,8 +628,8 @@ bezo,pousar,Movimento,,,to land,Movement,"aterrizar, posarse",着地する
 bezu,afundar,Movimento,,,to sink,Movement,hundirse,沈む
 ozi,voltar de baixo,Movimento,,,to come back from below,Movement,volver de abajo,下から戻る
 izu,cair,Movimento,,,to fall,Movement,caer,落ちる、転ぶ
-oxe,ir da esquerda à direita,Movimento,,,to go from left to right,Movement,ir de izquierda a derecha,左から右へ動く
-exo,ir da direita à esquerda,Movimento,,,to go from right to left,Movement,ir de derecha a izquierda,右から左へ動く
+oxe,ir da esquerda para a direita,Movimento,,,to go from the left to the right,Movement,ir de la izquierda a la derecha,左から右へ動く
+exo,ir da direita para a esquerda,Movimento,,,to go from the right to the left,Movement,ir de la derecha a la izquierda,右から左へ動く
 bala,avó,Família,,,grandmother,Family,abuela,祖母、おばあさん
 bali,avó ou avô,Família,,,grandparent,Family,abuela o abuelo,祖父母
 balo,avô,Família,,,grandfather,Family,abuelo,祖父、おじいさん
@@ -8405,80 +8405,80 @@ legevi,formar-se,Ensino,lege,ação de formatura,to graduate,Schooling,graduarse
 pretivi,roer,Animais,preti,,to gnaw,Animals,roer,かじる
 aixo,obedecer,Ação abstrata,,,to obey,Abstract action,obedecer,従う
 oxia,desobedecer,Ação abstrata,,,to disobey,Abstract action,desobedecer,逆らう、背く
-ax,vindo da extrema direita,"Partícula, lado",,,from the far right,"Particle, side",desde la extrema derecha,右端から
+ax,vindo da ponta direita,"Partícula, lado",,,from the right edge,"Particle, side",desde la punta derecha,右端から
 ex,vindo da direita,"Partícula, lado",,,from the right,"Particle, side",desde la derecha,右から
 ix,vindo do centro (de lado a lado),"Partícula, lado",,,from the center (side to side),"Particle, side",desde el centro (de lado a lado),中心から（左右の）
 ox,vindo da esquerda,"Partícula, lado",,,from the left,"Particle, side",desde la izquierda,左から
-ux,vindo da extrema esquerda,"Partícula, lado",,,from the far left,"Particle, side",desde la extrema izquierda,左端から
-ay,vindo da extrema frente,"Partícula, profundidade",,,from the far front,"Particle, depth",desde el extremo de adelante,最前から
+ux,vindo da ponta esquerda,"Partícula, lado",,,from the left edge,"Particle, side",desde la punta izquierda,左端から
+ay,vindo da ponta da frente,"Partícula, profundidade",,,from the very front,"Particle, depth",desde la punta de adelante,最前から
 ey,vindo da frente,"Partícula, profundidade",,,from the front,"Particle, depth",desde adelante,前から
 iy,vindo do centro (na profundidade),"Partícula, profundidade",,,from the center (in depth),"Particle, depth",desde el centro (en la profundidad),中間から（奥行きの）
 oy,vindo de trás,"Partícula, profundidade",,,from the back,"Particle, depth",desde atrás,後ろから
-uy,vindo do extremo de trás,"Partícula, profundidade",,,from the far back,"Particle, depth",desde el extremo de atrás,最後尾から
-az,vindo do topo,"Partícula, altura",,,from the very top,"Particle, height",desde lo más alto,最上部から
+uy,vindo da ponta de trás,"Partícula, profundidade",,,from the very back,"Particle, depth",desde la punta de atrás,最後尾から
+az,vindo do topo,"Partícula, altura",,,from the top,"Particle, height",desde lo más alto,最上部から
 ez,vindo de cima,"Partícula, altura",,,from above,"Particle, height",desde arriba,上から
 iz,vindo do meio (na altura),"Partícula, altura",,,from the middle (in height),"Particle, height",desde el medio (en altura),中ほどから（高さの）
 oz,vindo de baixo,"Partícula, altura",,,from below,"Particle, height",desde abajo,下から
-uz,vindo do fundo,"Partícula, altura",,,from the very bottom,"Particle, height",desde el fondo,底から
-axa,ficar na extrema direita,Movimento,,,to stay on the far right,Movement,quedarse en la extrema derecha,右端にとどまる
-axe,ir da extrema direita à direita,Movimento,,,to go from the far right to the right,Movement,ir de la extrema derecha a la derecha,右端から右へ動く
-axi,ir da extrema direita ao centro,Movimento,,,to go from the far right to the center,Movement,ir de la extrema derecha al centro,右端から中心へ動く
-axo,ir da extrema direita à esquerda,Movimento,,,to go from the far right to the left,Movement,ir de la extrema derecha a la izquierda,右端から左へ動く
-axu,ir da extrema direita à extrema esquerda,Movimento,,,to go from the far right to the far left,Movement,ir de la extrema derecha a la extrema izquierda,右端から左端へ動く
-exa,ir da direita à extrema direita,Movimento,,,to go from the right to the far right,Movement,ir de la derecha a la extrema derecha,右から右端へ動く
+uz,vindo do fundo,"Partícula, altura",,,from the bottom,"Particle, height",desde el fondo,底から
+axa,ficar na ponta direita,Movimento,,,to stay at the right edge,Movement,quedarse en la punta derecha,右端にとどまる
+axe,voltar um pouco da ponta direita,Movimento,,,to come back a little from the right edge,Movement,volver un poco de la punta derecha,右端から少し戻る
+axi,voltar da ponta direita,Movimento,,,to come back from the right edge,Movement,volver de la punta derecha,右端から戻る
+axo,ir da ponta direita para a esquerda,Movimento,,,to go from the right edge to the left,Movement,ir de la punta derecha a la izquierda,右端から左へ動く
+axu,ir da ponta direita para a ponta esquerda,Movimento,,,to go from the right edge to the left edge,Movement,ir de la punta derecha a la punta izquierda,右端から左端へ動く
+exa,ir da direita para a ponta direita,Movimento,,,to go from the right to the right edge,Movement,ir de la derecha a la punta derecha,右から右端へ動く
 exe,ficar à direita,Movimento,,,to stay on the right,Movement,quedarse a la derecha,右にとどまる
-exu,ir da direita à extrema esquerda,Movimento,,,to go from the right to the far left,Movement,ir de la derecha a la extrema izquierda,右から左端へ動く
-ixa,ir do centro à extrema direita,Movimento,,,to go from the center to the far right,Movement,ir del centro a la extrema derecha,中心から右端へ動く
+exu,ir da direita para a ponta esquerda,Movimento,,,to go from the right to the left edge,Movement,ir de la derecha a la punta izquierda,右から左端へ動く
+ixa,ir para a ponta direita,Movimento,,,to go to the right edge,Movement,ir a la punta derecha,右端へ行く
 ixi,ficar no centro (de lado a lado),Movimento,,,to stay in the center (side to side),Movement,quedarse en el centro (de lado a lado),左右の中心にとどまる
-ixu,ir do centro à extrema esquerda,Movimento,,,to go from the center to the far left,Movement,ir del centro a la extrema izquierda,中心から左端へ動く
-oxa,ir da esquerda à extrema direita,Movimento,,,to go from the left to the far right,Movement,ir de la izquierda a la extrema derecha,左から右端へ動く
+ixu,ir para a ponta esquerda,Movimento,,,to go to the left edge,Movement,ir a la punta izquierda,左端へ行く
+oxa,ir da esquerda para a ponta direita,Movimento,,,to go from the left to the right edge,Movement,ir de la izquierda a la punta derecha,左から右端へ動く
 oxo,ficar à esquerda,Movimento,,,to stay on the left,Movement,quedarse a la izquierda,左にとどまる
-oxu,ir da esquerda à extrema esquerda,Movimento,,,to go from the left to the far left,Movement,ir de la izquierda a la extrema izquierda,左から左端へ動く
-uxa,ir da extrema esquerda à extrema direita,Movimento,,,to go from the far left to the far right,Movement,ir de la extrema izquierda a la extrema derecha,左端から右端へ動く
-uxe,ir da extrema esquerda à direita,Movimento,,,to go from the far left to the right,Movement,ir de la extrema izquierda a la derecha,左端から右へ動く
-uxi,ir da extrema esquerda ao centro,Movimento,,,to go from the far left to the center,Movement,ir de la extrema izquierda al centro,左端から中心へ動く
-uxo,ir da extrema esquerda à esquerda,Movimento,,,to go from the far left to the left,Movement,ir de la extrema izquierda a la izquierda,左端から左へ動く
-uxu,ficar na extrema esquerda,Movimento,,,to stay on the far left,Movement,quedarse en la extrema izquierda,左端にとどまる
-aya,ficar na extrema frente,Movimento,,,to stay at the far front,Movement,quedarse en el extremo de adelante,最前にとどまる
-aye,recuar da extrema frente para a frente,Movimento,,,to go back from the far front to the front,Movement,retroceder del extremo de adelante hacia adelante,最前から前へ下がる
-ayi,recuar da extrema frente ao centro,Movimento,,,to go back from the far front to the center,Movement,retroceder del extremo de adelante al centro,最前から中間へ下がる
-ayo,recuar da extrema frente para trás,Movimento,,,to go back from the far front to the back,Movement,retroceder del extremo de adelante hacia atrás,最前から後ろへ下がる
-ayu,recuar da extrema frente ao extremo de trás,Movimento,,,to go back from the far front to the far back,Movement,retroceder del extremo de adelante al extremo de atrás,最前から最後尾へ下がる
-eya,avançar da frente à extrema frente,Movimento,,,to go forward from the front to the far front,Movement,avanzar de adelante al extremo de adelante,前から最前へ進む
+oxu,ir da esquerda para a ponta esquerda,Movimento,,,to go from the left to the left edge,Movement,ir de la izquierda a la punta izquierda,左から左端へ動く
+uxa,ir da ponta esquerda para a ponta direita,Movimento,,,to go from the left edge to the right edge,Movement,ir de la punta izquierda a la punta derecha,左端から右端へ動く
+uxe,ir da ponta esquerda para a direita,Movimento,,,to go from the left edge to the right,Movement,ir de la punta izquierda a la derecha,左端から右へ動く
+uxi,voltar da ponta esquerda,Movimento,,,to come back from the left edge,Movement,volver de la punta izquierda,左端から戻る
+uxo,voltar um pouco da ponta esquerda,Movimento,,,to come back a little from the left edge,Movement,volver un poco de la punta izquierda,左端から少し戻る
+uxu,ficar na ponta esquerda,Movimento,,,to stay at the left edge,Movement,quedarse en la punta izquierda,左端にとどまる
+aya,ficar na ponta da frente,Movimento,,,to stay at the very front,Movement,quedarse en la punta de adelante,最前にとどまる
+aye,voltar um pouco da ponta da frente,Movimento,,,to come back a little from the very front,Movement,volver un poco de la punta de adelante,最前から少し戻る
+ayi,voltar da ponta da frente,Movimento,,,to come back from the very front,Movement,volver de la punta de adelante,最前から戻る
+ayo,ir da ponta da frente para trás,Movimento,,,to go from the very front to the back,Movement,ir de la punta de adelante hacia atrás,最前から後ろへ下がる
+ayu,ir da ponta da frente para a ponta de trás,Movimento,,,to go from the very front to the very back,Movement,ir de la punta de adelante a la punta de atrás,最前から最後尾へ下がる
+eya,ir da frente para a ponta da frente,Movimento,,,to go from the front to the very front,Movement,ir de adelante a la punta de adelante,前から最前へ進む
 eye,ficar na frente,Movimento,,,to stay at the front,Movement,quedarse adelante,前にとどまる
-eyo,recuar da frente para trás,Movimento,,,to go back from the front to the back,Movement,retroceder de adelante hacia atrás,前から後ろへ下がる
-eyu,recuar da frente ao extremo de trás,Movimento,,,to go back from the front to the far back,Movement,retroceder de adelante al extremo de atrás,前から最後尾へ下がる
-iya,avançar do centro à extrema frente,Movimento,,,to go forward from the center to the far front,Movement,avanzar del centro al extremo de adelante,中間から最前へ進む
+eyo,ir da frente para trás,Movimento,,,to go from the front to the back,Movement,ir de adelante hacia atrás,前から後ろへ下がる
+eyu,ir da frente para a ponta de trás,Movimento,,,to go from the front to the very back,Movement,ir de adelante a la punta de atrás,前から最後尾へ下がる
+iya,ir para a ponta da frente,Movimento,,,to go to the very front,Movement,ir a la punta de adelante,最前へ行く
 iyi,ficar no centro (entre a frente e o fundo),Movimento,,,to stay in the center (front to back),Movement,quedarse en el centro (entre adelante y atrás),奥行きの中間にとどまる
-iyu,recuar do centro ao extremo de trás,Movimento,,,to go back from the center to the far back,Movement,retroceder del centro al extremo de atrás,中間から最後尾へ下がる
-oya,avançar de trás à extrema frente,Movimento,,,to go forward from the back to the far front,Movement,avanzar de atrás al extremo de adelante,後ろから最前へ進む
-oye,avançar de trás para a frente,Movimento,,,to go forward from the back to the front,Movement,avanzar de atrás hacia adelante,後ろから前へ進む
+iyu,ir para a ponta de trás,Movimento,,,to go to the very back,Movement,ir a la punta de atrás,最後尾へ行く
+oya,ir de trás para a ponta da frente,Movimento,,,to go from the back to the very front,Movement,ir de atrás a la punta de adelante,後ろから最前へ進む
+oye,ir de trás para a frente,Movimento,,,to go from the back to the front,Movement,ir de atrás hacia adelante,後ろから前へ進む
 oyo,ficar atrás,Movimento,,,to stay at the back,Movement,quedarse atrás,後ろにとどまる
-oyu,recuar de trás ao extremo de trás,Movimento,,,to go back from the back to the far back,Movement,retroceder de atrás al extremo de atrás,後ろから最後尾へ下がる
-uya,avançar do extremo de trás à extrema frente,Movimento,,,to go forward from the far back to the far front,Movement,avanzar del extremo de atrás al extremo de adelante,最後尾から最前へ進む
-uye,avançar do extremo de trás para a frente,Movimento,,,to go forward from the far back to the front,Movement,avanzar del extremo de atrás hacia adelante,最後尾から前へ進む
-uyi,avançar do extremo de trás ao centro,Movimento,,,to go forward from the far back to the center,Movement,avanzar del extremo de atrás al centro,最後尾から中間へ進む
-uyo,avançar do extremo de trás para trás,Movimento,,,to go forward from the far back to the back,Movement,avanzar del extremo de atrás hacia atrás,最後尾から後ろへ進む
-uyu,ficar no extremo de trás,Movimento,,,to stay at the far back,Movement,quedarse en el extremo de atrás,最後尾にとどまる
-aza,ficar no topo,Movimento,,,to stay at the very top,Movement,quedarse en lo más alto,最上部にとどまる
-aze,descer do topo até em cima,Movimento,,,to go down from the very top to near the top,Movement,bajar de lo más alto hasta arriba,最上部から上へ下りる
-azi,descer do topo ao meio,Movimento,,,to go down from the very top to the middle,Movement,bajar de lo más alto al medio,最上部から中ほどへ下りる
-azo,descer do topo até embaixo,Movimento,,,to go down from the very top to near the bottom,Movement,bajar de lo más alto hasta abajo,最上部から下へ下りる
-azu,descer do topo ao fundo,Movimento,,,to go down from the very top to the very bottom,Movement,bajar de lo más alto al fondo,最上部から底へ下りる
-eza,subir de cima ao topo,Movimento,,,to go up from above to the very top,Movement,subir de arriba a lo más alto,上から最上部へ上がる
+oyu,ir de trás para a ponta de trás,Movimento,,,to go from the back to the very back,Movement,ir de atrás a la punta de atrás,後ろから最後尾へ下がる
+uya,ir da ponta de trás para a ponta da frente,Movimento,,,to go from the very back to the very front,Movement,ir de la punta de atrás a la punta de adelante,最後尾から最前へ進む
+uye,ir da ponta de trás para a frente,Movimento,,,to go from the very back to the front,Movement,ir de la punta de atrás hacia adelante,最後尾から前へ進む
+uyi,voltar da ponta de trás,Movimento,,,to come back from the very back,Movement,volver de la punta de atrás,最後尾から戻る
+uyo,voltar um pouco da ponta de trás,Movimento,,,to come back a little from the very back,Movement,volver un poco de la punta de atrás,最後尾から少し戻る
+uyu,ficar na ponta de trás,Movimento,,,to stay at the very back,Movement,quedarse en la punta de atrás,最後尾にとどまる
+aza,ficar no topo,Movimento,,,to stay at the top,Movement,quedarse en lo más alto,最上部にとどまる
+aze,descer um pouco do topo,Movimento,,,to go down a little from the top,Movement,bajar un poco de lo más alto,最上部から少し下りる
+azi,voltar do topo,Movimento,,,to come back from the top,Movement,volver de lo más alto,最上部から戻る
+azo,descer do topo para baixo,Movimento,,,to go down from the top to the lower part,Movement,bajar de lo más alto hacia abajo,最上部から下へ下りる
+azu,descer do topo até o fundo,Movimento,,,to go down from the top to the bottom,Movement,bajar de lo más alto hasta el fondo,最上部から底へ下りる
+eza,subir de cima até o topo,Movimento,,,to go up from the upper part to the top,Movement,subir de arriba hasta lo más alto,上から最上部へ上がる
 eze,ficar em cima,Movimento,,,to stay up above,Movement,quedarse arriba,上にとどまる
-ezo,descer de cima até embaixo,Movimento,,,to go down from above to near the bottom,Movement,bajar de arriba hasta abajo,上から下へ下りる
-ezu,descer de cima ao fundo,Movimento,,,to go down from above to the very bottom,Movement,bajar de arriba al fondo,上から底へ下りる
-iza,subir do meio ao topo,Movimento,,,to go up from the middle to the very top,Movement,subir del medio a lo más alto,中ほどから最上部へ上がる
-oza,subir de baixo ao topo,Movimento,,,to go up from below to the very top,Movement,subir de abajo a lo más alto,下から最上部へ上がる
-oze,subir de baixo até em cima,Movimento,,,to go up from below to near the top,Movement,subir de abajo hasta arriba,下から上へ上がる
+ezo,descer de cima para baixo,Movimento,,,to go down from the upper part to the lower part,Movement,bajar de arriba hacia abajo,上から下へ下りる
+ezu,descer de cima até o fundo,Movimento,,,to go down from the upper part to the bottom,Movement,bajar de arriba hasta el fondo,上から底へ下りる
+iza,subir até o topo,Movimento,,,to go up to the top,Movement,subir hasta lo más alto,最上部まで上がる
+oza,subir de baixo até o topo,Movimento,,,to go up from the lower part to the top,Movement,subir de abajo hasta lo más alto,下から最上部へ上がる
+oze,subir de baixo para cima,Movimento,,,to go up from the lower part to the upper part,Movement,subir de abajo hacia arriba,下から上へ上がる
 ozo,ficar embaixo,Movimento,,,to stay down below,Movement,quedarse abajo,下にとどまる
-ozu,descer de baixo ao fundo,Movimento,,,to go down from below to the very bottom,Movement,bajar de abajo al fondo,下から底へ下りる
-uza,subir do fundo ao topo,Movimento,,,to go up from the very bottom to the very top,Movement,subir del fondo a lo más alto,底から最上部へ上がる
-uze,subir do fundo até em cima,Movimento,,,to go up from the very bottom to near the top,Movement,subir del fondo hasta arriba,底から上へ上がる
-uzi,subir do fundo ao meio,Movimento,,,to go up from the very bottom to the middle,Movement,subir del fondo al medio,底から中ほどへ上がる
-uzo,subir do fundo até embaixo,Movimento,,,to go up from the very bottom to near the bottom,Movement,subir del fondo hasta abajo,底から下へ上がる
-uzu,ficar no fundo,Movimento,,,to stay at the very bottom,Movement,quedarse en el fondo,底にとどまる
+ozu,descer de baixo até o fundo,Movimento,,,to go down from the lower part to the bottom,Movement,bajar de abajo hasta el fondo,下から底へ下りる
+uza,subir do fundo até o topo,Movimento,,,to go up from the bottom to the top,Movement,subir del fondo hasta lo más alto,底から最上部へ上がる
+uze,subir do fundo para cima,Movimento,,,to go up from the bottom to the upper part,Movement,subir del fondo hacia arriba,底から上へ上がる
+uzi,voltar do fundo,Movimento,,,to come back from the bottom,Movement,volver del fondo,底から戻る
+uzo,subir um pouco do fundo,Movimento,,,to go up a little from the bottom,Movement,subir un poco del fondo,底から少し上がる
+uzu,ficar no fundo,Movimento,,,to stay at the bottom,Movement,quedarse en el fondo,底にとどまる
 xiyizi,centro absoluto,Eixos do espaço,,,absolute center,Axes of space,centro absoluto,絶対の中心
 adadu,extremamente central,"Contrários, forma e matéria",,,extremely central,"Opposites, form and matter",extremadamente central,きわめて中央の
 adedu,muito central,"Contrários, forma e matéria",,,very central,"Opposites, form and matter",muy central,とても中央の

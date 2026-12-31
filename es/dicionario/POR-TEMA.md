@@ -6800,78 +6800,78 @@
 | bizi | nadar |
 | bizu | bucear, zambullirse |
 | exi | volver de la derecha |
-| exo | ir de derecha a izquierda |
+| exo | ir de la derecha a la izquierda |
 | eyi | volver, regresar |
 | ezi | volver de arriba |
 | ixe | ir a la derecha |
 | ixo | ir a la izquierda |
-| iye | seguir adelante |
+| iye | ir hacia adelante, seguir adelante |
 | iyo | ir hacia atrás |
 | ize | subir, levantarse |
 | izo | bajar |
 | izu | caer |
-| oxe | ir de izquierda a derecha |
+| oxe | ir de la izquierda a la derecha |
 | oxi | volver de la izquierda |
 | oyi | volver de atrás |
 | ozi | volver de abajo |
-| axa | quedarse en la extrema derecha |
-| axe | ir de la extrema derecha a la derecha |
-| axi | ir de la extrema derecha al centro |
-| axo | ir de la extrema derecha a la izquierda |
-| axu | ir de la extrema derecha a la extrema izquierda |
-| exa | ir de la derecha a la extrema derecha |
+| axa | quedarse en la punta derecha |
+| axe | volver un poco de la punta derecha |
+| axi | volver de la punta derecha |
+| axo | ir de la punta derecha a la izquierda |
+| axu | ir de la punta derecha a la punta izquierda |
+| exa | ir de la derecha a la punta derecha |
 | exe | quedarse a la derecha |
-| exu | ir de la derecha a la extrema izquierda |
-| ixa | ir del centro a la extrema derecha |
+| exu | ir de la derecha a la punta izquierda |
+| ixa | ir a la punta derecha |
 | ixi | quedarse en el centro (de lado a lado) |
-| ixu | ir del centro a la extrema izquierda |
-| oxa | ir de la izquierda a la extrema derecha |
+| ixu | ir a la punta izquierda |
+| oxa | ir de la izquierda a la punta derecha |
 | oxo | quedarse a la izquierda |
-| oxu | ir de la izquierda a la extrema izquierda |
-| uxa | ir de la extrema izquierda a la extrema derecha |
-| uxe | ir de la extrema izquierda a la derecha |
-| uxi | ir de la extrema izquierda al centro |
-| uxo | ir de la extrema izquierda a la izquierda |
-| uxu | quedarse en la extrema izquierda |
-| aya | quedarse en el extremo de adelante |
-| aye | retroceder del extremo de adelante hacia adelante |
-| ayi | retroceder del extremo de adelante al centro |
-| ayo | retroceder del extremo de adelante hacia atrás |
-| ayu | retroceder del extremo de adelante al extremo de atrás |
-| eya | avanzar de adelante al extremo de adelante |
+| oxu | ir de la izquierda a la punta izquierda |
+| uxa | ir de la punta izquierda a la punta derecha |
+| uxe | ir de la punta izquierda a la derecha |
+| uxi | volver de la punta izquierda |
+| uxo | volver un poco de la punta izquierda |
+| uxu | quedarse en la punta izquierda |
+| aya | quedarse en la punta de adelante |
+| aye | volver un poco de la punta de adelante |
+| ayi | volver de la punta de adelante |
+| ayo | ir de la punta de adelante hacia atrás |
+| ayu | ir de la punta de adelante a la punta de atrás |
+| eya | ir de adelante a la punta de adelante |
 | eye | quedarse adelante |
-| eyo | retroceder de adelante hacia atrás |
-| eyu | retroceder de adelante al extremo de atrás |
-| iya | avanzar del centro al extremo de adelante |
+| eyo | ir de adelante hacia atrás |
+| eyu | ir de adelante a la punta de atrás |
+| iya | ir a la punta de adelante |
 | iyi | quedarse en el centro (entre adelante y atrás) |
-| iyu | retroceder del centro al extremo de atrás |
-| oya | avanzar de atrás al extremo de adelante |
-| oye | avanzar de atrás hacia adelante |
+| iyu | ir a la punta de atrás |
+| oya | ir de atrás a la punta de adelante |
+| oye | ir de atrás hacia adelante |
 | oyo | quedarse atrás |
-| oyu | retroceder de atrás al extremo de atrás |
-| uya | avanzar del extremo de atrás al extremo de adelante |
-| uye | avanzar del extremo de atrás hacia adelante |
-| uyi | avanzar del extremo de atrás al centro |
-| uyo | avanzar del extremo de atrás hacia atrás |
-| uyu | quedarse en el extremo de atrás |
+| oyu | ir de atrás a la punta de atrás |
+| uya | ir de la punta de atrás a la punta de adelante |
+| uye | ir de la punta de atrás hacia adelante |
+| uyi | volver de la punta de atrás |
+| uyo | volver un poco de la punta de atrás |
+| uyu | quedarse en la punta de atrás |
 | aza | quedarse en lo más alto |
-| aze | bajar de lo más alto hasta arriba |
-| azi | bajar de lo más alto al medio |
-| azo | bajar de lo más alto hasta abajo |
-| azu | bajar de lo más alto al fondo |
-| eza | subir de arriba a lo más alto |
+| aze | bajar un poco de lo más alto |
+| azi | volver de lo más alto |
+| azo | bajar de lo más alto hacia abajo |
+| azu | bajar de lo más alto hasta el fondo |
+| eza | subir de arriba hasta lo más alto |
 | eze | quedarse arriba |
-| ezo | bajar de arriba hasta abajo |
-| ezu | bajar de arriba al fondo |
-| iza | subir del medio a lo más alto |
-| oza | subir de abajo a lo más alto |
-| oze | subir de abajo hasta arriba |
+| ezo | bajar de arriba hacia abajo |
+| ezu | bajar de arriba hasta el fondo |
+| iza | subir hasta lo más alto |
+| oza | subir de abajo hasta lo más alto |
+| oze | subir de abajo hacia arriba |
 | ozo | quedarse abajo |
-| ozu | bajar de abajo al fondo |
-| uza | subir del fondo a lo más alto |
-| uze | subir del fondo hasta arriba |
-| uzi | subir del fondo al medio |
-| uzo | subir del fondo hasta abajo |
+| ozu | bajar de abajo hasta el fondo |
+| uza | subir del fondo hasta lo más alto |
+| uze | subir del fondo hacia arriba |
+| uzi | volver del fondo |
+| uzo | subir un poco del fondo |
 | uzu | quedarse en el fondo |
 
 ## Movimiento de los astros
@@ -7591,7 +7591,7 @@
 
 | Palabra | Español |
 |---|---|
-| za | en lo más alto |
+| za | lo más alto |
 | ze | encima, en lo alto, arriba |
 | zi | en el medio (en altura) |
 | zo | abajo, bajo |
@@ -7678,16 +7678,16 @@
 
 | Palabra | Español |
 |---|---|
-| xa | extrema derecha |
+| xa | punta derecha, muy a la derecha |
 | xe | derecha, a la derecha |
 | xi | centro |
 | xo | izquierda, a la izquierda |
-| xu | extrema izquierda |
-| ax | desde la extrema derecha |
+| xu | punta izquierda, muy a la izquierda |
+| ax | desde la punta derecha |
 | ex | desde la derecha |
 | ix | desde el centro (de lado a lado) |
 | ox | desde la izquierda |
-| ux | desde la extrema izquierda |
+| ux | desde la punta izquierda |
 
 ## Partícula, lugar
 
@@ -7733,16 +7733,16 @@
 
 | Palabra | Español |
 |---|---|
-| ya | muy adelante |
+| ya | punta de adelante, muy adelante |
 | ye | adelante, delante |
 | yi | centro (en la profundidad) |
 | yo | atrás, detrás |
-| yu | muy atrás |
-| ay | desde el extremo de adelante |
+| yu | punta de atrás, muy atrás |
+| ay | desde la punta de adelante |
 | ey | desde adelante |
 | iy | desde el centro (en la profundidad) |
 | oy | desde atrás |
-| uy | desde el extremo de atrás |
+| uy | desde la punta de atrás |
 
 ## Partícula, relación
 

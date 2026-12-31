@@ -4,6 +4,11 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.059b (December 2026)
+
+- **Simpler directions.** The words of the three axes are described the way people speak: *ixe* to go right, *eyi* to come back, *ize* to go up, *axu* to go from the right edge to the left edge.
+- **Translator:** "I go to the right", "I went and came back" and "I come from above" now come out right.
+
 ## 0.059a (December 2026)
 
 The body and health are in order.

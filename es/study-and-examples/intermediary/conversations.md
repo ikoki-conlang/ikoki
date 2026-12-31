@@ -442,7 +442,7 @@
 |---|---|
 | Izesi uza. | El ascensor sube del fondo a lo más alto. |
 | Preku ade ez. | El sonido viene de arriba. |
-| Prado axu pi dora. | El pájaro va de la extrema derecha a la extrema izquierda en el cielo. |
+| Prado axu pi dora. | El pájaro va de la punta derecha a la punta izquierda en el cielo. |
 | Prixe to izo ez doya. | El gato bajó de encima de la mesa. |
 | Geba to ade oy. | La pelota vino de atrás. |
 | Ba oxo. | Me quedo a la izquierda. |

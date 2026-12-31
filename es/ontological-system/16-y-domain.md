@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · Español · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versión 0.059a_
+_Versión 0.059b_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -16,17 +16,17 @@ _Versión 0.059a_
 
 | *ay* | *ey* | *iy* | *oy* | *uy* |
 |---|---|---|---|---|
-| desde el extremo de adelante | desde adelante | desde el centro (en la profundidad) | desde atrás | desde el extremo de atrás |
+| desde la punta de adelante | desde adelante | desde el centro (en la profundidad) | desde atrás | desde la punta de atrás |
 
 ## Acciones y relaciones
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *aya* quedarse en el extremo de adelante | *aye* retroceder del extremo de adelante hacia adelante | *ayi* retroceder del extremo de adelante al centro | *ayo* retroceder del extremo de adelante hacia atrás | *ayu* retroceder del extremo de adelante al extremo de atrás |
-| **E** | *eya* avanzar de adelante al extremo de adelante | *eye* quedarse adelante | *eyi* volver | *eyo* retroceder de adelante hacia atrás | *eyu* retroceder de adelante al extremo de atrás |
-| **I** | *iya* avanzar del centro al extremo de adelante | *iye* seguir adelante | *iyi* quedarse en el centro (entre adelante y atrás) | *iyo* ir hacia atrás | *iyu* retroceder del centro al extremo de atrás |
-| **O** | *oya* avanzar de atrás al extremo de adelante | *oye* avanzar de atrás hacia adelante | *oyi* volver de atrás | *oyo* quedarse atrás | *oyu* retroceder de atrás al extremo de atrás |
-| **U** | *uya* avanzar del extremo de atrás al extremo de adelante | *uye* avanzar del extremo de atrás hacia adelante | *uyi* avanzar del extremo de atrás al centro | *uyo* avanzar del extremo de atrás hacia atrás | *uyu* quedarse en el extremo de atrás |
+| **A** | *aya* quedarse en la punta de adelante | *aye* volver un poco de la punta de adelante | *ayi* volver de la punta de adelante | *ayo* ir de la punta de adelante hacia atrás | *ayu* ir de la punta de adelante a la punta de atrás |
+| **E** | *eya* ir de adelante a la punta de adelante | *eye* quedarse adelante | *eyi* volver | *eyo* ir de adelante hacia atrás | *eyu* ir de adelante a la punta de atrás |
+| **I** | *iya* ir a la punta de adelante | *iye* ir hacia adelante, seguir adelante | *iyi* quedarse en el centro (entre adelante y atrás) | *iyo* ir hacia atrás | *iyu* ir a la punta de atrás |
+| **O** | *oya* ir de atrás a la punta de adelante | *oye* ir de atrás hacia adelante | *oyi* volver de atrás | *oyo* quedarse atrás | *oyu* ir de atrás a la punta de atrás |
+| **U** | *uya* ir de la punta de atrás a la punta de adelante | *uye* ir de la punta de atrás hacia adelante | *uyi* volver de la punta de atrás | *uyo* volver un poco de la punta de atrás | *uyu* quedarse en la punta de atrás |
 
 ## Y-P: Ejes del espacio
 
