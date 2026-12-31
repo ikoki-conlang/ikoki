@@ -216,8 +216,8 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *kro* | usar |  |
 | *ukri* | pegar | *irku*, devolver |
 | *aisu* | pôr, colocar | *usia*, tirar do lugar |
-| *kimo* | pensar |  |
-| *kamo* | compreender, entender |  |
+| *kima* | pensar |  |
+| *kamivi* | compreender, entender |  |
 | *buhi* | beber |  |
 | *bavu* | comer |  |
 | *afli* | morar | *ilfa*, vagar |
@@ -406,6 +406,6 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *lozi* | bruxa, bruxo |  |
 | *lozehi* | feitiço, encantamento |  |
 | *soka* | espelho |  |
-| *keba* | herói, heroína |  |
+| *kiba* | herói, heroína |  |
 | *mera* | esperança |  |
 | *heri* | segredo |  |

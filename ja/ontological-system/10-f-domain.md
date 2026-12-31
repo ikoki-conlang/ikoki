@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · [Português](../../pt/ontological-system/10-f-domain.md) · [Español](../../es/ontological-system/10-f-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -103,9 +103,10 @@ _バージョン0.069a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *faha* 幸いにも |  | *fahi* どうやら |  | *fahu* 残念ながら |
-| **E** | *feha* 明らかに | *fehe* 率直に | *fehi* おそらくは |  |  |
-| **I** | *fiha* 絶対に | *fihe* かなり | *fihi* 比較的 | *fiho* わずかに |  |
-| **O** | *foha* 直接 | *fohe* 本人が |  |  | *fohu* 間接的に |
+| **E** |  | *fehe* 率直に、心から |  | *feho* かなり |  |
+| **I** | *fiha* 絶対に |  | *fihi* 比較的 |  | *fihu* わずかに |
+| **O** |  | *fohe* 本人が、直接会って |  | *foho* 直接 |  |
+| **U** | *fuha* 明らかに |  | *fuhi* おそらくは、～とされる |  | *fuhu* 間接的に |
 
 ## F-L：似ていること
 

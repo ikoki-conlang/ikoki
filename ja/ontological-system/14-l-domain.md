@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* 報道機関、メディア | *lahe* チャンネル、水路 | *lahi* 通信、コミュニケーション | *laho* インタビュー | *lahu* ことづて |
-| **E** | *leha* 演説 | *lehe* 講演、講義 | *lehi* 発表、プレゼン | *leho* 広告、お知らせ | *lehu* 標語 |
-| **I** | *liha* 名声 | *lihe* 人気 | *lihi* 評判 | *liho* 批判 | *lihu* スキャンダル |
-| **O** | *loha* 観衆、世間 | *lohe* 客席の観客 | *lohi* ファン | *loho* 聞き手、リスナー |  |
+| **A** | *laha* 報道機関、メディア |  | *lahi* 通信、コミュニケーション |  | *lahu* ことづて |
+| **E** |  | *lehe* 講演、講義 |  | *leho* 広告、お知らせ |  |
+| **I** | *liha* 名声 |  | *lihi* 評判 |  | *lihu* スキャンダル |
+| **O** |  | *lohe* 客席の観客 |  | *loho* 聞き手、リスナー |  |
 | **U** | *luha* オタク |  | *luhi* ファン仲間 |  | *luhu* 新人、初心者（趣味の） |
 
-**もっと長い単語：** *lahevi* 放送する、*lahivi* 伝える、*lahovi* インタビューする、*lehibi* 司会者、*lehovi* 発表する、*lohedi* 観客席、*lohisu* ライトなファン、*luhasu* ギーク。
+**もっと長い単語：** *lahivi* 伝える、*lehebi* 司会者、*lehesa* 演説、*lehesi* 発表、プレゼン、*lehosu* 標語、*lehovi* 発表する、*lohebi* ファン、*lohedi* 観客席、*lohesa* 観衆、世間、*lohesi* グッズ（ファン向けの）、*lohesu* ライトなファン、*luhasu* ギーク。
 
 ## L-N：宗教と伝説
 
@@ -219,8 +219,8 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laya* 有名人 | *laye* インフルエンサー | *layi* プロフィール | *layo* ユーザー | *layu* 匿名の人 |
-| **I** | *liya* ライブ配信 | *liye* 投稿 | *liyi* ウェブページ | *liyo* いいね | *liyu* 通知 |
+| **A** | *laya* 有名人 |  | *layi* プロフィール |  | *layu* 匿名の人 |
+| **I** | *liya* ライブ配信 |  | *liyi* ウェブページ |  | *liyu* 通知 |
 
 ## L-Z：聖なるもの
 

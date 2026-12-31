@@ -17,7 +17,7 @@
 | *vi* | ～ということ（文をつなぐ） |
 | *gle* | 好き、気に入る |
 | *gla* | 愛する |
-| *kimo* | 考える |
+| *kima* | 考える |
 | *ake* | 知っている、～のしかたがわかる |
 | *avu* | する、作る |
 | *uriga* | 疲れた |
@@ -48,7 +48,7 @@
 | Mi vi be ade po ba. | あなたに一緒に来てほしいです。 |
 | Ake vi be gi uriga. | あなたが疲れていることは知っています。 |
 | Bi pri ire. | 彼女は眠っています。 |
-| Be kimo ke? | どう思いますか？ |
+| Be kima ke? | どう思いますか？ |
 | Ba gla be. | あなたを愛しています。 |
 | Ba gle da gori. | 私はこの音楽が好きです。 |
 | Gi uriga, le ba te uve. | 疲れているから、休みます。 |

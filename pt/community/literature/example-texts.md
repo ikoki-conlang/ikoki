@@ -525,7 +525,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | No atrikopi to imi atrigemi. | A eleição foi decidida por poucos votos. |
 | Vume pa Brasili to ifu gime, uni pu uno. | O time brasileiro venceu o jogo, dois a um. |
 | Daye to urda dupe pi etoti pa tano enu. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
-| Kare ite gi upifa. | As causas ainda são desconhecidas. |
+| Prolakime ite gi upifa. | As causas ainda são desconhecidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | A taxa de desemprego caiu pela terceira vez seguida. |
 | Mibevoma to asutivi diye. | O hospital foi inaugurado pelo governador. |
@@ -571,7 +571,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Uku eti to ita? | Você já terminou? |
 | Ite hu. | Ainda não. |
 
-## Conversa curta · Uxisa Heki
+## Conversa curta · Uxisa Haku
 
 | Ikoki | Português |
 |---|---|
@@ -582,7 +582,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | To avu pi tanosodi ke? | O que você fez no fim de semana? |
 | To eda pu yolu po bam boli. | Fui à praia com meu filho. |
 | Kalovi ba ko adi pi diso. | Me liga quando chegar em casa. |
-| Ba to hu kamo ke be to ihi. | Não entendi o que você disse. |
+| Ba to hu kamivi ke be to ihi. | Não entendi o que você disse. |
 | Eko fe pe igo, emo. | Fala mais devagar, por favor. |
 | Iki bu ihi da ke pi bem kihe? | Como se diz isso na sua língua? |
 | Tona gi oko? | Que horas são? |
@@ -650,7 +650,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Himi opi di mizova bito. | O julgamento sobre ele perturba a pessoa. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | A pessoa sábia quer o que acontece. Ela não espera o que ela quer. |
 | Da gi meza. | Isso é o amor ao destino. |
-| Pi tuza, bi komivi uvima pa ote. | De manhã, ela imagina as dificuldades do dia. |
+| Pi tuza, bi bibesekivi uvima pa ote. | De manhã, ela imagina as dificuldades do dia. |
 | Pi eto, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
 | Oribo hu gi mozu: di gi nasu pa dari. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Enisi gi mozi. | A virtude é o único bem. O resto é indiferente. |
@@ -746,26 +746,26 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Hu ake kakivi, lo kre kime. | Eu não sei programar, mas eu tenho ideias. |
-| Ba iko keta pu kute. | Eu escrevo um prompt para o agente de IA. |
+| Ba iko kunohike pu vimokuno. | Eu escrevo um prompt para o agente de IA. |
 | Di aiyo koni, la ba gikuvi. | Ele gera o código, e eu testo. |
 | Kanekoni kokevi. | O programa trava. |
-| Ba afaluvi koki, la opu di pi heki. | Eu copio o bug, e o colo na conversa. |
-| Kute idu koki, la ivu di. | O agente de IA encontra o bug, e o conserta. |
+| Ba afaluvi koniprotu, la opu di pi haku. | Eu copio o bug, e o colo na conversa. |
+| Vimokuno idu koniprotu, la ivu di. | O agente de IA encontra o bug, e o conserta. |
 | Ti, kanekoni gevovi. | Agora, o programa funciona. |
 | Ba avu uno afaluse. | Eu faço uma cópia de segurança. |
-| Kemu: kli, kana givavi ke. | Atenção: às vezes, a inteligência artificial inventa coisas. |
+| Kemoti: kli, kana givavi ke. | Atenção: às vezes, a inteligência artificial inventa coisas. |
 | Alu da, ba kla gekovi hori. | Por causa disso, eu sempre verifico o resultado. |
 
 ## Segurança digital · Kixi
 
 | Ikoki | Português |
 |---|---|
-| Mu kexivi pi upifa koli. | Não clique em um link desconhecido. |
-| Duha hu emo kenu epo kisosu. | O banco não pede a senha por mensagem. |
+| Mu kexovi pi upifa kenadave. | Não clique em um link desconhecido. |
+| Duha hu emo herikuho epo kisosu. | O banco não pede a senha por mensagem. |
 | Li kisosu kre igo, da dri gi koxo. | Se a mensagem tem pressa, isso pode ser um golpe digital. |
-| Kro asixu kenu, ulifa pi na uno kene. | Use uma senha comprida, diferente em cada site. |
-| Kilevi kalo la kane. | Atualize o telefone e o computador. |
-| Li nim kixuvi kane, aifu kenu. | Se alguém invadir o computador, troque a senha. |
+| Kro asixu herikuho, ulifa pi na uno kene. | Use uma senha comprida, diferente em cada site. |
+| Egikonivi kalo la kane. | Atualize o telefone e o computador. |
+| Li nim kixuvi kane, aifu herikuho. | Se alguém invadir o computador, troque a senha. |
 
 ## O céu · Dora
 
@@ -815,7 +815,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ba aisu nitu zos dosunema. | Eu coloco o stop loss embaixo do suporte de preço. |
 | Nema eyi: da to gi uvinemasu. | O preço volta: isso foi um falso rompimento. |
 | Nitu usa nati. | O stop loss fecha a operação de mercado. |
-| Ba udi uno nihi, ale kire. | Eu perco um por cento, conforme o plano. |
+| Ba udi uno nihi, ale kapokime. | Eu perco um por cento, conforme o plano. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
 
 ## O que depende de mim · Ke Vi Aipa Ba
@@ -1016,7 +1016,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Dakobi to akivi hosa. | O estudante memorizou os verbos. |
+| Dakobi to akivi ivikuho. | O estudante memorizou os verbos. |
 | Ekibi to iko kuhonuso pi kiha. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi nokikeyi. | Ele tirou nota dez em matemática. |
 
@@ -1158,7 +1158,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Be kimo ke, opi da soku? | O que você pensa, sobre este filme? |
+| Be kima ke, opi da soku? | O que você pensa, sobre este filme? |
 | Bi gi so ne asixu, lo akiru. | Ele é comprido demais, mas bonito. |
 | Ba eha. Ifa one gi fa afimu pa na. | Eu discordo. A última metade é a melhor de todas. |
 | Ku? | Por quê? |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 ## Overview
 
@@ -191,7 +191,7 @@ A supporting *i* breaks up what Ikoki cannot say: *tra Brasili*, Brazil. See [fo
 | *devi* | street | *tavo* | to solve |
 | *beri* | doctor | *behi* | to sing |
 | *duna* | forty | *tona* | hour |
-| *kahe* | book | *kare* | cause |
+| *kahe* | book | *prolakime* | cause |
 | *belu* | father | *bure* | medicine |
 
 ### Read it backwards

@@ -17,7 +17,7 @@
 | *vi* | que (liga duas frases) |
 | *gle* | gostar de |
 | *gla* | amar |
-| *kimo* | pensar |
+| *kima* | pensar |
 | *ake* | saber |
 | *avu* | fazer |
 | *uriga* | cansado, esgotado, cansaço |
@@ -48,7 +48,7 @@
 | Mi vi be ade po ba. | Eu quero que você venha comigo. |
 | Ake vi be gi uriga. | Eu sei que você está cansado. |
 | Bi pri ire. | Ela está dormindo. |
-| Be kimo ke? | O que você acha? |
+| Be kima ke? | O que você acha? |
 | Ba gla be. | Eu amo você. |
 | Ba gle da gori. | Eu gosto desta música. |
 | Gi uriga, le ba te uve. | Eu estou cansado, então vou descansar. |

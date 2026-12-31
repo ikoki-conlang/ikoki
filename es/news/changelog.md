@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.070a (diciembre de 2026)
+
+La tecnología, internet, la comunicación, el habla y las ideas están en orden.
+
+- **143 compuestas nuevas:** *debakena* internet, *herikuho* contraseña, *kanekopi* archivo.
+- **Subir y bajar en la red:** *izekena* subida de archivo, *izokena* descarga.
+- **Series que se pueden adivinar:** las ideas terminan en *kime* (*itakime* propósito, *sodikime* tema).
+- **Fáciles de recordar:** *koniprotu* bug, *kanepreti* ratón (de computadora), *devikihe* jerga, *bolakohi* apellido.
+- **Cambios de cada día:** pensar ahora es *kima*, entender es *kamivi* y conversación es *haku*.
+- **Traductor:** en inglés, el mouse de la computadora ya no es el animal, y "beat the villain" es vencer; descargar en español y hacer clic en un botón en japonés salen bien.
+
 ## 0.069a (diciembre de 2026)
 
 Las matemáticas, la geometría, la física, el cielo y el auto están en orden.

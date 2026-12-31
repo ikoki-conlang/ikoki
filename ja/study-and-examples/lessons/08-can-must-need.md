@@ -25,7 +25,7 @@
 | *agi* | 始める、始まる |
 | *ami* | やってみる |
 | *oke* | 聞く |
-| *kamo* | 理解する、わかる |
+| *kamivi* | 理解する、わかる |
 | *egi* | もう一度、くり返す |
 
 ## しくみ
@@ -49,7 +49,7 @@
 | Emu ire. | 眠る必要があります。 |
 | Uku ma ogi? | 待ってもらえますか？ |
 | Ba ike ikoki. | 私はikokiを学んでいます。 |
-| Hu kamo. | わかりません。 |
+| Hu kamivi. | わかりません。 |
 | Egi eko, emo. | もう一度言ってください。 |
 | Da kuho gi uvima. | この単語は難しいです。 |
 | Uku imu oke ba? | 私の声が聞こえますか？ |
@@ -64,7 +64,7 @@
 | Uku eko ikoki? | ikokiを話しますか？ |
 | Ba ike. Gi uvoma. | 学んでいるところです。少し難しいです。 |
 | Da kihe gi amivu! Agi ti. | この言語は簡単です！ 今、始めて。 |
-| Hu kamo. Egi eko, emo. | わかりません。もう一度言ってください。 |
+| Hu kamivi. Egi eko, emo. | わかりません。もう一度言ってください。 |
 | Agi ti! | 今、始めて！ |
 
 ## やってみよう

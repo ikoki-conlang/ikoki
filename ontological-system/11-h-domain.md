@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -53,13 +53,13 @@ Speech and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* interrogation | *hake* questionnaire |  |  |  |
-| **E** | *heka* controversy | *heke* dialogue | *heki* conversation, chat | *heko* chat | *heku* whispering |
+| **A** | *haka* interrogation |  |  |  | *haku* conversation, chat |
+| **E** |  | *heke* dialogue |  | *heko* chat |  |
 | **I** | *hika* shout, scream | *hike* question |  |  | *hiku* murmur, whisper |
-| **O** | *hoka* oratory |  | *hoki* manner of speaking, speech | *hoko* accent | *hoku* slang |
+| **O** |  |  |  | *hoko* accent |  |
 | **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone, *hukoveyu* C clef, *hukovosu* microphone.
+**Longer words:** *hakuvi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikekopi* questionnaire, *hikesodi* question mark, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukodave* channel, canal, *hukodavevi* to broadcast, to transmit, *hukokeyi* oratory, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone, *hukoveyu* C clef, *hukovosu* microphone, *hukovulo* quotation marks.
 
 ## H-B: Who speaks in court
 
@@ -121,7 +121,7 @@ Speech and life.
 | **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
 | **U** | *hura* revelation | *hure* confession | *huri* case | *huro* disguise | *huru* fraud |
 
-**Longer words:** *heribi* stowaway, *heribosi* spy, *herikiyo* investigation, *herikiyobi* detective, investigator, *heriname* bribe, bribery, *herinamevi* to bribe, *herisi* hidden, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
+**Longer words:** *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *herisi* hidden, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
 
 ## H-S: Grammar
 
@@ -129,9 +129,10 @@ Speech and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hasa* period, full stop | *hase* semicolon |  |  | *hasu* comma |
-| **E** | *hesa* exclamation mark, exclamation point |  | *hesi* quotation marks |  | *hesu* question mark |
-| **O** | *hosa* verb | *hose* adverb | *hosi* grammar | *hoso* adjective | *hosu* noun |
+| **A** | *hasa* period, full stop |  |  |  | *hasu* comma |
+| **O** |  | *hose* adverb |  | *hoso* adjective |  |
+
+**Longer words:** *hasusa* semicolon.
 
 ## H-F: How strongly one claims
 
@@ -217,13 +218,13 @@ Speech and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haza* axiom | *haze* premise | *hazi* proposition | *hazo* inference | *hazu* corollary |
-| **E** | *heza* deduction |  | *hezi* reasoning | *hezo* analogy | *hezu* induction |
+| **A** | *haza* axiom |  | *hazi* proposition |  | *hazu* corollary |
+| **E** |  |  |  | *hezo* analogy |  |
 | **I** | *hiza* thesis |  | *hizi* synthesis |  | *hizu* antithesis |
-| **O** | *hoza* coherence |  | *hozi* dialectic | *hozo* paradox | *hozu* fallacy |
+| **O** |  |  |  | *hozo* paradox |  |
 | **U** | *huza* theorem |  | *huzi* mathematical proof |  | *huzu* conjecture |
 
-**Longer words:** *hezavi* to deduce, *hezuvi* to infer by induction, *hizivi* to synthesize.
+**Longer words:** *hizivi* to synthesize.
 
 ## Opposites with H
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · [Español](../../es/docs/02-phonology.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 ## はじめに
 
@@ -197,7 +197,7 @@ ikokiで言えない並びには、*i* を入れて支えます：*tra Brasili*�
 | *devi* | 通り | *tavo* | 解決する |
 | *beri* | 医者 | *behi* | 歌う |
 | *duna* | 四十 | *tona* | 時間（一時間） |
-| *kahe* | 本 | *kare* | 原因 |
+| *kahe* | 本 | *prolakime* | 原因 |
 | *belu* | 父 | *bure* | 薬 |
 
 ### 逆から読む

@@ -25,7 +25,7 @@
 | *agi* | to begin, to start |
 | *ami* | to try |
 | *oke* | to hear, to listen |
-| *kamo* | to understand |
+| *kamivi* | to understand |
 | *egi* | again, to repeat |
 
 ## How it works
@@ -49,7 +49,7 @@
 | Emu ire. | I need to sleep. |
 | Uku ma ogi? | Can you wait? |
 | Ba ike ikoki. | I am learning ikoki. |
-| Hu kamo. | I don't understand. |
+| Hu kamivi. | I don't understand. |
 | Egi eko, emo. | Say it again, please. |
 | Da kuho gi uvima. | This word is difficult. |
 | Uku imu oke ba? | Can you hear me? |
@@ -64,7 +64,7 @@
 | Uku eko ikoki? | Do you speak ikoki? |
 | Ba ike. Gi uvoma. | I am learning. It is a little difficult. |
 | Da kihe gi amivu! Agi ti. | This language is easy! Start now. |
-| Hu kamo. Egi eko, emo. | I don't understand. Say it again, please. |
+| Hu kamivi. Egi eko, emo. | I don't understand. Say it again, please. |
 | Agi ti! | Start now! |
 
 ## Your turn

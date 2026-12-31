@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -219,7 +219,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prola* 根 | *prole* 菜園 | *proli* 花 | *prolo* 竹 |  |
 | **U** | *prula* ジャングル |  |  | *prulo* 種（植物の） |  |
 
-**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
+**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
 
 ## R-X：医療
 

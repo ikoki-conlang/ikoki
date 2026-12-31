@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ _バージョン0.069a_
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehuko* 大使、*dabehukodi* 大使館、*dabekahe* パスポート、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debakeyi* 物理学、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*dobivido* 路面電車、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehuko* 大使、*dabehukodi* 大使館、*dabekahe* パスポート、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debakena* インターネット、*debakenasi* ブラウザ、*debakeyi* 物理学、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*dobivido* 路面電車、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -140,7 +140,7 @@ _バージョン0.069a_
 | **I** | *diva* 入口、アクセス | *dive* 近道 | *divi* 交差点 | *divo* 回り道 | *divu* 通行止め |
 | **O** |  |  |  |  | *dovu* 橋 |
 
-**もっと長い単語：** *davedu* 路肩、*devigemi* カーニバル、*devigube* スケートボード、*devimabo* デモ行進、*devizare* 信号機、*divuvi* ふさぐ。
+**もっと長い単語：** *davedu* 路肩、*devigemi* カーニバル、*devigube* スケートボード、*devikihe* スラング、俗語、*devimabo* デモ行進、*devizare* 信号機、*divuvi* ふさぐ。
 
 ## D-R：自然
 
@@ -168,7 +168,7 @@ _バージョン0.069a_
 | **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
 | **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*desibi* 受付、管理人、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*desipaso* ちょうつがい、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disopedi* 所有地、財産、*disoproda* かたつむり、*disoprodaki* 軟体動物、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosudumo* 地下室、*dosugube* 柔術、*dosunema* 支持線、*dosupema* 水切りワイパー、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dosuvoni* 雑巾、*dusesa* 二段ベッド、*dusevibe* パジャマ、*dusevoni* シーツ。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*desibi* 受付、管理人、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*desipaso* ちょうつがい、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disopedi* 所有地、財産、*disoproda* かたつむり、*disoprodaki* 軟体動物、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosudumo* 地下室、*dosugube* 柔術、*dosukime* 前提、*dosunema* 支持線、*dosupema* 水切りワイパー、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dosuvoni* 雑巾、*dusesa* 二段ベッド、*dusevibe* パジャマ、*dusevoni* シーツ。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -218,7 +218,7 @@ _バージョン0.069a_
 | **O** | *dola* 正面、表 |  |  |  | *dolu* 裏 |
 | **U** | *dula* 距離 |  |  |  |  |
 
-**もっと長い単語：** *delari* かに、*dilihi* 座標、*dilivi* 位置を特定する。
+**もっと長い単語：** *delakime* 偏り、バイアス、*delari* かに、*dilihi* 座標、*dilivi* 位置を特定する。
 
 ## D-X：農場
 

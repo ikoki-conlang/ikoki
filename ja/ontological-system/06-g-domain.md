@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ _バージョン0.069a_
 | **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 |  | *gomo* 出かける（遊びに） |  |
 | **U** | *guma* たこ（遊び） |  | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
 
-**もっと長い単語：** *gamibi* 観光客、*gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimedoya* 盤（ゲームの）、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimeti* プレー、*gimetine* 回戦、ラウンド、*gimevi* 遊ぶ（ゲームをする）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gimusa* 先発選手、*gimusu* 控え選手、*gomabi* 踊り手、ダンサー、*gomadi* ナイトクラブ、*gomagemi* 舞踏会、*gomageru* サンバ、*gomoti* お出かけ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
+**もっと長い単語：** *gamibi* 観光客、*gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimedoya* 盤（ゲームの）、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimeprotu* グリッチ、一瞬の乱れ、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimeti* プレー、*gimetine* 回戦、ラウンド、*gimevi* 遊ぶ（ゲームをする）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gimusa* 先発選手、*gimusu* 控え選手、*gomabi* 踊り手、ダンサー、*gomadi* ナイトクラブ、*gomagemi* 舞踏会、*gomageru* サンバ、*gomoti* お出かけ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
 
 ## G-G：楽器
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md) · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ Ritmo e sentimento.
 | **O** | *goma* dança | *gome* excursão |  | *gomo* passear |  |
 | **U** | *guma* pipa |  | *gumi* boneca | *gumo* brinquedo | *gumu* pião |
 
-**Palavras maiores:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversões, *gemivi* divertir-se, *gemivibe* fantasia de vestir, *gemixivo* roda-gigante, *gimedoya* tabuleiro, *gimehi* xadrez, *gimekopi* ficha de personagem, *gimenoki* ponto, placar, *gimesa* console de jogo, *gimesi* item de jogo, *gimesu* controle de jogo, *gimeti* jogada, *gimetine* rodada, fase do torneio, *gimevi* jogar, *gimevoma* mestre de jogo, *gimevoni* estampa xadrez, tecido xadrez, *gimusa* titular, *gimusu* jogador reserva, *gomabi* dançarino, *gomadi* boate, *gomagemi* baile, *gomageru* samba, *gomoti* passeio, *gumisi* marionete, fantoche, *gumopabe* gangorra, *gumopeda* massa de moldar.
+**Palavras maiores:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversões, *gemivi* divertir-se, *gemivibe* fantasia de vestir, *gemixivo* roda-gigante, *gimedoya* tabuleiro, *gimehi* xadrez, *gimekopi* ficha de personagem, *gimenoki* ponto, placar, *gimeprotu* glitch, falha no jogo, *gimesa* console de jogo, *gimesi* item de jogo, *gimesu* controle de jogo, *gimeti* jogada, *gimetine* rodada, fase do torneio, *gimevi* jogar, *gimevoma* mestre de jogo, *gimevoni* estampa xadrez, tecido xadrez, *gimusa* titular, *gimusu* jogador reserva, *gomabi* dançarino, *gomadi* boate, *gomagemi* baile, *gomageru* samba, *gomoti* passeio, *gumisi* marionete, fantoche, *gumopabe* gangorra, *gumopeda* massa de moldar.
 
 ## G-G: Instrumentos musicais
 

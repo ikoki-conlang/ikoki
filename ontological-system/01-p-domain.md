@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ Matter and time.
 | **I** |  |  | *piti* negotiation |  |  |
 | **O** |  | *pote* rust |  | *poto* ash |  |
 
-**Longer words:** *petusi* residue, *potevi* to rust.
+**Longer words:** *petukiso* spam, *petusi* residue, *potevi* to rust.
 
 
 ## P-B: Wood and fiber
@@ -110,7 +110,7 @@ Matter and person.
 | **E** |  | *pebe* cotton |  |  |  |
 | **I** | *piba* rod, stick |  |  |  |  |
 
-**Longer words:** *pabebi* carpenter, *pabepuze* oboe, *paberu* termite, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
+**Longer words:** *pabebi* carpenter, *pabepuze* oboe, *paberu* termite, *pabesekivi* to carve, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
 
 ## P-M: Soft matter
 
@@ -132,7 +132,7 @@ Matter and rhythm.
 | **O** |  |  | *pogi* fire |  |  |
 | **U** | *puga* bonfire | *puge* flame |  | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pogidori* arugula, *pogihi* fireworks, *pogikeyi* thermodynamics, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
+**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
 
 ## P-V: Building material, glue and paint
 

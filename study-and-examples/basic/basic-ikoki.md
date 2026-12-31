@@ -216,8 +216,8 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *kro* | to use |  |
 | *ukri* | to take, to grab | *irku*, to give back, to return |
 | *aisu* | to put, to place | *usia*, to take out of place |
-| *kimo* | to think |  |
-| *kamo* | to understand |  |
+| *kima* | to think |  |
+| *kamivi* | to understand |  |
 | *buhi* | to drink |  |
 | *bavu* | to eat |  |
 | *afli* | to live (reside) | *ilfa*, to wander |
@@ -406,6 +406,6 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *lozi* | witch |  |
 | *lozehi* | spell |  |
 | *soka* | mirror |  |
-| *keba* | hero, heroine |  |
+| *kiba* | hero, heroine |  |
 | *mera* | hope |  |
 | *heri* | secret |  |

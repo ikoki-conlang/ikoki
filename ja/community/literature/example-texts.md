@@ -525,7 +525,7 @@
 | No atrikopi to imi atrigemi. | 少ない票の差で選挙が決まりました。 | The election was decided by a few votes. |
 | Vume pa Brasili to ifu gime, uni pu uno. | ブラジル代表は二対一で試合に勝ちました。 | The Brazilian team won the game, two to one. |
 | Daye to urda dupe pi etoti pa tano enu. | 日曜日の明け方、火事で工場が焼けました。 | A fire destroyed a factory in the early hours of Sunday. |
-| Kare ite gi upifa. | 原因はまだわかっていません。 | The causes are still unknown. |
+| Prolakime ite gi upifa. | 原因はまだわかっていません。 | The causes are still unknown. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | 大統領は中国へ行き、そこで合意に署名します。 | The president traveled to China, where he will sign an agreement. |
 | Neve pa lavu to izu ve une tihi ogo. | 失業率は三回続けて下がりました。 | The unemployment rate fell for the third time in a row. |
 | Made to asutivi diye. | 知事が病院の開院式を行いました。 | The hospital was inaugurated by the governor. |
@@ -571,7 +571,7 @@
 | Uku eti to ita? | もう終わりましたか？ | Have you finished yet? |
 | Ite hu. | まだです。 | Not yet. |
 
-## 短い会話 · Uxisa Heki
+## 短い会話 · Uxisa Haku
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -582,7 +582,7 @@
 | To avu pi tanosodi ke? | 週末は何をしましたか？ | What did you do at the weekend? |
 | To eda pu yolu po bam boli. | 息子と浜辺に行きました。 | I went to the beach with my son. |
 | Kalovi ba ko adi pi diso. | 家に着いたら電話して。 | Call me when you get home. |
-| Ba to hu kamo ke be to ihi. | あなたの言ったことがわかりませんでした。 | I didn't understand what you said. |
+| Ba to hu kamivi ke be to ihi. | あなたの言ったことがわかりませんでした。 | I didn't understand what you said. |
 | Eko fe pe igo, emo. | もっとゆっくり話してください。 | Speak more slowly, please. |
 | Iki bu ihi da ke pi bem kihe? | これはあなたの言語で何と言いますか？ | How do you say this in your language? |
 | Tona gi oko? | 何時ですか？ | What time is it? |
@@ -650,7 +650,7 @@
 | Himi opi di mizova bito. | それについての判断が人の心を乱します。 | The judgment about it disturbs the person. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | 賢い人は起こることを望みます。望むことが起こるのを待ちません。 | The wise person wants what happens. She does not wait for what she wants. |
 | Da gi meza. | これが運命への愛です。 | This is the love of fate. |
-| Pi tone, bi komivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 | In the morning, she imagines the difficulties of the day. |
+| Pi tone, bi bibesekivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 | In the morning, she imagines the difficulties of the day. |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 | At night, she examines what she did. |
 | Oribo hu gi mozu: di gi nasu pa dari. | 死は悪ではありません：自然の一部です。 | Death is not an evil: it is part of nature. |
 | Abihu gi ufu moza. Enisi gi mozi. | 徳だけが善です。残りはどちらでもないものです。 | Virtue is the only good. The rest is indifferent. |
@@ -746,26 +746,26 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Hu ake kakivi, lo kre kime. | プログラミングはできませんが、アイデアがあります。 | I don't know how to code, but I have ideas. |
-| Ba iko keta pu kute. | AIエージェントにプロンプトを書きます。 | I write a prompt for the AI agent. |
+| Ba iko kunohike pu vimokuno. | AIエージェントにプロンプトを書きます。 | I write a prompt for the AI agent. |
 | Di aiyo koni, la ba gikuvi. | それがコードを作り、私がテストします。 | It generates the code, and I test it. |
 | Kanekoni kokevi. | プログラムが固まります。 | The program freezes. |
-| Ba afaluvi koki, la opu di pi heki. | バグをコピーして、チャットに貼りつけます。 | I copy the bug, and paste it into the chat. |
-| Kute idu koki, la ivu di. | AIエージェントがバグを見つけて、直します。 | The AI agent finds the bug, and fixes it. |
+| Ba afaluvi koniprotu, la opu di pi haku. | バグをコピーして、チャットに貼りつけます。 | I copy the bug, and paste it into the chat. |
+| Vimokuno idu koniprotu, la ivu di. | AIエージェントがバグを見つけて、直します。 | The AI agent finds the bug, and fixes it. |
 | Ti, kanekoni gevovi. | 今、プログラムは動きます。 | Now, the program works. |
 | Ba avu uno afaluse. | 私はバックアップをとります。 | I make a backup. |
-| Kemu: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 | Attention: sometimes, artificial intelligence makes things up. |
+| Kemoti: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 | Attention: sometimes, artificial intelligence makes things up. |
 | Alu da, ba kla gekovi hori. | だから、私はいつも結果を確かめます。 | Because of this, I always check the result. |
 
 ## デジタルの安全 · Kixi
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Mu kexivi pi upifa koli. | 知らないリンクをクリックしないで。 | Don't click on an unknown link. |
-| Duha hu emo kenu epo kisosu. | 銀行はメッセージでパスワードを聞きません。 | The bank does not ask for your password by message. |
+| Mu kexovi pi upifa kenadave. | 知らないリンクをクリックしないで。 | Don't click on an unknown link. |
+| Duha hu emo herikuho epo kisosu. | 銀行はメッセージでパスワードを聞きません。 | The bank does not ask for your password by message. |
 | Li kisosu kre igo, da dri gi koxo. | 急がせるメッセージは、詐欺かもしれません。 | If the message is in a hurry, it may be a scam. |
-| Kro asixu kenu, ulifa pi na uno kene. | 長くて、サイトごとに違うパスワードを使って。 | Use a long password, a different one on each site. |
-| Kilevi kalo la kane. | 電話とコンピューターを更新して。 | Update your phone and your computer. |
-| Li nim kixuvi kane, aifu kenu. | だれかがコンピューターに侵入したら、パスワードを変えて。 | If someone breaks into the computer, change the password. |
+| Kro asixu herikuho, ulifa pi na uno kene. | 長くて、サイトごとに違うパスワードを使って。 | Use a long password, a different one on each site. |
+| Egikonivi kalo la kane. | 電話とコンピューターを更新して。 | Update your phone and your computer. |
+| Li nim kixuvi kane, aifu herikuho. | だれかがコンピューターに侵入したら、パスワードを変えて。 | If someone breaks into the computer, change the password. |
 
 ## 空 · Dora
 
@@ -815,7 +815,7 @@
 | Ba aisu nitu zos dosunema. | サポートの下に損切りを置きます。 | I place the stop loss below the support. |
 | Nema eyi: da to gi uvinemasu. | 価格が戻ります：だましのブレイクアウトでした。 | The price comes back: it was a false breakout. |
 | Nitu usa nati. | 損切りで取引が閉じます。 | The stop loss closes the trade. |
-| Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 | I lose one percent, according to the plan. |
+| Ba udi uno nihi, ale kapokime. | 計画どおり、一パーセント失います。 | I lose one percent, according to the plan. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 | I write this in the trading journal, and I don't trade for revenge. |
 
 ## 私しだいのもの · Ke Vi Aipa Ba
@@ -1016,7 +1016,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Dakobi to akivi hosa. | 生徒は動詞を覚えました。 | The student memorized the verbs. |
+| Dakobi to akivi ivikuho. | 生徒は動詞を覚えました。 | The student memorized the verbs. |
 | Ekibi to iko kuhonuso pi kiha. | 先生は黒板に文を書きました。 | The teacher wrote a sentence on the blackboard. |
 | Bi to ukri kuda pi nokikeyi. | 彼は数学で満点をとりました。 | He got a perfect score in mathematics. |
 
@@ -1158,7 +1158,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Be kimo ke, opi da soku? | この映画をどう思いますか？ | What do you think, about this movie? |
+| Be kima ke, opi da soku? | この映画をどう思いますか？ | What do you think, about this movie? |
 | Bi gi so ne asixu, lo akiru. | 長すぎますが、美しいです。 | It is too long, but beautiful. |
 | Ba eha. Ifa one gi fa afimu pa na. | そうは思いません。最後の半分がいちばんいいです。 | I disagree. The last half is the best of all. |
 | Ku? | どうしてですか？ | Why? |

@@ -66,7 +66,7 @@
 
 | ikoki | Español |
 |---|---|
-| Be kimo ke, opi da soku? | ¿Qué piensas de esta película? |
+| Be kima ke, opi da soku? | ¿Qué piensas de esta película? |
 | Bi gi so ne asixu, lo akiru. | Es demasiado larga, pero bonita. |
 | Ba eha. Ifa one gi fa afimu pa na. | No estoy de acuerdo. La última mitad es la mejor de todas. |
 | Ku? | ¿Por qué? |
@@ -142,7 +142,7 @@
 | Afimu eto. Kre atrihi. | Buenas noches. Tengo una reserva. |
 | Bem kohi gi ke? | ¿Cuál es tu nombre? |
 | Uku dumo kre kena pe volu? | ¿La habitación tiene red inalámbrica? |
-| Ha. Kenu gi pi kopo. | Sí. La contraseña está en la tarjeta. |
+| Ha. Herikuho gi pi kopo. | Sí. La contraseña está en la tarjeta. |
 | Mi atrivi uno fe eto. | Quiero reservar una noche más. |
 | Dimekopi to ita. | El papel higiénico se acabó. |
 
@@ -347,7 +347,7 @@
 | Bam kopo pa nuya hu gevovi. | Mi tarjeta de débito no funciona. |
 | Uku kre bem kohikopi? | ¿Tienes la cédula de identidad? |
 | Ha. La ba mi nuyahi. | Sí. También quiero el extracto bancario. |
-| Ada di gi. Kemu po uriha koha la koxo. | Aquí está. Cuidado con las noticias falsas y las estafas. |
+| Ada di gi. Kemoti po uriha koha la koxo. | Aquí está. Cuidado con las noticias falsas y las estafas. |
 
 ## En la clase de lengua
 
@@ -355,7 +355,7 @@
 |---|---|
 | Ada ine hasu. | Aquí falta una coma. |
 | La pi ita pa kuhonuso? | ¿Y al final de la frase? |
-| Hesu, alu di gi hike. | Un signo de interrogación, porque es una pregunta. |
+| Hikesodi, alu di gi hike. | Un signo de interrogación, porque es una pregunta. |
 | Da kuho kre une osivo kehu la uni oviso kehu. | Esta palabra tiene tres vocales y dos consonantes. |
 | Oki ve uno kuhonusosa. | Lee el primer párrafo. |
 
@@ -365,7 +365,7 @@
 |---|---|
 | Hu aki bam kenakohi. | No recuerdo mi nombre de usuario. |
 | Avu sukosike. | Haz una captura de pantalla. |
-| Usa de kaxesu. | Cierra esa pestaña del navegador. |
+| Usa de sukodatosu. | Cierra esa pestaña del navegador. |
 | Ba gle usiba kaxi. | Me gusta el modo oscuro. |
 | Vuka emu vukasu. | La impresora necesita un cartucho. |
 | Uku abo te avu sokukalo? | ¿Hacemos una videollamada? |
@@ -390,7 +390,7 @@
 | Te gihivi di. | La voy a afinar. |
 | Uku kre gonesu? | ¿Tienes una púa de guitarra? |
 | Geno kre ufu uno vela. | El berimbau tiene una sola cuerda. |
-| Bam balo irko utifa kulesi. | Mi abuelo guarda un disco de vinilo antiguo. |
+| Bam balo irko utifa kulusi. | Mi abuelo guarda un disco de vinilo antiguo. |
 | Bu behi dabegeru. | Todos cantan el himno nacional. |
 
 ## En el campeonato

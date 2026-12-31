@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · [Português](../../pt/ontological-system/10-f-domain.md) · Español · [日本語](../../ja/ontological-system/10-f-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -103,9 +103,10 @@ Comparación y habla.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *faha* afortunadamente |  | *fahi* aparentemente |  | *fahu* desafortunadamente, lamentablemente |
-| **E** | *feha* obviamente | *fehe* sinceramente | *fehi* supuestamente |  |  |
-| **I** | *fiha* absolutamente | *fihe* considerablemente | *fihi* relativamente | *fiho* ligeramente |  |
-| **O** | *foha* directamente | *fohe* personalmente |  |  | *fohu* indirectamente |
+| **E** |  | *fehe* sinceramente |  | *feho* considerablemente |  |
+| **I** | *fiha* absolutamente |  | *fihi* relativamente |  | *fihu* ligeramente |
+| **O** |  | *fohe* personalmente |  | *foho* directamente |  |
+| **U** | *fuha* obviamente, claramente |  | *fuhi* supuestamente, supuesto |  | *fuhu* indirectamente |
 
 ## F-L: Semejanza
 

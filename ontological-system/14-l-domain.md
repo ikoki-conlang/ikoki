@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ Links and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* press, media | *lahe* channel, canal | *lahi* communication | *laho* interview | *lahu* message (to pass on) |
-| **E** | *leha* speech | *lehe* lecture, talk | *lehi* presentation | *leho* advertisement, announcement | *lehu* motto |
-| **I** | *liha* fame | *lihe* popularity | *lihi* reputation | *liho* criticism | *lihu* scandal |
-| **O** | *loha* audience, public | *lohe* audience (in a theater) | *lohi* fan, admirer | *loho* listener |  |
+| **A** | *laha* press, media |  | *lahi* communication |  | *lahu* message (to pass on) |
+| **E** |  | *lehe* lecture, talk |  | *leho* advertisement, announcement |  |
+| **I** | *liha* fame |  | *lihi* reputation |  | *lihu* scandal |
+| **O** |  | *lohe* audience (in a theater) |  | *loho* listener |  |
 | **U** | *luha* otaku |  | *luhi* fandom member |  | *luhu* newbie, beginner |
 
-**Longer words:** *lahevi* to broadcast, *lahivi* to communicate, *lahovi* to interview, *lehibi* host, *lehovi* to announce, *lohedi* bleachers, grandstand, *lohisu* casual fan, *luhasu* geek, nerd.
+**Longer words:** *lahivi* to communicate, *lehebi* host, presenter, *lehesa* speech, *lehesi* presentation, *lehosu* motto, *lehovi* to announce, *lohebi* fan, admirer, *lohedi* bleachers, grandstand, *lohesa* audience, public, *lohesi* merch, *lohesu* casual fan, *luhasu* geek, nerd.
 
 ## L-N: Religion and legends
 
@@ -219,8 +219,8 @@ Links and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laya* celebrity | *laye* influencer | *layi* profile | *layo* user | *layu* anonymous |
-| **I** | *liya* live stream | *liye* post | *liyi* web page | *liyo* like | *liyu* notification |
+| **A** | *laya* celebrity |  | *layi* profile |  | *layu* anonymous |
+| **I** | *liya* live stream |  | *liyi* web page |  | *liyu* notification |
 
 ## L-Z: The sacred
 

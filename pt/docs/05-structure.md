@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 ## Visão geral
 
@@ -20,8 +20,8 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 121 |
 | Contrário sem grau | oCiCo | aberto e fechado | 66 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 52 |
-| Nomes | CVCV | coisas, pessoas, lugares | 2.667 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 2.201 |
+| Nomes | CVCV | coisas, pessoas, lugares | 2.554 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 2.314 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 409 |
 
 ## Como se monta um tijolo
@@ -34,7 +34,7 @@ Veja *pudo*, pedra. É um dos 309 tijolos: palavras de quatro letras que também
 | segunda consoante | D | a parte do assunto: lugar, o chão |
 | as duas vogais | U, O | um time em cada sílaba: A, I, U de um lado, E, O do outro |
 
-As vogais do tijolo só separam uma palavra da outra. Nas palavras que não são tijolo, elas medem: *kaka* framework, *kake* biblioteca de código, *kaki* software, *kako* função de código, *kaku* linha de código, da maior à menor.
+As vogais do tijolo só separam uma palavra da outra. Nas palavras que não são tijolo, elas medem: *kaka* framework, *konivuso* biblioteca de código, *kaki* software, *konivosu* função de código, *kaku* linha de código, da maior à menor.
 
 ## Como se monta uma composta
 

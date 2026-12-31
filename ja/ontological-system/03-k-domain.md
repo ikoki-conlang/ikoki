@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.069a_
 | **O** |  |  | *kopi* 紙 | *kopo* カード |  |
 | **U** | *kupa* 概要図、図式 |  | *kupi* グラフ |  |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kopidopu* 証券取引所、*kopigido* 折り紙、*kopikahe* ノート（帳面）、*kopiname* 紙幣、*kopiplufri* はんこを押す、*kopisu* メモ、*kopivaso* はさみ、*kopivi* 包む。
+**もっと長い単語：** *kapokime* 計画、戦略、*kapuvi* 申請する、*kopidopu* 証券取引所、*kopigido* 折り紙、*kopikahe* ノート（帳面）、*kopiname* 紙幣、*kopiplufri* はんこを押す、*kopisu* メモ、*kopivaso* はさみ、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -66,13 +66,11 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kata* 超知能 | *kate* 言語モデル | *kati* 機械学習 | *kato* ニューラルネットワーク | *katu* パラメーター |
-| **E** | *keta* プロンプト |  | *keti* 文章生成 |  | *ketu* モデルの出力 |
-| **I** |  |  | *kiti* 好奇心の度合い | *kito* 偏り | *kitu* ハルシネーション（AIの） |
-| **O** |  |  | *koti* トークン |  |  |
-| **U** | *kuta* 自律システム | *kute* AIエージェント | *kuti* 自動化 | *kuto* バーチャルアシスタント | *kutu* 手作業 |
+| **A** | *kata* 超知能 |  | *kati* 機械学習 |  | *katu* パラメーター |
+| **I** |  |  | *kiti* 好奇心の度合い |  | *kitu* ハルシネーション（AIの） |
+| **U** | *kuta* 自律システム |  | *kuti* 自動化 |  | *kutu* 手作業 |
 
-**もっと長い単語：** *ketivi* 文章を生成する、*kutivi* 自動化する。
+**もっと長い単語：** *kutivi* 自動化する。
 
 ## K-K：プログラミング
 
@@ -80,13 +78,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* フレームワーク | *kake* ライブラリ（コード） | *kaki* ソフトウェア | *kako* 関数（コード） | *kaku* コードの一行 |
-| **E** | *keka* データベース | *keke* 表計算シート | *keki* データ構造 | *keko* バイト | *keku* ビット |
-| **I** | *kika* アルゴリズム | *kike* ループ | *kiki* 命令、コマンド | *kiko* 変数 | *kiku* 定数 |
-| **O** | *koka* システム障害 | *koke* フリーズ | *koki* バグ | *koko* システム警告 |  |
-| **U** | *kuka* 要件 | *kuke* ペン | *kuki* コンパイル | *kuko* ベータテスト | *kuku* 正式版 |
+| **A** | *kaka* フレームワーク |  | *kaki* ソフトウェア |  | *kaku* コードの一行 |
+| **E** |  | *keke* 表計算シート |  | *keko* バイト |  |
+| **I** | *kika* アルゴリズム |  | *kiki* 命令、コマンド |  | *kiku* 定数 |
+| **O** |  | *koke* フリーズ |  | *koko* システム警告 |  |
+| **U** | *kuka* 要件 | *kuke* ペン | *kuki* コンパイル |  | *kuku* 正式版 |
 
-**もっと長い単語：** *kakibi* プログラマー、*kakivi* プログラムを書く、*kekibi* データサイエンティスト、*kokevi* 固まる、*kukivi* コンパイルする。
+**もっと長い単語：** *kakibi* プログラマー、*kakivi* プログラムを書く、*kokevi* 固まる、*kukivi* コンパイルする。
 
 ## K-B：フィクション
 
@@ -95,12 +93,12 @@ _バージョン0.069a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaba* SF |  | *kabi* フィクション |  | *kabu* 日常系 |
-| **E** | *keba* ヒーロー | *kebe* 主人公 | *kebi* 登場人物 | *kebo* 脇役 | *kebu* 悪役 |
-| **I** |  |  | *kibi* コンピューター機器 |  |  |
-| **O** | *koba* シーズン（番組の） | *kobe* エピソード、話 | *kobi* 場面、シーン | *kobo* 抜粋 | *kobu* 字幕 |
-| **U** | *kuba* コメディー、喜劇 | *kube* 冒険もの | *kubi* ジャンル（物語の） | *kubo* ドラマ | *kubu* 悲劇 |
+| **E** |  | *kebe* 主人公 |  | *kebo* 脇役 |  |
+| **I** | *kiba* ヒーロー |  | *kibi* コンピューター機器 |  |  |
+| **O** |  | *kobe* エピソード、話 |  | *kobo* 抜粋 |  |
+| **U** | *kuba* コメディー、喜劇 |  | *kubi* ジャンル（物語の） |  | *kubu* 悲劇 |
 
-**もっと長い単語：** *kubabi* コメディアン。
+**もっと長い単語：** *kibaba* スーパーヒーロー、*kobehi* ネタバレ、*kobesa* シーズン（番組の）、*kobesu* 場面、シーン、*kubabi* コメディアン。
 
 
 ## K-M：思考
@@ -109,13 +107,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* 悟り |  | *kami* 理解 | *kamo* 理解する、わかる | *kamu* 意味 |
-| **E** | *kema* 直感 | *keme* 論理 | *kemi* 知覚 | *kemo* 気づく | *kemu* 注意、注目 |
-| **I** |  | *kime* 考え、アイデア |  | *kimo* 考える | *kimu* 思考 |
-| **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
-| **U** | *kuma* 翻訳 | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
+| **A** | *kama* 悟り |  | *kami* 理解 |  | *kamu* 意味 |
+| **E** |  | *keme* 論理 |  | *kemo* 気づく |  |
+| **I** | *kima* 考える | *kime* 考え、アイデア |  |  | *kimu* 思考 |
+| **O** |  | *kome* 空想 |  | *komo* 夢を見る | *komu* 夢 |
+| **U** | *kuma* 翻訳 |  | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimekiyo* 戦略テスト、*kimenimo* 革新、*kimenimovi* 革新する、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
+**もっと長い単語：** *kamivi* 理解する、わかる、*kamuvi* 意味する、*kemosi* 知覚、*kemoti* 注意、注目、*kemotivi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimekiyo* 戦略テスト、*kimenimo* 革新、*kimenimovi* 革新する、*kimepano* 細部、詳細、*kimesa* 創造力、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimevela* 一貫性、*kimuvi* じっくり考える、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
 
 ## K-G：出版物
 
@@ -137,12 +135,12 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kava* 傑作 |  | *kavi* 芸術 | *kavo* 作品、絵 | *kavu* 芸術家 |
-| **I** | *kiva* 文化遺産 | *kive* 展覧会 | *kivi* 文化 | *kivo* 民間伝承 | *kivu* 手工芸 |
+| **A** | *kava* 傑作 |  | *kavi* 芸術 |  | *kavu* 芸術家 |
+| **I** | *kiva* 文化遺産 |  | *kivi* 文化 |  | *kivu* 手工芸 |
 | **O** |  |  |  |  | *kovu* 劇場 |
 | **U** |  |  | *kuvi* 技術、テクノロジー |  | *kuvu* 技術者 |
 
-**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavivi* 芸術をする、*kavudi* 舞台、*kivevi* 展示する。
+**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavisi* 作品、絵、*kavivi* 芸術をする、*kavudi* 舞台、*kovubito* 登場人物、*kovubotu* ちびキャラ、*kovuhuko* 声優の演技、吹き替え。
 
 ## K-R：考え
 
@@ -150,13 +148,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kara* 起源 | *kare* 原因 | *kari* 理由、動機 | *karo* 目的 | *karu* 帰結 |
-| **E** | *kera* 規則、ルール | *kere* モデル、手本 |  | *kero* 方法、やり方 | *keru* 細部、詳細 |
-| **I** | *kira* 理論 | *kire* 計画、戦略 | *kiri* 概念 | *kiro* テーマ、話題 | *kiru* 仮説 |
-| **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
-| **U** | *kura* 仕組み、体系、構造 | *kure* なぞなぞ、難問 | *kuri* 神話、伝説 | *kuro* トリック、仕掛け |  |
+| **A** | *kara* 起源 |  | *kari* 理由、動機 |  | *karu* 帰結 |
+| **E** | *kera* 規則、ルール | *kere* モデル、手本 |  | *kero* 方法、やり方 |  |
+| **I** | *kira* 理論 |  | *kiri* 概念 |  | *kiru* 仮説 |
+| **O** |  | *kore* 選択 |  | *koro* 例外 |  |
+| **U** | *kura* 仕組み、体系、構造 |  | *kuri* 神話、伝説 |  |  |
 
-**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*keragori* 古典派、*keraname* 債券（固定収益）、*kurobi* 手品師、*kurovi* からかう、いたずらする。
+**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*keragori* 古典派、*keraname* 債券（固定収益）、*koresi* 選択肢。
 
 ## K-S：書類と意味
 
@@ -178,8 +176,8 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kafa* 紋章 | *kafe* ロゴ | *kafi* 商標、ブランド | *kafo* 略語（頭文字） |  |
-| **E** | *kefa* 名字 | *kefe* 表 | *kefi* あだ名 | *kefo* プロセッサー、CPU |  |
+| **A** | *kafa* 紋章 |  | *kafi* 商標、ブランド |  |  |
+| **E** |  | *kefe* 表 |  | *kefo* プロセッサー、CPU |  |
 | **O** |  | *kofe* 試作品、プロトタイプ |  | *kofo* 署名 |  |
 
 **もっと長い単語：** *kofosi* はんこ、スタンプ、*kofovi* 署名する。
@@ -196,7 +194,7 @@ _バージョン0.069a_
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
 | **U** | *kuha* アルファベット |  |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahibi* 詩人、*keheri* 伝記、*kehukeyi* 代数、*kehusu* 音節、*kehuvi* つづりを言う、*kohabi* ジャーナリスト、*kohahike* 記者会見、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahibi* 詩人、*keheri* 伝記、*kehudoya* キーボード、*kehudoyavi* 文字を打つ、入力する、*kehukeyi* 代数、*kehukohi* 略語（頭文字）、*kehusu* 音節、*kehuvi* つづりを言う、*kihekane* 言語モデル、*kihekera* 文法、*kihesa* 話し方、*kohabi* ジャーナリスト、*kohahike* インタビュー、*kohahikesa* 記者会見、*kohahikevi* インタビューする、面接する、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohikuho* 名詞、*kohisu* あだ名、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）、*kuhosu* トークン。
 
 ## K-N：コンピューターとネットワーク
 
@@ -205,12 +203,12 @@ _バージョン0.069a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kana* 人工知能 | *kane* コンピューター、デスクトップ |  |  | *kanu* コンピューターウイルス |
-| **E** | *kena* ネットワーク | *kene* ウェブサイト | *keni* ファイル | *keno* フォルダー | *kenu* パスワード |
-| **I** | *kina* サーバー | *kine* キーボード | *kini* データ | *kino* マウス（パソコンの） | *kinu* キー、ボタン |
-| **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット | *konu* スマートウォッチ |
-| **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
+| **E** | *kena* ネットワーク | *kene* ウェブサイト |  | *keno* フォルダー |  |
+| **I** | *kina* サーバー |  | *kini* データ |  | *kinu* キー、ボタン |
+| **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット |  |
+| **U** | *kuna* マザーボード |  | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
 
-**もっと長い単語：** *kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanepetu* 電子ごみ、*kanesuko* モニター、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ、*kunokeyi* ロボット工学。
+**もっと長い単語：** *kanebeha* システム障害、*kanebi* ユーザー、*kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanekopi* ファイル、*kanekopivi* 添付する、*kanekuho* 文章生成、*kanekuhovi* 文章を生成する、*kanepetu* 電子ごみ、*kanepreti* マウス（パソコンの）、*kanesuko* モニター、*kanetate* スマートウォッチ、*kanevuso* ハードディスク、*kenadave* リンク、*kenakoha* 投稿、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kenamesi* いいね、*kenavade* 転送、*kenavadevi* 転送する、移す、*kenavoma* インフルエンサー、*kenavosu* ルーター、*kinibi* データサイエンティスト、*kinidi* データベース、*kinisa* データ構造、*kinisi* スキャナー、*kinisu* ビット、*kinivi* スキャンする、*konihoma* ランサムウェア攻撃、*konikiyo* ベータテスト、*koniprotu* バグ、*konisepa* マルウェア、*konivaho* 変数、*konivosu* 関数（コード）、*konivulo* ループ、*konivuso* ライブラリ（コード）、*koniyudo* 脆弱性、*kunobi* サイボーグ、*kunohike* プロンプト、*kunohuko* モデルの出力、*kunokeyi* ロボット工学。
 
 ## K-D：勉強
 
@@ -233,12 +231,11 @@ _バージョン0.069a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *kali* 接続 | *kalo* 電話、携帯電話 |  |
-| **E** | *kela* アップロード |  | *keli* 転送 |  | *kelu* ダウンロード |
-| **I** | *kila* インストール | *kile* 更新、アップデート | *kili* 設定 |  | *kilu* アンインストール |
-| **O** | *kola* インターネット | *kole* プラットフォーム | *koli* リンク |  |  |
-| **U** |  | *kule* 録音、録画 | *kuli* 音声 |  |  |
+| **I** | *kila* インストール |  | *kili* 設定 |  | *kilu* アンインストール |
+| **O** |  | *kole* プラットフォーム |  |  |  |
+| **U** |  |  | *kuli* 音声 |  | *kulu* 録音、録画 |
 
-**もっと長い単語：** *kalogori* 着信音、*kalovi* 電話をかける、*kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kiluvi* アンインストールする、*kolasi* ブラウザ、*kulesi* レコード（音楽の）、*kulevi* 録音する。
+**もっと長い単語：** *kalodefu* 携帯電話の基地局、*kalogori* 着信音、*kalovi* 電話をかける、*kilavi* インストールする、*kiluvi* アンインストールする、*kulusi* レコード（音楽の）、*kuluvi* 録音する、録画する。
 
 ## K-X：画面と安全
 
@@ -246,13 +243,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaxa* 全画面 | *kaxe* ウィンドウ | *kaxi* インターフェース | *kaxo* メニュー（画面の） | *kaxu* アイコン |
-| **E** | *kexa* ドラッグ |  | *kexi* クリック |  |  |
-| **I** | *kixa* 暗号化 | *kixe* ファイアウォール | *kixi* 情報セキュリティ | *kixo* 脆弱性 | *kixu* 不正侵入 |
-| **O** | *koxa* ランサムウェア攻撃 | *koxe* トロイの木馬 | *koxi* マルウェア | *koxo* ネット詐欺 | *koxu* スパム |
-| **U** | *kuxa* クラウド（データの） |  | *kuxi* 記憶装置 | *kuxo* ハードディスク | *kuxu* USBメモリー |
+| **A** | *kaxa* 全画面 |  | *kaxi* インターフェース |  | *kaxu* アイコン |
+| **E** |  |  |  | *kexo* クリック |  |
+| **I** | *kixa* 暗号化 |  | *kixi* 情報セキュリティ |  | *kixu* 不正侵入 |
+| **O** |  | *koxe* トロイの木馬 |  | *koxo* ネット詐欺 |  |
+| **U** | *kuxa* クラウド（データの） |  | *kuxi* 記憶装置 |  | *kuxu* USBメモリー |
 
-**もっと長い単語：** *kaxesu* タブ、*kaxibi* インターフェースデザイナー、*kexavi* ドラッグする、*kexivi* クリックする、*kixavi* 暗号化する、*kixubi* ハッカー、*kixuvi* 不正に侵入する、*kuxivi* 保存する（データを）。
+**もっと長い単語：** *kaxibi* インターフェースデザイナー、*kexovi* クリックする、*kixavi* 暗号化する、*kixubi* ハッカー、*kixuvi* 不正に侵入する、*kuxivi* 保存する（データを）。
 
 ## K-Y：知識と科学
 

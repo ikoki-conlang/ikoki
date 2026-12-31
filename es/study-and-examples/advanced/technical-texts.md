@@ -15,7 +15,7 @@
 | Himi opi di mizova bito. | El juicio sobre él perturba a la persona. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | La persona sabia quiere lo que sucede. No espera lo que ella quiere. |
 | Da gi meza. | Esto es el amor al destino. |
-| Pi tuza, bi komivi uvima pa ote. | Por la mañana, ella imagina las dificultades del día. |
+| Pi tuza, bi bibesekivi uvima pa ote. | Por la mañana, ella imagina las dificultades del día. |
 | Pi eto, bi gekovi ke vi bi to avu. | Por la noche, ella verifica lo que hizo. |
 | Oribo hu gi mozu: di gi nasu pa dari. | La muerte no es un mal: es parte de la naturaleza. |
 | Abihu gi ufu moza. Enisi gi mozi. | La virtud es el único bien. El resto es indiferente. |
@@ -80,26 +80,26 @@
 | ikoki | Español |
 |---|---|
 | Hu ake kakivi, lo kre kime. | No sé programar, pero tengo ideas. |
-| Ba iko keta pu kute. | Escribo un prompt para el agente de IA. |
+| Ba iko kunohike pu vimokuno. | Escribo un prompt para el agente de IA. |
 | Di aiyo koni, la ba gikuvi. | Él genera el código, y yo lo pruebo. |
 | Kanekoni kokevi. | El programa se traba. |
-| Ba afaluvi koki, la opu di pi heki. | Copio el bug, y lo pego en la conversación. |
-| Kute idu koki, la ivu di. | El agente de IA encuentra el bug, y lo arregla. |
+| Ba afaluvi koniprotu, la opu di pi haku. | Copio el bug, y lo pego en la conversación. |
+| Vimokuno idu koniprotu, la ivu di. | El agente de IA encuentra el bug, y lo arregla. |
 | Ti, kanekoni gevovi. | Ahora, el programa funciona. |
 | Ba avu uno afaluse. | Hago una copia de seguridad. |
-| Kemu: kli, kana givavi ke. | Atención: a veces, la inteligencia artificial inventa cosas. |
+| Kemoti: kli, kana givavi ke. | Atención: a veces, la inteligencia artificial inventa cosas. |
 | Alu da, ba kla gekovi hori. | Por esto, siempre verifico el resultado. |
 
 ## Seguridad digital · Kixi
 
 | ikoki | Español |
 |---|---|
-| Mu kexivi pi upifa koli. | No hagas clic en un enlace desconocido. |
-| Duha hu emo kenu epo kisosu. | El banco no pide la contraseña por mensaje. |
+| Mu kexovi pi upifa kenadave. | No hagas clic en un enlace desconocido. |
+| Duha hu emo herikuho epo kisosu. | El banco no pide la contraseña por mensaje. |
 | Li kisosu kre igo, da dri gi koxo. | Si el mensaje tiene prisa, esto puede ser una estafa digital. |
-| Kro asixu kenu, ulifa pi na uno kene. | Usa una contraseña larga, diferente en cada sitio. |
-| Kilevi kalo la kane. | Actualiza el teléfono y la computadora. |
-| Li nim kixuvi kane, aifu kenu. | Si alguien invade la computadora, cambia la contraseña. |
+| Kro asixu herikuho, ulifa pi na uno kene. | Usa una contraseña larga, diferente en cada sitio. |
+| Egikonivi kalo la kane. | Actualiza el teléfono y la computadora. |
+| Li nim kixuvi kane, aifu herikuho. | Si alguien invade la computadora, cambia la contraseña. |
 
 ## El cielo · Dora
 
@@ -149,7 +149,7 @@
 | Ba aisu nitu zos dosunema. | Pongo el stop loss debajo del soporte de precio. |
 | Nema eyi: da to gi uvinemasu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
-| Ba udi uno nihi, ale kire. | Pierdo el uno por ciento, según el plan. |
+| Ba udi uno nihi, ale kapokime. | Pierdo el uno por ciento, según el plan. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
 
 ## Armonía · Prekunuso

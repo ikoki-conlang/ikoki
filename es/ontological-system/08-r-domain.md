@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -219,7 +219,7 @@ Vida y vínculos.
 | **O** | *prola* raíz | *prole* huerta, plantación | *proli* flor | *prolo* bambú |  |
 | **U** | *prula* selva |  |  | *prulo* semilla |  |
 
-**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
+**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
 
 ## R-X: Cuidados médicos
 

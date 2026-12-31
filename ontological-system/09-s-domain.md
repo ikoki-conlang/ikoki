@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Form and matter.
 | **O** |  | *sope* nuclear fission |  | *sopo* oxidation |  |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapisa* substance, *sapiti* chemical reaction, *sapivi* to react chemically, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipesase* curve, *sipevavo* drawing compass, *sipidi* gas station, *sipidu* tank, *soposa* corrosion, *sopovi* to oxidize.
+**Longer words:** *sapisa* substance, *sapiti* chemical reaction, *sapivi* to react chemically, *sepabito* villain, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipesase* curve, *sipevavo* drawing compass, *sipidi* gas station, *sipidu* tank, *soposa* corrosion, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -68,13 +68,13 @@ Form and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saka* series (show) | *sake* cinema, movie theater | *saki* video | *sako* to film | *saku* actor, actress |
+| **A** | *saka* series (show) |  | *saki* video |  | *saku* actor, actress |
 | **E** |  |  | *seki* drawing | *seko* to photograph |  |
-| **I** |  | *sike* photo | *siki* image, picture | *siko* to carve | *siku* carver, sculptor |
+| **I** |  | *sike* photo | *siki* image, picture |  | *siku* carver, sculptor |
 | **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
 | **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
+**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekane* graphics card, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokudiso* cinema, movie theater, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sokuvi* to film, *sukodato* program window, *sukodatosu* browser tab, tab, *sukokehu* subtitle, *sukokuho* menu (computing), *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
 
 ## S-B: Physics
 
@@ -127,7 +127,7 @@ Form and making.
 | **O** |  | *sove* to paint (a picture) |  | *sovo* to engrave |  |
 | **U** |  |  |  |  | *suvu* comic strip |
 
-**Longer words:** *savavi* to sculpt, *savuvi* to make a collage, *sevubi* painter, *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
+**Longer words:** *savavi* to sculpt, *savuvi* to make a collage, *sevubi* painter, *sevudame* exhibition, *sevudamevi* to exhibit, *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
 
 
 ## S-S: Geometry
@@ -182,7 +182,7 @@ Form and place.
 | **O** |  |  | *sodi* tip, end |  |  |
 | **U** | *suda* level, degree |  |  |  |  |
 
-**Longer words:** *sodigeba* corner kick, *sodisase* angle, *sodivavo* fork, *sudavi* to level up.
+**Longer words:** *sodigeba* corner kick, *sodikime* theme, subject, *sodisase* angle, *sodivavo* fork, *sudavi* to level up.
 
 ## S-L: Composition
 

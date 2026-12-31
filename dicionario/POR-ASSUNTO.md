@@ -1684,29 +1684,29 @@
 | Palavra | Português |
 |---|---|
 | laha | imprensa, mídia |
-| lahe | canal |
+| hukodave | canal |
 | lahi | comunicação |
-| laho | entrevista |
+| kohahike | entrevista |
 | lahu | recado |
-| leha | discurso |
+| lehesa | discurso |
 | lehe | palestra |
-| lehi | apresentação |
+| lehesi | apresentação |
 | leho | anúncio |
-| lehu | lema |
+| lehosu | lema |
 | liha | fama |
-| lihe | popularidade |
+| mabomesi | popularidade |
 | lihi | reputação |
-| liho | crítica |
+| vasokuho | crítica |
 | lihu | escândalo |
-| loha | público, audiência |
+| lohesa | público, audiência |
 | lohe | plateia |
-| lohi | fã |
+| lohebi | fã |
 | loho | ouvinte |
 | lahivi | comunicar |
-| lahovi | entrevistar |
+| kohahikevi | entrevistar |
 | lehovi | anunciar |
-| lahevi | transmitir |
-| lehibi | apresentador |
+| hukodavevi | transmitir |
+| lehebi | apresentador |
 | hikehi | enquete, pesquisa de opinião |
 
 ## Comércio
@@ -3520,7 +3520,7 @@
 | lupavi | libertar |
 | atukimebi | racista, preconceituoso |
 | busovi | apertar a mão, aperto de mão |
-| kurovi | pregar uma peça, provocar brincando |
+| heribusovi | pregar uma peça, provocar brincando |
 | ehevi | zombar, debochar |
 | omixovimo | voluntariado, trabalho voluntário |
 | lumovi | mimar |
@@ -3901,16 +3901,16 @@
 |---|---|
 | kava | obra-prima |
 | kavi | arte |
-| kavo | obra de arte, quadro |
+| kavisi | obra de arte, quadro |
 | kavu | artista |
 | kivi | cultura |
 | kuvi | técnica, tecnologia |
 | kuvu | técnico |
 | kiva | patrimônio cultural |
-| kive | exposição |
-| kivo | folclore |
+| sevudame | exposição |
+| mabokezi | folclore |
 | kivu | artesanato |
-| kivevi | expor, em exposição |
+| sevudamevi | expor, em exposição |
 
 ## Céu
 
@@ -4391,11 +4391,11 @@
 | Palavra | Português |
 |---|---|
 | vaya | bisturi |
-| vaye | seringa |
+| valevaho | seringa |
 | vayi | instrumento médico |
-| vayo | sonda |
+| berivolu | sonda |
 | vayu | termômetro |
-| veya | maca |
+| beriduse | maca |
 | veye | cadeira de rodas |
 | veyo | muleta |
 | vuyu | bengala |
@@ -5063,7 +5063,7 @@
 | ve tahu | aleatório, ao acaso |
 | pe texamesi | inesperado |
 | ve sepa | venenoso, tóxico |
-| ve heka | polêmico |
+| ve pogihuko | polêmico |
 | ve eribo | dolorido, doloroso |
 | ve kera | rigoroso, severo |
 | upe diso | sem-teto |
@@ -5076,7 +5076,7 @@
 | Palavra | Português |
 |---|---|
 | hike | pergunta, questão |
-| heki | conversa |
+| haku | conversa |
 | hika | grito |
 | huko | voz |
 | hiku | murmúrio, sussurro |
@@ -5085,18 +5085,18 @@
 | eduhi | chamado, convite |
 | ihehi | fofoca |
 | eglihi | elogio |
-| hoki | linguagem |
+| kihesa | linguagem |
 | haka | interrogatório |
-| hake | questionário |
-| heka | polêmica |
+| hikekopi | questionário |
+| pogihuko | polêmica |
 | heke | diálogo |
 | heko | bate-papo |
-| heku | cochicho |
-| hoka | oratória |
+| herihuko | cochicho |
+| hukokeyi | oratória |
 | hoko | sotaque |
-| hoku | gíria |
+| devikihe | gíria |
 | hikevi | interrogar |
-| hekivi | dialogar |
+| hakuvi | dialogar |
 | emovi | implorar, suplicar |
 | ekoko | gaguejar |
 | ihehivi | fofocar |
@@ -5515,17 +5515,17 @@
 
 | Palavra | Português |
 |---|---|
-| hosa | verbo |
+| ivikuho | verbo |
 | hose | advérbio |
-| hosi | gramática |
+| kihekera | gramática |
 | hoso | adjetivo |
-| hosu | substantivo |
+| kohikuho | substantivo |
 | hasu | vírgula |
-| hase | ponto e vírgula |
+| hasusa | ponto e vírgula |
 | hasa | ponto final |
-| hesi | aspas |
-| hesu | ponto de interrogação |
-| hesa | ponto de exclamação |
+| hukovulo | aspas |
+| hikesodi | ponto de interrogação |
+| mesisodi | ponto de exclamação |
 | osivo kehu | vogal |
 | oviso kehu | consoante |
 | kuhonusosa | parágrafo |
@@ -5615,28 +5615,28 @@
 | Palavra | Português |
 |---|---|
 | kara | origem |
-| kare | causa |
+| prolakime | causa |
 | kari | motivo |
-| karo | propósito, objetivo |
+| itakime | propósito, objetivo |
 | karu | consequência |
 | kura | sistema, estrutura |
 | kere | modelo |
 | kera | regra |
 | kero | método, maneira, modo |
-| keru | detalhe |
+| kimepano | detalhe |
 | kira | teoria |
-| kire | plano, estratégia |
+| kapokime | plano, estratégia |
 | kiri | conceito |
-| kiro | tema, assunto |
+| sodikime | tema, assunto |
 | kiru | hipótese |
-| kora | prioridade |
+| unokime | prioridade |
 | kore | escolha |
-| kori | opção |
+| koresi | opção |
 | koro | exceção |
 | eriko | mistério |
-| kure | enigma |
+| herikime | enigma |
 | kuri | mito, lenda |
-| kuro | truque |
+| heribuso | truque |
 | karivi | justificar |
 | erikohi | incógnita |
 | erako | mistério extremo |
@@ -5654,7 +5654,7 @@
 | Palavra | Português |
 |---|---|
 | saka | série |
-| sake | cinema |
+| sokudiso | cinema |
 | soku | filme |
 | saku | ator, atriz |
 | suko | tela |
@@ -5667,9 +5667,9 @@
 | sike | foto |
 | seko | fotografar |
 | suku | fotógrafo |
-| siko | entalhar |
+| pabesekivi | entalhar |
 | siku | entalhador, escultor |
-| sako | filmar |
+| sokuvi | filmar |
 | sokuhi | documentário |
 | sokubi | cineasta |
 | sokusu | trailer de filme, trailer |
@@ -5829,51 +5829,51 @@
 | Palavra | Português |
 |---|---|
 | kata | superinteligência |
-| kate | modelo de linguagem |
+| kihekane | modelo de linguagem |
 | kati | aprendizado de máquina |
-| kato | rede neural |
+| biyokena | rede neural |
 | katu | parâmetro |
-| keta | prompt |
-| keti | geração de texto |
-| ketu | saída do modelo |
-| kito | viés |
+| kunohike | prompt |
+| kanekuho | geração de texto |
+| kunohuko | saída do modelo |
+| delakime | viés |
 | kitu | alucinação de IA |
-| koti | token |
+| kuhosu | token |
 | kuta | sistema autônomo |
-| kute | agente de IA |
+| vimokuno | agente de IA |
 | kuti | automação |
-| kuto | assistente virtual |
+| evikuno | assistente virtual |
 | kutu | tarefa manual |
 | kutivi | automatizar |
-| ketivi | gerar texto |
+| kanekuhovi | gerar texto |
 
 ## Interface e segurança
 
 | Palavra | Português |
 |---|---|
 | kaxa | tela cheia |
-| kaxe | janela de programa |
+| sukodato | janela de programa |
 | kaxi | interface |
-| kaxo | menu |
+| sukokuho | menu |
 | kaxu | ícone |
-| kexa | arraste |
-| kexi | clique |
+| boxudave | arraste |
+| kexo | clique |
 | kixa | criptografia |
-| kixe | firewall |
+| pogidipo | firewall |
 | kixi | segurança digital |
-| kixo | brecha de segurança |
+| koniyudo | brecha de segurança |
 | kixu | invasão de sistema |
-| koxa | sequestro de dados |
+| konihoma | sequestro de dados |
 | koxe | cavalo de troia |
-| koxi | programa malicioso |
+| konisepa | programa malicioso |
 | koxo | golpe digital |
-| koxu | spam |
+| petukiso | spam |
 | kuxa | nuvem de dados |
 | kuxi | armazenamento digital |
-| kuxo | disco rígido |
+| kanevuso | disco rígido |
 | kuxu | pen drive |
-| kexivi | clicar |
-| kexavi | arrastar |
+| kexovi | clicar |
+| boxudavevi | arrastar |
 | kixavi | criptografar |
 | kixuvi | invadir, um sistema |
 | kuxivi | armazenar |
@@ -6116,11 +6116,11 @@
 | Palavra | Português |
 |---|---|
 | kafa | emblema |
-| kafe | logotipo |
+| vemiseki | logotipo |
 | kafi | marca comercial |
-| kafo | sigla |
-| kefa | sobrenome |
-| kefi | apelido |
+| kehukohi | sigla |
+| bolakohi | sobrenome |
+| kohisu | apelido |
 
 ## Matemática
 
@@ -6300,18 +6300,18 @@
 |---|---|
 | kama | iluminação |
 | kami | compreensão |
-| kamo | compreender, entender |
-| kemi | percepção |
+| kamivi | compreender, entender |
+| kemosi | percepção |
 | kemo | perceber |
-| kemu | atenção |
+| kemoti | atenção |
 | kime | ideia |
 | bibezare | razão |
-| kimo | pensar |
+| kima | pensar |
 | kimu | pensamento |
-| komi | imaginação |
+| bibeseki | imaginação |
 | komo | sonhar |
 | komu | sonho |
-| kume | ilusão |
+| bibepoza | ilusão |
 | kumi | inconsciente |
 | etibo | sono |
 | ogivi | paciência |
@@ -6319,11 +6319,11 @@
 | akihi | memória, lembrança |
 | migivi | ter vontade de |
 | akehi | conhecimento |
-| komivi | imaginar |
-| kemuvi | observar |
-| kema | intuição |
+| bibesekivi | imaginar |
+| kemotivi | observar |
+| mesikime | intuição |
 | keme | lógica |
-| koma | criatividade |
+| kimesa | criatividade |
 | kome | fantasia |
 | kimuvi | refletir, pensar com calma |
 | etabo | sono extremo |
@@ -6432,16 +6432,16 @@
 | faha | felizmente |
 | fahi | aparentemente |
 | fahu | infelizmente |
-| feha | obviamente, claramente |
+| fuha | obviamente, claramente |
 | fehe | sinceramente |
-| fehi | supostamente, suposto |
+| fuhi | supostamente, suposto |
 | fiha | absolutamente |
-| fihe | consideravelmente |
+| feho | consideravelmente |
 | fihi | relativamente |
-| fiho | ligeiramente |
-| foha | diretamente |
+| fihu | ligeiramente |
+| foho | diretamente |
 | fohe | pessoalmente |
-| fohu | indiretamente |
+| fuhu | indiretamente |
 | avixuhi | sarcasmo |
 
 ## Molhar e secar
@@ -6576,33 +6576,33 @@
 
 | Palavra | Português |
 |---|---|
-| kola | internet |
+| debakena | internet |
 | kalo | telefone, celular |
 | kali | conexão |
-| kela | upload |
-| keli | transferência |
-| kelu | download |
+| izekena | upload |
+| kenavade | transferência |
+| izokena | download |
 | kila | instalação |
-| kile | atualização |
+| egikoni | atualização |
 | kili | configuração |
 | kilu | desinstalação |
 | kole | plataforma |
-| koli | link |
-| kule | gravação |
+| kenadave | link |
+| kulu | gravação |
 | kuli | áudio |
-| kulevi | gravar, som ou imagem |
+| kuluvi | gravar, som ou imagem |
 | kilavi | instalar |
-| kilevi | atualizar |
+| egikonivi | atualizar |
 | kalovi | telefonar, ligar por telefone |
-| kelivi | transferir |
-| kelavi | subir arquivo |
-| keluvi | baixar, da internet |
-| kenivi | anexar, um arquivo |
+| kenavadevi | transferir |
+| izekenavi | subir arquivo |
+| izokenavi | baixar, da internet |
+| kanekopivi | anexar, um arquivo |
 | sikekoni | código QR |
 | kanepetu | lixo eletrônico |
 | sukosu | pixel |
-| kolasi | navegador de internet |
-| kaxesu | aba do navegador |
+| debakenasi | navegador de internet |
+| sukodatosu | aba do navegador |
 | kiluvi | desinstalar |
 | gu divuvi | desbloquear |
 | sukosike | captura de tela |
@@ -6634,7 +6634,7 @@
 | luha | otaku |
 | luhasu | geek, nerd |
 | luhi | membro de um fandom |
-| lohisu | fã de ocasião |
+| lohesu | fã de ocasião |
 | luhu | novato, iniciante |
 | xevavela | arco de atirar |
 | vere | lança, a arma |
@@ -6657,11 +6657,11 @@
 | safivi | corar, ficar vermelho |
 | amizubi | crush, paixonite |
 | iretu | soneca, cochilo |
-| kebibu | chibi |
-| kebihi | dublagem, voz de personagem |
-| kobihi | spoiler |
+| kovubotu | chibi |
+| kovuhuko | dublagem, voz de personagem |
+| kobehi | spoiler |
 | luhadi | convenção de fãs, evento de anime |
-| lohisi | produto de fã |
+| lohesi | produto de fã |
 | vonibexi | peruca |
 | mesiseki | emoji, emote |
 | prifisa | lámen |
@@ -6687,7 +6687,7 @@
 | gimesi | item de jogo |
 | gimesu | controle de jogo |
 | kinavu | lag, atraso do servidor |
-| kokisu | glitch, falha no jogo |
+| gimeprotu | glitch, falha no jogo |
 | kunobi | ciborgue |
 | lonabi | elfo, elfa, duende |
 | posubi | anão da fantasia |
@@ -6696,7 +6696,7 @@
 | lonuri | zumbi |
 | lonusu | slime, monstrinho de gosma |
 | pogiri | fênix |
-| kebaba | super-herói, super-heroína |
+| kibaba | super-herói, super-heroína |
 | ehehe | kkk, haha |
 | vadevume | grupo de aventura |
 | sokugori | trilha sonora |
@@ -6710,11 +6710,11 @@
 | zedibito | alienígena, extraterrestre |
 | tinevade | viagem no tempo |
 | efa deba | outro mundo, isekai |
-| amizu kebi | waifu, husbando, personagem favorito |
+| amizu kovubito | waifu, husbando, personagem favorito |
 | fa abipu | melhor amigo, melhor amiga |
 | hukobi | dublador, dubladora |
 | lonubi | ogro, oni |
-| kubebi | aventureiro, aventureira |
+| vadekezibi | aventureiro, aventureira |
 
 ## Mundo vivo
 
@@ -8040,7 +8040,7 @@
 | bizubi | mergulhador |
 | evibi | salva-vidas |
 | kubabi | comediante |
-| kurobi | mágico (artista) |
+| heribusobi | mágico (artista) |
 | prabubi | maquiador |
 | birabi | parteira, parteiro |
 | ivobi | jardineiro |
@@ -8059,34 +8059,34 @@
 | Palavra | Português |
 |---|---|
 | kaka | framework |
-| kake | biblioteca de código |
+| konivuso | biblioteca de código |
 | kaki | software |
-| kako | função de código |
+| konivosu | função de código |
 | kaku | linha de código |
-| keka | banco de dados |
+| kinidi | banco de dados |
 | keke | planilha |
-| keki | estrutura de dados |
+| kinisa | estrutura de dados |
 | keko | byte |
-| keku | bit |
+| kinisu | bit |
 | kika | algoritmo |
-| kike | laço de repetição |
+| konivulo | laço de repetição |
 | kiki | comando |
-| kiko | variável de código |
+| konivaho | variável de código |
 | kiku | constante de código |
-| koka | pane do sistema |
+| kanebeha | pane do sistema |
 | koke | travamento |
-| koki | bug, erro de código |
+| koniprotu | bug, erro de código |
 | koko | alerta do sistema |
 | kuka | requisito |
 | kofe | protótipo |
 | kuki | compilação |
-| kuko | teste beta |
+| konikiyo | teste beta |
 | kuku | versão final |
 | kakivi | programar |
 | kokevi | travar |
 | kukivi | compilar |
 | kakibi | programador, programadora |
-| kekibi | cientista de dados |
+| kinibi | cientista de dados |
 
 ## Publicação
 
@@ -8122,7 +8122,7 @@
 | kigibi | narrador, narradora |
 | kahibi | poeta |
 | uriha koha | notícia falsa |
-| kohahike | entrevista coletiva |
+| kohahikesa | entrevista coletiva |
 | kahehe | o Metalivro |
 
 ## Quantidade
@@ -8158,23 +8158,23 @@
 | Palavra | Português |
 |---|---|
 | haza | axioma |
-| haze | premissa |
+| dosukime | premissa |
 | hazi | proposição |
-| hazo | inferência |
+| bibesase | inferência |
 | hazu | corolário |
-| heza | dedução |
-| hezi | raciocínio |
+| izokime | dedução |
+| bibedave | raciocínio |
 | hezo | analogia |
-| hezu | indução |
+| izekime | indução |
 | hiza | tese |
 | hizi | síntese |
 | hizu | antítese |
-| hoza | coerência |
-| hozi | dialética |
+| kimevela | coerência |
+| upikime | dialética |
 | hozo | paradoxo |
-| hozu | falácia |
-| hezavi | deduzir |
-| hezuvi | induzir, pelo raciocínio |
+| yudokime | falácia |
+| izokimevi | deduzir |
+| izekimevi | induzir, pelo raciocínio |
 | hizivi | sintetizar |
 | huza | teorema |
 | huzi | demonstração matemática |
@@ -8202,14 +8202,14 @@
 | Palavra | Português |
 |---|---|
 | laya | celebridade |
-| laye | influenciador |
+| kenavoma | influenciador |
 | layi | perfil |
-| layo | usuário |
+| kanebi | usuário |
 | layu | anônimo |
 | liya | transmissão ao vivo |
-| liye | postagem |
+| kenakoha | postagem |
 | liyi | página de internet |
-| liyo | curtida |
+| kenamesi | curtida |
 | liyu | notificação |
 
 ## Redes
@@ -8219,9 +8219,9 @@
 | naga | banda larga |
 | nagi | fluxo de dados |
 | nagu | conexão lenta |
-| nega | torre de celular |
-| negi | roteador |
-| negu | bluetooth |
+| kalodefu | torre de celular |
+| kenavosu | roteador |
+| yulekena | bluetooth |
 
 ## Refeições
 
@@ -8604,7 +8604,7 @@
 | gorihi | partitura |
 | geruvu | cantarolar |
 | vezahi | sirene |
-| kulesi | disco de vinil, vinil |
+| kulusi | disco de vinil, vinil |
 | dabegeru | hino nacional, hino |
 
 ## Som ou reação
@@ -8693,45 +8693,45 @@
 | kanu | vírus de computador |
 | kena | rede |
 | kene | site |
-| keni | arquivo |
+| kanekopi | arquivo |
 | keno | pasta |
-| kenu | senha |
+| herikuho | senha |
 | kina | servidor |
-| kine | teclado |
+| kehudoya | teclado |
 | kini | dado, informação digital |
-| kino | mouse |
+| kanepreti | mouse |
 | kinu | botão |
 | kane | computador, computador de mesa |
 | kone | notebook |
 | kibi | equipamento de informática |
 | kono | tablet |
-| konu | relógio inteligente |
+| kanetate | relógio inteligente |
 | kuna | placa-mãe |
-| kune | placa de vídeo |
+| sikekane | placa de vídeo |
 | kuni | componente eletrônico |
 | kefo | processador |
 | kunu | chip |
-| kinevi | digitar |
+| kehudoyavi | digitar |
 | kena pe volu | rede sem fio, wi-fi |
 
 ## Telas
 
 | Palavra | Português |
 |---|---|
-| keba | herói, heroína |
+| kiba | herói, heroína |
 | kebe | protagonista |
-| kebi | personagem |
+| kovubito | personagem |
 | kebo | coadjuvante |
-| kebu | vilão, vilã |
-| koba | temporada, de série |
+| sepabito | vilão, vilã |
+| kobesa | temporada, de série |
 | kobe | episódio |
-| kobi | cena |
+| kobesu | cena |
 | kobo | trecho |
-| kobu | legenda |
+| sukokehu | legenda |
 | kuba | comédia |
-| kube | aventura |
+| vadekezi | aventura |
 | kubi | gênero, de história |
-| kubo | drama |
+| mesikezi | drama |
 | kubu | tragédia |
 
 ## Temperamento

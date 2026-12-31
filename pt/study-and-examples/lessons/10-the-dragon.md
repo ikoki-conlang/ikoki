@@ -28,7 +28,7 @@
 | *nus* | nada, nenhuma coisa |
 | *ote* | dia |
 | *afli* | morar |
-| *keba* | herói, heroína |
+| *kiba* | herói, heroína |
 | *lone* | dragão |
 | *soka* | espelho |
 | *umila* | medroso, medo |
@@ -59,20 +59,20 @@
 | Ba klu buhi pruse. | Eu nunca bebo leite. |
 | Ba kla oki uno tona pi na ote. | Eu sempre leio uma hora por dia. |
 | Nus gi epi dumo. | Não há nada dentro do quarto. |
-| Keba kre uno heri. | O herói tem um segredo. |
+| Kiba kre uno heri. | O herói tem um segredo. |
 
 ## Uma história
 
 | ikoki | Português |
 |---|---|
 | Lone afli epa dobi. Bi gi anasu. | O dragão mora longe da cidade. Ele é extremamente grande. |
-| Ne bito kre umila, lo keba hu kre umila. | Muitas pessoas têm medo, mas o herói não tem medo. |
-| Keba eda pi eto, po uno soka. | O herói vai à noite, com um espelho. |
+| Ne bito kre umila, lo kiba hu kre umila. | Muitas pessoas têm medo, mas o herói não tem medo. |
+| Kiba eda pi eto, po uno soka. | O herói vai à noite, com um espelho. |
 | Lone aku: — Ka gi be? | O dragão pergunta: “Quem é você?” |
-| Keba uka: — Ba gi keba. La be? | O herói responde: “Eu sou o herói. E você?” |
+| Kiba uka: — Ba gi kiba. La be? | O herói responde: “Eu sou o herói. E você?” |
 | Lone bri soka. Epi soka, bi bri uno usina lone. | O dragão olha para o espelho. No espelho, ele vê um dragão pequeno. |
 | — Bi gi urima, — lone eko. | “Ele está triste”, diz o dragão. |
-| — Bi gi be, — keba eko. — Ade po ba. | “Ele é você”, diz o herói. “Venha comigo.” |
+| — Bi gi be, — kiba eko. — Ade po ba. | “Ele é você”, diz o herói. “Venha comigo.” |
 | Ti, lone afli pi dobi. Bi gi ameru. | Agora o dragão mora na cidade. Ele está muito feliz. |
 
 ## Sua vez

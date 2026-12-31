@@ -46,7 +46,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *safivi* | to blush |
 | *amizubi* | crush (person) |
 | *iretu* | nap |
-| *kebibu* | chibi |
+| *kovubotu* | chibi |
 | *sufa* | pink |
 | *zedi* | star |
 | *pramu* | candy |
@@ -59,28 +59,28 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *sevo* | manga |
 | *sekikezi* | comic, comic book |
 | *seve* | cartoon |
-| *kebi* | character |
-| *keba* | hero, heroine |
+| *kovubito* | character |
+| *kiba* | hero, heroine |
 | *kebe* | protagonist |
-| *kebu* | villain |
+| *sepabito* | villain |
 | *kebo* | supporting character |
 | *kobe* | episode |
-| *koba* | season (of a series) |
-| *kebihi* | voice acting, dubbing |
+| *kobesa* | season (of a series) |
+| *kovuhuko* | voice acting, dubbing |
 | *sokugori* | soundtrack |
-| *kobihi* | spoiler |
+| *kobehi* | spoiler |
 | *luha* | otaku |
 | *luhasu* | geek, nerd |
-| *lohi* | fan, admirer |
+| *lohebi* | fan, admirer |
 | *luhu* | newbie, beginner |
 | *siva* | cosplay |
 | *komuseki* | fan art, fanart |
 | *komukezi* | fan fiction, fanfic |
 | *sivu* | meme |
 | *luhadi* | convention |
-| *lohisi* | merch |
+| *lohesi* | merch |
 | *vonibexi* | wig |
-| *amizu kebi* | waifu, husbando, favorite character |
+| *amizu kovubito* | waifu, husbando, favorite character |
 | *ehehe* | lol, haha |
 | *prifisa* | ramen |
 | *prefasu* | sushi |
@@ -170,8 +170,8 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *ifu* | to win |
 | *ufi* | to lose (a contest) |
 | *kinavu* | lag |
-| *koki* | bug |
-| *kokisu* | glitch |
+| *koniprotu* | bug |
+| *gimeprotu* | glitch |
 | *liya* | live stream |
 | *mesiseki* | emoji, emote |
 | *heko* | chat |
@@ -185,7 +185,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *lozikezi* | high fantasy |
 | *omakezi* | horror (genre) |
 | *kabu* | slice of life |
-| *kebaba* | superhero |
+| *kibaba* | superhero |
 | *kuri* | myth, legend |
 | *ve kuri* | legendary |
 | *kuno* | robot |
@@ -196,7 +196,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *tinevade* | time travel |
 | *deba* | world |
 | *dara* | universe |
-| *komi* | imagination |
+| *bibeseki* | imagination |
 
 ## Sentences
 
@@ -205,7 +205,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | Da prixe gi alalu! | This cat is extremely cute! |
 | Bam prixetu gi alelu. | My kitten is very cute. |
 | Ba gle sekisoku la sevo. | I like anime and manga. |
-| Mu eko kobihi! | No spoilers! |
+| Mu eko kobehi! | No spoilers! |
 | Abo emu irobi. | We need a healer. |
 | Viri kre vero la ovasi. | The warrior has a sword and a shield. |
 | Lozebi hu kre lozeri. | The mage has no mana. |

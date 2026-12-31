@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conhecimento e matéria.
 | **O** |  |  | *kopi* papel | *kopo* cartão |  |
 | **U** | *kupa* esquema |  | *kupi* gráfico |  |  |
 
-**Palavras maiores:** *kapuvi* requerer, *kopidopu* bolsa de valores, *kopigido* dobradura de papel, origami, *kopikahe* caderno, *kopiname* cédula, nota de dinheiro, *kopiplufri* carimbar, *kopisu* anotação, *kopivaso* tesoura, *kopivi* embrulhar.
+**Palavras maiores:** *kapokime* plano, estratégia, *kapuvi* requerer, *kopidopu* bolsa de valores, *kopigido* dobradura de papel, origami, *kopikahe* caderno, *kopiname* cédula, nota de dinheiro, *kopiplufri* carimbar, *kopisu* anotação, *kopivaso* tesoura, *kopivi* embrulhar.
 
 ## K-T: Inteligência artificial
 
@@ -66,13 +66,11 @@ Conhecimento e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kata* superinteligência | *kate* modelo de linguagem | *kati* aprendizado de máquina | *kato* rede neural | *katu* parâmetro |
-| **E** | *keta* prompt |  | *keti* geração de texto |  | *ketu* saída do modelo |
-| **I** |  |  | *kiti* grau de curiosidade | *kito* viés | *kitu* alucinação de IA |
-| **O** |  |  | *koti* token |  |  |
-| **U** | *kuta* sistema autônomo | *kute* agente de IA | *kuti* automação | *kuto* assistente virtual | *kutu* tarefa manual |
+| **A** | *kata* superinteligência |  | *kati* aprendizado de máquina |  | *katu* parâmetro |
+| **I** |  |  | *kiti* grau de curiosidade |  | *kitu* alucinação de IA |
+| **U** | *kuta* sistema autônomo |  | *kuti* automação |  | *kutu* tarefa manual |
 
-**Palavras maiores:** *ketivi* gerar texto, *kutivi* automatizar.
+**Palavras maiores:** *kutivi* automatizar.
 
 ## K-K: Programação
 
@@ -80,13 +78,13 @@ Conhecimento e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *kake* biblioteca de código | *kaki* software | *kako* função de código | *kaku* linha de código |
-| **E** | *keka* banco de dados | *keke* planilha | *keki* estrutura de dados | *keko* byte | *keku* bit |
-| **I** | *kika* algoritmo | *kike* laço de repetição | *kiki* comando | *kiko* variável de código | *kiku* constante de código |
-| **O** | *koka* pane do sistema | *koke* travamento | *koki* bug, erro de código | *koko* alerta do sistema |  |
-| **U** | *kuka* requisito | *kuke* caneta | *kuki* compilação | *kuko* teste beta | *kuku* versão final |
+| **A** | *kaka* framework |  | *kaki* software |  | *kaku* linha de código |
+| **E** |  | *keke* planilha |  | *keko* byte |  |
+| **I** | *kika* algoritmo |  | *kiki* comando |  | *kiku* constante de código |
+| **O** |  | *koke* travamento |  | *koko* alerta do sistema |  |
+| **U** | *kuka* requisito | *kuke* caneta | *kuki* compilação |  | *kuku* versão final |
 
-**Palavras maiores:** *kakibi* programador, programadora, *kakivi* programar, *kekibi* cientista de dados, *kokevi* travar, *kukivi* compilar.
+**Palavras maiores:** *kakibi* programador, programadora, *kakivi* programar, *kokevi* travar, *kukivi* compilar.
 
 ## K-B: Ficção
 
@@ -95,12 +93,12 @@ Conhecimento e pessoa.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaba* ficção científica |  | *kabi* ficção |  | *kabu* cotidiano, o gênero |
-| **E** | *keba* herói, heroína | *kebe* protagonista | *kebi* personagem | *kebo* coadjuvante | *kebu* vilão, vilã |
-| **I** |  |  | *kibi* equipamento de informática |  |  |
-| **O** | *koba* temporada, de série | *kobe* episódio | *kobi* cena | *kobo* trecho | *kobu* legenda |
-| **U** | *kuba* comédia | *kube* aventura | *kubi* gênero, de história | *kubo* drama | *kubu* tragédia |
+| **E** |  | *kebe* protagonista |  | *kebo* coadjuvante |  |
+| **I** | *kiba* herói, heroína |  | *kibi* equipamento de informática |  |  |
+| **O** |  | *kobe* episódio |  | *kobo* trecho |  |
+| **U** | *kuba* comédia |  | *kubi* gênero, de história |  | *kubu* tragédia |
 
-**Palavras maiores:** *kubabi* comediante.
+**Palavras maiores:** *kibaba* super-herói, super-heroína, *kobehi* spoiler, *kobesa* temporada, de série, *kobesu* cena, *kubabi* comediante.
 
 
 ## K-M: Mente
@@ -109,13 +107,13 @@ Conhecimento e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* iluminação |  | *kami* compreensão | *kamo* compreender, entender | *kamu* significado |
-| **E** | *kema* intuição | *keme* lógica | *kemi* percepção | *kemo* perceber | *kemu* atenção |
-| **I** |  | *kime* ideia |  | *kimo* pensar | *kimu* pensamento |
-| **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
-| **U** | *kuma* tradução | *kume* ilusão | *kumi* inconsciente |  |  |
+| **A** | *kama* iluminação |  | *kami* compreensão |  | *kamu* significado |
+| **E** |  | *keme* lógica |  | *kemo* perceber |  |
+| **I** | *kima* pensar | *kime* ideia |  |  | *kimu* pensamento |
+| **O** |  | *kome* fantasia |  | *komo* sonhar | *komu* sonho |
+| **U** | *kuma* tradução |  | *kumi* inconsciente |  |  |
 
-**Palavras maiores:** *kamuvi* significar, *kemuvi* observar, *kimedave* planejamento, *kimedeba* ideologia, *kimekiyo* teste de estratégia, *kimenimo* inovação, *kimenimovi* inovar, *kimeseki* diagrama, *kimesu* dica, *kimuvi* refletir, *komivi* imaginar, *komukezi* fanfic, história de fã, *komuseki* fanart, arte de fã, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
+**Palavras maiores:** *kamivi* compreender, entender, *kamuvi* significar, *kemosi* percepção, *kemoti* atenção, *kemotivi* observar, *kimedave* planejamento, *kimedeba* ideologia, *kimekiyo* teste de estratégia, *kimenimo* inovação, *kimenimovi* inovar, *kimepano* detalhe, *kimesa* criatividade, *kimeseki* diagrama, *kimesu* dica, *kimevela* coerência, *kimuvi* refletir, *komukezi* fanfic, história de fã, *komuseki* fanart, arte de fã, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
 
 ## K-G: Publicações
 
@@ -137,12 +135,12 @@ Conhecimento e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kava* obra-prima |  | *kavi* arte | *kavo* obra de arte, quadro | *kavu* artista |
-| **I** | *kiva* patrimônio cultural | *kive* exposição | *kivi* cultura | *kivo* folclore | *kivu* artesanato |
+| **A** | *kava* obra-prima |  | *kavi* arte |  | *kavu* artista |
+| **I** | *kiva* patrimônio cultural |  | *kivi* cultura |  | *kivu* artesanato |
 | **O** |  |  |  |  | *kovu* teatro, anfiteatro |
 | **U** |  |  | *kuvi* técnica, tecnologia |  | *kuvu* técnico |
 
-**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavivi* fazer arte, praticar arte, *kavudi* palco, *kivevi* expor, em exposição.
+**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavisi* obra de arte, quadro, *kavivi* fazer arte, praticar arte, *kavudi* palco, *kovubito* personagem, *kovubotu* chibi, *kovuhuko* dublagem, voz de personagem.
 
 ## K-R: Ideias
 
@@ -150,13 +148,13 @@ Conhecimento e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kara* origem | *kare* causa | *kari* motivo | *karo* propósito, objetivo | *karu* consequência |
-| **E** | *kera* regra | *kere* modelo |  | *kero* método, maneira, modo | *keru* detalhe |
-| **I** | *kira* teoria | *kire* plano, estratégia | *kiri* conceito | *kiro* tema, assunto | *kiru* hipótese |
-| **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
-| **U** | *kura* sistema, estrutura | *kure* enigma | *kuri* mito, lenda | *kuro* truque |  |
+| **A** | *kara* origem |  | *kari* motivo |  | *karu* consequência |
+| **E** | *kera* regra | *kere* modelo |  | *kero* método, maneira, modo |  |
+| **I** | *kira* teoria |  | *kiri* conceito |  | *kiru* hipótese |
+| **O** |  | *kore* escolha |  | *koro* exceção |  |
+| **U** | *kura* sistema, estrutura |  | *kuri* mito, lenda |  |  |
 
-**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *keradave* diretriz, *keragori* classicismo, *keraname* renda fixa, *kurobi* mágico (artista), *kurovi* pregar uma peça, provocar brincando.
+**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *keradave* diretriz, *keragori* classicismo, *keraname* renda fixa, *koresi* opção.
 
 ## K-S: Documentos e sentido
 
@@ -178,8 +176,8 @@ Conhecimento e comparação.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kafa* emblema | *kafe* logotipo | *kafi* marca comercial | *kafo* sigla |  |
-| **E** | *kefa* sobrenome | *kefe* tabela | *kefi* apelido | *kefo* processador |  |
+| **A** | *kafa* emblema |  | *kafi* marca comercial |  |  |
+| **E** |  | *kefe* tabela |  | *kefo* processador |  |
 | **O** |  | *kofe* protótipo |  | *kofo* assinatura |  |
 
 **Palavras maiores:** *kofosi* carimbo, *kofovi* assinar.
@@ -196,7 +194,7 @@ Conhecimento e fala.
 | **O** | *koha* notícia |  | *kohi* nome |  |  |
 | **U** | *kuha* alfabeto |  |  | *kuho* palavra |  |
 
-**Palavras maiores:** *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahibi* poeta, *keheri* biografia, *kehukeyi* álgebra, *kehusu* sílaba, *kehuvi* soletrar, *kohabi* jornalista, *kohahike* entrevista coletiva, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
+**Palavras maiores:** *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahibi* poeta, *keheri* biografia, *kehudoya* teclado, *kehudoyavi* digitar, *kehukeyi* álgebra, *kehukohi* sigla, *kehusu* sílaba, *kehuvi* soletrar, *kihekane* modelo de linguagem, *kihekera* gramática, *kihesa* linguagem, *kohabi* jornalista, *kohahike* entrevista, *kohahikesa* entrevista coletiva, *kohahikevi* entrevistar, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohikuho* substantivo, *kohisu* apelido, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha, *kuhosu* token.
 
 ## K-N: Computador e rede
 
@@ -205,12 +203,12 @@ Conhecimento e quantidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kana* inteligência artificial | *kane* computador, computador de mesa |  |  | *kanu* vírus de computador |
-| **E** | *kena* rede | *kene* site | *keni* arquivo | *keno* pasta | *kenu* senha |
-| **I** | *kina* servidor | *kine* teclado | *kini* dado, informação digital | *kino* mouse | *kinu* botão |
-| **O** |  | *kone* notebook | *koni* código | *kono* tablet | *konu* relógio inteligente |
-| **U** | *kuna* placa-mãe | *kune* placa de vídeo | *kuni* componente eletrônico | *kuno* robô | *kunu* chip |
+| **E** | *kena* rede | *kene* site |  | *keno* pasta |  |
+| **I** | *kina* servidor |  | *kini* dado, informação digital |  | *kinu* botão |
+| **O** |  | *kone* notebook | *koni* código | *kono* tablet |  |
+| **U** | *kuna* placa-mãe |  | *kuni* componente eletrônico | *kuno* robô | *kunu* chip |
 
-**Palavras maiores:** *kanekihe* linguagem de programação, *kanekoni* programa, aplicativo, *kanepetu* lixo eletrônico, *kanesuko* monitor, *kenakohi* nome de usuário, *kenakuho* hashtag, *kinevi* digitar, *kinisi* scanner, *kinivi* digitalizar, *kunobi* ciborgue, *kunokeyi* robótica.
+**Palavras maiores:** *kanebeha* pane do sistema, *kanebi* usuário, *kanekihe* linguagem de programação, *kanekoni* programa, aplicativo, *kanekopi* arquivo, *kanekopivi* anexar, um arquivo, *kanekuho* geração de texto, *kanekuhovi* gerar texto, *kanepetu* lixo eletrônico, *kanepreti* mouse, *kanesuko* monitor, *kanetate* relógio inteligente, *kanevuso* disco rígido, *kenadave* link, *kenakoha* postagem, *kenakohi* nome de usuário, *kenakuho* hashtag, *kenamesi* curtida, *kenavade* transferência, *kenavadevi* transferir, *kenavoma* influenciador, *kenavosu* roteador, *kinibi* cientista de dados, *kinidi* banco de dados, *kinisa* estrutura de dados, *kinisi* scanner, *kinisu* bit, *kinivi* digitalizar, *konihoma* sequestro de dados, *konikiyo* teste beta, *koniprotu* bug, erro de código, *konisepa* programa malicioso, *konivaho* variável de código, *konivosu* função de código, *konivulo* laço de repetição, *konivuso* biblioteca de código, *koniyudo* brecha de segurança, *kunobi* ciborgue, *kunohike* prompt, *kunohuko* saída do modelo, *kunokeyi* robótica.
 
 ## K-D: Estudos
 
@@ -233,12 +231,11 @@ Conhecimento e vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *kali* conexão | *kalo* telefone, celular |  |
-| **E** | *kela* upload |  | *keli* transferência |  | *kelu* download |
-| **I** | *kila* instalação | *kile* atualização | *kili* configuração |  | *kilu* desinstalação |
-| **O** | *kola* internet | *kole* plataforma | *koli* link |  |  |
-| **U** |  | *kule* gravação | *kuli* áudio |  |  |
+| **I** | *kila* instalação |  | *kili* configuração |  | *kilu* desinstalação |
+| **O** |  | *kole* plataforma |  |  |  |
+| **U** |  |  | *kuli* áudio |  | *kulu* gravação |
 
-**Palavras maiores:** *kalogori* toque do celular, *kalovi* telefonar, ligar por telefone, *kelavi* subir arquivo, *kelivi* transferir, *keluvi* baixar, da internet, *kilavi* instalar, *kilevi* atualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinil, vinil, *kulevi* gravar, som ou imagem.
+**Palavras maiores:** *kalodefu* torre de celular, *kalogori* toque do celular, *kalovi* telefonar, ligar por telefone, *kilavi* instalar, *kiluvi* desinstalar, *kulusi* disco de vinil, vinil, *kuluvi* gravar, som ou imagem.
 
 ## K-X: Tela e segurança
 
@@ -246,13 +243,13 @@ Conhecimento e lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaxa* tela cheia | *kaxe* janela de programa | *kaxi* interface | *kaxo* menu | *kaxu* ícone |
-| **E** | *kexa* arraste |  | *kexi* clique |  |  |
-| **I** | *kixa* criptografia | *kixe* firewall | *kixi* segurança digital | *kixo* brecha de segurança | *kixu* invasão de sistema |
-| **O** | *koxa* sequestro de dados | *koxe* cavalo de troia | *koxi* programa malicioso | *koxo* golpe digital | *koxu* spam |
-| **U** | *kuxa* nuvem de dados |  | *kuxi* armazenamento digital | *kuxo* disco rígido | *kuxu* pen drive |
+| **A** | *kaxa* tela cheia |  | *kaxi* interface |  | *kaxu* ícone |
+| **E** |  |  |  | *kexo* clique |  |
+| **I** | *kixa* criptografia |  | *kixi* segurança digital |  | *kixu* invasão de sistema |
+| **O** |  | *koxe* cavalo de troia |  | *koxo* golpe digital |  |
+| **U** | *kuxa* nuvem de dados |  | *kuxi* armazenamento digital |  | *kuxu* pen drive |
 
-**Palavras maiores:** *kaxesu* aba do navegador, *kaxibi* designer de interface, *kexavi* arrastar, *kexivi* clicar, *kixavi* criptografar, *kixubi* hacker, *kixuvi* invadir, um sistema, *kuxivi* armazenar.
+**Palavras maiores:** *kaxibi* designer de interface, *kexovi* clicar, *kixavi* criptografar, *kixubi* hacker, *kixuvi* invadir, um sistema, *kuxivi* armazenar.
 
 ## K-Y: Saber e ciência
 

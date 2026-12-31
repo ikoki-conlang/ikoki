@@ -748,23 +748,23 @@
 | Word | English |
 |---|---|
 | kata | superintelligence |
-| kate | language model |
+| kihekane | language model |
 | kati | machine learning |
-| kato | neural network |
+| biyokena | neural network |
 | katu | parameter |
-| keta | prompt |
-| keti | text generation |
-| ketu | model output |
-| kito | bias |
+| kunohike | prompt |
+| kanekuho | text generation |
+| kunohuko | model output |
+| delakime | bias |
 | kitu | AI hallucination |
-| koti | token |
+| kuhosu | token |
 | kuta | autonomous system |
-| kute | AI agent |
+| vimokuno | AI agent |
 | kuti | automation |
-| kuto | virtual assistant |
+| evikuno | virtual assistant |
 | kutu | manual task |
 | kutivi | to automate |
-| ketivi | to generate text |
+| kanekuhovi | to generate text |
 
 ## Attire and accessories
 
@@ -1030,11 +1030,11 @@
 | Word | English |
 |---|---|
 | kafa | emblem |
-| kafe | logo |
+| vemiseki | logo |
 | kafi | trademark, brand |
-| kafo | acronym |
-| kefa | surname, last name |
-| kefi | nickname |
+| kehukohi | acronym |
+| bolakohi | surname, last name |
+| kohisu | nickname |
 
 ## Building material, glue and paint
 
@@ -1428,29 +1428,29 @@
 | Word | English |
 |---|---|
 | laha | press, media |
-| lahe | channel, canal |
+| hukodave | channel, canal |
 | lahi | communication |
-| laho | interview |
+| kohahike | interview |
 | lahu | message (to pass on) |
-| leha | speech |
+| lehesa | speech |
 | lehe | lecture, talk |
-| lehi | presentation |
+| lehesi | presentation |
 | leho | advertisement, announcement |
-| lehu | motto |
+| lehosu | motto |
 | liha | fame |
-| lihe | popularity |
+| mabomesi | popularity |
 | lihi | reputation |
-| liho | criticism |
+| vasokuho | criticism |
 | lihu | scandal |
-| loha | audience, public |
+| lohesa | audience, public |
 | lohe | audience (in a theater) |
-| lohi | fan, admirer |
+| lohebi | fan, admirer |
 | loho | listener |
 | lahivi | to communicate |
-| lahovi | to interview |
+| kohahikevi | to interview |
 | lehovi | to announce |
-| lahevi | to broadcast, to transmit |
-| lehibi | host, presenter |
+| hukodavevi | to broadcast, to transmit |
+| lehebi | host, presenter |
 | hikehi | poll, opinion survey, opinion poll |
 
 ## Comparison
@@ -1676,16 +1676,16 @@
 |---|---|
 | kava | masterpiece |
 | kavi | art |
-| kavo | work of art, painting |
+| kavisi | work of art, painting |
 | kavu | artist |
 | kivi | culture |
 | kuvi | technique, technology |
 | kuvu | technician |
 | kiva | cultural heritage |
-| kive | exhibition |
-| kivo | folklore |
+| sevudame | exhibition |
+| mabokezi | folklore |
 | kivu | handicraft |
-| kivevi | to exhibit |
+| sevudamevi | to exhibit |
 
 ## Dairy
 
@@ -1777,33 +1777,33 @@
 
 | Word | English |
 |---|---|
-| kola | internet |
+| debakena | internet |
 | kalo | telephone, cell phone |
 | kali | connection |
-| kela | upload |
-| keli | transfer |
-| kelu | download |
+| izekena | upload |
+| kenavade | transfer |
+| izokena | download |
 | kila | installation |
-| kile | update |
+| egikoni | update |
 | kili | settings |
 | kilu | uninstallation |
 | kole | platform |
-| koli | link |
-| kule | recording |
+| kenadave | link |
+| kulu | recording |
 | kuli | audio |
-| kulevi | to record |
+| kuluvi | to record |
 | kilavi | to install |
-| kilevi | to update |
+| egikonivi | to update |
 | kalovi | to phone, to call |
-| kelivi | to transfer |
-| kelavi | to upload |
-| keluvi | to download |
-| kenivi | to attach (a file) |
+| kenavadevi | to transfer |
+| izekenavi | to upload |
+| izokenavi | to download |
+| kanekopivi | to attach (a file) |
 | sikekoni | QR code |
 | kanepetu | e-waste, electronic waste |
 | sukosu | pixel |
-| kolasi | web browser, browser |
-| kaxesu | browser tab, tab |
+| debakenasi | web browser, browser |
+| sukodatosu | browser tab, tab |
 | kiluvi | to uninstall |
 | gu divuvi | to unblock |
 | sukosike | screenshot |
@@ -2371,7 +2371,7 @@
 | ve tahu | random |
 | pe texamesi | unexpected |
 | ve sepa | toxic, poisonous |
-| ve heka | controversial |
+| ve pogihuko | controversial |
 | ve eribo | painful, sore |
 | ve kera | strict |
 | upe diso | homeless |
@@ -2725,7 +2725,7 @@
 | luha | otaku |
 | luhasu | geek, nerd |
 | luhi | fandom member |
-| lohisu | casual fan |
+| lohesu | casual fan |
 | luhu | newbie, beginner |
 | xevavela | bow (weapon) |
 | vere | spear |
@@ -2748,11 +2748,11 @@
 | safivi | to blush |
 | amizubi | crush (person) |
 | iretu | nap |
-| kebibu | chibi |
-| kebihi | voice acting, dubbing |
-| kobihi | spoiler |
+| kovubotu | chibi |
+| kovuhuko | voice acting, dubbing |
+| kobehi | spoiler |
 | luhadi | convention |
-| lohisi | merch |
+| lohesi | merch |
 | vonibexi | wig |
 | mesiseki | emoji, emote |
 | prifisa | ramen |
@@ -2778,7 +2778,7 @@
 | gimesi | game item |
 | gimesu | game controller |
 | kinavu | lag |
-| kokisu | glitch |
+| gimeprotu | glitch |
 | kunobi | cyborg |
 | lonabi | elf |
 | posubi | dwarf (fantasy) |
@@ -2787,7 +2787,7 @@
 | lonuri | zombie |
 | lonusu | slime |
 | pogiri | phoenix |
-| kebaba | superhero |
+| kibaba | superhero |
 | ehehe | lol, haha |
 | vadevume | party (group of adventurers) |
 | sokugori | soundtrack |
@@ -2801,11 +2801,11 @@
 | zedibito | alien |
 | tinevade | time travel |
 | efa deba | another world, isekai |
-| amizu kebi | waifu, husbando, favorite character |
+| amizu kovubito | waifu, husbando, favorite character |
 | fa abipu | best friend |
 | hukobi | voice actor |
 | lonubi | ogre, oni |
-| kubebi | adventurer |
+| vadekezibi | adventurer |
 
 ## Geometry
 
@@ -2897,17 +2897,17 @@
 
 | Word | English |
 |---|---|
-| hosa | verb |
+| ivikuho | verb |
 | hose | adverb |
-| hosi | grammar |
+| kihekera | grammar |
 | hoso | adjective |
-| hosu | noun |
+| kohikuho | noun |
 | hasu | comma |
-| hase | semicolon |
+| hasusa | semicolon |
 | hasa | period, full stop |
-| hesi | quotation marks |
-| hesu | question mark |
-| hesa | exclamation mark, exclamation point |
+| hukovulo | quotation marks |
+| hikesodi | question mark |
+| mesisodi | exclamation mark, exclamation point |
 | osivo kehu | vowel |
 | oviso kehu | consonant |
 | kuhonusosa | paragraph |
@@ -3099,11 +3099,11 @@
 | Word | English |
 |---|---|
 | vaya | scalpel |
-| vaye | syringe |
+| valevaho | syringe |
 | vayi | medical instrument |
-| vayo | probe, catheter |
+| berivolu | probe, catheter |
 | vayu | thermometer |
-| veya | stretcher |
+| beriduse | stretcher |
 | veye | wheelchair |
 | veyo | crutch |
 | vuyu | cane, walking stick |
@@ -3290,28 +3290,28 @@
 | Word | English |
 |---|---|
 | kara | origin |
-| kare | cause |
+| prolakime | cause |
 | kari | motive, reason |
-| karo | purpose, goal |
+| itakime | purpose, goal |
 | karu | consequence |
 | kura | system, structure |
 | kere | model |
 | kera | rule |
 | kero | method, way, manner |
-| keru | detail |
+| kimepano | detail |
 | kira | theory |
-| kire | plan, strategy |
+| kapokime | plan, strategy |
 | kiri | concept |
-| kiro | theme, subject |
+| sodikime | theme, subject |
 | kiru | hypothesis |
-| kora | priority |
+| unokime | priority |
 | kore | choice |
-| kori | option |
+| koresi | option |
 | koro | exception |
 | eriko | mystery |
-| kure | enigma, riddle |
+| herikime | enigma, riddle |
 | kuri | myth, legend |
-| kuro | trick |
+| heribuso | trick |
 | karivi | to justify |
 | erikohi | unknown (in math) |
 | erako | extreme mystery |
@@ -3329,7 +3329,7 @@
 | Word | English |
 |---|---|
 | saka | series (show) |
-| sake | cinema, movie theater |
+| sokudiso | cinema, movie theater |
 | soku | movie, film |
 | saku | actor, actress |
 | suko | screen |
@@ -3342,9 +3342,9 @@
 | sike | photo |
 | seko | to photograph |
 | suku | photographer |
-| siko | to carve |
+| pabesekivi | to carve |
 | siku | carver, sculptor |
-| sako | to film |
+| sokuvi | to film |
 | sokuhi | documentary |
 | sokubi | filmmaker |
 | sokusu | movie trailer, trailer |
@@ -3564,28 +3564,28 @@
 | Word | English |
 |---|---|
 | kaxa | full screen |
-| kaxe | program window |
+| sukodato | program window |
 | kaxi | interface |
-| kaxo | menu (computing) |
+| sukokuho | menu (computing) |
 | kaxu | icon |
-| kexa | drag |
-| kexi | click |
+| boxudave | drag |
+| kexo | click |
 | kixa | encryption |
-| kixe | firewall |
+| pogidipo | firewall |
 | kixi | digital security |
-| kixo | security breach |
+| koniyudo | security breach |
 | kixu | system intrusion |
-| koxa | ransomware attack |
+| konihoma | ransomware attack |
 | koxe | Trojan horse (malware) |
-| koxi | malware |
+| konisepa | malware |
 | koxo | online scam, scam |
-| koxu | spam |
+| petukiso | spam |
 | kuxa | data cloud |
 | kuxi | digital storage |
-| kuxo | hard drive |
+| kanevuso | hard drive |
 | kuxu | flash drive |
-| kexivi | to click |
-| kexavi | to drag |
+| kexovi | to click |
+| boxudavevi | to drag |
 | kixavi | to encrypt |
 | kixuvi | to hack into |
 | kuxivi | to store |
@@ -3893,7 +3893,7 @@
 | lupavi | to free |
 | atukimebi | racist, prejudiced |
 | busovi | to shake hands, handshake |
-| kurovi | to tease, to prank |
+| heribusovi | to tease, to prank |
 | ehevi | to mock, to make fun of |
 | omixovimo | volunteering, volunteer work |
 | lumovi | to spoil (a child), to pamper |
@@ -4284,18 +4284,18 @@
 |---|---|
 | kama | enlightenment |
 | kami | comprehension |
-| kamo | to understand |
-| kemi | perception |
+| kamivi | to understand |
+| kemosi | perception |
 | kemo | to notice, to perceive |
-| kemu | attention |
+| kemoti | attention |
 | kime | idea |
 | bibezare | reason, being right |
-| kimo | to think |
+| kima | to think |
 | kimu | thought |
-| komi | imagination |
+| bibeseki | imagination |
 | komo | to dream |
 | komu | dream |
-| kume | illusion |
+| bibepoza | illusion |
 | kumi | unconscious |
 | etibo | sleep, sleepiness |
 | ogivi | patience |
@@ -4303,11 +4303,11 @@
 | akihi | memory, souvenir |
 | migivi | to feel like |
 | akehi | knowledge |
-| komivi | to imagine |
-| kemuvi | to observe |
-| kema | intuition |
+| bibesekivi | to imagine |
+| kemotivi | to observe |
+| mesikime | intuition |
 | keme | logic |
-| koma | creativity |
+| kimesa | creativity |
 | kome | fantasy |
 | kimuvi | to reflect, to ponder |
 | etabo | extreme sleepiness |
@@ -4482,9 +4482,9 @@
 | naga | broadband |
 | nagi | data stream |
 | nagu | slow connection |
-| nega | cell tower |
-| negi | router |
-| negu | Bluetooth |
+| kalodefu | cell tower |
+| kenavosu | router |
+| yulekena | Bluetooth |
 
 ## Number
 
@@ -7370,7 +7370,7 @@
 | bizubi | diver |
 | evibi | lifeguard |
 | kubabi | comedian |
-| kurobi | magician |
+| heribusobi | magician |
 | prabubi | makeup artist |
 | birabi | midwife |
 | ivobi | gardener |
@@ -7389,34 +7389,34 @@
 | Word | English |
 |---|---|
 | kaka | framework |
-| kake | code library |
+| konivuso | code library |
 | kaki | software |
-| kako | function (code) |
+| konivosu | function (code) |
 | kaku | line of code |
-| keka | database |
+| kinidi | database |
 | keke | spreadsheet |
-| keki | data structure |
+| kinisa | data structure |
 | keko | byte |
-| keku | bit |
+| kinisu | bit |
 | kika | algorithm |
-| kike | loop |
+| konivulo | loop |
 | kiki | command (computing) |
-| kiko | variable (code) |
+| konivaho | variable (code) |
 | kiku | constant (code) |
-| koka | system failure |
+| kanebeha | system failure |
 | koke | freeze (computing) |
-| koki | bug |
+| koniprotu | bug |
 | koko | system alert |
 | kuka | requirement |
 | kofe | prototype |
 | kuki | compilation |
-| kuko | beta test |
+| konikiyo | beta test |
 | kuku | final release |
 | kakivi | to program |
 | kokevi | to freeze (computing), to crash (computing) |
 | kukivi | to compile |
 | kakibi | programmer |
-| kekibi | data scientist |
+| kinibi | data scientist |
 
 ## Public buildings
 
@@ -7479,7 +7479,7 @@
 | kigibi | narrator |
 | kahibi | poet |
 | uriha koha | fake news |
-| kohahike | press conference |
+| kohahikesa | press conference |
 | kahehe | the Metabook |
 
 ## Quantity
@@ -7504,23 +7504,23 @@
 | Word | English |
 |---|---|
 | haza | axiom |
-| haze | premise |
+| dosukime | premise |
 | hazi | proposition |
-| hazo | inference |
+| bibesase | inference |
 | hazu | corollary |
-| heza | deduction |
-| hezi | reasoning |
+| izokime | deduction |
+| bibedave | reasoning |
 | hezo | analogy |
-| hezu | induction |
+| izekime | induction |
 | hiza | thesis |
 | hizi | synthesis |
 | hizu | antithesis |
-| hoza | coherence |
-| hozi | dialectic |
+| kimevela | coherence |
+| upikime | dialectic |
 | hozo | paradox |
-| hozu | fallacy |
-| hezavi | to deduce |
-| hezuvi | to infer by induction |
+| yudokime | fallacy |
+| izokimevi | to deduce |
+| izekimevi | to infer by induction |
 | hizivi | to synthesize |
 | huza | theorem |
 | huzi | mathematical proof |
@@ -7860,20 +7860,20 @@
 
 | Word | English |
 |---|---|
-| keba | hero, heroine |
+| kiba | hero, heroine |
 | kebe | protagonist |
-| kebi | character |
+| kovubito | character |
 | kebo | supporting character |
-| kebu | villain |
-| koba | season (of a series) |
+| sepabito | villain |
+| kobesa | season (of a series) |
 | kobe | episode |
-| kobi | scene |
+| kobesu | scene |
 | kobo | excerpt |
-| kobu | subtitle |
+| sukokehu | subtitle |
 | kuba | comedy |
-| kube | adventure |
+| vadekezi | adventure |
 | kubi | genre (of story) |
-| kubo | drama |
+| mesikezi | drama |
 | kubu | tragedy |
 
 ## Senses
@@ -8036,14 +8036,14 @@
 | Word | English |
 |---|---|
 | laya | celebrity |
-| laye | influencer |
+| kenavoma | influencer |
 | layi | profile |
-| layo | user |
+| kanebi | user |
 | layu | anonymous |
 | liya | live stream |
-| liye | post |
+| kenakoha | post |
 | liyi | web page |
-| liyo | like (online) |
+| kenamesi | like (online) |
 | liyu | notification |
 
 ## Soft matter
@@ -8081,7 +8081,7 @@
 | gorihi | sheet music |
 | geruvu | to hum |
 | vezahi | siren |
-| kulesi | vinyl record, record album |
+| kulusi | vinyl record, record album |
 | dabegeru | national anthem, anthem |
 
 ## Sound or reaction
@@ -8126,7 +8126,7 @@
 | Word | English |
 |---|---|
 | hike | question |
-| heki | conversation, chat |
+| haku | conversation, chat |
 | hika | shout, scream |
 | huko | voice |
 | hiku | murmur, whisper |
@@ -8135,18 +8135,18 @@
 | eduhi | call, invitation |
 | ihehi | gossip |
 | eglihi | compliment, praise |
-| hoki | manner of speaking, speech |
+| kihesa | manner of speaking, speech |
 | haka | interrogation |
-| hake | questionnaire |
-| heka | controversy |
+| hikekopi | questionnaire |
+| pogihuko | controversy |
 | heke | dialogue |
 | heko | chat |
-| heku | whispering |
-| hoka | oratory |
+| herihuko | whispering |
+| hukokeyi | oratory |
 | hoko | accent |
-| hoku | slang |
+| devikihe | slang |
 | hikevi | to interrogate |
-| hekivi | to dialogue |
+| hakuvi | to dialogue |
 | emovi | to beg, to plead |
 | ekoko | to stutter |
 | ihehivi | to gossip |
@@ -8460,25 +8460,25 @@
 | kanu | computer virus |
 | kena | network |
 | kene | website |
-| keni | file |
+| kanekopi | file |
 | keno | folder |
-| kenu | password |
+| herikuho | password |
 | kina | server |
-| kine | keyboard |
+| kehudoya | keyboard |
 | kini | data |
-| kino | computer mouse |
+| kanepreti | computer mouse |
 | kinu | button (key) |
 | kane | computer, desktop computer |
 | kone | laptop |
 | kibi | computer equipment |
 | kono | tablet |
-| konu | smartwatch |
+| kanetate | smartwatch |
 | kuna | motherboard |
-| kune | graphics card |
+| sikekane | graphics card |
 | kuni | electronic component |
 | kefo | processor |
 | kunu | chip |
-| kinevi | to type |
+| kehudoyavi | to type |
 | kena pe volu | wireless network, wi-fi, wifi |
 
 ## Temperament
@@ -8998,16 +8998,16 @@
 | faha | fortunately |
 | fahi | apparently |
 | fahu | unfortunately |
-| feha | obviously, clearly |
+| fuha | obviously, clearly |
 | fehe | sincerely |
-| fehi | supposedly, supposed |
+| fuhi | supposedly, supposed |
 | fiha | absolutely |
-| fihe | considerably |
+| feho | considerably |
 | fihi | relatively |
-| fiho | slightly |
-| foha | directly |
+| fihu | slightly |
+| foho | directly |
 | fohe | personally |
-| fohu | indirectly |
+| fuhu | indirectly |
 | avixuhi | sarcasm |
 
 ## Weather

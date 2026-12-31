@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ _バージョン0.069a_
 | **O** | *yoda* 峡谷 |  | *yodi* 野原 |  | *yodu* がけ |
 | **U** | *yuda* 噴火口、クレーター |  | *yudi* 洞窟 | *yudo* 穴 | *yudu* 深い淵 |
 
-**もっと長い単語：** *yodidiso* 小さな農場、*yudodi* 巣穴、*yudodu* 裂け目、*yudovi* 穴をあける、*yudovoni* レース（布）。
+**もっと長い単語：** *yodidiso* 小さな農場、*yudodi* 巣穴、*yudodu* 裂け目、*yudokime* 詭弁、*yudovi* 穴をあける、*yudovoni* レース（布）。
 
 ## Y-L：水と海岸
 
@@ -101,7 +101,7 @@ _バージョン0.069a_
 | **O** | *yola* 河口 |  | *yoli* 川の流れ、流路 | *yolo* 小さな沢 | *yolu* 浜辺 |
 | **U** |  | *yule* 波（海の） | *yuli* 海岸 |  |  |
 
-**もっと長い単語：** *yeliri* 海藻、*yoludire* やしの木、*yoluvibe* ビキニ、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
+**もっと長い単語：** *yeliri* 海藻、*yoludire* やしの木、*yoluvibe* ビキニ、*yulekena* ブルートゥース、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
 
 ## Yのある反対語
 

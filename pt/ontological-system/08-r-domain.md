@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -219,7 +219,7 @@ Vida e vínculos.
 | **O** | *prola* raiz | *prole* horta, plantação | *proli* flor | *prolo* bambu |  |
 | **U** | *prula* selva |  |  | *prulo* semente |  |
 
-**Palavras maiores:** *pralasu* bolota (do carvalho), *praliki* conífera, *pralira* araucária, *pralisi* pinha, *pralora* cacto, *praloru* amora, *prelovi* murchar, *preludi* gramado, *preluri* capim, *prelusi* feno, *preluso* palha, *preluvaso* foice, *preluvi* capinar, *priledi* estufa, *priledu* vaso de planta, *prilesi* cesto, *prilevolu* fibra, *prilevoni* linho, *prolari* nabo, *prolaru* rabanete, *prolidi* gazebo, *prolipedi* jardim, *prolipedivi* jardinar, jardinagem, *prolira* alcachofra, *proliri* figo, *proliru* beija-flor, *prolisa* buquê, *prolisi* pétala, *prolisu* pólen, *prolivi* florescer, *prulora* goiaba, *prulori* morango, *pruloru* framboesa.
+**Palavras maiores:** *pralasu* bolota (do carvalho), *praliki* conífera, *pralira* araucária, *pralisi* pinha, *pralora* cacto, *praloru* amora, *prelovi* murchar, *preludi* gramado, *preluri* capim, *prelusi* feno, *preluso* palha, *preluvaso* foice, *preluvi* capinar, *priledi* estufa, *priledu* vaso de planta, *prilesi* cesto, *prilevolu* fibra, *prilevoni* linho, *prolakime* causa, *prolari* nabo, *prolaru* rabanete, *prolidi* gazebo, *prolipedi* jardim, *prolipedivi* jardinar, jardinagem, *prolira* alcachofra, *proliri* figo, *proliru* beija-flor, *prolisa* buquê, *prolisi* pétala, *prolisu* pólen, *prolivi* florescer, *prulora* goiaba, *prulori* morango, *pruloru* framboesa.
 
 ## R-X: Cuidados médicos
 

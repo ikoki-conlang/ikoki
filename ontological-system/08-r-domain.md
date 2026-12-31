@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -219,7 +219,7 @@ Life and links.
 | **O** | *prola* root | *prole* vegetable garden | *proli* flower | *prolo* bamboo |  |
 | **U** | *prula* jungle |  |  | *prulo* seed |  |
 
-**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
 
 ## R-X: Medical care
 

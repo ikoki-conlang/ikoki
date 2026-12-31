@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma e matéria.
 | **O** |  | *sope* fissão nuclear |  | *sopo* oxidação |  |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sapisa* substância, *sapiti* reação química, *sapivi* reagir quimicamente, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipesase* curva, *sipevavo* compasso de desenho, *sipidi* posto de gasolina, *sipidu* tanque, *soposa* corrosão, *sopovi* oxidar.
+**Palavras maiores:** *sapisa* substância, *sapiti* reação química, *sapivi* reagir quimicamente, *sepabito* vilão, vilã, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipesase* curva, *sipevavo* compasso de desenho, *sipidi* posto de gasolina, *sipidu* tanque, *soposa* corrosão, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 
@@ -68,13 +68,13 @@ Forma e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saka* série | *sake* cinema | *saki* vídeo | *sako* filmar | *saku* ator, atriz |
+| **A** | *saka* série |  | *saki* vídeo |  | *saku* ator, atriz |
 | **E** |  |  | *seki* desenho | *seko* fotografar |  |
-| **I** |  | *sike* foto | *siki* imagem | *siko* entalhar | *siku* entalhador, escultor |
+| **I** |  | *sike* foto | *siki* imagem |  | *siku* entalhador, escultor |
 | **O** | *soka* espelho | *soke* desenhista |  | *soko* desenhar | *soku* filme |
 | **U** |  |  |  | *suko* tela | *suku* fotógrafo |
 
-**Palavras maiores:** *sakubu* figurante, *sekikezi* história em quadrinhos, quadrinhos, gibi, *sekikuho* sinal, símbolo, *sekisoku* anime, *sekivu* rabiscar, rabisco, *sikedumo* estúdio, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
+**Palavras maiores:** *sakubu* figurante, *sekikezi* história em quadrinhos, quadrinhos, gibi, *sekikuho* sinal, símbolo, *sekisoku* anime, *sekivu* rabiscar, rabisco, *sikedumo* estúdio, *sikekane* placa de vídeo, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokudiso* cinema, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sokuvi* filmar, *sukodato* janela de programa, *sukodatosu* aba do navegador, *sukokehu* legenda, *sukokuho* menu, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
 
 ## S-B: Física
 
@@ -127,7 +127,7 @@ Forma e fazer.
 | **O** |  | *sove* pintar, um quadro |  | *sovo* fazer gravura, gravar em madeira ou metal |  |
 | **U** |  |  |  |  | *suvu* tirinha |
 
-**Palavras maiores:** *savavi* esculpir, *savuvi* fazer colagem, *sevubi* pintor, *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
+**Palavras maiores:** *savavi* esculpir, *savuvi* fazer colagem, *sevubi* pintor, *sevudame* exposição, *sevudamevi* expor, em exposição, *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
 
 
 ## S-S: Geometria
@@ -182,7 +182,7 @@ Forma e lugar.
 | **O** |  |  | *sodi* ponta |  |  |
 | **U** | *suda* nível, grau |  |  |  |  |
 
-**Palavras maiores:** *sodigeba* escanteio, *sodisase* ângulo, *sodivavo* garfo, *sudavi* subir de nível.
+**Palavras maiores:** *sodigeba* escanteio, *sodikime* tema, assunto, *sodisase* ângulo, *sodivavo* garfo, *sudavi* subir de nível.
 
 ## S-L: Composição
 

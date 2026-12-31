@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ _バージョン0.069a_
 | **I** |  |  | *piti* 交渉 |  |  |
 | **O** |  | *pote* さび |  | *poto* 灰 |  |
 
-**もっと長い単語：** *petusi* 残りかす、廃棄物、*potevi* さびる。
+**もっと長い単語：** *petukiso* スパム、*petusi* 残りかす、廃棄物、*potevi* さびる。
 
 
 ## P-B：木と繊維
@@ -110,7 +110,7 @@ _バージョン0.069a_
 | **E** |  | *pebe* 綿、コットン |  |  |  |
 | **I** | *piba* 棒 |  |  |  |  |
 
-**もっと長い単語：** *pabebi* 大工、*pabepuze* オーボエ、*paberu* 白あり、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
+**もっと長い単語：** *pabebi* 大工、*pabepuze* オーボエ、*paberu* 白あり、*pabesekivi* 彫る、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
 
 ## P-M：柔らかい物質
 
@@ -132,7 +132,7 @@ _バージョン0.069a_
 | **O** |  |  | *pogi* 火 |  |  |
 | **U** | *puga* たき火 | *puge* 炎 |  | *pugo* 炭火、燃えさし | *pugu* 火花 |
 
-**もっと長い単語：** *pogidori* ルッコラ、*pogihi* 花火、*pogikeyi* 熱力学、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
+**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
 
 ## P-V：建築材料：接着剤と塗料
 

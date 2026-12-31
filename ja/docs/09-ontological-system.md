@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · [Español](../../es/docs/09-ontological-system.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 ## 概要
 
@@ -61,7 +61,7 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* フレームワーク | *kake* ライブラリ（コード） | *kaki* ソフトウェア | *kako* 関数（コード） | *kaku* コードの一行 |
+| **A** | *kaka* フレームワーク | *konivuso* ライブラリ（コード） | *kaki* ソフトウェア | *konivosu* 関数（コード） | *kaku* コードの一行 |
 
 列が良いかどうかは、三つの方法で確かめます：
 

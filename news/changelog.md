@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.070a (December 2026)
+
+Technology, the internet, communication, speech and ideas are in order.
+
+- **143 new compounds:** *debakena* internet, *herikuho* password, *kanekopi* file.
+- **Up and down on the network:** *izekena* upload, *izokena* download.
+- **Series you can guess:** ideas end in *kime* (*itakime* purpose, *sodikime* theme).
+- **Easy to remember:** *koniprotu* bug, *kanepreti* computer mouse, *devikihe* slang, *bolakohi* surname.
+- **Everyday changes:** to think is now *kima*, to understand *kamivi*, and conversation *haku*.
+- **Translator:** in English, the computer mouse is no longer the animal, and beating a villain is winning; downloading in Spanish and clicking a button in Japanese come out right.
+
 ## 0.069a (December 2026)
 
 Mathematics, geometry, physics, the sky and the car are in order.

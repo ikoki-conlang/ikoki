@@ -216,8 +216,8 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *kro* | usar |  |
 | *ukri* | tomar, agarrar | *irku*, devolver |
 | *aisu* | poner, colocar | *usia*, sacar de su lugar |
-| *kimo* | pensar |  |
-| *kamo* | comprender, entender |  |
+| *kima* | pensar |  |
+| *kamivi* | comprender, entender |  |
 | *buhi* | beber |  |
 | *bavu* | comer |  |
 | *afli* | vivir (residir) | *ilfa*, vagar |
@@ -406,6 +406,6 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *lozi* | bruja, brujo |  |
 | *lozehi* | hechizo, encantamiento |  |
 | *soka* | espejo |  |
-| *keba* | héroe, heroína |  |
+| *kiba* | héroe, heroína |  |
 | *mera* | esperanza |  |
 | *heri* | secreto |  |

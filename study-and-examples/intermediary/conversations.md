@@ -66,7 +66,7 @@
 
 | Ikoki | English |
 |---|---|
-| Be kimo ke, opi da soku? | What do you think, about this movie? |
+| Be kima ke, opi da soku? | What do you think, about this movie? |
 | Bi gi so ne asixu, lo akiru. | It is too long, but beautiful. |
 | Ba eha. Ifa one gi fa afimu pa na. | I disagree. The last half is the best of all. |
 | Ku? | Why? |
@@ -142,7 +142,7 @@
 | Afimu eto. Kre atrihi. | Good evening. I have a reservation. |
 | Bem kohi gi ke? | What is your name? |
 | Uku dumo kre kena pe volu? | Does the room have a wireless network? |
-| Ha. Kenu gi pi kopo. | Yes. The password is on the card. |
+| Ha. Herikuho gi pi kopo. | Yes. The password is on the card. |
 | Mi atrivi uno fe eto. | I want to book one more night. |
 | Dimekopi to ita. | The toilet paper ran out. |
 
@@ -347,7 +347,7 @@
 | Bam kopo pa nuya hu gevovi. | My debit card does not work. |
 | Uku kre bem kohikopi? | Do you have your ID card? |
 | Ha. La ba mi nuyahi. | Yes. I also want the bank statement. |
-| Ada di gi. Kemu po uriha koha la koxo. | Here it is. Be careful with fake news and scams. |
+| Ada di gi. Kemoti po uriha koha la koxo. | Here it is. Be careful with fake news and scams. |
 
 ## In language class
 
@@ -355,7 +355,7 @@
 |---|---|
 | Ada ine hasu. | A comma is missing here. |
 | La pi ita pa kuhonuso? | And at the end of the sentence? |
-| Hesu, alu di gi hike. | A question mark, because it is a question. |
+| Hikesodi, alu di gi hike. | A question mark, because it is a question. |
 | Da kuho kre une osivo kehu la uni oviso kehu. | This word has three vowels and two consonants. |
 | Oki ve uno kuhonusosa. | Read the first paragraph. |
 
@@ -365,7 +365,7 @@
 |---|---|
 | Hu aki bam kenakohi. | I do not remember my username. |
 | Avu sukosike. | Take a screenshot. |
-| Usa de kaxesu. | Close that browser tab. |
+| Usa de sukodatosu. | Close that browser tab. |
 | Ba gle usiba kaxi. | I like dark mode. |
 | Vuka emu vukasu. | The printer needs a cartridge. |
 | Uku abo te avu sokukalo? | Shall we make a video call? |
@@ -390,7 +390,7 @@
 | Te gihivi di. | I am going to tune it. |
 | Uku kre gonesu? | Do you have a guitar pick? |
 | Geno kre ufu uno vela. | The berimbau has only one string. |
-| Bam balo irko utifa kulesi. | My grandfather keeps an old vinyl record. |
+| Bam balo irko utifa kulusi. | My grandfather keeps an old vinyl record. |
 | Bu behi dabegeru. | Everyone sings the national anthem. |
 
 ## At the championship

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ Matéria e tempo.
 | **I** |  |  | *piti* negociação |  |  |
 | **O** |  | *pote* ferrugem |  | *poto* cinza, o que sobra do fogo |  |
 
-**Palavras maiores:** *petusi* resíduo, *potevi* enferrujar.
+**Palavras maiores:** *petukiso* spam, *petusi* resíduo, *potevi* enferrujar.
 
 
 ## P-B: Madeira e fibra
@@ -110,7 +110,7 @@ Matéria e pessoa.
 | **E** |  | *pebe* algodão |  |  |  |
 | **I** | *piba* vara |  |  |  |  |
 
-**Palavras maiores:** *pabebi* carpinteiro, *pabepuze* oboé, *paberu* cupim, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
+**Palavras maiores:** *pabebi* carpinteiro, *pabepuze* oboé, *paberu* cupim, *pabesekivi* entalhar, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
 
 ## P-M: Matéria mole
 
@@ -132,7 +132,7 @@ Matéria e ritmo.
 | **O** |  |  | *pogi* fogo |  |  |
 | **U** | *puga* fogueira | *puge* chama, labareda |  | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pogidori* rúcula, *pogihi* fogos de artifício, *pogikeyi* termodinâmica, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
+**Palavras maiores:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fogos de artifício, *pogihuko* polêmica, *pogikeyi* termodinâmica, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
 
 ## P-V: Material de obra, cola e tinta
 

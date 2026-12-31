@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -102,7 +102,7 @@ Making and feeling.
 | **O** | *voma* boss | *vome* management |  | *vomo* crew, class |  |
 | **U** | *vuma* mastery | *vume* team | *vumi* profession, trade |  | *vumu* learning |
 
-**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vemikopi* share, stock, *vemivoma* businessperson, entrepreneur, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vimovoma* manager, *vumeda* guild, *vumegube* relay race, relay.
+**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vemikopi* share, stock, *vemiseki* logo, *vemivoma* businessperson, entrepreneur, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimokuno* AI agent, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vimovoma* manager, *vumeda* guild, *vumegube* relay race, relay.
 
 ## V-G: Military
 
@@ -158,7 +158,7 @@ Making and form.
 | **O** |  |  | *vosi* plate, dish | *voso* chopsticks | *vosu* machine |
 | **U** | *vusa* bucket |  |  | *vuso* box | *vusu* toothpick |
 
-**Longer words:** *vasiki* tableware, crockery, *vasiri* tulip, *vasisa* mug, *vasoberi* surgeon, *vasopluvi* to chop, *vasoseki* engraving, print, *vasosi* blade, *vasosu* pocketknife, *vasusi* lid, *vesasa* pitcher, jug, *viseru* spoon, *visesa* colander, *visesi* kitchen utensil, *visesu* pressure cooker, *vosiprebi* dish soap, detergent, *vosisa* dishwasher, *vosise* platter, serving dish, *vosisi* soup plate, *vosudi* engine room, *vusoki* container, *vusosa* crate.
+**Longer words:** *vasiki* tableware, crockery, *vasiri* tulip, *vasisa* mug, *vasoberi* surgeon, *vasokuho* criticism, *vasopluvi* to chop, *vasoseki* engraving, print, *vasosi* blade, *vasosu* pocketknife, *vasusi* lid, *vesasa* pitcher, jug, *viseru* spoon, *visesa* colander, *visesi* kitchen utensil, *visesu* pressure cooker, *vosiprebi* dish soap, detergent, *vosisa* dishwasher, *vosise* platter, serving dish, *vosisi* soup plate, *vosudi* engine room, *vusoki* container, *vusosa* crate.
 
 ## V-F: Job roles
 
@@ -212,7 +212,7 @@ Making and place.
 | **O** |  | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
 | **U** | *vuda* airport | *vude* port, harbor | *vudi* route |  | *vudu* stop (bus stop) |
 
-**Longer words:** *vadebi* passenger, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
+**Longer words:** *vadebi* passenger, *vadekezi* adventure, *vadekezibi* adventurer, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
 
 ## V-L: Threads, jewels and bags
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 
@@ -247,8 +247,8 @@ Making and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaya* scalpel | *vaye* syringe | *vayi* medical instrument | *vayo* probe, catheter | *vayu* thermometer |
-| **E** | *veya* stretcher | *veye* wheelchair |  | *veyo* crutch | *veyu* key |
+| **A** | *vaya* scalpel |  | *vayi* medical instrument |  | *vayu* thermometer |
+| **E** |  | *veye* wheelchair |  | *veyo* crutch | *veyu* key |
 | **I** | *viya* telescope |  | *viyi* microscope |  | *viyu* lens |
 | **O** | *voya* hair dryer | *voye* razor, razor blade |  |  |  |
 | **U** |  |  |  |  | *vuyu* cane, walking stick |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Person and person.
 | **O** |  | *bobe* intellect |  |  |  |
 | **U** | *buba* daughter |  |  |  |  |
 
-**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibegime* puzzle, *bibekeyi* psychology, *bibenesu* stress, *bibetoli* trauma, *bibezare* reason, being right.
+**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff, *bibebedu* wisdom tooth, *bibebeha* disorder (health), *bibebera* therapy, psychotherapy, *bibeberi* psychiatrist, *bibedave* reasoning, *bibegime* puzzle, *bibekeyi* psychology, *bibenesu* stress, *bibepoza* illusion, *bibesase* inference, *bibeseki* imagination, *bibesekivi* to imagine, *bibetoli* trauma, *bibezare* reason, being right.
 
 
 ## B-M: Values
@@ -142,7 +142,7 @@ Person and life.
 | **O** |  | *bore* infection |  |  | *boru* fever |
 | **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom |  | *buru* surgery |
 
-**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *berikopi* medical certificate, *berivimo* medical care, *birabi* midwife, *birodumo* intensive care, ICU, *birogemi* birthday, *birokeyi* biology, *birokopi* birth certificate, *birosigo* oxygen, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
+**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *beriduse* stretcher, *berikopi* medical certificate, *berivimo* medical care, *berivolu* probe, catheter, *birabi* midwife, *birodumo* intensive care, ICU, *birogemi* birthday, *birokeyi* biology, *birokopi* birth certificate, *birosigo* oxygen, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
 
 ## B-S: Outside of the body
 
@@ -224,7 +224,7 @@ Person and links.
 | **O** | *bola* family | *bole* stepdaughter | *boli* son | *bolo* grandson | *bolu* stepson |
 | **U** | *bula* granddaughter | *bule* great-granddaughter | *buli* grandchild | *bulo* brother | *bulu* great-grandson |
 
-**Longer words:** *bolabamo* family law, *bolidabe* colony, *bolidabevi* to colonize, *boliprile* bud, sprout, *boliprilevi* to sprout, *bulofi* twin.
+**Longer words:** *bolabamo* family law, *bolakohi* surname, last name, *bolidabe* colony, *bolidabevi* to colonize, *boliprile* bud, sprout, *boliprilevi* to sprout, *bulofi* twin.
 
 ## B-X: Body hair and hair
 
@@ -238,7 +238,7 @@ Person and side.
 | **O** |  |  |  | *boxo* frizzy | *boxu* finger |
 | **U** | *buxa* bun (hair) |  |  |  | *buxu* bald spot, bald |
 
-**Longer words:** *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave, *bexibi* hairdresser, *bexidu* lock of hair, *bexipano* dandruff, *bexipludi* to remove body hair, hair removal, *bexise* shampoo, *bexiseki* hairstyle, *bexisi* hair clip, *bexiso* conditioner, *bexisu* hair dye, *bexivavo* tweezers, *bexivoni* velvet, *boxugori* plucked instrument, *boxugorivi* fingering, fingerpicking, *boxuplebru* to fingerpick, *boxuplirba* to scratch, *boxupriko* nail polish, *boxuprikobi* manicurist, *boxuse* thumb, *boxuso* ring finger, *boxusu* little finger, pinky, *boxuvaso* nail clipper, nail clippers, *boxuvi* to scratch an itch, *boxuvoni* crochet.
+**Longer words:** *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave, *bexibi* hairdresser, *bexidu* lock of hair, *bexipano* dandruff, *bexipludi* to remove body hair, hair removal, *bexise* shampoo, *bexiseki* hairstyle, *bexisi* hair clip, *bexiso* conditioner, *bexisu* hair dye, *bexivavo* tweezers, *bexivoni* velvet, *boxudave* drag, *boxudavevi* to drag, *boxugori* plucked instrument, *boxugorivi* fingering, fingerpicking, *boxuplebru* to fingerpick, *boxuplirba* to scratch, *boxupriko* nail polish, *boxuprikobi* manicurist, *boxuse* thumb, *boxuso* ring finger, *boxusu* little finger, pinky, *boxuvaso* nail clipper, nail clippers, *boxuvi* to scratch an itch, *boxuvoni* crochet.
 
 ## B-Y: Layers and fluids of the body
 
@@ -252,7 +252,7 @@ Person and depth.
 | **O** |  | *boye* to cry, to weep | *boyi* muscle | *boyo* to sweat |  |
 | **U** | *buya* fat (substance) | *buye* skin |  |  | *buyu* to drool |
 
-**Longer words:** *bayavi* to water (eyes), *bayobeha* arthritis, *bayoberi* orthopedist, *bayopluvi* to fracture, *bayosike* X-ray, *bayotoli* fracture, *bayuvi* to spit, *beyabeha* anemia, *beyadave* artery, *beyadevi* blood vessel, *beyanesu* blood pressure, *beyanesura* high blood pressure, *beyaplisa* to bleed, *beyaproda* leech, *beyapule* cholesterol, *beyaru* tick (animal), *beyasi* sanitary pad, *beyati* menstruation, menstrual period, *beyavolu* capillary, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *biyoberi* neurologist, *boyibera* physical therapy, physiotherapy, *boyitoli* cramp, *buyeberi* dermatologist, *buyebeya* bruise, *buyeboru* chickenpox, *buyebure* cosmetic, *buyegeba* swelling, *buyegebavi* to swell, *buyepilo* sweat, *buyepilosi* deodorant, *buyepogi* itch, *buyesa* blister, *buyesase* scar, *buyeseki* tattoo, *buyesi* callus, *buyesu* wart, *buyevi* to peel, *buyevibe* underwear, *buyevobi* panties, *buyevolu* suture, stitches, *buyevoluvi* to suture.
+**Longer words:** *bayavi* to water (eyes), *bayobeha* arthritis, *bayoberi* orthopedist, *bayopluvi* to fracture, *bayosike* X-ray, *bayotoli* fracture, *bayuvi* to spit, *beyabeha* anemia, *beyadave* artery, *beyadevi* blood vessel, *beyanesu* blood pressure, *beyanesura* high blood pressure, *beyaplisa* to bleed, *beyaproda* leech, *beyapule* cholesterol, *beyaru* tick (animal), *beyasi* sanitary pad, *beyati* menstruation, menstrual period, *beyavolu* capillary, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *biyoberi* neurologist, *biyokena* neural network, *boyibera* physical therapy, physiotherapy, *boyitoli* cramp, *buyeberi* dermatologist, *buyebeya* bruise, *buyeboru* chickenpox, *buyebure* cosmetic, *buyegeba* swelling, *buyegebavi* to swell, *buyepilo* sweat, *buyepilosi* deodorant, *buyepogi* itch, *buyesa* blister, *buyesase* scar, *buyeseki* tattoo, *buyesi* callus, *buyesu* wart, *buyevi* to peel, *buyevibe* underwear, *buyevobi* panties, *buyevolu* suture, stitches, *buyevoluvi* to suture.
 
 ## B-Z: Movement in air and water
 

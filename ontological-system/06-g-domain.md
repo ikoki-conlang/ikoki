@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ Rhythm and feeling.
 | **O** | *goma* dance | *gome* excursion |  | *gomo* to go for an outing |  |
 | **U** | *guma* kite |  | *gumi* doll | *gumo* toy | *gumu* spinning top |
 
-**Longer words:** *gamibi* tourist, *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimedoya* board (for games), *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimeti* play, move, *gimetine* round (of a tournament), *gimevi* to play (a game), *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gimusa* starter (player), *gimusu* substitute, *gomabi* dancer, *gomadi* nightclub, *gomagemi* ball (dance), *gomageru* samba, *gomoti* outing, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
+**Longer words:** *gamibi* tourist, *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimedoya* board (for games), *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimeprotu* glitch, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimeti* play, move, *gimetine* round (of a tournament), *gimevi* to play (a game), *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gimusa* starter (player), *gimusu* substitute, *gomabi* dancer, *gomadi* nightclub, *gomagemi* ball (dance), *gomageru* samba, *gomoti* outing, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
 
 ## G-G: Musical instruments
 

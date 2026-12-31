@@ -15,7 +15,7 @@
 | Himi opi di mizova bito. | それについての判断が人の心を乱します。 |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | 賢い人は起こることを望みます。望むことが起こるのを待ちません。 |
 | Da gi meza. | これが運命への愛です。 |
-| Pi tuza, bi komivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 |
+| Pi tuza, bi bibesekivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 |
 | Oribo hu gi mozu: di gi nasu pa dari. | 死は悪ではありません：自然の一部です。 |
 | Abihu gi ufu moza. Enisi gi mozi. | 徳だけが善です。残りはどちらでもないものです。 |
@@ -80,26 +80,26 @@
 | ikoki | 日本語 |
 |---|---|
 | Hu ake kakivi, lo kre kime. | プログラミングはできませんが、アイデアがあります。 |
-| Ba iko keta pu kute. | AIエージェントにプロンプトを書きます。 |
+| Ba iko kunohike pu vimokuno. | AIエージェントにプロンプトを書きます。 |
 | Di aiyo koni, la ba gikuvi. | それがコードを作り、私がテストします。 |
 | Kanekoni kokevi. | プログラムが固まります。 |
-| Ba afaluvi koki, la opu di pi heki. | バグをコピーして、チャットに貼りつけます。 |
-| Kute idu koki, la ivu di. | AIエージェントがバグを見つけて、直します。 |
+| Ba afaluvi koniprotu, la opu di pi haku. | バグをコピーして、チャットに貼りつけます。 |
+| Vimokuno idu koniprotu, la ivu di. | AIエージェントがバグを見つけて、直します。 |
 | Ti, kanekoni gevovi. | 今、プログラムは動きます。 |
 | Ba avu uno afaluse. | 私はバックアップをとります。 |
-| Kemu: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 |
+| Kemoti: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 |
 | Alu da, ba kla gekovi hori. | だから、私はいつも結果を確かめます。 |
 
 ## デジタルの安全 · Kixi
 
 | ikoki | 日本語 |
 |---|---|
-| Mu kexivi pi upifa koli. | 知らないリンクをクリックしないで。 |
-| Duha hu emo kenu epo kisosu. | 銀行はメッセージでパスワードを聞きません。 |
+| Mu kexovi pi upifa kenadave. | 知らないリンクをクリックしないで。 |
+| Duha hu emo herikuho epo kisosu. | 銀行はメッセージでパスワードを聞きません。 |
 | Li kisosu kre igo, da dri gi koxo. | 急がせるメッセージは、詐欺かもしれません。 |
-| Kro asixu kenu, ulifa pi na uno kene. | 長くて、サイトごとに違うパスワードを使って。 |
-| Kilevi kalo la kane. | 電話とコンピューターを更新して。 |
-| Li nim kixuvi kane, aifu kenu. | だれかがコンピューターに侵入したら、パスワードを変えて。 |
+| Kro asixu herikuho, ulifa pi na uno kene. | 長くて、サイトごとに違うパスワードを使って。 |
+| Egikonivi kalo la kane. | 電話とコンピューターを更新して。 |
+| Li nim kixuvi kane, aifu herikuho. | だれかがコンピューターに侵入したら、パスワードを変えて。 |
 
 ## 空 · Dora
 
@@ -149,7 +149,7 @@
 | Ba aisu nitu zos dosunema. | サポートの下に損切りを置きます。 |
 | Nema eyi: da to gi uvinemasu. | 価格が戻ります：だましのブレイクアウトでした。 |
 | Nitu usa nati. | 損切りで取引が閉じます。 |
-| Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 |
+| Ba udi uno nihi, ale kapokime. | 計画どおり、一パーセント失います。 |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 |
 
 ## 和声 · Prekunuso

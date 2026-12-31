@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · Español · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 ## Visión general
 
@@ -61,7 +61,7 @@ Aquí está K-K, conocimiento: los programas, del mayor al menor.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *kake* biblioteca de código | *kaki* software | *kako* función de código | *kaku* línea de código |
+| **A** | *kaka* framework | *konivuso* biblioteca de código | *kaki* software | *konivosu* función de código | *kaku* línea de código |
 
 Tres pruebas deciden si una fila es buena:
 

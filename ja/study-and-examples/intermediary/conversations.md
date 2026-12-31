@@ -66,7 +66,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Be kimo ke, opi da soku? | この映画をどう思いますか？ |
+| Be kima ke, opi da soku? | この映画をどう思いますか？ |
 | Bi gi so ne asixu, lo akiru. | 長すぎますが、美しいです。 |
 | Ba eha. Ifa one gi fa afimu pa na. | そうは思いません。最後の半分がいちばんいいです。 |
 | Ku? | どうしてですか？ |
@@ -142,7 +142,7 @@
 | Afimu eto. Kre atrihi. | こんばんは。予約があります。 |
 | Bem kohi gi ke? | お名前は何ですか？ |
 | Uku dumo kre kena pe volu? | 部屋に無線LANはありますか？ |
-| Ha. Kenu gi pi kopo. | はい。パスワードはカードにあります。 |
+| Ha. Herikuho gi pi kopo. | はい。パスワードはカードにあります。 |
 | Mi atrivi uno fe eto. | もう一泊予約したいです。 |
 | Dimekopi to ita. | トイレットペーパーがなくなりました。 |
 
@@ -347,7 +347,7 @@
 | Bam kopo pa nuya hu gevovi. | デビットカードが使えません。 |
 | Uku kre bem kohikopi? | 身分証明書はありますか？ |
 | Ha. La ba mi nuyahi. | はい。取引明細書もほしいです。 |
-| Ada di gi. Kemu po uriha koha la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
+| Ada di gi. Kemoti po uriha koha la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
 
 ## 国語の授業で
 
@@ -355,7 +355,7 @@
 |---|---|
 | Ada ine hasu. | ここにコンマが足りません。 |
 | La pi ita pa kuhonuso? | 文の終わりは？ |
-| Hesu, alu di gi hike. | 疑問符です。質問だからです。 |
+| Hikesodi, alu di gi hike. | 疑問符です。質問だからです。 |
 | Da kuho kre une osivo kehu la uni oviso kehu. | この単語には母音が三つ、子音が二つあります。 |
 | Oki ve uno kuhonusosa. | 最初の段落を読んでください。 |
 
@@ -365,7 +365,7 @@
 |---|---|
 | Hu aki bam kenakohi. | ユーザー名を思い出せません。 |
 | Avu sukosike. | スクリーンショットを撮ってください。 |
-| Usa de kaxesu. | そのタブを閉じてください。 |
+| Usa de sukodatosu. | そのタブを閉じてください。 |
 | Ba gle usiba kaxi. | ダークモードが好きです。 |
 | Vuka emu vukasu. | プリンターにはインクカートリッジが必要です。 |
 | Uku abo te avu sokukalo? | ビデオ通話をしましょうか？ |
@@ -390,7 +390,7 @@
 | Te gihivi di. | 調律します。 |
 | Uku kre gonesu? | ギターのピックはありますか？ |
 | Geno kre ufu uno vela. | ビリンバウの弦は一本だけです。 |
-| Bam balo irko utifa kulesi. | 祖父は古いレコードを持っています。 |
+| Bam balo irko utifa kulusi. | 祖父は古いレコードを持っています。 |
 | Bu behi dabegeru. | みんなが国歌を歌います。 |
 
 ## 選手権で

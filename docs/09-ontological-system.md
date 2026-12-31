@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md) · [日本語](../ja/docs/09-ontological-system.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 ## Overview
 
@@ -61,7 +61,7 @@ Here is K-K, knowledge: programs, from the largest to the smallest.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *kake* code library | *kaki* software | *kako* function (code) | *kaku* line of code |
+| **A** | *kaka* framework | *konivuso* code library | *kaki* software | *konivosu* function (code) | *kaku* line of code |
 
 Three tests decide whether a row is good:
 

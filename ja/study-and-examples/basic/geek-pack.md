@@ -46,7 +46,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *safivi* | 顔を赤らめる |
 | *amizubi* | 片思いの相手、気になる人 |
 | *iretu* | 昼寝 |
-| *kebibu* | ちびキャラ |
+| *kovubotu* | ちびキャラ |
 | *sufa* | ピンク |
 | *zedi* | 星 |
 | *pramu* | あめ |
@@ -59,28 +59,28 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *sevo* | 漫画 |
 | *sekikezi* | コミック |
 | *seve* | カートゥーン（西洋アニメ） |
-| *kebi* | 登場人物 |
-| *keba* | ヒーロー |
+| *kovubito* | 登場人物 |
+| *kiba* | ヒーロー |
 | *kebe* | 主人公 |
-| *kebu* | 悪役 |
+| *sepabito* | 悪役 |
 | *kebo* | 脇役 |
 | *kobe* | エピソード、話 |
-| *koba* | シーズン（番組の） |
-| *kebihi* | 声優の演技、吹き替え |
+| *kobesa* | シーズン（番組の） |
+| *kovuhuko* | 声優の演技、吹き替え |
 | *sokugori* | サウンドトラック |
-| *kobihi* | ネタバレ |
+| *kobehi* | ネタバレ |
 | *luha* | オタク |
 | *luhasu* | ギーク |
-| *lohi* | ファン |
+| *lohebi* | ファン |
 | *luhu* | 新人、初心者（趣味の） |
 | *siva* | コスプレ |
 | *komuseki* | ファンアート |
 | *komukezi* | 二次創作小説 |
 | *sivu* | ミーム（ネットの） |
 | *luhadi* | 同人イベント、コンベンション |
-| *lohisi* | グッズ（ファン向けの） |
+| *lohesi* | グッズ（ファン向けの） |
 | *vonibexi* | かつら |
-| *amizu kebi* | 推しキャラ、嫁・旦那（オタク用語） |
+| *amizu kovubito* | 推しキャラ、嫁・旦那（オタク用語） |
 | *ehehe* | ははは、笑（ネット用語） |
 | *prifisa* | ラーメン |
 | *prefasu* | 寿司 |
@@ -170,8 +170,8 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *ifu* | 勝つ |
 | *ufi* | 負ける |
 | *kinavu* | ラグ、遅延（通信の） |
-| *koki* | バグ |
-| *kokisu* | グリッチ、一瞬の乱れ |
+| *koniprotu* | バグ |
+| *gimeprotu* | グリッチ、一瞬の乱れ |
 | *liya* | ライブ配信 |
 | *mesiseki* | 絵文字、スタンプ |
 | *heko* | おしゃべり |
@@ -185,7 +185,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *lozikezi* | ハイファンタジー |
 | *omakezi* | ホラー |
 | *kabu* | 日常系 |
-| *kebaba* | スーパーヒーロー |
+| *kibaba* | スーパーヒーロー |
 | *kuri* | 神話、伝説 |
 | *ve kuri* | 伝説の |
 | *kuno* | ロボット |
@@ -196,7 +196,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *tinevade* | 時間旅行、タイムトラベル |
 | *deba* | 世界 |
 | *dara* | 宇宙 |
-| *komi* | 想像力 |
+| *bibeseki* | 想像力 |
 
 ## 文
 
@@ -205,7 +205,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | Da prixe gi alalu! | この猫は最高にかわいい！ |
 | Bam prixetu gi alelu. | 私の子猫はとてもかわいいです。 |
 | Ba gle sekisoku la sevo. | 私はアニメとまんがが好きです。 |
-| Mu eko kobihi! | ネタバレ禁止！ |
+| Mu eko kobehi! | ネタバレ禁止！ |
 | Abo emu irobi. | 私たちにはヒーラーが必要です。 |
 | Viri kre vero la ovasi. | 戦士は剣と盾を持っています。 |
 | Lozebi hu kre lozeri. | 魔法使いにはマナがありません。 |

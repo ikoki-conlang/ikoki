@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debakeyi* physics, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *dobivido* streetcar, tram, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debakena* internet, *debakenasi* web browser, browser, *debakeyi* physics, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *dobivido* streetcar, tram, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -140,7 +140,7 @@ Place and making.
 | **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
 | **O** |  |  |  |  | *dovu* bridge |
 
-**Longer words:** *davedu* road shoulder, *devigemi* carnival, *devigube* skateboarding, skateboard, *devimabo* protest march, *devizare* traffic light, *divuvi* to block.
+**Longer words:** *davedu* road shoulder, *devigemi* carnival, *devigube* skateboarding, skateboard, *devikihe* slang, *devimabo* protest march, *devizare* traffic light, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -168,7 +168,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *desibi* doorman, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disopedi* property, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosunema* price support, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *desibi* doorman, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disopedi* property, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosukime* premise, *dosunema* price support, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -218,7 +218,7 @@ Place and links.
 | **O** | *dola* front |  |  |  | *dolu* back (reverse side) |
 | **U** | *dula* distance |  |  |  |  |
 
-**Longer words:** *delari* crab, *dilihi* coordinate, *dilivi* to locate.
+**Longer words:** *delakime* bias, *delari* crab, *dilihi* coordinate, *dilivi* to locate.
 
 ## D-X: Farm
 

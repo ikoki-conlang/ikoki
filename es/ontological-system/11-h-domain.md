@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -53,13 +53,13 @@ Habla y conocimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* interrogatorio | *hake* cuestionario |  |  |  |
-| **E** | *heka* polémica | *heke* diálogo | *heki* conversación | *heko* charla | *heku* cuchicheo |
+| **A** | *haka* interrogatorio |  |  |  | *haku* conversación |
+| **E** |  | *heke* diálogo |  | *heko* charla |  |
 | **I** | *hika* grito | *hike* pregunta, cuestión |  |  | *hiku* murmullo, susurro |
-| **O** | *hoka* oratoria |  | *hoki* lenguaje | *hoko* acento (al hablar) | *hoku* jerga |
+| **O** |  |  |  | *hoko* acento (al hablar) |  |
 | **U** |  |  | *huki* respuesta | *huko* voz |  |
 
-**Palabras más largas:** *hekivi* dialogar, *hikehi* encuesta (de opinión), *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukosa* megáfono, *hukoveyu* clave de do, *hukovosu* micrófono.
+**Palabras más largas:** *hakuvi* dialogar, *hikehi* encuesta (de opinión), *hikekopi* cuestionario, *hikesodi* signo de interrogación, *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukodave* canal, *hukodavevi* transmitir, *hukokeyi* oratoria, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukosa* megáfono, *hukoveyu* clave de do, *hukovosu* micrófono, *hukovulo* comillas.
 
 ## H-B: Quién habla en el tribunal
 
@@ -121,7 +121,7 @@ Habla y vida.
 | **O** | *hora* corregir | *hore* precisión | *hori* resultado | *horo* desliz |  |
 | **U** | *hura* revelación | *hure* confesión | *huri* caso | *huro* disfraz (engaño) | *huru* fraude |
 
-**Palabras más largas:** *heribi* polizón, *heribosi* espía, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *heriname* soborno, *herinamevi* sobornar, *herisi* oculto, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
+**Palabras más largas:** *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *herisi* oculto, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
 
 ## H-S: Gramática
 
@@ -129,9 +129,10 @@ Habla y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hasa* punto final | *hase* punto y coma |  |  | *hasu* coma (el signo) |
-| **E** | *hesa* signo de exclamación |  | *hesi* comillas |  | *hesu* signo de interrogación |
-| **O** | *hosa* verbo | *hose* adverbio | *hosi* gramática | *hoso* adjetivo | *hosu* sustantivo |
+| **A** | *hasa* punto final |  |  |  | *hasu* coma (el signo) |
+| **O** |  | *hose* adverbio |  | *hoso* adjetivo |  |
+
+**Palabras más largas:** *hasusa* punto y coma.
 
 ## H-F: Con qué fuerza se afirma
 
@@ -217,13 +218,13 @@ Habla y altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haza* axioma | *haze* premisa | *hazi* proposición | *hazo* inferencia | *hazu* corolario |
-| **E** | *heza* deducción |  | *hezi* razonamiento | *hezo* analogía | *hezu* inducción |
+| **A** | *haza* axioma |  | *hazi* proposición |  | *hazu* corolario |
+| **E** |  |  |  | *hezo* analogía |  |
 | **I** | *hiza* tesis |  | *hizi* síntesis |  | *hizu* antítesis |
-| **O** | *hoza* coherencia |  | *hozi* dialéctica | *hozo* paradoja | *hozu* falacia |
+| **O** |  |  |  | *hozo* paradoja |  |
 | **U** | *huza* teorema |  | *huzi* demostración matemática |  | *huzu* conjetura matemática |
 
-**Palabras más largas:** *hezavi* deducir, *hezuvi* inducir (por razonamiento), *hizivi* sintetizar.
+**Palabras más largas:** *hizivi* sintetizar.
 
 ## Contrarios con H
 

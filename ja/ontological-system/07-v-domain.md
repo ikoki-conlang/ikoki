@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -102,7 +102,7 @@ _バージョン0.069a_
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス |  |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vemikopi* 株、株式、*vemivoma* 実業家、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vimotine* 一日の行程、旅程、*vimovoma* 課長、マネージャー、*vumeda* ギルド、*vumegube* リレー。
+**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vemikopi* 株、株式、*vemiseki* ロゴ、*vemivoma* 実業家、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimokuno* AIエージェント、*vimonuso* 委員会、*vimoplikebi* 見習い、*vimotine* 一日の行程、旅程、*vimovoma* 課長、マネージャー、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 
@@ -158,7 +158,7 @@ _バージョン0.069a_
 | **O** |  |  | *vosi* 皿 | *voso* 箸 | *vosu* 機械 |
 | **U** | *vusa* バケツ |  |  | *vuso* 箱 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasopluvi* 刻む、*vasoseki* 版画、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*viseru* スプーン、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosiprebi* 洗剤、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusoki* 入れ物、*vusosa* 木箱。
+**もっと長い単語：** *vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasokuho* 批判、*vasopluvi* 刻む、*vasoseki* 版画、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*viseru* スプーン、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosiprebi* 洗剤、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusoki* 入れ物、*vusosa* 木箱。
 
 ## V-F：職務
 
@@ -212,7 +212,7 @@ _バージョン0.069a_
 | **O** |  | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート |  | *vudu* 停留所 |
 
-**もっと長い単語：** *vadebi* 乗客、*vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vedabi* パイロット、操縦士、*vedavoma* 機長、*vidodi* 車庫、ガレージ、*vidohuko* クラクション、*vidohukovi* クラクションを鳴らす、*vidopide* フロントガラス、*vidopule* ガソリン、*vidosoka* バックミラー、*vidosuko* ダッシュボード、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vidozare* ヘッドライト、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
+**もっと長い単語：** *vadebi* 乗客、*vadekezi* 冒険もの、*vadekezibi* 冒険者、*vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vedabi* パイロット、操縦士、*vedavoma* 機長、*vidodi* 車庫、ガレージ、*vidohuko* クラクション、*vidohukovi* クラクションを鳴らす、*vidopide* フロントガラス、*vidopule* ガソリン、*vidosoka* バックミラー、*vidosuko* ダッシュボード、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vidozare* ヘッドライト、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
 
 ## V-L：糸・宝石・かばん
 
@@ -226,7 +226,7 @@ _バージョン0.069a_
 | **O** |  | *vole* リュックサック |  | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン |  | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velanoki* 巻き尺、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevaho* 注射器、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velanoki* 巻き尺、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
 
 ## V-X：衣装と織物
 
@@ -247,8 +247,8 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaya* メス（手術の） | *vaye* 注射器 | *vayi* 医療器具 | *vayo* カテーテル | *vayu* 体温計、温度計 |
-| **E** | *veya* 担架 | *veye* 車いす |  | *veyo* 松葉づえ | *veyu* 鍵 |
+| **A** | *vaya* メス（手術の） |  | *vayi* 医療器具 |  | *vayu* 体温計、温度計 |
+| **E** |  | *veye* 車いす |  | *veyo* 松葉づえ | *veyu* 鍵 |
 | **I** | *viya* 望遠鏡 |  | *viyi* 顕微鏡 |  | *viyu* レンズ |
 | **O** | *voya* ドライヤー | *voye* かみそり |  |  |  |
 | **U** |  |  |  |  | *vuyu* つえ |

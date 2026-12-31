@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -53,13 +53,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* 尋問 | *hake* アンケート |  |  |  |
-| **E** | *heka* 論争 | *heke* 対話 | *heki* 会話 | *heko* おしゃべり | *heku* ささやき |
+| **A** | *haka* 尋問 |  |  |  | *haku* 会話 |
+| **E** |  | *heke* 対話 |  | *heko* おしゃべり |  |
 | **I** | *hika* 叫び声 | *hike* 質問 |  |  | *hiku* つぶやき、ささやき声 |
-| **O** | *hoka* 雄弁術 |  | *hoki* 話し方 | *hoko* なまり | *hoku* スラング、俗語 |
+| **O** |  |  |  | *hoko* なまり |  |
 | **U** |  |  | *huki* 答え | *huko* 声 |  |
 
-**もっと長い単語：** *hekivi* 対話する、*hikehi* 世論調査、*hikevi* 尋問する、*hikuku* のどを鳴らす（猫が）、*hukobi* 声優、*hukodame* 講堂、*hukokiso* 留守番電話、ボイスメッセージ、*hukonuso* 合唱団、*hukoplehe* 大笑いする、*hukoplilgi* ぶつぶつ言う、*hukoplilgibi* 気難しい人、*hukosa* メガホン、*hukoveyu* ハ音記号、*hukovosu* マイク。
+**もっと長い単語：** *hakuvi* 対話する、*hikehi* 世論調査、*hikekopi* アンケート、*hikesodi* 疑問符、*hikevi* 尋問する、*hikuku* のどを鳴らす（猫が）、*hukobi* 声優、*hukodame* 講堂、*hukodave* チャンネル、水路、*hukodavevi* 放送する、伝送する、*hukokeyi* 雄弁術、*hukokiso* 留守番電話、ボイスメッセージ、*hukonuso* 合唱団、*hukoplehe* 大笑いする、*hukoplilgi* ぶつぶつ言う、*hukoplilgibi* 気難しい人、*hukosa* メガホン、*hukoveyu* ハ音記号、*hukovosu* マイク、*hukovulo* 引用符、かぎかっこ。
 
 ## H-B：法廷で話す人
 
@@ -121,7 +121,7 @@ _バージョン0.069a_
 | **O** | *hora* 訂正する、直す | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
 | **U** | *hura* 啓示、暴露 | *hure* 告白、白状 | *huri* 事例、件 | *huro* 変装、見せかけ | *huru* 詐欺、不正 |
 
-**もっと長い単語：** *heribi* 密航者、*heribosi* スパイ、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*heriname* わいろ、*herinamevi* わいろを渡す、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
+**もっと長い単語：** *heribi* 密航者、*heribosi* スパイ、*heribuso* トリック、仕掛け、*heribusobi* 手品師、*heribusovi* からかう、いたずらする、*herihuko* ささやき、*herikime* なぞなぞ、難問、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*herikuho* パスワード、*heriname* わいろ、*herinamevi* わいろを渡す、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
 
 ## H-S：文法
 
@@ -129,9 +129,10 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hasa* 終止符、句点 | *hase* セミコロン |  |  | *hasu* コンマ、読点 |
-| **E** | *hesa* 感嘆符 |  | *hesi* 引用符、かぎかっこ |  | *hesu* 疑問符 |
-| **O** | *hosa* 動詞 | *hose* 副詞 | *hosi* 文法 | *hoso* 形容詞 | *hosu* 名詞 |
+| **A** | *hasa* 終止符、句点 |  |  |  | *hasu* コンマ、読点 |
+| **O** |  | *hose* 副詞 |  | *hoso* 形容詞 |  |
+
+**もっと長い単語：** *hasusa* セミコロン。
 
 ## H-F：どのくらい言い切るか
 
@@ -217,13 +218,13 @@ _バージョン0.069a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haza* 公理 | *haze* 前提 | *hazi* 命題 | *hazo* 推論 | *hazu* 系（数学） |
-| **E** | *heza* 演繹 |  | *hezi* 推論 | *hezo* 類推 | *hezu* 帰納 |
+| **A** | *haza* 公理 |  | *hazi* 命題 |  | *hazu* 系（数学） |
+| **E** |  |  |  | *hezo* 類推 |  |
 | **I** | *hiza* 正（テーゼ） |  | *hizi* 合（ジンテーゼ） |  | *hizu* 反（アンチテーゼ） |
-| **O** | *hoza* 一貫性 |  | *hozi* 弁証法 | *hozo* 逆説 | *hozu* 詭弁 |
+| **O** |  |  |  | *hozo* 逆説、パラドックス |  |
 | **U** | *huza* 定理 |  | *huzi* 数学の証明 |  | *huzu* 予想（数学） |
 
-**もっと長い単語：** *hezavi* 演繹する、*hezuvi* 帰納する、*hizivi* 総合する。
+**もっと長い単語：** *hizivi* 総合する。
 
 ## Hのある反対語
 

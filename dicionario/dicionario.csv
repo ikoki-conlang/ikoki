@@ -986,7 +986,7 @@ kamuvi,significar,Escrita e estudo,kamu,significado + ação,to mean,Writing and
 kahevi,estudar,Escrita e estudo,kahe,livro + ação,to study,Writing and study,estudiar,勉強する、研究する
 kisovi,enviar,Escrita e estudo,kiso,carta + ação,to send,Writing and study,enviar,送る
 kezivi,"contar, narrar",Escrita e estudo,kezi,ação da história,"to tell, to narrate",Writing and study,"contar, narrar",物語る
-kola,internet,Mundo digital,,,internet,Digital world,internet,インターネット
+debakena,internet,Mundo digital,deba,mundo + rede,internet,Digital world,internet,インターネット
 kalo,"telefone, celular",Mundo digital,,,"telephone, cell phone",Digital world,"teléfono, celular",電話、携帯電話
 kana,inteligência artificial,Tecnologia,,,artificial intelligence,Technology,inteligencia artificial,人工知能
 kuno,robô,Tecnologia,,,robot,Technology,robot,ロボット
@@ -995,13 +995,13 @@ koni,código,Tecnologia,,,code,Technology,código,コード
 kanu,vírus de computador,Tecnologia,,,computer virus,Technology,virus de computadora,コンピューターウイルス
 kena,rede,Tecnologia,,,network,Technology,red,ネットワーク
 kene,site,Tecnologia,,,website,Technology,sitio web,ウェブサイト
-keni,arquivo,Tecnologia,,,file,Technology,archivo,ファイル
+kanekopi,arquivo,Tecnologia,kane,computador + papel,file,Technology,archivo,ファイル
 keno,pasta,Tecnologia,,,folder,Technology,carpeta (de archivos),フォルダー
-kenu,senha,Tecnologia,,,password,Technology,contraseña,パスワード
+herikuho,senha,Tecnologia,heri,segredo + palavra,password,Technology,contraseña,パスワード
 kina,servidor,Tecnologia,,,server,Technology,servidor,サーバー
-kine,teclado,Tecnologia,,,keyboard,Technology,teclado,キーボード
+kehudoya,teclado,Tecnologia,kehu,letra + mesa,keyboard,Technology,teclado,キーボード
 kini,"dado, informação digital",Tecnologia,,,data,Technology,"dato, información digital",データ
-kino,mouse,Tecnologia,,,computer mouse,Technology,"ratón (de computadora), mouse",マウス（パソコンの）
+kanepreti,mouse,Tecnologia,kane,computador + rato,computer mouse,Technology,"ratón (de computadora), mouse",マウス（パソコンの）
 kinu,botão,Tecnologia,,,button (key),Technology,botón,キー、ボタン
 viko,eletricidade,Aparelhos,,,electricity,Devices,electricidad,電気
 vikovuso,bateria,Aparelhos,viko,eletricidade + caixa,battery,Devices,batería,電池、バッテリー
@@ -1186,26 +1186,26 @@ hexevi,roubar,Crime,hexe,ação do roubo,"to steal, to rob",Crime,robar,盗む�
 iravi,matar,Crime,ira,morte + ação,to kill,Crime,matar,殺す
 haxuvi,ameaçar,Crime,haxu,ação da ameaça,to threaten,Crime,amenazar,脅す
 laha,"imprensa, mídia",Comunicação,,,"press, media",Communication,"prensa, medios",報道機関、メディア
-lahe,canal,Comunicação,,,"channel, canal",Communication,canal,チャンネル、水路
+hukodave,canal,Comunicação,huko,voz + caminho,"channel, canal",Communication,canal,チャンネル、水路
 lahi,comunicação,Comunicação,,,communication,Communication,comunicación,通信、コミュニケーション
-laho,entrevista,Comunicação,,,interview,Communication,entrevista,インタビュー
+kohahike,entrevista,Comunicação,koha,notícia + pergunta,interview,Communication,entrevista,インタビュー
 lahu,recado,Comunicação,,,message (to pass on),Communication,recado,ことづて
-leha,discurso,Comunicação,,,speech,Communication,discurso,演説
+lehesa,discurso,Comunicação,lehe,palestra + objeto grande,speech,Communication,discurso,演説
 lehe,palestra,Comunicação,,,"lecture, talk",Communication,"charla, conferencia",講演、講義
-lehi,apresentação,Comunicação,,,presentation,Communication,presentación,発表、プレゼン
+lehesi,apresentação,Comunicação,lehe,palestra + coisa,presentation,Communication,presentación,発表、プレゼン
 leho,anúncio,Comunicação,,,"advertisement, announcement",Communication,anuncio,広告、お知らせ
-lehu,lema,Comunicação,,,motto,Communication,lema,標語
+lehosu,lema,Comunicação,leho,anúncio + objeto pequeno,motto,Communication,lema,標語
 liha,fama,Comunicação,,,fame,Communication,fama,名声
-lihe,popularidade,Comunicação,,,popularity,Communication,popularidad,人気
+mabomesi,popularidade,Comunicação,mabo,povo + sentimento,popularity,Communication,popularidad,人気
 lihi,reputação,Comunicação,,,reputation,Communication,reputación,評判
-liho,crítica,Comunicação,,,criticism,Communication,crítica,批判
+vasokuho,crítica,Comunicação,vaso,faca + palavra,criticism,Communication,crítica,批判
 lihu,escândalo,Comunicação,,,scandal,Communication,escándalo,スキャンダル
-loha,"público, audiência",Comunicação,,,"audience, public",Communication,"público, audiencia",観衆、世間
+lohesa,"público, audiência",Comunicação,lohe,plateia + objeto grande,"audience, public",Communication,"público, audiencia",観衆、世間
 lohe,plateia,Comunicação,,,audience (in a theater),Communication,platea,客席の観客
-lohi,fã,Comunicação,,,"fan, admirer",Communication,fan,ファン
+lohebi,fã,Comunicação,lohe,plateia + pessoa,"fan, admirer",Communication,fan,ファン
 loho,ouvinte,Comunicação,,,listener,Communication,oyente,聞き手、リスナー
 lahivi,comunicar,Comunicação,lahi,ação da comunicação,to communicate,Communication,comunicar,伝える、連絡し合う
-lahovi,entrevistar,Comunicação,laho,ação da entrevista,to interview,Communication,entrevistar,インタビューする、面接する
+kohahikevi,entrevistar,Comunicação,koha,notícia + pergunta + ação,to interview,Communication,entrevistar,インタビューする、面接する
 lava,carreira,Carreira,,,career,Career,carrera profesional,経歴、キャリア
 vimodosa,promoção no trabalho,Carreira,vimo,trabalho + escada,promotion (at work),Career,ascenso (en el trabajo),昇進
 lavi,emprego,Carreira,,,"job, employment",Career,empleo,職、雇用
@@ -1254,29 +1254,29 @@ preso,café da manhã,Refeições,,,breakfast,Meals,desayuno,朝食
 prusa,petisco,Refeições,,,"appetizer, snack",Meals,"bocadillo, aperitivo",おつまみ、間食
 prisivi,fazer a refeição,Refeições,prisi,ação de refeição,to have a meal,Meals,comer (hacer una comida),食事をする
 laya,celebridade,Rede social,,,celebrity,Social media,celebridad,有名人
-laye,influenciador,Rede social,,,influencer,Social media,influencer,インフルエンサー
+kenavoma,influenciador,Rede social,kena,rede + chefe,influencer,Social media,influencer,インフルエンサー
 layi,perfil,Rede social,,,profile,Social media,perfil,プロフィール
-layo,usuário,Rede social,,,user,Social media,usuario,ユーザー
+kanebi,usuário,Rede social,kane,computador + pessoa,user,Social media,usuario,ユーザー
 layu,anônimo,Rede social,,,anonymous,Social media,anónimo,匿名の人
-keba,"herói, heroína",Telas,,,"hero, heroine",Screens,"héroe, heroína",ヒーロー
+kiba,"herói, heroína",Telas,,,"hero, heroine",Screens,"héroe, heroína",ヒーロー
 kebe,protagonista,Telas,,,protagonist,Screens,protagonista,主人公
-kebi,personagem,Telas,,,character,Screens,personaje,登場人物
+kovubito,personagem,Telas,kovu,teatro + pessoa,character,Screens,personaje,登場人物
 kebo,coadjuvante,Telas,,,supporting character,Screens,personaje secundario,脇役
-kebu,"vilão, vilã",Telas,,,villain,Screens,"villano, villana",悪役
+sepabito,"vilão, vilã",Telas,sepa,veneno + pessoa,villain,Screens,"villano, villana",悪役
 liya,transmissão ao vivo,Rede social,,,live stream,Social media,transmisión en vivo,ライブ配信
-liye,postagem,Rede social,,,post,Social media,"publicación (en redes), posteo",投稿
+kenakoha,postagem,Rede social,kena,rede + notícia,post,Social media,"publicación (en redes), posteo",投稿
 liyi,página de internet,Rede social,,,web page,Social media,página web,ウェブページ
-liyo,curtida,Rede social,,,like (online),Social media,me gusta (en redes),いいね
+kenamesi,curtida,Rede social,kena,rede + sentimento,like (online),Social media,me gusta (en redes),いいね
 liyu,notificação,Rede social,,,notification,Social media,notificación,通知
-koba,"temporada, de série",Telas,,,season (of a series),Screens,temporada (de serie),シーズン（番組の）
+kobesa,"temporada, de série",Telas,kobe,episódio + objeto grande,season (of a series),Screens,temporada (de serie),シーズン（番組の）
 kobe,episódio,Telas,,,episode,Screens,episodio,エピソード、話
-kobi,cena,Telas,,,scene,Screens,escena,場面、シーン
+kobesu,cena,Telas,kobe,episódio + objeto pequeno,scene,Screens,escena,場面、シーン
 kobo,trecho,Telas,,,excerpt,Screens,fragmento de una obra,抜粋
-kobu,legenda,Telas,,,subtitle,Screens,subtítulo,字幕
+sukokehu,legenda,Telas,suko,tela + letra,subtitle,Screens,subtítulo,字幕
 kuba,comédia,Telas,,,comedy,Screens,comedia,コメディー、喜劇
-kube,aventura,Telas,,,adventure,Screens,aventura,冒険もの
+vadekezi,aventura,Telas,vade,viagem + história,adventure,Screens,aventura,冒険もの
 kubi,"gênero, de história",Telas,,,genre (of story),Screens,género (de historia),ジャンル（物語の）
-kubo,drama,Telas,,,drama,Screens,drama,ドラマ
+mesikezi,drama,Telas,mesi,sentimento + história,drama,Screens,drama,ドラマ
 kubu,tragédia,Telas,,,tragedy,Screens,tragedia,悲劇
 laga,Natal,Celebrações,,,Christmas,Celebrations,Navidad,クリスマス
 tonugemi,Ano-Novo,Celebrações,tonu,ano + festa,New Year,Celebrations,Año Nuevo,正月、新年
@@ -1513,18 +1513,18 @@ buri,sintoma,Saúde,,,symptom,Health,síntoma,症状
 buyesase,cicatriz,Saúde,buye,pele + linha,scar,Health,cicatriz,傷あと
 kama,iluminação,Mente,,,enlightenment,Mind,iluminación (de la mente),悟り
 kami,compreensão,Mente,,,comprehension,Mind,comprensión,理解
-kamo,"compreender, entender",Mente,,,to understand,Mind,"comprender, entender",理解する、わかる
-kemi,percepção,Mente,,,perception,Mind,percepción,知覚
+kamivi,"compreender, entender",Mente,kami,compreensão + ação,to understand,Mind,"comprender, entender",理解する、わかる
+kemosi,percepção,Mente,kemo,perceber + coisa,perception,Mind,percepción,知覚
 kemo,perceber,Mente,,,"to notice, to perceive",Mind,"percibir, darse cuenta",気づく
-kemu,atenção,Mente,,,attention,Mind,atención,注意、注目
+kemoti,atenção,Mente,kemo,perceber + momento,attention,Mind,atención,注意、注目
 kime,ideia,Mente,,,idea,Mind,idea,考え、アイデア
 bibezare,razão,Mente,bibe,mente + luz,"reason, being right",Mind,razón,理性、言い分
-kimo,pensar,Mente,,,to think,Mind,pensar,考える
+kima,pensar,Mente,,,to think,Mind,pensar,考える
 kimu,pensamento,Mente,,,thought,Mind,pensamiento,思考
-komi,imaginação,Mente,,,imagination,Mind,imaginación,想像力
+bibeseki,imaginação,Mente,bibe,mente + desenho,imagination,Mind,imaginación,想像力
 komo,sonhar,Mente,,,to dream,Mind,soñar,夢を見る
 komu,sonho,Mente,,,dream,Mind,sueño (al dormir),夢
-kume,ilusão,Mente,,,illusion,Mind,ilusión,幻想、錯覚
+bibepoza,ilusão,Mente,bibe,mente + fumaça,illusion,Mind,ilusión,幻想、錯覚
 kumi,inconsciente,Mente,,,unconscious,Mind,inconsciente,無意識
 etibo,sono,Mente,,,"sleep, sleepiness",Mind,"sueño, ganas de dormir",眠り、眠気
 ogivi,paciência,Mente,ogi,o ato de esperar,patience,Mind,paciencia,忍耐、辛抱
@@ -1642,7 +1642,7 @@ ovasi,escudo,Militar,ova,objeto de defender,shield,Military,escudo,盾
 vago,arma,Governo,irba,objeto de machucar,weapon,Government,arma,武器
 kava,obra-prima,Cultura,,,masterpiece,Culture,obra maestra,傑作
 kavi,arte,Cultura,,,art,Culture,arte,芸術
-kavo,"obra de arte, quadro",Cultura,,,"work of art, painting",Culture,"obra de arte, cuadro",作品、絵
+kavisi,"obra de arte, quadro",Cultura,kavi,arte + coisa,"work of art, painting",Culture,"obra de arte, cuadro",作品、絵
 kavu,artista,Cultura,,,artist,Culture,artista,芸術家
 kivi,cultura,Cultura,,,culture,Culture,cultura,文化
 keyi,ciência,Ciência,,,science,Science,ciencia,科学
@@ -1746,7 +1746,7 @@ gimosi,carta de baralho,Lazer,gime,objeto do jogo,playing card,Leisure,carta (de
 gima,"partida, de jogo",Lazer,,,match (game),Leisure,partida (de juego),試合
 omesi,oferta,Comércio,ome,objeto de oferecer,special offer,Commerce,oferta,特売、セール
 saka,série,Imagem,,,series (show),Image,serie,連続ドラマ、シリーズ
-sake,cinema,Imagem,,,"cinema, movie theater",Image,cine,映画館
+sokudiso,cinema,Imagem,soku,filme + casa,"cinema, movie theater",Image,cine,映画館
 soku,filme,Imagem,,,"movie, film",Image,película,映画
 saku,"ator, atriz",Imagem,,,"actor, actress",Image,"actor, actriz",俳優
 suko,tela,Imagem,,,screen,Image,pantalla,画面
@@ -1781,7 +1781,7 @@ bexisi,presilha,"Corpo, pelos e cabelo",bexi,objeto de cabelo,hair clip,Body hai
 vonivi,vestir,Costura,voni,ação de tecido,"to dress, to wear",Sewing,vestir,着る、服を着せる
 voluvi,costurar,Roupa,volu,ação do fio,to sew,Clothes,coser,縫う
 hike,"pergunta, questão",Fala,,,question,Speech,"pregunta, cuestión",質問
-heki,conversa,Fala,,,"conversation, chat",Speech,conversación,会話
+haku,conversa,Fala,,,"conversation, chat",Speech,conversación,会話
 hika,grito,Fala,,,"shout, scream",Speech,grito,叫び声
 huko,voz,Fala,,,voice,Speech,voz,声
 hiku,"murmúrio, sussurro",Fala,,,"murmur, whisper",Speech,"murmullo, susurro",つぶやき、ささやき声
@@ -2090,28 +2090,28 @@ prugi,foca,Bichos do mato,,,seal (animal),Wild animals,foca,あざらし
 progo,pinguim,Bichos do mato,,,penguin,Wild animals,pingüino,ペンギン
 prugu,camarão,Bichos do mato,,,shrimp,Wild animals,camarón,えび
 kara,origem,Ideias,,,origin,Ideas,origen,起源
-kare,causa,Ideias,,,cause,Ideas,causa,原因
+prolakime,causa,Ideias,prola,raiz + ideia,cause,Ideas,causa,原因
 kari,motivo,Ideias,,,"motive, reason",Ideas,motivo,理由、動機
-karo,"propósito, objetivo",Ideias,,,"purpose, goal",Ideas,"propósito, objetivo",目的
+itakime,"propósito, objetivo",Ideias,ita,fim + ideia,"purpose, goal",Ideas,"propósito, objetivo",目的
 karu,consequência,Ideias,,,consequence,Ideas,consecuencia,帰結
 kura,"sistema, estrutura",Ideias,,,"system, structure",Ideas,"sistema, estructura",仕組み、体系、構造
 kere,modelo,Ideias,,,model,Ideas,modelo,モデル、手本
 kera,regra,Ideias,,,rule,Ideas,regla,規則、ルール
 kero,"método, maneira, modo",Ideias,,,"method, way, manner",Ideas,"método, manera, modo",方法、やり方
-keru,detalhe,Ideias,,,detail,Ideas,detalle,細部、詳細
+kimepano,detalhe,Ideias,kime,ideia + pó,detail,Ideas,detalle,細部、詳細
 kira,teoria,Ideias,,,theory,Ideas,teoría,理論
-kire,"plano, estratégia",Ideias,,,"plan, strategy",Ideas,"plan, estrategia",計画、戦略
+kapokime,"plano, estratégia",Ideias,kapo,mapa + ideia,"plan, strategy",Ideas,"plan, estrategia",計画、戦略
 kiri,conceito,Ideias,,,concept,Ideas,concepto,概念
-kiro,"tema, assunto",Ideias,,,"theme, subject",Ideas,"tema, asunto",テーマ、話題
+sodikime,"tema, assunto",Ideias,sodi,ponta + ideia,"theme, subject",Ideas,"tema, asunto",テーマ、話題
 kiru,hipótese,Ideias,,,hypothesis,Ideas,hipótesis,仮説
-kora,prioridade,Ideias,,,priority,Ideas,prioridad,優先
+unokime,prioridade,Ideias,uno,um + ideia,priority,Ideas,prioridad,優先
 kore,escolha,Ideias,,,choice,Ideas,elección (acto de elegir),選択
-kori,opção,Ideias,,,option,Ideas,opción,選択肢
+koresi,opção,Ideias,kore,escolha + coisa,option,Ideas,opción,選択肢
 koro,exceção,Ideias,,,exception,Ideas,excepción,例外
 eriko,mistério,Ideias,,,mystery,Ideas,misterio,謎、神秘
-kure,enigma,Ideias,,,"enigma, riddle",Ideas,enigma,なぞなぞ、難問
+herikime,enigma,Ideias,heri,segredo + ideia,"enigma, riddle",Ideas,enigma,なぞなぞ、難問
 kuri,"mito, lenda",Ideias,,,"myth, legend",Ideas,"mito, leyenda",神話、伝説
-kuro,truque,Ideias,,,trick,Ideas,truco,トリック、仕掛け
+heribuso,truque,Ideias,heri,segredo + mão,trick,Ideas,truco,トリック、仕掛け
 bede,cérebro,Corpo por dentro,,,brain,Inside the body,cerebro,脳
 bada,crânio,Corpo por dentro,,,skull,Inside the body,cráneo,頭蓋骨
 biyo,nervo,Corpo,,,nerve,Body,nervio,神経
@@ -2300,7 +2300,7 @@ one tona,meia hora,Expressão,,meia hora,half an hour,Expressions,media hora,三
 pranepule,azeite,Colheita,prane,fruta + óleo,olive oil,Harvest,aceite de oliva,オリーブオイル
 prutori,mariposa,Insetos,pruto,vida de borboleta,moth,Insects,polilla,蛾
 tuzasu,orvalho,Clima,tuza,manhã + objeto pequeno,dew,Climate,rocío,露、朝露
-siko,entalhar,Imagem,,,to carve,Image,tallar,彫る
+pabesekivi,entalhar,Imagem,pabe,madeira + desenho + ação,to carve,Image,tallar,彫る
 siku,"entalhador, escultor",Imagem,,,"carver, sculptor",Image,"tallador, escultor",彫刻家
 prativi,formigar,Ações do corpo,prati,ação de formiga,to tingle,Actions of the body,hormiguear,しびれる、ちくちくする
 velanoki,"fita métrica, trena",Medida,vela,corda + número,tape measure,Measure,cinta métrica,巻き尺
@@ -2474,7 +2474,7 @@ kefe,tabela,Documentos,,,table (chart),Documents,tabla (de datos),表
 kusi,registro,Documentos,,,"record, registration",Documents,registro,記録、登録
 nokikopi,ficha,Documentos,noki,número + papel,"form card, index card",Documents,ficha,カード（記録用）
 kusu,etiqueta,Documentos,,,label,Documents,etiqueta,ラベル
-hoki,linguagem,Fala,,,"manner of speaking, speech",Speech,lenguaje,話し方
+kihesa,linguagem,Fala,kihe,língua + objeto grande,"manner of speaking, speech",Speech,lenguaje,話し方
 gaka,iniciativa,Execução,,,initiative,Performance of tasks,iniciativa,発案
 kimedave,planejamento,Execução,kime,ideia + caminho,planning,Performance of tasks,planificación,計画
 gaki,organização,Execução,,,organization,Performance of tasks,organización,組織、準備
@@ -2733,9 +2733,9 @@ ainu,fornecer,Ação abstrata,,,to supply,Abstract action,"proveer, suministrar"
 unia,privar de,Ação abstrata,,,to deprive of,Abstract action,privar de,～から奪う、与えない
 atrikopivi,votar,Governo,atri,escolher + papel + ação,to vote,Government,votar,投票する
 mabohukovi,representar,Governo,mabo,povo + voz + ação,to represent,Government,representar,代表する
-komivi,imaginar,Mente,komi,,to imagine,Mind,imaginar,想像する
+bibesekivi,imaginar,Mente,bibe,mente + desenho + ação,to imagine,Mind,imaginar,想像する
 kesevi,discutir,Documentos,kese,,to discuss,Documents,"discutir, debatir",討論する、話し合う
-kemuvi,observar,Mente,kemu,,to observe,Mind,observar,観察する
+kemotivi,observar,Mente,kemo,perceber + momento + ação,to observe,Mind,observar,観察する
 previvi,transformar,Existência,previ,,to transform,Existence,transformar,変える、変身させる
 gavevi,desenvolver,Processo,gave,,to develop,Process,desarrollar,発展させる、開発する
 gakivi,organizar,Execução,gaki,,to organize,Performance of tasks,organizar,組織する、準備する
@@ -2797,16 +2797,16 @@ boti moba,rainha,Expressão,,rei mulher,queen,Expressions,reina,女王
 faha,felizmente,Modo de dizer,,,fortunately,Ways of saying,afortunadamente,幸いにも
 fahi,aparentemente,Modo de dizer,,,apparently,Ways of saying,aparentemente,どうやら
 fahu,infelizmente,Modo de dizer,,,unfortunately,Ways of saying,"desafortunadamente, lamentablemente",残念ながら
-feha,"obviamente, claramente",Modo de dizer,,,"obviously, clearly",Ways of saying,"obviamente, claramente",明らかに
+fuha,"obviamente, claramente",Modo de dizer,,,"obviously, clearly",Ways of saying,"obviamente, claramente",明らかに
 fehe,sinceramente,Modo de dizer,,,sincerely,Ways of saying,sinceramente,率直に、心から
-fehi,"supostamente, suposto",Modo de dizer,,,"supposedly, supposed",Ways of saying,"supuestamente, supuesto",おそらくは、～とされる
+fuhi,"supostamente, suposto",Modo de dizer,,,"supposedly, supposed",Ways of saying,"supuestamente, supuesto",おそらくは、～とされる
 fiha,absolutamente,Modo de dizer,,,absolutely,Ways of saying,absolutamente,絶対に
-fihe,consideravelmente,Modo de dizer,,,considerably,Ways of saying,considerablemente,かなり
+feho,consideravelmente,Modo de dizer,,,considerably,Ways of saying,considerablemente,かなり
 fihi,relativamente,Modo de dizer,,,relatively,Ways of saying,relativamente,比較的
-fiho,ligeiramente,Modo de dizer,,,slightly,Ways of saying,ligeramente,わずかに
-foha,diretamente,Modo de dizer,,,directly,Ways of saying,directamente,直接
+fihu,ligeiramente,Modo de dizer,,,slightly,Ways of saying,ligeramente,わずかに
+foho,diretamente,Modo de dizer,,,directly,Ways of saying,directamente,直接
 fohe,pessoalmente,Modo de dizer,,,personally,Ways of saying,personalmente,本人が、直接会って
-fohu,indiretamente,Modo de dizer,,,indirectly,Ways of saying,indirectamente,間接的に
+fuhu,indiretamente,Modo de dizer,,,indirectly,Ways of saying,indirectamente,間接的に
 ufru,exceto,"Ação e relação, forma e limite",,,except,"Action and relation, form and limit",excepto,～以外、～を除いて
 maka,decreto,Normas e gestão,,,decree,Rules and management,decreto,法令、布告
 omukera,obrigação,Normas e gestão,omu,cumprir + regra,obligation,Rules and management,obligación,義務（契約などの）
@@ -2934,16 +2934,16 @@ kupi,gráfico,Papéis,,,"chart, graph",Papers,gráfico,グラフ
 okilo,online,"Contrários, sem grau",,,online,"Opposites, without degree",en línea,オンラインの
 kali,conexão,Mundo digital,,,connection,Digital world,conexión,接続
 oliko,offline,"Contrários, sem grau",,,offline,"Opposites, without degree",sin conexión,オフラインの
-kela,upload,Mundo digital,,,upload,Digital world,subida de archivo,アップロード
-keli,transferência,Mundo digital,,,transfer,Digital world,transferencia,転送
-kelu,download,Mundo digital,,,download,Digital world,descarga,ダウンロード
+izekena,upload,Mundo digital,ize,subir + rede,upload,Digital world,subida de archivo,アップロード
+kenavade,transferência,Mundo digital,kena,rede + viagem,transfer,Digital world,transferencia,転送
+izokena,download,Mundo digital,izo,descer + rede,download,Digital world,descarga,ダウンロード
 kila,instalação,Mundo digital,,,installation,Digital world,instalación,インストール
-kile,atualização,Mundo digital,,,update,Digital world,actualización,更新、アップデート
+egikoni,atualização,Mundo digital,egi,de novo + código,update,Digital world,actualización,更新、アップデート
 kili,configuração,Mundo digital,,,settings,Digital world,configuración,設定
 kilu,desinstalação,Mundo digital,,,uninstallation,Digital world,desinstalación,アンインストール
 kole,plataforma,Mundo digital,,,platform,Digital world,plataforma,プラットフォーム
-koli,link,Mundo digital,,,link,Digital world,"enlace, link",リンク
-kule,gravação,Mundo digital,,,recording,Digital world,grabación,録音、録画
+kenadave,link,Mundo digital,kena,rede + caminho,link,Digital world,"enlace, link",リンク
+kulu,gravação,Mundo digital,,,recording,Digital world,grabación,録音、録画
 kuli,áudio,Mundo digital,,,audio,Digital world,audio,音声
 gana,orquestra,Música em grupo,,,orchestra,Music in groups,orquesta,オーケストラ
 gorinuso,banda,Música em grupo,gori,música + grupo,band,Music in groups,banda (de música),バンド
@@ -3038,9 +3038,9 @@ novesu,esmola,Pagamentos,nove,doação + objeto pequeno,alms,Payments,limosna,�
 niba,exportação,Mercado e economia,,,export,Market and economy,exportación,輸出
 nibi,distribuição,Mercado e economia,,,distribution,Market and economy,distribución,流通、分配
 nibu,importação,Mercado e economia,,,import,Market and economy,importación,輸入
-kema,intuição,Mente,,,intuition,Mind,intuición,直感
+mesikime,intuição,Mente,mesi,sentimento + ideia,intuition,Mind,intuición,直感
 keme,lógica,Mente,,,logic,Mind,lógica,論理
-koma,criatividade,Mente,,,creativity,Mind,creatividad,創造力
+kimesa,criatividade,Mente,kime,ideia + objeto grande,creativity,Mind,creatividad,創造力
 kome,fantasia,Mente,,,fantasy,Mind,fantasía,空想
 hafisi,possibilidade,Probabilidade e destaque,hafi,possivelmente + coisa,possibility,Probability and emphasis,posibilidad,可能性
 sasa,esfera,Geometria,,,sphere,Geometry,esfera,球
@@ -3124,20 +3124,20 @@ prifi,macarrão,Comida,,,"noodles, macaroni",Food,"fideos, macarrones",麺、マ
 ohime,perdão,Laços,,,forgiveness,Bonds,perdón,許し
 lume,reconciliação,Laços,,,reconciliation,Bonds,reconciliación,和解
 haka,interrogatório,Fala,,,interrogation,Speech,interrogatorio,尋問
-hake,questionário,Fala,,,questionnaire,Speech,cuestionario,アンケート
-heka,polêmica,Fala,,,controversy,Speech,polémica,論争
+hikekopi,questionário,Fala,hike,pergunta + papel,questionnaire,Speech,cuestionario,アンケート
+pogihuko,polêmica,Fala,pogi,fogo + voz,controversy,Speech,polémica,論争
 heke,diálogo,Fala,,,dialogue,Speech,diálogo,対話
 heko,bate-papo,Fala,,,chat,Speech,charla,おしゃべり
-heku,cochicho,Fala,,,whispering,Speech,cuchicheo,ささやき
-hoka,oratória,Fala,,,oratory,Speech,oratoria,雄弁術
+herihuko,cochicho,Fala,heri,segredo + voz,whispering,Speech,cuchicheo,ささやき
+hukokeyi,oratória,Fala,huko,voz + ciência,oratory,Speech,oratoria,雄弁術
 hoko,sotaque,Fala,,,accent,Speech,acento (al hablar),なまり
-hoku,gíria,Fala,,,slang,Speech,jerga,スラング、俗語
+devikihe,gíria,Fala,devi,rua + língua,slang,Speech,jerga,スラング、俗語
 kafa,emblema,Marcas e nomes,,,emblem,Brands and names,emblema,紋章
-kafe,logotipo,Marcas e nomes,,,logo,Brands and names,logotipo,ロゴ
+vemiseki,logotipo,Marcas e nomes,vemi,empresa + desenho,logo,Brands and names,logotipo,ロゴ
 kafi,marca comercial,Marcas e nomes,,,"trademark, brand",Brands and names,marca comercial,商標、ブランド
-kafo,sigla,Marcas e nomes,,,acronym,Brands and names,sigla,略語（頭文字）
-kefa,sobrenome,Marcas e nomes,,,"surname, last name",Brands and names,apellido,名字
-kefi,apelido,Marcas e nomes,,,nickname,Brands and names,apodo,あだ名
+kehukohi,sigla,Marcas e nomes,kehu,letra + nome,acronym,Brands and names,sigla,略語（頭文字）
+bolakohi,sobrenome,Marcas e nomes,bola,família + nome,"surname, last name",Brands and names,apellido,名字
+kohisu,apelido,Marcas e nomes,kohi,nome + objeto pequeno,nickname,Brands and names,apodo,あだ名
 gapa,recorde,Placar,,,record (best result),Scoreboard,récord,記録（最高の）
 pasogaxo,medalha,Placar,paso,metal + prêmio,medal,Scoreboard,medalla,メダル
 gapi,pontuação,Placar,,,score,Scoreboard,puntaje,得点、スコア
@@ -3166,7 +3166,7 @@ bizovoni,cachecol,Roupa,bizo,pescoço + tecido,scarf,Clothes,bufanda,マフラ�
 vebo,cinto,Roupa,,,belt,Clothes,cinturón,ベルト
 vobo,short,Roupa,,,shorts,Clothes,"pantalón corto, short",短パン
 buyevibe,roupa íntima,Roupa,buye,pele + roupa,underwear,Clothes,ropa interior,下着
-sako,filmar,Imagem,,,to film,Image,filmar,撮影する
+sokuvi,filmar,Imagem,soku,filme + ação,to film,Image,filmar,撮影する
 aiti,confirmar,Ação abstrata,,,to confirm,Abstract action,confirmar,確認する、確かめる
 itia,cancelar,Ação abstrata,,,to cancel,Abstract action,cancelar,取り消す、中止する
 aibu,incentivar,Ação abstrata,,,to encourage,Abstract action,"incentivar, animar a",励ます
@@ -3183,7 +3183,7 @@ gevevi,operar,Processo,geve,,to operate,Process,operar,操作する、運用す�
 vodivi,"navegar, velejar",Viagem,vodi,barco + ação,"to sail, to navigate",Travel,navegar,航海する、帆走する
 magevi,apreciar,Impulsos,mage,,to appreciate,Drives,apreciar,味わい楽しむ、好む
 omatolivi,assustar,Crime,oma,temer + relâmpago + ação,to scare,Crime,asustar,おどかす、びっくりさせる
-kulevi,"gravar, som ou imagem",Mundo digital,kule,,to record,Digital world,grabar (sonido o imagen),録音する、録画する
+kuluvi,"gravar, som ou imagem",Mundo digital,kulu,,to record,Digital world,grabar (sonido o imagen),録音する、録画する
 presevi,jantar,Refeições,prese,ação de jantar,to have dinner,Meals,cenar,夕食をとる
 prasavi,almoçar,Refeições,prasa,ação de almoço,to have lunch,Meals,almorzar,昼食をとる
 gebevi,treinar,Esporte,gebe,treinador + ação,to train,Sport,entrenar,練習する、トレーニングする
@@ -3206,9 +3206,9 @@ nibivi,distribuir,Mercado e economia,nibi,ação de distribuição,to distribute
 nibavi,exportar,Mercado e economia,niba,ação de exportação,to export,Market and economy,exportar,輸出する
 nibuvi,importar,Mercado e economia,nibu,ação de importação,to import,Market and economy,importar (del extranjero),輸入する
 kilavi,instalar,Mundo digital,kila,,to install,Digital world,instalar,インストールする
-kilevi,atualizar,Mundo digital,kile,,to update,Digital world,actualizar,更新する
+egikonivi,atualizar,Mundo digital,egi,de novo + código + ação,to update,Digital world,actualizar,更新する
 hikevi,interrogar,Fala,hike,,to interrogate,Speech,interrogar,尋問する
-hekivi,dialogar,Fala,heki,,to dialogue,Speech,dialogar,対話する
+hakuvi,dialogar,Fala,haku,conversa + ação,to dialogue,Speech,dialogar,対話する
 hayivi,"processar, na justiça",Processo na justiça,hayi,,to sue,Legal proceedings,demandar (en la justicia),訴える（裁判に）
 nesuvi,pesar,Medida,nesu,,to weigh,Measure,pesar,重さを量る
 prapivi,cultivar,Terra e criação,prapi,,to cultivate,Land and livestock,cultivar,栽培する
@@ -3367,8 +3367,8 @@ tehi,fenômeno,Acaso,,,phenomenon,Chance,fenómeno,現象
 hida,cúpula,Reuniões,,,summit,Meetings,cumbre (reunión),首脳会談
 hidi,sessão,Reuniões,,,session,Meetings,sesión,会期、セッション
 kiva,patrimônio cultural,Cultura,,,cultural heritage,Culture,patrimonio cultural,文化遺産
-kive,exposição,Cultura,,,exhibition,Culture,exposición,展覧会
-kivo,folclore,Cultura,,,folklore,Culture,folclore,民間伝承
+sevudame,exposição,Cultura,sevu,pintura + sala,exhibition,Culture,exposición,展覧会
+mabokezi,folclore,Cultura,mabo,povo + história,folklore,Culture,folclore,民間伝承
 kivu,artesanato,Cultura,,,handicraft,Culture,artesanía,手工芸
 vaxa,uniforme,Trajes e acessórios,,,uniform,Attire and accessories,uniforme,制服
 gemivibe,fantasia de vestir,Trajes e acessórios,gemi,festa + roupa,costume,Attire and accessories,disfraz,衣装
@@ -3387,7 +3387,7 @@ vavu,chave de fenda,Ferramentas,,,screwdriver,Tools,destornillador,ドライバ�
 yaki,exploração,Viagem,,,exploration,Travel,exploración,探検
 fikivi,classificar,Classificação,fiki,,to classify,Classification,clasificar,分類する
 kisivi,identificar,Documentos,kisi,,to identify,Documents,identificar,特定する、身元を確かめる
-kelivi,transferir,Mundo digital,keli,,to transfer,Digital world,transferir,転送する、移す
+kenavadevi,transferir,Mundo digital,kena,rede + viagem + ação,to transfer,Digital world,transferir,転送する、移す
 haduvi,consultar,Reuniões,hadu,,to consult,Meetings,consultar,相談する、診察を受ける
 emifovi,surpreender,Emoções,emifo,,to surprise,Emotions,sorprender,驚かせる
 heruvi,enganar,Verdade,heru,,to deceive,Truth,engañar,だます
@@ -3409,7 +3409,7 @@ yakivi,explorar,Viagem,yaki,,to explore,Travel,explorar,探検する
 labavi,adotar,Guarda,laba,,to adopt,Guardianship,adoptar,養子にする、採用する
 dilivi,localizar,Lugar,dili,,to locate,Place,localizar,位置を特定する
 givivi,exercer,Processo,givi,,"to exercise, to practice",Process,ejercer,実践する、行使する
-lahevi,transmitir,Comunicação,lahe,,"to broadcast, to transmit",Communication,transmitir,放送する、伝送する
+hukodavevi,transmitir,Comunicação,huko,voz + caminho + ação,"to broadcast, to transmit",Communication,transmitir,放送する、伝送する
 kapuvi,requerer,Papéis,kapu,,"to apply for, to request formally",Papers,solicitar,申請する
 bolidabevi,colonizar,Política,boli,filho + país + ação,to colonize,Politics,colonizar,植民地にする
 lemivi,interagir,Laços,lemi,,to interact,Bonds,interactuar,交流する、やりとりする
@@ -3429,7 +3429,7 @@ gebovi,"torcer, por um time",Esporte,gebo,,to root for (a team),Sport,alentar (a
 kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind,reflexionar,じっくり考える
 samevi,"ordenar, pôr em ordem",Ordem,same,,to put in order,Order,poner en orden,並べる、整頓する
 luta,hospedar,Ações de visita,,,to host,Actions of visiting,hospedar,泊める、もてなす
-kivevi,"expor, em exposição",Cultura,kive,,to exhibit,Culture,"exponer, en exhibición",展示する
+sevudamevi,"expor, em exposição",Cultura,sevu,pintura + sala + ação,to exhibit,Culture,"exponer, en exhibición",展示する
 gapivi,pontuar,Placar,gapi,,to score,Scoreboard,anotar puntos,得点する
 govevi,influenciar,Processo,gove,,to influence,Process,influir,影響を与える
 namekime,capitalismo,Expressão,name,dinheiro + ideia,capitalism,Expressions,capitalismo,資本主義
@@ -3483,21 +3483,21 @@ keye,erudição,Fundamentos,,,erudition,Foundations,erudición,博識
 kayi,o saber,Fundamentos,,,knowing (the act),Foundations,el saber,知ること
 keyu,ignorância,Fundamentos,,,ignorance,Foundations,ignorancia,無知
 haza,axioma,Raciocínio,,,axiom,Reasoning,axioma,公理
-haze,premissa,Raciocínio,,,premise,Reasoning,premisa,前提
+dosukime,premissa,Raciocínio,dosu,chão + ideia,premise,Reasoning,premisa,前提
 hazi,proposição,Raciocínio,,,proposition,Reasoning,proposición,命題
-hazo,inferência,Raciocínio,,,inference,Reasoning,inferencia,推論
+bibesase,inferência,Raciocínio,bibe,mente + linha,inference,Reasoning,inferencia,推論
 hazu,corolário,Raciocínio,,,corollary,Reasoning,corolario,系（数学）
-heza,dedução,Raciocínio,,,deduction,Reasoning,deducción,演繹
-hezi,raciocínio,Raciocínio,,,reasoning,Reasoning,razonamiento,推論、理屈
+izokime,dedução,Raciocínio,izo,descer + ideia,deduction,Reasoning,deducción,演繹
+bibedave,raciocínio,Raciocínio,bibe,mente + caminho,reasoning,Reasoning,razonamiento,推論、理屈
 hezo,analogia,Raciocínio,,,analogy,Reasoning,analogía,類推
-hezu,indução,Raciocínio,,,induction,Reasoning,inducción,帰納
+izekime,indução,Raciocínio,ize,subir + ideia,induction,Reasoning,inducción,帰納
 hiza,tese,Raciocínio,,,thesis,Reasoning,tesis,正（テーゼ）
 hizi,síntese,Raciocínio,,,synthesis,Reasoning,síntesis,合（ジンテーゼ）
 hizu,antítese,Raciocínio,,,antithesis,Reasoning,antítesis,反（アンチテーゼ）
-hoza,coerência,Raciocínio,,,coherence,Reasoning,coherencia,一貫性
-hozi,dialética,Raciocínio,,,dialectic,Reasoning,dialéctica,弁証法
+kimevela,coerência,Raciocínio,kime,ideia + corda,coherence,Reasoning,coherencia,一貫性
+upikime,dialética,Raciocínio,upi,contra + ideia,dialectic,Reasoning,dialéctica,弁証法
 hozo,paradoxo,Raciocínio,,,paradox,Reasoning,paradoja,逆説、パラドックス
-hozu,falácia,Raciocínio,,,fallacy,Reasoning,falacia,詭弁
+yudokime,falácia,Raciocínio,yudo,buraco + ideia,fallacy,Reasoning,falacia,詭弁
 maza,domínio de si,Vida interior,,,self-mastery,Inner life,dominio de sí,自制、自己統御
 maze,temperança,Vida interior,,,temperance,Inner life,templanza,節制
 mazi,escolha moral,Vida interior,,,moral choice,Inner life,elección moral,道徳的選択
@@ -3589,8 +3589,8 @@ itatine,finitude,Fortuna e duração,ita,fim + tempo,finitude,Fortune and durati
 kadavi,filosofar,Saberes,kada,,to philosophize,Fields of knowledge,filosofar,哲学する
 moyi,meditar,Ações do interior,,,to meditate,Inner actions,meditar,瞑想する
 moye,contemplar,Ações do interior,,,to contemplate,Inner actions,contemplar,じっと眺める、観想する
-hezavi,deduzir,Raciocínio,heza,,to deduce,Reasoning,deducir,演繹する、推し量る
-hezuvi,"induzir, pelo raciocínio",Raciocínio,hezu,,to infer by induction,Reasoning,inducir (por razonamiento),帰納する
+izokimevi,deduzir,Raciocínio,izo,descer + ideia + ação,to deduce,Reasoning,deducir,演繹する、推し量る
+izekimevi,"induzir, pelo raciocínio",Raciocínio,ize,subir + ideia + ação,to infer by induction,Reasoning,inducir (por razonamiento),帰納する
 hizivi,sintetizar,Raciocínio,hizi,,to synthesize,Reasoning,sintetizar,総合する、まとめ上げる
 sahovi,simular,Signo e simulacro,saho,,to simulate,Sign and simulacrum,simular,シミュレーションする
 sahevi,representar por imagem,Signo e simulacro,sahe,,to represent in an image,Sign and simulacrum,representar en imagen,表現する、描き出す
@@ -3674,11 +3674,11 @@ pruxi,exame de imagem,Cuidados médicos,,,imaging exam,Medical care,examen de im
 bayosike,raio X,Cuidados médicos,bayo,osso + foto,X-ray,Medical care,"rayos X, radiografía",レントゲン
 pruxu,ultrassom,Cuidados médicos,,,ultrasound,Medical care,ultrasonido,超音波検査
 vaya,bisturi,Equipamento de saúde,,,scalpel,Health equipment,bisturí,メス（手術の）
-vaye,seringa,Equipamento de saúde,,,syringe,Health equipment,jeringa,注射器
+valevaho,seringa,Equipamento de saúde,vale,agulha + garrafa,syringe,Health equipment,jeringa,注射器
 vayi,instrumento médico,Equipamento de saúde,,,medical instrument,Health equipment,instrumento médico,医療器具
-vayo,sonda,Equipamento de saúde,,,"probe, catheter",Health equipment,sonda,カテーテル
+berivolu,sonda,Equipamento de saúde,beri,médico + fio,"probe, catheter",Health equipment,sonda,カテーテル
 vayu,termômetro,Equipamento de saúde,,,thermometer,Health equipment,termómetro,体温計、温度計
-veya,maca,Equipamento de saúde,,,stretcher,Health equipment,camilla,担架
+beriduse,maca,Equipamento de saúde,beri,médico + cama,stretcher,Health equipment,camilla,担架
 veye,cadeira de rodas,Equipamento de saúde,,,wheelchair,Health equipment,silla de ruedas,車いす
 veyo,muleta,Equipamento de saúde,,,crutch,Health equipment,muleta,松葉づえ
 vuyu,bengala,Equipamento de saúde,,,"cane, walking stick",Health equipment,bastón,つえ
@@ -3863,73 +3863,73 @@ ova ibi,legítima defesa,Expressão,,defender a si mesmo,self-defense,Expression
 nimivu,contrabando,Comércio,nimi,pequena ação de comércio,smuggling,Commerce,contrabando,密輸
 botuname,pensão alimentícia,Expressão,botu,criança + dinheiro,"alimony, child support",Expressions,pensión alimenticia,養育費
 kaka,framework,Programação,,,framework,Programming,framework,フレームワーク
-kake,biblioteca de código,Programação,,,code library,Programming,biblioteca de código,ライブラリ（コード）
+konivuso,biblioteca de código,Programação,koni,código + caixa,code library,Programming,biblioteca de código,ライブラリ（コード）
 kaki,software,Programação,,,software,Programming,software,ソフトウェア
-kako,função de código,Programação,,,function (code),Programming,función de código,関数（コード）
+konivosu,função de código,Programação,koni,código + máquina,function (code),Programming,función de código,関数（コード）
 kaku,linha de código,Programação,,,line of code,Programming,línea de código,コードの一行
-keka,banco de dados,Programação,,,database,Programming,base de datos,データベース
+kinidi,banco de dados,Programação,kini,dado + lugar,database,Programming,base de datos,データベース
 keke,planilha,Programação,,,spreadsheet,Programming,hoja de cálculo,表計算シート
-keki,estrutura de dados,Programação,,,data structure,Programming,estructura de datos,データ構造
+kinisa,estrutura de dados,Programação,kini,dado + objeto grande,data structure,Programming,estructura de datos,データ構造
 keko,byte,Programação,,,byte,Programming,byte,バイト
-keku,bit,Programação,,,bit,Programming,bit,ビット
+kinisu,bit,Programação,kini,dado + objeto pequeno,bit,Programming,bit,ビット
 kika,algoritmo,Programação,,,algorithm,Programming,algoritmo,アルゴリズム
-kike,laço de repetição,Programação,,,loop,Programming,bucle,ループ
+konivulo,laço de repetição,Programação,koni,código + anel,loop,Programming,bucle,ループ
 kiki,comando,Programação,,,command (computing),Programming,comando,命令、コマンド
-kiko,variável de código,Programação,,,variable (code),Programming,variable de código,変数
+konivaho,variável de código,Programação,koni,código + garrafa,variable (code),Programming,variable de código,変数
 kiku,constante de código,Programação,,,constant (code),Programming,constante de código,定数
-koka,pane do sistema,Programação,,,system failure,Programming,caída del sistema,システム障害
+kanebeha,pane do sistema,Programação,kane,computador + doença,system failure,Programming,caída del sistema,システム障害
 koke,travamento,Programação,,,freeze (computing),Programming,bloqueo (de un programa),フリーズ
-koki,"bug, erro de código",Programação,,,bug,Programming,"bug, error de código",バグ
+koniprotu,"bug, erro de código",Programação,koni,código + inseto,bug,Programming,"bug, error de código",バグ
 koko,alerta do sistema,Programação,,,system alert,Programming,alerta del sistema,システム警告
 kuka,requisito,Programação,,,requirement,Programming,requisito,要件
 kofe,protótipo,Programação,,,prototype,Programming,prototipo,試作品、プロトタイプ
 kuki,compilação,Programação,,,compilation,Programming,compilación,コンパイル
-kuko,teste beta,Programação,,,beta test,Programming,prueba beta,ベータテスト
+konikiyo,teste beta,Programação,koni,código + pesquisa,beta test,Programming,prueba beta,ベータテスト
 kuku,versão final,Programação,,,final release,Programming,versión final,正式版
 kata,superinteligência,Inteligência artificial,,,superintelligence,Artificial intelligence,superinteligencia,超知能
-kate,modelo de linguagem,Inteligência artificial,,,language model,Artificial intelligence,modelo de lenguaje,言語モデル
+kihekane,modelo de linguagem,Inteligência artificial,kihe,língua + computador,language model,Artificial intelligence,modelo de lenguaje,言語モデル
 kati,aprendizado de máquina,Inteligência artificial,,,machine learning,Artificial intelligence,aprendizaje automático,機械学習
-kato,rede neural,Inteligência artificial,,,neural network,Artificial intelligence,red neuronal,ニューラルネットワーク
+biyokena,rede neural,Inteligência artificial,biyo,nervo + rede,neural network,Artificial intelligence,red neuronal,ニューラルネットワーク
 katu,parâmetro,Inteligência artificial,,,parameter,Artificial intelligence,parámetro,パラメーター
-keta,prompt,Inteligência artificial,,,prompt,Artificial intelligence,prompt,プロンプト
-keti,geração de texto,Inteligência artificial,,,text generation,Artificial intelligence,generación de texto,文章生成
-ketu,saída do modelo,Inteligência artificial,,,model output,Artificial intelligence,salida del modelo,モデルの出力
-kito,viés,Inteligência artificial,,,bias,Artificial intelligence,sesgo,偏り、バイアス
+kunohike,prompt,Inteligência artificial,kuno,robô + pergunta,prompt,Artificial intelligence,prompt,プロンプト
+kanekuho,geração de texto,Inteligência artificial,kane,computador + palavra,text generation,Artificial intelligence,generación de texto,文章生成
+kunohuko,saída do modelo,Inteligência artificial,kuno,robô + voz,model output,Artificial intelligence,salida del modelo,モデルの出力
+delakime,viés,Inteligência artificial,dela,lado + ideia,bias,Artificial intelligence,sesgo,偏り、バイアス
 kitu,alucinação de IA,Inteligência artificial,,,AI hallucination,Artificial intelligence,alucinación de IA,ハルシネーション（AIの）
-koti,token,Inteligência artificial,,,token,Artificial intelligence,token,トークン
+kuhosu,token,Inteligência artificial,kuho,palavra + objeto pequeno,token,Artificial intelligence,token,トークン
 kuta,sistema autônomo,Inteligência artificial,,,autonomous system,Artificial intelligence,sistema autónomo,自律システム
-kute,agente de IA,Inteligência artificial,,,AI agent,Artificial intelligence,agente de IA,AIエージェント
+vimokuno,agente de IA,Inteligência artificial,vimo,trabalho + robô,AI agent,Artificial intelligence,agente de IA,AIエージェント
 kuti,automação,Inteligência artificial,,,automation,Artificial intelligence,automatización,自動化
-kuto,assistente virtual,Inteligência artificial,,,virtual assistant,Artificial intelligence,asistente virtual,バーチャルアシスタント
+evikuno,assistente virtual,Inteligência artificial,evi,ajudar + robô,virtual assistant,Artificial intelligence,asistente virtual,バーチャルアシスタント
 kutu,tarefa manual,Inteligência artificial,,,manual task,Artificial intelligence,tarea manual,手作業
 kaxa,tela cheia,Interface e segurança,,,full screen,Interface and security,pantalla completa,全画面
-kaxe,janela de programa,Interface e segurança,,,program window,Interface and security,ventana de programa,ウィンドウ
+sukodato,janela de programa,Interface e segurança,suko,tela + janela,program window,Interface and security,ventana de programa,ウィンドウ
 kaxi,interface,Interface e segurança,,,interface,Interface and security,interfaz,インターフェース
-kaxo,menu,Interface e segurança,,,menu (computing),Interface and security,menú,メニュー（画面の）
+sukokuho,menu,Interface e segurança,suko,tela + palavra,menu (computing),Interface and security,menú,メニュー（画面の）
 kaxu,ícone,Interface e segurança,,,icon,Interface and security,ícono,アイコン
-kexa,arraste,Interface e segurança,,,drag,Interface and security,arrastre,ドラッグ
-kexi,clique,Interface e segurança,,,click,Interface and security,clic,クリック
+boxudave,arraste,Interface e segurança,boxu,dedo + caminho,drag,Interface and security,arrastre,ドラッグ
+kexo,clique,Interface e segurança,,,click,Interface and security,clic,クリック
 kixa,criptografia,Interface e segurança,,,encryption,Interface and security,cifrado,暗号化
-kixe,firewall,Interface e segurança,,,firewall,Interface and security,firewall,ファイアウォール
+pogidipo,firewall,Interface e segurança,pogi,fogo + muro,firewall,Interface and security,firewall,ファイアウォール
 kixi,segurança digital,Interface e segurança,,,digital security,Interface and security,seguridad digital,情報セキュリティ
-kixo,brecha de segurança,Interface e segurança,,,security breach,Interface and security,brecha de seguridad,脆弱性
+koniyudo,brecha de segurança,Interface e segurança,koni,código + buraco,security breach,Interface and security,brecha de seguridad,脆弱性
 kixu,invasão de sistema,Interface e segurança,,,system intrusion,Interface and security,intrusión en un sistema,不正侵入
-koxa,sequestro de dados,Interface e segurança,,,ransomware attack,Interface and security,secuestro de datos,ランサムウェア攻撃
+konihoma,sequestro de dados,Interface e segurança,koni,código + prisão,ransomware attack,Interface and security,secuestro de datos,ランサムウェア攻撃
 koxe,cavalo de troia,Interface e segurança,,,Trojan horse (malware),Interface and security,troyano,トロイの木馬
-koxi,programa malicioso,Interface e segurança,,,malware,Interface and security,programa malicioso,マルウェア
+konisepa,programa malicioso,Interface e segurança,koni,código + veneno,malware,Interface and security,programa malicioso,マルウェア
 koxo,golpe digital,Interface e segurança,,,"online scam, scam",Interface and security,estafa digital,ネット詐欺
-koxu,spam,Interface e segurança,,,spam,Interface and security,spam,スパム
+petukiso,spam,Interface e segurança,petu,lixo + carta,spam,Interface and security,spam,スパム
 kuxa,nuvem de dados,Interface e segurança,,,data cloud,Interface and security,nube de datos,クラウド（データの）
 kuxi,armazenamento digital,Interface e segurança,,,digital storage,Interface and security,almacenamiento digital,記憶装置
-kuxo,disco rígido,Interface e segurança,,,hard drive,Interface and security,disco duro,ハードディスク
+kanevuso,disco rígido,Interface e segurança,kane,computador + caixa,hard drive,Interface and security,disco duro,ハードディスク
 kuxu,pen drive,Interface e segurança,,,flash drive,Interface and security,memoria USB,USBメモリー
 kane,"computador, computador de mesa",Tecnologia,,,"computer, desktop computer",Technology,"computadora, computadora de escritorio",コンピューター、デスクトップ
 kone,notebook,Tecnologia,,,laptop,Technology,"computadora portátil, laptop",ノートパソコン
 kibi,equipamento de informática,Tecnologia,,,computer equipment,Technology,equipo de informática,コンピューター機器
 kono,tablet,Tecnologia,,,tablet,Technology,tableta (dispositivo),タブレット
-konu,relógio inteligente,Tecnologia,,,smartwatch,Technology,reloj inteligente,スマートウォッチ
+kanetate,relógio inteligente,Tecnologia,kane,computador + relógio,smartwatch,Technology,reloj inteligente,スマートウォッチ
 kuna,placa-mãe,Tecnologia,,,motherboard,Technology,placa madre,マザーボード
-kune,placa de vídeo,Tecnologia,,,graphics card,Technology,tarjeta de video,グラフィックボード
+sikekane,placa de vídeo,Tecnologia,sike,foto + computador,graphics card,Technology,tarjeta de video,グラフィックボード
 kuni,componente eletrônico,Tecnologia,,,electronic component,Technology,componente electrónico,電子部品
 kefo,processador,Tecnologia,,,processor,Technology,procesador,プロセッサー、CPU
 kunu,chip,Tecnologia,,,chip,Technology,chip,チップ
@@ -3941,12 +3941,12 @@ vuku,fone de ouvido,Aparelhos,,,headphones,Devices,audífonos,ヘッドホン
 naga,banda larga,Redes,,,broadband,Networks,banda ancha,高速回線
 nagi,fluxo de dados,Redes,,,data stream,Networks,flujo de datos,データの流れ
 nagu,conexão lenta,Redes,,,slow connection,Networks,conexión lenta,遅い回線
-nega,torre de celular,Redes,,,cell tower,Networks,torre de celular,携帯電話の基地局
-negi,roteador,Redes,,,router,Networks,router,ルーター
-negu,bluetooth,Redes,,,Bluetooth,Networks,bluetooth,ブルートゥース
+kalodefu,torre de celular,Redes,kalo,telefone + torre,cell tower,Networks,torre de celular,携帯電話の基地局
+kenavosu,roteador,Redes,kena,rede + máquina,router,Networks,router,ルーター
+yulekena,bluetooth,Redes,yule,onda + rede,Bluetooth,Networks,bluetooth,ブルートゥース
 kakivi,programar,Programação,kaki,,to program,Programming,programar,プログラムを書く
-kexivi,clicar,Interface e segurança,kexi,,to click,Interface and security,hacer clic,クリックする
-kexavi,arrastar,Interface e segurança,kexa,,to drag,Interface and security,arrastrar (en la pantalla),ドラッグする
+kexovi,clicar,Interface e segurança,kexo,,to click,Interface and security,hacer clic,クリックする
+boxudavevi,arrastar,Interface e segurança,boxu,dedo + caminho + ação,to drag,Interface and security,arrastrar (en la pantalla),ドラッグする
 kixavi,criptografar,Interface e segurança,kixa,,to encrypt,Interface and security,cifrar,暗号化する
 kixuvi,"invadir, um sistema",Interface e segurança,kixu,,to hack into,Interface and security,"hackear, invadir un sistema",不正に侵入する
 kokevi,travar,Programação,koke,,"to freeze (computing), to crash (computing)",Programming,"trabarse, congelarse",固まる、フリーズする（機械が）
@@ -3954,12 +3954,12 @@ kutivi,automatizar,Inteligência artificial,kuti,,to automate,Artificial intelli
 kukivi,compilar,Programação,kuki,,to compile,Programming,compilar,コンパイルする
 kuxivi,armazenar,Interface e segurança,kuxi,,to store,Interface and security,almacenar,保存する（データを）
 vukavi,imprimir,Aparelhos,vuka,,to print,Devices,imprimir,印刷する
-kinevi,digitar,Tecnologia,kine,,to type,Technology,teclear,文字を打つ、入力する
-kelavi,subir arquivo,Mundo digital,kela,,to upload,Digital world,subir un archivo,アップロードする
-keluvi,"baixar, da internet",Mundo digital,kelu,,to download,Digital world,"descargar, bajar de internet",ダウンロードする
-ketivi,gerar texto,Inteligência artificial,keti,,to generate text,Artificial intelligence,generar texto,文章を生成する
+kehudoyavi,digitar,Tecnologia,kehu,letra + mesa + ação,to type,Technology,teclear,文字を打つ、入力する
+izekenavi,subir arquivo,Mundo digital,ize,subir + rede + ação,to upload,Digital world,subir un archivo,アップロードする
+izokenavi,"baixar, da internet",Mundo digital,izo,descer + rede + ação,to download,Digital world,"descargar, bajar de internet",ダウンロードする
+kanekuhovi,gerar texto,Inteligência artificial,kane,computador + palavra + ação,to generate text,Artificial intelligence,generar texto,文章を生成する
 kakibi,"programador, programadora",Programação,kaki,,programmer,Programming,"programador, programadora",プログラマー
-kekibi,cientista de dados,Programação,keki,,data scientist,Programming,científico de datos,データサイエンティスト
+kinibi,cientista de dados,Programação,kini,dado + pessoa,data scientist,Programming,científico de datos,データサイエンティスト
 kixubi,"hacker, invasor",Interface e segurança,kixu,,"hacker, intruder",Interface and security,"hacker, intruso",ハッカー、侵入者
 kaxibi,designer de interface,Interface e segurança,kaxi,,interface designer,Interface and security,diseñador de interfaz,インターフェースデザイナー
 osivo koni,código aberto,Expressão,,código que se abriu,open source,Expressions,código abierto,オープンソース
@@ -4903,7 +4903,7 @@ kuyavi,analisar,Documentos,kuya,análise + ação,to analyze,Documents,analizar,
 odebi,guia,"Ação e relação, lugar",ode,,guide,"Action and relation, place",guía (persona),案内人、ガイド
 irahoxibi,"assassino, assassina",Crime,ira,morte + crime + pessoa,murderer,Crime,"asesino, asesina",殺人犯
 omahoxibi,terrorista,Processo na justiça,oma,temer + crime + pessoa,terrorist,Legal proceedings,terrorista,テロリスト
-lehibi,apresentador,Comunicação,lehi,,"host, presenter",Communication,presentador,司会者
+lehebi,apresentador,Comunicação,lehe,palestra + pessoa,"host, presenter",Communication,presentador,司会者
 kezibi,historiador,Profissões,kezi,,historian,Professions,historiador,歴史家
 sokubi,cineasta,Imagem,soku,,filmmaker,Image,cineasta,映画監督
 lazebi,monge,O sagrado,laze,,monk,The sacred,monje,修道士、僧
@@ -4983,11 +4983,11 @@ duka,aprovação na escola,Ensino,,,"passing grade, passing",Schooling,aprobaci�
 kudi,"nota escolar, nota da prova",Ensino,,,grade (school),Schooling,"nota escolar, calificación",成績
 dakobera,recuperação na escola,Ensino,dako,escola + cura,"remedial period, second chance",Schooling,recuperación en la escuela,補習、再試験
 kudu,reprovação,Ensino,,,"failing (at school), fail",Schooling,reprobación,落第
-hosa,verbo,Gramática,,,verb,Grammar,verbo,動詞
+ivikuho,verbo,Gramática,ivi,agir + palavra,verb,Grammar,verbo,動詞
 hose,advérbio,Gramática,,,adverb,Grammar,adverbio,副詞
-hosi,gramática,Gramática,,,grammar,Grammar,gramática,文法
+kihekera,gramática,Gramática,kihe,língua + regra,grammar,Grammar,gramática,文法
 hoso,adjetivo,Gramática,,,adjective,Grammar,adjetivo,形容詞
-hosu,substantivo,Gramática,,,noun,Grammar,sustantivo,名詞
+kohikuho,substantivo,Gramática,kohi,nome + palavra,noun,Grammar,sustantivo,名詞
 dakohi,"matrícula, inscrição",Ensino,dako,som ou saber de escola,enrollment,Schooling,"matrícula, inscripción",入学手続き、登録
 dakova,evasão escolar,Ensino,dako,grande ação de escola,school dropout,Schooling,deserción escolar,学校中退
 botudako,"jardim de infância, pré-escola",Ensino,botu,criança + escola,"kindergarten, preschool",Schooling,"jardín de infantes, preescolar",幼稚園
@@ -6520,7 +6520,7 @@ sivu,meme,Mundo geek,,,meme,Geek world,meme,ミーム（ネットの）
 luha,otaku,Mundo geek,,,otaku,Geek world,otaku,オタク
 luhasu,"geek, nerd",Mundo geek,luha,otaku + objeto pequeno,"geek, nerd",Geek world,"geek, nerd",ギーク
 luhi,membro de um fandom,Mundo geek,,,fandom member,Geek world,miembro de un fandom,ファン仲間
-lohisu,fã de ocasião,Mundo geek,lohi,fã + objeto pequeno,casual fan,Geek world,fan ocasional,ライトなファン
+lohesu,fã de ocasião,Mundo geek,lohe,plateia + objeto pequeno,casual fan,Geek world,fan ocasional,ライトなファン
 luhu,"novato, iniciante",Mundo geek,,,"newbie, beginner",Geek world,"novato, principiante",新人、初心者（趣味の）
 xevavela,arco de atirar,Mundo geek,xeva,flecha + corda,bow (weapon),Geek world,arco (de flechas),弓
 vere,"lança, a arma",Mundo geek,,,spear,Geek world,lanza,やり
@@ -6543,11 +6543,11 @@ prigotu,coelhinho,Mundo geek,prigo,filhote de coelho,bunny,Geek world,conejito,�
 safivi,"corar, ficar vermelho",Mundo geek,safi,ação de vermelho,to blush,Geek world,"sonrojarse, ponerse rojo",顔を赤らめる
 amizubi,"crush, paixonite",Mundo geek,amizu,pessoa querida,crush (person),Geek world,"crush, amor platónico",片思いの相手、気になる人
 iretu,"soneca, cochilo",Mundo geek,ire,pequeno momento de dormir,nap,Geek world,siesta,昼寝
-kebibu,chibi,Mundo geek,kebi,pessoa pequena de personagem,chibi,Geek world,chibi,ちびキャラ
-kebihi,"dublagem, voz de personagem",Mundo geek,kebi,som de personagem,"voice acting, dubbing",Geek world,"doblaje, voz de personaje",声優の演技、吹き替え
-kobihi,spoiler,Mundo geek,kobi,informação de cena,spoiler,Geek world,spoiler,ネタバレ
+kovubotu,chibi,Mundo geek,kovu,teatro + criança,chibi,Geek world,chibi,ちびキャラ
+kovuhuko,"dublagem, voz de personagem",Mundo geek,kovu,teatro + voz,"voice acting, dubbing",Geek world,"doblaje, voz de personaje",声優の演技、吹き替え
+kobehi,spoiler,Mundo geek,kobe,episódio + talvez,spoiler,Geek world,spoiler,ネタバレ
 luhadi,"convenção de fãs, evento de anime",Mundo geek,luha,lugar de otaku,convention,Geek world,"convención de fans, evento de anime",同人イベント、コンベンション
-lohisi,produto de fã,Mundo geek,lohi,objeto de fã,merch,Geek world,producto de fan,グッズ（ファン向けの）
+lohesi,produto de fã,Mundo geek,lohe,plateia + coisa,merch,Geek world,producto de fan,グッズ（ファン向けの）
 vonibexi,peruca,Mundo geek,voni,tecido + cabelo,wig,Geek world,peluca,かつら
 mesiseki,"emoji, emote",Mundo geek,mesi,sentimento + desenho,"emoji, emote",Geek world,"emoji, emote",絵文字、スタンプ
 prifisa,lámen,Mundo geek,prifi,grande objeto de macarrão,ramen,Geek world,ramen,ラーメン
@@ -6573,7 +6573,7 @@ gimesa,console de jogo,Mundo geek,gime,grande objeto de jogo,game console,Geek w
 gimesi,item de jogo,Mundo geek,gime,objeto de jogo,game item,Geek world,objeto de juego,アイテム（ゲームの）
 gimesu,controle de jogo,Mundo geek,gime,pequeno objeto de jogo,game controller,Geek world,"control de juego, mando",コントローラー（ゲームの）
 kinavu,"lag, atraso do servidor",Mundo geek,kina,pequena ação do servidor,lag,Geek world,"lag, retraso del servidor",ラグ、遅延（通信の）
-kokisu,"glitch, falha no jogo",Mundo geek,koki,pequeno objeto de bug,glitch,Geek world,"glitch, falla en el juego",グリッチ、一瞬の乱れ
+gimeprotu,"glitch, falha no jogo",Mundo geek,gime,jogo + inseto,glitch,Geek world,"glitch, falla en el juego",グリッチ、一瞬の乱れ
 kunobi,ciborgue,Mundo geek,kuno,pessoa robô,cyborg,Geek world,cíborg,サイボーグ
 lonabi,"elfo, elfa, duende",Mundo geek,lona,pessoa fada,elf,Geek world,"elfo, elfa",エルフ
 posubi,anão da fantasia,Mundo geek,posu,pessoa do ouro,dwarf (fantasy),Geek world,enano (de fantasía),ドワーフ（空想の）
@@ -6582,7 +6582,7 @@ lonubu,goblin,Mundo geek,lonu,pequena pessoa monstro,goblin,Geek world,"duende, 
 lonuri,zumbi,Mundo geek,lonu,vida de monstro,zombie,Geek world,zombi,ゾンビ
 lonusu,"slime, monstrinho de gosma",Mundo geek,lonu,pequeno objeto monstro,slime,Geek world,"slime, monstruito de baba",スライム
 pogiri,fênix,Mundo geek,pogi,vida do fogo,phoenix,Geek world,fénix,不死鳥、フェニックス
-kebaba,"super-herói, super-heroína",Mundo geek,keba,além de herói,superhero,Geek world,"superhéroe, superheroína",スーパーヒーロー
+kibaba,"super-herói, super-heroína",Mundo geek,kiba,além de herói,superhero,Geek world,"superhéroe, superheroína",スーパーヒーロー
 ehehe,"kkk, haha",Mundo geek,ehe,riso sem parar,"lol, haha",Geek world,jaja,ははは、笑（ネット用語）
 vadevume,grupo de aventura,Mundo geek,vade,viagem + equipe,party (group of adventurers),Geek world,grupo de aventura,パーティー（冒険の仲間）
 sokugori,trilha sonora,Mundo geek,soku,filme + música,soundtrack,Geek world,banda sonora,サウンドトラック
@@ -6596,7 +6596,7 @@ lona pruve,unicórnio,Mundo geek,,cavalo fada,unicorn,Geek world,unicornio,ユ�
 zedibito,"alienígena, extraterrestre",Mundo geek,zedi,estrela + pessoa,alien,Geek world,"alienígena, extraterrestre",宇宙人
 tinevade,viagem no tempo,Mundo geek,tine,tempo + viagem,time travel,Geek world,viaje en el tiempo,時間旅行、タイムトラベル
 efa deba,"outro mundo, isekai",Mundo geek,,outro mundo,"another world, isekai",Geek world,"otro mundo, isekai",異世界
-amizu kebi,"waifu, husbando, personagem favorito",Mundo geek,,personagem querido,"waifu, husbando, favorite character",Geek world,"waifu, husbando, personaje favorito",推しキャラ、嫁・旦那（オタク用語）
+amizu kovubito,"waifu, husbando, personagem favorito",Mundo geek,,personagem querido,"waifu, husbando, favorite character",Geek world,"waifu, husbando, personaje favorito",推しキャラ、嫁・旦那（オタク用語）
 fa abipu,"melhor amigo, melhor amiga",Mundo geek,,o mais amigo,best friend,Geek world,"mejor amigo, mejor amiga",親友
 alalu,extremamente fofo,"Contrários, emoção e jeito",,,extremely cute,"Opposites, emotion and manner",extremadamente tierno,きわめてかわいい
 alelu,"muito fofo, fofíssimo","Contrários, emoção e jeito",,,very cute,"Opposites, emotion and manner","muy tierno, tiernísimo",とてもかわいい
@@ -6620,13 +6620,13 @@ dakobu,"calouro, novato da escola, kouhai",Ensino,dako,quem está abaixo na esco
 kuhohi,pronúncia,Escrita e estudo,kuho,som da palavra,pronunciation,Writing and study,pronunciación,発音
 hukobi,"dublador, dubladora",Mundo geek,huko,pessoa da voz,voice actor,Geek world,"actor de voz, doblador",声優
 lonubi,"ogro, oni",Mundo geek,lonu,pessoa monstro,"ogre, oni",Geek world,"ogro, oni",鬼
-kubebi,"aventureiro, aventureira",Mundo geek,kube,pessoa da aventura,adventurer,Geek world,"aventurero, aventurera",冒険者
+vadekezibi,"aventureiro, aventureira",Mundo geek,vade,viagem + história + pessoa,adventurer,Geek world,"aventurero, aventurera",冒険者
 prabadi,"casa de banhos, termas, onsen",Lazer,praba,lugar do banho,"bathhouse, hot spring, onsen",Leisure,"baños termales, onsen",温泉
 behidi,karaokê,Lazer,behi,lugar de cantar,karaoke,Leisure,karaoke,カラオケ
 pasodave,ferrovia,Vias e fábricas,paso,metal + caminho,"railway, railroad",Roads and factories,"vía férrea, ferrocarril",鉄道
 vapivi,"cuidar de doente, enfermagem",Cuidados médicos,vapi,ação do enfermeiro,"to nurse, nursing",Medical care,"cuidar enfermos, enfermería",看護する、看護
 vagasu,"gatilho, de arma",Militar,vaga,pequeno objeto da pistola,trigger (of a gun),Military,gatillo (de arma),引き金
-kenivi,"anexar, um arquivo",Mundo digital,keni,ação com arquivo,to attach (a file),Digital world,adjuntar (un archivo),添付する
+kanekopivi,"anexar, um arquivo",Mundo digital,kane,computador + papel + ação,to attach (a file),Digital world,adjuntar (un archivo),添付する
 kiruvi,supor,Raciocínio,kiru,ação de hipótese,"to assume, to suppose",Reasoning,suponer,仮定する
 hikehi,"enquete, pesquisa de opinião",Comunicação,hike,informação da pergunta,"poll, opinion survey, opinion poll",Communication,encuesta (de opinión),世論調査
 nemagime,leilão,Comércio,nema,preço + jogo,auction,Commerce,subasta,競売、オークション
@@ -6640,7 +6640,7 @@ ve tahu,"aleatório, ao acaso",Expressão,,com acaso,random,Expressions,"aleator
 pe texamesi,inesperado,Expressão,,sem expectativa,unexpected,Expressions,inesperado,思いがけない、予想外の
 aninu,produtivo,"Contrários, valor e julgamento",,,productive,"Opposites, value and judgment",productivo,生産的な
 ve sepa,"venenoso, tóxico",Expressão,,com veneno,"toxic, poisonous",Expressions,"tóxico, venenoso",有毒な、毒のある
-ve heka,polêmico,Expressão,,com polêmica,controversial,Expressions,polémico,議論を呼ぶ
+ve pogihuko,polêmico,Expressão,,com polêmica,controversial,Expressions,polémico,議論を呼ぶ
 ve eribo,"dolorido, doloroso",Expressão,,com dor,"painful, sore",Expressions,"doloroso, adolorido",苦痛な
 ve kera,"rigoroso, severo",Expressão,,com regra,strict,Expressions,"estricto, riguroso",厳しい、厳格な
 upe diso,sem-teto,Expressão,,despido de casa,homeless,Expressions,sin hogar,住む家のない
@@ -7920,7 +7920,7 @@ bosihi,"piscar o olho, piscadela",Ações do corpo,bosi,som de olho,"to wink, wi
 ehehu,risadinha,Ações do corpo,,,giggle,Actions of the body,risita,くすくす笑い
 batu,criança pequena,Pessoas,,,toddler,People,niño pequeño,幼児
 emovi,"implorar, suplicar",Fala,,,"to beg, to plead",Speech,"rogar, suplicar",懇願する
-kurovi,"pregar uma peça, provocar brincando",Convivência,kuro,ação de truque,"to tease, to prank",Living together,"gastar una broma, tomar el pelo",からかう、いたずらする
+heribusovi,"pregar uma peça, provocar brincando",Convivência,heri,segredo + mão + ação,"to tease, to prank",Living together,"gastar una broma, tomar el pelo",からかう、いたずらする
 ehevi,"zombar, debochar",Convivência,,,"to mock, to make fun of",Living together,burlarse,あざける、ばかにする
 kahibi,poeta,Publicação,kahi,pessoa de poema,poet,Publishing,poeta,詩人
 irfesi,patins,Esporte,irfe,objeto de afrouxar,skates,Sport,patines,スケート靴、ローラースケート
@@ -7979,7 +7979,7 @@ velibi,joalheiro,Profissões,veli,pessoa de joia,jeweler,Professions,joyero,宝�
 bizubi,mergulhador,Profissões,bizu,pessoa de mergulhar,diver,Professions,buzo,ダイバー
 evibi,salva-vidas,Profissões,,,lifeguard,Professions,"salvavidas, socorrista",ライフガード
 kubabi,comediante,Profissões,kuba,pessoa de comédia,comedian,Professions,comediante,コメディアン
-kurobi,mágico (artista),Profissões,kuro,pessoa de truque,magician,Professions,"mago (artista), ilusionista",手品師
+heribusobi,mágico (artista),Profissões,heri,segredo + mão + pessoa,magician,Professions,"mago (artista), ilusionista",手品師
 bedudu,cárie,Doenças,bedu,pequeno lugar de dente,"tooth cavity, cavity",Diseases,caries,虫歯
 safusu,sarda,Aparência,safu,pequeno objeto de marrom,freckle,Looks,peca,そばかす
 bexipano,caspa,Sintomas,bexi,cabelo + pó,dandruff,Symptoms,caspa,ふけ
@@ -8239,7 +8239,7 @@ gonesu,palheta (de violão),Instrumentos,gone,pequeno objeto de violão,guitar p
 geno,berimbau,Instrumentos,,,berimbau,Instruments,berimbau,ビリンバウ
 agigu,afinado,"Contrários, sentidos",,,in tune,"Opposites, senses",afinado,調子の合った
 ugiga,desafinado,"Contrários, sentidos",,,out of tune,"Opposites, senses",desafinado,音の外れた
-kulesi,"disco de vinil, vinil",Som e música,kule,objeto de gravação,"vinyl record, record album",Sound and music,disco de vinilo,レコード（音楽の）
+kulusi,"disco de vinil, vinil",Som e música,kulu,objeto de gravação,"vinyl record, record album",Sound and music,disco de vinilo,レコード（音楽の）
 bisegoma,balé,Lazer,bise,pé + dança,ballet,Leisure,ballet,バレエ
 dabegeru,"hino nacional, hino",Som e música,dabe,país + canção,"national anthem, anthem",Sound and music,"himno nacional, himno",国歌
 sevudi,"cavalete de pintura, cavalete",Artes visuais,sevu,lugar de pintura,easel,Visual arts,caballete,イーゼル
@@ -8261,11 +8261,11 @@ sipevavo,compasso de desenho,Geometria,sipe,círculo + ferramenta,drawing compas
 debakapo,mapa-múndi,Papéis,deba,mundo + mapa,world map,Papers,mapamundi,世界地図
 one deba,hemisfério,Lugar,,,hemisphere,Place,hemisferio,半球
 hasu,vírgula,Gramática,,,comma,Grammar,coma (el signo),コンマ、読点
-hase,ponto e vírgula,Gramática,,,semicolon,Grammar,punto y coma,セミコロン
+hasusa,ponto e vírgula,Gramática,hasu,vírgula + objeto grande,semicolon,Grammar,punto y coma,セミコロン
 hasa,ponto final,Gramática,,,"period, full stop",Grammar,punto final,終止符、句点
-hesi,aspas,Gramática,,,quotation marks,Grammar,comillas,引用符、かぎかっこ
-hesu,ponto de interrogação,Gramática,,,question mark,Grammar,signo de interrogación,疑問符
-hesa,ponto de exclamação,Gramática,,,"exclamation mark, exclamation point",Grammar,signo de exclamación,感嘆符
+hukovulo,aspas,Gramática,huko,voz + anel,quotation marks,Grammar,comillas,引用符、かぎかっこ
+hikesodi,ponto de interrogação,Gramática,hike,pergunta + ponta,question mark,Grammar,signo de interrogación,疑問符
+mesisodi,ponto de exclamação,Gramática,mesi,sentimento + ponta,"exclamation mark, exclamation point",Grammar,signo de exclamación,感嘆符
 osivo kehu,vogal,Gramática,,,vowel,Grammar,vocal (la letra),母音
 oviso kehu,consoante,Gramática,,,consonant,Grammar,consonante,子音
 kuhonusosa,parágrafo,Gramática,kuho,palavra + grupo + objeto grande,paragraph,Grammar,párrafo,段落
@@ -8308,14 +8308,14 @@ debaboru,aquecimento global,Clima,deba,mundo + febre,global warming,Climate,cale
 akribamo pa bito,direitos humanos,Vínculos legais,,,human rights,Legal ties,derechos humanos,人権
 akribamo pa mubu,cidadania,Vínculos legais,,,citizenship,Legal ties,ciudadanía,市民権
 uriha koha,notícia falsa,Publicação,,,fake news,Publishing,noticia falsa,偽ニュース
-kohahike,entrevista coletiva,Publicação,koha,notícia + pergunta,press conference,Publishing,rueda de prensa,記者会見
+kohahikesa,entrevista coletiva,Publicação,koha,notícia + pergunta + objeto grande,press conference,Publishing,rueda de prensa,記者会見
 vukasu,cartucho de tinta,Aparelhos,vuka,pequeno objeto de impressora,"ink cartridge, cartridge",Devices,cartucho de tinta,インクカートリッジ
 kinisi,scanner,Aparelhos,kini,objeto de dado,scanner,Devices,escáner,スキャナー
 sukosa,projetor,Aparelhos,suko,grande objeto de tela,projector,Devices,proyector,プロジェクター
 sukosu,pixel,Mundo digital,suko,pequeno objeto de tela,pixel,Digital world,píxel,ピクセル
 vukusu,fone sem fio,Aparelhos,vuku,pequeno objeto de fone de ouvido,earbuds,Devices,auriculares inalámbricos,ワイヤレスイヤホン
-kolasi,navegador de internet,Mundo digital,kola,objeto de internet,"web browser, browser",Digital world,navegador de internet,ブラウザ
-kaxesu,aba do navegador,Mundo digital,kaxe,pequeno objeto de janela de programa,"browser tab, tab",Digital world,pestaña del navegador,タブ
+debakenasi,navegador de internet,Mundo digital,deba,mundo + rede + coisa,"web browser, browser",Digital world,navegador de internet,ブラウザ
+sukodatosu,aba do navegador,Mundo digital,suko,tela + janela + objeto pequeno,"browser tab, tab",Digital world,pestaña del navegador,タブ
 kiluvi,desinstalar,Mundo digital,kilu,ação de desinstalação,to uninstall,Digital world,desinstalar,アンインストールする
 gu divuvi,desbloquear,Mundo digital,,,to unblock,Digital world,desbloquear,ブロックを解除する
 sukosike,captura de tela,Mundo digital,suko,tela + foto,screenshot,Digital world,captura de pantalla,スクリーンショット

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Sentimiento y persona.
 | **O** | *moba* gobernante, rey | *mobe* alianza, unión |  | *mobo* sindicato |  |
 | **U** |  |  | *mubi* participación |  | *mubu* ciudadano |
 
-**Palabras más largas:** *mabohamo* jurado popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociología, *mabovido* autobús, bus, *mibebamo* derecho administrativo, *mibediso* ministerio, *mibedisobi* ministro, ministra, *mibename* beneficio, prestación, *mibevi* gobernar, *mibevimo* política, *mibevoma* gobernador, *mobaboli* príncipe, princesa, *mobagimebi* ajedrecista, jugador de ajedrez, *mobahuko* autoridad, *mobavubo* corona, *mobavubovi* coronar.
+**Palabras más largas:** *mabohamo* jurado popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociología, *mabokezi* folclore, *mabomesi* popularidad, *mabovido* autobús, bus, *mibebamo* derecho administrativo, *mibediso* ministerio, *mibedisobi* ministro, ministra, *mibename* beneficio, prestación, *mibevi* gobernar, *mibevimo* política, *mibevoma* gobernador, *mobaboli* príncipe, princesa, *mobagimebi* ajedrecista, jugador de ajedrez, *mobahuko* autoridad, *mobavubo* corona, *mobavubovi* coronar.
 
 ## M-M: Mentalidad
 
@@ -128,7 +128,7 @@ Sentimiento y forma.
 | **I** |  |  | *misi* sensación | *miso* molestia | *misu* sufrir |
 | **O** |  |  | *mosi* tensión | *moso* ansiedad |  |
 
-**Palabras más largas:** *mesidovu* relación de pareja, *mesigori* romanticismo, *mesiseki* emoji, emote, *misovi* molestar.
+**Palabras más largas:** *mesidovu* relación de pareja, *mesigori* romanticismo, *mesikezi* drama, *mesikime* intuición, *mesiseki* emoji, emote, *mesisodi* signo de exclamación, *misovi* molestar.
 
 ## M-D: Cargos y territorios
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -53,13 +53,13 @@ Fala e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* interrogatório | *hake* questionário |  |  |  |
-| **E** | *heka* polêmica | *heke* diálogo | *heki* conversa | *heko* bate-papo | *heku* cochicho |
+| **A** | *haka* interrogatório |  |  |  | *haku* conversa |
+| **E** |  | *heke* diálogo |  | *heko* bate-papo |  |
 | **I** | *hika* grito | *hike* pergunta, questão |  |  | *hiku* murmúrio, sussurro |
-| **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
+| **O** |  |  |  | *hoko* sotaque |  |
 | **U** |  |  | *huki* resposta | *huko* voz |  |
 
-**Palavras maiores:** *hekivi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukodame* auditório, *hukokiso* mensagem de voz, correio de voz, *hukonuso* coro (de vozes), *hukoplehe* gargalhar, *hukoplilgi* resmungar, *hukoplilgibi* resmungão, ranzinza, *hukosa* megafone, *hukoveyu* clave de dó, *hukovosu* microfone.
+**Palavras maiores:** *hakuvi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikekopi* questionário, *hikesodi* ponto de interrogação, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukodame* auditório, *hukodave* canal, *hukodavevi* transmitir, *hukokeyi* oratória, *hukokiso* mensagem de voz, correio de voz, *hukonuso* coro (de vozes), *hukoplehe* gargalhar, *hukoplilgi* resmungar, *hukoplilgibi* resmungão, ranzinza, *hukosa* megafone, *hukoveyu* clave de dó, *hukovosu* microfone, *hukovulo* aspas.
 
 ## H-B: Quem fala no tribunal
 
@@ -121,7 +121,7 @@ Fala e vida.
 | **O** | *hora* corrigir | *hore* precisão | *hori* resultado | *horo* deslize |  |
 | **U** | *hura* revelação | *hure* confissão | *huri* caso | *huro* disfarce | *huru* fraude |
 
-**Palavras maiores:** *heribi* clandestino, *heribosi* espião, *herikiyo* investigação, *herikiyobi* detetive, investigador, *heriname* suborno, *herinamevi* subornar, *herisi* oculto, *herivi* chantagear, *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
+**Palavras maiores:** *heribi* clandestino, *heribosi* espião, *heribuso* truque, *heribusobi* mágico (artista), *heribusovi* pregar uma peça, provocar brincando, *herihuko* cochicho, *herikime* enigma, *herikiyo* investigação, *herikiyobi* detetive, investigador, *herikuho* senha, *heriname* suborno, *herinamevi* subornar, *herisi* oculto, *herivi* chantagear, *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
 
 ## H-S: Gramática
 
@@ -129,9 +129,10 @@ Fala e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hasa* ponto final | *hase* ponto e vírgula |  |  | *hasu* vírgula |
-| **E** | *hesa* ponto de exclamação |  | *hesi* aspas |  | *hesu* ponto de interrogação |
-| **O** | *hosa* verbo | *hose* advérbio | *hosi* gramática | *hoso* adjetivo | *hosu* substantivo |
+| **A** | *hasa* ponto final |  |  |  | *hasu* vírgula |
+| **O** |  | *hose* advérbio |  | *hoso* adjetivo |  |
+
+**Palavras maiores:** *hasusa* ponto e vírgula.
 
 ## H-F: Com que força se afirma
 
@@ -217,13 +218,13 @@ Fala e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haza* axioma | *haze* premissa | *hazi* proposição | *hazo* inferência | *hazu* corolário |
-| **E** | *heza* dedução |  | *hezi* raciocínio | *hezo* analogia | *hezu* indução |
+| **A** | *haza* axioma |  | *hazi* proposição |  | *hazu* corolário |
+| **E** |  |  |  | *hezo* analogia |  |
 | **I** | *hiza* tese |  | *hizi* síntese |  | *hizu* antítese |
-| **O** | *hoza* coerência |  | *hozi* dialética | *hozo* paradoxo | *hozu* falácia |
+| **O** |  |  |  | *hozo* paradoxo |  |
 | **U** | *huza* teorema |  | *huzi* demonstração matemática |  | *huzu* conjectura |
 
-**Palavras maiores:** *hezavi* deduzir, *hezuvi* induzir, pelo raciocínio, *hizivi* sintetizar.
+**Palavras maiores:** *hizivi* sintetizar.
 
 ## Contrários com H
 

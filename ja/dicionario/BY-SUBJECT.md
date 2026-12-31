@@ -750,23 +750,23 @@
 | 単語 | 日本語 |
 |---|---|
 | kata | 超知能 |
-| kate | 言語モデル |
+| kihekane | 言語モデル |
 | kati | 機械学習 |
-| kato | ニューラルネットワーク |
+| biyokena | ニューラルネットワーク |
 | katu | パラメーター |
-| keta | プロンプト |
-| keti | 文章生成 |
-| ketu | モデルの出力 |
-| kito | 偏り、バイアス |
+| kunohike | プロンプト |
+| kanekuho | 文章生成 |
+| kunohuko | モデルの出力 |
+| delakime | 偏り、バイアス |
 | kitu | ハルシネーション（AIの） |
-| koti | トークン |
+| kuhosu | トークン |
 | kuta | 自律システム |
-| kute | AIエージェント |
+| vimokuno | AIエージェント |
 | kuti | 自動化 |
-| kuto | バーチャルアシスタント |
+| evikuno | バーチャルアシスタント |
 | kutu | 手作業 |
 | kutivi | 自動化する |
-| ketivi | 文章を生成する |
+| kanekuhovi | 文章を生成する |
 
 ## 衣装と小物
 
@@ -1032,11 +1032,11 @@
 | 単語 | 日本語 |
 |---|---|
 | kafa | 紋章 |
-| kafe | ロゴ |
+| vemiseki | ロゴ |
 | kafi | 商標、ブランド |
-| kafo | 略語（頭文字） |
-| kefa | 名字 |
-| kefi | あだ名 |
+| kehukohi | 略語（頭文字） |
+| bolakohi | 名字 |
+| kohisu | あだ名 |
 
 ## 建築材料：接着剤と塗料
 
@@ -1430,29 +1430,29 @@
 | 単語 | 日本語 |
 |---|---|
 | laha | 報道機関、メディア |
-| lahe | チャンネル、水路 |
+| hukodave | チャンネル、水路 |
 | lahi | 通信、コミュニケーション |
-| laho | インタビュー |
+| kohahike | インタビュー |
 | lahu | ことづて |
-| leha | 演説 |
+| lehesa | 演説 |
 | lehe | 講演、講義 |
-| lehi | 発表、プレゼン |
+| lehesi | 発表、プレゼン |
 | leho | 広告、お知らせ |
-| lehu | 標語 |
+| lehosu | 標語 |
 | liha | 名声 |
-| lihe | 人気 |
+| mabomesi | 人気 |
 | lihi | 評判 |
-| liho | 批判 |
+| vasokuho | 批判 |
 | lihu | スキャンダル |
-| loha | 観衆、世間 |
+| lohesa | 観衆、世間 |
 | lohe | 客席の観客 |
-| lohi | ファン |
+| lohebi | ファン |
 | loho | 聞き手、リスナー |
 | lahivi | 伝える、連絡し合う |
-| lahovi | インタビューする、面接する |
+| kohahikevi | インタビューする、面接する |
 | lehovi | 発表する、知らせる |
-| lahevi | 放送する、伝送する |
-| lehibi | 司会者 |
+| hukodavevi | 放送する、伝送する |
+| lehebi | 司会者 |
 | hikehi | 世論調査 |
 
 ## 比較
@@ -1678,16 +1678,16 @@
 |---|---|
 | kava | 傑作 |
 | kavi | 芸術 |
-| kavo | 作品、絵 |
+| kavisi | 作品、絵 |
 | kavu | 芸術家 |
 | kivi | 文化 |
 | kuvi | 技術、テクノロジー |
 | kuvu | 技術者 |
 | kiva | 文化遺産 |
-| kive | 展覧会 |
-| kivo | 民間伝承 |
+| sevudame | 展覧会 |
+| mabokezi | 民間伝承 |
 | kivu | 手工芸 |
-| kivevi | 展示する |
+| sevudamevi | 展示する |
 
 ## 乳製品
 
@@ -1779,33 +1779,33 @@
 
 | 単語 | 日本語 |
 |---|---|
-| kola | インターネット |
+| debakena | インターネット |
 | kalo | 電話、携帯電話 |
 | kali | 接続 |
-| kela | アップロード |
-| keli | 転送 |
-| kelu | ダウンロード |
+| izekena | アップロード |
+| kenavade | 転送 |
+| izokena | ダウンロード |
 | kila | インストール |
-| kile | 更新、アップデート |
+| egikoni | 更新、アップデート |
 | kili | 設定 |
 | kilu | アンインストール |
 | kole | プラットフォーム |
-| koli | リンク |
-| kule | 録音、録画 |
+| kenadave | リンク |
+| kulu | 録音、録画 |
 | kuli | 音声 |
-| kulevi | 録音する、録画する |
+| kuluvi | 録音する、録画する |
 | kilavi | インストールする |
-| kilevi | 更新する |
+| egikonivi | 更新する |
 | kalovi | 電話をかける |
-| kelivi | 転送する、移す |
-| kelavi | アップロードする |
-| keluvi | ダウンロードする |
-| kenivi | 添付する |
+| kenavadevi | 転送する、移す |
+| izekenavi | アップロードする |
+| izokenavi | ダウンロードする |
+| kanekopivi | 添付する |
 | sikekoni | QRコード |
 | kanepetu | 電子ごみ |
 | sukosu | ピクセル |
-| kolasi | ブラウザ |
-| kaxesu | タブ |
+| debakenasi | ブラウザ |
+| sukodatosu | タブ |
 | kiluvi | アンインストールする |
 | gu divuvi | ブロックを解除する |
 | sukosike | スクリーンショット |
@@ -2373,7 +2373,7 @@
 | ve tahu | ランダムな、無作為の |
 | pe texamesi | 思いがけない、予想外の |
 | ve sepa | 有毒な、毒のある |
-| ve heka | 議論を呼ぶ |
+| ve pogihuko | 議論を呼ぶ |
 | ve eribo | 苦痛な |
 | ve kera | 厳しい、厳格な |
 | upe diso | 住む家のない |
@@ -2727,7 +2727,7 @@
 | luha | オタク |
 | luhasu | ギーク |
 | luhi | ファン仲間 |
-| lohisu | ライトなファン |
+| lohesu | ライトなファン |
 | luhu | 新人、初心者（趣味の） |
 | xevavela | 弓 |
 | vere | やり |
@@ -2750,11 +2750,11 @@
 | safivi | 顔を赤らめる |
 | amizubi | 片思いの相手、気になる人 |
 | iretu | 昼寝 |
-| kebibu | ちびキャラ |
-| kebihi | 声優の演技、吹き替え |
-| kobihi | ネタバレ |
+| kovubotu | ちびキャラ |
+| kovuhuko | 声優の演技、吹き替え |
+| kobehi | ネタバレ |
 | luhadi | 同人イベント、コンベンション |
-| lohisi | グッズ（ファン向けの） |
+| lohesi | グッズ（ファン向けの） |
 | vonibexi | かつら |
 | mesiseki | 絵文字、スタンプ |
 | prifisa | ラーメン |
@@ -2780,7 +2780,7 @@
 | gimesi | アイテム（ゲームの） |
 | gimesu | コントローラー（ゲームの） |
 | kinavu | ラグ、遅延（通信の） |
-| kokisu | グリッチ、一瞬の乱れ |
+| gimeprotu | グリッチ、一瞬の乱れ |
 | kunobi | サイボーグ |
 | lonabi | エルフ |
 | posubi | ドワーフ（空想の） |
@@ -2789,7 +2789,7 @@
 | lonuri | ゾンビ |
 | lonusu | スライム |
 | pogiri | 不死鳥、フェニックス |
-| kebaba | スーパーヒーロー |
+| kibaba | スーパーヒーロー |
 | ehehe | ははは、笑（ネット用語） |
 | vadevume | パーティー（冒険の仲間） |
 | sokugori | サウンドトラック |
@@ -2803,11 +2803,11 @@
 | zedibito | 宇宙人 |
 | tinevade | 時間旅行、タイムトラベル |
 | efa deba | 異世界 |
-| amizu kebi | 推しキャラ、嫁・旦那（オタク用語） |
+| amizu kovubito | 推しキャラ、嫁・旦那（オタク用語） |
 | fa abipu | 親友 |
 | hukobi | 声優 |
 | lonubi | 鬼 |
-| kubebi | 冒険者 |
+| vadekezibi | 冒険者 |
 
 ## 幾何学
 
@@ -2899,17 +2899,17 @@
 
 | 単語 | 日本語 |
 |---|---|
-| hosa | 動詞 |
+| ivikuho | 動詞 |
 | hose | 副詞 |
-| hosi | 文法 |
+| kihekera | 文法 |
 | hoso | 形容詞 |
-| hosu | 名詞 |
+| kohikuho | 名詞 |
 | hasu | コンマ、読点 |
-| hase | セミコロン |
+| hasusa | セミコロン |
 | hasa | 終止符、句点 |
-| hesi | 引用符、かぎかっこ |
-| hesu | 疑問符 |
-| hesa | 感嘆符 |
+| hukovulo | 引用符、かぎかっこ |
+| hikesodi | 疑問符 |
+| mesisodi | 感嘆符 |
 | osivo kehu | 母音 |
 | oviso kehu | 子音 |
 | kuhonusosa | 段落 |
@@ -3101,11 +3101,11 @@
 | 単語 | 日本語 |
 |---|---|
 | vaya | メス（手術の） |
-| vaye | 注射器 |
+| valevaho | 注射器 |
 | vayi | 医療器具 |
-| vayo | カテーテル |
+| berivolu | カテーテル |
 | vayu | 体温計、温度計 |
-| veya | 担架 |
+| beriduse | 担架 |
 | veye | 車いす |
 | veyo | 松葉づえ |
 | vuyu | つえ |
@@ -3292,28 +3292,28 @@
 | 単語 | 日本語 |
 |---|---|
 | kara | 起源 |
-| kare | 原因 |
+| prolakime | 原因 |
 | kari | 理由、動機 |
-| karo | 目的 |
+| itakime | 目的 |
 | karu | 帰結 |
 | kura | 仕組み、体系、構造 |
 | kere | モデル、手本 |
 | kera | 規則、ルール |
 | kero | 方法、やり方 |
-| keru | 細部、詳細 |
+| kimepano | 細部、詳細 |
 | kira | 理論 |
-| kire | 計画、戦略 |
+| kapokime | 計画、戦略 |
 | kiri | 概念 |
-| kiro | テーマ、話題 |
+| sodikime | テーマ、話題 |
 | kiru | 仮説 |
-| kora | 優先 |
+| unokime | 優先 |
 | kore | 選択 |
-| kori | 選択肢 |
+| koresi | 選択肢 |
 | koro | 例外 |
 | eriko | 謎、神秘 |
-| kure | なぞなぞ、難問 |
+| herikime | なぞなぞ、難問 |
 | kuri | 神話、伝説 |
-| kuro | トリック、仕掛け |
+| heribuso | トリック、仕掛け |
 | karivi | 正当化する、理由を示す |
 | erikohi | 未知数 |
 | erako | 激しい謎 |
@@ -3331,7 +3331,7 @@
 | 単語 | 日本語 |
 |---|---|
 | saka | 連続ドラマ、シリーズ |
-| sake | 映画館 |
+| sokudiso | 映画館 |
 | soku | 映画 |
 | saku | 俳優 |
 | suko | 画面 |
@@ -3344,9 +3344,9 @@
 | sike | 写真 |
 | seko | 写真をとる |
 | suku | 写真家 |
-| siko | 彫る |
+| pabesekivi | 彫る |
 | siku | 彫刻家 |
-| sako | 撮影する |
+| sokuvi | 撮影する |
 | sokuhi | ドキュメンタリー |
 | sokubi | 映画監督 |
 | sokusu | 予告編 |
@@ -3566,28 +3566,28 @@
 | 単語 | 日本語 |
 |---|---|
 | kaxa | 全画面 |
-| kaxe | ウィンドウ |
+| sukodato | ウィンドウ |
 | kaxi | インターフェース |
-| kaxo | メニュー（画面の） |
+| sukokuho | メニュー（画面の） |
 | kaxu | アイコン |
-| kexa | ドラッグ |
-| kexi | クリック |
+| boxudave | ドラッグ |
+| kexo | クリック |
 | kixa | 暗号化 |
-| kixe | ファイアウォール |
+| pogidipo | ファイアウォール |
 | kixi | 情報セキュリティ |
-| kixo | 脆弱性 |
+| koniyudo | 脆弱性 |
 | kixu | 不正侵入 |
-| koxa | ランサムウェア攻撃 |
+| konihoma | ランサムウェア攻撃 |
 | koxe | トロイの木馬 |
-| koxi | マルウェア |
+| konisepa | マルウェア |
 | koxo | ネット詐欺 |
-| koxu | スパム |
+| petukiso | スパム |
 | kuxa | クラウド（データの） |
 | kuxi | 記憶装置 |
-| kuxo | ハードディスク |
+| kanevuso | ハードディスク |
 | kuxu | USBメモリー |
-| kexivi | クリックする |
-| kexavi | ドラッグする |
+| kexovi | クリックする |
+| boxudavevi | ドラッグする |
 | kixavi | 暗号化する |
 | kixuvi | 不正に侵入する |
 | kuxivi | 保存する（データを） |
@@ -3895,7 +3895,7 @@
 | lupavi | 解放する |
 | atukimebi | 人種差別主義者、偏見のある人 |
 | busovi | 握手する、握手 |
-| kurovi | からかう、いたずらする |
+| heribusovi | からかう、いたずらする |
 | ehevi | あざける、ばかにする |
 | omixovimo | ボランティア活動 |
 | lumovi | 甘やかす |
@@ -4286,18 +4286,18 @@
 |---|---|
 | kama | 悟り |
 | kami | 理解 |
-| kamo | 理解する、わかる |
-| kemi | 知覚 |
+| kamivi | 理解する、わかる |
+| kemosi | 知覚 |
 | kemo | 気づく |
-| kemu | 注意、注目 |
+| kemoti | 注意、注目 |
 | kime | 考え、アイデア |
 | bibezare | 理性、言い分 |
-| kimo | 考える |
+| kima | 考える |
 | kimu | 思考 |
-| komi | 想像力 |
+| bibeseki | 想像力 |
 | komo | 夢を見る |
 | komu | 夢 |
-| kume | 幻想、錯覚 |
+| bibepoza | 幻想、錯覚 |
 | kumi | 無意識 |
 | etibo | 眠り、眠気 |
 | ogivi | 忍耐、辛抱 |
@@ -4305,11 +4305,11 @@
 | akihi | 記憶、思い出、おみやげ |
 | migivi | ～したい気分である |
 | akehi | 知識 |
-| komivi | 想像する |
-| kemuvi | 観察する |
-| kema | 直感 |
+| bibesekivi | 想像する |
+| kemotivi | 観察する |
+| mesikime | 直感 |
 | keme | 論理 |
-| koma | 創造力 |
+| kimesa | 創造力 |
 | kome | 空想 |
 | kimuvi | じっくり考える |
 | etabo | 激しい眠気 |
@@ -4484,9 +4484,9 @@
 | naga | 高速回線 |
 | nagi | データの流れ |
 | nagu | 遅い回線 |
-| nega | 携帯電話の基地局 |
-| negi | ルーター |
-| negu | ブルートゥース |
+| kalodefu | 携帯電話の基地局 |
+| kenavosu | ルーター |
+| yulekena | ブルートゥース |
 
 ## 数（かず）
 
@@ -7372,7 +7372,7 @@
 | bizubi | ダイバー |
 | evibi | ライフガード |
 | kubabi | コメディアン |
-| kurobi | 手品師 |
+| heribusobi | 手品師 |
 | prabubi | メイク係 |
 | birabi | 助産師 |
 | ivobi | 庭師 |
@@ -7391,34 +7391,34 @@
 | 単語 | 日本語 |
 |---|---|
 | kaka | フレームワーク |
-| kake | ライブラリ（コード） |
+| konivuso | ライブラリ（コード） |
 | kaki | ソフトウェア |
-| kako | 関数（コード） |
+| konivosu | 関数（コード） |
 | kaku | コードの一行 |
-| keka | データベース |
+| kinidi | データベース |
 | keke | 表計算シート |
-| keki | データ構造 |
+| kinisa | データ構造 |
 | keko | バイト |
-| keku | ビット |
+| kinisu | ビット |
 | kika | アルゴリズム |
-| kike | ループ |
+| konivulo | ループ |
 | kiki | 命令、コマンド |
-| kiko | 変数 |
+| konivaho | 変数 |
 | kiku | 定数 |
-| koka | システム障害 |
+| kanebeha | システム障害 |
 | koke | フリーズ |
-| koki | バグ |
+| koniprotu | バグ |
 | koko | システム警告 |
 | kuka | 要件 |
 | kofe | 試作品、プロトタイプ |
 | kuki | コンパイル |
-| kuko | ベータテスト |
+| konikiyo | ベータテスト |
 | kuku | 正式版 |
 | kakivi | プログラムを書く |
 | kokevi | 固まる、フリーズする（機械が） |
 | kukivi | コンパイルする |
 | kakibi | プログラマー |
-| kekibi | データサイエンティスト |
+| kinibi | データサイエンティスト |
 
 ## 公共の建物
 
@@ -7481,7 +7481,7 @@
 | kigibi | 語り手、ナレーター |
 | kahibi | 詩人 |
 | uriha koha | 偽ニュース |
-| kohahike | 記者会見 |
+| kohahikesa | 記者会見 |
 | kahehe | メタブック（書物についての書物） |
 
 ## 量
@@ -7506,23 +7506,23 @@
 | 単語 | 日本語 |
 |---|---|
 | haza | 公理 |
-| haze | 前提 |
+| dosukime | 前提 |
 | hazi | 命題 |
-| hazo | 推論 |
+| bibesase | 推論 |
 | hazu | 系（数学） |
-| heza | 演繹 |
-| hezi | 推論、理屈 |
+| izokime | 演繹 |
+| bibedave | 推論、理屈 |
 | hezo | 類推 |
-| hezu | 帰納 |
+| izekime | 帰納 |
 | hiza | 正（テーゼ） |
 | hizi | 合（ジンテーゼ） |
 | hizu | 反（アンチテーゼ） |
-| hoza | 一貫性 |
-| hozi | 弁証法 |
+| kimevela | 一貫性 |
+| upikime | 弁証法 |
 | hozo | 逆説、パラドックス |
-| hozu | 詭弁 |
-| hezavi | 演繹する、推し量る |
-| hezuvi | 帰納する |
+| yudokime | 詭弁 |
+| izokimevi | 演繹する、推し量る |
+| izekimevi | 帰納する |
 | hizivi | 総合する、まとめ上げる |
 | huza | 定理 |
 | huzi | 数学の証明 |
@@ -7862,20 +7862,20 @@
 
 | 単語 | 日本語 |
 |---|---|
-| keba | ヒーロー |
+| kiba | ヒーロー |
 | kebe | 主人公 |
-| kebi | 登場人物 |
+| kovubito | 登場人物 |
 | kebo | 脇役 |
-| kebu | 悪役 |
-| koba | シーズン（番組の） |
+| sepabito | 悪役 |
+| kobesa | シーズン（番組の） |
 | kobe | エピソード、話 |
-| kobi | 場面、シーン |
+| kobesu | 場面、シーン |
 | kobo | 抜粋 |
-| kobu | 字幕 |
+| sukokehu | 字幕 |
 | kuba | コメディー、喜劇 |
-| kube | 冒険もの |
+| vadekezi | 冒険もの |
 | kubi | ジャンル（物語の） |
-| kubo | ドラマ |
+| mesikezi | ドラマ |
 | kubu | 悲劇 |
 
 ## 感覚
@@ -8038,14 +8038,14 @@
 | 単語 | 日本語 |
 |---|---|
 | laya | 有名人 |
-| laye | インフルエンサー |
+| kenavoma | インフルエンサー |
 | layi | プロフィール |
-| layo | ユーザー |
+| kanebi | ユーザー |
 | layu | 匿名の人 |
 | liya | ライブ配信 |
-| liye | 投稿 |
+| kenakoha | 投稿 |
 | liyi | ウェブページ |
-| liyo | いいね |
+| kenamesi | いいね |
 | liyu | 通知 |
 
 ## 柔らかい物質
@@ -8083,7 +8083,7 @@
 | gorihi | 楽譜 |
 | geruvu | 鼻歌を歌う |
 | vezahi | サイレン |
-| kulesi | レコード（音楽の） |
+| kulusi | レコード（音楽の） |
 | dabegeru | 国歌 |
 
 ## 音と反応
@@ -8128,7 +8128,7 @@
 | 単語 | 日本語 |
 |---|---|
 | hike | 質問 |
-| heki | 会話 |
+| haku | 会話 |
 | hika | 叫び声 |
 | huko | 声 |
 | hiku | つぶやき、ささやき声 |
@@ -8137,18 +8137,18 @@
 | eduhi | 呼びかけ、招待 |
 | ihehi | うわさ話、ゴシップ |
 | eglihi | ほめことば |
-| hoki | 話し方 |
+| kihesa | 話し方 |
 | haka | 尋問 |
-| hake | アンケート |
-| heka | 論争 |
+| hikekopi | アンケート |
+| pogihuko | 論争 |
 | heke | 対話 |
 | heko | おしゃべり |
-| heku | ささやき |
-| hoka | 雄弁術 |
+| herihuko | ささやき |
+| hukokeyi | 雄弁術 |
 | hoko | なまり |
-| hoku | スラング、俗語 |
+| devikihe | スラング、俗語 |
 | hikevi | 尋問する |
-| hekivi | 対話する |
+| hakuvi | 対話する |
 | emovi | 懇願する |
 | ekoko | どもる |
 | ihehivi | うわさ話をする |
@@ -8462,25 +8462,25 @@
 | kanu | コンピューターウイルス |
 | kena | ネットワーク |
 | kene | ウェブサイト |
-| keni | ファイル |
+| kanekopi | ファイル |
 | keno | フォルダー |
-| kenu | パスワード |
+| herikuho | パスワード |
 | kina | サーバー |
-| kine | キーボード |
+| kehudoya | キーボード |
 | kini | データ |
-| kino | マウス（パソコンの） |
+| kanepreti | マウス（パソコンの） |
 | kinu | キー、ボタン |
 | kane | コンピューター、デスクトップ |
 | kone | ノートパソコン |
 | kibi | コンピューター機器 |
 | kono | タブレット |
-| konu | スマートウォッチ |
+| kanetate | スマートウォッチ |
 | kuna | マザーボード |
-| kune | グラフィックボード |
+| sikekane | グラフィックボード |
 | kuni | 電子部品 |
 | kefo | プロセッサー、CPU |
 | kunu | チップ |
-| kinevi | 文字を打つ、入力する |
+| kehudoyavi | 文字を打つ、入力する |
 | kena pe volu | 無線LAN、ワイファイ |
 
 ## 気質
@@ -9000,16 +9000,16 @@
 | faha | 幸いにも |
 | fahi | どうやら |
 | fahu | 残念ながら |
-| feha | 明らかに |
+| fuha | 明らかに |
 | fehe | 率直に、心から |
-| fehi | おそらくは、～とされる |
+| fuhi | おそらくは、～とされる |
 | fiha | 絶対に |
-| fihe | かなり |
+| feho | かなり |
 | fihi | 比較的 |
-| fiho | わずかに |
-| foha | 直接 |
+| fihu | わずかに |
+| foho | 直接 |
 | fohe | 本人が、直接会って |
-| fohu | 間接的に |
+| fuhu | 間接的に |
 | avixuhi | 皮肉、嫌味 |
 
 ## 天気

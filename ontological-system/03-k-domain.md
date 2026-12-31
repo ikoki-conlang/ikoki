@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.069a_
+_Version 0.070a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper | *kopo* card |  |
 | **U** | *kupa* outline, scheme |  | *kupi* chart, graph |  |  |
 
-**Longer words:** *kapuvi* to apply for, *kopidopu* stock exchange, *kopigido* origami, *kopikahe* notebook, *kopiname* bill, banknote, *kopiplufri* to stamp, *kopisu* note, *kopivaso* scissors, *kopivi* to wrap.
+**Longer words:** *kapokime* plan, strategy, *kapuvi* to apply for, *kopidopu* stock exchange, *kopigido* origami, *kopikahe* notebook, *kopiname* bill, banknote, *kopiplufri* to stamp, *kopisu* note, *kopivaso* scissors, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -66,13 +66,11 @@ Knowledge and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kata* superintelligence | *kate* language model | *kati* machine learning | *kato* neural network | *katu* parameter |
-| **E** | *keta* prompt |  | *keti* text generation |  | *ketu* model output |
-| **I** |  |  | *kiti* degree of curiosity | *kito* bias | *kitu* AI hallucination |
-| **O** |  |  | *koti* token |  |  |
-| **U** | *kuta* autonomous system | *kute* AI agent | *kuti* automation | *kuto* virtual assistant | *kutu* manual task |
+| **A** | *kata* superintelligence |  | *kati* machine learning |  | *katu* parameter |
+| **I** |  |  | *kiti* degree of curiosity |  | *kitu* AI hallucination |
+| **U** | *kuta* autonomous system |  | *kuti* automation |  | *kutu* manual task |
 
-**Longer words:** *ketivi* to generate text, *kutivi* to automate.
+**Longer words:** *kutivi* to automate.
 
 ## K-K: Programming
 
@@ -80,13 +78,13 @@ Knowledge and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *kake* code library | *kaki* software | *kako* function (code) | *kaku* line of code |
-| **E** | *keka* database | *keke* spreadsheet | *keki* data structure | *keko* byte | *keku* bit |
-| **I** | *kika* algorithm | *kike* loop | *kiki* command (computing) | *kiko* variable (code) | *kiku* constant (code) |
-| **O** | *koka* system failure | *koke* freeze (computing) | *koki* bug | *koko* system alert |  |
-| **U** | *kuka* requirement | *kuke* pen | *kuki* compilation | *kuko* beta test | *kuku* final release |
+| **A** | *kaka* framework |  | *kaki* software |  | *kaku* line of code |
+| **E** |  | *keke* spreadsheet |  | *keko* byte |  |
+| **I** | *kika* algorithm |  | *kiki* command (computing) |  | *kiku* constant (code) |
+| **O** |  | *koke* freeze (computing) |  | *koko* system alert |  |
+| **U** | *kuka* requirement | *kuke* pen | *kuki* compilation |  | *kuku* final release |
 
-**Longer words:** *kakibi* programmer, *kakivi* to program, *kekibi* data scientist, *kokevi* to freeze, *kukivi* to compile.
+**Longer words:** *kakibi* programmer, *kakivi* to program, *kokevi* to freeze, *kukivi* to compile.
 
 ## K-B: Fiction
 
@@ -95,12 +93,12 @@ Knowledge and person.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaba* science fiction |  | *kabi* fiction |  | *kabu* slice of life |
-| **E** | *keba* hero, heroine | *kebe* protagonist | *kebi* character | *kebo* supporting character | *kebu* villain |
-| **I** |  |  | *kibi* computer equipment |  |  |
-| **O** | *koba* season (of a series) | *kobe* episode | *kobi* scene | *kobo* excerpt | *kobu* subtitle |
-| **U** | *kuba* comedy | *kube* adventure | *kubi* genre (of story) | *kubo* drama | *kubu* tragedy |
+| **E** |  | *kebe* protagonist |  | *kebo* supporting character |  |
+| **I** | *kiba* hero, heroine |  | *kibi* computer equipment |  |  |
+| **O** |  | *kobe* episode |  | *kobo* excerpt |  |
+| **U** | *kuba* comedy |  | *kubi* genre (of story) |  | *kubu* tragedy |
 
-**Longer words:** *kubabi* comedian.
+**Longer words:** *kibaba* superhero, *kobehi* spoiler, *kobesa* season (of a series), *kobesu* scene, *kubabi* comedian.
 
 
 ## K-M: Mind
@@ -109,13 +107,13 @@ Knowledge and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kama* enlightenment |  | *kami* comprehension | *kamo* to understand | *kamu* meaning |
-| **E** | *kema* intuition | *keme* logic | *kemi* perception | *kemo* to notice, to perceive | *kemu* attention |
-| **I** |  | *kime* idea |  | *kimo* to think | *kimu* thought |
-| **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
-| **U** | *kuma* translation | *kume* illusion | *kumi* unconscious |  |  |
+| **A** | *kama* enlightenment |  | *kami* comprehension |  | *kamu* meaning |
+| **E** |  | *keme* logic |  | *kemo* to notice, to perceive |  |
+| **I** | *kima* to think | *kime* idea |  |  | *kimu* thought |
+| **O** |  | *kome* fantasy |  | *komo* to dream | *komu* dream |
+| **U** | *kuma* translation |  | *kumi* unconscious |  |  |
 
-**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedave* planning, *kimedeba* ideology, *kimekiyo* strategy test, *kimenimo* innovation, *kimenimovi* to innovate, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
+**Longer words:** *kamivi* to understand, *kamuvi* to mean, *kemosi* perception, *kemoti* attention, *kemotivi* to observe, *kimedave* planning, *kimedeba* ideology, *kimekiyo* strategy test, *kimenimo* innovation, *kimenimovi* to innovate, *kimepano* detail, *kimesa* creativity, *kimeseki* diagram, *kimesu* tip, hint, *kimevela* coherence, *kimuvi* to reflect, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
 
 ## K-G: Publications
 
@@ -137,12 +135,12 @@ Knowledge and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kava* masterpiece |  | *kavi* art | *kavo* work of art, painting | *kavu* artist |
-| **I** | *kiva* cultural heritage | *kive* exhibition | *kivi* culture | *kivo* folklore | *kivu* handicraft |
+| **A** | *kava* masterpiece |  | *kavi* art |  | *kavu* artist |
+| **I** | *kiva* cultural heritage |  | *kivi* culture |  | *kivu* handicraft |
 | **O** |  |  |  |  | *kovu* theater, amphitheater |
 | **U** |  |  | *kuvi* technique, technology |  | *kuvu* technician |
 
-**Longer words:** *kavidi* museum, *kavidu* gallery, *kavivi* to make art, *kavudi* stage, *kivevi* to exhibit.
+**Longer words:** *kavidi* museum, *kavidu* gallery, *kavisi* work of art, painting, *kavivi* to make art, *kavudi* stage, *kovubito* character, *kovubotu* chibi, *kovuhuko* voice acting, dubbing.
 
 ## K-R: Ideas
 
@@ -150,13 +148,13 @@ Knowledge and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kara* origin | *kare* cause | *kari* motive, reason | *karo* purpose, goal | *karu* consequence |
-| **E** | *kera* rule | *kere* model |  | *kero* method, way, manner | *keru* detail |
-| **I** | *kira* theory | *kire* plan, strategy | *kiri* concept | *kiro* theme, subject | *kiru* hypothesis |
-| **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
-| **U** | *kura* system, structure | *kure* enigma, riddle | *kuri* myth, legend | *kuro* trick |  |
+| **A** | *kara* origin |  | *kari* motive, reason |  | *karu* consequence |
+| **E** | *kera* rule | *kere* model |  | *kero* method, way, manner |  |
+| **I** | *kira* theory |  | *kiri* concept |  | *kiru* hypothesis |
+| **O** |  | *kore* choice |  | *koro* exception |  |
+| **U** | *kura* system, structure |  | *kuri* myth, legend |  |  |
 
-**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *keragori* Classicism, *keraname* fixed income, *kurobi* magician, *kurovi* to tease, to prank.
+**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *keragori* Classicism, *keraname* fixed income, *koresi* option.
 
 ## K-S: Documents and meaning
 
@@ -178,8 +176,8 @@ Knowledge and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kafa* emblem | *kafe* logo | *kafi* trademark, brand | *kafo* acronym |  |
-| **E** | *kefa* surname, last name | *kefe* table (chart) | *kefi* nickname | *kefo* processor |  |
+| **A** | *kafa* emblem |  | *kafi* trademark, brand |  |  |
+| **E** |  | *kefe* table (chart) |  | *kefo* processor |  |
 | **O** |  | *kofe* prototype |  | *kofo* signature |  |
 
 **Longer words:** *kofosi* rubber stamp, *kofovi* to sign.
@@ -196,7 +194,7 @@ Knowledge and speech.
 | **O** | *koha* news |  | *kohi* name |  |  |
 | **U** | *kuha* alphabet |  |  | *kuho* word |  |
 
-**Longer words:** *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahibi* poet, *keheri* biography, *kehukeyi* algebra, *kehusu* syllable, *kehuvi* to spell, *kohabi* journalist, *kohahike* press conference, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
+**Longer words:** *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahibi* poet, *keheri* biography, *kehudoya* keyboard, *kehudoyavi* to type, *kehukeyi* algebra, *kehukohi* acronym, *kehusu* syllable, *kehuvi* to spell, *kihekane* language model, *kihekera* grammar, *kihesa* manner of speaking, speech, *kohabi* journalist, *kohahike* interview, *kohahikesa* press conference, *kohahikevi* to interview, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohikuho* noun, *kohisu* nickname, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line, *kuhosu* token.
 
 ## K-N: Computer and network
 
@@ -205,12 +203,12 @@ Knowledge and quantity.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kana* artificial intelligence | *kane* computer, desktop computer |  |  | *kanu* computer virus |
-| **E** | *kena* network | *kene* website | *keni* file | *keno* folder | *kenu* password |
-| **I** | *kina* server | *kine* keyboard | *kini* data | *kino* computer mouse | *kinu* button (key) |
-| **O** |  | *kone* laptop | *koni* code | *kono* tablet | *konu* smartwatch |
-| **U** | *kuna* motherboard | *kune* graphics card | *kuni* electronic component | *kuno* robot | *kunu* chip |
+| **E** | *kena* network | *kene* website |  | *keno* folder |  |
+| **I** | *kina* server |  | *kini* data |  | *kinu* button (key) |
+| **O** |  | *kone* laptop | *koni* code | *kono* tablet |  |
+| **U** | *kuna* motherboard |  | *kuni* electronic component | *kuno* robot | *kunu* chip |
 
-**Longer words:** *kanekihe* programming language, *kanekoni* program, app, *kanepetu* e-waste, electronic waste, *kanesuko* monitor, *kenakohi* username, *kenakuho* hashtag, *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg, *kunokeyi* robotics.
+**Longer words:** *kanebeha* system failure, *kanebi* user, *kanekihe* programming language, *kanekoni* program, app, *kanekopi* file, *kanekopivi* to attach (a file), *kanekuho* text generation, *kanekuhovi* to generate text, *kanepetu* e-waste, electronic waste, *kanepreti* computer mouse, *kanesuko* monitor, *kanetate* smartwatch, *kanevuso* hard drive, *kenadave* link, *kenakoha* post, *kenakohi* username, *kenakuho* hashtag, *kenamesi* like (online), *kenavade* transfer, *kenavadevi* to transfer, *kenavoma* influencer, *kenavosu* router, *kinibi* data scientist, *kinidi* database, *kinisa* data structure, *kinisi* scanner, *kinisu* bit, *kinivi* to scan, *konihoma* ransomware attack, *konikiyo* beta test, *koniprotu* bug, *konisepa* malware, *konivaho* variable (code), *konivosu* function (code), *konivulo* loop, *konivuso* code library, *koniyudo* security breach, *kunobi* cyborg, *kunohike* prompt, *kunohuko* model output, *kunokeyi* robotics.
 
 ## K-D: Studies
 
@@ -233,12 +231,11 @@ Knowledge and links.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *kali* connection | *kalo* telephone, cell phone |  |
-| **E** | *kela* upload |  | *keli* transfer |  | *kelu* download |
-| **I** | *kila* installation | *kile* update | *kili* settings |  | *kilu* uninstallation |
-| **O** | *kola* internet | *kole* platform | *koli* link |  |  |
-| **U** |  | *kule* recording | *kuli* audio |  |  |
+| **I** | *kila* installation |  | *kili* settings |  | *kilu* uninstallation |
+| **O** |  | *kole* platform |  |  |  |
+| **U** |  |  | *kuli* audio |  | *kulu* recording |
 
-**Longer words:** *kalogori* ringtone, *kalovi* to phone, to call, *kelavi* to upload, *kelivi* to transfer, *keluvi* to download, *kilavi* to install, *kilevi* to update, *kiluvi* to uninstall, *kolasi* web browser, browser, *kulesi* vinyl record, record album, *kulevi* to record.
+**Longer words:** *kalodefu* cell tower, *kalogori* ringtone, *kalovi* to phone, to call, *kilavi* to install, *kiluvi* to uninstall, *kulusi* vinyl record, record album, *kuluvi* to record.
 
 ## K-X: Screen and security
 
@@ -246,13 +243,13 @@ Knowledge and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaxa* full screen | *kaxe* program window | *kaxi* interface | *kaxo* menu | *kaxu* icon |
-| **E** | *kexa* drag |  | *kexi* click |  |  |
-| **I** | *kixa* encryption | *kixe* firewall | *kixi* digital security | *kixo* security breach | *kixu* system intrusion |
-| **O** | *koxa* ransomware attack | *koxe* Trojan horse | *koxi* malware | *koxo* online scam | *koxu* spam |
-| **U** | *kuxa* data cloud |  | *kuxi* digital storage | *kuxo* hard drive | *kuxu* flash drive |
+| **A** | *kaxa* full screen |  | *kaxi* interface |  | *kaxu* icon |
+| **E** |  |  |  | *kexo* click |  |
+| **I** | *kixa* encryption |  | *kixi* digital security |  | *kixu* system intrusion |
+| **O** |  | *koxe* Trojan horse (malware) |  | *koxo* online scam, scam |  |
+| **U** | *kuxa* data cloud |  | *kuxi* digital storage |  | *kuxu* flash drive |
 
-**Longer words:** *kaxesu* browser tab, tab, *kaxibi* interface designer, *kexavi* to drag, *kexivi* to click, *kixavi* to encrypt, *kixubi* hacker, *kixuvi* to hack into, *kuxivi* to store.
+**Longer words:** *kaxibi* interface designer, *kexovi* to click, *kixavi* to encrypt, *kixubi* hacker, *kixuvi* to hack into, *kuxivi* to store.
 
 ## K-Y: Knowledge and science
 

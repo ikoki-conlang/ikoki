@@ -525,7 +525,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | No atrikopi to imi atrigemi. | The election was decided by a few votes. | A eleição foi decidida por poucos votos. |
 | Vume pa Brasili to ifu gime, uni pu uno. | The Brazilian team won the game, two to one. | O time brasileiro venceu o jogo, dois a um. |
 | Daye to urda dupe pi etoti pa tano enu. | A fire destroyed a factory in the early hours of Sunday. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
-| Kare ite gi upifa. | The causes are still unknown. | As causas ainda são desconhecidas. |
+| Prolakime ite gi upifa. | The causes are still unknown. | As causas ainda são desconhecidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | The president traveled to China, where he will sign an agreement. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | The unemployment rate fell for the third time in a row. | A taxa de desemprego caiu pela terceira vez seguida. |
 | Made to asutivi diye. | The hospital was inaugurated by the governor. | O hospital foi inaugurado pelo governador. |
@@ -571,7 +571,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Uku eti to ita? | Have you finished yet? | Você já terminou? |
 | Ite hu. | Not yet. | Ainda não. |
 
-## Short conversation · Uxisa Heki
+## Short conversation · Uxisa Haku
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -582,7 +582,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | To avu pi tanosodi ke? | What did you do at the weekend? | O que você fez no fim de semana? |
 | To eda pu yolu po bam boli. | I went to the beach with my son. | Fui à praia com meu filho. |
 | Kalovi ba ko adi pi diso. | Call me when you get home. | Me liga quando chegar em casa. |
-| Ba to hu kamo ke be to ihi. | I didn't understand what you said. | Não entendi o que você disse. |
+| Ba to hu kamivi ke be to ihi. | I didn't understand what you said. | Não entendi o que você disse. |
 | Eko fe pe igo, emo. | Speak more slowly, please. | Fala mais devagar, por favor. |
 | Iki bu ihi da ke pi bem kihe? | How do you say this in your language? | Como se diz isso na sua língua? |
 | Tona gi oko? | What time is it? | Que horas são? |
@@ -650,7 +650,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Himi opi di mizova bito. | The judgment about it disturbs the person. | O julgamento sobre ele perturba a pessoa. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | The wise person wants what happens. She does not wait for what she wants. | A pessoa sábia quer o que acontece. Ela não espera o que ela quer. |
 | Da gi meza. | This is the love of fate. | Isso é o amor ao destino. |
-| Pi tone, bi komivi uvima pa ote. | In the morning, she imagines the difficulties of the day. | De manhã, ela imagina as dificuldades do dia. |
+| Pi tone, bi bibesekivi uvima pa ote. | In the morning, she imagines the difficulties of the day. | De manhã, ela imagina as dificuldades do dia. |
 | Pi eto, bi gekovi ke vi bi to avu. | At night, she examines what she did. | De noite, ela verifica o que ela fez. |
 | Oribo hu gi mozu: di gi nasu pa dari. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Enisi gi mozi. | Virtue is the only good. The rest is indifferent. | A virtude é o único bem. O resto é indiferente. |
@@ -746,26 +746,26 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Hu ake kakivi, lo kre kime. | I don't know how to code, but I have ideas. | Eu não sei programar, mas eu tenho ideias. |
-| Ba iko keta pu kute. | I write a prompt for the AI agent. | Eu escrevo um prompt para o agente de IA. |
+| Ba iko kunohike pu vimokuno. | I write a prompt for the AI agent. | Eu escrevo um prompt para o agente de IA. |
 | Di aiyo koni, la ba gikuvi. | It generates the code, and I test it. | Ele gera o código, e eu testo. |
 | Kanekoni kokevi. | The program freezes. | O programa trava. |
-| Ba afaluvi koki, la opu di pi heki. | I copy the bug, and paste it into the chat. | Eu copio o bug, e o colo na conversa. |
-| Kute idu koki, la ivu di. | The AI agent finds the bug, and fixes it. | O agente de IA encontra o bug, e o conserta. |
+| Ba afaluvi koniprotu, la opu di pi haku. | I copy the bug, and paste it into the chat. | Eu copio o bug, e o colo na conversa. |
+| Vimokuno idu koniprotu, la ivu di. | The AI agent finds the bug, and fixes it. | O agente de IA encontra o bug, e o conserta. |
 | Ti, kanekoni gevovi. | Now, the program works. | Agora, o programa funciona. |
 | Ba avu uno afaluse. | I make a backup. | Eu faço uma cópia de segurança. |
-| Kemu: kli, kana givavi ke. | Attention: sometimes, artificial intelligence makes things up. | Atenção: às vezes, a inteligência artificial inventa coisas. |
+| Kemoti: kli, kana givavi ke. | Attention: sometimes, artificial intelligence makes things up. | Atenção: às vezes, a inteligência artificial inventa coisas. |
 | Alu da, ba kla gekovi hori. | Because of this, I always check the result. | Por causa disso, eu sempre verifico o resultado. |
 
 ## Digital security · Kixi
 
 | Ikoki | English | Português |
 |---|---|---|
-| Mu kexivi pi upifa koli. | Don't click on an unknown link. | Não clique em um link desconhecido. |
-| Duha hu emo kenu epo kisosu. | The bank does not ask for your password by message. | O banco não pede a senha por mensagem. |
+| Mu kexovi pi upifa kenadave. | Don't click on an unknown link. | Não clique em um link desconhecido. |
+| Duha hu emo herikuho epo kisosu. | The bank does not ask for your password by message. | O banco não pede a senha por mensagem. |
 | Li kisosu kre igo, da dri gi koxo. | If the message is in a hurry, it may be a scam. | Se a mensagem tem pressa, isso pode ser um golpe digital. |
-| Kro asixu kenu, ulifa pi na uno kene. | Use a long password, a different one on each site. | Use uma senha comprida, diferente em cada site. |
-| Kilevi kalo la kane. | Update your phone and your computer. | Atualize o telefone e o computador. |
-| Li nim kixuvi kane, aifu kenu. | If someone breaks into the computer, change the password. | Se alguém invadir o computador, troque a senha. |
+| Kro asixu herikuho, ulifa pi na uno kene. | Use a long password, a different one on each site. | Use uma senha comprida, diferente em cada site. |
+| Egikonivi kalo la kane. | Update your phone and your computer. | Atualize o telefone e o computador. |
+| Li nim kixuvi kane, aifu herikuho. | If someone breaks into the computer, change the password. | Se alguém invadir o computador, troque a senha. |
 
 ## The sky · Dora
 
@@ -815,7 +815,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba aisu nitu zos dosunema. | I place the stop loss below the support. | Eu coloco o stop loss embaixo do suporte de preço. |
 | Nema eyi: da to gi uvinemasu. | The price comes back: it was a false breakout. | O preço volta: isso foi um falso rompimento. |
 | Nitu usa nati. | The stop loss closes the trade. | O stop loss fecha a operação de mercado. |
-| Ba udi uno nihi, ale kire. | I lose one percent, according to the plan. | Eu perco um por cento, conforme o plano. |
+| Ba udi uno nihi, ale kapokime. | I lose one percent, according to the plan. | Eu perco um por cento, conforme o plano. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
 
 ## What depends on me · Ke Vi Aipa Ba
@@ -1016,7 +1016,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Dakobi to akivi hosa. | The student memorized the verbs. | O estudante memorizou os verbos. |
+| Dakobi to akivi ivikuho. | The student memorized the verbs. | O estudante memorizou os verbos. |
 | Ekibi to iko kuhonuso pi kiha. | The teacher wrote a sentence on the blackboard. | A professora escreveu uma frase na lousa. |
 | Bi to ukri kuda pi nokikeyi. | He got a perfect score in mathematics. | Ele tirou nota dez em matemática. |
 
@@ -1158,7 +1158,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Be kimo ke, opi da soku? | What do you think, about this movie? | O que você pensa, sobre este filme? |
+| Be kima ke, opi da soku? | What do you think, about this movie? | O que você pensa, sobre este filme? |
 | Bi gi so ne asixu, lo akiru. | It is too long, but beautiful. | Ele é comprido demais, mas bonito. |
 | Ba eha. Ifa one gi fa afimu pa na. | I disagree. The last half is the best of all. | Eu discordo. A última metade é a melhor de todas. |
 | Ku? | Why? | Por quê? |

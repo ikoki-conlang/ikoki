@@ -28,7 +28,7 @@
 | *nus* | 何も～ない |
 | *ote* | 日、昼 |
 | *afli* | 住む |
-| *keba* | ヒーロー |
+| *kiba* | ヒーロー |
 | *lone* | ドラゴン、竜 |
 | *soka* | 鏡 |
 | *umila* | こわがっている、恐れ |
@@ -59,20 +59,20 @@
 | Ba klu buhi pruse. | 私は牛乳を決して飲みません。 |
 | Ba kla oki uno tona pi na ote. | 私はいつも一日に一時間読みます。 |
 | Nus gi epi dumo. | 部屋の中には何もありません。 |
-| Keba kre uno heri. | ヒーローには秘密があります。 |
+| Kiba kre uno heri. | ヒーローには秘密があります。 |
 
 ## 物語
 
 | ikoki | 日本語 |
 |---|---|
 | Lone afli epa dobi. Bi gi anasu. | ドラゴンは街から遠くに住んでいます。とてつもなく大きいです。 |
-| Ne bito kre umila, lo keba hu kre umila. | たくさんの人がこわがっていますが、ヒーローはこわがりません。 |
-| Keba eda pi eto, po uno soka. | ヒーローは夜、鏡を持って出かけます。 |
+| Ne bito kre umila, lo kiba hu kre umila. | たくさんの人がこわがっていますが、ヒーローはこわがりません。 |
+| Kiba eda pi eto, po uno soka. | ヒーローは夜、鏡を持って出かけます。 |
 | Lone aku: — Ka gi be? | ドラゴンは聞きます。「おまえはだれだ？」 |
-| Keba uka: — Ba gi keba. La be? | ヒーローは答えます。「私はヒーローです。あなたは？」 |
+| Kiba uka: — Ba gi kiba. La be? | ヒーローは答えます。「私はヒーローです。あなたは？」 |
 | Lone bri soka. Epi soka, bi bri uno usina lone. | ドラゴンは鏡を見ます。鏡の中に、小さなドラゴンが見えます。 |
 | — Bi gi urima, — lone eko. | 「彼は悲しんでいる」とドラゴンは言います。 |
-| — Bi gi be, — keba eko. — Ade po ba. | 「それはあなたです」とヒーローは言います。「一緒に来て。」 |
+| — Bi gi be, — kiba eko. — Ade po ba. | 「それはあなたです」とヒーローは言います。「一緒に来て。」 |
 | Ti, lone afli pi dobi. Bi gi ameru. | 今、ドラゴンは街に住んでいます。とても幸せです。 |
 
 ## やってみよう

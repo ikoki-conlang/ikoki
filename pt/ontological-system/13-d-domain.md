@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -90,7 +90,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debakeyi* física, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *dobivido* bonde, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabebamo* direito constitucional, *dabebeha* epidemia, *dabedela* província, *dabegeru* hino nacional, hino, *dabehuko* embaixador, *dabehukodi* embaixada, *dabekahe* passaporte, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debakena* internet, *debakenasi* navegador de internet, *debakeyi* física, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* prefeitura, *dobimoba* prefeito, *dobipedi* município, *dobivido* bonde, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -140,7 +140,7 @@ Lugar e fazer.
 | **I** | *diva* acesso | *dive* atalho | *divi* travessia | *divo* desvio | *divu* bloqueio |
 | **O** |  |  |  |  | *dovu* ponte |
 
-**Palavras maiores:** *davedu* acostamento, *devigemi* carnaval, *devigube* skate, *devimabo* passeata, *devizare* semáforo, *divuvi* bloquear.
+**Palavras maiores:** *davedu* acostamento, *devigemi* carnaval, *devigube* skate, *devikihe* gíria, *devimabo* passeata, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Natureza
 
@@ -168,7 +168,7 @@ Lugar e forma.
 | **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
 | **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasosa* trono, *dasosu* sela, *desibi* porteiro, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disopedi* propriedade, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosugube* jiu-jítsu, *dosunema* suporte de preço, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *desibi* porteiro, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disopedi* propriedade, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosugube* jiu-jítsu, *dosukime* premissa, *dosunema* suporte de preço, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -218,7 +218,7 @@ Lugar e vínculos.
 | **O** | *dola* frente, a parte da frente |  |  |  | *dolu* verso, a parte de trás |
 | **U** | *dula* distância |  |  |  |  |
 
-**Palavras maiores:** *delari* caranguejo, *dilihi* coordenada, *dilivi* localizar.
+**Palavras maiores:** *delakime* viés, *delari* caranguejo, *dilihi* coordenada, *dilivi* localizar.
 
 ## D-X: Fazenda
 

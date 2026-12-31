@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ Persona y persona.
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* hija |  |  |  |  |
 
-**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibegime* rompecabezas, *bibekeyi* psicología, *bibenesu* estrés, *bibetoli* trauma, *bibezare* razón.
+**Palabras más largas:** *babobi* hipócrita, *bebira* tapir, *bebivi* olfatear, *bibebedu* muela del juicio, *bibebeha* trastorno, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibedave* razonamiento, *bibegime* rompecabezas, *bibekeyi* psicología, *bibenesu* estrés, *bibepoza* ilusión, *bibesase* inferencia, *bibeseki* imaginación, *bibesekivi* imaginar, *bibetoli* trauma, *bibezare* razón.
 
 
 ## B-M: Valores
@@ -142,7 +142,7 @@ Persona y vida.
 | **O** |  | *bore* infección |  |  | *boru* fiebre |
 | **U** | *bura* herida | *bure* remedio, medicina | *buri* síntoma |  | *buru* cirugía |
 
-**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *berikopi* certificado médico, *berivimo* atención médica, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birogemi* cumpleaños, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birosigo* oxígeno, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
+**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *beriduse* camilla, *berikopi* certificado médico, *berivimo* atención médica, *berivolu* sonda, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birogemi* cumpleaños, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birosigo* oxígeno, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
 
 ## B-S: El cuerpo por fuera
 
@@ -224,7 +224,7 @@ Persona y vínculos.
 | **O** | *bola* familia | *bole* hijastra | *boli* hijo | *bolo* nieto | *bolu* hijastro |
 | **U** | *bula* nieta | *bule* bisnieta | *buli* nieta o nieto | *bulo* hermano | *bulu* bisnieto |
 
-**Palabras más largas:** *bolabamo* derecho de familia, *bolidabe* colonia, *bolidabevi* colonizar, *boliprile* brote, botón de flor, *boliprilevi* brotar, *bulofi* gemelo, gemela.
+**Palabras más largas:** *bolabamo* derecho de familia, *bolakohi* apellido, *bolidabe* colonia, *bolidabevi* colonizar, *boliprile* brote, botón de flor, *boliprilevi* brotar, *bulofi* gemelo, gemela.
 
 ## B-X: Vello y cabello
 
@@ -238,7 +238,7 @@ Persona y lado.
 | **O** |  |  |  | *boxo* cabello crespo | *boxu* dedo |
 | **U** | *buxa* moño |  |  |  | *buxu* calva, calvo |
 
-**Palabras más largas:** *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar, *bexibi* peluquero, peluquera, *bexidu* mechón de cabello, mechón, *bexipano* caspa, *bexipludi* depilar, depilación, *bexise* champú, *bexiseki* peinado, *bexisi* broche para el cabello, *bexiso* acondicionador, *bexisu* tinte para el cabello, *bexivavo* pinzas, *bexivoni* terciopelo, *boxugori* instrumento de cuerda pulsada, *boxugorivi* digitación, *boxuplebru* puntear (las cuerdas), *boxuplirba* arañar, *boxupriko* esmalte de uñas, *boxuprikobi* manicurista, *boxuse* pulgar, *boxuso* dedo anular, *boxusu* dedo meñique, meñique, *boxuvaso* cortaúñas, *boxuvi* rascar, *boxuvoni* crochet, ganchillo.
+**Palabras más largas:** *baxiri* kiwi, *baxisi* volante de bádminton, peteca, *baxubi* barbero, *baxudi* barbería, *baxuvi* afeitar, *bexibi* peluquero, peluquera, *bexidu* mechón de cabello, mechón, *bexipano* caspa, *bexipludi* depilar, depilación, *bexise* champú, *bexiseki* peinado, *bexisi* broche para el cabello, *bexiso* acondicionador, *bexisu* tinte para el cabello, *bexivavo* pinzas, *bexivoni* terciopelo, *boxudave* arrastre, *boxudavevi* arrastrar (en la pantalla), *boxugori* instrumento de cuerda pulsada, *boxugorivi* digitación, *boxuplebru* puntear (las cuerdas), *boxuplirba* arañar, *boxupriko* esmalte de uñas, *boxuprikobi* manicurista, *boxuse* pulgar, *boxuso* dedo anular, *boxusu* dedo meñique, meñique, *boxuvaso* cortaúñas, *boxuvi* rascar, *boxuvoni* crochet, ganchillo.
 
 ## B-Y: Capas y fluidos del cuerpo
 
@@ -252,7 +252,7 @@ Persona y profundidad.
 | **O** |  | *boye* llorar | *boyi* músculo | *boyo* sudar |  |
 | **U** | *buya* grasa | *buye* piel |  |  | *buyu* babear, salivar |
 
-**Palabras más largas:** *bayavi* lagrimear, *bayobeha* artritis, *bayoberi* ortopedista, *bayopluvi* fracturar, *bayosike* rayos X, radiografía, *bayotoli* fractura, *bayuvi* escupir, *beyabeha* anemia, *beyadave* arteria, *beyadevi* vaso sanguíneo, *beyanesu* presión arterial, *beyanesura* presión alta, *beyaplisa* sangrar, *beyaproda* sanguijuela, *beyapule* colesterol, *beyaru* garrapata, *beyasi* toalla sanitaria, compresa higiénica, *beyati* menstruación, *beyavolu* capilar, *beyesa* várices, varices, *biyaki* mamífero, *biyasi* biberón, mamadera, *biyavi* amamantar, *biyoberi* neurólogo, *boyibera* fisioterapia, *boyitoli* calambre, *buyeberi* dermatólogo, *buyebeya* hematoma, moretón, *buyeboru* varicela, *buyebure* cosmético, *buyegeba* hinchazón, *buyegebavi* hincharse, *buyepilo* sudor, *buyepilosi* desodorante, *buyepogi* picazón, *buyesa* ampolla, *buyesase* cicatriz, *buyeseki* tatuaje, *buyesi* callo, *buyesu* verruga, *buyevi* pelar, *buyevibe* ropa interior, *buyevobi* calzón, bragas, *buyevolu* sutura, *buyevoluvi* suturar.
+**Palabras más largas:** *bayavi* lagrimear, *bayobeha* artritis, *bayoberi* ortopedista, *bayopluvi* fracturar, *bayosike* rayos X, radiografía, *bayotoli* fractura, *bayuvi* escupir, *beyabeha* anemia, *beyadave* arteria, *beyadevi* vaso sanguíneo, *beyanesu* presión arterial, *beyanesura* presión alta, *beyaplisa* sangrar, *beyaproda* sanguijuela, *beyapule* colesterol, *beyaru* garrapata, *beyasi* toalla sanitaria, compresa higiénica, *beyati* menstruación, *beyavolu* capilar, *beyesa* várices, varices, *biyaki* mamífero, *biyasi* biberón, mamadera, *biyavi* amamantar, *biyoberi* neurólogo, *biyokena* red neuronal, *boyibera* fisioterapia, *boyitoli* calambre, *buyeberi* dermatólogo, *buyebeya* hematoma, moretón, *buyeboru* varicela, *buyebure* cosmético, *buyegeba* hinchazón, *buyegebavi* hincharse, *buyepilo* sudor, *buyepilosi* desodorante, *buyepogi* picazón, *buyesa* ampolla, *buyesase* cicatriz, *buyeseki* tatuaje, *buyesi* callo, *buyesu* verruga, *buyevi* pelar, *buyevibe* ropa interior, *buyevobi* calzón, bragas, *buyevolu* sutura, *buyevoluvi* suturar.
 
 ## B-Z: Movimiento en el aire y en el agua
 

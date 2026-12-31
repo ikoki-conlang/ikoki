@@ -46,7 +46,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *safivi* | sonrojarse, ponerse rojo |
 | *amizubi* | crush, amor platónico |
 | *iretu* | siesta |
-| *kebibu* | chibi |
+| *kovubotu* | chibi |
 | *sufa* | rosado |
 | *zedi* | estrella |
 | *pramu* | caramelo, dulce |
@@ -59,28 +59,28 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *sevo* | manga |
 | *sekikezi* | historieta, cómic |
 | *seve* | dibujos animados |
-| *kebi* | personaje |
-| *keba* | héroe, heroína |
+| *kovubito* | personaje |
+| *kiba* | héroe, heroína |
 | *kebe* | protagonista |
-| *kebu* | villano, villana |
+| *sepabito* | villano, villana |
 | *kebo* | personaje secundario |
 | *kobe* | episodio |
-| *koba* | temporada (de serie) |
-| *kebihi* | doblaje, voz de personaje |
+| *kobesa* | temporada (de serie) |
+| *kovuhuko* | doblaje, voz de personaje |
 | *sokugori* | banda sonora |
-| *kobihi* | spoiler |
+| *kobehi* | spoiler |
 | *luha* | otaku |
 | *luhasu* | geek, nerd |
-| *lohi* | fan |
+| *lohebi* | fan |
 | *luhu* | novato, principiante |
 | *siva* | cosplay |
 | *komuseki* | fanart, arte de fan |
 | *komukezi* | fanfic, historia de fan |
 | *sivu* | meme |
 | *luhadi* | convención de fans, evento de anime |
-| *lohisi* | producto de fan |
+| *lohesi* | producto de fan |
 | *vonibexi* | peluca |
-| *amizu kebi* | waifu, husbando, personaje favorito |
+| *amizu kovubito* | waifu, husbando, personaje favorito |
 | *ehehe* | jaja |
 | *prifisa* | ramen |
 | *prefasu* | sushi |
@@ -170,8 +170,8 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *ifu* | vencer, ganar el juego |
 | *ufi* | perder (una disputa) |
 | *kinavu* | lag, retraso del servidor |
-| *koki* | bug, error de código |
-| *kokisu* | glitch, falla en el juego |
+| *koniprotu* | bug, error de código |
+| *gimeprotu* | glitch, falla en el juego |
 | *liya* | transmisión en vivo |
 | *mesiseki* | emoji, emote |
 | *heko* | charla |
@@ -185,7 +185,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *lozikezi* | alta fantasía, fantasía épica |
 | *omakezi* | terror (el género) |
 | *kabu* | vida cotidiana (el género) |
-| *kebaba* | superhéroe, superheroína |
+| *kibaba* | superhéroe, superheroína |
 | *kuri* | mito, leyenda |
 | *ve kuri* | legendario |
 | *kuno* | robot |
@@ -196,7 +196,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *tinevade* | viaje en el tiempo |
 | *deba* | mundo |
 | *dara* | universo |
-| *komi* | imaginación |
+| *bibeseki* | imaginación |
 
 ## Frases
 
@@ -205,7 +205,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | Da prixe gi alalu! | ¡Este gato es extremadamente tierno! |
 | Bam prixetu gi alelu. | Mi gatito es muy tierno. |
 | Ba gle sekisoku la sevo. | Me gustan el anime y el manga. |
-| Mu eko kobihi! | ¡Sin spoilers! |
+| Mu eko kobehi! | ¡Sin spoilers! |
 | Abo emu irobi. | Necesitamos un sanador. |
 | Viri kre vero la ovasi. | El guerrero tiene una espada y un escudo. |
 | Lozebi hu kre lozeri. | El mago no tiene maná. |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ Vínculos y habla.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* prensa, medios | *lahe* canal | *lahi* comunicación | *laho* entrevista | *lahu* recado |
-| **E** | *leha* discurso | *lehe* charla, conferencia | *lehi* presentación | *leho* anuncio | *lehu* lema |
-| **I** | *liha* fama | *lihe* popularidad | *lihi* reputación | *liho* crítica | *lihu* escándalo |
-| **O** | *loha* público, audiencia | *lohe* platea | *lohi* fan | *loho* oyente |  |
+| **A** | *laha* prensa, medios |  | *lahi* comunicación |  | *lahu* recado |
+| **E** |  | *lehe* charla, conferencia |  | *leho* anuncio |  |
+| **I** | *liha* fama |  | *lihi* reputación |  | *lihu* escándalo |
+| **O** |  | *lohe* platea |  | *loho* oyente |  |
 | **U** | *luha* otaku |  | *luhi* miembro de un fandom |  | *luhu* novato, principiante |
 
-**Palabras más largas:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* presentador, *lehovi* anunciar, *lohedi* gradas, tribuna, *lohisu* fan ocasional, *luhasu* geek, nerd.
+**Palabras más largas:** *lahivi* comunicar, *lehebi* presentador, *lehesa* discurso, *lehesi* presentación, *lehosu* lema, *lehovi* anunciar, *lohebi* fan, *lohedi* gradas, tribuna, *lohesa* público, audiencia, *lohesi* producto de fan, *lohesu* fan ocasional, *luhasu* geek, nerd.
 
 ## L-N: Religión y leyendas
 
@@ -219,8 +219,8 @@ Vínculos y profundidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laya* celebridad | *laye* influencer | *layi* perfil | *layo* usuario | *layu* anónimo |
-| **I** | *liya* transmisión en vivo | *liye* publicación (en redes), posteo | *liyi* página web | *liyo* me gusta | *liyu* notificación |
+| **A** | *laya* celebridad |  | *layi* perfil |  | *layu* anónimo |
+| **I** | *liya* transmisión en vivo |  | *liyi* página web |  | *liyu* notificación |
 
 ## L-Z: Lo sagrado
 

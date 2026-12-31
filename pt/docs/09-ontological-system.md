@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · Português · [Español](../../es/docs/09-ontological-system.md) · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 ## Visão geral
 
@@ -61,7 +61,7 @@ Aqui está K-K, conhecimento: os programas, do maior ao menor.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *kake* biblioteca de código | *kaki* software | *kako* função de código | *kaku* linha de código |
+| **A** | *kaka* framework | *konivuso* biblioteca de código | *kaki* software | *konivosu* função de código | *kaku* linha de código |
 
 Três testes decidem se uma fileira é boa:
 

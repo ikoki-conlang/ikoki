@@ -17,7 +17,7 @@
 | *vi* | that (links two sentences) |
 | *gle* | to like |
 | *gla* | to love |
-| *kimo* | to think |
+| *kima* | to think |
 | *ake* | to know (a fact, how to) |
 | *avu* | to do, to make |
 | *uriga* | tired, tiredness |
@@ -48,7 +48,7 @@
 | Mi vi be ade po ba. | I want you to come with me. |
 | Ake vi be gi uriga. | I know that you are tired. |
 | Bi pri ire. | She is sleeping. |
-| Be kimo ke? | What do you think? |
+| Be kima ke? | What do you think? |
 | Ba gla be. | I love you. |
 | Ba gle da gori. | I like this music. |
 | Gi uriga, le ba te uve. | I am tired, so I am going to rest. |

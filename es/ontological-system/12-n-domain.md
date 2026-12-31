@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -105,7 +105,6 @@ Cantidad y ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naga* banda ancha |  | *nagi* flujo de datos |  | *nagu* conexión lenta |
-| **E** | *nega* torre de celular |  | *negi* router |  | *negu* bluetooth |
 | **I** |  |  | *nigi* balance de cuentas |  |  |
 
 ## N-V: Activos

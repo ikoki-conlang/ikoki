@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.069a_
+_Versión 0.070a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ Ritmo y sentimiento.
 | **O** | *goma* baile, danza | *gome* excursión |  | *gomo* pasear |  |
 | **U** | *guma* cometa, papalote |  | *gumi* muñeca | *gumo* juguete | *gumu* trompo |
 
-**Palabras más largas:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimedoya* tablero, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimeti* jugada (deporte), *gimetine* ronda, fase del torneo, *gimevi* jugar (un juego), *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gimusa* titular (jugador), *gimusu* suplente, *gomabi* bailarín, *gomadi* discoteca, *gomagemi* baile (fiesta), *gomageru* samba, *gomoti* paseo, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
+**Palabras más largas:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimedoya* tablero, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimeprotu* glitch, falla en el juego, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimeti* jugada (deporte), *gimetine* ronda, fase del torneo, *gimevi* jugar (un juego), *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gimusa* titular (jugador), *gimusu* suplente, *gomabi* bailarín, *gomadi* discoteca, *gomagemi* baile (fiesta), *gomageru* samba, *gomoti* paseo, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
 
 ## G-G: Instrumentos musicales
 

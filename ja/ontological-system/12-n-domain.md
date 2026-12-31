@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -105,7 +105,6 @@ _バージョン0.069a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naga* 高速回線 |  | *nagi* データの流れ |  | *nagu* 遅い回線 |
-| **E** | *nega* 携帯電話の基地局 |  | *negi* ルーター |  | *negu* ブルートゥース |
 | **I** |  |  | *nigi* 収支 |  |  |
 
 ## N-V：資産

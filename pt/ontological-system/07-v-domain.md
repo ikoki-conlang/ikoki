@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -102,7 +102,7 @@ Fazer e sentimento.
 | **O** | *voma* chefe | *vome* gestão |  | *vomo* turma |  |
 | **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício |  | *vumu* aprendizado |
 
-**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vemikopi* ação da bolsa, *vemivoma* empresário, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimonuso* comissão, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
+**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vemikopi* ação da bolsa, *vemiseki* logotipo, *vemivoma* empresário, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimokuno* agente de IA, *vimonuso* comissão, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
 
 ## V-G: Militar
 
@@ -158,7 +158,7 @@ Fazer e forma.
 | **O** |  |  | *vosi* prato | *voso* hashi, pauzinhos de comer | *vosu* máquina |
 | **U** | *vusa* balde |  |  | *vuso* caixa | *vusu* palito de dente |
 
-**Palavras maiores:** *vasiki* louça, *vasiri* tulipa, *vasisa* caneca, *vasoberi* cirurgião, *vasopluvi* picar, *vasoseki* gravura, *vasosi* lâmina, *vasosu* canivete, *vasusi* tampa, *vesasa* jarra, *viseru* colher, *visesa* escorredor, *visesi* utensílio de cozinha, *visesu* panela de pressão, *vosiprebi* detergente, *vosisa* lava-louças, *vosise* travessa, *vosisi* prato fundo, *vosudi* casa de máquinas, *vusoki* recipiente, *vusosa* caixote.
+**Palavras maiores:** *vasiki* louça, *vasiri* tulipa, *vasisa* caneca, *vasoberi* cirurgião, *vasokuho* crítica, *vasopluvi* picar, *vasoseki* gravura, *vasosi* lâmina, *vasosu* canivete, *vasusi* tampa, *vesasa* jarra, *viseru* colher, *visesa* escorredor, *visesi* utensílio de cozinha, *visesu* panela de pressão, *vosiprebi* detergente, *vosisa* lava-louças, *vosise* travessa, *vosisi* prato fundo, *vosudi* casa de máquinas, *vusoki* recipiente, *vusosa* caixote.
 
 ## V-F: Funções
 
@@ -212,7 +212,7 @@ Fazer e lugar.
 | **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto |  | *vudu* parada, de ônibus |
 
-**Palavras maiores:** *vadebi* passageiro, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodipabe* mastro, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
+**Palavras maiores:** *vadebi* passageiro, *vadekezi* aventura, *vadekezibi* aventureiro, aventureira, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodipabe* mastro, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
 
 ## V-L: Fios, joias e bolsas
 
@@ -226,7 +226,7 @@ Fazer e vínculos.
 | **O** |  | *vole* mochila |  | *volo* estojo | *volu* fio |
 | **U** | *vula* máquina de costura |  | *vuli* dedal | *vulo* anel | *vulu* porta-moedas |
 
-**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
+**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
 
 ## V-X: Roupas e tecelagem
 
@@ -247,8 +247,8 @@ Fazer e profundidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaya* bisturi | *vaye* seringa | *vayi* instrumento médico | *vayo* sonda | *vayu* termômetro |
-| **E** | *veya* maca | *veye* cadeira de rodas |  | *veyo* muleta | *veyu* chave |
+| **A** | *vaya* bisturi |  | *vayi* instrumento médico |  | *vayu* termômetro |
+| **E** |  | *veye* cadeira de rodas |  | *veyo* muleta | *veyu* chave |
 | **I** | *viya* telescópio |  | *viyi* microscópio |  | *viyu* lente |
 | **O** | *voya* secador de cabelo | *voye* barbeador, gilete, lâmina de barbear |  |  |  |
 | **U** |  |  |  |  | *vuyu* bengala |

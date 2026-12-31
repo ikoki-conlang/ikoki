@@ -28,7 +28,7 @@
 | *nus* | nothing |
 | *ote* | day |
 | *afli* | to live (reside) |
-| *keba* | hero, heroine |
+| *kiba* | hero, heroine |
 | *lone* | dragon |
 | *soka* | mirror |
 | *umila* | afraid, fearful, fear |
@@ -59,20 +59,20 @@
 | Ba klu buhi pruse. | I never drink milk. |
 | Ba kla oki uno tona pi na ote. | I always read for one hour every day. |
 | Nus gi epi dumo. | Nothing is inside the room. |
-| Keba kre uno heri. | The hero has a secret. |
+| Kiba kre uno heri. | The hero has a secret. |
 
 ## A story
 
 | ikoki | English |
 |---|---|
 | Lone afli epa dobi. Bi gi anasu. | The dragon lives far from the city. He is extremely big. |
-| Ne bito kre umila, lo keba hu kre umila. | Many people are afraid, but the hero is not afraid. |
-| Keba eda pi eto, po uno soka. | The hero goes at night, with a mirror. |
+| Ne bito kre umila, lo kiba hu kre umila. | Many people are afraid, but the hero is not afraid. |
+| Kiba eda pi eto, po uno soka. | The hero goes at night, with a mirror. |
 | Lone aku: — Ka gi be? | The dragon asks: “Who are you?” |
-| Keba uka: — Ba gi keba. La be? | The hero answers: “I am the hero. And you?” |
+| Kiba uka: — Ba gi kiba. La be? | The hero answers: “I am the hero. And you?” |
 | Lone bri soka. Epi soka, bi bri uno usina lone. | The dragon looks at the mirror. In the mirror, he sees a small dragon. |
 | — Bi gi urima, — lone eko. | “He is sad,” says the dragon. |
-| — Bi gi be, — keba eko. — Ade po ba. | “He is you,” says the hero. “Come with me.” |
+| — Bi gi be, — kiba eko. — Ade po ba. | “He is you,” says the hero. “Come with me.” |
 | Ti, lone afli pi dobi. Bi gi ameru. | Now the dragon lives in the city. He is very happy. |
 
 ## Your turn

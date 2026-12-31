@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.069a。パブリックドメイン（CC0）。
+バージョン0.070a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -98,7 +98,7 @@
 
 ### 音とアクセント
 
-- R はいつも、舌先で一度だけ軽くはじく音です。H ははっきりした息の音です：*hu*、*heka*。くわしくは[発音](docs/02-phonology.md)を見てください。
+- R はいつも、舌先で一度だけ軽くはじく音です。H ははっきりした息の音です：*hu*、*pogihuko*。くわしくは[発音](docs/02-phonology.md)を見てください。
 - **R で始まる単語はありません。** 黙っていたあとに一語だけ言うと、軽い R は消えてしまうからです。そこで R の家族、つまり命の家族は、前に支えの P をつけます。*pra*、*pre*、*pri*、*pro*、*pru* の P と同じです：*proyu* パン、*prixe* 猫、*priso* コーヒー、*proli* 花。この P は音だけで、意味はありません。話題を決めるのは R のままで、単語も二音節のままです。一覧では意味で家族を呼び、R-S は食事の家族です。
 - S はいつも「サ」の子音、G はいつも「ガ」の子音、X は「シャ」の子音、Y は「ジャ」に近いやわらかい音です。
 - どこかの言語の俗語に似た単語もあります。それは自然なことで、変える理由にはなりません。
@@ -510,22 +510,22 @@
 ### K：知識
 
 - K は知識です：知っていること、書くこと、プログラムすること。
-- **K-B**、フィクション、知識＋人。A：*kaba* SF、*kabi* フィクション、*kabu* 日常系。E：*keba* ヒーロー、*kebe* 主人公、*kebi* 登場人物、*kebo* 脇役、*kebu* 悪役。I：*kibi* コンピューター機器。O：*koba* シーズン（番組の）、*kobe* エピソード、*kobi* 場面、*kobo* 抜粋、*kobu* 字幕。U：*kuba* コメディー、*kube* 冒険もの、*kubi* ジャンル（物語の）、*kubo* ドラマ、*kubu* 悲劇。
+- **K-B**、フィクション、知識＋人。A：*kaba* SF、*kabi* フィクション、*kabu* 日常系。E：*kebe* 主人公、*kebo* 脇役。I：*kiba* ヒーロー、*kibi* コンピューター機器。O：*kobe* エピソード、*kobo* 抜粋。U：*kuba* コメディー、*kubi* ジャンル（物語の）、*kubu* 悲劇。
 - **K-B**、フィクションの A の列は、私たちの世界から遠いものから近いものへ：*kaba* SF、*lozikezi* ハイファンタジー、*kabi* フィクション、*omakezi* ホラー、*kabu* 日常系。
 - **K-D**、勉強、知識＋場所。A：*kada* 哲学、*kadi* 教科、*kadu* 化学。E：*kede* 医学、*kedo* 地理。I：*kida* 博士課程、*kidi* 大学の学部課程、*kidu* 小・中学校の課程。O：*kode* 専門家、*kodo* 初心者。U：*kuda* 満点、*kudi* 成績、*kudu* 落第。
-- **K-F**、ブランドと名前、知識＋比較。A：*kafa* 紋章、*kafe* ロゴ、*kafi* 商標、*kafo* 略語（頭文字）。E：*kefa* 名字、*kefe* 表、*kefi* あだ名、*kefo* プロセッサー。O：*kofe* 試作品、*kofo* 署名。
+- **K-F**、ブランドと名前、知識＋比較。A：*kafa* 紋章、*kafi* 商標。E：*kefe* 表、*kefo* プロセッサー。O：*kofe* 試作品、*kofo* 署名。
 - **K-G**、出版物、知識＋リズム。A：*kaga* コレクション、*kagi* 出版物、*kagu* 下書き。E：*kege* 編集者、*kego* 校正者。I：*kiga* 報告書、*kigi* 語り、*kigu* 見出し。O：*koge* 中編小説、*kogo* 短編小説。U：*kuga* 脚本、*kugi* 筋書き、*kugu* あらすじ。
 - **K-H**、書くこと、知識＋話すこと。大きいほうから小さいほうへ。A：*kaha* 小説、*kahe* 本、*kahi* 詩、*kahu* 詩の一行。E：*kehe* 新聞、*keho* 雑誌、*kehu* 文字。I：*kiha* 黒板、*kihe* 言語、*kihi* チョーク、*kiho* 鉛筆、*kihu* 鉛筆削り。O：*koha* ニュース、*kohi* 名前。U：*kuha* アルファベット、*kuho* 単語。
-- **K-K**、プログラミング、知識＋知識。A：*kaka* フレームワーク、*kake* ライブラリ（コード）、*kaki* ソフトウェア、*kako* 関数（コード）、*kaku* コードの一行。E：*keka* データベース、*keke* 表計算シート、*keki* データ構造、*keko* バイト、*keku* ビット。I：*kika* アルゴリズム、*kike* ループ、*kiki* 命令、*kiko* 変数、*kiku* 定数。O：*koka* システム障害、*koke* フリーズ、*koki* バグ、*koko* システム警告。U：*kuka* 要件、*kuke* ペン、*kuki* コンパイル、*kuko* ベータテスト、*kuku* 正式版。
-- **K-L**、デジタルの世界、知識＋つながり。A：*kali* 接続、*kalo* 電話。E：*kela* アップロード、*keli* 転送、*kelu* ダウンロード。I：*kila* インストール、*kile* 更新、*kili* 設定、*kilu* アンインストール。O：*kola* インターネット、*kole* プラットフォーム、*koli* リンク。U：*kule* 録音、*kuli* 音声。
-- **K-M**、思考、知識＋気持ち。目ざめた心から眠った心へ。A：*kama* 悟り、*kami* 理解、*kamo* 理解する、*kamu* 意味。E：*kema* 直感、*keme* 論理、*kemi* 知覚、*kemo* 気づく、*kemu* 注意。I：*kime* 考え、*kimo* 考える、*kimu* 思考。O：*koma* 創造力、*kome* 空想、*komi* 想像力、*komo* 夢を見る、*komu* 夢。U：*kuma* 翻訳、*kume* 幻想、*kumi* 無意識。
-- **K-N**、コンピューターとネットワーク、知識＋量。A：*kana* 人工知能、*kane* コンピューター、*kanu* コンピューターウイルス。E：*kena* ネットワーク、*kene* ウェブサイト、*keni* ファイル、*keno* フォルダー、*kenu* パスワード。I：*kina* サーバー、*kine* キーボード、*kini* データ、*kino* マウス（パソコンの）、*kinu* キー。O：*kone* ノートパソコン、*koni* コード、*kono* タブレット、*konu* スマートウォッチ。U：*kuna* マザーボード、*kune* グラフィックボード、*kuni* 電子部品、*kuno* ロボット、*kunu* チップ。
+- **K-K**、プログラミング、知識＋知識。A：*kaka* フレームワーク、*kaki* ソフトウェア、*kaku* コードの一行。E：*keke* 表計算シート、*keko* バイト。I：*kika* アルゴリズム、*kiki* 命令、*kiku* 定数。O：*koke* フリーズ、*koko* システム警告。U：*kuka* 要件、*kuke* ペン、*kuki* コンパイル、*kuku* 正式版。
+- **K-L**、デジタルの世界、知識＋つながり。A：*kali* 接続、*kalo* 電話。I：*kila* インストール、*kili* 設定、*kilu* アンインストール。O：*kole* プラットフォーム。U：*kuli* 音声、*kulu* 録音。
+- **K-M**、思考、知識＋気持ち。目ざめた心から眠った心へ。A：*kama* 悟り、*kami* 理解、*kamu* 意味。E：*keme* 論理、*kemo* 気づく。I：*kima* 考える、*kime* 考え、*kimu* 思考。O：*kome* 空想、*komo* 夢を見る、*komu* 夢。U：*kuma* 翻訳、*kumi* 無意識。
+- **K-N**、コンピューターとネットワーク、知識＋量。A：*kana* 人工知能、*kane* コンピューター、*kanu* コンピューターウイルス。E：*kena* ネットワーク、*kene* ウェブサイト、*keno* フォルダー。I：*kina* サーバー、*kini* データ、*kinu* キー。O：*kone* ノートパソコン、*koni* コード、*kono* タブレット。U：*kuna* マザーボード、*kuni* 電子部品、*kuno* ロボット、*kunu* チップ。
 - **K-P**、紙類、知識＋物質。A：*kapa* 卒業証書、*kapi* 履歴書、*kapo* 地図、*kapu* 申請書。E：*kepe* ビザ、*kepo* 記入用紙。I：*kipa* 百科事典、*kipi* 説明書、*kipu* 指示。O：*kopi* 紙、*kopo* カード。U：*kupa* 概要図、*kupi* グラフ。
-- **K-R**、考え、知識＋命。A：*kara* 起源、*kare* 原因、*kari* 理由、*karo* 目的、*karu* 帰結。E：*kera* 規則、*kere* モデル、*kero* 方法、*keru* 細部。I：*kira* 理論、*kire* 計画、*kiri* 概念、*kiro* テーマ、*kiru* 仮説。O：*kora* 優先、*kore* 選択、*kori* 選択肢、*koro* 例外。U：*kura* 仕組み、*kure* なぞなぞ、*kuri* 神話、*kuro* トリック。
+- **K-R**、考え、知識＋命。A：*kara* 起源、*kari* 理由、*karu* 帰結。E：*kera* 規則、*kere* モデル、*kero* 方法。I：*kira* 理論、*kiri* 概念、*kiru* 仮説。O：*kore* 選択、*koro* 例外。U：*kura* 仕組み、*kuri* 神話。
 - **K-S**、書類と意味、知識＋形。A：*kasa* 憲法（文書）、*kasi* 文書、*kasu* 領収書。E：*kese* 討論、*keso* コメント。I：*kisa* 住所、*kisi* 身元、*kiso* 手紙、*kisu* イニシャル。O：*kose* 説明、*koso* 要約。U：*kusa* カタログ、*kuse* 契約書、*kusi* 記録、*kusu* ラベル。
-- **K-T**、人工知能、知識＋時間。A モデル、E たのむことと出てくるもの、U 自分で動くもの。A：*kata* 超知能、*kate* 言語モデル、*kati* 機械学習、*kato* ニューラルネットワーク、*katu* パラメーター。E：*keta* プロンプト、*keti* 文章生成、*ketu* モデルの出力。I：*kiti* 好奇心の度合い、*kito* 偏り、*kitu* ハルシネーション（AIの）。O：*koti* トークン。U：*kuta* 自律システム、*kute* AIエージェント、*kuti* 自動化、*kuto* バーチャルアシスタント、*kutu* 手作業。
-- **K-V**、芸術と文化、知識＋作ること。A：*kava* 傑作、*kavi* 芸術、*kavo* 作品、*kavu* 芸術家。I：*kiva* 文化遺産、*kive* 展覧会、*kivi* 文化、*kivo* 民間伝承、*kivu* 手工芸。O：*kovu* 劇場。U：*kuvi* 技術、*kuvu* 技術者。
-- **K-X**、画面と安全、知識＋左右。A 画面、E 指の動き、I 守り、O 攻撃、U 物をしまう場所。A：*kaxa* 全画面、*kaxe* ウィンドウ、*kaxi* インターフェース、*kaxo* メニュー（画面の）、*kaxu* アイコン。E：*kexa* ドラッグ、*kexi* クリック。I：*kixa* 暗号化、*kixe* ファイアウォール、*kixi* 情報セキュリティ、*kixo* 脆弱性、*kixu* 不正侵入。O：*koxa* ランサムウェア攻撃、*koxe* トロイの木馬、*koxi* マルウェア、*koxo* ネット詐欺、*koxu* スパム。U：*kuxa* クラウド（データの）、*kuxi* 記憶装置、*kuxo* ハードディスク、*kuxu* USBメモリー。
+- **K-T**、人工知能、知識＋時間。A：*kata* 超知能、*kati* 機械学習、*katu* パラメーター。I：*kiti* 好奇心の度合い、*kitu* ハルシネーション（AIの）。U：*kuta* 自律システム、*kuti* 自動化、*kutu* 手作業。
+- **K-V**、芸術と文化、知識＋作ること。A：*kava* 傑作、*kavi* 芸術、*kavu* 芸術家。I：*kiva* 文化遺産、*kivi* 文化、*kivu* 手工芸。O：*kovu* 劇場。U：*kuvi* 技術、*kuvu* 技術者。
+- **K-X**、画面と安全、知識＋左右。A：*kaxa* 全画面、*kaxi* インターフェース、*kaxu* アイコン。E：*kexo* クリック。I：*kixa* 暗号化、*kixi* 情報セキュリティ、*kixu* 不正侵入。O：*koxe* トロイの木馬、*koxo* ネット詐欺。U：*kuxa* クラウド（データの）、*kuxi* 記憶装置、*kuxu* USBメモリー。
 - **K-Y**、知識と科学、知識＋奥行き。A：*kaya* 概念、*kayi* 知ること、*kayo* 根拠、*kayu* 原理。E：*keya* 全知、*keye* 博識、*keyi* 科学、*keyu* 無知。I：*kiya* 科学的発見、*kiyo* 研究（科学の）、*kiyu* 科学者。O：*koyo* 版。U：*kuya* 分析。
 - **K-Z**、哲学、知識＋高さ。A：*kaza* 形而上学、*kaze* 存在論、*kazi* 認識論、*kazo* 現象学、*kazu* 美学。E：*keza* 観念論、*keze* 合理論、*kezi* 物語、*kezo* 経験論、*kezu* 唯物論。I：*kiza* 独断論、*kize* 実在論、*kizi* 世界観、*kizo* 懐疑論、*kizu* ニヒリズム。O：*koza* 禁欲主義、*koze* ストア哲学、*kozi* 人生哲学、*kozo* エピクロス主義、*kozu* 快楽主義。U：*kuza* 哲学の学派、*kuze* 人文主義、*kuzi* 実存主義、*kuzo* 不条理主義。
 
@@ -614,7 +614,7 @@
 - **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vati* 車体、*vatu* トランク（車の）。E：*vete* ウインカー、*veto* ハンドル。I：*vita* アクセル、*viti* 変速機、*vitu* ブレーキ。O：*vota* エンジン、*vote* コンロッド、*voto* シリンダー。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
 - **V-V**、道具、作ること＋作ること。A：*vava* ショベルカー、*vavi* へら、*vavo* 道具、*vavu* ドライバー（工具）。E：*veve* くわ、*vevo* こて。I：*viva* クレーン、*vive* くぎ、*vivi* 建設機械、*vivu* ドリル。O：*vova* 金づち、*vove* ねじ、*vovo* ナット。U：*vuva* 下げ振り、*vuvi* 直角定規、*vuvu* 水準器。
 - **V-X**、衣装と織物、作ること＋左右。A：*vaxa* 制服、*vaxi* 装い、*vaxu* ぼろ布。E：*vexe* 眼鏡、*vexo* ネクタイ。I：*vixa* 物干し、*vixi* 切り口、*vixu* ハンガー。U：*vuxa* 織機、*vuxi* 織物。
-- **V-Y**、医療機器、作ること＋奥行き。A：*vaya* メス（手術の）、*vaye* 注射器、*vayi* 医療器具、*vayo* カテーテル、*vayu* 体温計。E：*veya* 担架、*veye* 車いす、*veyo* 松葉づえ、*veyu* 鍵。I：*viya* 望遠鏡、*viyi* 顕微鏡、*viyu* レンズ。O：*voya* ドライヤー、*voye* かみそり。U：*vuyu* つえ。
+- **V-Y**、医療機器、作ること＋奥行き。A：*vaya* メス（手術の）、*vayi* 医療器具、*vayu* 体温計。E：*veye* 車いす、*veyo* 松葉づえ、*veyu* 鍵。I：*viya* 望遠鏡、*viyi* 顕微鏡、*viyu* レンズ。O：*voya* ドライヤー、*voye* かみそり。U：*vuyu* つえ。
 - **V-Z**、特別な乗り物、作ること＋高さ。A：*vaza* 宇宙船、*vaze* ヘリコプター、*vazi* 航空機、*vazo* パラシュート。E：*veza* 救急車、*veze* パトカー、*vezi* タクシー、*vezo* トラクター、*vezu* トレーラー。O：*voze* 袋。
 
 ### R：命（支えの P をつけて PR）
@@ -646,7 +646,7 @@
 - **S-F**、色、形＋比較。明るいほうから暗いほうへ。A 暖かい色、E 緑、I 中間の色、O 青、U 紫。A：*safa* 黄色、*safe* オレンジ色、*safi* 赤、*safu* 茶色。E：*sefa* ライムグリーン、*sefe* 明るい緑、*sefi* 緑、*sefu* 深緑。I：*sifa* 白、*sife* クリーム色、*sifi* 灰色、*sifu* 黒。O：*sofa* 水色、*sofe* ターコイズ、*sofi* 青、*sofo* 藍色、*sofu* 紺色。U：*sufa* ピンク、*sufe* 薄紫、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド。
 - **S-G**、物質とエネルギー、形＋リズム。A：*saga* 固体、*sagi* 物質の状態、*sagu* 液体。E：*sege* 融解、*sego* 冷却。I：*siga* 仕事率（物理）、*sigi* エネルギー、*sigo* 気体、*sigu* 慣性。O：*soge* 温度。U：*suga* 分子、*sugi* 粒子。
 - **S-H**、記号、形＋話すこと。A 本物から空っぽへ、E 本物をこえるもの、I 誘惑。A：*saha* 忠実な反映、*sahe* 表象、*sahi* 記号（記号論）、*saho* シミュレーション、*sahu* シミュラークル。E：*seha* 超現実（ハイパーリアル）。I：*siha* 夢中にさせること、*sihi* 誘惑、*sihu* 幻滅。
-- **S-K**、映像、形＋知識。動くものから動かないものへ。A：*saka* 連続ドラマ、*sake* 映画館、*saki* 動画、*sako* 撮影する、*saku* 俳優。E：*seki* 絵、*seko* 写真をとる。I：*sike* 写真、*siki* 画像、*siko* 彫る、*siku* 彫刻家。O：*soka* 鏡、*soke* イラストレーター、*soko* 絵をかく、*soku* 映画。U：*suko* 画面、*suku* 写真家。
+- **S-K**、映像、形＋知識。動くものから動かないものへ。A：*saka* 連続ドラマ、*saki* 動画、*saku* 俳優。E：*seki* 絵、*seko* 写真をとる。I：*sike* 写真、*siki* 画像、*siku* 彫刻家。O：*soka* 鏡、*soke* イラストレーター、*soko* 絵をかく、*soku* 映画。U：*suko* 画面、*suku* 写真家。
 - **S-L**、作曲と構成、形＋つながり。A：*sala* 構成、*sali* 要素。I：*sila* 体積、*sili* 中身、*silu* 混合。O：*sole* 化合物、*solo* イオン。
 - **S-M**、順序、形＋気持ち。A 調和から混乱へ、E 対称、I 模様。A：*sama* 調和、*same* 物事の秩序、*sami* 配置、*samo* 無秩序、*samu* 混沌。E：*sema* 対称、*semu* 非対称。I：*simi* 型。
 - **S-N**、百の位、形＋量。A 600、E 700、I 800、O 500と900、U 400から100まで。A：*sanu* 六百。E：*senu* 七百。I：*sinu* 八百。O：*sono* 五百、*sonu* 九百。U：*suna* 四百、*sune* 三百、*suni* 二百、*suno* 百。
@@ -662,7 +662,7 @@
 ### F：比較
 
 - F は比較です：種類と度合い。
-- **F-H**、話し手の副詞、比較＋話すこと。A 運、E 率直さ、I どれくらい、O どのように。A：*faha* 幸いにも、*fahi* どうやら、*fahu* 残念ながら。E：*feha* 明らかに、*fehe* 率直に、*fehi* おそらくは。I：*fiha* 絶対に、*fihe* かなり、*fihi* 比較的、*fiho* わずかに。O：*foha* 直接、*fohe* 本人が、*fohu* 間接的に。
+- **F-H**、話し手の副詞、比較＋話すこと。A：*faha* 幸いにも、*fahi* どうやら、*fahu* 残念ながら。E：*fehe* 率直に、*feho* かなり。I：*fiha* 絶対に、*fihi* 比較的、*fihu* わずかに。O：*fohe* 本人が、*foho* 直接。U：*fuha* 明らかに、*fuhi* おそらくは、*fuhu* 間接的に。
 - **F-K**、分類、比較＋知識。I は種類の全体から見本へ。I：*fika* クラス、*fike* カテゴリー、*fiki* 種類、*fiko* 型、*fiku* 見本。
 - **F-L**、似ていること、比較＋つながり。A 当てはまるもの、I 似ていることから矛盾へ。A：*fali* 対応する。I：*file* 類似、*fili* 比較、*filo* 対照、*filu* 矛盾。
 - **F-P**、知ること、比較＋物質。A 知ることと知られていること。A：*fape* 知っている（人・場所を）、*fapi* 知られている。
@@ -674,17 +674,17 @@
 - **H-D**、集まり、話すこと＋場所。A：*hada* 大会、*hadi* 会合、*hadu* 相談。I：*hida* 首脳会談、*hidi* 会期。
 - **H-F**、どのくらい言い切るか、話すこと＋比較。A：*hafa* きっと、*hafi* もしかすると。E：*hefo* 単に。I：*hifa* 主に、*hifi* ～さえ、*hifu* ～すら（～ない）。U：*hufa* 特に。
 - **H-G**、法律の分野、話すこと＋リズム。A：*hagi* 法の分野。
-- **H-K**、会話、話すこと＋知識。A：*haka* 尋問、*hake* アンケート。E：*heka* 論争、*heke* 対話、*heki* 会話、*heko* おしゃべり、*heku* ささやき。I：*hika* 叫び声、*hike* 質問、*hiku* つぶやき。O：*hoka* 雄弁術、*hoki* 話し方、*hoko* なまり、*hoku* スラング。U：*huki* 答え、*huko* 声。
+- **H-K**、会話、話すこと＋知識。A：*haka* 尋問、*haku* 会話。E：*heke* 対話、*heko* おしゃべり。I：*hika* 叫び声、*hike* 質問、*hiku* つぶやき。O：*hoko* なまり。U：*huki* 答え、*huko* 声。
 - **H-L**、契約と財産、話すこと＋つながり。A：*hala* 有効（法的な）、*hali* 条項、*halu* 契約の解除。E：*hele* 占有、*helo* 用益権。I：*hila* 遺言書、*hili* 財産目録。
 - **H-M**、裁き、話すこと＋気持ち。A：*hamo* 裁判所、*hamu* 弁護人。E：*heme* 賠償、*hemu* 奴隷。I：*hima* 最高裁判所、*himi* 裁判、*himu* 判事。O：*homa* 刑務所、*home* 罰金、*homi* 告発する。U：*huma* 拷問、*humi* 罰。
 - **H-N**、供述、話すこと＋量。A：*hana* 宣言、*hani* 表現、*hanu* 省略。E：*hene* 推薦、*heno* 苦情。I：*hina* 評価。O：*hona* 宣言する、*honi* 表現する、*hono* 言及する。U：*hunu* 侮辱。
 - **H-R**、真実とうそ、話すこと＋命。A：*hari* 意見、*haru* 現実。E：*here* 事実、*heri* 秘密、*hero* うわさ、*heru* 思い違い。I：*hira* 証拠（決定的な）、*hire* 根拠、*hiri* 論拠、*hiro* 手がかり、*hiru* 当て推量。O：*hora* 訂正する、*hore* 正確さ、*hori* 結果、*horo* うっかりミス。U：*hura* 啓示、*hure* 告白、*huri* 事例、*huro* 変装、*huru* 詐欺。
-- **H-S**、文法、話すこと＋形。O 品詞。A、句読点：*hasa* 終止符、*hase* セミコロン、*hasu* コンマ。E：*hesa* 感嘆符、*hesi* 引用符、*hesu* 疑問符。O：*hosa* 動詞、*hose* 副詞、*hosi* 文法、*hoso* 形容詞、*hosu* 名詞。
+- **H-S**、文法、話すこと＋形。A：*hasa* 終止符、*hasu* コンマ。O：*hose* 副詞、*hoso* 形容詞。
 - **H-T**、刑罰と期限、話すこと＋時間。A：*hata* 終身刑、*hate* 刑罰、*hatu* 社会奉仕。E：*hete* 閉鎖処遇（刑）。I：*hita* 未決勾留、*hiti* 一時拘束、*hitu* 現行犯。O：*hote* 特赦、*hoto* 人身保護令状。
 - **H-V**、裁判の流れ、話すこと＋作ること。A：*hava* 訴状、*havi* 公判、*havu* 確定判決。E：*hevo* 裁判所命令。I：*hiva* 宣誓、*hivi* 証言、*hivu* 偽証。O：*hove* 未必の故意、*hovo* 過失。U：*huva* 請求認容、*huvi* 和解（裁判の）、*huvu* 請求棄却。
 - **H-X**、犯罪、話すこと＋左右。法の反対側。A：*haxa* 虐殺、*haxi* 暴力、*haxu* 脅し。E：*hexe* 強盗、*hexo* 盗み。I：*hixi* 容疑者。O：*hoxi* 犯罪、*hoxo* 証人。U：*huxa* 犯罪組織、*huxe* 泥棒、*huxi* ギャング、*huxu* 共犯者。
 - **H-Y**、事件、話すこと＋奥行き。A：*haya* 起訴、*hayi* 裁判、*hayu* 拘留。E：*heye* 密売、*heyo* 嫌がらせ。I：*hiya* 虐待、*hiyi* 姿勢。O：*hoye* 名誉毀損、*hoyo* 侮辱罪。U：*huya* 公金横領、*huyi* 金融犯罪、*huyu* 脱税。
-- **H-Z**、論理、話すこと＋高さ。A 出発点、E 推論、I 命題と総合と反対命題、O 筋が通ること、U 証明。A：*haza* 公理、*haze* 前提、*hazi* 命題、*hazo* 推論、*hazu* 系（数学）。E：*heza* 演繹、*hezi* 推論、*hezo* 類推、*hezu* 帰納。I：*hiza* 正（テーゼ）、*hizi* 合（ジンテーゼ）、*hizu* 反（アンチテーゼ）。O：*hoza* 一貫性、*hozi* 弁証法、*hozo* 逆説、*hozu* 詭弁。U：*huza* 定理、*huzi* 数学の証明、*huzu* 予想（数学）。
+- **H-Z**、論理、話すこと＋高さ。A：*haza* 公理、*hazi* 命題、*hazu* 系（数学）。E：*hezo* 類推。I：*hiza* 正（テーゼ）、*hizi* 合（ジンテーゼ）、*hizu* 反（アンチテーゼ）。O：*hozo* 逆説。U：*huza* 定理、*huzi* 数学の証明、*huzu* 予想（数学）。
 
 ### N：量
 
@@ -692,7 +692,7 @@
 - **N-B**、経済、量＋人。A：*naba* 投資家、*nabi* 消費者、*nabu* 債権者。I：*niba* 輸出、*nibi* 流通、*nibu* 輸入。O：*nobe* 利息。
 - **N-D**、金融市場、量＋場所。A：*nada* 中央銀行、*nadi* 金融機関、*nadu* 両替所。E：*nede* 先物契約。I：*nida* 暗号資産、*nidi* 金融資産、*nidu* 普通預金。O：*nodo* 景気の減速。U：*nuda* 国内総生産（GDP）、*nudi* 経済指標。
 - **N-F**、数学、量＋比較。A：*nafa* 微積分、*nafi* 数学の分野、*nafu* 算数。E：*nefe* 方程式、*nefo* 項（式の）。I：*nifa* 複素数、*nife* 実数、*nifi* 数の集合、*nifo* 整数、*nifu* 自然数。U：*nufa* 積分、*nufi* 関数（数学）、*nufu* 微分。
-- **N-G**、信号と通信、量＋リズム。A 速さ、E 機器。A：*naga* 高速回線、*nagi* データの流れ、*nagu* 遅い回線。E：*nega* 携帯電話の基地局、*negi* ルーター、*negu* ブルートゥース。I：*nigi* 収支。
+- **N-G**、信号と通信、量＋リズム。A：*naga* 高速回線、*nagi* データの流れ、*nagu* 遅い回線。I：*nigi* 収支。
 - **N-H**、口座と会計、量＋話すこと。A：*naha* 指数、*nahi* 計算、*nahu* 平方根。I：*niha* 倍数、*nihi* 百分率、*nihu* 分数。U：*nuha* 小数点。
 - **N-K**、数字、量＋知識。A：*naka* 成長、*nake* 増加、*naki* 変動、*nako* 減少、*naku* 値下がり。E：*neka* 最大、*neki* 平均、*neku* 最小。I：*niki* 計算。O：*noka* 千の位、*noke* 百の位、*noki* 数、*noko* 十の位、*noku* 数字（一桁）。U：*nuku* ひとつまみ。
 - **N-L**、値動き、量＋つながり。A：*nala* 上昇トレンド、*nali* 横ばい相場、*nalu* 下降トレンド。I：*nila* ローソク足の高値、*nili* ローソク足、*nilu* ローソク足の安値。U：*nula* 熱狂相場、*nuli* 市場心理、*nulu* 投げ売り。
@@ -734,8 +734,8 @@
 - **L-B**、保護と監督、つながり＋人。A：*laba* 養子縁組、*labi* 親権、*labu* 孤児であること。I：*libi* おかしさ。
 - **L-D**、人の集まり、つながり＋場所。A：*lada* 連盟、*ladi* 団体、*ladu* 委員会（組織）。E：*lede* 人口、*ledo* 部族。I：*lida* 国民、*lidi* 住民、*lidu* その土地生まれの人。O：*lode* 集団の、*lodo* 共同体。U：*luda* 所有者、*ludi* 住人、*ludu* 難民。
 - **L-G**、お祝い、つながり＋リズム。A：*laga* クリスマス、*lagi* 祝祭日の行事、*lagu* 死者の日。E：*lege* 卒業式、*lego* 別れの会。I：*liga* 休暇、*ligi* 祝日、*ligu* あいさつ。O：*loge* 洗礼、*logo* お悔やみ。U：*luga* おめでとう、*lugi* 式、*lugu* 葬式。
-- **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A：*laha* 報道機関、*lahe* チャンネル、*lahi* 通信、*laho* インタビュー、*lahu* ことづて。E：*leha* 演説、*lehe* 講演、*lehi* 発表、*leho* 広告、*lehu* 標語。I：*liha* 名声、*lihe* 人気、*lihi* 評判、*liho* 批判、*lihu* スキャンダル。O：*loha* 観衆、*lohe* 客席の観客、*lohi* ファン、*loho* 聞き手。U：*luha* オタク、*luhi* ファン仲間、*luhu* 新人。
-- **L-H**、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhasu* ギーク、*luhi* ファン仲間、*lohisu* ライトなファン、*luhu* 新人。
+- **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A：*laha* 報道機関、*lahi* 通信、*lahu* ことづて。E：*lehe* 講演、*leho* 広告。I：*liha* 名声、*lihi* 評判、*lihu* スキャンダル。O：*lohe* 客席の観客、*loho* 聞き手。U：*luha* オタク、*luhi* ファン仲間、*luhu* 新人。
+- **L-H**、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhasu* ギーク、*luhi* ファン仲間、*lohesu* ライトなファン、*luhu* 新人。
 - **L-K**、文脈、つながり＋知識。A 導入から結論へ、E 見方。A：*laka* 導入、*laki* 文脈、*laku* 結論。E：*leka* 視点、*leke* 取り組み方、*leki* 側面（物事の）、*leko* 焦点。
 - **L-L**、人間関係、つながり＋つながり。A：*lala* 恋人、*lalu* 客。E：*lele* 共同経営者、*lelo* 会員。I：*lila* 結婚、*lili* 知り合い、*lilu* 配偶者（夫・妻）。O：*lole* 仲間。U：*luli* 同僚、*lulu* 待ち合わせ。
 - **L-M**、人への接し方、つながり＋気持ち。A 関係、E 支え、I 尊敬、O ふれること（キスから平手打ちまで）、U 許しと助け。A：*lama* 友愛、*lami* つながり。E：*lema* 支え、*lemi* 交流、*lemu* ボイコット。I：*lima* 尊敬、*lime* 思いやり、*limi* 態度、*limu* 屈辱。O：*loma* キス、*lome* 愛情、*lomi* 接触、*lomo* つつくこと、*lomu* 平手打ち。U：*lume* 和解、*lumi* 共感、*lumo* 助け。
@@ -746,7 +746,7 @@
 - **L-T**、訪問、つながり＋時間。A：*lata* 宿泊させること、*late* 滞在、*lati* 訪問、*latu* 短い訪問。O：*lote* 泊まる。U：*luta* 泊める、*luti* 訪ねる、*lutu* 立ち寄る。
 - **L-V**、キャリア、つながり＋作ること。A：*lava* 経歴、*lavi* 職、*lavu* 失業。E：*leve* 投資、*levo* 提案。I：*livi* 取引。U：*luvu* 決裂。
 - **L-X**、競技会、つながり＋左右。それぞれが自分の側にいる。A：*laxa* 競争、*laxi* 公募試験、*laxu* 賭け。E：*lexo* 棄権者。I：*lixi* だれかにかかることば（祝福・呪い）。O：*loxe* 張り合う、*loxo* くじを引く。U：*luxa* 独占、*luxi* 市場競争。
-- **L-Y**、SNS、つながり＋奥行き。A 出る人、I 公開するもの。A：*laya* 有名人、*laye* インフルエンサー、*layi* プロフィール、*layo* ユーザー、*layu* 匿名の人。I：*liya* ライブ配信、*liye* 投稿、*liyi* ウェブページ、*liyo* いいね、*liyu* 通知。
+- **L-Y**、SNS、つながり＋奥行き。A：*laya* 有名人、*layi* プロフィール、*layu* 匿名の人。I：*liya* ライブ配信、*liyi* ウェブページ、*liyu* 通知。
 - **L-Z**、聖なるもの、つながり＋高さ。A：*laze* 寺院、*lazi* 伝統、*lazo* 神性。E：*leza* 霊、*leze* 神々（パンテオン）、*lezi* 信仰、*lezo* 墓、*lezu* 奇跡。I：*liza* 教会（信者の集まり）、*lize* 儀式（宗教の）、*lizi* 聖なるもの、*lizo* 祭壇、*lizu* 司祭。O：*loze* 魔法、*lozi* 魔女、*lozo* お守り、*lozu* ご先祖さま。U：*luzi* 喪、*luzo* 神、*luzu* おばけ。
 - **L-F**、留めるもの、つながり＋比較。A：*lafa* 鎖、*lafi* 磁石、*lafu* クリップ。E：*lefi* リボン、*lefo* 靴ひも。I：*lifa* フック。
 
@@ -787,6 +787,7 @@
 - スポーツと遊びの単語も続き物です。スポーツは *gube*：*vodugube* 自転車競技、*bovagube* 陸上競技、*tudogube* スキー、*dosugube* 柔術。球は *geba*：*bisegeba* サッカー、*bohugeba* バレーボール、*doyageba* ビリヤード。試合・遊びは *gime*：*bibegime* パズル、*izigime* 引き分け、*itagime* 決勝。祭りは *gemi*：*birogemi* 誕生日、*devigemi* カーニバル、*gomagemi* 舞踏会。
 - お金と市場の単語も続き物です。お金は *name*：*ahuname* 信用、*isaname* 支出、*tinename* 賃貸。値段は *nema*：*deganema* 抵抗線、*dosunema* 支持線、*uvinema* ブレイクアウト（価格の）、*izenema* インフレ。紙は *kopi*：*vemikopi* 株、*tunekopi* 請求書。契約は *kuse*：*ikrikuse* コールオプション、*irkikuse* プットオプション。長は *voma*：*vimovoma* 課長、*vemivoma* 実業家。
 - 科学の単語も続き物です。数は *noki*：*uninoki* 偶数、*unonoki* 奇数、*itanoki* 計算結果。光は *zare*：*izezare* 紫外線、*izozare* 赤外線、*pilozare* 屈折。気体は *sigo*：*birosigo* 酸素、*puzesigo* 窒素、*pozasigo* 二酸化炭素。星は *zedi*：*izuzedi* 流れ星、*zeditoda* 星雲、*zedivoga* 超新星。車は *vido*：*vidozare* ヘッドライト、*vidosuko* ダッシュボード、*vidohuko* クラクション。
+- 技術と話すことの単語も続き物です。網は *kena*：*debakena* インターネット、*izekena* アップロード、*izokena* ダウンロード。コードは *koni*：*koniprotu* バグ、*konisepa* マルウェア、*konivuso* ライブラリ（コード）。コンピューターは *kane*：*kanekopi* ファイル、*kanepreti* マウス（パソコンの）、*kanebi* ユーザー。単語は *kuho*：*herikuho* パスワード、*vasokuho* 批判。考えは *kime*：*itakime* 目的、*sodikime* テーマ、*prolakime* 原因。声は *huko*：*herihuko* ささやき、*kunohuko* モデルの出力。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
@@ -833,7 +834,7 @@
 ### 学校とスポーツ
 
 - *kuda* から *kudu* へ：試験の点が、満点から不合格まで進みます。中心は点数の *kudi* です。
-- *hosa* から *hosu* へ：品詞が、動作そのものの動詞から、物である名詞へ進みます。中心は文法の *hosi* です。
+- 品詞は、単語 *kuho* にその働きを付けます：*ivikuho* 動詞（する単語）、*kohikuho* 名詞（名前の単語）。*hose* は副詞、*hoso* は形容詞です。文法は *kihekera*、言語の規則です。
 - *itagime* から *usogime* へ：大会のせばまり方です。*itagime* 決勝、*gode* 準決勝、*gimetine* 回戦、*godo* 準々決勝、*usogime* 決勝トーナメント。
 - *gada* から *gadu* へ：山から水へ、登山、スキー、スケートボード、サーフィン。*busogube* から *dosugube* へ：立って打つ技から、地面での戦いへ。
 - *gida* から *gidu* へ：体の高さの順です。ヘディング、シュート、ドリブル、スライディング。
@@ -884,9 +885,9 @@
 
 - 力は、届く遠さの順です：*pedivela* 重力、*sete* 電磁気力、*seto* 強い力、*setosu* 弱い力。波はエネルギーの順で、*sita* ガンマ線から *situ* 電波まで。粒子は重さの順で、*sotesi* 中性子、*sote* 陽子、*soto* 電子、*zaresu* 光子。
 - 惑星は、曜日と同じように、太陽からの数です：*zido une*、地球、三番目の惑星。
-- K-K と V-K は、大きさの順に下ります：*kaka* フレームワーク、*kake* ライブラリ（コード）、*kaki* ソフトウェア、*kako* 関数（コード）、*kaku* コードの一行；*kuna* マザーボードから *kunu* チップまで。
-- K-T の U の列は、自分で動く力の順です：*kuta* 自律システム、*kute* AIエージェント、*kuti* 自動化、*kuto* バーチャルアシスタント、*kutu* 手作業。
-- K-X の I の列は、守りの強さの順です：*kixa* 暗号化、*kixe* ファイアウォール、*kixi* 情報セキュリティ、*kixo* 脆弱性、*kixu* 不正侵入。
+- K-K と V-K は、大きさの順に下ります：*kaka* フレームワーク、*konivuso* ライブラリ（コード）、*kaki* ソフトウェア、*konivosu* 関数（コード）、*kaku* コードの一行；*kuna* マザーボードから *kunu* チップまで。
+- K-T の U の列は、自分で動く力の順です：*kuta* 自律システム、*vimokuno* AIエージェント、*kuti* 自動化、*evikuno* バーチャルアシスタント、*kutu* 手作業。
+- K-X の I の列は、守りの強さの順です：*kixa* 暗号化、*pogidipo* ファイアウォール、*kixi* 情報セキュリティ、*koniyudo* 脆弱性、*kixu* 不正侵入。
 
 ### 経済と市場
 

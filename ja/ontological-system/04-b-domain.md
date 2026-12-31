@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.069a_
+_バージョン0.070a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -86,7 +86,7 @@ _バージョン0.069a_
 | **O** |  | *bobe* 知性 |  |  |  |
 | **U** | *buba* 娘 |  |  |  |  |
 
-**もっと長い単語：** *babobi* 偽善者、*bebira* バク、*bebivi* くんくんかぐ、*bibebedu* 親知らず、*bibebeha* 不調、障害（健康）、*bibebera* 心理療法、*bibeberi* 精神科医、*bibegime* パズル、*bibekeyi* 心理学、*bibenesu* ストレス、*bibetoli* 心の傷、トラウマ、*bibezare* 理性、言い分。
+**もっと長い単語：** *babobi* 偽善者、*bebira* バク、*bebivi* くんくんかぐ、*bibebedu* 親知らず、*bibebeha* 不調、障害（健康）、*bibebera* 心理療法、*bibeberi* 精神科医、*bibedave* 推論、理屈、*bibegime* パズル、*bibekeyi* 心理学、*bibenesu* ストレス、*bibepoza* 幻想、錯覚、*bibesase* 推論、*bibeseki* 想像力、*bibesekivi* 想像する、*bibetoli* 心の傷、トラウマ、*bibezare* 理性、言い分。
 
 
 ## B-M：価値観
@@ -142,7 +142,7 @@ _バージョン0.069a_
 | **O** |  | *bore* 感染症 |  |  | *boru* 熱（病気の） |
 | **U** | *bura* 傷、けが | *bure* 薬 | *buri* 症状 |  | *buru* 手術 |
 
-**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*berikopi* 診断書、*berivimo* 医療、*birabi* 助産師、*birodumo* 集中治療、*birogemi* 誕生日、*birokeyi* 生物学、*birokopi* 出生証明書、*birosigo* 酸素、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
+**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*beriduse* 担架、*berikopi* 診断書、*berivimo* 医療、*berivolu* カテーテル、*birabi* 助産師、*birodumo* 集中治療、*birogemi* 誕生日、*birokeyi* 生物学、*birokopi* 出生証明書、*birosigo* 酸素、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
 
 ## B-S：体の外側
 
@@ -224,7 +224,7 @@ _バージョン0.069a_
 | **O** | *bola* 家族 | *bole* 継娘 | *boli* 息子 | *bolo* 孫息子 | *bolu* 継息子 |
 | **U** | *bula* 孫娘 | *bule* ひ孫（女の子） | *buli* 孫 | *bulo* 兄、弟 | *bulu* ひ孫（男の子） |
 
-**もっと長い単語：** *bolabamo* 家族法、*bolidabe* 植民地、*bolidabevi* 植民地にする、*boliprile* つぼみ、芽、*boliprilevi* 芽を出す、*bulofi* 双子（の一人）。
+**もっと長い単語：** *bolabamo* 家族法、*bolakohi* 名字、*bolidabe* 植民地、*bolidabevi* 植民地にする、*boliprile* つぼみ、芽、*boliprilevi* 芽を出す、*bulofi* 双子（の一人）。
 
 ## B-X：体の毛と髪
 
@@ -238,7 +238,7 @@ _バージョン0.069a_
 | **O** |  |  |  | *boxo* 縮れ毛の | *boxu* 指 |
 | **U** | *buxa* お団子（髪型） |  |  |  | *buxu* はげ |
 
-**もっと長い単語：** *baxiri* キウイ、*baxisi* バドミントンの羽根、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる、*bexibi* 美容師、*bexidu* 髪の房、*bexipano* ふけ、*bexipludi* 脱毛する、脱毛、*bexise* シャンプー、*bexiseki* 髪型、*bexisi* ヘアピン、髪どめ、*bexiso* リンス、コンディショナー、*bexisu* 染毛剤、*bexivavo* ピンセット、*bexivoni* ビロード、*boxugori* 弦をはじく楽器、*boxugorivi* 運指、指弾き、*boxuplebru* 指で弾く（弦を）、*boxuplirba* ひっかく、*boxupriko* マニキュア、*boxuprikobi* ネイリスト、*boxuse* 親指、*boxuso* 薬指、*boxusu* 小指、*boxuvaso* 爪切り、*boxuvi* かゆいところをかく、*boxuvoni* かぎ針編み。
+**もっと長い単語：** *baxiri* キウイ、*baxisi* バドミントンの羽根、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる、*bexibi* 美容師、*bexidu* 髪の房、*bexipano* ふけ、*bexipludi* 脱毛する、脱毛、*bexise* シャンプー、*bexiseki* 髪型、*bexisi* ヘアピン、髪どめ、*bexiso* リンス、コンディショナー、*bexisu* 染毛剤、*bexivavo* ピンセット、*bexivoni* ビロード、*boxudave* ドラッグ、*boxudavevi* ドラッグする、*boxugori* 弦をはじく楽器、*boxugorivi* 運指、指弾き、*boxuplebru* 指で弾く（弦を）、*boxuplirba* ひっかく、*boxupriko* マニキュア、*boxuprikobi* ネイリスト、*boxuse* 親指、*boxuso* 薬指、*boxusu* 小指、*boxuvaso* 爪切り、*boxuvi* かゆいところをかく、*boxuvoni* かぎ針編み。
 
 ## B-Y：体の層と体液
 
@@ -252,7 +252,7 @@ _バージョン0.069a_
 | **O** |  | *boye* 泣く | *boyi* 筋肉 | *boyo* 汗をかく |  |
 | **U** | *buya* 脂肪 | *buye* 皮膚 |  |  | *buyu* よだれを垂らす |
 
-**もっと長い単語：** *bayavi* 涙ぐむ、*bayobeha* 関節炎、*bayoberi* 整形外科医、*bayopluvi* 骨を折る、*bayosike* レントゲン、*bayotoli* 骨折、*bayuvi* つばを吐く、*beyabeha* 貧血、*beyadave* 動脈、*beyadevi* 血管、*beyanesu* 血圧、*beyanesura* 高血圧、*beyaplisa* 出血する、*beyaproda* ヒル（動物）、*beyapule* コレステロール、*beyaru* だに、*beyasi* 生理用ナプキン、*beyati* 月経、生理、*beyavolu* 毛細血管、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*biyoberi* 神経内科医、*boyibera* 理学療法、*boyitoli* 筋肉のけいれん、*buyeberi* 皮膚科医、*buyebeya* あざ、*buyeboru* 水ぼうそう、*buyebure* 化粧品、*buyegeba* 腫れ、*buyegebavi* 腫れる、*buyepilo* 汗、*buyepilosi* デオドラント、*buyepogi* かゆみ、*buyesa* 水ぶくれ、*buyesase* 傷あと、*buyeseki* 入れ墨、タトゥー、*buyesi* 皮膚のたこ、*buyesu* いぼ、*buyevi* 皮をむく、*buyevibe* 下着、*buyevobi* ショーツ（女性用下着）、*buyevolu* 縫合、*buyevoluvi* 傷を縫う。
+**もっと長い単語：** *bayavi* 涙ぐむ、*bayobeha* 関節炎、*bayoberi* 整形外科医、*bayopluvi* 骨を折る、*bayosike* レントゲン、*bayotoli* 骨折、*bayuvi* つばを吐く、*beyabeha* 貧血、*beyadave* 動脈、*beyadevi* 血管、*beyanesu* 血圧、*beyanesura* 高血圧、*beyaplisa* 出血する、*beyaproda* ヒル（動物）、*beyapule* コレステロール、*beyaru* だに、*beyasi* 生理用ナプキン、*beyati* 月経、生理、*beyavolu* 毛細血管、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*biyoberi* 神経内科医、*biyokena* ニューラルネットワーク、*boyibera* 理学療法、*boyitoli* 筋肉のけいれん、*buyeberi* 皮膚科医、*buyebeya* あざ、*buyeboru* 水ぼうそう、*buyebure* 化粧品、*buyegeba* 腫れ、*buyegebavi* 腫れる、*buyepilo* 汗、*buyepilosi* デオドラント、*buyepogi* かゆみ、*buyesa* 水ぶくれ、*buyesase* 傷あと、*buyeseki* 入れ墨、タトゥー、*buyesi* 皮膚のたこ、*buyesu* いぼ、*buyevi* 皮をむく、*buyevibe* 下着、*buyevobi* ショーツ（女性用下着）、*buyevolu* 縫合、*buyevoluvi* 傷を縫う。
 
 ## B-Z：空と水の中の動き
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.069a_
+_Versão 0.070a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -150,13 +150,13 @@ Vínculos e fala.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laha* imprensa, mídia | *lahe* canal | *lahi* comunicação | *laho* entrevista | *lahu* recado |
-| **E** | *leha* discurso | *lehe* palestra | *lehi* apresentação | *leho* anúncio | *lehu* lema |
-| **I** | *liha* fama | *lihe* popularidade | *lihi* reputação | *liho* crítica | *lihu* escândalo |
-| **O** | *loha* público, audiência | *lohe* plateia | *lohi* fã | *loho* ouvinte |  |
+| **A** | *laha* imprensa, mídia |  | *lahi* comunicação |  | *lahu* recado |
+| **E** |  | *lehe* palestra |  | *leho* anúncio |  |
+| **I** | *liha* fama |  | *lihi* reputação |  | *lihu* escândalo |
+| **O** |  | *lohe* plateia |  | *loho* ouvinte |  |
 | **U** | *luha* otaku |  | *luhi* membro de um fandom |  | *luhu* novato, iniciante |
 
-**Palavras maiores:** *lahevi* transmitir, *lahivi* comunicar, *lahovi* entrevistar, *lehibi* apresentador, *lehovi* anunciar, *lohedi* arquibancada, *lohisu* fã de ocasião, *luhasu* geek, nerd.
+**Palavras maiores:** *lahivi* comunicar, *lehebi* apresentador, *lehesa* discurso, *lehesi* apresentação, *lehosu* lema, *lehovi* anunciar, *lohebi* fã, *lohedi* arquibancada, *lohesa* público, audiência, *lohesi* produto de fã, *lohesu* fã de ocasião, *luhasu* geek, nerd.
 
 ## L-N: Religião e lendas
 
@@ -219,8 +219,8 @@ Vínculos e profundidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laya* celebridade | *laye* influenciador | *layi* perfil | *layo* usuário | *layu* anônimo |
-| **I** | *liya* transmissão ao vivo | *liye* postagem | *liyi* página de internet | *liyo* curtida | *liyu* notificação |
+| **A** | *laya* celebridade |  | *layi* perfil |  | *layu* anônimo |
+| **I** | *liya* transmissão ao vivo |  | *liyi* página de internet |  | *liyu* notificação |
 
 ## L-Z: O sagrado
 
