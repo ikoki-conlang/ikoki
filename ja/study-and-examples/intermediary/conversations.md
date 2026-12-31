@@ -270,7 +270,7 @@
 | Lilabi gi akiru. | 花嫁がきれいです。 |
 | Lilabi to ika kusevulo! | 花婿が結婚指輪を忘れました！ |
 | Abo te gamuvi po opesosi. | シャンパンで乾杯しましょう。 |
-| Bo te vadevi pi lige pa lila. | 二人は新婚旅行に行きます。 |
+| Bo te vadevi pi liga pa lila. | 二人は新婚旅行に行きます。 |
 | Bu to busoso. | みんなが拍手しました。 |
 | Atizu, te kre uxibati. | 明日は二日酔いです。 |
 
@@ -411,7 +411,7 @@
 | Hexabi to odi. | 誘拐犯が逃げました。 |
 | La hexabu? | 人質は？ |
 | Bi gi olivo la abiru. | 無事に自由になりました。 |
-| Vepi hixivi lalo. | 警察は隣の人に疑いをかけています。 |
+| Vepi hixivi disodelabi. | 警察は隣の人に疑いをかけています。 |
 | Bi to aixo, la to vonivi homasi. | 彼は従って、手錠をかけられました。 |
 
 ## 甘やかされた犬

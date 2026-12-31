@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.059b_
+_Versión 0.060a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ Lugar y persona.
 | **O** | *doba* parque |  | *dobi* ciudad | *dobo* plaza |  |
 | **U** | *duba* cuadra, manzana (de casas) | *dube* terreno | *dubi* patio trasero | *dubo* isla | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *dabebeha* epidemia, *dabegeru* himno nacional, himno, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
+**Palabras más largas:** *dabebeha* epidemia, *dabegeru* himno nacional, himno, *dabeplasibi* inmigrante, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -166,7 +166,7 @@ Lugar y forma.
 | **O** | *dosa* escalera | *dose* sofá |  |  | *dosu* suelo, piso |
 | **U** | *dusa* pasillo | *duse* cama |  |  | *dusu* escalón |
 
-**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *disasa* rascacielos, *disobi* mayordomo, *disoname* hipoteca, *disopabe* viga, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dusesa* litera.
+**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dusesa* litera.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 
@@ -250,7 +250,7 @@ Lugar y altura.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daza* armario, clóset | *daze* ropero | *dazi* estantería, librero | *dazo* estante | *dazu* cajón |
-| **E** | *deza* colchón | *deze* manta, cobija | *dezi* sábana | *dezo* almohada | *dezu* cuna |
+| **E** | *deza* colchón | *deze* manta, cobija | *dezi* sábana | *dezo* almohada |  |
 | **I** |  |  | *dizi* destino del alma |  |  |
 
 **Palabras más largas:** *dazusa* cómoda, *dazusu* mesita de noche, *dezesa* edredón, *dezosi* funda de almohada, *dezosu* cojín.

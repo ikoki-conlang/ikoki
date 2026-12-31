@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Matter and person.
 | **A** | *paba* log | *pabe* wood |  | *pabo* rod, stick | *pabu* twig |
 | **E** | *peba* wool | *pebe* cotton | *pebi* fiber |  | *pebu* silk |
 
-**Longer words:** *paberu* termite, *pebudi* cocoon.
+**Longer words:** *pabebi* carpenter, *paberu* termite, *pebudi* cocoon.
 
 ## P-M: Soft matter
 

@@ -4,6 +4,15 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.060a (diciembre de 2026)
+
+Personas, trabajo, relaciones y celebraciones están en orden.
+
+- **40 compuestas nuevas:** *vasoberi* cirujano, *disodelabi* vecino, *tonugemi* Año Nuevo.
+- **Personas que se pueden adivinar:** el final *-bi* en algo que ya conoces (*bamobi* abogado, *pabebi* carpintero, *sevubi* pintor).
+- **23 palabras cortas** pasaron a lugares con vocales de un solo equipo, como *luti* visitar, *liga* vacaciones, *luli* colega.
+- **La familia y las edades quedan como estaban,** con su propia clave, ahora escrita como excepción a la regla de los ladrillos.
+
 ## 0.059b (diciembre de 2026)
 
 - **Direcciones más simples.** Las palabras de los tres ejes ahora se describen como se habla: *ixe* ir a la derecha, *eyi* volver, *ize* subir, *axu* ir de la punta derecha a la punta izquierda.

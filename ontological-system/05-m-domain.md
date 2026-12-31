@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -127,7 +127,7 @@ Feeling and form.
 | **I** |  |  | *misi* sensation | *miso* nuisance | *misu* to suffer |
 | **O** |  |  | *mosi* tension | *moso* anxiety |  |
 
-**Longer words:** *misovi* to bother.
+**Longer words:** *mesidovu* relationship, *misovi* to bother.
 
 ## M-D: Offices and territories
 

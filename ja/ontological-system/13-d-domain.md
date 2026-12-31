@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ _バージョン0.059b_
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabebeha* 流行病、*dabegeru* 国歌、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabebeha* 流行病、*dabegeru* 国歌、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -166,7 +166,7 @@ _バージョン0.059b_
 | **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
 | **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disoname* 住宅ローン、*disopabe* 梁、角材、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -250,7 +250,7 @@ _バージョン0.059b_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daza* 戸棚、たんす | *daze* 洋服だんす、クローゼット | *dazi* 本棚 | *dazo* 棚 | *dazu* 引き出し |
-| **E** | *deza* マットレス | *deze* 毛布 | *dezi* シーツ | *dezo* 枕 | *dezu* ゆりかご、ベビーベッド |
+| **E** | *deza* マットレス | *deze* 毛布 | *dezi* シーツ | *dezo* 枕 |  |
 | **I** |  |  | *dizi* 魂の行き先 |  |  |
 
 **もっと長い単語：** *dazusa* 整理だんす、*dazusu* ナイトテーブル、*dezesa* 掛け布団、*dezosi* 枕カバー、*dezosu* クッション。

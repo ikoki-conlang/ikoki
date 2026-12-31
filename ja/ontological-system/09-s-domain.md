@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -124,7 +124,7 @@ _バージョン0.059b_
 | **O** | *sova* 彫刻する | *sove* 絵を描く（絵の具で） | *sovi* 芸術をする | *sovo* 版画を彫る | *sovu* コラージュを作る |
 | **U** |  |  |  |  | *suvu* 四コマなどの短い漫画 |
 
-**もっと長い単語：** *sevudi* イーゼル、*sevuvavo* 絵筆、*sevuvoni* カンバス。
+**もっと長い単語：** *sevubi* 塗装工、画家、*sevudi* イーゼル、*sevuvavo* 絵筆、*sevuvoni* カンバス。
 
 
 ## S-S：幾何学

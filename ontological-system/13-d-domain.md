@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebeha* epidemic, *dabegeru* national anthem, anthem, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebeha* epidemic, *dabegeru* national anthem, anthem, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -166,7 +166,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disoname* mortgage, *disopabe* beam, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -250,7 +250,7 @@ Place and height.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daza* cupboard, cabinet, closet | *daze* wardrobe | *dazi* bookshelf | *dazo* shelf | *dazu* drawer |
-| **E** | *deza* mattress | *deze* blanket | *dezi* bed sheet | *dezo* pillow | *dezu* cradle, crib |
+| **E** | *deza* mattress | *deze* blanket | *dezi* bed sheet | *dezo* pillow |  |
 | **I** |  |  | *dizi* destiny of the soul |  |  |
 
 **Longer words:** *dazusa* chest of drawers, dresser, *dazusu* nightstand, bedside table, *dezesa* duvet, comforter, *dezosi* pillowcase, *dezosu* cushion.

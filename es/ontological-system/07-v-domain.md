@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.059b_
+_Versión 0.060a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ Hacer y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vapa* general (militar) | *vape* capitán | *vapi* enfermero, enfermera |  | *vapu* guardia, vigilante |
-| **E** | *vepa* cirujano | *vepe* psicólogo | *vepi* policía | *vepo* farmacéutico | *vepu* niñera |
-| **I** | *vipa* ingeniero | *vipe* abogado | *vipi* empleado | *vipo* contador | *vipu* secretario |
-| **O** | *vopa* arquitecto | *vope* albañil | *vopi* carpintero | *vopo* mecánico | *vopu* pintor |
-| **U** | *vupa* hacendado | *vupe* soldado | *vupi* pastor (de ovejas) | *vupo* cazador | *vupu* limpiador, personal de limpieza |
+| **A** | *vapa* general (militar) |  | *vapi* enfermero, enfermera |  | *vapu* guardia, vigilante |
+| **E** |  | *vepe* psicólogo | *vepi* policía | *vepo* farmacéutico |  |
+| **I** | *vipa* ingeniero |  | *vipi* empleado |  | *vipu* secretario |
+| **O** |  | *vope* albañil |  | *vopo* mecánico |  |
+| **U** | *vupa* hacendado | *vupe* soldado | *vupi* pastor (de ovejas) |  | *vupu* limpiador, personal de limpieza |
 
-**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepikopi* denuncia policial, *vipahi* ingeniería, *vipevi* ejercer la abogacía, *vopahi* arquitectura, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupovi* cazar.
+**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepikopi* denuncia policial, *vipahi* ingeniería, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupevoma* capitán.
 
 ## V-T: Partes del auto
 
@@ -96,13 +96,13 @@ Hacer y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vama* industria | *vame* casa matriz | *vami* trabajador, peón | *vamo* sucursal | *vamu* franquicia |
-| **E** |  | *veme* maestro (experto) | *vemi* empresa | *vemo* ayudante | *vemu* aprendiz |
-| **I** | *vima* obra | *vime* proyecto | *vimi* servicio | *vimo* trabajo | *vimu* tarea |
+| **A** | *vama* industria |  | *vami* trabajador, peón |  | *vamu* franquicia |
+| **E** |  | *veme* maestro (experto) | *vemi* empresa | *vemo* ayudante |  |
+| **I** | *vima* obra |  | *vimi* servicio | *vimo* trabajo | *vimu* tarea |
 | **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla | *vomu* grupo de aventura |
-| **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio | *vumo* práctica | *vumu* aprendizaje |
+| **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio |  | *vumu* aprendizaje |
 
-**Palabras más largas:** *vimevi* planear, planificar, *vimivi* servir, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
+**Palabras más largas:** *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimoplikebi* aprendiz, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
 
 ## V-G: Militar
 
@@ -158,7 +158,7 @@ Hacer y forma.
 | **O** | *vosa* tazón |  | *vosi* plato | *voso* palillos (para comer) | *vosu* máquina |
 | **U** |  | *vuse* cuchara | *vusi* tenedor | *vuso* caja | *vusu* palillo de dientes, mondadientes |
 
-**Palabras más largas:** *vasesa* barril, *vasiki* vajilla, *vasiri* tulipán, *vasisa* taza grande, *vasosi* cuchilla, hoja, *vasosu* navaja, cortaplumas, *vasusi* tapa, *vesasa* jarra, *visesa* escurridor, *visesi* utensilio de cocina, *visesu* olla a presión, *vosisa* lavaplatos, *vosise* fuente de servir, *vosisi* plato hondo, *vosudi* cuarto de máquinas, *vusesa* cucharón, *vusiki* cubiertos, *vusoki* recipiente, *vusosa* cajón de madera.
+**Palabras más largas:** *vasesa* barril, *vasiki* vajilla, *vasiri* tulipán, *vasisa* taza grande, *vasoberi* cirujano, *vasosi* cuchilla, hoja, *vasosu* navaja, cortaplumas, *vasusi* tapa, *vesasa* jarra, *visesa* escurridor, *visesi* utensilio de cocina, *visesu* olla a presión, *vosisa* lavaplatos, *vosise* fuente de servir, *vosisi* plato hondo, *vosudi* cuarto de máquinas, *vusesa* cucharón, *vusiki* cubiertos, *vusoki* recipiente, *vusosa* cajón de madera.
 
 ## V-F: Funciones
 

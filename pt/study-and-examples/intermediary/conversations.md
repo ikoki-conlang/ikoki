@@ -270,7 +270,7 @@
 | Lilabi gi akiru. | A noiva está linda. |
 | Lilabi to ika kusevulo! | O noivo esqueceu a aliança! |
 | Abo te gamuvi po opesosi. | Vamos brindar com champanhe. |
-| Bo te vadevi pi lige pa lila. | Eles vão viajar na lua de mel. |
+| Bo te vadevi pi liga pa lila. | Eles vão viajar na lua de mel. |
 | Bu to busoso. | Todos aplaudiram. |
 | Atizu, te kre uxibati. | Amanhã eu vou ter ressaca. |
 
@@ -411,7 +411,7 @@
 | Hexabi to odi. | O sequestrador fugiu. |
 | La hexabu? | E o refém? |
 | Bi gi olivo la abiru. | Ele está livre e saudável. |
-| Vepi hixivi lalo. | A polícia suspeita do vizinho. |
+| Vepi hixivi disodelabi. | A polícia suspeita do vizinho. |
 | Bi to aixo, la to vonivi homasi. | Ele obedeceu e colocou as algemas. |
 
 ## O cachorro mimado

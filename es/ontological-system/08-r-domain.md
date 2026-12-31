@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.059b_
+_Versión 0.060a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -166,7 +166,7 @@ Vida y comparación.
 | **O** |  | *profe* mantequilla | *profi* queso | *profo* nata, crema de leche | *profu* yogur |
 | **U** | *prufa* tarta | *prufe* flan, budín | *prufi* receta de cocina, receta | *prufo* huevo | *prufu* almíbar |
 
-**Palabras más largas:** *praferi* bacalao, *prafora* laurel, *prafori* hierbas de cocina, *praforu* orégano, *prafosu* clavo de olor, *prefasu* sushi, *prifara* garbanzo, *prifari* soja, *prifaru* arveja, guisante, *prifisu* ñoquis, *prifosa* bistec, bife, *prifosu* albóndiga, *proferi* aguacate, palta, *profisi* lasaña, *profisu* queso crema, *profosi* mayonesa, *prufori* codorniz, *prufosa* clara de huevo, *prufosi* omelette, tortilla de huevo, *prufosu* yema de huevo, yema, *prufovi* poner huevos, empollar huevos, *prufuri* arce.
+**Palabras más largas:** *praferi* bacalao, *prafora* laurel, *prafori* hierbas de cocina, *praforu* orégano, *prafosu* clavo de olor, *prefasu* sushi, *prifara* garbanzo, *prifari* soja, *prifaru* arveja, guisante, *prifisu* ñoquis, *prifosa* bistec, bife, *prifosu* albóndiga, *proferi* aguacate, palta, *profisi* lasaña, *profisu* queso crema, *profosi* mayonesa, *prufogemi* Pascua, *prufori* codorniz, *prufosa* clara de huevo, *prufosi* omelette, tortilla de huevo, *prufosu* yema de huevo, yema, *prufovi* poner huevos, empollar huevos, *prufuri* arce.
 
 ## R-H: Malestar
 
@@ -206,7 +206,7 @@ Vida y lugar.
 | **O** | *proda* animal, bicho | *prode* atún | *prodi* reptil | *prodo* tortuga | *produ* lagarto |
 | **U** | *pruda* tiburón | *prude* pez, pescado |  | *prudo* salmón | *prudu* sardina |
 
-**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *preduki* bovino, res, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prudebape* aleta, *prudedi* acuario.
+**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *preduki* bovino, res, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prudebape* aleta, *prudedi* acuario.
 
 ## R-L: Plantas
 

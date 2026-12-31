@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.059b。パブリックドメイン（CC0）。
+バージョン0.060a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -191,7 +191,7 @@
 - 辞書の中の複合語の数に、もう上限はありません。めずらしい単語や専門的な単語は、この方法で作ります。
 - *-si* 物、*-bi* 人、*-di* 場所、*-ti* 時、*-hi* 音・情報、*-vi* 動作、*-ri* 命、*-ki* 類。語尾の母音は大きさです：*a* 大きい、*i* ふつう、*u* 小さい。
 - 語彙の単語に *-vi* をつけると動作になります：*gori* 音楽、*gorivi* 演奏する。
-- よく使う動詞は、家族に場所があれば、*-vi* なしの二音節でかまいません：*buhi* 飲む、*boye* 泣く、*loti* 訪ねる。語根の近くに場所がなければ、長いままです：*kesivi* 勉強する、*vadevi* 旅行する。
+- よく使う動詞は、家族に場所があれば、*-vi* なしの二音節でかまいません：*buhi* 飲む、*boye* 泣く、*luti* 訪ねる。語根の近くに場所がなければ、長いままです：*kesivi* 勉強する、*vadevi* 旅行する。
 - **A から O へ、名詞が動作になります。** いくつかの家族では、名詞の最初の母音が A で、動作は O です。最後の母音は変わりません：*laxu* 賭け、*loxu* 賭ける。これは家族全体の決まりで、一語だけには使いません。O の列が空いていたところだけです。
 - この入れかわりがある家族：H-N 言うこと、L-X 争い、M-Y 心の内側、S-V 芸術。
 - 使えない語尾は、語根 CVCV の最後の子音で決まります。B：*s、t、r*。D：*s、b、r*。F：*t*。M：*b、r*。R：*s、d*。T：*d*。V：*s*。語根が VCV なら、どの語尾もつけられます：*eruda*、*eduhi*。二つのチームをまぜる単語にも、どの語尾もつけられます：*vodisi*、*bebira*。例外は二つあります：*varusa* ホース、*pavisi* 磁器。
@@ -210,6 +210,7 @@
 - 母音の二つのチーム。一つは A・I・U、もう一つは E・O です。レンガは四文字の単語で、二つの音節に別々のチームの母音が入ります：*diso* 家、*pilo* 水、*beri* 医者。だから同じ家族の中で、E と I、O と U がまぎれることはありません。
 - レンガは309語です。選ぶ基準は二つ、毎日の暮らしに出てくることと、ほかの単語を作る助けになることです。一覧はこの部の終わりにあります。
 - レンガはどれもチームをまぜますが、まぜている単語がすべてレンガとはまだ限りません。ほかの単語は、話題ごとに変えていきます。複合語を作らない短い単語は、同じチームの母音を使います：*vusi* フォーク。
+- 家族と年齢の単語は例外です。母音の一つ一つが「だれか」を表す専用のきまりに従うので、チームがまざります：*bala* 祖母、*balo* 祖父、*bata* おばあさん（高齢の女性）、*bato* おじいさん（高齢の男性）。
 - 順序。終わりがそれが何かを言い、始めがどれかを言います：*direvavo*（木＋道具）は斧、*pasovido*（金属＋車）は列車。順序を変えると、別の物になります。
 - 区別できる特徴を選びます。その物を説明することの中で、似た物といちばんよく区別できるものを残します。斧もナイフも切りますが、木と結びつくのは斧だけです。
 - 部品は三つまで。二つで単語、またはフォルダーができます。三つ目は、そのフォルダーの中に仲間があるときだけ入ります。三つをこえたら、文にします。
@@ -536,7 +537,7 @@
 - **B-L**、血のつながった家族、世代順、人＋つながり。A：*bala* 祖母、*bale* お母さん、*bali* 祖父母、*balo* 祖父、*balu* 曽祖父。E：*bele* 継母、*beli* 親、*belo* 継父、*belu* お父さん。I：*bila* 姉、*bile* 義理の姉妹、*bili* 子（息子・娘）、*bilu* 義理の兄弟。O：*bola* 家族、*bole* 継娘、*boli* 息子、*bolo* 孫息子、*bolu* 継息子。U：*bula* 孫娘、*bule* ひ孫（女の子）、*buli* 孫、*bulo* 兄、*bulu* ひ孫（男の子）。
 - **B-M**、価値観、人＋気持ち。A：*bama* 人類、*bami* 倫理、*bamo* 法律、*bamu* 良心。E：*bemo* 道徳。I：*bima* 功績、*bime* 権利、*bimi* 価値、*bimo* 務め、*bimu* 平等。U：*bume* 脚、*bumi* 性格、*bumu* 尊厳。
 - **B-N**、おじ・いとこ・義理の家族・名づけ親、人＋量。A：*bana* 義理の母（しゅうとめ）、*bane* 代母、*bani* 義理の親、*bano* 義理の父（しゅうと）、*banu* 代父。E：*bena* おば、*beni* おじ・おば、*beno* おじ。I：*bina* いとこ（女性）、*bini* いとこ、*bino* いとこ（男性）。O：*bona* めい、*bone* 代娘、*boni* おい・めい、*bono* おい、*bonu* 代息子。U：*buna* 息子の妻、*buni* 子の配偶者、*buno* 娘の夫。
-- **B-R**、健康と命、人＋命。A：*bara* 不死、*baru* 失神。E：*bera* 完治、*bere* 治療、*beri* 医者、*bero* 青春。I：*bira* 誕生、*bire* 子ども時代、*biro* 命、*biru* 老年。O：*bore* 感染症、*boro* 風邪、*boru* 熱（病気の）。U：*bura* 傷、*bure* 薬、*buri* 症状、*buru* 手術。
+- **B-R**、健康と命、人＋命。A：*bara* 不死、*baru* 失神。E：*bera* 完治、*bere* 治療、*beri* 医者、*bero* 青春。I：*bira* 誕生、*biri* 子ども時代、*biro* 命、*biru* 老年。O：*bore* 感染症、*boro* 風邪、*boru* 熱（病気の）。U：*bura* 傷、*bure* 薬、*buri* 症状、*buru* 手術。
 - **B-S**、体の外側、人＋形。A：*basa* 腰（ヒップ）、*base* 口、*basi* ひざ。E：*bese* 胸、*beso* ひじ、*besu* 体。I：*bise* 足（足首から先）、*bisu* ウエスト。O：*bosa* 頭、*bosi* 目。U：*buso* 手。
 - **B-T**、人々、人＋時間。A：*bata* おばあさん（高齢の女性）、*bati* お年寄り、*bato* おじいさん（高齢の男性）、*batu* 幼児。E：*beta* 赤ちゃん（女の子）、*bete* 奥様、*beti* 大人、*beto* 若い男性、*betu* 紳士。I：*bita* 若い女性、*bite* 十代の若者、*bito* 人、*bitu* 人々。O：*bota* 女の子、*boti* 女の人、*boto* 男の子、*botu* 子ども。U：*bute* 男の人、*buti* 赤ちゃん、*buto* 赤ちゃん（男の子）。
 - **B-V**、しぐさと感覚、人＋作ること。A：*bava* 吹く、*bave* 耳をすます、*bavi* 目を向ける、*bavu* 食べる。E：*beva* 飛ぶ、*beve* 手を振る、*bevi* 持つ、*bevo* 指さす。I：*biva* 震える、*bive* 座る、*bivi* 動く、*bivo* 横になる、*bivu* 呼吸する。O：*bova* 走る、*bove* 跳ぶ、*bovi* 歩く、*bovo* 散歩する。U：*buva* 蹴る、*buvi* 踏む、*buvo* 肝臓、*buvu* においをかぐ。
@@ -597,9 +598,9 @@
 - **V-H**、上着・下着・水着、作ること＋話すこと。A：*vaha* ニット帽、*vahe* フード、*vahi* ハンカチ、*vaho* 瓶、*vahu* ベール。E：*veha* ブラウス、*vehe* Tシャツ、*vehi* 手袋、*veho* タンクトップ。I：*viha* ポンチョ、*vihe* ジャケット、*vihi* 防寒着、*viho* スウェット、*vihu* ショール。O：*voha* ブラジャー、*vohe* 経験、*voho* 男性用下着、*vohu* ショーツ（女性用下着）。U：*vuha* ワンピース水着、*vuhe* ビキニ、*vuhi* 水着、*vuhu* 水泳パンツ。
 - **V-K**、電気製品、作ること＋知識。A：*vaka* 冷蔵庫、*vake* ラジオ、*vaki* 家電、*vako* 電子レンジ、*vaku* ミキサー。E：*veka* 暖房器具、*veke* コンロ、*veki* 扇風機、*veko* 電気コード、*veku* エアコン。I：*vike* 電池、*viki* 機器、*viko* 電気、*viku* コンセント。O：*voka* アンテナ、*voke* 漁師、*voki* テレビ、*voko* カメラ、*voku* マイク。U：*vuka* プリンター、*vuke* モニター、*vuki* 周辺機器、*vuko* スピーカー、*vuku* ヘッドホン。
 - **V-L**、糸・宝石・かばん、作ること＋つながり。結ぶもの、飾るもの、運ぶもの。A：*vala* 荷物（旅行の）、*vale* 針、*vali* 包み、*valo* 買い物袋、*valu* 財布。E：*vela* ロープ、*vele* ひも、*veli* 宝石、*velo* 縫い糸、*velu* 糸くず。I：*vila* 首飾り、*vile* かばん、*vili* 腕輪、*vilu* イヤリング。O：*vola* スーツケース、*vole* リュックサック、*voli* 袋、*volo* ケース、*volu* 糸。U：*vula* ミシン、*vule* はさみ、*vuli* 指ぬき、*vulo* 指輪、*vulu* 小銭入れ。
-- **V-M**、仕事、作ること＋気持ち。A：*vama* 産業、*vame* 本社、*vami* 働く人、*vamo* 支社、*vamu* フランチャイズ。E：*veme* 親方、*vemi* 会社、*vemo* 手伝い、*vemu* 見習い。I：*vima* 作品、*vime* 企画、*vimi* サービス、*vimo* 仕事、*vimu* 作業。O：*voma* 上司、*vome* 経営、*vomo* 一団、*vomu* パーティー（冒険の仲間）。U：*vuma* 熟練、*vume* チーム、*vumi* 職業、*vumo* 練習、*vumu* 習い始め。
+- **V-M**、仕事、作ること＋気持ち。A：*vama* 産業、*vami* 働く人、*vamu* フランチャイズ。E：*veme* 親方、*vemi* 会社、*vemo* 手伝い。I：*vima* 作品、*vimi* サービス、*vimo* 仕事、*vimu* 作業。O：*voma* 上司、*vome* 経営、*vomo* 一団、*vomu* パーティー（冒険の仲間）。U：*vuma* 熟練、*vume* チーム、*vumi* 職業、*vumu* 習い始め。
 - **V-N**、裁縫と布、作ること＋量。A：*vana* 刺しゅう、*vane* レース（布）、*vani* 縫い目、*vano* 継ぎ当て、*vanu* 破れ。E：*vena* ファスナー、*vene* バックル、*veni* 留め具、*veno* ボタン（服の）、*venu* ポケット。I：*vina* ジーンズ、*vine* ビロード、*vini* 型紙、*vino* リネン（麻）、*vinu* ニット生地。O：*vona* 襟ぐり、*vone* ピン、*voni* 布、*vonu* すそ。U：*vuna* 色鮮やかな、*vune* チェック柄、*vuni* 模様、*vuno* しま模様、*vunu* 水玉模様。
-- **V-P**、職業、作ること＋物質。ほかの人のために何かをする人。A：*vapa* 将軍、*vape* 大尉、*vapi* 看護師、*vapu* 警備員。E：*vepa* 外科医、*vepe* 心理士、*vepi* 警察官、*vepo* 薬剤師、*vepu* ベビーシッター。I：*vipa* 技術者、*vipe* 弁護士、*vipi* 社員、*vipo* 会計士、*vipu* 秘書。O：*vopa* 建築家、*vope* れんが職人、*vopi* 大工、*vopo* 整備士、*vopu* 塗装工。U：*vupa* 農家、*vupe* 兵士、*vupi* 羊飼い、*vupo* 猟師、*vupu* 清掃員。
+- **V-P**、職業、作ること＋物質。ほかの人のために何かをする人。A：*vapa* 将軍、*vapi* 看護師、*vapu* 警備員。E：*vepe* 心理士、*vepi* 警察官、*vepo* 薬剤師。I：*vipa* 技術者、*vipi* 社員、*vipu* 秘書。O：*vope* れんが職人、*vopo* 整備士。U：*vupa* 農家、*vupe* 兵士、*vupi* 羊飼い、*vupu* 清掃員。
 - **V-R**、栽培・戦い・危険、作ること＋命。A 土を耕すもの、O 戦い、U 危険。A：*vara* すき（農具）、*vare* かま（農具）、*varo* くま手、*varu* じょうろ。O：*vora* 戦闘、*vore* 攻撃（戦いの）、*vori* 戦い、*voro* 退却、*voru* 逃走。U：*vura* 破壊、*vure* 損害、*vuri* 危険、*vuro* 驚き、*vuru* 警報。
 - **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*vera* 弓と *vira* 弓使い、*vere* やりと *vire* やり使い、*veri* 武器（戦いの）と *viri* 戦士、*vero* 剣と *viro* 侍、*veru* 短剣と *viru* 忍者。
 - **V-S**、用具、作ること＋形。A：*vasa* トランク、*vase* バケツ、*vasi* カップ、*vaso* ナイフ、*vasu* 缶。E：*vesa* コップ、*vese* フライパン、*veso* やかん、*vesu* ティーポット。I：*visa* 大釜、*vise* 鍋、*visi* 物、*visu* 受け皿。O：*vosa* どんぶり、*vosi* 皿、*voso* 箸、*vosu* 機械。U：*vuse* スプーン、*vusi* フォーク、*vuso* 箱、*vusu* つまようじ。
@@ -718,25 +719,25 @@
 - **D-V**、道、場所＋作ること。A：*dava* 高速道路、*dave* 道、*davi* 歩道、*davu* 路地。E：*deve* トンネル、*devi* 通り、*devo* 小道、*devu* 減速帯。I：*diva* 入口、*dive* 近道、*divi* 交差点、*divo* 回り道、*divu* 通行止め。O：*dovu* 橋。
 - **D-X**、農場、場所＋左右。A：*daxa* 農場、*daxe* 大農園、*daxi* 農地、*daxo* 小さな農場、*daxu* 畑。I：*dixa* 牧場、*dixe* 柵（家畜の囲い）、*dixi* 馬小屋、*dixo* 豚小屋、*dixu* 鶏小屋。O：*doxa* サイロ、*doxe* 納屋。U：*duxo* 湖。
 - **D-Y**、災害、場所＋奥行き。A：*daya* 地震、*daye* 火事、*dayi* 自然災害、*dayo* 洪水、*dayu* 土砂崩れ。E：*deya* 救助、*deye* 手当て、*deyi* 緊急事態、*deyo* 事故、*deyu* 災害。I：*diye* 病院、*diyi* 診療所。O：*doya* テーブル、*doye* 救急外来。
-- **D-Z**、家具、場所＋高さ。A：*daza* 戸棚、*daze* 洋服だんす、*dazi* 本棚、*dazo* 棚、*dazu* 引き出し。E：*deza* マットレス、*deze* 毛布、*dezi* シーツ、*dezo* 枕、*dezu* ゆりかご。
+- **D-Z**、家具、場所＋高さ。A：*daza* 戸棚、*daze* 洋服だんす、*dazi* 本棚、*dazo* 棚、*dazu* 引き出し。E：*deza* マットレス、*deze* 毛布、*dezi* シーツ、*dezo* 枕。I：*dizi* 魂の行き先。
 
 ### L：つながり
 
 - L はつながりです：人間関係、コミュニケーション、聖なるもの。
 - **L-B**、保護と監督、つながり＋人。A だれがだれの世話をするか。A：*laba* 養子縁組、*labe* 後見、*labi* 親権、*labu* 孤児であること。I：*libi* おかしさ。
-- **L-D**、人の集まり、つながり＋場所。A 団体、E その土地の人、I 出身、O みんなのもの、U 住んでいる人。A：*lada* 連盟、*lade* 財団、*ladi* 団体、*lado* クラブ、*ladu* 委員会（組織）。E：*leda* 国民、*lede* 人口、*ledi* 共同体、*ledo* 部族。I：*lide* 移民、*lidi* 住民、*lidu* その土地生まれの人。O：*lode* 集団の、*lodi* 市民の。U：*luda* 所有者、*lude* 借り主、*ludi* 住人、*ludo* 宿泊客、*ludu* 難民。
-- **L-G**、お祝い、つながり＋リズム。A 日、E 儀式、I 休日、O 祝いのことば。A：*laga* クリスマス、*lage* 正月、*lagi* 祝祭日の行事、*lago* 復活祭、*lagu* 死者の日。E：*lega* 洗礼、*lege* 卒業式、*legi* 式、*lego* 別れの会、*legu* 葬式。I：*lige* 休暇、*ligi* 祝日。O：*loga* おめでとう、*logi* あいさつ、*logu* お悔やみ。
+- **L-D**、人の集まり、つながり＋場所。A：*lada* 連盟、*ladi* 団体、*ladu* 委員会（組織）。E：*lede* 人口、*ledo* 部族。I：*lida* 国民、*lidi* 住民、*lidu* その土地生まれの人。O：*lode* 集団の、*lodo* 共同体。U：*luda* 所有者、*ludi* 住人、*ludu* 難民。
+- **L-G**、お祝い、つながり＋リズム。A：*laga* クリスマス、*lagi* 祝祭日の行事、*lagu* 死者の日。E：*lege* 卒業式、*lego* 別れの会。I：*liga* 休暇、*ligi* 祝日、*ligu* あいさつ。O：*loge* 洗礼、*logo* お悔やみ。U：*luga* おめでとう、*lugi* 式、*lugu* 葬式。
 - **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A メディア、E 発表、I 評判、O 聞くこと。A：*laha* 報道機関、*lahe* チャンネル、*lahi* 通信、*laho* インタビュー、*lahu* ことづて。E：*leha* 演説、*lehe* 講演、*lehi* 発表、*leho* 広告、*lehu* 標語。I：*liha* 名声、*lihe* 人気、*lihi* 評判、*liho* 批判、*lihu* スキャンダル。O：*loha* 観衆、*lohe* 客席の観客、*lohi* ファン、*loho* 聞き手。
 - **L-H**、コミュニケーションの U の列は、ファンの熱の強さです：*luha* オタク、*luhe* ギーク、*luhi* ファン仲間、*luho* ライトなファン、*luhu* 新人。
 - **L-K**、文脈、つながり＋知識。A 導入から結論へ、E 見方。A：*laka* 導入、*laki* 文脈、*laku* 結論。E：*leka* 視点、*leke* 取り組み方、*leki* 側面（物事の）、*leko* 焦点。
-- **L-L**、人間関係、つながり＋つながり。A 親しいほうから遠いほうへ、E 集まり、I 二人、O 競い合い。A：*lala* 恋人、*lale* 仲間、*lalo* 隣人（近所の人）、*lalu* 客。E：*lela* リーダー、*lele* 共同経営者、*leli* 同僚、*lelo* 会員、*lelu* フォロワー。I：*lila* 結婚、*lile* 恋愛関係、*lili* 知り合い、*lilo* 待ち合わせ、*lilu* 配偶者（夫・妻）。O：*loli* ライバル。
+- **L-L**、人間関係、つながり＋つながり。A：*lala* 恋人、*lalu* 客。E：*lele* 共同経営者、*lelo* 会員。I：*lila* 結婚、*lili* 知り合い、*lilu* 配偶者（夫・妻）。O：*lole* 仲間。U：*luli* 同僚、*lulu* 待ち合わせ。
 - **L-M**、人への接し方、つながり＋気持ち。A 関係、E 支え、I 尊敬、O ふれること（キスから平手打ちまで）、U 許しと助け。A：*lama* 友愛、*lami* つながり。E：*lema* 支え、*lemi* 交流、*lemu* ボイコット。I：*lima* 尊敬、*lime* 思いやり、*limi* 態度、*limu* 屈辱。O：*loma* キス、*lome* 愛情、*lomi* 接触、*lomo* つつくこと、*lomu* 平手打ち。U：*lume* 和解、*lumi* 共感、*lumo* 助け。
 - **L-N**、宗教と伝説、つながり＋量。A 天使から悪魔へ、E 聖なることば、I 宗教、O 空想の生き物。A：*lana* 天使、*lane* 預言者、*lano* 悪魔（悪霊）、*lanu* 魔王。E：*lena* 聖書、*lene* 福音、*leni* 説教、*leno* 祈り、*lenu* 異端。I：*lina* 神学、*line* 罪（宗教の）、*lini* 宗教、*lino* 教義、*linu* 宗派。O：*lona* 妖精、*lone* ドラゴン、*loni* 空想の生き物、*lono* 吸血鬼、*lonu* モンスター。
-- **L-P**、共に暮らす、つながり＋物質。A 接し方、E ふるまい、O 思いやり、U 自由から奴隷へ。A：*lape* 人への接し方、*lapi* 共に暮らすこと、*lapo* 偏見、*lapu* 差別。E：*lepe* 透明性、*lepi* 行い、*lepo* 偽善、*lepu* 裏切る。O：*lope* 同情、*lopi* 感受性、*lopo* 冷たさ（心の）。U：*lupa* 解放、*lupo* 抑圧、*lupu* 奴隷状態。
+- **L-P**、共に暮らす、つながり＋物質。A：*lapa* 人への接し方、*lapi* 共に暮らすこと、*lapu* 差別。E：*lepe* 透明性、*lepo* 偽善、*lepu* 裏切る。I：*lipi* 行い、*lipu* 抑圧。O：*lope* 同情、*lopo* 冷たさ（心の）。U：*lupa* 解放、*lupi* 感受性、*lupu* 奴隷状態。
 - **L-R**、生殖、つながり＋命。I 性と妊娠。I：*lira* 親密さ、*lire* 妊娠、*liri* 性行為。
 - **L-S**、婚姻と血筋、つながり＋形。A 結婚からやもめへ、E 先祖から子孫へ。A：*lasa* 既婚の、*lase* 婚約者、*lasi* 婚姻状況、*laso* 独身の、*lasu* 配偶者を亡くした人。E：*lesa* 先祖、*lesi* 親戚、*leso* 相続人、*lesu* 子孫。
-- **L-T**、訪問、つながり＋時間。A 名詞、O 動作。A：*lata* 宿泊させること、*late* 滞在、*lati* 訪問、*latu* 短い訪問。O：*lota* 泊める、*lote* 泊まる、*loti* 訪ねる、*lotu* 立ち寄る。
-- **L-V**、キャリア、つながり＋作ること。A 良い仕事から失業へ、E 事業。A：*lava* 経歴、*lave* 昇進、*lavi* 職、*lavo* 臨時の仕事、*lavu* 失業。E：*leva* 提携、*leve* 投資、*levi* 取引、*levo* 提案、*levu* 決裂。
+- **L-T**、訪問、つながり＋時間。A：*lata* 宿泊させること、*late* 滞在、*lati* 訪問、*latu* 短い訪問。O：*lote* 泊まる。U：*luta* 泊める、*luti* 訪ねる、*lutu* 立ち寄る。
+- **L-V**、キャリア、つながり＋作ること。A：*lava* 経歴、*lavi* 職、*lavu* 失業。E：*leve* 投資、*levo* 提案。I：*livi* 取引。U：*luvu* 決裂。
 - **L-X**、競技会、つながり＋左右。それぞれが自分の側にいる。A 名詞、E 参加する人、O 動作、U 市場の競争。A：*laxa* 競争、*laxe* 争い、*laxi* 公募試験、*laxo* 抽選、*laxu* 賭け。E：*lexa* 決勝進出者、*lexi* 参加者、*lexo* 棄権者。I：*lixi* だれかにかかることば（祝福・呪い）。O：*loxa* 競い合う、*loxe* 張り合う、*loxi* 公募試験を受ける、*loxo* くじを引く、*loxu* 賭ける。U：*luxa* 独占、*luxi* 市場競争。
 - **L-Y**、SNS、つながり＋奥行き。A 出る人、I 公開するもの。A：*laya* 有名人、*laye* インフルエンサー、*layi* プロフィール、*layo* ユーザー、*layu* 匿名の人。I：*liya* ライブ配信、*liye* 投稿、*liyi* ウェブページ、*liyo* いいね、*liyu* 通知。
 - **L-Z**、聖なるもの、つながり＋高さ。A：*laze* 寺院、*lazi* 伝統、*lazo* 神性。E：*leza* 霊、*leze* 神々（パンテオン）、*lezi* 信仰、*lezo* 墓、*lezu* 奇跡。I：*liza* 教会（信者の集まり）、*lize* 儀式（宗教の）、*lizi* 聖なるもの、*lizo* 祭壇、*lizu* 司祭。O：*loze* 魔法、*lozi* 魔女、*lozo* お守り、*lozu* ご先祖さま。U：*luzi* 喪、*luzo* 神、*luzu* おばけ。

@@ -495,7 +495,7 @@
 | Li telu izu, abo ge pi diso. | 雨が降ったら、私たちは家にいます。 | If it rains, we stay home. |
 | Pri edi veyu pa vido. | 車のかぎを探しています。 | I am looking for the car key. |
 | Bi kla ilgi opi ahiku. | 彼女はいつも物音について文句を言います。 | She always complains about the noise. |
-| Lalo to numivi dosa pu ba. | 近所の人がはしごを貸してくれました。 | The neighbor lent me the ladder. |
+| Disodelabi to numivi dosa pu ba. | 近所の人がはしごを貸してくれました。 | The neighbor lent me the ladder. |
 | Hu imu ire ko gi aditu. | 暑いと眠れません。 | I can't sleep when it is hot. |
 | Sa oko tine be afli ada? | いつからここに住んでいますか？ | How long have you lived here? |
 | Ba afli ada sa duno tonu. | 十年前からここに住んでいます。 | I have lived here for ten years. |
@@ -592,7 +592,7 @@
 | Eme. | どうでもいいです。 | Whatever. |
 | Te avu da. | これからそうします。 | I am going to do this. |
 | Ama eda afimu. | うまくいきますように。 | I hope it works out. |
-| Loga pu bem gamo! | お誕生日おめでとう！ | Congratulations on your birthday! |
+| Luga pu bem gamo! | お誕生日おめでとう！ | Congratulations on your birthday! |
 | Uku mi buhi priso po ba? | 一緒にコーヒーを飲みませんか？ | Do you want to have a coffee with me? |
 | Emu eda, eti gi oti. | もう行かないと、遅いので。 | I need to go, it is already late. |
 
@@ -706,14 +706,14 @@
 |---|---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 | The ambulance arrived at the emergency room, with a sixty-year-old man. |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 | He had a heart attack. |
-| Vepa to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 | The surgeon operated on his heart, for four hours. |
+| Vasoberi to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi birodumo. | 今、彼は集中治療室にいます。 | Now, he is in intensive care. |
 | Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 | The nurse measures his blood pressure, and his temperature. |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 | The patient is still weak, but he can already speak. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | すべてうまくいけば、月曜日に退院します。 | If everything goes well, he will be discharged on Monday. |
 | Prodabeka hu gi beka: praka hu iro boro. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 | Bacteria are not viruses: antibiotics do not cure the flu. |
 
-## 弁護士の事務所で · Pi Ikodi Pa Vipe
+## 弁護士の事務所で · Pi Ikodi Pa Bamobi
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -733,7 +733,7 @@
 |---|---|---|
 | Bu ize: himu asi. | みんなが立ちます：裁判官が入ります。 | Everyone stands up: the judge comes in. |
 | Hiba homi hebu alu huye. | 検察官は被告を資金洗浄で起訴します。 | The prosecutor accuses the defendant of money laundering. |
-| Vipe ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 | The lawyer defends the defendant: there is no proof. |
+| Bamobi ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 | The lawyer defends the defendant: there is no proof. |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 | The witness swears to tell the truth. |
 | Hobi ako kasi. | 鑑定人が書類を説明します。 | The expert explains the document. |
 | Himu oki hevi: hebu gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 | The judge reads the ruling: the defendant is innocent. |
@@ -919,7 +919,7 @@
 |---|---|---|
 | Pi ve uno goli, vami ma avu xeda. | 最初の手で、ポーンは二マス進めます。 | On its first move, the pawn can go two squares. |
 | Uta, di avu ufu xedu. | そのあとは、一マスだけ進みます。 | After that, it goes only one square. |
-| Lo loli ma uka po xedi. | でも相手はアンパッサンで答えられます。 | But the opponent can answer with en passant. |
+| Lo ufabito ma uka po xedi. | でも相手はアンパッサンで答えられます。 | But the opponent can answer with en passant. |
 | Xedi kla gi pi goli uta xeda. | アンパッサンは、いつも二マス進んだ直後の手です。 | En passant is always on the move after the two-square advance. |
 | Pi ifa xadu, vami gulevi: di ga boti. | 最後の段で、ポーンは昇格します：クイーンになります。 | On the last rank, the pawn is promoted: it becomes a queen. |
 

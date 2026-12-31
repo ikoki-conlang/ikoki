@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ _バージョン0.059b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vapa* 将軍 | *vape* 大尉 | *vapi* 看護師 |  | *vapu* 警備員、見張り |
-| **E** | *vepa* 外科医 | *vepe* 心理士 | *vepi* 警察官 | *vepo* 薬剤師 | *vepu* ベビーシッター |
-| **I** | *vipa* 技術者、エンジニア | *vipe* 弁護士 | *vipi* 社員、従業員 | *vipo* 会計士 | *vipu* 秘書 |
-| **O** | *vopa* 建築家 | *vope* れんが職人、建設作業員 | *vopi* 大工 | *vopo* 整備士 | *vopu* 塗装工、画家 |
-| **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い | *vupo* 猟師 | *vupu* 清掃員 |
+| **A** | *vapa* 将軍 |  | *vapi* 看護師 |  | *vapu* 警備員、見張り |
+| **E** |  | *vepe* 心理士 | *vepi* 警察官 | *vepo* 薬剤師 |  |
+| **I** | *vipa* 技術者、エンジニア |  | *vipi* 社員、従業員 |  | *vipu* 秘書 |
+| **O** |  | *vope* れんが職人、建設作業員 |  | *vopo* 整備士 |  |
+| **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い |  | *vupu* 清掃員 |
 
-**もっと長い単語：** *vapivi* 看護する、看護、*vepikopi* 被害届、*vipahi* 工学、*vipevi* 弁護士として働く、*vopahi* 建築（学）、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupovi* 狩りをする。
+**もっと長い単語：** *vapivi* 看護する、看護、*vepikopi* 被害届、*vipahi* 工学、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupevoma* 大尉。
 
 ## V-T：車の部品
 
@@ -96,13 +96,13 @@ _バージョン0.059b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vama* 産業、工業 | *vame* 本社 | *vami* 働く人、労働者 | *vamo* 支社 | *vamu* フランチャイズ |
-| **E** |  | *veme* 親方、名人 | *vemi* 会社 | *vemo* 手伝い、助手 | *vemu* 見習い |
-| **I** | *vima* 作品、著作 | *vime* 企画、プロジェクト | *vimi* サービス | *vimo* 仕事 | *vimu* 作業、課題 |
+| **A** | *vama* 産業、工業 |  | *vami* 働く人、労働者 |  | *vamu* フランチャイズ |
+| **E** |  | *veme* 親方、名人 | *vemi* 会社 | *vemo* 手伝い、助手 |  |
+| **I** | *vima* 作品、著作 |  | *vimi* サービス | *vimo* 仕事 | *vimu* 作業、課題 |
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
-| **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 | *vumo* 練習、実践 | *vumu* 習い始め、学び |
+| **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vimevi* 計画する、*vimivi* 給仕する、サービスする、*vumeda* ギルド、*vumegube* リレー。
+**もっと長い単語：** *vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimoplikebi* 見習い、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 
@@ -158,7 +158,7 @@ _バージョン0.059b_
 | **O** | *vosa* どんぶり、鉢 |  | *vosi* 皿 | *voso* 箸 | *vosu* 機械 |
 | **U** |  | *vuse* スプーン | *vusi* フォーク | *vuso* 箱 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusesa* お玉、*vusiki* カトラリー、*vusoki* 入れ物、*vusosa* 木箱。
+**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusesa* お玉、*vusiki* カトラリー、*vusoki* 入れ物、*vusosa* 木箱。
 
 ## V-F：職務
 

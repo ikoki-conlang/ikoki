@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.059b_
+_Versão 0.060a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Pessoa e tempo.
 | **O** | *bota* menina, garota, senhorita |  | *boti* mulher, dama | *boto* menino, garoto | *botu* criança |
 | **U** |  | *bute* homem | *buti* bebê | *buto* bebê (menino) |  |
 
-**Palavras maiores:** *betapema* chupeta, *betari* cegonha, *betasi* fralda, *betavido* carrinho de bebê, *bitobamo* código civil, *bitosi* estátua, *botiberi* ginecologista, *botikime* feminismo, *botiri* sereia, *botuberi* pediatra, *botuboru* sarampo, *botudako* jardim de infância, pré-escola, *botuname* pensão alimentícia, *buteprulo* sêmen.
+**Palavras maiores:** *betaduse* berço, *betapema* chupeta, *betaplavebi* babá, *betari* cegonha, *betasi* fralda, *betavido* carrinho de bebê, *bitobamo* código civil, *bitosi* estátua, *botiberi* ginecologista, *botikime* feminismo, *botiri* sereia, *botuberi* pediatra, *botuboru* sarampo, *botudako* jardim de infância, pré-escola, *botuname* pensão alimentícia, *buteprulo* sêmen.
 
 ## B-K: Doença e diagnóstico
 
@@ -100,7 +100,7 @@ Pessoa e sentimento.
 | **I** | *bima* mérito | *bime* direito | *bimi* valor | *bimo* dever, o que se deve | *bimu* igualdade |
 | **U** |  | *bume* perna | *bumi* caráter |  | *bumu* dignidade |
 
-**Palavras maiores:** *bimivi* valer, *bumeplizo* ajoelhar-se, *bumeri* garça, *bumevi* agachar-se.
+**Palavras maiores:** *bamobi* advogado, *bamobivi* advogar, *bimivi* valer, *bumeplizo* ajoelhar-se, *bumeri* garça, *bumevi* agachar-se.
 
 ## B-G: Detalhes do corpo e temperamento
 
@@ -138,7 +138,7 @@ Pessoa e vida.
 |---|---|---|---|---|---|
 | **A** | *bara* imortalidade |  |  |  | *baru* desmaio |
 | **E** | *bera* cura | *bere* tratamento | *beri* médico | *bero* juventude |  |
-| **I** | *bira* nascimento | *bire* infância |  | *biro* vida | *biru* velhice |
+| **I** | *bira* nascimento |  | *biri* infância | *biro* vida | *biru* velhice |
 | **O** |  | *bore* infecção |  | *boro* gripe, resfriado | *boru* febre |
 | **U** | *bura* ferida | *bure* remédio | *buri* sintoma |  | *buru* cirurgia |
 

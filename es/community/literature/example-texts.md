@@ -495,7 +495,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Li telu izu, abo ge pi diso. | Si llueve, nos quedamos en casa. |
 | Pri edi veyu pa vido. | Estoy buscando la llave del auto. |
 | Bi kla ilgi opi ahiku. | Ella siempre se queja del ruido. |
-| Lalo to numivi dosa pu ba. | El vecino me prestó la escalera. |
+| Disodelabi to numivi dosa pu ba. | El vecino me prestó la escalera. |
 | Hu imu ire ko gi aditu. | No logro dormir cuando hace calor. |
 | Sa oko tine be afli ada? | ¿Hace cuánto tiempo que vives aquí? |
 | Ba afli ada sa duno tonu. | Vivo aquí desde hace diez años. |
@@ -592,7 +592,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Eme. | Da igual. |
 | Te avu da. | Voy a hacer esto. |
 | Ama eda afimu. | Ojalá salga bien. |
-| Loga pu bem gamo! | ¡Felicitaciones por tu cumpleaños! |
+| Luga pu bem gamo! | ¡Felicitaciones por tu cumpleaños! |
 | Uku mi buhi priso po ba? | ¿Quieres tomar un café conmigo? |
 | Emu eda, eti gi oti. | Tengo que irme, ya es tarde. |
 
@@ -706,7 +706,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | La ambulancia llegó a la sala de urgencias, con un hombre de sesenta años. |
 | Bi to kre prara. | Él tuvo un infarto. |
-| Vepa to buruvi bim bade, ete una tona. | El cirujano le operó el corazón, durante cuatro horas. |
+| Vasoberi to buruvi bim bade, ete una tona. | El cirujano le operó el corazón, durante cuatro horas. |
 | Ti, bi gi pi birodumo. | Ahora, él está en terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | El enfermero mide la presión arterial, y la temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | El paciente todavía está débil, pero ya habla. |
@@ -733,7 +733,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Bu ize: himu asi. | Todos se levantan: el juez entra. |
 | Hiba homi hebu alu huye. | El fiscal acusa al reo, por lavado de dinero. |
-| Vipe ova hebu: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
+| Bamobi ova hebu: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
 | Hoxo hivavi eho. | El testigo jura decir la verdad. |
 | Hobi ako kasi. | El perito explica el documento. |
 | Himu oki hevi: hebu gi ohivo. | El juez lee la decisión judicial: el reo es inocente. |
@@ -919,7 +919,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Pi ve uno goli, vami ma avu xeda. | En la primera jugada, el peón puede dar un paso doble. |
 | Uta, di avu ufu xedu. | Después, da solo el paso simple. |
-| Lo loli ma uka po xedi. | Pero el rival puede responder al paso. |
+| Lo ufabito ma uka po xedi. | Pero el rival puede responder al paso. |
 | Xedi kla gi pi goli uta xeda. | La captura al paso es siempre en la jugada después del paso doble. |
 | Pi ifa xadu, vami gulevi: di ga boti. | En la última fila, el peón corona: se vuelve dama. |
 

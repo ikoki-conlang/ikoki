@@ -54,7 +54,7 @@
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
-| Vepa to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
+| Vasoberi to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
@@ -67,7 +67,7 @@
 |---|---|
 | Bu ize: himu asi. | Todos se levantam: o juiz entra. |
 | Hiba homi hebu alu huye. | O promotor acusa o réu, por lavagem de dinheiro. |
-| Vipe ova hebu: nu hira iri. | O advogado defende o réu: nenhuma prova existe. |
+| Bamobi ova hebu: nu hira iri. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | A testemunha jura dizer a verdade. |
 | Hobi ako kasi. | O perito explica o documento. |
 | Himu oki hevi: hebu gi ohivo. | O juiz lê a decisão judicial: o réu é inocente. |

@@ -54,7 +54,7 @@
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 |
-| Vepa to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 |
+| Vasoberi to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 |
 | Ti, bi gi pi birodumo. | 今、彼は集中治療室にいます。 |
 | Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 |
@@ -67,7 +67,7 @@
 |---|---|
 | Bu ize: himu asi. | みんなが立ちます：裁判官が入ります。 |
 | Hiba homi hebu alu huye. | 検察官は被告を資金洗浄で起訴します。 |
-| Vipe ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 |
+| Bamobi ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 |
 | Hobi ako kasi. | 鑑定人が書類を説明します。 |
 | Himu oki hevi: hebu gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 |

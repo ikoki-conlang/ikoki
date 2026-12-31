@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Time and quantity.
 | **O** | *tona* hour | *tone* morning | *toni* present (time) | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment | *tuno* instant | *tunu* second |
 
-**Longer words:** *tanosodi* weekend, *tenikeyi* archaeology, *tenira* dinosaur, *tinevade* time travel, *tonesu* dew, *tunename* monthly fee, tuition.
+**Longer words:** *tanosodi* weekend, *tenikeyi* archaeology, *tenira* dinosaur, *tinevade* time travel, *tonesu* dew, *tonugemi* New Year, *tunename* monthly fee, tuition.
 
 ## T-D: Climate and seasons
 

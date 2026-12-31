@@ -683,9 +683,9 @@
 | 単語 | 日本語 |
 |---|---|
 | lote | 泊まる、滞在する |
-| lotu | 立ち寄る |
-| loti | 訪ねる |
-| lota | 泊める、もてなす |
+| lutu | 立ち寄る |
+| luti | 訪ねる |
+| luta | 泊める、もてなす |
 
 ## 動作：人と
 
@@ -1161,16 +1161,16 @@
 | 単語 | 日本語 |
 |---|---|
 | lava | 経歴、キャリア |
-| lave | 昇進 |
+| vimodosa | 昇進 |
 | lavi | 職、雇用 |
-| lavo | 臨時の仕事 |
+| agavimo | 臨時の仕事 |
 | lavu | 失業 |
-| leva | 提携 |
+| vemidovu | 提携 |
 | leve | 投資 |
-| levi | 取引、ビジネス |
+| livi | 取引、ビジネス |
 | levo | 提案 |
-| levu | 決裂、破局 |
-| levivi | 交渉する |
+| luvu | 決裂、破局 |
+| livivi | 交渉する |
 | levovi | 提案する |
 
 ## お祝い
@@ -1178,26 +1178,26 @@
 | 単語 | 日本語 |
 |---|---|
 | laga | クリスマス |
-| lage | 正月、新年 |
+| tonugemi | 正月、新年 |
 | lagi | 祝祭日の行事 |
-| lago | 復活祭 |
+| prufogemi | 復活祭 |
 | lagu | 死者の日 |
-| lega | 洗礼 |
+| loge | 洗礼 |
 | lege | 卒業式 |
-| legi | 式、儀式 |
+| lugi | 式、儀式 |
 | lego | 別れの会 |
-| legu | 葬式 |
-| lige | 休暇、休み |
+| lugu | 葬式 |
+| liga | 休暇、休み |
 | ligi | 祝日 |
-| loga | おめでとう |
-| logi | あいさつ |
-| logu | お悔やみ |
+| luga | おめでとう |
+| ligu | あいさつ |
+| logo | お悔やみ |
 | pogihi | 花火 |
 | boviti | パレード |
 | oviroti | お通夜 |
-| lige pa lila | 新婚旅行 |
+| liga pa lila | 新婚旅行 |
 | kusevulo | 結婚指輪 |
-| legusi | ひつぎ |
+| lugusi | ひつぎ |
 | eprisi | 飾り |
 | gamuvi | 乾杯する |
 
@@ -3040,23 +3040,23 @@
 | 単語 | 日本語 |
 |---|---|
 | lada | 連盟 |
-| lade | 財団 |
+| akrivemi | 財団 |
 | ladi | 団体 |
-| lado | クラブ |
+| nusodiso | クラブ |
 | ladu | 委員会（組織） |
-| leda | 国民、民族 |
+| lida | 国民、民族 |
 | lede | 人口 |
-| ledi | 共同体、コミュニティー |
+| lodo | 共同体、コミュニティー |
 | ledo | 部族 |
-| lide | 移民 |
+| dabeplasibi | 移民 |
 | lidi | 住民 |
 | lidu | その土地生まれの人 |
 | lode | 集団の、共同の |
-| lodi | 市民の、民間の |
+| dobibito | 市民の、民間の |
 | luda | 所有者 |
-| lude | 借り主 |
+| disokusebi | 借り主 |
 | ludi | 住人 |
-| ludo | 宿泊客 |
+| lotebi | 宿泊客 |
 | ludu | 難民 |
 
 ## 保護と監督
@@ -3955,7 +3955,7 @@
 | 単語 | 日本語 |
 |---|---|
 | bira | 誕生 |
-| bire | 子ども時代 |
+| biri | 子ども時代 |
 | biro | 命、人生 |
 | birovi | 生きる、暮らす |
 | bero | 青春 |
@@ -3993,22 +3993,22 @@
 
 | 単語 | 日本語 |
 |---|---|
-| lape | 人への接し方 |
+| lapa | 人への接し方 |
 | lapi | 共に暮らすこと |
-| lapo | 偏見 |
+| atukime | 偏見 |
 | lapu | 差別 |
 | lepe | 透明性 |
-| lepi | 行い、ふるまい |
+| lipi | 行い、ふるまい |
 | lepo | 偽善 |
 | lira | 親密さ |
 | lope | 同情、思いやり |
-| lopi | 感受性 |
+| lupi | 感受性 |
 | lopo | 冷たさ（心の） |
 | lupa | 解放 |
-| lupo | 抑圧 |
+| lipu | 抑圧 |
 | lupu | 奴隷状態 |
 | lupavi | 解放する |
-| lapobi | 人種差別主義者、偏見のある人 |
+| atukimebi | 人種差別主義者、偏見のある人 |
 | busovi | 握手する、握手 |
 | kurovi | からかう、いたずらする |
 | ehevi | あざける、ばかにする |
@@ -6994,7 +6994,7 @@
 | betu | 紳士、だんな様 |
 | bite | 十代の若者 |
 | bitu | 人々 |
-| dezu | ゆりかご、ベビーベッド |
+| betaduse | ゆりかご、ベビーベッド |
 | batu | 幼児 |
 | emobi | 物乞い |
 
@@ -7461,35 +7461,35 @@
 | 単語 | 日本語 |
 |---|---|
 | vapa | 将軍 |
-| vape | 大尉 |
+| vupevoma | 大尉 |
 | vepi | 警察官 |
 | vupe | 兵士 |
 | vapu | 警備員、見張り |
-| vepa | 外科医 |
+| vasoberi | 外科医 |
 | vepe | 心理士 |
 | vapi | 看護師 |
 | vepo | 薬剤師 |
-| vepu | ベビーシッター |
+| betaplavebi | ベビーシッター |
 | vipa | 技術者、エンジニア |
-| vipe | 弁護士 |
+| bamobi | 弁護士 |
 | vipi | 社員、従業員 |
-| vipo | 会計士 |
+| nokibi | 会計士 |
 | vipu | 秘書 |
-| vopa | 建築家 |
+| disosekibi | 建築家 |
 | vope | れんが職人、建設作業員 |
-| vopi | 大工 |
+| pabebi | 大工 |
 | vopo | 整備士 |
-| vopu | 塗装工、画家 |
+| sevubi | 塗装工、画家 |
 | vupa | 農家 |
 | voke | 漁師 |
 | vupi | 羊飼い |
-| vupo | 猟師 |
+| prodaplidobi | 猟師 |
 | vupu | 清掃員 |
-| vupovi | 狩りをする |
-| vipevi | 弁護士として働く |
+| prodaplido | 狩りをする |
+| bamobivi | 弁護士として働く |
 | vopeba | 現場監督 |
 | vipahi | 工学 |
-| vopahi | 建築（学） |
+| disosekihi | 建築（学） |
 | vopohi | 整備技術 |
 | vupeba | 古参兵、ベテラン |
 | dupebi | メーカー、製造業者 |
@@ -7661,19 +7661,19 @@
 |---|---|
 | lilu | 配偶者（夫・妻） |
 | lala | 恋人 |
-| lale | 仲間、パートナー |
-| lalo | 隣人（近所の人） |
+| lole | 仲間、パートナー |
+| disodelabi | 隣人（近所の人） |
 | lalu | 客、招待客 |
-| lela | リーダー |
+| nusovoma | リーダー |
 | lele | 共同経営者 |
-| leli | 同僚、仲間 |
+| luli | 同僚、仲間 |
 | lelo | 会員、メンバー |
-| lelu | フォロワー、信奉者 |
+| edobi | フォロワー、信奉者 |
 | lila | 結婚 |
-| lile | 恋愛関係、関係 |
+| mesidovu | 恋愛関係、関係 |
 | lili | 知り合い |
-| lilo | 待ち合わせ、デート |
-| loli | ライバル |
+| lulu | 待ち合わせ、デート |
+| ufabito | ライバル |
 | irbidi | 隠れ場所 |
 | adivi | 到着 |
 | akrisi | 贈り物、プレゼント |
@@ -8763,7 +8763,7 @@
 | lezisu | 迷信 |
 | olixovi | 祝福する |
 | oxilovi | 呪う |
-| legavi | 洗礼をほどこす |
+| logevi | 洗礼をほどこす |
 
 ## 自分
 
@@ -9374,7 +9374,7 @@
 | veme | 親方、名人 |
 | vufa | 取締役会、役員会 |
 | vome | 経営、管理 |
-| vime | 企画、プロジェクト |
+| vimokapo | 企画、プロジェクト |
 | voma | 上司、ボス |
 | vemi | 会社 |
 | vimo | 仕事 |
@@ -9386,13 +9386,13 @@
 | vomo | 一団、クラス |
 | vumu | 習い始め、学び |
 | vimu | 作業、課題 |
-| vemu | 見習い |
-| vimevi | 計画する、企画する |
-| vame | 本社 |
-| vamo | 支社 |
+| vimoplikebi | 見習い |
+| vimokapovi | 計画する、企画する |
+| vemibosa | 本社 |
+| vemiboli | 支社 |
 | vamu | フランチャイズ |
 | vimivi | 給仕する、サービスする |
-| vumo | 練習、実践 |
+| egivimo | 練習、実践 |
 | yapisi | 行列 |
 | yapivi | 並ぶ、列を作る |
 | ponivi | 積み重ねる |

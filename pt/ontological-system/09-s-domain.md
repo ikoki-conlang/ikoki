@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.059b_
+_Versão 0.060a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -124,7 +124,7 @@ Forma e fazer.
 | **O** | *sova* esculpir | *sove* pintar, um quadro | *sovi* fazer arte, praticar arte | *sovo* fazer gravura, gravar em madeira ou metal | *sovu* fazer colagem |
 | **U** |  |  |  |  | *suvu* tirinha |
 
-**Palavras maiores:** *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
+**Palavras maiores:** *sevubi* pintor, *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
 
 
 ## S-S: Geometria

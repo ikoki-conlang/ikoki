@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ _バージョン0.059b_
 | **A** | *paba* 丸太 | *pabe* 木材 |  | *pabo* 棒 | *pabu* 小枝 |
 | **E** | *peba* 羊毛、ウール | *pebe* 綿、コットン | *pebi* 繊維 |  | *pebu* 絹 |
 
-**もっと長い単語：** *paberu* 白あり、*pebudi* 繭。
+**もっと長い単語：** *pabebi* 大工、*paberu* 白あり、*pebudi* 繭。
 
 ## P-M：柔らかい物質
 

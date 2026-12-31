@@ -495,7 +495,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Li telu izu, abo ge pi diso. | Se chover, a gente fica em casa. |
 | Pri edi veyu pa vido. | Estou procurando a chave do carro. |
 | Bi kla ilgi opi ahiku. | Ela sempre reclama do barulho. |
-| Lalo to numivi dosa pu ba. | O vizinho me emprestou a escada. |
+| Disodelabi to numivi dosa pu ba. | O vizinho me emprestou a escada. |
 | Hu imu ire ko gi aditu. | Não consigo dormir quando faz calor. |
 | Sa oko tine be afli ada? | Há quanto tempo você mora aqui? |
 | Ba afli ada sa duno tonu. | Moro aqui há dez anos. |
@@ -592,7 +592,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Eme. | Tanto faz. |
 | Te avu da. | Eu vou fazer isso. |
 | Ama eda afimu. | Tomara que dê certo. |
-| Loga pu bem gamo! | Parabéns pelo seu aniversário! |
+| Luga pu bem gamo! | Parabéns pelo seu aniversário! |
 | Uku mi buhi priso po ba? | Quer tomar um café comigo? |
 | Emu eda, eti gi oti. | Preciso ir, já está tarde. |
 
@@ -706,14 +706,14 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
-| Vepa to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
+| Vasoberi to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
 | Prodabeka hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
 
-## No escritório do advogado · Pi Ikodi Pa Vipe
+## No escritório do advogado · Pi Ikodi Pa Bamobi
 
 | Ikoki | Português |
 |---|---|
@@ -733,7 +733,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Bu ize: himu asi. | Todos se levantam: o juiz entra. |
 | Hiba homi hebu alu huye. | O promotor acusa o réu, por lavagem de dinheiro. |
-| Vipe ova hebu: nu hira iri. | O advogado defende o réu: nenhuma prova existe. |
+| Bamobi ova hebu: nu hira iri. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | A testemunha jura dizer a verdade. |
 | Hobi ako kasi. | O perito explica o documento. |
 | Himu oki hevi: hebu gi ohivo. | O juiz lê a decisão judicial: o réu é inocente. |
@@ -919,7 +919,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Pi ve uno goli, vami ma avu xeda. | No primeiro lance, o peão pode fazer um passo duplo. |
 | Uta, di avu ufu xedu. | Depois, ele faz só o passo simples. |
-| Lo loli ma uka po xedi. | Mas o rival pode responder com en passant. |
+| Lo ufabito ma uka po xedi. | Mas o rival pode responder com en passant. |
 | Xedi kla gi pi goli uta xeda. | O en passant é sempre no lance depois do passo duplo. |
 | Pi ifa xadu, vami gulevi: di ga boti. | Na última fileira, o peão promove: vira dama. |
 

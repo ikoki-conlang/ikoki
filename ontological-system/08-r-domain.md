@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -166,7 +166,7 @@ Life and comparison.
 | **O** |  | *profe* butter | *profi* cheese | *profo* cream (dairy) | *profu* yogurt |
 | **U** | *prufa* pie | *prufe* pudding, flan | *prufi* recipe | *prufo* egg | *prufu* syrup |
 
-**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefasu* sushi, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifosa* steak, *prifosu* meatball, *proferi* avocado, *profisi* lasagna, *profisu* cream cheese, *profosi* mayonnaise, *prufori* quail, *prufosa* egg white, *prufosi* omelet, *prufosu* egg yolk, *prufovi* to lay eggs, to hatch eggs, *prufuri* maple.
+**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefasu* sushi, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifosa* steak, *prifosu* meatball, *proferi* avocado, *profisi* lasagna, *profisu* cream cheese, *profosi* mayonnaise, *prufogemi* Easter, *prufori* quail, *prufosa* egg white, *prufosi* omelet, *prufosu* egg yolk, *prufovi* to lay eggs, to hatch eggs, *prufuri* maple.
 
 ## R-H: Feeling unwell
 
@@ -206,7 +206,7 @@ Life and place.
 | **O** | *proda* animal | *prode* tuna | *prodi* reptile | *prodo* turtle | *produ* lizard |
 | **U** | *pruda* shark | *prude* fish |  | *prudo* salmon | *prudu* sardine |
 
-**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudebape* fin, *prudedi* aquarium.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudebape* fin, *prudedi* aquarium.
 
 ## R-L: Plants
 

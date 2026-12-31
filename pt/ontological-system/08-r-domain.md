@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.059b_
+_Versão 0.060a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -166,7 +166,7 @@ Vida e comparação.
 | **O** |  | *profe* manteiga | *profi* queijo | *profo* nata | *profu* iogurte |
 | **U** | *prufa* torta | *prufe* pudim | *prufi* receita, receita de cozinha | *prufo* ovo | *prufu* calda |
 
-**Palavras maiores:** *praferi* bacalhau, *prafora* louro (o tempero), *prafori* erva de tempero, tempero verde, *praforu* orégano, *prafosu* cravo, *prefasu* sushi, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifosa* bife, *prifosu* almôndega, *proferi* abacate, *profisi* lasanha, *profisu* requeijão, *profosi* maionese, *prufori* codorna, *prufosa* clara de ovo, *prufosi* omelete, *prufosu* gema de ovo, gema, *prufovi* chocar ovos, botar ovo, *prufuri* bordo (a árvore).
+**Palavras maiores:** *praferi* bacalhau, *prafora* louro (o tempero), *prafori* erva de tempero, tempero verde, *praforu* orégano, *prafosu* cravo, *prefasu* sushi, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifosa* bife, *prifosu* almôndega, *proferi* abacate, *profisi* lasanha, *profisu* requeijão, *profosi* maionese, *prufogemi* Páscoa, *prufori* codorna, *prufosa* clara de ovo, *prufosi* omelete, *prufosu* gema de ovo, gema, *prufovi* chocar ovos, botar ovo, *prufuri* bordo (a árvore).
 
 ## R-H: Mal-estar
 
@@ -206,7 +206,7 @@ Vida e lugar.
 | **O** | *proda* animal, bicho | *prode* atum | *prodi* réptil | *prodo* tartaruga | *produ* lagarto |
 | **U** | *pruda* tubarão | *prude* peixe |  | *prudo* salmão | *prudu* sardinha |
 
-**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *preduki* bovino, *preduvi* mugir, *pridavi* grelhar, *prodabeka* bactéria, *prodaberi* veterinário, *prodabise* casco (de animal), *prodadi* zoológico, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prudebape* barbatana, *prudedi* aquário.
+**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *preduki* bovino, *preduvi* mugir, *pridavi* grelhar, *prodabeka* bactéria, *prodaberi* veterinário, *prodabise* casco (de animal), *prodadi* zoológico, *prodaplido* caçar, *prodaplidobi* caçador, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prudebape* barbatana, *prudedi* aquário.
 
 ## R-L: Plantas
 

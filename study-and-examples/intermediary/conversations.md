@@ -270,7 +270,7 @@
 | Lilabi gi akiru. | The bride is beautiful. |
 | Lilabi to ika kusevulo! | The groom forgot the wedding ring! |
 | Abo te gamuvi po opesosi. | Let's toast with champagne. |
-| Bo te vadevi pi lige pa lila. | They are going to travel on their honeymoon. |
+| Bo te vadevi pi liga pa lila. | They are going to travel on their honeymoon. |
 | Bu to busoso. | Everyone applauded. |
 | Atizu, te kre uxibati. | Tomorrow I am going to have a hangover. |
 
@@ -411,7 +411,7 @@
 | Hexabi to odi. | The kidnapper escaped. |
 | La hexabu? | And the hostage? |
 | Bi gi olivo la abiru. | He is free and healthy. |
-| Vepi hixivi lalo. | The police suspect the neighbor. |
+| Vepi hixivi disodelabi. | The police suspect the neighbor. |
 | Bi to aixo, la to vonivi homasi. | He obeyed and put on the handcuffs. |
 
 ## The spoiled dog

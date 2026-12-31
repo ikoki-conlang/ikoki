@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.059b_
+_Versão 0.060a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,12 +40,13 @@ Vínculos e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *lape* trato | *lapi* convivência | *lapo* preconceito | *lapu* discriminação |
-| **E** |  | *lepe* transparência | *lepi* conduta | *lepo* hipocrisia | *lepu* trair |
-| **O** |  | *lope* compaixão | *lopi* sensibilidade | *lopo* frieza |  |
-| **U** | *lupa* libertação |  |  | *lupo* repressão | *lupu* escravidão |
+| **A** | *lapa* trato, modo de tratar os outros |  | *lapi* convivência |  | *lapu* discriminação |
+| **E** |  | *lepe* transparência |  | *lepo* hipocrisia | *lepu* trair |
+| **I** |  |  | *lipi* conduta |  | *lipu* repressão |
+| **O** |  | *lope* compaixão |  | *lopo* frieza |  |
+| **U** | *lupa* libertação |  | *lupi* sensibilidade |  | *lupu* escravidão |
 
-**Palavras maiores:** *lapobi* racista, *lupavi* libertar.
+**Palavras maiores:** *lupavi* libertar.
 
 ## L-T: Visitas
 
@@ -54,7 +55,10 @@ Vínculos e tempo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lata* hospedagem | *late* estadia | *lati* visita |  | *latu* passagem rápida |
-| **O** | *lota* hospedar | *lote* ficar hospedado | *loti* visitar |  | *lotu* passar rapidamente, dar uma passada |
+| **O** |  | *lote* ficar hospedado |  |  |  |
+| **U** | *luta* hospedar |  | *luti* visitar |  | *lutu* passar rapidamente, dar uma passada |
+
+**Palavras maiores:** *lotebi* hóspede.
 
 ## L-K: Contexto
 
@@ -98,12 +102,13 @@ Vínculos e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laga* Natal | *lage* Ano-Novo | *lagi* celebração | *lago* Páscoa | *lagu* Finados |
-| **E** | *lega* batizado | *lege* formatura | *legi* cerimônia | *lego* despedida | *legu* funeral |
-| **I** |  | *lige* férias | *ligi* feriado |  |  |
-| **O** | *loga* parabéns |  | *logi* saudação |  | *logu* pêsames |
+| **A** | *laga* Natal |  | *lagi* celebração |  | *lagu* Finados |
+| **E** |  | *lege* formatura |  | *lego* despedida |  |
+| **I** | *liga* férias, folga |  | *ligi* feriado |  | *ligu* saudação |
+| **O** |  | *loge* batizado |  | *logo* pêsames |  |
+| **U** | *luga* parabéns |  | *lugi* cerimônia |  | *lugu* funeral |
 
-**Palavras maiores:** *legavi* batizar, *legevi* formar-se, *legusi* caixão.
+**Palavras maiores:** *legevi* formar-se, *logevi* batizar, *lugusi* caixão.
 
 
 ## L-V: Carreira
@@ -112,10 +117,12 @@ Vínculos e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lava* carreira | *lave* promoção no trabalho | *lavi* emprego | *lavo* trabalho avulso | *lavu* desemprego |
-| **E** | *leva* parceria | *leve* investimento | *levi* negócio | *levo* proposta | *levu* rompimento |
+| **A** | *lava* carreira |  | *lavi* emprego |  | *lavu* desemprego |
+| **E** |  | *leve* investimento |  | *levo* proposta |  |
+| **I** |  |  | *livi* negócio |  |  |
+| **U** |  |  |  |  | *luvu* rompimento |
 
-**Palavras maiores:** *levivi* negociar, *levovi* propor.
+**Palavras maiores:** *levovi* propor, *livivi* negociar.
 
 ## L-R: Reprodução
 
@@ -170,11 +177,11 @@ Vínculos e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lada* federação | *lade* fundação | *ladi* entidade | *lado* clube | *ladu* comitê |
-| **E** | *leda* nação | *lede* população | *ledi* comunidade | *ledo* tribo |  |
-| **I** |  | *lide* imigrante | *lidi* habitante |  | *lidu* nativo |
-| **O** |  | *lode* coletivo | *lodi* civil |  |  |
-| **U** | *luda* dono, proprietário | *lude* inquilino | *ludi* residente | *ludo* hóspede | *ludu* refugiado |
+| **A** | *lada* federação |  | *ladi* entidade |  | *ladu* comitê |
+| **E** |  | *lede* população |  | *ledo* tribo |  |
+| **I** | *lida* nação |  | *lidi* habitante |  | *lidu* nativo |
+| **O** |  | *lode* coletivo |  | *lodo* comunidade |  |
+| **U** | *luda* dono, proprietário |  | *ludi* residente |  | *ludu* refugiado |
 
 ## L-L: Relações
 
@@ -182,10 +189,11 @@ Vínculos e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lala* namorado | *lale* companheiro |  | *lalo* vizinho | *lalu* convidado |
-| **E** | *lela* líder | *lele* sócio | *leli* colega | *lelo* membro | *lelu* seguidor |
-| **I** | *lila* casamento | *lile* relacionamento | *lili* conhecido | *lilo* encontro | *lilu* cônjuge |
-| **O** |  |  | *loli* rival |  |  |
+| **A** | *lala* namorado, namorada |  |  |  | *lalu* convidado |
+| **E** |  | *lele* sócio, parceiro |  | *lelo* membro |  |
+| **I** | *lila* casamento |  | *lili* conhecido |  | *lilu* cônjuge, marido, esposa |
+| **O** |  | *lole* companheiro |  |  |  |
+| **U** |  |  | *luli* colega |  | *lulu* encontro |
 
 **Palavras maiores:** *lilabi* noiva (no casamento), noivo (no casamento).
 

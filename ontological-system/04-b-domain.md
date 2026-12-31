@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Person and time.
 | **O** | *bota* girl |  | *boti* woman, lady | *boto* boy | *botu* child |
 | **U** |  | *bute* man | *buti* baby | *buto* baby (boy) |  |
 
-**Longer words:** *betapema* pacifier, *betari* stork, *betasi* diaper, *betavido* baby stroller, stroller, *bitobamo* civil code, *bitosi* statue, *botiberi* gynecologist, *botikime* feminism, *botiri* mermaid, *botuberi* pediatrician, *botuboru* measles, *botudako* kindergarten, preschool, *botuname* alimony, child support, *buteprulo* semen.
+**Longer words:** *betaduse* cradle, crib, *betapema* pacifier, *betaplavebi* nanny, *betari* stork, *betasi* diaper, *betavido* baby stroller, stroller, *bitobamo* civil code, *bitosi* statue, *botiberi* gynecologist, *botikime* feminism, *botiri* mermaid, *botuberi* pediatrician, *botuboru* measles, *botudako* kindergarten, preschool, *botuname* alimony, child support, *buteprulo* semen.
 
 ## B-K: Disease and diagnosis
 
@@ -100,7 +100,7 @@ Person and feeling.
 | **I** | *bima* merit | *bime* right (legal) | *bimi* value | *bimo* duty | *bimu* equality |
 | **U** |  | *bume* leg | *bumi* character (moral) |  | *bumu* dignity |
 
-**Longer words:** *bimivi* to be worth, *bumeplizo* to kneel, *bumeri* heron, *bumevi* to crouch, to squat.
+**Longer words:** *bamobi* lawyer, *bamobivi* to practice law, *bimivi* to be worth, *bumeplizo* to kneel, *bumeri* heron, *bumevi* to crouch, to squat.
 
 ## B-G: Details of the body and temperament
 
@@ -138,7 +138,7 @@ Person and life.
 |---|---|---|---|---|---|
 | **A** | *bara* immortality |  |  |  | *baru* faint |
 | **E** | *bera* cure | *bere* treatment | *beri* doctor | *bero* youth |  |
-| **I** | *bira* birth | *bire* childhood |  | *biro* life | *biru* old age |
+| **I** | *bira* birth |  | *biri* childhood | *biro* life | *biru* old age |
 | **O** |  | *bore* infection |  | *boro* flu, cold | *boru* fever |
 | **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom |  | *buru* surgery |
 

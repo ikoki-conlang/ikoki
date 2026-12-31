@@ -896,9 +896,9 @@
 | Palavra | Português |
 |---|---|
 | lote | ficar hospedado |
-| lotu | passar rapidamente, dar uma passada |
-| loti | visitar |
-| lota | hospedar |
+| lutu | passar rapidamente, dar uma passada |
+| luti | visitar |
+| luta | hospedar |
 
 ## Ações do corpo
 
@@ -1235,16 +1235,16 @@
 | Palavra | Português |
 |---|---|
 | lava | carreira |
-| lave | promoção no trabalho |
+| vimodosa | promoção no trabalho |
 | lavi | emprego |
-| lavo | trabalho avulso, bico |
+| agavimo | trabalho avulso, bico |
 | lavu | desemprego |
-| leva | parceria |
+| vemidovu | parceria |
 | leve | investimento |
-| levi | negócio |
+| livi | negócio |
 | levo | proposta |
-| levu | rompimento |
-| levivi | negociar |
+| luvu | rompimento |
+| livivi | negociar |
 | levovi | propor |
 
 ## Casa
@@ -1395,26 +1395,26 @@
 | Palavra | Português |
 |---|---|
 | laga | Natal |
-| lage | Ano-Novo |
+| tonugemi | Ano-Novo |
 | lagi | celebração |
-| lago | Páscoa |
+| prufogemi | Páscoa |
 | lagu | Finados |
-| lega | batizado |
+| loge | batizado |
 | lege | formatura |
-| legi | cerimônia |
+| lugi | cerimônia |
 | lego | despedida |
-| legu | funeral |
-| lige | férias, folga |
+| lugu | funeral |
+| liga | férias, folga |
 | ligi | feriado |
-| loga | parabéns |
-| logi | saudação |
-| logu | pêsames |
+| luga | parabéns |
+| ligu | saudação |
+| logo | pêsames |
 | pogihi | fogos de artifício |
 | boviti | desfile |
 | oviroti | velório |
-| lige pa lila | lua de mel |
+| liga pa lila | lua de mel |
 | kusevulo | aliança de casamento |
-| legusi | caixão |
+| lugusi | caixão |
 | eprisi | enfeite, adorno |
 | gamuvi | brindar |
 
@@ -1517,23 +1517,23 @@
 | Palavra | Português |
 |---|---|
 | lada | federação |
-| lade | fundação |
+| akrivemi | fundação |
 | ladi | entidade |
-| lado | clube |
+| nusodiso | clube |
 | ladu | comitê |
-| leda | nação |
+| lida | nação |
 | lede | população |
-| ledi | comunidade |
+| lodo | comunidade |
 | ledo | tribo |
-| lide | imigrante |
+| dabeplasibi | imigrante |
 | lidi | habitante |
 | lidu | nativo |
 | lode | coletivo |
-| lodi | civil |
+| dobibito | civil |
 | luda | dono, proprietário |
-| lude | inquilino |
+| disokusebi | inquilino |
 | ludi | residente |
-| ludo | hóspede |
+| lotebi | hóspede |
 | ludu | refugiado |
 
 ## Colheita
@@ -3529,22 +3529,22 @@
 
 | Palavra | Português |
 |---|---|
-| lape | trato, modo de tratar os outros |
+| lapa | trato, modo de tratar os outros |
 | lapi | convivência |
-| lapo | preconceito |
+| atukime | preconceito |
 | lapu | discriminação |
 | lepe | transparência |
-| lepi | conduta |
+| lipi | conduta |
 | lepo | hipocrisia |
 | lira | intimidade, privacidade |
 | lope | compaixão |
-| lopi | sensibilidade |
+| lupi | sensibilidade |
 | lopo | frieza |
 | lupa | libertação |
-| lupo | repressão |
+| lipu | repressão |
 | lupu | escravidão |
 | lupavi | libertar |
-| lapobi | racista, preconceituoso |
+| atukimebi | racista, preconceituoso |
 | busovi | apertar a mão, aperto de mão |
 | kurovi | pregar uma peça, provocar brincando |
 | ehevi | zombar, debochar |
@@ -7177,7 +7177,7 @@
 | lezisu | superstição |
 | olixovi | abençoar |
 | oxilovi | amaldiçoar |
-| legavi | batizar |
+| logevi | batizar |
 
 ## O ser
 
@@ -7785,7 +7785,7 @@
 | betu | senhor |
 | bite | adolescente |
 | bitu | gente |
-| dezu | berço |
+| betaduse | berço |
 | batu | criança pequena |
 | emobi | mendigo, pedinte |
 
@@ -8133,35 +8133,35 @@
 | Palavra | Português |
 |---|---|
 | vapa | general |
-| vape | capitão |
+| vupevoma | capitão |
 | vepi | policial, polícia |
 | vupe | soldado |
 | vapu | guarda, vigia |
-| vepa | cirurgião |
+| vasoberi | cirurgião |
 | vepe | psicólogo |
 | vapi | enfermeiro, enfermeira |
 | vepo | farmacêutico |
-| vepu | babá |
+| betaplavebi | babá |
 | vipa | engenheiro |
-| vipe | advogado |
+| bamobi | advogado |
 | vipi | funcionário |
-| vipo | contador |
+| nokibi | contador |
 | vipu | secretário |
-| vopa | arquiteto |
+| disosekibi | arquiteto |
 | vope | pedreiro |
-| vopi | carpinteiro |
+| pabebi | carpinteiro |
 | vopo | mecânico |
-| vopu | pintor |
+| sevubi | pintor |
 | vupa | fazendeiro |
 | voke | pescador |
 | vupi | pastor, de ovelhas |
-| vupo | caçador |
+| prodaplidobi | caçador |
 | vupu | faxineiro |
-| vupovi | caçar |
-| vipevi | advogar |
+| prodaplido | caçar |
+| bamobivi | advogar |
 | vopeba | mestre de obras |
 | vipahi | engenharia |
-| vopahi | arquitetura |
+| disosekihi | arquitetura |
 | vopohi | mecânica |
 | vupeba | veterano |
 | dupebi | fabricante |
@@ -8377,19 +8377,19 @@
 |---|---|
 | lilu | cônjuge, marido, esposa |
 | lala | namorado, namorada |
-| lale | companheiro |
-| lalo | vizinho |
+| lole | companheiro |
+| disodelabi | vizinho |
 | lalu | convidado |
-| lela | líder |
+| nusovoma | líder |
 | lele | sócio, parceiro |
-| leli | colega |
+| luli | colega |
 | lelo | membro |
-| lelu | seguidor, inscrito |
+| edobi | seguidor, inscrito |
 | lila | casamento |
-| lile | relacionamento |
+| mesidovu | relacionamento |
 | lili | conhecido |
-| lilo | encontro |
-| loli | rival |
+| lulu | encontro |
+| ufabito | rival |
 | irbidi | esconderijo |
 | adivi | chegada |
 | akrisi | presente, dom |
@@ -9032,7 +9032,7 @@
 | veme | mestre |
 | vufa | diretoria |
 | vome | gestão |
-| vime | projeto |
+| vimokapo | projeto |
 | voma | chefe |
 | vemi | empresa |
 | vimo | trabalho |
@@ -9044,13 +9044,13 @@
 | vomo | turma |
 | vumu | aprendizado |
 | vimu | tarefa |
-| vemu | aprendiz |
-| vimevi | planejar |
-| vame | matriz de empresa |
-| vamo | filial |
+| vimoplikebi | aprendiz |
+| vimokapovi | planejar |
+| vemibosa | matriz de empresa |
+| vemiboli | filial |
 | vamu | franquia |
 | vimivi | servir |
-| vumo | prática |
+| egivimo | prática |
 | yapisi | fila, de gente |
 | yapivi | ficar em fila, enfileirar |
 | ponivi | empilhar |
@@ -9268,7 +9268,7 @@
 | Palavra | Português |
 |---|---|
 | bira | nascimento |
-| bire | infância |
+| biri | infância |
 | biro | vida |
 | birovi | viver |
 | bero | juventude |

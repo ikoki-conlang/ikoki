@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -124,7 +124,7 @@ Form and making.
 | **O** | *sova* to sculpt | *sove* to paint (a picture) | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
 | **U** |  |  |  |  | *suvu* comic strip |
 
-**Longer words:** *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
+**Longer words:** *sevubi* painter, *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
 
 
 ## S-S: Geometry

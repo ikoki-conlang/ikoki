@@ -495,7 +495,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Li telu izu, abo ge pi diso. | If it rains, we stay home. | Se chover, a gente fica em casa. |
 | Pri edi veyu pa vido. | I am looking for the car key. | Estou procurando a chave do carro. |
 | Bi kla ilgi opi ahiku. | She always complains about the noise. | Ela sempre reclama do barulho. |
-| Lalo to numivi dosa pu ba. | The neighbor lent me the ladder. | O vizinho me emprestou a escada. |
+| Disodelabi to numivi dosa pu ba. | The neighbor lent me the ladder. | O vizinho me emprestou a escada. |
 | Hu imu ire ko gi aditu. | I can't sleep when it is hot. | Não consigo dormir quando faz calor. |
 | Sa oko tine be afli ada? | How long have you lived here? | Há quanto tempo você mora aqui? |
 | Ba afli ada sa duno tonu. | I have lived here for ten years. | Moro aqui há dez anos. |
@@ -592,7 +592,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Eme. | Whatever. | Tanto faz. |
 | Te avu da. | I am going to do this. | Eu vou fazer isso. |
 | Ama eda afimu. | I hope it works out. | Tomara que dê certo. |
-| Loga pu bem gamo! | Congratulations on your birthday! | Parabéns pelo seu aniversário! |
+| Luga pu bem gamo! | Congratulations on your birthday! | Parabéns pelo seu aniversário! |
 | Uku mi buhi priso po ba? | Do you want to have a coffee with me? | Quer tomar um café comigo? |
 | Emu eda, eti gi oti. | I need to go, it is already late. | Preciso ir, já está tarde. |
 
@@ -706,14 +706,14 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | The ambulance arrived at the emergency room, with a sixty-year-old man. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | He had a heart attack. | Ele teve um infarto. |
-| Vepa to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. | O cirurgião operou o coração dele, durante quatro horas. |
+| Vasoberi to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Now, he is in intensive care. | Agora, ele está na terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | The nurse measures his blood pressure, and his temperature. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | The patient is still weak, but he can already speak. | O paciente ainda está fraco, mas ele já fala. |
 | Li nas eda afimu, bi irka diyedesi pi tano uno. | If everything goes well, he will be discharged on Monday. | Se tudo der certo, ele recebe alta na segunda-feira. |
 | Prodabeka hu gi beka: praka hu iro boro. | Bacteria are not viruses: antibiotics do not cure the flu. | Bactéria não é vírus: antibiótico não cura gripe. |
 
-## At the lawyer's office · Pi Ikodi Pa Vipe
+## At the lawyer's office · Pi Ikodi Pa Bamobi
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -733,7 +733,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Bu ize: himu asi. | Everyone stands up: the judge comes in. | Todos se levantam: o juiz entra. |
 | Hiba homi hebu alu huye. | The prosecutor accuses the defendant of money laundering. | O promotor acusa o réu, por lavagem de dinheiro. |
-| Vipe ova hebu: nu hira iri. | The lawyer defends the defendant: there is no proof. | O advogado defende o réu: nenhuma prova existe. |
+| Bamobi ova hebu: nu hira iri. | The lawyer defends the defendant: there is no proof. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | The witness swears to tell the truth. | A testemunha jura dizer a verdade. |
 | Hobi ako kasi. | The expert explains the document. | O perito explica o documento. |
 | Himu oki hevi: hebu gi ohivo. | The judge reads the ruling: the defendant is innocent. | O juiz lê a decisão judicial: o réu é inocente. |
@@ -919,7 +919,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Pi ve uno goli, vami ma avu xeda. | On its first move, the pawn can go two squares. | No primeiro lance, o peão pode fazer um passo duplo. |
 | Uta, di avu ufu xedu. | After that, it goes only one square. | Depois, ele faz só o passo simples. |
-| Lo loli ma uka po xedi. | But the opponent can answer with en passant. | Mas o rival pode responder com en passant. |
+| Lo ufabito ma uka po xedi. | But the opponent can answer with en passant. | Mas o rival pode responder com en passant. |
 | Xedi kla gi pi goli uta xeda. | En passant is always on the move after the two-square advance. | O en passant é sempre no lance depois do passo duplo. |
 | Pi ifa xadu, vami gulevi: di ga boti. | On the last rank, the pawn is promoted: it becomes a queen. | Na última fileira, o peão promove: vira dama. |
 

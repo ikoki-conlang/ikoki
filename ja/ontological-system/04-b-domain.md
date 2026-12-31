@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.059b_
 | **O** | *bota* 女の子 |  | *boti* 女の人 | *boto* 男の子 | *botu* 子ども |
 | **U** |  | *bute* 男の人 | *buti* 赤ちゃん | *buto* 赤ちゃん（男の子） |  |
 
-**もっと長い単語：** *betapema* おしゃぶり、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法典、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*buteprulo* 精液。
+**もっと長い単語：** *betaduse* ゆりかご、ベビーベッド、*betapema* おしゃぶり、*betaplavebi* ベビーシッター、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法典、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*buteprulo* 精液。
 
 ## B-K：病気と診断
 
@@ -100,7 +100,7 @@ _バージョン0.059b_
 | **I** | *bima* 功績 | *bime* 権利 | *bimi* 価値 | *bimo* 務め、義務 | *bimu* 平等 |
 | **U** |  | *bume* 脚 | *bumi* 性格、人格 |  | *bumu* 尊厳 |
 
-**もっと長い単語：** *bimivi* 価値がある、*bumeplizo* ひざまずく、*bumeri* サギ、*bumevi* しゃがむ。
+**もっと長い単語：** *bamobi* 弁護士、*bamobivi* 弁護士として働く、*bimivi* 価値がある、*bumeplizo* ひざまずく、*bumeri* サギ、*bumevi* しゃがむ。
 
 ## B-G：体の細かい部分と気質
 
@@ -138,7 +138,7 @@ _バージョン0.059b_
 |---|---|---|---|---|---|
 | **A** | *bara* 不死 |  |  |  | *baru* 失神 |
 | **E** | *bera* 完治 | *bere* 治療 | *beri* 医者 | *bero* 青春 |  |
-| **I** | *bira* 誕生 | *bire* 子ども時代 |  | *biro* 命、人生 | *biru* 老年 |
+| **I** | *bira* 誕生 |  | *biri* 子ども時代 | *biro* 命、人生 | *biru* 老年 |
 | **O** |  | *bore* 感染症 |  | *boro* 風邪、インフルエンザ | *boru* 熱（病気の） |
 | **U** | *bura* 傷、けが | *bure* 薬 | *buri* 症状 |  | *buru* 手術 |
 

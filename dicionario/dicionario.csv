@@ -1207,15 +1207,15 @@ loho,ouvinte,Comunicação,,,listener,Communication,oyente,聞き手、リスナ
 lahivi,comunicar,Comunicação,lahi,ação da comunicação,to communicate,Communication,comunicar,伝える、連絡し合う
 lahovi,entrevistar,Comunicação,laho,ação da entrevista,to interview,Communication,entrevistar,インタビューする、面接する
 lava,carreira,Carreira,,,career,Career,carrera profesional,経歴、キャリア
-lave,promoção no trabalho,Carreira,,,promotion (at work),Career,ascenso (en el trabajo),昇進
+vimodosa,promoção no trabalho,Carreira,vimo,trabalho + escada,promotion (at work),Career,ascenso (en el trabajo),昇進
 lavi,emprego,Carreira,,,"job, employment",Career,empleo,職、雇用
-lavo,"trabalho avulso, bico",Carreira,,,"odd job, gig",Career,"trabajo ocasional, changa",臨時の仕事
+agavimo,"trabalho avulso, bico",Carreira,aga,uma vez só + trabalho,"odd job, gig",Career,"trabajo ocasional, changa",臨時の仕事
 lavu,desemprego,Carreira,,,unemployment,Career,desempleo,失業
-leva,parceria,Carreira,,,partnership,Career,"alianza de trabajo, asociación",提携
+vemidovu,parceria,Carreira,vemi,empresa + ponte,partnership,Career,"alianza de trabajo, asociación",提携
 leve,investimento,Carreira,,,investment,Career,inversión,投資
-levi,negócio,Carreira,,,"business, deal",Career,negocio,取引、ビジネス
+livi,negócio,Carreira,,,"business, deal",Career,negocio,取引、ビジネス
 levo,proposta,Carreira,,,proposal,Career,propuesta,提案
-levu,rompimento,Carreira,,,"breakup, rupture",Career,ruptura,決裂、破局
+luvu,rompimento,Carreira,,,"breakup, rupture",Career,ruptura,決裂、破局
 gaba,campeonato,Esporte,,,championship,Sport,campeonato,選手権
 gabe,torneio,Esporte,,,tournament,Sport,torneo,トーナメント
 gube,esporte,Esporte,,,sport,Sport,deporte,スポーツ
@@ -1279,15 +1279,15 @@ kubi,"gênero, de história",Telas,,,genre (of story),Screens,género (de histor
 kubo,drama,Telas,,,drama,Screens,drama,ドラマ
 kubu,tragédia,Telas,,,tragedy,Screens,tragedia,悲劇
 laga,Natal,Celebrações,,,Christmas,Celebrations,Navidad,クリスマス
-lage,Ano-Novo,Celebrações,,,New Year,Celebrations,Año Nuevo,正月、新年
+tonugemi,Ano-Novo,Celebrações,tonu,ano + festa,New Year,Celebrations,Año Nuevo,正月、新年
 lagi,celebração,Celebrações,,,celebration,Celebrations,celebración,祝祭日の行事
-lago,Páscoa,Celebrações,,,Easter,Celebrations,Pascua,復活祭
+prufogemi,Páscoa,Celebrações,prufo,ovo + festa,Easter,Celebrations,Pascua,復活祭
 lagu,Finados,Celebrações,,,All Souls' Day,Celebrations,Día de los Muertos,死者の日
-lega,batizado,Celebrações,,,baptism,Celebrations,bautizo,洗礼
+loge,batizado,Celebrações,,,baptism,Celebrations,bautizo,洗礼
 lege,formatura,Celebrações,,,graduation (ceremony),Celebrations,graduación (ceremonia),卒業式
-legi,cerimônia,Celebrações,,,ceremony,Celebrations,ceremonia,式、儀式
+lugi,cerimônia,Celebrações,,,ceremony,Celebrations,ceremonia,式、儀式
 lego,despedida,Celebrações,,,farewell,Celebrations,despedida,別れの会
-legu,funeral,Celebrações,,,funeral,Celebrations,funeral,葬式
+lugu,funeral,Celebrações,,,funeral,Celebrations,funeral,葬式
 presa,bolo,Comida,,,cake,Food,"pastel, torta",ケーキ
 proyu,pão,Comida,,,bread,Food,pan,パン
 prasi,massa,Comida,,,"pasta, dough",Food,"masa, pasta",生地、パスタ
@@ -1491,7 +1491,7 @@ bisehi,som de passo,Sentidos,bise,som do pé,sound of footsteps,Senses,sonido de
 irbohi,fedor,Sentidos,irbo,,stench,Senses,hedor,悪臭
 bara,imortalidade,Saúde,,,immortality,Health,inmortalidad,不死
 bira,nascimento,Vida,,,birth,Life,nacimiento,誕生
-bire,infância,Vida,,,childhood,Life,infancia,子ども時代
+biri,infância,Vida,,,childhood,Life,infancia,子ども時代
 biro,vida,Vida,,,life,Life,vida,命、人生
 birovi,viver,Vida,biro,ação de vida,to live,Life,vivir,生きる、暮らす
 bero,juventude,Vida,,,youth,Life,juventud,青春
@@ -1566,7 +1566,7 @@ vima,obra,Trabalho,,,work (of a creator),Work,obra,作品、著作
 veme,mestre,Trabalho,,,master,Work,maestro (experto),親方、名人
 vufa,diretoria,Trabalho,,,board of directors,Work,directorio (de una empresa),取締役会、役員会
 vome,gestão,Trabalho,,,management,Work,gestión,経営、管理
-vime,projeto,Trabalho,,,project,Work,proyecto,企画、プロジェクト
+vimokapo,projeto,Trabalho,vimo,trabalho + mapa,project,Work,proyecto,企画、プロジェクト
 voma,chefe,Trabalho,,,boss,Work,jefe,上司、ボス
 vemi,empresa,Trabalho,,,company,Work,empresa,会社
 nama,salário,Comércio,,,"salary, wage",Commerce,"salario, sueldo",給料
@@ -1581,7 +1581,7 @@ vomo,turma,Trabalho,,,"crew, class",Work,cuadrilla,一団、クラス
 namu,gorjeta,Comércio,,,tip (gratuity),Commerce,propina,チップ（心づけ）
 vumu,aprendizado,Trabalho,,,learning,Work,aprendizaje,習い始め、学び
 vimu,tarefa,Trabalho,,,task,Work,tarea,作業、課題
-vemu,aprendiz,Trabalho,,,apprentice,Work,aprendiz,見習い
+vimoplikebi,aprendiz,Trabalho,vimo,trabalho + aprender + pessoa,apprentice,Work,aprendiz,見習い
 tada,furacão,Clima,,,hurricane,Climate,huracán,ハリケーン、台風
 tade,tempestade,Clima,,,"storm, tempest",Climate,tempestad,嵐
 tado,seca,Clima,,,drought,Climate,sequía,日照り、干ばつ
@@ -1708,19 +1708,19 @@ boye,chorar,Ações dos fluidos,,,"to cry, to weep",Actions of fluids,llorar,泣
 buhi,beber,Ações do corpo,,,to drink,Actions of the body,beber,飲む
 buhu,"bebericar, gole",Ações do corpo,,,"to sip, sip",Actions of the body,"beber a sorbos, sorbo",少しずつ飲む、一口
 lala,"namorado, namorada",Relações,,,"boyfriend, girlfriend",Relationships,"novio, novia",恋人
-lale,companheiro,Relações,,,companion,Relationships,compañero,仲間、パートナー
-lalo,vizinho,Relações,,,neighbor,Relationships,vecino,隣人（近所の人）
+lole,companheiro,Relações,,,companion,Relationships,compañero,仲間、パートナー
+disodelabi,vizinho,Relações,diso,casa + lado + pessoa,neighbor,Relationships,vecino,隣人（近所の人）
 lalu,convidado,Relações,,,guest,Relationships,invitado,客、招待客
-lela,líder,Relações,,,leader,Relationships,líder,リーダー
+nusovoma,líder,Relações,nuso,grupo + chefe,leader,Relationships,líder,リーダー
 lele,"sócio, parceiro",Relações,,,"business partner, partner",Relationships,socio,共同経営者
-leli,colega,Relações,,,colleague,Relationships,colega,同僚、仲間
+luli,colega,Relações,,,colleague,Relationships,colega,同僚、仲間
 lelo,membro,Relações,,,member,Relationships,miembro,会員、メンバー
-lelu,"seguidor, inscrito",Relações,,,"follower, subscriber",Relationships,"seguidor, suscriptor",フォロワー、信奉者
+edobi,"seguidor, inscrito",Relações,edo,seguir + pessoa,"follower, subscriber",Relationships,"seguidor, suscriptor",フォロワー、信奉者
 lila,casamento,Relações,,,"marriage, wedding",Relationships,"matrimonio, boda",結婚
-lile,relacionamento,Relações,,,relationship,Relationships,relación de pareja,恋愛関係、関係
+mesidovu,relacionamento,Relações,mesi,sentimento + ponte,relationship,Relationships,relación de pareja,恋愛関係、関係
 lili,conhecido,Relações,,,acquaintance,Relationships,conocido (persona),知り合い
-lilo,encontro,Relações,,,"meeting, date",Relationships,"encuentro, cita",待ち合わせ、デート
-loli,rival,Relações,,,rival,Relationships,rival,ライバル
+lulu,encontro,Relações,,,"meeting, date",Relationships,"encuentro, cita",待ち合わせ、デート
+ufabito,rival,Relações,ufa,oposto + pessoa,rival,Relationships,rival,ライバル
 irbidi,esconderijo,Relações,irbi,,hiding place,Relationships,escondite,隠れ場所
 adivi,chegada,Relações,adi,o ato de chegar,arrival,Relationships,llegada,到着
 akrisi,"presente, dom",Relações,akri,objeto de dar,"gift, present",Relationships,"regalo, don",贈り物、プレゼント
@@ -1739,7 +1739,7 @@ gimu,jogador,Lazer,,,player,Leisure,jugador,プレーヤー、選手
 gomi,passeio,Lazer,,,outing,Leisure,paseo,お出かけ
 gomo,passear,Lazer,,,to go for an outing,Leisure,pasear,出かける（遊びに）
 gomu,turista,Lazer,,,tourist,Leisure,turista,観光客
-lige,"férias, folga",Celebrações,,,"vacation, time off",Celebrations,vacaciones,休暇、休み
+liga,"férias, folga",Celebrações,,,"vacation, time off",Celebrations,vacaciones,休暇、休み
 ohihi,"piada, brincadeira",Lazer,ohi,fala de brincar,joke,Leisure,"chiste, broma",冗談
 gure,tabuleiro,Jogos de mesa,,,board (for games),Board games,tablero,盤（ゲームの）
 gimosi,carta de baralho,Lazer,guri,objeto do baralho,playing card,Leisure,carta (de baraja),トランプの札、カード
@@ -2131,31 +2131,31 @@ buga,esqueleto,Ossos e músculos,,,skeleton,Bones and muscles,esqueleto,骨格�
 biga,tornozelo,Corpo,,,ankle,Body,tobillo,足首
 bogo,calcanhar,Corpo,,,heel,Body,talón,かかと
 vapa,general,Profissões,,,general (military),Professions,general (militar),将軍
-vape,capitão,Profissões,,,captain,Professions,capitán,大尉
+vupevoma,capitão,Profissões,vupe,soldado + chefe,captain,Professions,capitán,大尉
 vepi,"policial, polícia",Profissões,,,"police officer, police",Professions,policía,警察官
 vupe,soldado,Profissões,,,soldier,Professions,soldado,兵士
 vapu,"guarda, vigia",Profissões,,,"guard, bodyguard",Professions,"guardia, vigilante",警備員、見張り
-vepa,cirurgião,Profissões,,,surgeon,Professions,cirujano,外科医
+vasoberi,cirurgião,Profissões,vaso,faca + médico,surgeon,Professions,cirujano,外科医
 vepe,psicólogo,Profissões,,,psychologist,Professions,psicólogo,心理士
 vapi,"enfermeiro, enfermeira",Profissões,,,nurse,Professions,"enfermero, enfermera",看護師
 vepo,farmacêutico,Profissões,,,pharmacist,Professions,farmacéutico,薬剤師
-vepu,babá,Profissões,,,nanny,Professions,niñera,ベビーシッター
+betaplavebi,babá,Profissões,beta,bebê + cuidar + pessoa,nanny,Professions,niñera,ベビーシッター
 vipa,engenheiro,Profissões,,,engineer,Professions,ingeniero,技術者、エンジニア
-vipe,advogado,Profissões,,,lawyer,Professions,abogado,弁護士
+bamobi,advogado,Profissões,bamo,lei + pessoa,lawyer,Professions,abogado,弁護士
 vipi,funcionário,Profissões,,,employee,Professions,empleado,社員、従業員
-vipo,contador,Profissões,,,accountant,Professions,contador,会計士
+nokibi,contador,Profissões,noki,número + pessoa,accountant,Professions,contador,会計士
 vipu,secretário,Profissões,,,secretary,Professions,secretario,秘書
-vopa,arquiteto,Profissões,,,architect,Professions,arquitecto,建築家
+disosekibi,arquiteto,Profissões,diso,casa + desenho + pessoa,architect,Professions,arquitecto,建築家
 vope,pedreiro,Profissões,,,bricklayer,Professions,albañil,れんが職人、建設作業員
-vopi,carpinteiro,Profissões,,,carpenter,Professions,carpintero,大工
+pabebi,carpinteiro,Profissões,pabe,madeira + pessoa,carpenter,Professions,carpintero,大工
 vopo,mecânico,Profissões,,,mechanic,Professions,mecánico,整備士
-vopu,pintor,Profissões,,,painter,Professions,pintor,塗装工、画家
+sevubi,pintor,Profissões,sevu,pintura + pessoa,painter,Professions,pintor,塗装工、画家
 vupa,fazendeiro,Profissões,,,farmer,Professions,hacendado,農家
 voke,pescador,Profissões,,,fisherman,Professions,pescador,漁師
 vupi,"pastor, de ovelhas",Profissões,,,shepherd,Professions,pastor (de ovejas),羊飼い
-vupo,caçador,Profissões,,,hunter,Professions,cazador,猟師
+prodaplidobi,caçador,Profissões,proda,animal + perseguir + pessoa,hunter,Professions,cazador,猟師
 vupu,faxineiro,Profissões,,,"cleaner, janitor",Professions,"limpiador, personal de limpieza",清掃員
-vupovi,caçar,Profissões,vupo,ação do caçador,to hunt,Professions,cazar,狩りをする
+prodaplido,caçar,Profissões,proda,animal + perseguir,to hunt,Professions,cazar,狩りをする
 sesu,quadrado,Geometria,,,square,Geometry,cuadrado,四角、正方形
 fisi,"forma, feitio",Feitio,,,"shape, form",Shape,forma,形
 sisu,oval,Geometria,,,oval,Geometry,óvalo,楕円
@@ -2214,7 +2214,7 @@ dola,"frente, a parte da frente",Lugar,,,front,Place,"frente, la parte delantera
 dela,lado,Lugar,,,side,Place,lado,側面
 dolu,"verso, a parte de trás",Lugar,,,back (reverse side),Place,"reverso, la parte de atrás",裏
 loxu,apostar,Ações de disputa,,,to bet,Actions of contest,apostar,賭ける
-vimevi,planejar,Trabalho,vime,fazer projeto,to plan,Work,"planear, planificar",計画する、企画する
+vimokapovi,planejar,Trabalho,vimo,trabalho + mapa + ação,to plan,Work,"planear, planificar",計画する、企画する
 govavi,bater,"Ação e relação, ritmo",gova,ação de impacto,"to beat, to hit","Action and relation, rhythm","golpear, pegar",打つ、ぶつかる
 boxuvi,coçar,Ações do corpo,boxu,ação de dedo,to scratch an itch,Actions of the body,rascar,かゆいところをかく
 hurovi,fingir,Verdade,huro,vestir o disfarce,to pretend,Truth,fingir,ふりをする、装う
@@ -2253,7 +2253,7 @@ direbi,druida,Natureza,dire,pessoa das árvores,druid,Nature,druida,ドルイド
 tudogeba,bola de neve,Expressão,tudo,neve + bola,snowball,Expressions,bola de nieve,雪玉
 bevari,andorinha,Ações do corpo,beva,vida de voar,swallow (bird),Actions of the body,golondrina,つばめ
 daro alisu,lua cheia,Expressão,,lua cheia,full moon,Expressions,luna llena,満月
-lape,"trato, modo de tratar os outros",Convivência,,,treatment (of others),Living together,trato (modo de tratar a los demás),人への接し方
+lapa,"trato, modo de tratar os outros",Convivência,,,treatment (of others),Living together,trato (modo de tratar a los demás),人への接し方
 lafe,gancho,Varal,,,hook,Clothesline,gancho,フック、かぎ
 zeru,fósforo,"Encontro, pares",,,match (for fire),Pairs of actions,fósforo,マッチ
 dosaso,escada em caracol,Casa,dosa,objeto de escada,spiral staircase,House,escalera de caracol,らせん階段
@@ -2612,20 +2612,20 @@ buna,nora,Família,,,daughter-in-law,Family,nuera,息子の妻、嫁
 buni,nora ou genro,Família,,,child-in-law,Family,nuera o yerno,子の配偶者
 buno,genro,Família,,,son-in-law,Family,yerno,娘の夫、婿
 lada,federação,Coletividade,,,federation,Groups of people,federación,連盟
-lade,fundação,Coletividade,,,foundation,Groups of people,fundación,財団
+akrivemi,fundação,Coletividade,akri,dar + empresa,foundation,Groups of people,fundación,財団
 ladi,entidade,Coletividade,,,entity,Groups of people,entidad,団体
-lado,clube,Coletividade,,,club,Groups of people,club,クラブ
+nusodiso,clube,Coletividade,nuso,grupo + casa,club,Groups of people,club,クラブ
 ladu,comitê,Coletividade,,,committee,Groups of people,comité,委員会（組織）
-leda,nação,Coletividade,,,nation,Groups of people,nación,国民、民族
+lida,nação,Coletividade,,,nation,Groups of people,nación,国民、民族
 lede,população,Coletividade,,,population,Groups of people,población,人口
-ledi,comunidade,Coletividade,,,community,Groups of people,comunidad,共同体、コミュニティー
+lodo,comunidade,Coletividade,,,community,Groups of people,comunidad,共同体、コミュニティー
 ledo,tribo,Coletividade,,,tribe,Groups of people,tribu,部族
 olido,"estrangeiro, exótico","Contrários, sem grau",,,"foreign, foreigner","Opposites, without degree",extranjero,外国の、外国人
-lide,imigrante,Coletividade,,,immigrant,Groups of people,inmigrante,移民
+dabeplasibi,imigrante,Coletividade,dabe,país + entrar + pessoa,immigrant,Groups of people,inmigrante,移民
 lidi,habitante,Coletividade,,,inhabitant,Groups of people,habitante,住民
 lidu,nativo,Coletividade,,,native,Groups of people,nativo,その土地生まれの人
 lode,coletivo,Coletividade,,,collective,Groups of people,colectivo,集団の、共同の
-lodi,civil,Coletividade,,,"civilian, civil",Groups of people,civil,市民の、民間の
+dobibito,civil,Coletividade,dobi,cidade + pessoa,"civilian, civil",Groups of people,civil,市民の、民間の
 laxa,competição,Competição,,,competition,Competition,competencia,競争、大会
 laxe,disputa,Competição,,,"dispute, contest",Competition,disputa,争い
 laxi,concurso,Competição,,,public contest,Competition,concurso,公募試験、コンクール
@@ -2759,7 +2759,7 @@ loxa,competir,Ações de disputa,,,to compete,Actions of contest,competir,競い
 loxi,"concorrer, participar de concurso, disputar vaga, fazer prova de concurso",Ações de disputa,,,"to compete for a position, to take a competitive exam",Actions of contest,"concursar, disputar un puesto",公募試験を受ける
 loxo,sortear,Ações de disputa,,,"to draw lots, to raffle",Actions of contest,sortear,くじを引く、抽選する
 lote,ficar hospedado,Ações de visita,,,to stay as a guest,Actions of visiting,hospedarse,泊まる、滞在する
-lotu,"passar rapidamente, dar uma passada",Ações de visita,,,to drop by,Actions of visiting,"pasar rápidamente, hacer una visita breve",立ち寄る
+lutu,"passar rapidamente, dar uma passada",Ações de visita,,,to drop by,Actions of visiting,"pasar rápidamente, hacer una visita breve",立ち寄る
 hona,declarar,Ações de dizer,,,to declare,Actions of saying,declarar,宣言する
 honi,expressar,Ações de dizer,,,to express,Actions of saying,expresar,表現する
 hono,mencionar,Ações de dizer,,,to mention,Actions of saying,mencionar,言及する
@@ -2825,17 +2825,17 @@ miko,supervisão,Normas e gestão,,,supervision,Rules and management,supervisió
 miku,subordinação,Normas e gestão,,,subordination,Rules and management,subordinación,従属
 moki,ideologia,Normas e gestão,,,ideology,Rules and management,ideología,イデオロギー
 lapi,convivência,Convivência,,,"coexistence, living together",Living together,convivencia,共に暮らすこと
-lapo,preconceito,Convivência,,,prejudice,Living together,prejuicio,偏見
+atukime,preconceito,Convivência,atu,antes + ideia,prejudice,Living together,prejuicio,偏見
 lapu,discriminação,Convivência,,,discrimination,Living together,discriminación,差別
 lepe,transparência,Convivência,,,transparency,Living together,transparencia,透明性
-lepi,conduta,Convivência,,,conduct,Living together,conducta,行い、ふるまい
+lipi,conduta,Convivência,,,conduct,Living together,conducta,行い、ふるまい
 lepo,hipocrisia,Convivência,,,hypocrisy,Living together,hipocresía,偽善
 lira,"intimidade, privacidade",Convivência,,,"intimacy, privacy",Living together,"intimidad, privacidad",親密さ
 lope,compaixão,Convivência,,,compassion,Living together,compasión,同情、思いやり
-lopi,sensibilidade,Convivência,,,sensitivity,Living together,sensibilidad,感受性
+lupi,sensibilidade,Convivência,,,sensitivity,Living together,sensibilidad,感受性
 lopo,frieza,Convivência,,,coldness (of feeling),Living together,frialdad,冷たさ（心の）
 lupa,libertação,Convivência,,,liberation,Living together,liberación,解放
-lupo,repressão,Convivência,,,repression,Living together,represión,抑圧
+lipu,repressão,Convivência,,,repression,Living together,represión,抑圧
 lupu,escravidão,Convivência,,,slavery,Living together,esclavitud,奴隷状態
 haya,denúncia,Processo na justiça,,,"denunciation, formal charge",Legal proceedings,denuncia,起訴
 haye,inquérito,Processo na justiça,,,inquiry (police),Legal proceedings,investigación policial,捜査
@@ -3016,9 +3016,9 @@ bida,útero,Corpo por dentro,,,uterus,Inside the body,útero,子宮
 bodo,glândula,Corpo por dentro,,,gland,Inside the body,glándula,腺
 buya,gordura,"Corpo, de fora para dentro",,,fat (substance),"Body, from the outside in",grasa,脂肪
 ligi,feriado,Celebrações,,,holiday,Celebrations,día feriado,祝日
-loga,parabéns,Celebrações,,,congratulations,Celebrations,felicitaciones,おめでとう
-logi,saudação,Celebrações,,,greeting,Celebrations,saludo,あいさつ
-logu,pêsames,Celebrações,,,condolences,Celebrations,pésame,お悔やみ
+luga,parabéns,Celebrações,,,congratulations,Celebrations,felicitaciones,おめでとう
+ligu,saudação,Celebrações,,,greeting,Celebrations,saludo,あいさつ
+logo,pêsames,Celebrações,,,condolences,Celebrations,pésame,お悔やみ
 napa,orçamento,Pagamentos,,,budget,Payments,presupuesto,予算、見積もり
 nape,fatura,Pagamentos,,,invoice,Payments,factura,請求書
 napi,pagamento,Pagamentos,,,payment,Payments,pago,支払い
@@ -3187,7 +3187,7 @@ kulevi,"gravar, som ou imagem",Mundo digital,kule,,to record,Digital world,graba
 presevi,jantar,Refeições,prese,ação de jantar,to have dinner,Meals,cenar,夕食をとる
 prasavi,almoçar,Refeições,prasa,ação de almoço,to have lunch,Meals,almorzar,昼食をとる
 gabovi,treinar,Esporte,gabo,,to train,Sport,entrenar,練習する、トレーニングする
-levivi,negociar,Carreira,levi,,to negotiate,Career,negociar,交渉する
+livivi,negociar,Carreira,livi,negócio + ação,to negotiate,Career,negociar,交渉する
 govovi,reagir,Processo,govo,,to react,Process,reaccionar,反応する
 hayavi,denunciar,Processo na justiça,haya,,"to denounce, to report",Legal proceedings,denunciar,告発する、通報する
 hayovi,condenar,Processo na justiça,hayo,,"to convict, to condemn",Legal proceedings,condenar,有罪にする
@@ -3336,9 +3336,9 @@ mati,mandato,Mandato,,,term of office,Term of office,mandato,任期
 matu,renúncia,Mandato,,,resignation,Term of office,renuncia,辞任
 dehe,secretaria,Casas públicas,,,secretariat,Public buildings,secretaría,局（役所の）
 luda,"dono, proprietário",Coletividade,,,owner,Groups of people,"dueño, propietario",所有者
-lude,inquilino,Coletividade,,,tenant,Groups of people,inquilino,借り主
+disokusebi,inquilino,Coletividade,diso,casa + contrato + pessoa,tenant,Groups of people,inquilino,借り主
 ludi,residente,Coletividade,,,resident (of a place),Groups of people,residente,住人
-ludo,hóspede,Coletividade,,,"lodger, hotel guest",Groups of people,huésped,宿泊客
+lotebi,hóspede,Coletividade,lote,ficar hospedado + pessoa,"lodger, hotel guest",Groups of people,huésped,宿泊客
 ludu,refugiado,Coletividade,,,refugee,Groups of people,refugiado,難民
 naba,investidor,Mercado e economia,,,investor,Market and economy,inversor,投資家
 nabe,fornecedor,Mercado e economia,,,supplier,Market and economy,proveedor,供給者
@@ -3354,8 +3354,8 @@ tago,manutenção,Vida de um produto,,,maintenance,Life of a product,mantenimien
 tagu,desativação,Vida de um produto,,,decommissioning,Life of a product,desactivación,運用停止
 tega,inovação,Vida de um produto,,,innovation,Life of a product,innovación,革新
 tegi,fabricação,Vida de um produto,,,manufacturing,Life of a product,fabricación,製造
-vame,matriz de empresa,Trabalho,,,headquarters,Work,casa matriz,本社
-vamo,filial,Trabalho,,,branch office,Work,sucursal,支社
+vemibosa,matriz de empresa,Trabalho,vemi,empresa + cabeça,headquarters,Work,casa matriz,本社
+vemiboli,filial,Trabalho,vemi,empresa + filho,branch office,Work,sucursal,支社
 vamu,franquia,Trabalho,,,franchise,Work,franquicia,フランチャイズ
 luxa,monopólio,Competição,,,monopoly,Competition,monopolio,独占
 luxi,concorrência,Competição,,,market competition,Competition,competencia de mercado,市場競争
@@ -3401,7 +3401,7 @@ kosevi,interpretar,Documentos,kose,,to interpret,Documents,interpretar,解釈す
 karivi,justificar,Ideias,kari,,to justify,Ideas,justificar,正当化する、理由を示す
 navevi,financiar,Finanças,nave,,to finance,Finance,financiar,資金を出す、融資する
 lehovi,anunciar,Comunicação,leho,,to announce,Communication,anunciar,発表する、知らせる
-loti,visitar,Ações de visita,,,to visit,Actions of visiting,visitar,訪ねる
+luti,visitar,Ações de visita,,,to visit,Actions of visiting,visitar,訪ねる
 limevi,considerar,Laços,lime,,to consider,Bonds,considerar,考慮する
 vimivi,servir,Trabalho,vimi,,to serve,Work,servir,給仕する、サービスする
 mirevi,"encantar, impressionar",Emoções,mire,,"to enchant, to impress",Emotions,"encantar, impresionar",魅了する
@@ -3428,7 +3428,7 @@ tegavi,inovar,Vida de um produto,tega,ação de inovação,to innovate,Life of a
 gebovi,"torcer, por um time",Esporte,gebo,,to root for (a team),Sport,alentar (a un equipo),応援する（チームを）
 kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind,reflexionar,じっくり考える
 samevi,"ordenar, pôr em ordem",Ordem,same,,to put in order,Order,poner en orden,並べる、整頓する
-lota,hospedar,Ações de visita,,,to host,Actions of visiting,hospedar,泊める、もてなす
+luta,hospedar,Ações de visita,,,to host,Actions of visiting,hospedar,泊める、もてなす
 kivevi,"expor, em exposição",Cultura,kive,,to exhibit,Culture,"exponer, en exhibición",展示する
 gapivi,pontuar,Placar,gapi,,to score,Scoreboard,anotar puntos,得点する
 govevi,influenciar,Processo,gove,,to influence,Process,influir,影響を与える
@@ -3850,7 +3850,7 @@ hoyevi,difamar,Processo na justiça,hoye,,to defame,Legal proceedings,difamar,�
 hoxovi,testemunhar,Crime,hoxo,,"to testify, to witness",Crime,atestiguar,目撃する、証人になる
 hibivi,mediar,Pessoas do tribunal,hibi,,to mediate,People in court,mediar,仲裁する、調停する
 hobivi,periciar,Pessoas do tribunal,hobi,,to examine as an expert,People in court,peritar,鑑定する
-vipevi,advogar,Profissões,vipe,,to practice law,Professions,ejercer la abogacía,弁護士として働く
+bamobivi,advogar,Profissões,bamo,lei + pessoa + ação,to practice law,Professions,ejercer la abogacía,弁護士として働く
 hemavi,absolver,Julgamento,hema,,to acquit,Judgment,absolver,無罪にする
 hilovi,partilhar bens,Vínculos legais,hilo,,to divide assets,Legal ties,repartir bienes,財産を分ける
 mabohamo,júri popular,Expressão,mabo,povo + tribunal,trial by jury,Expressions,jurado popular,陪審裁判
@@ -4634,7 +4634,7 @@ zatuva,torque,Movimento dos astros,zatu,grande ação de rotação,torque,Motion
 vipahi,engenharia,Profissões,vipa,som ou saber de engenheiro,engineering,Professions,ingeniería,工学
 pevo,tinta,"Material de obra, cola e tinta",,,"paint, ink","Building material, glue and paint","pintura (material), tinta",絵の具、ペンキ、インク
 dida,caixa d'água,Construção,,,water tank,Construction,tanque de agua,貯水タンク
-vopahi,arquitetura,Profissões,vopa,som ou saber de arquiteto,architecture,Professions,arquitectura,建築（学）
+disosekihi,arquitetura,Profissões,diso,casa + desenho + saber,architecture,Professions,arquitectura,建築（学）
 vopohi,mecânica,Profissões,vopo,som ou saber de mecânico,mechanics,Professions,mecánica,整備技術
 aisesi,filtro,Ação abstrata,aise,,filter,Abstract action,filtro,フィルター
 pruka,picante,Sentidos,,,spicy,Senses,picante,辛い
@@ -6407,7 +6407,7 @@ velu,fiapo,Fios,,,lint,Threads,pelusa,糸くず
 vulo,anel,Joias,,,ring,Jewelry,anillo,指輪
 voli,saco,Bolsas e bandeiras,,,sack,Bags,"saco, costal",袋
 visa,caldeirão,Objetos,,,cauldron,Objects,caldero,大釜
-vumo,prática,Trabalho,,,practice,Work,práctica,練習、実践
+egivimo,prática,Trabalho,egi,de novo + trabalho,practice,Work,práctica,練習、実践
 gero,refrão,Canção,,,"chorus, refrain",Song,estribillo,サビ、リフレイン
 giru,estrofe,Canção,,,stanza,Song,estrofa,節（歌の）
 garo,"cantor, cantora",Quem faz música,,,singer,Music makers,cantante,歌手
@@ -6477,9 +6477,9 @@ kosabi,"tradutor, tradutora, intérprete",Documentos,kosa,pessoa da tradução,"
 kigibi,"narrador, narradora",Publicação,kigi,pessoa do relato,narrator,Publishing,"narrador, narradora",語り手、ナレーター
 bavibi,"observador, observadora, espectador",Ações do corpo,bavi,pessoa que olha,"observer, spectator",Actions of the body,"observador, observadora, espectador",観察者、見物人
 mulibi,"ativista, manifestante",Política,muli,pessoa do protesto,"activist, protester",Politics,"activista, manifestante",活動家、抗議する人
-lapobi,"racista, preconceituoso",Convivência,lapo,pessoa do preconceito,"racist, prejudiced",Living together,"racista, prejuicioso",人種差別主義者、偏見のある人
+atukimebi,"racista, preconceituoso",Convivência,atu,antes + ideia + pessoa,"racist, prejudiced",Living together,"racista, prejuicioso",人種差別主義者、偏見のある人
 magofi,"homossexual, gay, lésbica",Impulsos,mago,atração pelo igual,"homosexual, gay, lesbian",Drives,"homosexual, gay, lesbiana",同性愛の
-dezu,berço,Pessoas,,,"cradle, crib",People,cuna,ゆりかご、ベビーベッド
+betaduse,berço,Pessoas,beta,bebê + cama,"cradle, crib",People,cuna,ゆりかご、ベビーベッド
 kisosi,"selo de carta, selo",Documentos,kiso,peça da carta,"postage stamp, stamp",Documents,"estampilla, sello postal",切手
 vasosi,lâmina,Objetos,vaso,a peça da faca,blade,Objects,"cuchilla, hoja",刃
 pasovi,"minerar, garimpar",Metais,paso,tirar o metal,to mine,Metals,"minar, extraer mineral",採掘する
@@ -8089,9 +8089,9 @@ vakusi,vitamina batida,Refeições,vaku,objeto de liquidificador,smoothie,Meals,
 uxibati,ressaca,Sintomas,uxiba,momento de bêbado,hangover,Symptoms,resaca,二日酔い
 oviroti,velório,Celebrações,oviro,momento de morto,"wake, funeral vigil",Celebrations,velorio,お通夜
 lilabi,"noiva (no casamento), noivo (no casamento)",Laços,lila,pessoa de casamento,"bride, groom",Bonds,"novia (en la boda), novio (en la boda)",花嫁、花婿
-lige pa lila,lua de mel,Celebrações,,,honeymoon,Celebrations,luna de miel,新婚旅行
+liga pa lila,lua de mel,Celebrações,,,honeymoon,Celebrations,luna de miel,新婚旅行
 kusevulo,aliança de casamento,Celebrações,kuse,contrato + anel,wedding ring,Celebrations,"anillo de boda, alianza",結婚指輪
-legusi,caixão,Celebrações,legu,objeto de funeral,coffin,Celebrations,ataúd,ひつぎ
+lugusi,caixão,Celebrações,lugu,funeral + coisa,coffin,Celebrations,ataúd,ひつぎ
 vatesu,limpador de para-brisa,Partes do carro,vate,pequeno objeto de para-brisa,windshield wiper,Car parts,limpiaparabrisas,ワイパー
 vidosoka,retrovisor,Partes do carro,vido,carro + espelho,rearview mirror,Car parts,espejo retrovisor,バックミラー
 izesu,macaco hidráulico,Mecânica,,,car jack,Mechanics,gato hidráulico,ジャッキ
@@ -8381,7 +8381,7 @@ avixuhi,sarcasmo,Modo de dizer,avixu,som de afiado,sarcasm,Ways of saying,sarcas
 efofe,dilema,Palíndromos,,preferir e preterir,dilemma,Palindromes,dilema,板挟み
 olixovi,abençoar,O sagrado,olixo,ação de bênção,to bless,The sacred,bendecir,祝福する
 oxilovi,amaldiçoar,O sagrado,oxilo,ação de maldição,to curse,The sacred,maldecir,呪う
-legavi,batizar,O sagrado,lega,ação de batizado,to baptize,The sacred,bautizar,洗礼をほどこす
+logevi,batizar,O sagrado,loge,batizado + ação,to baptize,The sacred,bautizar,洗礼をほどこす
 herivi,chantagear,Crime,heri,ação de segredo,to blackmail,Crime,chantajear,ゆする、脅迫する
 prufovi,"chocar ovos, botar ovo",Animais,prufo,ação de ovo,"to lay eggs, to hatch eggs",Animals,"poner huevos, empollar huevos",卵を産む、卵を温める
 deyovi,"colidir, bater o carro",Viagem,deyo,ação de acidente,"to collide, to crash into",Travel,"chocar, colisionar",衝突する

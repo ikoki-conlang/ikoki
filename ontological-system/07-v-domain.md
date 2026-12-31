@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ Making and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vapa* general (military) | *vape* captain | *vapi* nurse |  | *vapu* guard, bodyguard |
-| **E** | *vepa* surgeon | *vepe* psychologist | *vepi* police officer, police | *vepo* pharmacist | *vepu* nanny |
-| **I** | *vipa* engineer | *vipe* lawyer | *vipi* employee | *vipo* accountant | *vipu* secretary |
-| **O** | *vopa* architect | *vope* bricklayer | *vopi* carpenter | *vopo* mechanic | *vopu* painter |
-| **U** | *vupa* farmer | *vupe* soldier | *vupi* shepherd | *vupo* hunter | *vupu* cleaner, janitor |
+| **A** | *vapa* general (military) |  | *vapi* nurse |  | *vapu* guard, bodyguard |
+| **E** |  | *vepe* psychologist | *vepi* police officer, police | *vepo* pharmacist |  |
+| **I** | *vipa* engineer |  | *vipi* employee |  | *vipu* secretary |
+| **O** |  | *vope* bricklayer |  | *vopo* mechanic |  |
+| **U** | *vupa* farmer | *vupe* soldier | *vupi* shepherd |  | *vupu* cleaner, janitor |
 
-**Longer words:** *vapivi* to nurse, nursing, *vepikopi* police report, *vipahi* engineering, *vipevi* to practice law, *vopahi* architecture, *vopeba* foreman, *vopohi* mechanics, *vupeba* veteran, *vupovi* to hunt.
+**Longer words:** *vapivi* to nurse, nursing, *vepikopi* police report, *vipahi* engineering, *vopeba* foreman, *vopohi* mechanics, *vupeba* veteran, *vupevoma* captain.
 
 ## V-T: Car parts
 
@@ -96,13 +96,13 @@ Making and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vama* industry | *vame* headquarters | *vami* worker, pawn | *vamo* branch office | *vamu* franchise |
-| **E** |  | *veme* master | *vemi* company | *vemo* helper | *vemu* apprentice |
-| **I** | *vima* work (of a creator) | *vime* project | *vimi* service | *vimo* work, job | *vimu* task |
+| **A** | *vama* industry |  | *vami* worker, pawn |  | *vamu* franchise |
+| **E** |  | *veme* master | *vemi* company | *vemo* helper |  |
+| **I** | *vima* work (of a creator) |  | *vimi* service | *vimo* work, job | *vimu* task |
 | **O** | *voma* boss | *vome* management |  | *vomo* crew, class | *vomu* party (group of adventurers) |
-| **U** | *vuma* mastery | *vume* team | *vumi* profession, trade | *vumo* practice | *vumu* learning |
+| **U** | *vuma* mastery | *vume* team | *vumi* profession, trade |  | *vumu* learning |
 
-**Longer words:** *vimevi* to plan, *vimivi* to serve, *vumeda* guild, *vumegube* relay race, relay.
+**Longer words:** *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vimivi* to serve, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimoplikebi* apprentice, *vumeda* guild, *vumegube* relay race, relay.
 
 ## V-G: Military
 
@@ -158,7 +158,7 @@ Making and form.
 | **O** | *vosa* bowl |  | *vosi* plate, dish | *voso* chopsticks | *vosu* machine |
 | **U** |  | *vuse* spoon | *vusi* fork | *vuso* box | *vusu* toothpick |
 
-**Longer words:** *vasesa* barrel, *vasiki* tableware, crockery, *vasiri* tulip, *vasisa* mug, *vasosi* blade, *vasosu* pocketknife, *vasusi* lid, *vesasa* pitcher, jug, *visesa* colander, *visesi* kitchen utensil, *visesu* pressure cooker, *vosisa* dishwasher, *vosise* platter, serving dish, *vosisi* soup plate, *vosudi* engine room, *vusesa* ladle, *vusiki* cutlery, *vusoki* container, *vusosa* crate.
+**Longer words:** *vasesa* barrel, *vasiki* tableware, crockery, *vasiri* tulip, *vasisa* mug, *vasoberi* surgeon, *vasosi* blade, *vasosu* pocketknife, *vasusi* lid, *vesasa* pitcher, jug, *visesa* colander, *visesi* kitchen utensil, *visesu* pressure cooker, *vosisa* dishwasher, *vosise* platter, serving dish, *vosisi* soup plate, *vosudi* engine room, *vusesa* ladle, *vusiki* cutlery, *vusoki* container, *vusosa* crate.
 
 ## V-F: Job roles
 

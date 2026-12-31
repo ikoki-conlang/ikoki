@@ -681,9 +681,9 @@
 | Word | English |
 |---|---|
 | lote | to stay as a guest |
-| lotu | to drop by |
-| loti | to visit |
-| lota | to host |
+| lutu | to drop by |
+| luti | to visit |
+| luta | to host |
 
 ## Actions, with others
 
@@ -1159,16 +1159,16 @@
 | Word | English |
 |---|---|
 | lava | career |
-| lave | promotion (at work) |
+| vimodosa | promotion (at work) |
 | lavi | job, employment |
-| lavo | odd job, gig |
+| agavimo | odd job, gig |
 | lavu | unemployment |
-| leva | partnership |
+| vemidovu | partnership |
 | leve | investment |
-| levi | business, deal |
+| livi | business, deal |
 | levo | proposal |
-| levu | breakup, rupture |
-| levivi | to negotiate |
+| luvu | breakup, rupture |
+| livivi | to negotiate |
 | levovi | to propose |
 
 ## Celebrations
@@ -1176,26 +1176,26 @@
 | Word | English |
 |---|---|
 | laga | Christmas |
-| lage | New Year |
+| tonugemi | New Year |
 | lagi | celebration |
-| lago | Easter |
+| prufogemi | Easter |
 | lagu | All Souls' Day |
-| lega | baptism |
+| loge | baptism |
 | lege | graduation (ceremony) |
-| legi | ceremony |
+| lugi | ceremony |
 | lego | farewell |
-| legu | funeral |
-| lige | vacation, time off |
+| lugu | funeral |
+| liga | vacation, time off |
 | ligi | holiday |
-| loga | congratulations |
-| logi | greeting |
-| logu | condolences |
+| luga | congratulations |
+| ligu | greeting |
+| logo | condolences |
 | pogihi | fireworks |
 | boviti | parade |
 | oviroti | wake, funeral vigil |
-| lige pa lila | honeymoon |
+| liga pa lila | honeymoon |
 | kusevulo | wedding ring |
-| legusi | coffin |
+| lugusi | coffin |
 | eprisi | decoration, ornament |
 | gamuvi | to toast, to make a toast |
 
@@ -3038,23 +3038,23 @@
 | Word | English |
 |---|---|
 | lada | federation |
-| lade | foundation |
+| akrivemi | foundation |
 | ladi | entity |
-| lado | club |
+| nusodiso | club |
 | ladu | committee |
-| leda | nation |
+| lida | nation |
 | lede | population |
-| ledi | community |
+| lodo | community |
 | ledo | tribe |
-| lide | immigrant |
+| dabeplasibi | immigrant |
 | lidi | inhabitant |
 | lidu | native |
 | lode | collective |
-| lodi | civilian, civil |
+| dobibito | civilian, civil |
 | luda | owner |
-| lude | tenant |
+| disokusebi | tenant |
 | ludi | resident (of a place) |
-| ludo | lodger, hotel guest |
+| lotebi | lodger, hotel guest |
 | ludu | refugee |
 
 ## Guardianship
@@ -3953,7 +3953,7 @@
 | Word | English |
 |---|---|
 | bira | birth |
-| bire | childhood |
+| biri | childhood |
 | biro | life |
 | birovi | to live |
 | bero | youth |
@@ -3991,22 +3991,22 @@
 
 | Word | English |
 |---|---|
-| lape | treatment (of others) |
+| lapa | treatment (of others) |
 | lapi | coexistence, living together |
-| lapo | prejudice |
+| atukime | prejudice |
 | lapu | discrimination |
 | lepe | transparency |
-| lepi | conduct |
+| lipi | conduct |
 | lepo | hypocrisy |
 | lira | intimacy, privacy |
 | lope | compassion |
-| lopi | sensitivity |
+| lupi | sensitivity |
 | lopo | coldness (of feeling) |
 | lupa | liberation |
-| lupo | repression |
+| lipu | repression |
 | lupu | slavery |
 | lupavi | to free |
-| lapobi | racist, prejudiced |
+| atukimebi | racist, prejudiced |
 | busovi | to shake hands, handshake |
 | kurovi | to tease, to prank |
 | ehevi | to mock, to make fun of |
@@ -6992,7 +6992,7 @@
 | betu | sir, gentleman |
 | bite | teenager |
 | bitu | people, folks |
-| dezu | cradle, crib |
+| betaduse | cradle, crib |
 | batu | toddler |
 | emobi | beggar |
 
@@ -7459,35 +7459,35 @@
 | Word | English |
 |---|---|
 | vapa | general (military) |
-| vape | captain |
+| vupevoma | captain |
 | vepi | police officer, police |
 | vupe | soldier |
 | vapu | guard, bodyguard |
-| vepa | surgeon |
+| vasoberi | surgeon |
 | vepe | psychologist |
 | vapi | nurse |
 | vepo | pharmacist |
-| vepu | nanny |
+| betaplavebi | nanny |
 | vipa | engineer |
-| vipe | lawyer |
+| bamobi | lawyer |
 | vipi | employee |
-| vipo | accountant |
+| nokibi | accountant |
 | vipu | secretary |
-| vopa | architect |
+| disosekibi | architect |
 | vope | bricklayer |
-| vopi | carpenter |
+| pabebi | carpenter |
 | vopo | mechanic |
-| vopu | painter |
+| sevubi | painter |
 | vupa | farmer |
 | voke | fisherman |
 | vupi | shepherd |
-| vupo | hunter |
+| prodaplidobi | hunter |
 | vupu | cleaner, janitor |
-| vupovi | to hunt |
-| vipevi | to practice law |
+| prodaplido | to hunt |
+| bamobivi | to practice law |
 | vopeba | foreman (construction) |
 | vipahi | engineering |
-| vopahi | architecture |
+| disosekihi | architecture |
 | vopohi | mechanics |
 | vupeba | veteran |
 | dupebi | manufacturer, maker |
@@ -7659,19 +7659,19 @@
 |---|---|
 | lilu | spouse, husband, wife |
 | lala | boyfriend, girlfriend |
-| lale | companion |
-| lalo | neighbor |
+| lole | companion |
+| disodelabi | neighbor |
 | lalu | guest |
-| lela | leader |
+| nusovoma | leader |
 | lele | business partner, partner |
-| leli | colleague |
+| luli | colleague |
 | lelo | member |
-| lelu | follower, subscriber |
+| edobi | follower, subscriber |
 | lila | marriage, wedding |
-| lile | relationship |
+| mesidovu | relationship |
 | lili | acquaintance |
-| lilo | meeting, date |
-| loli | rival |
+| lulu | meeting, date |
+| ufabito | rival |
 | irbidi | hiding place |
 | adivi | arrival |
 | akrisi | gift, present |
@@ -8761,7 +8761,7 @@
 | lezisu | superstition |
 | olixovi | to bless |
 | oxilovi | to curse |
-| legavi | to baptize |
+| logevi | to baptize |
 
 ## The self
 
@@ -9372,7 +9372,7 @@
 | veme | master |
 | vufa | board of directors |
 | vome | management |
-| vime | project |
+| vimokapo | project |
 | voma | boss |
 | vemi | company |
 | vimo | work, job |
@@ -9384,13 +9384,13 @@
 | vomo | crew, class |
 | vumu | learning |
 | vimu | task |
-| vemu | apprentice |
-| vimevi | to plan |
-| vame | headquarters |
-| vamo | branch office |
+| vimoplikebi | apprentice |
+| vimokapovi | to plan |
+| vemibosa | headquarters |
+| vemiboli | branch office |
 | vamu | franchise |
 | vimivi | to serve |
-| vumo | practice |
+| egivimo | practice |
 | yapisi | line (of people), queue |
 | yapivi | to line up, to queue |
 | ponivi | to stack, to pile up |

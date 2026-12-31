@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,12 +40,13 @@ Links and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *lape* treatment | *lapi* coexistence | *lapo* prejudice | *lapu* discrimination |
-| **E** |  | *lepe* transparency | *lepi* conduct | *lepo* hypocrisy | *lepu* to betray |
-| **O** |  | *lope* compassion | *lopi* sensitivity | *lopo* coldness |  |
-| **U** | *lupa* liberation |  |  | *lupo* repression | *lupu* slavery |
+| **A** | *lapa* treatment (of others) |  | *lapi* coexistence, living together |  | *lapu* discrimination |
+| **E** |  | *lepe* transparency |  | *lepo* hypocrisy | *lepu* to betray |
+| **I** |  |  | *lipi* conduct |  | *lipu* repression |
+| **O** |  | *lope* compassion |  | *lopo* coldness (of feeling) |  |
+| **U** | *lupa* liberation |  | *lupi* sensitivity |  | *lupu* slavery |
 
-**Longer words:** *lapobi* racist, *lupavi* to free.
+**Longer words:** *lupavi* to free.
 
 ## L-T: Visits
 
@@ -54,7 +55,10 @@ Links and time.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lata* accommodation | *late* stay | *lati* visit |  | *latu* quick visit |
-| **O** | *lota* to host | *lote* to stay as a guest | *loti* to visit |  | *lotu* to drop by |
+| **O** |  | *lote* to stay as a guest |  |  |  |
+| **U** | *luta* to host |  | *luti* to visit |  | *lutu* to drop by |
+
+**Longer words:** *lotebi* lodger, hotel guest.
 
 ## L-K: Context
 
@@ -98,12 +102,13 @@ Links and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laga* Christmas | *lage* New Year | *lagi* celebration | *lago* Easter | *lagu* All Souls' Day |
-| **E** | *lega* baptism | *lege* graduation | *legi* ceremony | *lego* farewell | *legu* funeral |
-| **I** |  | *lige* vacation | *ligi* holiday |  |  |
-| **O** | *loga* congratulations |  | *logi* greeting |  | *logu* condolences |
+| **A** | *laga* Christmas |  | *lagi* celebration |  | *lagu* All Souls' Day |
+| **E** |  | *lege* graduation (ceremony) |  | *lego* farewell |  |
+| **I** | *liga* vacation, time off |  | *ligi* holiday |  | *ligu* greeting |
+| **O** |  | *loge* baptism |  | *logo* condolences |  |
+| **U** | *luga* congratulations |  | *lugi* ceremony |  | *lugu* funeral |
 
-**Longer words:** *legavi* to baptize, *legevi* to graduate, *legusi* coffin.
+**Longer words:** *legevi* to graduate, *logevi* to baptize, *lugusi* coffin.
 
 
 ## L-V: Career
@@ -112,10 +117,12 @@ Links and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lava* career | *lave* promotion | *lavi* job | *lavo* odd job | *lavu* unemployment |
-| **E** | *leva* partnership | *leve* investment | *levi* business | *levo* proposal | *levu* breakup |
+| **A** | *lava* career |  | *lavi* job, employment |  | *lavu* unemployment |
+| **E** |  | *leve* investment |  | *levo* proposal |  |
+| **I** |  |  | *livi* business, deal |  |  |
+| **U** |  |  |  |  | *luvu* breakup, rupture |
 
-**Longer words:** *levivi* to negotiate, *levovi* to propose.
+**Longer words:** *levovi* to propose, *livivi* to negotiate.
 
 ## L-R: Reproduction
 
@@ -170,11 +177,11 @@ Links and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lada* federation | *lade* foundation | *ladi* entity | *lado* club | *ladu* committee |
-| **E** | *leda* nation | *lede* population | *ledi* community | *ledo* tribe |  |
-| **I** |  | *lide* immigrant | *lidi* inhabitant |  | *lidu* native |
-| **O** |  | *lode* collective | *lodi* civilian |  |  |
-| **U** | *luda* owner | *lude* tenant | *ludi* resident | *ludo* lodger | *ludu* refugee |
+| **A** | *lada* federation |  | *ladi* entity |  | *ladu* committee |
+| **E** |  | *lede* population |  | *ledo* tribe |  |
+| **I** | *lida* nation |  | *lidi* inhabitant |  | *lidu* native |
+| **O** |  | *lode* collective |  | *lodo* community |  |
+| **U** | *luda* owner |  | *ludi* resident (of a place) |  | *ludu* refugee |
 
 ## L-L: Relationships
 
@@ -182,10 +189,11 @@ Links and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lala* boyfriend | *lale* companion |  | *lalo* neighbor | *lalu* guest |
-| **E** | *lela* leader | *lele* business partner | *leli* colleague | *lelo* member | *lelu* follower |
-| **I** | *lila* marriage | *lile* relationship | *lili* acquaintance | *lilo* meeting | *lilu* spouse |
-| **O** |  |  | *loli* rival |  |  |
+| **A** | *lala* boyfriend, girlfriend |  |  |  | *lalu* guest |
+| **E** |  | *lele* business partner, partner |  | *lelo* member |  |
+| **I** | *lila* marriage, wedding |  | *lili* acquaintance |  | *lilu* spouse, husband, wife |
+| **O** |  | *lole* companion |  |  |  |
+| **U** |  |  | *luli* colleague |  | *lulu* meeting, date |
 
 **Longer words:** *lilabi* bride, groom.
 

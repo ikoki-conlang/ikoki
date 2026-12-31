@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ _バージョン0.059b_
 | **O** | *noka* 千の位 | *noke* 百の位 | *noki* 数 | *noko* 十の位 | *noku* 数字（一桁） |
 | **U** |  | *nuke* 一人前 |  | *nuko* 一切れ | *nuku* ひとつまみ |
 
-**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する。
+**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士。
 
 ## N-B：経済
 
@@ -147,7 +147,7 @@ _バージョン0.059b_
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 | *nuse* 一そろい、集まり |  | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusokime* 社会主義。
+**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusodiso* クラブ、*nusokime* 社会主義、*nusovoma* リーダー。
 
 ## N-F：数学
 

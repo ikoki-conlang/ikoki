@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.059b_
+_Version 0.060a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -71,7 +71,7 @@ Quantity and knowledge.
 | **O** | *noka* thousands | *noke* hundreds | *noki* number | *noko* tens | *noku* digit |
 | **U** |  | *nuke* portion |  | *nuko* slice | *nuku* pinch |
 
-**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate.
+**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant.
 
 ## N-B: Economy
 
@@ -147,7 +147,7 @@ Quantity and form.
 | **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
 | **U** | *nusa* crowd | *nuse* set |  | *nuso* group | *nusu* individual |
 
-**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusokime* socialism.
+**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusodiso* club, *nusokime* socialism, *nusovoma* leader.
 
 ## N-F: Mathematics
 

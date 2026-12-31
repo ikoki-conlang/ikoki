@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.059b_
+_Versión 0.060a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Tiempo y cantidad.
 | **O** | *tona* hora | *tone* mañana (parte del día) | *toni* el presente, el ahora | *tono* siglo | *tonu* año |
 | **U** |  | *tune* mes | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palabras más largas:** *tanosodi* fin de semana, *tenikeyi* arqueología, *tenira* dinosaurio, *tinevade* viaje en el tiempo, *tonesu* rocío, *tunename* cuota mensual, mensualidad.
+**Palabras más largas:** *tanosodi* fin de semana, *tenikeyi* arqueología, *tenira* dinosaurio, *tinevade* viaje en el tiempo, *tonesu* rocío, *tonugemi* Año Nuevo, *tunename* cuota mensual, mensualidad.
 
 ## T-D: Clima y estaciones
 

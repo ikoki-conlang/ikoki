@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.059b_
+_Versão 0.060a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabebeha* epidemia, *dabegeru* hino nacional, hino, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabebeha* epidemia, *dabegeru* hino nacional, hino, *dabeplasibi* imigrante, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -166,7 +166,7 @@ Lugar e forma.
 | **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
 | **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *disasa* arranha-céu, *disobi* mordomo, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dusesa* beliche.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dusesa* beliche.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -250,7 +250,7 @@ Lugar e altura.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daza* armário | *daze* guarda-roupa | *dazi* estante | *dazo* prateleira | *dazu* gaveta |
-| **E** | *deza* colchão | *deze* manta, cobertor | *dezi* lençol | *dezo* travesseiro | *dezu* berço |
+| **E** | *deza* colchão | *deze* manta, cobertor | *dezi* lençol | *dezo* travesseiro |  |
 | **I** |  |  | *dizi* destino da alma |  |  |
 
 **Palavras maiores:** *dazusa* cômoda, *dazusu* criado-mudo, *dezesa* edredom, *dezosi* fronha, *dezosu* almofada.

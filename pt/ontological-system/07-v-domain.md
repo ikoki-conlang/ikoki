@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.059b_
+_Versão 0.060a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ Fazer e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vapa* general | *vape* capitão | *vapi* enfermeiro, enfermeira |  | *vapu* guarda, vigia |
-| **E** | *vepa* cirurgião | *vepe* psicólogo | *vepi* policial, polícia | *vepo* farmacêutico | *vepu* babá |
-| **I** | *vipa* engenheiro | *vipe* advogado | *vipi* funcionário | *vipo* contador | *vipu* secretário |
-| **O** | *vopa* arquiteto | *vope* pedreiro | *vopi* carpinteiro | *vopo* mecânico | *vopu* pintor |
-| **U** | *vupa* fazendeiro | *vupe* soldado | *vupi* pastor, de ovelhas | *vupo* caçador | *vupu* faxineiro |
+| **A** | *vapa* general |  | *vapi* enfermeiro, enfermeira |  | *vapu* guarda, vigia |
+| **E** |  | *vepe* psicólogo | *vepi* policial, polícia | *vepo* farmacêutico |  |
+| **I** | *vipa* engenheiro |  | *vipi* funcionário |  | *vipu* secretário |
+| **O** |  | *vope* pedreiro |  | *vopo* mecânico |  |
+| **U** | *vupa* fazendeiro | *vupe* soldado | *vupi* pastor, de ovelhas |  | *vupu* faxineiro |
 
-**Palavras maiores:** *vapivi* cuidar de doente, enfermagem, *vepikopi* boletim de ocorrência, *vipahi* engenharia, *vipevi* advogar, *vopahi* arquitetura, *vopeba* mestre de obras, *vopohi* mecânica, *vupeba* veterano, *vupovi* caçar.
+**Palavras maiores:** *vapivi* cuidar de doente, enfermagem, *vepikopi* boletim de ocorrência, *vipahi* engenharia, *vopeba* mestre de obras, *vopohi* mecânica, *vupeba* veterano, *vupevoma* capitão.
 
 ## V-T: Partes do carro
 
@@ -96,13 +96,13 @@ Fazer e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vama* indústria | *vame* matriz de empresa | *vami* trabalhador, peão | *vamo* filial | *vamu* franquia |
-| **E** |  | *veme* mestre | *vemi* empresa | *vemo* ajudante | *vemu* aprendiz |
-| **I** | *vima* obra | *vime* projeto | *vimi* serviço | *vimo* trabalho | *vimu* tarefa |
+| **A** | *vama* indústria |  | *vami* trabalhador, peão |  | *vamu* franquia |
+| **E** |  | *veme* mestre | *vemi* empresa | *vemo* ajudante |  |
+| **I** | *vima* obra |  | *vimi* serviço | *vimo* trabalho | *vimu* tarefa |
 | **O** | *voma* chefe | *vome* gestão |  | *vomo* turma | *vomu* grupo de aventura |
-| **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício | *vumo* prática | *vumu* aprendizado |
+| **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício |  | *vumu* aprendizado |
 
-**Palavras maiores:** *vimevi* planejar, *vimivi* servir, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
+**Palavras maiores:** *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimoplikebi* aprendiz, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
 
 ## V-G: Militar
 
@@ -158,7 +158,7 @@ Fazer e forma.
 | **O** | *vosa* tigela |  | *vosi* prato | *voso* hashi, pauzinhos de comer | *vosu* máquina |
 | **U** |  | *vuse* colher | *vusi* garfo | *vuso* caixa | *vusu* palito de dente |
 
-**Palavras maiores:** *vasesa* barril, *vasiki* louça, *vasiri* tulipa, *vasisa* caneca, *vasosi* lâmina, *vasosu* canivete, *vasusi* tampa, *vesasa* jarra, *visesa* escorredor, *visesi* utensílio de cozinha, *visesu* panela de pressão, *vosisa* lava-louças, *vosise* travessa, *vosisi* prato fundo, *vosudi* casa de máquinas, *vusesa* concha, *vusiki* talher, *vusoki* recipiente, *vusosa* caixote.
+**Palavras maiores:** *vasesa* barril, *vasiki* louça, *vasiri* tulipa, *vasisa* caneca, *vasoberi* cirurgião, *vasosi* lâmina, *vasosu* canivete, *vasusi* tampa, *vesasa* jarra, *visesa* escorredor, *visesi* utensílio de cozinha, *visesu* panela de pressão, *vosisa* lava-louças, *vosise* travessa, *vosisi* prato fundo, *vosudi* casa de máquinas, *vusesa* concha, *vusiki* talher, *vusoki* recipiente, *vusosa* caixote.
 
 ## V-F: Funções
 

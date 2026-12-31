@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.059b_
+_バージョン0.060a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ _バージョン0.059b_
 | **O** | *tona* 時間（一時間） | *tone* 朝 | *toni* 現在 | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
 
-**もっと長い単語：** *tanosodi* 週末、*tenikeyi* 考古学、*tenira* 恐竜、*tinevade* 時間旅行、タイムトラベル、*tonesu* 露、朝露、*tunename* 月謝。
+**もっと長い単語：** *tanosodi* 週末、*tenikeyi* 考古学、*tenira* 恐竜、*tinevade* 時間旅行、タイムトラベル、*tonesu* 露、朝露、*tonugemi* 正月、新年、*tunename* 月謝。
 
 ## T-D：気候と季節
 

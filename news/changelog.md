@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.060a (December 2026)
+
+People, work, relationships and celebrations are in order.
+
+- **40 new compounds:** *vasoberi* surgeon, *disodelabi* neighbor, *tonugemi* New Year.
+- **People you can guess:** the ending *-bi* on something you already know (*bamobi* lawyer, *pabebi* carpenter, *sevubi* painter).
+- **23 short words** moved to slots with vowels of a single team, such as *luti* to visit, *liga* vacation, *luli* colleague.
+- **Family and ages stay as they were,** with their own key, now written down as the exception to the brick rule.
+
 ## 0.059b (December 2026)
 
 - **Simpler directions.** The words of the three axes are described the way people speak: *ixe* to go right, *eyi* to come back, *ize* to go up, *axu* to go from the right edge to the left edge.

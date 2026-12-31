@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.059b_
+_Versión 0.060a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -127,7 +127,7 @@ Sentimiento y forma.
 | **I** |  |  | *misi* sensación | *miso* molestia | *misu* sufrir |
 | **O** |  |  | *mosi* tensión | *moso* ansiedad |  |
 
-**Palabras más largas:** *misovi* molestar.
+**Palabras más largas:** *mesidovu* relación de pareja, *misovi* molestar.
 
 ## M-D: Cargos y territorios
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.059b_
+_Versión 0.060a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Materia y persona.
 | **A** | *paba* tronco cortado | *pabe* madera |  | *pabo* vara | *pabu* ramita |
 | **E** | *peba* lana | *pebe* algodón | *pebi* fibra |  | *pebu* seda |
 
-**Palabras más largas:** *paberu* termita, *pebudi* capullo (de insecto).
+**Palabras más largas:** *pabebi* carpintero, *paberu* termita, *pebudi* capullo (de insecto).
 
 ## P-M: Materia blanda
 
