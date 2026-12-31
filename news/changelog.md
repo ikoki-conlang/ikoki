@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.066a (December 2026)
+
+Music, instruments and the arts are in order.
+
+- **111 new compounds:** *gorinuso* band, *geyesa* ninth chord, *nusohuko* polyphony.
+- **Up and down:** what rises has *ize* and what falls has *izo* (*izepreku* sharp (music), *izopreku* flat (music), *izetine* accelerando, *izotine* ritardando).
+- **Big and small:** the bigger instrument has *-sa* and the smaller one *-su* (*gugasa* viola, *gugasu* mandolin).
+- **Easy to remember:** *etogori* jazz, *lazegori* pipe organ, *duregori* major mode, *darogori* minor mode.
+- **18 short words and phrases** also changed, such as *gutu* drum, *geye* chord, *geso* style.
+- **Translator:** in Portuguese, playing any instrument is no longer read as touching it; in English, "A minor", "the drums" and "came out" come out right; in Japanese, "素晴らしい" no longer disappears.
+
 ## 0.065a (December 2026)
 
 Time, documents and study are in order.

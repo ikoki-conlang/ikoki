@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Place and knowledge.
 | **I** | *dika* campus |  | *diki* laboratory |  | *diku* booth, cabin |
 | **U** | *duka* passing grade, passing |  |  |  |  |
 
-**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobera* remedial period, second chance, *dakobi* student, college student, *dakobu* junior student, freshman, *dakodave* course, *dakohi* enrollment, *dakoplasi* to enroll, *dakosa* college, *dakova* school dropout, *dukavi* to pass a student.
+**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobera* remedial period, second chance, *dakobi* student, college student, *dakobu* junior student, freshman, *dakodave* course, *dakogori* étude, *dakohi* enrollment, *dakoplasi* to enroll, *dakosa* college, *dakova* school dropout, *dukavi* to pass a student.
 
 ## D-B: City and territory
 
@@ -154,7 +154,7 @@ Place and life.
 | **O** | *dora* sky |  | *dori* leaf |  |  |
 | **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
+**Longer words:** *darihi* landscape, scenery, *darogori* minor mode, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *duregori* major mode, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
 
 ## D-S: Parts of the house
 

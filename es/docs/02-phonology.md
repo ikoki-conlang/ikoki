@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 ## Visión general
 
@@ -27,7 +27,7 @@ El orden de abajo es el orden de los temas. Mira [el sistema ontológico](09-ont
 | **K** | /k/ | oclusiva, fondo de la lengua | sorda | *k* de *sky* | *c* de *casa* | *kahe*, libro |
 | **B** | /b/ | oclusiva, labios | sonora | *b* de *ball* | *b* de *hombre* | *bale*, madre |
 | **M** | /m/ | nasal, labios | sonora | *m* de *moon* | *m* de *mano* | *mera*, esperanza |
-| **G** | /g/ | oclusiva, fondo de la lengua | sonora | *g* de *go*, nunca la de *gem* | *g* de *gato*, nunca la de *gente* | *gori*, música |
+| **G** | /g/ | oclusiva, fondo de la lengua | sonora | *g* de *go*, nunca la de *gem* | *g* de *gatisa*, nunca la de *gente* | *gori*, música |
 | **V** | /v/ | fricativa, labio y dientes | sonora | *v* de *van* | no existe: como una *f* con voz, nunca como la *b* | *vido*, auto, carro |
 | **R** | /ɾ/ | un toque de la lengua | sonora | *tt* del *butter* americano | *r* de *caro* | *proyu*, pan |
 | **S** | /s/ | fricativa, punta de la lengua | sorda | *s* de *sun*, nunca la de *rose* | *s* de *sapu* | *safi*, rojo |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ _バージョン0.065a_
 | **I** | *dika* キャンパス |  | *diki* 研究室、実験室 |  | *diku* ブース |
 | **U** | *duka* 合格点、合格 |  |  |  |  |
 
-**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobera* 補習、再試験、*dakobi* 学生、生徒、*dakobu* 後輩、*dakodave* 講座、コース、*dakohi* 入学手続き、登録、*dakoplasi* 入学手続きをする、登録する、*dakosa* 単科大学、*dakova* 学校中退、*dukavi* 進級させる、合格させる。
+**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobera* 補習、再試験、*dakobi* 学生、生徒、*dakobu* 後輩、*dakodave* 講座、コース、*dakogori* 練習曲、*dakohi* 入学手続き、登録、*dakoplasi* 入学手続きをする、登録する、*dakosa* 単科大学、*dakova* 学校中退、*dukavi* 進級させる、合格させる。
 
 ## D-B：街と領土
 
@@ -154,7 +154,7 @@ _バージョン0.065a_
 | **O** | *dora* 空 |  | *dori* 葉 |  |  |
 | **U** |  | *dure* 太陽 |  | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *darihi* 景色、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doripresi* 葉物野菜、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivavo* くま手、*dorivile* ティーバッグ、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durevubo* キャップ、*durori* マス（魚）。
+**もっと長い単語：** *darihi* 景色、*darogori* 短調、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doripresi* 葉物野菜、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivavo* くま手、*dorivile* ティーバッグ、*duregori* 長調、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durevubo* キャップ、*durori* マス（魚）。
 
 ## D-S：家の部分
 

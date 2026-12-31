@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Lugar e conhecimento.
 | **I** | *dika* campus |  | *diki* laboratório |  | *diku* cabine |
 | **U** | *duka* aprovação na escola |  |  |  |  |
 
-**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobera* recuperação na escola, *dakobi* estudante, *dakobu* calouro, novato da escola, kouhai, *dakodave* curso, *dakohi* matrícula, inscrição, *dakoplasi* matricular, inscrever, *dakosa* faculdade, *dakova* evasão escolar, *dukavi* aprovar o aluno.
+**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobera* recuperação na escola, *dakobi* estudante, *dakobu* calouro, novato da escola, kouhai, *dakodave* curso, *dakogori* estudo musical, *dakohi* matrícula, inscrição, *dakoplasi* matricular, inscrever, *dakosa* faculdade, *dakova* evasão escolar, *dukavi* aprovar o aluno.
 
 ## D-B: Cidade e território
 
@@ -154,7 +154,7 @@ Lugar e vida.
 | **O** | *dora* céu |  | *dori* folha |  |  |
 | **U** |  | *dure* sol |  | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *darihi* paisagem, *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doripresi* verdura, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivavo* ancinho, rastelo, *dorivile* sachê de chá, sachê, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durevubo* boné, *durori* truta.
+**Palavras maiores:** *darihi* paisagem, *darogori* modo menor, *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doripresi* verdura, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivavo* ancinho, rastelo, *dorivile* sachê de chá, sachê, *duregori* modo maior, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durevubo* boné, *durori* truta.
 
 ## D-S: Partes da casa
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Matter and person.
 | **E** |  | *pebe* cotton |  |  |  |
 | **I** | *piba* rod, stick |  |  |  |  |
 
-**Longer words:** *pabebi* carpenter, *paberu* termite, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
+**Longer words:** *pabebi* carpenter, *pabepuze* oboe, *paberu* termite, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
 
 ## P-M: Soft matter
 
@@ -157,7 +157,7 @@ Matter and form.
 | **E** |  |  |  | *peso* copper |  |
 | **O** |  |  |  |  | *posu* gold |
 
-**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
+**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasogori* brass instrument, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy), *posupuze* trumpet.
 
 ## P-F: Cleaning
 

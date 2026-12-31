@@ -603,11 +603,11 @@
 
 | Palabra | Español |
 |---|---|
-| sova | esculpir |
+| savavi | esculpir |
 | sove | pintar (un cuadro) |
-| sovi | hacer arte |
+| kavivi | hacer arte |
 | sovo | grabar (en madera o metal) |
-| sovu | hacer un collage |
+| savuvi | hacer un collage |
 
 ## Acciones de los fluidos
 
@@ -1100,29 +1100,29 @@
 |---|---|
 | gaya | intervalo aumentado |
 | gayaya | superaumentado |
-| gaye | intervalo mayor |
+| gayisa | intervalo mayor |
 | gayi | intervalo musical, intervalo justo |
-| gayo | intervalo menor |
+| gayisu | intervalo menor |
 | gayu | intervalo disminuido |
 | gayuyu | superdisminuido |
-| geya | modo mayor |
-| geyi | tonalidad |
-| geyivi | modular |
-| geyu | modo menor |
+| duregori | modo mayor |
+| goridiso | tonalidad |
+| goridisovi | modular |
+| darogori | modo menor |
 | giya | dominante |
-| giye | mediante |
+| giyasu | mediante |
 | giyi | tónica |
-| giyo | superdominante, submediante |
+| giyusu | superdominante, submediante |
 | giyu | subdominante |
-| goya | acorde de novena |
+| geyesa | acorde de novena |
 | goye | acorde de séptima, tétrada |
-| goyi | acorde |
+| geye | acorde |
 | goyo | tríada |
-| goyu | díada |
+| geyesu | díada |
 | guya | cadencia perfecta |
-| guye | cadencia plagal |
+| guyisu | cadencia plagal |
 | guyi | cadencia |
-| guyo | semicadencia |
+| guyiru | semicadencia |
 | guyu | cadencia rota |
 
 ## Artes visuales
@@ -1132,7 +1132,7 @@
 | sava | escultura |
 | sevu | pintura (la obra) |
 | savi | arte visual |
-| savo | grabado |
+| vasoseki | grabado |
 | savu | collage |
 | sevuvavo | pincel |
 | sevuvoni | lienzo |
@@ -1201,7 +1201,7 @@
 
 | Palabra | Español |
 |---|---|
-| gera | álbum |
+| gerunuso | álbum |
 | geru | canción |
 | gori | música |
 | gero | estribillo |
@@ -1791,14 +1791,14 @@
 |---|---|
 | sala | composición |
 | sali | elemento |
-| sela | unión, junta |
-| seli | mezcla |
-| selivi | mezclar |
+| osusi | unión, junta |
+| silu | mezcla |
+| siluvi | mezclar |
 | sila | volumen |
 | sili | contenido |
-| sola | polímero |
+| solesa | polímero |
 | sole | compuesto químico |
-| soli | enlace químico |
+| keyivela | enlace químico |
 | solo | ion |
 
 ## Comunicación
@@ -1839,7 +1839,7 @@
 | fapi | conocido (que se conoce) |
 | ve pote | oxidado |
 | ve pano | polvoriento |
-| ve seli | híbrido, mezclado |
+| ve silu | híbrido, mezclado |
 
 ## Construcción
 
@@ -4227,31 +4227,31 @@
 |---|---|
 | gaza | redonda (nota musical) |
 | gazaza | cuadrada, nota de ocho tiempos |
-| gaze | blanca (nota musical) |
+| gazasu | blanca (nota musical) |
 | gazi | negra (nota musical) |
-| gazo | corchea |
+| gazisu | corchea |
 | gazu | semicorchea |
 | gazuzu | fusa |
 | gazuzuzu | semifusa |
-| geza | compás cuaternario |
+| gezosa | compás cuaternario |
 | geze | compás ternario |
-| gezi | compás |
+| goritine | compás |
 | gezo | compás binario |
 | giza | tiempo fuerte |
 | gizi | pulso musical, tiempo |
 | gizisi | metrónomo |
-| gizo | contratiempo |
+| gizusi | contratiempo |
 | gizu | tiempo débil |
-| goza | movimiento de una obra |
+| gorisa | movimiento de una obra |
 | goze | sección musical |
-| gozi | período musical |
+| gozosa | período musical |
 | gozo | frase musical |
-| gozu | motivo musical |
+| gozosu | motivo musical |
 | guza | trino |
-| guze | grupeto |
+| guzisu | grupeto |
 | guzi | adorno musical |
 | guzivi | ornamentar |
-| guzo | mordente |
+| guzasu | mordente |
 | guzu | apoyatura |
 
 ## Edificios públicos
@@ -4286,28 +4286,28 @@
 | Palabra | Español |
 |---|---|
 | gaka | iniciativa |
-| gake | planificación |
+| kimedave | planificación |
 | gaki | organización |
 | gakivi | organizar |
-| gako | ejecución |
-| gakovi | ejecutar |
+| guka | ejecución |
+| gukavi | ejecutar |
 | gaku | revisión |
 | gakuvi | revisar |
-| geka | investigación (de un hecho) |
-| gekabi | detective, investigador |
+| herikiyo | investigación (de un hecho) |
+| herikiyobi | detective, investigador |
 | geke | inspección |
-| geki | prueba, test |
-| gekivi | probar (hacer una prueba) |
+| giku | prueba, test |
+| gikuvi | probar (hacer una prueba) |
 | geko | verificación |
 | gekovi | verificar |
 | gika | excelencia |
-| gike | eficiencia |
+| gikisa | eficiencia |
 | giki | desempeño |
-| giko | mediocridad |
-| goka | talento |
-| gokabi | genio |
+| gikisu | mediocridad |
+| luzogaxo | talento |
+| luzogaxobi | genio |
 | goke | habilidad |
-| goki | aptitud |
+| gokesi | aptitud |
 
 ## Ejes del espacio
 
@@ -4776,16 +4776,16 @@
 
 | Palabra | Español |
 |---|---|
-| gesa | lujo |
+| gesesa | lujo |
 | gese | elegancia |
-| gesi | estilo |
-| gesu | descuido (al hacer algo) |
+| geso | estilo |
+| gesesu | descuido (al hacer algo) |
 | gisa | novedad |
-| gise | tendencia |
+| tilodave | tendencia |
 | gisi | moda |
-| giso | costumbre |
+| gasu | costumbre |
 | gisu | desuso |
-| gosa | clásico |
+| goso | clásico |
 | gose | tradicional |
 
 ## Escritura y estudio
@@ -5029,22 +5029,22 @@
 | ga peli | congelarse |
 | ga pilo | derretirse |
 | gaya una | cuarta aumentada, tritono |
-| gaye une | tercera mayor |
+| gayisa une | tercera mayor |
 | gayi inu | octava justa |
 | gayi ono | quinta justa |
-| gayo une | tercera menor |
-| geha una | fa sostenido |
-| gehu enu | si bemol |
-| geya uno | do mayor |
-| geyu anu | la menor |
+| gayisu une | tercera menor |
+| izepreku una | fa sostenido |
+| izopreku enu | si bemol |
+| duregori uno | do mayor |
+| darogori anu | la menor |
 | gi blu | estar loco, estar loca |
 | gi odo | comparecer |
 | tudogeba | bola de nieve |
 | gihi sase | pentagrama |
 | gra diso | mansión |
 | gra duhe | océano |
-| gro gixe | mezzoforte |
-| gro gixo | mezzopiano |
+| gro gixisa | mezzoforte |
+| gro gixisu | mezzopiano |
 | gru pabe | aserrín |
 | gu peli | descongelar |
 | haxu asu | jaque descubierto |
@@ -5197,7 +5197,7 @@
 | oxido vela | cuerda rota |
 | ve bibenesu | estresado |
 | ve dure | soleado |
-| ve goka | talentoso |
+| ve luzogaxo | talentoso |
 | ve lome | cariñoso |
 | ve maga | enamorado |
 | ve masi | de buen humor |
@@ -5431,25 +5431,25 @@
 | Palabra | Español |
 |---|---|
 | gata | ópera |
-| gate | sinfonía |
+| nusogori | sinfonía |
 | gati | pieza musical |
-| gato | sonata |
+| gatisa | sonata |
 | gatu | preludio |
-| geta | polifonía |
+| nusohuko | polifonía |
 | gete | contrapunto |
-| geti | textura musical |
+| vonigori | textura musical |
 | geto | homofonía |
-| getu | monofonía |
+| unohuko | monofonía |
 | gita | música moderna |
-| gite | romanticismo |
+| mesigori | romanticismo |
 | giti | estilo de época |
-| gito | clasicismo |
+| keragori | clasicismo |
 | gitu | barroco |
-| gota | estudio musical |
+| dakogori | estudio musical |
 | gote | balada |
-| goti | miniatura musical |
+| gatisu | miniatura musical |
 | goto | nocturno musical |
-| gotu | berceuse |
+| betageru | berceuse |
 
 ## Fortuna y duración
 
@@ -5916,43 +5916,43 @@
 | Palabra | Español |
 |---|---|
 | gaga | flauta |
-| gage | oboe |
+| pabepuze | oboe |
 | gagi | instrumento de viento |
-| gago | clarinete |
+| gagisu | clarinete |
 | gagu | fagot |
-| gega | trompeta |
+| posupuze | trompeta |
 | gege | trompa |
-| gegi | instrumento de metal |
+| pasogori | instrumento de metal |
 | gego | trombón |
-| gegu | tuba |
+| gegesa | tuba |
 | giga | platillos |
-| gige | redoblante |
+| sasevuso | redoblante |
 | gigi | percusión |
-| gigo | tambor |
+| gutu | tambor |
 | gigu | bombo |
-| goga | órgano de tubos |
+| lazegori | órgano de tubos |
 | goge | piano |
-| gogi | instrumento de teclado |
+| gogesi | instrumento de teclado |
 | gogo | acordeón |
-| gogu | clavecín |
-| gona | arpa |
+| gogesu | clavecín |
+| velagori | arpa |
 | gone | guitarra acústica |
-| goni | instrumento de cuerda pulsada |
+| boxugori | instrumento de cuerda pulsada |
 | gono | guitarra |
-| gena | guitarra eléctrica |
-| gonu | cavaquinho |
-| geni | mandolina |
-| gora | batería (de música) |
+| vikovela | guitarra eléctrica |
+| gonosu | cavaquinho |
+| gugasu | mandolina |
+| gigisa | batería (de música) |
 | gore | teclado (de música) |
 | garu | instrumento musical, instrumento |
 | goro | pandereta |
-| goru | armónica |
+| basegori | armónica |
 | guga | violín |
-| guge | viola |
+| gugasa | viola |
 | gugi | instrumento de cuerdas |
-| gugo | violonchelo |
+| gugisa | violonchelo |
 | gugu | contrabajo |
-| gagosa | saxofón |
+| gagisa | saxofón |
 | gigisu | sonajero, maraca |
 | gene | banyo (el instrumento) |
 | gonesu | púa de guitarra |
@@ -6480,16 +6480,16 @@
 |---|---|
 | gafi | ritmo |
 | gifa | escala cromática |
-| gife | escala diatónica |
+| enudosa | escala diatónica |
 | gifi | escala musical |
-| gifo | escala pentatónica |
+| onodosa | escala pentatónica |
 | gifu | arpegio |
 | gifuvi | arpegiar |
-| gofa | consonancia |
-| gofi | armonía de los sonidos |
-| gofivi | armonizar |
-| gofu | disonancia |
-| gonihi | digitación |
+| osupreku | consonancia |
+| prekunuso | armonía de los sonidos |
+| prekunusovi | armonizar |
+| usopreku | disonancia |
+| boxugorivi | digitación |
 | boxuplebru | puntear (las cuerdas) |
 | gufa | melodía ascendente |
 | gufi | melodía |
@@ -6941,14 +6941,14 @@
 | Palabra | Español |
 |---|---|
 | gana | orquesta |
-| gane | banda (de música) |
+| gorinuso | banda (de música) |
 | gani | conjunto musical |
-| gano | dueto |
+| unigori | dueto |
 | ganu | solo (en música) |
 | gina | rock |
-| gine | samba |
+| gomageru | samba |
 | gini | género musical |
-| gino | jazz |
+| etogori | jazz |
 | ginu | vals |
 | hukonuso | coro (de voces) |
 
@@ -7969,10 +7969,10 @@
 | Palabra | Español |
 |---|---|
 | guna | espectáculo |
-| gune | concierto |
+| gorigemi | concierto |
 | guni | show |
-| guno | ensayo (de una obra) |
-| gunovi | ensayar |
+| gunasu | ensayo (de una obra) |
+| gunasuvi | ensayar |
 | gunu | improvisación |
 | gunuvi | improvisar música |
 
@@ -8231,9 +8231,9 @@
 | Palabra | Español |
 |---|---|
 | gara | director de orquesta |
-| gare | compositor, compositora |
+| goribelu | compositor, compositora |
 | gari | músico |
-| garo | cantante |
+| behibi | cantante |
 | gogebi | pianista |
 | gugabi | violinista |
 
@@ -8816,29 +8816,29 @@
 |---|---|
 | gaxa | presto |
 | gaxaxa | prestissimo |
-| gaxe | allegro |
+| bovagori | allegro |
 | gaxi | moderato |
 | gexo | adagio |
 | gaxu | largo (tempo) |
 | gaxuxu | larghissimo |
-| gexa | accelerando |
-| gexavi | acelerar el tempo |
-| gexi | a tempo |
-| gexu | ritardando |
-| gexuvi | ralentizar el tempo |
+| izetine | accelerando |
+| izetinevi | acelerar el tempo |
+| egitine | a tempo |
+| izotine | ritardando |
+| izotinevi | ralentizar el tempo |
 | gixa | fortissimo |
 | gixaxa | fortississimo |
-| gixe | forte (dinámica) |
+| gixisa | forte (dinámica) |
 | gixi | dinámica musical |
-| gixo | piano (dinámica) |
+| gixisu | piano (dinámica) |
 | gixu | pianissimo |
 | gixuxu | pianississimo |
-| goxa | crescendo |
-| goxu | decrescendo |
+| izehuko | crescendo |
+| izohuko | decrescendo |
 | guxa | staccato |
-| guxe | acento musical |
+| vovapreku | acento musical |
 | guxi | articulación |
-| guxo | tenuto |
+| bevipreku | tenuto |
 | guxu | legato |
 
 ## Teorías de la física
@@ -9270,22 +9270,22 @@
 | Palabra | Español |
 |---|---|
 | gaha | soprano |
-| gahe | contralto |
+| botihuko | contralto |
 | gahi | tipo de voz |
-| gaho | tenor |
+| butehuko | tenor |
 | gahu | voz de bajo |
-| geha | sostenido |
-| gehaha | doble sostenido |
-| gehi | becuadro |
-| gehu | bemol |
-| gehuhu | doble bemol |
+| izepreku | sostenido |
+| izeplizepreku | doble sostenido |
+| egipreku | becuadro |
+| izopreku | bemol |
+| izoplizopreku | doble bemol |
 | giha | sonido agudo |
 | gihi | nota musical |
 | gihivi | afinar (un instrumento) |
 | gihu | sonido grave |
-| goha | clave de sol |
-| gohi | clave de do |
-| gohu | clave de fa |
+| izeveyu | clave de sol |
+| hukoveyu | clave de do |
+| izoveyu | clave de fa |
 | guha | supertónica |
 | guhi | grado de la escala |
 | guhu | nota sensible |

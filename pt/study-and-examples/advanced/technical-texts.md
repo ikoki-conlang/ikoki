@@ -81,7 +81,7 @@
 |---|---|
 | Hu ake kakivi, lo kre kime. | Eu não sei programar, mas eu tenho ideias. |
 | Ba iko keta pu kute. | Eu escrevo um prompt para o agente de IA. |
-| Di aiyo koni, la ba gekivi. | Ele gera o código, e eu testo. |
+| Di aiyo koni, la ba gikuvi. | Ele gera o código, e eu testo. |
 | Kanekoni kokevi. | O programa trava. |
 | Ba afaluvi koki, la opu di pi heki. | Eu copio o bug, e o colo na conversa. |
 | Kute idu koki, la ivu di. | O agente de IA encontra o bug, e o conserta. |
@@ -152,15 +152,15 @@
 | Ba udi uno nihi, ale kire. | Eu perco um por cento, conforme o plano. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
 
-## Harmonia · Gofi
+## Harmonia · Prekunuso
 
 | ikoki | Português |
 |---|---|
-| Uno goyi kre une gihi, lu fe. | Um acorde tem três notas musicais, ou mais. |
-| Sa gihi uno su gihi une, gayi gi gaye une. | De dó até mi, o intervalo é uma terça maior. |
+| Uno geye kre une gihi, lu fe. | Um acorde tem três notas musicais, ou mais. |
+| Sa gihi uno su gihi une, gayi gi gayisa une. | De dó até mi, o intervalo é uma terça maior. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | De dó até sol, o intervalo é uma quinta justa. |
 | Giya adru mosi, la giyi tavo. | A dominante cria tensão, e a tônica resolve. |
-| Gofu hu gi uno uzika: di emo dave. | A dissonância não é um erro: ela pede um caminho. |
+| Usopreku hu gi uno uzika: di emo dave. | A dissonância não é um erro: ela pede um caminho. |
 | Guyu aiha diso, la asu efa desi. | A cadência de engano promete a casa, e abre outra porta. |
 
 ## Sinais e ângulos · Neri

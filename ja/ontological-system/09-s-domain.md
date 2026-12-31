@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -118,13 +118,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* 彫刻 |  | *savi* 視覚芸術 | *savo* 版画 | *savu* コラージュ |
+| **A** | *sava* 彫刻 |  | *savi* 視覚芸術 |  | *savu* コラージュ |
 | **E** | *seva* アニメ | *seve* カートゥーン（西洋アニメ） | *sevi* コミック | *sevo* 漫画 | *sevu* 絵画 |
 | **I** | *siva* コスプレ | *sive* ファンアート | *sivi* 二次創作、同人 | *sivo* 二次創作小説 | *sivu* ミーム（ネットの） |
-| **O** | *sova* 彫刻する | *sove* 絵を描く（絵の具で） | *sovi* 芸術をする | *sovo* 版画を彫る | *sovu* コラージュを作る |
+| **O** |  | *sove* 絵を描く（絵の具で） |  | *sovo* 版画を彫る |  |
 | **U** |  |  |  |  | *suvu* 四コマなどの短い漫画 |
 
-**もっと長い単語：** *sevubi* 塗装工、画家、*sevudi* イーゼル、*sevuvavo* 絵筆、*sevuvoni* カンバス。
+**もっと長い単語：** *savavi* 彫刻する、*savuvi* コラージュを作る、*sevubi* 塗装工、画家、*sevudi* イーゼル、*sevuvavo* 絵筆、*sevuvoni* カンバス。
 
 
 ## S-S：幾何学
@@ -139,7 +139,7 @@ _バージョン0.065a_
 | **O** |  | *sose* 立方体 | *sosi* 角、角度 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sasekoni* バーコード、*saseproda* アナグマ、*sasepruve* しまうま、*saseva* ベクトル、*sasevi* 下線を引く、*sasevoni* 横断幕、帯。
+**もっと長い単語：** *sasekoni* バーコード、*saseproda* アナグマ、*sasepruve* しまうま、*saseva* ベクトル、*sasevi* 下線を引く、*sasevoni* 横断幕、帯、*sasevuso* スネアドラム。
 
 ## S-F：色
 
@@ -186,12 +186,11 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sala* 構成 |  | *sali* 要素 |  |  |
-| **E** | *sela* 接合 |  | *seli* 混合 |  |  |
-| **I** | *sila* 体積 |  | *sili* 中身 |  |  |
-| **O** | *sola* 高分子 | *sole* 化合物 | *soli* 化学結合 | *solo* イオン |  |
+| **A** | *sala* 構成、組成 |  | *sali* 要素 |  |  |
+| **I** | *sila* 体積、音量 |  | *sili* 中身、内容 |  | *silu* 混合、混ぜもの |
+| **O** |  | *sole* 化合物 |  | *solo* イオン |  |
 
-**もっと長い単語：** *selivi* 混ぜる。
+**もっと長い単語：** *siluvi* 混ぜる、*solesa* 高分子。
 
 ## S-X：気体と軽い金属
 

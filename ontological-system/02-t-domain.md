@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -180,7 +180,7 @@ Time and links.
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *teludave* gutter, *teluru* drizzle, *teluvibe* raincoat, *teluvubo* umbrella, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan.
+**Longer words:** *teludave* gutter, *teluru* drizzle, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan.
 
 ## T-X: The future
 

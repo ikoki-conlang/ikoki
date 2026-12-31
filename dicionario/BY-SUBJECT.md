@@ -589,11 +589,11 @@
 
 | Word | English |
 |---|---|
-| sovi | to make art |
+| kavivi | to make art |
 | sovo | to engrave |
-| sovu | to make a collage |
+| savuvi | to make a collage |
 | sove | to paint (a picture) |
-| sova | to sculpt |
+| savavi | to sculpt |
 
 ## Actions of the body
 
@@ -1484,14 +1484,14 @@
 |---|---|
 | sala | composition |
 | sali | element |
-| sela | junction |
-| seli | mixture |
+| osusi | junction |
+| silu | mixture |
 | sila | volume |
 | sili | content |
-| selivi | to mix |
-| sola | polymer |
+| siluvi | to mix |
+| solesa | polymer |
 | sole | chemical compound |
-| soli | chemical bond |
+| keyivela | chemical bond |
 | solo | ion |
 
 ## Condition of things
@@ -1502,7 +1502,7 @@
 | fape | to know (a person or place) |
 | ve pote | rusty |
 | ve pano | dusty |
-| ve seli | hybrid, mixed |
+| ve silu | hybrid, mixed |
 
 ## Construction
 
@@ -2007,27 +2007,27 @@
 | Word | English |
 |---|---|
 | gaza | whole note |
-| gaze | half note |
+| gazasu | half note |
 | gazi | quarter note |
-| gazo | eighth note |
+| gazisu | eighth note |
 | gazu | sixteenth note |
-| geza | quadruple meter |
+| gezosa | quadruple meter |
 | geze | triple meter |
-| gezi | bar (music), measure |
+| goritine | bar (music), measure |
 | gezo | duple meter |
 | giza | downbeat, strong beat |
 | gizi | beat, pulse |
-| gizo | offbeat |
+| gizusi | offbeat |
 | gizu | weak beat |
-| goza | movement (of a work) |
+| gorisa | movement (of a work) |
 | goze | section (music) |
-| gozi | period (music) |
+| gozosa | period (music) |
 | gozo | phrase (music) |
-| gozu | motif |
+| gozosu | motif |
 | guza | trill |
-| guze | turn (ornament) |
+| guzisu | turn (ornament) |
 | guzi | ornament (music) |
-| guzo | mordent |
+| guzasu | mordent |
 | guzu | appoggiatura |
 | guzivi | to ornament |
 | gizisi | metronome |
@@ -2260,17 +2260,17 @@
 | afahu nobe | base interest rate |
 | ilgo nati | revenge trade |
 | gihi sase | musical staff |
-| gaye une | major third |
-| gayo une | minor third |
+| gayisa une | major third |
+| gayisu une | minor third |
 | gayi ono | perfect fifth |
 | gaya una | augmented fourth, tritone |
 | gayi inu | perfect octave |
-| geya uno | C major |
-| geyu anu | A minor |
-| geha una | F sharp |
-| gehu enu | B flat |
-| gro gixe | mezzo-forte |
-| gro gixo | mezzo-piano |
+| duregori uno | C major |
+| darogori anu | A minor |
+| izepreku una | F sharp |
+| izopreku enu | B flat |
+| gro gixisa | mezzo-forte |
+| gro gixisu | mezzo-piano |
 | xi noki | median |
 | kle noki | mode (statistics) |
 | simi ulifa | standard deviation |
@@ -2342,7 +2342,7 @@
 | ve bibenesu | stressed |
 | ve mavu | submissive |
 | ve mavi | domineering |
-| ve goka | talented |
+| ve luzogaxo | talented |
 | ve melo | dependent |
 | ve ivikera | disciplined |
 | ve evati | careless |
@@ -2649,25 +2649,25 @@
 | Word | English |
 |---|---|
 | gata | opera |
-| gate | symphony |
+| nusogori | symphony |
 | gati | piece of music |
-| gato | sonata |
+| gatisa | sonata |
 | gatu | prelude |
-| geta | polyphony |
+| nusohuko | polyphony |
 | gete | counterpoint |
-| geti | musical texture |
+| vonigori | musical texture |
 | geto | homophony |
-| getu | monophony |
+| unohuko | monophony |
 | gita | modern music |
-| gite | Romanticism |
+| mesigori | Romanticism |
 | giti | period style |
-| gito | Classicism |
+| keragori | Classicism |
 | gitu | Baroque |
-| gota | étude |
+| dakogori | étude |
 | gote | ballad |
-| goti | miniature (music) |
+| gatisu | miniature (music) |
 | goto | nocturne |
-| gotu | berceuse |
+| betageru | berceuse |
 
 ## Fortune and duration
 
@@ -2968,29 +2968,29 @@
 | Word | English |
 |---|---|
 | gaya | augmented interval |
-| gaye | major interval |
+| gayisa | major interval |
 | gayi | musical interval, perfect interval |
-| gayo | minor interval |
+| gayisu | minor interval |
 | gayu | diminished interval |
-| geya | major mode |
-| geyi | key (tonality) |
-| geyu | minor mode |
+| duregori | major mode |
+| goridiso | key (tonality) |
+| darogori | minor mode |
 | giya | dominant (music) |
 | giyi | tonic |
 | giyu | subdominant |
-| goya | ninth chord |
+| geyesa | ninth chord |
 | goye | seventh chord |
-| goyi | chord |
+| geye | chord |
 | goyo | triad |
-| goyu | dyad |
+| geyesu | dyad |
 | guya | perfect cadence |
-| guye | plagal cadence |
+| guyisu | plagal cadence |
 | guyi | cadence |
-| guyo | half cadence |
+| guyiru | half cadence |
 | guyu | deceptive cadence |
-| geyivi | to modulate |
-| giye | mediant |
-| giyo | submediant |
+| goridisovi | to modulate |
+| giyasu | mediant |
+| giyusu | submediant |
 | gayaya | doubly augmented |
 | gayuyu | doubly diminished |
 
@@ -3512,41 +3512,41 @@
 | goge | piano |
 | garu | musical instrument |
 | guga | violin |
-| guge | viola |
+| gugasa | viola |
 | gugi | stringed instrument |
-| gugo | cello |
+| gugisa | cello |
 | gugu | double bass |
 | gaga | flute |
-| gage | oboe |
+| pabepuze | oboe |
 | gagi | wind instrument |
-| gago | clarinet |
+| gagisu | clarinet |
 | gagu | bassoon |
-| gega | trumpet |
+| posupuze | trumpet |
 | gege | French horn |
-| gegi | brass instrument |
+| pasogori | brass instrument |
 | gego | trombone |
-| gegu | tuba |
+| gegesa | tuba |
 | giga | cymbals |
-| gige | snare drum |
+| sasevuso | snare drum |
 | gigi | percussion |
-| gigo | drum |
+| gutu | drum |
 | gigu | bass drum |
-| goga | pipe organ |
+| lazegori | pipe organ |
 | gogo | accordion |
-| gogi | keyboard instrument |
-| gogu | harpsichord |
-| gona | harp |
+| gogesi | keyboard instrument |
+| gogesu | harpsichord |
+| velagori | harp |
 | gone | acoustic guitar |
-| goni | plucked instrument |
-| geni | mandolin |
-| gonu | cavaquinho, small guitar, ukulele |
-| gena | electric guitar |
-| gora | drum kit |
+| boxugori | plucked instrument |
+| gugasu | mandolin |
+| gonosu | cavaquinho, small guitar, ukulele |
+| vikovela | electric guitar |
+| gigisa | drum kit |
 | gore | electronic keyboard |
 | goro | tambourine |
-| goru | harmonica |
+| basegori | harmonica |
 | gono | guitar |
-| gagosa | saxophone |
+| gagisa | saxophone |
 | gigisu | rattle, maraca |
 | gene | banjo |
 | gonesu | guitar pick |
@@ -4204,20 +4204,20 @@
 | Word | English |
 |---|---|
 | gafi | rhythm |
-| gonihi | fingering, fingerpicking |
+| boxugorivi | fingering, fingerpicking |
 | gifa | chromatic scale |
-| gife | diatonic scale |
+| enudosa | diatonic scale |
 | gifi | musical scale |
-| gifo | pentatonic scale |
+| onodosa | pentatonic scale |
 | gifu | arpeggio |
-| gofa | consonance |
-| gofi | harmony (music) |
-| gofu | dissonance |
+| osupreku | consonance |
+| prekunuso | harmony (music) |
+| usopreku | dissonance |
 | gufa | ascending melody |
 | gufi | melody |
 | gufu | descending melody |
 | gifuvi | to arpeggiate |
-| gofivi | to harmonize |
+| prekunusovi | to harmonize |
 | boxuplebru | to fingerpick |
 
 ## Metals
@@ -4412,14 +4412,14 @@
 | Word | English |
 |---|---|
 | gana | orchestra |
-| gane | band |
+| gorinuso | band |
 | gani | musical ensemble |
-| gano | duet |
+| unigori | duet |
 | ganu | solo |
 | gina | rock (music) |
-| gine | samba |
+| gomageru | samba |
 | gini | musical genre |
-| gino | jazz |
+| etogori | jazz |
 | ginu | waltz |
 | hukonuso | choir |
 
@@ -4429,8 +4429,8 @@
 |---|---|
 | gari | musician |
 | gara | conductor |
-| gare | composer |
-| garo | singer |
+| goribelu | composer |
+| behibi | singer |
 | gogebi | pianist |
 | gugabi | violinist |
 
@@ -6876,28 +6876,28 @@
 | Word | English |
 |---|---|
 | gaka | initiative |
-| gake | planning |
+| kimedave | planning |
 | gaki | organization |
-| gako | execution |
+| guka | execution |
 | gaku | revision, review |
-| geka | investigation |
+| herikiyo | investigation |
 | geke | inspection |
-| geki | test |
+| giku | test |
 | geko | verification |
 | gika | excellence |
-| gike | efficiency |
+| gikisa | efficiency |
 | giki | performance |
-| giko | mediocrity |
-| goka | talent |
+| gikisu | mediocrity |
+| luzogaxo | talent |
 | goke | skill, ability |
 | gakivi | to organize |
-| gakovi | to execute |
+| gukavi | to execute |
 | gakuvi | to review, to revise |
-| gekivi | to test |
+| gikuvi | to test |
 | gekovi | to verify, to check |
-| goki | aptitude |
-| gokabi | genius |
-| gekabi | detective, investigator |
+| gokesi | aptitude |
+| luzogaxobi | genius |
+| herikiyobi | detective, investigator |
 
 ## Person
 
@@ -7977,11 +7977,11 @@
 | Word | English |
 |---|---|
 | guna | show, spectacle |
-| gune | concert |
+| gorigemi | concert |
 | guni | live show, gig |
-| guno | rehearsal |
+| gunasu | rehearsal |
 | gunu | improvisation |
-| gunovi | to rehearse |
+| gunasuvi | to rehearse |
 | gunuvi | to improvise music |
 
 ## Sign and simulacrum
@@ -8055,7 +8055,7 @@
 |---|---|
 | gori | music |
 | geru | song |
-| gera | album |
+| gerunuso | album |
 | gero | chorus, refrain |
 | giru | stanza |
 
@@ -8246,16 +8246,16 @@
 
 | Word | English |
 |---|---|
-| gesa | luxury |
+| gesesa | luxury |
 | gese | elegance |
-| gesi | style |
-| gesu | sloppiness |
+| geso | style |
+| gesesu | sloppiness |
 | gisa | novelty |
-| gise | trend |
+| tilodave | trend |
 | gisi | fashion |
-| giso | custom, habit of a people |
+| gasu | custom, habit of a people |
 | gisu | disuse |
-| gosa | classic |
+| goso | classic |
 | gose | traditional |
 
 ## Statements
@@ -8494,27 +8494,27 @@
 | Word | English |
 |---|---|
 | gaxa | presto |
-| gaxe | allegro |
+| bovagori | allegro |
 | gaxi | moderato |
 | gexo | adagio |
 | gaxu | largo |
-| gexa | accelerando |
-| gexi | a tempo |
-| gexu | ritardando |
+| izetine | accelerando |
+| egitine | a tempo |
+| izotine | ritardando |
 | gixa | fortissimo |
-| gixe | forte (dynamics) |
+| gixisa | forte (dynamics) |
 | gixi | dynamics (music) |
-| gixo | piano (dynamics) |
+| gixisu | piano (dynamics) |
 | gixu | pianissimo |
-| goxa | crescendo |
-| goxu | decrescendo |
+| izehuko | crescendo |
+| izohuko | decrescendo |
 | guxa | staccato |
-| guxe | accent (music) |
+| vovapreku | accent (music) |
 | guxi | articulation |
-| guxo | tenuto |
+| bevipreku | tenuto |
 | guxu | legato |
-| gexavi | to pick up the tempo |
-| gexuvi | to slow the tempo |
+| izetinevi | to pick up the tempo |
+| izotinevi | to slow the tempo |
 | gixaxa | fortississimo |
 | gixuxu | pianississimo |
 | gaxaxa | prestissimo |
@@ -8889,7 +8889,7 @@
 | sava | sculpture |
 | sevu | painting |
 | savi | visual art |
-| savo | engraving, print |
+| vasoseki | engraving, print |
 | savu | collage |
 | sevuvavo | paintbrush |
 | sevuvoni | canvas |
@@ -8909,25 +8909,25 @@
 | Word | English |
 |---|---|
 | gaha | soprano |
-| gahe | contralto |
+| botihuko | contralto |
 | gahi | voice types (choir) |
-| gaho | tenor |
+| butehuko | tenor |
 | gahu | bass voice |
-| geha | sharp (music) |
-| gehi | natural sign |
-| gehu | flat (music) |
+| izepreku | sharp (music) |
+| egipreku | natural sign |
+| izopreku | flat (music) |
 | giha | high-pitched sound |
 | gihi | musical note |
 | gihu | low-pitched sound |
-| goha | treble clef |
-| gohi | C clef |
-| gohu | bass clef |
+| izeveyu | treble clef |
+| hukoveyu | C clef |
+| izoveyu | bass clef |
 | gihivi | to tune an instrument, to tune |
 | guha | supertonic |
 | guhi | scale degree |
 | guhu | leading tone |
-| gehaha | double sharp |
-| gehuhu | double flat |
+| izeplizepreku | double sharp |
+| izoplizopreku | double flat |
 
 ## Water and coast
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -147,7 +147,7 @@ Quantity and form.
 | **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
 | **U** | *nusa* crowd | *nuse* set |  | *nuso* group | *nusu* individual |
 
-**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusodiso* club, *nusokime* socialism, *nusovoma* leader.
+**Longer words:** *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusovoma* leader.
 
 ## N-F: Mathematics
 

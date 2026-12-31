@@ -2476,38 +2476,38 @@ nokikopi,ficha,Documentos,noki,número + papel,"form card, index card",Documents
 kusu,etiqueta,Documentos,,,label,Documents,etiqueta,ラベル
 hoki,linguagem,Fala,,,"manner of speaking, speech",Speech,lenguaje,話し方
 gaka,iniciativa,Execução,,,initiative,Performance of tasks,iniciativa,発案
-gake,planejamento,Execução,,,planning,Performance of tasks,planificación,計画
+kimedave,planejamento,Execução,kime,ideia + caminho,planning,Performance of tasks,planificación,計画
 gaki,organização,Execução,,,organization,Performance of tasks,organización,組織、準備
-gako,execução,Execução,,,execution,Performance of tasks,ejecución,実行
+guka,execução,Execução,,,execution,Performance of tasks,ejecución,実行
 gaku,revisão,Execução,,,"revision, review",Performance of tasks,revisión,見直し
-geka,investigação,Execução,,,investigation,Performance of tasks,investigación (de un hecho),調査
+herikiyo,investigação,Execução,heri,segredo + pesquisa,investigation,Performance of tasks,investigación (de un hecho),調査
 geke,inspeção,Execução,,,inspection,Performance of tasks,inspección,点検
-geki,teste,Execução,,,test,Performance of tasks,"prueba, test",試験、テスト
+giku,teste,Execução,,,test,Performance of tasks,"prueba, test",試験、テスト
 geko,verificação,Execução,,,verification,Performance of tasks,verificación,確認
 gika,excelência,Execução,,,excellence,Performance of tasks,excelencia,優秀さ
-gike,eficiência,Execução,,,efficiency,Performance of tasks,eficiencia,効率
+gikisa,eficiência,Execução,giki,desempenho + objeto grande,efficiency,Performance of tasks,eficiencia,効率
 giki,desempenho,Execução,,,performance,Performance of tasks,desempeño,成果、出来
-giko,mediocridade,Execução,,,mediocrity,Performance of tasks,mediocridad,平凡さ
-goka,talento,Execução,,,talent,Performance of tasks,talento,才能
+gikisu,mediocridade,Execução,giki,desempenho + objeto pequeno,mediocrity,Performance of tasks,mediocridad,平凡さ
+luzogaxo,talento,Execução,luzo,deus + prêmio,talent,Performance of tasks,talento,才能
 goke,habilidade,Execução,,,"skill, ability",Performance of tasks,habilidad,技能、能力
 guna,espetáculo,Apresentações,,,"show, spectacle",Shows,espectáculo,ショー、公演
-gune,concerto,Apresentações,,,concert,Shows,concierto,コンサート
+gorigemi,concerto,Apresentações,gori,música + festa,concert,Shows,concierto,コンサート
 guni,show,Apresentações,,,"live show, gig",Shows,show,ライブ
-guno,ensaio,Apresentações,,,rehearsal,Shows,ensayo (de una obra),リハーサル
+gunasu,ensaio,Apresentações,guna,espetáculo + objeto pequeno,rehearsal,Shows,ensayo (de una obra),リハーサル
 gunu,improviso,Apresentações,,,improvisation,Shows,improvisación,即興
-gesa,luxo,Palco e estilo,,,luxury,Stage and style,lujo,豪華さ
+gesesa,luxo,Palco e estilo,gese,elegância + objeto grande,luxury,Stage and style,lujo,豪華さ
 gese,elegância,Palco e estilo,,,elegance,Stage and style,elegancia,上品さ
-gesi,estilo,Palco e estilo,,,style,Stage and style,estilo,スタイル
-gesu,desleixo,Palco e estilo,,,sloppiness,Stage and style,descuido (al hacer algo),だらしなさ
+geso,estilo,Palco e estilo,,,style,Stage and style,estilo,スタイル
+gesesu,desleixo,Palco e estilo,gese,elegância + objeto pequeno,sloppiness,Stage and style,descuido (al hacer algo),だらしなさ
 gisa,novidade,Palco e estilo,,,novelty,Stage and style,novedad,新しさ
-gise,tendência,Palco e estilo,,,trend,Stage and style,tendencia,流行の動き
+tilodave,tendência,Palco e estilo,tilo,vento + caminho,trend,Stage and style,tendencia,流行の動き
 gisi,moda,Palco e estilo,,,fashion,Stage and style,moda,ファッション、流行
-giso,costume,Palco e estilo,,,"custom, habit of a people",Stage and style,costumbre,習慣
+gasu,costume,Palco e estilo,,,"custom, habit of a people",Stage and style,costumbre,習慣
 gisu,desuso,Palco e estilo,,,disuse,Stage and style,desuso,すたれること
 sala,composição,Composição,,,composition,Composition,composición,構成、組成
 sali,elemento,Composição,,,element,Composition,elemento,要素
-sela,junção,Composição,,,junction,Composition,"unión, junta",接合、つなぎ目
-seli,mistura,Composição,,,mixture,Composition,mezcla,混合、混ぜもの
+osusi,junção,Composição,osu,juntar + coisa,junction,Composition,"unión, junta",接合、つなぎ目
+silu,mistura,Composição,,,mixture,Composition,mezcla,混合、混ぜもの
 sila,volume,Composição,,,volume,Composition,volumen,体積、音量
 sili,conteúdo,Composição,,,content,Composition,contenido,中身、内容
 saga,sólido,Estados da matéria,,,solid,States of matter,sólido,固体
@@ -2739,11 +2739,11 @@ kemuvi,observar,Mente,kemu,,to observe,Mind,observar,観察する
 previvi,transformar,Existência,previ,,to transform,Existence,transformar,変える、変身させる
 gavevi,desenvolver,Processo,gave,,to develop,Process,desarrollar,発展させる、開発する
 gakivi,organizar,Execução,gaki,,to organize,Performance of tasks,organizar,組織する、準備する
-gakovi,executar,Execução,gako,,to execute,Performance of tasks,ejecutar,実行する
+gukavi,executar,Execução,guka,execução + ação,to execute,Performance of tasks,ejecutar,実行する
 gakuvi,revisar,Execução,gaku,,"to review, to revise",Performance of tasks,revisar,見直す、復習する
-gekivi,testar,Execução,geki,,to test,Performance of tasks,probar (hacer una prueba),試す、テストする
+gikuvi,testar,Execução,giku,teste + ação,to test,Performance of tasks,probar (hacer una prueba),試す、テストする
 gekovi,verificar,Execução,geko,,"to verify, to check",Performance of tasks,verificar,確かめる、点検する
-gunovi,ensaiar,Apresentações,guno,ação de ensaio,to rehearse,Shows,ensayar,リハーサルをする
+gunasuvi,ensaiar,Apresentações,guna,espetáculo + objeto pequeno + ação,to rehearse,Shows,ensayar,リハーサルをする
 kagivi,publicar,Publicação,kagi,,to publish,Publishing,publicar,出版する、公開する
 kusivi,registrar,Documentos,kusi,,to register,Documents,registrar,登録する、記録する
 moya,devanear,Ações do interior,,,to daydream,Inner actions,soñar despierto,空想にふける
@@ -2752,9 +2752,9 @@ moyu,entrar em transe,Ações do interior,,,to enter a trance,Inner actions,entr
 pifa,encharcar,Molhar e secar,,,to drench,Wetting and drying,empapar,ずぶぬれにする
 pifi,umedecer,Molhar e secar,,,to dampen,Wetting and drying,humedecer,湿らせる
 pifu,ressecar,Molhar e secar,,,to parch,Wetting and drying,resecar,からからに乾かす
-sovi,"fazer arte, praticar arte",Ações das artes,,,to make art,Actions of the arts,hacer arte,芸術をする
+kavivi,"fazer arte, praticar arte",Ações das artes,kavi,arte + ação,to make art,Actions of the arts,hacer arte,芸術をする
 sovo,"fazer gravura, gravar em madeira ou metal",Ações das artes,,,to engrave,Actions of the arts,grabar (en madera o metal),版画を彫る
-sovu,fazer colagem,Ações das artes,,,to make a collage,Actions of the arts,hacer un collage,コラージュを作る
+savuvi,fazer colagem,Ações das artes,savu,colagem + ação,to make a collage,Actions of the arts,hacer un collage,コラージュを作る
 loxa,competir,Ações de disputa,,,to compete,Actions of contest,competir,競い合う
 loxi,"concorrer, participar de concurso, disputar vaga, fazer prova de concurso",Ações de disputa,,,"to compete for a position, to take a competitive exam",Actions of contest,"concursar, disputar un puesto",公募試験を受ける
 loxo,sortear,Ações de disputa,,,"to draw lots, to raffle",Actions of contest,sortear,くじを引く、抽選する
@@ -2766,7 +2766,7 @@ hono,mencionar,Ações,,,to mention,Actions,mencionar,言及する
 henevi,recomendar,Declarações,hene,,to recommend,Statements,recomendar,勧める、推薦する
 hinavi,avaliar,Declarações,hina,avaliação + ação,to evaluate,Statements,evaluar,評価する
 hunuvi,insultar,Declarações,hunu,insulto + ação,to insult,Statements,insultar,侮辱する、ののしる
-selivi,misturar,Composição,seli,,to mix,Composition,mezclar,混ぜる
+siluvi,misturar,Composição,silu,mistura + ação,to mix,Composition,mezclar,混ぜる
 nikivi,calcular,Números,niki,,to calculate,Numbers,calcular,計算する
 deyavi,resgatar,Desastres,deya,ação de resgate,to rescue,Disasters,rescatar,救助する
 vogavi,explodir,Militar,voga,bomba + ação,to explode,Military,explotar,爆発する
@@ -2946,15 +2946,15 @@ koli,link,Mundo digital,,,link,Digital world,"enlace, link",リンク
 kule,gravação,Mundo digital,,,recording,Digital world,grabación,録音、録画
 kuli,áudio,Mundo digital,,,audio,Digital world,audio,音声
 gana,orquestra,Música em grupo,,,orchestra,Music in groups,orquesta,オーケストラ
-gane,banda,Música em grupo,,,band,Music in groups,banda (de música),バンド
+gorinuso,banda,Música em grupo,gori,música + grupo,band,Music in groups,banda (de música),バンド
 gani,conjunto musical,Música em grupo,,,musical ensemble,Music in groups,conjunto musical,合奏団
-gano,dueto,Música em grupo,,,duet,Music in groups,dueto,二重奏
+unigori,dueto,Música em grupo,uni,dois + música,duet,Music in groups,dueto,二重奏
 ganu,solo,Música em grupo,,,solo,Music in groups,solo (en música),独奏、ソロ
-gera,álbum,Canção,,,album,Song,álbum,アルバム（音楽）
+gerunuso,álbum,Canção,geru,canção + grupo,album,Song,álbum,アルバム（音楽）
 gina,rock,Música em grupo,,,rock (music),Music in groups,rock,ロック（音楽）
-gine,samba,Música em grupo,,,samba,Music in groups,samba,サンバ
+gomageru,samba,Música em grupo,goma,dança + canção,samba,Music in groups,samba,サンバ
 gini,gênero musical,Música em grupo,,,musical genre,Music in groups,género musical,音楽のジャンル
-gino,jazz,Música em grupo,,,jazz,Music in groups,jazz,ジャズ
+etogori,jazz,Música em grupo,eto,noite + música,jazz,Music in groups,jazz,ジャズ
 ginu,valsa,Música em grupo,,,waltz,Music in groups,vals,ワルツ
 kuga,roteiro,Publicação,,,script,Publishing,guion,脚本
 kugi,enredo,Publicação,,,plot,Publishing,trama,筋書き
@@ -2962,7 +2962,7 @@ kugu,sinopse,Publicação,,,synopsis,Publishing,sinopsis,あらすじ
 ziri,aparente,Luz,,,apparent,Light,aparente,目に見える
 ziro,oculto,Luz,,,hidden,Light,oculto,隠れた
 nivu,nulo,Finanças,,,"null, void",Finance,nulo,無効、空っぽ
-gosa,clássico,Palco e estilo,,,classic,Stage and style,clásico,クラシックな、古典的な
+goso,clássico,Palco e estilo,,,classic,Stage and style,clásico,クラシックな、古典的な
 gose,tradicional,Palco e estilo,,,traditional,Stage and style,tradicional,伝統的な
 vafa,diretor,Funções,,,director,Job roles,director,部長、重役
 vafe,gerente,Funções,,,manager,Job roles,gerente,課長、マネージャー
@@ -3313,7 +3313,7 @@ simi,padrão,Ordem,,,"pattern, standard",Order,patrón,型、パターン、標�
 sava,escultura,Artes visuais,,,sculpture,Visual arts,escultura,彫刻
 sevu,pintura,Artes visuais,,,painting,Visual arts,pintura (la obra),絵画
 savi,arte visual,Artes visuais,,,visual art,Visual arts,arte visual,視覚芸術
-savo,gravura,Artes visuais,,,"engraving, print",Visual arts,grabado,版画
+vasoseki,gravura,Artes visuais,vaso,faca + desenho,"engraving, print",Visual arts,grabado,版画
 savu,colagem,Artes visuais,,,collage,Visual arts,collage,コラージュ
 vidopule,gasolina,"Água, óleo e gelo",vido,carro + óleo,"gasoline, gas","Water, oil and ice",gasolina,ガソリン
 pele,óleo diesel,"Água, óleo e gelo",,,diesel,"Water, oil and ice",diésel,ディーゼル油
@@ -3420,7 +3420,7 @@ lakavi,introduzir,Contexto,laka,,to introduce,Context,introducir,導入する、
 makivi,regulamentar,Normas e gestão,maki,,to regulate,Rules and management,reglamentar,規制する、規則を定める
 misovi,incomodar,Sentimentos,miso,,to bother,Feelings,molestar,じゃまをする、不快にする
 sove,"pintar, um quadro",Ações das artes,,,to paint (a picture),Actions of the arts,pintar (un cuadro),絵を描く（絵の具で）
-sova,esculpir,Ações das artes,,,to sculpt,Actions of the arts,esculpir,彫刻する
+savavi,esculpir,Ações das artes,sava,escultura + ação,to sculpt,Actions of the arts,esculpir,彫刻する
 tagavi,lançar um produto,Vida de um produto,taga,ação de lançamento,to launch a product,Life of a product,lanzar un producto,発売する
 tagovi,fazer manutenção,Vida de um produto,tago,ação de manutenção,to do maintenance,Life of a product,dar mantenimiento,整備する、手入れする
 tegivi,fabricar,Vida de um produto,tegi,ação de fabricação,to manufacture,Life of a product,fabricar,製造する
@@ -4005,9 +4005,9 @@ sibe,refração,Teorias da física,,,refraction,Theories of physics,refracción,
 sibi,óptica,Teorias da física,,,optics,Theories of physics,óptica,光学
 sibo,difração,Teorias da física,,,diffraction,Theories of physics,difracción,回折
 sibu,absorção da luz,Teorias da física,,,absorption of light,Theories of physics,absorción de la luz,吸収（光の）
-sola,polímero,Composição,,,polymer,Composition,polímero,高分子
+solesa,polímero,Composição,sole,composto químico + objeto grande,polymer,Composition,polímero,高分子
 sole,composto químico,Composição,,,chemical compound,Composition,compuesto químico,化合物
-soli,ligação química,Composição,,,chemical bond,Composition,enlace químico,化学結合
+keyivela,ligação química,Composição,keyi,ciência + corda,chemical bond,Composition,enlace químico,化学結合
 solo,íon,Composição,,,ion,Composition,ion,イオン
 sopa,fusão nuclear,Substâncias,,,nuclear fusion,Substances,fusión nuclear,核融合
 sope,fissão nuclear,Substâncias,,,nuclear fission,Substances,fisión nuclear,核分裂
@@ -4222,171 +4222,171 @@ vuri pu ogino,relação risco-retorno,Expressão,,risco para lucro,risk-reward r
 afahu nobe,taxa básica de juros,Expressão,,juro essencial,base interest rate,Expressions,tasa básica de interés,政策金利
 ilgo nati,operação por vingança,Expressão,,operação de vingar-se,revenge trade,Expressions,operación por venganza,リベンジトレード
 gaha,soprano,Vozes e notas,,,soprano,Voices and notes,soprano,ソプラノ
-gahe,contralto,Vozes e notas,,,contralto,Voices and notes,contralto,アルト
+botihuko,contralto,Vozes e notas,boti,mulher + voz,contralto,Voices and notes,contralto,アルト
 gahi,naipe de vozes,Vozes e notas,,,voice types (choir),Voices and notes,tipo de voz,声種（合唱の）
-gaho,tenor,Vozes e notas,,,tenor,Voices and notes,tenor,テノール
+butehuko,tenor,Vozes e notas,bute,homem + voz,tenor,Voices and notes,tenor,テノール
 gahu,voz de baixo,Vozes e notas,,,bass voice,Voices and notes,voz de bajo,バス（声）
-geha,sustenido,Vozes e notas,,,sharp (music),Voices and notes,sostenido,シャープ（音楽）
-gehi,bequadro,Vozes e notas,,,natural sign,Voices and notes,becuadro,ナチュラル（音楽）
-gehu,bemol,Vozes e notas,,,flat (music),Voices and notes,bemol,フラット（音楽）
+izepreku,sustenido,Vozes e notas,ize,subir + som,sharp (music),Voices and notes,sostenido,シャープ（音楽）
+egipreku,bequadro,Vozes e notas,egi,de novo + som,natural sign,Voices and notes,becuadro,ナチュラル（音楽）
+izopreku,bemol,Vozes e notas,izo,descer + som,flat (music),Voices and notes,bemol,フラット（音楽）
 giha,som agudo,Vozes e notas,,,high-pitched sound,Voices and notes,sonido agudo,高い音
 gihi,nota musical,Vozes e notas,,,musical note,Voices and notes,nota musical,音（音符の）
 gihu,som grave,Vozes e notas,,,low-pitched sound,Voices and notes,sonido grave,低い音
-goha,clave de sol,Vozes e notas,,,treble clef,Voices and notes,clave de sol,ト音記号
-gohi,clave de dó,Vozes e notas,,,C clef,Voices and notes,clave de do,ハ音記号
-gohu,clave de fá,Vozes e notas,,,bass clef,Voices and notes,clave de fa,ヘ音記号
+izeveyu,clave de sol,Vozes e notas,ize,subir + chave,treble clef,Voices and notes,clave de sol,ト音記号
+hukoveyu,clave de dó,Vozes e notas,huko,voz + chave,C clef,Voices and notes,clave de do,ハ音記号
+izoveyu,clave de fá,Vozes e notas,izo,descer + chave,bass clef,Voices and notes,clave de fa,ヘ音記号
 gaxa,presto,Andamento e expressão,,,presto,Tempo and expression,presto,プレスト
-gaxe,allegro,Andamento e expressão,,,allegro,Tempo and expression,allegro,アレグロ
+bovagori,allegro,Andamento e expressão,bova,correr + música,allegro,Tempo and expression,allegro,アレグロ
 gaxi,moderato,Andamento e expressão,,,moderato,Tempo and expression,moderato,モデラート
 gexo,adagio,Andamento e expressão,,,adagio,Tempo and expression,adagio,アダージョ
 gaxu,andamento largo,Andamento e expressão,,,largo,Tempo and expression,largo (tempo),ラルゴ
-gexa,accelerando,Andamento e expressão,,,accelerando,Tempo and expression,accelerando,アッチェレランド
-gexi,a tempo,Andamento e expressão,,,a tempo,Tempo and expression,a tempo,ア・テンポ
-gexu,ritardando,Andamento e expressão,,,ritardando,Tempo and expression,ritardando,リタルダンド
+izetine,accelerando,Andamento e expressão,ize,subir + tempo,accelerando,Tempo and expression,accelerando,アッチェレランド
+egitine,a tempo,Andamento e expressão,egi,de novo + tempo,a tempo,Tempo and expression,a tempo,ア・テンポ
+izotine,ritardando,Andamento e expressão,izo,descer + tempo,ritardando,Tempo and expression,ritardando,リタルダンド
 gixa,fortíssimo,Andamento e expressão,,,fortissimo,Tempo and expression,fortissimo,フォルティッシモ
-gixe,forte na dinâmica,Andamento e expressão,,,forte (dynamics),Tempo and expression,forte (dinámica),フォルテ
+gixisa,forte na dinâmica,Andamento e expressão,gixi,dinâmica musical + objeto grande,forte (dynamics),Tempo and expression,forte (dinámica),フォルテ
 gixi,dinâmica musical,Andamento e expressão,,,dynamics (music),Tempo and expression,dinámica musical,強弱（音楽）
-gixo,piano na dinâmica,Andamento e expressão,,,piano (dynamics),Tempo and expression,piano (dinámica),ピアノ（弱く）
+gixisu,piano na dinâmica,Andamento e expressão,gixi,dinâmica musical + objeto pequeno,piano (dynamics),Tempo and expression,piano (dinámica),ピアノ（弱く）
 gixu,pianíssimo,Andamento e expressão,,,pianissimo,Tempo and expression,pianissimo,ピアニッシモ
-goxa,crescendo,Andamento e expressão,,,crescendo,Tempo and expression,crescendo,クレッシェンド
-goxu,decrescendo,Andamento e expressão,,,decrescendo,Tempo and expression,decrescendo,デクレッシェンド
+izehuko,crescendo,Andamento e expressão,ize,subir + voz,crescendo,Tempo and expression,crescendo,クレッシェンド
+izohuko,decrescendo,Andamento e expressão,izo,descer + voz,decrescendo,Tempo and expression,decrescendo,デクレッシェンド
 guxa,staccato,Andamento e expressão,,,staccato,Tempo and expression,staccato,スタッカート
-guxe,acento musical,Andamento e expressão,,,accent (music),Tempo and expression,acento musical,アクセント（音楽）
+vovapreku,acento musical,Andamento e expressão,vova,martelo + som,accent (music),Tempo and expression,acento musical,アクセント（音楽）
 guxi,articulação,Andamento e expressão,,,articulation,Tempo and expression,articulación,アーティキュレーション
-guxo,tenuto,Andamento e expressão,,,tenuto,Tempo and expression,tenuto,テヌート
+bevipreku,tenuto,Andamento e expressão,bevi,segurar + som,tenuto,Tempo and expression,tenuto,テヌート
 guxu,legato,Andamento e expressão,,,legato,Tempo and expression,legato,レガート
 gaya,intervalo aumentado,Harmonia,,,augmented interval,Harmony,intervalo aumentado,増音程
-gaye,intervalo maior,Harmonia,,,major interval,Harmony,intervalo mayor,長音程
+gayisa,intervalo maior,Harmonia,gayi,intervalo musical + objeto grande,major interval,Harmony,intervalo mayor,長音程
 gayi,"intervalo musical, intervalo justo",Harmonia,,,"musical interval, perfect interval",Harmony,"intervalo musical, intervalo justo",音程、完全音程
-gayo,intervalo menor,Harmonia,,,minor interval,Harmony,intervalo menor,短音程
+gayisu,intervalo menor,Harmonia,gayi,intervalo musical + objeto pequeno,minor interval,Harmony,intervalo menor,短音程
 gayu,intervalo diminuto,Harmonia,,,diminished interval,Harmony,intervalo disminuido,減音程
-geya,modo maior,Harmonia,,,major mode,Harmony,modo mayor,長調
-geyi,tonalidade,Harmonia,,,key (tonality),Harmony,tonalidad,調（音楽）
-geyu,modo menor,Harmonia,,,minor mode,Harmony,modo menor,短調
+duregori,modo maior,Harmonia,dure,sol + música,major mode,Harmony,modo mayor,長調
+goridiso,tonalidade,Harmonia,gori,música + casa,key (tonality),Harmony,tonalidad,調（音楽）
+darogori,modo menor,Harmonia,daro,lua + música,minor mode,Harmony,modo menor,短調
 giya,dominante,Harmonia,,,dominant (music),Harmony,dominante,属音
 giyi,tônica,Harmonia,,,tonic,Harmony,tónica,主音
 giyu,subdominante,Harmonia,,,subdominant,Harmony,subdominante,下属音
-goya,acorde com nona,Harmonia,,,ninth chord,Harmony,acorde de novena,九の和音
+geyesa,acorde com nona,Harmonia,geye,acorde + objeto grande,ninth chord,Harmony,acorde de novena,九の和音
 goye,tétrade,Harmonia,,,seventh chord,Harmony,"acorde de séptima, tétrada",七の和音
-goyi,acorde,Harmonia,,,chord,Harmony,acorde,和音
+geye,acorde,Harmonia,,,chord,Harmony,acorde,和音
 goyo,tríade,Harmonia,,,triad,Harmony,tríada,三和音
-goyu,díade,Harmonia,,,dyad,Harmony,díada,二音の和音
+geyesu,díade,Harmonia,geye,acorde + objeto pequeno,dyad,Harmony,díada,二音の和音
 guya,cadência perfeita,Harmonia,,,perfect cadence,Harmony,cadencia perfecta,完全終止
-guye,cadência plagal,Harmonia,,,plagal cadence,Harmony,cadencia plagal,変終止
+guyisu,cadência plagal,Harmonia,guyi,cadência + objeto pequeno,plagal cadence,Harmony,cadencia plagal,変終止
 guyi,cadência,Harmonia,,,cadence,Harmony,cadencia,終止形
-guyo,meia cadência,Harmonia,,,half cadence,Harmony,semicadencia,半終止
+guyiru,meia cadência,Harmonia,guyi,cadência + medida mínima,half cadence,Harmony,semicadencia,半終止
 guyu,cadência de engano,Harmonia,,,deceptive cadence,Harmony,cadencia rota,偽終止
 gaza,semibreve,Duração e compasso,,,whole note,Duration and meter,redonda (nota musical),全音符
-gaze,"mínima, nota mínima",Duração e compasso,,,half note,Duration and meter,blanca (nota musical),二分音符
+gazasu,"mínima, nota mínima",Duração e compasso,gaza,semibreve + objeto pequeno,half note,Duration and meter,blanca (nota musical),二分音符
 gazi,semínima,Duração e compasso,,,quarter note,Duration and meter,negra (nota musical),四分音符
-gazo,colcheia,Duração e compasso,,,eighth note,Duration and meter,corchea,八分音符
+gazisu,colcheia,Duração e compasso,gazi,semínima + objeto pequeno,eighth note,Duration and meter,corchea,八分音符
 gazu,semicolcheia,Duração e compasso,,,sixteenth note,Duration and meter,semicorchea,十六分音符
-geza,compasso quaternário,Duração e compasso,,,quadruple meter,Duration and meter,compás cuaternario,四拍子
+gezosa,compasso quaternário,Duração e compasso,gezo,compasso binário + objeto grande,quadruple meter,Duration and meter,compás cuaternario,四拍子
 geze,compasso ternário,Duração e compasso,,,triple meter,Duration and meter,compás ternario,三拍子
-gezi,compasso,Duração e compasso,,,"bar (music), measure",Duration and meter,compás,小節
+goritine,compasso,Duração e compasso,gori,música + tempo,"bar (music), measure",Duration and meter,compás,小節
 gezo,compasso binário,Duração e compasso,,,duple meter,Duration and meter,compás binario,二拍子
 giza,tempo forte,Duração e compasso,,,"downbeat, strong beat",Duration and meter,tiempo fuerte,強拍
 gizi,"pulso musical, batida",Duração e compasso,,,"beat, pulse",Duration and meter,"pulso musical, tiempo",拍
-gizo,contratempo,Duração e compasso,,,offbeat,Duration and meter,contratiempo,裏拍
+gizusi,contratempo,Duração e compasso,gizu,tempo fraco + coisa,offbeat,Duration and meter,contratiempo,裏拍
 gizu,tempo fraco,Duração e compasso,,,weak beat,Duration and meter,tiempo débil,弱拍
-goza,movimento de obra,Duração e compasso,,,movement (of a work),Duration and meter,movimiento de una obra,楽章
+gorisa,movimento de obra,Duração e compasso,gori,música + objeto grande,movement (of a work),Duration and meter,movimiento de una obra,楽章
 goze,seção musical,Duração e compasso,,,section (music),Duration and meter,sección musical,部分（楽曲の）
-gozi,período musical,Duração e compasso,,,period (music),Duration and meter,período musical,楽節
+gozosa,período musical,Duração e compasso,gozo,frase musical + objeto grande,period (music),Duration and meter,período musical,楽節
 gozo,frase musical,Duração e compasso,,,phrase (music),Duration and meter,frase musical,フレーズ（音楽）
-gozu,motivo musical,Duração e compasso,,,motif,Duration and meter,motivo musical,動機（音楽）
+gozosu,motivo musical,Duração e compasso,gozo,frase musical + objeto pequeno,motif,Duration and meter,motivo musical,動機（音楽）
 guza,trinado,Duração e compasso,,,trill,Duration and meter,trino,トリル
-guze,grupeto,Duração e compasso,,,turn (ornament),Duration and meter,grupeto,ターン（音楽）
+guzisu,grupeto,Duração e compasso,guzi,ornamento musical + objeto pequeno,turn (ornament),Duration and meter,grupeto,ターン（音楽）
 guzi,ornamento musical,Duração e compasso,,,ornament (music),Duration and meter,adorno musical,装飾音
-guzo,mordente,Duração e compasso,,,mordent,Duration and meter,mordente,モルデント
+guzasu,mordente,Duração e compasso,guza,trinado + objeto pequeno,mordent,Duration and meter,mordente,モルデント
 guzu,apojatura,Duração e compasso,,,appoggiatura,Duration and meter,apoyatura,前打音
 gata,ópera,Formas e estilos,,,opera,Forms and styles,ópera,オペラ
-gate,sinfonia,Formas e estilos,,,symphony,Forms and styles,sinfonía,交響曲
+nusogori,sinfonia,Formas e estilos,nuso,grupo + música,symphony,Forms and styles,sinfonía,交響曲
 gati,peça musical,Formas e estilos,,,piece of music,Forms and styles,pieza musical,楽曲
-gato,sonata,Formas e estilos,,,sonata,Forms and styles,sonata,ソナタ
+gatisa,sonata,Formas e estilos,gati,peça musical + objeto grande,sonata,Forms and styles,sonata,ソナタ
 gatu,prelúdio,Formas e estilos,,,prelude,Forms and styles,preludio,前奏曲
-geta,polifonia,Formas e estilos,,,polyphony,Forms and styles,polifonía,ポリフォニー
+nusohuko,polifonia,Formas e estilos,nuso,grupo + voz,polyphony,Forms and styles,polifonía,ポリフォニー
 gete,contraponto,Formas e estilos,,,counterpoint,Forms and styles,contrapunto,対位法
-geti,textura musical,Formas e estilos,,,musical texture,Forms and styles,textura musical,音楽の織り方
+vonigori,textura musical,Formas e estilos,voni,tecido + música,musical texture,Forms and styles,textura musical,音楽の織り方
 geto,homofonia,Formas e estilos,,,homophony,Forms and styles,homofonía,ホモフォニー
-getu,monofonia,Formas e estilos,,,monophony,Forms and styles,monofonía,モノフォニー
+unohuko,monofonia,Formas e estilos,uno,um + voz,monophony,Forms and styles,monofonía,モノフォニー
 gita,música moderna,Formas e estilos,,,modern music,Forms and styles,música moderna,近代音楽
-gite,romantismo,Formas e estilos,,,Romanticism,Forms and styles,romanticismo,ロマン派
+mesigori,romantismo,Formas e estilos,mesi,sentimento + música,Romanticism,Forms and styles,romanticismo,ロマン派
 giti,estilo de época,Formas e estilos,,,period style,Forms and styles,estilo de época,時代様式
-gito,classicismo,Formas e estilos,,,Classicism,Forms and styles,clasicismo,古典派
+keragori,classicismo,Formas e estilos,kera,regra + música,Classicism,Forms and styles,clasicismo,古典派
 gitu,barroco,Formas e estilos,,,Baroque,Forms and styles,barroco,バロック
-gota,estudo musical,Formas e estilos,,,étude,Forms and styles,estudio musical,練習曲
+dakogori,estudo musical,Formas e estilos,dako,escola + música,étude,Forms and styles,estudio musical,練習曲
 gote,balada,Formas e estilos,,,ballad,Forms and styles,balada,バラード
-goti,miniatura musical,Formas e estilos,,,miniature (music),Forms and styles,miniatura musical,小品（音楽）
+gatisu,miniatura musical,Formas e estilos,gati,peça musical + objeto pequeno,miniature (music),Forms and styles,miniatura musical,小品（音楽）
 goto,noturno musical,Formas e estilos,,,nocturne,Forms and styles,nocturno musical,夜想曲
-gotu,berceuse,Formas e estilos,,,berceuse,Forms and styles,berceuse,子守歌（器楽の）
+betageru,berceuse,Formas e estilos,beta,bebê + canção,berceuse,Forms and styles,berceuse,子守歌（器楽の）
 guga,violino,Instrumentos,,,violin,Instruments,violín,バイオリン
-guge,viola,Instrumentos,,,viola,Instruments,viola,ビオラ
+gugasa,viola,Instrumentos,guga,violino + objeto grande,viola,Instruments,viola,ビオラ
 gugi,instrumento de cordas,Instrumentos,,,stringed instrument,Instruments,instrumento de cuerdas,弦楽器
-gugo,violoncelo,Instrumentos,,,cello,Instruments,violonchelo,チェロ
+gugisa,violoncelo,Instrumentos,gugi,instrumento de cordas + objeto grande,cello,Instruments,violonchelo,チェロ
 gugu,contrabaixo,Instrumentos,,,double bass,Instruments,contrabajo,コントラバス
 gaga,flauta,Instrumentos,,,flute,Instruments,flauta,フルート
-gage,oboé,Instrumentos,,,oboe,Instruments,oboe,オーボエ
+pabepuze,oboé,Instrumentos,pabe,madeira + ar,oboe,Instruments,oboe,オーボエ
 gagi,instrumento de sopro,Instrumentos,,,wind instrument,Instruments,instrumento de viento,管楽器
-gago,clarinete,Instrumentos,,,clarinet,Instruments,clarinete,クラリネット
+gagisu,clarinete,Instrumentos,gagi,instrumento de sopro + objeto pequeno,clarinet,Instruments,clarinete,クラリネット
 gagu,fagote,Instrumentos,,,bassoon,Instruments,fagot,ファゴット
-gega,trompete,Instrumentos,,,trumpet,Instruments,trompeta,トランペット
+posupuze,trompete,Instrumentos,posu,ouro + ar,trumpet,Instruments,trompeta,トランペット
 gege,trompa,Instrumentos,,,French horn,Instruments,trompa,ホルン
-gegi,instrumento de metal,Instrumentos,,,brass instrument,Instruments,instrumento de metal,金管楽器
+pasogori,instrumento de metal,Instrumentos,paso,metal + música,brass instrument,Instruments,instrumento de metal,金管楽器
 gego,trombone,Instrumentos,,,trombone,Instruments,trombón,トロンボーン
-gegu,tuba,Instrumentos,,,tuba,Instruments,tuba,チューバ
+gegesa,tuba,Instrumentos,gege,trompa + objeto grande,tuba,Instruments,tuba,チューバ
 giga,pratos de música,Instrumentos,,,cymbals,Instruments,platillos,シンバル
-gige,caixa clara,Instrumentos,,,snare drum,Instruments,redoblante,スネアドラム
+sasevuso,caixa clara,Instrumentos,sase,linha + caixa,snare drum,Instruments,redoblante,スネアドラム
 gigi,percussão,Instrumentos,,,percussion,Instruments,percusión,打楽器
-gigo,tambor,Instrumentos,,,drum,Instruments,tambor,太鼓、ドラム
+gutu,tambor,Instrumentos,,,drum,Instruments,tambor,太鼓、ドラム
 gigu,bumbo,Instrumentos,,,bass drum,Instruments,bombo,バスドラム
-goga,órgão de tubos,Instrumentos,,,pipe organ,Instruments,órgano de tubos,パイプオルガン
+lazegori,órgão de tubos,Instrumentos,laze,templo + música,pipe organ,Instruments,órgano de tubos,パイプオルガン
 gogo,acordeão,Instrumentos,,,accordion,Instruments,acordeón,アコーディオン
-gogi,instrumento de teclado,Instrumentos,,,keyboard instrument,Instruments,instrumento de teclado,鍵盤楽器
-gogu,cravo de tocar,Instrumentos,,,harpsichord,Instruments,clavecín,チェンバロ
-gona,harpa,Instrumentos,,,harp,Instruments,arpa,ハープ
+gogesi,instrumento de teclado,Instrumentos,goge,piano + coisa,keyboard instrument,Instruments,instrumento de teclado,鍵盤楽器
+gogesu,cravo de tocar,Instrumentos,goge,piano + objeto pequeno,harpsichord,Instruments,clavecín,チェンバロ
+velagori,harpa,Instrumentos,vela,corda + música,harp,Instruments,arpa,ハープ
 gone,violão,Instrumentos,,,acoustic guitar,Instruments,guitarra acústica,アコースティックギター
-goni,instrumento dedilhado,Instrumentos,,,plucked instrument,Instruments,instrumento de cuerda pulsada,弦をはじく楽器
-geni,bandolim,Instrumentos,,,mandolin,Instruments,mandolina,マンドリン
-gonu,cavaquinho,Instrumentos,,,"cavaquinho, small guitar, ukulele",Instruments,cavaquinho,カヴァキーニョ（小型ギター）
-gonihi,dedilhado,Melodia e escala,goni,fala do dedilhado,"fingering, fingerpicking",Melody and scale,digitación,運指、指弾き
+boxugori,instrumento dedilhado,Instrumentos,boxu,dedo + música,plucked instrument,Instruments,instrumento de cuerda pulsada,弦をはじく楽器
+gugasu,bandolim,Instrumentos,guga,violino + objeto pequeno,mandolin,Instruments,mandolina,マンドリン
+gonosu,cavaquinho,Instrumentos,gono,guitarra + objeto pequeno,"cavaquinho, small guitar, ukulele",Instruments,cavaquinho,カヴァキーニョ（小型ギター）
+boxugorivi,dedilhado,Melodia e escala,boxu,dedo + música + ação,"fingering, fingerpicking",Melody and scale,digitación,運指、指弾き
 gifa,escala cromática,Melodia e escala,,,chromatic scale,Melody and scale,escala cromática,半音階
-gife,escala diatônica,Melodia e escala,,,diatonic scale,Melody and scale,escala diatónica,全音階
+enudosa,escala diatônica,Melodia e escala,enu,sete + escada,diatonic scale,Melody and scale,escala diatónica,全音階
 gifi,escala musical,Melodia e escala,,,musical scale,Melody and scale,escala musical,音階
-gifo,escala pentatônica,Melodia e escala,,,pentatonic scale,Melody and scale,escala pentatónica,五音音階
+onodosa,escala pentatônica,Melodia e escala,ono,cinco + escada,pentatonic scale,Melody and scale,escala pentatónica,五音音階
 gifu,arpejo,Melodia e escala,,,arpeggio,Melody and scale,arpegio,アルペジオ
-gofa,consonância,Melodia e escala,,,consonance,Melody and scale,consonancia,協和音
-gofi,harmonia dos sons,Melodia e escala,,,harmony (music),Melody and scale,armonía de los sonidos,和声、ハーモニー
-gofu,dissonância,Melodia e escala,,,dissonance,Melody and scale,disonancia,不協和音
+osupreku,consonância,Melodia e escala,osu,juntar + som,consonance,Melody and scale,consonancia,協和音
+prekunuso,harmonia dos sons,Melodia e escala,preku,som + grupo,harmony (music),Melody and scale,armonía de los sonidos,和声、ハーモニー
+usopreku,dissonância,Melodia e escala,uso,separar + som,dissonance,Melody and scale,disonancia,不協和音
 gufa,melodia ascendente,Melodia e escala,,,ascending melody,Melody and scale,melodía ascendente,上行する旋律
 gufi,melodia,Melodia e escala,,,melody,Melody and scale,melodía,メロディー、旋律
 gufu,melodia descendente,Melodia e escala,,,descending melody,Melody and scale,melodía descendente,下行する旋律
 gihivi,"afinar instrumento, afinar o som",Vozes e notas,gihi,,"to tune an instrument, to tune",Voices and notes,afinar (un instrumento),調律する、チューニングする
-geyivi,modular,Harmonia,geyi,,to modulate,Harmony,modular,転調する
+goridisovi,modular,Harmonia,gori,música + casa + ação,to modulate,Harmony,modular,転調する
 gifuvi,arpejar,Melodia e escala,gifu,,to arpeggiate,Melody and scale,arpegiar,アルペジオで弾く
 guzivi,ornamentar,Duração e compasso,guzi,,to ornament,Duration and meter,ornamentar,飾りをつける、装飾する
-gofivi,harmonizar,Melodia e escala,gofi,,to harmonize,Melody and scale,armonizar,調和させる、和音をつける
+prekunusovi,harmonizar,Melodia e escala,preku,som + grupo + ação,to harmonize,Melody and scale,armonizar,調和させる、和音をつける
 boxuplebru,dedilhar,Melodia e escala,boxu,dedo + soar,to fingerpick,Melody and scale,puntear (las cuerdas),指で弾く（弦を）
 gunuvi,improvisar música,Apresentações,gunu,ação de improviso,to improvise music,Shows,improvisar música,即興で演奏する
-gexavi,acelerar o andamento,Andamento e expressão,gexa,,to pick up the tempo,Tempo and expression,acelerar el tempo,テンポを速める
-gexuvi,ralentar,Andamento e expressão,gexu,,to slow the tempo,Tempo and expression,ralentizar el tempo,テンポを遅くする
+izetinevi,acelerar o andamento,Andamento e expressão,ize,subir + tempo + ação,to pick up the tempo,Tempo and expression,acelerar el tempo,テンポを速める
+izotinevi,ralentar,Andamento e expressão,izo,descer + tempo + ação,to slow the tempo,Tempo and expression,ralentizar el tempo,テンポを遅くする
 gogebi,pianista,Quem faz música,goge,,pianist,Music makers,pianista,ピアニスト
 gara,"maestro, regente",Quem faz música,,,conductor,Music makers,director de orquesta,指揮者
-gare,"compositor, compositora",Quem faz música,,,composer,Music makers,"compositor, compositora",作曲家
+goribelu,"compositor, compositora",Quem faz música,gori,música + pai,composer,Music makers,"compositor, compositora",作曲家
 gugabi,violinista,Quem faz música,guga,,violinist,Music makers,violinista,バイオリニスト
 gizisi,metrônomo,Duração e compasso,gizi,,metronome,Duration and meter,metrónomo,メトロノーム
 gihi sase,pauta musical,Expressão,,linhas das notas,musical staff,Expressions,pentagrama,五線譜
-gena,guitarra elétrica,Instrumentos,,,electric guitar,Instruments,guitarra eléctrica,エレキギター
-gaye une,terça maior,Expressão,,intervalo maior de três,major third,Expressions,tercera mayor,長三度
-gayo une,terça menor,Expressão,,intervalo menor de três,minor third,Expressions,tercera menor,短三度
+vikovela,guitarra elétrica,Instrumentos,viko,eletricidade + corda,electric guitar,Instruments,guitarra eléctrica,エレキギター
+gayisa une,terça maior,Expressão,,intervalo maior de três,major third,Expressions,tercera mayor,長三度
+gayisu une,terça menor,Expressão,,intervalo menor de três,minor third,Expressions,tercera menor,短三度
 gayi ono,quinta justa,Expressão,,intervalo justo de cinco,perfect fifth,Expressions,quinta justa,完全五度
 gaya una,"quarta aumentada, trítono",Expressão,,intervalo aumentado de quatro,"augmented fourth, tritone",Expressions,"cuarta aumentada, tritono",増四度、三全音
 gayi inu,oitava justa,Expressão,,intervalo justo de oito,perfect octave,Expressions,octava justa,完全八度
-geya uno,dó maior,Expressão,,modo maior da nota um,C major,Expressions,do mayor,ハ長調
-geyu anu,lá menor,Expressão,,modo menor da nota seis,A minor,Expressions,la menor,イ短調
-geha una,fá sustenido,Expressão,,sustenido da nota quatro,F sharp,Expressions,fa sostenido,嬰ヘ（ファのシャープ）
-gehu enu,si bemol,Expressão,,bemol da nota sete,B flat,Expressions,si bemol,変ロ（シのフラット）
-giye,mediante,Harmonia,,,mediant,Harmony,mediante,中音
-giyo,"submediante, superdominante",Harmonia,,,submediant,Harmony,"superdominante, submediante",下中音
+duregori uno,dó maior,Expressão,,modo maior da nota um,C major,Expressions,do mayor,ハ長調
+darogori anu,lá menor,Expressão,,modo menor da nota seis,A minor,Expressions,la menor,イ短調
+izepreku una,fá sustenido,Expressão,,sustenido da nota quatro,F sharp,Expressions,fa sostenido,嬰ヘ（ファのシャープ）
+izopreku enu,si bemol,Expressão,,bemol da nota sete,B flat,Expressions,si bemol,変ロ（シのフラット）
+giyasu,mediante,Harmonia,giya,dominante + objeto pequeno,mediant,Harmony,mediante,中音
+giyusu,"submediante, superdominante",Harmonia,giyu,subdominante + objeto pequeno,submediant,Harmony,"superdominante, submediante",下中音
 guha,sobretônica,Vozes e notas,,,supertonic,Voices and notes,supertónica,上主音
 guhi,grau da escala,Vozes e notas,,,scale degree,Voices and notes,grado de la escala,音度
 guhu,nota sensível,Vozes e notas,,,leading tone,Voices and notes,nota sensible,導音
@@ -4397,12 +4397,12 @@ gaxuxu,larguíssimo,Andamento e expressão,gaxu,,larghissimo,Tempo and expressio
 gazaza,"breve, figura de oito tempos",Duração e compasso,gaza,,"breve, double whole note",Duration and meter,"cuadrada, nota de ocho tiempos",倍全音符
 gazuzu,fusa,Duração e compasso,gazu,,thirty-second note,Duration and meter,fusa,三十二分音符
 gazuzuzu,semifusa,Duração e compasso,gazu,,sixty-fourth note,Duration and meter,semifusa,六十四分音符
-gehaha,dobrado sustenido,Vozes e notas,geha,,double sharp,Voices and notes,doble sostenido,ダブルシャープ
-gehuhu,dobrado bemol,Vozes e notas,gehu,,double flat,Voices and notes,doble bemol,ダブルフラット
+izeplizepreku,dobrado sustenido,Vozes e notas,ize,subir + subir + som,double sharp,Voices and notes,doble sostenido,ダブルシャープ
+izoplizopreku,dobrado bemol,Vozes e notas,izo,descer + descer + som,double flat,Voices and notes,doble bemol,ダブルフラット
 gayaya,superaumentado,Harmonia,gaya,,doubly augmented,Harmony,superaumentado,重増音程
 gayuyu,superdiminuto,Harmonia,gayu,,doubly diminished,Harmony,superdisminuido,重減音程
-gro gixe,"mezzo-forte, meio-forte",Expressão,,um pouco forte,mezzo-forte,Expressions,mezzoforte,メゾフォルテ
-gro gixo,"mezzo-piano, meio-piano",Expressão,,um pouco piano,mezzo-piano,Expressions,mezzopiano,メゾピアノ
+gro gixisa,"mezzo-forte, meio-forte",Expressão,,um pouco forte,mezzo-forte,Expressions,mezzoforte,メゾフォルテ
+gro gixisu,"mezzo-piano, meio-piano",Expressão,,um pouco piano,mezzo-piano,Expressions,mezzopiano,メゾピアノ
 nara,número positivo,Estado dos números,,,positive number,States of numbers,número positivo,正の数
 nari,"módulo, valor absoluto",Estado dos números,,,absolute value,States of numbers,"módulo, valor absoluto",絶対値
 naru,número negativo,Estado dos números,,,negative number,States of numbers,número negativo,負の数
@@ -4971,7 +4971,7 @@ ve omatoli,assustado,Expressão,,com susto,scared,Expressions,asustado,びっく
 ve bibenesu,estressado,Expressão,,com estresse,stressed,Expressions,estresado,ストレスのたまった
 ve mavu,submisso,Expressão,,com submissão,submissive,Expressions,sumiso,従順な
 ve mavi,dominador,Expressão,,com domínio,domineering,Expressions,dominante (persona),支配的な
-ve goka,talentoso,Expressão,,com talento,talented,Expressions,talentoso,才能のある
+ve luzogaxo,talentoso,Expressão,,com talento,talented,Expressions,talentoso,才能のある
 ve melo,dependente,Expressão,,com dependência,dependent,Expressions,dependiente,依存した、頼っている
 ve ivikera,disciplinado,Expressão,,com disciplina,disciplined,Expressions,disciplinado,規律正しい
 ve evati,descuidado,Expressão,,com descuido,careless,Expressions,descuidado,不注意な、だらしない
@@ -6410,11 +6410,11 @@ visa,caldeirão,Objetos,,,cauldron,Objects,caldero,大釜
 egivimo,prática,Trabalho,egi,de novo + trabalho,practice,Work,práctica,練習、実践
 gero,refrão,Canção,,,"chorus, refrain",Song,estribillo,サビ、リフレイン
 giru,estrofe,Canção,,,stanza,Song,estrofa,節（歌の）
-garo,"cantor, cantora",Quem faz música,,,singer,Music makers,cantante,歌手
-gora,bateria de música,Instrumentos,,,drum kit,Instruments,batería (de música),ドラムセット
+behibi,"cantor, cantora",Quem faz música,behi,cantar + pessoa,singer,Music makers,cantante,歌手
+gigisa,bateria de música,Instrumentos,gigi,percussão + objeto grande,drum kit,Instruments,batería (de música),ドラムセット
 gore,teclado de música,Instrumentos,,,electronic keyboard,Instruments,teclado (de música),電子キーボード
 goro,pandeiro,Instrumentos,,,tambourine,Instruments,pandereta,タンバリン
-goru,gaita,Instrumentos,,,harmonica,Instruments,armónica,ハーモニカ
+basegori,gaita,Instrumentos,base,boca + música,harmonica,Instruments,armónica,ハーモニカ
 gono,guitarra,Instrumentos,,,guitar,Instruments,guitarra,ギター
 gura,videogame,Jogos de mesa,,,video game,Board games,videojuego,テレビゲーム
 guri,baralho,Jogos de mesa,,,deck of cards,Board games,baraja,トランプ
@@ -6424,7 +6424,7 @@ gema,baile,Lazer,,,ball (dance),Leisure,baile (fiesta),舞踏会
 gami,turismo,Lazer,,,tourism,Leisure,turismo,観光
 gome,excursão,Lazer,,,excursion,Leisure,excursión,遠足、小旅行
 guvi,meta,Processo,,,"goal, target",Process,meta,目標
-goki,aptidão,Execução,,,aptitude,Performance of tasks,aptitud,適性
+gokesi,aptidão,Execução,goke,habilidade + coisa,aptitude,Performance of tasks,aptitud,適性
 bafosodi,lombar,Corpo,bafo,costas + ponta,lower back,Body,zona lumbar,腰（後ろ側）
 bifu,"nádega, bunda",Corpo,,,"buttock, bottom",Body,"nalga, trasero",お尻
 bode,bexiga,Corpo por dentro,,,bladder,Inside the body,vejiga,膀胱
@@ -6470,8 +6470,8 @@ nus,"nada, nenhuma coisa","Partícula, pessoa (-m) e coisa (-s)",,"nu + -s, nenh
 nas,"tudo, todas as coisas","Partícula, pessoa (-m) e coisa (-s)",,"na + -s, todas as coisas",everything,"Particle, person (-m) and thing (-s)","todo, todas las cosas",すべてのもの、全部
 dabe bola,nacionalidade,Expressão,,a família do país,nationality,Expressions,nacionalidad,国籍
 bulofi,"gêmeo, gêmea",Família,bulo,irmão igual,twin,Family,"gemelo, gemela",双子（の一人）
-gokabi,gênio,Execução,goka,pessoa de talento,genius,Performance of tasks,genio,天才
-gekabi,"detetive, investigador",Execução,geka,pessoa da investigação,"detective, investigator",Performance of tasks,"detective, investigador",探偵、捜査官
+luzogaxobi,gênio,Execução,luzo,deus + prêmio + pessoa,genius,Performance of tasks,genio,天才
+herikiyobi,"detetive, investigador",Execução,heri,segredo + pesquisa + pessoa,"detective, investigator",Performance of tasks,"detective, investigador",探偵、捜査官
 kuyabi,analista,Documentos,kuya,análise + pessoa,analyst,Documents,analista,アナリスト、分析する人
 kumabi,"tradutor, tradutora, intérprete",Documentos,kuma,tradução + pessoa,"translator, interpreter",Documents,"traductor, traductora, intérprete",翻訳者、通訳
 kigibi,"narrador, narradora",Publicação,kigi,pessoa do relato,narrator,Publishing,"narrador, narradora",語り手、ナレーター
@@ -8170,7 +8170,7 @@ gemixivo,roda-gigante,Lazer,gemi,festa + roda,Ferris wheel,Leisure,"noria, rueda
 asikopidi,bilheteria,Lazer,asi,entrar + papel + lugar,"ticket office, box office",Leisure,"taquilla, boletería",切符売り場
 vetasa,holofote,Aparelhos,veta,grande objeto de farol,"spotlight, floodlight",Devices,"reflector (la luz), foco",スポットライト
 hukosa,megafone,Aparelhos,huko,grande objeto de voz,megaphone,Devices,megáfono,メガホン
-gagosa,saxofone,Instrumentos,gago,grande objeto de clarinete,saxophone,Instruments,saxofón,サックス
+gagisa,saxofone,Instrumentos,gagi,instrumento de sopro + objeto grande,saxophone,Instruments,saxofón,サックス
 zurovolu,pavio,Objetos,zuro,vela + fio,wick,Objects,mecha de vela,ろうそくの芯
 vusu,palito de dente,Objetos,,,toothpick,Objects,"palillo de dientes, mondadientes",つまようじ
 vasosu,canivete,Objetos,vaso,pequeno objeto de faca,pocketknife,Objects,"navaja, cortaplumas",ポケットナイフ
@@ -8372,7 +8372,7 @@ lezisu,superstição,O sagrado,lezi,pequeno objeto de fé,superstition,The sacre
 ve lezisu,supersticioso,Temperamento,,,superstitious,Temperament,supersticioso,迷信深い
 lumovi,mimar,Convivência,lumo,ação de ajuda,"to spoil (a child), to pamper",Living together,"mimar, consentir",甘やかす
 ve lumovi,mimado,Temperamento,,,spoiled (child),Temperament,"mimado, consentido",甘やかされた
-ve seli,"híbrido, misturado",Condição das coisas,,,"hybrid, mixed",Condition of things,"híbrido, mezclado",混ざった、ハイブリッドの
+ve silu,"híbrido, misturado",Condição das coisas,,,"hybrid, mixed",Condition of things,"híbrido, mezclado",混ざった、ハイブリッドの
 babobi,hipócrita,Temperamento,babo,pessoa de persona,hypocrite,Temperament,hipócrita,偽善者
 uyika,ignorante,"Contrários, corpo e força",,,ignorant,"Opposites, body and strength",ignorante,無知な
 ve ave,"cauteloso, cuidadoso",Temperamento,,,"cautious, careful",Temperament,"cauteloso, cuidadoso",用心深い

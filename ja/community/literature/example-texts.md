@@ -541,7 +541,7 @@
 |---|---|---|
 | Presa pa pruni. | にんじんケーキ。 | Carrot cake. |
 | Priya pi vaku une pruni, una prufo la uno vasi pa pule. | にんじん三本、卵四個、油カップ一杯をミキサーにかけます。 | Blend three carrots, four eggs and a cup of oil in the blender. |
-| Aisu seli pi proxavosi. | 生地をボウルに入れます。 | Put the mixture in a bowl. |
+| Aisu silu pi proxavosi. | 生地をボウルに入れます。 | Put the mixture in a bowl. |
 | Osu uni vasi pa promu la uni pa prafa. | 砂糖カップ二杯と小麦粉カップ二杯を加えます。 | Add two cups of sugar and two of flour. |
 | Priyi pe igo su ge anivu. | なめらかになるまで、ゆっくり混ぜます。 | Stir slowly until it is smooth. |
 | Ifa, aisu viseru pa prafu. | 最後に、ベーキングパウダーをスプーン一杯入れます。 | Last, add a spoon of baking powder. |
@@ -747,7 +747,7 @@
 |---|---|---|
 | Hu ake kakivi, lo kre kime. | プログラミングはできませんが、アイデアがあります。 | I don't know how to code, but I have ideas. |
 | Ba iko keta pu kute. | AIエージェントにプロンプトを書きます。 | I write a prompt for the AI agent. |
-| Di aiyo koni, la ba gekivi. | それがコードを作り、私がテストします。 | It generates the code, and I test it. |
+| Di aiyo koni, la ba gikuvi. | それがコードを作り、私がテストします。 | It generates the code, and I test it. |
 | Kanekoni kokevi. | プログラムが固まります。 | The program freezes. |
 | Ba afaluvi koki, la opu di pi heki. | バグをコピーして、チャットに貼りつけます。 | I copy the bug, and paste it into the chat. |
 | Kute idu koki, la ivu di. | AIエージェントがバグを見つけて、直します。 | The AI agent finds the bug, and fixes it. |
@@ -834,40 +834,40 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Agi po xe buso. | 右手から始めて。 | Start with your right hand. |
-| Gorivi gifi pa geya uno, pe igo. | ハ長調の音階を、急がずに弾いて。 | Play the C major scale, without hurry. |
+| Gorivi gifi pa duregori uno, pe igo. | ハ長調の音階を、急がずに弾いて。 | Play the C major scale, without hurry. |
 | Abra gizi: uno, uni, une, una. | 拍を感じて：一、二、三、四。 | Feel the pulse: one, two, three, four. |
-| Gazi iti uno gizi, la gaze iti uni. | 四分音符は一拍、二分音符は二拍続きます。 | The quarter note lasts one beat, and the half note lasts two. |
-| Ti, gorivi gixu, la avu goxa. | 今度はピアニッシモで弾いて、クレッシェンドして。 | Now, play pianissimo, and make a crescendo. |
-| Gihi una gi geha pi da geyi. | この調ではファにシャープがつきます。 | F is sharp in this key. |
+| Gazi iti uno gizi, la gazasu iti uni. | 四分音符は一拍、二分音符は二拍続きます。 | The quarter note lasts one beat, and the half note lasts two. |
+| Ti, gorivi gixu, la avu izehuko. | 今度はピアニッシモで弾いて、クレッシェンドして。 | Now, play pianissimo, and make a crescendo. |
+| Gihi una gi izepreku pi da goridiso. | この調ではファにシャープがつきます。 | F is sharp in this key. |
 | Mu bosivi gogedu: bave. | 鍵盤を見ないで：よく聞いて。 | Don't look at the keys: listen. |
 | Gori la gi pi ese. | 音楽は休みの中にもあります。 | Music is also in the pause. |
 
-## 和声 · Gofi
+## 和声 · Prekunuso
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Uno goyi kre une gihi, lu fe. | 和音には三つ以上の音があります。 | A chord has three notes, or more. |
-| Sa gihi uno su gihi une, gayi gi gaye une. | ドからミまでの音程は長三度です。 | From C to E, the interval is a major third. |
+| Uno geye kre une gihi, lu fe. | 和音には三つ以上の音があります。 | A chord has three notes, or more. |
+| Sa gihi uno su gihi une, gayi gi gayisa une. | ドからミまでの音程は長三度です。 | From C to E, the interval is a major third. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | ドからソまでの音程は完全五度です。 | From C to G, the interval is a perfect fifth. |
 | Giya adru mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 | The dominant creates tension, and the tonic resolves it. |
-| Gofu hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 | Dissonance is not a mistake: it asks for a path. |
+| Usopreku hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 | Dissonance is not a mistake: it asks for a path. |
 | Guyu aiha diso, la asu efa desi. | 偽終止は家を約束して、別のドアを開けます。 | The deceptive cadence promises home, and opens another door. |
 
 ## 和音の働き · Giyi
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Giye gi pi dali pa dave, ipo giyi la giya. | 中音は主音と属音の真ん中にあります。 | The mediant is halfway between the tonic and the dominant. |
-| Giyo gi pi dali pa dave, ipo giyi la giyu. | 下中音は主音と下属音の真ん中にあります。 | The submediant is halfway between the tonic and the subdominant. |
+| Giyasu gi pi dali pa dave, ipo giyi la giya. | 中音は主音と属音の真ん中にあります。 | The mediant is halfway between the tonic and the dominant. |
+| Giyusu gi pi dali pa dave, ipo giyi la giyu. | 下中音は主音と下属音の真ん中にあります。 | The submediant is halfway between the tonic and the subdominant. |
 | Guhu mi ize pu giyi. | 導音は主音に上がりたがります。 | The leading tone wants to rise to the tonic. |
-| Pi geyu anu, guhi uno gi gihi anu. | イ短調では、第一音はラです。 | In A minor, the first degree is A. |
+| Pi darogori anu, guhi uno gi gihi anu. | イ短調では、第一音はラです。 | In A minor, the first degree is A. |
 
 ## 端の向こう · Gixaxa
 
 | ikoki | 日本語 | English |
 |---|---|---|
 | Ati gi gixuxu, oro ukiha. | 始まりはピアニッシッシモ、ほとんど静けさです。 | The beginning is pianississimo, almost silence. |
-| Uta, asixu goxa ize su gixaxa. | それから、長いクレッシェンドがフォルティッシッシモまで上がります。 | Then, a long crescendo rises to fortississimo. |
+| Uta, asixu izehuko ize su gixaxa. | それから、長いクレッシェンドがフォルティッシッシモまで上がります。 | Then, a long crescendo rises to fortississimo. |
 | Gazuzu eda pi gaxaxa, uru telu. | 三十二分音符がプレスティッシモで、雨のように過ぎます。 | The thirty-second notes pass in prestissimo, like rain. |
 
 ## 分数 · Nihu
@@ -880,7 +880,7 @@
 | Une nihu una pa presa eti to ita. | ケーキの四分の三は、もうなくなりました。 | Three quarters of the cake are already gone. |
 | Niha une pa uni gi anu. | 三かける二は六です。 | Three times two is six. |
 | Duno nihi pa suno gi duno. | 百の十パーセントは十です。 | Ten percent of one hundred is ten. |
-| Gazo gi one pa gazi. | 八分音符は四分音符の半分です。 | An eighth note is half of a quarter note. |
+| Gazisu gi one pa gazi. | 八分音符は四分音符の半分です。 | An eighth note is half of a quarter note. |
 | Une nuha uno una: da noki hu kre ita. | 三点一四：この数に終わりはありません。 | Three point one four: this number has no end. |
 
 ## 記号と角度 · Neri

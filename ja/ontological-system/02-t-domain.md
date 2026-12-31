@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -180,7 +180,7 @@ _バージョン0.065a_
 | **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
 | **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*teluvibe* レインコート、*teluvubo* 傘、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機。
+**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機。
 
 ## T-X：未来
 

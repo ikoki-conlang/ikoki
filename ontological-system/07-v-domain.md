@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** |  | *voke* fisherman |  | *voko* camera |  |
 | **U** | *vuka* printer |  | *vuki* peripheral |  | *vuku* headphones |
 
-**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikodosa* escalator, *vikori* eel, *vikosu* fuse, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
+**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikodosa* escalator, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
 
 ## V-B: Garments
 
@@ -130,7 +130,7 @@ Making and making.
 | **O** | *vova* hammer | *vove* screw |  | *vovo* nut (hardware) |  |
 | **U** | *vuva* plumb line |  | *vuvi* square (tool) |  | *vuvu* spirit level |
 
-**Longer words:** *vavodi* shed, warehouse, *vavodu* toolbox, *vavora* chisel, *vavore* pliers, *vavoro* hand plane, *vavure* wrench, spanner, *viveri* hedgehog, *viveru* sea urchin, *vivese* staple, *vivesi* stapler, *vivesu* thumbtack, *vivevi* to nail, *vivuru* electric screwdriver, power screwdriver, *vovara* sledgehammer, *vovari* woodpecker, *vovavi* to hammer, *vovayodi* construction site, *vovevi* to screw.
+**Longer words:** *vavodi* shed, warehouse, *vavodu* toolbox, *vavora* chisel, *vavore* pliers, *vavoro* hand plane, *vavure* wrench, spanner, *viveri* hedgehog, *viveru* sea urchin, *vivese* staple, *vivesi* stapler, *vivesu* thumbtack, *vivevi* to nail, *vivuru* electric screwdriver, power screwdriver, *vovapreku* accent (music), *vovara* sledgehammer, *vovari* woodpecker, *vovavi* to hammer, *vovayodi* construction site, *vovevi* to screw.
 
 ## V-R: Farming, fighting and danger
 
@@ -158,7 +158,7 @@ Making and form.
 | **O** |  |  | *vosi* plate, dish | *voso* chopsticks | *vosu* machine |
 | **U** | *vusa* bucket |  |  | *vuso* box | *vusu* toothpick |
 
-**Longer words:** *vasiki* tableware, crockery, *vasiri* tulip, *vasisa* mug, *vasoberi* surgeon, *vasopluvi* to chop, *vasosi* blade, *vasosu* pocketknife, *vasusi* lid, *vesasa* pitcher, jug, *viseru* spoon, *visesa* colander, *visesi* kitchen utensil, *visesu* pressure cooker, *vosiprebi* dish soap, detergent, *vosisa* dishwasher, *vosise* platter, serving dish, *vosisi* soup plate, *vosudi* engine room, *vusoki* container, *vusosa* crate.
+**Longer words:** *vasiki* tableware, crockery, *vasiri* tulip, *vasisa* mug, *vasoberi* surgeon, *vasopluvi* to chop, *vasoseki* engraving, print, *vasosi* blade, *vasosu* pocketknife, *vasusi* lid, *vesasa* pitcher, jug, *viseru* spoon, *visesa* colander, *visesi* kitchen utensil, *visesu* pressure cooker, *vosiprebi* dish soap, detergent, *vosisa* dishwasher, *vosise* platter, serving dish, *vosisi* soup plate, *vosudi* engine room, *vusoki* container, *vusosa* crate.
 
 ## V-F: Job roles
 
@@ -198,7 +198,7 @@ Making and quantity.
 | **O** |  | *vone* pin | *voni* fabric, cloth | *vono* patch |  |
 | **U** | *vuna* colorful clothes, colorful |  | *vuni* print (on fabric) |  | *vunu* polka dots |
 
-**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *venovi* to button, *vonibexi* wig, *vonibi* mummy, *vonida* camp, camping, *vonide* tent, stall, *vonidi* clothes rack, *vonisa* suit, *vonisase* stripe, *voniso* felt, *vonisu* scrap of fabric, *vonisube* hem, *vonivi* to dress, to wear, *vonovi* to patch, *vunari* peacock.
+**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *venovi* to button, *vonibexi* wig, *vonibi* mummy, *vonida* camp, camping, *vonide* tent, stall, *vonidi* clothes rack, *vonigori* musical texture, *vonisa* suit, *vonisase* stripe, *voniso* felt, *vonisu* scrap of fabric, *vonisube* hem, *vonivi* to dress, to wear, *vonovi* to patch, *vunari* peacock.
 
 ## V-D: Travel
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velagori* harp, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 

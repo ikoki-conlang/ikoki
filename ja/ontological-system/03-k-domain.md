@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ _バージョン0.065a_
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
 | **U** | *kuma* 翻訳 | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedeba* イデオロギー、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
+**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
 
 ## K-G：出版物
 
@@ -142,7 +142,7 @@ _バージョン0.065a_
 | **O** |  |  |  |  | *kovu* 劇場 |
 | **U** |  |  | *kuvi* 技術、テクノロジー |  | *kuvu* 技術者 |
 
-**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavudi* 舞台、*kivevi* 展示する。
+**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavivi* 芸術をする、*kavudi* 舞台、*kivevi* 展示する。
 
 ## K-R：考え
 
@@ -156,7 +156,7 @@ _バージョン0.065a_
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
 | **U** | *kura* 仕組み、体系、構造 | *kure* なぞなぞ、難問 | *kuri* 神話、伝説 | *kuro* トリック、仕掛け |  |
 
-**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*kurobi* 手品師、*kurovi* からかう、いたずらする。
+**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*keragori* 古典派、*kurobi* 手品師、*kurovi* からかう、いたずらする。
 
 ## K-S：書類と意味
 
@@ -266,7 +266,7 @@ _バージョン0.065a_
 | **O** |  |  |  | *koyo* 版 |  |
 | **U** | *kuya* 分析 |  |  |  |  |
 
-**もっと長い単語：** *keyidave* 科学的方法、*keyivoma* 博士、*keyubi* 素人、*kiyosi* 実験、*koyovi* 編集する、*kuyabi* アナリスト、分析する人、*kuyavi* 分析する。
+**もっと長い単語：** *keyidave* 科学的方法、*keyivela* 化学結合、*keyivoma* 博士、*keyubi* 素人、*kiyosi* 実験、*koyovi* 編集する、*kuyabi* アナリスト、分析する人、*kuyavi* 分析する。
 
 ## K-Z：哲学
 

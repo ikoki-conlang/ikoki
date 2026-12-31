@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -64,11 +64,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gata* オペラ | *gate* 交響曲 | *gati* 楽曲 | *gato* ソナタ | *gatu* 前奏曲 |
-| **E** | *geta* ポリフォニー | *gete* 対位法 | *geti* 音楽の織り方 | *geto* ホモフォニー | *getu* モノフォニー |
-| **I** | *gita* 近代音楽 | *gite* ロマン派 | *giti* 時代様式 | *gito* 古典派 | *gitu* バロック |
-| **O** | *gota* 練習曲 | *gote* バラード | *goti* 小品（音楽） | *goto* 夜想曲 | *gotu* 子守歌（器楽の） |
-| **U** | *guta* 野球 | *gute* ホッケー | *guti* バット（球技の） | *guto* ビリヤード |  |
+| **A** | *gata* オペラ |  | *gati* 楽曲 |  | *gatu* 前奏曲 |
+| **E** |  | *gete* 対位法 |  | *geto* ホモフォニー |  |
+| **I** | *gita* 近代音楽 |  | *giti* 時代様式 |  | *gitu* バロック |
+| **O** |  | *gote* バラード |  | *goto* 夜想曲 |  |
+| **U** | *guta* 野球 | *gute* ホッケー | *guti* バット（球技の） | *guto* ビリヤード | *gutu* 太鼓、ドラム |
+
+**もっと長い単語：** *gatisa* ソナタ、*gatisu* 小品（音楽）。
 
 ## G-K：計画の実行
 
@@ -76,12 +78,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaka* 発案 | *gake* 計画 | *gaki* 組織 | *gako* 実行 | *gaku* 見直し |
-| **E** | *geka* 調査 | *geke* 点検 | *geki* 試験 | *geko* 確認 |  |
-| **I** | *gika* 優秀さ | *gike* 効率 | *giki* 成果 | *giko* 平凡さ |  |
-| **O** | *goka* 才能 | *goke* 技能 | *goki* 適性 |  |  |
+| **A** | *gaka* 発案 |  | *gaki* 組織、準備 |  | *gaku* 見直し |
+| **E** |  | *geke* 点検 |  | *geko* 確認 |  |
+| **I** | *gika* 優秀さ |  | *giki* 成果、出来 |  | *giku* 試験、テスト |
+| **O** |  | *goke* 技能、能力 |  |  |  |
+| **U** | *guka* 実行 |  |  |  |  |
 
-**もっと長い単語：** *gakivi* 組織する、*gakovi* 実行する、*gakuvi* 見直す、*gekabi* 探偵、*gekivi* 試す、*gekovi* 確かめる、*gokabi* 天才。
+**もっと長い単語：** *gakivi* 組織する、*gakuvi* 見直す、*gekovi* 確かめる、*gikisa* 効率、*gikisu* 平凡さ、*gikuvi* 試す、テストする、*gokesi* 適性、*gukavi* 実行する。
 
 ## G-B：スポーツ（基本）
 
@@ -109,7 +112,7 @@ _バージョン0.065a_
 | **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 | *gomi* お出かけ | *gomo* 出かける（遊びに） | *gomu* 観光客 |
 | **U** | *guma* たこ（遊び） |  | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
 
-**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gomadi* ナイトクラブ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
+**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gomadi* ナイトクラブ、*gomageru* サンバ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
 
 ## G-G：楽器
 
@@ -117,13 +120,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaga* フルート | *gage* オーボエ | *gagi* 管楽器 | *gago* クラリネット | *gagu* ファゴット |
-| **E** | *gega* トランペット | *gege* ホルン | *gegi* 金管楽器 | *gego* トロンボーン | *gegu* チューバ |
-| **I** | *giga* シンバル | *gige* スネアドラム | *gigi* 打楽器 | *gigo* 太鼓 | *gigu* バスドラム |
-| **O** | *goga* パイプオルガン | *goge* ピアノ | *gogi* 鍵盤楽器 | *gogo* アコーディオン | *gogu* チェンバロ |
-| **U** | *guga* バイオリン | *guge* ビオラ | *gugi* 弦楽器 | *gugo* チェロ | *gugu* コントラバス |
+| **A** | *gaga* フルート |  | *gagi* 管楽器 |  | *gagu* ファゴット |
+| **E** |  | *gege* ホルン |  | *gego* トロンボーン |  |
+| **I** | *giga* シンバル |  | *gigi* 打楽器 |  | *gigu* バスドラム |
+| **O** |  | *goge* ピアノ |  | *gogo* アコーディオン |  |
+| **U** | *guga* バイオリン |  | *gugi* 弦楽器 |  | *gugu* コントラバス |
 
-**もっと長い単語：** *gagosa* サックス、*gigisu* がらがら、マラカス、*gogebi* ピアニスト、*gogedu* 鍵（鍵盤の）、*gugabi* バイオリニスト。
+**もっと長い単語：** *gagisa* サックス、*gagisu* クラリネット、*gegesa* チューバ、*gigisa* ドラムセット、*gigisu* がらがら、マラカス、*gogebi* ピアニスト、*gogedu* 鍵（鍵盤の）、*gogesi* 鍵盤楽器、*gogesu* チェンバロ、*gugabi* バイオリニスト、*gugasa* ビオラ、*gugasu* マンドリン、*gugisa* チェロ。
 
 ## G-V：手順
 
@@ -145,13 +148,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gara* 指揮者 | *gare* 作曲家 | *gari* 音楽家 | *garo* 歌手 | *garu* 楽器 |
-| **E** | *gera* アルバム（音楽） |  |  | *gero* サビ、リフレイン | *geru* 歌 |
+| **A** | *gara* 指揮者 |  | *gari* 音楽家 |  | *garu* 楽器 |
+| **E** |  |  |  | *gero* サビ、リフレイン | *geru* 歌 |
 | **I** |  |  | *giri* スタミナ、息 |  | *giru* 節（歌の） |
-| **O** | *gora* ドラムセット | *gore* 電子キーボード | *gori* 音楽 | *goro* タンバリン | *goru* ハーモニカ |
+| **O** |  | *gore* 電子キーボード | *gori* 音楽 | *goro* タンバリン |  |
 | **U** | *gura* テレビゲーム | *gure* 盤（ゲームの） | *guri* トランプ | *guro* パズル | *guru* さいころ |
 
-**もっと長い単語：** *gerubi* 吟遊詩人、*geruvu* 鼻歌を歌う、*gimosi* トランプの札、*gorihi* 楽譜、*gorivi* 演奏する、*gurivi* カードを切る、シャッフルする。
+**もっと長い単語：** *gerubi* 吟遊詩人、*gerunuso* アルバム（音楽）、*geruvu* 鼻歌を歌う、*gimosi* トランプの札、*goribelu* 作曲家、*goridiso* 調（音楽）、*goridisovi* 転調する、*gorigemi* コンサート、*gorihi* 楽譜、*gorinuso* バンド、*gorisa* 楽章、*goritine* 小節、*gorivi* 演奏する、*gurivi* カードを切る、シャッフルする。
 
 ## G-S：スタイルと流行
 
@@ -159,10 +162,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *gesa* 豪華さ | *gese* 上品さ | *gesi* スタイル |  | *gesu* だらしなさ |
-| **I** | *gisa* 新しさ | *gise* 流行の動き | *gisi* ファッション | *giso* 習慣 | *gisu* すたれること |
-| **O** | *gosa* クラシックな | *gose* 伝統的な |  |  |  |
+| **A** |  |  |  |  | *gasu* 習慣 |
+| **E** |  | *gese* 上品さ |  | *geso* スタイル |  |
+| **I** | *gisa* 新しさ |  | *gisi* ファッション、流行 |  | *gisu* すたれること |
+| **O** |  | *gose* 伝統的な |  | *goso* クラシックな、古典的な |  |
 | **U** | *gusa* ボウリング |  | *gusi* 射的 | *guso* ダーツ |  |
+
+**もっと長い単語：** *gesesa* 豪華さ、*gesesu* だらしなさ。
 
 ## G-F：リズム・旋律・音階
 
@@ -171,11 +177,10 @@ _バージョン0.065a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gafa* チャンピオン |  | *gafi* リズム |  |  |
-| **I** | *gifa* 半音階 | *gife* 全音階 | *gifi* 音階 | *gifo* 五音音階 | *gifu* アルペジオ |
-| **O** | *gofa* 協和音 |  | *gofi* 和声、ハーモニー |  | *gofu* 不協和音 |
+| **I** | *gifa* 半音階 |  | *gifi* 音階 |  | *gifu* アルペジオ |
 | **U** | *gufa* 上行する旋律 |  | *gufi* メロディー、旋律 |  | *gufu* 下行する旋律 |
 
-**もっと長い単語：** *gifuvi* アルペジオで弾く、*gofivi* 調和させる。
+**もっと長い単語：** *gifuvi* アルペジオで弾く。
 
 ## G-H：声と音符
 
@@ -183,13 +188,11 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaha* ソプラノ | *gahe* アルト | *gahi* 声種（合唱の） | *gaho* テノール | *gahu* バス（声） |
-| **E** | *geha* シャープ（音楽） |  | *gehi* ナチュラル（音楽） |  | *gehu* フラット（音楽） |
+| **A** | *gaha* ソプラノ |  | *gahi* 声種（合唱の） |  | *gahu* バス（声） |
 | **I** | *giha* 高い音 |  | *gihi* 音（音符の） |  | *gihu* 低い音 |
-| **O** | *goha* ト音記号 |  | *gohi* ハ音記号 |  | *gohu* ヘ音記号 |
 | **U** | *guha* 上主音 |  | *guhi* 音度 |  | *guhu* 導音 |
 
-**もっと長い単語：** *gehaha* ダブルシャープ、*gehuhu* ダブルフラット、*gihivi* 調律する。
+**もっと長い単語：** *gihivi* 調律する。
 
 ## G-N：生の音楽
 
@@ -197,13 +200,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gana* オーケストラ | *gane* バンド | *gani* 合奏団 | *gano* 二重奏 | *ganu* 独奏 |
-| **E** | *gena* エレキギター | *gene* バンジョー | *geni* マンドリン | *geno* ビリンバウ |  |
-| **I** | *gina* ロック（音楽） | *gine* サンバ | *gini* 音楽のジャンル | *gino* ジャズ | *ginu* ワルツ |
-| **O** | *gona* ハープ | *gone* アコースティックギター | *goni* 弦をはじく楽器 | *gono* ギター | *gonu* カヴァキーニョ（小型ギター） |
-| **U** | *guna* ショー | *gune* コンサート | *guni* ライブ | *guno* リハーサル | *gunu* 即興 |
+| **A** | *gana* オーケストラ |  | *gani* 合奏団 |  | *ganu* 独奏、ソロ |
+| **E** |  | *gene* バンジョー |  | *geno* ビリンバウ |  |
+| **I** | *gina* ロック（音楽） |  | *gini* 音楽のジャンル |  | *ginu* ワルツ |
+| **O** |  | *gone* アコースティックギター |  | *gono* ギター |  |
+| **U** | *guna* ショー、公演 |  | *guni* ライブ |  | *gunu* 即興 |
 
-**もっと長い単語：** *ganusi* 肥料、*ganuva* 耕す、*ganuvi* 肥料をやる、*gonesu* ギターのピック、*gonihi* 運指、*gunovi* リハーサルをする、*gunuvi* 即興で演奏する。
+**もっと長い単語：** *ganusi* 肥料、*ganuva* 耕す、*ganuvi* 肥料をやる、*gonesu* ギターのピック、*gonosu* カヴァキーニョ（小型ギター）、*gunasu* リハーサル、*gunasuvi* リハーサルをする、*gunuvi* 即興で演奏する。
 
 ## G-D：競技とプレー
 
@@ -239,13 +242,12 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaxa* プレスト | *gaxe* アレグロ | *gaxi* モデラート | *gaxo* 賞、トロフィー | *gaxu* ラルゴ |
-| **E** | *gexa* アッチェレランド |  | *gexi* ア・テンポ | *gexo* アダージョ | *gexu* リタルダンド |
-| **I** | *gixa* フォルティッシモ | *gixe* フォルテ | *gixi* 強弱（音楽） | *gixo* ピアノ（弱く） | *gixu* ピアニッシモ |
-| **O** | *goxa* クレッシェンド |  |  |  | *goxu* デクレッシェンド |
-| **U** | *guxa* スタッカート | *guxe* アクセント（音楽） | *guxi* アーティキュレーション | *guxo* テヌート | *guxu* レガート |
+| **A** | *gaxa* プレスト |  | *gaxi* モデラート | *gaxo* 賞、トロフィー | *gaxu* ラルゴ |
+| **E** |  |  |  | *gexo* アダージョ |  |
+| **I** | *gixa* フォルティッシモ |  | *gixi* 強弱（音楽） |  | *gixu* ピアニッシモ |
+| **U** | *guxa* スタッカート |  | *guxi* アーティキュレーション |  | *guxu* レガート |
 
-**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxuxu* ラルギッシモ、*gexavi* テンポを速める、*gexuvi* テンポを遅くする、*gixaxa* フォルティッシッシモ、*gixuxu* ピアニッシッシモ。
+**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
 
 ## G-Y：和声
 
@@ -253,13 +255,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaya* 増音程 | *gaye* 長音程 | *gayi* 音程 | *gayo* 短音程 | *gayu* 減音程 |
-| **E** | *geya* 長調 |  | *geyi* 調（音楽） |  | *geyu* 短調 |
-| **I** | *giya* 属音 | *giye* 中音 | *giyi* 主音 | *giyo* 下中音 | *giyu* 下属音 |
-| **O** | *goya* 九の和音 | *goye* 七の和音 | *goyi* 和音 | *goyo* 三和音 | *goyu* 二音の和音 |
-| **U** | *guya* 完全終止 | *guye* 変終止 | *guyi* 終止形 | *guyo* 半終止 | *guyu* 偽終止 |
+| **A** | *gaya* 増音程 |  | *gayi* 音程、完全音程 |  | *gayu* 減音程 |
+| **E** |  | *geye* 和音 |  |  |  |
+| **I** | *giya* 属音 |  | *giyi* 主音 |  | *giyu* 下属音 |
+| **O** |  | *goye* 七の和音 |  | *goyo* 三和音 |  |
+| **U** | *guya* 完全終止 |  | *guyi* 終止形 |  | *guyu* 偽終止 |
 
-**もっと長い単語：** *gayaya* 重増音程、*gayuyu* 重減音程、*geyivi* 転調する。
+**もっと長い単語：** *gayaya* 重増音程、*gayisa* 長音程、*gayisu* 短音程、*gayuyu* 重減音程、*geyesa* 九の和音、*geyesu* 二音の和音、*giyasu* 中音、*giyusu* 下中音、*guyiru* 半終止、*guyisu* 変終止。
 
 ## G-Z：拍子と長さ
 
@@ -267,13 +269,13 @@ _バージョン0.065a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaza* 全音符 | *gaze* 二分音符 | *gazi* 四分音符 | *gazo* 八分音符 | *gazu* 十六分音符 |
-| **E** | *geza* 四拍子 | *geze* 三拍子 | *gezi* 小節 | *gezo* 二拍子 |  |
-| **I** | *giza* 強拍 |  | *gizi* 拍 | *gizo* 裏拍 | *gizu* 弱拍 |
-| **O** | *goza* 楽章 | *goze* 部分（楽曲の） | *gozi* 楽節 | *gozo* フレーズ（音楽） | *gozu* 動機（音楽） |
-| **U** | *guza* トリル | *guze* ターン（音楽） | *guzi* 装飾音 | *guzo* モルデント | *guzu* 前打音 |
+| **A** | *gaza* 全音符 |  | *gazi* 四分音符 |  | *gazu* 十六分音符 |
+| **E** |  | *geze* 三拍子 |  | *gezo* 二拍子 |  |
+| **I** | *giza* 強拍 |  | *gizi* 拍 |  | *gizu* 弱拍 |
+| **O** |  | *goze* 部分（楽曲の） |  | *gozo* フレーズ（音楽） |  |
+| **U** | *guza* トリル |  | *guzi* 装飾音 |  | *guzu* 前打音 |
 
-**もっと長い単語：** *gazaza* 倍全音符、*gazuzu* 三十二分音符、*gazuzuzu* 六十四分音符、*gizisi* メトロノーム、*guzivi* 飾りをつける。
+**もっと長い単語：** *gazasu* 二分音符、*gazaza* 倍全音符、*gazisu* 八分音符、*gazuzu* 三十二分音符、*gazuzuzu* 六十四分音符、*gezosa* 四拍子、*gizisi* メトロノーム、*gizusi* 裏拍、*gozosa* 楽節、*gozosu* 動機（音楽）、*guzasu* モルデント、*guzisu* ターン（音楽）、*guzivi* 飾りをつける。
 
 ## Gのある反対語
 

@@ -81,7 +81,7 @@
 |---|---|
 | Hu ake kakivi, lo kre kime. | I don't know how to code, but I have ideas. |
 | Ba iko keta pu kute. | I write a prompt for the AI agent. |
-| Di aiyo koni, la ba gekivi. | It generates the code, and I test it. |
+| Di aiyo koni, la ba gikuvi. | It generates the code, and I test it. |
 | Kanekoni kokevi. | The program freezes. |
 | Ba afaluvi koki, la opu di pi heki. | I copy the bug, and paste it into the chat. |
 | Kute idu koki, la ivu di. | The AI agent finds the bug, and fixes it. |
@@ -152,15 +152,15 @@
 | Ba udi uno nihi, ale kire. | I lose one percent, according to the plan. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. |
 
-## Harmony · Gofi
+## Harmony · Prekunuso
 
 | Ikoki | English |
 |---|---|
-| Uno goyi kre une gihi, lu fe. | A chord has three notes, or more. |
-| Sa gihi uno su gihi une, gayi gi gaye une. | From C to E, the interval is a major third. |
+| Uno geye kre une gihi, lu fe. | A chord has three notes, or more. |
+| Sa gihi uno su gihi une, gayi gi gayisa une. | From C to E, the interval is a major third. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | From C to G, the interval is a perfect fifth. |
 | Giya adru mosi, la giyi tavo. | The dominant creates tension, and the tonic resolves it. |
-| Gofu hu gi uno uzika: di emo dave. | Dissonance is not a mistake: it asks for a path. |
+| Usopreku hu gi uno uzika: di emo dave. | Dissonance is not a mistake: it asks for a path. |
 | Guyu aiha diso, la asu efa desi. | The deceptive cadence promises home, and opens another door. |
 
 ## Signs and angles · Neri

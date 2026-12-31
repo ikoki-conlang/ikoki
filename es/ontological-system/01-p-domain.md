@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Materia y persona.
 | **E** |  | *pebe* algodón |  |  |  |
 | **I** | *piba* vara |  |  |  |  |
 
-**Palabras más largas:** *pabebi* carpintero, *paberu* termita, *pabevaso* sierra, *pabevasoru* serrucho, *pabevasovi* serruchar, aserrar, *pabezare* barniz.
+**Palabras más largas:** *pabebi* carpintero, *pabepuze* oboe, *paberu* termita, *pabevaso* sierra, *pabevasoru* serrucho, *pabevasovi* serruchar, aserrar, *pabezare* barniz.
 
 ## P-M: Materia blanda
 
@@ -157,7 +157,7 @@ Materia y forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* oro |
 
-**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasodori* espinaca, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* cremallera, cierre de ropa, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía).
+**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasodori* espinaca, *pasogori* instrumento de metal, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* cremallera, cierre de ropa, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía), *posupuze* trompeta.
 
 ## P-F: Limpieza
 

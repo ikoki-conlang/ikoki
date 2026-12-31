@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ Knowledge and feeling.
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
 | **U** | *kuma* translation | *kume* illusion | *kumi* unconscious |  |  |
 
-**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedeba* ideology, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *kumabi* translator, interpreter, *kumavi* to translate.
+**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedave* planning, *kimedeba* ideology, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *kumabi* translator, interpreter, *kumavi* to translate.
 
 ## K-G: Publications
 
@@ -142,7 +142,7 @@ Knowledge and making.
 | **O** |  |  |  |  | *kovu* theater, amphitheater |
 | **U** |  |  | *kuvi* technique, technology |  | *kuvu* technician |
 
-**Longer words:** *kavidi* museum, *kavidu* gallery, *kavudi* stage, *kivevi* to exhibit.
+**Longer words:** *kavidi* museum, *kavidu* gallery, *kavivi* to make art, *kavudi* stage, *kivevi* to exhibit.
 
 ## K-R: Ideas
 
@@ -156,7 +156,7 @@ Knowledge and life.
 | **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
 | **U** | *kura* system, structure | *kure* enigma, riddle | *kuri* myth, legend | *kuro* trick |  |
 
-**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *kurobi* magician, *kurovi* to tease, to prank.
+**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *keragori* Classicism, *kurobi* magician, *kurovi* to tease, to prank.
 
 ## K-S: Documents and meaning
 
@@ -266,7 +266,7 @@ Knowledge and depth.
 | **O** |  |  |  | *koyo* edition |  |
 | **U** | *kuya* analysis |  |  |  |  |
 
-**Longer words:** *keyidave* scientific method, *keyivoma* doctor (PhD), *keyubi* layperson, *kiyosi* experiment, *koyovi* to edit, *kuyabi* analyst, *kuyavi* to analyze.
+**Longer words:** *keyidave* scientific method, *keyivela* chemical bond, *keyivoma* doctor (PhD), *keyubi* layperson, *kiyosi* experiment, *koyovi* to edit, *kuyabi* analyst, *kuyavi* to analyze.
 
 ## K-Z: Philosophy
 

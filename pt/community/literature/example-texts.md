@@ -541,7 +541,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Presa pa pruni. | Bolo de cenoura. |
 | Priya pi vaku une pruni, una prufo la uno vasi pa pule. | Bata no liquidificador três cenouras, quatro ovos e uma xícara de óleo. |
-| Aisu seli pi proxavosi. | Coloque a mistura em uma tigela. |
+| Aisu silu pi proxavosi. | Coloque a mistura em uma tigela. |
 | Osu uni vasi pa promu la uni pa prafa. | Junte duas xícaras de açúcar e duas de farinha. |
 | Priyi pe igo su ge anivu. | Mexa devagar até ficar liso. |
 | Ifa, aisu viseru pa prafu. | Por último, coloque uma colher de fermento. |
@@ -747,7 +747,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Hu ake kakivi, lo kre kime. | Eu não sei programar, mas eu tenho ideias. |
 | Ba iko keta pu kute. | Eu escrevo um prompt para o agente de IA. |
-| Di aiyo koni, la ba gekivi. | Ele gera o código, e eu testo. |
+| Di aiyo koni, la ba gikuvi. | Ele gera o código, e eu testo. |
 | Kanekoni kokevi. | O programa trava. |
 | Ba afaluvi koki, la opu di pi heki. | Eu copio o bug, e o colo na conversa. |
 | Kute idu koki, la ivu di. | O agente de IA encontra o bug, e o conserta. |
@@ -834,40 +834,40 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Agi po xe buso. | Comece com a mão direita. |
-| Gorivi gifi pa geya uno, pe igo. | Toque a escala musical de dó maior, sem pressa. |
+| Gorivi gifi pa duregori uno, pe igo. | Toque a escala musical de dó maior, sem pressa. |
 | Abra gizi: uno, uni, une, una. | Sinta o pulso musical: um, dois, três, quatro. |
-| Gazi iti uno gizi, la gaze iti uni. | A semínima dura um pulso musical, e a mínima dura dois. |
-| Ti, gorivi gixu, la avu goxa. | Agora, toque pianíssimo, e faça um crescendo. |
-| Gihi una gi geha pi da geyi. | O fá é sustenido nesta tonalidade. |
+| Gazi iti uno gizi, la gazasu iti uni. | A semínima dura um pulso musical, e a mínima dura dois. |
+| Ti, gorivi gixu, la avu izehuko. | Agora, toque pianíssimo, e faça um crescendo. |
+| Gihi una gi izepreku pi da goridiso. | O fá é sustenido nesta tonalidade. |
 | Mu bosivi gogedu: bave. | Não olhe as teclas: escute. |
 | Gori la gi pi ese. | A música também está na pausa. |
 
-## Harmonia · Gofi
+## Harmonia · Prekunuso
 
 | Ikoki | Português |
 |---|---|
-| Uno goyi kre une gihi, lu fe. | Um acorde tem três notas musicais, ou mais. |
-| Sa gihi uno su gihi une, gayi gi gaye une. | De dó até mi, o intervalo é uma terça maior. |
+| Uno geye kre une gihi, lu fe. | Um acorde tem três notas musicais, ou mais. |
+| Sa gihi uno su gihi une, gayi gi gayisa une. | De dó até mi, o intervalo é uma terça maior. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | De dó até sol, o intervalo é uma quinta justa. |
 | Giya adru mosi, la giyi tavo. | A dominante cria tensão, e a tônica resolve. |
-| Gofu hu gi uno uzika: di emo dave. | A dissonância não é um erro: ela pede um caminho. |
+| Usopreku hu gi uno uzika: di emo dave. | A dissonância não é um erro: ela pede um caminho. |
 | Guyu aiha diso, la asu efa desi. | A cadência de engano promete a casa, e abre outra porta. |
 
 ## As funções · Giyi
 
 | Ikoki | Português |
 |---|---|
-| Giye gi pi dali pa dave, ipo giyi la giya. | A mediante está no meio do caminho, entre a tônica e a dominante. |
-| Giyo gi pi dali pa dave, ipo giyi la giyu. | A submediante está no meio do caminho, entre a tônica e a subdominante. |
+| Giyasu gi pi dali pa dave, ipo giyi la giya. | A mediante está no meio do caminho, entre a tônica e a dominante. |
+| Giyusu gi pi dali pa dave, ipo giyi la giyu. | A submediante está no meio do caminho, entre a tônica e a subdominante. |
 | Guhu mi ize pu giyi. | A sensível quer subir para a tônica. |
-| Pi geyu anu, guhi uno gi gihi anu. | Em lá menor, o primeiro grau é lá. |
+| Pi darogori anu, guhi uno gi gihi anu. | Em lá menor, o primeiro grau é lá. |
 
 ## Além da ponta · Gixaxa
 
 | Ikoki | Português |
 |---|---|
 | Ati gi gixuxu, oro ukiha. | O começo é pianissíssimo, quase silêncio. |
-| Uta, asixu goxa ize su gixaxa. | Depois, um crescendo comprido sobe até o fortissíssimo. |
+| Uta, asixu izehuko ize su gixaxa. | Depois, um crescendo comprido sobe até o fortissíssimo. |
 | Gazuzu eda pi gaxaxa, uru telu. | As fusas passam em prestíssimo, como chuva. |
 
 ## Frações · Nihu
@@ -880,7 +880,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Une nihu una pa presa eti to ita. | Três quartos do bolo já acabaram. |
 | Niha une pa uni gi anu. | O triplo de dois é seis. |
 | Duno nihi pa suno gi duno. | Dez por cento de cem é dez. |
-| Gazo gi one pa gazi. | Uma colcheia é metade de uma semínima. |
+| Gazisu gi one pa gazi. | Uma colcheia é metade de uma semínima. |
 | Une nuha uno una: da noki hu kre ita. | Três vírgula um quatro: este número não tem fim. |
 
 ## Sinais e ângulos · Neri

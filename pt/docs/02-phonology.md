@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 ## Visão geral
 
@@ -27,7 +27,7 @@ A ordem abaixo é a ordem dos assuntos. Veja [o sistema ontológico](09-ontologi
 | **K** | /k/ | oclusiva, fundo da língua | surda | *k* de *sky* | *c* de *casa* | *kahe*, livro |
 | **B** | /b/ | oclusiva, lábios | sonora | *b* de *ball* | *b* de *buba* | *bale*, mãe |
 | **M** | /m/ | nasal, lábios | sonora | *m* de *moon* | *m* de *mala* | *mera*, esperança |
-| **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gato*, nunca o de *gelo* | *gori*, música |
+| **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gatisa*, nunca o de *gelo* | *gori*, música |
 | **V** | /v/ | fricativa, lábio e dentes | sonora | *v* de *van* | *v* de *vaca* | *vido*, carro |
 | **R** | /ɾ/ | um toque da língua | sonora | *tt* do *butter* americano | *r* de *caro* | *proyu*, pão |
 | **S** | /s/ | fricativa, ponta da língua | surda | *s* de *sun*, nunca o de *rose* | *s* de *sapu*, nunca o de *casa* | *safi*, vermelho |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -67,7 +67,7 @@ Vida y conocimiento.
 | **O** |  | *proke* pasado de cocción | *proki* sombra |  |  |
 | **U** | *pruka* picante | *pruke* salado | *pruki* sabor | *pruko* agrio | *pruku* amargo |
 
-**Palabras más largas:** *prakedori* cilantro, *prakepilo* perfume, *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prekuvuso* altavoz, parlante, *prikokuke* lápiz de color, *prikopide* vitral, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
+**Palabras más largas:** *prakedori* cilantro, *prakepilo* perfume, *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prekunuso* armonía de los sonidos, *prekunusovi* armonizar, *prekuvuso* altavoz, parlante, *prikokuke* lápiz de color, *prikopide* vitral, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
 
 ## R-B: Higiene y belleza
 

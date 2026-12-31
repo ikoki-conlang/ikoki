@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.065a_
 | **O** |  | *voke* 漁師 |  | *voko* カメラ |  |
 | **U** | *vuka* プリンター |  | *vuki* 周辺機器 |  | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vakesodi* アンテナ、*vakesuko* テレビ、*vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikodosa* エスカレーター、*vikori* うなぎ、*vikosu* ヒューズ、*vikovosu* 充電器、*vikovuso* 電池、バッテリー、*vikozare* ランプ、電球、*vikozareru* 懐中電灯、*vikusi* 差し込みプラグ、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
+**もっと長い単語：** *vakesodi* アンテナ、*vakesuko* テレビ、*vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikodosa* エスカレーター、*vikori* うなぎ、*vikosu* ヒューズ、*vikovela* エレキギター、*vikovosu* 充電器、*vikovuso* 電池、バッテリー、*vikozare* ランプ、電球、*vikozareru* 懐中電灯、*vikusi* 差し込みプラグ、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
 
 ## V-B：服の種類
 
@@ -130,7 +130,7 @@ _バージョン0.065a_
 | **O** | *vova* 金づち | *vove* ねじ |  | *vovo* ナット |  |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vavodi* 物置、倉庫、*vavodu* 道具箱、*vavora* ノミ（大工道具）、*vavore* ペンチ、*vavoro* かんな、*vavure* レンチ、スパナ、*viveri* ハリネズミ、*viveru* ウニ、*vivese* ホチキスの針、*vivesi* ホッチキス、*vivesu* 画びょう、*vivevi* くぎを打つ、*vivuru* 電動ドライバー、*vovara* 大ハンマー、*vovari* キツツキ、*vovavi* 金づちで打つ、*vovayodi* 工事現場、*vovevi* ねじで締める。
+**もっと長い単語：** *vavodi* 物置、倉庫、*vavodu* 道具箱、*vavora* ノミ（大工道具）、*vavore* ペンチ、*vavoro* かんな、*vavure* レンチ、スパナ、*viveri* ハリネズミ、*viveru* ウニ、*vivese* ホチキスの針、*vivesi* ホッチキス、*vivesu* 画びょう、*vivevi* くぎを打つ、*vivuru* 電動ドライバー、*vovapreku* アクセント（音楽）、*vovara* 大ハンマー、*vovari* キツツキ、*vovavi* 金づちで打つ、*vovayodi* 工事現場、*vovevi* ねじで締める。
 
 ## V-R：栽培・戦い・危険
 
@@ -158,7 +158,7 @@ _バージョン0.065a_
 | **O** |  |  | *vosi* 皿 | *voso* 箸 | *vosu* 機械 |
 | **U** | *vusa* バケツ |  |  | *vuso* 箱 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasopluvi* 刻む、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*viseru* スプーン、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosiprebi* 洗剤、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusoki* 入れ物、*vusosa* 木箱。
+**もっと長い単語：** *vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasoberi* 外科医、*vasopluvi* 刻む、*vasoseki* 版画、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*viseru* スプーン、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosiprebi* 洗剤、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusoki* 入れ物、*vusosa* 木箱。
 
 ## V-F：職務
 
@@ -198,7 +198,7 @@ _バージョン0.065a_
 | **O** |  | *vone* ピン | *voni* 布 | *vono* 継ぎ当て |  |
 | **U** | *vuna* 色鮮やかな |  | *vuni* 模様、柄 |  | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*venovi* ボタンをとめる、*vonibexi* かつら、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonisa* スーツ、背広、*vonisase* しま模様、*voniso* フェルト、*vonisu* 端切れ、*vonisube* すそ、*vonivi* 着る、服を着せる、*vonovi* 継ぎを当てる、*vunari* クジャク。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*venovi* ボタンをとめる、*vonibexi* かつら、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonigori* 音楽の織り方、*vonisa* スーツ、背広、*vonisase* しま模様、*voniso* フェルト、*vonisu* 端切れ、*vonisube* すそ、*vonivi* 着る、服を着せる、*vonovi* 継ぎを当てる、*vunari* クジャク。
 
 ## V-D：旅行
 
@@ -226,7 +226,7 @@ _バージョン0.065a_
 | **O** |  | *vole* リュックサック |  | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン |  | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velagori* ハープ、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
 
 ## V-X：衣装と織物
 

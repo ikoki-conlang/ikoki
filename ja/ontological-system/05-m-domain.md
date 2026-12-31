@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ _バージョン0.065a_
 | **I** |  |  | *misi* 感覚 | *miso* 不快 | *misu* 苦しむ |
 | **O** |  |  | *mosi* 緊張 | *moso* 不安 |  |
 
-**もっと長い単語：** *mesidovu* 恋愛関係、関係、*mesiseki* 絵文字、スタンプ、*misovi* じゃまをする。
+**もっと長い単語：** *mesidovu* 恋愛関係、関係、*mesigori* ロマン派、*mesiseki* 絵文字、スタンプ、*misovi* じゃまをする。
 
 ## M-D：役職と領地
 

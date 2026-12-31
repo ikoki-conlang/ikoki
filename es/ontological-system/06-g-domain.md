@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -64,11 +64,13 @@ Ritmo y tiempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gata* ópera | *gate* sinfonía | *gati* pieza musical | *gato* sonata | *gatu* preludio |
-| **E** | *geta* polifonía | *gete* contrapunto | *geti* textura musical | *geto* homofonía | *getu* monofonía |
-| **I** | *gita* música moderna | *gite* romanticismo | *giti* estilo de época | *gito* clasicismo | *gitu* barroco |
-| **O** | *gota* estudio musical | *gote* balada | *goti* miniatura musical | *goto* nocturno musical | *gotu* berceuse |
-| **U** | *guta* béisbol | *gute* hockey | *guti* palo de juego, bate de béisbol | *guto* billar |  |
+| **A** | *gata* ópera |  | *gati* pieza musical |  | *gatu* preludio |
+| **E** |  | *gete* contrapunto |  | *geto* homofonía |  |
+| **I** | *gita* música moderna |  | *giti* estilo de época |  | *gitu* barroco |
+| **O** |  | *gote* balada |  | *goto* nocturno musical |  |
+| **U** | *guta* béisbol | *gute* hockey | *guti* palo de juego, bate de béisbol | *guto* billar | *gutu* tambor |
+
+**Palabras más largas:** *gatisa* sonata, *gatisu* miniatura musical.
 
 ## G-K: Llevar a cabo un plan
 
@@ -76,12 +78,13 @@ Ritmo y conocimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaka* iniciativa | *gake* planificación | *gaki* organización | *gako* ejecución | *gaku* revisión |
-| **E** | *geka* investigación (de un hecho) | *geke* inspección | *geki* prueba, test | *geko* verificación |  |
-| **I** | *gika* excelencia | *gike* eficiencia | *giki* desempeño | *giko* mediocridad |  |
-| **O** | *goka* talento | *goke* habilidad | *goki* aptitud |  |  |
+| **A** | *gaka* iniciativa |  | *gaki* organización |  | *gaku* revisión |
+| **E** |  | *geke* inspección |  | *geko* verificación |  |
+| **I** | *gika* excelencia |  | *giki* desempeño |  | *giku* prueba, test |
+| **O** |  | *goke* habilidad |  |  |  |
+| **U** | *guka* ejecución |  |  |  |  |
 
-**Palabras más largas:** *gakivi* organizar, *gakovi* ejecutar, *gakuvi* revisar, *gekabi* detective, *gekivi* probar (hacer una prueba), *gekovi* verificar, *gokabi* genio.
+**Palabras más largas:** *gakivi* organizar, *gakuvi* revisar, *gekovi* verificar, *gikisa* eficiencia, *gikisu* mediocridad, *gikuvi* probar (hacer una prueba), *gokesi* aptitud, *gukavi* ejecutar.
 
 ## G-B: Deporte
 
@@ -109,7 +112,7 @@ Ritmo y sentimiento.
 | **O** | *goma* baile, danza | *gome* excursión | *gomi* paseo | *gomo* pasear | *gomu* turista |
 | **U** | *guma* cometa, papalote |  | *gumi* muñeca | *gumo* juguete | *gumu* trompo |
 
-**Palabras más largas:** *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gomadi* discoteca, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
+**Palabras más largas:** *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gomadi* discoteca, *gomageru* samba, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
 
 ## G-G: Instrumentos musicales
 
@@ -117,13 +120,13 @@ Ritmo y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaga* flauta | *gage* oboe | *gagi* instrumento de viento | *gago* clarinete | *gagu* fagot |
-| **E** | *gega* trompeta | *gege* trompa | *gegi* instrumento de metal | *gego* trombón | *gegu* tuba |
-| **I** | *giga* platillos | *gige* redoblante | *gigi* percusión | *gigo* tambor | *gigu* bombo |
-| **O** | *goga* órgano de tubos | *goge* piano | *gogi* instrumento de teclado | *gogo* acordeón | *gogu* clavecín |
-| **U** | *guga* violín | *guge* viola | *gugi* instrumento de cuerdas | *gugo* violonchelo | *gugu* contrabajo |
+| **A** | *gaga* flauta |  | *gagi* instrumento de viento |  | *gagu* fagot |
+| **E** |  | *gege* trompa |  | *gego* trombón |  |
+| **I** | *giga* platillos |  | *gigi* percusión |  | *gigu* bombo |
+| **O** |  | *goge* piano |  | *gogo* acordeón |  |
+| **U** | *guga* violín |  | *gugi* instrumento de cuerdas |  | *gugu* contrabajo |
 
-**Palabras más largas:** *gagosa* saxofón, *gigisu* sonajero, maraca, *gogebi* pianista, *gogedu* tecla, *gugabi* violinista.
+**Palabras más largas:** *gagisa* saxofón, *gagisu* clarinete, *gegesa* tuba, *gigisa* batería (de música), *gigisu* sonajero, maraca, *gogebi* pianista, *gogedu* tecla, *gogesi* instrumento de teclado, *gogesu* clavecín, *gugabi* violinista, *gugasa* viola, *gugasu* mandolina, *gugisa* violonchelo.
 
 ## G-V: Proceso
 
@@ -145,13 +148,13 @@ Ritmo y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gara* director de orquesta | *gare* compositor, compositora | *gari* músico | *garo* cantante | *garu* instrumento musical, instrumento |
-| **E** | *gera* álbum |  |  | *gero* estribillo | *geru* canción |
+| **A** | *gara* director de orquesta |  | *gari* músico |  | *garu* instrumento musical, instrumento |
+| **E** |  |  |  | *gero* estribillo | *geru* canción |
 | **I** |  |  | *giri* aliento |  | *giru* estrofa |
-| **O** | *gora* batería (de música) | *gore* teclado (de música) | *gori* música | *goro* pandereta | *goru* armónica |
+| **O** |  | *gore* teclado (de música) | *gori* música | *goro* pandereta |  |
 | **U** | *gura* videojuego | *gure* tablero | *guri* baraja | *guro* rompecabezas | *guru* dado |
 
-**Palabras más largas:** *gerubi* bardo, *geruvu* tararear, *gimosi* carta (de baraja), *gorihi* partitura, *gorivi* tocar (un instrumento), *gurivi* barajar.
+**Palabras más largas:** *gerubi* bardo, *gerunuso* álbum, *geruvu* tararear, *gimosi* carta (de baraja), *goribelu* compositor, compositora, *goridiso* tonalidad, *goridisovi* modular, *gorigemi* concierto, *gorihi* partitura, *gorinuso* banda (de música), *gorisa* movimiento de una obra, *goritine* compás, *gorivi* tocar (un instrumento), *gurivi* barajar.
 
 ## G-S: Estilo y moda
 
@@ -159,10 +162,13 @@ Ritmo y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *gesa* lujo | *gese* elegancia | *gesi* estilo |  | *gesu* descuido (al hacer algo) |
-| **I** | *gisa* novedad | *gise* tendencia | *gisi* moda | *giso* costumbre | *gisu* desuso |
-| **O** | *gosa* clásico | *gose* tradicional |  |  |  |
+| **A** |  |  |  |  | *gasu* costumbre |
+| **E** |  | *gese* elegancia |  | *geso* estilo |  |
+| **I** | *gisa* novedad |  | *gisi* moda |  | *gisu* desuso |
+| **O** |  | *gose* tradicional |  | *goso* clásico |  |
 | **U** | *gusa* bolos, boliche |  | *gusi* tiro al blanco | *guso* dardos |  |
+
+**Palabras más largas:** *gesesa* lujo, *gesesu* descuido (al hacer algo).
 
 ## G-F: Ritmo, melodía y escala
 
@@ -171,11 +177,10 @@ Ritmo y comparación.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gafa* campeón |  | *gafi* ritmo |  |  |
-| **I** | *gifa* escala cromática | *gife* escala diatónica | *gifi* escala musical | *gifo* escala pentatónica | *gifu* arpegio |
-| **O** | *gofa* consonancia |  | *gofi* armonía de los sonidos |  | *gofu* disonancia |
+| **I** | *gifa* escala cromática |  | *gifi* escala musical |  | *gifu* arpegio |
 | **U** | *gufa* melodía ascendente |  | *gufi* melodía |  | *gufu* melodía descendente |
 
-**Palabras más largas:** *gifuvi* arpegiar, *gofivi* armonizar.
+**Palabras más largas:** *gifuvi* arpegiar.
 
 ## G-H: Voces y notas
 
@@ -183,13 +188,11 @@ Ritmo y habla.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaha* soprano | *gahe* contralto | *gahi* tipo de voz | *gaho* tenor | *gahu* voz de bajo |
-| **E** | *geha* sostenido |  | *gehi* becuadro |  | *gehu* bemol |
+| **A** | *gaha* soprano |  | *gahi* tipo de voz |  | *gahu* voz de bajo |
 | **I** | *giha* sonido agudo |  | *gihi* nota musical |  | *gihu* sonido grave |
-| **O** | *goha* clave de sol |  | *gohi* clave de do |  | *gohu* clave de fa |
 | **U** | *guha* supertónica |  | *guhi* grado de la escala |  | *guhu* nota sensible |
 
-**Palabras más largas:** *gehaha* doble sostenido, *gehuhu* doble bemol, *gihivi* afinar (un instrumento).
+**Palabras más largas:** *gihivi* afinar (un instrumento).
 
 ## G-N: Música en vivo
 
@@ -197,13 +200,13 @@ Ritmo y cantidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gana* orquesta | *gane* banda (de música) | *gani* conjunto musical | *gano* dueto | *ganu* solo (en música) |
-| **E** | *gena* guitarra eléctrica | *gene* banyo (el instrumento) | *geni* mandolina | *geno* berimbau |  |
-| **I** | *gina* rock | *gine* samba | *gini* género musical | *gino* jazz | *ginu* vals |
-| **O** | *gona* arpa | *gone* guitarra acústica | *goni* instrumento de cuerda pulsada | *gono* guitarra | *gonu* cavaquinho |
-| **U** | *guna* espectáculo | *gune* concierto | *guni* show | *guno* ensayo (de una obra) | *gunu* improvisación |
+| **A** | *gana* orquesta |  | *gani* conjunto musical |  | *ganu* solo (en música) |
+| **E** |  | *gene* banyo (el instrumento) |  | *geno* berimbau |  |
+| **I** | *gina* rock |  | *gini* género musical |  | *ginu* vals |
+| **O** |  | *gone* guitarra acústica |  | *gono* guitarra |  |
+| **U** | *guna* espectáculo |  | *guni* show |  | *gunu* improvisación |
 
-**Palabras más largas:** *ganusi* abono, fertilizante, *ganuva* arar, *ganuvi* abonar la tierra, *gonesu* púa de guitarra, *gonihi* digitación, *gunovi* ensayar, *gunuvi* improvisar música.
+**Palabras más largas:** *ganusi* abono, fertilizante, *ganuva* arar, *ganuvi* abonar la tierra, *gonesu* púa de guitarra, *gonosu* cavaquinho, *gunasu* ensayo (de una obra), *gunasuvi* ensayar, *gunuvi* improvisar música.
 
 ## G-D: Deportes y jugadas
 
@@ -239,13 +242,12 @@ Ritmo y lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaxa* presto | *gaxe* allegro | *gaxi* moderato | *gaxo* premio, trofeo | *gaxu* largo (tempo) |
-| **E** | *gexa* accelerando |  | *gexi* a tempo | *gexo* adagio | *gexu* ritardando |
-| **I** | *gixa* fortissimo | *gixe* forte (dinámica) | *gixi* dinámica musical | *gixo* piano (dinámica) | *gixu* pianissimo |
-| **O** | *goxa* crescendo |  |  |  | *goxu* decrescendo |
-| **U** | *guxa* staccato | *guxe* acento musical | *guxi* articulación | *guxo* tenuto | *guxu* legato |
+| **A** | *gaxa* presto |  | *gaxi* moderato | *gaxo* premio, trofeo | *gaxu* largo (tempo) |
+| **E** |  |  |  | *gexo* adagio |  |
+| **I** | *gixa* fortissimo |  | *gixi* dinámica musical |  | *gixu* pianissimo |
+| **U** | *guxa* staccato |  | *guxi* articulación |  | *guxu* legato |
 
-**Palabras más largas:** *gaxaxa* prestissimo, *gaxuxu* larghissimo, *gexavi* acelerar el tempo, *gexuvi* ralentizar el tempo, *gixaxa* fortississimo, *gixuxu* pianississimo.
+**Palabras más largas:** *gaxaxa* prestissimo, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dinámica), *gixisu* piano (dinámica), *gixuxu* pianississimo.
 
 ## G-Y: Armonía musical
 
@@ -253,13 +255,13 @@ Ritmo y profundidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaya* intervalo aumentado | *gaye* intervalo mayor | *gayi* intervalo musical | *gayo* intervalo menor | *gayu* intervalo disminuido |
-| **E** | *geya* modo mayor |  | *geyi* tonalidad |  | *geyu* modo menor |
-| **I** | *giya* dominante | *giye* mediante | *giyi* tónica | *giyo* superdominante, submediante | *giyu* subdominante |
-| **O** | *goya* acorde de novena | *goye* acorde de séptima, tétrada | *goyi* acorde | *goyo* tríada | *goyu* díada |
-| **U** | *guya* cadencia perfecta | *guye* cadencia plagal | *guyi* cadencia | *guyo* semicadencia | *guyu* cadencia rota |
+| **A** | *gaya* intervalo aumentado |  | *gayi* intervalo musical, intervalo justo |  | *gayu* intervalo disminuido |
+| **E** |  | *geye* acorde |  |  |  |
+| **I** | *giya* dominante |  | *giyi* tónica |  | *giyu* subdominante |
+| **O** |  | *goye* acorde de séptima, tétrada |  | *goyo* tríada |  |
+| **U** | *guya* cadencia perfecta |  | *guyi* cadencia |  | *guyu* cadencia rota |
 
-**Palabras más largas:** *gayaya* superaumentado, *gayuyu* superdisminuido, *geyivi* modular.
+**Palabras más largas:** *gayaya* superaumentado, *gayisa* intervalo mayor, *gayisu* intervalo menor, *gayuyu* superdisminuido, *geyesa* acorde de novena, *geyesu* díada, *giyasu* mediante, *giyusu* superdominante, submediante, *guyiru* semicadencia, *guyisu* cadencia plagal.
 
 ## G-Z: Compás y duración
 
@@ -267,13 +269,13 @@ Ritmo y altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaza* redonda (nota musical) | *gaze* blanca (nota musical) | *gazi* negra (nota musical) | *gazo* corchea | *gazu* semicorchea |
-| **E** | *geza* compás cuaternario | *geze* compás ternario | *gezi* compás | *gezo* compás binario |  |
-| **I** | *giza* tiempo fuerte |  | *gizi* pulso musical | *gizo* contratiempo | *gizu* tiempo débil |
-| **O** | *goza* movimiento de una obra | *goze* sección musical | *gozi* período musical | *gozo* frase musical | *gozu* motivo musical |
-| **U** | *guza* trino | *guze* grupeto | *guzi* adorno musical | *guzo* mordente | *guzu* apoyatura |
+| **A** | *gaza* redonda (nota musical) |  | *gazi* negra (nota musical) |  | *gazu* semicorchea |
+| **E** |  | *geze* compás ternario |  | *gezo* compás binario |  |
+| **I** | *giza* tiempo fuerte |  | *gizi* pulso musical, tiempo |  | *gizu* tiempo débil |
+| **O** |  | *goze* sección musical |  | *gozo* frase musical |  |
+| **U** | *guza* trino |  | *guzi* adorno musical |  | *guzu* apoyatura |
 
-**Palabras más largas:** *gazaza* cuadrada, *gazuzu* fusa, *gazuzuzu* semifusa, *gizisi* metrónomo, *guzivi* ornamentar.
+**Palabras más largas:** *gazasu* blanca (nota musical), *gazaza* cuadrada, *gazisu* corchea, *gazuzu* fusa, *gazuzuzu* semifusa, *gezosa* compás cuaternario, *gizisi* metrónomo, *gizusi* contratiempo, *gozosa* período musical, *gozosu* motivo musical, *guzasu* mordente, *guzisu* grupeto, *guzivi* ornamentar.
 
 ## Contrarios con G
 

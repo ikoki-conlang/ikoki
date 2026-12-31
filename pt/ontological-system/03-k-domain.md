@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ Conhecimento e sentimento.
 | **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
 | **U** | *kuma* tradução | *kume* ilusão | *kumi* inconsciente |  |  |
 
-**Palavras maiores:** *kamuvi* significar, *kemuvi* observar, *kimedeba* ideologia, *kimeseki* diagrama, *kimesu* dica, *kimuvi* refletir, *komivi* imaginar, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
+**Palavras maiores:** *kamuvi* significar, *kemuvi* observar, *kimedave* planejamento, *kimedeba* ideologia, *kimeseki* diagrama, *kimesu* dica, *kimuvi* refletir, *komivi* imaginar, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
 
 ## K-G: Publicações
 
@@ -142,7 +142,7 @@ Conhecimento e fazer.
 | **O** |  |  |  |  | *kovu* teatro, anfiteatro |
 | **U** |  |  | *kuvi* técnica, tecnologia |  | *kuvu* técnico |
 
-**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavudi* palco, *kivevi* expor, em exposição.
+**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavivi* fazer arte, praticar arte, *kavudi* palco, *kivevi* expor, em exposição.
 
 ## K-R: Ideias
 
@@ -156,7 +156,7 @@ Conhecimento e vida.
 | **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
 | **U** | *kura* sistema, estrutura | *kure* enigma | *kuri* mito, lenda | *kuro* truque |  |
 
-**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *keradave* diretriz, *kurobi* mágico (artista), *kurovi* pregar uma peça, provocar brincando.
+**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *keradave* diretriz, *keragori* classicismo, *kurobi* mágico (artista), *kurovi* pregar uma peça, provocar brincando.
 
 ## K-S: Documentos e sentido
 
@@ -266,7 +266,7 @@ Conhecimento e profundidade.
 | **O** |  |  |  | *koyo* edição |  |
 | **U** | *kuya* análise |  |  |  |  |
 
-**Palavras maiores:** *keyidave* método científico, *keyivoma* doutor, *keyubi* leigo, *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analisar.
+**Palavras maiores:** *keyidave* método científico, *keyivela* ligação química, *keyivoma* doutor, *keyubi* leigo, *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analisar.
 
 ## K-Z: Filosofia
 

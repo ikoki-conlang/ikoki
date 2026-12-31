@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -118,13 +118,13 @@ Forma y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* escultura |  | *savi* arte visual | *savo* grabado | *savu* collage |
+| **A** | *sava* escultura |  | *savi* arte visual |  | *savu* collage |
 | **E** | *seva* anime | *seve* dibujos animados | *sevi* historieta, cómic | *sevo* manga | *sevu* pintura (la obra) |
 | **I** | *siva* cosplay | *sive* fanart, arte de fan | *sivi* creación de fan | *sivo* fanfic, historia de fan | *sivu* meme |
-| **O** | *sova* esculpir | *sove* pintar (un cuadro) | *sovi* hacer arte | *sovo* grabar (en madera o metal) | *sovu* hacer un collage |
+| **O** |  | *sove* pintar (un cuadro) |  | *sovo* grabar (en madera o metal) |  |
 | **U** |  |  |  |  | *suvu* tira cómica |
 
-**Palabras más largas:** *sevubi* pintor, *sevudi* caballete, *sevuvavo* pincel, *sevuvoni* lienzo.
+**Palabras más largas:** *savavi* esculpir, *savuvi* hacer un collage, *sevubi* pintor, *sevudi* caballete, *sevuvavo* pincel, *sevuvoni* lienzo.
 
 
 ## S-S: Geometría
@@ -139,7 +139,7 @@ Forma y forma.
 | **O** |  | *sose* cubo | *sosi* ángulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de una figura | *suso* cateto | *susu* vértice |
 
-**Palabras más largas:** *sasekoni* código de barras, *saseproda* tejón, *sasepruve* cebra, *saseva* vector, *sasevi* subrayar, *sasevoni* franja, pancarta.
+**Palabras más largas:** *sasekoni* código de barras, *saseproda* tejón, *sasepruve* cebra, *saseva* vector, *sasevi* subrayar, *sasevoni* franja, pancarta, *sasevuso* redoblante.
 
 ## S-F: Colores
 
@@ -187,11 +187,10 @@ Forma y vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sala* composición |  | *sali* elemento |  |  |
-| **E** | *sela* unión, junta |  | *seli* mezcla |  |  |
-| **I** | *sila* volumen |  | *sili* contenido |  |  |
-| **O** | *sola* polímero | *sole* compuesto químico | *soli* enlace químico | *solo* ion |  |
+| **I** | *sila* volumen |  | *sili* contenido |  | *silu* mezcla |
+| **O** |  | *sole* compuesto químico |  | *solo* ion |  |
 
-**Palabras más largas:** *selivi* mezclar.
+**Palabras más largas:** *siluvi* mezclar, *solesa* polímero.
 
 ## S-X: Gases y metales livianos
 

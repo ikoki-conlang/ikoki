@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -234,7 +234,7 @@ Vínculos e altura.
 | **O** |  | *loze* magia, bruxaria | *lozi* bruxa, bruxo | *lozo* amuleto | *lozu* ancestral |
 | **U** |  |  | *luzi* luto | *luzo* deus, deusa | *luzu* fantasma |
 
-**Palavras maiores:** *lazebi* monge, *lazeda* mosteiro, convento, *lazesa* catedral, *lazesu* capela, *lazeti* missa, *lezagube* ioga, *lezavi* invocar, *lezisu* superstição, *lezoda* catacumba, *lezodi* cemitério, *lezosa* sarcófago, *lezosi* lápide, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzohi* mitologia, *luzokezi* epopeia.
+**Palavras maiores:** *lazebi* monge, *lazeda* mosteiro, convento, *lazegori* órgão de tubos, *lazesa* catedral, *lazesu* capela, *lazeti* missa, *lezagube* ioga, *lezavi* invocar, *lezisu* superstição, *lezoda* catacumba, *lezodi* cemitério, *lezosa* sarcófago, *lezosi* lápide, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzogaxo* talento, *luzogaxobi* gênio, *luzohi* mitologia, *luzokezi* epopeia.
 
 ## L-F: O que prende
 

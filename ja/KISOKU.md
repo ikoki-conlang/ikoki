@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.065a。パブリックドメイン（CC0）。
+バージョン0.066a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -177,7 +177,7 @@
 
 - 最後の音節をくり返すと、止まらずくり返すこと、または行ったり来たりすることを表します：*izu* 落ちる、*izuzu* 落ち続ける；*hiku* つぶやき、*hikuku* のどを鳴らす（猫が）；*biva* 震える、*bivava* 振る。
 - 本当にくり返すときだけ使います。度合いの途中で、強さを表すためには使いません。そのためには *gra* と *gre* があります。
-- 度合いのはし、A か U でくり返すと、限界をこえます：*gixa* フォルティッシモ、*gixaxa* フォルティッシッシモ；*gixu* ピアニッシモ、*gixuxu* ピアニッシッシモ。楽譜の *ff* と *fff*、*pp* と *ppp* と同じくり返しです。もう一度くり返すと、さらに先へ進みます：*gazu* 十六分音符、*gazuzu* 三十二分音符、*gazuzuzu* 六十四分音符。くり返せるのは両はしだけで、*gixe*、*gixi*、*gixo* はくり返しません。ほかに簡単な言い方がないときだけ使います。ふつうの単語や数で言えるなら、そちらを使います。
+- 度合いのはし、A か U でくり返すと、限界をこえます：*gixa* フォルティッシモ、*gixaxa* フォルティッシッシモ；*gixu* ピアニッシモ、*gixuxu* ピアニッシッシモ。楽譜の *ff* と *fff*、*pp* と *ppp* と同じくり返しです。もう一度くり返すと、さらに先へ進みます：*gazu* 十六分音符、*gazuzu* 三十二分音符、*gazuzuzu* 六十四分音符。くり返せるのは両はしだけで、*gixisa*、*gixi*、*gixisu* はくり返しません。ほかに簡単な言い方がないときだけ使います。ふつうの単語や数で言えるなら、そちらを使います。
 - くり返した形が、もう別の意味の単語になっているときは作りません。たとえば *gorivi*（演奏する）です。
 
 ### 長い単語：語根と語尾
@@ -575,21 +575,21 @@
 - 仕事、裁縫、スポーツ、流行、軍事には、母音の鍵がありません。そこでは列ごとに話題があり、最後の母音が測ります。
 - **G-B**、スポーツ（基本）、リズム＋人。A：*gaba* 選手権、*gabe* トーナメント、*gabi* 筋力トレーニング、*gabo* 練習、*gabu* 準備運動。E：*geba* ボール、*gebe* 監督、*gebi* 運動選手、*gebo* ファン（スポーツの）、*gebu* 控え選手。I：*giba* バスケットボール、*gibe* サッカー、*gibi* 反則、*gibo* テニス、*gibu* 卓球。O：*goba* ゴール（得点）、*gobe* キック、*gobi* プレー、*gobo* パス、*gobu* 鐘。U：*guba* 競走、*gube* スポーツ、*gubi* 運動、*gubo* 散歩、*gubu* ストレッチ。
 - **G-D**、競技とプレー、リズム＋場所。A：*gada* 登山、*gade* スキー、*gadi* アドベンチャースポーツ、*gado* スケートボード、*gadu* サーフィン。E：*geda* 空手、*gede* カポエイラ、*gedi* 武道、*gedo* 柔道、*gedu* 柔術。I：*gida* ヘディング、*gide* シュート、*gidi* ドリブル、*gido* フィギュア、*gidu* スライディングタックル。O：*goda* 決勝、*gode* 準決勝、*godi* 回戦、*godo* 準々決勝、*godu* 決勝トーナメント。U：*guda* メリーゴーラウンド、*gudi* ぶらんこ、*gudu* ヨーヨー。
-- **G-F**、リズム・旋律・音階、リズム＋比較。A：*gafa* チャンピオン、*gafi* リズム。I：*gifa* 半音階、*gife* 全音階、*gifi* 音階、*gifo* 五音音階、*gifu* アルペジオ。O：*gofa* 協和音、*gofi* 和声、*gofu* 不協和音。U：*gufa* 上行する旋律、*gufi* メロディー、*gufu* 下行する旋律。
-- **G-G**、楽器、リズム＋リズム。A：*gaga* フルート、*gage* オーボエ、*gagi* 管楽器、*gago* クラリネット、*gagu* ファゴット。E：*gega* トランペット、*gege* ホルン、*gegi* 金管楽器、*gego* トロンボーン、*gegu* チューバ。I：*giga* シンバル、*gige* スネアドラム、*gigi* 打楽器、*gigo* 太鼓、*gigu* バスドラム。O：*goga* パイプオルガン、*goge* ピアノ、*gogi* 鍵盤楽器、*gogo* アコーディオン、*gogu* チェンバロ。U：*guga* バイオリン、*guge* ビオラ、*gugi* 弦楽器、*gugo* チェロ、*gugu* コントラバス。
-- **G-H**、声と音符、リズム＋話すこと。A：*gaha* ソプラノ、*gahe* アルト、*gahi* 声種（合唱の）、*gaho* テノール、*gahu* バス（声）。E：*geha* シャープ（音楽）、*gehi* ナチュラル（音楽）、*gehu* フラット（音楽）。I：*giha* 高い音、*gihi* 音（音符の）、*gihu* 低い音。O：*goha* ト音記号、*gohi* ハ音記号、*gohu* ヘ音記号。U：*guha* 上主音、*guhi* 音度、*guhu* 導音。
-- **G-K**、計画の実行、リズム＋知識。A：*gaka* 発案、*gake* 計画、*gaki* 組織、*gako* 実行、*gaku* 見直し。E：*geka* 調査、*geke* 点検、*geki* 試験、*geko* 確認。I：*gika* 優秀さ、*gike* 効率、*giki* 成果、*giko* 平凡さ。O：*goka* 才能、*goke* 技能、*goki* 適性。
+- **G-F**、リズム・旋律・音階、リズム＋比較。A：*gafa* チャンピオン、*gafi* リズム。I：*gifa* 半音階、*gifi* 音階、*gifu* アルペジオ。U：*gufa* 上行する旋律、*gufi* メロディー、*gufu* 下行する旋律。
+- **G-G**、楽器、リズム＋リズム。A：*gaga* フルート、*gagi* 管楽器、*gagu* ファゴット。E：*gege* ホルン、*gego* トロンボーン。I：*giga* シンバル、*gigi* 打楽器、*gigu* バスドラム。O：*goge* ピアノ、*gogo* アコーディオン。U：*guga* バイオリン、*gugi* 弦楽器、*gugu* コントラバス。
+- **G-H**、声と音符、リズム＋話すこと。A：*gaha* ソプラノ、*gahi* 声種（合唱の）、*gahu* バス（声）。I：*giha* 高い音、*gihi* 音（音符の）、*gihu* 低い音。U：*guha* 上主音、*guhi* 音度、*guhu* 導音。
+- **G-K**、計画の実行、リズム＋知識。A：*gaka* 発案、*gaki* 組織、*gaku* 見直し。E：*geke* 点検、*geko* 確認。I：*gika* 優秀さ、*giki* 成果、*giku* 試験。O：*goke* 技能。U：*guka* 実行。
 - **G-L**、チェスの対局、リズム＋つながり。どの駒もほかの駒とつながる。A：*gala* コンビネーション（チェス）、*gale* フォーク（チェス）、*gali* 戦術、*galo* 串刺し（チェス）、*galu* ピン（チェス）。E：*gela* 駒を取ること、*gele* 得な交換（チェス）、*geli* 駒の交換、*gelo* ギャンビット、*gelu* 捨て駒。I：*gila* 勝ちの局面、*gile* 優勢の局面、*gili* 互角の局面、*gilo* 劣勢の局面、*gilu* 負けの局面。O：*gola* 妙手（チェス）、*gole* 好手（チェス）、*goli* 手（チェスの）、*golo* 疑問手（チェス）、*golu* 大悪手（チェス）。U：*gula* パスポーン、*gule* ポーンの昇格、*guli* ポーンの形、*gulo* 重なったポーン、*gulu* 孤立ポーン。
 - **G-M**、パーティー・遊び・おでかけ、リズム＋気持ち。A：*gama* フェスティバル、*game* カーニバル、*gami* 観光、*gamo* 誕生日、*gamu* 乾杯。E：*gema* 舞踏会、*gemi* パーティー、*gemo* 踊る、*gemu* 踊り手。I：*gima* 試合、*gime* ゲーム、*gimo* 遊ぶ（ゲームをする）、*gimu* プレーヤー。O：*goma* 踊り、*gome* 遠足、*gomi* お出かけ、*gomo* 出かける（遊びに）、*gomu* 観光客。U：*guma* たこ（遊び）、*gumi* 人形、*gumo* おもちゃ、*gumu* こま。
-- **G-N**、生の音楽、リズム＋量。A：*gana* オーケストラ、*gane* バンド、*gani* 合奏団、*gano* 二重奏、*ganu* 独奏。E、はじく弦楽器：*gena* エレキギター、*gene* バンジョー、*geni* マンドリン、*geno* ビリンバウ。I：*gina* ロック（音楽）、*gine* サンバ、*gini* 音楽のジャンル、*gino* ジャズ、*ginu* ワルツ。O：*gona* ハープ、*gone* アコースティックギター、*goni* 弦をはじく楽器、*gono* ギター、*gonu* カヴァキーニョ（小型ギター）。U：*guna* ショー、*gune* コンサート、*guni* ライブ、*guno* リハーサル、*gunu* 即興。
+- **G-N**、生の音楽、リズム＋量。A：*gana* オーケストラ、*gani* 合奏団、*ganu* 独奏。E：*gene* バンジョー、*geno* ビリンバウ。I：*gina* ロック（音楽）、*gini* 音楽のジャンル、*ginu* ワルツ。O：*gone* アコースティックギター、*gono* ギター。U：*guna* ショー、*guni* ライブ、*gunu* 即興。
 - **G-P**、試合：得点・チーム・審判、リズム＋物質。A：*gapa* 記録（最高の）、*gape* メダル、*gapi* 得点、*gapo* 引き分け、*gapu* 敗退。E：*gepa* フォワード、*gepi* ミッドフィルダー、*gepo* ディフェンダー、*gepu* ゴールキーパー。I：*gipa* ボクシング、*gipe* 陸上競技、*gipi* 水泳、*gipo* 自転車競技、*gipu* ゴルフ。O：*gopa* ラグビー、*gope* ハンドボール、*gopi* バレーボール。U：*gupa* 退場（レッドカード）、*gupe* ペナルティーキック、*gupi* 審判、*gupo* コーナーキック、*gupu* スローイン。
-- **G-R**、音楽：作品・作る人・ボードゲーム、リズム＋命。A：*gara* 指揮者、*gare* 作曲家、*gari* 音楽家、*garo* 歌手、*garu* 楽器。E：*gera* アルバム（音楽）、*gero* サビ、*geru* 歌。I：*giri* スタミナ、*giru* 節（歌の）。O：*gora* ドラムセット、*gore* 電子キーボード、*gori* 音楽、*goro* タンバリン、*goru* ハーモニカ。U：*gura* テレビゲーム、*gure* 盤（ゲームの）、*guri* トランプ、*guro* パズル、*guru* さいころ。
-- **G-S**、スタイルと流行、リズム＋形。好みのリズム。U ねらうゲーム。E：*gesa* 豪華さ、*gese* 上品さ、*gesi* スタイル、*gesu* だらしなさ。I：*gisa* 新しさ、*gise* 流行の動き、*gisi* ファッション、*giso* 習慣、*gisu* すたれること。O：*gosa* クラシックな、*gose* 伝統的な。U：*gusa* ボウリング、*gusi* 射的、*guso* ダーツ。
-- **G-T**、音楽の形式、リズム＋時間。U 棒で打つゲーム。A：*gata* オペラ、*gate* 交響曲、*gati* 楽曲、*gato* ソナタ、*gatu* 前奏曲。E：*geta* ポリフォニー、*gete* 対位法、*geti* 音楽の織り方、*geto* ホモフォニー、*getu* モノフォニー。I：*gita* 近代音楽、*gite* ロマン派、*giti* 時代様式、*gito* 古典派、*gitu* バロック。O：*gota* 練習曲、*gote* バラード、*goti* 小品（音楽）、*goto* 夜想曲、*gotu* 子守歌（器楽の）。U：*guta* 野球、*gute* ホッケー、*guti* バット（球技の）、*guto* ビリヤード。
+- **G-R**、音楽：作品・作る人・ボードゲーム、リズム＋命。A：*gara* 指揮者、*gari* 音楽家、*garu* 楽器。E：*gero* サビ、*geru* 歌。I：*giri* スタミナ、*giru* 節（歌の）。O：*gore* 電子キーボード、*gori* 音楽、*goro* タンバリン。U：*gura* テレビゲーム、*gure* 盤（ゲームの）、*guri* トランプ、*guro* パズル、*guru* さいころ。
+- **G-S**、スタイルと流行、リズム＋形。好みのリズム。A：*gasu* 習慣。E：*gese* 上品さ、*geso* スタイル。I：*gisa* 新しさ、*gisi* ファッション、*gisu* すたれること。O：*gose* 伝統的な、*goso* クラシックな。U：*gusa* ボウリング、*gusi* 射的、*guso* ダーツ。
+- **G-T**、音楽の形式、リズム＋時間。A：*gata* オペラ、*gati* 楽曲、*gatu* 前奏曲。E：*gete* 対位法、*geto* ホモフォニー。I：*gita* 近代音楽、*giti* 時代様式、*gitu* バロック。O：*gote* バラード、*goto* 夜想曲。U：*guta* 野球、*gute* ホッケー、*guti* バット（球技の）、*guto* ビリヤード、*gutu* 太鼓。
 - **G-V**、手順、リズム＋作ること。物事の進み方。A：*gava* 革命、*gave* 発展、*gavi* 過程、*gavo* 段階、*gavu* 手順（一つの）。E：*geva* 活動、*geve* 操作、*gevi* 運動、*gevo* 働き、*gevu* 身ぶり。I：*giva* 創造、*give* 生産、*givi* 行為、*givo* 使用、*givu* 消耗。O：*gova* 衝撃、*gove* 影響、*govi* 結果、*govo* 反応、*govu* 名残。U：*guva* 使命、*guve* キャンペーン、*guvi* 目標、*guvo* 試み、*guvu* 失敗。
-- **G-X**、速さと音量、リズム＋左右。A：*gaxa* プレスト、*gaxe* アレグロ、*gaxi* モデラート、*gaxo* 賞、*gaxu* ラルゴ。E：*gexa* アッチェレランド、*gexi* ア・テンポ、*gexo* アダージョ、*gexu* リタルダンド。I：*gixa* フォルティッシモ、*gixe* フォルテ、*gixi* 強弱（音楽）、*gixo* ピアノ（弱く）、*gixu* ピアニッシモ。O：*goxa* クレッシェンド、*goxu* デクレッシェンド。U：*guxa* スタッカート、*guxe* アクセント（音楽）、*guxi* アーティキュレーション、*guxo* テヌート、*guxu* レガート。
-- **G-Y**、和声、リズム＋奥行き。A：*gaya* 増音程、*gaye* 長音程、*gayi* 音程、*gayo* 短音程、*gayu* 減音程。E：*geya* 長調、*geyi* 調（音楽）、*geyu* 短調。I：*giya* 属音、*giye* 中音、*giyi* 主音、*giyo* 下中音、*giyu* 下属音。O：*goya* 九の和音、*goye* 七の和音、*goyi* 和音、*goyo* 三和音、*goyu* 二音の和音。U：*guya* 完全終止、*guye* 変終止、*guyi* 終止形、*guyo* 半終止、*guyu* 偽終止。
-- **G-Z**、拍子と長さ、リズム＋高さ。A：*gaza* 全音符、*gaze* 二分音符、*gazi* 四分音符、*gazo* 八分音符、*gazu* 十六分音符。E：*geza* 四拍子、*geze* 三拍子、*gezi* 小節、*gezo* 二拍子。I：*giza* 強拍、*gizi* 拍、*gizo* 裏拍、*gizu* 弱拍。O：*goza* 楽章、*goze* 部分（楽曲の）、*gozi* 楽節、*gozo* フレーズ（音楽）、*gozu* 動機（音楽）。U：*guza* トリル、*guze* ターン（音楽）、*guzi* 装飾音、*guzo* モルデント、*guzu* 前打音。
+- **G-X**、速さと音量、リズム＋左右。A：*gaxa* プレスト、*gaxi* モデラート、*gaxo* 賞、*gaxu* ラルゴ。E：*gexo* アダージョ。I：*gixa* フォルティッシモ、*gixi* 強弱（音楽）、*gixu* ピアニッシモ。U：*guxa* スタッカート、*guxi* アーティキュレーション、*guxu* レガート。
+- **G-Y**、和声、リズム＋奥行き。A：*gaya* 増音程、*gayi* 音程、*gayu* 減音程。E：*geye* 和音。I：*giya* 属音、*giyi* 主音、*giyu* 下属音。O：*goye* 七の和音、*goyo* 三和音。U：*guya* 完全終止、*guyi* 終止形、*guyu* 偽終止。
+- **G-Z**、拍子と長さ、リズム＋高さ。A：*gaza* 全音符、*gazi* 四分音符、*gazu* 十六分音符。E：*geze* 三拍子、*gezo* 二拍子。I：*giza* 強拍、*gizi* 拍、*gizu* 弱拍。O：*goze* 部分（楽曲の）、*gozo* フレーズ（音楽）。U：*guza* トリル、*guzi* 装飾音、*guzu* 前打音。
 
 ### V：作ること
 
@@ -646,13 +646,13 @@
 - **S-G**、物質とエネルギー、形＋リズム。A：*saga* 固体、*sage* ペースト状の、*sagi* 物質の状態、*sago* 液体。E：*sega* 沸騰、*sege* 融解、*segi* 温度、*sego* 冷却、*segu* 凍結。I：*siga* 仕事率（物理）、*sige* 放射、*sigi* エネルギー、*sigo* 気体、*sigu* 慣性。U：*suga* 分子、*suge* 原子、*sugi* 粒子。
 - **S-H**、記号、形＋話すこと。A 本物から空っぽへ、E 本物をこえるもの、I 誘惑。A：*saha* 忠実な反映、*sahe* 表象、*sahi* 記号（記号論）、*saho* シミュレーション、*sahu* シミュラークル。E：*seha* 超現実（ハイパーリアル）。I：*siha* 夢中にさせること、*sihi* 誘惑、*sihu* 幻滅。
 - **S-K**、映像、形＋知識。動くものから動かないものへ。A：*saka* 連続ドラマ、*sake* 映画館、*saki* 動画、*sako* 撮影する、*saku* 俳優。E：*seki* 絵、*seko* 写真をとる。I：*sike* 写真、*siki* 画像、*siko* 彫る、*siku* 彫刻家。O：*soka* 鏡、*soke* イラストレーター、*soko* 絵をかく、*soku* 映画。U：*suko* 画面、*suku* 写真家。
-- **S-L**、作曲と構成、形＋つながり。A 何でできているか、E まざったもの、I 中身、O 化学の結びつき。A：*sala* 構成、*sali* 要素。E：*sela* 接合、*seli* 混合。I：*sila* 体積、*sili* 中身。O：*sola* 高分子、*sole* 化合物、*soli* 化学結合、*solo* イオン。
+- **S-L**、作曲と構成、形＋つながり。A：*sala* 構成、*sali* 要素。I：*sila* 体積、*sili* 中身、*silu* 混合。O：*sole* 化合物、*solo* イオン。
 - **S-M**、順序、形＋気持ち。A 調和から混乱へ、E 対称、I 模様。A：*sama* 調和、*same* 物事の秩序、*sami* 配置、*samo* 無秩序、*samu* 混沌。E：*sema* 対称、*semu* 非対称。I：*simi* 型。
 - **S-N**、百の位、形＋量。A 600、E 700、I 800、O 500と900、U 400から100まで。A：*sanu* 六百。E：*senu* 七百。I：*sinu* 八百。O：*sono* 五百、*sonu* 九百。U：*suna* 四百、*sune* 三百、*suni* 二百、*suno* 百。
 - **S-P**、物質の種類、形＋物質。A：*sapa* 水素、*sape* 酸素、*sapi* 元素、*sapo* 炭、*sapu* 炭素。E：*sepa* 毒、*sepe* たんぱく質、*sepi* 物質（化学）、*sepo* 酸。I：*sipa* ビタミン、*sipe* 円、*sipi* 燃料。O：*sopa* 核融合、*sope* 核分裂、*sopi* 化学反応、*sopo* 酸化、*sopu* 腐食。U：*supa* アルカリ性の、*supi* pH。
 - **S-S**、幾何学、形＋形。A：*sasa* 球、*sase* 線、*sasi* 図形、*saso* ピラミッド、*sasu* 円錐。E：*sesa* 三角形、*sese* ひし形、*sesi* 多角形、*seso* 長方形、*sesu* 四角。I：*sisa* 直線、*siso* 曲線、*sisu* 楕円。O：*sose* 立方体、*sosi* 角。U：*susa* 斜辺、*susi* 辺、*suso* 直角をはさむ辺、*susu* 頂点（図形の）。
 - **S-T**、力と波、形＋時間。A 力、E 宇宙の力、I 波、O 粒子、U 回路。A：*sata* 加速度、*sate* 力積、*sati* 力（物理）、*sato* 摩擦。E：*seta* 重力、*sete* 電磁気力、*seti* 基本相互作用、*seto* 強い力（物理）、*setu* 弱い力（物理）。I：*sita* ガンマ線、*site* 紫外線、*siti* 波（物理）、*sito* 赤外線、*situ* 電波。O：*sota* 中性子、*sote* 陽子、*soti* 素粒子、*soto* 電子、*sotu* 光子。U：*suta* 電圧、*sute* 電流、*suti* 電気回路、*suto* 電気抵抗、*sutu* 絶縁体。
-- **S-V**、美術、形＋作ること。A：*sava* 彫刻、*savi* 視覚芸術、*savo* 版画、*savu* コラージュ。E：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*sevu* 絵画。I：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。O：*sova* 彫刻する、*sove* 絵を描く（絵の具で）、*sovi* 芸術をする、*sovo* 版画を彫る、*sovu* コラージュを作る。U：*suvu* 四コマなどの短い漫画。
+- **S-V**、美術、形＋作ること。A：*sava* 彫刻、*savi* 視覚芸術、*savu* コラージュ。E：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*sevu* 絵画。I：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。O：*sove* 絵を描く（絵の具で）、*sovo* 版画を彫る。U：*suvu* 四コマなどの短い漫画。
 - **S-V**、視覚芸術には、絵で語る物語とファンの作品もあります。E は、よく動くものから動かないものへ：*seva* アニメ、*seve* カートゥーン（西洋アニメ）、*sevi* コミック、*sevo* 漫画、*suvu* 四コマなどの短い漫画。I は、体全体からいちばん小さい絵へ：*siva* コスプレ、*sive* ファンアート、*sivi* 二次創作、*sivo* 二次創作小説、*sivu* ミーム（ネットの）。
 - **S-X**、気体と軽い金属、形＋左右。A 気体、E 金属。A：*saxa* ヘリウム、*saxe* 窒素、*saxi* 空気中の気体、*saxo* 二酸化炭素、*saxu* 塩素。E：*sexa* アルミニウム、*sexe* チタン、*sexu* ウラン。
 - **S-Y**、円と寸法、形＋奥行き。A：*saya* サイン（正弦）、*sayi* 三角法、*sayu* コサイン（余弦）。E：*seyi* タンジェント（正接）。I：*siya* 円周、*siye* 直径、*siyi* 弧、*siyo* 半径、*siyu* 円の中心。O：*soya* 四次元、*soye* 三次元空間、*soyi* 次元、*soyo* 平面、*soyu* 点（幾何）。U：*suya* 正三角形、*suyi* 二等辺三角形、*suyu* 不等辺三角形。
@@ -782,6 +782,7 @@
 - 家と物の単語も続き物です。機械は *vosu*：*tilovosu* 扇風機、*urevosu* エアコン、*panovosu* 掃除機。服は *vibe*：*dusevibe* パジャマ、*gemivibe* 衣装、*yoluvibe* ビキニ。布は *voni*：*dusevoni* シーツ、*datovoni* カーテン、*bizovoni* マフラー。ナイフは *vaso*：*pabevaso* のこぎり、*preluvaso* かま（農具）。道具は *vavo*：*pedivavo* シャベル、*dorivavo* くま手、*pudovavo* つるはし。
 - 食べ物も続き物です。葉は *dori*：*pasodori* ほうれん草、*pogidori* ルッコラ、*prakedori* コリアンダー。油は *pule*：*pranepule* オリーブオイル、*vidopule* ガソリン、*pedipule* 石油。スープは *proxa*：*prifoproxa* 煮込み、*piloproxa* だし。玉は *geba*：*promugeba* 棒つきキャンディー、*peligeba* ひょう。牛は *predu*：*predubute* 雄牛、*predunuso* 牛の群れ、*predubi* カウボーイ。
 - 時間と勉強の単語も続き物です。科学は *keyi*：*nokikeyi* 数学、*birokeyi* 生物学、*bibekeyi* 心理学、*debakeyi* 物理学。物語は *kezi*：*prodakezi* 寓話、*luzokezi* 叙事詩、*kohakezi* 記事。紙は *kopi*：*nokikopi* カード（記録用）、*kohakopi* ちらし。学校は *dako*：*dakobi* 学生、*dakosa* 単科大学、*izidako* 高校の課程。
+- 音楽の単語も続き物です。音楽は *gori*：*nusogori* 交響曲、*duregori* 長調、*darogori* 短調。音は *preku*：*osupreku* 協和音、*usopreku* 不協和音、*vovapreku* アクセント（音楽）。声は *huko*：*botihuko* アルト、*butehuko* テノール。上がるものは *ize*、下がるものは *izo*：*izepreku* シャープ（音楽）、*izopreku* フラット（音楽）、*izehuko* クレッシェンド、*izohuko* デクレッシェンド。大きい楽器は *-sa*、小さい楽器は *-su*：*gugasa* ビオラ、*gugasu* マンドリン、*gonosu* カヴァキーニョ（小型ギター）。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
@@ -851,12 +852,12 @@
 ### 音楽
 
 - 音は、曜日と同じように、*gihi* のあとの数です：*gihi uno* ド、*uni* レ、*une* ミ、*una* ファ、*ono* ソ、*anu* ラ、*enu* シ。
-- シャープとフラットは、*gihi* の場所に置きます：*geha una* ファのシャープ、*gehu enu* シのフラット。ナチュラルの *gehi* が中心です。
-- 調は、長調か短調かと音で言います：*geya uno* ハ長調、*geyu anu* イ短調。
-- 音程は、種類と数です：*gaya* 増、*gaye* 長、*gayi* 完全、*gayo* 短、*gayu* 減。長三度は *gaye une*、完全五度は *gayi ono*、三全音は *gaya una* です。
-- 四分音符 *gazi* が、音符の中心です：*gaza* 全音符、*gaze* 二分音符、*gazo* 八分音符、*gazu* 十六分音符。休符は *ese pa*＋音符です。
+- シャープとフラットは、*gihi* の場所に置きます：*izepreku una* ファのシャープ、*izopreku enu* シのフラット。ナチュラルの *egipreku* が中心です。
+- 調は、長調か短調かと音で言います：*duregori uno* ハ長調、*darogori anu* イ短調。
+- 音程は、種類と数です：*gaya* 増、*gayisa* 長、*gayi* 完全、*gayisu* 短、*gayu* 減。長三度は *gayisa une*、完全五度は *gayi ono*、三全音は *gaya una* です。
+- 四分音符 *gazi* が、音符の中心です：*gaza* 全音符、*gazasu* 二分音符、*gazisu* 八分音符、*gazu* 十六分音符。休符は *ese pa*＋音符です。
 - 楽器の列は、どれも高い音から低い音へ下ります。
-- 和音の働きは、主音 *giyi* をはさんで鏡になっています。属音 *giya* は五度上、下属音 *giyu* は五度下。中音 *giye* は主音と属音の間、下中音 *giyo* は主音と下属音の間にあります。
+- 和音の働きは、主音 *giyi* をはさんで鏡になっています。属音 *giya* は五度上、下属音 *giyu* は五度下。中音 *giyasu* は主音と属音の間、下中音 *giyusu* は主音と下属音の間にあります。
 - 主音のとなりは G-H にあります：*guha* 上主音は一つ上、*guhu* 導音は一つ下です。
 - 音と音度は別のものです。*gihi uno* はいつもド、*guhi uno* はどの調でも最初の音です。
 

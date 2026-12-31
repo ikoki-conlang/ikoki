@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Habla y conocimiento.
 | **O** | *hoka* oratoria |  | *hoki* lenguaje | *hoko* acento (al hablar) | *hoku* jerga |
 | **U** |  |  | *huki* respuesta | *huko* voz |  |
 
-**Palabras más largas:** *hekivi* dialogar, *hikehi* encuesta (de opinión), *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukosa* megáfono, *hukovosu* micrófono.
+**Palabras más largas:** *hekivi* dialogar, *hikehi* encuesta (de opinión), *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukosa* megáfono, *hukoveyu* clave de do, *hukovosu* micrófono.
 
 ## H-B: Quién habla en el tribunal
 
@@ -121,7 +121,7 @@ Habla y vida.
 | **O** | *hora* corregir | *hore* precisión | *hori* resultado | *horo* desliz |  |
 | **U** | *hura* revelación | *hure* confesión | *huri* caso | *huro* disfraz (engaño) | *huru* fraude |
 
-**Palabras más largas:** *heribosi* espía, *heriname* soborno, *herinamevi* sobornar, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
+**Palabras más largas:** *heribosi* espía, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *heriname* soborno, *herinamevi* sobornar, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
 
 ## H-S: Gramática
 

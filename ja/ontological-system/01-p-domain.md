@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ _バージョン0.065a_
 | **E** |  | *pebe* 綿、コットン |  |  |  |
 | **I** | *piba* 棒 |  |  |  |  |
 
-**もっと長い単語：** *pabebi* 大工、*paberu* 白あり、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
+**もっと長い単語：** *pabebi* 大工、*pabepuze* オーボエ、*paberu* 白あり、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
 
 ## P-M：柔らかい物質
 
@@ -157,7 +157,7 @@ _バージョン0.065a_
 | **E** |  |  |  | *peso* 銅 |  |
 | **O** |  |  |  |  | *posu* 金 |
 
-**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）。
+**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasogori* 金管楽器、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）、*posupuze* トランペット。
 
 ## P-F：掃除と洗濯
 

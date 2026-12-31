@@ -81,7 +81,7 @@
 |---|---|
 | Hu ake kakivi, lo kre kime. | プログラミングはできませんが、アイデアがあります。 |
 | Ba iko keta pu kute. | AIエージェントにプロンプトを書きます。 |
-| Di aiyo koni, la ba gekivi. | それがコードを作り、私がテストします。 |
+| Di aiyo koni, la ba gikuvi. | それがコードを作り、私がテストします。 |
 | Kanekoni kokevi. | プログラムが固まります。 |
 | Ba afaluvi koki, la opu di pi heki. | バグをコピーして、チャットに貼りつけます。 |
 | Kute idu koki, la ivu di. | AIエージェントがバグを見つけて、直します。 |
@@ -152,15 +152,15 @@
 | Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 |
 
-## 和声 · Gofi
+## 和声 · Prekunuso
 
 | ikoki | 日本語 |
 |---|---|
-| Uno goyi kre une gihi, lu fe. | 和音には三つ以上の音があります。 |
-| Sa gihi uno su gihi une, gayi gi gaye une. | ドからミまでの音程は長三度です。 |
+| Uno geye kre une gihi, lu fe. | 和音には三つ以上の音があります。 |
+| Sa gihi uno su gihi une, gayi gi gayisa une. | ドからミまでの音程は長三度です。 |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | ドからソまでの音程は完全五度です。 |
 | Giya adru mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 |
-| Gofu hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 |
+| Usopreku hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 |
 | Guyu aiha diso, la asu efa desi. | 偽終止は家を約束して、別のドアを開けます。 |
 
 ## 記号と角度 · Neri

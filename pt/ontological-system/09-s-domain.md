@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -118,13 +118,13 @@ Forma e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* escultura |  | *savi* arte visual | *savo* gravura | *savu* colagem |
+| **A** | *sava* escultura |  | *savi* arte visual |  | *savu* colagem |
 | **E** | *seva* anime | *seve* desenho animado | *sevi* história em quadrinhos, quadrinhos, gibi | *sevo* mangá | *sevu* pintura |
 | **I** | *siva* cosplay | *sive* fanart, arte de fã | *sivi* criação de fã | *sivo* fanfic, história de fã | *sivu* meme |
-| **O** | *sova* esculpir | *sove* pintar, um quadro | *sovi* fazer arte, praticar arte | *sovo* fazer gravura, gravar em madeira ou metal | *sovu* fazer colagem |
+| **O** |  | *sove* pintar, um quadro |  | *sovo* fazer gravura, gravar em madeira ou metal |  |
 | **U** |  |  |  |  | *suvu* tirinha |
 
-**Palavras maiores:** *sevubi* pintor, *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
+**Palavras maiores:** *savavi* esculpir, *savuvi* fazer colagem, *sevubi* pintor, *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
 
 
 ## S-S: Geometria
@@ -139,7 +139,7 @@ Forma e forma.
 | **O** |  | *sose* cubo | *sosi* ângulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
 
-**Palavras maiores:** *sasekoni* código de barras, *saseproda* texugo, *sasepruve* zebra, *saseva* vetor, *sasevi* sublinhar, *sasevoni* faixa.
+**Palavras maiores:** *sasekoni* código de barras, *saseproda* texugo, *sasepruve* zebra, *saseva* vetor, *sasevi* sublinhar, *sasevoni* faixa, *sasevuso* caixa clara.
 
 ## S-F: Cores
 
@@ -187,11 +187,10 @@ Forma e vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sala* composição |  | *sali* elemento |  |  |
-| **E** | *sela* junção |  | *seli* mistura |  |  |
-| **I** | *sila* volume |  | *sili* conteúdo |  |  |
-| **O** | *sola* polímero | *sole* composto químico | *soli* ligação química | *solo* íon |  |
+| **I** | *sila* volume |  | *sili* conteúdo |  | *silu* mistura |
+| **O** |  | *sole* composto químico |  | *solo* íon |  |
 
-**Palavras maiores:** *selivi* misturar.
+**Palavras maiores:** *siluvi* misturar, *solesa* polímero.
 
 ## S-X: Gases e metais leves
 

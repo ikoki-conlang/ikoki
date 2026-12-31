@@ -591,11 +591,11 @@
 
 | 単語 | 日本語 |
 |---|---|
-| sovi | 芸術をする |
+| kavivi | 芸術をする |
 | sovo | 版画を彫る |
-| sovu | コラージュを作る |
+| savuvi | コラージュを作る |
 | sove | 絵を描く（絵の具で） |
-| sova | 彫刻する |
+| savavi | 彫刻する |
 
 ## 体の動作
 
@@ -1486,14 +1486,14 @@
 |---|---|
 | sala | 構成、組成 |
 | sali | 要素 |
-| sela | 接合、つなぎ目 |
-| seli | 混合、混ぜもの |
+| osusi | 接合、つなぎ目 |
+| silu | 混合、混ぜもの |
 | sila | 体積、音量 |
 | sili | 中身、内容 |
-| selivi | 混ぜる |
-| sola | 高分子 |
+| siluvi | 混ぜる |
+| solesa | 高分子 |
 | sole | 化合物 |
-| soli | 化学結合 |
+| keyivela | 化学結合 |
 | solo | イオン |
 
 ## 物の状態
@@ -1504,7 +1504,7 @@
 | fape | 知っている（人・場所を） |
 | ve pote | さびた |
 | ve pano | ほこりっぽい |
-| ve seli | 混ざった、ハイブリッドの |
+| ve silu | 混ざった、ハイブリッドの |
 
 ## 建設
 
@@ -2009,27 +2009,27 @@
 | 単語 | 日本語 |
 |---|---|
 | gaza | 全音符 |
-| gaze | 二分音符 |
+| gazasu | 二分音符 |
 | gazi | 四分音符 |
-| gazo | 八分音符 |
+| gazisu | 八分音符 |
 | gazu | 十六分音符 |
-| geza | 四拍子 |
+| gezosa | 四拍子 |
 | geze | 三拍子 |
-| gezi | 小節 |
+| goritine | 小節 |
 | gezo | 二拍子 |
 | giza | 強拍 |
 | gizi | 拍 |
-| gizo | 裏拍 |
+| gizusi | 裏拍 |
 | gizu | 弱拍 |
-| goza | 楽章 |
+| gorisa | 楽章 |
 | goze | 部分（楽曲の） |
-| gozi | 楽節 |
+| gozosa | 楽節 |
 | gozo | フレーズ（音楽） |
-| gozu | 動機（音楽） |
+| gozosu | 動機（音楽） |
 | guza | トリル |
-| guze | ターン（音楽） |
+| guzisu | ターン（音楽） |
 | guzi | 装飾音 |
-| guzo | モルデント |
+| guzasu | モルデント |
 | guzu | 前打音 |
 | guzivi | 飾りをつける、装飾する |
 | gizisi | メトロノーム |
@@ -2262,17 +2262,17 @@
 | afahu nobe | 政策金利 |
 | ilgo nati | リベンジトレード |
 | gihi sase | 五線譜 |
-| gaye une | 長三度 |
-| gayo une | 短三度 |
+| gayisa une | 長三度 |
+| gayisu une | 短三度 |
 | gayi ono | 完全五度 |
 | gaya una | 増四度、三全音 |
 | gayi inu | 完全八度 |
-| geya uno | ハ長調 |
-| geyu anu | イ短調 |
-| geha una | 嬰ヘ（ファのシャープ） |
-| gehu enu | 変ロ（シのフラット） |
-| gro gixe | メゾフォルテ |
-| gro gixo | メゾピアノ |
+| duregori uno | ハ長調 |
+| darogori anu | イ短調 |
+| izepreku una | 嬰ヘ（ファのシャープ） |
+| izopreku enu | 変ロ（シのフラット） |
+| gro gixisa | メゾフォルテ |
+| gro gixisu | メゾピアノ |
 | xi noki | 中央値 |
 | kle noki | 最頻値（統計） |
 | simi ulifa | 標準偏差 |
@@ -2344,7 +2344,7 @@
 | ve bibenesu | ストレスのたまった |
 | ve mavu | 従順な |
 | ve mavi | 支配的な |
-| ve goka | 才能のある |
+| ve luzogaxo | 才能のある |
 | ve melo | 依存した、頼っている |
 | ve ivikera | 規律正しい |
 | ve evati | 不注意な、だらしない |
@@ -2651,25 +2651,25 @@
 | 単語 | 日本語 |
 |---|---|
 | gata | オペラ |
-| gate | 交響曲 |
+| nusogori | 交響曲 |
 | gati | 楽曲 |
-| gato | ソナタ |
+| gatisa | ソナタ |
 | gatu | 前奏曲 |
-| geta | ポリフォニー |
+| nusohuko | ポリフォニー |
 | gete | 対位法 |
-| geti | 音楽の織り方 |
+| vonigori | 音楽の織り方 |
 | geto | ホモフォニー |
-| getu | モノフォニー |
+| unohuko | モノフォニー |
 | gita | 近代音楽 |
-| gite | ロマン派 |
+| mesigori | ロマン派 |
 | giti | 時代様式 |
-| gito | 古典派 |
+| keragori | 古典派 |
 | gitu | バロック |
-| gota | 練習曲 |
+| dakogori | 練習曲 |
 | gote | バラード |
-| goti | 小品（音楽） |
+| gatisu | 小品（音楽） |
 | goto | 夜想曲 |
-| gotu | 子守歌（器楽の） |
+| betageru | 子守歌（器楽の） |
 
 ## 運と長さ
 
@@ -2970,29 +2970,29 @@
 | 単語 | 日本語 |
 |---|---|
 | gaya | 増音程 |
-| gaye | 長音程 |
+| gayisa | 長音程 |
 | gayi | 音程、完全音程 |
-| gayo | 短音程 |
+| gayisu | 短音程 |
 | gayu | 減音程 |
-| geya | 長調 |
-| geyi | 調（音楽） |
-| geyu | 短調 |
+| duregori | 長調 |
+| goridiso | 調（音楽） |
+| darogori | 短調 |
 | giya | 属音 |
 | giyi | 主音 |
 | giyu | 下属音 |
-| goya | 九の和音 |
+| geyesa | 九の和音 |
 | goye | 七の和音 |
-| goyi | 和音 |
+| geye | 和音 |
 | goyo | 三和音 |
-| goyu | 二音の和音 |
+| geyesu | 二音の和音 |
 | guya | 完全終止 |
-| guye | 変終止 |
+| guyisu | 変終止 |
 | guyi | 終止形 |
-| guyo | 半終止 |
+| guyiru | 半終止 |
 | guyu | 偽終止 |
-| geyivi | 転調する |
-| giye | 中音 |
-| giyo | 下中音 |
+| goridisovi | 転調する |
+| giyasu | 中音 |
+| giyusu | 下中音 |
 | gayaya | 重増音程 |
 | gayuyu | 重減音程 |
 
@@ -3514,41 +3514,41 @@
 | goge | ピアノ |
 | garu | 楽器 |
 | guga | バイオリン |
-| guge | ビオラ |
+| gugasa | ビオラ |
 | gugi | 弦楽器 |
-| gugo | チェロ |
+| gugisa | チェロ |
 | gugu | コントラバス |
 | gaga | フルート |
-| gage | オーボエ |
+| pabepuze | オーボエ |
 | gagi | 管楽器 |
-| gago | クラリネット |
+| gagisu | クラリネット |
 | gagu | ファゴット |
-| gega | トランペット |
+| posupuze | トランペット |
 | gege | ホルン |
-| gegi | 金管楽器 |
+| pasogori | 金管楽器 |
 | gego | トロンボーン |
-| gegu | チューバ |
+| gegesa | チューバ |
 | giga | シンバル |
-| gige | スネアドラム |
+| sasevuso | スネアドラム |
 | gigi | 打楽器 |
-| gigo | 太鼓、ドラム |
+| gutu | 太鼓、ドラム |
 | gigu | バスドラム |
-| goga | パイプオルガン |
+| lazegori | パイプオルガン |
 | gogo | アコーディオン |
-| gogi | 鍵盤楽器 |
-| gogu | チェンバロ |
-| gona | ハープ |
+| gogesi | 鍵盤楽器 |
+| gogesu | チェンバロ |
+| velagori | ハープ |
 | gone | アコースティックギター |
-| goni | 弦をはじく楽器 |
-| geni | マンドリン |
-| gonu | カヴァキーニョ（小型ギター） |
-| gena | エレキギター |
-| gora | ドラムセット |
+| boxugori | 弦をはじく楽器 |
+| gugasu | マンドリン |
+| gonosu | カヴァキーニョ（小型ギター） |
+| vikovela | エレキギター |
+| gigisa | ドラムセット |
 | gore | 電子キーボード |
 | goro | タンバリン |
-| goru | ハーモニカ |
+| basegori | ハーモニカ |
 | gono | ギター |
-| gagosa | サックス |
+| gagisa | サックス |
 | gigisu | がらがら、マラカス |
 | gene | バンジョー |
 | gonesu | ギターのピック |
@@ -4206,20 +4206,20 @@
 | 単語 | 日本語 |
 |---|---|
 | gafi | リズム |
-| gonihi | 運指、指弾き |
+| boxugorivi | 運指、指弾き |
 | gifa | 半音階 |
-| gife | 全音階 |
+| enudosa | 全音階 |
 | gifi | 音階 |
-| gifo | 五音音階 |
+| onodosa | 五音音階 |
 | gifu | アルペジオ |
-| gofa | 協和音 |
-| gofi | 和声、ハーモニー |
-| gofu | 不協和音 |
+| osupreku | 協和音 |
+| prekunuso | 和声、ハーモニー |
+| usopreku | 不協和音 |
 | gufa | 上行する旋律 |
 | gufi | メロディー、旋律 |
 | gufu | 下行する旋律 |
 | gifuvi | アルペジオで弾く |
-| gofivi | 調和させる、和音をつける |
+| prekunusovi | 調和させる、和音をつける |
 | boxuplebru | 指で弾く（弦を） |
 
 ## 金属
@@ -4414,14 +4414,14 @@
 | 単語 | 日本語 |
 |---|---|
 | gana | オーケストラ |
-| gane | バンド |
+| gorinuso | バンド |
 | gani | 合奏団 |
-| gano | 二重奏 |
+| unigori | 二重奏 |
 | ganu | 独奏、ソロ |
 | gina | ロック（音楽） |
-| gine | サンバ |
+| gomageru | サンバ |
 | gini | 音楽のジャンル |
-| gino | ジャズ |
+| etogori | ジャズ |
 | ginu | ワルツ |
 | hukonuso | 合唱団 |
 
@@ -4431,8 +4431,8 @@
 |---|---|
 | gari | 音楽家 |
 | gara | 指揮者 |
-| gare | 作曲家 |
-| garo | 歌手 |
+| goribelu | 作曲家 |
+| behibi | 歌手 |
 | gogebi | ピアニスト |
 | gugabi | バイオリニスト |
 
@@ -6878,28 +6878,28 @@
 | 単語 | 日本語 |
 |---|---|
 | gaka | 発案 |
-| gake | 計画 |
+| kimedave | 計画 |
 | gaki | 組織、準備 |
-| gako | 実行 |
+| guka | 実行 |
 | gaku | 見直し |
-| geka | 調査 |
+| herikiyo | 調査 |
 | geke | 点検 |
-| geki | 試験、テスト |
+| giku | 試験、テスト |
 | geko | 確認 |
 | gika | 優秀さ |
-| gike | 効率 |
+| gikisa | 効率 |
 | giki | 成果、出来 |
-| giko | 平凡さ |
-| goka | 才能 |
+| gikisu | 平凡さ |
+| luzogaxo | 才能 |
 | goke | 技能、能力 |
 | gakivi | 組織する、準備する |
-| gakovi | 実行する |
+| gukavi | 実行する |
 | gakuvi | 見直す、復習する |
-| gekivi | 試す、テストする |
+| gikuvi | 試す、テストする |
 | gekovi | 確かめる、点検する |
-| goki | 適性 |
-| gokabi | 天才 |
-| gekabi | 探偵、捜査官 |
+| gokesi | 適性 |
+| luzogaxobi | 天才 |
+| herikiyobi | 探偵、捜査官 |
 
 ## 人
 
@@ -7979,11 +7979,11 @@
 | 単語 | 日本語 |
 |---|---|
 | guna | ショー、公演 |
-| gune | コンサート |
+| gorigemi | コンサート |
 | guni | ライブ |
-| guno | リハーサル |
+| gunasu | リハーサル |
 | gunu | 即興 |
-| gunovi | リハーサルをする |
+| gunasuvi | リハーサルをする |
 | gunuvi | 即興で演奏する |
 
 ## 記号とシミュラークル
@@ -8057,7 +8057,7 @@
 |---|---|
 | gori | 音楽 |
 | geru | 歌 |
-| gera | アルバム（音楽） |
+| gerunuso | アルバム（音楽） |
 | gero | サビ、リフレイン |
 | giru | 節（歌の） |
 
@@ -8248,16 +8248,16 @@
 
 | 単語 | 日本語 |
 |---|---|
-| gesa | 豪華さ |
+| gesesa | 豪華さ |
 | gese | 上品さ |
-| gesi | スタイル |
-| gesu | だらしなさ |
+| geso | スタイル |
+| gesesu | だらしなさ |
 | gisa | 新しさ |
-| gise | 流行の動き |
+| tilodave | 流行の動き |
 | gisi | ファッション、流行 |
-| giso | 習慣 |
+| gasu | 習慣 |
 | gisu | すたれること |
-| gosa | クラシックな、古典的な |
+| goso | クラシックな、古典的な |
 | gose | 伝統的な |
 
 ## 供述
@@ -8496,27 +8496,27 @@
 | 単語 | 日本語 |
 |---|---|
 | gaxa | プレスト |
-| gaxe | アレグロ |
+| bovagori | アレグロ |
 | gaxi | モデラート |
 | gexo | アダージョ |
 | gaxu | ラルゴ |
-| gexa | アッチェレランド |
-| gexi | ア・テンポ |
-| gexu | リタルダンド |
+| izetine | アッチェレランド |
+| egitine | ア・テンポ |
+| izotine | リタルダンド |
 | gixa | フォルティッシモ |
-| gixe | フォルテ |
+| gixisa | フォルテ |
 | gixi | 強弱（音楽） |
-| gixo | ピアノ（弱く） |
+| gixisu | ピアノ（弱く） |
 | gixu | ピアニッシモ |
-| goxa | クレッシェンド |
-| goxu | デクレッシェンド |
+| izehuko | クレッシェンド |
+| izohuko | デクレッシェンド |
 | guxa | スタッカート |
-| guxe | アクセント（音楽） |
+| vovapreku | アクセント（音楽） |
 | guxi | アーティキュレーション |
-| guxo | テヌート |
+| bevipreku | テヌート |
 | guxu | レガート |
-| gexavi | テンポを速める |
-| gexuvi | テンポを遅くする |
+| izetinevi | テンポを速める |
+| izotinevi | テンポを遅くする |
 | gixaxa | フォルティッシッシモ |
 | gixuxu | ピアニッシッシモ |
 | gaxaxa | プレスティッシモ |
@@ -8891,7 +8891,7 @@
 | sava | 彫刻 |
 | sevu | 絵画 |
 | savi | 視覚芸術 |
-| savo | 版画 |
+| vasoseki | 版画 |
 | savu | コラージュ |
 | sevuvavo | 絵筆 |
 | sevuvoni | カンバス |
@@ -8911,25 +8911,25 @@
 | 単語 | 日本語 |
 |---|---|
 | gaha | ソプラノ |
-| gahe | アルト |
+| botihuko | アルト |
 | gahi | 声種（合唱の） |
-| gaho | テノール |
+| butehuko | テノール |
 | gahu | バス（声） |
-| geha | シャープ（音楽） |
-| gehi | ナチュラル（音楽） |
-| gehu | フラット（音楽） |
+| izepreku | シャープ（音楽） |
+| egipreku | ナチュラル（音楽） |
+| izopreku | フラット（音楽） |
 | giha | 高い音 |
 | gihi | 音（音符の） |
 | gihu | 低い音 |
-| goha | ト音記号 |
-| gohi | ハ音記号 |
-| gohu | ヘ音記号 |
+| izeveyu | ト音記号 |
+| hukoveyu | ハ音記号 |
+| izoveyu | ヘ音記号 |
 | gihivi | 調律する、チューニングする |
 | guha | 上主音 |
 | guhi | 音度 |
 | guhu | 導音 |
-| gehaha | ダブルシャープ |
-| gehuhu | ダブルフラット |
+| izeplizepreku | ダブルシャープ |
+| izoplizopreku | ダブルフラット |
 
 ## 水と海岸
 

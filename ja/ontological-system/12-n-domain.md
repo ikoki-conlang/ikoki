@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.065a_
+_バージョン0.066a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -147,7 +147,7 @@ _バージョン0.065a_
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 | *nuse* 一そろい、集まり |  | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusodiso* クラブ、*nusokime* 社会主義、*nusovoma* リーダー。
+**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusovoma* リーダー。
 
 ## N-F：数学
 

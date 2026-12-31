@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -118,13 +118,13 @@ Form and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* sculpture |  | *savi* visual art | *savo* engraving, print | *savu* collage |
+| **A** | *sava* sculpture |  | *savi* visual art |  | *savu* collage |
 | **E** | *seva* anime | *seve* cartoon | *sevi* comic, comic book | *sevo* manga | *sevu* painting |
 | **I** | *siva* cosplay | *sive* fan art, fanart | *sivi* fan work | *sivo* fan fiction, fanfic | *sivu* meme |
-| **O** | *sova* to sculpt | *sove* to paint (a picture) | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
+| **O** |  | *sove* to paint (a picture) |  | *sovo* to engrave |  |
 | **U** |  |  |  |  | *suvu* comic strip |
 
-**Longer words:** *sevubi* painter, *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
+**Longer words:** *savavi* to sculpt, *savuvi* to make a collage, *sevubi* painter, *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
 
 
 ## S-S: Geometry
@@ -139,7 +139,7 @@ Form and form.
 | **O** |  | *sose* cube | *sosi* angle |  |  |
 | **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg (of a right triangle) | *susu* vertex |
 
-**Longer words:** *sasekoni* barcode, *saseproda* badger, *sasepruve* zebra, *saseva* vector, *sasevi* to underline, *sasevoni* banner, stripe.
+**Longer words:** *sasekoni* barcode, *saseproda* badger, *sasepruve* zebra, *saseva* vector, *sasevi* to underline, *sasevoni* banner, stripe, *sasevuso* snare drum.
 
 ## S-F: Colors
 
@@ -187,11 +187,10 @@ Form and links.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *sala* composition |  | *sali* element |  |  |
-| **E** | *sela* junction |  | *seli* mixture |  |  |
-| **I** | *sila* volume |  | *sili* content |  |  |
-| **O** | *sola* polymer | *sole* chemical compound | *soli* chemical bond | *solo* ion |  |
+| **I** | *sila* volume |  | *sili* content |  | *silu* mixture |
+| **O** |  | *sole* chemical compound |  | *solo* ion |  |
 
-**Longer words:** *selivi* to mix.
+**Longer words:** *siluvi* to mix, *solesa* polymer.
 
 ## S-X: Gases and light metals
 

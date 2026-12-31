@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ Conocimiento y sentimiento.
 | **O** | *koma* creatividad | *kome* fantasía | *komi* imaginación | *komo* soñar | *komu* sueño (al dormir) |
 | **U** | *kuma* traducción | *kume* ilusión | *kumi* inconsciente |  |  |
 
-**Palabras más largas:** *kamuvi* significar, *kemuvi* observar, *kimedeba* ideología, *kimeseki* diagrama, *kimesu* consejo práctico, pista, *kimuvi* reflexionar, *komivi* imaginar, *kumabi* traductor, traductora, intérprete, *kumavi* traducir.
+**Palabras más largas:** *kamuvi* significar, *kemuvi* observar, *kimedave* planificación, *kimedeba* ideología, *kimeseki* diagrama, *kimesu* consejo práctico, pista, *kimuvi* reflexionar, *komivi* imaginar, *kumabi* traductor, traductora, intérprete, *kumavi* traducir.
 
 ## K-G: Publicaciones
 
@@ -142,7 +142,7 @@ Conocimiento y hacer.
 | **O** |  |  |  |  | *kovu* teatro, anfiteatro |
 | **U** |  |  | *kuvi* técnica, tecnología |  | *kuvu* técnico |
 
-**Palabras más largas:** *kavidi* museo, *kavidu* galería de arte, *kavudi* escenario, *kivevi* exponer, en exhibición.
+**Palabras más largas:** *kavidi* museo, *kavidu* galería de arte, *kavivi* hacer arte, *kavudi* escenario, *kivevi* exponer, en exhibición.
 
 ## K-R: Ideas
 
@@ -156,7 +156,7 @@ Conocimiento y vida.
 | **O** | *kora* prioridad | *kore* elección (acto de elegir) | *kori* opción | *koro* excepción |  |
 | **U** | *kura* sistema, estructura | *kure* enigma | *kuri* mito, leyenda | *kuro* truco |  |
 
-**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *keradave* directriz, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
+**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *keradave* directriz, *keragori* clasicismo, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
 
 ## K-S: Documentos y significado
 
@@ -266,7 +266,7 @@ Conocimiento y profundidad.
 | **O** |  |  |  | *koyo* edición |  |
 | **U** | *kuya* análisis |  |  |  |  |
 
-**Palabras más largas:** *keyidave* método científico, *keyivoma* doctor (título), *keyubi* lego, no experto, *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analizar.
+**Palabras más largas:** *keyidave* método científico, *keyivela* enlace químico, *keyivoma* doctor (título), *keyubi* lego, no experto, *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analizar.
 
 ## K-Z: Filosofía
 

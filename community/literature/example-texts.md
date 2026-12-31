@@ -541,7 +541,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Presa pa pruni. | Carrot cake. | Bolo de cenoura. |
 | Priya pi vaku une pruni, una prufo la uno vasi pa pule. | Blend three carrots, four eggs and a cup of oil in the blender. | Bata no liquidificador três cenouras, quatro ovos e uma xícara de óleo. |
-| Aisu seli pi proxavosi. | Put the mixture in a bowl. | Coloque a mistura em uma tigela. |
+| Aisu silu pi proxavosi. | Put the mixture in a bowl. | Coloque a mistura em uma tigela. |
 | Osu uni vasi pa promu la uni pa prafa. | Add two cups of sugar and two of flour. | Junte duas xícaras de açúcar e duas de farinha. |
 | Priyi pe igo su ge anivu. | Stir slowly until it is smooth. | Mexa devagar até ficar liso. |
 | Ifa, aisu viseru pa prafu. | Last, add a spoon of baking powder. | Por último, coloque uma colher de fermento. |
@@ -747,7 +747,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Hu ake kakivi, lo kre kime. | I don't know how to code, but I have ideas. | Eu não sei programar, mas eu tenho ideias. |
 | Ba iko keta pu kute. | I write a prompt for the AI agent. | Eu escrevo um prompt para o agente de IA. |
-| Di aiyo koni, la ba gekivi. | It generates the code, and I test it. | Ele gera o código, e eu testo. |
+| Di aiyo koni, la ba gikuvi. | It generates the code, and I test it. | Ele gera o código, e eu testo. |
 | Kanekoni kokevi. | The program freezes. | O programa trava. |
 | Ba afaluvi koki, la opu di pi heki. | I copy the bug, and paste it into the chat. | Eu copio o bug, e o colo na conversa. |
 | Kute idu koki, la ivu di. | The AI agent finds the bug, and fixes it. | O agente de IA encontra o bug, e o conserta. |
@@ -834,40 +834,40 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Agi po xe buso. | Start with your right hand. | Comece com a mão direita. |
-| Gorivi gifi pa geya uno, pe igo. | Play the C major scale, without hurry. | Toque a escala musical de dó maior, sem pressa. |
+| Gorivi gifi pa duregori uno, pe igo. | Play the C major scale, without hurry. | Toque a escala musical de dó maior, sem pressa. |
 | Abra gizi: uno, uni, une, una. | Feel the pulse: one, two, three, four. | Sinta o pulso musical: um, dois, três, quatro. |
-| Gazi iti uno gizi, la gaze iti uni. | The quarter note lasts one beat, and the half note lasts two. | A semínima dura um pulso musical, e a mínima dura dois. |
-| Ti, gorivi gixu, la avu goxa. | Now, play pianissimo, and make a crescendo. | Agora, toque pianíssimo, e faça um crescendo. |
-| Gihi una gi geha pi da geyi. | F is sharp in this key. | O fá é sustenido nesta tonalidade. |
+| Gazi iti uno gizi, la gazasu iti uni. | The quarter note lasts one beat, and the half note lasts two. | A semínima dura um pulso musical, e a mínima dura dois. |
+| Ti, gorivi gixu, la avu izehuko. | Now, play pianissimo, and make a crescendo. | Agora, toque pianíssimo, e faça um crescendo. |
+| Gihi una gi izepreku pi da goridiso. | F is sharp in this key. | O fá é sustenido nesta tonalidade. |
 | Mu bosivi gogedu: bave. | Don't look at the keys: listen. | Não olhe as teclas: escute. |
 | Gori la gi pi ese. | Music is also in the pause. | A música também está na pausa. |
 
-## Harmony · Gofi
+## Harmony · Prekunuso
 
 | Ikoki | English | Português |
 |---|---|---|
-| Uno goyi kre une gihi, lu fe. | A chord has three notes, or more. | Um acorde tem três notas musicais, ou mais. |
-| Sa gihi uno su gihi une, gayi gi gaye une. | From C to E, the interval is a major third. | De dó até mi, o intervalo é uma terça maior. |
+| Uno geye kre une gihi, lu fe. | A chord has three notes, or more. | Um acorde tem três notas musicais, ou mais. |
+| Sa gihi uno su gihi une, gayi gi gayisa une. | From C to E, the interval is a major third. | De dó até mi, o intervalo é uma terça maior. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | From C to G, the interval is a perfect fifth. | De dó até sol, o intervalo é uma quinta justa. |
 | Giya adru mosi, la giyi tavo. | The dominant creates tension, and the tonic resolves it. | A dominante cria tensão, e a tônica resolve. |
-| Gofu hu gi uno uzika: di emo dave. | Dissonance is not a mistake: it asks for a path. | A dissonância não é um erro: ela pede um caminho. |
+| Usopreku hu gi uno uzika: di emo dave. | Dissonance is not a mistake: it asks for a path. | A dissonância não é um erro: ela pede um caminho. |
 | Guyu aiha diso, la asu efa desi. | The deceptive cadence promises home, and opens another door. | A cadência de engano promete a casa, e abre outra porta. |
 
 ## The functions · Giyi
 
 | Ikoki | English | Português |
 |---|---|---|
-| Giye gi pi dali pa dave, ipo giyi la giya. | The mediant is halfway between the tonic and the dominant. | A mediante está no meio do caminho, entre a tônica e a dominante. |
-| Giyo gi pi dali pa dave, ipo giyi la giyu. | The submediant is halfway between the tonic and the subdominant. | A submediante está no meio do caminho, entre a tônica e a subdominante. |
+| Giyasu gi pi dali pa dave, ipo giyi la giya. | The mediant is halfway between the tonic and the dominant. | A mediante está no meio do caminho, entre a tônica e a dominante. |
+| Giyusu gi pi dali pa dave, ipo giyi la giyu. | The submediant is halfway between the tonic and the subdominant. | A submediante está no meio do caminho, entre a tônica e a subdominante. |
 | Guhu mi ize pu giyi. | The leading tone wants to rise to the tonic. | A sensível quer subir para a tônica. |
-| Pi geyu anu, guhi uno gi gihi anu. | In A minor, the first degree is A. | Em lá menor, o primeiro grau é lá. |
+| Pi darogori anu, guhi uno gi gihi anu. | In A minor, the first degree is A. | Em lá menor, o primeiro grau é lá. |
 
 ## Beyond the edge · Gixaxa
 
 | Ikoki | English | Português |
 |---|---|---|
 | Ati gi gixuxu, oro ukiha. | The beginning is pianississimo, almost silence. | O começo é pianissíssimo, quase silêncio. |
-| Uta, asixu goxa ize su gixaxa. | Then, a long crescendo rises to fortississimo. | Depois, um crescendo comprido sobe até o fortissíssimo. |
+| Uta, asixu izehuko ize su gixaxa. | Then, a long crescendo rises to fortississimo. | Depois, um crescendo comprido sobe até o fortissíssimo. |
 | Gazuzu eda pi gaxaxa, uru telu. | The thirty-second notes pass in prestissimo, like rain. | As fusas passam em prestíssimo, como chuva. |
 
 ## Fractions · Nihu
@@ -880,7 +880,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Une nihu una pa presa eti to ita. | Three quarters of the cake are already gone. | Três quartos do bolo já acabaram. |
 | Niha une pa uni gi anu. | Three times two is six. | O triplo de dois é seis. |
 | Duno nihi pa suno gi duno. | Ten percent of one hundred is ten. | Dez por cento de cem é dez. |
-| Gazo gi one pa gazi. | An eighth note is half of a quarter note. | Uma colcheia é metade de uma semínima. |
+| Gazisu gi one pa gazi. | An eighth note is half of a quarter note. | Uma colcheia é metade de uma semínima. |
 | Une nuha uno una: da noki hu kre ita. | Three point one four: this number has no end. | Três vírgula um quatro: este número não tem fim. |
 
 ## Signs and angles · Neri

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Matéria e pessoa.
 | **E** |  | *pebe* algodão |  |  |  |
 | **I** | *piba* vara |  |  |  |  |
 
-**Palavras maiores:** *pabebi* carpinteiro, *paberu* cupim, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
+**Palavras maiores:** *pabebi* carpinteiro, *pabepuze* oboé, *paberu* cupim, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
 
 ## P-M: Matéria mole
 
@@ -157,7 +157,7 @@ Matéria e forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* ouro |
 
-**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasodori* espinafre, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia.
+**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasodori* espinafre, *pasogori* instrumento de metal, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia, *posupuze* trompete.
 
 ## P-F: Limpeza
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.065a_
+_Versión 0.066a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -180,7 +180,7 @@ Tiempo y vínculos.
 | **I** |  |  | *tili* trueno | *tilo* viento |  |
 | **O** |  |  | *toli* relámpago, rayo |  |  |
 
-**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *teluvibe* impermeable, *teluvubo* paraguas, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador.
+**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *teluvibe* impermeable, *teluvubo* paraguas, *tilodave* tendencia, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador.
 
 ## T-X: El futuro
 

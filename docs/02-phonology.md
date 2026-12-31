@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 ## Overview
 
@@ -27,7 +27,7 @@ The order below is the order of the subjects. See [the ontological system](09-on
 | **K** | /k/ | stop, back of the tongue | voiceless | *k* in *sky* | *c* de *casa* | *kahe*, book |
 | **B** | /b/ | stop, lips | voiced | *b* in *ball* | *b* de *buba* | *bale*, mother |
 | **M** | /m/ | nasal, lips | voiced | *m* in *moon* | *m* de *mala* | *mera*, hope |
-| **G** | /g/ | stop, back of the tongue | voiced | *g* in *go*, never as in *gem* | *g* de *gato*, never as in *gelo* | *gori*, music |
+| **G** | /g/ | stop, back of the tongue | voiced | *g* in *go*, never as in *gem* | *g* de *gatisa*, never as in *gelo* | *gori*, music |
 | **V** | /v/ | fricative, lip and teeth | voiced | *v* in *van* | *v* de *vaca* | *vido*, car |
 | **R** | /ɾ/ | one tap of the tongue | voiced | *tt* in American *butter* | *r* de *caro* | *proyu*, bread |
 | **S** | /s/ | fricative, tongue tip | voiceless | *s* in *sun*, never as in *rose* | *s* de *sapu*, never as in *casa* | *safi*, red |

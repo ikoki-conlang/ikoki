@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.065a_
+_Versão 0.066a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ Sentimento e forma.
 | **I** |  |  | *misi* sensação | *miso* incômodo | *misu* sofrer |
 | **O** |  |  | *mosi* tensão | *moso* ansiedade |  |
 
-**Palavras maiores:** *mesidovu* relacionamento, *mesiseki* emoji, emote, *misovi* incomodar.
+**Palavras maiores:** *mesidovu* relacionamento, *mesigori* romantismo, *mesiseki* emoji, emote, *misovi* incomodar.
 
 ## M-D: Cargos e territórios
 

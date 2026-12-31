@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.065a_
+_Version 0.066a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -64,11 +64,13 @@ Rhythm and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gata* opera | *gate* symphony | *gati* piece of music | *gato* sonata | *gatu* prelude |
-| **E** | *geta* polyphony | *gete* counterpoint | *geti* musical texture | *geto* homophony | *getu* monophony |
-| **I** | *gita* modern music | *gite* Romanticism | *giti* period style | *gito* Classicism | *gitu* Baroque |
-| **O** | *gota* étude | *gote* ballad | *goti* miniature | *goto* nocturne | *gotu* berceuse |
-| **U** | *guta* baseball | *gute* hockey | *guti* bat, stick (for games) | *guto* pool, billiards, snooker |  |
+| **A** | *gata* opera |  | *gati* piece of music |  | *gatu* prelude |
+| **E** |  | *gete* counterpoint |  | *geto* homophony |  |
+| **I** | *gita* modern music |  | *giti* period style |  | *gitu* Baroque |
+| **O** |  | *gote* ballad |  | *goto* nocturne |  |
+| **U** | *guta* baseball | *gute* hockey | *guti* bat, stick (for games) | *guto* pool, billiards, snooker | *gutu* drum |
+
+**Longer words:** *gatisa* sonata, *gatisu* miniature (music).
 
 ## G-K: Carrying out a plan
 
@@ -76,12 +78,13 @@ Rhythm and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaka* initiative | *gake* planning | *gaki* organization | *gako* execution | *gaku* revision |
-| **E** | *geka* investigation | *geke* inspection | *geki* test | *geko* verification |  |
-| **I** | *gika* excellence | *gike* efficiency | *giki* performance | *giko* mediocrity |  |
-| **O** | *goka* talent | *goke* skill | *goki* aptitude |  |  |
+| **A** | *gaka* initiative |  | *gaki* organization |  | *gaku* revision, review |
+| **E** |  | *geke* inspection |  | *geko* verification |  |
+| **I** | *gika* excellence |  | *giki* performance |  | *giku* test |
+| **O** |  | *goke* skill, ability |  |  |  |
+| **U** | *guka* execution |  |  |  |  |
 
-**Longer words:** *gakivi* to organize, *gakovi* to execute, *gakuvi* to review, *gekabi* detective, *gekivi* to test, *gekovi* to verify, *gokabi* genius.
+**Longer words:** *gakivi* to organize, *gakuvi* to review, *gekovi* to verify, *gikisa* efficiency, *gikisu* mediocrity, *gikuvi* to test, *gokesi* aptitude, *gukavi* to execute.
 
 ## G-B: Sport
 
@@ -109,7 +112,7 @@ Rhythm and feeling.
 | **O** | *goma* dance | *gome* excursion | *gomi* outing | *gomo* to go for an outing | *gomu* tourist |
 | **U** | *guma* kite |  | *gumi* doll | *gumo* toy | *gumu* spinning top |
 
-**Longer words:** *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gomadi* nightclub, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
+**Longer words:** *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gomadi* nightclub, *gomageru* samba, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
 
 ## G-G: Musical instruments
 
@@ -117,13 +120,13 @@ Rhythm and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaga* flute | *gage* oboe | *gagi* wind instrument | *gago* clarinet | *gagu* bassoon |
-| **E** | *gega* trumpet | *gege* French horn | *gegi* brass instrument | *gego* trombone | *gegu* tuba |
-| **I** | *giga* cymbals | *gige* snare drum | *gigi* percussion | *gigo* drum | *gigu* bass drum |
-| **O** | *goga* pipe organ | *goge* piano | *gogi* keyboard instrument | *gogo* accordion | *gogu* harpsichord |
-| **U** | *guga* violin | *guge* viola | *gugi* stringed instrument | *gugo* cello | *gugu* double bass |
+| **A** | *gaga* flute |  | *gagi* wind instrument |  | *gagu* bassoon |
+| **E** |  | *gege* French horn |  | *gego* trombone |  |
+| **I** | *giga* cymbals |  | *gigi* percussion |  | *gigu* bass drum |
+| **O** |  | *goge* piano |  | *gogo* accordion |  |
+| **U** | *guga* violin |  | *gugi* stringed instrument |  | *gugu* double bass |
 
-**Longer words:** *gagosa* saxophone, *gigisu* rattle, maraca, *gogebi* pianist, *gogedu* key, *gugabi* violinist.
+**Longer words:** *gagisa* saxophone, *gagisu* clarinet, *gegesa* tuba, *gigisa* drum kit, *gigisu* rattle, maraca, *gogebi* pianist, *gogedu* key, *gogesi* keyboard instrument, *gogesu* harpsichord, *gugabi* violinist, *gugasa* viola, *gugasu* mandolin, *gugisa* cello.
 
 ## G-V: Process
 
@@ -145,13 +148,13 @@ Rhythm and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gara* conductor | *gare* composer | *gari* musician | *garo* singer | *garu* musical instrument |
-| **E** | *gera* album |  |  | *gero* chorus, refrain | *geru* song |
+| **A** | *gara* conductor |  | *gari* musician |  | *garu* musical instrument |
+| **E** |  |  |  | *gero* chorus, refrain | *geru* song |
 | **I** |  |  | *giri* breath, stamina |  | *giru* stanza |
-| **O** | *gora* drum kit | *gore* electronic keyboard | *gori* music | *goro* tambourine | *goru* harmonica |
+| **O** |  | *gore* electronic keyboard | *gori* music | *goro* tambourine |  |
 | **U** | *gura* video game | *gure* board (for games) | *guri* deck of cards | *guro* puzzle | *guru* die, dice |
 
-**Longer words:** *gerubi* bard, *geruvu* to hum, *gimosi* playing card, *gorihi* sheet music, *gorivi* to play (an instrument), *gurivi* to shuffle.
+**Longer words:** *gerubi* bard, *gerunuso* album, *geruvu* to hum, *gimosi* playing card, *goribelu* composer, *goridiso* key (tonality), *goridisovi* to modulate, *gorigemi* concert, *gorihi* sheet music, *gorinuso* band, *gorisa* movement (of a work), *goritine* bar (music), measure, *gorivi* to play (an instrument), *gurivi* to shuffle.
 
 ## G-S: Style and fashion
 
@@ -159,10 +162,13 @@ Rhythm and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *gesa* luxury | *gese* elegance | *gesi* style |  | *gesu* sloppiness |
-| **I** | *gisa* novelty | *gise* trend | *gisi* fashion | *giso* custom | *gisu* disuse |
-| **O** | *gosa* classic | *gose* traditional |  |  |  |
+| **A** |  |  |  |  | *gasu* custom, habit of a people |
+| **E** |  | *gese* elegance |  | *geso* style |  |
+| **I** | *gisa* novelty |  | *gisi* fashion |  | *gisu* disuse |
+| **O** |  | *gose* traditional |  | *goso* classic |  |
 | **U** | *gusa* bowling |  | *gusi* target shooting | *guso* darts |  |
+
+**Longer words:** *gesesa* luxury, *gesesu* sloppiness.
 
 ## G-F: Rhythm, melody and scale
 
@@ -171,11 +177,10 @@ Rhythm and comparison.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gafa* champion |  | *gafi* rhythm |  |  |
-| **I** | *gifa* chromatic scale | *gife* diatonic scale | *gifi* musical scale | *gifo* pentatonic scale | *gifu* arpeggio |
-| **O** | *gofa* consonance |  | *gofi* harmony (music) |  | *gofu* dissonance |
+| **I** | *gifa* chromatic scale |  | *gifi* musical scale |  | *gifu* arpeggio |
 | **U** | *gufa* ascending melody |  | *gufi* melody |  | *gufu* descending melody |
 
-**Longer words:** *gifuvi* to arpeggiate, *gofivi* to harmonize.
+**Longer words:** *gifuvi* to arpeggiate.
 
 ## G-H: Voices and notes
 
@@ -183,13 +188,11 @@ Rhythm and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaha* soprano | *gahe* contralto | *gahi* voice types | *gaho* tenor | *gahu* bass voice |
-| **E** | *geha* sharp |  | *gehi* natural sign |  | *gehu* flat |
+| **A** | *gaha* soprano |  | *gahi* voice types (choir) |  | *gahu* bass voice |
 | **I** | *giha* high-pitched sound |  | *gihi* musical note |  | *gihu* low-pitched sound |
-| **O** | *goha* treble clef |  | *gohi* C clef |  | *gohu* bass clef |
 | **U** | *guha* supertonic |  | *guhi* scale degree |  | *guhu* leading tone |
 
-**Longer words:** *gehaha* double sharp, *gehuhu* double flat, *gihivi* to tune an instrument.
+**Longer words:** *gihivi* to tune an instrument.
 
 ## G-N: Live music
 
@@ -197,13 +200,13 @@ Rhythm and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gana* orchestra | *gane* band | *gani* musical ensemble | *gano* duet | *ganu* solo |
-| **E** | *gena* electric guitar | *gene* banjo | *geni* mandolin | *geno* berimbau |  |
-| **I** | *gina* rock | *gine* samba | *gini* musical genre | *gino* jazz | *ginu* waltz |
-| **O** | *gona* harp | *gone* acoustic guitar | *goni* plucked instrument | *gono* guitar | *gonu* cavaquinho |
-| **U** | *guna* show | *gune* concert | *guni* live show | *guno* rehearsal | *gunu* improvisation |
+| **A** | *gana* orchestra |  | *gani* musical ensemble |  | *ganu* solo |
+| **E** |  | *gene* banjo |  | *geno* berimbau |  |
+| **I** | *gina* rock (music) |  | *gini* musical genre |  | *ginu* waltz |
+| **O** |  | *gone* acoustic guitar |  | *gono* guitar |  |
+| **U** | *guna* show, spectacle |  | *guni* live show, gig |  | *gunu* improvisation |
 
-**Longer words:** *ganusi* fertilizer, *ganuva* to plow, *ganuvi* to fertilize, *gonesu* guitar pick, *gonihi* fingering, *gunovi* to rehearse, *gunuvi* to improvise music.
+**Longer words:** *ganusi* fertilizer, *ganuva* to plow, *ganuvi* to fertilize, *gonesu* guitar pick, *gonosu* cavaquinho, small guitar, ukulele, *gunasu* rehearsal, *gunasuvi* to rehearse, *gunuvi* to improvise music.
 
 ## G-D: Sports and plays
 
@@ -239,13 +242,12 @@ Rhythm and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaxa* presto | *gaxe* allegro | *gaxi* moderato | *gaxo* prize, trophy | *gaxu* largo |
-| **E** | *gexa* accelerando |  | *gexi* a tempo | *gexo* adagio | *gexu* ritardando |
-| **I** | *gixa* fortissimo | *gixe* forte (dynamics) | *gixi* dynamics (music) | *gixo* piano (dynamics) | *gixu* pianissimo |
-| **O** | *goxa* crescendo |  |  |  | *goxu* decrescendo |
-| **U** | *guxa* staccato | *guxe* accent (music) | *guxi* articulation | *guxo* tenuto | *guxu* legato |
+| **A** | *gaxa* presto |  | *gaxi* moderato | *gaxo* prize, trophy | *gaxu* largo |
+| **E** |  |  |  | *gexo* adagio |  |
+| **I** | *gixa* fortissimo |  | *gixi* dynamics (music) |  | *gixu* pianissimo |
+| **U** | *guxa* staccato |  | *guxi* articulation |  | *guxu* legato |
 
-**Longer words:** *gaxaxa* prestissimo, *gaxuxu* larghissimo, *gexavi* to pick up the tempo, *gexuvi* to slow the tempo, *gixaxa* fortississimo, *gixuxu* pianississimo.
+**Longer words:** *gaxaxa* prestissimo, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dynamics), *gixisu* piano (dynamics), *gixuxu* pianississimo.
 
 ## G-Y: Musical harmony
 
@@ -253,13 +255,13 @@ Rhythm and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaya* augmented interval | *gaye* major interval | *gayi* musical interval | *gayo* minor interval | *gayu* diminished interval |
-| **E** | *geya* major mode |  | *geyi* key |  | *geyu* minor mode |
-| **I** | *giya* dominant | *giye* mediant | *giyi* tonic | *giyo* submediant | *giyu* subdominant |
-| **O** | *goya* ninth chord | *goye* seventh chord | *goyi* chord | *goyo* triad | *goyu* dyad |
-| **U** | *guya* perfect cadence | *guye* plagal cadence | *guyi* cadence | *guyo* half cadence | *guyu* deceptive cadence |
+| **A** | *gaya* augmented interval |  | *gayi* musical interval, perfect interval |  | *gayu* diminished interval |
+| **E** |  | *geye* chord |  |  |  |
+| **I** | *giya* dominant (music) |  | *giyi* tonic |  | *giyu* subdominant |
+| **O** |  | *goye* seventh chord |  | *goyo* triad |  |
+| **U** | *guya* perfect cadence |  | *guyi* cadence |  | *guyu* deceptive cadence |
 
-**Longer words:** *gayaya* doubly augmented, *gayuyu* doubly diminished, *geyivi* to modulate.
+**Longer words:** *gayaya* doubly augmented, *gayisa* major interval, *gayisu* minor interval, *gayuyu* doubly diminished, *geyesa* ninth chord, *geyesu* dyad, *giyasu* mediant, *giyusu* submediant, *guyiru* half cadence, *guyisu* plagal cadence.
 
 ## G-Z: Meter and duration
 
@@ -267,13 +269,13 @@ Rhythm and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaza* whole note | *gaze* half note | *gazi* quarter note | *gazo* eighth note | *gazu* sixteenth note |
-| **E** | *geza* quadruple meter | *geze* triple meter | *gezi* measure | *gezo* duple meter |  |
-| **I** | *giza* downbeat |  | *gizi* beat | *gizo* offbeat | *gizu* weak beat |
-| **O** | *goza* movement | *goze* section | *gozi* period | *gozo* phrase | *gozu* motif |
-| **U** | *guza* trill | *guze* turn | *guzi* ornament | *guzo* mordent | *guzu* appoggiatura |
+| **A** | *gaza* whole note |  | *gazi* quarter note |  | *gazu* sixteenth note |
+| **E** |  | *geze* triple meter |  | *gezo* duple meter |  |
+| **I** | *giza* downbeat, strong beat |  | *gizi* beat, pulse |  | *gizu* weak beat |
+| **O** |  | *goze* section (music) |  | *gozo* phrase (music) |  |
+| **U** | *guza* trill |  | *guzi* ornament (music) |  | *guzu* appoggiatura |
 
-**Longer words:** *gazaza* breve, *gazuzu* thirty-second note, *gazuzuzu* sixty-fourth note, *gizisi* metronome, *guzivi* to ornament.
+**Longer words:** *gazasu* half note, *gazaza* breve, *gazisu* eighth note, *gazuzu* thirty-second note, *gazuzuzu* sixty-fourth note, *gezosa* quadruple meter, *gizisi* metronome, *gizusi* offbeat, *gozosa* period (music), *gozosu* motif, *guzasu* mordent, *guzisu* turn (ornament), *guzivi* to ornament.
 
 ## Opposites with G
 

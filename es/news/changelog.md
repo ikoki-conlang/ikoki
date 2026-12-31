@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.066a (diciembre de 2026)
+
+La música, los instrumentos y las artes están en orden.
+
+- **111 compuestas nuevas:** *gorinuso* banda (de música), *geyesa* acorde de novena, *nusohuko* polifonía.
+- **Subir y bajar:** lo que sube lleva *ize* y lo que baja lleva *izo* (*izepreku* sostenido, *izopreku* bemol, *izetine* accelerando, *izotine* ritardando).
+- **Grande y pequeño:** el instrumento más grande lleva *-sa* y el más pequeño *-su* (*gugasa* viola, *gugasu* mandolina).
+- **Fáciles de recordar:** *etogori* jazz, *lazegori* órgano de tubos, *duregori* modo mayor, *darogori* modo menor.
+- **18 palabras cortas y expresiones** también cambiaron, como *gutu* tambor, *geye* acorde, *geso* estilo.
+- **Traductor:** en portugués, tocar cualquier instrumento ya no se confunde con rozarlo; en inglés, "A minor", "the drums" y "came out" salen bien; en japonés, "素晴らしい" ya no desaparece.
+
 ## 0.065a (diciembre de 2026)
 
 El tiempo, los documentos y el estudio están en orden.
