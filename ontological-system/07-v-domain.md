@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.058a_
+_Version 0.059a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -251,7 +251,7 @@ Making and depth.
 | **A** | *vaya* scalpel | *vaye* syringe | *vayi* medical instrument | *vayo* probe, catheter | *vayu* thermometer |
 | **E** | *veya* stretcher | *veye* wheelchair |  | *veyo* crutch | *veyu* key |
 | **I** | *viya* telescope | *viye* binoculars | *viyi* microscope |  | *viyu* lens |
-| **O** | *voya* hair dryer | *voye* razor, razor blade | *voyi* tweezers |  |  |
+| **O** | *voya* hair dryer | *voye* razor, razor blade |  |  |  |
 | **U** |  |  |  |  | *vuyu* cane, walking stick |
 
 **Longer words:** *veyusi* key ring, keychain, *veyuvi* to lock.

@@ -86,7 +86,7 @@ Diga em ikoki, depois abra as respostas.
 
 <details><summary>Respostas</summary>
 
-- Tuna gi ono.
+- Tona gi ono.
 - Bam bulo gi fe anisu efe ba.
 - Kre duno kahe.
 - *Uno usina lone*, um dragão pequeno.

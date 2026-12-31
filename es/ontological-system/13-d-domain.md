@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.058a_
+_Versión 0.059a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ Lugar y persona.
 | **O** | *doba* parque |  | *dobi* ciudad | *dobo* plaza |  |
 | **U** | *duba* cuadra, manzana (de casas) | *dube* terreno | *dubi* patio trasero | *dubo* isla | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *dabegeru* himno nacional, himno, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
+**Palabras más largas:** *dabebeha* epidemia, *dabegeru* himno nacional, himno, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -238,10 +238,10 @@ Lugar y profundidad.
 |---|---|---|---|---|---|
 | **A** | *daya* terremoto | *daye* incendio | *dayi* desastre natural | *dayo* inundación | *dayu* deslizamiento de tierra |
 | **E** | *deya* rescate | *deye* socorro, auxilio | *deyi* emergencia | *deyo* accidente | *deyu* desastre |
-| **I** |  | *diye* hospital | *diyi* clínica | *diyo* consultorio |  |
+| **I** |  | *diye* hospital | *diyi* clínica |  |  |
 | **O** | *doya* mesa | *doye* sala de urgencias |  |  |  |
 
-**Palabras más largas:** *deyavi* rescatar, *deyovi* chocar, colisionar, *doyasa* mantel, *doyase* mantel individual, *doyasi* servilleta.
+**Palabras más largas:** *deyavi* rescatar, *deyovi* chocar, colisionar, *diyedesi* alta médica, *doyasa* mantel, *doyase* mantel individual, *doyasi* servilleta.
 
 ## D-Z: Destino del alma
 

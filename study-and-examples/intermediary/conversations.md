@@ -164,7 +164,7 @@
 | Beta pri boye. | The baby is crying. |
 | Aifu bim betasi. | Change his diaper. |
 | Eti to aifu. Bi mi biyasi. | I already changed it. He wants the baby bottle. |
-| Bihosi to izu zes dosu. | The pacifier fell on the floor. |
+| Betapema to izu zes dosu. | The pacifier fell on the floor. |
 | Uku bi eti basivi? | Does he crawl already? |
 | Ha, la uzita bi to akri ehehu. | Yes, and yesterday he gave a giggle. |
 
@@ -304,7 +304,7 @@
 | Bam belu gi vebubi, la bam bulo gi evibi. | My father is a shoemaker and my brother is a lifeguard. |
 | To mi gi kubabi. | I wanted to be a comedian. |
 | Uku be gi ve tesi? | Are you punctual? |
-| Ha, lo bam voma gi behubi. | Yes, but my boss is grumpy. |
+| Ha, lo bam voma gi hukoplilgibi. | Yes, but my boss is grumpy. |
 
 ## Packing
 

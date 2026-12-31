@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,657語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,656語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -570,8 +570,8 @@
 
 | 単語 | 日本語 |
 |---|---|
-| boya | 出血する |
-| boyu | よだれを垂らす |
+| beyaplisa | 出血する |
+| buyu | よだれを垂らす |
 | boye | 泣く |
 | boyo | 汗をかく |
 | piluvi | はねかける |
@@ -601,16 +601,16 @@
 |---|---|
 | behi | 歌う |
 | baza | 思いきり投げる |
-| baze | 放り上げる |
+| buza | 放り上げる |
 | bazi | 投げる |
-| bazo | こぼす |
+| bozo | こぼす |
 | bazu | 手を離す、落とす |
 | bava | 吹く |
 | bave | 耳をすます |
 | bavi | 目を向ける、眺める |
-| bavo | においをかぐ |
+| buvu | においをかぐ |
 | bavu | 食べる |
-| bevu | 抱きしめる |
+| bohuplefri | 抱きしめる |
 | beve | 手を振る |
 | bevi | 持つ、支える |
 | bevo | 指さす |
@@ -621,12 +621,12 @@
 | bivo | 横になる |
 | bivu | 呼吸する |
 | bova | 走る |
-| bovu | ひざまずく |
+| bumeplizo | ひざまずく |
 | bovi | 歩く |
 | bove | 跳ぶ |
 | bovo | 散歩する |
 | buva | 蹴る |
-| buve | 寄りかかる |
+| besuplizo | 寄りかかる |
 | buvi | 踏む、一歩 |
 | bosavi | うなずく |
 | bosiva | じっと見つめる |
@@ -640,8 +640,8 @@
 | bovevo | はずむ |
 | bahi | せきをする |
 | baha | くしゃみをする |
-| bahe | 大笑いする |
-| baho | あくびをする |
+| hukoplehe | 大笑いする |
+| baseplasu | あくびをする |
 | bahu | ため息をつく |
 | gruvi | ひく、すりつぶす |
 | gruvidu | すり鉢 |
@@ -649,17 +649,17 @@
 | biba | 叫ぶ |
 | behe | 口笛を吹く |
 | beho | うめく |
-| behu | ぶつぶつ言う |
+| hukoplilgi | ぶつぶつ言う |
 | onevi | 折る、曲げる |
 | prativi | しびれる、ちくちくする |
 | biha | かむ |
 | bebe | そしゃくする |
 | bihi | 飲み込む |
-| biho | 吸う |
+| baseplirfa | 吸う |
 | bihu | なめる |
-| boha | ひっかく |
+| boxuplirba | ひっかく |
 | bohe | つねる |
-| bohi | こする |
+| busoplirgi | こする |
 | boho | くすぐる |
 | gruvidi | 水車小屋、製粉所 |
 | baziva | 出金、引き出し |
@@ -777,7 +777,7 @@
 | pregitu | 子羊 |
 | pradodi | 巣（鳥の） |
 | prazovi | ほえる（犬が） |
-| bosusa | ひづめ |
+| prodabise | ひづめ |
 | bapo | きば |
 | prixevi | ニャーと鳴く |
 | pregovi | 遠ぼえする |
@@ -906,20 +906,20 @@
 |---|---|
 | beye | 静脈 |
 | beya | 血 |
-| baye | 涙 |
+| baya | 涙 |
 | bayi | 体液 |
 | buyepilo | 汗 |
 | bayu | 唾液、つば |
 | beyadave | 動脈 |
-| beyi | 血管 |
-| beyu | 毛細血管 |
+| beyadevi | 血管 |
+| beyavolu | 毛細血管 |
 | biya | 母乳 |
-| biye | 精液 |
+| buteprulo | 精液 |
 | beyo | 尿 |
 | biyu | 便 |
 | biyavi | 授乳する |
 | bayuvi | つばを吐く |
-| bayevi | 涙ぐむ |
+| bayavi | 涙ぐむ |
 | beyaru | だに |
 
 ## 体
@@ -943,46 +943,46 @@
 | basi | ひざ |
 | bupo | しっぽ |
 | bise | 足（足首から先） |
-| bosu | 足の指 |
+| biseboxu | 足の指 |
 | bizo | 首 |
 | bagu | くちびる |
 | bofu | 肩 |
 | bohusu | 手首 |
 | besusa | 皮、革 |
-| besi | ひじ |
+| beso | ひじ |
 | bigu | 爪 |
 | bisedi | 足あと |
 | basa | 腰（ヒップ） |
-| bogi | 足首 |
+| biga | 足首 |
 | bogo | かかと |
 | boxuse | 親指 |
 | bepe | こぶ（背中の） |
 | boxusu | 小指 |
 | boxuso | 薬指 |
 | bisu | ウエスト |
-| boga | 太もも |
-| bogu | 足の裏 |
+| bugu | 太もも |
+| bisedosu | 足の裏 |
 | bifa | うなじ |
 | viya | 望遠鏡 |
-| begi | こぶし |
+| bege | こぶし |
 | viyu | レンズ |
 | busosi | ラケット |
 | pritu | しらみ |
-| bepu | かぎ爪 |
+| bipu | かぎ爪 |
 | bopa | 角（つの） |
 | bapu | くちばし |
 | bapi | 鼻先（動物の） |
 | bepo | うろこ |
 | prudebape | ひれ |
-| bifo | 腰（後ろ側） |
+| bafosodi | 腰（後ろ側） |
 | bifu | お尻 |
 | bifedi | へそ |
 | boge | ふくらはぎ |
-| bega | わきの下 |
+| bohuyudo | わきの下 |
 | basadi | 股のつけ根 |
 | bagi | 鼻の穴 |
 | baga | まぶた |
-| bage | 瞳孔 |
+| bosisipe | 瞳孔 |
 | buge | 背骨 |
 | bego | 手のひら |
 | bibebedu | 親知らず |
@@ -994,15 +994,15 @@
 | bexi | 髪 |
 | baxi | 体毛、羽毛 |
 | baxu | あごひげ |
-| bexa | 縮れ毛の |
+| boxo | 縮れ毛の |
 | bexe | 巻き毛の |
 | bexo | 波状の |
 | buxa | お団子（髪型） |
-| buxe | 三つ編み |
-| buxo | 前髪 |
+| bixa | 三つ編み |
+| bixu | 前髪 |
 | buxu | はげ |
-| baxo | 口ひげ |
-| baxe | まつげ |
+| baxa | 口ひげ |
+| bixi | まつげ |
 
 ## 体：外から内へ
 
@@ -1895,31 +1895,31 @@
 | 単語 | 日本語 |
 |---|---|
 | prara | 心筋梗塞、心臓発作 |
-| prare | 脳卒中 |
+| bosatoli | 脳卒中 |
 | prari | 慢性疾患 |
-| praro | 高血圧 |
-| prera | 肥満 |
+| beyanesura | 高血圧 |
+| besunesura | 肥満 |
 | prere | 糖尿病 |
-| preri | 代謝 |
+| besupogi | 代謝 |
 | prero | 栄養不良 |
-| preru | 貧血 |
+| beyabeha | 貧血 |
 | prira | 副鼻腔炎 |
-| prire | 扁桃炎 |
+| badobeha | 扁桃炎 |
 | priri | 呼吸器の病気 |
-| priro | 気管支炎 |
+| puzebeha | 気管支炎 |
 | priru | 肺炎 |
-| prora | 骨折 |
+| bayotoli | 骨折 |
 | prore | 脱臼 |
-| prori | けが、損傷 |
+| praru | けが、損傷 |
 | proro | ねんざ |
-| proru | 筋肉のけいれん |
+| boyitoli | 筋肉のけいれん |
 | prura | 寄生虫 |
-| prure | 菌類、かび |
+| pruru | 菌類、かび |
 | pruri | 微生物 |
-| pruro | 細菌 |
+| prodabeka | 細菌 |
 | beka | ウイルス |
 | prorevi | 脱臼する |
-| proravi | 骨を折る |
+| bayopluvi | 骨を折る |
 | bivuhi | ぜんそく |
 | bedudu | 虫歯 |
 | bayobeha | 関節炎 |
@@ -2407,7 +2407,7 @@
 | ve lome | 愛情深い、優しい |
 | ve obire | ほっとした |
 | ve vuro | びっくりした、おびえた |
-| ve buko | ストレスのたまった |
+| ve bibenesu | ストレスのたまった |
 | ve mavu | 従順な |
 | ve mova | 支配的な |
 | ve goka | 才能のある |
@@ -2645,7 +2645,7 @@
 | prusevi | 乳をしぼる |
 | presisu | 飼料、えさ |
 | propuri | パセリ |
-| bavori | バジル |
+| buvuri | バジル |
 | prifu | レンズ豆 |
 | prinisi | シリアル |
 | presasu | パンケーキ |
@@ -3195,7 +3195,7 @@
 | bere | 治療 |
 | beri | 医者 |
 | bure | 薬 |
-| beru | ワクチン |
+| bekabure | ワクチン |
 | bore | 感染症 |
 | eribo | 痛み |
 | eribovi | 痛む、痛い |
@@ -3204,10 +3204,10 @@
 | bura | 傷、けが |
 | buru | 手術 |
 | buri | 症状 |
-| buro | 傷あと |
+| buyesase | 傷あと |
 | buruvi | 手術する |
 | burevi | 薬を与える |
-| beruvi | 予防接種をする |
+| bekaburevi | 予防接種をする |
 | berevi | 治療する |
 | borevi | 感染させる |
 | baruvi | 気を失う |
@@ -3391,7 +3391,7 @@
 | pe oke | 耳の聞こえない |
 | pe eko | 口のきけない |
 | pe bri | 目の見えない |
-| ve bike | 近視の |
+| ve apebosi | 近視の |
 | ve biku | 色覚異常の |
 
 ## 湿り気
@@ -3588,7 +3588,7 @@
 | prutori | 蛾 |
 | pretasi | はちの巣（箱） |
 | pratira | ありくい |
-| bosuru | ムカデ |
+| biseprotu | ムカデ |
 | pebudi | 繭 |
 | protutu | 幼虫 |
 
@@ -3603,18 +3603,18 @@
 | bada | 頭蓋骨 |
 | badi | 舌 |
 | begu | 肺 |
-| bedi | 肋骨 |
+| bedo | 肋骨 |
 | boda | 胃 |
 | buvo | 肝臓 |
 | bidi | 臓器 |
-| bido | 腎臓 |
+| budu | 腎臓 |
 | bidu | 腸 |
 | bida | 子宮 |
-| bodi | 腺 |
+| bodo | 腺 |
 | bado | のど |
 | badebihe | 聴診器 |
 | bode | 膀胱 |
-| bago | 歯ぐき |
+| bedubuye | 歯ぐき |
 
 ## 細胞の中
 
@@ -4062,7 +4062,7 @@
 | befisi | 肖像画 |
 | befihi | 魅力、愛嬌 |
 | bafa | 額 |
-| bafe | 眉 |
+| bofe | 眉 |
 | befo | 頬 |
 | bugi | 鎖骨 |
 | akirudi | 美容院 |
@@ -4251,35 +4251,35 @@
 | 単語 | 日本語 |
 |---|---|
 | praxa | 移植 |
-| praxe | 帝王切開 |
+| bifevaso | 帝王切開 |
 | praxi | 医療処置 |
-| praxo | 縫合 |
+| buyevolu | 縫合 |
 | praxu | 包帯、ガーゼ |
-| prexa | 集中治療 |
+| birodumo | 集中治療 |
 | prexe | 入院 |
-| prexi | 医療 |
+| berivimo | 医療 |
 | prexo | 安静 |
-| prexu | 退院 |
+| diyedesi | 退院 |
 | prixa | 注射 |
 | prede | 点滴、生理食塩水 |
 | prixi | 服用量 |
-| prixo | 錠剤 |
+| buregeba | 錠剤 |
 | prixu | 軟膏 |
 | praka | 抗生物質 |
 | proxe | 抗炎症薬 |
-| proxi | 有効成分 |
+| bureleza | 有効成分 |
 | proxo | 鎮痛剤 |
-| proxu | 偽薬 |
+| promubure | 偽薬 |
 | pruxa | MRI検査 |
-| pruxe | CT検査 |
+| besusike | CT検査 |
 | pruxi | 画像検査 |
-| pruxo | レントゲン |
+| bayosike | レントゲン |
 | pruxu | 超音波検査 |
 | prexevi | 入院させる |
 | prixavi | 注射する |
 | praxavi | 移植する（臓器を） |
-| praxovi | 傷を縫う |
-| diyo | 診察室、医院 |
+| buyevoluvi | 傷を縫う |
+| beridumo | 診察室、医院 |
 | vapivi | 看護する、看護 |
 | pemabedu | 入れ歯 |
 | bedupaso | 歯の矯正器具 |
@@ -4293,28 +4293,28 @@
 | 単語 | 日本語 |
 |---|---|
 | baka | パンデミック、世界的流行 |
-| bake | 流行病 |
+| dabebeha | 流行病 |
 | baki | 集団発生 |
-| bako | 感染 |
+| behadovu | 感染 |
 | beke | 健康診断 |
-| beki | 診断 |
+| behakohi | 診断 |
 | beko | 処方箋 |
 | bika | 失明 |
 | biki | 障害 |
-| biko | 難聴 |
-| boka | がん |
+| buka | 難聴 |
+| buku | がん |
 | boke | 腫瘍 |
-| boki | 不調、障害（健康） |
+| bibebeha | 不調、障害（健康） |
 | boko | アレルギー |
-| boku | かゆみ |
-| buke | 心の傷、トラウマ |
+| buyepogi | かゆみ |
+| bibetoli | 心の傷、トラウマ |
 | buki | 心の状態 |
-| buko | ストレス |
-| bekivi | 診断する |
+| bibenesu | ストレス |
+| behakohivi | 診断する |
 | bekovi | 処方する |
 | baku | 隔離期間 |
 | beyapule | コレステロール |
-| bike | 近視 |
+| apebosi | 近視 |
 | biku | 色覚異常 |
 | burebeha | 副作用 |
 | beyati | 月経、生理 |
@@ -7078,38 +7078,37 @@
 |---|---|
 | praba | 入浴、シャワー |
 | prabi | 衛生、身だしなみ |
-| prabo | 髪型 |
+| bexiseki | 髪型 |
 | prabu | 化粧 |
 | prebe | ブラシ |
 | prebo | くし |
-| preba | タオル |
+| besuvoni | タオル |
 | prebi | 石けん |
 | priba | 浴槽 |
-| pribe | シャワー（器具） |
+| besutelu | シャワー（器具） |
 | pribi | 洗面台、流し |
 | prubu | 蛇口 |
 | pribu | 排水口 |
-| proba | 香水 |
+| prakepilo | 香水 |
 | probe | 保湿クリーム |
-| probi | 化粧品 |
+| buyebure | 化粧品 |
 | probo | 口紅 |
-| probu | マニキュア |
+| boxupriko | マニキュア |
 | pruba | マッサージ |
-| prubo | 入れ墨、タトゥー |
-| prube | 脱毛 |
+| buyeseki | 入れ墨、タトゥー |
+| bexipludi | 脱毛する、脱毛 |
 | prubi | 美容の手入れ |
-| prabovi | 髪をとかす |
+| prebovi | 髪をとかす |
 | baxuvi | ひげをそる |
 | prabuvi | 化粧する |
-| prubevi | 脱毛する |
-| prabobi | 美容師 |
+| bexibi | 美容師 |
 | baxubi | 理髪師 |
-| probubi | ネイリスト |
+| boxuprikobi | ネイリスト |
 | baxudi | 床屋 |
 | prebevi | ブラシをかける、歯をみがく |
 | prebedu | 剛毛、ブラシの毛 |
 | betasi | おむつ |
-| bihosi | おしゃぶり |
+| betapema | おしゃぶり |
 | biyasi | 哺乳瓶 |
 | beduvavo | 歯ブラシ |
 | bedupovi | 歯磨き粉 |
@@ -7122,7 +7121,7 @@
 | buyepilosi | デオドラント |
 | durepovi | 日焼け止め |
 | boxuvaso | 爪切り |
-| voyi | ピンセット |
+| bexivavo | ピンセット |
 | befivosu | 電気かみそり |
 
 ## 哲学
@@ -8383,7 +8382,7 @@
 | irfesivi | スケートをする |
 | gadevi | スキーをする |
 | verovi | フェンシングをする、フェンシング |
-| bazevi | 曲芸をする、曲芸 |
+| buzavi | 曲芸をする、曲芸 |
 | besugube | 体操競技 |
 | nesugube | 重量挙げ |
 | veravi | 弓を射る、アーチェリー |
@@ -8565,29 +8564,29 @@
 | 単語 | 日本語 |
 |---|---|
 | praha | けいれん発作 |
-| prahe | 息切れ |
+| puzehoma | 息切れ |
 | prahi | 体調不良 |
-| praho | めまい |
+| bosaxivo | めまい |
 | prahu | 寒気、震え |
-| preha | 潰瘍 |
-| prehi | 消化不良 |
+| bodayudo | 潰瘍 |
+| presibeha | 消化不良 |
 | preho | 胸やけ |
-| prehu | ガス（おなかの） |
+| bodapuze | ガス（おなかの） |
 | priha | やけど |
-| prihe | 腫れ |
+| buyegeba | 腫れ |
 | prihi | 発疹 |
-| priho | あざ |
+| buyebeya | あざ |
 | prihu | すり傷 |
-| proha | 嘔吐 |
+| bodaproxa | 嘔吐 |
 | prohe | 下痢 |
-| prohi | 分泌物 |
+| behapilo | 分泌物 |
 | proho | たん（のどの） |
 | pruha | 不眠症 |
 | pruhi | 睡眠障害 |
 | pruhu | 眠気 |
-| prihevi | 腫れる |
-| prohavi | 吐く（食べた物を） |
-| prohu | 便秘 |
+| buyegebavi | 腫れる |
+| bodaplisa | 吐く（食べた物を） |
+| bifehoma | 便秘 |
 | bihihi | しゃっくり |
 | buyesu | いぼ |
 | eribo pa bosa | 頭痛 |
@@ -8657,7 +8656,7 @@
 | bigi | 気質 |
 | ve nule | 欲張りな |
 | ve miva | いばった |
-| behubi | 気難しい人 |
+| hukoplilgibi | 気難しい人 |
 | ve tesi | 時間を守る |
 | ve lezisu | 迷信深い |
 | ve lumovi | 甘やかされた |
@@ -9325,7 +9324,7 @@
 | bovari | レア（鳥） |
 | bovori | ナマケモノ（動物） |
 | bihari | ピラニア |
-| bihoru | ヒル（動物） |
+| beyaproda | ヒル（動物） |
 | vikori | うなぎ |
 | praferi | タラ（魚） |
 | durori | マス（魚） |

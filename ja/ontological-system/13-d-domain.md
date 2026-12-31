@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.058a_
+_バージョン0.059a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ _バージョン0.058a_
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabegeru* 国歌、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabebeha* 流行病、*dabegeru* 国歌、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -238,10 +238,10 @@ _バージョン0.058a_
 |---|---|---|---|---|---|
 | **A** | *daya* 地震 | *daye* 火事 | *dayi* 自然災害 | *dayo* 洪水 | *dayu* 土砂崩れ |
 | **E** | *deya* 救助 | *deye* 手当て、救援 | *deyi* 緊急事態 | *deyo* 事故 | *deyu* 災害 |
-| **I** |  | *diye* 病院 | *diyi* 診療所 | *diyo* 診察室、医院 |  |
+| **I** |  | *diye* 病院 | *diyi* 診療所 |  |  |
 | **O** | *doya* テーブル、机 | *doye* 救急外来 |  |  |  |
 
-**もっと長い単語：** *deyavi* 救助する、*deyovi* 衝突する、*doyasa* テーブルクロス、*doyase* ランチョンマット、*doyasi* ナプキン。
+**もっと長い単語：** *deyavi* 救助する、*deyovi* 衝突する、*diyedesi* 退院、*doyasa* テーブルクロス、*doyase* ランチョンマット、*doyasi* ナプキン。
 
 ## D-Z：魂の行き先
 

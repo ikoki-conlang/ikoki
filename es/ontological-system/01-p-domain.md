@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.058a_
+_Versión 0.059a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -208,7 +208,7 @@ Materia y altura.
 | **O** | *poza* humo |  |  |  |  |
 | **U** |  | *puze* aire |  |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozasi* whisky, *puzeva* jadear.
+**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozasi* whisky, *puzebeha* bronquitis, *puzehoma* falta de aire, *puzeva* jadear.
 
 ## Contrarios con P
 

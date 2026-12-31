@@ -78,8 +78,8 @@ ikokiで言ってから、答えを開いてください。
 <details><summary>答え</summary>
 
 - Kre une prixe.
-- Bi gi bam belo.
-- Disi pa bam bela gi anisu.
+- Bi gi bam belu.
+- Diso pa bam bale gi anisu.
 - Ka gi be?
 
 </details>

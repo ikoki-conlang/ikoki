@@ -75,7 +75,7 @@ Dilo en ikoki, después abre las respuestas.
 
 <details><summary>Respuestas</summary>
 
-- Ba gle prixe, lo kre pride.
+- Ba gle prixe, lo kre prazo.
 - Li be mi, ade.
 - Gi amiru, alu be to ade.
 - Bi pri evu.

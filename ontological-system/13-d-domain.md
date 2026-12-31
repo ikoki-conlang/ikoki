@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.058a_
+_Version 0.059a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabegeru* national anthem, anthem, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebeha* epidemic, *dabegeru* national anthem, anthem, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -238,10 +238,10 @@ Place and depth.
 |---|---|---|---|---|---|
 | **A** | *daya* earthquake | *daye* fire (blaze) | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
 | **E** | *deya* rescue | *deye* aid, first aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
-| **I** |  | *diye* hospital | *diyi* clinic | *diyo* doctor's office |  |
+| **I** |  | *diye* hospital | *diyi* clinic |  |  |
 | **O** | *doya* table | *doye* emergency room |  |  |  |
 
-**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into, *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
+**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into, *diyedesi* discharge (from hospital), *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
 
 ## D-Z: Destiny of the soul
 

@@ -86,7 +86,7 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Tuna gi ono.
+- Tona gi ono.
 - Bam bulo gi fe anisu efe ba.
 - Kre duno kahe.
 - *Uno usina lone*、小さなドラゴン。

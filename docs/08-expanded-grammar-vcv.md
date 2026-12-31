@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/08-expanded-grammar-vcv.md) · [Español](../es/docs/08-expanded-grammar-vcv.md) · [日本語](../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Version 0.058a_
+_Version 0.059a_
 
 ## The shape
 

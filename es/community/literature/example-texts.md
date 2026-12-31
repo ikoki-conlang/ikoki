@@ -481,7 +481,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Mi birovi gre. | Quiero vivir mucho. |
 | Bi iri abigu, lo tizi bi gi ugiba. | Él es calmado, pero hoy está enojado. |
 
-## Día a día · Na Tina
+## Día a día · Na Ote
 
 | Ikoki | Español |
 |---|---|
@@ -549,7 +549,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Pu ake uku di gi odino, aisu vusi pi dali pa presa. | Para saber si está listo, mete un tenedor en el centro del pastel. |
 | Li vusi isa uyila, presa gi odino. | Si el tenedor sale seco, el pastel está listo. |
 | Imo ure atu uso. | Deja enfriar antes de cortar. |
-| Ga pilo prame po gro pruse, la bazo ze. | Derrite el chocolate con un poco de leche y viértelo encima. |
+| Ga pilo prame po gro pruse, la bozo ze. | Derrite el chocolate con un poco de leche y viértelo encima. |
 
 ## En el trabajo · Pi Vimo
 
@@ -596,7 +596,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Uku mi buhi priso po ba? | ¿Quieres tomar un café conmigo? |
 | Emu eda, eti gi oti. | Tengo que irme, ya es tarde. |
 
-## En el auto · Pi Vide
+## En el auto · Pi Vido
 
 | Ikoki | Español |
 |---|---|
@@ -611,7 +611,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Aisu vebo, emo. | Ponte el cinturón, por favor. |
 | Abo to adi. | Llegamos. |
 
-## En casa · Pi Disi
+## En casa · Pi Diso
 
 | Ikoki | Español |
 |---|---|
@@ -695,7 +695,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | — Ha, la ba bahi na eto. | — Sí, y toso todas las noches. |
 | — Te oke bem bese. Bivu zu. | — Voy a escuchar su pecho. Respire hondo. |
 | — Uku da gi umefa? | — ¿Esto es grave? |
-| — Hi, da gi priro. Be me avu pruxo. | — Tal vez es bronquitis. Tiene que hacerse una radiografía. |
+| — Hi, da gi puzebeha. Be me avu bayosike. | — Tal vez es bronquitis. Tiene que hacerse una radiografía. |
 | — Ukri da bure, une tihi pi na ote, ete enu ote. | — Tome este remedio, tres veces por día, durante siete días. |
 | — Buhi ne pilo, la uve. | — Beba mucha agua, y descanse. |
 | — Li boru hu izu, eyi. | — Si la fiebre no baja, vuelva. |
@@ -707,11 +707,11 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Veza to adi pu doye, po bute pa danu tonu. | La ambulancia llegó a la sala de urgencias, con un hombre de sesenta años. |
 | Bi to kre prara. | Él tuvo un infarto. |
 | Vepa to buruvi bim bade, ete una tona. | El cirujano le operó el corazón, durante cuatro horas. |
-| Ti, bi gi pi prexa. | Ahora, él está en terapia intensiva. |
+| Ti, bi gi pi birodumo. | Ahora, él está en terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | El enfermero mide la presión arterial, y la temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | El paciente todavía está débil, pero ya habla. |
-| Li nas eda afimu, bi irka prexu pi tano uno. | Si todo sale bien, él recibe el alta el lunes. |
-| Pruro hu gi beka: praka hu iro boro. | Una bacteria no es un virus: el antibiótico no cura la gripe. |
+| Li nas eda afimu, bi irka diyedesi pi tano uno. | Si todo sale bien, él recibe el alta el lunes. |
+| Prodabeka hu gi beka: praka hu iro boro. | Una bacteria no es un virus: el antibiótico no cura la gripe. |
 
 ## En la oficina del abogado
 
@@ -767,7 +767,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Kilevi kalo la kane. | Actualiza el teléfono y la computadora. |
 | Li nim kixuvi kane, aifu kenu. | Si alguien invade la computadora, cambia la contraseña. |
 
-## El cielo · Dari
+## El cielo · Dora
 
 | Ikoki | Español |
 |---|---|
@@ -981,8 +981,8 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Prabobi uso buxo pa bota. | El peluquero corta el flequillo de la niña. |
-| Ba baxuvi pi na tone, lo irfu baxo. | Me afeito todas las mañanas, pero dejo el bigote. |
+| Bexibi uso bixu pa bota. | El peluquero corta el flequillo de la niña. |
+| Ba baxuvi pi na tone, lo irfu baxa. | Me afeito todas las mañanas, pero dejo el bigote. |
 
 ## Charla de taller · Vota
 

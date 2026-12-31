@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.059a (diciembre de 2026)
+
+El cuerpo y la salud están en orden.
+
+- **69 compuestas nuevas:** *prakepilo* perfume, *buyeseki* tatuaje, *bekabure* vacuna.
+- **Series que se pueden adivinar:** *beha* enfermedad (*badobeha* amigdalitis, *puzebeha* bronquitis), *toli* relámpago, para el golpe repentino (*bosatoli* derrame cerebral, *boyitoli* calambre), *sike* foto, para los exámenes de imagen (*bayosike* rayos X, *besusike* tomografía).
+- **Nueve ladrillos nuevos,** ahora son 309: *behi* cantar, *bave* escuchar, *bevi* sostener, *beva* volar, *bive* sentarse, *bivo* acostarse, *bova* correr, *bovi* caminar, *prebi* jabón.
+- **23 palabras cortas** pasaron a lugares con vocales de un solo equipo, como *beso* codo, *baya* lágrima, *bofe* ceja.
+- **Corregido:** los textos de ejemplo, las lecciones y la Declaración Universal todavía tenían palabras antiguas después de la 0.057a.
+
 ## 0.058a (diciembre de 2026)
 
 Los nombres con *pa* en el medio se volvieron una sola palabra.

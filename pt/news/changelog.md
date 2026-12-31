@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.059a (dezembro de 2026)
+
+O corpo e a saúde estão em ordem.
+
+- **69 compostas novas:** *prakepilo* perfume, *buyeseki* tatuagem, *bekabure* vacina.
+- **Séries que dá para adivinhar:** *beha* doença (*badobeha* amigdalite, *puzebeha* bronquite), *toli* relâmpago, para o golpe súbito (*bosatoli* derrame cerebral, *boyitoli* cãibra), *sike* foto, para os exames de imagem (*bayosike* raio X, *besusike* tomografia).
+- **Nove tijolos novos,** agora são 309: *behi* cantar, *bave* escutar, *bevi* segurar, *beva* voar, *bive* sentar-se, *bivo* deitar-se, *bova* correr, *bovi* andar, *prebi* sabão.
+- **23 palavras curtas** foram para vagas com vogais de um time só, como *beso* cotovelo, *baya* lágrima, *bofe* sobrancelha.
+- **Corrigido:** textos de exemplo, lições e a Declaração Universal ainda tinham palavras antigas depois da 0.057a.
+
 ## 0.058a (dezembro de 2026)
 
 Os nomes com *pa* no meio viraram uma palavra só.

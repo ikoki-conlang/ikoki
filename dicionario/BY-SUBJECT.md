@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,657 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,656 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -568,8 +568,8 @@
 
 | Word | English |
 |---|---|
-| boya | to bleed |
-| boyu | to drool |
+| beyaplisa | to bleed |
+| buyu | to drool |
 | boye | to cry, to weep |
 | boyo | to sweat |
 | piluvi | to splash |
@@ -599,16 +599,16 @@
 |---|---|
 | behi | to sing |
 | baza | to hurl |
-| baze | to toss up |
+| buza | to toss up |
 | bazi | to throw |
-| bazo | to spill, to pour |
+| bozo | to spill, to pour |
 | bazu | to let go of, to let fall |
 | bava | to blow |
 | bave | to listen |
 | bavi | to look, to watch |
-| bavo | to smell |
+| buvu | to smell |
 | bavu | to eat |
-| bevu | to hug |
+| bohuplefri | to hug |
 | beve | to wave |
 | bevi | to hold |
 | bevo | to point |
@@ -619,12 +619,12 @@
 | bivo | to lie down |
 | bivu | to breathe |
 | bova | to run |
-| bovu | to kneel |
+| bumeplizo | to kneel |
 | bovi | to walk |
 | bove | to jump |
 | bovo | to stroll slowly |
 | buva | to kick |
-| buve | to lean |
+| besuplizo | to lean |
 | buvi | to step on, step |
 | bosavi | to nod |
 | bosiva | to stare |
@@ -638,8 +638,8 @@
 | bovevo | to bounce |
 | bahi | to cough |
 | baha | to sneeze |
-| bahe | to laugh out loud |
-| baho | to yawn |
+| hukoplehe | to laugh out loud |
+| baseplasu | to yawn |
 | bahu | to sigh |
 | gruvi | to grind |
 | gruvidu | mortar and pestle |
@@ -647,17 +647,17 @@
 | biba | to scream |
 | behe | to whistle |
 | beho | to moan |
-| behu | to grumble |
+| hukoplilgi | to grumble |
 | onevi | to fold, to bend |
 | prativi | to tingle |
 | biha | to bite |
 | bebe | to chew |
 | bihi | to swallow |
-| biho | to suck |
+| baseplirfa | to suck |
 | bihu | to lick |
-| boha | to scratch |
+| boxuplirba | to scratch |
 | bohe | to pinch |
-| bohi | to rub, to scrub |
+| busoplirgi | to rub, to scrub |
 | boho | to tickle |
 | gruvidi | mill |
 | baziva | withdrawal (of money) |
@@ -775,7 +775,7 @@
 | pregitu | lamb |
 | pradodi | nest |
 | prazovi | to bark |
-| bosusa | hoof |
+| prodabise | hoof |
 | bapo | tusk |
 | prixevi | to meow |
 | pregovi | to howl |
@@ -904,20 +904,20 @@
 |---|---|
 | beye | vein |
 | beya | blood |
-| baye | tear (from crying) |
+| baya | tear (from crying) |
 | bayi | bodily fluid |
 | buyepilo | sweat |
 | bayu | saliva |
 | beyadave | artery |
-| beyi | blood vessel |
-| beyu | capillary |
+| beyadevi | blood vessel |
+| beyavolu | capillary |
 | biya | breast milk |
-| biye | semen |
+| buteprulo | semen |
 | beyo | urine |
 | biyu | feces |
 | biyavi | to breastfeed |
 | bayuvi | to spit |
-| bayevi | to water (eyes) |
+| bayavi | to water (eyes) |
 | beyaru | tick (animal) |
 
 ## Body
@@ -941,46 +941,46 @@
 | basi | knee |
 | bupo | tail |
 | bise | foot, paw |
-| bosu | toe |
+| biseboxu | toe |
 | bizo | neck |
 | bagu | lip |
 | bofu | shoulder |
 | bohusu | wrist |
 | besusa | bark, hide, leather |
-| besi | elbow |
+| beso | elbow |
 | bigu | nail, fingernail |
 | bisedi | footprint |
 | basa | hip |
-| bogi | ankle |
+| biga | ankle |
 | bogo | heel |
 | boxuse | thumb |
 | bepe | hump |
 | boxusu | little finger, pinky |
 | boxuso | ring finger |
 | bisu | waist |
-| boga | thigh |
-| bogu | sole of the foot |
+| bugu | thigh |
+| bisedosu | sole of the foot |
 | bifa | nape |
 | viya | telescope |
-| begi | fist |
+| bege | fist |
 | viyu | lens |
 | busosi | racket |
 | pritu | louse |
-| bepu | claw |
+| bipu | claw |
 | bopa | horn |
 | bapu | beak |
 | bapi | snout |
 | bepo | scale (of an animal) |
 | prudebape | fin |
-| bifo | lower back |
+| bafosodi | lower back |
 | bifu | buttock, bottom |
 | bifedi | navel, belly button |
 | boge | calf of the leg |
-| bega | armpit |
+| bohuyudo | armpit |
 | basadi | groin |
 | bagi | nostril |
 | baga | eyelid |
-| bage | pupil of the eye |
+| bosisipe | pupil of the eye |
 | buge | spine, backbone |
 | bego | palm of the hand, palm |
 | bibebedu | wisdom tooth |
@@ -992,15 +992,15 @@
 | bexi | hair |
 | baxi | body hair, feather |
 | baxu | beard |
-| bexa | frizzy |
+| boxo | frizzy |
 | bexe | curly |
 | bexo | wavy |
 | buxa | bun (hair) |
-| buxe | braid |
-| buxo | bangs |
+| bixa | braid |
+| bixu | bangs |
 | buxu | bald spot, bald |
-| baxo | mustache |
-| baxe | eyelash |
+| baxa | mustache |
+| bixi | eyelash |
 
 ## Body, from the outside in
 
@@ -1893,31 +1893,31 @@
 | Word | English |
 |---|---|
 | prara | heart attack |
-| prare | stroke |
+| bosatoli | stroke |
 | prari | chronic disease |
-| praro | high blood pressure |
-| prera | obesity |
+| beyanesura | high blood pressure |
+| besunesura | obesity |
 | prere | diabetes |
-| preri | metabolism |
+| besupogi | metabolism |
 | prero | malnutrition |
-| preru | anemia |
+| beyabeha | anemia |
 | prira | sinusitis |
-| prire | tonsillitis |
+| badobeha | tonsillitis |
 | priri | respiratory disease |
-| priro | bronchitis |
+| puzebeha | bronchitis |
 | priru | pneumonia |
-| prora | fracture |
+| bayotoli | fracture |
 | prore | dislocation |
-| prori | injury |
+| praru | injury |
 | proro | sprain |
-| proru | cramp |
+| boyitoli | cramp |
 | prura | parasite |
-| prure | fungus, mold |
+| pruru | fungus, mold |
 | pruri | microbe |
-| pruro | bacteria, bacterium |
+| prodabeka | bacteria, bacterium |
 | beka | virus |
 | prorevi | to dislocate |
-| proravi | to fracture |
+| bayopluvi | to fracture |
 | bivuhi | asthma |
 | bedudu | tooth cavity, cavity |
 | bayobeha | arthritis |
@@ -2405,7 +2405,7 @@
 | ve lome | affectionate |
 | ve obire | relieved |
 | ve vuro | scared |
-| ve buko | stressed |
+| ve bibenesu | stressed |
 | ve mavu | submissive |
 | ve mova | domineering |
 | ve goka | talented |
@@ -2643,7 +2643,7 @@
 | prusevi | to milk |
 | presisu | animal feed |
 | propuri | parsley |
-| bavori | basil |
+| buvuri | basil |
 | prifu | lentil |
 | prinisi | cereal |
 | presasu | pancake |
@@ -3193,7 +3193,7 @@
 | bere | treatment |
 | beri | doctor |
 | bure | medicine, remedy |
-| beru | vaccine |
+| bekabure | vaccine |
 | bore | infection |
 | eribo | pain |
 | eribovi | to hurt, to ache |
@@ -3202,10 +3202,10 @@
 | bura | wound |
 | buru | surgery |
 | buri | symptom |
-| buro | scar |
+| buyesase | scar |
 | buruvi | to operate (surgery) |
 | burevi | to medicate |
-| beruvi | to vaccinate, vaccination |
+| bekaburevi | to vaccinate, vaccination |
 | berevi | to treat (a patient) |
 | borevi | to infect |
 | baruvi | to faint |
@@ -3389,7 +3389,7 @@
 | pe oke | deaf |
 | pe eko | mute |
 | pe bri | blind |
-| ve bike | nearsighted |
+| ve apebosi | nearsighted |
 | ve biku | colorblind |
 
 ## Humidity
@@ -3586,7 +3586,7 @@
 | prutori | moth |
 | pretasi | beehive |
 | pratira | anteater |
-| bosuru | centipede |
+| biseprotu | centipede |
 | pebudi | cocoon |
 | protutu | larva |
 
@@ -3601,18 +3601,18 @@
 | bada | skull |
 | badi | tongue |
 | begu | lung |
-| bedi | rib |
+| bedo | rib |
 | boda | stomach |
 | buvo | liver |
 | bidi | organ (of the body) |
-| bido | kidney |
+| budu | kidney |
 | bidu | intestine |
 | bida | uterus |
-| bodi | gland |
+| bodo | gland |
 | bado | throat |
 | badebihe | stethoscope |
 | bode | bladder |
-| bago | gums (of the mouth) |
+| bedubuye | gums (of the mouth) |
 
 ## Inside the cell
 
@@ -4060,7 +4060,7 @@
 | befisi | portrait |
 | befihi | charm |
 | bafa | forehead |
-| bafe | eyebrow |
+| bofe | eyebrow |
 | befo | cheek |
 | bugi | collarbone |
 | akirudi | beauty salon |
@@ -4249,35 +4249,35 @@
 | Word | English |
 |---|---|
 | praxa | transplant |
-| praxe | cesarean section |
+| bifevaso | cesarean section |
 | praxi | medical procedure |
-| praxo | suture, stitches |
+| buyevolu | suture, stitches |
 | praxu | bandage, dressing |
-| prexa | intensive care, ICU |
+| birodumo | intensive care, ICU |
 | prexe | hospitalization |
-| prexi | medical care |
+| berivimo | medical care |
 | prexo | bed rest |
-| prexu | discharge (from hospital) |
+| diyedesi | discharge (from hospital) |
 | prixa | injection |
 | prede | IV drip, serum |
 | prixi | dose |
-| prixo | pill, tablet |
+| buregeba | pill, tablet |
 | prixu | ointment |
 | praka | antibiotic |
 | proxe | anti-inflammatory |
-| proxi | active ingredient |
+| bureleza | active ingredient |
 | proxo | painkiller |
-| proxu | placebo |
+| promubure | placebo |
 | pruxa | MRI |
-| pruxe | CT scan |
+| besusike | CT scan |
 | pruxi | imaging exam |
-| pruxo | X-ray |
+| bayosike | X-ray |
 | pruxu | ultrasound |
 | prexevi | to hospitalize |
 | prixavi | to inject |
 | praxavi | to transplant |
-| praxovi | to suture |
-| diyo | doctor's office |
+| buyevoluvi | to suture |
+| beridumo | doctor's office |
 | vapivi | to nurse, nursing |
 | pemabedu | dentures |
 | bedupaso | dental braces, braces |
@@ -4291,28 +4291,28 @@
 | Word | English |
 |---|---|
 | baka | pandemic |
-| bake | epidemic |
+| dabebeha | epidemic |
 | baki | outbreak |
-| bako | contagion |
+| behadovu | contagion |
 | beke | medical exam |
-| beki | diagnosis |
+| behakohi | diagnosis |
 | beko | medical prescription, prescription |
 | bika | blindness |
 | biki | disability |
-| biko | deafness |
-| boka | cancer |
+| buka | deafness |
+| buku | cancer |
 | boke | tumor |
-| boki | disorder (health) |
+| bibebeha | disorder (health) |
 | boko | allergy |
-| boku | itch |
-| buke | trauma |
+| buyepogi | itch |
+| bibetoli | trauma |
 | buki | mental state |
-| buko | stress |
-| bekivi | to diagnose |
+| bibenesu | stress |
+| behakohivi | to diagnose |
 | bekovi | to prescribe |
 | baku | quarantine |
 | beyapule | cholesterol |
-| bike | nearsightedness |
+| apebosi | nearsightedness |
 | biku | color blindness |
 | burebeha | side effect |
 | beyati | menstruation, menstrual period |
@@ -7076,38 +7076,37 @@
 |---|---|
 | praba | bath, shower |
 | prabi | hygiene |
-| prabo | hairstyle |
+| bexiseki | hairstyle |
 | prabu | makeup |
 | prebe | brush |
 | prebo | comb |
-| preba | towel |
+| besuvoni | towel |
 | prebi | soap |
 | priba | bathtub |
-| pribe | shower (fixture) |
+| besutelu | shower (fixture) |
 | pribi | sink |
 | prubu | faucet, tap |
 | pribu | drain |
-| proba | perfume |
+| prakepilo | perfume |
 | probe | skin cream, moisturizer |
-| probi | cosmetic |
+| buyebure | cosmetic |
 | probo | lipstick |
-| probu | nail polish |
+| boxupriko | nail polish |
 | pruba | massage |
-| prubo | tattoo |
-| prube | hair removal |
+| buyeseki | tattoo |
+| bexipludi | to remove body hair, hair removal |
 | prubi | beauty treatment |
-| prabovi | to comb |
+| prebovi | to comb |
 | baxuvi | to shave |
 | prabuvi | to put on makeup |
-| prubevi | to remove hair, to wax |
-| prabobi | hairdresser |
+| bexibi | hairdresser |
 | baxubi | barber |
-| probubi | manicurist |
+| boxuprikobi | manicurist |
 | baxudi | barbershop |
 | prebevi | to brush |
 | prebedu | bristle |
 | betasi | diaper |
-| bihosi | pacifier |
+| betapema | pacifier |
 | biyasi | baby bottle |
 | beduvavo | toothbrush |
 | bedupovi | toothpaste |
@@ -7120,7 +7119,7 @@
 | buyepilosi | deodorant |
 | durepovi | sunscreen |
 | boxuvaso | nail clipper, nail clippers |
-| voyi | tweezers |
+| bexivavo | tweezers |
 | befivosu | electric shaver, shaver |
 
 ## Philosophy
@@ -8381,7 +8380,7 @@
 | irfesivi | to skate |
 | gadevi | to ski |
 | verovi | to fence, fencing |
-| bazevi | to do acrobatics, acrobatics |
+| buzavi | to do acrobatics, acrobatics |
 | besugube | gymnastics |
 | nesugube | weightlifting |
 | veravi | to shoot a bow, archery |
@@ -8563,29 +8562,29 @@
 | Word | English |
 |---|---|
 | praha | seizure |
-| prahe | shortness of breath |
+| puzehoma | shortness of breath |
 | prahi | feeling unwell, malaise |
-| praho | dizziness |
+| bosaxivo | dizziness |
 | prahu | chill, shiver |
-| preha | ulcer |
-| prehi | indigestion |
+| bodayudo | ulcer |
+| presibeha | indigestion |
 | preho | heartburn |
-| prehu | gas (in the belly) |
+| bodapuze | gas (in the belly) |
 | priha | burn |
-| prihe | swelling |
+| buyegeba | swelling |
 | prihi | rash |
-| priho | bruise |
+| buyebeya | bruise |
 | prihu | scratch |
-| proha | vomit |
+| bodaproxa | vomit |
 | prohe | diarrhea |
-| prohi | discharge |
+| behapilo | discharge |
 | proho | phlegm |
 | pruha | insomnia |
 | pruhi | sleep disorder |
 | pruhu | drowsiness |
-| prihevi | to swell |
-| prohavi | to vomit |
-| prohu | constipation |
+| buyegebavi | to swell |
+| bodaplisa | to vomit |
+| bifehoma | constipation |
 | bihihi | hiccup |
 | buyesu | wart |
 | eribo pa bosa | headache |
@@ -8655,7 +8654,7 @@
 | bigi | temperament |
 | ve nule | greedy |
 | ve miva | bossy |
-| behubi | grumpy person, grumpy |
+| hukoplilgibi | grumpy person, grumpy |
 | ve tesi | punctual |
 | ve lezisu | superstitious |
 | ve lumovi | spoiled (child) |
@@ -9323,7 +9322,7 @@
 | bovari | rhea |
 | bovori | sloth |
 | bihari | piranha |
-| bihoru | leech |
+| beyaproda | leech |
 | vikori | eel |
 | praferi | cod |
 | durori | trout |

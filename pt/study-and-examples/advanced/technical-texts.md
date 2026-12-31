@@ -48,18 +48,18 @@
 | Kuhi hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
-## No hospital · Pi Diya
+## No hospital · Pi Diye
 
 | ikoki | Português |
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
 | Vepa to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
-| Ti, bi gi pi prexa. | Agora, ele está na terapia intensiva. |
+| Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
-| Li nas eda afimu, bi irka prexu pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
-| Pruro hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
+| Li nas eda afimu, bi irka diyedesi pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
+| Prodabeka hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
 
 ## No tribunal · Pi Hamo
 
@@ -101,7 +101,7 @@
 | Kilevi kalo la kane. | Atualize o telefone e o computador. |
 | Li nim kixuvi kane, aifu kenu. | Se alguém invadir o computador, troque a senha. |
 
-## O céu · Dari
+## O céu · Dora
 
 | ikoki | Português |
 |---|---|

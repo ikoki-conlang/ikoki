@@ -71,7 +71,7 @@ Say it in ikoki, then open the answers.
 
 - usena
 - agasu
-- Disi gi utoda.
+- Diso gi utoda.
 - a little beautiful (from *akiru*)
 
 </details>

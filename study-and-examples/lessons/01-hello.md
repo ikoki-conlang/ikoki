@@ -75,7 +75,7 @@ Say it in ikoki, then open the answers.
 
 <details><summary>Answers</summary>
 
-- Afimu tine!
+- Afimu tone!
 - Bam kohi gi …
 - Gi iki?
 - Igli. Iha!

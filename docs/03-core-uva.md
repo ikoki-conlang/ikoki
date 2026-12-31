@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/03-core-uva.md) · [Español](../es/docs/03-core-uva.md) · [日本語](../ja/docs/03-core-uva.md)*
 
-_Version 0.058a_
+_Version 0.059a_
 
 ## Definition
 
@@ -50,7 +50,7 @@ In grammar words of one syllable, where there is no room for a mirror, the ends 
 | quality with an opposite | the middle one | *amaru* … *amuru* |
 | root and ending | the ending | *-sa* large object, *-si* object, *-su* small object |
 
-In two-syllable words the first vowel has a job too. It separates the rows of a family, and in some families it is a key. In clothing, for example, it goes down the body: *vaba* helmet, *veba* scarf, *viba* coat, *voba* dress, *vuba* boot. In the 300 bricks the vowels do not measure.
+In two-syllable words the first vowel has a job too. It separates the rows of a family, and in some families it is a key. In clothing, for example, it goes down the body: *vaba* helmet, *veba* scarf, *viba* coat, *voba* dress, *vuba* boot. In the 309 bricks the vowels do not measure.
 
 ## The scale in full: two examples
 

@@ -48,18 +48,18 @@
 | Kuhi hu gi visi. | 記号は物そのものではありません。 |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
 
-## 病院で · Pi Diya
+## 病院で · Pi Diye
 
 | ikoki | 日本語 |
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 |
 | Vepa to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 |
-| Ti, bi gi pi prexa. | 今、彼は集中治療室にいます。 |
+| Ti, bi gi pi birodumo. | 今、彼は集中治療室にいます。 |
 | Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 |
-| Li nas eda afimu, bi irka prexu pi tano uno. | すべてうまくいけば、月曜日に退院します。 |
-| Pruro hu gi beka: praka hu iro boro. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 |
+| Li nas eda afimu, bi irka diyedesi pi tano uno. | すべてうまくいけば、月曜日に退院します。 |
+| Prodabeka hu gi beka: praka hu iro boro. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 |
 
 ## 法廷で · Pi Hamo
 
@@ -101,7 +101,7 @@
 | Kilevi kalo la kane. | 電話とコンピューターを更新して。 |
 | Li nim kixuvi kane, aifu kenu. | だれかがコンピューターに侵入したら、パスワードを変えて。 |
 
-## 空 · Dari
+## 空 · Dora
 
 | ikoki | 日本語 |
 |---|---|

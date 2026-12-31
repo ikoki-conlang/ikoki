@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.058a_
+_バージョン0.059a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -251,7 +251,7 @@ _バージョン0.058a_
 | **A** | *vaya* メス（手術の） | *vaye* 注射器 | *vayi* 医療器具 | *vayo* カテーテル | *vayu* 体温計、温度計 |
 | **E** | *veya* 担架 | *veye* 車いす |  | *veyo* 松葉づえ | *veyu* 鍵 |
 | **I** | *viya* 望遠鏡 | *viye* 双眼鏡 | *viyi* 顕微鏡 |  | *viyu* レンズ |
-| **O** | *voya* ドライヤー | *voye* かみそり | *voyi* ピンセット |  |  |
+| **O** | *voya* ドライヤー | *voye* かみそり |  |  |  |
 | **U** |  |  |  |  | *vuyu* つえ |
 
 **もっと長い単語：** *veyusi* キーホルダー、*veyuvi* 鍵をかける。

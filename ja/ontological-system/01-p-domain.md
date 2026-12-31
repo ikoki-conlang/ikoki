@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.058a_
+_バージョン0.059a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -208,7 +208,7 @@ _バージョン0.058a_
 | **O** | *poza* 煙 |  |  |  |  |
 | **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *pozadi* 煙突、*pozasi* ウイスキー、*puzeva* 息を切らす、あえぐ。
+**もっと長い単語：** *pozadi* 煙突、*pozasi* ウイスキー、*puzebeha* 気管支炎、*puzehoma* 息切れ、*puzeva* 息を切らす、あえぐ。
 
 ## Pのある反対語
 

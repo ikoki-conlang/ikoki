@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.657 entradas em 329 assuntos.
+8.656 entradas em 329 assuntos.
 
 ## Acaso
 
@@ -112,7 +112,7 @@
 | pregitu | cordeiro |
 | pradodi | ninho |
 | prazovi | latir |
-| bosusa | casco (de animal) |
+| prodabise | casco (de animal) |
 | bapo | presa de elefante, marfim do bicho |
 | prixevi | miar |
 | pregovi | uivar |
@@ -203,7 +203,7 @@
 | befisi | retrato |
 | befihi | charme |
 | bafa | testa |
-| bafe | sobrancelha |
+| bofe | sobrancelha |
 | befo | bochecha |
 | bugi | clavícula |
 | akirudi | salão de beleza |
@@ -906,16 +906,16 @@
 |---|---|
 | behi | cantar |
 | baza | arremessar |
-| baze | jogar para o alto |
+| buza | jogar para o alto |
 | bazi | lançar, jogar |
-| bazo | derramar, despejar |
+| bozo | derramar, despejar |
 | bazu | largar, soltar da mão |
 | bava | soprar |
 | bave | escutar |
 | bavi | olhar, assistir |
-| bavo | cheirar |
+| buvu | cheirar |
 | bavu | comer |
-| bevu | abraçar |
+| bohuplefri | abraçar |
 | beve | acenar |
 | bevi | segurar |
 | bevo | apontar |
@@ -926,12 +926,12 @@
 | bivo | deitar-se |
 | bivu | respirar |
 | bova | correr |
-| bovu | ajoelhar-se |
+| bumeplizo | ajoelhar-se |
 | bovi | andar |
 | bove | pular |
 | bovo | andar devagar |
 | buva | chutar |
-| buve | inclinar-se |
+| besuplizo | inclinar-se |
 | buvi | pisar, passo |
 | bosavi | acenar com a cabeça |
 | bosiva | encarar |
@@ -945,8 +945,8 @@
 | bovevo | quicar |
 | bahi | tossir |
 | baha | espirrar |
-| bahe | gargalhar |
-| baho | bocejar |
+| hukoplehe | gargalhar |
+| baseplasu | bocejar |
 | bahu | suspirar |
 | gruvi | moer |
 | gruvidu | pilão |
@@ -954,17 +954,17 @@
 | biba | berrar |
 | behe | assobiar |
 | beho | gemer |
-| behu | resmungar |
+| hukoplilgi | resmungar |
 | onevi | dobrar |
 | prativi | formigar |
 | biha | morder |
 | bebe | mastigar |
 | bihi | engolir |
-| biho | chupar |
+| baseplirfa | chupar |
 | bihu | lamber |
-| boha | arranhar |
+| boxuplirba | arranhar |
 | bohe | beliscar |
-| bohi | esfregar |
+| busoplirgi | esfregar |
 | boho | fazer cócegas |
 | gruvidi | moinho |
 | baziva | saque |
@@ -997,8 +997,8 @@
 
 | Palavra | Português |
 |---|---|
-| boya | sangrar |
-| boyu | babar, salivar |
+| beyaplisa | sangrar |
+| buyu | babar, salivar |
 | boye | chorar |
 | boyo | suar |
 | piluvi | respingar |
@@ -1090,7 +1090,7 @@
 | bovari | ema |
 | bovori | bicho-preguiça |
 | bihari | piranha |
-| bihoru | sanguessuga |
+| beyaproda | sanguessuga |
 | vikori | enguia |
 | praferi | bacalhau |
 | durori | truta |
@@ -1641,7 +1641,7 @@
 | prusevi | ordenhar |
 | presisu | ração |
 | propuri | salsinha, salsa |
-| bavori | manjericão |
+| buvuri | manjericão |
 | prifu | lentilha |
 | prinisi | cereal |
 | presasu | panqueca |
@@ -1664,7 +1664,7 @@
 | pe oke | surdo |
 | pe eko | mudo |
 | pe bri | cego |
-| ve bike | míope |
+| ve apebosi | míope |
 | ve biku | daltônico |
 
 ## Comparação
@@ -3609,46 +3609,46 @@
 | basi | joelho |
 | bupo | rabo, cauda |
 | bise | pé, pata |
-| bosu | dedo do pé |
+| biseboxu | dedo do pé |
 | bizo | pescoço |
 | bagu | lábio |
 | bofu | ombro |
 | bohusu | pulso |
 | besusa | casca, couro |
-| besi | cotovelo |
+| beso | cotovelo |
 | bigu | unha |
 | bisedi | pegada |
 | basa | quadril |
-| bogi | tornozelo |
+| biga | tornozelo |
 | bogo | calcanhar |
 | boxuse | polegar |
 | bepe | corcova |
 | boxusu | dedo mindinho, mindinho |
 | boxuso | dedo anelar |
 | bisu | cintura |
-| boga | coxa |
-| bogu | sola do pé |
+| bugu | coxa |
+| bisedosu | sola do pé |
 | bifa | nuca |
 | viya | telescópio |
-| begi | punho |
+| bege | punho |
 | viyu | lente |
 | busosi | raquete |
 | pritu | piolho |
-| bepu | garra |
+| bipu | garra |
 | bopa | chifre |
 | bapu | bico de ave |
 | bapi | focinho |
 | bepo | escama |
 | prudebape | barbatana |
-| bifo | lombar |
+| bafosodi | lombar |
 | bifu | nádega, bunda |
 | bifedi | umbigo |
 | boge | panturrilha |
-| bega | axila, sovaco |
+| bohuyudo | axila, sovaco |
 | basadi | virilha |
 | bagi | narina |
 | baga | pálpebra |
-| bage | pupila (do olho) |
+| bosisipe | pupila (do olho) |
 | buge | coluna vertebral |
 | bego | palma da mão |
 | bibebedu | dente do siso, siso |
@@ -3664,18 +3664,18 @@
 | bada | crânio |
 | badi | língua, da boca |
 | begu | pulmão |
-| bedi | costela |
+| bedo | costela |
 | boda | estômago |
 | buvo | fígado |
 | bidi | órgão, do corpo |
-| bido | rim |
+| budu | rim |
 | bidu | intestino |
 | bida | útero |
-| bodi | glândula |
+| bodo | glândula |
 | bado | garganta |
 | badebihe | estetoscópio |
 | bode | bexiga |
-| bago | gengiva |
+| bedubuye | gengiva |
 
 ## Corpo, de fora para dentro
 
@@ -3694,15 +3694,15 @@
 | bexi | cabelo |
 | baxi | pelo, pena de pássaro |
 | baxu | barba |
-| bexa | crespo |
+| boxo | crespo |
 | bexe | cacheado |
 | bexo | ondulado |
 | buxa | coque |
-| buxe | trança |
-| buxo | franja |
+| bixa | trança |
+| bixu | franja |
 | buxu | careca |
-| baxo | bigode |
-| baxe | cílio |
+| baxa | bigode |
+| bixi | cílio |
 
 ## Correspondência
 
@@ -3832,38 +3832,37 @@
 |---|---|
 | praba | banho |
 | prabi | higiene |
-| prabo | penteado |
+| bexiseki | penteado |
 | prabu | maquiagem |
 | prebe | escova |
 | prebo | pente |
-| preba | toalha |
+| besuvoni | toalha |
 | prebi | sabão, sabonete |
 | priba | banheira |
-| pribe | chuveiro |
+| besutelu | chuveiro |
 | pribi | pia |
 | prubu | torneira |
 | pribu | ralo (caldo) |
-| proba | perfume |
+| prakepilo | perfume |
 | probe | creme de pele, hidratante |
-| probi | cosmético |
+| buyebure | cosmético |
 | probo | batom |
-| probu | esmalte |
+| boxupriko | esmalte |
 | pruba | massagem |
-| prubo | tatuagem |
-| prube | depilação |
+| buyeseki | tatuagem |
+| bexipludi | depilar, depilação |
 | prubi | tratamento de beleza |
-| prabovi | pentear |
+| prebovi | pentear |
 | baxuvi | barbear |
 | prabuvi | maquiar |
-| prubevi | depilar |
-| prabobi | cabeleireiro, cabeleireira |
+| bexibi | cabeleireiro, cabeleireira |
 | baxubi | barbeiro |
-| probubi | manicure |
+| boxuprikobi | manicure |
 | baxudi | barbearia |
 | prebevi | escovar |
 | prebedu | cerda |
 | betasi | fralda |
-| bihosi | chupeta |
+| betapema | chupeta |
 | biyasi | mamadeira |
 | beduvavo | escova de dentes |
 | bedupovi | pasta de dente |
@@ -3876,7 +3875,7 @@
 | buyepilosi | desodorante |
 | durepovi | protetor solar |
 | boxuvaso | cortador de unha |
-| voyi | pinça |
+| bexivavo | pinça |
 | befivosu | barbeador elétrico |
 
 ## Cuidados médicos
@@ -3884,35 +3883,35 @@
 | Palavra | Português |
 |---|---|
 | praxa | transplante |
-| praxe | cesariana |
+| bifevaso | cesariana |
 | praxi | procedimento médico |
-| praxo | sutura |
+| buyevolu | sutura |
 | praxu | curativo |
-| prexa | terapia intensiva, UTI |
+| birodumo | terapia intensiva, UTI |
 | prexe | internação |
-| prexi | atendimento médico |
+| berivimo | atendimento médico |
 | prexo | repouso |
-| prexu | alta médica |
+| diyedesi | alta médica |
 | prixa | injeção |
 | prede | soro |
 | prixi | dose |
-| prixo | comprimido |
+| buregeba | comprimido |
 | prixu | pomada |
 | praka | antibiótico |
 | proxe | anti-inflamatório |
-| proxi | princípio ativo |
+| bureleza | princípio ativo |
 | proxo | analgésico |
-| proxu | placebo |
+| promubure | placebo |
 | pruxa | ressonância magnética |
-| pruxe | tomografia |
+| besusike | tomografia |
 | pruxi | exame de imagem |
-| pruxo | raio X |
+| bayosike | raio X |
 | pruxu | ultrassom |
 | prexevi | internar |
 | prixavi | injetar |
 | praxavi | transplantar |
-| praxovi | suturar |
-| diyo | consultório |
+| buyevoluvi | suturar |
+| beridumo | consultório |
 | vapivi | cuidar de doente, enfermagem |
 | pemabedu | dentadura |
 | bedupaso | aparelho nos dentes |
@@ -4080,31 +4079,31 @@
 | Palavra | Português |
 |---|---|
 | prara | infarto |
-| prare | derrame cerebral, AVC |
+| bosatoli | derrame cerebral, AVC |
 | prari | doença crônica |
-| praro | pressão alta |
-| prera | obesidade |
+| beyanesura | pressão alta |
+| besunesura | obesidade |
 | prere | diabetes |
-| preri | metabolismo |
+| besupogi | metabolismo |
 | prero | desnutrição |
-| preru | anemia |
+| beyabeha | anemia |
 | prira | sinusite |
-| prire | amigdalite |
+| badobeha | amigdalite |
 | priri | doença respiratória |
-| priro | bronquite |
+| puzebeha | bronquite |
 | priru | pneumonia |
-| prora | fratura |
+| bayotoli | fratura |
 | prore | luxação |
-| prori | lesão |
+| praru | lesão |
 | proro | entorse, torção |
-| proru | cãibra, câimbra |
+| boyitoli | cãibra, câimbra |
 | prura | parasita |
-| prure | fungo, mofo, bolor |
+| pruru | fungo, mofo, bolor |
 | pruri | micróbio |
-| pruro | bactéria |
+| prodabeka | bactéria |
 | beka | vírus, vírus do corpo |
 | prorevi | luxar |
-| proravi | fraturar |
+| bayopluvi | fraturar |
 | bivuhi | asma |
 | bedudu | cárie |
 | bayobeha | artrite |
@@ -4695,7 +4694,7 @@
 | irfesivi | patinar |
 | gadevi | esquiar |
 | verovi | esgrimir, esgrima |
-| bazevi | fazer acrobacia, acrobacia |
+| buzavi | fazer acrobacia, acrobacia |
 | besugube | ginástica olímpica |
 | nesugube | levantamento de peso |
 | veravi | atirar com arco, tiro com arco |
@@ -5079,7 +5078,7 @@
 | ve lome | carinhoso |
 | ve obire | aliviado |
 | ve vuro | assustado |
-| ve buko | estressado |
+| ve bibenesu | estressado |
 | ve mavu | submisso |
 | ve mova | dominador |
 | ve goka | talentoso |
@@ -5360,20 +5359,20 @@
 |---|---|
 | beye | veia |
 | beya | sangue |
-| baye | lágrima |
+| baya | lágrima |
 | bayi | fluido do corpo |
 | buyepilo | suor |
 | bayu | saliva |
 | beyadave | artéria |
-| beyi | vaso sanguíneo |
-| beyu | capilar |
+| beyadevi | vaso sanguíneo |
+| beyavolu | capilar |
 | biya | leite materno |
-| biye | sêmen |
+| buteprulo | sêmen |
 | beyo | urina |
 | biyu | fezes |
 | biyavi | amamentar |
 | bayuvi | cuspir |
-| bayevi | lacrimejar |
+| bayavi | lacrimejar |
 | beyaru | carrapato |
 
 ## Fogo
@@ -5846,7 +5845,7 @@
 | prutori | mariposa |
 | pretasi | colmeia |
 | pratira | tamanduá |
-| bosuru | centopeia |
+| biseprotu | centopeia |
 | pebudi | casulo |
 | protutu | larva |
 
@@ -6308,28 +6307,28 @@
 | Palavra | Português |
 |---|---|
 | baka | pandemia |
-| bake | epidemia |
+| dabebeha | epidemia |
 | baki | surto |
-| bako | contágio |
+| behadovu | contágio |
 | beke | exame médico |
-| beki | diagnóstico |
+| behakohi | diagnóstico |
 | beko | receita médica |
 | bika | cegueira |
 | biki | deficiência |
-| biko | surdez |
-| boka | câncer |
+| buka | surdez |
+| buku | câncer |
 | boke | tumor |
-| boki | distúrbio |
+| bibebeha | distúrbio |
 | boko | alergia |
-| boku | coceira |
-| buke | trauma |
+| buyepogi | coceira |
+| bibetoli | trauma |
 | buki | estado mental |
-| buko | estresse |
-| bekivi | diagnosticar |
+| bibenesu | estresse |
+| behakohivi | diagnosticar |
 | bekovi | receitar |
 | baku | quarentena |
 | beyapule | colesterol |
-| bike | miopia |
+| apebosi | miopia |
 | biku | daltonismo |
 | burebeha | efeito colateral |
 | beyati | menstruação |
@@ -8595,7 +8594,7 @@
 | bere | tratamento |
 | beri | médico |
 | bure | remédio |
-| beru | vacina |
+| bekabure | vacina |
 | bore | infecção |
 | eribo | dor |
 | eribovi | doer |
@@ -8604,10 +8603,10 @@
 | bura | ferida |
 | buru | cirurgia |
 | buri | sintoma |
-| buro | cicatriz |
+| buyesase | cicatriz |
 | buruvi | operar, em cirurgia |
 | burevi | medicar |
-| beruvi | vacinar |
+| bekaburevi | vacinar |
 | berevi | tratar, um doente |
 | borevi | infectar |
 | baruvi | desmaiar |
@@ -8696,29 +8695,29 @@
 | Palavra | Português |
 |---|---|
 | praha | convulsão |
-| prahe | falta de ar |
+| puzehoma | falta de ar |
 | prahi | mal-estar |
-| praho | tontura |
+| bosaxivo | tontura |
 | prahu | calafrio |
-| preha | úlcera |
-| prehi | indigestão |
+| bodayudo | úlcera |
+| presibeha | indigestão |
 | preho | azia |
-| prehu | gases |
+| bodapuze | gases |
 | priha | queimadura |
-| prihe | inchaço |
+| buyegeba | inchaço |
 | prihi | erupção na pele |
-| priho | hematoma |
+| buyebeya | hematoma |
 | prihu | arranhão |
-| proha | vômito |
+| bodaproxa | vômito |
 | prohe | diarreia |
-| prohi | secreção |
+| behapilo | secreção |
 | proho | catarro |
 | pruha | insônia |
 | pruhi | distúrbio do sono |
 | pruhu | sonolência |
-| prihevi | inchar |
-| prohavi | vomitar |
-| prohu | prisão de ventre, intestino preso |
+| buyegebavi | inchar |
+| bodaplisa | vomitar |
+| bifehoma | prisão de ventre, intestino preso |
 | bihihi | soluço |
 | buyesu | verruga |
 | eribo pa bosa | dor de cabeça |
@@ -8891,7 +8890,7 @@
 | bigi | temperamento, jeito de ser |
 | ve nule | ganancioso |
 | ve miva | mandão |
-| behubi | resmungão, ranzinza |
+| hukoplilgibi | resmungão, ranzinza |
 | ve tesi | pontual |
 | ve lezisu | supersticioso |
 | ve lumovi | mimado |

@@ -48,18 +48,18 @@
 | Kuhi hu gi visi. | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. |
 
-## At the hospital · Pi Diya
+## At the hospital · Pi Diye
 
 | Ikoki | English |
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | The ambulance arrived at the emergency room, with a sixty-year-old man. |
 | Bi to kre prara. | He had a heart attack. |
 | Vepa to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. |
-| Ti, bi gi pi prexa. | Now, he is in intensive care. |
+| Ti, bi gi pi birodumo. | Now, he is in intensive care. |
 | Vapi isivi beyanesu, la segi. | The nurse measures his blood pressure, and his temperature. |
 | Berebi ite gi usiga, lo bi eti eko. | The patient is still weak, but he can already speak. |
-| Li nas eda afimu, bi irka prexu pi tano uno. | If everything goes well, he will be discharged on Monday. |
-| Pruro hu gi beka: praka hu iro boro. | Bacteria are not viruses: antibiotics do not cure the flu. |
+| Li nas eda afimu, bi irka diyedesi pi tano uno. | If everything goes well, he will be discharged on Monday. |
+| Prodabeka hu gi beka: praka hu iro boro. | Bacteria are not viruses: antibiotics do not cure the flu. |
 
 ## In court · Pi Hamo
 
@@ -101,7 +101,7 @@
 | Kilevi kalo la kane. | Update your phone and your computer. |
 | Li nim kixuvi kane, aifu kenu. | If someone breaks into the computer, change the password. |
 
-## The sky · Dari
+## The sky · Dora
 
 | Ikoki | English |
 |---|---|

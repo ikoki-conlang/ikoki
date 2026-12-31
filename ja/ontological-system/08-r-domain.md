@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.058a_
+_バージョン0.059a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  |  | *proki* 影 |  |  |
 | **U** | *pruka* 辛い | *pruke* 塩辛い | *pruki* 味 | *pruko* すっぱい | *pruku* 苦い |
 
-**もっと長い単語：** *prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prikokuke* 色鉛筆、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
+**もっと長い単語：** *prakepilo* 香水、*prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prikokuke* 色鉛筆、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
 
 ## R-B：清潔と美容
 
@@ -76,13 +76,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praba* 入浴、シャワー |  | *prabi* 衛生、身だしなみ | *prabo* 髪型 | *prabu* 化粧 |
-| **E** | *preba* タオル | *prebe* ブラシ | *prebi* 石けん | *prebo* くし |  |
-| **I** | *priba* 浴槽 | *pribe* シャワー（器具） | *pribi* 洗面台、流し | *pribo* 豚 | *pribu* 排水口 |
-| **O** | *proba* 香水 | *probe* 保湿クリーム | *probi* 化粧品 | *probo* 口紅 | *probu* マニキュア |
-| **U** | *pruba* マッサージ | *prube* 脱毛 | *prubi* 美容の手入れ | *prubo* 入れ墨、タトゥー | *prubu* 蛇口 |
+| **A** | *praba* 入浴、シャワー |  | *prabi* 衛生、身だしなみ |  | *prabu* 化粧 |
+| **E** |  | *prebe* ブラシ | *prebi* 石けん | *prebo* くし |  |
+| **I** | *priba* 浴槽 |  | *pribi* 洗面台、流し | *pribo* 豚 | *pribu* 排水口 |
+| **O** |  | *probe* 保湿クリーム |  | *probo* 口紅 |  |
+| **U** | *pruba* マッサージ |  | *prubi* 美容の手入れ |  | *prubu* 蛇口 |
 
-**もっと長い単語：** *prabobi* 美容師、*prabovi* 髪をとかす、*prabubi* メイク係、*prabuvi* 化粧する、*prebedu* 剛毛、*prebevi* ブラシをかける、*probubi* ネイリスト、*prubavi* マッサージする、*prubevi* 脱毛する。
+**もっと長い単語：** *prabubi* メイク係、*prabuvi* 化粧する、*prebedu* 剛毛、*prebevi* ブラシをかける、*prebovi* 髪をとかす、*prubavi* マッサージする。
 
 ## R-M：お菓子と嗜好品
 
@@ -96,7 +96,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proma* カシャッサ（ブラジルの蒸留酒） | *prome* ビール | *promi* 炭酸飲料 | *promo* ジュース | *promu* 砂糖 |
 | **U** | *pruma* 麻薬 | *prume* アルコール、酒 | *prumi* 依存、悪い癖 | *prumo* たばこ |  |
 
-**もっと長い単語：** *premesa* ハンバーガー、*promasi* ラム酒、*promuvuso* 砂糖入れ、*prumovi* たばこを吸う。
+**もっと長い単語：** *premesa* ハンバーガー、*promasi* ラム酒、*promubure* 偽薬、*promuvuso* 砂糖入れ、*prumovi* たばこを吸う。
 
 ## R-G：野生の動物
 
@@ -132,13 +132,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prara* 心筋梗塞、心臓発作 | *prare* 脳卒中 | *prari* 慢性疾患 | *praro* 高血圧 |  |
-| **E** | *prera* 肥満 | *prere* 糖尿病 | *preri* 代謝 | *prero* 栄養不良 | *preru* 貧血 |
-| **I** | *prira* 副鼻腔炎 | *prire* 扁桃炎 | *priri* 呼吸器の病気 | *priro* 気管支炎 | *priru* 肺炎 |
-| **O** | *prora* 骨折 | *prore* 脱臼 | *prori* けが、損傷 | *proro* ねんざ | *proru* 筋肉のけいれん |
-| **U** | *prura* 寄生虫 | *prure* 菌類、かび | *pruri* 微生物 | *pruro* 細菌 |  |
+| **A** | *prara* 心筋梗塞、心臓発作 |  | *prari* 慢性疾患 |  | *praru* けが、損傷 |
+| **E** |  | *prere* 糖尿病 |  | *prero* 栄養不良 |  |
+| **I** | *prira* 副鼻腔炎 |  | *priri* 呼吸器の病気 |  | *priru* 肺炎 |
+| **O** |  | *prore* 脱臼 |  | *proro* ねんざ |  |
+| **U** | *prura* 寄生虫 |  | *pruri* 微生物 |  | *pruru* 菌類、かび |
 
-**もっと長い単語：** *proravi* 骨を折る、*prorevi* 脱臼する。
+**もっと長い単語：** *prorevi* 脱臼する。
 
 ## R-S：食事
 
@@ -152,7 +152,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prosa* 煮込み | *prose* サラダ | *prosi* ワイン | *proso* ソース | *prosu* だし、ブイヨン |
 | **U** |  | *pruse* 牛乳 | *prusi* 飲み物 |  | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibi* 料理人、コック、*presidi* 台所、*presidu* 食料庫、*presisu* 飼料、えさ、*presivi* 食べさせる、養う、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prosisi* 酢、*prosivesa* ワイングラス、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
+**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidu* 食料庫、*presisu* 飼料、えさ、*presivi* 食べさせる、養う、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prosisi* 酢、*prosivesa* ワイングラス、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -174,13 +174,11 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praha* けいれん発作 | *prahe* 息切れ | *prahi* 体調不良 | *praho* めまい | *prahu* 寒気、震え |
-| **E** | *preha* 潰瘍 | *prehe* 科（生物の分類） | *prehi* 消化不良 | *preho* 胸やけ | *prehu* ガス（おなかの） |
-| **I** | *priha* やけど | *prihe* 腫れ | *prihi* 発疹 | *priho* あざ | *prihu* すり傷 |
-| **O** | *proha* 嘔吐 | *prohe* 下痢 | *prohi* 分泌物 | *proho* たん（のどの） | *prohu* 便秘 |
+| **A** | *praha* けいれん発作 |  | *prahi* 体調不良 |  | *prahu* 寒気、震え |
+| **E** |  | *prehe* 科（生物の分類） |  | *preho* 胸やけ |  |
+| **I** | *priha* やけど |  | *prihi* 発疹 |  | *prihu* すり傷 |
+| **O** |  | *prohe* 下痢 |  | *proho* たん（のどの） |  |
 | **U** | *pruha* 不眠症 |  | *pruhi* 睡眠障害 |  | *pruhu* 眠気 |
-
-**もっと長い単語：** *prihevi* 腫れる、*prohavi* 吐く（食べた物を）。
 
 ## R-N：果物と収穫
 
@@ -208,7 +206,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proda* 動物 | *prode* マグロ | *prodi* 爬虫類 | *prodo* かめ | *produ* とかげ |
 | **U** | *pruda* さめ | *prude* 魚 |  | *prudo* さけ、サーモン | *prudu* いわし |
 
-**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*preduki* 牛類、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodaberi* 獣医、*prodadi* 動物園、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prudebape* ひれ、*prudedi* 水族館、水槽。
+**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*preduki* 牛類、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prudebape* ひれ、*prudedi* 水族館、水槽。
 
 ## R-L：植物
 
@@ -230,13 +228,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praxa* 移植 | *praxe* 帝王切開 | *praxi* 医療処置 | *praxo* 縫合 | *praxu* 包帯、ガーゼ |
-| **E** | *prexa* 集中治療 | *prexe* 入院 | *prexi* 医療 | *prexo* 安静 | *prexu* 退院 |
-| **I** | *prixa* 注射 | *prixe* 猫 | *prixi* 服用量 | *prixo* 錠剤 | *prixu* 軟膏 |
-| **O** | *proxa* スープ | *proxe* 抗炎症薬 | *proxi* 有効成分 | *proxo* 鎮痛剤 | *proxu* 偽薬 |
-| **U** | *pruxa* MRI検査 | *pruxe* CT検査 | *pruxi* 画像検査 | *pruxo* レントゲン | *pruxu* 超音波検査 |
+| **A** | *praxa* 移植 |  | *praxi* 医療処置 |  | *praxu* 包帯、ガーゼ |
+| **E** |  | *prexe* 入院 |  | *prexo* 安静 |  |
+| **I** | *prixa* 注射 | *prixe* 猫 | *prixi* 服用量 |  | *prixu* 軟膏 |
+| **O** | *proxa* スープ | *proxe* 抗炎症薬 |  | *proxo* 鎮痛剤 |  |
+| **U** | *pruxa* MRI検査 |  | *pruxi* 画像検査 |  | *pruxu* 超音波検査 |
 
-**もっと長い単語：** *praxavi* 移植する（臓器を）、*praxovi* 傷を縫う、*prexevi* 入院させる、*prixavi* 注射する、*prixeki* ネコ科の動物、*prixetu* 子猫、*prixevi* ニャーと鳴く。
+**もっと長い単語：** *praxavi* 移植する（臓器を）、*prexevi* 入院させる、*prixavi* 注射する、*prixeki* ネコ科の動物、*prixetu* 子猫、*prixevi* ニャーと鳴く。
 
 ## R-Y：料理する
 

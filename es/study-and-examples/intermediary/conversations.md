@@ -164,7 +164,7 @@
 | Beta pri boye. | El bebé está llorando. |
 | Aifu bim betasi. | Cámbiale el pañal. |
 | Eti to aifu. Bi mi biyasi. | Ya lo cambié. Quiere el biberón. |
-| Bihosi to izu zes dosu. | El chupete se cayó al suelo. |
+| Betapema to izu zes dosu. | El chupete se cayó al suelo. |
 | Uku bi eti basivi? | ¿Ya gatea? |
 | Ha, la uzita bi to akri ehehu. | Sí, y ayer soltó una risita. |
 
@@ -263,7 +263,7 @@
 | Pevi ite gi apilu. | El pegamento todavía está pegajoso. |
 | Uku da seda gi apinu lu unipa? | ¿Este muro es macizo o hueco? |
 
-## En la boda
+## En la bida
 
 | ikoki | Español |
 |---|---|
@@ -304,7 +304,7 @@
 | Bam belu gi vebubi, la bam bulo gi evibi. | Mi padre es zapatero y mi hermano es salvavidas. |
 | To mi gi kubabi. | Yo quería ser comediante. |
 | Uku be gi ve tesi? | ¿Eres puntual? |
-| Ha, lo bam voma gi behubi. | Sí, pero mi jefe es gruñón. |
+| Ha, lo bam voma gi hukoplilgibi. | Sí, pero mi jefe es gruñón. |
 
 ## Hacer la maleta
 

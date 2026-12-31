@@ -2,7 +2,7 @@
 
 *[English](../../docs/01-philosophy.md) · Português · [Español](../../es/docs/01-philosophy.md) · [日本語](../../ja/docs/01-philosophy.md)*
 
-_Versão 0.058a_
+_Versão 0.059a_
 
 ## Missão
 
@@ -12,7 +12,7 @@ O Ikoki foi feito para ser aprendido por dedução. Quem sabe algumas palavras e
 
 ### 1. Deduzir em vez de decorar
 
-A palavra mostra o assunto nas consoantes e o grau nas vogais: *vafa* diretor, *vafe* gerente, *vafi* coordenador, *vafo* assistente, *vafu* estagiário. Quem aprende *vafi* tem boa chance de acertar as outras quatro. Os 300 [tijolos](../../REGRAS.md#tijolos-e-compostas) são a exceção: neles a vogal é escolhida pelo som.
+A palavra mostra o assunto nas consoantes e o grau nas vogais: *vafa* diretor, *vafe* gerente, *vafi* coordenador, *vafo* assistente, *vafu* estagiário. Quem aprende *vafi* tem boa chance de acertar as outras quatro. Os 309 [tijolos](../../REGRAS.md#tijolos-e-compostas) são a exceção: neles a vogal é escolhida pelo som.
 
 ### 2. O espelho
 

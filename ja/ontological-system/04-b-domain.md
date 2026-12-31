@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.058a_
+_バージョン0.059a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.058a_
 | **O** | *bota* 女の子 |  | *boti* 女の人 | *boto* 男の子 | *botu* 子ども |
 | **U** |  | *bute* 男の人 | *buti* 赤ちゃん | *buto* 赤ちゃん（男の子） |  |
 
-**もっと長い単語：** *betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法典、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費。
+**もっと長い単語：** *betapema* おしゃぶり、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法典、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*buteprulo* 精液。
 
 ## B-K：病気と診断
 
@@ -66,13 +66,13 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baka* パンデミック、世界的流行 | *bake* 流行病 | *baki* 集団発生 | *bako* 感染 | *baku* 隔離期間 |
-| **E** | *beka* ウイルス | *beke* 健康診断 | *beki* 診断 | *beko* 処方箋 |  |
-| **I** | *bika* 失明 | *bike* 近視 | *biki* 障害 | *biko* 難聴 | *biku* 色覚異常 |
-| **O** | *boka* がん | *boke* 腫瘍 | *boki* 不調、障害（健康） | *boko* アレルギー | *boku* かゆみ |
-| **U** |  | *buke* 心の傷、トラウマ | *buki* 心の状態 | *buko* ストレス |  |
+| **A** | *baka* パンデミック、世界的流行 |  | *baki* 集団発生 |  | *baku* 隔離期間 |
+| **E** | *beka* ウイルス | *beke* 健康診断 |  | *beko* 処方箋 |  |
+| **I** | *bika* 失明 |  | *biki* 障害 |  | *biku* 色覚異常 |
+| **O** |  | *boke* 腫瘍 |  | *boko* アレルギー |  |
+| **U** | *buka* 難聴 |  | *buki* 心の状態 |  | *buku* がん |
 
-**もっと長い単語：** *bekivi* 診断する、*bekovi* 処方する。
+**もっと長い単語：** *bekabure* ワクチン、*bekaburevi* 予防接種をする、*bekovi* 処方する。
 
 ## B-B：自分
 
@@ -86,7 +86,7 @@ _バージョン0.058a_
 | **O** |  | *bobe* 知性 |  |  |  |
 | **U** | *buba* 娘 |  |  |  |  |
 
-**もっと長い単語：** *babobi* 偽善者、*bebira* バク、*bebivi* くんくんかぐ、*bibebedu* 親知らず、*bibebera* 心理療法、*bibeberi* 精神科医。
+**もっと長い単語：** *babobi* 偽善者、*bebira* バク、*bebivi* くんくんかぐ、*bibebedu* 親知らず、*bibebeha* 不調、障害（健康）、*bibebera* 心理療法、*bibeberi* 精神科医、*bibenesu* ストレス、*bibetoli* 心の傷、トラウマ。
 
 
 ## B-M：価値観
@@ -100,7 +100,7 @@ _バージョン0.058a_
 | **I** | *bima* 功績 | *bime* 権利 | *bimi* 価値 | *bimo* 務め、義務 | *bimu* 平等 |
 | **U** |  | *bume* 脚 | *bumi* 性格、人格 |  | *bumu* 尊厳 |
 
-**もっと長い単語：** *bimivi* 価値がある、*bumeri* サギ、*bumevi* しゃがむ。
+**もっと長い単語：** *bimivi* 価値がある、*bumeplizo* ひざまずく、*bumeri* サギ、*bumevi* しゃがむ。
 
 ## B-G：体の細かい部分と気質
 
@@ -108,11 +108,11 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baga* まぶた | *bage* 瞳孔 | *bagi* 鼻の穴 | *bago* 歯ぐき | *bagu* くちびる |
-| **E** | *bega* わきの下 |  | *begi* こぶし | *bego* 手のひら | *begu* 肺 |
-| **I** |  | *bige* 性分、性向 | *bigi* 気質 |  | *bigu* 爪 |
-| **O** | *boga* 太もも | *boge* ふくらはぎ | *bogi* 足首 | *bogo* かかと | *bogu* 足の裏 |
-| **U** | *buga* 骨格、骸骨 | *buge* 背骨 | *bugi* 鎖骨 |  |  |
+| **A** | *baga* まぶた |  | *bagi* 鼻の穴 |  | *bagu* くちびる |
+| **E** |  | *bege* こぶし |  | *bego* 手のひら | *begu* 肺 |
+| **I** | *biga* 足首 | *bige* 性分、性向 | *bigi* 気質 |  | *bigu* 爪 |
+| **O** |  | *boge* ふくらはぎ |  | *bogo* かかと |  |
+| **U** | *buga* 骨格、骸骨 | *buge* 背骨 | *bugi* 鎖骨 |  | *bugu* 太もも |
 
 **もっと長い単語：** *begubeha* 結核、*bugeki* 脊椎動物。
 
@@ -122,13 +122,13 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bava* 吹く | *bave* 耳をすます | *bavi* 目を向ける、眺める | *bavo* においをかぐ | *bavu* 食べる |
-| **E** | *beva* 飛ぶ | *beve* 手を振る | *bevi* 持つ、支える | *bevo* 指さす | *bevu* 抱きしめる |
+| **A** | *bava* 吹く | *bave* 耳をすます | *bavi* 目を向ける、眺める |  | *bavu* 食べる |
+| **E** | *beva* 飛ぶ | *beve* 手を振る | *bevi* 持つ、支える | *bevo* 指さす |  |
 | **I** | *biva* 震える | *bive* 座る | *bivi* 動く | *bivo* 横になる | *bivu* 呼吸する |
-| **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する | *bovu* ひざまずく |
-| **U** | *buva* 蹴る | *buve* 寄りかかる | *buvi* 踏む、一歩 | *buvo* 肝臓 |  |
+| **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する |  |
+| **U** | *buva* 蹴る |  | *buvi* 踏む、一歩 | *buvo* 肝臓 | *buvu* においをかぐ |
 
-**もっと長い単語：** *bavibi* 観察者、*bavori* バジル、*bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎。
+**もっと長い単語：** *bavibi* 観察者、*bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
 
 ## B-R：健康と命
 
@@ -137,12 +137,12 @@ _バージョン0.058a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *bara* 不死 |  |  |  | *baru* 失神 |
-| **E** | *bera* 完治 | *bere* 治療 | *beri* 医者 | *bero* 青春 | *beru* ワクチン |
+| **E** | *bera* 完治 | *bere* 治療 | *beri* 医者 | *bero* 青春 |  |
 | **I** | *bira* 誕生 | *bire* 子ども時代 |  | *biro* 命、人生 | *biru* 老年 |
 | **O** |  | *bore* 感染症 |  | *boro* 風邪、インフルエンザ | *boru* 熱（病気の） |
-| **U** | *bura* 傷、けが | *bure* 薬 | *buri* 症状 | *buro* 傷あと | *buru* 手術 |
+| **U** | *bura* 傷、けが | *bure* 薬 | *buri* 症状 |  | *buru* 手術 |
 
-**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*berikopi* 診断書、*beruvi* 予防接種をする、*birabi* 助産師、*birokopi* 出生証明書、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
+**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*berikopi* 診断書、*berivimo* 医療、*birabi* 助産師、*birodumo* 集中治療、*birokopi* 出生証明書、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
 
 ## B-S：体の外側
 
@@ -151,12 +151,12 @@ _バージョン0.058a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *basa* 腰（ヒップ） | *base* 口 | *basi* ひざ |  |  |
-| **E** |  | *bese* 胸 | *besi* ひじ |  | *besu* 体 |
+| **E** |  | *bese* 胸 |  | *beso* ひじ | *besu* 体 |
 | **I** |  | *bise* 足（足首から先） |  |  | *bisu* ウエスト |
-| **O** | *bosa* 頭 |  | *bosi* 目 |  | *bosu* 足の指 |
+| **O** | *bosa* 頭 |  | *bosi* 目 |  |  |
 | **U** |  |  |  | *buso* 手 |  |
 
-**もっと長い単語：** *basadi* 股のつけ根、*baseprado* オオハシ、*basisi* ひざ当て、*basivi* 這う、はいはいする、*besugube* 体操競技、*besusa* 皮、革、*besusi* 人工装具、*bisedi* 足あと、*bisegoma* バレエ、*bisehi* 足音、*bisesase* 横断歩道、*bisesi* ペダル、*bisevi* つまずく、*bisevodu* キックボード、*bosabeha* 片頭痛、*bosavi* うなずく、*bosibeha* 結膜炎、*bosiberi* 眼科医、*bosihi* ウインクする、ウインク、*bosiri* パンダ、*bosiva* じっと見つめる、*bosivu* のぞく、こっそり見る、*bosuru* ムカデ、*bosusa* ひづめ、*busopide* 虫眼鏡、*busosi* ラケット、*busoso* 拍手する、拍手、*busosuko* タッチパネル、*busovi* 握手する、握手、*busovido* 手押し車。
+**もっと長い単語：** *basadi* 股のつけ根、*baseplasu* あくびをする、*baseplirfa* 吸う、*baseprado* オオハシ、*basisi* ひざ当て、*basivi* 這う、はいはいする、*besugube* 体操競技、*besunesura* 肥満、*besuplizo* 寄りかかる、*besupogi* 代謝、*besusa* 皮、革、*besusi* 人工装具、*besusike* CT検査、*besutelu* シャワー（器具）、*besuvoni* タオル、*biseboxu* 足の指、*bisedi* 足あと、*bisedosu* 足の裏、*bisegoma* バレエ、*bisehi* 足音、*biseprotu* ムカデ、*bisesase* 横断歩道、*bisesi* ペダル、*bisevi* つまずく、*bisevodu* キックボード、*bosabeha* 片頭痛、*bosatoli* 脳卒中、*bosavi* うなずく、*bosaxivo* めまい、*bosibeha* 結膜炎、*bosiberi* 眼科医、*bosihi* ウインクする、ウインク、*bosiri* パンダ、*bosisipe* 瞳孔、*bosiva* じっと見つめる、*bosivu* のぞく、こっそり見る、*busopide* 虫眼鏡、*busoplirgi* こする、*busosi* ラケット、*busoso* 拍手する、拍手、*busosuko* タッチパネル、*busovi* 握手する、握手、*busovido* 手押し車。
 
 ## B-F：顔と背中側
 
@@ -164,12 +164,12 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bafa* 額 | *bafe* 眉 |  | *bafo* 背中 | *bafu* あご |
+| **A** | *bafa* 額 |  |  | *bafo* 背中 | *bafu* あご |
 | **E** |  | *befe* 曽祖母 | *befi* 顔 | *befo* 頬 |  |
-| **I** | *bifa* うなじ | *bife* 腹 |  | *bifo* 腰（後ろ側） | *bifu* お尻 |
-| **O** |  |  |  |  | *bofu* 肩 |
+| **I** | *bifa* うなじ | *bife* 腹 |  |  | *bifu* お尻 |
+| **O** |  | *bofe* 眉 |  |  | *bofu* 肩 |
 
-**もっと長い単語：** *befidi* 建物の正面、*befihi* 魅力、愛嬌、*befisi* 肖像画、*befiso* にきび、*befisu* しわ（顔の）、*befivosu* 電気かみそり、*bifedi* へそ、*bifevi* 腹筋をする、腹筋運動。
+**もっと長い単語：** *bafosodi* 腰（後ろ側）、*befidi* 建物の正面、*befihi* 魅力、愛嬌、*befisi* 肖像画、*befiso* にきび、*befisu* しわ（顔の）、*befivosu* 電気かみそり、*bifedi* へそ、*bifehoma* 便秘、*bifevaso* 帝王切開、*bifevi* 腹筋をする、腹筋運動。
 
 ## B-H：口と手がすること
 
@@ -177,13 +177,13 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baha* くしゃみをする | *bahe* 大笑いする | *bahi* せきをする | *baho* あくびをする | *bahu* ため息をつく |
-| **E** | *beha* 病気 | *behe* 口笛を吹く | *behi* 歌う | *beho* うめく | *behu* ぶつぶつ言う |
-| **I** | *biha* かむ | *bihe* 耳 | *bihi* 飲み込む | *biho* 吸う | *bihu* なめる |
-| **O** | *boha* ひっかく | *bohe* つねる | *bohi* こする | *boho* くすぐる | *bohu* 腕 |
+| **A** | *baha* くしゃみをする |  | *bahi* せきをする |  | *bahu* ため息をつく |
+| **E** | *beha* 病気 | *behe* 口笛を吹く | *behi* 歌う | *beho* うめく |  |
+| **I** | *biha* かむ | *bihe* 耳 | *bihi* 飲み込む |  | *bihu* なめる |
+| **O** |  | *bohe* つねる |  | *boho* くすぐる | *bohu* 腕 |
 | **U** | *buha* ごくごく飲む |  | *buhi* 飲む |  | *buhu* 少しずつ飲む、一口 |
 
-**もっと長い単語：** *behubi* 気難しい人、*bihari* ピラニア、*bihepabe* 綿棒、*bihihi* しゃっくり、*bihoru* ヒル（動物）、*bihosi* おしゃぶり、*bohusu* 手首、*bohuvi* 腕立て伏せをする、腕立て伏せ、*buhisu* ストロー。
+**もっと長い単語：** *behadovu* 感染、*behakohi* 診断、*behakohivi* 診断する、*behapilo* 分泌物、*bihari* ピラニア、*bihepabe* 綿棒、*bihihi* しゃっくり、*bohuplefri* 抱きしめる、*bohusu* 手首、*bohuvi* 腕立て伏せをする、腕立て伏せ、*bohuyudo* わきの下、*buhisu* ストロー。
 
 
 ## B-N：おじ・いとこ・義理の家族・名づけ親
@@ -205,11 +205,12 @@ _バージョン0.058a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *bada* 頭蓋骨 | *bade* 心臓 | *badi* 舌 | *bado* のど |  |
-| **E** |  | *bede* 脳 | *bedi* 肋骨 |  | *bedu* 歯 |
-| **I** | *bida* 子宮 |  | *bidi* 臓器 | *bido* 腎臓 | *bidu* 腸 |
-| **O** | *boda* 胃 | *bode* 膀胱 | *bodi* 腺 |  |  |
+| **E** |  | *bede* 脳 |  | *bedo* 肋骨 | *bedu* 歯 |
+| **I** | *bida* 子宮 |  | *bidi* 臓器 |  | *bidu* 腸 |
+| **O** | *boda* 胃 | *bode* 膀胱 |  | *bodo* 腺 |  |
+| **U** |  |  |  |  | *budu* 腎臓 |
 
-**もっと長い単語：** *badeberi* 心臓の専門医、*badebihe* 聴診器、*badeva* ずきずきする、脈打つ、*badevi* 鼓動する、*badovi* のどを詰まらせる、*bedubi* 歯医者、*bedudu* 虫歯、*bedupaso* 歯の矯正器具、*bedupovi* 歯磨き粉、*beduproda* わに、*beduvavo* 歯ブラシ、*beduvolu* デンタルフロス、*bodabeha* 胃炎、*bodavi* げっぷする、げっぷ。
+**もっと長い単語：** *badeberi* 心臓の専門医、*badebihe* 聴診器、*badeva* ずきずきする、脈打つ、*badevi* 鼓動する、*badobeha* 扁桃炎、*badovi* のどを詰まらせる、*bedubi* 歯医者、*bedubuye* 歯ぐき、*bedudu* 虫歯、*bedupaso* 歯の矯正器具、*bedupovi* 歯磨き粉、*beduproda* わに、*beduvavo* 歯ブラシ、*beduvolu* デンタルフロス、*bodabeha* 胃炎、*bodaplisa* 吐く（食べた物を）、*bodaproxa* 嘔吐、*bodapuze* ガス（おなかの）、*bodavi* げっぷする、げっぷ、*bodayudo* 潰瘍。
 
 ## B-L：血のつながった家族、世代順
 
@@ -231,12 +232,13 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *baxe* まつげ | *baxi* 体毛、羽毛 | *baxo* 口ひげ | *baxu* あごひげ |
-| **E** | *bexa* 縮れ毛の | *bexe* 巻き毛の | *bexi* 髪 | *bexo* 波状の |  |
-| **O** |  |  |  |  | *boxu* 指 |
-| **U** | *buxa* お団子（髪型） | *buxe* 三つ編み |  | *buxo* 前髪 | *buxu* はげ |
+| **A** | *baxa* 口ひげ |  | *baxi* 体毛、羽毛 |  | *baxu* あごひげ |
+| **E** |  | *bexe* 巻き毛の | *bexi* 髪 | *bexo* 波状の |  |
+| **I** | *bixa* 三つ編み |  | *bixi* まつげ |  | *bixu* 前髪 |
+| **O** |  |  |  | *boxo* 縮れ毛の | *boxu* 指 |
+| **U** | *buxa* お団子（髪型） |  |  |  | *buxu* はげ |
 
-**もっと長い単語：** *baxiri* キウイ、*baxisi* バドミントンの羽根、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる、*bexidu* 髪の房、*bexipano* ふけ、*bexise* シャンプー、*bexisi* ヘアピン、髪どめ、*bexiso* リンス、コンディショナー、*bexisu* 染毛剤、*boxuplebri* 指で弾く（弦を）、*boxuse* 親指、*boxuso* 薬指、*boxusu* 小指、*boxuvaso* 爪切り、*boxuvi* かゆいところをかく。
+**もっと長い単語：** *baxiri* キウイ、*baxisi* バドミントンの羽根、*baxubi* 理髪師、*baxudi* 床屋、*baxuvi* ひげをそる、*bexibi* 美容師、*bexidu* 髪の房、*bexipano* ふけ、*bexipludi* 脱毛する、脱毛、*bexise* シャンプー、*bexiseki* 髪型、*bexisi* ヘアピン、髪どめ、*bexiso* リンス、コンディショナー、*bexisu* 染毛剤、*bexivavo* ピンセット、*boxuplebri* 指で弾く（弦を）、*boxuplirba* ひっかく、*boxupriko* マニキュア、*boxuprikobi* ネイリスト、*boxuse* 親指、*boxuso* 薬指、*boxusu* 小指、*boxuvaso* 爪切り、*boxuvi* かゆいところをかく。
 
 ## B-Y：体の層と体液
 
@@ -244,13 +246,13 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *baye* 涙 | *bayi* 体液 | *bayo* 骨 | *bayu* 唾液、つば |
-| **E** | *beya* 血 | *beye* 静脈 | *beyi* 血管 | *beyo* 尿 | *beyu* 毛細血管 |
-| **I** | *biya* 母乳 | *biye* 精液 | *biyi* 親しさの度合い | *biyo* 神経 | *biyu* 便 |
-| **O** | *boya* 出血する | *boye* 泣く | *boyi* 筋肉 | *boyo* 汗をかく | *boyu* よだれを垂らす |
-| **U** | *buya* 脂肪 | *buye* 皮膚 |  |  |  |
+| **A** | *baya* 涙 |  | *bayi* 体液 | *bayo* 骨 | *bayu* 唾液、つば |
+| **E** | *beya* 血 | *beye* 静脈 |  | *beyo* 尿 |  |
+| **I** | *biya* 母乳 |  | *biyi* 親しさの度合い | *biyo* 神経 | *biyu* 便 |
+| **O** |  | *boye* 泣く | *boyi* 筋肉 | *boyo* 汗をかく |  |
+| **U** | *buya* 脂肪 | *buye* 皮膚 |  |  | *buyu* よだれを垂らす |
 
-**もっと長い単語：** *bayevi* 涙ぐむ、*bayobeha* 関節炎、*bayoberi* 整形外科医、*bayuvi* つばを吐く、*beyadave* 動脈、*beyanesu* 血圧、*beyapule* コレステロール、*beyaru* だに、*beyasi* 生理用ナプキン、*beyati* 月経、生理、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*biyoberi* 神経内科医、*boyibera* 理学療法、*buyeberi* 皮膚科医、*buyeboru* 水ぼうそう、*buyepilo* 汗、*buyepilosi* デオドラント、*buyesa* 水ぶくれ、*buyesi* 皮膚のたこ、*buyesu* いぼ。
+**もっと長い単語：** *bayavi* 涙ぐむ、*bayobeha* 関節炎、*bayoberi* 整形外科医、*bayopluvi* 骨を折る、*bayosike* レントゲン、*bayotoli* 骨折、*bayuvi* つばを吐く、*beyabeha* 貧血、*beyadave* 動脈、*beyadevi* 血管、*beyanesu* 血圧、*beyanesura* 高血圧、*beyaplisa* 出血する、*beyaproda* ヒル（動物）、*beyapule* コレステロール、*beyaru* だに、*beyasi* 生理用ナプキン、*beyati* 月経、生理、*beyavolu* 毛細血管、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*biyoberi* 神経内科医、*boyibera* 理学療法、*boyitoli* 筋肉のけいれん、*buyeberi* 皮膚科医、*buyebeya* あざ、*buyeboru* 水ぼうそう、*buyebure* 化粧品、*buyegeba* 腫れ、*buyegebavi* 腫れる、*buyepilo* 汗、*buyepilosi* デオドラント、*buyepogi* かゆみ、*buyesa* 水ぶくれ、*buyesase* 傷あと、*buyeseki* 入れ墨、タトゥー、*buyesi* 皮膚のたこ、*buyesu* いぼ、*buyevolu* 縫合、*buyevoluvi* 傷を縫う。
 
 ## B-Z：空と水の中の動き
 
@@ -258,11 +260,13 @@ _バージョン0.058a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baza* 思いきり投げる | *baze* 放り上げる | *bazi* 投げる | *bazo* こぼす | *bazu* 手を離す、落とす |
+| **A** | *baza* 思いきり投げる |  | *bazi* 投げる |  | *bazu* 手を離す、落とす |
 | **E** | *beza* 飛び立つ | *beze* 滑空する | *bezi* 漂う、浮かぶ | *bezo* 着地する | *bezu* 沈む |
 | **I** |  | *bize* 水に浮く | *bizi* 泳ぐ | *bizo* 首 | *bizu* 潜る |
+| **O** |  |  |  | *bozo* こぼす |  |
+| **U** | *buza* 放り上げる |  |  |  |  |
 
-**もっと長い単語：** *bazevi* 曲芸をする、曲芸、*baziva* 出金、*bezeri* エイ、*bezesi* ドローン、*bezodi* 滑走路、*bezusi* いかり、*bizoboru* おたふくかぜ、*bizori* ラマ、*bizubi* ダイバー。
+**もっと長い単語：** *baziva* 出金、*bezeri* エイ、*bezesi* ドローン、*bezodi* 滑走路、*bezusi* いかり、*bizoboru* おたふくかぜ、*bizori* ラマ、*bizubi* ダイバー、*buzavi* 曲芸をする、曲芸。
 
 ## B-P：動物の体の部分
 
@@ -271,7 +275,8 @@ _バージョン0.058a_
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *bape* 翼、羽 | *bapi* 鼻先（動物の） | *bapo* きば | *bapu* くちばし |
-| **E** |  | *bepe* こぶ（背中の） |  | *bepo* うろこ | *bepu* かぎ爪 |
+| **E** |  | *bepe* こぶ（背中の） |  | *bepo* うろこ |  |
+| **I** |  |  |  |  | *bipu* かぎ爪 |
 | **O** | *bopa* 角（つの） | *bope* たてがみ |  |  |  |
 | **U** |  |  |  | *bupo* しっぽ |  |
 

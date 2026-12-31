@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.058a_
+_Version 0.059a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Life and knowledge.
 | **O** |  |  | *proki* shadow, shade |  |  |
 | **U** | *pruka* spicy | *pruke* salty | *pruki* flavor, taste | *pruko* sour | *pruku* bitter |
 
-**Longer words:** *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prikokuke* colored pencil, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
+**Longer words:** *prakepilo* perfume, *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prikokuke* colored pencil, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
 
 ## R-B: Hygiene and beauty
 
@@ -76,13 +76,13 @@ Life and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praba* bath, shower |  | *prabi* hygiene | *prabo* hairstyle | *prabu* makeup |
-| **E** | *preba* towel | *prebe* brush | *prebi* soap | *prebo* comb |  |
-| **I** | *priba* bathtub | *pribe* shower (fixture) | *pribi* sink | *pribo* pig | *pribu* drain |
-| **O** | *proba* perfume | *probe* skin cream, moisturizer | *probi* cosmetic | *probo* lipstick | *probu* nail polish |
-| **U** | *pruba* massage | *prube* hair removal | *prubi* beauty treatment | *prubo* tattoo | *prubu* faucet, tap |
+| **A** | *praba* bath, shower |  | *prabi* hygiene |  | *prabu* makeup |
+| **E** |  | *prebe* brush | *prebi* soap | *prebo* comb |  |
+| **I** | *priba* bathtub |  | *pribi* sink | *pribo* pig | *pribu* drain |
+| **O** |  | *probe* skin cream, moisturizer |  | *probo* lipstick |  |
+| **U** | *pruba* massage |  | *prubi* beauty treatment |  | *prubu* faucet, tap |
 
-**Longer words:** *prabobi* hairdresser, *prabovi* to comb, *prabubi* makeup artist, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *probubi* manicurist, *prubavi* to massage, *prubevi* to remove hair.
+**Longer words:** *prabubi* makeup artist, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *prebovi* to comb, *prubavi* to massage.
 
 ## R-M: Treats and vices
 
@@ -96,7 +96,7 @@ Life and feeling.
 | **O** | *proma* cachaça, sugarcane liquor | *prome* beer | *promi* soda, soft drink | *promo* juice | *promu* sugar |
 | **U** | *pruma* drug | *prume* alcohol | *prumi* addiction, vice | *prumo* cigarette |  |
 
-**Longer words:** *premesa* hamburger, *promasi* rum, *promuvuso* sugar bowl, *prumovi* to smoke.
+**Longer words:** *premesa* hamburger, *promasi* rum, *promubure* placebo, *promuvuso* sugar bowl, *prumovi* to smoke.
 
 ## R-G: Wild animals
 
@@ -132,13 +132,13 @@ Life and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prara* heart attack | *prare* stroke | *prari* chronic disease | *praro* high blood pressure |  |
-| **E** | *prera* obesity | *prere* diabetes | *preri* metabolism | *prero* malnutrition | *preru* anemia |
-| **I** | *prira* sinusitis | *prire* tonsillitis | *priri* respiratory disease | *priro* bronchitis | *priru* pneumonia |
-| **O** | *prora* fracture | *prore* dislocation | *prori* injury | *proro* sprain | *proru* cramp |
-| **U** | *prura* parasite | *prure* fungus, mold | *pruri* microbe | *pruro* bacteria, bacterium |  |
+| **A** | *prara* heart attack |  | *prari* chronic disease |  | *praru* injury |
+| **E** |  | *prere* diabetes |  | *prero* malnutrition |  |
+| **I** | *prira* sinusitis |  | *priri* respiratory disease |  | *priru* pneumonia |
+| **O** |  | *prore* dislocation |  | *proro* sprain |  |
+| **U** | *prura* parasite |  | *pruri* microbe |  | *pruru* fungus, mold |
 
-**Longer words:** *proravi* to fracture, *prorevi* to dislocate.
+**Longer words:** *prorevi* to dislocate.
 
 ## R-S: Meals
 
@@ -152,7 +152,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* wine | *proso* sauce | *prosu* broth |
 | **U** |  | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -174,13 +174,11 @@ Life and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praha* seizure | *prahe* shortness of breath | *prahi* feeling unwell, malaise | *praho* dizziness | *prahu* chill, shiver |
-| **E** | *preha* ulcer | *prehe* family (biology) | *prehi* indigestion | *preho* heartburn | *prehu* gas (in the belly) |
-| **I** | *priha* burn | *prihe* swelling | *prihi* rash | *priho* bruise | *prihu* scratch |
-| **O** | *proha* vomit | *prohe* diarrhea | *prohi* discharge | *proho* phlegm | *prohu* constipation |
+| **A** | *praha* seizure |  | *prahi* feeling unwell, malaise |  | *prahu* chill, shiver |
+| **E** |  | *prehe* family (biology) |  | *preho* heartburn |  |
+| **I** | *priha* burn |  | *prihi* rash |  | *prihu* scratch |
+| **O** |  | *prohe* diarrhea |  | *proho* phlegm |  |
 | **U** | *pruha* insomnia |  | *pruhi* sleep disorder |  | *pruhu* drowsiness |
-
-**Longer words:** *prihevi* to swell, *prohavi* to vomit.
 
 ## R-N: Fruit and harvest
 
@@ -208,7 +206,7 @@ Life and place.
 | **O** | *proda* animal | *prode* tuna | *prodi* reptile | *prodo* turtle | *produ* lizard |
 | **U** | *pruda* shark | *prude* fish |  | *prudo* salmon | *prudu* sardine |
 
-**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodaberi* veterinarian, *prodadi* zoo, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudebape* fin, *prudedi* aquarium.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudebape* fin, *prudedi* aquarium.
 
 ## R-L: Plants
 
@@ -230,13 +228,13 @@ Life and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praxa* transplant | *praxe* cesarean section | *praxi* medical procedure | *praxo* suture, stitches | *praxu* bandage, dressing |
-| **E** | *prexa* intensive care, ICU | *prexe* hospitalization | *prexi* medical care | *prexo* bed rest | *prexu* discharge (from hospital) |
-| **I** | *prixa* injection | *prixe* cat | *prixi* dose | *prixo* pill, tablet | *prixu* ointment |
-| **O** | *proxa* soup | *proxe* anti-inflammatory | *proxi* active ingredient | *proxo* painkiller | *proxu* placebo |
-| **U** | *pruxa* MRI | *pruxe* CT scan | *pruxi* imaging exam | *pruxo* X-ray | *pruxu* ultrasound |
+| **A** | *praxa* transplant |  | *praxi* medical procedure |  | *praxu* bandage, dressing |
+| **E** |  | *prexe* hospitalization |  | *prexo* bed rest |  |
+| **I** | *prixa* injection | *prixe* cat | *prixi* dose |  | *prixu* ointment |
+| **O** | *proxa* soup | *proxe* anti-inflammatory |  | *proxo* painkiller |  |
+| **U** | *pruxa* MRI |  | *pruxi* imaging exam |  | *pruxu* ultrasound |
 
-**Longer words:** *praxavi* to transplant, *praxovi* to suture, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow.
+**Longer words:** *praxavi* to transplant, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow.
 
 ## R-Y: Cooking
 

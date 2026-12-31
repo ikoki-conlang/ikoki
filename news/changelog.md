@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.059a (December 2026)
+
+The body and health are in order.
+
+- **69 new compounds:** *prakepilo* perfume, *buyeseki* tattoo, *bekabure* vaccine.
+- **Series you can guess:** *beha* disease (*badobeha* tonsillitis, *puzebeha* bronchitis), *toli* lightning, for a sudden blow (*bosatoli* stroke, *boyitoli* cramp), *sike* photo, for medical images (*bayosike* X-ray, *besusike* CT scan).
+- **Nine new bricks,** now 309: *behi* to sing, *bave* to listen, *bevi* to hold, *beva* to fly, *bive* to sit down, *bivo* to lie down, *bova* to run, *bovi* to walk, *prebi* soap.
+- **23 short words** moved to slots with vowels of a single team, such as *beso* elbow, *baya* tear (from crying), *bofe* eyebrow.
+- **Fixed:** example texts, lessons and the Universal Declaration still had old words after 0.057a.
+
 ## 0.058a (December 2026)
 
 The names with *pa* in the middle become a single word.

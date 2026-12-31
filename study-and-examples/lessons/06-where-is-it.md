@@ -77,8 +77,8 @@ Say it in ikoki, then open the answers.
 
 <details><summary>Answers</summary>
 
-- Pili gi zes doya.
-- Bem disi gi ki?
+- Pilo gi zes doya.
+- Bem diso gi ki?
 - da daso, de daso, do daso
 - *Zos*, the same word with the vowel turned.
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.058a_
+_Versão 0.059a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -89,7 +89,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabegeru* hino nacional, hino, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabebeha* epidemia, *dabegeru* hino nacional, hino, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -238,10 +238,10 @@ Lugar e profundidade.
 |---|---|---|---|---|---|
 | **A** | *daya* terremoto | *daye* incêndio | *dayi* desastre natural | *dayo* enchente | *dayu* deslizamento |
 | **E** | *deya* resgate | *deye* socorro | *deyi* emergência | *deyo* acidente | *deyu* desastre |
-| **I** |  | *diye* hospital | *diyi* clínica | *diyo* consultório |  |
+| **I** |  | *diye* hospital | *diyi* clínica |  |  |
 | **O** | *doya* mesa | *doye* pronto-socorro |  |  |  |
 
-**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro, *doyasa* toalha de mesa, *doyase* jogo americano, *doyasi* guardanapo.
+**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro, *diyedesi* alta médica, *doyasa* toalha de mesa, *doyase* jogo americano, *doyasi* guardanapo.
 
 ## D-Z: Destino da alma
 

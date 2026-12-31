@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.058a。パブリックドメイン（CC0）。
+バージョン0.059a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -192,8 +192,8 @@
 - *-si* 物、*-bi* 人、*-di* 場所、*-ti* 時、*-hi* 音・情報、*-vi* 動作、*-ri* 命、*-ki* 類。語尾の母音は大きさです：*a* 大きい、*i* ふつう、*u* 小さい。
 - 語彙の単語に *-vi* をつけると動作になります：*gori* 音楽、*gorivi* 演奏する。
 - よく使う動詞は、家族に場所があれば、*-vi* なしの二音節でかまいません：*buhi* 飲む、*boye* 泣く、*loti* 訪ねる。語根の近くに場所がなければ、長いままです：*kesivi* 勉強する、*vadevi* 旅行する。
-- **A から O へ、名詞が動作になります。** いくつかの家族では、名詞の最初の母音が A で、動作は O です。最後の母音は変わりません：*baye* 涙、*boye* 泣く；*laxu* 賭け、*loxu* 賭ける。これは家族全体の決まりで、一語だけには使いません。O の列が空いていたところだけです。
-- この入れかわりがある家族：B-Y 体液、H-N 言うこと、M-Y 心の内側、F-R 水、S-V 芸術、P-G 争い、P-T 訪問。
+- **A から O へ、名詞が動作になります。** いくつかの家族では、名詞の最初の母音が A で、動作は O です。最後の母音は変わりません：*laxu* 賭け、*loxu* 賭ける。これは家族全体の決まりで、一語だけには使いません。O の列が空いていたところだけです。
+- この入れかわりがある家族：H-N 言うこと、L-X 争い、M-Y 心の内側、S-V 芸術。
 - 使えない語尾は、語根 CVCV の最後の子音で決まります。B：*s、t、r*。D：*s、b、r*。F：*t*。M：*b、r*。R：*s、d*。T：*d*。V：*s*。語根が VCV なら、どの語尾もつけられます：*eruda*、*eduhi*。二つのチームをまぜる単語にも、どの語尾もつけられます：*vodisi*、*bebira*。例外は二つあります：*varusa* ホース、*pavisi* 磁器。
 - 動物の語尾 *-t* は、性別と年を示します：*-ta* めす、*-to* おす、*-tu* 子ども。
 - 語尾 *-b* の母音は位を示します：*duheba* 提督、*duhebu* 海賊；*vopeba* 現場監督、*vope* れんが職人。
@@ -208,7 +208,7 @@
 ### レンガと複合語
 
 - 母音の二つのチーム。一つは A・I・U、もう一つは E・O です。レンガは四文字の単語で、二つの音節に別々のチームの母音が入ります：*diso* 家、*pilo* 水、*beri* 医者。だから同じ家族の中で、E と I、O と U がまぎれることはありません。
-- レンガは300語です。選ぶ基準は二つ、毎日の暮らしに出てくることと、ほかの単語を作る助けになることです。一覧はこの部の終わりにあります。
+- レンガは309語です。選ぶ基準は二つ、毎日の暮らしに出てくることと、ほかの単語を作る助けになることです。一覧はこの部の終わりにあります。
 - レンガはどれもチームをまぜますが、まぜている単語がすべてレンガとはまだ限りません。ほかの単語は、話題ごとに変えていきます。複合語を作らない短い単語は、同じチームの母音を使います：*vusi* フォーク。
 - 順序。終わりがそれが何かを言い、始めがどれかを言います：*direvavo*（木＋道具）は斧、*pasovido*（金属＋車）は列車。順序を変えると、別の物になります。
 - 区別できる特徴を選びます。その物を説明することの中で、似た物といちばんよく区別できるものを残します。斧もナイフも切りますが、木と結びつくのは斧だけです。
@@ -219,15 +219,16 @@
 - 基本的なもの、反対のあるものは、複合語にしません。自由、愛、注意は反対語の型に残ります。とてもよく使う単語も、複合語にしません。
 - *Ote* 昼と *eto* 夜は、三文字の反対語の組です。
 
-#### レンガ300語
+#### レンガ309語
 
 - **人**： *bito* 人、*botu* 子ども、*beri* 医者、*bute* 男の人、*boti* 女の人、*bola* 家族、*bale* お母さん、*belu* お父さん、*bulo* 兄、*boli* 息子、*beta* 赤ちゃん（女の子）、*moba* 支配者、*voma* 上司、*vupe* 兵士、*huxe* 泥棒、*hemu* 奴隷、*mabo* 民、*nuso* グループ、*lozi* 魔女。
 - **体**： *bosi* 目、*bosa* 頭、*bade* 心臓、*buso* 手、*bise* 足（足首から先）、*base* 口、*besu* 体、*buye* 皮膚、*bayo* 骨、*bedu* 歯、*beya* 血、*bexi* 髪、*befi* 顔、*bebi* 鼻、*bihe* 耳、*kihe* 言語、*huko* 声、*bado* のど、*bife* 腹、*bohu* 腕、*bume* 脚、*boxu* 指、*boyi* 筋肉、*begu* 肺、*boda* 胃、*buvo* 肝臓、*biyo* 神経、*buge* 背骨、*bibe* 心、*leza* 霊、*biro* 命、*komu* 夢、*bafo* 背中、*bizo* 首、*bofu* 肩。
+- **動作**： *behi* 歌う、*bave* 耳をすます、*bevi* 持つ、*beva* 飛ぶ、*bive* 座る、*bivo* 横になる、*bova* 走る、*bovi* 歩く。
 - **健康**： *beha* 病気、*boru* 熱（病気の）、*sepa* 毒、*bure* 薬、*bera* 完治、*beka* ウイルス。
 - **動物**： *proda* 動物、*prado* 鳥、*prude* 魚、*prixe* 猫、*prazo* 犬、*pruve* 馬、*predu* 牛（雌）、*pribo* 豚、*pregi* 羊、*prugo* ライオン、*prige* 熊、*progu* 猿、*preti* ねずみ、*prepu* へび、*protu* 昆虫、*preta* みつばち、*prite* くも、*pruto* ちょう、*prufo* 卵、*bape* 翼、*bupo* しっぽ、*hate* 刑罰、*bopa* 角（つの）。
 - **植物**： *prile* 植物、*dire* 木、*proli* 花、*prane* 果物、*dori* 葉、*prola* 根、*prulo* 種（植物の）、*prelu* 草、*dofa* 森、*pralo* とげ、*prino* とうもろこし、*prefa* 米、*prena* 小麦。
 - **自然**： *pilo* 水、*pogi* 火、*puze* 空気、*pedi* 土、*pudo* 石、*paso* 金属、*pabe* 木材、*zare* 光、*preku* 音、*duhe* 海、*deru* 川、*duxo* 湖、*dubo* 島、*yolu* 浜辺、*podu* 山、*yide* 砂漠、*dora* 空、*dure* 太陽、*daro* 月（空の）、*zedi* 星、*zido* 惑星、*deba* 世界、*telu* 雨、*tilo* 風、*toda* 雲、*tudo* 雪、*peli* 氷、*toli* 稲妻、*poza* 煙、*puyo* 砂、*pano* ほこり、*peda* 泥、*prafe* 塩、*pule* 油、*posu* 金、*pexu* 銀、*pide* ガラス、*paye* 真珠、*viko* 電気、*yudo* 穴、*priko* 色、*yule* 波（海の）、*proki* 影、*prake* におい、*sapo* 炭。
-- **家**： *diso* 家、*desi* ドア、*dato* 窓、*diho* 壁、*dosu* 床、*dega* 屋根、*dosa* 階段、*dumo* 部屋、*dime* 浴室、*doya* テーブル、*daso* いす、*duse* ベッド、*veyu* 鍵、*vuso* 箱、*vaho* 瓶、*vaso* ナイフ、*vise* 鍋、*vosi* 皿、*vesa* コップ、*petu* ごみ、*dipo* 塀、*dage* プール、*zuro* ろうそく。
+- **家**： *diso* 家、*desi* ドア、*dato* 窓、*diho* 壁、*dosu* 床、*dega* 屋根、*dosa* 階段、*dumo* 部屋、*dime* 浴室、*doya* テーブル、*daso* いす、*duse* ベッド、*veyu* 鍵、*vuso* 箱、*vaho* 瓶、*vaso* ナイフ、*vise* 鍋、*vosi* 皿、*vesa* コップ、*petu* ごみ、*dipo* 塀、*dage* プール、*zuro* ろうそく、*prebi* 石けん。
 - **物**： *kopi* 紙、*vosu* 機械、*vavo* 道具、*xivo* 車輪、*vela* ロープ、*volu* 糸、*vale* 針、*vova* 金づち、*vive* くぎ、*tate* 時計、*soka* 鏡、*vago* 武器、*voga* 爆弾、*sigo* 気体、*xeva* 矢、*nomi* 硬貨、*gumo* おもちゃ、*gido* フィギュア、*geba* ボール、*xako* 旗、*vulo* 指輪、*veli* 宝石、*pema* ゴム、*povi* ろう、*gobu* 鐘、*kuke* ペン。
 - **服**： *vibe* 服、*vebu* 靴、*vubo* 帽子、*vehi* 手袋、*vobi* ズボン、*voni* 布、*venu* ポケット、*vile* かばん。
 - **食べ物**： *presi* 食べ物、*proyu* パン、*prifo* 肉、*pruse* 牛乳、*profi* チーズ、*promu* 砂糖、*presa* ケーキ、*prosi* ワイン、*priso* コーヒー、*proxa* スープ。
@@ -523,27 +524,27 @@
 ### B：人
 
 - 体の部分はほとんどがレンガです。そこでは母音は大きさや高さを表さず、いちばん聞き分けやすい音を選びます：*bosi* 目、*buso* 手、*bise* 足（足首から先）、*bohu* 腕、*bume* 脚。
-- V は体の部分の働きです：*bave* 耳をすます、*bavi* 目を向ける、*bavo* においをかぐ、*bavu* 食べる。
+- V は体の部分の働きです：*bave* 耳をすます、*bavi* 目を向ける、*buvu* においをかぐ、*bavu* 食べる。
 - 鍵に入らないものは、一音節ふえます：*boxuse* 親指、*bifedi* へそ、*basadi* 股のつけ根。
 - **家族の鍵。** 最初の母音は、世代を下ります：*bala* 祖母、*bale* お母さん、*bila* 姉、*buba* 娘、*bula* 孫娘。最後の母音はだれかを示します：A 女性、I 総称、O 男性。E と U は、あとから家族に加わる人、または一段はなれた人です：*bele* 継母、*belo* 継父、*befe* 曽祖母、*bulu* ひ孫（男の子）。レンガは鍵の外にあります：*belu* お父さん、*bulo* 兄、*boli* 息子、*bola* 家族。
 - **列のテスト：** 三つの単語を知っている人が四つ目を当てられないなら、それは列ではありません。
 - **B-B**、自分、人＋人。A：*baba* 高次の自己、*babe* 目覚めた意識、*babi* 自己、*babo* ペルソナ、*babu* 影（心の）。E：*beba* 自分（主体）、*bebe* そしゃくする、*bebi* 鼻、*bebu* 他者性。I：*biba* 叫ぶ、*bibe* 心、*bibi* 隣人、*bibu* 本能。O：*bobe* 知性。U：*buba* 娘。
-- **B-D**、体の中、上から下へ、人＋場所。A：*bada* 頭蓋骨、*bade* 心臓、*badi* 舌、*bado* のど。E：*bede* 脳、*bedi* 肋骨、*bedu* 歯。I：*bida* 子宮、*bidi* 臓器、*bido* 腎臓、*bidu* 腸。O：*boda* 胃、*bode* 膀胱、*bodi* 腺。
-- **B-F**、顔と背中側、人＋比較。一人一人を見分けるところ。A：*bafa* 額、*bafe* 眉、*bafo* 背中、*bafu* あご。E：*befe* 曽祖母、*befi* 顔、*befo* 頬。I：*bifa* うなじ、*bife* 腹、*bifo* 腰（後ろ側）、*bifu* お尻。O：*bofu* 肩。
-- **B-H**、口と手がすること、人＋話すこと。A：*baha* くしゃみをする、*bahe* 大笑いする、*bahi* せきをする、*baho* あくびをする、*bahu* ため息をつく。E：*beha* 病気、*behe* 口笛を吹く、*behi* 歌う、*beho* うめく、*behu* ぶつぶつ言う。I：*biha* かむ、*bihe* 耳、*bihi* 飲み込む、*biho* 吸う、*bihu* なめる。O：*boha* ひっかく、*bohe* つねる、*bohi* こする、*boho* くすぐる、*bohu* 腕。U：*buha* ごくごく飲む、*buhi* 飲む、*buhu* 少しずつ飲む。
-- **B-K**、病気と診断、人＋知識。医者が見つけるもの。A：*baka* パンデミック、*bake* 流行病、*baki* 集団発生、*bako* 感染、*baku* 隔離期間。E：*beka* ウイルス、*beke* 健康診断、*beki* 診断、*beko* 処方箋。I：*bika* 失明、*bike* 近視、*biki* 障害、*biko* 難聴、*biku* 色覚異常。O：*boka* がん、*boke* 腫瘍、*boki* 不調、*boko* アレルギー、*boku* かゆみ。U：*buke* 心の傷、*buki* 心の状態、*buko* ストレス。
+- **B-D**、体の中、上から下へ、人＋場所。A：*bada* 頭蓋骨、*bade* 心臓、*badi* 舌、*bado* のど。E：*bede* 脳、*bedo* 肋骨、*bedu* 歯。I：*bida* 子宮、*bidi* 臓器、*bidu* 腸。O：*boda* 胃、*bode* 膀胱、*bodo* 腺。U：*budu* 腎臓。
+- **B-F**、顔と背中側、人＋比較。一人一人を見分けるところ。A：*bafa* 額、*bafo* 背中、*bafu* あご。E：*befe* 曽祖母、*befi* 顔、*befo* 頬。I：*bifa* うなじ、*bife* 腹、*bifu* お尻。O：*bofe* 眉、*bofu* 肩。
+- **B-H**、口と手がすること、人＋話すこと。A：*baha* くしゃみをする、*bahi* せきをする、*bahu* ため息をつく。E：*beha* 病気、*behe* 口笛を吹く、*behi* 歌う、*beho* うめく。I：*biha* かむ、*bihe* 耳、*bihi* 飲み込む、*bihu* なめる。O：*bohe* つねる、*boho* くすぐる、*bohu* 腕。U：*buha* ごくごく飲む、*buhi* 飲む、*buhu* 少しずつ飲む。
+- **B-K**、病気と診断、人＋知識。医者が見つけるもの。A：*baka* パンデミック、*baki* 集団発生、*baku* 隔離期間。E：*beka* ウイルス、*beke* 健康診断、*beko* 処方箋。I：*bika* 失明、*biki* 障害、*biku* 色覚異常。O：*boke* 腫瘍、*boko* アレルギー。U：*buka* 難聴、*buki* 心の状態、*buku* がん。
 - **B-L**、血のつながった家族、世代順、人＋つながり。A：*bala* 祖母、*bale* お母さん、*bali* 祖父母、*balo* 祖父、*balu* 曽祖父。E：*bele* 継母、*beli* 親、*belo* 継父、*belu* お父さん。I：*bila* 姉、*bile* 義理の姉妹、*bili* 子（息子・娘）、*bilu* 義理の兄弟。O：*bola* 家族、*bole* 継娘、*boli* 息子、*bolo* 孫息子、*bolu* 継息子。U：*bula* 孫娘、*bule* ひ孫（女の子）、*buli* 孫、*bulo* 兄、*bulu* ひ孫（男の子）。
 - **B-M**、価値観、人＋気持ち。A：*bama* 人類、*bami* 倫理、*bamo* 法律、*bamu* 良心。E：*bemo* 道徳。I：*bima* 功績、*bime* 権利、*bimi* 価値、*bimo* 務め、*bimu* 平等。U：*bume* 脚、*bumi* 性格、*bumu* 尊厳。
 - **B-N**、おじ・いとこ・義理の家族・名づけ親、人＋量。A：*bana* 義理の母（しゅうとめ）、*bane* 代母、*bani* 義理の親、*bano* 義理の父（しゅうと）、*banu* 代父。E：*bena* おば、*beni* おじ・おば、*beno* おじ。I：*bina* いとこ（女性）、*bini* いとこ、*bino* いとこ（男性）。O：*bona* めい、*bone* 代娘、*boni* おい・めい、*bono* おい、*bonu* 代息子。U：*buna* 息子の妻、*buni* 子の配偶者、*buno* 娘の夫。
-- **B-R**、健康と命、人＋命。A：*bara* 不死、*baru* 失神。E：*bera* 完治、*bere* 治療、*beri* 医者、*bero* 青春、*beru* ワクチン。I：*bira* 誕生、*bire* 子ども時代、*biro* 命、*biru* 老年。O：*bore* 感染症、*boro* 風邪、*boru* 熱（病気の）。U：*bura* 傷、*bure* 薬、*buri* 症状、*buro* 傷あと、*buru* 手術。
-- **B-S**、体の外側、人＋形。A：*basa* 腰（ヒップ）、*base* 口、*basi* ひざ。E：*bese* 胸、*besi* ひじ、*besu* 体。I：*bise* 足（足首から先）、*bisu* ウエスト。O：*bosa* 頭、*bosi* 目、*bosu* 足の指。U：*buso* 手。
+- **B-R**、健康と命、人＋命。A：*bara* 不死、*baru* 失神。E：*bera* 完治、*bere* 治療、*beri* 医者、*bero* 青春。I：*bira* 誕生、*bire* 子ども時代、*biro* 命、*biru* 老年。O：*bore* 感染症、*boro* 風邪、*boru* 熱（病気の）。U：*bura* 傷、*bure* 薬、*buri* 症状、*buru* 手術。
+- **B-S**、体の外側、人＋形。A：*basa* 腰（ヒップ）、*base* 口、*basi* ひざ。E：*bese* 胸、*beso* ひじ、*besu* 体。I：*bise* 足（足首から先）、*bisu* ウエスト。O：*bosa* 頭、*bosi* 目。U：*buso* 手。
 - **B-T**、人々、人＋時間。A：*bata* おばあさん（高齢の女性）、*bati* お年寄り、*bato* おじいさん（高齢の男性）、*batu* 幼児。E：*beta* 赤ちゃん（女の子）、*bete* 奥様、*beti* 大人、*beto* 若い男性、*betu* 紳士。I：*bita* 若い女性、*bite* 十代の若者、*bito* 人、*bitu* 人々。O：*bota* 女の子、*boti* 女の人、*boto* 男の子、*botu* 子ども。U：*bute* 男の人、*buti* 赤ちゃん、*buto* 赤ちゃん（男の子）。
-- **B-V**、しぐさと感覚、人＋作ること。A：*bava* 吹く、*bave* 耳をすます、*bavi* 目を向ける、*bavo* においをかぐ、*bavu* 食べる。E：*beva* 飛ぶ、*beve* 手を振る、*bevi* 持つ、*bevo* 指さす、*bevu* 抱きしめる。I：*biva* 震える、*bive* 座る、*bivi* 動く、*bivo* 横になる、*bivu* 呼吸する。O：*bova* 走る、*bove* 跳ぶ、*bovi* 歩く、*bovo* 散歩する、*bovu* ひざまずく。U：*buva* 蹴る、*buve* 寄りかかる、*buvi* 踏む、*buvo* 肝臓。
-- **B-X**、体の毛と髪、人＋左右。いちばん上にあるもの。A：*baxe* まつげ、*baxi* 体毛、*baxo* 口ひげ、*baxu* あごひげ。E：*bexa* 縮れ毛の、*bexe* 巻き毛の、*bexi* 髪、*bexo* 波状の。O：*boxu* 指。U：*buxa* お団子（髪型）、*buxe* 三つ編み、*buxo* 前髪、*buxu* はげ。
-- **B-Y**、体の層と体液、人＋奥行き。A：*baye* 涙、*bayi* 体液、*bayo* 骨、*bayu* 唾液。E：*beya* 血、*beye* 静脈、*beyi* 血管、*beyo* 尿、*beyu* 毛細血管。I：*biya* 母乳、*biye* 精液、*biyi* 親しさの度合い、*biyo* 神経、*biyu* 便。O：*boya* 出血する、*boye* 泣く、*boyi* 筋肉、*boyo* 汗をかく、*boyu* よだれを垂らす。U：*buya* 脂肪、*buye* 皮膚。
-- **B-Z**、空と水の中の動き、人＋高さ。A：*baza* 思いきり投げる、*baze* 放り上げる、*bazi* 投げる、*bazo* こぼす、*bazu* 手を離す。E：*beza* 飛び立つ、*beze* 滑空する、*bezi* 漂う、*bezo* 着地する、*bezu* 沈む。I：*bize* 水に浮く、*bizi* 泳ぐ、*bizo* 首、*bizu* 潜る。
-- **B-P**、動物の体の部分、人＋物質。A：*bape* 翼、*bapi* 鼻先（動物の）、*bapo* きば、*bapu* くちばし。E：*bepe* こぶ（背中の）、*bepo* うろこ、*bepu* かぎ爪。O：*bopa* 角（つの）、*bope* たてがみ。U：*bupo* しっぽ。
-- **B-G**、体の細かい部分、人＋リズム。A：*baga* まぶた、*bage* 瞳孔、*bagi* 鼻の穴、*bago* 歯ぐき、*bagu* くちびる。E：*bega* わきの下、*begi* こぶし、*bego* 手のひら、*begu* 肺。I：*bige* 性分、*bigi* 気質、*bigu* 爪。O：*boga* 太もも、*boge* ふくらはぎ、*bogi* 足首、*bogo* かかと、*bogu* 足の裏。U：*buga* 骨格、*buge* 背骨、*bugi* 鎖骨。
+- **B-V**、しぐさと感覚、人＋作ること。A：*bava* 吹く、*bave* 耳をすます、*bavi* 目を向ける、*bavu* 食べる。E：*beva* 飛ぶ、*beve* 手を振る、*bevi* 持つ、*bevo* 指さす。I：*biva* 震える、*bive* 座る、*bivi* 動く、*bivo* 横になる、*bivu* 呼吸する。O：*bova* 走る、*bove* 跳ぶ、*bovi* 歩く、*bovo* 散歩する。U：*buva* 蹴る、*buvi* 踏む、*buvo* 肝臓、*buvu* においをかぐ。
+- **B-X**、体の毛と髪、人＋左右。いちばん上にあるもの。A：*baxa* 口ひげ、*baxi* 体毛、*baxu* あごひげ。E：*bexe* 巻き毛の、*bexi* 髪、*bexo* 波状の。I：*bixa* 三つ編み、*bixi* まつげ、*bixu* 前髪。O：*boxo* 縮れ毛の、*boxu* 指。U：*buxa* お団子（髪型）、*buxu* はげ。
+- **B-Y**、体の層と体液、人＋奥行き。A：*baya* 涙、*bayi* 体液、*bayo* 骨、*bayu* 唾液。E：*beya* 血、*beye* 静脈、*beyo* 尿。I：*biya* 母乳、*biyi* 親しさの度合い、*biyo* 神経、*biyu* 便。O：*boye* 泣く、*boyi* 筋肉、*boyo* 汗をかく。U：*buya* 脂肪、*buye* 皮膚、*buyu* よだれを垂らす。
+- **B-Z**、空と水の中の動き、人＋高さ。A：*baza* 思いきり投げる、*bazi* 投げる、*bazu* 手を離す。E：*beza* 飛び立つ、*beze* 滑空する、*bezi* 漂う、*bezo* 着地する、*bezu* 沈む。I：*bize* 水に浮く、*bizi* 泳ぐ、*bizo* 首、*bizu* 潜る。O：*bozo* こぼす。U：*buza* 放り上げる。
+- **B-P**、動物の体の部分、人＋物質。A：*bape* 翼、*bapi* 鼻先（動物の）、*bapo* きば、*bapu* くちばし。E：*bepe* こぶ（背中の）、*bepo* うろこ。I：*bipu* かぎ爪。O：*bopa* 角（つの）、*bope* たてがみ。U：*bupo* しっぽ。
+- **B-G**、体の細かい部分、人＋リズム。A：*baga* まぶた、*bagi* 鼻の穴、*bagu* くちびる。E：*bege* こぶし、*bego* 手のひら、*begu* 肺。I：*biga* 足首、*bige* 性分、*bigi* 気質、*bigu* 爪。O：*boge* ふくらはぎ、*bogo* かかと。U：*buga* 骨格、*buge* 背骨、*bugi* 鎖骨、*bugu* 太もも。
 
 ### M：意志
 
@@ -605,27 +606,27 @@
 - **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vate* フロントガラス、*vati* 車体、*vatu* トランク（車の）。E：*veta* ヘッドライト、*vete* ウインカー、*veti* ダッシュボード、*veto* ハンドル、*vetu* クラクション。I：*vita* アクセル、*vite* ギア（車の）、*viti* 変速機、*vito* クラッチ、*vitu* ブレーキ。O：*vota* エンジン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフト。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
 - **V-V**、道具、作ること＋作ること。A：*vava* ショベルカー、*vave* のこぎり、*vavo* 道具、*vavu* ドライバー（工具）。E：*veva* つるはし、*veve* くわ、*vevi* シャベル、*vevo* こて、*vevu* へら。I：*viva* クレーン、*vive* くぎ、*vivi* 建設機械、*vivo* コンクリートミキサー、*vivu* ドリル。O：*vova* 金づち、*vove* ねじ、*vovi* ねじ山、*vovo* ナット、*vovu* 継ぎ手。U：*vuva* 下げ振り、*vuvi* 直角定規、*vuvu* 水準器。
 - **V-X**、衣装と織物、作ること＋左右。A：*vaxa* 制服、*vaxe* 衣装、*vaxi* 装い、*vaxo* パジャマ、*vaxu* ぼろ布。E：*vexa* 仮面、*vexe* 眼鏡、*vexi* 小物、*vexo* ネクタイ。I：*vixa* 物干し、*vixe* ハンガー、*vixi* 切り口。O、手で開くもの：*voxa* 傘、*voxu* 扇子。U：*vuxa* 織機、*vuxe* 編み物、*vuxi* 織物、*vuxo* かぎ針編み。
-- **V-Y**、医療機器、作ること＋奥行き。A：*vaya* メス（手術の）、*vaye* 注射器、*vayi* 医療器具、*vayo* カテーテル、*vayu* 体温計。E：*veya* 担架、*veye* 車いす、*veyo* 松葉づえ、*veyu* 鍵。I：*viya* 望遠鏡、*viye* 双眼鏡、*viyi* 顕微鏡、*viyu* レンズ。O：*voya* ドライヤー、*voye* かみそり、*voyi* ピンセット。U：*vuyu* つえ。
+- **V-Y**、医療機器、作ること＋奥行き。A：*vaya* メス（手術の）、*vaye* 注射器、*vayi* 医療器具、*vayo* カテーテル、*vayu* 体温計。E：*veya* 担架、*veye* 車いす、*veyo* 松葉づえ、*veyu* 鍵。I：*viya* 望遠鏡、*viye* 双眼鏡、*viyi* 顕微鏡、*viyu* レンズ。O：*voya* ドライヤー、*voye* かみそり。U：*vuyu* つえ。
 - **V-Z**、特別な乗り物、作ること＋高さ。A：*vaza* 宇宙船、*vaze* ヘリコプター、*vazi* 航空機、*vazo* パラシュート。E：*veza* 救急車、*veze* パトカー、*vezi* タクシー、*vezo* トラクター、*vezu* トレーラー。
 
 ### R：命（支えの P をつけて PR）
 
 - PR は命です：動物、植物、食べ物、健康。
-- **PR-B**、清潔と美容、命＋人。A：*praba* 入浴、*prabi* 衛生、*prabo* 髪型、*prabu* 化粧。E：*preba* タオル、*prebe* ブラシ、*prebi* 石けん、*prebo* くし。I：*priba* 浴槽、*pribe* シャワー（器具）、*pribi* 洗面台、*pribo* 豚、*pribu* 排水口。O：*proba* 香水、*probe* 保湿クリーム、*probi* 化粧品、*probo* 口紅、*probu* マニキュア。U：*pruba* マッサージ、*prube* 脱毛、*prubi* 美容の手入れ、*prubo* 入れ墨、*prubu* 蛇口。
+- **PR-B**、清潔と美容、命＋人。A：*praba* 入浴、*prabi* 衛生、*prabu* 化粧。E：*prebe* ブラシ、*prebi* 石けん、*prebo* くし。I：*priba* 浴槽、*pribi* 洗面台、*pribo* 豚、*pribu* 排水口。O：*probe* 保湿クリーム、*probo* 口紅。U：*pruba* マッサージ、*prubi* 美容の手入れ、*prubu* 蛇口。
 - **PR-D**、身近な動物、命＋場所。A：*prada* わし、*prade* がちょう、*pradi* 乳製品、*prado* 鳥、*pradu* にわとり。E：*prede* 点滴、*predo* やぎ、*predu* 牛（雌）。I：*prida* バーベキュー、*pridu* ハムスター。O：*proda* 動物、*prode* マグロ、*prodi* 爬虫類、*prodo* かめ、*produ* とかげ。U：*pruda* さめ、*prude* 魚、*prudo* さけ、*prudu* いわし。
 - **PR-F**、材料（料理）、命＋比較。A：*prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、*prafo* 調味料、*prafu* イースト。E：*prefa* 米、*prefe* ソーセージ、*prefo* ハム、*prefu* ベーコン。I：*prifa* 豆、*prifi* 麺、*prifo* 肉、*prifu* レンズ豆。O：*profe* バター、*profi* チーズ、*profo* 生クリーム、*profu* ヨーグルト。U：*prufa* パイ、*prufe* プリン、*prufi* レシピ、*prufo* 卵、*prufu* シロップ。
 - **PR-G**、野生の動物、命＋リズム。A：*praga* ふくろう、*prage* はやぶさ、*pragi* はと、*prago* おうむ、*pragu* すずめ。E：*prege* 虎、*pregi* 羊、*prego* おおかみ、*pregu* きつね。I：*priga* 象、*prige* 熊、*prigi* 鹿、*prigo* うさぎ、*prigu* きりん。O：*proga* ゴリラ、*proge* チンパンジー、*progo* ペンギン、*progu* 猿。U：*pruga* くじら、*pruge* いるか、*prugi* あざらし、*prugo* ライオン、*prugu* えび。
-- **PR-H**、体の不調、命＋話すこと。体がうったえること。A：*praha* けいれん発作、*prahe* 息切れ、*prahi* 体調不良、*praho* めまい、*prahu* 寒気。E：*preha* 潰瘍、*prehe* 科（生物の分類）、*prehi* 消化不良、*preho* 胸やけ、*prehu* ガス（おなかの）。I：*priha* やけど、*prihe* 腫れ、*prihi* 発疹、*priho* あざ、*prihu* すり傷。O：*proha* 嘔吐、*prohe* 下痢、*prohi* 分泌物、*proho* たん（のどの）、*prohu* 便秘。U：*pruha* 不眠症、*pruhi* 睡眠障害、*pruhu* 眠気。
+- **PR-H**、体の不調、命＋話すこと。体がうったえること。A：*praha* けいれん発作、*prahi* 体調不良、*prahu* 寒気。E：*prehe* 科（生物の分類）、*preho* 胸やけ。I：*priha* やけど、*prihi* 発疹、*prihu* すり傷。O：*prohe* 下痢、*proho* たん（のどの）。U：*pruha* 不眠症、*pruhi* 睡眠障害、*pruhu* 眠気。
 - **PR-K**、五感、命＋知識。A：*praka* 抗生物質、*prake* におい、*praki* 手ざわり、*praku* かさかさいう音。E：*preko* ジャム、*preku* 音。I：*priki* 見た目、*priko* 色。O：*proki* 影。U：*pruka* 辛い、*pruke* 塩辛い、*pruki* 味、*pruko* すっぱい、*pruku* 苦い。
 - **PR-L**、植物、命＋つながり。地面についた命。A：*prala* オーク（かしの木）、*prale* やしの木、*prali* 松の木、*pralo* とげ、*pralu* やぶ。E：*prela* ひまわり、*prele* ばら、*prelo* ユリ、*prelu* 草。I：*prila* 木の幹、*prile* 植物、*prili* 茎、*prilo* つぼみ、*prilu* ひな菊。O：*prola* 根、*prole* 菜園、*proli* 花、*prolo* 竹。U：*prula* ジャングル、*prulo* 種（植物の）。
 - **PR-M**、お菓子と嗜好品、命＋気持ち。A：*prama* はちみつ、*prame* チョコレート、*prami* お菓子、*pramu* あめ。E：*prema* ピザ、*preme* サンドイッチ、*premi* 塩味の軽食、*premo* フライドポテト、*premu* ピーナッツ。I：*prima* アイスクリーム、*prime* ドーナツ、*primo* 棒つきキャンディー、*primu* ガム。O：*proma* カシャッサ（ブラジルの蒸留酒）、*prome* ビール、*promi* 炭酸飲料、*promo* ジュース、*promu* 砂糖。U：*pruma* 麻薬、*prume* アルコール、*prumi* 依存、*prumo* たばこ。
 - **PR-N**、果物と収穫、命＋量。A：*prana* パイナップル、*prane* 果物、*prano* マンゴー、*pranu* 桃。E：*prena* 小麦、*prene* りんご、*preni* オレンジ、*preno* レモン、*prenu* ぶどう。I：*prina* バナナ、*prine* くるみ、*prini* 穀物、*prino* とうもろこし、*prinu* オート麦。O：*prona* かぼちゃ、*prone* トマト、*proni* 葉物野菜、*prono* とうがらし、*pronu* オリーブ。U：*pruna* キャッサバ、*prune* じゃがいも、*pruni* にんじん、*pruno* 玉ねぎ、*prunu* にんにく。
 - **PR-P**、田舎、命＋物質。A：*prapa* 農業、*prape* 牧畜、*prapi* 栽培、*prapo* 漁業、*prapu* 狩り。E：*prepa* 雄牛、*prepe* 去勢牛、*prepi* 牛の群れ、*prepo* 子牛、*prepu* へび。I：*pripa* 収穫、*pripi* 収穫量、*pripu* 種まき。O：*propa* ケール、*prope* キャベツ、*propi* ほうれん草、*propo* レタス、*propu* ルッコラ。U：*prupa* なす、*prupe* ピーマン、*prupi* 野菜、*prupo* きゅうり、*prupu* ビーツ。
-- **PR-R**、病気、命＋命。A：*prara* 心筋梗塞、*prare* 脳卒中、*prari* 慢性疾患、*praro* 高血圧。E：*prera* 肥満、*prere* 糖尿病、*preri* 代謝、*prero* 栄養不良、*preru* 貧血。I：*prira* 副鼻腔炎、*prire* 扁桃炎、*priri* 呼吸器の病気、*priro* 気管支炎、*priru* 肺炎。O：*prora* 骨折、*prore* 脱臼、*prori* けが、*proro* ねんざ、*proru* 筋肉のけいれん。U：*prura* 寄生虫、*prure* 菌類、*pruri* 微生物、*pruro* 細菌。
+- **PR-R**、病気、命＋命。A：*prara* 心筋梗塞、*prari* 慢性疾患、*praru* けが。E：*prere* 糖尿病、*prero* 栄養不良。I：*prira* 副鼻腔炎、*priri* 呼吸器の病気、*priru* 肺炎。O：*prore* 脱臼、*proro* ねんざ。U：*prura* 寄生虫、*pruri* 微生物、*pruru* 菌類。
 - **PR-S**、食事、命＋形。A：*prasa* 昼食、*prasi* 生地、*praso* クッキー。E：*presa* ケーキ、*prese* 夕食、*presi* 食べ物、*preso* 朝食、*presu* おつまみ。I：*prisa* ごちそう、*prise* おやつ、*prisi* 食事、*priso* コーヒー、*prisu* デザート。O：*prosa* 煮込み、*prose* サラダ、*prosi* ワイン、*proso* ソース、*prosu* だし。U：*pruse* 牛乳、*prusi* 飲み物、*prusu* お茶。
 - **PR-T**、虫と小さな生き物、命＋時間。短い命。A：*prata* とんぼ、*prati* あり、*prato* すずめばち、*pratu* 蚊。E：*preta* みつばち、*prete* 甲虫、*preti* ねずみ、*preto* こおろぎ、*pretu* のみ（虫）。I：*prita* せみ、*prite* くも、*priti* ばった、*prito* はえ、*pritu* しらみ。O：*prota* かえる、*prote* ゴキブリ、*proti* かたつむり、*proto* みみず、*protu* 昆虫。U：*pruta* ビーバー、*prute* りす、*pruto* ちょう。
 - **PR-V**、命、命＋作ること。A：*prava* 生存、*pravi* 条件、*pravu* 絶滅。E：*preva* 進化、*preve* 改善、*previ* 変化、*prevo* 悪化、*prevu* 衰え。I：*priva* 種（生物の）、*prive* 品種、*privi* 生き物、*privo* 細胞、*privu* 遺伝子。O：*prova* 自然選択、*prove* 適応、*provi* 遺伝、*provo* 突然変異。U：*pruva* 界（生物の分類）、*pruve* 馬、*pruvi* 生物の分類、*pruvo* 属（生物の分類）、*pruvu* 亜種。
-- **PR-X**、医療、命＋左右。A：*praxa* 移植、*praxe* 帝王切開、*praxi* 医療処置、*praxo* 縫合、*praxu* 包帯。E：*prexa* 集中治療、*prexe* 入院、*prexi* 医療、*prexo* 安静、*prexu* 退院。I：*prixa* 注射、*prixe* 猫、*prixi* 服用量、*prixo* 錠剤、*prixu* 軟膏。O：*proxa* スープ、*proxe* 抗炎症薬、*proxi* 有効成分、*proxo* 鎮痛剤、*proxu* 偽薬。U：*pruxa* MRI検査、*pruxe* CT検査、*pruxi* 画像検査、*pruxo* レントゲン、*pruxu* 超音波検査。
+- **PR-X**、医療、命＋左右。A：*praxa* 移植、*praxi* 医療処置、*praxu* 包帯。E：*prexe* 入院、*prexo* 安静。I：*prixa* 注射、*prixe* 猫、*prixi* 服用量、*prixu* 軟膏。O：*proxa* スープ、*proxe* 抗炎症薬、*proxo* 鎮痛剤。U：*pruxa* MRI検査、*pruxi* 画像検査、*pruxu* 超音波検査。
 - **PR-Y**、料理する、命＋奥行き。A：*praya* 揚げる、*praye* オーブンで焼く、*prayi* 料理する、*prayo* 蒸す、*prayu* 軽く温める。E：*preya* 押しつぶす、*preye* すりおろす、*preyi* 刻む、*preyo* 薄切りにする、*preyu* 皮をむく。I：*priya* 生地を泡立てる、*priyi* かき混ぜる、*priyo* 味つけする、*priyu* ふりかける。O：*proya* 焼きすぎの、*proye* よく火の通った、*proyo* 生焼けの、*proyu* パン。U：*pruya* 腐った、*pruyu* クリーミーな。
 - **PR-Z**、存在すること、命＋高さ。A：*praza* 超越、*prazi* 存在者、*prazo* 犬、*prazu* 内在。E：*preza* 現実態（哲学）、*prezi* 生成、*prezu* 可能態（哲学）。I：*priza* 本質、*prizi* 実体（哲学）、*prizo* 属性、*prizu* 偶有性（哲学）。O：*proza* 絶対、*proze* 絶対的必然、*prozi* 偶然性、*prozu* 無。U：*pruza* 一者（万物の一体性）、*pruzi* 二元性、*pruzu* 多数性。
 
@@ -716,7 +717,7 @@
 - **D-T**、窓、場所＋時間。A：*dato* 窓。
 - **D-V**、道、場所＋作ること。A：*dava* 高速道路、*dave* 道、*davi* 歩道、*davu* 路地。E：*deve* トンネル、*devi* 通り、*devo* 小道、*devu* 減速帯。I：*diva* 入口、*dive* 近道、*divi* 交差点、*divo* 回り道、*divu* 通行止め。O：*dovu* 橋。
 - **D-X**、農場、場所＋左右。A：*daxa* 農場、*daxe* 大農園、*daxi* 農地、*daxo* 小さな農場、*daxu* 畑。I：*dixa* 牧場、*dixe* 柵（家畜の囲い）、*dixi* 馬小屋、*dixo* 豚小屋、*dixu* 鶏小屋。O：*doxa* サイロ、*doxe* 納屋。U：*duxo* 湖。
-- **D-Y**、災害、場所＋奥行き。A：*daya* 地震、*daye* 火事、*dayi* 自然災害、*dayo* 洪水、*dayu* 土砂崩れ。E：*deya* 救助、*deye* 手当て、*deyi* 緊急事態、*deyo* 事故、*deyu* 災害。I：*diye* 病院、*diyi* 診療所、*diyo* 診察室。O：*doya* テーブル、*doye* 救急外来。
+- **D-Y**、災害、場所＋奥行き。A：*daya* 地震、*daye* 火事、*dayi* 自然災害、*dayo* 洪水、*dayu* 土砂崩れ。E：*deya* 救助、*deye* 手当て、*deyi* 緊急事態、*deyo* 事故、*deyu* 災害。I：*diye* 病院、*diyi* 診療所。O：*doya* テーブル、*doye* 救急外来。
 - **D-Z**、家具、場所＋高さ。A：*daza* 戸棚、*daze* 洋服だんす、*dazi* 本棚、*dazo* 棚、*dazu* 引き出し。E：*deza* マットレス、*deze* 毛布、*dezi* シーツ、*dezo* 枕、*dezu* ゆりかご。
 
 ### L：つながり
@@ -769,9 +770,8 @@
 ### 体と健康
 
 - 専門医は、体の部分＋*beri* です：*badeberi* 心臓の専門医、*biyoberi* 神経内科医。
-- 呼吸の病気は、空気と同じように下ります：*prira* 副鼻腔炎、*prire* 扁桃炎、*priro* 気管支炎、*priru* 肺炎。小さな生き物は、大きさの順です：*prura* 寄生虫、*prure* 菌類、*pruro* 細菌。
-- 代謝は、多すぎから不足へ：*prera* 肥満、*prere* 糖尿病、*prero* 栄養不良、*preru* 貧血。
-- 毛の高さは、体の高さと同じです：*baxe* まつげ、*baxi* 体毛、*baxo* 口ひげ、*baxu* あごひげ。
+- 健康の単語は続き物で、始めが体の部分を言います。病気 *beha*：*badobeha* 扁桃炎、*puzebeha* 気管支炎、*bodabeha* 胃炎。急な打撃 *toli*（稲妻）：*bosatoli* 脳卒中、*boyitoli* 筋肉のけいれん、*bayotoli* 骨折。画像の検査 *sike*（写真）：*bayosike* レントゲン、*besusike* CT検査。
+- 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
 ### 料理

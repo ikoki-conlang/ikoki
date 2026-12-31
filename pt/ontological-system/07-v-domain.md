@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.058a_
+_Versão 0.059a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -251,7 +251,7 @@ Fazer e profundidade.
 | **A** | *vaya* bisturi | *vaye* seringa | *vayi* instrumento médico | *vayo* sonda | *vayu* termômetro |
 | **E** | *veya* maca | *veye* cadeira de rodas |  | *veyo* muleta | *veyu* chave |
 | **I** | *viya* telescópio | *viye* binóculo | *viyi* microscópio |  | *viyu* lente |
-| **O** | *voya* secador de cabelo | *voye* barbeador, gilete, lâmina de barbear | *voyi* pinça |  |  |
+| **O** | *voya* secador de cabelo | *voye* barbeador, gilete, lâmina de barbear |  |  |  |
 | **U** |  |  |  |  | *vuyu* bengala |
 
 **Palavras maiores:** *veyusi* argola de chaves, chaveiro, *veyuvi* trancar.

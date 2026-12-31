@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.058a_
+_Versão 0.059a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Vida e conhecimento.
 | **O** |  |  | *proki* sombra |  |  |
 | **U** | *pruka* picante | *pruke* salgado | *pruki* sabor, paladar | *pruko* azedo | *pruku* amargo |
 
-**Palavras maiores:** *prakera* eucalipto, *prakeri* gambá, *prekuhi* rima, *prekuku* eco, *prikokuke* lápis de cor, *prikori* arara, *prikovi* pintar (uma superfície), colorir, *prukari* gengibre, *prukivi* provar, sentir o sabor, *prukuri* erva-mate, *prukusa* cuia, *prukusi* chimarrão, *prukusu* bomba de chimarrão.
+**Palavras maiores:** *prakepilo* perfume, *prakera* eucalipto, *prakeri* gambá, *prekuhi* rima, *prekuku* eco, *prikokuke* lápis de cor, *prikori* arara, *prikovi* pintar (uma superfície), colorir, *prukari* gengibre, *prukivi* provar, sentir o sabor, *prukuri* erva-mate, *prukusa* cuia, *prukusi* chimarrão, *prukusu* bomba de chimarrão.
 
 ## R-B: Higiene e beleza
 
@@ -76,13 +76,13 @@ Vida e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praba* banho |  | *prabi* higiene | *prabo* penteado | *prabu* maquiagem |
-| **E** | *preba* toalha | *prebe* escova | *prebi* sabão, sabonete | *prebo* pente |  |
-| **I** | *priba* banheira | *pribe* chuveiro | *pribi* pia | *pribo* porco | *pribu* ralo (caldo) |
-| **O** | *proba* perfume | *probe* creme de pele, hidratante | *probi* cosmético | *probo* batom | *probu* esmalte |
-| **U** | *pruba* massagem | *prube* depilação | *prubi* tratamento de beleza | *prubo* tatuagem | *prubu* torneira |
+| **A** | *praba* banho |  | *prabi* higiene |  | *prabu* maquiagem |
+| **E** |  | *prebe* escova | *prebi* sabão, sabonete | *prebo* pente |  |
+| **I** | *priba* banheira |  | *pribi* pia | *pribo* porco | *pribu* ralo (caldo) |
+| **O** |  | *probe* creme de pele, hidratante |  | *probo* batom |  |
+| **U** | *pruba* massagem |  | *prubi* tratamento de beleza |  | *prubu* torneira |
 
-**Palavras maiores:** *prabobi* cabeleireiro, cabeleireira, *prabovi* pentear, *prabubi* maquiador, *prabuvi* maquiar, *prebedu* cerda, *prebevi* escovar, *probubi* manicure, *prubavi* massagear, *prubevi* depilar.
+**Palavras maiores:** *prabubi* maquiador, *prabuvi* maquiar, *prebedu* cerda, *prebevi* escovar, *prebovi* pentear, *prubavi* massagear.
 
 ## R-M: Guloseimas e vícios
 
@@ -96,7 +96,7 @@ Vida e sentimento.
 | **O** | *proma* cachaça | *prome* cerveja | *promi* refrigerante | *promo* suco | *promu* açúcar |
 | **U** | *pruma* droga | *prume* álcool | *prumi* vício | *prumo* cigarro |  |
 
-**Palavras maiores:** *premesa* hambúrguer, *promasi* rum, *promuvuso* açucareiro, *prumovi* fumar.
+**Palavras maiores:** *premesa* hambúrguer, *promasi* rum, *promubure* placebo, *promuvuso* açucareiro, *prumovi* fumar.
 
 ## R-G: Bichos do mato
 
@@ -132,13 +132,13 @@ Vida e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prara* infarto | *prare* derrame cerebral, AVC | *prari* doença crônica | *praro* pressão alta |  |
-| **E** | *prera* obesidade | *prere* diabetes | *preri* metabolismo | *prero* desnutrição | *preru* anemia |
-| **I** | *prira* sinusite | *prire* amigdalite | *priri* doença respiratória | *priro* bronquite | *priru* pneumonia |
-| **O** | *prora* fratura | *prore* luxação | *prori* lesão | *proro* entorse, torção | *proru* cãibra, câimbra |
-| **U** | *prura* parasita | *prure* fungo, mofo, bolor | *pruri* micróbio | *pruro* bactéria |  |
+| **A** | *prara* infarto |  | *prari* doença crônica |  | *praru* lesão |
+| **E** |  | *prere* diabetes |  | *prero* desnutrição |  |
+| **I** | *prira* sinusite |  | *priri* doença respiratória |  | *priru* pneumonia |
+| **O** |  | *prore* luxação |  | *proro* entorse, torção |  |
+| **U** | *prura* parasita |  | *pruri* micróbio |  | *pruru* fungo, mofo, bolor |
 
-**Palavras maiores:** *proravi* fraturar, *prorevi* luxar.
+**Palavras maiores:** *prorevi* luxar.
 
 ## R-S: Refeições
 
@@ -152,7 +152,7 @@ Vida e forma.
 | **O** | *prosa* ensopado | *prose* salada | *prosi* vinho, a bebida | *proso* molho | *prosu* caldo |
 | **U** |  | *pruse* leite | *prusi* bebida |  | *prusu* chá |
 
-**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidu* despensa, *presisu* ração, *presivi* alimentar, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusetoda* chantilly, *prusevi* ordenhar.
+**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidu* despensa, *presisu* ração, *presivi* alimentar, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusetoda* chantilly, *prusevi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -174,13 +174,11 @@ Vida e fala.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praha* convulsão | *prahe* falta de ar | *prahi* mal-estar | *praho* tontura | *prahu* calafrio |
-| **E** | *preha* úlcera | *prehe* família biológica | *prehi* indigestão | *preho* azia | *prehu* gases |
-| **I** | *priha* queimadura | *prihe* inchaço | *prihi* erupção na pele | *priho* hematoma | *prihu* arranhão |
-| **O** | *proha* vômito | *prohe* diarreia | *prohi* secreção | *proho* catarro | *prohu* prisão de ventre, intestino preso |
+| **A** | *praha* convulsão |  | *prahi* mal-estar |  | *prahu* calafrio |
+| **E** |  | *prehe* família biológica |  | *preho* azia |  |
+| **I** | *priha* queimadura |  | *prihi* erupção na pele |  | *prihu* arranhão |
+| **O** |  | *prohe* diarreia |  | *proho* catarro |  |
 | **U** | *pruha* insônia |  | *pruhi* distúrbio do sono |  | *pruhu* sonolência |
-
-**Palavras maiores:** *prihevi* inchar, *prohavi* vomitar.
 
 ## R-N: Frutas e colheita
 
@@ -208,7 +206,7 @@ Vida e lugar.
 | **O** | *proda* animal, bicho | *prode* atum | *prodi* réptil | *prodo* tartaruga | *produ* lagarto |
 | **U** | *pruda* tubarão | *prude* peixe |  | *prudo* salmão | *prudu* sardinha |
 
-**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *preduki* bovino, *preduvi* mugir, *pridavi* grelhar, *prodaberi* veterinário, *prodadi* zoológico, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prudebape* barbatana, *prudedi* aquário.
+**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *preduki* bovino, *preduvi* mugir, *pridavi* grelhar, *prodabeka* bactéria, *prodaberi* veterinário, *prodabise* casco (de animal), *prodadi* zoológico, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prudebape* barbatana, *prudedi* aquário.
 
 ## R-L: Plantas
 
@@ -230,13 +228,13 @@ Vida e lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praxa* transplante | *praxe* cesariana | *praxi* procedimento médico | *praxo* sutura | *praxu* curativo |
-| **E** | *prexa* terapia intensiva, UTI | *prexe* internação | *prexi* atendimento médico | *prexo* repouso | *prexu* alta médica |
-| **I** | *prixa* injeção | *prixe* gato | *prixi* dose | *prixo* comprimido | *prixu* pomada |
-| **O** | *proxa* sopa | *proxe* anti-inflamatório | *proxi* princípio ativo | *proxo* analgésico | *proxu* placebo |
-| **U** | *pruxa* ressonância magnética | *pruxe* tomografia | *pruxi* exame de imagem | *pruxo* raio X | *pruxu* ultrassom |
+| **A** | *praxa* transplante |  | *praxi* procedimento médico |  | *praxu* curativo |
+| **E** |  | *prexe* internação |  | *prexo* repouso |  |
+| **I** | *prixa* injeção | *prixe* gato | *prixi* dose |  | *prixu* pomada |
+| **O** | *proxa* sopa | *proxe* anti-inflamatório |  | *proxo* analgésico |  |
+| **U** | *pruxa* ressonância magnética |  | *pruxi* exame de imagem |  | *pruxu* ultrassom |
 
-**Palavras maiores:** *praxavi* transplantar, *praxovi* suturar, *prexevi* internar, *prixavi* injetar, *prixeki* felino, *prixetu* gatinho, filhote de gato, *prixevi* miar.
+**Palavras maiores:** *praxavi* transplantar, *prexevi* internar, *prixavi* injetar, *prixeki* felino, *prixetu* gatinho, filhote de gato, *prixevi* miar.
 
 ## R-Y: Cozinha
 

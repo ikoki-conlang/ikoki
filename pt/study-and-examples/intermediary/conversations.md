@@ -164,7 +164,7 @@
 | Beta pri boye. | O bebê está chorando. |
 | Aifu bim betasi. | Troque a fralda dele. |
 | Eti to aifu. Bi mi biyasi. | Eu já troquei. Ele quer a mamadeira. |
-| Bihosi to izu zes dosu. | A chupeta caiu no chão. |
+| Betapema to izu zes dosu. | A chupeta caiu no chão. |
 | Uku bi eti basivi? | Ele já engatinha? |
 | Ha, la uzita bi to akri ehehu. | Sim, e ontem ele deu uma risadinha. |
 
@@ -304,7 +304,7 @@
 | Bam belu gi vebubi, la bam bulo gi evibi. | Meu pai é sapateiro e meu irmão é salva-vidas. |
 | To mi gi kubabi. | Eu queria ser comediante. |
 | Uku be gi ve tesi? | Você é pontual? |
-| Ha, lo bam voma gi behubi. | Sim, mas meu chefe é ranzinza. |
+| Ha, lo bam voma gi hukoplilgibi. | Sim, mas meu chefe é ranzinza. |
 
 ## Fazer a mala
 

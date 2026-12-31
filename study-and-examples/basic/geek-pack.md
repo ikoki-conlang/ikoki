@@ -36,7 +36,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *ulila* | creepy, scary |
 | *amizu* | dear, fondness |
 | *lome* | affection, tenderness |
-| *bevu* | to hug |
+| *bohuplefri* | to hug |
 | *loma* | kiss |
 | *alilusi* | plushie, stuffed animal |
 | *prixetu* | kitten |

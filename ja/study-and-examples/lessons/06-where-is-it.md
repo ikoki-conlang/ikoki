@@ -77,8 +77,8 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Pili gi zes doya.
-- Bem disi gi ki?
+- Pilo gi zes doya.
+- Bem diso gi ki?
 - da daso, de daso, do daso
 - *zos*。同じ単語の母音をひっくり返したものです。
 

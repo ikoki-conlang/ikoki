@@ -77,7 +77,7 @@ Diga em ikoki, depois abra as respostas.
 - Mi prusu po pruse.
 - Uku mi proyu?
 - Hu mi bavu.
-- Pili, emo.
+- Pilo, emo.
 
 </details>
 

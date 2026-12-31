@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.058a_
+_Versão 0.059a_
 
 ## Visão geral
 
@@ -20,13 +20,13 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 121 |
 | Contrário sem grau | oCiCo | aberto e fechado | 66 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 52 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3.430 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.439 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3.361 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.507 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 402 |
 
 ## Como se monta um tijolo
 
-Veja *pudo*, pedra. É um dos 300 tijolos: palavras de quatro letras que também formam outras.
+Veja *pudo*, pedra. É um dos 309 tijolos: palavras de quatro letras que também formam outras.
 
 | Parte | Letra | Diz |
 |---|---|---|

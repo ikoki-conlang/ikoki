@@ -481,7 +481,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Mi birovi gre. | Eu quero viver muito. |
 | Bi iri abigu, lo tizi bi gi ugiba. | Ele é calmo, mas hoje está bravo. |
 
-## Dia a dia · Na Tina
+## Dia a dia · Na Ote
 
 | Ikoki | Português |
 |---|---|
@@ -549,7 +549,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Pu ake uku di gi odino, aisu vusi pi dali pa presa. | Para saber se está pronto, enfie um garfo no meio do bolo. |
 | Li vusi isa uyila, presa gi odino. | Se o garfo sair seco, o bolo está pronto. |
 | Imo ure atu uso. | Deixe esfriar antes de cortar. |
-| Ga pilo prame po gro pruse, la bazo ze. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
+| Ga pilo prame po gro pruse, la bozo ze. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
 
 ## No trabalho · Pi Vimo
 
@@ -596,7 +596,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Uku mi buhi priso po ba? | Quer tomar um café comigo? |
 | Emu eda, eti gi oti. | Preciso ir, já está tarde. |
 
-## No carro · Pi Vide
+## No carro · Pi Vido
 
 | Ikoki | Português |
 |---|---|
@@ -611,7 +611,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Aisu vebo, emo. | Coloque o cinto, por favor. |
 | Abo to adi. | Nós chegamos. |
 
-## Em casa · Pi Disi
+## Em casa · Pi Diso
 
 | Ikoki | Português |
 |---|---|
@@ -683,7 +683,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kuhi hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
-## No consultório · Pi Diyo
+## No consultório · Pi Beridumo
 
 | Ikoki | Português |
 |---|---|
@@ -695,23 +695,23 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | — Ha, la ba bahi na eto. | — Sim, e eu tusso todas as noites. |
 | — Te oke bem bese. Bivu zu. | — Eu vou ouvir o seu peito. Respire fundo. |
 | — Uku da gi umefa? | — Isso é grave? |
-| — Hi, da gi priro. Be me avu pruxo. | — Talvez, isso é bronquite. Você tem que fazer um raio X. |
+| — Hi, da gi puzebeha. Be me avu bayosike. | — Talvez, isso é bronquite. Você tem que fazer um raio X. |
 | — Ukri da bure, une tihi pi na ote, ete enu ote. | — Tome este remédio, três vezes por dia, durante sete dias. |
 | — Buhi ne pilo, la uve. | — Beba muita água, e descanse. |
 | — Li boru hu izu, eyi. | — Se a febre não cair, volte. |
 
-## No hospital · Pi Diya
+## No hospital · Pi Diye
 
 | Ikoki | Português |
 |---|---|
 | Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
 | Vepa to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
-| Ti, bi gi pi prexa. | Agora, ele está na terapia intensiva. |
+| Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |
 | Vapi isivi beyanesu, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
-| Li nas eda afimu, bi irka prexu pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
-| Pruro hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
+| Li nas eda afimu, bi irka diyedesi pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
+| Prodabeka hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
 
 ## No escritório do advogado · Pi Ikodi Pa Vipe
 
@@ -767,7 +767,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Kilevi kalo la kane. | Atualize o telefone e o computador. |
 | Li nim kixuvi kane, aifu kenu. | Se alguém invadir o computador, troque a senha. |
 
-## O céu · Dari
+## O céu · Dora
 
 | Ikoki | Português |
 |---|---|
@@ -981,8 +981,8 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Prabobi uso buxo pa bota. | O cabeleireiro corta a franja da menina. |
-| Ba baxuvi pi na tone, lo irfu baxo. | Eu me barbeio toda manhã, mas deixo o bigode. |
+| Bexibi uso bixu pa bota. | O cabeleireiro corta a franja da menina. |
+| Ba baxuvi pi na tone, lo irfu baxa. | Eu me barbeio toda manhã, mas deixo o bigode. |
 
 ## Conversa de oficina · Vota
 
@@ -1012,7 +1012,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ko bi kre emilo, bi irbe. | Quando ela está com ciúme, ela se cala. |
 | Lumi gi ake ke efa bito abra. | Empatia é saber o que outra pessoa sente. |
 
-## Dia de prova · Tina Pa Ikehi
+## Dia de prova · Ote Pa Ikehi
 
 | Ikoki | Português |
 |---|---|

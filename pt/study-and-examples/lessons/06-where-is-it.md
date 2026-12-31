@@ -77,8 +77,8 @@ Diga em ikoki, depois abra as respostas.
 
 <details><summary>Respostas</summary>
 
-- Pili gi zes doya.
-- Bem disi gi ki?
+- Pilo gi zes doya.
+- Bem diso gi ki?
 - da daso, de daso, do daso
 - *Zos*, a mesma palavra com a vogal virada.
 

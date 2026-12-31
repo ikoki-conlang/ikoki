@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.058a_
+_Version 0.059a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -208,7 +208,7 @@ Matter and height.
 | **O** | *poza* smoke |  |  |  |  |
 | **U** |  | *puze* air |  |  | *puzu* vacuum |
 
-**Longer words:** *pozadi* chimney, *pozasi* whiskey, *puzeva* to pant.
+**Longer words:** *pozadi* chimney, *pozasi* whiskey, *puzebeha* bronchitis, *puzehoma* shortness of breath, *puzeva* to pant.
 
 ## Opposites with P
 

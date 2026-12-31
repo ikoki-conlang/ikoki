@@ -78,8 +78,8 @@ Dilo en ikoki, después abre las respuestas.
 <details><summary>Respuestas</summary>
 
 - Kre une prixe.
-- Bi gi bam belo.
-- Disi pa bam bela gi anisu.
+- Bi gi bam belu.
+- Diso pa bam bale gi anisu.
 - Ka gi be?
 
 </details>

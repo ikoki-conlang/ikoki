@@ -689,7 +689,7 @@ basi,joelho,Corpo,,,knee,Body,rodilla,ひざ
 bayo,osso,"Corpo, de fora para dentro",,,bone,"Body, from the outside in",hueso,骨
 bupo,"rabo, cauda",Corpo,,,tail,Body,"cola, rabo",しっぽ
 bise,"pé, pata",Corpo,,,"foot, paw",Body,"pie, pata",足（足首から先）
-bosu,dedo do pé,Corpo,,,toe,Body,dedo del pie,足の指
+biseboxu,dedo do pé,Corpo,bise,pé + dedo,toe,Body,dedo del pie,足の指
 bizo,pescoço,Corpo,,,neck,Body,cuello,首
 bexi,cabelo,"Corpo, pelos e cabelo",,,hair,Body hair,cabello,髪
 befi,"rosto, feição, fisionomia",Aparência,,,"face, features",Looks,"rostro, cara, facción",顔
@@ -699,7 +699,7 @@ bofu,ombro,Corpo,,,shoulder,Body,hombro,肩
 bohusu,pulso,Corpo,bohu,,wrist,Body,muñeca (de la mano),手首
 besusa,"casca, couro",Corpo,besu,,"bark, hide, leather",Body,"corteza, cuero",皮、革
 baxi,"pelo, pena de pássaro","Corpo, pelos e cabelo",,,"body hair, feather",Body hair,"vello, pluma de ave",体毛、羽毛
-besi,cotovelo,Corpo,,,elbow,Body,codo,ひじ
+beso,cotovelo,Corpo,,,elbow,Body,codo,ひじ
 bigu,unha,Corpo,,,"nail, fingernail",Body,uña,爪
 defu,torre,Casa,,,tower,House,torre,塔
 dega,telhado,Casa,,,roof,House,"techo, tejado",屋根
@@ -1245,7 +1245,7 @@ gubivi,exercitar-se,Esporte,gubi,ação do exercício,to work out,Sport,ejercita
 praba,banho,Cuidado,,,"bath, shower",Personal care,"baño, ducha",入浴、シャワー
 baxu,barba,"Corpo, pelos e cabelo",,,beard,Body hair,barba,あごひげ
 prabi,higiene,Cuidado,,,hygiene,Personal care,higiene,衛生、身だしなみ
-prabo,penteado,Cuidado,,,hairstyle,Personal care,peinado,髪型
+bexiseki,penteado,Cuidado,bexi,cabelo + desenho,hairstyle,Personal care,peinado,髪型
 prabu,maquiagem,Cuidado,,,makeup,Personal care,maquillaje,化粧
 prasa,almoço,Refeições,,,lunch,Meals,almuerzo,昼食
 prese,jantar,Refeições,,,dinner,Meals,cena,夕食
@@ -1358,7 +1358,7 @@ vuse,colher,Objetos,,,spoon,Objects,cuchara,スプーン
 vusi,garfo,Objetos,,,fork,Objects,tenedor,フォーク
 prebe,escova,Cuidado,,,brush,Personal care,cepillo,ブラシ
 prebo,pente,Cuidado,,,comb,Personal care,peine,くし
-preba,toalha,Cuidado,,,towel,Personal care,toalla,タオル
+besuvoni,toalha,Cuidado,besu,corpo + tecido,towel,Personal care,toalla,タオル
 kopi,papel,Papéis,,,paper,Papers,papel,紙
 prebi,"sabão, sabonete",Cuidado,,,soap,Personal care,jabón,石けん
 vale,agulha,Costura,,,needle,Sewing,aguja,針
@@ -1501,7 +1501,7 @@ bera,cura,Saúde,,,cure,Health,cura,完治
 bere,tratamento,Saúde,,,treatment,Health,tratamiento,治療
 beri,médico,Saúde,,,doctor,Health,médico,医者
 bure,remédio,Saúde,,,"medicine, remedy",Health,"remedio, medicina",薬
-beru,vacina,Saúde,,,vaccine,Health,vacuna,ワクチン
+bekabure,vacina,Saúde,beka,vírus + remédio,vaccine,Health,vacuna,ワクチン
 bore,infecção,Saúde,,,infection,Health,infección,感染症
 eribo,dor,Saúde,,,pain,Health,dolor,痛み
 eribovi,doer,Saúde,eribo,ação de dor,"to hurt, to ache",Health,doler,痛む、痛い
@@ -1510,7 +1510,7 @@ boro,"gripe, resfriado",Saúde,,,"flu, cold",Health,"gripe, resfriado",風邪、
 bura,ferida,Saúde,,,wound,Health,herida,傷、けが
 buru,cirurgia,Saúde,,,surgery,Health,cirugía,手術
 buri,sintoma,Saúde,,,symptom,Health,síntoma,症状
-buro,cicatriz,Saúde,,,scar,Health,cicatriz,傷あと
+buyesase,cicatriz,Saúde,buye,pele + linha,scar,Health,cicatriz,傷あと
 kama,iluminação,Mente,,,enlightenment,Mind,iluminación (de la mente),悟り
 kami,compreensão,Mente,,,comprehension,Mind,comprensión,理解
 kamo,"compreender, entender",Mente,,,to understand,Mind,"comprender, entender",理解する、わかる
@@ -1668,16 +1668,16 @@ bisesi,pedal,Som e música,bise,objeto do pé,pedal,Sound and music,pedal,ペダ
 fimi,qualidade,Qualidade,,,quality,Quality,"cualidad, calidad",質、品質
 fiti,idade,Idade,,,age,Age,edad,年齢
 baza,arremessar,Ações do corpo,,,to hurl,Actions of the body,arrojar,思いきり投げる
-baze,jogar para o alto,Ações do corpo,,,to toss up,Actions of the body,lanzar hacia arriba,放り上げる
+buza,jogar para o alto,Ações do corpo,,,to toss up,Actions of the body,lanzar hacia arriba,放り上げる
 bazi,"lançar, jogar",Ações do corpo,,,to throw,Actions of the body,"lanzar, tirar",投げる
-bazo,"derramar, despejar",Ações do corpo,,,"to spill, to pour",Actions of the body,"derramar, verter",こぼす
+bozo,"derramar, despejar",Ações do corpo,,,"to spill, to pour",Actions of the body,"derramar, verter",こぼす
 bazu,"largar, soltar da mão",Ações do corpo,,,"to let go of, to let fall",Actions of the body,"soltar de la mano, dejar",手を離す、落とす
 bava,soprar,Ações do corpo,,,to blow,Actions of the body,soplar,吹く
 bave,escutar,Ações do corpo,,,to listen,Actions of the body,escuchar,耳をすます
 bavi,"olhar, assistir",Ações do corpo,,,"to look, to watch",Actions of the body,"mirar, ver",目を向ける、眺める
-bavo,cheirar,Ações do corpo,,,to smell,Actions of the body,oler,においをかぐ
+buvu,cheirar,Ações do corpo,,,to smell,Actions of the body,oler,においをかぐ
 bavu,comer,Ações do corpo,,,to eat,Actions of the body,comer,食べる
-bevu,abraçar,Ações do corpo,,,to hug,Actions of the body,abrazar,抱きしめる
+bohuplefri,abraçar,Ações do corpo,bohu,braço + apertar,to hug,Actions of the body,abrazar,抱きしめる
 beve,acenar,Ações do corpo,,,to wave,Actions of the body,saludar con la mano,手を振る
 bevi,segurar,Ações do corpo,,,to hold,Actions of the body,"sostener, sujetar",持つ、支える
 bevo,apontar,Ações do corpo,,,to point,Actions of the body,"señalar, apuntar",指さす
@@ -1688,12 +1688,12 @@ bivi,mover-se,Ações do corpo,,,to move,Actions of the body,moverse,動く
 bivo,deitar-se,Ações do corpo,,,to lie down,Actions of the body,acostarse,横になる
 bivu,respirar,Ações do corpo,,,to breathe,Actions of the body,respirar,呼吸する
 bova,correr,Ações do corpo,,,to run,Actions of the body,correr,走る
-bovu,ajoelhar-se,Ações do corpo,,,to kneel,Actions of the body,arrodillarse,ひざまずく
+bumeplizo,ajoelhar-se,Ações do corpo,bume,perna + descer,to kneel,Actions of the body,arrodillarse,ひざまずく
 bovi,andar,Ações do corpo,,,to walk,Actions of the body,caminar,歩く
 bove,pular,Ações do corpo,,,to jump,Actions of the body,saltar,跳ぶ
 bovo,andar devagar,Ações do corpo,,,to stroll slowly,Actions of the body,caminar despacio,散歩する
 buva,chutar,Ações do corpo,,,to kick,Actions of the body,patear,蹴る
-buve,inclinar-se,Ações do corpo,,,to lean,Actions of the body,inclinarse,寄りかかる
+besuplizo,inclinar-se,Ações do corpo,besu,corpo + descer,to lean,Actions of the body,inclinarse,寄りかかる
 buvi,"pisar, passo",Ações do corpo,,,"to step on, step",Actions of the body,"pisar, paso",踏む、一歩
 bosavi,acenar com a cabeça,Ações do corpo,bosa,,to nod,Actions of the body,asentir con la cabeza,うなずく
 bosiva,encarar,Ações do corpo,bosi,,to stare,Actions of the body,mirar fijamente,じっと見つめる
@@ -1701,8 +1701,8 @@ bosivu,espiar,Ações do corpo,bosi,,"to peek, to spy",Actions of the body,espia
 badevi,"bater, o coração, latejar",Corpo por dentro,bade,ação de coração,to beat (heart),Inside the body,latir,鼓動する
 badeva,palpitar,Ações do corpo,bade,grande ação de coração,to throb,Actions of the body,palpitar,ずきずきする、脈打つ
 puzeva,ofegar,Ações do corpo,puze,grande ação de ar,to pant,Actions of the body,jadear,息を切らす、あえぐ
-boya,sangrar,Ações dos fluidos,,,to bleed,Actions of fluids,sangrar,出血する
-boyu,"babar, salivar",Ações dos fluidos,,,to drool,Actions of fluids,"babear, salivar",よだれを垂らす
+beyaplisa,sangrar,Ações dos fluidos,beya,sangue + sair,to bleed,Actions of fluids,sangrar,出血する
+buyu,"babar, salivar",Ações dos fluidos,,,to drool,Actions of fluids,"babear, salivar",よだれを垂らす
 buha,beber de uma vez,Ações do corpo,,,to gulp down,Actions of the body,beber de un trago,ごくごく飲む
 boye,chorar,Ações dos fluidos,,,"to cry, to weep",Actions of fluids,llorar,泣く
 buhi,beber,Ações do corpo,,,to drink,Actions of the body,beber,飲む
@@ -2118,17 +2118,17 @@ biyo,nervo,"Corpo, de fora para dentro",,,nerve,"Body, from the outside in",nerv
 badi,"língua, da boca",Corpo por dentro,,,tongue,Inside the body,lengua (de la boca),舌
 bafu,"queixo, mandíbula",Aparência,,,"chin, jaw",Looks,"mentón, mandíbula",あご
 begu,pulmão,Corpo por dentro,,,lung,Inside the body,pulmón,肺
-bedi,costela,Corpo por dentro,,,rib,Inside the body,costilla,肋骨
+bedo,costela,Corpo por dentro,,,rib,Inside the body,costilla,肋骨
 beye,veia,Fluidos do corpo,,,vein,Bodily fluids,vena,静脈
 boda,estômago,Corpo por dentro,,,stomach,Inside the body,estómago,胃
 buvo,fígado,Corpo por dentro,,,liver,Inside the body,hígado,肝臓
 bidi,"órgão, do corpo",Corpo por dentro,,,organ (of the body),Inside the body,órgano (del cuerpo),臓器
-bido,rim,Corpo por dentro,,,kidney,Inside the body,riñón,腎臓
+budu,rim,Corpo por dentro,,,kidney,Inside the body,riñón,腎臓
 bidu,intestino,Corpo por dentro,,,intestine,Inside the body,intestino,腸
 basa,quadril,Corpo,,,hip,Body,cadera,腰（ヒップ）
 boyi,músculo,"Corpo, de fora para dentro",,,muscle,"Body, from the outside in",músculo,筋肉
 buga,esqueleto,Ossos e músculos,,,skeleton,Bones and muscles,esqueleto,骨格、骸骨
-bogi,tornozelo,Corpo,,,ankle,Body,tobillo,足首
+biga,tornozelo,Corpo,,,ankle,Body,tobillo,足首
 bogo,calcanhar,Corpo,,,heel,Body,talón,かかと
 vapa,general,Profissões,,,general (military),Professions,general (militar),将軍
 vape,capitão,Profissões,,,captain,Professions,capitán,大尉
@@ -2228,8 +2228,8 @@ doriro,trevo,Natureza,dori,vida de folha,clover,Nature,trébol,クローバー
 prilovi,brotar,Plantas,prilo,,to sprout,Plants,brotar,芽を出す
 bahi,tossir,Ações do corpo,,,to cough,Actions of the body,toser,せきをする
 baha,espirrar,Ações do corpo,,,to sneeze,Actions of the body,estornudar,くしゃみをする
-bahe,gargalhar,Ações do corpo,,,to laugh out loud,Actions of the body,reír a carcajadas,大笑いする
-baho,bocejar,Ações do corpo,,,to yawn,Actions of the body,bostezar,あくびをする
+hukoplehe,gargalhar,Ações do corpo,huko,voz + riso,to laugh out loud,Actions of the body,reír a carcajadas,大笑いする
+baseplasu,bocejar,Ações do corpo,base,boca + abrir,to yawn,Actions of the body,bostezar,あくびをする
 bahu,suspirar,Ações do corpo,,,to sigh,Actions of the body,suspirar,ため息をつく
 aixi,"canalizar, levar ao centro",Ação abstrata,,,to channel,Abstract action,"canalizar, llevar al centro",ある方向に導く
 ixia,"dispersar, tirar do centro",Ação abstrata,,,to disperse,Abstract action,"dispersar, sacar del centro",散らばらせる、分散する
@@ -2289,7 +2289,7 @@ bepe,corcova,Corpo,,,hump,Body,joroba,こぶ（背中の）
 proti,"caracol, caramujo",Casa,,,snail,House,caracol,かたつむり
 dide,calha,Construção,,,gutter,Construction,canaleta,雨どい
 lefi,fita,"Ação e relação, ligação",,,"ribbon, tape","Action and relation, linking",cinta,リボン、テープ
-behu,resmungar,Ações do corpo,,,to grumble,Actions of the body,refunfuñar,ぶつぶつ言う
+hukoplilgi,resmungar,Ações do corpo,huko,voz + reclamar,to grumble,Actions of the body,refunfuñar,ぶつぶつ言う
 kagasi,toca-discos,Publicação,kaga,objeto de coleção,record player,Publishing,tocadiscos,レコードプレーヤー
 boxusu,"dedo mindinho, mindinho",Corpo,boxu,pequeno objeto de dedo,"little finger, pinky",Body,"dedo meñique, meñique",小指
 boxuso,dedo anelar,Corpo,boxu,objeto de dedo,ring finger,Body,dedo anular,薬指
@@ -2592,7 +2592,7 @@ xivi,transporte,Deslocamento,,,transportation,Displacement,transporte,運送、�
 xivu,carona,Deslocamento,,,"ride, lift",Displacement,"aventón, llevar a alguien en auto",車に乗せること、相乗り
 befihi,charme,Aparência,befi,o que o rosto diz,charm,Looks,encanto (de una persona),魅力、愛嬌
 beya,sangue,Fluidos do corpo,,,blood,Bodily fluids,sangre,血
-baye,lágrima,Fluidos do corpo,,,tear (from crying),Bodily fluids,lágrima,涙
+baya,lágrima,Fluidos do corpo,,,tear (from crying),Bodily fluids,lágrima,涙
 bayi,fluido do corpo,Fluidos do corpo,,,bodily fluid,Bodily fluids,fluido del cuerpo,体液
 buyepilo,suor,Fluidos do corpo,buye,pele + água,sweat,Bodily fluids,sudor,汗
 bayu,saliva,Fluidos do corpo,,,saliva,Bodily fluids,saliva,唾液、つば
@@ -2887,23 +2887,23 @@ dayi,desastre natural,Desastres,,,natural disaster,Disasters,desastre natural,�
 dayo,enchente,Desastres,,,flood,Disasters,inundación,洪水
 dayu,deslizamento,Desastres,,,landslide,Disasters,deslizamiento de tierra,土砂崩れ
 baka,pandemia,Medicina,,,pandemic,Medicine,pandemia,パンデミック、世界的流行
-bake,epidemia,Medicina,,,epidemic,Medicine,epidemia,流行病
+dabebeha,epidemia,Medicina,dabe,país + doença,epidemic,Medicine,epidemia,流行病
 baki,surto,Medicina,,,outbreak,Medicine,brote (de enfermedad),集団発生
-bako,contágio,Medicina,,,contagion,Medicine,contagio,感染
+behadovu,contágio,Medicina,beha,doença + ponte,contagion,Medicine,contagio,感染
 beke,exame médico,Medicina,,,medical exam,Medicine,examen médico,健康診断
-beki,diagnóstico,Medicina,,,diagnosis,Medicine,diagnóstico,診断
+behakohi,diagnóstico,Medicina,beha,doença + nome,diagnosis,Medicine,diagnóstico,診断
 beko,receita médica,Medicina,,,"medical prescription, prescription",Medicine,receta médica,処方箋
 bika,cegueira,Medicina,,,blindness,Medicine,ceguera,失明
 biki,deficiência,Medicina,,,disability,Medicine,discapacidad,障害
-biko,surdez,Medicina,,,deafness,Medicine,sordera,難聴
-boka,câncer,Medicina,,,cancer,Medicine,cáncer,がん
+buka,surdez,Medicina,,,deafness,Medicine,sordera,難聴
+buku,câncer,Medicina,,,cancer,Medicine,cáncer,がん
 boke,tumor,Medicina,,,tumor,Medicine,tumor,腫瘍
-boki,distúrbio,Medicina,,,disorder (health),Medicine,trastorno,不調、障害（健康）
+bibebeha,distúrbio,Medicina,bibe,mente + doença,disorder (health),Medicine,trastorno,不調、障害（健康）
 boko,alergia,Medicina,,,allergy,Medicine,alergia,アレルギー
-boku,coceira,Medicina,,,itch,Medicine,picazón,かゆみ
-buke,trauma,Medicina,,,trauma,Medicine,trauma,心の傷、トラウマ
+buyepogi,coceira,Medicina,buye,pele + fogo,itch,Medicine,picazón,かゆみ
+bibetoli,trauma,Medicina,bibe,mente + relâmpago,trauma,Medicine,trauma,心の傷、トラウマ
 buki,estado mental,Medicina,,,mental state,Medicine,estado mental,心の状態
-buko,estresse,Medicina,,,stress,Medicine,estrés,ストレス
+bibenesu,estresse,Medicina,bibe,mente + peso,stress,Medicine,estrés,ストレス
 lasa,casado,Estado civil e linhagem,,,married,Marital status and lineage,casado,既婚の
 lase,noivo,Estado civil e linhagem,,,"fiancé, fiancée",Marital status and lineage,"prometido, novio (comprometido)",婚約者
 lasi,estado civil,Estado civil e linhagem,,,marital status,Marital status and lineage,estado civil,婚姻状況
@@ -2995,25 +2995,25 @@ lone,dragão,Religião e lendas,,,dragon,Religion and legends,dragón,ドラゴ�
 lono,vampiro,Religião e lendas,,,vampire,Religion and legends,vampiro,吸血鬼
 lonu,monstro,Religião e lendas,,,monster,Religion and legends,monstruo,モンスター
 priba,banheira,Cuidado,,,bathtub,Personal care,"bañera, tina",浴槽
-pribe,chuveiro,Cuidado,,,shower (fixture),Personal care,"regadera, ducha (el aparato)",シャワー（器具）
+besutelu,chuveiro,Cuidado,besu,corpo + chuva,shower (fixture),Personal care,"regadera, ducha (el aparato)",シャワー（器具）
 pribi,pia,Cuidado,,,sink,Personal care,"lavabo, fregadero",洗面台、流し
 prubu,torneira,Cuidado,,,"faucet, tap",Personal care,"grifo, llave de agua",蛇口
 pribu,ralo (caldo),Cuidado,,,drain,Personal care,"desagüe, coladera",排水口
-proba,perfume,Cuidado,,,perfume,Personal care,perfume,香水
+prakepilo,perfume,Cuidado,prake,cheiro + água,perfume,Personal care,perfume,香水
 probe,"creme de pele, hidratante",Cuidado,,,"skin cream, moisturizer",Personal care,"crema para la piel, hidratante",保湿クリーム
-probi,cosmético,Cuidado,,,cosmetic,Personal care,cosmético,化粧品
+buyebure,cosmético,Cuidado,buye,pele + remédio,cosmetic,Personal care,cosmético,化粧品
 probo,batom,Cuidado,,,lipstick,Personal care,lápiz labial,口紅
-probu,esmalte,Cuidado,,,nail polish,Personal care,esmalte de uñas,マニキュア
+boxupriko,esmalte,Cuidado,boxu,dedo + cor,nail polish,Personal care,esmalte de uñas,マニキュア
 pruba,massagem,Cuidado,,,massage,Personal care,masaje,マッサージ
-prubo,tatuagem,Cuidado,,,tattoo,Personal care,tatuaje,入れ墨、タトゥー
+buyeseki,tatuagem,Cuidado,buye,pele + desenho,tattoo,Personal care,tatuaje,入れ墨、タトゥー
 veka,aquecedor,Aparelhos,,,heater,Devices,calentador,暖房器具
 veki,ventilador,Aparelhos,,,fan,Devices,ventilador,扇風機
 veku,ar-condicionado,Aparelhos,,,air conditioner,Devices,aire acondicionado,エアコン
 bisu,cintura,Corpo,,,waist,Body,cintura,ウエスト
-boga,coxa,Corpo,,,thigh,Body,muslo,太もも
-bogu,sola do pé,Corpo,,,sole of the foot,Body,planta del pie,足の裏
+bugu,coxa,Corpo,,,thigh,Body,muslo,太もも
+bisedosu,sola do pé,Corpo,bise,pé + chão,sole of the foot,Body,planta del pie,足の裏
 bida,útero,Corpo por dentro,,,uterus,Inside the body,útero,子宮
-bodi,glândula,Corpo por dentro,,,gland,Inside the body,glándula,腺
+bodo,glândula,Corpo por dentro,,,gland,Inside the body,glándula,腺
 buya,gordura,"Corpo, de fora para dentro",,,fat (substance),"Body, from the outside in",grasa,脂肪
 ligi,feriado,Celebrações,,,holiday,Celebrations,día feriado,祝日
 loga,parabéns,Celebrações,,,congratulations,Celebrations,felicitaciones,おめでとう
@@ -3604,74 +3604,74 @@ ke vi hu aipa abu,o que não depende de nós,Expressão,,o que não depende de n
 kozebi,"estoico, estoica",Filosofia,koze,,Stoic,Philosophy,"estoico, estoica",ストア派の人
 kuzabi,"filósofo, filósofa",Filosofia,kuza,pessoa de escola filosófica,philosopher,Philosophy,"filósofo, filósofa",哲学者
 praha,convulsão,Sintomas,,,seizure,Symptoms,convulsión,けいれん発作
-prahe,falta de ar,Sintomas,,,shortness of breath,Symptoms,falta de aire,息切れ
+puzehoma,falta de ar,Sintomas,puze,ar + prisão,shortness of breath,Symptoms,falta de aire,息切れ
 prahi,mal-estar,Sintomas,,,"feeling unwell, malaise",Symptoms,malestar,体調不良
-praho,tontura,Sintomas,,,dizziness,Symptoms,mareo,めまい
+bosaxivo,tontura,Sintomas,bosa,cabeça + roda,dizziness,Symptoms,mareo,めまい
 prahu,calafrio,Sintomas,,,"chill, shiver",Symptoms,escalofrío,寒気、震え
-preha,úlcera,Sintomas,,,ulcer,Symptoms,úlcera,潰瘍
-prehi,indigestão,Sintomas,,,indigestion,Symptoms,indigestión,消化不良
+bodayudo,úlcera,Sintomas,boda,estômago + buraco,ulcer,Symptoms,úlcera,潰瘍
+presibeha,indigestão,Sintomas,presi,comida + doença,indigestion,Symptoms,indigestión,消化不良
 preho,azia,Sintomas,,,heartburn,Symptoms,acidez,胸やけ
-prehu,gases,Sintomas,,,gas (in the belly),Symptoms,gases,ガス（おなかの）
+bodapuze,gases,Sintomas,boda,estômago + ar,gas (in the belly),Symptoms,gases,ガス（おなかの）
 priha,queimadura,Sintomas,,,burn,Symptoms,quemadura,やけど
-prihe,inchaço,Sintomas,,,swelling,Symptoms,hinchazón,腫れ
+buyegeba,inchaço,Sintomas,buye,pele + bola,swelling,Symptoms,hinchazón,腫れ
 prihi,erupção na pele,Sintomas,,,rash,Symptoms,erupción en la piel,発疹
-priho,hematoma,Sintomas,,,bruise,Symptoms,"hematoma, moretón",あざ
+buyebeya,hematoma,Sintomas,buye,pele + sangue,bruise,Symptoms,"hematoma, moretón",あざ
 prihu,arranhão,Sintomas,,,scratch,Symptoms,rasguño,すり傷
-proha,vômito,Sintomas,,,vomit,Symptoms,vómito,嘔吐
+bodaproxa,vômito,Sintomas,boda,estômago + sopa,vomit,Symptoms,vómito,嘔吐
 prohe,diarreia,Sintomas,,,diarrhea,Symptoms,diarrea,下痢
-prohi,secreção,Sintomas,,,discharge,Symptoms,secreción,分泌物
+behapilo,secreção,Sintomas,beha,doença + água,discharge,Symptoms,secreción,分泌物
 proho,catarro,Sintomas,,,phlegm,Symptoms,flema,たん（のどの）
 pruha,insônia,Sintomas,,,insomnia,Symptoms,insomnio,不眠症
 pruhi,distúrbio do sono,Sintomas,,,sleep disorder,Symptoms,trastorno del sueño,睡眠障害
 pruhu,sonolência,Sintomas,,,drowsiness,Symptoms,somnolencia,眠気
 prara,infarto,Doenças,,,heart attack,Diseases,infarto,心筋梗塞、心臓発作
-prare,"derrame cerebral, AVC",Doenças,,,stroke,Diseases,"derrame cerebral, ACV",脳卒中
+bosatoli,"derrame cerebral, AVC",Doenças,bosa,cabeça + relâmpago,stroke,Diseases,"derrame cerebral, ACV",脳卒中
 prari,doença crônica,Doenças,,,chronic disease,Diseases,enfermedad crónica,慢性疾患
-praro,pressão alta,Doenças,,,high blood pressure,Diseases,presión alta,高血圧
-prera,obesidade,Doenças,,,obesity,Diseases,obesidad,肥満
+beyanesura,pressão alta,Doenças,beya,sangue + peso + medida grande,high blood pressure,Diseases,presión alta,高血圧
+besunesura,obesidade,Doenças,besu,corpo + peso + medida grande,obesity,Diseases,obesidad,肥満
 prere,diabetes,Doenças,,,diabetes,Diseases,diabetes,糖尿病
-preri,metabolismo,Doenças,,,metabolism,Diseases,metabolismo,代謝
+besupogi,metabolismo,Doenças,besu,corpo + fogo,metabolism,Diseases,metabolismo,代謝
 prero,desnutrição,Doenças,,,malnutrition,Diseases,desnutrición,栄養不良
-preru,anemia,Doenças,,,anemia,Diseases,anemia,貧血
+beyabeha,anemia,Doenças,beya,sangue + doença,anemia,Diseases,anemia,貧血
 prira,sinusite,Doenças,,,sinusitis,Diseases,sinusitis,副鼻腔炎
-prire,amigdalite,Doenças,,,tonsillitis,Diseases,amigdalitis,扁桃炎
+badobeha,amigdalite,Doenças,bado,garganta + doença,tonsillitis,Diseases,amigdalitis,扁桃炎
 priri,doença respiratória,Doenças,,,respiratory disease,Diseases,enfermedad respiratoria,呼吸器の病気
-priro,bronquite,Doenças,,,bronchitis,Diseases,bronquitis,気管支炎
+puzebeha,bronquite,Doenças,puze,ar + doença,bronchitis,Diseases,bronquitis,気管支炎
 priru,pneumonia,Doenças,,,pneumonia,Diseases,neumonía,肺炎
-prora,fratura,Doenças,,,fracture,Diseases,fractura,骨折
+bayotoli,fratura,Doenças,bayo,osso + relâmpago,fracture,Diseases,fractura,骨折
 prore,luxação,Doenças,,,dislocation,Diseases,luxación,脱臼
-prori,lesão,Doenças,,,injury,Diseases,lesión,けが、損傷
+praru,lesão,Doenças,,,injury,Diseases,lesión,けが、損傷
 proro,"entorse, torção",Doenças,,,sprain,Diseases,esguince,ねんざ
-proru,"cãibra, câimbra",Doenças,,,cramp,Diseases,calambre,筋肉のけいれん
+boyitoli,"cãibra, câimbra",Doenças,boyi,músculo + relâmpago,cramp,Diseases,calambre,筋肉のけいれん
 prura,parasita,Doenças,,,parasite,Diseases,parásito,寄生虫
-prure,"fungo, mofo, bolor",Doenças,,,"fungus, mold",Diseases,"hongo (que enferma), moho",菌類、かび
+pruru,"fungo, mofo, bolor",Doenças,,,"fungus, mold",Diseases,"hongo (que enferma), moho",菌類、かび
 pruri,micróbio,Doenças,,,microbe,Diseases,microbio,微生物
-pruro,bactéria,Doenças,,,"bacteria, bacterium",Diseases,bacteria,細菌
+prodabeka,bactéria,Doenças,proda,animal + vírus,"bacteria, bacterium",Diseases,bacteria,細菌
 beka,"vírus, vírus do corpo",Doenças,,,virus,Diseases,virus (del cuerpo),ウイルス
 praxa,transplante,Cuidados médicos,,,transplant,Medical care,trasplante,移植
-praxe,cesariana,Cuidados médicos,,,cesarean section,Medical care,cesárea,帝王切開
+bifevaso,cesariana,Cuidados médicos,bife,barriga + faca,cesarean section,Medical care,cesárea,帝王切開
 praxi,procedimento médico,Cuidados médicos,,,medical procedure,Medical care,procedimiento médico,医療処置
-praxo,sutura,Cuidados médicos,,,"suture, stitches",Medical care,sutura,縫合
+buyevolu,sutura,Cuidados médicos,buye,pele + fio,"suture, stitches",Medical care,sutura,縫合
 praxu,curativo,Cuidados médicos,,,"bandage, dressing",Medical care,vendaje,包帯、ガーゼ
-prexa,"terapia intensiva, UTI",Cuidados médicos,,,"intensive care, ICU",Medical care,"terapia intensiva, UCI",集中治療
+birodumo,"terapia intensiva, UTI",Cuidados médicos,biro,vida + quarto,"intensive care, ICU",Medical care,"terapia intensiva, UCI",集中治療
 prexe,internação,Cuidados médicos,,,hospitalization,Medical care,hospitalización,入院
-prexi,atendimento médico,Cuidados médicos,,,medical care,Medical care,atención médica,医療
+berivimo,atendimento médico,Cuidados médicos,beri,médico + trabalho,medical care,Medical care,atención médica,医療
 prexo,repouso,Cuidados médicos,,,bed rest,Medical care,reposo,安静
-prexu,alta médica,Cuidados médicos,,,discharge (from hospital),Medical care,alta médica,退院
+diyedesi,alta médica,Cuidados médicos,diye,hospital + porta,discharge (from hospital),Medical care,alta médica,退院
 prixa,injeção,Cuidados médicos,,,injection,Medical care,inyección,注射
 prede,soro,Cuidados médicos,,,"IV drip, serum",Medical care,suero,点滴、生理食塩水
 prixi,dose,Cuidados médicos,,,dose,Medical care,dosis,服用量
-prixo,comprimido,Cuidados médicos,,,"pill, tablet",Medical care,"comprimido, pastilla",錠剤
+buregeba,comprimido,Cuidados médicos,bure,remédio + bola,"pill, tablet",Medical care,"comprimido, pastilla",錠剤
 prixu,pomada,Cuidados médicos,,,ointment,Medical care,pomada,軟膏
 praka,antibiótico,Cuidados médicos,,,antibiotic,Medical care,antibiótico,抗生物質
 proxe,anti-inflamatório,Cuidados médicos,,,anti-inflammatory,Medical care,antiinflamatorio,抗炎症薬
-proxi,princípio ativo,Cuidados médicos,,,active ingredient,Medical care,principio activo,有効成分
+bureleza,princípio ativo,Cuidados médicos,bure,remédio + espírito,active ingredient,Medical care,principio activo,有効成分
 proxo,analgésico,Cuidados médicos,,,painkiller,Medical care,analgésico,鎮痛剤
-proxu,placebo,Cuidados médicos,,,placebo,Medical care,placebo,偽薬
+promubure,placebo,Cuidados médicos,promu,açúcar + remédio,placebo,Medical care,placebo,偽薬
 pruxa,ressonância magnética,Cuidados médicos,,,MRI,Medical care,resonancia magnética,MRI検査
-pruxe,tomografia,Cuidados médicos,,,CT scan,Medical care,tomografía,CT検査
+besusike,tomografia,Cuidados médicos,besu,corpo + foto,CT scan,Medical care,tomografía,CT検査
 pruxi,exame de imagem,Cuidados médicos,,,imaging exam,Medical care,examen de imagen,画像検査
-pruxo,raio X,Cuidados médicos,,,X-ray,Medical care,"rayos X, radiografía",レントゲン
+bayosike,raio X,Cuidados médicos,bayo,osso + foto,X-ray,Medical care,"rayos X, radiografía",レントゲン
 pruxu,ultrassom,Cuidados médicos,,,ultrasound,Medical care,ultrasonido,超音波検査
 vaya,bisturi,Equipamento de saúde,,,scalpel,Health equipment,bisturí,メス（手術の）
 vaye,seringa,Equipamento de saúde,,,syringe,Health equipment,jeringa,注射器
@@ -3683,14 +3683,14 @@ veye,cadeira de rodas,Equipamento de saúde,,,wheelchair,Health equipment,silla 
 veyo,muleta,Equipamento de saúde,,,crutch,Health equipment,muleta,松葉づえ
 vuyu,bengala,Equipamento de saúde,,,"cane, walking stick",Health equipment,bastón,つえ
 beyadave,artéria,Fluidos do corpo,beya,sangue + caminho,artery,Bodily fluids,arteria,動脈
-beyi,vaso sanguíneo,Fluidos do corpo,,,blood vessel,Bodily fluids,vaso sanguíneo,血管
-beyu,capilar,Fluidos do corpo,,,capillary,Bodily fluids,capilar,毛細血管
+beyadevi,vaso sanguíneo,Fluidos do corpo,beya,sangue + rua,blood vessel,Bodily fluids,vaso sanguíneo,血管
+beyavolu,capilar,Fluidos do corpo,beya,sangue + fio,capillary,Bodily fluids,capilar,毛細血管
 biya,leite materno,Fluidos do corpo,,,breast milk,Bodily fluids,leche materna,母乳
-biye,sêmen,Fluidos do corpo,,,semen,Bodily fluids,semen,精液
+buteprulo,sêmen,Fluidos do corpo,bute,homem + semente,semen,Bodily fluids,semen,精液
 beyo,urina,Fluidos do corpo,,,urine,Bodily fluids,orina,尿
 biyu,fezes,Fluidos do corpo,,,feces,Bodily fluids,heces,便
 bafa,testa,Aparência,,,forehead,Looks,frente (de la cara),額
-bafe,sobrancelha,Aparência,,,eyebrow,Looks,ceja,眉
+bofe,sobrancelha,Aparência,,,eyebrow,Looks,ceja,眉
 befo,bochecha,Aparência,,,cheek,Looks,mejilla,頬
 bifa,nuca,Corpo,,,nape,Body,nuca,うなじ
 bado,garganta,Corpo por dentro,,,throat,Inside the body,garganta,のど
@@ -3706,35 +3706,35 @@ yuru,melatonina,Hormônios,,,melatonin,Hormones,melatonina,メラトニン
 biha,morder,Ações do corpo,,,to bite,Actions of the body,morder,かむ
 bebe,mastigar,Ações do corpo,,,to chew,Actions of the body,masticar,そしゃくする
 bihi,engolir,Ações do corpo,,,to swallow,Actions of the body,tragar,飲み込む
-biho,chupar,Ações do corpo,,,to suck,Actions of the body,chupar,吸う
+baseplirfa,chupar,Ações do corpo,base,boca + puxar,to suck,Actions of the body,chupar,吸う
 bihu,lamber,Ações do corpo,,,to lick,Actions of the body,lamer,なめる
-boha,arranhar,Ações do corpo,,,to scratch,Actions of the body,arañar,ひっかく
+boxuplirba,arranhar,Ações do corpo,boxu,dedo + machucar,to scratch,Actions of the body,arañar,ひっかく
 bohe,beliscar,Ações do corpo,,,to pinch,Actions of the body,pellizcar,つねる
-bohi,esfregar,Ações do corpo,,,"to rub, to scrub",Actions of the body,frotar,こする
+busoplirgi,esfregar,Ações do corpo,buso,mão + desgastar,"to rub, to scrub",Actions of the body,frotar,こする
 boho,fazer cócegas,Ações do corpo,,,to tickle,Actions of the body,hacer cosquillas,くすぐる
-bekivi,diagnosticar,Medicina,beki,,to diagnose,Medicine,diagnosticar,診断する
+behakohivi,diagnosticar,Medicina,beha,doença + nome + ação,to diagnose,Medicine,diagnosticar,診断する
 bekovi,receitar,Medicina,beko,,to prescribe,Medicine,recetar,処方する
 buruvi,"operar, em cirurgia",Saúde,buru,,to operate (surgery),Health,operar (en cirugía),手術する
 prexevi,internar,Cuidados médicos,prexe,,to hospitalize,Medical care,"internar, hospitalizar",入院させる
 prixavi,injetar,Cuidados médicos,prixa,,to inject,Medical care,inyectar,注射する
 burevi,medicar,Saúde,bure,,to medicate,Health,medicar,薬を与える
-beruvi,vacinar,Saúde,beru,,"to vaccinate, vaccination",Health,vacunar,予防接種をする
+bekaburevi,vacinar,Saúde,beka,vírus + remédio + ação,"to vaccinate, vaccination",Health,vacunar,予防接種をする
 berevi,"tratar, um doente",Saúde,bere,,to treat (a patient),Health,tratar (a un enfermo),治療する
 borevi,infectar,Saúde,bore,,to infect,Health,infectar,感染させる
-prihevi,inchar,Sintomas,prihe,,to swell,Symptoms,hincharse,腫れる
-prohavi,vomitar,Sintomas,proha,,to vomit,Symptoms,vomitar,吐く（食べた物を）
+buyegebavi,inchar,Sintomas,buye,pele + bola + ação,to swell,Symptoms,hincharse,腫れる
+bodaplisa,vomitar,Sintomas,boda,estômago + sair,to vomit,Symptoms,vomitar,吐く（食べた物を）
 praxavi,transplantar,Cuidados médicos,praxa,,to transplant,Medical care,trasplantar,移植する（臓器を）
-praxovi,suturar,Cuidados médicos,praxo,,to suture,Medical care,suturar,傷を縫う
+buyevoluvi,suturar,Cuidados médicos,buye,pele + fio + ação,to suture,Medical care,suturar,傷を縫う
 biyavi,amamentar,Fluidos do corpo,biya,,to breastfeed,Bodily fluids,amamantar,授乳する
 baruvi,desmaiar,Saúde,baru,,to faint,Health,desmayarse,気を失う
 bayuvi,cuspir,Fluidos do corpo,bayu,,to spit,Bodily fluids,escupir,つばを吐く
 boyo,suar,Ações dos fluidos,,,to sweat,Actions of fluids,sudar,汗をかく
-bayevi,lacrimejar,Fluidos do corpo,baye,,to water (eyes),Bodily fluids,lagrimear,涙ぐむ
+bayavi,lacrimejar,Fluidos do corpo,baya,lágrima + ação,to water (eyes),Bodily fluids,lagrimear,涙ぐむ
 prorevi,luxar,Doenças,prore,,to dislocate,Diseases,luxar,脱臼する
-proravi,fraturar,Doenças,prora,,to fracture,Diseases,fracturar,骨を折る
+bayopluvi,fraturar,Doenças,bayo,osso + quebrar,to fracture,Diseases,fracturar,骨を折る
 berebi,paciente,Saúde,bere,,patient,Health,paciente,患者
 badebihe,estetoscópio,Corpo por dentro,bade,coração + ouvido,stethoscope,Inside the body,estetoscopio,聴診器
-diyo,consultório,Cuidados médicos,,,doctor's office,Medical care,consultorio,診察室、医院
+beridumo,consultório,Cuidados médicos,beri,médico + quarto,doctor's office,Medical care,consultorio,診察室、医院
 doye,pronto-socorro,Desastres,,,emergency room,Disasters,sala de urgencias,救急外来
 badeberi,cardiologista,Expressão,bade,coração + médico,cardiologist,Expressions,cardiólogo,心臓の専門医
 botuberi,pediatra,Expressão,botu,criança + médico,pediatrician,Expressions,pediatra,小児科医
@@ -4821,27 +4821,26 @@ velava,laçar,Objetos,vela,grande ação de corda,to lasso,Objects,enlazar,投�
 presisu,ração,Comida,presi,pequeno objeto de comida,animal feed,Food,pienso,飼料、えさ
 daxe,fazenda,No campo,,,farm,In the country,"hacienda, granja",大農園
 dixi,"estrebaria, estábulo",No campo,,,stable (for horses),In the country,"establo, caballeriza",馬小屋
-bexa,crespo,"Corpo, pelos e cabelo",,,frizzy,Body hair,cabello crespo,縮れ毛の
+boxo,crespo,"Corpo, pelos e cabelo",,,frizzy,Body hair,cabello crespo,縮れ毛の
 bexe,cacheado,"Corpo, pelos e cabelo",,,curly,Body hair,rizado,巻き毛の
 bexo,ondulado,"Corpo, pelos e cabelo",,,wavy,Body hair,ondulado,波状の
 buxa,coque,"Corpo, pelos e cabelo",,,bun (hair),Body hair,moño,お団子（髪型）
-buxe,trança,"Corpo, pelos e cabelo",,,braid,Body hair,trenza,三つ編み
-buxo,franja,"Corpo, pelos e cabelo",,,bangs,Body hair,flequillo,前髪
+bixa,trança,"Corpo, pelos e cabelo",,,braid,Body hair,trenza,三つ編み
+bixu,franja,"Corpo, pelos e cabelo",,,bangs,Body hair,flequillo,前髪
 buxu,careca,"Corpo, pelos e cabelo",,,"bald spot, bald",Body hair,"calva, calvo",はげ
-prube,depilação,Cuidado,,,hair removal,Personal care,depilación,脱毛
+bexipludi,"depilar, depilação",Cuidado,bexi,cabelo + perder,"to remove body hair, hair removal",Personal care,"depilar, depilación",脱毛する、脱毛
 prubi,tratamento de beleza,Cuidado,,,beauty treatment,Personal care,tratamiento de belleza,美容の手入れ
-prabovi,pentear,Cuidado,prabo,,to comb,Personal care,peinar,髪をとかす
+prebovi,pentear,Cuidado,prebo,pente + ação,to comb,Personal care,peinar,髪をとかす
 baxuvi,barbear,Cuidado,baxu,,to shave,Personal care,afeitar,ひげをそる
 prabuvi,maquiar,Cuidado,prabu,,to put on makeup,Personal care,maquillar,化粧する
-prubevi,depilar,Cuidado,prube,,"to remove hair, to wax",Personal care,depilar,脱毛する
-prabobi,"cabeleireiro, cabeleireira",Cuidado,prabo,,hairdresser,Personal care,"peluquero, peluquera",美容師
+bexibi,"cabeleireiro, cabeleireira",Cuidado,bexi,cabelo + pessoa,hairdresser,Personal care,"peluquero, peluquera",美容師
 baxubi,barbeiro,Cuidado,baxu,,barber,Personal care,barbero,理髪師
-probubi,manicure,Cuidado,probu,,manicurist,Personal care,manicurista,ネイリスト
+boxuprikobi,manicure,Cuidado,boxu,dedo + cor + pessoa,manicurist,Personal care,manicurista,ネイリスト
 akirudi,salão de beleza,Aparência,akiru,lugar de beleza,beauty salon,Looks,salón de belleza,美容院
 baxudi,barbearia,Cuidado,baxu,lugar de barba,barbershop,Personal care,barbería,床屋
 voye,"barbeador, gilete, lâmina de barbear","Ação e relação, forma e limite",,,"razor, razor blade","Action and relation, form and limit","rasuradora, hoja de afeitar",かみそり
-baxo,bigode,"Corpo, pelos e cabelo",,,mustache,Body hair,bigote,口ひげ
-baxe,cílio,"Corpo, pelos e cabelo",,,eyelash,Body hair,pestaña,まつげ
+baxa,bigode,"Corpo, pelos e cabelo",,,mustache,Body hair,bigote,口ひげ
+bixi,cílio,"Corpo, pelos e cabelo",,,eyelash,Body hair,pestaña,まつげ
 befisu,ruga,Aparência,befi,pequeno objeto de rosto,wrinkle,Looks,arruga,しわ（顔の）
 befiso,"espinha, acne",Aparência,befi,objeto do rosto,"pimple, acne",Looks,"espinilla, grano, acné",にきび
 bexise,"xampu, shampoo",Cabelo,bexi,objeto de cabelo,shampoo,Hair,champú,シャンプー
@@ -4881,7 +4880,7 @@ afahi,sinônimo,"Ação e relação, comparação",afa,som ou saber de parecido 
 ufahi,antônimo,"Ação e relação, comparação",ufa,som ou saber de oposto,antonym,"Action and relation, comparison",antónimo,反意語、対義語
 uruhi,metáfora,"Ação e relação, vida e estado",uru,som ou saber de parecer,metaphor,"Action and relation, life and state",metáfora,たとえ、比喩
 prekuhi,rima,Sentidos,preku,som ou saber de som,rhyme,Senses,rima,韻、脚韻
-begi,punho,Corpo,,,fist,Body,puño,こぶし
+bege,punho,Corpo,,,fist,Body,puño,こぶし
 enine,desigualdade,Palíndromos,,sobrar e faltar,inequality,Palindromes,desigualdad,不平等
 nesobi,casal,Medida,neso,pessoa de dupla,couple,Measure,pareja (de novios o esposos),カップル、夫婦（二人組）
 duheva,marinha,Natureza,duhe,grande ação de mar,navy,Nature,"marina, armada",海軍
@@ -4969,7 +4968,7 @@ ve lome,carinhoso,Expressão,,com carinho,affectionate,Expressions,cariñoso,愛
 axixu,compassivo,"Contrários, emoção e jeito",,,compassionate,"Opposites, emotion and manner",compasivo,情け深い
 ve obire,aliviado,Expressão,,com alívio,relieved,Expressions,aliviado,ほっとした
 ve vuro,assustado,Expressão,,com susto,scared,Expressions,asustado,びっくりした、おびえた
-ve buko,estressado,Expressão,,com estresse,stressed,Expressions,estresado,ストレスのたまった
+ve bibenesu,estressado,Expressão,,com estresse,stressed,Expressions,estresado,ストレスのたまった
 ve mavu,submisso,Expressão,,com submissão,submissive,Expressions,sumiso,従順な
 ve mova,dominador,Expressão,,com domínio,domineering,Expressions,dominante (persona),支配的な
 ve goka,talentoso,Expressão,,com talento,talented,Expressions,talentoso,才能のある
@@ -5106,7 +5105,7 @@ duheri,água-viva,Natureza,duhe,vida de mar,jellyfish,Nature,medusa,くらげ
 prudo,salmão,Cores,,,salmon,Colors,salmón,さけ、サーモン
 prudu,sardinha,Objetos,,,sardine,Objects,sardina,いわし
 dihoru,lagartixa,Casa,diho,pequena vida de parede,gecko,House,"lagartija de pared, gecko",やもり
-bepu,garra,Corpo,,,claw,Body,garra,かぎ爪
+bipu,garra,Corpo,,,claw,Body,garra,かぎ爪
 bopa,chifre,Corpo,,,horn,Body,cuerno,角（つの）
 bapu,bico de ave,Corpo,,,beak,Body,pico de ave,くちばし
 bapi,focinho,Corpo,,,snout,Body,hocico,鼻先（動物の）
@@ -6426,7 +6425,7 @@ gami,turismo,Lazer,,,tourism,Leisure,turismo,観光
 gome,excursão,Lazer,,,excursion,Leisure,excursión,遠足、小旅行
 guvi,meta,Processo,,,"goal, target",Process,meta,目標
 goki,aptidão,Execução,,,aptitude,Performance of tasks,aptitud,適性
-bifo,lombar,Corpo,,,lower back,Body,zona lumbar,腰（後ろ側）
+bafosodi,lombar,Corpo,bafo,costas + ponta,lower back,Body,zona lumbar,腰（後ろ側）
 bifu,"nádega, bunda",Corpo,,,"buttock, bottom",Body,"nalga, trasero",お尻
 bode,bexiga,Corpo por dentro,,,bladder,Inside the body,vejiga,膀胱
 befe,bisavó,Família,,,great-grandmother,Family,bisabuela,曽祖母
@@ -7824,7 +7823,7 @@ pefu,detergente,Casa,,,"dish soap, detergent",House,"detergente, lavavajillas",�
 vasusi,tampa,Objetos,vasu,objeto de lata,lid,Objects,tapa,ふた
 vahosi,rolha,Objetos,vaho,objeto de garrafa,cork,Objects,corcho,コルク栓
 propuri,"salsinha, salsa",Comida,propu,ser vivo de rúcula,parsley,Food,perejil,パセリ
-bavori,manjericão,Comida,bavo,ser vivo de cheirar,basil,Food,albahaca,バジル
+buvuri,manjericão,Comida,buvu,cheirar + vida,basil,Food,albahaca,バジル
 propi,espinafre,Verduras,,,spinach,Vegetables,espinaca,ほうれん草
 properi,brócolis,Verduras,prope,ser vivo de repolho,broccoli,Vegetables,brócoli,ブロッコリー
 propori,"aipo, salsão",Verduras,propo,ser vivo de alface,celery,Vegetables,apio,セロリ
@@ -7873,13 +7872,13 @@ afrisi,remo,Viagem,afri,objeto de empurrar,"oar, paddle",Travel,remo,オール�
 vaduvi,remar,Viagem,vadu,ação de canoa,to row,Travel,remar,こぐ
 vezahi,sirene,Som e música,veza,som de ambulância,siren,Sound and music,sirena de alarma,サイレン
 laxudi,cassino,Casas públicas,laxu,lugar de aposta,casino,Public buildings,casino,カジノ
-prohu,"prisão de ventre, intestino preso",Sintomas,,,constipation,Symptoms,estreñimiento,便秘
+bifehoma,"prisão de ventre, intestino preso",Sintomas,bife,barriga + prisão,constipation,Symptoms,estreñimiento,便秘
 bivuhi,asma,Doenças,bivu,som de respirar,asthma,Diseases,asma,ぜんそく
 okesi,aparelho auditivo,Equipamento de saúde,,,hearing aid,Health equipment,audífono (para oír),補聴器
 betasi,fralda,Cuidado,beta,objeto de bebê,diaper,Personal care,pañal,おむつ
-bihosi,chupeta,Cuidado,biho,objeto de chupar,pacifier,Personal care,chupete,おしゃぶり
+betapema,chupeta,Cuidado,beta,bebê + borracha,pacifier,Personal care,chupete,おしゃぶり
 biyasi,mamadeira,Cuidado,biya,objeto de leite materno,baby bottle,Personal care,"biberón, mamadera",哺乳瓶
-bago,gengiva,Corpo por dentro,,,gums (of the mouth),Inside the body,encía,歯ぐき
+bedubuye,gengiva,Corpo por dentro,bedu,dente + pele,gums (of the mouth),Inside the body,encía,歯ぐき
 bifedi,umbigo,Corpo,bife,lugar de barriga,"navel, belly button",Body,ombligo,へそ
 bihihi,soluço,Sintomas,bihi,som de engolir,hiccup,Symptoms,hipo,しゃっくり
 buyesu,verruga,Sintomas,buye,pequeno objeto de pele,wart,Symptoms,verruga,いぼ
@@ -7909,12 +7908,12 @@ vunari,pavão,Bichos do mato,vuna,ser vivo de roupa colorida,peacock,Wild animal
 bovari,ema,Bichos do mato,bova,ser vivo de correr,rhea,Wild animals,ñandú,レア（鳥）
 bovori,bicho-preguiça,Bichos do mato,bovo,ser vivo de andar devagar,sloth,Wild animals,oso perezoso,ナマケモノ（動物）
 bihari,piranha,Bichos do mato,biha,ser vivo de morder,piranha,Wild animals,piraña,ピラニア
-bosuru,centopeia,Insetos,bise,,centipede,Insects,ciempiés,ムカデ
+biseprotu,centopeia,Insetos,bise,pé + inseto,centipede,Insects,ciempiés,ムカデ
 pebudi,casulo,Insetos,pebu,lugar de seda,cocoon,Insects,capullo (de insecto),繭
 prufuri,bordo (a árvore),Plantas,prufu,ser vivo de calda,maple,Plants,arce,カエデ
 vasiri,tulipa,Plantas,vasi,ser vivo de xícara,tulip,Plants,tulipán,チューリップ
 prelo,lírio,Plantas,,,lily,Plants,"lirio, azucena",ユリ
-bosusa,casco (de animal),Animais,bosu,grande objeto de dedo do pé,hoof,Animals,"pezuña, casco de animal",ひづめ
+prodabise,casco (de animal),Animais,proda,animal + pé,hoof,Animals,"pezuña, casco de animal",ひづめ
 sapesi,ozônio,Gases e metais,sape,objeto de oxigênio,ozone,Gases and metals,ozono,オゾン
 busovi,"apertar a mão, aperto de mão",Convivência,buso,ação de mão,"to shake hands, handshake",Living together,"dar la mano, apretón de manos",握手する、握手
 bosihi,"piscar o olho, piscadela",Ações do corpo,bosi,som de olho,"to wink, wink",Actions of the body,"guiñar el ojo, guiño",ウインクする、ウインク
@@ -7986,11 +7985,11 @@ safusu,sarda,Aparência,safu,pequeno objeto de marrom,freckle,Looks,peca,そば�
 bexipano,caspa,Sintomas,bexi,cabelo + pó,dandruff,Symptoms,caspa,ふけ
 uvina huko,"voz rouca, rouco",Sintomas,,,"hoarse voice, hoarse",Symptoms,"voz ronca, ronco",しわがれ声
 boge,panturrilha,Corpo,,,calf of the leg,Body,pantorrilla,ふくらはぎ
-bega,"axila, sovaco",Corpo,,,armpit,Body,axila,わきの下
+bohuyudo,"axila, sovaco",Corpo,bohu,braço + buraco,armpit,Body,axila,わきの下
 basadi,virilha,Corpo,basa,lugar de quadril,groin,Body,ingle,股のつけ根
 bagi,narina,Corpo,,,nostril,Body,fosa nasal,鼻の穴
 baga,pálpebra,Corpo,,,eyelid,Body,párpado,まぶた
-bage,pupila (do olho),Corpo,,,pupil of the eye,Body,pupila,瞳孔
+bosisipe,pupila (do olho),Corpo,bosi,olho + círculo,pupil of the eye,Body,pupila,瞳孔
 buge,coluna vertebral,Corpo,,,"spine, backbone",Body,"columna vertebral, espina dorsal",背骨
 bego,palma da mão,Corpo,,,"palm of the hand, palm",Body,palma de la mano,手のひら
 buyesi,calo,Sintomas,buye,objeto de pele,callus,Symptoms,callo,皮膚のたこ
@@ -8010,7 +8009,7 @@ prolisu,pólen,Plantas,proli,pequeno objeto de flor,pollen,Plants,polen,花粉
 pralasu,bolota (do carvalho),Plantas,prala,,acorn,Plants,bellota,どんぐり
 pralisi,pinha,Plantas,prali,objeto de pinheiro,pinecone,Plants,piña de pino,松ぼっくり
 protutu,larva,Insetos,protu,,larva,Insects,larva,幼虫
-bihoru,sanguessuga,Bichos do mato,biho,pequeno ser vivo de chupar,leech,Wild animals,sanguijuela,ヒル（動物）
+beyaproda,sanguessuga,Bichos do mato,beya,sangue + animal,leech,Wild animals,sanguijuela,ヒル（動物）
 vikori,enguia,Bichos do mato,viko,ser vivo de eletricidade,eel,Wild animals,anguila,うなぎ
 praferi,bacalhau,Bichos do mato,prafe,ser vivo de sal,cod,Wild animals,bacalao,タラ（魚）
 durori,truta,Bichos do mato,duro,ser vivo de riacho,trout,Wild animals,trucha,マス（魚）
@@ -8127,7 +8126,7 @@ ulipa,escorregadio,"Contrários, forma e matéria",,,slippery,"Opposites, form a
 ve pote,enferrujado,Condição das coisas,,,rusty,Condition of things,oxidado,さびた
 ve pano,empoeirado,Condição das coisas,,,dusty,Condition of things,polvoriento,ほこりっぽい
 ve miva,mandão,Temperamento,,,bossy,Temperament,mandón,いばった
-behubi,"resmungão, ranzinza",Temperamento,behu,pessoa de resmungar,"grumpy person, grumpy",Temperament,"gruñón, cascarrabias",気難しい人
+hukoplilgibi,"resmungão, ranzinza",Temperamento,huko,voz + reclamar + pessoa,"grumpy person, grumpy",Temperament,"gruñón, cascarrabias",気難しい人
 pa olu buso,ambidestro,Como a pessoa está,,,ambidextrous,How a person is,ambidiestro,両利きの
 obixo,destro,"Contrários, sem grau",,,right-handed,"Opposites, without degree",diestro,右利きの
 oxibo,canhoto,"Contrários, sem grau",,,left-handed,"Opposites, without degree",zurdo,左利きの
@@ -8215,7 +8214,7 @@ gusa,boliche,Esporte,,,bowling,Sport,"bolos, boliche",ボウリング
 gusi,tiro ao alvo,Esporte,,,target shooting,Sport,tiro al blanco,射的
 guso,dardos,Esporte,,,darts,Sport,dardos,ダーツ
 verovi,"esgrimir, esgrima",Esportes,vero,ação de espada,"to fence, fencing",Sports,"esgrimir, esgrima",フェンシングをする、フェンシング
-bazevi,"fazer acrobacia, acrobacia",Esportes,baze,ação de jogar para o alto,"to do acrobatics, acrobatics",Sports,"hacer acrobacias, acrobacia",曲芸をする、曲芸
+buzavi,"fazer acrobacia, acrobacia",Esportes,buza,jogar para o alto + ação,"to do acrobatics, acrobatics",Sports,"hacer acrobacias, acrobacia",曲芸をする、曲芸
 besugube,ginástica olímpica,Esportes,besu,corpo + esporte,gymnastics,Sports,gimnasia artística,体操競技
 nesugube,levantamento de peso,Esportes,nesu,peso + esporte,weightlifting,Sports,levantamiento de pesas,重量挙げ
 veravi,"atirar com arco, tiro com arco",Esportes,vera,ação de arco de atirar,"to shoot a bow, archery",Sports,"tirar con arco, tiro con arco",弓を射る、アーチェリー
@@ -8332,9 +8331,9 @@ hukokiso,"mensagem de voz, correio de voz",Mundo digital,huko,voz + carta,"voice
 usiba kaxi,modo escuro,Mundo digital,,,dark mode,Digital world,modo oscuro,ダークモード
 kili pa veda,modo avião,Mundo digital,,,airplane mode,Digital world,modo avión,機内モード
 beyapule,colesterol,Medicina,beya,sangue + óleo,cholesterol,Medicine,colesterol,コレステロール
-bike,miopia,Medicina,,,nearsightedness,Medicine,miopía,近視
+apebosi,miopia,Medicina,ape,perto de + olho,nearsightedness,Medicine,miopía,近視
 biku,daltonismo,Medicina,,,color blindness,Medicine,daltonismo,色覚異常
-ve bike,míope,Como a pessoa está,,,nearsighted,How a person is,miope,近視の
+ve apebosi,míope,Como a pessoa está,,,nearsighted,How a person is,miope,近視の
 ve biku,daltônico,Como a pessoa está,,,colorblind,How a person is,daltónico,色覚異常の
 bayobeha,artrite,Doenças,bayo,osso + doença,arthritis,Diseases,artritis,関節炎
 bodabeha,gastrite,Doenças,boda,estômago + doença,gastritis,Diseases,gastritis,胃炎
@@ -8364,7 +8363,7 @@ vehi pa liri,"camisinha, preservativo",Cuidado,,,condom,Personal care,"condón, 
 buyepilosi,desodorante,Cuidado,buyepilo,objeto de suor,deodorant,Personal care,desodorante,デオドラント
 durepovi,protetor solar,Cuidado,dure,sol + cera,sunscreen,Personal care,"protector solar, bloqueador solar",日焼け止め
 boxuvaso,cortador de unha,Cuidado,boxu,dedo + faca,"nail clipper, nail clippers",Personal care,cortaúñas,爪切り
-voyi,pinça,Cuidado,,,tweezers,Personal care,pinzas,ピンセット
+bexivavo,pinça,Cuidado,bexi,cabelo + ferramenta,tweezers,Personal care,pinzas,ピンセット
 befivosu,barbeador elétrico,Cuidado,befi,rosto + máquina,"electric shaver, shaver",Personal care,"afeitadora eléctrica, afeitadora",電気かみそり
 ulila komu,pesadelo,Mente,,,nightmare,Mind,pesadilla,悪夢
 vuse pa prusu,colher de chá,Porções,,,teaspoon,Portions,cucharadita,小さじ、ティースプーン

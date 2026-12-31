@@ -36,7 +36,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *ulila* | espeluznante, que asusta |
 | *amizu* | querido, cariño por alguien |
 | *lome* | cariño |
-| *bevu* | abrazar |
+| *bohuplefri* | abrazar |
 | *loma* | beso |
 | *alilusi* | peluche, animalito de peluche |
 | *prixetu* | gatito |

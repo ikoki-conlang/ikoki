@@ -164,7 +164,7 @@
 | Beta pri boye. | 赤ちゃんが泣いています。 |
 | Aifu bim betasi. | おむつを替えてください。 |
 | Eti to aifu. Bi mi biyasi. | もう替えました。哺乳瓶がほしいのです。 |
-| Bihosi to izu zes dosu. | おしゃぶりが床に落ちました。 |
+| Betapema to izu zes dosu. | おしゃぶりが床に落ちました。 |
 | Uku bi eti basivi? | もうはいはいしますか？ |
 | Ha, la uzita bi to akri ehehu. | はい、それに昨日くすくす笑いました。 |
 
@@ -304,7 +304,7 @@
 | Bam belu gi vebubi, la bam bulo gi evibi. | 父は靴職人で、兄はライフガードです。 |
 | To mi gi kubabi. | 私はコメディアンになりたかったです。 |
 | Uku be gi ve tesi? | あなたは時間を守りますか？ |
-| Ha, lo bam voma gi behubi. | はい、でも上司は気難しい人です。 |
+| Ha, lo bam voma gi hukoplilgibi. | はい、でも上司は気難しい人です。 |
 
 ## 荷造り
 
