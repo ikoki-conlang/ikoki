@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 ## Definición
 
@@ -18,11 +18,11 @@ El mismo orden vale para cualquier cantidad. A queda del lado de lo más grande,
 
 | Mide | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duración | *tuna* hora | *tune* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
+| duración | *tona* hora | *tene* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
 | frecuencia | *kla* siempre | *kle* con frecuencia | *kli* a veces | *klo* raramente | *klu* nunca, jamás |
 | cantidad | *na* todos | *ne* mucho | *ni* algún, algunos | *no* poco | *nu* ninguno |
 | certeza | *ha* sí | *he* creo que sí | *hi* quizás | *ho* creo que no | *hu* no |
-| tamaño | *pada* montaña | *pade* peñasco, roca | *padi* piedra | *pado* cascajo | *padu* arena |
+| tamaño | *podu* montaña | *pade* peñasco, roca | *pudo* piedra | *pado* cascajo | *puyo* arena |
 | sentimiento | *gla* amar | *gle* gustar de | *gli* ser indiferente a | *glo* no gustar de | *glu* odiar |
 
 ## Propiedades
@@ -33,7 +33,7 @@ Cada vocal está a un escalón de la siguiente. Si una familia no tiene una pala
 
 ### El centro es el nombre general
 
-I es la palabra simple: el nombre general del grupo o su caso más típico. *Pasi*, metal, es el centro de oro, plata, cobre y hierro.
+I es la palabra simple: el nombre general del grupo o su caso más típico. *Paso*, metal, es el centro de oro, plata, cobre y hierro.
 
 ### U es el mínimo, no lo contrario
 
@@ -46,17 +46,17 @@ En las palabras de gramática de una sílaba, donde no cabe un espejo, los extre
 | Tipo de palabra | Vocal que mide | Ejemplo |
 |---|---|---|
 | una sílaba | la única | *kla* … *klu* |
-| dos sílabas | la última | *tuna* … *tunu* |
+| dos sílabas | la última | *tona* … *tunu* |
 | cualidad con contrario | la del medio | *amaru* … *amuru* |
 | raíz y terminación | la terminación | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeño |
 
-En las palabras de dos sílabas la primera vocal también trabaja. Separa las filas de una familia, y en algunas familias es una clave. En la ropa, por ejemplo, baja por el cuerpo: *vabi* sombrero, *vebi* guante, *vibi* ropa, *vobi* pantalón, *vubi* zapato.
+En las palabras de dos sílabas la primera vocal también trabaja. Separa las filas de una familia, y en algunas familias es una clave. En la ropa, por ejemplo, baja por el cuerpo: *vaba* casco, *veba* bufanda, *viba* abrigo, *voba* vestido, *vuba* bota. En los 300 ladrillos las vocales no miden.
 
 ## La escala completa: dos ejemplos
 
 ### Agua, del chorro a la gotita
 
-| *pila* | *pile* | *pili* | *pilo* | *pilu* |
+| *pila* | *pile* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | borbotón | chorro | agua | gota | gotita |
 

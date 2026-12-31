@@ -12,10 +12,10 @@ Sentences inside sentences, unreal conditions and causes.
 
 | Ikoki | English |
 |---|---|
-| beto vi to bri beta | the man who saw the woman |
-| beto vi beta to bri | the man that the woman saw |
-| beta vi ba to eko po bi | the woman I spoke with |
-| disi ki ba to ari | the house where I was born |
+| bute vi to bri boti | the man who saw the woman |
+| bute vi boti to bri | the man that the woman saw |
+| boti vi ba to eko po bi | the woman I spoke with |
+| diso ki ba to ari | the house where I was born |
 
 ## What someone knows, says or wants
 
@@ -31,8 +31,8 @@ Sentences inside sentences, unreal conditions and causes.
 
 | Ikoki | English |
 |---|---|
-| Li teli izu, ba ge pi disi. | If it rains, I stay home. |
-| Li dro kre name, ba dro vidivi. | If I had money, I would travel. |
+| Li telu izu, ba ge pi diso. | If it rains, I stay home. |
+| Li dro kre name, ba dro vadevi. | If I had money, I would travel. |
 
 ## Making someone do something
 
@@ -55,4 +55,4 @@ If someone did it, that person is the subject. If nobody is named, use *nim*, so
 | Ikoki | English |
 |---|---|
 | Nim to aili ba. | I was hired. |
-| Dusi gi oviso. | The door is closed. |
+| Desi gi oviso. | The door is closed. |

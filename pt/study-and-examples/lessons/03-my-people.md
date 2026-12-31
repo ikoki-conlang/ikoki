@@ -16,15 +16,15 @@
 | *ka* | quem |
 | *kre* | ter, possuir |
 | *pa* | de |
-| *bela* | mãe |
-| *belo* | pai |
+| *bale* | mãe |
+| *belu* | pai |
 | *bila* | irmã |
-| *bilo* | irmão |
-| *boti* | criança |
-| *pride* | cachorro |
-| *prido* | gato |
-| *vide* | carro |
-| *disi* | casa |
+| *bulo* | irmão |
+| *botu* | criança |
+| *prazo* | cachorro |
+| *prixe* | gato |
+| *vido* | carro |
+| *diso* | casa |
 | *uno* | um, uma |
 | *uni* | dois |
 | *une* | três |
@@ -35,36 +35,36 @@
 
 ***Bi* é ele e ela.** Vale para quem tem vontade própria: pessoas, animais, espíritos. ***Di* é para as coisas.**
 
-**Não há final de plural.** O número diz: *uni bilo*, dois irmãos. Sem nada, entende-se um: *Kre pride*, eu tenho um cachorro.
+**Não há final de plural.** O número diz: *uni bulo*, dois irmãos. Sem nada, entende-se um: *Kre prazo*, eu tenho um cachorro.
 
-**Quem é o dono.** Com eu e você, o dono vem antes: *bam disi*, minha casa. Com um nome ou uma pessoa, é coisa + *pa* + dono: *vide pa belo*, o carro do pai.
+**Quem é o dono.** Com eu e você, o dono vem antes: *bam diso*, minha casa. Com um nome ou uma pessoa, é coisa + *pa* + dono: *vido pa belu*, o carro do pai.
 
-**O que descreve vem antes:** *anisu disi*, uma casa grande; *bam usina prido*, meu gato pequeno.
+**O que descreve vem antes:** *anisu diso*, uma casa grande; *bam usina prixe*, meu gato pequeno.
 
 ## Leia em voz alta
 
 | ikoki | Português |
 |---|---|
-| Kre uni bilo. | Eu tenho dois irmãos. |
-| Uku kre pride? | Você tem cachorro? |
+| Kre uni bulo. | Eu tenho dois irmãos. |
+| Uku kre prazo? | Você tem cachorro? |
 | Bi gi bam bila. | Ela é minha irmã. |
 | Ka gi bi? | Quem é ele? |
-| Bam disi gi usina. | A minha casa é pequena. |
-| Kre anisu pride. | Eu tenho um cachorro grande. |
-| Vide pa belo gi anisu. | O carro do pai é grande. |
-| Bi kre une boti. | Ela tem três filhos. |
-| Bo kre uni prido. | Eles têm dois gatos. |
+| Bam diso gi usina. | A minha casa é pequena. |
+| Kre anisu prazo. | Eu tenho um cachorro grande. |
+| Vido pa belu gi anisu. | O carro do pai é grande. |
+| Bi kre une botu. | Ela tem três filhos. |
+| Bo kre uni prixe. | Eles têm dois gatos. |
 
 ## Uma conversa
 
 | ikoki | Português |
 |---|---|
 | Ka gi bi? | Quem é ela? |
-| Bi gi bam bela. | Ela é minha mãe. |
+| Bi gi bam bale. | Ela é minha mãe. |
 | Uku kre bila? | Você tem irmã? |
-| Hu. Kre uni bilo. La be? | Não. Eu tenho dois irmãos. E você? |
-| Kre bila la prido. | Eu tenho uma irmã e um gato. |
-| Kohu pa prido gi ke? | Qual é o nome do gato? |
+| Hu. Kre uni bulo. La be? | Não. Eu tenho dois irmãos. E você? |
+| Kre bila la prixe. | Eu tenho uma irmã e um gato. |
+| Kohi pa prixe gi ke? | Qual é o nome do gato? |
 
 ## Sua vez
 
@@ -77,7 +77,7 @@ Diga em ikoki, depois abra as respostas.
 
 <details><summary>Respostas</summary>
 
-- Kre une prido.
+- Kre une prixe.
 - Bi gi bam belo.
 - Disi pa bam bela gi anisu.
 - Ka gi be?

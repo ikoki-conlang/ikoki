@@ -21,11 +21,11 @@
 | *ake* | saber |
 | *avu* | fazer |
 | *uriga* | cansado, esgotado, cansaço |
-| *teli* | chuva |
+| *telu* | chuva |
 | *izu* | cair |
 | *ge* | permanecer, ficar |
 | *pri* | em andamento (-ndo) |
-| *geri* | música |
+| *gori* | música |
 | *hi* | talvez |
 
 ## Como funciona
@@ -34,7 +34,7 @@
 
 ***Vi* liga duas frases**, como o "que": *Ake vi be gi afimu*, eu sei que você está bem. Depois de *mi*, é como se quer algo de alguém: *Mi vi be ade*, eu quero que você venha.
 
-**Diga a pessoa uma vez só.** Se a segunda metade é sobre a mesma pessoa, deixe-a de fora: *Ba gle pruse, lo hu gle prusu.*
+**Diga a pessoa uma vez só.** Se a segunda metade é sobre a mesma pessoa, deixe-a de fora: *Ba gle priso, lo hu gle prusu.*
 
 ***Pri* é a ação em andamento:** *Bi pri ire*, ela está dormindo.
 
@@ -42,15 +42,15 @@
 
 | ikoki | Português |
 |---|---|
-| Ba gle pruse, lo hu gle prusu. | Eu gosto de café, mas não gosto de chá. |
+| Ba gle priso, lo hu gle prusu. | Eu gosto de café, mas não gosto de chá. |
 | Te ire, alu gi uriga. | Eu vou dormir porque estou cansado. |
-| Li teli izu, ba ge pi disi. | Se chover, eu fico em casa. |
+| Li telu izu, ba ge pi diso. | Se chover, eu fico em casa. |
 | Mi vi be ade po ba. | Eu quero que você venha comigo. |
 | Ake vi be gi uriga. | Eu sei que você está cansado. |
 | Bi pri ire. | Ela está dormindo. |
 | Be kimo ke? | O que você acha? |
 | Ba gla be. | Eu amo você. |
-| Ba gle da geri. | Eu gosto desta música. |
+| Ba gle da gori. | Eu gosto desta música. |
 | Gi uriga, le ba te uve. | Eu estou cansado, então vou descansar. |
 
 ## Uma conversa
@@ -58,10 +58,10 @@
 | ikoki | Português |
 |---|---|
 | Uku mi isa tizi? | Você quer sair hoje? |
-| Mi, lo teli pri izu. | Quero, mas está chovendo. |
-| Le, ade pu bam disi. | Então venha para a minha casa. |
+| Mi, lo telu pri izu. | Quero, mas está chovendo. |
+| Le, ade pu bam diso. | Então venha para a minha casa. |
 | Hi. Gi uriga, alu to evu. | Talvez. Eu estou cansada porque trabalhei. |
-| Li be ade, ba te avu pruse! | Se você vier, eu vou fazer café! |
+| Li be ade, ba te avu priso! | Se você vier, eu vou fazer café! |
 | Te ade! | Eu vou! |
 
 ## Sua vez
@@ -75,7 +75,7 @@ Diga em ikoki, depois abra as respostas.
 
 <details><summary>Respostas</summary>
 
-- Ba gle prido, lo kre pride.
+- Ba gle prixe, lo kre pride.
 - Li be mi, ade.
 - Gi amiru, alu be to ade.
 - Bi pri evu.

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ Sentimento e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* povo | *mabe* sociedade | *mabi* soberania | *mabo* eleição | *mabu* governante |
-| **E** | *meba* parlamento | *mebe* gabinete | *mebi* política | *mebo* conselho | *mebu* representante |
-| **I** | *miba* império | *mibe* república | *mibi* governo | *mibo* prefeitura |  |
-| **O** | *moba* partido | *mobe* aliança | *mobi* associação | *mobo* sindicato |  |
+| **A** | *maba* partido | *mabe* sociedade | *mabi* soberania | *mabo* povo | *mabu* eleição |
+| **E** | *meba* parlamento | *mebe* gabinete, de governo | *mebi* política | *mebo* conselho | *mebu* representante |
+| **I** | *miba* império | *mibe* governo | *mibi* república | *mibo* prefeitura |  |
+| **O** | *moba* governante, rei | *mobe* aliança, união | *mobi* associação | *mobo* sindicato |  |
 | **U** |  |  | *mubi* participação | *mubo* voto | *mubu* cidadão |
 
-**Palavras maiores:** *mabovi* eleger, *mebuvi* representar, *mibivi* governar, *mubodu* urna, *mubovi* votar.
+**Palavras maiores:** *mabuvi* eleger, *mebuvi* representar, *mibevi* governar, *mubodu* urna, *mubovi* votar.
 
 ## M-M: Mentalidade
 

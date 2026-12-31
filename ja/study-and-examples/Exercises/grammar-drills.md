@@ -8,13 +8,13 @@
 
 1. *Ba evu.* 私は働きます。
 2. *Bi ire.* 彼は眠ります。
-3. *Abo eda pu yulo.* 私たちは浜辺へ行きます。
+3. *Abo eda pu yolu.* 私たちは浜辺へ行きます。
 
 <details><summary>答え</summary>
 
 1. *To evu.* 働きました。
 2. *Bi to ire.* 彼は眠りました。
-3. *Abo to eda pu yulo.* 私たちは浜辺へ行きました。
+3. *Abo to eda pu yolu.* 私たちは浜辺へ行きました。
 
 </details>
 
@@ -22,14 +22,14 @@
 
 1. *Ba ake.* 知っています。
 2. *Bi to adi.* 彼は着きました。
-3. *Mi pruse.* コーヒーがほしいです。
+3. *Mi priso.* コーヒーがほしいです。
 4. *Bova!* 走って！
 
 <details><summary>答え</summary>
 
 1. *Hu ake.* 知りません。
 2. *Bi to hu adi.* 彼は着きませんでした。
-3. *Hu mi pruse.* コーヒーはほしくないです。
+3. *Hu mi priso.* コーヒーはほしくないです。
 4. *Mu bova!* 走らないで！
 
 </details>
@@ -37,14 +37,14 @@
 ## 質問する
 
 1. *Be mi prusu.* あなたはお茶がほしいです。
-2. *Bi gi pi daki.* 彼は学校にいます。どこにいるか聞いてください。
-3. *Bi to asu dusi.* 彼はドアを開けました。だれが開けたか聞いてください。
+2. *Bi gi pi dako.* 彼は学校にいます。どこにいるか聞いてください。
+3. *Bi to asu desi.* 彼はドアを開けました。だれが開けたか聞いてください。
 
 <details><summary>答え</summary>
 
 1. *Uku mi prusu?* お茶がほしいですか？
 2. *Bi gi ki?*
-3. *Ka to asu dusi?*
+3. *Ka to asu desi?*
 
 </details>
 
@@ -58,11 +58,11 @@
 
 <details><summary>答え</summary>
 
-1. *bam vide*
-2. *bem disi*
-3. *abom koha*
-4. *vide pa belo*
-5. *Vide gi pa ba.*
+1. *bam vido*
+2. *bem diso*
+3. *abom kihe*
+4. *vido pa belu*
+5. *Vido gi pa ba.*
 
 </details>
 
@@ -74,22 +74,22 @@
 
 <details><summary>答え</summary>
 
-1. *Dure gi fe anisu efe duri.*
-2. *Bi gi anizu fi bilo.*
-3. *fa akiru dibi*
+1. *Deru gi fe anisu efe duxo.*
+2. *Bi gi anizu fi bulo.*
+3. *fa akiru dobi*
 
 </details>
 
 ## わかることは言わない
 
 1. *Ba hu ake.*
-2. *Uku be mi pruse?*
+2. *Uku be mi priso?*
 3. *To ikri uno kahe.*
 
 <details><summary>答え</summary>
 
 1. *Hu ake.*
-2. *Uku mi pruse?*
+2. *Uku mi priso?*
 3. *To ikri kahe.*
 
 </details>

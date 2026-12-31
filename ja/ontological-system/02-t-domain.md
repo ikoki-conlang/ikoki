@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -130,13 +130,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tana* 永遠 | *tane* 千年紀 | *tani* 時代 | *tano* 世紀 | *tanu* 年 |
-| **E** | *tena* 学期（半年） | *tene* 月（ひと月） |  | *teno* 二週間 | *tenu* 週 |
-| **I** | *tina* 日 | *tine* 朝 | *tini* 時（とき） | *tino* 午後 | *tinu* 夜 |
-| **O** | *tona* 遠い未来 | *tone* 未来 | *toni* 現在 | *tono* 過去 | *tonu* 大昔 |
-| **U** | *tuna* 時間（一時間） | *tune* 分（ふん） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
+| **A** | *tana* 永遠 | *tane* 千年紀 | *tani* 時代 | *tano* 週 | *tanu* 大昔、古代 |
+| **E** | *tena* 学期（半年） | *tene* 分（ふん） | *teni* 過去 | *teno* 二週間 |  |
+| **I** | *tina* 遠い未来 | *tine* 時（とき）、時間 |  | *tino* 午後 |  |
+| **O** | *tona* 時間（一時間） | *tone* 朝 | *toni* 現在 | *tono* 世紀 | *tonu* 年 |
+| **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
 
-**もっと長い単語：** *tinesu* 露、*tinuri* こうもり、*tinuti* 明け方前、*tonora* 恐竜。
+**もっと長い単語：** *tenira* 恐竜、*tonesu* 露、朝露。
 
 ## T-D：気候と季節
 
@@ -144,13 +144,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tada* ハリケーン | *tade* 嵐 |  | *tado* 日照り | *tadu* 夏 |
-| **E** | *teda* 熱波 | *tede* 蒸し暑さ |  |  | *tedu* 春 |
-| **I** |  | *tide* 雲 | *tidi* 気候 | *tido* 晴れた空 | *tidu* 季節 |
-| **O** | *toda* 強風 | *tode* 霧 |  | *todo* そよ風 | *todu* 秋 |
-| **U** | *tuda* 吹雪 | *tude* 雪 |  | *tudo* 霜 | *tudu* 冬 |
+| **A** | *tada* ハリケーン、台風 | *tade* 嵐 |  | *tado* 日照り、干ばつ | *tadu* 春 |
+| **E** | *teda* 熱波 | *tede* 蒸し暑さ |  | *tedo* 霜 | *tedu* 冬 |
+| **I** | *tida* 強風 | *tide* 夏 | *tidi* 気候、天気 | *tido* 晴れた空 | *tidu* 季節 |
+| **O** | *toda* 雲 | *tode* 霧 |  | *todo* そよ風 | *todu* 秋 |
+| **U** | *tuda* 吹雪 |  |  | *tudo* 雪 |  |
 
-**もっと長い単語：** *tudeva* なだれ。
+**もっと長い単語：** *tudova* なだれ。
 
 ## T-L：風・雨・雷
 
@@ -158,11 +158,20 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* 竜巻 |  | *tali* 風 | *talo* つむじ風 |  |
-| **E** | *tela* 大雨 |  | *teli* 雨 | *telo* 霧雨 |  |
-| **I** |  | *tile* 稲妻 | *tili* 雷鳴 |  |  |
+| **A** | *tala* 竜巻 |  |  | *talo* つむじ風 |  |
+| **E** | *tela* 大雨 |  |  | *telo* 霧雨 | *telu* 雨 |
+| **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
+| **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *taliva* 風車の羽根。
+**もっと長い単語：** *tilova* 風車の羽根。
+
+## T-X：未来
+
+時間と横。
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** | *texa* 未来 |  |  |  |  |
 
 ## T-Z：運と永続
 
@@ -180,7 +189,8 @@ _バージョン0.056a_
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tata* 塔の時計 | *tate* 振り子 | *tati* 時計 | *tato* 目覚まし時計 | *tatu* 腕時計 |
+| **A** | *tata* 塔の時計 | *tate* 時計 |  | *tato* 目覚まし時計 | *tatu* 腕時計 |
+| **E** |  | *tete* 振り子 |  |  |  |
 
 ## Tのある反対語
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,11 +74,12 @@ Altura y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zara* luz |  |  |  |  |
-| **E** | *zera* candelabro de techo, araña de luces | *zere* antorcha | *zeri* lámpara, bombilla | *zero* vela | *zeru* fósforo |
+| **A** |  | *zare* luz |  |  |  |
+| **E** | *zera* candelabro de techo, araña de luces | *zere* antorcha | *zeri* lámpara, bombilla |  | *zeru* fósforo |
 | **I** |  |  | *ziri* aparente | *ziro* oculto |  |
+| **U** |  |  |  | *zuro* vela |  |
 
-**Palabras más largas:** *zarare* luciérnaga, *zararu* parpadear, *zarava* fotosíntesis, *zaravi* brillar, *zerire* lámpara de mesa, *zeriru* linterna.
+**Palabras más largas:** *zarere* luciérnaga, *zareru* parpadear, titilar, *zareva* fotosíntesis, *zarevi* brillar, *zerire* lámpara de mesa, *zeriru* linterna.
 
 ## Z-S: Ejes del espacio
 
@@ -105,10 +106,10 @@ Altura y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zada* galaxia | *zade* constelación | *zadi* espacio | *zado* nebulosa |  |
+| **A** | *zada* galaxia | *zade* constelación | *zadi* espacio, espacio exterior | *zado* nebulosa |  |
 | **E** | *zeda* supernova |  | *zedi* estrella | *zedo* cometa (del cielo) | *zedu* estrella fugaz |
-| **I** | *zida* sistema solar |  | *zidi* planeta | *zido* satélite | *zidu* asteroide |
-| **O** | *zoda* amanecer | *zode* arcoíris | *zodi* horizonte |  | *zodu* atardecer |
+| **I** | *zida* sistema solar |  |  | *zido* planeta | *zidu* asteroide |
+| **O** | *zoda* amanecer, salida del sol | *zode* arcoíris | *zodi* horizonte | *zodo* satélite | *zodu* atardecer, puesta del sol |
 | **U** | *zuda* eclipse |  |  |  | *zudu* agujero negro |
 
 ## Contrarios con Z

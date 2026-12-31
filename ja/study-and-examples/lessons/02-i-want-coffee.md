@@ -15,25 +15,25 @@
 | *lu* | または、それとも |
 | *po* | ～と一緒に、～で |
 | *pe* | ～なしで |
-| *pili* | 水 |
-| *pruse* | コーヒー |
+| *pilo* | 水 |
+| *priso* | コーヒー |
 | *prusu* | お茶 |
-| *pruso* | 牛乳 |
-| *prase* | パン |
-| *prisi* | 食べ物 |
+| *pruse* | 牛乳 |
+| *proyu* | パン |
+| *presi* | 食べ物 |
 | *buhi* | 飲む |
 | *bavu* | 食べる |
 | *emo* | 頼む、お願いします |
 
 ## しくみ
 
-**わかることは言わない。** 日本語と同じです。主語のない文は「私」のこと：*Mi pruse*、コーヒーがほしいです。主語のない質問は「あなた」のこと：*Uku mi pruse?*、コーヒーがほしいですか？
+**わかることは言わない。** 日本語と同じです。主語のない文は「私」のこと：*Mi priso*、コーヒーがほしいです。主語のない質問は「あなた」のこと：*Uku mi priso?*、コーヒーがほしいですか？
 
 ***uku* で「はい・いいえ」の質問が始まります。** 日本語の「か」に当たりますが、文の最初に置きます。あとの部分は変わりません。
 
 ***hu* は、すぐ後の単語を打ち消します。** *Hu mi prusu*、お茶はほしくないです。
 
-**動作だけなら命令です：** *Bavu prase!*、パンを食べて！ だから「私はパンを食べます」には *ba* が残ります：*Ba bavu prase.*
+**動作だけなら命令です：** *Bavu proyu!*、パンを食べて！ だから「私はパンを食べます」には *ba* が残ります：*Ba bavu proyu.*
 
 *emo* は「頼む」という意味です。お願いの最後につけると「ください」になります。
 
@@ -41,27 +41,27 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Mi pruse. | コーヒーがほしいです。 |
+| Mi priso. | コーヒーがほしいです。 |
 | Hu mi prusu. | お茶はほしくないです。 |
-| Uku mi pili? | 水がほしいですか？ |
-| Uku mi pruse lu prusu? | コーヒーがいいですか、お茶がいいですか？ |
-| Mi pruse po pruso. | 牛乳入りのコーヒーがほしいです。 |
-| Mi pruse pe pruso. | 牛乳なしのコーヒーがほしいです。 |
-| Mi buhi pili. | 水が飲みたいです。 |
-| Ba bavu prase. | 私はパンを食べます。 |
-| Bavu prase! | パンを食べて！ |
-| Prisi gi afimu. | 食べ物はおいしいです。 |
+| Uku mi pilo? | 水がほしいですか？ |
+| Uku mi priso lu prusu? | コーヒーがいいですか、お茶がいいですか？ |
+| Mi priso po pruse. | 牛乳入りのコーヒーがほしいです。 |
+| Mi priso pe pruse. | 牛乳なしのコーヒーがほしいです。 |
+| Mi buhi pilo. | 水が飲みたいです。 |
+| Ba bavu proyu. | 私はパンを食べます。 |
+| Bavu proyu! | パンを食べて！ |
+| Presi gi afimu. | 食べ物はおいしいです。 |
 
 ## 会話
 
 | ikoki | 日本語 |
 |---|---|
 | Ahi! Mi ke? | こんにちは！何にしますか？ |
-| Pruse, emo. | コーヒーをください。 |
-| Uku mi pruso? | 牛乳がほしいですか？ |
-| Hu, igli. Mi pruse pe pruso. | いいえ、ありがとう。牛乳なしのコーヒーがほしいです。 |
+| Priso, emo. | コーヒーをください。 |
+| Uku mi pruse? | 牛乳がほしいですか？ |
+| Hu, igli. Mi priso pe pruse. | いいえ、ありがとう。牛乳なしのコーヒーがほしいです。 |
 | Uku mi bavu? | 食べたいですか？ |
-| Ha. Mi prase. | はい。パンがほしいです。 |
+| Ha. Mi proyu. | はい。パンがほしいです。 |
 
 ## やってみよう
 
@@ -74,8 +74,8 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Mi prusu po pruso.
-- Uku mi prase?
+- Mi prusu po pruse.
+- Uku mi proyu?
 - Hu mi bavu.
 - Pili, emo.
 

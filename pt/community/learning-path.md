@@ -2,7 +2,7 @@
 
 *[English](../../community/learning-path.md) · Português · [Español](../../es/community/learning-path.md) · [日本語](../../ja/community/learning-path.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 Chegou agora? Faça primeiro as [dez lições](../study-and-examples/lessons/README.md). Depois volte para estes seis passos, em ordem. Vá no seu ritmo: cada passo termina com algo que você mesmo pode conferir.
 
@@ -12,7 +12,7 @@ Chegou agora? Faça primeiro as [dez lições](../study-and-examples/lessons/REA
 
 Leia a [fonologia](../docs/02-phonology.md). Treine R, X, Y e a pausa entre as palavras.
 
-**Você está pronto quando** consegue ler *Prase gi zes dosi* em voz alta sem parar para pensar numa letra.
+**Você está pronto quando** consegue ler *Proyu gi zes doya* em voz alta sem parar para pensar numa letra.
 
 ### Passo 2. As três ideias
 

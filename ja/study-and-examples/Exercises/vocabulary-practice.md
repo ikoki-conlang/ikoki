@@ -6,44 +6,44 @@
 
 ## AからUまで、列を完成させる
 
-1. *loza* 魔女、*loze* 魔法、*lozi* 伝統、**?**、*lozu* ご先祖さま
-2. *dura* 海、*dure* 川、*duri* 湖、**?**、*duru* 水たまり
+1. *kida* 博士課程、*kide* 修士課程、*kidi* 大学の学部課程、**?**、*kidu* 小・中学校の課程
+2. *nisa* キロメートル、*nise* メートル、*nisi* 尺度、**?**、*nisu* ミリメートル
 3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
-4. *pala* 氷河、*pale* 氷山、*pali* 氷、**?**、*palu* 雪のひとひら
+4. *pona* 大きな山（物の）、*pone* 山積み、*poni* 積み重ね、**?**、*ponu* ひとにぎり
 5. *vefa* パイロット、**?**、*vefi* 係員、*vefo* ウェイター、*vefu* 受付
-6. *kaha* 小説、*kahe* 本、*kahi* 詩、**?**、*kahu* 詩の一行
+6. *muda* 王国、*mude* 県、*mudi* 地方、**?**、*mudu* 地区
 7. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
-8. *tana* 永遠、*tane* 千年紀、*tani* 時代、**?**、*tanu* 年
+8. *deha* 省、*dehe* 局（役所の）、*dehi* 公的機関、**?**、*dehu* 支所
 
 <details><summary>答え</summary>
 
-1. *lozo*、お守り
-2. *duro*、小川
+1. *kido*、高校の課程
+2. *niso*、センチメートル
 3. *prafo*、調味料
-4. *palo*、ひょう
+4. *pono*、小さな山（物の）
 5. *vefe*、消防士
-6. *kaho*、章
+6. *mudo*、市町村
 7. *sufe*、薄紫
-8. *tano*、世紀
+8. *deho*、部
 
 </details>
 
 ## どういう意味ですか？
 
-1. *bela*
-2. *tina*
-3. *tinu*
-4. *davo*
-5. *beta*
+1. *bale*
+2. *ote*
+3. *eto*
+4. *devi*
+5. *boti*
 6. *name*
-7. *koha*
-8. *vimi*
-9. *bilo*
-10. *duso*
-11. *vide*
-12. *bili*
-13. *teli*
-14. *voso*
+7. *kihe*
+8. *vimo*
+9. *bulo*
+10. *dato*
+11. *vido*
+12. *bola*
+13. *telu*
+14. *vesa*
 15. *bavu*
 
 <details><summary>答え</summary>

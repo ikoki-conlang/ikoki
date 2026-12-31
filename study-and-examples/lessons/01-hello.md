@@ -20,13 +20,13 @@
 | *gi* | to be |
 | *bam* | my, mine |
 | *bem* | your, yours |
-| *kohu* | name |
+| *kohi* | name |
 | *ke* | what, thing |
 | *iki* | how |
 | *la* | and, also |
 | *afimu* | good, well |
-| *tine* | morning |
-| *tinu* | night, evening |
+| *tone* | morning |
+| *eto* | night, evening |
 
 ## How it works
 
@@ -36,18 +36,18 @@
 
 **Read one word backwards.** *Ahi* is hello. Backwards it is *iha*, goodbye. You will see this mirror all the time.
 
-**Nothing changes shape.** *Gi* is am, are and is. The question word sits where the answer would go: *Bem kohu gi ke?* is, piece by piece, "your name is what?"
+**Nothing changes shape.** *Gi* is am, are and is. The question word sits where the answer would go: *Bem kohi gi ke?* is, piece by piece, "your name is what?"
 
 ## Read aloud
 
 | ikoki | English |
 |---|---|
 | Ahi! | Hello! |
-| Afimu tine! | Good morning! |
-| Afimu tinu! | Good night! |
+| Afimu tone! | Good morning! |
+| Afimu eto! | Good night! |
 | Ba gi Lara. | I am Lara. |
-| Bam kohu gi Lara. | My name is Lara. |
-| Bem kohu gi ke? | What is your name? |
+| Bam kohi gi Lara. | My name is Lara. |
+| Bem kohi gi ke? | What is your name? |
 | Gi iki? | How are you? |
 | Gi afimu, igli. | I am well, thank you. |
 | La be? | And you? |
@@ -57,9 +57,9 @@
 
 | ikoki | English |
 |---|---|
-| Ahi! Bem kohu gi ke? | Hello! What is your name? |
-| Ahi! Bam kohu gi Lara. La be? | Hello! My name is Lara. And you? |
-| Bam kohu gi Tomi. Gi iki? | My name is Tomi. How are you? |
+| Ahi! Bem kohi gi ke? | Hello! What is your name? |
+| Ahi! Bam kohi gi Lara. La be? | Hello! My name is Lara. And you? |
+| Bam kohi gi Tomi. Gi iki? | My name is Tomi. How are you? |
 | Gi afimu, igli. La be? | I am well, thank you. And you? |
 | Gi afimu. Iha, Lara! | I am well. Goodbye, Lara! |
 | Iha! | Goodbye! |
@@ -76,7 +76,7 @@ Say it in ikoki, then open the answers.
 <details><summary>Answers</summary>
 
 - Afimu tine!
-- Bam kohu gi …
+- Bam kohi gi …
 - Gi iki?
 - Igli. Iha!
 

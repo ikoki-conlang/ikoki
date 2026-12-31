@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Matéria e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *peta* entulho |  | *peti* lixo |  |  |
+| **E** | *peta* entulho |  |  |  | *petu* lixo |
 | **I** |  |  | *piti* negociação |  |  |
 | **O** | *pota* fóssil | *pote* ferrugem | *poti* resíduo | *poto* cinza, o que sobra do fogo | *potu* fuligem |
 
@@ -73,10 +73,10 @@ Matéria e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paba* tora | *pabe* viga | *pabi* madeira | *pabo* vara | *pabu* graveto |
+| **A** | *paba* tora | *pabe* madeira |  | *pabo* vara | *pabu* graveto |
 | **E** | *peba* lã | *pebe* algodão | *pebi* fibra |  | *pebu* seda |
 
-**Palavras maiores:** *pabiru* cupim, *pebudi* casulo.
+**Palavras maiores:** *paberu* cupim, *pebudi* casulo.
 
 ## P-M: Matéria mole
 
@@ -84,7 +84,8 @@ Matéria e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *pema* plástico | *peme* borracha | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
+| **A** | *pama* plástico |  |  |  |  |
+| **E** | *pema* borracha |  | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
 
 **Palavras maiores:** *pemisi* gesso.
 
@@ -94,9 +95,10 @@ Matéria e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **U** | *puga* fogueira | *puge* chama, labareda | *pugi* fogo | *pugo* brasa | *pugu* faísca, centelha |
+| **O** |  |  | *pogi* fogo |  |  |
+| **U** | *puga* fogueira | *puge* chama, labareda |  | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pugesu* isqueiro, *pugihi* fogos de artifício, *pugiva* lava, *pugivi* queimar.
+**Palavras maiores:** *pogihi* fogos de artifício, *pogiri* fênix, *pogiva* lava, *pogivadi* vulcão, *pogivi* queimar, *pugesu* isqueiro.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -105,7 +107,8 @@ Matéria e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *pava* concreto | *pave* tijolo | *pavi* cerâmica | *pavo* telha | *pavu* azulejo |
-| **E** | *peva* cera | *peve* resina | *pevi* cola | *pevo* tinta | *pevu* verniz |
+| **E** |  | *peve* resina | *pevi* cola | *pevo* tinta | *pevu* verniz |
+| **O** |  |  | *povi* cera |  |  |
 
 **Palavras maiores:** *pavisi* porcelana, *pevivi* colar com cola, *pevori* lula (o molusco).
 
@@ -115,9 +118,11 @@ Matéria e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
+| **A** |  |  |  | *paso* metal | *pasu* ferro |
+| **E** |  |  |  | *peso* cobre |  |
+| **O** |  |  |  |  | *posu* ouro |
 
-**Palavras maiores:** *pasidi* mina, garimpo, *pasisi* liga metálica, *pasivi* minerar, garimpar, *pasose* latão, *pasosi* bronze, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo.
+**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia.
 
 ## P-F: Limpeza
 
@@ -140,10 +145,11 @@ Matéria e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pana* bloco | *pane* pedaço | *pani* fragmento | *pano* migalha | *panu* pó |
-| **O** | *pona* montão | *pone* monte | *poni* pilha | *pono* montinho | *ponu* punhado |
+| **A** | *pana* bloco | *pane* pedaço | *pani* fragmento | *pano* pó, poeira |  |
+| **E** |  |  |  | *peno* migalha |  |
+| **O** | *pona* montão | *pone* monte, amontoado | *poni* pilha, coisas empilhadas | *pono* montinho | *ponu* punhado |
 
-**Palavras maiores:** *panusi* cimento, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
+**Palavras maiores:** *panosi* cimento, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
 
 ## P-D: Pedra e terra
 
@@ -151,10 +157,13 @@ Matéria e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pada* montanha | *pade* rochedo, rocha | *padi* pedra | *pado* cascalho | *padu* areia |
-| **E** | *peda* torrão | *pede* barro, argila | *pedi* terra | *pedo* lama | *pedu* lodo |
+| **A** | *pada* torrão | *pade* rochedo, rocha |  | *pado* cascalho |  |
+| **E** | *peda* lama | *pede* barro, argila | *pedi* terra |  | *pedu* lodo |
+| **I** |  | *pide* vidro |  |  |  |
+| **O** |  |  |  |  | *podu* montanha |
+| **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *padiri* musgo, *paduda* duna, *padusi* vidro, *pedivi* cavar.
+**Palavras maiores:** *pedivi* cavar, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo.
 
 ## P-L: Água, óleo e gelo
 
@@ -162,11 +171,13 @@ Matéria e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pala* geleira | *pale* iceberg | *pali* gelo | *palo* granizo | *palu* floco de neve |
-| **E** | *pela* petróleo | *pele* óleo diesel | *peli* óleo | *pelo* querosene | *pelu* gasolina |
-| **I** | *pila* jorro | *pile* jato | *pili* água | *pilo* gota | *pilu* gotícula |
+| **A** | *pala* geleira | *pale* iceberg |  | *palo* granizo | *palu* floco de neve, floco |
+| **E** | *pela* petróleo | *pele* óleo diesel | *peli* gelo | *pelo* querosene | *pelu* gasolina |
+| **I** | *pila* jorro | *pile* jato |  | *pilo* água | *pilu* gotícula, respingo |
+| **O** |  |  |  | *polo* gota |  |
+| **U** |  | *pule* óleo |  |  |  |
 
-**Palavras maiores:** *palidi* congelador, freezer, *paluri* hortelã, *pilevi* enxaguar, *pilibi* encanador, *pilire* goteira, *pilivi* ondular, *pilosi* funil, *piluvi* respingar.
+**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *pilevi* enxaguar, *pilobi* encanador, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilorevi* vazar, *pilovi* ondular, *piluvi* respingar, *polosi* funil.
 
 ## P-X: Posição na disputa
 
@@ -174,6 +185,7 @@ Matéria e lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** |  |  |  |  | *pexu* prata |
 | **I** |  |  | *pixi* posição na disputa |  |  |
 
 ## P-Y: Joias e pedras nobres
@@ -183,8 +195,9 @@ Matéria e profundidade.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
+| **U** |  |  |  | *puyo* areia |  |
 
-**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payuda* recife, *payuri* coral (do mar).
+**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payuda* recife, *payuri* coral (do mar), *puyoda* duna.
 
 ## P-Z: Ar e fumaça
 
@@ -192,9 +205,10 @@ Matéria e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **U** | *puza* fumaça | *puze* vapor | *puzi* ar |  | *puzu* vácuo |
+| **O** | *poza* fumaça |  |  |  |  |
+| **U** |  | *puze* ar |  |  | *puzu* vácuo |
 
-**Palavras maiores:** *puzadi* chaminé, *puzasi* uísque, *puzevi* evaporar, *puziva* ofegar.
+**Palavras maiores:** *pozadi* chaminé, *pozasi* uísque, *puzeva* ofegar.
 
 ## Contrários com P
 

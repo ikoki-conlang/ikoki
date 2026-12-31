@@ -17,7 +17,7 @@
 | *inu* | eight |
 | *onu* | nine |
 | *duno* | ten |
-| *tuna* | hour |
+| *tona* | hour |
 | *oko* | how much, how many |
 | *fe* | more |
 | *fo* | less |
@@ -26,13 +26,13 @@
 | *ne* | many, much |
 | *na* | all, every |
 | *nus* | nothing |
-| *tina* | day |
+| *ote* | day |
 | *afli* | to live (reside) |
 | *keba* | hero, heroine |
 | *lone* | dragon |
-| *sike* | mirror |
+| *soka* | mirror |
 | *umila* | afraid, fearful, fear |
-| *huri* | secret |
+| *heri* | secret |
 | *kla* | always |
 | *klu* | never |
 
@@ -40,9 +40,9 @@
 
 **Numbers mirror too.** Each pair adds up to ten: *uno* 1 and *onu* 9, *uni* 2 and *inu* 8, *une* 3 and *enu* 7, *una* 4 and *anu* 6. *Ono*, 5, is its own mirror. *Duno* is 10.
 
-**Before the word, a number counts. After it, it names:** *une tuna*, three hours; *tuna une*, three o'clock.
+**Before the word, a number counts. After it, it names:** *une tona*, three hours; *tona une*, three o'clock.
 
-**More than:** *fe* before the quality and *efe* before the one you compare with. *Fo* in place of *fe* is less than. *Lone gi fe anisu efe disi*, the dragon is bigger than the house. **As much as:** *fi*.
+**More than:** *fe* before the quality and *efe* before the one you compare with. *Fo* in place of *fe* is less than. *Lone gi fe anisu efe diso*, the dragon is bigger than the house. **As much as:** *fi*.
 
 ***Klu* already means never**, and *nus* already means nothing. They need no second no.
 
@@ -50,30 +50,30 @@
 
 | ikoki | English |
 |---|---|
-| Tuna gi oko? | What time is it? |
-| Tuna une. | Three o'clock. |
-| Ba to ire enu tuna. | I slept for seven hours. |
-| Lone gi fe anisu efe disi. | The dragon is bigger than the house. |
+| Tona gi oko? | What time is it? |
+| Tona une. | Three o'clock. |
+| Ba to ire enu tona. | I slept for seven hours. |
+| Lone gi fe anisu efe diso. | The dragon is bigger than the house. |
 | Bi gi anisu fi be. | She is as big as you. |
-| Ne biti kre umila. | Many people are afraid. |
-| Ba klu buhi pruso. | I never drink milk. |
-| Ba kla oki uno tuna pi na tina. | I always read for one hour every day. |
-| Nus gi epi domo. | Nothing is inside the room. |
-| Keba kre uno huri. | The hero has a secret. |
+| Ne bito kre umila. | Many people are afraid. |
+| Ba klu buhi pruse. | I never drink milk. |
+| Ba kla oki uno tona pi na ote. | I always read for one hour every day. |
+| Nus gi epi dumo. | Nothing is inside the room. |
+| Keba kre uno heri. | The hero has a secret. |
 
 ## A story
 
 | ikoki | English |
 |---|---|
-| Lone afli epa dibi. Bi gi anasu. | The dragon lives far from the city. He is extremely big. |
-| Ne biti kre umila, lo keba hu kre umila. | Many people are afraid, but the hero is not afraid. |
-| Keba eda pi tinu, po uno sike. | The hero goes at night, with a mirror. |
+| Lone afli epa dobi. Bi gi anasu. | The dragon lives far from the city. He is extremely big. |
+| Ne bito kre umila, lo keba hu kre umila. | Many people are afraid, but the hero is not afraid. |
+| Keba eda pi eto, po uno soka. | The hero goes at night, with a mirror. |
 | Lone aku: — Ka gi be? | The dragon asks: “Who are you?” |
 | Keba uka: — Ba gi keba. La be? | The hero answers: “I am the hero. And you?” |
-| Lone bri sike. Epi sike, bi bri uno usina lone. | The dragon looks at the mirror. In the mirror, he sees a small dragon. |
+| Lone bri soka. Epi soka, bi bri uno usina lone. | The dragon looks at the mirror. In the mirror, he sees a small dragon. |
 | — Bi gi urima, — lone eko. | “He is sad,” says the dragon. |
 | — Bi gi be, — keba eko. — Ade po ba. | “He is you,” says the hero. “Come with me.” |
-| Ti, lone afli pi dibi. Bi gi ameru. | Now the dragon lives in the city. He is very happy. |
+| Ti, lone afli pi dobi. Bi gi ameru. | Now the dragon lives in the city. He is very happy. |
 
 ## Your turn
 
@@ -87,7 +87,7 @@ Say it in ikoki, then open the answers.
 <details><summary>Answers</summary>
 
 - Tuna gi ono.
-- Bam bilo gi fe anisu efe ba.
+- Bam bulo gi fe anisu efe ba.
 - Kre duno kahe.
 - *Uno usina lone*, a small dragon.
 

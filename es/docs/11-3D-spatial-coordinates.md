@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · [Português](../../pt/docs/11-3D-spatial-coordinates.md) · Español · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 ## Los tres ejes
 
@@ -16,7 +16,7 @@ Tres consonantes son las tres direcciones del espacio. Cada una es una escala de
 
 ## Posición
 
-Solas, o antes de una cosa, estas palabras dicen dónde está la cosa: *dare gi ze*, el sol está alto; *ze diro*, la rama alta.
+Solas, o antes de una cosa, estas palabras dicen dónde está la cosa: *dure gi ze*, el sol está alto; *ze diro*, la rama alta.
 
 Para colocar una cosa en relación con otra, agrega *-s*:
 
@@ -30,12 +30,12 @@ Para colocar una cosa en relación con otra, agrega *-s*:
 
 | ikoki | Español |
 |---|---|
-| Prido gi zes dosi. | El gato está encima de la mesa. |
-| Kahe gi zos dosi. | El libro está debajo de la mesa. |
-| Vide gi yes disi. | El auto está frente a la casa. |
-| Pride gi yos dusi. | El perro está detrás de la puerta. |
+| Prixe gi zes doya. | El gato está encima de la mesa. |
+| Kahe gi zos doya. | El libro está debajo de la mesa. |
+| Vido gi yes diso. | El auto está frente a la casa. |
+| Prazo gi yos desi. | El perro está detrás de la puerta. |
 
-Derecha e izquierda usan *pa*, de: *xe pa dosi*, a la derecha de la mesa.
+Derecha e izquierda usan *pa*, de: *xe pa doya*, a la derecha de la mesa.
 
 ## Movimiento
 
@@ -89,9 +89,9 @@ En la frase, la palabra es una acción como las demás:
 
 | ikoki | Español |
 |---|---|
-| Vide axu. | El auto va de la extrema derecha a la extrema izquierda. |
-| Pradi to oxe pi dari. | El pájaro fue de izquierda a derecha en el cielo. |
-| Tali uya. | El viento avanza del extremo de atrás al extremo de adelante. |
+| Vido axu. | El auto va de la extrema derecha a la extrema izquierda. |
+| Prado to oxe pi dora. | El pájaro fue de izquierda a derecha en el cielo. |
+| Tilo uya. | El viento avanza del extremo de atrás al extremo de adelante. |
 | Kahe to azu. | El libro bajó de lo más alto al fondo. |
 | Ope xe! | ¡Gira a la derecha! |
 | Ixe, uta iye. | A la derecha, después recto. |
@@ -115,14 +115,14 @@ Con el eje después de la vocal, la palabra dice de dónde viene la cosa. Es la 
 | *oz* | desde abajo |
 | *uz* | desde el fondo |
 
-Antes de una cosa, dice de qué parte de ella: *ez dosi*, de encima de la mesa. *Ix*, *iy* e *iz* son el centro de cada eje.
+Antes de una cosa, dice de qué parte de ella: *ez doya*, de encima de la mesa. *Ix*, *iy* e *iz* son el centro de cada eje.
 
 | ikoki | Español |
 |---|---|
-| Gibi to ade ex. | La pelota vino de la derecha. |
-| Tali ade oy. | El viento viene de atrás. |
-| Prido to izo ez dosi. | El gato bajó de encima de la mesa. |
-| Preki ade az. | El sonido viene de lo más alto. |
+| Geba to ade ex. | La pelota vino de la derecha. |
+| Tilo ade oy. | El viento viene de atrás. |
+| Prixe to izo ez doya. | El gato bajó de encima de la mesa. |
+| Preku ade az. | El sonido viene de lo más alto. |
 
 ## Formas y medidas
 
@@ -165,11 +165,11 @@ El movimiento en 3D usa una palabra por eje, en el mismo orden: *axu uya uza*, d
 | Ahi! Uku be gi tra Lara? | ¡Hola! ¿Eres Lara? |
 | Ha, ba gi tra Lara. Ahi! | Sí, soy Lara. ¡Hola! |
 | Emo, asi. Mi eda ki? | Entra, por favor. ¿Adónde quieres ir? |
-| Pu daki. Bam bolo gi pi daki. | A la escuela. Mi hijo está en la escuela. |
+| Pu dako. Bam boli gi pi dako. | A la escuela. Mi hijo está en la escuela. |
 | Abe te adi ko? | ¿Cuándo vamos a llegar? |
-| Tuna uni. Davi gi amivu. | A las dos. El camino es fácil. |
-| Pi da davo, ixe. Uta, iye. | En esta calle, a la derecha. Después, adelante. |
-| Uku daki gi xo pa dobo? | ¿La escuela queda a la izquierda de la plaza? |
+| Tona uni. Dave gi amivu. | A las dos. El camino es fácil. |
+| Pi da devi, ixe. Uta, iye. | En esta calle, a la derecha. Después, adelante. |
+| Uku dako gi xo pa dobo? | ¿La escuela queda a la izquierda de la plaza? |
 | Ha. Iga ada! Oko name? | Sí. ¡Para aquí! ¿Cuánto es? |
 | Duni ono. | Veinticinco. |
 | Ba akri dune. Irku ono. | Doy treinta. Devuelve cinco. |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/08-expanded-grammar-vcv.md) · [Español](../es/docs/08-expanded-grammar-vcv.md) · [日本語](../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## The shape
 
@@ -144,7 +144,7 @@ Rows are the first vowel. Columns are the last.
 | **A** | *asa* infinite | *ase* to bring closer | *asi* to enter | *aso* to go past | *asu* to open |
 | **E** | *esa* to move away | *ese* pause | *esi* to cover | *eso* to stretch | *esu* to widen |
 | **I** | *isa* to leave | *ise* to uncover | *isi* to delimit | *iso* to include | *isu* to fill |
-| **O** | *osa* to pull back from the limit | *ose* to shrink | *osi* to exclude | *oso* border | *osu* to join |
+| **O** | *osa* to pull back from the limit | *ose* to shrink | *osi* to exclude | *dufo* border | *osu* to join |
 | **U** | *usa* to close | *use* to narrow | *usi* to empty | *uso* to separate | *usu* edge |
 
 ### F, comparison

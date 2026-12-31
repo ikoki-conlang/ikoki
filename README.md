@@ -6,13 +6,13 @@ A constructed language made to be learned by deduction: once you know a few word
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-en.svg" alt="Open the translator online" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
 </p>
 
-Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
+Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
 
-**Version 0.056a** · 8,650 dictionary entries · public domain
+**Version 0.057a** · 8,657 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -36,16 +36,16 @@ Read the documentation in [English](README.md) · [Português](README.pt.md) · 
 |---|---|---|---|---|
 | extremely happy | very happy | happy | a little happy | barely happy |
 
-**The consonant tells you the subject.** *P* is matter, *D* is place, *B* is the person. So *pila*, *pile*, *pili*, *pilo*, *pilu* go from a gush of water to a droplet, with *pili*, water, in the center.
+**The consonant tells you the subject.** *P* is matter, *D* is place, *B* is the person. So *pila*, *pile*, *pilo*, *polo*, *pilu* go from a gush of water to a droplet, with *pilo*, water, in the center.
 
 ## First sentences
 
 | Ikoki | English |
 |---|---|
 | Ba gle be. | I like you. |
-| Bam disi gi anisu. | My house is big. |
-| Uzita to bavu prase. | Yesterday I ate bread. |
-| Uku mi pruse? | Do you want coffee? |
+| Bam diso gi anisu. | My house is big. |
+| Uzita to bavu proyu. | Yesterday I ate bread. |
+| Uku mi priso? | Do you want coffee? |
 | Hu ake. | I don't know. |
 
 What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is understood.

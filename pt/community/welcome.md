@@ -2,15 +2,15 @@
 
 *[English](../../community/welcome.md) · Português · [Español](../../es/community/welcome.md) · [日本語](../../ja/community/welcome.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 O Ikoki é uma língua construída que se aprende por dedução. Aqui estão as três ideias que a sustentam.
 
 **O espelho.** *Asu* é abrir. Leia ao contrário: *usa*, fechar.
 
-**A escala.** *Tuna* é uma hora, *tune* um minuto, *tuni* um momento, *tuno* um instante, *tunu* um segundo. A é o máximo e U é o mínimo.
+**A escala.** *Tona* é uma hora, *tene* um minuto, *tuni* um momento, *tuno* um instante, *tunu* um segundo. A é o máximo e U é o mínimo.
 
-**O assunto.** *Pili* é água, *padi* é pedra, *puzi* é ar. P é a matéria.
+**O assunto.** *Pilo* é água, *pudo* é pedra, *puze* é ar. P é a matéria.
 
 ## Os seus primeiros cinco minutos
 
@@ -21,7 +21,7 @@ Diga estas em voz alta. A página de [fonologia](../docs/02-phonology.md) explic
 | Ahi! | Olá! |
 | Ba gi Lara. | Eu sou a Lara. |
 | Ba gle be. | Eu gosto de você. |
-| Uku mi pruse? | Você quer café? |
+| Uku mi priso? | Você quer café? |
 | Ha, igli. | Sim, obrigada. |
 | Hu ake. | Eu não sei. |
 | Iha! | Tchau! |

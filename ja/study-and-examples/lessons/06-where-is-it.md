@@ -24,10 +24,10 @@
 | *zos* | ～の下に（ある） |
 | *yes* | 前に（位置） |
 | *yos* | 後ろに |
-| *dosi* | テーブル、机 |
-| *doso* | いす |
-| *dosa* | ベッド |
-| *domo* | 部屋 |
+| *doya* | テーブル、机 |
+| *daso* | いす |
+| *duse* | ベッド |
+| *dumo* | 部屋 |
 
 ## しくみ
 
@@ -44,27 +44,27 @@
 | ikoki | 日本語 |
 |---|---|
 | Bam kahe gi ki? | 私の本はどこですか？ |
-| Di gi zes dosi. | それはテーブルの上にあります。 |
-| Prido gi zos dosa. | 猫はベッドの下にいます。 |
-| Pride gi yes dusi. | 犬はドアの前にいます。 |
-| Boti gi yos doso. | 子どもはいすの後ろにいます。 |
+| Di gi zes doya. | それはテーブルの上にあります。 |
+| Prixe gi zos duse. | 猫はベッドの下にいます。 |
+| Prazo gi yes desi. | 犬はドアの前にいます。 |
+| Botu gi yos daso. | 子どもはいすの後ろにいます。 |
 | Da gi ke? | これは何ですか？ |
 | De kahe gi afimu. | その本はいいです。 |
-| Do disi gi akiru. | あの家は美しいです。 |
-| Bi gi epi domo. | 彼女は部屋の中にいます。 |
-| Bam bela gi pi disi. | 私の母は家にいます。 |
-| Dibi gi odo. | 街はあそこにあります。 |
-| Bam disi gi epa dibi. | 私の家は街から遠いです。 |
+| Do diso gi akiru. | あの家は美しいです。 |
+| Bi gi epi dumo. | 彼女は部屋の中にいます。 |
+| Bam bale gi pi diso. | 私の母は家にいます。 |
+| Dobi gi odo. | 街はあそこにあります。 |
+| Bam diso gi epa dobi. | 私の家は街から遠いです。 |
 
 ## 会話
 
 | ikoki | 日本語 |
 |---|---|
-| Prido gi ki? | 猫はどこですか？ |
-| Uku bi gi zos dosi? | 彼はテーブルの下にいますか？ |
-| Hu. Bi gi zes dosa. | いいえ。彼はベッドの上にいます。 |
-| La pride? | 犬は？ |
-| Bi gi ipe, ape vide. | 彼は外、車の近くにいます。 |
+| Prixe gi ki? | 猫はどこですか？ |
+| Uku bi gi zos doya? | 彼はテーブルの下にいますか？ |
+| Hu. Bi gi zes duse. | いいえ。彼はベッドの上にいます。 |
+| La prazo? | 犬は？ |
+| Bi gi ipe, ape vido. | 彼は外、車の近くにいます。 |
 
 ## やってみよう
 
@@ -77,9 +77,9 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Pili gi zes dosi.
+- Pili gi zes doya.
 - Bem disi gi ki?
-- da doso, de doso, do doso
+- da daso, de daso, do daso
 - *zos*。同じ単語の母音をひっくり返したものです。
 
 </details>

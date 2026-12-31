@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.057a (dezembro de 2026)
+
+A maior mudança até agora: a língua passa a montar palavras com outras palavras.
+
+- **300 tijolos.** As palavras de quatro letras mais úteis ganharam formas novas, cada uma com A, I ou U em uma sílaba e E ou O na outra: *diso* casa, *pilo* água, *beri* médico. Dois tijolos da mesma família nunca se distinguem só por E e I, ou só por O e U.
+- **Compostas.** Dois tijolos fazem uma palavra nova. O fim diz o que a coisa é, o começo diz qual: *direvavo* árvore + ferramenta, machado; *pasovido* metal + carro, trem; *pilopuze* água + ar, vapor.
+- **A emenda PL.** Quando duas vogais se encontrariam, entra *pl*: *busopliko*, escrever à mão.
+- **Dia e noite** são um par de contrários: *ote* e *eto*.
+- **O som forte** cai no começo da última peça, e o final leva um segundo, mais leve: *direVAvo*, *GOriVI*.
+- **O seu progresso no estudo** passa sozinho para as palavras novas. Os textos escritos antes desta versão continuam com as palavras antigas: traduza de novo.
+
 ## 0.056a (dezembro de 2026)
 
 A casa e os objetos dela estão em ordem.

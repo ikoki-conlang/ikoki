@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md) · [日本語](../ja/docs/09-ontological-system.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## Overview
 
@@ -14,23 +14,23 @@ This is a filing system, not a theory of the world. Its test is practical: can s
 
 | # | Letter | Subject | In grammar | In vocabulary |
 |---|---|---|---|---|
-| 1 | [**P**](../ontological-system/01-p-domain.md) | matter | relations: of, in, to | *pili* water, *padi* stone |
-| 2 | [**T**](../ontological-system/02-t-domain.md) | time | tense | *tizi* today, *tina* day |
-| 3 | [**K**](../ontological-system/03-k-domain.md) | knowledge | question words | *kahe* book, *koha* language |
-| 4 | [**B**](../ontological-system/04-b-domain.md) | the person: body, family and life | people | *biti* person, *bime* right |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | will and feeling | can, must, want | *maba* people, *erimo* longing |
-| 6 | [**G**](../ontological-system/06-g-domain.md) | rhythm: music, games and the course of things | becoming and being | *geri* music, *gihi* musical note |
-| 7 | [**V**](../ontological-system/07-v-domain.md) | making: action, work and what is used for it | functions: ordinals, relative clauses | *vide* car, *viso* key |
-| 8 | [**R**](../ontological-system/08-r-domain.md) | life and state | no particles of its own | *pruse* coffee, *pride* dog |
-| 9 | [**S**](../ontological-system/09-s-domain.md) | form and limit | limits: since, until | *saki* movie, *safi* red |
+| 1 | [**P**](../ontological-system/01-p-domain.md) | matter | relations: of, in, to | *pilo* water, *pudo* stone |
+| 2 | [**T**](../ontological-system/02-t-domain.md) | time | tense | *tizi* today, *ote* day |
+| 3 | [**K**](../ontological-system/03-k-domain.md) | knowledge | question words | *kahe* book, *kihe* language |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | the person: body, family and life | people | *bito* person, *bime* right |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | will and feeling | can, must, want | *mabo* people, *erimo* longing |
+| 6 | [**G**](../ontological-system/06-g-domain.md) | rhythm: music, games and the course of things | becoming and being | *gori* music, *gihi* musical note |
+| 7 | [**V**](../ontological-system/07-v-domain.md) | making: action, work and what is used for it | functions: ordinals, relative clauses | *vido* car, *veyu* key |
+| 8 | [**R**](../ontological-system/08-r-domain.md) | life and state | no particles of its own | *priso* coffee, *prazo* dog |
+| 9 | [**S**](../ontological-system/09-s-domain.md) | form and limit | limits: since, until | *soku* movie, *safi* red |
 | 10 | [**F**](../ontological-system/10-f-domain.md) | comparison | more, less, equal | *fape* to know, *fimi* quality |
 | 11 | [**H**](../ontological-system/11-h-domain.md) | certainty and speech | yes, no, maybe | *himi* trial, *hari* opinion |
-| 12 | [**N**](../ontological-system/12-n-domain.md) | quantity | all, some, none | *name* money, *nime* price |
-| 13 | [**D**](../ontological-system/13-d-domain.md) | place | this, that | *disi* house, *deba* country |
+| 12 | [**N**](../ontological-system/12-n-domain.md) | quantity | all, some, none | *name* money, *nema* price |
+| 13 | [**D**](../ontological-system/13-d-domain.md) | place | this, that | *diso* house, *dabe* country |
 | 14 | [**L**](../ontological-system/14-l-domain.md) | links and company | and, but, if | *lizi* the sacred, *lumo* help |
 | 15 | [**X**](../ontological-system/15-x-domain.md) | side | right and left | *xiva* traffic, *xeda* two-square pawn advance |
-| 16 | [**Y**](../ontological-system/16-y-domain.md) | depth | ahead and behind | *yulo* beach, *yaru* DNA |
-| 17 | [**Z**](../ontological-system/17-z-domain.md) | height | above and below | *zara* light, *zidi* planet |
+| 16 | [**Y**](../ontological-system/16-y-domain.md) | depth | ahead and behind | *yolu* beach, *yaru* DNA |
+| 17 | [**Z**](../ontological-system/17-z-domain.md) | height | above and below | *zare* light, *zido* planet |
 
 Each letter links to a page with every family of that subject.
 
@@ -57,11 +57,11 @@ The same second consonant keeps its sense across the language: D as second conso
 
 A family is a table of five by five: the first vowel gives the row, the last gives the degree. Few families are full, and they are not meant to be.
 
-Here is P-S, matter and form: metals. Gold is the most valued and iron the least.
+Here is K-K, knowledge: programs, from the largest to the smallest.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pasa* gold | *pase* silver | *pasi* metal | *paso* copper | *pasu* iron |
+| **A** | *kaka* framework | *kake* code library | *kaki* software | *kako* function (code) | *kaku* line of code |
 
 Three tests decide whether a row is good:
 
@@ -76,14 +76,13 @@ In some families the first vowel is a key that works across the whole group.
 | Key | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **matter** | hard | soft or thick | liquid | loose | light |
-| **body** | head | arm and chest | trunk | leg | foot |
 | **clothes** | head | arm and chest | trunk | hip and leg | foot |
 | **family** | grandparents | parents | siblings | children | grandchildren |
 | **vehicles** | air | fixed line | road | water | where they stop |
 | **instruments** | woodwinds | brass | percussion | keyboards | strings |
 
-So *besa*, shoulder, predicts *bosa*, hip; *besi*, elbow, predicts *bosi*, knee.
+The bricks stay outside the keys: their vowels are chosen by sound, so that two neighbors are never confused. The list is in the [rules](../RULES.md#bricks-and-compounds).
 
 ## R and its helper
 
-No word can start with R, so the family of life starts with *pr*: *prase* bread, *prido* cat, *preli* flower. The P is only a sound. In the tables, *prase* is R-S.
+No word can start with R, so the family of life starts with *pr*: *proyu* bread, *prixe* cat, *proli* flower. The P is only a sound. In the tables, *proyu* is R-S.

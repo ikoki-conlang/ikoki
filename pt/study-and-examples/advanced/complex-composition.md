@@ -12,10 +12,10 @@ Frases dentro de frases, condições irreais e causas.
 
 | ikoki | Português |
 |---|---|
-| beto vi to bri beta | o homem que viu a mulher |
-| beto vi beta to bri | o homem que a mulher viu |
-| beta vi ba to eko po bi | a mulher com quem eu falei |
-| disi ki ba to ari | a casa onde eu nasci |
+| bute vi to bri boti | o homem que viu a mulher |
+| bute vi boti to bri | o homem que a mulher viu |
+| boti vi ba to eko po bi | a mulher com quem eu falei |
+| diso ki ba to ari | a casa onde eu nasci |
 
 ## O que alguém sabe, diz ou quer
 
@@ -31,8 +31,8 @@ Frases dentro de frases, condições irreais e causas.
 
 | ikoki | Português |
 |---|---|
-| Li teli izu, ba ge pi disi. | Se chover, eu fico em casa. |
-| Li dro kre name, ba dro vidivi. | Se eu tivesse dinheiro, eu viajaria. |
+| Li telu izu, ba ge pi diso. | Se chover, eu fico em casa. |
+| Li dro kre name, ba dro vadevi. | Se eu tivesse dinheiro, eu viajaria. |
 
 ## Fazer alguém fazer algo
 
@@ -55,4 +55,4 @@ Se alguém fez, essa pessoa é o sujeito. Se ninguém é citado, use *nim*, algu
 | ikoki | Português |
 |---|---|
 | Nim to aili ba. | Eu fui contratado. |
-| Dusi gi oviso. | A porta está fechada. |
+| Desi gi oviso. | A porta está fechada. |

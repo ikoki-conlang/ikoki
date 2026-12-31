@@ -2,15 +2,15 @@
 
 *English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md) · [日本語](../ja/community/welcome.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 Ikoki is a constructed language you learn by deduction. Here are the three ideas that carry it.
 
 **The mirror.** *Asu* is open. Read it backwards: *usa*, close.
 
-**The scale.** *Tuna* is an hour, *tune* a minute, *tuni* a moment, *tuno* an instant, *tunu* a second. A is the most and U is the least.
+**The scale.** *Tona* is an hour, *tene* a minute, *tuni* a moment, *tuno* an instant, *tunu* a second. A is the most and U is the least.
 
-**The subject.** *Pili* is water, *padi* is stone, *puzi* is air. P is matter.
+**The subject.** *Pilo* is water, *pudo* is stone, *puze* is air. P is matter.
 
 ## Your first five minutes
 
@@ -21,7 +21,7 @@ Say these aloud. The [phonology](../docs/02-phonology.md) page explains each sou
 | Ahi! | Hello! |
 | Ba gi Lara. | I am Lara. |
 | Ba gle be. | I like you. |
-| Uku mi pruse? | Do you want coffee? |
+| Uku mi priso? | Do you want coffee? |
 | Ha, igli. | Yes, thank you. |
 | Hu ake. | I don't know. |
 | Iha! | Goodbye! |

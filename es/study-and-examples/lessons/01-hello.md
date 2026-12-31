@@ -20,13 +20,13 @@
 | *gi* | ser, estar |
 | *bam* | mi, mío |
 | *bem* | tu, tuyo, su, suyo, de usted |
-| *kohu* | nombre |
+| *kohi* | nombre |
 | *ke* | qué, cosa |
 | *iki* | cómo, como |
 | *la* | y, también |
 | *afimu* | bueno, bien |
-| *tine* | mañana (parte del día) |
-| *tinu* | noche |
+| *tone* | mañana (parte del día) |
+| *eto* | noche |
 
 ## Cómo funciona
 
@@ -36,18 +36,18 @@
 
 **Lee una palabra al revés.** *Ahi* es hola. Al revés es *iha*, adiós. Vas a ver ese espejo todo el tiempo.
 
-**Nada cambia de forma.** *Gi* es soy, eres, es, estoy y está. La palabra de pregunta queda en el lugar de la respuesta: *Bem kohu gi ke?* es, pieza por pieza, "¿tu nombre es qué?"
+**Nada cambia de forma.** *Gi* es soy, eres, es, estoy y está. La palabra de pregunta queda en el lugar de la respuesta: *Bem kohi gi ke?* es, pieza por pieza, "¿tu nombre es qué?"
 
 ## Lee en voz alta
 
 | ikoki | Español |
 |---|---|
 | Ahi! | ¡Hola! |
-| Afimu tine! | ¡Buenos días! |
-| Afimu tinu! | ¡Buenas noches! |
+| Afimu tone! | ¡Buenos días! |
+| Afimu eto! | ¡Buenas noches! |
 | Ba gi Lara. | Soy Lara. |
-| Bam kohu gi Lara. | Mi nombre es Lara. |
-| Bem kohu gi ke? | ¿Cuál es tu nombre? |
+| Bam kohi gi Lara. | Mi nombre es Lara. |
+| Bem kohi gi ke? | ¿Cuál es tu nombre? |
 | Gi iki? | ¿Cómo estás? |
 | Gi afimu, igli. | Estoy bien, gracias. |
 | La be? | ¿Y tú? |
@@ -57,9 +57,9 @@
 
 | ikoki | Español |
 |---|---|
-| Ahi! Bem kohu gi ke? | ¡Hola! ¿Cuál es tu nombre? |
-| Ahi! Bam kohu gi Lara. La be? | ¡Hola! Mi nombre es Lara. ¿Y tú? |
-| Bam kohu gi Tomi. Gi iki? | Mi nombre es Tomi. ¿Cómo estás? |
+| Ahi! Bem kohi gi ke? | ¡Hola! ¿Cuál es tu nombre? |
+| Ahi! Bam kohi gi Lara. La be? | ¡Hola! Mi nombre es Lara. ¿Y tú? |
+| Bam kohi gi Tomi. Gi iki? | Mi nombre es Tomi. ¿Cómo estás? |
 | Gi afimu, igli. La be? | Estoy bien, gracias. ¿Y tú? |
 | Gi afimu. Iha, Lara! | Estoy bien. ¡Adiós, Lara! |
 | Iha! | ¡Adiós! |
@@ -76,7 +76,7 @@ Dilo en ikoki, después abre las respuestas.
 <details><summary>Respuestas</summary>
 
 - Afimu tine!
-- Bam kohu gi …
+- Bam kohi gi …
 - Gi iki?
 - Igli. Iha!
 

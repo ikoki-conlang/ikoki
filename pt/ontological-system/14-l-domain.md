@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -220,13 +220,13 @@ Vínculos e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* panteão | *lazi* deus | *lazo* divindade |  |
-| **E** | *leza* milagre |  | *lezi* fé | *lezo* templo | *lezu* espírito |
-| **I** | *liza* comunidade de fé | *lize* rito | *lizi* o sagrado | *lizo* altar | *lizu* sacerdote |
-| **O** | *loza* bruxa, bruxo | *loze* magia | *lozi* tradição | *lozo* amuleto | *lozu* ancestral |
-| **U** |  |  | *luzi* luto | *luzo* túmulo | *luzu* fantasma |
+| **A** |  | *laze* templo, igreja | *lazi* tradição | *lazo* divindade |  |
+| **E** | *leza* espírito, alma | *leze* panteão | *lezi* fé | *lezo* túmulo | *lezu* milagre |
+| **I** | *liza* comunidade de fé | *lize* rito | *lizi* o sagrado | *lizo* altar | *lizu* sacerdote, sacerdotisa, padre, bispo |
+| **O** |  | *loze* magia, bruxaria | *lozi* bruxa, bruxo | *lozo* amuleto | *lozu* ancestral |
+| **U** |  |  | *luzi* luto | *luzo* deus, deusa | *luzu* fantasma |
 
-**Palavras maiores:** *lazihi* mitologia, *lezisu* superstição, *lezobi* monge, *lezoda* mosteiro, *lezosa* catedral, *lezosu* capela, *lezoti* missa, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzoda* catacumba, *luzodi* cemitério, *luzosa* sarcófago, *luzosi* lápide, *luzovi* enterrar.
+**Palavras maiores:** *lazebi* monge, *lazeda* mosteiro, convento, *lazesa* catedral, *lazesu* capela, *lazeti* missa, *lezavi* invocar, *lezisu* superstição, *lezoda* catacumba, *lezodi* cemitério, *lezosa* sarcófago, *lezosi* lápide, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *luzohi* mitologia.
 
 ## L-F: O que prende
 

@@ -24,10 +24,10 @@
 | *zos* | debajo de |
 | *yes* | delante de, frente a |
 | *yos* | detrás de |
-| *dosi* | mesa |
-| *doso* | silla |
-| *dosa* | cama |
-| *domo* | cuarto, habitación |
+| *doya* | mesa |
+| *daso* | silla |
+| *duse* | cama |
+| *dumo* | cuarto, habitación |
 
 ## Cómo funciona
 
@@ -44,27 +44,27 @@
 | ikoki | Español |
 |---|---|
 | Bam kahe gi ki? | ¿Dónde está mi libro? |
-| Di gi zes dosi. | Está encima de la mesa. |
-| Prido gi zos dosa. | El gato está debajo de la cama. |
-| Pride gi yes dusi. | El perro está delante de la puerta. |
-| Boti gi yos doso. | El niño está detrás de la silla. |
+| Di gi zes doya. | Está encima de la mesa. |
+| Prixe gi zos duse. | El gato está debajo de la cama. |
+| Prazo gi yes desi. | El perro está delante de la puerta. |
+| Botu gi yos daso. | El niño está detrás de la silla. |
 | Da gi ke? | ¿Qué es esto? |
 | De kahe gi afimu. | Ese libro es bueno. |
-| Do disi gi akiru. | Aquella casa es bonita. |
-| Bi gi epi domo. | Ella está dentro del cuarto. |
-| Bam bela gi pi disi. | Mi madre está en casa. |
-| Dibi gi odo. | La ciudad está allí. |
-| Bam disi gi epa dibi. | Mi casa está lejos de la ciudad. |
+| Do diso gi akiru. | Aquella casa es bonita. |
+| Bi gi epi dumo. | Ella está dentro del cuarto. |
+| Bam bale gi pi diso. | Mi madre está en casa. |
+| Dobi gi odo. | La ciudad está allí. |
+| Bam diso gi epa dobi. | Mi casa está lejos de la ciudad. |
 
 ## Una conversación
 
 | ikoki | Español |
 |---|---|
-| Prido gi ki? | ¿Dónde está el gato? |
-| Uku bi gi zos dosi? | ¿Está debajo de la mesa? |
-| Hu. Bi gi zes dosa. | No. Está encima de la cama. |
-| La pride? | ¿Y el perro? |
-| Bi gi ipe, ape vide. | Está afuera, cerca del auto. |
+| Prixe gi ki? | ¿Dónde está el gato? |
+| Uku bi gi zos doya? | ¿Está debajo de la mesa? |
+| Hu. Bi gi zes duse. | No. Está encima de la cama. |
+| La prazo? | ¿Y el perro? |
+| Bi gi ipe, ape vido. | Está afuera, cerca del auto. |
 
 ## Tu turno
 
@@ -77,9 +77,9 @@ Dilo en ikoki, después abre las respuestas.
 
 <details><summary>Respuestas</summary>
 
-- Pili gi zes dosi.
+- Pili gi zes doya.
 - Bem disi gi ki?
-- da doso, de doso, do doso
+- da daso, de daso, do daso
 - *Zos*, la misma palabra con la vocal dada vuelta.
 
 </details>

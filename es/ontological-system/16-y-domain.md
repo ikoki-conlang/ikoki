@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · Español · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -82,8 +82,8 @@ Profundidad y lugar.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *yada* cordillera, sierra | *yade* meseta | *yadi* cerro, colina |  | *yadu* ladera, pendiente |
-| **I** | *yida* llanura | *yide* desierto | *yidi* campo | *yido* oasis |  |
-| **O** | *yoda* cañón (valle profundo) |  | *yodi* valle |  | *yodu* barranco |
+| **I** | *yida* llanura | *yide* desierto | *yidi* valle | *yido* oasis |  |
+| **O** | *yoda* cañón (valle profundo) |  | *yodi* campo, prado |  | *yodu* barranco, acantilado |
 | **U** | *yuda* cráter |  | *yudi* cueva | *yudo* agujero, hoyo | *yudu* abismo |
 
 **Palabras más largas:** *yudodi* madriguera, *yudodu* grieta profunda, *yudovi* perforar.
@@ -95,12 +95,12 @@ Profundidad y vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *yala* península | *yale* bahía | *yali* litoral | *yalo* golfo | *yalu* estrecho (de mar) |
-| **E** | *yela* cascada | *yele* corriente | *yeli* marea | *yelo* laguna | *yelu* pantano |
+| **E** | *yela* cascada | *yele* corriente (de agua) | *yeli* marea | *yelo* laguna | *yelu* pantano |
 | **I** | *yila* embalse | *yile* estanque |  | *yilo* manglar |  |
-| **O** | *yola* desembocadura |  | *yoli* curso del río | *yolo* arroyo pequeño |  |
-| **U** | *yula* ola |  | *yuli* costa | *yulo* playa |  |
+| **O** | *yola* desembocadura |  | *yoli* curso del río | *yolo* arroyo pequeño | *yolu* playa |
+| **U** |  | *yule* ola | *yuli* costa, orilla (del mar) |  |  |
 
-**Palabras más largas:** *yeliri* alga, *yulava* maremoto, tsunami.
+**Palabras más largas:** *yeliri* alga, *yuleva* maremoto, tsunami.
 
 ## Contrarios con Y
 

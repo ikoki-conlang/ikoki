@@ -10,86 +10,86 @@ Comece aqui. Aprenda um grupo por dia, e diga cada palavra em voz alta.
 
 | ikoki | Português |
 |---|---|
-| *bela* | mãe |
-| *belo* | pai |
+| *bale* | mãe |
+| *belu* | pai |
 | *bila* | irmã |
-| *bilo* | irmão |
-| *bola* | filha |
-| *bolo* | filho |
-| *beta* | mulher, dama |
-| *beto* | homem |
+| *bulo* | irmão |
+| *buba* | filha |
+| *boli* | filho |
+| *boti* | mulher, dama |
+| *bute* | homem |
 | *abipu* | amigável, amigo, amizade, amiga |
-| *boti* | criança |
+| *botu* | criança |
 
 ## Home
 
 | ikoki | Português |
 |---|---|
-| *disi* | casa |
-| *dusi* | porta |
-| *duso* | janela |
-| *dosi* | mesa |
-| *dosa* | cama |
-| *domo* | quarto |
-| *viso* | chave |
+| *diso* | casa |
+| *desi* | porta |
+| *dato* | janela |
+| *doya* | mesa |
+| *duse* | cama |
+| *dumo* | quarto |
+| *veyu* | chave |
 
 ## Comida e bebida
 
 | ikoki | Português |
 |---|---|
-| *pili* | água |
-| *pruse* | café |
+| *pilo* | água |
+| *priso* | café |
 | *prusu* | chá |
-| *prase* | pão |
-| *prife* | arroz |
-| *prefi* | carne |
-| *prosi* | sopa |
+| *proyu* | pão |
+| *prefa* | arroz |
+| *prifo* | carne |
+| *proxa* | sopa |
 | *prene* | maçã |
 
 ## Cidade e viagem
 
 | ikoki | Português |
 |---|---|
-| *dibi* | cidade |
-| *davo* | rua |
-| *davi* | caminho, estrada, via |
-| *dapi* | mercado, feira |
-| *daki* | escola, colégio |
-| *diya* | hospital |
-| *vide* | carro |
+| *dobi* | cidade |
+| *devi* | rua |
+| *dave* | caminho, estrada, via |
+| *dopu* | mercado, feira |
+| *dako* | escola, colégio |
+| *diye* | hospital |
+| *vido* | carro |
 | *vedo* | ônibus |
 
 ## Natureza
 
 | ikoki | Português |
 |---|---|
-| *dare* | sol |
+| *dure* | sol |
 | *daro* | lua |
-| *dari* | céu |
+| *dora* | céu |
 | *dire* | árvore |
-| *preli* | flor |
-| *dura* | mar |
-| *teli* | chuva |
-| *tali* | vento |
+| *proli* | flor |
+| *duhe* | mar |
+| *telu* | chuva |
+| *tilo* | vento |
 
 ## Animais
 
 | ikoki | Português |
 |---|---|
-| *pride* | cachorro |
-| *prido* | gato |
-| *pradi* | pássaro |
-| *prudi* | peixe |
-| *prede* | cavalo |
+| *prazo* | cachorro |
+| *prixe* | gato |
+| *prado* | pássaro |
+| *prude* | peixe |
+| *pruve* | cavalo |
 
 ## Tempo
 
 | ikoki | Português |
 |---|---|
-| *tina* | dia |
-| *tine* | manhã |
+| *ote* | dia |
+| *tone* | manhã |
 | *tino* | tarde, parte do dia |
-| *tinu* | noite |
+| *eto* | noite |
 | *tizi* | hoje |
 | *atizu* | amanhã |
 | *uzita* | ontem |

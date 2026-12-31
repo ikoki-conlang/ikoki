@@ -18,7 +18,7 @@
 | *eko* | hablar |
 | *ike* | aprender |
 | *eki* | enseñar |
-| *koha* | lengua, idioma |
+| *kihe* | lengua, idioma |
 | *kuho* | palabra |
 | *ogi* | esperar, aguardar |
 | *iga* | parar |
@@ -63,7 +63,7 @@
 |---|---|
 | Uku eko ikoki? | ¿Hablas ikoki? |
 | Ba ike. Gi uvoma. | Estoy aprendiendo. Es un poco difícil. |
-| Da koha gi amivu! Agi ti. | ¡Esta lengua es fácil! Empieza ahora. |
+| Da kihe gi amivu! Agi ti. | ¡Esta lengua es fácil! Empieza ahora. |
 | Hu kamo. Egi eko, emo. | No entiendo. Dilo otra vez, por favor. |
 | Agi ti! | ¡Empieza ahora! |
 
@@ -78,7 +78,7 @@ Dilo en ikoki, después abre las respuestas.
 
 <details><summary>Respuestas</summary>
 
-- Uku ba ma asu duso?
+- Uku ba ma asu dato?
 - Me evu.
 - Hu imu oki da kuho.
 - Uku ma ogi ada?

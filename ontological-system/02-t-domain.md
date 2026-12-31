@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -130,13 +130,13 @@ Time and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tana* eternity | *tane* millennium | *tani* era | *tano* century | *tanu* year |
-| **E** | *tena* semester | *tene* month |  | *teno* fortnight | *tenu* week |
-| **I** | *tina* day | *tine* morning | *tini* time | *tino* afternoon | *tinu* night |
-| **O** | *tona* distant future | *tone* future | *toni* present | *tono* past | *tonu* distant past |
-| **U** | *tuna* hour | *tune* minute | *tuni* moment | *tuno* instant | *tunu* second |
+| **A** | *tana* eternity | *tane* millennium | *tani* era, epoch | *tano* week | *tanu* distant past, antiquity |
+| **E** | *tena* semester | *tene* minute | *teni* past | *teno* fortnight |  |
+| **I** | *tina* distant future | *tine* time |  | *tino* afternoon |  |
+| **O** | *tona* hour | *tone* morning | *toni* present (time) | *tono* century | *tonu* year |
+| **U** |  | *tune* month | *tuni* moment | *tuno* instant | *tunu* second |
 
-**Longer words:** *tinesu* dew, *tinuri* bat (animal), *tinuti* small hours, *tonora* dinosaur.
+**Longer words:** *tenira* dinosaur, *tonesu* dew.
 
 ## T-D: Climate and seasons
 
@@ -144,13 +144,13 @@ Time and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tada* hurricane | *tade* storm |  | *tado* drought | *tadu* summer |
-| **E** | *teda* heat wave | *tede* sultry heat |  |  | *tedu* spring |
-| **I** |  | *tide* cloud | *tidi* climate | *tido* clear sky | *tidu* season |
-| **O** | *toda* gale | *tode* fog |  | *todo* breeze | *todu* autumn |
-| **U** | *tuda* blizzard | *tude* snow |  | *tudo* frost | *tudu* winter |
+| **A** | *tada* hurricane | *tade* storm, tempest |  | *tado* drought | *tadu* spring (season) |
+| **E** | *teda* heat wave | *tede* sultry heat |  | *tedo* frost | *tedu* winter |
+| **I** | *tida* gale | *tide* summer | *tidi* climate, weather | *tido* clear sky | *tidu* season |
+| **O** | *toda* cloud | *tode* fog, mist |  | *todo* breeze | *todu* autumn, fall |
+| **U** | *tuda* blizzard |  |  | *tudo* snow |  |
 
-**Longer words:** *tudeva* avalanche.
+**Longer words:** *tudova* avalanche.
 
 ## T-L: Wind, rain and lightning
 
@@ -158,11 +158,20 @@ Time and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* tornado |  | *tali* wind | *talo* whirlwind |  |
-| **E** | *tela* storm |  | *teli* rain | *telo* drizzle |  |
-| **I** |  | *tile* lightning | *tili* thunder |  |  |
+| **A** | *tala* tornado |  |  | *talo* whirlwind |  |
+| **E** | *tela* storm with rain, thunderstorm |  |  | *telo* drizzle | *telu* rain |
+| **I** |  |  | *tili* thunder | *tilo* wind |  |
+| **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *taliva* wind turbine blade.
+**Longer words:** *tilova* wind turbine blade.
+
+## T-X: The future
+
+Time and side.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** | *texa* future |  |  |  |  |
 
 ## T-Z: Luck and permanence
 
@@ -180,7 +189,8 @@ Time and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tata* tower clock | *tate* pendulum | *tati* clock | *tato* alarm clock | *tatu* wristwatch |
+| **A** | *tata* tower clock | *tate* clock |  | *tato* alarm clock | *tatu* wristwatch |
+| **E** |  | *tete* pendulum |  |  |  |
 
 ## Opposites with T
 

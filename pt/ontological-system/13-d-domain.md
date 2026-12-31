@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,18 +40,31 @@ _Versão 0.056a_
 | *aidi* | alcançar | *idia* | ficar aquém de |
 | *aidu* | atrair | *udia* | repelir |
 
+## D-F: Floresta, fronteira e torre
+
+Lugar e comparação.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** |  |  |  |  | *defu* torre |
+| **O** | *dofa* floresta |  |  |  |  |
+| **U** |  |  |  | *dufo* fronteira, umbral |  |
+
+**Palavras maiores:** *dofara* lobisomem, *dofare* onça, *dofaru* coiote, *dufodi* alfândega, *dufovi* limitar.
+
 ## D-P: Lojas e trabalho: onde se compra, se faz e se come
 
 Lugar e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* shopping | *dape* supermercado | *dapi* mercado | *dapo* loja | *dapu* quiosque |
-| **E** | *depa* usina | *depe* fábrica | *depi* local de trabalho | *depo* oficina |  |
-| **I** | *dipa* farmácia | *dipe* padaria | *dipi* mercearia | *dipo* confeitaria | *dipu* açougue |
-| **O** | *dopa* churrascaria | *dope* pizzaria | *dopi* restaurante | *dopo* lanchonete | *dopu* bar |
+| **A** | *dapa* shopping | *dape* supermercado | *dapi* local de trabalho |  | *dapu* quiosque |
+| **E** | *depa* usina |  | *depi* loja | *depo* oficina |  |
+| **I** | *dipa* farmácia | *dipe* padaria | *dipi* mercearia | *dipo* muro | *dipu* açougue |
+| **O** | *dopa* churrascaria | *dope* pizzaria | *dopi* restaurante | *dopo* lanchonete | *dopu* mercado, feira |
+| **U** | *dupa* confeitaria | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palavras maiores:** *dapisi* estabelecimento, *dapusi* banca, *dipebi* padeiro, *dipobi* confeiteiro, *dipubi* açougueiro.
+**Palavras maiores:** *dapusi* banca, *dipebi* padeiro, *dipubi* açougueiro, *dopusi* estabelecimento, *dupabi* confeiteiro, *dupebi* fabricante.
 
 ## D-K: Escola: os lugares
 
@@ -59,10 +72,10 @@ Lugar e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daka* universidade | *dake* faculdade | *daki* escola, colégio | *dako* jardim de infância | *daku* creche |
+| **A** | *daka* universidade | *dake* faculdade |  | *dako* escola, colégio | *daku* creche |
 | **I** | *dika* campus | *dike* auditório | *diki* laboratório | *diko* estúdio | *diku* cabine |
 
-**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakihi* matrícula, inscrição, *dakiva* evasão escolar.
+**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobu* calouro, novato da escola, kouhai, *dakohi* matrícula, inscrição, *dakohivi* matricular, inscrever, *dakova* evasão escolar.
 
 ## D-B: Cidade e território
 
@@ -70,13 +83,13 @@ Lugar e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daba* mundo | *dabe* continente | *dabi* território |  | *dabu* ilha |
-| **E** | *deba* país |  | *debi* estado |  |  |
-| **I** | *diba* capital |  | *dibi* cidade | *dibo* vila | *dibu* bairro |
-| **O** | *doba* parque |  |  | *dobo* praça |  |
-| **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* esquina | *dubu* vaga |
+| **A** |  | *dabe* país | *dabi* território |  |  |
+| **E** | *deba* mundo | *debe* continente | *debi* estado | *debo* esquina |  |
+| **I** | *diba* capital |  |  | *dibo* vila | *dibu* bairro |
+| **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
+| **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *dabuda* arquipélago, *dibidu* periferia, *dibudu* favela, *dubodi* cruzamento de ruas, cruzamento, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -84,11 +97,13 @@ Lugar e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dama* palácio | *dame* castelo | *dami* residência | *damo* apartamento | *damu* cabana |
-| **E** | *dema* hotel | *deme* pousada | *demi* alojamento | *demo* abrigo | *demu* barraco |
-| **O** | *doma* salão |  | *domi* cômodo | *domo* quarto | *domu* banheiro |
+| **A** | *dama* palácio | *dame* sala | *dami* residência | *damo* apartamento | *damu* cabana |
+| **E** |  | *deme* pousada | *demi* alojamento | *demo* abrigo | *demu* hotel |
+| **I** |  | *dime* banheiro | *dimi* cômodo |  | *dimu* barraco |
+| **O** | *doma* salão, sala principal |  | *domi* castelo |  |  |
+| **U** |  |  |  | *dumo* quarto |  |
 
-**Palavras maiores:** *damosi* condomínio, *domusi* vaso sanitário.
+**Palavras maiores:** *damosi* condomínio, *dimesi* vaso sanitário.
 
 ## D-G: Lugares de esporte
 
@@ -96,12 +111,21 @@ Lugar e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daga* estádio | *dage* ginásio | *dagi* quadra | *dago* academia de ginástica | *dagu* piscina |
-| **E** | *dega* portão |  | *degi* fechadura | *dego* maçaneta | *degu* dobradiça |
+| **A** | *daga* estádio | *dage* piscina | *dagi* quadra | *dago* academia de ginástica |  |
+| **E** | *dega* telhado | *dege* ginásio | *degi* fechadura | *dego* maçaneta | *degu* dobradiça |
 | **I** | *diga* tranca |  | *digi* cadeado |  | *digu* trinco |
 | **O** | *doga* vitral |  | *dogi* cortina |  | *dogu* claraboia |
+| **U** | *duga* portão |  |  |  |  |
 
-**Palavras maiores:** *dogise* persiana.
+**Palavras maiores:** *degari* jabuti, *degasu* beiral, *dogise* persiana.
+
+## D-T: Janela
+
+Lugar e tempo.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  |  | *dato* janela |  |
 
 ## D-V: Vias
 
@@ -109,11 +133,12 @@ Lugar e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dava* rodovia | *dave* avenida | *davi* caminho | *davo* rua | *davu* beco, ruela |
-| **E** | *deva* ponte | *deve* túnel | *devi* calçada | *devo* trilha | *devu* lombada, quebra-molas |
+| **A** | *dava* rodovia | *dave* caminho, estrada, via | *davi* calçada |  | *davu* beco, ruela |
+| **E** |  | *deve* túnel | *devi* rua | *devo* trilha | *devu* lombada, quebra-molas |
 | **I** | *diva* acesso | *dive* atalho | *divi* travessia | *divo* desvio | *divu* bloqueio |
+| **O** |  |  |  |  | *dovu* ponte |
 
-**Palavras maiores:** *davidu* acostamento, *divuvi* bloquear.
+**Palavras maiores:** *davedu* acostamento, *divuvi* bloquear.
 
 ## D-R: Natureza
 
@@ -121,12 +146,13 @@ Lugar e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dara* universo | *dare* sol | *dari* céu | *daro* lua |  |
-| **E** | *dera* erva |  | *deri* muda, de planta |  | *deru* erva daninha |
-| **I** | *dira* floresta | *dire* árvore | *diri* natureza | *diro* galho | *diru* folha |
-| **U** | *dura* mar | *dure* rio | *duri* lago | *duro* riacho | *duru* poça |
+| **A** | *dara* universo |  |  | *daro* lua | *daru* erva daninha |
+| **E** | *dera* erva |  | *deri* muda, de planta |  | *deru* rio |
+| **I** |  | *dire* árvore | *diri* natureza | *diro* galho |  |
+| **O** | *dora* céu |  | *dori* folha |  |  |
+| **U** |  | *dure* sol |  | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *dareri* erva-de-são-joão, *dareru* camomila, *dirara* lobisomem, *dirare* onça, *diraru* coiote, *direbi* druida, *direri* orquídea, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *diruri* samambaia, *diruro* trevo, *diruru* lagarta, *duraba* almirante, *durabu* pirata, *durahi* concha do mar, *durara* polvo, *durare* lagosta, *durari* água-viva, *duraru* estrela-do-mar, *durava* marinha, *durera* hipopótamo, *dureri* capivara, *dureru* lontra, *durori* truta.
+**Palavras maiores:** *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direri* orquídea, *direvavo* machado, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dureri* erva-de-são-joão, *dureru* camomila, *durori* truta.
 
 ## D-S: Partes da casa
 
@@ -134,13 +160,13 @@ Lugar e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dasa* telhado | *dase* teto | *dasi* parede |  | *dasu* chão |
-| **E** | *desa* torre | *dese* sótão | *desi* andar | *deso* mezanino | *desu* porão |
-| **I** | *disa* prédio, edifício |  | *disi* casa |  |  |
-| **O** | *dosa* cama | *dose* sofá | *dosi* mesa | *doso* cadeira | *dosu* banqueta |
-| **U** | *dusa* corredor | *duse* escada | *dusi* porta | *duso* janela | *dusu* degrau |
+| **A** |  | *dase* teto | *dasi* andar, piso de prédio | *daso* cadeira | *dasu* banqueta, banco de sentar |
+| **E** |  | *dese* sótão | *desi* porta | *deso* mezanino | *desu* porão |
+| **I** | *disa* prédio, edifício |  |  | *diso* casa |  |
+| **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
+| **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasari* jabuti, *dasasu* beiral, *dasihi* grafite, pichação, *dasiru* lagartixa, *dasudi* assoalho, *dasuru* toupeira, *dasuse* tapete, *dasuvi* varrer, *disasa* arranha-céu, *disibi* mordomo, *disisi* móvel, mobília, *dosasa* beliche, *dosesu* poltrona, *dosisa* toalha de mesa, *dosise* jogo americano, *dosisi* guardanapo, *dososa* trono, *dososu* sela, *dusedi* andaime, *dusesa* escadaria, *duseso* escada em caracol, *duside* umbral, *dusidi* varanda, *dusidu* sacada.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *disasa* arranha-céu, *disobi* mordomo, *disopabe* viga, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dusesa* beliche.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -149,11 +175,12 @@ Lugar e fala.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daha* senado | *dahe* câmara | *dahi* assembleia |  |  |
-| **E** | *deha* ministério | *dehe* secretaria | *dehi* instituição | *deho* departamento | *dehu* agência |
-| **I** | *diha* quartel | *dihe* delegacia | *dihi* posto |  | *dihu* cela |
-| **U** | *duha* banco, de dinheiro | *duhe* cartório |  |  | *duhu* guichê |
+| **E** | *deha* ministério | *dehe* secretaria | *dehi* instituição, órgão público | *deho* departamento | *dehu* agência |
+| **I** | *diha* quartel | *dihe* delegacia | *dihi* posto | *diho* parede | *dihu* cela |
+| **O** |  | *dohe* cartório |  |  |  |
+| **U** | *duha* banco, de dinheiro | *duhe* mar |  |  | *duhu* guichê |
 
-**Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto, *duhahi* depósito bancário, *duhasi* caixa eletrônico.
+**Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto, *dihohi* grafite, pichação, *dihoru* lagartixa, *duhahi* depósito bancário, *duhasi* caixa eletrônico, *duheba* almirante, *duhebu* pirata, *duhehi* concha do mar, *duhera* polvo, *duhere* lagosta, *duheri* água-viva, *duheru* estrela-do-mar, *duheva* marinha.
 
 ## D-N: Completude
 
@@ -182,12 +209,13 @@ Lugar e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dala* topo | *dale* superfície | *dali* meio, o meio de algo | *dalo* base | *dalu* fundo, o fundo de algo |
-| **E** | *dela* distância |  | *deli* posição | *delo* vizinhança |  |
-| **I** | *dila* ambiente | *dile* área | *dili* lugar, local | *dilo* canto | *dilu* ponto exato |
-| **O** | *dola* frente, a parte da frente |  | *doli* lado |  | *dolu* verso |
+| **A** | *dala* topo, pico | *dale* superfície | *dali* meio, o meio de algo | *dalo* base | *dalu* fundo, o fundo de algo |
+| **E** | *dela* lado |  | *deli* posição | *delo* vizinhança |  |
+| **I** | *dila* ambiente | *dile* área, zona | *dili* lugar, local | *dilo* canto | *dilu* ponto exato |
+| **O** | *dola* frente, a parte da frente |  |  |  | *dolu* verso, a parte de trás |
+| **U** | *dula* distância |  |  |  |  |
 
-**Palavras maiores:** *dilihi* coordenada, *dilivi* localizar, *doliri* caranguejo.
+**Palavras maiores:** *delari* caranguejo, *dilihi* coordenada, *dilivi* localizar.
 
 ## D-X: Fazenda
 
@@ -196,8 +224,9 @@ Lugar e lado.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daxa* estância | *daxe* fazenda | *daxi* propriedade rural | *daxo* chácara, sítio | *daxu* roça, lavoura |
-| **I** | *dixa* pasto | *dixe* curral | *dixi* estrebaria | *dixo* chiqueiro | *dixu* galinheiro |
+| **I** | *dixa* pasto | *dixe* curral | *dixi* estrebaria, estábulo | *dixo* chiqueiro | *dixu* galinheiro |
 | **O** | *doxa* silo | *doxe* celeiro |  |  |  |
+| **U** |  |  |  | *duxo* lago |  |
 
 **Palavras maiores:** *daxabi* gaúcho.
 
@@ -209,9 +238,10 @@ Lugar e profundidade.
 |---|---|---|---|---|---|
 | **A** | *daya* terremoto | *daye* incêndio | *dayi* desastre natural | *dayo* enchente | *dayu* deslizamento |
 | **E** | *deya* resgate | *deye* socorro | *deyi* emergência | *deyo* acidente | *deyu* desastre |
-| **I** | *diya* hospital | *diye* pronto-socorro | *diyi* clínica | *diyo* consultório |  |
+| **I** |  | *diye* hospital | *diyi* clínica | *diyo* consultório |  |
+| **O** | *doya* mesa | *doye* pronto-socorro |  |  |  |
 
-**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro.
+**Palavras maiores:** *deyavi* resgatar, *deyovi* colidir, bater o carro, *doyasa* toalha de mesa, *doyase* jogo americano, *doyasi* guardanapo.
 
 ## D-Z: Destino da alma
 

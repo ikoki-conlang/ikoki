@@ -25,8 +25,8 @@
 | *pu* | ～のために、～へ |
 | *mu* | ～してはいけない |
 | *ada* | ここ |
-| *dusi* | ドア |
-| *duso* | 窓 |
+| *desi* | ドア |
+| *dato* | 窓 |
 | *kahe* | 本 |
 
 ## しくみ
@@ -35,7 +35,7 @@
 
 単語全体ではなく、母音だけがひっくり返る組も少しあります：*ize* 上がる、*izo* 下がる。
 
-***mu* は禁止です：** *Mu asu dusi!*、ドアを開けないで！
+***mu* は禁止です：** *Mu asu desi!*、ドアを開けないで！
 
 ***pu* は「～に」「～のために」。** *Akri kahe pu bam bila*、私の妹に本をあげて。
 
@@ -43,23 +43,23 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Asu dusi, emo. | ドアを開けてください。 |
-| Usa duso! | 窓を閉めて！ |
+| Asu desi, emo. | ドアを開けてください。 |
+| Usa dato! | 窓を閉めて！ |
 | Ade ada! | ここに来て！ |
 | Mu ika kahe! | 本を忘れないで！ |
-| Mi eda pu disi. | 家に帰りたいです。 |
+| Mi eda pu diso. | 家に帰りたいです。 |
 | Akri kahe pu bam bila. | 私の妹に本をあげて。 |
 | Ba aku, be uka. | 私が質問して、あなたが答えます。 |
-| Bo irka prase la akri pruse. | 彼らはパンを受け取って、コーヒーをあげます。 |
-| Uku aki bam kohu? | 私の名前を覚えていますか？ |
+| Bo irka proyu la akri priso. | 彼らはパンを受け取って、コーヒーをあげます。 |
+| Uku aki bam kohi? | 私の名前を覚えていますか？ |
 
 ## 会話
 
 | ikoki | 日本語 |
 |---|---|
-| Ade ada, emo. Asu duso. | ここに来てください。窓を開けて。 |
-| Hu. Mu asu duso! | いいえ。窓を開けないで！ |
-| Uku mi asu dusi? | ドアを開けたいですか？ |
+| Ade ada, emo. Asu dato. | ここに来てください。窓を開けて。 |
+| Hu. Mu asu dato! | いいえ。窓を開けないで！ |
+| Uku mi asu desi? | ドアを開けたいですか？ |
 | Ha. Mi eda. Iha! | はい。行きたいです。さようなら！ |
 | Mu ika bem kahe! | あなたの本を忘れないで！ |
 
@@ -74,9 +74,9 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Usa dusi!
+- Usa desi!
 - Ade po ba!
-- Mu usa duso.
+- Mu usa dato.
 - *aku*。*uka* を逆から読んだものです。
 
 </details>

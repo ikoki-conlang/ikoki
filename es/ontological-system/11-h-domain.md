@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,8 +40,8 @@ Habla y tiempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hata* cadena perpetua | *hate* régimen cerrado | *hati* pena | *hato* libertad condicional | *hatu* servicio comunitario |
-| **E** | *heta* imprescriptible |  | *heti* plazo legal |  | *hetu* prescripción |
+| **A** | *hata* cadena perpetua | *hate* pena, castigo de la ley |  | *hato* libertad condicional | *hatu* servicio comunitario |
+| **E** | *heta* imprescriptible | *hete* régimen cerrado | *heti* plazo legal |  | *hetu* prescripción |
 | **I** | *hita* prisión preventiva |  | *hiti* prisión temporal |  | *hitu* flagrancia |
 | **O** | *hota* amnistía | *hote* indulto | *hoti* fianza | *hoto* habeas corpus |  |
 
@@ -53,13 +53,13 @@ Habla y conocimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* interrogatorio | *hake* cuestionario | *haki* pregunta, cuestión |  |  |
+| **A** | *haka* interrogatorio | *hake* cuestionario |  |  |  |
 | **E** | *heka* polémica | *heke* diálogo | *heki* conversación | *heko* charla | *heku* cuchicheo |
-| **I** | *hika* grito |  | *hiki* voz |  | *hiku* murmullo |
+| **I** | *hika* grito | *hike* pregunta, cuestión |  |  | *hiku* murmullo, susurro |
 | **O** | *hoka* oratoria |  | *hoki* lenguaje | *hoko* acento (al hablar) | *hoku* jerga |
-| **U** |  |  | *huki* respuesta |  |  |
+| **U** |  |  | *huki* respuesta | *huko* voz |  |
 
-**Palabras más largas:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megáfono, *hikuku* ronronear.
+**Palabras más largas:** *hekivi* dialogar, *hikehi* encuesta (de opinión), *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukosa* megáfono.
 
 ## H-B: Quién habla en el tribunal
 
@@ -80,12 +80,13 @@ Habla y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *hema* absolución | *heme* reparación (de un daño) |  |  | *hemu* defensor |
-| **I** | *hima* tribunal supremo | *hime* sentencia | *himi* juicio | *himo* tribunal | *himu* juez |
-| **O** |  | *home* multa | *homi* acusar |  | *homu* acusador |
-| **U** | *huma* tortura | *hume* castigo |  | *humo* prisión, cárcel |  |
+| **A** |  |  |  | *hamo* tribunal | *hamu* defensor |
+| **E** | *hema* absolución | *heme* reparación (de un daño) |  |  | *hemu* esclavo |
+| **I** | *hima* tribunal supremo | *hime* sentencia | *himi* juicio |  | *himu* juez |
+| **O** | *homa* prisión, cárcel | *home* multa | *homi* acusar |  | *homu* acusador |
+| **U** | *huma* tortura | *hume* castigo |  |  |  |
 
-**Palabras más largas:** *hemavi* absolver, *himivi* juzgar, *humevi* castigar, *humodu* jaula, *humosi* esposas (de policía), *humosu* collar, *humovi* arrestar.
+**Palabras más largas:** *hemavi* absolver, *himivi* juzgar, *homadu* jaula, *homasi* esposas (de policía), *homasu* collar (de animal), *homavi* arrestar, encarcelar, *humevi* castigar.
 
 ## H-G: Ramas del derecho
 
@@ -118,12 +119,12 @@ Habla y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *hari* opinión |  |  |
-| **E** | *hera* realidad | *here* hecho | *heri* caso | *hero* rumor | *heru* engaño |
-| **I** | *hira* prueba (de un hecho) | *hire* evidencia | *hiri* argumento | *hiro* indicio, pista | *hiru* corazonada |
+| **E** | *hera* realidad | *here* hecho | *heri* secreto | *hero* rumor | *heru* equivocación, malentendido |
+| **I** | *hira* prueba (de un hecho) | *hire* evidencia | *hiri* argumento | *hiro* indicio, pista | *hiru* corazonada, conjetura |
 | **O** | *hora* corregir | *hore* precisión | *hori* resultado | *horo* desliz |  |
-| **U** | *hura* revelación | *hure* confesión | *huri* secreto | *huro* disfraz (engaño) | *huru* fraude |
+| **U** | *hura* revelación | *hure* confesión | *huri* caso | *huro* disfraz (engaño) | *huru* fraude |
 
-**Palabras más largas:** *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurivi* chantajear, *hurovi* fingir.
+**Palabras más largas:** *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
 
 ## H-S: Gramática
 
@@ -188,11 +189,12 @@ Habla y lado.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *haxa* masacre | *haxe* asesinato | *haxi* violencia | *haxo* agresión | *haxu* amenaza |
-| **E** | *hexa* secuestro | *hexe* asalto, robo | *hexi* crimen, delito | *hexo* hurto | *hexu* infracción |
-| **O** | *hoxa* criminal | *hoxe* ladrón | *hoxi* sospechoso | *hoxo* testigo | *hoxu* víctima |
-| **U** | *huxa* organización criminal |  | *huxi* pandilla, banda (de criminales) |  | *huxu* cómplice |
+| **E** | *hexa* secuestro | *hexe* asalto, robo |  | *hexo* hurto | *hexu* infracción |
+| **I** |  |  | *hixi* sospechoso |  |  |
+| **O** | *hoxa* criminal |  | *hoxi* crimen, delito | *hoxo* testigo | *hoxu* víctima |
+| **U** | *huxa* organización criminal | *huxe* ladrón | *huxi* pandilla, banda (de criminales) |  | *huxu* cómplice |
 
-**Palabras más largas:** *haxebi* asesino, asesina, *haxevi* matar, *haxuvi* amenazar, *hexabi* secuestrador, *hexabu* rehén, *hexavi* secuestrar, *hexevi* robar, *hoxivi* sospechar, *hoxovi* atestiguar.
+**Palabras más largas:** *haxebi* asesino, asesina, *haxevi* matar, *haxuvi* amenazar, *hexabi* secuestrador, *hexabu* rehén, *hexavi* secuestrar, *hexevi* robar, *hixivi* sospechar, *hoxovi* atestiguar.
 
 ## H-Y: El caso
 

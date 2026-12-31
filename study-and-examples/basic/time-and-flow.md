@@ -58,7 +58,7 @@ Tense counts until the end of the sentence. A story can open with *To.* alone an
 |---|---|
 | Bi eti to ida. | He has already left. |
 | Bi ite pri ire. | He is still sleeping. |
-| Bi klu buhi pruse. | He never drinks coffee. |
+| Bi klu buhi priso. | He never drinks coffee. |
 
 ## Before, after, during
 
@@ -74,16 +74,16 @@ Tense counts until the end of the sentence. A story can open with *To.* alone an
 | Ikoki | English |
 |---|---|
 | Ba oki atu ire. | I read before sleeping. |
-| Ba afli ada sa duno tanu. | I have lived here for ten years. |
-| Te adi pi duno tune. | I will arrive in ten minutes. |
+| Ba afli ada sa duno tonu. | I have lived here for ten years. |
+| Te adi pi duno tene. | I will arrive in ten minutes. |
 
 ## Clock and calendar
 
-- A number before the word counts: *une tuna*, three hours.
-- A number after the word names: *tuna une*, three o'clock; *tene uno*, January.
-- Dates go from the day to the year: *tina duni, tene uno*, January 20.
+- A number before the word counts: *une tona*, three hours.
+- A number after the word names: *tona une*, three o'clock; *tune uno*, January.
+- Dates go from the day to the year: *ote duni, tune uno*, January 20.
 
 | Ikoki | English |
 |---|---|
-| Tuna gi oko? | What time is it? |
-| Tizi gi tenu anu. | Today is Saturday. |
+| Tona gi oko? | What time is it? |
+| Tizi gi tano anu. | Today is Saturday. |

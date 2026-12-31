@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -92,13 +92,13 @@ Quantidade e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nama* salário | *name* dinheiro | *nami* ganho | *namo* cédula | *namu* gorjeta |
-| **E** | *nema* moeda | *neme* produto | *nemi* venda |  | *nemu* vendedor |
-| **I** | *nima* economia | *nime* preço | *nimi* comércio |  | *nimu* comerciante |
-| **O** |  | *nome* conta | *nomi* compra |  | *nomu* cliente |
+| **A** | *nama* salário | *name* dinheiro | *nami* ganho, renda | *namo* cédula, nota de dinheiro | *namu* gorjeta |
+| **E** | *nema* preço |  | *nemi* venda |  | *nemu* vendedor |
+| **I** | *nima* economia |  | *nimi* comércio, troca | *nimo* produto, mercadoria | *nimu* comerciante |
+| **O** |  | *nome* conta, o que se paga | *nomi* moeda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* dever dinheiro | *numi* dívida | *numo* pagar | *numu* devedor |
 
-**Palavras maiores:** *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemasi* caixa registradora, *nimivu* contrabando, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
+**Palavras maiores:** *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
 
 ## N-G: Sinal e rede
 
@@ -117,11 +117,11 @@ Quantidade e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nava* patrimônio | *nave* crédito | *navi* recurso | *navo* despesa |  |
-| **E** | *neva* imposto | *neve* taxa | *nevi* custo | *nevo* desconto | *nevu* isenção |
-| **I** |  | *nive* fartura | *nivi* estoque |  | *nivu* nulo |
-| **O** | *nova* herança | *nove* doação | *novi* propriedade | *novo* empréstimo | *novu* aluguel |
+| **E** |  | *neve* taxa | *nevi* custo | *nevo* desconto | *nevu* isenção |
+| **I** | *niva* herança | *nive* fartura | *nivi* estoque |  | *nivu* nulo |
+| **O** | *nova* imposto | *nove* doação | *novi* propriedade | *novo* empréstimo | *novu* aluguel |
 
-**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *nevovi* pechinchar, *novavi* herdar, *novevi* doar, *novuvi* alugar.
+**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *nevovi* pechinchar, *nivavi* herdar, *novevi* doar, *novuvi* alugar.
 
 ## N-R: Relações entre números
 
@@ -141,13 +141,13 @@ Quantidade e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* maioria | *nasi* quantidade | *naso* parte | *nasu* resto |
-| **E** |  | *nese* comprimento | *nesi* tamanho |  |  |
+| **A** | *nasa* total | *nase* maioria | *nasi* quantidade | *naso* parte | *nasu* resto, saldo |
+| **E** |  | *nese* comprimento | *nesi* tamanho | *neso* dupla, par | *nesu* peso |
 | **I** | *nisa* quilômetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
-| **O** | *nosa* tonelada | *nose* quilo | *nosi* peso | *noso* grama, medida de peso | *nosu* miligrama |
-| **U** | *nusa* multidão | *nuse* conjunto | *nusi* grupo | *nuso* dupla, par | *nusu* indivíduo |
+| **O** | *nosa* tonelada | *nose* quilo |  | *noso* grama, medida de peso | *nosu* miligrama |
+| **U** | *nusa* multidão | *nuse* conjunto |  | *nuso* grupo | *nusu* indivíduo |
 
-**Palavras maiores:** *nosisi* halter, *nosisu* contrapeso, *nosivi* pesar, *nusobi* casal.
+**Palavras maiores:** *nesobi* casal, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar.
 
 ## N-F: Matemática
 

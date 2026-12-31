@@ -10,17 +10,17 @@
 |---|---|
 | Nis aipa abu, efa hu aipa. | Algumas coisas dependem de nós, outras não dependem. |
 | Hari, mazo la magi aipa abu. | A opinião, o impulso e o desejo dependem de nós. |
-| Bisi, liha la anipu hu aipa. | O corpo, a fama e a riqueza não dependem. |
+| Besu, liha la anipu hu aipa. | O corpo, a fama e a riqueza não dependem. |
 | Tahe hu gi afimu, la hu gi umifa. | Um evento não é bom, e não é mau. |
-| Himi opi di mizova biti. | O julgamento sobre ele perturba a pessoa. |
-| Akemu biti mi ke vi igi. Bi hu ogi ke vi bi mi. | A pessoa sábia quer o que acontece. Ela não espera o que ela quer. |
+| Himi opi di mizova bito. | O julgamento sobre ele perturba a pessoa. |
+| Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | A pessoa sábia quer o que acontece. Ela não espera o que ela quer. |
 | Da gi meza. | Isso é o amor ao destino. |
-| Pi tine, bi komivi uvima pa tina. | De manhã, ela imagina as dificuldades do dia. |
-| Pi tinu, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
+| Pi tone, bi komivi uvima pa ote. | De manhã, ela imagina as dificuldades do dia. |
+| Pi eto, bi gekovi ke vi bi to avu. | De noite, ela verifica o que ela fez. |
 | Oviro hu gi mozu: di gi naso pa diri. | A morte não é um mal: ela é parte da natureza. |
 | Abihu gi ufu moza. Nasu gi mozi. | A virtude é o único bem. O resto é indiferente. |
 
-## O mapa e o território · Kupo La Dabi
+## O mapa e o território · Kapo La Dabi
 
 | ikoki | Português |
 |---|---|
@@ -28,10 +28,10 @@
 | Uta, di to irbi hera. | Depois, ela escondia a realidade. |
 | Uta, di to irbi vi nu hera to iri. | Depois, ela escondia que nenhuma realidade existia. |
 | Ti, di kre lami po nus. Di gi sahu. | Agora, ela não tem relação com nada. Ela é um simulacro. |
-| Kupo ade atu dabi. | O mapa vem antes do território. |
+| Kapo ade atu dabi. | O mapa vem antes do território. |
 | Ka aima sahi aima magi. | Quem controla o signo controla o desejo. |
 | Ahiru mava hu aipu: di sihivi. | O poder verdadeiro não obriga: ele seduz. |
-| Di adri kehi, la biti asi epi di. | Ele cria uma história, e as pessoas entram nela. |
+| Di adri kezi, la bito asi epi di. | Ele cria uma história, e as pessoas entram nela. |
 
 ## Metafísica · Kaza
 
@@ -40,7 +40,7 @@
 | Ku nis iri, la hu prozu? | Por que algo existe, e não o nada? |
 | Prazi gi ke? | O que é o ser? |
 | Nas go, lo nis ge. | Tudo muda, mas algo permanece. |
-| Prulu gi dire pi prezu. Dire gi prulu pi preza. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
+| Prulo gi dire pi prezu. Dire gi prulo pi preza. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
 | Ke vi gi ze ofu ke vi gi zo. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gefi. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
 | Nas zegivi, nus gi ve iga. | Tudo vibra, nada está parado. |
@@ -52,16 +52,16 @@
 
 | ikoki | Português |
 |---|---|
-| Veza to adi pu diye, po beto pa danu tanu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
+| Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
-| Vepa to burevi bim bede, ete una tuna. | O cirurgião operou o coração dele, durante quatro horas. |
+| Vepa to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi prexa. | Agora, ele está na terapia intensiva. |
-| Vepi isivi move pa baya, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
+| Vapi isivi move pa beya, la segi. | O enfermeiro mede a pressão arterial, e a temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | O paciente ainda está fraco, mas ele já fala. |
-| Li nas eda afimu, bi irka prexu pi tenu uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
-| Pruro hu gi pruru: proxa hu iro boru. | Bactéria não é vírus: antibiótico não cura gripe. |
+| Li nas eda afimu, bi irka prexu pi tano uno. | Se tudo der certo, ele recebe alta na segunda-feira. |
+| Pruro hu gi beka: praka hu iro boro. | Bactéria não é vírus: antibiótico não cura gripe. |
 
-## No tribunal · Pi Himo
+## No tribunal · Pi Hamo
 
 | ikoki | Português |
 |---|---|
@@ -73,7 +73,7 @@
 | Himu oki hevi: hebu gi ohivo. | O juiz lê a decisão judicial: o réu é inocente. |
 | Hiba te havovi. | O promotor vai recorrer. |
 | Num gi oviho atu ita pa hayi. | Ninguém é culpado antes do fim do processo judicial. |
-| Bame gi fi pu bu. | A lei é igual para todos. |
+| Bamo gi fi pu bu. | A lei é igual para todos. |
 
 ## Programar com IA · Kakivi Po Kana
 
@@ -81,7 +81,7 @@
 |---|---|
 | Hu ake kakivi, lo kre kime. | Eu não sei programar, mas eu tenho ideias. |
 | Ba iko keta pu kute. | Eu escrevo um prompt para o agente de IA. |
-| Di airu kano, la ba gekivi. | Ele gera o código, e eu testo. |
+| Di airu koni, la ba gekivi. | Ele gera o código, e eu testo. |
 | Kani kokevi. | O programa trava. |
 | Ba afaluvi koki, la opu di pi heki. | Eu copio o bug, e o colo na conversa. |
 | Kute idu koki, la ivu di. | O agente de IA encontra o bug, e o conserta. |
@@ -95,23 +95,23 @@
 | ikoki | Português |
 |---|---|
 | Mu kexivi pi upifa koli. | Não clique em um link desconhecido. |
-| Duha hu emo kenu epo kohi. | O banco não pede a senha por mensagem. |
-| Li kohi kre igo, da dri gi koxo. | Se a mensagem tem pressa, isso pode ser um golpe digital. |
+| Duha hu emo kenu epo koho. | O banco não pede a senha por mensagem. |
+| Li koho kre igo, da dri gi koxo. | Se a mensagem tem pressa, isso pode ser um golpe digital. |
 | Kro asixu kenu, ulifa pi na uno kene. | Use uma senha comprida, diferente em cada site. |
-| Kilevi kulo la kona. | Atualize o telefone e o computador. |
-| Li nim kixuvi kona, aifu kenu. | Se alguém invadir o computador, troque a senha. |
+| Kilevi kalo la kane. | Atualize o telefone e o computador. |
+| Li nim kixuvi kane, aifu kenu. | Se alguém invadir o computador, troque a senha. |
 
 ## O céu · Dari
 
 | ikoki | Português |
 |---|---|
-| Zidi une zativi dare. | O planeta Terra orbita o Sol. |
-| Zata gi uno tanu, la zatu gi uno tina. | Uma translação é um ano, e uma rotação é um dia. |
-| Daro zativi zidi une. | A Lua orbita o planeta Terra. |
-| Zara pa dare adi pi inu tune. | A luz do Sol chega em oito minutos. |
-| Zeta hu gi uno tini: di gi dela. | Um ano-luz não é um tempo: ele é uma distância. |
+| Zido une zativi dure. | O planeta Terra orbita o Sol. |
+| Zata gi uno tonu, la zatu gi uno ote. | Uma translação é um ano, e uma rotação é um dia. |
+| Daro zativi zido une. | A Lua orbita o planeta Terra. |
+| Zare pa dure adi pi inu tene. | A luz do Sol chega em oito minutos. |
+| Zeta hu gi uno tine: di gi dula. | Um ano-luz não é um tempo: ele é uma distância. |
 | Pi xis zada, zudu iri. | No centro da galáxia, um buraco negro existe. |
-| Hifu zara hu odi pa di. | Nem a luz foge dele. |
+| Hifu zare hu odi pa di. | Nem a luz foge dele. |
 | Dara ane. | O universo cresce. |
 
 ## A célula · Privo
@@ -121,12 +121,12 @@
 | Na privi kre privo. | Toda criatura tem células. |
 | Yara efli privo. | A membrana celular protege a célula. |
 | Yaro irko yaru. | O núcleo da célula guarda o DNA. |
-| Yaru gi kipu pu bisi. | O DNA é uma instrução para o corpo. |
+| Yaru gi kipu pu besu. | O DNA é uma instrução para o corpo. |
 | Provo go kipu. | Uma mutação muda a instrução. |
 | Kli, provo evi priva. | Às vezes, a mutação ajuda a espécie. |
-| Pi ne tanu, priva aro. | Em muitos anos, a espécie evolui. |
+| Pi ne tonu, priva aro. | Em muitos anos, a espécie evolui. |
 
-## O método científico · Meki Pa Kiyi
+## O método científico · Meki Pa Keyi
 
 | ikoki | Português |
 |---|---|
@@ -135,19 +135,19 @@
 | Bi avu kiye, la isivi nas. | Ele faz um experimento, e mede tudo. |
 | Li hori gi efa, bi go kiru, hu hori. | Se o resultado é outro, ele muda a hipótese, não o resultado. |
 | Kira hu gi hiru: di kre hire. | Uma teoria não é um palpite: ela tem evidência. |
-| Uni la uni gi una, pi tri zidi. | Dois e dois são quatro, em qualquer planeta. |
+| Uni la uni gi una, pi tri zido. | Dois e dois são quatro, em qualquer planeta. |
 
 ## Uma operação · Uno Nati
 
 | ikoki | Português |
 |---|---|
-| Nime adi ape nela. | O preço chega perto da resistência de preço. |
+| Nema adi ape nela. | O preço chega perto da resistência de preço. |
 | Di nolavi, po ze nuni. | Ele rompe, com volume negociado alto. |
 | Ba ogi tiso pa nili. | Eu espero o encerramento do candle. |
 | Niyi aru pi nuti duno ono. | O sinal de entrada surge no tempo gráfico de quinze. |
 | Ba ikri nena. | Eu compro um lote. |
 | Ba aisu nitu zos nelu. | Eu coloco o stop loss embaixo do suporte de preço. |
-| Nime eyi: da to gi nolu. | O preço volta: isso foi um falso rompimento. |
+| Nema eyi: da to gi nolu. | O preço volta: isso foi um falso rompimento. |
 | Nitu usa nati. | O stop loss fecha a operação de mercado. |
 | Ba udi uno nihi, ale kire. | Eu perco um por cento, conforme o plano. |
 | Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
@@ -160,8 +160,8 @@
 | Sa gihi uno su gihi une, gayi gi gaye une. | De dó até mi, o intervalo é uma terça maior. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | De dó até sol, o intervalo é uma quinta justa. |
 | Giya adri mosi, la giyi tavo. | A dominante cria tensão, e a tônica resolve. |
-| Gofu hu gi uno uzika: di emo davi. | A dissonância não é um erro: ela pede um caminho. |
-| Guyu aiha disi, la asu efa dusi. | A cadência de engano promete a casa, e abre outra porta. |
+| Gofu hu gi uno uzika: di emo dave. | A dissonância não é um erro: ela pede um caminho. |
+| Guyu aiha diso, la asu efa desi. | A cadência de engano promete a casa, e abre outra porta. |
 
 ## Sinais e ângulos · Neri
 
@@ -171,17 +171,17 @@
 | Ene gre nera uno. | Um milhão é muito maior que um. |
 | Naru uni neru unu. | Menos dois é menor que zero. |
 | Niri gi xi: di ona nira pi uni. | O ângulo reto é o centro: ele divide o ângulo raso em dois. |
-| Nore pa sosi pa seso gi nira. | A soma dos ângulos de um triângulo é um ângulo raso. |
-| Erikohi gi haki: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
+| Nore pa sosi pa sesa gi nira. | A soma dos ângulos de um triângulo é um ângulo raso. |
+| Erikohi gi hike: nefe irbi huki. | A incógnita é uma pergunta: a equação esconde a resposta. |
 
-## Uma partida curta · Mabu ira
+## Uma partida curta · Moba ira
 
 | ikoki | Português |
 |---|---|
 | Sifa agi gima. | As brancas começam a partida. |
 | Sifu uka po ohilo pa tra Sisilia. | As pretas respondem com a defesa siciliana. |
-| Prede avo beta la desa: da gi gale. | O cavalo ataca a dama e a torre: isso é um garfo. |
-| Lizu galuvi prede. | O bispo crava o cavalo. |
-| Sifa geluvi uno desa: gola. | As brancas sacrificam uma torre: um lance brilhante. |
-| Beta avu mabu haxu. | A dama dá xeque. |
-| Mabu hu kre xadi pu eda: mabu ira. | O rei não tem casa para ir: xeque-mate. |
+| Pruve avo boti la defu: da gi gale. | O cavalo ataca a dama e a torre: isso é um garfo. |
+| Lizu galuvi pruve. | O bispo crava o cavalo. |
+| Sifa geluvi uno defu: gola. | As brancas sacrificam uma torre: um lance brilhante. |
+| Boti avu moba haxu. | A dama dá xeque. |
+| Moba hu kre xadi pu eda: moba ira. | O rei não tem casa para ir: xeque-mate. |

@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · [Português](../../pt/docs/11-3D-spatial-coordinates.md) · [Español](../../es/docs/11-3D-spatial-coordinates.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 ## 三つの軸
 
@@ -16,7 +16,7 @@ _バージョン0.056a_
 
 ## 位置
 
-一語だけで、または物の前に置くと、その物の場所を表します：*dare gi ze*、太陽は高いところにあります。*ze diro*、高い枝。
+一語だけで、または物の前に置くと、その物の場所を表します：*dure gi ze*、太陽は高いところにあります。*ze diro*、高い枝。
 
 あるものを別のものとの関係で言うときは、*-s* をつけます：
 
@@ -30,12 +30,12 @@ _バージョン0.056a_
 
 | Ikoki | 日本語 |
 |---|---|
-| Prido gi zes dosi. | 猫はテーブルの上にいます。 |
-| Kahe gi zos dosi. | 本はテーブルの下にあります。 |
-| Vide gi yes disi. | 車は家の前にあります。 |
-| Pride gi yos dusi. | 犬はドアの後ろにいます。 |
+| Prixe gi zes doya. | 猫はテーブルの上にいます。 |
+| Kahe gi zos doya. | 本はテーブルの下にあります。 |
+| Vido gi yes diso. | 車は家の前にあります。 |
+| Prazo gi yos desi. | 犬はドアの後ろにいます。 |
 
-右と左には *pa*（～の）を使います：*xe pa dosi*、テーブルの右に。
+右と左には *pa*（～の）を使います：*xe pa doya*、テーブルの右に。
 
 ## 動き
 
@@ -89,9 +89,9 @@ _バージョン0.056a_
 
 | Ikoki | 日本語 |
 |---|---|
-| Vide axu. | 車は右端から左端へ動きます。 |
-| Pradi to oxe pi dari. | 鳥は空で左から右へ動きました。 |
-| Tali uya. | 風は最後尾から最前へ進みます。 |
+| Vido axu. | 車は右端から左端へ動きます。 |
+| Prado to oxe pi dora. | 鳥は空で左から右へ動きました。 |
+| Tilo uya. | 風は最後尾から最前へ進みます。 |
 | Kahe to azu. | 本は最上部から底へ下りました。 |
 | Ope xe! | 右に曲がって！ |
 | Ixe, uta iye. | 右へ、それからまっすぐ。 |
@@ -115,14 +115,14 @@ _バージョン0.056a_
 | *oz* | 下から |
 | *uz* | 底から |
 
-物の前に置くと、その物のどこからかを表します：*ez dosi*、テーブルの上から。*ix*、*iy*、*iz* は、それぞれの軸の中心です。
+物の前に置くと、その物のどこからかを表します：*ez doya*、テーブルの上から。*ix*、*iy*、*iz* は、それぞれの軸の中心です。
 
 | Ikoki | 日本語 |
 |---|---|
-| Gibi to ade ex. | ボールは右から来ました。 |
-| Tali ade oy. | 風は後ろから来ます。 |
-| Prido to izo ez dosi. | 猫はテーブルの上から下りました。 |
-| Preki ade az. | 音は最上部から来ます。 |
+| Geba to ade ex. | ボールは右から来ました。 |
+| Tilo ade oy. | 風は後ろから来ます。 |
+| Prixe to izo ez doya. | 猫はテーブルの上から下りました。 |
+| Preku ade az. | 音は最上部から来ます。 |
 
 ## 形と寸法
 
@@ -165,11 +165,11 @@ _バージョン0.056a_
 | Ahi! Uku be gi tra Lara? | こんにちは！ララさんですか？ |
 | Ha, ba gi tra Lara. Ahi! | はい、ララです。こんにちは！ |
 | Emo, asi. Mi eda ki? | どうぞ乗ってください。どこへ行きますか？ |
-| Pu daki. Bam bolo gi pi daki. | 学校へ。息子が学校にいます。 |
+| Pu dako. Bam boli gi pi dako. | 学校へ。息子が学校にいます。 |
 | Abe te adi ko? | いつ着きますか？ |
-| Tuna uni. Davi gi amivu. | 二時です。道はすいています。 |
-| Pi da davo, ixe. Uta, iye. | この通りで右に曲がります。それから、まっすぐです。 |
-| Uku daki gi xo pa dobo? | 学校は広場の左ですか？ |
+| Tona uni. Dave gi amivu. | 二時です。道はすいています。 |
+| Pi da devi, ixe. Uta, iye. | この通りで右に曲がります。それから、まっすぐです。 |
+| Uku dako gi xo pa dobo? | 学校は広場の左ですか？ |
 | Ha. Iga ada! Oko name? | はい。ここで止めて！いくらですか？ |
 | Duni ono. | 二十五です。 |
 | Ba akri dune. Irku ono. | 三十渡します。五のおつりをください。 |

@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,650 entries in 329 subjects. Notes in parentheses tell two meanings apart.
+8,657 entries in 329 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -276,10 +276,10 @@
 | asa | infinite, infinity |
 | ese | pause, break, recess |
 | isi | to delimit |
-| oso | border, threshold |
+| dufo | border, threshold |
 | usu | edge, brink |
 | voye | razor, razor blade |
-| osovi | to limit |
+| dufovi | to limit |
 | ufru | except |
 
 ## Action and relation, knowledge
@@ -345,7 +345,7 @@
 | oro | almost, about, approximately |
 | uru | to seem, as if |
 | irehi | lullaby |
-| deru | weed |
+| daru | weed |
 | uruhi | metaphor |
 
 ## Action and relation, linking
@@ -547,9 +547,9 @@
 | isivi | to measure |
 | usovi | to tear |
 | gevovi | to work, to function |
-| visovi | to lock |
+| veyuvi | to lock |
 | ponuvi | to crumple |
-| asu po viso | to unlock |
+| asu po veyu | to unlock |
 | ofridivi | to tie a knot, to knot |
 | pilevi | to rinse |
 | opevu | to roll up |
@@ -626,15 +626,15 @@
 | buva | to kick |
 | buve | to lean |
 | buvi | to step on, step |
-| basavi | to nod |
-| basiva | to stare |
-| basivu | to peek, to spy |
-| bedeva | to throb |
-| puziva | to pant |
+| bosavi | to nod |
+| bosiva | to stare |
+| bosivu | to peek, to spy |
+| badeva | to throb |
+| puzeva | to pant |
 | buha | to gulp down |
 | buhi | to drink |
 | buhu | to sip, sip |
-| besuvi | to scratch an itch |
+| boxuvi | to scratch an itch |
 | bovevo | to bounce |
 | bahi | to cough |
 | baha | to sneeze |
@@ -644,37 +644,37 @@
 | gruvi | to grind |
 | gruvidu | mortar and pestle |
 | bevari | swallow (bird) |
-| beha | to scream |
+| biba | to scream |
 | behe | to whistle |
 | beho | to moan |
 | behu | to grumble |
 | onevi | to fold, to bend |
-| pretivi | to tingle |
+| prativi | to tingle |
 | biha | to bite |
-| bihe | to chew |
+| bebe | to chew |
 | bihi | to swallow |
 | biho | to suck |
 | bihu | to lick |
 | boha | to scratch |
 | bohe | to pinch |
 | bohi | to rub, to scrub |
-| bohu | to tickle |
+| boho | to tickle |
 | gruvidi | mill |
 | baziva | withdrawal (of money) |
 | bovera | kangaroo |
 | bevare | seagull |
 | bavibi | observer, spectator |
-| bosovi | to stumble, to trip |
-| basihi | to wink, wink |
+| bisevi | to stumble, to trip |
+| bosihi | to wink, wink |
 | ehehu | giggle |
 | opevi | to roll |
-| bosivi | to crawl |
-| bosevi | to crouch, to squat |
+| basivi | to crawl |
+| bumevi | to crouch, to squat |
 | irevu | to nap |
 | afrivu | to poke |
 | bovivu | to limp |
-| baduvi | to choke |
-| bidavi | to burp, burp |
+| badovi | to choke |
+| bodavi | to burp, burp |
 
 ## Actions of visiting
 
@@ -728,10 +728,10 @@
 
 | Word | English |
 |---|---|
-| puzi | air |
-| puza | smoke |
+| puze | air |
+| poza | smoke |
 | puzu | vacuum |
-| puze | steam, vapor |
+| pilopuze | steam, vapor |
 
 ## Animals
 
@@ -739,52 +739,52 @@
 |---|---|
 | prada | eagle |
 | prade | goose |
-| prado | duck |
-| pradi | bird |
-| priti | insect |
-| preda | cow |
-| prede | horse |
-| predi | sheep |
-| predo | pig |
+| piloprado | duck |
+| prado | bird |
+| protu | insect |
+| predu | cow |
+| pruve | horse |
+| pregi | sheep |
+| pribo | pig |
 | pradu | chicken, hen |
 | xiviri | donkey |
-| pride | dog |
-| pridi | animal |
-| prido | cat |
+| prazo | dog |
+| proda | animal |
+| prixe | cat |
 | pridu | hamster |
-| proda | alligator, caiman |
-| prode | snake |
+| beduproda | alligator, caiman |
+| prepu | snake |
 | prodi | reptile |
-| pruti | mouse, rat |
+| preti | mouse, rat |
 | proto | earthworm, worm |
 | pruga | whale |
-| prudi | fish |
+| prude | fish |
 | ehuri | raven, crow |
-| prudidi | aquarium |
-| prididi | zoo |
-| priditu | young animal, cub, puppy |
-| pridita | female |
-| pridito | male |
-| predeva | horseback riding, horse riding |
+| prudedi | aquarium |
+| prodadi | zoo |
+| prodatu | young animal, cub, puppy |
+| prodata | female |
+| prodato | male |
+| pruveva | horseback riding, horse riding |
 | praduto | rooster |
-| predeta | mare |
-| predito | ram |
-| preduto | billy goat |
-| predetu | foal |
+| pruveta | mare |
+| pregito | ram |
+| predoto | billy goat |
+| pruvetu | foal |
 | pradutu | chick |
-| preditu | lamb |
-| pradidi | nest |
-| pridevi | to bark |
+| pregitu | lamb |
+| pradodi | nest |
+| prazovi | to bark |
 | bosusa | hoof |
 | bapo | tusk |
-| pridovi | to meow |
+| prixevi | to meow |
 | pregovi | to howl |
-| predavi | to moo |
+| preduvi | to moo |
 | praduvi | to cluck |
-| prifovi | to lay eggs, to hatch eggs |
-| basovi | to sniff |
-| prativi | to buzz |
-| prutivi | to gnaw |
+| prufovi | to lay eggs, to hatch eggs |
+| bebivi | to sniff |
+| pretavi | to buzz |
+| pretivi | to gnaw |
 
 ## Artificial intelligence
 
@@ -823,8 +823,8 @@
 | vexi | accessory |
 | vexo | necktie |
 | vilasu | pendant |
-| vexe pa dare | sunglasses |
-| viba pa teli | raincoat |
+| vexe pa dure | sunglasses |
+| viba pa telu | raincoat |
 | anizu bogo | high heel |
 
 ## Axes of space
@@ -856,7 +856,7 @@
 | vola | suitcase |
 | vole | backpack |
 | vala | luggage |
-| vale | purse, bag |
+| vile | purse, bag |
 | vali | package, parcel |
 | valo | shopping bag |
 | valu | wallet |
@@ -903,60 +903,60 @@
 | Word | English |
 |---|---|
 | beye | vein |
-| baya | blood |
+| beya | blood |
 | baye | tear (from crying) |
 | bayi | bodily fluid |
-| bayo | sweat |
+| buyepilo | sweat |
 | bayu | saliva |
-| beya | artery |
+| beyadave | artery |
 | beyi | blood vessel |
 | beyu | capillary |
 | biya | breast milk |
 | biye | semen |
-| biyo | urine |
+| beyo | urine |
 | biyu | feces |
 | biyavi | to breastfeed |
 | bayuvi | to spit |
 | bayevi | to water (eyes) |
-| bayaru | tick (animal) |
+| beyaru | tick (animal) |
 
 ## Body
 
 | Word | English |
 |---|---|
-| basa | head |
-| base | ear |
-| basi | eye |
-| baso | nose |
-| basu | mouth |
-| bepa | wing |
-| bese | arm |
-| beso | hand |
-| besu | finger |
-| bise | chest |
-| bifi | back |
-| bisi | body |
-| biso | belly |
-| bose | leg |
-| bosi | knee |
-| bepi | tail |
-| boso | foot, paw |
+| bosa | head |
+| bihe | ear |
+| bosi | eye |
+| bebi | nose |
+| base | mouth |
+| bape | wing |
+| bohu | arm |
+| buso | hand |
+| boxu | finger |
+| bese | chest |
+| bafo | back |
+| besu | body |
+| bife | belly |
+| bume | leg |
+| basi | knee |
+| bupo | tail |
+| bise | foot, paw |
 | bosu | toe |
-| bisa | neck |
+| bizo | neck |
 | bagu | lip |
-| besa | shoulder |
-| besesu | wrist |
-| bisisa | bark, hide, leather |
+| bofu | shoulder |
+| bohusu | wrist |
+| besusa | bark, hide, leather |
 | besi | elbow |
-| begu | nail, fingernail |
-| bosodi | footprint |
-| bosa | hip |
+| bigu | nail, fingernail |
+| bisedi | footprint |
+| basa | hip |
 | bogi | ankle |
 | bogo | heel |
-| besuse | thumb |
+| boxuse | thumb |
 | bepe | hump |
-| besusu | little finger, pinky |
-| besuso | ring finger |
+| boxusu | little finger, pinky |
+| boxuso | ring finger |
 | bisu | waist |
 | boga | thigh |
 | bogu | sole of the foot |
@@ -964,32 +964,32 @@
 | viya | telescope |
 | begi | fist |
 | viyu | lens |
-| besosi | racket |
-| protu | louse |
+| busosi | racket |
+| pritu | louse |
 | bepu | claw |
-| bapa | horn |
+| bopa | horn |
 | bapu | beak |
 | bapi | snout |
 | bepo | scale (of an animal) |
 | bevasisu | fin |
 | bifo | lower back |
 | bifu | buttock, bottom |
-| bisodi | navel, belly button |
+| bifedi | navel, belly button |
 | boge | calf of the leg |
 | bega | armpit |
-| bosadi | groin |
+| basadi | groin |
 | bagi | nostril |
 | baga | eyelid |
 | bage | pupil of the eye |
 | buge | spine, backbone |
 | bego | palm of the hand, palm |
-| bado pa akimu | wisdom tooth |
+| bedu pa akimu | wisdom tooth |
 
 ## Body hair
 
 | Word | English |
 |---|---|
-| baxa | hair |
+| bexi | hair |
 | baxi | body hair, feather |
 | baxu | beard |
 | bexa | frizzy |
@@ -1006,11 +1006,11 @@
 
 | Word | English |
 |---|---|
-| buya | skin |
-| buyu | bone |
-| buyo | nerve |
-| buyi | muscle |
-| buye | fat (substance) |
+| buye | skin |
+| bayo | bone |
+| biyo | nerve |
+| boyi | muscle |
+| buya | fat (substance) |
 
 ## Bonds
 
@@ -1096,7 +1096,7 @@
 | pava | concrete |
 | pave | brick |
 | pavo | roof tile |
-| peva | wax |
+| povi | wax |
 | pevu | varnish |
 | peve | resin |
 | pavu | tile |
@@ -1107,8 +1107,8 @@
 
 | Word | English |
 |---|---|
-| panusi | cement |
-| padusi | glass (material) |
+| panosi | cement |
+| pide | glass (material) |
 | pemisi | gypsum, plaster |
 | pavisi | porcelain |
 
@@ -1116,25 +1116,25 @@
 
 | Word | English |
 |---|---|
-| tenu ono | Friday |
-| tene uno | January |
-| tene uni | February |
-| tene une | March |
-| tene una | April |
-| tene ono | May |
-| tene anu | June |
-| tene enu | July |
-| tene inu | August |
-| tene onu | September |
-| tene duno | October |
-| tene duno uno | November |
-| tene duno uni | December |
-| tenu uno | Monday |
-| tenu uni | Tuesday |
-| tenu une | Wednesday |
-| tenu una | Thursday |
-| tenu anu | Saturday |
-| tenu enu | Sunday |
+| tano ono | Friday |
+| tune uno | January |
+| tune uni | February |
+| tune une | March |
+| tune una | April |
+| tune ono | May |
+| tune anu | June |
+| tune enu | July |
+| tune inu | August |
+| tune onu | September |
+| tune duno | October |
+| tune duno uno | November |
+| tune duno uni | December |
+| tano uno | Monday |
+| tano uni | Tuesday |
+| tano une | Wednesday |
+| tano una | Thursday |
+| tano anu | Saturday |
+| tano enu | Sunday |
 
 ## Car parts
 
@@ -1149,9 +1149,9 @@
 | vete | turn signal |
 | veti | dashboard |
 | vetu | horn (of a car) |
-| vebo pa vide | seat belt |
+| vebo pa vido | seat belt |
 | vatesu | windshield wiper |
-| sike pa vide | rearview mirror |
+| soka pa vido | rearview mirror |
 | xuvo pa gebu | spare tire |
 
 ## Career
@@ -1190,11 +1190,11 @@
 | loga | congratulations |
 | logi | greeting |
 | logu | condolences |
-| pugihi | fireworks |
+| pogihi | fireworks |
 | boviti | parade |
 | oviroti | wake, funeral vigil |
 | lige pa lila | honeymoon |
-| vilo pa lila | wedding ring |
+| vulo pa lila | wedding ring |
 | legusi | coffin |
 | eprisi | decoration, ornament |
 | gamuvi | to toast, to make a toast |
@@ -1215,7 +1215,7 @@
 
 | Word | English |
 |---|---|
-| gimihi | chess |
+| gimehi | chess |
 | gala | combination (chess) |
 | gale | fork (chess), double attack |
 | gali | tactic |
@@ -1244,7 +1244,7 @@
 | geluvi | to sacrifice |
 | galuvi | to pin |
 | galevi | to fork |
-| gimihibi | chess player |
+| gimehibi | chess player |
 | goli | move (in chess) |
 | gule | pawn promotion |
 | gulevi | to promote the pawn |
@@ -1266,44 +1266,44 @@
 
 | Word | English |
 |---|---|
-| daba | world |
-| dabe | continent |
+| deba | world |
+| debe | continent |
 | dabi | territory |
-| dabu | island |
-| deba | country |
+| dubo | island |
+| dabe | country |
 | debi | state |
 | diba | capital (city) |
-| dibi | city |
+| dobi | city |
 | doba | park |
 | dibu | neighborhood |
 | dobo | square (plaza) |
 | dibo | town |
-| devi | sidewalk |
+| davi | sidewalk |
 | devo | trail |
 | ohidi | courtyard |
 | ohida | playing field |
 | iflidi | nursing home |
 | okadi | labyrinth, maze |
 | arudi | fountain, spring |
-| deva | bridge |
+| dovu | bridge |
 | odudi | meeting point |
 | kavidi | museum |
-| videdi | garage |
+| vidodi | garage |
 | izesi | elevator |
 | deve | tunnel |
 | diyi | clinic |
 | kavidu | gallery |
 | kavudi | stage |
-| kavuda | theater, amphitheater |
+| kovu | theater, amphitheater |
 | duba | block (of a city) |
 | dube | plot of land |
 | dubi | backyard |
-| dubo | corner (street) |
+| debo | corner (street) |
 | dubu | parking space |
 | dubuvi | to park |
 | dibudu | slum |
-| dibidu | outskirts |
-| dabuda | archipelago |
+| dobidu | outskirts |
+| duboda | archipelago |
 | numodi | toll booth, toll, checkout counter |
 | disasa | skyscraper |
 | dubudi | parking lot |
@@ -1326,48 +1326,48 @@
 | tada | hurricane |
 | tade | storm, tempest |
 | tado | drought |
-| tadu | summer |
+| tide | summer |
 | teda | heat wave |
 | tede | sultry heat |
-| tedu | spring (season) |
-| tide | cloud |
+| tadu | spring (season) |
+| toda | cloud |
 | tidi | climate, weather |
 | tido | clear sky |
 | tidu | season |
-| toda | gale |
+| tida | gale |
 | tode | fog, mist |
 | todo | breeze |
 | todu | autumn, fall |
 | tuda | blizzard |
-| tude | snow |
-| tudo | frost |
-| tudu | winter |
-| tudeva | avalanche |
-| adita pa daba | global warming |
+| tudo | snow |
+| tedo | frost |
+| tedu | winter |
+| tudova | avalanche |
+| adita pa deba | global warming |
 
 ## Clothes
 
 | Word | English |
 |---|---|
 | vaba | helmet |
-| vabi | hat |
+| vubo | hat |
 | vabu | collar |
 | vebe | sleeve |
-| vebi | glove |
+| vehi | glove |
 | viba | coat |
-| vibe | shirt |
-| vibi | clothes, clothing |
+| vibi | shirt |
+| vibe | clothes, clothing |
 | vibu | vest |
 | voba | dress |
 | vobi | pants, trousers |
 | vuba | boot |
-| vubi | shoe |
+| vebu | shoe |
 | vubu | sock |
 | ofrisu | bow tie |
-| velivi | to sew |
+| voluvi | to sew |
 | vobe | skirt |
 | vibo | apron |
-| vubo | slipper, sandal, flip-flop |
+| vubi | slipper, sandal, flip-flop |
 | vube | sneaker |
 | vabe | crown |
 | vabo | cap |
@@ -1375,9 +1375,9 @@
 | vebo | belt |
 | vobo | shorts |
 | vobu | underwear |
-| vubivi | to put on (shoes) |
+| vebuvi | to put on (shoes) |
 | daze | wardrobe |
-| vibidu | fitting room |
+| vibedu | fitting room |
 
 ## Clothesline
 
@@ -1419,7 +1419,7 @@
 | sifaru | jasmine |
 | sifara | swan |
 | sufiri | lavender |
-| prelu | daisy |
+| prilu | daisy |
 | safabi | blond |
 | safebi | redheaded, redhead |
 | sifibi | gray-haired |
@@ -1434,16 +1434,16 @@
 | nami | earnings, income |
 | namo | bill, banknote |
 | namivi | to earn |
-| nema | coin, currency |
-| neme | product, goods |
+| nomi | coin, currency |
+| nimo | product, goods |
 | nemi | sale |
 | nemu | salesperson, seller |
 | nima | economy |
-| nime | price |
+| nema | price |
 | nimi | commerce, trade |
 | nimu | merchant |
 | nome | bill (to pay) |
-| nomi | purchase |
+| nomo | purchase |
 | nomu | customer, buyer |
 | numi | debt |
 | nume | to owe money |
@@ -1458,15 +1458,15 @@
 | nemiti | auction |
 | nimisa | wholesale |
 | nimisu | retail |
-| novavi | to inherit |
-| nemasi | cash register |
+| nivavi | to inherit |
+| nomisi | cash register |
 | nevovi | to haggle, to bargain |
 | namevi | to sponsor |
 | kasu pa nemi | sales receipt |
 | aihibi | guarantor |
 | aihihi | warranty, guarantee |
 | fiku pe name | free sample |
-| kano pa sisi | barcode |
+| koni pa sase | barcode |
 | kusu pa nevi | price tag |
 
 ## Communication
@@ -1497,7 +1497,7 @@
 | lehovi | to announce |
 | lahevi | to broadcast, to transmit |
 | lehibi | host, presenter |
-| hakihi | poll, opinion survey, opinion poll |
+| hikehi | poll, opinion survey, opinion poll |
 
 ## Comparison
 
@@ -1546,7 +1546,7 @@
 | fapi | known |
 | fape | to know (a person or place) |
 | ve pote | rusty |
-| ve panu | dusty |
+| ve pano | dusty |
 | ve seli | hybrid, mixed |
 
 ## Construction
@@ -1576,7 +1576,7 @@
 | dedivi | to clad |
 | dida | water tank |
 | peta | debris, rubble |
-| duse pa vika | escalator |
+| dosa pa viko | escalator |
 
 ## Construction tools
 
@@ -1589,7 +1589,7 @@
 | vevo | trowel |
 | vevu | spatula |
 | viva | crane |
-| vive | excavator |
+| vava | excavator |
 | vivi | construction machine |
 | vivo | concrete mixer |
 | vivu | drill |
@@ -1603,8 +1603,8 @@
 | vovuvi | to fit together |
 | vovurabi | welder |
 | vovo | nut (hardware) |
-| vide pa beso | wheelbarrow |
-| vave pa vika | chainsaw |
+| vido pa buso | wheelbarrow |
+| vave pa viko | chainsaw |
 
 ## Context
 
@@ -1686,12 +1686,12 @@
 | haxu | threat |
 | hexa | kidnapping |
 | hexe | robbery |
-| hexi | crime |
+| hoxi | crime |
 | hexo | theft |
 | hexu | infraction |
 | hoxa | criminal |
-| hoxe | thief |
-| hoxi | suspect |
+| huxe | thief |
+| hixi | suspect |
 | hoxo | witness |
 | hoxu | victim |
 | vora | battle |
@@ -1712,13 +1712,13 @@
 | hoxovi | to testify, to witness |
 | haxebi | murderer |
 | voribi | fighter |
-| humosi | handcuffs |
+| homasi | handcuffs |
 | hexabi | kidnapper |
 | hexabu | hostage |
 | hexavi | to kidnap |
-| hurivi | to blackmail |
-| sepuvi | to poison |
-| hoxivi | to suspect |
+| herivi | to blackmail |
+| sepavi | to poison |
+| hixivi | to suspect |
 | mizuvi | to torture |
 
 ## Culture
@@ -1732,7 +1732,7 @@
 | kivi | culture |
 | kuvi | technique, technology |
 | kuvu | technician |
-| vavidu | toolbox |
+| vavodu | toolbox |
 | kiva | cultural heritage |
 | kive | exhibition |
 | kivo | folklore |
@@ -1743,15 +1743,15 @@
 
 | Word | English |
 |---|---|
-| profa | cheese |
+| profi | cheese |
 | profe | butter |
 | profo | cream (dairy) |
-| profasu | cream cheese |
-| profi | dairy product |
+| profisu | cream cheese |
+| pradi | dairy product |
 | profu | yogurt |
 | proferi | avocado |
 | pemu pa profo | whipped cream |
-| ubri pruso | condensed milk |
+| ubri pruse | condensed milk |
 
 ## Deadlines
 
@@ -1778,18 +1778,18 @@
 
 | Word | English |
 |---|---|
-| vika | electricity |
+| viko | electricity |
 | vike | battery |
 | viki | device |
-| viko | electric cable |
+| veko | electric cable |
 | viku | power outlet, outlet |
 | voka | antenna |
-| voke | radio |
+| vake | radio |
 | voki | television |
 | voko | camera |
 | voku | microphone |
 | vaka | refrigerator |
-| vake | stove |
+| veke | stove |
 | vaki | home appliance |
 | vako | microwave |
 | vaku | blender |
@@ -1802,21 +1802,21 @@
 | vuko | speaker |
 | vuku | headphones |
 | vukavi | to print |
-| vikobi | electrician |
+| vekobi | electrician |
 | ilkusi | light switch, switch |
 | pefa | vacuum cleaner |
 | tato | alarm clock |
 | vikesi | charger |
 | bezesi | drone |
-| vikasu | fuse |
-| vosesa | dishwasher |
+| vikosu | fuse |
+| vosisa | dishwasher |
 | esosi | extension cord |
 | nizo | stopwatch |
 | vetasa | spotlight, floodlight |
-| hikisa | megaphone |
+| hukosa | megaphone |
 | vukasu | ink cartridge, cartridge |
 | kinisi | scanner |
-| sekesa | projector |
+| sukosa | projector |
 | vukusu | earbuds |
 | vuka pa visi | 3D printer |
 | pafa | washing machine, washer |
@@ -1830,7 +1830,7 @@
 | Word | English |
 |---|---|
 | kola | internet |
-| kulo | telephone, cell phone |
+| kalo | telephone, cell phone |
 | kali | connection |
 | kela | upload |
 | keli | transfer |
@@ -1846,29 +1846,29 @@
 | kulevi | to record |
 | kilavi | to install |
 | kilevi | to update |
-| kulovi | to phone, to call |
+| kalovi | to phone, to call |
 | kelivi | to transfer |
 | kelavi | to upload |
 | keluvi | to download |
 | kenivi | to attach (a file) |
-| kano pa sesu | QR code |
-| peti pa viki | e-waste, electronic waste |
-| sekesu | pixel |
+| koni pa sesu | QR code |
+| petu pa viki | e-waste, electronic waste |
+| sukosu | pixel |
 | kolasi | web browser, browser |
 | kaxesu | browser tab, tab |
 | kiluvi | to uninstall |
 | gu divuvi | to unblock |
-| suki pa seke | screenshot |
+| sike pa suko | screenshot |
 | kusu pa kola | hashtag |
-| seke pa ufri | touchscreen, touch screen |
-| kohu pa layi | username |
+| suko pa ufri | touchscreen, touch screen |
+| kohi pa layi | username |
 | asi pi layi | to log in |
 | isa pa layi | to log out |
-| kulo pa seki | video call |
-| geri pa kulo | ringtone |
-| kohi pa hiki | voicemail, voice message |
+| kalo pa saki | video call |
+| gori pa kalo | ringtone |
+| koho pa huko | voicemail, voice message |
 | usiba kaxi | dark mode |
-| kili pa vada | airplane mode |
+| kili pa veda | airplane mode |
 
 ## Disasters
 
@@ -1885,7 +1885,7 @@
 | dayi | natural disaster |
 | dayo | flood |
 | dayu | landslide |
-| diye | emergency room |
+| doye | emergency room |
 | deyo pa voda | shipwreck |
 
 ## Diseases
@@ -1915,22 +1915,22 @@
 | prure | fungus, mold |
 | pruri | microbe |
 | pruro | bacteria, bacterium |
-| pruru | virus |
+| beka | virus |
 | prorevi | to dislocate |
 | proravi | to fracture |
 | bivuhi | asthma |
-| badodu | tooth cavity, cavity |
+| bedudu | tooth cavity, cavity |
 | bore pa guxi | arthritis |
-| bore pa bida | gastritis |
-| bore pa bide | hepatitis |
-| bore pa beda | tuberculosis |
-| bore pa basi | conjunctivitis |
-| boro pa boku | chickenpox |
-| boro pa prihi | measles |
-| boro pa bafo | mumps |
-| boro pa pratu | dengue |
-| boro pa yelu | malaria |
-| erebo pa basa | migraine |
+| bore pa boda | gastritis |
+| bore pa buvo | hepatitis |
+| bore pa begu | tuberculosis |
+| bore pa bosi | conjunctivitis |
+| boru pa boku | chickenpox |
+| boru pa prihi | measles |
+| boru pa befo | mumps |
+| boru pa pratu | dengue |
+| boru pa yelu | malaria |
+| erebo pa bosa | migraine |
 | beyesa | varicose veins |
 
 ## Displacement
@@ -1941,23 +1941,23 @@
 | xavi | displacement |
 | xavo | return |
 | xavu | withdrawal |
-| xeva | course, heading |
+| xeve | course, heading |
 | xevi | direction |
 | xiva | traffic |
 | xivi | transportation |
 | xivu | ride, lift |
 | xivivi | to transport |
 | xevihi | compass |
-| xevu | arrow |
+| xeva | arrow |
 
 ## Documents
 
 | Word | English |
 |---|---|
 | kasa | constitution |
-| kase | contract |
+| kuse | contract |
 | kasi | document |
-| kaso | letter (mail) |
+| kiso | letter (mail) |
 | kasu | receipt |
 | kesa | analysis |
 | kese | debate |
@@ -1967,7 +1967,7 @@
 | kisa | address |
 | kise | date |
 | kisi | identity |
-| kiso | signature |
+| kofo | signature |
 | kisu | initials |
 | kosa | translation |
 | kose | explanation |
@@ -1976,7 +1976,7 @@
 | kosu | tip, hint |
 | kesusi | notebook |
 | kusa | catalog |
-| kuse | table (chart) |
+| kefe | table (chart) |
 | kusi | record, registration |
 | kuso | form card, index card |
 | kusu | label |
@@ -1984,16 +1984,16 @@
 | kusivi | to register |
 | kosavi | to translate |
 | kesovi | to comment |
-| kisovi | to sign |
+| kofovi | to sign |
 | kisivi | to identify |
 | kosevi | to interpret |
-| kasodi | mail, post office |
+| kisodi | mail, post office |
 | kesavi | to analyze |
-| kasobi | mail carrier |
+| kisobi | mail carrier |
 | kesabi | analyst |
 | kosabi | translator, interpreter |
-| kasosi | postage stamp, stamp |
-| kohisi | envelope |
+| kisosi | postage stamp, stamp |
+| kohosi | envelope |
 | kape pa bira | birth certificate |
 | kepi pa kisi | ID card, identity card |
 | kape pa beri | medical certificate |
@@ -2006,7 +2006,7 @@
 | proye | well done (cooked) |
 | proyo | rare (undercooked) |
 | pruyu | creamy |
-| proyu | rotten |
+| pruya | rotten |
 | ve promo | juicy |
 
 ## Drives
@@ -2090,12 +2090,12 @@
 
 | Word | English |
 |---|---|
-| pilivi | to ripple |
+| pilovi | to ripple |
 | pedivi | to dig |
-| pilire | leak, to drip |
-| pugivi | to burn |
-| pilibi | plumber |
-| pilirevi | to leak |
+| pilore | leak, to drip |
+| pogivi | to burn |
+| pilobi | plumber |
+| pilorevi | to leak |
 
 ## Emotions
 
@@ -2168,14 +2168,14 @@
 
 | Word | English |
 |---|---|
-| gra disi | mansion |
-| tuna unu | midnight |
-| bisisa pa dire | tree bark |
-| afimu bre kohu | beautiful name |
+| gra diso | mansion |
+| tona unu | midnight |
+| besusa pa dire | tree bark |
+| afimu bre kohi | beautiful name |
 | oxido vela | broken string |
-| tudo preli | frost flower |
+| tedo proli | frost flower |
 | afimu bra | soft to the touch |
-| zo dasi | low wall |
+| zo diho | low wall |
 | kre luzu | haunted |
 | pe name | free of charge |
 | pi iki pa obo | in their way |
@@ -2190,27 +2190,27 @@
 | tri ka | anyone, whoever |
 | tri ke | anything |
 | so ne | too much, too |
-| na tina | every day |
-| udi davi | to get lost |
-| idu davi | to find the way |
+| na ote | every day |
+| udi dave | to get lost |
+| idu dave | to find the way |
 | pa ibi | his own, her own, its own |
 | pa obo | their own |
 | emo ogli | sorry, excuse me |
 | ipo da la do | between this and that |
-| pi vimo pa be | at your service |
+| pi vimi pa be | at your service |
 | pe igo | slowly, without hurry |
 | ka fe | who else |
 | ke fe | what else |
 | afimu kimi | common sense |
-| ope haki | to change the subject |
-| ise vibi | to undress |
+| ope hike | to change the subject |
+| ise vibe | to undress |
 | afimu tino | good afternoon |
-| afitu baya | young blood |
-| mabu ira | checkmate |
-| mabu nimi | castling (chess) |
-| adibi domo | guest room |
+| afitu beya | young blood |
+| moba ira | checkmate |
+| moba nimi | castling (chess) |
+| adibi dumo | guest room |
 | hu ine | enough, plenty |
-| duno tanu | decade |
+| duno tonu | decade |
 | pa ba | my, mine (at the end of the sentence) |
 | pa be | your, yours (at the end of the sentence) |
 | pa abo | our, ours (at the end of the sentence) |
@@ -2221,111 +2221,111 @@
 | do ke | that thing (over there), that |
 | ni efa | several, various |
 | pa toni | current |
-| pa daba | worldwide, international |
+| pa deba | worldwide, international |
 | pa mabe | social |
-| pa biti | human |
+| pa bito | human |
 | kre epibo | hungry |
 | kre esibo | thirsty |
-| pa maba | popular, of the people |
+| pa mabo | popular, of the people |
 | kre mava | powerful |
 | pe mava | powerless, defenseless |
 | pi ahiru | actually |
 | po ahizu | certainly |
-| padi vosa | stone sink |
+| pudo vosa | stone sink |
 | gi blu | to be crazy |
-| diro pa vodo | mast |
-| ga pili | to melt |
-| ga pali | to freeze |
-| gru pabi | sawdust |
-| gibi pa tude | snowball |
+| diro pa vodi | mast |
+| ga pilo | to melt |
+| ga peli | to freeze |
+| gru pabe | sawdust |
+| geba pa tudo | snowball |
 | daro alisu | full moon |
-| afimu tine | good morning |
-| upe vubi | barefoot |
-| pasa prike | golden |
-| prolo vabi | straw hat |
+| afimu tone | good morning |
+| upe vebu | barefoot |
+| posu priko | golden |
+| prelu vubo | straw hat |
 | afimu ade | welcome |
-| one tuna | half an hour |
+| one tona | half an hour |
 | si ti | immediately |
-| pa tanu | yearly, annual |
-| pa tina | daily |
+| pa tonu | yearly, annual |
+| pa ote | daily |
 | pa mebi | political |
-| pa bili | family (adjective) |
+| pa bola | family (adjective) |
 | pa dili | local |
 | pa nimi | commercial |
 | pa nima | economic |
 | pa kivi | cultural |
 | pa dila | environmental |
-| pa kiyi | scientific |
-| pa kehi | historical |
-| pa beta | feminine |
-| pa beto | masculine |
+| pa keyi | scientific |
+| pa kezi | historical |
+| pa boti | feminine |
+| pa bute | masculine |
 | pa liri | sexual |
-| beta mabu | queen |
+| boti moba | queen |
 | pa lini | religious |
 | moki pa name | capitalism |
 | moki pa mabe | socialism |
-| moki pa beta | feminism |
+| moki pa boti | feminism |
 | lapu pa prive | racism |
-| vo bame | legislation |
-| gra dura | ocean |
+| vo bamo | legislation |
+| gra duhe | ocean |
 | pa name | financial |
 | pa vama | industrial |
-| pa bisi | bodily, physical |
+| pa besu | bodily, physical |
 | pa kimi | rational |
 | pa miri | emotional |
-| pa lezu | spiritual |
-| pa disi | domestic |
+| pa leza | spiritual |
+| pa diso | domestic |
 | pa eki | educational |
-| pa vika | electric |
-| pa tenu | weekly |
-| pa tene | monthly |
-| pa kera | systematic |
+| pa viko | electric |
+| pa tano | weekly |
+| pa tune | monthly |
+| pa kura | systematic |
 | ke vi aipa abu | what depends on us |
 | ke vi hu aipa abu | what does not depend on us |
-| beri pa bede | cardiologist |
-| beri pa boti | pediatrician |
-| beri pa basi | ophthalmologist |
-| beri pa buya | dermatologist |
+| beri pa bade | cardiologist |
+| beri pa botu | pediatrician |
+| beri pa bosi | ophthalmologist |
+| beri pa buye | dermatologist |
 | beri pa kimu | psychiatrist |
-| beri pa buyu | orthopedist |
-| beri pa boda | gynecologist |
-| beri pa buyo | neurologist |
-| beri pa pridi | veterinarian |
+| beri pa bayo | orthopedist |
+| beri pa bida | gynecologist |
+| beri pa biyo | neurologist |
+| beri pa proda | veterinarian |
 | bere pa kimu | therapy, psychotherapy |
 | abiru pa kimu | mental health |
-| move pa baya | blood pressure |
-| himo pa maba | trial by jury |
-| kusi pa vapi | police report |
+| move pa beya | blood pressure |
+| hamo pa mabo | trial by jury |
+| kusi pa vepi | police report |
 | kasi pa mebu | power of attorney |
-| vo bame pa hega | criminal code |
-| vo bame pa hagu | civil code |
-| huri pa himi | court confidentiality |
+| vo bamo pa hega | criminal code |
+| vo bamo pa hagu | civil code |
+| heri pa himi | court confidentiality |
 | ova ibi | self-defense |
-| nope pa boti | alimony, child support |
-| osivo kano | open source |
-| kera pa kona | operating system |
+| nope pa botu | alimony, child support |
+| osivo koni | open source |
+| kura pa kane | operating system |
 | dru hera | virtual reality |
 | hoki pa kaki | programming language |
-| zidi uno | Mercury |
-| zidi uni | Venus |
-| zidi une | planet Earth |
-| zidi una | Mars |
-| zidi ono | Jupiter |
-| zidi anu | Saturn |
-| zidi enu | Uranus |
-| zidi inu | Neptune |
+| zido uno | Mercury |
+| zido uni | Venus |
+| zido une | planet Earth |
+| zido una | Mars |
+| zido ono | Jupiter |
+| zido anu | Saturn |
+| zido enu | Uranus |
+| zido inu | Neptune |
 | afi vega | Big Bang |
 | usiba papi | dark matter |
 | usiba sigi | dark energy |
 | afi noki | prime number |
-| meki pa kiyi | scientific method |
+| meki pa keyi | scientific method |
 | kusi pa nati | trading journal |
-| kane pa nati | trading bot, expert advisor |
-| nuso nema | currency pair |
+| kuno pa nati | trading bot, expert advisor |
+| neso nomi | currency pair |
 | vuri pu ogino | risk-reward ratio |
 | afahu nobe | base interest rate |
 | ilgo nati | revenge trade |
-| gihi sisi | musical staff |
+| gihi sase | musical staff |
 | gaye une | major third |
 | gayo une | minor third |
 | gayi ono | perfect fifth |
@@ -2340,12 +2340,12 @@
 | xi noki | median |
 | kle noki | mode (statistics) |
 | simi ulifa | standard deviation |
-| kuse pa noki | matrix (math) |
+| kefe pa noki | matrix (math) |
 | fi nihu | proportion, proportional |
-| keri pa une | rule of three |
+| kera pa une | rule of three |
 | neku niha | least common multiple |
 | nese pa usu | perimeter |
-| oso pa nufi | limit of a function |
+| dufo pa nufi | limit of a function |
 | sesi ono | pentagon |
 | sesi anu | hexagon |
 | sesi inu | octagon |
@@ -2353,27 +2353,27 @@
 | niha una | quadruple |
 | uno nihu uni | one half |
 | nihu une | third (fraction) |
-| uni tene | two-month period |
-| une tene | quarter (three months) |
+| uni tune | two-month period |
+| une tune | quarter (three months) |
 | nuse duno uni | dozen |
 | nara asa | plus infinity |
 | naru asa | minus infinity |
-| mabu haxu | check (chess) |
-| mabu iga | stalemate |
+| moba haxu | check (chess) |
+| moba iga | stalemate |
 | haxu asu | discovered check |
 | me goli | forced move |
-| dali gimi | middlegame |
-| ita gimi | endgame |
+| dali gime | middlegame |
+| ita gime | endgame |
 | ohilo pa tra Sisilia | Sicilian Defense |
 | ohilo pa tra Franisa | French Defense |
 | tise pa tra Italia | Italian Game |
 | tise pa tra Esipana | Spanish Opening, Ruy López |
-| beta gelo | Queen's Gambit |
-| mabu gelo | King's Gambit |
+| boti gelo | Queen's Gambit |
+| moba gelo | King's Gambit |
 | anisu veme | grandmaster |
-| xe mabu | kingside |
-| xe beta | queenside |
-| gu pali | to thaw |
+| xe moba | kingside |
+| xe boti | queenside |
+| gu peli | to thaw |
 | egi agi | to restart |
 | egi ovu | to rebuild |
 | egi bri | to see again |
@@ -2416,34 +2416,34 @@
 | so ye | offside (soccer) |
 | prene dire | apple tree |
 | preni dire | orange tree |
-| prena dire | banana tree |
+| prina dire | banana tree |
 | preno dire | lemon tree |
 | preneri dire | pear tree |
 | prenu dire | grapevine |
 | proliri dire | fig tree |
-| praniru dire | cherry tree |
+| praneru dire | cherry tree |
 | pranuru dire | plum tree |
-| prane dire | coconut tree |
+| pudoprane dire | coconut tree |
 | prine dire | walnut tree |
 | proferi dire | avocado tree |
 | pronu dire | olive tree |
-| vo prudi | school of fish |
-| vo prati | swarm |
+| vo prude | school of fish |
+| vo preta | swarm |
 | vo prego | pack (of dogs, wolves) |
-| vo prede | herd |
-| ve tide | cloudy |
-| ve dare | sunny |
-| deba bili | nationality |
+| vo pruve | herd |
+| ve toda | cloudy |
+| ve dure | sunny |
+| dabe bola | nationality |
 | ve tahu | random |
 | pe take | unexpected |
-| ve sepu | toxic, poisonous |
+| ve sepa | toxic, poisonous |
 | ve heka | controversial |
 | ve eribo | painful, sore |
-| ve keri | strict |
-| upe disi | homeless |
+| ve kera | strict |
+| upe diso | homeless |
 | irka novo | to borrow |
-| vidi pa voda | cruise |
-| novo pa disi | mortgage |
+| vade pa voda | cruise |
+| novo pa diso | mortgage |
 
 ## Family
 
@@ -2452,18 +2452,18 @@
 | bala | grandmother |
 | bali | grandparent |
 | balo | grandfather |
-| bela | mother |
+| bale | mother |
 | beli | parent |
-| belo | father |
+| belu | father |
 | bila | sister |
-| bili | family |
-| bilo | brother |
-| bola | daughter |
-| boli | child (son or daughter) |
-| bolo | son |
+| bola | family |
+| bulo | brother |
+| buba | daughter |
+| bili | child (son or daughter) |
+| boli | son |
 | bula | granddaughter |
 | buli | grandchild |
-| bulo | grandson |
+| bolo | grandson |
 | bena | aunt |
 | beni | aunt or uncle |
 | beno | uncle |
@@ -2479,10 +2479,10 @@
 | buna | daughter-in-law |
 | buni | child-in-law |
 | buno | son-in-law |
-| bale | great-grandmother |
+| befe | great-grandmother |
 | balu | great-grandfather |
 | bele | stepmother |
-| belu | stepfather |
+| belo | stepfather |
 | bole | stepdaughter |
 | bolu | stepson |
 | bile | sister-in-law |
@@ -2493,7 +2493,7 @@
 | banu | godfather |
 | bone | goddaughter |
 | bonu | godson |
-| bilofi | twin |
+| bulofi | twin |
 
 ## Farming and livestock
 
@@ -2549,10 +2549,10 @@
 | kodo | beginner |
 | kodu | layperson |
 | kadavi | to philosophize |
-| kiyi pa kane | robotics |
-| kiyi pa tono | archaeology |
-| kiyi pa mabe | sociology |
-| kiyi pa dari | astronomy |
+| keyi pa kuno | robotics |
+| keyi pa teni | archaeology |
+| keyi pa mabe | sociology |
+| keyi pa dora | astronomy |
 
 ## Finance
 
@@ -2562,14 +2562,14 @@
 | nave | credit |
 | navi | resource |
 | navo | expense |
-| neva | tax |
+| nova | tax |
 | neve | fee, rate |
 | nevi | cost |
 | nevo | discount |
 | nevu | exemption |
 | nive | abundance, plenty |
 | nivi | stock, inventory |
-| nova | inheritance |
+| niva | inheritance |
 | nove | donation |
 | novi | property |
 | novo | loan |
@@ -2588,7 +2588,7 @@
 
 | Word | English |
 |---|---|
-| pugi | fire |
+| pogi | fire |
 | pugo | ember |
 | pugu | spark |
 | puga | bonfire |
@@ -2598,60 +2598,60 @@
 
 | Word | English |
 |---|---|
-| prasa | cake |
-| prase | bread |
+| presa | cake |
+| proyu | bread |
 | prasi | pasta, dough |
-| prefi | meat |
-| prifo | egg |
+| prifo | meat |
+| prufo | egg |
 | prifa | bean, beans |
-| prife | rice |
+| prefa | rice |
 | prisa | banquet |
-| prani | fruit |
-| prisi | food |
+| prane | fruit |
+| presi | food |
 | prise | snack |
 | prisu | dessert, sweet |
 | prosa | stew |
 | prose | salad |
-| prosi | soup |
+| proxa | soup |
 | proso | sauce |
-| prusa | wine |
-| pruse | coffee |
+| prosi | wine |
+| priso | coffee |
 | prusi | drink, beverage |
-| pruso | milk |
+| pruse | milk |
 | prusu | tea |
-| primi | sugar |
+| promu | sugar |
 | prima | ice cream |
-| pranihi | still life |
-| pranidi | orchard |
-| prefa | barbecue |
+| pranehi | still life |
+| pranedi | orchard |
+| prida | barbecue |
 | prefe | sausage |
 | prefo | ham |
 | prefu | bacon |
 | prifi | noodles, macaroni |
-| prisivi | to feed |
+| presivi | to feed |
 | prufa | pie |
 | prufe | pudding, flan |
 | prufi | recipe |
-| prufo | jam, jelly |
+| preko | jam, jelly |
 | prufu | syrup |
 | prasivi | to knead |
-| prusesi | coffee maker |
-| prifosu | egg yolk |
-| prifosa | egg white |
-| pranisu | pit, stone (of fruit) |
+| prisosi | coffee maker |
+| prufosu | egg yolk |
+| prufosa | egg white |
+| pranesu | pit, stone (of fruit) |
 | prifari | soy |
-| prusovi | to milk |
-| prisisu | animal feed |
+| prusevi | to milk |
+| presisu | animal feed |
 | propuri | parsley |
 | bavori | basil |
 | prifu | lentil |
 | prinisi | cereal |
-| prasasu | pancake |
-| prefisa | steak |
-| prefisu | meatball |
+| presasu | pancake |
+| prifosa | steak |
+| prifosu | meatball |
 | prunesi | mashed potatoes, puree |
-| prifosi | omelet |
-| profasi | lasagna |
+| prufosi | omelet |
+| profisi | lasagna |
 | prifisu | gnocchi |
 | apusi | filling |
 | esisi | frosting, topping |
@@ -2662,13 +2662,13 @@
 | Word | English |
 |---|---|
 | dipubi | butcher |
-| dipobi | pastry chef |
+| dupabi | pastry chef |
 
 ## Foreign names
 
 | Word | English |
 |---|---|
-| tra kona | Wicca |
+| tra kane | Wicca |
 | tra yeruzaleni | Jerusalem |
 | tra Poritugali | Portugal |
 | tra Europa | Europe |
@@ -2785,7 +2785,7 @@
 | kayu | principle |
 | keya | omniscience |
 | keye | erudition |
-| keyi | knowing (the act) |
+| kayi | knowing (the act) |
 | keyu | ignorance |
 
 ## Garments
@@ -2809,7 +2809,7 @@
 | vuhu | swim trunks |
 | vaha | beanie, bonnet |
 | vahe | hood |
-| vaho | handkerchief, headscarf |
+| vahi | handkerchief, headscarf |
 | vahu | veil |
 
 ## Gases and metals
@@ -2834,7 +2834,7 @@
 | seve | cartoon |
 | sevi | comic, comic book |
 | sevo | manga |
-| sevu | comic strip |
+| suvu | comic strip |
 | siva | cosplay |
 | sive | fan art, fanart |
 | sivi | fan work |
@@ -2861,7 +2861,7 @@
 | kabo | horror (genre) |
 | kabu | slice of life |
 | alilusi | plushie, stuffed animal |
-| pridotu | kitten |
+| prixetu | kitten |
 | prigotu | bunny |
 | safivi | to blush |
 | amizubi | crush (person) |
@@ -2871,57 +2871,57 @@
 | kobihi | spoiler |
 | luhadi | convention |
 | lohisi | merch |
-| baxa pa siva | wig |
+| bexi pa siva | wig |
 | kuhisu | emoji, emote |
 | prifisa | ramen |
-| prifesu | sushi |
+| prefasu | sushi |
 | lozebi | mage, wizard, sorcerer |
-| lezuvi | to summon |
+| lezavi | to summon |
 | lozeri | mana, magic energy |
 | lozesa | magic staff |
 | lozedi | portal |
 | lozetu | magical pet, familiar |
 | lanehi | prophecy |
 | irobi | healer |
-| gerebi | bard |
+| gerubi | bard |
 | kopisa | scroll |
 | desuda | dungeon |
-| nemasa | treasure |
+| nomisa | treasure |
 | otixosi | loot |
-| vomida | guild |
+| vumeda | guild |
 | voriti | duel |
 | voreva | combo |
 | sezivi | to level up |
-| gimisa | game console |
-| gimisi | game item |
-| gimisu | game controller |
+| gimesa | game console |
+| gimesi | game item |
+| gimesu | game controller |
 | kinavu | lag |
 | kokisu | glitch |
-| kanebi | cyborg |
+| kunobi | cyborg |
 | lonabi | elf |
-| pasabi | dwarf (fantasy) |
+| posubi | dwarf (fantasy) |
 | lonuba | orc |
 | lonubu | goblin |
 | lonuri | zombie |
 | lonusu | slime |
-| pugiri | phoenix |
+| pogiri | phoenix |
 | kebaba | superhero |
 | ehehe | lol, haha |
 | vomu | party (group of adventurers) |
-| geri pa saki | soundtrack |
-| gimi pa kebi | role-playing game, RPG |
-| veme pa gimi | game master, dungeon master |
+| gori pa soku | soundtrack |
+| gime pa kebi | role-playing game, RPG |
+| veme pa gime | game master, dungeon master |
 | kuso pa kebi | character sheet |
 | egi ari | to respawn, to be reborn |
 | ve kuri | legendary |
 | agasu vore | critical hit |
-| lona prede | unicorn |
-| biti pa zada | alien |
-| vidi pa tini | time travel |
-| efa daba | another world, isekai |
+| lona pruve | unicorn |
+| bito pa zada | alien |
+| vade pa tine | time travel |
+| efa deba | another world, isekai |
 | amizu kebi | waifu, husbando, favorite character |
 | fa abipu | best friend |
-| hikibi | voice actor |
+| hukobi | voice actor |
 | lonubi | ogre, oni |
 | kubebi | adventurer |
 
@@ -2941,15 +2941,15 @@
 | sesu | square |
 | sisu | oval |
 | sasa | sphere |
-| sase | cube |
+| sose | cube |
 | sasi | geometric figure |
 | saso | pyramid |
 | sasu | cone |
-| sesa | rectangle |
+| seso | rectangle |
 | sesi | polygon |
-| seso | triangle |
+| sesa | triangle |
 | sisa | straight line |
-| sisi | line |
+| sase | line |
 | siso | curve |
 | sosi | angle |
 | seza | height (peak moment), climax |
@@ -2971,32 +2971,32 @@
 | susi | side of a figure |
 | suso | leg (of a right triangle) |
 | susu | vertex |
-| sisiva | vector |
+| saseva | vector |
 | sese | rhombus, diamond shape |
 | nizi | ruler |
 | xazidi | ramp |
 | nizu | protractor |
-| visi pa opesi | drawing compass |
+| visi pa sipe | drawing compass |
 
 ## Government
 
 | Word | English |
 |---|---|
-| maba | people (nation) |
+| mabo | people (nation) |
 | mabe | society |
 | mabi | sovereignty |
-| mabo | election |
-| mabu | ruler, king |
+| mabu | election |
+| moba | ruler, king |
 | meba | parliament |
 | mebe | cabinet (government) |
 | mebi | politics |
 | mebo | council |
 | mebu | representative |
 | miba | empire |
-| mibe | republic |
-| mibi | government |
+| mibi | republic |
+| mibe | government |
 | mibo | city hall |
-| moba | party (political) |
+| maba | party (political) |
 | mobe | alliance, union |
 | mobi | association |
 | mobo | labor union |
@@ -3004,13 +3004,13 @@
 | mubo | vote |
 | mubu | citizen |
 | eflisa | armor |
-| mibivi | to govern |
+| mibevi | to govern |
 | imohi | license, permit |
 | ovasi | shield |
-| irbasi | weapon |
+| vago | weapon |
 | mubovi | to vote |
 | mebuvi | to represent |
-| mabovi | to elect |
+| mabuvi | to elect |
 | mubodu | ballot box |
 | vabevi | to crown |
 
@@ -3029,8 +3029,8 @@
 | hesi | quotation marks |
 | hesu | question mark |
 | hesa | exclamation mark, exclamation point |
-| osivo kuhu | vowel |
-| oviso kuhu | consonant |
+| osivo kehu | vowel |
+| oviso kehu | consonant |
 | kohesa | paragraph |
 
 ## Groups of people
@@ -3071,12 +3071,12 @@
 
 | Word | English |
 |---|---|
-| baxasi | hair clip |
-| baxadu | lock of hair |
-| baxase | shampoo |
-| baxaso | conditioner |
+| bexisi | hair clip |
+| bexidu | lock of hair |
+| bexise | shampoo |
+| bexiso | conditioner |
 | voya | hair dryer |
-| baxasu | hair dye |
+| bexisu | hair dye |
 
 ## Happenings
 
@@ -3130,21 +3130,21 @@
 
 | Word | English |
 |---|---|
-| pranira | watermelon |
+| pranera | watermelon |
 | prano | mango |
 | prene | apple |
 | pranuru | plum |
-| praniru | cherry |
-| prena | banana |
+| praneru | cherry |
+| prina | banana |
 | preneri | pear |
 | preni | orange (fruit) |
 | preno | lemon, lime |
 | prenu | grape |
-| prane | coconut |
+| pudoprane | coconut |
 | prine | nut, walnut |
 | prini | grain |
-| prina | corn |
-| prino | wheat |
+| prino | corn |
+| prena | wheat |
 | prona | pumpkin, squash |
 | prone | tomato |
 | proni | leafy vegetable, greens |
@@ -3160,23 +3160,23 @@
 | prinu | oats |
 | priniro | barley |
 | prenudi | vineyard |
-| prinasu | popcorn |
+| prinosu | popcorn |
 | pranu | peach |
 | baxiri | kiwi |
-| praniri | melon |
+| praneri | melon |
 | prineri | almond |
 | prineru | hazelnut |
 | prinera | chestnut |
 | seferi | pistachio |
 | prenusu | raisin |
-| prulura | guava |
-| pruluru | raspberry |
-| priluru | blackberry |
+| prulora | guava |
+| pruloru | raspberry |
+| praloru | blackberry |
 | sofiru | blueberry |
 | pranora | papaya |
-| praneri | cashew |
+| pudopraneri | cashew |
 | preniri | tangerine |
-| viliri | pomegranate |
+| veliri | pomegranate |
 | pronera | persimmon |
 | prifaru | pea |
 | prifara | chickpea |
@@ -3186,25 +3186,25 @@
 
 | Word | English |
 |---|---|
-| diya | hospital |
+| diye | hospital |
 | bara | immortality |
 | baru | faint |
 | bera | cure |
 | bere | treatment |
 | beri | doctor |
-| bero | medicine, remedy |
+| bure | medicine, remedy |
 | beru | vaccine |
 | bore | infection |
 | eribo | pain |
 | eribovi | to hurt, to ache |
-| boro | fever |
-| boru | flu, cold |
+| boru | fever |
+| boro | flu, cold |
 | bura | wound |
-| bure | surgery |
+| buru | surgery |
 | buri | symptom |
 | buro | scar |
-| burevi | to operate (surgery) |
-| berovi | to medicate |
+| buruvi | to operate (surgery) |
+| burevi | to medicate |
 | beruvi | to vaccinate, vaccination |
 | berevi | to treat (a patient) |
 | borevi | to infect |
@@ -3215,6 +3215,7 @@
 | erebo | a lot of pain |
 | erobo | a little pain |
 | erubo | hardly any pain |
+| beha | disease, illness |
 
 ## Health equipment
 
@@ -3228,7 +3229,7 @@
 | veya | stretcher |
 | veye | wheelchair |
 | veyo | crutch |
-| veyu | cane, walking stick |
+| vuyu | cane, walking stick |
 | okesi | hearing aid |
 
 ## Hormones
@@ -3245,34 +3246,34 @@
 
 | Word | English |
 |---|---|
-| desa | tower |
-| dasa | roof |
+| defu | tower |
+| dega | roof |
 | dese | attic |
 | dase | ceiling |
 | deso | mezzanine |
 | dusa | corridor, hallway |
-| desi | floor (story of a building) |
-| dasi | wall |
-| duso | window |
+| dasi | floor (story of a building) |
+| diho | wall |
+| dato | window |
 | disa | building |
-| dosi | table |
-| disi | house, home |
-| duse | stairs |
-| dusi | door |
+| doya | table |
+| diso | house, home |
+| dosa | stairs |
+| desi | door |
 | dose | sofa, couch |
-| dosa | bed |
+| duse | bed |
 | iresi | hammock |
-| doso | chair |
-| dosu | stool, bench |
-| dasuse | rug, carpet |
+| daso | chair |
+| dasu | stool, bench |
+| dosuse | rug, carpet |
 | desu | basement |
-| dasu | floor, ground |
+| dosu | floor, ground |
 | dusu | step (stair) |
 | zeri | lamp, light bulb, bulb, lantern |
 | zera | chandelier |
-| zero | candle |
+| zuro | candle |
 | iredi | dormitory, sleeping quarters |
-| dasasu | eaves |
+| degasu | eaves |
 | isisi | grille, bars, railing |
 | doga | stained glass |
 | digi | padlock |
@@ -3280,8 +3281,8 @@
 | diga | bolt |
 | asidi | entrance, reception |
 | isadi | exit |
-| dusidi | porch, veranda |
-| prisidi | kitchen |
+| desidi | porch, veranda |
+| presidi | kitchen |
 | dogi | curtain |
 | uklisudi | sconce, candle holder |
 | eflisi | parapet, handrail |
@@ -3289,54 +3290,54 @@
 | erusi | oven |
 | eruda | fireplace |
 | okidi | library |
-| vavidi | shed, warehouse |
+| vavodi | shed, warehouse |
 | uvidu | crack |
-| prisidu | pantry |
+| presidu | pantry |
 | dego | doorknob |
-| puzadi | chimney |
+| pozadi | chimney |
 | deze | blanket |
 | dezo | pillow |
-| visadi | engine room |
+| vosudi | engine room |
 | pefe | broom |
 | pafo | clothes iron, iron (for clothes) |
-| dasuvi | to sweep |
-| dega | gate |
-| duside | doorway, threshold |
-| dasudi | flooring |
-| disisi | piece of furniture |
+| dosuvi | to sweep |
+| duga | gate |
+| deside | doorway, threshold |
+| dosudi | flooring |
+| disosi | piece of furniture |
 | degu | hinge |
-| dusidu | balcony |
-| dusesa | staircase |
+| desidu | balcony |
+| dosasa | staircase |
 | dogu | skylight |
-| duseso | spiral staircase |
+| dosaso | spiral staircase |
 | proti | snail |
-| dusedi | scaffold, scaffolding |
-| dosisi | napkin |
+| dosadi | scaffold, scaffolding |
+| doyasi | napkin |
 | dezi | bed sheet |
-| dososu | saddle |
+| dasosu | saddle |
 | deza | mattress |
-| dososa | throne |
+| dasosa | throne |
 | pragu | sparrow |
-| dasiru | gecko |
+| dihoru | gecko |
 | potosi | ashtray |
 | sikisa | picture frame, frame |
-| prasesi | toaster |
-| palidi | freezer |
+| proyusi | toaster |
+| pelidi | freezer |
 | pefo | sponge |
 | pefu | dish soap, detergent |
 | irtadi | trash can, garbage can |
-| domusi | toilet bowl |
+| dimesi | toilet bowl |
 | aisedi | laundry room, laundromat |
 | dosesu | armchair |
-| kopi pa domu | toilet paper |
-| dosi pa iko | desk |
+| kopi pa dime | toilet paper |
+| doya pa iko | desk |
 | pofe | mop |
 | pefi | squeegee |
 | adisusi | disinfectant |
 | sifasi | bleach |
 | irbivasu | mousetrap |
-| prilesi pa vibi | laundry basket |
-| sepu pa priti | insecticide |
+| prilesi pa vibe | laundry basket |
+| sepa pa protu | insecticide |
 | pefiki | cleaning supplies |
 | pafi | laundry detergent, washing powder |
 | pafu | fabric softener |
@@ -3344,9 +3345,9 @@
 | pofi | cleaning cloth, dustcloth |
 | pofo | dish towel, dishcloth |
 | pofu | feather duster, duster |
-| dosisa | tablecloth |
-| dosise | placemat |
-| dosasa | bunk bed |
+| doyasa | tablecloth |
+| doyase | placemat |
+| dusesa | bunk bed |
 | dazusa | chest of drawers, dresser |
 | dazusu | nightstand, bedside table |
 | dezesa | duvet, comforter |
@@ -3356,33 +3357,35 @@
 | zerire | table lamp, bedside lamp |
 | zeriru | flashlight |
 | pefesi | dustpan |
+| dipo | outer wall |
+| dame | lounge |
 
 ## Housing
 
 | Word | English |
 |---|---|
-| domo | room, bedroom |
-| dema | hotel |
+| dumo | room, bedroom |
+| demu | hotel |
 | dama | palace |
-| dame | castle |
+| domi | castle |
 | dami | residence |
 | damo | apartment |
 | damu | hut, cabin |
 | doma | hall, main room |
-| domi | chamber, any room (of a house) |
-| domu | bathroom |
+| dimi | chamber, any room (of a house) |
+| dime | bathroom |
 | damosi | condominium |
 | deme | inn |
 | demi | lodging |
 | demo | shelter |
-| demu | shack |
+| dimu | shack |
 
 ## How a person is
 
 | Word | English |
 |---|---|
 | ufibavi | to lose weight |
-| pa olu beso | ambidextrous |
+| pa olu buso | ambidextrous |
 | pe oke | deaf |
 | pe eko | mute |
 | pe bri | blind |
@@ -3427,9 +3430,9 @@
 | kari | motive, reason |
 | karo | purpose, goal |
 | karu | consequence |
-| kera | system, structure |
+| kura | system, structure |
 | kere | model |
-| keri | rule |
+| kera | rule |
 | kero | method, way, manner |
 | keru | detail |
 | kira | theory |
@@ -3463,31 +3466,31 @@
 |---|---|
 | saka | series (show) |
 | sake | cinema, movie theater |
-| saki | movie, film |
+| soku | movie, film |
 | saku | actor, actress |
-| seke | screen |
-| seki | video |
-| sike | mirror |
+| suko | screen |
+| saki | video |
+| soka | mirror |
 | siki | image, picture |
-| soki | drawing |
+| seki | drawing |
 | soko | to draw |
-| soku | illustrator |
-| suki | photo |
-| suko | to photograph |
+| soke | illustrator |
+| sike | photo |
+| seko | to photograph |
 | suku | photographer |
 | siko | to carve |
 | siku | carver, sculptor |
 | sako | to film |
-| sakihi | documentary |
-| sakibi | filmmaker |
-| sakisu | movie trailer, trailer |
+| sokuhi | documentary |
+| sokubi | filmmaker |
+| sokusu | movie trailer, trailer |
 | sakubu | extra (in a film) |
 
 ## In the country
 
 | Word | English |
 |---|---|
-| pridivi | to raise animals |
+| prodavi | to raise animals |
 | daxa | ranch |
 | daxi | rural property |
 | daxo | small farm |
@@ -3512,10 +3515,10 @@
 | prafi | ingredient |
 | prafo | seasoning, spice |
 | prafu | yeast, baking powder |
-| prefavi | to grill |
+| pridavi | to grill |
 | prafori | cooking herbs |
 | ufiasi | preservative |
-| prusasi | vinegar |
+| prosisi | vinegar |
 | profosi | mayonnaise |
 | pronesi | ketchup |
 | pronosi | mustard |
@@ -3524,7 +3527,7 @@
 | safari | saffron |
 | paluri | mint |
 | propuru | cilantro |
-| prinori | cumin |
+| prenari | cumin |
 
 ## Inner actions
 
@@ -3569,45 +3572,45 @@
 | Word | English |
 |---|---|
 | prata | dragonfly |
-| prate | butterfly |
-| prati | bee |
+| pruto | butterfly |
+| preta | bee |
 | prato | wasp |
 | pratu | mosquito |
-| preta | grasshopper |
+| priti | grasshopper |
 | prete | beetle |
-| preti | ant |
+| prati | ant |
 | preto | cricket |
 | pretu | flea |
 | prita | cicada |
 | prito | fly |
-| prateri | moth |
-| pratisi | beehive |
-| pretira | anteater |
+| prutori | moth |
+| pretasi | beehive |
+| pratira | anteater |
 | bosuru | centipede |
 | pebudi | cocoon |
-| prititu | larva |
+| protutu | larva |
 
 ## Inside the body
 
 | Word | English |
 |---|---|
-| bede | heart |
-| bado | tooth |
-| bedevi | to beat (heart) |
-| bade | brain |
+| bade | heart |
+| bedu | tooth |
+| badevi | to beat (heart) |
+| bede | brain |
 | bada | skull |
 | badi | tongue |
-| beda | lung |
+| begu | lung |
 | bedi | rib |
-| bida | stomach |
-| bide | liver |
+| boda | stomach |
+| buvo | liver |
 | bidi | organ (of the body) |
 | bido | kidney |
 | bidu | intestine |
-| boda | uterus |
+| bida | uterus |
 | bodi | gland |
-| badu | throat |
-| bedevisi | stethoscope |
+| bado | throat |
+| badevisi | stethoscope |
 | bode | bladder |
 | bago | gums (of the mouth) |
 
@@ -3628,7 +3631,7 @@
 | Word | English |
 |---|---|
 | goge | piano |
-| gori | musical instrument |
+| garu | musical instrument |
 | guga | violin |
 | guge | viola |
 | gugi | stringed instrument |
@@ -3719,10 +3722,10 @@
 | Word | English |
 |---|---|
 | vila | necklace |
-| vili | jewel |
+| veli | jewel |
 | vilu | earring |
-| vile | bracelet |
-| vilo | ring |
+| vili | bracelet |
+| vulo | ring |
 
 ## Jewels and precious stones
 
@@ -3763,23 +3766,23 @@
 |---|---|
 | hema | acquittal |
 | heme | reparation |
-| hemu | defender |
+| hamu | defender |
 | hima | supreme court |
 | hime | sentence (verdict) |
 | himi | trial, judgment |
-| himo | court |
+| hamo | court |
 | himu | judge |
 | home | fine (penalty) |
 | homu | accuser |
 | huma | torture |
 | hume | punishment |
-| humo | prison |
+| homa | prison |
 | himivi | to judge |
-| humovi | to arrest, to imprison |
+| homavi | to arrest, to imprison |
 | humevi | to punish |
 | hemavi | to acquit |
-| humodu | cage |
-| humosu | collar (for animals) |
+| homadu | cage |
+| homasu | collar (for animals) |
 
 ## Kitchen actions
 
@@ -3828,7 +3831,7 @@
 | pripasa | combine harvester |
 | prepisi | manure |
 | prapiru | crop pest |
-| predu | goat |
+| predo | goat |
 | prapibi | peasant |
 
 ## Landscape
@@ -3902,7 +3905,7 @@
 | holivi | to compensate, to indemnify |
 | heluvi | to seize assets |
 | hilovi | to divide assets |
-| bime pa biti | human rights |
+| bime pa bito | human rights |
 | bime pa mubu | citizenship |
 
 ## Leisure
@@ -3911,14 +3914,14 @@
 |---|---|
 | gama | festival |
 | game | carnival |
-| gami | party |
+| gemi | party |
 | gamo | birthday |
 | gamu | toast (drink) |
-| gemi | dance |
+| goma | dance |
 | gemo | to dance |
 | gemu | dancer |
-| gime | point, score, scoreboard |
-| gimi | game |
+| gimenoki | point, score, scoreboard |
+| gime | game |
 | gimo | to play (a game) |
 | gimu | player |
 | gomi | outing |
@@ -3928,22 +3931,22 @@
 | gimosi | playing card |
 | gima | match (game) |
 | omesi | special offer |
-| gemidi | nightclub |
-| gamivi | to have fun |
+| gomadi | nightclub |
+| gemivi | to have fun |
 | gema | ball (dance) |
-| goma | tourism |
+| gami | tourism |
 | gome | excursion |
 | prabadi | bathhouse, hot spring, onsen |
 | behidi | karaoke |
 | bavudi | picnic |
-| prolivi | to garden, gardening |
-| gamida | amusement park |
+| prolipedivi | to garden, gardening |
+| gemida | amusement park |
 | izuzusa | roller coaster |
 | praposi | fishhook |
 | guda | carousel, merry-go-round |
-| xuve pa gami | Ferris wheel |
+| xivo pa gemi | Ferris wheel |
 | kepudi | ticket office, box office |
-| gemi pa bosu | ballet |
+| goma pa bosu | ballet |
 
 ## Life
 
@@ -3951,9 +3954,9 @@
 |---|---|
 | bira | birth |
 | bire | childhood |
-| biri | life |
-| birivi | to live |
-| biro | youth |
+| biro | life |
+| birovi | to live |
+| bero | youth |
 | biru | old age |
 
 ## Life of a product
@@ -3975,14 +3978,14 @@
 
 | Word | English |
 |---|---|
-| zara | light |
+| zare | light |
 | usibari | mushroom |
-| zaravi | to shine |
-| zarare | firefly |
+| zarevi | to shine |
+| zarere | firefly |
 | ziri | apparent |
 | ziro | hidden |
-| zarava | photosynthesis |
-| prite | cockroach |
+| zareva | photosynthesis |
+| prote | cockroach |
 
 ## Living together
 
@@ -4004,10 +4007,10 @@
 | lupu | slavery |
 | lupavi | to free |
 | lapobi | racist, prejudiced |
-| besovi | to shake hands, handshake |
+| busovi | to shake hands, handshake |
 | kurovi | to tease, to prank |
 | ehevi | to mock, to make fun of |
-| vimo pa omixo | volunteering, volunteer work |
+| vimi pa omixo | volunteering, volunteer work |
 | lumovi | to spoil (a child), to pamper |
 
 ## Living world
@@ -4020,12 +4023,12 @@
 | tero | pollution |
 | teru | deforestation |
 | pruva | kingdom (biology) |
-| pruve | family (biology) |
+| prehe | family (biology) |
 | pruvi | taxonomy |
 | pruvo | genus |
 | pruvu | subspecies |
 | biyaki | mammal |
-| pradiki | bird (class) |
+| pradoki | bird (class) |
 | bugeki | vertebrate |
 | protaki | amphibian |
 | pe bugeki | invertebrate |
@@ -4034,14 +4037,14 @@
 | tari | food chain |
 | taro | herbivore |
 | taru | decomposer |
-| prideki | canine, canid |
-| pridoki | feline |
-| predaki | bovine |
-| predeki | equine |
-| prutiki | rodent |
-| progiki | primate |
+| prazoki | canine, canid |
+| prixeki | feline |
+| preduki | bovine |
+| pruveki | equine |
+| pretiki | rodent |
+| proguki | primate |
 | prugaki | cetacean |
-| proteki | arachnid |
+| priteki | arachnid |
 | protiki | mollusk |
 | pruguki | crustacean |
 | prenoki | citrus |
@@ -4052,18 +4055,18 @@
 
 | Word | English |
 |---|---|
-| bafi | face, features |
+| befi | face, features |
 | bafu | chin, jaw |
-| bafisi | portrait |
-| bafihi | charm |
+| befisi | portrait |
+| befihi | charm |
 | bafa | forehead |
 | bafe | eyebrow |
-| bafo | cheek |
+| befo | cheek |
 | bugi | collarbone |
 | akirudi | beauty salon |
-| bafisu | wrinkle |
-| bafiso | pimple, acne |
-| bafidi | facade |
+| befisu | wrinkle |
+| befiso | pimple, acne |
+| befidi | facade |
 | safusu | freckle |
 
 ## Marital status and lineage
@@ -4161,19 +4164,19 @@
 
 | Word | English |
 |---|---|
-| presa | lunch |
+| prasa | lunch |
 | prese | dinner |
-| presi | meal |
+| prisi | meal |
 | preso | breakfast |
 | presu | appetizer, snack |
-| presivi | to have a meal |
+| prisivi | to have a meal |
 | presevi | to have dinner |
-| presavi | to have lunch |
-| presihi | menu (food) |
-| presasu | lunch box, bento |
+| prasavi | to have lunch |
+| prisihi | menu (food) |
+| prasasu | lunch box, bento |
 | prenosi | lemonade |
 | vakusi | smoothie |
-| pili po sagu | sparkling water |
+| pilo po sigo | sparkling water |
 
 ## Measure
 
@@ -4193,19 +4196,21 @@
 | nisu | millimeter |
 | nosa | ton |
 | nose | kilogram, kilo |
-| nosi | weight |
+| nesu | weight |
 | noso | gram |
 | nosu | milligram |
 | nusa | crowd |
 | nuse | set |
-| nusi | group |
-| nuso | pair |
+| nuso | group |
+| neso | pair |
 | nusu | individual |
-| nosisu | counterweight |
+| nesusu | counterweight |
 | nize | tape measure |
-| nosivi | to weigh |
-| nusobi | couple |
-| nosisi | dumbbell |
+| nesuvi | to weigh |
+| nesobi | couple |
+| nesusi | dumbbell |
+| sipe | circle |
+| sube | rim |
 
 ## Measures of space
 
@@ -4223,13 +4228,13 @@
 
 | Word | English |
 |---|---|
-| voti | engine |
+| vota | engine |
 | vita | accelerator, gas pedal |
 | vite | gear (of a car) |
 | viti | gearbox, transmission |
 | vito | clutch |
 | vitu | brake |
-| vota | piston |
+| vada | piston |
 | vote | connecting rod |
 | voto | cylinder |
 | votu | crankshaft |
@@ -4254,11 +4259,11 @@
 | prexo | bed rest |
 | prexu | discharge (from hospital) |
 | prixa | injection |
-| prixe | IV drip, serum |
+| prede | IV drip, serum |
 | prixi | dose |
 | prixo | pill, tablet |
 | prixu | ointment |
-| proxa | antibiotic |
+| praka | antibiotic |
 | proxe | anti-inflammatory |
 | proxi | active ingredient |
 | proxo | painkiller |
@@ -4273,12 +4278,12 @@
 | praxavi | to transplant |
 | praxovi | to suture |
 | diyo | doctor's office |
-| vepivi | to nurse, nursing |
-| bado pa pema | dentures |
-| pasi pa bado | dental braces, braces |
-| bisisi | prosthesis |
-| bere pa buyi | physical therapy, physiotherapy |
-| bere pa vuli | acupuncture |
+| vapivi | to nurse, nursing |
+| bedu pa pama | dentures |
+| paso pa bedu | dental braces, braces |
+| besusi | prosthesis |
+| bere pa boyi | physical therapy, physiotherapy |
+| bere pa vale | acupuncture |
 | praxu pa aliyu | compress |
 
 ## Medicine
@@ -4306,12 +4311,12 @@
 | bekivi | to diagnose |
 | bekovi | to prescribe |
 | baku | quarantine |
-| buye pa baya | cholesterol |
+| buya pa beya | cholesterol |
 | bike | nearsightedness |
 | biku | color blindness |
-| karu pa bero | side effect |
-| bayati | menstruation, menstrual period |
-| ita pa bayati | menopause |
+| karu pa bure | side effect |
+| beyati | menstruation, menstrual period |
+| ita pa beyati | menopause |
 
 ## Meetings
 
@@ -4351,27 +4356,27 @@
 
 | Word | English |
 |---|---|
-| pasi | metal |
-| pasa | gold |
-| pase | silver |
+| paso | metal |
+| posu | gold |
+| pexu | silver |
 | pasusi | steel |
-| pasosi | bronze |
-| paso | copper |
+| pesosi | bronze |
+| peso | copper |
 | pasu | iron |
-| pasose | brass |
+| pesose | brass |
 | pasuso | lead |
-| pasisi | metal alloy |
-| pasivi | to mine |
-| pasidi | mine |
+| pasosi | metal alloy |
+| pasovi | to mine |
+| pasodi | mine |
 
 ## Military
 
 | Word | English |
 |---|---|
-| vaga | bomb |
+| voga | bomb |
 | vage | cannon |
 | vagi | weaponry |
-| vago | pistol, gun |
+| vaga | pistol, gun |
 | vagu | ammunition |
 | vega | explosion |
 | vege | gunshot |
@@ -4385,13 +4390,13 @@
 | vigu | recruit |
 | vegavi | to explode |
 | vegevi | to shoot |
-| voga | colonel |
+| vuga | colonel |
 | voge | major (military) |
 | vogi | military rank |
 | vogo | lieutenant |
 | vogu | sergeant |
-| vagasa | missile |
-| vagosu | trigger (of a gun) |
+| vogasa | missile |
+| vagasu | trigger (of a gun) |
 | otixovi | to conquer |
 
 ## Mind
@@ -4564,11 +4569,11 @@
 |---|---|
 | pedividi | well |
 | dara | universe |
-| dare | sun |
-| dari | sky |
+| dure | sun |
+| dora | sky |
 | daro | moon |
-| pugivadi | volcano |
-| dira | forest |
+| pogivadi | volcano |
+| dofa | forest |
 | diri | nature |
 | diro | branch |
 | ivodu | flower bed |
@@ -4578,34 +4583,34 @@
 | izodi | south |
 | uresu | icicle |
 | dire | tree |
-| diru | leaf |
+| dori | leaf |
 | prego | wolf |
-| dirara | werewolf |
-| dareri | St. John's wort |
-| diruro | clover |
+| dofara | werewolf |
+| dureri | St. John's wort |
+| doriro | clover |
 | dirihi | landscape, scenery |
 | direbi | druid |
-| dareru | chamomile |
+| dureru | chamomile |
 | utifavi | to rot |
 | dirovi | to prune |
 | prela | sunflower |
-| durava | navy |
-| durabu | pirate |
-| duraba | admiral |
-| dirare | jaguar |
-| durera | hippopotamus |
-| durara | octopus |
-| dureri | capybara |
-| pabiru | termite |
-| diruru | caterpillar |
-| durare | lobster |
-| durahi | seashell |
-| duraru | starfish |
-| durari | jellyfish |
-| diruri | fern |
+| duheva | navy |
+| duhebu | pirate |
+| duheba | admiral |
+| dofare | jaguar |
+| derura | hippopotamus |
+| duhera | octopus |
+| deruri | capybara |
+| paberu | termite |
+| doriru | caterpillar |
+| duhere | lobster |
+| duhehi | seashell |
+| duheru | starfish |
+| duheri | jellyfish |
+| doriri | fern |
 | direri | orchid |
 | prala | oak |
-| pugiva | lava |
+| pogiva | lava |
 
 ## Networks
 
@@ -4683,99 +4688,99 @@
 | degi | lock |
 | vasa | chest, trunk |
 | vase | bucket |
-| vasi | box |
-| vaso | bottle |
+| vuso | box |
+| vaho | bottle |
 | vasu | can, pot |
 | vosa | bowl |
-| vose | plate, dish |
-| vosi | cup |
-| voso | glass |
-| visa | machine |
+| vosi | plate, dish |
+| vasi | cup |
+| vesa | glass |
+| vosu | machine |
 | visi | object, piece |
-| vava | hammer |
-| vova | nail (metal) |
-| vusa | knife |
+| vova | hammer |
+| vive | nail (metal) |
+| vaso | knife |
 | vuse | spoon |
 | vusi | fork |
-| viso | key |
-| prilidu | flowerpot, vase |
+| veyu | key |
+| priledu | flowerpot, vase |
 | lafa | chain |
-| opesi | circle, round |
+| opesi | round |
 | vule | scissors |
 | ofridi | knot |
-| bitisi | statue |
+| bitosi | statue |
 | udasi | tray |
 | irfasi | crank, lever |
 | gudi | swing |
-| vesi | pan |
-| peti | trash, garbage |
+| vise | pan |
+| petu | trash, garbage |
 | opesu | ring (loop) |
-| vosu | saucer |
+| visu | saucer |
 | voxa | umbrella |
 | izesa | rocket |
 | erusa | boiler |
-| ifusa | prize, trophy |
+| gaxo | prize, trophy |
 | bevidi | handle |
-| visosi | key ring, keychain |
+| veyusi | key ring, keychain |
 | vesu | teapot |
 | veso | kettle |
 | izesabi | astronaut |
 | opesivi | to round |
-| vovavi | to nail |
+| vivevi | to nail |
 | vovevi | to screw |
 | vusesa | ladle |
-| vesiso | strainer |
-| vesisi | kitchen utensil |
-| vesise | sieve |
-| vesisa | colander |
-| vesisovi | to strain |
-| vesisevi | to sift |
+| viseso | strainer |
+| visesi | kitchen utensil |
+| visese | sieve |
+| visesa | colander |
+| visesovi | to strain |
+| visesevi | to sift |
 | vese | frying pan |
 | velava | to lasso |
 | prudu | sardine |
-| vesa | cauldron |
-| vusasi | blade |
-| vuso | chopsticks |
+| visa | cauldron |
+| vasosi | blade |
+| voso | chopsticks |
 | vasusi | lid |
-| vasosi | cork |
+| vahosi | cork |
 | lafi | magnet |
 | niza | weighing scale |
-| pilosi | funnel |
+| polosi | funnel |
 | vasesa | barrel |
 | zere | torch |
 | vusiki | cutlery |
 | visi pa asu | opener |
-| voso pa prusa | wine glass |
+| vesa pa prosi | wine glass |
 | buhisu | drinking straw |
 | pugesu | lighter |
-| sukisi | photo frame |
+| sikesi | photo frame |
 | viye | binoculars |
-| viyu pa beso | magnifying glass |
-| tati pa padu | hourglass |
+| viyu pa buso | magnifying glass |
+| tate pa puyo | hourglass |
 | voxu | hand fan |
-| veli pa zero | wick |
+| volu pa zuro | wick |
 | vusu | toothpick |
-| vusasu | pocketknife |
-| vaso pa aditu | thermos, thermos bottle |
-| visi pa vasosi | corkscrew |
+| vasosu | pocketknife |
+| vaho pa aditu | thermos, thermos bottle |
+| visi pa vahosi | corkscrew |
 | kopi pa sexa | aluminum foil |
-| vale pa prusu | tea bag |
-| vosa pa primi | sugar bowl |
-| vososa | pitcher, jug |
-| vebi pa erusi | oven mitt |
-| diro pa xaka | flagpole |
+| vile pa prusu | tea bag |
+| vosa pa promu | sugar bowl |
+| vesasa | pitcher, jug |
+| vehi pa erusi | oven mitt |
+| diro pa xako | flagpole |
 | lafo | rubber band, elastic |
-| vasiki | container |
-| vosiki | tableware, crockery |
-| vovase | staple |
-| vosisa | mug |
-| vosesi | soup plate |
-| vosese | platter, serving dish |
-| vasisa | crate |
-| vasoso | jerry can, water jug |
-| vesisu | pressure cooker |
+| vusoki | container |
+| vasiki | tableware, crockery |
+| vivese | staple |
+| vasisa | mug |
+| vosisi | soup plate |
+| vosise | platter, serving dish |
+| vusosa | crate |
+| vahoso | jerry can, water jug |
+| visesu | pressure cooker |
 | lefisi | adhesive tape, sticky tape |
-| volu | coin purse |
+| vulu | coin purse |
 
 ## Offices and territories
 
@@ -4852,7 +4857,7 @@
 | aburu | barely healthy |
 | uraba | extremely sick, dying |
 | ureba | very sick |
-| uriba | sick, ill, disease, illness |
+| uriba | sick, ill |
 | uroba | a little sick, under the weather |
 | uruba | barely sick |
 | agasu | extremely strong, full force |
@@ -6673,11 +6678,11 @@
 | Word | English |
 |---|---|
 | kopi | paper |
-| kupo | map |
+| kapo | map |
 | kapa | diploma |
 | kape | certificate |
 | kapi | résumé, CV |
-| kapo | form |
+| kepo | form |
 | kapu | application (written request) |
 | kepa | passport |
 | kepe | visa |
@@ -6692,7 +6697,7 @@
 | kupe | diagram |
 | kupi | chart, graph |
 | kapuvi | to apply for, to request formally |
-| kupo pa daba | world map |
+| kapo pa deba | world map |
 
 ## Particle, action
 
@@ -6927,7 +6932,7 @@
 | nopu | alms |
 | nopavi | to retire |
 | nopabi | retired, retiree |
-| napi pa tene | monthly fee, tuition |
+| napi pa tune | monthly fee, tuition |
 | kopi pa napi | payment slip |
 | napi pa xivi | shipping cost, freight |
 | kepi pa naye | debit card |
@@ -6938,8 +6943,8 @@
 | Word | English |
 |---|---|
 | hata | life imprisonment |
-| hate | closed prison regime |
-| hati | penalty, sentence |
+| hete | closed prison regime |
+| hate | penalty, sentence |
 | hato | parole |
 | hatu | community service |
 | heta | not subject to a statute of limitations |
@@ -6961,34 +6966,34 @@
 | bata | elderly woman |
 | bati | elderly person |
 | bato | elderly man |
-| beta | woman, lady |
+| boti | woman, lady |
 | beti | adult |
-| beto | man |
+| bute | man |
 | bita | young woman |
-| biti | person |
-| bito | young man |
+| bito | person |
+| beto | young man |
 | bota | girl |
-| boti | child |
+| botu | child |
 | boto | boy |
-| buta | baby (girl) |
+| beta | baby (girl) |
 | buti | baby |
 | buto | baby (boy) |
 | ivobi | gardener |
-| disibi | butler |
-| prisibi | cook |
+| disobi | butler |
+| presibi | cook |
 | akribi | donor |
 | ohebi | liar |
 | aflibi | resident |
 | ifubi | winner |
-| badobi | dentist |
+| bedubi | dentist |
 | adibi | visitor |
-| betari | mermaid |
+| botiri | mermaid |
 | bete | madam, lady |
 | betu | sir, gentleman |
 | bite | teenager |
 | bitu | people, folks |
 | dezu | cradle, crib |
-| botu | toddler |
+| batu | toddler |
 | emobi | beggar |
 
 ## People in court
@@ -7080,7 +7085,7 @@
 | priba | bathtub |
 | pribe | shower (fixture) |
 | pribi | sink |
-| pribo | faucet, tap |
+| prubu | faucet, tap |
 | pribu | drain |
 | proba | perfume |
 | probe | skin cream, moisturizer |
@@ -7101,20 +7106,20 @@
 | baxudi | barbershop |
 | prebevi | to brush |
 | prebedu | bristle |
-| butasi | diaper |
+| betasi | diaper |
 | bihosi | pacifier |
 | biyasi | baby bottle |
-| prebe pa bado | toothbrush |
-| pemo pa bado | toothpaste |
-| pabu pa base | cotton swab |
-| veli pa bado | dental floss |
+| prebe pa bedu | toothbrush |
+| pemo pa bedu | toothpaste |
+| pabu pa bihe | cotton swab |
+| volu pa bedu | dental floss |
 | prubavi | to massage |
-| vide pa buta | baby stroller, stroller |
-| bayasi | sanitary pad |
-| vebi pa liri | condom |
-| bayosi | deodorant |
-| probe pa dare | sunscreen |
-| vule pa begu | nail clipper, nail clippers |
+| vido pa beta | baby stroller, stroller |
+| beyasi | sanitary pad |
+| vehi pa liri | condom |
+| buyepilosi | deodorant |
+| probe pa dure | sunscreen |
+| vule pa bigu | nail clipper, nail clippers |
 | voyi | tweezers |
 | viki pa baxu | electric shaver, shaver |
 
@@ -7129,7 +7134,7 @@
 | kazu | aesthetics |
 | keza | idealism |
 | keze | rationalism |
-| kezi | school of philosophy |
+| kuza | school of philosophy |
 | kezo | empiricism |
 | kezu | materialism |
 | kiza | dogmatism |
@@ -7146,7 +7151,7 @@
 | kuzi | existentialism |
 | kuzo | absurdism |
 | kozebi | Stoic |
-| kezibi | philosopher |
+| kuzabi | philosopher |
 
 ## Physics
 
@@ -7177,8 +7182,8 @@
 | suto | electrical resistance |
 | sutu | insulator |
 | satavi | to accelerate a body |
-| sigi pa dare | solar energy, solar power |
-| sigi pa tali | wind power, wind energy |
+| sigi pa dure | solar energy, solar power |
+| sigi pa tilo | wind power, wind energy |
 
 ## Pieces and heaps
 
@@ -7187,8 +7192,8 @@
 | pana | block |
 | pane | piece |
 | pani | fragment |
-| pano | crumb |
-| panu | dust, powder |
+| peno | crumb |
+| pano | dust, powder |
 | pona | big heap |
 | pone | heap, mound |
 | poni | pile, stack |
@@ -7204,7 +7209,7 @@
 | dali | middle |
 | dalo | base |
 | dalu | bottom |
-| dela | distance |
+| dula | distance |
 | deli | position |
 | delo | vicinity |
 | dila | environment, surroundings |
@@ -7213,63 +7218,63 @@
 | dilo | corner |
 | dilu | exact point |
 | dola | front |
-| doli | side |
+| dela | side |
 | dolu | back (reverse side) |
 | dilivi | to locate |
 | dilihi | coordinate |
 | xeye | diagonal |
-| doliri | crab |
-| one daba | hemisphere |
+| delari | crab |
+| one deba | hemisphere |
 
 ## Plants
 
 | Word | English |
 |---|---|
-| prola | jungle |
+| prula | jungle |
 | prale | palm tree |
 | prali | pine tree, pine |
-| prelisa | bouquet |
+| prolisa | bouquet |
 | prele | rose |
-| preli | flower |
-| prelisi | petal |
+| proli | flower |
+| prolisi | petal |
 | prilo | bud, sprout |
 | pralu | bush |
 | izeri | vine, creeper |
-| prili | plant |
-| prile | stem, stalk |
-| prilu | thorn |
-| prolodi | lawn |
+| prile | plant |
+| prili | stem, stalk |
+| pralo | thorn |
+| preludi | lawn |
 | prole | vegetable garden |
-| proli | garden |
-| prolo | grass |
+| prolipedi | garden |
+| prelu | grass |
 | yeliri | seaweed |
-| pruli | root |
-| prulu | seed |
-| prilidi | greenhouse |
-| padiri | moss |
+| prola | root |
+| prulo | seed |
+| priledi | greenhouse |
+| pudori | moss |
 | dera | herb |
 | deri | seedling |
 | prila | trunk |
-| proloso | straw |
+| preluso | straw |
 | prilovi | to sprout |
 | prilesi | basket |
 | prolidi | gazebo |
 | proliri | fig |
 | prana | pineapple |
-| pruluri | strawberry |
-| prolovi | to weed |
-| prelivi | to bloom |
+| prulori | strawberry |
+| preluvi | to weed |
+| prolivi | to bloom |
 | prelovi | to wither |
-| prolori | tall grass |
-| prolosi | hay |
-| prilura | cactus |
-| preliru | hummingbird |
+| preluri | tall grass |
+| prelusi | hay |
+| pralora | cactus |
+| proliru | hummingbird |
 | pralira | araucaria |
-| pralo | bamboo |
+| prolo | bamboo |
 | prufuri | maple |
-| vosiri | tulip |
+| vasiri | tulip |
 | prelo | lily |
-| prelisu | pollen |
+| prolisu | pollen |
 | pralasu | acorn |
 | pralisi | pinecone |
 
@@ -7279,10 +7284,10 @@
 |---|---|
 | gida | header (soccer) |
 | gide | throw, shot |
-| gido | dribble |
+| gidi | dribble |
 | gidu | slide tackle |
 | gidavi | to head the ball |
-| gidovi | to dribble |
+| gidivi | to dribble |
 
 ## Politics
 
@@ -7303,7 +7308,7 @@
 | meluvi | to colonize |
 | malubi | dictator |
 | mulibi | activist, protester |
-| muli pa davo | protest march |
+| muli pa devi | protest march |
 
 ## Portions
 
@@ -7313,7 +7318,7 @@
 | nuko | slice |
 | nuku | pinch (small amount) |
 | vuse pa prusu | teaspoon |
-| vuse pa prosi | tablespoon |
+| vuse pa proxa | tablespoon |
 
 ## Position and risk
 
@@ -7367,6 +7372,7 @@
 | mivuvi | to suggest |
 | movevi | to pressure |
 | agisuhi | hierarchy |
+| hemu | slave |
 
 ## Price in motion
 
@@ -7436,7 +7442,7 @@
 | guvo | attempt |
 | guvu | failure, fault |
 | gavevi | to develop |
-| vumevi | to try out |
+| vohevi | to try out |
 | gevevi | to operate |
 | govovi | to react |
 | givavi | to invent |
@@ -7447,7 +7453,7 @@
 | tivovi | to clog, to obstruct |
 | potevi | to rust |
 | ga ubiba | to go crazy, to go mad |
-| puzevi | to evaporate |
+| pilopuzevi | to evaporate |
 
 ## Professions
 
@@ -7455,12 +7461,12 @@
 |---|---|
 | vapa | general (military) |
 | vape | captain |
-| vapi | police officer, police |
-| vapo | soldier |
+| vepi | police officer, police |
+| vupe | soldier |
 | vapu | guard, bodyguard |
 | vepa | surgeon |
 | vepe | psychologist |
-| vepi | nurse |
+| vapi | nurse |
 | vepo | pharmacist |
 | vepu | nanny |
 | vipa | engineer |
@@ -7474,7 +7480,7 @@
 | vopo | mechanic |
 | vopu | painter |
 | vupa | farmer |
-| vupe | fisherman |
+| voke | fisherman |
 | vupi | shepherd |
 | vupo | hunter |
 | vupu | cleaner, janitor |
@@ -7484,17 +7490,17 @@
 | vipahi | engineering |
 | vopahi | architecture |
 | vopohi | mechanics |
-| vapoba | veteran |
-| depebi | manufacturer, maker |
+| vupeba | veteran |
+| dupebi | manufacturer, maker |
 | xivibi | carrier, hauler |
 | gekebi | inspector |
 | okidibi | librarian |
 | asidibi | receptionist |
 | bevabi | flight attendant |
 | pasubi | blacksmith |
-| vubibi | shoemaker |
+| vebubi | shoemaker |
 | itisibi | watchmaker |
-| vilibi | jeweler |
+| velibi | jeweler |
 | bizubi | diver |
 | evibi | lifeguard |
 | kubabi | comedian |
@@ -7526,7 +7532,7 @@
 | koki | bug |
 | koko | system alert |
 | kuka | requirement |
-| kuke | prototype |
+| kofe | prototype |
 | kuki | compilation |
 | kuko | beta test |
 | kuku | final release |
@@ -7549,7 +7555,7 @@
 | daha | senate |
 | dahe | chamber (of deputies) |
 | dahi | assembly |
-| duhe | notary's office |
+| dohe | notary's office |
 | duhu | counter, ticket window |
 | diha | barracks |
 | dihe | police station |
@@ -7559,7 +7565,7 @@
 | dehabi | minister |
 | dipi | grocery store |
 | laxudi | casino |
-| dapo pa kahe | bookstore |
+| depi pa kahe | bookstore |
 
 ## Publishing
 
@@ -7594,8 +7600,8 @@
 | kigivi | to give an account of |
 | kigibi | narrator |
 | kahibi | poet |
-| uriha kehu | fake news |
-| laho pa kehu | press conference |
+| uriha koha | fake news |
+| laho pa koha | press conference |
 
 ## Quality
 
@@ -7678,11 +7684,11 @@
 | yadi | hill |
 | yadu | slope |
 | yoda | canyon |
-| yodi | valley |
+| yidi | valley |
 | yodu | cliff, ravine |
 | yida | plain |
 | yide | desert |
-| yidi | field, meadow |
+| yodi | field, meadow |
 | yuda | crater |
 | yudi | cave |
 | yudo | hole |
@@ -7693,8 +7699,8 @@
 | yido | oasis |
 | yudodi | burrow, den |
 | yada | mountain range |
-| paduda | dune |
-| yulava | tsunami |
+| puyoda | dune |
+| yuleva | tsunami |
 
 ## Religion and legends
 
@@ -7727,12 +7733,12 @@
 |---|---|
 | prekuku | echo |
 | izuzu | to keep falling |
-| zararu | to blink, to flicker |
+| zareru | to blink, to flicker |
 | hikuku | to purr |
 | bivava | to shake |
 | ebribri | to crackle |
 | bivuvu | to snore |
-| besoso | to applaud, applause, to clap |
+| busoso | to applaud, applause, to clap |
 | eruru | to boil |
 | kahehe | the Metabook |
 
@@ -7748,25 +7754,25 @@
 
 | Word | English |
 |---|---|
-| davi | way, road, path |
-| davo | street |
+| dave | way, road, path |
+| devi | street |
 | davu | alley |
 | dava | highway |
-| dave | avenue |
+| dobidave | avenue |
 | dive | shortcut |
 | diva | access |
 | divi | crossing |
 | divo | detour |
 | divu | blockage |
 | divuvi | to block |
-| vedadi | railway, railroad |
+| pasodave | railway, railroad |
 | pasudi | railway track |
 | bovibi | pedestrian |
 | kuhi pa xiva | traffic light |
 | xake pa bovi | crosswalk |
-| davidu | road shoulder |
+| davedu | road shoulder |
 | opedi | roundabout |
-| dubodi | intersection, crossroads |
+| debodi | intersection, crossroads |
 | devu | speed bump |
 | depa pa sopo | nuclear plant, nuclear power plant |
 
@@ -7916,7 +7922,7 @@
 
 | Word | English |
 |---|---|
-| daki | school |
+| dako | school |
 | daka | university |
 | dake | college |
 | teki | course |
@@ -7928,20 +7934,20 @@
 | diku | booth, cabin |
 | dakaba | rector |
 | dakahi | college entrance exam, entrance exam |
-| dakihi | enrollment |
-| dakiva | school dropout |
-| dako | kindergarten, preschool |
+| dakohi | enrollment |
+| dakova | school dropout |
+| botudako | kindergarten, preschool |
 | daku | daycare |
-| dakihivi | to enroll |
-| dakiba | senior student, senpai |
-| dakibu | junior student, freshman |
+| dakohivi | to enroll |
+| dakoba | senior student, senpai |
+| dakobu | junior student, freshman |
 | legevi | to graduate |
 
 ## Science
 
 | Word | English |
 |---|---|
-| kiyi | science |
+| keyi | science |
 | kiyo | research |
 | kiyu | scientist |
 | kiya | scientific discovery |
@@ -8012,20 +8018,20 @@
 | Word | English |
 |---|---|
 | praki | texture |
-| preki | sound |
-| preku | rustle |
-| prike | color |
+| preku | sound |
+| praku | rustle |
+| priko | color |
 | priki | appearance |
-| priku | shadow, shade |
-| proki | smell, scent |
+| proki | shadow, shade |
+| prake | smell, scent |
 | pruki | flavor, taste |
 | irbisi | silhouette, figure |
 | ibrihi | reflection |
 | usahi | sound of closing |
 | asuhi | sound of opening |
-| bosohi | sound of footsteps |
+| bisehi | sound of footsteps |
 | irbohi | stench |
-| prikevi | to paint (a surface), to color |
+| prikovi | to paint (a surface), to color |
 | pruka | spicy |
 | pruko | sour |
 | pruku | bitter |
@@ -8034,33 +8040,33 @@
 | prukusa | mate gourd |
 | prukusu | mate straw |
 | prukuri | yerba mate |
-| prekihi | rhyme |
-| prokiri | opossum, skunk |
-| prikeri | macaw |
-| prokira | eucalyptus |
+| prekuhi | rhyme |
+| prakeri | opossum, skunk |
+| prikori | macaw |
+| prakera | eucalyptus |
 | pruke | salty |
 
 ## Service
 
 | Word | English |
 |---|---|
-| dapisi | establishment |
+| dopusi | establishment |
 | dipebi | baker |
 
 ## Sewing
 
 | Word | English |
 |---|---|
-| vinidi | clothes rack |
-| vuli | needle |
-| vini | fabric, cloth |
-| vinisa | suit |
-| vono | pocket |
-| vinivi | to dress, to wear |
-| viniso | felt |
+| vonidi | clothes rack |
+| vale | needle |
+| voni | fabric, cloth |
+| vonisa | suit |
+| venu | pocket |
+| vonivi | to dress, to wear |
+| voniso | felt |
 | vanidu | stitch |
-| vulo | thimble |
-| vinibi | mummy |
+| vuli | thimble |
+| vonibi | mummy |
 | vana | embroidery |
 | vane | lace |
 | vani | seam, sewing |
@@ -8070,13 +8076,13 @@
 | vene | buckle |
 | veni | clasp |
 | veno | button (on clothes) |
-| venu | pin |
+| vone | pin |
 | vina | jeans |
 | vine | velvet |
 | vinu | knit fabric |
 | vino | linen |
 | vona | neckline |
-| voni | pattern (for sewing) |
+| vini | pattern (for sewing) |
 | vonu | hem |
 | vuna | colorful clothes, colorful |
 | vuni | print (on fabric) |
@@ -8086,15 +8092,15 @@
 | vanovi | to patch |
 | vanibi | seamstress, tailor |
 | vula | sewing machine |
-| vinisu | scrap of fabric |
-| vinide | tent, stall |
-| vinida | camp, camping |
+| vonisu | scrap of fabric |
+| vonide | tent, stall |
+| vonida | camp, camping |
 | vunora | zebra |
 | vune | plaid, checkered pattern |
 | vunu | polka dots |
 | ve vuno | striped |
 | ve vuni | patterned |
-| gibi pa peba | ball of yarn |
+| geba pa peba | ball of yarn |
 
 ## Shape
 
@@ -8111,24 +8117,24 @@
 
 | Word | English |
 |---|---|
-| dapi | market, fair |
+| dopu | market, fair |
 | dopi | restaurant |
-| dapo | store, shop |
+| depi | store, shop |
 | depa | power plant |
-| depe | factory |
-| depi | workplace |
+| dupe | factory |
+| dapi | workplace |
 | depo | workshop |
 | dapusi | stand, stall |
 | dapa | shopping mall |
 | dape | supermarket |
 | dipa | pharmacy |
-| dopu | bar |
+| dupu | bar |
 | dopo | snack bar |
 | dipe | bakery |
 | dapu | kiosk |
 | dopa | steakhouse |
 | dope | pizzeria |
-| dipo | pastry shop |
+| dupa | pastry shop |
 | dipu | butcher shop |
 
 ## Shows
@@ -8170,8 +8176,8 @@
 | zedi | star |
 | zedo | comet |
 | zedu | shooting star |
-| zidi | planet |
-| zido | satellite |
+| zido | planet |
+| zodo | satellite |
 | zidu | asteroid |
 | zoda | dawn, sunrise |
 | zode | rainbow |
@@ -8202,8 +8208,8 @@
 
 | Word | English |
 |---|---|
-| pema | plastic |
-| peme | rubber, eraser |
+| pama | plastic |
+| pema | rubber, eraser |
 | pemi | modeling clay |
 | pemo | gel |
 | pemu | foam |
@@ -8212,30 +8218,30 @@
 
 | Word | English |
 |---|---|
-| geri | music |
-| gere | song |
+| gori | music |
+| geru | song |
 | gera | album |
 | gero | chorus, refrain |
-| geru | stanza |
+| giru | stanza |
 
 ## Sound and music
 
 | Word | English |
 |---|---|
-| ebrisi | bell, doorbell |
+| gobu | bell, doorbell |
 | ebrisa | tower bell |
 | ebrisu | small bell |
 | ebriti | peal, stroke of a bell |
 | ebribi | bell ringer |
 | gogedu | key (of an instrument) |
-| gerivi | to play (an instrument) |
-| bososi | pedal |
-| gerihi | sheet music |
-| gerevu | to hum |
+| gorivi | to play (an instrument) |
+| bisesi | pedal |
+| gorihi | sheet music |
+| geruvu | to hum |
 | gogebi | pianist |
 | vezahi | siren |
 | kulesi | vinyl record, record album |
-| gere pa deba | national anthem, anthem |
+| geru pa dabe | national anthem, anthem |
 
 ## Sound or reaction
 
@@ -8278,10 +8284,10 @@
 
 | Word | English |
 |---|---|
-| haki | question |
+| hike | question |
 | heki | conversation, chat |
 | hika | shout, scream |
-| hiki | voice |
+| huko | voice |
 | hiku | murmur, whisper |
 | huki | answer |
 | eflihi | warning, notice |
@@ -8298,7 +8304,7 @@
 | hoka | oratory |
 | hoko | accent |
 | hoku | slang |
-| hakivi | to interrogate |
+| hikevi | to interrogate |
 | hekivi | to dialogue |
 | emovi | to beg, to plead |
 | ekoko | to stutter |
@@ -8310,26 +8316,26 @@
 |---|---|
 | gaba | championship |
 | gabe | tournament |
-| gabi | sport |
+| gube | sport |
 | gabo | training |
 | gabu | warm-up |
-| geba | champion |
+| gafa | champion |
 | gebe | coach |
 | gebi | athlete |
 | gebo | sports fan |
 | gebu | substitute |
 | giba | basketball |
 | gibe | soccer |
-| gibi | ball |
+| geba | ball |
 | gibo | tennis |
 | gibu | table tennis |
 | goba | goal (scored) |
 | gobe | kick |
 | gobi | play, move |
 | gobo | pass (of a ball) |
-| gobu | foul |
+| gibi | foul |
 | guba | race, run |
-| gube | weight training |
+| gabi | weight training |
 | gubi | exercise |
 | gubo | walk, hike |
 | gubu | stretching |
@@ -8341,7 +8347,7 @@
 | gobadi | goalpost |
 | gibadu | basketball hoop |
 | gebova | crowd of fans |
-| gabidi | locker room |
+| gubedi | locker room |
 | gubava | marathon |
 | gebiba | starter (player) |
 | guta | baseball |
@@ -8377,28 +8383,28 @@
 | verovi | to fence, fencing |
 | bazevi | to do acrobatics, acrobatics |
 | gubi pa baze | gymnastics |
-| ize pa nosi | weightlifting |
+| ize pa nesu | weightlifting |
 | veravi | to shoot a bow, archery |
 | afisusi pa gadu | surfboard |
-| irfesivi pi pali | ice skating |
+| irfesivi pi peli | ice skating |
 | guba pa aifu | relay race, relay |
 | gubodi | treadmill |
-| besevi | to do push-ups, push-up |
-| bisovi | to do sit-ups, sit-up |
-| mayi pa bisi | yoga |
-| bosisi | knee pad |
+| bohuvi | to do push-ups, push-up |
+| bifevi | to do sit-ups, sit-up |
+| mayi pa besu | yoga |
+| basisi | knee pad |
 
 ## Sports venues
 
 | Word | English |
 |---|---|
 | daga | stadium |
-| dage | gymnasium |
+| dege | gymnasium |
 | dagi | court (sports) |
 | dago | gym |
-| dagu | swimming pool |
+| dage | swimming pool |
 | lohedi | bleachers, grandstand |
-| sisi pa ita | finish line |
+| sase pa ita | finish line |
 | gipadi | boxing ring |
 
 ## Stage and style
@@ -8452,7 +8458,7 @@
 | saga | solid |
 | sage | paste-like |
 | sago | liquid |
-| sagu | gas |
+| sigo | gas |
 | sega | boiling |
 | sege | melting |
 | segi | temperature |
@@ -8498,22 +8504,22 @@
 
 | Word | English |
 |---|---|
-| pada | mountain |
-| pedo | mud |
-| padi | stone, rock |
+| podu | mountain |
+| peda | mud |
+| pudo | stone, rock |
 | pedi | earth, soil |
 | pede | clay |
-| padu | sand |
+| puyo | sand |
 | pade | boulder |
 | pado | gravel |
-| peda | clod |
+| pada | clod |
 | pedu | muck, sludge |
 
 ## Structure
 
 | Word | English |
 |---|---|
-| sada | tip, end |
+| sodi | tip, end |
 | sade | layer |
 | sadi | axis |
 | sado | side (lateral) |
@@ -8527,16 +8533,16 @@
 
 | Word | English |
 |---|---|
-| sipu | coal, charcoal |
+| sapo | coal, charcoal |
 | sapa | hydrogen |
 | sape | oxygen |
 | sapi | chemical element |
-| sapo | carbon |
-| sepa | vitamin |
+| sapu | carbon |
+| sipa | vitamin |
 | sepe | protein |
 | sepi | substance |
 | sepo | acid |
-| sepu | poison |
+| sepa | poison |
 | sipi | fuel |
 | sopa | nuclear fusion |
 | sope | nuclear fission |
@@ -8549,8 +8555,8 @@
 | sopivi | to react chemically |
 | sipidi | gas station |
 | sipidu | tank, fuel tank |
-| sepusi | pesticide |
-| sepuri | scorpion |
+| sepasi | pesticide |
+| separi | scorpion |
 
 ## Symptoms
 
@@ -8581,12 +8587,12 @@
 | prohavi | to vomit |
 | prohu | constipation |
 | bihihi | hiccup |
-| buyasu | wart |
-| eribo pa basa | headache |
-| panu pa baxa | dandruff |
-| uvina hiki | hoarse voice, hoarse |
-| buyasi | callus |
-| buyasa | blister |
+| buyesu | wart |
+| eribo pa bosa | headache |
+| pano pa bexi | dandruff |
+| uvina huko | hoarse voice, hoarse |
+| buyesi | callus |
+| buyesa | blister |
 | pe misi | numb |
 | uxibati | hangover |
 
@@ -8615,9 +8621,9 @@
 | Word | English |
 |---|---|
 | kana | artificial intelligence |
-| kane | robot |
+| kuno | robot |
 | kani | program, app |
-| kano | code |
+| koni | code |
 | kanu | computer virus |
 | kena | network |
 | kene | website |
@@ -8629,18 +8635,18 @@
 | kini | data |
 | kino | computer mouse |
 | kinu | button (key) |
-| kona | computer, desktop computer |
+| kane | computer, desktop computer |
 | kone | laptop |
-| koni | computer equipment |
+| kibi | computer equipment |
 | kono | tablet |
 | konu | smartwatch |
 | kuna | motherboard |
 | kune | graphics card |
 | kuni | electronic component |
-| kuno | processor |
+| kefo | processor |
 | kunu | chip |
 | kinevi | to type |
-| kena pe veli | wireless network, wi-fi, wifi |
+| kena pe volu | wireless network, wi-fi, wifi |
 
 ## Temperament
 
@@ -8664,7 +8670,7 @@
 | gaxa | presto |
 | gaxe | allegro |
 | gaxi | moderato |
-| gaxo | adagio |
+| gexo | adagio |
 | gaxu | largo |
 | gexa | accelerando |
 | gexi | a tempo |
@@ -8714,29 +8720,29 @@
 
 | Word | English |
 |---|---|
-| laze | pantheon |
-| lazi | god, goddess |
+| leze | pantheon |
+| luzo | god, goddess |
 | lazo | deity |
-| leza | miracle |
+| lezu | miracle |
 | lezi | faith |
-| lezo | temple, church |
-| lezu | spirit, soul |
+| laze | temple, church |
+| leza | spirit, soul |
 | liza | faith community |
 | lize | rite |
 | lizi | the sacred |
 | lizo | altar |
 | lizu | priest, priestess |
-| loza | witch |
+| lozi | witch |
 | loze | magic, witchcraft |
-| lozi | tradition |
+| lazi | tradition |
 | lozo | amulet |
 | lozu | ancestor (revered) |
 | luzi | mourning |
-| luzo | tomb, grave |
+| lezo | tomb, grave |
 | luzu | ghost |
-| luzosi | tombstone |
-| luzodi | cemetery |
-| lezosu | chapel |
+| lezosi | tombstone |
+| lezodi | cemetery |
+| lazesu | chapel |
 | irkadi | vessel, receptacle |
 | lozesu | wand |
 | lozehi | spell |
@@ -8744,15 +8750,15 @@
 | lizisi | cross |
 | lizibi | saint |
 | lozesi | potion |
-| luzoda | catacomb |
-| luzosa | sarcophagus |
-| luzovi | to bury |
+| lezoda | catacomb |
+| lezosa | sarcophagus |
+| lezovi | to bury |
 | lizidi | sanctuary |
-| lezobi | monk |
-| lezosa | cathedral |
-| lezoda | monastery, convent |
-| lezoti | mass (religious) |
-| lazihi | mythology |
+| lazebi | monk |
+| lazesa | cathedral |
+| lazeda | monastery, convent |
+| lazeti | mass (religious) |
+| luzohi | mythology |
 | lezisu | superstition |
 | olixovi | to bless |
 | oxilovi | to curse |
@@ -8768,10 +8774,10 @@
 | babo | persona |
 | babu | inner shadow, Jungian shadow |
 | beba | subject (self) |
-| bebi | one's neighbor, the other person |
+| bibi | one's neighbor, the other person |
 | bebu | otherness, the Other |
-| bibe | intellect |
-| bibi | mind |
+| bobe | intellect |
+| bibe | mind |
 | bibu | instinct |
 
 ## Theories of physics
@@ -8799,7 +8805,7 @@
 | Word | English |
 |---|---|
 | vela | rope |
-| veli | thread, wire |
+| volu | thread, wire |
 | vele | string, twine |
 | velo | sewing thread |
 | velu | lint |
@@ -8811,34 +8817,34 @@
 | tana | eternity |
 | tane | millennium |
 | tani | era, epoch |
-| tano | century |
-| tanu | year |
+| tono | century |
+| tonu | year |
 | tena | semester |
-| tene | month |
+| tune | month |
 | teno | fortnight |
-| tenu | week |
-| tina | day |
-| tine | morning |
-| tini | time |
+| tano | week |
+| ote | day |
+| tone | morning |
+| tine | time |
 | tino | afternoon |
-| tinu | night, evening |
-| tona | distant future |
-| tone | future |
+| eto | night, evening |
+| tina | distant future |
+| texa | future |
 | toni | present (time) |
-| tono | past |
-| tonu | distant past, antiquity |
-| tuna | hour |
-| tune | minute |
+| teni | past |
+| tanu | distant past, antiquity |
+| tona | hour |
+| tene | minute |
 | tuni | moment |
 | tuno | instant |
 | tunu | second |
-| tati | clock |
+| tate | clock |
 | tata | tower clock |
 | tatu | wristwatch |
-| tate | pendulum |
-| tinesu | dew |
-| tinuti | small hours, before dawn |
-| ita pa tenu | weekend |
+| tete | pendulum |
+| tonesu | dew |
+| etoti | small hours, before dawn |
+| ita pa tano | weekend |
 
 ## Time of events
 
@@ -8865,15 +8871,15 @@
 
 | Word | English |
 |---|---|
-| vavi | tool |
-| vavo | ax |
+| vavo | tool |
+| direvavo | ax |
 | vave | saw |
-| vavire | pliers |
+| vavore | pliers |
 | vavu | screwdriver |
-| vavara | sledgehammer |
+| vovara | sledgehammer |
 | vaveru | handsaw |
-| vavira | chisel |
-| vaviro | hand plane |
+| vavora | chisel |
+| vavoro | hand plane |
 | vavure | wrench, spanner |
 | vivuru | electric screwdriver, power screwdriver |
 
@@ -8891,60 +8897,61 @@
 
 | Word | English |
 |---|---|
-| gumi | toy |
+| gumo | toy |
 | guma | kite |
 | gume | balloon |
-| gumo | doll |
+| gumi | doll |
 | gumu | spinning top |
-| gumosi | puppet |
+| gumisi | puppet |
 | gudu | yo-yo |
-| gibi pa padusi | glass marble |
+| geba pa pide | glass marble |
 | gudo | playground slide |
 | gude | seesaw |
 | bovedi | trampoline |
+| gido | toy figure |
 
 ## Travel
 
 | Word | English |
 |---|---|
-| vada | airplane |
+| veda | airplane |
 | voda | ship |
 | vadi | vehicle |
-| vodo | boat |
-| vodosi | sail |
-| vodu | canoe |
-| veda | train |
+| vodi | boat |
+| vodisi | sail |
+| vadu | canoe |
+| pasovido | train |
 | vede | subway |
 | vedi | travel ticket |
 | vedo | bus |
 | vedu | streetcar, tram |
 | vida | truck |
-| vide | car |
-| vidi | trip, journey |
-| vido | motorcycle |
-| vidu | bicycle |
+| vido | car |
+| vade | trip, journey |
+| vodo | motorcycle |
+| vodu | bicycle |
 | vuda | airport |
 | vude | port, harbor |
 | vudi | route |
 | vudo | station |
 | vudu | stop (bus stop) |
-| vidivi | to travel |
+| vadevi | to travel |
 | vode | submarine |
 | vodavi | to sail, to navigate |
-| videva | motor racing |
-| vodi | watercraft, vessel |
+| vidova | motor racing |
+| vidi | watercraft, vessel |
 | izeti | boarding |
 | bevati | flight |
 | atrihi | reservation, booking |
 | atrivi | to book |
-| osodi | customs |
+| dufodi | customs |
 | bezusi | anchor |
 | afrisi | oar, paddle |
-| voduvi | to row |
-| vale pa ire | sleeping bag |
+| vaduvi | to row |
+| vile pa ire | sleeping bag |
 | vetuvi | to honk |
-| vodo pa vide | ferry |
-| vidu pa boso | scooter |
+| vodi pa vido | ferry |
+| vodu pa bise | scooter |
 | bezodi | runway |
 | volavi | to pack a suitcase, to pack |
 | usi vola | to unpack |
@@ -8979,7 +8986,7 @@
 | prime | donut |
 | primo | lollipop |
 | promasi | rum |
-| puzasi | whiskey |
+| pozasi | whiskey |
 | utidasi | vodka |
 | opesosi | champagne |
 
@@ -8999,7 +9006,7 @@
 | hari | opinion |
 | hera | reality |
 | here | fact |
-| heri | case |
+| huri | case |
 | hero | rumor |
 | heru | misunderstanding, mistaken belief |
 | hira | proof |
@@ -9012,7 +9019,7 @@
 | horo | slip |
 | hura | revelation |
 | hure | confession |
-| huri | secret |
+| heri | secret |
 | huro | disguise |
 | huru | fraud |
 | hurovi | to pretend |
@@ -9026,7 +9033,7 @@
 |---|---|
 | bama | humanity |
 | bami | ethics |
-| bame | law |
+| bamo | law |
 | bime | right (legal) |
 | bimi | value |
 | bimo | duty |
@@ -9038,7 +9045,7 @@
 | umovi | violation |
 | oplivi | commitment |
 | bima | merit |
-| bamo | morals |
+| bemo | morals |
 | bimivi | to be worth |
 
 ## Vegetables
@@ -9058,9 +9065,9 @@
 | properi | broccoli |
 | propori | celery |
 | prilori | asparagus |
-| pruliri | turnip |
-| pruliru | radish |
-| prelira | artichoke |
+| prolari | turnip |
+| prolaru | radish |
+| prolira | artichoke |
 | pruperi | okra |
 | prupori | chayote |
 
@@ -9068,10 +9075,10 @@
 
 | Word | English |
 |---|---|
-| xaka | flag |
+| xako | flag |
 | xake | banner, stripe |
 | xaki | poster |
-| xako | badge |
+| xeko | badge |
 | xaku | sticker |
 
 ## Visits
@@ -9088,19 +9095,19 @@
 | Word | English |
 |---|---|
 | sava | sculpture |
-| save | painting |
+| sevu | painting |
 | savi | visual art |
 | savo | engraving, print |
 | savu | collage |
-| prebe pa save | paintbrush |
-| seke pa save | canvas |
-| savedi | easel |
-| bafisi pa ibi | self-portrait |
-| soki pa ohihi | caricature |
+| prebe pa sevu | paintbrush |
+| suko pa sevu | canvas |
+| sevudi | easel |
+| befisi pa ibi | self-portrait |
+| seki pa ohihi | caricature |
 | savi pa pavu | mosaic |
-| dasihi | graffiti |
-| save pa pili | watercolor |
-| pevo pa peli | oil paint |
+| dihohi | graffiti |
+| sevu pa pilo | watercolor |
+| pevo pa pule | oil paint |
 | kopi pa onevi | origami |
 
 ## Voices and notes
@@ -9132,9 +9139,9 @@
 
 | Word | English |
 |---|---|
-| yula | wave (of the sea) |
+| yule | wave (of the sea) |
 | yuli | coast, shore |
-| yulo | beach |
+| yolu | beach |
 | yala | peninsula |
 | yale | bay |
 | yali | seaside |
@@ -9157,9 +9164,9 @@
 
 | Word | English |
 |---|---|
-| pili | water |
-| pali | ice |
-| peli | oil |
+| pilo | water |
+| peli | ice |
+| pule | oil |
 | pelu | gasoline, gas |
 | pele | diesel |
 | pela | petroleum |
@@ -9168,7 +9175,7 @@
 | pale | iceberg |
 | pila | gush |
 | pile | jet |
-| pilo | drop |
+| polo | drop |
 | pilu | droplet, splash |
 | pelo | kerosene |
 | palu | snowflake, flake |
@@ -9177,9 +9184,9 @@
 
 | Word | English |
 |---|---|
-| dura | sea |
-| dure | river |
-| duri | lake |
+| duhe | sea |
+| deru | river |
+| duxo | lake |
 | duru | puddle |
 | duro | stream |
 
@@ -9206,10 +9213,10 @@
 
 | Word | English |
 |---|---|
-| teli | rain |
-| tali | wind |
-| taliva | wind turbine blade |
-| tile | lightning |
+| telu | rain |
+| tilo | wind |
+| tilova | wind turbine blade |
+| toli | lightning |
 | tili | thunder |
 | tala | tornado |
 | talo | whirlwind |
@@ -9251,7 +9258,7 @@
 
 | Word | English |
 |---|---|
-| xuve | wheel |
+| xivo | wheel |
 | xuvo | tire |
 | xovu | gear (cogwheel) |
 | xova | pulley |
@@ -9270,46 +9277,46 @@
 | prage | falcon, hawk |
 | pragi | pigeon, dove |
 | prago | parrot |
-| tinuri | bat (animal) |
+| etori | bat (animal) |
 | priga | elephant |
-| prega | bear |
-| pregi | lion |
+| prige | bear |
+| prugo | lion |
 | prege | tiger |
-| progi | monkey |
-| prige | giraffe |
+| progu | monkey |
+| prigu | giraffe |
 | prigi | deer |
 | pregu | fox |
 | prigo | rabbit |
 | prute | squirrel |
-| tonora | dinosaur |
+| tenira | dinosaur |
 | prodo | turtle |
 | produ | lizard |
 | prota | frog, toad |
-| prote | spider |
+| prite | spider |
 | pruda | shark |
 | pruge | dolphin |
 | prugi | seal (animal) |
-| prugo | penguin |
+| progo | penguin |
 | prugu | shrimp |
-| bape | mane |
-| pregivi | to roar |
-| protedi | web (of a spider) |
+| bope | mane |
+| prugovi | to roar |
+| pritedi | web (of a spider) |
 | payeri | oyster |
-| prude | tuna |
+| prode | tuna |
 | pregeri | leopard |
 | basasari | rhinoceros |
 | ireri | koala |
-| basiri | panda |
+| bosiri | panda |
 | proga | gorilla |
-| diraru | coyote |
+| dofaru | coyote |
 | vexari | raccoon |
 | preguru | weasel, ferret |
-| vovari | hedgehog |
+| viveri | hedgehog |
 | pruta | beaver |
-| dureru | otter |
+| deruru | otter |
 | prepera | buffalo |
-| valeri | pelican |
-| dasari | tortoise |
+| vileri | pelican |
+| degari | tortoise |
 | pevori | squid |
 | payuri | coral |
 | vunari | peacock |
@@ -9317,29 +9324,29 @@
 | bovori | sloth |
 | bihari | piranha |
 | bihoru | leech |
-| vikari | eel |
+| vikori | eel |
 | praferi | cod |
 | durori | trout |
 | bezeri | stingray |
 | zasiri | seahorse |
 | payeru | mussel |
-| vovaru | sea urchin |
-| bisari | llama |
+| viveru | sea urchin |
+| bizori | llama |
 | prigira | moose, elk |
 | prigiru | antelope |
 | eheri | hyena |
 | proge | chimpanzee |
 | dirora | orangutan |
 | vunoru | badger |
-| dasuru | mole |
-| basora | tapir |
+| dosuru | mole |
+| bebira | tapir |
 | prugira | walrus |
-| vavari | woodpecker |
+| vovari | woodpecker |
 | basuseri | toucan |
 | sufari | flamingo |
-| boseri | heron |
-| butari | stork |
-| prifori | quail |
+| bumeri | heron |
+| betari | stork |
+| prufori | quail |
 
 ## Wood and fiber
 
@@ -9348,9 +9355,9 @@
 | pebu | silk |
 | pebe | cotton |
 | peba | wool |
-| pabe | beam |
+| disopabe | beam |
 | paba | log |
-| pabi | wood |
+| pabe | wood |
 | pabo | rod, stick |
 | pabu | twig |
 | pebi | fiber |
@@ -9359,21 +9366,21 @@
 
 | Word | English |
 |---|---|
-| vume | experience |
+| vohe | experience |
 | vama | industry |
 | vuma | mastery |
 | vima | work (of a creator) |
 | veme | master |
-| voma | board of directors |
+| vufa | board of directors |
 | vome | management |
 | vime | project |
-| vema | boss |
-| vami | company |
-| vimi | work, job |
+| voma | boss |
+| vemi | company |
+| vimo | work, job |
 | vumi | profession, trade |
-| vemi | worker, pawn |
-| vomi | team |
-| vimo | service |
+| vami | worker, pawn |
+| vume | team |
+| vimi | service |
 | vemo | helper |
 | vomo | crew, class |
 | vumu | learning |
@@ -9383,14 +9390,14 @@
 | vame | headquarters |
 | vamo | branch office |
 | vamu | franchise |
-| vimovi | to serve |
+| vimivi | to serve |
 | vumo | practice |
 | yapisi | line (of people), queue |
 | yapivi | to line up, to queue |
 | ponivi | to stack, to pile up |
 | kopivi | to wrap |
 | pevivi | to glue, to paste |
-| vavavi | to hammer |
+| vovavi | to hammer |
 | vavevi | to saw |
 
 ## Writing and study
@@ -9402,26 +9409,26 @@
 | kahi | poem |
 | kahu | verse |
 | kehe | newspaper |
-| kehi | story, history |
+| kezi | story, history |
 | keho | magazine |
-| kehu | news |
+| koha | news |
 | kahe | book |
 | keha | information |
-| koha | language |
+| kihe | language |
 | kohe | sentence, phrase |
-| kohi | message |
-| kohu | name |
+| koho | message |
+| kohi | name |
 | kuha | alphabet |
-| kuhu | letter (character) |
+| kehu | letter (character) |
 | kuhi | sign, symbol |
 | kuhe | title |
 | kuho | word |
-| kihi | pen |
+| kuke | pen |
 | ikohi | text |
 | ikobi | writer |
 | ikodi | office |
 | kiha | blackboard |
-| kihe | chalk |
+| kihi | chalk |
 | ikebi | pupil, student |
 | ikedi | classroom |
 | ekibi | teacher |
@@ -9437,32 +9444,32 @@
 | aprihi | row, sequence, order |
 | kosivi | to mean |
 | kesivi | to study |
-| kohivi | to send |
-| kehivi | to tell, to narrate |
+| kohovi | to send |
+| kezivi | to tell, to narrate |
 | kahesa | cover (of a book) |
 | kuhosi | line (of text) |
 | keheri | biography |
-| kohuvi | to name |
-| kehuvi | to report (news) |
-| kehibi | historian |
-| kuhusu | syllable |
+| kohivi | to name |
+| kohavi | to report (news) |
+| kezibi | historian |
+| kehusu | syllable |
 | kuhodi | vocabulary |
 | kuhavi | to teach to read and write |
-| kuhuvi | to spell |
+| kehuvi | to spell |
 | dazi | bookshelf |
 | ikoki | ikoki, the name of the language, to read and write |
 | kuhohi | pronunciation |
-| vovasi | stapler |
+| vivesi | stapler |
 | lafu | paper clip |
 | kinivi | to scan |
-| kisosi | rubber stamp |
-| kisosivi | to stamp |
-| sokivu | to scribble, scribble |
-| sisivi | to underline |
-| vovasu | thumbtack |
-| kihe pa peva | crayon |
-| kiho pa prike | colored pencil |
-| kihi pa zara | highlighter |
+| kofosi | rubber stamp |
+| kofosivi | to stamp |
+| sekivu | to scribble, scribble |
+| sasevi | to underline |
+| vivesu | thumbtack |
+| kihi pa povi | crayon |
+| kiho pa priko | colored pencil |
+| kuke pa zare | highlighter |
 
 ## Making it so
 

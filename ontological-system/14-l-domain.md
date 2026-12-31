@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -220,13 +220,13 @@ Links and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* pantheon | *lazi* god | *lazo* deity |  |
-| **E** | *leza* miracle |  | *lezi* faith | *lezo* temple | *lezu* spirit |
-| **I** | *liza* faith community | *lize* rite | *lizi* the sacred | *lizo* altar | *lizu* priest |
-| **O** | *loza* witch | *loze* magic | *lozi* tradition | *lozo* amulet | *lozu* ancestor |
-| **U** |  |  | *luzi* mourning | *luzo* tomb | *luzu* ghost |
+| **A** |  | *laze* temple, church | *lazi* tradition | *lazo* deity |  |
+| **E** | *leza* spirit, soul | *leze* pantheon | *lezi* faith | *lezo* tomb, grave | *lezu* miracle |
+| **I** | *liza* faith community | *lize* rite | *lizi* the sacred | *lizo* altar | *lizu* priest, priestess |
+| **O** |  | *loze* magic, witchcraft | *lozi* witch | *lozo* amulet | *lozu* ancestor (revered) |
+| **U** |  |  | *luzi* mourning | *luzo* god, goddess | *luzu* ghost |
 
-**Longer words:** *lazihi* mythology, *lezisu* superstition, *lezobi* monk, *lezoda* monastery, *lezosa* cathedral, *lezosu* chapel, *lezoti* mass, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzoda* catacomb, *luzodi* cemetery, *luzosa* sarcophagus, *luzosi* tombstone, *luzovi* to bury.
+**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezavi* to summon, *lezisu* superstition, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *luzohi* mythology.
 
 ## L-F: What holds things
 

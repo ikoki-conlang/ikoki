@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -82,8 +82,8 @@ Depth and place.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *yada* mountain range | *yade* plateau | *yadi* hill |  | *yadu* slope |
-| **I** | *yida* plain | *yide* desert | *yidi* field | *yido* oasis |  |
-| **O** | *yoda* canyon |  | *yodi* valley |  | *yodu* cliff |
+| **I** | *yida* plain | *yide* desert | *yidi* valley | *yido* oasis |  |
+| **O** | *yoda* canyon |  | *yodi* field, meadow |  | *yodu* cliff, ravine |
 | **U** | *yuda* crater |  | *yudi* cave | *yudo* hole | *yudu* abyss |
 
 **Longer words:** *yudodi* burrow, *yudodu* rift, *yudovi* to pierce.
@@ -95,12 +95,12 @@ Depth and links.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *yala* peninsula | *yale* bay | *yali* seaside | *yalo* gulf | *yalu* strait |
-| **E** | *yela* waterfall | *yele* current | *yeli* tide | *yelo* lagoon | *yelu* swamp |
-| **I** | *yila* dam reservoir | *yile* pond |  | *yilo* mangrove |  |
-| **O** | *yola* river mouth |  | *yoli* course of a river | *yolo* brook |  |
-| **U** | *yula* wave |  | *yuli* coast | *yulo* beach |  |
+| **E** | *yela* waterfall | *yele* current (of water) | *yeli* tide | *yelo* lagoon | *yelu* swamp |
+| **I** | *yila* dam reservoir | *yile* pond (dammed) |  | *yilo* mangrove |  |
+| **O** | *yola* river mouth |  | *yoli* course of a river | *yolo* brook, creek | *yolu* beach |
+| **U** |  | *yule* wave (of the sea) | *yuli* coast, shore |  |  |
 
-**Longer words:** *yeliri* seaweed, *yulava* tsunami.
+**Longer words:** *yeliri* seaweed, *yuleva* tsunami.
 
 ## Opposites with Y
 

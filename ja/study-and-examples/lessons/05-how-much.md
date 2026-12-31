@@ -21,8 +21,8 @@
 | *agisu* | 強い、強さ |
 | *usiga* | 弱い、弱さ |
 | *iri* | 存在する、もともと～である |
-| *biti* | 人 |
-| *dibi* | 町、都市 |
+| *bito* | 人 |
+| *dobi* | 町、都市 |
 
 ## しくみ
 
@@ -40,12 +40,12 @@
 |---|---|
 | Gi amiru. | うれしいです。 |
 | Bi gi urema. | 彼女はとても悲しいです。 |
-| Pruse gi adatu! | コーヒーはきわめて熱いです！ |
-| Pili gi utoda. | 水は少し冷たいです。 |
-| Dibi gi akeru. | 街はとても美しいです。 |
-| Bam prido gi usana. | 私の猫はきわめて小さいです。 |
+| Priso gi adatu! | コーヒーはきわめて熱いです！ |
+| Pilo gi utoda. | 水は少し冷たいです。 |
+| Dobi gi akeru. | 街はとても美しいです。 |
+| Bam prixe gi usana. | 私の猫はきわめて小さいです。 |
 | Bi iri amiru. | 彼は幸せな人です。 |
-| Bem bilo gi agesu. | あなたのお兄さんはとても強いです。 |
+| Bem bulo gi agesu. | あなたのお兄さんはとても強いです。 |
 | Uku gi uvima? Hu, gi amevu. | 難しいですか？ いいえ、とても簡単です。 |
 
 ## 会話
@@ -56,7 +56,7 @@
 | Gi ameru! La be? | とてもうれしいです！ あなたは？ |
 | Gi uroma. | 少し悲しいです。 |
 | Uku mi prusu? Di gi aditu. | お茶がほしいですか？ 熱いですよ。 |
-| Ha, igli. Be iri afimu biti. | はい、ありがとう。あなたはいい人です。 |
+| Ha, igli. Be iri afimu bito. | はい、ありがとう。あなたはいい人です。 |
 
 ## やってみよう
 

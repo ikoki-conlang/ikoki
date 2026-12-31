@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,8 +40,8 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hata* 終身刑 | *hate* 閉鎖処遇（刑） | *hati* 刑罰 | *hato* 仮釈放 | *hatu* 社会奉仕 |
-| **E** | *heta* 時効にかからない |  | *heti* 法的な期限 |  | *hetu* 時効 |
+| **A** | *hata* 終身刑 | *hate* 刑罰、判決 |  | *hato* 仮釈放 | *hatu* 社会奉仕 |
+| **E** | *heta* 時効にかからない | *hete* 閉鎖処遇（刑） | *heti* 法的な期限 |  | *hetu* 時効 |
 | **I** | *hita* 未決勾留 |  | *hiti* 一時拘束 |  | *hitu* 現行犯 |
 | **O** | *hota* 恩赦（大赦） | *hote* 特赦 | *hoti* 保釈金 | *hoto* 人身保護令状 |  |
 
@@ -53,13 +53,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* 尋問 | *hake* アンケート | *haki* 質問 |  |  |
+| **A** | *haka* 尋問 | *hake* アンケート |  |  |  |
 | **E** | *heka* 論争 | *heke* 対話 | *heki* 会話 | *heko* おしゃべり | *heku* ささやき |
-| **I** | *hika* 叫び声 |  | *hiki* 声 |  | *hiku* つぶやき |
-| **O** | *hoka* 雄弁術 |  | *hoki* 話し方 | *hoko* なまり | *hoku* スラング |
-| **U** |  |  | *huki* 答え |  |  |
+| **I** | *hika* 叫び声 | *hike* 質問 |  |  | *hiku* つぶやき、ささやき声 |
+| **O** | *hoka* 雄弁術 |  | *hoki* 話し方 | *hoko* なまり | *hoku* スラング、俗語 |
+| **U** |  |  | *huki* 答え | *huko* 声 |  |
 
-**もっと長い単語：** *hakivi* 尋問する、*hekivi* 対話する、*hikisa* メガホン、*hikuku* のどを鳴らす（猫が）。
+**もっと長い単語：** *hekivi* 対話する、*hikehi* 世論調査、*hikevi* 尋問する、*hikuku* のどを鳴らす（猫が）、*hukobi* 声優、*hukosa* メガホン。
 
 ## H-B：法廷で話す人
 
@@ -80,12 +80,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *hema* 無罪判決 | *heme* 賠償 |  |  | *hemu* 弁護人 |
-| **I** | *hima* 最高裁判所 | *hime* 判決 | *himi* 裁判 | *himo* 裁判所 | *himu* 判事 |
-| **O** |  | *home* 罰金 | *homi* 告発する |  | *homu* 告発者 |
-| **U** | *huma* 拷問 | *hume* 罰 |  | *humo* 刑務所 |  |
+| **A** |  |  |  | *hamo* 裁判所 | *hamu* 弁護人 |
+| **E** | *hema* 無罪判決 | *heme* 賠償 |  |  | *hemu* 奴隷 |
+| **I** | *hima* 最高裁判所 | *hime* 判決 | *himi* 裁判 |  | *himu* 判事 |
+| **O** | *homa* 刑務所 | *home* 罰金 | *homi* 告発する、責める |  | *homu* 告発者 |
+| **U** | *huma* 拷問 | *hume* 罰 |  |  |  |
 
-**もっと長い単語：** *hemavi* 無罪にする、*himivi* 裁く、*humevi* 罰する、*humodu* おり、*humosi* 手錠、*humosu* 首輪、*humovi* 逮捕する。
+**もっと長い単語：** *hemavi* 無罪にする、*himivi* 裁く、*homadu* おり、鳥かご、*homasi* 手錠、*homasu* 首輪、*homavi* 逮捕する、閉じ込める、*humevi* 罰する。
 
 ## H-G：法律の分野
 
@@ -118,12 +119,12 @@ _バージョン0.056a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *hari* 意見 |  |  |
-| **E** | *hera* 現実 | *here* 事実 | *heri* 事例 | *hero* うわさ | *heru* 思い違い |
-| **I** | *hira* 証拠（決定的な） | *hire* 根拠 | *hiri* 論拠 | *hiro* 手がかり | *hiru* 当て推量 |
-| **O** | *hora* 訂正する | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
-| **U** | *hura* 啓示 | *hure* 告白 | *huri* 秘密 | *huro* 変装 | *huru* 詐欺 |
+| **E** | *hera* 現実 | *here* 事実 | *heri* 秘密 | *hero* うわさ | *heru* 思い違い |
+| **I** | *hira* 証拠（決定的な） | *hire* 根拠 | *hiri* 論拠、議論 | *hiro* 手がかり | *hiru* 当て推量 |
+| **O** | *hora* 訂正する、直す | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
+| **U** | *hura* 啓示、暴露 | *hure* 告白、白状 | *huri* 事例、件 | *huro* 変装、見せかけ | *huru* 詐欺、不正 |
 
-**もっと長い単語：** *herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurivi* ゆする、脅迫する、*hurovi* ふりをする。
+**もっと長い単語：** *herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
 
 ## H-S：文法
 
@@ -187,12 +188,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haxa* 虐殺 | *haxe* 殺人 | *haxi* 暴力 | *haxo* 攻撃 | *haxu* 脅し |
-| **E** | *hexa* 誘拐 | *hexe* 強盗 | *hexi* 犯罪 | *hexo* 盗み | *hexu* 違反 |
-| **O** | *hoxa* 犯罪者 | *hoxe* 泥棒 | *hoxi* 容疑者 | *hoxo* 証人 | *hoxu* 被害者 |
-| **U** | *huxa* 犯罪組織 |  | *huxi* ギャング |  | *huxu* 共犯者 |
+| **A** | *haxa* 虐殺 | *haxe* 殺人 | *haxi* 暴力 | *haxo* 攻撃、暴行 | *haxu* 脅し |
+| **E** | *hexa* 誘拐 | *hexe* 強盗 |  | *hexo* 盗み | *hexu* 違反 |
+| **I** |  |  | *hixi* 容疑者 |  |  |
+| **O** | *hoxa* 犯罪者 |  | *hoxi* 犯罪 | *hoxo* 証人 | *hoxu* 被害者 |
+| **U** | *huxa* 犯罪組織 | *huxe* 泥棒 | *huxi* ギャング |  | *huxu* 共犯者 |
 
-**もっと長い単語：** *haxebi* 殺人犯、*haxevi* 殺す、*haxuvi* 脅す、*hexabi* 誘拐犯、*hexabu* 人質、*hexavi* 誘拐する、*hexevi* 盗む、*hoxivi* 疑いをかける、*hoxovi* 目撃する。
+**もっと長い単語：** *haxebi* 殺人犯、*haxevi* 殺す、*haxuvi* 脅す、*hexabi* 誘拐犯、*hexabu* 人質、*hexavi* 誘拐する、*hexevi* 盗む、*hixivi* 疑いをかける、*hoxovi* 目撃する。
 
 ## H-Y：事件
 

@@ -12,10 +12,10 @@
 
 | ikoki | 日本語 |
 |---|---|
-| beto vi to bri beta | 女の人を見た男の人 |
-| beto vi beta to bri | 女の人が見た男の人 |
-| beta vi ba to eko po bi | 私が話した女の人 |
-| disi ki ba to ari | 私が生まれた家 |
+| bute vi to bri boti | 女の人を見た男の人 |
+| bute vi boti to bri | 女の人が見た男の人 |
+| boti vi ba to eko po bi | 私が話した女の人 |
+| diso ki ba to ari | 私が生まれた家 |
 
 ## 知っていること、言うこと、望むこと
 
@@ -31,8 +31,8 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Li teli izu, ba ge pi disi. | 雨が降ったら、家にいます。 |
-| Li dro kre name, ba dro vidivi. | お金があれば、旅行するのに。 |
+| Li telu izu, ba ge pi diso. | 雨が降ったら、家にいます。 |
+| Li dro kre name, ba dro vadevi. | お金があれば、旅行するのに。 |
 
 ## だれかに何かをさせる
 
@@ -55,4 +55,4 @@
 | ikoki | 日本語 |
 |---|---|
 | Nim to aili ba. | 私は雇われました。 |
-| Dusi gi oviso. | ドアは閉まっています。 |
+| Desi gi oviso. | ドアは閉まっています。 |

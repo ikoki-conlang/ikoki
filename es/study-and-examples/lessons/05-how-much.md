@@ -21,8 +21,8 @@
 | *agisu* | fuerte, fuerza |
 | *usiga* | débil, debilidad |
 | *iri* | existir, ser por naturaleza |
-| *biti* | persona |
-| *dibi* | ciudad |
+| *bito* | persona |
+| *dobi* | ciudad |
 
 ## Cómo funciona
 
@@ -40,12 +40,12 @@
 |---|---|
 | Gi amiru. | Estoy feliz. |
 | Bi gi urema. | Ella está muy triste. |
-| Pruse gi adatu! | ¡El café está extremadamente caliente! |
-| Pili gi utoda. | El agua está un poco fría. |
-| Dibi gi akeru. | La ciudad es muy bonita. |
-| Bam prido gi usana. | Mi gato es extremadamente pequeño. |
+| Priso gi adatu! | ¡El café está extremadamente caliente! |
+| Pilo gi utoda. | El agua está un poco fría. |
+| Dobi gi akeru. | La ciudad es muy bonita. |
+| Bam prixe gi usana. | Mi gato es extremadamente pequeño. |
 | Bi iri amiru. | Él es una persona feliz. |
-| Bem bilo gi agesu. | Tu hermano es muy fuerte. |
+| Bem bulo gi agesu. | Tu hermano es muy fuerte. |
 | Uku gi uvima? Hu, gi amevu. | ¿Es difícil? No, es muy fácil. |
 
 ## Una conversación
@@ -56,7 +56,7 @@
 | Gi ameru! La be? | ¡Estoy muy feliz! ¿Y tú? |
 | Gi uroma. | Estoy un poco triste. |
 | Uku mi prusu? Di gi aditu. | ¿Quieres té? Está caliente. |
-| Ha, igli. Be iri afimu biti. | Sí, gracias. Eres una buena persona. |
+| Ha, igli. Be iri afimu bito. | Sí, gracias. Eres una buena persona. |
 
 ## Tu turno
 

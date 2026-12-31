@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · Português · [Español](../../es/docs/09-ontological-system.md) · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 ## Visão geral
 
@@ -14,23 +14,23 @@ Isto é um jeito de arquivar, não uma teoria do mundo. O teste é prático: que
 
 | # | Letra | Assunto | Na gramática | No vocabulário |
 |---|---|---|---|---|
-| 1 | [**P**](../ontological-system/01-p-domain.md) | matéria | relações: de, em, para | *pili* água, *padi* pedra |
-| 2 | [**T**](../ontological-system/02-t-domain.md) | tempo | tempo do verbo | *tizi* hoje, *tina* dia |
-| 3 | [**K**](../ontological-system/03-k-domain.md) | conhecimento | palavras de pergunta | *kahe* livro, *koha* língua, idioma |
-| 4 | [**B**](../ontological-system/04-b-domain.md) | a pessoa: corpo, família e vida | pessoas | *biti* pessoa, *bime* direito |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | vontade e sentimento | poder, dever, querer | *maba* povo, *erimo* saudade |
-| 6 | [**G**](../ontological-system/06-g-domain.md) | ritmo: música, jogos e o andar das coisas | tornar-se e ser | *geri* música, *gihi* nota musical |
-| 7 | [**V**](../ontological-system/07-v-domain.md) | fazer: ação, trabalho e o que se usa nele | funções: ordinais, orações com "que" | *vide* carro, *viso* chave |
-| 8 | [**R**](../ontological-system/08-r-domain.md) | vida e estado | sem partículas próprias | *pruse* café, *pride* cachorro |
-| 9 | [**S**](../ontological-system/09-s-domain.md) | forma e limite | limites: desde, até | *saki* filme, *safi* vermelho |
+| 1 | [**P**](../ontological-system/01-p-domain.md) | matéria | relações: de, em, para | *pilo* água, *pudo* pedra |
+| 2 | [**T**](../ontological-system/02-t-domain.md) | tempo | tempo do verbo | *tizi* hoje, *ote* dia |
+| 3 | [**K**](../ontological-system/03-k-domain.md) | conhecimento | palavras de pergunta | *kahe* livro, *kihe* língua, idioma |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | a pessoa: corpo, família e vida | pessoas | *bito* pessoa, *bime* direito |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | vontade e sentimento | poder, dever, querer | *mabo* povo, *erimo* saudade |
+| 6 | [**G**](../ontological-system/06-g-domain.md) | ritmo: música, jogos e o andar das coisas | tornar-se e ser | *gori* música, *gihi* nota musical |
+| 7 | [**V**](../ontological-system/07-v-domain.md) | fazer: ação, trabalho e o que se usa nele | funções: ordinais, orações com "que" | *vido* carro, *veyu* chave |
+| 8 | [**R**](../ontological-system/08-r-domain.md) | vida e estado | sem partículas próprias | *priso* café, *prazo* cachorro |
+| 9 | [**S**](../ontological-system/09-s-domain.md) | forma e limite | limites: desde, até | *soku* filme, *safi* vermelho |
 | 10 | [**F**](../ontological-system/10-f-domain.md) | comparação | mais, menos, igual | *fape* conhecer, *fimi* qualidade |
 | 11 | [**H**](../ontological-system/11-h-domain.md) | certeza e fala | sim, não, talvez | *himi* julgamento, *hari* opinião |
-| 12 | [**N**](../ontological-system/12-n-domain.md) | quantidade | todos, alguns, nenhum | *name* dinheiro, *nime* preço |
-| 13 | [**D**](../ontological-system/13-d-domain.md) | lugar | este, aquele | *disi* casa, *deba* país |
+| 12 | [**N**](../ontological-system/12-n-domain.md) | quantidade | todos, alguns, nenhum | *name* dinheiro, *nema* preço |
+| 13 | [**D**](../ontological-system/13-d-domain.md) | lugar | este, aquele | *diso* casa, *dabe* país |
 | 14 | [**L**](../ontological-system/14-l-domain.md) | vínculos e companhia | e, mas, se | *lizi* o sagrado, *lumo* ajuda |
 | 15 | [**X**](../ontological-system/15-x-domain.md) | lado | direita e esquerda | *xiva* tráfego, trânsito, *xeda* passo duplo do peão, passo duplo |
-| 16 | [**Y**](../ontological-system/16-y-domain.md) | profundidade | à frente e atrás | *yulo* praia, *yaru* DNA |
-| 17 | [**Z**](../ontological-system/17-z-domain.md) | altura | em cima e embaixo | *zara* luz, *zidi* planeta |
+| 16 | [**Y**](../ontological-system/16-y-domain.md) | profundidade | à frente e atrás | *yolu* praia, *yaru* DNA |
+| 17 | [**Z**](../ontological-system/17-z-domain.md) | altura | em cima e embaixo | *zare* luz, *zido* planeta |
 
 Cada letra leva a uma página com todas as famílias daquele assunto.
 
@@ -57,11 +57,11 @@ A mesma segunda consoante guarda o seu sentido em toda a língua: D na segunda p
 
 Uma família é uma tabela de cinco por cinco: a primeira vogal dá a linha, a última dá o grau. Poucas famílias estão cheias, e nem precisam estar.
 
-Aqui está P-S, matéria e forma: os metais. O ouro é o mais valioso e o ferro o menos.
+Aqui está K-K, conhecimento: os programas, do maior ao menor.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pasa* ouro | *pase* prata | *pasi* metal | *paso* cobre | *pasu* ferro |
+| **A** | *kaka* framework | *kake* biblioteca de código | *kaki* software | *kako* função de código | *kaku* linha de código |
 
 Três testes decidem se uma fileira é boa:
 
@@ -76,14 +76,13 @@ Em algumas famílias a primeira vogal é uma chave que vale para o grupo inteiro
 | Chave | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **matéria** | duro | mole ou grosso | líquido | solto | leve |
-| **corpo** | cabeça | braço e peito | tronco | perna | pé |
 | **roupa** | cabeça | braço e peito | tronco | quadril e perna | pé |
 | **família** | avós | pais | irmãos | filhos | netos |
 | **veículos** | ar | linha fixa | estrada | água | onde param |
 | **instrumentos** | madeiras | metais | percussão | teclados | cordas |
 
-Assim, *besa*, ombro, anuncia *bosa*, quadril; *besi*, cotovelo, anuncia *bosi*, joelho.
+Os tijolos ficam fora das chaves: a vogal deles é escolhida pelo som, para que duas palavras vizinhas nunca se confundam. A lista está nas [regras](../../REGRAS.md#tijolos-e-compostas).
 
 ## O R e o seu apoio
 
-Nenhuma palavra pode começar com R, então a família da vida começa com *pr*: *prase* pão, *prido* gato, *preli* flor. O P é só um som. Nas tabelas, *prase* é R-S.
+Nenhuma palavra pode começar com R, então a família da vida começa com *pr*: *proyu* pão, *prixe* gato, *proli* flor. O P é só um som. Nas tabelas, *proyu* é R-S.

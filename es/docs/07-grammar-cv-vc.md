@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 Estas son las palabras más comunes de la lengua: una consonante o grupo, y una vocal. Cada familia es una escala de A a U. Para las frases, mira [el sistema gramatical](06-grammar-system.md).
 
@@ -204,7 +204,7 @@ Una palabra de gramática puede llevar una terminación y seguir con una sílaba
 | *abom* | nuestro, nuestra |
 | *ebom* | de ustedes, su |
 
-El dueño va antes de la cosa y de sus cualidades, y después del número: *uni bam bolo*, mis dos hijos.
+El dueño va antes de la cosa y de sus cualidades, y después del número: *uni bam boli*, mis dos hijos.
 
 ### Lugares
 
@@ -216,7 +216,7 @@ El dueño va antes de la cosa y de sus cualidades, y después del número: *uni 
 | *yos* | detrás de |
 | *xis* | en el centro de, en medio de |
 
-*Zes dosi*, sobre la mesa. Sin la terminación, la palabra dice dónde está la propia cosa: *ze diro*, la rama alta.
+*Zes doya*, sobre la mesa. Sin la terminación, la palabra dice dónde está la propia cosa: *ze diro*, la rama alta.
 
 ### Alguien, algo
 

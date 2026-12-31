@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/04-primary-and-informal-concepts.md) · [Español](../es/docs/04-primary-and-informal-concepts.md) · [日本語](../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 The first words anyone needs, and how people use them in conversation.
 
@@ -75,9 +75,9 @@ The two-letter combinations of people are exact:
 | Ikoki | English |
 |---|---|
 | Ahi! Gi iki? | Hello! How are you? |
-| Afimu tine! | Good morning! |
+| Afimu tone! | Good morning! |
 | Afimu tino! | Good afternoon! |
-| Afimu tinu! | Good night! |
+| Afimu eto! | Good night! |
 | Igli. | Thank you. |
 | Emo. | Please. |
 | Ogli ba. | Sorry. |
@@ -103,9 +103,9 @@ Conversation drops whatever is clear.
 
 | Ikoki | English |
 |---|---|
-| Mi pruse. | I want coffee. |
-| Mi pruse? | Do you want coffee? |
-| Uku mi pruse? | Do you want coffee? |
+| Mi priso. | I want coffee. |
+| Mi priso? | Do you want coffee? |
+| Uku mi priso? | Do you want coffee? |
 | Te adi. | I will arrive. |
 | Ite hu. | Not yet. |
 | La ba. | Me too. |
@@ -124,10 +124,10 @@ Saying what could be left out gives emphasis: *Ba hu ake*, **I** don't know. The
 |---|---|
 | Ahi! Gi iki? | Hello! How are you? |
 | Afimu, igli. La be? | Well, thank you. And you? |
-| La ba. Bem kohu gi ke? | Me too. What is your name? |
+| La ba. Bem kohi gi ke? | Me too. What is your name? |
 | Ba gi tra Lia. La be? | I am Lia. And you? |
 | Ba gi tra Davi. Afli ki? | I am Davi. Where do you live? |
-| Ba afli ada, pi da dibi. Evu ki? | I live here, in this city. Where do you work? |
+| Ba afli ada, pi da dobi. Evu ki? | I live here, in this city. Where do you work? |
 | Gi vofe. | I am a driver. |
 | La ba gle ode! | I like driving too! |
 
@@ -136,9 +136,9 @@ Saying what could be left out gives emphasis: *Ba hu ake*, **I** don't know. The
 | Ikoki | English |
 |---|---|
 | Ahi! Mi ke? | Hello! What do you want? |
-| Mi prife po prefi, la utida pili. | I want rice with meat, and cold water. |
-| Uku mi pruse? | Do you want coffee? |
-| Ha. Aditu pruse, pe ubri. | Yes. A hot coffee, without sugar. |
-| Prisi gi afemu! Oko name? | The food is very good! How much is it? |
+| Mi prefa po prifo, la utida pilo. | I want rice with meat, and cold water. |
+| Uku mi priso? | Do you want coffee? |
+| Ha. Aditu priso, pe ubri. | Yes. A hot coffee, without sugar. |
+| Presi gi afemu! Oko name? | The food is very good! How much is it? |
 | Duna ono. | Forty-five. |
 | Igli. Iha! | Thank you. Bye! |

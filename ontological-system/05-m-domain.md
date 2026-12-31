@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ Feeling and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* people | *mabe* society | *mabi* sovereignty | *mabo* election | *mabu* ruler |
-| **E** | *meba* parliament | *mebe* cabinet | *mebi* politics | *mebo* council | *mebu* representative |
-| **I** | *miba* empire | *mibe* republic | *mibi* government | *mibo* city hall |  |
-| **O** | *moba* party | *mobe* alliance | *mobi* association | *mobo* labor union |  |
+| **A** | *maba* party (political) | *mabe* society | *mabi* sovereignty | *mabo* people (nation) | *mabu* election |
+| **E** | *meba* parliament | *mebe* cabinet (government) | *mebi* politics | *mebo* council | *mebu* representative |
+| **I** | *miba* empire | *mibe* government | *mibi* republic | *mibo* city hall |  |
+| **O** | *moba* ruler, king | *mobe* alliance, union | *mobi* association | *mobo* labor union |  |
 | **U** |  |  | *mubi* participation | *mubo* vote | *mubu* citizen |
 
-**Longer words:** *mabovi* to elect, *mebuvi* to represent, *mibivi* to govern, *mubodu* ballot box, *mubovi* to vote.
+**Longer words:** *mabuvi* to elect, *mebuvi* to represent, *mibevi* to govern, *mubodu* ballot box, *mubovi* to vote.
 
 ## M-M: Way of thinking
 

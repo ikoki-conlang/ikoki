@@ -2,7 +2,7 @@
 
 *[English](../../docs/01-philosophy.md) · [Português](../../pt/docs/01-philosophy.md) · Español · [日本語](../../ja/docs/01-philosophy.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 ## Misión
 
@@ -12,7 +12,7 @@ Ikoki está hecho para aprenderse por deducción. Quien sabe algunas palabras y 
 
 ### 1. Deducir en vez de memorizar
 
-La palabra muestra su tema en las consonantes y su grado en las vocales. *Pila*, *pile*, *pili*, *pilo* y *pilu* van del chorro a la gotita. Quien aprende *pili*, agua, tiene buenas posibilidades con las otras cuatro.
+La palabra muestra su tema en las consonantes y su grado en las vocales: *vafa* director, *vafe* gerente, *vafi* coordinador, *vafo* asistente, *vafu* pasante. Quien aprende *vafi* tiene buenas posibilidades con las otras cuatro. Los 300 [ladrillos](../REGLAS.md#ladrillos-y-compuestas) son la excepción: en ellos la vocal se elige por el sonido.
 
 ### 2. El espejo
 
@@ -28,7 +28,7 @@ Quien mira un árbol ve primero las hojas, no la raíz. La palabra corta es la c
 
 ### 5. Un tema para cada consonante
 
-La gramática y el vocabulario usan los mismos 17 temas. T es el tiempo en *to*, el pasado próximo, y en *tuna*, hora. Mira [el sistema ontológico](09-ontological-system.md).
+La gramática y el vocabulario usan los mismos 17 temas. T es el tiempo en *to*, el pasado próximo, y en *tona*, hora. Mira [el sistema ontológico](09-ontological-system.md).
 
 ### 6. El lugar vacío queda vacío
 

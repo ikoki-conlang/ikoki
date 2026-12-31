@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · [Español](../../es/docs/04-primary-and-informal-concepts.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 だれにでも最初に必要な単語と、会話での使い方です。
 
@@ -75,9 +75,9 @@ Hの家族は、確かさの目盛りです。
 | Ikoki | ikoki（この言語の名前）、読み書きする |
 |---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ |
-| Afimu tine! | おはようございます！ |
+| Afimu tone! | おはようございます！ |
 | Afimu tino! | こんにちは！ |
-| Afimu tinu! | おやすみなさい！ |
+| Afimu eto! | おやすみなさい！ |
 | Igli. | ありがとう。 |
 | Emo. | お願いします。 |
 | Ogli ba. | ごめんなさい。 |
@@ -103,9 +103,9 @@ Hの家族は、確かさの目盛りです。
 
 | Ikoki | ikoki（この言語の名前）、読み書きする |
 |---|---|
-| Mi pruse. | コーヒーがほしいです。 |
-| Mi pruse? | コーヒーがほしいですか？ |
-| Uku mi pruse? | コーヒーはいかがですか？ |
+| Mi priso. | コーヒーがほしいです。 |
+| Mi priso? | コーヒーがほしいですか？ |
+| Uku mi priso? | コーヒーはいかがですか？ |
 | Te adi. | 着きます。 |
 | Ite hu. | まだです。 |
 | La ba. | 私もです。 |
@@ -124,10 +124,10 @@ Hの家族は、確かさの目盛りです。
 |---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ |
 | Afimu, igli. La be? | 元気です、ありがとう。あなたは？ |
-| La ba. Bem kohu gi ke? | 私もです。あなたの名前は何ですか？ |
+| La ba. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ |
 | Ba gi tra Lia. La be? | 私はリアです。あなたは？ |
 | Ba gi tra Davi. Afli ki? | 私はダヴィです。どこに住んでいますか？ |
-| Ba afli ada, pi da dibi. Evu ki? | ここ、この街に住んでいます。どこで働いていますか？ |
+| Ba afli ada, pi da dobi. Evu ki? | ここ、この街に住んでいます。どこで働いていますか？ |
 | Gi vofe. | 運転手です。 |
 | La ba gle ode! | 私も運転が好きです！ |
 
@@ -136,9 +136,9 @@ Hの家族は、確かさの目盛りです。
 | Ikoki | ikoki（この言語の名前）、読み書きする |
 |---|---|
 | Ahi! Mi ke? | こんにちは！何にしますか？ |
-| Mi prife po prefi, la utida pili. | ご飯と肉、それと冷たい水をください。 |
-| Uku mi pruse? | コーヒーはいかがですか？ |
-| Ha. Aditu pruse, pe ubri. | はい。熱いコーヒーを、砂糖なしで。 |
-| Prisi gi afemu! Oko name? | 料理はとてもおいしいです！いくらですか？ |
+| Mi prefa po prifo, la utida pilo. | ご飯と肉、それと冷たい水をください。 |
+| Uku mi priso? | コーヒーはいかがですか？ |
+| Ha. Aditu priso, pe ubri. | はい。熱いコーヒーを、砂糖なしで。 |
+| Presi gi afemu! Oko name? | 料理はとてもおいしいです！いくらですか？ |
 | Duna ono. | 四十五です。 |
 | Igli. Iha! | ありがとう。さようなら！ |

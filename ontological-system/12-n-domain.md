@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -92,13 +92,13 @@ Quantity and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nama* salary | *name* money | *nami* earnings | *namo* bill | *namu* tip |
-| **E** | *nema* coin | *neme* product | *nemi* sale |  | *nemu* salesperson |
-| **I** | *nima* economy | *nime* price | *nimi* commerce |  | *nimu* merchant |
-| **O** |  | *nome* bill | *nomi* purchase |  | *nomu* customer |
+| **A** | *nama* salary, wage | *name* money | *nami* earnings, income | *namo* bill, banknote | *namu* tip (gratuity) |
+| **E** | *nema* price |  | *nemi* sale |  | *nemu* salesperson, seller |
+| **I** | *nima* economy |  | *nimi* commerce, trade | *nimo* product, goods | *nimu* merchant |
+| **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase | *nomu* customer, buyer |
 | **U** |  | *nume* to owe money | *numi* debt | *numo* to pay | *numu* debtor |
 
-**Longer words:** *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemasi* cash register, *nimivu* smuggling, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
+**Longer words:** *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
 
 ## N-G: Signal and network
 
@@ -116,12 +116,12 @@ Quantity and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nava* assets | *nave* credit | *navi* resource | *navo* expense |  |
-| **E** | *neva* tax | *neve* fee | *nevi* cost | *nevo* discount | *nevu* exemption |
-| **I** |  | *nive* abundance | *nivi* stock |  | *nivu* null |
-| **O** | *nova* inheritance | *nove* donation | *novi* property | *novo* loan | *novu* rent |
+| **A** | *nava* assets, estate | *nave* credit | *navi* resource | *navo* expense |  |
+| **E** |  | *neve* fee, rate | *nevi* cost | *nevo* discount | *nevu* exemption |
+| **I** | *niva* inheritance | *nive* abundance, plenty | *nivi* stock, inventory |  | *nivu* null, void |
+| **O** | *nova* tax | *nove* donation | *novi* property | *novo* loan | *novu* rent |
 
-**Longer words:** *navevi* to finance, *nevivi* to charge, *nevovi* to haggle, to bargain, *novavi* to inherit, *novevi* to donate, *novuvi* to rent.
+**Longer words:** *navevi* to finance, *nevivi* to charge, *nevovi* to haggle, to bargain, *nivavi* to inherit, *novevi* to donate, *novuvi* to rent.
 
 ## N-R: Relations between numbers
 
@@ -141,13 +141,13 @@ Quantity and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* majority | *nasi* quantity | *naso* part | *nasu* rest |
-| **E** |  | *nese* length | *nesi* size |  |  |
+| **A** | *nasa* total | *nase* majority | *nasi* quantity | *naso* part | *nasu* rest, remainder, balance (of an account) |
+| **E** |  | *nese* length | *nesi* size | *neso* pair | *nesu* weight |
 | **I** | *nisa* kilometer | *nise* meter | *nisi* measure | *niso* centimeter | *nisu* millimeter |
-| **O** | *nosa* ton | *nose* kilogram | *nosi* weight | *noso* gram | *nosu* milligram |
-| **U** | *nusa* crowd | *nuse* set | *nusi* group | *nuso* pair | *nusu* individual |
+| **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
+| **U** | *nusa* crowd | *nuse* set |  | *nuso* group | *nusu* individual |
 
-**Longer words:** *nosisi* dumbbell, *nosisu* counterweight, *nosivi* to weigh, *nusobi* couple.
+**Longer words:** *nesobi* couple, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh.
 
 ## N-F: Mathematics
 

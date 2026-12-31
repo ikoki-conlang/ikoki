@@ -8,13 +8,13 @@
 
 1. *Ba evu.* I work.
 2. *Bi ire.* He sleeps.
-3. *Abo eda pu yulo.* We go to the beach.
+3. *Abo eda pu yolu.* We go to the beach.
 
 <details><summary>Answers</summary>
 
 1. *To evu.* I worked.
 2. *Bi to ire.* He slept.
-3. *Abo to eda pu yulo.* We went to the beach.
+3. *Abo to eda pu yolu.* We went to the beach.
 
 </details>
 
@@ -22,14 +22,14 @@
 
 1. *Ba ake.* I know.
 2. *Bi to adi.* He arrived.
-3. *Mi pruse.* I want coffee.
+3. *Mi priso.* I want coffee.
 4. *Bova!* Run!
 
 <details><summary>Answers</summary>
 
 1. *Hu ake.* I don't know.
 2. *Bi to hu adi.* He did not arrive.
-3. *Hu mi pruse.* I don't want coffee.
+3. *Hu mi priso.* I don't want coffee.
 4. *Mu bova!* Don't run!
 
 </details>
@@ -37,14 +37,14 @@
 ## Ask
 
 1. *Be mi prusu.* You want tea.
-2. *Bi gi pi daki.* He is at school. Ask where he is.
-3. *Bi to asu dusi.* He opened the door. Ask who opened it.
+2. *Bi gi pi dako.* He is at school. Ask where he is.
+3. *Bi to asu desi.* He opened the door. Ask who opened it.
 
 <details><summary>Answers</summary>
 
 1. *Uku mi prusu?* Do you want tea?
 2. *Bi gi ki?*
-3. *Ka to asu dusi?*
+3. *Ka to asu desi?*
 
 </details>
 
@@ -58,11 +58,11 @@
 
 <details><summary>Answers</summary>
 
-1. *bam vide*
-2. *bem disi*
-3. *abom koha*
-4. *vide pa belo*
-5. *Vide gi pa ba.*
+1. *bam vido*
+2. *bem diso*
+3. *abom kihe*
+4. *vido pa belu*
+5. *Vido gi pa ba.*
 
 </details>
 
@@ -74,22 +74,22 @@
 
 <details><summary>Answers</summary>
 
-1. *Dure gi fe anisu efe duri.*
-2. *Bi gi anizu fi bilo.*
-3. *fa akiru dibi*
+1. *Deru gi fe anisu efe duxo.*
+2. *Bi gi anizu fi bulo.*
+3. *fa akiru dobi*
 
 </details>
 
 ## Leave out what is clear
 
 1. *Ba hu ake.*
-2. *Uku be mi pruse?*
+2. *Uku be mi priso?*
 3. *To ikri uno kahe.*
 
 <details><summary>Answers</summary>
 
 1. *Hu ake.*
-2. *Uku mi pruse?*
+2. *Uku mi priso?*
 3. *To ikri kahe.*
 
 </details>

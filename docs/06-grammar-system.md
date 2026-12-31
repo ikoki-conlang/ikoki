@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/06-grammar-system.md) · [Español](../es/docs/06-grammar-system.md) · [日本語](../ja/docs/06-grammar-system.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), also [in Portuguese](../REGRAS.md) and [in Spanish](../es/REGLAS.md).
 
@@ -15,9 +15,9 @@ Person, time, duty, action, object. Whatever describes comes **before** the thin
 | Ikoki | English |
 |---|---|
 | Bota to ukri kahe. | The girl took a book. |
-| Bam disi gi anisu. | My house is big. |
-| sifa prede | white horse |
-| anisu beso | big hand |
+| Bam diso gi anisu. | My house is big. |
+| sifa pruve | white horse |
+| anisu buso | big hand |
 
 There is no gender, no plural ending, no verb conjugation and no word for "the".
 
@@ -35,15 +35,15 @@ There is no gender, no plural ending, no verb conjugation and no word for "the".
 
 *Bi* is for anyone with a will of their own: people, animals, spirits. *Di* is for things.
 
-At the end of a sentence the owner takes the long form with *pa*, of: *vide gi pa ba*, the car is mine.
+At the end of a sentence the owner takes the long form with *pa*, of: *vido gi pa ba*, the car is mine.
 
 ## Saying less
 
 If the context says it, leave it out. Saying it anyway is not a mistake; it adds emphasis.
 
 - A statement with no person is about me: *Hu ake*, I don't know. *To adi*, I arrived.
-- A question with no person is about you: *Uku mi pruse?*, do you want coffee?
-- An action standing alone is a command: *Bavu prase*, eat bread. So "I eat bread" keeps the *ba*: *Ba bavu prase*.
+- A question with no person is about you: *Uku mi priso?*, do you want coffee?
+- An action standing alone is a command: *Bavu proyu*, eat bread. So "I eat bread" keeps the *ba*: *Ba bavu proyu*.
 
 ## Time
 
@@ -53,7 +53,7 @@ If the context says it, leave it out. Saying it anyway is not a mistake; it adds
 
 They go before the action: *Te ire*, I am going to sleep. In the present, use nothing.
 
-*Pri* marks an action in progress: *Bam bolo pri ire*, my son is sleeping.
+*Pri* marks an action in progress: *Bam boli pri ire*, my son is sleeping.
 
 ## Can, must, want
 
@@ -93,7 +93,7 @@ They go before the action: *Te ire*, I am going to sleep. In the present, use no
 
 - More than: *Ba gi anisu efe be*, I am bigger than you.
 - As much as: *Ba gi anisu fi be*, I am as big as you.
-- The most: *fa anisu desa*, the biggest tower.
+- The most: *fa anisu defu*, the biggest tower.
 
 ## Numbers
 
@@ -101,7 +101,7 @@ They go before the action: *Te ire*, I am going to sleep. In the present, use no
 
 Tens start with *d* and hundreds with *s*: *duno* 10, *duni* 20, *suno* 100. *Duni une* is 23.
 
-A number before the word counts, and after it, names: *une tuna* is three hours; *tuna une* is three o'clock.
+A number before the word counts, and after it, names: *une tona* is three hours; *tona une* is three o'clock.
 
 ## Names
 
@@ -111,8 +111,8 @@ People keep their names as they are. The first time one appears in a text, it ta
 
 | Ikoki | English |
 |---|---|
-| Afimu tine! | Good morning! |
-| Bem kohu gi ke? | What is your name? |
-| Bam kohu gi Lara. | My name is Lara. |
+| Afimu tone! | Good morning! |
+| Bem kohi gi ke? | What is your name? |
+| Bam kohi gi Lara. | My name is Lara. |
 | Ba gla be. | I love you. |
 | Ka kre umila hu eda epa. | Those who are afraid do not go far. |

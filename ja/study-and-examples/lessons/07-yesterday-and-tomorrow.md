@@ -53,7 +53,7 @@
 | Te isa. | 出かけます。 |
 | Uzita to evu. | 昨日、働きました。 |
 | Tizi hu evu. Uta, te uve. | 今日は働きません。あとで休みます。 |
-| Iko bem kohu ada. | ここにあなたの名前を書いて。 |
+| Iko bem kohi ada. | ここにあなたの名前を書いて。 |
 | Atizu, ba te uve. | 明日、休みます。 |
 | Bi to hu ade. | 彼女は来ませんでした。 |
 | Uku eti to bavu? | もう食べましたか？ |
@@ -68,7 +68,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Ahi! To adi ko? | こんにちは！いつ着きましたか？ |
-| To adi uzita. Mi bri dibi. | 昨日着きました。街が見たいです。 |
+| To adi uzita. Mi bri dobi. | 昨日着きました。街が見たいです。 |
 | Uku eti to bavu? | もう食べましたか？ |
 | Ite hu. | まだです。 |
 | Ade po ba. Abo te bavu ada. | 私と一緒に来て。ここで食べますよ。 |

@@ -39,10 +39,10 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *bevu* | abraçar |
 | *loma* | beijo |
 | *alilusi* | pelúcia, bichinho de pelúcia |
-| *pridotu* | gatinho, filhote de gato |
+| *prixetu* | gatinho, filhote de gato |
 | *prigotu* | coelhinho |
-| *priditu* | filhote |
-| *gumo* | boneca |
+| *prodatu* | filhote |
+| *gumi* | boneca |
 | *safivi* | corar, ficar vermelho |
 | *amizubi* | crush, paixonite |
 | *iretu* | soneca, cochilo |
@@ -67,7 +67,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *kobe* | episódio |
 | *koba* | temporada, de série |
 | *kebihi* | dublagem, voz de personagem |
-| *geri pa saki* | trilha sonora |
+| *gori pa soku* | trilha sonora |
 | *kobihi* | spoiler |
 | *luha* | otaku |
 | *luhe* | geek, nerd |
@@ -79,48 +79,48 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *sivu* | meme |
 | *luhadi* | convenção de fãs, evento de anime |
 | *lohisi* | produto de fã |
-| *baxa pa siva* | peruca |
+| *bexi pa siva* | peruca |
 | *amizu kebi* | waifu, husbando, personagem favorito |
 | *ehehe* | kkk, haha |
 | *prifisa* | lámen |
-| *prifesu* | sushi |
+| *prefasu* | sushi |
 
 ## Fantasia e RPG
 
 | ikoki | Português |
 |---|---|
-| *gimi pa kebi* | RPG, jogo de RPG |
-| *veme pa gimi* | mestre de jogo |
+| *gime pa kebi* | RPG, jogo de RPG |
+| *veme pa gime* | mestre de jogo |
 | *kuso pa kebi* | ficha de personagem |
 | *vomu* | grupo de aventura |
-| *vomida* | guilda |
+| *vumeda* | guilda |
 | *viri* | guerreiro, guerreira |
 | *vira* | arqueiro, arqueira |
 | *viro* | samurai, espadachim |
 | *viru* | ninja, assassino das sombras |
 | *lozebi* | mago, maga, feiticeiro |
 | *irobi* | curandeiro, curandeira |
-| *gerebi* | bardo |
+| *gerubi* | bardo |
 | *mido* | cavaleiro |
 | *lone* | dragão |
 | *lonabi* | elfo, elfa |
-| *pasabi* | anão da fantasia |
+| *posubi* | anão da fantasia |
 | *lonuba* | orc |
 | *lonubu* | goblin |
 | *lonusu* | slime, monstrinho de gosma |
 | *lonuri* | zumbi |
-| *pugiri* | fênix |
-| *lona prede* | unicórnio |
+| *pogiri* | fênix |
+| *lona pruve* | unicórnio |
 | *lono* | vampiro |
-| *dirara* | lobisomem |
+| *dofara* | lobisomem |
 | *lana* | anjo |
 | *lano* | demônio |
 | *desuda* | masmorra, calabouço |
-| *dame* | castelo |
+| *domi* | castelo |
 | *lozedi* | portal mágico |
 | *guva* | missão |
-| *nemasa* | tesouro |
-| *efa daba* | outro mundo, isekai |
+| *nomisa* | tesouro |
+| *efa deba* | outro mundo, isekai |
 
 ## Magia e batalha
 
@@ -134,7 +134,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *lozesa* | cajado |
 | *lozesi* | poção |
 | *lozetu* | bichinho mágico, familiar |
-| *lezuvi* | invocar |
+| *lezavi* | invocar |
 | *lanehi* | profecia |
 | *kopisa* | pergaminho |
 | *vera* | arco de atirar |
@@ -158,12 +158,12 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 |---|---|
 | *gura* | videogame |
 | *gimu* | jogador |
-| *gimisa* | console de jogo |
-| *gimisu* | controle de jogo |
-| *gimisi* | item de jogo |
+| *gimesa* | console de jogo |
+| *gimesu* | controle de jogo |
+| *gimesi* | item de jogo |
 | *sezi* | nível, grau |
 | *sezivi* | subir de nível |
-| *vema* | chefe |
+| *voma* | chefe |
 | *giri* | fôlego |
 | *otixosi* | saque de vitória, espólio |
 | *egi ari* | renascer |
@@ -188,13 +188,13 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *kebaba* | super-herói, super-heroína |
 | *kuri* | mito, lenda |
 | *ve kuri* | lendário |
-| *kane* | robô |
-| *kanebi* | ciborgue |
+| *kuno* | robô |
+| *kunobi* | ciborgue |
 | *vaza* | nave espacial |
 | *zada* | galáxia |
-| *biti pa zada* | alienígena, extraterrestre |
-| *vidi pa tini* | viagem no tempo |
-| *daba* | mundo |
+| *bito pa zada* | alienígena, extraterrestre |
+| *vade pa tine* | viagem no tempo |
+| *deba* | mundo |
 | *dara* | universo |
 | *komi* | imaginação |
 
@@ -202,8 +202,8 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 
 | ikoki | Português |
 |---|---|
-| Da prido gi alalu! | Este gato é extremamente fofo! |
-| Bam pridotu gi alelu. | Meu gatinho é muito fofo. |
+| Da prixe gi alalu! | Este gato é extremamente fofo! |
+| Bam prixetu gi alelu. | Meu gatinho é muito fofo. |
 | Ba gle seva la sevo. | Eu gosto de anime e mangá. |
 | Mu eko kobihi! | Sem spoilers! |
 | Abo emu irobi. | Nós precisamos de um curandeiro. |

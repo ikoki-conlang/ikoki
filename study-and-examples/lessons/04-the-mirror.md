@@ -25,8 +25,8 @@
 | *pu* | to, for |
 | *mu* | forbidden, do not (in commands) |
 | *ada* | here |
-| *dusi* | door |
-| *duso* | window |
+| *desi* | door |
+| *dato* | window |
 | *kahe* | book |
 
 ## How it works
@@ -35,7 +35,7 @@
 
 A few pairs turn the vowel instead of the whole word: *ize* go up, *izo* go down.
 
-***Mu* forbids:** *Mu asu dusi!*, don't open the door!
+***Mu* forbids:** *Mu asu desi!*, don't open the door!
 
 ***Pu* is to and for.** *Akri kahe pu bam bila*, give the book to my sister.
 
@@ -43,23 +43,23 @@ A few pairs turn the vowel instead of the whole word: *ize* go up, *izo* go down
 
 | ikoki | English |
 |---|---|
-| Asu dusi, emo. | Open the door, please. |
-| Usa duso! | Close the window! |
+| Asu desi, emo. | Open the door, please. |
+| Usa dato! | Close the window! |
 | Ade ada! | Come here! |
 | Mu ika kahe! | Don't forget the book! |
-| Mi eda pu disi. | I want to go home. |
+| Mi eda pu diso. | I want to go home. |
 | Akri kahe pu bam bila. | Give the book to my sister. |
 | Ba aku, be uka. | I ask, you answer. |
-| Bo irka prase la akri pruse. | They receive bread and give coffee. |
-| Uku aki bam kohu? | Do you remember my name? |
+| Bo irka proyu la akri priso. | They receive bread and give coffee. |
+| Uku aki bam kohi? | Do you remember my name? |
 
 ## A conversation
 
 | ikoki | English |
 |---|---|
-| Ade ada, emo. Asu duso. | Come here, please. Open the window. |
-| Hu. Mu asu duso! | No. Don't open the window! |
-| Uku mi asu dusi? | Do you want to open the door? |
+| Ade ada, emo. Asu dato. | Come here, please. Open the window. |
+| Hu. Mu asu dato! | No. Don't open the window! |
+| Uku mi asu desi? | Do you want to open the door? |
 | Ha. Mi eda. Iha! | Yes. I want to go. Goodbye! |
 | Mu ika bem kahe! | Don't forget your book! |
 
@@ -74,9 +74,9 @@ Say it in ikoki, then open the answers.
 
 <details><summary>Answers</summary>
 
-- Usa dusi!
+- Usa desi!
 - Ade po ba!
-- Mu usa duso.
+- Mu usa dato.
 - *Aku*, *uka* read backwards.
 
 </details>

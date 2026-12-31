@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -130,13 +130,13 @@ Tempo e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tana* eternidade | *tane* milênio | *tani* época | *tano* século | *tanu* ano |
-| **E** | *tena* semestre | *tene* mês |  | *teno* quinzena | *tenu* semana |
-| **I** | *tina* dia | *tine* manhã | *tini* tempo | *tino* tarde, parte do dia | *tinu* noite |
-| **O** | *tona* futuro distante, porvir | *tone* futuro | *toni* presente | *tono* passado | *tonu* passado distante |
-| **U** | *tuna* hora | *tune* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
+| **A** | *tana* eternidade | *tane* milênio | *tani* época, era | *tano* semana | *tanu* passado distante, antiguidade |
+| **E** | *tena* semestre | *tene* minuto | *teni* passado | *teno* quinzena |  |
+| **I** | *tina* futuro distante, porvir | *tine* tempo |  | *tino* tarde, parte do dia |  |
+| **O** | *tona* hora | *tone* manhã | *toni* presente, o agora | *tono* século | *tonu* ano |
+| **U** |  | *tune* mês | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palavras maiores:** *tinesu* orvalho, *tinuri* morcego, *tinuti* madrugada, *tonora* dinossauro.
+**Palavras maiores:** *tenira* dinossauro, *tonesu* orvalho.
 
 ## T-D: Clima e estações
 
@@ -144,13 +144,13 @@ Tempo e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tada* furacão | *tade* tempestade |  | *tado* seca | *tadu* verão |
-| **E** | *teda* onda de calor | *tede* mormaço |  |  | *tedu* primavera |
-| **I** |  | *tide* nuvem | *tidi* clima | *tido* céu limpo | *tidu* estação do ano |
-| **O** | *toda* vendaval | *tode* neblina |  | *todo* brisa | *todu* outono |
-| **U** | *tuda* nevasca | *tude* neve |  | *tudo* geada | *tudu* inverno |
+| **A** | *tada* furacão | *tade* tempestade |  | *tado* seca | *tadu* primavera |
+| **E** | *teda* onda de calor | *tede* mormaço |  | *tedo* geada | *tedu* inverno |
+| **I** | *tida* vendaval | *tide* verão | *tidi* clima | *tido* céu limpo | *tidu* estação do ano |
+| **O** | *toda* nuvem | *tode* neblina |  | *todo* brisa | *todu* outono |
+| **U** | *tuda* nevasca |  |  | *tudo* neve |  |
 
-**Palavras maiores:** *tudeva* avalanche.
+**Palavras maiores:** *tudova* avalanche.
 
 ## T-L: Vento, chuva e raio
 
@@ -158,11 +158,20 @@ Tempo e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* tornado |  | *tali* vento | *talo* redemoinho |  |
-| **E** | *tela* temporal |  | *teli* chuva | *telo* garoa, chuvisco |  |
-| **I** |  | *tile* relâmpago, raio | *tili* trovão |  |  |
+| **A** | *tala* tornado |  |  | *talo* redemoinho |  |
+| **E** | *tela* temporal |  |  | *telo* garoa, chuvisco | *telu* chuva |
+| **I** |  |  | *tili* trovão | *tilo* vento |  |
+| **O** |  |  | *toli* relâmpago, raio |  |  |
 
-**Palavras maiores:** *taliva* pá eólica.
+**Palavras maiores:** *tilova* pá eólica.
+
+## T-X: Futuro
+
+Tempo e lado.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** | *texa* futuro |  |  |  |  |
 
 ## T-Z: Sorte e permanência
 
@@ -180,7 +189,8 @@ Tempo e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tata* relógio de torre | *tate* pêndulo | *tati* relógio | *tato* despertador | *tatu* relógio de pulso |
+| **A** | *tata* relógio de torre | *tate* relógio |  | *tato* despertador | *tatu* relógio de pulso |
+| **E** |  | *tete* pêndulo |  |  |  |
 
 ## Contrários com T
 

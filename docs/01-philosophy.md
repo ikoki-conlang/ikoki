@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/01-philosophy.md) · [Español](../es/docs/01-philosophy.md) · [日本語](../ja/docs/01-philosophy.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## Core mission
 
@@ -12,7 +12,7 @@ Ikoki is built to be learned by deduction. Someone who knows a few words and thr
 
 ### 1. Deduction over memorization
 
-A word shows its subject in its consonants and its degree in its vowels. *Pila*, *pile*, *pili*, *pilo* and *pilu* go from a gush of water to a droplet. Learning *pili*, water, gives you a good chance at the other four.
+A word shows its subject in its consonants and its degree in its vowels: *vafa* director, *vafe* manager, *vafi* coordinator, *vafo* assistant, *vafu* intern. Learning *vafi* gives you a good chance at the other four. The 300 [bricks](../RULES.md#bricks-and-compounds) are the exception: their vowels are chosen by sound.
 
 ### 2. The mirror
 
@@ -28,7 +28,7 @@ Look at a tree and you see the leaves first, not the root. The short word is the
 
 ### 5. One subject for each consonant
 
-Grammar and vocabulary use the same 17 subjects. T is time in *to*, the recent past, and in *tuna*, hour. See [the ontological system](09-ontological-system.md).
+Grammar and vocabulary use the same 17 subjects. T is time in *to*, the recent past, and in *tona*, hour. See [the ontological system](09-ontological-system.md).
 
 ### 6. Empty places stay empty
 

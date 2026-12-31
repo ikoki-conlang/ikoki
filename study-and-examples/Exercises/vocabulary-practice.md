@@ -6,44 +6,44 @@
 
 ## Complete the row, from A to U
 
-1. *loza* witch, *loze* magic, *lozi* tradition, **?**, *lozu* ancestor
-2. *dura* sea, *dure* river, *duri* lake, **?**, *duru* puddle
+1. *kida* doctorate, *kide* master's degree, *kidi* undergraduate degree, **?**, *kidu* elementary school
+2. *nisa* kilometer, *nise* meter, *nisi* measure, **?**, *nisu* millimeter
 3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
-4. *pala* glacier, *pale* iceberg, *pali* ice, **?**, *palu* snowflake
+4. *pona* big heap, *pone* heap, *poni* pile, **?**, *ponu* handful
 5. *vefa* pilot, **?**, *vefi* attendant, *vefo* waiter, *vefu* doorman
-6. *kaha* novel, *kahe* book, *kahi* poem, **?**, *kahu* verse
+6. *muda* kingdom, *mude* province, *mudi* region, **?**, *mudu* district
 7. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
-8. *tana* eternity, *tane* millennium, *tani* era, **?**, *tanu* year
+8. *deha* ministry, *dehe* secretariat, *dehi* institution, **?**, *dehu* agency
 
 <details><summary>Answers</summary>
 
-1. *lozo*, amulet
-2. *duro*, stream
+1. *kido*, high school
+2. *niso*, centimeter
 3. *prafo*, seasoning
-4. *palo*, hail
+4. *pono*, small heap
 5. *vefe*, firefighter
-6. *kaho*, chapter
+6. *mudo*, municipality
 7. *sufe*, lilac
-8. *tano*, century
+8. *deho*, department
 
 </details>
 
 ## What does it mean?
 
-1. *bela*
-2. *tina*
-3. *tinu*
-4. *davo*
-5. *beta*
+1. *bale*
+2. *ote*
+3. *eto*
+4. *devi*
+5. *boti*
 6. *name*
-7. *koha*
-8. *vimi*
-9. *bilo*
-10. *duso*
-11. *vide*
-12. *bili*
-13. *teli*
-14. *voso*
+7. *kihe*
+8. *vimo*
+9. *bulo*
+10. *dato*
+11. *vido*
+12. *bola*
+13. *telu*
+14. *vesa*
 15. *bavu*
 
 <details><summary>Answers</summary>

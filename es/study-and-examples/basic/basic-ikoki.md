@@ -231,7 +231,7 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *bova* | correr |  |
 | *aise* | limpiar, lavar | *esia*, ensuciar |
 | *edu* | llamar | *ude*, prescindir de |
-| *birivi* | vivir |  |
+| *birovi* | vivir |  |
 | *adi* | llegar | *ida*, partir |
 | *emo* | pedir, por favor | *ome*, ofrecer |
 | *izu* | caer |  |
@@ -286,106 +286,106 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *biti* | persona |  |
-| *beta* | mujer, dama |  |
-| *beto* | hombre |  |
-| *boti* | niño o niña |  |
-| *bela* | madre |  |
-| *belo* | padre |  |
+| *bito* | persona |  |
+| *boti* | mujer, dama |  |
+| *bute* | hombre |  |
+| *botu* | niño o niña |  |
+| *bale* | madre |  |
+| *belu* | padre |  |
 | *bila* | hermana |  |
-| *bilo* | hermano |  |
-| *bola* | hija |  |
-| *bolo* | hijo |  |
-| *bili* | familia |  |
-| *kohu* | nombre |  |
-| *biri* | vida |  |
+| *bulo* | hermano |  |
+| *buba* | hija |  |
+| *boli* | hijo |  |
+| *bola* | familia |  |
+| *kohi* | nombre |  |
+| *biro* | vida |  |
 | *bota* | niña, chica |  |
 | *beri* | médico |  |
-| *bisi* | cuerpo |  |
-| *basa* | cabeza |  |
-| *basi* | ojo |  |
-| *basu* | boca |  |
-| *beso* | mano |  |
-| *boso* | pie |  |
+| *besu* | cuerpo |  |
+| *bosa* | cabeza |  |
+| *bosi* | ojo |  |
+| *base* | boca |  |
+| *buso* | mano |  |
+| *bise* | pie |  |
 
 ## 14. Comida y bebida
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *prisi* | comida |  |
-| *pili* | agua |  |
-| *pruse* | café |  |
+| *presi* | comida |  |
+| *pilo* | agua |  |
+| *priso* | café |  |
 | *prusu* | té |  |
-| *pruso* | leche |  |
-| *prase* | pan |  |
-| *prefi* | carne |  |
+| *pruse* | leche |  |
+| *proyu* | pan |  |
+| *prifo* | carne |  |
 
 ## 15. Casa y cosas
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *disi* | casa |  |
-| *dusi* | puerta |  |
-| *duso* | ventana |  |
-| *domo* | cuarto, habitación |  |
-| *dosi* | mesa |  |
-| *dosa* | cama |  |
-| *doso* | silla |  |
-| *vibi* | ropa, vestuario |  |
+| *diso* | casa |  |
+| *desi* | puerta |  |
+| *dato* | ventana |  |
+| *dumo* | cuarto, habitación |  |
+| *doya* | mesa |  |
+| *duse* | cama |  |
+| *daso* | silla |  |
+| *vibe* | ropa, vestuario |  |
 | *kahe* | libro |  |
 | *name* | dinero |  |
-| *zara* | luz |  |
-| *koha* | lengua, idioma |  |
+| *zare* | luz |  |
+| *kihe* | lengua, idioma |  |
 | *kuho* | palabra |  |
-| *geri* | música |  |
-| *gimi* | juego |  |
-| *vimi* | trabajo |  |
+| *gori* | música |  |
+| *gime* | juego |  |
+| *vimo* | trabajo |  |
 
 ## 16. Ciudad y viaje
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *deba* | país |  |
-| *dibi* | ciudad |  |
-| *davo* | calle |  |
-| *daki* | escuela, colegio |  |
-| *dapi* | mercado, feria |  |
-| *vide* | auto, carro |  |
+| *dabe* | país |  |
+| *dobi* | ciudad |  |
+| *devi* | calle |  |
+| *dako* | escuela, colegio |  |
+| *dopu* | mercado, feria |  |
+| *vido* | auto, carro |  |
 
 ## 17. Naturaleza y animales
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *dare* | sol |  |
+| *dure* | sol |  |
 | *daro* | luna |  |
 | *zedi* | estrella |  |
-| *dari* | cielo |  |
-| *teli* | lluvia |  |
-| *dura* | mar |  |
+| *dora* | cielo |  |
+| *telu* | lluvia |  |
+| *duhe* | mar |  |
 | *dire* | árbol |  |
-| *preli* | flor |  |
-| *pugi* | fuego |  |
-| *pride* | perro |  |
-| *prido* | gato |  |
+| *proli* | flor |  |
+| *pogi* | fuego |  |
+| *prazo* | perro |  |
+| *prixe* | gato |  |
 | *prigo* | conejo |  |
 
 ## 18. Calendario
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *tina* | día |  |
-| *tinu* | noche |  |
-| *tine* | mañana (parte del día) |  |
-| *tuna* | hora |  |
-| *tenu* | semana |  |
-| *tene* | mes |  |
-| *tanu* | año |  |
+| *ote* | día |  |
+| *eto* | noche |  |
+| *tone* | mañana (parte del día) |  |
+| *tona* | hora |  |
+| *tano* | semana |  |
+| *tune* | mes |  |
+| *tonu* | año |  |
 
 ## 19. Colores
 
 | ikoki | Español | Al revés |
 |---|---|---|
-| *prike* | color |  |
+| *priko* | color |  |
 | *sifa* | blanco |  |
 | *sifu* | negro |  |
 | *safi* | rojo |  |
@@ -403,9 +403,9 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *lonu* | monstruo |  |
 | *luzu* | fantasma |  |
 | *loze* | magia, brujería |  |
-| *loza* | bruja, brujo |  |
+| *lozi* | bruja, brujo |  |
 | *lozehi* | hechizo, encantamiento |  |
-| *sike* | espejo |  |
+| *soka* | espejo |  |
 | *keba* | héroe, heroína |  |
 | *mera* | esperanza |  |
-| *huri* | secreto |  |
+| *heri* | secreto |  |

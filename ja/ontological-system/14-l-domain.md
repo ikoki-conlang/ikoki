@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -220,13 +220,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* 神々（パンテオン） | *lazi* 神 | *lazo* 神性 |  |
-| **E** | *leza* 奇跡 |  | *lezi* 信仰 | *lezo* 寺院 | *lezu* 霊 |
-| **I** | *liza* 教会（信者の集まり） | *lize* 儀式（宗教の） | *lizi* 聖なるもの | *lizo* 祭壇 | *lizu* 司祭 |
-| **O** | *loza* 魔女 | *loze* 魔法 | *lozi* 伝統 | *lozo* お守り | *lozu* ご先祖さま |
-| **U** |  |  | *luzi* 喪 | *luzo* 墓 | *luzu* おばけ |
+| **A** |  | *laze* 寺院、教会 | *lazi* 伝統 | *lazo* 神性、神格 |  |
+| **E** | *leza* 霊、魂 | *leze* 神々（パンテオン） | *lezi* 信仰 | *lezo* 墓 | *lezu* 奇跡 |
+| **I** | *liza* 教会（信者の集まり） | *lize* 儀式（宗教の） | *lizi* 聖なるもの | *lizo* 祭壇 | *lizu* 司祭、聖職者 |
+| **O** |  | *loze* 魔法 | *lozi* 魔女 | *lozo* お守り | *lozu* ご先祖さま |
+| **U** |  |  | *luzi* 喪、悲しみに服すこと | *luzo* 神 | *luzu* おばけ、幽霊 |
 
-**もっと長い単語：** *lazihi* 神話の体系、*lezisu* 迷信、*lezobi* 修道士、*lezoda* 修道院、*lezosa* 大聖堂、*lezosu* 礼拝堂、*lezoti* ミサ、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzoda* 地下墓地、*luzodi* 墓地、*luzosa* 石棺、*luzosi* 墓石、*luzovi* 埋葬する。
+**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezavi* 召喚する、呼び出す（霊を）、*lezisu* 迷信、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzohi* 神話の体系。
 
 ## L-F：留めるもの
 

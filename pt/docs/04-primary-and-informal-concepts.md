@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · Português · [Español](../../es/docs/04-primary-and-informal-concepts.md) · [日本語](../../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 As primeiras palavras de que qualquer um precisa, e como as pessoas as usam na conversa.
 
@@ -75,9 +75,9 @@ As combinações de pessoas são exatas:
 | ikoki | Português |
 |---|---|
 | Ahi! Gi iki? | Olá! Como você está? |
-| Afimu tine! | Bom dia! |
+| Afimu tone! | Bom dia! |
 | Afimu tino! | Boa tarde! |
-| Afimu tinu! | Boa noite! |
+| Afimu eto! | Boa noite! |
 | Igli. | Obrigado. |
 | Emo. | Por favor. |
 | Ogli ba. | Desculpe. |
@@ -103,9 +103,9 @@ A conversa deixa de lado o que está claro.
 
 | ikoki | Português |
 |---|---|
-| Mi pruse. | Eu quero café. |
-| Mi pruse? | Você quer café? |
-| Uku mi pruse? | Você quer café? |
+| Mi priso. | Eu quero café. |
+| Mi priso? | Você quer café? |
+| Uku mi priso? | Você quer café? |
 | Te adi. | Eu vou chegar. |
 | Ite hu. | Ainda não. |
 | La ba. | Eu também. |
@@ -124,10 +124,10 @@ Dizer o que podia ficar de fora dá ênfase: *Ba hu ake*, **eu** não sei. A pal
 |---|---|
 | Ahi! Gi iki? | Olá! Como você está? |
 | Afimu, igli. La be? | Bem, obrigada. E você? |
-| La ba. Bem kohu gi ke? | Eu também. Qual é o seu nome? |
+| La ba. Bem kohi gi ke? | Eu também. Qual é o seu nome? |
 | Ba gi tra Lia. La be? | Eu sou a Lia. E você? |
 | Ba gi tra Davi. Afli ki? | Eu sou o Davi. Onde você mora? |
-| Ba afli ada, pi da dibi. Evu ki? | Moro aqui, nesta cidade. Onde você trabalha? |
+| Ba afli ada, pi da dobi. Evu ki? | Moro aqui, nesta cidade. Onde você trabalha? |
 | Gi vofe. | Sou motorista. |
 | La ba gle ode! | Eu também gosto de dirigir! |
 
@@ -136,9 +136,9 @@ Dizer o que podia ficar de fora dá ênfase: *Ba hu ake*, **eu** não sei. A pal
 | ikoki | Português |
 |---|---|
 | Ahi! Mi ke? | Olá! O que você quer? |
-| Mi prife po prefi, la utida pili. | Quero arroz com carne, e água fria. |
-| Uku mi pruse? | Você quer café? |
-| Ha. Aditu pruse, pe ubri. | Sim. Um café quente, sem adoçar. |
-| Prisi gi afemu! Oko name? | A comida está bastante boa! Quanto é? |
+| Mi prefa po prifo, la utida pilo. | Quero arroz com carne, e água fria. |
+| Uku mi priso? | Você quer café? |
+| Ha. Aditu priso, pe ubri. | Sim. Um café quente, sem adoçar. |
+| Presi gi afemu! Oko name? | A comida está bastante boa! Quanto é? |
 | Duna ono. | Quarenta e cinco. |
 | Igli. Iha! | Obrigado. Tchau! |

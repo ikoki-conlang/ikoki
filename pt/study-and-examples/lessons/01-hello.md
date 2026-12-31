@@ -20,13 +20,13 @@
 | *gi* | ser, estar |
 | *bam* | meu, minha |
 | *bem* | seu, sua, de você |
-| *kohu* | nome |
+| *kohi* | nome |
 | *ke* | o quê, coisa |
 | *iki* | como |
 | *la* | e, também |
 | *afimu* | bom, bem |
-| *tine* | manhã |
-| *tinu* | noite |
+| *tone* | manhã |
+| *eto* | noite |
 
 ## Como funciona
 
@@ -36,18 +36,18 @@
 
 **Leia uma palavra ao contrário.** *Ahi* é olá. Ao contrário é *iha*, tchau. Você vai ver esse espelho o tempo todo.
 
-**Nada muda de forma.** *Gi* é sou, é, são, estou e está. A palavra de pergunta fica no lugar da resposta: *Bem kohu gi ke?* é, pedaço por pedaço, "seu nome é o quê?"
+**Nada muda de forma.** *Gi* é sou, é, são, estou e está. A palavra de pergunta fica no lugar da resposta: *Bem kohi gi ke?* é, pedaço por pedaço, "seu nome é o quê?"
 
 ## Leia em voz alta
 
 | ikoki | Português |
 |---|---|
 | Ahi! | Olá! |
-| Afimu tine! | Bom dia! |
-| Afimu tinu! | Boa noite! |
+| Afimu tone! | Bom dia! |
+| Afimu eto! | Boa noite! |
 | Ba gi Lara. | Eu sou a Lara. |
-| Bam kohu gi Lara. | Meu nome é Lara. |
-| Bem kohu gi ke? | Qual é o seu nome? |
+| Bam kohi gi Lara. | Meu nome é Lara. |
+| Bem kohi gi ke? | Qual é o seu nome? |
 | Gi iki? | Como você está? |
 | Gi afimu, igli. | Eu estou bem, obrigado. |
 | La be? | E você? |
@@ -57,9 +57,9 @@
 
 | ikoki | Português |
 |---|---|
-| Ahi! Bem kohu gi ke? | Olá! Qual é o seu nome? |
-| Ahi! Bam kohu gi Lara. La be? | Olá! Meu nome é Lara. E você? |
-| Bam kohu gi Tomi. Gi iki? | Meu nome é Tomi. Como você está? |
+| Ahi! Bem kohi gi ke? | Olá! Qual é o seu nome? |
+| Ahi! Bam kohi gi Lara. La be? | Olá! Meu nome é Lara. E você? |
+| Bam kohi gi Tomi. Gi iki? | Meu nome é Tomi. Como você está? |
 | Gi afimu, igli. La be? | Eu estou bem, obrigada. E você? |
 | Gi afimu. Iha, Lara! | Eu estou bem. Tchau, Lara! |
 | Iha! | Tchau! |
@@ -76,7 +76,7 @@ Diga em ikoki, depois abra as respostas.
 <details><summary>Respostas</summary>
 
 - Afimu tine!
-- Bam kohu gi …
+- Bam kohi gi …
 - Gi iki?
 - Igli. Iha!
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -21,7 +21,7 @@ _バージョン0.056a_
 | **A** | *asa* 無限の | *ase* 近づける | *asi* 入る | *aso* 追い越す | *asu* 開ける |
 | **E** | *esa* 遠ざける | *ese* 間 | *esi* 覆う | *eso* 伸ばす | *esu* 広くする |
 | **I** | *isa* 出る | *ise* 覆いを取る | *isi* 区切る | *iso* 含める | *isu* 満たす |
-| **O** | *osa* 限界から引き返す | *ose* 縮む | *osi* 除外する | *oso* 境目 | *osu* 合わせる |
+| **O** | *osa* 限界から引き返す | *ose* 縮む | *osi* 除外する | *dufo* 境目 | *osu* 合わせる |
 | **U** | *usa* 閉める | *use* 狭くする | *usi* 空にする | *uso* 分ける | *usu* 縁 |
 
 ## 抽象的な動詞
@@ -40,13 +40,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sapa* 水素 | *sape* 酸素 | *sapi* 元素 | *sapo* 炭素 |  |
-| **E** | *sepa* ビタミン | *sepe* たんぱく質 | *sepi* 物質（化学） | *sepo* 酸 | *sepu* 毒 |
-| **I** |  |  | *sipi* 燃料 |  | *sipu* 炭 |
+| **A** | *sapa* 水素 | *sape* 酸素 | *sapi* 元素 | *sapo* 炭、石炭 | *sapu* 炭素 |
+| **E** | *sepa* 毒 | *sepe* たんぱく質 | *sepi* 物質（化学） | *sepo* 酸 |  |
+| **I** | *sipa* ビタミン | *sipe* 円 | *sipi* 燃料 |  |  |
 | **O** | *sopa* 核融合 | *sope* 核分裂 | *sopi* 化学反応 | *sopo* 酸化 | *sopu* 腐食 |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sapesi* オゾン、*sepuri* さそり、*sepusi* 農薬、*sepuvi* 毒を盛る、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
+**もっと長い単語：** *sapesi* オゾン、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
 
 ## S-T：力と波
 
@@ -68,13 +68,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saka* 連続ドラマ | *sake* 映画館 | *saki* 映画 | *sako* 撮影する | *saku* 俳優 |
-| **E** |  | *seke* 画面 | *seki* 動画 |  |  |
-| **I** |  | *sike* 鏡 | *siki* 画像 | *siko* 彫る | *siku* 彫刻家 |
-| **O** |  |  | *soki* 絵 | *soko* 絵をかく | *soku* イラストレーター |
-| **U** |  |  | *suki* 写真 | *suko* 写真をとる | *suku* 写真家 |
+| **A** | *saka* 連続ドラマ、シリーズ | *sake* 映画館 | *saki* 動画 | *sako* 撮影する | *saku* 俳優 |
+| **E** |  |  | *seki* 絵、イラスト | *seko* 写真をとる |  |
+| **I** |  | *sike* 写真 | *siki* 画像、像 | *siko* 彫る | *siku* 彫刻家 |
+| **O** | *soka* 鏡 | *soke* イラストレーター |  | *soko* 絵をかく | *soku* 映画 |
+| **U** |  |  |  | *suko* 画面 | *suku* 写真家 |
 
-**もっと長い単語：** *sakibi* 映画監督、*sakihi* ドキュメンタリー、*sakisu* 予告編、*sakubu* エキストラ、*sekesa* プロジェクター、*sekesu* ピクセル、*sokivu* 落書きする、落書き、*sukisi* 写真立て。
+**もっと長い単語：** *sakubu* エキストラ、*sekivu* 落書きする、落書き、*sikesi* 写真立て、*sokubi* 映画監督、*sokuhi* ドキュメンタリー、*sokusu* 予告編、*sukosa* プロジェクター、*sukosu* ピクセル。
 
 ## S-B：物理
 
@@ -85,6 +85,7 @@ _バージョン0.056a_
 | **A** | *saba* 宇宙論 | *sabe* 相対性理論 | *sabi* 物理理論 | *sabo* 熱力学 | *sabu* 量子力学 |
 | **E** | *seba* 重ね合わせ（量子の） | *sebe* 量子もつれ | *sebi* 量子状態 |  | *sebu* 波動関数の収縮 |
 | **I** | *siba* 反射（光の） | *sibe* 屈折 | *sibi* 光学 | *sibo* 回折 | *sibu* 吸収（光の） |
+| **U** |  | *sube* へり |  |  |  |
 
 **もっと長い単語：** *sibavi* 光を反射する。
 
@@ -106,9 +107,9 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saga* 固体 | *sage* ペースト状の | *sagi* 物質の状態 | *sago* 液体 | *sagu* 気体 |
+| **A** | *saga* 固体 | *sage* ペースト状の | *sagi* 物質の状態 | *sago* 液体 |  |
 | **E** | *sega* 沸騰 | *sege* 融解 | *segi* 温度 | *sego* 冷却 | *segu* 凍結 |
-| **I** | *siga* 仕事率（物理） | *sige* 放射 | *sigi* エネルギー |  | *sigu* 慣性 |
+| **I** | *siga* 仕事率（物理） | *sige* 放射、放射線 | *sigi* エネルギー | *sigo* 気体 | *sigu* 慣性 |
 | **U** | *suga* 分子 | *suge* 原子 | *sugi* 粒子 |  |  |
 
 ## S-V：美術
@@ -117,12 +118,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* 彫刻 | *save* 絵画 | *savi* 視覚芸術 | *savo* 版画 | *savu* コラージュ |
-| **E** | *seva* アニメ | *seve* カートゥーン（西洋アニメ） | *sevi* コミック | *sevo* 漫画 | *sevu* 四コマなどの短い漫画 |
-| **I** | *siva* コスプレ | *sive* ファンアート | *sivi* 二次創作 | *sivo* 二次創作小説 | *sivu* ミーム（ネットの） |
+| **A** | *sava* 彫刻 |  | *savi* 視覚芸術 | *savo* 版画 | *savu* コラージュ |
+| **E** | *seva* アニメ | *seve* カートゥーン（西洋アニメ） | *sevi* コミック | *sevo* 漫画 | *sevu* 絵画 |
+| **I** | *siva* コスプレ | *sive* ファンアート | *sivi* 二次創作、同人 | *sivo* 二次創作小説 | *sivu* ミーム（ネットの） |
 | **O** | *sova* 彫刻する | *sove* 絵を描く（絵の具で） | *sovi* 芸術をする | *sovo* 版画を彫る | *sovu* コラージュを作る |
+| **U** |  |  |  |  | *suvu* 四コマなどの短い漫画 |
 
-**もっと長い単語：** *savedi* イーゼル。
+**もっと長い単語：** *sevudi* イーゼル。
 
 
 ## S-S：幾何学
@@ -131,13 +133,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sasa* 球 | *sase* 立方体 | *sasi* 図形 | *saso* ピラミッド | *sasu* 円錐 |
-| **E** | *sesa* 長方形 | *sese* ひし形 | *sesi* 多角形 | *seso* 三角形 | *sesu* 四角 |
-| **I** | *sisa* 直線 |  | *sisi* 線 | *siso* 曲線 | *sisu* 楕円 |
-| **O** |  |  | *sosi* 角 |  |  |
+| **A** | *sasa* 球 | *sase* 線 | *sasi* 図形 | *saso* ピラミッド、角錐 | *sasu* 円錐 |
+| **E** | *sesa* 三角形 | *sese* ひし形 | *sesi* 多角形 | *seso* 長方形 | *sesu* 四角、正方形 |
+| **I** | *sisa* 直線 |  |  | *siso* 曲線 | *sisu* 楕円 |
+| **O** |  | *sose* 立方体 | *sosi* 角、角度 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *sisiva* ベクトル、*sisivi* 下線を引く。
+**もっと長い単語：** *saseva* ベクトル、*sasevi* 下線を引く。
 
 ## S-F：色
 
@@ -171,9 +173,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sada* 先 | *sade* 層 | *sadi* 軸 | *sado* 側面 | *sadu* 基礎（建物の） |
-| **E** | *seda* 城壁 | *sede* ダム | *sedi* 障害物 | *sedo* 柵 |  |
+| **A** |  | *sade* 層 | *sadi* 軸 | *sado* 側面、横 | *sadu* 基礎（建物の） |
+| **E** | *seda* 城壁 | *sede* ダム、堤防 | *sedi* 障害物、仕切り | *sedo* 柵、フェンス |  |
 | **I** | *sida* 砕石 |  | *sidi* アスファルト |  | *sidu* 石灰 |
+| **O** |  |  | *sodi* 先、端 |  |  |
 
 ## S-L：作曲と構成
 
@@ -205,7 +208,7 @@ _バージョン0.056a_
 |---|---|---|---|---|---|
 | **A** | *saya* サイン（正弦） |  | *sayi* 三角法 |  | *sayu* コサイン（余弦） |
 | **E** |  |  | *seyi* タンジェント（正接） |  |  |
-| **I** | *siya* 円 | *siye* 直径 | *siyi* 弧 | *siyo* 半径 | *siyu* 円の中心 |
+| **I** | *siya* 円周 | *siye* 直径 | *siyi* 弧 | *siyo* 半径 | *siyu* 円の中心 |
 | **O** | *soya* 四次元 | *soye* 三次元空間 | *soyi* 次元 | *soyo* 平面 | *soyu* 点（幾何） |
 | **U** | *suya* 正三角形 |  | *suyi* 二等辺三角形 |  | *suyu* 不等辺三角形 |
 

@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/foreign-integration.md) · [Português](../../pt/dicionario/foreign-integration.md) · [Español](../../es/dicionario/foreign-integration.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 ## 人
 
@@ -24,7 +24,7 @@ _バージョン0.056a_
 ## 人々、言語、信仰
 
 - 国や出身は、*pa* と名前です：*pa Italia*、イタリアの。
-- 言語は、*koha pa* と名前です：*koha pa Yapani*、日本語。
+- 言語は、*kihe pa* と名前です：*kihe pa Yapani*、日本語。
 - ある信仰を持つ人々も、同じ規則です。
 
 ## 辞書にある名前
@@ -96,7 +96,7 @@ _バージョン0.056a_
 | *tra Uruguai* | ウルグアイ |
 | *tra Venezuela* | ベネズエラ |
 | *tra Vietana* | ベトナム |
-| *tra kona* | ウィッカ |
+| *tra kane* | ウィッカ |
 | *tra Dolari* | ドル |
 | *tra Euro* | ユーロ |
 | *tra Heali* | レアル（ブラジルの通貨） |

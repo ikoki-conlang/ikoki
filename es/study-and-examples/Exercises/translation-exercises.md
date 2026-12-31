@@ -8,16 +8,16 @@ Muchas veces hay más de una buena respuesta. Estas son las que se usan en los t
 
 ## Desde el Ikoki
 
-1. *Bi evu pi diya.*
-2. *To uda vofi su diya.*
-3. *Domu gi ki?*
-4. *Gami to ita.*
+1. *Bi evu pi diye.*
+2. *To uda vofi su diye.*
+3. *Dime gi ki?*
+4. *Gemi to ita.*
 5. *Vedo to iga ada.*
 6. *Atizu ba evu.*
 7. *Abo emu lumo.*
 8. *Ba ire, ko gi uriga.*
-9. *Prosi gi aditu.*
-10. *Pili gi afimu.*
+9. *Proxa gi aditu.*
+10. *Pilo gi afimu.*
 
 <details><summary>Respuestas</summary>
 
@@ -50,14 +50,14 @@ Muchas veces hay más de una buena respuesta. Estas son las que se usan en los t
 <details><summary>Respuestas</summary>
 
 1. *Tizi bi gi urima.*
-2. *Abo bavu pi prisidi.*
+2. *Abo bavu pi presidi.*
 3. *Ba gi ada.*
-4. *To bri bem bilo pi davo uzita.*
+4. *To bri bem bulo pi devi uzita.*
 5. *Da gi ahiru.*
-6. *Ba ode vide.*
+6. *Ba ode vido.*
 7. *Uku kre epibo?*
-8. *Ope xe pi dubo.*
+8. *Ope xe pi debo.*
 9. *Uku be gi afimu?*
-10. *Ope xo uta deva.*
+10. *Ope xo uta dovu.*
 
 </details>

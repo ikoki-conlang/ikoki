@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,18 +40,31 @@ _Version 0.056a_
 | *aidi* | to reach | *idia* | to fall short of |
 | *aidu* | to attract | *udia* | to repel |
 
+## D-F: Forest, border and tower
+
+Place and comparison.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** |  |  |  |  | *defu* tower |
+| **O** | *dofa* forest |  |  |  |  |
+| **U** |  |  |  | *dufo* border, threshold |  |
+
+**Longer words:** *dofara* werewolf, *dofare* jaguar, *dofaru* coyote, *dufodi* customs, *dufovi* to limit.
+
 ## D-P: Shops and work: where people buy, make and eat
 
 Place and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* shopping mall | *dape* supermarket | *dapi* market | *dapo* store | *dapu* kiosk |
-| **E** | *depa* power plant | *depe* factory | *depi* workplace | *depo* workshop |  |
-| **I** | *dipa* pharmacy | *dipe* bakery | *dipi* grocery store | *dipo* pastry shop | *dipu* butcher shop |
-| **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* bar |
+| **A** | *dapa* shopping mall | *dape* supermarket | *dapi* workplace |  | *dapu* kiosk |
+| **E** | *depa* power plant |  | *depi* store, shop | *depo* workshop |  |
+| **I** | *dipa* pharmacy | *dipe* bakery | *dipi* grocery store | *dipo* outer wall | *dipu* butcher shop |
+| **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* market, fair |
+| **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapisi* establishment, *dapusi* stand, *dipebi* baker, *dipobi* pastry chef, *dipubi* butcher.
+**Longer words:** *dapusi* stand, *dipebi* baker, *dipubi* butcher, *dopusi* establishment, *dupabi* pastry chef, *dupebi* manufacturer, maker.
 
 ## D-K: School: the places
 
@@ -59,10 +72,10 @@ Place and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daka* university | *dake* college | *daki* school | *dako* kindergarten | *daku* daycare |
-| **I** | *dika* campus | *dike* auditorium | *diki* laboratory | *diko* studio | *diku* booth |
+| **A** | *daka* university | *dake* college |  | *dako* school | *daku* daycare |
+| **I** | *dika* campus | *dike* auditorium | *diki* laboratory | *diko* studio | *diku* booth, cabin |
 
-**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakihi* enrollment, *dakiva* school dropout.
+**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobu* junior student, freshman, *dakohi* enrollment, *dakohivi* to enroll, *dakova* school dropout.
 
 ## D-B: City and territory
 
@@ -70,13 +83,13 @@ Place and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daba* world | *dabe* continent | *dabi* territory |  | *dabu* island |
-| **E** | *deba* country |  | *debi* state |  |  |
-| **I** | *diba* capital |  | *dibi* city | *dibo* town | *dibu* neighborhood |
-| **O** | *doba* park |  |  | *dobo* square |  |
-| **U** | *duba* block | *dube* plot of land | *dubi* backyard | *dubo* corner | *dubu* parking space |
+| **A** |  | *dabe* country | *dabi* territory |  |  |
+| **E** | *deba* world | *debe* continent | *debi* state | *debo* corner (street) |  |
+| **I** | *diba* capital (city) |  |  | *dibo* town | *dibu* neighborhood |
+| **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
+| **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabuda* archipelago, *dibidu* outskirts, *dibudu* slum, *dubodi* intersection, crossroads, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *debodi* intersection, crossroads, *dibudu* slum, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -84,11 +97,13 @@ Place and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dama* palace | *dame* castle | *dami* residence | *damo* apartment | *damu* hut |
-| **E** | *dema* hotel | *deme* inn | *demi* lodging | *demo* shelter | *demu* shack |
-| **O** | *doma* hall |  | *domi* chamber | *domo* room | *domu* bathroom |
+| **A** | *dama* palace | *dame* lounge | *dami* residence | *damo* apartment | *damu* hut, cabin |
+| **E** |  | *deme* inn | *demi* lodging | *demo* shelter | *demu* hotel |
+| **I** |  | *dime* bathroom | *dimi* chamber, any room (of a house) |  | *dimu* shack |
+| **O** | *doma* hall, main room |  | *domi* castle |  |  |
+| **U** |  |  |  | *dumo* room, bedroom |  |
 
-**Longer words:** *damosi* condominium, *domusi* toilet bowl.
+**Longer words:** *damosi* condominium, *dimesi* toilet bowl.
 
 ## D-G: Sports venues
 
@@ -96,12 +111,21 @@ Place and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daga* stadium | *dage* gymnasium | *dagi* court | *dago* gym | *dagu* swimming pool |
-| **E** | *dega* gate |  | *degi* lock | *dego* doorknob | *degu* hinge |
+| **A** | *daga* stadium | *dage* swimming pool | *dagi* court (sports) | *dago* gym |  |
+| **E** | *dega* roof | *dege* gymnasium | *degi* lock | *dego* doorknob | *degu* hinge |
 | **I** | *diga* bolt |  | *digi* padlock |  | *digu* latch |
 | **O** | *doga* stained glass |  | *dogi* curtain |  | *dogu* skylight |
+| **U** | *duga* gate |  |  |  |  |
 
-**Longer words:** *dogise* window blind, blinds.
+**Longer words:** *degari* tortoise, *degasu* eaves, *dogise* window blind, blinds.
+
+## D-T: The window
+
+Place and time.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  |  | *dato* window |  |
 
 ## D-V: Roads
 
@@ -109,11 +133,12 @@ Place and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dava* highway | *dave* avenue | *davi* way | *davo* street | *davu* alley |
-| **E** | *deva* bridge | *deve* tunnel | *devi* sidewalk | *devo* trail | *devu* speed bump |
+| **A** | *dava* highway | *dave* way, road, path | *davi* sidewalk |  | *davu* alley |
+| **E** |  | *deve* tunnel | *devi* street | *devo* trail | *devu* speed bump |
 | **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
+| **O** |  |  |  |  | *dovu* bridge |
 
-**Longer words:** *davidu* road shoulder, *divuvi* to block.
+**Longer words:** *davedu* road shoulder, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -121,12 +146,13 @@ Place and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dara* universe | *dare* sun | *dari* sky | *daro* moon |  |
-| **E** | *dera* herb |  | *deri* seedling |  | *deru* weed |
-| **I** | *dira* forest | *dire* tree | *diri* nature | *diro* branch | *diru* leaf |
-| **U** | *dura* sea | *dure* river | *duri* lake | *duro* stream | *duru* puddle |
+| **A** | *dara* universe |  |  | *daro* moon | *daru* weed |
+| **E** | *dera* herb |  | *deri* seedling |  | *deru* river |
+| **I** |  | *dire* tree | *diri* nature | *diro* branch |  |
+| **O** | *dora* sky |  | *dori* leaf |  |  |
+| **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *dareri* St. John's wort, *dareru* chamomile, *dirara* werewolf, *dirare* jaguar, *diraru* coyote, *direbi* druid, *direri* orchid, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *diruri* fern, *diruro* clover, *diruru* caterpillar, *duraba* admiral, *durabu* pirate, *durahi* seashell, *durara* octopus, *durare* lobster, *durari* jellyfish, *duraru* starfish, *durava* navy, *durera* hippopotamus, *dureri* capybara, *dureru* otter, *durori* trout.
+**Longer words:** *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direri* orchid, *direvavo* ax, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dureri* St. John's wort, *dureru* chamomile, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -134,13 +160,13 @@ Place and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dasa* roof | *dase* ceiling | *dasi* wall |  | *dasu* floor |
-| **E** | *desa* tower | *dese* attic | *desi* floor | *deso* mezzanine | *desu* basement |
-| **I** | *disa* building |  | *disi* house |  |  |
-| **O** | *dosa* bed | *dose* sofa | *dosi* table | *doso* chair | *dosu* stool |
-| **U** | *dusa* corridor | *duse* stairs | *dusi* door | *duso* window | *dusu* step |
+| **A** |  | *dase* ceiling | *dasi* floor (story of a building) | *daso* chair | *dasu* stool, bench |
+| **E** |  | *dese* attic | *desi* door | *deso* mezzanine | *desu* basement |
+| **I** | *disa* building |  |  | *diso* house, home |  |
+| **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
+| **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasari* tortoise, *dasasu* eaves, *dasihi* graffiti, *dasiru* gecko, *dasudi* flooring, *dasuru* mole, *dasuse* rug, *dasuvi* to sweep, *disasa* skyscraper, *disibi* butler, *disisi* piece of furniture, *dosasa* bunk bed, *dosesu* armchair, *dosisa* tablecloth, *dosise* placemat, *dosisi* napkin, *dososa* throne, *dososu* saddle, *dusedi* scaffold, *dusesa* staircase, *duseso* spiral staircase, *duside* doorway, *dusidi* porch, *dusidu* balcony.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disopabe* beam, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -148,12 +174,13 @@ Place and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daha* senate | *dahe* chamber | *dahi* assembly |  |  |
-| **E** | *deha* ministry | *dehe* secretariat | *dehi* institution | *deho* department | *dehu* agency |
-| **I** | *diha* barracks | *dihe* police station | *dihi* station |  | *dihu* cell |
-| **U** | *duha* bank | *duhe* notary's office |  |  | *duhu* counter |
+| **A** | *daha* senate | *dahe* chamber (of deputies) | *dahi* assembly |  |  |
+| **E** | *deha* ministry | *dehe* secretariat | *dehi* institution, public agency | *deho* department | *dehu* agency |
+| **I** | *diha* barracks | *dihe* police station | *dihi* station, post | *diho* wall | *dihu* cell (prison) |
+| **O** |  | *dohe* notary's office |  |  |  |
+| **U** | *duha* bank | *duhe* sea |  |  | *duhu* counter, ticket window |
 
-**Longer words:** *dehabi* minister, *dehisi* institute, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine.
+**Longer words:** *dehabi* minister, *dehisi* institute, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy.
 
 ## D-N: Completeness
 
@@ -182,12 +209,13 @@ Place and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dala* top | *dale* surface | *dali* middle | *dalo* base | *dalu* bottom |
-| **E** | *dela* distance |  | *deli* position | *delo* vicinity |  |
-| **I** | *dila* environment | *dile* area | *dili* place | *dilo* corner | *dilu* exact point |
-| **O** | *dola* front |  | *doli* side |  | *dolu* back |
+| **A** | *dala* top, peak | *dale* surface | *dali* middle | *dalo* base | *dalu* bottom |
+| **E** | *dela* side |  | *deli* position | *delo* vicinity |  |
+| **I** | *dila* environment, surroundings | *dile* area, zone | *dili* place | *dilo* corner | *dilu* exact point |
+| **O** | *dola* front |  |  |  | *dolu* back (reverse side) |
+| **U** | *dula* distance |  |  |  |  |
 
-**Longer words:** *dilihi* coordinate, *dilivi* to locate, *doliri* crab.
+**Longer words:** *delari* crab, *dilihi* coordinate, *dilivi* to locate.
 
 ## D-X: Farm
 
@@ -196,8 +224,9 @@ Place and side.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daxa* ranch | *daxe* farm | *daxi* rural property | *daxo* small farm | *daxu* crop field |
-| **I** | *dixa* pasture | *dixe* corral | *dixi* stable | *dixo* pigsty | *dixu* chicken coop |
+| **I** | *dixa* pasture | *dixe* corral | *dixi* stable (for horses) | *dixo* pigsty | *dixu* chicken coop |
 | **O** | *doxa* silo | *doxe* barn |  |  |  |
+| **U** |  |  |  | *duxo* lake |  |
 
 **Longer words:** *daxabi* gaucho.
 
@@ -207,11 +236,12 @@ Place and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daya* earthquake | *daye* fire | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
-| **E** | *deya* rescue | *deye* aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
-| **I** | *diya* hospital | *diye* emergency room | *diyi* clinic | *diyo* doctor's office |  |
+| **A** | *daya* earthquake | *daye* fire (blaze) | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
+| **E** | *deya* rescue | *deye* aid, first aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
+| **I** |  | *diye* hospital | *diyi* clinic | *diyo* doctor's office |  |
+| **O** | *doya* table | *doye* emergency room |  |  |  |
 
-**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into.
+**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into, *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
 
 ## D-Z: Destiny of the soul
 

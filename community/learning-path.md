@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/community/learning-path.md) · [Español](../es/community/learning-path.md) · [日本語](../ja/community/learning-path.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 New here? Take the [ten lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
 
@@ -12,7 +12,7 @@ New here? Take the [ten lessons](../study-and-examples/lessons/README.md) first.
 
 Read [phonology](../docs/02-phonology.md). Practice R, X, Y and the pause between words.
 
-**You are ready when** you can read *Prase gi zes dosi* aloud without stopping to think about a letter.
+**You are ready when** you can read *Proyu gi zes doya* aloud without stopping to think about a letter.
 
 ### Step 2. The three ideas
 

@@ -6,13 +6,13 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-ja.svg" alt="翻訳機をひらく" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
 </p>
 
-すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.056a/Ikoki.0.056a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
+すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.057a/Ikoki.0.057a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
 
-**バージョン0.056a** · 辞書8,650語 · パブリックドメイン
+**バージョン0.057a** · 辞書8,657語 · パブリックドメイン
 
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 
@@ -48,8 +48,8 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 |---|---|---|
 | Ba gle be. | バ グれ ベ | 私はあなたが好きです。 |
 | Bam disi gi anisu. | バム ディスィ ギ アニス | 私の家は大きいです。 |
-| Uzita to bavu prase. | ウズィタ ト バヴ プラセ | 昨日、パンを食べました。 |
-| Uku mi pruse? | ウク ミ プルセ | コーヒーがほしいですか。 |
+| Uzita to bavu proyu. | ウズィタ ト バヴ プラセ | 昨日、パンを食べました。 |
+| Uku mi priso? | ウク ミ プルセ | コーヒーがほしいですか。 |
 | Hu ake. | ホゥ アケ | 知りません。 |
 
 語順は「だれが・する・何を」です。日本語の「は」「が」「を」にあたることばはありません。話の流れでわかることは、日本語と同じように省略できます。

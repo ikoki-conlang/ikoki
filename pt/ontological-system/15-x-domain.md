@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,7 +50,8 @@ Lado e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xaka* bandeira | *xake* faixa | *xaki* cartaz | *xako* crachá | *xaku* adesivo |
+| **A** |  | *xake* faixa | *xaki* cartaz | *xako* bandeira | *xaku* adesivo |
+| **E** |  |  |  | *xeko* crachá |  |
 | **I** |  |  | *xiki* questão |  |  |
 
 ## X-V: Movimento e rodas
@@ -60,10 +61,10 @@ Lado e fazer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *xava* progresso |  | *xavi* deslocamento | *xavo* retorno | *xavu* retirada |
-| **E** | *xeva* rumo |  | *xevi* direção, para onde se vai |  |  |
-| **I** | *xiva* tráfego, trânsito |  | *xivi* transporte |  | *xivu* carona |
+| **E** | *xeva* flecha, seta | *xeve* rumo | *xevi* direção, para onde se vai |  |  |
+| **I** | *xiva* tráfego, trânsito |  | *xivi* transporte | *xivo* roda | *xivu* carona |
 | **O** | *xova* polia | *xove* correia | *xovi* transmissão | *xovo* rolamento | *xovu* engrenagem |
-| **U** | *xuva* mola | *xuve* roda | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
+| **U** | *xuva* mola |  | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
 
 **Palavras maiores:** *xevihi* bússola, *xiviri* burro, o animal, *xivivi* transportar, *xuvovi* derrapar.
 

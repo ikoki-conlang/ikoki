@@ -20,13 +20,13 @@
 | *gi* | ～です、～である |
 | *bam* | 私の |
 | *bem* | あなたの |
-| *kohu* | 名前 |
+| *kohi* | 名前 |
 | *ke* | 何、もの |
 | *iki* | どうやって |
 | *la* | と、そして、～も |
 | *afimu* | 良い、よく |
-| *tine* | 朝 |
-| *tinu* | 夜 |
+| *tone* | 朝 |
+| *eto* | 夜 |
 
 ## しくみ
 
@@ -36,18 +36,18 @@
 
 **一つの単語を逆から読む。** *ahi* は「こんにちは」。逆から読むと *iha*、「さようなら」です。この鏡は、いつも出てきます。
 
-**形は変わりません。** *gi* は「です」「である」「います」のどれにもなります。語順は日本語と違い、「主語 → 動詞 → 残り」です。質問の言葉は、答えが来る場所に置きます：*Bem kohu gi ke?* は、順に「あなたの・名前・です・何？」。
+**形は変わりません。** *gi* は「です」「である」「います」のどれにもなります。語順は日本語と違い、「主語 → 動詞 → 残り」です。質問の言葉は、答えが来る場所に置きます：*Bem kohi gi ke?* は、順に「あなたの・名前・です・何？」。
 
 ## 声に出して読む
 
 | ikoki | 日本語 |
 |---|---|
 | Ahi! | こんにちは！ |
-| Afimu tine! | おはようございます！ |
-| Afimu tinu! | おやすみなさい！ |
+| Afimu tone! | おはようございます！ |
+| Afimu eto! | おやすみなさい！ |
 | Ba gi Lara. | 私はララです。 |
-| Bam kohu gi Lara. | 私の名前はララです。 |
-| Bem kohu gi ke? | あなたの名前は何ですか？ |
+| Bam kohi gi Lara. | 私の名前はララです。 |
+| Bem kohi gi ke? | あなたの名前は何ですか？ |
 | Gi iki? | 調子はどうですか？ |
 | Gi afimu, igli. | 元気です、ありがとう。 |
 | La be? | あなたは？ |
@@ -57,9 +57,9 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Ahi! Bem kohu gi ke? | こんにちは！あなたの名前は何ですか？ |
-| Ahi! Bam kohu gi Lara. La be? | こんにちは！私の名前はララです。あなたは？ |
-| Bam kohu gi Tomi. Gi iki? | 私の名前はトミです。元気ですか？ |
+| Ahi! Bem kohi gi ke? | こんにちは！あなたの名前は何ですか？ |
+| Ahi! Bam kohi gi Lara. La be? | こんにちは！私の名前はララです。あなたは？ |
+| Bam kohi gi Tomi. Gi iki? | 私の名前はトミです。元気ですか？ |
 | Gi afimu, igli. La be? | 元気です、ありがとう。あなたは？ |
 | Gi afimu. Iha, Lara! | 元気です。さようなら、ララ！ |
 | Iha! | さようなら！ |
@@ -76,7 +76,7 @@ ikokiで言ってから、答えを開いてください。
 <details><summary>答え</summary>
 
 - Afimu tine!
-- Bam kohu gi …
+- Bam kohi gi …
 - Gi iki?
 - Igli. Iha!
 

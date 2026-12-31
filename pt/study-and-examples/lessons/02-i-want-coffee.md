@@ -15,25 +15,25 @@
 | *lu* | ou |
 | *po* | com |
 | *pe* | sem |
-| *pili* | água |
-| *pruse* | café |
+| *pilo* | água |
+| *priso* | café |
 | *prusu* | chá |
-| *pruso* | leite |
-| *prase* | pão |
-| *prisi* | comida |
+| *pruse* | leite |
+| *proyu* | pão |
+| *presi* | comida |
 | *buhi* | beber |
 | *bavu* | comer |
 | *emo* | pedir |
 
 ## Como funciona
 
-**Deixe de fora o que é óbvio.** Uma afirmação sem pessoa é sobre mim: *Mi pruse*, eu quero café. Uma pergunta sem pessoa é sobre você: *Uku mi pruse?*, você quer café?
+**Deixe de fora o que é óbvio.** Uma afirmação sem pessoa é sobre mim: *Mi priso*, eu quero café. Uma pergunta sem pessoa é sobre você: *Uku mi priso?*, você quer café?
 
 ***Uku* abre a pergunta de sim ou não.** O resto da frase fica igual.
 
 ***Hu* diz não para a palavra logo depois dele.** *Hu mi prusu*, eu não quero chá.
 
-**Uma ação sozinha é uma ordem:** *Bavu prase!*, coma pão! Por isso "eu como pão" guarda o *ba*: *Ba bavu prase.*
+**Uma ação sozinha é uma ordem:** *Bavu proyu!*, coma pão! Por isso "eu como pão" guarda o *ba*: *Ba bavu proyu.*
 
 *Emo* é pedir. No fim de um pedido, é "por favor".
 
@@ -41,27 +41,27 @@
 
 | ikoki | Português |
 |---|---|
-| Mi pruse. | Eu quero café. |
+| Mi priso. | Eu quero café. |
 | Hu mi prusu. | Eu não quero chá. |
-| Uku mi pili? | Você quer água? |
-| Uku mi pruse lu prusu? | Você quer café ou chá? |
-| Mi pruse po pruso. | Eu quero café com leite. |
-| Mi pruse pe pruso. | Eu quero café sem leite. |
-| Mi buhi pili. | Eu quero beber água. |
-| Ba bavu prase. | Eu como pão. |
-| Bavu prase! | Coma pão! |
-| Prisi gi afimu. | A comida está boa. |
+| Uku mi pilo? | Você quer água? |
+| Uku mi priso lu prusu? | Você quer café ou chá? |
+| Mi priso po pruse. | Eu quero café com leite. |
+| Mi priso pe pruse. | Eu quero café sem leite. |
+| Mi buhi pilo. | Eu quero beber água. |
+| Ba bavu proyu. | Eu como pão. |
+| Bavu proyu! | Coma pão! |
+| Presi gi afimu. | A comida está boa. |
 
 ## Uma conversa
 
 | ikoki | Português |
 |---|---|
 | Ahi! Mi ke? | Olá! O que você quer? |
-| Pruse, emo. | Café, por favor. |
-| Uku mi pruso? | Você quer leite? |
-| Hu, igli. Mi pruse pe pruso. | Não, obrigado. Eu quero café sem leite. |
+| Priso, emo. | Café, por favor. |
+| Uku mi pruse? | Você quer leite? |
+| Hu, igli. Mi priso pe pruse. | Não, obrigado. Eu quero café sem leite. |
 | Uku mi bavu? | Você quer comer? |
-| Ha. Mi prase. | Sim. Eu quero pão. |
+| Ha. Mi proyu. | Sim. Eu quero pão. |
 
 ## Sua vez
 
@@ -74,8 +74,8 @@ Diga em ikoki, depois abra as respostas.
 
 <details><summary>Respostas</summary>
 
-- Mi prusu po pruso.
-- Uku mi prase?
+- Mi prusu po pruse.
+- Uku mi proyu?
 - Hu mi bavu.
 - Pili, emo.
 

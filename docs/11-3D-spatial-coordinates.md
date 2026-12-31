@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/11-3D-spatial-coordinates.md) · [Español](../es/docs/11-3D-spatial-coordinates.md) · [日本語](../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## The three axes
 
@@ -16,7 +16,7 @@ Three consonants are the three directions of space. Each one is a scale from A t
 
 ## Position
 
-Alone, or before a thing, these words tell where the thing is: *dare gi ze*, the sun is high; *ze diro*, the high branch.
+Alone, or before a thing, these words tell where the thing is: *dure gi ze*, the sun is high; *ze diro*, the high branch.
 
 To place one thing in relation to another, add *-s*:
 
@@ -30,12 +30,12 @@ To place one thing in relation to another, add *-s*:
 
 | Ikoki | English |
 |---|---|
-| Prido gi zes dosi. | The cat is on the table. |
-| Kahe gi zos dosi. | The book is under the table. |
-| Vide gi yes disi. | The car is in front of the house. |
-| Pride gi yos dusi. | The dog is behind the door. |
+| Prixe gi zes doya. | The cat is on the table. |
+| Kahe gi zos doya. | The book is under the table. |
+| Vido gi yes diso. | The car is in front of the house. |
+| Prazo gi yos desi. | The dog is behind the door. |
 
-Left and right use *pa*, of: *xe pa dosi*, to the right of the table.
+Left and right use *pa*, of: *xe pa doya*, to the right of the table.
 
 ## Movement
 
@@ -89,9 +89,9 @@ In a sentence, the word is an action like any other:
 
 | Ikoki | English |
 |---|---|
-| Vide axu. | The car goes from the far right to the far left. |
-| Pradi to oxe pi dari. | The bird went from left to right in the sky. |
-| Tali uya. | The wind goes forward from the far back to the far front. |
+| Vido axu. | The car goes from the far right to the far left. |
+| Prado to oxe pi dora. | The bird went from left to right in the sky. |
+| Tilo uya. | The wind goes forward from the far back to the far front. |
 | Kahe to azu. | The book went down from the very top to the very bottom. |
 | Ope xe! | Turn right! |
 | Ixe, uta iye. | To the right, then straight ahead. |
@@ -115,14 +115,14 @@ With the axis after the vowel, the word tells where the thing comes from. It is 
 | *oz* | from below |
 | *uz* | from the very bottom |
 
-Before a thing, it tells which part of it: *ez dosi*, off the table, from on top of it. *Ix*, *iy* and *iz* are the center of each axis.
+Before a thing, it tells which part of it: *ez doya*, off the table, from on top of it. *Ix*, *iy* and *iz* are the center of each axis.
 
 | Ikoki | English |
 |---|---|
-| Gibi to ade ex. | The ball came from the right. |
-| Tali ade oy. | The wind comes from the back. |
-| Prido to izo ez dosi. | The cat came down off the table. |
-| Preki ade az. | The sound comes from the very top. |
+| Geba to ade ex. | The ball came from the right. |
+| Tilo ade oy. | The wind comes from the back. |
+| Prixe to izo ez doya. | The cat came down off the table. |
+| Preku ade az. | The sound comes from the very top. |
 
 ## Shapes and measures
 
@@ -165,11 +165,11 @@ Movement in 3D uses one word per axis, in the same order: *axu uya uza*, from ri
 | Ahi! Uku be gi tra Lara? | Hello! Are you Lara? |
 | Ha, ba gi tra Lara. Ahi! | Yes, I am Lara. Hello! |
 | Emo, asi. Mi eda ki? | Come in, please. Where do you want to go? |
-| Pu daki. Bam bolo gi pi daki. | To the school. My son is at school. |
+| Pu dako. Bam boli gi pi dako. | To the school. My son is at school. |
 | Abe te adi ko? | When will we arrive? |
-| Tuna uni. Davi gi amivu. | At two o'clock. The road is easy. |
-| Pi da davo, ixe. Uta, iye. | On this street, turn right. Then, go straight. |
-| Uku daki gi xo pa dobo? | Is the school to the left of the square? |
+| Tona uni. Dave gi amivu. | At two o'clock. The road is easy. |
+| Pi da devi, ixe. Uta, iye. | On this street, turn right. Then, go straight. |
+| Uku dako gi xo pa dobo? | Is the school to the left of the square? |
 | Ha. Iga ada! Oko name? | Yes. Stop here! How much is it? |
 | Duni ono. | Twenty-five. |
 | Ba akri dune. Irku ono. | I give thirty. Give five back. |

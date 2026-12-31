@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
-No word starts with R, so these words take a silent helper P: *prase* is R-S. See [phonology](../docs/02-phonology.md#what-never-happens).
+No word starts with R, so these words take a silent helper P: *proyu* is R-S. See [phonology](../docs/02-phonology.md#what-never-happens).
 
 ## Actions and relations
 
@@ -35,7 +35,7 @@ Life and matter.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prapa* agriculture | *prape* livestock farming | *prapi* cultivation | *prapo* fishing | *prapu* hunting |
-| **E** | *prepa* bull | *prepe* ox | *prepi* cattle | *prepo* calf |  |
+| **E** | *prepa* bull | *prepe* ox | *prepi* cattle | *prepo* calf | *prepu* snake |
 | **I** | *pripa* harvest |  | *pripi* crop, harvest yield |  | *pripu* sowing |
 | **O** | *propa* kale | *prope* cabbage | *propi* spinach | *propo* lettuce | *propu* arugula |
 | **U** | *prupa* eggplant | *prupe* bell pepper | *prupi* legume, vegetable | *prupo* cucumber | *prupu* beet |
@@ -48,13 +48,13 @@ Life and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prata* dragonfly | *prate* butterfly | *prati* bee | *prato* wasp | *pratu* mosquito |
-| **E** | *preta* grasshopper | *prete* beetle | *preti* ant | *preto* cricket | *pretu* flea |
-| **I** | *prita* cicada | *prite* cockroach | *priti* insect | *prito* fly |  |
-| **O** | *prota* frog, toad | *prote* spider | *proti* snail | *proto* earthworm, worm | *protu* louse |
-| **U** | *pruta* beaver | *prute* squirrel | *pruti* mouse, rat |  |  |
+| **A** | *prata* dragonfly |  | *prati* ant | *prato* wasp | *pratu* mosquito |
+| **E** | *preta* bee | *prete* beetle | *preti* mouse, rat | *preto* cricket | *pretu* flea |
+| **I** | *prita* cicada | *prite* spider | *priti* grasshopper | *prito* fly | *pritu* louse |
+| **O** | *prota* frog, toad | *prote* cockroach | *proti* snail | *proto* earthworm, worm | *protu* insect |
+| **U** | *pruta* beaver | *prute* squirrel |  | *pruto* butterfly |  |
 
-**Longer words:** *prateri* moth, *pratisi* beehive, *prativi* to buzz, *pretira* anteater, *pretivi* to tingle, *prititu* larva, *protaki* amphibian, *protedi* web (of a spider), *proteki* arachnid, *protiki* mollusk, *prutiki* rodent, *prutivi* to gnaw.
+**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protaki* amphibian, *protiki* mollusk, *protutu* larva, *prutori* moth.
 
 ## R-K: The five senses
 
@@ -62,13 +62,13 @@ Life and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *praki* texture |  |  |
-| **E** |  |  | *preki* sound |  | *preku* rustle |
-| **I** |  | *prike* color | *priki* appearance |  | *priku* shadow |
-| **O** |  |  | *proki* smell |  |  |
-| **U** | *pruka* spicy | *pruke* salty | *pruki* flavor | *pruko* sour | *pruku* bitter |
+| **A** | *praka* antibiotic | *prake* smell, scent | *praki* texture |  | *praku* rustle |
+| **E** |  |  |  | *preko* jam, jelly | *preku* sound |
+| **I** |  |  | *priki* appearance | *priko* color |  |
+| **O** |  |  | *proki* shadow, shade |  |  |
+| **U** | *pruka* spicy | *pruke* salty | *pruki* flavor, taste | *pruko* sour | *pruku* bitter |
 
-**Longer words:** *prekihi* rhyme, *prekuku* echo, *prikeri* macaw, *prikevi* to paint, *prokira* eucalyptus, *prokiri* opossum, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
+**Longer words:** *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
 
 ## R-B: Hygiene and beauty
 
@@ -76,11 +76,11 @@ Life and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praba* bath |  | *prabi* hygiene | *prabo* hairstyle | *prabu* makeup |
+| **A** | *praba* bath, shower |  | *prabi* hygiene | *prabo* hairstyle | *prabu* makeup |
 | **E** | *preba* towel | *prebe* brush | *prebi* soap | *prebo* comb |  |
-| **I** | *priba* bathtub | *pribe* shower | *pribi* sink | *pribo* faucet | *pribu* drain |
-| **O** | *proba* perfume | *probe* skin cream | *probi* cosmetic | *probo* lipstick | *probu* nail polish |
-| **U** | *pruba* massage | *prube* hair removal | *prubi* beauty treatment | *prubo* tattoo |  |
+| **I** | *priba* bathtub | *pribe* shower (fixture) | *pribi* sink | *pribo* pig | *pribu* drain |
+| **O** | *proba* perfume | *probe* skin cream, moisturizer | *probi* cosmetic | *probo* lipstick | *probu* nail polish |
+| **U** | *pruba* massage | *prube* hair removal | *prubi* beauty treatment | *prubo* tattoo | *prubu* faucet, tap |
 
 **Longer words:** *prabobi* hairdresser, *prabovi* to comb, *prabubi* makeup artist, *prabuvi* to put on makeup, *prebedu* bristle, *prebevi* to brush, *probubi* manicurist, *prubavi* to massage, *prubevi* to remove hair.
 
@@ -92,8 +92,8 @@ Life and feeling.
 |---|---|---|---|---|---|
 | **A** | *prama* honey | *prame* chocolate | *prami* treat, delicacy |  | *pramu* candy |
 | **E** | *prema* pizza | *preme* sandwich | *premi* savory snack | *premo* French fries | *premu* peanut |
-| **I** | *prima* ice cream | *prime* donut | *primi* sugar | *primo* lollipop | *primu* chewing gum, gum |
-| **O** | *proma* cachaça, sugarcane liquor | *prome* beer | *promi* soda, soft drink | *promo* juice |  |
+| **I** | *prima* ice cream | *prime* donut |  | *primo* lollipop | *primu* chewing gum, gum |
+| **O** | *proma* cachaça, sugarcane liquor | *prome* beer | *promi* soda, soft drink | *promo* juice | *promu* sugar |
 | **U** | *pruma* drug | *prume* alcohol | *prumi* addiction, vice | *prumo* cigarette |  |
 
 **Longer words:** *premesa* hamburger, *promasi* rum, *prumovi* to smoke.
@@ -105,12 +105,12 @@ Life and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praga* owl | *prage* falcon, hawk | *pragi* pigeon, dove | *prago* parrot | *pragu* sparrow |
-| **E** | *prega* bear | *prege* tiger | *pregi* lion | *prego* wolf | *pregu* fox |
-| **I** | *priga* elephant | *prige* giraffe | *prigi* deer | *prigo* rabbit |  |
-| **O** | *proga* gorilla | *proge* chimpanzee | *progi* monkey |  |  |
-| **U** | *pruga* whale | *pruge* dolphin | *prugi* seal (animal) | *prugo* penguin | *prugu* shrimp |
+| **E** |  | *prege* tiger | *pregi* sheep | *prego* wolf | *pregu* fox |
+| **I** | *priga* elephant | *prige* bear | *prigi* deer | *prigo* rabbit | *prigu* giraffe |
+| **O** | *proga* gorilla | *proge* chimpanzee |  | *progo* penguin | *progu* monkey |
+| **U** | *pruga* whale | *pruge* dolphin | *prugi* seal (animal) | *prugo* lion | *prugu* shrimp |
 
-**Longer words:** *pregeri* leopard, *pregivi* to roar, *pregovi* to howl, *preguru* weasel, ferret, *prigira* moose, elk, *prigiru* antelope, *progiki* primate, *prugaki* cetacean, *prugira* walrus, *pruguki* crustacean.
+**Longer words:** *pregeri* leopard, *pregito* ram, *pregitu* lamb, *pregovi* to howl, *preguru* weasel, ferret, *prigira* moose, elk, *prigiru* antelope, *proguki* primate, *prugaki* cetacean, *prugira* walrus, *prugovi* to roar, *pruguki* crustacean.
 
 ## R-V: Life itself
 
@@ -119,12 +119,12 @@ Life and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prava* existence |  | *pravi* condition |  | *pravu* extinction |
-| **E** | *preva* evolution | *preve* improvement | *previ* transformation | *prevo* worsening | *prevu* decay |
-| **I** | *priva* species | *prive* breed | *privi* creature | *privo* cell | *privu* gene |
+| **E** | *preva* evolution | *preve* improvement | *previ* transformation | *prevo* worsening | *prevu* decay, decline |
+| **I** | *priva* species | *prive* breed, race | *privi* creature | *privo* cell (biology) | *privu* gene |
 | **O** | *prova* natural selection | *prove* adaptation | *provi* heredity | *provo* mutation |  |
-| **U** | *pruva* kingdom | *pruve* family | *pruvi* taxonomy | *pruvo* genus | *pruvu* subspecies |
+| **U** | *pruva* kingdom (biology) | *pruve* horse | *pruvi* taxonomy | *pruvo* genus | *pruvu* subspecies |
 
-**Longer words:** *previvi* to transform, *provovi* to mutate.
+**Longer words:** *previvi* to transform, *provovi* to mutate, *pruveki* equine, *pruveta* mare, *pruvetu* foal, *pruveva* horseback riding, horse riding.
 
 ## R-R: Diseases
 
@@ -136,7 +136,7 @@ Life and life.
 | **E** | *prera* obesity | *prere* diabetes | *preri* metabolism | *prero* malnutrition | *preru* anemia |
 | **I** | *prira* sinusitis | *prire* tonsillitis | *priri* respiratory disease | *priro* bronchitis | *priru* pneumonia |
 | **O** | *prora* fracture | *prore* dislocation | *prori* injury | *proro* sprain | *proru* cramp |
-| **U** | *prura* parasite | *prure* fungus | *pruri* microbe | *pruro* bacteria | *pruru* virus |
+| **U** | *prura* parasite | *prure* fungus, mold | *pruri* microbe | *pruro* bacteria, bacterium |  |
 
 **Longer words:** *proravi* to fracture, *prorevi* to dislocate.
 
@@ -146,13 +146,13 @@ Life and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prasa* cake | *prase* bread | *prasi* pasta, dough | *praso* cookie, cracker |  |
-| **E** | *presa* lunch | *prese* dinner | *presi* meal | *preso* breakfast | *presu* appetizer, snack |
-| **I** | *prisa* banquet | *prise* snack | *prisi* food |  | *prisu* dessert, sweet |
-| **O** | *prosa* stew | *prose* salad | *prosi* soup | *proso* sauce | *prosu* broth |
-| **U** | *prusa* wine | *pruse* coffee | *prusi* drink, beverage | *pruso* milk | *prusu* tea |
+| **A** | *prasa* lunch |  | *prasi* pasta, dough | *praso* cookie, cracker |  |
+| **E** | *presa* cake | *prese* dinner | *presi* food | *preso* breakfast | *presu* appetizer, snack |
+| **I** | *prisa* banquet | *prise* snack | *prisi* meal | *priso* coffee | *prisu* dessert, sweet |
+| **O** | *prosa* stew | *prose* salad | *prosi* wine | *proso* sauce | *prosu* broth |
+| **U** |  | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* pancake, *prasesi* toaster, *prasivi* to knead, *presavi* to have lunch, *presevi* to have dinner, *presihi* menu, *presivi* to have a meal, *prisibi* cook, *prisidi* kitchen, *prisidu* pantry, *prisisu* animal feed, *prisivi* to feed, *prusasi* vinegar, *prusesi* coffee maker, *prusovi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -160,13 +160,13 @@ Life and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prafa* flour | *prafe* salt | *prafi* ingredient | *prafo* seasoning | *prafu* yeast |
-| **E** | *prefa* barbecue | *prefe* sausage | *prefi* meat | *prefo* ham | *prefu* bacon |
-| **I** | *prifa* beans | *prife* rice | *prifi* noodles | *prifo* egg | *prifu* lentil |
-| **O** | *profa* cheese | *profe* butter | *profi* dairy product | *profo* cream | *profu* yogurt |
-| **U** | *prufa* pie | *prufe* pudding | *prufi* recipe | *prufo* jam | *prufu* syrup |
+| **A** | *prafa* flour | *prafe* salt | *prafi* ingredient | *prafo* seasoning, spice | *prafu* yeast, baking powder |
+| **E** | *prefa* rice | *prefe* sausage |  | *prefo* ham | *prefu* bacon |
+| **I** | *prifa* bean, beans |  | *prifi* noodles, macaroni | *prifo* meat | *prifu* lentil |
+| **O** |  | *profe* butter | *profi* cheese | *profo* cream (dairy) | *profu* yogurt |
+| **U** | *prufa* pie | *prufe* pudding, flan | *prufi* recipe | *prufo* egg | *prufu* syrup |
 
-**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefavi* to grill, *prefisa* steak, *prefisu* meatball, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifori* quail, *prifosa* egg white, *prifosi* omelet, *prifosu* egg yolk, *prifovi* to lay eggs, to hatch eggs, *profasi* lasagna, *profasu* cream cheese, *proferi* avocado, *profosi* mayonnaise, *prufuri* maple.
+**Longer words:** *praferi* cod, *prafora* bay leaf, *prafori* cooking herbs, *praforu* oregano, *prafosu* clove, *prefasu* sushi, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifosa* steak, *prifosu* meatball, *proferi* avocado, *profisi* lasagna, *profisu* cream cheese, *profosi* mayonnaise, *prufori* quail, *prufosa* egg white, *prufosi* omelet, *prufosu* egg yolk, *prufovi* to lay eggs, to hatch eggs, *prufuri* maple.
 
 ## R-H: Feeling unwell
 
@@ -174,8 +174,8 @@ Life and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praha* seizure | *prahe* shortness of breath | *prahi* feeling unwell | *praho* dizziness | *prahu* chill |
-| **E** | *preha* ulcer |  | *prehi* indigestion | *preho* heartburn | *prehu* gas |
+| **A** | *praha* seizure | *prahe* shortness of breath | *prahi* feeling unwell, malaise | *praho* dizziness | *prahu* chill, shiver |
+| **E** | *preha* ulcer | *prehe* family (biology) | *prehi* indigestion | *preho* heartburn | *prehu* gas (in the belly) |
 | **I** | *priha* burn | *prihe* swelling | *prihi* rash | *priho* bruise | *prihu* scratch |
 | **O** | *proha* vomit | *prohe* diarrhea | *prohi* discharge | *proho* phlegm | *prohu* constipation |
 | **U** | *pruha* insomnia |  | *pruhi* sleep disorder |  | *pruhu* drowsiness |
@@ -188,13 +188,13 @@ Life and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prana* pineapple | *prane* coconut | *prani* fruit | *prano* mango | *pranu* peach |
-| **E** | *prena* banana | *prene* apple | *preni* orange (fruit) | *preno* lemon, lime | *prenu* grape |
-| **I** | *prina* corn | *prine* nut, walnut | *prini* grain | *prino* wheat | *prinu* oats |
+| **A** | *prana* pineapple | *prane* fruit |  | *prano* mango | *pranu* peach |
+| **E** | *prena* wheat | *prene* apple | *preni* orange (fruit) | *preno* lemon, lime | *prenu* grape |
+| **I** | *prina* banana | *prine* nut, walnut | *prini* grain | *prino* corn | *prinu* oats |
 | **O** | *prona* pumpkin, squash | *prone* tomato | *proni* leafy vegetable, greens | *prono* pepper, chili | *pronu* olive |
 | **U** | *pruna* cassava | *prune* potato | *pruni* carrot | *pruno* onion | *prunu* garlic |
 
-**Longer words:** *praneri* cashew, *pranidi* orchard, *pranihi* still life, *pranira* watermelon, *praniri* melon, *praniru* cherry, *pranisu* pit, stone (of fruit), *pranora* papaya, *pranuru* plum, *preneri* pear, *preniri* tangerine, *prenoki* citrus, *prenosi* lemonade, *prenudi* vineyard, *prenusu* raisin, *prinasu* popcorn, *prinera* chestnut, *prineri* almond, *prineru* hazelnut, *priniro* barley, *prinisi* cereal, *prinori* cumin, *pronaru* zucchini, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil, *pruneki* tuber, *prunesi* mashed potatoes, puree.
+**Longer words:** *pranedi* orchard, *pranehi* still life, *pranera* watermelon, *praneri* melon, *praneru* cherry, *pranesu* pit, stone (of fruit), *pranora* papaya, *pranuru* plum, *prenari* cumin, *preneri* pear, *preniri* tangerine, *prenoki* citrus, *prenosi* lemonade, *prenudi* vineyard, *prenusu* raisin, *prinera* chestnut, *prineri* almond, *prineru* hazelnut, *priniro* barley, *prinisi* cereal, *prinosu* popcorn, *pronaru* zucchini, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard, *pronusi* olive oil, *pruneki* tuber, *prunesi* mashed potatoes, puree.
 
 ## R-D: Familiar animals
 
@@ -202,13 +202,13 @@ Life and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prada* eagle | *prade* goose | *pradi* bird | *prado* duck | *pradu* chicken, hen |
-| **E** | *preda* cow | *prede* horse | *predi* sheep | *predo* pig | *predu* goat |
-| **I** |  | *pride* dog | *pridi* animal | *prido* cat | *pridu* hamster |
-| **O** | *proda* alligator, caiman | *prode* snake | *prodi* reptile | *prodo* turtle | *produ* lizard |
-| **U** | *pruda* shark | *prude* tuna | *prudi* fish | *prudo* salmon | *prudu* sardine |
+| **A** | *prada* eagle | *prade* goose | *pradi* dairy product | *prado* bird | *pradu* chicken, hen |
+| **E** |  | *prede* IV drip, serum |  | *predo* goat | *predu* cow |
+| **I** | *prida* barbecue |  |  |  | *pridu* hamster |
+| **O** | *proda* animal | *prode* tuna | *prodi* reptile | *prodo* turtle | *produ* lizard |
+| **U** | *pruda* shark | *prude* fish |  | *prudo* salmon | *prudu* sardine |
 
-**Longer words:** *pradidi* nest, *pradiki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predaki* bovine, *predavi* to moo, *predeki* equine, *predeta* mare, *predetu* foal, *predeva* horseback riding, *predito* ram, *preditu* lamb, *preduto* billy goat, *prideki* canine, canid, *pridevi* to bark, *prididi* zoo, *pridita* female, *pridito* male, *priditu* young animal, *pridivi* to raise animals, *pridoki* feline, *pridovi* to meow, *prudidi* aquarium.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodadi* zoo, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudedi* aquarium.
 
 ## R-L: Plants
 
@@ -216,13 +216,13 @@ Life and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prala* oak | *prale* palm tree | *prali* pine tree, pine | *pralo* bamboo | *pralu* bush |
-| **E** | *prela* sunflower | *prele* rose | *preli* flower | *prelo* lily | *prelu* daisy |
-| **I** | *prila* trunk | *prile* stem, stalk | *prili* plant | *prilo* bud, sprout | *prilu* thorn |
-| **O** | *prola* jungle | *prole* vegetable garden | *proli* garden | *prolo* grass |  |
-| **U** |  |  | *pruli* root |  | *prulu* seed |
+| **A** | *prala* oak | *prale* palm tree | *prali* pine tree, pine | *pralo* thorn | *pralu* bush |
+| **E** | *prela* sunflower | *prele* rose |  | *prelo* lily | *prelu* grass |
+| **I** | *prila* trunk | *prile* plant | *prili* stem, stalk | *prilo* bud, sprout | *prilu* daisy |
+| **O** | *prola* root | *prole* vegetable garden | *proli* flower | *prolo* bamboo |  |
+| **U** | *prula* jungle |  |  | *prulo* seed |  |
 
-**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *prelira* artichoke, *preliru* hummingbird, *prelisa* bouquet, *prelisi* petal, *prelisu* pollen, *prelivi* to bloom, *prelovi* to wither, *prilesi* basket, *prilidi* greenhouse, *prilidu* flowerpot, *prilori* asparagus, *prilovi* to sprout, *prilura* cactus, *priluru* blackberry, *prolidi* gazebo, *proliri* fig, *prolivi* to garden, gardening, *prolodi* lawn, *prolori* tall grass, *prolosi* hay, *proloso* straw, *prolovi* to weed, *pruliri* turnip, *pruliru* radish, *prulura* guava, *pruluri* strawberry, *pruluru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvi* to weed, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilori* asparagus, *prilovi* to sprout, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
 
 ## R-X: Medical care
 
@@ -230,13 +230,13 @@ Life and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praxa* transplant | *praxe* cesarean section | *praxi* medical procedure | *praxo* suture | *praxu* bandage |
-| **E** | *prexa* intensive care | *prexe* hospitalization | *prexi* medical care | *prexo* bed rest | *prexu* discharge |
-| **I** | *prixa* injection | *prixe* IV drip | *prixi* dose | *prixo* pill | *prixu* ointment |
-| **O** | *proxa* antibiotic | *proxe* anti-inflammatory | *proxi* active ingredient | *proxo* painkiller | *proxu* placebo |
+| **A** | *praxa* transplant | *praxe* cesarean section | *praxi* medical procedure | *praxo* suture, stitches | *praxu* bandage, dressing |
+| **E** | *prexa* intensive care, ICU | *prexe* hospitalization | *prexi* medical care | *prexo* bed rest | *prexu* discharge (from hospital) |
+| **I** | *prixa* injection | *prixe* cat | *prixi* dose | *prixo* pill, tablet | *prixu* ointment |
+| **O** | *proxa* soup | *proxe* anti-inflammatory | *proxi* active ingredient | *proxo* painkiller | *proxu* placebo |
 | **U** | *pruxa* MRI | *pruxe* CT scan | *pruxi* imaging exam | *pruxo* X-ray | *pruxu* ultrasound |
 
-**Longer words:** *praxavi* to transplant, *praxovi* to suture, *prexevi* to hospitalize, *prixavi* to inject.
+**Longer words:** *praxavi* to transplant, *praxovi* to suture, *prexevi* to hospitalize, *prixavi* to inject, *prixeki* feline, *prixetu* kitten, *prixevi* to meow.
 
 ## R-Y: Cooking
 
@@ -244,13 +244,13 @@ Life and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praya* to fry | *praye* to bake | *prayi* to cook | *prayo* to steam | *prayu* to warm slightly |
+| **A** | *praya* to fry | *praye* to bake, to roast | *prayi* to cook | *prayo* to steam | *prayu* to warm slightly |
 | **E** | *preya* to crush | *preye* to grate | *preyi* to chop | *preyo* to slice | *preyu* to peel |
 | **I** | *priya* to beat the batter |  | *priyi* to stir | *priyo* to season | *priyu* to sprinkle |
-| **O** | *proya* overcooked | *proye* well done |  | *proyo* rare | *proyu* rotten |
-| **U** |  |  |  |  | *pruyu* creamy |
+| **O** | *proya* overcooked | *proye* well done (cooked) |  | *proyo* rare (undercooked) | *proyu* bread |
+| **U** | *pruya* rotten |  |  |  | *pruyu* creamy |
 
-**Longer words:** *prayavu* to sauté, *prayesi* baking pan, *preyesi* grater, *priyasi* mixer.
+**Longer words:** *prayavu* to sauté, *prayesi* baking pan, *preyesi* grater, *priyasi* mixer, *proyusi* toaster.
 
 ## R-Z: Being
 
@@ -258,13 +258,13 @@ Life and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praza* transcendence |  | *prazi* being |  | *prazu* immanence |
-| **E** | *preza* actuality |  | *prezi* becoming |  | *prezu* potentiality |
-| **I** | *priza* essence |  | *prizi* substance | *prizo* attribute | *prizu* accident |
+| **A** | *praza* transcendence |  | *prazi* being, entity | *prazo* dog | *prazu* immanence |
+| **E** | *preza* actuality (being in act) |  | *prezi* becoming |  | *prezu* potentiality (being in potential) |
+| **I** | *priza* essence |  | *prizi* substance (philosophy) | *prizo* attribute | *prizu* accident (philosophy) |
 | **O** | *proza* the absolute | *proze* absolute necessity | *prozi* contingency |  | *prozu* nothingness |
-| **U** | *pruza* the One |  | *pruzi* duality |  | *pruzu* multiplicity |
+| **U** | *pruza* the One, unity of all |  | *pruzi* duality |  | *pruzu* multiplicity |
 
-**Longer words:** *prazavi* to transcend.
+**Longer words:** *prazavi* to transcend, *prazoki* canine, canid, *prazovi* to bark.
 
 ## Opposites with R
 

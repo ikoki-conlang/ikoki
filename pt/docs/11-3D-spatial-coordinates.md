@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · Português · [Español](../../es/docs/11-3D-spatial-coordinates.md) · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 ## Os três eixos
 
@@ -16,7 +16,7 @@ Três consoantes são as três direções do espaço. Cada uma é uma escala de 
 
 ## Posição
 
-Sozinhas, ou antes de uma coisa, estas palavras dizem onde a coisa está: *dare gi ze*, o sol está alto; *ze diro*, o galho alto.
+Sozinhas, ou antes de uma coisa, estas palavras dizem onde a coisa está: *dure gi ze*, o sol está alto; *ze diro*, o galho alto.
 
 Para colocar uma coisa em relação a outra, junte *-s*:
 
@@ -30,12 +30,12 @@ Para colocar uma coisa em relação a outra, junte *-s*:
 
 | ikoki | Português |
 |---|---|
-| Prido gi zes dosi. | O gato está em cima da mesa. |
-| Kahe gi zos dosi. | O livro está embaixo da mesa. |
-| Vide gi yes disi. | O carro está na frente da casa. |
-| Pride gi yos dusi. | O cachorro está atrás da porta. |
+| Prixe gi zes doya. | O gato está em cima da mesa. |
+| Kahe gi zos doya. | O livro está embaixo da mesa. |
+| Vido gi yes diso. | O carro está na frente da casa. |
+| Prazo gi yos desi. | O cachorro está atrás da porta. |
 
-Direita e esquerda usam *pa*, de: *xe pa dosi*, à direita da mesa.
+Direita e esquerda usam *pa*, de: *xe pa doya*, à direita da mesa.
 
 ## Movimento
 
@@ -89,9 +89,9 @@ Na frase, a palavra é uma ação como as outras:
 
 | ikoki | Português |
 |---|---|
-| Vide axu. | O carro vai da extrema direita à extrema esquerda. |
-| Pradi to oxe pi dari. | O pássaro foi da esquerda à direita no céu. |
-| Tali uya. | O vento avança do extremo de trás à extrema frente. |
+| Vido axu. | O carro vai da extrema direita à extrema esquerda. |
+| Prado to oxe pi dora. | O pássaro foi da esquerda à direita no céu. |
+| Tilo uya. | O vento avança do extremo de trás à extrema frente. |
 | Kahe to azu. | O livro desceu do topo ao fundo. |
 | Ope xe! | Vire à direita! |
 | Ixe, uta iye. | À direita, depois em frente. |
@@ -115,14 +115,14 @@ Com o eixo depois da vogal, a palavra diz de onde a coisa vem. É a posição li
 | *oz* | vindo de baixo |
 | *uz* | vindo do fundo |
 
-Antes de uma coisa, ela diz de que parte dela: *ez dosi*, de cima da mesa. *Ix*, *iy* e *iz* são o centro de cada eixo.
+Antes de uma coisa, ela diz de que parte dela: *ez doya*, de cima da mesa. *Ix*, *iy* e *iz* são o centro de cada eixo.
 
 | ikoki | Português |
 |---|---|
-| Gibi to ade ex. | A bola veio da direita. |
-| Tali ade oy. | O vento vem de trás. |
-| Prido to izo ez dosi. | O gato desceu de cima da mesa. |
-| Preki ade az. | O som vem do topo. |
+| Geba to ade ex. | A bola veio da direita. |
+| Tilo ade oy. | O vento vem de trás. |
+| Prixe to izo ez doya. | O gato desceu de cima da mesa. |
+| Preku ade az. | O som vem do topo. |
 
 ## Formas e medidas
 
@@ -165,11 +165,11 @@ O movimento em 3D usa uma palavra por eixo, na mesma ordem: *axu uya uza*, da di
 | Ahi! Uku be gi tra Lara? | Olá! Você é a Lara? |
 | Ha, ba gi tra Lara. Ahi! | Sim, eu sou a Lara. Olá! |
 | Emo, asi. Mi eda ki? | Entre, por favor. Aonde você quer ir? |
-| Pu daki. Bam bolo gi pi daki. | Para a escola. Meu filho está na escola. |
+| Pu dako. Bam boli gi pi dako. | Para a escola. Meu filho está na escola. |
 | Abe te adi ko? | Quando nós vamos chegar? |
-| Tuna uni. Davi gi amivu. | Às duas horas. A estrada está fácil. |
-| Pi da davo, ixe. Uta, iye. | Nesta rua, à direita. Depois, em frente. |
-| Uku daki gi xo pa dobo? | A escola fica à esquerda da praça? |
+| Tona uni. Dave gi amivu. | Às duas horas. A estrada está fácil. |
+| Pi da devi, ixe. Uta, iye. | Nesta rua, à direita. Depois, em frente. |
+| Uku dako gi xo pa dobo? | A escola fica à esquerda da praça? |
 | Ha. Iga ada! Oko name? | Sim. Pare aqui! Quanto é? |
 | Duni ono. | Vinte e cinco. |
 | Ba akri dune. Irku ono. | Eu dou trinta. Devolva cinco. |

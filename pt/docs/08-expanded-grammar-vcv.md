@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · Português · [Español](../../es/docs/08-expanded-grammar-vcv.md) · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 ## A forma
 
@@ -144,7 +144,7 @@ As linhas são a primeira vogal. As colunas são a última.
 | **A** | *asa* infinito | *ase* aproximar | *asi* entrar | *aso* ultrapassar | *asu* abrir |
 | **E** | *esa* afastar | *ese* pausa | *esi* cobrir | *eso* esticar | *esu* alargar |
 | **I** | *isa* sair | *ise* destapar | *isi* delimitar | *iso* incluir | *isu* encher |
-| **O** | *osa* recuar do limite | *ose* encolher | *osi* excluir | *oso* fronteira | *osu* juntar |
+| **O** | *osa* recuar do limite | *ose* encolher | *osi* excluir | *dufo* fronteira | *osu* juntar |
 | **U** | *usa* fechar | *use* estreitar | *usi* esvaziar | *uso* separar | *usu* beira |
 
 ### F, comparação

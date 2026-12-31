@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -52,11 +52,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kapa* 卒業証書 | *kape* 証明書 | *kapi* 履歴書 | *kapo* 記入用紙 | *kapu* 申請書 |
-| **E** | *kepa* パスポート | *kepe* ビザ | *kepi* カード |  | *kepu* 入場券 |
+| **A** | *kapa* 卒業証書、学位記 | *kape* 証明書、修了証 | *kapi* 履歴書 | *kapo* 地図 | *kapu* 申請書 |
+| **E** | *kepa* パスポート | *kepe* ビザ | *kepi* カード | *kepo* 記入用紙 | *kepu* 入場券 |
 | **I** | *kipa* 百科事典 | *kipe* 辞書 | *kipi* 説明書 | *kipo* チュートリアル | *kipu* 指示 |
 | **O** |  |  | *kopi* 紙 |  |  |
-| **U** | *kupa* 概要図 | *kupe* 図解 | *kupi* グラフ | *kupo* 地図 |  |
+| **U** | *kupa* 概要図、図式 | *kupe* 図解 | *kupi* グラフ |  |  |
 
 **もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopivi* 包む。
 
@@ -82,9 +82,9 @@ _バージョン0.056a_
 |---|---|---|---|---|---|
 | **A** | *kaka* フレームワーク | *kake* ライブラリ（コード） | *kaki* ソフトウェア | *kako* 関数（コード） | *kaku* コードの一行 |
 | **E** | *keka* データベース | *keke* 表計算シート | *keki* データ構造 | *keko* バイト | *keku* ビット |
-| **I** | *kika* アルゴリズム | *kike* ループ | *kiki* 命令 | *kiko* 変数 | *kiku* 定数 |
+| **I** | *kika* アルゴリズム | *kike* ループ | *kiki* 命令、コマンド | *kiko* 変数 | *kiku* 定数 |
 | **O** | *koka* システム障害 | *koke* フリーズ | *koki* バグ | *koko* システム警告 |  |
-| **U** | *kuka* 要件 | *kuke* 試作品 | *kuki* コンパイル | *kuko* ベータテスト | *kuku* 正式版 |
+| **U** | *kuka* 要件 | *kuke* ペン | *kuki* コンパイル | *kuko* ベータテスト | *kuku* 正式版 |
 
 **もっと長い単語：** *kakibi* プログラマー、*kakivi* プログラムを書く、*kekibi* データサイエンティスト、*kokevi* 固まる、*kukivi* コンパイルする。
 
@@ -96,8 +96,9 @@ _バージョン0.056a_
 |---|---|---|---|---|---|
 | **A** | *kaba* SF | *kabe* ハイファンタジー | *kabi* フィクション | *kabo* ホラー | *kabu* 日常系 |
 | **E** | *keba* ヒーロー | *kebe* 主人公 | *kebi* 登場人物 | *kebo* 脇役 | *kebu* 悪役 |
-| **O** | *koba* シーズン（番組の） | *kobe* エピソード | *kobi* 場面 | *kobo* 抜粋 | *kobu* 字幕 |
-| **U** | *kuba* コメディー | *kube* 冒険もの | *kubi* ジャンル（物語の） | *kubo* ドラマ | *kubu* 悲劇 |
+| **I** |  |  | *kibi* コンピューター機器 |  |  |
+| **O** | *koba* シーズン（番組の） | *kobe* エピソード、話 | *kobi* 場面、シーン | *kobo* 抜粋 | *kobu* 字幕 |
+| **U** | *kuba* コメディー、喜劇 | *kube* 冒険もの | *kubi* ジャンル（物語の） | *kubo* ドラマ | *kubu* 悲劇 |
 
 **もっと長い単語：** *kubabi* コメディアン。
 
@@ -136,11 +137,12 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kava* 傑作 |  | *kavi* 芸術 | *kavo* 作品 | *kavu* 芸術家 |
+| **A** | *kava* 傑作 |  | *kavi* 芸術 | *kavo* 作品、絵 | *kavu* 芸術家 |
 | **I** | *kiva* 文化遺産 | *kive* 展覧会 | *kivi* 文化 | *kivo* 民間伝承 | *kivu* 手工芸 |
-| **U** |  |  | *kuvi* 技術 |  | *kuvu* 技術者 |
+| **O** |  |  |  |  | *kovu* 劇場 |
+| **U** |  |  | *kuvi* 技術、テクノロジー |  | *kuvu* 技術者 |
 
-**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavuda* 劇場、*kavudi* 舞台、*kivevi* 展示する。
+**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavudi* 舞台、*kivevi* 展示する。
 
 ## K-R：考え
 
@@ -148,11 +150,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kara* 起源 | *kare* 原因 | *kari* 理由 | *karo* 目的 | *karu* 帰結 |
-| **E** | *kera* 仕組み | *kere* モデル | *keri* 規則 | *kero* 方法 | *keru* 細部 |
-| **I** | *kira* 理論 | *kire* 計画 | *kiri* 概念 | *kiro* テーマ | *kiru* 仮説 |
+| **A** | *kara* 起源 | *kare* 原因 | *kari* 理由、動機 | *karo* 目的 | *karu* 帰結 |
+| **E** | *kera* 規則、ルール | *kere* モデル、手本 |  | *kero* 方法、やり方 | *keru* 細部、詳細 |
+| **I** | *kira* 理論 | *kire* 計画、戦略 | *kiri* 概念 | *kiro* テーマ、話題 | *kiru* 仮説 |
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
-| **U** |  | *kure* なぞなぞ | *kuri* 神話 | *kuro* トリック |  |
+| **U** | *kura* 仕組み、体系、構造 | *kure* なぞなぞ、難問 | *kuri* 神話、伝説 | *kuro* トリック、仕掛け |  |
 
 **もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*kurobi* 手品師、*kurovi* からかう、いたずらする。
 
@@ -162,13 +164,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kasa* 憲法（文書） | *kase* 契約書 | *kasi* 文書 | *kaso* 手紙 | *kasu* 領収書 |
-| **E** | *kesa* 分析 | *kese* 討論 | *kesi* 研究 | *keso* コメント | *kesu* メモ |
-| **I** | *kisa* 住所 | *kise* 日付 | *kisi* 身元 | *kiso* 署名 | *kisu* イニシャル |
-| **O** | *kosa* 翻訳 | *kose* 説明 | *kosi* 意味 | *koso* 要約 | *kosu* ヒント |
-| **U** | *kusa* カタログ | *kuse* 表 | *kusi* 記録 | *kuso* カード（記録用） | *kusu* ラベル |
+| **A** | *kasa* 憲法（文書） |  | *kasi* 文書、書類 |  | *kasu* 領収書 |
+| **E** | *kesa* 分析 | *kese* 討論 | *kesi* 研究、勉強 | *keso* コメント | *kesu* メモ |
+| **I** | *kisa* 住所 | *kise* 日付 | *kisi* 身元、アイデンティティ | *kiso* 手紙 | *kisu* イニシャル |
+| **O** | *kosa* 翻訳 | *kose* 説明 | *kosi* 意味 | *koso* 要約 | *kosu* ヒント、コツ |
+| **U** | *kusa* カタログ、目録 | *kuse* 契約書 | *kusi* 記録、登録 | *kuso* カード（記録用） | *kusu* ラベル |
 
-**もっと長い単語：** *kasobi* 郵便配達員、*kasodi* 郵便局、*kasosi* 切手、*kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisosi* はんこ、スタンプ、*kisosivi* はんこを押す、*kisovi* 署名する、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusivi* 登録する。
+**もっと長い単語：** *kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusivi* 登録する。
 
 ## K-F：ブランドと名前
 
@@ -176,8 +178,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kafa* 紋章 | *kafe* ロゴ | *kafi* 商標 | *kafo* 略語（頭文字） |  |
-| **E** | *kefa* 名字 |  | *kefi* あだ名 |  |  |
+| **A** | *kafa* 紋章 | *kafe* ロゴ | *kafi* 商標、ブランド | *kafo* 略語（頭文字） |  |
+| **E** | *kefa* 名字 | *kefe* 表 | *kefi* あだ名 | *kefo* プロセッサー、CPU |  |
+| **O** |  | *kofe* 試作品、プロトタイプ |  | *kofo* 署名 |  |
+
+**もっと長い単語：** *kofosi* はんこ、スタンプ、*kofosivi* はんこを押す、*kofovi* 署名する。
 
 ## K-H：書くこと
 
@@ -186,12 +191,12 @@ _バージョン0.056a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaha* 小説 | *kahe* 本 | *kahi* 詩 | *kaho* 章 | *kahu* 詩の一行 |
-| **E** | *keha* 情報 | *kehe* 新聞 | *kehi* 物語 | *keho* 雑誌 | *kehu* ニュース |
-| **I** | *kiha* 黒板 | *kihe* チョーク | *kihi* ペン | *kiho* 鉛筆 | *kihu* 鉛筆削り |
-| **O** | *koha* 言語 | *kohe* 文 | *kohi* 伝言 |  | *kohu* 名前 |
-| **U** | *kuha* アルファベット | *kuhe* 題名 | *kuhi* 記号 | *kuho* 単語 | *kuhu* 文字 |
+| **E** | *keha* 情報 | *kehe* 新聞 |  | *keho* 雑誌 | *kehu* 文字 |
+| **I** | *kiha* 黒板 | *kihe* 言語、ことば | *kihi* チョーク | *kiho* 鉛筆 | *kihu* 鉛筆削り |
+| **O** | *koha* ニュース | *kohe* 文、フレーズ | *kohi* 名前 | *koho* 伝言、メッセージ |  |
+| **U** | *kuha* アルファベット | *kuhe* 題名、タイトル | *kuhi* 記号 | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehibi* 歴史家、*kehivi* 物語る、*kehuvi* 報道する、*kohesa* 段落、*kohisi* 封筒、*kohivi* 送る、*kohuvi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）、*kuhusu* 音節、*kuhuvi* つづりを言う。
+**もっと長い単語：** *kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohavi* 報道する、*kohesa* 段落、*kohivi* 名づける、*kohosi* 封筒、*kohovi* 送る、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 
@@ -199,13 +204,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kana* 人工知能 | *kane* ロボット | *kani* プログラム | *kano* コード | *kanu* コンピューターウイルス |
+| **A** | *kana* 人工知能 | *kane* コンピューター、デスクトップ | *kani* プログラム、アプリ |  | *kanu* コンピューターウイルス |
 | **E** | *kena* ネットワーク | *kene* ウェブサイト | *keni* ファイル | *keno* フォルダー | *kenu* パスワード |
-| **I** | *kina* サーバー | *kine* キーボード | *kini* データ | *kino* マウス（パソコンの） | *kinu* キー |
-| **O** | *kona* コンピューター | *kone* ノートパソコン | *koni* コンピューター機器 | *kono* タブレット | *konu* スマートウォッチ |
-| **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* プロセッサー | *kunu* チップ |
+| **I** | *kina* サーバー | *kine* キーボード | *kini* データ | *kino* マウス（パソコンの） | *kinu* キー、ボタン |
+| **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット | *konu* スマートウォッチ |
+| **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
 
-**もっと長い単語：** *kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする。
+**もっと長い単語：** *kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ。
 
 ## K-D：勉強
 
@@ -227,13 +232,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *kali* 接続 |  |  |
+| **A** |  |  | *kali* 接続 | *kalo* 電話、携帯電話 |  |
 | **E** | *kela* アップロード |  | *keli* 転送 |  | *kelu* ダウンロード |
-| **I** | *kila* インストール | *kile* 更新 | *kili* 設定 |  | *kilu* アンインストール |
+| **I** | *kila* インストール | *kile* 更新、アップデート | *kili* 設定 |  | *kilu* アンインストール |
 | **O** | *kola* インターネット | *kole* プラットフォーム | *koli* リンク |  |  |
-| **U** |  | *kule* 録音 | *kuli* 音声 | *kulo* 電話 |  |
+| **U** |  | *kule* 録音、録画 | *kuli* 音声 |  |  |
 
-**もっと長い単語：** *kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kiluvi* アンインストールする、*kolasi* ブラウザ、*kulesi* レコード（音楽の）、*kulevi* 録音する、*kulovi* 電話をかける。
+**もっと長い単語：** *kalovi* 電話をかける、*kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kiluvi* アンインストールする、*kolasi* ブラウザ、*kulesi* レコード（音楽の）、*kulevi* 録音する。
 
 ## K-X：画面と安全
 
@@ -255,9 +260,9 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaya* 概念 |  |  | *kayo* 根拠 | *kayu* 原理 |
-| **E** | *keya* 全知 | *keye* 博識 | *keyi* 知ること |  | *keyu* 無知 |
-| **I** | *kiya* 科学的発見 | *kiye* 実験 | *kiyi* 科学 | *kiyo* 研究（科学の） | *kiyu* 科学者 |
+| **A** | *kaya* 概念、見当 |  | *kayi* 知ること | *kayo* 根拠、基礎 | *kayu* 原理、原則 |
+| **E** | *keya* 全知 | *keye* 博識 | *keyi* 科学 |  | *keyu* 無知 |
+| **I** | *kiya* 科学的発見 | *kiye* 実験 |  | *kiyo* 研究（科学の） | *kiyu* 科学者 |
 
 ## K-Z：哲学
 
@@ -266,12 +271,12 @@ _バージョン0.056a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaza* 形而上学 | *kaze* 存在論 | *kazi* 認識論 | *kazo* 現象学 | *kazu* 美学 |
-| **E** | *keza* 観念論 | *keze* 合理論 | *kezi* 哲学の学派 | *kezo* 経験論 | *kezu* 唯物論 |
+| **E** | *keza* 観念論 | *keze* 合理論 | *kezi* 物語、歴史 | *kezo* 経験論 | *kezu* 唯物論 |
 | **I** | *kiza* 独断論 | *kize* 実在論 | *kizi* 世界観 | *kizo* 懐疑論 | *kizu* ニヒリズム |
 | **O** | *koza* 禁欲主義 | *koze* ストア哲学 | *kozi* 人生哲学 | *kozo* エピクロス主義 | *kozu* 快楽主義 |
-| **U** |  | *kuze* 人文主義 | *kuzi* 実存主義 | *kuzo* 不条理主義 |  |
+| **U** | *kuza* 哲学の学派 | *kuze* 人文主義、ヒューマニズム | *kuzi* 実存主義 | *kuzo* 不条理主義 |  |
 
-**もっと長い単語：** *kezibi* 哲学者、*kozebi* ストア派の人。
+**もっと長い単語：** *kezibi* 歴史家、*kezivi* 物語る、*kozebi* ストア派の人、*kuzabi* 哲学者。
 
 ## Kのある反対語
 

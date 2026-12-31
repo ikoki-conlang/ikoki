@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.057a (December 2026)
+
+The biggest change so far: the language now builds words out of other words.
+
+- **300 bricks.** The most useful four-letter words got new forms, each one with A, I or U in one syllable and E or O in the other: *diso* house, *pilo* water, *beri* doctor. Two bricks of the same family are never told apart by E and I, or by O and U, alone.
+- **Compounds.** Two bricks make a new word. The end says what the thing is, the beginning says which one: *direvavo* tree + tool, ax; *pasovido* metal + car, train; *pilopuze* water + air, steam.
+- **The PL joint.** When two vowels would meet, *pl* comes between them: *busopliko*, to write by hand.
+- **Day and night** are a pair of opposites: *ote* and *eto*.
+- **Stress** falls on the start of the last piece, and the ending takes a second, lighter one: *direVAvo*, *GOriVI*.
+- **Your study progress** moves to the new words by itself. Texts written before this version still have the old words: translate them again.
+
 ## 0.056a (December 2026)
 
 The house and its objects are in order.

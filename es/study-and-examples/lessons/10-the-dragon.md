@@ -17,7 +17,7 @@
 | *inu* | ocho |
 | *onu* | nueve |
 | *duno* | diez |
-| *tuna* | hora |
+| *tona* | hora |
 | *oko* | cuánto |
 | *fe* | más |
 | *fo* | menos |
@@ -26,13 +26,13 @@
 | *ne* | mucho, muchos |
 | *na* | todos, todo |
 | *nus* | nada, ninguna cosa |
-| *tina* | día |
+| *ote* | día |
 | *afli* | vivir (residir) |
 | *keba* | héroe, heroína |
 | *lone* | dragón |
-| *sike* | espejo |
+| *soka* | espejo |
 | *umila* | miedoso, miedo |
-| *huri* | secreto |
+| *heri* | secreto |
 | *kla* | siempre |
 | *klu* | nunca, jamás |
 
@@ -40,9 +40,9 @@
 
 **Los números también tienen espejo.** Cada pareja suma diez: *uno* 1 y *onu* 9, *uni* 2 e *inu* 8, *une* 3 y *enu* 7, *una* 4 y *anu* 6. *Ono*, 5, es su propio espejo. *Duno* es 10.
 
-**Antes de la palabra, el número cuenta. Después de ella, nombra:** *une tuna*, tres horas de duración; *tuna une*, las tres en el reloj.
+**Antes de la palabra, el número cuenta. Después de ella, nombra:** *une tona*, tres horas de duración; *tona une*, las tres en el reloj.
 
-**Más que:** *fe* antes de la cualidad y *efe* antes de aquello con lo que comparas. *Fo* en lugar de *fe* es menos que. *Lone gi fe anisu efe disi*, el dragón es más grande que la casa. **Tanto como:** *fi*.
+**Más que:** *fe* antes de la cualidad y *efe* antes de aquello con lo que comparas. *Fo* en lugar de *fe* es menos que. *Lone gi fe anisu efe diso*, el dragón es más grande que la casa. **Tanto como:** *fi*.
 
 ***Klu* ya es nunca**, y *nus* ya es nada. No necesitan un segundo no.
 
@@ -50,30 +50,30 @@
 
 | ikoki | Español |
 |---|---|
-| Tuna gi oko? | ¿Qué hora es? |
-| Tuna une. | Las tres. |
-| Ba to ire enu tuna. | Dormí siete horas. |
-| Lone gi fe anisu efe disi. | El dragón es más grande que la casa. |
+| Tona gi oko? | ¿Qué hora es? |
+| Tona une. | Las tres. |
+| Ba to ire enu tona. | Dormí siete horas. |
+| Lone gi fe anisu efe diso. | El dragón es más grande que la casa. |
 | Bi gi anisu fi be. | Ella es tan grande como tú. |
-| Ne biti kre umila. | Muchas personas tienen miedo. |
-| Ba klu buhi pruso. | Nunca bebo leche. |
-| Ba kla oki uno tuna pi na tina. | Siempre leo una hora por día. |
-| Nus gi epi domo. | No hay nada dentro del cuarto. |
-| Keba kre uno huri. | El héroe tiene un secreto. |
+| Ne bito kre umila. | Muchas personas tienen miedo. |
+| Ba klu buhi pruse. | Nunca bebo leche. |
+| Ba kla oki uno tona pi na ote. | Siempre leo una hora por día. |
+| Nus gi epi dumo. | No hay nada dentro del cuarto. |
+| Keba kre uno heri. | El héroe tiene un secreto. |
 
 ## Una historia
 
 | ikoki | Español |
 |---|---|
-| Lone afli epa dibi. Bi gi anasu. | El dragón vive lejos de la ciudad. Es extremadamente grande. |
-| Ne biti kre umila, lo keba hu kre umila. | Muchas personas tienen miedo, pero el héroe no tiene miedo. |
-| Keba eda pi tinu, po uno sike. | El héroe va de noche, con un espejo. |
+| Lone afli epa dobi. Bi gi anasu. | El dragón vive lejos de la ciudad. Es extremadamente grande. |
+| Ne bito kre umila, lo keba hu kre umila. | Muchas personas tienen miedo, pero el héroe no tiene miedo. |
+| Keba eda pi eto, po uno soka. | El héroe va de noche, con un espejo. |
 | Lone aku: — Ka gi be? | El dragón pregunta: “¿Quién eres?” |
 | Keba uka: — Ba gi keba. La be? | El héroe responde: “Soy el héroe. ¿Y tú?” |
-| Lone bri sike. Epi sike, bi bri uno usina lone. | El dragón mira el espejo. En el espejo, ve un dragón pequeño. |
+| Lone bri soka. Epi soka, bi bri uno usina lone. | El dragón mira el espejo. En el espejo, ve un dragón pequeño. |
 | — Bi gi urima, — lone eko. | “Está triste”, dice el dragón. |
 | — Bi gi be, — keba eko. — Ade po ba. | “Él eres tú”, dice el héroe. “Ven conmigo.” |
-| Ti, lone afli pi dibi. Bi gi ameru. | Ahora el dragón vive en la ciudad. Está muy feliz. |
+| Ti, lone afli pi dobi. Bi gi ameru. | Ahora el dragón vive en la ciudad. Está muy feliz. |
 
 ## Tu turno
 
@@ -87,7 +87,7 @@ Dilo en ikoki, después abre las respuestas.
 <details><summary>Respuestas</summary>
 
 - Tuna gi ono.
-- Bam bilo gi fe anisu efe ba.
+- Bam bulo gi fe anisu efe ba.
 - Kre duno kahe.
 - *Uno usina lone*, un dragón pequeño.
 

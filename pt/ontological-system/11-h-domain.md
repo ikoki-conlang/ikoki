@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,8 +40,8 @@ Fala e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hata* prisão perpétua | *hate* regime fechado | *hati* pena | *hato* liberdade condicional | *hatu* serviço comunitário |
-| **E** | *heta* imprescritível |  | *heti* prazo legal |  | *hetu* prescrição |
+| **A** | *hata* prisão perpétua | *hate* pena, castigo da lei |  | *hato* liberdade condicional | *hatu* serviço comunitário |
+| **E** | *heta* imprescritível | *hete* regime fechado | *heti* prazo legal |  | *hetu* prescrição |
 | **I** | *hita* prisão preventiva |  | *hiti* prisão temporária |  | *hitu* flagrante |
 | **O** | *hota* anistia | *hote* indulto | *hoti* fiança | *hoto* habeas corpus |  |
 
@@ -53,13 +53,13 @@ Fala e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* interrogatório | *hake* questionário | *haki* pergunta, questão |  |  |
+| **A** | *haka* interrogatório | *hake* questionário |  |  |  |
 | **E** | *heka* polêmica | *heke* diálogo | *heki* conversa | *heko* bate-papo | *heku* cochicho |
-| **I** | *hika* grito |  | *hiki* voz |  | *hiku* murmúrio |
+| **I** | *hika* grito | *hike* pergunta, questão |  |  | *hiku* murmúrio, sussurro |
 | **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
-| **U** |  |  | *huki* resposta |  |  |
+| **U** |  |  | *huki* resposta | *huko* voz |  |
 
-**Palavras maiores:** *hakivi* interrogar, *hekivi* dialogar, *hikisa* megafone, *hikuku* ronronar.
+**Palavras maiores:** *hekivi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukosa* megafone.
 
 ## H-B: Quem fala no tribunal
 
@@ -80,12 +80,13 @@ Fala e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *hema* absolvição | *heme* reparação |  |  | *hemu* defensor |
-| **I** | *hima* tribunal supremo | *hime* sentença | *himi* julgamento | *himo* tribunal | *himu* juiz |
-| **O** |  | *home* multa | *homi* acusar |  | *homu* acusador |
-| **U** | *huma* tortura | *hume* castigo |  | *humo* prisão |  |
+| **A** |  |  |  | *hamo* tribunal | *hamu* defensor |
+| **E** | *hema* absolvição | *heme* reparação |  |  | *hemu* escravo |
+| **I** | *hima* tribunal supremo | *hime* sentença | *himi* julgamento |  | *himu* juiz |
+| **O** | *homa* prisão | *home* multa | *homi* acusar |  | *homu* acusador |
+| **U** | *huma* tortura | *hume* castigo |  |  |  |
 
-**Palavras maiores:** *hemavi* absolver, *himivi* julgar, *humevi* castigar, punir, *humodu* gaiola, *humosi* algemas, *humosu* coleira, *humovi* prender.
+**Palavras maiores:** *hemavi* absolver, *himivi* julgar, *homadu* gaiola, *homasi* algemas, *homasu* coleira, *homavi* prender, na prisão, *humevi* castigar, punir.
 
 ## H-G: Ramos do direito
 
@@ -118,12 +119,12 @@ Fala e vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *hari* opinião |  |  |
-| **E** | *hera* realidade | *here* fato | *heri* caso | *hero* boato | *heru* engano |
+| **E** | *hera* realidade | *here* fato | *heri* segredo | *hero* boato | *heru* engano |
 | **I** | *hira* prova, de um fato | *hire* evidência | *hiri* argumento | *hiro* indício, pista | *hiru* palpite |
 | **O** | *hora* corrigir | *hore* precisão | *hori* resultado | *horo* deslize |  |
-| **U** | *hura* revelação | *hure* confissão | *huri* segredo | *huro* disfarce | *huru* fraude |
+| **U** | *hura* revelação | *hure* confissão | *huri* caso | *huro* disfarce | *huru* fraude |
 
-**Palavras maiores:** *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurivi* chantagear, *hurovi* fingir.
+**Palavras maiores:** *herivi* chantagear, *herobi* fofoqueiro, *heruvi* enganar, *hiruvi* estimar, calcular por alto, *hurovi* fingir.
 
 ## H-S: Gramática
 
@@ -188,11 +189,12 @@ Fala e lado.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *haxa* massacre | *haxe* assassinato | *haxi* violência | *haxo* agressão | *haxu* ameaça |
-| **E** | *hexa* sequestro | *hexe* assalto, roubo | *hexi* crime | *hexo* furto | *hexu* infração |
-| **O** | *hoxa* criminoso | *hoxe* ladrão | *hoxi* suspeito | *hoxo* testemunha | *hoxu* vítima |
-| **U** | *huxa* organização criminosa |  | *huxi* quadrilha |  | *huxu* cúmplice |
+| **E** | *hexa* sequestro | *hexe* assalto, roubo |  | *hexo* furto | *hexu* infração |
+| **I** |  |  | *hixi* suspeito |  |  |
+| **O** | *hoxa* criminoso |  | *hoxi* crime | *hoxo* testemunha | *hoxu* vítima |
+| **U** | *huxa* organização criminosa | *huxe* ladrão | *huxi* quadrilha |  | *huxu* cúmplice |
 
-**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexabi* sequestrador, *hexabu* refém, *hexavi* sequestrar, *hexevi* roubar, *hoxivi* suspeitar, *hoxovi* testemunhar.
+**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexabi* sequestrador, *hexabu* refém, *hexavi* sequestrar, *hexevi* roubar, *hixivi* suspeitar, *hoxovi* testemunhar.
 
 ## H-Y: O caso
 

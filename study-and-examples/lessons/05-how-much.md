@@ -21,8 +21,8 @@
 | *agisu* | strong, strength |
 | *usiga* | weak, weakness |
 | *iri* | to exist, to be by nature |
-| *biti* | person |
-| *dibi* | city |
+| *bito* | person |
+| *dobi* | city |
 
 ## How it works
 
@@ -40,12 +40,12 @@
 |---|---|
 | Gi amiru. | I am happy. |
 | Bi gi urema. | She is very sad. |
-| Pruse gi adatu! | The coffee is extremely hot! |
-| Pili gi utoda. | The water is a little cold. |
-| Dibi gi akeru. | The city is very beautiful. |
-| Bam prido gi usana. | My cat is extremely small. |
+| Priso gi adatu! | The coffee is extremely hot! |
+| Pilo gi utoda. | The water is a little cold. |
+| Dobi gi akeru. | The city is very beautiful. |
+| Bam prixe gi usana. | My cat is extremely small. |
 | Bi iri amiru. | He is a happy person. |
-| Bem bilo gi agesu. | Your brother is very strong. |
+| Bem bulo gi agesu. | Your brother is very strong. |
 | Uku gi uvima? Hu, gi amevu. | Is it difficult? No, it is very easy. |
 
 ## A conversation
@@ -56,7 +56,7 @@
 | Gi ameru! La be? | I am very happy! And you? |
 | Gi uroma. | I am a little sad. |
 | Uku mi prusu? Di gi aditu. | Do you want tea? It is hot. |
-| Ha, igli. Be iri afimu biti. | Yes, thank you. You are a good person. |
+| Ha, igli. Be iri afimu bito. | Yes, thank you. You are a good person. |
 
 ## Your turn
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · Español · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,7 +50,8 @@ Lado y conocimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xaka* bandera | *xake* franja | *xaki* cartel, afiche | *xako* credencial, gafete | *xaku* calcomanía |
+| **A** |  | *xake* franja, pancarta | *xaki* cartel, afiche | *xako* bandera | *xaku* calcomanía |
+| **E** |  |  |  | *xeko* credencial, gafete |  |
 | **I** |  |  | *xiki* asunto por resolver |  |  |
 
 ## X-V: Movimiento y ruedas
@@ -60,10 +61,10 @@ Lado y hacer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *xava* progreso |  | *xavi* desplazamiento | *xavo* retorno, regreso | *xavu* retirada |
-| **E** | *xeva* rumbo |  | *xevi* dirección (hacia donde se va) |  |  |
-| **I** | *xiva* tráfico, tránsito |  | *xivi* transporte |  | *xivu* aventón |
+| **E** | *xeva* flecha | *xeve* rumbo | *xevi* dirección (hacia donde se va) |  |  |
+| **I** | *xiva* tráfico, tránsito |  | *xivi* transporte | *xivo* rueda | *xivu* aventón, llevar a alguien en auto |
 | **O** | *xova* polea | *xove* correa | *xovi* transmisión (mecánica) | *xovo* rodamiento | *xovu* engranaje |
-| **U** | *xuva* resorte | *xuve* rueda | *xuvi* suspensión del auto | *xuvo* neumático, llanta | *xuvu* amortiguador |
+| **U** | *xuva* resorte |  | *xuvi* suspensión del auto | *xuvo* neumático, llanta | *xuvu* amortiguador |
 
 **Palabras más largas:** *xevihi* brújula, *xiviri* burro (el animal), *xivivi* transportar, *xuvovi* derrapar, patinar con el auto.
 

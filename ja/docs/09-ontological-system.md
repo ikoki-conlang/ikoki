@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · [Español](../../es/docs/09-ontological-system.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 ## 概要
 
@@ -14,23 +14,23 @@ _バージョン0.056a_
 
 | # | 文字 | 話題 | 文法では | 語彙では |
 |---|---|---|---|---|
-| 1 | [**P**](../ontological-system/01-p-domain.md) | 物質 | 関係：～の、～に、～へ | *pili* 水、*padi* 石 |
-| 2 | [**T**](../ontological-system/02-t-domain.md) | 時間 | 時の印 | *tizi* 今日、*tina* 日 |
-| 3 | [**K**](../ontological-system/03-k-domain.md) | 知識 | 質問の言葉 | *kahe* 本、*koha* 言語 |
-| 4 | [**B**](../ontological-system/04-b-domain.md) | 人：体、家族、人生 | 人 | *biti* 人、*bime* 権利 |
-| 5 | [**M**](../ontological-system/05-m-domain.md) | 意志と気持ち | できる、しなければならない、したい | *maba* 民衆、*erimo* 恋しさ |
-| 6 | [**G**](../ontological-system/06-g-domain.md) | リズム：音楽、ゲーム、物事の進み方 | なること、あること | *geri* 音楽、*gihi* 音符 |
-| 7 | [**V**](../ontological-system/07-v-domain.md) | 作ること：動作、仕事、そのための道具 | 働き：順番、説明する文 | *vide* 車、*viso* かぎ |
-| 8 | [**R**](../ontological-system/08-r-domain.md) | 命と状態 | 自分の小辞はない | *pruse* コーヒー、*pride* 犬 |
-| 9 | [**S**](../ontological-system/09-s-domain.md) | 形と限界 | 限界：～から、～まで | *saki* 映画、*safi* 赤 |
+| 1 | [**P**](../ontological-system/01-p-domain.md) | 物質 | 関係：～の、～に、～へ | *pilo* 水、*pudo* 石 |
+| 2 | [**T**](../ontological-system/02-t-domain.md) | 時間 | 時の印 | *tizi* 今日、*ote* 日 |
+| 3 | [**K**](../ontological-system/03-k-domain.md) | 知識 | 質問の言葉 | *kahe* 本、*kihe* 言語 |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | 人：体、家族、人生 | 人 | *bito* 人、*bime* 権利 |
+| 5 | [**M**](../ontological-system/05-m-domain.md) | 意志と気持ち | できる、しなければならない、したい | *mabo* 民衆、*erimo* 恋しさ |
+| 6 | [**G**](../ontological-system/06-g-domain.md) | リズム：音楽、ゲーム、物事の進み方 | なること、あること | *gori* 音楽、*gihi* 音符 |
+| 7 | [**V**](../ontological-system/07-v-domain.md) | 作ること：動作、仕事、そのための道具 | 働き：順番、説明する文 | *vido* 車、*veyu* かぎ |
+| 8 | [**R**](../ontological-system/08-r-domain.md) | 命と状態 | 自分の小辞はない | *priso* コーヒー、*prazo* 犬 |
+| 9 | [**S**](../ontological-system/09-s-domain.md) | 形と限界 | 限界：～から、～まで | *soku* 映画、*safi* 赤 |
 | 10 | [**F**](../ontological-system/10-f-domain.md) | 比較 | もっと、もっと少なく、同じ | *fape* 知っている、*fimi* 質 |
 | 11 | [**H**](../ontological-system/11-h-domain.md) | 確かさと話すこと | はい、いいえ、たぶん | *himi* 裁判、*hari* 意見 |
-| 12 | [**N**](../ontological-system/12-n-domain.md) | 量 | すべて、いくつか、なし | *name* お金、*nime* 値段 |
-| 13 | [**D**](../ontological-system/13-d-domain.md) | 場所 | これ、あれ | *disi* 家、*deba* 国 |
+| 12 | [**N**](../ontological-system/12-n-domain.md) | 量 | すべて、いくつか、なし | *name* お金、*nema* 値段 |
+| 13 | [**D**](../ontological-system/13-d-domain.md) | 場所 | これ、あれ | *diso* 家、*dabe* 国 |
 | 14 | [**L**](../ontological-system/14-l-domain.md) | つながりと仲間 | そして、でも、もし | *lizi* 聖なるもの、*lumo* 助け |
 | 15 | [**X**](../ontological-system/15-x-domain.md) | 左右 | 右と左 | *xiva* 車の流れ、*xeda* ポーンの二マス進み |
-| 16 | [**Y**](../ontological-system/16-y-domain.md) | 奥行き | 前と後ろ | *yulo* 浜辺、*yaru* DNA |
-| 17 | [**Z**](../ontological-system/17-z-domain.md) | 高さ | 上と下 | *zara* 光、*zidi* 惑星 |
+| 16 | [**Y**](../ontological-system/16-y-domain.md) | 奥行き | 前と後ろ | *yolu* 浜辺、*yaru* DNA |
+| 17 | [**Z**](../ontological-system/17-z-domain.md) | 高さ | 上と下 | *zare* 光、*zido* 惑星 |
 
 どの文字も、その話題のすべての家族をのせたページにつながっています。
 
@@ -57,11 +57,11 @@ _バージョン0.056a_
 
 家族は、五かける五の表です。最初の母音が列を、最後の母音が度合いを決めます。全部うまっている家族は少なく、うまっている必要もありません。
 
-これはP-S、物質と形、つまり金属です。金がいちばん貴重で、鉄がいちばん安いものです。
+これはK-K、知識、つまりプログラムです。大きいほうから小さいほうへ並びます。
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pasa* 金 | *pase* 銀 | *pasi* 金属 | *paso* 銅 | *pasu* 鉄 |
+| **A** | *kaka* フレームワーク | *kake* ライブラリ（コード） | *kaki* ソフトウェア | *kako* 関数（コード） | *kaku* コードの一行 |
 
 列が良いかどうかは、三つの方法で確かめます：
 
@@ -76,14 +76,13 @@ _バージョン0.056a_
 | 手がかり | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **物質** | 硬い | 柔らかい・濃い | 液体 | ばらばら | 軽い |
-| **体** | 頭 | 腕と胸 | 胴 | 脚 | 足 |
 | **服** | 頭 | 腕と胸 | 胴 | 腰と脚 | 足 |
 | **家族** | 祖父母 | 親 | 兄弟姉妹 | 子ども | 孫 |
 | **乗り物** | 空 | 決まった線路 | 道路 | 水 | 止まる所 |
 | **楽器** | 木管 | 金管 | 打楽器 | 鍵盤 | 弦 |
 
-ですから、*besa*（肩）から *bosa*（腰）が、*besi*（ひじ）から *bosi*（ひざ）が推理できます。
+レンガは手がかりの外にあります。となりの単語とまちがえないように、母音を音で選ぶからです。一覧は[規則](../KISOKU.md#レンガと複合語)にあります。
 
 ## Rと、その助け
 
-Rで始まる単語はありません。そこで、命の家族は *pr* で始まります：*prase* パン、*prido* 猫、*preli* 花。このPはただの音です。表では、*prase* は R-S です。
+Rで始まる単語はありません。そこで、命の家族は *pr* で始まります：*proyu* パン、*prixe* 猫、*proli* 花。このPはただの音です。表では、*proyu* は R-S です。

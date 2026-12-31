@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · Español · [日本語](../../ja/docs/06-grammar-system.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 Esta página trae la gramática entera de una vez. Las reglas completas, con todas las familias de palabras, están en las [REGLAS](../REGLAS.md).
 
@@ -15,9 +15,9 @@ Persona, tiempo, deber, acción, objeto. Lo que describe va **antes** de la cosa
 | ikoki | Español |
 |---|---|
 | Bota to ukri kahe. | La niña tomó un libro. |
-| Bam disi gi anisu. | Mi casa es grande. |
-| sifa prede | caballo blanco |
-| anisu beso | mano grande |
+| Bam diso gi anisu. | Mi casa es grande. |
+| sifa pruve | caballo blanco |
+| anisu buso | mano grande |
 
 No hay género, terminación de plural, conjugación ni palabra para "el" y "la".
 
@@ -35,15 +35,15 @@ No hay género, terminación de plural, conjugación ni palabra para "el" y "la"
 
 *Bi* es para quien tiene voluntad propia: personas, animales, espíritus. *Di* es para las cosas.
 
-Al final de la frase el dueño usa la forma larga, con *pa*, de: *vide gi pa ba*, el auto es mío.
+Al final de la frase el dueño usa la forma larga, con *pa*, de: *vido gi pa ba*, el auto es mío.
 
 ## Decir menos
 
 Si el contexto ya lo dice, déjalo fuera. Decirlo igual no es un error; da énfasis.
 
 - Una afirmación sin persona es sobre mí: *Hu ake*, no sé. *To adi*, llegué.
-- Una pregunta sin persona es sobre ti: *Uku mi pruse?*, ¿quieres café?
-- Una acción sola es una orden: *Bavu prase*, come pan. Por eso "yo como pan" conserva el *ba*: *Ba bavu prase*.
+- Una pregunta sin persona es sobre ti: *Uku mi priso?*, ¿quieres café?
+- Una acción sola es una orden: *Bavu proyu*, come pan. Por eso "yo como pan" conserva el *ba*: *Ba bavu proyu*.
 
 ## Tiempo
 
@@ -53,7 +53,7 @@ Si el contexto ya lo dice, déjalo fuera. Decirlo igual no es un error; da énfa
 
 Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 
-*Pri* marca la acción en curso: *Bam bolo pri ire*, mi hijo está durmiendo.
+*Pri* marca la acción en curso: *Bam boli pri ire*, mi hijo está durmiendo.
 
 ## Poder, deber, querer
 
@@ -93,7 +93,7 @@ Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 
 - Más que: *Ba gi anisu efe be*, soy más grande que tú.
 - Tanto como: *Ba gi anisu fi be*, soy tan grande como tú.
-- El más: *fa anisu desa*, la torre más grande.
+- El más: *fa anisu defu*, la torre más grande.
 
 ## Números
 
@@ -101,7 +101,7 @@ Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 
 Las decenas empiezan con *d* y las centenas con *s*: *duno* 10, *duni* 20, *suno* 100. *Duni une* es 23.
 
-Antes de la palabra el número cuenta, y después de ella nombra: *une tuna* son tres horas de duración; *tuna une* son las tres en el reloj.
+Antes de la palabra el número cuenta, y después de ella nombra: *une tona* son tres horas de duración; *tona une* son las tres en el reloj.
 
 ## Nombres
 
@@ -111,8 +111,8 @@ Las personas conservan su nombre. La primera vez que aparece en un texto, lleva 
 
 | ikoki | Español |
 |---|---|
-| Afimu tine! | ¡Buenos días! |
-| Bem kohu gi ke? | ¿Cuál es tu nombre? |
-| Bam kohu gi Lara. | Mi nombre es Lara. |
+| Afimu tone! | ¡Buenos días! |
+| Bem kohi gi ke? | ¿Cuál es tu nombre? |
+| Bam kohi gi Lara. | Mi nombre es Lara. |
 | Ba gla be. | Te amo. |
 | Ka kre umila hu eda epa. | Quien tiene miedo no va lejos. |

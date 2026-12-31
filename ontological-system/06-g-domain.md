@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -89,13 +89,13 @@ Rhythm and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaba* championship | *gabe* tournament | *gabi* sport | *gabo* training | *gabu* warm-up |
-| **E** | *geba* champion | *gebe* coach | *gebi* athlete | *gebo* sports fan | *gebu* substitute |
-| **I** | *giba* basketball | *gibe* soccer | *gibi* ball | *gibo* tennis | *gibu* table tennis |
-| **O** | *goba* goal | *gobe* kick | *gobi* play | *gobo* pass | *gobu* foul |
-| **U** | *guba* race | *gube* weight training | *gubi* exercise | *gubo* walk | *gubu* stretching |
+| **A** | *gaba* championship | *gabe* tournament | *gabi* weight training | *gabo* training | *gabu* warm-up |
+| **E** | *geba* ball | *gebe* coach | *gebi* athlete | *gebo* sports fan | *gebu* substitute |
+| **I** | *giba* basketball | *gibe* soccer | *gibi* foul | *gibo* tennis | *gibu* table tennis |
+| **O** | *goba* goal (scored) | *gobe* kick | *gobi* play, move | *gobo* pass (of a ball) | *gobu* bell, doorbell |
+| **U** | *guba* race, run | *gube* sport | *gubi* exercise | *gubo* walk, hike | *gubu* stretching |
 
-**Longer words:** *gabidi* locker room, *gabovi* to train, *gabuvi* to warm up, *gebiba* starter, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gobabi* top scorer, goal scorer, *gobadi* goalpost, *gubava* marathon, *gubivi* to work out, *gubodi* treadmill, *gubuvi* to stretch the body.
+**Longer words:** *gabovi* to train, *gabuvi* to warm up, *gebiba* starter, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gobabi* top scorer, goal scorer, *gobadi* goalpost, *gubava* marathon, *gubedi* locker room, *gubivi* to work out, *gubodi* treadmill, *gubuvi* to stretch the body.
 
 ## G-M: Party, games and outings
 
@@ -103,13 +103,13 @@ Rhythm and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gama* festival | *game* carnival | *gami* party | *gamo* birthday | *gamu* toast |
-| **E** | *gema* ball |  | *gemi* dance | *gemo* to dance | *gemu* dancer |
-| **I** | *gima* match | *gime* point | *gimi* game | *gimo* to play | *gimu* player |
-| **O** | *goma* tourism | *gome* excursion | *gomi* outing | *gomo* to go for an outing | *gomu* tourist |
-| **U** | *guma* kite | *gume* balloon | *gumi* toy | *gumo* doll | *gumu* spinning top |
+| **A** | *gama* festival | *game* carnival | *gami* tourism | *gamo* birthday | *gamu* toast (drink) |
+| **E** | *gema* ball (dance) |  | *gemi* party | *gemo* to dance | *gemu* dancer |
+| **I** | *gima* match (game) | *gime* game |  | *gimo* to play (a game) | *gimu* player |
+| **O** | *goma* dance | *gome* excursion | *gomi* outing | *gomo* to go for an outing | *gomu* tourist |
+| **U** | *guma* kite | *gume* balloon | *gumi* doll | *gumo* toy | *gumu* spinning top |
 
-**Longer words:** *gamida* amusement park, *gamivi* to have fun, *gamuvi* to toast, to make a toast, *gemidi* nightclub, *gimihi* chess, *gumosi* puppet.
+**Longer words:** *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gimehi* chess, *gimehibi* chess player, *gimenoki* point, score, scoreboard, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gomadi* nightclub, *gumisi* puppet.
 
 ## G-G: Musical instruments
 
@@ -145,13 +145,13 @@ Rhythm and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gara* conductor | *gare* composer | *gari* musician | *garo* singer |  |
-| **E** | *gera* album | *gere* song | *geri* music | *gero* chorus | *geru* stanza |
-| **I** |  |  | *giri* breath |  |  |
-| **O** | *gora* drum kit | *gore* electronic keyboard | *gori* musical instrument | *goro* tambourine | *goru* harmonica |
-| **U** | *gura* video game | *gure* board | *guri* deck of cards | *guro* puzzle | *guru* die |
+| **A** | *gara* conductor | *gare* composer | *gari* musician | *garo* singer | *garu* musical instrument |
+| **E** | *gera* album |  |  | *gero* chorus, refrain | *geru* song |
+| **I** |  |  | *giri* breath, stamina |  | *giru* stanza |
+| **O** | *gora* drum kit | *gore* electronic keyboard | *gori* music | *goro* tambourine | *goru* harmonica |
+| **U** | *gura* video game | *gure* board (for games) | *guri* deck of cards | *guro* puzzle | *guru* die, dice |
 
-**Longer words:** *gerevu* to hum, *gerihi* sheet music, *gerivi* to play, *gimosi* playing card, *gurivi* to shuffle.
+**Longer words:** *gerubi* bard, *geruvu* to hum, *gimosi* playing card, *gorihi* sheet music, *gorivi* to play (an instrument), *gurivi* to shuffle.
 
 ## G-S: Style and fashion
 
@@ -170,9 +170,10 @@ Rhythm and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *gafa* champion |  |  |  |  |
 | **E** |  |  | *gefi* rhythm |  |  |
 | **I** | *gifa* chromatic scale | *gife* diatonic scale | *gifi* musical scale | *gifo* pentatonic scale | *gifu* arpeggio |
-| **O** | *gofa* consonance |  | *gofi* harmony |  | *gofu* dissonance |
+| **O** | *gofa* consonance |  | *gofi* harmony (music) |  | *gofu* dissonance |
 | **U** | *gufa* ascending melody |  | *gufi* melody |  | *gufu* descending melody |
 
 **Longer words:** *gifuvi* to arpeggiate, *gofivi* to harmonize.
@@ -211,13 +212,13 @@ Rhythm and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gada* mountaineering | *gade* skiing | *gadi* adventure sport | *gado* skateboarding | *gadu* surfing |
+| **A** | *gada* mountaineering, climbing | *gade* skiing | *gadi* adventure sport | *gado* skateboarding, skateboard | *gadu* surfing |
 | **E** | *geda* karate | *gede* capoeira | *gedi* martial art | *gedo* judo | *gedu* jiu-jitsu |
-| **I** | *gida* header | *gide* throw |  | *gido* dribble | *gidu* slide tackle |
-| **O** | *goda* final | *gode* semifinal | *godi* round | *godo* quarterfinals | *godu* knockout stage |
+| **I** | *gida* header (soccer) | *gide* throw, shot | *gidi* dribble | *gido* toy figure | *gidu* slide tackle |
+| **O** | *goda* final (championship) | *gode* semifinal | *godi* round (of a tournament) | *godo* quarterfinals | *godu* knockout stage |
 | **U** | *guda* carousel, merry-go-round | *gude* seesaw | *gudi* swing | *gudo* playground slide | *gudu* yo-yo |
 
-**Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gidavi* to head the ball, *gidovi* to dribble.
+**Longer words:** *gadavi* to climb, *gadevi* to ski, *gaduvi* to surf, *gidavi* to head the ball, *gidivi* to dribble.
 
 ## G-L: Chess game
 
@@ -239,11 +240,11 @@ Rhythm and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaxa* presto | *gaxe* allegro | *gaxi* moderato | *gaxo* adagio | *gaxu* largo |
-| **E** | *gexa* accelerando |  | *gexi* a tempo |  | *gexu* ritardando |
-| **I** | *gixa* fortissimo | *gixe* forte | *gixi* dynamics | *gixo* piano | *gixu* pianissimo |
+| **A** | *gaxa* presto | *gaxe* allegro | *gaxi* moderato | *gaxo* prize, trophy | *gaxu* largo |
+| **E** | *gexa* accelerando |  | *gexi* a tempo | *gexo* adagio | *gexu* ritardando |
+| **I** | *gixa* fortissimo | *gixe* forte (dynamics) | *gixi* dynamics (music) | *gixo* piano (dynamics) | *gixu* pianissimo |
 | **O** | *goxa* crescendo |  |  |  | *goxu* decrescendo |
-| **U** | *guxa* staccato | *guxe* accent | *guxi* articulation | *guxo* tenuto | *guxu* legato |
+| **U** | *guxa* staccato | *guxe* accent (music) | *guxi* articulation | *guxo* tenuto | *guxu* legato |
 
 **Longer words:** *gaxaxa* prestissimo, *gaxuxu* larghissimo, *gexavi* to pick up the tempo, *gexuvi* to slow the tempo, *gixaxa* fortississimo, *gixuxu* pianississimo.
 

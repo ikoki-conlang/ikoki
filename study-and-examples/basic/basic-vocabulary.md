@@ -10,86 +10,86 @@ Start here. Learn a group a day, and say each word aloud.
 
 | Ikoki | English |
 |---|---|
-| *bela* | mother |
-| *belo* | father |
+| *bale* | mother |
+| *belu* | father |
 | *bila* | sister |
-| *bilo* | brother |
-| *bola* | daughter |
-| *bolo* | son |
-| *beta* | woman, lady |
-| *beto* | man |
+| *bulo* | brother |
+| *buba* | daughter |
+| *boli* | son |
+| *boti* | woman, lady |
+| *bute* | man |
 | *abipu* | friendly, friend, friendship |
-| *boti* | child |
+| *botu* | child |
 
 ## Home
 
 | Ikoki | English |
 |---|---|
-| *disi* | house, home |
-| *dusi* | door |
-| *duso* | window |
-| *dosi* | table |
-| *dosa* | bed |
-| *domo* | room, bedroom |
-| *viso* | key |
+| *diso* | house, home |
+| *desi* | door |
+| *dato* | window |
+| *doya* | table |
+| *duse* | bed |
+| *dumo* | room, bedroom |
+| *veyu* | key |
 
 ## Food and drink
 
 | Ikoki | English |
 |---|---|
-| *pili* | water |
-| *pruse* | coffee |
+| *pilo* | water |
+| *priso* | coffee |
 | *prusu* | tea |
-| *prase* | bread |
-| *prife* | rice |
-| *prefi* | meat |
-| *prosi* | soup |
+| *proyu* | bread |
+| *prefa* | rice |
+| *prifo* | meat |
+| *proxa* | soup |
 | *prene* | apple |
 
 ## City and travel
 
 | Ikoki | English |
 |---|---|
-| *dibi* | city |
-| *davo* | street |
-| *davi* | way, road, path |
-| *dapi* | market, fair |
-| *daki* | school |
-| *diya* | hospital |
-| *vide* | car |
+| *dobi* | city |
+| *devi* | street |
+| *dave* | way, road, path |
+| *dopu* | market, fair |
+| *dako* | school |
+| *diye* | hospital |
+| *vido* | car |
 | *vedo* | bus |
 
 ## Nature
 
 | Ikoki | English |
 |---|---|
-| *dare* | sun |
+| *dure* | sun |
 | *daro* | moon |
-| *dari* | sky |
+| *dora* | sky |
 | *dire* | tree |
-| *preli* | flower |
-| *dura* | sea |
-| *teli* | rain |
-| *tali* | wind |
+| *proli* | flower |
+| *duhe* | sea |
+| *telu* | rain |
+| *tilo* | wind |
 
 ## Animals
 
 | Ikoki | English |
 |---|---|
-| *pride* | dog |
-| *prido* | cat |
-| *pradi* | bird |
-| *prudi* | fish |
-| *prede* | horse |
+| *prazo* | dog |
+| *prixe* | cat |
+| *prado* | bird |
+| *prude* | fish |
+| *pruve* | horse |
 
 ## Time
 
 | Ikoki | English |
 |---|---|
-| *tina* | day |
-| *tine* | morning |
+| *ote* | day |
+| *tone* | morning |
 | *tino* | afternoon |
-| *tinu* | night, evening |
+| *eto* | night, evening |
 | *tizi* | today |
 | *atizu* | tomorrow |
 | *uzita* | yesterday |

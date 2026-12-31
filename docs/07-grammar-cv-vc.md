@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md) · [日本語](../ja/docs/07-grammar-cv-vc.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 
@@ -204,7 +204,7 @@ A grammar word can take one ending and stay in one syllable. *-m* is for people.
 | *abom* | our, ours |
 | *ebom* | your, yours (plural) |
 
-The owner comes before the thing and its qualities, and after a number: *uni bam bolo*, my two sons.
+The owner comes before the thing and its qualities, and after a number: *uni bam boli*, my two sons.
 
 ### Places
 
@@ -216,7 +216,7 @@ The owner comes before the thing and its qualities, and after a number: *uni bam
 | *yos* | behind |
 | *xis* | at the center of, in the middle of |
 
-*Zes dosi*, on the table. Without the ending, the word tells where the thing itself is: *ze diro*, the high branch.
+*Zes doya*, on the table. Without the ending, the word tells where the thing itself is: *ze diro*, the high branch.
 
 ### Someone, something
 

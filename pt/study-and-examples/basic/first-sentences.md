@@ -10,12 +10,12 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 
 | ikoki | Português |
 |---|---|
-| Afimu tine! | Bom dia! |
-| Afimu tinu! | Boa noite! |
+| Afimu tone! | Bom dia! |
+| Afimu eto! | Boa noite! |
 | Ba ake. | Eu sei. |
 | Hu ake. | Eu não sei. |
-| Ba buhi pili. | Eu bebo água. |
-| Mi pruse. | Eu quero café. |
+| Ba buhi pilo. | Eu bebo água. |
+| Mi priso. | Eu quero café. |
 | Kre epibo. | Eu tenho fome. |
 | Kre esibo. | Eu tenho sede. |
 | Kre etibo. | Estou com sono. |
@@ -32,12 +32,12 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Ade ada! | Venha aqui! |
 | Mu bova! | Não corra! |
 | Mu eko! | Não fale! |
-| Prido ire. | O gato dorme. |
-| Tizi teli izu. | Hoje chove. |
-| Disi gi anisu. | A casa é grande. |
-| Disi gi usina. | A casa é pequena. |
-| Pruse gi aditu. | O café está quente. |
-| Pili gi utida. | A água está fria. |
+| Prixe ire. | O gato dorme. |
+| Tizi telu izu. | Hoje chove. |
+| Diso gi anisu. | A casa é grande. |
+| Diso gi usina. | A casa é pequena. |
+| Priso gi aditu. | O café está quente. |
+| Pilo gi utida. | A água está fria. |
 | Afimu tino! | Boa tarde! |
 | Igli! | Obrigado! |
 | Ha, ba ake. | Sim, eu sei. |
@@ -50,19 +50,19 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Gi amiru. | Eu estou feliz. |
 | Gi urima. | Eu estou triste. |
 | Kre utida. | Eu estou com frio. |
-| Kre tini. | Eu tenho tempo. |
+| Kre tine. | Eu tenho tempo. |
 | Kre name. | Eu tenho dinheiro. |
 | Emu ire. | Eu preciso dormir. |
 | Emu bavu. | Eu preciso comer. |
-| Mi pili. | Eu quero água. |
+| Mi pilo. | Eu quero água. |
 | Mi ire. | Eu quero dormir. |
 | Mi isa. | Eu quero sair. |
 | Te isa. | Eu vou sair. |
 | Te bavu. | Eu vou comer. |
 | To adi. | Eu cheguei. |
 | Ba evu gre. | Eu trabalho muito. |
-| Ba buhi pruso. | Eu bebo leite. |
-| Ba bavu prase. | Eu como pão. |
+| Ba buhi pruse. | Eu bebo leite. |
+| Ba bavu proyu. | Eu como pão. |
 | Ba oki gre. | Eu leio muito. |
 | Bi behi afimu. | Ela canta bem. |
 | Bi bova abivu. | Ele corre rápido. |
@@ -77,31 +77,31 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Abo te isa. | Nós vamos sair. |
 | Ogi ada! | Espere aqui! |
 | Ade po ba! | Venha comigo! |
-| Asu dusi! | Abra a porta! |
-| Usa duso! | Feche a janela! |
+| Asu desi! | Abra a porta! |
+| Usa dato! | Feche a janela! |
 | Mu boye! | Não chore! |
 | Mu ire! | Não durma! |
 | Ka gi bi? | Quem é ele? |
 | Ka ake? | Quem sabe? |
 | Bi gi ki? | Onde está ele? |
 | To bri ke? | O que você viu? |
-| Buta boye. | O bebê chora. |
-| Pride pridevi. | O cachorro late. |
-| Pradi behi. | O pássaro canta. |
-| Boti ohi. | A criança brinca. |
-| Dusi gi osivo. | A porta está aberta. |
-| Duso gi oviso. | A janela está fechada. |
-| Prosi gi aditu. | A sopa está quente. |
-| Prisi gi odino. | A comida está pronta. |
-| Davo gi asixu. | A rua é longa. |
-| Dosi gi usina. | A mesa é pequena. |
+| Beta boye. | O bebê chora. |
+| Prazo prazovi. | O cachorro late. |
+| Prado behi. | O pássaro canta. |
+| Botu ohi. | A criança brinca. |
+| Desi gi osivo. | A porta está aberta. |
+| Dato gi oviso. | A janela está fechada. |
+| Proxa gi aditu. | A sopa está quente. |
+| Presi gi odino. | A comida está pronta. |
+| Devi gi asixu. | A rua é longa. |
+| Doya gi usina. | A mesa é pequena. |
 | Kahe gi afimu. | O livro é bom. |
-| Saki gi umifa. | O filme é ruim. |
-| Vide gi unima. | O carro é caro. |
-| Prase gi aminu. | O pão é barato. |
-| Tina gi akiru. | O dia está bonito. |
-| Tinu gi utida. | A noite está fria. |
-| Pili gi afimu. | A água é boa. |
+| Soku gi umifa. | O filme é ruim. |
+| Vido gi unima. | O carro é caro. |
+| Proyu gi aminu. | O pão é barato. |
+| Ote gi akiru. | O dia está bonito. |
+| Eto gi utida. | A noite está fria. |
+| Pilo gi afimu. | A água é boa. |
 | Tizi gi utida. | Hoje faz frio. |
 | Da gi afimu. | Isso é bom. |
 | Da gi uvima. | Isso é difícil. |
@@ -117,20 +117,20 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi gi abigu. | Ela está calma. |
 | Bi gi ugiba. | Ele está bravo. |
 | Bi gi alimu. | Ela é corajosa. |
-| Voso gi alisu. | O copo está cheio. |
-| Voso gi usila. | O copo está vazio. |
-| Dure gi aniyu. | O rio é fundo. |
-| Dasu gi adisu. | O chão está limpo. |
-| Dasu gi usida. | O chão está sujo. |
-| Vibi gi uyila. | A roupa está seca. |
+| Vesa gi alisu. | O copo está cheio. |
+| Vesa gi usila. | O copo está vazio. |
+| Deru gi aniyu. | O rio é fundo. |
+| Dosu gi adisu. | O chão está limpo. |
+| Dosu gi usida. | O chão está sujo. |
+| Vibe gi uyila. | A roupa está seca. |
 | Prusu gi utida. | O chá está frio. |
-| Vusa uso. | A faca corta. |
-| Gami to ita. | A festa acabou. |
+| Vaso uso. | A faca corta. |
+| Gemi to ita. | A festa acabou. |
 | Ukiha gi afimu. | O silêncio é bom. |
 | Gra emifo! | Que surpresa! |
 | Gra agitu! | Que sorte! |
 | Afimu agitu! | Boa sorte! |
-| Iga vide! | Pare o carro! |
+| Iga vido! | Pare o carro! |
 | Ope xe! | Vire à direita! |
 | Ope xo! | Vire à esquerda! |
 | Ba ode afimu. | Eu dirijo bem. |
@@ -138,8 +138,8 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi ohe. | Ele mente. |
 | Bi to mare. | Ela sorriu. |
 | Bi to izu. | Ele caiu. |
-| Dare to ari. | O sol nasceu. |
-| Tini eda. | O tempo passa. |
+| Dure to ari. | O sol nasceu. |
+| Tine eda. | O tempo passa. |
 | Daro gi akiru. | A lua é bonita. |
 | Bi iri abigu. | Ela é calma. |
 | Bi iri urima. | Ele é triste. |
@@ -151,137 +151,137 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 |---|---|
 | Afli ki? | Onde você mora? |
 | Mi ke? | O que você quer? |
-| Uku mi pruse? | Você quer café? |
+| Uku mi priso? | Você quer café? |
 | Uku be gi afimu? | Você está bem? |
-| Viso gi ki? | Onde está a chave? |
+| Veyu gi ki? | Onde está a chave? |
 | Oko nevi da? | Quanto custa isso? |
-| Mi bavu prase. | Eu quero comer pão. |
-| Hu mi prosi. | Eu não quero sopa. |
-| Ba gle geri. | Eu gosto de música. |
+| Mi bavu proyu. | Eu quero comer pão. |
+| Hu mi proxa. | Eu não quero sopa. |
+| Ba gle gori. | Eu gosto de música. |
 | Emu lumo. | Eu preciso de ajuda. |
 | Te ire. | Eu vou dormir. |
 | Bi hu gi ada. | Ele não está aqui. |
-| Vide gi afitu. | O carro é novo. |
-| Dusi gi osivo. | A porta está aberta. |
-| Dapo gi oviso. | A loja está fechada. |
-| Pride kre epibo. | O cachorro está com fome. |
+| Vido gi afitu. | O carro é novo. |
+| Desi gi osivo. | A porta está aberta. |
+| Depi gi oviso. | A loja está fechada. |
+| Prazo kre epibo. | O cachorro está com fome. |
 | Boto buhi promo. | O menino bebe suco. |
-| Bi buhi utida pruso. | Ela bebe leite frio. |
+| Bi buhi utida pruse. | Ela bebe leite frio. |
 | To ikri kahe. | Eu comprei um livro. |
 | To udi vedo. | Eu perdi o ônibus. |
-| Bi to asu duso. | Ela abriu a janela. |
+| Bi to asu dato. | Ela abriu a janela. |
 | To eri ito. | Eu acordei cedo. |
-| Abo eda pu disi. | Nós vamos para casa. |
+| Abo eda pu diso. | Nós vamos para casa. |
 | Atizu ba evu. | Amanhã eu trabalho. |
-| Ba ode vide. | Eu dirijo o carro. |
+| Ba ode vido. | Eu dirijo o carro. |
 | Tizi gi uteda. | Hoje está muito frio. |
-| Bi kre une bolo. | Ele tem três filhos. |
-| Usa dusi! | Feche a porta! |
-| Ba afli ape daki. | Eu moro perto da escola. |
-| Prisi gi afimu. | A comida está boa. |
+| Bi kre une boli. | Ele tem três filhos. |
+| Usa desi! | Feche a porta! |
+| Ba afli ape dako. | Eu moro perto da escola. |
+| Presi gi afimu. | A comida está boa. |
 | To adi ko? | Quando você chegou? |
 | Gi iki? | Como você está? |
 | Ku gi urima? | Por que você está triste? |
-| Ka to asu dusi? | Quem abriu a porta? |
+| Ka to asu desi? | Quem abriu a porta? |
 | Bam kahe gi ki? | Onde está o meu livro? |
-| Domu gi ki? | Onde está o banheiro? |
+| Dime gi ki? | Onde está o banheiro? |
 | Uku ake prayi? | Você sabe cozinhar? |
 | Uku kre epibo? | Você tem fome? |
 | Uku be gle prusu? | Você gosta de chá? |
 | Uku te isa tizi? | Você vai sair hoje? |
 | Uku ma ogi? | Você pode esperar? |
-| Mi ikri vide. | Eu quero comprar um carro. |
-| Mi eda pu disi. | Eu quero ir para casa. |
-| Mi bri dura. | Eu quero ver o mar. |
+| Mi ikri vido. | Eu quero comprar um carro. |
+| Mi eda pu diso. | Eu quero ir para casa. |
+| Mi bri duhe. | Eu quero ver o mar. |
 | Emu eda pu beri. | Eu preciso ir ao médico. |
 | Emu eko po be. | Eu preciso falar com você. |
 | Me evu atizu. | Eu tenho que trabalhar amanhã. |
 | Ba gle prayi. | Eu gosto de cozinhar. |
 | Ba gle da kahe. | Eu gosto deste livro. |
-| Ba hu gle prudi. | Eu não gosto de peixe. |
+| Ba hu gle prude. | Eu não gosto de peixe. |
 | Hu kre name. | Eu não tenho dinheiro. |
-| Ba to hu bri prido. | Eu não vi o gato. |
+| Ba to hu bri prixe. | Eu não vi o gato. |
 | To bavu prene. | Eu comi uma maçã. |
-| To udi viso. | Eu perdi a chave. |
-| To ika bem kohu. | Eu esqueci o seu nome. |
+| To udi veyu. | Eu perdi a chave. |
+| To ika bem kohi. | Eu esqueci o seu nome. |
 | To idu kahe. | Eu encontrei o livro. |
-| To aise vibi. | Eu lavei a roupa. |
-| To usa duso. | Eu fechei a janela. |
-| To bri sofi pradi. | Eu vi um pássaro azul. |
-| Ba buhi pruse pi tine. | Eu bebo café de manhã. |
-| Ba evu pi tinu. | Eu trabalho à noite. |
+| To aise vibe. | Eu lavei a roupa. |
+| To usa dato. | Eu fechei a janela. |
+| To bri sofi prado. | Eu vi um pássaro azul. |
+| Ba buhi priso pi tone. | Eu bebo café de manhã. |
+| Ba evu pi eto. | Eu trabalho à noite. |
 | Ba oki atu ire. | Eu leio antes de dormir. |
 | Kre erimo pa be. | Eu tenho saudade de você. |
-| Kre uni bilo. | Eu tenho dois irmãos. |
-| Kre umila pa pride. | Eu tenho medo de cachorro. |
-| Bi kre bola. | Ela tem uma filha. |
-| Bi gerivi goge. | Ela toca piano. |
-| Bi evu pi diya. | Ela trabalha no hospital. |
+| Kre uni bulo. | Eu tenho dois irmãos. |
+| Kre umila pa prazo. | Eu tenho medo de cachorro. |
+| Bi kre buba. | Ela tem uma filha. |
+| Bi gorivi goge. | Ela toca piano. |
+| Bi evu pi diye. | Ela trabalha no hospital. |
 | Bi to ikri safi voba. | Ela comprou um vestido vermelho. |
 | Bi kre ugiba. | Ela está com raiva. |
 | Bi kla adi ito. | Ela sempre chega cedo. |
-| Bi klu buhi pruse. | Ela nunca bebe café. |
+| Bi klu buhi priso. | Ela nunca bebe café. |
 | Bi afli ape ada. | Ele mora perto daqui. |
 | Bi to udi lavi. | Ele perdeu o emprego. |
-| Bi to uvi voso. | Ele quebrou o copo. |
+| Bi to uvi vesa. | Ele quebrou o copo. |
 | Bi eko aheku. | Ele fala muito alto. |
 | Bi ite pri ire. | Ele ainda está dormindo. |
 | Bi eti to ida. | Ele já foi embora. |
 | Bi gi bam abipu. | Ele é meu amigo. |
-| Abo bavu pi prisidi. | Nós comemos na cozinha. |
+| Abo bavu pi presidi. | Nós comemos na cozinha. |
 | Abo gi abipu. | Nós somos amigos. |
-| Abo kre pride. | Nós temos um cachorro. |
+| Abo kre prazo. | Nós temos um cachorro. |
 | Abo emu lumo. | Nós precisamos de ajuda. |
-| Bo afli pi dibi. | Eles moram na cidade. |
-| Bo kre anisu disi. | Eles têm uma casa grande. |
-| Boti gi pi daki. | As crianças estão na escola. |
-| Prido gi zes dosi. | O gato está em cima da mesa. |
-| Prido buhi pruso. | O gato bebe leite. |
-| Pride gi pi davo. | O cachorro está na rua. |
-| Buta kre etibo. | O bebê está com sono. |
-| Pruse gi adetu. | O café está muito quente. |
-| Prase gi zes dosi. | O pão está em cima da mesa. |
+| Bo afli pi dobi. | Eles moram na cidade. |
+| Bo kre anisu diso. | Eles têm uma casa grande. |
+| Botu gi pi dako. | As crianças estão na escola. |
+| Prixe gi zes doya. | O gato está em cima da mesa. |
+| Prixe buhi pruse. | O gato bebe leite. |
+| Prazo gi pi devi. | O cachorro está na rua. |
+| Beta kre etibo. | O bebê está com sono. |
+| Priso gi adetu. | O café está muito quente. |
+| Proyu gi zes doya. | O pão está em cima da mesa. |
 | Beri to adi ito. | O médico chegou cedo. |
 | Vedo to iga ada. | O ônibus parou aqui. |
 | Kahe gi ageku. | O livro é muito interessante. |
-| Domo gi usiba. | O quarto está escuro. |
-| Dari gi sofi. | O céu está azul. |
-| Bota kre preli. | A menina tem uma flor. |
-| Beta to ikri prase. | A mulher comprou pão. |
-| Bam disi gi usina. | A minha casa é pequena. |
-| Dapo asu ito. | A loja abre cedo. |
-| Prosi gi pe prafe. | A sopa está sem sal. |
-| Dosa gi ademu. | A cama é muito confortável. |
-| Bam bela gi uriba. | Minha mãe está doente. |
-| Bam belo evu gre. | Meu pai trabalha muito. |
-| Bam bilo gi anizu. | Meu irmão é alto. |
-| Bam bola gle geri. | Minha filha gosta de música. |
-| Bam balo kehivi kehi. | Meu avô conta histórias. |
-| Bam vide gi utifa. | Meu carro é velho. |
+| Dumo gi usiba. | O quarto está escuro. |
+| Dora gi sofi. | O céu está azul. |
+| Bota kre proli. | A menina tem uma flor. |
+| Boti to ikri proyu. | A mulher comprou pão. |
+| Bam diso gi usina. | A minha casa é pequena. |
+| Depi asu ito. | A loja abre cedo. |
+| Proxa gi pe prafe. | A sopa está sem sal. |
+| Duse gi ademu. | A cama é muito confortável. |
+| Bam bale gi uriba. | Minha mãe está doente. |
+| Bam belu evu gre. | Meu pai trabalha muito. |
+| Bam bulo gi anizu. | Meu irmão é alto. |
+| Bam buba gle gori. | Minha filha gosta de música. |
+| Bam balo kezivi kezi. | Meu avô conta histórias. |
+| Bam vido gi utifa. | Meu carro é velho. |
 | Tizi hu evu. | Hoje eu não trabalho. |
-| Tizi gi tenu anu. | Hoje é sábado. |
+| Tizi gi tano anu. | Hoje é sábado. |
 | Tizi gi adetu. | Hoje está muito quente. |
-| Uzita teli to izu gre. | Ontem choveu muito. |
-| Uzita to ge pi disi. | Ontem eu fiquei em casa. |
-| Atizu te vidivi. | Amanhã eu vou viajar. |
-| Ilku zara! | Apague a luz! |
-| Aise beso! | Lave as mãos! |
-| Adu voso pa pili. | Traga um copo de água. |
+| Uzita telu to izu gre. | Ontem choveu muito. |
+| Uzita to ge pi diso. | Ontem eu fiquei em casa. |
+| Atizu te vadevi. | Amanhã eu vou viajar. |
+| Ilku zare! | Apague a luz! |
+| Aise buso! | Lave as mãos! |
+| Adu vesa pa pilo. | Traga um copo de água. |
 | Eko fe pe igo. | Fale mais devagar. |
-| Mu asu duso! | Não abra a janela! |
+| Mu asu dato! | Não abra a janela! |
 | Da gi unema. | Isso é muito caro. |
 | Da gi afehu. | Isso é muito importante. |
-| Da gi bam bolo. | Este é meu filho. |
+| Da gi bam boli. | Este é meu filho. |
 | Vofi pri ogi. | O passageiro está esperando. |
 | Vofi to ika vola. | O passageiro esqueceu a mala. |
-| Vide gi pe pelu. | O carro está sem gasolina. |
+| Vido gi pe pelu. | O carro está sem gasolina. |
 | Kuhi gi safi. | O semáforo está vermelho. |
-| Ope xe pi dubo. | Vire à direita na esquina. |
-| Ado davo gi oviso. | A próxima rua está fechada. |
+| Ope xe pi debo. | Vire à direita na esquina. |
+| Ado devi gi oviso. | A próxima rua está fechada. |
 | Vuda gi epa ada. | O aeroporto fica longe daqui. |
-| Ba ode pi tinu. | Eu dirijo à noite. |
+| Ba ode pi eto. | Eu dirijo à noite. |
 | Ba gle ode. | Eu gosto de dirigir. |
-| Nime gi anezu. | O preço é muito alto. |
+| Nema gi anezu. | O preço é muito alto. |
 | Name to ita. | O dinheiro acabou. |
 | Bi to tavo oxiko. | Ela resolveu o problema. |
 | Bi to toso gre. | Ele demorou muito. |
@@ -294,180 +294,180 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Ba ihu pi be. | Eu confio em você. |
 | Bi kre umila pa usiba. | Ela tem medo do escuro. |
 | Bi to udi mera. | Ele perdeu a esperança. |
-| Gimi gi uvema. | O jogo é muito difícil. |
-| Abo ifu gimi. | Nós ganhamos o jogo. |
-| Bo to ufi gimi. | Eles perderam o jogo. |
-| Ba gimo gimihi po bam bolo. | Eu jogo xadrez com meu filho. |
-| Mabu gi pi uvita. | O rei está em perigo. |
-| Davi gi uveta. | A estrada é muito perigosa. |
-| Tali gi agesu. | O vento está muito forte. |
-| Pali iri uteda. | O gelo é muito frio. |
+| Gime gi uvema. | O jogo é muito difícil. |
+| Abo ifu gime. | Nós ganhamos o jogo. |
+| Bo to ufi gime. | Eles perderam o jogo. |
+| Ba gimo gimehi po bam boli. | Eu jogo xadrez com meu filho. |
+| Moba gi pi uvita. | O rei está em perigo. |
+| Dave gi uveta. | A estrada é muito perigosa. |
+| Tilo gi agesu. | O vento está muito forte. |
+| Peli iri uteda. | O gelo é muito frio. |
 | Uvedi gi adisu. | A sala está limpa. |
-| Dasu pa prisidi gi usida. | O chão da cozinha está sujo. |
-| Bam domo gi usina la usiba. | Meu quarto é pequeno e escuro. |
-| Vasi gi usila. | A caixa está vazia. |
+| Dosu pa presidi gi usida. | O chão da cozinha está sujo. |
+| Bam dumo gi usina la usiba. | Meu quarto é pequeno e escuro. |
+| Vuso gi usila. | A caixa está vazia. |
 | Voli gi asezu. | O saco está muito pesado. |
 | Goge gi utifa. | O piano é velho. |
-| Ba ike afitu koha. | Eu aprendo uma língua nova. |
-| Ba iko na tina. | Eu escrevo todos os dias. |
-| Geri gi akiru. | A música é bonita. |
+| Ba ike afitu kihe. | Eu aprendo uma língua nova. |
+| Ba iko na ote. | Eu escrevo todos os dias. |
+| Gori gi akiru. | A música é bonita. |
 | To irka name tizi. | Eu recebi dinheiro hoje. |
 | Be ahimu kre epibo. | Você deve estar com fome. |
-| Ba fape davi. | Eu conheço o caminho. |
-| Bam boso eribovi. | Meu pé dói. |
+| Ba fape dave. | Eu conheço o caminho. |
+| Bam bise eribovi. | Meu pé dói. |
 | Bi kre naye pi duha. | Ela tem uma conta no banco. |
 | Ba ipli vi be eyi. | Eu espero que você volte. |
-| Ba gi amiru biti. | Eu sou uma pessoa feliz. |
+| Ba gi amiru bito. | Eu sou uma pessoa feliz. |
 | Tizi bi gi urima. | Hoje ela está triste. |
 
 ## Grupo 3
 
 | ikoki | Português |
 |---|---|
-| Bam kohu gi Lara. | Meu nome é Lara. |
-| Bem kohu gi ke? | Qual é o seu nome? |
-| Bam bolo pri ire. | Meu filho está dormindo. |
-| Bam bela afli epa. | Minha mãe mora longe. |
+| Bam kohi gi Lara. | Meu nome é Lara. |
+| Bem kohi gi ke? | Qual é o seu nome? |
+| Bam boli pri ire. | Meu filho está dormindo. |
+| Bam bale afli epa. | Minha mãe mora longe. |
 | Uku ma evi ba? | Você pode me ajudar? |
-| Mi voso pa pili. | Eu quero um copo de água. |
-| Bi evu pi daki. | Ela trabalha na escola. |
-| Pride ire zos dosi. | O cachorro dorme embaixo da mesa. |
-| Viso gi zes dosi. | A chave está em cima da mesa. |
-| To bavu prife la prefi. | Eu comi arroz e carne. |
-| Bam bilo to ikri vide. | Meu irmão comprou um carro. |
-| Li teli izu, ba ge pi disi. | Se chover, eu fico em casa. |
-| Bi gle oki pi tinu. | Ela gosta de ler à noite. |
+| Mi vesa pa pilo. | Eu quero um copo de água. |
+| Bi evu pi dako. | Ela trabalha na escola. |
+| Prazo ire zos doya. | O cachorro dorme embaixo da mesa. |
+| Veyu gi zes doya. | A chave está em cima da mesa. |
+| To bavu prefa la prifo. | Eu comi arroz e carne. |
+| Bam bulo to ikri vido. | Meu irmão comprou um carro. |
+| Li telu izu, ba ge pi diso. | Se chover, eu fico em casa. |
+| Bi gle oki pi eto. | Ela gosta de ler à noite. |
 | Hu ake ki bi afli. | Eu não sei onde ele mora. |
-| Uku mi pruse lu prusu? | Você quer café ou chá? |
+| Uku mi priso lu prusu? | Você quer café ou chá? |
 | Bota mi ohi pi doba. | A menina quer brincar no parque. |
-| Kahe gi epi vale. | O livro está dentro da bolsa. |
-| Usa dusi, emo. | Feche a porta, por favor. |
-| Atizu ba eda pu dapi. | Amanhã eu vou ao mercado. |
-| Bam belo la bam bela gi ada. | Meu pai e minha mãe estão aqui. |
-| Bam bolo hu mi avu praba. | Meu filho não quer tomar banho. |
-| Prido gi ape duso. | O gato está perto da janela. |
-| To avu pruse pu be. | Eu fiz café para você. |
+| Kahe gi epi vile. | O livro está dentro da bolsa. |
+| Usa desi, emo. | Feche a porta, por favor. |
+| Atizu ba eda pu dopu. | Amanhã eu vou ao mercado. |
+| Bam belu la bam bale gi ada. | Meu pai e minha mãe estão aqui. |
+| Bam boli hu mi avu praba. | Meu filho não quer tomar banho. |
+| Prixe gi ape dato. | O gato está perto da janela. |
+| To avu priso pu be. | Eu fiz café para você. |
 | Bi hu mi eko po ba. | Ela não quer falar comigo. |
 | Mi vi be ade po ba. | Eu quero que você venha comigo. |
 | Ba ahu vi bi gi uriba. | Eu acho que ele está doente. |
 | Ba ake vi be gi uriga. | Eu sei que você está cansado. |
 | Hu ake ke avu. | Eu não sei o que fazer. |
-| Hu ake ka to asu dusi. | Eu não sei quem abriu a porta. |
-| To ikri prase la pruso pi dapi. | Eu comprei pão e leite no mercado. |
-| Ba gle pruse, lo hu gle prusu. | Eu gosto de café, mas não gosto de chá. |
-| To eda pu dapi, lo di to gi oviso. | Eu fui ao mercado, mas ele estava fechado. |
+| Hu ake ka to asu desi. | Eu não sei quem abriu a porta. |
+| To ikri proyu la pruse pi dopu. | Eu comprei pão e leite no mercado. |
+| Ba gle priso, lo hu gle prusu. | Eu gosto de café, mas não gosto de chá. |
+| To eda pu dopu, lo di to gi oviso. | Eu fui ao mercado, mas ele estava fechado. |
 | Gi uriga, alu to evu gre. | Eu estou cansado porque trabalhei muito. |
 | To hu isa, alu to kre etibo. | Eu não saí porque estava com sono. |
 | Te oki kahe atu ire. | Eu vou ler um livro antes de dormir. |
-| Ba buhi pili, ko kre esibo. | Eu bebo água quando tenho sede. |
+| Ba buhi pilo, ko kre esibo. | Eu bebo água quando tenho sede. |
 | Ba ire, ko gi uriga. | Eu durmo quando estou cansado. |
-| Emu ikri akrisi pu bam bela. | Eu preciso comprar um presente para minha mãe. |
-| To bri bem bilo pi davo uzita. | Eu vi seu irmão na rua ontem. |
-| To ika viso epi vide. | Eu esqueci a chave dentro do carro. |
+| Emu ikri akrisi pu bam bale. | Eu preciso comprar um presente para minha mãe. |
+| To bri bem bulo pi devi uzita. | Eu vi seu irmão na rua ontem. |
+| To ika veyu epi vido. | Eu esqueci a chave dentro do carro. |
 | To akri kahe pu bam bila. | Eu dei um livro para minha irmã. |
-| Mi afli ape dura. | Eu quero morar perto do mar. |
-| Ba afli po bam beta la bam bolo. | Eu moro com minha mulher e meu filho. |
+| Mi afli ape duhe. | Eu quero morar perto do mar. |
+| Ba afli po bam boti la bam boli. | Eu moro com minha mulher e meu filho. |
 | Uku mi bavu po ba tizi? | Você quer comer comigo hoje? |
-| Uku to bri bam viso? | Você viu a minha chave? |
+| Uku to bri bam veyu? | Você viu a minha chave? |
 | Uku ake ki bi evu? | Você sabe onde ela trabalha? |
 | Be emu ire fe ito. | Você precisa dormir mais cedo. |
-| Uku ma usa dusi, emo? | Você pode fechar a porta, por favor? |
+| Uku ma usa desi, emo? | Você pode fechar a porta, por favor? |
 | Be dro me eko po bi. | Você deveria falar com ela. |
-| Be me aise beso atu bavu. | Você tem que lavar as mãos antes de comer. |
+| Be me aise buso atu bavu. | Você tem que lavar as mãos antes de comer. |
 | Li be mi, ba ma evi. | Se você quiser, eu posso ajudar. |
 | Li bi adi ito, abo te isa. | Se ele chegar cedo, nós vamos sair. |
-| Li dro kre name, ba dro vidivi. | Se eu tivesse dinheiro, eu viajaria. |
+| Li dro kre name, ba dro vadevi. | Se eu tivesse dinheiro, eu viajaria. |
 | Ko to adi, bi eti to pri ire. | Quando eu cheguei, ela já estava dormindo. |
-| Ko teli izu, boti ohi pi disi. | Quando chove, as crianças brincam em casa. |
-| Bi to akri voso pa pili pu ba. | Ela me deu um copo de água. |
-| Bi afli pi disi ape dure. | Ela mora em uma casa perto do rio. |
-| Bi to ikri afitu vibi pu gami. | Ela comprou uma roupa nova para a festa. |
+| Ko telu izu, botu ohi pi diso. | Quando chove, as crianças brincam em casa. |
+| Bi to akri vesa pa pilo pu ba. | Ela me deu um copo de água. |
+| Bi afli pi diso ape deru. | Ela mora em uma casa perto do rio. |
+| Bi to ikri afitu vibe pu gemi. | Ela comprou uma roupa nova para a festa. |
 | Bi behi, ko gi amiru. | Ela canta quando está feliz. |
 | Bi to hu ade, alu gi uriba. | Ela não veio porque está doente. |
-| Bi gi fe anizu efe bilo. | Ela é mais alta do que o irmão. |
+| Bi gi fe anizu efe bulo. | Ela é mais alta do que o irmão. |
 | Bi to ihi vi te adi oti. | Ela disse que vai chegar tarde. |
-| Bi evu pi tine la kesivi pi tinu. | Ele trabalha de manhã e estuda à noite. |
-| Bi mi ike gerivi goge. | Ele quer aprender a tocar piano. |
-| Bi to udi viso pa disi. | Ele perdeu a chave de casa. |
-| Bi to kulovi ba uzita pi tinu. | Ele me ligou ontem à noite. |
-| Bi eko une koha. | Ele fala três línguas. |
-| Bi hu bavu prefi la hu prudi. | Ele não come carne nem peixe. |
-| Bi to isa pe usa dusi. | Ele saiu sem fechar a porta. |
+| Bi evu pi tone la kesivi pi eto. | Ele trabalha de manhã e estuda à noite. |
+| Bi mi ike gorivi goge. | Ele quer aprender a tocar piano. |
+| Bi to udi veyu pa diso. | Ele perdeu a chave de casa. |
+| Bi to kalovi ba uzita pi eto. | Ele me ligou ontem à noite. |
+| Bi eko une kihe. | Ele fala três línguas. |
+| Bi hu bavu prifo la hu prude. | Ele não come carne nem peixe. |
+| Bi to isa pe usa desi. | Ele saiu sem fechar a porta. |
 | Abo te bavu ipe tizi. | Nós vamos comer fora hoje. |
-| Abo to eda pu yulo pi tadu. | Nós fomos à praia no verão. |
-| Abo emu eko opi bem vimi. | Nós precisamos falar sobre o seu trabalho. |
-| Bo afli pi fi davo. | Eles moram na mesma rua. |
-| Bo to eda pu disi uta gami. | Eles foram para casa depois da festa. |
-| Bam bolo kre umila pa usiba. | Meu filho tem medo do escuro. |
-| Bam balo afli po bam bela. | Meu avô mora com a minha mãe. |
-| Bam bila te ailu pi tadu. | Minha irmã vai casar no verão. |
-| Bam beta evu pi dapo. | Minha mulher trabalha em uma loja. |
-| Bam abipu to ikri afitu disi. | Meu amigo comprou uma casa nova. |
-| Prido ire zes bam dosa. | O gato dorme em cima da minha cama. |
-| Pride to bova yos prido. | O cachorro correu atrás do gato. |
+| Abo to eda pu yolu pi tide. | Nós fomos à praia no verão. |
+| Abo emu eko opi bem vimo. | Nós precisamos falar sobre o seu trabalho. |
+| Bo afli pi fi devi. | Eles moram na mesma rua. |
+| Bo to eda pu diso uta gemi. | Eles foram para casa depois da festa. |
+| Bam boli kre umila pa usiba. | Meu filho tem medo do escuro. |
+| Bam balo afli po bam bale. | Meu avô mora com a minha mãe. |
+| Bam bila te ailu pi tide. | Minha irmã vai casar no verão. |
+| Bam boti evu pi depi. | Minha mulher trabalha em uma loja. |
+| Bam abipu to ikri afitu diso. | Meu amigo comprou uma casa nova. |
+| Prixe ire zes bam duse. | O gato dorme em cima da minha cama. |
+| Prazo to bova yos prixe. | O cachorro correu atrás do gato. |
 | Boto to izu la pri boye. | O menino caiu e está chorando. |
 | Beri to ihi vi ba emu uve. | O médico disse que eu preciso descansar. |
 | Kahe vi be to akri pu ba gi afimu. | O livro que você me deu é bom. |
-| Vide to iga yes disi. | O carro parou na frente da casa. |
-| Pruse gi fe aditu efe prusu. | O café está mais quente do que o chá. |
-| Beto vi afli ada gi beri. | O homem que mora aqui é médico. |
-| Bota to iko kaso pu belo. | A menina escreveu uma carta para o pai. |
-| Beta vi behi gi bam bela. | A mulher que canta é minha mãe. |
-| Duso pa domo gi osivo. | A janela do quarto está aberta. |
-| Pili pa dure gi uteda. | A água do rio está muito fria. |
-| Daki gi epa bam disi. | A escola fica longe da minha casa. |
-| Viso gi zos kahe. | A chave está embaixo do livro. |
-| Iri ne biti pi davo tizi. | Há muitas pessoas na rua hoje. |
-| Iri pradi pi dire. | Há um pássaro na árvore. |
+| Vido to iga yes diso. | O carro parou na frente da casa. |
+| Priso gi fe aditu efe prusu. | O café está mais quente do que o chá. |
+| Bute vi afli ada gi beri. | O homem que mora aqui é médico. |
+| Bota to iko kiso pu belu. | A menina escreveu uma carta para o pai. |
+| Boti vi behi gi bam bale. | A mulher que canta é minha mãe. |
+| Dato pa dumo gi osivo. | A janela do quarto está aberta. |
+| Pilo pa deru gi uteda. | A água do rio está muito fria. |
+| Dako gi epa bam diso. | A escola fica longe da minha casa. |
+| Veyu gi zos kahe. | A chave está embaixo do livro. |
+| Iri ne bito pi devi tizi. | Há muitas pessoas na rua hoje. |
+| Iri prado pi dire. | Há um pássaro na árvore. |
 | Uzita to ire gre oti. | Ontem eu dormi muito tarde. |
 | Atizu abo te eri ito. | Amanhã nós vamos acordar cedo. |
 | Atizu te gi utida. | Amanhã vai fazer frio. |
-| Tizi mi ge pi disi. | Hoje eu quero ficar em casa. |
-| Mu ika viso pi disi! | Não esqueça a chave em casa! |
-| Aisu voso zes dosi. | Coloque o copo em cima da mesa. |
-| Irfu dusi osivo, emo. | Deixe a porta aberta, por favor. |
-| Prike pa bem vide gi ke? | Qual é a cor do seu carro? |
-| Oko bolo be kre? | Quantos filhos você tem? |
-| Oko tanu bi kre? | Quantos anos ele tem? |
+| Tizi mi ge pi diso. | Hoje eu quero ficar em casa. |
+| Mu ika veyu pi diso! | Não esqueça a chave em casa! |
+| Aisu vesa zes doya. | Coloque o copo em cima da mesa. |
+| Irfu desi osivo, emo. | Deixe a porta aberta, por favor. |
+| Priko pa bem vido gi ke? | Qual é a cor do seu carro? |
+| Oko boli be kre? | Quantos filhos você tem? |
+| Oko tonu bi kre? | Quantos anos ele tem? |
 | Pa ka gi da viba? | De quem é este casaco? |
 | Pu ki eda? | Para onde você vai? |
-| Ku be to hu kulovi ba? | Por que você não me ligou? |
+| Ku be to hu kalovi ba? | Por que você não me ligou? |
 | Gi iki? | Tudo bem com você? |
 | Vofi mi eda pu vuda. | O passageiro quer ir para o aeroporto. |
-| To uda vofi su diya. | Eu levei o passageiro até o hospital. |
-| Xiva gi umifa, alu teli to izu. | O trânsito está ruim porque choveu. |
-| To iga vide ape dapi. | Eu parei o carro perto do mercado. |
-| Ope xo uta deva. | Vire à esquerda depois da ponte. |
-| Ba evu pi tine, pi tino la pi tinu. | Eu trabalho de manhã, de tarde e de noite. |
+| To uda vofi su diye. | Eu levei o passageiro até o hospital. |
+| Xiva gi umifa, alu telu to izu. | O trânsito está ruim porque choveu. |
+| To iga vido ape dopu. | Eu parei o carro perto do mercado. |
+| Ope xo uta dovu. | Vire à esquerda depois da ponte. |
+| Ba evu pi tone, pi tino la pi eto. | Eu trabalho de manhã, de tarde e de noite. |
 | Li be kre uno oxiko, ba ma evi. | Se você tem um problema, eu posso ajudar. |
-| Li gi utida, usa duso. | Se fizer frio, feche a janela. |
+| Li gi utida, usa dato. | Se fizer frio, feche a janela. |
 | Alimu gi anisu efe umila. | A coragem é maior do que o medo. |
-| Ukiha pa tinu ilke ba. | O silêncio da noite me acalma. |
-| Bi to mare, ko to bri bolo. | Ela sorriu quando viu o filho. |
+| Ukiha pa eto ilke ba. | O silêncio da noite me acalma. |
+| Bi to mare, ko to bri boli. | Ela sorriu quando viu o filho. |
 | Bi kre ne name, lo hu iri amiru. | Ele tem muito dinheiro, mas não é feliz. |
 | Kre ahizu vi bi te adi. | Eu tenho certeza de que ela vai chegar. |
 | Abo to tavo oxiko pe lumo. | Nós resolvemos o problema sem ajuda. |
-| Bi kesivi geri, la bi gerivi goge afemu. | Ela estuda música e toca piano muito bem. |
-| Bam bolo mi gimo gimihi po ba. | Meu filho quer jogar xadrez comigo. |
-| Fa anizu boto pa daki gi bam bilo. | O menino mais alto da escola é meu irmão. |
-| Da disi gi fe utifa efe davo. | Esta casa é mais velha do que a rua. |
-| To ika ki ba to aisu viso. | Eu esqueci onde coloquei a chave. |
+| Bi kesivi gori, la bi gorivi goge afemu. | Ela estuda música e toca piano muito bem. |
+| Bam boli mi gimo gimehi po ba. | Meu filho quer jogar xadrez comigo. |
+| Fa anizu boto pa dako gi bam bulo. | O menino mais alto da escola é meu irmão. |
+| Da diso gi fe utifa efe devi. | Esta casa é mais velha do que a rua. |
+| To ika ki ba to aisu veyu. | Eu esqueci onde coloquei a chave. |
 | Bi hu ake vi ba gi ada. | Ele não sabe que eu estou aqui. |
 | Bi to aku pu ba ki be to gi. | Ela me perguntou onde você estava. |
-| Ba klu to bri iki da akiru dibi. | Eu nunca vi uma cidade tão bonita. |
+| Ba klu to bri iki da akiru dobi. | Eu nunca vi uma cidade tão bonita. |
 | Bu mi opizo. | Todos querem paz. |
 | Num ake ahiru. | Ninguém sabe a verdade. |
-| To oke uno ahiku pi proli. | Eu ouvi um barulho no jardim. |
-| Biri gi uxisa, lo di gi akiru. | A vida é curta, mas é bonita. |
+| To oke uno ahiku pi prolipedi. | Eu ouvi um barulho no jardim. |
+| Biro gi uxisa, lo di gi akiru. | A vida é curta, mas é bonita. |
 | Kahe vi ba to oki uzita iri urema. | O livro que eu li ontem é muito triste. |
 | Mi ike afitu kuho tizi. | Eu quero aprender uma palavra nova hoje. |
-| Bi iko po xo beso. | Ela escreve com a mão esquerda. |
-| Bim bolo gi uteba. | O filho dela é muito tímido. |
-| Uku eti to bavu? To avu prosi. | Você já comeu? Eu fiz sopa. |
-| Beto pa sifu viba gi bam belo. | O homem de casaco preto é meu pai. |
+| Bi iko po xo buso. | Ela escreve com a mão esquerda. |
+| Bim boli gi uteba. | O filho dela é muito tímido. |
+| Uku eti to bavu? To avu proxa. | Você já comeu? Eu fiz sopa. |
+| Bute pa sifu viba gi bam belu. | O homem de casaco preto é meu pai. |
 | Te ire, alu atizu ba eri ito. | Eu vou dormir porque amanhã eu acordo cedo. |
-| Vada to adi uno tuna fe oti. | O avião chegou uma hora mais tarde. |
-| Preli pa proli gi safi la safa. | As flores do jardim são vermelhas e amarelas. |
-| Bu mi birivi pi opizo. | Todos querem viver em paz. |
-| Mi birivi gre. | Eu quero viver muito. |
+| Veda to adi uno tona fe oti. | O avião chegou uma hora mais tarde. |
+| Proli pa prolipedi gi safi la safa. | As flores do jardim são vermelhas e amarelas. |
+| Bu mi birovi pi opizo. | Todos querem viver em paz. |
+| Mi birovi gre. | Eu quero viver muito. |
 | Bi iri abigu, lo tizi bi gi ugiba. | Ele é calmo, mas hoje está bravo. |

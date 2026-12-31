@@ -25,8 +25,8 @@
 | *pu* | para, a |
 | *mu* | prohibido, no (en órdenes) |
 | *ada* | aquí |
-| *dusi* | puerta |
-| *duso* | ventana |
+| *desi* | puerta |
+| *dato* | ventana |
 | *kahe* | libro |
 
 ## Cómo funciona
@@ -35,7 +35,7 @@
 
 Algunas parejas dan vuelta la vocal en vez de la palabra entera: *ize* subir, *izo* bajar.
 
-***Mu* prohíbe:** *Mu asu dusi!*, ¡no abras la puerta!
+***Mu* prohíbe:** *Mu asu desi!*, ¡no abras la puerta!
 
 ***Pu* es a y para.** *Akri kahe pu bam bila*, dale el libro a mi hermana.
 
@@ -43,23 +43,23 @@ Algunas parejas dan vuelta la vocal en vez de la palabra entera: *ize* subir, *i
 
 | ikoki | Español |
 |---|---|
-| Asu dusi, emo. | Abre la puerta, por favor. |
-| Usa duso! | ¡Cierra la ventana! |
+| Asu desi, emo. | Abre la puerta, por favor. |
+| Usa dato! | ¡Cierra la ventana! |
 | Ade ada! | ¡Ven aquí! |
 | Mu ika kahe! | ¡No olvides el libro! |
-| Mi eda pu disi. | Quiero ir a casa. |
+| Mi eda pu diso. | Quiero ir a casa. |
 | Akri kahe pu bam bila. | Dale el libro a mi hermana. |
 | Ba aku, be uka. | Yo pregunto, tú respondes. |
-| Bo irka prase la akri pruse. | Ellos reciben pan y dan café. |
-| Uku aki bam kohu? | ¿Recuerdas mi nombre? |
+| Bo irka proyu la akri priso. | Ellos reciben pan y dan café. |
+| Uku aki bam kohi? | ¿Recuerdas mi nombre? |
 
 ## Una conversación
 
 | ikoki | Español |
 |---|---|
-| Ade ada, emo. Asu duso. | Ven aquí, por favor. Abre la ventana. |
-| Hu. Mu asu duso! | No. ¡No abras la ventana! |
-| Uku mi asu dusi? | ¿Quieres abrir la puerta? |
+| Ade ada, emo. Asu dato. | Ven aquí, por favor. Abre la ventana. |
+| Hu. Mu asu dato! | No. ¡No abras la ventana! |
+| Uku mi asu desi? | ¿Quieres abrir la puerta? |
 | Ha. Mi eda. Iha! | Sí. Quiero irme. ¡Adiós! |
 | Mu ika bem kahe! | ¡No olvides tu libro! |
 
@@ -74,9 +74,9 @@ Dilo en ikoki, después abre las respuestas.
 
 <details><summary>Respuestas</summary>
 
-- Usa dusi!
+- Usa desi!
 - Ade po ba!
-- Mu usa duso.
+- Mu usa dato.
 - *Aku*, que es *uka* leído al revés.
 
 </details>

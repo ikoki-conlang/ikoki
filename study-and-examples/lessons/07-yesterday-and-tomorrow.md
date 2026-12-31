@@ -53,7 +53,7 @@
 | Te isa. | I am going to leave. |
 | Uzita to evu. | Yesterday I worked. |
 | Tizi hu evu. Uta, te uve. | I don't work today. Afterwards, I am going to rest. |
-| Iko bem kohu ada. | Write your name here. |
+| Iko bem kohi ada. | Write your name here. |
 | Atizu, ba te uve. | Tomorrow I am going to rest. |
 | Bi to hu ade. | She didn't come. |
 | Uku eti to bavu? | Have you eaten yet? |
@@ -68,7 +68,7 @@
 | ikoki | English |
 |---|---|
 | Ahi! To adi ko? | Hello! When did you arrive? |
-| To adi uzita. Mi bri dibi. | I arrived yesterday. I want to see the city. |
+| To adi uzita. Mi bri dobi. | I arrived yesterday. I want to see the city. |
 | Uku eti to bavu? | Have you eaten yet? |
 | Ite hu. | Not yet. |
 | Ade po ba. Abo te bavu ada. | Come with me. We are going to eat here. |

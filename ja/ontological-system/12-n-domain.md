@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -93,12 +93,12 @@ _バージョン0.056a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nama* 給料 | *name* お金 | *nami* 収入 | *namo* 紙幣 | *namu* チップ（心づけ） |
-| **E** | *nema* 硬貨 | *neme* 商品 | *nemi* 販売 |  | *nemu* 販売員 |
-| **I** | *nima* 経済 | *nime* 値段 | *nimi* 商売 |  | *nimu* 商人 |
-| **O** |  | *nome* 勘定 | *nomi* 買い物 |  | *nomu* 客 |
-| **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手 |
+| **E** | *nema* 値段、価格 |  | *nemi* 販売 |  | *nemu* 販売員 |
+| **I** | *nima* 経済 |  | *nimi* 商売、商業 | *nimo* 商品 | *nimu* 商人 |
+| **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 | *nomu* 客、買い手 |
+| **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemasi* レジスター、*nimivu* 密輸、*numivi* 貸す、*numodi* 料金所、レジ。
+**もっと長い単語：** *namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
 
 ## N-G：信号と通信
 
@@ -116,12 +116,12 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nava* 財産 | *nave* 信用 | *navi* 資源 | *navo* 支出 |  |
-| **E** | *neva* 税金 | *neve* 手数料 | *nevi* 費用 | *nevo* 割引 | *nevu* 免除 |
-| **I** |  | *nive* 豊富 | *nivi* 在庫 |  | *nivu* 無効 |
-| **O** | *nova* 遺産 | *nove* 寄付 | *novi* 所有地 | *novo* 貸し借り | *novu* 賃貸 |
+| **A** | *nava* 財産 | *nave* 信用、クレジット | *navi* 資源 | *navo* 支出 |  |
+| **E** |  | *neve* 手数料、料金 | *nevi* 費用 | *nevo* 割引 | *nevu* 免除 |
+| **I** | *niva* 遺産 | *nive* 豊富、豊かさ | *nivi* 在庫 |  | *nivu* 無効、空っぽ |
+| **O** | *nova* 税金 | *nove* 寄付 | *novi* 所有地、財産 | *novo* 貸し借り、ローン | *novu* 賃貸、レンタル |
 
-**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*nevovi* 値切る、*novavi* 相続する、*novevi* 寄付する、*novuvi* 賃借りする。
+**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*nevovi* 値切る、*nivavi* 相続する、*novevi* 寄付する、*novuvi* 賃借りする。
 
 ## N-R：数どうしの関係
 
@@ -141,13 +141,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* 合計 | *nase* 大部分 | *nasi* 量 | *naso* 部分 | *nasu* 残り |
-| **E** |  | *nese* 長さ | *nesi* 大きさ |  |  |
-| **I** | *nisa* キロメートル | *nise* メートル | *nisi* 尺度 | *niso* センチメートル | *nisu* ミリメートル |
-| **O** | *nosa* トン | *nose* キログラム | *nosi* 重さ | *noso* グラム | *nosu* ミリグラム |
-| **U** | *nusa* 群衆 | *nuse* 一そろい | *nusi* グループ | *nuso* ペア | *nusu* 個人 |
+| **A** | *nasa* 合計、全体 | *nase* 大部分、多数 | *nasi* 量 | *naso* 部分 | *nasu* 残り |
+| **E** |  | *nese* 長さ | *nesi* 大きさ、サイズ | *neso* ペア、一組 | *nesu* 重さ |
+| **I** | *nisa* キロメートル | *nise* メートル | *nisi* 尺度、測定 | *niso* センチメートル | *nisu* ミリメートル |
+| **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
+| **U** | *nusa* 群衆 | *nuse* 一そろい、集まり |  | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nosisi* ダンベル、*nosisu* おもり、*nosivi* 重さを量る、*nusobi* カップル。
+**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る。
 
 ## N-F：数学
 

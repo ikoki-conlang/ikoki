@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -81,10 +81,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yada* 山脈 | *yade* 高原 | *yadi* 丘 |  | *yadu* 坂 |
-| **I** | *yida* 平野 | *yide* 砂漠 | *yidi* 野原 | *yido* オアシス |  |
-| **O** | *yoda* 峡谷 |  | *yodi* 谷 |  | *yodu* がけ |
-| **U** | *yuda* 噴火口 |  | *yudi* 洞窟 | *yudo* 穴 | *yudu* 深い淵 |
+| **A** | *yada* 山脈 | *yade* 高原 | *yadi* 丘 |  | *yadu* 坂、斜面 |
+| **I** | *yida* 平野 | *yide* 砂漠 | *yidi* 谷 | *yido* オアシス |  |
+| **O** | *yoda* 峡谷 |  | *yodi* 野原 |  | *yodu* がけ |
+| **U** | *yuda* 噴火口、クレーター |  | *yudi* 洞窟 | *yudo* 穴 | *yudu* 深い淵 |
 
 **もっと長い単語：** *yudodi* 巣穴、*yudodu* 裂け目、*yudovi* 穴をあける。
 
@@ -94,13 +94,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yala* 半島 | *yale* 湾 | *yali* 海辺 | *yalo* 入り江 | *yalu* 海峡 |
-| **E** | *yela* 滝 | *yele* 水の流れ | *yeli* 潮 | *yelo* 潟 | *yelu* 沼 |
+| **A** | *yala* 半島 | *yale* 湾 | *yali* 海辺、沿岸 | *yalo* 入り江、大きな湾 | *yalu* 海峡 |
+| **E** | *yela* 滝 | *yele* 水の流れ | *yeli* 潮、潮の満ち引き | *yelo* 潟 | *yelu* 沼 |
 | **I** | *yila* 貯水池 | *yile* ため池 |  | *yilo* マングローブ |  |
-| **O** | *yola* 河口 |  | *yoli* 川の流れ | *yolo* 小さな沢 |  |
-| **U** | *yula* 波（海の） |  | *yuli* 海岸 | *yulo* 浜辺 |  |
+| **O** | *yola* 河口 |  | *yoli* 川の流れ、流路 | *yolo* 小さな沢 | *yolu* 浜辺 |
+| **U** |  | *yule* 波（海の） | *yuli* 海岸 |  |  |
 
-**もっと長い単語：** *yeliri* 海藻、*yulava* 津波。
+**もっと長い単語：** *yeliri* 海藻、*yuleva* 津波。
 
 ## Yのある反対語
 

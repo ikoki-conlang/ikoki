@@ -2,7 +2,7 @@
 
 *[English](../../community/learning-path.md) · [Português](../../pt/community/learning-path.md) · [Español](../../es/community/learning-path.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 初めての人は、まず[十のレッスン](../study-and-examples/lessons/README.md)をどうぞ。それから、この六つのステップを順番に進めてください。自分のペースでかまいません。どのステップの終わりにも、自分で確かめられることがあります。
 
@@ -12,7 +12,7 @@ _バージョン0.056a_
 
 [発音](../docs/02-phonology.md)を読みます。RとL、VとB、そして単語と単語の間を練習しましょう。
 
-**次に進む目安：** *Prase gi zes dosi* を、文字で止まらずに声に出して読める。
+**次に進む目安：** *Proyu gi zes doya* を、文字で止まらずに声に出して読める。
 
 ### ステップ2 三つのアイデア
 

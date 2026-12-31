@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* 民 | *mabe* 社会 | *mabi* 主権 | *mabo* 選挙 | *mabu* 支配者 |
-| **E** | *meba* 国会 | *mebe* 内閣 | *mebi* 政治 | *mebo* 評議会 | *mebu* 代表者 |
-| **I** | *miba* 帝国 | *mibe* 共和国 | *mibi* 政府 | *mibo* 市役所 |  |
-| **O** | *moba* 政党 | *mobe* 同盟 | *mobi* 協会 | *mobo* 労働組合 |  |
+| **A** | *maba* 政党 | *mabe* 社会 | *mabi* 主権 | *mabo* 民、国民 | *mabu* 選挙 |
+| **E** | *meba* 国会、議会 | *mebe* 内閣 | *mebi* 政治 | *mebo* 評議会 | *mebu* 代表者 |
+| **I** | *miba* 帝国 | *mibe* 政府 | *mibi* 共和国 | *mibo* 市役所 |  |
+| **O** | *moba* 支配者、王 | *mobe* 同盟 | *mobi* 協会、組合 | *mobo* 労働組合 |  |
 | **U** |  |  | *mubi* 参加 | *mubo* 投票 | *mubu* 市民 |
 
-**もっと長い単語：** *mabovi* 選出する、*mebuvi* 代表する、*mibivi* 統治する、*mubodu* 投票箱、*mubovi* 投票する。
+**もっと長い単語：** *mabuvi* 選出する、*mebuvi* 代表する、*mibevi* 統治する、*mubodu* 投票箱、*mubovi* 投票する。
 
 ## M-M：考え方
 

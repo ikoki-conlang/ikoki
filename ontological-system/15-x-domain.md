@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -50,8 +50,9 @@ Side and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xaka* flag | *xake* banner | *xaki* poster | *xako* badge | *xaku* sticker |
-| **I** |  |  | *xiki* issue |  |  |
+| **A** |  | *xake* banner, stripe | *xaki* poster | *xako* flag | *xaku* sticker |
+| **E** |  |  |  | *xeko* badge |  |
+| **I** |  |  | *xiki* issue, question |  |  |
 
 ## X-V: Movement and wheels
 
@@ -60,10 +61,10 @@ Side and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *xava* progress |  | *xavi* displacement | *xavo* return | *xavu* withdrawal |
-| **E** | *xeva* course |  | *xevi* direction |  |  |
-| **I** | *xiva* traffic |  | *xivi* transportation |  | *xivu* ride |
-| **O** | *xova* pulley | *xove* belt | *xovi* drivetrain | *xovo* bearing | *xovu* gear |
-| **U** | *xuva* spring | *xuve* wheel | *xuvi* car suspension | *xuvo* tire | *xuvu* shock absorber |
+| **E** | *xeva* arrow | *xeve* course, heading | *xevi* direction |  |  |
+| **I** | *xiva* traffic |  | *xivi* transportation | *xivo* wheel | *xivu* ride, lift |
+| **O** | *xova* pulley | *xove* belt (of a machine) | *xovi* drivetrain | *xovo* bearing | *xovu* gear (cogwheel) |
+| **U** | *xuva* spring (coil) |  | *xuvi* car suspension | *xuvo* tire | *xuvu* shock absorber |
 
 **Longer words:** *xevihi* compass, *xiviri* donkey, *xivivi* to transport, *xuvovi* to skid.
 

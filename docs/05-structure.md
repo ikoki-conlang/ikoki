@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## Overview
 
@@ -13,29 +13,32 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | Layer | Shape | What it does | Words |
 |---|---|---|---|
 | Particles | CV, CCV, VC, CVC | grammar | 175 |
-| Actions and relations | VCV, VCCV | what happens, and where things stand | 531 |
+| Actions and relations | VCV, VCCV | what happens, and where things stand | 532 |
 | Abstract verbs | aiCV, VCia | actions you cannot see | 146 |
 | Qualities with an opposite | VCVCV | what things are like | 1,534 |
 | Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 760 |
 | What tightens, what completes | eCVCo, oCVCe | hunger and fullness, pain and relief | 121 |
 | Opposite without degree | oCiCo | open and closed | 66 |
 | Palindromes | the same backwards | ideas with no opposite and no degree | 52 |
-| Names | CVCV | things, people, places | 3,432 |
-| Longer words | root and ending, and others | what is more specific | 1,280 |
+| Names | CVCV | things, people, places | 3,430 |
+| Longer words | root and ending, and others | what is more specific | 1,288 |
 | Compounds | two or more words | series such as months and trees | 553 |
 
-## How a two-syllable word is built
+## How a brick is built
 
-Take *padi*, stone.
+Take *pudo*, stone. It is one of the 300 bricks: four-letter words that also build other words.
 
 | Part | Letter | Says |
 |---|---|---|
 | first consonant | P | the subject: matter |
-| first vowel | A | the row: here, what is hard |
 | second consonant | D | the part of the subject: place, the ground |
-| last vowel | I | the degree: the center of the row |
+| the two vowels | U, O | one team in each syllable: A, I, U on one side, E, O on the other |
 
-Its row runs *pada* mountain, *pade* boulder, *padi* stone, *pado* gravel, *padu* sand.
+The vowels of a brick only keep one word apart from another. In words that are not bricks, they measure: *kaka* framework, *kake* code library, *kaki* software, *kako* function (code), *kaku* line of code, from the largest to the smallest.
+
+## How a compound is built
+
+Two bricks together make a new word. The end says what the thing is, the beginning says which one: *direvavo*, tree + tool, is the ax. The [rules](../RULES.md#bricks-and-compounds) show the rest.
 
 ## How a quality is built
 
@@ -72,7 +75,7 @@ The outer vowels change what the word does. The consonants still tell the subjec
 
 ## How a longer word is built
 
-A root and an ending: *geri*, music, plus *-vi*, action, is *gerivi*, to play. See [the nominal lexicon](10-lexicon-nominal.md).
+A root and an ending: *gori*, music, plus *-vi*, action, is *gorivi*, to play. See [the nominal lexicon](10-lexicon-nominal.md).
 
 ## Structural principles
 

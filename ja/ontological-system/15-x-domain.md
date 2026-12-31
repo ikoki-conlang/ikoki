@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · [Español](../../es/ontological-system/15-x-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -50,7 +50,8 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xaka* 旗 | *xake* 横断幕 | *xaki* ポスター | *xako* バッジ | *xaku* シール |
+| **A** |  | *xake* 横断幕、帯 | *xaki* ポスター | *xako* 旗 | *xaku* シール、ステッカー |
+| **E** |  |  |  | *xeko* バッジ |  |
 | **I** |  |  | *xiki* 問題（論点） |  |  |
 
 ## X-V：移動と車輪
@@ -59,11 +60,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xava* 前進 |  | *xavi* 移動 | *xavo* 戻り | *xavu* 後退 |
-| **E** | *xeva* 進路 |  | *xevi* 方向 |  |  |
-| **I** | *xiva* 交通 |  | *xivi* 運送 |  | *xivu* 車に乗せること |
+| **A** | *xava* 前進、進歩 |  | *xavi* 移動 | *xavo* 戻り、復帰 | *xavu* 後退、撤退 |
+| **E** | *xeva* 矢、矢印 | *xeve* 進路、針路 | *xevi* 方向 |  |  |
+| **I** | *xiva* 交通、通行 |  | *xivi* 運送、交通手段 | *xivo* 車輪、タイヤのホイール | *xivu* 車に乗せること、相乗り |
 | **O** | *xova* 滑車 | *xove* 伝動ベルト | *xovi* 動力伝達装置 | *xovo* 軸受け | *xovu* 歯車 |
-| **U** | *xuva* ばね | *xuve* 車輪 | *xuvi* サスペンション（車の） | *xuvo* タイヤ | *xuvu* 緩衝装置 |
+| **U** | *xuva* ばね |  | *xuvi* サスペンション（車の） | *xuvo* タイヤ | *xuvu* 緩衝装置 |
 
 **もっと長い単語：** *xevihi* 方位磁針、*xiviri* ろば、*xivivi* 運送する、*xuvovi* スリップする。
 

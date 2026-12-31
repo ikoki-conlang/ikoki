@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -92,13 +92,13 @@ Cantidad y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nama* salario | *name* dinero | *nami* ingreso | *namo* billete de dinero | *namu* propina |
-| **E** | *nema* moneda | *neme* producto | *nemi* venta |  | *nemu* vendedor |
-| **I** | *nima* economía | *nime* precio | *nimi* comercio |  | *nimu* comerciante |
-| **O** |  | *nome* cuenta | *nomi* compra |  | *nomu* cliente |
+| **A** | *nama* salario, sueldo | *name* dinero | *nami* ingreso, renta | *namo* billete de dinero | *namu* propina |
+| **E** | *nema* precio |  | *nemi* venta |  | *nemu* vendedor |
+| **I** | *nima* economía |  | *nimi* comercio, intercambio | *nimo* producto, mercancía | *nimu* comerciante |
+| **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
 
-**Palabras más largas:** *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemasi* caja registradora, *nimivu* contrabando, *numivi* prestar, *numodi* peaje, caja de la tienda.
+**Palabras más largas:** *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
 
 ## N-G: Señal y red
 
@@ -117,11 +117,11 @@ Cantidad y hacer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *nava* patrimonio | *nave* crédito | *navi* recurso | *navo* gasto |  |
-| **E** | *neva* impuesto | *neve* tasa | *nevi* costo | *nevo* descuento | *nevu* exención |
-| **I** |  | *nive* abundancia de bienes | *nivi* existencias |  | *nivu* nulo |
-| **O** | *nova* herencia | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
+| **E** |  | *neve* tasa, tarifa | *nevi* costo | *nevo* descuento | *nevu* exención |
+| **I** | *niva* herencia | *nive* abundancia de bienes | *nivi* existencias, inventario |  | *nivu* nulo |
+| **O** | *nova* impuesto | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
 
-**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *nevovi* regatear, *novavi* heredar, *novevi* donar, *novuvi* alquilar.
+**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *nevovi* regatear, *nivavi* heredar, *novevi* donar, *novuvi* alquilar.
 
 ## N-R: Relaciones entre números
 
@@ -141,13 +141,13 @@ Cantidad y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nasa* total | *nase* mayoría | *nasi* cantidad | *naso* parte | *nasu* resto |
-| **E** |  | *nese* longitud | *nesi* tamaño |  |  |
+| **A** | *nasa* total | *nase* mayoría | *nasi* cantidad | *naso* parte | *nasu* resto, saldo |
+| **E** |  | *nese* longitud | *nesi* tamaño | *neso* pareja, par (de cosas) | *nesu* peso |
 | **I** | *nisa* kilómetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
-| **O** | *nosa* tonelada | *nose* kilo | *nosi* peso | *noso* gramo | *nosu* miligramo |
-| **U** | *nusa* multitud | *nuse* conjunto | *nusi* grupo | *nuso* pareja, par (de cosas) | *nusu* individuo |
+| **O** | *nosa* tonelada | *nose* kilo |  | *noso* gramo | *nosu* miligramo |
+| **U** | *nusa* multitud | *nuse* conjunto |  | *nuso* grupo | *nusu* individuo |
 
-**Palabras más largas:** *nosisi* mancuerna, *nosisu* contrapeso, *nosivi* pesar, *nusobi* pareja (de novios o esposos).
+**Palabras más largas:** *nesobi* pareja (de novios o esposos), *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar.
 
 ## N-F: Matemática
 

@@ -18,7 +18,7 @@
 | *eko* | 話す |
 | *ike* | 学ぶ |
 | *eki* | 教える |
-| *koha* | 言語、ことば |
+| *kihe* | 言語、ことば |
 | *kuho* | 単語 |
 | *ogi* | 待つ |
 | *iga* | 止まる、やめる |
@@ -63,7 +63,7 @@
 |---|---|
 | Uku eko ikoki? | ikokiを話しますか？ |
 | Ba ike. Gi uvoma. | 学んでいるところです。少し難しいです。 |
-| Da koha gi amivu! Agi ti. | この言語は簡単です！ 今、始めて。 |
+| Da kihe gi amivu! Agi ti. | この言語は簡単です！ 今、始めて。 |
 | Hu kamo. Egi eko, emo. | わかりません。もう一度言ってください。 |
 | Agi ti! | 今、始めて！ |
 
@@ -78,7 +78,7 @@ ikokiで言ってから、答えを開いてください。
 
 <details><summary>答え</summary>
 
-- Uku ba ma asu duso?
+- Uku ba ma asu dato?
 - Me evu.
 - Hu imu oki da kuho.
 - Uku ma ogi ada?

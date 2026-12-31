@@ -10,17 +10,17 @@ X is side, Y is depth and Z is height. The full explanation is in [3D spatial co
 
 | Ikoki | English |
 |---|---|
-| Dare gi ze. | The sun is high. |
-| Prido gi zes dosi. | The cat is on the table. |
-| Kahe gi zos dosi. | The book is under the table. |
-| Dapi gi xe pa daki. | The market is to the right of the school. |
+| Dure gi ze. | The sun is high. |
+| Prixe gi zes doya. | The cat is on the table. |
+| Kahe gi zos doya. | The book is under the table. |
+| Dopu gi xe pa dako. | The market is to the right of the school. |
 
 ## Where it goes
 
 | Ikoki | English |
 |---|---|
 | Bi to ize. | He went up. |
-| Pili to izo. | The water went down. |
+| Pilo to izo. | The water went down. |
 | Ixe, uta iye. | To the right, then straight ahead. |
 
 ## Which way it faces

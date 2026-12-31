@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/03-core-uva.md) · [Español](../es/docs/03-core-uva.md) · [日本語](../ja/docs/03-core-uva.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## Definition
 
@@ -18,11 +18,11 @@ The same order covers any quantity. A goes with the larger, brighter, higher, st
 
 | Measures | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duration | *tuna* hour | *tune* minute | *tuni* moment | *tuno* instant | *tunu* second |
+| duration | *tona* hour | *tene* minute | *tuni* moment | *tuno* instant | *tunu* second |
 | frequency | *kla* always | *kle* often | *kli* sometimes | *klo* rarely | *klu* never |
 | quantity | *na* all | *ne* many | *ni* some | *no* few | *nu* no |
 | certainty | *ha* yes | *he* I think so | *hi* maybe | *ho* I think not | *hu* no |
-| size | *pada* mountain | *pade* boulder | *padi* stone | *pado* gravel | *padu* sand |
+| size | *podu* mountain | *pade* boulder | *pudo* stone | *pado* gravel | *puyo* sand |
 | feeling | *gla* to love | *gle* to like | *gli* to be indifferent to | *glo* to dislike | *glu* to hate |
 
 ## Properties
@@ -33,7 +33,7 @@ Each vowel is one step from the next. If a family has no honest word for a step,
 
 ### The center is the general name
 
-I is the plain word: the general name of the group or its most typical case. *Pasi*, metal, is the center of gold, silver, copper and iron.
+I is the plain word: the general name of the group or its most typical case. *Paso*, metal, is the center of gold, silver, copper and iron.
 
 ### U is the least, not the opposite
 
@@ -46,17 +46,17 @@ In grammar words of one syllable, where there is no room for a mirror, the ends 
 | Kind of word | Vowel that measures | Example |
 |---|---|---|
 | one syllable | the only one | *kla* … *klu* |
-| two syllables | the last | *tuna* … *tunu* |
+| two syllables | the last | *tona* … *tunu* |
 | quality with an opposite | the middle one | *amaru* … *amuru* |
 | root and ending | the ending | *-sa* large object, *-si* object, *-su* small object |
 
-In two-syllable words the first vowel has a job too. It separates the rows of a family, and in some families it is a key. In clothing, for example, it goes down the body: *vabi* hat, *vebi* glove, *vibi* clothes, *vobi* pants, *vubi* shoe.
+In two-syllable words the first vowel has a job too. It separates the rows of a family, and in some families it is a key. In clothing, for example, it goes down the body: *vaba* helmet, *veba* scarf, *viba* coat, *voba* dress, *vuba* boot. In the 300 bricks the vowels do not measure.
 
 ## The scale in full: two examples
 
 ### Water, from a gush to a droplet
 
-| *pila* | *pile* | *pili* | *pilo* | *pilu* |
+| *pila* | *pile* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | gush | jet | water | drop | droplet |
 

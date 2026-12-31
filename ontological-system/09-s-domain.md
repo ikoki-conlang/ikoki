@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -21,7 +21,7 @@ _Version 0.056a_
 | **A** | *asa* infinite | *ase* to bring closer | *asi* to enter | *aso* to go past | *asu* to open |
 | **E** | *esa* to move away | *ese* pause | *esi* to cover | *eso* to stretch | *esu* to widen |
 | **I** | *isa* to leave | *ise* to uncover | *isi* to delimit | *iso* to include | *isu* to fill |
-| **O** | *osa* to pull back from the limit | *ose* to shrink | *osi* to exclude | *oso* border | *osu* to join |
+| **O** | *osa* to pull back from the limit | *ose* to shrink | *osi* to exclude | *dufo* border | *osu* to join |
 | **U** | *usa* to close | *use* to narrow | *usi* to empty | *uso* to separate | *usu* edge |
 
 ## Abstract verbs
@@ -40,13 +40,13 @@ Form and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sapa* hydrogen | *sape* oxygen | *sapi* chemical element | *sapo* carbon |  |
-| **E** | *sepa* vitamin | *sepe* protein | *sepi* substance | *sepo* acid | *sepu* poison |
-| **I** |  |  | *sipi* fuel |  | *sipu* coal |
+| **A** | *sapa* hydrogen | *sape* oxygen | *sapi* chemical element | *sapo* coal, charcoal | *sapu* carbon |
+| **E** | *sepa* poison | *sepe* protein | *sepi* substance | *sepo* acid |  |
+| **I** | *sipa* vitamin | *sipe* circle | *sipi* fuel |  |  |
 | **O** | *sopa* nuclear fusion | *sope* nuclear fission | *sopi* chemical reaction | *sopo* oxidation | *sopu* corrosion |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapesi* ozone, *sepuri* scorpion, *sepusi* pesticide, *sepuvi* to poison, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
+**Longer words:** *sapesi* ozone, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -68,13 +68,13 @@ Form and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saka* series | *sake* cinema | *saki* movie | *sako* to film | *saku* actor |
-| **E** |  | *seke* screen | *seki* video |  |  |
-| **I** |  | *sike* mirror | *siki* image | *siko* to carve | *siku* carver |
-| **O** |  |  | *soki* drawing | *soko* to draw | *soku* illustrator |
-| **U** |  |  | *suki* photo | *suko* to photograph | *suku* photographer |
+| **A** | *saka* series (show) | *sake* cinema, movie theater | *saki* video | *sako* to film | *saku* actor, actress |
+| **E** |  |  | *seki* drawing | *seko* to photograph |  |
+| **I** |  | *sike* photo | *siki* image, picture | *siko* to carve | *siku* carver, sculptor |
+| **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
+| **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakibi* filmmaker, *sakihi* documentary, *sakisu* movie trailer, trailer, *sakubu* extra (in a film), *sekesa* projector, *sekesu* pixel, *sokivu* to scribble, scribble, *sukisi* photo frame.
+**Longer words:** *sakubu* extra (in a film), *sekivu* to scribble, scribble, *sikesi* photo frame, *sokubi* filmmaker, *sokuhi* documentary, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosu* pixel.
 
 ## S-B: Physics
 
@@ -85,6 +85,7 @@ Form and person.
 | **A** | *saba* cosmology | *sabe* relativity | *sabi* physical theory | *sabo* thermodynamics | *sabu* quantum mechanics |
 | **E** | *seba* quantum superposition | *sebe* entanglement | *sebi* quantum state |  | *sebu* wave function collapse |
 | **I** | *siba* reflection of light | *sibe* refraction | *sibi* optics | *sibo* diffraction | *sibu* absorption of light |
+| **U** |  | *sube* rim |  |  |  |
 
 **Longer words:** *sibavi* to reflect light.
 
@@ -106,9 +107,9 @@ Form and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saga* solid | *sage* paste-like | *sagi* state of matter | *sago* liquid | *sagu* gas |
+| **A** | *saga* solid | *sage* paste-like | *sagi* state of matter | *sago* liquid |  |
 | **E** | *sega* boiling | *sege* melting | *segi* temperature | *sego* cooling | *segu* freezing |
-| **I** | *siga* power | *sige* radiation | *sigi* energy |  | *sigu* inertia |
+| **I** | *siga* power (physics) | *sige* radiation | *sigi* energy | *sigo* gas | *sigu* inertia |
 | **U** | *suga* molecule | *suge* atom | *sugi* particle |  |  |
 
 ## S-V: Visual arts
@@ -117,12 +118,13 @@ Form and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* sculpture | *save* painting | *savi* visual art | *savo* engraving | *savu* collage |
-| **E** | *seva* anime | *seve* cartoon | *sevi* comic | *sevo* manga | *sevu* comic strip |
-| **I** | *siva* cosplay | *sive* fan art | *sivi* fan work | *sivo* fan fiction | *sivu* meme |
-| **O** | *sova* to sculpt | *sove* to paint | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
+| **A** | *sava* sculpture |  | *savi* visual art | *savo* engraving, print | *savu* collage |
+| **E** | *seva* anime | *seve* cartoon | *sevi* comic, comic book | *sevo* manga | *sevu* painting |
+| **I** | *siva* cosplay | *sive* fan art, fanart | *sivi* fan work | *sivo* fan fiction, fanfic | *sivu* meme |
+| **O** | *sova* to sculpt | *sove* to paint (a picture) | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
+| **U** |  |  |  |  | *suvu* comic strip |
 
-**Longer words:** *savedi* easel.
+**Longer words:** *sevudi* easel.
 
 
 ## S-S: Geometry
@@ -131,13 +133,13 @@ Form and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sasa* sphere | *sase* cube | *sasi* geometric figure | *saso* pyramid | *sasu* cone |
-| **E** | *sesa* rectangle | *sese* rhombus | *sesi* polygon | *seso* triangle | *sesu* square |
-| **I** | *sisa* straight line |  | *sisi* line | *siso* curve | *sisu* oval |
-| **O** |  |  | *sosi* angle |  |  |
-| **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg | *susu* vertex |
+| **A** | *sasa* sphere | *sase* line | *sasi* geometric figure | *saso* pyramid | *sasu* cone |
+| **E** | *sesa* triangle | *sese* rhombus, diamond shape | *sesi* polygon | *seso* rectangle | *sesu* square |
+| **I** | *sisa* straight line |  |  | *siso* curve | *sisu* oval |
+| **O** |  | *sose* cube | *sosi* angle |  |  |
+| **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg (of a right triangle) | *susu* vertex |
 
-**Longer words:** *sisiva* vector, *sisivi* to underline.
+**Longer words:** *saseva* vector, *sasevi* to underline.
 
 ## S-F: Colors
 
@@ -171,9 +173,10 @@ Form and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sada* tip | *sade* layer | *sadi* axis | *sado* side | *sadu* foundation |
-| **E** | *seda* rampart | *sede* dam | *sedi* barrier | *sedo* fence |  |
-| **I** | *sida* gravel |  | *sidi* asphalt |  | *sidu* lime |
+| **A** |  | *sade* layer | *sadi* axis | *sado* side (lateral) | *sadu* foundation (of a building) |
+| **E** | *seda* rampart, city wall | *sede* dam | *sedi* barrier | *sedo* fence |  |
+| **I** | *sida* gravel (crushed stone) |  | *sidi* asphalt |  | *sidu* lime (mineral) |
+| **O** |  |  | *sodi* tip, end |  |  |
 
 ## S-L: Composition
 

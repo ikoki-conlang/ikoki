@@ -39,10 +39,10 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *bevu* | abrazar |
 | *loma* | beso |
 | *alilusi* | peluche, animalito de peluche |
-| *pridotu* | gatito |
+| *prixetu* | gatito |
 | *prigotu* | conejito |
-| *priditu* | cría (de animal), cachorro |
-| *gumo* | muñeca |
+| *prodatu* | cría (de animal), cachorro |
+| *gumi* | muñeca |
 | *safivi* | sonrojarse, ponerse rojo |
 | *amizubi* | crush, amor platónico |
 | *iretu* | siesta |
@@ -67,7 +67,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *kobe* | episodio |
 | *koba* | temporada (de serie) |
 | *kebihi* | doblaje, voz de personaje |
-| *geri pa saki* | banda sonora |
+| *gori pa soku* | banda sonora |
 | *kobihi* | spoiler |
 | *luha* | otaku |
 | *luhe* | geek, nerd |
@@ -79,48 +79,48 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *sivu* | meme |
 | *luhadi* | convención de fans, evento de anime |
 | *lohisi* | producto de fan |
-| *baxa pa siva* | peluca |
+| *bexi pa siva* | peluca |
 | *amizu kebi* | waifu, husbando, personaje favorito |
 | *ehehe* | jaja |
 | *prifisa* | ramen |
-| *prifesu* | sushi |
+| *prefasu* | sushi |
 
 ## Fantasía y rol
 
 | ikoki | Español |
 |---|---|
-| *gimi pa kebi* | juego de rol, RPG |
-| *veme pa gimi* | director de juego, máster |
+| *gime pa kebi* | juego de rol, RPG |
+| *veme pa gime* | director de juego, máster |
 | *kuso pa kebi* | hoja de personaje |
 | *vomu* | grupo de aventura |
-| *vomida* | gremio (de aventureros) |
+| *vumeda* | gremio (de aventureros) |
 | *viri* | guerrero, guerrera |
 | *vira* | arquero, arquera |
 | *viro* | samurái, espadachín |
 | *viru* | ninja, asesino de las sombras |
 | *lozebi* | mago, maga, hechicero |
 | *irobi* | curandero, curandera |
-| *gerebi* | bardo |
+| *gerubi* | bardo |
 | *mido* | caballero |
 | *lone* | dragón |
 | *lonabi* | elfo, elfa |
-| *pasabi* | enano (de fantasía) |
+| *posubi* | enano (de fantasía) |
 | *lonuba* | orco |
 | *lonubu* | duende, goblin |
 | *lonusu* | slime, monstruito de baba |
 | *lonuri* | zombi |
-| *pugiri* | fénix |
-| *lona prede* | unicornio |
+| *pogiri* | fénix |
+| *lona pruve* | unicornio |
 | *lono* | vampiro |
-| *dirara* | hombre lobo |
+| *dofara* | hombre lobo |
 | *lana* | ángel |
 | *lano* | demonio |
 | *desuda* | mazmorra, calabozo |
-| *dame* | castillo |
+| *domi* | castillo |
 | *lozedi* | portal mágico |
 | *guva* | misión |
-| *nemasa* | tesoro |
-| *efa daba* | otro mundo, isekai |
+| *nomisa* | tesoro |
+| *efa deba* | otro mundo, isekai |
 
 ## Magia y batalla
 
@@ -134,7 +134,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *lozesa* | báculo |
 | *lozesi* | poción |
 | *lozetu* | criatura mágica de compañía, familiar mágico |
-| *lezuvi* | invocar |
+| *lezavi* | invocar |
 | *lanehi* | profecía |
 | *kopisa* | pergamino |
 | *vera* | arco (de flechas) |
@@ -158,12 +158,12 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 |---|---|
 | *gura* | videojuego |
 | *gimu* | jugador |
-| *gimisa* | consola de juegos |
-| *gimisu* | control de juego, mando |
-| *gimisi* | objeto de juego |
+| *gimesa* | consola de juegos |
+| *gimesu* | control de juego, mando |
+| *gimesi* | objeto de juego |
 | *sezi* | nivel, grado |
 | *sezivi* | subir de nivel |
-| *vema* | jefe |
+| *voma* | jefe |
 | *giri* | aliento |
 | *otixosi* | botín |
 | *egi ari* | renacer, reaparecer |
@@ -188,13 +188,13 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *kebaba* | superhéroe, superheroína |
 | *kuri* | mito, leyenda |
 | *ve kuri* | legendario |
-| *kane* | robot |
-| *kanebi* | cíborg |
+| *kuno* | robot |
+| *kunobi* | cíborg |
 | *vaza* | nave espacial |
 | *zada* | galaxia |
-| *biti pa zada* | alienígena, extraterrestre |
-| *vidi pa tini* | viaje en el tiempo |
-| *daba* | mundo |
+| *bito pa zada* | alienígena, extraterrestre |
+| *vade pa tine* | viaje en el tiempo |
+| *deba* | mundo |
 | *dara* | universo |
 | *komi* | imaginación |
 
@@ -202,8 +202,8 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 
 | ikoki | Español |
 |---|---|
-| Da prido gi alalu! | ¡Este gato es extremadamente tierno! |
-| Bam pridotu gi alelu. | Mi gatito es muy tierno. |
+| Da prixe gi alalu! | ¡Este gato es extremadamente tierno! |
+| Bam prixetu gi alelu. | Mi gatito es muy tierno. |
 | Ba gle seva la sevo. | Me gustan el anime y el manga. |
 | Mu eko kobihi! | ¡Sin spoilers! |
 | Abo emu irobi. | Necesitamos un sanador. |

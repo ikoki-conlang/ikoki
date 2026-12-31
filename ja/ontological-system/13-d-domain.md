@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,18 +40,31 @@ _バージョン0.056a_
 | *aidi* | 達する | *idia* | 届かない |
 | *aidu* | 引きつける | *udia* | 追い払う |
 
+## D-F：森と国境と塔
+
+場所と比較。
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **E** |  |  |  |  | *defu* 塔 |
+| **O** | *dofa* 森 |  |  |  |  |
+| **U** |  |  |  | *dufo* 境目、国境 |  |
+
+**もっと長い単語：** *dofara* 狼男、*dofare* ジャガー、*dofaru* コヨーテ、*dufodi* 税関、*dufovi* 制限する。
+
 ## D-P：店と仕事：買う・作る・食べる所
 
 場所と物質。
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* ショッピングモール | *dape* スーパー | *dapi* 市場 | *dapo* 店 | *dapu* 売店 |
-| **E** | *depa* 発電所 | *depe* 工場 | *depi* 職場 | *depo* 作業場 |  |
-| **I** | *dipa* 薬局 | *dipe* パン屋 | *dipi* 食料品店 | *dipo* ケーキ屋 | *dipu* 肉屋 |
-| **O** | *dopa* ステーキ店 | *dope* ピザ屋 | *dopi* レストラン | *dopo* 軽食店 | *dopu* バー |
+| **A** | *dapa* ショッピングモール | *dape* スーパー | *dapi* 職場 |  | *dapu* 売店 |
+| **E** | *depa* 発電所 |  | *depi* 店 | *depo* 作業場 |  |
+| **I** | *dipa* 薬局 | *dipe* パン屋 | *dipi* 食料品店 | *dipo* 塀 | *dipu* 肉屋 |
+| **O** | *dopa* ステーキ店 | *dope* ピザ屋 | *dopi* レストラン | *dopo* 軽食店 | *dopu* 市場 |
+| **U** | *dupa* ケーキ屋 | *dupe* 工場 |  |  | *dupu* バー |
 
-**もっと長い単語：** *dapisi* 店舗、*dapusi* 屋台、*dipebi* パン職人、*dipobi* 菓子職人、*dipubi* 肉屋の人。
+**もっと長い単語：** *dapusi* 屋台、*dipebi* パン職人、*dipubi* 肉屋の人、*dopusi* 店舗、事業所、*dupabi* 菓子職人、*dupebi* メーカー、製造業者。
 
 ## D-K：学校：場所
 
@@ -59,10 +72,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daka* 大学 | *dake* 単科大学 | *daki* 学校 | *dako* 幼稚園 | *daku* 保育園 |
-| **I** | *dika* キャンパス | *dike* 講堂 | *diki* 研究室 | *diko* スタジオ | *diku* ブース |
+| **A** | *daka* 大学 | *dake* 単科大学 |  | *dako* 学校 | *daku* 保育園 |
+| **I** | *dika* キャンパス | *dike* 講堂 | *diki* 研究室、実験室 | *diko* スタジオ | *diku* ブース |
 
-**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakihi* 入学手続き、*dakiva* 学校中退。
+**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobu* 後輩、*dakohi* 入学手続き、登録、*dakohivi* 入学手続きをする、登録する、*dakova* 学校中退。
 
 ## D-B：街と領土
 
@@ -70,13 +83,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daba* 世界 | *dabe* 大陸 | *dabi* 領土 |  | *dabu* 島 |
-| **E** | *deba* 国 |  | *debi* 州 |  |  |
-| **I** | *diba* 首都 |  | *dibi* 町 | *dibo* 町（小さめの） | *dibu* 地区 |
-| **O** | *doba* 公園 |  |  | *dobo* 広場 |  |
-| **U** | *duba* 区画（街区） | *dube* 土地 | *dubi* 庭 | *dubo* 角（通りの） | *dubu* 駐車場所 |
+| **A** |  | *dabe* 国 | *dabi* 領土 |  |  |
+| **E** | *deba* 世界 | *debe* 大陸 | *debi* 州、国家 | *debo* 角（通りの） |  |
+| **I** | *diba* 首都 |  |  | *dibo* 町（小さめの） | *dibu* 地区、近所 |
+| **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
+| **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabuda* 列島、*dibidu* 郊外、*dibudu* 貧民街、*dubodi* 交差点、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *debodi* 交差点、*dibudu* 貧民街、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -84,11 +97,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dama* 宮殿 | *dame* 城 | *dami* 住まい | *damo* アパート | *damu* 小屋 |
-| **E** | *dema* ホテル | *deme* 宿屋 | *demi* 宿泊 | *demo* 避難所 | *demu* あばら屋 |
-| **O** | *doma* 広間 |  | *domi* 室 | *domo* 部屋 | *domu* 浴室 |
+| **A** | *dama* 宮殿 | *dame* ラウンジ | *dami* 住まい | *damo* アパート、マンション | *damu* 小屋 |
+| **E** |  | *deme* 宿屋、旅館 | *demi* 宿泊 | *demo* 避難所 | *demu* ホテル |
+| **I** |  | *dime* 浴室、トイレ | *dimi* 室、部屋全般 |  | *dimu* あばら屋 |
+| **O** | *doma* 広間 |  | *domi* 城 |  |  |
+| **U** |  |  |  | *dumo* 部屋 |  |
 
-**もっと長い単語：** *damosi* 集合住宅、*domusi* 便器。
+**もっと長い単語：** *damosi* 集合住宅、*dimesi* 便器。
 
 ## D-G：スポーツの場所
 
@@ -96,12 +111,21 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daga* スタジアム | *dage* 体育館 | *dagi* コート（競技の） | *dago* ジム | *dagu* プール |
-| **E** | *dega* 門 |  | *degi* 錠、鍵穴 | *dego* ドアノブ | *degu* ちょうつがい |
+| **A** | *daga* スタジアム | *dage* プール | *dagi* コート（競技の） | *dago* ジム |  |
+| **E** | *dega* 屋根 | *dege* 体育館 | *degi* 錠、鍵穴 | *dego* ドアノブ | *degu* ちょうつがい |
 | **I** | *diga* かんぬき |  | *digi* 南京錠 |  | *digu* 掛け金 |
 | **O** | *doga* ステンドグラス |  | *dogi* カーテン |  | *dogu* 天窓 |
+| **U** | *duga* 門 |  |  |  |  |
 
-**もっと長い単語：** *dogise* ブラインド。
+**もっと長い単語：** *degari* 陸がめ、*degasu* 軒、*dogise* ブラインド。
+
+## D-T：窓
+
+場所と時間。
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** |  |  |  | *dato* 窓 |  |
 
 ## D-V：道
 
@@ -109,11 +133,12 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dava* 高速道路 | *dave* 大通り | *davi* 道 | *davo* 通り | *davu* 路地 |
-| **E** | *deva* 橋 | *deve* トンネル | *devi* 歩道 | *devo* 小道、山道 | *devu* 減速帯 |
-| **I** | *diva* 入口 | *dive* 近道 | *divi* 交差点 | *divo* 回り道 | *divu* 通行止め |
+| **A** | *dava* 高速道路 | *dave* 道、道のり | *davi* 歩道 |  | *davu* 路地 |
+| **E** |  | *deve* トンネル | *devi* 通り、道 | *devo* 小道、山道 | *devu* 減速帯 |
+| **I** | *diva* 入口、アクセス | *dive* 近道 | *divi* 交差点 | *divo* 回り道 | *divu* 通行止め |
+| **O** |  |  |  |  | *dovu* 橋 |
 
-**もっと長い単語：** *davidu* 路肩、*divuvi* ふさぐ。
+**もっと長い単語：** *davedu* 路肩、*divuvi* ふさぐ。
 
 ## D-R：自然
 
@@ -121,12 +146,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dara* 宇宙 | *dare* 太陽 | *dari* 空 | *daro* 月（空の） |  |
-| **E** | *dera* ハーブ、薬草 |  | *deri* 苗 |  | *deru* 雑草 |
-| **I** | *dira* 森 | *dire* 木 | *diri* 自然 | *diro* 枝 | *diru* 葉 |
-| **U** | *dura* 海 | *dure* 川 | *duri* 湖 | *duro* 小川 | *duru* 水たまり |
+| **A** | *dara* 宇宙 |  |  | *daro* 月（空の） | *daru* 雑草 |
+| **E** | *dera* ハーブ、薬草 |  | *deri* 苗 |  | *deru* 川 |
+| **I** |  | *dire* 木 | *diri* 自然 | *diro* 枝 |  |
+| **O** | *dora* 空 |  | *dori* 葉 |  |  |
+| **U** |  | *dure* 太陽 |  | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *dareri* セントジョーンズワート、*dareru* カモミール、*dirara* 狼男、*dirare* ジャガー、*diraru* コヨーテ、*direbi* ドルイド、*direri* らん（花）、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*diruri* しだ、*diruro* クローバー、*diruru* いも虫、*duraba* 提督、*durabu* 海賊、*durahi* 貝がら、*durara* たこ（動物）、*durare* ロブスター、*durari* くらげ、*duraru* ひとで、*durava* 海軍、*durera* かば、*dureri* カピバラ、*dureru* カワウソ、*durori* マス（魚）。
+**もっと長い単語：** *derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direri* らん（花）、*direvavo* 斧、おの、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dureri* セントジョーンズワート、*dureru* カモミール、*durori* マス（魚）。
 
 ## D-S：家の部分
 
@@ -134,13 +160,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dasa* 屋根 | *dase* 天井 | *dasi* 壁 |  | *dasu* 床 |
-| **E** | *desa* 塔 | *dese* 屋根裏 | *desi* 階（建物の） | *deso* 中二階 | *desu* 地下室 |
-| **I** | *disa* 建物 |  | *disi* 家 |  |  |
-| **O** | *dosa* ベッド | *dose* ソファ | *dosi* テーブル | *doso* いす | *dosu* スツール |
-| **U** | *dusa* 廊下 | *duse* 階段 | *dusi* ドア | *duso* 窓 | *dusu* 段（階段の） |
+| **A** |  | *dase* 天井 | *dasi* 階（建物の） | *daso* いす | *dasu* スツール、ベンチ |
+| **E** |  | *dese* 屋根裏 | *desi* ドア | *deso* 中二階 | *desu* 地下室 |
+| **I** | *disa* 建物、ビル |  |  | *diso* 家 |  |
+| **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
+| **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasari* 陸がめ、*dasasu* 軒、*dasihi* 壁の落書き、*dasiru* やもり、*dasudi* 床材、*dasuru* モグラ、*dasuse* じゅうたん、*dasuvi* ほうきで掃く、*disasa* 超高層ビル、*disibi* 執事、*disisi* 家具、*dosasa* 二段ベッド、*dosesu* ひじ掛け椅子、*dosisa* テーブルクロス、*dosise* ランチョンマット、*dosisi* ナプキン、*dososa* 王座、*dososu* 鞍、*dusedi* 足場（工事の）、*dusesa* 大階段、*duseso* らせん階段、*duside* 戸口、*dusidi* 玄関先、*dusidu* バルコニー。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disopabe* 梁、角材、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -149,11 +175,12 @@ _バージョン0.056a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daha* 上院 | *dahe* 下院 | *dahi* 議会 |  |  |
-| **E** | *deha* 省 | *dehe* 局（役所の） | *dehi* 公的機関 | *deho* 部 | *dehu* 支所 |
-| **I** | *diha* 兵舎 | *dihe* 警察署 | *dihi* 詰所 |  | *dihu* 独房 |
-| **U** | *duha* 銀行 | *duhe* 公証役場 |  |  | *duhu* 窓口 |
+| **E** | *deha* 省、省庁 | *dehe* 局（役所の） | *dehi* 公的機関 | *deho* 部、部門 | *dehu* 支所、代理店 |
+| **I** | *diha* 兵舎 | *dihe* 警察署 | *dihi* 詰所、署 | *diho* 壁 | *dihu* 独房 |
+| **O** |  | *dohe* 公証役場 |  |  |  |
+| **U** | *duha* 銀行 | *duhe* 海 |  |  | *duhu* 窓口、カウンター |
 
-**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）。
+**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所、*dihohi* 壁の落書き、*dihoru* やもり、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）、*duheba* 提督、*duhebu* 海賊、*duhehi* 貝がら、*duhera* たこ（動物）、*duhere* ロブスター、*duheri* くらげ、*duheru* ひとで、*duheva* 海軍。
 
 ## D-N：完全さ
 
@@ -182,12 +209,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dala* 頂上 | *dale* 表面 | *dali* 中間 | *dalo* 土台 | *dalu* 底 |
-| **E** | *dela* 距離 |  | *deli* 位置 | *delo* 付近 |  |
-| **I** | *dila* 環境 | *dile* 地域 | *dili* 場所 | *dilo* すみ | *dilu* 正確な地点 |
-| **O** | *dola* 正面 |  | *doli* 側面 |  | *dolu* 裏 |
+| **A** | *dala* 頂上、てっぺん | *dale* 表面 | *dali* 中間 | *dalo* 土台 | *dalu* 底 |
+| **E** | *dela* 側面 |  | *deli* 位置 | *delo* 付近 |  |
+| **I** | *dila* 環境、周囲 | *dile* 地域、区域 | *dili* 場所 | *dilo* すみ | *dilu* 正確な地点 |
+| **O** | *dola* 正面、表 |  |  |  | *dolu* 裏 |
+| **U** | *dula* 距離 |  |  |  |  |
 
-**もっと長い単語：** *dilihi* 座標、*dilivi* 位置を特定する、*doliri* かに。
+**もっと長い単語：** *delari* かに、*dilihi* 座標、*dilivi* 位置を特定する。
 
 ## D-X：農場
 
@@ -198,6 +226,7 @@ _バージョン0.056a_
 | **A** | *daxa* 農場 | *daxe* 大農園 | *daxi* 農地 | *daxo* 小さな農場 | *daxu* 畑 |
 | **I** | *dixa* 牧場 | *dixe* 柵（家畜の囲い） | *dixi* 馬小屋 | *dixo* 豚小屋 | *dixu* 鶏小屋 |
 | **O** | *doxa* サイロ | *doxe* 納屋 |  |  |  |
+| **U** |  |  |  | *duxo* 湖 |  |
 
 **もっと長い単語：** *daxabi* ガウチョ（南米の牧童）。
 
@@ -208,10 +237,11 @@ _バージョン0.056a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daya* 地震 | *daye* 火事 | *dayi* 自然災害 | *dayo* 洪水 | *dayu* 土砂崩れ |
-| **E** | *deya* 救助 | *deye* 手当て | *deyi* 緊急事態 | *deyo* 事故 | *deyu* 災害 |
-| **I** | *diya* 病院 | *diye* 救急外来 | *diyi* 診療所 | *diyo* 診察室、医院 |  |
+| **E** | *deya* 救助 | *deye* 手当て、救援 | *deyi* 緊急事態 | *deyo* 事故 | *deyu* 災害 |
+| **I** |  | *diye* 病院 | *diyi* 診療所 | *diyo* 診察室、医院 |  |
+| **O** | *doya* テーブル、机 | *doye* 救急外来 |  |  |  |
 
-**もっと長い単語：** *deyavi* 救助する、*deyovi* 衝突する。
+**もっと長い単語：** *deyavi* 救助する、*deyovi* 衝突する、*doyasa* テーブルクロス、*doyase* ランチョンマット、*doyasi* ナプキン。
 
 ## D-Z：魂の行き先
 

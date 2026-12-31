@@ -24,10 +24,10 @@
 | *zos* | under |
 | *yes* | in front of |
 | *yos* | behind |
-| *dosi* | table |
-| *doso* | chair |
-| *dosa* | bed |
-| *domo* | room, bedroom |
+| *doya* | table |
+| *daso* | chair |
+| *duse* | bed |
+| *dumo* | room, bedroom |
 
 ## How it works
 
@@ -44,27 +44,27 @@
 | ikoki | English |
 |---|---|
 | Bam kahe gi ki? | Where is my book? |
-| Di gi zes dosi. | It is on the table. |
-| Prido gi zos dosa. | The cat is under the bed. |
-| Pride gi yes dusi. | The dog is in front of the door. |
-| Boti gi yos doso. | The child is behind the chair. |
+| Di gi zes doya. | It is on the table. |
+| Prixe gi zos duse. | The cat is under the bed. |
+| Prazo gi yes desi. | The dog is in front of the door. |
+| Botu gi yos daso. | The child is behind the chair. |
 | Da gi ke? | What is this? |
 | De kahe gi afimu. | That book is good. |
-| Do disi gi akiru. | That house over there is beautiful. |
-| Bi gi epi domo. | She is inside the room. |
-| Bam bela gi pi disi. | My mother is at home. |
-| Dibi gi odo. | The city is over there. |
-| Bam disi gi epa dibi. | My house is far from the city. |
+| Do diso gi akiru. | That house over there is beautiful. |
+| Bi gi epi dumo. | She is inside the room. |
+| Bam bale gi pi diso. | My mother is at home. |
+| Dobi gi odo. | The city is over there. |
+| Bam diso gi epa dobi. | My house is far from the city. |
 
 ## A conversation
 
 | ikoki | English |
 |---|---|
-| Prido gi ki? | Where is the cat? |
-| Uku bi gi zos dosi? | Is he under the table? |
-| Hu. Bi gi zes dosa. | No. He is on the bed. |
-| La pride? | And the dog? |
-| Bi gi ipe, ape vide. | He is outside, near the car. |
+| Prixe gi ki? | Where is the cat? |
+| Uku bi gi zos doya? | Is he under the table? |
+| Hu. Bi gi zes duse. | No. He is on the bed. |
+| La prazo? | And the dog? |
+| Bi gi ipe, ape vido. | He is outside, near the car. |
 
 ## Your turn
 
@@ -77,9 +77,9 @@ Say it in ikoki, then open the answers.
 
 <details><summary>Answers</summary>
 
-- Pili gi zes dosi.
+- Pili gi zes doya.
 - Bem disi gi ki?
-- da doso, de doso, do doso
+- da daso, de daso, do daso
 - *Zos*, the same word with the vowel turned.
 
 </details>

@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.057a (diciembre de 2026)
+
+El cambio más grande hasta ahora: la lengua pasa a armar palabras con otras palabras.
+
+- **300 ladrillos.** Las palabras de cuatro letras más útiles ganaron formas nuevas, cada una con A, I o U en una sílaba y E u O en la otra: *diso* casa, *pilo* agua, *beri* médico. Dos ladrillos de la misma familia nunca se distinguen solo por E e I, ni solo por O y U.
+- **Compuestas.** Dos ladrillos hacen una palabra nueva. El final dice qué es la cosa, el comienzo dice cuál: *direvavo* árbol + herramienta, hacha; *pasovido* metal + auto, tren; *pilopuze* agua + aire, vapor.
+- **La unión PL.** Cuando dos vocales se encontrarían, entra *pl*: *busopliko*, escribir a mano.
+- **Día y noche** son una pareja de contrarios: *ote* y *eto*.
+- **El sonido fuerte** cae en el comienzo de la última pieza, y la terminación lleva un segundo, más leve: *direVAvo*, *GOriVI*.
+- **Tu progreso en el estudio** pasa solo a las palabras nuevas. Los textos escritos antes de esta versión siguen con las palabras antiguas: tradúcelos de nuevo.
+
 ## 0.056a (diciembre de 2026)
 
 La casa y sus objetos están en orden.

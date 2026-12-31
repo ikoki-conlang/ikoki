@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md) · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 ## Definição
 
@@ -18,11 +18,11 @@ A mesma ordem vale para qualquer quantidade. A fica do lado do maior, mais claro
 
 | Mede | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duração | *tuna* hora | *tune* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
+| duração | *tona* hora | *tene* minuto | *tuni* momento | *tuno* instante | *tunu* segundo |
 | frequência | *kla* sempre | *kle* com frequência | *kli* às vezes | *klo* raramente | *klu* nunca, jamais |
 | quantidade | *na* todos | *ne* muito | *ni* algum, alguns | *no* pouco | *nu* nenhum |
 | certeza | *ha* sim | *he* acho que sim | *hi* talvez | *ho* acho que não | *hu* não |
-| tamanho | *pada* montanha | *pade* rochedo, rocha | *padi* pedra | *pado* cascalho | *padu* areia |
+| tamanho | *podu* montanha | *pade* rochedo, rocha | *pudo* pedra | *pado* cascalho | *puyo* areia |
 | sentimento | *gla* amar | *gle* gostar de | *gli* ser indiferente a | *glo* desgostar de | *glu* odiar |
 
 ## Propriedades
@@ -33,7 +33,7 @@ Cada vogal está a um degrau da próxima. Se uma família não tem palavra hones
 
 ### O centro é o nome geral
 
-I é a palavra simples: o nome geral do grupo ou o caso mais típico dele. *Pasi*, metal, é o centro de ouro, prata, cobre e ferro.
+I é a palavra simples: o nome geral do grupo ou o caso mais típico dele. *Paso*, metal, é o centro de ouro, prata, cobre e ferro.
 
 ### U é o mínimo, não o contrário
 
@@ -46,17 +46,17 @@ Nas palavras de gramática de uma sílaba, em que não cabe espelho, as pontas d
 | Tipo de palavra | Vogal que mede | Exemplo |
 |---|---|---|
 | uma sílaba | a única | *kla* … *klu* |
-| duas sílabas | a última | *tuna* … *tunu* |
+| duas sílabas | a última | *tona* … *tunu* |
 | qualidade com contrário | a do meio | *amaru* … *amuru* |
 | raiz e final | o final | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeno |
 
-Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vabi* chapéu, *vebi* luva, *vibi* roupa, *vobi* calça, *vubi* sapato.
+Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vaba* capacete, *veba* cachecol, *viba* casaco, *voba* vestido, *vuba* bota. Nos 300 tijolos as vogais não medem.
 
 ## A escala inteira: dois exemplos
 
 ### Água, do jorro à gotícula
 
-| *pila* | *pile* | *pili* | *pilo* | *pilu* |
+| *pila* | *pile* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | jorro | jato | água | gota | gotícula |
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,11 +74,12 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zara* 光 |  |  |  |  |
-| **E** | *zera* シャンデリア | *zere* 松明、たいまつ | *zeri* ランプ、電球 | *zero* ろうそく | *zeru* マッチ |
+| **A** |  | *zare* 光 |  |  |  |
+| **E** | *zera* シャンデリア | *zere* 松明、たいまつ | *zeri* ランプ、電球 |  | *zeru* マッチ |
 | **I** |  |  | *ziri* 目に見える | *ziro* 隠れた |  |
+| **U** |  |  |  | *zuro* ろうそく |  |
 
-**もっと長い単語：** *zarare* ほたる、*zararu* 点滅する、*zarava* 光合成、*zaravi* 光る、*zerire* 電気スタンド、*zeriru* 懐中電灯。
+**もっと長い単語：** *zarere* ほたる、*zareru* 点滅する、ちらつく、*zareva* 光合成、*zarevi* 光る、輝く、*zerire* 電気スタンド、*zeriru* 懐中電灯。
 
 ## Z-S：空間の軸
 
@@ -107,9 +108,9 @@ _バージョン0.056a_
 |---|---|---|---|---|---|
 | **A** | *zada* 銀河 | *zade* 星座 | *zadi* 宇宙空間 | *zado* 星雲 |  |
 | **E** | *zeda* 超新星 |  | *zedi* 星 | *zedo* 彗星 | *zedu* 流れ星 |
-| **I** | *zida* 太陽系 |  | *zidi* 惑星 | *zido* 衛星 | *zidu* 小惑星 |
-| **O** | *zoda* 夜明け | *zode* 虹 | *zodi* 地平線 |  | *zodu* 夕暮れ |
-| **U** | *zuda* 日食 |  |  |  | *zudu* ブラックホール |
+| **I** | *zida* 太陽系 |  |  | *zido* 惑星 | *zidu* 小惑星 |
+| **O** | *zoda* 夜明け、日の出 | *zode* 虹 | *zodi* 地平線、水平線 | *zodo* 衛星 | *zodu* 夕暮れ、日の入り |
+| **U** | *zuda* 日食、月食 |  |  |  | *zudu* ブラックホール |
 
 ## Zのある反対語
 

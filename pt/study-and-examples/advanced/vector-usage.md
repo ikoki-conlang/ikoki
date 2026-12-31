@@ -10,17 +10,17 @@ X é o lado, Y é a profundidade e Z é a altura. A explicação inteira está e
 
 | ikoki | Português |
 |---|---|
-| Dare gi ze. | O sol está alto. |
-| Prido gi zes dosi. | O gato está em cima da mesa. |
-| Kahe gi zos dosi. | O livro está embaixo da mesa. |
-| Dapi gi xe pa daki. | O mercado fica à direita da escola. |
+| Dure gi ze. | O sol está alto. |
+| Prixe gi zes doya. | O gato está em cima da mesa. |
+| Kahe gi zos doya. | O livro está embaixo da mesa. |
+| Dopu gi xe pa dako. | O mercado fica à direita da escola. |
 
 ## Para onde vai
 
 | ikoki | Português |
 |---|---|
 | Bi to ize. | Ele subiu. |
-| Pili to izo. | A água desceu. |
+| Pilo to izo. | A água desceu. |
 | Ixe, uta iye. | À direita, depois em frente. |
 
 ## Para que lado está virado

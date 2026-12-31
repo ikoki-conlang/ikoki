@@ -53,7 +53,7 @@
 | Te isa. | Eu vou sair. |
 | Uzita to evu. | Ontem eu trabalhei. |
 | Tizi hu evu. Uta, te uve. | Hoje eu não trabalho. Depois, eu vou descansar. |
-| Iko bem kohu ada. | Escreva o seu nome aqui. |
+| Iko bem kohi ada. | Escreva o seu nome aqui. |
 | Atizu, ba te uve. | Amanhã eu vou descansar. |
 | Bi to hu ade. | Ela não veio. |
 | Uku eti to bavu? | Você já comeu? |
@@ -68,7 +68,7 @@
 | ikoki | Português |
 |---|---|
 | Ahi! To adi ko? | Olá! Quando você chegou? |
-| To adi uzita. Mi bri dibi. | Eu cheguei ontem. Eu quero ver a cidade. |
+| To adi uzita. Mi bri dobi. | Eu cheguei ontem. Eu quero ver a cidade. |
 | Uku eti to bavu? | Você já comeu? |
 | Ite hu. | Ainda não. |
 | Ade po ba. Abo te bavu ada. | Venha comigo. Nós vamos comer aqui. |

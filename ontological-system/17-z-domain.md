@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,11 +74,12 @@ Height and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zara* light |  |  |  |  |
-| **E** | *zera* chandelier | *zere* torch | *zeri* lamp, light bulb, bulb, lantern | *zero* candle | *zeru* match (for fire) |
+| **A** |  | *zare* light |  |  |  |
+| **E** | *zera* chandelier | *zere* torch | *zeri* lamp, light bulb, bulb, lantern |  | *zeru* match (for fire) |
 | **I** |  |  | *ziri* apparent | *ziro* hidden |  |
+| **U** |  |  |  | *zuro* candle |  |
 
-**Longer words:** *zarare* firefly, *zararu* to blink, *zarava* photosynthesis, *zaravi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight.
+**Longer words:** *zarere* firefly, *zareru* to blink, to flicker, *zareva* photosynthesis, *zarevi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight.
 
 ## Z-S: Axes of space
 
@@ -105,10 +106,10 @@ Height and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *zada* galaxy | *zade* constellation | *zadi* outer space | *zado* nebula |  |
+| **A** | *zada* galaxy | *zade* constellation | *zadi* outer space, space | *zado* nebula |  |
 | **E** | *zeda* supernova |  | *zedi* star | *zedo* comet | *zedu* shooting star |
-| **I** | *zida* solar system |  | *zidi* planet | *zido* satellite | *zidu* asteroid |
-| **O** | *zoda* dawn | *zode* rainbow | *zodi* horizon |  | *zodu* dusk |
+| **I** | *zida* solar system |  |  | *zido* planet | *zidu* asteroid |
+| **O** | *zoda* dawn, sunrise | *zode* rainbow | *zodi* horizon | *zodo* satellite | *zodu* dusk, sunset |
 | **U** | *zuda* eclipse |  |  |  | *zudu* black hole |
 
 ## Opposites with Z

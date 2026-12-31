@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -52,11 +52,11 @@ Conocimiento y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kapa* diploma | *kape* certificado | *kapi* currículum | *kapo* formulario | *kapu* solicitud |
-| **E** | *kepa* pasaporte | *kepe* visa | *kepi* tarjeta |  | *kepu* boleto de entrada |
-| **I** | *kipa* enciclopedia | *kipe* diccionario | *kipi* manual | *kipo* tutorial | *kipu* instrucción |
+| **A** | *kapa* diploma | *kape* certificado | *kapi* currículum | *kapo* mapa | *kapu* solicitud |
+| **E** | *kepa* pasaporte | *kepe* visa | *kepi* tarjeta | *kepo* formulario | *kepu* boleto de entrada |
+| **I** | *kipa* enciclopedia | *kipe* diccionario | *kipi* manual (libro) | *kipo* tutorial | *kipu* instrucción |
 | **O** |  |  | *kopi* papel |  |  |
-| **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico | *kupo* mapa |  |
+| **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico |  |  |
 
 **Palabras más largas:** *kapuvi* solicitar, *kepudi* taquilla, boletería, *kopivi* envolver en papel.
 
@@ -83,8 +83,8 @@ Conocimiento y conocimiento.
 | **A** | *kaka* framework | *kake* biblioteca de código | *kaki* software | *kako* función de código | *kaku* línea de código |
 | **E** | *keka* base de datos | *keke* hoja de cálculo | *keki* estructura de datos | *keko* byte | *keku* bit |
 | **I** | *kika* algoritmo | *kike* bucle | *kiki* comando | *kiko* variable de código | *kiku* constante de código |
-| **O** | *koka* caída del sistema | *koke* bloqueo | *koki* bug, error de código | *koko* alerta del sistema |  |
-| **U** | *kuka* requisito | *kuke* prototipo | *kuki* compilación | *kuko* prueba beta | *kuku* versión final |
+| **O** | *koka* caída del sistema | *koke* bloqueo (de un programa) | *koki* bug, error de código | *koko* alerta del sistema |  |
+| **U** | *kuka* requisito | *kuke* bolígrafo, lapicera | *kuki* compilación | *kuko* prueba beta | *kuku* versión final |
 
 **Palabras más largas:** *kakibi* programador, programadora, *kakivi* programar, *kekibi* científico de datos, *kokevi* trabarse, *kukivi* compilar.
 
@@ -95,9 +95,10 @@ Conocimiento y persona.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaba* ciencia ficción | *kabe* alta fantasía, fantasía épica | *kabi* ficción | *kabo* terror (el género) | *kabu* vida cotidiana (el género) |
-| **E** | *keba* héroe | *kebe* protagonista | *kebi* personaje | *kebo* personaje secundario | *kebu* villano, villana |
-| **O** | *koba* temporada | *kobe* episodio | *kobi* escena | *kobo* fragmento de una obra | *kobu* subtítulo |
-| **U** | *kuba* comedia | *kube* aventura | *kubi* género | *kubo* drama | *kubu* tragedia |
+| **E** | *keba* héroe, heroína | *kebe* protagonista | *kebi* personaje | *kebo* personaje secundario | *kebu* villano, villana |
+| **I** |  |  | *kibi* equipo de informática |  |  |
+| **O** | *koba* temporada (de serie) | *kobe* episodio | *kobi* escena | *kobo* fragmento de una obra | *kobu* subtítulo |
+| **U** | *kuba* comedia | *kube* aventura | *kubi* género (de historia) | *kubo* drama | *kubu* tragedia |
 
 **Palabras más largas:** *kubabi* comediante.
 
@@ -136,11 +137,12 @@ Conocimiento y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kava* obra maestra |  | *kavi* arte | *kavo* obra de arte | *kavu* artista |
+| **A** | *kava* obra maestra |  | *kavi* arte | *kavo* obra de arte, cuadro | *kavu* artista |
 | **I** | *kiva* patrimonio cultural | *kive* exposición | *kivi* cultura | *kivo* folclore | *kivu* artesanía |
-| **U** |  |  | *kuvi* técnica |  | *kuvu* técnico |
+| **O** |  |  |  |  | *kovu* teatro, anfiteatro |
+| **U** |  |  | *kuvi* técnica, tecnología |  | *kuvu* técnico |
 
-**Palabras más largas:** *kavidi* museo, *kavidu* galería de arte, *kavuda* teatro, *kavudi* escenario, *kivevi* exponer, en exhibición.
+**Palabras más largas:** *kavidi* museo, *kavidu* galería de arte, *kavudi* escenario, *kivevi* exponer, en exhibición.
 
 ## K-R: Ideas
 
@@ -148,11 +150,11 @@ Conocimiento y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kara* origen | *kare* causa | *kari* motivo | *karo* propósito | *karu* consecuencia |
-| **E** | *kera* sistema | *kere* modelo | *keri* regla | *kero* método | *keru* detalle |
-| **I** | *kira* teoría | *kire* plan | *kiri* concepto | *kiro* tema | *kiru* hipótesis |
+| **A** | *kara* origen | *kare* causa | *kari* motivo | *karo* propósito, objetivo | *karu* consecuencia |
+| **E** | *kera* regla | *kere* modelo |  | *kero* método, manera, modo | *keru* detalle |
+| **I** | *kira* teoría | *kire* plan, estrategia | *kiri* concepto | *kiro* tema, asunto | *kiru* hipótesis |
 | **O** | *kora* prioridad | *kore* elección (acto de elegir) | *kori* opción | *koro* excepción |  |
-| **U** |  | *kure* enigma | *kuri* mito | *kuro* truco |  |
+| **U** | *kura* sistema, estructura | *kure* enigma | *kuri* mito, leyenda | *kuro* truco |  |
 
 **Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
 
@@ -162,13 +164,13 @@ Conocimiento y forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kasa* constitución | *kase* contrato | *kasi* documento | *kaso* carta | *kasu* recibo |
+| **A** | *kasa* constitución |  | *kasi* documento |  | *kasu* recibo |
 | **E** | *kesa* análisis | *kese* debate | *kesi* estudio | *keso* comentario | *kesu* anotación, nota |
-| **I** | *kisa* dirección (domicilio) | *kise* fecha | *kisi* identidad | *kiso* firma | *kisu* rúbrica |
-| **O** | *kosa* traducción | *kose* explicación | *kosi* significado | *koso* resumen | *kosu* consejo práctico |
-| **U** | *kusa* catálogo | *kuse* tabla | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
+| **I** | *kisa* dirección (domicilio) | *kise* fecha | *kisi* identidad | *kiso* carta | *kisu* rúbrica |
+| **O** | *kosa* traducción | *kose* explicación | *kosi* significado | *koso* resumen | *kosu* consejo práctico, pista |
+| **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
 
-**Palabras más largas:** *kasobi* cartero, *kasodi* correo, *kasosi* estampilla, sello postal, *kesabi* analista, *kesavi* analizar, *kesevi* discutir, debatir, *kesivi* estudiar, *kesovi* comentar, *kesusi* cuaderno, *kisivi* identificar, *kisosi* sello de goma, *kisosivi* sellar, *kisovi* firmar, *kosabi* traductor, *kosavi* traducir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
+**Palabras más largas:** *kesabi* analista, *kesavi* analizar, *kesevi* discutir, debatir, *kesivi* estudiar, *kesovi* comentar, *kesusi* cuaderno, *kisivi* identificar, *kisobi* cartero, *kisodi* correo, *kisosi* estampilla, sello postal, *kosabi* traductor, *kosavi* traducir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
 
 ## K-F: Marcas y nombres
 
@@ -177,7 +179,10 @@ Conocimiento y comparación.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kafa* emblema | *kafe* logotipo | *kafi* marca comercial | *kafo* sigla |  |
-| **E** | *kefa* apellido |  | *kefi* apodo |  |  |
+| **E** | *kefa* apellido | *kefe* tabla (de datos) | *kefi* apodo | *kefo* procesador |  |
+| **O** |  | *kofe* prototipo |  | *kofo* firma |  |
+
+**Palabras más largas:** *kofosi* sello de goma, *kofosivi* sellar, *kofovi* firmar.
 
 ## K-H: Escritura
 
@@ -186,12 +191,12 @@ Conocimiento y habla.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaha* novela (el libro) | *kahe* libro | *kahi* poema | *kaho* capítulo | *kahu* verso |
-| **E** | *keha* información | *kehe* periódico, diario | *kehi* historia | *keho* revista | *kehu* noticia |
-| **I** | *kiha* pizarra, pizarrón | *kihe* tiza | *kihi* bolígrafo, lapicera | *kiho* lápiz | *kihu* sacapuntas |
-| **O** | *koha* lengua, idioma | *kohe* frase | *kohi* mensaje |  | *kohu* nombre |
-| **U** | *kuha* alfabeto | *kuhe* título | *kuhi* señal | *kuho* palabra | *kuhu* letra |
+| **E** | *keha* información | *kehe* periódico, diario |  | *keho* revista | *kehu* letra |
+| **I** | *kiha* pizarra, pizarrón | *kihe* lengua, idioma | *kihi* tiza | *kiho* lápiz | *kihu* sacapuntas |
+| **O** | *koha* noticia | *kohe* frase, oración | *kohi* nombre | *koho* mensaje |  |
+| **U** | *kuha* alfabeto | *kuhe* título | *kuhi* señal, símbolo | *kuho* palabra |  |
 
-**Palabras más largas:** *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehibi* historiador, *kehivi* contar, *kehuvi* dar la noticia, *kohesa* párrafo, *kohisi* sobre (de carta), *kohivi* enviar, *kohuvi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea, *kuhusu* sílaba, *kuhuvi* deletrear.
+**Palabras más largas:** *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohavi* dar la noticia, *kohesa* párrafo, *kohivi* nombrar, *kohosi* sobre (de carta), *kohovi* enviar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea.
 
 ## K-N: Computadora y red
 
@@ -199,13 +204,13 @@ Conocimiento y cantidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kana* inteligencia artificial | *kane* robot | *kani* programa | *kano* código | *kanu* virus de computadora |
+| **A** | *kana* inteligencia artificial | *kane* computadora, computadora de escritorio | *kani* programa, aplicación |  | *kanu* virus de computadora |
 | **E** | *kena* red | *kene* sitio web | *keni* archivo | *keno* carpeta (de archivos) | *kenu* contraseña |
 | **I** | *kina* servidor | *kine* teclado | *kini* dato, información digital | *kino* ratón (de computadora), mouse | *kinu* botón |
-| **O** | *kona* computadora | *kone* computadora portátil, laptop | *koni* equipo de informática | *kono* tableta (dispositivo) | *konu* reloj inteligente |
-| **U** | *kuna* placa madre | *kune* tarjeta de video | *kuni* componente electrónico | *kuno* procesador | *kunu* chip |
+| **O** |  | *kone* computadora portátil, laptop | *koni* código | *kono* tableta (dispositivo) | *konu* reloj inteligente |
+| **U** | *kuna* placa madre | *kune* tarjeta de video | *kuni* componente electrónico | *kuno* robot | *kunu* chip |
 
-**Palabras más largas:** *kinevi* teclear, *kinisi* escáner, *kinivi* escanear, digitalizar.
+**Palabras más largas:** *kinevi* teclear, *kinisi* escáner, *kinivi* escanear, digitalizar, *kunobi* cíborg.
 
 ## K-D: Estudios
 
@@ -227,13 +232,13 @@ Conocimiento y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *kali* conexión |  |  |
+| **A** |  |  | *kali* conexión | *kalo* teléfono, celular |  |
 | **E** | *kela* subida de archivo |  | *keli* transferencia |  | *kelu* descarga |
 | **I** | *kila* instalación | *kile* actualización | *kili* configuración |  | *kilu* desinstalación |
 | **O** | *kola* internet | *kole* plataforma | *koli* enlace, link |  |  |
-| **U** |  | *kule* grabación | *kuli* audio | *kulo* teléfono |  |
+| **U** |  | *kule* grabación | *kuli* audio |  |  |
 
-**Palabras más largas:** *kelavi* subir un archivo, *kelivi* transferir, *keluvi* descargar, bajar de internet, *kilavi* instalar, *kilevi* actualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinilo, *kulevi* grabar (sonido o imagen), *kulovi* telefonear.
+**Palabras más largas:** *kalovi* telefonear, llamar por teléfono, *kelavi* subir un archivo, *kelivi* transferir, *keluvi* descargar, bajar de internet, *kilavi* instalar, *kilevi* actualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinilo, *kulevi* grabar (sonido o imagen).
 
 ## K-X: Pantalla y seguridad
 
@@ -255,9 +260,9 @@ Conocimiento y profundidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaya* noción |  |  | *kayo* fundamento | *kayu* principio |
-| **E** | *keya* omnisciencia | *keye* erudición | *keyi* el saber |  | *keyu* ignorancia |
-| **I** | *kiya* descubrimiento científico | *kiye* experimento | *kiyi* ciencia | *kiyo* investigación (científica) | *kiyu* científico (persona) |
+| **A** | *kaya* noción |  | *kayi* el saber | *kayo* fundamento | *kayu* principio |
+| **E** | *keya* omnisciencia | *keye* erudición | *keyi* ciencia |  | *keyu* ignorancia |
+| **I** | *kiya* descubrimiento científico | *kiye* experimento |  | *kiyo* investigación (científica) | *kiyu* científico (persona) |
 
 ## K-Z: Filosofía
 
@@ -266,12 +271,12 @@ Conocimiento y altura.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *kaza* metafísica | *kaze* ontología | *kazi* epistemología | *kazo* fenomenología | *kazu* estética |
-| **E** | *keza* idealismo | *keze* racionalismo | *kezi* escuela filosófica | *kezo* empirismo | *kezu* materialismo |
+| **E** | *keza* idealismo | *keze* racionalismo | *kezi* historia, cuento | *kezo* empirismo | *kezu* materialismo |
 | **I** | *kiza* dogmatismo | *kize* realismo | *kizi* visión del mundo | *kizo* escepticismo | *kizu* nihilismo |
 | **O** | *koza* ascetismo | *koze* estoicismo | *kozi* filosofía de vida | *kozo* epicureísmo | *kozu* hedonismo |
-| **U** |  | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
+| **U** | *kuza* escuela filosófica | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
 
-**Palabras más largas:** *kezibi* filósofo, filósofa, *kozebi* estoico, estoica.
+**Palabras más largas:** *kezibi* historiador, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
 
 ## Contrarios con K
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -52,13 +52,13 @@ Person and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bata* elderly woman |  | *bati* elderly person | *bato* elderly man |  |
-| **E** | *beta* woman | *bete* madam | *beti* adult | *beto* man | *betu* sir |
-| **I** | *bita* young woman | *bite* teenager | *biti* person | *bito* young man | *bitu* people |
-| **O** | *bota* girl |  | *boti* child | *boto* boy | *botu* toddler |
-| **U** | *buta* baby |  | *buti* baby | *buto* baby |  |
+| **A** | *bata* elderly woman |  | *bati* elderly person | *bato* elderly man | *batu* toddler |
+| **E** | *beta* baby (girl) | *bete* madam, lady | *beti* adult | *beto* young man | *betu* sir, gentleman |
+| **I** | *bita* young woman | *bite* teenager |  | *bito* person | *bitu* people, folks |
+| **O** | *bota* girl |  | *boti* woman, lady | *boto* boy | *botu* child |
+| **U** |  | *bute* man | *buti* baby | *buto* baby (boy) |  |
 
-**Longer words:** *betari* mermaid, *bitisi* statue, *butari* stork, *butasi* diaper.
+**Longer words:** *betari* stork, *betasi* diaper, *bitosi* statue, *botiri* mermaid, *botudako* kindergarten, preschool.
 
 ## B-K: Disease and diagnosis
 
@@ -67,9 +67,9 @@ Person and knowledge.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *baka* pandemic | *bake* epidemic | *baki* outbreak | *bako* contagion | *baku* quarantine |
-| **E** |  | *beke* medical exam | *beki* diagnosis | *beko* medical prescription |  |
+| **E** | *beka* virus | *beke* medical exam | *beki* diagnosis | *beko* medical prescription, prescription |  |
 | **I** | *bika* blindness | *bike* nearsightedness | *biki* disability | *biko* deafness | *biku* color blindness |
-| **O** | *boka* cancer | *boke* tumor | *boki* disorder | *boko* allergy | *boku* itch |
+| **O** | *boka* cancer | *boke* tumor | *boki* disorder (health) | *boko* allergy | *boku* itch |
 | **U** |  | *buke* trauma | *buki* mental state | *buko* stress |  |
 
 **Longer words:** *bekivi* to diagnose, *bekovi* to prescribe.
@@ -80,11 +80,13 @@ Person and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baba* higher self | *babe* awakened consciousness | *babi* the self | *babo* persona | *babu* inner shadow |
-| **E** | *beba* subject |  | *bebi* one's neighbor |  | *bebu* otherness |
-| **I** |  | *bibe* intellect | *bibi* mind |  | *bibu* instinct |
+| **A** | *baba* higher self | *babe* awakened consciousness | *babi* the self | *babo* persona | *babu* inner shadow, Jungian shadow |
+| **E** | *beba* subject (self) | *bebe* to chew | *bebi* nose |  | *bebu* otherness, the Other |
+| **I** | *biba* to scream | *bibe* mind | *bibi* one's neighbor, the other person |  | *bibu* instinct |
+| **O** |  | *bobe* intellect |  |  |  |
+| **U** | *buba* daughter |  |  |  |  |
 
-**Longer words:** *babobi* hypocrite.
+**Longer words:** *babobi* hypocrite, *bebira* tapir, *bebivi* to sniff.
 
 
 ## B-M: Values
@@ -93,11 +95,12 @@ Person and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bama* humanity | *bame* law | *bami* ethics | *bamo* morals | *bamu* conscience |
-| **I** | *bima* merit | *bime* right | *bimi* value | *bimo* duty | *bimu* equality |
-| **U** |  |  | *bumi* character |  | *bumu* dignity |
+| **A** | *bama* humanity |  | *bami* ethics | *bamo* law | *bamu* conscience |
+| **E** |  |  |  | *bemo* morals |  |
+| **I** | *bima* merit | *bime* right (legal) | *bimi* value | *bimo* duty | *bimu* equality |
+| **U** |  | *bume* leg | *bumi* character (moral) |  | *bumu* dignity |
 
-**Longer words:** *bimivi* to be worth.
+**Longer words:** *bimivi* to be worth, *bumeri* heron, *bumevi* to crouch, to squat.
 
 ## B-G: Details of the body and temperament
 
@@ -106,8 +109,8 @@ Person and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *baga* eyelid | *bage* pupil of the eye | *bagi* nostril | *bago* gums (of the mouth) | *bagu* lip |
-| **E** | *bega* armpit |  | *begi* fist | *bego* palm of the hand, palm | *begu* nail, fingernail |
-| **I** |  | *bige* disposition | *bigi* temperament |  |  |
+| **E** | *bega* armpit |  | *begi* fist | *bego* palm of the hand, palm | *begu* lung |
+| **I** |  | *bige* disposition | *bigi* temperament |  | *bigu* nail, fingernail |
 | **O** | *boga* thigh | *boge* calf of the leg | *bogi* ankle | *bogo* heel | *bogu* sole of the foot |
 | **U** | *buga* skeleton | *buge* spine, backbone | *bugi* collarbone |  |  |
 
@@ -119,11 +122,11 @@ Person and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bava* to blow | *bave* to listen | *bavi* to look | *bavo* to smell | *bavu* to eat |
+| **A** | *bava* to blow | *bave* to listen | *bavi* to look, to watch | *bavo* to smell | *bavu* to eat |
 | **E** | *beva* to fly | *beve* to wave | *bevi* to hold | *bevo* to point | *bevu* to hug |
 | **I** | *biva* to tremble | *bive* to sit down | *bivi* to move | *bivo* to lie down | *bivu* to breathe |
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly | *bovu* to kneel |
-| **U** | *buva* to kick | *buve* to lean | *buvi* to step on |  |  |
+| **U** | *buva* to kick | *buve* to lean | *buvi* to step on, step | *buvo* liver |  |
 
 **Longer words:** *bavibi* observer, *bavori* basil, *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *boviti* parade, *bovivu* to limp, *bovori* sloth.
 
@@ -134,12 +137,12 @@ Person and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *bara* immortality |  |  |  | *baru* faint |
-| **E** | *bera* cure | *bere* treatment | *beri* doctor | *bero* medicine | *beru* vaccine |
-| **I** | *bira* birth | *bire* childhood | *biri* life | *biro* youth | *biru* old age |
-| **O** |  | *bore* infection |  | *boro* fever | *boru* flu |
-| **U** | *bura* wound | *bure* surgery | *buri* symptom | *buro* scar |  |
+| **E** | *bera* cure | *bere* treatment | *beri* doctor | *bero* youth | *beru* vaccine |
+| **I** | *bira* birth | *bire* childhood |  | *biro* life | *biru* old age |
+| **O** |  | *bore* infection |  | *boro* flu, cold | *boru* fever |
+| **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom | *buro* scar | *buru* surgery |
 
-**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *berovi* to medicate, *beruvi* to vaccinate, *birabi* midwife, *birivi* to live, *borevi* to infect, *burevi* to operate, *eribovi* to hurt.
+**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beruvi* to vaccinate, *birabi* midwife, *birovi* to live, *borevi* to infect, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
 
 ## B-S: Outside of the body
 
@@ -147,12 +150,13 @@ Person and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *basa* head | *base* ear | *basi* eye | *baso* nose | *basu* mouth |
-| **E** | *besa* shoulder | *bese* arm | *besi* elbow | *beso* hand | *besu* finger |
-| **I** | *bisa* neck | *bise* chest | *bisi* body | *biso* belly | *bisu* waist |
-| **O** | *bosa* hip | *bose* leg | *bosi* knee | *boso* foot | *bosu* toe |
+| **A** | *basa* hip | *base* mouth | *basi* knee |  |  |
+| **E** |  | *bese* chest | *besi* elbow |  | *besu* body |
+| **I** |  | *bise* foot, paw |  |  | *bisu* waist |
+| **O** | *bosa* head |  | *bosi* eye |  | *bosu* toe |
+| **U** |  |  |  | *buso* hand |  |
 
-**Longer words:** *basasari* rhinoceros, *basavi* to nod, *basihi* to wink, wink, *basiri* panda, *basiva* to stare, *basivu* to peek, *basora* tapir, *basovi* to sniff, *basuseri* toucan, *besesu* wrist, *besevi* to do push-ups, push-up, *besosi* racket, *besoso* to applaud, *besovi* to shake hands, handshake, *besuse* thumb, *besuso* ring finger, *besusu* little finger, *besuvi* to scratch an itch, *bisari* llama, *bisisa* bark, *bisisi* prosthesis, *bisodi* navel, belly button, *bisovi* to do sit-ups, sit-up, *bosadi* groin, *boseri* heron, *bosevi* to crouch, to squat, *bosisi* knee pad, *bosivi* to crawl, *bosodi* footprint, *bosohi* sound of footsteps, *bososi* pedal, *bosovi* to stumble, to trip, *bosuru* centipede, *bosusa* hoof.
+**Longer words:** *basadi* groin, *basasari* rhinoceros, *basisi* knee pad, *basivi* to crawl, *basuseri* toucan, *besusa* bark, hide, leather, *besusi* prosthesis, *bisedi* footprint, *bisehi* sound of footsteps, *bisesi* pedal, *bisevi* to stumble, to trip, *bosavi* to nod, *bosihi* to wink, wink, *bosiri* panda, *bosiva* to stare, *bosivu* to peek, to spy, *bosuru* centipede, *bosusa* hoof, *busosi* racket, *busoso* to applaud, applause, to clap, *busovi* to shake hands, handshake.
 
 ## B-F: Face and back
 
@@ -160,10 +164,12 @@ Person and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bafa* forehead | *bafe* eyebrow | *bafi* face | *bafo* cheek | *bafu* chin |
-| **I** | *bifa* nape |  | *bifi* back | *bifo* lower back | *bifu* buttock |
+| **A** | *bafa* forehead | *bafe* eyebrow |  | *bafo* back | *bafu* chin, jaw |
+| **E** |  | *befe* great-grandmother | *befi* face, features | *befo* cheek |  |
+| **I** | *bifa* nape | *bife* belly |  | *bifo* lower back | *bifu* buttock, bottom |
+| **O** |  |  |  |  | *bofu* shoulder |
 
-**Longer words:** *bafidi* facade, *bafihi* charm, *bafisi* portrait, *bafiso* pimple, *bafisu* wrinkle.
+**Longer words:** *befidi* facade, *befihi* charm, *befisi* portrait, *befiso* pimple, acne, *befisu* wrinkle, *bifedi* navel, belly button, *bifevi* to do sit-ups, sit-up.
 
 ## B-H: What the mouth and hands do
 
@@ -172,12 +178,12 @@ Person and speech.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *baha* to sneeze | *bahe* to laugh out loud | *bahi* to cough | *baho* to yawn | *bahu* to sigh |
-| **E** | *beha* to scream | *behe* to whistle | *behi* to sing | *beho* to moan | *behu* to grumble |
-| **I** | *biha* to bite | *bihe* to chew | *bihi* to swallow | *biho* to suck | *bihu* to lick |
-| **O** | *boha* to scratch | *bohe* to pinch | *bohi* to rub |  | *bohu* to tickle |
-| **U** | *buha* to gulp down |  | *buhi* to drink |  | *buhu* to sip |
+| **E** | *beha* disease, illness | *behe* to whistle | *behi* to sing | *beho* to moan | *behu* to grumble |
+| **I** | *biha* to bite | *bihe* ear | *bihi* to swallow | *biho* to suck | *bihu* to lick |
+| **O** | *boha* to scratch | *bohe* to pinch | *bohi* to rub, to scrub | *boho* to tickle | *bohu* arm |
+| **U** | *buha* to gulp down |  | *buhi* to drink |  | *buhu* to sip, sip |
 
-**Longer words:** *behubi* grumpy person, grumpy, *bihari* piranha, *bihihi* hiccup, *bihoru* leech, *bihosi* pacifier, *buhisu* drinking straw.
+**Longer words:** *behubi* grumpy person, grumpy, *bihari* piranha, *bihihi* hiccup, *bihoru* leech, *bihosi* pacifier, *bohusu* wrist, *bohuvi* to do push-ups, push-up, *buhisu* drinking straw.
 
 
 ## B-N: Uncles, cousins, in-laws and godparents
@@ -198,12 +204,12 @@ Person and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bada* skull | *bade* brain | *badi* tongue | *bado* tooth | *badu* throat |
-| **E** | *beda* lung | *bede* heart | *bedi* rib |  |  |
-| **I** | *bida* stomach | *bide* liver | *bidi* organ | *bido* kidney | *bidu* intestine |
-| **O** | *boda* uterus | *bode* bladder | *bodi* gland |  |  |
+| **A** | *bada* skull | *bade* heart | *badi* tongue | *bado* throat |  |
+| **E** |  | *bede* brain | *bedi* rib |  | *bedu* tooth |
+| **I** | *bida* uterus |  | *bidi* organ (of the body) | *bido* kidney | *bidu* intestine |
+| **O** | *boda* stomach | *bode* bladder | *bodi* gland |  |  |
 
-**Longer words:** *badobi* dentist, *badodu* tooth cavity, cavity, *baduvi* to choke, *bedeva* to throb, *bedevi* to beat, *bidavi* to burp, burp.
+**Longer words:** *badeva* to throb, *badevi* to beat (heart), *badevisi* stethoscope, *badovi* to choke, *bedubi* dentist, *bedudu* tooth cavity, cavity, *beduproda* alligator, caiman, *bodavi* to burp, burp.
 
 ## B-L: Blood relatives, by generation
 
@@ -211,13 +217,13 @@ Person and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bala* grandmother | *bale* great-grandmother | *bali* grandparent | *balo* grandfather | *balu* great-grandfather |
-| **E** | *bela* mother | *bele* stepmother | *beli* parent | *belo* father | *belu* stepfather |
-| **I** | *bila* sister | *bile* sister-in-law | *bili* family | *bilo* brother | *bilu* brother-in-law |
-| **O** | *bola* daughter | *bole* stepdaughter | *boli* child | *bolo* son | *bolu* stepson |
-| **U** | *bula* granddaughter | *bule* great-granddaughter | *buli* grandchild | *bulo* grandson | *bulu* great-grandson |
+| **A** | *bala* grandmother | *bale* mother | *bali* grandparent | *balo* grandfather | *balu* great-grandfather |
+| **E** |  | *bele* stepmother | *beli* parent | *belo* stepfather | *belu* father |
+| **I** | *bila* sister | *bile* sister-in-law | *bili* child (son or daughter) |  | *bilu* brother-in-law |
+| **O** | *bola* family | *bole* stepdaughter | *boli* son | *bolo* grandson | *bolu* stepson |
+| **U** | *bula* granddaughter | *bule* great-granddaughter | *buli* grandchild | *bulo* brother | *bulu* great-grandson |
 
-**Longer words:** *bilofi* twin.
+**Longer words:** *bulofi* twin.
 
 ## B-X: Body hair and hair
 
@@ -225,11 +231,12 @@ Person and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baxa* hair | *baxe* eyelash | *baxi* body hair | *baxo* mustache | *baxu* beard |
-| **E** | *bexa* frizzy | *bexe* curly |  | *bexo* wavy |  |
-| **U** | *buxa* bun | *buxe* braid |  | *buxo* bangs | *buxu* bald spot |
+| **A** |  | *baxe* eyelash | *baxi* body hair, feather | *baxo* mustache | *baxu* beard |
+| **E** | *bexa* frizzy | *bexe* curly | *bexi* hair | *bexo* wavy |  |
+| **O** |  |  |  |  | *boxu* finger |
+| **U** | *buxa* bun (hair) | *buxe* braid |  | *buxo* bangs | *buxu* bald spot, bald |
 
-**Longer words:** *baxadu* lock of hair, *baxase* shampoo, *baxasi* hair clip, *baxaso* conditioner, *baxasu* hair dye, *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave.
+**Longer words:** *baxiri* kiwi, *baxisi* shuttlecock, *baxubi* barber, *baxudi* barbershop, *baxuvi* to shave, *bexidu* lock of hair, *bexise* shampoo, *bexisi* hair clip, *bexiso* conditioner, *bexisu* hair dye, *boxuse* thumb, *boxuso* ring finger, *boxusu* little finger, pinky, *boxuvi* to scratch an itch.
 
 ## B-Y: Layers and fluids of the body
 
@@ -237,13 +244,13 @@ Person and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baya* blood | *baye* tear | *bayi* bodily fluid | *bayo* sweat | *bayu* saliva |
-| **E** | *beya* artery | *beye* vein | *beyi* blood vessel |  | *beyu* capillary |
-| **I** | *biya* breast milk | *biye* semen | *biyi* degree of friendliness | *biyo* urine | *biyu* feces |
-| **O** | *boya* to bleed | *boye* to cry |  | *boyo* to sweat | *boyu* to drool |
-| **U** | *buya* skin | *buye* fat | *buyi* muscle | *buyo* nerve | *buyu* bone |
+| **A** |  | *baye* tear (from crying) | *bayi* bodily fluid | *bayo* bone | *bayu* saliva |
+| **E** | *beya* blood | *beye* vein | *beyi* blood vessel | *beyo* urine | *beyu* capillary |
+| **I** | *biya* breast milk | *biye* semen | *biyi* degree of friendliness | *biyo* nerve | *biyu* feces |
+| **O** | *boya* to bleed | *boye* to cry, to weep | *boyi* muscle | *boyo* to sweat | *boyu* to drool |
+| **U** | *buya* fat (substance) | *buye* skin |  |  |  |
 
-**Longer words:** *bayaru* tick, *bayasi* sanitary pad, *bayati* menstruation, menstrual period, *bayevi* to water, *bayosi* deodorant, *bayuvi* to spit, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *buyasa* blister, *buyasi* callus, *buyasu* wart.
+**Longer words:** *bayevi* to water, *bayuvi* to spit, *beyadave* artery, *beyaru* tick (animal), *beyasi* sanitary pad, *beyati* menstruation, menstrual period, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *buyepilo* sweat, *buyepilosi* deodorant, *buyesa* blister, *buyesi* callus, *buyesu* wart.
 
 ## B-Z: Movement in air and water
 
@@ -251,11 +258,11 @@ Person and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baza* to hurl | *baze* to toss up | *bazi* to throw | *bazo* to spill | *bazu* to drop |
-| **E** | *beza* to take off | *beze* to glide | *bezi* to float | *bezo* to land | *bezu* to sink |
-| **I** |  | *bize* to float on water | *bizi* to swim |  | *bizu* to dive |
+| **A** | *baza* to hurl | *baze* to toss up | *bazi* to throw | *bazo* to spill, to pour | *bazu* to let go of, to let fall |
+| **E** | *beza* to take off (fly) | *beze* to glide | *bezi* to float | *bezo* to land | *bezu* to sink |
+| **I** |  | *bize* to float on water | *bizi* to swim | *bizo* neck | *bizu* to dive |
 
-**Longer words:** *bazevi* to do acrobatics, acrobatics, *baziva* withdrawal, *bezeri* stingray, *bezesi* drone, *bezodi* runway, *bezusi* anchor, *bizubi* diver.
+**Longer words:** *bazevi* to do acrobatics, acrobatics, *baziva* withdrawal, *bezeri* stingray, *bezesi* drone, *bezodi* runway, *bezusi* anchor, *bizori* llama, *bizubi* diver.
 
 ## B-P: Animal parts
 
@@ -263,8 +270,10 @@ Person and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *bapa* horn | *bape* mane | *bapi* snout | *bapo* tusk | *bapu* beak |
-| **E** | *bepa* wing | *bepe* hump | *bepi* tail | *bepo* scale (of an animal) | *bepu* claw |
+| **A** |  | *bape* wing | *bapi* snout | *bapo* tusk | *bapu* beak |
+| **E** |  | *bepe* hump |  | *bepo* scale (of an animal) | *bepu* claw |
+| **O** | *bopa* horn | *bope* mane |  |  |  |
+| **U** |  |  |  | *bupo* tail |  |
 
 ## Opposites with B
 

@@ -231,7 +231,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *bova* | to run |  |
 | *aise* | to clean, to wash | *esia*, to soil, to make dirty |
 | *edu* | to call | *ude*, to dismiss |
-| *birivi* | to live |  |
+| *birovi* | to live |  |
 | *adi* | to arrive | *ida*, to depart |
 | *emo* | to ask for, please | *ome*, to offer |
 | *izu* | to fall |  |
@@ -286,106 +286,106 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *biti* | person |  |
-| *beta* | woman, lady |  |
-| *beto* | man |  |
-| *boti* | child |  |
-| *bela* | mother |  |
-| *belo* | father |  |
+| *bito* | person |  |
+| *boti* | woman, lady |  |
+| *bute* | man |  |
+| *botu* | child |  |
+| *bale* | mother |  |
+| *belu* | father |  |
 | *bila* | sister |  |
-| *bilo* | brother |  |
-| *bola* | daughter |  |
-| *bolo* | son |  |
-| *bili* | family |  |
-| *kohu* | name |  |
-| *biri* | life |  |
+| *bulo* | brother |  |
+| *buba* | daughter |  |
+| *boli* | son |  |
+| *bola* | family |  |
+| *kohi* | name |  |
+| *biro* | life |  |
 | *bota* | girl |  |
 | *beri* | doctor |  |
-| *bisi* | body |  |
-| *basa* | head |  |
-| *basi* | eye |  |
-| *basu* | mouth |  |
-| *beso* | hand |  |
-| *boso* | foot |  |
+| *besu* | body |  |
+| *bosa* | head |  |
+| *bosi* | eye |  |
+| *base* | mouth |  |
+| *buso* | hand |  |
+| *bise* | foot |  |
 
 ## 14. Food and drink
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *prisi* | food |  |
-| *pili* | water |  |
-| *pruse* | coffee |  |
+| *presi* | food |  |
+| *pilo* | water |  |
+| *priso* | coffee |  |
 | *prusu* | tea |  |
-| *pruso* | milk |  |
-| *prase* | bread |  |
-| *prefi* | meat |  |
+| *pruse* | milk |  |
+| *proyu* | bread |  |
+| *prifo* | meat |  |
 
 ## 15. Home and things
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *disi* | house, home |  |
-| *dusi* | door |  |
-| *duso* | window |  |
-| *domo* | room, bedroom |  |
-| *dosi* | table |  |
-| *dosa* | bed |  |
-| *doso* | chair |  |
-| *vibi* | clothes, clothing |  |
+| *diso* | house, home |  |
+| *desi* | door |  |
+| *dato* | window |  |
+| *dumo* | room, bedroom |  |
+| *doya* | table |  |
+| *duse* | bed |  |
+| *daso* | chair |  |
+| *vibe* | clothes, clothing |  |
 | *kahe* | book |  |
 | *name* | money |  |
-| *zara* | light |  |
-| *koha* | language |  |
+| *zare* | light |  |
+| *kihe* | language |  |
 | *kuho* | word |  |
-| *geri* | music |  |
-| *gimi* | game |  |
-| *vimi* | work, job |  |
+| *gori* | music |  |
+| *gime* | game |  |
+| *vimo* | work, job |  |
 
 ## 16. City and travel
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *deba* | country |  |
-| *dibi* | city |  |
-| *davo* | street |  |
-| *daki* | school |  |
-| *dapi* | market, fair |  |
-| *vide* | car |  |
+| *dabe* | country |  |
+| *dobi* | city |  |
+| *devi* | street |  |
+| *dako* | school |  |
+| *dopu* | market, fair |  |
+| *vido* | car |  |
 
 ## 17. Nature and animals
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *dare* | sun |  |
+| *dure* | sun |  |
 | *daro* | moon |  |
 | *zedi* | star |  |
-| *dari* | sky |  |
-| *teli* | rain |  |
-| *dura* | sea |  |
+| *dora* | sky |  |
+| *telu* | rain |  |
+| *duhe* | sea |  |
 | *dire* | tree |  |
-| *preli* | flower |  |
-| *pugi* | fire |  |
-| *pride* | dog |  |
-| *prido* | cat |  |
+| *proli* | flower |  |
+| *pogi* | fire |  |
+| *prazo* | dog |  |
+| *prixe* | cat |  |
 | *prigo* | rabbit |  |
 
 ## 18. Calendar
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *tina* | day |  |
-| *tinu* | night, evening |  |
-| *tine* | morning |  |
-| *tuna* | hour |  |
-| *tenu* | week |  |
-| *tene* | month |  |
-| *tanu* | year |  |
+| *ote* | day |  |
+| *eto* | night, evening |  |
+| *tone* | morning |  |
+| *tona* | hour |  |
+| *tano* | week |  |
+| *tune* | month |  |
+| *tonu* | year |  |
 
 ## 19. Colors
 
 | ikoki | English | Backwards |
 |---|---|---|
-| *prike* | color |  |
+| *priko* | color |  |
 | *sifa* | white |  |
 | *sifu* | black |  |
 | *safi* | red |  |
@@ -403,9 +403,9 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *lonu* | monster |  |
 | *luzu* | ghost |  |
 | *loze* | magic, witchcraft |  |
-| *loza* | witch |  |
+| *lozi* | witch |  |
 | *lozehi* | spell |  |
-| *sike* | mirror |  |
+| *soka* | mirror |  |
 | *keba* | hero, heroine |  |
 | *mera* | hope |  |
-| *huri* | secret |  |
+| *heri* | secret |  |

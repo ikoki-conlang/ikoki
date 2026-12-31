@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## Overview
 
-The dictionary has 8,650 entries. 3,432 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 8,657 entries. 3,430 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese
@@ -17,33 +17,32 @@ The dictionary has 8,650 entries. 3,432 are two-syllable names, 1,424 are qualit
 |---|---|
 | two syllables | everyday things |
 | three syllables | a root and an ending: something more specific |
-| four or more | rare or technical things |
+| four or more | compounds: rare, specific or technical things |
 
 ## Endings
 
 | Ending | Means | Root | Word |
 |---|---|---|---|
-| **-si** | object | *biti* person | *bitisi* statue |
-| **-bi** | person | *disi* house | *disibi* butler |
+| **-si** | object | *bito* person | *bitosi* statue |
+| **-bi** | person | *diso* house | *disobi* butler |
 | **-di** | place | *behi* to sing | *behidi* karaoke |
-| **-ti** | moment | *tinu* night | *tinuti* small hours |
-| **-hi** | sound or information | *daki* school | *dakihi* enrollment |
-| **-vi** | action | *geri* music | *gerivi* to play |
-| **-ri** | life | *dure* river | *dureri* capybara |
+| **-ti** | moment | *eto* night | *etoti* small hours |
+| **-hi** | sound or information | *dako* school | *dakohi* enrollment |
+| **-vi** | action | *gori* music | *gorivi* to play |
+| **-ri** | life | *deru* river | *deruri* capybara |
 
 The vowel of the ending measures: *a* large, *i* normal, *u* small.
 
 | Root | *-sa*, large | *-si*, normal | *-su*, small |
 |---|---|---|---|
-| *gimi* game | *gimisa* game console | *gimisi* game item | *gimisu* game controller |
+| *gime* game | *gimesa* game console | *gimesi* game item | *gimesu* game controller |
 | *loze* magic | *lozesa* magic staff | *lozesi* potion | *lozesu* wand |
-| *ope* to turn | *opesa* globe | *opesi* circle | *opesu* ring |
 
-On living things the ending *-t* tells sex and age: *-ta* female, *-to* male, *-tu* young. After *-b*, the vowel tells rank: *duraba*, admiral.
+On living things the ending *-t* tells sex and age: *-ta* female, *-to* male, *-tu* young. After *-b*, the vowel tells rank: *duheba*, admiral.
 
 ## From name to action
 
-A name becomes an action with *-vi*: *geri*, music, and *gerivi*, to play it. In some families the change is inside the word instead: the name has A and the action has O.
+A name becomes an action with *-vi*: *gori*, music, and *gorivi*, to play it. In some families the change is inside the word instead: the name has A and the action has O.
 
 | Name | | Action | |
 |---|---|---|---|
@@ -57,24 +56,30 @@ Repeating the last syllable says that something repeats, without stopping.
 | Word | | Doubled | |
 |---|---|---|---|
 | *izu* | to fall | *izuzu* | to keep falling |
-| *zara* | light | *zararu* | to blink |
 | *biva* | to tremble | *bivava* | to shake |
 | *hiku* | murmur | *hikuku* | to purr |
-| *preku* | rustle | *prekuku* | echo |
 
 At the end of a scale, doubling goes past the limit: *gixa* is fortissimo and *gixaxa* is fortississimo.
 
 ## Compounds
 
-Two words make a compound only when each keeps its own meaning and one of them can be swapped, giving a series.
+Two or three [bricks](../RULES.md#bricks-and-compounds) make a new word. The end says what the thing is, the beginning says which one.
 
-- **days**: *tenu uno* Monday, *tenu uni* Tuesday, *tenu une* Wednesday
-- **months**: *tene uno* January, *tene uni* February
-- **trees, from the fruit**: *prene dire* apple tree, *prena dire* banana tree
-- **doctors, from the organ**: *beri pa basi* ophthalmologist, *beri pa bede* cardiologist
-- **groups of animals**: *vo prudi* school of fish, *vo prati* swarm
+| Pieces | Compound |
+|---|---|
+| *dire* tree + *vavo* tool | *direvavo* ax |
+| *paso* metal + *vido* car | *pasovido* train |
+| *pilo* water + *puze* air | *pilopuze* steam |
 
-The swap test: replace one of the words. If another thing of the same kind comes out, it is a compound. If only a pretty image remains, the thing deserves a word of its own.
+Between two vowels comes *pl*: *buso* hand + *iko* to write gives *busopliko*, to write by hand.
+
+The older series are still two or more words, and little by little they become a single one:
+
+- **days**: *tano uno* Monday, *tano uni* Tuesday, *tano une* Wednesday
+- **months**: *tune uno* January, *tune uni* February
+- **trees, from the fruit**: *prene dire* apple tree, *prina dire* banana tree
+- **doctors, from the organ**: *beri pa bosi* ophthalmologist, *beri pa bade* cardiologist
+- **groups of animals**: *vo prude* school of fish, *vo preta* swarm
 
 ## Creating a word
 

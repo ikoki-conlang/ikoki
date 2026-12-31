@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español · [日本語](../../ja/docs/05-structure.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 ## Visión general
 
@@ -13,29 +13,32 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Capa | Forma | Qué hace | Palabras |
 |---|---|---|---|
 | Partículas | CV, CCV, VC, CVC | gramática | 175 |
-| Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 531 |
+| Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 532 |
 | Verbos abstractos | aiCV, VCia | acciones que no se ven | 146 |
 | Cualidades con contrario | VCVCV | cómo son las cosas | 1534 |
 | Volver y sentir | aCVCa, eCVCe | hacer que sea así, sentir algo | 760 |
 | Lo que aprieta y lo que completa | eCVCo, oCVCe | hambre y saciedad, dolor y alivio | 121 |
 | Contrario sin grado | oCiCo | abierto y cerrado | 66 |
 | Palíndromos | igual al revés | ideas sin contrario y sin grado | 52 |
-| Nombres | CVCV | cosas, personas, lugares | 3432 |
-| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 1280 |
+| Nombres | CVCV | cosas, personas, lugares | 3430 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 1288 |
 | Compuestos | dos palabras o más | series, como meses y árboles | 553 |
 
-## Cómo se arma una palabra de dos sílabas
+## Cómo se arma un ladrillo
 
-Toma *padi*, piedra.
+Toma *pudo*, piedra. Es uno de los 300 ladrillos: palabras de cuatro letras que también forman otras.
 
 | Parte | Letra | Dice |
 |---|---|---|
 | primera consonante | P | el tema: materia |
-| primera vocal | A | la fila: aquí, lo que es duro |
 | segunda consonante | D | la parte del tema: lugar, el suelo |
-| última vocal | I | el grado: el centro de la fila |
+| las dos vocales | U, O | un equipo en cada sílaba: A, I, U de un lado, E, O del otro |
 
-La fila va de *pada* montaña, *pade* peñasco, *padi* piedra, *pado* grava, a *padu* arena.
+Las vocales del ladrillo solo separan una palabra de otra. En las palabras que no son ladrillos, miden: *kaka* framework, *kake* biblioteca de código, *kaki* software, *kako* función de código, *kaku* línea de código, de la mayor a la menor.
+
+## Cómo se arma una compuesta
+
+Dos ladrillos juntos hacen una palabra nueva. El final dice qué es la cosa, el comienzo dice cuál: *direvavo*, árbol + herramienta, es el hacha. Las [reglas](../REGLAS.md#ladrillos-y-compuestas) muestran el resto.
 
 ## Cómo se arma una cualidad
 
@@ -72,7 +75,7 @@ Las vocales de afuera cambian lo que hace la palabra. Las consonantes siguen dic
 
 ## Cómo se arma una palabra más larga
 
-Una raíz y una terminación: *geri*, música, más *-vi*, acción, es *gerivi*, tocar. Mira [el léxico nominal](10-lexicon-nominal.md).
+Una raíz y una terminación: *gori*, música, más *-vi*, acción, es *gorivi*, tocar. Mira [el léxico nominal](10-lexicon-nominal.md).
 
 ## Principios de estructura
 

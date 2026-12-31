@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -220,13 +220,13 @@ Vínculos y altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* panteón | *lazi* dios | *lazo* divinidad |  |
-| **E** | *leza* milagro |  | *lezi* fe | *lezo* templo | *lezu* espíritu |
-| **I** | *liza* comunidad de fe | *lize* rito | *lizi* lo sagrado | *lizo* altar | *lizu* sacerdote |
-| **O** | *loza* bruja, brujo | *loze* magia | *lozi* tradición | *lozo* amuleto | *lozu* ancestro |
-| **U** |  |  | *luzi* luto, duelo | *luzo* tumba | *luzu* fantasma |
+| **A** |  | *laze* templo, iglesia | *lazi* tradición | *lazo* divinidad |  |
+| **E** | *leza* espíritu, alma | *leze* panteón | *lezi* fe | *lezo* tumba | *lezu* milagro |
+| **I** | *liza* comunidad de fe | *lize* rito | *lizi* lo sagrado | *lizo* altar | *lizu* sacerdote, sacerdotisa, padre, obispo |
+| **O** |  | *loze* magia, brujería | *lozi* bruja, brujo | *lozo* amuleto | *lozu* ancestro |
+| **U** |  |  | *luzi* luto, duelo | *luzo* dios, diosa | *luzu* fantasma |
 
-**Palabras más largas:** *lazihi* mitología, *lezisu* superstición, *lezobi* monje, *lezoda* monasterio, *lezosa* catedral, *lezosu* capilla, *lezoti* misa, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzoda* catacumba, *luzodi* cementerio, *luzosa* sarcófago, *luzosi* lápida, *luzovi* enterrar.
+**Palabras más largas:** *lazebi* monje, *lazeda* monasterio, convento, *lazesa* catedral, *lazesu* capilla, *lazeti* misa, *lezavi* invocar, *lezisu* superstición, *lezoda* catacumba, *lezodi* cementerio, *lezosa* sarcófago, *lezosi* lápida, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzohi* mitología.
 
 ## L-F: Lo que sujeta
 

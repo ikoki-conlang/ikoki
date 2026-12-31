@@ -58,7 +58,7 @@ O tempo vale até o fim da frase. Uma história pode abrir com *To.* sozinho e f
 |---|---|
 | Bi eti to ida. | Ele já foi embora. |
 | Bi ite pri ire. | Ele ainda está dormindo. |
-| Bi klu buhi pruse. | Ele nunca bebe café. |
+| Bi klu buhi priso. | Ele nunca bebe café. |
 
 ## Antes, depois, durante
 
@@ -74,16 +74,16 @@ O tempo vale até o fim da frase. Uma história pode abrir com *To.* sozinho e f
 | ikoki | Português |
 |---|---|
 | Ba oki atu ire. | Eu leio antes de dormir. |
-| Ba afli ada sa duno tanu. | Moro aqui há dez anos. |
-| Te adi pi duno tune. | Eu vou chegar em dez minutos. |
+| Ba afli ada sa duno tonu. | Moro aqui há dez anos. |
+| Te adi pi duno tene. | Eu vou chegar em dez minutos. |
 
 ## Relógio e calendário
 
-- O número antes da palavra conta: *une tuna*, três horas de duração.
-- O número depois da palavra dá nome: *tuna une*, três horas no relógio; *tene uno*, janeiro.
-- A data vai do dia ao ano: *tina duni, tene uno*, 20 de janeiro.
+- O número antes da palavra conta: *une tona*, três horas de duração.
+- O número depois da palavra dá nome: *tona une*, três horas no relógio; *tune uno*, janeiro.
+- A data vai do dia ao ano: *ote duni, tune uno*, 20 de janeiro.
 
 | ikoki | Português |
 |---|---|
-| Tuna gi oko? | Que horas são? |
-| Tizi gi tenu anu. | Hoje é sábado. |
+| Tona gi oko? | Que horas são? |
+| Tizi gi tano anu. | Hoje é sábado. |

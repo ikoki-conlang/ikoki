@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 ## Visão geral
 
@@ -13,29 +13,32 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Camada | Forma | O que faz | Palavras |
 |---|---|---|---|
 | Partículas | CV, CCV, VC, CVC | gramática | 175 |
-| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 531 |
+| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 532 |
 | Verbos abstratos | aiCV, VCia | ações que não se veem | 146 |
 | Qualidades com contrário | VCVCV | como as coisas são | 1.534 |
 | Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 760 |
 | O que aperta e o que completa | eCVCo, oCVCe | fome e saciedade, dor e alívio | 121 |
 | Contrário sem grau | oCiCo | aberto e fechado | 66 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 52 |
-| Nomes | CVCV | coisas, pessoas, lugares | 3.432 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.280 |
+| Nomes | CVCV | coisas, pessoas, lugares | 3.430 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 1.288 |
 | Compostos | duas palavras ou mais | séries, como meses e árvores | 553 |
 
-## Como se monta uma palavra de duas sílabas
+## Como se monta um tijolo
 
-Veja *padi*, pedra.
+Veja *pudo*, pedra. É um dos 300 tijolos: palavras de quatro letras que também formam outras.
 
 | Parte | Letra | Diz |
 |---|---|---|
 | primeira consoante | P | o assunto: matéria |
-| primeira vogal | A | a fileira: aqui, o que é duro |
 | segunda consoante | D | a parte do assunto: lugar, o chão |
-| última vogal | I | o grau: o centro da fileira |
+| as duas vogais | U, O | um time em cada sílaba: A, I, U de um lado, E, O do outro |
 
-A fileira vai de *pada* montanha, *pade* rochedo, *padi* pedra, *pado* cascalho, a *padu* areia.
+As vogais do tijolo só separam uma palavra da outra. Nas palavras que não são tijolo, elas medem: *kaka* framework, *kake* biblioteca de código, *kaki* software, *kako* função de código, *kaku* linha de código, da maior à menor.
+
+## Como se monta uma composta
+
+Dois tijolos juntos fazem uma palavra nova. O fim diz o que a coisa é, o começo diz qual: *direvavo*, árvore + ferramenta, é o machado. As [regras](../../REGRAS.md#tijolos-e-compostas) mostram o resto.
 
 ## Como se monta uma qualidade
 
@@ -72,7 +75,7 @@ As vogais de fora mudam o que a palavra faz. As consoantes continuam dizendo o a
 
 ## Como se monta uma palavra maior
 
-Uma raiz e um final: *geri*, música, mais *-vi*, ação, é *gerivi*, tocar. Veja [o léxico nominal](10-lexicon-nominal.md).
+Uma raiz e um final: *gori*, música, mais *-vi*, ação, é *gorivi*, tocar. Veja [o léxico nominal](10-lexicon-nominal.md).
 
 ## Princípios de estrutura
 

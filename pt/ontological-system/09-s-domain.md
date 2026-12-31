@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.056a_
+_Versão 0.057a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -21,7 +21,7 @@ _Versão 0.056a_
 | **A** | *asa* infinito | *ase* aproximar | *asi* entrar | *aso* ultrapassar | *asu* abrir |
 | **E** | *esa* afastar | *ese* pausa | *esi* cobrir | *eso* esticar | *esu* alargar |
 | **I** | *isa* sair | *ise* destapar | *isi* delimitar | *iso* incluir | *isu* encher |
-| **O** | *osa* recuar do limite | *ose* encolher | *osi* excluir | *oso* fronteira | *osu* juntar |
+| **O** | *osa* recuar do limite | *ose* encolher | *osi* excluir | *dufo* fronteira | *osu* juntar |
 | **U** | *usa* fechar | *use* estreitar | *usi* esvaziar | *uso* separar | *usu* beira |
 
 ## Verbos abstratos
@@ -40,13 +40,13 @@ Forma e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sapa* hidrogênio | *sape* oxigênio | *sapi* elemento químico | *sapo* carbono |  |
-| **E** | *sepa* vitamina | *sepe* proteína | *sepi* substância | *sepo* ácido | *sepu* veneno |
-| **I** |  |  | *sipi* combustível |  | *sipu* carvão |
+| **A** | *sapa* hidrogênio | *sape* oxigênio | *sapi* elemento químico | *sapo* carvão | *sapu* carbono |
+| **E** | *sepa* veneno | *sepe* proteína | *sepi* substância | *sepo* ácido |  |
+| **I** | *sipa* vitamina | *sipe* círculo | *sipi* combustível |  |  |
 | **O** | *sopa* fusão nuclear | *sope* fissão nuclear | *sopi* reação química | *sopo* oxidação | *sopu* corrosão |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sapesi* ozônio, *sepuri* escorpião, *sepusi* agrotóxico, *sepuvi* envenenar, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
+**Palavras maiores:** *sapesi* ozônio, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 
@@ -68,13 +68,13 @@ Forma e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saka* série | *sake* cinema | *saki* filme | *sako* filmar | *saku* ator |
-| **E** |  | *seke* tela | *seki* vídeo |  |  |
-| **I** |  | *sike* espelho | *siki* imagem | *siko* entalhar | *siku* entalhador |
-| **O** |  |  | *soki* desenho | *soko* desenhar | *soku* desenhista |
-| **U** |  |  | *suki* foto | *suko* fotografar | *suku* fotógrafo |
+| **A** | *saka* série | *sake* cinema | *saki* vídeo | *sako* filmar | *saku* ator, atriz |
+| **E** |  |  | *seki* desenho | *seko* fotografar |  |
+| **I** |  | *sike* foto | *siki* imagem | *siko* entalhar | *siku* entalhador, escultor |
+| **O** | *soka* espelho | *soke* desenhista |  | *soko* desenhar | *soku* filme |
+| **U** |  |  |  | *suko* tela | *suku* fotógrafo |
 
-**Palavras maiores:** *sakibi* cineasta, *sakihi* documentário, *sakisu* trailer de filme, trailer, *sakubu* figurante, *sekesa* projetor, *sekesu* pixel, *sokivu* rabiscar, rabisco, *sukisi* porta-retrato.
+**Palavras maiores:** *sakubu* figurante, *sekivu* rabiscar, rabisco, *sikesi* porta-retrato, *sokubi* cineasta, *sokuhi* documentário, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosu* pixel.
 
 ## S-B: Física
 
@@ -85,6 +85,7 @@ Forma e pessoa.
 | **A** | *saba* cosmologia | *sabe* relatividade | *sabi* teoria física | *sabo* termodinâmica | *sabu* mecânica quântica |
 | **E** | *seba* superposição quântica | *sebe* emaranhamento | *sebi* estado quântico |  | *sebu* colapso da função de onda |
 | **I** | *siba* reflexão da luz | *sibe* refração | *sibi* óptica | *sibo* difração | *sibu* absorção da luz |
+| **U** |  | *sube* borda |  |  |  |
 
 **Palavras maiores:** *sibavi* refletir a luz.
 
@@ -106,9 +107,9 @@ Forma e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saga* sólido | *sage* pastoso | *sagi* estado da matéria | *sago* líquido | *sagu* gás |
+| **A** | *saga* sólido | *sage* pastoso | *sagi* estado da matéria | *sago* líquido |  |
 | **E** | *sega* ebulição | *sege* derretimento | *segi* temperatura | *sego* resfriamento | *segu* congelamento |
-| **I** | *siga* potência | *sige* radiação | *sigi* energia |  | *sigu* inércia |
+| **I** | *siga* potência | *sige* radiação | *sigi* energia | *sigo* gás | *sigu* inércia |
 | **U** | *suga* molécula | *suge* átomo | *sugi* partícula |  |  |
 
 ## S-V: Artes visuais
@@ -117,12 +118,13 @@ Forma e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sava* escultura | *save* pintura | *savi* arte visual | *savo* gravura | *savu* colagem |
-| **E** | *seva* anime | *seve* desenho animado | *sevi* história em quadrinhos | *sevo* mangá | *sevu* tirinha |
-| **I** | *siva* cosplay | *sive* fanart | *sivi* criação de fã | *sivo* fanfic | *sivu* meme |
-| **O** | *sova* esculpir | *sove* pintar | *sovi* fazer arte, praticar arte | *sovo* fazer gravura, gravar em madeira ou metal | *sovu* fazer colagem |
+| **A** | *sava* escultura |  | *savi* arte visual | *savo* gravura | *savu* colagem |
+| **E** | *seva* anime | *seve* desenho animado | *sevi* história em quadrinhos, quadrinhos, gibi | *sevo* mangá | *sevu* pintura |
+| **I** | *siva* cosplay | *sive* fanart, arte de fã | *sivi* criação de fã | *sivo* fanfic, história de fã | *sivu* meme |
+| **O** | *sova* esculpir | *sove* pintar, um quadro | *sovi* fazer arte, praticar arte | *sovo* fazer gravura, gravar em madeira ou metal | *sovu* fazer colagem |
+| **U** |  |  |  |  | *suvu* tirinha |
 
-**Palavras maiores:** *savedi* cavalete de pintura, cavalete.
+**Palavras maiores:** *sevudi* cavalete de pintura, cavalete.
 
 
 ## S-S: Geometria
@@ -131,13 +133,13 @@ Forma e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sasa* esfera | *sase* cubo | *sasi* figura geométrica | *saso* pirâmide | *sasu* cone |
-| **E** | *sesa* retângulo | *sese* losango | *sesi* polígono | *seso* triângulo | *sesu* quadrado |
-| **I** | *sisa* reta |  | *sisi* linha | *siso* curva | *sisu* oval |
-| **O** |  |  | *sosi* ângulo |  |  |
+| **A** | *sasa* esfera | *sase* linha | *sasi* figura geométrica | *saso* pirâmide | *sasu* cone |
+| **E** | *sesa* triângulo | *sese* losango | *sesi* polígono | *seso* retângulo | *sesu* quadrado |
+| **I** | *sisa* reta |  |  | *siso* curva | *sisu* oval |
+| **O** |  | *sose* cubo | *sosi* ângulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
 
-**Palavras maiores:** *sisiva* vetor, *sisivi* sublinhar.
+**Palavras maiores:** *saseva* vetor, *sasevi* sublinhar.
 
 ## S-F: Cores
 
@@ -171,9 +173,10 @@ Forma e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sada* ponta | *sade* camada | *sadi* eixo | *sado* lateral | *sadu* alicerce |
+| **A** |  | *sade* camada | *sadi* eixo | *sado* lateral | *sadu* alicerce |
 | **E** | *seda* muralha | *sede* barragem | *sedi* barreira | *sedo* cerca |  |
 | **I** | *sida* brita |  | *sidi* asfalto |  | *sidu* cal |
+| **O** |  |  | *sodi* ponta |  |  |
 
 ## S-L: Composição
 

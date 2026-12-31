@@ -58,7 +58,7 @@
 |---|---|
 | Bi eti to ida. | 彼はもう出かけました。 |
 | Bi ite pri ire. | 彼はまだ眠っています。 |
-| Bi klu buhi pruse. | 彼女はコーヒーを決して飲みません。 |
+| Bi klu buhi priso. | 彼女はコーヒーを決して飲みません。 |
 
 ## 前、後、間
 
@@ -74,16 +74,16 @@
 | ikoki | 日本語 |
 |---|---|
 | Ba oki atu ire. | 私は眠る前に読みます。 |
-| Ba afli ada sa duno tanu. | 十年前からここに住んでいます。 |
-| Te adi pi duno tune. | 十分で着きます。 |
+| Ba afli ada sa duno tonu. | 十年前からここに住んでいます。 |
+| Te adi pi duno tene. | 十分で着きます。 |
 
 ## 時計とカレンダー
 
-- 単語の前の数は量を表します：*une tuna*、三時間。
-- 単語の後の数は番号を表します：*tuna une*、三時。*tene uno*、一月。
-- 日付は、日から年へ進みます：*tina duni, tene uno*、一月二十日。
+- 単語の前の数は量を表します：*une tona*、三時間。
+- 単語の後の数は番号を表します：*tona une*、三時。*tune uno*、一月。
+- 日付は、日から年へ進みます：*ote duni, tune uno*、一月二十日。
 
 | ikoki | 日本語 |
 |---|---|
-| Tuna gi oko? | 何時ですか？ |
-| Tizi gi tenu anu. | 今日は土曜日です。 |
+| Tona gi oko? | 何時ですか？ |
+| Tizi gi tano anu. | 今日は土曜日です。 |

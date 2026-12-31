@@ -10,17 +10,17 @@ Xは左右、Yは前後、Zは高さです。くわしい説明は[3Dの座標](
 
 | ikoki | 日本語 |
 |---|---|
-| Dare gi ze. | 太陽は高いところにあります。 |
-| Prido gi zes dosi. | 猫はテーブルの上にいます。 |
-| Kahe gi zos dosi. | 本はテーブルの下にあります。 |
-| Dapi gi xe pa daki. | 市場は学校の右にあります。 |
+| Dure gi ze. | 太陽は高いところにあります。 |
+| Prixe gi zes doya. | 猫はテーブルの上にいます。 |
+| Kahe gi zos doya. | 本はテーブルの下にあります。 |
+| Dopu gi xe pa dako. | 市場は学校の右にあります。 |
 
 ## どこへ動くか
 
 | ikoki | 日本語 |
 |---|---|
 | Bi to ize. | 彼は上がりました。 |
-| Pili to izo. | 水が下がりました。 |
+| Pilo to izo. | 水が下がりました。 |
 | Ixe, uta iye. | 右へ、それからまっすぐ。 |
 
 ## どちらを向いているか

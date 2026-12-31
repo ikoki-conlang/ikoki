@@ -39,10 +39,10 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *bevu* | 抱きしめる |
 | *loma* | キス |
 | *alilusi* | ぬいぐるみ |
-| *pridotu* | 子猫 |
+| *prixetu* | 子猫 |
 | *prigotu* | 子うさぎ |
-| *priditu* | 動物の子 |
-| *gumo* | 人形 |
+| *prodatu* | 動物の子 |
+| *gumi* | 人形 |
 | *safivi* | 顔を赤らめる |
 | *amizubi* | 片思いの相手、気になる人 |
 | *iretu* | 昼寝 |
@@ -67,7 +67,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *kobe* | エピソード、話 |
 | *koba* | シーズン（番組の） |
 | *kebihi* | 声優の演技、吹き替え |
-| *geri pa saki* | サウンドトラック |
+| *gori pa soku* | サウンドトラック |
 | *kobihi* | ネタバレ |
 | *luha* | オタク |
 | *luhe* | ギーク |
@@ -79,48 +79,48 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *sivu* | ミーム（ネットの） |
 | *luhadi* | 同人イベント、コンベンション |
 | *lohisi* | グッズ（ファン向けの） |
-| *baxa pa siva* | かつら |
+| *bexi pa siva* | かつら |
 | *amizu kebi* | 推しキャラ、嫁・旦那（オタク用語） |
 | *ehehe* | ははは、笑（ネット用語） |
 | *prifisa* | ラーメン |
-| *prifesu* | 寿司 |
+| *prefasu* | 寿司 |
 
 ## ファンタジーとRPG
 
 | ikoki | 日本語 |
 |---|---|
-| *gimi pa kebi* | ロールプレイングゲーム、RPG |
-| *veme pa gimi* | ゲームマスター |
+| *gime pa kebi* | ロールプレイングゲーム、RPG |
+| *veme pa gime* | ゲームマスター |
 | *kuso pa kebi* | キャラクターシート |
 | *vomu* | パーティー（冒険の仲間） |
-| *vomida* | ギルド |
+| *vumeda* | ギルド |
 | *viri* | 戦士 |
 | *vira* | 弓使い |
 | *viro* | 侍、剣士 |
 | *viru* | 忍者 |
 | *lozebi* | 魔法使い |
 | *irobi* | 治療師、ヒーラー |
-| *gerebi* | 吟遊詩人 |
+| *gerubi* | 吟遊詩人 |
 | *mido* | 騎士 |
 | *lone* | ドラゴン、竜 |
 | *lonabi* | エルフ |
-| *pasabi* | ドワーフ（空想の） |
+| *posubi* | ドワーフ（空想の） |
 | *lonuba* | オーク（怪物） |
 | *lonubu* | ゴブリン |
 | *lonusu* | スライム |
 | *lonuri* | ゾンビ |
-| *pugiri* | 不死鳥、フェニックス |
-| *lona prede* | ユニコーン |
+| *pogiri* | 不死鳥、フェニックス |
+| *lona pruve* | ユニコーン |
 | *lono* | 吸血鬼 |
-| *dirara* | 狼男 |
+| *dofara* | 狼男 |
 | *lana* | 天使 |
 | *lano* | 悪魔（悪霊） |
 | *desuda* | ダンジョン、地下牢 |
-| *dame* | 城 |
+| *domi* | 城 |
 | *lozedi* | ポータル、転移門 |
 | *guva* | 使命 |
-| *nemasa* | 宝物 |
-| *efa daba* | 異世界 |
+| *nomisa* | 宝物 |
+| *efa deba* | 異世界 |
 
 ## 魔法と戦い
 
@@ -134,7 +134,7 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *lozesa* | 魔法の杖（長い） |
 | *lozesi* | ポーション、魔法の薬 |
 | *lozetu* | 使い魔 |
-| *lezuvi* | 召喚する、呼び出す（霊を） |
+| *lezavi* | 召喚する、呼び出す（霊を） |
 | *lanehi* | 予言 |
 | *kopisa* | 巻物 |
 | *vera* | 弓 |
@@ -158,12 +158,12 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 |---|---|
 | *gura* | テレビゲーム |
 | *gimu* | プレーヤー、選手 |
-| *gimisa* | ゲーム機 |
-| *gimisu* | コントローラー（ゲームの） |
-| *gimisi* | アイテム（ゲームの） |
+| *gimesa* | ゲーム機 |
+| *gimesu* | コントローラー（ゲームの） |
+| *gimesi* | アイテム（ゲームの） |
 | *sezi* | 水準、レベル |
 | *sezivi* | レベルアップする |
-| *vema* | 上司、ボス |
+| *voma* | 上司、ボス |
 | *giri* | スタミナ、息 |
 | *otixosi* | 戦利品 |
 | *egi ari* | 復活する、生まれ変わる |
@@ -188,13 +188,13 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 | *kebaba* | スーパーヒーロー |
 | *kuri* | 神話、伝説 |
 | *ve kuri* | 伝説の |
-| *kane* | ロボット |
-| *kanebi* | サイボーグ |
+| *kuno* | ロボット |
+| *kunobi* | サイボーグ |
 | *vaza* | 宇宙船 |
 | *zada* | 銀河 |
-| *biti pa zada* | 宇宙人 |
-| *vidi pa tini* | 時間旅行、タイムトラベル |
-| *daba* | 世界 |
+| *bito pa zada* | 宇宙人 |
+| *vade pa tine* | 時間旅行、タイムトラベル |
+| *deba* | 世界 |
 | *dara* | 宇宙 |
 | *komi* | 想像力 |
 
@@ -202,8 +202,8 @@ Eは武器、Iは戦う人です。いちばん遠くまで届くものから、
 
 | ikoki | 日本語 |
 |---|---|
-| Da prido gi alalu! | この猫は最高にかわいい！ |
-| Bam pridotu gi alelu. | 私の子猫はとてもかわいいです。 |
+| Da prixe gi alalu! | この猫は最高にかわいい！ |
+| Bam prixetu gi alelu. | 私の子猫はとてもかわいいです。 |
 | Ba gle seva la sevo. | 私はアニメとまんがが好きです。 |
 | Mu eko kobihi! | ネタバレ禁止！ |
 | Abo emu irobi. | 私たちにはヒーラーが必要です。 |

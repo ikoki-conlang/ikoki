@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -89,13 +89,13 @@ Ritmo y persona.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaba* campeonato | *gabe* torneo | *gabi* deporte | *gabo* entrenamiento | *gabu* calentamiento |
-| **E** | *geba* campeón | *gebe* entrenador | *gebi* atleta | *gebo* hincha | *gebu* suplente |
-| **I** | *giba* baloncesto, básquetbol | *gibe* fútbol | *gibi* pelota, balón | *gibo* tenis (el deporte) | *gibu* ping-pong, tenis de mesa |
-| **O** | *goba* gol | *gobe* patada, tiro | *gobi* jugada | *gobo* pase | *gobu* falta (en el juego) |
-| **U** | *guba* carrera | *gube* musculación | *gubi* ejercicio | *gubo* caminata | *gubu* estiramiento |
+| **A** | *gaba* campeonato | *gabe* torneo | *gabi* musculación | *gabo* entrenamiento | *gabu* calentamiento |
+| **E** | *geba* pelota, balón | *gebe* entrenador | *gebi* atleta | *gebo* hincha | *gebu* suplente |
+| **I** | *giba* baloncesto, básquetbol | *gibe* fútbol | *gibi* falta (en el juego) | *gibo* tenis (el deporte) | *gibu* ping-pong, tenis de mesa |
+| **O** | *goba* gol | *gobe* patada, tiro | *gobi* jugada (deporte) | *gobo* pase | *gobu* campana, timbre |
+| **U** | *guba* carrera (de correr) | *gube* deporte | *gubi* ejercicio | *gubo* caminata | *gubu* estiramiento |
 
-**Palabras más largas:** *gabidi* vestuario, vestidor, *gabovi* entrenar, *gabuvi* calentar antes del juego, *gebiba* titular, *gebova* hinchada, *gebovi* alentar, *gibadu* aro de baloncesto, *gobabi* goleador, *gobadi* arco, portería, *gubava* maratón, *gubivi* ejercitarse, *gubodi* cinta de correr, *gubuvi* estirar el cuerpo.
+**Palabras más largas:** *gabovi* entrenar, *gabuvi* calentar antes del juego, *gebiba* titular, *gebova* hinchada, *gebovi* alentar, *gibadu* aro de baloncesto, *gobabi* goleador, *gobadi* arco, portería, *gubava* maratón, *gubedi* vestuario, vestidor, *gubivi* ejercitarse, *gubodi* cinta de correr, *gubuvi* estirar el cuerpo.
 
 ## G-M: Fiesta, juegos y paseos
 
@@ -103,13 +103,13 @@ Ritmo y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gama* festival | *game* carnaval | *gami* fiesta | *gamo* cumpleaños | *gamu* brindis |
-| **E** | *gema* baile |  | *gemi* baile, danza | *gemo* bailar | *gemu* bailarín |
-| **I** | *gima* partida | *gime* punto | *gimi* juego | *gimo* jugar | *gimu* jugador |
-| **O** | *goma* turismo | *gome* excursión | *gomi* paseo | *gomo* pasear | *gomu* turista |
-| **U** | *guma* cometa, papalote | *gume* globo | *gumi* juguete | *gumo* muñeca | *gumu* trompo |
+| **A** | *gama* festival | *game* carnaval | *gami* turismo | *gamo* cumpleaños | *gamu* brindis |
+| **E** | *gema* baile (fiesta) |  | *gemi* fiesta | *gemo* bailar | *gemu* bailarín |
+| **I** | *gima* partida (de juego) | *gime* juego |  | *gimo* jugar (un juego) | *gimu* jugador |
+| **O** | *goma* baile, danza | *gome* excursión | *gomi* paseo | *gomo* pasear | *gomu* turista |
+| **U** | *guma* cometa, papalote | *gume* globo | *gumi* muñeca | *gumo* juguete | *gumu* trompo |
 
-**Palabras más largas:** *gamida* parque de diversiones, parque de atracciones, *gamivi* divertirse, *gamuvi* brindar, *gemidi* discoteca, *gimihi* ajedrez, *gumosi* marioneta, títere.
+**Palabras más largas:** *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gimehi* ajedrez, *gimehibi* ajedrecista, jugador de ajedrez, *gimenoki* punto, marcador, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gomadi* discoteca, *gumisi* marioneta, títere.
 
 ## G-G: Instrumentos musicales
 
@@ -145,13 +145,13 @@ Ritmo y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gara* director de orquesta | *gare* compositor, compositora | *gari* músico | *garo* cantante |  |
-| **E** | *gera* álbum | *gere* canción | *geri* música | *gero* estribillo | *geru* estrofa |
-| **I** |  |  | *giri* aliento |  |  |
-| **O** | *gora* batería (de música) | *gore* teclado (de música) | *gori* instrumento musical, instrumento | *goro* pandereta | *goru* armónica |
+| **A** | *gara* director de orquesta | *gare* compositor, compositora | *gari* músico | *garo* cantante | *garu* instrumento musical, instrumento |
+| **E** | *gera* álbum |  |  | *gero* estribillo | *geru* canción |
+| **I** |  |  | *giri* aliento |  | *giru* estrofa |
+| **O** | *gora* batería (de música) | *gore* teclado (de música) | *gori* música | *goro* pandereta | *goru* armónica |
 | **U** | *gura* videojuego | *gure* tablero | *guri* baraja | *guro* rompecabezas | *guru* dado |
 
-**Palabras más largas:** *gerevu* tararear, *gerihi* partitura, *gerivi* tocar, *gimosi* carta (de baraja), *gurivi* barajar.
+**Palabras más largas:** *gerubi* bardo, *geruvu* tararear, *gimosi* carta (de baraja), *gorihi* partitura, *gorivi* tocar (un instrumento), *gurivi* barajar.
 
 ## G-S: Estilo y moda
 
@@ -170,6 +170,7 @@ Ritmo y comparación.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **A** | *gafa* campeón |  |  |  |  |
 | **E** |  |  | *gefi* ritmo |  |  |
 | **I** | *gifa* escala cromática | *gife* escala diatónica | *gifi* escala musical | *gifo* escala pentatónica | *gifu* arpegio |
 | **O** | *gofa* consonancia |  | *gofi* armonía de los sonidos |  | *gofu* disonancia |
@@ -211,13 +212,13 @@ Ritmo y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gada* alpinismo | *gade* esquí | *gadi* deporte de aventura | *gado* patineta, skate | *gadu* surf |
+| **A** | *gada* alpinismo, escalada | *gade* esquí | *gadi* deporte de aventura | *gado* patineta, skate | *gadu* surf |
 | **E** | *geda* karate | *gede* capoeira | *gedi* arte marcial | *gedo* judo | *gedu* jiu-jitsu |
-| **I** | *gida* cabezazo | *gide* lanzamiento |  | *gido* regate, gambeta | *gidu* barrida (en fútbol) |
-| **O** | *goda* final del campeonato | *gode* semifinal | *godi* ronda | *godo* cuartos de final | *godu* eliminatoria |
+| **I** | *gida* cabezazo | *gide* lanzamiento (en deportes) | *gidi* regate, gambeta | *gido* muñeco | *gidu* barrida (en fútbol) |
+| **O** | *goda* final del campeonato | *gode* semifinal | *godi* ronda, fase del torneo | *godo* cuartos de final | *godu* eliminatoria |
 | **U** | *guda* carrusel, calesita | *gude* subibaja, balancín | *gudi* columpio | *gudo* tobogán | *gudu* yoyó |
 
-**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gidavi* cabecear, *gidovi* regatear, gambetear.
+**Palabras más largas:** *gadavi* escalar, *gadevi* esquiar, *gaduvi* surfear, *gidavi* cabecear, *gidivi* regatear, gambetear.
 
 ## G-L: Partida de ajedrez
 
@@ -239,9 +240,9 @@ Ritmo y lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gaxa* presto | *gaxe* allegro | *gaxi* moderato | *gaxo* adagio | *gaxu* largo (tempo) |
-| **E** | *gexa* accelerando |  | *gexi* a tempo |  | *gexu* ritardando |
-| **I** | *gixa* fortissimo | *gixe* forte | *gixi* dinámica musical | *gixo* piano | *gixu* pianissimo |
+| **A** | *gaxa* presto | *gaxe* allegro | *gaxi* moderato | *gaxo* premio, trofeo | *gaxu* largo (tempo) |
+| **E** | *gexa* accelerando |  | *gexi* a tempo | *gexo* adagio | *gexu* ritardando |
+| **I** | *gixa* fortissimo | *gixe* forte (dinámica) | *gixi* dinámica musical | *gixo* piano (dinámica) | *gixu* pianissimo |
 | **O** | *goxa* crescendo |  |  |  | *goxu* decrescendo |
 | **U** | *guxa* staccato | *guxe* acento musical | *guxi* articulación | *guxo* tenuto | *guxu* legato |
 

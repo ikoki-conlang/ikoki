@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -60,9 +60,9 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *peta* がれき |  | *peti* ごみ |  |  |
+| **E** | *peta* がれき |  |  |  | *petu* ごみ |
 | **I** |  |  | *piti* 交渉 |  |  |
-| **O** | *pota* 化石 | *pote* さび | *poti* 残りかす | *poto* 灰 | *potu* すす |
+| **O** | *pota* 化石 | *pote* さび | *poti* 残りかす、廃棄物 | *poto* 灰 | *potu* すす |
 
 **もっと長い単語：** *potevi* さびる。
 
@@ -73,10 +73,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paba* 丸太 | *pabe* 梁 | *pabi* 木材 | *pabo* 棒 | *pabu* 小枝 |
-| **E** | *peba* 羊毛 | *pebe* 綿 | *pebi* 繊維 |  | *pebu* 絹 |
+| **A** | *paba* 丸太 | *pabe* 木材 |  | *pabo* 棒 | *pabu* 小枝 |
+| **E** | *peba* 羊毛、ウール | *pebe* 綿、コットン | *pebi* 繊維 |  | *pebu* 絹 |
 
-**もっと長い単語：** *pabiru* 白あり、*pebudi* 繭。
+**もっと長い単語：** *paberu* 白あり、*pebudi* 繭。
 
 ## P-M：柔らかい物質
 
@@ -84,7 +84,8 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *pema* プラスチック | *peme* ゴム | *pemi* 工作用粘土 | *pemo* ジェル | *pemu* 泡 |
+| **A** | *pama* プラスチック |  |  |  |  |
+| **E** | *pema* ゴム、消しゴム |  | *pemi* 工作用粘土 | *pemo* ジェル | *pemu* 泡、フォーム |
 
 **もっと長い単語：** *pemisi* 石こう。
 
@@ -94,9 +95,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **U** | *puga* たき火 | *puge* 炎 | *pugi* 火 | *pugo* 炭火 | *pugu* 火花 |
+| **O** |  |  | *pogi* 火 |  |  |
+| **U** | *puga* たき火 | *puge* 炎 |  | *pugo* 炭火、燃えさし | *pugu* 火花 |
 
-**もっと長い単語：** *pugesu* ライター、*pugihi* 花火、*pugiva* 溶岩、*pugivi* 燃やす。
+**もっと長い単語：** *pogihi* 花火、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivadi* 火山、*pogivi* 燃やす、焼ける、*pugesu* ライター。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -104,8 +106,9 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pava* コンクリート | *pave* れんが | *pavi* 陶磁器 | *pavo* 瓦 | *pavu* タイル |
-| **E** | *peva* ろう | *peve* 樹脂 | *pevi* 接着剤 | *pevo* 絵の具 | *pevu* ニス |
+| **A** | *pava* コンクリート | *pave* れんが | *pavi* 陶磁器、セラミック | *pavo* 瓦 | *pavu* タイル |
+| **E** |  | *peve* 樹脂 | *pevi* 接着剤、のり | *pevo* 絵の具、ペンキ、インク | *pevu* ニス |
+| **O** |  |  | *povi* ろう、ワックス |  |  |
 
 **もっと長い単語：** *pavisi* 磁器、*pevivi* のりで貼る、*pevori* イカ。
 
@@ -115,9 +118,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pasa* 金 | *pase* 銀 | *pasi* 金属 | *paso* 銅 | *pasu* 鉄 |
+| **A** |  |  |  | *paso* 金属 | *pasu* 鉄 |
+| **E** |  |  |  | *peso* 銅 |  |
+| **O** |  |  |  |  | *posu* 金 |
 
-**もっと長い単語：** *pasidi* 鉱山、*pasisi* 合金、*pasivi* 採掘する、*pasose* 真ちゅう、*pasosi* 青銅、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛。
+**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）。
 
 ## P-F：掃除と洗濯
 
@@ -140,10 +145,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pana* かたまり（大きな） | *pane* 一つ | *pani* 破片 | *pano* パンくず | *panu* ほこり |
-| **O** | *pona* 大きな山（物の） | *pone* 山積み | *poni* 積み重ね | *pono* 小さな山（物の） | *ponu* ひとにぎり |
+| **A** | *pana* かたまり（大きな） | *pane* 一つ、一片 | *pani* 破片、かけら | *pano* ほこり、粉 |  |
+| **E** |  |  |  | *peno* パンくず |  |
+| **O** | *pona* 大きな山（物の） | *pone* 山積み、盛り | *poni* 積み重ね | *pono* 小さな山（物の） | *ponu* ひとにぎり |
 
-**もっと長い単語：** *panusi* セメント、*ponivi* 積み重ねる、*ponuvi* くしゃくしゃにする。
+**もっと長い単語：** *panosi* セメント、*ponivi* 積み重ねる、*ponuvi* くしゃくしゃにする。
 
 ## P-D：石と土
 
@@ -151,10 +157,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pada* 山 | *pade* 大岩 | *padi* 石 | *pado* 砂利 | *padu* 砂 |
-| **E** | *peda* 土くれ | *pede* 粘土 | *pedi* 土 | *pedo* 泥 | *pedu* ぬかるみ |
+| **A** | *pada* 土くれ | *pade* 大岩 |  | *pado* 砂利 |  |
+| **E** | *peda* 泥 | *pede* 粘土 | *pedi* 土、大地 |  | *pedu* ぬかるみ、ヘドロ |
+| **I** |  | *pide* ガラス |  |  |  |
+| **O** |  |  |  |  | *podu* 山 |
+| **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *padiri* こけ、*paduda* 砂丘、*padusi* ガラス、*pedivi* 掘る。
+**もっと長い単語：** *pedivi* 掘る、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ。
 
 ## P-L：水・油・氷
 
@@ -162,11 +171,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pala* 氷河 | *pale* 氷山 | *pali* 氷 | *palo* ひょう | *palu* 雪のひとひら |
-| **E** | *pela* 石油 | *pele* ディーゼル油 | *peli* 油 | *pelo* 灯油 | *pelu* ガソリン |
-| **I** | *pila* 噴き出し | *pile* 噴流 | *pili* 水 | *pilo* しずく | *pilu* しぶき |
+| **A** | *pala* 氷河 | *pale* 氷山 |  | *palo* ひょう、あられ | *palu* 雪のひとひら |
+| **E** | *pela* 石油 | *pele* ディーゼル油 | *peli* 氷 | *pelo* 灯油 | *pelu* ガソリン |
+| **I** | *pila* 噴き出し、ほとばしり | *pile* 噴流 |  | *pilo* 水 | *pilu* しぶき |
+| **O** |  |  |  | *polo* しずく |  |
+| **U** |  | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *palidi* 冷凍庫、*paluri* ミント、*pilevi* すすぐ、*pilibi* 配管工、*pilire* 水漏れ、*pilivi* 波立つ、*pilosi* じょうご、*piluvi* はねかける。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*pilevi* すすぐ、*pilobi* 配管工、*piloprado* あひる、かも、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilorevi* 漏れる、*pilovi* 波立つ、さざ波を立てる、*piluvi* はねかける、*polosi* じょうご。
 
 ## P-X：勝負での位置
 
@@ -174,6 +185,7 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
+| **E** |  |  |  |  | *pexu* 銀 |
 | **I** |  |  | *pixi* 勝負での位置 |  |  |
 
 ## P-Y：宝飾品と宝石
@@ -182,9 +194,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶 | *payo* 象牙 | *payu* 大理石 |
+| **A** | *paya* ダイヤモンド | *paye* 真珠 | *payi* 水晶、クリスタル | *payo* 象牙 | *payu* 大理石 |
+| **U** |  |  |  | *puyo* 砂 |  |
 
-**もっと長い単語：** *payeri* 牡蠣、*payeru* ムール貝、*payiri* 琥珀、*payuda* さんご礁、*payuri* サンゴ。
+**もっと長い単語：** *payeri* 牡蠣、*payeru* ムール貝、*payiri* 琥珀、*payuda* さんご礁、*payuri* サンゴ、*puyoda* 砂丘。
 
 ## P-Z：空気と煙
 
@@ -192,9 +205,10 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **U** | *puza* 煙 | *puze* 蒸気 | *puzi* 空気 |  | *puzu* 真空 |
+| **O** | *poza* 煙 |  |  |  |  |
+| **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *puzadi* 煙突、*puzasi* ウイスキー、*puzevi* 蒸発する、*puziva* 息を切らす。
+**もっと長い単語：** *pozadi* 煙突、*pozasi* ウイスキー、*puzeva* 息を切らす、あえぐ。
 
 ## Pのある反対語
 

@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 ## Visión general
 
-El diccionario tiene 8650 entradas. 3432 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 8657 entradas. 3430 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
 - [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés
@@ -17,33 +17,32 @@ El diccionario tiene 8650 entradas. 3432 son nombres de dos sílabas, 1424 son c
 |---|---|
 | dos sílabas | cosas de todos los días |
 | tres sílabas | una raíz y una terminación: algo más específico |
-| cuatro o más | cosas raras o técnicas |
+| cuatro o más | compuestas: cosas raras, específicas o técnicas |
 
 ## Terminaciones
 
 | Terminación | Significa | Raíz | Palabra |
 |---|---|---|---|
-| **-si** | objeto | *biti* persona | *bitisi* estatua |
-| **-bi** | persona | *disi* casa | *disibi* mayordomo |
+| **-si** | objeto | *bito* persona | *bitosi* estatua |
+| **-bi** | persona | *diso* casa | *disobi* mayordomo |
 | **-di** | lugar | *behi* cantar | *behidi* karaoke |
-| **-ti** | momento | *tinu* noche | *tinuti* madrugada |
-| **-hi** | sonido o información | *daki* escuela, colegio | *dakihi* matrícula, inscripción |
-| **-vi** | acción | *geri* música | *gerivi* tocar |
-| **-ri** | vida | *dure* río | *dureri* carpincho |
+| **-ti** | momento | *eto* noche | *etoti* madrugada |
+| **-hi** | sonido o información | *dako* escuela, colegio | *dakohi* matrícula, inscripción |
+| **-vi** | acción | *gori* música | *gorivi* tocar |
+| **-ri** | vida | *deru* río | *deruri* carpincho |
 
 La vocal de la terminación mide: *a* grande, *i* normal, *u* pequeño.
 
 | Raíz | *-sa*, grande | *-si*, normal | *-su*, pequeño |
 |---|---|---|---|
-| *gimi* juego | *gimisa* consola de juegos | *gimisi* objeto de juego | *gimisu* control de juego |
+| *gime* juego | *gimesa* consola de juegos | *gimesi* objeto de juego | *gimesu* control de juego |
 | *loze* magia | *lozesa* báculo | *lozesi* poción | *lozesu* varita mágica |
-| *ope* girar | *opesa* globo terráqueo | *opesi* círculo | *opesu* argolla |
 
-En los seres vivos la terminación con *-t* dice sexo y edad: *-ta* hembra, *-to* macho, *-tu* cría. Después de *-b*, la vocal dice el rango: *duraba*, almirante.
+En los seres vivos la terminación con *-t* dice sexo y edad: *-ta* hembra, *-to* macho, *-tu* cría. Después de *-b*, la vocal dice el rango: *duheba*, almirante.
 
 ## Del nombre a la acción
 
-Un nombre se vuelve acción con *-vi*: *geri*, música, y *gerivi*, tocarla. En algunas familias el cambio está dentro de la palabra: el nombre tiene A y la acción tiene O.
+Un nombre se vuelve acción con *-vi*: *gori*, música, y *gorivi*, tocarla. En algunas familias el cambio está dentro de la palabra: el nombre tiene A y la acción tiene O.
 
 | Name | | Acción | |
 |---|---|---|---|
@@ -57,24 +56,30 @@ Repetir la última sílaba dice que algo se repite, sin parar.
 | Palabra | | Repetida | |
 |---|---|---|---|
 | *izu* | caer | *izuzu* | caer sin parar |
-| *zara* | luz | *zararu* | parpadear |
 | *biva* | temblar | *bivava* | sacudir |
 | *hiku* | murmullo | *hikuku* | ronronear |
-| *preku* | ruido leve | *prekuku* | eco |
 
 Al final de una escala, la repetición pasa el límite: *gixa* es fortissimo y *gixaxa* es fortississimo.
 
-## Compuestos
+## Compuestas
 
-Dos palabras forman un compuesto solo cuando cada una conserva su significado y una de ellas se puede cambiar, dando una serie.
+Dos o tres [ladrillos](../REGLAS.md#ladrillos-y-compuestas) hacen una palabra nueva. El final dice qué es la cosa, el comienzo dice cuál.
 
-- **días**: *tenu uno* lunes, *tenu uni* martes, *tenu une* miércoles
-- **meses**: *tene uno* enero, *tene uni* febrero
-- **árboles, por la fruta**: *prene dire* manzano, *prena dire* bananero
-- **médicos, por el órgano**: *beri pa basi* oftalmólogo, *beri pa bede* cardiólogo
-- **grupos de animales**: *vo prudi* cardumen, *vo prati* enjambre
+| Piezas | Compuesta |
+|---|---|
+| *dire* árbol + *vavo* herramienta | *direvavo* hacha |
+| *paso* metal + *vido* auto | *pasovido* tren |
+| *pilo* agua + *puze* aire | *pilopuze* vapor |
 
-La prueba del cambio: cambia una de las palabras. Si sale otra cosa del mismo tipo, es un compuesto. Si solo queda una imagen bonita, la cosa merece su propia palabra.
+Entre dos vocales entra *pl*: *buso* mano + *iko* escribir da *busopliko*, escribir a mano.
+
+Las series antiguas todavía son dos palabras o más, y poco a poco se vuelven una sola:
+
+- **días**: *tano uno* lunes, *tano uni* martes, *tano une* miércoles
+- **meses**: *tune uno* enero, *tune uni* febrero
+- **árboles, por la fruta**: *prene dire* manzano, *prina dire* bananero
+- **médicos, por el órgano**: *beri pa bosi* oftalmólogo, *beri pa bade* cardiólogo
+- **grupos de animales**: *vo prude* cardumen, *vo preta* enjambre
 
 ## Crear una palabra
 

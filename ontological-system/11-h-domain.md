@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,10 +40,10 @@ Speech and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hata* life imprisonment | *hate* closed prison regime | *hati* penalty | *hato* parole | *hatu* community service |
-| **E** | *heta* not subject to a statute of limitations |  | *heti* legal deadline |  | *hetu* statute of limitations |
+| **A** | *hata* life imprisonment | *hate* penalty, sentence |  | *hato* parole | *hatu* community service |
+| **E** | *heta* not subject to a statute of limitations | *hete* closed prison regime | *heti* legal deadline |  | *hetu* statute of limitations |
 | **I** | *hita* pretrial detention |  | *hiti* temporary detention |  | *hitu* caught in the act |
-| **O** | *hota* amnesty | *hote* pardon | *hoti* bail | *hoto* habeas corpus |  |
+| **O** | *hota* amnesty | *hote* pardon (legal) | *hoti* bail | *hoto* habeas corpus |  |
 
 **Longer words:** *hotavi* to grant amnesty.
 
@@ -53,13 +53,13 @@ Speech and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haka* interrogation | *hake* questionnaire | *haki* question |  |  |
-| **E** | *heka* controversy | *heke* dialogue | *heki* conversation | *heko* chat | *heku* whispering |
-| **I** | *hika* shout |  | *hiki* voice |  | *hiku* murmur |
-| **O** | *hoka* oratory |  | *hoki* speech | *hoko* accent | *hoku* slang |
-| **U** |  |  | *huki* answer |  |  |
+| **A** | *haka* interrogation | *hake* questionnaire |  |  |  |
+| **E** | *heka* controversy | *heke* dialogue | *heki* conversation, chat | *heko* chat | *heku* whispering |
+| **I** | *hika* shout, scream | *hike* question |  |  | *hiku* murmur, whisper |
+| **O** | *hoka* oratory |  | *hoki* manner of speaking, speech | *hoko* accent | *hoku* slang |
+| **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hakivi* to interrogate, *hekivi* to dialogue, *hikisa* megaphone, *hikuku* to purr.
+**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukosa* megaphone.
 
 ## H-B: Who speaks in court
 
@@ -80,12 +80,13 @@ Speech and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **E** | *hema* acquittal | *heme* reparation |  |  | *hemu* defender |
-| **I** | *hima* supreme court | *hime* sentence | *himi* trial | *himo* court | *himu* judge |
-| **O** |  | *home* fine | *homi* to accuse |  | *homu* accuser |
-| **U** | *huma* torture | *hume* punishment |  | *humo* prison |  |
+| **A** |  |  |  | *hamo* court | *hamu* defender |
+| **E** | *hema* acquittal | *heme* reparation |  |  | *hemu* slave |
+| **I** | *hima* supreme court | *hime* sentence (verdict) | *himi* trial, judgment |  | *himu* judge |
+| **O** | *homa* prison | *home* fine (penalty) | *homi* to accuse |  | *homu* accuser |
+| **U** | *huma* torture | *hume* punishment |  |  |  |
 
-**Longer words:** *hemavi* to acquit, *himivi* to judge, *humevi* to punish, *humodu* cage, *humosi* handcuffs, *humosu* collar, *humovi* to arrest.
+**Longer words:** *hemavi* to acquit, *himivi* to judge, *homadu* cage, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *humevi* to punish.
 
 ## H-G: Branches of law
 
@@ -118,12 +119,12 @@ Speech and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *hari* opinion |  |  |
-| **E** | *hera* reality | *here* fact | *heri* case | *hero* rumor | *heru* mistake |
-| **I** | *hira* proof | *hire* evidence | *hiri* argument | *hiro* clue | *hiru* guess |
+| **E** | *hera* reality | *here* fact | *heri* secret | *hero* rumor | *heru* misunderstanding, mistaken belief |
+| **I** | *hira* proof | *hire* evidence | *hiri* argument | *hiro* clue | *hiru* guess, hunch |
 | **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
-| **U** | *hura* revelation | *hure* confession | *huri* secret | *huro* disguise | *huru* fraud |
+| **U** | *hura* revelation | *hure* confession | *huri* case | *huro* disguise | *huru* fraud |
 
-**Longer words:** *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurivi* to blackmail, *hurovi* to pretend.
+**Longer words:** *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
 
 ## H-S: Grammar
 
@@ -188,11 +189,12 @@ Speech and side.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *haxa* massacre | *haxe* murder | *haxi* violence | *haxo* aggression | *haxu* threat |
-| **E** | *hexa* kidnapping | *hexe* robbery | *hexi* crime | *hexo* theft | *hexu* infraction |
-| **O** | *hoxa* criminal | *hoxe* thief | *hoxi* suspect | *hoxo* witness | *hoxu* victim |
-| **U** | *huxa* criminal organization |  | *huxi* gang |  | *huxu* accomplice |
+| **E** | *hexa* kidnapping | *hexe* robbery |  | *hexo* theft | *hexu* infraction |
+| **I** |  |  | *hixi* suspect |  |  |
+| **O** | *hoxa* criminal |  | *hoxi* crime | *hoxo* witness | *hoxu* victim |
+| **U** | *huxa* criminal organization | *huxe* thief | *huxi* gang |  | *huxu* accomplice |
 
-**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexabi* kidnapper, *hexabu* hostage, *hexavi* to kidnap, *hexevi* to steal, *hoxivi* to suspect, *hoxovi* to testify.
+**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexabi* kidnapper, *hexabu* hostage, *hexavi* to kidnap, *hexevi* to steal, *hixivi* to suspect, *hoxovi* to testify.
 
 ## H-Y: The case
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/dicionario/foreign-integration.md) · [Español](../es/dicionario/foreign-integration.md) · [日本語](../ja/dicionario/foreign-integration.md)*
 
-_Version 0.056a_
+_Version 0.057a_
 
 ## People
 
@@ -24,7 +24,7 @@ A supporting *i* breaks up groups of consonants and closes the word with a vowel
 ## Peoples, languages and faiths
 
 - A people or an origin is *pa* and the name: *pa Italia*, Italian.
-- A language is *koha pa* and the name: *koha pa Italia*, the Italian language.
+- A language is *kihe pa* and the name: *kihe pa Italia*, the Italian language.
 - The people of a faith follow the same rule.
 
 ## Names in the dictionary
@@ -96,7 +96,7 @@ A supporting *i* breaks up groups of consonants and closes the word with a vowel
 | *tra Uruguai* | Uruguay |
 | *tra Venezuela* | Venezuela |
 | *tra Vietana* | Vietnam |
-| *tra kona* | Wicca |
+| *tra kane* | Wicca |
 | *tra Dolari* | dollar |
 | *tra Euro* | euro |
 | *tra Heali* | real (Brazilian currency) |

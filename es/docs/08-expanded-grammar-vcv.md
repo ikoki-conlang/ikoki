@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · Español · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versión 0.056a_
+_Versión 0.057a_
 
 ## La forma
 
@@ -144,7 +144,7 @@ Las filas son la primera vocal. Las columnas son la última.
 | **A** | *asa* infinito | *ase* acercar | *asi* entrar | *aso* sobrepasar | *asu* abrir |
 | **E** | *esa* alejar | *ese* pausa | *esi* cubrir, tapar | *eso* estirar | *esu* ensanchar |
 | **I** | *isa* salir | *ise* destapar | *isi* delimitar | *iso* incluir | *isu* llenar |
-| **O** | *osa* retroceder del límite | *ose* encoger | *osi* excluir | *oso* frontera | *osu* juntar |
+| **O** | *osa* retroceder del límite | *ose* encoger | *osi* excluir | *dufo* frontera | *osu* juntar |
 | **U** | *usa* cerrar | *use* estrechar | *usi* vaciar | *uso* separar | *usu* borde |
 
 ### F, comparación

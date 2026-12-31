@@ -6,44 +6,44 @@
 
 ## Complete a fileira, de A a U
 
-1. *loza* bruxa, *loze* magia, *lozi* tradição, **?**, *lozu* ancestral
-2. *dura* mar, *dure* rio, *duri* lago, **?**, *duru* poça
+1. *kida* doutorado, *kide* mestrado, *kidi* graduação, **?**, *kidu* ensino fundamental
+2. *nisa* quilômetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
 3. *prafa* farinha, *prafe* sal, *prafi* ingrediente, **?**, *prafu* fermento
-4. *pala* geleira, *pale* iceberg, *pali* gelo, **?**, *palu* floco de neve
+4. *pona* montão, *pone* monte, *poni* pilha, **?**, *ponu* punhado
 5. *vefa* piloto, **?**, *vefi* atendente, *vefo* garçom, *vefu* porteiro
-6. *kaha* romance, *kahe* livro, *kahi* poema, **?**, *kahu* verso
+6. *muda* reino, *mude* província, *mudi* região, **?**, *mudu* distrito
 7. *sufa* rosa, **?**, *sufi* roxo, *sufo* magenta, *sufu* vinho
-8. *tana* eternidade, *tane* milênio, *tani* era, **?**, *tanu* ano
+8. *deha* ministério, *dehe* secretaria, *dehi* instituição, **?**, *dehu* agência
 
 <details><summary>Respostas</summary>
 
-1. *lozo*, amuleto
-2. *duro*, riacho
+1. *kido*, ensino médio
+2. *niso*, centímetro
 3. *prafo*, tempero
-4. *palo*, granizo
+4. *pono*, montinho
 5. *vefe*, bombeiro
-6. *kaho*, capítulo
+6. *mudo*, município
 7. *sufe*, lilás
-8. *tano*, século
+8. *deho*, departamento
 
 </details>
 
 ## O que quer dizer?
 
-1. *bela*
-2. *tina*
-3. *tinu*
-4. *davo*
-5. *beta*
+1. *bale*
+2. *ote*
+3. *eto*
+4. *devi*
+5. *boti*
 6. *name*
-7. *koha*
-8. *vimi*
-9. *bilo*
-10. *duso*
-11. *vide*
-12. *bili*
-13. *teli*
-14. *voso*
+7. *kihe*
+8. *vimo*
+9. *bulo*
+10. *dato*
+11. *vido*
+12. *bola*
+13. *telu*
+14. *vesa*
 15. *bavu*
 
 <details><summary>Respostas</summary>

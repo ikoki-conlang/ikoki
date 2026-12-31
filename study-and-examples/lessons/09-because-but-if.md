@@ -21,11 +21,11 @@
 | *ake* | to know (a fact, how to) |
 | *avu* | to do, to make |
 | *uriga* | tired, tiredness |
-| *teli* | rain |
+| *telu* | rain |
 | *izu* | to fall |
 | *ge* | to stay, to remain |
 | *pri* | in progress (-ing) |
-| *geri* | music |
+| *gori* | music |
 | *hi* | maybe, perhaps |
 
 ## How it works
@@ -34,7 +34,7 @@
 
 ***Vi* joins two sentences**, like "that": *Ake vi be gi afimu*, I know that you are well. After *mi*, it is how you want something from somebody: *Mi vi be ade*, I want you to come.
 
-**Say the person once.** If the second half is about the same person, leave it out: *Ba gle pruse, lo hu gle prusu.*
+**Say the person once.** If the second half is about the same person, leave it out: *Ba gle priso, lo hu gle prusu.*
 
 ***Pri* is an action going on:** *Bi pri ire*, she is sleeping.
 
@@ -42,15 +42,15 @@
 
 | ikoki | English |
 |---|---|
-| Ba gle pruse, lo hu gle prusu. | I like coffee, but I don't like tea. |
+| Ba gle priso, lo hu gle prusu. | I like coffee, but I don't like tea. |
 | Te ire, alu gi uriga. | I am going to sleep because I am tired. |
-| Li teli izu, ba ge pi disi. | If it rains, I stay home. |
+| Li telu izu, ba ge pi diso. | If it rains, I stay home. |
 | Mi vi be ade po ba. | I want you to come with me. |
 | Ake vi be gi uriga. | I know that you are tired. |
 | Bi pri ire. | She is sleeping. |
 | Be kimo ke? | What do you think? |
 | Ba gla be. | I love you. |
-| Ba gle da geri. | I like this music. |
+| Ba gle da gori. | I like this music. |
 | Gi uriga, le ba te uve. | I am tired, so I am going to rest. |
 
 ## A conversation
@@ -58,10 +58,10 @@
 | ikoki | English |
 |---|---|
 | Uku mi isa tizi? | Do you want to go out today? |
-| Mi, lo teli pri izu. | I do, but it is raining. |
-| Le, ade pu bam disi. | Then come to my house. |
+| Mi, lo telu pri izu. | I do, but it is raining. |
+| Le, ade pu bam diso. | Then come to my house. |
 | Hi. Gi uriga, alu to evu. | Maybe. I am tired because I worked. |
-| Li be ade, ba te avu pruse! | If you come, I am going to make coffee! |
+| Li be ade, ba te avu priso! | If you come, I am going to make coffee! |
 | Te ade! | I am going to come! |
 
 ## Your turn
@@ -75,7 +75,7 @@ Say it in ikoki, then open the answers.
 
 <details><summary>Answers</summary>
 
-- Ba gle prido, lo kre pride.
+- Ba gle prixe, lo kre pride.
 - Li be mi, ade.
 - Gi amiru, alu be to ade.
 - Bi pri evu.

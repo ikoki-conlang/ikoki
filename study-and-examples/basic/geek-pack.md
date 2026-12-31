@@ -39,10 +39,10 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *bevu* | to hug |
 | *loma* | kiss |
 | *alilusi* | plushie, stuffed animal |
-| *pridotu* | kitten |
+| *prixetu* | kitten |
 | *prigotu* | bunny |
-| *priditu* | young animal, cub, puppy |
-| *gumo* | doll |
+| *prodatu* | young animal, cub, puppy |
+| *gumi* | doll |
 | *safivi* | to blush |
 | *amizubi* | crush (person) |
 | *iretu* | nap |
@@ -67,7 +67,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *kobe* | episode |
 | *koba* | season (of a series) |
 | *kebihi* | voice acting, dubbing |
-| *geri pa saki* | soundtrack |
+| *gori pa soku* | soundtrack |
 | *kobihi* | spoiler |
 | *luha* | otaku |
 | *luhe* | geek, nerd |
@@ -79,48 +79,48 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *sivu* | meme |
 | *luhadi* | convention |
 | *lohisi* | merch |
-| *baxa pa siva* | wig |
+| *bexi pa siva* | wig |
 | *amizu kebi* | waifu, husbando, favorite character |
 | *ehehe* | lol, haha |
 | *prifisa* | ramen |
-| *prifesu* | sushi |
+| *prefasu* | sushi |
 
 ## Fantasy and RPG
 
 | ikoki | English |
 |---|---|
-| *gimi pa kebi* | role-playing game, RPG |
-| *veme pa gimi* | game master, dungeon master |
+| *gime pa kebi* | role-playing game, RPG |
+| *veme pa gime* | game master, dungeon master |
 | *kuso pa kebi* | character sheet |
 | *vomu* | party (group of adventurers) |
-| *vomida* | guild |
+| *vumeda* | guild |
 | *viri* | warrior |
 | *vira* | archer |
 | *viro* | samurai, sword fighter |
 | *viru* | ninja, assassin |
 | *lozebi* | mage, wizard, sorcerer |
 | *irobi* | healer |
-| *gerebi* | bard |
+| *gerubi* | bard |
 | *mido* | knight |
 | *lone* | dragon |
 | *lonabi* | elf |
-| *pasabi* | dwarf (fantasy) |
+| *posubi* | dwarf (fantasy) |
 | *lonuba* | orc |
 | *lonubu* | goblin |
 | *lonusu* | slime |
 | *lonuri* | zombie |
-| *pugiri* | phoenix |
-| *lona prede* | unicorn |
+| *pogiri* | phoenix |
+| *lona pruve* | unicorn |
 | *lono* | vampire |
-| *dirara* | werewolf |
+| *dofara* | werewolf |
 | *lana* | angel |
 | *lano* | demon |
 | *desuda* | dungeon |
-| *dame* | castle |
+| *domi* | castle |
 | *lozedi* | portal |
 | *guva* | mission |
-| *nemasa* | treasure |
-| *efa daba* | another world, isekai |
+| *nomisa* | treasure |
+| *efa deba* | another world, isekai |
 
 ## Magic and battle
 
@@ -134,7 +134,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *lozesa* | magic staff |
 | *lozesi* | potion |
 | *lozetu* | magical pet, familiar |
-| *lezuvi* | to summon |
+| *lezavi* | to summon |
 | *lanehi* | prophecy |
 | *kopisa* | scroll |
 | *vera* | bow (weapon) |
@@ -158,12 +158,12 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 |---|---|
 | *gura* | video game |
 | *gimu* | player |
-| *gimisa* | game console |
-| *gimisu* | game controller |
-| *gimisi* | game item |
+| *gimesa* | game console |
+| *gimesu* | game controller |
+| *gimesi* | game item |
 | *sezi* | level, degree |
 | *sezivi* | to level up |
-| *vema* | boss |
+| *voma* | boss |
 | *giri* | breath, stamina |
 | *otixosi* | loot |
 | *egi ari* | to respawn, to be reborn |
@@ -188,13 +188,13 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *kebaba* | superhero |
 | *kuri* | myth, legend |
 | *ve kuri* | legendary |
-| *kane* | robot |
-| *kanebi* | cyborg |
+| *kuno* | robot |
+| *kunobi* | cyborg |
 | *vaza* | spaceship |
 | *zada* | galaxy |
-| *biti pa zada* | alien |
-| *vidi pa tini* | time travel |
-| *daba* | world |
+| *bito pa zada* | alien |
+| *vade pa tine* | time travel |
+| *deba* | world |
 | *dara* | universe |
 | *komi* | imagination |
 
@@ -202,8 +202,8 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 
 | ikoki | English |
 |---|---|
-| Da prido gi alalu! | This cat is extremely cute! |
-| Bam pridotu gi alelu. | My kitten is very cute. |
+| Da prixe gi alalu! | This cat is extremely cute! |
+| Bam prixetu gi alelu. | My kitten is very cute. |
 | Ba gle seva la sevo. | I like anime and manga. |
 | Mu eko kobihi! | No spoilers! |
 | Abo emu irobi. | We need a healer. |

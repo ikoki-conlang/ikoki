@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.056a_
+_バージョン0.057a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,13 +40,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vapa* 将軍 | *vape* 大尉 | *vapi* 警察官 | *vapo* 兵士 | *vapu* 警備員 |
-| **E** | *vepa* 外科医 | *vepe* 心理士 | *vepi* 看護師 | *vepo* 薬剤師 | *vepu* ベビーシッター |
-| **I** | *vipa* 技術者 | *vipe* 弁護士 | *vipi* 社員 | *vipo* 会計士 | *vipu* 秘書 |
-| **O** | *vopa* 建築家 | *vope* れんが職人 | *vopi* 大工 | *vopo* 整備士 | *vopu* 塗装工 |
-| **U** | *vupa* 農家 | *vupe* 漁師 | *vupi* 羊飼い | *vupo* 猟師 | *vupu* 清掃員 |
+| **A** | *vapa* 将軍 | *vape* 大尉 | *vapi* 看護師 |  | *vapu* 警備員、見張り |
+| **E** | *vepa* 外科医 | *vepe* 心理士 | *vepi* 警察官 | *vepo* 薬剤師 | *vepu* ベビーシッター |
+| **I** | *vipa* 技術者、エンジニア | *vipe* 弁護士 | *vipi* 社員、従業員 | *vipo* 会計士 | *vipu* 秘書 |
+| **O** | *vopa* 建築家 | *vope* れんが職人、建設作業員 | *vopi* 大工 | *vopo* 整備士 | *vopu* 塗装工、画家 |
+| **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い | *vupo* 猟師 | *vupu* 清掃員 |
 
-**もっと長い単語：** *vapoba* 古参兵、*vipahi* 工学、*vipevi* 弁護士として働く、*vopahi* 建築（学）、*vopeba* 現場監督、*vopohi* 整備技術、*vupovi* 狩りをする。
+**もっと長い単語：** *vapivi* 看護する、看護、*vipahi* 工学、*vipevi* 弁護士として働く、*vopahi* 建築（学）、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupovi* 狩りをする。
 
 ## V-T：車の部品
 
@@ -57,7 +57,7 @@ _バージョン0.056a_
 | **A** | *vata* ボンネット | *vate* フロントガラス | *vati* 車体 |  | *vatu* トランク（車の） |
 | **E** | *veta* ヘッドライト | *vete* ウインカー | *veti* ダッシュボード | *veto* ハンドル | *vetu* クラクション |
 | **I** | *vita* アクセル | *vite* ギア（車の） | *viti* 変速機 | *vito* クラッチ | *vitu* ブレーキ |
-| **O** | *vota* ピストン | *vote* コンロッド | *voti* エンジン | *voto* シリンダー | *votu* クランクシャフト |
+| **O** | *vota* エンジン | *vote* コンロッド |  | *voto* シリンダー | *votu* クランクシャフト |
 | **U** | *vuta* 排気管 |  | *vuti* 冷却装置 |  | *vutu* ラジエーター |
 
 **もっと長い単語：** *vatesu* ワイパー、*vetasa* スポットライト、*vetuvi* クラクションを鳴らす、*vitevi* ギアを変える。
@@ -68,13 +68,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaka* 冷蔵庫 | *vake* コンロ | *vaki* 家電 | *vako* 電子レンジ | *vaku* ミキサー |
-| **E** | *veka* 暖房器具 |  | *veki* 扇風機 |  | *veku* エアコン |
-| **I** | *vika* 電気 | *vike* 電池 | *viki* 機器 | *viko* 電気コード | *viku* コンセント |
-| **O** | *voka* アンテナ | *voke* ラジオ | *voki* テレビ | *voko* カメラ | *voku* マイク |
+| **A** | *vaka* 冷蔵庫 | *vake* ラジオ | *vaki* 家電 | *vako* 電子レンジ | *vaku* ミキサー |
+| **E** | *veka* 暖房器具 | *veke* コンロ | *veki* 扇風機 | *veko* 電気コード | *veku* エアコン |
+| **I** |  | *vike* 電池、バッテリー | *viki* 機器、装置 | *viko* 電気 | *viku* コンセント |
+| **O** | *voka* アンテナ | *voke* 漁師 | *voki* テレビ | *voko* カメラ | *voku* マイク |
 | **U** | *vuka* プリンター | *vuke* モニター | *vuki* 周辺機器 | *vuko* スピーカー | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vakusi* スムージー、*vakuso* ジューサー、*vikari* うなぎ、*vikasu* ヒューズ、*vikesi* 充電器、*vikobi* 電気工事士、*vikusi* 差し込みプラグ、*vokisu* リモコン、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
+**もっと長い単語：** *vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikesi* 充電器、*vikori* うなぎ、*vikosu* ヒューズ、*vikusi* 差し込みプラグ、*vokisu* リモコン、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
 
 ## V-B：服の種類
 
@@ -82,13 +82,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaba* ヘルメット | *vabe* 冠 | *vabi* 帽子 | *vabo* キャップ | *vabu* えり |
-| **E** | *veba* マフラー | *vebe* そで | *vebi* 手袋 | *vebo* ベルト |  |
-| **I** | *viba* コート | *vibe* シャツ | *vibi* 服 | *vibo* エプロン | *vibu* ベスト |
-| **O** | *voba* ワンピース | *vobe* スカート | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
-| **U** | *vuba* ブーツ | *vube* スニーカー | *vubi* 靴 | *vubo* サンダル | *vubu* 靴下 |
+| **A** | *vaba* ヘルメット | *vabe* 冠、王冠 |  | *vabo* キャップ | *vabu* えり |
+| **E** | *veba* マフラー | *vebe* そで |  | *vebo* ベルト | *vebu* 靴 |
+| **I** | *viba* コート | *vibe* 服 | *vibi* シャツ | *vibo* エプロン | *vibu* ベスト |
+| **O** | *voba* ワンピース、ドレス | *vobe* スカート | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
+| **U** | *vuba* ブーツ | *vube* スニーカー | *vubi* サンダル、スリッパ | *vubo* 帽子 | *vubu* 靴下 |
 
-**もっと長い単語：** *vabevi* 王冠を授ける、*vibidu* 試着室、*vubibi* 靴職人、*vubivi* 靴をはく。
+**もっと長い単語：** *vabevi* 王冠を授ける、*vebubi* 靴職人、*vebuvi* 靴をはく、*vibedu* 試着室。
 
 ## V-M：仕事
 
@@ -96,13 +96,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vama* 産業 | *vame* 本社 | *vami* 会社 | *vamo* 支社 | *vamu* フランチャイズ |
-| **E** | *vema* 上司 | *veme* 親方 | *vemi* 働く人 | *vemo* 手伝い | *vemu* 見習い |
-| **I** | *vima* 作品 | *vime* 企画 | *vimi* 仕事 | *vimo* サービス | *vimu* 作業 |
-| **O** | *voma* 取締役会 | *vome* 経営 | *vomi* チーム | *vomo* 一団 |  |
-| **U** | *vuma* 熟練 | *vume* 経験 | *vumi* 職業 | *vumo* 練習 | *vumu* 習い始め |
+| **A** | *vama* 産業、工業 | *vame* 本社 | *vami* 働く人、労働者 | *vamo* 支社 | *vamu* フランチャイズ |
+| **E** |  | *veme* 親方、名人 | *vemi* 会社 | *vemo* 手伝い、助手 | *vemu* 見習い |
+| **I** | *vima* 作品、著作 | *vime* 企画、プロジェクト | *vimi* サービス | *vimo* 仕事 | *vimu* 作業、課題 |
+| **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
+| **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 | *vumo* 練習、実践 | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vimevi* 計画する、*vimovi* 給仕する、*vumevi* 試してみる。
+**もっと長い単語：** *vimevi* 計画する、*vimivi* 給仕する、サービスする、*vumeda* ギルド。
 
 ## V-G：軍隊
 
@@ -110,12 +110,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaga* 爆弾 | *vage* 大砲 | *vagi* 兵器 | *vago* ピストル | *vagu* 弾薬 |
-| **E** | *vega* 爆発 | *vege* 銃撃 | *vegi* 一撃 | *vego* パンチ | *vegu* 押すこと |
-| **I** | *viga* 陸軍 | *vige* 部隊 | *vigi* 軍人 | *vigo* 巡回 | *vigu* 新兵 |
-| **O** | *voga* 大佐 | *voge* 少佐 | *vogi* 階級（軍の） | *vogo* 中尉 | *vogu* 軍曹 |
+| **A** | *vaga* ピストル、銃 | *vage* 大砲 | *vagi* 兵器 | *vago* 武器 | *vagu* 弾薬 |
+| **E** | *vega* 爆発 | *vege* 銃撃、発砲 | *vegi* 一撃、打撃 | *vego* パンチ | *vegu* 押すこと、突き飛ばし |
+| **I** | *viga* 陸軍 | *vige* 部隊 | *vigi* 軍人、軍の | *vigo* 巡回、パトロール | *vigu* 新兵 |
+| **O** | *voga* 爆弾 | *voge* 少佐 | *vogi* 階級（軍の） | *vogo* 中尉 | *vogu* 軍曹 |
+| **U** | *vuga* 大佐 |  |  |  |  |
 
-**もっと長い単語：** *vagasa* ミサイル、*vegavi* 爆発する、*vegevi* 撃つ。
+**もっと長い単語：** *vagasu* 引き金、*vegavi* 爆発する、*vegevi* 撃つ、*vogasa* ミサイル。
 
 ## V-V：道具
 
@@ -123,13 +124,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vava* 金づち | *vave* のこぎり | *vavi* 道具 | *vavo* 斧、おの | *vavu* ドライバー（工具） |
+| **A** | *vava* ショベルカー | *vave* のこぎり |  | *vavo* 道具 | *vavu* ドライバー（工具） |
 | **E** | *veva* つるはし | *veve* くわ | *vevi* シャベル | *vevo* こて | *vevu* へら |
-| **I** | *viva* クレーン | *vive* ショベルカー | *vivi* 建設機械 | *vivo* コンクリートミキサー | *vivu* ドリル |
-| **O** | *vova* くぎ | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手、はめ込み |
+| **I** | *viva* クレーン | *vive* くぎ | *vivi* 建設機械 | *vivo* コンクリートミキサー | *vivu* ドリル |
+| **O** | *vova* 金づち | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手、はめ込み |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vavara* 大ハンマー、*vavari* キツツキ、*vavavi* 金づちで打つ、*vaveru* 手のこぎり、*vavevi* のこぎりで切る、*vavidi* 物置、*vavidu* 道具箱、*vavira* ノミ（大工道具）、*vavire* ペンチ、*vaviro* かんな、*vavure* レンチ、スパナ、*vivuru* 電動ドライバー、*vovari* ハリネズミ、*vovaru* ウニ、*vovase* ホチキスの針、*vovasi* ホッチキス、*vovasu* 画びょう、*vovavi* くぎを打つ、*vovevi* ねじで締める、*vovura* 溶接、*vovurabi* 溶接工、*vovuravi* 溶接する、*vovuvi* はめ込む。
+**もっと長い単語：** *vaveru* 手のこぎり、*vavevi* のこぎりで切る、*vavodi* 物置、倉庫、*vavodu* 道具箱、*vavora* ノミ（大工道具）、*vavore* ペンチ、*vavoro* かんな、*vavure* レンチ、スパナ、*viveri* ハリネズミ、*viveru* ウニ、*vivese* ホチキスの針、*vivesi* ホッチキス、*vivesu* 画びょう、*vivevi* くぎを打つ、*vivuru* 電動ドライバー、*vovara* 大ハンマー、*vovari* キツツキ、*vovavi* 金づちで打つ、*vovevi* ねじで締める、*vovura* 溶接、*vovurabi* 溶接工、*vovuravi* 溶接する、*vovuvi* はめ込む。
 
 ## V-R：栽培・戦い・危険
 
@@ -151,13 +152,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vasa* トランク、大箱 | *vase* バケツ | *vasi* 箱 | *vaso* 瓶、ボトル | *vasu* 缶 |
-| **E** | *vesa* 大釜 | *vese* フライパン | *vesi* 鍋 | *veso* やかん | *vesu* ティーポット、急須 |
-| **I** | *visa* 機械 |  | *visi* 物、部品 | *viso* 鍵 |  |
-| **O** | *vosa* どんぶり、鉢 | *vose* 皿 | *vosi* カップ | *voso* コップ | *vosu* 受け皿 |
-| **U** | *vusa* ナイフ | *vuse* スプーン | *vusi* フォーク | *vuso* 箸 | *vusu* つまようじ |
+| **A** | *vasa* トランク、大箱 | *vase* バケツ | *vasi* カップ | *vaso* ナイフ | *vasu* 缶 |
+| **E** | *vesa* コップ | *vese* フライパン |  | *veso* やかん | *vesu* ティーポット、急須 |
+| **I** | *visa* 大釜 | *vise* 鍋 | *visi* 物、部品 |  | *visu* 受け皿 |
+| **O** | *vosa* どんぶり、鉢 |  | *vosi* 皿 | *voso* 箸 | *vosu* 機械 |
+| **U** |  | *vuse* スプーン | *vusi* フォーク | *vuso* 箱 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasiki* 入れ物、*vasisa* 木箱、*vasosi* コルク栓、*vasoso* ポリタンク、*vasusi* ふた、*vesisa* 水切りざる、*vesise* ふるい、*vesisi* 台所用品、*vesiso* こし器、*vesisu* 圧力鍋、*visadi* 機関室、*visosi* キーホルダー、*visovi* 鍵をかける、*vosesa* 食洗機、*vosese* 大皿、*vosesi* 深皿、*vosiki* 食器、*vosiri* チューリップ、*vosisa* マグカップ、*vososa* 水差し、*vusasi* 刃、*vusasu* ポケットナイフ、*vusesa* お玉、*vusiki* カトラリー。
+**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*visesa* 水切りざる、*visese* ふるい、*visesevi* ふるいにかける、*visesi* 台所用品、*viseso* こし器、*visesovi* こす、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusesa* お玉、*vusiki* カトラリー、*vusoki* 入れ物、*vusosa* 木箱。
 
 ## V-F：職務
 
@@ -165,10 +166,11 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vafa* 部長 | *vafe* 課長 | *vafi* まとめ役 | *vafo* 補佐 | *vafu* 実習生 |
-| **E** | *vefa* パイロット | *vefe* 消防士 | *vefi* 係員 | *vefo* ウェイター | *vefu* 受付 |
+| **A** | *vafa* 部長、重役 | *vafe* 課長、マネージャー | *vafi* まとめ役 | *vafo* 補佐、助手（事務の） | *vafu* 実習生、インターン |
+| **E** | *vefa* パイロット、操縦士 | *vefe* 消防士 | *vefi* 係員、店員 | *vefo* ウェイター | *vefu* 受付、管理人 |
 | **I** | *vifa* 銀行家 | *vife* 実業家 | *vifi* 仲介人 |  | *vifu* 露天商 |
 | **O** | *vofa* 機長 | *vofe* 運転手 | *vofi* 乗客 |  | *vofu* 密航者 |
+| **U** | *vufa* 取締役会、役員会 |  |  |  |  |
 
 ## V-H：上着・下着・水着
 
@@ -176,11 +178,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaha* ニット帽 | *vahe* フード |  | *vaho* ハンカチ | *vahu* ベール |
-| **E** | *veha* ブラウス | *vehe* Tシャツ |  | *veho* タンクトップ |  |
-| **I** | *viha* ポンチョ | *vihe* ジャケット | *vihi* 防寒着 | *viho* スウェット | *vihu* ショール |
-| **O** | *voha* ブラジャー |  |  | *voho* 男性用下着 | *vohu* ショーツ（女性用下着） |
+| **A** | *vaha* ニット帽 | *vahe* フード | *vahi* ハンカチ、スカーフ | *vaho* 瓶、ボトル | *vahu* ベール |
+| **E** | *veha* ブラウス | *vehe* Tシャツ | *vehi* 手袋 | *veho* タンクトップ |  |
+| **I** | *viha* ポンチョ | *vihe* ジャケット | *vihi* 防寒着、セーター | *viho* スウェット、トレーナー | *vihu* ショール |
+| **O** | *voha* ブラジャー | *vohe* 経験 |  | *voho* 男性用下着 | *vohu* ショーツ（女性用下着） |
 | **U** | *vuha* ワンピース水着 | *vuhe* ビキニ | *vuhi* 水着 |  | *vuhu* 水泳パンツ |
+
+**もっと長い単語：** *vahosi* コルク栓、*vahoso* ポリタンク、*vohevi* 試してみる、体験する。
 
 ## V-N：裁縫と布
 
@@ -188,13 +192,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vana* 刺しゅう | *vane* レース（布） | *vani* 縫い目 | *vano* 継ぎ当て | *vanu* 破れ |
-| **E** | *vena* ファスナー | *vene* バックル | *veni* 留め具 | *veno* ボタン（服の） | *venu* ピン |
-| **I** | *vina* ジーンズ | *vine* ビロード | *vini* 布 | *vino* リネン（麻） | *vinu* ニット生地 |
-| **O** | *vona* 襟ぐり |  | *voni* 型紙 | *vono* ポケット | *vonu* すそ |
-| **U** | *vuna* 色鮮やかな | *vune* チェック柄 | *vuni* 模様 | *vuno* しま模様 | *vunu* 水玉模様 |
+| **A** | *vana* 刺しゅう | *vane* レース（布） | *vani* 縫い目、裁縫 | *vano* 継ぎ当て | *vanu* 破れ |
+| **E** | *vena* ファスナー | *vene* バックル | *veni* 留め具 | *veno* ボタン（服の） | *venu* ポケット |
+| **I** | *vina* ジーンズ | *vine* ビロード | *vini* 型紙 | *vino* リネン（麻） | *vinu* ニット生地 |
+| **O** | *vona* 襟ぐり | *vone* ピン | *voni* 布 |  | *vonu* すそ |
+| **U** | *vuna* 色鮮やかな | *vune* チェック柄 | *vuni* 模様、柄 | *vuno* しま模様 | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vinibi* ミイラ、*vinida* 野営地、*vinide* テント、*vinidi* 衣装ラック、*vinisa* スーツ、*viniso* フェルト、*vinisu* 端切れ、*vinivi* 着る、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonisa* スーツ、背広、*voniso* フェルト、*vonisu* 端切れ、*vonivi* 着る、服を着せる、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
 
 ## V-D：旅行
 
@@ -202,13 +206,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vada* 飛行機 |  | *vadi* 乗り物 |  |  |
-| **E** | *veda* 電車 | *vede* 地下鉄 | *vedi* 切符 | *vedo* バス | *vedu* 路面電車 |
-| **I** | *vida* トラック | *vide* 車 | *vidi* 旅 | *vido* オートバイ | *vidu* 自転車 |
-| **O** | *voda* 船 | *vode* 潜水艦 | *vodi* 船舶 | *vodo* ボート | *vodu* カヌー |
-| **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線 | *vudo* 駅 | *vudu* 停留所 |
+| **A** | *vada* ピストン | *vade* 旅、旅行 | *vadi* 乗り物 |  | *vadu* カヌー |
+| **E** | *veda* 飛行機 | *vede* 地下鉄 | *vedi* 切符 | *vedo* バス | *vedu* 路面電車 |
+| **I** | *vida* トラック |  | *vidi* 船舶 | *vido* 車 |  |
+| **O** | *voda* 船 | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
+| **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート | *vudo* 駅 | *vudu* 停留所 |
 
-**もっと長い単語：** *videdi* 車庫、*videva* モータースポーツ、*vidivi* 旅行する、*vodavi* 航海する、*vodosi* 帆、*voduvi* こぐ。
+**もっと長い単語：** *vadevi* 旅行する、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidova* モータースポーツ、*vodavi* 航海する、*vodisi* 帆。
 
 ## V-L：糸・宝石・かばん
 
@@ -216,13 +220,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vala* 荷物（旅行の） | *vale* かばん、バッグ | *vali* 包み、箱 | *valo* 買い物袋 | *valu* 財布 |
-| **E** | *vela* ロープ | *vele* ひも | *veli* 糸 | *velo* 縫い糸 | *velu* 糸くず |
-| **I** | *vila* 首飾り、ネックレス | *vile* 腕輪、ブレスレット | *vili* 宝石、宝飾品 | *vilo* 指輪 | *vilu* イヤリング |
-| **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース、入れ物 | *volu* 小銭入れ |
-| **U** | *vula* ミシン | *vule* はさみ | *vuli* 針 | *vulo* 指ぬき |  |
+| **A** | *vala* 荷物（旅行の） | *vale* 針 | *vali* 包み、箱 | *valo* 買い物袋 | *valu* 財布 |
+| **E** | *vela* ロープ | *vele* ひも | *veli* 宝石、宝飾品 | *velo* 縫い糸 | *velu* 糸くず |
+| **I** | *vila* 首飾り、ネックレス | *vile* かばん、バッグ | *vili* 腕輪、ブレスレット |  | *vilu* イヤリング |
+| **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース、入れ物 | *volu* 糸 |
+| **U** | *vula* ミシン | *vule* はさみ | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valeri* ペリカン、*velava* 投げ縄で捕まえる、*velivi* 縫う、*vilasu* ペンダント、*vilibi* 宝石商、*viliri* ざくろ、*volavi* 荷造りする。
+**もっと長い単語：** *valari* らば、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*vilasu* ペンダント、*vileri* ペリカン、*volavi* 荷造りする、*voluvi* 縫う。
 
 ## V-X：衣装と織物
 
@@ -244,10 +248,13 @@ _バージョン0.056a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaya* メス（手術の） | *vaye* 注射器 | *vayi* 医療器具 | *vayo* カテーテル | *vayu* 体温計 |
-| **E** | *veya* 担架 | *veye* 車いす |  | *veyo* 松葉づえ | *veyu* つえ |
+| **A** | *vaya* メス（手術の） | *vaye* 注射器 | *vayi* 医療器具 | *vayo* カテーテル | *vayu* 体温計、温度計 |
+| **E** | *veya* 担架 | *veye* 車いす |  | *veyo* 松葉づえ | *veyu* 鍵 |
 | **I** | *viya* 望遠鏡 | *viye* 双眼鏡 | *viyi* 顕微鏡 |  | *viyu* レンズ |
 | **O** | *voya* ドライヤー | *voye* かみそり | *voyi* ピンセット |  |  |
+| **U** |  |  |  |  | *vuyu* つえ |
+
+**もっと長い単語：** *veyusi* キーホルダー、*veyuvi* 鍵をかける。
 
 ## V-Z：特別な乗り物
 
