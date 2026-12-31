@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Cantidad y sentimiento.
 | **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
 
-**Palabras más largas:** *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
+**Palabras más largas:** *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
 
 ## N-G: Señal y red
 
@@ -121,7 +121,7 @@ Cantidad y hacer.
 | **I** | *niva* herencia | *nive* abundancia de bienes | *nivi* existencias, inventario |  | *nivu* nulo |
 | **O** | *nova* impuesto | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
 
-**Palabras más largas:** *navevi* financiar, *nevovi* regatear, *nivavi* heredar, *novakopi* factura de venta, *novevi* donar, *novuvi* alquilar.
+**Palabras más largas:** *navevi* financiar, *nevovi* regatear, *nivavi* heredar, *novabamo* derecho tributario, *novakopi* factura de venta, *novevi* donar, *novuvi* alquilar.
 
 ## N-R: Relaciones entre números
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ Knowledge and feeling.
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
 | **U** |  | *kume* illusion | *kumi* unconscious |  |  |
 
-**Longer words:** *kemuvi* to observe, *kimuvi* to reflect, *komivi* to imagine.
+**Longer words:** *kemuvi* to observe, *kimedeba* ideology, *kimuvi* to reflect, *komivi* to imagine.
 
 ## K-G: Publications
 
@@ -156,7 +156,7 @@ Knowledge and life.
 | **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
 | **U** | *kura* system, structure | *kure* enigma, riddle | *kuri* myth, legend | *kuro* trick |  |
 
-**Longer words:** *erikohi* unknown, *karivi* to justify, *kurobi* magician, *kurovi* to tease, to prank.
+**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *kurobi* magician, *kurovi* to tease, to prank.
 
 ## K-S: Documents and meaning
 
@@ -196,7 +196,7 @@ Knowledge and speech.
 | **O** | *koha* news |  | *kohi* name |  |  |
 | **U** | *kuha* alphabet | *kuhe* title |  | *kuho* word |  |
 
-**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
+**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line.
 
 ## K-N: Computer and network
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.061b_
+_Versão 0.062a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Fazer e matéria.
 | **O** |  | *vope* pedreiro |  | *vopo* mecânico |  |
 | **U** | *vupa* fazendeiro | *vupe* soldado | *vupi* pastor, de ovelhas |  | *vupu* faxineiro |
 
-**Palavras maiores:** *vapivi* cuidar de doente, enfermagem, *vepikopi* boletim de ocorrência, *vipahi* engenharia, *vopeba* mestre de obras, *vopohi* mecânica, *vupeba* veterano, *vupevoma* capitão.
+**Palavras maiores:** *vapivi* cuidar de doente, enfermagem, *vepidiso* delegacia, *vepikiyo* inquérito, *vepikopi* boletim de ocorrência, *vepivoma* delegado, *vipahi* engenharia, *vopeba* mestre de obras, *vopohi* mecânica, *vupeba* veterano, *vupedosa* patente militar, *vupenuso* tropa, *vupevoma* capitão.
 
 ## V-T: Partes do carro
 
@@ -102,7 +102,7 @@ Fazer e sentimento.
 | **O** | *voma* chefe | *vome* gestão |  | *vomo* turma | *vomu* grupo de aventura |
 | **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício |  | *vumu* aprendizado |
 
-**Palavras maiores:** *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimoplikebi* aprendiz, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
+**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimonuso* comissão, *vimoplikebi* aprendiz, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
 
 ## V-G: Militar
 
@@ -110,13 +110,13 @@ Fazer e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaga* pistola | *vage* canhão | *vagi* armamento | *vago* arma | *vagu* munição |
-| **E** | *vega* explosão | *vege* tiro | *vegi* golpe | *vego* soco | *vegu* empurrão |
-| **I** | *viga* exército | *vige* tropa | *vigi* militar | *vigo* patrulha | *vigu* recruta |
-| **O** | *voga* bomba | *voge* major | *vogi* patente militar | *vogo* tenente | *vogu* sargento |
-| **U** | *vuga* coronel |  |  |  |  |
+| **A** | *vaga* pistola |  | *vagi* armamento | *vago* arma | *vagu* munição |
+| **E** |  | *vege* tiro |  | *vego* soco |  |
+| **I** | *viga* exército |  | *vigi* militar |  | *vigu* recruta |
+| **O** | *voga* bomba | *voge* major |  | *vogo* tenente |  |
+| **U** | *vuga* coronel |  | *vugi* golpe |  | *vugu* sargento |
 
-**Palavras maiores:** *vagasu* gatilho, de arma, *vegavi* explodir, *vegevi* atirar, com arma, *vogasa* míssil.
+**Palavras maiores:** *vagasu* gatilho, de arma, *vagosa* canhão, *vagotona* batalha, *vegevi* atirar, com arma, *vogasa* míssil, *vogati* explosão, *vogavi* explodir.
 
 ## V-V: Ferramentas
 
@@ -138,13 +138,13 @@ Fazer e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vara* arado | *vare* foice |  | *varo* ancinho, rastelo | *varu* regador |
+| **A** | *vara* arado | *vare* foice | *vari* luta | *varo* ancinho, rastelo | *varu* regador |
 | **E** | *vera* arco de atirar | *vere* lança, a arma | *veri* arma de combate | *vero* espada | *veru* adaga |
-| **I** | *vira* arqueiro, arqueira | *vire* lanceiro | *viri* guerreiro, guerreira | *viro* samurai | *viru* ninja |
-| **O** | *vora* batalha | *vore* ataque | *vori* luta | *voro* recuo | *voru* fuga |
-| **U** | *vura* destruição | *vure* dano | *vuri* risco | *vuro* susto | *vuru* alarme |
+| **I** | *vira* arqueiro, arqueira | *vire* lanceiro | *viri* guerreiro, guerreira | *viro* samurai, espadachim | *viru* ninja, assassino das sombras |
+| **O** |  | *vore* ataque |  | *voro* recuo |  |
+| **U** | *vura* destruição |  | *vuri* risco |  | *vuru* alarme |
 
-**Palavras maiores:** *varusa* mangueira de água, *varuvi* regar, *veravi* atirar com arco, tiro com arco, *verovi* esgrimir, esgrima, *voribi* lutador, *vurovi* assustar, *vuruvi* alertar.
+**Palavras maiores:** *varibi* lutador, *variti* duelo, *varusa* mangueira de água, *varuvi* regar, *veravi* atirar com arco, tiro com arco, *verovi* esgrimir, esgrima, *vuruvi* alertar.
 
 ## V-S: Utensílios
 

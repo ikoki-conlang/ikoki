@@ -66,12 +66,12 @@
 | ikoki | Español |
 |---|---|
 | Bu ize: himu asi. | Todos se levantan: el juez entra. |
-| Hiba homi hebu alu huye. | El fiscal acusa al reo, por lavado de dinero. |
-| Bamobi ova hebu: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
+| Hiba homi himibi alu nameprebi. | El fiscal acusa al reo, por lavado de dinero. |
+| Bamobi ova himibi: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
 | Hoxo hivavi eho. | El testigo jura decir la verdad. |
-| Hobi ako kasi. | El perito explica el documento. |
-| Himu oki hevi: hebu gi ohivo. | El juez lee la decisión judicial: el reo es inocente. |
-| Hiba te havovi. | El fiscal va a apelar. |
+| Akebi ako kasi. | El perito explica el documento. |
+| Himu oki hamokuho: himibi gi ohivo. | El juez lee la decisión judicial: el reo es inocente. |
+| Hiba te egihamovi. | El fiscal va a apelar. |
 | Num gi oviho atu ita pa hayi. | Nadie es culpable antes del fin del proceso judicial. |
 | Bamo gi fi pu bu. | La ley es igual para todos. |
 

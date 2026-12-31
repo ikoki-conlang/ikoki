@@ -720,26 +720,26 @@
 | Palabra | Español |
 |---|---|
 | hava | demanda (escrito inicial) |
-| have | contestación de la demanda |
-| havevi | contestar (en la justicia) |
+| ukakiso | contestación de la demanda |
+| ukakisovi | contestar (en la justicia) |
 | havi | audiencia |
-| havo | apelación, recurso judicial |
-| havovi | apelar |
+| egihamo | apelación, recurso judicial |
+| egihamovi | apelar |
 | havu | cosa juzgada |
-| heva | fallo del tribunal |
-| hevi | decisión judicial |
+| hamokopi | fallo del tribunal |
+| hamokuho | decisión judicial |
 | hevo | providencia judicial |
-| hevu | medida cautelar |
+| atukuho | medida cautelar |
 | hiva | juramento |
 | hivavi | jurar |
 | hivi | testimonio, declaración |
 | hivivi | declarar (como testigo) |
 | hivu | perjurio |
-| hova | dolo |
+| imihoxi | dolo |
 | hove | imprudencia |
-| hovi | responsabilidad legal |
+| bamonesu | responsabilidad legal |
 | hovo | negligencia |
-| hovu | caso fortuito |
+| igitoli | caso fortuito |
 | huva | procedente (en la justicia) |
 | huvi | acuerdo judicial |
 | huvu | improcedente |
@@ -1227,30 +1227,30 @@
 | Palabra | Español |
 |---|---|
 | mada | presidente |
-| made | gobernador |
+| mibevoma | gobernador |
 | madi | cargo, cargo público |
-| mado | alcalde |
+| dobimoba | alcalde |
 | madu | concejal |
-| meda | senador |
+| dahabi | senador |
 | mede | diputado |
-| medi | parlamentario |
+| bamodisobi | parlamentario |
 | medo | candidato |
-| medu | elector |
+| atribi | elector |
 | mida | emperador |
-| mide | príncipe, princesa |
+| mobaboli | príncipe, princesa |
 | midi | noble |
-| mido | caballero |
+| pruvevupe | caballero |
 | midu | siervo |
-| moda | embajador |
-| modadi | embajada |
+| dabehuko | embajador |
+| dabehukodi | embajada |
 | mode | diplomático |
-| modi | comisario |
+| vepivoma | comisario |
 | modo | mensajero |
-| modu | espía |
+| heribosi | espía |
 | muda | reino |
-| mude | provincia |
+| dabedela | provincia |
 | mudi | región |
-| mudo | municipio |
+| dobipedi | municipio |
 | mudu | distrito |
 
 ## Carrera profesional
@@ -3716,41 +3716,41 @@
 | Palabra | Español |
 |---|---|
 | haxa | masacre |
-| haxe | asesinato |
-| haxebi | asesino, asesina |
-| haxevi | matar |
+| irahoxi | asesinato |
+| irahoxibi | asesino, asesina |
+| iravi | matar |
 | haxi | violencia |
-| haxo | agresión |
+| irbahoxi | agresión |
 | haxu | amenaza |
 | haxuvi | amenazar |
-| hexa | secuestro |
+| ukrihoxi | secuestro |
 | hexe | asalto, robo |
 | hexevi | robar |
 | hoxi | crimen, delito |
 | hexo | hurto |
-| hexu | infracción |
-| hoxa | criminal |
+| umokera | infracción |
+| hoxibi | criminal |
 | huxe | ladrón |
 | hixi | sospechoso |
 | hoxo | testigo |
 | hoxovi | atestiguar |
-| hoxu | víctima |
-| vora | batalla |
+| irbabito | víctima |
+| vagotona | batalla |
 | vore | ataque |
-| vori | lucha, pelea |
+| vari | lucha, pelea |
 | voro | repliegue, retirada |
-| voru | fuga |
+| oditi | fuga |
 | vura | destrucción |
-| vure | daño |
+| irbanesu | daño |
 | vuri | riesgo |
-| vuro | susto |
-| vurovi | asustar |
+| omatoli | susto |
+| omatolivi | asustar |
 | vuru | alarma |
 | vuruvi | alertar |
 | homasi | esposas (de policía) |
-| hexabi | secuestrador |
-| hexabu | rehén |
-| hexavi | secuestrar |
+| ukrihoxibi | secuestrador |
+| ukribito | rehén |
+| ukrihoxivi | secuestrar |
 | herivi | chantajear |
 | sepavi | envenenar |
 | hixivi | sospechar |
@@ -3998,7 +3998,7 @@
 |---|---|
 | laba | adopción |
 | labavi | adoptar |
-| labe | tutela |
+| avebamo | tutela |
 | labi | custodia de un niño |
 | labu | orfandad |
 
@@ -4007,18 +4007,18 @@
 | Palabra | Español |
 |---|---|
 | hana | declaración |
-| hane | afirmación |
+| ahokuho | afirmación |
 | hani | expresión |
-| hano | mención |
+| ihikohi | mención |
 | hanu | omisión |
-| hena | homenaje |
+| igligemi | homenaje |
 | hene | recomendación |
 | henevi | recomendar |
-| heni | evaluación |
-| henivi | evaluar |
+| hina | evaluación |
+| hinavi | evaluar |
 | heno | queja, reclamo |
-| henu | insulto |
-| henuvi | insultar |
+| hunu | insulto |
+| hunuvi | insultar |
 
 ## Dentro de la célula
 
@@ -4082,7 +4082,7 @@
 | baxisi | volante de bádminton, peteca |
 | gobabi | goleador |
 | gebe pa uno | entrenador personal |
-| voribi | luchador |
+| varibi | luchador |
 | gipobi | ciclista |
 | gada | alpinismo, escalada |
 | gade | esquí |
@@ -4259,17 +4259,17 @@
 | Palabra | Español |
 |---|---|
 | daha | senado |
-| dahe | cámara (de diputados) |
+| dahu | cámara (de diputados) |
 | dahi | asamblea |
-| deha | ministerio |
-| dehabi | ministro, ministra |
+| mibediso | ministerio |
+| mibedisobi | ministro, ministra |
 | dehe | secretaría |
-| dehi | institución, organismo público |
-| dehisi | instituto |
+| duhi | institución, organismo público |
+| duhisi | instituto |
 | deho | departamento (de una institución) |
-| dehu | agencia |
+| doho | agencia |
 | diha | cuartel |
-| dihe | comisaría |
+| vepidiso | comisaría |
 | dihi | puesto |
 | dihu | celda |
 | duha | banco (de dinero) |
@@ -4980,7 +4980,7 @@
 | adibi dumo | cuarto de huéspedes |
 | afahu nobe | tasa básica de interés |
 | afi noki | número primo |
-| afi vega | Big Bang |
+| afi vogati | Big Bang |
 | afimu ade | bienvenido, bienvenida |
 | afimu bra | suave al tacto |
 | afimu bre | agradable de oír |
@@ -5066,7 +5066,7 @@
 | izodi iradi | suroeste |
 | ka fe | quién más |
 | dopukuno | robot de operaciones, expert advisor |
-| kasi pa mebu | poder notarial |
+| kasi pa mabohuko | poder notarial |
 | ke fe | qué más |
 | ke vi aipa abu | lo que depende de nosotros |
 | ke vi hu aipa abu | lo que no depende de nosotros |
@@ -5133,8 +5133,8 @@
 | pa lini | religioso |
 | pa liri | sexual |
 | pa mabo | del pueblo, popular |
-| pa mabe | social |
-| pa mebi | político |
+| pa bitonuso | social |
+| pa mibevimo | político |
 | pa miri | emocional |
 | pa name | financiero |
 | pa nima | económico |
@@ -5208,23 +5208,23 @@
 | ve emifo | sorprendido |
 | ve erimo | nostálgico |
 | ve meru | arrepentido |
-| ve mevi | disciplinado |
-| ve mevu | descuidado |
+| ve ivikera | disciplinado |
+| ve evati | descuidado |
 | ve miga | ambicioso |
 | ve mige | interesado |
 | ve mizo | afligido |
 | ve moso | ansioso |
-| ve mova | dominante (persona) |
+| ve mavi | dominante (persona) |
 | ve emilo | celoso |
 | ve enimo | envidioso |
 | ve emiho | dolido |
 | ve muro | decepcionado, frustrado |
 | ve obire | aliviado |
 | ve toda | nublado |
-| ve vuro | asustado |
+| ve omatoli | asustado |
 | vo bamo | legislación |
-| bitobamo | código civil |
-| hoxibamo | código penal |
+| bitobamokahe | código civil |
+| hoxibamokahe | código penal |
 | vo prego | jauría, manada de lobos |
 | vo preta | enjambre |
 | vo pruve | tropilla, manada de caballos |
@@ -5579,25 +5579,25 @@
 | imohi | licencia, permiso |
 | vago | arma |
 | mabo | pueblo |
-| mabe | sociedad |
+| bitonuso | sociedad |
 | mabi | soberanía |
 | atrigemi | elección |
 | atrigemivi | elegir (por voto) |
 | moba | gobernante, rey |
-| meba | parlamento |
+| bamodiso | parlamento |
 | mebe | gabinete (de gobierno) |
-| mebi | política |
+| mibevimo | política |
 | mebo | consejo (órgano) |
-| mebu | representante |
-| mebuvi | representar |
+| mabohuko | representante |
+| mabohukovi | representar |
 | miba | imperio |
 | mibi | república |
 | mibe | gobierno |
 | mibevi | gobernar |
-| mibo | alcaldía, municipalidad |
+| dobimibe | alcaldía, municipalidad |
 | maba | partido (político) |
 | mobe | alianza, unión |
-| mobi | asociación |
+| mibu | asociación |
 | mobo | sindicato |
 | mubi | participación |
 | atrikopi | voto |
@@ -6086,21 +6086,21 @@
 
 | Palabra | Español |
 |---|---|
-| hema | absolución |
-| hemavi | absolver |
+| irfukuho | absolución |
+| irfukuhovi | absolver |
 | heme | reparación (de un daño) |
 | hamu | defensor |
 | hima | tribunal supremo |
-| hime | sentencia |
+| hatekuho | sentencia |
 | himi | juicio |
 | himivi | juzgar |
 | hamo | tribunal |
 | himu | juez |
 | home | multa |
-| homu | acusador |
+| homibi | acusador |
 | huma | tortura |
-| hume | castigo |
-| humevi | castigar |
+| humi | castigo |
+| humivi | castigar |
 | homa | prisión, cárcel |
 | homavi | arrestar, encarcelar |
 
@@ -6598,27 +6598,27 @@
 |---|---|
 | voga | bomba |
 | vogasa | misil |
-| vage | cañón (arma) |
+| vagosa | cañón (arma) |
 | vagi | armamento |
 | vaga | pistola |
 | vagu | munición |
-| vega | explosión |
-| vegavi | explotar |
+| vogati | explosión |
+| vogavi | explotar |
 | vege | tiro, disparo |
 | vegevi | disparar |
-| vegi | golpe |
+| vugi | golpe |
 | vego | puñetazo |
-| vegu | empujón |
+| afriti | empujón |
 | viga | ejército |
-| vige | tropa |
+| vupenuso | tropa |
 | vigi | militar |
-| vigo | patrulla |
+| brivupe | patrulla |
 | vigu | recluta |
 | vuga | coronel |
 | voge | mayor (militar) |
-| vogi | rango militar |
+| vupedosa | rango militar |
 | vogo | teniente |
-| vogu | sargento |
+| vugu | sargento |
 | vagasu | gatillo (de arma) |
 | otixovi | conquistar |
 | eflisa | armadura |
@@ -6892,7 +6892,7 @@
 | vumeda | gremio (de aventureros) |
 | vomu | grupo de aventura |
 | voreva | combo, secuencia de golpes |
-| voriti | duelo (combate) |
+| variti | duelo (combate) |
 | hukobi | actor de voz, doblador |
 | lonubi | ogro, oni |
 | kubebi | aventurero, aventurera |
@@ -7065,24 +7065,24 @@
 | Palabra | Español |
 |---|---|
 | maka | decreto |
-| make | obligación |
+| omukera | obligación |
 | maki | reglamento, estatuto |
 | makivi | reglamentar |
-| mako | directriz |
+| keradave | directriz |
 | maku | criterio |
-| meka | autorización |
+| imokopi | autorización |
 | meke | aprobación |
-| meki | procedimiento, protocolo |
+| ividave | procedimiento, protocolo |
 | meko | suspensión |
-| meku | prohibición |
+| omikera | prohibición |
 | mika | liderazgo |
-| mike | coordinación |
-| mikevi | coordinar |
+| muki | coordinación |
+| mukivi | coordinar |
 | miki | administración |
 | mikivi | administrar |
-| miko | supervisión |
+| brivimo | supervisión |
 | miku | subordinación |
-| moki | ideología |
+| kimedeba | ideología |
 
 ## Número
 
@@ -7668,18 +7668,18 @@
 | hata | cadena perpetua |
 | hete | régimen cerrado |
 | hate | pena, castigo de la ley |
-| hato | libertad condicional |
+| hatekera | libertad condicional |
 | hatu | servicio comunitario |
-| heta | imprescriptible |
-| heti | plazo legal |
-| hetu | prescripción |
+| atahoxi | imprescriptible |
+| bamotine | plazo legal |
+| itahoxi | prescripción |
 | hita | prisión preventiva |
 | hiti | prisión temporal |
 | hitu | flagrancia |
-| hota | amnistía |
-| hotavi | amnistiar |
+| ikahoxi | amnistía |
+| ikahoxivi | amnistiar |
 | hote | indulto |
-| hoti | fianza |
+| homaname | fianza |
 | hoto | habeas corpus |
 
 ## Persona
@@ -7743,20 +7743,20 @@
 | Palabra | Español |
 |---|---|
 | haba | ministro de la corte suprema |
-| habe | juez de apelación |
+| hamovoma | juez de apelación |
 | habi | magistrado |
-| habo | secretario judicial |
+| hamoplikobi | secretario judicial |
 | habu | oficial de justicia |
-| heba | demandante |
-| hebi | parte del proceso |
-| hebu | acusado, reo |
+| hayibi | demandante |
+| hamobito | parte del proceso |
+| himibi | acusado, reo |
 | hiba | fiscal |
 | hibi | mediador |
 | hibivi | mediar |
 | hibu | defensor público |
-| hoba | jurista |
-| hobi | perito |
-| hobivi | peritar |
+| bamokeyibi | jurista |
+| akebi | perito |
+| akebivi | peritar |
 | hobo | notario |
 
 ## Piedra y tierra
@@ -7859,26 +7859,26 @@
 |---|---|
 | agisuhi | jerarquía |
 | mava | poder (el poder) |
-| mave | autoridad |
+| mobahuko | autoridad |
 | mavu | sumisión |
-| meva | responsabilidad |
-| mevi | disciplina |
+| omunesu | responsabilidad |
+| ivikera | disciplina |
 | mevo | hábito |
-| mevu | descuido |
+| evati | descuido |
 | miva | orden, mandato (orden) |
 | mivavi | mandar, comandar |
-| mive | exigencia |
+| muva | exigencia |
 | mivi | intención |
-| mivo | pedido |
-| mivovi | pedir con educación |
+| emokuho | pedido |
+| emokuhovi | pedir con educación |
 | mivu | sugerencia |
 | mivuvi | sugerir |
-| mova | dominio |
+| mavi | dominio |
 | move | presión |
 | movevi | presionar |
-| movi | resistencia |
+| muvi | resistencia |
 | movo | concesión |
-| movu | rendición |
+| ilkiti | rendición |
 | hemu | esclavo |
 
 ## Política
@@ -7889,17 +7889,17 @@
 | mali | régimen político |
 | malu | dictadura |
 | malubi | dictador |
-| mela | independencia |
+| mila | independencia |
 | mele | autonomía |
 | melo | dependencia |
-| melu | colonia |
-| meluvi | colonizar |
+| bolidabe | colonia |
+| bolidabevi | colonizar |
 | mula | rebelión |
 | mili | huelga |
 | muli | protesta |
 | mulibi | activista, manifestante |
 | mulivi | protestar |
-| mulo | petición |
+| emokiso | petición |
 | devimabo | marcha de protesta, manifestación |
 
 ## Porciones
@@ -8037,33 +8037,33 @@
 |---|---|
 | haya | denuncia |
 | hayavi | denunciar |
-| haye | investigación policial |
+| vepikiyo | investigación policial |
 | hayi | proceso judicial |
 | hayivi | demandar (en la justicia) |
-| hayo | condena |
-| hayovi | condenar |
+| hamohate | condena |
+| hamohatevi | condenar |
 | hayu | detención |
-| heya | terrorismo |
-| heyabi | terrorista |
+| omahoxi | terrorismo |
+| omahoxibi | terrorista |
 | heye | narcotráfico, tráfico ilegal |
-| heyi | abuso |
+| hiya | abuso |
 | heyo | acoso |
-| heyu | ofensa |
-| heyuvi | ofender |
-| hoya | calumnia |
-| hoyavi | calumniar |
+| irbakuho | ofensa |
+| irbakuhovi | ofender |
+| ohekuho | calumnia |
+| ohekuhovi | calumniar |
 | hoye | difamación |
 | hoyevi | difamar |
-| hoyi | delito contra el honor |
+| kohihoxi | delito contra el honor |
 | hoyo | injuria |
 | huxa | organización criminal |
 | huxi | pandilla, banda (de criminales) |
 | huxu | cómplice |
 | huya | malversación de dinero público |
-| huye | lavado de dinero |
+| nameprebi | lavado de dinero |
 | huyi | delito financiero |
-| huyo | soborno |
-| huyovi | sobornar |
+| heriname | soborno |
+| herinamevi | sobornar |
 | huyu | evasión de impuestos |
 | huyuvi | evadir impuestos |
 
@@ -8241,17 +8241,17 @@
 
 | Palabra | Español |
 |---|---|
-| haga | derecho constitucional |
-| hage | derecho administrativo |
+| dabebamo | derecho constitucional |
+| mibebamo | derecho administrativo |
 | hagi | rama del derecho |
-| hago | derecho empresarial |
-| hagu | derecho civil |
-| hega | derecho penal |
-| hege | derecho tributario |
-| hegi | derecho laboral |
-| hego | derecho del consumidor |
-| hegu | derecho de familia |
-| hogi | derecho (ciencia de las leyes) |
+| vemibamo | derecho empresarial |
+| bitobamo | derecho civil |
+| hoxibamo | derecho penal |
+| novabamo | derecho tributario |
+| vimobamo | derecho laboral |
+| dopubamo | derecho del consumidor |
+| bolabamo | derecho de familia |
+| bamokeyi | derecho (ciencia de las leyes) |
 
 ## Razonamiento
 
@@ -8410,9 +8410,9 @@
 | Palabra | Español |
 |---|---|
 | hada | congreso |
-| hade | conferencia (reunión) |
+| ihinuso | conferencia (reunión) |
 | hadi | reunión |
-| hado | comisión |
+| vimonuso | comisión |
 | hadu | consulta |
 | haduvi | consultar |
 | hida | cumbre (reunión) |
@@ -9224,24 +9224,24 @@
 | Palabra | Español |
 |---|---|
 | hala | vigencia |
-| hale | prórroga |
-| halevi | prorrogar |
+| esotine | prórroga |
+| esotinevi | prorrogar |
 | hali | cláusula |
-| halo | incumplimiento de contrato |
+| uvikuse | incumplimiento de contrato |
 | halu | rescisión |
 | haluvi | rescindir |
-| hela | escritura de un inmueble |
+| disokopi | escritura de un inmueble |
 | hele | posesión |
-| heli | bien jurídico |
+| bamosi | bien jurídico |
 | helo | usufructo |
-| helu | embargo |
-| heluvi | embargar |
+| ukrikopi | embargo |
+| ukrikopivi | embargar |
 | hila | testamento |
 | hili | inventario de bienes |
-| hilo | partición de bienes |
-| hilovi | repartir bienes |
-| holi | indemnización |
-| holivi | indemnizar |
+| usodiso | partición de bienes |
+| usodisovi | repartir bienes |
+| irbaname | indemnización |
+| irbanamevi | indemnizar |
 | bime pa bito | derechos humanos |
 | bime pa mubu | ciudadanía |
 

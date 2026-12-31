@@ -66,12 +66,12 @@
 | ikoki | 日本語 |
 |---|---|
 | Bu ize: himu asi. | みんなが立ちます：裁判官が入ります。 |
-| Hiba homi hebu alu huye. | 検察官は被告を資金洗浄で起訴します。 |
-| Bamobi ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 |
+| Hiba homi himibi alu nameprebi. | 検察官は被告を資金洗浄で起訴します。 |
+| Bamobi ova himibi: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 |
-| Hobi ako kasi. | 鑑定人が書類を説明します。 |
-| Himu oki hevi: hebu gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 |
-| Hiba te havovi. | 検察官は控訴します。 |
+| Akebi ako kasi. | 鑑定人が書類を説明します。 |
+| Himu oki hamokuho: himibi gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 |
+| Hiba te egihamovi. | 検察官は控訴します。 |
 | Num gi oviho atu ita pa hayi. | 裁判が終わるまで、だれも有罪ではありません。 |
 | Bamo gi fi pu bu. | 法はだれにとっても等しいです。 |
 

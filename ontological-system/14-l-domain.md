@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -77,8 +77,8 @@ Links and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laba* adoption | *labe* legal guardianship | *labi* child custody |  | *labu* orphanhood |
-| **I** |  |  | *libi* humor |  |  |
+| **A** | *laba* adoption |  | *labi* child custody |  | *labu* orphanhood |
+| **I** |  |  | *libi* humor (being funny) |  |  |
 
 **Longer words:** *labavi* to adopt.
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.061b_
 | **O** | *bota* 女の子 |  | *boti* 女の人 | *boto* 男の子 | *botu* 子ども |
 | **U** |  | *bute* 男の人 | *buti* 赤ちゃん | *buto* 赤ちゃん（男の子） |  |
 
-**もっと長い単語：** *betaduse* ゆりかご、ベビーベッド、*betapema* おしゃぶり、*betaplavebi* ベビーシッター、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法典、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*buteprulo* 精液。
+**もっと長い単語：** *betaduse* ゆりかご、ベビーベッド、*betapema* おしゃぶり、*betaplavebi* ベビーシッター、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法、*bitobamokahe* 民法典、*bitonuso* 社会、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*buteprulo* 精液。
 
 ## B-K：病気と診断
 
@@ -100,7 +100,7 @@ _バージョン0.061b_
 | **I** | *bima* 功績 | *bime* 権利 | *bimi* 価値 | *bimo* 務め、義務 | *bimu* 平等 |
 | **U** | *buma* 良心 | *bume* 脚 | *bumi* 性格、人格 |  | *bumu* 尊厳 |
 
-**もっと長い単語：** *bamobi* 弁護士、*bamobivi* 弁護士として働く、*bimivi* 価値がある、*bumeplizo* ひざまずく、*bumeri* サギ、*bumevi* しゃがむ。
+**もっと長い単語：** *bamobi* 弁護士、*bamobivi* 弁護士として働く、*bamodiso* 国会、議会、*bamodisobi* 国会議員、*bamokeyi* 法学、*bamokeyibi* 法学者、*bamonesu* 法的責任、*bamosi* 法益、*bamotine* 法的な期限、*bimivi* 価値がある、*bumeplizo* ひざまずく、*bumeri* サギ、*bumevi* しゃがむ。
 
 ## B-G：体の細かい部分と気質
 
@@ -224,7 +224,7 @@ _バージョン0.061b_
 | **O** | *bola* 家族 | *bole* 継娘 | *boli* 息子 | *bolo* 孫息子 | *bolu* 継息子 |
 | **U** | *bula* 孫娘 | *bule* ひ孫（女の子） | *buli* 孫 | *bulo* 兄、弟 | *bulu* ひ孫（男の子） |
 
-**もっと長い単語：** *bulofi* 双子（の一人）。
+**もっと長い単語：** *bolabamo* 家族法、*bolidabe* 植民地、*bolidabevi* 植民地にする、*bulofi* 双子（の一人）。
 
 ## B-X：体の毛と髪
 

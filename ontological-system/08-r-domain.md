@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -123,7 +123,7 @@ Life and making.
 | **O** | *prova* natural selection | *prove* adaptation | *provi* heredity | *provo* mutation |  |
 | **U** | *pruva* kingdom (biology) | *pruve* horse | *pruvi* taxonomy | *pruvo* genus | *pruvu* subspecies |
 
-**Longer words:** *previvi* to transform, *provovi* to mutate, *pruveki* equine, *pruveta* mare, *pruvetu* foal, *pruveva* horseback riding, horse riding.
+**Longer words:** *previvi* to transform, *provovi* to mutate, *pruveki* equine, *pruveta* mare, *pruvetu* foal, *pruveva* horseback riding, horse riding, *pruvevupe* knight.
 
 ## R-R: Diseases
 

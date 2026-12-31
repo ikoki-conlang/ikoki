@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantity and feeling.
 | **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase | *nomu* customer, buyer |
 | **U** |  | *nume* to owe money | *numi* debt | *numo* to pay | *numu* debtor |
 
-**Longer words:** *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
+**Longer words:** *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
 
 ## N-G: Signal and network
 
@@ -121,7 +121,7 @@ Quantity and making.
 | **I** | *niva* inheritance | *nive* abundance, plenty | *nivi* stock, inventory |  | *nivu* null, void |
 | **O** | *nova* tax | *nove* donation | *novi* property | *novo* loan | *novu* rent |
 
-**Longer words:** *navevi* to finance, *nevovi* to haggle, to bargain, *nivavi* to inherit, *novakopi* sales receipt, *novevi* to donate, *novuvi* to rent.
+**Longer words:** *navevi* to finance, *nevovi* to haggle, to bargain, *nivavi* to inherit, *novabamo* tax law, *novakopi* sales receipt, *novevi* to donate, *novuvi* to rent.
 
 ## N-R: Relations between numbers
 

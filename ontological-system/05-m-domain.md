@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -49,12 +49,12 @@ Feeling and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maka* decree | *make* obligation | *maki* regulations | *mako* guideline | *maku* criterion |
-| **E** | *meka* authorization | *meke* approval | *meki* procedure | *meko* suspension | *meku* prohibition |
-| **I** | *mika* leadership | *mike* coordination | *miki* administration | *miko* supervision | *miku* subordination |
-| **O** |  |  | *moki* ideology |  |  |
+| **A** | *maka* decree |  | *maki* regulations, statute |  | *maku* criterion |
+| **E** |  | *meke* approval |  | *meko* suspension |  |
+| **I** | *mika* leadership |  | *miki* administration |  | *miku* subordination |
+| **U** |  |  | *muki* coordination |  |  |
 
-**Longer words:** *makivi* to regulate, *mikevi* to coordinate, *mikivi* to administer.
+**Longer words:** *makivi* to regulate, *mikivi* to administer, *mukivi* to coordinate.
 
 ## M-B: Government
 
@@ -62,13 +62,13 @@ Feeling and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* party (political) | *mabe* society | *mabi* sovereignty | *mabo* people (nation) |  |
-| **E** | *meba* parliament | *mebe* cabinet (government) | *mebi* politics | *mebo* council | *mebu* representative |
-| **I** | *miba* empire | *mibe* government | *mibi* republic | *mibo* city hall |  |
-| **O** | *moba* ruler, king | *mobe* alliance, union | *mobi* association | *mobo* labor union |  |
+| **A** | *maba* party (political) |  | *mabi* sovereignty | *mabo* people (nation) |  |
+| **E** |  | *mebe* cabinet (government) |  | *mebo* council |  |
+| **I** | *miba* empire | *mibe* government | *mibi* republic |  | *mibu* association |
+| **O** | *moba* ruler, king | *mobe* alliance, union |  | *mobo* labor union |  |
 | **U** |  |  | *mubi* participation |  | *mubu* citizen |
 
-**Longer words:** *mabohamo* trial by jury, *mabokeyi* sociology, *mabovido* bus, *mebuvi* to represent, *mibevi* to govern, *mobagimebi* chess player.
+**Longer words:** *mabohamo* trial by jury, *mabohuko* representative, *mabohukovi* to represent, *mabokeyi* sociology, *mabovido* bus, *mibebamo* administrative law, *mibediso* ministry, *mibedisobi* minister, *mibevi* to govern, *mibevimo* politics, *mibevoma* governor, *mobaboli* prince, princess, *mobagimebi* chess player, *mobahuko* authority.
 
 ## M-M: Way of thinking
 
@@ -96,12 +96,13 @@ Feeling and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *mava* power | *mave* authority |  |  | *mavu* submission |
-| **E** | *meva* responsibility |  | *mevi* discipline | *mevo* habit | *mevu* carelessness |
-| **I** | *miva* order | *mive* demand | *mivi* intention | *mivo* request | *mivu* suggestion |
-| **O** | *mova* dominion | *move* pressure | *movi* resistance | *movo* concession | *movu* surrender |
+| **A** | *mava* power |  | *mavi* dominion, mastery |  | *mavu* submission |
+| **E** |  |  |  | *mevo* habit |  |
+| **I** | *miva* order, command |  | *mivi* intention |  | *mivu* suggestion |
+| **O** |  | *move* pressure |  | *movo* concession |  |
+| **U** | *muva* demand |  | *muvi* resistance |  |  |
 
-**Longer words:** *mivavi* to command, *mivovi* to ask politely, *mivuvi* to suggest, *movevi* to pressure.
+**Longer words:** *mivavi* to command, *mivuvi* to suggest, *movevi* to pressure.
 
 ## M-R: Emotions
 
@@ -135,13 +136,11 @@ Feeling and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *mada* president | *made* governor | *madi* public office | *mado* mayor | *madu* city councilor |
-| **E** | *meda* senator | *mede* congressman | *medi* member of parliament | *medo* candidate | *medu* voter |
-| **I** | *mida* emperor | *mide* prince | *midi* noble | *mido* knight | *midu* servant |
-| **O** | *moda* ambassador | *mode* diplomat | *modi* police chief | *modo* messenger | *modu* spy |
-| **U** | *muda* kingdom | *mude* province | *mudi* region | *mudo* municipality | *mudu* district |
-
-**Longer words:** *modadi* embassy.
+| **A** | *mada* president |  | *madi* public office, position |  | *madu* city councilor |
+| **E** |  | *mede* congressman, deputy |  | *medo* candidate |  |
+| **I** | *mida* emperor |  | *midi* noble |  | *midu* servant, serf |
+| **O** |  | *mode* diplomat |  | *modo* messenger |  |
+| **U** | *muda* kingdom |  | *mudi* region |  | *mudu* district |
 
 ## M-L: Regimes
 
@@ -150,11 +149,11 @@ Feeling and links.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *mala* democracy |  | *mali* political regime |  | *malu* dictatorship |
-| **E** | *mela* independence | *mele* autonomy |  | *melo* dependence | *melu* colony |
-| **I** |  |  | *mili* strike |  |  |
-| **U** | *mula* rebellion |  | *muli* protest | *mulo* petition |  |
+| **E** |  | *mele* autonomy |  | *melo* dependence |  |
+| **I** | *mila* independence |  | *mili* strike |  |  |
+| **U** | *mula* rebellion |  | *muli* protest |  |  |
 
-**Longer words:** *malubi* dictator, *meluvi* to colonize, *mulibi* activist, *mulivi* to protest.
+**Longer words:** *malubi* dictator, *mulibi* activist, *mulivi* to protest.
 
 ## M-Y: Meditation
 

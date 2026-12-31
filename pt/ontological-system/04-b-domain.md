@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.061b_
+_Versão 0.062a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Pessoa e tempo.
 | **O** | *bota* menina, garota, senhorita |  | *boti* mulher, dama | *boto* menino, garoto | *botu* criança |
 | **U** |  | *bute* homem | *buti* bebê | *buto* bebê (menino) |  |
 
-**Palavras maiores:** *betaduse* berço, *betapema* chupeta, *betaplavebi* babá, *betari* cegonha, *betasi* fralda, *betavido* carrinho de bebê, *bitobamo* código civil, *bitosi* estátua, *botiberi* ginecologista, *botikime* feminismo, *botiri* sereia, *botuberi* pediatra, *botuboru* sarampo, *botudako* jardim de infância, pré-escola, *botuname* pensão alimentícia, *buteprulo* sêmen.
+**Palavras maiores:** *betaduse* berço, *betapema* chupeta, *betaplavebi* babá, *betari* cegonha, *betasi* fralda, *betavido* carrinho de bebê, *bitobamo* direito civil, *bitobamokahe* código civil, *bitonuso* sociedade, *bitosi* estátua, *botiberi* ginecologista, *botikime* feminismo, *botiri* sereia, *botuberi* pediatra, *botuboru* sarampo, *botudako* jardim de infância, pré-escola, *botuname* pensão alimentícia, *buteprulo* sêmen.
 
 ## B-K: Doença e diagnóstico
 
@@ -100,7 +100,7 @@ Pessoa e sentimento.
 | **I** | *bima* mérito | *bime* direito | *bimi* valor | *bimo* dever, o que se deve | *bimu* igualdade |
 | **U** | *buma* consciência | *bume* perna | *bumi* caráter |  | *bumu* dignidade |
 
-**Palavras maiores:** *bamobi* advogado, *bamobivi* advogar, *bimivi* valer, *bumeplizo* ajoelhar-se, *bumeri* garça, *bumevi* agachar-se.
+**Palavras maiores:** *bamobi* advogado, *bamobivi* advogar, *bamodiso* parlamento, *bamodisobi* parlamentar, *bamokeyi* direito, ciência das leis, *bamokeyibi* jurista, *bamonesu* responsabilidade legal, *bamosi* bem jurídico, *bamotine* prazo legal, *bimivi* valer, *bumeplizo* ajoelhar-se, *bumeri* garça, *bumevi* agachar-se.
 
 ## B-G: Detalhes do corpo e temperamento
 
@@ -224,7 +224,7 @@ Pessoa e vínculos.
 | **O** | *bola* família | *bole* enteada | *boli* filho | *bolo* neto | *bolu* enteado |
 | **U** | *bula* neta | *bule* bisneta | *buli* neta ou neto | *bulo* irmão | *bulu* bisneto |
 
-**Palavras maiores:** *bulofi* gêmeo, gêmea.
+**Palavras maiores:** *bolabamo* direito de família, *bolidabe* colônia, *bolidabevi* colonizar, *bulofi* gêmeo, gêmea.
 
 ## B-X: Pelos e cabelo
 

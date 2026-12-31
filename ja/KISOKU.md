@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.061b。パブリックドメイン（CC0）。
+バージョン0.062a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -203,7 +203,7 @@
 - 列の母。どの列も、同じ母の子を集めます。よく使う母は総称で、ほとんどがレンガです：*prado* 鳥、*prude* 魚、*protu* 昆虫。専門的な母は、いちばん代表的な子＋*-ki* です。K は知識で、「～の類」を表します：*prixe* 猫、*prixeki* ネコ科の動物。*preti* ねずみ、*pretiki* げっ歯類。その類の特徴から作ることもあります：*biya* 母乳、*biyaki* 哺乳類。*buge* 背骨、*bugeki* 脊椎動物。
 - 話の流れでもうわかっていれば、前の部分を省けます：*dosudi* は *dosu* になります。
 - 話の流れは単語を短くします。カラスの話なら、*base* だけで「くちばし」です。
-- 特別な名前のある「する人」には *bi* をつけます：*haxebi* 殺人犯、*sokubi* 映画監督、*odebi* 案内人。
+- 特別な名前のある「する人」には *bi* をつけます：*irahoxibi* 殺人犯、*sokubi* 映画監督、*odebi* 案内人。
 
 ### レンガと複合語
 
@@ -288,7 +288,7 @@
 - 変化の家族は、*ga* ～になる、*ge* ～のままでいる、*gi* ～です、*go* 変わる、*gu* ～でなくなるです。*Gi* はいちばんよく使う単語の一つなので、強い子音が一つだけです。
 - 動作の進み方：*pra* 始まる直前、*pre* 始まり、*pri* 進行中、*pro* 終わりかけ、*pru* 完了。
 - V は変えます：*ve* は動作を性質に、*vi* は文をほかの文の一部に、*vo* は集まりにします。
-- 空腹、のどのかわき、恐れは *kre*＋そのものです：*ba kre epibo*、おなかがすいています。うれしい、悲しい、金持ち、貧しいは型の性質です：*ba gi amiru*、私はうれしい；*urima* 悲しい、*anipu* お金持ちの、*upina* 貧しい。「国の」「世界の」「人間の」「社会の」は *pa*＋そのものです：*pa dabe、pa deba、pa bito、pa mabe*。
+- 空腹、のどのかわき、恐れは *kre*＋そのものです：*ba kre epibo*、おなかがすいています。うれしい、悲しい、金持ち、貧しいは型の性質です：*ba gi amiru*、私はうれしい；*urima* 悲しい、*anipu* お金持ちの、*upina* 貧しい。「国の」「世界の」「人間の」「社会の」は *pa*＋そのものです：*pa dabe、pa deba、pa bito、pa bitonuso*。
 
 #### 動作の前
 
@@ -324,7 +324,7 @@
 
 #### だれがしたか言わないとき
 
-- 受け身はありません。する人がいれば、その人が主語です：*made to tisevi diye*、知事が病院を開きました。いなければ *nim* を使います：*nim to aili ba*、私は雇われました。あとに残った状態は、*ve*＋動作か、性質で言います：*desi gi oviso*、ドアは閉まっています。
+- 受け身はありません。する人がいれば、その人が主語です：*mibevoma to tisevi diye*、知事が病院を開きました。いなければ *nim* を使います：*nim to aili ba*、私は雇われました。あとに残った状態は、*ve*＋動作か、性質で言います：*desi gi oviso*、ドアは閉まっています。
 
 #### 状態と性格
 
@@ -551,15 +551,15 @@
 ### M：意志
 
 - M は意志です：気持ち、力、政治。
-- **M-B**、政府、気持ち＋人。A：*maba* 政党、*mabe* 社会、*mabi* 主権、*mabo* 民。E：*meba* 国会、*mebe* 内閣、*mebi* 政治、*mebo* 評議会、*mebu* 代表者。I：*miba* 帝国、*mibe* 政府、*mibi* 共和国、*mibo* 市役所。O：*moba* 支配者、*mobe* 同盟、*mobi* 協会、*mobo* 労働組合。U：*mubi* 参加、*mubu* 市民。
-- **M-D**、役職と領地、気持ち＋場所。A 治める人、E 法を作る人、I 貴族、O 送られる人、U 領土。A：*mada* 大統領、*made* 知事、*madi* 公職、*mado* 市長、*madu* 市議会議員。E：*meda* 上院議員、*mede* 下院議員、*medi* 国会議員、*medo* 候補者、*medu* 有権者。I：*mida* 皇帝、*mide* 王子、*midi* 貴族、*mido* 騎士、*midu* 召使い。O：*moda* 大使、*mode* 外交官、*modi* 警察署長、*modo* 使者、*modu* スパイ。U：*muda* 王国、*mude* 県、*mudi* 地方、*mudo* 市町村、*mudu* 地区。
+- **M-B**、政府、気持ち＋人。A：*maba* 政党、*mabi* 主権、*mabo* 民。E：*mebe* 内閣、*mebo* 評議会。I：*miba* 帝国、*mibe* 政府、*mibi* 共和国、*mibu* 協会。O：*moba* 支配者、*mobe* 同盟、*mobo* 労働組合。U：*mubi* 参加、*mubu* 市民。
+- **M-D**、役職と領地、気持ち＋場所。A：*mada* 大統領、*madi* 公職、*madu* 市議会議員。E：*mede* 下院議員、*medo* 候補者。I：*mida* 皇帝、*midi* 貴族、*midu* 召使い。O：*mode* 外交官、*modo* 使者。U：*muda* 王国、*mudi* 地方、*mudu* 地区。
 - **M-G**、願い、気持ち＋リズム。A 欲求、E 体が求めるもの、I 意志。A：*maga* 情熱、*mage* 喜び、*magi* 欲望、*mago* 魅力、*magu* 好み。E：*megi* 必要、*megu* 吐き気。I：*miga* 野心、*mige* 関心、*migi* 意志。
-- **M-K**、規則と管理、気持ち＋知識。A 規則、E 許可、I 指導、O 思想。A：*maka* 法令、*make* 義務（契約などの）、*maki* 規則、*mako* 指針、*maku* 基準。E：*meka* 許可、*meke* 承認、*meki* 手続き、*meko* 停止、*meku* 禁止。I：*mika* 指導力、*mike* 調整、*miki* 管理、*miko* 監督、*miku* 従属。O：*moki* イデオロギー。
-- **M-L**、政治体制、気持ち＋つながり。A：*mala* 民主主義、*mali* 政治体制、*malu* 独裁。E：*mela* 独立、*mele* 自治、*melo* 依存、*melu* 植民地。I：*mili* ストライキ。U：*mula* 反乱、*muli* 抗議、*mulo* 嘆願書。
+- **M-K**、規則と管理、気持ち＋知識。A：*maka* 法令、*maki* 規則、*maku* 基準。E：*meke* 承認、*meko* 停止。I：*mika* 指導力、*miki* 管理、*miku* 従属。U：*muki* 調整。
+- **M-L**、政治体制、気持ち＋つながり。A：*mala* 民主主義、*mali* 政治体制、*malu* 独裁。E：*mele* 自治、*melo* 依存。I：*mila* 独立、*mili* ストライキ。U：*mula* 反乱、*muli* 抗議。
 - **M-R**、気持ち、気持ち＋命。A ほほえむこと、E 未来から過去へ、I 感情、U ほかの人から来る痛み。A：*mare* ほほえむ。E：*mera* 希望、*mere* 心配、*meru* 後悔。I：*mire* 魅惑、*miri* 感動。U：*muro* 失望、*muru* 孤独。
 - **M-S**、感情、気持ち＋形。A 気分、E 気持ち、I 感覚、O 緊張。A：*masi* 気分。E：*mesi* 感情。I：*misi* 感覚、*miso* 不快、*misu* 苦しむ。O：*mosi* 緊張、*moso* 不安。
 - **M-T**、任期、気持ち＋時間。A 再選から辞任へ、I 人づきあい。A：*mata* 再選、*mati* 任期、*matu* 辞任。I：*miti* 人づき合い。
-- **M-V**、力と意志、気持ち＋作ること。A 権力、E 規律、I 意図（命令から提案へ）、O 圧力。A：*mava* 権力、*mave* 権威、*mavu* 服従。E：*meva* 責任感、*mevi* 規律、*mevo* 習慣、*mevu* 不注意。I：*miva* 命令、*mive* 要求、*mivi* 意図、*mivo* 依頼、*mivu* 提案。O：*mova* 支配、*move* 圧力、*movi* 抵抗、*movo* 譲歩、*movu* 降伏。
+- **M-V**、力と意志、気持ち＋作ること。A：*mava* 権力、*mavi* 支配、*mavu* 服従。E：*mevo* 習慣。I：*miva* 命令、*mivi* 意図、*mivu* 提案。O：*move* 圧力、*movo* 譲歩。U：*muva* 要求、*muvi* 抵抗。
 - **M-Y**、瞑想、気持ち＋奥行き。A 状態、O 動作。A：*maya* 空想にふけること、*maye* 観想、*mayi* 瞑想、*mayo* 内省、*mayu* トランス状態。O：*moya* 空想にふける、*moye* じっと眺める、*moyi* 瞑想する、*moyo* 自分の内を見つめる、*moyu* トランス状態に入る。
 - **M-Z**、徳、気持ち＋高さ。A 自分を治めること、E 受け入れること、I 落ち着き、O 善と悪、U 練習。A：*maza* 自制、*maze* 節制、*mazi* 道徳的選択、*mazo* 衝動。E：*meza* 運命愛、*meze* 受け入れること、*mezi* 同意（哲学の）、*mezo* あきらめ、*mezu* 心の反抗。I：*miza* 不動心、*mizi* 情動、*mizo* 心の乱れ、*mizu* 苦悩。O：*moza* 善、*moze* 望ましいもの（ストア派）、*mozi* どちらでもないもの（ストア派）、*mozo* 望ましくないもの（ストア派）、*mozu* 悪（ストア派）。U：*muza* 逆境の予想（ストア派）、*muzi* 今への集中、*muzu* 良心の点検。
 
@@ -595,14 +595,14 @@
 - **V-B**、服の種類、作ること＋人。A：*vaba* ヘルメット、*vabe* 冠、*vabo* キャップ、*vabu* えり。E：*veba* マフラー、*vebe* そで、*vebo* ベルト、*vebu* 靴。I：*viba* コート、*vibe* 服、*vibo* エプロン、*vibu* ベスト。O：*voba* ワンピース、*vobi* ズボン、*vobo* 短パン、*vobu* 下着。U：*vuba* ブーツ、*vube* スニーカー、*vubi* サンダル、*vubo* 帽子、*vubu* 靴下。
 - **V-D**、旅行、作ること＋場所。A：*vada* ピストン、*vade* 旅、*vadi* 乗り物、*vadu* カヌー。E：*veda* 飛行機、*vede* 地下鉄、*vedi* 切符、*vedu* 路面電車。I：*vida* トラック、*vidi* 船舶、*vido* 車。O：*voda* 船、*vode* 潜水艦、*vodi* ボート、*vodo* オートバイ、*vodu* 自転車。U：*vuda* 空港、*vude* 港、*vudi* 路線、*vudo* 駅、*vudu* 停留所。
 - **V-F**、職務、作ること＋比較。A：*vafa* 部長、*vafe* 課長、*vafi* まとめ役、*vafo* 補佐、*vafu* 実習生。E：*vefa* パイロット、*vefe* 消防士、*vefi* 係員、*vefo* ウェイター、*vefu* 受付。I：*vifa* 銀行家、*vife* 実業家、*vifi* 仲介人、*vifu* 露天商。O：*vofa* 機長、*vofe* 運転手、*vofi* 乗客、*vofu* 密航者。U：*vufa* 取締役会。
-- **V-G**、軍隊、作ること＋リズム。行進。A：*vaga* ピストル、*vage* 大砲、*vagi* 兵器、*vago* 武器、*vagu* 弾薬。E：*vega* 爆発、*vege* 銃撃、*vegi* 一撃、*vego* パンチ、*vegu* 押すこと。I：*viga* 陸軍、*vige* 部隊、*vigi* 軍人、*vigo* 巡回、*vigu* 新兵。O：*voga* 爆弾、*voge* 少佐、*vogi* 階級（軍の）、*vogo* 中尉、*vogu* 軍曹。U：*vuga* 大佐。
+- **V-G**、軍隊、作ること＋リズム。行進。A：*vaga* ピストル、*vagi* 兵器、*vago* 武器、*vagu* 弾薬。E：*vege* 銃撃、*vego* パンチ。I：*viga* 陸軍、*vigi* 軍人、*vigu* 新兵。O：*voga* 爆弾、*voge* 少佐、*vogo* 中尉。U：*vuga* 大佐、*vugi* 一撃、*vugu* 軍曹。
 - **V-H**、上着・下着・水着、作ること＋話すこと。A：*vaha* ニット帽、*vahe* フード、*vahi* ハンカチ、*vaho* 瓶、*vahu* ベール。E：*veha* ブラウス、*vehe* Tシャツ、*vehi* 手袋、*veho* タンクトップ。I：*viha* ポンチョ、*vihe* ジャケット、*vihi* 防寒着、*viho* スウェット、*vihu* ショール。O：*voha* ブラジャー、*vohe* 経験、*voho* 男性用下着、*vohu* ショーツ（女性用下着）。U：*vuha* ワンピース水着、*vuhe* ビキニ、*vuhi* 水着、*vuhu* 水泳パンツ。
 - **V-K**、電気製品、作ること＋知識。A：*vaka* 冷蔵庫、*vake* ラジオ、*vaki* 家電、*vako* 電子レンジ、*vaku* ミキサー。E：*veka* 暖房器具、*veke* コンロ、*veki* 扇風機、*veko* 電気コード、*veku* エアコン。I：*vike* 電池、*viki* 機器、*viko* 電気、*viku* コンセント。O：*voka* アンテナ、*voke* 漁師、*voki* テレビ、*voko* カメラ、*voku* マイク。U：*vuka* プリンター、*vuke* モニター、*vuki* 周辺機器、*vuko* スピーカー、*vuku* ヘッドホン。
 - **V-L**、糸・宝石・かばん、作ること＋つながり。結ぶもの、飾るもの、運ぶもの。A：*vala* 荷物（旅行の）、*vale* 針、*vali* 包み、*valo* 買い物袋、*valu* 財布。E：*vela* ロープ、*vele* ひも、*veli* 宝石、*velo* 縫い糸、*velu* 糸くず。I：*vila* 首飾り、*vile* かばん、*vili* 腕輪、*vilu* イヤリング。O：*vola* スーツケース、*vole* リュックサック、*voli* 袋、*volo* ケース、*volu* 糸。U：*vula* ミシン、*vule* はさみ、*vuli* 指ぬき、*vulo* 指輪、*vulu* 小銭入れ。
 - **V-M**、仕事、作ること＋気持ち。A：*vama* 産業、*vami* 働く人、*vamu* フランチャイズ。E：*veme* 親方、*vemi* 会社、*vemo* 手伝い。I：*vima* 作品、*vimi* サービス、*vimo* 仕事、*vimu* 作業。O：*voma* 上司、*vome* 経営、*vomo* 一団、*vomu* パーティー（冒険の仲間）。U：*vuma* 熟練、*vume* チーム、*vumi* 職業、*vumu* 習い始め。
 - **V-N**、裁縫と布、作ること＋量。A：*vana* 刺しゅう、*vane* レース（布）、*vani* 縫い目、*vano* 継ぎ当て、*vanu* 破れ。E：*vena* ファスナー、*vene* バックル、*veni* 留め具、*veno* ボタン（服の）、*venu* ポケット。I：*vina* ジーンズ、*vine* ビロード、*vini* 型紙、*vino* リネン（麻）、*vinu* ニット生地。O：*vona* 襟ぐり、*vone* ピン、*voni* 布、*vonu* すそ。U：*vuna* 色鮮やかな、*vune* チェック柄、*vuni* 模様、*vuno* しま模様、*vunu* 水玉模様。
 - **V-P**、職業、作ること＋物質。ほかの人のために何かをする人。A：*vapa* 将軍、*vapi* 看護師、*vapu* 警備員。E：*vepe* 心理士、*vepi* 警察官、*vepo* 薬剤師。I：*vipa* 技術者、*vipu* 秘書。O：*vope* れんが職人、*vopo* 整備士。U：*vupa* 農家、*vupe* 兵士、*vupi* 羊飼い、*vupu* 清掃員。
-- **V-R**、栽培・戦い・危険、作ること＋命。A 土を耕すもの、O 戦い、U 危険。A：*vara* すき（農具）、*vare* かま（農具）、*varo* くま手、*varu* じょうろ。O：*vora* 戦闘、*vore* 攻撃（戦いの）、*vori* 戦い、*voro* 退却、*voru* 逃走。U：*vura* 破壊、*vure* 損害、*vuri* 危険、*vuro* 驚き、*vuru* 警報。
+- **V-R**、栽培・戦い・危険、作ること＋命。A：*vara* すき（農具）、*vare* かま（農具）、*vari* 戦い、*varo* くま手、*varu* じょうろ。E：*vera* 弓、*vere* やり、*veri* 武器（戦いの）、*vero* 剣、*veru* 短剣。I：*vira* 弓使い、*vire* やり使い、*viri* 戦士、*viro* 侍、*viru* 忍者。O：*vore* 攻撃（戦いの）、*voro* 退却。U：*vura* 破壊、*vuri* 危険、*vuru* 警報。
 - **V-R**、戦い。E は武器、I はそれを使う人で、遠くまで届くものから近いものへ：*vera* 弓と *vira* 弓使い、*vere* やりと *vire* やり使い、*veri* 武器（戦いの）と *viri* 戦士、*vero* 剣と *viro* 侍、*veru* 短剣と *viru* 忍者。
 - **V-S**、用具、作ること＋形。A：*vasa* トランク、*vase* バケツ、*vasi* カップ、*vaso* ナイフ、*vasu* 缶。E：*vesa* コップ、*vese* フライパン、*veso* やかん、*vesu* ティーポット。I：*visa* 大釜、*vise* 鍋、*visi* 物、*visu* 受け皿。O：*vosa* どんぶり、*vosi* 皿、*voso* 箸、*vosu* 機械。U：*vuso* 箱、*vusu* つまようじ。
 - **V-T**、車の部品、作ること＋時間。A：*vata* ボンネット、*vate* フロントガラス、*vati* 車体、*vatu* トランク（車の）。E：*veta* ヘッドライト、*vete* ウインカー、*veti* ダッシュボード、*veto* ハンドル、*vetu* クラクション。I：*vita* アクセル、*vite* ギア（車の）、*viti* 変速機、*vito* クラッチ、*vitu* ブレーキ。O：*vota* エンジン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフト。U：*vuta* 排気管、*vuti* 冷却装置、*vutu* ラジエーター。
@@ -664,20 +664,20 @@
 ### H：話すこと
 
 - H は話すことです：声、約束のことば、正義。
-- **H-B**、法廷で話す人、話すこと＋人。A 裁く人と記録する人、E 当事者、I 守る人と国のために訴える人、O くわしい人。A：*haba* 最高裁判事、*habe* 高裁判事、*habi* 裁判官、*habo* 裁判所書記官、*habu* 廷吏。E：*heba* 原告、*hebi* 当事者、*hebu* 被告。I：*hiba* 検察官、*hibi* 調停人、*hibu* 公選弁護人。O：*hoba* 法学者、*hobi* 鑑定人、*hobo* 公証人。
-- **H-D**、集まり、話すこと＋場所。A 大会から相談まで、I 会議。A：*hada* 大会、*hade* 講演会、*hadi* 会合、*hado* 委員会、*hadu* 相談。I：*hida* 首脳会談、*hidi* 会期。
+- **H-B**、法廷で話す人、話すこと＋人。A：*haba* 最高裁判事、*habi* 裁判官、*habu* 廷吏。I：*hiba* 検察官、*hibi* 調停人、*hibu* 公選弁護人。O：*hobo* 公証人。
+- **H-D**、集まり、話すこと＋場所。A：*hada* 大会、*hadi* 会合、*hadu* 相談。I：*hida* 首脳会談、*hidi* 会期。
 - **H-F**、どのくらい言い切るか、話すこと＋比較。A 確かさ、E 可能性、I 強調。A：*hafa* きっと、*hafi* もしかすると。E：*hefi* 可能性。I：*hifa* 主に、*hife* 特に、*hifi* ～さえ、*hifo* 単に、*hifu* ～すら（～ない）。
-- **H-G**、法律の分野、話すこと＋リズム。A 大きな分野、E 一人一人の生活の分野、O 法そのもの。A：*haga* 憲法（分野）、*hage* 行政法、*hagi* 法の分野、*hago* 商法、*hagu* 民法。E：*hega* 刑法、*hege* 税法、*hegi* 労働法、*hego* 消費者法、*hegu* 家族法。O：*hogi* 法学。
+- **H-G**、法律の分野、話すこと＋リズム。A：*hagi* 法の分野。
 - **H-K**、会話、話すこと＋知識。A：*haka* 尋問、*hake* アンケート。E：*heka* 論争、*heke* 対話、*heki* 会話、*heko* おしゃべり、*heku* ささやき。I：*hika* 叫び声、*hike* 質問、*hiku* つぶやき。O：*hoka* 雄弁術、*hoki* 話し方、*hoko* なまり、*hoku* スラング。U：*huki* 答え、*huko* 声。
-- **H-L**、契約と財産、話すこと＋つながり。A 契約、E 財産、I 相続、O 賠償。A：*hala* 有効（法的な）、*hale* 延長（期限の）、*hali* 条項、*halo* 契約違反、*halu* 契約の解除。E：*hela* 権利証（不動産）、*hele* 占有、*heli* 法益、*helo* 用益権、*helu* 差し押さえ。I：*hila* 遺言書、*hili* 財産目録、*hilo* 財産の分割。O：*holi* 賠償金。
-- **H-M**、裁き、話すこと＋気持ち。A：*hamo* 裁判所、*hamu* 弁護人。E：*hema* 無罪判決、*heme* 賠償、*hemu* 奴隷。I：*hima* 最高裁判所、*hime* 判決、*himi* 裁判、*himu* 判事。O：*homa* 刑務所、*home* 罰金、*homi* 告発する、*homu* 告発者。U：*huma* 拷問、*hume* 罰。
-- **H-N**、供述、話すこと＋量。A 宣言すること、E だれかについて言うこと、O 動作。A：*hana* 宣言、*hane* 主張、*hani* 表現、*hano* 言及、*hanu* 省略。E：*hena* 賛辞、*hene* 推薦、*heni* 評価、*heno* 苦情、*henu* 侮辱。O：*hona* 宣言する、*honi* 表現する、*hono* 言及する。
+- **H-L**、契約と財産、話すこと＋つながり。A：*hala* 有効（法的な）、*hali* 条項、*halu* 契約の解除。E：*hele* 占有、*helo* 用益権。I：*hila* 遺言書、*hili* 財産目録。
+- **H-M**、裁き、話すこと＋気持ち。A：*hamo* 裁判所、*hamu* 弁護人。E：*heme* 賠償、*hemu* 奴隷。I：*hima* 最高裁判所、*himi* 裁判、*himu* 判事。O：*homa* 刑務所、*home* 罰金、*homi* 告発する。U：*huma* 拷問、*humi* 罰。
+- **H-N**、供述、話すこと＋量。A：*hana* 宣言、*hani* 表現、*hanu* 省略。E：*hene* 推薦、*heno* 苦情。I：*hina* 評価。O：*hona* 宣言する、*honi* 表現する、*hono* 言及する。U：*hunu* 侮辱。
 - **H-R**、真実とうそ、話すこと＋命。A：*hari* 意見、*haru* 現実。E：*here* 事実、*heri* 秘密、*hero* うわさ、*heru* 思い違い。I：*hira* 証拠（決定的な）、*hire* 根拠、*hiri* 論拠、*hiro* 手がかり、*hiru* 当て推量。O：*hora* 訂正する、*hore* 正確さ、*hori* 結果、*horo* うっかりミス。U：*hura* 啓示、*hure* 告白、*huri* 事例、*huro* 変装、*huru* 詐欺。
 - **H-S**、文法、話すこと＋形。O 品詞。A、句読点：*hasa* 終止符、*hase* セミコロン、*hasu* コンマ。E：*hesa* 感嘆符、*hesi* 引用符、*hesu* 疑問符。O：*hosa* 動詞、*hose* 副詞、*hosi* 文法、*hoso* 形容詞、*hosu* 名詞。
-- **H-T**、刑罰と期限、話すこと＋時間。A：*hata* 終身刑、*hate* 刑罰、*hato* 仮釈放、*hatu* 社会奉仕。E：*heta* 時効にかからない、*hete* 閉鎖処遇（刑）、*heti* 法的な期限、*hetu* 時効。I：*hita* 未決勾留、*hiti* 一時拘束、*hitu* 現行犯。O：*hota* 恩赦（大赦）、*hote* 特赦、*hoti* 保釈金、*hoto* 人身保護令状。
-- **H-V**、裁判の流れ、話すこと＋作ること。A 段階、E 決定、I 証言、O 責任、U 結果。A：*hava* 訴状、*have* 答弁書、*havi* 公判、*havo* 控訴、*havu* 確定判決。E：*heva* 控訴審判決、*hevi* 司法判断、*hevo* 裁判所命令、*hevu* 差し止め命令。I：*hiva* 宣誓、*hivi* 証言、*hivu* 偽証。O：*hova* 故意、*hove* 未必の故意、*hovi* 法的責任、*hovo* 過失、*hovu* 不可抗力。U：*huva* 請求認容、*huvi* 和解（裁判の）、*huvu* 請求棄却。
-- **H-X**、犯罪、話すこと＋左右。法の反対側。A：*haxa* 虐殺、*haxe* 殺人、*haxi* 暴力、*haxo* 攻撃、*haxu* 脅し。E：*hexa* 誘拐、*hexe* 強盗、*hexo* 盗み、*hexu* 違反。I：*hixi* 容疑者。O：*hoxa* 犯罪者、*hoxi* 犯罪、*hoxo* 証人、*hoxu* 被害者。U：*huxa* 犯罪組織、*huxe* 泥棒、*huxi* ギャング、*huxu* 共犯者。
-- **H-Y**、事件、話すこと＋奥行き。A 段階、E 虐待、O 名誉への犯罪、U お金の犯罪。A：*haya* 起訴、*haye* 捜査、*hayi* 裁判、*hayo* 有罪判決、*hayu* 拘留。E：*heya* テロ、*heye* 密売、*heyi* 虐待、*heyo* 嫌がらせ、*heyu* 侮辱行為。I：*hiyi* 姿勢。O：*hoya* 中傷（犯罪をしたと偽ること）、*hoye* 名誉毀損、*hoyi* 名誉に対する罪、*hoyo* 侮辱罪。U：*huya* 公金横領、*huye* マネーロンダリング、*huyi* 金融犯罪、*huyo* わいろ、*huyu* 脱税。
+- **H-T**、刑罰と期限、話すこと＋時間。A：*hata* 終身刑、*hate* 刑罰、*hatu* 社会奉仕。E：*hete* 閉鎖処遇（刑）。I：*hita* 未決勾留、*hiti* 一時拘束、*hitu* 現行犯。O：*hote* 特赦、*hoto* 人身保護令状。
+- **H-V**、裁判の流れ、話すこと＋作ること。A：*hava* 訴状、*havi* 公判、*havu* 確定判決。E：*hevo* 裁判所命令。I：*hiva* 宣誓、*hivi* 証言、*hivu* 偽証。O：*hove* 未必の故意、*hovo* 過失。U：*huva* 請求認容、*huvi* 和解（裁判の）、*huvu* 請求棄却。
+- **H-X**、犯罪、話すこと＋左右。法の反対側。A：*haxa* 虐殺、*haxi* 暴力、*haxu* 脅し。E：*hexe* 強盗、*hexo* 盗み。I：*hixi* 容疑者。O：*hoxi* 犯罪、*hoxo* 証人。U：*huxa* 犯罪組織、*huxe* 泥棒、*huxi* ギャング、*huxu* 共犯者。
+- **H-Y**、事件、話すこと＋奥行き。A：*haya* 起訴、*hayi* 裁判、*hayu* 拘留。E：*heye* 密売、*heyo* 嫌がらせ。I：*hiya* 虐待、*hiyi* 姿勢。O：*hoye* 名誉毀損、*hoyo* 侮辱罪。U：*huya* 公金横領、*huyi* 金融犯罪、*huyu* 脱税。
 - **H-Z**、論理、話すこと＋高さ。A 出発点、E 推論、I 命題と総合と反対命題、O 筋が通ること、U 証明。A：*haza* 公理、*haze* 前提、*hazi* 命題、*hazo* 推論、*hazu* 系（数学）。E：*heza* 演繹、*hezi* 推論、*hezo* 類推、*hezu* 帰納。I：*hiza* 正（テーゼ）、*hizi* 合（ジンテーゼ）、*hizu* 反（アンチテーゼ）。O：*hoza* 一貫性、*hozi* 弁証法、*hozo* 逆説、*hozu* 詭弁。U：*huza* 定理、*huzi* 数学の証明、*huzu* 予想（数学）。
 
 ### N：量
@@ -709,7 +709,7 @@
 - **D-D**、建物の部分、場所＋場所。建てるもの。A：*dade* スラブ（床板）、*dadu* 鉄筋。E：*deda* 仕上げ工事、*dedi* 外装材、*dedo* しっくい、*dedu* モルタル。I：*didi* 配管、*didu* 下水道。O：*doda* 建設、*dode* 改修、*dodi* 工事現場、*dodu* 取り壊し。
 - **D-F**、森と国境と塔、場所＋比較。E：*defu* 塔。O：*dofa* 森。U：*dufo* 境目。
 - **D-G**、スポーツの場所、場所＋リズム。A：*daga* スタジアム、*dage* プール、*dagi* コート（競技の）、*dago* ジム。E：*dega* 屋根、*dege* 体育館、*degi* 錠、*dego* ドアノブ、*degu* ちょうつがい。I：*diga* かんぬき、*digi* 南京錠、*digu* 掛け金。O：*doga* ステンドグラス、*dogi* カーテン、*dogu* 天窓。U：*duga* 門。
-- **D-H**、公共の建物：法を作る・治める・守る・助ける所、場所＋話すこと。A：*daha* 上院、*dahe* 下院、*dahi* 議会。E：*deha* 省、*dehe* 局（役所の）、*dehi* 公的機関、*deho* 部、*dehu* 支所。I：*diha* 兵舎、*dihe* 警察署、*dihi* 詰所、*diho* 壁、*dihu* 独房。O：*dohe* 公証役場。U：*duha* 銀行、*duhe* 海、*duhu* 窓口。
+- **D-H**、公共の建物：法を作る・治める・守る・助ける所、場所＋話すこと。A：*daha* 上院、*dahi* 議会、*dahu* 下院。E：*dehe* 局（役所の）、*deho* 部。I：*diha* 兵舎、*dihi* 詰所、*diho* 壁、*dihu* 独房。O：*dohe* 公証役場、*doho* 支所。U：*duha* 銀行、*duhe* 海、*duhi* 公的機関、*duhu* 窓口。
 - **D-K**、学校：場所、場所＋知識。A：*daka* 大学、*dake* 単科大学、*dako* 学校、*daku* 保育園。I：*dika* キャンパス、*dike* 講堂、*diki* 研究室、*diko* スタジオ、*diku* ブース。
 - **D-L**、空間の中の位置、場所＋つながり。A：*dala* 頂上、*dale* 表面、*dali* 中間、*dalo* 土台、*dalu* 底。E：*dela* 側面、*deli* 位置、*delo* 付近。I：*dila* 環境、*dile* 地域、*dili* 場所、*dilo* すみ、*dilu* 正確な地点。O：*dola* 正面、*dolu* 裏。U：*dula* 距離。
 - **D-M**、住まいと宿、場所＋気持ち。A：*dama* 宮殿、*dame* ラウンジ、*dami* 住まい、*damo* アパート、*damu* 小屋。E：*deme* 宿屋、*demi* 宿泊、*demo* 避難所、*demu* ホテル。I：*dime* 浴室、*dimi* 室、*dimu* あばら屋。O：*doma* 広間、*domi* 城。U：*dumo* 部屋。
@@ -725,7 +725,7 @@
 ### L：つながり
 
 - L はつながりです：人間関係、コミュニケーション、聖なるもの。
-- **L-B**、保護と監督、つながり＋人。A だれがだれの世話をするか。A：*laba* 養子縁組、*labe* 後見、*labi* 親権、*labu* 孤児であること。I：*libi* おかしさ。
+- **L-B**、保護と監督、つながり＋人。A：*laba* 養子縁組、*labi* 親権、*labu* 孤児であること。I：*libi* おかしさ。
 - **L-D**、人の集まり、つながり＋場所。A：*lada* 連盟、*ladi* 団体、*ladu* 委員会（組織）。E：*lede* 人口、*ledo* 部族。I：*lida* 国民、*lidi* 住民、*lidu* その土地生まれの人。O：*lode* 集団の、*lodo* 共同体。U：*luda* 所有者、*ludi* 住人、*ludu* 難民。
 - **L-G**、お祝い、つながり＋リズム。A：*laga* クリスマス、*lagi* 祝祭日の行事、*lagu* 死者の日。E：*lege* 卒業式、*lego* 別れの会。I：*liga* 休暇、*ligi* 祝日、*ligu* あいさつ。O：*loge* 洗礼、*logo* お悔やみ。U：*luga* おめでとう、*lugi* 式、*lugu* 葬式。
 - **L-H**、コミュニケーション、つながり＋話すこと。公のものから個人のものへ。A メディア、E 発表、I 評判、O 聞くこと。A：*laha* 報道機関、*lahe* チャンネル、*lahi* 通信、*laho* インタビュー、*lahu* ことづて。E：*leha* 演説、*lehe* 講演、*lehi* 発表、*leho* 広告、*lehu* 標語。I：*liha* 名声、*lihe* 人気、*lihi* 評判、*liho* 批判、*lihu* スキャンダル。O：*loha* 観衆、*lohe* 客席の観客、*lohi* ファン、*loho* 聞き手。
@@ -773,6 +773,7 @@
 
 - 専門医は、体の部分＋*beri* です：*badeberi* 心臓の専門医、*biyoberi* 神経内科医。
 - 健康の単語は続き物で、始めが体の部分を言います。病気 *beha*：*badobeha* 扁桃炎、*puzebeha* 気管支炎、*bodabeha* 胃炎。急な打撃 *toli*（稲妻）：*bosatoli* 脳卒中、*boyitoli* 筋肉のけいれん、*bayotoli* 骨折。画像の検査 *sike*（写真）：*bayosike* レントゲン、*besusike* CT検査。
+- 司法と政府の単語は続き物で、終わりが種類を言います。法の分野は *bamo* 法律：*hoxibamo* 刑法、*vimobamo* 労働法、*novabamo* 税法。犯罪は *hoxi*：*irahoxi* 殺人、*ukrihoxi* 誘拐、*omahoxi* テロ。上に立つ人は *moba* 統治者と *voma* 長：*dobimoba* 市長、*mibevoma* 知事、*vepivoma* 警察署長。裁判所の書類と言葉：*hamokopi* 控訴審判決、*hatekuho* 判決、*imokopi* 許可。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
@@ -882,10 +883,10 @@
 
 ### 法律
 
-- 法の分野の *haga* から *hagu* は、公から私へ進みます。*hega* から *hegu* は、国の力から家族の内側へ進みます。
-- H-V の O の列は、意図の強さの順です：*hova* 故意、*hove* 未必の故意、*hovo* 過失、*hovu* 不可抗力。
+- 法の分野の *dabebamo* から *bitobamo* は、公から私へ進みます。*hoxibamo* から *bolabamo* は、国の力から家族の内側へ進みます。
+- H-V の O の列は、意図の強さの順です：*imihoxi* 故意、*hove* 未必の故意、*hovo* 過失、*igitoli* 不可抗力。
 - 訴える人（*hiba* 検察官）と守る人（*hibu* 公設弁護人）の間で、中心は仲立ちをする人 *hibi* です。
-- 名誉への犯罪は、法律の順です：*hoya* 中傷（犯罪をしたと偽ること）、*hoye* 名誉毀損、*hoyo* 侮辱罪。
+- 名誉への犯罪は、法律の順です：*ohekuho* 中傷（犯罪をしたと偽ること）、*hoye* 名誉毀損、*hoyo* 侮辱罪。
 
 ### 哲学
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Making and matter.
 | **O** |  | *vope* bricklayer |  | *vopo* mechanic |  |
 | **U** | *vupa* farmer | *vupe* soldier | *vupi* shepherd |  | *vupu* cleaner, janitor |
 
-**Longer words:** *vapivi* to nurse, nursing, *vepikopi* police report, *vipahi* engineering, *vopeba* foreman, *vopohi* mechanics, *vupeba* veteran, *vupevoma* captain.
+**Longer words:** *vapivi* to nurse, nursing, *vepidiso* police station, *vepikiyo* inquiry (police), *vepikopi* police report, *vepivoma* police chief, delegate, *vipahi* engineering, *vopeba* foreman, *vopohi* mechanics, *vupeba* veteran, *vupedosa* military rank, *vupenuso* troop, *vupevoma* captain.
 
 ## V-T: Car parts
 
@@ -102,7 +102,7 @@ Making and feeling.
 | **O** | *voma* boss | *vome* management |  | *vomo* crew, class | *vomu* party (group of adventurers) |
 | **U** | *vuma* mastery | *vume* team | *vumi* profession, trade |  | *vumu* learning |
 
-**Longer words:** *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vimivi* to serve, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimoplikebi* apprentice, *vumeda* guild, *vumegube* relay race, relay.
+**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimonuso* commission, *vimoplikebi* apprentice, *vumeda* guild, *vumegube* relay race, relay.
 
 ## V-G: Military
 
@@ -110,13 +110,13 @@ Making and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaga* pistol, gun | *vage* cannon | *vagi* weaponry | *vago* weapon | *vagu* ammunition |
-| **E** | *vega* explosion | *vege* gunshot | *vegi* blow, coup | *vego* punch | *vegu* shove |
-| **I** | *viga* army | *vige* troop | *vigi* military | *vigo* patrol | *vigu* recruit |
-| **O** | *voga* bomb | *voge* major (military) | *vogi* military rank | *vogo* lieutenant | *vogu* sergeant |
-| **U** | *vuga* colonel |  |  |  |  |
+| **A** | *vaga* pistol, gun |  | *vagi* weaponry | *vago* weapon | *vagu* ammunition |
+| **E** |  | *vege* gunshot |  | *vego* punch |  |
+| **I** | *viga* army |  | *vigi* military |  | *vigu* recruit |
+| **O** | *voga* bomb | *voge* major (military) |  | *vogo* lieutenant |  |
+| **U** | *vuga* colonel |  | *vugi* blow, coup |  | *vugu* sergeant |
 
-**Longer words:** *vagasu* trigger (of a gun), *vegavi* to explode, *vegevi* to shoot, *vogasa* missile.
+**Longer words:** *vagasu* trigger (of a gun), *vagosa* cannon, *vagotona* battle, *vegevi* to shoot, *vogasa* missile, *vogati* explosion, *vogavi* to explode.
 
 ## V-V: Tools
 
@@ -138,13 +138,13 @@ Making and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vara* plow | *vare* sickle |  | *varo* rake | *varu* watering can |
+| **A** | *vara* plow | *vare* sickle, scythe | *vari* fight, struggle, wrestling | *varo* rake | *varu* watering can |
 | **E** | *vera* bow (weapon) | *vere* spear | *veri* combat weapon | *vero* sword | *veru* dagger |
-| **I** | *vira* archer | *vire* spear fighter | *viri* warrior | *viro* samurai | *viru* ninja |
-| **O** | *vora* battle | *vore* attack | *vori* fight | *voro* retreat | *voru* escape |
-| **U** | *vura* destruction | *vure* damage | *vuri* risk | *vuro* fright | *vuru* alarm |
+| **I** | *vira* archer | *vire* spear fighter | *viri* warrior | *viro* samurai, sword fighter | *viru* ninja, assassin |
+| **O** |  | *vore* attack |  | *voro* retreat |  |
+| **U** | *vura* destruction |  | *vuri* risk |  | *vuru* alarm |
 
-**Longer words:** *varusa* water hose, *varuvi* to water, *veravi* to shoot a bow, archery, *verovi* to fence, fencing, *voribi* fighter, *vurovi* to scare, *vuruvi* to alert.
+**Longer words:** *varibi* fighter, *variti* duel, *varusa* water hose, *varuvi* to water, *veravi* to shoot a bow, archery, *verovi* to fence, fencing, *vuruvi* to alert.
 
 ## V-S: Utensils
 

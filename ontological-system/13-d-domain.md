@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Place and matter.
 | **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* market, fair |
 | **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapusi* stand, *dipebi* baker, *dipubi* butcher, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopusi* establishment, *dupabi* pastry chef, *dupebi* manufacturer, maker.
+**Longer words:** *dapusi* stand, *dipebi* baker, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopusi* establishment, *dupabi* pastry chef, *dupebi* manufacturer, maker.
 
 ## D-K: School: the places
 
@@ -89,7 +89,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebeha* epidemic, *dabegeru* national anthem, anthem, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -166,7 +166,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -174,13 +174,13 @@ Place and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daha* senate | *dahe* chamber (of deputies) | *dahi* assembly |  |  |
-| **E** | *deha* ministry | *dehe* secretariat | *dehi* institution, public agency | *deho* department | *dehu* agency |
-| **I** | *diha* barracks | *dihe* police station | *dihi* station, post | *diho* wall | *dihu* cell (prison) |
-| **O** |  | *dohe* notary's office |  |  |  |
-| **U** | *duha* bank | *duhe* sea |  |  | *duhu* counter, ticket window |
+| **A** | *daha* senate |  | *dahi* assembly |  | *dahu* chamber (of deputies) |
+| **E** |  | *dehe* secretariat |  | *deho* department |  |
+| **I** | *diha* barracks |  | *dihi* station, post | *diho* wall | *dihu* cell (prison) |
+| **O** |  | *dohe* notary's office |  | *doho* agency |  |
+| **U** | *duha* bank | *duhe* sea | *duhi* institution, public agency |  | *duhu* counter, ticket window |
 
-**Longer words:** *dehabi* minister, *dehisi* institute, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhepabe* surfboard, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise.
+**Longer words:** *dahabi* senator, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhepabe* surfboard, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise, *duhisi* institute.
 
 ## D-N: Completeness
 

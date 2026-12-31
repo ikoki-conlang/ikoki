@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Persona y tiempo.
 | **O** | *bota* niña, chica |  | *boti* mujer, dama | *boto* niño, chico | *botu* niño o niña |
 | **U** |  | *bute* hombre | *buti* bebé | *buto* bebé (niño) |  |
 
-**Palabras más largas:** *betaduse* cuna, *betapema* chupete, *betaplavebi* niñera, *betari* cigüeña, *betasi* pañal, *betavido* cochecito de bebé, *bitobamo* código civil, *bitosi* estatua, *botiberi* ginecólogo, *botikime* feminismo, *botiri* sirena, *botuberi* pediatra, *botuboru* sarampión, *botudako* jardín de infantes, preescolar, *botuname* pensión alimenticia, *buteprulo* semen.
+**Palabras más largas:** *betaduse* cuna, *betapema* chupete, *betaplavebi* niñera, *betari* cigüeña, *betasi* pañal, *betavido* cochecito de bebé, *bitobamo* derecho civil, *bitobamokahe* código civil, *bitonuso* sociedad, *bitosi* estatua, *botiberi* ginecólogo, *botikime* feminismo, *botiri* sirena, *botuberi* pediatra, *botuboru* sarampión, *botudako* jardín de infantes, preescolar, *botuname* pensión alimenticia, *buteprulo* semen.
 
 ## B-K: Enfermedad y diagnóstico
 
@@ -100,7 +100,7 @@ Persona y sentimiento.
 | **I** | *bima* mérito | *bime* derecho | *bimi* valor | *bimo* deber (lo que se debe) | *bimu* igualdad |
 | **U** | *buma* conciencia | *bume* pierna | *bumi* carácter moral |  | *bumu* dignidad |
 
-**Palabras más largas:** *bamobi* abogado, *bamobivi* ejercer la abogacía, *bimivi* valer, *bumeplizo* arrodillarse, *bumeri* garza, *bumevi* agacharse, ponerse en cuclillas.
+**Palabras más largas:** *bamobi* abogado, *bamobivi* ejercer la abogacía, *bamodiso* parlamento, *bamodisobi* parlamentario, *bamokeyi* derecho (ciencia de las leyes), *bamokeyibi* jurista, *bamonesu* responsabilidad legal, *bamosi* bien jurídico, *bamotine* plazo legal, *bimivi* valer, *bumeplizo* arrodillarse, *bumeri* garza, *bumevi* agacharse, ponerse en cuclillas.
 
 ## B-G: Detalles del cuerpo y temperamento
 
@@ -224,7 +224,7 @@ Persona y vínculos.
 | **O** | *bola* familia | *bole* hijastra | *boli* hijo | *bolo* nieto | *bolu* hijastro |
 | **U** | *bula* nieta | *bule* bisnieta | *buli* nieta o nieto | *bulo* hermano | *bulu* bisnieto |
 
-**Palabras más largas:** *bulofi* gemelo, gemela.
+**Palabras más largas:** *bolabamo* derecho de familia, *bolidabe* colonia, *bolidabevi* colonizar, *bulofi* gemelo, gemela.
 
 ## B-X: Vello y cabello
 

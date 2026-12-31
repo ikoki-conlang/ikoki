@@ -4,6 +4,15 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.062a (dezembro de 2026)
+
+Governo, justiça e forças armadas estão em ordem.
+
+- **140 compostas novas:** *dobimoba* prefeito, *dahabi* senador, *mabohuko* representante.
+- **Séries que dá para adivinhar:** os ramos do direito terminam em *bamo* (*hoxibamo* direito penal, *vimobamo* direito do trabalho), e os crimes em *hoxi* (*irahoxi* assassinato, *ukrihoxi* sequestro).
+- **Fáceis de lembrar:** *heribosi* espião, *nameprebi* lavagem de dinheiro, *ikahoxi* anistia.
+- **24 palavras curtas e expressões** também mudaram, como *vari* luta, *dahu* câmara, *humi* castigo.
+
 ## 0.061b (dezembro de 2026)
 
 - **Assuntos em ordem.** 283 palavras foram para o assunto a que realmente pertencem: abacate estava em laticínios, barata em luz e mula em bolsas.

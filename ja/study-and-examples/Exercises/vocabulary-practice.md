@@ -11,9 +11,9 @@
 3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
 4. *pona* 大きな山（物の）、*pone* 山積み、*poni* 積み重ね、**?**、*ponu* ひとにぎり
 5. *vefa* パイロット、**?**、*vefi* 係員、*vefo* ウェイター、*vefu* 受付
-6. *muda* 王国、*mude* 県、*mudi* 地方、**?**、*mudu* 地区
+6. *muda* 王国、*dabedela* 県、*mudi* 地方、**?**、*mudu* 地区
 7. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
-8. *deha* 省、*dehe* 局（役所の）、*dehi* 公的機関、**?**、*dehu* 支所
+8. *mibediso* 省、*dehe* 局（役所の）、*duhi* 公的機関、**?**、*doho* 支所
 
 <details><summary>答え</summary>
 
@@ -22,7 +22,7 @@
 3. *prafo*、調味料
 4. *pono*、小さな山（物の）
 5. *vefe*、消防士
-6. *mudo*、市町村
+6. *dobipedi*、市町村
 7. *sufe*、薄紫
 8. *deho*、部
 

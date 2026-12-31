@@ -108,7 +108,7 @@
 | Uku vepi ake ka to avu da? | ¿La policía sabe quién hizo esto? |
 | Hixi iri, lo nu hira. | Existe un sospechoso, pero ninguna prueba. |
 | La bito vi to gi odo? | ¿Y las personas que estaban allá? |
-| Num kre bura. Da to gi ufu uno vuro. | Nadie está herido. Fue solo un susto. |
+| Num kre bura. Da to gi ufu uno omatoli. | Nadie está herido. Fue solo un susto. |
 | Bam hari gi da: ne koha gi hero. | Mi opinión es esta: muchas noticias son rumores. |
 | Ha. Ogi hira, uta ahu. | Sí. Espera la prueba, después cree. |
 
@@ -408,8 +408,8 @@
 
 | ikoki | Español |
 |---|---|
-| Hexabi to odi. | El secuestrador huyó. |
-| La hexabu? | ¿Y el rehén? |
+| Ukrihoxibi to odi. | El secuestrador huyó. |
+| La ukribito? | ¿Y el rehén? |
 | Bi gi olivo la abiru. | Está libre y sano. |
 | Vepi hixivi disodelabi. | La policía sospecha del vecino. |
 | Bi to aixo, la to vonivi homasi. | Obedeció y se puso las esposas. |

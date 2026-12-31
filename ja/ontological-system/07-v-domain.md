@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.061b_
 | **O** |  | *vope* れんが職人、建設作業員 |  | *vopo* 整備士 |  |
 | **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い |  | *vupu* 清掃員 |
 
-**もっと長い単語：** *vapivi* 看護する、看護、*vepikopi* 被害届、*vipahi* 工学、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupevoma* 大尉。
+**もっと長い単語：** *vapivi* 看護する、看護、*vepidiso* 警察署、*vepikiyo* 捜査、*vepikopi* 被害届、*vepivoma* 警察署長、代表者、*vipahi* 工学、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupedosa* 階級（軍の）、*vupenuso* 部隊、*vupevoma* 大尉。
 
 ## V-T：車の部品
 
@@ -102,7 +102,7 @@ _バージョン0.061b_
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimoplikebi* 見習い、*vumeda* ギルド、*vumegube* リレー。
+**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 
@@ -110,13 +110,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaga* ピストル、銃 | *vage* 大砲 | *vagi* 兵器 | *vago* 武器 | *vagu* 弾薬 |
-| **E** | *vega* 爆発 | *vege* 銃撃、発砲 | *vegi* 一撃、打撃 | *vego* パンチ | *vegu* 押すこと、突き飛ばし |
-| **I** | *viga* 陸軍 | *vige* 部隊 | *vigi* 軍人、軍の | *vigo* 巡回、パトロール | *vigu* 新兵 |
-| **O** | *voga* 爆弾 | *voge* 少佐 | *vogi* 階級（軍の） | *vogo* 中尉 | *vogu* 軍曹 |
-| **U** | *vuga* 大佐 |  |  |  |  |
+| **A** | *vaga* ピストル、銃 |  | *vagi* 兵器 | *vago* 武器 | *vagu* 弾薬 |
+| **E** |  | *vege* 銃撃、発砲 |  | *vego* パンチ |  |
+| **I** | *viga* 陸軍 |  | *vigi* 軍人、軍の |  | *vigu* 新兵 |
+| **O** | *voga* 爆弾 | *voge* 少佐 |  | *vogo* 中尉 |  |
+| **U** | *vuga* 大佐 |  | *vugi* 一撃、打撃 |  | *vugu* 軍曹 |
 
-**もっと長い単語：** *vagasu* 引き金、*vegavi* 爆発する、*vegevi* 撃つ、*vogasa* ミサイル。
+**もっと長い単語：** *vagasu* 引き金、*vagosa* 大砲、*vagotona* 戦闘、*vegevi* 撃つ、*vogasa* ミサイル、*vogati* 爆発、*vogavi* 爆発する。
 
 ## V-V：道具
 
@@ -138,13 +138,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vara* すき（農具） | *vare* かま（農具） |  | *varo* くま手 | *varu* じょうろ |
-| **E** | *vera* 弓 | *vere* やり | *veri* 武器（戦いの） | *vero* 剣 | *veru* 短剣 |
-| **I** | *vira* 弓使い | *vire* やり使い | *viri* 戦士 | *viro* 侍 | *viru* 忍者 |
-| **O** | *vora* 戦闘 | *vore* 攻撃（戦いの） | *vori* 戦い | *voro* 退却 | *voru* 逃走 |
-| **U** | *vura* 破壊 | *vure* 損害 | *vuri* 危険 | *vuro* 驚き | *vuru* 警報 |
+| **A** | *vara* すき（農具） | *vare* かま（農具） | *vari* 戦い、けんか | *varo* くま手 | *varu* じょうろ |
+| **E** | *vera* 弓 | *vere* やり | *veri* 武器（戦いの） | *vero* 剣、刀 | *veru* 短剣 |
+| **I** | *vira* 弓使い | *vire* やり使い | *viri* 戦士 | *viro* 侍、剣士 | *viru* 忍者 |
+| **O** |  | *vore* 攻撃（戦いの） |  | *voro* 退却 |  |
+| **U** | *vura* 破壊 |  | *vuri* 危険、リスク |  | *vuru* 警報 |
 
-**もっと長い単語：** *varusa* ホース、*varuvi* 水をやる、*veravi* 弓を射る、アーチェリー、*verovi* フェンシングをする、フェンシング、*voribi* 戦う人、*vurovi* おどかす、*vuruvi* 警告する。
+**もっと長い単語：** *varibi* 戦う人、闘士、*variti* 決闘、*varusa* ホース、*varuvi* 水をやる、*veravi* 弓を射る、アーチェリー、*verovi* フェンシングをする、フェンシング、*vuruvi* 警告する。
 
 ## V-S：用具
 

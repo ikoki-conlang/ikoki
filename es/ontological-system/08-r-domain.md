@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -123,7 +123,7 @@ Vida y hacer.
 | **O** | *prova* selección natural | *prove* adaptación | *provi* herencia genética | *provo* mutación |  |
 | **U** | *pruva* reino biológico | *pruve* caballo | *pruvi* taxonomía | *pruvo* género biológico | *pruvu* subespecie |
 
-**Palabras más largas:** *previvi* transformar, *provovi* mutar, *pruveki* equino, *pruveta* yegua, *pruvetu* potro, *pruveva* equitación.
+**Palabras más largas:** *previvi* transformar, *provovi* mutar, *pruveki* equino, *pruveta* yegua, *pruvetu* potro, *pruveva* equitación, *pruvevupe* caballero.
 
 ## R-R: Enfermedades
 

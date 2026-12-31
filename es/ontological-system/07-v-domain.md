@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Hacer y materia.
 | **O** |  | *vope* albañil |  | *vopo* mecánico |  |
 | **U** | *vupa* hacendado | *vupe* soldado | *vupi* pastor (de ovejas) |  | *vupu* limpiador, personal de limpieza |
 
-**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepikopi* denuncia policial, *vipahi* ingeniería, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupevoma* capitán.
+**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepidiso* comisaría, *vepikiyo* investigación policial, *vepikopi* denuncia policial, *vepivoma* comisario, *vipahi* ingeniería, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupedosa* rango militar, *vupenuso* tropa, *vupevoma* capitán.
 
 ## V-T: Partes del auto
 
@@ -102,7 +102,7 @@ Hacer y sentimiento.
 | **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla | *vomu* grupo de aventura |
 | **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio |  | *vumu* aprendizaje |
 
-**Palabras más largas:** *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimoplikebi* aprendiz, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
+**Palabras más largas:** *vemibamo* derecho empresarial, *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimobamo* derecho laboral, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimonuso* comisión, *vimoplikebi* aprendiz, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
 
 ## V-G: Militar
 
@@ -110,13 +110,13 @@ Hacer y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaga* pistola | *vage* cañón (arma) | *vagi* armamento | *vago* arma | *vagu* munición |
-| **E** | *vega* explosión | *vege* tiro, disparo | *vegi* golpe | *vego* puñetazo | *vegu* empujón |
-| **I** | *viga* ejército | *vige* tropa | *vigi* militar | *vigo* patrulla | *vigu* recluta |
-| **O** | *voga* bomba | *voge* mayor (militar) | *vogi* rango militar | *vogo* teniente | *vogu* sargento |
-| **U** | *vuga* coronel |  |  |  |  |
+| **A** | *vaga* pistola |  | *vagi* armamento | *vago* arma | *vagu* munición |
+| **E** |  | *vege* tiro, disparo |  | *vego* puñetazo |  |
+| **I** | *viga* ejército |  | *vigi* militar |  | *vigu* recluta |
+| **O** | *voga* bomba | *voge* mayor (militar) |  | *vogo* teniente |  |
+| **U** | *vuga* coronel |  | *vugi* golpe |  | *vugu* sargento |
 
-**Palabras más largas:** *vagasu* gatillo (de arma), *vegavi* explotar, *vegevi* disparar, *vogasa* misil.
+**Palabras más largas:** *vagasu* gatillo (de arma), *vagosa* cañón (arma), *vagotona* batalla, *vegevi* disparar, *vogasa* misil, *vogati* explosión, *vogavi* explotar.
 
 ## V-V: Herramientas
 
@@ -138,13 +138,13 @@ Hacer y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vara* arado | *vare* hoz |  | *varo* rastrillo | *varu* regadera (de jardín) |
+| **A** | *vara* arado | *vare* hoz | *vari* lucha, pelea | *varo* rastrillo | *varu* regadera (de jardín) |
 | **E** | *vera* arco (de flechas) | *vere* lanza | *veri* arma de combate | *vero* espada | *veru* daga |
-| **I** | *vira* arquero, arquera | *vire* lancero | *viri* guerrero, guerrera | *viro* samurái | *viru* ninja |
-| **O** | *vora* batalla | *vore* ataque | *vori* lucha | *voro* repliegue, retirada | *voru* fuga |
-| **U** | *vura* destrucción | *vure* daño | *vuri* riesgo | *vuro* susto | *vuru* alarma |
+| **I** | *vira* arquero, arquera | *vire* lancero | *viri* guerrero, guerrera | *viro* samurái, espadachín | *viru* ninja, asesino de las sombras |
+| **O** |  | *vore* ataque |  | *voro* repliegue, retirada |  |
+| **U** | *vura* destrucción |  | *vuri* riesgo |  | *vuru* alarma |
 
-**Palabras más largas:** *varusa* manguera, *varuvi* regar, *veravi* tirar con arco, tiro con arco, *verovi* esgrimir, esgrima, *voribi* luchador, *vurovi* asustar, *vuruvi* alertar.
+**Palabras más largas:** *varibi* luchador, *variti* duelo (combate), *varusa* manguera, *varuvi* regar, *veravi* tirar con arco, tiro con arco, *verovi* esgrimir, esgrima, *vuruvi* alertar.
 
 ## V-S: Utensilios
 

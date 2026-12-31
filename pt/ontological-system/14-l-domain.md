@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.061b_
+_Versão 0.062a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -77,7 +77,7 @@ Vínculos e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laba* adoção | *labe* tutela | *labi* guarda de criança |  | *labu* orfandade |
+| **A** | *laba* adoção |  | *labi* guarda de criança |  | *labu* orfandade |
 | **I** |  |  | *libi* graça |  |  |
 
 **Palavras maiores:** *labavi* adotar.

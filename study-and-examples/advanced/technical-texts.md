@@ -66,12 +66,12 @@
 | Ikoki | English |
 |---|---|
 | Bu ize: himu asi. | Everyone stands up: the judge comes in. |
-| Hiba homi hebu alu huye. | The prosecutor accuses the defendant of money laundering. |
-| Bamobi ova hebu: nu hira iri. | The lawyer defends the defendant: there is no proof. |
+| Hiba homi himibi alu nameprebi. | The prosecutor accuses the defendant of money laundering. |
+| Bamobi ova himibi: nu hira iri. | The lawyer defends the defendant: there is no proof. |
 | Hoxo hivavi eho. | The witness swears to tell the truth. |
-| Hobi ako kasi. | The expert explains the document. |
-| Himu oki hevi: hebu gi ohivo. | The judge reads the ruling: the defendant is innocent. |
-| Hiba te havovi. | The prosecutor is going to appeal. |
+| Akebi ako kasi. | The expert explains the document. |
+| Himu oki hamokuho: himibi gi ohivo. | The judge reads the ruling: the defendant is innocent. |
+| Hiba te egihamovi. | The prosecutor is going to appeal. |
 | Num gi oviho atu ita pa hayi. | Nobody is guilty before the end of the case. |
 | Bamo gi fi pu bu. | The law is equal for everyone. |
 

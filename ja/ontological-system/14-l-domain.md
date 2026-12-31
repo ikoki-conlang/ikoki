@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -77,8 +77,8 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laba* 養子縁組 | *labe* 後見 | *labi* 親権 |  | *labu* 孤児であること |
-| **I** |  |  | *libi* おかしさ |  |  |
+| **A** | *laba* 養子縁組 |  | *labi* 親権 |  | *labu* 孤児であること |
+| **I** |  |  | *libi* おかしさ、ユーモア |  |  |
 
 **もっと長い単語：** *labavi* 養子にする。
 

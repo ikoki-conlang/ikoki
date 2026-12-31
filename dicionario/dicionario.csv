@@ -1114,11 +1114,11 @@ daka,universidade,Ensino,,,university,Schooling,universidad,大学
 dake,faculdade,Ensino,,,college,Schooling,facultad,単科大学
 teki,curso,Ensino,,,course,Schooling,curso,講座、コース
 teku,"aula, lição",Ensino,,,"class, lesson",Schooling,"clase, lección",授業
-deha,ministério,Casas públicas,,,ministry,Public buildings,ministerio,省、省庁
-dehisi,instituto,Casas públicas,dehi,um tipo de instituição,institute,Public buildings,instituto,研究所、機関
-dehi,"instituição, órgão público",Casas públicas,,,"institution, public agency",Public buildings,"institución, organismo público",公的機関
+mibediso,ministério,Casas públicas,mibe,governo + casa,ministry,Public buildings,ministerio,省、省庁
+duhisi,instituto,Casas públicas,duhi,instituição + coisa,institute,Public buildings,instituto,研究所、機関
+duhi,"instituição, órgão público",Casas públicas,,,"institution, public agency",Public buildings,"institución, organismo público",公的機関
 deho,departamento,Casas públicas,,,department,Public buildings,departamento (de una institución),部、部門
-dehu,agência,Casas públicas,,,agency,Public buildings,agencia,支所、代理店
+doho,agência,Casas públicas,,,agency,Public buildings,agencia,支所、代理店
 hari,opinião,Verdade,,,opinion,Truth,opinión,意見
 haru,realidade,Verdade,,,reality,Truth,realidad,現実
 here,fato,Verdade,,,fact,Truth,hecho,事実
@@ -1139,51 +1139,51 @@ heri,segredo,Verdade,,,secret,Truth,secreto,秘密
 huro,disfarce,Verdade,,,disguise,Truth,disfraz (engaño),変装、見せかけ
 huru,fraude,Verdade,,,fraud,Truth,fraude,詐欺、不正
 mava,"poder, o poder",Poder,,,power,Power,poder (el poder),権力
-mave,autoridade,Poder,,,authority,Power,autoridad,権威
+mobahuko,autoridade,Poder,moba,governante + voz,authority,Power,autoridad,権威
 mavu,submissão,Poder,,,submission,Power,sumisión,服従
-meva,responsabilidade,Poder,,,responsibility,Power,responsabilidad,責任感
-mevi,disciplina,Poder,,,discipline,Power,disciplina,規律
+omunesu,responsabilidade,Poder,omu,cumprir + peso,responsibility,Power,responsabilidad,責任感
+ivikera,disciplina,Poder,ivi,agir + regra,discipline,Power,disciplina,規律
 mevo,hábito,Poder,,,habit,Power,hábito,習慣、くせ
-mevu,descuido,Poder,,,carelessness,Power,descuido,不注意
+evati,descuido,Poder,eva,descuidar + momento,carelessness,Power,descuido,不注意
 miva,"ordem, comando",Poder,,,"order, command",Power,"orden, mandato (orden)",命令
-mive,exigência,Poder,,,demand,Power,exigencia,要求
+muva,exigência,Poder,,,demand,Power,exigencia,要求
 mivi,intenção,Poder,,,intention,Power,intención,意図
-mivo,pedido,Poder,,,request,Power,pedido,依頼、頼み
+emokuho,pedido,Poder,emo,pedir + palavra,request,Power,pedido,依頼、頼み
 mivu,sugestão,Poder,,,suggestion,Power,sugerencia,提案、おすすめ
-mova,domínio,Poder,,,"dominion, mastery",Power,dominio,支配、熟達
+mavi,domínio,Poder,,,"dominion, mastery",Power,dominio,支配、熟達
 move,pressão,Poder,,,pressure,Power,presión,圧力、プレッシャー
-movi,resistência,Poder,,,resistance,Power,resistencia,抵抗
+muvi,resistência,Poder,,,resistance,Power,resistencia,抵抗
 movo,concessão,Poder,,,concession,Power,concesión,譲歩
-movu,rendição,Poder,,,surrender,Power,rendición,降伏
+ilkiti,rendição,Poder,ilki,ceder + momento,surrender,Power,rendición,降伏
 mivavi,"comandar, mandar",Poder,miva,ação da ordem,to command,Power,"mandar, comandar",命令する
-mivovi,pedir com educação,Poder,mivo,ação do pedido,to ask politely,Power,pedir con educación,ていねいに頼む
+emokuhovi,pedir com educação,Poder,emo,pedir + palavra + ação,to ask politely,Power,pedir con educación,ていねいに頼む
 haxa,massacre,Crime,,,massacre,Crime,masacre,虐殺
-haxe,assassinato,Crime,,,murder,Crime,asesinato,殺人
+irahoxi,assassinato,Crime,ira,morte + crime,murder,Crime,asesinato,殺人
 haxi,violência,Crime,,,violence,Crime,violencia,暴力
-haxo,agressão,Crime,,,aggression,Crime,agresión,攻撃、暴行
+irbahoxi,agressão,Crime,irba,machucar + crime,aggression,Crime,agresión,攻撃、暴行
 haxu,ameaça,Crime,,,threat,Crime,amenaza,脅し
-hexa,sequestro,Crime,,,kidnapping,Crime,secuestro,誘拐
+ukrihoxi,sequestro,Crime,ukri,pegar + crime,kidnapping,Crime,secuestro,誘拐
 hexe,"assalto, roubo",Crime,,,robbery,Crime,"asalto, robo",強盗
 hoxi,crime,Crime,,,crime,Crime,"crimen, delito",犯罪
 hexo,furto,Crime,,,theft,Crime,hurto,盗み
-hexu,infração,Crime,,,infraction,Crime,infracción,違反
-hoxa,criminoso,Crime,,,criminal,Crime,criminal,犯罪者
+umokera,infração,Crime,umo,violar + regra,infraction,Crime,infracción,違反
+hoxibi,criminoso,Crime,hoxi,crime + pessoa,criminal,Crime,criminal,犯罪者
 huxe,ladrão,Crime,,,thief,Crime,ladrón,泥棒
 hixi,suspeito,Crime,,,suspect,Crime,sospechoso,容疑者
 hoxo,testemunha,Crime,,,witness,Crime,testigo,証人
-hoxu,vítima,Crime,,,victim,Crime,víctima,被害者
-vora,batalha,Crime,,,battle,Crime,batalla,戦闘
+irbabito,vítima,Crime,irba,machucar + pessoa,victim,Crime,víctima,被害者
+vagotona,batalha,Crime,vago,arma + hora,battle,Crime,batalla,戦闘
 vore,ataque,Crime,,,attack,Crime,ataque,攻撃（戦いの）
-vori,luta,Crime,,,"fight, struggle, wrestling",Crime,"lucha, pelea",戦い、けんか
+vari,luta,Crime,,,"fight, struggle, wrestling",Crime,"lucha, pelea",戦い、けんか
 voro,recuo,Crime,,,retreat,Crime,"repliegue, retirada",退却
-voru,fuga,Crime,,,escape,Crime,fuga,逃走
+oditi,fuga,Crime,odi,fugir + momento,escape,Crime,fuga,逃走
 vura,destruição,Crime,,,destruction,Crime,destrucción,破壊
-vure,dano,Crime,,,damage,Crime,daño,損害
+irbanesu,dano,Crime,irba,machucar + peso,damage,Crime,daño,損害
 vuri,risco,Crime,,,risk,Crime,riesgo,危険、リスク
-vuro,susto,Crime,,,"fright, scare",Crime,susto,驚き、びっくりすること
+omatoli,susto,Crime,oma,temer + relâmpago,"fright, scare",Crime,susto,驚き、びっくりすること
 vuru,alarme,Crime,,,alarm,Crime,alarma,警報
 hexevi,roubar,Crime,hexe,ação do roubo,"to steal, to rob",Crime,robar,盗む、奪う
-haxevi,matar,Crime,haxe,ação do assassinato,to kill,Crime,matar,殺す
+iravi,matar,Crime,ira,morte + ação,to kill,Crime,matar,殺す
 haxuvi,ameaçar,Crime,haxu,ação da ameaça,to threaten,Crime,amenazar,脅す
 laha,"imprensa, mídia",Comunicação,,,"press, media",Communication,"prensa, medios",報道機関、メディア
 lahe,canal,Comunicação,,,"channel, canal",Communication,canal,チャンネル、水路
@@ -1601,36 +1601,36 @@ tuda,nevasca,Clima,,,blizzard,Climate,nevada,吹雪
 tudo,neve,Clima,,,snow,Climate,nieve,雪
 tedo,geada,Clima,,,frost,Climate,escarcha,霜
 tedu,inverno,Clima,,,winter,Climate,invierno,冬
-hema,absolvição,Julgamento,,,acquittal,Judgment,absolución,無罪判決
+irfukuho,absolvição,Julgamento,irfu,soltar + palavra,acquittal,Judgment,absolución,無罪判決
 heme,reparação,Julgamento,,,reparation,Judgment,reparación (de un daño),賠償
 hamu,defensor,Julgamento,,,defender,Judgment,defensor,弁護人
 hima,tribunal supremo,Julgamento,,,supreme court,Judgment,tribunal supremo,最高裁判所
-hime,sentença,Julgamento,,,sentence (verdict),Judgment,sentencia,判決
+hatekuho,sentença,Julgamento,hate,pena + palavra,sentence (verdict),Judgment,sentencia,判決
 himi,julgamento,Julgamento,,,"trial, judgment",Judgment,juicio,裁判
 hamo,tribunal,Julgamento,,,court,Judgment,tribunal,裁判所
 himu,juiz,Julgamento,,,judge,Judgment,juez,判事
 home,multa,Julgamento,,,fine (penalty),Judgment,multa,罰金
-homu,acusador,Julgamento,,,accuser,Judgment,acusador,告発者
+homibi,acusador,Julgamento,homi,acusar + pessoa,accuser,Judgment,acusador,告発者
 huma,tortura,Julgamento,,,torture,Judgment,tortura,拷問
-hume,castigo,Julgamento,,,punishment,Judgment,castigo,罰
+humi,castigo,Julgamento,,,punishment,Judgment,castigo,罰
 homa,prisão,Julgamento,,,prison,Judgment,"prisión, cárcel",刑務所
 mabo,povo,Governo,,,people (nation),Government,pueblo,民、国民
-mabe,sociedade,Governo,,,society,Government,sociedad,社会
+bitonuso,sociedade,Governo,bito,pessoa + grupo,society,Government,sociedad,社会
 mabi,soberania,Governo,,,sovereignty,Government,soberanía,主権
 atrigemi,eleição,Governo,atri,escolher + festa,election,Government,elección,選挙
 moba,"governante, rei",Governo,,,"ruler, king",Government,"gobernante, rey",支配者、王
-meba,parlamento,Governo,,,parliament,Government,parlamento,国会、議会
+bamodiso,parlamento,Governo,bamo,lei + casa,parliament,Government,parlamento,国会、議会
 mebe,"gabinete, de governo",Governo,,,cabinet (government),Government,gabinete (de gobierno),内閣
-mebi,política,Governo,,,politics,Government,política,政治
+mibevimo,política,Governo,mibe,governo + trabalho,politics,Government,política,政治
 mebo,conselho,Governo,,,council,Government,consejo (órgano),評議会
-mebu,representante,Governo,,,representative,Government,representante,代表者
+mabohuko,representante,Governo,mabo,povo + voz,representative,Government,representante,代表者
 miba,império,Governo,,,empire,Government,imperio,帝国
 mibi,república,Governo,,,republic,Government,república,共和国
 mibe,governo,Governo,,,government,Government,gobierno,政府
-mibo,prefeitura,Governo,,,city hall,Government,"alcaldía, municipalidad",市役所
+dobimibe,prefeitura,Governo,dobi,cidade + governo,city hall,Government,"alcaldía, municipalidad",市役所
 maba,partido,Governo,,,party (political),Government,partido (político),政党
 mobe,"aliança, união",Governo,,,"alliance, union",Government,"alianza, unión",同盟
-mobi,associação,Governo,,,association,Government,asociación,協会、組合
+mibu,associação,Governo,,,association,Government,asociación,協会、組合
 mobo,sindicato,Governo,,,labor union,Government,sindicato,労働組合
 mubi,participação,Governo,,,participation,Government,participación,参加
 atrikopi,voto,Governo,atri,escolher + papel,vote,Government,voto,投票
@@ -1889,7 +1889,7 @@ do ke,aquilo,Expressão,,,"that thing (over there), that",Expressions,aquello,�
 ni efa,"vários, diversos",Expressão,,,"several, various",Expressions,"varios, diversos",いろいろな、さまざまな
 pa toni,atual,Expressão,,,current,Expressions,actual,現在の、今の
 pa deba,"mundial, internacional",Expressão,,,"worldwide, international",Expressions,"mundial, internacional",世界的な、国際的な
-pa mabe,social,Expressão,,,social,Expressions,social,社会の、社会的な
+pa bitonuso,social,Expressão,,,social,Expressions,social,社会の、社会的な
 pa bito,humano,Expressão,,,human,Expressions,humano,人間の
 kre epibo,com fome,Expressão,,,hungry,Expressions,con hambre,おなかがすいた
 kre esibo,com sede,Expressão,,,thirsty,Expressions,con sed,のどがかわいた
@@ -2316,40 +2316,40 @@ veli,joia,Joias e pedras nobres,,,jewel,Jewels and precious stones,joya,宝石�
 payiri,âmbar,Joias e pedras nobres,payi,cristal com vida,amber,Jewels and precious stones,ámbar,琥珀
 peve,resina,"Material de obra, cola e tinta",,,resin,"Building material, glue and paint",resina,樹脂
 mada,presidente,Cargos e territórios,,,president,Offices and territories,presidente,大統領
-made,governador,Cargos e territórios,,,governor,Offices and territories,gobernador,知事
+mibevoma,governador,Cargos e territórios,mibe,governo + chefe,governor,Offices and territories,gobernador,知事
 madi,"cargo, cargo público",Cargos e territórios,,,"public office, position",Offices and territories,"cargo, cargo público",公職
-mado,prefeito,Cargos e territórios,,,mayor,Offices and territories,alcalde,市長
+dobimoba,prefeito,Cargos e territórios,dobi,cidade + governante,mayor,Offices and territories,alcalde,市長
 madu,vereador,Cargos e territórios,,,city councilor,Offices and territories,concejal,市議会議員
-meda,senador,Cargos e territórios,,,senator,Offices and territories,senador,上院議員
+dahabi,senador,Cargos e territórios,daha,senado + pessoa,senator,Offices and territories,senador,上院議員
 mede,deputado,Cargos e territórios,,,"congressman, deputy",Offices and territories,diputado,下院議員
-medi,parlamentar,Cargos e territórios,,,member of parliament,Offices and territories,parlamentario,国会議員
+bamodisobi,parlamentar,Cargos e territórios,bamo,lei + casa + pessoa,member of parliament,Offices and territories,parlamentario,国会議員
 medo,candidato,Cargos e territórios,,,candidate,Offices and territories,candidato,候補者
-medu,eleitor,Cargos e territórios,,,voter,Offices and territories,elector,有権者
+atribi,eleitor,Cargos e territórios,atri,escolher + pessoa,voter,Offices and territories,elector,有権者
 mida,imperador,Cargos e territórios,,,emperor,Offices and territories,emperador,皇帝
-mide,"príncipe, princesa",Cargos e territórios,,,"prince, princess",Offices and territories,"príncipe, princesa",王子、王女
+mobaboli,"príncipe, princesa",Cargos e territórios,moba,governante + filho,"prince, princess",Offices and territories,"príncipe, princesa",王子、王女
 midi,nobre,Cargos e territórios,,,noble,Offices and territories,noble,貴族
 midu,servo,Cargos e territórios,,,"servant, serf",Offices and territories,siervo,召使い
-moda,embaixador,Cargos e territórios,,,ambassador,Offices and territories,embajador,大使
+dabehuko,embaixador,Cargos e territórios,dabe,país + voz,ambassador,Offices and territories,embajador,大使
 mode,diplomata,Cargos e territórios,,,diplomat,Offices and territories,diplomático,外交官
-modi,delegado,Cargos e territórios,,,"police chief, delegate",Offices and territories,comisario,警察署長、代表者
+vepivoma,delegado,Cargos e territórios,vepi,policial + chefe,"police chief, delegate",Offices and territories,comisario,警察署長、代表者
 modo,mensageiro,Cargos e territórios,,,messenger,Offices and territories,mensajero,使者
-modu,espião,Cargos e territórios,,,spy,Offices and territories,espía,スパイ
+heribosi,espião,Cargos e territórios,heri,segredo + olho,spy,Offices and territories,espía,スパイ
 muda,reino,Cargos e territórios,,,kingdom,Offices and territories,reino,王国
-mude,província,Cargos e territórios,,,province,Offices and territories,provincia,県、州
+dabedela,província,Cargos e territórios,dabe,país + lado,province,Offices and territories,provincia,県、州
 mudi,região,Cargos e territórios,,,region,Offices and territories,región,地方
-mudo,município,Cargos e territórios,,,municipality,Offices and territories,municipio,市町村
+dobipedi,município,Cargos e territórios,dobi,cidade + terra,municipality,Offices and territories,municipio,市町村
 mudu,distrito,Cargos e territórios,,,district,Offices and territories,distrito,地区、区域
 mala,democracia,Política,,,democracy,Politics,democracia,民主主義
 mali,regime político,Política,,,political regime,Politics,régimen político,政治体制
 malu,ditadura,Política,,,dictatorship,Politics,dictadura,独裁
-mela,independência,Política,,,independence,Politics,independencia,独立
+mila,independência,Política,,,independence,Politics,independencia,独立
 mele,autonomia,Política,,,autonomy,Politics,autonomía,自治、自律
 melo,dependência,Política,,,dependence,Politics,dependencia,依存
-melu,colônia,Política,,,colony,Politics,colonia,植民地
+bolidabe,colônia,Política,boli,filho + país,colony,Politics,colonia,植民地
 mula,rebelião,Política,,,rebellion,Politics,rebelión,反乱
 mili,greve,Política,,,strike,Politics,huelga,ストライキ
 muli,protesto,Política,,,protest,Politics,protesta,抗議
-mulo,petição,Política,,,petition,Politics,petición,嘆願書
+emokiso,petição,Política,emo,pedir + carta,petition,Politics,petición,嘆願書
 masi,humor,Sentimentos,,,"mood, humor",Feelings,"humor, estado de ánimo",気分、機嫌
 mesi,sentimento,Sentimentos,,,feeling,Feelings,sentimiento,感情、気持ち
 muro,decepção,Dor que vem dos outros,,,disappointment,Hurt caused by others,decepción,失望
@@ -2365,20 +2365,20 @@ hifi,inclusive,Probabilidade e destaque,,,"including, even",Probability and emph
 hifo,simplesmente,Probabilidade e destaque,,,simply,Probability and emphasis,simplemente,単に
 hifu,sequer,Probabilidade e destaque,,,even (not even),Probability and emphasis,siquiera,～すら（～ない）
 hada,congresso,Reuniões,,,congress,Meetings,congreso,大会、学会
-hade,conferência,Reuniões,,,conference,Meetings,conferencia (reunión),講演会、会議
+ihinuso,conferência,Reuniões,ihi,dizer + grupo,conference,Meetings,conferencia (reunión),講演会、会議
 hadi,reunião,Reuniões,,,meeting,Meetings,reunión,会合、会議
-hado,comissão,Reuniões,,,commission,Meetings,comisión,委員会
+vimonuso,comissão,Reuniões,vimo,trabalho + grupo,commission,Meetings,comisión,委員会
 hadu,consulta,Reuniões,,,"consultation, appointment",Meetings,consulta,相談、診察の予約
 hana,declaração,Declarações,,,"declaration, statement",Statements,declaración,宣言、声明
-hane,afirmação,Declarações,,,"affirmation, claim",Statements,afirmación,主張
+ahokuho,afirmação,Declarações,aho,afirmar + palavra,"affirmation, claim",Statements,afirmación,主張
 hani,expressão,Declarações,,,expression,Statements,expresión,表現
-hano,menção,Declarações,,,mention,Statements,mención,言及
+ihikohi,menção,Declarações,ihi,dizer + nome,mention,Statements,mención,言及
 hanu,omissão,Declarações,,,omission,Statements,omisión,省略、言い落とし
-hena,homenagem,Declarações,,,tribute,Statements,homenaje,賛辞、敬意
+igligemi,homenagem,Declarações,igli,agradecer + festa,tribute,Statements,homenaje,賛辞、敬意
 hene,recomendação,Declarações,,,recommendation,Statements,recomendación,推薦
-heni,avaliação,Declarações,,,"evaluation, assessment",Statements,evaluación,評価
+hina,avaliação,Declarações,,,"evaluation, assessment",Statements,evaluación,評価
 heno,reclamação,Declarações,,,complaint,Statements,"queja, reclamo",苦情
-henu,insulto,Declarações,,,insult,Statements,insulto,侮辱
+hunu,insulto,Declarações,,,insult,Statements,insulto,侮辱
 tifa,futuramente,Tempo dos fatos,,,in the future,Time of events,en el futuro,将来
 tife,posteriormente,Tempo dos fatos,,,"afterward, later",Time of events,posteriormente,後ほど
 tifi,atualmente,Tempo dos fatos,,,currently,Time of events,actualmente,現在は
@@ -2669,19 +2669,19 @@ prumo,cigarro,Guloseimas e vícios,,,cigarette,Treats and vices,cigarrillo,た�
 lire,gravidez,Reprodução,,,pregnancy,Reproduction,embarazo,妊娠
 liri,sexo,Reprodução,,,sex,Reproduction,sexo,性行為
 voga,bomba,Militar,,,bomb,Military,bomba,爆弾
-vage,canhão,Militar,,,cannon,Military,cañón (arma),大砲
+vagosa,canhão,Militar,vago,arma + objeto grande,cannon,Military,cañón (arma),大砲
 vagi,armamento,Militar,,,weaponry,Military,armamento,兵器
 vaga,pistola,Militar,,,"pistol, gun",Military,pistola,ピストル、銃
 vagu,munição,Militar,,,ammunition,Military,munición,弾薬
-vega,explosão,Militar,,,explosion,Military,explosión,爆発
+vogati,explosão,Militar,voga,bomba + momento,explosion,Military,explosión,爆発
 vege,tiro,Militar,,,gunshot,Military,"tiro, disparo",銃撃、発砲
-vegi,golpe,Militar,,,"blow, coup",Military,golpe,一撃、打撃
+vugi,golpe,Militar,,,"blow, coup",Military,golpe,一撃、打撃
 vego,soco,Militar,,,punch,Military,puñetazo,パンチ
-vegu,empurrão,Militar,,,shove,Military,empujón,押すこと、突き飛ばし
+afriti,empurrão,Militar,afri,empurrar + momento,shove,Military,empujón,押すこと、突き飛ばし
 viga,exército,Militar,,,army,Military,ejército,陸軍
-vige,tropa,Militar,,,troop,Military,tropa,部隊
+vupenuso,tropa,Militar,vupe,soldado + grupo,troop,Military,tropa,部隊
 vigi,militar,Militar,,,military,Military,militar,軍人、軍の
-vigo,patrulha,Militar,,,patrol,Military,patrulla,巡回、パトロール
+brivupe,patrulha,Militar,bri,ver + soldado,patrol,Military,patrulla,巡回、パトロール
 vigu,recruta,Militar,,,recruit,Military,recluta,新兵
 vala,bagagem,Bolsas e bandeiras,,,luggage,Bags,equipaje,荷物（旅行の）
 vile,bolsa,Bolsas e bandeiras,,,"purse, bag",Bags,"bolso, cartera",かばん、バッグ
@@ -2732,7 +2732,7 @@ uzia,descarregar,Ação abstrata,,,to unload,Abstract action,descargar,荷を下
 ainu,fornecer,Ação abstrata,,,to supply,Abstract action,"proveer, suministrar",供給する
 unia,privar de,Ação abstrata,,,to deprive of,Abstract action,privar de,～から奪う、与えない
 atrikopivi,votar,Governo,atri,escolher + papel + ação,to vote,Government,votar,投票する
-mebuvi,representar,Governo,mebu,,to represent,Government,representar,代表する
+mabohukovi,representar,Governo,mabo,povo + voz + ação,to represent,Government,representar,代表する
 komivi,imaginar,Mente,komi,,to imagine,Mind,imaginar,想像する
 kesevi,discutir,Documentos,kese,,to discuss,Documents,"discutir, debatir",討論する、話し合う
 kemuvi,observar,Mente,kemu,,to observe,Mind,observar,観察する
@@ -2764,12 +2764,12 @@ hona,declarar,Ações,,,to declare,Actions,declarar,宣言する
 honi,expressar,Ações,,,to express,Actions,expresar,表現する
 hono,mencionar,Ações,,,to mention,Actions,mencionar,言及する
 henevi,recomendar,Declarações,hene,,to recommend,Statements,recomendar,勧める、推薦する
-henivi,avaliar,Declarações,heni,,to evaluate,Statements,evaluar,評価する
-henuvi,insultar,Declarações,henu,,to insult,Statements,insultar,侮辱する、ののしる
+hinavi,avaliar,Declarações,hina,avaliação + ação,to evaluate,Statements,evaluar,評価する
+hunuvi,insultar,Declarações,hunu,insulto + ação,to insult,Statements,insultar,侮辱する、ののしる
 selivi,misturar,Composição,seli,,to mix,Composition,mezclar,混ぜる
 nikivi,calcular,Números,niki,,to calculate,Numbers,calcular,計算する
 deyavi,resgatar,Desastres,deya,ação de resgate,to rescue,Disasters,rescatar,救助する
-vegavi,explodir,Militar,vega,,to explode,Military,explotar,爆発する
+vogavi,explodir,Militar,voga,bomba + ação,to explode,Military,explotar,爆発する
 vegevi,"atirar, com arma",Militar,vege,,to shoot,Military,disparar,撃つ、発砲する
 novevi,doar,Finanças,nove,,to donate,Finance,donar,寄付する
 novuvi,alugar,Finanças,novu,,to rent,Finance,alquilar,賃借りする、賃貸しする
@@ -2781,7 +2781,7 @@ prumovi,fumar,Guloseimas e vícios,prumo,,to smoke,Treats and vices,fumar,たば
 si ti,imediatamente,Expressão,,exatamente agora,immediately,Expressions,inmediatamente,今すぐ
 pa tonu,anual,Expressão,,do ano,"yearly, annual",Expressions,anual,毎年の、年間の
 pa ote,diário,Expressão,,do dia,daily,Expressions,diario (de cada día),毎日の、日常の
-pa mebi,político,Expressão,,da política,political,Expressions,político,政治の、政治的な
+pa mibevimo,político,Expressão,,da política,political,Expressions,político,政治の、政治的な
 pa bola,"familiar, da família",Expressão,,da família,family (adjective),Expressions,"familiar, de la familia",家族の
 pa dili,"local, do lugar",Expressão,,do lugar,local,Expressions,"local, del lugar",地元の、その場所の
 pa nimi,comercial,Expressão,,do comércio,commercial,Expressions,comercial,商業の
@@ -2809,21 +2809,21 @@ fohe,pessoalmente,Modo de dizer,,,personally,Ways of saying,personalmente,本人
 fohu,indiretamente,Modo de dizer,,,indirectly,Ways of saying,indirectamente,間接的に
 ufru,exceto,"Ação e relação, forma e limite",,,except,"Action and relation, form and limit",excepto,～以外、～を除いて
 maka,decreto,Normas e gestão,,,decree,Rules and management,decreto,法令、布告
-make,obrigação,Normas e gestão,,,obligation,Rules and management,obligación,義務（契約などの）
+omukera,obrigação,Normas e gestão,omu,cumprir + regra,obligation,Rules and management,obligación,義務（契約などの）
 maki,"regulamento, estatuto",Normas e gestão,,,"regulations, statute",Rules and management,"reglamento, estatuto",規則、規約
-mako,diretriz,Normas e gestão,,,guideline,Rules and management,directriz,指針
+keradave,diretriz,Normas e gestão,kera,regra + caminho,guideline,Rules and management,directriz,指針
 maku,critério,Normas e gestão,,,criterion,Rules and management,criterio,基準
-meka,autorização,Normas e gestão,,,authorization,Rules and management,autorización,許可
+imokopi,autorização,Normas e gestão,imo,permitir + papel,authorization,Rules and management,autorización,許可
 meke,aprovação,Normas e gestão,,,approval,Rules and management,aprobación,承認
-meki,"procedimento, protocolo",Normas e gestão,,,"procedure, protocol",Rules and management,"procedimiento, protocolo",手続き
+ividave,"procedimento, protocolo",Normas e gestão,ivi,agir + caminho,"procedure, protocol",Rules and management,"procedimiento, protocolo",手続き
 meko,suspensão,Normas e gestão,,,suspension,Rules and management,suspensión,停止、保留
-meku,proibição,Normas e gestão,,,prohibition,Rules and management,prohibición,禁止
+omikera,proibição,Normas e gestão,omi,proibir + regra,prohibition,Rules and management,prohibición,禁止
 mika,liderança,Normas e gestão,,,leadership,Rules and management,liderazgo,指導力
-mike,coordenação,Normas e gestão,,,coordination,Rules and management,coordinación,調整、まとめること
+muki,coordenação,Normas e gestão,,,coordination,Rules and management,coordinación,調整、まとめること
 miki,administração,Normas e gestão,,,administration,Rules and management,administración,管理、経営
-miko,supervisão,Normas e gestão,,,supervision,Rules and management,supervisión,監督
+brivimo,supervisão,Normas e gestão,bri,ver + trabalho,supervision,Rules and management,supervisión,監督
 miku,subordinação,Normas e gestão,,,subordination,Rules and management,subordinación,従属
-moki,ideologia,Normas e gestão,,,ideology,Rules and management,ideología,イデオロギー
+kimedeba,ideologia,Normas e gestão,kime,ideia + mundo,ideology,Rules and management,ideología,イデオロギー
 lapi,convivência,Convivência,,,"coexistence, living together",Living together,convivencia,共に暮らすこと
 atukime,preconceito,Convivência,atu,antes + ideia,prejudice,Living together,prejuicio,偏見
 lapu,discriminação,Convivência,,,discrimination,Living together,discriminación,差別
@@ -2838,15 +2838,15 @@ lupa,libertação,Convivência,,,liberation,Living together,liberación,解放
 lipu,repressão,Convivência,,,repression,Living together,represión,抑圧
 lupu,escravidão,Convivência,,,slavery,Living together,esclavitud,奴隷状態
 haya,denúncia,Processo na justiça,,,"denunciation, formal charge",Legal proceedings,denuncia,起訴
-haye,inquérito,Processo na justiça,,,inquiry (police),Legal proceedings,investigación policial,捜査
+vepikiyo,inquérito,Processo na justiça,vepi,policial + pesquisa,inquiry (police),Legal proceedings,investigación policial,捜査
 hayi,processo judicial,Processo na justiça,,,lawsuit,Legal proceedings,proceso judicial,裁判、訴訟
-hayo,condenação,Processo na justiça,,,conviction,Legal proceedings,condena,有罪判決
+hamohate,condenação,Processo na justiça,hamo,tribunal + pena,conviction,Legal proceedings,condena,有罪判決
 hayu,detenção,Processo na justiça,,,detention,Legal proceedings,detención,拘留
-heya,terrorismo,Processo na justiça,,,terrorism,Legal proceedings,terrorismo,テロ
+omahoxi,terrorismo,Processo na justiça,oma,temer + crime,terrorism,Legal proceedings,terrorismo,テロ
 heye,tráfico,Processo na justiça,,,trafficking,Legal proceedings,"narcotráfico, tráfico ilegal",密売
-heyi,abuso,Processo na justiça,,,abuse,Legal proceedings,abuso,虐待、乱用
+hiya,abuso,Processo na justiça,,,abuse,Legal proceedings,abuso,虐待、乱用
 heyo,assédio,Processo na justiça,,,harassment,Legal proceedings,acoso,嫌がらせ、ハラスメント
-heyu,ofensa,Processo na justiça,,,offense,Legal proceedings,ofensa,侮辱行為
+irbakuho,ofensa,Processo na justiça,irba,machucar + palavra,offense,Legal proceedings,ofensa,侮辱行為
 sapa,hidrogênio,Substâncias,,,hydrogen,Substances,hidrógeno,水素
 sape,oxigênio,Substâncias,,,oxygen,Substances,oxígeno,酸素
 sapi,elemento químico,Substâncias,,,chemical element,Substances,elemento químico,元素
@@ -3070,7 +3070,7 @@ dubi,quintal,Cidade,,,backyard,City,patio trasero,庭
 debo,esquina,Cidade,,,corner (street),City,esquina,角（通りの）
 dubu,vaga,Cidade,,,parking space,City,lugar de estacionamiento,駐車場所
 daha,senado,Casas públicas,,,senate,Public buildings,senado,上院
-dahe,câmara,Casas públicas,,,chamber (of deputies),Public buildings,cámara (de diputados),下院
+dahu,câmara,Casas públicas,,,chamber (of deputies),Public buildings,cámara (de diputados),下院
 dahi,assembleia,Casas públicas,,,assembly,Public buildings,asamblea,議会
 dohe,cartório,Casas públicas,,,notary's office,Public buildings,notaría,公証役場
 duhu,guichê,Casas públicas,,,"counter, ticket window",Public buildings,ventanilla,窓口、カウンター
@@ -3079,7 +3079,7 @@ dape,supermercado,Comércio e trabalho,,,supermarket,Shops and work,supermercado
 dopusi,estabelecimento,Comércio e trabalho,dopu,a forma geral do comércio,establishment,Shops and work,establecimiento,店舗、事業所
 dipa,farmácia,Comércio e trabalho,,,pharmacy,Shops and work,farmacia,薬局
 diha,quartel,Casas públicas,,,barracks,Public buildings,cuartel,兵舎
-dihe,delegacia,Casas públicas,,,police station,Public buildings,comisaría,警察署
+vepidiso,delegacia,Casas públicas,vepi,policial + casa,police station,Public buildings,comisaría,警察署
 dihi,posto,Casas públicas,,,"station, post",Public buildings,puesto,詰所、署
 dihu,cela,Casas públicas,,,cell (prison),Public buildings,celda,独房
 damosi,condomínio,Moradia,damo,conjunto de apartamentos,condominium,Housing,condominio,集合住宅、マンション（管理組合のある）
@@ -3182,7 +3182,7 @@ vohevi,experimentar,Processo,vohe,,to try out,Process,"probar (algo nuevo), expe
 gevevi,operar,Processo,geve,,to operate,Process,operar,操作する、運用する
 vodavi,"navegar, velejar",Viagem,voda,,"to sail, to navigate",Travel,navegar,航海する、帆走する
 magevi,apreciar,Impulsos,mage,,to appreciate,Drives,apreciar,味わい楽しむ、好む
-vurovi,assustar,Crime,vuro,,to scare,Crime,asustar,おどかす、びっくりさせる
+omatolivi,assustar,Crime,oma,temer + relâmpago + ação,to scare,Crime,asustar,おどかす、びっくりさせる
 kulevi,"gravar, som ou imagem",Mundo digital,kule,,to record,Digital world,grabar (sonido o imagen),録音する、録画する
 presevi,jantar,Refeições,prese,ação de jantar,to have dinner,Meals,cenar,夕食をとる
 prasavi,almoçar,Refeições,prasa,ação de almoço,to have lunch,Meals,almorzar,昼食をとる
@@ -3190,7 +3190,7 @@ gabovi,treinar,Esporte,gabo,,to train,Sport,entrenar,練習する、トレーニ
 livivi,negociar,Carreira,livi,negócio + ação,to negotiate,Career,negociar,交渉する
 govovi,reagir,Processo,govo,,to react,Process,reaccionar,反応する
 hayavi,denunciar,Processo na justiça,haya,,"to denounce, to report",Legal proceedings,denunciar,告発する、通報する
-hayovi,condenar,Processo na justiça,hayo,,"to convict, to condemn",Legal proceedings,condenar,有罪にする
+hamohatevi,condenar,Processo na justiça,hamo,tribunal + pena + ação,"to convict, to condemn",Legal proceedings,condenar,有罪にする
 atrigemivi,eleger,Governo,atri,escolher + festa + ação,to elect,Government,elegir (por voto),選出する
 kohivi,nomear,Escrita e estudo,kohi,,to name,Writing and study,nombrar,名づける
 kosavi,traduzir,Documentos,kosa,,to translate,Documents,traducir,翻訳する
@@ -3200,7 +3200,7 @@ kigivi,relatar,Publicação,kigi,,to give an account of,Publishing,relatar,語�
 kohavi,noticiar,Escrita e estudo,koha,,to report (news),Writing and study,dar la noticia,報道する
 himivi,julgar,Julgamento,himi,,to judge,Judgment,juzgar,裁く、判断する
 homavi,"prender, na prisão",Julgamento,homa,,"to arrest, to imprison",Judgment,"arrestar, encarcelar",逮捕する、閉じ込める
-humevi,"castigar, punir",Julgamento,hume,,to punish,Judgment,castigar,罰する
+humivi,"castigar, punir",Julgamento,humi,castigo + ação,to punish,Judgment,castigar,罰する
 lupavi,libertar,Convivência,lupa,,to free,Living together,liberar,解放する
 nibivi,distribuir,Mercado e economia,nibi,ação de distribuição,to distribute,Market and economy,distribuir,配る、分配する
 nibavi,exportar,Mercado e economia,niba,ação de exportação,to export,Market and economy,exportar,輸出する
@@ -3214,7 +3214,7 @@ nesuvi,pesar,Medida,nesu,,to weigh,Measure,pesar,重さを量る
 prapivi,cultivar,Terra e criação,prapi,,to cultivate,Land and livestock,cultivar,栽培する
 kofovi,assinar,Documentos,kofo,,to sign,Documents,firmar,署名する
 gapova,empatar,Placar,gapo,grande ação de empate,"to draw (a game), to tie",Scoreboard,empatar,引き分ける
-mikevi,coordenar,Normas e gestão,mike,,to coordinate,Rules and management,coordinar,調整する、まとめる
+mukivi,coordenar,Normas e gestão,muki,coordenação + ação,to coordinate,Rules and management,coordinar,調整する、まとめる
 mikivi,administrar,Normas e gestão,miki,,"to administer, to manage",Rules and management,administrar,管理する、経営する
 tra Poritugali,Portugal,Nome de fora,,,Portugal,Foreign names,Portugal,ポルトガル
 tra Europa,Europa,Nome de fora,,,Europe,Foreign names,Europa,ヨーロッパ
@@ -3325,7 +3325,7 @@ late,estadia,Relações,,,stay,Relationships,estadía,滞在
 lati,visita,Relações,,,visit,Relationships,visita,訪問
 latu,passagem rápida,Relações,,,quick visit,Relationships,visita breve,短い訪問
 laba,adoção,Guarda,,,adoption,Guardianship,adopción,養子縁組
-labe,tutela,Guarda,,,legal guardianship,Guardianship,tutela,後見
+avebamo,tutela,Guarda,ave,cuidar + lei,legal guardianship,Guardianship,tutela,後見
 labi,guarda de criança,Guarda,,,child custody,Guardianship,custodia de un niño,親権
 labu,orfandade,Guarda,,,orphanhood,Guardianship,orfandad,孤児であること
 tabe,vida adulta,Vida,,,adulthood,Life,vida adulta,成人期
@@ -3391,7 +3391,7 @@ kelivi,transferir,Mundo digital,keli,,to transfer,Digital world,transferir,転�
 haduvi,consultar,Reuniões,hadu,,to consult,Meetings,consultar,相談する、診察を受ける
 emifovi,surpreender,Emoções,emifo,,to surprise,Emotions,sorprender,驚かせる
 heruvi,enganar,Verdade,heru,,to deceive,Truth,engañar,だます
-heyuvi,ofender,Processo na justiça,heyu,,to offend,Legal proceedings,ofender,気分を害する、侮辱する
+irbakuhovi,ofender,Processo na justiça,irba,machucar + palavra + ação,to offend,Legal proceedings,ofender,気分を害する、侮辱する
 levovi,propor,Carreira,levo,,to propose,Career,proponer,提案する
 mivuvi,sugerir,Poder,mivu,,to suggest,Power,sugerir,すすめる、提案する
 vuruvi,alertar,Crime,vuru,,to alert,Crime,alertar,警告する、注意を促す
@@ -3411,7 +3411,7 @@ dilivi,localizar,Lugar,dili,,to locate,Place,localizar,位置を特定する
 givivi,exercer,Processo,givi,,"to exercise, to practice",Process,ejercer,実践する、行使する
 lahevi,transmitir,Comunicação,lahe,,"to broadcast, to transmit",Communication,transmitir,放送する、伝送する
 kapuvi,requerer,Papéis,kapu,,"to apply for, to request formally",Papers,solicitar,申請する
-meluvi,colonizar,Política,melu,,to colonize,Politics,colonizar,植民地にする
+bolidabevi,colonizar,Política,boli,filho + país + ação,to colonize,Politics,colonizar,植民地にする
 lemivi,interagir,Laços,lemi,,to interact,Bonds,interactuar,交流する、やりとりする
 presivi,alimentar,Comida,presi,,to feed,Food,alimentar,食べさせる、養う
 hiruvi,"estimar, calcular por alto",Verdade,hiru,,to estimate,Truth,"estimar, calcular a ojo",見積もる、推測する
@@ -3748,116 +3748,116 @@ prodaberi,veterinário,Expressão,proda,animal + médico,veterinarian,Expression
 bibebera,"terapia, psicoterapia",Expressão,bibe,mente + cura,"therapy, psychotherapy",Expressions,"terapia, psicoterapia",心理療法
 abiru pa kimu,saúde mental,Expressão,,saúde do pensamento,mental health,Expressions,salud mental,心の健康
 beyanesu,pressão arterial,Expressão,beya,sangue + peso,blood pressure,Expressions,presión arterial,血圧
-haga,direito constitucional,Ramos do direito,,,constitutional law,Branches of law,derecho constitucional,憲法（分野）
-hage,direito administrativo,Ramos do direito,,,administrative law,Branches of law,derecho administrativo,行政法
+dabebamo,direito constitucional,Ramos do direito,dabe,país + lei,constitutional law,Branches of law,derecho constitucional,憲法（分野）
+mibebamo,direito administrativo,Ramos do direito,mibe,governo + lei,administrative law,Branches of law,derecho administrativo,行政法
 hagi,ramo do direito,Ramos do direito,,,branch of law,Branches of law,rama del derecho,法の分野
-hago,direito empresarial,Ramos do direito,,,business law,Branches of law,derecho empresarial,商法、会社法
-hagu,direito civil,Ramos do direito,,,civil law,Branches of law,derecho civil,民法
-hega,direito penal,Ramos do direito,,,criminal law,Branches of law,derecho penal,刑法
-hege,direito tributário,Ramos do direito,,,tax law,Branches of law,derecho tributario,税法
-hegi,direito do trabalho,Ramos do direito,,,labor law,Branches of law,derecho laboral,労働法
-hego,direito do consumidor,Ramos do direito,,,consumer law,Branches of law,derecho del consumidor,消費者法
-hegu,direito de família,Ramos do direito,,,family law,Branches of law,derecho de familia,家族法
-hogi,"direito, ciência das leis",Ramos do direito,,,law (the discipline),Branches of law,derecho (ciencia de las leyes),法学
+vemibamo,direito empresarial,Ramos do direito,vemi,empresa + lei,business law,Branches of law,derecho empresarial,商法、会社法
+bitobamo,direito civil,Ramos do direito,bito,pessoa + lei,civil law,Branches of law,derecho civil,民法
+hoxibamo,direito penal,Ramos do direito,hoxi,crime + lei,criminal law,Branches of law,derecho penal,刑法
+novabamo,direito tributário,Ramos do direito,nova,imposto + lei,tax law,Branches of law,derecho tributario,税法
+vimobamo,direito do trabalho,Ramos do direito,vimo,trabalho + lei,labor law,Branches of law,derecho laboral,労働法
+dopubamo,direito do consumidor,Ramos do direito,dopu,mercado + lei,consumer law,Branches of law,derecho del consumidor,消費者法
+bolabamo,direito de família,Ramos do direito,bola,família + lei,family law,Branches of law,derecho de familia,家族法
+bamokeyi,"direito, ciência das leis",Ramos do direito,bamo,lei + ciência,law (the discipline),Branches of law,derecho (ciencia de las leyes),法学
 hava,petição inicial,Atos do processo,,,complaint (initial petition),Court proceedings,demanda (escrito inicial),訴状
-have,contestação na justiça,Atos do processo,,,statement of defense,Court proceedings,contestación de la demanda,答弁書
+ukakiso,contestação na justiça,Atos do processo,uka,responder + carta,statement of defense,Court proceedings,contestación de la demanda,答弁書
 havi,audiência,Atos do processo,,,court hearing,Court proceedings,audiencia,公判
-havo,"recurso na justiça, apelação",Atos do processo,,,appeal,Court proceedings,"apelación, recurso judicial",控訴
+egihamo,"recurso na justiça, apelação",Atos do processo,egi,de novo + tribunal,appeal,Court proceedings,"apelación, recurso judicial",控訴
 havu,coisa julgada,Atos do processo,,,final judgment (res judicata),Court proceedings,cosa juzgada,確定判決
-heva,acórdão,Atos do processo,,,appellate ruling,Court proceedings,fallo del tribunal,控訴審判決
-hevi,decisão judicial,Atos do processo,,,court decision,Court proceedings,decisión judicial,司法判断
+hamokopi,acórdão,Atos do processo,hamo,tribunal + papel,appellate ruling,Court proceedings,fallo del tribunal,控訴審判決
+hamokuho,decisão judicial,Atos do processo,hamo,tribunal + palavra,court decision,Court proceedings,decisión judicial,司法判断
 hevo,despacho,Atos do processo,,,court order,Court proceedings,providencia judicial,裁判所命令
-hevu,liminar,Atos do processo,,,injunction,Court proceedings,medida cautelar,差し止め命令
+atukuho,liminar,Atos do processo,atu,antes + palavra,injunction,Court proceedings,medida cautelar,差し止め命令
 hiva,juramento,Atos do processo,,,oath,Court proceedings,juramento,宣誓
 hivi,depoimento,Atos do processo,,,"testimony, deposition",Court proceedings,"testimonio, declaración",証言
 hivu,perjúrio,Atos do processo,,,perjury,Court proceedings,perjurio,偽証
-hova,dolo,Atos do processo,,,intent (legal),Court proceedings,dolo,故意
+imihoxi,dolo,Atos do processo,imi,decidir + crime,intent (legal),Court proceedings,dolo,故意
 hove,imprudência,Atos do processo,,,recklessness,Court proceedings,imprudencia,未必の故意
-hovi,responsabilidade legal,Atos do processo,,,legal liability,Court proceedings,responsabilidad legal,法的責任
+bamonesu,responsabilidade legal,Atos do processo,bamo,lei + peso,legal liability,Court proceedings,responsabilidad legal,法的責任
 hovo,negligência,Atos do processo,,,negligence,Court proceedings,negligencia,過失
-hovu,caso fortuito,Atos do processo,,,"act of God, unforeseeable event",Court proceedings,caso fortuito,不可抗力
+igitoli,caso fortuito,Atos do processo,igi,acontecer + relâmpago,"act of God, unforeseeable event",Court proceedings,caso fortuito,不可抗力
 huva,procedente,Atos do processo,,,"granted, well-founded",Court proceedings,procedente (en la justicia),請求認容
 huvi,acordo judicial,Atos do processo,,,court settlement,Court proceedings,acuerdo judicial,和解（裁判の）
 huvu,improcedente,Atos do processo,,,"dismissed, unfounded",Court proceedings,improcedente,請求棄却
 haba,ministro do supremo,Pessoas do tribunal,,,supreme court justice,People in court,ministro de la corte suprema,最高裁判事
-habe,desembargador,Pessoas do tribunal,,,appellate judge,People in court,juez de apelación,高裁判事
+hamovoma,desembargador,Pessoas do tribunal,hamo,tribunal + chefe,appellate judge,People in court,juez de apelación,高裁判事
 habi,magistrado,Pessoas do tribunal,,,magistrate,People in court,magistrado,裁判官
-habo,escrivão,Pessoas do tribunal,,,court clerk,People in court,secretario judicial,裁判所書記官
+hamoplikobi,escrivão,Pessoas do tribunal,hamo,tribunal + escrever + pessoa,court clerk,People in court,secretario judicial,裁判所書記官
 habu,oficial de justiça,Pessoas do tribunal,,,bailiff,People in court,oficial de justicia,廷吏
-heba,autor da ação,Pessoas do tribunal,,,plaintiff,People in court,demandante,原告
-hebi,parte do processo,Pessoas do tribunal,,,party (to a case),People in court,parte del proceso,当事者
-hebu,réu,Pessoas do tribunal,,,defendant,People in court,"acusado, reo",被告
+hayibi,autor da ação,Pessoas do tribunal,hayi,processo + pessoa,plaintiff,People in court,demandante,原告
+hamobito,parte do processo,Pessoas do tribunal,hamo,tribunal + pessoa,party (to a case),People in court,parte del proceso,当事者
+himibi,réu,Pessoas do tribunal,himi,julgamento + pessoa,defendant,People in court,"acusado, reo",被告
 hiba,promotor,Pessoas do tribunal,,,prosecutor,People in court,fiscal,検察官
 hibi,mediador,Pessoas do tribunal,,,mediator,People in court,mediador,調停人
 hibu,defensor público,Pessoas do tribunal,,,public defender,People in court,defensor público,公選弁護人
-hoba,jurista,Pessoas do tribunal,,,jurist,People in court,jurista,法学者
-hobi,perito,Pessoas do tribunal,,,forensic expert,People in court,perito,鑑定人
+bamokeyibi,jurista,Pessoas do tribunal,bamo,lei + ciência + pessoa,jurist,People in court,jurista,法学者
+akebi,perito,Pessoas do tribunal,ake,saber + pessoa,forensic expert,People in court,perito,鑑定人
 hobo,tabelião,Pessoas do tribunal,,,notary,People in court,notario,公証人
 hala,vigência,Vínculos legais,,,"legal validity, being in force",Legal ties,vigencia,有効（法的な）
-hale,prorrogação,Vínculos legais,,,extension (of a term),Legal ties,prórroga,延長（期限の）
+esotine,prorrogação,Vínculos legais,eso,esticar + tempo,extension (of a term),Legal ties,prórroga,延長（期限の）
 hali,cláusula,Vínculos legais,,,clause,Legal ties,cláusula,条項
-halo,quebra de contrato,Vínculos legais,,,breach of contract,Legal ties,incumplimiento de contrato,契約違反
+uvikuse,quebra de contrato,Vínculos legais,uvi,quebrar + contrato,breach of contract,Legal ties,incumplimiento de contrato,契約違反
 halu,rescisão,Vínculos legais,,,termination of contract,Legal ties,rescisión,契約の解除
-hela,escritura de imóvel,Vínculos legais,,,property deed,Legal ties,escritura de un inmueble,権利証（不動産）
+disokopi,escritura de imóvel,Vínculos legais,diso,casa + papel,property deed,Legal ties,escritura de un inmueble,権利証（不動産）
 hele,posse,Vínculos legais,,,possession,Legal ties,posesión,占有
-heli,bem jurídico,Vínculos legais,,,"legal interest, legal good",Legal ties,bien jurídico,法益
+bamosi,bem jurídico,Vínculos legais,bamo,lei + coisa,"legal interest, legal good",Legal ties,bien jurídico,法益
 helo,usufruto,Vínculos legais,,,usufruct,Legal ties,usufructo,用益権
-helu,penhora,Vínculos legais,,,seizure of assets,Legal ties,embargo,差し押さえ
+ukrikopi,penhora,Vínculos legais,ukri,pegar + papel,seizure of assets,Legal ties,embargo,差し押さえ
 hila,testamento,Vínculos legais,,,"will (legal document), testament",Legal ties,testamento,遺言書
 hili,inventário de bens,Vínculos legais,,,inventory of an estate,Legal ties,inventario de bienes,財産目録
-hilo,partilha,Vínculos legais,,,division of assets,Legal ties,partición de bienes,財産の分割
-holi,indenização,Vínculos legais,,,"compensation, damages",Legal ties,indemnización,賠償金
+usodiso,partilha,Vínculos legais,uso,separar + casa,division of assets,Legal ties,partición de bienes,財産の分割
+irbaname,indenização,Vínculos legais,irba,machucar + dinheiro,"compensation, damages",Legal ties,indemnización,賠償金
 hata,prisão perpétua,Penas e prazos,,,life imprisonment,Penalties and deadlines,cadena perpetua,終身刑
 hete,regime fechado,Penas e prazos,,,closed prison regime,Penalties and deadlines,régimen cerrado,閉鎖処遇（刑）
 hate,"pena, castigo da lei",Penas e prazos,,,"penalty, sentence",Penalties and deadlines,"pena, castigo de la ley",刑罰、判決
-hato,liberdade condicional,Penas e prazos,,,parole,Penalties and deadlines,libertad condicional,仮釈放
+hatekera,liberdade condicional,Penas e prazos,hate,pena + regra,parole,Penalties and deadlines,libertad condicional,仮釈放
 hatu,serviço comunitário,Penas e prazos,,,community service,Penalties and deadlines,servicio comunitario,社会奉仕
-heta,imprescritível,Penas e prazos,,,not subject to a statute of limitations,Penalties and deadlines,imprescriptible,時効にかからない
-heti,prazo legal,Penas e prazos,,,legal deadline,Penalties and deadlines,plazo legal,法的な期限
-hetu,prescrição,Penas e prazos,,,statute of limitations,Penalties and deadlines,prescripción,時効
+atahoxi,imprescritível,Penas e prazos,ata,eternamente + crime,not subject to a statute of limitations,Penalties and deadlines,imprescriptible,時効にかからない
+bamotine,prazo legal,Penas e prazos,bamo,lei + tempo,legal deadline,Penalties and deadlines,plazo legal,法的な期限
+itahoxi,prescrição,Penas e prazos,ita,fim + crime,statute of limitations,Penalties and deadlines,prescripción,時効
 hita,prisão preventiva,Penas e prazos,,,pretrial detention,Penalties and deadlines,prisión preventiva,未決勾留
 hiti,prisão temporária,Penas e prazos,,,temporary detention,Penalties and deadlines,prisión temporal,一時拘束
 hitu,flagrante,Penas e prazos,,,caught in the act,Penalties and deadlines,flagrancia,現行犯
-hota,anistia,Penas e prazos,,,amnesty,Penalties and deadlines,amnistía,恩赦（大赦）
+ikahoxi,anistia,Penas e prazos,ika,esquecer + crime,amnesty,Penalties and deadlines,amnistía,恩赦（大赦）
 hote,indulto,Penas e prazos,,,pardon (legal),Penalties and deadlines,indulto,特赦
-hoti,fiança,Penas e prazos,,,bail,Penalties and deadlines,fianza,保釈金
+homaname,fiança,Penas e prazos,homa,prisão + dinheiro,bail,Penalties and deadlines,fianza,保釈金
 hoto,habeas corpus,Penas e prazos,,,habeas corpus,Penalties and deadlines,habeas corpus,人身保護令状
 huya,desvio de dinheiro público,Processo na justiça,,,embezzlement of public funds,Legal proceedings,malversación de dinero público,公金横領
-huye,lavagem de dinheiro,Processo na justiça,,,money laundering,Legal proceedings,lavado de dinero,マネーロンダリング
+nameprebi,lavagem de dinheiro,Processo na justiça,name,dinheiro + sabão,money laundering,Legal proceedings,lavado de dinero,マネーロンダリング
 huyi,crime financeiro,Processo na justiça,,,financial crime,Legal proceedings,delito financiero,金融犯罪
-huyo,suborno,Processo na justiça,,,"bribe, bribery",Legal proceedings,soborno,わいろ
+heriname,suborno,Processo na justiça,heri,segredo + dinheiro,"bribe, bribery",Legal proceedings,soborno,わいろ
 huyu,sonegação,Processo na justiça,,,tax evasion,Legal proceedings,evasión de impuestos,脱税
-hoya,calúnia,Processo na justiça,,,"slander, calumny",Legal proceedings,calumnia,中傷（犯罪をしたと偽ること）
+ohekuho,calúnia,Processo na justiça,ohe,mentir + palavra,"slander, calumny",Legal proceedings,calumnia,中傷（犯罪をしたと偽ること）
 hoye,difamação,Processo na justiça,,,defamation,Legal proceedings,difamación,名誉毀損
-hoyi,crime contra a honra,Processo na justiça,,,crime against honor,Legal proceedings,delito contra el honor,名誉に対する罪
+kohihoxi,crime contra a honra,Processo na justiça,kohi,nome + crime,crime against honor,Legal proceedings,delito contra el honor,名誉に対する罪
 hoyo,injúria,Processo na justiça,,,insult (legal offense),Legal proceedings,injuria,侮辱罪
 huxa,organização criminosa,Processo na justiça,,,criminal organization,Legal proceedings,organización criminal,犯罪組織
 huxi,quadrilha,Processo na justiça,,,gang,Legal proceedings,"pandilla, banda (de criminales)",ギャング
 huxu,cúmplice,Processo na justiça,,,accomplice,Legal proceedings,cómplice,共犯者
-havovi,recorrer,Atos do processo,havo,,to appeal,Court proceedings,apelar,上訴する、控訴する
-havevi,contestar,Atos do processo,have,,to contest,Court proceedings,contestar (en la justicia),異議を唱える、反論する（法廷で）
+egihamovi,recorrer,Atos do processo,egi,de novo + tribunal + ação,to appeal,Court proceedings,apelar,上訴する、控訴する
+ukakisovi,contestar,Atos do processo,uka,responder + carta + ação,to contest,Court proceedings,contestar (en la justicia),異議を唱える、反論する（法廷で）
 hivivi,depor,Atos do processo,hivi,,"to give a statement, to testify",Court proceedings,declarar (como testigo),証言する、供述する
 hivavi,jurar,Atos do processo,hiva,,to swear (an oath),Court proceedings,jurar,誓う
 haluvi,rescindir,Vínculos legais,halu,,to terminate a contract,Legal ties,rescindir,契約を解除する
-halevi,prorrogar,Vínculos legais,hale,,to extend (a term),Legal ties,prorrogar,期限を延ばす
-holivi,indenizar,Vínculos legais,holi,,"to compensate, to indemnify",Legal ties,indemnizar,賠償する、補償する
-heluvi,penhorar,Vínculos legais,helu,,to seize assets,Legal ties,embargar,差し押さえる
-hotavi,anistiar,Penas e prazos,hota,,to grant amnesty,Penalties and deadlines,amnistiar,恩赦を与える
-huyovi,subornar,Processo na justiça,huyo,,to bribe,Legal proceedings,sobornar,わいろを渡す
+esotinevi,prorrogar,Vínculos legais,eso,esticar + tempo + ação,to extend (a term),Legal ties,prorrogar,期限を延ばす
+irbanamevi,indenizar,Vínculos legais,irba,machucar + dinheiro + ação,"to compensate, to indemnify",Legal ties,indemnizar,賠償する、補償する
+ukrikopivi,penhorar,Vínculos legais,ukri,pegar + papel + ação,to seize assets,Legal ties,embargar,差し押さえる
+ikahoxivi,anistiar,Penas e prazos,ika,esquecer + crime + ação,to grant amnesty,Penalties and deadlines,amnistiar,恩赦を与える
+herinamevi,subornar,Processo na justiça,heri,segredo + dinheiro + ação,to bribe,Legal proceedings,sobornar,わいろを渡す
 huyuvi,sonegar,Processo na justiça,huyu,,to evade taxes,Legal proceedings,evadir impuestos,脱税する
-hoyavi,caluniar,Processo na justiça,hoya,,to slander,Legal proceedings,calumniar,中傷する、無実の罪を着せる
+ohekuhovi,caluniar,Processo na justiça,ohe,mentir + palavra + ação,to slander,Legal proceedings,calumniar,中傷する、無実の罪を着せる
 hoyevi,difamar,Processo na justiça,hoye,,to defame,Legal proceedings,difamar,名誉を傷つける
 hoxovi,testemunhar,Crime,hoxo,,"to testify, to witness",Crime,atestiguar,目撃する、証人になる
 hibivi,mediar,Pessoas do tribunal,hibi,,to mediate,People in court,mediar,仲裁する、調停する
-hobivi,periciar,Pessoas do tribunal,hobi,,to examine as an expert,People in court,peritar,鑑定する
+akebivi,periciar,Pessoas do tribunal,ake,saber + pessoa + ação,to examine as an expert,People in court,peritar,鑑定する
 bamobivi,advogar,Profissões,bamo,lei + pessoa + ação,to practice law,Professions,ejercer la abogacía,弁護士として働く
-hemavi,absolver,Julgamento,hema,,to acquit,Judgment,absolver,無罪にする
-hilovi,partilhar bens,Vínculos legais,hilo,,to divide assets,Legal ties,repartir bienes,財産を分ける
+irfukuhovi,absolver,Julgamento,irfu,soltar + palavra + ação,to acquit,Judgment,absolver,無罪にする
+usodisovi,partilhar bens,Vínculos legais,uso,separar + casa + ação,to divide assets,Legal ties,repartir bienes,財産を分ける
 mabohamo,júri popular,Expressão,mabo,povo + tribunal,trial by jury,Expressions,jurado popular,陪審裁判
 vepikopi,boletim de ocorrência,Expressão,vepi,policial + papel,police report,Expressions,denuncia policial,被害届
-kasi pa mebu,procuração,Expressão,,documento de representante,power of attorney,Expressions,poder notarial,委任状
-hoxibamo,código penal,Expressão,hoxi,crime + lei,criminal code,Expressions,código penal,刑法典
-bitobamo,código civil,Expressão,bito,pessoa + lei,civil code,Expressions,código civil,民法典
+kasi pa mabohuko,procuração,Expressão,,documento de representante,power of attorney,Expressions,poder notarial,委任状
+hoxibamokahe,código penal,Expressão,hoxi,crime + lei + livro,criminal code,Expressions,código penal,刑法典
+bitobamokahe,código civil,Expressão,bito,pessoa + lei + livro,civil code,Expressions,código civil,民法典
 hamoheri,segredo de justiça,Expressão,hamo,tribunal + segredo,court confidentiality,Expressions,secreto de sumario,捜査・裁判の秘密
 ova ibi,legítima defesa,Expressão,,defender a si mesmo,self-defense,Expressions,legítima defensa,正当防衛
 nimivu,contrabando,Comércio,nimi,pequena ação de comércio,smuggling,Commerce,contrabando,密輸
@@ -4102,7 +4102,7 @@ zido ono,Júpiter,Expressão,,quinto planeta,Jupiter,Expressions,Júpiter,木星
 zido anu,Saturno,Expressão,,sexto planeta,Saturn,Expressions,Saturno,土星
 zido enu,Urano,Expressão,,sétimo planeta,Uranus,Expressions,Urano,天王星
 zido inu,Netuno,Expressão,,oitavo planeta,Neptune,Expressions,Neptuno,海王星
-afi vega,Big Bang,Expressão,,primeira explosão,Big Bang,Expressions,Big Bang,ビッグバン
+afi vogati,Big Bang,Expressão,,primeira explosão,Big Bang,Expressions,Big Bang,ビッグバン
 usiba papi,matéria escura,Expressão,,matéria escura,dark matter,Expressions,materia oscura,暗黒物質、ダークマター
 usiba sigi,energia escura,Expressão,,energia escura,dark energy,Expressions,energía oscura,暗黒エネルギー、ダークエネルギー
 zareva,fotossíntese,Mundo vivo,zare,grande ação de luz,photosynthesis,Living world,fotosíntesis,光合成
@@ -4852,18 +4852,18 @@ safebi,ruivo,Cores,safe,pessoa de laranja,"redheaded, redhead",Colors,pelirrojo,
 sifibi,grisalho,Cores,sifi,pessoa de cinza,gray-haired,Colors,canoso,白髪の
 prebevi,escovar,Cuidado,prebe,ação de escova,to brush,Personal care,cepillar,ブラシをかける、歯をみがく
 pruya,podre,Ponto da comida,,,rotten,Doneness of food,podrido,腐った
-mido,cavaleiro,Cargos e territórios,,,knight,Offices and territories,caballero,騎士
+pruvevupe,cavaleiro,Cargos e territórios,pruve,cavalo + soldado,knight,Offices and territories,caballero,騎士
 vuga,coronel,Militar,,,colonel,Military,coronel,大佐
 voge,major,Militar,,,major (military),Military,mayor (militar),少佐
-vogi,patente militar,Militar,,,military rank,Military,rango militar,階級（軍の）
+vupedosa,patente militar,Militar,vupe,soldado + escada,military rank,Military,rango militar,階級（軍の）
 vogo,tenente,Militar,,,lieutenant,Military,teniente,中尉
-vogu,sargento,Militar,,,sergeant,Military,sargento,軍曹
+vugu,sargento,Militar,,,sergeant,Military,sargento,軍曹
 lomavi,beijar,Laços,loma,,to kiss,Bonds,besar,キスする
 bimivi,valer,Valores,bimi,,to be worth,Values,valer,価値がある
 meruvi,arrepender-se,Emoções,meru,,to regret,Emotions,arrepentirse,後悔する
 movevi,pressionar,Poder,move,,to pressure,Power,presionar,圧力をかける
 dufovi,limitar,"Ação e relação, forma e limite",dufo,,to limit,"Action and relation, form and limit",limitar,制限する
-modadi,embaixada,Cargos e territórios,moda,,embassy,Offices and territories,embajada,大使館
+dabehukodi,embaixada,Cargos e territórios,dabe,país + voz + lugar,embassy,Offices and territories,embajada,大使館
 gruvidi,moinho,Vias e fábricas,gruvi,,mill,Roads and factories,molino,水車小屋、製粉所
 ohibi,palhaço,Lazer,ohi,,clown,Leisure,payaso,ピエロ、道化師
 ohibidi,circo,Casas públicas,ohibi,lugar de palhaço,circus,Public buildings,circo,サーカス
@@ -4897,17 +4897,17 @@ izedi aridi,nordeste,Expressão,,norte leste,northeast,Expressions,noreste,北�
 izodi aridi,sudeste,Expressão,,sul leste,southeast,Expressions,sureste,南東
 izedi iradi,noroeste,Expressão,,norte oeste,northwest,Expressions,noroeste,北西
 izodi iradi,sudoeste,Expressão,,sul oeste,southwest,Expressions,suroeste,南西
-dehabi,"ministro, ministra",Casas públicas,deha,pessoa do ministério,minister,Public buildings,"ministro, ministra",大臣
+mibedisobi,"ministro, ministra",Casas públicas,mibe,governo + casa + pessoa,minister,Public buildings,"ministro, ministra",大臣
 nopavi,aposentar-se,Pagamentos,nopa,,to retire,Payments,jubilarse,定年退職する
 kesavi,analisar,Documentos,kesa,,to analyze,Documents,analizar,分析する
 odebi,guia,"Ação e relação, lugar",ode,,guide,"Action and relation, place",guía (persona),案内人、ガイド
-haxebi,"assassino, assassina",Crime,haxe,,murderer,Crime,"asesino, asesina",殺人犯
-heyabi,terrorista,Processo na justiça,heya,,terrorist,Legal proceedings,terrorista,テロリスト
+irahoxibi,"assassino, assassina",Crime,ira,morte + crime + pessoa,murderer,Crime,"asesino, asesina",殺人犯
+omahoxibi,terrorista,Processo na justiça,oma,temer + crime + pessoa,terrorist,Legal proceedings,terrorista,テロリスト
 lehibi,apresentador,Comunicação,lehi,,"host, presenter",Communication,presentador,司会者
 kezibi,historiador,Profissões,kezi,,historian,Professions,historiador,歴史家
 sokubi,cineasta,Imagem,soku,,filmmaker,Image,cineasta,映画監督
 lazebi,monge,O sagrado,laze,,monk,The sacred,monje,修道士、僧
-voribi,lutador,Esporte,vori,,fighter,Sport,luchador,戦う人、闘士
+varibi,lutador,Esporte,vari,luta + pessoa,fighter,Sport,luchador,戦う人、闘士
 nopabi,aposentado,Pagamentos,nopa,,"retired, retiree",Payments,jubilado,年金生活者、退職者
 elisi,exemplo,"Ação e relação, ligação",eli,,example,"Action and relation, linking",ejemplo,例
 duhebu,pirata,Crime,duhe,pequena pessoa de mar,pirate,Crime,pirata,海賊
@@ -4967,14 +4967,14 @@ ve mazo,impulsivo,Expressão,,com impulso,impulsive,Expressions,impulsivo,衝動
 ve lome,carinhoso,Expressão,,com carinho,affectionate,Expressions,cariñoso,愛情深い、優しい
 axixu,compassivo,"Contrários, emoção e jeito",,,compassionate,"Opposites, emotion and manner",compasivo,情け深い
 ve obire,aliviado,Expressão,,com alívio,relieved,Expressions,aliviado,ほっとした
-ve vuro,assustado,Expressão,,com susto,scared,Expressions,asustado,びっくりした、おびえた
+ve omatoli,assustado,Expressão,,com susto,scared,Expressions,asustado,びっくりした、おびえた
 ve bibenesu,estressado,Expressão,,com estresse,stressed,Expressions,estresado,ストレスのたまった
 ve mavu,submisso,Expressão,,com submissão,submissive,Expressions,sumiso,従順な
-ve mova,dominador,Expressão,,com domínio,domineering,Expressions,dominante (persona),支配的な
+ve mavi,dominador,Expressão,,com domínio,domineering,Expressions,dominante (persona),支配的な
 ve goka,talentoso,Expressão,,com talento,talented,Expressions,talentoso,才能のある
 ve melo,dependente,Expressão,,com dependência,dependent,Expressions,dependiente,依存した、頼っている
-ve mevi,disciplinado,Expressão,,com disciplina,disciplined,Expressions,disciplinado,規律正しい
-ve mevu,descuidado,Expressão,,com descuido,careless,Expressions,descuidado,不注意な、だらしない
+ve ivikera,disciplinado,Expressão,,com disciplina,disciplined,Expressions,disciplinado,規律正しい
+ve evati,descuidado,Expressão,,com descuido,careless,Expressions,descuidado,不注意な、だらしない
 uyiya,insensível,"Contrários, emoção e jeito",,,insensitive,"Opposites, emotion and manner",insensible,鈍感な
 lumi,empatia,Laços,,,empathy,Bonds,empatía,共感
 emu amazu,carente,Expressão,,que precisa de amor,needy,Expressions,necesitado de cariño,甘えんぼうの、愛情に飢えた
@@ -6566,7 +6566,7 @@ desuda,"masmorra, calabouço",Mundo geek,desu,grande lugar de porão,dungeon,Gee
 nomisa,tesouro,Mundo geek,nomi,grande objeto de moeda,treasure,Geek world,tesoro,宝物
 otixosi,"saque de vitória, espólio",Mundo geek,otixo,objeto da vitória,loot,Geek world,botín,戦利品
 vumeda,guilda,Mundo geek,vume,grande lugar da equipe,guild,Geek world,gremio (de aventureros),ギルド
-voriti,duelo,Mundo geek,vori,momento de luta,duel,Geek world,duelo (combate),決闘
+variti,duelo,Mundo geek,vari,luta + momento,duel,Geek world,duelo (combate),決闘
 voreva,"combo, sequência de golpes",Mundo geek,vore,grande ação de ataque,combo,Geek world,"combo, secuencia de golpes",コンボ、連続技
 sezivi,subir de nível,Mundo geek,sezi,ação de nível,to level up,Geek world,subir de nivel,レベルアップする
 gimesa,console de jogo,Mundo geek,gime,grande objeto de jogo,game console,Geek world,consola de juegos,ゲーム機
@@ -8294,9 +8294,9 @@ fiku pe name,amostra grátis,Comércio,,,free sample,Commerce,muestra gratis,試
 sasekoni,código de barras,Comércio,sase,linha + código,barcode,Commerce,código de barras,バーコード
 sikekoni,código QR,Mundo digital,sike,foto + código,QR code,Digital world,código QR,QRコード
 nemakopi,etiqueta de preço,Comércio,nema,preço + papel,price tag,Commerce,etiqueta de precio,値札
-hexabi,sequestrador,Crime,hexa,pessoa de sequestro,kidnapper,Crime,secuestrador,誘拐犯
-hexabu,refém,Crime,hexa,pequeno pessoa de sequestro,hostage,Crime,rehén,人質
-hexavi,sequestrar,Crime,hexa,ação de sequestro,to kidnap,Crime,secuestrar,誘拐する
+ukrihoxibi,sequestrador,Crime,ukri,pegar + crime + pessoa,kidnapper,Crime,secuestrador,誘拐犯
+ukribito,refém,Crime,ukri,pegar + pessoa,hostage,Crime,rehén,人質
+ukrihoxivi,sequestrar,Crime,ukri,pegar + crime + ação,to kidnap,Crime,secuestrar,誘拐する
 baku,quarentena,Medicina,,,quarantine,Medicine,cuarentena,隔離期間
 devimabo,passeata,Política,devi,rua + povo,protest march,Politics,"marcha de protesta, manifestación",デモ行進
 omixovimo,"voluntariado, trabalho voluntário",Convivência,omixo,voluntário + trabalho,"volunteering, volunteer work",Living together,voluntariado,ボランティア活動

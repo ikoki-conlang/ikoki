@@ -512,7 +512,7 @@
 |---|---|---|
 | Agisu telu to ilo dayo pi dobi uzita pi eto. | 昨日の夜、大雨が街に洪水を起こしました。 | The heavy rain caused a flood in the city last night. |
 | Ino duni bola to udi diso. | 少なくとも二十の家族が家を失いました。 | At least twenty families lost their homes. |
-| Mado to hona tivi pa deyi. | 市長は緊急事態を宣言しました。 | The mayor declared a state of emergency. |
+| Dobimoba to hona tivi pa deyi. | 市長は緊急事態を宣言しました。 | The mayor declared a state of emergency. |
 | Vefe to deyavi une bito la uno prazo. | 消防士たちは三人と一匹の犬を救助しました。 | The firefighters rescued three people and a dog. |
 | Ale vepi, num to ira. | 警察によると、死者はいません。 | According to the police, nobody died. |
 | Pilo to agi izo tizi pi tone. | 今朝、水が引き始めました。 | The water began to go down this morning. |
@@ -561,7 +561,7 @@
 | Oko bito evu pi da vemi? | この会社では何人が働いていますか？ | How many people work in this company? |
 | Ba evu uvu alu hu gle kre voma. | 上司がいるのが好きではないので、一人で働いています。 | I work for myself because I don't like having a boss. |
 | Ba ode duno uni tona pi na ote. | 私は一日に十二時間運転します。 | I drive twelve hours a day. |
-| Nomu vi to kalovi uzita mi itia mivo. | 昨日電話したお客さんが、注文を取り消したがっています。 | The customer who called yesterday wants to cancel the order. |
+| Nomu vi to kalovi uzita mi itia emokuho. | 昨日電話したお客さんが、注文を取り消したがっています。 | The customer who called yesterday wants to cancel the order. |
 | Da vosu gi fe abivu efe efa. | この機械はほかのものより速いです。 | This machine is faster than the other one. |
 | Elu ba evu, elu ba ge uriga. | 働けば働くほど、疲れます。 | The more I work, the more tired I get. |
 | Ula da gi unima, da aimo agimu. | 高いけれど、それだけの価値があります。 | Although it is expensive, it is worth it. |
@@ -634,7 +634,7 @@
 | Gi ifo udi uno tonaru pi biro efe biro pi uno tonaru. | 一分で命を失うより、人生の一分を失うほうがいいです。 | It is better to lose a minute in life than life in a minute. |
 | Ba ufu ake vi ake nus. | 私が知っているのは、何も知らないということだけです。 | I only know that I know nothing. |
 | Num ari ake. | 知って生まれる人はいません。 | Nobody is born knowing. |
-| Ke hu haxevi ba iru ba. | 私を殺さないものは、私を強くします。 | What does not kill me makes me stronger. |
+| Ke hu iravi ba iru ba. | 私を殺さないものは、私を強くします。 | What does not kill me makes me stronger. |
 | Li ba dro gi be, ba hu dro avu da ke. | 私があなたなら、そうはしません。 | If I were you, I would not do this. |
 | Ike kihe emu tine. | 言語を学ぶには時間がかかります。 | Learning a language takes time. |
 | Kana te go deba. | 人工知能は世界を変えます。 | Artificial intelligence is going to change the world. |
@@ -732,12 +732,12 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Bu ize: himu asi. | みんなが立ちます：裁判官が入ります。 | Everyone stands up: the judge comes in. |
-| Hiba homi hebu alu huye. | 検察官は被告を資金洗浄で起訴します。 | The prosecutor accuses the defendant of money laundering. |
-| Bamobi ova hebu: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 | The lawyer defends the defendant: there is no proof. |
+| Hiba homi himibi alu huye. | 検察官は被告を資金洗浄で起訴します。 | The prosecutor accuses the defendant of money laundering. |
+| Bamobi ova himibi: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 | The lawyer defends the defendant: there is no proof. |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 | The witness swears to tell the truth. |
-| Hobi ako kasi. | 鑑定人が書類を説明します。 | The expert explains the document. |
-| Himu oki hevi: hebu gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 | The judge reads the ruling: the defendant is innocent. |
-| Hiba te havovi. | 検察官は控訴します。 | The prosecutor is going to appeal. |
+| Akebi ako kasi. | 鑑定人が書類を説明します。 | The expert explains the document. |
+| Himu oki hamokuho: himibi gi ohivo. | 裁判官が判決を読みます：被告は無罪です。 | The judge reads the ruling: the defendant is innocent. |
+| Hiba te egihamovi. | 検察官は控訴します。 | The prosecutor is going to appeal. |
 | Num gi oviho atu ita pa hayi. | 裁判が終わるまで、だれも有罪ではありません。 | Nobody is guilty before the end of the case. |
 | Bamo gi fi pu bu. | 法はだれにとっても等しいです。 | The law is equal for everyone. |
 
@@ -825,7 +825,7 @@
 | Nema avu une ke: di ize, di izo, lu di ge pi nali. | 価格のすることは三つです：上がるか、下がるか、横ばいになるかです。 | The price does three things: it goes up, it goes down, or it moves sideways. |
 | Nana ane ogino, la ane onigo. | レバレッジは利益も増やし、損失も増やします。 | Leverage increases the profit, and increases the loss. |
 | Neyu hu gi texa. | バックテストは未来ではありません。 | A backtest is not the future. |
-| Ka hu kre mevi udi. | 規律のない人は負けます。 | Those who have no discipline lose. |
+| Ka hu kre ivikera udi. | 規律のない人は負けます。 | Those who have no discipline lose. |
 | Dopu hu ake ka be gi. | 市場はあなたがだれか知りません。 | The market does not know who you are. |
 | Nani aipa ba. Nema hu aipa. | ポジションの大きさは私しだいです。価格は違います。 | The size of the position depends on me. The price does not. |
 
@@ -1200,7 +1200,7 @@
 | Uku vepi ake ka to avu da? | 警察はだれがしたか知っていますか？ | Do the police know who did it? |
 | Hixi iri, lo nu hira. | 容疑者はいますが、証拠がありません。 | There is a suspect, but no proof. |
 | La bito vi to gi odo? | そこにいた人たちは？ | And the people who were there? |
-| Num kre bura. Da to gi ufu uno vuro. | けが人はいません。びっくりしただけです。 | Nobody is hurt. It was only a scare. |
+| Num kre bura. Da to gi ufu uno omatoli. | けが人はいません。びっくりしただけです。 | Nobody is hurt. It was only a scare. |
 | Bam hari gi da: ne koha gi hero. | 私の意見はこうです：ニュースの多くはうわさです。 | My opinion is this: many news stories are rumors. |
 | Ha. Ogi hira, uta ahu. | はい。証拠を待って、それから信じましょう。 | Yes. Wait for proof, then believe. |
 

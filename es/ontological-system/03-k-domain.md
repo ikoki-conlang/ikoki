@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ Conocimiento y sentimiento.
 | **O** | *koma* creatividad | *kome* fantasía | *komi* imaginación | *komo* soñar | *komu* sueño (al dormir) |
 | **U** |  | *kume* ilusión | *kumi* inconsciente |  |  |
 
-**Palabras más largas:** *kemuvi* observar, *kimuvi* reflexionar, *komivi* imaginar.
+**Palabras más largas:** *kemuvi* observar, *kimedeba* ideología, *kimuvi* reflexionar, *komivi* imaginar.
 
 ## K-G: Publicaciones
 
@@ -156,7 +156,7 @@ Conocimiento y vida.
 | **O** | *kora* prioridad | *kore* elección (acto de elegir) | *kori* opción | *koro* excepción |  |
 | **U** | *kura* sistema, estructura | *kure* enigma | *kuri* mito, leyenda | *kuro* truco |  |
 
-**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
+**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *keradave* directriz, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
 
 ## K-S: Documentos y significado
 
@@ -196,7 +196,7 @@ Conocimiento y habla.
 | **O** | *koha* noticia |  | *kohi* nombre |  |  |
 | **U** | *kuha* alfabeto | *kuhe* título |  | *kuho* palabra |  |
 
-**Palabras más largas:** *kahedepi* librería, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahevi* estudiar, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohahike* rueda de prensa, *kohavi* dar la noticia, *kohikopi* cédula de identidad, documento de identidad, *kohivi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhonuso* frase, oración, *kuhonusosa* párrafo, *kuhosi* línea.
+**Palabras más largas:** *kahedepi* librería, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahevi* estudiar, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohahike* rueda de prensa, *kohavi* dar la noticia, *kohihoxi* delito contra el honor, *kohikopi* cédula de identidad, documento de identidad, *kohivi* nombrar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhonuso* frase, oración, *kuhonusosa* párrafo, *kuhosi* línea.
 
 ## K-N: Computadora y red
 

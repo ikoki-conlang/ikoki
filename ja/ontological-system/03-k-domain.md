@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ _バージョン0.061b_
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
 | **U** |  | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kemuvi* 観察する、*kimuvi* じっくり考える、*komivi* 想像する。
+**もっと長い単語：** *kemuvi* 観察する、*kimedeba* イデオロギー、*kimuvi* じっくり考える、*komivi* 想像する。
 
 ## K-G：出版物
 
@@ -156,7 +156,7 @@ _バージョン0.061b_
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
 | **U** | *kura* 仕組み、体系、構造 | *kure* なぞなぞ、難問 | *kuri* 神話、伝説 | *kuro* トリック、仕掛け |  |
 
-**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*kurobi* 手品師、*kurovi* からかう、いたずらする。
+**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*kurobi* 手品師、*kurovi* からかう、いたずらする。
 
 ## K-S：書類と意味
 
@@ -196,7 +196,7 @@ _バージョン0.061b_
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
 | **U** | *kuha* アルファベット | *kuhe* 題名、タイトル |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 

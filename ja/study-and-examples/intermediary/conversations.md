@@ -108,7 +108,7 @@
 | Uku vepi ake ka to avu da? | 警察はだれがしたか知っていますか？ |
 | Hixi iri, lo nu hira. | 容疑者はいますが、証拠がありません。 |
 | La bito vi to gi odo? | そこにいた人たちは？ |
-| Num kre bura. Da to gi ufu uno vuro. | けが人はいません。びっくりしただけです。 |
+| Num kre bura. Da to gi ufu uno omatoli. | けが人はいません。びっくりしただけです。 |
 | Bam hari gi da: ne koha gi hero. | 私の意見はこうです：ニュースの多くはうわさです。 |
 | Ha. Ogi hira, uta ahu. | はい。証拠を待って、それから信じましょう。 |
 
@@ -408,8 +408,8 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Hexabi to odi. | 誘拐犯が逃げました。 |
-| La hexabu? | 人質は？ |
+| Ukrihoxibi to odi. | 誘拐犯が逃げました。 |
+| La ukribito? | 人質は？ |
 | Bi gi olivo la abiru. | 無事に自由になりました。 |
 | Vepi hixivi disodelabi. | 警察は隣の人に疑いをかけています。 |
 | Bi to aixo, la to vonivi homasi. | 彼は従って、手錠をかけられました。 |

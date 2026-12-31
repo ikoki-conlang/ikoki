@@ -1,6 +1,6 @@
 REGRAS DO IKOKI
 
-Versão 0.061b. Domínio público (CC0).
+Versão 0.062a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas lições ou pela gramática numa página. O que mudou de uma versão para outra está nas novidades, e a escrita própria do ikoki tem o guia dela.
 
@@ -137,7 +137,7 @@ PALAVRAS LONGAS: RAIZ E FINAL
 - A MÃE DA FILEIRA. Toda fileira junta filhos da mesma mãe. A mãe comum é o nome geral, quase sempre um tijolo: prado pássaro, prude peixe, protu inseto. A mãe técnica é o filho mais típico + -ki, de K, conhecimento: a classe de. Prixe gato, prixeki felino; preti rato, pretiki roedor. Pode vir também do que a classe tem de próprio: biya leite materno, biyaki mamífero; buge coluna, bugeki vertebrado.
 - Se o contexto já diz, corta-se a primeira parte: dosudi vira dosu.
 - O contexto encurta: se o assunto é o corvo, base já é o bico.
-- Quem faz algo com nome próprio leva bi: haxebi assassino, sokubi cineasta, odebi guia. 
+- Quem faz algo com nome próprio leva bi: irahoxibi assassino, sokubi cineasta, odebi guia. 
 
 TIJOLOS E COMPOSTAS
 
@@ -222,7 +222,7 @@ ORDEM DA FRASE
 - A família da mudança é ga tornar-se, ge permanecer, gi ser ou estar, go mudar, gu deixar de ser. Gi é uma das palavras mais ditas da língua, por isso tem uma consoante só, e forte.
 - O andamento da ação é pra prestes a, pre no começo, pri em andamento, pro no fim, pru concluído.
 - V transforma: ve faz da ação uma qualidade, vi faz de uma frase parte da outra (que), vo faz grupo.
-- Com fome, com sede, com medo é kre + a coisa: ba kre epibo, estou com fome. Feliz, triste, rico e pobre são qualidades do molde: ba gi amiru, estou feliz; urima triste, anipu rico, upina pobre. Nacional, mundial, humano, social é pa + a coisa: pa dabe, pa deba, pa bito, pa mabe.
+- Com fome, com sede, com medo é kre + a coisa: ba kre epibo, estou com fome. Feliz, triste, rico e pobre são qualidades do molde: ba gi amiru, estou feliz; urima triste, anipu rico, upina pobre. Nacional, mundial, humano, social é pa + a coisa: pa dabe, pa deba, pa bito, pa bitonuso.
 
 ANTES DA AÇÃO
 
@@ -258,7 +258,7 @@ A AÇÃO COMO NOME
 
 QUANDO NINGUÉM DIZ QUEM FEZ
 
-- Voz passiva não existe. Se há quem faz, ele vira o sujeito: made to tisevi diye, o hospital foi inaugurado pelo governador. Se não há, usa-se nim: nim to aili ba, fui contratado. O estado que ficou é ve + ação, ou uma qualidade: desi gi oviso, a porta está fechada.
+- Voz passiva não existe. Se há quem faz, ele vira o sujeito: mibevoma to tisevi diye, o hospital foi inaugurado pelo governador. Se não há, usa-se nim: nim to aili ba, fui contratado. O estado que ficou é ve + ação, ou uma qualidade: desi gi oviso, a porta está fechada.
 
 ESTADO E JEITO DE SER
 
@@ -485,15 +485,15 @@ B, A PESSOA
 M, A VONTADE
 
 - M é vontade: o sentimento, o poder e o governo.
-- M-B, governo, vontade + pessoa. A: maba partido, mabe sociedade, mabi soberania, mabo povo. E: meba parlamento, mebe gabinete, mebi política, mebo conselho, mebu representante. I: miba império, mibe governo, mibi república, mibo prefeitura. O: moba governante, mobe aliança, mobi associação, mobo sindicato. U: mubi participação, mubu cidadão.
-- M-D, cargos e territórios, vontade + lugar. A quem governa, E quem faz a lei, I a nobreza, O quem é enviado, U o território. A: mada presidente, made governador, madi cargo, mado prefeito, madu vereador. E: meda senador, mede deputado, medi parlamentar, medo candidato, medu eleitor. I: mida imperador, mide príncipe, midi nobre, mido cavaleiro, midu servo. O: moda embaixador, mode diplomata, modi delegado, modo mensageiro, modu espião. U: muda reino, mude província, mudi região, mudo município, mudu distrito.
+- M-B, governo, vontade + pessoa. A: maba partido, mabi soberania, mabo povo. E: mebe gabinete, mebo conselho. I: miba império, mibe governo, mibi república, mibu associação. O: moba governante, mobe aliança, mobo sindicato. U: mubi participação, mubu cidadão.
+- M-D, cargos e territórios, vontade + lugar. A: mada presidente, madi cargo, madu vereador. E: mede deputado, medo candidato. I: mida imperador, midi nobre, midu servo. O: mode diplomata, modo mensageiro. U: muda reino, mudi região, mudu distrito.
 - M-G, desejos, vontade + ritmo. A o desejo, E o que o corpo pede, I a vontade. A: maga paixão, mage prazer, magi desejo, mago atração, magu gosto. E: megi necessidade, megu enjoo. I: miga ambição, mige interesse, migi vontade.
-- M-K, normas e gestão, vontade + conhecimento. A a norma, E a permissão, I a direção, O a ideologia. A: maka decreto, make obrigação, maki regulamento, mako diretriz, maku critério. E: meka autorização, meke aprovação, meki procedimento, meko suspensão, meku proibição. I: mika liderança, mike coordenação, miki administração, miko supervisão, miku subordinação. O: moki ideologia.
-- M-L, regimes, vontade + ligação. A: mala democracia, mali regime político, malu ditadura. E: mela independência, mele autonomia, melo dependência, melu colônia. I: mili greve. U: mula rebelião, muli protesto, mulo petição.
+- M-K, normas e gestão, vontade + conhecimento. A: maka decreto, maki regulamento, maku critério. E: meke aprovação, meko suspensão. I: mika liderança, miki administração, miku subordinação. U: muki coordenação.
+- M-L, regimes, vontade + ligação. A: mala democracia, mali regime político, malu ditadura. E: mele autonomia, melo dependência. I: mila independência, mili greve. U: mula rebelião, muli protesto.
 - M-R, emoções, vontade + vida. A sorrir, E do futuro ao passado, I a emoção, U a dor que vem dos outros. A: mare sorrir. E: mera esperança, mere preocupação, meru arrependimento. I: mire encanto, miri emoção. U: muro decepção, muru solidão.
 - M-S, sentimentos, vontade + forma. A o humor, E o sentimento, I a sensação, O a tensão. A: masi humor. E: mesi sentimento. I: misi sensação, miso incômodo, misu sofrer. O: mosi tensão, moso ansiedade.
 - M-T, mandato, vontade + tempo. A da reeleição à renúncia, I o convívio. A: mata reeleição, mati mandato, matu renúncia. I: miti convívio.
-- M-V, poder e vontade, vontade + o fazer. A o poder, E a disciplina, I a intenção, da ordem à sugestão, O a pressão. A: mava poder, mave autoridade, mavu submissão. E: meva responsabilidade, mevi disciplina, mevo hábito, mevu descuido. I: miva ordem, mive exigência, mivi intenção, mivo pedido, mivu sugestão. O: mova domínio, move pressão, movi resistência, movo concessão, movu rendição.
+- M-V, poder e vontade, vontade + o fazer. A: mava poder, mavi domínio, mavu submissão. E: mevo hábito. I: miva ordem, mivi intenção, mivu sugestão. O: move pressão, movo concessão. U: muva exigência, muvi resistência.
 - M-Y, meditação, vontade + profundidade. A o estado, O a ação. A: maya devaneio, maye contemplação, mayi meditação, mayo introspecção, mayu transe. O: moya devanear, moye contemplar, moyi meditar, moyo olhar para dentro de si, moyu entrar em transe.
 - M-Z, virtude, vontade + altura. A o domínio de si, E a aceitação, I a calma, O o bem e o mal, U os exercícios. A: maza domínio de si, maze temperança, mazi escolha moral, mazo impulso. E: meza amor ao destino, meze aceitação, mezi assentimento, mezo resignação, mezu revolta interior. I: miza impassibilidade, mizi afeto, mizo perturbação, mizu tormento. O: moza o bem, moze preferível, mozi indiferente, mozo não preferível, mozu o mal. U: muza premeditação da adversidade, muzi atenção ao presente, muzu exame de consciência.
 
@@ -529,14 +529,14 @@ V, O FAZER
 - V-B, roupa, o fazer + corpo. A: vaba capacete, vabe coroa, vabo boné, vabu gola. E: veba cachecol, vebe manga, vebo cinto, vebu sapato. I: viba casaco, vibe roupa, vibo avental, vibu colete. O: voba vestido, vobi calça, vobo short, vobu roupa íntima. U: vuba bota, vube tênis, vubi chinelo, vubo chapéu, vubu meia.
 - V-D, viagem, o fazer + lugar. A: vada pistão, vade viagem, vadi veículo, vadu canoa. E: veda avião, vede metrô, vedi bilhete de viagem, vedu bonde. I: vida caminhão, vidi embarcação, vido carro. O: voda navio, vode submarino, vodi barco, vodo motocicleta, vodu bicicleta. U: vuda aeroporto, vude porto, vudi rota, vudo estação, vudu parada.
 - V-F, funções, o fazer + comparação. A: vafa diretor, vafe gerente, vafi coordenador, vafo assistente, vafu estagiário. E: vefa piloto, vefe bombeiro, vefi atendente, vefo garçom, vefu porteiro. I: vifa banqueiro, vife empresário, vifi corretor, vifu ambulante. O: vofa comandante de voo, vofe motorista, vofi passageiro, vofu clandestino. U: vufa diretoria.
-- V-G, militar, o fazer + ritmo, a marcha. A: vaga pistola, vage canhão, vagi armamento, vago arma, vagu munição. E: vega explosão, vege tiro, vegi golpe, vego soco, vegu empurrão. I: viga exército, vige tropa, vigi militar, vigo patrulha, vigu recruta. O: voga bomba, voge major, vogi patente militar, vogo tenente, vogu sargento. U: vuga coronel.
+- V-G, militar, o fazer + ritmo, a marcha. A: vaga pistola, vagi armamento, vago arma, vagu munição. E: vege tiro, vego soco. I: viga exército, vigi militar, vigu recruta. O: voga bomba, voge major, vogo tenente. U: vuga coronel, vugi golpe, vugu sargento.
 - V-H, agasalho, roupa íntima e de banho, o fazer + fala. A: vaha gorro, vahe capuz, vahi lenço, vaho garrafa, vahu véu. E: veha blusa, vehe camiseta, vehi luva, veho regata. I: viha poncho, vihe jaqueta, vihi agasalho, viho moletom, vihu xale. O: voha sutiã, vohe experiência, voho cueca, vohu calcinha. U: vuha maiô, vuhe biquíni, vuhi roupa de banho, vuhu sunga.
 - V-K, aparelhos elétricos, o fazer + conhecimento. A: vaka geladeira, vake rádio, vaki eletrodoméstico, vako micro-ondas, vaku liquidificador. E: veka aquecedor, veke fogão, veki ventilador, veko cabo elétrico, veku ar-condicionado. I: vike bateria, viki aparelho, viko eletricidade, viku tomada. O: voka antena, voke pescador, voki televisão, voko câmera, voku microfone. U: vuka impressora, vuke monitor, vuki periférico, vuko caixa de som, vuku fone de ouvido.
 - V-L, fios, joias e bolsas, o fazer + ligação: o que amarra, enfeita e carrega. A: vala bagagem, vale agulha, vali pacote, valo sacola, valu carteira. E: vela corda, vele barbante, veli joia, velo linha de costura, velu fiapo. I: vila colar, vile bolsa, vili pulseira, vilu brinco. O: vola mala, vole mochila, voli saco, volo estojo, volu fio. U: vula máquina de costura, vule tesoura, vuli dedal, vulo anel, vulu porta-moedas.
 - V-M, trabalho, o fazer + vontade. A: vama indústria, vami trabalhador, vamu franquia. E: veme mestre, vemi empresa, vemo ajudante. I: vima obra, vimi serviço, vimo trabalho, vimu tarefa. O: voma chefe, vome gestão, vomo turma, vomu grupo de aventura. U: vuma maestria, vume equipe, vumi profissão, vumu aprendizado.
 - V-N, costura, o fazer + quantidade. A: vana bordado, vane renda de tecido, vani costura, vano remendo, vanu rasgo. E: vena zíper, vene fivela, veni fecho, veno botão de roupa, venu bolso. I: vina jeans, vine veludo, vini molde, vino linho, vinu malha. O: vona decote, vone alfinete, voni tecido, vonu bainha. U: vuna roupa colorida, vune estampa xadrez, vuni estampa, vuno listra, vunu estampa de bolinhas.
 - V-P, profissões, o fazer + relação: quem faz algo pelos outros. A: vapa general, vapi enfermeiro, vapu guarda. E: vepe psicólogo, vepi policial, vepo farmacêutico. I: vipa engenheiro, vipu secretário. O: vope pedreiro, vopo mecânico. U: vupa fazendeiro, vupe soldado, vupi pastor, vupu faxineiro.
-- V-R, cultivo, luta e perigo, o fazer + vida. A o que trabalha a terra, O a luta, U o perigo. A: vara arado, vare foice, varo ancinho, varu regador. O: vora batalha, vore ataque, vori luta, voro recuo, voru fuga. U: vura destruição, vure dano, vuri risco, vuro susto, vuru alarme.
+- V-R, cultivo, luta e perigo, o fazer + vida. A: vara arado, vare foice, vari luta, varo ancinho, varu regador. E: vera arco de atirar, vere lança, veri arma de combate, vero espada, veru adaga. I: vira arqueiro, vire lanceiro, viri guerreiro, viro samurai, viru ninja. O: vore ataque, voro recuo. U: vura destruição, vuri risco, vuru alarme.
 - V-R, luta. E é a arma, I é quem a usa, do que atinge mais longe ao mais perto: vera arco e vira arqueiro, vere lança e vire lanceiro, veri arma de combate e viri guerreiro, vero espada e viro samurai, veru adaga e viru ninja.
 - V-S, utensílios, o fazer + forma. A: vasa baú, vase balde, vasi xícara, vaso faca, vasu lata. E: vesa copo, vese frigideira, veso chaleira, vesu bule. I: visa caldeirão, vise panela, visi objeto, visu pires. O: vosa tigela, vosi prato, voso hashi, vosu máquina. U: vuso caixa, vusu palito de dente.
 - V-T, partes do carro, o fazer + tempo. A: vata capô, vate para-brisa, vati lataria, vatu porta-malas. E: veta farol, vete pisca-pisca, veti painel do carro, veto volante, vetu buzina. I: vita acelerador, vite marcha do carro, viti câmbio do carro, vito embreagem, vitu freio. O: vota motor, vote biela, voto cilindro, votu virabrequim. U: vuta escapamento, vuti arrefecimento, vutu radiador.
@@ -598,20 +598,20 @@ F, A COMPARAÇÃO
 H, A FALA
 
 - H é fala: a voz, a palavra dada e a justiça.
-- H-B, quem fala na justiça, fala + pessoa. A quem julga e registra, E as partes, I quem defende e acusa pelo Estado, O os que entendem do assunto. A: haba ministro do supremo, habe desembargador, habi magistrado, habo escrivão, habu oficial de justiça. E: heba autor da ação, hebi parte do processo, hebu réu. I: hiba promotor, hibi mediador, hibu defensor público. O: hoba jurista, hobi perito, hobo tabelião.
-- H-D, reuniões, fala + lugar. A do congresso à consulta, I a sessão. A: hada congresso, hade conferência, hadi reunião, hado comissão, hadu consulta. I: hida cúpula, hidi sessão.
+- H-B, quem fala na justiça, fala + pessoa. A: haba ministro do supremo, habi magistrado, habu oficial de justiça. I: hiba promotor, hibi mediador, hibu defensor público. O: hobo tabelião.
+- H-D, reuniões, fala + lugar. A: hada congresso, hadi reunião, hadu consulta. I: hida cúpula, hidi sessão.
 - H-F, quanto se afirma, fala + comparação. A a certeza, E a possibilidade, I o destaque. A: hafa certamente, hafi possivelmente. E: hefi possibilidade. I: hifa principalmente, hife especialmente, hifi inclusive, hifo simplesmente, hifu sequer.
-- H-G, ramos do direito, fala + ritmo. A os grandes ramos, E os da vida de cada um, O o direito. A: haga direito constitucional, hage direito administrativo, hagi ramo do direito, hago direito empresarial, hagu direito civil. E: hega direito penal, hege direito tributário, hegi direito do trabalho, hego direito do consumidor, hegu direito de família. O: hogi direito.
+- H-G, ramos do direito, fala + ritmo. A: hagi ramo do direito.
 - H-K, conversa, fala + conhecimento. A: haka interrogatório, hake questionário. E: heka polêmica, heke diálogo, heki conversa, heko bate-papo, heku cochicho. I: hika grito, hike pergunta, hiku murmúrio. O: hoka oratória, hoki linguagem, hoko sotaque, hoku gíria. U: huki resposta, huko voz.
-- H-L, contratos e bens, fala + ligação. A o contrato, E o bem, I a herança, O a indenização. A: hala vigência, hale prorrogação, hali cláusula, halo quebra de contrato, halu rescisão. E: hela escritura de imóvel, hele posse, heli bem jurídico, helo usufruto, helu penhora. I: hila testamento, hili inventário de bens, hilo partilha. O: holi indenização.
-- H-M, julgamento, fala + vontade. A: hamo tribunal, hamu defensor. E: hema absolvição, heme reparação, hemu escravo. I: hima tribunal supremo, hime sentença, himi julgamento, himu juiz. O: homa prisão, home multa, homi acusar, homu acusador. U: huma tortura, hume castigo.
-- H-N, declarações, fala + quantidade. A o que se declara, E o que se diz de alguém, O a ação. A: hana declaração, hane afirmação, hani expressão, hano menção, hanu omissão. E: hena homenagem, hene recomendação, heni avaliação, heno reclamação, henu insulto. O: hona declarar, honi expressar, hono mencionar.
+- H-L, contratos e bens, fala + ligação. A: hala vigência, hali cláusula, halu rescisão. E: hele posse, helo usufruto. I: hila testamento, hili inventário de bens.
+- H-M, julgamento, fala + vontade. A: hamo tribunal, hamu defensor. E: heme reparação, hemu escravo. I: hima tribunal supremo, himi julgamento, himu juiz. O: homa prisão, home multa, homi acusar. U: huma tortura, humi castigo.
+- H-N, declarações, fala + quantidade. A: hana declaração, hani expressão, hanu omissão. E: hene recomendação, heno reclamação. I: hina avaliação. O: hona declarar, honi expressar, hono mencionar. U: hunu insulto.
 - H-R, verdade e engano, fala + vida. A: hari opinião, haru realidade. E: here fato, heri segredo, hero boato, heru engano. I: hira prova, hire evidência, hiri argumento, hiro indício, hiru palpite. O: hora corrigir, hore precisão, hori resultado, horo deslize. U: hura revelação, hure confissão, huri caso, huro disfarce, huru fraude.
 - H-S, gramática, fala + forma. O as classes de palavras. A, pontuação: hasa ponto final, hase ponto e vírgula, hasu vírgula. E: hesa ponto de exclamação, hesi aspas, hesu ponto de interrogação. O: hosa verbo, hose advérbio, hosi gramática, hoso adjetivo, hosu substantivo.
-- H-T, pena e prazo, fala + tempo. A: hata prisão perpétua, hate pena, hato liberdade condicional, hatu serviço comunitário. E: heta imprescritível, hete regime fechado, heti prazo legal, hetu prescrição. I: hita prisão preventiva, hiti prisão temporária, hitu flagrante. O: hota anistia, hote indulto, hoti fiança, hoto habeas corpus.
-- H-V, o processo, fala + o fazer. A os passos, E a decisão, I o depoimento, O a culpa, U o resultado. A: hava petição inicial, have contestação na justiça, havi audiência, havo recurso na justiça, havu coisa julgada. E: heva acórdão, hevi decisão judicial, hevo despacho, hevu liminar. I: hiva juramento, hivi depoimento, hivu perjúrio. O: hova dolo, hove imprudência, hovi responsabilidade legal, hovo negligência, hovu caso fortuito. U: huva procedente, huvi acordo judicial, huvu improcedente.
-- H-X, crime, fala + lado: o lado contra a lei. A: haxa massacre, haxe assassinato, haxi violência, haxo agressão, haxu ameaça. E: hexa sequestro, hexe assalto, hexo furto, hexu infração. I: hixi suspeito. O: hoxa criminoso, hoxi crime, hoxo testemunha, hoxu vítima. U: huxa organização criminosa, huxe ladrão, huxi quadrilha, huxu cúmplice.
-- H-Y, o caso, fala + profundidade. A os passos, E o abuso, O contra a honra, U com dinheiro. A: haya denúncia, haye inquérito, hayi processo judicial, hayo condenação, hayu detenção. E: heya terrorismo, heye tráfico, heyi abuso, heyo assédio, heyu ofensa. I: hiyi postura. O: hoya calúnia, hoye difamação, hoyi crime contra a honra, hoyo injúria. U: huya desvio de dinheiro público, huye lavagem de dinheiro, huyi crime financeiro, huyo suborno, huyu sonegação.
+- H-T, pena e prazo, fala + tempo. A: hata prisão perpétua, hate pena, hatu serviço comunitário. E: hete regime fechado. I: hita prisão preventiva, hiti prisão temporária, hitu flagrante. O: hote indulto, hoto habeas corpus.
+- H-V, o processo, fala + o fazer. A: hava petição inicial, havi audiência, havu coisa julgada. E: hevo despacho. I: hiva juramento, hivi depoimento, hivu perjúrio. O: hove imprudência, hovo negligência. U: huva procedente, huvi acordo judicial, huvu improcedente.
+- H-X, crime, fala + lado: o lado contra a lei. A: haxa massacre, haxi violência, haxu ameaça. E: hexe assalto, hexo furto. I: hixi suspeito. O: hoxi crime, hoxo testemunha. U: huxa organização criminosa, huxe ladrão, huxi quadrilha, huxu cúmplice.
+- H-Y, o caso, fala + profundidade. A: haya denúncia, hayi processo judicial, hayu detenção. E: heye tráfico, heyo assédio. I: hiya abuso, hiyi postura. O: hoye difamação, hoyo injúria. U: huya desvio de dinheiro público, huyi crime financeiro, huyu sonegação.
 - H-Z, lógica, fala + altura. A os pontos de partida, E o raciocínio, I tese, síntese e antítese, O a coerência, U a demonstração. A: haza axioma, haze premissa, hazi proposição, hazo inferência, hazu corolário. E: heza dedução, hezi raciocínio, hezo analogia, hezu indução. I: hiza tese, hizi síntese, hizu antítese. O: hoza coerência, hozi dialética, hozo paradoxo, hozu falácia. U: huza teorema, huzi demonstração matemática, huzu conjectura.
 
 N, A QUANTIDADE
@@ -643,7 +643,7 @@ D, O LUGAR
 - D-D, construção, lugar + lugar, o que se ergue. A: dade laje, dadu ferragem de obra. E: deda acabamento de obra, dedi revestimento, dedo reboco, dedu argamassa. I: didi encanamento, didu esgoto. O: doda construção, dode reforma, dodi canteiro de obras, dodu demolição.
 - D-F, floresta, fronteira e torre, lugar + comparação. E: defu torre. O: dofa floresta. U: dufo fronteira.
 - D-G, lugares de esporte, lugar + ritmo. A: daga estádio, dage piscina, dagi quadra, dago academia de ginástica. E: dega telhado, dege ginásio, degi fechadura, dego maçaneta, degu dobradiça. I: diga tranca, digi cadeado, digu trinco. O: doga vitral, dogi cortina, dogu claraboia. U: duga portão.
-- D-H, casas públicas, lugar + fala. A: daha senado, dahe câmara, dahi assembleia. E: deha ministério, dehe secretaria, dehi instituição, deho departamento, dehu agência. I: diha quartel, dihe delegacia, dihi posto, diho parede, dihu cela. O: dohe cartório. U: duha banco, duhe mar, duhu guichê.
+- D-H, casas públicas, lugar + fala. A: daha senado, dahi assembleia, dahu câmara. E: dehe secretaria, deho departamento. I: diha quartel, dihi posto, diho parede, dihu cela. O: dohe cartório, doho agência. U: duha banco, duhe mar, duhi instituição, duhu guichê.
 - D-K, escola, lugar + conhecimento. A: daka universidade, dake faculdade, dako escola, daku creche. I: dika campus, dike auditório, diki laboratório, diko estúdio, diku cabine.
 - D-L, lugar, lugar + ligação. A: dala topo, dale superfície, dali meio, dalo base, dalu fundo. E: dela lado, deli posição, delo vizinhança. I: dila ambiente, dile área, dili lugar, dilo canto, dilu ponto exato. O: dola frente, dolu verso. U: dula distância.
 - D-M, moradia e hospedagem, lugar + vontade. A: dama palácio, dame sala, dami residência, damo apartamento, damu cabana. E: deme pousada, demi alojamento, demo abrigo, demu hotel. I: dime banheiro, dimi cômodo, dimu barraco. O: doma salão, domi castelo. U: dumo quarto.
@@ -659,7 +659,7 @@ D, O LUGAR
 L, A LIGAÇÃO
 
 - L é ligação: as relações, a comunicação e o sagrado.
-- L-B, guarda, ligação + pessoa. A quem cuida de quem. A: laba adoção, labe tutela, labi guarda de criança, labu orfandade. I: libi graça.
+- L-B, guarda, ligação + pessoa. A: laba adoção, labi guarda de criança, labu orfandade. I: libi graça.
 - L-D, coletividade, ligação + lugar. A: lada federação, ladi entidade, ladu comitê. E: lede população, ledo tribo. I: lida nação, lidi habitante, lidu nativo. O: lode coletivo, lodo comunidade. U: luda dono, ludi residente, ludu refugiado.
 - L-G, celebração, ligação + ritmo. A: laga Natal, lagi celebração, lagu Finados. E: lege formatura, lego despedida. I: liga férias, ligi feriado, ligu saudação. O: loge batizado, logo pêsames. U: luga parabéns, lugi cerimônia, lugu funeral.
 - L-H, comunicação, ligação + fala. Do público ao pessoal: A os meios, E a apresentação, I a fama, O quem ouve. A: laha imprensa, lahe canal, lahi comunicação, laho entrevista, lahu recado. E: leha discurso, lehe palestra, lehi apresentação, leho anúncio, lehu lema. I: liha fama, lihe popularidade, lihi reputação, liho crítica, lihu escândalo. O: loha público, lohe plateia, lohi fã, loho ouvinte.
@@ -707,6 +707,7 @@ CORPO E SAÚDE
 
 - Especialista é a parte do corpo + beri: badeberi cardiologista, biyoberi neurologista.
 - A saúde anda em séries, e o começo diz a parte do corpo. Doença, beha: badobeha amigdalite, puzebeha bronquite, bodabeha gastrite. Golpe súbito, toli relâmpago: bosatoli derrame cerebral, boyitoli cãibra, bayotoli fratura. Exame de imagem, sike foto: bayosike raio X, besusike tomografia.
+- A justiça e o governo andam em séries, e o final diz o tipo da coisa. Ramo do direito, bamo lei: hoxibamo direito penal, vimobamo direito do trabalho, novabamo direito tributário. Crime, hoxi: irahoxi assassinato, ukrihoxi sequestro, omahoxi terrorismo. Quem manda, moba governante e voma chefe: dobimoba prefeito, mibevoma governador, vepivoma delegado. Papel e palavra do tribunal: hamokopi acórdão, hatekuho sentença, imokopi autorização.
 - Metabolismo vai do excesso à falta: besunesura obesidade, prere diabetes, prero desnutrição, beyabeha anemia.
 - besusa fica com casca e couro; a pele da pessoa é buye.
 
@@ -816,10 +817,10 @@ ECONOMIA E MERCADO
 
 DIREITO
 
-- Nos ramos, haga a hagu vai do público ao privado; hega a hegu vai da força do Estado à intimidade da família.
-- A intenção desce em H-V com O: hova dolo, hove imprudência, hovo negligência, hovu caso fortuito.
+- Nos ramos, dabebamo a bitobamo vai do público ao privado; hoxibamo a bolabamo vai da força do Estado à intimidade da família.
+- A intenção desce em H-V com O: imihoxi dolo, hove imprudência, hovo negligência, igitoli caso fortuito.
 - Entre quem acusa (hiba promotor) e quem defende (hibu defensor público), o centro é o mediador, hibi.
-- Contra a honra, na ordem da lei: hoya calúnia, hoye difamação, hoyo injúria.
+- Contra a honra, na ordem da lei: ohekuho calúnia, hoye difamação, hoyo injúria.
 
 FILOSOFIA
 

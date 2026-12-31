@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ _バージョン0.061b_
 | **O** | *dopa* ステーキ店 | *dope* ピザ屋 | *dopi* レストラン | *dopo* 軽食店 | *dopu* 市場 |
 | **U** | *dupa* ケーキ屋 | *dupe* 工場 |  |  | *dupu* バー |
 
-**もっと長い単語：** *dapusi* 屋台、*dipebi* パン職人、*dipubi* 肉屋の人、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopusi* 店舗、事業所、*dupabi* 菓子職人、*dupebi* メーカー、製造業者。
+**もっと長い単語：** *dapusi* 屋台、*dipebi* パン職人、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopusi* 店舗、事業所、*dupabi* 菓子職人、*dupebi* メーカー、製造業者。
 
 ## D-K：学校：場所
 
@@ -89,7 +89,7 @@ _バージョン0.061b_
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabebeha* 流行病、*dabegeru* 国歌、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehuko* 大使、*dabehukodi* 大使館、*dabeplasibi* 移民、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -166,7 +166,7 @@ _バージョン0.061b_
 | **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
 | **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -174,13 +174,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daha* 上院 | *dahe* 下院 | *dahi* 議会 |  |  |
-| **E** | *deha* 省、省庁 | *dehe* 局（役所の） | *dehi* 公的機関 | *deho* 部、部門 | *dehu* 支所、代理店 |
-| **I** | *diha* 兵舎 | *dihe* 警察署 | *dihi* 詰所、署 | *diho* 壁 | *dihu* 独房 |
-| **O** |  | *dohe* 公証役場 |  |  |  |
-| **U** | *duha* 銀行 | *duhe* 海 |  |  | *duhu* 窓口、カウンター |
+| **A** | *daha* 上院 |  | *dahi* 議会 |  | *dahu* 下院 |
+| **E** |  | *dehe* 局（役所の） |  | *deho* 部、部門 |  |
+| **I** | *diha* 兵舎 |  | *dihi* 詰所、署 | *diho* 壁 | *dihu* 独房 |
+| **O** |  | *dohe* 公証役場 |  | *doho* 支所、代理店 |  |
+| **U** | *duha* 銀行 | *duhe* 海 | *duhi* 公的機関 |  | *duhu* 窓口、カウンター |
 
-**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所、*dihohi* 壁の落書き、*dihoru* やもり、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）、*duheba* 提督、*duhebu* 海賊、*duhehi* 貝がら、*duhepabe* サーフボード、*duhera* たこ（動物）、*duhere* ロブスター、*duheri* くらげ、*duheru* ひとで、*duheva* 海軍、*duhevade* 船旅、クルーズ。
+**もっと長い単語：** *dahabi* 上院議員、*dihohi* 壁の落書き、*dihoru* やもり、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）、*duheba* 提督、*duhebu* 海賊、*duhehi* 貝がら、*duhepabe* サーフボード、*duhera* たこ（動物）、*duhere* ロブスター、*duheri* くらげ、*duheru* ひとで、*duheva* 海軍、*duhevade* 船旅、クルーズ、*duhisi* 研究所、機関。
 
 ## D-N：完全さ
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,12 +40,12 @@ Speech and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hata* life imprisonment | *hate* penalty, sentence |  | *hato* parole | *hatu* community service |
-| **E** | *heta* not subject to a statute of limitations | *hete* closed prison regime | *heti* legal deadline |  | *hetu* statute of limitations |
+| **A** | *hata* life imprisonment | *hate* penalty, sentence |  |  | *hatu* community service |
+| **E** |  | *hete* closed prison regime |  |  |  |
 | **I** | *hita* pretrial detention |  | *hiti* temporary detention |  | *hitu* caught in the act |
-| **O** | *hota* amnesty | *hote* pardon (legal) | *hoti* bail | *hoto* habeas corpus |  |
+| **O** |  | *hote* pardon (legal) |  | *hoto* habeas corpus |  |
 
-**Longer words:** *hotavi* to grant amnesty.
+**Longer words:** *hatekera* parole, *hatekuho* sentence (verdict).
 
 ## H-K: Conversation
 
@@ -67,12 +67,11 @@ Speech and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haba* supreme court justice | *habe* appellate judge | *habi* magistrate | *habo* court clerk | *habu* bailiff |
-| **E** | *heba* plaintiff |  | *hebi* party |  | *hebu* defendant |
+| **A** | *haba* supreme court justice |  | *habi* magistrate |  | *habu* bailiff |
 | **I** | *hiba* prosecutor |  | *hibi* mediator |  | *hibu* public defender |
-| **O** | *hoba* jurist |  | *hobi* forensic expert | *hobo* notary |  |
+| **O** |  |  |  | *hobo* notary |  |
 
-**Longer words:** *hibivi* to mediate, *hobivi* to examine as an expert.
+**Longer words:** *hibivi* to mediate.
 
 ## H-M: Judgment
 
@@ -81,12 +80,12 @@ Speech and feeling.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *hamo* court | *hamu* defender |
-| **E** | *hema* acquittal | *heme* reparation |  |  | *hemu* slave |
-| **I** | *hima* supreme court | *hime* sentence (verdict) | *himi* trial, judgment |  | *himu* judge |
-| **O** | *homa* prison | *home* fine (penalty) | *homi* to accuse |  | *homu* accuser |
-| **U** | *huma* torture | *hume* punishment |  |  |  |
+| **E** |  | *heme* reparation |  |  | *hemu* slave |
+| **I** | *hima* supreme court |  | *himi* trial, judgment |  | *himu* judge |
+| **O** | *homa* prison | *home* fine (penalty) | *homi* to accuse |  |  |
+| **U** | *huma* torture |  | *humi* punishment |  |  |
 
-**Longer words:** *hamoheri* court confidentiality, *hemavi* to acquit, *himivi* to judge, *homadu* cage, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *humevi* to punish.
+**Longer words:** *hamobito* party (to a case), *hamohate* conviction, *hamohatevi* to convict, to condemn, *hamoheri* court confidentiality, *hamokopi* appellate ruling, *hamokuho* court decision, *hamoplikobi* court clerk, *hamovoma* appellate judge, *himibi* defendant, *himivi* to judge, *homadu* cage, *homaname* bail, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *homibi* accuser, *humivi* to punish.
 
 ## H-G: Branches of law
 
@@ -94,9 +93,7 @@ Speech and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haga* constitutional law | *hage* administrative law | *hagi* branch of law | *hago* business law | *hagu* civil law |
-| **E** | *hega* criminal law | *hege* tax law | *hegi* labor law | *hego* consumer law | *hegu* family law |
-| **O** |  |  | *hogi* law |  |  |
+| **A** |  |  | *hagi* branch of law |  |  |
 
 ## H-V: The proceedings
 
@@ -104,13 +101,13 @@ Speech and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hava* complaint | *have* statement of defense | *havi* court hearing | *havo* appeal | *havu* final judgment |
-| **E** | *heva* appellate ruling |  | *hevi* court decision | *hevo* court order | *hevu* injunction |
-| **I** | *hiva* oath |  | *hivi* testimony |  | *hivu* perjury |
-| **O** | *hova* intent | *hove* recklessness | *hovi* legal liability | *hovo* negligence | *hovu* act of God |
-| **U** | *huva* granted |  | *huvi* court settlement |  | *huvu* dismissed |
+| **A** | *hava* complaint (initial petition) |  | *havi* court hearing |  | *havu* final judgment (res judicata) |
+| **E** |  |  |  | *hevo* court order |  |
+| **I** | *hiva* oath |  | *hivi* testimony, deposition |  | *hivu* perjury |
+| **O** |  | *hove* recklessness |  | *hovo* negligence |  |
+| **U** | *huva* granted, well-founded |  | *huvi* court settlement |  | *huvu* dismissed, unfounded |
 
-**Longer words:** *havevi* to contest, *havovi* to appeal, *hivavi* to swear, *hivivi* to testify.
+**Longer words:** *hivavi* to swear, *hivivi* to testify.
 
 ## H-R: Truth and deception
 
@@ -124,7 +121,7 @@ Speech and life.
 | **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
 | **U** | *hura* revelation | *hure* confession | *huri* case | *huro* disguise | *huru* fraud |
 
-**Longer words:** *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
+**Longer words:** *heribosi* spy, *heriname* bribe, bribery, *herinamevi* to bribe, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
 
 ## H-S: Grammar
 
@@ -152,11 +149,13 @@ Speech and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hana* declaration | *hane* affirmation | *hani* expression | *hano* mention | *hanu* omission |
-| **E** | *hena* tribute | *hene* recommendation | *heni* evaluation | *heno* complaint | *henu* insult |
+| **A** | *hana* declaration, statement |  | *hani* expression |  | *hanu* omission |
+| **E** |  | *hene* recommendation |  | *heno* complaint |  |
+| **I** | *hina* evaluation, assessment |  |  |  |  |
 | **O** | *hona* to declare |  | *honi* to express | *hono* to mention |  |
+| **U** |  |  |  |  | *hunu* insult |
 
-**Longer words:** *henevi* to recommend, *henivi* to evaluate, *henuvi* to insult.
+**Longer words:** *henevi* to recommend, *hinavi* to evaluate, *hunuvi* to insult.
 
 ## H-D: Meetings
 
@@ -164,7 +163,7 @@ Speech and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hada* congress | *hade* conference | *hadi* meeting | *hado* commission | *hadu* consultation |
+| **A** | *hada* congress |  | *hadi* meeting |  | *hadu* consultation, appointment |
 | **I** | *hida* summit |  | *hidi* session |  |  |
 
 **Longer words:** *haduvi* to consult.
@@ -175,12 +174,11 @@ Speech and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hala* legal validity | *hale* extension | *hali* clause | *halo* breach of contract | *halu* termination of contract |
-| **E** | *hela* property deed | *hele* possession | *heli* legal interest | *helo* usufruct | *helu* seizure of assets |
-| **I** | *hila* will |  | *hili* inventory of an estate | *hilo* division of assets |  |
-| **O** |  |  | *holi* compensation |  |  |
+| **A** | *hala* legal validity, being in force |  | *hali* clause |  | *halu* termination of contract |
+| **E** |  | *hele* possession |  | *helo* usufruct |  |
+| **I** | *hila* will (legal document), testament |  | *hili* inventory of an estate |  |  |
 
-**Longer words:** *halevi* to extend, *haluvi* to terminate a contract, *heluvi* to seize assets, *hilovi* to divide assets, *holivi* to compensate.
+**Longer words:** *haluvi* to terminate a contract.
 
 ## H-X: Crime
 
@@ -188,13 +186,13 @@ Speech and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haxa* massacre | *haxe* murder | *haxi* violence | *haxo* aggression | *haxu* threat |
-| **E** | *hexa* kidnapping | *hexe* robbery |  | *hexo* theft | *hexu* infraction |
+| **A** | *haxa* massacre |  | *haxi* violence |  | *haxu* threat |
+| **E** |  | *hexe* robbery |  | *hexo* theft |  |
 | **I** |  |  | *hixi* suspect |  |  |
-| **O** | *hoxa* criminal |  | *hoxi* crime | *hoxo* witness | *hoxu* victim |
+| **O** |  |  | *hoxi* crime | *hoxo* witness |  |
 | **U** | *huxa* criminal organization | *huxe* thief | *huxi* gang |  | *huxu* accomplice |
 
-**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexabi* kidnapper, *hexabu* hostage, *hexavi* to kidnap, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal code, *hoxovi* to testify.
+**Longer words:** *haxuvi* to threaten, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal law, *hoxibamokahe* criminal code, *hoxibi* criminal, *hoxovi* to testify.
 
 ## H-Y: The case
 
@@ -202,13 +200,13 @@ Speech and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haya* denunciation | *haye* inquiry | *hayi* lawsuit | *hayo* conviction | *hayu* detention |
-| **E** | *heya* terrorism | *heye* trafficking | *heyi* abuse | *heyo* harassment | *heyu* offense |
-| **I** |  |  | *hiyi* posture |  |  |
-| **O** | *hoya* slander | *hoye* defamation | *hoyi* crime against honor | *hoyo* verbal injury |  |
-| **U** | *huya* embezzlement of public funds | *huye* money laundering | *huyi* financial crime | *huyo* bribe | *huyu* tax evasion |
+| **A** | *haya* denunciation, formal charge |  | *hayi* lawsuit |  | *hayu* detention |
+| **E** |  | *heye* trafficking |  | *heyo* harassment |  |
+| **I** | *hiya* abuse |  | *hiyi* posture, stance |  |  |
+| **O** |  | *hoye* defamation |  | *hoyo* insult (legal offense) |  |
+| **U** | *huya* embezzlement of public funds |  | *huyi* financial crime |  | *huyu* tax evasion |
 
-**Longer words:** *hayavi* to denounce, *hayivi* to sue, *hayovi* to convict, *heyabi* terrorist, *heyuvi* to offend, *hoyavi* to slander, *hoyevi* to defame, *huyovi* to bribe, *huyuvi* to evade taxes.
+**Longer words:** *hayavi* to denounce, *hayibi* plaintiff, *hayivi* to sue, *hoyevi* to defame, *huyuvi* to evade taxes.
 
 ## H-Z: Logic
 

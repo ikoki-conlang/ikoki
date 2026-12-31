@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.061b_
+_Version 0.062a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Person and time.
 | **O** | *bota* girl |  | *boti* woman, lady | *boto* boy | *botu* child |
 | **U** |  | *bute* man | *buti* baby | *buto* baby (boy) |  |
 
-**Longer words:** *betaduse* cradle, crib, *betapema* pacifier, *betaplavebi* nanny, *betari* stork, *betasi* diaper, *betavido* baby stroller, stroller, *bitobamo* civil code, *bitosi* statue, *botiberi* gynecologist, *botikime* feminism, *botiri* mermaid, *botuberi* pediatrician, *botuboru* measles, *botudako* kindergarten, preschool, *botuname* alimony, child support, *buteprulo* semen.
+**Longer words:** *betaduse* cradle, crib, *betapema* pacifier, *betaplavebi* nanny, *betari* stork, *betasi* diaper, *betavido* baby stroller, stroller, *bitobamo* civil law, *bitobamokahe* civil code, *bitonuso* society, *bitosi* statue, *botiberi* gynecologist, *botikime* feminism, *botiri* mermaid, *botuberi* pediatrician, *botuboru* measles, *botudako* kindergarten, preschool, *botuname* alimony, child support, *buteprulo* semen.
 
 ## B-K: Disease and diagnosis
 
@@ -100,7 +100,7 @@ Person and feeling.
 | **I** | *bima* merit | *bime* right (legal) | *bimi* value | *bimo* duty | *bimu* equality |
 | **U** | *buma* conscience | *bume* leg | *bumi* character (moral) |  | *bumu* dignity |
 
-**Longer words:** *bamobi* lawyer, *bamobivi* to practice law, *bimivi* to be worth, *bumeplizo* to kneel, *bumeri* heron, *bumevi* to crouch, to squat.
+**Longer words:** *bamobi* lawyer, *bamobivi* to practice law, *bamodiso* parliament, *bamodisobi* member of parliament, *bamokeyi* law (the discipline), *bamokeyibi* jurist, *bamonesu* legal liability, *bamosi* legal interest, legal good, *bamotine* legal deadline, *bimivi* to be worth, *bumeplizo* to kneel, *bumeri* heron, *bumevi* to crouch, to squat.
 
 ## B-G: Details of the body and temperament
 
@@ -224,7 +224,7 @@ Person and links.
 | **O** | *bola* family | *bole* stepdaughter | *boli* son | *bolo* grandson | *bolu* stepson |
 | **U** | *bula* granddaughter | *bule* great-granddaughter | *buli* grandchild | *bulo* brother | *bulu* great-grandson |
 
-**Longer words:** *bulofi* twin.
+**Longer words:** *bolabamo* family law, *bolidabe* colony, *bolidabevi* to colonize, *bulofi* twin.
 
 ## B-X: Body hair and hair
 

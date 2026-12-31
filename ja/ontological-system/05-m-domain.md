@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -49,12 +49,12 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maka* 法令 | *make* 義務（契約などの） | *maki* 規則 | *mako* 指針 | *maku* 基準 |
-| **E** | *meka* 許可 | *meke* 承認 | *meki* 手続き | *meko* 停止 | *meku* 禁止 |
-| **I** | *mika* 指導力 | *mike* 調整 | *miki* 管理 | *miko* 監督 | *miku* 従属 |
-| **O** |  |  | *moki* イデオロギー |  |  |
+| **A** | *maka* 法令、布告 |  | *maki* 規則、規約 |  | *maku* 基準 |
+| **E** |  | *meke* 承認 |  | *meko* 停止、保留 |  |
+| **I** | *mika* 指導力 |  | *miki* 管理、経営 |  | *miku* 従属 |
+| **U** |  |  | *muki* 調整、まとめること |  |  |
 
-**もっと長い単語：** *makivi* 規制する、*mikevi* 調整する、*mikivi* 管理する。
+**もっと長い単語：** *makivi* 規制する、*mikivi* 管理する、*mukivi* 調整する、まとめる。
 
 ## M-B：政府
 
@@ -62,13 +62,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* 政党 | *mabe* 社会 | *mabi* 主権 | *mabo* 民、国民 |  |
-| **E** | *meba* 国会、議会 | *mebe* 内閣 | *mebi* 政治 | *mebo* 評議会 | *mebu* 代表者 |
-| **I** | *miba* 帝国 | *mibe* 政府 | *mibi* 共和国 | *mibo* 市役所 |  |
-| **O** | *moba* 支配者、王 | *mobe* 同盟 | *mobi* 協会、組合 | *mobo* 労働組合 |  |
+| **A** | *maba* 政党 |  | *mabi* 主権 | *mabo* 民、国民 |  |
+| **E** |  | *mebe* 内閣 |  | *mebo* 評議会 |  |
+| **I** | *miba* 帝国 | *mibe* 政府 | *mibi* 共和国 |  | *mibu* 協会、組合 |
+| **O** | *moba* 支配者、王 | *mobe* 同盟 |  | *mobo* 労働組合 |  |
 | **U** |  |  | *mubi* 参加 |  | *mubu* 市民 |
 
-**もっと長い単語：** *mabohamo* 陪審裁判、*mabokeyi* 社会学、*mabovido* バス、*mebuvi* 代表する、*mibevi* 統治する、*mobagimebi* チェスをする人、棋士。
+**もっと長い単語：** *mabohamo* 陪審裁判、*mabohuko* 代表者、*mabohukovi* 代表する、*mabokeyi* 社会学、*mabovido* バス、*mibebamo* 行政法、*mibediso* 省、省庁、*mibedisobi* 大臣、*mibevi* 統治する、*mibevimo* 政治、*mibevoma* 知事、*mobaboli* 王子、王女、*mobagimebi* チェスをする人、棋士、*mobahuko* 権威。
 
 ## M-M：考え方
 
@@ -96,12 +96,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *mava* 権力 | *mave* 権威 |  |  | *mavu* 服従 |
-| **E** | *meva* 責任感 |  | *mevi* 規律 | *mevo* 習慣 | *mevu* 不注意 |
-| **I** | *miva* 命令 | *mive* 要求 | *mivi* 意図 | *mivo* 依頼 | *mivu* 提案 |
-| **O** | *mova* 支配 | *move* 圧力 | *movi* 抵抗 | *movo* 譲歩 | *movu* 降伏 |
+| **A** | *mava* 権力 |  | *mavi* 支配、熟達 |  | *mavu* 服従 |
+| **E** |  |  |  | *mevo* 習慣、くせ |  |
+| **I** | *miva* 命令 |  | *mivi* 意図 |  | *mivu* 提案、おすすめ |
+| **O** |  | *move* 圧力、プレッシャー |  | *movo* 譲歩 |  |
+| **U** | *muva* 要求 |  | *muvi* 抵抗 |  |  |
 
-**もっと長い単語：** *mivavi* 命令する、*mivovi* ていねいに頼む、*mivuvi* すすめる、*movevi* 圧力をかける。
+**もっと長い単語：** *mivavi* 命令する、*mivuvi* すすめる、*movevi* 圧力をかける。
 
 ## M-R：気持ち
 
@@ -135,13 +136,11 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *mada* 大統領 | *made* 知事 | *madi* 公職 | *mado* 市長 | *madu* 市議会議員 |
-| **E** | *meda* 上院議員 | *mede* 下院議員 | *medi* 国会議員 | *medo* 候補者 | *medu* 有権者 |
-| **I** | *mida* 皇帝 | *mide* 王子 | *midi* 貴族 | *mido* 騎士 | *midu* 召使い |
-| **O** | *moda* 大使 | *mode* 外交官 | *modi* 警察署長 | *modo* 使者 | *modu* スパイ |
-| **U** | *muda* 王国 | *mude* 県 | *mudi* 地方 | *mudo* 市町村 | *mudu* 地区 |
-
-**もっと長い単語：** *modadi* 大使館。
+| **A** | *mada* 大統領 |  | *madi* 公職 |  | *madu* 市議会議員 |
+| **E** |  | *mede* 下院議員 |  | *medo* 候補者 |  |
+| **I** | *mida* 皇帝 |  | *midi* 貴族 |  | *midu* 召使い |
+| **O** |  | *mode* 外交官 |  | *modo* 使者 |  |
+| **U** | *muda* 王国 |  | *mudi* 地方 |  | *mudu* 地区、区域 |
 
 ## M-L：政治体制
 
@@ -150,11 +149,11 @@ _バージョン0.061b_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *mala* 民主主義 |  | *mali* 政治体制 |  | *malu* 独裁 |
-| **E** | *mela* 独立 | *mele* 自治、自律 |  | *melo* 依存 | *melu* 植民地 |
-| **I** |  |  | *mili* ストライキ |  |  |
-| **U** | *mula* 反乱 |  | *muli* 抗議 | *mulo* 嘆願書 |  |
+| **E** |  | *mele* 自治、自律 |  | *melo* 依存 |  |
+| **I** | *mila* 独立 |  | *mili* ストライキ |  |  |
+| **U** | *mula* 反乱 |  | *muli* 抗議 |  |  |
 
-**もっと長い単語：** *malubi* 独裁者、*meluvi* 植民地にする、*mulibi* 活動家、*mulivi* 抗議する。
+**もっと長い単語：** *malubi* 独裁者、*mulibi* 活動家、*mulivi* 抗議する。
 
 ## M-Y：瞑想
 

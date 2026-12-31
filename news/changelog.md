@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.062a (December 2026)
+
+Government, justice and the military are in order.
+
+- **140 new compounds:** *dobimoba* mayor, *dahabi* senator, *mabohuko* representative.
+- **Series you can guess:** branches of law end in *bamo* (*hoxibamo* criminal law, *vimobamo* labor law), and crimes in *hoxi* (*irahoxi* murder, *ukrihoxi* kidnapping).
+- **Easy to remember:** *heribosi* spy, *nameprebi* money laundering, *ikahoxi* amnesty.
+- **24 short words and phrases** also changed, such as *vari* fight, *dahu* chamber (of deputies), *humi* punishment.
+
 ## 0.061b (December 2026)
 
 - **Subjects in order.** 283 words moved to the subject they really belong to: avocado was under dairy, cockroach under light, and mule under bags.

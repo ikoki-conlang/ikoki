@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,12 +40,12 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hata* 終身刑 | *hate* 刑罰、判決 |  | *hato* 仮釈放 | *hatu* 社会奉仕 |
-| **E** | *heta* 時効にかからない | *hete* 閉鎖処遇（刑） | *heti* 法的な期限 |  | *hetu* 時効 |
+| **A** | *hata* 終身刑 | *hate* 刑罰、判決 |  |  | *hatu* 社会奉仕 |
+| **E** |  | *hete* 閉鎖処遇（刑） |  |  |  |
 | **I** | *hita* 未決勾留 |  | *hiti* 一時拘束 |  | *hitu* 現行犯 |
-| **O** | *hota* 恩赦（大赦） | *hote* 特赦 | *hoti* 保釈金 | *hoto* 人身保護令状 |  |
+| **O** |  | *hote* 特赦 |  | *hoto* 人身保護令状 |  |
 
-**もっと長い単語：** *hotavi* 恩赦を与える。
+**もっと長い単語：** *hatekera* 仮釈放、*hatekuho* 判決。
 
 ## H-K：会話
 
@@ -67,12 +67,11 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haba* 最高裁判事 | *habe* 高裁判事 | *habi* 裁判官 | *habo* 裁判所書記官 | *habu* 廷吏 |
-| **E** | *heba* 原告 |  | *hebi* 当事者 |  | *hebu* 被告 |
+| **A** | *haba* 最高裁判事 |  | *habi* 裁判官 |  | *habu* 廷吏 |
 | **I** | *hiba* 検察官 |  | *hibi* 調停人 |  | *hibu* 公選弁護人 |
-| **O** | *hoba* 法学者 |  | *hobi* 鑑定人 | *hobo* 公証人 |  |
+| **O** |  |  |  | *hobo* 公証人 |  |
 
-**もっと長い単語：** *hibivi* 仲裁する、*hobivi* 鑑定する。
+**もっと長い単語：** *hibivi* 仲裁する。
 
 ## H-M：裁き
 
@@ -81,12 +80,12 @@ _バージョン0.061b_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  |  | *hamo* 裁判所 | *hamu* 弁護人 |
-| **E** | *hema* 無罪判決 | *heme* 賠償 |  |  | *hemu* 奴隷 |
-| **I** | *hima* 最高裁判所 | *hime* 判決 | *himi* 裁判 |  | *himu* 判事 |
-| **O** | *homa* 刑務所 | *home* 罰金 | *homi* 告発する、責める |  | *homu* 告発者 |
-| **U** | *huma* 拷問 | *hume* 罰 |  |  |  |
+| **E** |  | *heme* 賠償 |  |  | *hemu* 奴隷 |
+| **I** | *hima* 最高裁判所 |  | *himi* 裁判 |  | *himu* 判事 |
+| **O** | *homa* 刑務所 | *home* 罰金 | *homi* 告発する、責める |  |  |
+| **U** | *huma* 拷問 |  | *humi* 罰 |  |  |
 
-**もっと長い単語：** *hamoheri* 捜査・裁判の秘密、*hemavi* 無罪にする、*himivi* 裁く、*homadu* おり、鳥かご、*homasi* 手錠、*homasu* 首輪、*homavi* 逮捕する、閉じ込める、*humevi* 罰する。
+**もっと長い単語：** *hamobito* 当事者、*hamohate* 有罪判決、*hamohatevi* 有罪にする、*hamoheri* 捜査・裁判の秘密、*hamokopi* 控訴審判決、*hamokuho* 司法判断、*hamoplikobi* 裁判所書記官、*hamovoma* 高裁判事、*himibi* 被告、*himivi* 裁く、*homadu* おり、鳥かご、*homaname* 保釈金、*homasi* 手錠、*homasu* 首輪、*homavi* 逮捕する、閉じ込める、*homibi* 告発者、*humivi* 罰する。
 
 ## H-G：法律の分野
 
@@ -94,9 +93,7 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haga* 憲法（分野） | *hage* 行政法 | *hagi* 法の分野 | *hago* 商法 | *hagu* 民法 |
-| **E** | *hega* 刑法 | *hege* 税法 | *hegi* 労働法 | *hego* 消費者法 | *hegu* 家族法 |
-| **O** |  |  | *hogi* 法学 |  |  |
+| **A** |  |  | *hagi* 法の分野 |  |  |
 
 ## H-V：裁判の流れ
 
@@ -104,13 +101,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hava* 訴状 | *have* 答弁書 | *havi* 公判 | *havo* 控訴 | *havu* 確定判決 |
-| **E** | *heva* 控訴審判決 |  | *hevi* 司法判断 | *hevo* 裁判所命令 | *hevu* 差し止め命令 |
+| **A** | *hava* 訴状 |  | *havi* 公判 |  | *havu* 確定判決 |
+| **E** |  |  |  | *hevo* 裁判所命令 |  |
 | **I** | *hiva* 宣誓 |  | *hivi* 証言 |  | *hivu* 偽証 |
-| **O** | *hova* 故意 | *hove* 未必の故意 | *hovi* 法的責任 | *hovo* 過失 | *hovu* 不可抗力 |
+| **O** |  | *hove* 未必の故意 |  | *hovo* 過失 |  |
 | **U** | *huva* 請求認容 |  | *huvi* 和解（裁判の） |  | *huvu* 請求棄却 |
 
-**もっと長い単語：** *havevi* 異議を唱える、*havovi* 上訴する、*hivavi* 誓う、*hivivi* 証言する。
+**もっと長い単語：** *hivavi* 誓う、*hivivi* 証言する。
 
 ## H-R：真実とうそ
 
@@ -124,7 +121,7 @@ _バージョン0.061b_
 | **O** | *hora* 訂正する、直す | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
 | **U** | *hura* 啓示、暴露 | *hure* 告白、白状 | *huri* 事例、件 | *huro* 変装、見せかけ | *huru* 詐欺、不正 |
 
-**もっと長い単語：** *herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
+**もっと長い単語：** *heribosi* スパイ、*heriname* わいろ、*herinamevi* わいろを渡す、*herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
 
 ## H-S：文法
 
@@ -152,11 +149,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hana* 宣言 | *hane* 主張 | *hani* 表現 | *hano* 言及 | *hanu* 省略 |
-| **E** | *hena* 賛辞 | *hene* 推薦 | *heni* 評価 | *heno* 苦情 | *henu* 侮辱 |
+| **A** | *hana* 宣言、声明 |  | *hani* 表現 |  | *hanu* 省略、言い落とし |
+| **E** |  | *hene* 推薦 |  | *heno* 苦情 |  |
+| **I** | *hina* 評価 |  |  |  |  |
 | **O** | *hona* 宣言する |  | *honi* 表現する | *hono* 言及する |  |
+| **U** |  |  |  |  | *hunu* 侮辱 |
 
-**もっと長い単語：** *henevi* 勧める、*henivi* 評価する、*henuvi* 侮辱する。
+**もっと長い単語：** *henevi* 勧める、*hinavi* 評価する、*hunuvi* 侮辱する、ののしる。
 
 ## H-D：集まり
 
@@ -164,8 +163,8 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hada* 大会 | *hade* 講演会 | *hadi* 会合 | *hado* 委員会 | *hadu* 相談 |
-| **I** | *hida* 首脳会談 |  | *hidi* 会期 |  |  |
+| **A** | *hada* 大会、学会 |  | *hadi* 会合、会議 |  | *hadu* 相談、診察の予約 |
+| **I** | *hida* 首脳会談 |  | *hidi* 会期、セッション |  |  |
 
 **もっと長い単語：** *haduvi* 相談する。
 
@@ -175,12 +174,11 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *hala* 有効（法的な） | *hale* 延長（期限の） | *hali* 条項 | *halo* 契約違反 | *halu* 契約の解除 |
-| **E** | *hela* 権利証（不動産） | *hele* 占有 | *heli* 法益 | *helo* 用益権 | *helu* 差し押さえ |
-| **I** | *hila* 遺言書 |  | *hili* 財産目録 | *hilo* 財産の分割 |  |
-| **O** |  |  | *holi* 賠償金 |  |  |
+| **A** | *hala* 有効（法的な） |  | *hali* 条項 |  | *halu* 契約の解除 |
+| **E** |  | *hele* 占有 |  | *helo* 用益権 |  |
+| **I** | *hila* 遺言書 |  | *hili* 財産目録 |  |  |
 
-**もっと長い単語：** *halevi* 期限を延ばす、*haluvi* 契約を解除する、*heluvi* 差し押さえる、*hilovi* 財産を分ける、*holivi* 賠償する。
+**もっと長い単語：** *haluvi* 契約を解除する。
 
 ## H-X：犯罪
 
@@ -188,13 +186,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haxa* 虐殺 | *haxe* 殺人 | *haxi* 暴力 | *haxo* 攻撃、暴行 | *haxu* 脅し |
-| **E** | *hexa* 誘拐 | *hexe* 強盗 |  | *hexo* 盗み | *hexu* 違反 |
+| **A** | *haxa* 虐殺 |  | *haxi* 暴力 |  | *haxu* 脅し |
+| **E** |  | *hexe* 強盗 |  | *hexo* 盗み |  |
 | **I** |  |  | *hixi* 容疑者 |  |  |
-| **O** | *hoxa* 犯罪者 |  | *hoxi* 犯罪 | *hoxo* 証人 | *hoxu* 被害者 |
+| **O** |  |  | *hoxi* 犯罪 | *hoxo* 証人 |  |
 | **U** | *huxa* 犯罪組織 | *huxe* 泥棒 | *huxi* ギャング |  | *huxu* 共犯者 |
 
-**もっと長い単語：** *haxebi* 殺人犯、*haxevi* 殺す、*haxuvi* 脅す、*hexabi* 誘拐犯、*hexabu* 人質、*hexavi* 誘拐する、*hexevi* 盗む、*hixivi* 疑いをかける、*hoxibamo* 刑法典、*hoxovi* 目撃する。
+**もっと長い単語：** *haxuvi* 脅す、*hexevi* 盗む、*hixivi* 疑いをかける、*hoxibamo* 刑法、*hoxibamokahe* 刑法典、*hoxibi* 犯罪者、*hoxovi* 目撃する。
 
 ## H-Y：事件
 
@@ -202,13 +200,13 @@ _バージョン0.061b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *haya* 起訴 | *haye* 捜査 | *hayi* 裁判 | *hayo* 有罪判決 | *hayu* 拘留 |
-| **E** | *heya* テロ | *heye* 密売 | *heyi* 虐待 | *heyo* 嫌がらせ | *heyu* 侮辱行為 |
-| **I** |  |  | *hiyi* 姿勢 |  |  |
-| **O** | *hoya* 中傷（犯罪をしたと偽ること） | *hoye* 名誉毀損 | *hoyi* 名誉に対する罪 | *hoyo* 侮辱罪 |  |
-| **U** | *huya* 公金横領 | *huye* マネーロンダリング | *huyi* 金融犯罪 | *huyo* わいろ | *huyu* 脱税 |
+| **A** | *haya* 起訴 |  | *hayi* 裁判、訴訟 |  | *hayu* 拘留 |
+| **E** |  | *heye* 密売 |  | *heyo* 嫌がらせ、ハラスメント |  |
+| **I** | *hiya* 虐待、乱用 |  | *hiyi* 姿勢、立場 |  |  |
+| **O** |  | *hoye* 名誉毀損 |  | *hoyo* 侮辱罪 |  |
+| **U** | *huya* 公金横領 |  | *huyi* 金融犯罪 |  | *huyu* 脱税 |
 
-**もっと長い単語：** *hayavi* 告発する、*hayivi* 訴える（裁判に）、*hayovi* 有罪にする、*heyabi* テロリスト、*heyuvi* 気分を害する、*hoyavi* 中傷する、*hoyevi* 名誉を傷つける、*huyovi* わいろを渡す、*huyuvi* 脱税する。
+**もっと長い単語：** *hayavi* 告発する、*hayibi* 原告、*hayivi* 訴える（裁判に）、*hoyevi* 名誉を傷つける、*huyuvi* 脱税する。
 
 ## H-Z：論理
 

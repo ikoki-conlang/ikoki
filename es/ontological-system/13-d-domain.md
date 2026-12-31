@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Lugar y materia.
 | **O** | *dopa* parrilla (restaurante) | *dope* pizzería | *dopi* restaurante | *dopo* cafetería | *dopu* mercado, feria |
 | **U** | *dupa* pastelería, confitería | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palabras más largas:** *dapusi* puesto de venta, *dipebi* panadero, *dipubi* carnicero, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopusi* establecimiento, *dupabi* pastelero, *dupebi* fabricante.
+**Palabras más largas:** *dapusi* puesto de venta, *dipebi* panadero, *dipubi* carnicero, *dopubamo* derecho del consumidor, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopusi* establecimiento, *dupabi* pastelero, *dupebi* fabricante.
 
 ## D-K: Escuela: los lugares
 
@@ -89,7 +89,7 @@ Lugar y persona.
 | **O** | *doba* parque |  | *dobi* ciudad | *dobo* plaza |  |
 | **U** | *duba* cuadra, manzana (de casas) | *dube* terreno | *dubi* patio trasero | *dubo* isla | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *dabebeha* epidemia, *dabegeru* himno nacional, himno, *dabeplasibi* inmigrante, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
+**Palabras más largas:** *dabebamo* derecho constitucional, *dabebeha* epidemia, *dabedela* provincia, *dabegeru* himno nacional, himno, *dabehuko* embajador, *dabehukodi* embajada, *dabeplasibi* inmigrante, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobibito* civil, *dobidave* avenida, *dobidu* periferia, *dobimibe* alcaldía, municipalidad, *dobimoba* alcalde, *dobipedi* municipio, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -166,7 +166,7 @@ Lugar y forma.
 | **O** | *dosa* escalera | *dose* sofá |  |  | *dosu* suelo, piso |
 | **U** | *dusa* pasillo | *duse* cama |  |  | *dusu* escalón |
 
-**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dusesa* litera.
+**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokopi* escritura de un inmueble, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dusesa* litera.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 
@@ -174,13 +174,13 @@ Lugar y habla.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daha* senado | *dahe* cámara (de diputados) | *dahi* asamblea |  |  |
-| **E** | *deha* ministerio | *dehe* secretaría | *dehi* institución, organismo público | *deho* departamento (de una institución) | *dehu* agencia |
-| **I** | *diha* cuartel | *dihe* comisaría | *dihi* puesto | *diho* pared | *dihu* celda |
-| **O** |  | *dohe* notaría |  |  |  |
-| **U** | *duha* banco (de dinero) | *duhe* mar |  |  | *duhu* ventanilla |
+| **A** | *daha* senado |  | *dahi* asamblea |  | *dahu* cámara (de diputados) |
+| **E** |  | *dehe* secretaría |  | *deho* departamento (de una institución) |  |
+| **I** | *diha* cuartel |  | *dihi* puesto | *diho* pared | *dihu* celda |
+| **O** |  | *dohe* notaría |  | *doho* agencia |  |
+| **U** | *duha* banco (de dinero) | *duhe* mar | *duhi* institución, organismo público |  | *duhu* ventanilla |
 
-**Palabras más largas:** *dehabi* ministro, ministra, *dehisi* instituto, *dihohi* grafiti, *dihoru* lagartija de pared, gecko, *duhahi* depósito bancario, *duhasi* cajero automático, *duheba* almirante, *duhebu* pirata, *duhehi* concha de mar, *duhepabe* tabla de surf, *duhera* pulpo, *duhere* langosta (de mar), *duheri* medusa, *duheru* estrella de mar, *duheva* marina, armada, *duhevade* crucero (viaje en barco).
+**Palabras más largas:** *dahabi* senador, *dihohi* grafiti, *dihoru* lagartija de pared, gecko, *duhahi* depósito bancario, *duhasi* cajero automático, *duheba* almirante, *duhebu* pirata, *duhehi* concha de mar, *duhepabe* tabla de surf, *duhera* pulpo, *duhere* langosta (de mar), *duheri* medusa, *duheru* estrella de mar, *duheva* marina, armada, *duhevade* crucero (viaje en barco), *duhisi* instituto.
 
 ## D-N: Completitud
 

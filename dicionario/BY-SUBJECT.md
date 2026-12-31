@@ -1013,17 +1013,17 @@
 
 | Word | English |
 |---|---|
-| haga | constitutional law |
-| hage | administrative law |
+| dabebamo | constitutional law |
+| mibebamo | administrative law |
 | hagi | branch of law |
-| hago | business law |
-| hagu | civil law |
-| hega | criminal law |
-| hege | tax law |
-| hegi | labor law |
-| hego | consumer law |
-| hegu | family law |
-| hogi | law (the discipline) |
+| vemibamo | business law |
+| bitobamo | civil law |
+| hoxibamo | criminal law |
+| novabamo | tax law |
+| vimobamo | labor law |
+| dopubamo | consumer law |
+| bolabamo | family law |
+| bamokeyi | law (the discipline) |
 
 ## Brands and names
 
@@ -1600,27 +1600,27 @@
 | Word | English |
 |---|---|
 | hava | complaint (initial petition) |
-| have | statement of defense |
+| ukakiso | statement of defense |
 | havi | court hearing |
-| havo | appeal |
+| egihamo | appeal |
 | havu | final judgment (res judicata) |
-| heva | appellate ruling |
-| hevi | court decision |
+| hamokopi | appellate ruling |
+| hamokuho | court decision |
 | hevo | court order |
-| hevu | injunction |
+| atukuho | injunction |
 | hiva | oath |
 | hivi | testimony, deposition |
 | hivu | perjury |
-| hova | intent (legal) |
+| imihoxi | intent (legal) |
 | hove | recklessness |
-| hovi | legal liability |
+| bamonesu | legal liability |
 | hovo | negligence |
-| hovu | act of God, unforeseeable event |
+| igitoli | act of God, unforeseeable event |
 | huva | granted, well-founded |
 | huvi | court settlement |
 | huvu | dismissed, unfounded |
-| havovi | to appeal |
-| havevi | to contest |
+| egihamovi | to appeal |
+| ukakisovi | to contest |
 | hivivi | to give a statement, to testify |
 | hivavi | to swear (an oath) |
 
@@ -1629,41 +1629,41 @@
 | Word | English |
 |---|---|
 | haxa | massacre |
-| haxe | murder |
+| irahoxi | murder |
 | haxi | violence |
-| haxo | aggression |
+| irbahoxi | aggression |
 | haxu | threat |
-| hexa | kidnapping |
+| ukrihoxi | kidnapping |
 | hexe | robbery |
 | hoxi | crime |
 | hexo | theft |
-| hexu | infraction |
-| hoxa | criminal |
+| umokera | infraction |
+| hoxibi | criminal |
 | huxe | thief |
 | hixi | suspect |
 | hoxo | witness |
-| hoxu | victim |
-| vora | battle |
+| irbabito | victim |
+| vagotona | battle |
 | vore | attack |
-| vori | fight, struggle, wrestling |
+| vari | fight, struggle, wrestling |
 | voro | retreat |
-| voru | escape |
+| oditi | escape |
 | vura | destruction |
-| vure | damage |
+| irbanesu | damage |
 | vuri | risk |
-| vuro | fright, scare |
+| omatoli | fright, scare |
 | vuru | alarm |
 | hexevi | to steal, to rob |
-| haxevi | to kill |
+| iravi | to kill |
 | haxuvi | to threaten |
-| vurovi | to scare |
+| omatolivi | to scare |
 | vuruvi | to alert |
 | hoxovi | to testify, to witness |
-| haxebi | murderer |
+| irahoxibi | murderer |
 | homasi | handcuffs |
-| hexabi | kidnapper |
-| hexabu | hostage |
-| hexavi | to kidnap |
+| ukrihoxibi | kidnapper |
+| ukribito | hostage |
+| ukrihoxivi | to kidnap |
 | herivi | to blackmail |
 | sepavi | to poison |
 | hixivi | to suspect |
@@ -2156,7 +2156,7 @@
 | ni efa | several, various |
 | pa toni | current |
 | pa deba | worldwide, international |
-| pa mabe | social |
+| pa bitonuso | social |
 | pa bito | human |
 | kre epibo | hungry |
 | kre esibo | thirsty |
@@ -2182,7 +2182,7 @@
 | si ti | immediately |
 | pa tonu | yearly, annual |
 | pa ote | daily |
-| pa mebi | political |
+| pa mibevimo | political |
 | pa bola | family (adjective) |
 | pa dili | local |
 | pa nimi | commercial |
@@ -2230,9 +2230,9 @@
 | beyanesu | blood pressure |
 | mabohamo | trial by jury |
 | vepikopi | police report |
-| kasi pa mebu | power of attorney |
-| hoxibamo | criminal code |
-| bitobamo | civil code |
+| kasi pa mabohuko | power of attorney |
+| hoxibamokahe | criminal code |
+| bitobamokahe | civil code |
 | hamoheri | court confidentiality |
 | ova ibi | self-defense |
 | botuname | alimony, child support |
@@ -2248,7 +2248,7 @@
 | zido anu | Saturn |
 | zido enu | Uranus |
 | zido inu | Neptune |
-| afi vega | Big Bang |
+| afi vogati | Big Bang |
 | usiba papi | dark matter |
 | usiba sigi | dark energy |
 | afi noki | prime number |
@@ -2338,14 +2338,14 @@
 | ve mazo | impulsive |
 | ve lome | affectionate |
 | ve obire | relieved |
-| ve vuro | scared |
+| ve omatoli | scared |
 | ve bibenesu | stressed |
 | ve mavu | submissive |
-| ve mova | domineering |
+| ve mavi | domineering |
 | ve goka | talented |
 | ve melo | dependent |
-| ve mevi | disciplined |
-| ve mevu | careless |
+| ve ivikera | disciplined |
+| ve evati | careless |
 | emu amazu | needy |
 | so ye | offside (soccer) |
 | prene dire | apple tree |
@@ -2771,7 +2771,7 @@
 | nomisa | treasure |
 | otixosi | loot |
 | vumeda | guild |
-| voriti | duel |
+| variti | duel |
 | voreva | combo |
 | sezivi | to level up |
 | gimesa | game console |
@@ -2861,22 +2861,22 @@
 | Word | English |
 |---|---|
 | mabo | people (nation) |
-| mabe | society |
+| bitonuso | society |
 | mabi | sovereignty |
 | atrigemi | election |
 | moba | ruler, king |
-| meba | parliament |
+| bamodiso | parliament |
 | mebe | cabinet (government) |
-| mebi | politics |
+| mibevimo | politics |
 | mebo | council |
-| mebu | representative |
+| mabohuko | representative |
 | miba | empire |
 | mibi | republic |
 | mibe | government |
-| mibo | city hall |
+| dobimibe | city hall |
 | maba | party (political) |
 | mobe | alliance, union |
-| mobi | association |
+| mibu | association |
 | mobo | labor union |
 | mubi | participation |
 | atrikopi | vote |
@@ -2885,7 +2885,7 @@
 | imohi | license, permit |
 | vago | weapon |
 | atrikopivi | to vote |
-| mebuvi | to represent |
+| mabohukovi | to represent |
 | atrigemivi | to elect |
 | atrikopidu | ballot box |
 | vabevi | to crown |
@@ -2941,7 +2941,7 @@
 | Word | English |
 |---|---|
 | laba | adoption |
-| labe | legal guardianship |
+| avebamo | legal guardianship |
 | labi | child custody |
 | labu | orphanhood |
 | labavi | to adopt |
@@ -3643,23 +3643,23 @@
 
 | Word | English |
 |---|---|
-| hema | acquittal |
+| irfukuho | acquittal |
 | heme | reparation |
 | hamu | defender |
 | hima | supreme court |
-| hime | sentence (verdict) |
+| hatekuho | sentence (verdict) |
 | himi | trial, judgment |
 | hamo | court |
 | himu | judge |
 | home | fine (penalty) |
-| homu | accuser |
+| homibi | accuser |
 | huma | torture |
-| hume | punishment |
+| humi | punishment |
 | homa | prison |
 | himivi | to judge |
 | homavi | to arrest, to imprison |
-| humevi | to punish |
-| hemavi | to acquit |
+| humivi | to punish |
+| irfukuhovi | to acquit |
 
 ## Kitchen actions
 
@@ -3731,60 +3731,60 @@
 | Word | English |
 |---|---|
 | haya | denunciation, formal charge |
-| haye | inquiry (police) |
+| vepikiyo | inquiry (police) |
 | hayi | lawsuit |
-| hayo | conviction |
+| hamohate | conviction |
 | hayu | detention |
-| heya | terrorism |
+| omahoxi | terrorism |
 | heye | trafficking |
-| heyi | abuse |
+| hiya | abuse |
 | heyo | harassment |
-| heyu | offense |
+| irbakuho | offense |
 | hayavi | to denounce, to report |
-| hayovi | to convict, to condemn |
+| hamohatevi | to convict, to condemn |
 | hayivi | to sue |
-| heyuvi | to offend |
+| irbakuhovi | to offend |
 | huya | embezzlement of public funds |
-| huye | money laundering |
+| nameprebi | money laundering |
 | huyi | financial crime |
-| huyo | bribe, bribery |
+| heriname | bribe, bribery |
 | huyu | tax evasion |
-| hoya | slander, calumny |
+| ohekuho | slander, calumny |
 | hoye | defamation |
-| hoyi | crime against honor |
+| kohihoxi | crime against honor |
 | hoyo | insult (legal offense) |
 | huxa | criminal organization |
 | huxi | gang |
 | huxu | accomplice |
-| huyovi | to bribe |
+| herinamevi | to bribe |
 | huyuvi | to evade taxes |
-| hoyavi | to slander |
+| ohekuhovi | to slander |
 | hoyevi | to defame |
-| heyabi | terrorist |
+| omahoxibi | terrorist |
 
 ## Legal ties
 
 | Word | English |
 |---|---|
 | hala | legal validity, being in force |
-| hale | extension (of a term) |
+| esotine | extension (of a term) |
 | hali | clause |
-| halo | breach of contract |
+| uvikuse | breach of contract |
 | halu | termination of contract |
-| hela | property deed |
+| disokopi | property deed |
 | hele | possession |
-| heli | legal interest, legal good |
+| bamosi | legal interest, legal good |
 | helo | usufruct |
-| helu | seizure of assets |
+| ukrikopi | seizure of assets |
 | hila | will (legal document), testament |
 | hili | inventory of an estate |
-| hilo | division of assets |
-| holi | compensation, damages |
+| usodiso | division of assets |
+| irbaname | compensation, damages |
 | haluvi | to terminate a contract |
-| halevi | to extend (a term) |
-| holivi | to compensate, to indemnify |
-| heluvi | to seize assets |
-| hilovi | to divide assets |
+| esotinevi | to extend (a term) |
+| irbanamevi | to compensate, to indemnify |
+| ukrikopivi | to seize assets |
+| usodisovi | to divide assets |
 | bime pa bito | human rights |
 | bime pa mubu | citizenship |
 
@@ -4193,9 +4193,9 @@
 | Word | English |
 |---|---|
 | hada | congress |
-| hade | conference |
+| ihinuso | conference |
 | hadi | meeting |
-| hado | commission |
+| vimonuso | commission |
 | hadu | consultation, appointment |
 | hida | summit |
 | hidi | session |
@@ -4244,27 +4244,27 @@
 | Word | English |
 |---|---|
 | voga | bomb |
-| vage | cannon |
+| vagosa | cannon |
 | vagi | weaponry |
 | vaga | pistol, gun |
 | vagu | ammunition |
-| vega | explosion |
+| vogati | explosion |
 | vege | gunshot |
-| vegi | blow, coup |
+| vugi | blow, coup |
 | vego | punch |
-| vegu | shove |
+| afriti | shove |
 | viga | army |
-| vige | troop |
+| vupenuso | troop |
 | vigi | military |
-| vigo | patrol |
+| brivupe | patrol |
 | vigu | recruit |
-| vegavi | to explode |
+| vogavi | to explode |
 | vegevi | to shoot |
 | vuga | colonel |
 | voge | major (military) |
-| vogi | military rank |
+| vupedosa | military rank |
 | vogo | lieutenant |
-| vogu | sergeant |
+| vugu | sergeant |
 | vogasa | missile |
 | vagasu | trigger (of a gun) |
 | otixovi | to conquer |
@@ -4649,31 +4649,31 @@
 | Word | English |
 |---|---|
 | mada | president |
-| made | governor |
+| mibevoma | governor |
 | madi | public office, position |
-| mado | mayor |
+| dobimoba | mayor |
 | madu | city councilor |
-| meda | senator |
+| dahabi | senator |
 | mede | congressman, deputy |
-| medi | member of parliament |
+| bamodisobi | member of parliament |
 | medo | candidate |
-| medu | voter |
+| atribi | voter |
 | mida | emperor |
-| mide | prince, princess |
+| mobaboli | prince, princess |
 | midi | noble |
 | midu | servant, serf |
-| moda | ambassador |
+| dabehuko | ambassador |
 | mode | diplomat |
-| modi | police chief, delegate |
+| vepivoma | police chief, delegate |
 | modo | messenger |
-| modu | spy |
+| heribosi | spy |
 | muda | kingdom |
-| mude | province |
+| dabedela | province |
 | mudi | region |
-| mudo | municipality |
+| dobipedi | municipality |
 | mudu | district |
-| mido | knight |
-| modadi | embassy |
+| pruvevupe | knight |
+| dabehukodi | embassy |
 
 ## Operations
 
@@ -6807,19 +6807,19 @@
 | hata | life imprisonment |
 | hete | closed prison regime |
 | hate | penalty, sentence |
-| hato | parole |
+| hatekera | parole |
 | hatu | community service |
-| heta | not subject to a statute of limitations |
-| heti | legal deadline |
-| hetu | statute of limitations |
+| atahoxi | not subject to a statute of limitations |
+| bamotine | legal deadline |
+| itahoxi | statute of limitations |
 | hita | pretrial detention |
 | hiti | temporary detention |
 | hitu | caught in the act |
-| hota | amnesty |
+| ikahoxi | amnesty |
 | hote | pardon (legal) |
-| hoti | bail |
+| homaname | bail |
 | hoto | habeas corpus |
-| hotavi | to grant amnesty |
+| ikahoxivi | to grant amnesty |
 
 ## People
 
@@ -6857,21 +6857,21 @@
 | Word | English |
 |---|---|
 | haba | supreme court justice |
-| habe | appellate judge |
+| hamovoma | appellate judge |
 | habi | magistrate |
-| habo | court clerk |
+| hamoplikobi | court clerk |
 | habu | bailiff |
-| heba | plaintiff |
-| hebi | party (to a case) |
-| hebu | defendant |
+| hayibi | plaintiff |
+| hamobito | party (to a case) |
+| himibi | defendant |
 | hiba | prosecutor |
 | hibi | mediator |
 | hibu | public defender |
-| hoba | jurist |
-| hobi | forensic expert |
+| bamokeyibi | jurist |
+| akebi | forensic expert |
 | hobo | notary |
 | hibivi | to mediate |
-| hobivi | to examine as an expert |
+| akebivi | to examine as an expert |
 
 ## Performance of tasks
 
@@ -7157,16 +7157,16 @@
 | mala | democracy |
 | mali | political regime |
 | malu | dictatorship |
-| mela | independence |
+| mila | independence |
 | mele | autonomy |
 | melo | dependence |
-| melu | colony |
+| bolidabe | colony |
 | mula | rebellion |
 | mili | strike |
 | muli | protest |
-| mulo | petition |
+| emokiso | petition |
 | mulivi | to protest |
-| meluvi | to colonize |
+| bolidabevi | to colonize |
 | malubi | dictator |
 | mulibi | activist, protester |
 | devimabo | protest march |
@@ -7212,24 +7212,24 @@
 | Word | English |
 |---|---|
 | mava | power |
-| mave | authority |
+| mobahuko | authority |
 | mavu | submission |
-| meva | responsibility |
-| mevi | discipline |
+| omunesu | responsibility |
+| ivikera | discipline |
 | mevo | habit |
-| mevu | carelessness |
+| evati | carelessness |
 | miva | order, command |
-| mive | demand |
+| muva | demand |
 | mivi | intention |
-| mivo | request |
+| emokuho | request |
 | mivu | suggestion |
-| mova | dominion, mastery |
+| mavi | dominion, mastery |
 | move | pressure |
-| movi | resistance |
+| muvi | resistance |
 | movo | concession |
-| movu | surrender |
+| ilkiti | surrender |
 | mivavi | to command |
-| mivovi | to ask politely |
+| emokuhovi | to ask politely |
 | mivuvi | to suggest |
 | movevi | to pressure |
 | agisuhi | hierarchy |
@@ -7418,22 +7418,22 @@
 | Word | English |
 |---|---|
 | duha | bank |
-| deha | ministry |
-| dehisi | institute |
-| dehi | institution, public agency |
+| mibediso | ministry |
+| duhisi | institute |
+| duhi | institution, public agency |
 | deho | department |
-| dehu | agency |
+| doho | agency |
 | daha | senate |
-| dahe | chamber (of deputies) |
+| dahu | chamber (of deputies) |
 | dahi | assembly |
 | dohe | notary's office |
 | duhu | counter, ticket window |
 | diha | barracks |
-| dihe | police station |
+| vepidiso | police station |
 | dihi | station, post |
 | dihu | cell (prison) |
 | dehe | secretariat |
-| dehabi | minister |
+| mibedisobi | minister |
 | dipi | grocery store |
 | laxudi | casino |
 | kahedepi | bookstore |
@@ -7652,22 +7652,22 @@
 | Word | English |
 |---|---|
 | maka | decree |
-| make | obligation |
+| omukera | obligation |
 | maki | regulations, statute |
-| mako | guideline |
+| keradave | guideline |
 | maku | criterion |
-| meka | authorization |
+| imokopi | authorization |
 | meke | approval |
-| meki | procedure, protocol |
+| ividave | procedure, protocol |
 | meko | suspension |
-| meku | prohibition |
+| omikera | prohibition |
 | mika | leadership |
-| mike | coordination |
+| muki | coordination |
 | miki | administration |
-| miko | supervision |
+| brivimo | supervision |
 | miku | subordination |
-| moki | ideology |
-| mikevi | to coordinate |
+| kimedeba | ideology |
+| mukivi | to coordinate |
 | mikivi | to administer, to manage |
 | makivi | to regulate |
 
@@ -8198,7 +8198,7 @@
 | baxisi | shuttlecock |
 | gobabi | top scorer, goal scorer |
 | gebe pa uno | personal trainer |
-| voribi | fighter |
+| varibi | fighter |
 | gipobi | cyclist |
 | gada | mountaineering, climbing |
 | gade | skiing |
@@ -8265,18 +8265,18 @@
 | Word | English |
 |---|---|
 | hana | declaration, statement |
-| hane | affirmation, claim |
+| ahokuho | affirmation, claim |
 | hani | expression |
-| hano | mention |
+| ihikohi | mention |
 | hanu | omission |
-| hena | tribute |
+| igligemi | tribute |
 | hene | recommendation |
-| heni | evaluation, assessment |
+| hina | evaluation, assessment |
 | heno | complaint |
-| henu | insult |
+| hunu | insult |
 | henevi | to recommend |
-| henivi | to evaluate |
-| henuvi | to insult |
+| hinavi | to evaluate |
+| hunuvi | to insult |
 
 ## States of matter
 

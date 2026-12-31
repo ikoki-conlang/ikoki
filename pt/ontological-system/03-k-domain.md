@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.061b_
+_Versão 0.062a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -115,7 +115,7 @@ Conhecimento e sentimento.
 | **O** | *koma* criatividade | *kome* fantasia | *komi* imaginação | *komo* sonhar | *komu* sonho |
 | **U** |  | *kume* ilusão | *kumi* inconsciente |  |  |
 
-**Palavras maiores:** *kemuvi* observar, *kimuvi* refletir, *komivi* imaginar.
+**Palavras maiores:** *kemuvi* observar, *kimedeba* ideologia, *kimuvi* refletir, *komivi* imaginar.
 
 ## K-G: Publicações
 
@@ -156,7 +156,7 @@ Conhecimento e vida.
 | **O** | *kora* prioridade | *kore* escolha | *kori* opção | *koro* exceção |  |
 | **U** | *kura* sistema, estrutura | *kure* enigma | *kuri* mito, lenda | *kuro* truque |  |
 
-**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *kurobi* mágico (artista), *kurovi* pregar uma peça, provocar brincando.
+**Palavras maiores:** *erikohi* incógnita, *karivi* justificar, *keradave* diretriz, *kurobi* mágico (artista), *kurovi* pregar uma peça, provocar brincando.
 
 ## K-S: Documentos e sentido
 
@@ -196,7 +196,7 @@ Conhecimento e fala.
 | **O** | *koha* notícia |  | *kohi* nome |  |  |
 | **U** | *kuha* alfabeto | *kuhe* título |  | *kuho* palavra |  |
 
-**Palavras maiores:** *kahedepi* livraria, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohahike* entrevista coletiva, *kohavi* noticiar, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
+**Palavras maiores:** *kahedepi* livraria, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohahike* entrevista coletiva, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha.
 
 ## K-N: Computador e rede
 

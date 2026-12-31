@@ -108,7 +108,7 @@
 | Uku vepi ake ka to avu da? | Do the police know who did it? |
 | Hixi iri, lo nu hira. | There is a suspect, but no proof. |
 | La bito vi to gi odo? | And the people who were there? |
-| Num kre bura. Da to gi ufu uno vuro. | Nobody is hurt. It was only a scare. |
+| Num kre bura. Da to gi ufu uno omatoli. | Nobody is hurt. It was only a scare. |
 | Bam hari gi da: ne koha gi hero. | My opinion is this: many news stories are rumors. |
 | Ha. Ogi hira, uta ahu. | Yes. Wait for proof, then believe. |
 
@@ -408,8 +408,8 @@
 
 | Ikoki | English |
 |---|---|
-| Hexabi to odi. | The kidnapper escaped. |
-| La hexabu? | And the hostage? |
+| Ukrihoxibi to odi. | The kidnapper escaped. |
+| La ukribito? | And the hostage? |
 | Bi gi olivo la abiru. | He is free and healthy. |
 | Vepi hixivi disodelabi. | The police suspect the neighbor. |
 | Bi to aixo, la to vonivi homasi. | He obeyed and put on the handcuffs. |

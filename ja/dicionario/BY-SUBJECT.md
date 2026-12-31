@@ -1015,17 +1015,17 @@
 
 | 単語 | 日本語 |
 |---|---|
-| haga | 憲法（分野） |
-| hage | 行政法 |
+| dabebamo | 憲法（分野） |
+| mibebamo | 行政法 |
 | hagi | 法の分野 |
-| hago | 商法、会社法 |
-| hagu | 民法 |
-| hega | 刑法 |
-| hege | 税法 |
-| hegi | 労働法 |
-| hego | 消費者法 |
-| hegu | 家族法 |
-| hogi | 法学 |
+| vemibamo | 商法、会社法 |
+| bitobamo | 民法 |
+| hoxibamo | 刑法 |
+| novabamo | 税法 |
+| vimobamo | 労働法 |
+| dopubamo | 消費者法 |
+| bolabamo | 家族法 |
+| bamokeyi | 法学 |
 
 ## ブランドと名前
 
@@ -1602,27 +1602,27 @@
 | 単語 | 日本語 |
 |---|---|
 | hava | 訴状 |
-| have | 答弁書 |
+| ukakiso | 答弁書 |
 | havi | 公判 |
-| havo | 控訴 |
+| egihamo | 控訴 |
 | havu | 確定判決 |
-| heva | 控訴審判決 |
-| hevi | 司法判断 |
+| hamokopi | 控訴審判決 |
+| hamokuho | 司法判断 |
 | hevo | 裁判所命令 |
-| hevu | 差し止め命令 |
+| atukuho | 差し止め命令 |
 | hiva | 宣誓 |
 | hivi | 証言 |
 | hivu | 偽証 |
-| hova | 故意 |
+| imihoxi | 故意 |
 | hove | 未必の故意 |
-| hovi | 法的責任 |
+| bamonesu | 法的責任 |
 | hovo | 過失 |
-| hovu | 不可抗力 |
+| igitoli | 不可抗力 |
 | huva | 請求認容 |
 | huvi | 和解（裁判の） |
 | huvu | 請求棄却 |
-| havovi | 上訴する、控訴する |
-| havevi | 異議を唱える、反論する（法廷で） |
+| egihamovi | 上訴する、控訴する |
+| ukakisovi | 異議を唱える、反論する（法廷で） |
 | hivivi | 証言する、供述する |
 | hivavi | 誓う |
 
@@ -1631,41 +1631,41 @@
 | 単語 | 日本語 |
 |---|---|
 | haxa | 虐殺 |
-| haxe | 殺人 |
+| irahoxi | 殺人 |
 | haxi | 暴力 |
-| haxo | 攻撃、暴行 |
+| irbahoxi | 攻撃、暴行 |
 | haxu | 脅し |
-| hexa | 誘拐 |
+| ukrihoxi | 誘拐 |
 | hexe | 強盗 |
 | hoxi | 犯罪 |
 | hexo | 盗み |
-| hexu | 違反 |
-| hoxa | 犯罪者 |
+| umokera | 違反 |
+| hoxibi | 犯罪者 |
 | huxe | 泥棒 |
 | hixi | 容疑者 |
 | hoxo | 証人 |
-| hoxu | 被害者 |
-| vora | 戦闘 |
+| irbabito | 被害者 |
+| vagotona | 戦闘 |
 | vore | 攻撃（戦いの） |
-| vori | 戦い、けんか |
+| vari | 戦い、けんか |
 | voro | 退却 |
-| voru | 逃走 |
+| oditi | 逃走 |
 | vura | 破壊 |
-| vure | 損害 |
+| irbanesu | 損害 |
 | vuri | 危険、リスク |
-| vuro | 驚き、びっくりすること |
+| omatoli | 驚き、びっくりすること |
 | vuru | 警報 |
 | hexevi | 盗む、奪う |
-| haxevi | 殺す |
+| iravi | 殺す |
 | haxuvi | 脅す |
-| vurovi | おどかす、びっくりさせる |
+| omatolivi | おどかす、びっくりさせる |
 | vuruvi | 警告する、注意を促す |
 | hoxovi | 目撃する、証人になる |
-| haxebi | 殺人犯 |
+| irahoxibi | 殺人犯 |
 | homasi | 手錠 |
-| hexabi | 誘拐犯 |
-| hexabu | 人質 |
-| hexavi | 誘拐する |
+| ukrihoxibi | 誘拐犯 |
+| ukribito | 人質 |
+| ukrihoxivi | 誘拐する |
 | herivi | ゆする、脅迫する |
 | sepavi | 毒を盛る |
 | hixivi | 疑いをかける |
@@ -2158,7 +2158,7 @@
 | ni efa | いろいろな、さまざまな |
 | pa toni | 現在の、今の |
 | pa deba | 世界的な、国際的な |
-| pa mabe | 社会の、社会的な |
+| pa bitonuso | 社会の、社会的な |
 | pa bito | 人間の |
 | kre epibo | おなかがすいた |
 | kre esibo | のどがかわいた |
@@ -2184,7 +2184,7 @@
 | si ti | 今すぐ |
 | pa tonu | 毎年の、年間の |
 | pa ote | 毎日の、日常の |
-| pa mebi | 政治の、政治的な |
+| pa mibevimo | 政治の、政治的な |
 | pa bola | 家族の |
 | pa dili | 地元の、その場所の |
 | pa nimi | 商業の |
@@ -2232,9 +2232,9 @@
 | beyanesu | 血圧 |
 | mabohamo | 陪審裁判 |
 | vepikopi | 被害届 |
-| kasi pa mebu | 委任状 |
-| hoxibamo | 刑法典 |
-| bitobamo | 民法典 |
+| kasi pa mabohuko | 委任状 |
+| hoxibamokahe | 刑法典 |
+| bitobamokahe | 民法典 |
 | hamoheri | 捜査・裁判の秘密 |
 | ova ibi | 正当防衛 |
 | botuname | 養育費 |
@@ -2250,7 +2250,7 @@
 | zido anu | 土星 |
 | zido enu | 天王星 |
 | zido inu | 海王星 |
-| afi vega | ビッグバン |
+| afi vogati | ビッグバン |
 | usiba papi | 暗黒物質、ダークマター |
 | usiba sigi | 暗黒エネルギー、ダークエネルギー |
 | afi noki | 素数 |
@@ -2340,14 +2340,14 @@
 | ve mazo | 衝動的な |
 | ve lome | 愛情深い、優しい |
 | ve obire | ほっとした |
-| ve vuro | びっくりした、おびえた |
+| ve omatoli | びっくりした、おびえた |
 | ve bibenesu | ストレスのたまった |
 | ve mavu | 従順な |
-| ve mova | 支配的な |
+| ve mavi | 支配的な |
 | ve goka | 才能のある |
 | ve melo | 依存した、頼っている |
-| ve mevi | 規律正しい |
-| ve mevu | 不注意な、だらしない |
+| ve ivikera | 規律正しい |
+| ve evati | 不注意な、だらしない |
 | emu amazu | 甘えんぼうの、愛情に飢えた |
 | so ye | オフサイド |
 | prene dire | りんごの木 |
@@ -2773,7 +2773,7 @@
 | nomisa | 宝物 |
 | otixosi | 戦利品 |
 | vumeda | ギルド |
-| voriti | 決闘 |
+| variti | 決闘 |
 | voreva | コンボ、連続技 |
 | sezivi | レベルアップする |
 | gimesa | ゲーム機 |
@@ -2863,22 +2863,22 @@
 | 単語 | 日本語 |
 |---|---|
 | mabo | 民、国民 |
-| mabe | 社会 |
+| bitonuso | 社会 |
 | mabi | 主権 |
 | atrigemi | 選挙 |
 | moba | 支配者、王 |
-| meba | 国会、議会 |
+| bamodiso | 国会、議会 |
 | mebe | 内閣 |
-| mebi | 政治 |
+| mibevimo | 政治 |
 | mebo | 評議会 |
-| mebu | 代表者 |
+| mabohuko | 代表者 |
 | miba | 帝国 |
 | mibi | 共和国 |
 | mibe | 政府 |
-| mibo | 市役所 |
+| dobimibe | 市役所 |
 | maba | 政党 |
 | mobe | 同盟 |
-| mobi | 協会、組合 |
+| mibu | 協会、組合 |
 | mobo | 労働組合 |
 | mubi | 参加 |
 | atrikopi | 投票 |
@@ -2887,7 +2887,7 @@
 | imohi | 免許、許可証 |
 | vago | 武器 |
 | atrikopivi | 投票する |
-| mebuvi | 代表する |
+| mabohukovi | 代表する |
 | atrigemivi | 選出する |
 | atrikopidu | 投票箱 |
 | vabevi | 王冠を授ける |
@@ -2943,7 +2943,7 @@
 | 単語 | 日本語 |
 |---|---|
 | laba | 養子縁組 |
-| labe | 後見 |
+| avebamo | 後見 |
 | labi | 親権 |
 | labu | 孤児であること |
 | labavi | 養子にする、採用する |
@@ -3645,23 +3645,23 @@
 
 | 単語 | 日本語 |
 |---|---|
-| hema | 無罪判決 |
+| irfukuho | 無罪判決 |
 | heme | 賠償 |
 | hamu | 弁護人 |
 | hima | 最高裁判所 |
-| hime | 判決 |
+| hatekuho | 判決 |
 | himi | 裁判 |
 | hamo | 裁判所 |
 | himu | 判事 |
 | home | 罰金 |
-| homu | 告発者 |
+| homibi | 告発者 |
 | huma | 拷問 |
-| hume | 罰 |
+| humi | 罰 |
 | homa | 刑務所 |
 | himivi | 裁く、判断する |
 | homavi | 逮捕する、閉じ込める |
-| humevi | 罰する |
-| hemavi | 無罪にする |
+| humivi | 罰する |
+| irfukuhovi | 無罪にする |
 
 ## 台所の動作
 
@@ -3733,60 +3733,60 @@
 | 単語 | 日本語 |
 |---|---|
 | haya | 起訴 |
-| haye | 捜査 |
+| vepikiyo | 捜査 |
 | hayi | 裁判、訴訟 |
-| hayo | 有罪判決 |
+| hamohate | 有罪判決 |
 | hayu | 拘留 |
-| heya | テロ |
+| omahoxi | テロ |
 | heye | 密売 |
-| heyi | 虐待、乱用 |
+| hiya | 虐待、乱用 |
 | heyo | 嫌がらせ、ハラスメント |
-| heyu | 侮辱行為 |
+| irbakuho | 侮辱行為 |
 | hayavi | 告発する、通報する |
-| hayovi | 有罪にする |
+| hamohatevi | 有罪にする |
 | hayivi | 訴える（裁判に） |
-| heyuvi | 気分を害する、侮辱する |
+| irbakuhovi | 気分を害する、侮辱する |
 | huya | 公金横領 |
-| huye | マネーロンダリング |
+| nameprebi | マネーロンダリング |
 | huyi | 金融犯罪 |
-| huyo | わいろ |
+| heriname | わいろ |
 | huyu | 脱税 |
-| hoya | 中傷（犯罪をしたと偽ること） |
+| ohekuho | 中傷（犯罪をしたと偽ること） |
 | hoye | 名誉毀損 |
-| hoyi | 名誉に対する罪 |
+| kohihoxi | 名誉に対する罪 |
 | hoyo | 侮辱罪 |
 | huxa | 犯罪組織 |
 | huxi | ギャング |
 | huxu | 共犯者 |
-| huyovi | わいろを渡す |
+| herinamevi | わいろを渡す |
 | huyuvi | 脱税する |
-| hoyavi | 中傷する、無実の罪を着せる |
+| ohekuhovi | 中傷する、無実の罪を着せる |
 | hoyevi | 名誉を傷つける |
-| heyabi | テロリスト |
+| omahoxibi | テロリスト |
 
 ## 法的な関係
 
 | 単語 | 日本語 |
 |---|---|
 | hala | 有効（法的な） |
-| hale | 延長（期限の） |
+| esotine | 延長（期限の） |
 | hali | 条項 |
-| halo | 契約違反 |
+| uvikuse | 契約違反 |
 | halu | 契約の解除 |
-| hela | 権利証（不動産） |
+| disokopi | 権利証（不動産） |
 | hele | 占有 |
-| heli | 法益 |
+| bamosi | 法益 |
 | helo | 用益権 |
-| helu | 差し押さえ |
+| ukrikopi | 差し押さえ |
 | hila | 遺言書 |
 | hili | 財産目録 |
-| hilo | 財産の分割 |
-| holi | 賠償金 |
+| usodiso | 財産の分割 |
+| irbaname | 賠償金 |
 | haluvi | 契約を解除する |
-| halevi | 期限を延ばす |
-| holivi | 賠償する、補償する |
-| heluvi | 差し押さえる |
-| hilovi | 財産を分ける |
+| esotinevi | 期限を延ばす |
+| irbanamevi | 賠償する、補償する |
+| ukrikopivi | 差し押さえる |
+| usodisovi | 財産を分ける |
 | bime pa bito | 人権 |
 | bime pa mubu | 市民権 |
 
@@ -4195,9 +4195,9 @@
 | 単語 | 日本語 |
 |---|---|
 | hada | 大会、学会 |
-| hade | 講演会、会議 |
+| ihinuso | 講演会、会議 |
 | hadi | 会合、会議 |
-| hado | 委員会 |
+| vimonuso | 委員会 |
 | hadu | 相談、診察の予約 |
 | hida | 首脳会談 |
 | hidi | 会期、セッション |
@@ -4246,27 +4246,27 @@
 | 単語 | 日本語 |
 |---|---|
 | voga | 爆弾 |
-| vage | 大砲 |
+| vagosa | 大砲 |
 | vagi | 兵器 |
 | vaga | ピストル、銃 |
 | vagu | 弾薬 |
-| vega | 爆発 |
+| vogati | 爆発 |
 | vege | 銃撃、発砲 |
-| vegi | 一撃、打撃 |
+| vugi | 一撃、打撃 |
 | vego | パンチ |
-| vegu | 押すこと、突き飛ばし |
+| afriti | 押すこと、突き飛ばし |
 | viga | 陸軍 |
-| vige | 部隊 |
+| vupenuso | 部隊 |
 | vigi | 軍人、軍の |
-| vigo | 巡回、パトロール |
+| brivupe | 巡回、パトロール |
 | vigu | 新兵 |
-| vegavi | 爆発する |
+| vogavi | 爆発する |
 | vegevi | 撃つ、発砲する |
 | vuga | 大佐 |
 | voge | 少佐 |
-| vogi | 階級（軍の） |
+| vupedosa | 階級（軍の） |
 | vogo | 中尉 |
-| vogu | 軍曹 |
+| vugu | 軍曹 |
 | vogasa | ミサイル |
 | vagasu | 引き金 |
 | otixovi | 征服する |
@@ -4651,31 +4651,31 @@
 | 単語 | 日本語 |
 |---|---|
 | mada | 大統領 |
-| made | 知事 |
+| mibevoma | 知事 |
 | madi | 公職 |
-| mado | 市長 |
+| dobimoba | 市長 |
 | madu | 市議会議員 |
-| meda | 上院議員 |
+| dahabi | 上院議員 |
 | mede | 下院議員 |
-| medi | 国会議員 |
+| bamodisobi | 国会議員 |
 | medo | 候補者 |
-| medu | 有権者 |
+| atribi | 有権者 |
 | mida | 皇帝 |
-| mide | 王子、王女 |
+| mobaboli | 王子、王女 |
 | midi | 貴族 |
 | midu | 召使い |
-| moda | 大使 |
+| dabehuko | 大使 |
 | mode | 外交官 |
-| modi | 警察署長、代表者 |
+| vepivoma | 警察署長、代表者 |
 | modo | 使者 |
-| modu | スパイ |
+| heribosi | スパイ |
 | muda | 王国 |
-| mude | 県、州 |
+| dabedela | 県、州 |
 | mudi | 地方 |
-| mudo | 市町村 |
+| dobipedi | 市町村 |
 | mudu | 地区、区域 |
-| mido | 騎士 |
-| modadi | 大使館 |
+| pruvevupe | 騎士 |
+| dabehukodi | 大使館 |
 
 ## 操作
 
@@ -6809,19 +6809,19 @@
 | hata | 終身刑 |
 | hete | 閉鎖処遇（刑） |
 | hate | 刑罰、判決 |
-| hato | 仮釈放 |
+| hatekera | 仮釈放 |
 | hatu | 社会奉仕 |
-| heta | 時効にかからない |
-| heti | 法的な期限 |
-| hetu | 時効 |
+| atahoxi | 時効にかからない |
+| bamotine | 法的な期限 |
+| itahoxi | 時効 |
 | hita | 未決勾留 |
 | hiti | 一時拘束 |
 | hitu | 現行犯 |
-| hota | 恩赦（大赦） |
+| ikahoxi | 恩赦（大赦） |
 | hote | 特赦 |
-| hoti | 保釈金 |
+| homaname | 保釈金 |
 | hoto | 人身保護令状 |
-| hotavi | 恩赦を与える |
+| ikahoxivi | 恩赦を与える |
 
 ## 人々
 
@@ -6859,21 +6859,21 @@
 | 単語 | 日本語 |
 |---|---|
 | haba | 最高裁判事 |
-| habe | 高裁判事 |
+| hamovoma | 高裁判事 |
 | habi | 裁判官 |
-| habo | 裁判所書記官 |
+| hamoplikobi | 裁判所書記官 |
 | habu | 廷吏 |
-| heba | 原告 |
-| hebi | 当事者 |
-| hebu | 被告 |
+| hayibi | 原告 |
+| hamobito | 当事者 |
+| himibi | 被告 |
 | hiba | 検察官 |
 | hibi | 調停人 |
 | hibu | 公選弁護人 |
-| hoba | 法学者 |
-| hobi | 鑑定人 |
+| bamokeyibi | 法学者 |
+| akebi | 鑑定人 |
 | hobo | 公証人 |
 | hibivi | 仲裁する、調停する |
-| hobivi | 鑑定する |
+| akebivi | 鑑定する |
 
 ## 仕事の遂行
 
@@ -7159,16 +7159,16 @@
 | mala | 民主主義 |
 | mali | 政治体制 |
 | malu | 独裁 |
-| mela | 独立 |
+| mila | 独立 |
 | mele | 自治、自律 |
 | melo | 依存 |
-| melu | 植民地 |
+| bolidabe | 植民地 |
 | mula | 反乱 |
 | mili | ストライキ |
 | muli | 抗議 |
-| mulo | 嘆願書 |
+| emokiso | 嘆願書 |
 | mulivi | 抗議する |
-| meluvi | 植民地にする |
+| bolidabevi | 植民地にする |
 | malubi | 独裁者 |
 | mulibi | 活動家、抗議する人 |
 | devimabo | デモ行進 |
@@ -7214,24 +7214,24 @@
 | 単語 | 日本語 |
 |---|---|
 | mava | 権力 |
-| mave | 権威 |
+| mobahuko | 権威 |
 | mavu | 服従 |
-| meva | 責任感 |
-| mevi | 規律 |
+| omunesu | 責任感 |
+| ivikera | 規律 |
 | mevo | 習慣、くせ |
-| mevu | 不注意 |
+| evati | 不注意 |
 | miva | 命令 |
-| mive | 要求 |
+| muva | 要求 |
 | mivi | 意図 |
-| mivo | 依頼、頼み |
+| emokuho | 依頼、頼み |
 | mivu | 提案、おすすめ |
-| mova | 支配、熟達 |
+| mavi | 支配、熟達 |
 | move | 圧力、プレッシャー |
-| movi | 抵抗 |
+| muvi | 抵抗 |
 | movo | 譲歩 |
-| movu | 降伏 |
+| ilkiti | 降伏 |
 | mivavi | 命令する |
-| mivovi | ていねいに頼む |
+| emokuhovi | ていねいに頼む |
 | mivuvi | すすめる、提案する |
 | movevi | 圧力をかける |
 | agisuhi | 階層、ヒエラルキー |
@@ -7420,22 +7420,22 @@
 | 単語 | 日本語 |
 |---|---|
 | duha | 銀行 |
-| deha | 省、省庁 |
-| dehisi | 研究所、機関 |
-| dehi | 公的機関 |
+| mibediso | 省、省庁 |
+| duhisi | 研究所、機関 |
+| duhi | 公的機関 |
 | deho | 部、部門 |
-| dehu | 支所、代理店 |
+| doho | 支所、代理店 |
 | daha | 上院 |
-| dahe | 下院 |
+| dahu | 下院 |
 | dahi | 議会 |
 | dohe | 公証役場 |
 | duhu | 窓口、カウンター |
 | diha | 兵舎 |
-| dihe | 警察署 |
+| vepidiso | 警察署 |
 | dihi | 詰所、署 |
 | dihu | 独房 |
 | dehe | 局（役所の） |
-| dehabi | 大臣 |
+| mibedisobi | 大臣 |
 | dipi | 食料品店 |
 | laxudi | カジノ |
 | kahedepi | 本屋 |
@@ -7654,22 +7654,22 @@
 | 単語 | 日本語 |
 |---|---|
 | maka | 法令、布告 |
-| make | 義務（契約などの） |
+| omukera | 義務（契約などの） |
 | maki | 規則、規約 |
-| mako | 指針 |
+| keradave | 指針 |
 | maku | 基準 |
-| meka | 許可 |
+| imokopi | 許可 |
 | meke | 承認 |
-| meki | 手続き |
+| ividave | 手続き |
 | meko | 停止、保留 |
-| meku | 禁止 |
+| omikera | 禁止 |
 | mika | 指導力 |
-| mike | 調整、まとめること |
+| muki | 調整、まとめること |
 | miki | 管理、経営 |
-| miko | 監督 |
+| brivimo | 監督 |
 | miku | 従属 |
-| moki | イデオロギー |
-| mikevi | 調整する、まとめる |
+| kimedeba | イデオロギー |
+| mukivi | 調整する、まとめる |
 | mikivi | 管理する、経営する |
 | makivi | 規制する、規則を定める |
 
@@ -8200,7 +8200,7 @@
 | baxisi | バドミントンの羽根 |
 | gobabi | 得点王 |
 | gebe pa uno | パーソナルトレーナー |
-| voribi | 戦う人、闘士 |
+| varibi | 戦う人、闘士 |
 | gipobi | 自転車に乗る人、自転車選手 |
 | gada | 登山 |
 | gade | スキー |
@@ -8267,18 +8267,18 @@
 | 単語 | 日本語 |
 |---|---|
 | hana | 宣言、声明 |
-| hane | 主張 |
+| ahokuho | 主張 |
 | hani | 表現 |
-| hano | 言及 |
+| ihikohi | 言及 |
 | hanu | 省略、言い落とし |
-| hena | 賛辞、敬意 |
+| igligemi | 賛辞、敬意 |
 | hene | 推薦 |
-| heni | 評価 |
+| hina | 評価 |
 | heno | 苦情 |
-| henu | 侮辱 |
+| hunu | 侮辱 |
 | henevi | 勧める、推薦する |
-| henivi | 評価する |
-| henuvi | 侮辱する、ののしる |
+| hinavi | 評価する |
+| hunuvi | 侮辱する、ののしる |
 
 ## 物質の状態
 

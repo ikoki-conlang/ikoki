@@ -101,7 +101,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *lozebi* | mago, maga, feiticeiro |
 | *irobi* | curandeiro, curandeira |
 | *gerubi* | bardo |
-| *mido* | cavaleiro |
+| *pruvevupe* | cavaleiro |
 | *lone* | dragão |
 | *lonabi* | elfo, elfa |
 | *posubi* | anão da fantasia |
@@ -143,13 +143,13 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *veru* | adaga |
 | *ovasi* | escudo |
 | *eflisa* | armadura |
-| *vora* | batalha |
-| *voriti* | duelo |
+| *vagotona* | batalha |
+| *variti* | duelo |
 | *vore* | ataque |
 | *ova* | defender |
 | *voreva* | combo, sequência de golpes |
 | *agasu vore* | golpe crítico |
-| *vure* | dano |
+| *irbanesu* | dano |
 | *iro* | curar |
 
 ## Jogos e telas

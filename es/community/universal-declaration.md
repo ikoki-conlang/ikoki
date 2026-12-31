@@ -6,7 +6,7 @@ Versión simplificada de los derechos humanos. El español es un resumen en leng
 
 | Ikoki | Español |
 |---|---|
-| Hane pa bumu la fi bime pa na bola pa bito, vi num ma ukri, gi dosu pa olivo, agihu la opizo pi deba. | La afirmación de la dignidad y de los derechos iguales de toda la familia de las personas, que nadie puede quitar, es el suelo de la libertad, de la justicia y de la paz en el mundo. |
+| Ahokuho pa bumu la fi bime pa na bola pa bito, vi num ma ukri, gi dosu pa olivo, agihu la opizo pi deba. | La afirmación de la dignidad y de los derechos iguales de toda la familia de las personas, que nadie puede quitar, es el suelo de la libertad, de la justicia y de la paz en el mundo. |
 | Umovi pa bime to ilo umala pi deba. Na bito mi deba ki bo ma eko la ahu po olivo, pe umila lu ine. | La violación de los derechos causó terror en el mundo. Todas las personas quieren un mundo donde puedan hablar y creer con libertad, sin miedo ni necesidad. |
 | Bamo me efli bime, alo na bito hu me avo mibe. | La ley debe proteger los derechos, para que las personas no sean obligadas a atacar al gobierno. |
 | Na dabe me ivi pu ubu po lama. | Todos los países deben actuar unos con otros con fraternidad. |
@@ -18,14 +18,14 @@ Versión simplificada de los derechos humanos. El español es un resumen en leng
 | Na bito kre na bime la na olivo pa da kahe. Nus ma ilo bo ulifa: lozu bola, priko, bute lu boti, kihe, lizi, hari, ki bo ari, ke bo kre. | Todas las personas tienen todos los derechos y todas las libertades de este texto. Nada puede hacerlas diferentes: la raza, el color, ser hombre o mujer, la lengua, la religión, la opinión, dónde nacieron, lo que tienen. |
 | Na bito kre bime pu biro, olivo la eflivi. | Todas las personas tienen derecho a la vida, a la libertad y a la protección. |
 | Nu bito ma gi ovilo pa nim. Ufa olivo gi mu: num ma ikri lu irki bito. | Ninguna persona puede estar atada a nadie. Lo opuesto a la libertad está prohibido: nadie puede comprar ni vender personas. |
-| Num ma irka huma, lu hume vi urda bumu. | Nadie puede recibir tortura, ni castigo que destruya la dignidad. |
+| Num ma irka huma, lu humi vi urda bumu. | Nadie puede recibir tortura, ni castigo que destruya la dignidad. |
 | Apa, na bito kre bime pu gi bito yes bamo. | En todas partes, todas las personas tienen el derecho de ser persona ante la ley. |
 | Na bito gi fi yes bamo. Bamo me efli na bito pe ulifa. | Todas las personas son iguales ante la ley. La ley debe protegerlas a todas, sin diferencia. |
 | Li nim umo bime pa bito, bi ma emo heme pu hamo pa dabe. | Si alguien viola un derecho de una persona, ella puede pedir reparación al tribunal del país. |
 | Nu bito ma gi ovilo pe bamo. Pe bamo, num ma ilfi bito upa bim dabe. | Ninguna persona puede ser arrestada sin ley. Sin ley, nadie puede expulsar a una persona de su país. |
 | Na bito kre fi bime pu agihu himi. Himi me iri osivo, la himu me iri olivo, la fi pu na bito. | Todas las personas tienen igual derecho a un juicio justo. El juicio debe ser abierto, y el juez debe ser libre, e igual para todos. |
 | Na bito gi ohivo, su himi aho oviho pa bo. Himi me akri ohilo pu bo. | Todas las personas son inocentes, hasta que el juicio afirme su culpa. El juicio debe darles defensa. |
-| Num ma irka hume alu ivi vi bamo to hu omi. | Nadie puede recibir castigo por un acto que la ley no prohibía. |
+| Num ma irka humi alu ivi vi bamo to hu omi. | Nadie puede recibir castigo por un acto que la ley no prohibía. |
 | Na bito ma uko. Pe bamo, num ma asi pi biro, bola, diso lu kisosu pa bito. Num ma irba bim bumu. | Todas las personas pueden guardar secretos. Sin ley, nadie puede entrar en la vida, en la familia, en la casa o en los mensajes de una persona. Nadie puede herir su dignidad. |
 | Pi dabe pa obo, na bito ma eda la afli apa. Bo ma isa pa tri dabe, la eyi pu dabe pa obo. | En su país, todas las personas pueden ir y vivir en todas partes. Pueden salir de cualquier país, y volver al suyo. |
 | Li nim ido bito, bi ma edi iflidi pi efa dabe. Lo oviho hu ma odi pa himi. | Si alguien persigue a una persona, ella puede buscar refugio en otro país. Pero el culpable no puede huir del juicio. |
@@ -35,7 +35,7 @@ Versión simplificada de los derechos humanos. El español es un resumen en leng
 | Na bito kre olivo pa kimu, buma la lizi. Bo ma go lizi. Bo ma eki lizi, la avu lize, uvu lu po efa bito. | Todas las personas tienen libertad de pensamiento, conciencia y religión. Pueden cambiar de religión. Pueden enseñar la religión y hacer el rito, solas o con otras personas. |
 | Na bito ma ahu la eko po olivo. Bo ma edi, irka la akri keha, pe dufo. | Todas las personas pueden creer y hablar con libertad. Pueden buscar, recibir y dar información, sin frontera. |
 | Na bito ma odu po opizo. Num ma ilo bito plu obli pu vo bito. | Todas las personas pueden reunirse en paz. Nadie puede hacer que una persona se integre a un grupo contra su voluntad. |
-| Na mubu ma avu mibe pa dabe pa obo, uvu lu epo mebu. Migi pa mabo gi dosu pa mibe. Na mubu kre atrikopi, la ma uko atrikopi. | Todos los ciudadanos pueden formar el gobierno de su país, por sí solos o a través de un representante. La voluntad del pueblo es el suelo del gobierno. Todos los ciudadanos tienen un voto, y pueden guardar el voto en secreto. |
+| Na mubu ma avu mibe pa dabe pa obo, uvu lu epo mabohuko. Migi pa mabo gi dosu pa mibe. Na mubu kre atrikopi, la ma uko atrikopi. | Todos los ciudadanos pueden formar el gobierno de su país, por sí solos o a través de un representante. La voluntad del pueblo es el suelo del gobierno. Todos los ciudadanos tienen un voto, y pueden guardar el voto en secreto. |
 | Na bito kre bime pu eflivi pa mabo. Dabe me evi bo aro po bumu la olivo. | Todas las personas tienen derecho a la protección del pueblo. El país debe ayudarlas a evolucionar con dignidad y libertad. |
 | Na bito kre bime pu vimo, la ma atri vimo po olivo. Fi vimo me akri fi nama. Nama me gi hu ine pu vami la bim bola. Na vami ma udri vo vami. | Todas las personas tienen derecho al trabajo, y pueden elegir el trabajo con libertad. Trabajo igual debe dar salario igual. El salario debe ser suficiente para el trabajador y su familia. Todos los trabajadores pueden fundar un grupo de trabajadores. |
 | Na vami kre bime pu uve. Bamo me isi tona pa vimo. Pi ote pa uve, vami me irka nama. | Todos los trabajadores tienen derecho a descansar. La ley debe delimitar las horas de trabajo. En el día de descanso, el trabajador debe recibir salario. |

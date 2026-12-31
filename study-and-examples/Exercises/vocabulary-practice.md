@@ -11,9 +11,9 @@
 3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
 4. *pona* big heap, *pone* heap, *poni* pile, **?**, *ponu* handful
 5. *vefa* pilot, **?**, *vefi* attendant, *vefo* waiter, *vefu* doorman
-6. *muda* kingdom, *mude* province, *mudi* region, **?**, *mudu* district
+6. *muda* kingdom, *dabedela* province, *mudi* region, **?**, *mudu* district
 7. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
-8. *deha* ministry, *dehe* secretariat, *dehi* institution, **?**, *dehu* agency
+8. *mibediso* ministry, *dehe* secretariat, *duhi* institution, **?**, *doho* agency
 
 <details><summary>Answers</summary>
 
@@ -22,7 +22,7 @@
 3. *prafo*, seasoning
 4. *pono*, small heap
 5. *vefe*, firefighter
-6. *mudo*, municipality
+6. *dobipedi*, municipality
 7. *sufe*, lilac
 8. *deho*, department
 

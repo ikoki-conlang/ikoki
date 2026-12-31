@@ -512,7 +512,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Agisu telu to ilo dayo pi dobi uzita pi eto. | La fuerte lluvia causó una inundación en la ciudad anoche. |
 | Ino duni bola to udi diso. | Al menos veinte familias perdieron su casa. |
-| Mado to hona tivi pa deyi. | El alcalde declaró situación de emergencia. |
+| Dobimoba to hona tivi pa deyi. | El alcalde declaró situación de emergencia. |
 | Vefe to deyavi une bito la uno prazo. | Los bomberos rescataron a tres personas y un perro. |
 | Ale vepi, num to ira. | Según la policía, nadie murió. |
 | Pilo to agi izo tizi pi tuza. | El agua empezó a bajar esta mañana. |
@@ -528,7 +528,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Kare ite gi upifa. | Las causas todavía son desconocidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | El presidente viajó a China, donde va a firmar un acuerdo. |
 | Neve pa lavu to izu ve une tihi ogo. | La tasa de desempleo cayó por tercera vez seguida. |
-| Made to tisevi diye. | El hospital fue inaugurado por el gobernador. |
+| Mibevoma to tisevi diye. | El hospital fue inaugurado por el gobernador. |
 | Ekibi to agi mili, pu ifo nama. | Los profesores empezaron una huelga, por mejores salarios. |
 | So ini bito to aivi pi muli. | Más de mil personas participaron en la protesta. |
 | Nim to homavi hixi, lo bi oha hoxi. | El sospechoso fue arrestado, pero niega el crimen. |
@@ -561,7 +561,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Oko bito evu pi da vemi? | ¿Cuántas personas trabajan en esta empresa? |
 | Ba evu uvu alu hu gle kre voma. | Trabajo por cuenta propia porque no me gusta tener jefe. |
 | Ba ode duno uni tona pi na ote. | Conduzco doce horas por día. |
-| Nomu vi to kalovi uzita mi itia mivo. | El cliente que llamó ayer quiere cancelar el pedido. |
+| Nomu vi to kalovi uzita mi itia emokuho. | El cliente que llamó ayer quiere cancelar el pedido. |
 | Da vosu gi fe abivu efe efa. | Esta máquina es más rápida que la otra. |
 | Elu ba evu, elu ba ge uriga. | Cuanto más trabajo, más cansado me siento. |
 | Ula da gi unima, da aimo agimu. | Aunque es caro, vale la pena. |
@@ -634,7 +634,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Gi ifo udi uno tonaru pi biro efe biro pi uno tonaru. | Es mejor perder un minuto en la vida que la vida en un minuto. |
 | Ba ufu ake vi ake nus. | Solo sé que nada sé. |
 | Num ari ake. | Nadie nace sabiendo. |
-| Ke hu haxevi ba iru ba. | Lo que no me mata me fortalece. |
+| Ke hu iravi ba iru ba. | Lo que no me mata me fortalece. |
 | Li ba dro gi be, ba hu dro avu da ke. | Si yo fuera tú, no haría esto. |
 | Ike kihe emu tine. | Aprender una lengua lleva tiempo. |
 | Kana te go deba. | La inteligencia artificial va a cambiar el mundo. |
@@ -732,12 +732,12 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Bu ize: himu asi. | Todos se levantan: el juez entra. |
-| Hiba homi hebu alu huye. | El fiscal acusa al reo, por lavado de dinero. |
-| Bamobi ova hebu: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
+| Hiba homi himibi alu nameprebi. | El fiscal acusa al reo, por lavado de dinero. |
+| Bamobi ova himibi: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
 | Hoxo hivavi eho. | El testigo jura decir la verdad. |
-| Hobi ako kasi. | El perito explica el documento. |
-| Himu oki hevi: hebu gi ohivo. | El juez lee la decisión judicial: el reo es inocente. |
-| Hiba te havovi. | El fiscal va a apelar. |
+| Akebi ako kasi. | El perito explica el documento. |
+| Himu oki hamokuho: himibi gi ohivo. | El juez lee la decisión judicial: el reo es inocente. |
+| Hiba te egihamovi. | El fiscal va a apelar. |
 | Num gi oviho atu ita pa hayi. | Nadie es culpable antes del fin del proceso judicial. |
 | Bamo gi fi pu bu. | La ley es igual para todos. |
 
@@ -825,7 +825,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Nema avu une ke: di ize, di izo, lu di ge pi nali. | El precio hace tres cosas: sube, baja, o se queda en lateralización. |
 | Nana ane ogino, la ane onigo. | El apalancamiento aumenta la ganancia, y aumenta la pérdida. |
 | Neyu hu gi texa. | Un backtest no es el futuro. |
-| Ka hu kre mevi udi. | Quien no tiene disciplina pierde. |
+| Ka hu kre ivikera udi. | Quien no tiene disciplina pierde. |
 | Dopu hu ake ka be gi. | El mercado no sabe quién eres. |
 | Nani aipa ba. Nema hu aipa. | El tamaño de la posición depende de mí. El precio no depende. |
 
@@ -1200,7 +1200,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Uku vepi ake ka to avu da? | ¿La policía sabe quién hizo esto? |
 | Hixi iri, lo nu hira. | Existe un sospechoso, pero ninguna prueba. |
 | La bito vi to gi odo? | ¿Y las personas que estaban allá? |
-| Num kre bura. Da to gi ufu uno vuro. | Nadie está herido. Fue solo un susto. |
+| Num kre bura. Da to gi ufu uno omatoli. | Nadie está herido. Fue solo un susto. |
 | Bam hari gi da: ne koha gi hero. | Mi opinión es esta: muchas noticias son rumores. |
 | Ha. Ogi hira, uta ahu. | Sí. Espera la prueba, después cree. |
 

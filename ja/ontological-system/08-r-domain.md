@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.061b_
+_バージョン0.062a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -123,7 +123,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prova* 自然選択 | *prove* 適応 | *provi* 遺伝 | *provo* 突然変異 |  |
 | **U** | *pruva* 界（生物の分類） | *pruve* 馬 | *pruvi* 生物の分類 | *pruvo* 属（生物の分類） | *pruvu* 亜種 |
 
-**もっと長い単語：** *previvi* 変える、*provovi* 突然変異する、*pruveki* 馬類、*pruveta* 雌馬、*pruvetu* 子馬、*pruveva* 乗馬。
+**もっと長い単語：** *previvi* 変える、*provovi* 突然変異する、*pruveki* 馬類、*pruveta* 雌馬、*pruvetu* 子馬、*pruveva* 乗馬、*pruvevupe* 騎士。
 
 ## R-R：病気
 

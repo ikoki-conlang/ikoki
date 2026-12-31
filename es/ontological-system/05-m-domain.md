@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.061b_
+_Versión 0.062a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -49,12 +49,12 @@ Sentimiento y conocimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maka* decreto | *make* obligación | *maki* reglamento | *mako* directriz | *maku* criterio |
-| **E** | *meka* autorización | *meke* aprobación | *meki* procedimiento | *meko* suspensión | *meku* prohibición |
-| **I** | *mika* liderazgo | *mike* coordinación | *miki* administración | *miko* supervisión | *miku* subordinación |
-| **O** |  |  | *moki* ideología |  |  |
+| **A** | *maka* decreto |  | *maki* reglamento, estatuto |  | *maku* criterio |
+| **E** |  | *meke* aprobación |  | *meko* suspensión |  |
+| **I** | *mika* liderazgo |  | *miki* administración |  | *miku* subordinación |
+| **U** |  |  | *muki* coordinación |  |  |
 
-**Palabras más largas:** *makivi* reglamentar, *mikevi* coordinar, *mikivi* administrar.
+**Palabras más largas:** *makivi* reglamentar, *mikivi* administrar, *mukivi* coordinar.
 
 ## M-B: Gobierno
 
@@ -62,13 +62,13 @@ Sentimiento y persona.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maba* partido (político) | *mabe* sociedad | *mabi* soberanía | *mabo* pueblo |  |
-| **E** | *meba* parlamento | *mebe* gabinete (de gobierno) | *mebi* política | *mebo* consejo (órgano) | *mebu* representante |
-| **I** | *miba* imperio | *mibe* gobierno | *mibi* república | *mibo* alcaldía, municipalidad |  |
-| **O** | *moba* gobernante, rey | *mobe* alianza, unión | *mobi* asociación | *mobo* sindicato |  |
+| **A** | *maba* partido (político) |  | *mabi* soberanía | *mabo* pueblo |  |
+| **E** |  | *mebe* gabinete (de gobierno) |  | *mebo* consejo (órgano) |  |
+| **I** | *miba* imperio | *mibe* gobierno | *mibi* república |  | *mibu* asociación |
+| **O** | *moba* gobernante, rey | *mobe* alianza, unión |  | *mobo* sindicato |  |
 | **U** |  |  | *mubi* participación |  | *mubu* ciudadano |
 
-**Palabras más largas:** *mabohamo* jurado popular, *mabokeyi* sociología, *mabovido* autobús, bus, *mebuvi* representar, *mibevi* gobernar, *mobagimebi* ajedrecista, jugador de ajedrez.
+**Palabras más largas:** *mabohamo* jurado popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociología, *mabovido* autobús, bus, *mibebamo* derecho administrativo, *mibediso* ministerio, *mibedisobi* ministro, ministra, *mibevi* gobernar, *mibevimo* política, *mibevoma* gobernador, *mobaboli* príncipe, princesa, *mobagimebi* ajedrecista, jugador de ajedrez, *mobahuko* autoridad.
 
 ## M-M: Mentalidad
 
@@ -96,12 +96,13 @@ Sentimiento y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *mava* poder (el poder) | *mave* autoridad |  |  | *mavu* sumisión |
-| **E** | *meva* responsabilidad |  | *mevi* disciplina | *mevo* hábito | *mevu* descuido |
-| **I** | *miva* orden | *mive* exigencia | *mivi* intención | *mivo* pedido | *mivu* sugerencia |
-| **O** | *mova* dominio | *move* presión | *movi* resistencia | *movo* concesión | *movu* rendición |
+| **A** | *mava* poder (el poder) |  | *mavi* dominio |  | *mavu* sumisión |
+| **E** |  |  |  | *mevo* hábito |  |
+| **I** | *miva* orden, mandato (orden) |  | *mivi* intención |  | *mivu* sugerencia |
+| **O** |  | *move* presión |  | *movo* concesión |  |
+| **U** | *muva* exigencia |  | *muvi* resistencia |  |  |
 
-**Palabras más largas:** *mivavi* mandar, comandar, *mivovi* pedir con educación, *mivuvi* sugerir, *movevi* presionar.
+**Palabras más largas:** *mivavi* mandar, comandar, *mivuvi* sugerir, *movevi* presionar.
 
 ## M-R: Emociones
 
@@ -135,13 +136,11 @@ Sentimiento y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *mada* presidente | *made* gobernador | *madi* cargo | *mado* alcalde | *madu* concejal |
-| **E** | *meda* senador | *mede* diputado | *medi* parlamentario | *medo* candidato | *medu* elector |
-| **I** | *mida* emperador | *mide* príncipe | *midi* noble | *mido* caballero | *midu* siervo |
-| **O** | *moda* embajador | *mode* diplomático | *modi* comisario | *modo* mensajero | *modu* espía |
-| **U** | *muda* reino | *mude* provincia | *mudi* región | *mudo* municipio | *mudu* distrito |
-
-**Palabras más largas:** *modadi* embajada.
+| **A** | *mada* presidente |  | *madi* cargo, cargo público |  | *madu* concejal |
+| **E** |  | *mede* diputado |  | *medo* candidato |  |
+| **I** | *mida* emperador |  | *midi* noble |  | *midu* siervo |
+| **O** |  | *mode* diplomático |  | *modo* mensajero |  |
+| **U** | *muda* reino |  | *mudi* región |  | *mudu* distrito |
 
 ## M-L: Regímenes
 
@@ -150,11 +149,11 @@ Sentimiento y vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *mala* democracia |  | *mali* régimen político |  | *malu* dictadura |
-| **E** | *mela* independencia | *mele* autonomía |  | *melo* dependencia | *melu* colonia |
-| **I** |  |  | *mili* huelga |  |  |
-| **U** | *mula* rebelión |  | *muli* protesta | *mulo* petición |  |
+| **E** |  | *mele* autonomía |  | *melo* dependencia |  |
+| **I** | *mila* independencia |  | *mili* huelga |  |  |
+| **U** | *mula* rebelión |  | *muli* protesta |  |  |
 
-**Palabras más largas:** *malubi* dictador, *meluvi* colonizar, *mulibi* activista, *mulivi* protestar.
+**Palabras más largas:** *malubi* dictador, *mulibi* activista, *mulivi* protestar.
 
 ## M-Y: Meditación
 

@@ -11,9 +11,9 @@
 3. *prafa* farinha, *prafe* sal, *prafi* ingrediente, **?**, *prafu* fermento
 4. *pona* montão, *pone* monte, *poni* pilha, **?**, *ponu* punhado
 5. *vefa* piloto, **?**, *vefi* atendente, *vefo* garçom, *vefu* porteiro
-6. *muda* reino, *mude* província, *mudi* região, **?**, *mudu* distrito
+6. *muda* reino, *dabedela* província, *mudi* região, **?**, *mudu* distrito
 7. *sufa* rosa, **?**, *sufi* roxo, *sufo* magenta, *sufu* vinho
-8. *deha* ministério, *dehe* secretaria, *dehi* instituição, **?**, *dehu* agência
+8. *mibediso* ministério, *dehe* secretaria, *duhi* instituição, **?**, *doho* agência
 
 <details><summary>Respostas</summary>
 
@@ -22,7 +22,7 @@
 3. *prafo*, tempero
 4. *pono*, montinho
 5. *vefe*, bombeiro
-6. *mudo*, município
+6. *dobipedi*, município
 7. *sufe*, lilás
 8. *deho*, departamento
 

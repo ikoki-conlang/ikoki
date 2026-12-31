@@ -101,7 +101,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *lozebi* | mage, wizard, sorcerer |
 | *irobi* | healer |
 | *gerubi* | bard |
-| *mido* | knight |
+| *pruvevupe* | knight |
 | *lone* | dragon |
 | *lonabi* | elf |
 | *posubi* | dwarf (fantasy) |
@@ -143,13 +143,13 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *veru* | dagger |
 | *ovasi* | shield |
 | *eflisa* | armor |
-| *vora* | battle |
-| *voriti* | duel |
+| *vagotona* | battle |
+| *variti* | duel |
 | *vore* | attack |
 | *ova* | to defend |
 | *voreva* | combo |
 | *agasu vore* | critical hit |
-| *vure* | damage |
+| *irbanesu* | damage |
 | *iro* | to heal, to cure |
 
 ## Games and screens

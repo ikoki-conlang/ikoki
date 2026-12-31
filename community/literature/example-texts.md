@@ -512,7 +512,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Agisu telu to ilo dayo pi dobi uzita pi eto. | The heavy rain caused a flood in the city last night. | A chuva forte causou uma enchente na cidade ontem à noite. |
 | Ino duni bola to udi diso. | At least twenty families lost their homes. | Pelo menos vinte famílias perderam a casa. |
-| Mado to hona tivi pa deyi. | The mayor declared a state of emergency. | O prefeito declarou situação de emergência. |
+| Dobimoba to hona tivi pa deyi. | The mayor declared a state of emergency. | O prefeito declarou situação de emergência. |
 | Vefe to deyavi une bito la uno prazo. | The firefighters rescued three people and a dog. | Os bombeiros resgataram três pessoas e um cachorro. |
 | Ale vepi, num to ira. | According to the police, nobody died. | Segundo a polícia, ninguém morreu. |
 | Pilo to agi izo tizi pi tone. | The water began to go down this morning. | A água começou a baixar hoje de manhã. |
@@ -561,7 +561,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Oko bito evu pi da vemi? | How many people work in this company? | Quantas pessoas trabalham nesta empresa? |
 | Ba evu uvu alu hu gle kre voma. | I work for myself because I don't like having a boss. | Trabalho por conta própria porque não gosto de ter chefe. |
 | Ba ode duno uni tona pi na ote. | I drive twelve hours a day. | Dirijo doze horas por dia. |
-| Nomu vi to kalovi uzita mi itia mivo. | The customer who called yesterday wants to cancel the order. | O cliente que ligou ontem quer cancelar o pedido. |
+| Nomu vi to kalovi uzita mi itia emokuho. | The customer who called yesterday wants to cancel the order. | O cliente que ligou ontem quer cancelar o pedido. |
 | Da vosu gi fe abivu efe efa. | This machine is faster than the other one. | Esta máquina é mais rápida do que a outra. |
 | Elu ba evu, elu ba ge uriga. | The more I work, the more tired I get. | Quanto mais eu trabalho, mais cansado eu fico. |
 | Ula da gi unima, da aimo agimu. | Although it is expensive, it is worth it. | Embora seja caro, vale a pena. |
@@ -634,7 +634,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Gi ifo udi uno tonaru pi biro efe biro pi uno tonaru. | It is better to lose a minute in life than life in a minute. | É melhor perder um minuto na vida do que a vida em um minuto. |
 | Ba ufu ake vi ake nus. | I only know that I know nothing. | Só sei que nada sei. |
 | Num ari ake. | Nobody is born knowing. | Ninguém nasce sabendo. |
-| Ke hu haxevi ba iru ba. | What does not kill me makes me stronger. | O que não me mata me fortalece. |
+| Ke hu iravi ba iru ba. | What does not kill me makes me stronger. | O que não me mata me fortalece. |
 | Li ba dro gi be, ba hu dro avu da ke. | If I were you, I would not do this. | Se eu fosse você, eu não faria isso. |
 | Ike kihe emu tine. | Learning a language takes time. | Aprender uma língua leva tempo. |
 | Kana te go deba. | Artificial intelligence is going to change the world. | A inteligência artificial vai mudar o mundo. |
@@ -732,12 +732,12 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Bu ize: himu asi. | Everyone stands up: the judge comes in. | Todos se levantam: o juiz entra. |
-| Hiba homi hebu alu huye. | The prosecutor accuses the defendant of money laundering. | O promotor acusa o réu, por lavagem de dinheiro. |
-| Bamobi ova hebu: nu hira iri. | The lawyer defends the defendant: there is no proof. | O advogado defende o réu: nenhuma prova existe. |
+| Hiba homi himibi alu huye. | The prosecutor accuses the defendant of money laundering. | O promotor acusa o réu, por lavagem de dinheiro. |
+| Bamobi ova himibi: nu hira iri. | The lawyer defends the defendant: there is no proof. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | The witness swears to tell the truth. | A testemunha jura dizer a verdade. |
-| Hobi ako kasi. | The expert explains the document. | O perito explica o documento. |
-| Himu oki hevi: hebu gi ohivo. | The judge reads the ruling: the defendant is innocent. | O juiz lê a decisão judicial: o réu é inocente. |
-| Hiba te havovi. | The prosecutor is going to appeal. | O promotor vai recorrer. |
+| Akebi ako kasi. | The expert explains the document. | O perito explica o documento. |
+| Himu oki hamokuho: himibi gi ohivo. | The judge reads the ruling: the defendant is innocent. | O juiz lê a decisão judicial: o réu é inocente. |
+| Hiba te egihamovi. | The prosecutor is going to appeal. | O promotor vai recorrer. |
 | Num gi oviho atu ita pa hayi. | Nobody is guilty before the end of the case. | Ninguém é culpado antes do fim do processo judicial. |
 | Bamo gi fi pu bu. | The law is equal for everyone. | A lei é igual para todos. |
 
@@ -825,7 +825,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Nema avu une ke: di ize, di izo, lu di ge pi nali. | The price does three things: it goes up, it goes down, or it moves sideways. | O preço faz três coisas: ele sobe, ele desce, ou ele fica em lateralização. |
 | Nana ane ogino, la ane onigo. | Leverage increases the profit, and increases the loss. | A alavancagem aumenta o lucro, e aumenta o prejuízo. |
 | Neyu hu gi texa. | A backtest is not the future. | Um backtest não é o futuro. |
-| Ka hu kre mevi udi. | Those who have no discipline lose. | Quem não tem disciplina perde. |
+| Ka hu kre ivikera udi. | Those who have no discipline lose. | Quem não tem disciplina perde. |
 | Dopu hu ake ka be gi. | The market does not know who you are. | O mercado não sabe quem você é. |
 | Nani aipa ba. Nema hu aipa. | The size of the position depends on me. The price does not. | O tamanho da posição depende de mim. O preço não depende. |
 
@@ -1200,7 +1200,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Uku vepi ake ka to avu da? | Do the police know who did it? | A polícia sabe quem fez isso? |
 | Hixi iri, lo nu hira. | There is a suspect, but no proof. | Existe um suspeito, mas nenhuma prova. |
 | La bito vi to gi odo? | And the people who were there? | E as pessoas que estavam lá? |
-| Num kre bura. Da to gi ufu uno vuro. | Nobody is hurt. It was only a scare. | Ninguém está ferido. Foi só um susto. |
+| Num kre bura. Da to gi ufu uno omatoli. | Nobody is hurt. It was only a scare. | Ninguém está ferido. Foi só um susto. |
 | Bam hari gi da: ne koha gi hero. | My opinion is this: many news stories are rumors. | Minha opinião é esta: muitas notícias são boato. |
 | Ha. Ogi hira, uta ahu. | Yes. Wait for proof, then believe. | Sim. Espere a prova, depois acredite. |
 
