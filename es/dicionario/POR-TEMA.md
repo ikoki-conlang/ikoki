@@ -156,6 +156,7 @@
 | uzia | descargar |
 | aixo | obedecer |
 | oxia | desobedecer |
+| epivi | caber |
 
 ## Acción y relación, acción
 
@@ -700,7 +701,7 @@
 | bosihi | guiñar el ojo, guiño |
 | ehehu | risita |
 | opevi | rodar |
-| basivi | gatear |
+| basivi | gatear, arrastrarse |
 | bumevi | agacharse, ponerse en cuclillas |
 | irevu | echar una siesta |
 | afrivu | dar un toquecito, pinchar con el dedo |
@@ -920,6 +921,7 @@
 | bebivi | olfatear |
 | pretavi | zumbar |
 | pretivi | roer |
+| gemiprado | pavo |
 | valari | mula |
 | prudebape | aleta |
 
@@ -1280,6 +1282,7 @@
 | livivi | negociar |
 | levo | propuesta |
 | levovi | proponer |
+| lavubi | desempleado |
 | luvu | ruptura |
 
 ## Casa
@@ -1431,6 +1434,7 @@
 | lugusi | ataúd |
 | eprisi | adorno, decoración |
 | gamuvi | brindar |
+| liguvi | saludar |
 | akrisi | regalo, don |
 
 ## Cielo
@@ -1466,6 +1470,7 @@
 | kiyo | investigación (científica) |
 | kiyu | científico (persona) |
 | viyi | microscopio |
+| kiyovi | investigar |
 
 ## Ciudad
 
@@ -3715,6 +3720,8 @@
 | ve vonisase | a rayas, rayado |
 | ve vuni | estampado |
 | volugeba | ovillo de lana |
+| preduvoni | cuero |
+| vonidavi | acampar |
 | vela | cuerda |
 | volu | hilo, alambre |
 | vele | cordel |
@@ -3805,7 +3812,7 @@
 | bizo | cuello |
 | bisa | pecho |
 | besu | cuerpo |
-| besusa | corteza, cuero |
+| besusa | corteza |
 | bepo | escama |
 | bife | barriga |
 | bisu | cintura |
@@ -4029,6 +4036,7 @@
 | heno | queja, reclamo |
 | hunu | insulto |
 | hunuvi | insultar |
+| petukuho | palabrota |
 
 ## Dentro de la célula
 
@@ -4208,6 +4216,7 @@
 | birokopi | partida de nacimiento, acta de nacimiento |
 | kohikopi | cédula de identidad, documento de identidad |
 | berikopi | certificado médico |
+| dobikoni | código postal |
 
 ## Dolor que viene de los demás
 
@@ -4230,6 +4239,7 @@
 | emelo | muchos celos |
 | emolo | un poco de celos |
 | emulo | casi nada de celos |
+| enimovi | envidiar |
 
 ## Duración y compás
 
@@ -5262,6 +5272,8 @@
 | irka novo | pedir prestado, tomar prestado |
 | duhevade | crucero (viaje en barco) |
 | disoname | hipoteca |
+| okrikime | comunismo |
+| tona duno uni | mediodía |
 
 ## Familia
 
@@ -7250,6 +7262,7 @@
 | visesu | olla a presión |
 | pivasi | cinta adhesiva |
 | vulu | monedero |
+| prikopeda | mancha |
 | gruvidu | mortero (de cocina) |
 | prilesi | canasta, cesto |
 | prukusa | mate (el recipiente) |
@@ -8129,6 +8142,7 @@
 | heribusobi | mago (artista), ilusionista |
 | prabubi | maquillador |
 | birabi | partera, matrona |
+| vodibi | marinero |
 | ivobi | jardinero |
 | disobi | mayordomo |
 | presibi | cocinero, cocinera |
@@ -8414,6 +8428,8 @@
 | balebife | embarazo |
 | liri | sexo |
 | balebifevi | quedar embarazada, embarazarse |
+| balebiro | parto |
+| balebirovi | parir, dar a luz |
 
 ## Reuniones
 
@@ -9139,6 +9155,7 @@
 | usi vadevile | deshacer la maleta, desempacar |
 | deyovi | chocar, colisionar |
 | pemaxivovi | derrapar, patinar con el auto |
+| vidoplirba | atropellar |
 | izesa | cohete |
 | yaki | exploración |
 | yakivi | explorar |

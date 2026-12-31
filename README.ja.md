@@ -12,7 +12,7 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.073a/Ikoki.0.073a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.073a/Ikoki.0.073a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
 
-**バージョン0.073a** · 辞書8,666語 · パブリックドメイン
+**バージョン0.074a**（ダウンロード版：0.073a） · 辞書8,683語 · パブリックドメイン
 
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 

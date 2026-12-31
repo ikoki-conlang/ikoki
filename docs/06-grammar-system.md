@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/06-grammar-system.md) · [Español](../es/docs/06-grammar-system.md) · [日本語](../ja/docs/06-grammar-system.md)*
 
-_Version 0.073a_
+_Version 0.074a_
 
 This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), also [in Portuguese](../REGRAS.md) and [in Spanish](../es/REGLAS.md).
 

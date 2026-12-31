@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.074a (diciembre de 2026)
+
+La lengua, comparada con más de mil ideas de cada día. Casi todas ya tenían palabra. Faltaban estas.
+
+- **Compuestas nuevas:** *gemiprado* pavo, *preduvoni* cuero, *petukuho* palabrota, *vidoplirba* atropellar, *prikopeda* mancha.
+- **Y más:** *okrikime* comunismo, *vodibi* marinero, *lavubi* desempleado, *balebiro* parto.
+- **Caber** es *epivi*, **saludar** es *liguvi* y **mediodía** es *tona duno uni*, hora doce.
+- **Cuero** ya no es la misma palabra que corteza: *besusa* es ahora solo corteza.
+- **Traductor:** entiende mejor las palabras compuestas y las cualidades de cada día.
+
 ## 0.073a (diciembre de 2026)
 
 Las palabritas que unen las ideas.

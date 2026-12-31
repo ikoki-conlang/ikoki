@@ -4,6 +4,16 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.074a (dezembro de 2026)
+
+A língua conferida com mais de mil ideias do dia a dia. Quase todas já tinham palavra. Estas faltavam.
+
+- **Compostas novas:** *gemiprado* peru, *preduvoni* couro, *petukuho* palavrão, *vidoplirba* atropelar, *prikopeda* mancha.
+- **E mais:** *okrikime* comunismo, *vodibi* marinheiro, *lavubi* desempregado, *balebiro* parto.
+- **Caber** é *epivi*, **cumprimentar** é *liguvi* e **meio-dia** é *tona duno uni*, hora doze.
+- **Couro** deixou de ser a mesma palavra que casca: *besusa* agora é só casca.
+- **Tradutor:** ex-namorado, vice-presidente, barbudo, manchado, pontudo e outros agora saem certos.
+
 ## 0.073a (dezembro de 2026)
 
 As palavrinhas que ligam as ideias.

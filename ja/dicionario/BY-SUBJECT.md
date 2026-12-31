@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,666語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,683語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -158,6 +158,7 @@
 | aisesi | フィルター |
 | aixo | 従う |
 | oxia | 逆らう、背く |
+| epivi | 中に収まる |
 
 ## 動作と関係：動作
 
@@ -745,6 +746,7 @@
 | bebivi | くんくんかぐ |
 | pretavi | ぶんぶん鳴る |
 | pretivi | かじる |
+| gemiprado | 七面鳥 |
 | valari | らば |
 | prudebape | ひれ |
 
@@ -906,7 +908,7 @@
 | bagu | くちびる |
 | bofu | 肩 |
 | bohusu | 手首 |
-| besusa | 皮、革 |
+| besusa | 皮 |
 | beso | ひじ |
 | bigu | 爪 |
 | bisedi | 足あと |
@@ -1118,6 +1120,7 @@
 | luvu | 決裂、破局 |
 | livivi | 交渉する |
 | levovi | 提案する |
+| lavubi | 失業者 |
 
 ## お祝い
 
@@ -1146,6 +1149,7 @@
 | lugusi | ひつぎ |
 | eprisi | 飾り |
 | gamuvi | 乾杯する |
+| liguvi | あいさつする |
 | akrisi | 贈り物、プレゼント |
 
 ## アクシデントと偶然
@@ -1951,6 +1955,7 @@
 | birokopi | 出生証明書 |
 | kohikopi | 身分証明書 |
 | berikopi | 診断書 |
+| dobikoni | 郵便番号 |
 
 ## 火の通り具合
 
@@ -2383,6 +2388,8 @@
 | irka novo | 借りる |
 | duhevade | 船旅、クルーズ |
 | disoname | 住宅ローン |
+| okrikime | 共産主義 |
+| tona duno uni | 正午 |
 
 ## 家族
 
@@ -3289,6 +3296,7 @@
 | emelo | 強い嫉妬 |
 | emolo | 少しの嫉妬 |
 | emulo | ほんのわずかな嫉妬 |
+| enimovi | うらやむ |
 
 ## 考え
 
@@ -4647,6 +4655,7 @@
 | visesu | 圧力鍋 |
 | pivasi | 粘着テープ |
 | vulu | 小銭入れ |
+| prikopeda | しみ、汚れ |
 | gruvidu | すり鉢 |
 | prilesi | かご |
 | prukusa | マテ茶の器（ひょうたん） |
@@ -7378,6 +7387,7 @@
 | heribusobi | 手品師 |
 | prabubi | メイク係 |
 | birabi | 助産師 |
+| vodibi | 船乗り、水夫 |
 | ivobi | 庭師 |
 | disobi | 執事 |
 | presibi | 料理人、コック |
@@ -7629,6 +7639,8 @@
 | balebife | 妊娠 |
 | liri | 性行為 |
 | balebifevi | 妊娠する |
+| balebiro | 出産 |
+| balebirovi | 出産する |
 
 ## 道路と工場
 
@@ -7829,6 +7841,7 @@
 | kiya | 科学的発見 |
 | kiyosi | 実験 |
 | viyi | 顕微鏡 |
+| kiyovi | 研究する |
 
 ## 得点
 
@@ -7953,6 +7966,8 @@
 | ve vonisase | しま模様の |
 | ve vuni | 柄物の |
 | volugeba | 毛糸玉 |
+| preduvoni | 革 |
+| vonidavi | キャンプする |
 | vela | ロープ |
 | volu | 糸 |
 | vele | ひも |
@@ -8287,6 +8302,7 @@
 | henevi | 勧める、推薦する |
 | hinavi | 評価する |
 | hunuvi | 侮辱する、ののしる |
+| petukuho | 汚い言葉 |
 
 ## 物質の状態
 
@@ -8776,6 +8792,7 @@
 | usi vadevile | 荷ほどきする |
 | deyovi | 衝突する |
 | pemaxivovi | スリップする |
+| vidoplirba | 車でひく |
 | izesa | ロケット |
 | yaki | 探検 |
 | yakivi | 探検する |

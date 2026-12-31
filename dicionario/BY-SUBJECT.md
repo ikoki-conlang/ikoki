@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,666 entries in 292 subjects. Notes in parentheses tell two meanings apart.
+8,683 entries in 292 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -156,6 +156,7 @@
 | aisesi | filter |
 | aixo | to obey |
 | oxia | to disobey |
+| epivi | to fit inside |
 
 ## Action and relation, action
 
@@ -743,6 +744,7 @@
 | bebivi | to sniff |
 | pretavi | to buzz |
 | pretivi | to gnaw |
+| gemiprado | turkey (bird) |
 | valari | mule |
 | prudebape | fin |
 
@@ -904,7 +906,7 @@
 | bagu | lip |
 | bofu | shoulder |
 | bohusu | wrist |
-| besusa | bark, hide, leather |
+| besusa | bark, hide |
 | beso | elbow |
 | bigu | nail, fingernail |
 | bisedi | footprint |
@@ -1116,6 +1118,7 @@
 | luvu | breakup, rupture |
 | livivi | to negotiate |
 | levovi | to propose |
+| lavubi | unemployed |
 
 ## Celebrations
 
@@ -1144,6 +1147,7 @@
 | lugusi | coffin |
 | eprisi | decoration, ornament |
 | gamuvi | to toast, to make a toast |
+| liguvi | to greet |
 | akrisi | gift, present |
 
 ## Chance
@@ -1949,6 +1953,7 @@
 | birokopi | birth certificate |
 | kohikopi | ID card, identity card |
 | berikopi | medical certificate |
+| dobikoni | zip code, postal code |
 
 ## Doneness of food
 
@@ -2381,6 +2386,8 @@
 | irka novo | to borrow |
 | duhevade | cruise |
 | disoname | mortgage |
+| okrikime | communism |
+| tona duno uni | noon, midday |
 
 ## Family
 
@@ -3287,6 +3294,7 @@
 | emelo | a lot of jealousy |
 | emolo | a little jealousy |
 | emulo | hardly any jealousy |
+| enimovi | to envy |
 
 ## Ideas
 
@@ -4645,6 +4653,7 @@
 | visesu | pressure cooker |
 | pivasi | adhesive tape, sticky tape |
 | vulu | coin purse |
+| prikopeda | stain |
 | gruvidu | mortar and pestle |
 | prilesi | basket |
 | prukusa | mate gourd |
@@ -7376,6 +7385,7 @@
 | heribusobi | magician |
 | prabubi | makeup artist |
 | birabi | midwife |
+| vodibi | sailor |
 | ivobi | gardener |
 | disobi | butler |
 | presibi | cook |
@@ -7627,6 +7637,8 @@
 | balebife | pregnancy |
 | liri | sex |
 | balebifevi | to get pregnant |
+| balebiro | childbirth |
+| balebirovi | to give birth |
 
 ## Roads and factories
 
@@ -7827,6 +7839,7 @@
 | kiya | scientific discovery |
 | kiyosi | experiment |
 | viyi | microscope |
+| kiyovi | to research |
 
 ## Scoreboard
 
@@ -7951,6 +7964,8 @@
 | ve vonisase | striped |
 | ve vuni | patterned |
 | volugeba | ball of yarn |
+| preduvoni | leather |
+| vonidavi | to camp |
 | vela | rope |
 | volu | thread, wire |
 | vele | string, twine |
@@ -8285,6 +8300,7 @@
 | henevi | to recommend |
 | hinavi | to evaluate |
 | hunuvi | to insult |
+| petukuho | swear word, curse word |
 
 ## States of matter
 
@@ -8774,6 +8790,7 @@
 | usi vadevile | to unpack |
 | deyovi | to collide, to crash into |
 | pemaxivovi | to skid |
+| vidoplirba | to run over |
 | izesa | rocket |
 | yaki | exploration |
 | yakivi | to explore |

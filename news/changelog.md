@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.074a (December 2026)
+
+Checking the language against more than a thousand everyday ideas. Almost all of them already had a word. These were missing.
+
+- **New compounds:** *gemiprado* turkey, *preduvoni* leather, *petukuho* swear word, *vidoplirba* to run over, *prikopeda* stain.
+- **And more:** *okrikime* communism, *vodibi* sailor, *lavubi* unemployed, *balebiro* childbirth.
+- **To fit inside** is *epivi*, **to greet** is *liguvi*, and **noon** is *tona duno uni*, hour twelve.
+- **Leather** is no longer the same word as bark: *besusa* is now only bark.
+- **Translator:** ex-boyfriend, vice president, bearded, stained, pointed and others now come out right.
+
 ## 0.073a (December 2026)
 
 The little words that link ideas.

@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.666 entradas em 292 assuntos.
+8.683 entradas em 292 assuntos.
 
 ## Acaso
 
@@ -115,6 +115,7 @@
 | bebivi | farejar |
 | pretavi | zumbir |
 | pretivi | roer |
+| gemiprado | peru (ave) |
 | valari | mula |
 | prudebape | barbatana |
 
@@ -164,7 +165,7 @@
 | kanesuko | monitor |
 | vuki | periférico |
 | prekuvuso | caixa de som |
-| vuku | fone de ouvido |
+| vuku | fone de ouvido, fone |
 | vukavi | imprimir |
 | vekobi | eletricista |
 | ilkusi | interruptor |
@@ -430,6 +431,7 @@
 | aisesi | filtro |
 | aixo | obedecer |
 | oxia | desobedecer |
+| epivi | caber |
 
 ## Ação e relação, ação
 
@@ -963,7 +965,7 @@
 | bosihi | piscar o olho, piscadela |
 | ehehu | risadinha |
 | opevi | rolar |
-| basivi | engatinhar |
+| basivi | engatinhar, rastejar |
 | bumevi | agachar-se |
 | irevu | cochilar |
 | afrivu | cutucar |
@@ -1210,6 +1212,7 @@
 | luvu | rompimento |
 | livivi | negociar |
 | levovi | propor |
+| lavubi | desempregado |
 
 ## Casa
 
@@ -1387,6 +1390,7 @@
 | lugusi | caixão |
 | eprisi | enfeite, adorno |
 | gamuvi | brindar |
+| liguvi | cumprimentar |
 | akrisi | presente, dom |
 
 ## Cidade
@@ -1445,6 +1449,7 @@
 | kiya | descoberta científica |
 | kiyosi | experimento |
 | viyi | microscópio |
+| kiyovi | pesquisar |
 
 ## Classificação
 
@@ -3586,7 +3591,7 @@
 | bagu | lábio |
 | bofu | ombro |
 | bohusu | pulso |
-| besusa | casca, couro |
+| besusa | casca |
 | beso | cotovelo |
 | bigu | unha |
 | bisedi | pegada |
@@ -3752,6 +3757,8 @@
 | ve vonisase | listrado |
 | ve vuni | estampado |
 | volugeba | novelo de lã |
+| preduvoni | couro |
+| vonidavi | acampar |
 | vela | corda |
 | volu | fio |
 | vele | barbante |
@@ -3954,7 +3961,8 @@
 | hunu | insulto |
 | henevi | recomendar |
 | hinavi | avaliar |
-| hunuvi | insultar |
+| hunuvi | insultar, xingar |
+| petukuho | palavrão |
 
 ## Dentro da célula
 
@@ -4051,6 +4059,7 @@
 | birokopi | certidão de nascimento |
 | kohikopi | carteira de identidade |
 | berikopi | atestado médico |
+| dobikoni | CEP, código postal |
 
 ## Doenças
 
@@ -4118,6 +4127,7 @@
 | emelo | muito ciúme |
 | emolo | um pouco de ciúme |
 | emulo | quase nada de ciúme |
+| enimovi | invejar |
 
 ## Duração e compasso
 
@@ -5073,6 +5083,8 @@
 | irka novo | pegar emprestado |
 | duhevade | cruzeiro, viagem de navio |
 | disoname | hipoteca, financiamento da casa |
+| okrikime | comunismo |
+| tona duno uni | meio-dia |
 
 ## Fala
 
@@ -7055,7 +7067,7 @@
 | lazeti | missa |
 | luzohi | mitologia |
 | ahulozi | superstição |
-| olixovi | abençoar |
+| olixovi | abençoar, benzer |
 | oxilovi | amaldiçoar |
 | logevi | batizar |
 
@@ -7180,6 +7192,7 @@
 | visesu | panela de pressão |
 | pivasi | fita adesiva |
 | vulu | porta-moedas |
+| prikopeda | mancha |
 | gruvidu | pilão |
 | prilesi | cesto |
 | prukusa | cuia |
@@ -8046,6 +8059,7 @@
 | heribusobi | mágico (artista) |
 | prabubi | maquiador |
 | birabi | parteira, parteiro |
+| vodibi | marinheiro |
 | ivobi | jardineiro |
 | disobi | mordomo |
 | presibi | cozinheiro, cozinheira |
@@ -8343,6 +8357,8 @@
 | balebife | gravidez |
 | liri | sexo |
 | balebifevi | engravidar |
+| balebiro | parto |
+| balebirovi | dar à luz |
 
 ## Reuniões
 
@@ -9066,6 +9082,7 @@
 | usi vadevile | desfazer a mala, desempacotar |
 | deyovi | colidir, bater o carro |
 | pemaxivovi | derrapar |
+| vidoplirba | atropelar |
 | izesa | foguete |
 | yaki | exploração |
 | yakivi | explorar |
