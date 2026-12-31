@@ -13,6 +13,7 @@ The body and health are in order.
 - **Nine new bricks,** now 309: *behi* to sing, *bave* to listen, *bevi* to hold, *beva* to fly, *bive* to sit down, *bivo* to lie down, *bova* to run, *bovi* to walk, *prebi* soap.
 - **23 short words** moved to slots with vowels of a single team, such as *beso* elbow, *baya* tear (from crying), *bofe* eyebrow.
 - **Fixed:** example texts, lessons and the Universal Declaration still had old words after 0.057a.
+- **Translator:** "how many books did you read", "how much is this shirt", "my feet hurt" and "I have never been to" now come out right.
 
 ## 0.058a (December 2026)
 

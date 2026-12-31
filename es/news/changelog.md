@@ -13,6 +13,7 @@ El cuerpo y la salud están en orden.
 - **Nueve ladrillos nuevos,** ahora son 309: *behi* cantar, *bave* escuchar, *bevi* sostener, *beva* volar, *bive* sentarse, *bivo* acostarse, *bova* correr, *bovi* caminar, *prebi* jabón.
 - **23 palabras cortas** pasaron a lugares con vocales de un solo equipo, como *beso* codo, *baya* lágrima, *bofe* ceja.
 - **Corregido:** los textos de ejemplo, las lecciones y la Declaración Universal todavía tenían palabras antiguas después de la 0.057a.
+- **Traductor:** "se cortó el dedo", "se lavó las manos" y "todas las noches" ahora salen bien.
 
 ## 0.058a (diciembre de 2026)
 

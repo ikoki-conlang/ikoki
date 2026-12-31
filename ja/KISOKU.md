@@ -222,10 +222,10 @@
 #### レンガ309語
 
 - **人**： *bito* 人、*botu* 子ども、*beri* 医者、*bute* 男の人、*boti* 女の人、*bola* 家族、*bale* お母さん、*belu* お父さん、*bulo* 兄、*boli* 息子、*beta* 赤ちゃん（女の子）、*moba* 支配者、*voma* 上司、*vupe* 兵士、*huxe* 泥棒、*hemu* 奴隷、*mabo* 民、*nuso* グループ、*lozi* 魔女。
-- **体**： *bosi* 目、*bosa* 頭、*bade* 心臓、*buso* 手、*bise* 足（足首から先）、*base* 口、*besu* 体、*buye* 皮膚、*bayo* 骨、*bedu* 歯、*beya* 血、*bexi* 髪、*befi* 顔、*bebi* 鼻、*bihe* 耳、*kihe* 言語、*huko* 声、*bado* のど、*bife* 腹、*bohu* 腕、*bume* 脚、*boxu* 指、*boyi* 筋肉、*begu* 肺、*boda* 胃、*buvo* 肝臓、*biyo* 神経、*buge* 背骨、*bibe* 心、*leza* 霊、*biro* 命、*komu* 夢、*bafo* 背中、*bizo* 首、*bofu* 肩。
+- **体**： *bosi* 目、*bosa* 頭、*bade* 心臓、*buso* 手、*bise* 足（足首から先）、*base* 口、*besu* 体、*buye* 皮膚、*bayo* 骨、*bedu* 歯、*beya* 血、*bexi* 髪、*befi* 顔、*bebi* 鼻、*bihe* 耳、*huko* 声、*bado* のど、*bife* 腹、*bohu* 腕、*bume* 脚、*boxu* 指、*boyi* 筋肉、*begu* 肺、*boda* 胃、*buvo* 肝臓、*biyo* 神経、*buge* 背骨、*bibe* 心、*leza* 霊、*biro* 命、*komu* 夢、*bafo* 背中、*bizo* 首、*bofu* 肩。
 - **動作**： *behi* 歌う、*bave* 耳をすます、*bevi* 持つ、*beva* 飛ぶ、*bive* 座る、*bivo* 横になる、*bova* 走る、*bovi* 歩く。
 - **健康**： *beha* 病気、*boru* 熱（病気の）、*sepa* 毒、*bure* 薬、*bera* 完治、*beka* ウイルス。
-- **動物**： *proda* 動物、*prado* 鳥、*prude* 魚、*prixe* 猫、*prazo* 犬、*pruve* 馬、*predu* 牛（雌）、*pribo* 豚、*pregi* 羊、*prugo* ライオン、*prige* 熊、*progu* 猿、*preti* ねずみ、*prepu* へび、*protu* 昆虫、*preta* みつばち、*prite* くも、*pruto* ちょう、*prufo* 卵、*bape* 翼、*bupo* しっぽ、*hate* 刑罰、*bopa* 角（つの）。
+- **動物**： *proda* 動物、*prado* 鳥、*prude* 魚、*prixe* 猫、*prazo* 犬、*pruve* 馬、*predu* 牛（雌）、*pribo* 豚、*pregi* 羊、*prugo* ライオン、*prige* 熊、*progu* 猿、*preti* ねずみ、*prepu* へび、*protu* 昆虫、*preta* みつばち、*prite* くも、*pruto* ちょう、*prufo* 卵、*bape* 翼、*bupo* しっぽ、*bopa* 角（つの）。
 - **植物**： *prile* 植物、*dire* 木、*proli* 花、*prane* 果物、*dori* 葉、*prola* 根、*prulo* 種（植物の）、*prelu* 草、*dofa* 森、*pralo* とげ、*prino* とうもろこし、*prefa* 米、*prena* 小麦。
 - **自然**： *pilo* 水、*pogi* 火、*puze* 空気、*pedi* 土、*pudo* 石、*paso* 金属、*pabe* 木材、*zare* 光、*preku* 音、*duhe* 海、*deru* 川、*duxo* 湖、*dubo* 島、*yolu* 浜辺、*podu* 山、*yide* 砂漠、*dora* 空、*dure* 太陽、*daro* 月（空の）、*zedi* 星、*zido* 惑星、*deba* 世界、*telu* 雨、*tilo* 風、*toda* 雲、*tudo* 雪、*peli* 氷、*toli* 稲妻、*poza* 煙、*puyo* 砂、*pano* ほこり、*peda* 泥、*prafe* 塩、*pule* 油、*posu* 金、*pexu* 銀、*pide* ガラス、*paye* 真珠、*viko* 電気、*yudo* 穴、*priko* 色、*yule* 波（海の）、*proki* 影、*prake* におい、*sapo* 炭。
 - **家**： *diso* 家、*desi* ドア、*dato* 窓、*diho* 壁、*dosu* 床、*dega* 屋根、*dosa* 階段、*dumo* 部屋、*dime* 浴室、*doya* テーブル、*daso* いす、*duse* ベッド、*veyu* 鍵、*vuso* 箱、*vaho* 瓶、*vaso* ナイフ、*vise* 鍋、*vosi* 皿、*vesa* コップ、*petu* ごみ、*dipo* 塀、*dage* プール、*zuro* ろうそく、*prebi* 石けん。
@@ -233,10 +233,10 @@
 - **服**： *vibe* 服、*vebu* 靴、*vubo* 帽子、*vehi* 手袋、*vobi* ズボン、*voni* 布、*venu* ポケット、*vile* かばん。
 - **食べ物**： *presi* 食べ物、*proyu* パン、*prifo* 肉、*pruse* 牛乳、*profi* チーズ、*promu* 砂糖、*presa* ケーキ、*prosi* ワイン、*priso* コーヒー、*proxa* スープ。
 - **場所**： *dako* 学校、*dobi* 町、*dave* 道、*depi* 店、*diye* 病院、*laze* 寺院、*homa* 刑務所、*dupe* 工場、*dopu* 市場、*dovu* 橋、*dabe* 国、*vude* 港、*demu* ホテル、*dame* ラウンジ、*yodi* 野原、*domi* 城、*defu* 塔、*dufo* 境目、*hamo* 裁判所。
-- **移動**： *vido* 車、*vodi* ボート、*veda* 飛行機、*vade* 旅、*vodu* 自転車、*vota* エンジン、*kapo* 地図、*kena* ネットワーク。
-- **知識と芸術**： *kahe* 本、*kuho* 単語、*gime* ゲーム、*kohi* 名前、*kiso* 手紙、*kehu* 文字、*kezi* 物語、*koha* ニュース、*keyi* 科学、*kime* 考え、*hike* 質問、*kiyo* 研究（科学の）、*seki* 絵、*sevu* 絵画、*sike* 写真、*soku* 映画、*gori* 音楽、*geru* 歌、*goma* 踊り、*kovu* 劇場、*gemi* パーティー。
-- **社会**： *name* お金、*vimo* 仕事、*bamo* 法律、*mibe* 政府、*hoxi* 犯罪、*vepi* 警察官、*nase* 大部分、*luzo* 神、*mesi* 感情、*heri* 秘密、*gaxo* 賞、*nema* 値段、*gube* スポーツ、*nimo* 商品、*vemi* 会社、*kuse* 契約書、*nova* 税金、*kera* 規則、*vume* チーム、*lezu* 奇跡。
-- **デジタル**： *kane* コンピューター、*kalo* 電話、*suko* 画面、*kuno* ロボット、*vake* ラジオ、*koni* コード。
+- **移動**： *vido* 車、*vodi* ボート、*veda* 飛行機、*vade* 旅、*vodu* 自転車、*vota* エンジン、*kapo* 地図。
+- **知識と芸術**： *kahe* 本、*kuho* 単語、*gime* ゲーム、*kohi* 名前、*kiso* 手紙、*kehu* 文字、*kezi* 物語、*koha* ニュース、*keyi* 科学、*kime* 考え、*hike* 質問、*kiyo* 研究（科学の）、*seki* 絵、*sevu* 絵画、*sike* 写真、*soku* 映画、*gori* 音楽、*geru* 歌、*goma* 踊り、*kovu* 劇場、*gemi* パーティー、*kihe* 言語。
+- **社会**： *name* お金、*vimo* 仕事、*bamo* 法律、*mibe* 政府、*hoxi* 犯罪、*vepi* 警察官、*nase* 大部分、*luzo* 神、*mesi* 感情、*heri* 秘密、*gaxo* 賞、*nema* 値段、*gube* スポーツ、*nimo* 商品、*vemi* 会社、*kuse* 契約書、*nova* 税金、*kera* 規則、*vume* チーム、*lezu* 奇跡、*hate* 刑罰。
+- **デジタル**： *kane* コンピューター、*kalo* 電話、*suko* 画面、*kuno* ロボット、*vake* ラジオ、*koni* コード、*kena* ネットワーク。
 - **時間と大きさ**： *noki* 数、*tine* 時（とき）、*tona* 時間（一時間）、*tano* 週、*tune* 月（ひと月）、*tonu* 年、*texa* 未来、*teni* 過去、*nesu* 重さ、*sase* 線、*sipe* 円、*sesa* 三角形、*dela* 側面、*devi* 通り、*sodi* 先、*sube* へり、*tedu* 冬、*tide* 夏。
 
 ### 空間の方向

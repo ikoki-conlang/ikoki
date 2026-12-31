@@ -13,6 +13,7 @@ O corpo e a saúde estão em ordem.
 - **Nove tijolos novos,** agora são 309: *behi* cantar, *bave* escutar, *bevi* segurar, *beva* voar, *bive* sentar-se, *bivo* deitar-se, *bova* correr, *bovi* andar, *prebi* sabão.
 - **23 palavras curtas** foram para vagas com vogais de um time só, como *beso* cotovelo, *baya* lágrima, *bofe* sobrancelha.
 - **Corrigido:** textos de exemplo, lições e a Declaração Universal ainda tinham palavras antigas depois da 0.057a.
+- **Tradutor:** "ele me contou a verdade", "o médico deu alta" e "quando era criança" agora saem certos.
 
 ## 0.058a (dezembro de 2026)
 

@@ -263,7 +263,7 @@
 | Pevi ite gi apilu. | El pegamento todavía está pegajoso. |
 | Uku da seda gi apinu lu unipa? | ¿Este muro es macizo o hueco? |
 
-## En la bida
+## En la boda
 
 | ikoki | Español |
 |---|---|

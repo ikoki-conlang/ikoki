@@ -28,7 +28,7 @@ Lee los [conceptos primarios](../docs/04-primary-and-informal-concepts.md). Apre
 
 ## Intermedio
 
-### Peso 4. La gramática
+### Paso 4. La gramática
 
 Lee [el sistema gramatical](../docs/06-grammar-system.md) y haz la [práctica de gramática](../study-and-examples/Exercises/grammar-drills.md).
 
