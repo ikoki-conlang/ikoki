@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · Português · [Español](../../es/ontological-system/10-f-domain.md) · [日本語](../../ja/ontological-system/10-f-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -52,7 +52,9 @@ Comparação e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *fape* conhecer | *fapi* conhecido, que se conhece |  |  |
+| **A** |  |  | *fapi* conhecido, que se conhece |  |  |
+
+**Palavras maiores:** *fapivi* conhecer.
 
 ## F-T: Idade
 
@@ -68,9 +70,9 @@ Comparação e conhecimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *fika* classe | *fike* categoria | *fiki* tipo | *fiko* versão | *fiku* amostra |
+| **I** | *fika* classe |  | *fiki* tipo |  | *fiku* amostra |
 
-**Palavras maiores:** *fikivi* classificar.
+**Palavras maiores:** *fikasi* categoria, *fikisu* versão, *fikivi* classificar.
 
 ## F-M: Qualidade
 
@@ -115,7 +117,9 @@ Comparação e vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *fali* correspondente |  |  |
-| **I** |  | *file* semelhança | *fili* comparação | *filo* contraste | *filu* contradição |
+| **I** |  |  | *fili* comparação |  | *filu* contradição |
+
+**Palavras maiores:** *filisi* semelhança.
 
 ## F-Y: Referência
 

@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.071a. Dominio público (CC0).
+Versión 0.072a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -133,7 +133,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - LA CUALIDAD Y EL NOMBRE SON LA MISMA PALABRA: *amiru* es feliz y felicidad, *uzama* es odio, *abipu* es amistoso y amigo. La frase muestra cuál es: *ba gi amiru*, estoy feliz; *ba kre umila*, tengo miedo; *amiru pa bota*, la alegría de la niña.
 - Es nombre después de *kre*, de una preposición, de un número o de una cantidad, y cuando abre la frase. Es cualidad después de *gi, ge* y *ga*, y antes de otro nombre.
 - Algunas parejas son solo nombres, sin grado: *opizo* paz, *ozipo* guerra; *otixo* victoria, *oxito* derrota; *okixo* solución, *oxiko* problema.
-- Cuando el nombre está en el molde, la palabra corta de la familia es la acción: *mare* sonreír, *tavo* resolver, *toso* demorar, *hora* corregir, *lepu* traicionar, *misu* sufrir, *homi* acusar.
+- Cuando el nombre está en el molde, la palabra corta de la familia es la acción: *mimu* sonreír, *tovo* resolver, *toso* demorar, *hara* corregir, *bafovasovi* traicionar, *misu* sufrir, *boxuhoxivi* acusar.
 - Las filas que van de claro a oscuro, de caliente a frío o de grande a pequeño quedan en cuatro letras: ahí la última vocal es una escala, no un contrario.
 
 #### Las parejas
@@ -211,6 +211,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - La familia y las edades son la excepción: mezclan los equipos porque siguen su propia clave, en la que cada vocal ya dice quién es: *bala* abuela, *balo* abuelo, *bata* anciana, *bato* anciano.
 - Los números y las medidas son la otra excepción: en ellos la última vocal es la regla, de mayor a menor, y por eso los equipos se mezclan. *nisa* kilómetro, *nise* metro, *niso* centímetro, *nisu* milímetro; *nera* mayor que, *neri* igual a, *neru* menor que. Lo mismo en las palabras de los ejes: *zase* lo que sube, *zaso* lo que baja.
 - Los colores y el clima también son una tabla con regla, y por eso mezclan los equipos: en los colores, la primera vocal es el grupo y la última va de claro a oscuro; en el clima, la primera va de caliente a frío y la última es el papel.
+- Las escalas de cinco grados también quedan fuera: cuando toda la fila es una misma idea en grados, la última vocal es la regla. Es el caso de los valores estoicos, *moza* a *mozu*, y de los grados del signo, *saha* a *sahu*. Fuera de esas tablas, toda palabra de cuatro letras que mezcla los equipos es un ladrillo.
 - SONIDOS GEMELOS. Dos palabras del mismo tema no pueden diferenciarse solo por un sonido casi igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Auto es *vido*, entonces autobús no puede ser *vedo*: es *mabovido*, el auto del pueblo. Quedan afuera los grados de la misma idea, la clave de la familia y las edades, los números, las notas y los tiempos de la música y las palabras de gramática de dos y tres letras. La regla vale para toda palabra nueva; las antiguas cambian tema por tema.
 - EL ORDEN. El final dice qué es la cosa, el comienzo dice cuál: *direvavo*, árbol + herramienta, es el hacha; *pasovido*, metal + auto, es el tren. Cambiar el orden cambia la cosa.
 - ELIGE EL RASGO QUE LA SEPARA. De todo lo que describe la cosa, queda lo que mejor la separa de las parecidas. El hacha y el cuchillo cortan; el árbol es solo del hacha.
@@ -434,7 +435,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 - Una palabra española puede esconder varias ideas. Aquí cada idea tiene su palabra:
   deber: *me* compromiso (*be me kahevi*, debes estudiar), *ahimu* suposición (*be ahimu kre epibo*, debes de tener hambre). Deber dinero es *numuvi* (*ba numuvi name*).
-  saber y conocer: *ake* un hecho o una habilidad, *fape* una persona o un lugar.
+  saber y conocer: *ake* un hecho o una habilidad, *fapivi* una persona o un lugar.
   ganar: *ifu* vencer, *irka* recibir un regalo, *namivi* trabajando. Ganar peso es *ane* aumentar.
   esperar: *ogi* esperar, *ipli* tener esperanza.
   doler y lastimar: *irba* es herir, *eribovi* es doler.
@@ -489,11 +490,11 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 - T es el tiempo: la hora, el clima y lo que pasa.
 - El clima (T-D) es una tabla: la primera vocal es la temperatura, de lo muy caliente (A) a lo frío (U); la última dice qué es: A fenómeno fuerte, E fenómeno suave, I cualidad, O estado, U estación. *tadu* primavera, *todu* otoño. Los ladrillos quedan fuera de la clave: *tide* verano, *tedu* invierno, *toda* nube, *tudo* nieve.
-- **T-B**, edades, tiempo + persona. A la etapa de la vida, E la generación. A: *tabe* vida adulta, *tabi* etapa de la vida, *tabo* adolescencia. E: *tebi* generación.
+- **T-B**, edades, tiempo + persona. A: *tabi* etapa de la vida.
 - **T-D**, clima y estaciones, tiempo + lugar. A: *tada* huracán, *tade* tempestad, *tado* sequía, *tadu* primavera. E: *teda* ola de calor, *tede* bochorno, *tedo* escarcha, *tedu* invierno. I: *tida* vendaval, *tide* verano, *tidi* clima, *tido* cielo despejado, *tidu* estación del año. O: *toda* nube, *tode* niebla, *todo* brisa, *todu* otoño. U: *tuda* nevada, *tudo* nieve.
 - **T-F**, cuándo, tiempo + comparación. I: *tifa* en el futuro, *tifi* actualmente, *tifu* antiguamente.
 - **T-G**, la vida de un producto, tiempo + ritmo. A: *taga* lanzamiento (de un producto), *tagi* funcionamiento, *tagu* desactivación.
-- **T-H**, cómo pasan las cosas, tiempo + habla. A del destino al azar, E el fenómeno, I la vez. A: *taha* destino, *tahe* suceso, *tahi* circunstancia, *taho* coincidencia, *tahu* azar. E: *tehi* fenómeno. I: *tihi* vez.
+- **T-H**, cómo pasan las cosas, tiempo + habla. A: *taha* destino, *tahi* circunstancia, *tahu* azar. I: *tihi* vez. U: *tuhi* suceso.
 - **T-K**, pronóstico y estudio, tiempo + conocimiento. A: *taka* pronóstico.
 - **T-L**, viento, lluvia y rayo, tiempo + vínculo. A: *tala* tornado. E: *telu* lluvia. I: *tili* trueno, *tilo* viento. O: *toli* relámpago.
 - **T-M**, el ahora y la tarde, tiempo + sentimiento: la hora que se vive. I: *timu* el presente. U: *tuma* tarde (parte del día).
@@ -501,7 +502,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **T-P**, plazo y velocidad, tiempo + materia: el tiempo que se mide en lo que se hace. A: *tapu* plazo. U: *tupa* velocidad.
 - **T-R**, el ciclo de la naturaleza, tiempo + vida. A: *tara* depredador, *tari* cadena alimentaria, *taru* descomponedor. E: *tere* ecosistema, *tero* contaminación.
 - **T-S**, plazos y rapidez, tiempo + forma. A: *tasa* ciclo, *tasi* período. E: *tese* agenda, *teso* turno. I: *tisa* estreno, *tisi* duración. O: *toso* demorar.
-- **T-V**, sucesos, tiempo + hacer. A resolver, E el desafío y el alivio, I la situación, de lo que abre el camino a lo que lo cierra. A: *tavo* resolver. E: *teve* desafío, *tevo* tregua. I: *tiva* oportunidad, *tive* cambio, *tivi* situación, *tivo* obstáculo, *tivu* crisis.
+- **T-V**, sucesos, tiempo + hacer. E: *teve* desafío, *tevo* tregua. I: *tiva* oportunidad, *tivi* situación, *tivu* crisis. O: *tovo* resolver. U: *tuva* cambio.
 - **T-Z**, suerte y permanencia, tiempo + altura. A: *taza* prosperidad, *tazi* fortuna, *tazu* adversidad. E: *tezo* impermanencia. I: *tizi* hoy. U: *tuza* mañana (parte del día).
 - **T-T**, relojes, tiempo + tiempo. A: *tata* reloj de torre, *tate* reloj, *tatu* reloj de pulsera. E: *tete* péndulo.
 - **T-X**, el futuro, tiempo + lado. E: *texa* futuro.
@@ -514,7 +515,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **K-D**, estudios, conocimiento + lugar. A: *kada* filosofía, *kadi* materia escolar, *kadu* química. E: *kede* medicina (la ciencia), *kedo* geografía. I: *kida* doctorado, *kidi* carrera universitaria, *kidu* escuela primaria. O: *kode* especialista, *kodo* principiante. U: *kuda* nota máxima, *kudi* nota escolar, *kudu* reprobación.
 - **K-F**, marcas y nombres, conocimiento + comparación. A: *kafa* emblema, *kafi* marca comercial. E: *kefe* tabla (de datos), *kefo* procesador. O: *kofe* prototipo, *kofo* firma.
 - **K-G**, publicaciones, conocimiento + ritmo. A: *kaga* colección, *kagi* publicación, *kagu* borrador. E: *kege* editor, *kego* corrector de textos. I: *kiga* informe, *kigi* relato, *kigu* titular (de noticia). O: *koge* telenovela, *kogo* cuento. U: *kuga* guion, *kugi* trama, *kugu* sinopsis.
-- **K-H**, escritura, conocimiento + habla. A: *kaha* novela (el libro), *kahe* libro, *kahi* poema, *kahu* verso. E: *kehe* periódico, *keho* revista, *kehu* letra. I: *kiha* pizarra, *kihe* lengua, *kihi* tiza, *kiho* lápiz, *kihu* sacapuntas. O: *koha* noticia, *kohi* nombre. U: *kuha* alfabeto, *kuho* palabra.
+- **K-H**, escritura, conocimiento + habla. A: *kaha* novela (el libro), *kahe* libro, *kahi* poema, *kahu* verso. E: *kehe* periódico, *keho* revista, *kehu* letra. I: *kiha* pizarra, *kihe* lengua, *kihi* tiza, *kihu* sacapuntas. O: *koha* noticia, *kohi* nombre. U: *kuha* alfabeto, *kuho* palabra.
 - **K-K**, programación, conocimiento + conocimiento. A: *kaka* framework, *kaki* software, *kaku* línea de código. E: *keke* hoja de cálculo, *keko* byte. I: *kika* algoritmo, *kiki* comando, *kiku* constante de código. O: *koke* bloqueo (de un programa), *koko* alerta del sistema. U: *kuka* requisito, *kuke* bolígrafo, *kuki* compilación, *kuku* versión final.
 - **K-L**, el mundo digital, conocimiento + vínculo. A: *kali* conexión, *kalo* teléfono. I: *kila* instalación, *kili* configuración, *kilu* desinstalación. O: *kole* plataforma. U: *kuli* audio, *kulu* grabación.
 - **K-M**, la mente, conocimiento + voluntad. A: *kama* iluminación (de la mente), *kami* comprensión, *kamu* significado. E: *keme* lógica, *kemo* percibir. I: *kima* pensar, *kime* idea, *kimu* pensamiento. O: *kome* fantasía, *komo* soñar, *komu* sueño (al dormir). U: *kuma* traducción, *kumi* inconsciente.
@@ -525,8 +526,8 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **K-T**, inteligencia artificial, conocimiento + tiempo. A: *kata* superinteligencia, *kati* aprendizaje automático, *katu* parámetro. I: *kiti* grado de curiosidad, *kitu* alucinación de IA. U: *kuta* sistema autónomo, *kuti* automatización, *kutu* tarea manual.
 - **K-V**, artes y cultura, conocimiento + hacer. A: *kava* obra maestra, *kavi* arte, *kavu* artista. I: *kiva* patrimonio cultural, *kivi* cultura, *kivu* artesanía. O: *kovu* teatro. U: *kuvi* técnica, *kuvu* técnico.
 - **K-X**, pantalla y seguridad, conocimiento + lado. A: *kaxa* pantalla completa, *kaxi* interfaz, *kaxu* ícono. E: *kexo* clic. I: *kixa* cifrado, *kixi* seguridad digital, *kixu* intrusión en un sistema. O: *koxe* troyano, *koxo* estafa digital. U: *kuxa* nube de datos, *kuxi* almacenamiento digital, *kuxu* memoria USB.
-- **K-Y**, saber y ciencia, conocimiento + profundidad. A: *kaya* noción, *kayi* el saber, *kayo* fundamento, *kayu* principio. E: *keya* omnisciencia, *keye* erudición, *keyi* ciencia, *keyu* ignorancia. I: *kiya* descubrimiento científico, *kiyo* investigación (científica), *kiyu* científico (persona). O: *koyo* edición. U: *kuya* análisis.
-- **K-Z**, filosofía, conocimiento + altura. A: *kaza* metafísica, *kaze* ontología, *kazi* epistemología, *kazo* fenomenología, *kazu* estética. E: *keza* idealismo, *keze* racionalismo, *kezi* historia, *kezo* empirismo, *kezu* materialismo. I: *kiza* dogmatismo, *kize* realismo, *kizi* visión del mundo, *kizo* escepticismo, *kizu* nihilismo. O: *koza* ascetismo, *koze* estoicismo, *kozi* filosofía de vida, *kozo* epicureísmo, *kozu* hedonismo. U: *kuza* escuela filosófica, *kuze* humanismo, *kuzi* existencialismo, *kuzo* absurdismo.
+- **K-Y**, saber y ciencia, conocimiento + profundidad. A: *kaya* noción, *kayi* el saber, *kayu* principio. E: *keye* erudición, *keyi* ciencia. I: *kiya* descubrimiento científico, *kiyo* investigación (científica), *kiyu* científico (persona). O: *koyo* edición. U: *kuya* análisis.
+- **K-Z**, filosofía, conocimiento + altura. A: *kaza* metafísica, *kazi* epistemología, *kazu* estética. E: *keze* racionalismo, *kezi* historia, *kezo* empirismo. I: *kiza* dogmatismo, *kizi* visión del mundo, *kizu* nihilismo. O: *koze* estoicismo, *kozo* epicureísmo. U: *kuza* escuela filosófica, *kuzi* existencialismo.
 
 ### B, la persona
 
@@ -535,7 +536,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - Lo que no cabe en la clave gana una sílaba: *boxuse* pulgar, *bifedi* ombligo, *basadi* ingle.
 - LA CLAVE DE LA FAMILIA. La primera vocal baja por las generaciones: *bala* abuela, *bale* madre, *bila* hermana, *buba* hija, *bula* nieta. La última dice quién es: A mujer, I el nombre general, O hombre; E y U son la mujer y el hombre que entran en la familia o quedan a un grado: *bele* madrastra, *belo* padrastro, *befe* bisabuela, *bulu* bisnieto. Los ladrillos quedan fuera de la clave: *belu* padre, *bulo* hermano, *boli* hijo, *bola* familia.
 - LA PRUEBA DE LA FILA: si quien sabe tres de las palabras no adivina la cuarta, no es una fila.
-- **B-B**, el yo, persona + persona. A: *baba* yo superior, *babe* conciencia despierta, *babi* el yo, *babo* persona (la máscara social), *babu* sombra interior. E: *beba* sujeto, *bebe* masticar, *bebi* nariz, *bebu* alteridad. I: *biba* chillar, *bibe* mente, *bibi* el prójimo, *bibu* instinto. O: *bobe* intelecto. U: *buba* hija.
+- **B-B**, el yo, persona + persona. A: *baba* yo superior, *babi* el yo, *babu* sombra interior. E: *bebe* masticar, *bebi* nariz. I: *biba* chillar, *bibe* mente, *bibi* el prójimo, *bibu* instinto. O: *bobe* intelecto. U: *buba* hija.
 - **B-D**, el cuerpo por dentro, persona + lugar. A: *bada* cráneo, *bade* corazón, *badi* lengua (de la boca), *bado* garganta. E: *bede* cerebro, *bedo* costilla, *bedu* diente. I: *bida* útero, *bidi* órgano (del cuerpo), *bidu* intestino. O: *boda* estómago, *bode* vejiga, *bodo* glándula. U: *budu* riñón.
 - **B-F**, el rostro y la espalda, persona + comparación: lo que distingue a una persona de otra. A: *bafa* frente (de la cara), *bafo* espalda, *bafu* mentón. E: *befe* bisabuela, *befi* rostro, *befo* mejilla. I: *bifa* nuca, *bife* barriga, *bifu* nalga. O: *bofe* ceja, *bofu* hombro.
 - **B-H**, sonidos y acciones de la boca y de la mano, persona + habla. A: *baha* estornudar, *bahi* toser, *bahu* suspirar. E: *beha* enfermedad, *behe* silbar, *behi* cantar, *beho* gemir. I: *biha* morder, *bihe* oído, *bihi* tragar, *bihu* lamer. O: *bohe* pellizcar, *boho* hacer cosquillas, *bohu* brazo. U: *buha* beber de un trago, *buhi* beber, *buhu* beber a sorbos.
@@ -551,22 +552,22 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **B-Y**, capas y fluidos, persona + profundidad. A: *baya* lágrima, *bayi* fluido del cuerpo, *bayo* hueso, *bayu* saliva. E: *beya* sangre, *beye* vena, *beyo* orina. I: *biya* leche materna, *biyi* grado de simpatía, *biyo* nervio, *biyu* heces. O: *boye* llorar, *boyi* músculo, *boyo* sudar. U: *buya* grasa, *buye* piel, *buyu* babear.
 - **B-Z**, movimiento en el aire y en el agua, persona + altura. A: *baza* arrojar, *bazi* lanzar, *bazu* soltar de la mano. E: *beze* planear (en el aire), *bezo* aterrizar. I: *bizi* nadar, *bizo* cuello, *bizu* bucear. O: *bozo* derramar. U: *buza* lanzar hacia arriba.
 - **B-P**, partes de animales, persona + materia. A: *bape* ala, *bapi* hocico, *bapu* pico de ave. E: *bepe* joroba, *bepo* escama. I: *bipu* garra. O: *bopa* cuerno, *bope* melena. U: *bupo* cola.
-- **B-G**, detalles del cuerpo, persona + ritmo. A: *baga* párpado, *bagi* fosa nasal, *bagu* labio. E: *bege* puño, *bego* palma de la mano, *begu* pulmón. I: *biga* tobillo, *bige* índole, *bigi* temperamento, *bigu* uña. O: *boge* pantorrilla, *bogo* talón. U: *buga* esqueleto, *buge* columna vertebral, *bugi* clavícula, *bugu* muslo.
+- **B-G**, detalles del cuerpo, persona + ritmo. A: *baga* párpado, *bagi* fosa nasal, *bagu* labio. E: *bege* puño, *bego* palma de la mano, *begu* pulmón. I: *biga* tobillo, *bigi* temperamento, *bigu* uña. O: *boge* pantorrilla, *bogo* talón. U: *buga* esqueleto, *buge* columna vertebral, *bugi* clavícula, *bugu* muslo.
 
 ### M, la voluntad
 
 - M es la voluntad: el sentimiento, el poder y el gobierno.
 - **M-B**, gobierno, voluntad + persona. A: *maba* partido (político), *mabi* soberanía, *mabo* pueblo. E: *mebe* gabinete (de gobierno), *mebo* consejo (órgano). I: *miba* imperio, *mibe* gobierno, *mibi* república, *mibu* asociación. O: *moba* gobernante, *mobe* alianza, *mobo* sindicato. U: *mubi* participación, *mubu* ciudadano.
 - **M-D**, cargos y territorios, voluntad + lugar. A: *mada* presidente, *madi* cargo, *madu* concejal. E: *mede* diputado, *medo* candidato. I: *mida* emperador, *midi* noble, *midu* siervo. O: *mode* diplomático, *modo* mensajero. U: *muda* reino, *mudi* región, *mudu* distrito.
-- **M-G**, deseos, voluntad + ritmo. A el deseo, E lo que pide el cuerpo, I la voluntad. A: *maga* pasión, *mage* placer, *magi* deseo, *mago* atracción, *magu* gusto. E: *megi* necesidad, *megu* náusea. I: *miga* ambición, *mige* interés, *migi* voluntad.
+- **M-G**, deseos, voluntad + ritmo. A: *maga* pasión, *magi* deseo, *magu* gusto. E: *mego* placer. I: *miga* ambición, *migi* voluntad, *migu* interés. U: *mugi* necesidad.
 - **M-K**, reglas y gestión, voluntad + conocimiento. A: *maka* decreto, *maki* reglamento, *maku* criterio. E: *meke* aprobación, *meko* suspensión. I: *mika* liderazgo, *miki* administración, *miku* subordinación. U: *muki* coordinación.
 - **M-L**, regímenes, voluntad + vínculo. A: *mala* democracia, *mali* régimen político, *malu* dictadura. E: *mele* autonomía, *melo* dependencia. I: *mila* independencia, *mili* huelga. U: *mula* rebelión, *muli* protesta.
-- **M-R**, emociones, voluntad + vida. A sonreír, E del futuro al pasado, I la emoción, U el dolor que viene de los demás. A: *mare* sonreír. E: *mera* esperanza, *mere* preocupación, *meru* arrepentimiento. I: *mire* encanto, *miri* emoción. U: *muro* decepción, *muru* soledad.
-- **M-S**, sentimientos, voluntad + forma. A el ánimo, E el sentimiento, I la sensación, O la tensión. A: *masi* humor. E: *mesi* sentimiento. I: *misi* sensación, *miso* molestia, *misu* sufrir. O: *mosi* tensión, *moso* ansiedad.
+- **M-R**, emociones, voluntad + vida. A: *mari* encanto. E: *mere* preocupación. I: *mira* esperanza, *miri* emoción. U: *muri* arrepentimiento, *muru* soledad.
+- **M-S**, sentimientos, voluntad + forma. A: *masi* humor. E: *mesi* sentimiento. I: *misi* sensación, *misu* sufrir. O: *moso* ansiedad.
 - **M-T**, mandato, voluntad + tiempo. A de la reelección a la renuncia, I la socialización. A: *mata* reelección, *mati* mandato, *matu* renuncia. I: *miti* trato con los demás.
 - **M-V**, poder y voluntad, voluntad + hacer. A: *mava* poder (el poder), *mavi* dominio, *mavu* sumisión. E: *mevo* hábito. I: *miva* orden, *mivi* intención, *mivu* sugerencia. O: *move* presión, *movo* concesión. U: *muva* exigencia, *muvi* resistencia.
-- **M-Y**, meditación, voluntad + profundidad. A el estado, O la acción. A: *maya* ensoñación, *maye* contemplación, *mayi* meditación, *mayo* introspección, *mayu* trance. O: *moya* soñar despierto, *moye* contemplar, *moyi* meditar, *moyo* mirar dentro de sí, *moyu* entrar en trance.
-- **M-Z**, virtud, voluntad + altura. A el dominio de sí, E la aceptación, I la calma, O el bien y el mal, U los ejercicios. A: *maza* dominio de sí, *maze* templanza, *mazi* elección moral, *mazo* impulso. E: *meza* amor al destino, *meze* aceptación, *mezi* asentimiento, *mezo* resignación, *mezu* rebeldía interior. I: *miza* impasibilidad, *mizi* afecto, *mizo* perturbación, *mizu* tormento. O: *moza* el bien, *moze* preferible (en el estoicismo), *mozi* indiferente (en el estoicismo), *mozo* no preferible (en el estoicismo), *mozu* el mal. U: *muza* premeditación de la adversidad, *muzi* atención al presente, *muzu* examen de conciencia.
+- **M-Y**, meditación, voluntad + profundidad. A: *maya* ensoñación, *mayi* meditación, *mayu* trance. O: *moye* contemplar, *moyo* mirar dentro de sí.
+- **M-Z**, virtud, voluntad + altura. A: *maza* dominio de sí, *mazi* elección moral. E: *meze* aceptación, *mezo* resignación. I: *miza* impasibilidad, *mizi* afecto, *mizu* tormento. O: *moza* el bien, *moze* preferible (en el estoicismo), *mozi* indiferente (en el estoicismo), *mozo* no preferible (en el estoicismo), *mozu* el mal. U: *muza* premeditación de la adversidad, *muzi* atención al presente, *muzu* examen de conciencia.
 
 ### G, el ritmo
 
@@ -586,7 +587,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **G-R**, quienes hacen música y los juegos, ritmo + vida. A: *gara* director de orquesta, *gari* músico, *garu* instrumento musical. E: *gero* estribillo, *geru* canción. I: *giri* aliento, *giru* estrofa. O: *gore* teclado (de música), *gori* música, *goro* pandereta. U: *gura* videojuego, *guri* baraja, *guru* dado.
 - **G-S**, estilo y moda, ritmo + forma: el ritmo del gusto. A: *gasu* costumbre. E: *gese* elegancia, *geso* estilo. I: *gisa* novedad, *gisi* moda, *gisu* desuso. O: *gose* tradicional, *goso* clásico. U: *gusa* bolos, *gusi* tiro al blanco.
 - **G-T**, formas musicales, ritmo + tiempo. A: *gata* ópera, *gati* pieza musical, *gatu* preludio. E: *geto* homofonía. I: *gita* música moderna, *giti* estilo de época, *gitu* barroco. O: *gote* balada, *goto* nocturno musical. U: *guta* béisbol, *guti* palo de juego, *gutu* tambor.
-- **G-V**, proceso, el andar de las cosas, ritmo + hacer. A: *gava* revolución, *gave* desarrollo, *gavi* proceso, *gavo* etapa, *gavu* paso (de un proceso). E: *geva* actividad, *geve* operación, *gevi* movimiento, *gevo* función, *gevu* gesto. I: *giva* creación, *give* producción, *givi* acto, *givo* uso, *givu* desgaste. O: *gova* impacto, *gove* influencia, *govi* efecto, *govo* reacción, *govu* vestigio. U: *guva* misión, *guve* campaña, *guvi* meta, *guvo* intento, *guvu* falla.
+- **G-V**, proceso, el andar de las cosas, ritmo + hacer. A: *gava* revolución, *gavi* proceso, *gavu* paso (de un proceso). E: *geve* operación, *gevo* función. I: *giva* creación, *givi* acto, *givu* desgaste. O: *gove* influencia, *govo* reacción. U: *guva* misión, *guvi* meta, *guvu* falla.
 - **G-X**, tempo y volumen, ritmo + lado. A: *gaxa* presto, *gaxi* moderato, *gaxo* premio, *gaxu* largo (tempo). E: *gexo* adagio. I: *gixa* fortissimo, *gixi* dinámica musical, *gixu* pianissimo. U: *guxa* staccato, *guxi* articulación, *guxu* legato.
 - **G-Y**, armonía, ritmo + profundidad. A: *gaya* intervalo aumentado, *gayi* intervalo musical, *gayu* intervalo disminuido. E: *geye* acorde. I: *giya* dominante, *giyi* tónica, *giyu* subdominante. O: *goye* acorde de séptima, *goyo* tríada. U: *guya* cadencia perfecta, *guyi* cadencia, *guyu* cadencia rota.
 - **G-Z**, duración y compás, ritmo + altura. A: *gaza* redonda (nota musical), *gazi* negra (nota musical), *gazu* semicorchea. E: *geze* compás ternario, *gezo* compás binario. I: *giza* tiempo fuerte, *gizi* pulso musical, *gizu* tiempo débil. O: *goze* sección musical, *gozo* frase musical. U: *guza* trino, *guzi* adorno musical, *guzu* apoyatura.
@@ -613,7 +614,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **V-T**, partes del auto, hacer + tiempo. A: *vata* capó, *vati* carrocería, *vatu* maletero. E: *vete* luz direccional, *veto* volante. I: *vita* acelerador, *viti* caja de cambios, *vitu* freno. O: *vota* motor, *vote* biela, *voto* cilindro. U: *vuta* escape (del auto), *vuti* refrigeración del motor, *vutu* radiador.
 - **V-V**, herramientas, hacer + hacer. A: *vava* excavadora, *vavi* espátula, *vavo* herramienta, *vavu* destornillador. E: *veve* azada, *vevo* llana. I: *viva* grúa, *vive* clavo (metal), *vivi* máquina de obra, *vivu* taladro. O: *vova* martillo, *vove* tornillo, *vovo* tuerca. U: *vuva* plomada, *vuvi* escuadra, *vuvu* nivel de burbuja.
 - **V-X**, trajes y tejido, hacer + lado. A: *vaxa* uniforme, *vaxi* traje, *vaxu* trapo. E: *vexe* anteojos, *vexo* corbata. I: *vixa* tendedero, *vixi* filo, *vixu* percha. U: *vuxa* telar, *vuxi* tejeduría.
-- **V-Y**, equipo de salud, hacer + profundidad. A: *vaya* bisturí, *vayi* instrumento médico, *vayu* termómetro. E: *veye* silla de ruedas, *veyo* muleta, *veyu* llave. I: *viya* telescopio, *viyi* microscopio, *viyu* lente. O: *voya* secador de cabello, *voye* rasuradora. U: *vuyu* bastón.
+- **V-Y**, equipo de salud, hacer + profundidad. A: *vaya* bisturí, *vayi* instrumento médico, *vayu* termómetro. E: *veye* silla de ruedas, *veyo* muleta, *veyu* llave. I: *viya* telescopio, *viyi* microscopio, *viyu* lente. O: *voye* rasuradora. U: *vuyu* bastón.
 - **V-Z**, vehículos especiales, hacer + altura. A: *vaza* nave espacial, *vazi* aeronave. E: *veze* patrullero, *vezo* tractor. O: *voze* saco.
 
 ### R, la vida (con la P de apoyo: PR)
@@ -624,7 +625,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **PR-F**, ingredientes, vida + comparación. A: *prafa* harina, *prafe* sal, *prafi* ingrediente, *prafu* levadura. E: *prefa* arroz, *prefe* chorizo, *prefo* jamón. I: *prifa* frijol, *prifi* fideos, *prifo* carne, *prifu* lenteja. O: *profe* mantequilla, *profi* queso, *profo* nata. U: *prufa* tarta, *prufi* receta de cocina, *prufo* huevo, *prufu* almíbar.
 - **PR-G**, animales salvajes, vida + ritmo. A: *praga* búho, *pragi* paloma, *pragu* gorrión. E: *prege* tigre, *pregi* oveja, *prego* lobo. I: *priga* elefante, *prige* oso, *prigi* venado, *prigu* jirafa. O: *proge* chimpancé, *progo* pingüino, *progu* mono. U: *pruga* ballena, *prugi* foca, *prugo* león, *prugu* camarón.
 - **PR-H**, malestar, vida + habla: de lo que se queja el cuerpo. A: *praha* convulsión, *prahi* malestar, *prahu* escalofrío. E: *prehe* familia biológica, *preho* acidez. I: *priha* quemadura, *prihi* erupción en la piel, *prihu* rasguño. O: *prohe* diarrea, *proho* flema. U: *pruha* insomnio, *pruhi* trastorno del sueño, *pruhu* somnolencia.
-- **PR-K**, los cinco sentidos, vida + conocimiento. A: *praka* antibiótico, *prake* olor, *praki* textura, *praku* ruido leve. E: *preko* mermelada, *preku* sonido. I: *priki* apariencia, *priko* color. O: *proke* pasado de cocción, *proki* sombra. U: *pruka* picante, *pruke* salado, *pruki* sabor, *pruko* agrio, *pruku* amargo.
+- **PR-K**, los cinco sentidos, vida + conocimiento. A: *praka* antibiótico, *prake* olor, *praki* textura, *praku* ruido leve. E: *preke* agrio, *preko* mermelada, *preku* sonido. I: *prika* salado, *priki* apariencia, *priko* color. O: *proke* pasado de cocción, *proki* sombra. U: *pruka* picante, *pruki* sabor, *pruku* amargo.
 - **PR-L**, plantas, vida + vínculo. La vida unida al suelo. A: *prala* roble, *prali* pino, *pralo* espina, *pralu* arbusto. E: *prele* rosa (la flor), *prelo* lirio, *prelu* pasto (hierba). I: *prila* tronco, *prile* planta, *prili* tallo, *prilu* margarita. O: *prola* raíz, *prole* huerta, *proli* flor, *prolo* bambú. U: *prula* selva, *prulo* semilla.
 - **PR-M**, golosinas y vicios, vida + voluntad. A: *prama* miel, *prami* golosina, *pramu* caramelo. E: *preme* sándwich, *premo* papas fritas. I: *prima* helado, *primu* chicle. O: *prome* cerveza, *promo* jugo, *promu* azúcar. U: *pruma* droga, *prumi* vicio.
 - **PR-N**, frutas y cosecha, vida + cantidad. A: *prana* piña, *prane* fruta, *pranu* durazno. E: *prena* trigo, *prene* manzana, *preno* limón. I: *prina* plátano, *prini* grano, *prino* maíz, *prinu* avena. O: *prone* tomate, *prono* pimienta. U: *pruna* yuca, *pruni* zanahoria, *prunu* ajo.
@@ -632,10 +633,10 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **PR-R**, enfermedades, vida + vida. A: *prara* infarto, *prari* enfermedad crónica, *praru* lesión. E: *prere* diabetes, *prero* desnutrición. I: *prira* sinusitis, *priri* enfermedad respiratoria, *priru* neumonía. O: *prore* luxación, *proro* esguince. U: *prura* parásito, *pruri* microbio, *pruru* hongo (que enferma).
 - **PR-S**, comidas, vida + forma. A: *prasa* almuerzo, *prasi* masa. E: *presa* pastel, *prese* cena, *presi* comida, *preso* desayuno. I: *prisa* banquete, *prisi* comida (del día), *priso* café, *prisu* postre. O: *prose* ensalada, *prosi* vino, *proso* salsa. U: *prusa* bocadillo, *pruse* leche, *prusi* bebida, *prusu* té.
 - **PR-T**, insectos y bichos pequeños, vida + tiempo. Vida corta. A: *prata* libélula, *prati* hormiga, *pratu* mosquito. E: *preta* abeja, *prete* escarabajo, *preti* ratón, *preto* grillo. I: *prita* cigarra, *prite* araña, *priti* saltamontes, *pritu* piojo. O: *prote* cucaracha, *proto* lombriz, *protu* insecto. U: *pruta* castor, *pruti* conejo, *pruto* mariposa.
-- **PR-V**, la propia vida, vida + hacer. A: *prava* existencia, *pravi* condición, *pravu* extinción. E: *preva* evolución, *preve* mejora, *previ* transformación, *prevo* empeoramiento, *prevu* decadencia. I: *priva* especie, *prive* raza, *privi* criatura, *privo* célula, *privu* gen. O: *prova* selección natural, *prove* adaptación, *provi* herencia genética, *provo* mutación. U: *pruva* reino biológico, *pruve* caballo, *pruvi* taxonomía, *pruvu* subespecie.
+- **PR-V**, la propia vida, vida + hacer. A: *prava* existencia, *pravi* condición, *pravu* extinción. E: *preve* mejora, *prevo* empeoramiento. I: *priva* especie, *privi* criatura, *privu* gen. O: *prove* adaptación, *provo* mutación. U: *pruva* reino biológico, *pruve* caballo, *pruvi* taxonomía, *pruvu* subespecie.
 - **PR-X**, atención médica, vida + lado. A: *praxa* trasplante, *praxi* procedimiento médico, *praxu* vendaje. E: *prexe* hospitalización, *prexo* reposo. I: *prixa* inyección, *prixe* gato, *prixi* dosis, *prixu* pomada. O: *proxa* sopa, *proxe* antiinflamatorio, *proxo* analgésico. U: *pruxa* resonancia magnética, *pruxi* examen de imagen, *pruxu* ultrasonido.
 - **PR-Y**, cocina, vida + profundidad. A: *praya* freír, *prayi* cocinar, *prayu* entibiar. E: *preye* rallar, *preyo* cortar en rebanadas. I: *priya* batir la masa, *priyi* revolver, *priyu* espolvorear. O: *proye* bien cocido, *proyo* poco cocido, *proyu* pan. U: *pruya* podrido, *pruyi* hornear, *pruyu* cremoso.
-- **PR-Z**, el ser, vida + altura. A: *praza* trascendencia, *prazi* el ser, *prazo* perro, *prazu* inmanencia. E: *preza* ser en acto, *prezi* devenir, *prezu* ser en potencia. I: *priza* esencia, *prizi* sustancia del ser, *prizo* atributo, *prizu* accidente del ser. O: *proza* lo absoluto, *proze* necesidad absoluta, *prozi* contingencia, *prozu* la nada. U: *pruza* el Uno, *pruzi* dualidad, *pruzu* multiplicidad.
+- **PR-Z**, el ser, vida + altura. A: *praza* trascendencia, *prazi* el ser, *prazo* perro, *prazu* inmanencia. I: *priza* esencia, *prizi* sustancia del ser, *prizu* accidente del ser. O: *proze* necesidad absoluta. U: *pruza* el Uno, *pruzi* dualidad, *pruzu* multiplicidad.
 
 ### S, la forma
 
@@ -644,10 +645,10 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **S-D**, estructura, forma + lugar. A: *sada* capa, *sadi* eje, *sadu* cimiento. E: *sede* represa, *sedo* cerca. I: *sida* grava, *sidi* asfalto, *sidu* cal. O: *sodi* punta. U: *suda* nivel.
 - **S-F**, colores, forma + comparación. De claro a oscuro: A los cálidos, E los verdes, I los neutros, O los azules, U los morados. A: *safa* amarillo, *safe* anaranjado (el color), *safi* rojo, *safu* marrón. E: *sefa* verde limón, *sefe* verde claro, *sefi* verde, *sefu* verde oscuro. I: *sifa* blanco, *sife* crema (el color), *sifi* gris, *sifu* negro. O: *sofa* celeste, *sofe* turquesa, *sofi* azul, *sofo* añil, *sofu* azul oscuro. U: *sufa* rosado, *sufe* lila, *sufi* morado, *sufo* magenta, *sufu* vino (el color).
 - **S-G**, materia y energía, forma + ritmo. A: *saga* sólido, *sagi* estado de la materia, *sagu* líquido. E: *sege* derretimiento, *sego* enfriamiento. I: *siga* potencia (en física), *sigi* energía, *sigo* gas, *sigu* inercia. O: *soge* temperatura. U: *suga* molécula, *sugi* partícula.
-- **S-H**, signos, forma + habla. A de lo real a lo vacío, E lo que va más allá de lo real, I la seducción. A: *saha* reflejo fiel, *sahe* representación, *sahi* signo, *saho* simulación, *sahu* simulacro. E: *seha* hiperrealidad. I: *siha* fascinación, *sihi* seducción, *sihu* desencanto.
+- **S-H**, signos, forma + habla. A: *saha* reflejo fiel, *sahe* representación, *sahi* signo, *saho* simulación, *sahu* simulacro. I: *siha* fascinación, *sihi* seducción, *sihu* desencanto.
 - **S-K**, imagen, forma + conocimiento. A: *saka* serie, *saki* video, *saku* actor. E: *seki* dibujo, *seko* fotografiar. I: *sike* foto, *siki* imagen, *siku* tallador. O: *soka* espejo, *soke* dibujante, *soko* dibujar, *soku* película. U: *suko* pantalla, *suku* fotógrafo.
 - **S-L**, composición, forma + vínculo. A: *sala* composición, *sali* elemento. I: *sila* volumen, *sili* contenido, *silu* mezcla. O: *sole* compuesto químico, *solo* ion.
-- **S-M**, orden, forma + voluntad. A de la armonía al caos, E la simetría, I el patrón. A: *sama* armonía, *same* orden de las cosas, *sami* arreglo, *samo* desorden (falta de orden), *samu* caos. E: *sema* simetría, *semu* asimetría. I: *simi* patrón.
+- **S-M**, orden, forma + voluntad. A: *sama* armonía, *sami* arreglo, *samu* caos. I: *simi* patrón.
 - **S-N**, centenas, forma + cantidad. A 600, E 700, I 800, O 500 y 900, U de 400 a 100. A: *sanu* seiscientos. E: *senu* setecientos. I: *sinu* ochocientos. O: *sono* quinientos, *sonu* novecientos. U: *suna* cuatrocientos, *sune* trescientos, *suni* doscientos, *suno* cien.
 - **S-P**, sustancias, forma + materia. A: *sapa* hidrógeno, *sapi* elemento químico, *sapo* carbón, *sapu* carbono. E: *sepa* veneno, *sepe* proteína, *sepo* ácido. I: *sipa* vitamina, *sipe* círculo, *sipi* combustible. O: *sope* fisión nuclear, *sopo* oxidación. U: *supa* alcalino, *supi* pH.
 - **S-S**, geometría, forma + forma. A: *sasa* esfera, *sase* línea, *sasi* figura geométrica, *sasu* cono. E: *sesa* triángulo, *sese* rombo, *seso* rectángulo. I: *sisa* recta, *sisi* polígono, *sisu* óvalo. O: *sose* cubo, *soso* cuadrado. U: *susa* hipotenusa, *susi* lado de una figura, *susu* vértice.
@@ -662,9 +663,9 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 - F es la comparación: clase y grado.
 - **F-H**, los adverbios de quien habla, comparación + habla. A: *faha* afortunadamente, *fahi* aparentemente, *fahu* desafortunadamente. E: *fehe* sinceramente, *feho* considerablemente. I: *fiha* absolutamente, *fihi* relativamente, *fihu* ligeramente. O: *fohe* personalmente, *foho* directamente. U: *fuha* obviamente, *fuhi* supuestamente, *fuhu* indirectamente.
-- **F-K**, clasificación, comparación + conocimiento. I va de la clase a la muestra. I: *fika* clase (categoría), *fike* categoría, *fiki* tipo, *fiko* versión, *fiku* muestra.
-- **F-L**, semejanza, comparación + vínculo. A lo que corresponde, I de la semejanza a la contradicción. A: *fali* correspondiente. I: *file* semejanza, *fili* comparación, *filo* contraste, *filu* contradicción.
-- **F-P**, conocer, comparación + materia. A conocer y conocido. A: *fape* conocer, *fapi* conocido (que se conoce).
+- **F-K**, clasificación, comparación + conocimiento. I: *fika* clase (categoría), *fiki* tipo, *fiku* muestra.
+- **F-L**, semejanza, comparación + vínculo. A: *fali* correspondiente. I: *fili* comparación, *filu* contradicción.
+- **F-P**, conocer, comparación + materia. A: *fapi* conocido (que se conoce).
 
 ### H, el habla
 
@@ -675,9 +676,9 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **H-G**, ramas del derecho, habla + ritmo. A: *hagi* rama del derecho.
 - **H-K**, conversación, habla + conocimiento. A: *haka* interrogatorio, *haku* conversación. E: *heke* diálogo, *heko* charla. I: *hika* grito, *hike* pregunta, *hiku* murmullo. O: *hoko* acento (al hablar). U: *huki* respuesta, *huko* voz.
 - **H-L**, contratos y propiedad, habla + vínculo. A: *hala* vigencia, *hali* cláusula, *halu* rescisión. E: *hele* posesión, *helo* usufructo. I: *hila* testamento, *hili* inventario de bienes.
-- **H-M**, juicio, habla + voluntad. A: *hamo* tribunal, *hamu* defensor. E: *heme* reparación (de un daño), *hemu* esclavo. I: *hima* tribunal supremo, *himi* juicio, *himu* juez. O: *homa* prisión, *home* multa, *homi* acusar. U: *huma* tortura, *humi* castigo.
-- **H-N**, declaraciones, habla + cantidad. A: *hana* declaración, *hani* expresión, *hanu* omisión. E: *hene* recomendación, *heno* queja. I: *hina* evaluación. O: *hona* declarar, *honi* expresar, *hono* mencionar. U: *hunu* insulto.
-- **H-R**, verdad y engaño, habla + vida. A: *hari* opinión, *haru* realidad. E: *here* hecho, *heri* secreto, *hero* rumor, *heru* equivocación. I: *hira* prueba (de un hecho), *hire* evidencia, *hiri* argumento, *hiro* indicio, *hiru* corazonada. O: *hora* corregir, *hore* precisión, *hori* resultado, *horo* desliz. U: *hura* revelación, *hure* confesión, *huri* caso, *huro* disfraz (engaño), *huru* fraude.
+- **H-M**, juicio, habla + voluntad. A: *hamo* tribunal, *hamu* defensor. E: *heme* reparación (de un daño), *hemu* esclavo. I: *hima* tribunal supremo, *himi* juicio, *himu* juez. O: *homa* prisión, *home* multa. U: *huma* tortura, *humi* castigo.
+- **H-N**, declaraciones, habla + cantidad. A: *hana* declaración, *hani* expresión, *hanu* omisión. E: *hene* recomendación, *heno* queja. I: *hina* evaluación. O: *hono* mencionar. U: *hunu* insulto.
+- **H-R**, verdad y engaño, habla + vida. A: *hara* corregir, *hari* opinión, *haru* realidad. E: *here* hecho, *heri* secreto, *hero* rumor. I: *hira* prueba (de un hecho), *hiri* argumento, *hiru* corazonada. O: *hore* precisión, *horo* desliz. U: *hura* revelación, *huri* caso, *huru* fraude.
 - **H-S**, gramática, habla + forma. A: *hasa* punto final, *hasu* coma (el signo). O: *hose* adverbio, *hoso* adjetivo.
 - **H-T**, pena y plazo, habla + tiempo. A: *hata* cadena perpetua, *hate* pena, *hatu* servicio comunitario. E: *hete* régimen cerrado. I: *hita* prisión preventiva, *hiti* prisión temporal, *hitu* flagrancia. O: *hote* indulto, *hoto* habeas corpus.
 - **H-V**, el proceso, habla + hacer. A: *hava* demanda (escrito inicial), *havi* audiencia, *havu* cosa juzgada. E: *hevo* providencia judicial. I: *hiva* juramento, *hivi* testimonio, *hivu* perjurio. O: *hove* imprudencia, *hovo* negligencia. U: *huva* procedente (en la justicia), *huvi* acuerdo judicial, *huvu* improcedente.
@@ -725,7 +726,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **D-V**, vías. A: *dava* autopista, *dave* camino, *davi* acera, *davu* callejón. E: *deve* túnel, *devi* calle, *devo* sendero. I: *diva* acceso, *divi* travesía, *divu* bloqueo. O: *dovu* puente.
 - **D-X**, granja, lugar + lado. A: *daxa* estancia, *daxi* propiedad rural, *daxu* campo de cultivo. I: *dixa* pasto, *dixi* establo, *dixu* gallinero. O: *doxe* granero. U: *duxa* colchón, *duxi* corral, *duxo* lago, *duxu* hacienda.
 - **D-Y**, desastres. A: *daya* terremoto, *dayi* desastre natural, *dayu* deslizamiento de tierra. E: *deye* socorro, *deyo* accidente. I: *diye* hospital, *diyi* clínica. O: *doya* mesa, *doye* sala de urgencias.
-- **D-Z**, muebles, lugar + altura. A: *daza* armario, *dazi* estantería, *dazo* estante, *dazu* cajón. E: *deze* manta, *dezo* almohada. I: *dizi* destino del alma.
+- **D-Z**, muebles, lugar + altura. A: *daza* armario, *dazi* estantería, *dazu* cajón. E: *deze* manta, *dezo* almohada. I: *dizi* destino del alma.
 
 ### L, el vínculo
 
@@ -735,19 +736,19 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **L-G**, celebración, vínculo + ritmo. A: *laga* Navidad, *lagi* celebración, *lagu* Día de los Muertos. E: *lege* graduación (ceremonia), *lego* despedida. I: *liga* vacaciones, *ligi* día feriado, *ligu* saludo. O: *loge* bautizo, *logo* pésame. U: *luga* felicitaciones, *lugi* ceremonia, *lugu* funeral.
 - **L-H**, comunicación, vínculo + habla. A: *laha* prensa, *lahi* comunicación, *lahu* recado. E: *lehe* charla, *leho* anuncio. I: *liha* fama, *lihi* reputación, *lihu* escándalo. O: *lohe* platea, *loho* oyente. U: *luha* otaku, *luhi* miembro de un fandom, *luhu* novato.
 - **L-H**, comunicación, en la vocal U, la fuerza de la pasión del fan: *luha* otaku, *luhasu* geek, *luhi* miembro de un fandom, *lohesu* fan ocasional, *luhu* novato.
-- **L-K**, contexto, vínculo + conocimiento. A de la introducción a la conclusión, E el enfoque. A: *laka* introducción, *laki* contexto, *laku* conclusión. E: *leka* perspectiva, *leke* enfoque (manera de tratar), *leki* aspecto, *leko* foco.
+- **L-K**, contexto, vínculo + conocimiento. A: *laka* introducción, *laki* contexto, *laku* conclusión. E: *leke* enfoque (manera de tratar), *leko* foco.
 - **L-L**, relaciones, vínculo + vínculo. A: *lala* novio, *lalu* invitado. E: *lele* socio, *lelo* miembro. I: *lila* matrimonio, *lili* conocido (persona), *lilu* cónyuge. O: *lole* compañero. U: *luli* colega, *lulu* encuentro.
-- **L-M**, el trato con los demás, vínculo + voluntad. A la relación, E el apoyo, I el respeto, O el toque, del beso a la bofetada, U el perdón y la ayuda. A: *lama* fraternidad, *lami* relación. E: *lema* apoyo, *lemi* interacción, *lemu* boicot. I: *lima* respeto, *lime* consideración, *limi* actitud, *limu* humillación. O: *loma* beso, *lome* cariño, *lomi* contacto, *lomo* codazo, *lomu* cachetada. U: *lume* reconciliación, *lumi* empatía, *lumo* ayuda.
-- **L-N**, religión y leyendas, vínculo + cantidad. A del ángel al diablo, E la palabra sagrada, I la religión, O la criatura fantástica. A: *lana* ángel, *lane* profeta, *lano* demonio, *lanu* diablo. E: *lena* Biblia, *lene* evangelio, *leni* sermón, *leno* oración (religiosa), *lenu* herejía. I: *lina* teología, *line* pecado, *lini* religión, *lino* doctrina, *linu* secta. O: *lona* hada, *lone* dragón, *loni* criatura fantástica, *lono* vampiro, *lonu* monstruo.
-- **L-P**, convivencia, vínculo + materia. A: *lapa* trato (modo de tratar a los demás), *lapi* convivencia, *lapu* discriminación. E: *lepe* transparencia, *lepo* hipocresía, *lepu* traicionar. I: *lipi* conducta, *lipu* represión. O: *lope* compasión, *lopo* frialdad. U: *lupa* liberación, *lupi* sensibilidad, *lupu* esclavitud.
-- **L-R**, reproducción, vínculo + vida. I el sexo y el embarazo. I: *lira* intimidad, *lire* embarazo, *liri* sexo.
-- **L-S**, estado civil y linaje, vínculo + forma. A de casado a viudo, E del ancestro al descendiente. A: *lasa* casado, *lase* prometido, *lasi* estado civil, *laso* soltero, *lasu* viudo. E: *lesa* antepasado, *lesi* pariente, *leso* heredero, *lesu* descendiente.
-- **L-T**, visitas, vínculo + tiempo. A: *lata* hospedaje, *late* estadía, *lati* visita, *latu* visita breve. O: *lote* hospedarse. U: *luta* hospedar, *luti* visitar, *lutu* pasar rápidamente.
+- **L-M**, el trato con los demás, vínculo + voluntad. A: *lama* fraternidad, *lami* relación. I: *lima* respeto, *limi* actitud, *limu* humillación. O: *lome* cariño, *lomo* codazo. U: *luma* beso, *lumi* empatía.
+- **L-N**, religión y leyendas, vínculo + cantidad. A: *lana* ángel, *lanu* diablo. E: *lene* evangelio, *leno* oración (religiosa). I: *lina* teología, *lini* religión, *linu* secta. O: *lone* dragón, *lono* vampiro.
+- **L-P**, convivencia, vínculo + materia. A: *lapa* trato (modo de tratar a los demás), *lapi* convivencia, *lapu* discriminación. E: *lepe* transparencia, *lepo* hipocresía. I: *lipi* conducta, *lipu* represión. O: *lope* compasión, *lopo* frialdad. U: *lupa* liberación, *lupi* sensibilidad, *lupu* esclavitud.
+- **L-R**, reproducción, vínculo + vida. I: *lira* intimidad, *liri* sexo.
+- **L-S**, estado civil y linaje, vínculo + forma. A: *lasa* casado, *lasi* estado civil, *lasu* viudo. E: *leso* heredero.
+- **L-T**, visitas, vínculo + tiempo. A: *lata* hospedaje, *lati* visita, *latu* visita breve. O: *lote* hospedarse. U: *luta* hospedar, *luti* visitar, *lutu* pasar rápidamente.
 - **L-V**, carrera, vínculo + hacer. A: *lava* carrera profesional, *lavi* empleo, *lavu* desempleo. E: *leve* inversión, *levo* propuesta. I: *livi* negocio. U: *luvu* ruptura.
 - **L-X**, competencia, vínculo + lado: cada uno de su lado. A: *laxa* competencia, *laxi* concurso, *laxu* apuesta. E: *lexo* desertor (quien abandona). I: *lixi* palabra que cae sobre alguien. O: *loxe* disputar, *loxo* sortear. U: *luxa* monopolio, *luxi* competencia de mercado.
 - **L-Y**, redes sociales, vínculo + profundidad. A: *laya* celebridad, *layi* perfil, *layu* anónimo. I: *liya* transmisión en vivo, *liyi* página web, *liyu* notificación.
-- **L-Z**, lo sagrado, vínculo + altura. A: *laze* templo, *lazi* tradición, *lazo* divinidad. E: *leza* espíritu, *leze* panteón, *lezi* fe, *lezo* tumba, *lezu* milagro. I: *liza* comunidad de fe, *lize* rito, *lizi* lo sagrado, *lizo* altar, *lizu* sacerdote. O: *loze* magia, *lozi* bruja, *lozo* amuleto, *lozu* ancestro. U: *luzi* luto, *luzo* dios, *luzu* fantasma.
-- **L-F**, lo que sujeta, vínculo + comparación. A: *lafa* cadena, *lafi* imán, *lafu* clip (para papel). E: *lefi* cinta, *lefo* cordón (del zapato). I: *lifa* gancho.
+- **L-Z**, lo sagrado, vínculo + altura. A: *laze* templo, *lazi* tradición. E: *leza* espíritu, *leze* panteón, *lezo* tumba, *lezu* milagro. I: *liza* comunidad de fe, *lizi* lo sagrado, *lizu* sacerdote. O: *loze* magia, *lozi* bruja, *lozo* amuleto. U: *luzi* luto, *luzo* dios, *luzu* fantasma.
+- **L-F**, lo que sujeta, vínculo + comparación. A: *lafa* cadena, *lafi* imán, *lafu* clip (para papel). E: *lefo* cordón (del zapato). I: *lifa* gancho.
 
 ### X, el lado
 
@@ -762,14 +763,14 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - **Y-D**, relieve de la tierra, profundidad + lugar. A: *yada* cordillera, *yadi* cerro, *yadu* ladera. I: *yida* llanura, *yide* desierto, *yidi* valle. O: *yodi* campo. U: *yuda* cráter, *yudi* cueva, *yudo* agujero, *yudu* abismo.
 - **Y-L**, aguas y costa, profundidad + vínculo. A: *yala* península, *yali* litoral, *yalu* estrecho (de mar). E: *yele* corriente (de agua), *yelo* laguna. I: *yila* embalse. O: *yolo* arroyo pequeño, *yolu* playa. U: *yule* ola, *yuli* costa.
 - **Y-N**, vegetación abierta, profundidad + cantidad. A: *yana* sabana, *yani* profundidad, *yanu* tundra.
-- **Y-R**, el cuerpo de cerca, profundidad + vida. A: *yara* membrana celular, *yare* citoplasma, *yari* orgánulo, *yaru* ADN. E: *yera* genoma, *yere* cromosoma. I: *yiri* núcleo de la célula. O: *yora* sistema del cuerpo, *yori* tejido del cuerpo, *yoru* neurona. U: *yura* adrenalina, *yure* dopamina, *yuri* hormona, *yuro* serotonina, *yuru* melatonina.
+- **Y-R**, el cuerpo de cerca, profundidad + vida. A: *yara* membrana celular, *yari* orgánulo, *yaru* ADN. E: *yere* cromosoma. I: *yiri* núcleo de la célula. U: *yura* adrenalina, *yuri* hormona, *yuru* melatonina.
 
 ### Z, la altura
 
 - Z es la altura: el cielo y el cosmos.
 - **Z-D**, cielo, altura + lugar. A: *zada* galaxia, *zadi* espacio. E: *zedi* estrella, *zedo* cometa (del cielo). I: *zida* sistema solar, *zido* planeta, *zidu* asteroide. O: *zode* arcoíris, *zodo* satélite. U: *zuda* eclipse, *zudu* agujero negro.
 - **Z-G**, cosmos, altura + ritmo. A: *zaga* logos, *zagi* cosmos, *zagu* caos primordial. I: *ziga* polo positivo, *zigi* polaridad, *zigu* polo negativo. U: *zuga* macrocosmos, *zugi* correspondencia, *zugu* microcosmos.
-- **Z-R**, luz, altura + vida. A: *zare* luz. E: *zere* antorcha, *zeru* fósforo. I: *ziri* aparente. U: *zuro* vela.
+- **Z-R**, luz, altura + vida. A: *zare* luz. E: *zere* antorcha. I: *ziri* aparente. U: *zuro* vela.
 - **Z-T**, órbita, altura + tiempo. A: *zata* traslación, *zati* órbita, *zatu* rotación.
 
 ## Parte 4: notas por tema
@@ -788,6 +789,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - La ciencia también va en series. Número, *noki*: *uninoki* número par, *unonoki* número impar, *itanoki* resultado de una cuenta. Luz, *zare*: *izezare* ultravioleta, *izozare* infrarrojo, *pilozare* refracción. Gas, *sigo*: *birosigo* oxígeno, *puzesigo* nitrógeno, *pozasigo* dióxido de carbono. Estrella, *zedi*: *izuzedi* estrella fugaz, *zeditoda* nebulosa, *zedivoga* supernova. Auto, *vido*: *vidozare* faro, *vidosuko* tablero del auto, *vidohuko* bocina.
 - La tecnología y el habla también van en series. Red, *kena*: *debakena* internet, *izekena* subida de archivo, *izokena* descarga. Código, *koni*: *koniprotu* bug, *konisepa* programa malicioso, *konivuso* biblioteca de código. Computadora, *kane*: *kanekopi* archivo, *kanepreti* ratón (de computadora), *kanebi* usuario. Palabra, *kuho*: *herikuho* contraseña, *vasokuho* crítica. Idea, *kime*: *itakime* propósito, *sodikime* tema, *prolakime* causa. Voz, *huko*: *herihuko* cuchicheo, *kunohuko* salida del modelo.
 - La naturaleza y los lugares también van en series. Animales por lo que recuerdan: *duheprazo* delfín, *vagopreta* avispa, *hukoprado* loro. Agua, *pilo*, y río, *deru*: *izupilo* cascada, *deruyudo* cañón (valle profundo), *derubase* desembocadura. Montaña, *podu*: *podudoya* meseta, *devipodu* lomo de burro. Rueda, *xivo*: *pemaxivo* neumático, *beduxivo* engranaje, *xivoveda* helicóptero. Auto, *vido*: *berivido* ambulancia, *namevido* taxi.
+- Las personas y la vida interior también van en series. Sentimiento, *mesi*: *izimesi* templanza, *bovamesi* impulso, *uvimesi* decepción. Vida, *biro*: *izebiro* evolución, *izobiro* decadencia, *birokahe* genoma. Dios, *luzo*: *luzokahe* Biblia, *luzodoya* altar, *luzohoxi* pecado. Persona, *bito*: *unobito* soltero, *vulobito* prometido, *prolabito* antepasado. Toda corriente de pensamiento termina en *kime*, idea: *bibekime* idealismo, *bitokime* humanismo, *hikekime* escepticismo, *gemikime* hedonismo.
 - El metabolismo va del exceso a la falta: *besunesura* obesidad, *prere* diabetes, *prero* desnutrición, *beyabeha* anemia.
 - *besusa* es corteza y cuero; la piel de la gente es *buye*.
 
@@ -906,7 +908,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 ### Filosofía
 
-- Las escuelas de K-Z siguen ejes reales. E: de la idea (*keza*) a la materia (*kezu*). I: de la certeza (*kiza*) a la falta total de sentido (*kizu*). O: del dominio de los placeres (*koza*) a la entrega a ellos (*kozu*). El seguidor de una escuela es el nombre + *-bi*: *kozebi* estoico.
+- Las escuelas de K-Z siguen ejes reales. E: de la idea (*bibekime*) a la materia (*pudokime*). I: de la certeza (*kiza*) a la falta total de sentido (*kizu*). O: del dominio de los placeres (*yidekime*) a la entrega a ellos (*gemikime*). El seguidor de una escuela es el nombre + *-bi*: *kozebi* estoico.
 - En *hiza* tesis, *hizi* síntesis, *hizu* antítesis, el centro es la síntesis.
 - La escala de los valores estoicos es la fila M-Z con O: *moza* el bien, *moze* preferible (en el estoicismo), *mozi* indiferente (en el estoicismo), *mozo* no preferible (en el estoicismo), *mozu* el mal.
 - Los ejercicios estoicos siguen el tiempo: *muza* premeditación (futuro), *muzi* atención (presente), *muzu* examen (pasado).
@@ -915,4 +917,4 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 ### Magia y mundo geek
 
 - Magia: *lozi* bruja, *loze* magia, *lozehi* hechizo, *lozevi* hechizar, *lozesu* varita mágica, *lozesi* poción. *Luzo* es dios, *odizo* paraíso, *ozido* infierno.
-- Criaturas por tamaño, desde la raíz *lonu*, monstruo: *lonuba* orco, *lonubi* ogro, *lonubu* goblin.
+- Criaturas por tamaño, desde la raíz *omaproda*, monstruo: *omabito* orco, *podubito* ogro, *omabitosu* goblin.

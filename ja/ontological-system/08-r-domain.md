@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -62,10 +62,10 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praka* 抗生物質 | *prake* におい | *praki* 手ざわり、質感 |  | *praku* かさかさいう音 |
-| **E** |  |  |  | *preko* ジャム | *preku* 音 |
-| **I** |  |  | *priki* 見た目、外見 | *priko* 色 |  |
+| **E** |  | *preke* すっぱい |  | *preko* ジャム | *preku* 音 |
+| **I** | *prika* 塩辛い |  | *priki* 見た目、外見 | *priko* 色 |  |
 | **O** |  | *proke* 焼きすぎの、煮すぎの | *proki* 影 |  |  |
-| **U** | *pruka* 辛い | *pruke* 塩辛い | *pruki* 味 | *pruko* すっぱい | *pruku* 苦い |
+| **U** | *pruka* 辛い |  | *pruki* 味 |  | *pruku* 苦い |
 
 **もっと長い単語：** *prakedori* コリアンダー、パクチー、*prakepilo* 香水、*prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prekunuso* 和声、ハーモニー、*prekunusovi* 調和させる、和音をつける、*prekuvuso* スピーカー、*prekuyule* 振動、周波数、*prekuyulevi* 振動する、*prikokuke* 色鉛筆、*prikopide* ステンドグラス、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
 
@@ -118,12 +118,12 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prava* 生存、存在 |  | *pravi* 条件、状態 |  | *pravu* 絶滅 |
-| **E** | *preva* 進化 | *preve* 改善 | *previ* 変化、変身 | *prevo* 悪化 | *prevu* 衰え、腐敗 |
-| **I** | *priva* 種（生物の） | *prive* 品種 | *privi* 生き物 | *privo* 細胞 | *privu* 遺伝子 |
-| **O** | *prova* 自然選択 | *prove* 適応 | *provi* 遺伝 | *provo* 突然変異 |  |
+| **E** |  | *preve* 改善 |  | *prevo* 悪化 |  |
+| **I** | *priva* 種（生物の） |  | *privi* 生き物 |  | *privu* 遺伝子 |
+| **O** |  | *prove* 適応 |  | *provo* 突然変異 |  |
 | **U** | *pruva* 界（生物の分類） | *pruve* 馬 | *pruvi* 生物の分類 |  | *pruvu* 亜種 |
 
-**もっと長い単語：** *previvi* 変える、*provovi* 突然変異する、*pruveki* 馬類、*pruveta* 雌馬、*pruvetu* 子馬、*pruveva* 乗馬、*pruvevupe* 騎士。
+**もっと長い単語：** *privasu* 品種、*provovi* 突然変異する、*pruveki* 馬類、*pruveta* 雌馬、*pruvetu* 子馬、*pruveva* 乗馬、*pruvevupe* 騎士。
 
 ## R-R：病気
 
@@ -221,7 +221,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prola* 根 | *prole* 菜園 | *proli* 花 | *prolo* 竹 |  |
 | **U** | *prula* ジャングル |  |  | *prulo* 種（植物の） |  |
 
-**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*prelubase* 草食動物、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*preluyodi* パンパ（草原）、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
+**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*prelubase* 草食動物、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*preluyodi* パンパ（草原）、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolabito* 先祖、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulobito* 子孫、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
 
 ## R-X：医療
 
@@ -258,12 +258,11 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praza* 超越 |  | *prazi* 存在者 | *prazo* 犬 | *prazu* 内在 |
-| **E** | *preza* 現実態（哲学） |  | *prezi* 生成、なること |  | *prezu* 可能態（哲学） |
-| **I** | *priza* 本質 |  | *prizi* 実体（哲学） | *prizo* 属性 | *prizu* 偶有性（哲学） |
-| **O** | *proza* 絶対 | *proze* 絶対的必然 | *prozi* 偶然性、偶有 |  | *prozu* 無 |
+| **I** | *priza* 本質 |  | *prizi* 実体（哲学） |  | *prizu* 偶有性（哲学） |
+| **O** |  | *proze* 絶対的必然 |  |  |  |
 | **U** | *pruza* 一者（万物の一体性） |  | *pruzi* 二元性 |  | *pruzu* 多数性 |
 
-**もっと長い単語：** *prazavi* 超越する、*prazoki* イヌ科の動物、*prazoprotu* のみ（虫）、*prazovi* ほえる（犬が）。
+**もっと長い単語：** *prazavi* 超越する、*prazisa* 現実態（哲学）、*prazisu* 可能態（哲学）、*prazoki* イヌ科の動物、*prazoprotu* のみ（虫）、*prazovi* ほえる（犬が）、*prizusi* 属性、*prozesu* 偶然性、偶有、*pruzasa* 絶対。
 
 ## Rのある反対語
 

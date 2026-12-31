@@ -1,6 +1,6 @@
 palavra,portugues,assunto,raiz,leitura_literal,english,subject,espanol,japanese
 prupi,legume,Verduras,,,"legume, vegetable",Vegetables,"legumbre, hortaliza",野菜、豆類
-loni,criatura fantástica,Religião e lendas,,,fantastic creature,Religion and legends,criatura fantástica,空想の生き物
+lezaproda,criatura fantástica,Religião e lendas,leza,espírito + animal,fantastic creature,Religion and legends,criatura fantástica,空想の生き物
 tabi,fase da vida,Vida,,,stage of life,Life,etapa de la vida,人生の段階
 sagi,estado da matéria,Estados da matéria,,,state of matter,States of matter,estado de la materia,物質の状態
 buye,pele,Corpo,,,skin,Body,piel,皮膚
@@ -935,15 +935,15 @@ tano une,quarta-feira,Calendário,,dia 3 da semana,Wednesday,Calendar,miércoles
 tano una,quinta-feira,Calendário,,dia 4 da semana,Thursday,Calendar,jueves,木曜日
 tano anu,sábado,Calendário,,dia 6 da semana,Saturday,Calendar,sábado,土曜日
 tano enu,domingo,Calendário,,dia 7 da semana,Sunday,Calendar,domingo,日曜日
-mera,esperança,Emoções,,,hope,Emotions,esperanza,希望
+mira,esperança,Emoções,,,hope,Emotions,esperanza,希望
 emifo,"surpresa, espanto",Emoções,,,"surprise, astonishment",Emotions,"sorpresa, asombro",驚き
-mire,encanto,Emoções,,,"enchantment, charm",Emotions,encanto,魅惑
+mari,encanto,Emoções,,,"enchantment, charm",Emotions,encanto,魅惑
 miri,emoção,Emoções,,,emotion,Emotions,emoción,感動、感情の動き
 erimo,saudade,Emoções,,,"longing, missing someone, nostalgia",Emotions,"nostalgia, extrañar a alguien",恋しさ、なつかしさ
 mere,preocupação,Emoções,,,worry,Emotions,preocupación,心配
 muru,solidão,Dor que vem dos outros,,,loneliness,Hurt caused by others,soledad,孤独
 emiho,mágoa,Dor que vem dos outros,,,hurt (feeling),Hurt caused by others,"herida emocional, resentimiento por un dolor",心の傷つき
-meru,"arrependimento, remorso",Emoções,,,"regret, remorse",Emotions,"arrepentimiento, remordimiento",後悔
+muri,"arrependimento, remorso",Emoções,,,"regret, remorse",Emotions,"arrepentimiento, remordimiento",後悔
 kaha,"romance, o livro",Escrita e estudo,,,novel,Writing and study,novela (el libro),小説
 kezidumo,capítulo,Escrita e estudo,kezi,história + quarto,chapter,Writing and study,capítulo,章
 kahi,poema,Escrita e estudo,,,poem,Writing and study,poema,詩
@@ -1052,40 +1052,40 @@ dili,"lugar, local",Lugar,,,place,Place,"lugar, sitio",場所
 debosu,canto,Lugar,debo,esquina + objeto pequeno,corner,Place,rincón,すみ
 dilu,ponto exato,Lugar,,,exact point,Place,punto exacto,正確な地点
 gava,revolução,Processo,,,revolution,Process,revolución,革命
-gave,desenvolvimento,Processo,,,development,Process,desarrollo,発展
+gavisa,desenvolvimento,Processo,gavi,processo + objeto grande,development,Process,desarrollo,発展
 gavi,processo,Processo,,,process,Process,proceso,過程
-gavo,"etapa, fase",Processo,,,"stage, phase",Process,"etapa, fase",段階
+gavisu,"etapa, fase",Processo,gavi,processo + objeto pequeno,"stage, phase",Process,"etapa, fase",段階
 gavu,passo de um processo,Processo,,,step (of a process),Process,paso (de un proceso),手順（一つの）
-geva,atividade,Processo,,,activity,Process,actividad,活動
+givisi,atividade,Processo,givi,ato + coisa,activity,Process,actividad,活動
 geve,operação,Processo,,,operation,Process,operación,操作
-gevi,movimento,Processo,,,movement,Process,movimiento,運動、動き
+bovisi,movimento,Processo,bovi,andar + coisa,movement,Process,movimiento,運動、動き
 gevo,função,Processo,,,function,Process,función,働き、機能
-gevu,gesto,Processo,,,gesture,Process,gesto,身ぶり
+busohuko,gesto,Processo,buso,mão + voz,gesture,Process,gesto,身ぶり
 giva,criação,Processo,,,creation,Process,creación,創造
-give,produção,Processo,,,production,Process,producción,生産
+givasa,produção,Processo,giva,criação + objeto grande,production,Process,producción,生産
 givi,ato,Processo,,,act,Process,acto,行為
-givo,uso,Processo,,,use,Process,uso,使用
+gevosi,uso,Processo,gevo,função + coisa,use,Process,uso,使用
 givu,desgaste,Processo,,,wear,Process,desgaste,消耗
-gova,impacto,Processo,,,impact,Process,impacto,衝撃、インパクト
+govosa,impacto,Processo,govo,reação + objeto grande,impact,Process,impacto,衝撃、インパクト
 gove,influência,Processo,,,influence,Process,influencia,影響
-govi,efeito,Processo,,,effect,Process,efecto,結果、効果
+govosi,efeito,Processo,govo,reação + coisa,effect,Process,efecto,結果、効果
 govo,reação,Processo,,,reaction,Process,reacción,反応
-govu,vestígio,Processo,,,"vestige, trace",Process,vestigio,名残、痕跡
+tenibise,vestígio,Processo,teni,passado + pé,"vestige, trace",Process,vestigio,名残、痕跡
 guva,missão,Processo,,,mission,Process,misión,使命
-guve,campanha,Processo,,,campaign,Process,campaña,キャンペーン
+guvasa,campanha,Processo,guva,missão + objeto grande,campaign,Process,campaña,キャンペーン
 vohe,experiência,Trabalho,,,experience,Work,experiencia,経験
-guvo,tentativa,Processo,,,attempt,Process,intento,試み
+guvasu,tentativa,Processo,guva,missão + objeto pequeno,attempt,Process,intento,試み
 guvu,falha,Processo,,,"failure, fault",Process,falla,失敗、不具合
 maga,paixão,Impulsos,,,passion,Drives,pasión,情熱
-mage,prazer,Impulsos,,,pleasure,Drives,placer,喜び、快楽
+mego,prazer,Impulsos,,,pleasure,Drives,placer,喜び、快楽
 magi,desejo,Impulsos,,,desire,Drives,deseo,欲望
 magu,"gosto, preferência",Impulsos,,,"liking, preference",Drives,"gusto, preferencia",好み
 epibo,fome,Impulsos,,,hunger,Drives,hambre,空腹
 esibo,sede,Impulsos,,,thirst,Drives,sed,のどの渇き
-megi,necessidade,Impulsos,,,necessity,Drives,necesidad,必要
-megu,enjoo,Impulsos,,,nausea,Drives,náusea,吐き気
+mugi,necessidade,Impulsos,,,necessity,Drives,necesidad,必要
+bodamesi,enjoo,Impulsos,boda,estômago + sentimento,nausea,Drives,náusea,吐き気
 miga,ambição,Impulsos,,,ambition,Drives,ambición,野心
-mige,interesse,Impulsos,,,interest,Drives,interés,関心、興味
+migu,interesse,Impulsos,,,interest,Drives,interés,関心、興味
 migi,vontade,Impulsos,,,will,Drives,voluntad,意志
 emilo,ciúme,Dor que vem dos outros,,,jealousy,Hurt caused by others,celos,嫉妬
 enimo,inveja,Dor que vem dos outros,,,envy,Hurt caused by others,envidia,うらやみ
@@ -1124,19 +1124,19 @@ haru,realidade,Verdade,,,reality,Truth,realidad,現実
 here,fato,Verdade,,,fact,Truth,hecho,事実
 huri,caso,Verdade,,,case,Truth,caso,事例、件
 hero,boato,Verdade,,,rumor,Truth,rumor,うわさ
-heru,engano,Verdade,,,"misunderstanding, mistaken belief",Truth,"equivocación, malentendido",思い違い
+hurusu,engano,Verdade,huru,fraude + objeto pequeno,"misunderstanding, mistaken belief",Truth,"equivocación, malentendido",思い違い
 hira,"prova, de um fato",Verdade,,,proof,Truth,prueba (de un hecho),証拠（決定的な）
-hire,evidência,Verdade,,,evidence,Truth,evidencia,根拠
+hirasi,evidência,Verdade,hira,prova + coisa,evidence,Truth,evidencia,根拠
 hiri,argumento,Verdade,,,argument,Truth,argumento,論拠、議論
-hiro,"indício, pista",Verdade,,,clue,Truth,"indicio, pista",手がかり
+heresu,"indício, pista",Verdade,here,fato + objeto pequeno,clue,Truth,"indicio, pista",手がかり
 hiru,palpite,Verdade,,,"guess, hunch",Truth,"corazonada, conjetura",当て推量
 hore,precisão,Verdade,,,precision,Truth,precisión,正確さ
-hori,resultado,Verdade,,,result,Truth,resultado,結果
+itasi,resultado,Verdade,ita,fim + coisa,result,Truth,resultado,結果
 horo,deslize,Verdade,,,slip,Truth,desliz,うっかりミス
 hura,revelação,Verdade,,,revelation,Truth,revelación,啓示、暴露
-hure,confissão,Verdade,,,confession,Truth,confesión,告白、白状
+hoxihuko,confissão,Verdade,hoxi,crime + voz,confession,Truth,confesión,告白、白状
 heri,segredo,Verdade,,,secret,Truth,secreto,秘密
-huro,disfarce,Verdade,,,disguise,Truth,disfraz (engaño),変装、見せかけ
+herivibe,disfarce,Verdade,heri,segredo + roupa,disguise,Truth,disfraz (engaño),変装、見せかけ
 huru,fraude,Verdade,,,fraud,Truth,fraude,詐欺、不正
 mava,"poder, o poder",Poder,,,power,Power,poder (el poder),権力
 mobahuko,autoridade,Poder,moba,governante + voz,authority,Power,autoridad,権威
@@ -1535,21 +1535,21 @@ akehi,conhecimento,Mente,ake,informação do saber,knowledge,Mind,conocimiento,�
 leze,panteão,O sagrado,,,pantheon,The sacred,panteón,神々（パンテオン）
 leno,oração,Religião e lendas,,,prayer,Religion and legends,oración (religiosa),祈り
 luzo,"deus, deusa",O sagrado,,,"god, goddess",The sacred,"dios, diosa",神
-lazo,divindade,O sagrado,,,deity,The sacred,divinidad,神性、神格
+luzosu,divindade,O sagrado,luzo,deus + objeto pequeno,deity,The sacred,divinidad,神性、神格
 lezu,milagre,O sagrado,,,miracle,The sacred,milagro,奇跡
-lezi,fé,O sagrado,,,faith,The sacred,fe,信仰
+ahuluzo,fé,O sagrado,ahu,acreditar + deus,faith,The sacred,fe,信仰
 laze,"templo, igreja",O sagrado,,,"temple, church",The sacred,"templo, iglesia",寺院、教会
 leza,"espírito, alma",O sagrado,,,"spirit, soul",The sacred,"espíritu, alma",霊、魂
 liza,comunidade de fé,O sagrado,,,faith community,The sacred,comunidad de fe,教会（信者の集まり）
-lize,rito,O sagrado,,,rite,The sacred,rito,儀式（宗教の）
+luzogemi,rito,O sagrado,luzo,deus + festa,rite,The sacred,rito,儀式（宗教の）
 lizi,o sagrado,O sagrado,,,the sacred,The sacred,lo sagrado,聖なるもの
-lizo,altar,O sagrado,,,altar,The sacred,altar,祭壇
+luzodoya,altar,O sagrado,luzo,deus + mesa,altar,The sacred,altar,祭壇
 lizu,"sacerdote, sacerdotisa, padre, bispo",O sagrado,,,"priest, priestess",The sacred,"sacerdote, sacerdotisa, padre, obispo",司祭、聖職者
 lozi,"bruxa, bruxo",O sagrado,,,witch,The sacred,"bruja, brujo",魔女
 loze,"magia, bruxaria",O sagrado,,,"magic, witchcraft",The sacred,"magia, brujería",魔法
 lazi,tradição,O sagrado,,,tradition,The sacred,tradición,伝統
 lozo,amuleto,O sagrado,,,amulet,The sacred,amuleto,お守り
-lozu,ancestral,O sagrado,,,ancestor (revered),The sacred,ancestro,ご先祖さま
+tenibola,ancestral,O sagrado,teni,passado + família,ancestor (revered),The sacred,ancestro,ご先祖さま
 luzi,luto,O sagrado,,,mourning,The sacred,"luto, duelo",喪、悲しみに服すこと
 lezo,túmulo,O sagrado,,,"tomb, grave",The sacred,tumba,墓
 luzu,fantasma,O sagrado,,,ghost,The sacred,fantasma,おばけ、幽霊
@@ -1574,7 +1574,7 @@ vimo,trabalho,Trabalho,,,"work, job",Work,trabajo,仕事
 vumi,"profissão, ofício",Trabalho,,,"profession, trade",Work,"profesión, oficio",職業
 vami,"trabalhador, peão",Trabalho,,,"worker, pawn",Work,"trabajador, peón",働く人、労働者
 vume,"equipe, time",Trabalho,,,team,Work,equipo,チーム
-lumo,ajuda,Laços,,,help,Bonds,ayuda,助け
+evisi,ajuda,Laços,evi,ajudar + coisa,help,Bonds,ayuda,助け
 vimi,serviço,Trabalho,,,service,Work,servicio,サービス
 vemo,ajudante,Trabalho,,,helper,Work,ayudante,手伝い、助手
 vomo,turma,Trabalho,,,"crew, class",Work,cuadrilla,一団、クラス
@@ -1610,7 +1610,7 @@ himi,julgamento,Julgamento,,,"trial, judgment",Judgment,juicio,裁判
 hamo,tribunal,Julgamento,,,court,Judgment,tribunal,裁判所
 himu,juiz,Julgamento,,,judge,Judgment,juez,判事
 home,multa,Julgamento,,,fine (penalty),Judgment,multa,罰金
-homibi,acusador,Julgamento,homi,acusar + pessoa,accuser,Judgment,acusador,告発者
+boxuhoxibi,acusador,Julgamento,boxu,dedo + crime + pessoa,accuser,Judgment,acusador,告発者
 huma,tortura,Julgamento,,,torture,Judgment,tortura,拷問
 humi,castigo,Julgamento,,,punishment,Judgment,castigo,罰
 homa,prisão,Julgamento,,,prison,Judgment,"prisión, cárcel",刑務所
@@ -1813,7 +1813,7 @@ lizisi,cruz,O sagrado,lizi,objeto de o sagrado,cross,The sacred,cruz,十字架
 bisedi,pegada,Corpo,bise,lugar de pé,footprint,Body,huella,足あと
 duru,poça,Águas,,,puddle,Waters,charco,水たまり
 erimori,alecrim,Ingredientes,erimo,vida de saudade,rosemary,Ingredients,romero,ローズマリー
-dazo,prateleira,"Encontro, pares",,,shelf,Pairs of actions,estante,棚
+dipodoya,prateleira,"Encontro, pares",dipo,muro + mesa,shelf,Pairs of actions,estante,棚
 oxido vela,corda arrebentada,Expressão,,corda quebrada,broken string,Expressions,cuerda rota,切れた弦
 atuti,véspera,"Ação e relação, tempo",atu,momento de antes,eve (the day before),"Action and relation, time",víspera,前日、前夜
 tedo proli,flor de geada,Expressão,,flor de geada,frost flower,Expressions,flor de escarcha,霜の花
@@ -2163,12 +2163,12 @@ bigi,"temperamento, jeito de ser",Temperamento,,,temperament,Temperament,"temper
 tevo,trégua,Acontecimentos,,,truce,Happenings,tregua,休戦、一休み
 tiva,oportunidade,Acontecimentos,,,opportunity,Happenings,oportunidad,機会、チャンス
 obire,alívio,Acontecimentos,,,relief,Happenings,alivio,安堵
-tahe,"acontecimento, evento",Acaso,,,event,Chance,"suceso, evento",出来事
-tive,mudança,Acontecimentos,,,change,Happenings,cambio,変化
+tuhi,"acontecimento, evento",Acaso,,,event,Chance,"suceso, evento",出来事
+tuva,mudança,Acontecimentos,,,change,Happenings,cambio,変化
 tivi,situação,Acontecimentos,,,situation,Happenings,situación,状況
 teve,desafio,Acontecimentos,,,challenge,Happenings,desafío,挑戦、課題
 deyo,acidente,Desastres,,,accident,Disasters,accidente,事故
-tivo,obstáculo,Acontecimentos,,,obstacle,Happenings,obstáculo,障害、妨げ
+davepudo,obstáculo,Acontecimentos,dave,caminho + pedra,obstacle,Happenings,obstáculo,障害、妨げ
 tivu,crise,Acontecimentos,,,crisis,Happenings,crisis,危機
 pranera,melancia,Colheita,prane,,watermelon,Harvest,sandía,すいか
 paha,"manga, a fruta",Colheita,,,mango,Harvest,mango,マンゴー
@@ -2215,9 +2215,9 @@ dela,lado,Lugar,,,side,Place,lado,側面
 bafodela,"verso, a parte de trás",Lugar,bafo,costas + lado,back (reverse side),Place,"reverso, la parte de atrás",裏
 laxuvi,apostar,Ações de disputa,laxu,aposta + ação,to bet,Actions of contest,apostar,賭ける
 vimokapovi,planejar,Trabalho,vimo,trabalho + mapa + ação,to plan,Work,"planear, planificar",計画する、企画する
-govavi,bater,"Ação e relação, ritmo",gova,ação de impacto,"to beat, to hit","Action and relation, rhythm","golpear, pegar",打つ、ぶつかる
+govavi,bater,"Ação e relação, ritmo",,,"to beat, to hit","Action and relation, rhythm","golpear, pegar",打つ、ぶつかる
 boxuvi,coçar,Ações do corpo,boxu,ação de dedo,to scratch an itch,Actions of the body,rascar,かゆいところをかく
-hurovi,fingir,Verdade,huro,vestir o disfarce,to pretend,Truth,fingir,ふりをする、装う
+kovuvi,fingir,Verdade,kovu,teatro + ação,to pretend,Truth,fingir,ふりをする、装う
 bovevo,quicar,Ações do corpo,bove,ação de pular,to bounce,Actions of the body,rebotar,はずむ
 sifara,cisne,Bichos do mato,sifa,grande vida de branco,swan,Wild animals,cisne,白鳥
 vodipabe,mastro,Expressão,vodi,barco + madeira,mast,Expressions,mástil,マスト、帆柱
@@ -2255,7 +2255,7 @@ bevari,andorinha,Bichos do mato,beva,vida de voar,swallow (bird),Wild animals,go
 daro alisu,lua cheia,Expressão,,lua cheia,full moon,Expressions,luna llena,満月
 lapa,"trato, modo de tratar os outros",Convivência,,,treatment (of others),Living together,trato (modo de tratar a los demás),人への接し方
 lifa,gancho,Casa,,,hook,House,gancho,フック、かぎ
-zeru,fósforo,"Encontro, pares",,,match (for fire),Pairs of actions,fósforo,マッチ
+pabepogi,fósforo,"Encontro, pares",pabe,madeira + fogo,match (for fire),Pairs of actions,fósforo,マッチ
 dosaso,escada em caracol,Casa,dosa,objeto de escada,spiral staircase,House,escalera de caracol,らせん階段
 prisovaho,bule,Objetos,priso,café + garrafa,teapot,Objects,tetera,ティーポット、急須
 dureru,camomila,Plantas,dure,pequena vida de sol,chamomile,Plants,manzanilla,カモミール
@@ -2288,7 +2288,7 @@ opeso,bolha,"Ação e relação, relação",ope,objeto de virar,bubble,"Action a
 bepe,corcova,Corpo,,,hump,Body,joroba,こぶ（背中の）
 disoproda,"caracol, caramujo",Bichos do mato,diso,casa + animal,snail,Wild animals,caracol,かたつむり
 teludave,calha,Construção,telu,chuva + caminho,gutter,Construction,canaleta,雨どい
-lefi,fita,"Ação e relação, ligação",,,"ribbon, tape","Action and relation, linking",cinta,リボン、テープ
+vonivela,fita,"Ação e relação, ligação",voni,tecido + corda,"ribbon, tape","Action and relation, linking",cinta,リボン、テープ
 hukoplilgi,resmungar,Ações do corpo,huko,voz + reclamar,to grumble,Actions of the body,refunfuñar,ぶつぶつ言う
 kagasi,toca-discos,Publicação,kaga,objeto de coleção,record player,Publishing,tocadiscos,レコードプレーヤー
 boxusu,"dedo mindinho, mindinho",Corpo,boxu,pequeno objeto de dedo,"little finger, pinky",Body,"dedo meñique, meñique",小指
@@ -2352,10 +2352,10 @@ muli,protesto,Política,,,protest,Politics,protesta,抗議
 emokiso,petição,Política,emo,pedir + carta,petition,Politics,petición,嘆願書
 masi,humor,Sentimentos,,,"mood, humor",Feelings,"humor, estado de ánimo",気分、機嫌
 mesi,sentimento,Sentimentos,,,feeling,Feelings,sentimiento,感情、気持ち
-muro,decepção,Dor que vem dos outros,,,disappointment,Hurt caused by others,decepción,失望
+uvimesi,decepção,Dor que vem dos outros,uvi,quebrar + sentimento,disappointment,Hurt caused by others,decepción,失望
 misi,sensação,Sentimentos,,,sensation,Feelings,sensación,感覚
-miso,incômodo,Sentimentos,,,"nuisance, bother",Feelings,molestia,不快、迷惑
-mosi,tensão,Sentimentos,,,tension,Feelings,tensión,緊張
+misisu,incômodo,Sentimentos,misi,sensação + objeto pequeno,"nuisance, bother",Feelings,molestia,不快、迷惑
+mososi,tensão,Sentimentos,moso,ansiedade + coisa,tension,Feelings,tensión,緊張
 moso,ansiedade,Sentimentos,,,anxiety,Feelings,ansiedad,不安
 hafa,certamente,Probabilidade e destaque,,,"surely, certainly",Probability and emphasis,ciertamente,きっと、確かに
 hafi,"possivelmente, possível",Probabilidade e destaque,,,"possibly, possible",Probability and emphasis,"posiblemente, posible",もしかすると、ありうる
@@ -2447,7 +2447,7 @@ keyivoma,doutor,Saberes,keyi,ciência + chefe,doctor (PhD),Fields of knowledge,d
 kode,especialista,Saberes,,,"specialist, expert",Fields of knowledge,"especialista, experto",専門家
 dakobi,estudante,Saberes,dako,escola + pessoa,"student, college student",Fields of knowledge,estudiante,学生、生徒
 kodo,iniciante,Saberes,,,beginner,Fields of knowledge,"principiante, aprendiz inicial",初心者
-keyubi,leigo,Saberes,keyu,ignorância + pessoa,layperson,Fields of knowledge,"lego, no experto",素人
+devibito,leigo,Saberes,devi,rua + pessoa,layperson,Fields of knowledge,"lego, no experto",素人
 kapo,mapa,Papéis,,,map,Papers,mapa,地図
 kaga,coleção,Publicação,,,collection,Publishing,colección,コレクション、全集
 koyo,edição,Publicação,,,edition,Publishing,edición,版
@@ -2527,14 +2527,14 @@ pupa,pedaço,Pedaços e montes,,,piece,Pieces and heaps,pedazo,一つ、一片
 pani,fragmento,Pedaços e montes,,,fragment,Pieces and heaps,fragmento,破片、かけら
 peno,migalha,Pedaços e montes,,,crumb,Pieces and heaps,migaja,パンくず
 pano,"pó, poeira",Pedaços e montes,,,"dust, powder",Pieces and heaps,polvo,ほこり、粉
-file,semelhança,Comparação,,,similarity,Comparison,semejanza,類似
+filisi,semelhança,Comparação,fili,comparação + coisa,similarity,Comparison,semejanza,類似
 fili,comparação,Comparação,,,comparison,Comparison,comparación,比較
-filo,contraste,Comparação,,,contrast,Comparison,contraste,対照、対比
+upipriko,contraste,Comparação,upi,contra + cor,contrast,Comparison,contraste,対照、対比
 filu,contradição,Comparação,,,contradiction,Comparison,contradicción,矛盾
 fika,classe,Classificação,,,class,Classification,clase (categoría),クラス、級
-fike,categoria,Classificação,,,category,Classification,categoría,カテゴリー
+fikasi,categoria,Classificação,fika,classe + coisa,category,Classification,categoría,カテゴリー
 fiki,tipo,Classificação,,,"type, kind",Classification,tipo,種類
-fiko,versão,Classificação,,,version,Classification,versión,型、バージョン
+fikisu,versão,Classificação,fiki,tipo + objeto pequeno,version,Classification,versión,型、バージョン
 fiku,amostra,Classificação,,,sample,Classification,muestra,見本
 dama,palácio,Moradia,,,palace,Housing,palacio,宮殿
 domi,castelo,Moradia,,,castle,Housing,castillo,城
@@ -2562,24 +2562,24 @@ dagi,quadra,Lugares de esporte,,,court (sports),Sports venues,cancha,コート�
 gubediso,academia de ginástica,Lugares de esporte,gube,esporte + casa,gym,Sports venues,gimnasio (de pesas),ジム
 dage,piscina,Lugares de esporte,,,swimming pool,Sports venues,piscina,プール
 lami,"relação, vínculo",Laços,,,"bond, relation",Bonds,"relación, vínculo",つながり、関係
-lema,apoio,Laços,,,support,Bonds,apoyo,支え、支援
-lemi,interação,Laços,,,interaction,Bonds,interacción,交流、やりとり
-lemu,boicote,Laços,,,boycott,Bonds,boicot,ボイコット
+bevisi,apoio,Laços,bevi,segurar + coisa,support,Bonds,apoyo,支え、支援
+lamisi,interação,Laços,lami,relação + coisa,interaction,Bonds,interacción,交流、やりとり
+usodopu,boicote,Laços,uso,cortar + mercado,boycott,Bonds,boicot,ボイコット
 lima,respeito,Laços,,,respect,Bonds,respeto,尊敬、敬意
-lime,consideração,Laços,,,consideration,Bonds,consideración,思いやり、配慮
+limasi,consideração,Laços,lima,respeito + coisa,consideration,Bonds,consideración,思いやり、配慮
 limi,atitude,Laços,,,attitude,Bonds,actitud,態度
 limu,humilhação,Laços,,,humiliation,Bonds,humillación,屈辱
-loma,beijo,Laços,,,kiss,Bonds,beso,キス
+luma,beijo,Laços,,,kiss,Bonds,beso,キス
 lome,carinho,Laços,,,"affection, tenderness",Bonds,cariño,愛情、優しさ
-lomi,contato,Laços,,,contact,Bonds,contacto,接触
+ufrisi,contato,Laços,ufri,tocar + coisa,contact,Bonds,contacto,接触
 lomo,cutucão,Laços,,,"nudge, poke",Bonds,"codazo, toque",つつくこと
-lomu,tapa,Laços,,,slap,Bonds,"cachetada, bofetada",平手打ち
+lomosa,tapa,Laços,lomo,cutucão + objeto grande,slap,Bonds,"cachetada, bofetada",平手打ち
 laka,introdução,Contexto,,,introduction,Context,introducción,導入、序論
 laki,contexto,Contexto,,,context,Context,contexto,文脈
 laku,conclusão,Contexto,,,conclusion,Context,conclusión,結論
-leka,perspectiva,Contexto,,,perspective,Context,perspectiva,視点、見方
+bosidave,perspectiva,Contexto,bosi,olho + caminho,perspective,Context,perspectiva,視点、見方
 leke,abordagem,Contexto,,,approach,Context,enfoque (manera de tratar),取り組み方
-leki,aspecto,Contexto,,,aspect,Context,aspecto,側面（物事の）
+lakisu,aspecto,Contexto,laki,contexto + objeto pequeno,aspect,Context,aspecto,側面（物事の）
 leko,foco,Contexto,,,focus,Context,foco,焦点
 xava,progresso,Deslocamento,,,progress,Displacement,progreso,前進、進歩
 xavi,deslocamento,Deslocamento,,,displacement,Displacement,desplazamiento,移動
@@ -2634,15 +2634,15 @@ laxu,aposta,Competição,,,bet,Competition,apuesta,賭け
 prava,existência,Existência,,,existence,Existence,existencia,生存、存在
 pravi,condição,Existência,,,condition,Existence,condición,条件、状態
 pravu,extinção,Existência,,,extinction,Existence,extinción,絶滅
-preva,evolução,Existência,,,evolution,Existence,evolución,進化
+izebiro,evolução,Existência,ize,subir + vida,evolution,Existence,evolución,進化
 preve,melhoria,Existência,,,improvement,Existence,mejora,改善
-previ,transformação,Existência,,,transformation,Existence,transformación,変化、変身
+tuvasa,transformação,Existência,tuva,mudança + objeto grande,transformation,Existence,transformación,変化、変身
 prevo,piora,Existência,,,worsening,Existence,empeoramiento,悪化
-prevu,decadência,Existência,,,"decay, decline",Existence,decadencia,衰え、腐敗
+izobiro,decadência,Existência,izo,descer + vida,"decay, decline",Existence,decadencia,衰え、腐敗
 priva,espécie,Existência,,,species,Existence,especie,種（生物の）
-prive,raça,Existência,,,"breed, race",Existence,raza,品種
+privasu,raça,Existência,priva,espécie + objeto pequeno,"breed, race",Existence,raza,品種
 privi,criatura,Existência,,,creature,Existence,criatura,生き物
-privo,célula,Existência,,,cell (biology),Existence,célula,細胞
+birovuso,célula,Existência,biro,vida + caixa,cell (biology),Existence,célula,細胞
 privu,gene,Existência,,,gene,Existence,gen,遺伝子
 deyesa,resgate,Desastres,deye,socorro + objeto grande,rescue,Disasters,rescate,救助
 deye,socorro,Desastres,,,"aid, first aid",Disasters,"socorro, auxilio",手当て、救援
@@ -2666,7 +2666,7 @@ pruma,droga,Guloseimas e vícios,,,drug,Treats and vices,droga,麻薬
 pogipilo,álcool,Guloseimas e vícios,pogi,fogo + água,alcohol,Treats and vices,alcohol,アルコール、酒
 prumi,vício,Guloseimas e vícios,,,"addiction, vice",Treats and vices,"vicio, adicción",依存、悪い癖
 pozakopi,cigarro,Guloseimas e vícios,poza,fumaça + papel,cigarette,Treats and vices,cigarrillo,たばこ
-lire,gravidez,Reprodução,,,pregnancy,Reproduction,embarazo,妊娠
+balebife,gravidez,Reprodução,bale,mãe + barriga,pregnancy,Reproduction,embarazo,妊娠
 liri,sexo,Reprodução,,,sex,Reproduction,sexo,性行為
 voga,bomba,Militar,,,bomb,Military,bomba,爆弾
 vagosa,canhão,Militar,vago,arma + objeto grande,cannon,Military,cañón (arma),大砲
@@ -2700,7 +2700,7 @@ yulevosu,micro-ondas,Aparelhos,yule,onda + máquina,microwave,Devices,microondas
 vaku,liquidificador,Aparelhos,,,blender,Devices,licuadora,ミキサー
 bima,mérito,Valores,,,merit,Values,mérito,功績
 bemo,moral,Valores,,,morals,Values,moral,道徳
-line,pecado,Religião e lendas,,,sin,Religion and legends,pecado,罪（宗教の）
+luzohoxi,pecado,Religião e lendas,luzo,deus + crime,sin,Religion and legends,pecado,罪（宗教の）
 aini,obter,Ação abstrata,,,to obtain,Abstract action,"obtener, conseguir",手に入れる、得る
 inia,deixar escapar,Ação abstrata,,,to let slip away,Abstract action,dejar escapar,逃す（機会を）
 aihu,informar,Ação abstrata,,,to inform,Abstract action,informar,知らせる
@@ -2736,8 +2736,8 @@ mabohukovi,representar,Governo,mabo,povo + voz + ação,to represent,Government,
 bibesekivi,imaginar,Mente,bibe,mente + desenho + ação,to imagine,Mind,imaginar,想像する
 kesevi,discutir,Documentos,kese,,to discuss,Documents,"discutir, debatir",討論する、話し合う
 kemotivi,observar,Mente,kemo,perceber + momento + ação,to observe,Mind,observar,観察する
-previvi,transformar,Existência,previ,,to transform,Existence,transformar,変える、変身させる
-gavevi,desenvolver,Processo,gave,,to develop,Process,desarrollar,発展させる、開発する
+tuvasavi,transformar,Existência,tuva,mudança + objeto grande + ação,to transform,Existence,transformar,変える、変身させる
+gavisavi,desenvolver,Processo,gavi,processo + objeto grande + ação,to develop,Process,desarrollar,発展させる、開発する
 gakivi,organizar,Execução,gaki,,to organize,Performance of tasks,organizar,組織する、準備する
 gukavi,executar,Execução,guka,execução + ação,to execute,Performance of tasks,ejecutar,実行する
 gakuvi,revisar,Execução,gaku,,"to review, to revise",Performance of tasks,revisar,見直す、復習する
@@ -2746,9 +2746,9 @@ gekovi,verificar,Execução,geko,,"to verify, to check",Performance of tasks,ver
 gunasuvi,ensaiar,Apresentações,guna,espetáculo + objeto pequeno + ação,to rehearse,Shows,ensayar,リハーサルをする
 kagivi,publicar,Publicação,kagi,,to publish,Publishing,publicar,出版する、公開する
 kusivi,registrar,Documentos,kusi,,to register,Documents,registrar,登録する、記録する
-moya,devanear,Ações do interior,,,to daydream,Inner actions,soñar despierto,空想にふける
+mayavi,devanear,Ações do interior,maya,devaneio + ação,to daydream,Inner actions,soñar despierto,空想にふける
 moyo,olhar para dentro de si,Ações do interior,,,to look within,Inner actions,mirar dentro de sí,自分の内を見つめる
-moyu,entrar em transe,Ações do interior,,,to enter a trance,Inner actions,entrar en trance,トランス状態に入る
+mayuvi,entrar em transe,Ações do interior,mayu,transe + ação,to enter a trance,Inner actions,entrar en trance,トランス状態に入る
 pifa,encharcar,Molhar e secar,,,to drench,Wetting and drying,empapar,ずぶぬれにする
 pifi,umedecer,Molhar e secar,,,to dampen,Wetting and drying,humedecer,湿らせる
 pifu,ressecar,Molhar e secar,,,to parch,Wetting and drying,resecar,からからに乾かす
@@ -2760,8 +2760,8 @@ laxivi,"concorrer, participar de concurso, disputar vaga, fazer prova de concurs
 loxo,sortear,Ações de disputa,,,"to draw lots, to raffle",Actions of contest,sortear,くじを引く、抽選する
 lote,ficar hospedado,Ações de visita,,,to stay as a guest,Actions of visiting,hospedarse,泊まる、滞在する
 lutu,"passar rapidamente, dar uma passada",Ações de visita,,,to drop by,Actions of visiting,"pasar rápidamente, hacer una visita breve",立ち寄る
-hona,declarar,Ações,,,to declare,Actions,declarar,宣言する
-honi,expressar,Ações,,,to express,Actions,expresar,表現する
+hukovi,declarar,Ações,huko,voz + ação,to declare,Actions,declarar,宣言する
+mesivi,expressar,Ações,mesi,sentimento + ação,to express,Actions,expresar,表現する
 hono,mencionar,Ações,,,to mention,Actions,mencionar,言及する
 henevi,recomendar,Declarações,hene,,to recommend,Statements,recomendar,勧める、推薦する
 hinavi,avaliar,Declarações,hina,avaliação + ação,to evaluate,Statements,evaluar,評価する
@@ -2905,14 +2905,14 @@ bibetoli,trauma,Medicina,bibe,mente + relâmpago,trauma,Medicine,trauma,心の�
 buki,estado mental,Medicina,,,mental state,Medicine,estado mental,心の状態
 bibenesu,estresse,Medicina,bibe,mente + peso,stress,Medicine,estrés,ストレス
 lasa,casado,Estado civil e linhagem,,,married,Marital status and lineage,casado,既婚の
-lase,noivo,Estado civil e linhagem,,,"fiancé, fiancée",Marital status and lineage,"prometido, novio (comprometido)",婚約者
+vulobito,noivo,Estado civil e linhagem,vulo,anel + pessoa,"fiancé, fiancée",Marital status and lineage,"prometido, novio (comprometido)",婚約者
 lasi,estado civil,Estado civil e linhagem,,,marital status,Marital status and lineage,estado civil,婚姻状況
-laso,solteiro,Estado civil e linhagem,,,"single, unmarried",Marital status and lineage,soltero,独身の
+unobito,solteiro,Estado civil e linhagem,uno,um + pessoa,"single, unmarried",Marital status and lineage,soltero,独身の
 lasu,viúvo,Estado civil e linhagem,,,"widowed, widow, widower",Marital status and lineage,viudo,配偶者を亡くした人
-lesa,antepassado,Estado civil e linhagem,,,ancestor,Marital status and lineage,antepasado,先祖
-lesi,parente,Estado civil e linhagem,,,relative (family),Marital status and lineage,pariente,親戚
+prolabito,antepassado,Estado civil e linhagem,prola,raiz + pessoa,ancestor,Marital status and lineage,antepasado,先祖
+bolabi,parente,Estado civil e linhagem,bola,família + pessoa,relative (family),Marital status and lineage,pariente,親戚
 leso,herdeiro,Estado civil e linhagem,,,heir,Marital status and lineage,heredero,相続人
-lesu,descendente,Estado civil e linhagem,,,descendant,Marital status and lineage,descendiente,子孫
+prulobito,descendente,Estado civil e linhagem,prulo,semente + pessoa,descendant,Marital status and lineage,descendiente,子孫
 kapa,diploma,Papéis,,,diploma,Papers,diploma,卒業証書、学位記
 ikekopi,certificado,Papéis,ike,aprender + papel,certificate,Papers,certificado,証明書、修了証
 kapi,currículo,Papéis,,,"résumé, CV",Papers,currículum,履歴書
@@ -2979,21 +2979,21 @@ vemivoma,empresário,Funções,vemi,empresa + chefe,"businessperson, entrepreneu
 vifi,corretor,Funções,,,"broker, agent",Job roles,corredor (agente),仲介人
 vifu,ambulante,Funções,,,street vendor,Job roles,vendedor ambulante,露天商
 lana,anjo,Religião e lendas,,,angel,Religion and legends,ángel,天使
-lane,profeta,Religião e lendas,,,prophet,Religion and legends,profeta,預言者
-lano,demônio,Religião e lendas,,,demon,Religion and legends,demonio,悪魔（悪霊）
+texabito,profeta,Religião e lendas,texa,futuro + pessoa,prophet,Religion and legends,profeta,預言者
+pogileza,demônio,Religião e lendas,pogi,fogo + espírito,demon,Religion and legends,demonio,悪魔（悪霊）
 lanu,diabo,Religião e lendas,,,devil,Religion and legends,diablo,魔王、サタン
-lena,Bíblia,Religião e lendas,,,Bible,Religion and legends,Biblia,聖書
+luzokahe,Bíblia,Religião e lendas,luzo,deus + livro,Bible,Religion and legends,Biblia,聖書
 lene,evangelho,Religião e lendas,,,gospel,Religion and legends,evangelio,福音
-leni,sermão,Religião e lendas,,,sermon,Religion and legends,sermón,説教
-lenu,heresia,Religião e lendas,,,heresy,Religion and legends,herejía,異端
+luzohuko,sermão,Religião e lendas,luzo,deus + voz,sermon,Religion and legends,sermón,説教
+upilaze,heresia,Religião e lendas,upi,contra + templo,heresy,Religion and legends,herejía,異端
 lina,teologia,Religião e lendas,,,theology,Religion and legends,teología,神学
 lini,religião,Religião e lendas,,,religion,Religion and legends,religión,宗教
-lino,doutrina,Religião e lendas,,,doctrine,Religion and legends,doctrina,教義
+lazekera,doutrina,Religião e lendas,laze,templo + regra,doctrine,Religion and legends,doctrina,教義
 linu,seita,Religião e lendas,,,sect,Religion and legends,secta,宗派
-lona,fada,Religião e lendas,,,fairy,Religion and legends,hada,妖精
+lezaboti,fada,Religião e lendas,leza,espírito + mulher,fairy,Religion and legends,hada,妖精
 lone,dragão,Religião e lendas,,,dragon,Religion and legends,dragón,ドラゴン、竜
 lono,vampiro,Religião e lendas,,,vampire,Religion and legends,vampiro,吸血鬼
-lonu,monstro,Religião e lendas,,,monster,Religion and legends,monstruo,モンスター
+omaproda,monstro,Religião e lendas,oma,temer + animal,monster,Religion and legends,monstruo,モンスター
 priba,banheira,Cuidado,,,bathtub,Personal care,"bañera, tina",浴槽
 besutelu,chuveiro,Cuidado,besu,corpo + chuva,shower (fixture),Personal care,"regadera, ducha (el aparato)",シャワー（器具）
 pribi,pia,Cuidado,,,sink,Personal care,"lavabo, fregadero",洗面台、流し
@@ -3122,7 +3122,7 @@ prefo,presunto,Comida,,,ham,Food,jamón,ハム
 pozaprifo,bacon,Comida,poza,fumaça + carne,bacon,Food,tocino,ベーコン
 prifi,macarrão,Comida,,,"noodles, macaroni",Food,"fideos, macarrones",麺、マカロニ
 ohime,perdão,Laços,,,forgiveness,Bonds,perdón,許し
-lume,reconciliação,Laços,,,reconciliation,Bonds,reconciliación,和解
+egimesi,reconciliação,Laços,egi,de novo + sentimento,reconciliation,Bonds,reconciliación,和解
 haka,interrogatório,Fala,,,interrogation,Speech,interrogatorio,尋問
 hikekopi,questionário,Fala,hike,pergunta + papel,questionnaire,Speech,cuestionario,アンケート
 pogihuko,polêmica,Fala,pogi,fogo + voz,controversy,Speech,polémica,論争
@@ -3181,7 +3181,7 @@ gemivi,divertir-se,Lazer,gemi,,to have fun,Leisure,divertirse,楽しむ
 vohevi,experimentar,Processo,vohe,,to try out,Process,"probar (algo nuevo), experimentar",試してみる、体験する
 gevevi,operar,Processo,geve,,to operate,Process,operar,操作する、運用する
 vodivi,"navegar, velejar",Viagem,vodi,barco + ação,"to sail, to navigate",Travel,navegar,航海する、帆走する
-magevi,apreciar,Impulsos,mage,,to appreciate,Drives,apreciar,味わい楽しむ、好む
+megovi,apreciar,Impulsos,mego,,to appreciate,Drives,apreciar,味わい楽しむ、好む
 omatolivi,assustar,Crime,oma,temer + relâmpago + ação,to scare,Crime,asustar,おどかす、びっくりさせる
 kuluvi,"gravar, som ou imagem",Mundo digital,kulu,,to record,Digital world,grabar (sonido o imagen),録音する、録画する
 presevi,jantar,Refeições,prese,ação de jantar,to have dinner,Meals,cenar,夕食をとる
@@ -3281,7 +3281,7 @@ vofe,motorista,Funções,,,driver,Job roles,"conductor, chofer",運転手
 vadebi,passageiro,Funções,vade,viagem + pessoa,passenger,Job roles,pasajero,乗客
 heribi,clandestino,Funções,heri,segredo + pessoa,stowaway,Job roles,polizón,密航者
 fapi,"conhecido, que se conhece",Condição das coisas,,,known,Condition of things,conocido (que se conoce),知られている、有名な
-fape,conhecer,Condição das coisas,,,to know (a person or place),Condition of things,conocer,知っている（人・場所を）
+fapivi,conhecer,Condição das coisas,fapi,conhecido + ação,to know (a person or place),Condition of things,conocer,知っている（人・場所を）
 asutivi,inaugurar,Prazos,asu,abrir + momento + ação,to inaugurate,Deadlines,inaugurar,開業する、除幕する
 kalovi,"telefonar, ligar por telefone",Mundo digital,kalo,ação de telefone,"to phone, to call",Digital world,"telefonear, llamar por teléfono",電話をかける
 etoti,madrugada,Tempo,eto,momento de noite,"small hours, before dawn",Time,madrugada,明け方前、深夜
@@ -3303,12 +3303,12 @@ xasi,horizontal,Eixos do espaço,,,horizontal,Axes of space,horizontal,水平の
 izesodi,auge,Geometria,ize,subir + ponta,"height (peak moment), climax",Geometry,auge,頂点、最高潮
 suda,"nível, grau",Geometria,,,"level, degree",Geometry,"nivel, grado",水準、レベル
 sama,harmonia,Ordem,,,harmony,Order,armonía,調和
-same,ordem das coisas,Ordem,,,order of things,Order,orden de las cosas,物事の秩序
+samisa,ordem das coisas,Ordem,sami,arranjo + objeto grande,order of things,Order,orden de las cosas,物事の秩序
 sami,arranjo,Ordem,,,arrangement,Order,arreglo,配置、並べ方
-samo,desordem,Ordem,,,disorder,Order,desorden (falta de orden),無秩序、散らかり
+samusu,desordem,Ordem,samu,caos + objeto pequeno,disorder,Order,desorden (falta de orden),無秩序、散らかり
 samu,caos,Ordem,,,chaos,Order,caos,混沌
-sema,simetria,Ordem,,,symmetry,Order,simetría,対称
-semu,assimetria,Ordem,,,asymmetry,Order,asimetría,非対称
+sokasase,simetria,Ordem,soka,espelho + linha,symmetry,Order,simetría,対称
+upisoka,assimetria,Ordem,upi,contra + espelho,asymmetry,Order,asimetría,非対称
 simi,padrão,Ordem,,,"pattern, standard",Order,patrón,型、パターン、標準
 sava,escultura,Artes visuais,,,sculpture,Visual arts,escultura,彫刻
 sevu,pintura,Artes visuais,,,painting,Visual arts,pintura (la obra),絵画
@@ -3321,16 +3321,16 @@ sipi,combustível,Substâncias,,,fuel,Substances,combustible,燃料
 pedipule,petróleo,"Água, óleo e gelo",pedi,terra + óleo,petroleum,"Water, oil and ice",petróleo,石油
 sidi,asfalto,Construção,,,asphalt,Construction,asfalto,アスファルト
 lata,hospedagem,Relações,,,accommodation,Relationships,hospedaje,宿泊させること
-late,estadia,Relações,,,stay,Relationships,estadía,滞在
+latati,estadia,Relações,lata,hospedagem + momento,stay,Relationships,estadía,滞在
 lati,visita,Relações,,,visit,Relationships,visita,訪問
 latu,passagem rápida,Relações,,,quick visit,Relationships,visita breve,短い訪問
 laba,adoção,Guarda,,,adoption,Guardianship,adopción,養子縁組
 avebamo,tutela,Guarda,ave,cuidar + lei,legal guardianship,Guardianship,tutela,後見
 labi,guarda de criança,Guarda,,,child custody,Guardianship,custodia de un niño,親権
 labu,orfandade,Guarda,,,orphanhood,Guardianship,orfandad,孤児であること
-tabe,vida adulta,Vida,,,adulthood,Life,vida adulta,成人期
-tabo,adolescência,Vida,,,adolescence,Life,adolescencia,思春期
-tebi,geração,Vida,,,generation,Life,generación,世代
+tabisa,vida adulta,Vida,tabi,fase da vida + objeto grande,adulthood,Life,vida adulta,成人期
+tabisu,adolescência,Vida,tabi,fase da vida + objeto pequeno,adolescence,Life,adolescencia,思春期
+bolatine,geração,Vida,bola,família + tempo,generation,Life,generación,世代
 mata,reeleição,Governo,,,reelection,Government,reelección,再選
 mati,mandato,Governo,,,term of office,Government,mandato,任期
 matu,renúncia,Governo,,,resignation,Government,renuncia,辞任
@@ -3361,9 +3361,9 @@ luxa,monopólio,Competição,,,monopoly,Competition,monopolio,独占
 luxi,concorrência,Competição,,,market competition,Competition,competencia de mercado,市場競争
 taha,destino,Acaso,,,"destiny, fate",Chance,destino,運命
 tahi,circunstância,Acaso,,,circumstance,Chance,circunstancia,事情、状況
-taho,coincidência,Acaso,,,coincidence,Chance,coincidencia,偶然の一致
+tahusi,coincidência,Acaso,tahu,acaso + coisa,coincidence,Chance,coincidencia,偶然の一致
 tahu,acaso,Acaso,,,chance,Chance,azar,偶然
-tehi,fenômeno,Acaso,,,phenomenon,Chance,fenómeno,現象
+tuhisa,fenômeno,Acaso,tuhi,acontecimento + objeto grande,phenomenon,Chance,fenómeno,現象
 hida,cúpula,Reuniões,,,summit,Meetings,cumbre (reunión),首脳会談
 hidi,sessão,Reuniões,,,session,Meetings,sesión,会期、セッション
 kiva,patrimônio cultural,Cultura,,,cultural heritage,Culture,patrimonio cultural,文化遺産
@@ -3390,7 +3390,7 @@ kisivi,identificar,Documentos,kisi,,to identify,Documents,identificar,特定す�
 kenavadevi,transferir,Mundo digital,kena,rede + viagem + ação,to transfer,Digital world,transferir,転送する、移す
 haduvi,consultar,Reuniões,hadu,,to consult,Meetings,consultar,相談する、診察を受ける
 emifovi,surpreender,Emoções,emifo,,to surprise,Emotions,sorprender,驚かせる
-heruvi,enganar,Verdade,heru,,to deceive,Truth,engañar,だます
+huruvi,enganar,Verdade,huru,fraude + ação,to deceive,Truth,engañar,だます
 irbakuhovi,ofender,Processo na justiça,irba,machucar + palavra + ação,to offend,Legal proceedings,ofender,気分を害する、侮辱する
 levovi,propor,Carreira,levo,,to propose,Career,proponer,提案する
 mivuvi,sugerir,Poder,mivu,,to suggest,Power,sugerir,すすめる、提案する
@@ -3402,9 +3402,9 @@ karivi,justificar,Ideias,kari,,to justify,Ideas,justificar,正当化する、理
 ahunamevi,financiar,Finanças,ahu,acreditar + dinheiro + ação,to finance,Finance,financiar,資金を出す、融資する
 lehovi,anunciar,Comunicação,leho,,to announce,Communication,anunciar,発表する、知らせる
 luti,visitar,Ações de visita,,,to visit,Actions of visiting,visitar,訪ねる
-limevi,considerar,Laços,lime,,to consider,Bonds,considerar,考慮する
+limavi,considerar,Laços,lima,respeito + ação,to consider,Bonds,considerar,考慮する
 vimivi,servir,Trabalho,vimi,,to serve,Work,servir,給仕する、サービスする
-mirevi,"encantar, impressionar",Emoções,mire,,"to enchant, to impress",Emotions,"encantar, impresionar",魅了する
+marivi,"encantar, impressionar",Emoções,mari,,"to enchant, to impress",Emotions,"encantar, impresionar",魅了する
 yakivi,explorar,Viagem,yaki,,to explore,Travel,explorar,探検する
 labavi,adotar,Guarda,laba,,to adopt,Guardianship,adoptar,養子にする、採用する
 dilivi,localizar,Lugar,dili,,to locate,Place,localizar,位置を特定する
@@ -3412,13 +3412,13 @@ givivi,exercer,Processo,givi,,"to exercise, to practice",Process,ejercer,実践�
 hukodavevi,transmitir,Comunicação,huko,voz + caminho + ação,"to broadcast, to transmit",Communication,transmitir,放送する、伝送する
 kapuvi,requerer,Papéis,kapu,,"to apply for, to request formally",Papers,solicitar,申請する
 bolidabevi,colonizar,Política,boli,filho + país + ação,to colonize,Politics,colonizar,植民地にする
-lemivi,interagir,Laços,lemi,,to interact,Bonds,interactuar,交流する、やりとりする
+lamivi,interagir,Laços,lami,relação + ação,to interact,Bonds,interactuar,交流する、やりとりする
 presivi,alimentar,Comida,presi,,to feed,Food,alimentar,食べさせる、養う
 hiruvi,"estimar, calcular por alto",Verdade,hiru,,to estimate,Truth,"estimar, calcular a ojo",見積もる、推測する
 lezovi,enterrar,O sagrado,lezo,,to bury,The sacred,enterrar,埋葬する
 lakavi,introduzir,Contexto,laka,,to introduce,Context,introducir,導入する、紹介する（話題を）
 makivi,regulamentar,Normas e gestão,maki,,to regulate,Rules and management,reglamentar,規制する、規則を定める
-misovi,incomodar,Sentimentos,miso,,to bother,Feelings,molestar,じゃまをする、不快にする
+misisuvi,incomodar,Sentimentos,misi,sensação + objeto pequeno + ação,to bother,Feelings,molestar,じゃまをする、不快にする
 sove,"pintar, um quadro",Ações das artes,,,to paint (a picture),Actions of the arts,pintar (un cuadro),絵を描く（絵の具で）
 savavi,esculpir,Ações das artes,sava,escultura + ação,to sculpt,Actions of the arts,esculpir,彫刻する
 tagavi,lançar um produto,Vida de um produto,taga,ação de lançamento,to launch a product,Life of a product,lanzar un producto,発売する
@@ -3427,7 +3427,7 @@ dupevi,fabricar,Vida de um produto,dupe,fábrica + ação,to manufacture,Life of
 kimenimovi,inovar,Vida de um produto,kime,ideia + produto + ação,to innovate,Life of a product,innovar,革新する
 gebovi,"torcer, por um time",Esporte,gebo,,to root for (a team),Sport,alentar (a un equipo),応援する（チームを）
 kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind,reflexionar,じっくり考える
-samevi,"ordenar, pôr em ordem",Ordem,same,,to put in order,Order,poner en orden,並べる、整頓する
+samivi,"ordenar, pôr em ordem",Ordem,sami,arranjo + ação,to put in order,Order,poner en orden,並べる、整頓する
 luta,hospedar,Ações de visita,,,to host,Actions of visiting,hospedar,泊める、もてなす
 sevudamevi,"expor, em exposição",Cultura,sevu,pintura + sala + ação,to exhibit,Culture,"exponer, en exhibición",展示する
 gapivi,pontuar,Placar,gapi,,to score,Scoreboard,anotar puntos,得点する
@@ -3435,7 +3435,7 @@ govevi,influenciar,Processo,gove,,to influence,Process,influir,影響を与え�
 namekime,capitalismo,Expressão,name,dinheiro + ideia,capitalism,Expressions,capitalismo,資本主義
 nusokime,socialismo,Expressão,nuso,grupo + ideia,socialism,Expressions,socialismo,社会主義
 botikime,feminismo,Expressão,boti,mulher + ideia,feminism,Expressions,feminismo,フェミニズム
-lapu pa prive,racismo,Expressão,,discriminação de raça,racism,Expressions,racismo,人種差別
+lapu pa privasu,racismo,Expressão,,discriminação de raça,racism,Expressions,racismo,人種差別
 vo bamo,legislação,Expressão,,conjunto de leis,legislation,Expressions,legislación,法令集、法制
 sokuhi,documentário,Imagem,soku,som ou saber de filme,documentary,Image,documental,ドキュメンタリー
 gra duhe,oceano,Expressão,,mar grande,ocean,Expressions,océano,大洋
@@ -3453,35 +3453,35 @@ pa tune,mensal,Expressão,,do mês,monthly,Expressions,mensual,毎月の
 pa kura,sistemático,Expressão,,do sistema,systematic,Expressions,sistemático,体系的な
 namenesuvi,cobrar,Finanças,name,dinheiro + peso + ação,to charge (money),Finance,cobrar,代金を請求する
 kaza,metafísica,Filosofia,,,metaphysics,Philosophy,metafísica,形而上学
-kaze,ontologia,Filosofia,,,ontology,Philosophy,ontología,存在論
+irikeyi,ontologia,Filosofia,iri,ser + ciência,ontology,Philosophy,ontología,存在論
 kazi,epistemologia,Filosofia,,,epistemology,Philosophy,epistemología,認識論
-kazo,fenomenologia,Filosofia,,,phenomenology,Philosophy,fenomenología,現象学
+bosikeyi,fenomenologia,Filosofia,bosi,olho + ciência,phenomenology,Philosophy,fenomenología,現象学
 kazu,estética,Filosofia,,,aesthetics,Philosophy,estética,美学
-keza,idealismo,Filosofia,,,idealism,Philosophy,idealismo,観念論
+bibekime,idealismo,Filosofia,bibe,mente + ideia,idealism,Philosophy,idealismo,観念論
 keze,racionalismo,Filosofia,,,rationalism,Philosophy,racionalismo,合理論
 kuza,escola filosófica,Filosofia,,,school of philosophy,Philosophy,escuela filosófica,哲学の学派
 kezo,empirismo,Filosofia,,,empiricism,Philosophy,empirismo,経験論
-kezu,materialismo,Filosofia,,,materialism,Philosophy,materialismo,唯物論
+pudokime,materialismo,Filosofia,pudo,pedra + ideia,materialism,Philosophy,materialismo,唯物論
 kiza,dogmatismo,Filosofia,,,dogmatism,Philosophy,dogmatismo,独断論
-kize,realismo,Filosofia,,,realism,Philosophy,realismo,実在論
+pedikime,realismo,Filosofia,pedi,terra + ideia,realism,Philosophy,realismo,実在論
 kizi,visão de mundo,Filosofia,,,worldview,Philosophy,visión del mundo,世界観
-kizo,ceticismo,Filosofia,,,skepticism,Philosophy,escepticismo,懐疑論
+hikekime,ceticismo,Filosofia,hike,pergunta + ideia,skepticism,Philosophy,escepticismo,懐疑論
 kizu,niilismo,Filosofia,,,nihilism,Philosophy,nihilismo,ニヒリズム
-koza,ascetismo,Filosofia,,,asceticism,Philosophy,ascetismo,禁欲主義
+yidekime,ascetismo,Filosofia,yide,deserto + ideia,asceticism,Philosophy,ascetismo,禁欲主義
 koze,estoicismo,Filosofia,,,Stoicism,Philosophy,estoicismo,ストア哲学
-kozi,filosofia de vida,Filosofia,,,philosophy of life,Philosophy,filosofía de vida,人生哲学
+birokime,filosofia de vida,Filosofia,biro,vida + ideia,philosophy of life,Philosophy,filosofía de vida,人生哲学
 kozo,epicurismo,Filosofia,,,Epicureanism,Philosophy,epicureísmo,エピクロス主義
-kozu,hedonismo,Filosofia,,,hedonism,Philosophy,hedonismo,快楽主義
-kuze,humanismo,Filosofia,,,humanism,Philosophy,humanismo,人文主義、ヒューマニズム
+gemikime,hedonismo,Filosofia,gemi,festa + ideia,hedonism,Philosophy,hedonismo,快楽主義
+bitokime,humanismo,Filosofia,bito,pessoa + ideia,humanism,Philosophy,humanismo,人文主義、ヒューマニズム
 kuzi,existencialismo,Filosofia,,,existentialism,Philosophy,existencialismo,実存主義
-kuzo,absurdismo,Filosofia,,,absurdism,Philosophy,absurdismo,不条理主義
+puzekime,absurdismo,Filosofia,puze,ar + ideia,absurdism,Philosophy,absurdismo,不条理主義
 kaya,noção,Fundamentos,,,notion,Foundations,noción,概念、見当
-kayo,fundamento,Fundamentos,,,"foundation, grounds",Foundations,fundamento,根拠、基礎
+pudodosu,fundamento,Fundamentos,pudo,pedra + chão,"foundation, grounds",Foundations,fundamento,根拠、基礎
 kayu,princípio,Fundamentos,,,principle,Foundations,principio,原理、原則
-keya,onisciência,Fundamentos,,,omniscience,Foundations,omnisciencia,全知
+kayisa,onisciência,Fundamentos,kayi,o saber + objeto grande,omniscience,Foundations,omnisciencia,全知
 keye,erudição,Fundamentos,,,erudition,Foundations,erudición,博識
 kayi,o saber,Fundamentos,,,knowing (the act),Foundations,el saber,知ること
-keyu,ignorância,Fundamentos,,,ignorance,Foundations,ignorancia,無知
+kayisu,ignorância,Fundamentos,kayi,o saber + objeto pequeno,ignorance,Foundations,ignorancia,無知
 haza,axioma,Raciocínio,,,axiom,Reasoning,axioma,公理
 dosukime,premissa,Raciocínio,dosu,chão + ideia,premise,Reasoning,premisa,前提
 hazi,proposição,Raciocínio,,,proposition,Reasoning,proposición,命題
@@ -3499,17 +3499,17 @@ upikime,dialética,Raciocínio,upi,contra + ideia,dialectic,Reasoning,dialéctic
 hozo,paradoxo,Raciocínio,,,paradox,Reasoning,paradoja,逆説、パラドックス
 yudokime,falácia,Raciocínio,yudo,buraco + ideia,fallacy,Reasoning,falacia,詭弁
 maza,domínio de si,Vida interior,,,self-mastery,Inner life,dominio de sí,自制、自己統御
-maze,temperança,Vida interior,,,temperance,Inner life,templanza,節制
+izimesi,temperança,Vida interior,izi,meio + sentimento,temperance,Inner life,templanza,節制
 mazi,escolha moral,Vida interior,,,moral choice,Inner life,elección moral,道徳的選択
-mazo,impulso,Vida interior,,,impulse,Inner life,impulso,衝動
-meza,"amor ao destino, amor fati",Vida interior,,,"love of fate, amor fati",Inner life,"amor al destino, amor fati",運命愛
+bovamesi,impulso,Vida interior,bova,correr + sentimento,impulse,Inner life,impulso,衝動
+mesidave,"amor ao destino, amor fati",Vida interior,mesi,sentimento + caminho,"love of fate, amor fati",Inner life,"amor al destino, amor fati",運命愛
 meze,aceitação,Vida interior,,,acceptance,Inner life,aceptación,受け入れること
-mezi,assentimento,Vida interior,,,assent,Inner life,asentimiento,同意（哲学の）
+mezesi,assentimento,Vida interior,meze,aceitação + coisa,assent,Inner life,asentimiento,同意（哲学の）
 mezo,resignação,Vida interior,,,resignation (acceptance),Inner life,resignación,あきらめ、諦観
-mezu,revolta interior,Vida interior,,,inner revolt,Inner life,rebeldía interior,心の反抗
+pogimesi,revolta interior,Vida interior,pogi,fogo + sentimento,inner revolt,Inner life,rebeldía interior,心の反抗
 miza,impassibilidade,Vida interior,,,impassivity,Inner life,impasibilidad,不動心
 mizi,afeto,Vida interior,,,affect (feeling),Inner life,afecto,情動
-mizo,perturbação,Vida interior,,,disturbance (of the mind),Inner life,perturbación,心の乱れ
+yulemesi,perturbação,Vida interior,yule,onda + sentimento,disturbance (of the mind),Inner life,perturbación,心の乱れ
 mizu,tormento,Vida interior,,,torment,Inner life,tormento,苦悩
 moza,o bem,Vida interior,,,the good,Inner life,el bien,善
 moze,"preferível, no estoicismo",Vida interior,,,preferred (Stoicism),Inner life,preferible (en el estoicismo),望ましいもの（ストア派）
@@ -3520,24 +3520,24 @@ muza,premeditação da adversidade,Vida interior,,,premeditation of adversity,In
 muzi,atenção ao presente,Vida interior,,,attention to the present,Inner life,atención al presente,今への集中
 muzu,exame de consciência,Vida interior,,,examination of conscience,Inner life,examen de conciencia,良心の点検
 maya,devaneio,Interioridade,,,"daydream, reverie",Inwardness,ensoñación,空想にふけること
-maye,contemplação,Interioridade,,,contemplation,Inwardness,contemplación,観想
+moyesi,contemplação,Interioridade,moye,contemplar + coisa,contemplation,Inwardness,contemplación,観想
 mayi,meditação,Interioridade,,,meditation,Inwardness,meditación,瞑想
-mayo,introspecção,Interioridade,,,introspection,Inwardness,introspección,内省
+moyosi,introspecção,Interioridade,moyo,olhar para dentro de si + coisa,introspection,Inwardness,introspección,内省
 mayu,transe,Interioridade,,,trance,Inwardness,trance,トランス状態
 praza,transcendência,O ser,,,transcendence,Being,trascendencia,超越
 prazi,"o ser, ente",O ser,,,"being, entity",Being,"el ser, ente",存在者
 prazu,imanência,O ser,,,immanence,Being,inmanencia,内在
-preza,ser em ato,O ser,,,actuality (being in act),Being,ser en acto,現実態（哲学）
-prezi,devir,O ser,,,becoming,Being,devenir,生成、なること
-prezu,ser em potência,O ser,,,potentiality (being in potential),Being,ser en potencia,可能態（哲学）
+prazisa,ser em ato,O ser,prazi,o ser + objeto grande,actuality (being in act),Being,ser en acto,現実態（哲学）
+iridave,devir,O ser,iri,ser + caminho,becoming,Being,devenir,生成、なること
+prazisu,ser em potência,O ser,prazi,o ser + objeto pequeno,potentiality (being in potential),Being,ser en potencia,可能態（哲学）
 priza,essência,O ser,,,essence,Being,esencia,本質
 prizi,substância do ser,O ser,,,substance (philosophy),Being,sustancia del ser,実体（哲学）
-prizo,atributo,O ser,,,attribute,Being,atributo,属性
+prizusi,atributo,O ser,prizu,acidente do ser + coisa,attribute,Being,atributo,属性
 prizu,acidente do ser,O ser,,,accident (philosophy),Being,accidente del ser,偶有性（哲学）
-proza,o absoluto,O ser,,,the absolute,Being,lo absoluto,絶対
+pruzasa,o absoluto,O ser,pruza,o Uno + objeto grande,the absolute,Being,lo absoluto,絶対
 proze,necessidade absoluta,O ser,,,absolute necessity,Being,necesidad absoluta,絶対的必然
-prozi,contingência,O ser,,,contingency,Being,contingencia,偶然性、偶有
-prozu,o nada,O ser,,,nothingness,Being,la nada,無
+prozesu,contingência,O ser,proze,necessidade absoluta + objeto pequeno,contingency,Being,contingencia,偶然性、偶有
+unudeba,o nada,O ser,unu,zero + mundo,nothingness,Being,la nada,無
 pruza,"o Uno, unidade de tudo",O ser,,,"the One, unity of all",Being,"el Uno, unidad de todo",一者（万物の一体性）
 pruzi,dualidade,O ser,,,duality,Being,dualidad,二元性
 pruzu,multiplicidade,O ser,,,multiplicity,Being,multiplicidad,多数性
@@ -3546,7 +3546,7 @@ sahe,representação,Signo e simulacro,,,representation,Sign and simulacrum,repr
 sahi,signo,Signo e simulacro,,,sign (semiotics),Sign and simulacrum,signo,記号（記号論）
 saho,simulação,Signo e simulacro,,,simulation,Sign and simulacrum,simulación,シミュレーション
 sahu,simulacro,Signo e simulacro,,,simulacrum,Sign and simulacrum,simulacro,シミュラークル
-seha,hiper-realidade,Signo e simulacro,,,hyperreality,Sign and simulacrum,hiperrealidad,超現実（ハイパーリアル）
+sahusa,hiper-realidade,Signo e simulacro,sahu,simulacro + objeto grande,hyperreality,Sign and simulacrum,hiperrealidad,超現実（ハイパーリアル）
 siha,fascínio,Signo e simulacro,,,fascination,Sign and simulacrum,fascinación,夢中にさせること
 sihi,sedução,Signo e simulacro,,,seduction,Sign and simulacrum,seducción,誘惑
 sihu,desencanto,Signo e simulacro,,,disenchantment,Sign and simulacrum,desencanto,幻滅
@@ -3567,13 +3567,13 @@ zuga,macrocosmo,Cosmos,,,macrocosm,Cosmos,macrocosmos,大宇宙（マクロコ�
 zugi,correspondência,Cosmos,,,correspondence,Cosmos,correspondencia,対応、照応
 zugu,microcosmo,Cosmos,,,microcosm,Cosmos,microcosmos,小宇宙（ミクロコスモス）
 baba,eu superior,O eu,,,higher self,The self,yo superior,高次の自己
-babe,consciência desperta,O eu,,,awakened consciousness,The self,conciencia despierta,目覚めた意識
+babisa,consciência desperta,O eu,babi,o eu + objeto grande,awakened consciousness,The self,conciencia despierta,目覚めた意識
 babi,o eu,O eu,,,the self,The self,el yo,自己
-babo,persona,O eu,,,persona,The self,persona (la máscara social),ペルソナ
+kovubefi,persona,O eu,kovu,teatro + rosto,persona,The self,persona (la máscara social),ペルソナ
 babu,"sombra interior, sombra de Jung",O eu,,,"inner shadow, Jungian shadow",The self,"sombra interior, sombra de Jung",影（心の）
-beba,sujeito,O eu,,,subject (self),The self,sujeto,自分（主体）
+babisi,sujeito,O eu,babi,o eu + coisa,subject (self),The self,sujeto,自分（主体）
 bibi,o próximo,O eu,,,"one's neighbor, the other person",The self,el prójimo,隣人、相手
-bebu,"alteridade, o Outro",O eu,,,"otherness, the Other",The self,"alteridad, el Otro",他者性
+epabito,"alteridade, o Outro",O eu,epa,longe + pessoa,"otherness, the Other",The self,"alteridad, el Otro",他者性
 bobe,intelecto,O eu,,,intellect,The self,intelecto,知性
 bibe,mente,O eu,,,mind,The self,mente,心、精神
 bibu,instinto,O eu,,,instinct,The self,instinto,本能
@@ -3587,7 +3587,7 @@ eretine,permanência,Fortuna e duração,ere,continuar + tempo,permanence,Fortun
 tezo,impermanência,Fortuna e duração,,,impermanence,Fortune and duration,impermanencia,無常
 itatine,finitude,Fortuna e duração,ita,fim + tempo,finitude,Fortune and duration,finitud,有限性
 kadavi,filosofar,Saberes,kada,,to philosophize,Fields of knowledge,filosofar,哲学する
-moyi,meditar,Ações do interior,,,to meditate,Inner actions,meditar,瞑想する
+mayivi,meditar,Ações do interior,mayi,meditação + ação,to meditate,Inner actions,meditar,瞑想する
 moye,contemplar,Ações do interior,,,to contemplate,Inner actions,contemplar,じっと眺める、観想する
 izokimevi,deduzir,Raciocínio,izo,descer + ideia + ação,to deduce,Reasoning,deducir,演繹する、推し量る
 izekimevi,"induzir, pelo raciocínio",Raciocínio,ize,subir + ideia + ação,to infer by induction,Reasoning,inducir (por razonamiento),帰納する
@@ -3596,9 +3596,9 @@ sahovi,simular,Signo e simulacro,saho,,to simulate,Sign and simulacrum,simular,�
 sahevi,representar por imagem,Signo e simulacro,sahe,,to represent in an image,Sign and simulacrum,representar en imagen,表現する、描き出す
 sihivi,seduzir,Signo e simulacro,sihi,,to seduce,Sign and simulacrum,seducir,誘惑する
 prekuyulevi,vibrar,Cosmos,preku,som + onda + ação,to vibrate,Cosmos,vibrar,振動する
-mezivi,assentir,Vida interior,mezi,,to assent,Inner life,"consentir, dar asentimiento",同意を与える（心の中で）
+mezevi,assentir,Vida interior,meze,aceitação + ação,to assent,Inner life,"consentir, dar asentimiento",同意を与える（心の中で）
 prazavi,transcender,O ser,praza,,to transcend,Being,trascender,超越する
-mizova,perturbar,Vida interior,mizo,grande ação de perturbação,to disturb,Inner life,perturbar,心を乱す
+yulemesivi,perturbar,Vida interior,yule,onda + sentimento + ação,to disturb,Inner life,perturbar,心を乱す
 ke vi aipa abu,o que depende de nós,Expressão,,o que depende de nós,what depends on us,Expressions,lo que depende de nosotros,私たちしだいのもの
 ke vi hu aipa abu,o que não depende de nós,Expressão,,o que não depende de nós,what does not depend on us,Expressions,lo que no depende de nosotros,私たちしだいではないもの
 kozebi,"estoico, estoica",Filosofia,koze,,Stoic,Philosophy,"estoico, estoica",ストア派の人
@@ -3695,13 +3695,13 @@ befo,bochecha,Aparência,,,cheek,Looks,mejilla,頬
 bifa,nuca,Corpo,,,nape,Body,nuca,うなじ
 bado,garganta,Corpo por dentro,,,throat,Inside the body,garganta,のど
 bugi,clavícula,Aparência,,,collarbone,Looks,clavícula,鎖骨
-yora,sistema do corpo,Corpo por dentro,,,body system,Inside the body,sistema del cuerpo,器官系（体の）
-yori,tecido do corpo,Corpo por dentro,,,body tissue,Inside the body,tejido del cuerpo,組織（体の）
-yoru,neurônio,Corpo por dentro,,,neuron,Inside the body,neurona,神経細胞
+besudeba,sistema do corpo,Corpo por dentro,besu,corpo + mundo,body system,Inside the body,sistema del cuerpo,器官系（体の）
+besuvolu,tecido do corpo,Corpo por dentro,besu,corpo + fio,body tissue,Inside the body,tejido del cuerpo,組織（体の）
+bibebiyo,neurônio,Corpo por dentro,bibe,mente + nervo,neuron,Inside the body,neurona,神経細胞
 yura,adrenalina,Corpo por dentro,,,adrenaline,Inside the body,adrenalina,アドレナリン
-yure,dopamina,Corpo por dentro,,,dopamine,Inside the body,dopamina,ドーパミン
+gaxobure,dopamina,Corpo por dentro,gaxo,prêmio + remédio,dopamine,Inside the body,dopamina,ドーパミン
 yuri,hormônio,Corpo por dentro,,,hormone,Inside the body,hormona,ホルモン
-yuro,serotonina,Corpo por dentro,,,serotonin,Inside the body,serotonina,セロトニン
+mesibure,serotonina,Corpo por dentro,mesi,sentimento + remédio,serotonin,Inside the body,serotonina,セロトニン
 yuru,melatonina,Corpo por dentro,,,melatonin,Inside the body,melatonina,メラトニン
 biha,morder,Ações do corpo,,,to bite,Actions of the body,morder,かむ
 bebe,mastigar,Ações do corpo,,,to chew,Actions of the body,masticar,そしゃくする
@@ -4030,9 +4030,9 @@ prehe,família biológica,Mundo vivo,,,family (biology),Living world,familia bio
 pruvi,taxonomia,Mundo vivo,,,taxonomy,Living world,taxonomía,生物の分類
 prehesu,gênero biológico,Mundo vivo,prehe,família biológica + objeto pequeno,genus,Living world,género biológico,属（生物の分類）
 pruvu,subespécie,Mundo vivo,,,subspecies,Living world,subespecie,亜種
-prova,seleção natural,Existência,,,natural selection,Existence,selección natural,自然選択
+birogaxo,seleção natural,Existência,biro,vida + prêmio,natural selection,Existence,selección natural,自然選択
 prove,adaptação,Existência,,,adaptation,Existence,adaptación,適応
-provi,hereditariedade,Existência,,,heredity,Existence,herencia genética,遺伝
+bolabiro,hereditariedade,Existência,bola,família + vida,heredity,Existence,herencia genética,遺伝
 provo,mutação,Existência,,,mutation,Existence,mutación,突然変異
 zeditoda,nebulosa,Céu,zedi,estrela + nuvem,nebula,Sky,nebulosa,星雲
 puzu,vácuo,Ar e fumaça,,,vacuum,Air and smoke,vacío (sin aire),真空
@@ -4071,11 +4071,11 @@ nihu,fração,Operações,,,fraction,Operations,fracción,分数
 kiya,descoberta científica,Ciência,,,scientific discovery,Science,descubrimiento científico,科学的発見
 kiyosi,experimento,Ciência,kiyo,pesquisa + coisa,experiment,Science,experimento,実験
 yara,membrana celular,Dentro da célula,,,cell membrane,Inside the cell,membrana celular,細胞膜
-yare,citoplasma,Dentro da célula,,,cytoplasm,Inside the cell,citoplasma,細胞質
+biropilo,citoplasma,Dentro da célula,biro,vida + água,cytoplasm,Inside the cell,citoplasma,細胞質
 yari,organela,Dentro da célula,,,organelle,Inside the cell,orgánulo,細胞小器官
 yiri,núcleo da célula,Dentro da célula,,,cell nucleus,Inside the cell,núcleo de la célula,細胞核
 yaru,DNA,Dentro da célula,,,DNA,Inside the cell,ADN,DNA
-yera,genoma,Dentro da célula,,,genome,Inside the cell,genoma,ゲノム
+birokahe,genoma,Dentro da célula,biro,vida + livro,genome,Inside the cell,genoma,ゲノム
 yere,cromossomo,Dentro da célula,,,chromosome,Inside the cell,cromosoma,染色体
 biyaki,mamífero,Mundo vivo,biya,,mammal,Living world,mamífero,哺乳類
 pradoki,ave,Mundo vivo,prado,,bird (class),Living world,ave,鳥類
@@ -4638,7 +4638,7 @@ disosekihi,arquitetura,Profissões,diso,casa + desenho + saber,architecture,Prof
 vopohi,mecânica,Profissões,vopo,som ou saber de mecânico,mechanics,Professions,mecánica,整備技術
 aisesi,filtro,Ação abstrata,aise,,filter,Abstract action,filtro,フィルター
 pruka,picante,Sentidos,,,spicy,Senses,picante,辛い
-pruko,azedo,Sentidos,,,sour,Senses,agrio,すっぱい
+preke,azedo,Sentidos,,,sour,Senses,agrio,すっぱい
 pruku,amargo,Sentidos,,,bitter,Senses,amargo,苦い
 proke,passado do ponto,Ponto da comida,,,overcooked,Doneness of food,pasado de cocción,焼きすぎの、煮すぎの
 proye,bem passado,Ponto da comida,,,well done (cooked),Doneness of food,bien cocido,よく火の通った
@@ -4845,7 +4845,7 @@ befisu,ruga,Aparência,befi,pequeno objeto de rosto,wrinkle,Looks,arruga,しわ�
 befiso,"espinha, acne",Aparência,befi,objeto do rosto,"pimple, acne",Looks,"espinilla, grano, acné",にきび
 bexise,"xampu, shampoo","Corpo, pelos e cabelo",bexi,objeto de cabelo,shampoo,Body hair,champú,シャンプー
 bexiso,condicionador,"Corpo, pelos e cabelo",bexi,objeto de cabelo,conditioner,Body hair,acondicionador,リンス、コンディショナー
-voya,secador de cabelo,"Corpo, pelos e cabelo",,,hair dryer,Body hair,secador de cabello,ドライヤー
+bexivosu,secador de cabelo,"Corpo, pelos e cabelo",bexi,cabelo + máquina,hair dryer,Body hair,secador de cabello,ドライヤー
 bexisu,tintura de cabelo,"Corpo, pelos e cabelo",bexi,pequeno objeto de cabelo,hair dye,Body hair,tinte para el cabello,染毛剤
 safabi,loiro,Cores,safa,pessoa de amarelo,blond,Colors,rubio,金髪の
 safebi,ruivo,Cores,safe,pessoa de laranja,"redheaded, redhead",Colors,pelirrojo,赤毛の
@@ -4858,9 +4858,9 @@ voge,major,Militar,,,major (military),Military,mayor (militar),少佐
 vupedosa,patente militar,Militar,vupe,soldado + escada,military rank,Military,rango militar,階級（軍の）
 vogo,tenente,Militar,,,lieutenant,Military,teniente,中尉
 vugu,sargento,Militar,,,sergeant,Military,sargento,軍曹
-lomavi,beijar,Laços,loma,,to kiss,Bonds,besar,キスする
+lumavi,beijar,Laços,luma,,to kiss,Bonds,besar,キスする
 bimivi,valer,Valores,bimi,,to be worth,Values,valer,価値がある
-meruvi,arrepender-se,Emoções,meru,,to regret,Emotions,arrepentirse,後悔する
+murivi,arrepender-se,Emoções,muri,,to regret,Emotions,arrepentirse,後悔する
 movevi,pressionar,Poder,move,,to pressure,Power,presionar,圧力をかける
 dufovi,limitar,"Ação e relação, forma e limite",dufo,,to limit,"Action and relation, form and limit",limitar,制限する
 dabehukodi,embaixada,Cargos e territórios,dabe,país + voz + lugar,embassy,Offices and territories,embajada,大使館
@@ -4868,7 +4868,7 @@ gruvidi,moinho,Vias e fábricas,gruvi,,mill,Roads and factories,molino,水車小
 ohibi,palhaço,Lazer,ohi,,clown,Leisure,payaso,ピエロ、道化師
 ohibidi,circo,Casas públicas,ohibi,lugar de palhaço,circus,Public buildings,circo,サーカス
 kisodi,correio,Documentos,kiso,lugar de carta,"mail, post office",Documents,correo,郵便局、郵便
-kiho,lápis,"Ação e relação, conhecimento",,,pencil,"Action and relation, knowledge",lápiz,鉛筆
+pabekuke,lápis,"Ação e relação, conhecimento",pabe,madeira + caneta,pencil,"Action and relation, knowledge",lápiz,鉛筆
 duxa,colchão,Casa,,,mattress,House,colchón,マットレス
 vonide,barraca,Costura,voni,lugar de tecido,"tent, stall",Sewing,"carpa, tienda de campaña",テント、露店
 vonida,acampamento,Costura,voni,grande lugar de tecido,"camp, camping",Sewing,campamento,野営地、キャンプ場
@@ -4945,11 +4945,11 @@ gi odo,comparecer,Expressão,,estar lá,to show up,Expressions,comparecer,姿を
 oriho,secreto,"Contrários, sem grau",,,secret,"Opposites, without degree",secreto,秘密の
 hu ika,inesquecível,Expressão,,que não se esquece,unforgettable,Expressions,inolvidable,忘れられない
 eflihe,"seguro do carro, apólice","Encontro, pares",efli,som ou saber de proteger,"car insurance, policy",Pairs of actions,"seguro del auto, póliza",保険、保険証券
-mago,atração,Impulsos,,,attraction,Drives,atracción,魅力、ひかれること
+mesivela,atração,Impulsos,mesi,sentimento + corda,attraction,Drives,atracción,魅力、ひかれること
 herobi,fofoqueiro,Verdade,hero,,"gossip (person), gossipy",Truth,chismoso,うわさ好きな人
 ve mere,preocupado,Expressão,,com preocupação,worried,Expressions,preocupado,心配している
 ve emiho,magoado,Expressão,,com mágoa,hurt (emotionally),Expressions,dolido,傷ついた（心が）
-ve meru,arrependido,Expressão,,com arrependimento,regretful,Expressions,arrepentido,後悔している
+ve muri,arrependido,Expressão,,com arrependimento,regretful,Expressions,arrepentido,後悔している
 ve emifo,surpreso,Expressão,,com surpresa,surprised,Expressions,sorprendido,驚いた
 ve erimo,"nostálgico, saudoso",Expressão,,com saudade,"nostalgic, longing",Expressions,nostálgico,恋しがっている、なつかしい
 ariru,esperançoso,"Contrários, emoção e jeito",,,hopeful,"Opposites, emotion and manner",esperanzado,希望に満ちた
@@ -4957,13 +4957,13 @@ ve maga,apaixonado,Expressão,,com paixão,"in love, passionate",Expressions,ena
 ve emilo,ciumento,Expressão,,com ciúme,jealous,Expressions,celoso,嫉妬している
 ve enimo,invejoso,Expressão,,com inveja,envious,Expressions,envidioso,うらやんでいる
 ve miga,ambicioso,Expressão,,com ambição,ambitious,Expressions,ambicioso,野心的な
-ve mige,interessado,Expressão,,com interesse,interested,Expressions,interesado,興味のある
+ve migu,interessado,Expressão,,com interesse,interested,Expressions,interesado,興味のある
 ve masi,bem-humorado,Expressão,,com humor,good-humored,Expressions,de buen humor,機嫌のいい
-ve muro,"decepcionado, frustrado",Expressão,,com decepção,"disappointed, frustrated",Expressions,"decepcionado, frustrado",がっかりした
+ve uvimesi,"decepcionado, frustrado",Expressão,,com decepção,"disappointed, frustrated",Expressions,"decepcionado, frustrado",がっかりした
 ayiyu,sensível,"Contrários, emoção e jeito",,,sensitive,"Opposites, emotion and manner",sensible,敏感な
 ve moso,ansioso,Expressão,,com ansiedade,anxious,Expressions,ansioso,不安な
-ve mizo,aflito,Expressão,,com perturbação,distressed,Expressions,afligido,悩んでいる、動揺した
-ve mazo,impulsivo,Expressão,,com impulso,impulsive,Expressions,impulsivo,衝動的な
+ve yulemesi,aflito,Expressão,,com perturbação,distressed,Expressions,afligido,悩んでいる、動揺した
+ve bovamesi,impulsivo,Expressão,,com impulso,impulsive,Expressions,impulsivo,衝動的な
 ve lome,carinhoso,Expressão,,com carinho,affectionate,Expressions,cariñoso,愛情深い、優しい
 axixu,compassivo,"Contrários, emoção e jeito",,,compassionate,"Opposites, emotion and manner",compasivo,情け深い
 ve obire,aliviado,Expressão,,com alívio,relieved,Expressions,aliviado,ほっとした
@@ -5157,11 +5157,11 @@ vilasu,pingente,Trajes e acessórios,vila,colar pequeno,pendant,Attire and acces
 prebedu,cerda,Cuidado,prebe,parte miúda da escova,bristle,Personal care,cerda (de cepillo),剛毛、ブラシの毛
 pudosa,"rochedo, rocha",Pedra e terra,pudo,pedra + objeto grande,boulder,Stone and earth,"peñasco, roca",大岩
 dazi,estante,Escrita e estudo,,,bookshelf,Writing and study,"estantería, librero",本棚
-mare,sorrir,Ações,,,to smile,Actions,sonreír,ほほえむ
-tavo,resolver,Ações,,,"to solve, to resolve",Actions,resolver,解決する
+mimu,sorrir,Ações,,,to smile,Actions,sonreír,ほほえむ
+tovo,resolver,Ações,,,"to solve, to resolve",Actions,resolver,解決する
 toso,demorar,Ações,,,to take long,Actions,"demorar, tardar",時間がかかる
-hora,corrigir,Ações,,,to correct,Actions,corregir,訂正する、直す
-lepu,trair,Ações,,,to betray,Actions,traicionar,裏切る
+hara,corrigir,Ações,,,to correct,Actions,corregir,訂正する、直す
+bafovasovi,trair,Ações,bafo,costas + faca + ação,to betray,Actions,traicionar,裏切る
 amaru,"extremamente feliz, eufórico, euforia","Contrários, emoção e jeito",,,"extremely happy, ecstatic, euphoria","Opposites, emotion and manner","extremadamente feliz, eufórico, euforia",最高に幸せ、有頂天
 ameru,"muito feliz, radiante","Contrários, emoção e jeito",,,"very happy, radiant","Opposites, emotion and manner","muy feliz, radiante",とてもうれしい、晴れやかな
 amiru,"feliz, alegria, felicidade, alegre","Contrários, emoção e jeito",,,"happy, happiness, joy","Opposites, emotion and manner","feliz, alegría, felicidad, alegre",うれしい、幸せ
@@ -5375,7 +5375,7 @@ utera,muito selvagem,"Contrários, emoção e jeito",,,very wild,"Opposites, emo
 utira,selvagem,"Contrários, emoção e jeito",,,wild,"Opposites, emotion and manner",salvaje,野生の、荒々しい
 utora,um pouco selvagem,"Contrários, emoção e jeito",,,a little wild,"Opposites, emotion and manner",un poco salvaje,少し野生の
 utura,minimamente selvagem,"Contrários, emoção e jeito",,,barely wild,"Opposites, emotion and manner",mínimamente salvaje,ほんのわずかに野生の
-bige,índole,"Contrários, emoção e jeito",,,disposition,"Opposites, emotion and manner",índole,性分、性向
+bibesi,índole,"Contrários, emoção e jeito",bibe,mente + coisa,disposition,"Opposites, emotion and manner",índole,性分、性向
 atatu,extremamente maduro,"Contrários, emoção e jeito",,,extremely mature,"Opposites, emotion and manner",extremadamente maduro,きわめて成熟した
 atetu,muito maduro,"Contrários, emoção e jeito",,,very mature,"Opposites, emotion and manner",muy maduro,とても成熟した
 atitu,"maduro, maturidade","Contrários, emoção e jeito",,,"mature, maturity","Opposites, emotion and manner","maduro, madurez",成熟した、大人びた
@@ -6295,7 +6295,7 @@ lixi,palavra que cai sobre alguém,"Contrários, coisas e acontecimentos",,,word
 odizo,paraíso,"Contrários, coisas e acontecimentos",,,"paradise, heaven","Opposites, things and events",paraíso,楽園、天国
 ozido,inferno,"Contrários, coisas e acontecimentos",,,hell,"Opposites, things and events",infierno,地獄
 dizi,destino da alma,"Contrários, coisas e acontecimentos",,,destiny of the soul,"Opposites, things and events",destino del alma,魂の行き先
-homi,acusar,Ações,,,to accuse,Actions,acusar,告発する、責める
+boxuhoxivi,acusar,Ações,boxu,dedo + crime + ação,to accuse,Actions,acusar,告発する、責める
 misu,sofrer,Ações,,,to suffer,Actions,sufrir,苦しむ
 abahu,extremamente virtuoso,"Contrários, emoção e jeito",,,extremely virtuous,"Opposites, emotion and manner",extremadamente virtuoso,きわめて徳のある
 abehu,muito virtuoso,"Contrários, emoção e jeito",,,very virtuous,"Opposites, emotion and manner",muy virtuoso,とても徳のある
@@ -6447,7 +6447,7 @@ betu,senhor,Pessoas,,,"sir, gentleman",People,señor,紳士、だんな様
 bite,adolescente,Pessoas,,,teenager,People,adolescente,十代の若者
 bitu,gente,Pessoas,,,"people, folks",People,gente,人々
 vidi,embarcação,Viagem,,,"watercraft, vessel",Travel,embarcación,船舶
-pruke,salgado,Sentidos,,,salty,Senses,salado,塩辛い
+prika,salgado,Sentidos,,,salty,Senses,salado,塩辛い
 kisobi,carteiro,Documentos,kiso,pessoa da carta,mail carrier,Documents,cartero,郵便配達員
 prazovi,latir,Animais,prazo,o que o cachorro faz,to bark,Animals,ladrar,ほえる（犬が）
 piloplisa,vazar,Natureza,pilo,água + sair,to leak,Nature,"derramarse, filtrarse",漏れる
@@ -6478,7 +6478,7 @@ kigibi,"narrador, narradora",Publicação,kigi,pessoa do relato,narrator,Publish
 bosibi,"observador, observadora, espectador",Ações do corpo,bosi,pessoa do olho,"observer, spectator",Actions of the body,"observador, observadora, espectador",観察者、見物人
 mulibi,"ativista, manifestante",Política,muli,pessoa do protesto,"activist, protester",Politics,"activista, manifestante",活動家、抗議する人
 atukimebi,"racista, preconceituoso",Convivência,atu,antes + ideia + pessoa,"racist, prejudiced",Living together,"racista, prejuicioso",人種差別主義者、偏見のある人
-magofi,"homossexual, gay, lésbica",Impulsos,mago,atração pelo igual,"homosexual, gay, lesbian",Drives,"homosexual, gay, lesbiana",同性愛の
+magofi,"homossexual, gay, lésbica",Impulsos,,,"homosexual, gay, lesbian",Drives,"homosexual, gay, lesbiana",同性愛の
 betaduse,berço,Casa,beta,bebê + cama,"cradle, crib",House,cuna,ゆりかご、ベビーベッド
 kisosi,"selo de carta, selo",Documentos,kiso,peça da carta,"postage stamp, stamp",Documents,"estampilla, sello postal",切手
 vasosi,lâmina,Objetos,vaso,a peça da faca,blade,Objects,"cuchilla, hoja",刃
@@ -6558,7 +6558,7 @@ lozeri,"mana, energia mágica",Mundo geek,loze,vida da magia,"mana, magic energy
 lozesa,cajado,Mundo geek,loze,grande objeto de magia,magic staff,Geek world,báculo,魔法の杖（長い）
 lozedi,portal mágico,Mundo geek,loze,lugar de magia,portal,Geek world,portal mágico,ポータル、転移門
 lozetu,"bichinho mágico, familiar",Mundo geek,loze,filhote de magia,"magical pet, familiar",Geek world,"criatura mágica de compañía, familiar mágico",使い魔
-lanehi,profecia,Mundo geek,lane,palavra de profeta,prophecy,Geek world,profecía,予言
+texakuho,profecia,Mundo geek,texa,futuro + palavra,prophecy,Geek world,profecía,予言
 irobi,"curandeiro, curandeira",Mundo geek,iro,pessoa de curar,healer,Geek world,"curandero, curandera",治療師、ヒーラー
 gerubi,bardo,Mundo geek,geru,pessoa da canção,bard,Geek world,bardo,吟遊詩人
 kopisa,pergaminho,Mundo geek,kopi,grande objeto de papel,scroll,Geek world,pergamino,巻物
@@ -6575,12 +6575,12 @@ gimesu,controle de jogo,Mundo geek,gime,pequeno objeto de jogo,game controller,G
 kinavu,"lag, atraso do servidor",Mundo geek,kina,pequena ação do servidor,lag,Geek world,"lag, retraso del servidor",ラグ、遅延（通信の）
 gimeprotu,"glitch, falha no jogo",Mundo geek,gime,jogo + inseto,glitch,Geek world,"glitch, falla en el juego",グリッチ、一瞬の乱れ
 kunobi,ciborgue,Mundo geek,kuno,pessoa robô,cyborg,Geek world,cíborg,サイボーグ
-lonabi,"elfo, elfa, duende",Mundo geek,lona,pessoa fada,elf,Geek world,"elfo, elfa",エルフ
+dofabito,"elfo, elfa, duende",Mundo geek,dofa,floresta + pessoa,elf,Geek world,"elfo, elfa",エルフ
 posubi,anão da fantasia,Mundo geek,posu,pessoa do ouro,dwarf (fantasy),Geek world,enano (de fantasía),ドワーフ（空想の）
-lonuba,orc,Mundo geek,lonu,grande pessoa monstro,orc,Geek world,orco,オーク（怪物）
-lonubu,goblin,Mundo geek,lonu,pequena pessoa monstro,goblin,Geek world,"duende, goblin",ゴブリン
-lonuri,zumbi,Mundo geek,lonu,vida de monstro,zombie,Geek world,zombi,ゾンビ
-lonusu,"slime, monstrinho de gosma",Mundo geek,lonu,pequeno objeto monstro,slime,Geek world,"slime, monstruito de baba",スライム
+omabito,orc,Mundo geek,oma,temer + pessoa,orc,Geek world,orco,オーク（怪物）
+omabitosu,goblin,Mundo geek,oma,temer + pessoa + objeto pequeno,goblin,Geek world,"duende, goblin",ゴブリン
+irabito,zumbi,Mundo geek,ira,morrer + pessoa,zombie,Geek world,zombi,ゾンビ
+pedageba,"slime, monstrinho de gosma",Mundo geek,peda,lama + bola,slime,Geek world,"slime, monstruito de baba",スライム
 pogiri,fênix,Mundo geek,pogi,vida do fogo,phoenix,Geek world,fénix,不死鳥、フェニックス
 kibaba,"super-herói, super-heroína",Mundo geek,kiba,além de herói,superhero,Geek world,"superhéroe, superheroína",スーパーヒーロー
 ehehe,"kkk, haha",Mundo geek,ehe,riso sem parar,"lol, haha",Geek world,jaja,ははは、笑（ネット用語）
@@ -6592,7 +6592,7 @@ gimekopi,ficha de personagem,Mundo geek,gime,jogo + papel,character sheet,Geek w
 egi ari,renascer,Mundo geek,,nascer de novo,"to respawn, to be reborn",Geek world,"renacer, reaparecer",復活する、生まれ変わる
 ve kuri,lendário,Mundo geek,,da lenda,legendary,Geek world,legendario,伝説の
 agasu vore,golpe crítico,Mundo geek,,ataque extremamente forte,critical hit,Geek world,golpe crítico,会心の一撃、クリティカルヒット
-lona pruve,unicórnio,Mundo geek,,cavalo fada,unicorn,Geek world,unicornio,ユニコーン
+lezaboti pruve,unicórnio,Mundo geek,,cavalo fada,unicorn,Geek world,unicornio,ユニコーン
 zedibito,"alienígena, extraterrestre",Mundo geek,zedi,estrela + pessoa,alien,Geek world,"alienígena, extraterrestre",宇宙人
 tinevade,viagem no tempo,Mundo geek,tine,tempo + viagem,time travel,Geek world,viaje en el tiempo,時間旅行、タイムトラベル
 efa deba,"outro mundo, isekai",Mundo geek,,outro mundo,"another world, isekai",Geek world,"otro mundo, isekai",異世界
@@ -6619,7 +6619,7 @@ dakoba,"veterano da escola, senpai",Ensino,dako,quem está acima na escola,"seni
 dakobu,"calouro, novato da escola, kouhai",Ensino,dako,quem está abaixo na escola,"junior student, freshman",Schooling,"alumno menor, novato de la escuela",後輩
 kuhohi,pronúncia,Escrita e estudo,kuho,som da palavra,pronunciation,Writing and study,pronunciación,発音
 hukobi,"dublador, dubladora",Mundo geek,huko,pessoa da voz,voice actor,Geek world,"actor de voz, doblador",声優
-lonubi,"ogro, oni",Mundo geek,lonu,pessoa monstro,"ogre, oni",Geek world,"ogro, oni",鬼
+podubito,"ogro, oni",Mundo geek,podu,montanha + pessoa,"ogre, oni",Geek world,"ogro, oni",鬼
 vadekezibi,"aventureiro, aventureira",Mundo geek,vade,viagem + história + pessoa,adventurer,Geek world,"aventurero, aventurera",冒険者
 prabadi,"casa de banhos, termas, onsen",Lazer,praba,lugar do banho,"bathhouse, hot spring, onsen",Leisure,"baños termales, onsen",温泉
 behidi,karaokê,Lazer,behi,lugar de cantar,karaoke,Leisure,karaoke,カラオケ
@@ -7814,7 +7814,7 @@ omere,matar bem a saudade,Ações de sentir,,,to really satisfy a longing,Feelin
 omire,matar a saudade,Ações de sentir,,,"to satisfy a longing, to catch up at last",Feeling about something,quitarse la nostalgia,恋しさを晴らす
 omore,matar um pouco a saudade,Ações de sentir,,,to satisfy a longing a little,Feeling about something,quitarse un poco la nostalgia,恋しさを少し晴らす
 omure,mal matar a saudade,Ações de sentir,,,to barely satisfy a longing,Feeling about something,apenas quitarse la nostalgia,恋しさをほんの少し晴らす
-liro,"romance, o namoro",Laços,,,romance (love),Bonds,romance (amor),恋愛
+lalasi,"romance, o namoro",Laços,lala,namorado + coisa,romance (love),Bonds,romance (amor),恋愛
 ufiasi,conservante,Ingredientes,ufia,objeto de conservar,preservative,Ingredients,conservante,保存料
 proyusi,torradeira,Casa,proyu,objeto de pão,toaster,House,tostadora,トースター
 pelidi,"congelador, freezer",Casa,peli,lugar de gelo,freezer,House,congelador,冷凍庫
@@ -7846,7 +7846,7 @@ panovosu,"aspirador, aspirador de pó",Aparelhos,pano,pó + máquina,vacuum clea
 irtadi,"lixeira, lata de lixo",Casa,irta,lugar de descartar,"trash can, garbage can",House,"basurero, cubo de basura",ごみ箱
 dipopetu,entulho,Construção,dipo,muro + lixo,"debris, rubble",Construction,escombros,がれき
 eritate,despertador,Aparelhos,eri,despertar + relógio,alarm clock,Devices,despertador,目覚まし時計
-tivovi,"entupir, obstruir",Processo,tivo,ação de obstáculo,"to clog, to obstruct",Process,"obstruir, atascar",詰まらせる
+davepudovi,"entupir, obstruir",Processo,dave,caminho + pedra + ação,"to clog, to obstruct",Process,"obstruir, atascar",詰まらせる
 papuvi,empilhar,Trabalho,papu,pilha + ação,"to stack, to pile up",Work,"apilar, amontonar",積み重ねる
 kopivi,embrulhar,Trabalho,kopi,ação de papel,to wrap,Work,envolver en papel,包む
 kisovuso,envelope,Documentos,kiso,carta + caixa,envelope,Documents,sobre (de carta),封筒
@@ -8368,12 +8368,12 @@ befivosu,barbeador elétrico,Cuidado,befi,rosto + máquina,"electric shaver, sha
 ulila komu,pesadelo,Mente,,,nightmare,Mind,pesadilla,悪夢
 viseru pa prusu,colher de chá,Porções,,,teaspoon,Portions,cucharadita,小さじ、ティースプーン
 viseru pa proxa,colher de sopa,Porções,,,tablespoon,Portions,cucharada,大さじ、スープスプーン
-lezisu,superstição,O sagrado,lezi,pequeno objeto de fé,superstition,The sacred,superstición,迷信
-ve lezisu,supersticioso,Temperamento,,,superstitious,Temperament,supersticioso,迷信深い
-lumovi,mimar,Convivência,lumo,ação de ajuda,"to spoil (a child), to pamper",Living together,"mimar, consentir",甘やかす
-ve lumovi,mimado,Temperamento,,,spoiled (child),Temperament,"mimado, consentido",甘やかされた
+ahulozi,superstição,O sagrado,ahu,acreditar + bruxa,superstition,The sacred,superstición,迷信
+ve ahulozi,supersticioso,Temperamento,,,superstitious,Temperament,supersticioso,迷信深い
+lomevi,mimar,Convivência,lome,carinho + ação,"to spoil (a child), to pamper",Living together,"mimar, consentir",甘やかす
+ve lomevi,mimado,Temperamento,,,spoiled (child),Temperament,"mimado, consentido",甘やかされた
 ve silu,"híbrido, misturado",Condição das coisas,,,"hybrid, mixed",Condition of things,"híbrido, mezclado",混ざった、ハイブリッドの
-babobi,hipócrita,Temperamento,babo,pessoa de persona,hypocrite,Temperament,hipócrita,偽善者
+kovubefibi,hipócrita,Temperamento,kovu,teatro + rosto + pessoa,hypocrite,Temperament,hipócrita,偽善者
 uyika,ignorante,"Contrários, corpo e força",,,ignorant,"Opposites, body and strength",ignorante,無知な
 ve ave,"cauteloso, cuidadoso",Temperamento,,,"cautious, careful",Temperament,"cauteloso, cuidadoso",用心深い
 ve ego,"persistente, insistente",Temperamento,,,"persistent, insistent",Temperament,"persistente, insistente",粘り強い
@@ -8389,12 +8389,12 @@ mobavubovi,coroar,Governo,moba,governante + chapéu + ação,to crown,Government
 pemaxivovi,derrapar,Viagem,pema,borracha + roda + ação,to skid,Travel,"derrapar, patinar con el auto",スリップする
 gurivi,embaralhar,Jogos de mesa,guri,ação de baralho,to shuffle,Board games,barajar,カードを切る、シャッフルする
 potevi,enferrujar,Processo,pote,ação de ferrugem,to rust,Process,oxidarse,さびる
-lirevi,engravidar,Reprodução,lire,ação de gravidez,to get pregnant,Reproduction,"quedar embarazada, embarazarse",妊娠する
+balebifevi,engravidar,Reprodução,bale,mãe + barriga + ação,to get pregnant,Reproduction,"quedar embarazada, embarazarse",妊娠する
 ga ubiba,"enlouquecer, ficar louco",Processo,,,"to go crazy, to go mad",Process,"volverse loco, enloquecer",気が狂う
 sepavi,envenenar,Crime,sepa,ação de veneno,to poison,Crime,envenenar,毒を盛る
 pilopuzevi,evaporar,Processo,pilopuze,ação de vapor,to evaporate,Process,evaporarse,蒸発する
 bebivi,farejar,Animais,bebi,ação de nariz,to sniff,Animals,olfatear,くんくんかぐ
-lirovi,"flertar, paquerar",Laços,liro,ação de romance,to flirt,Bonds,"coquetear, flirtear",口説く
+lalavi,"flertar, paquerar",Laços,lala,namorado + ação,to flirt,Bonds,"coquetear, flirtear",口説く
 deyo pa vodisa,naufrágio,Desastres,,,shipwreck,Disasters,naufragio,難破
 hixivi,suspeitar,Crime,hixi,ação de suspeito,to suspect,Crime,sospechar,疑いをかける
 mizuvi,torturar,Crime,mizu,ação de tormento,to torture,Crime,torturar,拷問する
@@ -8645,7 +8645,7 @@ visesu,panela de pressão,Objetos,vise,panela fechada,pressure cooker,Objects,ol
 vakuso,espremedor,Aparelhos,vaku,aparelho de suco,juicer,Devices,exprimidor,ジューサー
 vikusi,plugue,Aparelhos,viku,objeto da tomada,electrical plug,Devices,clavija,差し込みプラグ
 epaveyu,controle remoto,Aparelhos,epa,longe de + chave,remote control,Devices,"control remoto, mando a distancia",リモコン
-lefisi,fita adesiva,Objetos,lefi,fita que cola,"adhesive tape, sticky tape",Objects,cinta adhesiva,粘着テープ
+pivasi,fita adesiva,Objetos,piva,cola + coisa,"adhesive tape, sticky tape",Objects,cinta adhesiva,粘着テープ
 pefesi,pá de lixo,Casa,pefe,objeto da vassoura,dustpan,House,recogedor,ちりとり
 vulu,porta-moedas,Objetos,,,coin purse,Objects,monedero,小銭入れ
 hemu,escravo,Poder,,,slave,Power,esclavo,奴隷

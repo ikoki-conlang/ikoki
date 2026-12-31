@@ -37,7 +37,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *amizu* | dear, fondness |
 | *lome* | affection, tenderness |
 | *bohuplefri* | to hug |
-| *loma* | kiss |
+| *luma* | kiss |
 | *alilusi* | plushie, stuffed animal |
 | *prixetu* | kitten |
 | *prutitu* | bunny |
@@ -103,18 +103,18 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *gerubi* | bard |
 | *pruvevupe* | knight |
 | *lone* | dragon |
-| *lonabi* | elf |
+| *dofabito* | elf |
 | *posubi* | dwarf (fantasy) |
-| *lonuba* | orc |
-| *lonubu* | goblin |
-| *lonusu* | slime |
-| *lonuri* | zombie |
+| *omabito* | orc |
+| *omabitosu* | goblin |
+| *pedageba* | slime |
+| *irabito* | zombie |
 | *pogiri* | phoenix |
-| *lona pruve* | unicorn |
+| *lezaboti pruve* | unicorn |
 | *lono* | vampire |
 | *dofara* | werewolf |
 | *lana* | angel |
-| *lano* | demon |
+| *pogileza* | demon |
 | *domihoma* | dungeon |
 | *domi* | castle |
 | *lozedi* | portal |
@@ -135,7 +135,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *lozesi* | potion |
 | *lozetu* | magical pet, familiar |
 | *lezavi* | to summon |
-| *lanehi* | prophecy |
+| *texakuho* | prophecy |
 | *kopisa* | scroll |
 | *xevavela* | bow (weapon) |
 | *vere* | spear |

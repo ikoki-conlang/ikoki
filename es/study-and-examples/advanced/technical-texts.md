@@ -9,12 +9,12 @@
 | ikoki | Español |
 |---|---|
 | Nis aipa abu, efa hu aipa. | Algunas cosas dependen de nosotros, otras no dependen. |
-| Hari, mazo la magi aipa abu. | La opinión, el impulso y el deseo dependen de nosotros. |
+| Hari, bovamesi la magi aipa abu. | La opinión, el impulso y el deseo dependen de nosotros. |
 | Besu, liha la anipu hu aipa. | El cuerpo, la fama y la riqueza no dependen. |
-| Tahe hu gi afimu, la hu gi umifa. | Un suceso no es bueno, y no es malo. |
-| Himi opi di mizova bito. | El juicio sobre él perturba a la persona. |
+| Tuhi hu gi afimu, la hu gi umifa. | Un suceso no es bueno, y no es malo. |
+| Himi opi di yulemesivi bito. | El juicio sobre él perturba a la persona. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | La persona sabia quiere lo que sucede. No espera lo que ella quiere. |
-| Da gi meza. | Esto es el amor al destino. |
+| Da gi mesidave. | Esto es el amor al destino. |
 | Pi tuza, bi bibesekivi uvima pa ote. | Por la mañana, ella imagina las dificultades del día. |
 | Pi eto, bi gekovi ke vi bi to avu. | Por la noche, ella verifica lo que hizo. |
 | Oribo hu gi mozu: di gi nasu pa dari. | La muerte no es un mal: es parte de la naturaleza. |
@@ -37,16 +37,16 @@
 
 | ikoki | Español |
 |---|---|
-| Ku nis iri, la hu prozu? | ¿Por qué existe algo, y no la nada? |
+| Ku nis iri, la hu unudeba? | ¿Por qué existe algo, y no la nada? |
 | Prazi gi ke? | ¿Qué es el ser? |
 | Nas go, lo nis ge. | Todo cambia, pero algo permanece. |
-| Prulo gi dire pi prezu. Dire gi prulo pi preza. | La semilla es un árbol en potencia. El árbol es una semilla en acto. |
+| Prulo gi dire pi prazisu. Dire gi prulo pi prazisa. | La semilla es un árbol en potencia. El árbol es una semilla en acto. |
 | Ke vi gi ze ofu ke vi gi zo. | Lo que está arriba combina con lo que está abajo. |
 | Zuga la zugu kre fi gafi. | El macrocosmos y el microcosmos tienen el mismo ritmo. |
 | Nas prekuyulevi, nus gi ve iga. | Todo vibra, nada está parado. |
 | Na daroyule kre edadave la eyidave. | Toda marea tiene flujo y reflujo. |
 | Sekikuho hu gi visi. | El símbolo no es la cosa. |
-| Ka fape babu pa ibi fape ibi. | Quien conoce su propia sombra se conoce a sí mismo. |
+| Ka fapivi babu pa ibi fapivi ibi. | Quien conoce su propia sombra se conoce a sí mismo. |
 
 ## En el hospital · Pi Diye
 
@@ -66,7 +66,7 @@
 | ikoki | Español |
 |---|---|
 | Bu ize: himu asi. | Todos se levantan: el juez entra. |
-| Hiba homi himibi alu nameprebi. | El fiscal acusa al reo, por lavado de dinero. |
+| Hiba boxuhoxivi himibi alu nameprebi. | El fiscal acusa al reo, por lavado de dinero. |
 | Bamobi ova himibi: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
 | Hoxo hivavi eho. | El testigo jura decir la verdad. |
 | Akebi ako kasi. | El perito explica el documento. |
@@ -88,7 +88,7 @@
 | Ti, kanekoni gevovi. | Ahora, el programa funciona. |
 | Ba avu uno afaluse. | Hago una copia de seguridad. |
 | Kemoti: kli, kana givavi ke. | Atención: a veces, la inteligencia artificial inventa cosas. |
-| Alu da, ba kla gekovi hori. | Por esto, siempre verifico el resultado. |
+| Alu da, ba kla gekovi itasi. | Por esto, siempre verifico el resultado. |
 
 ## Seguridad digital · Kixi
 
@@ -114,12 +114,12 @@
 | Hifu zare hu odi pa di. | Ni la luz huye de él. |
 | Dara ane. | El universo crece. |
 
-## La célula · Privo
+## La célula · Birovuso
 
 | ikoki | Español |
 |---|---|
-| Na privi kre privo. | Toda criatura tiene células. |
-| Yara efli privo. | La membrana celular protege la célula. |
+| Na privi kre birovuso. | Toda criatura tiene células. |
+| Yara efli birovuso. | La membrana celular protege la célula. |
 | Yiri irko yaru. | El núcleo de la célula guarda el ADN. |
 | Yaru gi kipu pu besu. | El ADN es una instrucción para el cuerpo. |
 | Provo go kipu. | Una mutación cambia la instrucción. |
@@ -133,8 +133,8 @@
 | Kiyu kre uno uziha. | El científico tiene una duda. |
 | Bi adru kiru. | Él crea una hipótesis. |
 | Bi avu kiyosi, la isivi nas. | Él hace un experimento, y mide todo. |
-| Li hori gi efa, bi go kiru, hu hori. | Si el resultado es otro, él cambia la hipótesis, no el resultado. |
-| Kira hu gi hiru: di kre hire. | Una teoría no es una corazonada: tiene evidencia. |
+| Li itasi gi efa, bi go kiru, hu itasi. | Si el resultado es otro, él cambia la hipótesis, no el resultado. |
+| Kira hu gi hiru: di kre hirasi. | Una teoría no es una corazonada: tiene evidencia. |
 | Uni la uni gi una, pi tri zido. | Dos y dos son cuatro, en cualquier planeta. |
 
 ## Una operación · Uno Nati
@@ -159,7 +159,7 @@
 | Uno geye kre une gihi, lu fe. | Un acorde tiene tres notas musicales, o más. |
 | Sa gihi uno su gihi une, gayi gi gayisa une. | De do hasta mi, el intervalo es una tercera mayor. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | De do hasta sol, el intervalo es una quinta justa. |
-| Giya adru mosi, la giyi tavo. | La dominante crea tensión, y la tónica resuelve. |
+| Giya adru mososi, la giyi tovo. | La dominante crea tensión, y la tónica resuelve. |
 | Usopreku hu gi uno uzika: di emo dave. | La disonancia no es un error: pide un camino. |
 | Guyu aiha diso, la asu efa desi. | La cadencia rota promete la casa, y abre otra puerta. |
 

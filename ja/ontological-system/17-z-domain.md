@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ _バージョン0.071a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zare* 光 |  |  |  |
-| **E** |  | *zere* 松明、たいまつ |  |  | *zeru* マッチ |
+| **E** |  | *zere* 松明、たいまつ |  |  |  |
 | **I** |  |  | *ziri* 目に見える |  |  |
 | **U** |  |  |  | *zuro* ろうそく |  |
 

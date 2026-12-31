@@ -418,8 +418,8 @@
 
 | ikoki | Español |
 |---|---|
-| Bem prazo gi ve lumovi! | ¡Tu perro está mimado! |
-| Ba ake. Ba lumovi bi so ne. | Lo sé. Lo mimo demasiado. |
+| Bem prazo gi ve lomevi! | ¡Tu perro está mimado! |
+| Ba ake. Ba lomevi bi so ne. | Lo sé. Lo mimo demasiado. |
 | Uku bi aixo? | ¿Obedece? |
 | Hu. Bi kla oxia. | No. Siempre desobedece. |
 | Uzita, bi to pretivi bam vebu. | Ayer royó mi zapato. |

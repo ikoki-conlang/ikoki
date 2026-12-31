@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/11-3D-spatial-coordinates.md) · [Español](../es/docs/11-3D-spatial-coordinates.md) · [日本語](../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 ## The three axes
 

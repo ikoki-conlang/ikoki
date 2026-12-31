@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,8 +74,9 @@ Tempo e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *tabe* vida adulta | *tabi* fase da vida | *tabo* adolescência |  |
-| **E** |  |  | *tebi* geração |  |  |
+| **A** |  |  | *tabi* fase da vida |  |  |
+
+**Palavras maiores:** *tabisa* vida adulta, *tabisu* adolescência.
 
 ## T-G: Vida de um produto
 
@@ -93,11 +94,12 @@ Tempo e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  |  | *tavo* resolver |  |
 | **E** |  | *teve* desafio |  | *tevo* trégua |  |
-| **I** | *tiva* oportunidade | *tive* mudança | *tivi* situação | *tivo* obstáculo | *tivu* crise |
+| **I** | *tiva* oportunidade |  | *tivi* situação |  | *tivu* crise |
+| **O** |  |  |  | *tovo* resolver |  |
+| **U** | *tuva* mudança |  |  |  |  |
 
-**Palavras maiores:** *tivovi* entupir, obstruir.
+**Palavras maiores:** *tuvasa* transformação, *tuvasavi* transformar.
 
 
 ## T-R: O ciclo da natureza
@@ -136,9 +138,11 @@ Tempo e fala.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taha* destino | *tahe* acontecimento, evento | *tahi* circunstância | *taho* coincidência | *tahu* acaso |
-| **E** |  |  | *tehi* fenômeno |  |  |
-| **I** |  |  | *tihi* vez |  |  |
+| **A** | *taha* destino |  | *tahi* circunstância |  | *tahu* acaso |
+| **I** |  |  | *tihi* vez, ocasião |  |  |
+| **U** |  |  | *tuhi* acontecimento, evento |  |  |
+
+**Palavras maiores:** *tahusi* coincidência, *tuhisa* fenômeno.
 
 ## T-N: Medidas de tempo
 
@@ -152,7 +156,7 @@ Tempo e quantidade.
 | **O** | *tona* hora |  |  | *tono* século | *tonu* ano |
 | **U** |  | *tune* mês | *tuni* momento |  | *tunu* segundo |
 
-**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenikeyi* arqueologia, *tenikiyo* backtest, *tenira* dinossauro, *teniru* recentemente, *tinedeba* relatividade, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
+**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenibise* vestígio, *tenibola* ancestral, *tenikeyi* arqueologia, *tenikiyo* backtest, *tenira* dinossauro, *teniru* recentemente, *tinedeba* relatividade, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
 
 ## T-D: Clima e estações
 
@@ -189,7 +193,7 @@ Tempo e lado.
 |---|---|---|---|---|---|
 | **E** | *texa* futuro |  |  |  |  |
 
-**Palavras maiores:** *texamesi* expectativa, *texaru* posteriormente.
+**Palavras maiores:** *texabito* profeta, *texakuho* profecia, *texamesi* expectativa, *texaru* posteriormente.
 
 ## T-Z: Sorte e permanência
 

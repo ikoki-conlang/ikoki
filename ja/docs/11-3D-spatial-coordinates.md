@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · [Português](../../pt/docs/11-3D-spatial-coordinates.md) · [Español](../../es/docs/11-3D-spatial-coordinates.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 ## 三つの軸
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** | *soka* espejo | *soke* dibujante |  | *soko* dibujar | *soku* película |
 | **U** |  |  |  | *suko* pantalla | *suku* fotógrafo |
 
-**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikezi* historieta, cómic, *sekikuho* señal, símbolo, *sekisoku* anime, *sekivu* garabatear, garabato, *sikedumo* estudio (de grabación), *sikekane* tarjeta de video, *sikekoni* código QR, *sikesi* portarretratos, *sokubi* cineasta, *sokudiso* cine, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sokuvi* filmar, *sukodato* ventana de programa, *sukodatosu* pestaña del navegador, *sukokehu* subtítulo, *sukokuho* menú, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
+**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikezi* historieta, cómic, *sekikuho* señal, símbolo, *sekisoku* anime, *sekivu* garabatear, garabato, *sikedumo* estudio (de grabación), *sikekane* tarjeta de video, *sikekoni* código QR, *sikesi* portarretratos, *sokasase* simetría, *sokubi* cineasta, *sokudiso* cine, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sokuvi* filmar, *sukodato* ventana de programa, *sukodatosu* pestaña del navegador, *sukokehu* subtítulo, *sukokuho* menú, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
 
 ## S-B: Física
 
@@ -95,11 +95,10 @@ Forma y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sama* armonía | *same* orden de las cosas | *sami* arreglo | *samo* desorden (falta de orden) | *samu* caos |
-| **E** | *sema* simetría |  |  |  | *semu* asimetría |
+| **A** | *sama* armonía |  | *sami* arreglo |  | *samu* caos |
 | **I** |  |  | *simi* patrón |  |  |
 
-**Palabras más largas:** *samevi* poner en orden.
+**Palabras más largas:** *samisa* orden de las cosas, *samivi* poner en orden, *samusu* desorden (falta de orden).
 
 ## S-G: Materia y energía
 
@@ -165,10 +164,9 @@ Forma y habla.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *saha* reflejo fiel | *sahe* representación | *sahi* signo | *saho* simulación | *sahu* simulacro |
-| **E** | *seha* hiperrealidad |  |  |  |  |
 | **I** | *siha* fascinación |  | *sihi* seducción |  | *sihu* desencanto |
 
-**Palabras más largas:** *sahevi* representar en imagen, *sahovi* simular, *sihivi* seducir.
+**Palabras más largas:** *sahevi* representar en imagen, *sahovi* simular, *sahusa* hiperrealidad, *sihivi* seducir.
 
 ## S-D: Construcción
 

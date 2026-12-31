@@ -399,13 +399,13 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | ikoki | Português | Ao contrário |
 |---|---|---|
 | *lone* | dragão |  |
-| *lona* | fada |  |
-| *lonu* | monstro |  |
+| *lezaboti* | fada |  |
+| *omaproda* | monstro |  |
 | *luzu* | fantasma |  |
 | *loze* | magia, bruxaria |  |
 | *lozi* | bruxa, bruxo |  |
 | *lozehi* | feitiço, encantamento |  |
 | *soka* | espelho |  |
 | *kiba* | herói, heroína |  |
-| *mera* | esperança |  |
+| *mira* | esperança |  |
 | *heri* | segredo |  |

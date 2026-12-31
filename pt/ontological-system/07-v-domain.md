@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -198,7 +198,7 @@ Fazer e quantidade.
 | **O** |  | *vone* alfinete | *voni* tecido, pano | *vono* remendo |  |
 | **U** | *vuna* roupa colorida, colorido |  | *vuni* estampa |  | *vunu* estampa de bolinhas |
 
-**Palavras maiores:** *vanavi* bordar, *vanibi* costureira, *vanidu* ponto, de costura, *venovi* abotoar, *vonibexi* peruca, *vonibi* múmia, *vonida* acampamento, *vonide* barraca, *vonidi* cabideiro, *vonigori* textura musical, *vonisa* terno, *vonisase* listra, *voniso* feltro, *vonisu* retalho, *vonisube* bainha, *vonivi* vestir, *vonovi* remendar, *vunari* pavão.
+**Palavras maiores:** *vanavi* bordar, *vanibi* costureira, *vanidu* ponto, de costura, *venovi* abotoar, *vonibexi* peruca, *vonibi* múmia, *vonida* acampamento, *vonide* barraca, *vonidi* cabideiro, *vonigori* textura musical, *vonisa* terno, *vonisase* listra, *voniso* feltro, *vonisu* retalho, *vonisube* bainha, *vonivela* fita, *vonivi* vestir, *vonovi* remendar, *vunari* pavão.
 
 ## V-D: Viagem
 
@@ -226,7 +226,7 @@ Fazer e vínculos.
 | **O** |  | *vole* mochila |  | *volo* estojo | *volu* fio |
 | **U** | *vula* máquina de costura |  | *vuli* dedal | *vulo* anel | *vulu* porta-moedas |
 
-**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velavido* reboque, *velaxivo* polia, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
+**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velavido* reboque, *velaxivo* polia, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulobito* noivo, *vulopresa* rosquinha.
 
 ## V-X: Roupas e tecelagem
 
@@ -250,7 +250,7 @@ Fazer e profundidade.
 | **A** | *vaya* bisturi |  | *vayi* instrumento médico |  | *vayu* termômetro |
 | **E** |  | *veye* cadeira de rodas |  | *veyo* muleta | *veyu* chave |
 | **I** | *viya* telescópio |  | *viyi* microscópio |  | *viyu* lente |
-| **O** | *voya* secador de cabelo | *voye* barbeador, gilete, lâmina de barbear |  |  |  |
+| **O** |  | *voye* barbeador, gilete, lâmina de barbear |  |  |  |
 | **U** |  |  |  |  | *vuyu* bengala |
 
 **Palavras maiores:** *veyusi* argola de chaves, chaveiro, *veyuvi* trancar, *veyuyudo* fechadura.

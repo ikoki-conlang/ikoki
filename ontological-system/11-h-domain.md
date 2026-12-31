@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** |  |  |  | *hoko* accent |  |
 | **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hakuvi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikekopi* questionnaire, *hikesodi* question mark, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukodave* channel, canal, *hukodavevi* to broadcast, to transmit, *hukokeyi* oratory, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukoprado* parrot, *hukosa* megaphone, *hukoveyu* C clef, *hukovosu* microphone, *hukovulo* quotation marks.
+**Longer words:** *hakuvi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikekime* skepticism, *hikekopi* questionnaire, *hikesodi* question mark, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukodave* channel, canal, *hukodavevi* to broadcast, to transmit, *hukokeyi* oratory, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukoprado* parrot, *hukosa* megaphone, *hukoveyu* C clef, *hukovi* to declare, *hukovosu* microphone, *hukovulo* quotation marks.
 
 ## H-B: Who speaks in court
 
@@ -82,10 +82,10 @@ Speech and feeling.
 | **A** |  |  |  | *hamo* court | *hamu* defender |
 | **E** |  | *heme* reparation |  |  | *hemu* slave |
 | **I** | *hima* supreme court |  | *himi* trial, judgment |  | *himu* judge |
-| **O** | *homa* prison | *home* fine (penalty) | *homi* to accuse |  |  |
+| **O** | *homa* prison | *home* fine (penalty) |  |  |  |
 | **U** | *huma* torture |  | *humi* punishment |  |  |
 
-**Longer words:** *hamobito* party (to a case), *hamohate* conviction, *hamohatevi* to convict, to condemn, *hamoheri* court confidentiality, *hamokopi* appellate ruling, *hamokuho* court decision, *hamoplikobi* court clerk, *hamovoma* appellate judge, *himibi* defendant, *himivi* to judge, *homadu* cage, *homaname* bail, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *homibi* accuser, *humivi* to punish.
+**Longer words:** *hamobito* party (to a case), *hamohate* conviction, *hamohatevi* to convict, to condemn, *hamoheri* court confidentiality, *hamokopi* appellate ruling, *hamokuho* court decision, *hamoplikobi* court clerk, *hamovoma* appellate judge, *himibi* defendant, *himivi* to judge, *homadu* cage, *homaname* bail, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *humivi* to punish.
 
 ## H-G: Branches of law
 
@@ -115,13 +115,13 @@ Speech and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *hari* opinion |  | *haru* reality |
-| **E** |  | *here* fact | *heri* secret | *hero* rumor | *heru* misunderstanding, mistaken belief |
-| **I** | *hira* proof | *hire* evidence | *hiri* argument | *hiro* clue | *hiru* guess, hunch |
-| **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
-| **U** | *hura* revelation | *hure* confession | *huri* case | *huro* disguise | *huru* fraud |
+| **A** | *hara* to correct |  | *hari* opinion |  | *haru* reality |
+| **E** |  | *here* fact | *heri* secret | *hero* rumor |  |
+| **I** | *hira* proof |  | *hiri* argument |  | *hiru* guess, hunch |
+| **O** |  | *hore* precision |  | *horo* slip |  |
+| **U** | *hura* revelation |  | *huri* case |  | *huru* fraud |
 
-**Longer words:** *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *heriprazo* fox, *heripreti* weasel, ferret, *herisi* hidden, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
+**Longer words:** *heresu* clue, *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *heriprazo* fox, *heripreti* weasel, ferret, *herisi* hidden, *herivi* to blackmail, *herivibe* disguise, *herobi* gossip, *hirasi* evidence, *hiruvi* to estimate, *hurusu* misunderstanding, mistaken belief, *huruvi* to deceive.
 
 ## H-S: Grammar
 
@@ -156,7 +156,7 @@ Speech and quantity.
 | **A** | *hana* declaration, statement |  | *hani* expression |  | *hanu* omission |
 | **E** |  | *hene* recommendation |  | *heno* complaint |  |
 | **I** | *hina* evaluation, assessment |  |  |  |  |
-| **O** | *hona* to declare |  | *honi* to express | *hono* to mention |  |
+| **O** |  |  |  | *hono* to mention |  |
 | **U** |  |  |  |  | *hunu* insult |
 
 **Longer words:** *henevi* to recommend, *hinavi* to evaluate, *hunuvi* to insult.
@@ -196,7 +196,7 @@ Speech and side.
 | **O** |  |  | *hoxi* crime | *hoxo* witness |  |
 | **U** | *huxa* criminal organization | *huxe* thief | *huxi* gang |  | *huxu* accomplice |
 
-**Longer words:** *haxuvi* to threaten, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal law, *hoxibamokahe* criminal code, *hoxibi* criminal, *hoxovi* to testify, *huxeproda* raccoon.
+**Longer words:** *haxuvi* to threaten, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal law, *hoxibamokahe* criminal code, *hoxibi* criminal, *hoxihuko* confession, *hoxovi* to testify, *huxeproda* raccoon.
 
 ## H-Y: The case
 

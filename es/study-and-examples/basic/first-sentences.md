@@ -110,7 +110,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Kre ahizu. | Estoy seguro. |
 | Kre alimu. | Tengo valor. |
 | Ba abra erimo. | Siento nostalgia. |
-| Kre mera. | Tengo esperanza. |
+| Kre mira. | Tengo esperanza. |
 | Bi gi abinu. | Ella es generosa. |
 | Bi gi umiga. | Él es perezoso. |
 | Bi gi agesu. | Él es muy fuerte. |
@@ -136,7 +136,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Ba ode afimu. | Yo conduzco bien. |
 | Xiva to iga. | El tráfico se detuvo. |
 | Bi ohe. | Él miente. |
-| Bi to mare. | Ella sonrió. |
+| Bi to mimu. | Ella sonrió. |
 | Bi to izu. | Él cayó. |
 | Dure to ari. | Salió el sol. |
 | Tine eda. | El tiempo pasa. |
@@ -158,7 +158,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Mi bavu proyu. | Quiero comer pan. |
 | Hu mi proxa. | No quiero sopa. |
 | Ba gle gori. | Me gusta la música. |
-| Emu lumo. | Necesito ayuda. |
+| Emu evisi. | Necesito ayuda. |
 | Te ire. | Voy a dormir. |
 | Bi hu gi ada. | Él no está aquí. |
 | Vido gi afitu. | El auto es nuevo. |
@@ -231,7 +231,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Abo bavu pi presidi. | Comemos en la cocina. |
 | Abo gi abipu. | Somos amigos. |
 | Abo kre prazo. | Tenemos un perro. |
-| Abo emu lumo. | Necesitamos ayuda. |
+| Abo emu evisi. | Necesitamos ayuda. |
 | Bo afli pi dobi. | Ellos viven en la ciudad. |
 | Bo kre anisu diso. | Ellos tienen una casa grande. |
 | Botu gi pi dako. | Los niños están en la escuela. |
@@ -283,9 +283,9 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Ba gle ode. | Me gusta conducir. |
 | Nema gi aneru. | El precio es muy alto. |
 | Name to ita. | El dinero se acabó. |
-| Bi to tavo oxiko. | Ella resolvió el problema. |
+| Bi to tovo oxiko. | Ella resolvió el problema. |
 | Bi to toso gre. | Él tardó mucho. |
-| To hora uzika. | Corregí el error. |
+| To hara uzika. | Corregí el error. |
 | Ahiru gi akinu. | La verdad es simple. |
 | Umila gi amisu. | El miedo es normal. |
 | Opizo gi afihu. | La paz es importante. |
@@ -293,7 +293,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Bam bila gi akemu. | Mi hermana es muy inteligente. |
 | Ba ihu pi be. | Confío en ti. |
 | Bi kre umila pa usiba. | Ella tiene miedo de la oscuridad. |
-| Bi to udi mera. | Él perdió la esperanza. |
+| Bi to udi mira. | Él perdió la esperanza. |
 | Gime gi uvema. | El juego es muy difícil. |
 | Abo ifu gime. | Ganamos el juego. |
 | Bo to ufi gime. | Ellos perdieron el juego. |
@@ -313,7 +313,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Gori gi akiru. | La música es bonita. |
 | To irka name tizi. | Recibí dinero hoy. |
 | Be ahimu kre epibo. | Debes de tener hambre. |
-| Ba fape dave. | Conozco el camino. |
+| Ba fapivi dave. | Conozco el camino. |
 | Bam bise eribovi. | Me duele el pie. |
 | Bi kre nuya pi duha. | Ella tiene una cuenta en el banco. |
 | Ba ipli vi be eyi. | Espero que vuelvas. |
@@ -443,10 +443,10 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Li gi utida, usa dato. | Si hace frío, cierra la ventana. |
 | Alimu gi anisu efe umila. | La valentía es más grande que el miedo. |
 | Ukiha pa eto ilke ba. | El silencio de la noche me calma. |
-| Bi to mare, ko to bri boli. | Ella sonrió cuando vio a su hijo. |
+| Bi to mimu, ko to bri boli. | Ella sonrió cuando vio a su hijo. |
 | Bi kre ne name, lo hu iri amiru. | Él tiene mucho dinero, pero no es feliz. |
 | Kre ahizu vi bi te adi. | Estoy seguro de que ella va a llegar. |
-| Abo to tavo oxiko pe lumo. | Resolvimos el problema sin ayuda. |
+| Abo to tovo oxiko pe evisi. | Resolvimos el problema sin ayuda. |
 | Bi kahevi gori, la bi gorivi goge afemu. | Ella estudia música y toca el piano muy bien. |
 | Bam boli mi gimevi gimehi po ba. | Mi hijo quiere jugar ajedrez conmigo. |
 | Fa aniru boto pa dako gi bam bulo. | El niño más alto de la escuela es mi hermano. |

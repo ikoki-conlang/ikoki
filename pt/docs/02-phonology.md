@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 ## Visão geral
 
@@ -26,16 +26,16 @@ A ordem abaixo é a ordem dos assuntos. Veja [o sistema ontológico](09-ontologi
 | **T** | /t/ | oclusiva, ponta da língua | surda | *t* de *stop* | *t* de *tatu* | *tine*, tempo |
 | **K** | /k/ | oclusiva, fundo da língua | surda | *k* de *sky* | *c* de *casa* | *kahe*, livro |
 | **B** | /b/ | oclusiva, lábios | sonora | *b* de *ball* | *b* de *buba* | *bale*, mãe |
-| **M** | /m/ | nasal, lábios | sonora | *m* de *moon* | *m* de *mala* | *mera*, esperança |
+| **M** | /m/ | nasal, lábios | sonora | *m* de *moon* | *m* de *mala* | *mira*, esperança |
 | **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gatisa*, nunca o de *gelo* | *gori*, música |
 | **V** | /v/ | fricativa, lábio e dentes | sonora | *v* de *van* | *v* de *vaca* | *vido*, carro |
 | **R** | /ɾ/ | um toque da língua | sonora | *tt* do *butter* americano | *r* de *caro* | *proyu*, pão |
 | **S** | /s/ | fricativa, ponta da língua | surda | *s* de *sun*, nunca o de *rose* | *s* de *sapu*, nunca o de *casa* | *safi*, vermelho |
-| **F** | /f/ | fricativa, lábio e dentes | surda | *f* de *fan* | *f* de *faca* | *fape*, conhecer alguém |
+| **F** | /f/ | fricativa, lábio e dentes | surda | *f* de *fan* | *f* de *faca* | *fapivi*, conhecer alguém |
 | **H** | /h/ | sopro | surda | *h* de *hat* | *rr* de *carro* | *huki*, resposta |
 | **N** | /n/ | nasal, ponta da língua | sonora | *n* de *not* | *n* de *nada* | *name*, dinheiro |
 | **D** | /d/ | oclusiva, ponta da língua | sonora | *d* de *dog* | *d* de *dadi* | *diso*, casa |
-| **L** | /l/ | lateral, ponta da língua | sonora | *l* de *let* | *l* de *lata* | *lumo*, ajuda |
+| **L** | /l/ | lateral, ponta da língua | sonora | *l* de *let* | *l* de *lata* | *evisi*, ajuda |
 | **X** | /ʃ/ | fricativa, atrás dos dentes | surda | *sh* de *ship* | *x* de *xale* | *xeye*, diagonal |
 | **Y** | /ʒ/ | fricativa, atrás dos dentes | sonora | *s* de *measure* | *j* de *já* | *yolu*, praia |
 | **Z** | /z/ | fricativa, ponta da língua | sonora | *z* de *zoo* | *z* de *zebra* | *zedi*, estrela |
@@ -188,7 +188,7 @@ Um *i* de apoio separa o que o Ikoki não consegue dizer: *tra Brasili*, Brasil.
 | *bola* | família | *pilo* | água |
 | *boli* | filho | *boru* | febre |
 | *diso* | casa | *dixi* | estrebaria |
-| *devi* | rua | *tavo* | resolver |
+| *devi* | rua | *tovo* | resolver |
 | *beri* | médico | *behi* | cantar |
 | *duna* | quarenta | *tona* | hora |
 | *kahe* | livro | *prolakime* | causa |

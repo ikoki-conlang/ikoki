@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.072a (diciembre de 2026)
+
+Las personas, los lazos, la vida interior, la filosofía y la religión están en orden. **Con esto la reforma está completa:** fuera de las tablas escritas, toda palabra de cuatro letras que mezcla los equipos de vocales es un ladrillo.
+
+- **158 compuestas nuevas:** *luzokahe* Biblia, *balebife* embarazo, *davepudo* obstáculo.
+- **Subir y bajar en la vida:** *izebiro* evolución, *izobiro* decadencia.
+- **Las corrientes de pensamiento terminan en** *kime* (*bibekime* idealismo, *bitokime* humanismo).
+- **Fáciles de recordar:** *egimesi* reconciliación, *birokahe* genoma, *bafovasovi* traicionar, *unudeba* la nada.
+- **Cambios de cada día:** sonreír ahora es *mimu*, beso es *luma*, esperanza es *mira* y mucho gusto es *Ne mego*.
+- **Traductor:** salado y agrio salen bien en los cuatro idiomas, y también peludo y presentar una queja en inglés.
+
 ## 0.071a (diciembre de 2026)
 
 La naturaleza, los animales, los lugares, las calles y el transporte están en orden.

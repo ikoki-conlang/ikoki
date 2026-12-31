@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 ## Where to go
 
@@ -23,7 +23,7 @@ _Version 0.071a_
 
 ## Documentation
 
-| File | About |
+| Filisi | About |
 |---|---|
 | [01. Philosophy](docs/01-philosophy.md) | why the language is the way it is |
 | [02. Phonology](docs/02-phonology.md) | the 17 consonants, the 5 vowels, stress and pauses |

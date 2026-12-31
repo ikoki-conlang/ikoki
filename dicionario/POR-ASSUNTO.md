@@ -9,12 +9,12 @@
 | Palavra | Português |
 |---|---|
 | tihi | vez, ocasião |
-| tahe | acontecimento, evento |
+| tuhi | acontecimento, evento |
 | taha | destino |
 | tahi | circunstância |
-| taho | coincidência |
+| tahusi | coincidência |
 | tahu | acaso |
-| tehi | fenômeno |
+| tuhisa | fenômeno |
 
 ## Acontecimentos
 
@@ -23,10 +23,10 @@
 | tevo | trégua |
 | tiva | oportunidade |
 | obire | alívio |
-| tive | mudança |
+| tuva | mudança |
 | tivi | situação |
 | teve | desafio |
-| tivo | obstáculo |
+| davepudo | obstáculo |
 | tivu | crise |
 | obare | alívio extremo |
 | obere | muito alívio |
@@ -550,7 +550,7 @@
 | iki | como |
 | oko | quanto |
 | uku | se, será que (abre pergunta de sim ou não) |
-| kiho | lápis |
+| pabekuke | lápis |
 | ikohe | ortografia |
 | kihu | apontador |
 | akivi | memorizar, decorar |
@@ -616,7 +616,7 @@
 | ele | por outro lado |
 | olo | de qualquer forma |
 | ulu | enfim, finalmente, afinal |
-| lefi | fita |
+| vonivela | fita |
 | lefo | cadarço |
 | elisi | exemplo |
 
@@ -826,16 +826,16 @@
 | pulavi | enxaguar |
 | opevu | enrolar |
 | busoso | aplaudir, aplauso, bater palmas |
-| hona | declarar |
-| honi | expressar |
+| hukovi | declarar |
+| mesivi | expressar |
 | hono | mencionar |
 | anivuvi | alisar, passar roupa |
-| mare | sorrir |
-| tavo | resolver |
+| mimu | sorrir |
+| tovo | resolver |
 | toso | demorar |
-| hora | corrigir |
-| lepu | trair |
-| homi | acusar |
+| hara | corrigir |
+| bafovasovi | trair |
+| boxuhoxivi | acusar |
 | misu | sofrer |
 
 ## Ações da cozinha
@@ -972,10 +972,10 @@
 
 | Palavra | Português |
 |---|---|
-| moya | devanear |
+| mayavi | devanear |
 | moyo | olhar para dentro de si |
-| moyu | entrar em transe |
-| moyi | meditar |
+| mayuvi | entrar em transe |
+| mayivi | meditar |
 | moye | contemplar |
 
 ## Ações dos fluidos
@@ -1448,9 +1448,9 @@
 | Palavra | Português |
 |---|---|
 | fika | classe |
-| fike | categoria |
+| fikasi | categoria |
 | fiki | tipo |
-| fiko | versão |
+| fikisu | versão |
 | fiku | amostra |
 | fikivi | classificar |
 | fimi | qualidade |
@@ -1642,9 +1642,9 @@
 
 | Palavra | Português |
 |---|---|
-| file | semelhança |
+| filisi | semelhança |
 | fili | comparação |
-| filo | contraste |
+| upipriko | contraste |
 | filu | contradição |
 | fali | correspondente |
 
@@ -1783,7 +1783,7 @@
 | Palavra | Português |
 |---|---|
 | fapi | conhecido, que se conhece |
-| fape | conhecer |
+| fapivi | conhecer |
 | ve pote | enferrujado |
 | ve pano | empoeirado |
 | ve silu | híbrido, misturado |
@@ -1824,9 +1824,9 @@
 | laka | introdução |
 | laki | contexto |
 | laku | conclusão |
-| leka | perspectiva |
+| bosidave | perspectiva |
 | leke | abordagem |
-| leki | aspecto |
+| lakisu | aspecto |
 | leko | foco |
 | lakavi | introduzir |
 
@@ -2199,7 +2199,7 @@
 | utira | selvagem |
 | utora | um pouco selvagem |
 | utura | minimamente selvagem |
-| bige | índole |
+| bibesi | índole |
 | atatu | extremamente maduro |
 | atetu | muito maduro |
 | atitu | maduro, maturidade |
@@ -3523,7 +3523,7 @@
 | heribusovi | pregar uma peça, provocar brincando |
 | ehevi | zombar, debochar |
 | omixovimo | voluntariado, trabalho voluntário |
-| lumovi | mimar |
+| lomevi | mimar |
 
 ## Cores
 
@@ -3649,13 +3649,13 @@
 | bode | bexiga |
 | bedubuye | gengiva |
 | buga | esqueleto |
-| yora | sistema do corpo |
-| yori | tecido do corpo |
-| yoru | neurônio |
+| besudeba | sistema do corpo |
+| besuvolu | tecido do corpo |
+| bibebiyo | neurônio |
 | yura | adrenalina |
-| yure | dopamina |
+| gaxobure | dopamina |
 | yuri | hormônio |
-| yuro | serotonina |
+| mesibure | serotonina |
 | yuru | melatonina |
 
 ## Corpo, pelos e cabelo
@@ -3678,7 +3678,7 @@
 | bexidu | mecha de cabelo, mecha |
 | bexise | xampu, shampoo |
 | bexiso | condicionador |
-| voya | secador de cabelo |
+| bexivosu | secador de cabelo |
 | bexisu | tintura de cabelo |
 
 ## Cosmos
@@ -3958,11 +3958,11 @@
 | Palavra | Português |
 |---|---|
 | yara | membrana celular |
-| yare | citoplasma |
+| biropilo | citoplasma |
 | yari | organela |
 | yiri | núcleo da célula |
 | yaru | DNA |
-| yera | genoma |
+| birokahe | genoma |
 | yere | cromossomo |
 
 ## Desastres
@@ -4102,7 +4102,7 @@
 | emiho | mágoa |
 | emilo | ciúme |
 | enimo | inveja |
-| muro | decepção |
+| uvimesi | decepção |
 | emaho | mágoa extrema |
 | emeho | muita mágoa |
 | emoho | um pouco de mágoa |
@@ -4175,17 +4175,17 @@
 
 | Palavra | Português |
 |---|---|
-| mera | esperança |
+| mira | esperança |
 | emifo | surpresa, espanto |
-| mire | encanto |
+| mari | encanto |
 | miri | emoção |
 | erimo | saudade |
 | mere | preocupação |
-| meru | arrependimento, remorso |
+| muri | arrependimento, remorso |
 | urimahi | lamento |
 | emifovi | surpreender |
-| mirevi | encantar, impressionar |
-| meruvi | arrepender-se |
+| marivi | encantar, impressionar |
+| murivi | arrepender-se |
 | eramo | saudade extrema |
 | eremo | muita saudade |
 | eromo | um pouco de saudade |
@@ -4327,11 +4327,11 @@
 | agra | exagerar |
 | daza | armário |
 | irfesu | graxa |
-| dazo | prateleira |
+| dipodoya | prateleira |
 | ukliso | lenha |
 | dazu | gaveta |
 | irguri | tabaco |
-| zeru | fósforo |
+| pabepogi | fósforo |
 | urdadi | ruína |
 | eflihe | seguro do carro, apólice |
 
@@ -4664,14 +4664,14 @@
 | Palavra | Português |
 |---|---|
 | lasa | casado |
-| lase | noivo |
+| vulobito | noivo |
 | lasi | estado civil |
-| laso | solteiro |
+| unobito | solteiro |
 | lasu | viúvo |
-| lesa | antepassado |
-| lesi | parente |
+| prolabito | antepassado |
+| bolabi | parente |
 | leso | herdeiro |
-| lesu | descendente |
+| prulobito | descendente |
 
 ## Estado dos números
 
@@ -4773,20 +4773,20 @@
 | prava | existência |
 | pravi | condição |
 | pravu | extinção |
-| preva | evolução |
+| izebiro | evolução |
 | preve | melhoria |
-| previ | transformação |
+| tuvasa | transformação |
 | prevo | piora |
-| prevu | decadência |
+| izobiro | decadência |
 | priva | espécie |
-| prive | raça |
+| privasu | raça |
 | privi | criatura |
-| privo | célula |
+| birovuso | célula |
 | privu | gene |
-| previvi | transformar |
-| prova | seleção natural |
+| tuvasavi | transformar |
+| birogaxo | seleção natural |
 | prove | adaptação |
-| provi | hereditariedade |
+| bolabiro | hereditariedade |
 | provo | mutação |
 | provovi | sofrer mutação |
 
@@ -4891,7 +4891,7 @@
 | namekime | capitalismo |
 | nusokime | socialismo |
 | botikime | feminismo |
-| lapu pa prive | racismo |
+| lapu pa privasu | racismo |
 | vo bamo | legislação |
 | gra duhe | oceano |
 | pa name | financeiro |
@@ -5015,19 +5015,19 @@
 | hu ika | inesquecível |
 | ve mere | preocupado |
 | ve emiho | magoado |
-| ve meru | arrependido |
+| ve muri | arrependido |
 | ve emifo | surpreso |
 | ve erimo | nostálgico, saudoso |
 | ve maga | apaixonado |
 | ve emilo | ciumento |
 | ve enimo | invejoso |
 | ve miga | ambicioso |
-| ve mige | interessado |
+| ve migu | interessado |
 | ve masi | bem-humorado |
-| ve muro | decepcionado, frustrado |
+| ve uvimesi | decepcionado, frustrado |
 | ve moso | ansioso |
-| ve mizo | aflito |
-| ve mazo | impulsivo |
+| ve yulemesi | aflito |
+| ve bovamesi | impulsivo |
 | ve lome | carinhoso |
 | ve obire | aliviado |
 | ve omatoli | assustado |
@@ -5220,28 +5220,28 @@
 | Palavra | Português |
 |---|---|
 | kaza | metafísica |
-| kaze | ontologia |
+| irikeyi | ontologia |
 | kazi | epistemologia |
-| kazo | fenomenologia |
+| bosikeyi | fenomenologia |
 | kazu | estética |
-| keza | idealismo |
+| bibekime | idealismo |
 | keze | racionalismo |
 | kuza | escola filosófica |
 | kezo | empirismo |
-| kezu | materialismo |
+| pudokime | materialismo |
 | kiza | dogmatismo |
-| kize | realismo |
+| pedikime | realismo |
 | kizi | visão de mundo |
-| kizo | ceticismo |
+| hikekime | ceticismo |
 | kizu | niilismo |
-| koza | ascetismo |
+| yidekime | ascetismo |
 | koze | estoicismo |
-| kozi | filosofia de vida |
+| birokime | filosofia de vida |
 | kozo | epicurismo |
-| kozu | hedonismo |
-| kuze | humanismo |
+| gemikime | hedonismo |
+| bitokime | humanismo |
 | kuzi | existencialismo |
-| kuzo | absurdismo |
+| puzekime | absurdismo |
 | kozebi | estoico, estoica |
 | kuzabi | filósofo, filósofa |
 
@@ -5349,12 +5349,12 @@
 | Palavra | Português |
 |---|---|
 | kaya | noção |
-| kayo | fundamento |
+| pudodosu | fundamento |
 | kayu | princípio |
-| keya | onisciência |
+| kayisa | onisciência |
 | keye | erudição |
 | kayi | o saber |
-| keyu | ignorância |
+| kayisu | ignorância |
 
 ## Funções
 
@@ -5680,20 +5680,20 @@
 | Palavra | Português |
 |---|---|
 | maga | paixão |
-| mage | prazer |
+| mego | prazer |
 | magi | desejo |
 | magu | gosto, preferência |
 | epibo | fome |
 | esibo | sede |
-| megi | necessidade |
-| megu | enjoo |
+| mugi | necessidade |
+| bodamesi | enjoo |
 | miga | ambição |
-| mige | interesse |
+| migu | interesse |
 | migi | vontade |
 | magivi | desejar |
-| magevi | apreciar |
+| megovi | apreciar |
 | epiboti | jejum |
-| mago | atração |
+| mesivela | atração |
 | magofi | homossexual, gay, lésbica |
 | epabo | fome extrema |
 | epebo | muita fome |
@@ -5885,9 +5885,9 @@
 | Palavra | Português |
 |---|---|
 | maya | devaneio |
-| maye | contemplação |
+| moyesi | contemplação |
 | mayi | meditação |
-| mayo | introspecção |
+| moyosi | introspecção |
 | mayu | transe |
 
 ## Jogadas
@@ -5944,7 +5944,7 @@
 | hamo | tribunal |
 | himu | juiz |
 | home | multa |
-| homibi | acusador |
+| boxuhoxibi | acusador |
 | huma | tortura |
 | humi | castigo |
 | homa | prisão |
@@ -6010,25 +6010,25 @@
 | Palavra | Português |
 |---|---|
 | lama | fraternidade |
-| lumo | ajuda |
+| evisi | ajuda |
 | lami | relação, vínculo |
-| lema | apoio |
-| lemi | interação |
-| lemu | boicote |
+| bevisi | apoio |
+| lamisi | interação |
+| usodopu | boicote |
 | lima | respeito |
-| lime | consideração |
+| limasi | consideração |
 | limi | atitude |
 | limu | humilhação |
-| loma | beijo |
+| luma | beijo |
 | lome | carinho |
-| lomi | contato |
+| ufrisi | contato |
 | lomo | cutucão |
-| lomu | tapa |
+| lomosa | tapa |
 | ohime | perdão |
-| lume | reconciliação |
-| limevi | considerar |
-| lemivi | interagir |
-| lomavi | beijar |
+| egimesi | reconciliação |
+| limavi | considerar |
+| lamivi | interagir |
+| lumavi | beijar |
 | lumi | empatia |
 | ohame | perdão extremo |
 | oheme | muito perdão |
@@ -6044,9 +6044,9 @@
 | olepe | muito companheirismo |
 | olope | um pouco de companheirismo |
 | olupe | quase nada de companheirismo |
-| liro | romance, o namoro |
+| lalasi | romance, o namoro |
 | lilabi | noiva (no casamento), noivo (no casamento) |
-| lirovi | flertar, paquerar |
+| lalavi | flertar, paquerar |
 
 ## Lugar
 
@@ -6672,7 +6672,7 @@
 | lozesa | cajado |
 | lozedi | portal mágico |
 | lozetu | bichinho mágico, familiar |
-| lanehi | profecia |
+| texakuho | profecia |
 | irobi | curandeiro, curandeira |
 | gerubi | bardo |
 | kopisa | pergaminho |
@@ -6689,12 +6689,12 @@
 | kinavu | lag, atraso do servidor |
 | gimeprotu | glitch, falha no jogo |
 | kunobi | ciborgue |
-| lonabi | elfo, elfa, duende |
+| dofabito | elfo, elfa, duende |
 | posubi | anão da fantasia |
-| lonuba | orc |
-| lonubu | goblin |
-| lonuri | zumbi |
-| lonusu | slime, monstrinho de gosma |
+| omabito | orc |
+| omabitosu | goblin |
+| irabito | zumbi |
+| pedageba | slime, monstrinho de gosma |
 | pogiri | fênix |
 | kibaba | super-herói, super-heroína |
 | ehehe | kkk, haha |
@@ -6706,14 +6706,14 @@
 | egi ari | renascer |
 | ve kuri | lendário |
 | agasu vore | golpe crítico |
-| lona pruve | unicórnio |
+| lezaboti pruve | unicórnio |
 | zedibito | alienígena, extraterrestre |
 | tinevade | viagem no tempo |
 | efa deba | outro mundo, isekai |
 | amizu kovubito | waifu, husbando, personagem favorito |
 | fa abipu | melhor amigo, melhor amiga |
 | hukobi | dublador, dubladora |
-| lonubi | ogro, oni |
+| podubito | ogro, oni |
 | vadekezibi | aventureiro, aventureira |
 
 ## Mundo vivo
@@ -6987,13 +6987,13 @@
 | Palavra | Português |
 |---|---|
 | baba | eu superior |
-| babe | consciência desperta |
+| babisa | consciência desperta |
 | babi | o eu |
-| babo | persona |
+| kovubefi | persona |
 | babu | sombra interior, sombra de Jung |
-| beba | sujeito |
+| babisi | sujeito |
 | bibi | o próximo |
-| bebu | alteridade, o Outro |
+| epabito | alteridade, o Outro |
 | bobe | intelecto |
 | bibe | mente |
 | bibu | instinto |
@@ -7014,21 +7014,21 @@
 |---|---|
 | leze | panteão |
 | luzo | deus, deusa |
-| lazo | divindade |
+| luzosu | divindade |
 | lezu | milagre |
-| lezi | fé |
+| ahuluzo | fé |
 | laze | templo, igreja |
 | leza | espírito, alma |
 | liza | comunidade de fé |
-| lize | rito |
+| luzogemi | rito |
 | lizi | o sagrado |
-| lizo | altar |
+| luzodoya | altar |
 | lizu | sacerdote, sacerdotisa, padre, bispo |
 | lozi | bruxa, bruxo |
 | loze | magia, bruxaria |
 | lazi | tradição |
 | lozo | amuleto |
-| lozu | ancestral |
+| tenibola | ancestral |
 | luzi | luto |
 | lezo | túmulo |
 | luzu | fantasma |
@@ -7051,7 +7051,7 @@
 | lazeda | mosteiro, convento |
 | lazeti | missa |
 | luzohi | mitologia |
-| lezisu | superstição |
+| ahulozi | superstição |
 | olixovi | abençoar |
 | oxilovi | amaldiçoar |
 | logevi | batizar |
@@ -7063,17 +7063,17 @@
 | praza | transcendência |
 | prazi | o ser, ente |
 | prazu | imanência |
-| preza | ser em ato |
-| prezi | devir |
-| prezu | ser em potência |
+| prazisa | ser em ato |
+| iridave | devir |
+| prazisu | ser em potência |
 | priza | essência |
 | prizi | substância do ser |
-| prizo | atributo |
+| prizusi | atributo |
 | prizu | acidente do ser |
-| proza | o absoluto |
+| pruzasa | o absoluto |
 | proze | necessidade absoluta |
-| prozi | contingência |
-| prozu | o nada |
+| prozesu | contingência |
+| unudeba | o nada |
 | pruza | o Uno, unidade de tudo |
 | pruzi | dualidade |
 | pruzu | multiplicidade |
@@ -7175,7 +7175,7 @@
 | vusosa | caixote |
 | vahoso | galão |
 | visesu | panela de pressão |
-| lefisi | fita adesiva |
+| pivasi | fita adesiva |
 | vulu | porta-moedas |
 | gruvidu | pilão |
 | prilesi | cesto |
@@ -7222,14 +7222,14 @@
 | Palavra | Português |
 |---|---|
 | sama | harmonia |
-| same | ordem das coisas |
+| samisa | ordem das coisas |
 | sami | arranjo |
-| samo | desordem |
+| samusu | desordem |
 | samu | caos |
-| sema | simetria |
-| semu | assimetria |
+| sokasase | simetria |
+| upisoka | assimetria |
 | simi | padrão |
-| samevi | ordenar, pôr em ordem |
+| samivi | ordenar, pôr em ordem |
 
 ## Pagamentos
 
@@ -7918,30 +7918,30 @@
 | Palavra | Português |
 |---|---|
 | gava | revolução |
-| gave | desenvolvimento |
+| gavisa | desenvolvimento |
 | gavi | processo |
-| gavo | etapa, fase |
+| gavisu | etapa, fase |
 | gavu | passo de um processo |
-| geva | atividade |
+| givisi | atividade |
 | geve | operação |
-| gevi | movimento |
+| bovisi | movimento |
 | gevo | função |
-| gevu | gesto |
+| busohuko | gesto |
 | giva | criação |
-| give | produção |
+| givasa | produção |
 | givi | ato |
-| givo | uso |
+| gevosi | uso |
 | givu | desgaste |
-| gova | impacto |
+| govosa | impacto |
 | gove | influência |
-| govi | efeito |
+| govosi | efeito |
 | govo | reação |
-| govu | vestígio |
+| tenibise | vestígio |
 | guva | missão |
-| guve | campanha |
-| guvo | tentativa |
+| guvasa | campanha |
+| guvasu | tentativa |
 | guvu | falha |
-| gavevi | desenvolver |
+| gavisavi | desenvolver |
 | vohevi | experimentar |
 | gevevi | operar |
 | govovi | reagir |
@@ -7950,7 +7950,7 @@
 | govevi | influenciar |
 | guvuvi | falhar |
 | guvi | meta |
-| tivovi | entupir, obstruir |
+| davepudovi | entupir, obstruir |
 | potevi | enferrujar |
 | ga ubiba | enlouquecer, ficar louco |
 | pilopuzevi | evaporar |
@@ -8263,7 +8263,7 @@
 | lulu | encontro |
 | ufabito | rival |
 | lata | hospedagem |
-| late | estadia |
+| latati | estadia |
 | lati | visita |
 | latu | passagem rápida |
 
@@ -8296,26 +8296,26 @@
 
 | Palavra | Português |
 |---|---|
-| loni | criatura fantástica |
+| lezaproda | criatura fantástica |
 | leno | oração |
 | lenovi | rezar |
-| line | pecado |
+| luzohoxi | pecado |
 | lana | anjo |
-| lane | profeta |
-| lano | demônio |
+| texabito | profeta |
+| pogileza | demônio |
 | lanu | diabo |
-| lena | Bíblia |
+| luzokahe | Bíblia |
 | lene | evangelho |
-| leni | sermão |
-| lenu | heresia |
+| luzohuko | sermão |
+| upilaze | heresia |
 | lina | teologia |
 | lini | religião |
-| lino | doutrina |
+| lazekera | doutrina |
 | linu | seita |
-| lona | fada |
+| lezaboti | fada |
 | lone | dragão |
 | lono | vampiro |
-| lonu | monstro |
+| omaproda | monstro |
 | dofara | lobisomem |
 | direbi | druida |
 | botiri | sereia |
@@ -8337,9 +8337,9 @@
 
 | Palavra | Português |
 |---|---|
-| lire | gravidez |
+| balebife | gravidez |
 | liri | sexo |
-| lirevi | engravidar |
+| balebifevi | engravidar |
 
 ## Reuniões
 
@@ -8446,7 +8446,7 @@
 | kode | especialista |
 | dakobi | estudante |
 | kodo | iniciante |
-| keyubi | leigo |
+| devibito | leigo |
 | kadavi | filosofar |
 | kunokeyi | robótica |
 | tenikeyi | arqueologia |
@@ -8507,10 +8507,10 @@
 | irbohi | fedor |
 | prikovi | pintar (uma superfície), colorir |
 | pruka | picante |
-| pruko | azedo |
+| preke | azedo |
 | pruku | amargo |
 | prekuhi | rima |
-| pruke | salgado |
+| prika | salgado |
 
 ## Sentimentos
 
@@ -8519,10 +8519,10 @@
 | masi | humor |
 | mesi | sentimento |
 | misi | sensação |
-| miso | incômodo |
-| mosi | tensão |
+| misisu | incômodo |
+| mososi | tensão |
 | moso | ansiedade |
-| misovi | incomodar |
+| misisuvi | incomodar |
 
 ## Signo e simulacro
 
@@ -8533,7 +8533,7 @@
 | sahi | signo |
 | saho | simulação |
 | sahu | simulacro |
-| seha | hiper-realidade |
+| sahusa | hiper-realidade |
 | siha | fascínio |
 | sihi | sedução |
 | sihu | desencanto |
@@ -8743,9 +8743,9 @@
 | ve miva | mandão |
 | hukoplilgibi | resmungão, ranzinza |
 | ve tonakera | pontual |
-| ve lezisu | supersticioso |
-| ve lumovi | mimado |
-| babobi | hipócrita |
+| ve ahulozi | supersticioso |
+| ve lomevi | mimado |
+| kovubefibi | hipócrita |
 | ve ave | cauteloso, cuidadoso |
 | ve ego | persistente, insistente |
 
@@ -8974,22 +8974,22 @@
 | here | fato |
 | huri | caso |
 | hero | boato |
-| heru | engano |
+| hurusu | engano |
 | hira | prova, de um fato |
-| hire | evidência |
+| hirasi | evidência |
 | hiri | argumento |
-| hiro | indício, pista |
+| heresu | indício, pista |
 | hiru | palpite |
 | hore | precisão |
-| hori | resultado |
+| itasi | resultado |
 | horo | deslize |
 | hura | revelação |
-| hure | confissão |
+| hoxihuko | confissão |
 | heri | segredo |
-| huro | disfarce |
+| herivibe | disfarce |
 | huru | fraude |
-| hurovi | fingir |
-| heruvi | enganar |
+| kovuvi | fingir |
+| huruvi | enganar |
 | hiruvi | estimar, calcular por alto |
 | herobi | fofoqueiro |
 
@@ -9106,9 +9106,9 @@
 | biru | velhice |
 | tabi | fase da vida |
 | fiti | idade |
-| tabe | vida adulta |
-| tabo | adolescência |
-| tebi | geração |
+| tabisa | vida adulta |
+| tabisu | adolescência |
+| bolatine | geração |
 
 ## Vida de um produto
 
@@ -9130,17 +9130,17 @@
 | Palavra | Português |
 |---|---|
 | maza | domínio de si |
-| maze | temperança |
+| izimesi | temperança |
 | mazi | escolha moral |
-| mazo | impulso |
-| meza | amor ao destino, amor fati |
+| bovamesi | impulso |
+| mesidave | amor ao destino, amor fati |
 | meze | aceitação |
-| mezi | assentimento |
+| mezesi | assentimento |
 | mezo | resignação |
-| mezu | revolta interior |
+| pogimesi | revolta interior |
 | miza | impassibilidade |
 | mizi | afeto |
-| mizo | perturbação |
+| yulemesi | perturbação |
 | mizu | tormento |
 | moza | o bem |
 | moze | preferível, no estoicismo |
@@ -9150,8 +9150,8 @@
 | muza | premeditação da adversidade |
 | muzi | atenção ao presente |
 | muzu | exame de consciência |
-| mezivi | assentir |
-| mizova | perturbar |
+| mezevi | assentir |
+| yulemesivi | perturbar |
 
 ## Vozes e notas
 

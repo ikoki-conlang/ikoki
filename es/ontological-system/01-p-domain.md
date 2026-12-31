@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Materia y persona.
 | **E** |  | *pebe* algodón |  |  |  |
 | **I** | *piba* vara |  |  |  |  |
 
-**Palabras más largas:** *pabebi* carpintero, *pabepuze* oboe, *paberu* termita, *pabesekivi* tallar, *pabevaso* sierra, *pabevasoru* serrucho, *pabevasovi* serruchar, aserrar, *pabezare* barniz.
+**Palabras más largas:** *pabebi* carpintero, *pabekuke* lápiz, *pabepogi* fósforo, *pabepuze* oboe, *paberu* termita, *pabesekivi* tallar, *pabevaso* sierra, *pabevasoru* serrucho, *pabevasovi* serruchar, aserrar, *pabezare* barniz.
 
 ## P-M: Materia blanda
 
@@ -132,7 +132,7 @@ Materia y ritmo.
 | **O** |  |  | *pogi* fuego |  |  |
 | **U** | *puga* fogata |  |  |  | *pugu* chispa |
 
-**Palabras más largas:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fuegos artificiales, *pogihuko* polémica, *pogikeyi* termodinámica, *pogipano* hollín, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogisapo* brasa, *pogisodi* llama (del fuego), *pogisu* encendedor, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar.
+**Palabras más largas:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fuegos artificiales, *pogihuko* polémica, *pogikeyi* termodinámica, *pogileza* demonio, *pogimesi* rebeldía interior, *pogipano* hollín, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogisapo* brasa, *pogisodi* llama (del fuego), *pogisu* encendedor, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -145,7 +145,7 @@ Materia y hacer.
 | **I** | *piva* pegamento |  |  |  |  |
 | **O** |  |  | *povi* cera |  |  |
 
-**Palabras más largas:** *pavisi* porcelana, *pevori* calamar, *pivavi* pegar con pegamento, *povikuke* crayón, crayola.
+**Palabras más largas:** *pavisi* porcelana, *pevori* calamar, *pivasi* cinta adhesiva, *pivavi* pegar con pegamento, *povikuke* crayón, crayola.
 
 ## P-S: Metales
 
@@ -199,7 +199,7 @@ Materia y lugar.
 | **O** |  |  |  |  | *podu* montaña |
 | **U** |  |  |  | *pudo* piedra |  |
 
-**Palabras más largas:** *pedadofa* manglar, *pedaduxo* pantano, *pedasu* fango, *pedinimo* commodity, *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedisu* terreno, *pedivavo* pala, *pedivela* gravedad, *pedivi* cavar, *pidegeba* canica, bolita, *podudipo* barranco, acantilado, *podudoya* meseta, *pudodega* losa, *pudokeyi* geología, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudosa* peñasco, roca, *pudoseki* mosaico, *pudosu* cascajo, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
+**Palabras más largas:** *pedadofa* manglar, *pedaduxo* pantano, *pedageba* slime, monstruito de baba, *pedasu* fango, *pedikime* realismo, *pedinimo* commodity, *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedisu* terreno, *pedivavo* pala, *pedivela* gravedad, *pedivi* cavar, *pidegeba* canica, bolita, *podubito* ogro, oni, *podudipo* barranco, acantilado, *podudoya* meseta, *pudodega* losa, *pudodosu* fundamento, *pudokeyi* geología, *pudokime* materialismo, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudosa* peñasco, roca, *pudoseki* mosaico, *pudosu* cascajo, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
 
 ## P-L: Agua, aceite y hielo
 
@@ -244,7 +244,7 @@ Materia y altura.
 | **O** | *poza* humo |  |  |  |  |
 | **U** |  | *puze* aire |  |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozakopi* cigarrillo, *pozaprifo* tocino, *pozasi* whisky, *pozasigo* dióxido de carbono, *pozavi* fumar, *puzebeha* bronquitis, *puzebivo* flotar, *puzegeba* globo, *puzehoma* falta de aire, *puzepaso* aluminio, *puzesigo* nitrógeno, *puzeva* jadear, *puzevubo* paracaídas.
+**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozakopi* cigarrillo, *pozaprifo* tocino, *pozasi* whisky, *pozasigo* dióxido de carbono, *pozavi* fumar, *puzebeha* bronquitis, *puzebivo* flotar, *puzegeba* globo, *puzehoma* falta de aire, *puzekime* absurdismo, *puzepaso* aluminio, *puzesigo* nitrógeno, *puzeva* jadear, *puzevubo* paracaídas.
 
 ## Contrarios con P
 

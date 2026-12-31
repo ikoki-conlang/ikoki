@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Habla y conocimiento.
 | **O** |  |  |  | *hoko* acento (al hablar) |  |
 | **U** |  |  | *huki* respuesta | *huko* voz |  |
 
-**Palabras más largas:** *hakuvi* dialogar, *hikehi* encuesta (de opinión), *hikekopi* cuestionario, *hikesodi* signo de interrogación, *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukodave* canal, *hukodavevi* transmitir, *hukokeyi* oratoria, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukoprado* loro, *hukosa* megáfono, *hukoveyu* clave de do, *hukovosu* micrófono, *hukovulo* comillas.
+**Palabras más largas:** *hakuvi* dialogar, *hikehi* encuesta (de opinión), *hikekime* escepticismo, *hikekopi* cuestionario, *hikesodi* signo de interrogación, *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukodave* canal, *hukodavevi* transmitir, *hukokeyi* oratoria, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukoprado* loro, *hukosa* megáfono, *hukoveyu* clave de do, *hukovi* declarar, *hukovosu* micrófono, *hukovulo* comillas.
 
 ## H-B: Quién habla en el tribunal
 
@@ -82,10 +82,10 @@ Habla y sentimiento.
 | **A** |  |  |  | *hamo* tribunal | *hamu* defensor |
 | **E** |  | *heme* reparación (de un daño) |  |  | *hemu* esclavo |
 | **I** | *hima* tribunal supremo |  | *himi* juicio |  | *himu* juez |
-| **O** | *homa* prisión, cárcel | *home* multa | *homi* acusar |  |  |
+| **O** | *homa* prisión, cárcel | *home* multa |  |  |  |
 | **U** | *huma* tortura |  | *humi* castigo |  |  |
 
-**Palabras más largas:** *hamobito* parte del proceso, *hamohate* condena, *hamohatevi* condenar, *hamoheri* secreto de sumario, *hamokopi* fallo del tribunal, *hamokuho* decisión judicial, *hamoplikobi* secretario judicial, *hamovoma* juez de apelación, *himibi* acusado, reo, *himivi* juzgar, *homadu* jaula, *homaname* fianza, *homasi* esposas (de policía), *homasu* collar (de animal), *homavi* arrestar, encarcelar, *homibi* acusador, *humivi* castigar.
+**Palabras más largas:** *hamobito* parte del proceso, *hamohate* condena, *hamohatevi* condenar, *hamoheri* secreto de sumario, *hamokopi* fallo del tribunal, *hamokuho* decisión judicial, *hamoplikobi* secretario judicial, *hamovoma* juez de apelación, *himibi* acusado, reo, *himivi* juzgar, *homadu* jaula, *homaname* fianza, *homasi* esposas (de policía), *homasu* collar (de animal), *homavi* arrestar, encarcelar, *humivi* castigar.
 
 ## H-G: Ramas del derecho
 
@@ -115,13 +115,13 @@ Habla y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *hari* opinión |  | *haru* realidad |
-| **E** |  | *here* hecho | *heri* secreto | *hero* rumor | *heru* equivocación, malentendido |
-| **I** | *hira* prueba (de un hecho) | *hire* evidencia | *hiri* argumento | *hiro* indicio, pista | *hiru* corazonada, conjetura |
-| **O** | *hora* corregir | *hore* precisión | *hori* resultado | *horo* desliz |  |
-| **U** | *hura* revelación | *hure* confesión | *huri* caso | *huro* disfraz (engaño) | *huru* fraude |
+| **A** | *hara* corregir |  | *hari* opinión |  | *haru* realidad |
+| **E** |  | *here* hecho | *heri* secreto | *hero* rumor |  |
+| **I** | *hira* prueba (de un hecho) |  | *hiri* argumento |  | *hiru* corazonada, conjetura |
+| **O** |  | *hore* precisión |  | *horo* desliz |  |
+| **U** | *hura* revelación |  | *huri* caso |  | *huru* fraude |
 
-**Palabras más largas:** *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *heriprazo* zorro, *heripreti* comadreja, hurón, *herisi* oculto, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
+**Palabras más largas:** *heresu* indicio, pista, *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *heriprazo* zorro, *heripreti* comadreja, hurón, *herisi* oculto, *herivi* chantajear, *herivibe* disfraz (engaño), *herobi* chismoso, *hirasi* evidencia, *hiruvi* estimar, calcular a ojo, *hurusu* equivocación, malentendido, *huruvi* engañar.
 
 ## H-S: Gramática
 
@@ -156,7 +156,7 @@ Habla y cantidad.
 | **A** | *hana* declaración |  | *hani* expresión |  | *hanu* omisión |
 | **E** |  | *hene* recomendación |  | *heno* queja, reclamo |  |
 | **I** | *hina* evaluación |  |  |  |  |
-| **O** | *hona* declarar |  | *honi* expresar | *hono* mencionar |  |
+| **O** |  |  |  | *hono* mencionar |  |
 | **U** |  |  |  |  | *hunu* insulto |
 
 **Palabras más largas:** *henevi* recomendar, *hinavi* evaluar, *hunuvi* insultar.
@@ -196,7 +196,7 @@ Habla y lado.
 | **O** |  |  | *hoxi* crimen, delito | *hoxo* testigo |  |
 | **U** | *huxa* organización criminal | *huxe* ladrón | *huxi* pandilla, banda (de criminales) |  | *huxu* cómplice |
 
-**Palabras más largas:** *haxuvi* amenazar, *hexevi* robar, *hixivi* sospechar, *hoxibamo* derecho penal, *hoxibamokahe* código penal, *hoxibi* criminal, *hoxovi* atestiguar, *huxeproda* mapache.
+**Palabras más largas:** *haxuvi* amenazar, *hexevi* robar, *hixivi* sospechar, *hoxibamo* derecho penal, *hoxibamokahe* código penal, *hoxibi* criminal, *hoxihuko* confesión, *hoxovi* atestiguar, *huxeproda* mapache.
 
 ## H-Y: El caso
 

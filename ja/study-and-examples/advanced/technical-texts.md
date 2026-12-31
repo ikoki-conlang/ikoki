@@ -9,12 +9,12 @@
 | ikoki | 日本語 |
 |---|---|
 | Nis aipa abu, efa hu aipa. | 私たちしだいのものもあれば、そうでないものもあります。 |
-| Hari, mazo la magi aipa abu. | 意見、衝動、欲望は私たちしだいです。 |
+| Hari, bovamesi la magi aipa abu. | 意見、衝動、欲望は私たちしだいです。 |
 | Besu, liha la anipu hu aipa. | 体、名声、富はそうではありません。 |
-| Tahe hu gi afimu, la hu gi umifa. | できごとは良くも悪くもありません。 |
-| Himi opi di mizova bito. | それについての判断が人の心を乱します。 |
+| Tuhi hu gi afimu, la hu gi umifa. | できごとは良くも悪くもありません。 |
+| Himi opi di yulemesivi bito. | それについての判断が人の心を乱します。 |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | 賢い人は起こることを望みます。望むことが起こるのを待ちません。 |
-| Da gi meza. | これが運命への愛です。 |
+| Da gi mesidave. | これが運命への愛です。 |
 | Pi tuza, bi bibesekivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 |
 | Oribo hu gi mozu: di gi nasu pa dari. | 死は悪ではありません：自然の一部です。 |
@@ -37,16 +37,16 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Ku nis iri, la hu prozu? | なぜ何かがあって、無ではないのでしょうか？ |
+| Ku nis iri, la hu unudeba? | なぜ何かがあって、無ではないのでしょうか？ |
 | Prazi gi ke? | 存在とは何ですか？ |
 | Nas go, lo nis ge. | すべては変わりますが、何かは残ります。 |
-| Prulo gi dire pi prezu. Dire gi prulo pi preza. | 種は可能性としての木です。木は現実になった種です。 |
+| Prulo gi dire pi prazisu. Dire gi prulo pi prazisa. | 種は可能性としての木です。木は現実になった種です。 |
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 |
 | Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 |
 | Nas prekuyulevi, nus gi ve iga. | すべては震え、止まっているものはありません。 |
 | Na daroyule kre edadave la eyidave. | どの潮にも、満ち引きがあります。 |
 | Sekikuho hu gi visi. | 記号は物そのものではありません。 |
-| Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
+| Ka fapivi babu pa ibi fapivi ibi. | 自分の影を知る人は、自分を知っています。 |
 
 ## 病院で · Pi Diye
 
@@ -66,7 +66,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Bu ize: himu asi. | みんなが立ちます：裁判官が入ります。 |
-| Hiba homi himibi alu nameprebi. | 検察官は被告を資金洗浄で起訴します。 |
+| Hiba boxuhoxivi himibi alu nameprebi. | 検察官は被告を資金洗浄で起訴します。 |
 | Bamobi ova himibi: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 |
 | Akebi ako kasi. | 鑑定人が書類を説明します。 |
@@ -88,7 +88,7 @@
 | Ti, kanekoni gevovi. | 今、プログラムは動きます。 |
 | Ba avu uno afaluse. | 私はバックアップをとります。 |
 | Kemoti: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 |
-| Alu da, ba kla gekovi hori. | だから、私はいつも結果を確かめます。 |
+| Alu da, ba kla gekovi itasi. | だから、私はいつも結果を確かめます。 |
 
 ## デジタルの安全 · Kixi
 
@@ -114,12 +114,12 @@
 | Hifu zare hu odi pa di. | 光さえもそこから逃げられません。 |
 | Dara ane. | 宇宙は大きくなっています。 |
 
-## 細胞 · Privo
+## 細胞 · Birovuso
 
 | ikoki | 日本語 |
 |---|---|
-| Na privi kre privo. | どの生き物にも細胞があります。 |
-| Yara efli privo. | 細胞膜は細胞を守ります。 |
+| Na privi kre birovuso. | どの生き物にも細胞があります。 |
+| Yara efli birovuso. | 細胞膜は細胞を守ります。 |
 | Yiri irko yaru. | 細胞核はDNAをしまっています。 |
 | Yaru gi kipu pu besu. | DNAは体への指示です。 |
 | Provo go kipu. | 突然変異は指示を変えます。 |
@@ -133,8 +133,8 @@
 | Kiyu kre uno uziha. | 科学者は疑問を持っています。 |
 | Bi adru kiru. | 彼は仮説を立てます。 |
 | Bi avu kiyosi, la isivi nas. | 彼は実験をして、すべてを測ります。 |
-| Li hori gi efa, bi go kiru, hu hori. | 結果が違えば、結果ではなく仮説を変えます。 |
-| Kira hu gi hiru: di kre hire. | 理論は推測ではありません：証拠があります。 |
+| Li itasi gi efa, bi go kiru, hu itasi. | 結果が違えば、結果ではなく仮説を変えます。 |
+| Kira hu gi hiru: di kre hirasi. | 理論は推測ではありません：証拠があります。 |
 | Uni la uni gi una, pi tri zido. | どの惑星でも、二足す二は四です。 |
 
 ## ある取引 · Uno Nati
@@ -159,7 +159,7 @@
 | Uno geye kre une gihi, lu fe. | 和音には三つ以上の音があります。 |
 | Sa gihi uno su gihi une, gayi gi gayisa une. | ドからミまでの音程は長三度です。 |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | ドからソまでの音程は完全五度です。 |
-| Giya adru mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 |
+| Giya adru mososi, la giyi tovo. | 属音が緊張を生み、主音がそれを解決します。 |
 | Usopreku hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 |
 | Guyu aiha diso, la asu efa desi. | 偽終止は家を約束して、別のドアを開けます。 |
 

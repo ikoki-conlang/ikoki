@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ Rhythm and feeling.
 | **O** | *goma* dance | *gome* excursion |  | *gomo* to go for an outing |  |
 | **U** | *guma* kite |  | *gumi* doll | *gumo* toy | *gumu* spinning top |
 
-**Longer words:** *gamibi* tourist, *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimedoya* board (for games), *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimeprotu* glitch, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimeti* play, move, *gimetine* round (of a tournament), *gimevi* to play (a game), *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gimusa* starter (player), *gimusu* substitute, *gomabi* dancer, *gomadi* nightclub, *gomagemi* ball (dance), *gomageru* samba, *gomoti* outing, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
+**Longer words:** *gamibi* tourist, *gamuvi* to toast, to make a toast, *gemida* amusement park, *gemikime* hedonism, *gemivi* to have fun, *gemivibe* costume, *gemixivo* Ferris wheel, *gimedoya* board (for games), *gimehi* chess, *gimekopi* character sheet, *gimenoki* point, score, scoreboard, *gimeprotu* glitch, *gimesa* game console, *gimesi* game item, *gimesu* game controller, *gimeti* play, move, *gimetine* round (of a tournament), *gimevi* to play (a game), *gimevoma* game master, dungeon master, *gimevoni* plaid, checkered pattern, *gimusa* starter (player), *gimusu* substitute, *gomabi* dancer, *gomadi* nightclub, *gomagemi* ball (dance), *gomageru* samba, *gomoti* outing, *gumisi* puppet, *gumopabe* seesaw, *gumopeda* modeling clay.
 
 ## G-G: Musical instruments
 
@@ -134,13 +134,13 @@ Rhythm and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gava* revolution | *gave* development | *gavi* process | *gavo* stage | *gavu* step |
-| **E** | *geva* activity | *geve* operation | *gevi* movement | *gevo* function | *gevu* gesture |
-| **I** | *giva* creation | *give* production | *givi* act | *givo* use | *givu* wear |
-| **O** | *gova* impact | *gove* influence | *govi* effect | *govo* reaction | *govu* vestige |
-| **U** | *guva* mission | *guve* campaign | *guvi* goal | *guvo* attempt | *guvu* failure |
+| **A** | *gava* revolution |  | *gavi* process |  | *gavu* step (of a process) |
+| **E** |  | *geve* operation |  | *gevo* function |  |
+| **I** | *giva* creation |  | *givi* act |  | *givu* wear |
+| **O** |  | *gove* influence |  | *govo* reaction |  |
+| **U** | *guva* mission |  | *guvi* goal, target |  | *guvu* failure, fault |
 
-**Longer words:** *gavevi* to develop, *gevevi* to operate, *gevovi* to work, *givavi* to invent, *givivi* to exercise, *govavi* to beat, *govevi* to influence, *govovi* to react, *guvuvi* to malfunction.
+**Longer words:** *gavisa* development, *gavisavi* to develop, *gavisu* stage, phase, *gevevi* to operate, *gevosi* use, *gevovi* to work, *givasa* production, *givavi* to invent, *givisi* activity, *givivi* to exercise, *govavi* to beat, *govevi* to influence, *govosa* impact, *govosi* effect, *govovi* to react, *guvasa* campaign, *guvasu* attempt, *guvuvi* to malfunction.
 
 ## G-R: Music: the work, its makers and board games
 
@@ -247,7 +247,7 @@ Rhythm and side.
 | **I** | *gixa* fortissimo |  | *gixi* dynamics (music) |  | *gixu* pianissimo |
 | **U** | *guxa* staccato |  | *guxi* articulation |  | *guxu* legato |
 
-**Longer words:** *gaxaxa* prestissimo, *gaxogime* tournament, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dynamics), *gixisu* piano (dynamics), *gixuxu* pianississimo.
+**Longer words:** *gaxaxa* prestissimo, *gaxobure* dopamine, *gaxogime* tournament, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dynamics), *gixisu* piano (dynamics), *gixuxu* pianississimo.
 
 ## G-Y: Musical harmony
 

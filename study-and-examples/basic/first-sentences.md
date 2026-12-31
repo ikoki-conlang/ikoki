@@ -110,7 +110,7 @@ Cover the English column and read. Every sentence uses common words.
 | Kre ahizu. | I am certain. |
 | Kre alimu. | I have courage. |
 | Ba abra erimo. | I feel longing. |
-| Kre mera. | I have hope. |
+| Kre mira. | I have hope. |
 | Bi gi abinu. | She is generous. |
 | Bi gi umiga. | He is lazy. |
 | Bi gi agesu. | He is very strong. |
@@ -136,7 +136,7 @@ Cover the English column and read. Every sentence uses common words.
 | Ba ode afimu. | I drive well. |
 | Xiva to iga. | The traffic stopped. |
 | Bi ohe. | He lies. |
-| Bi to mare. | She smiled. |
+| Bi to mimu. | She smiled. |
 | Bi to izu. | He fell. |
 | Dure to ari. | The sun rose. |
 | Tine eda. | Time passes. |
@@ -158,7 +158,7 @@ Cover the English column and read. Every sentence uses common words.
 | Mi bavu proyu. | I want to eat bread. |
 | Hu mi proxa. | I don't want soup. |
 | Ba gle gori. | I like music. |
-| Emu lumo. | I need help. |
+| Emu evisi. | I need help. |
 | Te ire. | I am going to sleep. |
 | Bi hu gi ada. | He is not here. |
 | Vido gi afitu. | The car is new. |
@@ -231,7 +231,7 @@ Cover the English column and read. Every sentence uses common words.
 | Abo bavu pi presidi. | We eat in the kitchen. |
 | Abo gi abipu. | We are friends. |
 | Abo kre prazo. | We have a dog. |
-| Abo emu lumo. | We need help. |
+| Abo emu evisi. | We need help. |
 | Bo afli pi dobi. | They live in the city. |
 | Bo kre anisu diso. | They have a big house. |
 | Botu gi pi dako. | The children are at school. |
@@ -283,9 +283,9 @@ Cover the English column and read. Every sentence uses common words.
 | Ba gle ode. | I like driving. |
 | Nema gi aneru. | The price is very high. |
 | Name to ita. | The money ran out. |
-| Bi to tavo oxiko. | She solved the problem. |
+| Bi to tovo oxiko. | She solved the problem. |
 | Bi to toso gre. | He took a long time. |
-| To hora uzika. | I corrected the mistake. |
+| To hara uzika. | I corrected the mistake. |
 | Ahiru gi akinu. | The truth is simple. |
 | Umila gi amisu. | Fear is normal. |
 | Opizo gi afihu. | Peace is important. |
@@ -293,7 +293,7 @@ Cover the English column and read. Every sentence uses common words.
 | Bam bila gi akemu. | My sister is very intelligent. |
 | Ba ihu pi be. | I trust you. |
 | Bi kre umila pa usiba. | She is afraid of the dark. |
-| Bi to udi mera. | He lost hope. |
+| Bi to udi mira. | He lost hope. |
 | Gime gi uvema. | The game is very difficult. |
 | Abo ifu gime. | We won the game. |
 | Bo to ufi gime. | They lost the game. |
@@ -313,7 +313,7 @@ Cover the English column and read. Every sentence uses common words.
 | Gori gi akiru. | The music is beautiful. |
 | To irka name tizi. | I received money today. |
 | Be ahimu kre epibo. | You must be hungry. |
-| Ba fape dave. | I know the way. |
+| Ba fapivi dave. | I know the way. |
 | Bam bise eribovi. | My foot hurts. |
 | Bi kre nuya pi duha. | She has a bank account. |
 | Ba ipli vi be eyi. | I hope you come back. |
@@ -443,10 +443,10 @@ Cover the English column and read. Every sentence uses common words.
 | Li gi utida, usa dato. | If it is cold, close the window. |
 | Alimu gi anisu efe umila. | Courage is greater than fear. |
 | Ukiha pa eto ilke ba. | The silence of the night calms me. |
-| Bi to mare, ko to bri boli. | She smiled when she saw her son. |
+| Bi to mimu, ko to bri boli. | She smiled when she saw her son. |
 | Bi kre ne name, lo hu iri amiru. | He has a lot of money, but he is not happy. |
 | Kre ahizu vi bi te adi. | I am certain that she will arrive. |
-| Abo to tavo oxiko pe lumo. | We solved the problem without help. |
+| Abo to tovo oxiko pe evisi. | We solved the problem without help. |
 | Bi kahevi gori, la bi gorivi goge afemu. | She studies music and plays the piano very well. |
 | Bam boli mi gimevi gimehi po ba. | My son wants to play chess with me. |
 | Fa aniru boto pa dako gi bam bulo. | The tallest boy in the school is my brother. |

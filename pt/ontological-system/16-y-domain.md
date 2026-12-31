@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -52,11 +52,10 @@ Profundidade e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* membrana celular | *yare* citoplasma | *yari* organela |  | *yaru* DNA |
-| **E** | *yera* genoma | *yere* cromossomo |  |  |  |
+| **A** | *yara* membrana celular |  | *yari* organela |  | *yaru* DNA |
+| **E** |  | *yere* cromossomo |  |  |  |
 | **I** |  |  | *yiri* núcleo da célula |  |  |
-| **O** | *yora* sistema do corpo |  | *yori* tecido do corpo |  | *yoru* neurônio |
-| **U** | *yura* adrenalina | *yure* dopamina | *yuri* hormônio | *yuro* serotonina | *yuru* melatonina |
+| **U** | *yura* adrenalina |  | *yuri* hormônio |  | *yuru* melatonina |
 
 ## Y-S: Eixos do espaço
 
@@ -85,7 +84,7 @@ Profundidade e lugar.
 | **O** |  |  | *yodi* campo, prado |  |  |
 | **U** | *yuda* cratera |  | *yudi* caverna | *yudo* buraco | *yudu* abismo |
 
-**Palavras maiores:** *yadisu* coxilha, *yideduxo* oásis, *yideprepu* lagarto, *yodidiso* chácara, sítio, *yodiprado* quero-quero, *yudodi* toca, *yudodu* fenda, *yudokime* falácia, *yudovi* furar, *yudovoni* renda de tecido.
+**Palavras maiores:** *yadisu* coxilha, *yideduxo* oásis, *yidekime* ascetismo, *yideprepu* lagarto, *yodidiso* chácara, sítio, *yodiprado* quero-quero, *yudodi* toca, *yudodu* fenda, *yudokime* falácia, *yudovi* furar, *yudovoni* renda de tecido.
 
 ## Y-L: Águas e costa
 
@@ -99,7 +98,7 @@ Profundidade e vínculos.
 | **O** |  |  |  | *yolo* córrego | *yolu* praia |
 | **U** |  | *yule* onda, do mar | *yuli* costa, margem |  |  |
 
-**Palavras maiores:** *yalisa* golfo, *yilasu* açude, *yoludire* palmeira, *yoluvibe* biquíni, *yulekena* bluetooth, *yulenoki* oscilador, *yulepreku* ressonância, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas, *yulezare* difração.
+**Palavras maiores:** *yalisa* golfo, *yilasu* açude, *yoludire* palmeira, *yoluvibe* biquíni, *yulekena* bluetooth, *yulemesi* perturbação, *yulemesivi* perturbar, *yulenoki* oscilador, *yulepreku* ressonância, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas, *yulezare* difração.
 
 ## Contrários com Y
 

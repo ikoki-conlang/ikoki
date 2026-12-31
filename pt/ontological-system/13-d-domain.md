@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ Lugar e comparação.
 | **O** | *dofa* floresta |  |  |  |  |
 | **U** |  |  |  | *dufo* fronteira, umbral |  |
 
-**Palavras maiores:** *dofara* lobisomem, *dofare* onça, *dofaru* coiote, *dufodi* alfândega, *dufovi* limitar.
+**Palavras maiores:** *dofabito* elfo, elfa, duende, *dofara* lobisomem, *dofare* onça, *dofaru* coiote, *dufodi* alfândega, *dufovi* limitar.
 
 ## D-P: Lojas e trabalho: onde se compra, se faz e se come
 
@@ -64,7 +64,7 @@ Lugar e matéria.
 | **O** |  | *dope* pizzaria |  | *dopo* lanchonete | *dopu* mercado, feira |
 | **U** | *dupa* confeitaria | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palavras maiores:** *dapusi* banca, *depibi* atendente, *dipopetu* entulho, *diposa* muralha, *dipubi* açougueiro, *dopubamo* direito do consumidor, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopukuse* ordem a mercado, *dopusa* supermercado, *dopusi* estabelecimento, *dopuvile* sacola, *dupabi* confeiteiro, *dupebi* fabricante, *dupevi* fabricar, *dupevimo* fabricação.
+**Palavras maiores:** *dapusi* banca, *depibi* atendente, *dipodoya* prateleira, *dipopetu* entulho, *diposa* muralha, *dipubi* açougueiro, *dopubamo* direito do consumidor, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopukuse* ordem a mercado, *dopusa* supermercado, *dopusi* estabelecimento, *dopuvile* sacola, *dupabi* confeiteiro, *dupebi* fabricante, *dupevi* fabricar, *dupevimo* fabricação.
 
 ## D-K: Escola: os lugares
 
@@ -140,7 +140,7 @@ Lugar e fazer.
 | **I** | *diva* acesso |  | *divi* travessia |  | *divu* bloqueio |
 | **O** |  |  |  |  | *dovu* ponte |
 
-**Palavras maiores:** *davedipo* barreira, *davedu* acostamento, *davesu* atalho, *devideru* enchente, *devigemi* carnaval, *devigube* skate, *devikihe* gíria, *devimabo* passeata, *devipodu* lombada, quebra-molas, *devizare* semáforo, *divuvi* bloquear.
+**Palavras maiores:** *davedipo* barreira, *davedu* acostamento, *davepudo* obstáculo, *davepudovi* entupir, obstruir, *davesu* atalho, *devibito* leigo, *devideru* enchente, *devigemi* carnaval, *devigube* skate, *devikihe* gíria, *devimabo* passeata, *devipodu* lombada, quebra-molas, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Natureza
 
@@ -251,7 +251,7 @@ Lugar e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daza* armário |  | *dazi* estante | *dazo* prateleira | *dazu* gaveta |
+| **A** | *daza* armário |  | *dazi* estante |  | *dazu* gaveta |
 | **E** |  | *deze* manta, cobertor |  | *dezo* travesseiro |  |
 | **I** |  |  | *dizi* destino da alma |  |  |
 

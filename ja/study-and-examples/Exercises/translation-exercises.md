@@ -14,7 +14,7 @@
 4. *Gemi to ita.*
 5. *Mabovido to iga ada.*
 6. *Atizu ba evu.*
-7. *Abo emu lumo.*
+7. *Abo emu evisi.*
 8. *Ba ire, ko gi uriga.*
 9. *Proxa gi aditu.*
 10. *Pilo gi afimu.*

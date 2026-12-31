@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -140,7 +140,7 @@ Knowledge and making.
 | **O** |  |  |  |  | *kovu* theater, amphitheater |
 | **U** |  |  | *kuvi* technique, technology |  | *kuvu* technician |
 
-**Longer words:** *kavidi* museum, *kavidu* gallery, *kavisi* work of art, painting, *kavivi* to make art, *kavudi* stage, *kovubito* character, *kovubotu* chibi, *kovuhuko* voice acting, dubbing.
+**Longer words:** *kavidi* museum, *kavidu* gallery, *kavisi* work of art, painting, *kavivi* to make art, *kavudi* stage, *kovubefi* persona, *kovubefibi* hypocrite, *kovubito* character, *kovubotu* chibi, *kovuhuko* voice acting, dubbing, *kovuvi* to pretend.
 
 ## K-R: Ideas
 
@@ -190,7 +190,7 @@ Knowledge and speech.
 |---|---|---|---|---|---|
 | **A** | *kaha* novel | *kahe* book | *kahi* poem |  | *kahu* verse |
 | **E** |  | *kehe* newspaper |  | *keho* magazine | *kehu* letter (character) |
-| **I** | *kiha* blackboard | *kihe* language | *kihi* chalk | *kiho* pencil | *kihu* pencil sharpener |
+| **I** | *kiha* blackboard | *kihe* language | *kihi* chalk |  | *kihu* pencil sharpener |
 | **O** | *koha* news |  | *kohi* name |  |  |
 | **U** | *kuha* alphabet |  |  | *kuho* word |  |
 
@@ -257,13 +257,13 @@ Knowledge and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaya* notion |  | *kayi* knowing (the act) | *kayo* foundation, grounds | *kayu* principle |
-| **E** | *keya* omniscience | *keye* erudition | *keyi* science |  | *keyu* ignorance |
+| **A** | *kaya* notion |  | *kayi* knowing (the act) |  | *kayu* principle |
+| **E** |  | *keye* erudition | *keyi* science |  |  |
 | **I** | *kiya* scientific discovery |  |  | *kiyo* research | *kiyu* scientist |
 | **O** |  |  |  | *koyo* edition |  |
 | **U** | *kuya* analysis |  |  |  |  |
 
-**Longer words:** *keyidave* scientific method, *keyivela* chemical bond, *keyivoma* doctor (PhD), *keyubi* layperson, *kiyosi* experiment, *koyovi* to edit, *kuyabi* analyst, *kuyavi* to analyze.
+**Longer words:** *kayisa* omniscience, *kayisu* ignorance, *keyidave* scientific method, *keyivela* chemical bond, *keyivoma* doctor (PhD), *kiyosi* experiment, *koyovi* to edit, *kuyabi* analyst, *kuyavi* to analyze.
 
 ## K-Z: Philosophy
 
@@ -271,11 +271,11 @@ Knowledge and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaza* metaphysics | *kaze* ontology | *kazi* epistemology | *kazo* phenomenology | *kazu* aesthetics |
-| **E** | *keza* idealism | *keze* rationalism | *kezi* story, history | *kezo* empiricism | *kezu* materialism |
-| **I** | *kiza* dogmatism | *kize* realism | *kizi* worldview | *kizo* skepticism | *kizu* nihilism |
-| **O** | *koza* asceticism | *koze* Stoicism | *kozi* philosophy of life | *kozo* Epicureanism | *kozu* hedonism |
-| **U** | *kuza* school of philosophy | *kuze* humanism | *kuzi* existentialism | *kuzo* absurdism |  |
+| **A** | *kaza* metaphysics |  | *kazi* epistemology |  | *kazu* aesthetics |
+| **E** |  | *keze* rationalism | *kezi* story, history | *kezo* empiricism |  |
+| **I** | *kiza* dogmatism |  | *kizi* worldview |  | *kizu* nihilism |
+| **O** |  | *koze* Stoicism |  | *kozo* Epicureanism |  |
+| **U** | *kuza* school of philosophy |  | *kuzi* existentialism |  |  |
 
 **Longer words:** *kezibi* historian, *kezidumo* chapter, *kezigime* role-playing game, RPG, *kezivi* to tell, to narrate, *kozebi* Stoic, *kuzabi* philosopher.
 

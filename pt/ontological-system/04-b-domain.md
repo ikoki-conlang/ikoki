@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Pessoa e tempo.
 | **O** | *bota* menina, garota, senhorita |  | *boti* mulher, dama | *boto* menino, garoto | *botu* criança |
 | **U** |  | *bute* homem | *buti* bebê | *buto* bebê (menino) |  |
 
-**Palavras maiores:** *betaduse* berço, *betageru* berceuse, *betapema* chupeta, *betaplavebi* babá, *betari* cegonha, *betasi* fralda, *betavido* carrinho de bebê, *bitobamo* direito civil, *bitobamokahe* código civil, *bitonuso* sociedade, *bitosi* estátua, *botiberi* ginecologista, *botihuko* contralto, *botikime* feminismo, *botiri* sereia, *botuberi* pediatra, *botuboru* sarampo, *botudako* jardim de infância, pré-escola, *botuname* pensão alimentícia, *botuprile* muda, de planta, *butehuko* tenor, *buteprulo* sêmen.
+**Palavras maiores:** *betaduse* berço, *betageru* berceuse, *betapema* chupeta, *betaplavebi* babá, *betari* cegonha, *betasi* fralda, *betavido* carrinho de bebê, *bitobamo* direito civil, *bitobamokahe* código civil, *bitokime* humanismo, *bitonuso* sociedade, *bitosi* estátua, *botiberi* ginecologista, *botihuko* contralto, *botikime* feminismo, *botiri* sereia, *botuberi* pediatra, *botuboru* sarampo, *botudako* jardim de infância, pré-escola, *botuname* pensão alimentícia, *botuprile* muda, de planta, *butehuko* tenor, *buteprulo* sêmen.
 
 ## B-K: Doença e diagnóstico
 
@@ -80,13 +80,13 @@ Pessoa e pessoa.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *baba* eu superior | *babe* consciência desperta | *babi* o eu | *babo* persona | *babu* sombra interior, sombra de Jung |
-| **E** | *beba* sujeito | *bebe* mastigar | *bebi* nariz |  | *bebu* alteridade, o Outro |
+| **A** | *baba* eu superior |  | *babi* o eu |  | *babu* sombra interior, sombra de Jung |
+| **E** |  | *bebe* mastigar | *bebi* nariz |  |  |
 | **I** | *biba* berrar | *bibe* mente | *bibi* o próximo |  | *bibu* instinto |
 | **O** |  | *bobe* intelecto |  |  |  |
 | **U** | *buba* filha |  |  |  |  |
 
-**Palavras maiores:** *babobi* hipócrita, *bebira* anta, *bebivi* farejar, *bibebedu* dente do siso, siso, *bibebeha* distúrbio, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibedave* raciocínio, *bibegime* quebra-cabeça, *bibekeyi* psicologia, *bibenesu* estresse, *bibepoza* ilusão, *bibesase* inferência, *bibeseki* imaginação, *bibesekivi* imaginar, *bibetoli* trauma, *bibezare* razão.
+**Palavras maiores:** *babisa* consciência desperta, *babisi* sujeito, *bebira* anta, *bebivi* farejar, *bibebedu* dente do siso, siso, *bibebeha* distúrbio, *bibebera* terapia, psicoterapia, *bibeberi* psiquiatra, *bibebiyo* neurônio, *bibedave* raciocínio, *bibegime* quebra-cabeça, *bibekeyi* psicologia, *bibekime* idealismo, *bibenesu* estresse, *bibepoza* ilusão, *bibesase* inferência, *bibeseki* imaginação, *bibesekivi* imaginar, *bibesi* índole, *bibetoli* trauma, *bibezare* razão.
 
 
 ## B-M: Valores
@@ -110,7 +110,7 @@ Pessoa e ritmo.
 |---|---|---|---|---|---|
 | **A** | *baga* pálpebra |  | *bagi* narina |  | *bagu* lábio |
 | **E** |  | *bege* punho |  | *bego* palma da mão | *begu* pulmão |
-| **I** | *biga* tornozelo | *bige* índole | *bigi* temperamento, jeito de ser |  | *bigu* unha |
+| **I** | *biga* tornozelo |  | *bigi* temperamento, jeito de ser |  | *bigu* unha |
 | **O** |  | *boge* panturrilha |  | *bogo* calcanhar |  |
 | **U** | *buga* esqueleto | *buge* coluna vertebral | *bugi* clavícula |  | *bugu* coxa |
 
@@ -128,7 +128,7 @@ Pessoa e fazer.
 | **O** | *bova* correr | *bove* pular | *bovi* andar | *bovo* andar devagar |  |
 | **U** | *buva* chutar |  | *buvi* pisar, passo | *buvo* fígado | *buvu* cheirar |
 
-**Palavras maiores:** *bavudi* piquenique, *bevabi* aeromoça, comissário de bordo, *bevare* gaivota, *bevari* andorinha, *bevati* voo, *bevidi* cabo, alça, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* esteira de corrida, esteira, *bovaprado* avestruz, *bovari* ema, *bovedi* cama elástica, trampolim, *bovera* canguru, *bovevo* quicar, *bovibi* pedestre, *bovidosu* stop móvel, *bovigube* caminhada, *bovinoki* média móvel, *bovinokisa* média móvel longa, *bovinokisu* média móvel curta, *boviti* desfile, *bovivu* mancar, *bovori* bicho-preguiça, *buvobeha* hepatite, *buvuri* manjericão.
+**Palavras maiores:** *bavudi* piquenique, *bevabi* aeromoça, comissário de bordo, *bevare* gaivota, *bevari* andorinha, *bevati* voo, *bevidi* cabo, alça, *bevipreku* tenuto, *bevisi* apoio, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* esteira de corrida, esteira, *bovamesi* impulso, *bovaprado* avestruz, *bovari* ema, *bovedi* cama elástica, trampolim, *bovera* canguru, *bovevo* quicar, *bovibi* pedestre, *bovidosu* stop móvel, *bovigube* caminhada, *bovinoki* média móvel, *bovinokisa* média móvel longa, *bovinokisu* média móvel curta, *bovisi* movimento, *boviti* desfile, *bovivu* mancar, *bovori* bicho-preguiça, *buvobeha* hepatite, *buvuri* manjericão.
 
 ## B-R: Saúde e vida
 
@@ -142,7 +142,7 @@ Pessoa e vida.
 | **O** |  | *bore* infecção |  |  | *boru* febre |
 | **U** | *bura* ferida | *bure* remédio | *buri* sintoma |  | *buru* cirurgia |
 
-**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *beriduse* maca, *berihuko* sirene, *berikopi* atestado médico, *berivido* ambulância, *berivimo* atendimento médico, *berivolu* sonda, *birabi* parteira, parteiro, *birodeba* biodiversidade, *birodiso* meio ambiente, *birodumo* terapia intensiva, UTI, *birogemi* aniversário, *birokeyi* biologia, *birokopi* certidão de nascimento, *birosigo* oxigênio, *birovi* viver, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
+**Palavras maiores:** *baruvi* desmaiar, *berebi* paciente, *berevi* tratar, *beridumo* consultório, *beriduse* maca, *berihuko* sirene, *berikopi* atestado médico, *berivido* ambulância, *berivimo* atendimento médico, *berivolu* sonda, *birabi* parteira, parteiro, *birodeba* biodiversidade, *birodiso* meio ambiente, *birodumo* terapia intensiva, UTI, *birogaxo* seleção natural, *birogemi* aniversário, *birokahe* genoma, *birokeyi* biologia, *birokime* filosofia de vida, *birokopi* certidão de nascimento, *biropilo* citoplasma, *birosigo* oxigênio, *birovi* viver, *birovuso* célula, *borevi* infectar, *burebeha* efeito colateral, *buregeba* comprimido, *bureleza* princípio ativo, *burevi* medicar, *buruvi* operar, em cirurgia, *eribovi* doer.
 
 ## B-S: O corpo por fora
 
@@ -156,7 +156,7 @@ Pessoa e forma.
 | **O** | *bosa* cabeça |  | *bosi* olho |  |  |
 | **U** |  |  |  | *buso* mão |  |
 
-**Palavras maiores:** *basadi* virilha, *basegori* gaita, *baseplasu* bocejar, *baseplirfa* chupar, *baseprado* tucano, *basisi* joelheira, *basivi* engatinhar, *besugube* ginástica olímpica, *besunesura* obesidade, *besuplizo* inclinar-se, *besupogi* metabolismo, *besusa* casca, couro, *besusi* prótese, *besusike* tomografia, *besutelu* chuveiro, *besuvoni* toalha, *biseboxu* dedo do pé, *bisedi* pegada, *bisedosu* sola do pé, *bisegeba* futebol, *bisegoma* balé, *bisehi* som de passo, *biseprotu* centopeia, *bisesase* faixa de pedestres, *bisesi* pedal, *bisevi* tropeçar, *bisevodu* patinete, *bosabeha* enxaqueca, *bosatoli* derrame cerebral, AVC, *bosavi* acenar com a cabeça, *bosavibe* capuz, *bosaxivo* tontura, *bosibeha* conjuntivite, *bosiberi* oftalmologista, *bosibi* observador, observadora, espectador, *bosihi* piscar o olho, piscadela, *bosiri* panda, *bosisipe* pupila (do olho), *bosiva* encarar, *bosivi* olhar, assistir, *bosivu* espiar, *busobeva* arremesso, *busogime* lance, *busogube* caratê, *busonesu* punhado, *busonesuvi* amassar (papel, roupa), *busopide* lupa, *busoplirgi* esfregar, *busosi* raquete, *busoso* aplaudir, aplauso, bater palmas, *busosuko* tela sensível ao toque, *busovi* apertar a mão, aperto de mão, *busovido* carrinho de mão.
+**Palavras maiores:** *basadi* virilha, *basegori* gaita, *baseplasu* bocejar, *baseplirfa* chupar, *baseprado* tucano, *basisi* joelheira, *basivi* engatinhar, *besudeba* sistema do corpo, *besugube* ginástica olímpica, *besunesura* obesidade, *besuplizo* inclinar-se, *besupogi* metabolismo, *besusa* casca, couro, *besusi* prótese, *besusike* tomografia, *besutelu* chuveiro, *besuvolu* tecido do corpo, *besuvoni* toalha, *biseboxu* dedo do pé, *bisedi* pegada, *bisedosu* sola do pé, *bisegeba* futebol, *bisegoma* balé, *bisehi* som de passo, *biseprotu* centopeia, *bisesase* faixa de pedestres, *bisesi* pedal, *bisevi* tropeçar, *bisevodu* patinete, *bosabeha* enxaqueca, *bosatoli* derrame cerebral, AVC, *bosavi* acenar com a cabeça, *bosavibe* capuz, *bosaxivo* tontura, *bosibeha* conjuntivite, *bosiberi* oftalmologista, *bosibi* observador, observadora, espectador, *bosidave* perspectiva, *bosihi* piscar o olho, piscadela, *bosikeyi* fenomenologia, *bosiri* panda, *bosisipe* pupila (do olho), *bosiva* encarar, *bosivi* olhar, assistir, *bosivu* espiar, *busobeva* arremesso, *busogime* lance, *busogube* caratê, *busohuko* gesto, *busonesu* punhado, *busonesuvi* amassar (papel, roupa), *busopide* lupa, *busoplirgi* esfregar, *busosi* raquete, *busoso* aplaudir, aplauso, bater palmas, *busosuko* tela sensível ao toque, *busovi* apertar a mão, aperto de mão, *busovido* carrinho de mão.
 
 ## B-F: Rosto e costas
 
@@ -169,7 +169,7 @@ Pessoa e comparação.
 | **I** | *bifa* nuca | *bife* barriga |  |  | *bifu* nádega, bunda |
 | **O** |  | *bofe* sobrancelha |  |  | *bofu* ombro |
 
-**Palavras maiores:** *bafodela* verso, a parte de trás, *bafosodi* lombar, *befidela* frente, a parte da frente, *befidi* fachada, *befihi* charme, *befisi* retrato, *befiso* espinha, acne, *befisu* ruga, *befivibe* máscara, *befivosu* barbeador elétrico, *bifedi* umbigo, *bifehoma* prisão de ventre, intestino preso, *bifevaso* cesariana, *bifevi* fazer abdominal, abdominal, *bifevibe* camisa, *bofuvibe* sutiã.
+**Palavras maiores:** *bafodela* verso, a parte de trás, *bafosodi* lombar, *bafovasovi* trair, *befidela* frente, a parte da frente, *befidi* fachada, *befihi* charme, *befisi* retrato, *befiso* espinha, acne, *befisu* ruga, *befivibe* máscara, *befivosu* barbeador elétrico, *bifedi* umbigo, *bifehoma* prisão de ventre, intestino preso, *bifevaso* cesariana, *bifevi* fazer abdominal, abdominal, *bifevibe* camisa, *bofuvibe* sutiã.
 
 ## B-H: O que a boca e as mãos fazem
 
@@ -210,7 +210,7 @@ Pessoa e lugar.
 | **O** | *boda* estômago | *bode* bexiga |  | *bodo* glândula |  |
 | **U** |  |  |  |  | *budu* rim |
 
-**Palavras maiores:** *badeberi* cardiologista, *badebihe* estetoscópio, *badeva* palpitar, *badevi* bater, o coração, latejar, *badobeha* amigdalite, *badovi* engasgar, *bedubi* dentista, *bedubuye* gengiva, *bedudu* cárie, *bedupaso* aparelho nos dentes, *bedupovi* pasta de dente, *beduproda* jacaré, *bedupudo* marfim, *bedusa* presa de elefante, marfim do bicho, *beduvavo* escova de dentes, *beduvolu* fio dental, *beduxivo* engrenagem, *bodabeha* gastrite, *bodaplisa* vomitar, *bodaproxa* vômito, *bodapuze* gases, *bodavi* arrotar, arroto, *bodayudo* úlcera.
+**Palavras maiores:** *badeberi* cardiologista, *badebihe* estetoscópio, *badeva* palpitar, *badevi* bater, o coração, latejar, *badobeha* amigdalite, *badovi* engasgar, *bedubi* dentista, *bedubuye* gengiva, *bedudu* cárie, *bedupaso* aparelho nos dentes, *bedupovi* pasta de dente, *beduproda* jacaré, *bedupudo* marfim, *bedusa* presa de elefante, marfim do bicho, *beduvavo* escova de dentes, *beduvolu* fio dental, *beduxivo* engrenagem, *bodabeha* gastrite, *bodamesi* enjoo, *bodaplisa* vomitar, *bodaproxa* vômito, *bodapuze* gases, *bodavi* arrotar, arroto, *bodayudo* úlcera.
 
 ## B-L: Parentes de sangue, por geração
 
@@ -224,7 +224,7 @@ Pessoa e vínculos.
 | **O** | *bola* família | *bole* enteada | *boli* filho | *bolo* neto | *bolu* enteado |
 | **U** | *bula* neta | *bule* bisneta | *buli* neta ou neto | *bulo* irmão | *bulu* bisneto |
 
-**Palavras maiores:** *bolabamo* direito de família, *bolakohi* sobrenome, *bolidabe* colônia, *bolidabevi* colonizar, *boliprile* broto, botão de flor, *boliprilevi* brotar, *bulofi* gêmeo, gêmea.
+**Palavras maiores:** *balebife* gravidez, *balebifevi* engravidar, *bolabamo* direito de família, *bolabi* parente, *bolabiro* hereditariedade, *bolakohi* sobrenome, *bolatine* geração, *bolidabe* colônia, *bolidabevi* colonizar, *boliprile* broto, botão de flor, *boliprilevi* brotar, *bulofi* gêmeo, gêmea.
 
 ## B-X: Pelos e cabelo
 
@@ -238,7 +238,7 @@ Pessoa e lado.
 | **O** |  |  |  | *boxo* crespo | *boxu* dedo |
 | **U** | *buxa* coque |  |  |  | *buxu* careca |
 
-**Palavras maiores:** *baxiri* kiwi, *baxisi* peteca, *baxubi* barbeiro, *baxudi* barbearia, *baxuvi* barbear, *bexibi* cabeleireiro, cabeleireira, *bexidu* mecha de cabelo, mecha, *bexipano* caspa, *bexipludi* depilar, depilação, *bexise* xampu, shampoo, *bexiseki* penteado, *bexisi* presilha, *bexiso* condicionador, *bexisu* tintura de cabelo, *bexivavo* pinça, *bexivoni* veludo, *boxudave* arraste, *boxudavevi* arrastar, *boxugori* instrumento dedilhado, *boxugorivi* dedilhado, *boxuplebru* dedilhar, *boxuplirba* arranhar, *boxupriko* esmalte, *boxuprikobi* manicure, *boxuse* polegar, *boxuso* dedo anelar, *boxusu* dedo mindinho, mindinho, *boxuvaso* cortador de unha, *boxuvi* coçar, *boxuvoni* crochê.
+**Palavras maiores:** *baxiri* kiwi, *baxisi* peteca, *baxubi* barbeiro, *baxudi* barbearia, *baxuvi* barbear, *bexibi* cabeleireiro, cabeleireira, *bexidu* mecha de cabelo, mecha, *bexipano* caspa, *bexipludi* depilar, depilação, *bexise* xampu, shampoo, *bexiseki* penteado, *bexisi* presilha, *bexiso* condicionador, *bexisu* tintura de cabelo, *bexivavo* pinça, *bexivoni* veludo, *bexivosu* secador de cabelo, *boxudave* arraste, *boxudavevi* arrastar, *boxugori* instrumento dedilhado, *boxugorivi* dedilhado, *boxuhoxibi* acusador, *boxuhoxivi* acusar, *boxuplebru* dedilhar, *boxuplirba* arranhar, *boxupriko* esmalte, *boxuprikobi* manicure, *boxuse* polegar, *boxuso* dedo anelar, *boxusu* dedo mindinho, mindinho, *boxuvaso* cortador de unha, *boxuvi* coçar, *boxuvoni* crochê.
 
 ## B-Y: Camadas e fluidos do corpo
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ _バージョン0.071a_
 | **E** |  | *pebe* 綿、コットン |  |  |  |
 | **I** | *piba* 棒 |  |  |  |  |
 
-**もっと長い単語：** *pabebi* 大工、*pabepuze* オーボエ、*paberu* 白あり、*pabesekivi* 彫る、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
+**もっと長い単語：** *pabebi* 大工、*pabekuke* 鉛筆、*pabepogi* マッチ、*pabepuze* オーボエ、*paberu* 白あり、*pabesekivi* 彫る、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
 
 ## P-M：柔らかい物質
 
@@ -132,7 +132,7 @@ _バージョン0.071a_
 | **O** |  |  | *pogi* 火 |  |  |
 | **U** | *puga* たき火 |  |  |  | *pugu* 火花 |
 
-**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogisapo* 炭火、燃えさし、*pogisodi* 炎、*pogisu* ライター、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける。
+**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogileza* 悪魔（悪霊）、*pogimesi* 心の反抗、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogisapo* 炭火、燃えさし、*pogisodi* 炎、*pogisu* ライター、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -145,7 +145,7 @@ _バージョン0.071a_
 | **I** | *piva* 接着剤、のり |  |  |  |  |
 | **O** |  |  | *povi* ろう、ワックス |  |  |
 
-**もっと長い単語：** *pavisi* 磁器、*pevori* イカ、*pivavi* のりで貼る、*povikuke* クレヨン。
+**もっと長い単語：** *pavisi* 磁器、*pevori* イカ、*pivasi* 粘着テープ、*pivavi* のりで貼る、*povikuke* クレヨン。
 
 ## P-S：金属
 
@@ -199,7 +199,7 @@ _バージョン0.071a_
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pedadofa* マングローブ、*pedaduxo* 沼、*pedasu* ぬかるみ、ヘドロ、*pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedisu* 土地、敷地、*pedivavo* シャベル、*pedivela* 重力、*pedivi* 掘る、*pidegeba* ビー玉、*podudipo* がけ、*podudoya* 高原、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudosa* 大岩、*pudoseki* モザイク、*pudosu* 砂利、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
+**もっと長い単語：** *pedadofa* マングローブ、*pedaduxo* 沼、*pedageba* スライム、*pedasu* ぬかるみ、ヘドロ、*pedikime* 実在論、*pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedisu* 土地、敷地、*pedivavo* シャベル、*pedivela* 重力、*pedivi* 掘る、*pidegeba* ビー玉、*podubito* 鬼、*podudipo* がけ、*podudoya* 高原、*pudodega* スラブ（床板）、*pudodosu* 根拠、基礎、*pudokeyi* 地質学、*pudokime* 唯物論、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudosa* 大岩、*pudoseki* モザイク、*pudosu* 砂利、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 
@@ -244,7 +244,7 @@ _バージョン0.071a_
 | **O** | *poza* 煙 |  |  |  |  |
 | **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozasigo* 二酸化炭素、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzebivo* 漂う、浮かぶ、*puzegeba* 風船、*puzehoma* 息切れ、*puzepaso* アルミニウム、*puzesigo* 窒素、*puzeva* 息を切らす、あえぐ、*puzevubo* パラシュート。
+**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozasigo* 二酸化炭素、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzebivo* 漂う、浮かぶ、*puzegeba* 風船、*puzehoma* 息切れ、*puzekime* 不条理主義、*puzepaso* アルミニウム、*puzesigo* 窒素、*puzeva* 息を切らす、あえぐ、*puzevubo* パラシュート。
 
 ## Pのある反対語
 

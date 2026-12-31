@@ -37,7 +37,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *amizu* | querido, cariño por alguien |
 | *lome* | cariño |
 | *bohuplefri* | abrazar |
-| *loma* | beso |
+| *luma* | beso |
 | *alilusi* | peluche, animalito de peluche |
 | *prixetu* | gatito |
 | *prutitu* | conejito |
@@ -103,18 +103,18 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *gerubi* | bardo |
 | *pruvevupe* | caballero |
 | *lone* | dragón |
-| *lonabi* | elfo, elfa |
+| *dofabito* | elfo, elfa |
 | *posubi* | enano (de fantasía) |
-| *lonuba* | orco |
-| *lonubu* | duende, goblin |
-| *lonusu* | slime, monstruito de baba |
-| *lonuri* | zombi |
+| *omabito* | orco |
+| *omabitosu* | duende, goblin |
+| *pedageba* | slime, monstruito de baba |
+| *irabito* | zombi |
 | *pogiri* | fénix |
-| *lona pruve* | unicornio |
+| *lezaboti pruve* | unicornio |
 | *lono* | vampiro |
 | *dofara* | hombre lobo |
 | *lana* | ángel |
-| *lano* | demonio |
+| *pogileza* | demonio |
 | *domihoma* | mazmorra, calabozo |
 | *domi* | castillo |
 | *lozedi* | portal mágico |
@@ -135,7 +135,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *lozesi* | poción |
 | *lozetu* | criatura mágica de compañía, familiar mágico |
 | *lezavi* | invocar |
-| *lanehi* | profecía |
+| *texakuho* | profecía |
 | *kopisa* | pergamino |
 | *xevavela* | arco (de flechas) |
 | *vere* | lanza |

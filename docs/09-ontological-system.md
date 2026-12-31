@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md) · [日本語](../ja/docs/09-ontological-system.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 ## Overview
 
@@ -23,11 +23,11 @@ This is a filing system, not a theory of the world. Its test is practical: can s
 | 7 | [**V**](../ontological-system/07-v-domain.md) | making: action, work and what is used for it | functions: ordinals, relative clauses | *vido* car, *veyu* key |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | life and state | no particles of its own | *priso* coffee, *prazo* dog |
 | 9 | [**S**](../ontological-system/09-s-domain.md) | form and limit | limits: since, until | *soku* movie, *safi* red |
-| 10 | [**F**](../ontological-system/10-f-domain.md) | comparison | more, less, equal | *fape* to know, *fimi* quality |
+| 10 | [**F**](../ontological-system/10-f-domain.md) | comparison | more, less, equal | *fapivi* to know, *fimi* quality |
 | 11 | [**H**](../ontological-system/11-h-domain.md) | certainty and speech | yes, no, maybe | *himi* trial, *hari* opinion |
 | 12 | [**N**](../ontological-system/12-n-domain.md) | quantity | all, some, none | *name* money, *nema* price |
 | 13 | [**D**](../ontological-system/13-d-domain.md) | place | this, that | *diso* house, *dabe* country |
-| 14 | [**L**](../ontological-system/14-l-domain.md) | links and company | and, but, if | *lizi* the sacred, *lumo* help |
+| 14 | [**L**](../ontological-system/14-l-domain.md) | links and company | and, but, if | *lizi* the sacred, *evisi* help |
 | 15 | [**X**](../ontological-system/15-x-domain.md) | side | right and left | *xiva* traffic, *unibovi* two-square pawn advance |
 | 16 | [**Y**](../ontological-system/16-y-domain.md) | depth | ahead and behind | *yolu* beach, *yaru* DNA |
 | 17 | [**Z**](../ontological-system/17-z-domain.md) | height | above and below | *zare* light, *zido* planet |

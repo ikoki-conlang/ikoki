@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -41,7 +41,7 @@ Vínculos e matéria.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lapa* trato, modo de tratar os outros |  | *lapi* convivência |  | *lapu* discriminação |
-| **E** |  | *lepe* transparência |  | *lepo* hipocrisia | *lepu* trair |
+| **E** |  | *lepe* transparência |  | *lepo* hipocrisia |  |
 | **I** |  |  | *lipi* conduta |  | *lipu* repressão |
 | **O** |  | *lope* compaixão |  | *lopo* frieza |  |
 | **U** | *lupa* libertação |  | *lupi* sensibilidade |  | *lupu* escravidão |
@@ -54,11 +54,11 @@ Vínculos e tempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lata* hospedagem | *late* estadia | *lati* visita |  | *latu* passagem rápida |
+| **A** | *lata* hospedagem |  | *lati* visita |  | *latu* passagem rápida |
 | **O** |  | *lote* ficar hospedado |  |  |  |
 | **U** | *luta* hospedar |  | *luti* visitar |  | *lutu* passar rapidamente, dar uma passada |
 
-**Palavras maiores:** *lotebi* hóspede.
+**Palavras maiores:** *latati* estadia, *lotebi* hóspede.
 
 ## L-K: Contexto
 
@@ -67,9 +67,9 @@ Vínculos e conhecimento.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *laka* introdução |  | *laki* contexto |  | *laku* conclusão |
-| **E** | *leka* perspectiva | *leke* abordagem | *leki* aspecto | *leko* foco |  |
+| **E** |  | *leke* abordagem |  | *leko* foco |  |
 
-**Palavras maiores:** *lakavi* introduzir.
+**Palavras maiores:** *lakavi* introduzir, *lakisu* aspecto.
 
 ## L-B: Guarda
 
@@ -88,13 +88,12 @@ Vínculos e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lama* fraternidade |  | *lami* relação |  |  |
-| **E** | *lema* apoio |  | *lemi* interação |  | *lemu* boicote |
-| **I** | *lima* respeito | *lime* consideração | *limi* atitude |  | *limu* humilhação |
-| **O** | *loma* beijo | *lome* carinho | *lomi* contato | *lomo* cutucão | *lomu* tapa |
-| **U** |  | *lume* reconciliação | *lumi* empatia | *lumo* ajuda |  |
+| **A** | *lama* fraternidade |  | *lami* relação, vínculo |  |  |
+| **I** | *lima* respeito |  | *limi* atitude |  | *limu* humilhação |
+| **O** |  | *lome* carinho |  | *lomo* cutucão |  |
+| **U** | *luma* beijo |  | *lumi* empatia |  |  |
 
-**Palavras maiores:** *lemivi* interagir, *limevi* considerar, *lomavi* beijar, *lumovi* mimar.
+**Palavras maiores:** *lamisi* interação, *lamivi* interagir, *limasi* consideração, *limavi* considerar, *lomevi* mimar, *lomosa* tapa, *lumavi* beijar.
 
 ## L-G: Comemoração
 
@@ -130,9 +129,7 @@ Vínculos e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *lira* intimidade | *lire* gravidez | *liri* sexo |  |  |
-
-**Palavras maiores:** *lirevi* engravidar, *lirovi* flertar, paquerar.
+| **I** | *lira* intimidade, privacidade |  | *liri* sexo |  |  |
 
 
 ## L-S: Estado civil e linhagem
@@ -141,8 +138,8 @@ Vínculos e forma.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lasa* casado | *lase* noivo | *lasi* estado civil | *laso* solteiro | *lasu* viúvo |
-| **E** | *lesa* antepassado |  | *lesi* parente | *leso* herdeiro | *lesu* descendente |
+| **A** | *lasa* casado |  | *lasi* estado civil |  | *lasu* viúvo |
+| **E** |  |  |  | *leso* herdeiro |  |
 
 ## L-H: Comunicação
 
@@ -164,10 +161,10 @@ Vínculos e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lana* anjo | *lane* profeta |  | *lano* demônio | *lanu* diabo |
-| **E** | *lena* Bíblia | *lene* evangelho | *leni* sermão | *leno* oração | *lenu* heresia |
-| **I** | *lina* teologia | *line* pecado | *lini* religião | *lino* doutrina | *linu* seita |
-| **O** | *lona* fada | *lone* dragão | *loni* criatura fantástica | *lono* vampiro | *lonu* monstro |
+| **A** | *lana* anjo |  |  |  | *lanu* diabo |
+| **E** |  | *lene* evangelho |  | *leno* oração |  |
+| **I** | *lina* teologia |  | *lini* religião |  | *linu* seita |
+| **O** |  | *lone* dragão |  | *lono* vampiro |  |
 
 **Palavras maiores:** *lenovi* rezar.
 
@@ -195,7 +192,7 @@ Vínculos e vínculos.
 | **O** |  | *lole* companheiro |  |  |  |
 | **U** |  |  | *luli* colega |  | *lulu* encontro |
 
-**Palavras maiores:** *lilabi* noiva (no casamento), noivo (no casamento).
+**Palavras maiores:** *lalasi* romance, o namoro, *lalavi* flertar, paquerar, *lilabi* noiva (no casamento), noivo (no casamento).
 
 
 ## L-X: Competição
@@ -228,13 +225,13 @@ Vínculos e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* templo, igreja | *lazi* tradição | *lazo* divindade |  |
-| **E** | *leza* espírito, alma | *leze* panteão | *lezi* fé | *lezo* túmulo | *lezu* milagre |
-| **I** | *liza* comunidade de fé | *lize* rito | *lizi* o sagrado | *lizo* altar | *lizu* sacerdote, sacerdotisa, padre, bispo |
-| **O** |  | *loze* magia, bruxaria | *lozi* bruxa, bruxo | *lozo* amuleto | *lozu* ancestral |
+| **A** |  | *laze* templo, igreja | *lazi* tradição |  |  |
+| **E** | *leza* espírito, alma | *leze* panteão |  | *lezo* túmulo | *lezu* milagre |
+| **I** | *liza* comunidade de fé |  | *lizi* o sagrado |  | *lizu* sacerdote, sacerdotisa, padre, bispo |
+| **O** |  | *loze* magia, bruxaria | *lozi* bruxa, bruxo | *lozo* amuleto |  |
 | **U** |  |  | *luzi* luto | *luzo* deus, deusa | *luzu* fantasma |
 
-**Palavras maiores:** *lazebi* monge, *lazeda* mosteiro, convento, *lazegori* órgão de tubos, *lazesa* catedral, *lazesu* capela, *lazeti* missa, *lezagube* ioga, *lezavi* invocar, *lezisu* superstição, *lezoda* catacumba, *lezodi* cemitério, *lezosa* sarcófago, *lezosi* lápide, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *lozikezi* alta fantasia, fantasia épica, *luzodave* providência, *luzogaxo* talento, *luzogaxobi* gênio, *luzohi* mitologia, *luzokezi* epopeia.
+**Palavras maiores:** *lazebi* monge, *lazeda* mosteiro, convento, *lazegori* órgão de tubos, *lazekera* doutrina, *lazesa* catedral, *lazesu* capela, *lazeti* missa, *lezaboti* fada, *lezagube* ioga, *lezaproda* criatura fantástica, *lezavi* invocar, *lezoda* catacumba, *lezodi* cemitério, *lezosa* sarcófago, *lezosi* lápide, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuário, *lizisi* cruz, *lozehi* feitiço, encantamento, *lozesi* poção, *lozesu* varinha, *lozevi* enfeitiçar, *lozikezi* alta fantasia, fantasia épica, *luzodave* providência, *luzodoya* altar, *luzogaxo* talento, *luzogaxobi* gênio, *luzogemi* rito, *luzohi* mitologia, *luzohoxi* pecado, *luzohuko* sermão, *luzokahe* Bíblia, *luzokezi* epopeia, *luzosu* divindade.
 
 ## L-F: O que prende
 
@@ -243,10 +240,8 @@ Ligação e comparação.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lafa* corrente, de elos |  | *lafi* ímã |  | *lafu* clipe de papel |
-| **E** |  |  | *lefi* fita | *lefo* cadarço |  |
+| **E** |  |  |  | *lefo* cadarço |  |
 | **I** | *lifa* gancho |  |  |  |  |
-
-**Palavras maiores:** *lefisi* fita adesiva.
 
 ## Contrários com L
 

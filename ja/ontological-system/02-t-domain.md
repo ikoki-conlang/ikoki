@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,8 +74,9 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *tabe* 成人期 | *tabi* 人生の段階 | *tabo* 思春期 |  |
-| **E** |  |  | *tebi* 世代 |  |  |
+| **A** |  |  | *tabi* 人生の段階 |  |  |
+
+**もっと長い単語：** *tabisa* 成人期、*tabisu* 思春期。
 
 ## T-G：製品の一生
 
@@ -93,11 +94,12 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  |  | *tavo* 解決する |  |
-| **E** |  | *teve* 挑戦 |  | *tevo* 休戦 |  |
-| **I** | *tiva* 機会 | *tive* 変化 | *tivi* 状況 | *tivo* 障害 | *tivu* 危機 |
+| **E** |  | *teve* 挑戦、課題 |  | *tevo* 休戦、一休み |  |
+| **I** | *tiva* 機会、チャンス |  | *tivi* 状況 |  | *tivu* 危機 |
+| **O** |  |  |  | *tovo* 解決する |  |
+| **U** | *tuva* 変化 |  |  |  |  |
 
-**もっと長い単語：** *tivovi* 詰まらせる。
+**もっと長い単語：** *tuvasa* 変化、変身、*tuvasavi* 変える、変身させる。
 
 
 ## T-R：自然のめぐり
@@ -136,9 +138,11 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taha* 運命 | *tahe* 出来事 | *tahi* 事情 | *taho* 偶然の一致 | *tahu* 偶然 |
-| **E** |  |  | *tehi* 現象 |  |  |
-| **I** |  |  | *tihi* 回 |  |  |
+| **A** | *taha* 運命 |  | *tahi* 事情、状況 |  | *tahu* 偶然 |
+| **I** |  |  | *tihi* 回、～度 |  |  |
+| **U** |  |  | *tuhi* 出来事 |  |  |
+
+**もっと長い単語：** *tahusi* 偶然の一致、*tuhisa* 現象。
 
 ## T-N：時間の単位
 
@@ -152,7 +156,7 @@ _バージョン0.071a_
 | **O** | *tona* 時間（一時間） |  |  | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） |  | *tunu* 秒 |
 
-**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenikeyi* 考古学、*tenikiyo* バックテスト、*tenira* 恐竜、*teniru* 最近、*tinedeba* 相対性理論、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
+**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenibise* 名残、痕跡、*tenibola* ご先祖さま、*tenikeyi* 考古学、*tenikiyo* バックテスト、*tenira* 恐竜、*teniru* 最近、*tinedeba* 相対性理論、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
 
 ## T-D：気候と季節
 
@@ -189,7 +193,7 @@ _バージョン0.071a_
 |---|---|---|---|---|---|
 | **E** | *texa* 未来 |  |  |  |  |
 
-**もっと長い単語：** *texamesi* 期待、*texaru* 後ほど。
+**もっと長い単語：** *texabito* 預言者、*texakuho* 予言、*texamesi* 期待、*texaru* 後ほど。
 
 ## T-Z：運と永続
 

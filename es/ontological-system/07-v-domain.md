@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -198,7 +198,7 @@ Hacer y cantidad.
 | **O** |  | *vone* alfiler | *voni* tela, tejido | *vono* remiendo, parche |  |
 | **U** | *vuna* ropa colorida, colorido |  | *vuni* estampado |  | *vunu* lunares (estampado) |
 
-**Palabras más largas:** *vanavi* bordar, *vanibi* costurera, *vanidu* puntada, *venovi* abotonar, *vonibexi* peluca, *vonibi* momia, *vonida* campamento, *vonide* carpa, tienda de campaña, *vonidi* perchero, *vonigori* textura musical, *vonisa* traje de hombre, *vonisase* raya, *voniso* fieltro, *vonisu* retazo, *vonisube* dobladillo, *vonivi* vestir, *vonovi* remendar, *vunari* pavo real.
+**Palabras más largas:** *vanavi* bordar, *vanibi* costurera, *vanidu* puntada, *venovi* abotonar, *vonibexi* peluca, *vonibi* momia, *vonida* campamento, *vonide* carpa, tienda de campaña, *vonidi* perchero, *vonigori* textura musical, *vonisa* traje de hombre, *vonisase* raya, *voniso* fieltro, *vonisu* retazo, *vonisube* dobladillo, *vonivela* cinta, *vonivi* vestir, *vonovi* remendar, *vunari* pavo real.
 
 ## V-D: Viaje
 
@@ -226,7 +226,7 @@ Hacer y vínculos.
 | **O** |  | *vole* mochila |  | *volo* estuche | *volu* hilo, alambre |
 | **U** | *vula* máquina de coser |  | *vuli* dedal | *vulo* anillo | *vulu* monedero |
 
-**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevaho* jeringa, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velageba* tenis (el deporte), *velagori* arpa, *velanoki* cinta métrica, *velava* enlazar, *velavido* remolque, *velaxivo* polea, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser, *vulopresa* dona, rosquilla.
+**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevaho* jeringa, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velageba* tenis (el deporte), *velagori* arpa, *velanoki* cinta métrica, *velava* enlazar, *velavido* remolque, *velaxivo* polea, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser, *vulobito* prometido, novio (comprometido), *vulopresa* dona, rosquilla.
 
 ## V-X: Prendas y tejido
 
@@ -250,7 +250,7 @@ Hacer y profundidad.
 | **A** | *vaya* bisturí |  | *vayi* instrumento médico |  | *vayu* termómetro |
 | **E** |  | *veye* silla de ruedas |  | *veyo* muleta | *veyu* llave |
 | **I** | *viya* telescopio |  | *viyi* microscopio |  | *viyu* lente |
-| **O** | *voya* secador de cabello | *voye* rasuradora, hoja de afeitar |  |  |  |
+| **O** |  | *voye* rasuradora, hoja de afeitar |  |  |  |
 | **U** |  |  |  |  | *vuyu* bastón |
 
 **Palabras más largas:** *veyusi* llavero, *veyuvi* cerrar con llave, *veyuyudo* cerradura.

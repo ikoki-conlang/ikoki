@@ -399,13 +399,13 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | ikoki | English | Backwards |
 |---|---|---|
 | *lone* | dragon |  |
-| *lona* | fairy |  |
-| *lonu* | monster |  |
+| *lezaboti* | fairy |  |
+| *omaproda* | monster |  |
 | *luzu* | ghost |  |
 | *loze* | magic, witchcraft |  |
 | *lozi* | witch |  |
 | *lozehi* | spell |  |
 | *soka* | mirror |  |
 | *kiba* | hero, heroine |  |
-| *mera* | hope |  |
+| *mira* | hope |  |
 | *heri* | secret |  |

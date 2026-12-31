@@ -1,6 +1,6 @@
 REGRAS DO IKOKI
 
-Versão 0.071a. Domínio público (CC0).
+Versão 0.072a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas lições ou pela gramática numa página. O que mudou de uma versão para outra está nas novidades, e a escrita própria do ikoki tem o guia dela.
 
@@ -69,7 +69,7 @@ O MOLDE DOS CONTRÁRIOS
 - QUALIDADE E NOME SÃO A MESMA PALAVRA: amiru é feliz e é felicidade, uzama é ódio, abipu é amigável e é amigo. A frase mostra qual é: ba gi amiru, estou feliz; ba kre umila, tenho medo; amiru pa bota, a alegria da menina.
 - É nome depois de kre, de preposição, de número ou quantidade, e quando abre a frase. É qualidade depois de gi, ge e ga, e antes de outro nome.
 - Alguns pares só têm nome, sem grau: opizo paz, ozipo guerra; otixo vitória, oxito derrota; okixo solução, oxiko problema.
-- Quando o nome está no molde, a palavra curta da família é a ação: mare sorrir, tavo resolver, toso demorar, hora corrigir, lepu trair, misu sofrer, homi acusar.
+- Quando o nome está no molde, a palavra curta da família é a ação: mimu sorrir, tovo resolver, toso demorar, hara corrigir, bafovasovi trair, misu sofrer, boxuhoxivi acusar.
 - Fileiras que vão do claro ao escuro, do quente ao frio ou do grande ao pequeno continuam nas quatro letras: ali a última vogal é escala, não oposto.
 
 OS PARES
@@ -147,6 +147,7 @@ TIJOLOS E COMPOSTAS
 - A família e as idades são a exceção: misturam os times porque seguem a chave própria delas, em que cada vogal já diz quem é: bala avó, balo avô, bata idosa, bato idoso.
 - Os números e as medidas são a outra exceção: neles a última vogal é a régua, do maior ao menor, e por isso os times se misturam. nisa quilômetro, nise metro, niso centímetro, nisu milímetro; nera maior que, neri igual a, neru menor que. O mesmo nas palavras dos eixos: zase o que sobe, zaso o que desce.
 - As cores e o clima também são tabela com régua, e por isso misturam os times: nas cores, a primeira vogal é o grupo e a última vai do claro ao escuro; no clima, a primeira vai do quente ao frio e a última é o papel.
+- As escalas de cinco graus também ficam fora: quando a fileira inteira é a mesma ideia em graus, a última vogal é a régua. É o caso dos valores estoicos, moza a mozu, e dos graus do signo, saha a sahu. Fora dessas tabelas, toda palavra de quatro letras que mistura os times é um tijolo.
 - SONS GÊMEOS. Duas palavras do mesmo assunto não podem se diferenciar só por um som quase igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Carro é vido, então ônibus não pode ser vedo: é mabovido, o carro do povo. Ficam de fora os graus da mesma ideia, a chave da família e das idades, os números, as notas e os tempos da música e as palavras de gramática de duas e três letras. A regra vale para toda palavra nova; as antigas mudam assunto por assunto.
 - A ORDEM. O fim diz o que a coisa é, o começo diz qual: direvavo, árvore + ferramenta, é o machado; pasovido, metal + carro, é o trem. Trocar a ordem troca a coisa.
 - ESCOLHA O TRAÇO QUE SEPARA. Entre tudo o que descreve a coisa, fica o que mais a separa das parecidas. Machado e faca cortam; árvore é só o machado.
@@ -370,7 +371,7 @@ CADA IDEIA, A SUA PALAVRA
 
 - Uma palavra do português pode esconder várias ideias. Aqui cada ideia tem a sua palavra:
   dever: me compromisso (be me kahevi, você tem que estudar), ahimu suposição (be ahimu kre epibo, você deve estar com fome), numuvi dinheiro (ba numuvi name).
-  saber e conhecer: ake um fato ou uma habilidade, fape uma pessoa ou um lugar.
+  saber e conhecer: ake um fato ou uma habilidade, fapivi uma pessoa ou um lugar.
   ganhar: ifu vencer, irka receber um presente, namivi pelo trabalho, ane crescer (peso).
   esperar: ogi aguardar, ipli ter esperança.
   machucar e doer: irba é machucar, eribovi é doer.
@@ -425,11 +426,11 @@ T, O TEMPO
 
 - T é tempo: a hora, o clima e o que acontece.
 - Clima (T-D) é uma tabela: a primeira vogal é a temperatura, do muito quente (A) ao frio (U); a última diz o que é: A evento forte, E evento leve, I qualidade, O estado, U estação. tadu primavera, todu outono. Os tijolos ficam fora da chave: tide verão, tedu inverno, toda nuvem, tudo neve.
-- T-B, idades, tempo + pessoa. A a fase da vida, E a geração. A: tabe vida adulta, tabi fase da vida, tabo adolescência. E: tebi geração.
+- T-B, idades, tempo + pessoa. A: tabi fase da vida.
 - T-D, clima e estações, tempo + lugar. A: tada furacão, tade tempestade, tado seca, tadu primavera. E: teda onda de calor, tede mormaço, tedo geada, tedu inverno. I: tida vendaval, tide verão, tidi clima, tido céu limpo, tidu estação do ano. O: toda nuvem, tode neblina, todo brisa, todu outono. U: tuda nevasca, tudo neve.
 - T-F, quando, tempo + comparação. I: tifa futuramente, tifi atualmente, tifu antigamente.
 - T-G, vida de um produto, tempo + ritmo. A: taga lançamento, tagi funcionamento, tagu desativação.
-- T-H, como acontece, tempo + fala. A do destino ao acaso, E o fenômeno, I a vez. A: taha destino, tahe acontecimento, tahi circunstância, taho coincidência, tahu acaso. E: tehi fenômeno. I: tihi vez.
+- T-H, como acontece, tempo + fala. A: taha destino, tahi circunstância, tahu acaso. I: tihi vez. U: tuhi acontecimento.
 - T-K, previsão e estudo, tempo + conhecimento. A: taka previsão.
 - T-L, vento, chuva e raio, tempo + ligação. A: tala tornado. E: telu chuva. I: tili trovão, tilo vento. O: toli relâmpago.
 - T-M, o agora e a tarde, tempo + sentimento: a hora que se vive. I: timu presente. U: tuma tarde.
@@ -437,7 +438,7 @@ T, O TEMPO
 - T-P, prazo e velocidade, tempo + matéria: o tempo que se mede no que se faz. A: tapu prazo. U: tupa velocidade.
 - T-R, o ciclo da natureza, tempo + vida. A: tara predador, tari cadeia alimentar, taru decompositor. E: tere ecossistema, tero poluição.
 - T-S, prazos e velocidade, tempo + forma. A: tasa ciclo, tasi período. E: tese agenda, teso turno. I: tisa estreia, tisi duração. O: toso demorar.
-- T-V, acontecimentos, tempo + o fazer. A resolver, E o desafio e o alívio, I a situação, do que abre caminho ao que fecha. A: tavo resolver. E: teve desafio, tevo trégua. I: tiva oportunidade, tive mudança, tivi situação, tivo obstáculo, tivu crise.
+- T-V, acontecimentos, tempo + o fazer. E: teve desafio, tevo trégua. I: tiva oportunidade, tivi situação, tivu crise. O: tovo resolver. U: tuva mudança.
 - T-Z, sorte e permanência, tempo + altura. A: taza prosperidade, tazi fortuna, tazu adversidade. E: tezo impermanência. I: tizi hoje. U: tuza manhã.
 - T-T, relógios, tempo + tempo. A: tata relógio de torre, tate relógio, tatu relógio de pulso. E: tete pêndulo.
 - T-X, futuro, tempo + lado. E: texa futuro.
@@ -450,7 +451,7 @@ K, O CONHECIMENTO
 - K-D, estudos, conhecimento + lugar. A: kada filosofia, kadi matéria escolar, kadu química. E: kede medicina, kedo geografia. I: kida doutorado, kidi graduação, kidu ensino fundamental. O: kode especialista, kodo iniciante. U: kuda nota máxima, kudi nota escolar, kudu reprovação.
 - K-F, marcas e nomes, conhecimento + comparação. A: kafa emblema, kafi marca comercial. E: kefe tabela, kefo processador. O: kofe protótipo, kofo assinatura.
 - K-G, publicações, conhecimento + ritmo. A: kaga coleção, kagi publicação, kagu rascunho. E: kege editor, kego revisor. I: kiga relatório, kigi relato, kigu manchete. O: koge novela, kogo conto. U: kuga roteiro, kugi enredo, kugu sinopse.
-- K-H, escrita, conhecimento + fala. A: kaha romance, kahe livro, kahi poema, kahu verso. E: kehe jornal, keho revista, kehu letra. I: kiha quadro-negro, kihe língua, kihi giz, kiho lápis, kihu apontador. O: koha notícia, kohi nome. U: kuha alfabeto, kuho palavra.
+- K-H, escrita, conhecimento + fala. A: kaha romance, kahe livro, kahi poema, kahu verso. E: kehe jornal, keho revista, kehu letra. I: kiha quadro-negro, kihe língua, kihi giz, kihu apontador. O: koha notícia, kohi nome. U: kuha alfabeto, kuho palavra.
 - K-K, programação, conhecimento + conhecimento. A: kaka framework, kaki software, kaku linha de código. E: keke planilha, keko byte. I: kika algoritmo, kiki comando, kiku constante de código. O: koke travamento, koko alerta do sistema. U: kuka requisito, kuke caneta, kuki compilação, kuku versão final.
 - K-L, mundo digital, conhecimento + ligação. A: kali conexão, kalo telefone. I: kila instalação, kili configuração, kilu desinstalação. O: kole plataforma. U: kuli áudio, kulu gravação.
 - K-M, mente, conhecimento + vontade. A: kama iluminação, kami compreensão, kamu significado. E: keme lógica, kemo perceber. I: kima pensar, kime ideia, kimu pensamento. O: kome fantasia, komo sonhar, komu sonho. U: kuma tradução, kumi inconsciente.
@@ -461,8 +462,8 @@ K, O CONHECIMENTO
 - K-T, inteligência artificial, conhecimento + tempo. A: kata superinteligência, kati aprendizado de máquina, katu parâmetro. I: kiti grau de curiosidade, kitu alucinação de IA. U: kuta sistema autônomo, kuti automação, kutu tarefa manual.
 - K-V, artes e cultura, conhecimento + o fazer. A: kava obra-prima, kavi arte, kavu artista. I: kiva patrimônio cultural, kivi cultura, kivu artesanato. O: kovu teatro. U: kuvi técnica, kuvu técnico.
 - K-X, tela e segurança, conhecimento + lado. A: kaxa tela cheia, kaxi interface, kaxu ícone. E: kexo clique. I: kixa criptografia, kixi segurança digital, kixu invasão de sistema. O: koxe cavalo de troia, koxo golpe digital. U: kuxa nuvem de dados, kuxi armazenamento digital, kuxu pen drive.
-- K-Y, saber e ciência, conhecimento + profundidade. A: kaya noção, kayi o saber, kayo fundamento, kayu princípio. E: keya onisciência, keye erudição, keyi ciência, keyu ignorância. I: kiya descoberta científica, kiyo pesquisa, kiyu cientista. O: koyo edição. U: kuya análise.
-- K-Z, filosofia, conhecimento + altura. A: kaza metafísica, kaze ontologia, kazi epistemologia, kazo fenomenologia, kazu estética. E: keza idealismo, keze racionalismo, kezi história, kezo empirismo, kezu materialismo. I: kiza dogmatismo, kize realismo, kizi visão de mundo, kizo ceticismo, kizu niilismo. O: koza ascetismo, koze estoicismo, kozi filosofia de vida, kozo epicurismo, kozu hedonismo. U: kuza escola filosófica, kuze humanismo, kuzi existencialismo, kuzo absurdismo.
+- K-Y, saber e ciência, conhecimento + profundidade. A: kaya noção, kayi o saber, kayu princípio. E: keye erudição, keyi ciência. I: kiya descoberta científica, kiyo pesquisa, kiyu cientista. O: koyo edição. U: kuya análise.
+- K-Z, filosofia, conhecimento + altura. A: kaza metafísica, kazi epistemologia, kazu estética. E: keze racionalismo, kezi história, kezo empirismo. I: kiza dogmatismo, kizi visão de mundo, kizu niilismo. O: koze estoicismo, kozo epicurismo. U: kuza escola filosófica, kuzi existencialismo.
 
 B, A PESSOA
 
@@ -471,7 +472,7 @@ B, A PESSOA
 - O que não cabe na chave ganha uma sílaba: boxuse polegar, bifedi umbigo, basadi virilha.
 - A CHAVE DA FAMÍLIA. A primeira vogal desce as gerações: bala avó, bale mãe, bila irmã, buba filha, bula neta. A última diz quem é: A mulher, I o geral, O homem; E e U são a mulher e o homem que se somam ou vêm um grau depois: bele madrasta, belo padrasto, befe bisavó, bulu bisneto. Os tijolos ficam fora da chave: belu pai, bulo irmão, boli filho, bola família.
 - O TESTE DA FILEIRA: se quem sabe três palavras não consegue adivinhar a quarta, não é fileira.
-- B-B, o eu, pessoa + pessoa. A: baba eu superior, babe consciência desperta, babi o eu, babo persona, babu sombra interior. E: beba sujeito, bebe mastigar, bebi nariz, bebu alteridade. I: biba berrar, bibe mente, bibi o próximo, bibu instinto. O: bobe intelecto. U: buba filha.
+- B-B, o eu, pessoa + pessoa. A: baba eu superior, babi o eu, babu sombra interior. E: bebe mastigar, bebi nariz. I: biba berrar, bibe mente, bibi o próximo, bibu instinto. O: bobe intelecto. U: buba filha.
 - B-D, corpo por dentro, pessoa + lugar. A: bada crânio, bade coração, badi língua, bado garganta. E: bede cérebro, bedo costela, bedu dente. I: bida útero, bidi órgão, bidu intestino. O: boda estômago, bode bexiga, bodo glândula. U: budu rim.
 - B-F, o rosto e a parte de trás, pessoa + comparação: o que distingue um do outro. A: bafa testa, bafo costas, bafu queixo. E: befe bisavó, befi rosto, befo bochecha. I: bifa nuca, bife barriga, bifu nádega. O: bofe sobrancelha, bofu ombro.
 - B-H, sons e ações da boca e da mão, pessoa + fala. A: baha espirrar, bahi tossir, bahu suspirar. E: beha doença, behe assobiar, behi cantar, beho gemer. I: biha morder, bihe ouvido, bihi engolir, bihu lamber. O: bohe beliscar, boho fazer cócegas, bohu braço. U: buha beber de uma vez, buhi beber, buhu bebericar.
@@ -487,22 +488,22 @@ B, A PESSOA
 - B-Y, camadas e fluidos, pessoa + profundidade. A: baya lágrima, bayi fluido do corpo, bayo osso, bayu saliva. E: beya sangue, beye veia, beyo urina. I: biya leite materno, biyi grau de simpatia, biyo nervo, biyu fezes. O: boye chorar, boyi músculo, boyo suar. U: buya gordura, buye pele, buyu babar.
 - B-Z, movimento no ar e na água, pessoa + altura. A: baza arremessar, bazi lançar, bazu largar. E: beze planar, bezo pousar. I: bizi nadar, bizo pescoço, bizu mergulhar. O: bozo derramar. U: buza jogar para o alto.
 - B-P, partes de bicho, pessoa + matéria. A: bape asa, bapi focinho, bapu bico de ave. E: bepe corcova, bepo escama. I: bipu garra. O: bopa chifre, bope juba. U: bupo rabo.
-- B-G, detalhes do corpo, pessoa + ritmo. A: baga pálpebra, bagi narina, bagu lábio. E: bege punho, bego palma da mão, begu pulmão. I: biga tornozelo, bige índole, bigi temperamento, bigu unha. O: boge panturrilha, bogo calcanhar. U: buga esqueleto, buge coluna vertebral, bugi clavícula, bugu coxa.
+- B-G, detalhes do corpo, pessoa + ritmo. A: baga pálpebra, bagi narina, bagu lábio. E: bege punho, bego palma da mão, begu pulmão. I: biga tornozelo, bigi temperamento, bigu unha. O: boge panturrilha, bogo calcanhar. U: buga esqueleto, buge coluna vertebral, bugi clavícula, bugu coxa.
 
 M, A VONTADE
 
 - M é vontade: o sentimento, o poder e o governo.
 - M-B, governo, vontade + pessoa. A: maba partido, mabi soberania, mabo povo. E: mebe gabinete, mebo conselho. I: miba império, mibe governo, mibi república, mibu associação. O: moba governante, mobe aliança, mobo sindicato. U: mubi participação, mubu cidadão.
 - M-D, cargos e territórios, vontade + lugar. A: mada presidente, madi cargo, madu vereador. E: mede deputado, medo candidato. I: mida imperador, midi nobre, midu servo. O: mode diplomata, modo mensageiro. U: muda reino, mudi região, mudu distrito.
-- M-G, desejos, vontade + ritmo. A o desejo, E o que o corpo pede, I a vontade. A: maga paixão, mage prazer, magi desejo, mago atração, magu gosto. E: megi necessidade, megu enjoo. I: miga ambição, mige interesse, migi vontade.
+- M-G, desejos, vontade + ritmo. A: maga paixão, magi desejo, magu gosto. E: mego prazer. I: miga ambição, migi vontade, migu interesse. U: mugi necessidade.
 - M-K, normas e gestão, vontade + conhecimento. A: maka decreto, maki regulamento, maku critério. E: meke aprovação, meko suspensão. I: mika liderança, miki administração, miku subordinação. U: muki coordenação.
 - M-L, regimes, vontade + ligação. A: mala democracia, mali regime político, malu ditadura. E: mele autonomia, melo dependência. I: mila independência, mili greve. U: mula rebelião, muli protesto.
-- M-R, emoções, vontade + vida. A sorrir, E do futuro ao passado, I a emoção, U a dor que vem dos outros. A: mare sorrir. E: mera esperança, mere preocupação, meru arrependimento. I: mire encanto, miri emoção. U: muro decepção, muru solidão.
-- M-S, sentimentos, vontade + forma. A o humor, E o sentimento, I a sensação, O a tensão. A: masi humor. E: mesi sentimento. I: misi sensação, miso incômodo, misu sofrer. O: mosi tensão, moso ansiedade.
+- M-R, emoções, vontade + vida. A: mari encanto. E: mere preocupação. I: mira esperança, miri emoção. U: muri arrependimento, muru solidão.
+- M-S, sentimentos, vontade + forma. A: masi humor. E: mesi sentimento. I: misi sensação, misu sofrer. O: moso ansiedade.
 - M-T, mandato, vontade + tempo. A da reeleição à renúncia, I o convívio. A: mata reeleição, mati mandato, matu renúncia. I: miti convívio.
 - M-V, poder e vontade, vontade + o fazer. A: mava poder, mavi domínio, mavu submissão. E: mevo hábito. I: miva ordem, mivi intenção, mivu sugestão. O: move pressão, movo concessão. U: muva exigência, muvi resistência.
-- M-Y, meditação, vontade + profundidade. A o estado, O a ação. A: maya devaneio, maye contemplação, mayi meditação, mayo introspecção, mayu transe. O: moya devanear, moye contemplar, moyi meditar, moyo olhar para dentro de si, moyu entrar em transe.
-- M-Z, virtude, vontade + altura. A o domínio de si, E a aceitação, I a calma, O o bem e o mal, U os exercícios. A: maza domínio de si, maze temperança, mazi escolha moral, mazo impulso. E: meza amor ao destino, meze aceitação, mezi assentimento, mezo resignação, mezu revolta interior. I: miza impassibilidade, mizi afeto, mizo perturbação, mizu tormento. O: moza o bem, moze preferível, mozi indiferente, mozo não preferível, mozu o mal. U: muza premeditação da adversidade, muzi atenção ao presente, muzu exame de consciência.
+- M-Y, meditação, vontade + profundidade. A: maya devaneio, mayi meditação, mayu transe. O: moye contemplar, moyo olhar para dentro de si.
+- M-Z, virtude, vontade + altura. A: maza domínio de si, mazi escolha moral. E: meze aceitação, mezo resignação. I: miza impassibilidade, mizi afeto, mizu tormento. O: moza o bem, moze preferível, mozi indiferente, mozo não preferível, mozu o mal. U: muza premeditação da adversidade, muzi atenção ao presente, muzu exame de consciência.
 
 G, O RITMO
 
@@ -522,7 +523,7 @@ G, O RITMO
 - G-R, ritmo + vida. A: gara maestro, gari músico, garu instrumento musical. E: gero refrão, geru canção. I: giri fôlego, giru estrofe. O: gore teclado de música, gori música, goro pandeiro. U: gura videogame, guri baralho, guru dado de jogo.
 - G-S, estilo e moda, ritmo + forma: o ritmo do gosto. A: gasu costume. E: gese elegância, geso estilo. I: gisa novidade, gisi moda, gisu desuso. O: gose tradicional, goso clássico. U: gusa boliche, gusi tiro ao alvo.
 - G-T, formas da música, ritmo + tempo. A: gata ópera, gati peça musical, gatu prelúdio. E: geto homofonia. I: gita música moderna, giti estilo de época, gitu barroco. O: gote balada, goto noturno musical. U: guta beisebol, guti taco (de bater na bola), gutu tambor.
-- G-V, processo, o andamento das coisas, ritmo + o fazer. A: gava revolução, gave desenvolvimento, gavi processo, gavo etapa, gavu passo de um processo. E: geva atividade, geve operação, gevi movimento, gevo função, gevu gesto. I: giva criação, give produção, givi ato, givo uso, givu desgaste. O: gova impacto, gove influência, govi efeito, govo reação, govu vestígio. U: guva missão, guve campanha, guvi meta, guvo tentativa, guvu falha.
+- G-V, processo, o andamento das coisas, ritmo + o fazer. A: gava revolução, gavi processo, gavu passo de um processo. E: geve operação, gevo função. I: giva criação, givi ato, givu desgaste. O: gove influência, govo reação. U: guva missão, guvi meta, guvu falha.
 - G-X, andamento e volume, ritmo + lado. A: gaxa presto, gaxi moderato, gaxo prêmio, gaxu andamento largo. E: gexo adagio. I: gixa fortíssimo, gixi dinâmica musical, gixu pianíssimo. U: guxa staccato, guxi articulação, guxu legato.
 - G-Y, harmonia, ritmo + profundidade. A: gaya intervalo aumentado, gayi intervalo musical, gayu intervalo diminuto. E: geye acorde. I: giya dominante, giyi tônica, giyu subdominante. O: goye tétrade, goyo tríade. U: guya cadência perfeita, guyi cadência, guyu cadência de engano.
 - G-Z, duração e compasso, ritmo + altura. A: gaza semibreve, gazi semínima, gazu semicolcheia. E: geze compasso ternário, gezo compasso binário. I: giza tempo forte, gizi pulso musical, gizu tempo fraco. O: goze seção musical, gozo frase musical. U: guza trinado, guzi ornamento musical, guzu apojatura.
@@ -549,7 +550,7 @@ V, O FAZER
 - V-T, partes do carro, o fazer + tempo. A: vata capô, vati lataria, vatu porta-malas. E: vete pisca-pisca, veto volante. I: vita acelerador, viti câmbio do carro, vitu freio. O: vota motor, vote biela, voto cilindro. U: vuta escapamento, vuti arrefecimento, vutu radiador.
 - V-V, ferramentas, o fazer + o fazer. A: vava escavadeira, vavi espátula, vavo ferramenta, vavu chave de fenda. E: veve enxada, vevo colher de pedreiro. I: viva guindaste, vive prego, vivi máquina de obra, vivu furadeira. O: vova martelo, vove parafuso, vovo porca de parafuso. U: vuva prumo, vuvi esquadro, vuvu nível de bolha.
 - V-X, trajes e tecelagem, o fazer + lado. A: vaxa uniforme, vaxi traje, vaxu trapo. E: vexe óculos, vexo gravata. I: vixa varal, vixi corte, vixu cabide. U: vuxa tear, vuxi tecelagem.
-- V-Y, equipamento de saúde, o fazer + profundidade. A: vaya bisturi, vayi instrumento médico, vayu termômetro. E: veye cadeira de rodas, veyo muleta, veyu chave. I: viya telescópio, viyi microscópio, viyu lente. O: voya secador de cabelo, voye barbeador. U: vuyu bengala.
+- V-Y, equipamento de saúde, o fazer + profundidade. A: vaya bisturi, vayi instrumento médico, vayu termômetro. E: veye cadeira de rodas, veyo muleta, veyu chave. I: viya telescópio, viyi microscópio, viyu lente. O: voye barbeador. U: vuyu bengala.
 - V-Z, veículos especiais, o fazer + altura. A: vaza nave espacial, vazi aeronave. E: veze viatura, vezo trator. O: voze saco.
 
 R, A VIDA (COM O P DE APOIO: PR)
@@ -560,7 +561,7 @@ R, A VIDA (COM O P DE APOIO: PR)
 - PR-F, ingredientes, vida + comparação. A: prafa farinha, prafe sal, prafi ingrediente, prafu fermento. E: prefa arroz, prefe linguiça, prefo presunto. I: prifa feijão, prifi macarrão, prifo carne, prifu lentilha. O: profe manteiga, profi queijo, profo nata. U: prufa torta, prufi receita, prufo ovo, prufu calda.
 - PR-G, bichos do mato, vida + ritmo. A: praga coruja, pragi pombo, pragu pardal. E: prege tigre, pregi ovelha, prego lobo. I: priga elefante, prige urso, prigi veado, prigu girafa. O: proge chimpanzé, progo pinguim, progu macaco. U: pruga baleia, prugi foca, prugo leão, prugu camarão.
 - PR-H, mal-estar, vida + fala: o que o corpo reclama. A: praha convulsão, prahi mal-estar, prahu calafrio. E: prehe família biológica, preho azia. I: priha queimadura, prihi erupção na pele, prihu arranhão. O: prohe diarreia, proho catarro. U: pruha insônia, pruhi distúrbio do sono, pruhu sonolência.
-- PR-K, os cinco sentidos, vida + conhecimento. A: praka antibiótico, prake cheiro, praki textura, praku ruído leve. E: preko geleia, preku som. I: priki aparência, priko cor. O: proke passado do ponto, proki sombra. U: pruka picante, pruke salgado, pruki sabor, pruko azedo, pruku amargo.
+- PR-K, os cinco sentidos, vida + conhecimento. A: praka antibiótico, prake cheiro, praki textura, praku ruído leve. E: preke azedo, preko geleia, preku som. I: prika salgado, priki aparência, priko cor. O: proke passado do ponto, proki sombra. U: pruka picante, pruki sabor, pruku amargo.
 - PR-L, plantas, vida + ligação. Vida presa ao chão. A: prala carvalho, prali pinheiro, pralo espinho, pralu arbusto. E: prele rosa, prelo lírio, prelu grama. I: prila tronco, prile planta, prili caule, prilu margarida. O: prola raiz, prole horta, proli flor, prolo bambu. U: prula selva, prulo semente.
 - PR-M, guloseimas e vícios, vida + vontade. A: prama mel, prami guloseima, pramu bala. E: preme sanduíche, premo batata frita. I: prima sorvete, primu chiclete. O: prome cerveja, promo suco, promu açúcar. U: pruma droga, prumi vício.
 - PR-N, frutas e colheita, vida + quantidade. A: prana abacaxi, prane fruta, pranu pêssego. E: prena trigo, prene maçã, preno limão. I: prina banana, prini grão, prino milho, prinu aveia. O: prone tomate, prono pimenta. U: pruna mandioca, pruni cenoura, prunu alho.
@@ -568,10 +569,10 @@ R, A VIDA (COM O P DE APOIO: PR)
 - PR-R, doenças, vida + vida. A: prara infarto, prari doença crônica, praru lesão. E: prere diabetes, prero desnutrição. I: prira sinusite, priri doença respiratória, priru pneumonia. O: prore luxação, proro entorse. U: prura parasita, pruri micróbio, pruru fungo.
 - PR-S, refeições, vida + forma. A: prasa almoço, prasi massa. E: presa bolo, prese jantar, presi comida, preso café da manhã. I: prisa banquete, prisi refeição, priso café, prisu sobremesa. O: prose salada, prosi vinho, proso molho. U: prusa petisco, pruse leite, prusi bebida, prusu chá.
 - PR-T, insetos e bichos pequenos, vida + tempo. Vida curta. A: prata libélula, prati formiga, pratu mosquito. E: preta abelha, prete besouro, preti rato, preto grilo. I: prita cigarra, prite aranha, priti gafanhoto, pritu piolho. O: prote barata, proto minhoca, protu inseto. U: pruta castor, pruti coelho, pruto borboleta.
-- PR-V, a vida, vida + o fazer. A: prava existência, pravi condição, pravu extinção. E: preva evolução, preve melhoria, previ transformação, prevo piora, prevu decadência. I: priva espécie, prive raça, privi criatura, privo célula, privu gene. O: prova seleção natural, prove adaptação, provi hereditariedade, provo mutação. U: pruva reino biológico, pruve cavalo, pruvi taxonomia, pruvu subespécie.
+- PR-V, a vida, vida + o fazer. A: prava existência, pravi condição, pravu extinção. E: preve melhoria, prevo piora. I: priva espécie, privi criatura, privu gene. O: prove adaptação, provo mutação. U: pruva reino biológico, pruve cavalo, pruvi taxonomia, pruvu subespécie.
 - PR-X, cuidados médicos, vida + lado. A: praxa transplante, praxi procedimento médico, praxu curativo. E: prexe internação, prexo repouso. I: prixa injeção, prixe gato, prixi dose, prixu pomada. O: proxa sopa, proxe anti-inflamatório, proxo analgésico. U: pruxa ressonância magnética, pruxi exame de imagem, pruxu ultrassom.
 - PR-Y, cozinhar, vida + profundidade. A: praya fritar, prayi cozinhar, prayu amornar. E: preye ralar, preyo fatiar. I: priya bater a massa, priyi mexer, priyu polvilhar. O: proye bem passado, proyo mal passado, proyu pão. U: pruya podre, pruyi assar, pruyu cremoso.
-- PR-Z, o ser, vida + altura. A: praza transcendência, prazi o ser, prazo cachorro, prazu imanência. E: preza ser em ato, prezi devir, prezu ser em potência. I: priza essência, prizi substância do ser, prizo atributo, prizu acidente do ser. O: proza o absoluto, proze necessidade absoluta, prozi contingência, prozu o nada. U: pruza o Uno, pruzi dualidade, pruzu multiplicidade.
+- PR-Z, o ser, vida + altura. A: praza transcendência, prazi o ser, prazo cachorro, prazu imanência. I: priza essência, prizi substância do ser, prizu acidente do ser. O: proze necessidade absoluta. U: pruza o Uno, pruzi dualidade, pruzu multiplicidade.
 
 S, A FORMA
 
@@ -580,10 +581,10 @@ S, A FORMA
 - S-D, construção, forma + lugar. A: sada camada, sadi eixo, sadu alicerce. E: sede barragem, sedo cerca. I: sida brita, sidi asfalto, sidu cal. O: sodi ponta. U: suda nível.
 - S-F, cores, forma + comparação. Do claro ao escuro: A as quentes, E os verdes, I as neutras, O os azuis, U os roxos. A: safa amarelo, safe laranja, safi vermelho, safu marrom. E: sefa verde-limão, sefe verde-claro, sefi verde, sefu verde-escuro. I: sifa branco, sife creme, sifi cinza, sifu preto. O: sofa azul-claro, sofe turquesa, sofi azul, sofo anil, sofu azul-escuro. U: sufa rosa, sufe lilás, sufi roxo, sufo magenta, sufu vinho.
 - S-G, matéria e energia, forma + ritmo. A: saga sólido, sagi estado da matéria, sagu líquido. E: sege derretimento, sego resfriamento. I: siga potência, sigi energia, sigo gás, sigu inércia. O: soge temperatura. U: suga molécula, sugi partícula.
-- S-H, signos, forma + fala. A do real ao vazio, E o que passa do real, I a sedução. A: saha reflexo fiel, sahe representação, sahi signo, saho simulação, sahu simulacro. E: seha hiper-realidade. I: siha fascínio, sihi sedução, sihu desencanto.
+- S-H, signos, forma + fala. A: saha reflexo fiel, sahe representação, sahi signo, saho simulação, sahu simulacro. I: siha fascínio, sihi sedução, sihu desencanto.
 - S-K, imagem, forma + conhecimento. A: saka série, saki vídeo, saku ator. E: seki desenho, seko fotografar. I: sike foto, siki imagem, siku entalhador. O: soka espelho, soke desenhista, soko desenhar, soku filme. U: suko tela, suku fotógrafo.
 - S-L, composição, forma + ligação. A: sala composição, sali elemento. I: sila volume, sili conteúdo, silu mistura. O: sole composto químico, solo íon.
-- S-M, ordem, forma + vontade. A da harmonia ao caos, E a simetria, I o padrão. A: sama harmonia, same ordem das coisas, sami arranjo, samo desordem, samu caos. E: sema simetria, semu assimetria. I: simi padrão.
+- S-M, ordem, forma + vontade. A: sama harmonia, sami arranjo, samu caos. I: simi padrão.
 - S-N, centenas, forma + quantidade. A 600, E 700, I 800, O 500 e 900, U de 400 a 100. A: sanu seiscentos. E: senu setecentos. I: sinu oitocentos. O: sono quinhentos, sonu novecentos. U: suna quatrocentos, sune trezentos, suni duzentos, suno cem.
 - S-P, substâncias, forma + matéria. A: sapa hidrogênio, sapi elemento químico, sapo carvão, sapu carbono. E: sepa veneno, sepe proteína, sepo ácido. I: sipa vitamina, sipe círculo, sipi combustível. O: sope fissão nuclear, sopo oxidação. U: supa alcalino, supi pH.
 - S-S, geometria, forma + forma. A: sasa esfera, sase linha, sasi figura geométrica, sasu cone. E: sesa triângulo, sese losango, seso retângulo. I: sisa reta, sisi polígono, sisu oval. O: sose cubo, soso quadrado. U: susa hipotenusa, susi lado de figura, susu vértice.
@@ -598,9 +599,9 @@ F, A COMPARAÇÃO
 
 - F é comparação: a classe e o grau.
 - F-H, advérbios de quem fala, comparação + fala. A: faha felizmente, fahi aparentemente, fahu infelizmente. E: fehe sinceramente, feho consideravelmente. I: fiha absolutamente, fihi relativamente, fihu ligeiramente. O: fohe pessoalmente, foho diretamente. U: fuha obviamente, fuhi supostamente, fuhu indiretamente.
-- F-K, classificação, comparação + conhecimento. I da classe à amostra. I: fika classe, fike categoria, fiki tipo, fiko versão, fiku amostra.
-- F-L, semelhança, comparação + ligação. A o que corresponde, I da semelhança à contradição. A: fali correspondente. I: file semelhança, fili comparação, filo contraste, filu contradição.
-- F-P, conhecer, comparação + matéria. A conhecer e conhecido. A: fape conhecer, fapi conhecido.
+- F-K, classificação, comparação + conhecimento. I: fika classe, fiki tipo, fiku amostra.
+- F-L, semelhança, comparação + ligação. A: fali correspondente. I: fili comparação, filu contradição.
+- F-P, conhecer, comparação + matéria. A: fapi conhecido.
 
 H, A FALA
 
@@ -611,9 +612,9 @@ H, A FALA
 - H-G, ramos do direito, fala + ritmo. A: hagi ramo do direito.
 - H-K, conversa, fala + conhecimento. A: haka interrogatório, haku conversa. E: heke diálogo, heko bate-papo. I: hika grito, hike pergunta, hiku murmúrio. O: hoko sotaque. U: huki resposta, huko voz.
 - H-L, contratos e bens, fala + ligação. A: hala vigência, hali cláusula, halu rescisão. E: hele posse, helo usufruto. I: hila testamento, hili inventário de bens.
-- H-M, julgamento, fala + vontade. A: hamo tribunal, hamu defensor. E: heme reparação, hemu escravo. I: hima tribunal supremo, himi julgamento, himu juiz. O: homa prisão, home multa, homi acusar. U: huma tortura, humi castigo.
-- H-N, declarações, fala + quantidade. A: hana declaração, hani expressão, hanu omissão. E: hene recomendação, heno reclamação. I: hina avaliação. O: hona declarar, honi expressar, hono mencionar. U: hunu insulto.
-- H-R, verdade e engano, fala + vida. A: hari opinião, haru realidade. E: here fato, heri segredo, hero boato, heru engano. I: hira prova, hire evidência, hiri argumento, hiro indício, hiru palpite. O: hora corrigir, hore precisão, hori resultado, horo deslize. U: hura revelação, hure confissão, huri caso, huro disfarce, huru fraude.
+- H-M, julgamento, fala + vontade. A: hamo tribunal, hamu defensor. E: heme reparação, hemu escravo. I: hima tribunal supremo, himi julgamento, himu juiz. O: homa prisão, home multa. U: huma tortura, humi castigo.
+- H-N, declarações, fala + quantidade. A: hana declaração, hani expressão, hanu omissão. E: hene recomendação, heno reclamação. I: hina avaliação. O: hono mencionar. U: hunu insulto.
+- H-R, verdade e engano, fala + vida. A: hara corrigir, hari opinião, haru realidade. E: here fato, heri segredo, hero boato. I: hira prova, hiri argumento, hiru palpite. O: hore precisão, horo deslize. U: hura revelação, huri caso, huru fraude.
 - H-S, gramática, fala + forma. A: hasa ponto final, hasu vírgula. O: hose advérbio, hoso adjetivo.
 - H-T, pena e prazo, fala + tempo. A: hata prisão perpétua, hate pena, hatu serviço comunitário. E: hete regime fechado. I: hita prisão preventiva, hiti prisão temporária, hitu flagrante. O: hote indulto, hoto habeas corpus.
 - H-V, o processo, fala + o fazer. A: hava petição inicial, havi audiência, havu coisa julgada. E: hevo despacho. I: hiva juramento, hivi depoimento, hivu perjúrio. O: hove imprudência, hovo negligência. U: huva procedente, huvi acordo judicial, huvu improcedente.
@@ -661,7 +662,7 @@ D, O LUGAR
 - D-V, Caminhos. A: dava rodovia, dave caminho, davi calçada, davu beco. E: deve túnel, devi rua, devo trilha. I: diva acesso, divi travessia, divu bloqueio. O: dovu ponte.
 - D-X, fazenda, lugar + lado. A: daxa estância, daxi propriedade rural, daxu roça. I: dixa pasto, dixi estrebaria, dixu galinheiro. O: doxe celeiro. U: duxa colchão, duxi curral, duxo lago, duxu fazenda.
 - D-Y, Desastres. A: daya terremoto, dayi desastre natural, dayu deslizamento. E: deye socorro, deyo acidente. I: diye hospital, diyi clínica. O: doya mesa, doye pronto-socorro.
-- D-Z, móveis, lugar + altura. A: daza armário, dazi estante, dazo prateleira, dazu gaveta. E: deze manta, dezo travesseiro. I: dizi destino da alma.
+- D-Z, móveis, lugar + altura. A: daza armário, dazi estante, dazu gaveta. E: deze manta, dezo travesseiro. I: dizi destino da alma.
 
 L, A LIGAÇÃO
 
@@ -671,19 +672,19 @@ L, A LIGAÇÃO
 - L-G, celebração, ligação + ritmo. A: laga Natal, lagi celebração, lagu Finados. E: lege formatura, lego despedida. I: liga férias, ligi feriado, ligu saudação. O: loge batizado, logo pêsames. U: luga parabéns, lugi cerimônia, lugu funeral.
 - L-H, comunicação, ligação + fala. A: laha imprensa, lahi comunicação, lahu recado. E: lehe palestra, leho anúncio. I: liha fama, lihi reputação, lihu escândalo. O: lohe plateia, loho ouvinte. U: luha otaku, luhi membro de um fandom, luhu novato.
 - L-H, comunicação, na vogal U, a força da paixão do fã: luha otaku, luhasu geek, luhi membro de fandom, lohesu fã de ocasião, luhu novato.
-- L-K, contexto, ligação + conhecimento. A da introdução à conclusão, E o ângulo. A: laka introdução, laki contexto, laku conclusão. E: leka perspectiva, leke abordagem, leki aspecto, leko foco.
+- L-K, contexto, ligação + conhecimento. A: laka introdução, laki contexto, laku conclusão. E: leke abordagem, leko foco.
 - L-L, relações, ligação + ligação. A: lala namorado, lalu convidado. E: lele sócio, lelo membro. I: lila casamento, lili conhecido, lilu cônjuge. O: lole companheiro. U: luli colega, lulu encontro.
-- L-M, trato, ligação + vontade. A a relação, E o apoio, I o respeito, O o toque, do beijo ao tapa, U o perdão e a ajuda. A: lama fraternidade, lami relação. E: lema apoio, lemi interação, lemu boicote. I: lima respeito, lime consideração, limi atitude, limu humilhação. O: loma beijo, lome carinho, lomi contato, lomo cutucão, lomu tapa. U: lume reconciliação, lumi empatia, lumo ajuda.
-- L-N, religião e lendas, ligação + quantidade. A do anjo ao diabo, E a palavra sagrada, I a religião, O a criatura fantástica. A: lana anjo, lane profeta, lano demônio, lanu diabo. E: lena Bíblia, lene evangelho, leni sermão, leno oração, lenu heresia. I: lina teologia, line pecado, lini religião, lino doutrina, linu seita. O: lona fada, lone dragão, loni criatura fantástica, lono vampiro, lonu monstro.
-- L-P, convivência, ligação + matéria. A: lapa trato, lapi convivência, lapu discriminação. E: lepe transparência, lepo hipocrisia, lepu trair. I: lipi conduta, lipu repressão. O: lope compaixão, lopo frieza. U: lupa libertação, lupi sensibilidade, lupu escravidão.
-- L-R, reprodução, ligação + vida. I o sexo e a gravidez. I: lira intimidade, lire gravidez, liri sexo.
-- L-S, estado civil e linhagem, ligação + forma. A do casado ao viúvo, E do antepassado ao descendente. A: lasa casado, lase noivo, lasi estado civil, laso solteiro, lasu viúvo. E: lesa antepassado, lesi parente, leso herdeiro, lesu descendente.
-- L-T, visitas, ligação + tempo. A: lata hospedagem, late estadia, lati visita, latu passagem rápida. O: lote ficar hospedado. U: luta hospedar, luti visitar, lutu passar rapidamente.
+- L-M, trato, ligação + vontade. A: lama fraternidade, lami relação. I: lima respeito, limi atitude, limu humilhação. O: lome carinho, lomo cutucão. U: luma beijo, lumi empatia.
+- L-N, religião e lendas, ligação + quantidade. A: lana anjo, lanu diabo. E: lene evangelho, leno oração. I: lina teologia, lini religião, linu seita. O: lone dragão, lono vampiro.
+- L-P, convivência, ligação + matéria. A: lapa trato, lapi convivência, lapu discriminação. E: lepe transparência, lepo hipocrisia. I: lipi conduta, lipu repressão. O: lope compaixão, lopo frieza. U: lupa libertação, lupi sensibilidade, lupu escravidão.
+- L-R, reprodução, ligação + vida. I: lira intimidade, liri sexo.
+- L-S, estado civil e linhagem, ligação + forma. A: lasa casado, lasi estado civil, lasu viúvo. E: leso herdeiro.
+- L-T, visitas, ligação + tempo. A: lata hospedagem, lati visita, latu passagem rápida. O: lote ficar hospedado. U: luta hospedar, luti visitar, lutu passar rapidamente.
 - L-V, carreira, ligação + o fazer. A: lava carreira, lavi emprego, lavu desemprego. E: leve investimento, levo proposta. I: livi negócio. U: luvu rompimento.
 - L-X, competição, ligação + lado: cada um do seu lado. A: laxa competição, laxi concurso, laxu aposta. E: lexo desistente. I: lixi palavra que cai sobre alguém. O: loxe disputar, loxo sortear. U: luxa monopólio, luxi concorrência.
 - L-Y, rede social, ligação + profundidade. A: laya celebridade, layi perfil, layu anônimo. I: liya transmissão ao vivo, liyi página de internet, liyu notificação.
-- L-Z, o sagrado, ligação + altura. A: laze templo, lazi tradição, lazo divindade. E: leza espírito, leze panteão, lezi fé, lezo túmulo, lezu milagre. I: liza comunidade de fé, lize rito, lizi o sagrado, lizo altar, lizu sacerdote. O: loze magia, lozi bruxa, lozo amuleto, lozu ancestral. U: luzi luto, luzo deus, luzu fantasma.
-- L-F, o que prende, ligação + comparação. A: lafa corrente, lafi ímã, lafu clipe de papel. E: lefi fita, lefo cadarço. I: lifa gancho.
+- L-Z, o sagrado, ligação + altura. A: laze templo, lazi tradição. E: leza espírito, leze panteão, lezo túmulo, lezu milagre. I: liza comunidade de fé, lizi o sagrado, lizu sacerdote. O: loze magia, lozi bruxa, lozo amuleto. U: luzi luto, luzo deus, luzu fantasma.
+- L-F, o que prende, ligação + comparação. A: lafa corrente, lafi ímã, lafu clipe de papel. E: lefo cadarço. I: lifa gancho.
 
 X, O LADO
 
@@ -698,14 +699,14 @@ Y, A PROFUNDIDADE
 - Y-D, relevo, profundidade + lugar. A: yada cordilheira, yadi morro, yadu ladeira. I: yida planície, yide deserto, yidi vale. O: yodi campo. U: yuda cratera, yudi caverna, yudo buraco, yudu abismo.
 - Y-L, águas e costa, profundidade + ligação. A: yala península, yali litoral, yalu estreito de mar. E: yele correnteza, yelo lagoa. I: yila represa. O: yolo córrego, yolu praia. U: yule onda, yuli costa.
 - Y-N, vegetação aberta, profundidade + quantidade. A: yana savana, yani profundidade, yanu tundra.
-- Y-R, o corpo visto de perto, profundidade + vida. A: yara membrana celular, yare citoplasma, yari organela, yaru DNA. E: yera genoma, yere cromossomo. I: yiri núcleo da célula. O: yora sistema do corpo, yori tecido do corpo, yoru neurônio. U: yura adrenalina, yure dopamina, yuri hormônio, yuro serotonina, yuru melatonina.
+- Y-R, o corpo visto de perto, profundidade + vida. A: yara membrana celular, yari organela, yaru DNA. E: yere cromossomo. I: yiri núcleo da célula. U: yura adrenalina, yuri hormônio, yuru melatonina.
 
 Z, A ALTURA
 
 - Z é altura: o céu e o cosmos.
 - Z-D, céu, altura + lugar. A: zada galáxia, zadi espaço. E: zedi estrela, zedo cometa. I: zida sistema solar, zido planeta, zidu asteroide. O: zode arco-íris, zodo satélite. U: zuda eclipse, zudu buraco negro.
 - Z-G, cosmos, altura + ritmo. A: zaga logos, zagi cosmos, zagu caos primordial. I: ziga polo positivo, zigi polaridade, zigu polo negativo. U: zuga macrocosmo, zugi correspondência, zugu microcosmo.
-- Z-R, luz, altura + vida. A: zare luz. E: zere tocha, zeru fósforo. I: ziri aparente. U: zuro vela.
+- Z-R, luz, altura + vida. A: zare luz. E: zere tocha. I: ziri aparente. U: zuro vela.
 - Z-T, órbita, altura + tempo. A: zata translação, zati órbita, zatu rotação.
 
 PARTE 4: NOTAS POR ASSUNTO
@@ -724,6 +725,7 @@ CORPO E SAÚDE
 - A ciência também anda em séries. Número, noki: uninoki número par, unonoki número ímpar, itanoki resultado de conta. Luz, zare: izezare ultravioleta, izozare infravermelho, pilozare refração. Gás, sigo: birosigo oxigênio, puzesigo nitrogênio, pozasigo gás carbônico. Estrela, zedi: izuzedi estrela cadente, zeditoda nebulosa, zedivoga supernova. Carro, vido: vidozare farol, vidosuko painel do carro, vidohuko buzina.
 - A tecnologia e a fala também andam em séries. Rede, kena: debakena internet, izekena upload, izokena download. Código, koni: koniprotu bug, konisepa programa malicioso, konivuso biblioteca de código. Computador, kane: kanekopi arquivo, kanepreti mouse, kanebi usuário. Palavra, kuho: herikuho senha, vasokuho crítica. Ideia, kime: itakime propósito, sodikime tema, prolakime causa. Voz, huko: herihuko cochicho, kunohuko saída do modelo.
 - A natureza e os lugares também andam em séries. Animal pelo que ele lembra: duheprazo golfinho, vagopreta vespa, hukoprado papagaio. Água, pilo, e rio, deru: izupilo cachoeira, deruyudo cânion, derubase foz. Montanha, podu: podudoya planalto, devipodu lombada. Roda, xivo: pemaxivo pneu, beduxivo engrenagem, xivoveda helicóptero. Carro, vido: berivido ambulância, namevido táxi.
+- As pessoas e a vida interior também andam em séries. Sentimento, mesi: izimesi temperança, bovamesi impulso, uvimesi decepção. Vida, biro: izebiro evolução, izobiro decadência, birokahe genoma. Deus, luzo: luzokahe Bíblia, luzodoya altar, luzohoxi pecado. Pessoa, bito: unobito solteiro, vulobito noivo, prolabito antepassado. Toda corrente de pensamento termina em kime, ideia: bibekime idealismo, bitokime humanismo, hikekime ceticismo, gemikime hedonismo.
 - Metabolismo vai do excesso à falta: besunesura obesidade, prere diabetes, prero desnutrição, beyabeha anemia.
 - besusa fica com casca e couro; a pele da pessoa é buye.
 
@@ -842,7 +844,7 @@ DIREITO
 
 FILOSOFIA
 
-- Escolas em K-Z seguem eixos reais. E: da ideia (keza) à matéria (kezu). I: da certeza (kiza) a nenhum sentido (kizu). O: do domínio dos prazeres (koza) à entrega a eles (kozu). Quem segue a escola é o nome + -bi: kozebi estoico.
+- Escolas em K-Z seguem eixos reais. E: da ideia (bibekime) à matéria (pudokime). I: da certeza (kiza) a nenhum sentido (kizu). O: do domínio dos prazeres (yidekime) à entrega a eles (gemikime). Quem segue a escola é o nome + -bi: kozebi estoico.
 - Em hiza tese, hizi síntese, hizu antítese, o centro é a síntese.
 - A escala dos valores estoicos é a fileira M-Z com O: moza o bem, moze preferível, mozi indiferente, mozo não preferível, mozu o mal.
 - Os exercícios estoicos seguem o tempo: muza premeditação (futuro), muzi atenção (presente), muzu exame (passado).
@@ -851,4 +853,4 @@ FILOSOFIA
 MAGIA E MUNDO GEEK
 
 - Magia: lozi bruxa, loze magia, lozehi feitiço, lozevi enfeitiçar, lozesu varinha, lozesi poção. luzo é deus, odizo paraíso, ozido inferno.
-- Criaturas pelo tamanho, da raiz lonu, monstro: lonuba orc, lonubi ogro, lonubu goblin.
+- Criaturas pelo tamanho, da raiz omaproda, monstro: omabito orc, podubito ogro, omabitosu goblin.

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,10 +62,10 @@ Vida y conocimiento.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praka* antibiótico | *prake* olor | *praki* textura |  | *praku* ruido leve |
-| **E** |  |  |  | *preko* mermelada, jalea | *preku* sonido |
-| **I** |  |  | *priki* apariencia | *priko* color |  |
+| **E** |  | *preke* agrio |  | *preko* mermelada, jalea | *preku* sonido |
+| **I** | *prika* salado |  | *priki* apariencia | *priko* color |  |
 | **O** |  | *proke* pasado de cocción | *proki* sombra |  |  |
-| **U** | *pruka* picante | *pruke* salado | *pruki* sabor | *pruko* agrio | *pruku* amargo |
+| **U** | *pruka* picante |  | *pruki* sabor |  | *pruku* amargo |
 
 **Palabras más largas:** *prakedori* cilantro, *prakepilo* perfume, *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prekunuso* armonía de los sonidos, *prekunusovi* armonizar, *prekuvuso* altavoz, parlante, *prekuyule* vibración, frecuencia, *prekuyulevi* vibrar, *prikokuke* lápiz de color, *prikopide* vitral, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
 
@@ -118,12 +118,12 @@ Vida y hacer.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prava* existencia |  | *pravi* condición |  | *pravu* extinción |
-| **E** | *preva* evolución | *preve* mejora | *previ* transformación | *prevo* empeoramiento | *prevu* decadencia |
-| **I** | *priva* especie | *prive* raza | *privi* criatura | *privo* célula | *privu* gen |
-| **O** | *prova* selección natural | *prove* adaptación | *provi* herencia genética | *provo* mutación |  |
+| **E** |  | *preve* mejora |  | *prevo* empeoramiento |  |
+| **I** | *priva* especie |  | *privi* criatura |  | *privu* gen |
+| **O** |  | *prove* adaptación |  | *provo* mutación |  |
 | **U** | *pruva* reino biológico | *pruve* caballo | *pruvi* taxonomía |  | *pruvu* subespecie |
 
-**Palabras más largas:** *previvi* transformar, *provovi* mutar, *pruveki* equino, *pruveta* yegua, *pruvetu* potro, *pruveva* equitación, *pruvevupe* caballero.
+**Palabras más largas:** *privasu* raza, *provovi* mutar, *pruveki* equino, *pruveta* yegua, *pruvetu* potro, *pruveva* equitación, *pruvevupe* caballero.
 
 ## R-R: Enfermedades
 
@@ -221,7 +221,7 @@ Vida y vínculos.
 | **O** | *prola* raíz | *prole* huerta, plantación | *proli* flor | *prolo* bambú |  |
 | **U** | *prula* selva |  |  | *prulo* semilla |  |
 
-**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *prelubase* herbívoro, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *preluyodi* pampa, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
+**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *prelubase* herbívoro, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *preluyodi* pampa, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolabito* antepasado, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulobito* descendiente, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
 
 ## R-X: Cuidados médicos
 
@@ -258,12 +258,11 @@ Vida y altura.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praza* trascendencia |  | *prazi* el ser, ente | *prazo* perro | *prazu* inmanencia |
-| **E** | *preza* ser en acto |  | *prezi* devenir |  | *prezu* ser en potencia |
-| **I** | *priza* esencia |  | *prizi* sustancia del ser | *prizo* atributo | *prizu* accidente del ser |
-| **O** | *proza* lo absoluto | *proze* necesidad absoluta | *prozi* contingencia |  | *prozu* la nada |
+| **I** | *priza* esencia |  | *prizi* sustancia del ser |  | *prizu* accidente del ser |
+| **O** |  | *proze* necesidad absoluta |  |  |  |
 | **U** | *pruza* el Uno, unidad de todo |  | *pruzi* dualidad |  | *pruzu* multiplicidad |
 
-**Palabras más largas:** *prazavi* trascender, *prazoki* canino, cánido, *prazoprotu* pulga, *prazovi* ladrar.
+**Palabras más largas:** *prazavi* trascender, *prazisa* ser en acto, *prazisu* ser en potencia, *prazoki* canino, cánido, *prazoprotu* pulga, *prazovi* ladrar, *prizusi* atributo, *prozesu* contingencia, *pruzasa* lo absoluto.
 
 ## Contrarios con R
 

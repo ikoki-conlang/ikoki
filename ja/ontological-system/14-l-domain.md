@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -41,7 +41,7 @@ _バージョン0.071a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lapa* 人への接し方 |  | *lapi* 共に暮らすこと |  | *lapu* 差別 |
-| **E** |  | *lepe* 透明性 |  | *lepo* 偽善 | *lepu* 裏切る |
+| **E** |  | *lepe* 透明性 |  | *lepo* 偽善 |  |
 | **I** |  |  | *lipi* 行い、ふるまい |  | *lipu* 抑圧 |
 | **O** |  | *lope* 同情、思いやり |  | *lopo* 冷たさ（心の） |  |
 | **U** | *lupa* 解放 |  | *lupi* 感受性 |  | *lupu* 奴隷状態 |
@@ -54,11 +54,11 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lata* 宿泊させること | *late* 滞在 | *lati* 訪問 |  | *latu* 短い訪問 |
+| **A** | *lata* 宿泊させること |  | *lati* 訪問 |  | *latu* 短い訪問 |
 | **O** |  | *lote* 泊まる、滞在する |  |  |  |
 | **U** | *luta* 泊める、もてなす |  | *luti* 訪ねる |  | *lutu* 立ち寄る |
 
-**もっと長い単語：** *lotebi* 宿泊客。
+**もっと長い単語：** *latati* 滞在、*lotebi* 宿泊客。
 
 ## L-K：文脈
 
@@ -66,10 +66,10 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *laka* 導入 |  | *laki* 文脈 |  | *laku* 結論 |
-| **E** | *leka* 視点 | *leke* 取り組み方 | *leki* 側面（物事の） | *leko* 焦点 |  |
+| **A** | *laka* 導入、序論 |  | *laki* 文脈 |  | *laku* 結論 |
+| **E** |  | *leke* 取り組み方 |  | *leko* 焦点 |  |
 
-**もっと長い単語：** *lakavi* 導入する。
+**もっと長い単語：** *lakavi* 導入する、*lakisu* 側面（物事の）。
 
 ## L-B：保護と監督
 
@@ -88,13 +88,12 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lama* 友愛 |  | *lami* つながり |  |  |
-| **E** | *lema* 支え |  | *lemi* 交流 |  | *lemu* ボイコット |
-| **I** | *lima* 尊敬 | *lime* 思いやり | *limi* 態度 |  | *limu* 屈辱 |
-| **O** | *loma* キス | *lome* 愛情 | *lomi* 接触 | *lomo* つつくこと | *lomu* 平手打ち |
-| **U** |  | *lume* 和解 | *lumi* 共感 | *lumo* 助け |  |
+| **A** | *lama* 友愛、兄弟愛 |  | *lami* つながり、関係 |  |  |
+| **I** | *lima* 尊敬、敬意 |  | *limi* 態度 |  | *limu* 屈辱 |
+| **O** |  | *lome* 愛情、優しさ |  | *lomo* つつくこと |  |
+| **U** | *luma* キス |  | *lumi* 共感 |  |  |
 
-**もっと長い単語：** *lemivi* 交流する、*limevi* 考慮する、*lomavi* キスする、*lumovi* 甘やかす。
+**もっと長い単語：** *lamisi* 交流、やりとり、*lamivi* 交流する、やりとりする、*limasi* 思いやり、配慮、*limavi* 考慮する、*lomevi* 甘やかす、*lomosa* 平手打ち、*lumavi* キスする。
 
 ## L-G：お祝い
 
@@ -130,9 +129,7 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *lira* 親密さ | *lire* 妊娠 | *liri* 性行為 |  |  |
-
-**もっと長い単語：** *lirevi* 妊娠する、*lirovi* 口説く。
+| **I** | *lira* 親密さ |  | *liri* 性行為 |  |  |
 
 
 ## L-S：婚姻と血筋
@@ -141,8 +138,8 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lasa* 既婚の | *lase* 婚約者 | *lasi* 婚姻状況 | *laso* 独身の | *lasu* 配偶者を亡くした人 |
-| **E** | *lesa* 先祖 |  | *lesi* 親戚 | *leso* 相続人 | *lesu* 子孫 |
+| **A** | *lasa* 既婚の |  | *lasi* 婚姻状況 |  | *lasu* 配偶者を亡くした人 |
+| **E** |  |  |  | *leso* 相続人 |  |
 
 ## L-H：コミュニケーション
 
@@ -164,10 +161,10 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lana* 天使 | *lane* 預言者 |  | *lano* 悪魔（悪霊） | *lanu* 魔王 |
-| **E** | *lena* 聖書 | *lene* 福音 | *leni* 説教 | *leno* 祈り | *lenu* 異端 |
-| **I** | *lina* 神学 | *line* 罪（宗教の） | *lini* 宗教 | *lino* 教義 | *linu* 宗派 |
-| **O** | *lona* 妖精 | *lone* ドラゴン | *loni* 空想の生き物 | *lono* 吸血鬼 | *lonu* モンスター |
+| **A** | *lana* 天使 |  |  |  | *lanu* 魔王、サタン |
+| **E** |  | *lene* 福音 |  | *leno* 祈り |  |
+| **I** | *lina* 神学 |  | *lini* 宗教 |  | *linu* 宗派 |
+| **O** |  | *lone* ドラゴン、竜 |  | *lono* 吸血鬼 |  |
 
 **もっと長い単語：** *lenovi* 祈る。
 
@@ -195,7 +192,7 @@ _バージョン0.071a_
 | **O** |  | *lole* 仲間、パートナー |  |  |  |
 | **U** |  |  | *luli* 同僚、仲間 |  | *lulu* 待ち合わせ、デート |
 
-**もっと長い単語：** *lilabi* 花嫁、花婿。
+**もっと長い単語：** *lalasi* 恋愛、*lalavi* 口説く、*lilabi* 花嫁、花婿。
 
 
 ## L-X：競技会
@@ -228,13 +225,13 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* 寺院、教会 | *lazi* 伝統 | *lazo* 神性、神格 |  |
-| **E** | *leza* 霊、魂 | *leze* 神々（パンテオン） | *lezi* 信仰 | *lezo* 墓 | *lezu* 奇跡 |
-| **I** | *liza* 教会（信者の集まり） | *lize* 儀式（宗教の） | *lizi* 聖なるもの | *lizo* 祭壇 | *lizu* 司祭、聖職者 |
-| **O** |  | *loze* 魔法 | *lozi* 魔女 | *lozo* お守り | *lozu* ご先祖さま |
+| **A** |  | *laze* 寺院、教会 | *lazi* 伝統 |  |  |
+| **E** | *leza* 霊、魂 | *leze* 神々（パンテオン） |  | *lezo* 墓 | *lezu* 奇跡 |
+| **I** | *liza* 教会（信者の集まり） |  | *lizi* 聖なるもの |  | *lizu* 司祭、聖職者 |
+| **O** |  | *loze* 魔法 | *lozi* 魔女 | *lozo* お守り |  |
 | **U** |  |  | *luzi* 喪、悲しみに服すこと | *luzo* 神 | *luzu* おばけ、幽霊 |
 
-**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazegori* パイプオルガン、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezagube* ヨガ、*lezavi* 召喚する、呼び出す（霊を）、*lezisu* 迷信、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*lozikezi* ハイファンタジー、*luzodave* 摂理、*luzogaxo* 才能、*luzogaxobi* 天才、*luzohi* 神話の体系、*luzokezi* 叙事詩。
+**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazegori* パイプオルガン、*lazekera* 教義、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezaboti* 妖精、*lezagube* ヨガ、*lezaproda* 空想の生き物、*lezavi* 召喚する、呼び出す（霊を）、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*lozikezi* ハイファンタジー、*luzodave* 摂理、*luzodoya* 祭壇、*luzogaxo* 才能、*luzogaxobi* 天才、*luzogemi* 儀式（宗教の）、*luzohi* 神話の体系、*luzohoxi* 罪（宗教の）、*luzohuko* 説教、*luzokahe* 聖書、*luzokezi* 叙事詩、*luzosu* 神性、神格。
 
 ## L-F：留めるもの
 
@@ -243,10 +240,8 @@ _バージョン0.071a_
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lafa* 鎖 |  | *lafi* 磁石 |  | *lafu* クリップ |
-| **E** |  |  | *lefi* リボン、テープ | *lefo* 靴ひも |  |
+| **E** |  |  |  | *lefo* 靴ひも |  |
 | **I** | *lifa* フック、かぎ |  |  |  |  |
-
-**もっと長い単語：** *lefisi* 粘着テープ。
 
 ## Lのある反対語
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -62,10 +62,10 @@ Life and knowledge.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praka* antibiotic | *prake* smell, scent | *praki* texture |  | *praku* rustle |
-| **E** |  |  |  | *preko* jam, jelly | *preku* sound |
-| **I** |  |  | *priki* appearance | *priko* color |  |
+| **E** |  | *preke* sour |  | *preko* jam, jelly | *preku* sound |
+| **I** | *prika* salty |  | *priki* appearance | *priko* color |  |
 | **O** |  | *proke* overcooked | *proki* shadow, shade |  |  |
-| **U** | *pruka* spicy | *pruke* salty | *pruki* flavor, taste | *pruko* sour | *pruku* bitter |
+| **U** | *pruka* spicy |  | *pruki* flavor, taste |  | *pruku* bitter |
 
 **Longer words:** *prakedori* cilantro, *prakepilo* perfume, *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prekunuso* harmony (music), *prekunusovi* to harmonize, *prekuvuso* speaker, *prekuyule* vibration, frequency, *prekuyulevi* to vibrate, *prikokuke* colored pencil, *prikopide* stained glass, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
 
@@ -118,12 +118,12 @@ Life and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prava* existence |  | *pravi* condition |  | *pravu* extinction |
-| **E** | *preva* evolution | *preve* improvement | *previ* transformation | *prevo* worsening | *prevu* decay, decline |
-| **I** | *priva* species | *prive* breed, race | *privi* creature | *privo* cell (biology) | *privu* gene |
-| **O** | *prova* natural selection | *prove* adaptation | *provi* heredity | *provo* mutation |  |
+| **E** |  | *preve* improvement |  | *prevo* worsening |  |
+| **I** | *priva* species |  | *privi* creature |  | *privu* gene |
+| **O** |  | *prove* adaptation |  | *provo* mutation |  |
 | **U** | *pruva* kingdom (biology) | *pruve* horse | *pruvi* taxonomy |  | *pruvu* subspecies |
 
-**Longer words:** *previvi* to transform, *provovi* to mutate, *pruveki* equine, *pruveta* mare, *pruvetu* foal, *pruveva* horseback riding, horse riding, *pruvevupe* knight.
+**Longer words:** *privasu* breed, race, *provovi* to mutate, *pruveki* equine, *pruveta* mare, *pruvetu* foal, *pruveva* horseback riding, horse riding, *pruvevupe* knight.
 
 ## R-R: Diseases
 
@@ -221,7 +221,7 @@ Life and links.
 | **O** | *prola* root | *prole* vegetable garden | *proli* flower | *prolo* bamboo |  |
 | **U** | *prula* jungle |  |  | *prulo* seed |  |
 
-**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *prelubase* herbivore, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *preluyodi* pampas, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *prelubase* herbivore, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *preluyodi* pampas, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolabito* ancestor, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulobito* descendant, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
 
 ## R-X: Medical care
 
@@ -258,12 +258,11 @@ Life and height.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *praza* transcendence |  | *prazi* being, entity | *prazo* dog | *prazu* immanence |
-| **E** | *preza* actuality (being in act) |  | *prezi* becoming |  | *prezu* potentiality (being in potential) |
-| **I** | *priza* essence |  | *prizi* substance (philosophy) | *prizo* attribute | *prizu* accident (philosophy) |
-| **O** | *proza* the absolute | *proze* absolute necessity | *prozi* contingency |  | *prozu* nothingness |
+| **I** | *priza* essence |  | *prizi* substance (philosophy) |  | *prizu* accident (philosophy) |
+| **O** |  | *proze* absolute necessity |  |  |  |
 | **U** | *pruza* the One, unity of all |  | *pruzi* duality |  | *pruzu* multiplicity |
 
-**Longer words:** *prazavi* to transcend, *prazoki* canine, canid, *prazoprotu* flea, *prazovi* to bark.
+**Longer words:** *prazavi* to transcend, *prazisa* actuality (being in act), *prazisu* potentiality (being in potential), *prazoki* canine, canid, *prazoprotu* flea, *prazovi* to bark, *prizusi* attribute, *prozesu* contingency, *pruzasa* the absolute.
 
 ## Opposites with R
 

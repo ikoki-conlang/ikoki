@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/10-f-domain.md) · [Español](../es/ontological-system/10-f-domain.md) · [日本語](../ja/ontological-system/10-f-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -52,7 +52,9 @@ Comparison and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *fape* to know | *fapi* known |  |  |
+| **A** |  |  | *fapi* known |  |  |
+
+**Longer words:** *fapivi* to know (a person or place).
 
 ## F-T: Age
 
@@ -68,9 +70,9 @@ Comparison and knowledge.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *fika* class | *fike* category | *fiki* type | *fiko* version | *fiku* sample |
+| **I** | *fika* class |  | *fiki* type, kind |  | *fiku* sample |
 
-**Longer words:** *fikivi* to classify.
+**Longer words:** *fikasi* category, *fikisu* version, *fikivi* to classify.
 
 ## F-M: Quality
 
@@ -114,8 +116,10 @@ Comparison and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *fali* correspondent |  |  |
-| **I** |  | *file* similarity | *fili* comparison | *filo* contrast | *filu* contradiction |
+| **A** |  |  | *fali* corresponding, matching |  |  |
+| **I** |  |  | *fili* comparison |  | *filu* contradiction |
+
+**Longer words:** *filisi* similarity.
 
 ## F-Y: Reference
 

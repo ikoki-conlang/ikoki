@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ Ritmo y sentimiento.
 | **O** | *goma* baile, danza | *gome* excursión |  | *gomo* pasear |  |
 | **U** | *guma* cometa, papalote |  | *gumi* muñeca | *gumo* juguete | *gumu* trompo |
 
-**Palabras más largas:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimedoya* tablero, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimeprotu* glitch, falla en el juego, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimeti* jugada (deporte), *gimetine* ronda, fase del torneo, *gimevi* jugar (un juego), *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gimusa* titular (jugador), *gimusu* suplente, *gomabi* bailarín, *gomadi* discoteca, *gomagemi* baile (fiesta), *gomageru* samba, *gomoti* paseo, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
+**Palabras más largas:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversiones, parque de atracciones, *gemikime* hedonismo, *gemivi* divertirse, *gemivibe* disfraz, *gemixivo* noria, rueda de la fortuna, *gimedoya* tablero, *gimehi* ajedrez, *gimekopi* hoja de personaje, *gimenoki* punto, marcador, *gimeprotu* glitch, falla en el juego, *gimesa* consola de juegos, *gimesi* objeto de juego, *gimesu* control de juego, mando, *gimeti* jugada (deporte), *gimetine* ronda, fase del torneo, *gimevi* jugar (un juego), *gimevoma* director de juego, máster, *gimevoni* tela a cuadros, *gimusa* titular (jugador), *gimusu* suplente, *gomabi* bailarín, *gomadi* discoteca, *gomagemi* baile (fiesta), *gomageru* samba, *gomoti* paseo, *gumisi* marioneta, títere, *gumopabe* subibaja, balancín, *gumopeda* plastilina.
 
 ## G-G: Instrumentos musicales
 
@@ -134,13 +134,13 @@ Ritmo y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gava* revolución | *gave* desarrollo | *gavi* proceso | *gavo* etapa | *gavu* paso |
-| **E** | *geva* actividad | *geve* operación | *gevi* movimiento | *gevo* función | *gevu* gesto |
-| **I** | *giva* creación | *give* producción | *givi* acto | *givo* uso | *givu* desgaste |
-| **O** | *gova* impacto | *gove* influencia | *govi* efecto | *govo* reacción | *govu* vestigio |
-| **U** | *guva* misión | *guve* campaña | *guvi* meta | *guvo* intento | *guvu* falla |
+| **A** | *gava* revolución |  | *gavi* proceso |  | *gavu* paso (de un proceso) |
+| **E** |  | *geve* operación |  | *gevo* función |  |
+| **I** | *giva* creación |  | *givi* acto |  | *givu* desgaste |
+| **O** |  | *gove* influencia |  | *govo* reacción |  |
+| **U** | *guva* misión |  | *guvi* meta |  | *guvu* falla |
 
-**Palabras más largas:** *gavevi* desarrollar, *gevevi* operar, *gevovi* funcionar, *givavi* inventar, *givivi* ejercer, *govavi* golpear, *govevi* influir, *govovi* reaccionar, *guvuvi* fallar (dejar de funcionar).
+**Palabras más largas:** *gavisa* desarrollo, *gavisavi* desarrollar, *gavisu* etapa, fase, *gevevi* operar, *gevosi* uso, *gevovi* funcionar, *givasa* producción, *givavi* inventar, *givisi* actividad, *givivi* ejercer, *govavi* golpear, *govevi* influir, *govosa* impacto, *govosi* efecto, *govovi* reaccionar, *guvasa* campaña, *guvasu* intento, *guvuvi* fallar (dejar de funcionar).
 
 ## G-R: Música: la obra, quienes la hacen y los juegos de mesa
 
@@ -247,7 +247,7 @@ Ritmo y lado.
 | **I** | *gixa* fortissimo |  | *gixi* dinámica musical |  | *gixu* pianissimo |
 | **U** | *guxa* staccato |  | *guxi* articulación |  | *guxu* legato |
 
-**Palabras más largas:** *gaxaxa* prestissimo, *gaxogime* torneo, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dinámica), *gixisu* piano (dinámica), *gixuxu* pianississimo.
+**Palabras más largas:** *gaxaxa* prestissimo, *gaxobure* dopamina, *gaxogime* torneo, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dinámica), *gixisu* piano (dinámica), *gixuxu* pianississimo.
 
 ## G-Y: Armonía musical
 

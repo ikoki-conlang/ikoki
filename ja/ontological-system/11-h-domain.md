@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ _バージョン0.071a_
 | **O** |  |  |  | *hoko* なまり |  |
 | **U** |  |  | *huki* 答え | *huko* 声 |  |
 
-**もっと長い単語：** *hakuvi* 対話する、*hikehi* 世論調査、*hikekopi* アンケート、*hikesodi* 疑問符、*hikevi* 尋問する、*hikuku* のどを鳴らす（猫が）、*hukobi* 声優、*hukodame* 講堂、*hukodave* チャンネル、水路、*hukodavevi* 放送する、伝送する、*hukokeyi* 雄弁術、*hukokiso* 留守番電話、ボイスメッセージ、*hukonuso* 合唱団、*hukoplehe* 大笑いする、*hukoplilgi* ぶつぶつ言う、*hukoplilgibi* 気難しい人、*hukoprado* おうむ、*hukosa* メガホン、*hukoveyu* ハ音記号、*hukovosu* マイク、*hukovulo* 引用符、かぎかっこ。
+**もっと長い単語：** *hakuvi* 対話する、*hikehi* 世論調査、*hikekime* 懐疑論、*hikekopi* アンケート、*hikesodi* 疑問符、*hikevi* 尋問する、*hikuku* のどを鳴らす（猫が）、*hukobi* 声優、*hukodame* 講堂、*hukodave* チャンネル、水路、*hukodavevi* 放送する、伝送する、*hukokeyi* 雄弁術、*hukokiso* 留守番電話、ボイスメッセージ、*hukonuso* 合唱団、*hukoplehe* 大笑いする、*hukoplilgi* ぶつぶつ言う、*hukoplilgibi* 気難しい人、*hukoprado* おうむ、*hukosa* メガホン、*hukoveyu* ハ音記号、*hukovi* 宣言する、*hukovosu* マイク、*hukovulo* 引用符、かぎかっこ。
 
 ## H-B：法廷で話す人
 
@@ -82,10 +82,10 @@ _バージョン0.071a_
 | **A** |  |  |  | *hamo* 裁判所 | *hamu* 弁護人 |
 | **E** |  | *heme* 賠償 |  |  | *hemu* 奴隷 |
 | **I** | *hima* 最高裁判所 |  | *himi* 裁判 |  | *himu* 判事 |
-| **O** | *homa* 刑務所 | *home* 罰金 | *homi* 告発する、責める |  |  |
+| **O** | *homa* 刑務所 | *home* 罰金 |  |  |  |
 | **U** | *huma* 拷問 |  | *humi* 罰 |  |  |
 
-**もっと長い単語：** *hamobito* 当事者、*hamohate* 有罪判決、*hamohatevi* 有罪にする、*hamoheri* 捜査・裁判の秘密、*hamokopi* 控訴審判決、*hamokuho* 司法判断、*hamoplikobi* 裁判所書記官、*hamovoma* 高裁判事、*himibi* 被告、*himivi* 裁く、*homadu* おり、鳥かご、*homaname* 保釈金、*homasi* 手錠、*homasu* 首輪、*homavi* 逮捕する、閉じ込める、*homibi* 告発者、*humivi* 罰する。
+**もっと長い単語：** *hamobito* 当事者、*hamohate* 有罪判決、*hamohatevi* 有罪にする、*hamoheri* 捜査・裁判の秘密、*hamokopi* 控訴審判決、*hamokuho* 司法判断、*hamoplikobi* 裁判所書記官、*hamovoma* 高裁判事、*himibi* 被告、*himivi* 裁く、*homadu* おり、鳥かご、*homaname* 保釈金、*homasi* 手錠、*homasu* 首輪、*homavi* 逮捕する、閉じ込める、*humivi* 罰する。
 
 ## H-G：法律の分野
 
@@ -115,13 +115,13 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *hari* 意見 |  | *haru* 現実 |
-| **E** |  | *here* 事実 | *heri* 秘密 | *hero* うわさ | *heru* 思い違い |
-| **I** | *hira* 証拠（決定的な） | *hire* 根拠 | *hiri* 論拠、議論 | *hiro* 手がかり | *hiru* 当て推量 |
-| **O** | *hora* 訂正する、直す | *hore* 正確さ | *hori* 結果 | *horo* うっかりミス |  |
-| **U** | *hura* 啓示、暴露 | *hure* 告白、白状 | *huri* 事例、件 | *huro* 変装、見せかけ | *huru* 詐欺、不正 |
+| **A** | *hara* 訂正する、直す |  | *hari* 意見 |  | *haru* 現実 |
+| **E** |  | *here* 事実 | *heri* 秘密 | *hero* うわさ |  |
+| **I** | *hira* 証拠（決定的な） |  | *hiri* 論拠、議論 |  | *hiru* 当て推量 |
+| **O** |  | *hore* 正確さ |  | *horo* うっかりミス |  |
+| **U** | *hura* 啓示、暴露 |  | *huri* 事例、件 |  | *huru* 詐欺、不正 |
 
-**もっと長い単語：** *heribi* 密航者、*heribosi* スパイ、*heribuso* トリック、仕掛け、*heribusobi* 手品師、*heribusovi* からかう、いたずらする、*herihuko* ささやき、*herikime* なぞなぞ、難問、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*herikuho* パスワード、*heriname* わいろ、*herinamevi* わいろを渡す、*heriprazo* きつね、*heripreti* イタチ、フェレット、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herobi* うわさ好きな人、*heruvi* だます、*hiruvi* 見積もる、*hurovi* ふりをする。
+**もっと長い単語：** *heresu* 手がかり、*heribi* 密航者、*heribosi* スパイ、*heribuso* トリック、仕掛け、*heribusobi* 手品師、*heribusovi* からかう、いたずらする、*herihuko* ささやき、*herikime* なぞなぞ、難問、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*herikuho* パスワード、*heriname* わいろ、*herinamevi* わいろを渡す、*heriprazo* きつね、*heripreti* イタチ、フェレット、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herivibe* 変装、見せかけ、*herobi* うわさ好きな人、*hirasi* 根拠、*hiruvi* 見積もる、*hurusu* 思い違い、*huruvi* だます。
 
 ## H-S：文法
 
@@ -156,7 +156,7 @@ _バージョン0.071a_
 | **A** | *hana* 宣言、声明 |  | *hani* 表現 |  | *hanu* 省略、言い落とし |
 | **E** |  | *hene* 推薦 |  | *heno* 苦情 |  |
 | **I** | *hina* 評価 |  |  |  |  |
-| **O** | *hona* 宣言する |  | *honi* 表現する | *hono* 言及する |  |
+| **O** |  |  |  | *hono* 言及する |  |
 | **U** |  |  |  |  | *hunu* 侮辱 |
 
 **もっと長い単語：** *henevi* 勧める、*hinavi* 評価する、*hunuvi* 侮辱する、ののしる。
@@ -196,7 +196,7 @@ _バージョン0.071a_
 | **O** |  |  | *hoxi* 犯罪 | *hoxo* 証人 |  |
 | **U** | *huxa* 犯罪組織 | *huxe* 泥棒 | *huxi* ギャング |  | *huxu* 共犯者 |
 
-**もっと長い単語：** *haxuvi* 脅す、*hexevi* 盗む、*hixivi* 疑いをかける、*hoxibamo* 刑法、*hoxibamokahe* 刑法典、*hoxibi* 犯罪者、*hoxovi* 目撃する、*huxeproda* アライグマ。
+**もっと長い単語：** *haxuvi* 脅す、*hexevi* 盗む、*hixivi* 疑いをかける、*hoxibamo* 刑法、*hoxibamokahe* 刑法典、*hoxibi* 犯罪者、*hoxihuko* 告白、白状、*hoxovi* 目撃する、*huxeproda* アライグマ。
 
 ## H-Y：事件
 

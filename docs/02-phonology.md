@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 ## Overview
 
@@ -26,16 +26,16 @@ The order below is the order of the subjects. See [the ontological system](09-on
 | **T** | /t/ | stop, tongue tip | voiceless | *t* in *stop* | *t* de *tatu* | *tine*, time |
 | **K** | /k/ | stop, back of the tongue | voiceless | *k* in *sky* | *c* de *casa* | *kahe*, book |
 | **B** | /b/ | stop, lips | voiced | *b* in *ball* | *b* de *buba* | *bale*, mother |
-| **M** | /m/ | nasal, lips | voiced | *m* in *moon* | *m* de *mala* | *mera*, hope |
+| **M** | /m/ | nasal, lips | voiced | *m* in *moon* | *m* de *mala* | *mira*, hope |
 | **G** | /g/ | stop, back of the tongue | voiced | *g* in *go*, never as in *gem* | *g* de *gatisa*, never as in *gelo* | *gori*, music |
 | **V** | /v/ | fricative, lip and teeth | voiced | *v* in *van* | *v* de *vaca* | *vido*, car |
 | **R** | /ɾ/ | one tap of the tongue | voiced | *tt* in American *butter* | *r* de *caro* | *proyu*, bread |
 | **S** | /s/ | fricative, tongue tip | voiceless | *s* in *sun*, never as in *rose* | *s* de *sapu*, never as in *casa* | *safi*, red |
-| **F** | /f/ | fricative, lip and teeth | voiceless | *f* in *fan* | *f* de *faca* | *fape*, to know someone |
+| **F** | /f/ | fricative, lip and teeth | voiceless | *f* in *fan* | *f* de *faca* | *fapivi*, to know someone |
 | **H** | /h/ | breath | voiceless | *h* in *hat* | *rr* de *carro* | *huki*, answer |
 | **N** | /n/ | nasal, tongue tip | voiced | *n* in *not* | *n* de *nada* | *name*, money |
 | **D** | /d/ | stop, tongue tip | voiced | *d* in *dog* | *d* de *dadi* | *diso*, house |
-| **L** | /l/ | lateral, tongue tip | voiced | *l* in *let* | *l* de *lata* | *lumo*, help |
+| **L** | /l/ | lateral, tongue tip | voiced | *l* in *let* | *l* de *lata* | *evisi*, help |
 | **X** | /ʃ/ | fricative, behind the teeth | voiceless | *sh* in *ship* | *x* de *xale* | *xeye*, diagonal |
 | **Y** | /ʒ/ | fricative, behind the teeth | voiced | *s* in *measure* | *j* de *já* | *yolu*, beach |
 | **Z** | /z/ | fricative, tongue tip | voiced | *z* in *zoo* | *z* de *zebra* | *zedi*, star |
@@ -188,7 +188,7 @@ A supporting *i* breaks up what Ikoki cannot say: *tra Brasili*, Brazil. See [fo
 | *bola* | family | *pilo* | water |
 | *boli* | son | *boru* | fever |
 | *diso* | house | *dixi* | stable |
-| *devi* | street | *tavo* | to solve |
+| *devi* | street | *tovo* | to solve |
 | *beri* | doctor | *behi* | to sing |
 | *duna* | forty | *tona* | hour |
 | *kahe* | book | *prolakime* | cause |

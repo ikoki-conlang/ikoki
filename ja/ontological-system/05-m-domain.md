@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *mimi* 考え方 |  |  |
+| **I** |  |  | *mimi* 考え方 |  | *mimu* ほほえむ |
 
 ## M-G：願い
 
@@ -84,11 +84,12 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maga* 情熱 | *mage* 喜び | *magi* 欲望 | *mago* 魅力 | *magu* 好み |
-| **E** |  |  | *megi* 必要 |  | *megu* 吐き気 |
-| **I** | *miga* 野心 | *mige* 関心 | *migi* 意志 |  |  |
+| **A** | *maga* 情熱 |  | *magi* 欲望 |  | *magu* 好み |
+| **E** |  |  |  | *mego* 喜び、快楽 |  |
+| **I** | *miga* 野心 |  | *migi* 意志 |  | *migu* 関心、興味 |
+| **U** |  |  | *mugi* 必要 |  |  |
 
-**もっと長い単語：** *epiboti* 断食、*magevi* 味わい楽しむ、*magivi* 望む、*magofi* 同性愛の、*migivi* ～したい気分である。
+**もっと長い単語：** *epiboti* 断食、*magivi* 望む、*magofi* 同性愛の、*megovi* 味わい楽しむ、好む、*migivi* ～したい気分である。
 
 ## M-V：力と意志
 
@@ -110,12 +111,12 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *mare* ほほえむ |  |  |  |
-| **E** | *mera* 希望 | *mere* 心配 |  |  | *meru* 後悔 |
-| **I** |  | *mire* 魅惑 | *miri* 感動 |  |  |
-| **U** |  |  |  | *muro* 失望 | *muru* 孤独 |
+| **A** |  |  | *mari* 魅惑 |  |  |
+| **E** |  | *mere* 心配 |  |  |  |
+| **I** | *mira* 希望 |  | *miri* 感動、感情の動き |  |  |
+| **U** |  |  | *muri* 後悔 |  | *muru* 孤独 |
 
-**もっと長い単語：** *egibe* 心配する、*emifovi* 驚かせる、*erimori* ローズマリー、*meruvi* 後悔する、*mirevi* 魅了する。
+**もっと長い単語：** *egibe* 心配する、*emifovi* 驚かせる、*erimori* ローズマリー、*marivi* 魅了する、*murivi* 後悔する。
 
 ## M-S：感情
 
@@ -123,12 +124,12 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *masi* 気分 |  |  |
-| **E** |  |  | *mesi* 感情 |  |  |
-| **I** |  |  | *misi* 感覚 | *miso* 不快 | *misu* 苦しむ |
-| **O** |  |  | *mosi* 緊張 | *moso* 不安 |  |
+| **A** |  |  | *masi* 気分、機嫌 |  |  |
+| **E** |  |  | *mesi* 感情、気持ち |  |  |
+| **I** |  |  | *misi* 感覚 |  | *misu* 苦しむ |
+| **O** |  |  |  | *moso* 不安 |  |
 
-**もっと長い単語：** *mesidovu* 恋愛関係、関係、*mesigori* ロマン派、*mesikezi* ドラマ、*mesikime* 直感、*mesiseki* 絵文字、スタンプ、*mesisodi* 感嘆符、*misovi* じゃまをする。
+**もっと長い単語：** *mesibure* セロトニン、*mesidave* 運命愛、*mesidovu* 恋愛関係、関係、*mesigori* ロマン派、*mesikezi* ドラマ、*mesikime* 直感、*mesiseki* 絵文字、スタンプ、*mesisodi* 感嘆符、*mesivela* 魅力、ひかれること、*mesivi* 表現する、*misisu* 不快、迷惑、*misisuvi* じゃまをする、不快にする、*mososi* 緊張。
 
 ## M-D：役職と領地
 
@@ -161,8 +162,10 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maya* 空想にふけること | *maye* 観想 | *mayi* 瞑想 | *mayo* 内省 | *mayu* トランス状態 |
-| **O** | *moya* 空想にふける | *moye* じっと眺める | *moyi* 瞑想する | *moyo* 自分の内を見つめる | *moyu* トランス状態に入る |
+| **A** | *maya* 空想にふけること |  | *mayi* 瞑想 |  | *mayu* トランス状態 |
+| **O** |  | *moye* じっと眺める、観想する |  | *moyo* 自分の内を見つめる |  |
+
+**もっと長い単語：** *mayavi* 空想にふける、*mayivi* 瞑想する、*mayuvi* トランス状態に入る、*moyesi* 観想、*moyosi* 内省。
 
 ## M-Z：徳
 
@@ -170,13 +173,13 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maza* 自制 | *maze* 節制 | *mazi* 道徳的選択 | *mazo* 衝動 |  |
-| **E** | *meza* 運命愛 | *meze* 受け入れること | *mezi* 同意（哲学の） | *mezo* あきらめ | *mezu* 心の反抗 |
-| **I** | *miza* 不動心 |  | *mizi* 情動 | *mizo* 心の乱れ | *mizu* 苦悩 |
+| **A** | *maza* 自制、自己統御 |  | *mazi* 道徳的選択 |  |  |
+| **E** |  | *meze* 受け入れること |  | *mezo* あきらめ、諦観 |  |
+| **I** | *miza* 不動心 |  | *mizi* 情動 |  | *mizu* 苦悩 |
 | **O** | *moza* 善 | *moze* 望ましいもの（ストア派） | *mozi* どちらでもないもの（ストア派） | *mozo* 望ましくないもの（ストア派） | *mozu* 悪（ストア派） |
 | **U** | *muza* 逆境の予想（ストア派） |  | *muzi* 今への集中 |  | *muzu* 良心の点検 |
 
-**もっと長い単語：** *mezivi* 同意を与える（心の中で）、*mizova* 心を乱す、*mizuvi* 拷問する。
+**もっと長い単語：** *mezesi* 同意（哲学の）、*mezevi* 同意を与える（心の中で）、*mizuvi* 拷問する。
 
 ## Mのある反対語
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -198,7 +198,7 @@ Making and quantity.
 | **O** |  | *vone* pin | *voni* fabric, cloth | *vono* patch |  |
 | **U** | *vuna* colorful clothes, colorful |  | *vuni* print (on fabric) |  | *vunu* polka dots |
 
-**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *venovi* to button, *vonibexi* wig, *vonibi* mummy, *vonida* camp, camping, *vonide* tent, stall, *vonidi* clothes rack, *vonigori* musical texture, *vonisa* suit, *vonisase* stripe, *voniso* felt, *vonisu* scrap of fabric, *vonisube* hem, *vonivi* to dress, to wear, *vonovi* to patch, *vunari* peacock.
+**Longer words:** *vanavi* to embroider, *vanibi* seamstress, *vanidu* stitch, *venovi* to button, *vonibexi* wig, *vonibi* mummy, *vonida* camp, camping, *vonide* tent, stall, *vonidi* clothes rack, *vonigori* musical texture, *vonisa* suit, *vonisase* stripe, *voniso* felt, *vonisu* scrap of fabric, *vonisube* hem, *vonivela* ribbon, tape, *vonivi* to dress, to wear, *vonovi* to patch, *vunari* peacock.
 
 ## V-D: Travel
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velavido* trailer, tow truck, *velaxivo* pulley, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velavido* trailer, tow truck, *velaxivo* pulley, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulobito* fiancé, fiancée, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 
@@ -250,7 +250,7 @@ Making and depth.
 | **A** | *vaya* scalpel |  | *vayi* medical instrument |  | *vayu* thermometer |
 | **E** |  | *veye* wheelchair |  | *veyo* crutch | *veyu* key |
 | **I** | *viya* telescope |  | *viyi* microscope |  | *viyu* lens |
-| **O** | *voya* hair dryer | *voye* razor, razor blade |  |  |  |
+| **O** |  | *voye* razor, razor blade |  |  |  |
 | **U** |  |  |  |  | *vuyu* cane, walking stick |
 
 **Longer words:** *veyusi* key ring, keychain, *veyuvi* to lock, *veyuyudo* lock.

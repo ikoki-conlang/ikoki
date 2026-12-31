@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
 | **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekane* graphics card, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokudiso* cinema, movie theater, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sokuvi* to film, *sukodato* program window, *sukodatosu* browser tab, tab, *sukokehu* subtitle, *sukokuho* menu (computing), *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
+**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekane* graphics card, *sikekoni* QR code, *sikesi* photo frame, *sokasase* symmetry, *sokubi* filmmaker, *sokudiso* cinema, movie theater, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sokuvi* to film, *sukodato* program window, *sukodatosu* browser tab, tab, *sukokehu* subtitle, *sukokuho* menu (computing), *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
 
 ## S-B: Physics
 
@@ -95,11 +95,10 @@ Form and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sama* harmony | *same* order of things | *sami* arrangement | *samo* disorder | *samu* chaos |
-| **E** | *sema* symmetry |  |  |  | *semu* asymmetry |
-| **I** |  |  | *simi* pattern |  |  |
+| **A** | *sama* harmony |  | *sami* arrangement |  | *samu* chaos |
+| **I** |  |  | *simi* pattern, standard |  |  |
 
-**Longer words:** *samevi* to put in order.
+**Longer words:** *samisa* order of things, *samivi* to put in order, *samusu* disorder.
 
 ## S-G: Matter and energy
 
@@ -164,11 +163,10 @@ Form and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saha* faithful reflection | *sahe* representation | *sahi* sign | *saho* simulation | *sahu* simulacrum |
-| **E** | *seha* hyperreality |  |  |  |  |
+| **A** | *saha* faithful reflection | *sahe* representation | *sahi* sign (semiotics) | *saho* simulation | *sahu* simulacrum |
 | **I** | *siha* fascination |  | *sihi* seduction |  | *sihu* disenchantment |
 
-**Longer words:** *sahevi* to represent in an image, *sahovi* to simulate, *sihivi* to seduce.
+**Longer words:** *sahevi* to represent in an image, *sahovi* to simulate, *sahusa* hyperreality, *sihivi* to seduce.
 
 ## S-D: Construction
 

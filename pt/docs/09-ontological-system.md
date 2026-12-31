@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · Português · [Español](../../es/docs/09-ontological-system.md) · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 ## Visão geral
 
@@ -23,11 +23,11 @@ Isto é um jeito de arquivar, não uma teoria do mundo. O teste é prático: que
 | 7 | [**V**](../ontological-system/07-v-domain.md) | fazer: ação, trabalho e o que se usa nele | funções: ordinais, orações com "que" | *vido* carro, *veyu* chave |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | vida e estado | sem partículas próprias | *priso* café, *prazo* cachorro |
 | 9 | [**S**](../ontological-system/09-s-domain.md) | forma e limite | limites: desde, até | *soku* filme, *safi* vermelho |
-| 10 | [**F**](../ontological-system/10-f-domain.md) | comparação | mais, menos, igual | *fape* conhecer, *fimi* qualidade |
+| 10 | [**F**](../ontological-system/10-f-domain.md) | comparação | mais, menos, igual | *fapivi* conhecer, *fimi* qualidade |
 | 11 | [**H**](../ontological-system/11-h-domain.md) | certeza e fala | sim, não, talvez | *himi* julgamento, *hari* opinião |
 | 12 | [**N**](../ontological-system/12-n-domain.md) | quantidade | todos, alguns, nenhum | *name* dinheiro, *nema* preço |
 | 13 | [**D**](../ontological-system/13-d-domain.md) | lugar | este, aquele | *diso* casa, *dabe* país |
-| 14 | [**L**](../ontological-system/14-l-domain.md) | vínculos e companhia | e, mas, se | *lizi* o sagrado, *lumo* ajuda |
+| 14 | [**L**](../ontological-system/14-l-domain.md) | vínculos e companhia | e, mas, se | *lizi* o sagrado, *evisi* ajuda |
 | 15 | [**X**](../ontological-system/15-x-domain.md) | lado | direita e esquerda | *xiva* tráfego, trânsito, *unibovi* passo duplo do peão, passo duplo |
 | 16 | [**Y**](../ontological-system/16-y-domain.md) | profundidade | à frente e atrás | *yolu* praia, *yaru* DNA |
 | 17 | [**Z**](../ontological-system/17-z-domain.md) | altura | em cima e embaixo | *zare* luz, *zido* planeta |

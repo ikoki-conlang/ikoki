@@ -110,7 +110,7 @@
 | Kre ahizu. | 確信があります。 |
 | Kre alimu. | 勇気があります。 |
 | Ba abra erimo. | 恋しいです。 |
-| Kre mera. | 希望があります。 |
+| Kre mira. | 希望があります。 |
 | Bi gi abinu. | 彼女は気前がいいです。 |
 | Bi gi umiga. | 彼は怠け者です。 |
 | Bi gi agesu. | 彼はとても強いです。 |
@@ -136,7 +136,7 @@
 | Ba ode afimu. | 私は運転が上手です。 |
 | Xiva to iga. | 車の流れが止まりました。 |
 | Bi ohe. | 彼はうそをつきます。 |
-| Bi to mare. | 彼女はほほえみました。 |
+| Bi to mimu. | 彼女はほほえみました。 |
 | Bi to izu. | 彼は転びました。 |
 | Dure to ari. | 太陽が昇りました。 |
 | Tine eda. | 時間は過ぎます。 |
@@ -158,7 +158,7 @@
 | Mi bavu proyu. | パンが食べたいです。 |
 | Hu mi proxa. | スープはいりません。 |
 | Ba gle gori. | 私は音楽が好きです。 |
-| Emu lumo. | 助けが必要です。 |
+| Emu evisi. | 助けが必要です。 |
 | Te ire. | これから眠ります。 |
 | Bi hu gi ada. | 彼はここにいません。 |
 | Vido gi afitu. | 車は新しいです。 |
@@ -231,7 +231,7 @@
 | Abo bavu pi presidi. | 私たちは台所で食べます。 |
 | Abo gi abipu. | 私たちは友だちです。 |
 | Abo kre prazo. | 私たちは犬を飼っています。 |
-| Abo emu lumo. | 私たちには助けが必要です。 |
+| Abo emu evisi. | 私たちには助けが必要です。 |
 | Bo afli pi dobi. | 彼らは街に住んでいます。 |
 | Bo kre anisu diso. | 彼らは大きな家を持っています。 |
 | Botu gi pi dako. | 子どもたちは学校にいます。 |
@@ -283,9 +283,9 @@
 | Ba gle ode. | 私は運転が好きです。 |
 | Nema gi aneru. | 値段はとても高いです。 |
 | Name to ita. | お金がなくなりました。 |
-| Bi to tavo oxiko. | 彼女は問題を解決しました。 |
+| Bi to tovo oxiko. | 彼女は問題を解決しました。 |
 | Bi to toso gre. | 彼はとても遅れました。 |
-| To hora uzika. | 間違いを直しました。 |
+| To hara uzika. | 間違いを直しました。 |
 | Ahiru gi akinu. | 真実は単純です。 |
 | Umila gi amisu. | 恐れはふつうのことです。 |
 | Opizo gi afihu. | 平和は大切です。 |
@@ -293,7 +293,7 @@
 | Bam bila gi akemu. | 私の妹はとても頭がいいです。 |
 | Ba ihu pi be. | あなたを信頼しています。 |
 | Bi kre umila pa usiba. | 彼女は暗いところがこわいです。 |
-| Bi to udi mera. | 彼は希望を失いました。 |
+| Bi to udi mira. | 彼は希望を失いました。 |
 | Gime gi uvema. | このゲームはとても難しいです。 |
 | Abo ifu gime. | 私たちは試合に勝ちました。 |
 | Bo to ufi gime. | 彼らは試合に負けました。 |
@@ -313,7 +313,7 @@
 | Gori gi akiru. | 音楽は美しいです。 |
 | To irka name tizi. | 今日、お金を受け取りました。 |
 | Be ahimu kre epibo. | おなかがすいているでしょう。 |
-| Ba fape dave. | 道を知っています。 |
+| Ba fapivi dave. | 道を知っています。 |
 | Bam bise eribovi. | 足が痛いです。 |
 | Bi kre nuya pi duha. | 彼女は銀行に口座があります。 |
 | Ba ipli vi be eyi. | あなたが戻ってくることを願っています。 |
@@ -443,10 +443,10 @@
 | Li gi utida, usa dato. | 寒ければ、窓を閉めて。 |
 | Alimu gi anisu efe umila. | 勇気は恐れより大きいです。 |
 | Ukiha pa eto ilke ba. | 夜の静けさは私を落ち着かせます。 |
-| Bi to mare, ko to bri boli. | 彼女は息子を見て、ほほえみました。 |
+| Bi to mimu, ko to bri boli. | 彼女は息子を見て、ほほえみました。 |
 | Bi kre ne name, lo hu iri amiru. | 彼はお金をたくさん持っていますが、幸せではありません。 |
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 |
-| Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 |
+| Abo to tovo oxiko pe evisi. | 私たちは助けなしで問題を解決しました。 |
 | Bi kahevi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 |
 | Bam boli mi gimevi gimehi po ba. | 息子は私とチェスをしたがっています。 |
 | Fa aniru boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 |

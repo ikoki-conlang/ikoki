@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.071a_
 | **O** | *soka* 鏡 | *soke* イラストレーター |  | *soko* 絵をかく | *soku* 映画 |
 | **U** |  |  |  | *suko* 画面 | *suku* 写真家 |
 
-**もっと長い単語：** *sakubu* エキストラ、*sekikezi* コミック、*sekikuho* 記号、*sekisoku* アニメ、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekane* グラフィックボード、*sikekoni* QRコード、*sikesi* 写真立て、*sokubi* 映画監督、*sokudiso* 映画館、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sokuvi* 撮影する、*sukodato* ウィンドウ、*sukodatosu* タブ、*sukokehu* 字幕、*sukokuho* メニュー（画面の）、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
+**もっと長い単語：** *sakubu* エキストラ、*sekikezi* コミック、*sekikuho* 記号、*sekisoku* アニメ、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekane* グラフィックボード、*sikekoni* QRコード、*sikesi* 写真立て、*sokasase* 対称、*sokubi* 映画監督、*sokudiso* 映画館、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sokuvi* 撮影する、*sukodato* ウィンドウ、*sukodatosu* タブ、*sukokehu* 字幕、*sukokuho* メニュー（画面の）、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
 
 ## S-B：物理
 
@@ -95,11 +95,10 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *sama* 調和 | *same* 物事の秩序 | *sami* 配置 | *samo* 無秩序 | *samu* 混沌 |
-| **E** | *sema* 対称 |  |  |  | *semu* 非対称 |
-| **I** |  |  | *simi* 型 |  |  |
+| **A** | *sama* 調和 |  | *sami* 配置、並べ方 |  | *samu* 混沌 |
+| **I** |  |  | *simi* 型、パターン、標準 |  |  |
 
-**もっと長い単語：** *samevi* 並べる。
+**もっと長い単語：** *samisa* 物事の秩序、*samivi* 並べる、整頓する、*samusu* 無秩序、散らかり。
 
 ## S-G：物質とエネルギー
 
@@ -164,11 +163,10 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *saha* 忠実な反映 | *sahe* 表象 | *sahi* 記号（記号論） | *saho* シミュレーション | *sahu* シミュラークル |
-| **E** | *seha* 超現実（ハイパーリアル） |  |  |  |  |
+| **A** | *saha* 忠実な反映 | *sahe* 表象、表現 | *sahi* 記号（記号論） | *saho* シミュレーション | *sahu* シミュラークル |
 | **I** | *siha* 夢中にさせること |  | *sihi* 誘惑 |  | *sihu* 幻滅 |
 
-**もっと長い単語：** *sahevi* 表現する、*sahovi* シミュレーションする、*sihivi* 誘惑する。
+**もっと長い単語：** *sahevi* 表現する、*sahovi* シミュレーションする、*sahusa* 超現実（ハイパーリアル）、*sihivi* 誘惑する。
 
 ## S-D：建設
 

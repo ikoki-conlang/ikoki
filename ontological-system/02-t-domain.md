@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,8 +74,9 @@ Time and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *tabe* adulthood | *tabi* stage of life | *tabo* adolescence |  |
-| **E** |  |  | *tebi* generation |  |  |
+| **A** |  |  | *tabi* stage of life |  |  |
+
+**Longer words:** *tabisa* adulthood, *tabisu* adolescence.
 
 ## T-G: Life of a product
 
@@ -93,11 +94,12 @@ Time and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  |  | *tavo* to solve |  |
 | **E** |  | *teve* challenge |  | *tevo* truce |  |
-| **I** | *tiva* opportunity | *tive* change | *tivi* situation | *tivo* obstacle | *tivu* crisis |
+| **I** | *tiva* opportunity |  | *tivi* situation |  | *tivu* crisis |
+| **O** |  |  |  | *tovo* to solve, to resolve |  |
+| **U** | *tuva* change |  |  |  |  |
 
-**Longer words:** *tivovi* to clog, to obstruct.
+**Longer words:** *tuvasa* transformation, *tuvasavi* to transform.
 
 
 ## T-R: The cycle of nature
@@ -136,9 +138,11 @@ Time and speech.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taha* destiny | *tahe* event | *tahi* circumstance | *taho* coincidence | *tahu* chance |
-| **E** |  |  | *tehi* phenomenon |  |  |
-| **I** |  |  | *tihi* time |  |  |
+| **A** | *taha* destiny, fate |  | *tahi* circumstance |  | *tahu* chance |
+| **I** |  |  | *tihi* time, occasion |  |  |
+| **U** |  |  | *tuhi* event |  |  |
+
+**Longer words:** *tahusi* coincidence, *tuhisa* phenomenon.
 
 ## T-N: Measures of time
 
@@ -152,7 +156,7 @@ Time and quantity.
 | **O** | *tona* hour |  |  | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment |  | *tunu* second |
 
-**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenikeyi* archaeology, *tenikiyo* backtest, *tenira* dinosaur, *teniru* recently, *tinedeba* relativity, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
+**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenibise* vestige, trace, *tenibola* ancestor (revered), *tenikeyi* archaeology, *tenikiyo* backtest, *tenira* dinosaur, *teniru* recently, *tinedeba* relativity, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
 
 ## T-D: Climate and seasons
 
@@ -189,7 +193,7 @@ Time and side.
 |---|---|---|---|---|---|
 | **E** | *texa* future |  |  |  |  |
 
-**Longer words:** *texamesi* expectation, *texaru* afterward, later.
+**Longer words:** *texabito* prophet, *texakuho* prophecy, *texamesi* expectation, *texaru* afterward, later.
 
 ## T-Z: Luck and permanence
 

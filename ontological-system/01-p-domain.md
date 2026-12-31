@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Matter and person.
 | **E** |  | *pebe* cotton |  |  |  |
 | **I** | *piba* rod, stick |  |  |  |  |
 
-**Longer words:** *pabebi* carpenter, *pabepuze* oboe, *paberu* termite, *pabesekivi* to carve, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
+**Longer words:** *pabebi* carpenter, *pabekuke* pencil, *pabepogi* match (for fire), *pabepuze* oboe, *paberu* termite, *pabesekivi* to carve, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
 
 ## P-M: Soft matter
 
@@ -132,7 +132,7 @@ Matter and rhythm.
 | **O** |  |  | *pogi* fire |  |  |
 | **U** | *puga* bonfire |  |  |  | *pugu* spark |
 
-**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogisapo* ember, *pogisodi* flame, *pogisu* lighter, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn.
+**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogileza* demon, *pogimesi* inner revolt, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogisapo* ember, *pogisodi* flame, *pogisu* lighter, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn.
 
 ## P-V: Building material, glue and paint
 
@@ -145,7 +145,7 @@ Matter and making.
 | **I** | *piva* glue |  |  |  |  |
 | **O** |  |  | *povi* wax |  |  |
 
-**Longer words:** *pavisi* porcelain, *pevori* squid, *pivavi* to glue, to paste, *povikuke* crayon.
+**Longer words:** *pavisi* porcelain, *pevori* squid, *pivasi* adhesive tape, sticky tape, *pivavi* to glue, to paste, *povikuke* crayon.
 
 ## P-S: Metals
 
@@ -199,7 +199,7 @@ Matter and place.
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pedadofa* mangrove, *pedaduxo* swamp, *pedasu* muck, sludge, *pedinimo* commodity, *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedisu* plot of land, *pedivavo* shovel, *pedivela* gravity, *pedivi* to dig, *pidegeba* glass marble, *podudipo* cliff, ravine, *podudoya* plateau, *pudodega* slab, *pudokeyi* geology, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudosa* boulder, *pudoseki* mosaic, *pudosu* gravel, *pudovavo* pickaxe, *pudovosu* concrete mixer.
+**Longer words:** *pedadofa* mangrove, *pedaduxo* swamp, *pedageba* slime, *pedasu* muck, sludge, *pedikime* realism, *pedinimo* commodity, *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedisu* plot of land, *pedivavo* shovel, *pedivela* gravity, *pedivi* to dig, *pidegeba* glass marble, *podubito* ogre, oni, *podudipo* cliff, ravine, *podudoya* plateau, *pudodega* slab, *pudodosu* foundation, grounds, *pudokeyi* geology, *pudokime* materialism, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudosa* boulder, *pudoseki* mosaic, *pudosu* gravel, *pudovavo* pickaxe, *pudovosu* concrete mixer.
 
 ## P-L: Water, oil and ice
 
@@ -244,7 +244,7 @@ Matter and height.
 | **O** | *poza* smoke |  |  |  |  |
 | **U** |  | *puze* air |  |  | *puzu* vacuum |
 
-**Longer words:** *pozadi* chimney, *pozakopi* cigarette, *pozaprifo* bacon, *pozasi* whiskey, *pozasigo* carbon dioxide, *pozavi* to smoke, *puzebeha* bronchitis, *puzebivo* to float, *puzegeba* balloon, *puzehoma* shortness of breath, *puzepaso* aluminum, *puzesigo* nitrogen, *puzeva* to pant, *puzevubo* parachute.
+**Longer words:** *pozadi* chimney, *pozakopi* cigarette, *pozaprifo* bacon, *pozasi* whiskey, *pozasigo* carbon dioxide, *pozavi* to smoke, *puzebeha* bronchitis, *puzebivo* to float, *puzegeba* balloon, *puzehoma* shortness of breath, *puzekime* absurdism, *puzepaso* aluminum, *puzesigo* nitrogen, *puzeva* to pant, *puzevubo* parachute.
 
 ## Opposites with P
 

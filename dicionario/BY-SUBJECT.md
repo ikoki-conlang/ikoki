@@ -309,7 +309,7 @@
 | iki | how |
 | oko | how much, how many |
 | uku | whether (opens a yes-or-no question) |
-| kiho | pencil |
+| pabekuke | pencil |
 | ikohe | spelling |
 | kihu | pencil sharpener |
 | akivi | to memorize |
@@ -374,7 +374,7 @@
 | ele | on the other hand |
 | olo | anyway |
 | ulu | finally, after all |
-| lefi | ribbon, tape |
+| vonivela | ribbon, tape |
 | lefo | shoelace |
 | elisi | example |
 
@@ -552,16 +552,16 @@
 | pulavi | to rinse |
 | opevu | to roll up |
 | busoso | to applaud, applause, to clap |
-| hona | to declare |
-| honi | to express |
+| hukovi | to declare |
+| mesivi | to express |
 | hono | to mention |
 | anivuvi | to smooth, to iron |
-| mare | to smile |
-| tavo | to solve, to resolve |
+| mimu | to smile |
+| tovo | to solve, to resolve |
 | toso | to take long |
-| hora | to correct |
-| lepu | to betray |
-| homi | to accuse |
+| hara | to correct |
+| bafovasovi | to betray |
+| boxuhoxivi | to accuse |
 | misu | to suffer |
 
 ## Actions of contest
@@ -827,17 +827,17 @@
 | praza | transcendence |
 | prazi | being, entity |
 | prazu | immanence |
-| preza | actuality (being in act) |
-| prezi | becoming |
-| prezu | potentiality (being in potential) |
+| prazisa | actuality (being in act) |
+| iridave | becoming |
+| prazisu | potentiality (being in potential) |
 | priza | essence |
 | prizi | substance (philosophy) |
-| prizo | attribute |
+| prizusi | attribute |
 | prizu | accident (philosophy) |
-| proza | the absolute |
+| pruzasa | the absolute |
 | proze | absolute necessity |
-| prozi | contingency |
-| prozu | nothingness |
+| prozesu | contingency |
+| unudeba | nothingness |
 | pruza | the One, unity of all |
 | pruzi | duality |
 | pruzu | multiplicity |
@@ -963,7 +963,7 @@
 | bexidu | lock of hair |
 | bexise | shampoo |
 | bexiso | conditioner |
-| voya | hair dryer |
+| bexivosu | hair dryer |
 | bexisu | hair dye |
 
 ## Bonds
@@ -971,25 +971,25 @@
 | Word | English |
 |---|---|
 | lama | fraternity |
-| lumo | help |
+| evisi | help |
 | lami | bond, relation |
-| lema | support |
-| lemi | interaction |
-| lemu | boycott |
+| bevisi | support |
+| lamisi | interaction |
+| usodopu | boycott |
 | lima | respect |
-| lime | consideration |
+| limasi | consideration |
 | limi | attitude |
 | limu | humiliation |
-| loma | kiss |
+| luma | kiss |
 | lome | affection, tenderness |
-| lomi | contact |
+| ufrisi | contact |
 | lomo | nudge, poke |
-| lomu | slap |
+| lomosa | slap |
 | ohime | forgiveness |
-| lume | reconciliation |
-| limevi | to consider |
-| lemivi | to interact |
-| lomavi | to kiss |
+| egimesi | reconciliation |
+| limavi | to consider |
+| lamivi | to interact |
+| lumavi | to kiss |
 | lumi | empathy |
 | ohame | extreme forgiveness |
 | oheme | a lot of forgiveness |
@@ -1005,9 +1005,9 @@
 | olepe | a lot of companionship |
 | olope | a little companionship |
 | olupe | hardly any companionship |
-| liro | romance (love) |
+| lalasi | romance (love) |
 | lilabi | bride, groom |
-| lirovi | to flirt |
+| lalavi | to flirt |
 
 ## Branches of law
 
@@ -1148,12 +1148,12 @@
 | Word | English |
 |---|---|
 | tihi | time, occasion |
-| tahe | event |
+| tuhi | event |
 | taha | destiny, fate |
 | tahi | circumstance |
-| taho | coincidence |
+| tahusi | coincidence |
 | tahu | chance |
-| tehi | phenomenon |
+| tuhisa | phenomenon |
 
 ## Chess
 
@@ -1257,9 +1257,9 @@
 | Word | English |
 |---|---|
 | fika | class |
-| fike | category |
+| fikasi | category |
 | fiki | type, kind |
-| fiko | version |
+| fikisu | version |
 | fiku | sample |
 | fikivi | to classify |
 | fimi | quality |
@@ -1457,9 +1457,9 @@
 
 | Word | English |
 |---|---|
-| file | similarity |
+| filisi | similarity |
 | fili | comparison |
-| filo | contrast |
+| upipriko | contrast |
 | filu | contradiction |
 | fali | corresponding, matching |
 
@@ -1499,7 +1499,7 @@
 | Word | English |
 |---|---|
 | fapi | known |
-| fape | to know (a person or place) |
+| fapivi | to know (a person or place) |
 | ve pote | rusty |
 | ve pano | dusty |
 | ve silu | hybrid, mixed |
@@ -1568,9 +1568,9 @@
 | laka | introduction |
 | laki | context |
 | laku | conclusion |
-| leka | perspective |
+| bosidave | perspective |
 | leke | approach |
-| leki | aspect |
+| lakisu | aspect |
 | leko | focus |
 | lakavi | to introduce |
 
@@ -1963,20 +1963,20 @@
 | Word | English |
 |---|---|
 | maga | passion |
-| mage | pleasure |
+| mego | pleasure |
 | magi | desire |
 | magu | liking, preference |
 | epibo | hunger |
 | esibo | thirst |
-| megi | necessity |
-| megu | nausea |
+| mugi | necessity |
+| bodamesi | nausea |
 | miga | ambition |
-| mige | interest |
+| migu | interest |
 | migi | will |
 | magivi | to desire |
-| magevi | to appreciate |
+| megovi | to appreciate |
 | epiboti | fasting |
-| mago | attraction |
+| mesivela | attraction |
 | magofi | homosexual, gay, lesbian |
 | epabo | extreme hunger, famine |
 | epebo | a lot of hunger |
@@ -2039,17 +2039,17 @@
 
 | Word | English |
 |---|---|
-| mera | hope |
+| mira | hope |
 | emifo | surprise, astonishment |
-| mire | enchantment, charm |
+| mari | enchantment, charm |
 | miri | emotion |
 | erimo | longing, missing someone, nostalgia |
 | mere | worry |
-| meru | regret, remorse |
+| muri | regret, remorse |
 | urimahi | lament |
 | emifovi | to surprise |
-| mirevi | to enchant, to impress |
-| meruvi | to regret |
+| marivi | to enchant, to impress |
+| murivi | to regret |
 | eramo | extreme longing |
 | eremo | a lot of longing |
 | eromo | a little longing |
@@ -2081,20 +2081,20 @@
 | prava | existence |
 | pravi | condition |
 | pravu | extinction |
-| preva | evolution |
+| izebiro | evolution |
 | preve | improvement |
-| previ | transformation |
+| tuvasa | transformation |
 | prevo | worsening |
-| prevu | decay, decline |
+| izobiro | decay, decline |
 | priva | species |
-| prive | breed, race |
+| privasu | breed, race |
 | privi | creature |
-| privo | cell (biology) |
+| birovuso | cell (biology) |
 | privu | gene |
-| previvi | to transform |
-| prova | natural selection |
+| tuvasavi | to transform |
+| birogaxo | natural selection |
 | prove | adaptation |
-| provi | heredity |
+| bolabiro | heredity |
 | provo | mutation |
 | provovi | to mutate |
 
@@ -2199,7 +2199,7 @@
 | namekime | capitalism |
 | nusokime | socialism |
 | botikime | feminism |
-| lapu pa prive | racism |
+| lapu pa privasu | racism |
 | vo bamo | legislation |
 | gra duhe | ocean |
 | pa name | financial |
@@ -2323,19 +2323,19 @@
 | hu ika | unforgettable |
 | ve mere | worried |
 | ve emiho | hurt (emotionally) |
-| ve meru | regretful |
+| ve muri | regretful |
 | ve emifo | surprised |
 | ve erimo | nostalgic, longing |
 | ve maga | in love, passionate |
 | ve emilo | jealous |
 | ve enimo | envious |
 | ve miga | ambitious |
-| ve mige | interested |
+| ve migu | interested |
 | ve masi | good-humored |
-| ve muro | disappointed, frustrated |
+| ve uvimesi | disappointed, frustrated |
 | ve moso | anxious |
-| ve mizo | distressed |
-| ve mazo | impulsive |
+| ve yulemesi | distressed |
+| ve bovamesi | impulsive |
 | ve lome | affectionate |
 | ve obire | relieved |
 | ve omatoli | scared |
@@ -2436,10 +2436,10 @@
 | masi | mood, humor |
 | mesi | feeling |
 | misi | sensation |
-| miso | nuisance, bother |
-| mosi | tension |
+| misisu | nuisance, bother |
+| mososi | tension |
 | moso | anxiety |
-| misovi | to bother |
+| misisuvi | to bother |
 
 ## Fields of knowledge
 
@@ -2464,7 +2464,7 @@
 | kode | specialist, expert |
 | dakobi | student, college student |
 | kodo | beginner |
-| keyubi | layperson |
+| devibito | layperson |
 | kadavi | to philosophize |
 | kunokeyi | robotics |
 | tenikeyi | archaeology |
@@ -2687,12 +2687,12 @@
 | Word | English |
 |---|---|
 | kaya | notion |
-| kayo | foundation, grounds |
+| pudodosu | foundation, grounds |
 | kayu | principle |
-| keya | omniscience |
+| kayisa | omniscience |
 | keye | erudition |
 | kayi | knowing (the act) |
-| keyu | ignorance |
+| kayisu | ignorance |
 
 ## Gases and metals
 
@@ -2763,7 +2763,7 @@
 | lozesa | magic staff |
 | lozedi | portal |
 | lozetu | magical pet, familiar |
-| lanehi | prophecy |
+| texakuho | prophecy |
 | irobi | healer |
 | gerubi | bard |
 | kopisa | scroll |
@@ -2780,12 +2780,12 @@
 | kinavu | lag |
 | gimeprotu | glitch |
 | kunobi | cyborg |
-| lonabi | elf |
+| dofabito | elf |
 | posubi | dwarf (fantasy) |
-| lonuba | orc |
-| lonubu | goblin |
-| lonuri | zombie |
-| lonusu | slime |
+| omabito | orc |
+| omabitosu | goblin |
+| irabito | zombie |
+| pedageba | slime |
 | pogiri | phoenix |
 | kibaba | superhero |
 | ehehe | lol, haha |
@@ -2797,14 +2797,14 @@
 | egi ari | to respawn, to be reborn |
 | ve kuri | legendary |
 | agasu vore | critical hit |
-| lona pruve | unicorn |
+| lezaboti pruve | unicorn |
 | zedibito | alien |
 | tinevade | time travel |
 | efa deba | another world, isekai |
 | amizu kovubito | waifu, husbando, favorite character |
 | fa abipu | best friend |
 | hukobi | voice actor |
-| lonubi | ogre, oni |
+| podubito | ogre, oni |
 | vadekezibi | adventurer |
 
 ## Geometry
@@ -2953,10 +2953,10 @@
 | tevo | truce |
 | tiva | opportunity |
 | obire | relief |
-| tive | change |
+| tuva | change |
 | tivi | situation |
 | teve | challenge |
-| tivo | obstacle |
+| davepudo | obstacle |
 | tivu | crisis |
 | obare | extreme relief |
 | obere | a lot of relief |
@@ -3271,7 +3271,7 @@
 | emiho | hurt (feeling) |
 | emilo | jealousy |
 | enimo | envy |
-| muro | disappointment |
+| uvimesi | disappointment |
 | emaho | extreme hurt |
 | emeho | a lot of hurt |
 | emoho | a little hurt |
@@ -3404,10 +3404,10 @@
 
 | Word | English |
 |---|---|
-| moya | to daydream |
+| mayavi | to daydream |
 | moyo | to look within |
-| moyu | to enter a trance |
-| moyi | to meditate |
+| mayuvi | to enter a trance |
+| mayivi | to meditate |
 | moye | to contemplate |
 
 ## Inner life
@@ -3415,17 +3415,17 @@
 | Word | English |
 |---|---|
 | maza | self-mastery |
-| maze | temperance |
+| izimesi | temperance |
 | mazi | moral choice |
-| mazo | impulse |
-| meza | love of fate, amor fati |
+| bovamesi | impulse |
+| mesidave | love of fate, amor fati |
 | meze | acceptance |
-| mezi | assent |
+| mezesi | assent |
 | mezo | resignation (acceptance) |
-| mezu | inner revolt |
+| pogimesi | inner revolt |
 | miza | impassivity |
 | mizi | affect (feeling) |
-| mizo | disturbance (of the mind) |
+| yulemesi | disturbance (of the mind) |
 | mizu | torment |
 | moza | the good |
 | moze | preferred (Stoicism) |
@@ -3435,8 +3435,8 @@
 | muza | premeditation of adversity |
 | muzi | attention to the present |
 | muzu | examination of conscience |
-| mezivi | to assent |
-| mizova | to disturb |
+| mezevi | to assent |
+| yulemesivi | to disturb |
 
 ## Insects
 
@@ -3491,13 +3491,13 @@
 | bode | bladder |
 | bedubuye | gums (of the mouth) |
 | buga | skeleton |
-| yora | body system |
-| yori | body tissue |
-| yoru | neuron |
+| besudeba | body system |
+| besuvolu | body tissue |
+| bibebiyo | neuron |
 | yura | adrenaline |
-| yure | dopamine |
+| gaxobure | dopamine |
 | yuri | hormone |
-| yuro | serotonin |
+| mesibure | serotonin |
 | yuru | melatonin |
 
 ## Inside the cell
@@ -3505,11 +3505,11 @@
 | Word | English |
 |---|---|
 | yara | cell membrane |
-| yare | cytoplasm |
+| biropilo | cytoplasm |
 | yari | organelle |
 | yiri | cell nucleus |
 | yaru | DNA |
-| yera | genome |
+| birokahe | genome |
 | yere | chromosome |
 
 ## Instruments
@@ -3597,9 +3597,9 @@
 | Word | English |
 |---|---|
 | maya | daydream, reverie |
-| maye | contemplation |
+| moyesi | contemplation |
 | mayi | meditation |
-| mayo | introspection |
+| moyosi | introspection |
 | mayu | trance |
 
 ## Jewels and precious stones
@@ -3657,7 +3657,7 @@
 | hamo | court |
 | himu | judge |
 | home | fine (penalty) |
-| homibi | accuser |
+| boxuhoxibi | accuser |
 | huma | torture |
 | humi | punishment |
 | homa | prison |
@@ -3844,9 +3844,9 @@
 | biru | old age |
 | tabi | stage of life |
 | fiti | age |
-| tabe | adulthood |
-| tabo | adolescence |
-| tebi | generation |
+| tabisa | adulthood |
+| tabisu | adolescence |
+| bolatine | generation |
 
 ## Life of a product
 
@@ -3896,7 +3896,7 @@
 | heribusovi | to tease, to prank |
 | ehevi | to mock, to make fun of |
 | omixovimo | volunteering, volunteer work |
-| lumovi | to spoil (a child), to pamper |
+| lomevi | to spoil (a child), to pamper |
 
 ## Living world
 
@@ -3958,14 +3958,14 @@
 | Word | English |
 |---|---|
 | lasa | married |
-| lase | fiancé, fiancée |
+| vulobito | fiancé, fiancée |
 | lasi | marital status |
-| laso | single, unmarried |
+| unobito | single, unmarried |
 | lasu | widowed, widow, widower |
-| lesa | ancestor |
-| lesi | relative (family) |
+| prolabito | ancestor |
+| bolabi | relative (family) |
 | leso | heir |
-| lesu | descendant |
+| prulobito | descendant |
 
 ## Market and economy
 
@@ -4640,7 +4640,7 @@
 | vusosa | crate |
 | vahoso | jerry can, water jug |
 | visesu | pressure cooker |
-| lefisi | adhesive tape, sticky tape |
+| pivasi | adhesive tape, sticky tape |
 | vulu | coin purse |
 | gruvidu | mortar and pestle |
 | prilesi | basket |
@@ -5056,7 +5056,7 @@
 | utira | wild |
 | utora | a little wild |
 | utura | barely wild |
-| bige | disposition |
+| bibesi | disposition |
 | atatu | extremely mature |
 | atetu | very mature |
 | atitu | mature, maturity |
@@ -6387,14 +6387,14 @@
 | Word | English |
 |---|---|
 | sama | harmony |
-| same | order of things |
+| samisa | order of things |
 | sami | arrangement |
-| samo | disorder |
+| samusu | disorder |
 | samu | chaos |
-| sema | symmetry |
-| semu | asymmetry |
+| sokasase | symmetry |
+| upisoka | asymmetry |
 | simi | pattern, standard |
-| samevi | to put in order |
+| samivi | to put in order |
 
 ## Pairs of actions
 
@@ -6513,11 +6513,11 @@
 | agra | to exaggerate, exaggeration |
 | daza | cupboard, cabinet, closet |
 | irfesu | grease |
-| dazo | shelf |
+| dipodoya | shelf |
 | ukliso | firewood |
 | dazu | drawer |
 | irguri | tobacco |
-| zeru | match (for fire) |
+| pabepogi | match (for fire) |
 | urdadi | ruin |
 | eflihe | car insurance, policy |
 
@@ -6988,28 +6988,28 @@
 | Word | English |
 |---|---|
 | kaza | metaphysics |
-| kaze | ontology |
+| irikeyi | ontology |
 | kazi | epistemology |
-| kazo | phenomenology |
+| bosikeyi | phenomenology |
 | kazu | aesthetics |
-| keza | idealism |
+| bibekime | idealism |
 | keze | rationalism |
 | kuza | school of philosophy |
 | kezo | empiricism |
-| kezu | materialism |
+| pudokime | materialism |
 | kiza | dogmatism |
-| kize | realism |
+| pedikime | realism |
 | kizi | worldview |
-| kizo | skepticism |
+| hikekime | skepticism |
 | kizu | nihilism |
-| koza | asceticism |
+| yidekime | asceticism |
 | koze | Stoicism |
-| kozi | philosophy of life |
+| birokime | philosophy of life |
 | kozo | Epicureanism |
-| kozu | hedonism |
-| kuze | humanism |
+| gemikime | hedonism |
+| bitokime | humanism |
 | kuzi | existentialism |
-| kuzo | absurdism |
+| puzekime | absurdism |
 | kozebi | Stoic |
 | kuzabi | philosopher |
 
@@ -7284,30 +7284,30 @@
 | Word | English |
 |---|---|
 | gava | revolution |
-| gave | development |
+| gavisa | development |
 | gavi | process |
-| gavo | stage, phase |
+| gavisu | stage, phase |
 | gavu | step (of a process) |
-| geva | activity |
+| givisi | activity |
 | geve | operation |
-| gevi | movement |
+| bovisi | movement |
 | gevo | function |
-| gevu | gesture |
+| busohuko | gesture |
 | giva | creation |
-| give | production |
+| givasa | production |
 | givi | act |
-| givo | use |
+| gevosi | use |
 | givu | wear |
-| gova | impact |
+| govosa | impact |
 | gove | influence |
-| govi | effect |
+| govosi | effect |
 | govo | reaction |
-| govu | vestige, trace |
+| tenibise | vestige, trace |
 | guva | mission |
-| guve | campaign |
-| guvo | attempt |
+| guvasa | campaign |
+| guvasu | attempt |
 | guvu | failure, fault |
-| gavevi | to develop |
+| gavisavi | to develop |
 | vohevi | to try out |
 | gevevi | to operate |
 | govovi | to react |
@@ -7316,7 +7316,7 @@
 | govevi | to influence |
 | guvuvi | to malfunction |
 | guvi | goal, target |
-| tivovi | to clog, to obstruct |
+| davepudovi | to clog, to obstruct |
 | potevi | to rust |
 | ga ubiba | to go crazy, to go mad |
 | pilopuzevi | to evaporate |
@@ -7547,7 +7547,7 @@
 | lulu | meeting, date |
 | ufabito | rival |
 | lata | accommodation |
-| late | stay |
+| latati | stay |
 | lati | visit |
 | latu | quick visit |
 
@@ -7580,26 +7580,26 @@
 
 | Word | English |
 |---|---|
-| loni | fantastic creature |
+| lezaproda | fantastic creature |
 | leno | prayer |
 | lenovi | to pray |
-| line | sin |
+| luzohoxi | sin |
 | lana | angel |
-| lane | prophet |
-| lano | demon |
+| texabito | prophet |
+| pogileza | demon |
 | lanu | devil |
-| lena | Bible |
+| luzokahe | Bible |
 | lene | gospel |
-| leni | sermon |
-| lenu | heresy |
+| luzohuko | sermon |
+| upilaze | heresy |
 | lina | theology |
 | lini | religion |
-| lino | doctrine |
+| lazekera | doctrine |
 | linu | sect |
-| lona | fairy |
+| lezaboti | fairy |
 | lone | dragon |
 | lono | vampire |
-| lonu | monster |
+| omaproda | monster |
 | dofara | werewolf |
 | direbi | druid |
 | botiri | mermaid |
@@ -7621,9 +7621,9 @@
 
 | Word | English |
 |---|---|
-| lire | pregnancy |
+| balebife | pregnancy |
 | liri | sex |
-| lirevi | to get pregnant |
+| balebifevi | to get pregnant |
 
 ## Roads and factories
 
@@ -7896,10 +7896,10 @@
 | irbohi | stench |
 | prikovi | to paint (a surface), to color |
 | pruka | spicy |
-| pruko | sour |
+| preke | sour |
 | pruku | bitter |
 | prekuhi | rhyme |
-| pruke | salty |
+| prika | salty |
 
 ## Sewing
 
@@ -8000,7 +8000,7 @@
 | sahi | sign (semiotics) |
 | saho | simulation |
 | sahu | simulacrum |
-| seha | hyperreality |
+| sahusa | hyperreality |
 | siha | fascination |
 | sihi | seduction |
 | sihu | disenchantment |
@@ -8490,9 +8490,9 @@
 | ve miva | bossy |
 | hukoplilgibi | grumpy person, grumpy |
 | ve tonakera | punctual |
-| ve lezisu | superstitious |
-| ve lumovi | spoiled (child) |
-| babobi | hypocrite |
+| ve ahulozi | superstitious |
+| ve lomevi | spoiled (child) |
+| kovubefibi | hypocrite |
 | ve ave | cautious, careful |
 | ve ego | persistent, insistent |
 
@@ -8547,21 +8547,21 @@
 |---|---|
 | leze | pantheon |
 | luzo | god, goddess |
-| lazo | deity |
+| luzosu | deity |
 | lezu | miracle |
-| lezi | faith |
+| ahuluzo | faith |
 | laze | temple, church |
 | leza | spirit, soul |
 | liza | faith community |
-| lize | rite |
+| luzogemi | rite |
 | lizi | the sacred |
-| lizo | altar |
+| luzodoya | altar |
 | lizu | priest, priestess |
 | lozi | witch |
 | loze | magic, witchcraft |
 | lazi | tradition |
 | lozo | amulet |
-| lozu | ancestor (revered) |
+| tenibola | ancestor (revered) |
 | luzi | mourning |
 | lezo | tomb, grave |
 | luzu | ghost |
@@ -8584,7 +8584,7 @@
 | lazeda | monastery, convent |
 | lazeti | mass (religious) |
 | luzohi | mythology |
-| lezisu | superstition |
+| ahulozi | superstition |
 | olixovi | to bless |
 | oxilovi | to curse |
 | logevi | to baptize |
@@ -8594,13 +8594,13 @@
 | Word | English |
 |---|---|
 | baba | higher self |
-| babe | awakened consciousness |
+| babisa | awakened consciousness |
 | babi | the self |
-| babo | persona |
+| kovubefi | persona |
 | babu | inner shadow, Jungian shadow |
-| beba | subject (self) |
+| babisi | subject (self) |
 | bibi | one's neighbor, the other person |
-| bebu | otherness, the Other |
+| epabito | otherness, the Other |
 | bobe | intellect |
 | bibe | mind |
 | bibu | instinct |
@@ -8816,22 +8816,22 @@
 | here | fact |
 | huri | case |
 | hero | rumor |
-| heru | misunderstanding, mistaken belief |
+| hurusu | misunderstanding, mistaken belief |
 | hira | proof |
-| hire | evidence |
+| hirasi | evidence |
 | hiri | argument |
-| hiro | clue |
+| heresu | clue |
 | hiru | guess, hunch |
 | hore | precision |
-| hori | result |
+| itasi | result |
 | horo | slip |
 | hura | revelation |
-| hure | confession |
+| hoxihuko | confession |
 | heri | secret |
-| huro | disguise |
+| herivibe | disguise |
 | huru | fraud |
-| hurovi | to pretend |
-| heruvi | to deceive |
+| kovuvi | to pretend |
+| huruvi | to deceive |
 | hiruvi | to estimate |
 | herobi | gossip (person), gossipy |
 

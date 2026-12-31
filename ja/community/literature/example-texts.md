@@ -167,7 +167,7 @@
 | Mi bavu proyu. | パンが食べたいです。 | I want to eat bread. |
 | Hu mi proxa. | スープはいりません。 | I don't want soup. |
 | Ba gle gori. | 私は音楽が好きです。 | I like music. |
-| Emu lumo. | 助けが必要です。 | I need help. |
+| Emu evisi. | 助けが必要です。 | I need help. |
 | Te ire. | これから眠ります。 | I am going to sleep. |
 | Bi hu gi ada. | 彼はここにいません。 | He is not here. |
 | Vido gi afitu. | 車は新しいです。 | The car is new. |
@@ -240,7 +240,7 @@
 | Abo bavu pi presidi. | 私たちは台所で食べます。 | We eat in the kitchen. |
 | Abo gi abipu. | 私たちは友だちです。 | We are friends. |
 | Abo kre prazo. | 私たちは犬を飼っています。 | We have a dog. |
-| Abo emu lumo. | 私たちには助けが必要です。 | We need help. |
+| Abo emu evisi. | 私たちには助けが必要です。 | We need help. |
 | Bo afli pi dobi. | 彼らは街に住んでいます。 | They live in the city. |
 | Bo kre anisu diso. | 彼らは大きな家を持っています。 | They have a big house. |
 | Botu gi pi dako. | 子どもたちは学校にいます。 | The children are at school. |
@@ -292,7 +292,7 @@
 | Ba gle ode. | 私は運転が好きです。 | I like driving. |
 | Nema gi aneru. | 値段はとても高いです。 | The price is very high. |
 | Name to ita. | お金がなくなりました。 | The money ran out. |
-| Bi to tavo oxiko. | 彼女は問題を解決しました。 | She solved the problem. |
+| Bi to tovo oxiko. | 彼女は問題を解決しました。 | She solved the problem. |
 | Bi to toso gre. | 彼はとても遅れました。 | He took a long time. |
 | To hora uzika. | 間違いを直しました。 | I corrected the mistake. |
 | Ahiru gi akinu. | 真実は単純です。 | The truth is simple. |
@@ -322,7 +322,7 @@
 | Gori gi akiru. | 音楽は美しいです。 | The music is beautiful. |
 | To irka name tizi. | 今日、お金を受け取りました。 | I received money today. |
 | Be ahimu kre epibo. | おなかがすいているでしょう。 | You must be hungry. |
-| Ba fape dave. | 道を知っています。 | I know the way. |
+| Ba fapivi dave. | 道を知っています。 | I know the way. |
 | Bam bise eribovi. | 足が痛いです。 | My foot hurts. |
 | Bi kre nuya pi duha. | 彼女は銀行に口座があります。 | She has a bank account. |
 | Ba ipli vi be eyi. | あなたが戻ってくることを願っています。 | I hope you come back. |
@@ -455,7 +455,7 @@
 | Bi to mare, ko to bri boli. | 彼女は息子を見て、ほほえみました。 | She smiled when she saw her son. |
 | Bi kre ne name, lo hu iri amiru. | 彼はお金をたくさん持っていますが、幸せではありません。 | He has a lot of money, but he is not happy. |
 | Kre ahizu vi bi te adi. | 彼女が来ると確信しています。 | I am certain that she will arrive. |
-| Abo to tavo oxiko pe lumo. | 私たちは助けなしで問題を解決しました。 | We solved the problem without help. |
+| Abo to tovo oxiko pe evisi. | 私たちは助けなしで問題を解決しました。 | We solved the problem without help. |
 | Bi kahevi gori, la bi gorivi goge afemu. | 彼女は音楽を勉強していて、ピアノがとても上手です。 | She studies music and plays the piano very well. |
 | Bam boli mi gimevi gimehi po ba. | 息子は私とチェスをしたがっています。 | My son wants to play chess with me. |
 | Fa aniru boto pa dako gi bam bulo. | 学校でいちばん背の高い男の子は私の弟です。 | The tallest boy in the school is my brother. |
@@ -512,7 +512,7 @@
 |---|---|---|
 | Agisu telu to ilo devideru pi dobi uzita pi eto. | 昨日の夜、大雨が街に洪水を起こしました。 | The heavy rain caused a flood in the city last night. |
 | Ino duni bola to udi diso. | 少なくとも二十の家族が家を失いました。 | At least twenty families lost their homes. |
-| Dobimoba to hona tivi pa deyeti. | 市長は緊急事態を宣言しました。 | The mayor declared a state of emergency. |
+| Dobimoba to hukovi tivi pa deyeti. | 市長は緊急事態を宣言しました。 | The mayor declared a state of emergency. |
 | Vefe to deyesavi une bito la uno prazo. | 消防士たちは三人と一匹の犬を救助しました。 | The firefighters rescued three people and a dog. |
 | Ale vepi, num to ira. | 警察によると、死者はいません。 | According to the police, nobody died. |
 | Pilo to agi izo tizi pi tone. | 今朝、水が引き始めました。 | The water began to go down this morning. |
@@ -646,10 +646,10 @@
 | Nis aipa abu, efa hu aipa. | 私たちしだいのものもあれば、そうでないものもあります。 | Some things depend on us, others do not. |
 | Hari, mazo la magi aipa abu. | 意見、衝動、欲望は私たちしだいです。 | Opinion, impulse and desire depend on us. |
 | Besu, liha la anipu hu aipa. | 体、名声、富はそうではありません。 | The body, fame and wealth do not. |
-| Tahe hu gi afimu, la hu gi umifa. | できごとは良くも悪くもありません。 | An event is not good, and it is not bad. |
-| Himi opi di mizova bito. | それについての判断が人の心を乱します。 | The judgment about it disturbs the person. |
+| Tuhi hu gi afimu, la hu gi umifa. | できごとは良くも悪くもありません。 | An event is not good, and it is not bad. |
+| Himi opi di yulemesivi bito. | それについての判断が人の心を乱します。 | The judgment about it disturbs the person. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | 賢い人は起こることを望みます。望むことが起こるのを待ちません。 | The wise person wants what happens. She does not wait for what she wants. |
-| Da gi meza. | これが運命への愛です。 | This is the love of fate. |
+| Da gi mesidave. | これが運命への愛です。 | This is the love of fate. |
 | Pi tone, bi bibesekivi uvima pa ote. | 朝、彼女は一日の困難を想像します。 | In the morning, she imagines the difficulties of the day. |
 | Pi eto, bi gekovi ke vi bi to avu. | 夜、彼女は自分のしたことを見直します。 | At night, she examines what she did. |
 | Oribo hu gi mozu: di gi nasu pa dari. | 死は悪ではありません：自然の一部です。 | Death is not an evil: it is part of nature. |
@@ -672,16 +672,16 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Ku nis iri, la hu prozu? | なぜ何かがあって、無ではないのでしょうか？ | Why does something exist, and not nothing? |
+| Ku nis iri, la hu unudeba? | なぜ何かがあって、無ではないのでしょうか？ | Why does something exist, and not nothing? |
 | Prazi gi ke? | 存在とは何ですか？ | What is being? |
 | Nas go, lo nis ge. | すべては変わりますが、何かは残ります。 | Everything changes, but something remains. |
-| Prulo gi dire pi prezu. Dire gi prulo pi preza. | 種は可能性としての木です。木は現実になった種です。 | The seed is a potential tree. The tree is an actual seed. |
+| Prulo gi dire pi prazisu. Dire gi prulo pi prazisa. | 種は可能性としての木です。木は現実になった種です。 | The seed is a potential tree. The tree is an actual seed. |
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 | What is above matches what is below. |
 | Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 | The macrocosm and the microcosm have the same rhythm. |
 | Nas prekuyulevi, nus gi ve iga. | すべては震え、止まっているものはありません。 | Everything vibrates, nothing stands still. |
 | Na daroyule kre edadave la eyidave. | どの潮にも、満ち引きがあります。 | Every tide has its flow and its ebb. |
 | Sekikuho hu gi visi. | 記号は物そのものではありません。 | The symbol is not the thing. |
-| Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 | Those who know their own shadow know themselves. |
+| Ka fapivi babu pa ibi fapivi ibi. | 自分の影を知る人は、自分を知っています。 | Those who know their own shadow know themselves. |
 
 ## 診察室で · Pi Beridumo
 
@@ -732,7 +732,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Bu ize: himu asi. | みんなが立ちます：裁判官が入ります。 | Everyone stands up: the judge comes in. |
-| Hiba homi himibi alu huye. | 検察官は被告を資金洗浄で起訴します。 | The prosecutor accuses the defendant of money laundering. |
+| Hiba boxuhoxivi himibi alu huye. | 検察官は被告を資金洗浄で起訴します。 | The prosecutor accuses the defendant of money laundering. |
 | Bamobi ova himibi: nu hira iri. | 弁護士は被告を守ります：証拠がないからです。 | The lawyer defends the defendant: there is no proof. |
 | Hoxo hivavi eho. | 証人は真実を話すと誓います。 | The witness swears to tell the truth. |
 | Akebi ako kasi. | 鑑定人が書類を説明します。 | The expert explains the document. |
@@ -754,7 +754,7 @@
 | Ti, kanekoni gevovi. | 今、プログラムは動きます。 | Now, the program works. |
 | Ba avu uno afaluse. | 私はバックアップをとります。 | I make a backup. |
 | Kemoti: kli, kana givavi ke. | 注意：人工知能は、ときどき話を作り出します。 | Attention: sometimes, artificial intelligence makes things up. |
-| Alu da, ba kla gekovi hori. | だから、私はいつも結果を確かめます。 | Because of this, I always check the result. |
+| Alu da, ba kla gekovi itasi. | だから、私はいつも結果を確かめます。 | Because of this, I always check the result. |
 
 ## デジタルの安全 · Kixi
 
@@ -780,12 +780,12 @@
 | Hifu zare hu odi pa di. | 光さえもそこから逃げられません。 | Not even light escapes it. |
 | Dara ane. | 宇宙は大きくなっています。 | The universe is growing. |
 
-## 細胞 · Privo
+## 細胞 · Birovuso
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Na privi kre privo. | どの生き物にも細胞があります。 | Every creature has cells. |
-| Yara efli privo. | 細胞膜は細胞を守ります。 | The cell membrane protects the cell. |
+| Na privi kre birovuso. | どの生き物にも細胞があります。 | Every creature has cells. |
+| Yara efli birovuso. | 細胞膜は細胞を守ります。 | The cell membrane protects the cell. |
 | Yiri irko yaru. | 細胞核はDNAをしまっています。 | The nucleus of the cell keeps the DNA. |
 | Yaru gi kipu pu besu. | DNAは体への指示です。 | DNA is an instruction for the body. |
 | Provo go kipu. | 突然変異は指示を変えます。 | A mutation changes the instruction. |
@@ -799,7 +799,7 @@
 | Kiyu kre uno uziha. | 科学者は疑問を持っています。 | The scientist has a doubt. |
 | Bi adru kiru. | 彼は仮説を立てます。 | He creates a hypothesis. |
 | Bi avu kiyosi, la isivi nas. | 彼は実験をして、すべてを測ります。 | He does an experiment, and measures everything. |
-| Li hori gi efa, bi go kiru, hu hori. | 結果が違えば、結果ではなく仮説を変えます。 | If the result is different, he changes the hypothesis, not the result. |
+| Li itasi gi efa, bi go kiru, hu itasi. | 結果が違えば、結果ではなく仮説を変えます。 | If the result is different, he changes the hypothesis, not the result. |
 | Kira hu gi hiru: di kre hire. | 理論は推測ではありません：証拠があります。 | A theory is not a guess: it has evidence. |
 | Uni la uni gi una, pi tri zido. | どの惑星でも、二足す二は四です。 | Two and two are four, on any planet. |
 
@@ -849,7 +849,7 @@
 | Uno geye kre une gihi, lu fe. | 和音には三つ以上の音があります。 | A chord has three notes, or more. |
 | Sa gihi uno su gihi une, gayi gi gayisa une. | ドからミまでの音程は長三度です。 | From C to E, the interval is a major third. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | ドからソまでの音程は完全五度です。 | From C to G, the interval is a perfect fifth. |
-| Giya adru mosi, la giyi tavo. | 属音が緊張を生み、主音がそれを解決します。 | The dominant creates tension, and the tonic resolves it. |
+| Giya adru mososi, la giyi tovo. | 属音が緊張を生み、主音がそれを解決します。 | The dominant creates tension, and the tonic resolves it. |
 | Usopreku hu gi uno uzika: di emo dave. | 不協和音は間違いではありません：道を求めているのです。 | Dissonance is not a mistake: it asks for a path. |
 | Guyu aiha diso, la asu efa desi. | 偽終止は家を約束して、別のドアを開けます。 | The deceptive cadence promises home, and opens another door. |
 
@@ -942,7 +942,7 @@
 | Praya prifo, po gro pa pranepule. | 少しのオリーブオイルで肉をいためます。 | Fry the meat, with a little olive oil. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | ご飯はもう炊けましたが、肉はまだ生です。 | The rice is already cooked, but the meat is still raw. |
 | Nuku pa prafe gi hu ine. | 塩ひとつまみで十分です。 | A pinch of salt is enough. |
-| Proxa gi pruko: emu promu. | スープがすっぱいです：砂糖が必要です。 | The soup is sour: it needs sugar. |
+| Proxa gi preke: emu promu. | スープがすっぱいです：砂糖が必要です。 | The soup is sour: it needs sugar. |
 
 ## マテ茶 · Prukusi
 

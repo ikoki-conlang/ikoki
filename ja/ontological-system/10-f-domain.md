@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · [Português](../../pt/ontological-system/10-f-domain.md) · [Español](../../es/ontological-system/10-f-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -52,7 +52,9 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *fape* 知っている（人・場所を） | *fapi* 知られている |  |  |
+| **A** |  |  | *fapi* 知られている、有名な |  |  |
+
+**もっと長い単語：** *fapivi* 知っている（人・場所を）。
 
 ## F-T：年齢
 
@@ -68,9 +70,9 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *fika* クラス | *fike* カテゴリー | *fiki* 種類 | *fiko* 型 | *fiku* 見本 |
+| **I** | *fika* クラス、級 |  | *fiki* 種類 |  | *fiku* 見本 |
 
-**もっと長い単語：** *fikivi* 分類する。
+**もっと長い単語：** *fikasi* カテゴリー、*fikisu* 型、バージョン、*fikivi* 分類する。
 
 ## F-M：質
 
@@ -115,7 +117,9 @@ _バージョン0.071a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  |  | *fali* 対応する |  |  |
-| **I** |  | *file* 類似 | *fili* 比較 | *filo* 対照 | *filu* 矛盾 |
+| **I** |  |  | *fili* 比較 |  | *filu* 矛盾 |
+
+**もっと長い単語：** *filisi* 類似。
 
 ## F-Y：参照
 

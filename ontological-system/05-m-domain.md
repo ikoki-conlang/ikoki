@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Feeling and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *mimi* way of thinking |  |  |
+| **I** |  |  | *mimi* way of thinking |  | *mimu* to smile |
 
 ## M-G: Desires
 
@@ -84,11 +84,12 @@ Feeling and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maga* passion | *mage* pleasure | *magi* desire | *mago* attraction | *magu* liking |
-| **E** |  |  | *megi* necessity |  | *megu* nausea |
-| **I** | *miga* ambition | *mige* interest | *migi* will |  |  |
+| **A** | *maga* passion |  | *magi* desire |  | *magu* liking, preference |
+| **E** |  |  |  | *mego* pleasure |  |
+| **I** | *miga* ambition |  | *migi* will |  | *migu* interest |
+| **U** |  |  | *mugi* necessity |  |  |
 
-**Longer words:** *epiboti* fasting, *magevi* to appreciate, *magivi* to desire, *magofi* homosexual, *migivi* to feel like.
+**Longer words:** *epiboti* fasting, *magivi* to desire, *magofi* homosexual, *megovi* to appreciate, *migivi* to feel like.
 
 ## M-V: Power and will
 
@@ -110,12 +111,12 @@ Feeling and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *mare* to smile |  |  |  |
-| **E** | *mera* hope | *mere* worry |  |  | *meru* regret |
-| **I** |  | *mire* enchantment | *miri* emotion |  |  |
-| **U** |  |  |  | *muro* disappointment | *muru* loneliness |
+| **A** |  |  | *mari* enchantment, charm |  |  |
+| **E** |  | *mere* worry |  |  |  |
+| **I** | *mira* hope |  | *miri* emotion |  |  |
+| **U** |  |  | *muri* regret, remorse |  | *muru* loneliness |
 
-**Longer words:** *egibe* to worry, *emifovi* to surprise, *erimori* rosemary, *meruvi* to regret, *mirevi* to enchant.
+**Longer words:** *egibe* to worry, *emifovi* to surprise, *erimori* rosemary, *marivi* to enchant, to impress, *murivi* to regret.
 
 ## M-S: Feelings
 
@@ -123,12 +124,12 @@ Feeling and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *masi* mood |  |  |
+| **A** |  |  | *masi* mood, humor |  |  |
 | **E** |  |  | *mesi* feeling |  |  |
-| **I** |  |  | *misi* sensation | *miso* nuisance | *misu* to suffer |
-| **O** |  |  | *mosi* tension | *moso* anxiety |  |
+| **I** |  |  | *misi* sensation |  | *misu* to suffer |
+| **O** |  |  |  | *moso* anxiety |  |
 
-**Longer words:** *mesidovu* relationship, *mesigori* Romanticism, *mesikezi* drama, *mesikime* intuition, *mesiseki* emoji, emote, *mesisodi* exclamation mark, exclamation point, *misovi* to bother.
+**Longer words:** *mesibure* serotonin, *mesidave* love of fate, amor fati, *mesidovu* relationship, *mesigori* Romanticism, *mesikezi* drama, *mesikime* intuition, *mesiseki* emoji, emote, *mesisodi* exclamation mark, exclamation point, *mesivela* attraction, *mesivi* to express, *misisu* nuisance, bother, *misisuvi* to bother, *mososi* tension.
 
 ## M-D: Offices and territories
 
@@ -161,8 +162,10 @@ Feeling and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maya* daydream | *maye* contemplation | *mayi* meditation | *mayo* introspection | *mayu* trance |
-| **O** | *moya* to daydream | *moye* to contemplate | *moyi* to meditate | *moyo* to look within | *moyu* to enter a trance |
+| **A** | *maya* daydream, reverie |  | *mayi* meditation |  | *mayu* trance |
+| **O** |  | *moye* to contemplate |  | *moyo* to look within |  |
+
+**Longer words:** *mayavi* to daydream, *mayivi* to meditate, *mayuvi* to enter a trance, *moyesi* contemplation, *moyosi* introspection.
 
 ## M-Z: Virtue
 
@@ -170,13 +173,13 @@ Feeling and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maza* self-mastery | *maze* temperance | *mazi* moral choice | *mazo* impulse |  |
-| **E** | *meza* love of fate | *meze* acceptance | *mezi* assent | *mezo* resignation | *mezu* inner revolt |
-| **I** | *miza* impassivity |  | *mizi* affect | *mizo* disturbance | *mizu* torment |
-| **O** | *moza* the good | *moze* preferred | *mozi* indifferent | *mozo* dispreferred | *mozu* the evil |
+| **A** | *maza* self-mastery |  | *mazi* moral choice |  |  |
+| **E** |  | *meze* acceptance |  | *mezo* resignation (acceptance) |  |
+| **I** | *miza* impassivity |  | *mizi* affect (feeling) |  | *mizu* torment |
+| **O** | *moza* the good | *moze* preferred (Stoicism) | *mozi* indifferent (Stoicism) | *mozo* dispreferred (Stoicism) | *mozu* evil, the evil |
 | **U** | *muza* premeditation of adversity |  | *muzi* attention to the present |  | *muzu* examination of conscience |
 
-**Longer words:** *mezivi* to assent, *mizova* to disturb, *mizuvi* to torture.
+**Longer words:** *mezesi* assent, *mezevi* to assent, *mizuvi* to torture.
 
 ## Opposites with M
 

@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.071a. Public domain (CC0).
+Version 0.072a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -133,7 +133,7 @@ These are the rules of the language as it is today, with every word family. It i
 - QUALITY AND NOUN ARE THE SAME WORD: *amiru* is happy and happiness, *uzama* is hatred, *abipu* is friendly and friend. The sentence shows which one it is: *ba gi amiru*, I am happy; *ba kre umila*, I am afraid; *amiru pa bota*, the girl's joy.
 - It is a noun after *kre*, a preposition, a number or a quantity, and when it opens the sentence. It is a quality after *gi, ge* and *ga*, and before another noun.
 - Some pairs are only nouns, without degree: *opizo* peace, *ozipo* war; *otixo* victory, *oxito* defeat; *okixo* solution, *oxiko* problem.
-- When the noun is in the mold, the short word of the family is the action: *mare* to smile, *tavo* to solve, *toso* to take long, *hora* to correct, *lepu* to betray, *misu* to suffer, *homi* to accuse.
+- When the noun is in the mold, the short word of the family is the action: *mimu* to smile, *tovo* to solve, *toso* to take long, *hara* to correct, *bafovasovi* to betray, *misu* to suffer, *boxuhoxivi* to accuse.
 - Rows that go from light to dark, from hot to cold or from big to small stay in four letters: there, the last vowel is a scale, not an opposite.
 
 #### The pairs
@@ -211,6 +211,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Family and ages are the exception: they mix the teams because they follow a key of their own, where each vowel already says who it is: *bala* grandmother, *balo* grandfather, *bata* elderly woman, *bato* elderly man.
 - Numbers and measures are the other exception: in them the last vowel is the ruler, from largest to smallest, and that is why the teams mix. *nisa* kilometer, *nise* meter, *niso* centimeter, *nisu* millimeter; *nera* greater than, *neri* equal to, *neru* less than. The same in the words of the axes: *zase* what rises, *zaso* what falls.
 - Colors and climate are also a table with a ruler, and that is why they mix the teams: in colors, the first vowel is the group and the last goes from light to dark; in climate, the first goes from hot to cold and the last is the role.
+- Five-degree scales also stay outside: when the whole row is one idea in degrees, the last vowel is the ruler. That is the case of the Stoic values, *moza* to *mozu*, and of the degrees of the sign, *saha* to *sahu*. Outside these tables, every four-letter word that mixes the teams is a brick.
 - TWIN SOUNDS. Two words of the same subject cannot differ only by a sound that is almost the same: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Car is *vido*, so bus cannot be *vedo*: it is *mabovido*, the people's car. The exceptions are degrees of the same idea, the key of family and ages, numbers, the notes and lengths of music, and the grammar words of two and three letters. The rule holds for every new word; the old ones change subject by subject.
 - THE ORDER. The end says what the thing is, the beginning says which one: *direvavo*, tree + tool, is the ax; *pasovido*, metal + car, is the train. Change the order and you change the thing.
 - CHOOSE THE FEATURE THAT SETS IT APART. Of all that describes the thing, keep what best separates it from its likes. An ax and a knife both cut; only the ax goes with trees.
@@ -434,7 +435,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 - One English word can hide several ideas. Here each idea has its own word:
   must: *me* commitment (*be me kahevi*, you must study), *ahimu* supposition (*be ahimu kre epibo*, you must be hungry). To owe money is *numuvi* (*ba numuvi name*).
-  to know: *ake* a fact or a skill, *fape* a person or a place.
+  to know: *ake* a fact or a skill, *fapivi* a person or a place.
   to win, to earn, to get: *ifu* to win, *irka* to receive a present, *namivi* by working. To gain weight is *ane* to increase.
   to wait and to hope: *ogi* to wait, *ipli* to hope.
   to hurt: *irba* is to injure, *eribovi* is to ache.
@@ -489,11 +490,11 @@ These are the rules of the language as it is today, with every word family. It i
 
 - T is time: the hour, the climate and what happens.
 - Climate (T-D) is a table: the first vowel is the temperature, from very hot (A) to cold (U); the last one says what it is: A strong event, E mild event, I quality, O state, U season. *tadu* spring (season), *todu* autumn. The bricks stay outside the key: *tide* summer, *tedu* winter, *toda* cloud, *tudo* snow.
-- **T-B**, ages, time + person. A the stage of life, E the generation. A: *tabe* adulthood, *tabi* stage of life, *tabo* adolescence. E: *tebi* generation.
+- **T-B**, ages, time + person. A: *tabi* stage of life.
 - **T-D**, climate and seasons, time + place. A: *tada* hurricane, *tade* storm, *tado* drought, *tadu* spring (season). E: *teda* heat wave, *tede* sultry heat, *tedo* frost, *tedu* winter. I: *tida* gale, *tide* summer, *tidi* climate, *tido* clear sky, *tidu* season. O: *toda* cloud, *tode* fog, *todo* breeze, *todu* autumn. U: *tuda* blizzard, *tudo* snow.
 - **T-F**, when, time + comparison. I: *tifa* in the future, *tifi* currently, *tifu* formerly.
 - **T-G**, the life of a product, time + rhythm. A: *taga* launch, *tagi* functioning, *tagu* decommissioning.
-- **T-H**, how things happen, time + speech. A from destiny to chance, E the phenomenon, I the occasion. A: *taha* destiny, *tahe* event, *tahi* circumstance, *taho* coincidence, *tahu* chance. E: *tehi* phenomenon. I: *tihi* time.
+- **T-H**, how things happen, time + speech. A: *taha* destiny, *tahi* circumstance, *tahu* chance. I: *tihi* time. U: *tuhi* event.
 - **T-K**, forecast and study, time + knowledge. A: *taka* forecast.
 - **T-L**, wind, rain and lightning, time + connection. A: *tala* tornado. E: *telu* rain. I: *tili* thunder, *tilo* wind. O: *toli* lightning.
 - **T-M**, now and the afternoon, time + feeling: the hour being lived. I: *timu* present (time). U: *tuma* afternoon.
@@ -501,7 +502,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **T-P**, deadline and speed, time + matter: time measured in what is done. A: *tapu* deadline. U: *tupa* speed.
 - **T-R**, the cycle of nature, time + life. A: *tara* predator, *tari* food chain, *taru* decomposer. E: *tere* ecosystem, *tero* pollution.
 - **T-S**, deadlines and speed, time + form. A: *tasa* cycle, *tasi* period. E: *tese* agenda, *teso* shift. I: *tisa* premiere, *tisi* duration. O: *toso* to take long.
-- **T-V**, events, time + doing. A to solve, E challenge and relief, I the situation, from what opens the way to what closes it. A: *tavo* to solve. E: *teve* challenge, *tevo* truce. I: *tiva* opportunity, *tive* change, *tivi* situation, *tivo* obstacle, *tivu* crisis.
+- **T-V**, events, time + doing. E: *teve* challenge, *tevo* truce. I: *tiva* opportunity, *tivi* situation, *tivu* crisis. O: *tovo* to solve. U: *tuva* change.
 - **T-Z**, luck and permanence, time + height. A: *taza* prosperity, *tazi* fortune, *tazu* adversity. E: *tezo* impermanence. I: *tizi* today. U: *tuza* morning.
 - **T-T**, clocks, time + time. A: *tata* tower clock, *tate* clock, *tatu* wristwatch. E: *tete* pendulum.
 - **T-X**, the future, time + side. E: *texa* future.
@@ -514,7 +515,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **K-D**, studies, knowledge + place. A: *kada* philosophy, *kadi* school subject, *kadu* chemistry. E: *kede* medicine, *kedo* geography. I: *kida* doctorate, *kidi* undergraduate degree, *kidu* elementary school. O: *kode* specialist, *kodo* beginner. U: *kuda* top grade, *kudi* grade (school), *kudu* failing (at school).
 - **K-F**, brands and names, knowledge + comparison. A: *kafa* emblem, *kafi* trademark. E: *kefe* table (chart), *kefo* processor. O: *kofe* prototype, *kofo* signature.
 - **K-G**, publications, knowledge + rhythm. A: *kaga* collection, *kagi* publication, *kagu* draft. E: *kege* editor, *kego* proofreader. I: *kiga* report, *kigi* account, *kigu* headline. O: *koge* soap opera, *kogo* short story. U: *kuga* script, *kugi* plot, *kugu* synopsis.
-- **K-H**, writing, knowledge + speech. A: *kaha* novel, *kahe* book, *kahi* poem, *kahu* verse. E: *kehe* newspaper, *keho* magazine, *kehu* letter (character). I: *kiha* blackboard, *kihe* language, *kihi* chalk, *kiho* pencil, *kihu* pencil sharpener. O: *koha* news, *kohi* name. U: *kuha* alphabet, *kuho* word.
+- **K-H**, writing, knowledge + speech. A: *kaha* novel, *kahe* book, *kahi* poem, *kahu* verse. E: *kehe* newspaper, *keho* magazine, *kehu* letter (character). I: *kiha* blackboard, *kihe* language, *kihi* chalk, *kihu* pencil sharpener. O: *koha* news, *kohi* name. U: *kuha* alphabet, *kuho* word.
 - **K-K**, programming, knowledge + knowledge. A: *kaka* framework, *kaki* software, *kaku* line of code. E: *keke* spreadsheet, *keko* byte. I: *kika* algorithm, *kiki* command (computing), *kiku* constant (code). O: *koke* freeze (computing), *koko* system alert. U: *kuka* requirement, *kuke* pen, *kuki* compilation, *kuku* final release.
 - **K-L**, the digital world, knowledge + connection. A: *kali* connection, *kalo* telephone. I: *kila* installation, *kili* settings, *kilu* uninstallation. O: *kole* platform. U: *kuli* audio, *kulu* recording.
 - **K-M**, the mind, knowledge + will. A: *kama* enlightenment, *kami* comprehension, *kamu* meaning. E: *keme* logic, *kemo* to notice. I: *kima* to think, *kime* idea, *kimu* thought. O: *kome* fantasy, *komo* to dream, *komu* dream. U: *kuma* translation, *kumi* unconscious.
@@ -525,8 +526,8 @@ These are the rules of the language as it is today, with every word family. It i
 - **K-T**, artificial intelligence, knowledge + time. A: *kata* superintelligence, *kati* machine learning, *katu* parameter. I: *kiti* degree of curiosity, *kitu* AI hallucination. U: *kuta* autonomous system, *kuti* automation, *kutu* manual task.
 - **K-V**, arts and culture, knowledge + doing. A: *kava* masterpiece, *kavi* art, *kavu* artist. I: *kiva* cultural heritage, *kivi* culture, *kivu* handicraft. O: *kovu* theater. U: *kuvi* technique, *kuvu* technician.
 - **K-X**, screen and security, knowledge + side. A: *kaxa* full screen, *kaxi* interface, *kaxu* icon. E: *kexo* click. I: *kixa* encryption, *kixi* digital security, *kixu* system intrusion. O: *koxe* Trojan horse (malware), *koxo* online scam. U: *kuxa* data cloud, *kuxi* digital storage, *kuxu* flash drive.
-- **K-Y**, knowledge and science, knowledge + depth. A: *kaya* notion, *kayi* knowing (the act), *kayo* foundation, *kayu* principle. E: *keya* omniscience, *keye* erudition, *keyi* science, *keyu* ignorance. I: *kiya* scientific discovery, *kiyo* research, *kiyu* scientist. O: *koyo* edition. U: *kuya* analysis.
-- **K-Z**, philosophy, knowledge + height. A: *kaza* metaphysics, *kaze* ontology, *kazi* epistemology, *kazo* phenomenology, *kazu* aesthetics. E: *keza* idealism, *keze* rationalism, *kezi* story, *kezo* empiricism, *kezu* materialism. I: *kiza* dogmatism, *kize* realism, *kizi* worldview, *kizo* skepticism, *kizu* nihilism. O: *koza* asceticism, *koze* Stoicism, *kozi* philosophy of life, *kozo* Epicureanism, *kozu* hedonism. U: *kuza* school of philosophy, *kuze* humanism, *kuzi* existentialism, *kuzo* absurdism.
+- **K-Y**, knowledge and science, knowledge + depth. A: *kaya* notion, *kayi* knowing (the act), *kayu* principle. E: *keye* erudition, *keyi* science. I: *kiya* scientific discovery, *kiyo* research, *kiyu* scientist. O: *koyo* edition. U: *kuya* analysis.
+- **K-Z**, philosophy, knowledge + height. A: *kaza* metaphysics, *kazi* epistemology, *kazu* aesthetics. E: *keze* rationalism, *kezi* story, *kezo* empiricism. I: *kiza* dogmatism, *kizi* worldview, *kizu* nihilism. O: *koze* Stoicism, *kozo* Epicureanism. U: *kuza* school of philosophy, *kuzi* existentialism.
 
 ### B, the person
 
@@ -535,7 +536,7 @@ These are the rules of the language as it is today, with every word family. It i
 - What does not fit the key gains a syllable: *boxuse* thumb, *bifedi* navel, *basadi* groin.
 - THE KEY TO THE FAMILY. The first vowel goes down the generations: *bala* grandmother, *bale* mother, *bila* sister, *buba* daughter, *bula* granddaughter. The last one says who it is: A woman, I the general name, O man; E and U are the woman and the man who join the family or come one degree away: *bele* stepmother, *belo* stepfather, *befe* great-grandmother, *bulu* great-grandson. The bricks stay outside the key: *belu* father, *bulo* brother, *boli* son, *bola* family.
 - THE ROW TEST: if someone who knows three of the words cannot guess the fourth, it is not a row.
-- **B-B**, the self, person + person. A: *baba* higher self, *babe* awakened consciousness, *babi* the self, *babo* persona, *babu* inner shadow. E: *beba* subject (self), *bebe* to chew, *bebi* nose, *bebu* otherness. I: *biba* to scream, *bibe* mind, *bibi* one's neighbor, *bibu* instinct. O: *bobe* intellect. U: *buba* daughter.
+- **B-B**, the self, person + person. A: *baba* higher self, *babi* the self, *babu* inner shadow. E: *bebe* to chew, *bebi* nose. I: *biba* to scream, *bibe* mind, *bibi* one's neighbor, *bibu* instinct. O: *bobe* intellect. U: *buba* daughter.
 - **B-D**, the body from inside, person + place. A: *bada* skull, *bade* heart, *badi* tongue, *bado* throat. E: *bede* brain, *bedo* rib, *bedu* tooth. I: *bida* uterus, *bidi* organ (of the body), *bidu* intestine. O: *boda* stomach, *bode* bladder, *bodo* gland. U: *budu* kidney.
 - **B-F**, the face and the back, person + comparison: what tells one person from another. A: *bafa* forehead, *bafo* back, *bafu* chin. E: *befe* great-grandmother, *befi* face, *befo* cheek. I: *bifa* nape, *bife* belly, *bifu* buttock. O: *bofe* eyebrow, *bofu* shoulder.
 - **B-H**, sounds and actions of the mouth and hand, person + speech. A: *baha* to sneeze, *bahi* to cough, *bahu* to sigh. E: *beha* disease, *behe* to whistle, *behi* to sing, *beho* to moan. I: *biha* to bite, *bihe* ear, *bihi* to swallow, *bihu* to lick. O: *bohe* to pinch, *boho* to tickle, *bohu* arm. U: *buha* to gulp down, *buhi* to drink, *buhu* to sip.
@@ -551,22 +552,22 @@ These are the rules of the language as it is today, with every word family. It i
 - **B-Y**, layers and fluids, person + depth. A: *baya* tear (from crying), *bayi* bodily fluid, *bayo* bone, *bayu* saliva. E: *beya* blood, *beye* vein, *beyo* urine. I: *biya* breast milk, *biyi* degree of friendliness, *biyo* nerve, *biyu* feces. O: *boye* to cry, *boyi* muscle, *boyo* to sweat. U: *buya* fat (substance), *buye* skin, *buyu* to drool.
 - **B-Z**, movement in air and water, person + height. A: *baza* to hurl, *bazi* to throw, *bazu* to let go of. E: *beze* to glide, *bezo* to land. I: *bizi* to swim, *bizo* neck, *bizu* to dive. O: *bozo* to spill. U: *buza* to toss up.
 - **B-P**, animal parts, person + matter. A: *bape* wing, *bapi* snout, *bapu* beak. E: *bepe* hump, *bepo* scale (of an animal). I: *bipu* claw. O: *bopa* horn, *bope* mane. U: *bupo* tail.
-- **B-G**, small parts of the body, person + rhythm. A: *baga* eyelid, *bagi* nostril, *bagu* lip. E: *bege* fist, *bego* palm of the hand, *begu* lung. I: *biga* ankle, *bige* disposition, *bigi* temperament, *bigu* nail. O: *boge* calf of the leg, *bogo* heel. U: *buga* skeleton, *buge* spine, *bugi* collarbone, *bugu* thigh.
+- **B-G**, small parts of the body, person + rhythm. A: *baga* eyelid, *bagi* nostril, *bagu* lip. E: *bege* fist, *bego* palm of the hand, *begu* lung. I: *biga* ankle, *bigi* temperament, *bigu* nail. O: *boge* calf of the leg, *bogo* heel. U: *buga* skeleton, *buge* spine, *bugi* collarbone, *bugu* thigh.
 
 ### M, will
 
 - M is will: feeling, power and government.
 - **M-B**, government, will + person. A: *maba* party (political), *mabi* sovereignty, *mabo* people (nation). E: *mebe* cabinet (government), *mebo* council. I: *miba* empire, *mibe* government, *mibi* republic, *mibu* association. O: *moba* ruler, *mobe* alliance, *mobo* labor union. U: *mubi* participation, *mubu* citizen.
 - **M-D**, offices and territories, will + place. A: *mada* president, *madi* public office, *madu* city councilor. E: *mede* congressman, *medo* candidate. I: *mida* emperor, *midi* noble, *midu* servant. O: *mode* diplomat, *modo* messenger. U: *muda* kingdom, *mudi* region, *mudu* district.
-- **M-G**, desires, will + rhythm. A desire, E what the body asks for, I the will. A: *maga* passion, *mage* pleasure, *magi* desire, *mago* attraction, *magu* liking. E: *megi* necessity, *megu* nausea. I: *miga* ambition, *mige* interest, *migi* will.
+- **M-G**, desires, will + rhythm. A: *maga* passion, *magi* desire, *magu* liking. E: *mego* pleasure. I: *miga* ambition, *migi* will, *migu* interest. U: *mugi* necessity.
 - **M-K**, rules and management, will + knowledge. A: *maka* decree, *maki* regulations, *maku* criterion. E: *meke* approval, *meko* suspension. I: *mika* leadership, *miki* administration, *miku* subordination. U: *muki* coordination.
 - **M-L**, regimes, will + connection. A: *mala* democracy, *mali* political regime, *malu* dictatorship. E: *mele* autonomy, *melo* dependence. I: *mila* independence, *mili* strike. U: *mula* rebellion, *muli* protest.
-- **M-R**, emotions, will + life. A to smile, E from future to past, I emotion, U the pain that comes from others. A: *mare* to smile. E: *mera* hope, *mere* worry, *meru* regret. I: *mire* enchantment, *miri* emotion. U: *muro* disappointment, *muru* loneliness.
-- **M-S**, feelings, will + form. A mood, E feeling, I sensation, O tension. A: *masi* mood. E: *mesi* feeling. I: *misi* sensation, *miso* nuisance, *misu* to suffer. O: *mosi* tension, *moso* anxiety.
+- **M-R**, emotions, will + life. A: *mari* enchantment. E: *mere* worry. I: *mira* hope, *miri* emotion. U: *muri* regret, *muru* loneliness.
+- **M-S**, feelings, will + form. A: *masi* mood. E: *mesi* feeling. I: *misi* sensation, *misu* to suffer. O: *moso* anxiety.
 - **M-T**, term of office, will + time. A from reelection to resignation, I socializing. A: *mata* reelection, *mati* term of office, *matu* resignation. I: *miti* socializing.
 - **M-V**, power and will, will + doing. A: *mava* power, *mavi* dominion, *mavu* submission. E: *mevo* habit. I: *miva* order, *mivi* intention, *mivu* suggestion. O: *move* pressure, *movo* concession. U: *muva* demand, *muvi* resistance.
-- **M-Y**, meditation, will + depth. A the state, O the action. A: *maya* daydream, *maye* contemplation, *mayi* meditation, *mayo* introspection, *mayu* trance. O: *moya* to daydream, *moye* to contemplate, *moyi* to meditate, *moyo* to look within, *moyu* to enter a trance.
-- **M-Z**, virtue, will + height. A self-mastery, E acceptance, I calm, O good and evil, U the exercises. A: *maza* self-mastery, *maze* temperance, *mazi* moral choice, *mazo* impulse. E: *meza* love of fate, *meze* acceptance, *mezi* assent, *mezo* resignation (acceptance), *mezu* inner revolt. I: *miza* impassivity, *mizi* affect (feeling), *mizo* disturbance (of the mind), *mizu* torment. O: *moza* the good, *moze* preferred (Stoicism), *mozi* indifferent (Stoicism), *mozo* dispreferred (Stoicism), *mozu* evil. U: *muza* premeditation of adversity, *muzi* attention to the present, *muzu* examination of conscience.
+- **M-Y**, meditation, will + depth. A: *maya* daydream, *mayi* meditation, *mayu* trance. O: *moye* to contemplate, *moyo* to look within.
+- **M-Z**, virtue, will + height. A: *maza* self-mastery, *mazi* moral choice. E: *meze* acceptance, *mezo* resignation (acceptance). I: *miza* impassivity, *mizi* affect (feeling), *mizu* torment. O: *moza* the good, *moze* preferred (Stoicism), *mozi* indifferent (Stoicism), *mozo* dispreferred (Stoicism), *mozu* evil. U: *muza* premeditation of adversity, *muzi* attention to the present, *muzu* examination of conscience.
 
 ### G, rhythm
 
@@ -586,7 +587,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **G-R**, music makers and games, rhythm + life. A: *gara* conductor, *gari* musician, *garu* musical instrument. E: *gero* chorus, *geru* song. I: *giri* breath, *giru* stanza. O: *gore* electronic keyboard, *gori* music, *goro* tambourine. U: *gura* video game, *guri* deck of cards, *guru* die.
 - **G-S**, style and fashion, rhythm + form: the rhythm of taste. A: *gasu* custom. E: *gese* elegance, *geso* style. I: *gisa* novelty, *gisi* fashion, *gisu* disuse. O: *gose* traditional, *goso* classic. U: *gusa* bowling, *gusi* target shooting.
 - **G-T**, musical forms, rhythm + time. A: *gata* opera, *gati* piece of music, *gatu* prelude. E: *geto* homophony. I: *gita* modern music, *giti* period style, *gitu* Baroque. O: *gote* ballad, *goto* nocturne. U: *guta* baseball, *guti* bat, *gutu* drum.
-- **G-V**, process, the course of things, rhythm + doing. A: *gava* revolution, *gave* development, *gavi* process, *gavo* stage, *gavu* step (of a process). E: *geva* activity, *geve* operation, *gevi* movement, *gevo* function, *gevu* gesture. I: *giva* creation, *give* production, *givi* act, *givo* use, *givu* wear. O: *gova* impact, *gove* influence, *govi* effect, *govo* reaction, *govu* vestige. U: *guva* mission, *guve* campaign, *guvi* goal, *guvo* attempt, *guvu* failure.
+- **G-V**, process, the course of things, rhythm + doing. A: *gava* revolution, *gavi* process, *gavu* step (of a process). E: *geve* operation, *gevo* function. I: *giva* creation, *givi* act, *givu* wear. O: *gove* influence, *govo* reaction. U: *guva* mission, *guvi* goal, *guvu* failure.
 - **G-X**, tempo and volume, rhythm + side. A: *gaxa* presto, *gaxi* moderato, *gaxo* prize, *gaxu* largo. E: *gexo* adagio. I: *gixa* fortissimo, *gixi* dynamics (music), *gixu* pianissimo. U: *guxa* staccato, *guxi* articulation, *guxu* legato.
 - **G-Y**, harmony, rhythm + depth. A: *gaya* augmented interval, *gayi* musical interval, *gayu* diminished interval. E: *geye* chord. I: *giya* dominant (music), *giyi* tonic, *giyu* subdominant. O: *goye* seventh chord, *goyo* triad. U: *guya* perfect cadence, *guyi* cadence, *guyu* deceptive cadence.
 - **G-Z**, duration and meter, rhythm + height. A: *gaza* whole note, *gazi* quarter note, *gazu* sixteenth note. E: *geze* triple meter, *gezo* duple meter. I: *giza* downbeat, *gizi* beat, *gizu* weak beat. O: *goze* section (music), *gozo* phrase (music). U: *guza* trill, *guzi* ornament (music), *guzu* appoggiatura.
@@ -613,7 +614,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **V-T**, car parts, doing + time. A: *vata* hood (of a car), *vati* bodywork, *vatu* trunk (of a car). E: *vete* turn signal, *veto* steering wheel. I: *vita* accelerator, *viti* gearbox, *vitu* brake. O: *vota* engine, *vote* connecting rod, *voto* cylinder. U: *vuta* exhaust, *vuti* cooling system, *vutu* radiator.
 - **V-V**, tools, doing + doing. A: *vava* excavator, *vavi* spatula, *vavo* tool, *vavu* screwdriver. E: *veve* hoe, *vevo* trowel. I: *viva* crane, *vive* nail (metal), *vivi* construction machine, *vivu* drill. O: *vova* hammer, *vove* screw, *vovo* nut (hardware). U: *vuva* plumb line, *vuvi* square (tool), *vuvu* spirit level.
 - **V-X**, outfits and weaving, doing + side. A: *vaxa* uniform, *vaxi* attire, *vaxu* rag. E: *vexe* glasses, *vexo* necktie. I: *vixa* clothesline, *vixi* cut, *vixu* coat hanger. U: *vuxa* loom, *vuxi* weaving.
-- **V-Y**, health equipment, doing + depth. A: *vaya* scalpel, *vayi* medical instrument, *vayu* thermometer. E: *veye* wheelchair, *veyo* crutch, *veyu* key. I: *viya* telescope, *viyi* microscope, *viyu* lens. O: *voya* hair dryer, *voye* razor. U: *vuyu* cane.
+- **V-Y**, health equipment, doing + depth. A: *vaya* scalpel, *vayi* medical instrument, *vayu* thermometer. E: *veye* wheelchair, *veyo* crutch, *veyu* key. I: *viya* telescope, *viyi* microscope, *viyu* lens. O: *voye* razor. U: *vuyu* cane.
 - **V-Z**, special vehicles, doing + height. A: *vaza* spaceship, *vazi* aircraft. E: *veze* patrol car, *vezo* tractor. O: *voze* sack.
 
 ### R, life (with a helping P: PR)
@@ -624,7 +625,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **PR-F**, ingredients, life + comparison. A: *prafa* flour, *prafe* salt, *prafi* ingredient, *prafu* yeast. E: *prefa* rice, *prefe* sausage, *prefo* ham. I: *prifa* bean, *prifi* noodles, *prifo* meat, *prifu* lentil. O: *profe* butter, *profi* cheese, *profo* cream (dairy). U: *prufa* pie, *prufi* recipe, *prufo* egg, *prufu* syrup.
 - **PR-G**, wild animals, life + rhythm. A: *praga* owl, *pragi* pigeon, *pragu* sparrow. E: *prege* tiger, *pregi* sheep, *prego* wolf. I: *priga* elephant, *prige* bear, *prigi* deer, *prigu* giraffe. O: *proge* chimpanzee, *progo* penguin, *progu* monkey. U: *pruga* whale, *prugi* seal (animal), *prugo* lion, *prugu* shrimp.
 - **PR-H**, feeling unwell, life + speech: what the body complains about. A: *praha* seizure, *prahi* feeling unwell, *prahu* chill. E: *prehe* family (biology), *preho* heartburn. I: *priha* burn, *prihi* rash, *prihu* scratch. O: *prohe* diarrhea, *proho* phlegm. U: *pruha* insomnia, *pruhi* sleep disorder, *pruhu* drowsiness.
-- **PR-K**, the five senses, life + knowledge. A: *praka* antibiotic, *prake* smell, *praki* texture, *praku* rustle. E: *preko* jam, *preku* sound. I: *priki* appearance, *priko* color. O: *proke* overcooked, *proki* shadow. U: *pruka* spicy, *pruke* salty, *pruki* flavor, *pruko* sour, *pruku* bitter.
+- **PR-K**, the five senses, life + knowledge. A: *praka* antibiotic, *prake* smell, *praki* texture, *praku* rustle. E: *preke* sour, *preko* jam, *preku* sound. I: *prika* salty, *priki* appearance, *priko* color. O: *proke* overcooked, *proki* shadow. U: *pruka* spicy, *pruki* flavor, *pruku* bitter.
 - **PR-L**, plants, life + connection. Life attached to the ground. A: *prala* oak, *prali* pine tree, *pralo* thorn, *pralu* bush. E: *prele* rose, *prelo* lily, *prelu* grass. I: *prila* trunk, *prile* plant, *prili* stem, *prilu* daisy. O: *prola* root, *prole* vegetable garden, *proli* flower, *prolo* bamboo. U: *prula* jungle, *prulo* seed.
 - **PR-M**, treats and vices, life + will. A: *prama* honey, *prami* treat, *pramu* candy. E: *preme* sandwich, *premo* French fries. I: *prima* ice cream, *primu* chewing gum. O: *prome* beer, *promo* juice, *promu* sugar. U: *pruma* drug, *prumi* addiction.
 - **PR-N**, fruits and harvest, life + quantity. A: *prana* pineapple, *prane* fruit, *pranu* peach. E: *prena* wheat, *prene* apple, *preno* lemon. I: *prina* banana, *prini* grain, *prino* corn, *prinu* oats. O: *prone* tomato, *prono* pepper. U: *pruna* cassava, *pruni* carrot, *prunu* garlic.
@@ -632,10 +633,10 @@ These are the rules of the language as it is today, with every word family. It i
 - **PR-R**, diseases, life + life. A: *prara* heart attack, *prari* chronic disease, *praru* injury. E: *prere* diabetes, *prero* malnutrition. I: *prira* sinusitis, *priri* respiratory disease, *priru* pneumonia. O: *prore* dislocation, *proro* sprain. U: *prura* parasite, *pruri* microbe, *pruru* fungus.
 - **PR-S**, meals, life + form. A: *prasa* lunch, *prasi* pasta. E: *presa* cake, *prese* dinner, *presi* food, *preso* breakfast. I: *prisa* banquet, *prisi* meal, *priso* coffee, *prisu* dessert. O: *prose* salad, *prosi* wine, *proso* sauce. U: *prusa* appetizer, *pruse* milk, *prusi* drink, *prusu* tea.
 - **PR-T**, insects and small creatures, life + time. Short life. A: *prata* dragonfly, *prati* ant, *pratu* mosquito. E: *preta* bee, *prete* beetle, *preti* mouse, *preto* cricket. I: *prita* cicada, *prite* spider, *priti* grasshopper, *pritu* louse. O: *prote* cockroach, *proto* earthworm, *protu* insect. U: *pruta* beaver, *pruti* rabbit, *pruto* butterfly.
-- **PR-V**, life itself, life + doing. A: *prava* existence, *pravi* condition, *pravu* extinction. E: *preva* evolution, *preve* improvement, *previ* transformation, *prevo* worsening, *prevu* decay. I: *priva* species, *prive* breed, *privi* creature, *privo* cell (biology), *privu* gene. O: *prova* natural selection, *prove* adaptation, *provi* heredity, *provo* mutation. U: *pruva* kingdom (biology), *pruve* horse, *pruvi* taxonomy, *pruvu* subspecies.
+- **PR-V**, life itself, life + doing. A: *prava* existence, *pravi* condition, *pravu* extinction. E: *preve* improvement, *prevo* worsening. I: *priva* species, *privi* creature, *privu* gene. O: *prove* adaptation, *provo* mutation. U: *pruva* kingdom (biology), *pruve* horse, *pruvi* taxonomy, *pruvu* subspecies.
 - **PR-X**, medical care, life + side. A: *praxa* transplant, *praxi* medical procedure, *praxu* bandage. E: *prexe* hospitalization, *prexo* bed rest. I: *prixa* injection, *prixe* cat, *prixi* dose, *prixu* ointment. O: *proxa* soup, *proxe* anti-inflammatory, *proxo* painkiller. U: *pruxa* MRI, *pruxi* imaging exam, *pruxu* ultrasound.
 - **PR-Y**, cooking, life + depth. A: *praya* to fry, *prayi* to cook, *prayu* to warm slightly. E: *preye* to grate, *preyo* to slice. I: *priya* to beat the batter, *priyi* to stir, *priyu* to sprinkle. O: *proye* well done (cooked), *proyo* rare (undercooked), *proyu* bread. U: *pruya* rotten, *pruyi* to bake, *pruyu* creamy.
-- **PR-Z**, being, life + height. A: *praza* transcendence, *prazi* being, *prazo* dog, *prazu* immanence. E: *preza* actuality (being in act), *prezi* becoming, *prezu* potentiality (being in potential). I: *priza* essence, *prizi* substance (philosophy), *prizo* attribute, *prizu* accident (philosophy). O: *proza* the absolute, *proze* absolute necessity, *prozi* contingency, *prozu* nothingness. U: *pruza* the One, *pruzi* duality, *pruzu* multiplicity.
+- **PR-Z**, being, life + height. A: *praza* transcendence, *prazi* being, *prazo* dog, *prazu* immanence. I: *priza* essence, *prizi* substance (philosophy), *prizu* accident (philosophy). O: *proze* absolute necessity. U: *pruza* the One, *pruzi* duality, *pruzu* multiplicity.
 
 ### S, form
 
@@ -644,10 +645,10 @@ These are the rules of the language as it is today, with every word family. It i
 - **S-D**, structure, form + place. A: *sada* layer, *sadi* axis, *sadu* foundation (of a building). E: *sede* dam, *sedo* fence. I: *sida* gravel (crushed stone), *sidi* asphalt, *sidu* lime (mineral). O: *sodi* tip. U: *suda* level.
 - **S-F**, colors, form + comparison. From light to dark: A the warm ones, E the greens, I the neutral ones, O the blues, U the purples. A: *safa* yellow, *safe* orange (color), *safi* red, *safu* brown. E: *sefa* lime green, *sefe* light green, *sefi* green, *sefu* dark green. I: *sifa* white, *sife* cream (color), *sifi* gray, *sifu* black. O: *sofa* light blue, *sofe* turquoise, *sofi* blue, *sofo* indigo, *sofu* dark blue. U: *sufa* pink, *sufe* lilac, *sufi* purple, *sufo* magenta, *sufu* burgundy.
 - **S-G**, matter and energy, form + rhythm. A: *saga* solid, *sagi* state of matter, *sagu* liquid. E: *sege* melting, *sego* cooling. I: *siga* power (physics), *sigi* energy, *sigo* gas, *sigu* inertia. O: *soge* temperature. U: *suga* molecule, *sugi* particle.
-- **S-H**, signs, form + speech. A from the real to the empty, E what goes beyond the real, I seduction. A: *saha* faithful reflection, *sahe* representation, *sahi* sign (semiotics), *saho* simulation, *sahu* simulacrum. E: *seha* hyperreality. I: *siha* fascination, *sihi* seduction, *sihu* disenchantment.
+- **S-H**, signs, form + speech. A: *saha* faithful reflection, *sahe* representation, *sahi* sign (semiotics), *saho* simulation, *sahu* simulacrum. I: *siha* fascination, *sihi* seduction, *sihu* disenchantment.
 - **S-K**, image, form + knowledge. A: *saka* series (show), *saki* video, *saku* actor. E: *seki* drawing, *seko* to photograph. I: *sike* photo, *siki* image, *siku* carver. O: *soka* mirror, *soke* illustrator, *soko* to draw, *soku* movie. U: *suko* screen, *suku* photographer.
 - **S-L**, composition, form + connection. A: *sala* composition, *sali* element. I: *sila* volume, *sili* content, *silu* mixture. O: *sole* chemical compound, *solo* ion.
-- **S-M**, order, form + will. A from harmony to chaos, E symmetry, I the pattern. A: *sama* harmony, *same* order of things, *sami* arrangement, *samo* disorder, *samu* chaos. E: *sema* symmetry, *semu* asymmetry. I: *simi* pattern.
+- **S-M**, order, form + will. A: *sama* harmony, *sami* arrangement, *samu* chaos. I: *simi* pattern.
 - **S-N**, hundreds, form + quantity. A 600, E 700, I 800, O 500 and 900, U from 400 to 100. A: *sanu* six hundred. E: *senu* seven hundred. I: *sinu* eight hundred. O: *sono* five hundred, *sonu* nine hundred. U: *suna* four hundred, *sune* three hundred, *suni* two hundred, *suno* hundred.
 - **S-P**, substances, form + matter. A: *sapa* hydrogen, *sapi* chemical element, *sapo* coal, *sapu* carbon. E: *sepa* poison, *sepe* protein, *sepo* acid. I: *sipa* vitamin, *sipe* circle, *sipi* fuel. O: *sope* nuclear fission, *sopo* oxidation. U: *supa* alkaline, *supi* pH.
 - **S-S**, geometry, form + form. A: *sasa* sphere, *sase* line, *sasi* geometric figure, *sasu* cone. E: *sesa* triangle, *sese* rhombus, *seso* rectangle. I: *sisa* straight line, *sisi* polygon, *sisu* oval. O: *sose* cube, *soso* square. U: *susa* hypotenuse, *susi* side of a figure, *susu* vertex.
@@ -662,9 +663,9 @@ These are the rules of the language as it is today, with every word family. It i
 
 - F is comparison: class and degree.
 - **F-H**, the speaker's adverbs, comparison + speech. A: *faha* fortunately, *fahi* apparently, *fahu* unfortunately. E: *fehe* sincerely, *feho* considerably. I: *fiha* absolutely, *fihi* relatively, *fihu* slightly. O: *fohe* personally, *foho* directly. U: *fuha* obviously, *fuhi* supposedly, *fuhu* indirectly.
-- **F-K**, classification, comparison + knowledge. I goes from the class to the sample. I: *fika* class, *fike* category, *fiki* type, *fiko* version, *fiku* sample.
-- **F-L**, resemblance, comparison + connection. A what corresponds, I from similarity to contradiction. A: *fali* corresponding. I: *file* similarity, *fili* comparison, *filo* contrast, *filu* contradiction.
-- **F-P**, knowing, comparison + matter. A to know and known. A: *fape* to know (a person or place), *fapi* known.
+- **F-K**, classification, comparison + knowledge. I: *fika* class, *fiki* type, *fiku* sample.
+- **F-L**, resemblance, comparison + connection. A: *fali* corresponding. I: *fili* comparison, *filu* contradiction.
+- **F-P**, knowing, comparison + matter. A: *fapi* known.
 
 ### H, speech
 
@@ -675,9 +676,9 @@ These are the rules of the language as it is today, with every word family. It i
 - **H-G**, branches of law, speech + rhythm. A: *hagi* branch of law.
 - **H-K**, conversation, speech + knowledge. A: *haka* interrogation, *haku* conversation. E: *heke* dialogue, *heko* chat. I: *hika* shout, *hike* question, *hiku* murmur. O: *hoko* accent. U: *huki* answer, *huko* voice.
 - **H-L**, contracts and property, speech + connection. A: *hala* legal validity, *hali* clause, *halu* termination of contract. E: *hele* possession, *helo* usufruct. I: *hila* will (legal document), *hili* inventory of an estate.
-- **H-M**, trial, speech + will. A: *hamo* court, *hamu* defender. E: *heme* reparation, *hemu* slave. I: *hima* supreme court, *himi* trial, *himu* judge. O: *homa* prison, *home* fine (penalty), *homi* to accuse. U: *huma* torture, *humi* punishment.
-- **H-N**, declarations, speech + quantity. A: *hana* declaration, *hani* expression, *hanu* omission. E: *hene* recommendation, *heno* complaint. I: *hina* evaluation. O: *hona* to declare, *honi* to express, *hono* to mention. U: *hunu* insult.
-- **H-R**, truth and deception, speech + life. A: *hari* opinion, *haru* reality. E: *here* fact, *heri* secret, *hero* rumor, *heru* misunderstanding. I: *hira* proof, *hire* evidence, *hiri* argument, *hiro* clue, *hiru* guess. O: *hora* to correct, *hore* precision, *hori* result, *horo* slip. U: *hura* revelation, *hure* confession, *huri* case, *huro* disguise, *huru* fraud.
+- **H-M**, trial, speech + will. A: *hamo* court, *hamu* defender. E: *heme* reparation, *hemu* slave. I: *hima* supreme court, *himi* trial, *himu* judge. O: *homa* prison, *home* fine (penalty). U: *huma* torture, *humi* punishment.
+- **H-N**, declarations, speech + quantity. A: *hana* declaration, *hani* expression, *hanu* omission. E: *hene* recommendation, *heno* complaint. I: *hina* evaluation. O: *hono* to mention. U: *hunu* insult.
+- **H-R**, truth and deception, speech + life. A: *hara* to correct, *hari* opinion, *haru* reality. E: *here* fact, *heri* secret, *hero* rumor. I: *hira* proof, *hiri* argument, *hiru* guess. O: *hore* precision, *horo* slip. U: *hura* revelation, *huri* case, *huru* fraud.
 - **H-S**, grammar, speech + form. A: *hasa* period, *hasu* comma. O: *hose* adverb, *hoso* adjective.
 - **H-T**, penalty and deadline, speech + time. A: *hata* life imprisonment, *hate* penalty, *hatu* community service. E: *hete* closed prison regime. I: *hita* pretrial detention, *hiti* temporary detention, *hitu* caught in the act. O: *hote* pardon (legal), *hoto* habeas corpus.
 - **H-V**, the proceedings, speech + doing. A: *hava* complaint (initial petition), *havi* court hearing, *havu* final judgment (res judicata). E: *hevo* court order. I: *hiva* oath, *hivi* testimony, *hivu* perjury. O: *hove* recklessness, *hovo* negligence. U: *huva* granted, *huvi* court settlement, *huvu* dismissed.
@@ -725,7 +726,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **D-V**, roads. A: *dava* highway, *dave* way, *davi* sidewalk, *davu* alley. E: *deve* tunnel, *devi* street, *devo* trail. I: *diva* access, *divi* crossing, *divu* blockage. O: *dovu* bridge.
 - **D-X**, farm, place + side. A: *daxa* ranch, *daxi* rural property, *daxu* crop field. I: *dixa* pasture, *dixi* stable (for horses), *dixu* chicken coop. O: *doxe* barn. U: *duxa* mattress, *duxi* corral, *duxo* lake, *duxu* farm.
 - **D-Y**, disasters. A: *daya* earthquake, *dayi* natural disaster, *dayu* landslide. E: *deye* aid, *deyo* accident. I: *diye* hospital, *diyi* clinic. O: *doya* table, *doye* emergency room.
-- **D-Z**, furniture, place + height. A: *daza* cupboard, *dazi* bookshelf, *dazo* shelf, *dazu* drawer. E: *deze* blanket, *dezo* pillow. I: *dizi* destiny of the soul.
+- **D-Z**, furniture, place + height. A: *daza* cupboard, *dazi* bookshelf, *dazu* drawer. E: *deze* blanket, *dezo* pillow. I: *dizi* destiny of the soul.
 
 ### L, connection
 
@@ -735,19 +736,19 @@ These are the rules of the language as it is today, with every word family. It i
 - **L-G**, celebration, connection + rhythm. A: *laga* Christmas, *lagi* celebration, *lagu* All Souls' Day. E: *lege* graduation (ceremony), *lego* farewell. I: *liga* vacation, *ligi* holiday, *ligu* greeting. O: *loge* baptism, *logo* condolences. U: *luga* congratulations, *lugi* ceremony, *lugu* funeral.
 - **L-H**, communication, connection + speech. A: *laha* press, *lahi* communication, *lahu* message (to pass on). E: *lehe* lecture, *leho* advertisement. I: *liha* fame, *lihi* reputation, *lihu* scandal. O: *lohe* audience (in a theater), *loho* listener. U: *luha* otaku, *luhi* fandom member, *luhu* newbie.
 - **L-H**, communication, in the vowel U, the strength of a fan's passion: *luha* otaku, *luhasu* geek, *luhi* fandom member, *lohesu* casual fan, *luhu* newbie.
-- **L-K**, context, connection + knowledge. A from introduction to conclusion, E the angle. A: *laka* introduction, *laki* context, *laku* conclusion. E: *leka* perspective, *leke* approach, *leki* aspect, *leko* focus.
+- **L-K**, context, connection + knowledge. A: *laka* introduction, *laki* context, *laku* conclusion. E: *leke* approach, *leko* focus.
 - **L-L**, relationships, connection + connection. A: *lala* boyfriend, *lalu* guest. E: *lele* business partner, *lelo* member. I: *lila* marriage, *lili* acquaintance, *lilu* spouse. O: *lole* companion. U: *luli* colleague, *lulu* meeting.
-- **L-M**, how people treat each other, connection + will. A the relation, E support, I respect, O touch, from the kiss to the slap, U forgiveness and help. A: *lama* fraternity, *lami* bond. E: *lema* support, *lemi* interaction, *lemu* boycott. I: *lima* respect, *lime* consideration, *limi* attitude, *limu* humiliation. O: *loma* kiss, *lome* affection, *lomi* contact, *lomo* nudge, *lomu* slap. U: *lume* reconciliation, *lumi* empathy, *lumo* help.
-- **L-N**, religion and legends, connection + quantity. A from the angel to the devil, E the sacred word, I religion, O the fantastic creature. A: *lana* angel, *lane* prophet, *lano* demon, *lanu* devil. E: *lena* Bible, *lene* gospel, *leni* sermon, *leno* prayer, *lenu* heresy. I: *lina* theology, *line* sin, *lini* religion, *lino* doctrine, *linu* sect. O: *lona* fairy, *lone* dragon, *loni* fantastic creature, *lono* vampire, *lonu* monster.
-- **L-P**, living together, connection + matter. A: *lapa* treatment (of others), *lapi* coexistence, *lapu* discrimination. E: *lepe* transparency, *lepo* hypocrisy, *lepu* to betray. I: *lipi* conduct, *lipu* repression. O: *lope* compassion, *lopo* coldness (of feeling). U: *lupa* liberation, *lupi* sensitivity, *lupu* slavery.
-- **L-R**, reproduction, connection + life. I sex and pregnancy. I: *lira* intimacy, *lire* pregnancy, *liri* sex.
-- **L-S**, marital status and lineage, connection + form. A from married to widowed, E from ancestor to descendant. A: *lasa* married, *lase* fiancé, *lasi* marital status, *laso* single, *lasu* widowed. E: *lesa* ancestor, *lesi* relative (family), *leso* heir, *lesu* descendant.
-- **L-T**, visits, connection + time. A: *lata* accommodation, *late* stay, *lati* visit, *latu* quick visit. O: *lote* to stay as a guest. U: *luta* to host, *luti* to visit, *lutu* to drop by.
+- **L-M**, how people treat each other, connection + will. A: *lama* fraternity, *lami* bond. I: *lima* respect, *limi* attitude, *limu* humiliation. O: *lome* affection, *lomo* nudge. U: *luma* kiss, *lumi* empathy.
+- **L-N**, religion and legends, connection + quantity. A: *lana* angel, *lanu* devil. E: *lene* gospel, *leno* prayer. I: *lina* theology, *lini* religion, *linu* sect. O: *lone* dragon, *lono* vampire.
+- **L-P**, living together, connection + matter. A: *lapa* treatment (of others), *lapi* coexistence, *lapu* discrimination. E: *lepe* transparency, *lepo* hypocrisy. I: *lipi* conduct, *lipu* repression. O: *lope* compassion, *lopo* coldness (of feeling). U: *lupa* liberation, *lupi* sensitivity, *lupu* slavery.
+- **L-R**, reproduction, connection + life. I: *lira* intimacy, *liri* sex.
+- **L-S**, marital status and lineage, connection + form. A: *lasa* married, *lasi* marital status, *lasu* widowed. E: *leso* heir.
+- **L-T**, visits, connection + time. A: *lata* accommodation, *lati* visit, *latu* quick visit. O: *lote* to stay as a guest. U: *luta* to host, *luti* to visit, *lutu* to drop by.
 - **L-V**, career, connection + doing. A: *lava* career, *lavi* job, *lavu* unemployment. E: *leve* investment, *levo* proposal. I: *livi* business. U: *luvu* breakup.
 - **L-X**, competition, connection + side: each one on their own side. A: *laxa* competition, *laxi* public contest, *laxu* bet. E: *lexo* quitter. I: *lixi* word that falls upon someone. O: *loxe* to contend, *loxo* to draw lots. U: *luxa* monopoly, *luxi* market competition.
 - **L-Y**, social media, connection + depth. A: *laya* celebrity, *layi* profile, *layu* anonymous. I: *liya* live stream, *liyi* web page, *liyu* notification.
-- **L-Z**, the sacred, connection + height. A: *laze* temple, *lazi* tradition, *lazo* deity. E: *leza* spirit, *leze* pantheon, *lezi* faith, *lezo* tomb, *lezu* miracle. I: *liza* faith community, *lize* rite, *lizi* the sacred, *lizo* altar, *lizu* priest. O: *loze* magic, *lozi* witch, *lozo* amulet, *lozu* ancestor (revered). U: *luzi* mourning, *luzo* god, *luzu* ghost.
-- **L-F**, what holds things, connection + comparison. A: *lafa* chain, *lafi* magnet, *lafu* paper clip. E: *lefi* ribbon, *lefo* shoelace. I: *lifa* hook.
+- **L-Z**, the sacred, connection + height. A: *laze* temple, *lazi* tradition. E: *leza* spirit, *leze* pantheon, *lezo* tomb, *lezu* miracle. I: *liza* faith community, *lizi* the sacred, *lizu* priest. O: *loze* magic, *lozi* witch, *lozo* amulet. U: *luzi* mourning, *luzo* god, *luzu* ghost.
+- **L-F**, what holds things, connection + comparison. A: *lafa* chain, *lafi* magnet, *lafu* paper clip. E: *lefo* shoelace. I: *lifa* hook.
 
 ### X, side
 
@@ -762,14 +763,14 @@ These are the rules of the language as it is today, with every word family. It i
 - **Y-D**, relief of the land, depth + place. A: *yada* mountain range, *yadi* hill, *yadu* slope. I: *yida* plain, *yide* desert, *yidi* valley. O: *yodi* field. U: *yuda* crater, *yudi* cave, *yudo* hole, *yudu* abyss.
 - **Y-L**, waters and coast, depth + connection. A: *yala* peninsula, *yali* seaside, *yalu* strait. E: *yele* current (of water), *yelo* lagoon. I: *yila* dam reservoir. O: *yolo* brook, *yolu* beach. U: *yule* wave (of the sea), *yuli* coast.
 - **Y-N**, open vegetation, depth + quantity. A: *yana* savanna, *yani* depth, *yanu* tundra.
-- **Y-R**, the body up close, depth + life. A: *yara* cell membrane, *yare* cytoplasm, *yari* organelle, *yaru* DNA. E: *yera* genome, *yere* chromosome. I: *yiri* cell nucleus. O: *yora* body system, *yori* body tissue, *yoru* neuron. U: *yura* adrenaline, *yure* dopamine, *yuri* hormone, *yuro* serotonin, *yuru* melatonin.
+- **Y-R**, the body up close, depth + life. A: *yara* cell membrane, *yari* organelle, *yaru* DNA. E: *yere* chromosome. I: *yiri* cell nucleus. U: *yura* adrenaline, *yuri* hormone, *yuru* melatonin.
 
 ### Z, height
 
 - Z is height: the sky and the cosmos.
 - **Z-D**, sky, height + place. A: *zada* galaxy, *zadi* outer space. E: *zedi* star, *zedo* comet. I: *zida* solar system, *zido* planet, *zidu* asteroid. O: *zode* rainbow, *zodo* satellite. U: *zuda* eclipse, *zudu* black hole.
 - **Z-G**, cosmos, height + rhythm. A: *zaga* logos, *zagi* cosmos, *zagu* primordial chaos. I: *ziga* positive pole, *zigi* polarity, *zigu* negative pole. U: *zuga* macrocosm, *zugi* correspondence, *zugu* microcosm.
-- **Z-R**, light, height + life. A: *zare* light. E: *zere* torch, *zeru* match (for fire). I: *ziri* apparent. U: *zuro* candle.
+- **Z-R**, light, height + life. A: *zare* light. E: *zere* torch. I: *ziri* apparent. U: *zuro* candle.
 - **Z-T**, orbit, height + time. A: *zata* revolution (orbit around the sun), *zati* orbit, *zatu* rotation.
 
 ## Part 4: notes by subject
@@ -788,6 +789,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Science also runs in series. Number, *noki*: *uninoki* even number, *unonoki* odd number, *itanoki* result (math). Light, *zare*: *izezare* ultraviolet, *izozare* infrared, *pilozare* refraction. Gas, *sigo*: *birosigo* oxygen, *puzesigo* nitrogen, *pozasigo* carbon dioxide. Star, *zedi*: *izuzedi* shooting star, *zeditoda* nebula, *zedivoga* supernova. Car, *vido*: *vidozare* headlight, *vidosuko* dashboard, *vidohuko* horn (of a car).
 - Technology and speech also run in series. Network, *kena*: *debakena* internet, *izekena* upload, *izokena* download. Code, *koni*: *koniprotu* bug, *konisepa* malware, *konivuso* code library. Computer, *kane*: *kanekopi* file, *kanepreti* computer mouse, *kanebi* user. Word, *kuho*: *herikuho* password, *vasokuho* criticism. Idea, *kime*: *itakime* purpose, *sodikime* theme, *prolakime* cause. Voice, *huko*: *herihuko* whispering, *kunohuko* model output.
 - Nature and places also run in series. Animals by what they recall: *duheprazo* dolphin, *vagopreta* wasp, *hukoprado* parrot. Water, *pilo*, and river, *deru*: *izupilo* waterfall, *deruyudo* canyon, *derubase* river mouth. Mountain, *podu*: *podudoya* plateau, *devipodu* speed bump. Wheel, *xivo*: *pemaxivo* tire, *beduxivo* gear (cogwheel), *xivoveda* helicopter. Car, *vido*: *berivido* ambulance, *namevido* taxi.
+- People and inner life also run in series. Feeling, *mesi*: *izimesi* temperance, *bovamesi* impulse, *uvimesi* disappointment. Life, *biro*: *izebiro* evolution, *izobiro* decay, *birokahe* genome. God, *luzo*: *luzokahe* Bible, *luzodoya* altar, *luzohoxi* sin. Person, *bito*: *unobito* single, *vulobito* fiancé, *prolabito* ancestor. Every school of thought ends in *kime*, idea: *bibekime* idealism, *bitokime* humanism, *hikekime* skepticism, *gemikime* hedonism.
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
 - *besusa* means bark and leather; a person's skin is *buye*.
 
@@ -906,7 +908,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 ### Philosophy
 
-- The schools in K-Z follow real axes. E: from the idea (*keza*) to matter (*kezu*). I: from certainty (*kiza*) to no meaning at all (*kizu*). O: from mastery over pleasures (*koza*) to surrender to them (*kozu*). A follower of a school is the name + *-bi*: *kozebi* Stoic.
+- The schools in K-Z follow real axes. E: from the idea (*bibekime*) to matter (*pudokime*). I: from certainty (*kiza*) to no meaning at all (*kizu*). O: from mastery over pleasures (*yidekime*) to surrender to them (*gemikime*). A follower of a school is the name + *-bi*: *kozebi* Stoic.
 - In *hiza* thesis, *hizi* synthesis, *hizu* antithesis, the center is the synthesis.
 - The scale of Stoic values is the M-Z row with O: *moza* the good, *moze* preferred (Stoicism), *mozi* indifferent (Stoicism), *mozo* dispreferred (Stoicism), *mozu* evil.
 - The Stoic exercises follow time: *muza* premeditation (future), *muzi* attention (present), *muzu* examination (past).
@@ -915,4 +917,4 @@ These are the rules of the language as it is today, with every word family. It i
 ### Magic and the geek world
 
 - Magic: *lozi* witch, *loze* magic, *lozehi* spell, *lozevi* to bewitch, *lozesu* wand, *lozesi* potion. *Luzo* is god, *odizo* paradise, *ozido* hell.
-- Creatures by size, from the root *lonu*, monster: *lonuba* orc, *lonubi* ogre, *lonubu* goblin.
+- Creatures by size, from the root *omaproda*, monster: *omabito* orc, *podubito* ogre, *omabitosu* goblin.

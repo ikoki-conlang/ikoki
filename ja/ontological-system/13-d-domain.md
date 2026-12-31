@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ _バージョン0.071a_
 | **O** | *dofa* 森 |  |  |  |  |
 | **U** |  |  |  | *dufo* 境目、国境 |  |
 
-**もっと長い単語：** *dofara* 狼男、*dofare* ジャガー、*dofaru* コヨーテ、*dufodi* 税関、*dufovi* 制限する。
+**もっと長い単語：** *dofabito* エルフ、*dofara* 狼男、*dofare* ジャガー、*dofaru* コヨーテ、*dufodi* 税関、*dufovi* 制限する。
 
 ## D-P：店と仕事：買う・作る・食べる所
 
@@ -64,7 +64,7 @@ _バージョン0.071a_
 | **O** |  | *dope* ピザ屋 |  | *dopo* 軽食店 | *dopu* 市場 |
 | **U** | *dupa* ケーキ屋 | *dupe* 工場 |  |  | *dupu* バー |
 
-**もっと長い単語：** *dapusi* 屋台、*depibi* 係員、店員、*dipopetu* がれき、*diposa* 城壁、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopukuse* 成行注文、*dopusa* スーパー、*dopusi* 店舗、事業所、*dopuvile* 買い物袋、*dupabi* 菓子職人、*dupebi* メーカー、製造業者、*dupevi* 製造する、*dupevimo* 製造。
+**もっと長い単語：** *dapusi* 屋台、*depibi* 係員、店員、*dipodoya* 棚、*dipopetu* がれき、*diposa* 城壁、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopukuse* 成行注文、*dopusa* スーパー、*dopusi* 店舗、事業所、*dopuvile* 買い物袋、*dupabi* 菓子職人、*dupebi* メーカー、製造業者、*dupevi* 製造する、*dupevimo* 製造。
 
 ## D-K：学校：場所
 
@@ -140,7 +140,7 @@ _バージョン0.071a_
 | **I** | *diva* 入口、アクセス |  | *divi* 交差点 |  | *divu* 通行止め |
 | **O** |  |  |  |  | *dovu* 橋 |
 
-**もっと長い単語：** *davedipo* 障害物、仕切り、*davedu* 路肩、*davesu* 近道、*devideru* 洪水、*devigemi* カーニバル、*devigube* スケートボード、*devikihe* スラング、俗語、*devimabo* デモ行進、*devipodu* 減速帯、*devizare* 信号機、*divuvi* ふさぐ。
+**もっと長い単語：** *davedipo* 障害物、仕切り、*davedu* 路肩、*davepudo* 障害、妨げ、*davepudovi* 詰まらせる、*davesu* 近道、*devibito* 素人、*devideru* 洪水、*devigemi* カーニバル、*devigube* スケートボード、*devikihe* スラング、俗語、*devimabo* デモ行進、*devipodu* 減速帯、*devizare* 信号機、*divuvi* ふさぐ。
 
 ## D-R：自然
 
@@ -251,7 +251,7 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daza* 戸棚、たんす |  | *dazi* 本棚 | *dazo* 棚 | *dazu* 引き出し |
+| **A** | *daza* 戸棚、たんす |  | *dazi* 本棚 |  | *dazu* 引き出し |
 | **E** |  | *deze* 毛布 |  | *dezo* 枕 |  |
 | **I** |  |  | *dizi* 魂の行き先 |  |  |
 

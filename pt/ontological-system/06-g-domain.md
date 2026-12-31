@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md) · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ Ritmo e sentimento.
 | **O** | *goma* dança | *gome* excursão |  | *gomo* passear |  |
 | **U** | *guma* pipa |  | *gumi* boneca | *gumo* brinquedo | *gumu* pião |
 
-**Palavras maiores:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversões, *gemivi* divertir-se, *gemivibe* fantasia de vestir, *gemixivo* roda-gigante, *gimedoya* tabuleiro, *gimehi* xadrez, *gimekopi* ficha de personagem, *gimenoki* ponto, placar, *gimeprotu* glitch, falha no jogo, *gimesa* console de jogo, *gimesi* item de jogo, *gimesu* controle de jogo, *gimeti* jogada, *gimetine* rodada, fase do torneio, *gimevi* jogar, *gimevoma* mestre de jogo, *gimevoni* estampa xadrez, tecido xadrez, *gimusa* titular, *gimusu* jogador reserva, *gomabi* dançarino, *gomadi* boate, *gomagemi* baile, *gomageru* samba, *gomoti* passeio, *gumisi* marionete, fantoche, *gumopabe* gangorra, *gumopeda* massa de moldar.
+**Palavras maiores:** *gamibi* turista, *gamuvi* brindar, *gemida* parque de diversões, *gemikime* hedonismo, *gemivi* divertir-se, *gemivibe* fantasia de vestir, *gemixivo* roda-gigante, *gimedoya* tabuleiro, *gimehi* xadrez, *gimekopi* ficha de personagem, *gimenoki* ponto, placar, *gimeprotu* glitch, falha no jogo, *gimesa* console de jogo, *gimesi* item de jogo, *gimesu* controle de jogo, *gimeti* jogada, *gimetine* rodada, fase do torneio, *gimevi* jogar, *gimevoma* mestre de jogo, *gimevoni* estampa xadrez, tecido xadrez, *gimusa* titular, *gimusu* jogador reserva, *gomabi* dançarino, *gomadi* boate, *gomagemi* baile, *gomageru* samba, *gomoti* passeio, *gumisi* marionete, fantoche, *gumopabe* gangorra, *gumopeda* massa de moldar.
 
 ## G-G: Instrumentos musicais
 
@@ -134,13 +134,13 @@ Ritmo e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gava* revolução | *gave* desenvolvimento | *gavi* processo | *gavo* etapa | *gavu* passo de um processo |
-| **E** | *geva* atividade | *geve* operação | *gevi* movimento | *gevo* função | *gevu* gesto |
-| **I** | *giva* criação | *give* produção | *givi* ato | *givo* uso | *givu* desgaste |
-| **O** | *gova* impacto | *gove* influência | *govi* efeito | *govo* reação | *govu* vestígio |
-| **U** | *guva* missão | *guve* campanha | *guvi* meta | *guvo* tentativa | *guvu* falha |
+| **A** | *gava* revolução |  | *gavi* processo |  | *gavu* passo de um processo |
+| **E** |  | *geve* operação |  | *gevo* função |  |
+| **I** | *giva* criação |  | *givi* ato |  | *givu* desgaste |
+| **O** |  | *gove* influência |  | *govo* reação |  |
+| **U** | *guva* missão |  | *guvi* meta |  | *guvu* falha |
 
-**Palavras maiores:** *gavevi* desenvolver, *gevevi* operar, *gevovi* funcionar, *givavi* inventar, *givivi* exercer, *govavi* bater, *govevi* influenciar, *govovi* reagir, *guvuvi* falhar.
+**Palavras maiores:** *gavisa* desenvolvimento, *gavisavi* desenvolver, *gavisu* etapa, fase, *gevevi* operar, *gevosi* uso, *gevovi* funcionar, *givasa* produção, *givavi* inventar, *givisi* atividade, *givivi* exercer, *govavi* bater, *govevi* influenciar, *govosa* impacto, *govosi* efeito, *govovi* reagir, *guvasa* campanha, *guvasu* tentativa, *guvuvi* falhar.
 
 ## G-R: Música: a obra, quem a faz e os jogos de mesa
 
@@ -247,7 +247,7 @@ Ritmo e lado.
 | **I** | *gixa* fortíssimo |  | *gixi* dinâmica musical |  | *gixu* pianíssimo |
 | **U** | *guxa* staccato |  | *guxi* articulação |  | *guxu* legato |
 
-**Palavras maiores:** *gaxaxa* prestíssimo, *gaxogime* torneio, *gaxuxu* larguíssimo, *gixaxa* fortissíssimo, *gixisa* forte na dinâmica, *gixisu* piano na dinâmica, *gixuxu* pianissíssimo.
+**Palavras maiores:** *gaxaxa* prestíssimo, *gaxobure* dopamina, *gaxogime* torneio, *gaxuxu* larguíssimo, *gixaxa* fortissíssimo, *gixisa* forte na dinâmica, *gixisu* piano na dinâmica, *gixuxu* pianissíssimo.
 
 ## G-Y: Harmonia musical
 

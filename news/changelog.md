@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.072a (December 2026)
+
+People, bonds, inner life, philosophy and religion are in order. **With this the reform is complete:** outside the written tables, every four-letter word that mixes the vowel teams is a brick.
+
+- **158 new compounds:** *luzokahe* Bible, *balebife* pregnancy, *davepudo* obstacle.
+- **Up and down in life:** *izebiro* evolution, *izobiro* decay.
+- **Schools of thought end in** *kime* (*bibekime* idealism, *bitokime* humanism).
+- **Easy to remember:** *egimesi* reconciliation, *birokahe* genome, *bafovasovi* to betray, *unudeba* nothingness.
+- **Everyday changes:** to smile is now *mimu*, kiss *luma*, hope *mira*, and nice to meet you *Ne mego*.
+- **Translator:** salty and sour now come back as qualities, and filing a complaint, hairy cats and regretting come out right.
+
 ## 0.071a (December 2026)
 
 Nature, animals, places, roads and transport are in order.

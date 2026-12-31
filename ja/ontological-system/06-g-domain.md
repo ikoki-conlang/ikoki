@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -112,7 +112,7 @@ _バージョン0.071a_
 | **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 |  | *gomo* 出かける（遊びに） |  |
 | **U** | *guma* たこ（遊び） |  | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
 
-**もっと長い単語：** *gamibi* 観光客、*gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimedoya* 盤（ゲームの）、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimeprotu* グリッチ、一瞬の乱れ、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimeti* プレー、*gimetine* 回戦、ラウンド、*gimevi* 遊ぶ（ゲームをする）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gimusa* 先発選手、*gimusu* 控え選手、*gomabi* 踊り手、ダンサー、*gomadi* ナイトクラブ、*gomagemi* 舞踏会、*gomageru* サンバ、*gomoti* お出かけ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
+**もっと長い単語：** *gamibi* 観光客、*gamuvi* 乾杯する、*gemida* 遊園地、*gemikime* 快楽主義、*gemivi* 楽しむ、*gemivibe* 衣装、*gemixivo* 観覧車、*gimedoya* 盤（ゲームの）、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimeprotu* グリッチ、一瞬の乱れ、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimeti* プレー、*gimetine* 回戦、ラウンド、*gimevi* 遊ぶ（ゲームをする）、*gimevoma* ゲームマスター、*gimevoni* チェック柄、*gimusa* 先発選手、*gimusu* 控え選手、*gomabi* 踊り手、ダンサー、*gomadi* ナイトクラブ、*gomagemi* 舞踏会、*gomageru* サンバ、*gomoti* お出かけ、*gumisi* 人形劇の人形、あやつり人形、*gumopabe* シーソー、*gumopeda* 工作用粘土。
 
 ## G-G：楽器
 
@@ -134,13 +134,13 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *gava* 革命 | *gave* 発展 | *gavi* 過程 | *gavo* 段階 | *gavu* 手順（一つの） |
-| **E** | *geva* 活動 | *geve* 操作 | *gevi* 運動 | *gevo* 働き | *gevu* 身ぶり |
-| **I** | *giva* 創造 | *give* 生産 | *givi* 行為 | *givo* 使用 | *givu* 消耗 |
-| **O** | *gova* 衝撃 | *gove* 影響 | *govi* 結果 | *govo* 反応 | *govu* 名残 |
-| **U** | *guva* 使命 | *guve* キャンペーン | *guvi* 目標 | *guvo* 試み | *guvu* 失敗 |
+| **A** | *gava* 革命 |  | *gavi* 過程 |  | *gavu* 手順（一つの） |
+| **E** |  | *geve* 操作 |  | *gevo* 働き、機能 |  |
+| **I** | *giva* 創造 |  | *givi* 行為 |  | *givu* 消耗 |
+| **O** |  | *gove* 影響 |  | *govo* 反応 |  |
+| **U** | *guva* 使命 |  | *guvi* 目標 |  | *guvu* 失敗、不具合 |
 
-**もっと長い単語：** *gavevi* 発展させる、*gevevi* 操作する、*gevovi* 機能する、*givavi* 発明する、*givivi* 実践する、*govavi* 打つ、*govevi* 影響を与える、*govovi* 反応する、*guvuvi* 誤作動する。
+**もっと長い単語：** *gavisa* 発展、*gavisavi* 発展させる、開発する、*gavisu* 段階、*gevevi* 操作する、*gevosi* 使用、*gevovi* 機能する、*givasa* 生産、*givavi* 発明する、*givisi* 活動、*givivi* 実践する、*govavi* 打つ、*govevi* 影響を与える、*govosa* 衝撃、インパクト、*govosi* 結果、効果、*govovi* 反応する、*guvasa* キャンペーン、*guvasu* 試み、*guvuvi* 誤作動する。
 
 ## G-R：音楽：作品・作る人・ボードゲーム
 
@@ -247,7 +247,7 @@ _バージョン0.071a_
 | **I** | *gixa* フォルティッシモ |  | *gixi* 強弱（音楽） |  | *gixu* ピアニッシモ |
 | **U** | *guxa* スタッカート |  | *guxi* アーティキュレーション |  | *guxu* レガート |
 
-**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxogime* トーナメント、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
+**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxobure* ドーパミン、*gaxogime* トーナメント、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
 
 ## G-Y：和声
 

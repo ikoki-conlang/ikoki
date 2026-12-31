@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Height and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zare* light |  |  |  |
-| **E** |  | *zere* torch |  |  | *zeru* match (for fire) |
+| **E** |  | *zere* torch |  |  |  |
 | **I** |  |  | *ziri* apparent |  |  |
 | **U** |  |  |  | *zuro* candle |  |
 

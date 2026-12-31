@@ -119,7 +119,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Kre ahizu. | Estoy seguro. |
 | Kre alimu. | Tengo valor. |
 | Ba abra erimo. | Siento nostalgia. |
-| Kre mera. | Tengo esperanza. |
+| Kre mira. | Tengo esperanza. |
 | Bi gi abinu. | Ella es generosa. |
 | Bi gi umiga. | Él es perezoso. |
 | Bi gi agesu. | Él es muy fuerte. |
@@ -145,7 +145,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ba ode afimu. | Yo conduzco bien. |
 | Xiva to iga. | El tráfico se detuvo. |
 | Bi ohe. | Él miente. |
-| Bi to mare. | Ella sonrió. |
+| Bi to mimu. | Ella sonrió. |
 | Bi to izu. | Él cayó. |
 | Dure to ari. | Salió el sol. |
 | Tine eda. | El tiempo pasa. |
@@ -167,7 +167,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Mi bavu proyu. | Quiero comer pan. |
 | Hu mi proxa. | No quiero sopa. |
 | Ba gle gori. | Me gusta la música. |
-| Emu lumo. | Necesito ayuda. |
+| Emu evisi. | Necesito ayuda. |
 | Te ire. | Voy a dormir. |
 | Bi hu gi ada. | Él no está aquí. |
 | Vido gi afitu. | El auto es nuevo. |
@@ -240,7 +240,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Abo bavu pi presidi. | Comemos en la cocina. |
 | Abo gi abipu. | Somos amigos. |
 | Abo kre prazo. | Tenemos un perro. |
-| Abo emu lumo. | Necesitamos ayuda. |
+| Abo emu evisi. | Necesitamos ayuda. |
 | Bo afli pi dobi. | Ellos viven en la ciudad. |
 | Bo kre anisu diso. | Ellos tienen una casa grande. |
 | Botu gi pi dako. | Los niños están en la escuela. |
@@ -292,9 +292,9 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ba gle ode. | Me gusta conducir. |
 | Nema gi aneru. | El precio es muy alto. |
 | Name to ita. | El dinero se acabó. |
-| Bi to tavo oxiko. | Ella resolvió el problema. |
+| Bi to tovo oxiko. | Ella resolvió el problema. |
 | Bi to toso gre. | Él tardó mucho. |
-| To hora uzika. | Corregí el error. |
+| To hara uzika. | Corregí el error. |
 | Ahiru gi akinu. | La verdad es simple. |
 | Umila gi amisu. | El miedo es normal. |
 | Opizo gi afihu. | La paz es importante. |
@@ -302,7 +302,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Bam bila gi akemu. | Mi hermana es muy inteligente. |
 | Ba ihu pi be. | Confío en ti. |
 | Bi kre umila pa usiba. | Ella tiene miedo de la oscuridad. |
-| Bi to udi mera. | Él perdió la esperanza. |
+| Bi to udi mira. | Él perdió la esperanza. |
 | Gime gi uvema. | El juego es muy difícil. |
 | Abo ifu gime. | Ganamos el juego. |
 | Bo to ufi gime. | Ellos perdieron el juego. |
@@ -322,7 +322,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Gori gi akiru. | La música es bonita. |
 | To irka name tizi. | Recibí dinero hoy. |
 | Be ahimu kre epibo. | Debes de tener hambre. |
-| Ba fape dave. | Conozco el camino. |
+| Ba fapivi dave. | Conozco el camino. |
 | Bam bise eribovi. | Me duele el pie. |
 | Bi kre nuya pi duha. | Ella tiene una cuenta en el banco. |
 | Ba ipli vi be eyi. | Espero que vuelvas. |
@@ -452,10 +452,10 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Li gi utida, usa dato. | Si hace frío, cierra la ventana. |
 | Alimu gi fe anisu efe umila. | La valentía es más grande que el miedo. |
 | Ukiha pa eto ilke ba. | El silencio de la noche me calma. |
-| Bi to mare, ko to bri boli. | Ella sonrió cuando vio a su hijo. |
+| Bi to mimu, ko to bri boli. | Ella sonrió cuando vio a su hijo. |
 | Bi kre ne name, lo hu iri amiru. | Él tiene mucho dinero, pero no es feliz. |
 | Kre ahizu vi bi te adi. | Estoy seguro de que ella va a llegar. |
-| Abo to tavo oxiko pe lumo. | Resolvimos el problema sin ayuda. |
+| Abo to tovo oxiko pe evisi. | Resolvimos el problema sin ayuda. |
 | Bi kahevi gori, la bi gorivi goge afemu. | Ella estudia música y toca el piano muy bien. |
 | Bam boli mi gimevi gimehi po ba. | Mi hijo quiere jugar ajedrez conmigo. |
 | Fa aniru boto pa dako gi bam bulo. | El niño más alto de la escuela es mi hermano. |
@@ -512,7 +512,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Agisu telu to ilo devideru pi dobi uzita pi eto. | La fuerte lluvia causó una inundación en la ciudad anoche. |
 | Ino duni bola to udi diso. | Al menos veinte familias perdieron su casa. |
-| Dobimoba to hona tivi pa deyeti. | El alcalde declaró situación de emergencia. |
+| Dobimoba to hukovi tivi pa deyeti. | El alcalde declaró situación de emergencia. |
 | Vefe to deyesavi une bito la uno prazo. | Los bomberos rescataron a tres personas y un perro. |
 | Ale vepi, num to ira. | Según la policía, nadie murió. |
 | Pilo to agi izo tizi pi tuza. | El agua empezó a bajar esta mañana. |
@@ -644,12 +644,12 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Nis aipa abu, efa hu aipa. | Algunas cosas dependen de nosotros, otras no dependen. |
-| Hari, mazo la magi aipa abu. | La opinión, el impulso y el deseo dependen de nosotros. |
+| Hari, bovamesi la magi aipa abu. | La opinión, el impulso y el deseo dependen de nosotros. |
 | Besu, liha la anipu hu aipa. | El cuerpo, la fama y la riqueza no dependen. |
-| Tahe hu gi afimu, la hu gi umifa. | Un suceso no es bueno, y no es malo. |
-| Himi opi di mizova bito. | El juicio sobre él perturba a la persona. |
+| Tuhi hu gi afimu, la hu gi umifa. | Un suceso no es bueno, y no es malo. |
+| Himi opi di yulemesivi bito. | El juicio sobre él perturba a la persona. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | La persona sabia quiere lo que sucede. No espera lo que ella quiere. |
-| Da gi meza. | Esto es el amor al destino. |
+| Da gi mesidave. | Esto es el amor al destino. |
 | Pi tuza, bi bibesekivi uvima pa ote. | Por la mañana, ella imagina las dificultades del día. |
 | Pi eto, bi gekovi ke vi bi to avu. | Por la noche, ella verifica lo que hizo. |
 | Oribo hu gi mozu: di gi nasu pa dari. | La muerte no es un mal: es parte de la naturaleza. |
@@ -672,16 +672,16 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Ku nis iri, la hu prozu? | ¿Por qué existe algo, y no la nada? |
+| Ku nis iri, la hu unudeba? | ¿Por qué existe algo, y no la nada? |
 | Prazi gi ke? | ¿Qué es el ser? |
 | Nas go, lo nis ge. | Todo cambia, pero algo permanece. |
-| Prulo gi dire pi prezu. Dire gi prulo pi preza. | La semilla es un árbol en potencia. El árbol es una semilla en acto. |
+| Prulo gi dire pi prazisu. Dire gi prulo pi prazisa. | La semilla es un árbol en potencia. El árbol es una semilla en acto. |
 | Ke vi gi ze ofu ke vi gi zo. | Lo que está arriba combina con lo que está abajo. |
 | Zuga la zugu kre fi gafi. | El macrocosmos y el microcosmos tienen el mismo ritmo. |
 | Nas prekuyulevi, nus gi ve iga. | Todo vibra, nada está parado. |
 | Na daroyule kre edadave la eyidave. | Toda marea tiene flujo y reflujo. |
 | Sekikuho hu gi visi. | El símbolo no es la cosa. |
-| Ka fape babu pa ibi fape ibi. | Quien conoce su propia sombra se conoce a sí mismo. |
+| Ka fapivi babu pa ibi fapivi ibi. | Quien conoce su propia sombra se conoce a sí mismo. |
 
 ## En el consultorio
 
@@ -732,7 +732,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Bu ize: himu asi. | Todos se levantan: el juez entra. |
-| Hiba homi himibi alu nameprebi. | El fiscal acusa al reo, por lavado de dinero. |
+| Hiba boxuhoxivi himibi alu nameprebi. | El fiscal acusa al reo, por lavado de dinero. |
 | Bamobi ova himibi: nu hira iri. | El abogado defiende al reo: no existe ninguna prueba. |
 | Hoxo hivavi eho. | El testigo jura decir la verdad. |
 | Akebi ako kasi. | El perito explica el documento. |
@@ -754,7 +754,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ti, kanekoni gevovi. | Ahora, el programa funciona. |
 | Ba avu uno afaluse. | Hago una copia de seguridad. |
 | Kemoti: kli, kana givavi ke. | Atención: a veces, la inteligencia artificial inventa cosas. |
-| Alu da, ba kla gekovi hori. | Por esto, siempre verifico el resultado. |
+| Alu da, ba kla gekovi itasi. | Por esto, siempre verifico el resultado. |
 
 ## Seguridad digital · Kixi
 
@@ -784,8 +784,8 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Na privi kre privo. | Toda criatura tiene células. |
-| Yara efli privo. | La membrana celular protege la célula. |
+| Na privi kre birovuso. | Toda criatura tiene células. |
+| Yara efli birovuso. | La membrana celular protege la célula. |
 | Yiri irko yaru. | El núcleo de la célula guarda el ADN. |
 | Yaru gi kipu pu besu. | El ADN es una instrucción para el cuerpo. |
 | Provo go kipu. | Una mutación cambia la instrucción. |
@@ -799,8 +799,8 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Kiyu kre uno uziha. | El científico tiene una duda. |
 | Bi adru kiru. | Él crea una hipótesis. |
 | Bi avu kiyosi, la isivi nas. | Él hace un experimento, y mide todo. |
-| Li hori gi efa, bi go kiru, hu hori. | Si el resultado es otro, él cambia la hipótesis, no el resultado. |
-| Kira hu gi hiru: di kre hire. | Una teoría no es una corazonada: tiene evidencia. |
+| Li itasi gi efa, bi go kiru, hu itasi. | Si el resultado es otro, él cambia la hipótesis, no el resultado. |
+| Kira hu gi hiru: di kre hirasi. | Una teoría no es una corazonada: tiene evidencia. |
 | Uni la uni gi una, pi tri zido. | Dos y dos son cuatro, en cualquier planeta. |
 
 ## Una operación · Uno Nati
@@ -849,7 +849,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Uno geye kre une gihi, lu fe. | Un acorde tiene tres notas musicales, o más. |
 | Sa gihi uno su gihi une, gayi gi gayisa une. | De do hasta mi, el intervalo es una tercera mayor. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | De do hasta sol, el intervalo es una quinta justa. |
-| Giya adru mosi, la giyi tavo. | La dominante crea tensión, y la tónica resuelve. |
+| Giya adru mososi, la giyi tovo. | La dominante crea tensión, y la tónica resuelve. |
 | Usopreku hu gi uno uzika: di emo dave. | La disonancia no es un error: pide un camino. |
 | Guyu aiha diso, la asu efa desi. | La cadencia rota promete la casa, y abre otra puerta. |
 
@@ -942,7 +942,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Praya prifo, po gro pa pranepule. | Fríe la carne, con un poco de aceite de oliva. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | El arroz ya está cocido, pero la carne todavía está cruda. |
 | Nuku pa prafe gi hu ine. | Una pizca de sal es suficiente. |
-| Proxa gi pruko: emu promu. | La sopa está agria: necesita azúcar. |
+| Proxa gi preke: emu promu. | La sopa está agria: necesita azúcar. |
 
 ## Mate
 

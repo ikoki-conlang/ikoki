@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -140,7 +140,7 @@ Conocimiento y hacer.
 | **O** |  |  |  |  | *kovu* teatro, anfiteatro |
 | **U** |  |  | *kuvi* técnica, tecnología |  | *kuvu* técnico |
 
-**Palabras más largas:** *kavidi* museo, *kavidu* galería de arte, *kavisi* obra de arte, cuadro, *kavivi* hacer arte, *kavudi* escenario, *kovubito* personaje, *kovubotu* chibi, *kovuhuko* doblaje, voz de personaje.
+**Palabras más largas:** *kavidi* museo, *kavidu* galería de arte, *kavisi* obra de arte, cuadro, *kavivi* hacer arte, *kavudi* escenario, *kovubefi* persona (la máscara social), *kovubefibi* hipócrita, *kovubito* personaje, *kovubotu* chibi, *kovuhuko* doblaje, voz de personaje, *kovuvi* fingir.
 
 ## K-R: Ideas
 
@@ -190,7 +190,7 @@ Conocimiento y habla.
 |---|---|---|---|---|---|
 | **A** | *kaha* novela (el libro) | *kahe* libro | *kahi* poema |  | *kahu* verso |
 | **E** |  | *kehe* periódico, diario |  | *keho* revista | *kehu* letra |
-| **I** | *kiha* pizarra, pizarrón | *kihe* lengua, idioma | *kihi* tiza | *kiho* lápiz | *kihu* sacapuntas |
+| **I** | *kiha* pizarra, pizarrón | *kihe* lengua, idioma | *kihi* tiza |  | *kihu* sacapuntas |
 | **O** | *koha* noticia |  | *kohi* nombre |  |  |
 | **U** | *kuha* alfabeto |  |  | *kuho* palabra |  |
 
@@ -257,13 +257,13 @@ Conocimiento y profundidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaya* noción |  | *kayi* el saber | *kayo* fundamento | *kayu* principio |
-| **E** | *keya* omnisciencia | *keye* erudición | *keyi* ciencia |  | *keyu* ignorancia |
+| **A** | *kaya* noción |  | *kayi* el saber |  | *kayu* principio |
+| **E** |  | *keye* erudición | *keyi* ciencia |  |  |
 | **I** | *kiya* descubrimiento científico |  |  | *kiyo* investigación (científica) | *kiyu* científico (persona) |
 | **O** |  |  |  | *koyo* edición |  |
 | **U** | *kuya* análisis |  |  |  |  |
 
-**Palabras más largas:** *keyidave* método científico, *keyivela* enlace químico, *keyivoma* doctor (título), *keyubi* lego, no experto, *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analizar.
+**Palabras más largas:** *kayisa* omnisciencia, *kayisu* ignorancia, *keyidave* método científico, *keyivela* enlace químico, *keyivoma* doctor (título), *kiyosi* experimento, *koyovi* editar, *kuyabi* analista, *kuyavi* analizar.
 
 ## K-Z: Filosofía
 
@@ -271,11 +271,11 @@ Conocimiento y altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaza* metafísica | *kaze* ontología | *kazi* epistemología | *kazo* fenomenología | *kazu* estética |
-| **E** | *keza* idealismo | *keze* racionalismo | *kezi* historia, cuento | *kezo* empirismo | *kezu* materialismo |
-| **I** | *kiza* dogmatismo | *kize* realismo | *kizi* visión del mundo | *kizo* escepticismo | *kizu* nihilismo |
-| **O** | *koza* ascetismo | *koze* estoicismo | *kozi* filosofía de vida | *kozo* epicureísmo | *kozu* hedonismo |
-| **U** | *kuza* escuela filosófica | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
+| **A** | *kaza* metafísica |  | *kazi* epistemología |  | *kazu* estética |
+| **E** |  | *keze* racionalismo | *kezi* historia, cuento | *kezo* empirismo |  |
+| **I** | *kiza* dogmatismo |  | *kizi* visión del mundo |  | *kizu* nihilismo |
+| **O** |  | *koze* estoicismo |  | *kozo* epicureísmo |  |
+| **U** | *kuza* escuela filosófica |  | *kuzi* existencialismo |  |  |
 
 **Palabras más largas:** *kezibi* historiador, *kezidumo* capítulo, *kezigime* juego de rol, RPG, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -140,7 +140,7 @@ _バージョン0.071a_
 | **O** |  |  |  |  | *kovu* 劇場 |
 | **U** |  |  | *kuvi* 技術、テクノロジー |  | *kuvu* 技術者 |
 
-**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavisi* 作品、絵、*kavivi* 芸術をする、*kavudi* 舞台、*kovubito* 登場人物、*kovubotu* ちびキャラ、*kovuhuko* 声優の演技、吹き替え。
+**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavisi* 作品、絵、*kavivi* 芸術をする、*kavudi* 舞台、*kovubefi* ペルソナ、*kovubefibi* 偽善者、*kovubito* 登場人物、*kovubotu* ちびキャラ、*kovuhuko* 声優の演技、吹き替え、*kovuvi* ふりをする、装う。
 
 ## K-R：考え
 
@@ -190,7 +190,7 @@ _バージョン0.071a_
 |---|---|---|---|---|---|
 | **A** | *kaha* 小説 | *kahe* 本 | *kahi* 詩 |  | *kahu* 詩の一行 |
 | **E** |  | *kehe* 新聞 |  | *keho* 雑誌 | *kehu* 文字 |
-| **I** | *kiha* 黒板 | *kihe* 言語、ことば | *kihi* チョーク | *kiho* 鉛筆 | *kihu* 鉛筆削り |
+| **I** | *kiha* 黒板 | *kihe* 言語、ことば | *kihi* チョーク |  | *kihu* 鉛筆削り |
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
 | **U** | *kuha* アルファベット |  |  | *kuho* 単語 |  |
 
@@ -257,13 +257,13 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaya* 概念、見当 |  | *kayi* 知ること | *kayo* 根拠、基礎 | *kayu* 原理、原則 |
-| **E** | *keya* 全知 | *keye* 博識 | *keyi* 科学 |  | *keyu* 無知 |
+| **A** | *kaya* 概念、見当 |  | *kayi* 知ること |  | *kayu* 原理、原則 |
+| **E** |  | *keye* 博識 | *keyi* 科学 |  |  |
 | **I** | *kiya* 科学的発見 |  |  | *kiyo* 研究（科学の） | *kiyu* 科学者 |
 | **O** |  |  |  | *koyo* 版 |  |
 | **U** | *kuya* 分析 |  |  |  |  |
 
-**もっと長い単語：** *keyidave* 科学的方法、*keyivela* 化学結合、*keyivoma* 博士、*keyubi* 素人、*kiyosi* 実験、*koyovi* 編集する、*kuyabi* アナリスト、分析する人、*kuyavi* 分析する。
+**もっと長い単語：** *kayisa* 全知、*kayisu* 無知、*keyidave* 科学的方法、*keyivela* 化学結合、*keyivoma* 博士、*kiyosi* 実験、*koyovi* 編集する、*kuyabi* アナリスト、分析する人、*kuyavi* 分析する。
 
 ## K-Z：哲学
 
@@ -271,11 +271,11 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaza* 形而上学 | *kaze* 存在論 | *kazi* 認識論 | *kazo* 現象学 | *kazu* 美学 |
-| **E** | *keza* 観念論 | *keze* 合理論 | *kezi* 物語、歴史 | *kezo* 経験論 | *kezu* 唯物論 |
-| **I** | *kiza* 独断論 | *kize* 実在論 | *kizi* 世界観 | *kizo* 懐疑論 | *kizu* ニヒリズム |
-| **O** | *koza* 禁欲主義 | *koze* ストア哲学 | *kozi* 人生哲学 | *kozo* エピクロス主義 | *kozu* 快楽主義 |
-| **U** | *kuza* 哲学の学派 | *kuze* 人文主義、ヒューマニズム | *kuzi* 実存主義 | *kuzo* 不条理主義 |  |
+| **A** | *kaza* 形而上学 |  | *kazi* 認識論 |  | *kazu* 美学 |
+| **E** |  | *keze* 合理論 | *kezi* 物語、歴史 | *kezo* 経験論 |  |
+| **I** | *kiza* 独断論 |  | *kizi* 世界観 |  | *kizu* ニヒリズム |
+| **O** |  | *koze* ストア哲学 |  | *kozo* エピクロス主義 |  |
+| **U** | *kuza* 哲学の学派 |  | *kuzi* 実存主義 |  |  |
 
 **もっと長い単語：** *kezibi* 歴史家、*kezidumo* 章、*kezigime* ロールプレイングゲーム、RPG、*kezivi* 物語る、*kozebi* ストア派の人、*kuzabi* 哲学者。
 

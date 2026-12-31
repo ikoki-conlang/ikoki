@@ -418,8 +418,8 @@
 
 | Ikoki | English |
 |---|---|
-| Bem prazo gi ve lumovi! | Your dog is spoiled! |
-| Ba ake. Ba lumovi bi so ne. | I know. I spoil him too much. |
+| Bem prazo gi ve lomevi! | Your dog is spoiled! |
+| Ba ake. Ba lomevi bi so ne. | I know. I spoil him too much. |
 | Uku bi aixo? | Does he obey? |
 | Hu. Bi kla oxia. | No. He always disobeys. |
 | Uzita, bi to pretivi bam vebu. | Yesterday he gnawed my shoe. |

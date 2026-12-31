@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · Español · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -52,11 +52,10 @@ Profundidad y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* membrana celular | *yare* citoplasma | *yari* orgánulo |  | *yaru* ADN |
-| **E** | *yera* genoma | *yere* cromosoma |  |  |  |
+| **A** | *yara* membrana celular |  | *yari* orgánulo |  | *yaru* ADN |
+| **E** |  | *yere* cromosoma |  |  |  |
 | **I** |  |  | *yiri* núcleo de la célula |  |  |
-| **O** | *yora* sistema del cuerpo |  | *yori* tejido del cuerpo |  | *yoru* neurona |
-| **U** | *yura* adrenalina | *yure* dopamina | *yuri* hormona | *yuro* serotonina | *yuru* melatonina |
+| **U** | *yura* adrenalina |  | *yuri* hormona |  | *yuru* melatonina |
 
 ## Y-S: Ejes del espacio
 
@@ -85,7 +84,7 @@ Profundidad y lugar.
 | **O** |  |  | *yodi* campo, prado |  |  |
 | **U** | *yuda* cráter |  | *yudi* cueva | *yudo* agujero, hoyo | *yudu* abismo |
 
-**Palabras más largas:** *yadisu* loma suave, cuchilla, *yideduxo* oasis, *yideprepu* lagarto, *yodidiso* chacra, finca pequeña, *yodiprado* tero (ave), *yudodi* madriguera, *yudodu* grieta profunda, *yudokime* falacia, *yudovi* perforar, *yudovoni* encaje.
+**Palabras más largas:** *yadisu* loma suave, cuchilla, *yideduxo* oasis, *yidekime* ascetismo, *yideprepu* lagarto, *yodidiso* chacra, finca pequeña, *yodiprado* tero (ave), *yudodi* madriguera, *yudodu* grieta profunda, *yudokime* falacia, *yudovi* perforar, *yudovoni* encaje.
 
 ## Y-L: Aguas y costa
 
@@ -99,7 +98,7 @@ Profundidad y vínculos.
 | **O** |  |  |  | *yolo* arroyo pequeño | *yolu* playa |
 | **U** |  | *yule* ola | *yuli* costa, orilla (del mar) |  |  |
 
-**Palabras más largas:** *yalisa* golfo, *yilasu* estanque, *yoludire* palmera, *yoluvibe* bikini, *yulekena* bluetooth, *yulenoki* oscilador, *yulepreku* resonancia, *yuleva* maremoto, tsunami, *yulevosu* microondas, *yulezare* difracción.
+**Palabras más largas:** *yalisa* golfo, *yilasu* estanque, *yoludire* palmera, *yoluvibe* bikini, *yulekena* bluetooth, *yulemesi* perturbación, *yulemesivi* perturbar, *yulenoki* oscilador, *yulepreku* resonancia, *yuleva* maremoto, tsunami, *yulevosu* microondas, *yulezare* difracción.
 
 ## Contrarios con Y
 

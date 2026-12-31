@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Matéria e pessoa.
 | **E** |  | *pebe* algodão |  |  |  |
 | **I** | *piba* vara |  |  |  |  |
 
-**Palavras maiores:** *pabebi* carpinteiro, *pabepuze* oboé, *paberu* cupim, *pabesekivi* entalhar, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
+**Palavras maiores:** *pabebi* carpinteiro, *pabekuke* lápis, *pabepogi* fósforo, *pabepuze* oboé, *paberu* cupim, *pabesekivi* entalhar, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
 
 ## P-M: Matéria mole
 
@@ -132,7 +132,7 @@ Matéria e ritmo.
 | **O** |  |  | *pogi* fogo |  |  |
 | **U** | *puga* fogueira |  |  |  | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fogos de artifício, *pogihuko* polêmica, *pogikeyi* termodinâmica, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogisapo* brasa, *pogisodi* chama, labareda, *pogisu* isqueiro, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar.
+**Palavras maiores:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fogos de artifício, *pogihuko* polêmica, *pogikeyi* termodinâmica, *pogileza* demônio, *pogimesi* revolta interior, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogisapo* brasa, *pogisodi* chama, labareda, *pogisu* isqueiro, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -145,7 +145,7 @@ Matéria e fazer.
 | **I** | *piva* cola |  |  |  |  |
 | **O** |  |  | *povi* cera |  |  |
 
-**Palavras maiores:** *pavisi* porcelana, *pevori* lula (o molusco), *pivavi* colar com cola, *povikuke* giz de cera.
+**Palavras maiores:** *pavisi* porcelana, *pevori* lula (o molusco), *pivasi* fita adesiva, *pivavi* colar com cola, *povikuke* giz de cera.
 
 ## P-S: Metais
 
@@ -199,7 +199,7 @@ Matéria e lugar.
 | **O** |  |  |  |  | *podu* montanha |
 | **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *pedadofa* mangue, *pedaduxo* pântano, *pedasu* lodo, *pedinimo* commodity, *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedisu* terreno, *pedivavo* pá, *pedivela* gravidade, *pedivi* cavar, *pidegeba* bolinha de gude, *podudipo* barranco, penhasco, *podudoya* planalto, *pudodega* laje, *pudokeyi* geologia, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudosa* rochedo, rocha, *pudoseki* mosaico, *pudosu* cascalho, *pudovavo* picareta, *pudovosu* betoneira.
+**Palavras maiores:** *pedadofa* mangue, *pedaduxo* pântano, *pedageba* slime, monstrinho de gosma, *pedasu* lodo, *pedikime* realismo, *pedinimo* commodity, *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedisu* terreno, *pedivavo* pá, *pedivela* gravidade, *pedivi* cavar, *pidegeba* bolinha de gude, *podubito* ogro, oni, *podudipo* barranco, penhasco, *podudoya* planalto, *pudodega* laje, *pudodosu* fundamento, *pudokeyi* geologia, *pudokime* materialismo, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudosa* rochedo, rocha, *pudoseki* mosaico, *pudosu* cascalho, *pudovavo* picareta, *pudovosu* betoneira.
 
 ## P-L: Água, óleo e gelo
 
@@ -244,7 +244,7 @@ Matéria e altura.
 | **O** | *poza* fumaça |  |  |  |  |
 | **U** |  | *puze* ar |  |  | *puzu* vácuo |
 
-**Palavras maiores:** *pozadi* chaminé, *pozakopi* cigarro, *pozaprifo* bacon, *pozasi* uísque, *pozasigo* gás carbônico, *pozavi* fumar, *puzebeha* bronquite, *puzebivo* flutuar, *puzegeba* balão, *puzehoma* falta de ar, *puzepaso* alumínio, *puzesigo* nitrogênio, *puzeva* ofegar, *puzevubo* paraquedas.
+**Palavras maiores:** *pozadi* chaminé, *pozakopi* cigarro, *pozaprifo* bacon, *pozasi* uísque, *pozasigo* gás carbônico, *pozavi* fumar, *puzebeha* bronquite, *puzebivo* flutuar, *puzegeba* balão, *puzehoma* falta de ar, *puzekime* absurdismo, *puzepaso* alumínio, *puzesigo* nitrogênio, *puzeva* ofegar, *puzevubo* paraquedas.
 
 ## Contrários com P
 

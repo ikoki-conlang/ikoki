@@ -399,13 +399,13 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | ikoki | Español | Al revés |
 |---|---|---|
 | *lone* | dragón |  |
-| *lona* | hada |  |
-| *lonu* | monstruo |  |
+| *lezaboti* | hada |  |
+| *omaproda* | monstruo |  |
 | *luzu* | fantasma |  |
 | *loze* | magia, brujería |  |
 | *lozi* | bruja, brujo |  |
 | *lozehi* | hechizo, encantamiento |  |
 | *soka* | espejo |  |
 | *kiba* | héroe, heroína |  |
-| *mera* | esperanza |  |
+| *mira* | esperanza |  |
 | *heri* | secreto |  |

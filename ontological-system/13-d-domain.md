@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ Place and comparison.
 | **O** | *dofa* forest |  |  |  |  |
 | **U** |  |  |  | *dufo* border, threshold |  |
 
-**Longer words:** *dofara* werewolf, *dofare* jaguar, *dofaru* coyote, *dufodi* customs, *dufovi* to limit.
+**Longer words:** *dofabito* elf, *dofara* werewolf, *dofare* jaguar, *dofaru* coyote, *dufodi* customs, *dufovi* to limit.
 
 ## D-P: Shops and work: where people buy, make and eat
 
@@ -64,7 +64,7 @@ Place and matter.
 | **O** |  | *dope* pizzeria |  | *dopo* snack bar | *dopu* market, fair |
 | **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapusi* stand, *depibi* attendant, clerk, *dipopetu* debris, rubble, *diposa* rampart, city wall, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopukuse* market order, *dopusa* supermarket, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker, *dupevi* to manufacture, *dupevimo* manufacturing.
+**Longer words:** *dapusi* stand, *depibi* attendant, clerk, *dipodoya* shelf, *dipopetu* debris, rubble, *diposa* rampart, city wall, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopukuse* market order, *dopusa* supermarket, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker, *dupevi* to manufacture, *dupevimo* manufacturing.
 
 ## D-K: School: the places
 
@@ -140,7 +140,7 @@ Place and making.
 | **I** | *diva* access |  | *divi* crossing |  | *divu* blockage |
 | **O** |  |  |  |  | *dovu* bridge |
 
-**Longer words:** *davedipo* barrier, *davedu* road shoulder, *davesu* shortcut, *devideru* flood, *devigemi* carnival, *devigube* skateboarding, skateboard, *devikihe* slang, *devimabo* protest march, *devipodu* speed bump, *devizare* traffic light, *divuvi* to block.
+**Longer words:** *davedipo* barrier, *davedu* road shoulder, *davepudo* obstacle, *davepudovi* to clog, to obstruct, *davesu* shortcut, *devibito* layperson, *devideru* flood, *devigemi* carnival, *devigube* skateboarding, skateboard, *devikihe* slang, *devimabo* protest march, *devipodu* speed bump, *devizare* traffic light, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -251,7 +251,7 @@ Place and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daza* cupboard, cabinet, closet |  | *dazi* bookshelf | *dazo* shelf | *dazu* drawer |
+| **A** | *daza* cupboard, cabinet, closet |  | *dazi* bookshelf |  | *dazu* drawer |
 | **E** |  | *deze* blanket |  | *dezo* pillow |  |
 | **I** |  |  | *dizi* destiny of the soul |  |  |
 

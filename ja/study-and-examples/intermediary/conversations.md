@@ -418,8 +418,8 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Bem prazo gi ve lumovi! | あなたの犬は甘やかされていますね！ |
-| Ba ake. Ba lumovi bi so ne. | そうなんです。甘やかしすぎです。 |
+| Bem prazo gi ve lomevi! | あなたの犬は甘やかされていますね！ |
+| Ba ake. Ba lomevi bi so ne. | そうなんです。甘やかしすぎです。 |
 | Uku bi aixo? | 言うことを聞きますか？ |
 | Hu. Bi kla oxia. | いいえ。いつも逆らいます。 |
 | Uzita, bi to pretivi bam vebu. | 昨日、私の靴をかじりました。 |

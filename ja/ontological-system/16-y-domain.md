@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -52,11 +52,10 @@ _バージョン0.071a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* 細胞膜 | *yare* 細胞質 | *yari* 細胞小器官 |  | *yaru* DNA |
-| **E** | *yera* ゲノム | *yere* 染色体 |  |  |  |
+| **A** | *yara* 細胞膜 |  | *yari* 細胞小器官 |  | *yaru* DNA |
+| **E** |  | *yere* 染色体 |  |  |  |
 | **I** |  |  | *yiri* 細胞核 |  |  |
-| **O** | *yora* 器官系（体の） |  | *yori* 組織（体の） |  | *yoru* 神経細胞 |
-| **U** | *yura* アドレナリン | *yure* ドーパミン | *yuri* ホルモン | *yuro* セロトニン | *yuru* メラトニン |
+| **U** | *yura* アドレナリン |  | *yuri* ホルモン |  | *yuru* メラトニン |
 
 ## Y-S：空間の軸
 
@@ -85,7 +84,7 @@ _バージョン0.071a_
 | **O** |  |  | *yodi* 野原 |  |  |
 | **U** | *yuda* 噴火口、クレーター |  | *yudi* 洞窟 | *yudo* 穴 | *yudu* 深い淵 |
 
-**もっと長い単語：** *yadisu* なだらかな丘、*yideduxo* オアシス、*yideprepu* とかげ、*yodidiso* 小さな農場、*yodiprado* なんべいたげり（鳥）、*yudodi* 巣穴、*yudodu* 裂け目、*yudokime* 詭弁、*yudovi* 穴をあける、*yudovoni* レース（布）。
+**もっと長い単語：** *yadisu* なだらかな丘、*yideduxo* オアシス、*yidekime* 禁欲主義、*yideprepu* とかげ、*yodidiso* 小さな農場、*yodiprado* なんべいたげり（鳥）、*yudodi* 巣穴、*yudodu* 裂け目、*yudokime* 詭弁、*yudovi* 穴をあける、*yudovoni* レース（布）。
 
 ## Y-L：水と海岸
 
@@ -99,7 +98,7 @@ _バージョン0.071a_
 | **O** |  |  |  | *yolo* 小さな沢 | *yolu* 浜辺 |
 | **U** |  | *yule* 波（海の） | *yuli* 海岸 |  |  |
 
-**もっと長い単語：** *yalisa* 入り江、大きな湾、*yilasu* ため池、*yoludire* やしの木、*yoluvibe* ビキニ、*yulekena* ブルートゥース、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
+**もっと長い単語：** *yalisa* 入り江、大きな湾、*yilasu* ため池、*yoludire* やしの木、*yoluvibe* ビキニ、*yulekena* ブルートゥース、*yulemesi* 心の乱れ、*yulemesivi* 心を乱す、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
 
 ## Yのある反対語
 

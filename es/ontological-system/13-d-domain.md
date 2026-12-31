@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ Lugar y comparación.
 | **O** | *dofa* bosque |  |  |  |  |
 | **U** |  |  |  | *dufo* frontera, umbral |  |
 
-**Palabras más largas:** *dofara* hombre lobo, *dofare* jaguar, *dofaru* coyote, *dufodi* aduana, *dufovi* limitar.
+**Palabras más largas:** *dofabito* elfo, elfa, *dofara* hombre lobo, *dofare* jaguar, *dofaru* coyote, *dufodi* aduana, *dufovi* limitar.
 
 ## D-P: Tiendas y trabajo: donde se compra, se hace y se come
 
@@ -64,7 +64,7 @@ Lugar y materia.
 | **O** |  | *dope* pizzería |  | *dopo* cafetería | *dopu* mercado, feria |
 | **U** | *dupa* pastelería, confitería | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palabras más largas:** *dapusi* puesto de venta, *depibi* dependiente, quien atiende, *dipopetu* escombros, *diposa* muralla, *dipubi* carnicero, *dopubamo* derecho del consumidor, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopukuse* orden a mercado, *dopusa* supermercado, *dopusi* establecimiento, *dopuvile* bolsa de compras, *dupabi* pastelero, *dupebi* fabricante, *dupevi* fabricar, *dupevimo* fabricación.
+**Palabras más largas:** *dapusi* puesto de venta, *depibi* dependiente, quien atiende, *dipodoya* estante, *dipopetu* escombros, *diposa* muralla, *dipubi* carnicero, *dopubamo* derecho del consumidor, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopukuse* orden a mercado, *dopusa* supermercado, *dopusi* establecimiento, *dopuvile* bolsa de compras, *dupabi* pastelero, *dupebi* fabricante, *dupevi* fabricar, *dupevimo* fabricación.
 
 ## D-K: Escuela: los lugares
 
@@ -140,7 +140,7 @@ Lugar y hacer.
 | **I** | *diva* acceso |  | *divi* travesía |  | *divu* bloqueo |
 | **O** |  |  |  |  | *dovu* puente |
 
-**Palabras más largas:** *davedipo* barrera, *davedu* arcén, banquina, *davesu* atajo, *devideru* inundación, *devigemi* carnaval, *devigube* patineta, skate, *devikihe* jerga, *devimabo* marcha de protesta, manifestación, *devipodu* lomo de burro, badén, *devizare* semáforo, *divuvi* bloquear.
+**Palabras más largas:** *davedipo* barrera, *davedu* arcén, banquina, *davepudo* obstáculo, *davepudovi* obstruir, atascar, *davesu* atajo, *devibito* lego, no experto, *devideru* inundación, *devigemi* carnaval, *devigube* patineta, skate, *devikihe* jerga, *devimabo* marcha de protesta, manifestación, *devipodu* lomo de burro, badén, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Naturaleza
 
@@ -251,7 +251,7 @@ Lugar y altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daza* armario, clóset |  | *dazi* estantería, librero | *dazo* estante | *dazu* cajón |
+| **A** | *daza* armario, clóset |  | *dazi* estantería, librero |  | *dazu* cajón |
 | **E** |  | *deze* manta, cobija |  | *dezo* almohada |  |
 | **I** |  |  | *dizi* destino del alma |  |  |
 

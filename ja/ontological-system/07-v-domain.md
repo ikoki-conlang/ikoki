@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -198,7 +198,7 @@ _バージョン0.071a_
 | **O** |  | *vone* ピン | *voni* 布 | *vono* 継ぎ当て |  |
 | **U** | *vuna* 色鮮やかな |  | *vuni* 模様、柄 |  | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*venovi* ボタンをとめる、*vonibexi* かつら、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonigori* 音楽の織り方、*vonisa* スーツ、背広、*vonisase* しま模様、*voniso* フェルト、*vonisu* 端切れ、*vonisube* すそ、*vonivi* 着る、服を着せる、*vonovi* 継ぎを当てる、*vunari* クジャク。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*venovi* ボタンをとめる、*vonibexi* かつら、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonigori* 音楽の織り方、*vonisa* スーツ、背広、*vonisase* しま模様、*voniso* フェルト、*vonisu* 端切れ、*vonisube* すそ、*vonivela* リボン、テープ、*vonivi* 着る、服を着せる、*vonovi* 継ぎを当てる、*vunari* クジャク。
 
 ## V-D：旅行
 
@@ -226,7 +226,7 @@ _バージョン0.071a_
 | **O** |  | *vole* リュックサック |  | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン |  | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevaho* 注射器、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velanoki* 巻き尺、*velava* 投げ縄で捕まえる、*velavido* トレーラー、レッカー車、*velaxivo* 滑車、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevaho* 注射器、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velanoki* 巻き尺、*velava* 投げ縄で捕まえる、*velavido* トレーラー、レッカー車、*velaxivo* 滑車、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulobito* 婚約者、*vulopresa* ドーナツ。
 
 ## V-X：衣装と織物
 
@@ -250,7 +250,7 @@ _バージョン0.071a_
 | **A** | *vaya* メス（手術の） |  | *vayi* 医療器具 |  | *vayu* 体温計、温度計 |
 | **E** |  | *veye* 車いす |  | *veyo* 松葉づえ | *veyu* 鍵 |
 | **I** | *viya* 望遠鏡 |  | *viyi* 顕微鏡 |  | *viyu* レンズ |
-| **O** | *voya* ドライヤー | *voye* かみそり |  |  |  |
+| **O** |  | *voye* かみそり |  |  |  |
 | **U** |  |  |  |  | *vuyu* つえ |
 
 **もっと長い単語：** *veyusi* キーホルダー、*veyuvi* 鍵をかける、*veyuyudo* 錠、鍵穴。

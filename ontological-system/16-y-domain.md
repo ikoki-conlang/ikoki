@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -52,11 +52,10 @@ Depth and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yara* cell membrane | *yare* cytoplasm | *yari* organelle |  | *yaru* DNA |
-| **E** | *yera* genome | *yere* chromosome |  |  |  |
+| **A** | *yara* cell membrane |  | *yari* organelle |  | *yaru* DNA |
+| **E** |  | *yere* chromosome |  |  |  |
 | **I** |  |  | *yiri* cell nucleus |  |  |
-| **O** | *yora* body system |  | *yori* body tissue |  | *yoru* neuron |
-| **U** | *yura* adrenaline | *yure* dopamine | *yuri* hormone | *yuro* serotonin | *yuru* melatonin |
+| **U** | *yura* adrenaline |  | *yuri* hormone |  | *yuru* melatonin |
 
 ## Y-S: Axes of space
 
@@ -85,7 +84,7 @@ Depth and place.
 | **O** |  |  | *yodi* field, meadow |  |  |
 | **U** | *yuda* crater |  | *yudi* cave | *yudo* hole | *yudu* abyss |
 
-**Longer words:** *yadisu* coxilha, rolling hill, *yideduxo* oasis, *yideprepu* lizard, *yodidiso* small farm, *yodiprado* southern lapwing, *yudodi* burrow, *yudodu* rift, *yudokime* fallacy, *yudovi* to pierce, *yudovoni* lace.
+**Longer words:** *yadisu* coxilha, rolling hill, *yideduxo* oasis, *yidekime* asceticism, *yideprepu* lizard, *yodidiso* small farm, *yodiprado* southern lapwing, *yudodi* burrow, *yudodu* rift, *yudokime* fallacy, *yudovi* to pierce, *yudovoni* lace.
 
 ## Y-L: Waters and coast
 
@@ -99,7 +98,7 @@ Depth and links.
 | **O** |  |  |  | *yolo* brook, creek | *yolu* beach |
 | **U** |  | *yule* wave (of the sea) | *yuli* coast, shore |  |  |
 
-**Longer words:** *yalisa* gulf, *yilasu* pond (dammed), *yoludire* palm tree, *yoluvibe* bikini, *yulekena* Bluetooth, *yulenoki* oscillator, *yulepreku* resonance, *yuleva* tsunami, *yulevosu* microwave, *yulezare* diffraction.
+**Longer words:** *yalisa* gulf, *yilasu* pond (dammed), *yoludire* palm tree, *yoluvibe* bikini, *yulekena* Bluetooth, *yulemesi* disturbance (of the mind), *yulemesivi* to disturb, *yulenoki* oscillator, *yulepreku* resonance, *yuleva* tsunami, *yulevosu* microwave, *yulezare* diffraction.
 
 ## Opposites with Y
 

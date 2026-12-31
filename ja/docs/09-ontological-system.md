@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · [Español](../../es/docs/09-ontological-system.md) · 日本語*
 
-_バージョン0.071a_
+_バージョン0.072a_
 
 ## 概要
 
@@ -23,11 +23,11 @@ _バージョン0.071a_
 | 7 | [**V**](../ontological-system/07-v-domain.md) | 作ること：動作、仕事、そのための道具 | 働き：順番、説明する文 | *vido* 車、*veyu* かぎ |
 | 8 | [**R**](../ontological-system/08-r-domain.md) | 命と状態 | 自分の小辞はない | *priso* コーヒー、*prazo* 犬 |
 | 9 | [**S**](../ontological-system/09-s-domain.md) | 形と限界 | 限界：～から、～まで | *soku* 映画、*safi* 赤 |
-| 10 | [**F**](../ontological-system/10-f-domain.md) | 比較 | もっと、もっと少なく、同じ | *fape* 知っている、*fimi* 質 |
+| 10 | [**F**](../ontological-system/10-f-domain.md) | 比較 | もっと、もっと少なく、同じ | *fapivi* 知っている、*fimi* 質 |
 | 11 | [**H**](../ontological-system/11-h-domain.md) | 確かさと話すこと | はい、いいえ、たぶん | *himi* 裁判、*hari* 意見 |
 | 12 | [**N**](../ontological-system/12-n-domain.md) | 量 | すべて、いくつか、なし | *name* お金、*nema* 値段 |
 | 13 | [**D**](../ontological-system/13-d-domain.md) | 場所 | これ、あれ | *diso* 家、*dabe* 国 |
-| 14 | [**L**](../ontological-system/14-l-domain.md) | つながりと仲間 | そして、でも、もし | *lizi* 聖なるもの、*lumo* 助け |
+| 14 | [**L**](../ontological-system/14-l-domain.md) | つながりと仲間 | そして、でも、もし | *lizi* 聖なるもの、*evisi* 助け |
 | 15 | [**X**](../ontological-system/15-x-domain.md) | 左右 | 右と左 | *xiva* 車の流れ、*unibovi* ポーンの二マス進み |
 | 16 | [**Y**](../ontological-system/16-y-domain.md) | 奥行き | 前と後ろ | *yolu* 浜辺、*yaru* DNA |
 | 17 | [**Z**](../ontological-system/17-z-domain.md) | 高さ | 上と下 | *zare* 光、*zido* 惑星 |

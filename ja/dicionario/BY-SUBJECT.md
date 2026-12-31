@@ -311,7 +311,7 @@
 | iki | どうやって |
 | oko | いくつ、どのくらい |
 | uku | ～ですか（はい・いいえの質問の始まり） |
-| kiho | 鉛筆 |
+| pabekuke | 鉛筆 |
 | ikohe | つづり、正書法 |
 | kihu | 鉛筆削り |
 | akivi | 暗記する |
@@ -376,7 +376,7 @@
 | ele | 一方で |
 | olo | とにかく |
 | ulu | ついに、結局 |
-| lefi | リボン、テープ |
+| vonivela | リボン、テープ |
 | lefo | 靴ひも |
 | elisi | 例 |
 
@@ -554,16 +554,16 @@
 | pulavi | すすぐ |
 | opevu | 巻く |
 | busoso | 拍手する、拍手 |
-| hona | 宣言する |
-| honi | 表現する |
+| hukovi | 宣言する |
+| mesivi | 表現する |
 | hono | 言及する |
 | anivuvi | なめらかにする、アイロンをかける |
-| mare | ほほえむ |
-| tavo | 解決する |
+| mimu | ほほえむ |
+| tovo | 解決する |
 | toso | 時間がかかる |
-| hora | 訂正する、直す |
-| lepu | 裏切る |
-| homi | 告発する、責める |
+| hara | 訂正する、直す |
+| bafovasovi | 裏切る |
+| boxuhoxivi | 告発する、責める |
 | misu | 苦しむ |
 
 ## 争いの動作
@@ -829,17 +829,17 @@
 | praza | 超越 |
 | prazi | 存在者 |
 | prazu | 内在 |
-| preza | 現実態（哲学） |
-| prezi | 生成、なること |
-| prezu | 可能態（哲学） |
+| prazisa | 現実態（哲学） |
+| iridave | 生成、なること |
+| prazisu | 可能態（哲学） |
 | priza | 本質 |
 | prizi | 実体（哲学） |
-| prizo | 属性 |
+| prizusi | 属性 |
 | prizu | 偶有性（哲学） |
-| proza | 絶対 |
+| pruzasa | 絶対 |
 | proze | 絶対的必然 |
-| prozi | 偶然性、偶有 |
-| prozu | 無 |
+| prozesu | 偶然性、偶有 |
+| unudeba | 無 |
 | pruza | 一者（万物の一体性） |
 | pruzi | 二元性 |
 | pruzu | 多数性 |
@@ -965,7 +965,7 @@
 | bexidu | 髪の房 |
 | bexise | シャンプー |
 | bexiso | リンス、コンディショナー |
-| voya | ドライヤー |
+| bexivosu | ドライヤー |
 | bexisu | 染毛剤 |
 
 ## きずな
@@ -973,25 +973,25 @@
 | 単語 | 日本語 |
 |---|---|
 | lama | 友愛、兄弟愛 |
-| lumo | 助け |
+| evisi | 助け |
 | lami | つながり、関係 |
-| lema | 支え、支援 |
-| lemi | 交流、やりとり |
-| lemu | ボイコット |
+| bevisi | 支え、支援 |
+| lamisi | 交流、やりとり |
+| usodopu | ボイコット |
 | lima | 尊敬、敬意 |
-| lime | 思いやり、配慮 |
+| limasi | 思いやり、配慮 |
 | limi | 態度 |
 | limu | 屈辱 |
-| loma | キス |
+| luma | キス |
 | lome | 愛情、優しさ |
-| lomi | 接触 |
+| ufrisi | 接触 |
 | lomo | つつくこと |
-| lomu | 平手打ち |
+| lomosa | 平手打ち |
 | ohime | 許し |
-| lume | 和解 |
-| limevi | 考慮する |
-| lemivi | 交流する、やりとりする |
-| lomavi | キスする |
+| egimesi | 和解 |
+| limavi | 考慮する |
+| lamivi | 交流する、やりとりする |
+| lumavi | キスする |
 | lumi | 共感 |
 | ohame | 最高の許し |
 | oheme | 強い許し |
@@ -1007,9 +1007,9 @@
 | olepe | 強い仲間意識 |
 | olope | 少しの仲間意識 |
 | olupe | ほんのわずかな仲間意識 |
-| liro | 恋愛 |
+| lalasi | 恋愛 |
 | lilabi | 花嫁、花婿 |
-| lirovi | 口説く |
+| lalavi | 口説く |
 
 ## 法律の分野
 
@@ -1150,12 +1150,12 @@
 | 単語 | 日本語 |
 |---|---|
 | tihi | 回、～度 |
-| tahe | 出来事 |
+| tuhi | 出来事 |
 | taha | 運命 |
 | tahi | 事情、状況 |
-| taho | 偶然の一致 |
+| tahusi | 偶然の一致 |
 | tahu | 偶然 |
-| tehi | 現象 |
+| tuhisa | 現象 |
 
 ## チェス
 
@@ -1259,9 +1259,9 @@
 | 単語 | 日本語 |
 |---|---|
 | fika | クラス、級 |
-| fike | カテゴリー |
+| fikasi | カテゴリー |
 | fiki | 種類 |
-| fiko | 型、バージョン |
+| fikisu | 型、バージョン |
 | fiku | 見本 |
 | fikivi | 分類する |
 | fimi | 質、品質 |
@@ -1459,9 +1459,9 @@
 
 | 単語 | 日本語 |
 |---|---|
-| file | 類似 |
+| filisi | 類似 |
 | fili | 比較 |
-| filo | 対照、対比 |
+| upipriko | 対照、対比 |
 | filu | 矛盾 |
 | fali | 対応する |
 
@@ -1501,7 +1501,7 @@
 | 単語 | 日本語 |
 |---|---|
 | fapi | 知られている、有名な |
-| fape | 知っている（人・場所を） |
+| fapivi | 知っている（人・場所を） |
 | ve pote | さびた |
 | ve pano | ほこりっぽい |
 | ve silu | 混ざった、ハイブリッドの |
@@ -1570,9 +1570,9 @@
 | laka | 導入、序論 |
 | laki | 文脈 |
 | laku | 結論 |
-| leka | 視点、見方 |
+| bosidave | 視点、見方 |
 | leke | 取り組み方 |
-| leki | 側面（物事の） |
+| lakisu | 側面（物事の） |
 | leko | 焦点 |
 | lakavi | 導入する、紹介する（話題を） |
 
@@ -1965,20 +1965,20 @@
 | 単語 | 日本語 |
 |---|---|
 | maga | 情熱 |
-| mage | 喜び、快楽 |
+| mego | 喜び、快楽 |
 | magi | 欲望 |
 | magu | 好み |
 | epibo | 空腹 |
 | esibo | のどの渇き |
-| megi | 必要 |
-| megu | 吐き気 |
+| mugi | 必要 |
+| bodamesi | 吐き気 |
 | miga | 野心 |
-| mige | 関心、興味 |
+| migu | 関心、興味 |
 | migi | 意志 |
 | magivi | 望む、欲する |
-| magevi | 味わい楽しむ、好む |
+| megovi | 味わい楽しむ、好む |
 | epiboti | 断食 |
-| mago | 魅力、ひかれること |
+| mesivela | 魅力、ひかれること |
 | magofi | 同性愛の |
 | epabo | 激しい空腹 |
 | epebo | 強い空腹 |
@@ -2041,17 +2041,17 @@
 
 | 単語 | 日本語 |
 |---|---|
-| mera | 希望 |
+| mira | 希望 |
 | emifo | 驚き |
-| mire | 魅惑 |
+| mari | 魅惑 |
 | miri | 感動、感情の動き |
 | erimo | 恋しさ、なつかしさ |
 | mere | 心配 |
-| meru | 後悔 |
+| muri | 後悔 |
 | urimahi | 嘆き |
 | emifovi | 驚かせる |
-| mirevi | 魅了する |
-| meruvi | 後悔する |
+| marivi | 魅了する |
+| murivi | 後悔する |
 | eramo | 激しい恋しさ |
 | eremo | 強い恋しさ |
 | eromo | 少しの恋しさ |
@@ -2083,20 +2083,20 @@
 | prava | 生存、存在 |
 | pravi | 条件、状態 |
 | pravu | 絶滅 |
-| preva | 進化 |
+| izebiro | 進化 |
 | preve | 改善 |
-| previ | 変化、変身 |
+| tuvasa | 変化、変身 |
 | prevo | 悪化 |
-| prevu | 衰え、腐敗 |
+| izobiro | 衰え、腐敗 |
 | priva | 種（生物の） |
-| prive | 品種 |
+| privasu | 品種 |
 | privi | 生き物 |
-| privo | 細胞 |
+| birovuso | 細胞 |
 | privu | 遺伝子 |
-| previvi | 変える、変身させる |
-| prova | 自然選択 |
+| tuvasavi | 変える、変身させる |
+| birogaxo | 自然選択 |
 | prove | 適応 |
-| provi | 遺伝 |
+| bolabiro | 遺伝 |
 | provo | 突然変異 |
 | provovi | 突然変異する |
 
@@ -2201,7 +2201,7 @@
 | namekime | 資本主義 |
 | nusokime | 社会主義 |
 | botikime | フェミニズム |
-| lapu pa prive | 人種差別 |
+| lapu pa privasu | 人種差別 |
 | vo bamo | 法令集、法制 |
 | gra duhe | 大洋 |
 | pa name | お金の、金融の |
@@ -2325,19 +2325,19 @@
 | hu ika | 忘れられない |
 | ve mere | 心配している |
 | ve emiho | 傷ついた（心が） |
-| ve meru | 後悔している |
+| ve muri | 後悔している |
 | ve emifo | 驚いた |
 | ve erimo | 恋しがっている、なつかしい |
 | ve maga | 恋している、情熱的な |
 | ve emilo | 嫉妬している |
 | ve enimo | うらやんでいる |
 | ve miga | 野心的な |
-| ve mige | 興味のある |
+| ve migu | 興味のある |
 | ve masi | 機嫌のいい |
-| ve muro | がっかりした |
+| ve uvimesi | がっかりした |
 | ve moso | 不安な |
-| ve mizo | 悩んでいる、動揺した |
-| ve mazo | 衝動的な |
+| ve yulemesi | 悩んでいる、動揺した |
+| ve bovamesi | 衝動的な |
 | ve lome | 愛情深い、優しい |
 | ve obire | ほっとした |
 | ve omatoli | びっくりした、おびえた |
@@ -2438,10 +2438,10 @@
 | masi | 気分、機嫌 |
 | mesi | 感情、気持ち |
 | misi | 感覚 |
-| miso | 不快、迷惑 |
-| mosi | 緊張 |
+| misisu | 不快、迷惑 |
+| mososi | 緊張 |
 | moso | 不安 |
-| misovi | じゃまをする、不快にする |
+| misisuvi | じゃまをする、不快にする |
 
 ## 学問
 
@@ -2466,7 +2466,7 @@
 | kode | 専門家 |
 | dakobi | 学生、生徒 |
 | kodo | 初心者 |
-| keyubi | 素人 |
+| devibito | 素人 |
 | kadavi | 哲学する |
 | kunokeyi | ロボット工学 |
 | tenikeyi | 考古学 |
@@ -2689,12 +2689,12 @@
 | 単語 | 日本語 |
 |---|---|
 | kaya | 概念、見当 |
-| kayo | 根拠、基礎 |
+| pudodosu | 根拠、基礎 |
 | kayu | 原理、原則 |
-| keya | 全知 |
+| kayisa | 全知 |
 | keye | 博識 |
 | kayi | 知ること |
-| keyu | 無知 |
+| kayisu | 無知 |
 
 ## 気体と金属
 
@@ -2765,7 +2765,7 @@
 | lozesa | 魔法の杖（長い） |
 | lozedi | ポータル、転移門 |
 | lozetu | 使い魔 |
-| lanehi | 予言 |
+| texakuho | 予言 |
 | irobi | 治療師、ヒーラー |
 | gerubi | 吟遊詩人 |
 | kopisa | 巻物 |
@@ -2782,12 +2782,12 @@
 | kinavu | ラグ、遅延（通信の） |
 | gimeprotu | グリッチ、一瞬の乱れ |
 | kunobi | サイボーグ |
-| lonabi | エルフ |
+| dofabito | エルフ |
 | posubi | ドワーフ（空想の） |
-| lonuba | オーク（怪物） |
-| lonubu | ゴブリン |
-| lonuri | ゾンビ |
-| lonusu | スライム |
+| omabito | オーク（怪物） |
+| omabitosu | ゴブリン |
+| irabito | ゾンビ |
+| pedageba | スライム |
 | pogiri | 不死鳥、フェニックス |
 | kibaba | スーパーヒーロー |
 | ehehe | ははは、笑（ネット用語） |
@@ -2799,14 +2799,14 @@
 | egi ari | 復活する、生まれ変わる |
 | ve kuri | 伝説の |
 | agasu vore | 会心の一撃、クリティカルヒット |
-| lona pruve | ユニコーン |
+| lezaboti pruve | ユニコーン |
 | zedibito | 宇宙人 |
 | tinevade | 時間旅行、タイムトラベル |
 | efa deba | 異世界 |
 | amizu kovubito | 推しキャラ、嫁・旦那（オタク用語） |
 | fa abipu | 親友 |
 | hukobi | 声優 |
-| lonubi | 鬼 |
+| podubito | 鬼 |
 | vadekezibi | 冒険者 |
 
 ## 幾何学
@@ -2955,10 +2955,10 @@
 | tevo | 休戦、一休み |
 | tiva | 機会、チャンス |
 | obire | 安堵 |
-| tive | 変化 |
+| tuva | 変化 |
 | tivi | 状況 |
 | teve | 挑戦、課題 |
-| tivo | 障害、妨げ |
+| davepudo | 障害、妨げ |
 | tivu | 危機 |
 | obare | 最高の安堵 |
 | obere | 強い安堵 |
@@ -3273,7 +3273,7 @@
 | emiho | 心の傷つき |
 | emilo | 嫉妬 |
 | enimo | うらやみ |
-| muro | 失望 |
+| uvimesi | 失望 |
 | emaho | 激しい心の傷 |
 | emeho | 強い心の傷 |
 | emoho | 少しの心の傷 |
@@ -3406,10 +3406,10 @@
 
 | 単語 | 日本語 |
 |---|---|
-| moya | 空想にふける |
+| mayavi | 空想にふける |
 | moyo | 自分の内を見つめる |
-| moyu | トランス状態に入る |
-| moyi | 瞑想する |
+| mayuvi | トランス状態に入る |
+| mayivi | 瞑想する |
 | moye | じっと眺める、観想する |
 
 ## 内なる生活
@@ -3417,17 +3417,17 @@
 | 単語 | 日本語 |
 |---|---|
 | maza | 自制、自己統御 |
-| maze | 節制 |
+| izimesi | 節制 |
 | mazi | 道徳的選択 |
-| mazo | 衝動 |
-| meza | 運命愛 |
+| bovamesi | 衝動 |
+| mesidave | 運命愛 |
 | meze | 受け入れること |
-| mezi | 同意（哲学の） |
+| mezesi | 同意（哲学の） |
 | mezo | あきらめ、諦観 |
-| mezu | 心の反抗 |
+| pogimesi | 心の反抗 |
 | miza | 不動心 |
 | mizi | 情動 |
-| mizo | 心の乱れ |
+| yulemesi | 心の乱れ |
 | mizu | 苦悩 |
 | moza | 善 |
 | moze | 望ましいもの（ストア派） |
@@ -3437,8 +3437,8 @@
 | muza | 逆境の予想（ストア派） |
 | muzi | 今への集中 |
 | muzu | 良心の点検 |
-| mezivi | 同意を与える（心の中で） |
-| mizova | 心を乱す |
+| mezevi | 同意を与える（心の中で） |
+| yulemesivi | 心を乱す |
 
 ## 虫
 
@@ -3493,13 +3493,13 @@
 | bode | 膀胱 |
 | bedubuye | 歯ぐき |
 | buga | 骨格、骸骨 |
-| yora | 器官系（体の） |
-| yori | 組織（体の） |
-| yoru | 神経細胞 |
+| besudeba | 器官系（体の） |
+| besuvolu | 組織（体の） |
+| bibebiyo | 神経細胞 |
 | yura | アドレナリン |
-| yure | ドーパミン |
+| gaxobure | ドーパミン |
 | yuri | ホルモン |
-| yuro | セロトニン |
+| mesibure | セロトニン |
 | yuru | メラトニン |
 
 ## 細胞の中
@@ -3507,11 +3507,11 @@
 | 単語 | 日本語 |
 |---|---|
 | yara | 細胞膜 |
-| yare | 細胞質 |
+| biropilo | 細胞質 |
 | yari | 細胞小器官 |
 | yiri | 細胞核 |
 | yaru | DNA |
-| yera | ゲノム |
+| birokahe | ゲノム |
 | yere | 染色体 |
 
 ## 楽器
@@ -3599,9 +3599,9 @@
 | 単語 | 日本語 |
 |---|---|
 | maya | 空想にふけること |
-| maye | 観想 |
+| moyesi | 観想 |
 | mayi | 瞑想 |
-| mayo | 内省 |
+| moyosi | 内省 |
 | mayu | トランス状態 |
 
 ## 宝飾品と宝石
@@ -3659,7 +3659,7 @@
 | hamo | 裁判所 |
 | himu | 判事 |
 | home | 罰金 |
-| homibi | 告発者 |
+| boxuhoxibi | 告発者 |
 | huma | 拷問 |
 | humi | 罰 |
 | homa | 刑務所 |
@@ -3846,9 +3846,9 @@
 | biru | 老年 |
 | tabi | 人生の段階 |
 | fiti | 年齢 |
-| tabe | 成人期 |
-| tabo | 思春期 |
-| tebi | 世代 |
+| tabisa | 成人期 |
+| tabisu | 思春期 |
+| bolatine | 世代 |
 
 ## 製品の一生
 
@@ -3898,7 +3898,7 @@
 | heribusovi | からかう、いたずらする |
 | ehevi | あざける、ばかにする |
 | omixovimo | ボランティア活動 |
-| lumovi | 甘やかす |
+| lomevi | 甘やかす |
 
 ## 生き物の世界
 
@@ -3960,14 +3960,14 @@
 | 単語 | 日本語 |
 |---|---|
 | lasa | 既婚の |
-| lase | 婚約者 |
+| vulobito | 婚約者 |
 | lasi | 婚姻状況 |
-| laso | 独身の |
+| unobito | 独身の |
 | lasu | 配偶者を亡くした人 |
-| lesa | 先祖 |
-| lesi | 親戚 |
+| prolabito | 先祖 |
+| bolabi | 親戚 |
 | leso | 相続人 |
-| lesu | 子孫 |
+| prulobito | 子孫 |
 
 ## 市場と経済
 
@@ -4642,7 +4642,7 @@
 | vusosa | 木箱 |
 | vahoso | ポリタンク |
 | visesu | 圧力鍋 |
-| lefisi | 粘着テープ |
+| pivasi | 粘着テープ |
 | vulu | 小銭入れ |
 | gruvidu | すり鉢 |
 | prilesi | かご |
@@ -5058,7 +5058,7 @@
 | utira | 野生の、荒々しい |
 | utora | 少し野生の |
 | utura | ほんのわずかに野生の |
-| bige | 性分、性向 |
+| bibesi | 性分、性向 |
 | atatu | きわめて成熟した |
 | atetu | とても成熟した |
 | atitu | 成熟した、大人びた |
@@ -6389,14 +6389,14 @@
 | 単語 | 日本語 |
 |---|---|
 | sama | 調和 |
-| same | 物事の秩序 |
+| samisa | 物事の秩序 |
 | sami | 配置、並べ方 |
-| samo | 無秩序、散らかり |
+| samusu | 無秩序、散らかり |
 | samu | 混沌 |
-| sema | 対称 |
-| semu | 非対称 |
+| sokasase | 対称 |
+| upisoka | 非対称 |
 | simi | 型、パターン、標準 |
-| samevi | 並べる、整頓する |
+| samivi | 並べる、整頓する |
 
 ## 組になる動作
 
@@ -6515,11 +6515,11 @@
 | agra | 大げさに言う、誇張する |
 | daza | 戸棚、たんす |
 | irfesu | グリース、潤滑油 |
-| dazo | 棚 |
+| dipodoya | 棚 |
 | ukliso | たきぎ、まき |
 | dazu | 引き出し |
 | irguri | たばこ（植物） |
-| zeru | マッチ |
+| pabepogi | マッチ |
 | urdadi | 廃墟、遺跡 |
 | eflihe | 保険、保険証券 |
 
@@ -6990,28 +6990,28 @@
 | 単語 | 日本語 |
 |---|---|
 | kaza | 形而上学 |
-| kaze | 存在論 |
+| irikeyi | 存在論 |
 | kazi | 認識論 |
-| kazo | 現象学 |
+| bosikeyi | 現象学 |
 | kazu | 美学 |
-| keza | 観念論 |
+| bibekime | 観念論 |
 | keze | 合理論 |
 | kuza | 哲学の学派 |
 | kezo | 経験論 |
-| kezu | 唯物論 |
+| pudokime | 唯物論 |
 | kiza | 独断論 |
-| kize | 実在論 |
+| pedikime | 実在論 |
 | kizi | 世界観 |
-| kizo | 懐疑論 |
+| hikekime | 懐疑論 |
 | kizu | ニヒリズム |
-| koza | 禁欲主義 |
+| yidekime | 禁欲主義 |
 | koze | ストア哲学 |
-| kozi | 人生哲学 |
+| birokime | 人生哲学 |
 | kozo | エピクロス主義 |
-| kozu | 快楽主義 |
-| kuze | 人文主義、ヒューマニズム |
+| gemikime | 快楽主義 |
+| bitokime | 人文主義、ヒューマニズム |
 | kuzi | 実存主義 |
-| kuzo | 不条理主義 |
+| puzekime | 不条理主義 |
 | kozebi | ストア派の人 |
 | kuzabi | 哲学者 |
 
@@ -7286,30 +7286,30 @@
 | 単語 | 日本語 |
 |---|---|
 | gava | 革命 |
-| gave | 発展 |
+| gavisa | 発展 |
 | gavi | 過程 |
-| gavo | 段階 |
+| gavisu | 段階 |
 | gavu | 手順（一つの） |
-| geva | 活動 |
+| givisi | 活動 |
 | geve | 操作 |
-| gevi | 運動、動き |
+| bovisi | 運動、動き |
 | gevo | 働き、機能 |
-| gevu | 身ぶり |
+| busohuko | 身ぶり |
 | giva | 創造 |
-| give | 生産 |
+| givasa | 生産 |
 | givi | 行為 |
-| givo | 使用 |
+| gevosi | 使用 |
 | givu | 消耗 |
-| gova | 衝撃、インパクト |
+| govosa | 衝撃、インパクト |
 | gove | 影響 |
-| govi | 結果、効果 |
+| govosi | 結果、効果 |
 | govo | 反応 |
-| govu | 名残、痕跡 |
+| tenibise | 名残、痕跡 |
 | guva | 使命 |
-| guve | キャンペーン |
-| guvo | 試み |
+| guvasa | キャンペーン |
+| guvasu | 試み |
 | guvu | 失敗、不具合 |
-| gavevi | 発展させる、開発する |
+| gavisavi | 発展させる、開発する |
 | vohevi | 試してみる、体験する |
 | gevevi | 操作する、運用する |
 | govovi | 反応する |
@@ -7318,7 +7318,7 @@
 | govevi | 影響を与える |
 | guvuvi | 誤作動する、失敗する（機械が） |
 | guvi | 目標 |
-| tivovi | 詰まらせる |
+| davepudovi | 詰まらせる |
 | potevi | さびる |
 | ga ubiba | 気が狂う |
 | pilopuzevi | 蒸発する |
@@ -7549,7 +7549,7 @@
 | lulu | 待ち合わせ、デート |
 | ufabito | ライバル |
 | lata | 宿泊させること |
-| late | 滞在 |
+| latati | 滞在 |
 | lati | 訪問 |
 | latu | 短い訪問 |
 
@@ -7582,26 +7582,26 @@
 
 | 単語 | 日本語 |
 |---|---|
-| loni | 空想の生き物 |
+| lezaproda | 空想の生き物 |
 | leno | 祈り |
 | lenovi | 祈る |
-| line | 罪（宗教の） |
+| luzohoxi | 罪（宗教の） |
 | lana | 天使 |
-| lane | 預言者 |
-| lano | 悪魔（悪霊） |
+| texabito | 預言者 |
+| pogileza | 悪魔（悪霊） |
 | lanu | 魔王、サタン |
-| lena | 聖書 |
+| luzokahe | 聖書 |
 | lene | 福音 |
-| leni | 説教 |
-| lenu | 異端 |
+| luzohuko | 説教 |
+| upilaze | 異端 |
 | lina | 神学 |
 | lini | 宗教 |
-| lino | 教義 |
+| lazekera | 教義 |
 | linu | 宗派 |
-| lona | 妖精 |
+| lezaboti | 妖精 |
 | lone | ドラゴン、竜 |
 | lono | 吸血鬼 |
-| lonu | モンスター |
+| omaproda | モンスター |
 | dofara | 狼男 |
 | direbi | ドルイド |
 | botiri | 人魚 |
@@ -7623,9 +7623,9 @@
 
 | 単語 | 日本語 |
 |---|---|
-| lire | 妊娠 |
+| balebife | 妊娠 |
 | liri | 性行為 |
-| lirevi | 妊娠する |
+| balebifevi | 妊娠する |
 
 ## 道路と工場
 
@@ -7898,10 +7898,10 @@
 | irbohi | 悪臭 |
 | prikovi | 塗る、色をつける |
 | pruka | 辛い |
-| pruko | すっぱい |
+| preke | すっぱい |
 | pruku | 苦い |
 | prekuhi | 韻、脚韻 |
-| pruke | 塩辛い |
+| prika | 塩辛い |
 
 ## 裁縫
 
@@ -8002,7 +8002,7 @@
 | sahi | 記号（記号論） |
 | saho | シミュレーション |
 | sahu | シミュラークル |
-| seha | 超現実（ハイパーリアル） |
+| sahusa | 超現実（ハイパーリアル） |
 | siha | 夢中にさせること |
 | sihi | 誘惑 |
 | sihu | 幻滅 |
@@ -8492,9 +8492,9 @@
 | ve miva | いばった |
 | hukoplilgibi | 気難しい人 |
 | ve tonakera | 時間を守る |
-| ve lezisu | 迷信深い |
-| ve lumovi | 甘やかされた |
-| babobi | 偽善者 |
+| ve ahulozi | 迷信深い |
+| ve lomevi | 甘やかされた |
+| kovubefibi | 偽善者 |
 | ve ave | 用心深い |
 | ve ego | 粘り強い |
 
@@ -8549,21 +8549,21 @@
 |---|---|
 | leze | 神々（パンテオン） |
 | luzo | 神 |
-| lazo | 神性、神格 |
+| luzosu | 神性、神格 |
 | lezu | 奇跡 |
-| lezi | 信仰 |
+| ahuluzo | 信仰 |
 | laze | 寺院、教会 |
 | leza | 霊、魂 |
 | liza | 教会（信者の集まり） |
-| lize | 儀式（宗教の） |
+| luzogemi | 儀式（宗教の） |
 | lizi | 聖なるもの |
-| lizo | 祭壇 |
+| luzodoya | 祭壇 |
 | lizu | 司祭、聖職者 |
 | lozi | 魔女 |
 | loze | 魔法 |
 | lazi | 伝統 |
 | lozo | お守り |
-| lozu | ご先祖さま |
+| tenibola | ご先祖さま |
 | luzi | 喪、悲しみに服すこと |
 | lezo | 墓 |
 | luzu | おばけ、幽霊 |
@@ -8586,7 +8586,7 @@
 | lazeda | 修道院、寺 |
 | lazeti | ミサ |
 | luzohi | 神話の体系 |
-| lezisu | 迷信 |
+| ahulozi | 迷信 |
 | olixovi | 祝福する |
 | oxilovi | 呪う |
 | logevi | 洗礼をほどこす |
@@ -8596,13 +8596,13 @@
 | 単語 | 日本語 |
 |---|---|
 | baba | 高次の自己 |
-| babe | 目覚めた意識 |
+| babisa | 目覚めた意識 |
 | babi | 自己 |
-| babo | ペルソナ |
+| kovubefi | ペルソナ |
 | babu | 影（心の） |
-| beba | 自分（主体） |
+| babisi | 自分（主体） |
 | bibi | 隣人、相手 |
-| bebu | 他者性 |
+| epabito | 他者性 |
 | bobe | 知性 |
 | bibe | 心、精神 |
 | bibu | 本能 |
@@ -8818,22 +8818,22 @@
 | here | 事実 |
 | huri | 事例、件 |
 | hero | うわさ |
-| heru | 思い違い |
+| hurusu | 思い違い |
 | hira | 証拠（決定的な） |
-| hire | 根拠 |
+| hirasi | 根拠 |
 | hiri | 論拠、議論 |
-| hiro | 手がかり |
+| heresu | 手がかり |
 | hiru | 当て推量 |
 | hore | 正確さ |
-| hori | 結果 |
+| itasi | 結果 |
 | horo | うっかりミス |
 | hura | 啓示、暴露 |
-| hure | 告白、白状 |
+| hoxihuko | 告白、白状 |
 | heri | 秘密 |
-| huro | 変装、見せかけ |
+| herivibe | 変装、見せかけ |
 | huru | 詐欺、不正 |
-| hurovi | ふりをする、装う |
-| heruvi | だます |
+| kovuvi | ふりをする、装う |
+| huruvi | だます |
 | hiruvi | 見積もる、推測する |
 | herobi | うわさ好きな人 |
 

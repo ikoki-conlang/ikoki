@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.071a_
+_Versión 0.072a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Altura y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** |  | *zare* luz |  |  |  |
-| **E** |  | *zere* antorcha |  |  | *zeru* fósforo |
+| **E** |  | *zere* antorcha |  |  |  |
 | **I** |  |  | *ziri* aparente |  |  |
 | **U** |  |  |  | *zuro* vela |  |
 

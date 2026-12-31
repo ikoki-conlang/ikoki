@@ -167,7 +167,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Mi bavu proyu. | I want to eat bread. | Eu quero comer pão. |
 | Hu mi proxa. | I don't want soup. | Eu não quero sopa. |
 | Ba gle gori. | I like music. | Eu gosto de música. |
-| Emu lumo. | I need help. | Eu preciso de ajuda. |
+| Emu evisi. | I need help. | Eu preciso de ajuda. |
 | Te ire. | I am going to sleep. | Eu vou dormir. |
 | Bi hu gi ada. | He is not here. | Ele não está aqui. |
 | Vido gi afitu. | The car is new. | O carro é novo. |
@@ -240,7 +240,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Abo bavu pi presidi. | We eat in the kitchen. | Nós comemos na cozinha. |
 | Abo gi abipu. | We are friends. | Nós somos amigos. |
 | Abo kre prazo. | We have a dog. | Nós temos um cachorro. |
-| Abo emu lumo. | We need help. | Nós precisamos de ajuda. |
+| Abo emu evisi. | We need help. | Nós precisamos de ajuda. |
 | Bo afli pi dobi. | They live in the city. | Eles moram na cidade. |
 | Bo kre anisu diso. | They have a big house. | Eles têm uma casa grande. |
 | Botu gi pi dako. | The children are at school. | As crianças estão na escola. |
@@ -292,7 +292,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ba gle ode. | I like driving. | Eu gosto de dirigir. |
 | Nema gi aneru. | The price is very high. | O preço é muito alto. |
 | Name to ita. | The money ran out. | O dinheiro acabou. |
-| Bi to tavo oxiko. | She solved the problem. | Ela resolveu o problema. |
+| Bi to tovo oxiko. | She solved the problem. | Ela resolveu o problema. |
 | Bi to toso gre. | He took a long time. | Ele demorou muito. |
 | To hora uzika. | I corrected the mistake. | Eu corrigi o erro. |
 | Ahiru gi akinu. | The truth is simple. | A verdade é simples. |
@@ -322,7 +322,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Gori gi akiru. | The music is beautiful. | A música é bonita. |
 | To irka name tizi. | I received money today. | Eu recebi dinheiro hoje. |
 | Be ahimu kre epibo. | You must be hungry. | Você deve estar com fome. |
-| Ba fape dave. | I know the way. | Eu conheço o caminho. |
+| Ba fapivi dave. | I know the way. | Eu conheço o caminho. |
 | Bam bise eribovi. | My foot hurts. | Meu pé dói. |
 | Bi kre nuya pi duha. | She has a bank account. | Ela tem uma conta no banco. |
 | Ba ipli vi be eyi. | I hope you come back. | Eu espero que você volte. |
@@ -455,7 +455,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi to mare, ko to bri boli. | She smiled when she saw her son. | Ela sorriu quando viu o filho. |
 | Bi kre ne name, lo hu iri amiru. | He has a lot of money, but he is not happy. | Ele tem muito dinheiro, mas não é feliz. |
 | Kre ahizu vi bi te adi. | I am certain that she will arrive. | Eu tenho certeza de que ela vai chegar. |
-| Abo to tavo oxiko pe lumo. | We solved the problem without help. | Nós resolvemos o problema sem ajuda. |
+| Abo to tovo oxiko pe evisi. | We solved the problem without help. | Nós resolvemos o problema sem ajuda. |
 | Bi kahevi gori, la bi gorivi goge afemu. | She studies music and plays the piano very well. | Ela estuda música e toca piano muito bem. |
 | Bam boli mi gimevi gimehi po ba. | My son wants to play chess with me. | Meu filho quer jogar xadrez comigo. |
 | Fa aniru boto pa dako gi bam bulo. | The tallest boy in the school is my brother. | O menino mais alto da escola é meu irmão. |
@@ -512,7 +512,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Agisu telu to ilo devideru pi dobi uzita pi eto. | The heavy rain caused a flood in the city last night. | A chuva forte causou uma enchente na cidade ontem à noite. |
 | Ino duni bola to udi diso. | At least twenty families lost their homes. | Pelo menos vinte famílias perderam a casa. |
-| Dobimoba to hona tivi pa deyeti. | The mayor declared a state of emergency. | O prefeito declarou situação de emergência. |
+| Dobimoba to hukovi tivi pa deyeti. | The mayor declared a state of emergency. | O prefeito declarou situação de emergência. |
 | Vefe to deyesavi une bito la uno prazo. | The firefighters rescued three people and a dog. | Os bombeiros resgataram três pessoas e um cachorro. |
 | Ale vepi, num to ira. | According to the police, nobody died. | Segundo a polícia, ninguém morreu. |
 | Pilo to agi izo tizi pi tone. | The water began to go down this morning. | A água começou a baixar hoje de manhã. |
@@ -646,10 +646,10 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Nis aipa abu, efa hu aipa. | Some things depend on us, others do not. | Algumas coisas dependem de nós, outras não dependem. |
 | Hari, mazo la magi aipa abu. | Opinion, impulse and desire depend on us. | A opinião, o impulso e o desejo dependem de nós. |
 | Besu, liha la anipu hu aipa. | The body, fame and wealth do not. | O corpo, a fama e a riqueza não dependem. |
-| Tahe hu gi afimu, la hu gi umifa. | An event is not good, and it is not bad. | Um evento não é bom, e não é mau. |
-| Himi opi di mizova bito. | The judgment about it disturbs the person. | O julgamento sobre ele perturba a pessoa. |
+| Tuhi hu gi afimu, la hu gi umifa. | An event is not good, and it is not bad. | Um evento não é bom, e não é mau. |
+| Himi opi di yulemesivi bito. | The judgment about it disturbs the person. | O julgamento sobre ele perturba a pessoa. |
 | Akemu bito mi ke vi igi. Bi hu ogi ke vi bi mi. | The wise person wants what happens. She does not wait for what she wants. | A pessoa sábia quer o que acontece. Ela não espera o que ela quer. |
-| Da gi meza. | This is the love of fate. | Isso é o amor ao destino. |
+| Da gi mesidave. | This is the love of fate. | Isso é o amor ao destino. |
 | Pi tone, bi bibesekivi uvima pa ote. | In the morning, she imagines the difficulties of the day. | De manhã, ela imagina as dificuldades do dia. |
 | Pi eto, bi gekovi ke vi bi to avu. | At night, she examines what she did. | De noite, ela verifica o que ela fez. |
 | Oribo hu gi mozu: di gi nasu pa dari. | Death is not an evil: it is part of nature. | A morte não é um mal: ela é parte da natureza. |
@@ -672,16 +672,16 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Ku nis iri, la hu prozu? | Why does something exist, and not nothing? | Por que algo existe, e não o nada? |
+| Ku nis iri, la hu unudeba? | Why does something exist, and not nothing? | Por que algo existe, e não o nada? |
 | Prazi gi ke? | What is being? | O que é o ser? |
 | Nas go, lo nis ge. | Everything changes, but something remains. | Tudo muda, mas algo permanece. |
-| Prulo gi dire pi prezu. Dire gi prulo pi preza. | The seed is a potential tree. The tree is an actual seed. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
+| Prulo gi dire pi prazisu. Dire gi prulo pi prazisa. | The seed is a potential tree. The tree is an actual seed. | A semente é uma árvore em potência. A árvore é uma semente em ato. |
 | Ke vi gi ze ofu ke vi gi zo. | What is above matches what is below. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gafi. | The macrocosm and the microcosm have the same rhythm. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
 | Nas prekuyulevi, nus gi ve iga. | Everything vibrates, nothing stands still. | Tudo vibra, nada está parado. |
 | Na daroyule kre edadave la eyidave. | Every tide has its flow and its ebb. | Toda maré tem fluxo e refluxo. |
 | Sekikuho hu gi visi. | The symbol is not the thing. | O símbolo não é a coisa. |
-| Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. | Quem conhece a própria sombra conhece a si mesmo. |
+| Ka fapivi babu pa ibi fapivi ibi. | Those who know their own shadow know themselves. | Quem conhece a própria sombra conhece a si mesmo. |
 
 ## At the doctor's office · Pi Beridumo
 
@@ -732,7 +732,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Bu ize: himu asi. | Everyone stands up: the judge comes in. | Todos se levantam: o juiz entra. |
-| Hiba homi himibi alu huye. | The prosecutor accuses the defendant of money laundering. | O promotor acusa o réu, por lavagem de dinheiro. |
+| Hiba boxuhoxivi himibi alu huye. | The prosecutor accuses the defendant of money laundering. | O promotor acusa o réu, por lavagem de dinheiro. |
 | Bamobi ova himibi: nu hira iri. | The lawyer defends the defendant: there is no proof. | O advogado defende o réu: nenhuma prova existe. |
 | Hoxo hivavi eho. | The witness swears to tell the truth. | A testemunha jura dizer a verdade. |
 | Akebi ako kasi. | The expert explains the document. | O perito explica o documento. |
@@ -754,7 +754,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ti, kanekoni gevovi. | Now, the program works. | Agora, o programa funciona. |
 | Ba avu uno afaluse. | I make a backup. | Eu faço uma cópia de segurança. |
 | Kemoti: kli, kana givavi ke. | Attention: sometimes, artificial intelligence makes things up. | Atenção: às vezes, a inteligência artificial inventa coisas. |
-| Alu da, ba kla gekovi hori. | Because of this, I always check the result. | Por causa disso, eu sempre verifico o resultado. |
+| Alu da, ba kla gekovi itasi. | Because of this, I always check the result. | Por causa disso, eu sempre verifico o resultado. |
 
 ## Digital security · Kixi
 
@@ -780,12 +780,12 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Hifu zare hu odi pa di. | Not even light escapes it. | Nem a luz foge dele. |
 | Dara ane. | The universe is growing. | O universo cresce. |
 
-## The cell · Privo
+## The cell · Birovuso
 
 | Ikoki | English | Português |
 |---|---|---|
-| Na privi kre privo. | Every creature has cells. | Toda criatura tem células. |
-| Yara efli privo. | The cell membrane protects the cell. | A membrana celular protege a célula. |
+| Na privi kre birovuso. | Every creature has cells. | Toda criatura tem células. |
+| Yara efli birovuso. | The cell membrane protects the cell. | A membrana celular protege a célula. |
 | Yiri irko yaru. | The nucleus of the cell keeps the DNA. | O núcleo da célula guarda o DNA. |
 | Yaru gi kipu pu besu. | DNA is an instruction for the body. | O DNA é uma instrução para o corpo. |
 | Provo go kipu. | A mutation changes the instruction. | Uma mutação muda a instrução. |
@@ -799,7 +799,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kiyu kre uno uziha. | The scientist has a doubt. | O cientista tem uma dúvida. |
 | Bi adru kiru. | He creates a hypothesis. | Ele cria uma hipótese. |
 | Bi avu kiyosi, la isivi nas. | He does an experiment, and measures everything. | Ele faz um experimento, e mede tudo. |
-| Li hori gi efa, bi go kiru, hu hori. | If the result is different, he changes the hypothesis, not the result. | Se o resultado é outro, ele muda a hipótese, não o resultado. |
+| Li itasi gi efa, bi go kiru, hu itasi. | If the result is different, he changes the hypothesis, not the result. | Se o resultado é outro, ele muda a hipótese, não o resultado. |
 | Kira hu gi hiru: di kre hire. | A theory is not a guess: it has evidence. | Uma teoria não é um palpite: ela tem evidência. |
 | Uni la uni gi una, pi tri zido. | Two and two are four, on any planet. | Dois e dois são quatro, em qualquer planeta. |
 
@@ -849,7 +849,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Uno geye kre une gihi, lu fe. | A chord has three notes, or more. | Um acorde tem três notas musicais, ou mais. |
 | Sa gihi uno su gihi une, gayi gi gayisa une. | From C to E, the interval is a major third. | De dó até mi, o intervalo é uma terça maior. |
 | Sa gihi uno su gihi ono, gayi gi gayi ono. | From C to G, the interval is a perfect fifth. | De dó até sol, o intervalo é uma quinta justa. |
-| Giya adru mosi, la giyi tavo. | The dominant creates tension, and the tonic resolves it. | A dominante cria tensão, e a tônica resolve. |
+| Giya adru mososi, la giyi tovo. | The dominant creates tension, and the tonic resolves it. | A dominante cria tensão, e a tônica resolve. |
 | Usopreku hu gi uno uzika: di emo dave. | Dissonance is not a mistake: it asks for a path. | A dissonância não é um erro: ela pede um caminho. |
 | Guyu aiha diso, la asu efa desi. | The deceptive cadence promises home, and opens another door. | A cadência de engano promete a casa, e abre outra porta. |
 
@@ -942,7 +942,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Praya prifo, po gro pa pranepule. | Fry the meat, with a little olive oil. | Frite a carne, com um pouco de azeite. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | The rice is already cooked, but the meat is still raw. | O arroz já está cozido, mas a carne ainda está crua. |
 | Nuku pa prafe gi hu ine. | A pinch of salt is enough. | Uma pitada de sal é suficiente. |
-| Proxa gi pruko: emu promu. | The soup is sour: it needs sugar. | A sopa está azeda: precisa de açúcar. |
+| Proxa gi preke: emu promu. | The soup is sour: it needs sugar. | A sopa está azeda: precisa de açúcar. |
 
 ## Chimarrão · Prukusi
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.071a_
+_Versão 0.072a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -76,7 +76,7 @@ Sentimento e sentimento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** |  |  | *mimi* modo de pensar |  |  |
+| **I** |  |  | *mimi* modo de pensar |  | *mimu* sorrir |
 
 ## M-G: Desejos
 
@@ -84,11 +84,12 @@ Sentimento e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maga* paixão | *mage* prazer | *magi* desejo | *mago* atração | *magu* gosto |
-| **E** |  |  | *megi* necessidade |  | *megu* enjoo |
-| **I** | *miga* ambição | *mige* interesse | *migi* vontade |  |  |
+| **A** | *maga* paixão |  | *magi* desejo |  | *magu* gosto, preferência |
+| **E** |  |  |  | *mego* prazer |  |
+| **I** | *miga* ambição |  | *migi* vontade |  | *migu* interesse |
+| **U** |  |  | *mugi* necessidade |  |  |
 
-**Palavras maiores:** *epiboti* jejum, *magevi* apreciar, *magivi* desejar, *magofi* homossexual, *migivi* ter vontade de.
+**Palavras maiores:** *epiboti* jejum, *magivi* desejar, *magofi* homossexual, *megovi* apreciar, *migivi* ter vontade de.
 
 ## M-V: Poder e vontade
 
@@ -110,12 +111,12 @@ Sentimento e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *mare* sorrir |  |  |  |
-| **E** | *mera* esperança | *mere* preocupação |  |  | *meru* arrependimento |
-| **I** |  | *mire* encanto | *miri* emoção |  |  |
-| **U** |  |  |  | *muro* decepção | *muru* solidão |
+| **A** |  |  | *mari* encanto |  |  |
+| **E** |  | *mere* preocupação |  |  |  |
+| **I** | *mira* esperança |  | *miri* emoção |  |  |
+| **U** |  |  | *muri* arrependimento, remorso |  | *muru* solidão |
 
-**Palavras maiores:** *egibe* preocupar-se, *emifovi* surpreender, *erimori* alecrim, *meruvi* arrepender-se, *mirevi* encantar.
+**Palavras maiores:** *egibe* preocupar-se, *emifovi* surpreender, *erimori* alecrim, *marivi* encantar, impressionar, *murivi* arrepender-se.
 
 ## M-S: Sentimentos
 
@@ -125,10 +126,10 @@ Sentimento e forma.
 |---|---|---|---|---|---|
 | **A** |  |  | *masi* humor |  |  |
 | **E** |  |  | *mesi* sentimento |  |  |
-| **I** |  |  | *misi* sensação | *miso* incômodo | *misu* sofrer |
-| **O** |  |  | *mosi* tensão | *moso* ansiedade |  |
+| **I** |  |  | *misi* sensação |  | *misu* sofrer |
+| **O** |  |  |  | *moso* ansiedade |  |
 
-**Palavras maiores:** *mesidovu* relacionamento, *mesigori* romantismo, *mesikezi* drama, *mesikime* intuição, *mesiseki* emoji, emote, *mesisodi* ponto de exclamação, *misovi* incomodar.
+**Palavras maiores:** *mesibure* serotonina, *mesidave* amor ao destino, amor fati, *mesidovu* relacionamento, *mesigori* romantismo, *mesikezi* drama, *mesikime* intuição, *mesiseki* emoji, emote, *mesisodi* ponto de exclamação, *mesivela* atração, *mesivi* expressar, *misisu* incômodo, *misisuvi* incomodar, *mososi* tensão.
 
 ## M-D: Cargos e territórios
 
@@ -161,8 +162,10 @@ Sentimento e profundidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maya* devaneio | *maye* contemplação | *mayi* meditação | *mayo* introspecção | *mayu* transe |
-| **O** | *moya* devanear | *moye* contemplar | *moyi* meditar | *moyo* olhar para dentro de si | *moyu* entrar em transe |
+| **A** | *maya* devaneio |  | *mayi* meditação |  | *mayu* transe |
+| **O** |  | *moye* contemplar |  | *moyo* olhar para dentro de si |  |
+
+**Palavras maiores:** *mayavi* devanear, *mayivi* meditar, *mayuvi* entrar em transe, *moyesi* contemplação, *moyosi* introspecção.
 
 ## M-Z: Virtude
 
@@ -170,13 +173,13 @@ Sentimento e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *maza* domínio de si | *maze* temperança | *mazi* escolha moral | *mazo* impulso |  |
-| **E** | *meza* amor ao destino | *meze* aceitação | *mezi* assentimento | *mezo* resignação | *mezu* revolta interior |
-| **I** | *miza* impassibilidade |  | *mizi* afeto | *mizo* perturbação | *mizu* tormento |
-| **O** | *moza* o bem | *moze* preferível | *mozi* indiferente | *mozo* não preferível | *mozu* o mal |
+| **A** | *maza* domínio de si |  | *mazi* escolha moral |  |  |
+| **E** |  | *meze* aceitação |  | *mezo* resignação |  |
+| **I** | *miza* impassibilidade |  | *mizi* afeto |  | *mizu* tormento |
+| **O** | *moza* o bem | *moze* preferível, no estoicismo | *mozi* indiferente, no estoicismo | *mozo* não preferível, no estoicismo | *mozu* o mal |
 | **U** | *muza* premeditação da adversidade |  | *muzi* atenção ao presente |  | *muzu* exame de consciência |
 
-**Palavras maiores:** *mezivi* assentir, *mizova* perturbar, *mizuvi* torturar.
+**Palavras maiores:** *mezesi* assentimento, *mezevi* assentir, *mizuvi* torturar.
 
 ## Contrários com M
 

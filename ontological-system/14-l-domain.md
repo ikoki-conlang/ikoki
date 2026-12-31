@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.071a_
+_Version 0.072a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -41,7 +41,7 @@ Links and matter.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lapa* treatment (of others) |  | *lapi* coexistence, living together |  | *lapu* discrimination |
-| **E** |  | *lepe* transparency |  | *lepo* hypocrisy | *lepu* to betray |
+| **E** |  | *lepe* transparency |  | *lepo* hypocrisy |  |
 | **I** |  |  | *lipi* conduct |  | *lipu* repression |
 | **O** |  | *lope* compassion |  | *lopo* coldness (of feeling) |  |
 | **U** | *lupa* liberation |  | *lupi* sensitivity |  | *lupu* slavery |
@@ -54,11 +54,11 @@ Links and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lata* accommodation | *late* stay | *lati* visit |  | *latu* quick visit |
+| **A** | *lata* accommodation |  | *lati* visit |  | *latu* quick visit |
 | **O** |  | *lote* to stay as a guest |  |  |  |
 | **U** | *luta* to host |  | *luti* to visit |  | *lutu* to drop by |
 
-**Longer words:** *lotebi* lodger, hotel guest.
+**Longer words:** *latati* stay, *lotebi* lodger, hotel guest.
 
 ## L-K: Context
 
@@ -67,9 +67,9 @@ Links and knowledge.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *laka* introduction |  | *laki* context |  | *laku* conclusion |
-| **E** | *leka* perspective | *leke* approach | *leki* aspect | *leko* focus |  |
+| **E** |  | *leke* approach |  | *leko* focus |  |
 
-**Longer words:** *lakavi* to introduce.
+**Longer words:** *lakavi* to introduce, *lakisu* aspect.
 
 ## L-B: Guardianship
 
@@ -88,13 +88,12 @@ Links and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lama* fraternity |  | *lami* bond |  |  |
-| **E** | *lema* support |  | *lemi* interaction |  | *lemu* boycott |
-| **I** | *lima* respect | *lime* consideration | *limi* attitude |  | *limu* humiliation |
-| **O** | *loma* kiss | *lome* affection | *lomi* contact | *lomo* nudge | *lomu* slap |
-| **U** |  | *lume* reconciliation | *lumi* empathy | *lumo* help |  |
+| **A** | *lama* fraternity |  | *lami* bond, relation |  |  |
+| **I** | *lima* respect |  | *limi* attitude |  | *limu* humiliation |
+| **O** |  | *lome* affection, tenderness |  | *lomo* nudge, poke |  |
+| **U** | *luma* kiss |  | *lumi* empathy |  |  |
 
-**Longer words:** *lemivi* to interact, *limevi* to consider, *lomavi* to kiss, *lumovi* to spoil (a child), to pamper.
+**Longer words:** *lamisi* interaction, *lamivi* to interact, *limasi* consideration, *limavi* to consider, *lomevi* to spoil (a child), to pamper, *lomosa* slap, *lumavi* to kiss.
 
 ## L-G: Celebration
 
@@ -130,9 +129,7 @@ Links and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **I** | *lira* intimacy | *lire* pregnancy | *liri* sex |  |  |
-
-**Longer words:** *lirevi* to get pregnant, *lirovi* to flirt.
+| **I** | *lira* intimacy, privacy |  | *liri* sex |  |  |
 
 
 ## L-S: Marital status and lineage
@@ -141,8 +138,8 @@ Links and form.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lasa* married | *lase* fiancé | *lasi* marital status | *laso* single | *lasu* widowed |
-| **E** | *lesa* ancestor |  | *lesi* relative | *leso* heir | *lesu* descendant |
+| **A** | *lasa* married |  | *lasi* marital status |  | *lasu* widowed, widow, widower |
+| **E** |  |  |  | *leso* heir |  |
 
 ## L-H: Communication
 
@@ -164,10 +161,10 @@ Links and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *lana* angel | *lane* prophet |  | *lano* demon | *lanu* devil |
-| **E** | *lena* Bible | *lene* gospel | *leni* sermon | *leno* prayer | *lenu* heresy |
-| **I** | *lina* theology | *line* sin | *lini* religion | *lino* doctrine | *linu* sect |
-| **O** | *lona* fairy | *lone* dragon | *loni* fantastic creature | *lono* vampire | *lonu* monster |
+| **A** | *lana* angel |  |  |  | *lanu* devil |
+| **E** |  | *lene* gospel |  | *leno* prayer |  |
+| **I** | *lina* theology |  | *lini* religion |  | *linu* sect |
+| **O** |  | *lone* dragon |  | *lono* vampire |  |
 
 **Longer words:** *lenovi* to pray.
 
@@ -195,7 +192,7 @@ Links and links.
 | **O** |  | *lole* companion |  |  |  |
 | **U** |  |  | *luli* colleague |  | *lulu* meeting, date |
 
-**Longer words:** *lilabi* bride, groom.
+**Longer words:** *lalasi* romance (love), *lalavi* to flirt, *lilabi* bride, groom.
 
 
 ## L-X: Competition
@@ -228,13 +225,13 @@ Links and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *laze* temple, church | *lazi* tradition | *lazo* deity |  |
-| **E** | *leza* spirit, soul | *leze* pantheon | *lezi* faith | *lezo* tomb, grave | *lezu* miracle |
-| **I** | *liza* faith community | *lize* rite | *lizi* the sacred | *lizo* altar | *lizu* priest, priestess |
-| **O** |  | *loze* magic, witchcraft | *lozi* witch | *lozo* amulet | *lozu* ancestor (revered) |
+| **A** |  | *laze* temple, church | *lazi* tradition |  |  |
+| **E** | *leza* spirit, soul | *leze* pantheon |  | *lezo* tomb, grave | *lezu* miracle |
+| **I** | *liza* faith community |  | *lizi* the sacred |  | *lizu* priest, priestess |
+| **O** |  | *loze* magic, witchcraft | *lozi* witch | *lozo* amulet |  |
 | **U** |  |  | *luzi* mourning | *luzo* god, goddess | *luzu* ghost |
 
-**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazegori* pipe organ, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezagube* yoga, *lezavi* to summon, *lezisu* superstition, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *lozikezi* high fantasy, *luzodave* providence, *luzogaxo* talent, *luzogaxobi* genius, *luzohi* mythology, *luzokezi* epic.
+**Longer words:** *lazebi* monk, *lazeda* monastery, convent, *lazegori* pipe organ, *lazekera* doctrine, *lazesa* cathedral, *lazesu* chapel, *lazeti* mass (religious), *lezaboti* fairy, *lezagube* yoga, *lezaproda* fantastic creature, *lezavi* to summon, *lezoda* catacomb, *lezodi* cemetery, *lezosa* sarcophagus, *lezosi* tombstone, *lezovi* to bury, *lizibi* saint, *lizidi* sanctuary, *lizisi* cross, *lozehi* spell, *lozesi* potion, *lozesu* wand, *lozevi* to bewitch, *lozikezi* high fantasy, *luzodave* providence, *luzodoya* altar, *luzogaxo* talent, *luzogaxobi* genius, *luzogemi* rite, *luzohi* mythology, *luzohoxi* sin, *luzohuko* sermon, *luzokahe* Bible, *luzokezi* epic, *luzosu* deity.
 
 ## L-F: What holds things
 
@@ -243,10 +240,8 @@ Connection and comparison.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *lafa* chain |  | *lafi* magnet |  | *lafu* paper clip |
-| **E** |  |  | *lefi* ribbon, tape | *lefo* shoelace |  |
+| **E** |  |  |  | *lefo* shoelace |  |
 | **I** | *lifa* hook |  |  |  |  |
-
-**Longer words:** *lefisi* adhesive tape, sticky tape.
 
 ## Opposites with L
 
