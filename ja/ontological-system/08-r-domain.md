@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -54,7 +54,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prota* かえる | *prote* ゴキブリ | *proti* かたつむり | *proto* みみず | *protu* 昆虫 |
 | **U** | *pruta* ビーバー | *prute* りす |  | *pruto* ちょう |  |
 
-**もっと長い単語：** *pratira* ありくい、*prativi* しびれる、ちくちくする、*pretasi* はちの巣（箱）、*pretavi* ぶんぶん鳴る、*pretiki* げっ歯類、*pretivi* かじる、*pritedi* くもの巣、*priteki* クモ類、*protaki* 両生類、*protiki* 軟体動物、*protutu* 幼虫、*prutori* 蛾。
+**もっと長い単語：** *pratira* ありくい、*prativi* しびれる、ちくちくする、*pretasi* はちの巣（箱）、*pretavi* ぶんぶん鳴る、*pretiki* げっ歯類、*pretivi* かじる、*pritedi* くもの巣、*priteki* クモ類、*protaki* 両生類、*protiki* 軟体動物、*protuboru* デング熱、*protusepa* 殺虫剤、*protutu* 幼虫、*prutori* 蛾。
 
 ## R-K：五感
 
@@ -68,7 +68,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  |  | *proki* 影 |  |  |
 | **U** | *pruka* 辛い | *pruke* 塩辛い | *pruki* 味 | *pruko* すっぱい | *pruku* 苦い |
 
-**もっと長い単語：** *prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
+**もっと長い単語：** *prakera* ユーカリ、*prakeri* スカンク、オポッサム、*prekuhi* 韻、脚韻、*prekuku* こだま、*prikokuke* 色鉛筆、*prikori* こんごういんこ、*prikovi* 塗る、色をつける、*prukari* しょうが、*prukivi* 味わう、*prukuri* マテの葉、*prukusa* マテ茶の器（ひょうたん）、*prukusi* マテ茶、*prukusu* マテ茶のストロー。
 
 ## R-B：清潔と美容
 
@@ -96,7 +96,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proma* カシャッサ（ブラジルの蒸留酒） | *prome* ビール | *promi* 炭酸飲料 | *promo* ジュース | *promu* 砂糖 |
 | **U** | *pruma* 麻薬 | *prume* アルコール、酒 | *prumi* 依存、悪い癖 | *prumo* たばこ |  |
 
-**もっと長い単語：** *premesa* ハンバーガー、*promasi* ラム酒、*prumovi* たばこを吸う。
+**もっと長い単語：** *premesa* ハンバーガー、*promasi* ラム酒、*promuvuso* 砂糖入れ、*prumovi* たばこを吸う。
 
 ## R-G：野生の動物
 
@@ -152,7 +152,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prosa* 煮込み | *prose* サラダ | *prosi* ワイン | *proso* ソース | *prosu* だし、ブイヨン |
 | **U** |  | *pruse* 牛乳 | *prusi* 飲み物 |  | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibi* 料理人、コック、*presidi* 台所、*presidu* 食料庫、*presisu* 飼料、えさ、*presivi* 食べさせる、養う、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prosisi* 酢、*prusevi* 乳をしぼる。
+**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibi* 料理人、コック、*presidi* 台所、*presidu* 食料庫、*presisu* 飼料、えさ、*presivi* 食べさせる、養う、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prosisi* 酢、*prosivesa* ワイングラス、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -208,7 +208,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proda* 動物 | *prode* マグロ | *prodi* 爬虫類 | *prodo* かめ | *produ* とかげ |
 | **U** | *pruda* さめ | *prude* 魚 |  | *prudo* さけ、サーモン | *prudu* いわし |
 
-**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*preduki* 牛類、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodadi* 動物園、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prudedi* 水族館、水槽。
+**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*preduki* 牛類、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodaberi* 獣医、*prodadi* 動物園、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prudebape* ひれ、*prudedi* 水族館、水槽。
 
 ## R-L：植物
 

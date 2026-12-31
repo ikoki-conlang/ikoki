@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.057a. Dominio público (CC0).
+Versión 0.058a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -181,8 +181,9 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 ### Palabras largas: raíz y terminación
 
 - PRIMERO, LA PALABRA ÚNICA. Una cosa con nombre propio tiene una sola palabra, sacada de la raíz de la familia con una terminación, aunque quede más larga: *duheri* medusa, *prukusi* mate (la bebida). Primero se busca un lugar CVCV en la fila correcta; solo si no hay, gana la terminación.
-- CON *PA* EN EL MEDIO. Las series antiguas todavía se dicen con *pa*: *beri pa bosi* oftalmólogo, *beri pa bade* cardiólogo. Poco a poco se vuelven una sola palabra, en el orden de las compuestas.
-- Series que existen: días, meses y planetas con número; *beri pa* + órgano; *moki pa* + idea; *vo* + animal; fruta + *dire*, el árbol que da la fruta: *prene dire* manzano; *ohilo* y *tise pa tra* + lugar; *moba* + lo que le pasa al rey en el ajedrez; notas, grados y tonos con número; las cuatro esquinas entre norte, sur, este y oeste.
+- LAS SERIES SON COMPUESTAS. El final de la palabra es el nombre de la serie: *beri* hace los médicos (*bosiberi* oftalmólogo, *badeberi* cardiólogo), *kopi* hace los papeles (*berikopi* certificado médico, *novakopi* factura de venta), *beha* y *boru* hacen las enfermedades (*bodabeha* gastritis, *protuboru* dengue).
+- *PA* QUEDA para la posesión, para los nombres de lugar y para lo que todavía no tiene una compuesta clara: *kepi pa naye* tarjeta de débito, *vuse pa prusu* cucharadita.
+- Series que existen: días, meses y planetas con número; órgano + *beri*; cosa + *kime*; *vo* + animal; fruta + *dire*, el árbol que da la fruta: *prene dire* manzano; *ohilo* y *tise pa tra* + lugar; *moba* + lo que le pasa al rey en el ajedrez; notas, grados y tonos con número; las cuatro esquinas entre norte, sur, este y oeste.
 - Estos no son compuestos, son gramática: *ve* y *pe* con una cualidad, *gra* y *gro* con una medida, *gru* con un pedacito, *pa* con posesión, *ilo* con hacer que algo quede así, *afimu* y *umifa* con un sentido.
 - La compuesta tiene como máximo tres piezas. Una serie nueva ya nace como compuesta, sin *pa*.
 - La compuesta ya no tiene límite en el diccionario: es el camino de las palabras raras y específicas.
@@ -421,7 +422,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - El nombre de una persona queda como es, con *tra* solo la primera vez en un texto: *tra Marina*.
 - Todo lo demás se adapta a los sonidos, con *tra*: J se vuelve Y, CH se vuelve X, W se vuelve V, LH se vuelve L, NH se vuelve N, TCH se vuelve T, la R fuerte se vuelve H, la vocal nasal se vuelve vocal + N, y la I da apoyo: *tra Brasili*, Brasil.
 - Los países llevan *tra* y el sonido adaptado: *tra Xina* China, *tra Italia* Italia, *tra Husia* Rusia. El pueblo y el origen son *pa* + el nombre: *pa Italia*, italiano. La lengua es *kihe pa* + el nombre: *kihe pa Italia*.
-- Una ideología es *moki pa* + la cosa: *moki pa name* capitalismo, *moki pa mabe* socialismo.
+- Una ideología es la cosa + *kime*, idea: *namekime* capitalismo, *nusokime* socialismo.
 - La gente de una fe es *pa* + el nombre: *pa Krisito* cristiano, *pa Isilami* musulmán, *pa Yuda* judío.
 
 ### Cada idea, su palabra
@@ -765,7 +766,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 ### Cuerpo y salud
 
-- Un especialista es *beri pa* + la parte del cuerpo: *beri pa bade* cardiólogo.
+- Un especialista es la parte del cuerpo + *beri*: *badeberi* cardiólogo, *biyoberi* neurólogo.
 - Las enfermedades de la respiración bajan como el aire: *prira* sinusitis, *prire* amigdalitis, *priro* bronquitis, *priru* neumonía. Los seres pequeños bajan en tamaño: *prura* parásito, *prure* hongo (que enferma), *pruro* bacteria.
 - El metabolismo va del exceso a la falta: *prera* obesidad, *prere* diabetes, *prero* desnutrición, *preru* anemia.
 - La altura del pelo sigue al cuerpo: *baxe* pestaña, *baxi* vello, *baxo* bigote, *baxu* barba.
@@ -806,7 +807,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - *doda* y *dodu* son las dos puntas de una obra: construcción y demolición. *dodi*, la obra en marcha, es el medio.
 - *vuva* a *vuvu*: la plomada mide lo que está de pie, el nivel lo que está acostado, y la escuadra, *vuvi*, el ángulo entre los dos.
 - *xuva* resorte y *xuvu* amortiguador son contrarios: uno devuelve el golpe, el otro lo absorbe.
-- Quien lo hace: la cosa + *bi*, *vekobi* electricista, *vovurabi* soldador. El plomero es *pilobi*, la persona del agua.
+- Quien lo hace: la cosa + *bi*, *vekobi* electricista, *pasopovibi* soldador. El plomero es *pilobi*, la persona del agua.
 - Girar y volverse: *ope* cuando da vueltas, *ga* cuando se convierte en otra cosa.
 - El motor es *vota*, con *vada* pistón, *vote* biela, *voto* cilindro y *votu* cigüeñal.
 - El tornillo es *vove*, entre la soldadura y la rosca. El caño es *dido*, la canaleta *dide*, el tanque de agua *dida*, el pilar *dado*, el engranaje *xovu*.

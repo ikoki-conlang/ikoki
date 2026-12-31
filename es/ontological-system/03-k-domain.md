@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conocimiento y materia.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico |  |  |
 
-**Palabras más largas:** *kapuvi* solicitar, *kepudi* taquilla, boletería, *kopivi* envolver en papel.
+**Palabras más largas:** *kapuvi* solicitar, *kepudi* taquilla, boletería, *kopigido* origami, *kopiplufri* sellar, *kopivi* envolver en papel.
 
 ## K-T: Inteligencia artificial
 
@@ -170,7 +170,7 @@ Conocimiento y forma.
 | **O** | *kosa* traducción | *kose* explicación | *kosi* significado | *koso* resumen | *kosu* consejo práctico, pista |
 | **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
 
-**Palabras más largas:** *kesabi* analista, *kesavi* analizar, *kesevi* discutir, debatir, *kesivi* estudiar, *kesovi* comentar, *kesusi* cuaderno, *kisivi* identificar, *kisobi* cartero, *kisodi* correo, *kisosi* estampilla, sello postal, *kosabi* traductor, *kosavi* traducir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
+**Palabras más largas:** *kesabi* analista, *kesavi* analizar, *kesevi* discutir, debatir, *kesivi* estudiar, *kesovi* comentar, *kesusi* cuaderno, *kisivi* identificar, *kisobi* cartero, *kisodi* correo, *kisosi* estampilla, sello postal, *kosabi* traductor, *kosavi* traducir, *kosevi* interpretar, *kosivi* significar, *kusevulo* anillo de boda, alianza, *kusivi* registrar.
 
 ## K-F: Marcas y nombres
 
@@ -182,7 +182,7 @@ Conocimiento y comparación.
 | **E** | *kefa* apellido | *kefe* tabla (de datos) | *kefi* apodo | *kefo* procesador |  |
 | **O** |  | *kofe* prototipo |  | *kofo* firma |  |
 
-**Palabras más largas:** *kofosi* sello de goma, *kofosivi* sellar, *kofovi* firmar.
+**Palabras más largas:** *kofosi* sello de goma, *kofovi* firmar.
 
 ## K-H: Escritura
 
@@ -196,7 +196,7 @@ Conocimiento y habla.
 | **O** | *koha* noticia | *kohe* frase, oración | *kohi* nombre | *koho* mensaje |  |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* señal, símbolo | *kuho* palabra |  |
 
-**Palabras más largas:** *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohavi* dar la noticia, *kohesa* párrafo, *kohivi* nombrar, *kohosi* sobre (de carta), *kohovi* enviar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea.
+**Palabras más largas:** *kahedepi* librería, *kahehe* el Metalibro, *kahesa* tapa, *kahesu* página, *kahibi* poeta, *keheri* biografía, *kehusu* sílaba, *kehuvi* deletrear, *kohahike* rueda de prensa, *kohavi* dar la noticia, *kohesa* párrafo, *kohikopi* cédula de identidad, documento de identidad, *kohivi* nombrar, *kohosi* sobre (de carta), *kohovi* enviar, *kuhavi* alfabetizar, *kuhodi* vocabulario, *kuhosi* línea.
 
 ## K-N: Computadora y red
 
@@ -210,7 +210,7 @@ Conocimiento y cantidad.
 | **O** |  | *kone* computadora portátil, laptop | *koni* código | *kono* tableta (dispositivo) | *konu* reloj inteligente |
 | **U** | *kuna* placa madre | *kune* tarjeta de video | *kuni* componente electrónico | *kuno* robot | *kunu* chip |
 
-**Palabras más largas:** *kinevi* teclear, *kinisi* escáner, *kinivi* escanear, digitalizar, *kunobi* cíborg.
+**Palabras más largas:** *kanekihe* lenguaje de programación, *kanepetu* basura electrónica, *kenakohi* nombre de usuario, *kenakuho* etiqueta de internet, hashtag, *kinevi* teclear, *kinisi* escáner, *kinivi* escanear, digitalizar, *kunobi* cíborg, *kunokeyi* robótica.
 
 ## K-D: Estudios
 
@@ -238,7 +238,7 @@ Conocimiento y vínculos.
 | **O** | *kola* internet | *kole* plataforma | *koli* enlace, link |  |  |
 | **U** |  | *kule* grabación | *kuli* audio |  |  |
 
-**Palabras más largas:** *kalovi* telefonear, llamar por teléfono, *kelavi* subir un archivo, *kelivi* transferir, *keluvi* descargar, bajar de internet, *kilavi* instalar, *kilevi* actualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinilo, *kulevi* grabar (sonido o imagen).
+**Palabras más largas:** *kalogori* tono de llamada, *kalovi* telefonear, llamar por teléfono, *kelavi* subir un archivo, *kelivi* transferir, *keluvi* descargar, bajar de internet, *kilavi* instalar, *kilevi* actualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinilo, *kulevi* grabar (sonido o imagen).
 
 ## K-X: Pantalla y seguridad
 
@@ -264,6 +264,8 @@ Conocimiento y profundidad.
 | **E** | *keya* omnisciencia | *keye* erudición | *keyi* ciencia |  | *keyu* ignorancia |
 | **I** | *kiya* descubrimiento científico | *kiye* experimento |  | *kiyo* investigación (científica) | *kiyu* científico (persona) |
 
+**Palabras más largas:** *keyidave* método científico.
+
 ## K-Z: Filosofía
 
 Conocimiento y altura.
@@ -276,7 +278,7 @@ Conocimiento y altura.
 | **O** | *koza* ascetismo | *koze* estoicismo | *kozi* filosofía de vida | *kozo* epicureísmo | *kozu* hedonismo |
 | **U** | *kuza* escuela filosófica | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
 
-**Palabras más largas:** *kezibi* historiador, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
+**Palabras más largas:** *kezibi* historiador, *kezigime* juego de rol, RPG, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
 
 ## Contrarios con K
 

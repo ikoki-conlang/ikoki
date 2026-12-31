@@ -519,7 +519,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Daki te ge oviso su tano ono. | The schools will stay closed until Friday. | As escolas ficarão fechadas até sexta-feira. |
 | Mibe pa debi to aiha kohovi presi, pili la bure. | The state government promised to send food, water and medicine. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibe pu dege. | Anyone who wants to help can take clothes to the gymnasium. | Quem quiser ajudar pode levar roupas ao ginásio. |
-| Taka gi fe telu pi ita pa tano. | The forecast is for more rain over the weekend. | A previsão é de mais chuva para o fim de semana. |
+| Taka gi fe telu pi tanosodi. | The forecast is for more rain over the weekend. | A previsão é de mais chuva para o fim de semana. |
 | Nema pa pelu ahimu te ize pi ado tene. | The price of gasoline should go up next month. | O preço da gasolina deve subir no mês que vem. |
 | Kiyu to aiku zido afa pedi. | Scientists discovered a planet similar to Earth. | Cientistas descobriram um planeta parecido com a Terra. |
 | No mubo to imi mabu. | The election was decided by a few votes. | A eleição foi decidida por poucos votos. |
@@ -579,7 +579,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Nas gi afemu, la be? | Everything is great, and you? | Tudo ótimo, e você? |
 | Sa ne tini, abo hu bri ubu. | It has been a long time since we saw each other. | Faz tempo que a gente não se vê. |
 | To kre erimo pa be. | I missed you. | Eu tive saudade de você. |
-| To avu pi ita pa tano ke? | What did you do at the weekend? | O que você fez no fim de semana? |
+| To avu pi tanosodi ke? | What did you do at the weekend? | O que você fez no fim de semana? |
 | To eda pu yolu po bam bolo. | I went to the beach with my son. | Fui à praia com meu filho. |
 | Kalovi ba ko adi pi disi. | Call me when you get home. | Me liga quando chegar em casa. |
 | Ba to hu kamo ke be to ihi. | I didn't understand what you said. | Não entendi o que você disse. |
@@ -792,7 +792,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Kli, provo evi priva. | Sometimes, the mutation helps the species. | Às vezes, a mutação ajuda a espécie. |
 | Pi ne tanu, priva aro. | Over many years, the species evolves. | Em muitos anos, a espécie evolui. |
 
-## The scientific method · Meki Pa Keyi
+## The scientific method · Keyidave
 
 | Ikoki | English | Português |
 |---|---|---|
@@ -816,7 +816,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Nema eyi: da to gi nolu. | The price comes back: it was a false breakout. | O preço volta: isso foi um falso rompimento. |
 | Nitu usa nati. | The stop loss closes the trade. | O stop loss fecha a operação de mercado. |
 | Ba udi uno nihi, ale kire. | I lose one percent, according to the plan. | Eu perco um por cento, conforme o plano. |
-| Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
+| Ba iko da pi dopukahe, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
 
 ## What depends on me · Ke Vi Aipa Ba
 
@@ -1136,7 +1136,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Sa uni tina. Pi eto, da gi fe agisu. | For two days. At night, it is stronger. | Há dois dias. À noite, isso é mais forte. |
 | Uku buhi hu ine pili? | Do you drink enough water? | Você bebe água suficiente? |
 | Hu. Ba kla ika. | No. I always forget. | Não. Eu sempre esqueço. |
-| Ukri da bure, une tihi pi na tina, su ita pa tano. | Take this medicine, three times a day, until the end of the week. | Tome este remédio, três vezes por dia, até o fim da semana. |
+| Ukri da bure, une tihi pi na tina, su tanosodi. | Take this medicine, three times a day, until the end of the week. | Tome este remédio, três vezes por dia, até o fim da semana. |
 | Uku da gi boro? | Is it the flu? | Isso é gripe? |
 | He. Uve, la eyi li boro hu izo. | I think so. Rest, and come back if the fever does not go down. | Acho que sim. Descanse, e volte se a febre não descer. |
 

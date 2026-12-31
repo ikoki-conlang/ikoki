@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Lugar e matéria.
 | **O** | *dopa* churrascaria | *dope* pizzaria | *dopi* restaurante | *dopo* lanchonete | *dopu* mercado, feira |
 | **U** | *dupa* confeitaria | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palavras maiores:** *dapusi* banca, *dipebi* padeiro, *dipubi* açougueiro, *dopusi* estabelecimento, *dupabi* confeiteiro, *dupebi* fabricante.
+**Palavras maiores:** *dapusi* banca, *dipebi* padeiro, *dipubi* açougueiro, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopusi* estabelecimento, *dupabi* confeiteiro, *dupebi* fabricante.
 
 ## D-K: Escola: os lugares
 
@@ -75,7 +75,7 @@ Lugar e conhecimento.
 | **A** | *daka* universidade | *dake* faculdade |  | *dako* escola, colégio | *daku* creche |
 | **I** | *dika* campus | *dike* auditório | *diki* laboratório | *diko* estúdio | *diku* cabine |
 
-**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobu* calouro, novato da escola, kouhai, *dakohi* matrícula, inscrição, *dakohivi* matricular, inscrever, *dakova* evasão escolar.
+**Palavras maiores:** *dakaba* reitor, *dakahi* vestibular, *dakoba* veterano da escola, senpai, *dakobu* calouro, novato da escola, kouhai, *dakohi* matrícula, inscrição, *dakoplasi* matricular, inscrever, *dakova* evasão escolar.
 
 ## D-B: Cidade e território
 
@@ -89,7 +89,7 @@ Lugar e pessoa.
 | **O** | *doba* parque |  | *dobi* cidade | *dobo* praça |  |
 | **U** | *duba* quarteirão | *dube* terreno | *dubi* quintal | *dubo* ilha | *dubu* vaga |
 
-**Palavras maiores:** *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
+**Palavras maiores:** *dabegeru* hino nacional, hino, *debaboru* aquecimento global, *debakapo* mapa-múndi, *debodi* cruzamento de ruas, cruzamento, *dibudu* favela, *dobidave* avenida, *dobidu* periferia, *duboda* arquipélago, *dubudi* estacionamento, *dubuvi* estacionar.
 
 ## D-M: Moradia e hospedagem
 
@@ -103,7 +103,7 @@ Lugar e sentimento.
 | **O** | *doma* salão, sala principal |  | *domi* castelo |  |  |
 | **U** |  |  |  | *dumo* quarto |  |
 
-**Palavras maiores:** *damosi* condomínio, *dimesi* vaso sanitário.
+**Palavras maiores:** *damosi* condomínio, *dimekopi* papel higiênico, *dimesi* vaso sanitário.
 
 ## D-G: Lugares de esporte
 
@@ -138,7 +138,7 @@ Lugar e fazer.
 | **I** | *diva* acesso | *dive* atalho | *divi* travessia | *divo* desvio | *divu* bloqueio |
 | **O** |  |  |  |  | *dovu* ponte |
 
-**Palavras maiores:** *davedu* acostamento, *divuvi* bloquear.
+**Palavras maiores:** *davedu* acostamento, *devimabo* passeata, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Natureza
 
@@ -152,7 +152,7 @@ Lugar e vida.
 | **O** | *dora* céu |  | *dori* folha |  |  |
 | **U** |  | *dure* sol |  | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direri* orquídea, *direvavo* machado, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dureri* erva-de-são-joão, *dureru* camomila, *durori* truta.
+**Palavras maiores:** *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirihi* paisagem, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivile* sachê de chá, sachê, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durori* truta.
 
 ## D-S: Partes da casa
 
@@ -166,7 +166,7 @@ Lugar e forma.
 | **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
 | **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *disasa* arranha-céu, *disobi* mordomo, *disopabe* viga, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dusesa* beliche.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *disasa* arranha-céu, *disobi* mordomo, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dusesa* beliche.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 
@@ -180,7 +180,7 @@ Lugar e fala.
 | **O** |  | *dohe* cartório |  |  |  |
 | **U** | *duha* banco, de dinheiro | *duhe* mar |  |  | *duhu* guichê |
 
-**Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto, *dihohi* grafite, pichação, *dihoru* lagartixa, *duhahi* depósito bancário, *duhasi* caixa eletrônico, *duheba* almirante, *duhebu* pirata, *duhehi* concha do mar, *duhera* polvo, *duhere* lagosta, *duheri* água-viva, *duheru* estrela-do-mar, *duheva* marinha.
+**Palavras maiores:** *dehabi* ministro, ministra, *dehisi* instituto, *dihohi* grafite, pichação, *dihoru* lagartixa, *duhahi* depósito bancário, *duhasi* caixa eletrônico, *duheba* almirante, *duhebu* pirata, *duhehi* concha do mar, *duhepabe* prancha de surfe, prancha, *duhera* polvo, *duhere* lagosta, *duheri* água-viva, *duheru* estrela-do-mar, *duheva* marinha, *duhevade* cruzeiro, viagem de navio.
 
 ## D-N: Completude
 
@@ -228,7 +228,7 @@ Lugar e lado.
 | **O** | *doxa* silo | *doxe* celeiro |  |  |  |
 | **U** |  |  |  | *duxo* lago |  |
 
-**Palavras maiores:** *daxabi* gaúcho.
+**Palavras maiores:** *daxabi* gaúcho, *duxoboru* malária.
 
 ## D-Y: Desastres
 

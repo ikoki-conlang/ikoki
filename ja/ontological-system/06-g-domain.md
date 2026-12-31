@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -109,7 +109,7 @@ _バージョン0.057a_
 | **O** | *goma* 踊り、ダンス | *gome* 遠足、小旅行 | *gomi* お出かけ | *gomo* 出かける（遊びに） | *gomu* 観光客 |
 | **U** | *guma* たこ（遊び） | *gume* 風船 | *gumi* 人形 | *gumo* おもちゃ | *gumu* こま |
 
-**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gimehi* チェス、*gimehibi* チェスをする人、棋士、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gomadi* ナイトクラブ、*gumisi* 人形劇の人形、あやつり人形。
+**もっと長い単語：** *gamuvi* 乾杯する、*gemida* 遊園地、*gemivi* 楽しむ、*gemixivo* 観覧車、*gimehi* チェス、*gimekopi* キャラクターシート、*gimenoki* 点、ポイント、*gimesa* ゲーム機、*gimesi* アイテム（ゲームの）、*gimesu* コントローラー（ゲームの）、*gimevoma* ゲームマスター、*gomadi* ナイトクラブ、*gumisi* 人形劇の人形、あやつり人形。
 
 ## G-G：楽器
 

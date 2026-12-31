@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Cantidad y sentimiento.
 | **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
 
-**Palabras más largas:** *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
+**Palabras más largas:** *namekime* capitalismo, *namekopi* boleta de pago, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
 
 ## N-G: Señal y red
 
@@ -121,7 +121,7 @@ Cantidad y hacer.
 | **I** | *niva* herencia | *nive* abundancia de bienes | *nivi* existencias, inventario |  | *nivu* nulo |
 | **O** | *nova* impuesto | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
 
-**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *nevovi* regatear, *nivavi* heredar, *novevi* donar, *novuvi* alquilar.
+**Palabras más largas:** *navevi* financiar, *nevivi* cobrar, *nevovi* regatear, *nivavi* heredar, *novakopi* factura de venta, *novevi* donar, *novuvi* alquilar.
 
 ## N-R: Relaciones entre números
 
@@ -147,7 +147,7 @@ Cantidad y forma.
 | **O** | *nosa* tonelada | *nose* kilo |  | *noso* gramo | *nosu* miligramo |
 | **U** | *nusa* multitud | *nuse* conjunto |  | *nuso* grupo | *nusu* individuo |
 
-**Palabras más largas:** *nesobi* pareja (de novios o esposos), *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar.
+**Palabras más largas:** *nesobi* pareja (de novios o esposos), *nesugube* levantamiento de pesas, *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar, *nusokime* socialismo.
 
 ## N-F: Matemática
 

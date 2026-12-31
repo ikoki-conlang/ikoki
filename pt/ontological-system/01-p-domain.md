@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ Matéria e sentimento.
 | **A** | *pama* plástico |  |  |  |  |
 | **E** | *pema* borracha |  | *pemi* massa de moldar | *pemo* gel | *pemu* espuma |
 
-**Palavras maiores:** *pemisi* gesso.
+**Palavras maiores:** *pemabedu* dentadura, *pemisi* gesso.
 
 ## P-G: Fogo
 
@@ -98,7 +98,7 @@ Matéria e ritmo.
 | **O** |  |  | *pogi* fogo |  |  |
 | **U** | *puga* fogueira | *puge* chama, labareda |  | *pugo* brasa | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pogihi* fogos de artifício, *pogiri* fênix, *pogiva* lava, *pogivadi* vulcão, *pogivi* queimar, *pugesu* isqueiro.
+**Palavras maiores:** *pogihi* fogos de artifício, *pogipodu* vulcão, *pogiri* fênix, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar, *pugesu* isqueiro.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -110,7 +110,7 @@ Matéria e fazer.
 | **E** |  | *peve* resina | *pevi* cola | *pevo* tinta | *pevu* verniz |
 | **O** |  |  | *povi* cera |  |  |
 
-**Palavras maiores:** *pavisi* porcelana, *pevivi* colar com cola, *pevori* lula (o molusco).
+**Palavras maiores:** *pavisi* porcelana, *pevivi* colar com cola, *pevori* lula (o molusco), *povikuke* giz de cera.
 
 ## P-S: Metais
 
@@ -122,7 +122,7 @@ Matéria e forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* ouro |
 
-**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia.
+**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia.
 
 ## P-F: Limpeza
 
@@ -149,7 +149,7 @@ Matéria e quantidade.
 | **E** |  |  |  | *peno* migalha |  |
 | **O** | *pona* montão | *pone* monte, amontoado | *poni* pilha, coisas empilhadas | *pono* montinho | *ponu* punhado |
 
-**Palavras maiores:** *panosi* cimento, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
+**Palavras maiores:** *panokena* peneira, *panokenavi* peneirar, *panosi* cimento, *ponivi* empilhar, *ponuvi* amassar (papel, roupa).
 
 ## P-D: Pedra e terra
 
@@ -163,7 +163,7 @@ Matéria e lugar.
 | **O** |  |  |  |  | *podu* montanha |
 | **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *pedivi* cavar, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo.
+**Palavras maiores:** *pedivi* cavar, *pidegeba* bolinha de gude, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico.
 
 ## P-L: Água, óleo e gelo
 
@@ -177,7 +177,7 @@ Matéria e vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** |  | *pule* óleo |  |  |  |
 
-**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *pilevi* enxaguar, *pilobi* encanador, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilorevi* vazar, *pilovi* ondular, *piluvi* respingar, *polosi* funil.
+**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *pilevi* enxaguar, *pilobi* encanador, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *piluvi* respingar, *polosi* funil, *pulepriko* tinta a óleo.
 
 ## P-X: Posição na disputa
 
@@ -197,7 +197,7 @@ Matéria e profundidade.
 | **A** | *paya* diamante | *paye* pérola | *payi* cristal | *payo* marfim | *payu* mármore |
 | **U** |  |  |  | *puyo* areia |  |
 
-**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payuda* recife, *payuri* coral (do mar), *puyoda* duna.
+**Palavras maiores:** *payeri* ostra, *payeru* mexilhão, *payiri* âmbar, *payuda* recife, *payuri* coral (do mar), *puyoda* duna, *puyotate* ampulheta.
 
 ## P-Z: Ar e fumaça
 

@@ -875,7 +875,7 @@
 | gilo | posición peor |
 | gilu | posición perdida |
 | gimehi | ajedrez |
-| gimehibi | ajedrecista, jugador de ajedrez |
+| mobagimebi | ajedrecista, jugador de ajedrez |
 | gola | jugada brillante |
 | gole | buena jugada |
 | goli | jugada, movimiento |
@@ -996,7 +996,7 @@
 | payeri | ostra |
 | prode | atún |
 | pregeri | leopardo |
-| basasari | rinoceronte |
+| bopaproda | rinoceronte |
 | ireri | koala |
 | bosiri | panda |
 | proga | gorila |
@@ -1034,7 +1034,7 @@
 | bebira | tapir |
 | prugira | morsa |
 | vovari | pájaro carpintero |
-| basuseri | tucán |
+| baseprado | tucán |
 | sufari | flamenco |
 | bumeri | garza |
 | betari | cigüeña |
@@ -1149,16 +1149,16 @@
 | savi | arte visual |
 | savo | grabado |
 | savu | collage |
-| prebe pa sevu | pincel |
-| suko pa sevu | lienzo |
+| sevuvavo | pincel |
+| sevuvoni | lienzo |
 | sevudi | caballete |
-| befisi pa ibi | autorretrato |
-| seki pa ohihi | caricatura |
-| savi pa pavu | mosaico |
+| ibiseki | autorretrato |
+| ohihiseki | caricatura |
+| pudoseki | mosaico |
 | dihohi | grafiti |
-| sevu pa pilo | acuarela |
-| pevo pa pule | pintura al óleo |
-| kopi pa onevi | origami |
+| pilosevu | acuarela |
+| pulepriko | pintura al óleo |
+| kopigido | origami |
 
 ## Atención al público
 
@@ -1398,15 +1398,15 @@
 | dimesi | inodoro, retrete |
 | aisedi | lavandería |
 | dosesu | sillón |
-| kopi pa dime | papel higiénico |
-| doya pa iko | escritorio (el mueble) |
+| dimekopi | papel higiénico |
+| ikodoya | escritorio (el mueble) |
 | pofe | trapeador, fregona |
 | pefi | secador de piso |
 | adisusi | desinfectante |
 | sifasi | lavandina, lejía |
 | irbivasu | ratonera, trampa para ratones |
-| prilesi pa vibe | cesto de ropa |
-| sepa pa protu | insecticida |
+| vibevuso | cesto de ropa |
+| protusepa | insecticida |
 | pefiki | artículo de limpieza |
 | pafi | detergente en polvo, jabón en polvo |
 | pafu | suavizante de ropa, suavizante |
@@ -1452,7 +1452,7 @@
 | boviti | desfile |
 | oviroti | velorio |
 | lige pa lila | luna de miel |
-| vulo pa lila | anillo de boda, alianza |
+| kusevulo | anillo de boda, alianza |
 | legusi | ataúd |
 | eprisi | adorno, decoración |
 | gamuvi | brindar |
@@ -1572,7 +1572,7 @@
 | tudova | avalancha |
 | tedo | escarcha |
 | tedu | invierno |
-| adita pa deba | calentamiento global |
+| debaboru | calentamiento global |
 
 ## Colectividad
 
@@ -1671,12 +1671,12 @@
 | nomisi | caja registradora |
 | nevovi | regatear |
 | namevi | patrocinar |
-| kasu pa nemi | factura de venta |
+| novakopi | factura de venta |
 | aihibi | fiador, garante |
 | aihihi | garantía |
 | fiku pe name | muestra gratis |
-| koni pa sase | código de barras |
-| kusu pa nevi | etiqueta de precio |
+| sasekoni | código de barras |
+| nemakopi | etiqueta de precio |
 
 ## Comercio y trabajo
 
@@ -1902,7 +1902,7 @@
 | sidi | asfalto |
 | sidu | cal |
 | peta | escombros |
-| dosa pa viko | escalera mecánica |
+| vikodosa | escalera mecánica |
 
 ## Contexto
 
@@ -3609,7 +3609,7 @@
 | busovi | dar la mano, apretón de manos |
 | kurovi | gastar una broma, tomar el pelo |
 | ehevi | burlarse |
-| vimi pa omixo | voluntariado |
+| omixovimo | voluntariado |
 | lumovi | mimar, consentir |
 
 ## Correspondencia
@@ -3742,7 +3742,7 @@
 | vunu | lunares (estampado) |
 | ve vuno | a rayas, rayado |
 | ve vuni | estampado |
-| geba pa peba | ovillo de lana |
+| volugeba | ovillo de lana |
 
 ## Crimen
 
@@ -3826,7 +3826,7 @@
 | boxuso | dedo anular |
 | boxusu | dedo meñique, meñique |
 | bape | ala |
-| bevasisu | aleta |
+| prudebape | aleta |
 | bifa | nuca |
 | bafo | espalda |
 | bepe | joroba |
@@ -3859,7 +3859,7 @@
 | bage | pupila |
 | buge | columna vertebral, espina dorsal |
 | bego | palma de la mano |
-| bedu pa akimu | muela del juicio |
+| bibebedu | muela del juicio |
 
 ## Cuerpo por dentro
 
@@ -3873,7 +3873,7 @@
 | begu | pulmón |
 | bade | corazón |
 | badevi | latir |
-| badevisi | estetoscopio |
+| badebihe | estetoscopio |
 | bedi | costilla |
 | boda | estómago |
 | buvo | hígado |
@@ -3951,19 +3951,19 @@
 | betasi | pañal |
 | bihosi | chupete |
 | biyasi | biberón, mamadera |
-| prebe pa bedu | cepillo de dientes |
-| pemo pa bedu | pasta de dientes, dentífrico |
-| pabu pa bihe | hisopo, bastoncillo |
-| volu pa bedu | hilo dental |
+| beduvavo | cepillo de dientes |
+| bedupovi | pasta de dientes, dentífrico |
+| bihepabe | hisopo, bastoncillo |
+| beduvolu | hilo dental |
 | prubavi | masajear |
-| vido pa beta | cochecito de bebé |
+| betavido | cochecito de bebé |
 | beyasi | toalla sanitaria, compresa higiénica |
 | vehi pa liri | condón, preservativo |
 | buyepilosi | desodorante |
-| probe pa dure | protector solar, bloqueador solar |
-| vule pa bigu | cortaúñas |
+| durepovi | protector solar, bloqueador solar |
+| boxuvaso | cortaúñas |
 | voyi | pinzas |
-| viki pa baxu | afeitadora eléctrica, afeitadora |
+| befivosu | afeitadora eléctrica, afeitadora |
 
 ## Cuidados médicos
 
@@ -4000,12 +4000,12 @@
 | pruxo | rayos X, radiografía |
 | pruxu | ultrasonido |
 | vapivi | cuidar enfermos, enfermería |
-| bedu pa pama | dentadura postiza |
-| paso pa bedu | frenos dentales, brackets |
+| pemabedu | dentadura postiza |
+| bedupaso | frenos dentales, brackets |
 | besusi | prótesis |
-| bere pa boyi | fisioterapia |
-| bere pa vale | acupuntura |
-| praxu pa aliyu | compresa húmeda |
+| boyibera | fisioterapia |
+| valebera | acupuntura |
+| pilovoni | compresa húmeda |
 
 ## Cultura
 
@@ -4137,16 +4137,16 @@
 | gadevi | esquiar |
 | verovi | esgrimir, esgrima |
 | bazevi | hacer acrobacias, acrobacia |
-| gubi pa baze | gimnasia artística |
-| ize pa nesu | levantamiento de pesas |
+| besugube | gimnasia artística |
+| nesugube | levantamiento de pesas |
 | veravi | tirar con arco, tiro con arco |
-| afisusi pa gadu | tabla de surf |
+| duhepabe | tabla de surf |
 | irfesivi pi peli | patinaje sobre hielo |
-| guba pa aifu | carrera de relevos |
+| vumegube | carrera de relevos |
 | gubodi | cinta de correr |
 | bohuvi | hacer flexiones, flexión de brazos |
 | bifevi | hacer abdominales, abdominal |
-| mayi pa besu | yoga |
+| lezagube | yoga |
 | basisi | rodillera |
 
 ## Desastres
@@ -4228,9 +4228,9 @@
 | kuso | ficha |
 | kusu | etiqueta |
 | kohosi | sobre (de carta) |
-| kape pa bira | partida de nacimiento, acta de nacimiento |
-| kepi pa kisi | cédula de identidad, documento de identidad |
-| kape pa beri | certificado médico |
+| birokopi | partida de nacimiento, acta de nacimiento |
+| kohikopi | cédula de identidad, documento de identidad |
+| berikopi | certificado médico |
 
 ## Dolor que viene de los demás
 
@@ -4317,7 +4317,7 @@
 | duhu | ventanilla |
 | dipi | almacén, tienda de comestibles |
 | laxudi | casino |
-| depi pa kahe | librería |
+| kahedepi | librería |
 
 ## Ejecución
 
@@ -4415,7 +4415,7 @@
 | pedivi | cavar |
 | pilobi | plomero |
 | pilore | gotera, gotear |
-| pilorevi | derramarse, filtrarse |
+| piloplisa | derramarse, filtrarse |
 | pilovi | ondular |
 | pogivi | quemar |
 
@@ -4657,17 +4657,17 @@
 | beka | virus (del cuerpo) |
 | bivuhi | asma |
 | bedudu | caries |
-| bore pa guxi | artritis |
-| bore pa boda | gastritis |
-| bore pa buvo | hepatitis |
-| bore pa begu | tuberculosis |
-| bore pa bosi | conjuntivitis |
-| boru pa boku | varicela |
-| boru pa prihi | sarampión |
-| boru pa befo | paperas |
-| boru pa pratu | dengue |
-| boru pa yelu | malaria |
-| erebo pa bosa | migraña, jaqueca |
+| bayobeha | artritis |
+| bodabeha | gastritis |
+| buvobeha | hepatitis |
+| begubeha | tuberculosis |
+| bosibeha | conjuntivitis |
+| buyeboru | varicela |
+| botuboru | sarampión |
+| bizoboru | paperas |
+| protuboru | dengue |
+| duxoboru | malaria |
+| bosabeha | migraña, jaqueca |
 | beyesa | várices, varices |
 
 ## Enseñanza
@@ -4680,7 +4680,7 @@
 | dake | facultad |
 | dako | escuela, colegio |
 | dakohi | matrícula, inscripción |
-| dakohivi | matricular, inscribir |
+| dakoplasi | matricular, inscribir |
 | dakova | deserción escolar |
 | botudako | jardín de infantes, preescolar |
 | daku | guardería |
@@ -4895,13 +4895,13 @@
 | lafu | clip (para papel) |
 | kinivi | escanear, digitalizar |
 | kofosi | sello de goma |
-| kofosivi | sellar |
+| kopiplufri | sellar |
 | sekivu | garabatear, garabato |
 | sasevi | subrayar |
 | vivesu | chincheta |
-| kihi pa povi | crayón, crayola |
-| kiho pa priko | lápiz de color |
-| kuke pa zare | resaltador |
+| povikuke | crayón, crayola |
+| prikokuke | lápiz de color |
+| zarekuke | resaltador |
 
 ## Escuela
 
@@ -5063,25 +5063,25 @@
 | ohilo pa tra Sisilia | defensa siciliana |
 | anisu veme | gran maestro |
 | osivo koni | código abierto |
-| bere pa kimu | terapia, psicoterapia |
-| beri pa bosi | oftalmólogo |
-| beri pa bade | cardiólogo |
-| beri pa bida | ginecólogo |
-| beri pa botu | pediatra |
-| beri pa buye | dermatólogo |
-| beri pa biyo | neurólogo |
-| beri pa bayo | ortopedista |
-| beri pa kimu | psiquiatra |
-| beri pa proda | veterinario |
+| bibebera | terapia, psicoterapia |
+| bosiberi | oftalmólogo |
+| badeberi | cardiólogo |
+| botiberi | ginecólogo |
+| botuberi | pediatra |
+| buyeberi | dermatólogo |
+| biyoberi | neurólogo |
+| bayoberi | ortopedista |
+| bibeberi | psiquiatra |
+| prodaberi | veterinario |
 | boti gelo | gambito de dama |
 | boti moba | reina |
-| besusa pa dire | corteza de árbol |
+| direbuye | corteza de árbol |
 | bu ve osu | todos juntos |
 | da ke | esto, eso |
 | dali gime | medio juego |
 | daro alisu | luna llena |
 | dabe bola | nacionalidad |
-| diro pa vodi | mástil |
+| vodipabe | mástil |
 | do ke | aquello |
 | dru hera | realidad virtual |
 | duno tonu | década |
@@ -5107,7 +5107,7 @@
 | geyu anu | la menor |
 | gi blu | estar loco, estar loca |
 | gi odo | comparecer |
-| geba pa tudo | bola de nieve |
+| tudogeba | bola de nieve |
 | gihi sase | pentagrama |
 | gra diso | mansión |
 | gra duhe | océano |
@@ -5116,11 +5116,11 @@
 | gru pabe | aserrín |
 | gu peli | descongelar |
 | haxu asu | jaque descubierto |
-| hamo pa mabo | jurado popular |
-| hoki pa kaki | lenguaje de programación |
+| mabohamo | jurado popular |
+| kanekihe | lenguaje de programación |
 | hu ika | inolvidable |
 | hu ine | bastante, suficiente |
-| heri pa himi | secreto de sumario |
+| hamoheri | secreto de sumario |
 | ibi amazu | autoestima |
 | idu dave | encontrar el camino |
 | iki da | así, tan |
@@ -5133,21 +5133,21 @@
 | izodi aridi | sureste |
 | izodi iradi | suroeste |
 | ka fe | quién más |
-| kuno pa nati | robot de operaciones, expert advisor |
+| dopukuno | robot de operaciones, expert advisor |
 | kasi pa mebu | poder notarial |
 | ke fe | qué más |
 | ke vi aipa abu | lo que depende de nosotros |
 | ke vi hu aipa abu | lo que no depende de nosotros |
 | kura pa kane | sistema operativo |
-| kera pa une | regla de tres |
+| unekera | regla de tres |
 | kle noki | moda (en estadística) |
 | kre luzu | embrujado |
 | kre mava | poderoso |
 | kre epibo | con hambre |
 | kre esibo | con sed |
 | kefe pa noki | matriz de números |
-| kusi pa nati | diario de operaciones |
-| kusi pa vepi | denuncia policial |
+| dopukahe | diario de operaciones |
+| vepikopi | denuncia policial |
 | la hu | ni |
 | lapu pa prive | racismo |
 | moba gelo | gambito de rey |
@@ -5156,22 +5156,22 @@
 | moba ira | jaque mate |
 | moba nimi | enroque |
 | me goli | jugada forzada |
-| meki pa keyi | método científico |
-| moki pa boti | feminismo |
-| moki pa mabe | socialismo |
-| moki pa name | capitalismo |
-| move pa beya | presión arterial |
+| keyidave | método científico |
+| botikime | feminismo |
+| nusokime | socialismo |
+| namekime | capitalismo |
+| beyanesu | presión arterial |
 | na ote | todos los días |
 | na uno | cada, cada uno |
 | nara asa | más infinito |
 | naru asa | menos infinito |
 | neku niha | mínimo común múltiplo |
-| nese pa usu | perímetro |
+| subesase | perímetro |
 | ni efa | varios, diversos |
 | niha una | cuádruple |
 | niha une | triple |
 | nihu une | tercio |
-| nope pa botu | pensión alimenticia |
+| botuname | pensión alimenticia |
 | nuse duno uni | docena |
 | neso nomi | par de monedas |
 | one tona | media hora |
@@ -5291,8 +5291,8 @@
 | ve toda | nublado |
 | ve vuro | asustado |
 | vo bamo | legislación |
-| vo bamo pa hagu | código civil |
-| vo bamo pa hega | código penal |
+| bitobamo | código civil |
+| hoxibamo | código penal |
 | vo prego | jauría, manada de lobos |
 | vo preta | enjambre |
 | vo pruve | tropilla, manada de caballos |
@@ -5318,8 +5318,8 @@
 | ve kera | estricto, riguroso |
 | upe diso | sin hogar |
 | irka novo | pedir prestado, tomar prestado |
-| vade pa voda | crucero (viaje en barco) |
-| novo pa diso | hipoteca |
+| duhevade | crucero (viaje en barco) |
+| disoname | hipoteca |
 
 ## Familia
 
@@ -5470,8 +5470,8 @@
 | suti | circuito eléctrico |
 | suto | resistencia eléctrica |
 | sutu | aislante |
-| sigi pa dure | energía solar |
-| sigi pa tilo | energía eólica |
+| dureviko | energía solar |
+| tiloviko | energía eólica |
 
 ## Fluidos del cuerpo
 
@@ -5634,7 +5634,7 @@
 | suyu | triángulo escaleno |
 | xazidi | rampa |
 | nizu | transportador (de ángulos) |
-| visi pa sipe | compás de dibujo |
+| sipevavo | compás de dibujo |
 
 ## Gobierno
 
@@ -5794,9 +5794,9 @@
 | vivi | máquina de obra |
 | vivo | hormigonera |
 | vivu | taladro |
-| vovura | soldadura |
-| vovurabi | soldador |
-| vovuravi | soldar |
+| pasopovi | soldadura |
+| pasopovibi | soldador |
+| pasopovivi | soldar |
 | vove | tornillo |
 | vovi | rosca |
 | vovo | tuerca |
@@ -5805,8 +5805,8 @@
 | vuva | plomada |
 | vuvi | escuadra |
 | vuvu | nivel de burbuja |
-| vido pa buso | carretilla |
-| vave pa viko | motosierra |
+| busovido | carretilla |
+| votavaso | motosierra |
 
 ## Herramientas del campo
 
@@ -6175,7 +6175,7 @@
 | gumu | trompo |
 | gumisi | marioneta, títere |
 | gudu | yoyó |
-| geba pa pide | canica, bolita |
+| pidegeba | canica, bolita |
 | gudo | tobogán |
 | gude | subibaja, balancín |
 | bovedi | cama elástica, trampolín |
@@ -6216,7 +6216,7 @@
 | pradi | lácteo |
 | profo | nata, crema de leche |
 | profu | yogur |
-| pemu pa profo | crema batida, nata montada |
+| prusetoda | crema batida, nata montada |
 | ubri pruse | leche condensada |
 
 ## Lazos
@@ -6363,7 +6363,7 @@
 | dago | gimnasio (de pesas) |
 | dage | piscina |
 | lohedi | gradas, tribuna |
-| sase pa ita | línea de meta, meta |
+| itasase | línea de meta, meta |
 | gipadi | ring, cuadrilátero |
 
 ## Luz
@@ -6553,10 +6553,10 @@
 | buki | estado mental |
 | buko | estrés |
 | baku | cuarentena |
-| buya pa beya | colesterol |
+| beyapule | colesterol |
 | bike | miopía |
 | biku | daltonismo |
-| karu pa bure | efecto secundario |
+| burebeha | efecto secundario |
 | beyati | menstruación |
 | ita pa beyati | menopausia |
 
@@ -6622,7 +6622,7 @@
 | gofivi | armonizar |
 | gofu | disonancia |
 | gonihi | digitación |
-| gonihivi | puntear (las cuerdas) |
+| boxuplebri | puntear (las cuerdas) |
 | gufa | melodía ascendente |
 | gufi | melodía |
 | gufu | melodía descendente |
@@ -6912,22 +6912,22 @@
 | kalo | teléfono, celular |
 | kalovi | telefonear, llamar por teléfono |
 | kenivi | adjuntar (un archivo) |
-| koni pa sesu | código QR |
-| petu pa viki | basura electrónica |
+| sikekoni | código QR |
+| kanepetu | basura electrónica |
 | sukosu | píxel |
 | kolasi | navegador de internet |
 | kaxesu | pestaña del navegador |
 | kiluvi | desinstalar |
 | gu divuvi | desbloquear |
-| sike pa suko | captura de pantalla |
-| kusu pa kola | etiqueta de internet, hashtag |
-| suko pa ufri | pantalla táctil |
-| kohi pa layi | nombre de usuario |
+| sukosike | captura de pantalla |
+| kenakuho | etiqueta de internet, hashtag |
+| busosuko | pantalla táctil |
+| kenakohi | nombre de usuario |
 | asi pi layi | iniciar sesión |
 | isa pa layi | cerrar sesión |
-| kalo pa saki | videollamada |
-| gori pa kalo | tono de llamada |
-| koho pa huko | mensaje de voz, buzón de voz |
+| sokukalo | videollamada |
+| kalogori | tono de llamada |
+| hukokiso | mensaje de voz, buzón de voz |
 | usiba kaxi | modo oscuro |
 | kili pa veda | modo avión |
 
@@ -6940,16 +6940,16 @@
 | amizu kebi | waifu, husbando, personaje favorito |
 | amizubi | crush, amor platónico |
 | otixosi | botín |
-| bexi pa siva | peluca |
-| bito pa zada | alienígena, extraterrestre |
+| vonibexi | peluca |
+| zedibito | alienígena, extraterrestre |
 | desuda | mazmorra, calabozo |
 | efa deba | otro mundo, isekai |
 | egi ari | renacer, reaparecer |
 | ehehe | jaja |
 | fa abipu | mejor amigo, mejor amiga |
 | gerubi | bardo |
-| gori pa soku | banda sonora |
-| gime pa kebi | juego de rol, RPG |
+| sokugori | banda sonora |
+| kezigime | juego de rol, RPG |
 | gimesa | consola de juegos |
 | gimesi | objeto de juego |
 | gimesu | control de juego, mando |
@@ -6969,7 +6969,7 @@
 | kokisu | glitch, falla en el juego |
 | kopisa | pergamino |
 | kuhisu | emoji, emote |
-| kuso pa kebi | hoja de personaje |
+| gimekopi | hoja de personaje |
 | lanehi | profecía |
 | lezavi | invocar |
 | lohisi | producto de fan |
@@ -7010,13 +7010,13 @@
 | sivo | fanfic, historia de fan |
 | sivu | meme |
 | ve kuri | legendario |
-| veme pa gime | director de juego, máster |
+| gimevoma | director de juego, máster |
 | vera | arco (de flechas) |
 | vere | lanza |
 | veri | arma de combate |
 | vero | espada |
 | veru | daga |
-| vade pa tine | viaje en el tiempo |
+| tinevade | viaje en el tiempo |
 | vira | arquero, arquera |
 | vire | lancero |
 | viri | guerrero, guerrera |
@@ -7085,7 +7085,7 @@
 | gini | género musical |
 | gino | jazz |
 | ginu | vals |
-| gani pa behi | coro (de voces) |
+| hukonuso | coro (de voces) |
 
 ## Naturaleza
 
@@ -7130,9 +7130,9 @@
 | izedi | norte |
 | izodi | sur |
 | paberu | termita |
-| pedividi | pozo |
+| piloyudo | pozo |
 | pogiva | lava |
-| pogivadi | volcán |
+| pogipodu | volcán |
 | uresu | carámbano |
 | utifavi | pudrirse |
 
@@ -7325,11 +7325,11 @@
 | vese | sartén |
 | vise | olla |
 | visesa | escurridor |
-| visese | cernidor |
-| visesevi | cernir |
+| panokena | cernidor |
+| panokenavi | cernir |
 | visesi | utensilio de cocina |
-| viseso | colador fino |
-| visesovi | colar |
+| pilokena | colador fino |
+| pilokenavi | colar |
 | veso | pava, hervidor |
 | vesu | tetera |
 | vosu | máquina |
@@ -7360,26 +7360,26 @@
 | vasesa | barril |
 | zere | antorcha |
 | vusiki | cubiertos |
-| visi pa asu | abridor, abrelatas |
-| vesa pa prosi | copa de vino, copa |
+| asuvavo | abridor, abrelatas |
+| prosivesa | copa de vino, copa |
 | buhisu | pajita, popote, sorbete |
 | pugesu | encendedor |
 | sikesi | portarretratos |
 | viye | binoculares, prismáticos |
-| viyu pa buso | lupa |
-| tate pa puyo | reloj de arena |
+| busopide | lupa |
+| puyotate | reloj de arena |
 | voxu | abanico |
-| volu pa zuro | mecha de vela |
+| zurovolu | mecha de vela |
 | vusu | palillo de dientes, mondadientes |
 | vasosu | navaja, cortaplumas |
-| vaho pa aditu | termo |
-| visi pa vahosi | sacacorchos |
-| kopi pa sexa | papel de aluminio |
-| vile pa prusu | bolsita de té |
-| vosa pa promu | azucarero |
+| adituvaho | termo |
+| vahovavo | sacacorchos |
+| pasokopi | papel de aluminio |
+| dorivile | bolsita de té |
+| promuvuso | azucarero |
 | vesasa | jarra |
-| vehi pa erusi | guante de cocina |
-| diro pa xako | asta de bandera |
+| pogivehi | guante de cocina |
+| xakopabe | asta de bandera |
 | lafo | goma elástica, elástico |
 | vusoki | recipiente |
 | vasiki | vajilla |
@@ -7429,9 +7429,9 @@
 | izuzusa | montaña rusa |
 | praposi | anzuelo |
 | guda | carrusel, calesita |
-| xivo pa gemi | noria, rueda de la fortuna |
+| gemixivo | noria, rueda de la fortuna |
 | kepudi | taquilla, boletería |
-| goma pa bosu | ballet |
+| bisegoma | ballet |
 
 ## Operaciones
 
@@ -7496,9 +7496,9 @@
 | nopi | beneficio, prestación |
 | nopo | beca |
 | nopu | limosna |
-| napi pa tune | cuota mensual, mensualidad |
-| kopi pa napi | boleta de pago |
-| napi pa xivi | flete, gastos de envío |
+| tunename | cuota mensual, mensualidad |
+| namekopi | boleta de pago |
+| vadename | flete, gastos de envío |
 | kepi pa naye | tarjeta de débito |
 | napihi | cheque |
 
@@ -7558,7 +7558,7 @@
 | kupe | diagrama |
 | kupi | gráfico |
 | kapo | mapa |
-| kapo pa deba | mapamundi |
+| debakapo | mapamundi |
 
 ## Partes del auto
 
@@ -7573,9 +7573,9 @@
 | veti | tablero del auto |
 | veto | volante |
 | vetu | bocina |
-| vebo pa vido | cinturón de seguridad |
+| vidovela | cinturón de seguridad |
 | vatesu | limpiaparabrisas |
-| soka pa vido | espejo retrovisor |
+| vidosoka | espejo retrovisor |
 | xuvo pa gebu | rueda de repuesto |
 
 ## Partícula, acción
@@ -8058,7 +8058,7 @@
 | mulibi | activista, manifestante |
 | mulivi | protestar |
 | mulo | petición |
-| muli pa devi | marcha de protesta, manifestación |
+| devimabo | marcha de protesta, manifestación |
 
 ## Porciones
 
@@ -8384,7 +8384,7 @@
 | kugu | sinopsis |
 | kahibi | poeta |
 | uriha koha | noticia falsa |
-| laho pa koha | rueda de prensa |
+| kohahike | rueda de prensa |
 
 ## Punto de la comida
 
@@ -8659,10 +8659,10 @@
 | kodi | estudiante |
 | kodo | principiante, aprendiz inicial |
 | kodu | lego, no experto |
-| keyi pa kuno | robótica |
-| keyi pa teni | arqueología |
-| keyi pa mabe | sociología |
-| keyi pa dora | astronomía |
+| kunokeyi | robótica |
+| tenikeyi | arqueología |
+| mabokeyi | sociología |
+| dorakeyi | astronomía |
 
 ## Salud
 
@@ -8802,7 +8802,7 @@
 | bihihi | hipo |
 | buyesu | verruga |
 | eribo pa bosa | dolor de cabeza |
-| pano pa bexi | caspa |
+| bexipano | caspa |
 | uvina huko | voz ronca, ronco |
 | buyesi | callo |
 | buyesa | ampolla |
@@ -8849,7 +8849,7 @@
 | gogedu | tecla |
 | vezahi | sirena de alarma |
 | kulesi | disco de vinilo |
-| geru pa dabe | himno nacional, himno |
+| dabegeru | himno nacional, himno |
 
 ## Sucesos
 
@@ -9071,7 +9071,7 @@
 | tuni | momento |
 | tuno | instante |
 | tunu | segundo |
-| ita pa tano | fin de semana |
+| tanosodi | fin de semana |
 
 ## Tiempo de los hechos
 
@@ -9164,8 +9164,8 @@
 | vexi | accesorio |
 | vexo | corbata |
 | vilasu | colgante |
-| vexe pa dure | gafas de sol, lentes de sol |
-| viba pa telu | impermeable |
+| durepide | gafas de sol, lentes de sol |
+| teluvibe | impermeable |
 | anizu bogo | tacón alto |
 
 ## Transporte especial
@@ -9301,10 +9301,10 @@
 | bezusi | ancla |
 | afrisi | remo |
 | vaduvi | remar |
-| vile pa ire | saco de dormir, bolsa de dormir |
+| irevile | saco de dormir, bolsa de dormir |
 | vetuvi | tocar la bocina |
-| vodi pa vido | transbordador, ferri |
-| vodu pa bise | patín del diablo, monopatín |
+| vidovodi | transbordador, ferri |
+| bisevodu | patín del diablo, monopatín |
 | bezodi | pista de aterrizaje |
 | volavi | hacer la maleta, empacar |
 | usi vola | deshacer la maleta, desempacar |
@@ -9329,8 +9329,8 @@
 | pasodave | vía férrea, ferrocarril |
 | pasudi | riel, vía del tren |
 | bovibi | peatón |
-| kuhi pa xiva | semáforo |
-| xake pa bovi | paso de peatones |
+| devizare | semáforo |
+| bisesase | paso de peatones |
 | davedu | arcén, banquina |
 | opedi | rotonda |
 | debodi | cruce de calles, intersección |

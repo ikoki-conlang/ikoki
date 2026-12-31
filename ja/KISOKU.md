@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.057a。パブリックドメイン（CC0）。
+バージョン0.058a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -183,8 +183,9 @@
 ### 長い単語：語根と語尾
 
 - **まず一語で。** 固有の名前を持つものは、長くなっても、家族の語根に語尾をつけた一語です：*duheri* くらげ、*prukusi* マテ茶。まず、正しい列に CVCV の空きをさがします。空きがないときだけ、語尾をつけます。
-- 間に *pa* が入る形。古い続き物は、まだ *pa* を使います：*beri pa bosi* 眼科医、*beri pa bade* 循環器科医。少しずつ、複合語の順序で一つの単語になっていきます。
-- 今ある続き物：日、月、惑星＋数；*beri pa*＋体の器官；*moki pa*＋考え；*vo*＋動物；果物＋*dire*（その実がなる木）：*prene dire* りんごの木；*ohilo* と *tise pa tra*＋場所；*moba*＋チェスのキングに起こること；音、度、調＋数；東西南北の間の四つの方角。
+- 続き物は複合語です。単語の終わりが続き物の名前になります：*beri* は医者（*bosiberi* 眼科医、*badeberi* 心臓の専門医）、*kopi* は書類（*berikopi* 診断書、*novakopi* 領収証）、*beha* と *boru* は病気（*bodabeha* 胃炎、*protuboru* デング熱）。
+- *pa* を使うのは、所有、地名、そしてまだはっきりした複合語がないものです：*kepi pa naye* デビットカード、*vuse pa prusu* 小さじ。
+- 今ある続き物：日、月、惑星＋数；体の器官＋*beri*；もの＋*kime*；*vo*＋動物；果物＋*dire*（その実がなる木）：*prene dire* りんごの木；*ohilo* と *tise pa tra*＋場所；*moba*＋チェスのキングに起こること；音、度、調＋数；東西南北の間の四つの方角。
 - 次のものは複合語ではなく、文法です：*ve*・*pe*＋性質、*gra*・*gro*＋程度、*gru*＋ほんの一かけら、所有の *pa*、「～にする」の *ilo*、*afimu*・*umifa*＋感覚。
 - 複合語の部品は三つまでです。新しい続き物は、はじめから *pa* のない複合語として作ります。
 - 辞書の中の複合語の数に、もう上限はありません。めずらしい単語や専門的な単語は、この方法で作ります。
@@ -423,7 +424,7 @@
 - 人の名前はそのままで、文章で初めて出るときだけ *tra* をつけます：*tra Marina*。
 - ほかの名前は、*tra* をつけて音に合わせます。J は Y、CH は X、W は V、LH は L、NH は N、TCH は T、強い R は H、鼻母音は母音＋N になり、I が支えになります：*tra Brasili*、ブラジル。
 - 国の名前は、*tra*＋合わせた音です：*tra Xina* 中国、*tra Italia* イタリア、*tra Husia* ロシア。人や出身は *pa*＋名前：*pa Italia*、イタリアの。言語は *kihe pa*＋名前：*kihe pa Italia*、イタリア語。
-- 主義は *moki pa*＋そのもの：*moki pa name* 資本主義、*moki pa mabe* 社会主義。
+- 思想は、もの＋*kime*（考え）です：*namekime* 資本主義、*nusokime* 社会主義。
 - 信仰を持つ人は *pa*＋名前：*pa Krisito* キリスト教の、*pa Isilami* イスラム教の、*pa Yuda* ユダヤ教の。
 
 ### 一つの考えに一つの単語
@@ -767,7 +768,7 @@
 
 ### 体と健康
 
-- 専門医は *beri pa*＋体の部分：*beri pa bade* 心臓の専門医。
+- 専門医は、体の部分＋*beri* です：*badeberi* 心臓の専門医、*biyoberi* 神経内科医。
 - 呼吸の病気は、空気と同じように下ります：*prira* 副鼻腔炎、*prire* 扁桃炎、*priro* 気管支炎、*priru* 肺炎。小さな生き物は、大きさの順です：*prura* 寄生虫、*prure* 菌類、*pruro* 細菌。
 - 代謝は、多すぎから不足へ：*prera* 肥満、*prere* 糖尿病、*prero* 栄養不良、*preru* 貧血。
 - 毛の高さは、体の高さと同じです：*baxe* まつげ、*baxi* 体毛、*baxo* 口ひげ、*baxu* あごひげ。
@@ -808,7 +809,7 @@
 - *doda* と *dodu* は工事の両はしで、建てることとこわすことです。工事現場の *dodi* が真ん中です。
 - *vuva* から *vuvu* へ：下げ振りは立つものを、水準器は横になったものを、直角定規 *vuvi* はその間の角を測ります。
 - *xuva* ばねと *xuvu* 緩衝装置は反対の働きです。一方は衝撃を返し、もう一方は消します。
-- 「する人」は、物＋*bi*：*vekobi* 電気工事士、*vovurabi* 溶接工。配管工は *pilobi*、水の人です。
+- 「する人」は、物＋*bi*：*vekobi* 電気工事士、*pasopovibi* 溶接工。配管工は *pilobi*、水の人です。
 - 「回る」は *ope*、「別のものになる」は *ga* です。
 - *vota* エンジンの仲間に、*vada* ピストン、*vote* コンロッド、*voto* シリンダー、*votu* クランクシャフトがあります。
 - *vove* ねじは溶接とねじ山の間にあります。*dido* 管、*dide* 雨どい、*dida* 貯水タンク、*dado* 柱、*xovu* 歯車。

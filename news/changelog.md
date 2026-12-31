@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.058a (December 2026)
+
+The names with *pa* in the middle become a single word.
+
+- **169 new compounds.** *Beri pa bosi* is now *bosiberi*. *dorakeyi* astronomy, *kahedepi* bookstore, *devizare* traffic light.
+- **The series stay easy to see:** the end of the word is the name of the series, such as *beri* for doctors, *kopi* for papers and *keyi* for sciences.
+- **Only one ending per word:** the words that carried two endings became compounds too, such as *pogipodu* volcano, *baseprado* toucan.
+- ***Pa* stays** for possession and for what does not have a clear compound yet.
+
 ## 0.057a (December 2026)
 
 The biggest change so far: the language now builds words out of other words.

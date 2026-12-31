@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper |  |  |
 | **U** | *kupa* outline, scheme | *kupe* diagram | *kupi* chart, graph |  |  |
 
-**Longer words:** *kapuvi* to apply for, *kepudi* ticket office, box office, *kopivi* to wrap.
+**Longer words:** *kapuvi* to apply for, *kepudi* ticket office, box office, *kopigido* origami, *kopiplufri* to stamp, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -170,7 +170,7 @@ Knowledge and form.
 | **O** | *kosa* translation | *kose* explanation | *kosi* meaning | *koso* summary | *kosu* tip, hint |
 | **U** | *kusa* catalog | *kuse* contract | *kusi* record, registration | *kuso* form card, index card | *kusu* label |
 
-**Longer words:** *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesivi* to study, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusivi* to register.
+**Longer words:** *kesabi* analyst, *kesavi* to analyze, *kesevi* to discuss, *kesivi* to study, *kesovi* to comment, *kesusi* notebook, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kosabi* translator, *kosavi* to translate, *kosevi* to interpret, *kosivi* to mean, *kusevulo* wedding ring, *kusivi* to register.
 
 ## K-F: Brands and names
 
@@ -182,7 +182,7 @@ Knowledge and comparison.
 | **E** | *kefa* surname, last name | *kefe* table (chart) | *kefi* nickname | *kefo* processor |  |
 | **O** |  | *kofe* prototype |  | *kofo* signature |  |
 
-**Longer words:** *kofosi* rubber stamp, *kofosivi* to stamp, *kofovi* to sign.
+**Longer words:** *kofosi* rubber stamp, *kofovi* to sign.
 
 ## K-H: Writing
 
@@ -196,7 +196,7 @@ Knowledge and speech.
 | **O** | *koha* news | *kohe* sentence, phrase | *kohi* name | *koho* message |  |
 | **U** | *kuha* alphabet | *kuhe* title | *kuhi* sign, symbol | *kuho* word |  |
 
-**Longer words:** *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohavi* to report (news), *kohesa* paragraph, *kohivi* to name, *kohosi* envelope, *kohovi* to send, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line.
+**Longer words:** *kahedepi* bookstore, *kahehe* the Metabook, *kahesa* cover, *kahesu* page, *kahibi* poet, *keheri* biography, *kehusu* syllable, *kehuvi* to spell, *kohahike* press conference, *kohavi* to report (news), *kohesa* paragraph, *kohikopi* ID card, identity card, *kohivi* to name, *kohosi* envelope, *kohovi* to send, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhosi* line.
 
 ## K-N: Computer and network
 
@@ -210,7 +210,7 @@ Knowledge and quantity.
 | **O** |  | *kone* laptop | *koni* code | *kono* tablet | *konu* smartwatch |
 | **U** | *kuna* motherboard | *kune* graphics card | *kuni* electronic component | *kuno* robot | *kunu* chip |
 
-**Longer words:** *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg.
+**Longer words:** *kanekihe* programming language, *kanepetu* e-waste, electronic waste, *kenakohi* username, *kenakuho* hashtag, *kinevi* to type, *kinisi* scanner, *kinivi* to scan, *kunobi* cyborg, *kunokeyi* robotics.
 
 ## K-D: Studies
 
@@ -238,7 +238,7 @@ Knowledge and links.
 | **O** | *kola* internet | *kole* platform | *koli* link |  |  |
 | **U** |  | *kule* recording | *kuli* audio |  |  |
 
-**Longer words:** *kalovi* to phone, to call, *kelavi* to upload, *kelivi* to transfer, *keluvi* to download, *kilavi* to install, *kilevi* to update, *kiluvi* to uninstall, *kolasi* web browser, browser, *kulesi* vinyl record, record album, *kulevi* to record.
+**Longer words:** *kalogori* ringtone, *kalovi* to phone, to call, *kelavi* to upload, *kelivi* to transfer, *keluvi* to download, *kilavi* to install, *kilevi* to update, *kiluvi* to uninstall, *kolasi* web browser, browser, *kulesi* vinyl record, record album, *kulevi* to record.
 
 ## K-X: Screen and security
 
@@ -264,6 +264,8 @@ Knowledge and depth.
 | **E** | *keya* omniscience | *keye* erudition | *keyi* science |  | *keyu* ignorance |
 | **I** | *kiya* scientific discovery | *kiye* experiment |  | *kiyo* research | *kiyu* scientist |
 
+**Longer words:** *keyidave* scientific method.
+
 ## K-Z: Philosophy
 
 Knowledge and height.
@@ -276,7 +278,7 @@ Knowledge and height.
 | **O** | *koza* asceticism | *koze* Stoicism | *kozi* philosophy of life | *kozo* Epicureanism | *kozu* hedonism |
 | **U** | *kuza* school of philosophy | *kuze* humanism | *kuzi* existentialism | *kuzo* absurdism |  |
 
-**Longer words:** *kezibi* historian, *kezivi* to tell, to narrate, *kozebi* Stoic, *kuzabi* philosopher.
+**Longer words:** *kezibi* historian, *kezigime* role-playing game, RPG, *kezivi* to tell, to narrate, *kozebi* Stoic, *kuzabi* philosopher.
 
 ## Opposites with K
 

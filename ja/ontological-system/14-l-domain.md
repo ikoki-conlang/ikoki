@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -226,7 +226,7 @@ _バージョン0.057a_
 | **O** |  | *loze* 魔法 | *lozi* 魔女 | *lozo* お守り | *lozu* ご先祖さま |
 | **U** |  |  | *luzi* 喪、悲しみに服すこと | *luzo* 神 | *luzu* おばけ、幽霊 |
 
-**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezavi* 召喚する、呼び出す（霊を）、*lezisu* 迷信、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzohi* 神話の体系。
+**もっと長い単語：** *lazebi* 修道士、僧、*lazeda* 修道院、寺、*lazesa* 大聖堂、*lazesu* 礼拝堂、*lazeti* ミサ、*lezagube* ヨガ、*lezavi* 召喚する、呼び出す（霊を）、*lezisu* 迷信、*lezoda* 地下墓地、*lezodi* 墓地、*lezosa* 石棺、*lezosi* 墓石、*lezovi* 埋葬する、*lizibi* 聖人、*lizidi* 聖域、*lizisi* 十字架、*lozehi* 呪文、*lozesi* ポーション、*lozesu* 魔法の杖（短い）、*lozevi* 魔法をかける、*luzohi* 神話の体系。
 
 ## L-F：留めるもの
 

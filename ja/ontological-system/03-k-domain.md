@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.057a_
 | **O** |  |  | *kopi* 紙 |  |  |
 | **U** | *kupa* 概要図、図式 | *kupe* 図解 | *kupi* グラフ |  |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopivi* 包む。
+**もっと長い単語：** *kapuvi* 申請する、*kepudi* 切符売り場、*kopigido* 折り紙、*kopiplufri* はんこを押す、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -170,7 +170,7 @@ _バージョン0.057a_
 | **O** | *kosa* 翻訳 | *kose* 説明 | *kosi* 意味 | *koso* 要約 | *kosu* ヒント、コツ |
 | **U** | *kusa* カタログ、目録 | *kuse* 契約書 | *kusi* 記録、登録 | *kuso* カード（記録用） | *kusu* ラベル |
 
-**もっと長い単語：** *kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusivi* 登録する。
+**もっと長い単語：** *kesabi* アナリスト、*kesavi* 分析する、*kesevi* 討論する、*kesivi* 勉強する、*kesovi* コメントする、*kesusi* ノート（帳面）、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kosabi* 翻訳者、*kosavi* 翻訳する、*kosevi* 解釈する、*kosivi* 意味する、*kusevulo* 結婚指輪、*kusivi* 登録する。
 
 ## K-F：ブランドと名前
 
@@ -182,7 +182,7 @@ _バージョン0.057a_
 | **E** | *kefa* 名字 | *kefe* 表 | *kefi* あだ名 | *kefo* プロセッサー、CPU |  |
 | **O** |  | *kofe* 試作品、プロトタイプ |  | *kofo* 署名 |  |
 
-**もっと長い単語：** *kofosi* はんこ、スタンプ、*kofosivi* はんこを押す、*kofovi* 署名する。
+**もっと長い単語：** *kofosi* はんこ、スタンプ、*kofovi* 署名する。
 
 ## K-H：書くこと
 
@@ -196,7 +196,7 @@ _バージョン0.057a_
 | **O** | *koha* ニュース | *kohe* 文、フレーズ | *kohi* 名前 | *koho* 伝言、メッセージ |  |
 | **U** | *kuha* アルファベット | *kuhe* 題名、タイトル | *kuhi* 記号 | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohavi* 報道する、*kohesa* 段落、*kohivi* 名づける、*kohosi* 封筒、*kohovi* 送る、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）。
+**もっと長い単語：** *kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahesa* 表紙、*kahesu* ページ、*kahibi* 詩人、*keheri* 伝記、*kehusu* 音節、*kehuvi* つづりを言う、*kohahike* 記者会見、*kohavi* 報道する、*kohesa* 段落、*kohikopi* 身分証明書、*kohivi* 名づける、*kohosi* 封筒、*kohovi* 送る、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhosi* 行（文章の）。
 
 ## K-N：コンピューターとネットワーク
 
@@ -210,7 +210,7 @@ _バージョン0.057a_
 | **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット | *konu* スマートウォッチ |
 | **U** | *kuna* マザーボード | *kune* グラフィックボード | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
 
-**もっと長い単語：** *kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ。
+**もっと長い単語：** *kanekihe* プログラミング言語、*kanepetu* 電子ごみ、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kinevi* 文字を打つ、*kinisi* スキャナー、*kinivi* スキャンする、*kunobi* サイボーグ、*kunokeyi* ロボット工学。
 
 ## K-D：勉強
 
@@ -238,7 +238,7 @@ _バージョン0.057a_
 | **O** | *kola* インターネット | *kole* プラットフォーム | *koli* リンク |  |  |
 | **U** |  | *kule* 録音、録画 | *kuli* 音声 |  |  |
 
-**もっと長い単語：** *kalovi* 電話をかける、*kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kiluvi* アンインストールする、*kolasi* ブラウザ、*kulesi* レコード（音楽の）、*kulevi* 録音する。
+**もっと長い単語：** *kalogori* 着信音、*kalovi* 電話をかける、*kelavi* アップロードする、*kelivi* 転送する、*keluvi* ダウンロードする、*kilavi* インストールする、*kilevi* 更新する、*kiluvi* アンインストールする、*kolasi* ブラウザ、*kulesi* レコード（音楽の）、*kulevi* 録音する。
 
 ## K-X：画面と安全
 
@@ -264,6 +264,8 @@ _バージョン0.057a_
 | **E** | *keya* 全知 | *keye* 博識 | *keyi* 科学 |  | *keyu* 無知 |
 | **I** | *kiya* 科学的発見 | *kiye* 実験 |  | *kiyo* 研究（科学の） | *kiyu* 科学者 |
 
+**もっと長い単語：** *keyidave* 科学的方法。
+
 ## K-Z：哲学
 
 知識と高さ。
@@ -276,7 +278,7 @@ _バージョン0.057a_
 | **O** | *koza* 禁欲主義 | *koze* ストア哲学 | *kozi* 人生哲学 | *kozo* エピクロス主義 | *kozu* 快楽主義 |
 | **U** | *kuza* 哲学の学派 | *kuze* 人文主義、ヒューマニズム | *kuzi* 実存主義 | *kuzo* 不条理主義 |  |
 
-**もっと長い単語：** *kezibi* 歴史家、*kezivi* 物語る、*kozebi* ストア派の人、*kuzabi* 哲学者。
+**もっと長い単語：** *kezibi* 歴史家、*kezigime* ロールプレイングゲーム、RPG、*kezivi* 物語る、*kozebi* ストア派の人、*kuzabi* 哲学者。
 
 ## Kのある反対語
 

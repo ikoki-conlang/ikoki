@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -79,7 +79,7 @@ Height and life.
 | **I** |  |  | *ziri* apparent | *ziro* hidden |  |
 | **U** |  |  |  | *zuro* candle |  |
 
-**Longer words:** *zarere* firefly, *zareru* to blink, to flicker, *zareva* photosynthesis, *zarevi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight.
+**Longer words:** *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zareva* photosynthesis, *zarevi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight, *zurovolu* wick.
 
 ## Z-S: Axes of space
 
@@ -111,6 +111,8 @@ Height and place.
 | **I** | *zida* solar system |  |  | *zido* planet | *zidu* asteroid |
 | **O** | *zoda* dawn, sunrise | *zode* rainbow | *zodi* horizon | *zodo* satellite | *zodu* dusk, sunset |
 | **U** | *zuda* eclipse |  |  |  | *zudu* black hole |
+
+**Longer words:** *zedibito* alien.
 
 ## Opposites with Z
 

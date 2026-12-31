@@ -56,7 +56,7 @@
 | Bi to kre prara. | He had a heart attack. |
 | Vepa to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi prexa. | Now, he is in intensive care. |
-| Vapi isivi move pa beya, la segi. | The nurse measures his blood pressure, and his temperature. |
+| Vapi isivi beyanesu, la segi. | The nurse measures his blood pressure, and his temperature. |
 | Berebi ite gi usiga, lo bi eti eko. | The patient is still weak, but he can already speak. |
 | Li nas eda afimu, bi irka prexu pi tano uno. | If everything goes well, he will be discharged on Monday. |
 | Pruro hu gi beka: praka hu iro boro. | Bacteria are not viruses: antibiotics do not cure the flu. |
@@ -126,7 +126,7 @@
 | Kli, provo evi priva. | Sometimes, the mutation helps the species. |
 | Pi ne tonu, priva aro. | Over many years, the species evolves. |
 
-## The scientific method · Meki Pa Keyi
+## The scientific method · Keyidave
 
 | Ikoki | English |
 |---|---|
@@ -150,7 +150,7 @@
 | Nema eyi: da to gi nolu. | The price comes back: it was a false breakout. |
 | Nitu usa nati. | The stop loss closes the trade. |
 | Ba udi uno nihi, ale kire. | I lose one percent, according to the plan. |
-| Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. |
+| Ba iko da pi dopukahe, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. |
 
 ## Harmony · Gofi
 

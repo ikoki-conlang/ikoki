@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ _バージョン0.057a_
 | **O** | *dopa* ステーキ店 | *dope* ピザ屋 | *dopi* レストラン | *dopo* 軽食店 | *dopu* 市場 |
 | **U** | *dupa* ケーキ屋 | *dupe* 工場 |  |  | *dupu* バー |
 
-**もっと長い単語：** *dapusi* 屋台、*dipebi* パン職人、*dipubi* 肉屋の人、*dopusi* 店舗、事業所、*dupabi* 菓子職人、*dupebi* メーカー、製造業者。
+**もっと長い単語：** *dapusi* 屋台、*dipebi* パン職人、*dipubi* 肉屋の人、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopusi* 店舗、事業所、*dupabi* 菓子職人、*dupebi* メーカー、製造業者。
 
 ## D-K：学校：場所
 
@@ -75,7 +75,7 @@ _バージョン0.057a_
 | **A** | *daka* 大学 | *dake* 単科大学 |  | *dako* 学校 | *daku* 保育園 |
 | **I** | *dika* キャンパス | *dike* 講堂 | *diki* 研究室、実験室 | *diko* スタジオ | *diku* ブース |
 
-**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobu* 後輩、*dakohi* 入学手続き、登録、*dakohivi* 入学手続きをする、登録する、*dakova* 学校中退。
+**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobu* 後輩、*dakohi* 入学手続き、登録、*dakoplasi* 入学手続きをする、登録する、*dakova* 学校中退。
 
 ## D-B：街と領土
 
@@ -89,7 +89,7 @@ _バージョン0.057a_
 | **O** | *doba* 公園 |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） | *dube* 土地、敷地 | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *debodi* 交差点、*dibudu* 貧民街、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabegeru* 国歌、*debaboru* 地球温暖化、*debakapo* 世界地図、*debodi* 交差点、*dibudu* 貧民街、*dobidave* 大通り、*dobidu* 郊外、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -103,7 +103,7 @@ _バージョン0.057a_
 | **O** | *doma* 広間 |  | *domi* 城 |  |  |
 | **U** |  |  |  | *dumo* 部屋 |  |
 
-**もっと長い単語：** *damosi* 集合住宅、*dimesi* 便器。
+**もっと長い単語：** *damosi* 集合住宅、*dimekopi* トイレットペーパー、*dimesi* 便器。
 
 ## D-G：スポーツの場所
 
@@ -138,7 +138,7 @@ _バージョン0.057a_
 | **I** | *diva* 入口、アクセス | *dive* 近道 | *divi* 交差点 | *divo* 回り道 | *divu* 通行止め |
 | **O** |  |  |  |  | *dovu* 橋 |
 
-**もっと長い単語：** *davedu* 路肩、*divuvi* ふさぐ。
+**もっと長い単語：** *davedu* 路肩、*devimabo* デモ行進、*devizare* 信号機、*divuvi* ふさぐ。
 
 ## D-R：自然
 
@@ -152,7 +152,7 @@ _バージョン0.057a_
 | **O** | *dora* 空 |  | *dori* 葉 |  |  |
 | **U** |  | *dure* 太陽 |  | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direri* らん（花）、*direvavo* 斧、おの、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dureri* セントジョーンズワート、*dureru* カモミール、*durori* マス（魚）。
+**もっと長い単語：** *derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirihi* 景色、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivile* ティーバッグ、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durori* マス（魚）。
 
 ## D-S：家の部分
 
@@ -166,7 +166,7 @@ _バージョン0.057a_
 | **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
 | **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disopabe* 梁、角材、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*disasa* 超高層ビル、*disobi* 執事、*disoname* 住宅ローン、*disopabe* 梁、角材、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dusesa* 二段ベッド。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 
@@ -180,7 +180,7 @@ _バージョン0.057a_
 | **O** |  | *dohe* 公証役場 |  |  |  |
 | **U** | *duha* 銀行 | *duhe* 海 |  |  | *duhu* 窓口、カウンター |
 
-**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所、*dihohi* 壁の落書き、*dihoru* やもり、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）、*duheba* 提督、*duhebu* 海賊、*duhehi* 貝がら、*duhera* たこ（動物）、*duhere* ロブスター、*duheri* くらげ、*duheru* ひとで、*duheva* 海軍。
+**もっと長い単語：** *dehabi* 大臣、*dehisi* 研究所、*dihohi* 壁の落書き、*dihoru* やもり、*duhahi* 預け入れ、*duhasi* ATM（現金自動預け払い機）、*duheba* 提督、*duhebu* 海賊、*duhehi* 貝がら、*duhepabe* サーフボード、*duhera* たこ（動物）、*duhere* ロブスター、*duheri* くらげ、*duheru* ひとで、*duheva* 海軍、*duhevade* 船旅、クルーズ。
 
 ## D-N：完全さ
 
@@ -228,7 +228,7 @@ _バージョン0.057a_
 | **O** | *doxa* サイロ | *doxe* 納屋 |  |  |  |
 | **U** |  |  |  | *duxo* 湖 |  |
 
-**もっと長い単語：** *daxabi* ガウチョ（南米の牧童）。
+**もっと長い単語：** *daxabi* ガウチョ（南米の牧童）、*duxoboru* マラリア。
 
 ## D-Y：災害
 

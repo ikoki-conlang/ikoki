@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Form and matter.
 | **O** | *sopa* nuclear fusion | *sope* nuclear fission | *sopi* chemical reaction | *sopo* oxidation | *sopu* corrosion |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapesi* ozone, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
+**Longer words:** *sapesi* ozone, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipevavo* drawing compass, *sipidi* gas station, *sipidu* tank, *sopivi* to react chemically, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
 | **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakubu* extra (in a film), *sekivu* to scribble, scribble, *sikesi* photo frame, *sokubi* filmmaker, *sokuhi* documentary, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosu* pixel.
+**Longer words:** *sakubu* extra (in a film), *sekivu* to scribble, scribble, *sikekoni* QR code, *sikesi* photo frame, *sokubi* filmmaker, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
 
 ## S-B: Physics
 
@@ -87,7 +87,7 @@ Form and person.
 | **I** | *siba* reflection of light | *sibe* refraction | *sibi* optics | *sibo* diffraction | *sibu* absorption of light |
 | **U** |  | *sube* rim |  |  |  |
 
-**Longer words:** *sibavi* to reflect light.
+**Longer words:** *sibavi* to reflect light, *subesase* perimeter.
 
 ## S-M: Order
 
@@ -124,7 +124,7 @@ Form and making.
 | **O** | *sova* to sculpt | *sove* to paint (a picture) | *sovi* to make art | *sovo* to engrave | *sovu* to make a collage |
 | **U** |  |  |  |  | *suvu* comic strip |
 
-**Longer words:** *sevudi* easel.
+**Longer words:** *sevudi* easel, *sevuvavo* paintbrush, *sevuvoni* canvas.
 
 
 ## S-S: Geometry
@@ -139,7 +139,7 @@ Form and form.
 | **O** |  | *sose* cube | *sosi* angle |  |  |
 | **U** | *susa* hypotenuse |  | *susi* side of a figure | *suso* leg (of a right triangle) | *susu* vertex |
 
-**Longer words:** *saseva* vector, *sasevi* to underline.
+**Longer words:** *sasekoni* barcode, *saseva* vector, *sasevi* to underline.
 
 ## S-F: Colors
 

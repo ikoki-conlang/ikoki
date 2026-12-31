@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.057a. Domínio público (CC0).
+Versão 0.058a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 
@@ -181,8 +181,9 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 ### Palavras longas: raiz e final
 
 - PALAVRA ÚNICA PRIMEIRO. Uma coisa com nome próprio tem uma palavra só, tirada da raiz da família com um final, mesmo que fique mais comprida: *duheri* água-viva, *prukusi* chimarrão. Primeiro se procura uma vaga CVCV na fileira certa; só sem vaga ela ganha o final.
-- COM *PA* NO MEIO. As séries antigas ainda se dizem com *pa*: *beri pa bosi* oftalmologista, *beri pa bade* cardiologista. Aos poucos elas viram uma palavra só, na ordem das compostas.
-- Séries que existem: dias, meses e planetas com número; *beri pa* + órgão; *moki pa* + ideia; *vo* + bicho; fruta + *dire*, a árvore que dá a fruta: *prene dire* macieira; *ohilo* e *tise pa tra* + lugar; *moba* + o que acontece ao rei no xadrez; notas, graus e tons com número; os quatro cantos entre norte, sul, leste e oeste.
+- AS SÉRIES SÃO COMPOSTAS. O fim da palavra é o nome da série: *beri* faz os médicos (*bosiberi* oftalmologista, *badeberi* cardiologista), *kopi* faz os papéis (*berikopi* atestado médico, *novakopi* nota fiscal), *beha* e *boru* fazem as doenças (*bodabeha* gastrite, *protuboru* dengue).
+- O *PA* FICA para a posse, para os nomes de lugar e para o que ainda não tem uma composta clara: *kepi pa naye* cartão de débito, *vuse pa prusu* colher de chá.
+- Séries que existem: dias, meses e planetas com número; órgão + *beri*; coisa + *kime*; *vo* + bicho; fruta + *dire*, a árvore que dá a fruta: *prene dire* macieira; *ohilo* e *tise pa tra* + lugar; *moba* + o que acontece ao rei no xadrez; notas, graus e tons com número; os quatro cantos entre norte, sul, leste e oeste.
 - Não são compostos, são gramática: *ve* e *pe* com qualidade, *gra* e *gro* com medida, *gru* com pedacinho, *pa* com posse, *ilo* com fazer ficar, *afimu* e *umifa* com sentido.
 - Composta tem no máximo três peças. Série nova já nasce como composta, sem *pa*.
 - A composta não tem mais limite no dicionário: ela é o caminho das palavras raras e específicas.
@@ -421,7 +422,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Nome de pessoa fica como é, com "*tra*" só na primeira vez em um texto: *tra Marina*.
 - O resto se adapta ao som, com *tra*: J vira Y, CH vira X, W vira V, LH vira L, NH vira N, TCH vira T, R forte vira H, vogal nasal vira vogal + N, I de apoio: *tra Brasili*.
 - Países levam *tra* e o som adaptado: *tra Xina*, *tra Italia*, *tra Husia*. O povo e a origem são *pa* + nome: *pa Italia*, italiano. A língua é *kihe pa* + nome: *kihe pa Italia*.
-- Ideologia é *moki pa* + a coisa: *moki pa name* capitalismo, *moki pa mabe* socialismo.
+- Ideologia é a coisa + *kime*, ideia: *namekime* capitalismo, *nusokime* socialismo.
 - Povo de uma fé é *pa* + o nome: *pa Krisito* cristão, *pa Isilami* muçulmano, *pa Yuda* judeu.
 
 ### Cada ideia, a sua palavra
@@ -765,7 +766,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 ### Corpo e saúde
 
-- Especialista é *beri pa* + a parte do corpo: *beri pa bade*, cardiologista.
+- Especialista é a parte do corpo + *beri*: *badeberi* cardiologista, *biyoberi* neurologista.
 - Doença respiratória desce como o ar: *prira* sinusite, *prire* amigdalite, *priro* bronquite, *priru* pneumonia. Os seres pequenos descem no tamanho: *prura* parasita, *prure* fungo, *pruro* bactéria.
 - Metabolismo vai do excesso à falta: *prera* obesidade, *prere* diabetes, *prero* desnutrição, *preru* anemia.
 - A altura dos pelos é a do corpo: *baxe* cílio, *baxi* pelo, *baxo* bigode, *baxu* barba.
@@ -806,7 +807,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - *doda* e *dodu* são as duas pontas da obra: construção e demolição. *dodi*, o canteiro, é o meio.
 - *vuva* a *vuvu*: prumo mede o que está de pé, nível o que está deitado, e o esquadro, *vuvi*, o ângulo entre os dois.
 - *xuva* mola e *xuvu* amortecedor são opostos: uma devolve o impacto, o outro o apaga.
-- Quem faz: a coisa + *bi*, *vekobi* eletricista, *vovurabi* soldador. Encanador é *pilobi*, a pessoa da água.
+- Quem faz: a coisa + *bi*, *vekobi* eletricista, *pasopovibi* soldador. Encanador é *pilobi*, a pessoa da água.
 - Virar: *ope* quando gira, *ga* quando se torna outra coisa.
 - Motor é *vota*, com *vada* pistão, *vote* biela, *voto* cilindro e *votu* virabrequim.
 - Parafuso é *vove*, entre a solda e a rosca. Cano é *dido*, calha *dide*, caixa d'água *dida*, pilar *dado*, engrenagem *xovu*.

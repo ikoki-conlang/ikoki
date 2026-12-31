@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · Español · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Sentimiento y persona.
 | **O** | *moba* gobernante, rey | *mobe* alianza, unión | *mobi* asociación | *mobo* sindicato |  |
 | **U** |  |  | *mubi* participación | *mubo* voto | *mubu* ciudadano |
 
-**Palabras más largas:** *mabuvi* elegir (por voto), *mebuvi* representar, *mibevi* gobernar, *mubodu* urna, *mubovi* votar.
+**Palabras más largas:** *mabohamo* jurado popular, *mabokeyi* sociología, *mabuvi* elegir (por voto), *mebuvi* representar, *mibevi* gobernar, *mobagimebi* ajedrecista, jugador de ajedrez, *mubodu* urna, *mubovi* votar.
 
 ## M-M: Mentalidad
 

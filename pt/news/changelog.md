@@ -4,6 +4,15 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.058a (dezembro de 2026)
+
+Os nomes com *pa* no meio viraram uma palavra só.
+
+- **169 compostas novas.** *Beri pa bosi* agora é *bosiberi*. *dorakeyi* astronomia, *kahedepi* livraria, *devizare* semáforo.
+- **As séries continuam fáceis de ver:** o fim da palavra é o nome da série, como *beri* para os médicos, *kopi* para os papéis e *keyi* para as ciências.
+- **Um final só por palavra:** as que tinham dois finais também viraram compostas, como *pogipodu* vulcão, *baseprado* tucano.
+- **O *pa* fica** para a posse e para o que ainda não tem uma composta clara.
+
 ## 0.057a (dezembro de 2026)
 
 A maior mudança até agora: a língua passa a montar palavras com outras palavras.

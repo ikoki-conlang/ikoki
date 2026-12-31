@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conhecimento e matéria.
 | **O** |  |  | *kopi* papel |  |  |
 | **U** | *kupa* esquema | *kupe* diagrama | *kupi* gráfico |  |  |
 
-**Palavras maiores:** *kapuvi* requerer, *kepudi* bilheteria, *kopivi* embrulhar.
+**Palavras maiores:** *kapuvi* requerer, *kepudi* bilheteria, *kopigido* dobradura de papel, origami, *kopiplufri* carimbar, *kopivi* embrulhar.
 
 ## K-T: Inteligência artificial
 
@@ -170,7 +170,7 @@ Conhecimento e forma.
 | **O** | *kosa* tradução | *kose* explicação | *kosi* significado | *koso* resumo | *kosu* dica |
 | **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro | *kuso* ficha | *kusu* etiqueta |
 
-**Palavras maiores:** *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesivi* estudar, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisobi* carteiro, *kisodi* correio, *kisosi* selo de carta, selo, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusivi* registrar.
+**Palavras maiores:** *kesabi* analista, *kesavi* analisar, *kesevi* discutir, *kesivi* estudar, *kesovi* comentar, *kesusi* caderno, *kisivi* identificar, *kisobi* carteiro, *kisodi* correio, *kisosi* selo de carta, selo, *kosabi* tradutor, *kosavi* traduzir, *kosevi* interpretar, *kosivi* significar, *kusevulo* aliança de casamento, *kusivi* registrar.
 
 ## K-F: Marcas e nomes
 
@@ -182,7 +182,7 @@ Conhecimento e comparação.
 | **E** | *kefa* sobrenome | *kefe* tabela | *kefi* apelido | *kefo* processador |  |
 | **O** |  | *kofe* protótipo |  | *kofo* assinatura |  |
 
-**Palavras maiores:** *kofosi* carimbo, *kofosivi* carimbar, *kofovi* assinar.
+**Palavras maiores:** *kofosi* carimbo, *kofovi* assinar.
 
 ## K-H: Escrita
 
@@ -196,7 +196,7 @@ Conhecimento e fala.
 | **O** | *koha* notícia | *kohe* frase | *kohi* nome | *koho* mensagem |  |
 | **U** | *kuha* alfabeto | *kuhe* título | *kuhi* sinal, símbolo | *kuho* palavra |  |
 
-**Palavras maiores:** *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohavi* noticiar, *kohesa* parágrafo, *kohivi* nomear, *kohosi* envelope, *kohovi* enviar, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha.
+**Palavras maiores:** *kahedepi* livraria, *kahehe* o Metalivro, *kahesa* capa, *kahesu* página, *kahibi* poeta, *keheri* biografia, *kehusu* sílaba, *kehuvi* soletrar, *kohahike* entrevista coletiva, *kohavi* noticiar, *kohesa* parágrafo, *kohikopi* carteira de identidade, *kohivi* nomear, *kohosi* envelope, *kohovi* enviar, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhosi* linha.
 
 ## K-N: Computador e rede
 
@@ -210,7 +210,7 @@ Conhecimento e quantidade.
 | **O** |  | *kone* notebook | *koni* código | *kono* tablet | *konu* relógio inteligente |
 | **U** | *kuna* placa-mãe | *kune* placa de vídeo | *kuni* componente eletrônico | *kuno* robô | *kunu* chip |
 
-**Palavras maiores:** *kinevi* digitar, *kinisi* scanner, *kinivi* digitalizar, *kunobi* ciborgue.
+**Palavras maiores:** *kanekihe* linguagem de programação, *kanepetu* lixo eletrônico, *kenakohi* nome de usuário, *kenakuho* hashtag, *kinevi* digitar, *kinisi* scanner, *kinivi* digitalizar, *kunobi* ciborgue, *kunokeyi* robótica.
 
 ## K-D: Estudos
 
@@ -238,7 +238,7 @@ Conhecimento e vínculos.
 | **O** | *kola* internet | *kole* plataforma | *koli* link |  |  |
 | **U** |  | *kule* gravação | *kuli* áudio |  |  |
 
-**Palavras maiores:** *kalovi* telefonar, ligar por telefone, *kelavi* subir arquivo, *kelivi* transferir, *keluvi* baixar, da internet, *kilavi* instalar, *kilevi* atualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinil, vinil, *kulevi* gravar, som ou imagem.
+**Palavras maiores:** *kalogori* toque do celular, *kalovi* telefonar, ligar por telefone, *kelavi* subir arquivo, *kelivi* transferir, *keluvi* baixar, da internet, *kilavi* instalar, *kilevi* atualizar, *kiluvi* desinstalar, *kolasi* navegador de internet, *kulesi* disco de vinil, vinil, *kulevi* gravar, som ou imagem.
 
 ## K-X: Tela e segurança
 
@@ -264,6 +264,8 @@ Conhecimento e profundidade.
 | **E** | *keya* onisciência | *keye* erudição | *keyi* ciência |  | *keyu* ignorância |
 | **I** | *kiya* descoberta científica | *kiye* experimento |  | *kiyo* pesquisa | *kiyu* cientista |
 
+**Palavras maiores:** *keyidave* método científico.
+
 ## K-Z: Filosofia
 
 Conhecimento e altura.
@@ -276,7 +278,7 @@ Conhecimento e altura.
 | **O** | *koza* ascetismo | *koze* estoicismo | *kozi* filosofia de vida | *kozo* epicurismo | *kozu* hedonismo |
 | **U** | *kuza* escola filosófica | *kuze* humanismo | *kuzi* existencialismo | *kuzo* absurdismo |  |
 
-**Palavras maiores:** *kezibi* historiador, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
+**Palavras maiores:** *kezibi* historiador, *kezigime* RPG, jogo de RPG, *kezivi* contar, narrar, *kozebi* estoico, estoica, *kuzabi* filósofo, filósofa.
 
 ## Contrários com K
 

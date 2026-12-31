@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · Español · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -53,6 +53,8 @@ Lado y conocimiento.
 | **A** |  | *xake* franja, pancarta | *xaki* cartel, afiche | *xako* bandera | *xaku* calcomanía |
 | **E** |  |  |  | *xeko* credencial, gafete |  |
 | **I** |  |  | *xiki* asunto por resolver |  |  |
+
+**Palabras más largas:** *xakopabe* asta de bandera.
 
 ## X-V: Movimiento y ruedas
 

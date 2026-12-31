@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.057a_
 | **O** | *sopa* 核融合 | *sope* 核分裂 | *sopi* 化学反応 | *sopo* 酸化 | *sopu* 腐食 |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sapesi* オゾン、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
+**もっと長い単語：** *sapesi* オゾン、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipevavo* コンパス（製図の）、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*sopivi* 化学反応を起こす、*sopovi* 酸化する。
 
 ## S-T：力と波
 
@@ -74,7 +74,7 @@ _バージョン0.057a_
 | **O** | *soka* 鏡 | *soke* イラストレーター |  | *soko* 絵をかく | *soku* 映画 |
 | **U** |  |  |  | *suko* 画面 | *suku* 写真家 |
 
-**もっと長い単語：** *sakubu* エキストラ、*sekivu* 落書きする、落書き、*sikesi* 写真立て、*sokubi* 映画監督、*sokuhi* ドキュメンタリー、*sokusu* 予告編、*sukosa* プロジェクター、*sukosu* ピクセル。
+**もっと長い単語：** *sakubu* エキストラ、*sekivu* 落書きする、落書き、*sikekoni* QRコード、*sikesi* 写真立て、*sokubi* 映画監督、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
 
 ## S-B：物理
 
@@ -87,7 +87,7 @@ _バージョン0.057a_
 | **I** | *siba* 反射（光の） | *sibe* 屈折 | *sibi* 光学 | *sibo* 回折 | *sibu* 吸収（光の） |
 | **U** |  | *sube* へり |  |  |  |
 
-**もっと長い単語：** *sibavi* 光を反射する。
+**もっと長い単語：** *sibavi* 光を反射する、*subesase* 周の長さ。
 
 ## S-M：順序
 
@@ -124,7 +124,7 @@ _バージョン0.057a_
 | **O** | *sova* 彫刻する | *sove* 絵を描く（絵の具で） | *sovi* 芸術をする | *sovo* 版画を彫る | *sovu* コラージュを作る |
 | **U** |  |  |  |  | *suvu* 四コマなどの短い漫画 |
 
-**もっと長い単語：** *sevudi* イーゼル。
+**もっと長い単語：** *sevudi* イーゼル、*sevuvavo* 絵筆、*sevuvoni* カンバス。
 
 
 ## S-S：幾何学
@@ -139,7 +139,7 @@ _バージョン0.057a_
 | **O** |  | *sose* 立方体 | *sosi* 角、角度 |  |  |
 | **U** | *susa* 斜辺 |  | *susi* 辺 | *suso* 直角をはさむ辺 | *susu* 頂点（図形の） |
 
-**もっと長い単語：** *saseva* ベクトル、*sasevi* 下線を引く。
+**もっと長い単語：** *sasekoni* バーコード、*saseva* ベクトル、*sasevi* 下線を引く。
 
 ## S-F：色
 

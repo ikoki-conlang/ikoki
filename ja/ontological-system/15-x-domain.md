@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · [Português](../../pt/ontological-system/15-x-domain.md) · [Español](../../es/ontological-system/15-x-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -53,6 +53,8 @@ _バージョン0.057a_
 | **A** |  | *xake* 横断幕、帯 | *xaki* ポスター | *xako* 旗 | *xaku* シール、ステッカー |
 | **E** |  |  |  | *xeko* バッジ |  |
 | **I** |  |  | *xiki* 問題（論点） |  |  |
+
+**もっと長い単語：** *xakopabe* 旗ざお。
 
 ## X-V：移動と車輪
 

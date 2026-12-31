@@ -44,7 +44,7 @@
 | Sa uni ote. Pi eto, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 |
 | Uku buhi hu ine pilo? | 水は十分に飲んでいますか？ |
 | Hu. Ba kla ika. | いいえ。いつも忘れます。 |
-| Ukri da bure, une tihi pi na ote, su ita pa tano. | この薬を、一日三回、週の終わりまで飲んでください。 |
+| Ukri da bure, une tihi pi na ote, su tanosodi. | この薬を、一日三回、週の終わりまで飲んでください。 |
 | Uku da gi boro? | インフルエンザですか？ |
 | He. Uve, la eyi li boru hu izo. | そう思います。休んで、熱が下がらなければまた来てください。 |
 
@@ -116,7 +116,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Visi pa asu gi ki? | 栓抜きはどこですか？ |
+| Asuvavo gi ki? | 栓抜きはどこですか？ |
 | Di gi pi dazu, po vusiki. | 引き出しの中に、カトラリーといっしょにあります。 |
 | Te avu presasu po pranu. | 桃のパンケーキを作ります。 |
 | Vasusi pa da vaho hu asu. | このびんのふたが開きません。 |
@@ -144,7 +144,7 @@
 | Uku dumo kre kena pe volu? | 部屋に無線LANはありますか？ |
 | Ha. Kenu gi pi kepi. | はい。パスワードはカードにあります。 |
 | Mi atrivi uno fe eto. | もう一泊予約したいです。 |
-| Kopi pa dime to ita. | トイレットペーパーがなくなりました。 |
+| Dimekopi to ita. | トイレットペーパーがなくなりました。 |
 
 ## 空港で
 
@@ -173,7 +173,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Bavi, bosiri pri bavu prolo. | 見て、パンダが竹を食べています。 |
-| Pregeri gi fe abivu efe basasari. | ヒョウはサイより速いです。 |
+| Pregeri gi fe abivu efe bopaproda. | ヒョウはサイより速いです。 |
 | Ireri ire odixo ote. | コアラは一日中寝ています。 |
 | Deruru bizi pi deru. | カワウソは川で泳ぎます。 |
 | Proga gi agesu. | ゴリラはとても強いです。 |
@@ -187,16 +187,16 @@
 | Gro, lo ba mi eda. | 少しこわいですが、行きたいです。 |
 | Yapisi gi asixu. | 列が長いです。 |
 | Pi eto, iri pogihi. | 夜には花火があります。 |
-| Pi ita pa tano, abo to avu bavudi. | 週末にピクニックをしました。 |
+| Pi tanosodi, abo to avu bavudi. | 週末にピクニックをしました。 |
 
 ## 服を買う
 
 | ikoki | 日本語 |
 |---|---|
-| Ba edi viba pa telu. | レインコートをさがしています。 |
+| Ba edi teluvibe. | レインコートをさがしています。 |
 | Da gi ve vuno, la do gi sofi. | これはしま模様で、あれは青です。 |
 | Uku ba ma vohevi di? | 試着してもいいですか？ |
-| Vexe pa dure gi unima. | サングラスは高いです。 |
+| Durepide gi unima. | サングラスは高いです。 |
 | Uku apli kepi pa nave? | クレジットカードは使えますか？ |
 | Ha. Uku mi vi ba kopivi di? | はい。包みましょうか？ |
 
@@ -205,7 +205,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Vivesi gi ki? | ホッチキスはどこですか？ |
-| Di gi zes doya pa iko pa be. | あなたの机の上にあります。 |
+| Di gi zes ikodoya pa be. | あなたの机の上にあります。 |
 | Emu kohosi la lafu. | 封筒とクリップが必要です。 |
 | Kre eribo pa bosa. | 頭痛がします。 |
 | Veyuvi desi ko be isa. | 出るときはドアに鍵をかけてください。 |
@@ -214,9 +214,9 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Emo, depi pa kahe gi ki? | すみません、本屋はどこですか？ |
-| Eda su kuhi pa xiva, la ope xe. | 信号機まで行って、右に曲がってください。 |
-| Eda epo pi xake pa bovi. | 横断歩道を渡ってください。 |
+| Emo, kahedepi gi ki? | すみません、本屋はどこですか？ |
+| Eda su devizare, la ope xe. | 信号機まで行って、右に曲がってください。 |
+| Eda epo pi bisesase. | 横断歩道を渡ってください。 |
 | Dubudi gi yos dipi. | 駐車場は食料品店の後ろです。 |
 | Igli. Do disasa gi akiru. | ありがとうございます。あの超高層ビルはきれいですね。 |
 
@@ -240,14 +240,14 @@
 | Be kre bedudu. | 虫歯がありますね。 |
 | Uku te eribovi? | 痛いですか？ |
 | Hu. Bem base te gi pe misi. | いいえ。口がしびれますから。 |
-| Kro volu pa bedu na ote. | 毎日、デンタルフロスを使ってください。 |
+| Kro beduvolu na ote. | 毎日、デンタルフロスを使ってください。 |
 
 ## 自動車の修理工場で
 
 | ikoki | 日本語 |
 |---|---|
 | Vatesu hu gevovi. | ワイパーが動きません。 |
-| La soka pa vido gi oxido. | それに、バックミラーがこわれています。 |
+| La vidosoka gi oxido. | それに、バックミラーがこわれています。 |
 | Uku kre xuvo pa gebu? | スペアタイヤはありますか？ |
 | Ha, pi vatu, po izesu. | はい、トランクの中に、ジャッキといっしょにあります。 |
 | Vido te gi odino atizu. | 車は明日できます。 |
@@ -268,7 +268,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Lilabi gi akiru. | 花嫁がきれいです。 |
-| Lilabi to ika vulo pa lila! | 花婿が結婚指輪を忘れました！ |
+| Lilabi to ika kusevulo! | 花婿が結婚指輪を忘れました！ |
 | Abo te gamuvi po opesosi. | シャンパンで乾杯しましょう。 |
 | Bo te vadevi pi lige pa lila. | 二人は新婚旅行に行きます。 |
 | Bu to busoso. | みんなが拍手しました。 |
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | モグラは土の下に住んでいます。 |
 | Prufo pa prufori gi usina. | ウズラの卵は小さいです。 |
 | Pi eto, prego to pregovi. | 夜、おおかみが遠ぼえしました。 |
-| Vido pa buso gi alisu pa prinera. | 手押し車は栗でいっぱいです。 |
+| Busovido gi alisu pa prinera. | 手押し車は栗でいっぱいです。 |
 
 ## 公園の遊び場で
 
@@ -293,7 +293,7 @@
 | Ba mi gudi! | ブランコがいい！ |
 | Bam gudu to uvi. | ヨーヨーがこわれました。 |
 | Mu boye. Kre primo. | 泣かないで。棒つきキャンディーがありますよ。 |
-| Abo gimo geba pa pide. | 私たちはビー玉で遊びます。 |
+| Abo gimo pidegeba. | 私たちはビー玉で遊びます。 |
 
 ## 仕事
 
@@ -311,7 +311,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Uku eti to volavi? | もう荷造りしましたか？ |
-| Oro. Ine vaho pa aditu. | もう少しです。魔法瓶がまだです。 |
+| Oro. Ine adituvaho. | もう少しです。魔法瓶がまだです。 |
 | Ukri viye la vasosu. | 双眼鏡とポケットナイフを持って行ってください。 |
 | Vasosu hu ma eda pi veda. | ポケットナイフは飛行機に持ち込めません。 |
 | Le ukri ufu viye. | それなら、双眼鏡だけ持って行ってください。 |
@@ -335,7 +335,7 @@
 | Agi pe igo. | ゆっくり始めてください。 |
 | Oko bohuvi be avu na ote? | 一日に腕立て伏せを何回しますか？ |
 | Duni. La ba glu bifevi. | 二十回です。それに、腹筋運動は大嫌いです。 |
-| Ba efo mayi pa besu. | 私はヨガのほうが好きです。 |
+| Ba efo lezagube. | 私はヨガのほうが好きです。 |
 | Be emu basisi. | ひざ当てが必要ですね。 |
 
 ## 銀行で
@@ -345,7 +345,7 @@
 | Duhasi gi ki? | ATMはどこですか？ |
 | Epe desi. | ドアの横です。 |
 | Bam kepi pa naye hu gevovi. | デビットカードが使えません。 |
-| Uku kre bem kepi pa kisi? | 身分証明書はありますか？ |
+| Uku kre bem kohikopi? | 身分証明書はありますか？ |
 | Ha. La ba mi nayehi. | はい。取引明細書もほしいです。 |
 | Ada di gi. Kemu po uriha koha la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
 
@@ -363,24 +363,24 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Hu aki bam kohi pa layi. | ユーザー名を思い出せません。 |
-| Avu sike pa suko. | スクリーンショットを撮ってください。 |
+| Hu aki bam kenakohi. | ユーザー名を思い出せません。 |
+| Avu sukosike. | スクリーンショットを撮ってください。 |
 | Usa de kaxesu. | そのタブを閉じてください。 |
 | Ba gle usiba kaxi. | ダークモードが好きです。 |
 | Vuka emu vukasu. | プリンターにはインクカートリッジが必要です。 |
-| Uku abo te avu kalo pa saki? | ビデオ通話をしましょうか？ |
+| Uku abo te avu sokukalo? | ビデオ通話をしましょうか？ |
 
 ## 診察
 
 | ikoki | 日本語 |
 |---|---|
-| Kre erebo pa bosa na tano. | 毎週、片頭痛がします。 |
-| Uku bure kre karu pa bure? | この薬には副作用がありますか？ |
+| Kre bosabeha na tano. | 毎週、片頭痛がします。 |
+| Uku bure kre burebeha? | この薬には副作用がありますか？ |
 | Ha, di ilo etibo. | はい、眠くなります。 |
-| Bem buya pa beya gi anizu. | コレステロールが高いです。 |
-| Bam bala kre bore pa guxi. | 祖母は関節炎です。 |
-| Bi emu bere pa boyi. | おばあさんには理学療法が必要です。 |
-| Bam boli eti to kre boru pa boku. | 息子はもう水ぼうそうにかかりました。 |
+| Bem beyapule gi anizu. | コレステロールが高いです。 |
+| Bam bala kre bayobeha. | 祖母は関節炎です。 |
+| Bi emu boyibera. | おばあさんには理学療法が必要です。 |
+| Bam boli eti to kre buyeboru. | 息子はもう水ぼうそうにかかりました。 |
 
 ## 音楽の授業で
 
@@ -391,7 +391,7 @@
 | Uku kre gonesu? | ギターのピックはありますか？ |
 | Geno kre ufu uno vela. | ビリンバウの弦は一本だけです。 |
 | Bam balo irko utifa kulesi. | 祖父は古いレコードを持っています。 |
-| Bu behi geru pa dabe. | みんなが国歌を歌います。 |
+| Bu behi dabegeru. | みんなが国歌を歌います。 |
 
 ## 選手権で
 
@@ -402,7 +402,7 @@
 | Gimu noki duno. | 十番の選手です。 |
 | Uku be gle gute? | ホッケーは好きですか？ |
 | Ba fe gle guto la guso. | ビリヤードとダーツのほうが好きです。 |
-| Bi to eda epo sase pa ita! | 彼女がゴールラインを越えました！ |
+| Bi to eda epo itasase! | 彼女がゴールラインを越えました！ |
 
 ## 悲しいニュース
 
@@ -429,12 +429,12 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Uku napi pa xivi gi pe name? | 送料は無料ですか？ |
+| Uku vadename gi pe name? | 送料は無料ですか？ |
 | Hu, lo nimo kre aihihi. | いいえ、でも商品には保証があります。 |
 | Uku apli tra Bitikoini? | ビットコインは使えますか？ |
-| Ufu kepi lu kopi pa napi. | カードか払込票だけです。 |
+| Ufu kepi lu namekopi. | カードか払込票だけです。 |
 | Vali to adi tizi. | 今日、小包が届きました。 |
-| Bri koni pa sase pi kasu pa nemi. | 領収証のバーコードを見てください。 |
+| Bri sasekoni pi novakopi. | 領収証のバーコードを見てください。 |
 
 ## エレベーターで
 

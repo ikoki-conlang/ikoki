@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Lugar y materia.
 | **O** | *dopa* parrilla (restaurante) | *dope* pizzería | *dopi* restaurante | *dopo* cafetería | *dopu* mercado, feria |
 | **U** | *dupa* pastelería, confitería | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palabras más largas:** *dapusi* puesto de venta, *dipebi* panadero, *dipubi* carnicero, *dopusi* establecimiento, *dupabi* pastelero, *dupebi* fabricante.
+**Palabras más largas:** *dapusi* puesto de venta, *dipebi* panadero, *dipubi* carnicero, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopusi* establecimiento, *dupabi* pastelero, *dupebi* fabricante.
 
 ## D-K: Escuela: los lugares
 
@@ -75,7 +75,7 @@ Lugar y conocimiento.
 | **A** | *daka* universidad | *dake* facultad |  | *dako* escuela, colegio | *daku* guardería |
 | **I** | *dika* campus | *dike* auditorio | *diki* laboratorio | *diko* estudio (de grabación) | *diku* cabina |
 
-**Palabras más largas:** *dakaba* rector, *dakahi* examen de ingreso a la universidad, *dakoba* alumno mayor, senpai, *dakobu* alumno menor, novato de la escuela, *dakohi* matrícula, inscripción, *dakohivi* matricular, inscribir, *dakova* deserción escolar.
+**Palabras más largas:** *dakaba* rector, *dakahi* examen de ingreso a la universidad, *dakoba* alumno mayor, senpai, *dakobu* alumno menor, novato de la escuela, *dakohi* matrícula, inscripción, *dakoplasi* matricular, inscribir, *dakova* deserción escolar.
 
 ## D-B: Ciudad y territorio
 
@@ -89,7 +89,7 @@ Lugar y persona.
 | **O** | *doba* parque |  | *dobi* ciudad | *dobo* plaza |  |
 | **U** | *duba* cuadra, manzana (de casas) | *dube* terreno | *dubi* patio trasero | *dubo* isla | *dubu* lugar de estacionamiento |
 
-**Palabras más largas:** *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
+**Palabras más largas:** *dabegeru* himno nacional, himno, *debaboru* calentamiento global, *debakapo* mapamundi, *debodi* cruce de calles, intersección, *dibudu* barrio marginal, villa miseria, *dobidave* avenida, *dobidu* periferia, *duboda* archipiélago, *dubudi* estacionamiento, aparcamiento, *dubuvi* estacionar.
 
 ## D-M: Vivienda y hospedaje
 
@@ -103,7 +103,7 @@ Lugar y sentimiento.
 | **O** | *doma* salón, sala principal |  | *domi* castillo |  |  |
 | **U** |  |  |  | *dumo* cuarto, habitación |  |
 
-**Palabras más largas:** *damosi* condominio, *dimesi* inodoro, retrete.
+**Palabras más largas:** *damosi* condominio, *dimekopi* papel higiénico, *dimesi* inodoro, retrete.
 
 ## D-G: Lugares deportivos
 
@@ -138,7 +138,7 @@ Lugar y hacer.
 | **I** | *diva* acceso | *dive* atajo | *divi* travesía | *divo* desvío | *divu* bloqueo |
 | **O** |  |  |  |  | *dovu* puente |
 
-**Palabras más largas:** *davedu* arcén, banquina, *divuvi* bloquear.
+**Palabras más largas:** *davedu* arcén, banquina, *devimabo* marcha de protesta, manifestación, *devizare* semáforo, *divuvi* bloquear.
 
 ## D-R: Naturaleza
 
@@ -152,7 +152,7 @@ Lugar y vida.
 | **O** | *dora* cielo |  | *dori* hoja (de planta) |  |  |
 | **U** |  | *dure* sol |  | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direri* orquídea, *direvavo* hacha, *dirihi* paisaje, *dirora* orangután, *dirovi* podar, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dureri* hierba de San Juan, *dureru* manzanilla, *durori* trucha.
+**Palabras más largas:** *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirihi* paisaje, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durori* trucha.
 
 ## D-S: Partes de la casa
 
@@ -166,7 +166,7 @@ Lugar y forma.
 | **O** | *dosa* escalera | *dose* sofá |  |  | *dosu* suelo, piso |
 | **U** | *dusa* pasillo | *duse* cama |  |  | *dusu* escalón |
 
-**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *disasa* rascacielos, *disobi* mayordomo, *disopabe* viga, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dusesa* litera.
+**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *disasa* rascacielos, *disobi* mayordomo, *disoname* hipoteca, *disopabe* viga, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dusesa* litera.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 
@@ -180,7 +180,7 @@ Lugar y habla.
 | **O** |  | *dohe* notaría |  |  |  |
 | **U** | *duha* banco (de dinero) | *duhe* mar |  |  | *duhu* ventanilla |
 
-**Palabras más largas:** *dehabi* ministro, ministra, *dehisi* instituto, *dihohi* grafiti, *dihoru* lagartija de pared, gecko, *duhahi* depósito bancario, *duhasi* cajero automático, *duheba* almirante, *duhebu* pirata, *duhehi* concha de mar, *duhera* pulpo, *duhere* langosta (de mar), *duheri* medusa, *duheru* estrella de mar, *duheva* marina, armada.
+**Palabras más largas:** *dehabi* ministro, ministra, *dehisi* instituto, *dihohi* grafiti, *dihoru* lagartija de pared, gecko, *duhahi* depósito bancario, *duhasi* cajero automático, *duheba* almirante, *duhebu* pirata, *duhehi* concha de mar, *duhepabe* tabla de surf, *duhera* pulpo, *duhere* langosta (de mar), *duheri* medusa, *duheru* estrella de mar, *duheva* marina, armada, *duhevade* crucero (viaje en barco).
 
 ## D-N: Completitud
 
@@ -228,7 +228,7 @@ Lugar y lado.
 | **O** | *doxa* silo | *doxe* granero |  |  |  |
 | **U** |  |  |  | *duxo* lago |  |
 
-**Palabras más largas:** *daxabi* gaucho.
+**Palabras más largas:** *daxabi* gaucho, *duxoboru* malaria.
 
 ## D-Y: Desastres
 

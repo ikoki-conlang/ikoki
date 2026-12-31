@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ _バージョン0.057a_
 | **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 | *nomu* 客、買い手 |
 | **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
+**もっと長い単語：** *namekime* 資本主義、*namekopi* 払込票、*namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemakopi* 値札、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
 
 ## N-G：信号と通信
 
@@ -121,7 +121,7 @@ _バージョン0.057a_
 | **I** | *niva* 遺産 | *nive* 豊富、豊かさ | *nivi* 在庫 |  | *nivu* 無効、空っぽ |
 | **O** | *nova* 税金 | *nove* 寄付 | *novi* 所有地、財産 | *novo* 貸し借り、ローン | *novu* 賃貸、レンタル |
 
-**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*nevovi* 値切る、*nivavi* 相続する、*novevi* 寄付する、*novuvi* 賃借りする。
+**もっと長い単語：** *navevi* 資金を出す、*nevivi* 代金を請求する、*nevovi* 値切る、*nivavi* 相続する、*novakopi* 領収証、*novevi* 寄付する、*novuvi* 賃借りする。
 
 ## N-R：数どうしの関係
 
@@ -147,7 +147,7 @@ _バージョン0.057a_
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 | *nuse* 一そろい、集まり |  | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る。
+**もっと長い単語：** *nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusokime* 社会主義。
 
 ## N-F：数学
 

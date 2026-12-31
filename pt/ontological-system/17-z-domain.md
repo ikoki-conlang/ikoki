@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · Português · [Español](../../es/ontological-system/17-z-domain.md) · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -79,7 +79,7 @@ Altura e vida.
 | **I** |  |  | *ziri* aparente | *ziro* oculto |  |
 | **U** |  |  |  | *zuro* vela, de acender |  |
 
-**Palavras maiores:** *zarere* vaga-lume, *zareru* piscar, bruxulear, *zareva* fotossíntese, *zarevi* brilhar, *zerire* abajur, *zeriru* lanterna.
+**Palavras maiores:** *zarekuke* marca-texto, *zarere* vaga-lume, *zareru* piscar, bruxulear, *zareva* fotossíntese, *zarevi* brilhar, *zerire* abajur, *zeriru* lanterna, *zurovolu* pavio.
 
 ## Z-S: Eixos do espaço
 
@@ -111,6 +111,8 @@ Altura e lugar.
 | **I** | *zida* sistema solar |  |  | *zido* planeta | *zidu* asteroide |
 | **O** | *zoda* amanhecer, nascer do sol | *zode* arco-íris | *zodi* horizonte | *zodo* satélite | *zodu* entardecer, pôr do sol, crepúsculo |
 | **U** | *zuda* eclipse |  |  |  | *zudu* buraco negro |
+
+**Palavras maiores:** *zedibito* alienígena, extraterrestre.
 
 ## Contrários com Z
 

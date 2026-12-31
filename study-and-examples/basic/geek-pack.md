@@ -67,7 +67,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *kobe* | episode |
 | *koba* | season (of a series) |
 | *kebihi* | voice acting, dubbing |
-| *gori pa soku* | soundtrack |
+| *sokugori* | soundtrack |
 | *kobihi* | spoiler |
 | *luha* | otaku |
 | *luhe* | geek, nerd |
@@ -79,7 +79,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *sivu* | meme |
 | *luhadi* | convention |
 | *lohisi* | merch |
-| *bexi pa siva* | wig |
+| *vonibexi* | wig |
 | *amizu kebi* | waifu, husbando, favorite character |
 | *ehehe* | lol, haha |
 | *prifisa* | ramen |
@@ -89,9 +89,9 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 
 | ikoki | English |
 |---|---|
-| *gime pa kebi* | role-playing game, RPG |
-| *veme pa gime* | game master, dungeon master |
-| *kuso pa kebi* | character sheet |
+| *kezigime* | role-playing game, RPG |
+| *gimevoma* | game master, dungeon master |
+| *gimekopi* | character sheet |
 | *vomu* | party (group of adventurers) |
 | *vumeda* | guild |
 | *viri* | warrior |
@@ -192,8 +192,8 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *kunobi* | cyborg |
 | *vaza* | spaceship |
 | *zada* | galaxy |
-| *bito pa zada* | alien |
-| *vade pa tine* | time travel |
+| *zedibito* | alien |
+| *tinevade* | time travel |
 | *deba* | world |
 | *dara* | universe |
 | *komi* | imagination |

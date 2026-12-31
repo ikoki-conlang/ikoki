@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma y materia.
 | **O** | *sopa* fusión nuclear | *sope* fisión nuclear | *sopi* reacción química | *sopo* oxidación | *sopu* corrosión |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palabras más largas:** *sapesi* ozono, *separi* escorpión, alacrán, *sepasi* pesticida, *sepavi* envenenar, *sipidi* gasolinera, *sipidu* tanque, *sopivi* reaccionar químicamente, *sopovi* oxidar.
+**Palabras más largas:** *sapesi* ozono, *separi* escorpión, alacrán, *sepasi* pesticida, *sepavi* envenenar, *sipevavo* compás de dibujo, *sipidi* gasolinera, *sipidu* tanque, *sopivi* reaccionar químicamente, *sopovi* oxidar.
 
 ## S-T: Fuerzas y ondas
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** | *soka* espejo | *soke* dibujante |  | *soko* dibujar | *soku* película |
 | **U** |  |  |  | *suko* pantalla | *suku* fotógrafo |
 
-**Palabras más largas:** *sakubu* extra de cine, figurante, *sekivu* garabatear, garabato, *sikesi* portarretratos, *sokubi* cineasta, *sokuhi* documental, *sokusu* tráiler de película, *sukosa* proyector, *sukosu* píxel.
+**Palabras más largas:** *sakubu* extra de cine, figurante, *sekivu* garabatear, garabato, *sikekoni* código QR, *sikesi* portarretratos, *sokubi* cineasta, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
 
 ## S-B: Física
 
@@ -87,7 +87,7 @@ Forma y persona.
 | **I** | *siba* reflexión de la luz | *sibe* refracción | *sibi* óptica | *sibo* difracción | *sibu* absorción de la luz |
 | **U** |  | *sube* reborde |  |  |  |
 
-**Palabras más largas:** *sibavi* reflejar la luz.
+**Palabras más largas:** *sibavi* reflejar la luz, *subesase* perímetro.
 
 ## S-M: Orden
 
@@ -124,7 +124,7 @@ Forma y hacer.
 | **O** | *sova* esculpir | *sove* pintar (un cuadro) | *sovi* hacer arte | *sovo* grabar (en madera o metal) | *sovu* hacer un collage |
 | **U** |  |  |  |  | *suvu* tira cómica |
 
-**Palabras más largas:** *sevudi* caballete.
+**Palabras más largas:** *sevudi* caballete, *sevuvavo* pincel, *sevuvoni* lienzo.
 
 
 ## S-S: Geometría
@@ -139,7 +139,7 @@ Forma y forma.
 | **O** |  | *sose* cubo | *sosi* ángulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de una figura | *suso* cateto | *susu* vértice |
 
-**Palabras más largas:** *saseva* vector, *sasevi* subrayar.
+**Palabras más largas:** *sasekoni* código de barras, *saseva* vector, *sasevi* subrayar.
 
 ## S-F: Colores
 

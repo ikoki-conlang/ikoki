@@ -2,7 +2,7 @@
 
 *[English](../../community/welcome.md) · [Português](../../pt/community/welcome.md) · [Español](../../es/community/welcome.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 ikokiは、推理しながら学ぶ人工言語です。この言語を支える三つのアイデアを紹介します。
 

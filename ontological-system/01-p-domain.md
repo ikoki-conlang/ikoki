@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ Matter and feeling.
 | **A** | *pama* plastic |  |  |  |  |
 | **E** | *pema* rubber, eraser |  | *pemi* modeling clay | *pemo* gel | *pemu* foam |
 
-**Longer words:** *pemisi* gypsum.
+**Longer words:** *pemabedu* dentures, *pemisi* gypsum.
 
 ## P-G: Fire
 
@@ -98,7 +98,7 @@ Matter and rhythm.
 | **O** |  |  | *pogi* fire |  |  |
 | **U** | *puga* bonfire | *puge* flame |  | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pogihi* fireworks, *pogiri* phoenix, *pogiva* lava, *pogivadi* volcano, *pogivi* to burn, *pugesu* lighter.
+**Longer words:** *pogihi* fireworks, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
 
 ## P-V: Building material, glue and paint
 
@@ -110,7 +110,7 @@ Matter and making.
 | **E** |  | *peve* resin | *pevi* glue | *pevo* paint, ink | *pevu* varnish |
 | **O** |  |  | *povi* wax |  |  |
 
-**Longer words:** *pavisi* porcelain, *pevivi* to glue, to paste, *pevori* squid.
+**Longer words:** *pavisi* porcelain, *pevivi* to glue, to paste, *pevori* squid, *povikuke* crayon.
 
 ## P-S: Metals
 
@@ -122,7 +122,7 @@ Matter and form.
 | **E** |  |  |  | *peso* copper |  |
 | **O** |  |  |  |  | *posu* gold |
 
-**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
+**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
 
 ## P-F: Cleaning
 
@@ -149,7 +149,7 @@ Matter and quantity.
 | **E** |  |  |  | *peno* crumb |  |
 | **O** | *pona* big heap | *pone* heap, mound | *poni* pile, stack | *pono* small heap | *ponu* handful |
 
-**Longer words:** *panosi* cement, *ponivi* to stack, to pile up, *ponuvi* to crumple.
+**Longer words:** *panokena* sieve, *panokenavi* to sift, *panosi* cement, *ponivi* to stack, to pile up, *ponuvi* to crumple.
 
 ## P-D: Stone and earth
 
@@ -163,7 +163,7 @@ Matter and place.
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pedivi* to dig, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss.
+**Longer words:** *pedivi* to dig, *pidegeba* glass marble, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic.
 
 ## P-L: Water, oil and ice
 
@@ -177,7 +177,7 @@ Matter and links.
 | **O** |  |  |  | *polo* drop |  |
 | **U** |  | *pule* oil |  |  |  |
 
-**Longer words:** *paluri* mint, *pelidi* freezer, *pilevi* to rinse, *pilobi* plumber, *piloprado* duck, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilorevi* to leak, *pilovi* to ripple, *piluvi* to splash, *polosi* funnel.
+**Longer words:** *paluri* mint, *pelidi* freezer, *pilevi* to rinse, *pilobi* plumber, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *piloprado* duck, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulepriko* oil paint.
 
 ## P-X: Position in a contest
 
@@ -197,7 +197,7 @@ Matter and depth.
 | **A** | *paya* diamond | *paye* pearl | *payi* crystal | *payo* ivory | *payu* marble |
 | **U** |  |  |  | *puyo* sand |  |
 
-**Longer words:** *payeri* oyster, *payeru* mussel, *payiri* amber, *payuda* reef, *payuri* coral, *puyoda* dune.
+**Longer words:** *payeri* oyster, *payeru* mussel, *payiri* amber, *payuda* reef, *payuri* coral, *puyoda* dune, *puyotate* hourglass.
 
 ## P-Z: Air and smoke
 

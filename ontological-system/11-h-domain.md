@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** | *hoka* oratory |  | *hoki* manner of speaking, speech | *hoko* accent | *hoku* slang |
 | **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukosa* megaphone.
+**Longer words:** *hekivi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukosa* megaphone.
 
 ## H-B: Who speaks in court
 
@@ -86,7 +86,7 @@ Speech and feeling.
 | **O** | *homa* prison | *home* fine (penalty) | *homi* to accuse |  | *homu* accuser |
 | **U** | *huma* torture | *hume* punishment |  |  |  |
 
-**Longer words:** *hemavi* to acquit, *himivi* to judge, *homadu* cage, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *humevi* to punish.
+**Longer words:** *hamoheri* court confidentiality, *hemavi* to acquit, *himivi* to judge, *homadu* cage, *homasi* handcuffs, *homasu* collar (for animals), *homavi* to arrest, to imprison, *humevi* to punish.
 
 ## H-G: Branches of law
 
@@ -194,7 +194,7 @@ Speech and side.
 | **O** | *hoxa* criminal |  | *hoxi* crime | *hoxo* witness | *hoxu* victim |
 | **U** | *huxa* criminal organization | *huxe* thief | *huxi* gang |  | *huxu* accomplice |
 
-**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexabi* kidnapper, *hexabu* hostage, *hexavi* to kidnap, *hexevi* to steal, *hixivi* to suspect, *hoxovi* to testify.
+**Longer words:** *haxebi* murderer, *haxevi* to kill, *haxuvi* to threaten, *hexabi* kidnapper, *hexabu* hostage, *hexavi* to kidnap, *hexevi* to steal, *hixivi* to suspect, *hoxibamo* criminal code, *hoxovi* to testify.
 
 ## H-Y: The case
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -54,7 +54,7 @@ Vida y tiempo.
 | **O** | *prota* sapo, rana | *prote* cucaracha | *proti* caracol | *proto* lombriz | *protu* insecto |
 | **U** | *pruta* castor | *prute* ardilla |  | *pruto* mariposa |  |
 
-**Palabras más largas:** *pratira* oso hormiguero, *prativi* hormiguear, *pretasi* colmena, *pretavi* zumbar, *pretiki* roedor, *pretivi* roer, *pritedi* telaraña, *priteki* arácnido, *protaki* anfibio, *protiki* molusco, *protutu* larva, *prutori* polilla.
+**Palabras más largas:** *pratira* oso hormiguero, *prativi* hormiguear, *pretasi* colmena, *pretavi* zumbar, *pretiki* roedor, *pretivi* roer, *pritedi* telaraña, *priteki* arácnido, *protaki* anfibio, *protiki* molusco, *protuboru* dengue, *protusepa* insecticida, *protutu* larva, *prutori* polilla.
 
 ## R-K: Los cinco sentidos
 
@@ -68,7 +68,7 @@ Vida y conocimiento.
 | **O** |  |  | *proki* sombra |  |  |
 | **U** | *pruka* picante | *pruke* salado | *pruki* sabor | *pruko* agrio | *pruku* amargo |
 
-**Palabras más largas:** *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
+**Palabras más largas:** *prakera* eucalipto, *prakeri* zarigüeya, zorrillo, *prekuhi* rima, *prekuku* eco, *prikokuke* lápiz de color, *prikori* guacamayo, *prikovi* pintar (una superficie), colorear, *prukari* jengibre, *prukivi* probar (el sabor), *prukuri* yerba mate, *prukusa* mate (el recipiente), *prukusi* mate, *prukusu* bombilla de mate.
 
 ## R-B: Higiene y belleza
 
@@ -96,7 +96,7 @@ Vida y sentimiento.
 | **O** | *proma* cachaza | *prome* cerveza | *promi* refresco, gaseosa | *promo* jugo | *promu* azúcar |
 | **U** | *pruma* droga | *prume* alcohol | *prumi* vicio, adicción | *prumo* cigarrillo |  |
 
-**Palabras más largas:** *premesa* hamburguesa, *promasi* ron, *prumovi* fumar.
+**Palabras más largas:** *premesa* hamburguesa, *promasi* ron, *promuvuso* azucarero, *prumovi* fumar.
 
 ## R-G: Animales salvajes
 
@@ -152,7 +152,7 @@ Vida y forma.
 | **O** | *prosa* guiso | *prose* ensalada | *prosi* vino | *proso* salsa | *prosu* caldo |
 | **U** |  | *pruse* leche | *prusi* bebida |  | *prusu* té |
 
-**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibi* cocinero, cocinera, *presidi* cocina, *presidu* despensa, *presisu* pienso, *presivi* alimentar, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prosisi* vinagre, *prusevi* ordeñar.
+**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibi* cocinero, cocinera, *presidi* cocina, *presidu* despensa, *presisu* pienso, *presivi* alimentar, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -208,7 +208,7 @@ Vida y lugar.
 | **O** | *proda* animal, bicho | *prode* atún | *prodi* reptil | *prodo* tortuga | *produ* lagarto |
 | **U** | *pruda* tiburón | *prude* pez, pescado |  | *prudo* salmón | *prudu* sardina |
 
-**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *preduki* bovino, res, *preduvi* mugir, *pridavi* asar a la parrilla, *prodadi* zoológico, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prudedi* acuario.
+**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *preduki* bovino, res, *preduvi* mugir, *pridavi* asar a la parrilla, *prodaberi* veterinario, *prodadi* zoológico, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prudebape* aleta, *prudedi* acuario.
 
 ## R-L: Plantas
 

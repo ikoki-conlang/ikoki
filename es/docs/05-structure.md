@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español · [日本語](../../ja/docs/05-structure.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 ## Visión general
 
@@ -21,8 +21,8 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Contrario sin grado | oCiCo | abierto y cerrado | 66 |
 | Palíndromos | igual al revés | ideas sin contrario y sin grado | 52 |
 | Nombres | CVCV | cosas, personas, lugares | 3430 |
-| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 1288 |
-| Compuestos | dos palabras o más | series, como meses y árboles | 553 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 1439 |
+| Compuestos | dos palabras o más | series, como meses y árboles | 402 |
 
 ## Cómo se arma un ladrillo
 

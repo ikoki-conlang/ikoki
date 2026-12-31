@@ -825,8 +825,8 @@
 | vexi | 小物、アクセサリー |
 | vexo | ネクタイ |
 | vilasu | ペンダント |
-| vexe pa dure | サングラス |
-| viba pa telu | レインコート |
+| durepide | サングラス |
+| teluvibe | レインコート |
 | anizu bogo | ハイヒール |
 
 ## 空間の軸
@@ -973,7 +973,7 @@
 | bapu | くちばし |
 | bapi | 鼻先（動物の） |
 | bepo | うろこ |
-| bevasisu | ひれ |
+| prudebape | ひれ |
 | bifo | 腰（後ろ側） |
 | bifu | お尻 |
 | bifedi | へそ |
@@ -985,7 +985,7 @@
 | bage | 瞳孔 |
 | buge | 背骨 |
 | bego | 手のひら |
-| bedu pa akimu | 親知らず |
+| bibebedu | 親知らず |
 
 ## 体の毛
 
@@ -1151,9 +1151,9 @@
 | vete | ウインカー |
 | veti | ダッシュボード |
 | vetu | クラクション |
-| vebo pa vido | シートベルト |
+| vidovela | シートベルト |
 | vatesu | ワイパー |
-| soka pa vido | バックミラー |
+| vidosoka | バックミラー |
 | xuvo pa gebu | スペアタイヤ |
 
 ## キャリア
@@ -1196,7 +1196,7 @@
 | boviti | パレード |
 | oviroti | お通夜 |
 | lige pa lila | 新婚旅行 |
-| vulo pa lila | 結婚指輪 |
+| kusevulo | 結婚指輪 |
 | legusi | ひつぎ |
 | eprisi | 飾り |
 | gamuvi | 乾杯する |
@@ -1246,7 +1246,7 @@
 | geluvi | 犠牲にする、捨て駒をする |
 | galuvi | ピンする（チェス） |
 | galevi | フォークをかける（チェス） |
-| gimehibi | チェスをする人、棋士 |
+| mobagimebi | チェスをする人、棋士 |
 | goli | 手（チェスの） |
 | gule | ポーンの昇格 |
 | gulevi | ポーンを昇格させる |
@@ -1345,7 +1345,7 @@
 | tedo | 霜 |
 | tedu | 冬 |
 | tudova | なだれ |
-| adita pa deba | 地球温暖化 |
+| debaboru | 地球温暖化 |
 
 ## 衣服
 
@@ -1464,12 +1464,12 @@
 | nomisi | レジスター |
 | nevovi | 値切る |
 | namevi | 後援する |
-| kasu pa nemi | 領収証 |
+| novakopi | 領収証 |
 | aihibi | 保証人 |
 | aihihi | 保証 |
 | fiku pe name | 試供品 |
-| koni pa sase | バーコード |
-| kusu pa nevi | 値札 |
+| sasekoni | バーコード |
+| nemakopi | 値札 |
 
 ## コミュニケーション
 
@@ -1578,7 +1578,7 @@
 | dedivi | 上張りする、外装する |
 | dida | 貯水タンク |
 | peta | がれき |
-| dosa pa viko | エスカレーター |
+| vikodosa | エスカレーター |
 
 ## 工事の道具
 
@@ -1595,18 +1595,18 @@
 | vivi | 建設機械 |
 | vivo | コンクリートミキサー |
 | vivu | ドリル |
-| vovura | 溶接 |
+| pasopovi | 溶接 |
 | vovi | ねじ山 |
 | vovu | 継ぎ手、はめ込み |
 | vuva | 下げ振り |
 | vuvi | 直角定規 |
 | vuvu | 水準器 |
-| vovuravi | 溶接する |
+| pasopovivi | 溶接する |
 | vovuvi | はめ込む |
-| vovurabi | 溶接工 |
+| pasopovibi | 溶接工 |
 | vovo | ナット |
-| vido pa buso | 手押し車 |
-| vave pa viko | チェーンソー |
+| busovido | 手押し車 |
+| votavaso | チェーンソー |
 
 ## 文脈
 
@@ -1752,7 +1752,7 @@
 | pradi | 乳製品 |
 | profu | ヨーグルト |
 | proferi | アボカド |
-| pemu pa profo | ホイップクリーム |
+| prusetoda | ホイップクリーム |
 | ubri pruse | 練乳 |
 
 ## 期限
@@ -1853,22 +1853,22 @@
 | kelavi | アップロードする |
 | keluvi | ダウンロードする |
 | kenivi | 添付する |
-| koni pa sesu | QRコード |
-| petu pa viki | 電子ごみ |
+| sikekoni | QRコード |
+| kanepetu | 電子ごみ |
 | sukosu | ピクセル |
 | kolasi | ブラウザ |
 | kaxesu | タブ |
 | kiluvi | アンインストールする |
 | gu divuvi | ブロックを解除する |
-| sike pa suko | スクリーンショット |
-| kusu pa kola | ハッシュタグ |
-| suko pa ufri | タッチパネル |
-| kohi pa layi | ユーザー名 |
+| sukosike | スクリーンショット |
+| kenakuho | ハッシュタグ |
+| busosuko | タッチパネル |
+| kenakohi | ユーザー名 |
 | asi pi layi | ログインする |
 | isa pa layi | ログアウトする |
-| kalo pa saki | ビデオ通話 |
-| gori pa kalo | 着信音 |
-| koho pa huko | 留守番電話、ボイスメッセージ |
+| sokukalo | ビデオ通話 |
+| kalogori | 着信音 |
+| hukokiso | 留守番電話、ボイスメッセージ |
 | usiba kaxi | ダークモード |
 | kili pa veda | 機内モード |
 
@@ -1922,17 +1922,17 @@
 | proravi | 骨を折る |
 | bivuhi | ぜんそく |
 | bedudu | 虫歯 |
-| bore pa guxi | 関節炎 |
-| bore pa boda | 胃炎 |
-| bore pa buvo | 肝炎 |
-| bore pa begu | 結核 |
-| bore pa bosi | 結膜炎 |
-| boru pa boku | 水ぼうそう |
-| boru pa prihi | はしか |
-| boru pa befo | おたふくかぜ |
-| boru pa pratu | デング熱 |
-| boru pa yelu | マラリア |
-| erebo pa bosa | 片頭痛 |
+| bayobeha | 関節炎 |
+| bodabeha | 胃炎 |
+| buvobeha | 肝炎 |
+| begubeha | 結核 |
+| bosibeha | 結膜炎 |
+| buyeboru | 水ぼうそう |
+| botuboru | はしか |
+| bizoboru | おたふくかぜ |
+| protuboru | デング熱 |
+| duxoboru | マラリア |
+| bosabeha | 片頭痛 |
 | beyesa | 静脈瘤 |
 
 ## 位置の移動
@@ -1996,9 +1996,9 @@
 | kosabi | 翻訳者、通訳 |
 | kisosi | 切手 |
 | kohosi | 封筒 |
-| kape pa bira | 出生証明書 |
-| kepi pa kisi | 身分証明書 |
-| kape pa beri | 診断書 |
+| birokopi | 出生証明書 |
+| kohikopi | 身分証明書 |
+| berikopi | 診断書 |
 
 ## 火の通り具合
 
@@ -2097,7 +2097,7 @@
 | pilore | 水漏れ、したたる |
 | pogivi | 燃やす、焼ける |
 | pilobi | 配管工 |
-| pilorevi | 漏れる |
+| piloplisa | 漏れる |
 
 ## 気持ち
 
@@ -2172,7 +2172,7 @@
 |---|---|
 | gra diso | 豪邸、屋敷 |
 | tona unu | 真夜中、零時 |
-| besusa pa dire | 樹皮 |
+| direbuye | 樹皮 |
 | afimu bre kohi | 美しい名前 |
 | oxido vela | 切れた弦 |
 | tedo proli | 霜の花 |
@@ -2235,11 +2235,11 @@
 | po ahizu | もちろん、確かに |
 | pudo vosa | 石の流し台、石の水盤 |
 | gi blu | 正気を失っている |
-| diro pa vodi | マスト、帆柱 |
+| vodipabe | マスト、帆柱 |
 | ga pilo | 溶ける |
 | ga peli | 凍る |
 | gru pabe | おがくず |
-| geba pa tudo | 雪玉 |
+| tudogeba | 雪玉 |
 | daro alisu | 満月 |
 | afimu tone | おはようございます |
 | upe vebu | はだしで |
@@ -2264,9 +2264,9 @@
 | pa liri | 性的な |
 | boti moba | 女王 |
 | pa lini | 宗教の |
-| moki pa name | 資本主義 |
-| moki pa mabe | 社会主義 |
-| moki pa boti | フェミニズム |
+| namekime | 資本主義 |
+| nusokime | 社会主義 |
+| botikime | フェミニズム |
 | lapu pa prive | 人種差別 |
 | vo bamo | 法令集、法制 |
 | gra duhe | 大洋 |
@@ -2284,30 +2284,30 @@
 | pa kura | 体系的な |
 | ke vi aipa abu | 私たちしだいのもの |
 | ke vi hu aipa abu | 私たちしだいではないもの |
-| beri pa bade | 心臓の専門医 |
-| beri pa botu | 小児科医 |
-| beri pa bosi | 眼科医 |
-| beri pa buye | 皮膚科医 |
-| beri pa kimu | 精神科医 |
-| beri pa bayo | 整形外科医 |
-| beri pa bida | 婦人科医 |
-| beri pa biyo | 神経内科医 |
-| beri pa proda | 獣医 |
-| bere pa kimu | 心理療法 |
+| badeberi | 心臓の専門医 |
+| botuberi | 小児科医 |
+| bosiberi | 眼科医 |
+| buyeberi | 皮膚科医 |
+| bibeberi | 精神科医 |
+| bayoberi | 整形外科医 |
+| botiberi | 婦人科医 |
+| biyoberi | 神経内科医 |
+| prodaberi | 獣医 |
+| bibebera | 心理療法 |
 | abiru pa kimu | 心の健康 |
-| move pa beya | 血圧 |
-| hamo pa mabo | 陪審裁判 |
-| kusi pa vepi | 被害届 |
+| beyanesu | 血圧 |
+| mabohamo | 陪審裁判 |
+| vepikopi | 被害届 |
 | kasi pa mebu | 委任状 |
-| vo bamo pa hega | 刑法典 |
-| vo bamo pa hagu | 民法典 |
-| heri pa himi | 捜査・裁判の秘密 |
+| hoxibamo | 刑法典 |
+| bitobamo | 民法典 |
+| hamoheri | 捜査・裁判の秘密 |
 | ova ibi | 正当防衛 |
-| nope pa botu | 養育費 |
+| botuname | 養育費 |
 | osivo koni | オープンソース |
 | kura pa kane | オペレーティングシステム、OS |
 | dru hera | 仮想現実、VR |
-| hoki pa kaki | プログラミング言語 |
+| kanekihe | プログラミング言語 |
 | zido uno | 水星 |
 | zido uni | 金星 |
 | zido une | 地球 |
@@ -2320,9 +2320,9 @@
 | usiba papi | 暗黒物質、ダークマター |
 | usiba sigi | 暗黒エネルギー、ダークエネルギー |
 | afi noki | 素数 |
-| meki pa keyi | 科学的方法 |
-| kusi pa nati | 取引日誌 |
-| kuno pa nati | 自動売買ボット |
+| keyidave | 科学的方法 |
+| dopukahe | 取引日誌 |
+| dopukuno | 自動売買ボット |
 | neso nomi | 通貨ペア |
 | vuri pu ogino | リスクリワード比 |
 | afahu nobe | 政策金利 |
@@ -2344,9 +2344,9 @@
 | simi ulifa | 標準偏差 |
 | kefe pa noki | 行列（数学） |
 | fi nihu | 割合、比例した |
-| kera pa une | 比例計算（三の法則） |
+| unekera | 比例計算（三の法則） |
 | neku niha | 最小公倍数 |
-| nese pa usu | 周の長さ |
+| subesase | 周の長さ |
 | dufo pa nufi | 関数の極限 |
 | sesi ono | 五角形 |
 | sesi anu | 六角形 |
@@ -2444,8 +2444,8 @@
 | ve kera | 厳しい、厳格な |
 | upe diso | 住む家のない |
 | irka novo | 借りる |
-| vade pa voda | 船旅、クルーズ |
-| novo pa diso | 住宅ローン |
+| duhevade | 船旅、クルーズ |
+| disoname | 住宅ローン |
 
 ## 家族
 
@@ -2551,10 +2551,10 @@
 | kodo | 初心者 |
 | kodu | 素人 |
 | kadavi | 哲学する |
-| keyi pa kuno | ロボット工学 |
-| keyi pa teni | 考古学 |
-| keyi pa mabe | 社会学 |
-| keyi pa dora | 天文学 |
+| kunokeyi | ロボット工学 |
+| tenikeyi | 考古学 |
+| mabokeyi | 社会学 |
+| dorakeyi | 天文学 |
 
 ## 金融
 
@@ -2873,7 +2873,7 @@
 | kobihi | ネタバレ |
 | luhadi | 同人イベント、コンベンション |
 | lohisi | グッズ（ファン向けの） |
-| bexi pa siva | かつら |
+| vonibexi | かつら |
 | kuhisu | 絵文字、スタンプ |
 | prifisa | ラーメン |
 | prefasu | 寿司 |
@@ -2910,16 +2910,16 @@
 | kebaba | スーパーヒーロー |
 | ehehe | ははは、笑（ネット用語） |
 | vomu | パーティー（冒険の仲間） |
-| gori pa soku | サウンドトラック |
-| gime pa kebi | ロールプレイングゲーム、RPG |
-| veme pa gime | ゲームマスター |
-| kuso pa kebi | キャラクターシート |
+| sokugori | サウンドトラック |
+| kezigime | ロールプレイングゲーム、RPG |
+| gimevoma | ゲームマスター |
+| gimekopi | キャラクターシート |
 | egi ari | 復活する、生まれ変わる |
 | ve kuri | 伝説の |
 | agasu vore | 会心の一撃、クリティカルヒット |
 | lona pruve | ユニコーン |
-| bito pa zada | 宇宙人 |
-| vade pa tine | 時間旅行、タイムトラベル |
+| zedibito | 宇宙人 |
+| tinevade | 時間旅行、タイムトラベル |
 | efa deba | 異世界 |
 | amizu kebi | 推しキャラ、嫁・旦那（オタク用語） |
 | fa abipu | 親友 |
@@ -2978,7 +2978,7 @@
 | nizi | 定規 |
 | xazidi | スロープ、傾斜路 |
 | nizu | 分度器 |
-| visi pa sipe | コンパス（製図の） |
+| sipevavo | コンパス（製図の） |
 
 ## 政府
 
@@ -3331,15 +3331,15 @@
 | dimesi | 便器 |
 | aisedi | 洗濯室、コインランドリー |
 | dosesu | ひじ掛け椅子 |
-| kopi pa dime | トイレットペーパー |
-| doya pa iko | 書き物机、勉強机 |
+| dimekopi | トイレットペーパー |
+| ikodoya | 書き物机、勉強机 |
 | pofe | モップ |
 | pefi | 水切りワイパー |
 | adisusi | 消毒剤 |
 | sifasi | 漂白剤 |
 | irbivasu | ねずみ捕り |
-| prilesi pa vibe | 洗濯かご |
-| sepa pa protu | 殺虫剤 |
+| vibevuso | 洗濯かご |
+| protusepa | 殺虫剤 |
 | pefiki | 掃除用品 |
 | pafi | 粉せっけん |
 | pafu | 柔軟剤 |
@@ -3612,7 +3612,7 @@
 | bida | 子宮 |
 | bodi | 腺 |
 | bado | のど |
-| badevisi | 聴診器 |
+| badebihe | 聴診器 |
 | bode | 膀胱 |
 | bago | 歯ぐき |
 
@@ -3946,9 +3946,9 @@
 | izuzusa | ジェットコースター |
 | praposi | 釣り針 |
 | guda | メリーゴーラウンド |
-| xivo pa gemi | 観覧車 |
+| gemixivo | 観覧車 |
 | kepudi | 切符売り場 |
-| goma pa bosu | バレエ |
+| bisegoma | バレエ |
 
 ## 生命
 
@@ -4012,7 +4012,7 @@
 | busovi | 握手する、握手 |
 | kurovi | からかう、いたずらする |
 | ehevi | あざける、ばかにする |
-| vimi pa omixo | ボランティア活動 |
+| omixovimo | ボランティア活動 |
 | lumovi | 甘やかす |
 
 ## 生き物の世界
@@ -4281,12 +4281,12 @@
 | praxovi | 傷を縫う |
 | diyo | 診察室、医院 |
 | vapivi | 看護する、看護 |
-| bedu pa pama | 入れ歯 |
-| paso pa bedu | 歯の矯正器具 |
+| pemabedu | 入れ歯 |
+| bedupaso | 歯の矯正器具 |
 | besusi | 人工装具 |
-| bere pa boyi | 理学療法 |
-| bere pa vale | はり治療 |
-| praxu pa aliyu | 湿布 |
+| boyibera | 理学療法 |
+| valebera | はり治療 |
+| pilovoni | 湿布 |
 
 ## 医学
 
@@ -4313,10 +4313,10 @@
 | bekivi | 診断する |
 | bekovi | 処方する |
 | baku | 隔離期間 |
-| buya pa beya | コレステロール |
+| beyapule | コレステロール |
 | bike | 近視 |
 | biku | 色覚異常 |
-| karu pa bure | 副作用 |
+| burebeha | 副作用 |
 | beyati | 月経、生理 |
 | ita pa beyati | 閉経 |
 
@@ -4352,7 +4352,7 @@
 | gufu | 下行する旋律 |
 | gifuvi | アルペジオで弾く |
 | gofivi | 調和させる、和音をつける |
-| gonihivi | 指で弾く（弦を） |
+| boxuplebri | 指で弾く（弦を） |
 
 ## 金属
 
@@ -4554,7 +4554,7 @@
 | ganuvi | 肥料をやる |
 | ganusi | 肥料 |
 | ganuva | 耕す |
-| gani pa behi | 合唱団 |
+| hukonuso | 合唱団 |
 
 ## 音楽をする人
 
@@ -4569,12 +4569,12 @@
 
 | 単語 | 日本語 |
 |---|---|
-| pedividi | 井戸 |
+| piloyudo | 井戸 |
 | dara | 宇宙 |
 | dure | 太陽 |
 | dora | 空 |
 | daro | 月（空の） |
-| pogivadi | 火山 |
+| pogipodu | 火山 |
 | dofa | 森 |
 | diri | 自然 |
 | diro | 枝 |
@@ -4731,12 +4731,12 @@
 | vivevi | くぎを打つ |
 | vovevi | ねじで締める |
 | vusesa | お玉、ひしゃく |
-| viseso | こし器 |
+| pilokena | こし器 |
 | visesi | 台所用品 |
-| visese | ふるい |
+| panokena | ふるい |
 | visesa | 水切りざる |
-| visesovi | こす |
-| visesevi | ふるいにかける |
+| pilokenavi | こす |
+| panokenavi | ふるいにかける |
 | vese | フライパン |
 | velava | 投げ縄で捕まえる |
 | prudu | いわし |
@@ -4751,26 +4751,26 @@
 | vasesa | 樽 |
 | zere | 松明、たいまつ |
 | vusiki | カトラリー |
-| visi pa asu | 栓抜き、缶切り |
-| vesa pa prosi | ワイングラス |
+| asuvavo | 栓抜き、缶切り |
+| prosivesa | ワイングラス |
 | buhisu | ストロー |
 | pugesu | ライター |
 | sikesi | 写真立て |
 | viye | 双眼鏡 |
-| viyu pa buso | 虫眼鏡 |
-| tate pa puyo | 砂時計 |
+| busopide | 虫眼鏡 |
+| puyotate | 砂時計 |
 | voxu | 扇子 |
-| volu pa zuro | ろうそくの芯 |
+| zurovolu | ろうそくの芯 |
 | vusu | つまようじ |
 | vasosu | ポケットナイフ |
-| vaho pa aditu | 魔法瓶 |
-| visi pa vahosi | コルク抜き |
-| kopi pa sexa | アルミホイル |
-| vile pa prusu | ティーバッグ |
-| vosa pa promu | 砂糖入れ |
+| adituvaho | 魔法瓶 |
+| vahovavo | コルク抜き |
+| pasokopi | アルミホイル |
+| dorivile | ティーバッグ |
+| promuvuso | 砂糖入れ |
 | vesasa | 水差し |
-| vehi pa erusi | 鍋つかみ |
-| diro pa xako | 旗ざお |
+| pogivehi | 鍋つかみ |
+| xakopabe | 旗ざお |
 | lafo | 輪ゴム |
 | vusoki | 入れ物 |
 | vasiki | 食器 |
@@ -6699,7 +6699,7 @@
 | kupe | 図解 |
 | kupi | グラフ |
 | kapuvi | 申請する |
-| kapo pa deba | 世界地図 |
+| debakapo | 世界地図 |
 
 ## 小辞：動作
 
@@ -6934,9 +6934,9 @@
 | nopu | 施し |
 | nopavi | 定年退職する |
 | nopabi | 年金生活者、退職者 |
-| napi pa tune | 月謝 |
-| kopi pa napi | 払込票 |
-| napi pa xivi | 送料 |
+| tunename | 月謝 |
+| namekopi | 払込票 |
+| vadename | 送料 |
 | kepi pa naye | デビットカード |
 | napihi | 小切手 |
 
@@ -7111,19 +7111,19 @@
 | betasi | おむつ |
 | bihosi | おしゃぶり |
 | biyasi | 哺乳瓶 |
-| prebe pa bedu | 歯ブラシ |
-| pemo pa bedu | 歯磨き粉 |
-| pabu pa bihe | 綿棒 |
-| volu pa bedu | デンタルフロス |
+| beduvavo | 歯ブラシ |
+| bedupovi | 歯磨き粉 |
+| bihepabe | 綿棒 |
+| beduvolu | デンタルフロス |
 | prubavi | マッサージする |
-| vido pa beta | ベビーカー |
+| betavido | ベビーカー |
 | beyasi | 生理用ナプキン |
 | vehi pa liri | コンドーム |
 | buyepilosi | デオドラント |
-| probe pa dure | 日焼け止め |
-| vule pa bigu | 爪切り |
+| durepovi | 日焼け止め |
+| boxuvaso | 爪切り |
 | voyi | ピンセット |
-| viki pa baxu | 電気かみそり |
+| befivosu | 電気かみそり |
 
 ## 哲学
 
@@ -7184,8 +7184,8 @@
 | suto | 電気抵抗 |
 | sutu | 絶縁体 |
 | satavi | 加速させる |
-| sigi pa dure | 太陽エネルギー |
-| sigi pa tilo | 風力 |
+| dureviko | 太陽エネルギー |
+| tiloviko | 風力 |
 
 ## かけらと山
 
@@ -7310,7 +7310,7 @@
 | meluvi | 植民地にする |
 | malubi | 独裁者 |
 | mulibi | 活動家、抗議する人 |
-| muli pa devi | デモ行進 |
+| devimabo | デモ行進 |
 
 ## 分量
 
@@ -7567,7 +7567,7 @@
 | dehabi | 大臣 |
 | dipi | 食料品店 |
 | laxudi | カジノ |
-| depi pa kahe | 本屋 |
+| kahedepi | 本屋 |
 
 ## 出版
 
@@ -7603,7 +7603,7 @@
 | kigibi | 語り手、ナレーター |
 | kahibi | 詩人 |
 | uriha koha | 偽ニュース |
-| laho pa koha | 記者会見 |
+| kohahike | 記者会見 |
 
 ## 質
 
@@ -7770,8 +7770,8 @@
 | pasodave | 鉄道 |
 | pasudi | 線路 |
 | bovibi | 歩行者 |
-| kuhi pa xiva | 信号機 |
-| xake pa bovi | 横断歩道 |
+| devizare | 信号機 |
+| bisesase | 横断歩道 |
 | davedu | 路肩 |
 | opedi | 環状交差点 |
 | debodi | 交差点 |
@@ -7940,7 +7940,7 @@
 | dakova | 学校中退 |
 | botudako | 幼稚園 |
 | daku | 保育園 |
-| dakohivi | 入学手続きをする、登録する |
+| dakoplasi | 入学手続きをする、登録する |
 | dakoba | 先輩 |
 | dakobu | 後輩 |
 | legevi | 卒業する |
@@ -8102,7 +8102,7 @@
 | vunu | 水玉模様 |
 | ve vuno | しま模様の |
 | ve vuni | 柄物の |
-| geba pa peba | 毛糸玉 |
+| volugeba | 毛糸玉 |
 
 ## 形
 
@@ -8243,7 +8243,7 @@
 | gogebi | ピアニスト |
 | vezahi | サイレン |
 | kulesi | レコード（音楽の） |
-| geru pa dabe | 国歌 |
+| dabegeru | 国歌 |
 
 ## 音と反応
 
@@ -8384,16 +8384,16 @@
 | gadevi | スキーをする |
 | verovi | フェンシングをする、フェンシング |
 | bazevi | 曲芸をする、曲芸 |
-| gubi pa baze | 体操競技 |
-| ize pa nesu | 重量挙げ |
+| besugube | 体操競技 |
+| nesugube | 重量挙げ |
 | veravi | 弓を射る、アーチェリー |
-| afisusi pa gadu | サーフボード |
+| duhepabe | サーフボード |
 | irfesivi pi peli | アイススケート |
-| guba pa aifu | リレー |
+| vumegube | リレー |
 | gubodi | ランニングマシン |
 | bohuvi | 腕立て伏せをする、腕立て伏せ |
 | bifevi | 腹筋をする、腹筋運動 |
-| mayi pa besu | ヨガ |
+| lezagube | ヨガ |
 | basisi | ひざ当て |
 
 ## スポーツの場所
@@ -8406,7 +8406,7 @@
 | dago | ジム |
 | dage | プール |
 | lohedi | 観客席 |
-| sase pa ita | ゴールライン |
+| itasase | ゴールライン |
 | gipadi | ボクシングのリング |
 
 ## 舞台とスタイル
@@ -8591,7 +8591,7 @@
 | bihihi | しゃっくり |
 | buyesu | いぼ |
 | eribo pa bosa | 頭痛 |
-| pano pa bexi | ふけ |
+| bexipano | ふけ |
 | uvina huko | しわがれ声 |
 | buyesi | 皮膚のたこ |
 | buyesa | 水ぶくれ |
@@ -8846,7 +8846,7 @@
 | tete | 振り子 |
 | tonesu | 露、朝露 |
 | etoti | 明け方前、深夜 |
-| ita pa tano | 週末 |
+| tanosodi | 週末 |
 
 ## できごとの時
 
@@ -8906,7 +8906,7 @@
 | gumu | こま |
 | gumisi | 人形劇の人形、あやつり人形 |
 | gudu | ヨーヨー |
-| geba pa pide | ビー玉 |
+| pidegeba | ビー玉 |
 | gudo | すべり台 |
 | gude | シーソー |
 | bovedi | トランポリン |
@@ -8950,10 +8950,10 @@
 | bezusi | いかり |
 | afrisi | オール、かい |
 | vaduvi | こぐ |
-| vile pa ire | 寝袋 |
+| irevile | 寝袋 |
 | vetuvi | クラクションを鳴らす |
-| vodi pa vido | フェリー |
-| vodu pa bise | キックボード |
+| vidovodi | フェリー |
+| bisevodu | キックボード |
 | bezodi | 滑走路 |
 | volavi | 荷造りする |
 | usi vola | 荷ほどきする |
@@ -9101,16 +9101,16 @@
 | savi | 視覚芸術 |
 | savo | 版画 |
 | savu | コラージュ |
-| prebe pa sevu | 絵筆 |
-| suko pa sevu | カンバス |
+| sevuvavo | 絵筆 |
+| sevuvoni | カンバス |
 | sevudi | イーゼル |
-| befisi pa ibi | 自画像 |
-| seki pa ohihi | 風刺画 |
-| savi pa pavu | モザイク |
+| ibiseki | 自画像 |
+| ohihiseki | 風刺画 |
+| pudoseki | モザイク |
 | dihohi | 壁の落書き |
-| sevu pa pilo | 水彩画 |
-| pevo pa pule | 油絵の具 |
-| kopi pa onevi | 折り紙 |
+| pilosevu | 水彩画 |
+| pulepriko | 油絵の具 |
+| kopigido | 折り紙 |
 
 ## 声と音符
 
@@ -9306,7 +9306,7 @@
 | payeri | 牡蠣 |
 | prode | マグロ |
 | pregeri | ヒョウ |
-| basasari | サイ |
+| bopaproda | サイ |
 | ireri | コアラ |
 | bosiri | パンダ |
 | proga | ゴリラ |
@@ -9344,7 +9344,7 @@
 | bebira | バク |
 | prugira | セイウチ |
 | vovari | キツツキ |
-| basuseri | オオハシ |
+| baseprado | オオハシ |
 | sufari | フラミンゴ |
 | bumeri | サギ |
 | betari | コウノトリ |
@@ -9465,13 +9465,13 @@
 | lafu | クリップ |
 | kinivi | スキャンする |
 | kofosi | はんこ、スタンプ |
-| kofosivi | はんこを押す |
+| kopiplufri | はんこを押す |
 | sekivu | 落書きする、落書き |
 | sasevi | 下線を引く |
 | vivesu | 画びょう |
-| kihi pa povi | クレヨン |
-| kiho pa priko | 色鉛筆 |
-| kuke pa zare | 蛍光ペン |
+| povikuke | クレヨン |
+| prikokuke | 色鉛筆 |
+| zarekuke | 蛍光ペン |
 
 ## そうさせる動作
 

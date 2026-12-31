@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -98,7 +98,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta, o que se paga | *nomi* moeda | *nomo* compra | *nomu* cliente, comprador |
 | **U** |  | *nume* dever dinheiro | *numi* dívida | *numo* pagar | *numu* devedor |
 
-**Palavras maiores:** *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
+**Palavras maiores:** *namekime* capitalismo, *namekopi* boleto, *namesi* cofre, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemakopi* etiqueta de preço, *nimivu* contrabando, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numodi* pedágio, caixa de pagamento.
 
 ## N-G: Sinal e rede
 
@@ -121,7 +121,7 @@ Quantidade e fazer.
 | **I** | *niva* herança | *nive* fartura | *nivi* estoque |  | *nivu* nulo |
 | **O** | *nova* imposto | *nove* doação | *novi* propriedade | *novo* empréstimo | *novu* aluguel |
 
-**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *nevovi* pechinchar, *nivavi* herdar, *novevi* doar, *novuvi* alugar.
+**Palavras maiores:** *navevi* financiar, *nevivi* cobrar, *nevovi* pechinchar, *nivavi* herdar, *novakopi* nota fiscal, *novevi* doar, *novuvi* alugar.
 
 ## N-R: Relações entre números
 
@@ -147,7 +147,7 @@ Quantidade e forma.
 | **O** | *nosa* tonelada | *nose* quilo |  | *noso* grama, medida de peso | *nosu* miligrama |
 | **U** | *nusa* multidão | *nuse* conjunto |  | *nuso* grupo | *nusu* indivíduo |
 
-**Palavras maiores:** *nesobi* casal, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar.
+**Palavras maiores:** *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusokime* socialismo.
 
 ## N-F: Matemática
 

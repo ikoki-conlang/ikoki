@@ -2,7 +2,7 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · [Español](../../es/docs/10-lexicon-nominal.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 ## 概要
 
@@ -78,7 +78,6 @@ _バージョン0.057a_
 - **曜日**：*tano uno* 月曜日、*tano uni* 火曜日、*tano une* 水曜日
 - **月**：*tune uno* 一月、*tune uni* 二月
 - **木（実の名前から）**：*prene dire* りんごの木、*prina dire* バナナの木
-- **医者（体の部分から）**：*beri pa bosi* 眼科医、*beri pa bade* 心臓の専門医
 - **動物の群れ**：*vo prude* 魚の群れ、*vo preta* 虫の群れ
 
 ## 単語を作る

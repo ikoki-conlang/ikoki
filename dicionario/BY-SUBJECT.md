@@ -823,8 +823,8 @@
 | vexi | accessory |
 | vexo | necktie |
 | vilasu | pendant |
-| vexe pa dure | sunglasses |
-| viba pa telu | raincoat |
+| durepide | sunglasses |
+| teluvibe | raincoat |
 | anizu bogo | high heel |
 
 ## Axes of space
@@ -971,7 +971,7 @@
 | bapu | beak |
 | bapi | snout |
 | bepo | scale (of an animal) |
-| bevasisu | fin |
+| prudebape | fin |
 | bifo | lower back |
 | bifu | buttock, bottom |
 | bifedi | navel, belly button |
@@ -983,7 +983,7 @@
 | bage | pupil of the eye |
 | buge | spine, backbone |
 | bego | palm of the hand, palm |
-| bedu pa akimu | wisdom tooth |
+| bibebedu | wisdom tooth |
 
 ## Body hair
 
@@ -1149,9 +1149,9 @@
 | vete | turn signal |
 | veti | dashboard |
 | vetu | horn (of a car) |
-| vebo pa vido | seat belt |
+| vidovela | seat belt |
 | vatesu | windshield wiper |
-| soka pa vido | rearview mirror |
+| vidosoka | rearview mirror |
 | xuvo pa gebu | spare tire |
 
 ## Career
@@ -1194,7 +1194,7 @@
 | boviti | parade |
 | oviroti | wake, funeral vigil |
 | lige pa lila | honeymoon |
-| vulo pa lila | wedding ring |
+| kusevulo | wedding ring |
 | legusi | coffin |
 | eprisi | decoration, ornament |
 | gamuvi | to toast, to make a toast |
@@ -1244,7 +1244,7 @@
 | geluvi | to sacrifice |
 | galuvi | to pin |
 | galevi | to fork |
-| gimehibi | chess player |
+| mobagimebi | chess player |
 | goli | move (in chess) |
 | gule | pawn promotion |
 | gulevi | to promote the pawn |
@@ -1343,7 +1343,7 @@
 | tedo | frost |
 | tedu | winter |
 | tudova | avalanche |
-| adita pa deba | global warming |
+| debaboru | global warming |
 
 ## Clothes
 
@@ -1462,12 +1462,12 @@
 | nomisi | cash register |
 | nevovi | to haggle, to bargain |
 | namevi | to sponsor |
-| kasu pa nemi | sales receipt |
+| novakopi | sales receipt |
 | aihibi | guarantor |
 | aihihi | warranty, guarantee |
 | fiku pe name | free sample |
-| koni pa sase | barcode |
-| kusu pa nevi | price tag |
+| sasekoni | barcode |
+| nemakopi | price tag |
 
 ## Communication
 
@@ -1576,7 +1576,7 @@
 | dedivi | to clad |
 | dida | water tank |
 | peta | debris, rubble |
-| dosa pa viko | escalator |
+| vikodosa | escalator |
 
 ## Construction tools
 
@@ -1593,18 +1593,18 @@
 | vivi | construction machine |
 | vivo | concrete mixer |
 | vivu | drill |
-| vovura | weld |
+| pasopovi | weld |
 | vovi | thread (of a screw) |
 | vovu | fitting, joint |
 | vuva | plumb line |
 | vuvi | square (tool) |
 | vuvu | spirit level |
-| vovuravi | to weld |
+| pasopovivi | to weld |
 | vovuvi | to fit together |
-| vovurabi | welder |
+| pasopovibi | welder |
 | vovo | nut (hardware) |
-| vido pa buso | wheelbarrow |
-| vave pa viko | chainsaw |
+| busovido | wheelbarrow |
+| votavaso | chainsaw |
 
 ## Context
 
@@ -1750,7 +1750,7 @@
 | pradi | dairy product |
 | profu | yogurt |
 | proferi | avocado |
-| pemu pa profo | whipped cream |
+| prusetoda | whipped cream |
 | ubri pruse | condensed milk |
 
 ## Deadlines
@@ -1851,22 +1851,22 @@
 | kelavi | to upload |
 | keluvi | to download |
 | kenivi | to attach (a file) |
-| koni pa sesu | QR code |
-| petu pa viki | e-waste, electronic waste |
+| sikekoni | QR code |
+| kanepetu | e-waste, electronic waste |
 | sukosu | pixel |
 | kolasi | web browser, browser |
 | kaxesu | browser tab, tab |
 | kiluvi | to uninstall |
 | gu divuvi | to unblock |
-| sike pa suko | screenshot |
-| kusu pa kola | hashtag |
-| suko pa ufri | touchscreen, touch screen |
-| kohi pa layi | username |
+| sukosike | screenshot |
+| kenakuho | hashtag |
+| busosuko | touchscreen, touch screen |
+| kenakohi | username |
 | asi pi layi | to log in |
 | isa pa layi | to log out |
-| kalo pa saki | video call |
-| gori pa kalo | ringtone |
-| koho pa huko | voicemail, voice message |
+| sokukalo | video call |
+| kalogori | ringtone |
+| hukokiso | voicemail, voice message |
 | usiba kaxi | dark mode |
 | kili pa veda | airplane mode |
 
@@ -1920,17 +1920,17 @@
 | proravi | to fracture |
 | bivuhi | asthma |
 | bedudu | tooth cavity, cavity |
-| bore pa guxi | arthritis |
-| bore pa boda | gastritis |
-| bore pa buvo | hepatitis |
-| bore pa begu | tuberculosis |
-| bore pa bosi | conjunctivitis |
-| boru pa boku | chickenpox |
-| boru pa prihi | measles |
-| boru pa befo | mumps |
-| boru pa pratu | dengue |
-| boru pa yelu | malaria |
-| erebo pa bosa | migraine |
+| bayobeha | arthritis |
+| bodabeha | gastritis |
+| buvobeha | hepatitis |
+| begubeha | tuberculosis |
+| bosibeha | conjunctivitis |
+| buyeboru | chickenpox |
+| botuboru | measles |
+| bizoboru | mumps |
+| protuboru | dengue |
+| duxoboru | malaria |
+| bosabeha | migraine |
 | beyesa | varicose veins |
 
 ## Displacement
@@ -1994,9 +1994,9 @@
 | kosabi | translator, interpreter |
 | kisosi | postage stamp, stamp |
 | kohosi | envelope |
-| kape pa bira | birth certificate |
-| kepi pa kisi | ID card, identity card |
-| kape pa beri | medical certificate |
+| birokopi | birth certificate |
+| kohikopi | ID card, identity card |
+| berikopi | medical certificate |
 
 ## Doneness of food
 
@@ -2095,7 +2095,7 @@
 | pilore | leak, to drip |
 | pogivi | to burn |
 | pilobi | plumber |
-| pilorevi | to leak |
+| piloplisa | to leak |
 
 ## Emotions
 
@@ -2170,7 +2170,7 @@
 |---|---|
 | gra diso | mansion |
 | tona unu | midnight |
-| besusa pa dire | tree bark |
+| direbuye | tree bark |
 | afimu bre kohi | beautiful name |
 | oxido vela | broken string |
 | tedo proli | frost flower |
@@ -2233,11 +2233,11 @@
 | po ahizu | certainly |
 | pudo vosa | stone sink |
 | gi blu | to be crazy |
-| diro pa vodi | mast |
+| vodipabe | mast |
 | ga pilo | to melt |
 | ga peli | to freeze |
 | gru pabe | sawdust |
-| geba pa tudo | snowball |
+| tudogeba | snowball |
 | daro alisu | full moon |
 | afimu tone | good morning |
 | upe vebu | barefoot |
@@ -2262,9 +2262,9 @@
 | pa liri | sexual |
 | boti moba | queen |
 | pa lini | religious |
-| moki pa name | capitalism |
-| moki pa mabe | socialism |
-| moki pa boti | feminism |
+| namekime | capitalism |
+| nusokime | socialism |
+| botikime | feminism |
 | lapu pa prive | racism |
 | vo bamo | legislation |
 | gra duhe | ocean |
@@ -2282,30 +2282,30 @@
 | pa kura | systematic |
 | ke vi aipa abu | what depends on us |
 | ke vi hu aipa abu | what does not depend on us |
-| beri pa bade | cardiologist |
-| beri pa botu | pediatrician |
-| beri pa bosi | ophthalmologist |
-| beri pa buye | dermatologist |
-| beri pa kimu | psychiatrist |
-| beri pa bayo | orthopedist |
-| beri pa bida | gynecologist |
-| beri pa biyo | neurologist |
-| beri pa proda | veterinarian |
-| bere pa kimu | therapy, psychotherapy |
+| badeberi | cardiologist |
+| botuberi | pediatrician |
+| bosiberi | ophthalmologist |
+| buyeberi | dermatologist |
+| bibeberi | psychiatrist |
+| bayoberi | orthopedist |
+| botiberi | gynecologist |
+| biyoberi | neurologist |
+| prodaberi | veterinarian |
+| bibebera | therapy, psychotherapy |
 | abiru pa kimu | mental health |
-| move pa beya | blood pressure |
-| hamo pa mabo | trial by jury |
-| kusi pa vepi | police report |
+| beyanesu | blood pressure |
+| mabohamo | trial by jury |
+| vepikopi | police report |
 | kasi pa mebu | power of attorney |
-| vo bamo pa hega | criminal code |
-| vo bamo pa hagu | civil code |
-| heri pa himi | court confidentiality |
+| hoxibamo | criminal code |
+| bitobamo | civil code |
+| hamoheri | court confidentiality |
 | ova ibi | self-defense |
-| nope pa botu | alimony, child support |
+| botuname | alimony, child support |
 | osivo koni | open source |
 | kura pa kane | operating system |
 | dru hera | virtual reality |
-| hoki pa kaki | programming language |
+| kanekihe | programming language |
 | zido uno | Mercury |
 | zido uni | Venus |
 | zido une | planet Earth |
@@ -2318,9 +2318,9 @@
 | usiba papi | dark matter |
 | usiba sigi | dark energy |
 | afi noki | prime number |
-| meki pa keyi | scientific method |
-| kusi pa nati | trading journal |
-| kuno pa nati | trading bot, expert advisor |
+| keyidave | scientific method |
+| dopukahe | trading journal |
+| dopukuno | trading bot, expert advisor |
 | neso nomi | currency pair |
 | vuri pu ogino | risk-reward ratio |
 | afahu nobe | base interest rate |
@@ -2342,9 +2342,9 @@
 | simi ulifa | standard deviation |
 | kefe pa noki | matrix (math) |
 | fi nihu | proportion, proportional |
-| kera pa une | rule of three |
+| unekera | rule of three |
 | neku niha | least common multiple |
-| nese pa usu | perimeter |
+| subesase | perimeter |
 | dufo pa nufi | limit of a function |
 | sesi ono | pentagon |
 | sesi anu | hexagon |
@@ -2442,8 +2442,8 @@
 | ve kera | strict |
 | upe diso | homeless |
 | irka novo | to borrow |
-| vade pa voda | cruise |
-| novo pa diso | mortgage |
+| duhevade | cruise |
+| disoname | mortgage |
 
 ## Family
 
@@ -2549,10 +2549,10 @@
 | kodo | beginner |
 | kodu | layperson |
 | kadavi | to philosophize |
-| keyi pa kuno | robotics |
-| keyi pa teni | archaeology |
-| keyi pa mabe | sociology |
-| keyi pa dora | astronomy |
+| kunokeyi | robotics |
+| tenikeyi | archaeology |
+| mabokeyi | sociology |
+| dorakeyi | astronomy |
 
 ## Finance
 
@@ -2871,7 +2871,7 @@
 | kobihi | spoiler |
 | luhadi | convention |
 | lohisi | merch |
-| bexi pa siva | wig |
+| vonibexi | wig |
 | kuhisu | emoji, emote |
 | prifisa | ramen |
 | prefasu | sushi |
@@ -2908,16 +2908,16 @@
 | kebaba | superhero |
 | ehehe | lol, haha |
 | vomu | party (group of adventurers) |
-| gori pa soku | soundtrack |
-| gime pa kebi | role-playing game, RPG |
-| veme pa gime | game master, dungeon master |
-| kuso pa kebi | character sheet |
+| sokugori | soundtrack |
+| kezigime | role-playing game, RPG |
+| gimevoma | game master, dungeon master |
+| gimekopi | character sheet |
 | egi ari | to respawn, to be reborn |
 | ve kuri | legendary |
 | agasu vore | critical hit |
 | lona pruve | unicorn |
-| bito pa zada | alien |
-| vade pa tine | time travel |
+| zedibito | alien |
+| tinevade | time travel |
 | efa deba | another world, isekai |
 | amizu kebi | waifu, husbando, favorite character |
 | fa abipu | best friend |
@@ -2976,7 +2976,7 @@
 | nizi | ruler |
 | xazidi | ramp |
 | nizu | protractor |
-| visi pa sipe | drawing compass |
+| sipevavo | drawing compass |
 
 ## Government
 
@@ -3329,15 +3329,15 @@
 | dimesi | toilet bowl |
 | aisedi | laundry room, laundromat |
 | dosesu | armchair |
-| kopi pa dime | toilet paper |
-| doya pa iko | desk |
+| dimekopi | toilet paper |
+| ikodoya | desk |
 | pofe | mop |
 | pefi | squeegee |
 | adisusi | disinfectant |
 | sifasi | bleach |
 | irbivasu | mousetrap |
-| prilesi pa vibe | laundry basket |
-| sepa pa protu | insecticide |
+| vibevuso | laundry basket |
+| protusepa | insecticide |
 | pefiki | cleaning supplies |
 | pafi | laundry detergent, washing powder |
 | pafu | fabric softener |
@@ -3610,7 +3610,7 @@
 | bida | uterus |
 | bodi | gland |
 | bado | throat |
-| badevisi | stethoscope |
+| badebihe | stethoscope |
 | bode | bladder |
 | bago | gums (of the mouth) |
 
@@ -3944,9 +3944,9 @@
 | izuzusa | roller coaster |
 | praposi | fishhook |
 | guda | carousel, merry-go-round |
-| xivo pa gemi | Ferris wheel |
+| gemixivo | Ferris wheel |
 | kepudi | ticket office, box office |
-| goma pa bosu | ballet |
+| bisegoma | ballet |
 
 ## Life
 
@@ -4010,7 +4010,7 @@
 | busovi | to shake hands, handshake |
 | kurovi | to tease, to prank |
 | ehevi | to mock, to make fun of |
-| vimi pa omixo | volunteering, volunteer work |
+| omixovimo | volunteering, volunteer work |
 | lumovi | to spoil (a child), to pamper |
 
 ## Living world
@@ -4279,12 +4279,12 @@
 | praxovi | to suture |
 | diyo | doctor's office |
 | vapivi | to nurse, nursing |
-| bedu pa pama | dentures |
-| paso pa bedu | dental braces, braces |
+| pemabedu | dentures |
+| bedupaso | dental braces, braces |
 | besusi | prosthesis |
-| bere pa boyi | physical therapy, physiotherapy |
-| bere pa vale | acupuncture |
-| praxu pa aliyu | compress |
+| boyibera | physical therapy, physiotherapy |
+| valebera | acupuncture |
+| pilovoni | compress |
 
 ## Medicine
 
@@ -4311,10 +4311,10 @@
 | bekivi | to diagnose |
 | bekovi | to prescribe |
 | baku | quarantine |
-| buya pa beya | cholesterol |
+| beyapule | cholesterol |
 | bike | nearsightedness |
 | biku | color blindness |
-| karu pa bure | side effect |
+| burebeha | side effect |
 | beyati | menstruation, menstrual period |
 | ita pa beyati | menopause |
 
@@ -4350,7 +4350,7 @@
 | gufu | descending melody |
 | gifuvi | to arpeggiate |
 | gofivi | to harmonize |
-| gonihivi | to fingerpick |
+| boxuplebri | to fingerpick |
 
 ## Metals
 
@@ -4552,7 +4552,7 @@
 | ganuvi | to fertilize |
 | ganusi | fertilizer |
 | ganuva | to plow |
-| gani pa behi | choir |
+| hukonuso | choir |
 
 ## Music makers
 
@@ -4567,12 +4567,12 @@
 
 | Word | English |
 |---|---|
-| pedividi | well |
+| piloyudo | well |
 | dara | universe |
 | dure | sun |
 | dora | sky |
 | daro | moon |
-| pogivadi | volcano |
+| pogipodu | volcano |
 | dofa | forest |
 | diri | nature |
 | diro | branch |
@@ -4729,12 +4729,12 @@
 | vivevi | to nail |
 | vovevi | to screw |
 | vusesa | ladle |
-| viseso | strainer |
+| pilokena | strainer |
 | visesi | kitchen utensil |
-| visese | sieve |
+| panokena | sieve |
 | visesa | colander |
-| visesovi | to strain |
-| visesevi | to sift |
+| pilokenavi | to strain |
+| panokenavi | to sift |
 | vese | frying pan |
 | velava | to lasso |
 | prudu | sardine |
@@ -4749,26 +4749,26 @@
 | vasesa | barrel |
 | zere | torch |
 | vusiki | cutlery |
-| visi pa asu | opener |
-| vesa pa prosi | wine glass |
+| asuvavo | opener |
+| prosivesa | wine glass |
 | buhisu | drinking straw |
 | pugesu | lighter |
 | sikesi | photo frame |
 | viye | binoculars |
-| viyu pa buso | magnifying glass |
-| tate pa puyo | hourglass |
+| busopide | magnifying glass |
+| puyotate | hourglass |
 | voxu | hand fan |
-| volu pa zuro | wick |
+| zurovolu | wick |
 | vusu | toothpick |
 | vasosu | pocketknife |
-| vaho pa aditu | thermos, thermos bottle |
-| visi pa vahosi | corkscrew |
-| kopi pa sexa | aluminum foil |
-| vile pa prusu | tea bag |
-| vosa pa promu | sugar bowl |
+| adituvaho | thermos, thermos bottle |
+| vahovavo | corkscrew |
+| pasokopi | aluminum foil |
+| dorivile | tea bag |
+| promuvuso | sugar bowl |
 | vesasa | pitcher, jug |
-| vehi pa erusi | oven mitt |
-| diro pa xako | flagpole |
+| pogivehi | oven mitt |
+| xakopabe | flagpole |
 | lafo | rubber band, elastic |
 | vusoki | container |
 | vasiki | tableware, crockery |
@@ -6697,7 +6697,7 @@
 | kupe | diagram |
 | kupi | chart, graph |
 | kapuvi | to apply for, to request formally |
-| kapo pa deba | world map |
+| debakapo | world map |
 
 ## Particle, action
 
@@ -6932,9 +6932,9 @@
 | nopu | alms |
 | nopavi | to retire |
 | nopabi | retired, retiree |
-| napi pa tune | monthly fee, tuition |
-| kopi pa napi | payment slip |
-| napi pa xivi | shipping cost, freight |
+| tunename | monthly fee, tuition |
+| namekopi | payment slip |
+| vadename | shipping cost, freight |
 | kepi pa naye | debit card |
 | napihi | bank check, cheque |
 
@@ -7109,19 +7109,19 @@
 | betasi | diaper |
 | bihosi | pacifier |
 | biyasi | baby bottle |
-| prebe pa bedu | toothbrush |
-| pemo pa bedu | toothpaste |
-| pabu pa bihe | cotton swab |
-| volu pa bedu | dental floss |
+| beduvavo | toothbrush |
+| bedupovi | toothpaste |
+| bihepabe | cotton swab |
+| beduvolu | dental floss |
 | prubavi | to massage |
-| vido pa beta | baby stroller, stroller |
+| betavido | baby stroller, stroller |
 | beyasi | sanitary pad |
 | vehi pa liri | condom |
 | buyepilosi | deodorant |
-| probe pa dure | sunscreen |
-| vule pa bigu | nail clipper, nail clippers |
+| durepovi | sunscreen |
+| boxuvaso | nail clipper, nail clippers |
 | voyi | tweezers |
-| viki pa baxu | electric shaver, shaver |
+| befivosu | electric shaver, shaver |
 
 ## Philosophy
 
@@ -7182,8 +7182,8 @@
 | suto | electrical resistance |
 | sutu | insulator |
 | satavi | to accelerate a body |
-| sigi pa dure | solar energy, solar power |
-| sigi pa tilo | wind power, wind energy |
+| dureviko | solar energy, solar power |
+| tiloviko | wind power, wind energy |
 
 ## Pieces and heaps
 
@@ -7308,7 +7308,7 @@
 | meluvi | to colonize |
 | malubi | dictator |
 | mulibi | activist, protester |
-| muli pa devi | protest march |
+| devimabo | protest march |
 
 ## Portions
 
@@ -7565,7 +7565,7 @@
 | dehabi | minister |
 | dipi | grocery store |
 | laxudi | casino |
-| depi pa kahe | bookstore |
+| kahedepi | bookstore |
 
 ## Publishing
 
@@ -7601,7 +7601,7 @@
 | kigibi | narrator |
 | kahibi | poet |
 | uriha koha | fake news |
-| laho pa koha | press conference |
+| kohahike | press conference |
 
 ## Quality
 
@@ -7768,8 +7768,8 @@
 | pasodave | railway, railroad |
 | pasudi | railway track |
 | bovibi | pedestrian |
-| kuhi pa xiva | traffic light |
-| xake pa bovi | crosswalk |
+| devizare | traffic light |
+| bisesase | crosswalk |
 | davedu | road shoulder |
 | opedi | roundabout |
 | debodi | intersection, crossroads |
@@ -7938,7 +7938,7 @@
 | dakova | school dropout |
 | botudako | kindergarten, preschool |
 | daku | daycare |
-| dakohivi | to enroll |
+| dakoplasi | to enroll |
 | dakoba | senior student, senpai |
 | dakobu | junior student, freshman |
 | legevi | to graduate |
@@ -8100,7 +8100,7 @@
 | vunu | polka dots |
 | ve vuno | striped |
 | ve vuni | patterned |
-| geba pa peba | ball of yarn |
+| volugeba | ball of yarn |
 
 ## Shape
 
@@ -8241,7 +8241,7 @@
 | gogebi | pianist |
 | vezahi | siren |
 | kulesi | vinyl record, record album |
-| geru pa dabe | national anthem, anthem |
+| dabegeru | national anthem, anthem |
 
 ## Sound or reaction
 
@@ -8382,16 +8382,16 @@
 | gadevi | to ski |
 | verovi | to fence, fencing |
 | bazevi | to do acrobatics, acrobatics |
-| gubi pa baze | gymnastics |
-| ize pa nesu | weightlifting |
+| besugube | gymnastics |
+| nesugube | weightlifting |
 | veravi | to shoot a bow, archery |
-| afisusi pa gadu | surfboard |
+| duhepabe | surfboard |
 | irfesivi pi peli | ice skating |
-| guba pa aifu | relay race, relay |
+| vumegube | relay race, relay |
 | gubodi | treadmill |
 | bohuvi | to do push-ups, push-up |
 | bifevi | to do sit-ups, sit-up |
-| mayi pa besu | yoga |
+| lezagube | yoga |
 | basisi | knee pad |
 
 ## Sports venues
@@ -8404,7 +8404,7 @@
 | dago | gym |
 | dage | swimming pool |
 | lohedi | bleachers, grandstand |
-| sase pa ita | finish line |
+| itasase | finish line |
 | gipadi | boxing ring |
 
 ## Stage and style
@@ -8589,7 +8589,7 @@
 | bihihi | hiccup |
 | buyesu | wart |
 | eribo pa bosa | headache |
-| pano pa bexi | dandruff |
+| bexipano | dandruff |
 | uvina huko | hoarse voice, hoarse |
 | buyesi | callus |
 | buyesa | blister |
@@ -8844,7 +8844,7 @@
 | tete | pendulum |
 | tonesu | dew |
 | etoti | small hours, before dawn |
-| ita pa tano | weekend |
+| tanosodi | weekend |
 
 ## Time of events
 
@@ -8904,7 +8904,7 @@
 | gumu | spinning top |
 | gumisi | puppet |
 | gudu | yo-yo |
-| geba pa pide | glass marble |
+| pidegeba | glass marble |
 | gudo | playground slide |
 | gude | seesaw |
 | bovedi | trampoline |
@@ -8948,10 +8948,10 @@
 | bezusi | anchor |
 | afrisi | oar, paddle |
 | vaduvi | to row |
-| vile pa ire | sleeping bag |
+| irevile | sleeping bag |
 | vetuvi | to honk |
-| vodi pa vido | ferry |
-| vodu pa bise | scooter |
+| vidovodi | ferry |
+| bisevodu | scooter |
 | bezodi | runway |
 | volavi | to pack a suitcase, to pack |
 | usi vola | to unpack |
@@ -9099,16 +9099,16 @@
 | savi | visual art |
 | savo | engraving, print |
 | savu | collage |
-| prebe pa sevu | paintbrush |
-| suko pa sevu | canvas |
+| sevuvavo | paintbrush |
+| sevuvoni | canvas |
 | sevudi | easel |
-| befisi pa ibi | self-portrait |
-| seki pa ohihi | caricature |
-| savi pa pavu | mosaic |
+| ibiseki | self-portrait |
+| ohihiseki | caricature |
+| pudoseki | mosaic |
 | dihohi | graffiti |
-| sevu pa pilo | watercolor |
-| pevo pa pule | oil paint |
-| kopi pa onevi | origami |
+| pilosevu | watercolor |
+| pulepriko | oil paint |
+| kopigido | origami |
 
 ## Voices and notes
 
@@ -9304,7 +9304,7 @@
 | payeri | oyster |
 | prode | tuna |
 | pregeri | leopard |
-| basasari | rhinoceros |
+| bopaproda | rhinoceros |
 | ireri | koala |
 | bosiri | panda |
 | proga | gorilla |
@@ -9342,7 +9342,7 @@
 | bebira | tapir |
 | prugira | walrus |
 | vovari | woodpecker |
-| basuseri | toucan |
+| baseprado | toucan |
 | sufari | flamingo |
 | bumeri | heron |
 | betari | stork |
@@ -9463,13 +9463,13 @@
 | lafu | paper clip |
 | kinivi | to scan |
 | kofosi | rubber stamp |
-| kofosivi | to stamp |
+| kopiplufri | to stamp |
 | sekivu | to scribble, scribble |
 | sasevi | to underline |
 | vivesu | thumbtack |
-| kihi pa povi | crayon |
-| kiho pa priko | colored pencil |
-| kuke pa zare | highlighter |
+| povikuke | crayon |
+| prikokuke | colored pencil |
+| zarekuke | highlighter |
 
 ## Making it so
 

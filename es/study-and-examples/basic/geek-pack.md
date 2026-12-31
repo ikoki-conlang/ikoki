@@ -67,7 +67,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *kobe* | episodio |
 | *koba* | temporada (de serie) |
 | *kebihi* | doblaje, voz de personaje |
-| *gori pa soku* | banda sonora |
+| *sokugori* | banda sonora |
 | *kobihi* | spoiler |
 | *luha* | otaku |
 | *luhe* | geek, nerd |
@@ -79,7 +79,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *sivu* | meme |
 | *luhadi* | convención de fans, evento de anime |
 | *lohisi* | producto de fan |
-| *bexi pa siva* | peluca |
+| *vonibexi* | peluca |
 | *amizu kebi* | waifu, husbando, personaje favorito |
 | *ehehe* | jaja |
 | *prifisa* | ramen |
@@ -89,9 +89,9 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 
 | ikoki | Español |
 |---|---|
-| *gime pa kebi* | juego de rol, RPG |
-| *veme pa gime* | director de juego, máster |
-| *kuso pa kebi* | hoja de personaje |
+| *kezigime* | juego de rol, RPG |
+| *gimevoma* | director de juego, máster |
+| *gimekopi* | hoja de personaje |
 | *vomu* | grupo de aventura |
 | *vumeda* | gremio (de aventureros) |
 | *viri* | guerrero, guerrera |
@@ -192,8 +192,8 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *kunobi* | cíborg |
 | *vaza* | nave espacial |
 | *zada* | galaxia |
-| *bito pa zada* | alienígena, extraterrestre |
-| *vade pa tine* | viaje en el tiempo |
+| *zedibito* | alienígena, extraterrestre |
+| *tinevade* | viaje en el tiempo |
 | *deba* | mundo |
 | *dara* | universo |
 | *komi* | imaginación |

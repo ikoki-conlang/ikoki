@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 ## Overview
 
@@ -78,7 +78,6 @@ The older series are still two or more words, and little by little they become a
 - **days**: *tano uno* Monday, *tano uni* Tuesday, *tano une* Wednesday
 - **months**: *tune uno* January, *tune uni* February
 - **trees, from the fruit**: *prene dire* apple tree, *prina dire* banana tree
-- **doctors, from the organ**: *beri pa bosi* ophthalmologist, *beri pa bade* cardiologist
 - **groups of animals**: *vo prude* school of fish, *vo preta* swarm
 
 ## Creating a word

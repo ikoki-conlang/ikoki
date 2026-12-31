@@ -56,7 +56,7 @@
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 |
 | Vepa to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 |
 | Ti, bi gi pi prexa. | 今、彼は集中治療室にいます。 |
-| Vapi isivi move pa beya, la segi. | 看護師が血圧と体温を測ります。 |
+| Vapi isivi beyanesu, la segi. | 看護師が血圧と体温を測ります。 |
 | Berebi ite gi usiga, lo bi eti eko. | 患者はまだ弱っていますが、もう話せます。 |
 | Li nas eda afimu, bi irka prexu pi tano uno. | すべてうまくいけば、月曜日に退院します。 |
 | Pruro hu gi beka: praka hu iro boro. | 細菌はウイルスではありません：抗生物質はインフルエンザを治しません。 |
@@ -126,7 +126,7 @@
 | Kli, provo evi priva. | 突然変異は、ときどき種を助けます。 |
 | Pi ne tonu, priva aro. | 長い年月をかけて、種は進化します。 |
 
-## 科学的方法 · Meki Pa Keyi
+## 科学的方法 · Keyidave
 
 | ikoki | 日本語 |
 |---|---|
@@ -150,7 +150,7 @@
 | Nema eyi: da to gi nolu. | 価格が戻ります：だましのブレイクアウトでした。 |
 | Nitu usa nati. | 損切りで取引が閉じます。 |
 | Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 |
-| Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 |
+| Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 |
 
 ## 和声 · Gofi
 

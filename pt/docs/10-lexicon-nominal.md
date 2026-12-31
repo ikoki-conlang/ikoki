@@ -2,7 +2,7 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · Português · [Español](../../es/docs/10-lexicon-nominal.md) · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 ## Visão geral
 
@@ -78,7 +78,6 @@ As séries antigas ainda são duas ou mais palavras, e aos poucos viram uma só:
 - **dias**: *tano uno* segunda-feira, *tano uni* terça-feira, *tano une* quarta-feira
 - **meses**: *tune uno* janeiro, *tune uni* fevereiro
 - **árvores, pela fruta**: *prene dire* macieira, *prina dire* bananeira
-- **médicos, pelo órgão**: *beri pa bosi* oftalmologista, *beri pa bade* cardiologista
 - **grupos de animais**: *vo prude* cardume, *vo preta* enxame
 
 ## Criar uma palavra

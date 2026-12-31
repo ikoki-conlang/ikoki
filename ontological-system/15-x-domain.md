@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -53,6 +53,8 @@ Side and knowledge.
 | **A** |  | *xake* banner, stripe | *xaki* poster | *xako* flag | *xaku* sticker |
 | **E** |  |  |  | *xeko* badge |  |
 | **I** |  |  | *xiki* issue, question |  |  |
+
+**Longer words:** *xakopabe* flagpole.
 
 ## X-V: Movement and wheels
 

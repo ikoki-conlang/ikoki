@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ _バージョン0.057a_
 | **O** | *moba* 支配者、王 | *mobe* 同盟 | *mobi* 協会、組合 | *mobo* 労働組合 |  |
 | **U** |  |  | *mubi* 参加 | *mubo* 投票 | *mubu* 市民 |
 
-**もっと長い単語：** *mabuvi* 選出する、*mebuvi* 代表する、*mibevi* 統治する、*mubodu* 投票箱、*mubovi* 投票する。
+**もっと長い単語：** *mabohamo* 陪審裁判、*mabokeyi* 社会学、*mabuvi* 選出する、*mebuvi* 代表する、*mibevi* 統治する、*mobagimebi* チェスをする人、棋士、*mubodu* 投票箱、*mubovi* 投票する。
 
 ## M-M：考え方
 

@@ -56,7 +56,7 @@
 | Bi to kre prara. | Él tuvo un infarto. |
 | Vepa to buruvi bim bade, ete una tona. | El cirujano le operó el corazón, durante cuatro horas. |
 | Ti, bi gi pi prexa. | Ahora, él está en terapia intensiva. |
-| Vapi isivi move pa beya, la segi. | El enfermero mide la presión arterial, y la temperatura. |
+| Vapi isivi beyanesu, la segi. | El enfermero mide la presión arterial, y la temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | El paciente todavía está débil, pero ya habla. |
 | Li nas eda afimu, bi irka prexu pi tano uno. | Si todo sale bien, él recibe el alta el lunes. |
 | Pruro hu gi beka: praka hu iro boro. | Una bacteria no es un virus: el antibiótico no cura la gripe. |
@@ -126,7 +126,7 @@
 | Kli, provo evi priva. | A veces, la mutación ayuda a la especie. |
 | Pi ne tonu, priva aro. | En muchos años, la especie evoluciona. |
 
-## El método científico · Meki Pa Keyi
+## El método científico · Keyidave
 
 | ikoki | Español |
 |---|---|
@@ -150,7 +150,7 @@
 | Nema eyi: da to gi nolu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
 | Ba udi uno nihi, ale kire. | Pierdo el uno por ciento, según el plan. |
-| Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
+| Ba iko da pi dopukahe, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
 
 ## Armonía · Gofi
 

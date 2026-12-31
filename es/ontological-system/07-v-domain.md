@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Hacer y materia.
 | **O** | *vopa* arquitecto | *vope* albañil | *vopi* carpintero | *vopo* mecánico | *vopu* pintor |
 | **U** | *vupa* hacendado | *vupe* soldado | *vupi* pastor (de ovejas) | *vupo* cazador | *vupu* limpiador, personal de limpieza |
 
-**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vipahi* ingeniería, *vipevi* ejercer la abogacía, *vopahi* arquitectura, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupovi* cazar.
+**Palabras más largas:** *vapivi* cuidar enfermos, enfermería, *vepikopi* denuncia policial, *vipahi* ingeniería, *vipevi* ejercer la abogacía, *vopahi* arquitectura, *vopeba* maestro de obras, *vopohi* mecánica, *vupeba* veterano, *vupovi* cazar.
 
 ## V-T: Partes del auto
 
@@ -60,7 +60,7 @@ Hacer y tiempo.
 | **O** | *vota* motor | *vote* biela |  | *voto* cilindro | *votu* cigüeñal |
 | **U** | *vuta* escape (del auto) |  | *vuti* refrigeración del motor |  | *vutu* radiador |
 
-**Palabras más largas:** *vatesu* limpiaparabrisas, *vetasa* reflector (la luz), foco, *vetuvi* tocar la bocina, *vitevi* cambiar de marcha.
+**Palabras más largas:** *vatesu* limpiaparabrisas, *vetasa* reflector (la luz), foco, *vetuvi* tocar la bocina, *vitevi* cambiar de marcha, *votavaso* motosierra.
 
 ## V-K: Aparatos eléctricos
 
@@ -74,7 +74,7 @@ Hacer y conocimiento.
 | **O** | *voka* antena | *voke* pescador | *voki* televisión | *voko* cámara (de fotos) | *voku* micrófono |
 | **U** | *vuka* impresora | *vuke* monitor | *vuki* periférico | *vuko* altavoz, parlante | *vuku* audífonos |
 
-**Palabras más largas:** *vakusi* batido, licuado, *vakuso* exprimidor, *vekobi* electricista, *vikesi* cargador, *vikori* anguila, *vikosu* fusible, *vikusi* clavija, *vokisu* control remoto, mando a distancia, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
+**Palabras más largas:** *vakusi* batido, licuado, *vakuso* exprimidor, *vekobi* electricista, *vikesi* cargador, *vikodosa* escalera mecánica, *vikori* anguila, *vikosu* fusible, *vikusi* clavija, *vokisu* control remoto, mando a distancia, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
 
 ## V-B: Prendas
 
@@ -88,7 +88,7 @@ Hacer y persona.
 | **O** | *voba* vestido | *vobe* falda | *vobi* pantalón | *vobo* pantalón corto, short | *vobu* ropa interior |
 | **U** | *vuba* bota | *vube* zapatilla deportiva, tenis (calzado) | *vubi* sandalia, chancleta | *vubo* sombrero | *vubu* media, calcetín |
 
-**Palabras más largas:** *vabevi* coronar, *vebubi* zapatero, *vebuvi* calzar, *vibedu* probador.
+**Palabras más largas:** *vabevi* coronar, *vebubi* zapatero, *vebuvi* calzar, *vibedu* probador, *vibevuso* cesto de ropa.
 
 ## V-M: Trabajo
 
@@ -102,7 +102,7 @@ Hacer y sentimiento.
 | **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla | *vomu* grupo de aventura |
 | **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio | *vumo* práctica | *vumu* aprendizaje |
 
-**Palabras más largas:** *vimevi* planear, planificar, *vimivi* servir, *vumeda* gremio (de aventureros).
+**Palabras más largas:** *vimevi* planear, planificar, *vimivi* servir, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
 
 ## V-G: Militar
 
@@ -130,7 +130,7 @@ Hacer y hacer.
 | **O** | *vova* martillo | *vove* tornillo | *vovi* rosca | *vovo* tuerca | *vovu* encaje de piezas |
 | **U** | *vuva* plomada |  | *vuvi* escuadra |  | *vuvu* nivel de burbuja |
 
-**Palabras más largas:** *vaveru* serrucho, *vavevi* serruchar, aserrar, *vavodi* galpón, depósito, *vavodu* caja de herramientas, *vavora* formón, *vavore* alicate, pinza, *vavoro* cepillo de carpintero, *vavure* llave inglesa, *viveri* erizo, *viveru* erizo de mar, *vivese* grapa, *vivesi* engrapadora, grapadora, *vivesu* chincheta, *vivevi* clavar, *vivuru* atornillador eléctrico, *vovara* mazo, almádena, *vovari* pájaro carpintero, *vovavi* martillar, *vovevi* atornillar, *vovura* soldadura, *vovurabi* soldador, *vovuravi* soldar, *vovuvi* encajar.
+**Palabras más largas:** *vaveru* serrucho, *vavevi* serruchar, aserrar, *vavodi* galpón, depósito, *vavodu* caja de herramientas, *vavora* formón, *vavore* alicate, pinza, *vavoro* cepillo de carpintero, *vavure* llave inglesa, *viveri* erizo, *viveru* erizo de mar, *vivese* grapa, *vivesi* engrapadora, grapadora, *vivesu* chincheta, *vivevi* clavar, *vivuru* atornillador eléctrico, *vovara* mazo, almádena, *vovari* pájaro carpintero, *vovavi* martillar, *vovevi* atornillar, *vovuvi* encajar.
 
 ## V-R: Labranza, lucha y peligro
 
@@ -158,7 +158,7 @@ Hacer y forma.
 | **O** | *vosa* tazón |  | *vosi* plato | *voso* palillos (para comer) | *vosu* máquina |
 | **U** |  | *vuse* cuchara | *vusi* tenedor | *vuso* caja | *vusu* palillo de dientes, mondadientes |
 
-**Palabras más largas:** *vasesa* barril, *vasiki* vajilla, *vasiri* tulipán, *vasisa* taza grande, *vasosi* cuchilla, hoja, *vasosu* navaja, cortaplumas, *vasusi* tapa, *vesasa* jarra, *visesa* escurridor, *visese* cernidor, *visesevi* cernir, *visesi* utensilio de cocina, *viseso* colador fino, *visesovi* colar, *visesu* olla a presión, *vosisa* lavaplatos, *vosise* fuente de servir, *vosisi* plato hondo, *vosudi* cuarto de máquinas, *vusesa* cucharón, *vusiki* cubiertos, *vusoki* recipiente, *vusosa* cajón de madera.
+**Palabras más largas:** *vasesa* barril, *vasiki* vajilla, *vasiri* tulipán, *vasisa* taza grande, *vasosi* cuchilla, hoja, *vasosu* navaja, cortaplumas, *vasusi* tapa, *vesasa* jarra, *visesa* escurridor, *visesi* utensilio de cocina, *visesu* olla a presión, *vosisa* lavaplatos, *vosise* fuente de servir, *vosisi* plato hondo, *vosudi* cuarto de máquinas, *vusesa* cucharón, *vusiki* cubiertos, *vusoki* recipiente, *vusosa* cajón de madera.
 
 ## V-F: Funciones
 
@@ -184,7 +184,7 @@ Hacer y habla.
 | **O** | *voha* sostén, brasier | *vohe* experiencia |  | *voho* calzoncillo | *vohu* calzón, bragas |
 | **U** | *vuha* traje de baño de una pieza | *vuhe* bikini | *vuhi* ropa de baño |  | *vuhu* bañador de hombre |
 
-**Palabras más largas:** *vahosi* corcho, *vahoso* bidón, garrafón, *vohevi* probar (algo nuevo), experimentar.
+**Palabras más largas:** *vahosi* corcho, *vahoso* bidón, garrafón, *vahovavo* sacacorchos, *vohevi* probar (algo nuevo), experimentar.
 
 ## V-N: Costura y tela
 
@@ -198,7 +198,7 @@ Hacer y cantidad.
 | **O** | *vona* escote | *vone* alfiler | *voni* tela, tejido |  | *vonu* dobladillo |
 | **U** | *vuna* ropa colorida, colorido | *vune* tela a cuadros | *vuni* estampado | *vuno* raya | *vunu* lunares (estampado) |
 
-**Palabras más largas:** *vanavi* bordar, *vanibi* costurera, *vanidu* puntada, *vanovi* remendar, *venovi* abotonar, *vonibi* momia, *vonida* campamento, *vonide* carpa, tienda de campaña, *vonidi* perchero, *vonisa* traje de hombre, *voniso* fieltro, *vonisu* retazo, *vonivi* vestir, *vunari* pavo real, *vunora* cebra, *vunoru* tejón.
+**Palabras más largas:** *vanavi* bordar, *vanibi* costurera, *vanidu* puntada, *vanovi* remendar, *venovi* abotonar, *vonibexi* peluca, *vonibi* momia, *vonida* campamento, *vonide* carpa, tienda de campaña, *vonidi* perchero, *vonisa* traje de hombre, *voniso* fieltro, *vonisu* retazo, *vonivi* vestir, *vunari* pavo real, *vunora* cebra, *vunoru* tejón.
 
 ## V-D: Viaje
 
@@ -212,7 +212,7 @@ Hacer y lugar.
 | **O** | *voda* barco grande, buque | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto | *vudo* estación (de tren) | *vudu* parada (de autobús) |
 
-**Palabras más largas:** *vadevi* viajar, *vaduvi* remar, *vidodi* garaje, cochera, *vidova* automovilismo, *vodavi* navegar, *vodisi* vela (de barco).
+**Palabras más largas:** *vadename* flete, gastos de envío, *vadevi* viajar, *vaduvi* remar, *vidodi* garaje, cochera, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodavi* navegar, *vodipabe* mástil, *vodisi* vela (de barco).
 
 ## V-L: Hilos, joyas y bolsos
 
@@ -226,7 +226,7 @@ Hacer y vínculos.
 | **O** | *vola* maleta | *vole* mochila | *voli* saco, costal | *volo* estuche | *volu* hilo, alambre |
 | **U** | *vula* máquina de coser | *vule* tijera | *vuli* dedal | *vulo* anillo | *vulu* monedero |
 
-**Palabras más largas:** *valari* mula, *velava* enlazar, *velibi* joyero, *veliri* granada (la fruta), *vilasu* colgante, *vileri* pelícano, *volavi* hacer la maleta, empacar, *voluvi* coser.
+**Palabras más largas:** *valari* mula, *valebera* acupuntura, *velava* enlazar, *velibi* joyero, *veliri* granada (la fruta), *vilasu* colgante, *vileri* pelícano, *volavi* hacer la maleta, empacar, *volugeba* ovillo de lana, *voluvi* coser.
 
 ## V-X: Prendas y tejido
 

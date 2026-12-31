@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ Materia y sentimiento.
 | **A** | *pama* plástico |  |  |  |  |
 | **E** | *pema* goma, caucho, goma de borrar |  | *pemi* plastilina | *pemo* gel | *pemu* espuma |
 
-**Palabras más largas:** *pemisi* yeso.
+**Palabras más largas:** *pemabedu* dentadura postiza, *pemisi* yeso.
 
 ## P-G: Fuego
 
@@ -98,7 +98,7 @@ Materia y ritmo.
 | **O** |  |  | *pogi* fuego |  |  |
 | **U** | *puga* fogata | *puge* llama (del fuego) |  | *pugo* brasa | *pugu* chispa |
 
-**Palabras más largas:** *pogihi* fuegos artificiales, *pogiri* fénix, *pogiva* lava, *pogivadi* volcán, *pogivi* quemar, *pugesu* encendedor.
+**Palabras más largas:** *pogihi* fuegos artificiales, *pogipodu* volcán, *pogiri* fénix, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar, *pugesu* encendedor.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -110,7 +110,7 @@ Materia y hacer.
 | **E** |  | *peve* resina | *pevi* pegamento | *pevo* pintura (material), tinta | *pevu* barniz |
 | **O** |  |  | *povi* cera |  |  |
 
-**Palabras más largas:** *pavisi* porcelana, *pevivi* pegar con pegamento, *pevori* calamar.
+**Palabras más largas:** *pavisi* porcelana, *pevivi* pegar con pegamento, *pevori* calamar, *povikuke* crayón, crayola.
 
 ## P-S: Metales
 
@@ -122,7 +122,7 @@ Materia y forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* oro |
 
-**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía).
+**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía).
 
 ## P-F: Limpieza
 
@@ -149,7 +149,7 @@ Materia y cantidad.
 | **E** |  |  |  | *peno* migaja |  |
 | **O** | *pona* montón grande | *pone* montón | *poni* pila (de cosas) | *pono* montoncito | *ponu* puñado |
 
-**Palabras más largas:** *panosi* cemento, *ponivi* apilar, amontonar, *ponuvi* arrugar papel.
+**Palabras más largas:** *panokena* cernidor, *panokenavi* cernir, *panosi* cemento, *ponivi* apilar, amontonar, *ponuvi* arrugar papel.
 
 ## P-D: Piedra y tierra
 
@@ -163,7 +163,7 @@ Materia y lugar.
 | **O** |  |  |  |  | *podu* montaña |
 | **U** |  |  |  | *pudo* piedra |  |
 
-**Palabras más largas:** *pedivi* cavar, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo.
+**Palabras más largas:** *pedivi* cavar, *pidegeba* canica, bolita, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudoseki* mosaico.
 
 ## P-L: Agua, aceite y hielo
 
@@ -177,7 +177,7 @@ Materia y vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** |  | *pule* aceite |  |  |  |
 
-**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *pilevi* enjuagar, *pilobi* plomero, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilorevi* derramarse, filtrarse, *pilovi* ondular, *piluvi* salpicar, *polosi* embudo.
+**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *pilevi* enjuagar, *pilobi* plomero, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *piluvi* salpicar, *polosi* embudo, *pulepriko* pintura al óleo.
 
 ## P-X: Posición en la disputa
 
@@ -197,7 +197,7 @@ Materia y profundidad.
 | **A** | *paya* diamante | *paye* perla | *payi* cristal | *payo* marfil | *payu* mármol |
 | **U** |  |  |  | *puyo* arena |  |
 
-**Palabras más largas:** *payeri* ostra, *payeru* mejillón, *payiri* ámbar, *payuda* arrecife, *payuri* coral (marino), *puyoda* duna.
+**Palabras más largas:** *payeri* ostra, *payeru* mejillón, *payiri* ámbar, *payuda* arrecife, *payuri* coral (marino), *puyoda* duna, *puyotate* reloj de arena.
 
 ## P-Z: Aire y humo
 

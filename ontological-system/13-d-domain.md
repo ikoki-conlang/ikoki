@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Place and matter.
 | **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* market, fair |
 | **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapusi* stand, *dipebi* baker, *dipubi* butcher, *dopusi* establishment, *dupabi* pastry chef, *dupebi* manufacturer, maker.
+**Longer words:** *dapusi* stand, *dipebi* baker, *dipubi* butcher, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopusi* establishment, *dupabi* pastry chef, *dupebi* manufacturer, maker.
 
 ## D-K: School: the places
 
@@ -75,7 +75,7 @@ Place and knowledge.
 | **A** | *daka* university | *dake* college |  | *dako* school | *daku* daycare |
 | **I** | *dika* campus | *dike* auditorium | *diki* laboratory | *diko* studio | *diku* booth, cabin |
 
-**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobu* junior student, freshman, *dakohi* enrollment, *dakohivi* to enroll, *dakova* school dropout.
+**Longer words:** *dakaba* rector, *dakahi* college entrance exam, *dakoba* senior student, senpai, *dakobu* junior student, freshman, *dakohi* enrollment, *dakoplasi* to enroll, *dakova* school dropout.
 
 ## D-B: City and territory
 
@@ -89,7 +89,7 @@ Place and person.
 | **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
 | **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *debodi* intersection, crossroads, *dibudu* slum, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabegeru* national anthem, anthem, *debaboru* global warming, *debakapo* world map, *debodi* intersection, crossroads, *dibudu* slum, *dobidave* avenue, *dobidu* outskirts, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -103,7 +103,7 @@ Place and feeling.
 | **O** | *doma* hall, main room |  | *domi* castle |  |  |
 | **U** |  |  |  | *dumo* room, bedroom |  |
 
-**Longer words:** *damosi* condominium, *dimesi* toilet bowl.
+**Longer words:** *damosi* condominium, *dimekopi* toilet paper, *dimesi* toilet bowl.
 
 ## D-G: Sports venues
 
@@ -138,7 +138,7 @@ Place and making.
 | **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
 | **O** |  |  |  |  | *dovu* bridge |
 
-**Longer words:** *davedu* road shoulder, *divuvi* to block.
+**Longer words:** *davedu* road shoulder, *devimabo* protest march, *devizare* traffic light, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -152,7 +152,7 @@ Place and life.
 | **O** | *dora* sky |  | *dori* leaf |  |  |
 | **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direri* orchid, *direvavo* ax, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dureri* St. John's wort, *dureru* chamomile, *durori* trout.
+**Longer words:** *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirihi* landscape, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -166,7 +166,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disopabe* beam, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *disasa* skyscraper, *disobi* butler, *disoname* mortgage, *disopabe* beam, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dusesa* bunk bed.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -180,7 +180,7 @@ Place and speech.
 | **O** |  | *dohe* notary's office |  |  |  |
 | **U** | *duha* bank | *duhe* sea |  |  | *duhu* counter, ticket window |
 
-**Longer words:** *dehabi* minister, *dehisi* institute, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy.
+**Longer words:** *dehabi* minister, *dehisi* institute, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhepabe* surfboard, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise.
 
 ## D-N: Completeness
 
@@ -228,7 +228,7 @@ Place and side.
 | **O** | *doxa* silo | *doxe* barn |  |  |  |
 | **U** |  |  |  | *duxo* lake |  |
 
-**Longer words:** *daxabi* gaucho.
+**Longer words:** *daxabi* gaucho, *duxoboru* malaria.
 
 ## D-Y: Disasters
 

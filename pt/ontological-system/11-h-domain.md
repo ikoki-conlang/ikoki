@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Fala e conhecimento.
 | **O** | *hoka* oratória |  | *hoki* linguagem | *hoko* sotaque | *hoku* gíria |
 | **U** |  |  | *huki* resposta | *huko* voz |  |
 
-**Palavras maiores:** *hekivi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukosa* megafone.
+**Palavras maiores:** *hekivi* dialogar, *hikehi* enquete, pesquisa de opinião, *hikevi* interrogar, *hikuku* ronronar, *hukobi* dublador, dubladora, *hukokiso* mensagem de voz, correio de voz, *hukonuso* coro (de vozes), *hukosa* megafone.
 
 ## H-B: Quem fala no tribunal
 
@@ -86,7 +86,7 @@ Fala e sentimento.
 | **O** | *homa* prisão | *home* multa | *homi* acusar |  | *homu* acusador |
 | **U** | *huma* tortura | *hume* castigo |  |  |  |
 
-**Palavras maiores:** *hemavi* absolver, *himivi* julgar, *homadu* gaiola, *homasi* algemas, *homasu* coleira, *homavi* prender, na prisão, *humevi* castigar, punir.
+**Palavras maiores:** *hamoheri* segredo de justiça, *hemavi* absolver, *himivi* julgar, *homadu* gaiola, *homasi* algemas, *homasu* coleira, *homavi* prender, na prisão, *humevi* castigar, punir.
 
 ## H-G: Ramos do direito
 
@@ -194,7 +194,7 @@ Fala e lado.
 | **O** | *hoxa* criminoso |  | *hoxi* crime | *hoxo* testemunha | *hoxu* vítima |
 | **U** | *huxa* organização criminosa | *huxe* ladrão | *huxi* quadrilha |  | *huxu* cúmplice |
 
-**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexabi* sequestrador, *hexabu* refém, *hexavi* sequestrar, *hexevi* roubar, *hixivi* suspeitar, *hoxovi* testemunhar.
+**Palavras maiores:** *haxebi* assassino, assassina, *haxevi* matar, *haxuvi* ameaçar, *hexabi* sequestrador, *hexabu* refém, *hexavi* sequestrar, *hexevi* roubar, *hixivi* suspeitar, *hoxibamo* código penal, *hoxovi* testemunhar.
 
 ## H-Y: O caso
 

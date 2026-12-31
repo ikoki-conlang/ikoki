@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -54,7 +54,7 @@ Life and time.
 | **O** | *prota* frog, toad | *prote* cockroach | *proti* snail | *proto* earthworm, worm | *protu* insect |
 | **U** | *pruta* beaver | *prute* squirrel |  | *pruto* butterfly |  |
 
-**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protaki* amphibian, *protiki* mollusk, *protutu* larva, *prutori* moth.
+**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protaki* amphibian, *protiki* mollusk, *protuboru* dengue, *protusepa* insecticide, *protutu* larva, *prutori* moth.
 
 ## R-K: The five senses
 
@@ -68,7 +68,7 @@ Life and knowledge.
 | **O** |  |  | *proki* shadow, shade |  |  |
 | **U** | *pruka* spicy | *pruke* salty | *pruki* flavor, taste | *pruko* sour | *pruku* bitter |
 
-**Longer words:** *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
+**Longer words:** *prakera* eucalyptus, *prakeri* opossum, skunk, *prekuhi* rhyme, *prekuku* echo, *prikokuke* colored pencil, *prikori* macaw, *prikovi* to paint (a surface), to color, *prukari* ginger, *prukivi* to taste, *prukuri* yerba mate, *prukusa* mate gourd, *prukusi* mate, *prukusu* mate straw.
 
 ## R-B: Hygiene and beauty
 
@@ -96,7 +96,7 @@ Life and feeling.
 | **O** | *proma* cachaça, sugarcane liquor | *prome* beer | *promi* soda, soft drink | *promo* juice | *promu* sugar |
 | **U** | *pruma* drug | *prume* alcohol | *prumi* addiction, vice | *prumo* cigarette |  |
 
-**Longer words:** *premesa* hamburger, *promasi* rum, *prumovi* to smoke.
+**Longer words:** *premesa* hamburger, *promasi* rum, *promuvuso* sugar bowl, *prumovi* to smoke.
 
 ## R-G: Wild animals
 
@@ -152,7 +152,7 @@ Life and form.
 | **O** | *prosa* stew | *prose* salad | *prosi* wine | *proso* sauce | *prosu* broth |
 | **U** |  | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibi* cook, *presidi* kitchen, *presidu* pantry, *presisu* animal feed, *presivi* to feed, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prosisi* vinegar, *prosivesa* wine glass, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -208,7 +208,7 @@ Life and place.
 | **O** | *proda* animal | *prode* tuna | *prodi* reptile | *prodo* turtle | *produ* lizard |
 | **U** | *pruda* shark | *prude* fish |  | *prudo* salmon | *prudu* sardine |
 
-**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodadi* zoo, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudedi* aquarium.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *preduki* bovine, *preduvi* to moo, *pridavi* to grill, *prodaberi* veterinarian, *prodadi* zoo, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prudebape* fin, *prudedi* aquarium.
 
 ## R-L: Plants
 

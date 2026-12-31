@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -226,7 +226,7 @@ Vínculos y altura.
 | **O** |  | *loze* magia, brujería | *lozi* bruja, brujo | *lozo* amuleto | *lozu* ancestro |
 | **U** |  |  | *luzi* luto, duelo | *luzo* dios, diosa | *luzu* fantasma |
 
-**Palabras más largas:** *lazebi* monje, *lazeda* monasterio, convento, *lazesa* catedral, *lazesu* capilla, *lazeti* misa, *lezavi* invocar, *lezisu* superstición, *lezoda* catacumba, *lezodi* cementerio, *lezosa* sarcófago, *lezosi* lápida, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzohi* mitología.
+**Palabras más largas:** *lazebi* monje, *lazeda* monasterio, convento, *lazesa* catedral, *lazesu* capilla, *lazeti* misa, *lezagube* yoga, *lezavi* invocar, *lezisu* superstición, *lezoda* catacumba, *lezodi* cementerio, *lezosa* sarcófago, *lezosi* lápida, *lezovi* enterrar, *lizibi* santo, santa, *lizidi* santuario, *lizisi* cruz, *lozehi* hechizo, encantamiento, *lozesi* poción, *lozesu* varita mágica, *lozevi* hechizar, *luzohi* mitología.
 
 ## L-F: Lo que sujeta
 

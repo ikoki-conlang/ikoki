@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -54,7 +54,7 @@ Vida e tempo.
 | **O** | *prota* sapo | *prote* barata | *proti* caracol, caramujo | *proto* minhoca | *protu* inseto |
 | **U** | *pruta* castor | *prute* esquilo |  | *pruto* borboleta |  |
 
-**Palavras maiores:** *pratira* tamanduá, *prativi* formigar, *pretasi* colmeia, *pretavi* zumbir, *pretiki* roedor, *pretivi* roer, *pritedi* teia, *priteki* aracnídeo, *protaki* anfíbio, *protiki* molusco, *protutu* larva, *prutori* mariposa.
+**Palavras maiores:** *pratira* tamanduá, *prativi* formigar, *pretasi* colmeia, *pretavi* zumbir, *pretiki* roedor, *pretivi* roer, *pritedi* teia, *priteki* aracnídeo, *protaki* anfíbio, *protiki* molusco, *protuboru* dengue, *protusepa* inseticida, *protutu* larva, *prutori* mariposa.
 
 ## R-K: Os cinco sentidos
 
@@ -68,7 +68,7 @@ Vida e conhecimento.
 | **O** |  |  | *proki* sombra |  |  |
 | **U** | *pruka* picante | *pruke* salgado | *pruki* sabor, paladar | *pruko* azedo | *pruku* amargo |
 
-**Palavras maiores:** *prakera* eucalipto, *prakeri* gambá, *prekuhi* rima, *prekuku* eco, *prikori* arara, *prikovi* pintar (uma superfície), colorir, *prukari* gengibre, *prukivi* provar, sentir o sabor, *prukuri* erva-mate, *prukusa* cuia, *prukusi* chimarrão, *prukusu* bomba de chimarrão.
+**Palavras maiores:** *prakera* eucalipto, *prakeri* gambá, *prekuhi* rima, *prekuku* eco, *prikokuke* lápis de cor, *prikori* arara, *prikovi* pintar (uma superfície), colorir, *prukari* gengibre, *prukivi* provar, sentir o sabor, *prukuri* erva-mate, *prukusa* cuia, *prukusi* chimarrão, *prukusu* bomba de chimarrão.
 
 ## R-B: Higiene e beleza
 
@@ -96,7 +96,7 @@ Vida e sentimento.
 | **O** | *proma* cachaça | *prome* cerveja | *promi* refrigerante | *promo* suco | *promu* açúcar |
 | **U** | *pruma* droga | *prume* álcool | *prumi* vício | *prumo* cigarro |  |
 
-**Palavras maiores:** *premesa* hambúrguer, *promasi* rum, *prumovi* fumar.
+**Palavras maiores:** *premesa* hambúrguer, *promasi* rum, *promuvuso* açucareiro, *prumovi* fumar.
 
 ## R-G: Bichos do mato
 
@@ -152,7 +152,7 @@ Vida e forma.
 | **O** | *prosa* ensopado | *prose* salada | *prosi* vinho, a bebida | *proso* molho | *prosu* caldo |
 | **U** |  | *pruse* leite | *prusi* bebida |  | *prusu* chá |
 
-**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidu* despensa, *presisu* ração, *presivi* alimentar, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prosisi* vinagre, *prusevi* ordenhar.
+**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidu* despensa, *presisu* ração, *presivi* alimentar, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusetoda* chantilly, *prusevi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -208,7 +208,7 @@ Vida e lugar.
 | **O** | *proda* animal, bicho | *prode* atum | *prodi* réptil | *prodo* tartaruga | *produ* lagarto |
 | **U** | *pruda* tubarão | *prude* peixe |  | *prudo* salmão | *prudu* sardinha |
 
-**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *preduki* bovino, *preduvi* mugir, *pridavi* grelhar, *prodadi* zoológico, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prudedi* aquário.
+**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *preduki* bovino, *preduvi* mugir, *pridavi* grelhar, *prodaberi* veterinário, *prodadi* zoológico, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prudebape* barbatana, *prudedi* aquário.
 
 ## R-L: Plantas
 

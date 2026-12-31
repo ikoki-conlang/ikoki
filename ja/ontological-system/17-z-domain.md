@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -79,7 +79,7 @@ _バージョン0.057a_
 | **I** |  |  | *ziri* 目に見える | *ziro* 隠れた |  |
 | **U** |  |  |  | *zuro* ろうそく |  |
 
-**もっと長い単語：** *zarere* ほたる、*zareru* 点滅する、ちらつく、*zareva* 光合成、*zarevi* 光る、輝く、*zerire* 電気スタンド、*zeriru* 懐中電灯。
+**もっと長い単語：** *zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zareva* 光合成、*zarevi* 光る、輝く、*zerire* 電気スタンド、*zeriru* 懐中電灯、*zurovolu* ろうそくの芯。
 
 ## Z-S：空間の軸
 
@@ -111,6 +111,8 @@ _バージョン0.057a_
 | **I** | *zida* 太陽系 |  |  | *zido* 惑星 | *zidu* 小惑星 |
 | **O** | *zoda* 夜明け、日の出 | *zode* 虹 | *zodi* 地平線、水平線 | *zodo* 衛星 | *zodu* 夕暮れ、日の入り |
 | **U** | *zuda* 日食、月食 |  |  |  | *zudu* ブラックホール |
+
+**もっと長い単語：** *zedibito* 宇宙人。
 
 ## Zのある反対語
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Tempo e quantidade.
 | **O** | *tona* hora | *tone* manhã | *toni* presente, o agora | *tono* século | *tonu* ano |
 | **U** |  | *tune* mês | *tuni* momento | *tuno* instante | *tunu* segundo |
 
-**Palavras maiores:** *tenira* dinossauro, *tonesu* orvalho.
+**Palavras maiores:** *tanosodi* fim de semana, *tenikeyi* arqueologia, *tenira* dinossauro, *tinevade* viagem no tempo, *tonesu* orvalho, *tunename* mensalidade.
 
 ## T-D: Clima e estações
 
@@ -150,7 +150,7 @@ Tempo e lugar.
 | **O** | *toda* nuvem | *tode* neblina |  | *todo* brisa | *todu* outono |
 | **U** | *tuda* nevasca |  |  | *tudo* neve |  |
 
-**Palavras maiores:** *tudova* avalanche.
+**Palavras maiores:** *tudogeba* bola de neve, *tudova* avalanche.
 
 ## T-L: Vento, chuva e raio
 
@@ -163,7 +163,7 @@ Tempo e vínculos.
 | **I** |  |  | *tili* trovão | *tilo* vento |  |
 | **O** |  |  | *toli* relâmpago, raio |  |  |
 
-**Palavras maiores:** *tilova* pá eólica.
+**Palavras maiores:** *teluvibe* capa de chuva, *tilova* pá eólica, *tiloviko* energia eólica.
 
 ## T-X: Futuro
 

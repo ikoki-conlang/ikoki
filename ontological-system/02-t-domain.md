@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.057a_
+_Version 0.058a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ Time and quantity.
 | **O** | *tona* hour | *tone* morning | *toni* present (time) | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment | *tuno* instant | *tunu* second |
 
-**Longer words:** *tenira* dinosaur, *tonesu* dew.
+**Longer words:** *tanosodi* weekend, *tenikeyi* archaeology, *tenira* dinosaur, *tinevade* time travel, *tonesu* dew, *tunename* monthly fee, tuition.
 
 ## T-D: Climate and seasons
 
@@ -150,7 +150,7 @@ Time and place.
 | **O** | *toda* cloud | *tode* fog, mist |  | *todo* breeze | *todu* autumn, fall |
 | **U** | *tuda* blizzard |  |  | *tudo* snow |  |
 
-**Longer words:** *tudova* avalanche.
+**Longer words:** *tudogeba* snowball, *tudova* avalanche.
 
 ## T-L: Wind, rain and lightning
 
@@ -163,7 +163,7 @@ Time and links.
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *tilova* wind turbine blade.
+**Longer words:** *teluvibe* raincoat, *tilova* wind turbine blade, *tiloviko* wind power, wind energy.
 
 ## T-X: The future
 

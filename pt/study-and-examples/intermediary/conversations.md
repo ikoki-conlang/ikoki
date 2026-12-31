@@ -44,7 +44,7 @@
 | Sa uni ote. Pi eto, da gi fe agisu. | Há dois dias. À noite, isso é mais forte. |
 | Uku buhi hu ine pilo? | Você bebe água suficiente? |
 | Hu. Ba kla ika. | Não. Eu sempre esqueço. |
-| Ukri da bure, une tihi pi na ote, su ita pa tano. | Tome este remédio, três vezes por dia, até o fim da semana. |
+| Ukri da bure, une tihi pi na ote, su tanosodi. | Tome este remédio, três vezes por dia, até o fim da semana. |
 | Uku da gi boro? | Isso é gripe? |
 | He. Uve, la eyi li boru hu izo. | Acho que sim. Descanse, e volte se a febre não descer. |
 
@@ -116,7 +116,7 @@
 
 | ikoki | Português |
 |---|---|
-| Visi pa asu gi ki? | Onde está o abridor? |
+| Asuvavo gi ki? | Onde está o abridor? |
 | Di gi pi dazu, po vusiki. | Está na gaveta, com os talheres. |
 | Te avu presasu po pranu. | Eu vou fazer panqueca com pêssego. |
 | Vasusi pa da vaho hu asu. | A tampa desta garrafa não abre. |
@@ -144,7 +144,7 @@
 | Uku dumo kre kena pe volu? | O quarto tem rede sem fio? |
 | Ha. Kenu gi pi kepi. | Sim. A senha está no cartão. |
 | Mi atrivi uno fe eto. | Eu quero reservar mais uma noite. |
-| Kopi pa dime to ita. | O papel higiênico acabou. |
+| Dimekopi to ita. | O papel higiênico acabou. |
 
 ## No aeroporto
 
@@ -173,7 +173,7 @@
 | ikoki | Português |
 |---|---|
 | Bavi, bosiri pri bavu prolo. | Olhe, o panda está comendo bambu. |
-| Pregeri gi fe abivu efe basasari. | O leopardo é mais rápido do que o rinoceronte. |
+| Pregeri gi fe abivu efe bopaproda. | O leopardo é mais rápido do que o rinoceronte. |
 | Ireri ire odixo ote. | O coala dorme o dia inteiro. |
 | Deruru bizi pi deru. | A lontra nada no rio. |
 | Proga gi agesu. | O gorila é muito forte. |
@@ -187,16 +187,16 @@
 | Gro, lo ba mi eda. | Um pouco, mas eu quero ir. |
 | Yapisi gi asixu. | A fila é longa. |
 | Pi eto, iri pogihi. | À noite tem fogos de artifício. |
-| Pi ita pa tano, abo to avu bavudi. | No fim de semana nós fizemos um piquenique. |
+| Pi tanosodi, abo to avu bavudi. | No fim de semana nós fizemos um piquenique. |
 
 ## Comprar roupa
 
 | ikoki | Português |
 |---|---|
-| Ba edi viba pa telu. | Eu procuro uma capa de chuva. |
+| Ba edi teluvibe. | Eu procuro uma capa de chuva. |
 | Da gi ve vuno, la do gi sofi. | Esta é listrada, e aquela é azul. |
 | Uku ba ma vohevi di? | Posso experimentar? |
-| Vexe pa dure gi unima. | Os óculos de sol são caros. |
+| Durepide gi unima. | Os óculos de sol são caros. |
 | Uku apli kepi pa nave? | O senhor aceita cartão de crédito? |
 | Ha. Uku mi vi ba kopivi di? | Sim. Quer que eu embrulhe? |
 
@@ -205,7 +205,7 @@
 | ikoki | Português |
 |---|---|
 | Vivesi gi ki? | Onde está o grampeador? |
-| Di gi zes doya pa iko pa be. | Está na sua escrivaninha. |
+| Di gi zes ikodoya pa be. | Está na sua escrivaninha. |
 | Emu kohosi la lafu. | Eu preciso de um envelope e de um clipe de papel. |
 | Kre eribo pa bosa. | Estou com dor de cabeça. |
 | Veyuvi desi ko be isa. | Tranque a porta quando você sair. |
@@ -214,9 +214,9 @@
 
 | ikoki | Português |
 |---|---|
-| Emo, depi pa kahe gi ki? | Com licença, onde fica a livraria? |
-| Eda su kuhi pa xiva, la ope xe. | Vá até o semáforo e vire à direita. |
-| Eda epo pi xake pa bovi. | Atravesse na faixa de pedestres. |
+| Emo, kahedepi gi ki? | Com licença, onde fica a livraria? |
+| Eda su devizare, la ope xe. | Vá até o semáforo e vire à direita. |
+| Eda epo pi bisesase. | Atravesse na faixa de pedestres. |
 | Dubudi gi yos dipi. | O estacionamento fica atrás da mercearia. |
 | Igli. Do disasa gi akiru. | Obrigado. Aquele arranha-céu é bonito. |
 
@@ -240,14 +240,14 @@
 | Be kre bedudu. | Você tem uma cárie. |
 | Uku te eribovi? | Vai doer? |
 | Hu. Bem base te gi pe misi. | Não. A sua boca vai ficar dormente. |
-| Kro volu pa bedu na ote. | Use fio dental todos os dias. |
+| Kro beduvolu na ote. | Use fio dental todos os dias. |
 
 ## Na oficina do carro
 
 | ikoki | Português |
 |---|---|
 | Vatesu hu gevovi. | O limpador de para-brisa não funciona. |
-| La soka pa vido gi oxido. | E o retrovisor está quebrado. |
+| La vidosoka gi oxido. | E o retrovisor está quebrado. |
 | Uku kre xuvo pa gebu? | Você tem um estepe? |
 | Ha, pi vatu, po izesu. | Sim, no porta-malas, com o macaco hidráulico. |
 | Vido te gi odino atizu. | O carro fica pronto amanhã. |
@@ -268,7 +268,7 @@
 | ikoki | Português |
 |---|---|
 | Lilabi gi akiru. | A noiva está linda. |
-| Lilabi to ika vulo pa lila! | O noivo esqueceu a aliança! |
+| Lilabi to ika kusevulo! | O noivo esqueceu a aliança! |
 | Abo te gamuvi po opesosi. | Vamos brindar com champanhe. |
 | Bo te vadevi pi lige pa lila. | Eles vão viajar na lua de mel. |
 | Bu to busoso. | Todos aplaudiram. |
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | A toupeira vive embaixo da terra. |
 | Prufo pa prufori gi usina. | O ovo de codorna é pequeno. |
 | Pi eto, prego to pregovi. | À noite, um lobo uivou. |
-| Vido pa buso gi alisu pa prinera. | O carrinho de mão está cheio de castanhas. |
+| Busovido gi alisu pa prinera. | O carrinho de mão está cheio de castanhas. |
 
 ## No parquinho
 
@@ -293,7 +293,7 @@
 | Ba mi gudi! | Eu quero o balanço! |
 | Bam gudu to uvi. | Meu ioiô quebrou. |
 | Mu boye. Kre primo. | Não chore. Eu tenho um pirulito. |
-| Abo gimo geba pa pide. | Nós jogamos bolinha de gude. |
+| Abo gimo pidegeba. | Nós jogamos bolinha de gude. |
 
 ## Profissões
 
@@ -311,7 +311,7 @@
 | ikoki | Português |
 |---|---|
 | Uku eti to volavi? | Você já fez a mala? |
-| Oro. Ine vaho pa aditu. | Quase. Falta a garrafa térmica. |
+| Oro. Ine adituvaho. | Quase. Falta a garrafa térmica. |
 | Ukri viye la vasosu. | Leve o binóculo e o canivete. |
 | Vasosu hu ma eda pi veda. | O canivete não pode ir no avião. |
 | Le ukri ufu viye. | Então leve só o binóculo. |
@@ -335,7 +335,7 @@
 | Agi pe igo. | Comece devagar. |
 | Oko bohuvi be avu na ote? | Quantas flexões você faz por dia? |
 | Duni. La ba glu bifevi. | Vinte. E eu odeio abdominal. |
-| Ba efo mayi pa besu. | Eu prefiro ioga. |
+| Ba efo lezagube. | Eu prefiro ioga. |
 | Be emu basisi. | Você precisa de uma joelheira. |
 
 ## No banco
@@ -345,7 +345,7 @@
 | Duhasi gi ki? | Onde fica o caixa eletrônico? |
 | Epe desi. | Ao lado da porta. |
 | Bam kepi pa naye hu gevovi. | Meu cartão de débito não funciona. |
-| Uku kre bem kepi pa kisi? | Você tem a carteira de identidade? |
+| Uku kre bem kohikopi? | Você tem a carteira de identidade? |
 | Ha. La ba mi nayehi. | Sim. Eu também quero o extrato bancário. |
 | Ada di gi. Kemu po uriha koha la koxo. | Aqui está. Cuidado com notícia falsa e com golpes. |
 
@@ -363,24 +363,24 @@
 
 | ikoki | Português |
 |---|---|
-| Hu aki bam kohi pa layi. | Eu não lembro o meu nome de usuário. |
-| Avu sike pa suko. | Faça uma captura de tela. |
+| Hu aki bam kenakohi. | Eu não lembro o meu nome de usuário. |
+| Avu sukosike. | Faça uma captura de tela. |
 | Usa de kaxesu. | Feche essa aba do navegador. |
 | Ba gle usiba kaxi. | Eu gosto do modo escuro. |
 | Vuka emu vukasu. | A impressora precisa de um cartucho. |
-| Uku abo te avu kalo pa saki? | Vamos fazer uma videochamada? |
+| Uku abo te avu sokukalo? | Vamos fazer uma videochamada? |
 
 ## Uma consulta
 
 | ikoki | Português |
 |---|---|
-| Kre erebo pa bosa na tano. | Eu tenho enxaqueca toda semana. |
-| Uku bure kre karu pa bure? | O remédio tem efeito colateral? |
+| Kre bosabeha na tano. | Eu tenho enxaqueca toda semana. |
+| Uku bure kre burebeha? | O remédio tem efeito colateral? |
 | Ha, di ilo etibo. | Sim, dá sono. |
-| Bem buya pa beya gi anizu. | O seu colesterol está alto. |
-| Bam bala kre bore pa guxi. | Minha avó tem artrite. |
-| Bi emu bere pa boyi. | Ela precisa de fisioterapia. |
-| Bam boli eti to kre boru pa boku. | Meu filho já teve catapora. |
+| Bem beyapule gi anizu. | O seu colesterol está alto. |
+| Bam bala kre bayobeha. | Minha avó tem artrite. |
+| Bi emu boyibera. | Ela precisa de fisioterapia. |
+| Bam boli eti to kre buyeboru. | Meu filho já teve catapora. |
 
 ## Na aula de música
 
@@ -391,7 +391,7 @@
 | Uku kre gonesu? | Você tem uma palheta? |
 | Geno kre ufu uno vela. | O berimbau tem uma corda só. |
 | Bam balo irko utifa kulesi. | Meu avô guarda um disco de vinil antigo. |
-| Bu behi geru pa dabe. | Todos cantam o hino nacional. |
+| Bu behi dabegeru. | Todos cantam o hino nacional. |
 
 ## No campeonato
 
@@ -402,7 +402,7 @@
 | Gimu noki duno. | O jogador número dez. |
 | Uku be gle gute? | Você gosta de hóquei? |
 | Ba fe gle guto la guso. | Eu gosto mais de sinuca e de dardos. |
-| Bi to eda epo sase pa ita! | Ela cruzou a linha de chegada! |
+| Bi to eda epo itasase! | Ela cruzou a linha de chegada! |
 
 ## Uma notícia triste
 
@@ -429,12 +429,12 @@
 
 | ikoki | Português |
 |---|---|
-| Uku napi pa xivi gi pe name? | O frete é grátis? |
+| Uku vadename gi pe name? | O frete é grátis? |
 | Hu, lo nimo kre aihihi. | Não, mas o produto tem garantia. |
 | Uku apli tra Bitikoini? | Você aceita bitcoin? |
-| Ufu kepi lu kopi pa napi. | Só cartão ou boleto. |
+| Ufu kepi lu namekopi. | Só cartão ou boleto. |
 | Vali to adi tizi. | A encomenda chegou hoje. |
-| Bri koni pa sase pi kasu pa nemi. | Veja o código de barras na nota fiscal. |
+| Bri sasekoni pi novakopi. | Veja o código de barras na nota fiscal. |
 
 ## No elevador
 

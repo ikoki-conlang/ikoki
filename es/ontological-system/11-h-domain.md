@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.057a_
+_Versión 0.058a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Habla y conocimiento.
 | **O** | *hoka* oratoria |  | *hoki* lenguaje | *hoko* acento (al hablar) | *hoku* jerga |
 | **U** |  |  | *huki* respuesta | *huko* voz |  |
 
-**Palabras más largas:** *hekivi* dialogar, *hikehi* encuesta (de opinión), *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukosa* megáfono.
+**Palabras más largas:** *hekivi* dialogar, *hikehi* encuesta (de opinión), *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukosa* megáfono.
 
 ## H-B: Quién habla en el tribunal
 
@@ -86,7 +86,7 @@ Habla y sentimiento.
 | **O** | *homa* prisión, cárcel | *home* multa | *homi* acusar |  | *homu* acusador |
 | **U** | *huma* tortura | *hume* castigo |  |  |  |
 
-**Palabras más largas:** *hemavi* absolver, *himivi* juzgar, *homadu* jaula, *homasi* esposas (de policía), *homasu* collar (de animal), *homavi* arrestar, encarcelar, *humevi* castigar.
+**Palabras más largas:** *hamoheri* secreto de sumario, *hemavi* absolver, *himivi* juzgar, *homadu* jaula, *homasi* esposas (de policía), *homasu* collar (de animal), *homavi* arrestar, encarcelar, *humevi* castigar.
 
 ## H-G: Ramas del derecho
 
@@ -194,7 +194,7 @@ Habla y lado.
 | **O** | *hoxa* criminal |  | *hoxi* crimen, delito | *hoxo* testigo | *hoxu* víctima |
 | **U** | *huxa* organización criminal | *huxe* ladrón | *huxi* pandilla, banda (de criminales) |  | *huxu* cómplice |
 
-**Palabras más largas:** *haxebi* asesino, asesina, *haxevi* matar, *haxuvi* amenazar, *hexabi* secuestrador, *hexabu* rehén, *hexavi* secuestrar, *hexevi* robar, *hixivi* sospechar, *hoxovi* atestiguar.
+**Palabras más largas:** *haxebi* asesino, asesina, *haxevi* matar, *haxuvi* amenazar, *hexabi* secuestrador, *hexabu* rehén, *hexavi* secuestrar, *hexevi* robar, *hixivi* sospechar, *hoxibamo* código penal, *hoxovi* atestiguar.
 
 ## H-Y: El caso
 

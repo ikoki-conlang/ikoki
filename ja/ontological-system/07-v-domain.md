@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.057a_
 | **O** | *vopa* 建築家 | *vope* れんが職人、建設作業員 | *vopi* 大工 | *vopo* 整備士 | *vopu* 塗装工、画家 |
 | **U** | *vupa* 農家 | *vupe* 兵士 | *vupi* 羊飼い | *vupo* 猟師 | *vupu* 清掃員 |
 
-**もっと長い単語：** *vapivi* 看護する、看護、*vipahi* 工学、*vipevi* 弁護士として働く、*vopahi* 建築（学）、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupovi* 狩りをする。
+**もっと長い単語：** *vapivi* 看護する、看護、*vepikopi* 被害届、*vipahi* 工学、*vipevi* 弁護士として働く、*vopahi* 建築（学）、*vopeba* 現場監督、*vopohi* 整備技術、*vupeba* 古参兵、ベテラン、*vupovi* 狩りをする。
 
 ## V-T：車の部品
 
@@ -60,7 +60,7 @@ _バージョン0.057a_
 | **O** | *vota* エンジン | *vote* コンロッド |  | *voto* シリンダー | *votu* クランクシャフト |
 | **U** | *vuta* 排気管 |  | *vuti* 冷却装置 |  | *vutu* ラジエーター |
 
-**もっと長い単語：** *vatesu* ワイパー、*vetasa* スポットライト、*vetuvi* クラクションを鳴らす、*vitevi* ギアを変える。
+**もっと長い単語：** *vatesu* ワイパー、*vetasa* スポットライト、*vetuvi* クラクションを鳴らす、*vitevi* ギアを変える、*votavaso* チェーンソー。
 
 ## V-K：電気製品
 
@@ -74,7 +74,7 @@ _バージョン0.057a_
 | **O** | *voka* アンテナ | *voke* 漁師 | *voki* テレビ | *voko* カメラ | *voku* マイク |
 | **U** | *vuka* プリンター | *vuke* モニター | *vuki* 周辺機器 | *vuko* スピーカー | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikesi* 充電器、*vikori* うなぎ、*vikosu* ヒューズ、*vikusi* 差し込みプラグ、*vokisu* リモコン、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
+**もっと長い単語：** *vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikesi* 充電器、*vikodosa* エスカレーター、*vikori* うなぎ、*vikosu* ヒューズ、*vikusi* 差し込みプラグ、*vokisu* リモコン、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
 
 ## V-B：服の種類
 
@@ -88,7 +88,7 @@ _バージョン0.057a_
 | **O** | *voba* ワンピース、ドレス | *vobe* スカート | *vobi* ズボン | *vobo* 短パン | *vobu* 下着 |
 | **U** | *vuba* ブーツ | *vube* スニーカー | *vubi* サンダル、スリッパ | *vubo* 帽子 | *vubu* 靴下 |
 
-**もっと長い単語：** *vabevi* 王冠を授ける、*vebubi* 靴職人、*vebuvi* 靴をはく、*vibedu* 試着室。
+**もっと長い単語：** *vabevi* 王冠を授ける、*vebubi* 靴職人、*vebuvi* 靴をはく、*vibedu* 試着室、*vibevuso* 洗濯かご。
 
 ## V-M：仕事
 
@@ -102,7 +102,7 @@ _バージョン0.057a_
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス | *vomu* パーティー（冒険の仲間） |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 | *vumo* 練習、実践 | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vimevi* 計画する、*vimivi* 給仕する、サービスする、*vumeda* ギルド。
+**もっと長い単語：** *vimevi* 計画する、*vimivi* 給仕する、サービスする、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 
@@ -130,7 +130,7 @@ _バージョン0.057a_
 | **O** | *vova* 金づち | *vove* ねじ | *vovi* ねじ山 | *vovo* ナット | *vovu* 継ぎ手、はめ込み |
 | **U** | *vuva* 下げ振り |  | *vuvi* 直角定規 |  | *vuvu* 水準器 |
 
-**もっと長い単語：** *vaveru* 手のこぎり、*vavevi* のこぎりで切る、*vavodi* 物置、倉庫、*vavodu* 道具箱、*vavora* ノミ（大工道具）、*vavore* ペンチ、*vavoro* かんな、*vavure* レンチ、スパナ、*viveri* ハリネズミ、*viveru* ウニ、*vivese* ホチキスの針、*vivesi* ホッチキス、*vivesu* 画びょう、*vivevi* くぎを打つ、*vivuru* 電動ドライバー、*vovara* 大ハンマー、*vovari* キツツキ、*vovavi* 金づちで打つ、*vovevi* ねじで締める、*vovura* 溶接、*vovurabi* 溶接工、*vovuravi* 溶接する、*vovuvi* はめ込む。
+**もっと長い単語：** *vaveru* 手のこぎり、*vavevi* のこぎりで切る、*vavodi* 物置、倉庫、*vavodu* 道具箱、*vavora* ノミ（大工道具）、*vavore* ペンチ、*vavoro* かんな、*vavure* レンチ、スパナ、*viveri* ハリネズミ、*viveru* ウニ、*vivese* ホチキスの針、*vivesi* ホッチキス、*vivesu* 画びょう、*vivevi* くぎを打つ、*vivuru* 電動ドライバー、*vovara* 大ハンマー、*vovari* キツツキ、*vovavi* 金づちで打つ、*vovevi* ねじで締める、*vovuvi* はめ込む。
 
 ## V-R：栽培・戦い・危険
 
@@ -158,7 +158,7 @@ _バージョン0.057a_
 | **O** | *vosa* どんぶり、鉢 |  | *vosi* 皿 | *voso* 箸 | *vosu* 機械 |
 | **U** |  | *vuse* スプーン | *vusi* フォーク | *vuso* 箱 | *vusu* つまようじ |
 
-**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*visesa* 水切りざる、*visese* ふるい、*visesevi* ふるいにかける、*visesi* 台所用品、*viseso* こし器、*visesovi* こす、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusesa* お玉、*vusiki* カトラリー、*vusoki* 入れ物、*vusosa* 木箱。
+**もっと長い単語：** *vasesa* 樽、*vasiki* 食器、*vasiri* チューリップ、*vasisa* マグカップ、*vasosi* 刃、*vasosu* ポケットナイフ、*vasusi* ふた、*vesasa* 水差し、*visesa* 水切りざる、*visesi* 台所用品、*visesu* 圧力鍋、*vosisa* 食洗機、*vosise* 大皿、*vosisi* 深皿、*vosudi* 機関室、*vusesa* お玉、*vusiki* カトラリー、*vusoki* 入れ物、*vusosa* 木箱。
 
 ## V-F：職務
 
@@ -184,7 +184,7 @@ _バージョン0.057a_
 | **O** | *voha* ブラジャー | *vohe* 経験 |  | *voho* 男性用下着 | *vohu* ショーツ（女性用下着） |
 | **U** | *vuha* ワンピース水着 | *vuhe* ビキニ | *vuhi* 水着 |  | *vuhu* 水泳パンツ |
 
-**もっと長い単語：** *vahosi* コルク栓、*vahoso* ポリタンク、*vohevi* 試してみる、体験する。
+**もっと長い単語：** *vahosi* コルク栓、*vahoso* ポリタンク、*vahovavo* コルク抜き、*vohevi* 試してみる、体験する。
 
 ## V-N：裁縫と布
 
@@ -198,7 +198,7 @@ _バージョン0.057a_
 | **O** | *vona* 襟ぐり | *vone* ピン | *voni* 布 |  | *vonu* すそ |
 | **U** | *vuna* 色鮮やかな | *vune* チェック柄 | *vuni* 模様、柄 | *vuno* しま模様 | *vunu* 水玉模様 |
 
-**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonisa* スーツ、背広、*voniso* フェルト、*vonisu* 端切れ、*vonivi* 着る、服を着せる、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
+**もっと長い単語：** *vanavi* 刺しゅうする、*vanibi* 仕立て屋、*vanidu* 縫い目、*vanovi* 継ぎを当てる、*venovi* ボタンをとめる、*vonibexi* かつら、*vonibi* ミイラ、*vonida* 野営地、キャンプ場、*vonide* テント、露店、*vonidi* 衣装ラック、*vonisa* スーツ、背広、*voniso* フェルト、*vonisu* 端切れ、*vonivi* 着る、服を着せる、*vunari* クジャク、*vunora* しまうま、*vunoru* アナグマ。
 
 ## V-D：旅行
 
@@ -212,7 +212,7 @@ _バージョン0.057a_
 | **O** | *voda* 船 | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート | *vudo* 駅 | *vudu* 停留所 |
 
-**もっと長い単語：** *vadevi* 旅行する、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidova* モータースポーツ、*vodavi* 航海する、*vodisi* 帆。
+**もっと長い単語：** *vadename* 送料、*vadevi* 旅行する、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodavi* 航海する、*vodipabe* マスト、帆柱、*vodisi* 帆。
 
 ## V-L：糸・宝石・かばん
 
@@ -226,7 +226,7 @@ _バージョン0.057a_
 | **O** | *vola* スーツケース | *vole* リュックサック | *voli* 袋 | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン | *vule* はさみ | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*vilasu* ペンダント、*vileri* ペリカン、*volavi* 荷造りする、*voluvi* 縫う。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*vilasu* ペンダント、*vileri* ペリカン、*volavi* 荷造りする、*volugeba* 毛糸玉、*voluvi* 縫う。
 
 ## V-X：衣装と織物
 

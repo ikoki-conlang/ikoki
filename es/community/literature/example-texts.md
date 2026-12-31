@@ -519,7 +519,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Dako te ge oviso su tano ono. | Las escuelas estarán cerradas hasta el viernes. |
 | Mibe pa debi to aiha kohovi presi, pilo la bure. | El gobierno del estado prometió enviar comida, agua y remedios. |
 | Ka mi evi ma uda vibe pu dege. | Quien quiera ayudar puede llevar ropa al gimnasio. |
-| Taka gi fe telu pi ita pa tano. | El pronóstico es de más lluvia para el fin de semana. |
+| Taka gi fe telu pi tanosodi. | El pronóstico es de más lluvia para el fin de semana. |
 | Nema pa pelu ahimu te ize pi ado tune. | El precio de la gasolina debe subir el próximo mes. |
 | Kiyu to aiku zido afa pedi. | Científicos descubrieron un planeta parecido a la Tierra. |
 | No mubo to imi mabu. | La elección se decidió por pocos votos. |
@@ -579,7 +579,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Nas gi afemu, la be? | Todo muy bien, ¿y tú? |
 | Sa ne tine, abo hu bri ubu. | Hace tiempo que no nos vemos. |
 | To kre erimo pa be. | Te extrañé. |
-| To avu pi ita pa tano ke? | ¿Qué hiciste el fin de semana? |
+| To avu pi tanosodi ke? | ¿Qué hiciste el fin de semana? |
 | To eda pu yolu po bam boli. | Fui a la playa con mi hijo. |
 | Kalovi ba ko adi pi diso. | Llámame cuando llegues a casa. |
 | Ba to hu kamo ke be to ihi. | No entendí lo que dijiste. |
@@ -708,7 +708,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Bi to kre prara. | Él tuvo un infarto. |
 | Vepa to buruvi bim bade, ete una tona. | El cirujano le operó el corazón, durante cuatro horas. |
 | Ti, bi gi pi prexa. | Ahora, él está en terapia intensiva. |
-| Vapi isivi move pa beya, la segi. | El enfermero mide la presión arterial, y la temperatura. |
+| Vapi isivi beyanesu, la segi. | El enfermero mide la presión arterial, y la temperatura. |
 | Berebi ite gi usiga, lo bi eti eko. | El paciente todavía está débil, pero ya habla. |
 | Li nas eda afimu, bi irka prexu pi tano uno. | Si todo sale bien, él recibe el alta el lunes. |
 | Pruro hu gi beka: praka hu iro boro. | Una bacteria no es un virus: el antibiótico no cura la gripe. |
@@ -816,7 +816,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Nema eyi: da to gi nolu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
 | Ba udi uno nihi, ale kire. | Pierdo el uno por ciento, según el plan. |
-| Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
+| Ba iko da pi dopukahe, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
 
 ## Lo que depende de mí · Ke Vi Aipa Ba
 
@@ -1136,7 +1136,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Sa uni ote. Pi eto, da gi fe agisu. | Desde hace dos días. Por la noche, es más fuerte. |
 | Uku buhi hu ine pilo? | ¿Bebes suficiente agua? |
 | Hu. Ba kla ika. | No. Siempre lo olvido. |
-| Ukri da bure, une tihi pi na ote, su ita pa tano. | Toma este remedio, tres veces por día, hasta el fin de la semana. |
+| Ukri da bure, une tihi pi na ote, su tanosodi. | Toma este remedio, tres veces por día, hasta el fin de la semana. |
 | Uku da gi boro? | ¿Esto es gripe? |
 | He. Uve, la eyi li boru hu izo. | Creo que sí. Descansa, y vuelve si la fiebre no baja. |
 

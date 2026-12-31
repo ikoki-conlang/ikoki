@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.057a. Public domain (CC0).
+Version 0.058a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -181,8 +181,9 @@ These are the rules of the language as it is today, with every word family. It i
 ### Long words: root and ending
 
 - SINGLE WORD FIRST. A thing with a name of its own has a single word, taken from the root of the family with an ending, even if it gets longer: *duheri* jellyfish, *prukusi* mate (chimarrão). First, look for a free CVCV place in the right row; only without one does it take the ending.
-- WITH *PA* IN THE MIDDLE. The older series are still said with *pa*: *beri pa bosi* eye doctor, *beri pa bade* cardiologist. Little by little they become a single word, in the order of the compounds.
-- Existing series: days, months and planets with a number; *beri pa* + organ; *moki pa* + idea; *vo* + animal; fruit + *dire*, the tree that gives the fruit: *prene dire* apple tree; *ohilo* and *tise pa tra* + place; *moba* + what happens to the king in chess; notes, degrees and keys with a number; the four corners between north, south, east and west.
+- SERIES ARE COMPOUNDS. The end of the word is the name of the series: *beri* makes the doctors (*bosiberi* ophthalmologist, *badeberi* cardiologist), *kopi* makes the papers (*berikopi* medical certificate, *novakopi* sales receipt), *beha* and *boru* make the diseases (*bodabeha* gastritis, *protuboru* dengue).
+- *PA* STAYS for possession, for place names and for what does not have a clear compound yet: *kepi pa naye* debit card, *vuse pa prusu* teaspoon.
+- Existing series: days, months and planets with a number; organ + *beri*; thing + *kime*; *vo* + animal; fruit + *dire*, the tree that gives the fruit: *prene dire* apple tree; *ohilo* and *tise pa tra* + place; *moba* + what happens to the king in chess; notes, degrees and keys with a number; the four corners between north, south, east and west.
 - These are not compounds, they are grammar: *ve* and *pe* with a quality, *gra* and *gro* with a measure, *gru* with a tiny piece, *pa* with possession, *ilo* for making something become, *afimu* and *umifa* with a sense.
 - A compound has three pieces at most. A new series is born as a compound, without *pa*.
 - Compounds no longer have a limit in the dictionary: they are the way to rare and specific words.
@@ -421,7 +422,7 @@ These are the rules of the language as it is today, with every word family. It i
 - A person's name stays as it is, with *tra* only the first time in a text: *tra Marina*.
 - Everything else adapts to the sounds, with *tra*: J becomes Y, CH becomes X, W becomes V, LH becomes L, NH becomes N, TCH becomes T, a strong R becomes H, a nasal vowel becomes vowel + N, and I gives support: *tra Brasili*, Brazil.
 - Countries take *tra* and the adapted sound: *tra Xina* China, *tra Italia* Italy, *tra Husia* Russia. People and origin are *pa* + the name: *pa Italia*, Italian. The language is *kihe pa* + the name: *kihe pa Italia*.
-- An ideology is *moki pa* + the thing: *moki pa name* capitalism, *moki pa mabe* socialism.
+- An ideology is the thing + *kime*, idea: *namekime* capitalism, *nusokime* socialism.
 - The people of a faith are *pa* + the name: *pa Krisito* Christian, *pa Isilami* Muslim, *pa Yuda* Jewish.
 
 ### One word for each idea
@@ -765,7 +766,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 ### Body and health
 
-- A specialist is *beri pa* + the part of the body: *beri pa bade*, cardiologist.
+- A specialist is the part of the body + *beri*: *badeberi* cardiologist, *biyoberi* neurologist.
 - Respiratory diseases go down like the air: *prira* sinusitis, *prire* tonsillitis, *priro* bronchitis, *priru* pneumonia. Small beings go down in size: *prura* parasite, *prure* fungus, *pruro* bacteria.
 - Metabolism goes from excess to lack: *prera* obesity, *prere* diabetes, *prero* malnutrition, *preru* anemia.
 - The height of hair follows the body: *baxe* eyelash, *baxi* body hair, *baxo* mustache, *baxu* beard.
@@ -806,7 +807,7 @@ These are the rules of the language as it is today, with every word family. It i
 - *doda* and *dodu* are the two ends of a building project: construction and demolition. *dodi*, the construction site, is the middle.
 - *vuva* to *vuvu*: the plumb line measures what stands, the level what lies flat, and the square, *vuvi*, the angle between the two.
 - *xuva* spring (coil) and *xuvu* shock absorber are opposites: one gives the impact back, the other absorbs it.
-- Who does it: the thing + *bi*, *vekobi* electrician, *vovurabi* welder. A plumber is *pilobi*, the person of the water.
+- Who does it: the thing + *bi*, *vekobi* electrician, *pasopovibi* welder. A plumber is *pilobi*, the person of the water.
 - To turn: *ope* when it spins, *ga* when it becomes something else.
 - Engine is *vota*, with *vada* piston, *vote* connecting rod, *voto* cylinder and *votu* crankshaft.
 - Screw is *vove*, between the weld and the thread. Pipe is *dido*, gutter *dide*, water tank *dida*, pillar *dado*, gear *xovu*.

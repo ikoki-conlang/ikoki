@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.057a_
+_バージョン0.058a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -136,7 +136,7 @@ _バージョン0.057a_
 | **O** | *tona* 時間（一時間） | *tone* 朝 | *toni* 現在 | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） | *tuno* 一瞬 | *tunu* 秒 |
 
-**もっと長い単語：** *tenira* 恐竜、*tonesu* 露、朝露。
+**もっと長い単語：** *tanosodi* 週末、*tenikeyi* 考古学、*tenira* 恐竜、*tinevade* 時間旅行、タイムトラベル、*tonesu* 露、朝露、*tunename* 月謝。
 
 ## T-D：気候と季節
 
@@ -150,7 +150,7 @@ _バージョン0.057a_
 | **O** | *toda* 雲 | *tode* 霧 |  | *todo* そよ風 | *todu* 秋 |
 | **U** | *tuda* 吹雪 |  |  | *tudo* 雪 |  |
 
-**もっと長い単語：** *tudova* なだれ。
+**もっと長い単語：** *tudogeba* 雪玉、*tudova* なだれ。
 
 ## T-L：風・雨・雷
 
@@ -163,7 +163,7 @@ _バージョン0.057a_
 | **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
 | **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *tilova* 風車の羽根。
+**もっと長い単語：** *teluvibe* レインコート、*tilova* 風車の羽根、*tiloviko* 風力。
 
 ## T-X：未来
 

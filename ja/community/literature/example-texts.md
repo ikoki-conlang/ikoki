@@ -519,7 +519,7 @@
 | Daki te ge oviso su tano ono. | 学校は金曜日まで閉まります。 | The schools will stay closed until Friday. |
 | Mibe pa debi to aiha kohovi presi, pili la bure. | 州政府は食料、水、薬を送ると約束しました。 | The state government promised to send food, water and medicine. |
 | Ka mi evi ma uda vibe pu dege. | 手伝いたい人は、体育館に服を持っていけます。 | Anyone who wants to help can take clothes to the gymnasium. |
-| Taka gi fe telu pi ita pa tano. | 週末はさらに雨の予報です。 | The forecast is for more rain over the weekend. |
+| Taka gi fe telu pi tanosodi. | 週末はさらに雨の予報です。 | The forecast is for more rain over the weekend. |
 | Nema pa pelu ahimu te ize pi ado tene. | ガソリンの値段は来月上がりそうです。 | The price of gasoline should go up next month. |
 | Kiyu to aiku zido afa pedi. | 科学者たちは地球に似た惑星を発見しました。 | Scientists discovered a planet similar to Earth. |
 | No mubo to imi mabu. | 少ない票の差で選挙が決まりました。 | The election was decided by a few votes. |
@@ -579,7 +579,7 @@
 | Nas gi afemu, la be? | とても順調です、あなたは？ | Everything is great, and you? |
 | Sa ne tini, abo hu bri ubu. | お久しぶりです。 | It has been a long time since we saw each other. |
 | To kre erimo pa be. | 会いたかったです。 | I missed you. |
-| To avu pi ita pa tano ke? | 週末は何をしましたか？ | What did you do at the weekend? |
+| To avu pi tanosodi ke? | 週末は何をしましたか？ | What did you do at the weekend? |
 | To eda pu yolu po bam bolo. | 息子と浜辺に行きました。 | I went to the beach with my son. |
 | Kalovi ba ko adi pi disi. | 家に着いたら電話して。 | Call me when you get home. |
 | Ba to hu kamo ke be to ihi. | あなたの言ったことがわかりませんでした。 | I didn't understand what you said. |
@@ -792,7 +792,7 @@
 | Kli, provo evi priva. | 突然変異は、ときどき種を助けます。 | Sometimes, the mutation helps the species. |
 | Pi ne tanu, priva aro. | 長い年月をかけて、種は進化します。 | Over many years, the species evolves. |
 
-## 科学的方法 · Meki Pa Keyi
+## 科学的方法 · Keyidave
 
 | ikoki | 日本語 | English |
 |---|---|---|
@@ -816,7 +816,7 @@
 | Nema eyi: da to gi nolu. | 価格が戻ります：だましのブレイクアウトでした。 | The price comes back: it was a false breakout. |
 | Nitu usa nati. | 損切りで取引が閉じます。 | The stop loss closes the trade. |
 | Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 | I lose one percent, according to the plan. |
-| Ba iko da pi kusi pa nati, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 | I write this in the trading journal, and I don't trade for revenge. |
+| Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 | I write this in the trading journal, and I don't trade for revenge. |
 
 ## 私しだいのもの · Ke Vi Aipa Ba
 
@@ -1136,7 +1136,7 @@
 | Sa uni tina. Pi eto, da gi fe agisu. | 二日前からです。夜になると、もっとひどくなります。 | For two days. At night, it is stronger. |
 | Uku buhi hu ine pili? | 水は十分に飲んでいますか？ | Do you drink enough water? |
 | Hu. Ba kla ika. | いいえ。いつも忘れます。 | No. I always forget. |
-| Ukri da bure, une tihi pi na tina, su ita pa tano. | この薬を、一日三回、週の終わりまで飲んでください。 | Take this medicine, three times a day, until the end of the week. |
+| Ukri da bure, une tihi pi na tina, su tanosodi. | この薬を、一日三回、週の終わりまで飲んでください。 | Take this medicine, three times a day, until the end of the week. |
 | Uku da gi boro? | インフルエンザですか？ | Is it the flu? |
 | He. Uve, la eyi li boro hu izo. | そう思います。休んで、熱が下がらなければまた来てください。 | I think so. Rest, and come back if the fever does not go down. |
 

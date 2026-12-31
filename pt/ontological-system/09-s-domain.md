@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.057a_
+_Versão 0.058a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma e matéria.
 | **O** | *sopa* fusão nuclear | *sope* fissão nuclear | *sopi* reação química | *sopo* oxidação | *sopu* corrosão |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palavras maiores:** *sapesi* ozônio, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
+**Palavras maiores:** *sapesi* ozônio, *separi* escorpião, *sepasi* agrotóxico, *sepavi* envenenar, *sipevavo* compasso de desenho, *sipidi* posto de gasolina, *sipidu* tanque, *sopivi* reagir quimicamente, *sopovi* oxidar.
 
 ## S-T: Forças e ondas
 
@@ -74,7 +74,7 @@ Forma e conhecimento.
 | **O** | *soka* espelho | *soke* desenhista |  | *soko* desenhar | *soku* filme |
 | **U** |  |  |  | *suko* tela | *suku* fotógrafo |
 
-**Palavras maiores:** *sakubu* figurante, *sekivu* rabiscar, rabisco, *sikesi* porta-retrato, *sokubi* cineasta, *sokuhi* documentário, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosu* pixel.
+**Palavras maiores:** *sakubu* figurante, *sekivu* rabiscar, rabisco, *sikekoni* código QR, *sikesi* porta-retrato, *sokubi* cineasta, *sokugori* trilha sonora, *sokuhi* documentário, *sokukalo* videochamada, chamada de vídeo, *sokusu* trailer de filme, trailer, *sukosa* projetor, *sukosike* captura de tela, *sukosu* pixel.
 
 ## S-B: Física
 
@@ -87,7 +87,7 @@ Forma e pessoa.
 | **I** | *siba* reflexão da luz | *sibe* refração | *sibi* óptica | *sibo* difração | *sibu* absorção da luz |
 | **U** |  | *sube* borda |  |  |  |
 
-**Palavras maiores:** *sibavi* refletir a luz.
+**Palavras maiores:** *sibavi* refletir a luz, *subesase* perímetro.
 
 ## S-M: Ordem
 
@@ -124,7 +124,7 @@ Forma e fazer.
 | **O** | *sova* esculpir | *sove* pintar, um quadro | *sovi* fazer arte, praticar arte | *sovo* fazer gravura, gravar em madeira ou metal | *sovu* fazer colagem |
 | **U** |  |  |  |  | *suvu* tirinha |
 
-**Palavras maiores:** *sevudi* cavalete de pintura, cavalete.
+**Palavras maiores:** *sevudi* cavalete de pintura, cavalete, *sevuvavo* pincel, *sevuvoni* tela de pintura.
 
 
 ## S-S: Geometria
@@ -139,7 +139,7 @@ Forma e forma.
 | **O** |  | *sose* cubo | *sosi* ângulo |  |  |
 | **U** | *susa* hipotenusa |  | *susi* lado de figura | *suso* cateto | *susu* vértice |
 
-**Palavras maiores:** *saseva* vetor, *sasevi* sublinhar.
+**Palavras maiores:** *sasekoni* código de barras, *saseva* vetor, *sasevi* sublinhar.
 
 ## S-F: Cores
 

@@ -44,7 +44,7 @@
 | Sa uni ote. Pi eto, da gi fe agisu. | For two days. At night, it is stronger. |
 | Uku buhi hu ine pilo? | Do you drink enough water? |
 | Hu. Ba kla ika. | No. I always forget. |
-| Ukri da bure, une tihi pi na ote, su ita pa tano. | Take this medicine, three times a day, until the end of the week. |
+| Ukri da bure, une tihi pi na ote, su tanosodi. | Take this medicine, three times a day, until the end of the week. |
 | Uku da gi boro? | Is it the flu? |
 | He. Uve, la eyi li boru hu izo. | I think so. Rest, and come back if the fever does not go down. |
 
@@ -116,7 +116,7 @@
 
 | Ikoki | English |
 |---|---|
-| Visi pa asu gi ki? | Where is the opener? |
+| Asuvavo gi ki? | Where is the opener? |
 | Di gi pi dazu, po vusiki. | It is in the drawer, with the cutlery. |
 | Te avu presasu po pranu. | I am going to make pancakes with peach. |
 | Vasusi pa da vaho hu asu. | The lid of this bottle does not open. |
@@ -144,7 +144,7 @@
 | Uku dumo kre kena pe volu? | Does the room have a wireless network? |
 | Ha. Kenu gi pi kepi. | Yes. The password is on the card. |
 | Mi atrivi uno fe eto. | I want to book one more night. |
-| Kopi pa dime to ita. | The toilet paper ran out. |
+| Dimekopi to ita. | The toilet paper ran out. |
 
 ## At the airport
 
@@ -173,7 +173,7 @@
 | Ikoki | English |
 |---|---|
 | Bavi, bosiri pri bavu prolo. | Look, the panda is eating bamboo. |
-| Pregeri gi fe abivu efe basasari. | The leopard is faster than the rhinoceros. |
+| Pregeri gi fe abivu efe bopaproda. | The leopard is faster than the rhinoceros. |
 | Ireri ire odixo ote. | The koala sleeps all day. |
 | Deruru bizi pi deru. | The otter swims in the river. |
 | Proga gi agesu. | The gorilla is very strong. |
@@ -187,16 +187,16 @@
 | Gro, lo ba mi eda. | A little, but I want to go. |
 | Yapisi gi asixu. | The line is long. |
 | Pi eto, iri pogihi. | At night there are fireworks. |
-| Pi ita pa tano, abo to avu bavudi. | On the weekend we had a picnic. |
+| Pi tanosodi, abo to avu bavudi. | On the weekend we had a picnic. |
 
 ## Buying clothes
 
 | Ikoki | English |
 |---|---|
-| Ba edi viba pa telu. | I am looking for a raincoat. |
+| Ba edi teluvibe. | I am looking for a raincoat. |
 | Da gi ve vuno, la do gi sofi. | This one is striped, and that one is blue. |
 | Uku ba ma vohevi di? | Can I try it on? |
-| Vexe pa dure gi unima. | The sunglasses are expensive. |
+| Durepide gi unima. | The sunglasses are expensive. |
 | Uku apli kepi pa nave? | Do you accept credit cards? |
 | Ha. Uku mi vi ba kopivi di? | Yes. Do you want me to wrap it? |
 
@@ -205,7 +205,7 @@
 | Ikoki | English |
 |---|---|
 | Vivesi gi ki? | Where is the stapler? |
-| Di gi zes doya pa iko pa be. | It is on your desk. |
+| Di gi zes ikodoya pa be. | It is on your desk. |
 | Emu kohosi la lafu. | I need an envelope and a paper clip. |
 | Kre eribo pa bosa. | I have a headache. |
 | Veyuvi desi ko be isa. | Lock the door when you leave. |
@@ -214,9 +214,9 @@
 
 | Ikoki | English |
 |---|---|
-| Emo, depi pa kahe gi ki? | Excuse me, where is the bookstore? |
-| Eda su kuhi pa xiva, la ope xe. | Go to the traffic light and turn right. |
-| Eda epo pi xake pa bovi. | Cross at the crosswalk. |
+| Emo, kahedepi gi ki? | Excuse me, where is the bookstore? |
+| Eda su devizare, la ope xe. | Go to the traffic light and turn right. |
+| Eda epo pi bisesase. | Cross at the crosswalk. |
 | Dubudi gi yos dipi. | The parking lot is behind the grocery store. |
 | Igli. Do disasa gi akiru. | Thank you. That skyscraper is beautiful. |
 
@@ -240,14 +240,14 @@
 | Be kre bedudu. | You have a cavity. |
 | Uku te eribovi? | Will it hurt? |
 | Hu. Bem base te gi pe misi. | No. Your mouth will be numb. |
-| Kro volu pa bedu na ote. | Use dental floss every day. |
+| Kro beduvolu na ote. | Use dental floss every day. |
 
 ## At the car repair shop
 
 | Ikoki | English |
 |---|---|
 | Vatesu hu gevovi. | The windshield wiper does not work. |
-| La soka pa vido gi oxido. | And the rearview mirror is broken. |
+| La vidosoka gi oxido. | And the rearview mirror is broken. |
 | Uku kre xuvo pa gebu? | Do you have a spare tire? |
 | Ha, pi vatu, po izesu. | Yes, in the trunk, with the car jack. |
 | Vido te gi odino atizu. | The car will be ready tomorrow. |
@@ -268,7 +268,7 @@
 | Ikoki | English |
 |---|---|
 | Lilabi gi akiru. | The bride is beautiful. |
-| Lilabi to ika vulo pa lila! | The groom forgot the wedding ring! |
+| Lilabi to ika kusevulo! | The groom forgot the wedding ring! |
 | Abo te gamuvi po opesosi. | Let's toast with champagne. |
 | Bo te vadevi pi lige pa lila. | They are going to travel on their honeymoon. |
 | Bu to busoso. | Everyone applauded. |
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | The mole lives under the ground. |
 | Prufo pa prufori gi usina. | The quail egg is small. |
 | Pi eto, prego to pregovi. | At night, a wolf howled. |
-| Vido pa buso gi alisu pa prinera. | The wheelbarrow is full of chestnuts. |
+| Busovido gi alisu pa prinera. | The wheelbarrow is full of chestnuts. |
 
 ## At the playground
 
@@ -293,7 +293,7 @@
 | Ba mi gudi! | I want the swing! |
 | Bam gudu to uvi. | My yo-yo broke. |
 | Mu boye. Kre primo. | Do not cry. I have a lollipop. |
-| Abo gimo geba pa pide. | We play marbles. |
+| Abo gimo pidegeba. | We play marbles. |
 
 ## Jobs
 
@@ -311,7 +311,7 @@
 | Ikoki | English |
 |---|---|
 | Uku eti to volavi? | Did you already pack? |
-| Oro. Ine vaho pa aditu. | Almost. The thermos is missing. |
+| Oro. Ine adituvaho. | Almost. The thermos is missing. |
 | Ukri viye la vasosu. | Take the binoculars and the pocketknife. |
 | Vasosu hu ma eda pi veda. | The pocketknife cannot go on the plane. |
 | Le ukri ufu viye. | Then take only the binoculars. |
@@ -335,7 +335,7 @@
 | Agi pe igo. | Start slowly. |
 | Oko bohuvi be avu na ote? | How many push-ups do you do every day? |
 | Duni. La ba glu bifevi. | Twenty. And I hate sit-ups. |
-| Ba efo mayi pa besu. | I prefer yoga. |
+| Ba efo lezagube. | I prefer yoga. |
 | Be emu basisi. | You need a knee pad. |
 
 ## At the bank
@@ -345,7 +345,7 @@
 | Duhasi gi ki? | Where is the ATM? |
 | Epe desi. | Next to the door. |
 | Bam kepi pa naye hu gevovi. | My debit card does not work. |
-| Uku kre bem kepi pa kisi? | Do you have your ID card? |
+| Uku kre bem kohikopi? | Do you have your ID card? |
 | Ha. La ba mi nayehi. | Yes. I also want the bank statement. |
 | Ada di gi. Kemu po uriha koha la koxo. | Here it is. Be careful with fake news and scams. |
 
@@ -363,24 +363,24 @@
 
 | Ikoki | English |
 |---|---|
-| Hu aki bam kohi pa layi. | I do not remember my username. |
-| Avu sike pa suko. | Take a screenshot. |
+| Hu aki bam kenakohi. | I do not remember my username. |
+| Avu sukosike. | Take a screenshot. |
 | Usa de kaxesu. | Close that browser tab. |
 | Ba gle usiba kaxi. | I like dark mode. |
 | Vuka emu vukasu. | The printer needs a cartridge. |
-| Uku abo te avu kalo pa saki? | Shall we make a video call? |
+| Uku abo te avu sokukalo? | Shall we make a video call? |
 
 ## A medical appointment
 
 | Ikoki | English |
 |---|---|
-| Kre erebo pa bosa na tano. | I have a migraine every week. |
-| Uku bure kre karu pa bure? | Does the medicine have a side effect? |
+| Kre bosabeha na tano. | I have a migraine every week. |
+| Uku bure kre burebeha? | Does the medicine have a side effect? |
 | Ha, di ilo etibo. | Yes, it causes sleepiness. |
-| Bem buya pa beya gi anizu. | Your cholesterol is high. |
-| Bam bala kre bore pa guxi. | My grandmother has arthritis. |
-| Bi emu bere pa boyi. | She needs physical therapy. |
-| Bam boli eti to kre boru pa boku. | My son already had chickenpox. |
+| Bem beyapule gi anizu. | Your cholesterol is high. |
+| Bam bala kre bayobeha. | My grandmother has arthritis. |
+| Bi emu boyibera. | She needs physical therapy. |
+| Bam boli eti to kre buyeboru. | My son already had chickenpox. |
 
 ## In music class
 
@@ -391,7 +391,7 @@
 | Uku kre gonesu? | Do you have a guitar pick? |
 | Geno kre ufu uno vela. | The berimbau has only one string. |
 | Bam balo irko utifa kulesi. | My grandfather keeps an old vinyl record. |
-| Bu behi geru pa dabe. | Everyone sings the national anthem. |
+| Bu behi dabegeru. | Everyone sings the national anthem. |
 
 ## At the championship
 
@@ -402,7 +402,7 @@
 | Gimu noki duno. | Player number ten. |
 | Uku be gle gute? | Do you like hockey? |
 | Ba fe gle guto la guso. | I like pool and darts more. |
-| Bi to eda epo sase pa ita! | She crossed the finish line! |
+| Bi to eda epo itasase! | She crossed the finish line! |
 
 ## Sad news
 
@@ -429,12 +429,12 @@
 
 | Ikoki | English |
 |---|---|
-| Uku napi pa xivi gi pe name? | Is the shipping free? |
+| Uku vadename gi pe name? | Is the shipping free? |
 | Hu, lo nimo kre aihihi. | No, but the product has a warranty. |
 | Uku apli tra Bitikoini? | Do you accept bitcoin? |
-| Ufu kepi lu kopi pa napi. | Only card or payment slip. |
+| Ufu kepi lu namekopi. | Only card or payment slip. |
 | Vali to adi tizi. | The package arrived today. |
-| Bri koni pa sase pi kasu pa nemi. | Look at the barcode on the sales receipt. |
+| Bri sasekoni pi novakopi. | Look at the barcode on the sales receipt. |
 
 ## In the elevator
 
