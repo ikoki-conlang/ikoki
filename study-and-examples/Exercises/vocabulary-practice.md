@@ -10,7 +10,7 @@
 2. *nisa* kilometer, *nise* meter, *nisi* measure, **?**, *nisu* millimeter
 3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
 4. *ponesa* big heap, *pone* heap, *papu* pile, **?**, *busonesu* handful
-5. *vefa* pilot, **?**, *vefi* attendant, *vefo* waiter, *vefu* doorman
+5. *vedabi* pilot, **?**, *depibi* attendant, *vefo* waiter, *desibi* doorman
 6. *muda* kingdom, *dabedela* province, *mudi* region, **?**, *mudu* district
 7. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
 8. *mibediso* ministry, *dehe* secretariat, *duhi* institution, **?**, *doho* agency

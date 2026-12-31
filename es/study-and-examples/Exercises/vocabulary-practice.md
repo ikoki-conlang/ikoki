@@ -10,7 +10,7 @@
 2. *nisa* kilómetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
 3. *prafa* harina, *prafe* sal, *prafi* ingrediente, **?**, *prafu* levadura
 4. *ponesa* montón grande, *pone* montón, *papu* pila (de cosas), **?**, *busonesu* puñado
-5. *vefa* piloto, **?**, *vefi* dependiente, *vefo* mesero, *vefu* portero
+5. *vedabi* piloto, **?**, *depibi* dependiente, *vefo* mesero, *desibi* portero
 6. *muda* reino, *dabedela* provincia, *mudi* región, **?**, *mudu* distrito
 7. *sufa* rosa, **?**, *sufi* morado, *sufo* magenta, *sufu* vino
 8. *mibediso* ministerio, *dehe* secretaría, *duhi* institución, **?**, *doho* agencia

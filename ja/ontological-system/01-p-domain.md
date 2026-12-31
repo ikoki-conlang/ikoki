@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -199,7 +199,7 @@ _バージョン0.067b_
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
+**もっと長い単語：** *pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 

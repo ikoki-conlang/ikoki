@@ -779,7 +779,7 @@ dibu,bairro,Cidade,,,neighborhood,City,barrio,地区、近所
 dobo,praça,Cidade,,,square (plaza),City,plaza,広場
 dopu,"mercado, feira",Comércio e trabalho,,,"market, fair",Shops and work,"mercado, feria",市場
 demu,hotel,Moradia,,,hotel,Housing,hotel,ホテル
-dopi,restaurante,Comércio e trabalho,,,restaurant,Shops and work,restaurante,レストラン
+presidiso,restaurante,Comércio e trabalho,presi,comida + casa,restaurant,Shops and work,restaurante,レストラン
 dibo,vila,Cidade,,,town,City,"villa, pueblo (lugar)",町（小さめの）
 duha,"banco, de dinheiro",Casas públicas,,,bank,Public buildings,banco (de dinero),銀行
 depi,loja,Comércio e trabalho,,,"store, shop",Shops and work,tienda,店
@@ -1419,31 +1419,31 @@ pide,vidro,"Material de obra, cola e tinta",puyo,objeto feito de areia,glass (ma
 voni,"tecido, pano",Costura,,,"fabric, cloth",Sewing,"tela, tejido",布
 name,dinheiro,Comércio,,,money,Commerce,dinero,お金
 nami,"ganho, renda",Comércio,,,"earnings, income",Commerce,"ingreso, renta",収入
-namo,"cédula, nota de dinheiro",Comércio,,,"bill, banknote",Commerce,billete de dinero,紙幣
+kopiname,"cédula, nota de dinheiro",Comércio,kopi,papel + dinheiro,"bill, banknote",Commerce,billete de dinero,紙幣
 namivi,ganhar pelo trabalho,Comércio,nami,ação de ganho,to earn,Commerce,ganar (trabajando),稼ぐ
 nomi,moeda,Comércio,,,"coin, currency",Commerce,moneda,硬貨、通貨
 nimo,"produto, mercadoria",Comércio,,,"product, goods",Commerce,"producto, mercancía",商品
-nemi,venda,Comércio,,,sale,Commerce,venta,販売
-nemu,vendedor,Comércio,,,"salesperson, seller",Commerce,vendedor,販売員
+irkisi,venda,Comércio,irki,vender + coisa,sale,Commerce,venta,販売
+irkibi,vendedor,Comércio,irki,vender + pessoa,"salesperson, seller",Commerce,vendedor,販売員
 nima,economia,Comércio,,,economy,Commerce,economía,経済
 nema,preço,Comércio,,,price,Commerce,precio,値段、価格
 nimi,"comércio, troca",Comércio,,,"commerce, trade",Commerce,"comercio, intercambio",商売、商業
 nimu,comerciante,Comércio,,,merchant,Commerce,comerciante,商人
 nome,"conta, o que se paga",Comércio,,,bill (to pay),Commerce,cuenta (lo que se paga),勘定、請求
 nomo,compra,Comércio,,,purchase,Commerce,compra,買い物、購入
-nomu,"cliente, comprador",Comércio,,,"customer, buyer",Commerce,"cliente, comprador",客、買い手
+ikribi,"cliente, comprador",Comércio,ikri,comprar + pessoa,"customer, buyer",Commerce,"cliente, comprador",客、買い手
 numi,dívida,Comércio,,,debt,Commerce,deuda,借金
-nume,dever dinheiro,Comércio,,,to owe money,Commerce,deber dinero,お金を借りている
-numo,pagar,Comércio,,,to pay,Commerce,pagar,払う
+numuvi,dever dinheiro,Comércio,numu,devedor + ação,to owe money,Commerce,deber dinero,お金を借りている
+napivi,pagar,Comércio,napi,pagamento + ação,to pay,Commerce,pagar,払う
 numu,devedor,Comércio,,,debtor,Commerce,deudor,借り手、債務者
 numivi,emprestar,Comércio,numi,ação da dívida,to lend,Commerce,prestar,貸す
 bama,humanidade,Valores,,,humanity,Values,humanidad,人類
 bami,ética,Valores,,,ethics,Values,ética,倫理
 bamo,lei,Valores,,,law,Values,ley,法律
 lama,fraternidade,Laços,,,fraternity,Bonds,fraternidad,友愛、兄弟愛
-bime,direito,Valores,,,right (legal),Values,derecho,権利
+akribamo,direito,Valores,akri,dar + lei,right (legal),Values,derecho,権利
 bimi,valor,Valores,,,value,Values,valor,価値
-bimo,"dever, o que se deve",Valores,,,duty,Values,deber (lo que se debe),務め、義務
+omubamo,"dever, o que se deve",Valores,omu,cumprir + lei,duty,Values,deber (lo que se debe),務め、義務
 bimu,igualdade,Valores,,,equality,Values,igualdad,平等
 bumi,caráter,Valores,,,character (moral),Values,carácter moral,性格、人格
 buma,consciência,Valores,,,conscience,Values,conciencia,良心
@@ -2360,9 +2360,9 @@ moso,ansiedade,Sentimentos,,,anxiety,Feelings,ansiedad,不安
 hafa,certamente,Probabilidade e destaque,,,"surely, certainly",Probability and emphasis,ciertamente,きっと、確かに
 hafi,"possivelmente, possível",Probabilidade e destaque,,,"possibly, possible",Probability and emphasis,"posiblemente, posible",もしかすると、ありうる
 hifa,principalmente,Probabilidade e destaque,,,mainly,Probability and emphasis,principalmente,主に
-hife,especialmente,Probabilidade e destaque,,,especially,Probability and emphasis,especialmente,特に
+hufa,especialmente,Probabilidade e destaque,,,especially,Probability and emphasis,especialmente,特に
 hifi,inclusive,Probabilidade e destaque,,,"including, even",Probability and emphasis,incluso,～さえ、～も含めて
-hifo,simplesmente,Probabilidade e destaque,,,simply,Probability and emphasis,simplemente,単に
+hefo,simplesmente,Probabilidade e destaque,,,simply,Probability and emphasis,simplemente,単に
 hifu,sequer,Probabilidade e destaque,,,even (not even),Probability and emphasis,siquiera,～すら（～ない）
 hada,congresso,Reuniões,,,congress,Meetings,congreso,大会、学会
 ihinuso,conferência,Reuniões,ihi,dizer + grupo,conference,Meetings,conferencia (reunión),講演会、会議
@@ -2413,21 +2413,21 @@ noki,número,Números,,,number,Numbers,número,数
 noko,dezena,Números,,,tens,Numbers,decena,十の位
 noku,algarismo,Números,,,digit,Numbers,cifra,数字（一桁）
 nava,patrimônio,Finanças,,,"assets, estate",Finance,patrimonio,財産
-nave,crédito,Finanças,,,credit,Finance,crédito,信用、クレジット
+ahuname,crédito,Finanças,ahu,acreditar + dinheiro,credit,Finance,crédito,信用、クレジット
 navi,recurso,Finanças,,,resource,Finance,recurso,資源
-navo,despesa,Finanças,,,expense,Finance,gasto,支出
+isaname,despesa,Finanças,isa,sair + dinheiro,expense,Finance,gasto,支出
 nova,imposto,Finanças,,,tax,Finance,impuesto,税金
 neve,taxa,Finanças,,,"fee, rate",Finance,"tasa, tarifa",手数料、料金
 namenesu,custo,Finanças,name,dinheiro + peso,cost,Finance,costo,費用
 nevo,desconto,Finanças,,,discount,Finance,descuento,割引
-nevu,isenção,Finanças,,,exemption,Finance,exención,免除
-nive,fartura,Finanças,,,"abundance, plenty",Finance,abundancia de bienes,豊富、豊かさ
+nevosa,isenção,Finanças,nevo,desconto + objeto grande,exemption,Finance,exención,免除
+nivisa,fartura,Finanças,nivi,estoque + objeto grande,"abundance, plenty",Finance,abundancia de bienes,豊富、豊かさ
 nivi,estoque,Finanças,,,"stock, inventory",Finance,"existencias, inventario",在庫
 niva,herança,Finanças,,,inheritance,Finance,herencia,遺産
 nove,doação,Finanças,,,donation,Finance,donación,寄付
-novi,propriedade,Finanças,,,property,Finance,propiedad,所有地、財産
+disopedi,propriedade,Finanças,diso,casa + terra,property,Finance,propiedad,所有地、財産
 novo,empréstimo,Finanças,,,loan,Finance,préstamo,貸し借り、ローン
-novu,aluguel,Finanças,,,rent,Finance,alquiler,賃貸、レンタル
+tinename,aluguel,Finanças,tine,tempo + dinheiro,rent,Finance,alquiler,賃貸、レンタル
 kada,filosofia,Saberes,,,philosophy,Fields of knowledge,filosofía,哲学
 nokikeyi,matemática,Saberes,noki,número + ciência,mathematics,Fields of knowledge,matemática,数学
 kadi,"matéria escolar, disciplina escolar",Saberes,,,school subject,Fields of knowledge,materia escolar,教科
@@ -2547,7 +2547,7 @@ dime,banheiro,Moradia,,,bathroom,Housing,baño (cuarto de baño),浴室、トイ
 dava,rodovia,Vias e fábricas,,,highway,Roads and factories,"autopista, carretera",高速道路
 dobidave,avenida,Vias e fábricas,dobi,cidade + caminho,avenue,Roads and factories,avenida,大通り
 dive,atalho,Vias e fábricas,,,shortcut,Roads and factories,atajo,近道
-depa,usina,Comércio e trabalho,,,power plant,Shops and work,central eléctrica,発電所
+vikodupe,usina,Comércio e trabalho,viko,eletricidade + fábrica,power plant,Shops and work,central eléctrica,発電所
 dupe,fábrica,Comércio e trabalho,,,factory,Shops and work,fábrica,工場
 dapi,local de trabalho,Comércio e trabalho,,,workplace,Shops and work,lugar de trabajo,職場
 depo,oficina,Comércio e trabalho,,,workshop,Shops and work,taller,作業場
@@ -2772,7 +2772,7 @@ deyavi,resgatar,Desastres,deya,ação de resgate,to rescue,Disasters,rescatar,�
 vogavi,explodir,Militar,voga,bomba + ação,to explode,Military,explotar,爆発する
 vegevi,"atirar, com arma",Militar,vege,,to shoot,Military,disparar,撃つ、発砲する
 novevi,doar,Finanças,nove,,to donate,Finance,donar,寄付する
-novuvi,alugar,Finanças,novu,,to rent,Finance,alquilar,賃借りする、賃貸しする
+tinenamevi,alugar,Finanças,tine,tempo + dinheiro + ação,to rent,Finance,alquilar,賃借りする、賃貸しする
 mulivi,protestar,Política,muli,,to protest,Politics,protestar,抗議する
 loxe,"disputar, contender",Ações de disputa,,,to contend,Actions of contest,"disputar, contender",張り合う
 tisavi,estrear,Prazos,tisa,,to premiere,Deadlines,estrenar,初公開する
@@ -2965,17 +2965,17 @@ nivu,nulo,Finanças,,,"null, void",Finance,nulo,無効、空っぽ
 goso,clássico,Palco e estilo,,,classic,Stage and style,clásico,クラシックな、古典的な
 gose,tradicional,Palco e estilo,,,traditional,Stage and style,tradicional,伝統的な
 vafa,diretor,Funções,,,director,Job roles,director,部長、重役
-vafe,gerente,Funções,,,manager,Job roles,gerente,課長、マネージャー
+vimovoma,gerente,Funções,vimo,trabalho + chefe,manager,Job roles,gerente,課長、マネージャー
 vafi,coordenador,Funções,,,coordinator,Job roles,coordinador,まとめ役
-vafo,assistente,Funções,,,assistant,Job roles,asistente,補佐、助手（事務の）
+evibito,assistente,Funções,evi,ajudar + pessoa,assistant,Job roles,asistente,補佐、助手（事務の）
 vafu,estagiário,Funções,,,intern,Job roles,pasante,実習生、インターン
-vefa,piloto,Funções,,,pilot,Job roles,piloto,パイロット、操縦士
+vedabi,piloto,Funções,veda,avião + pessoa,pilot,Job roles,piloto,パイロット、操縦士
 vefe,bombeiro,Funções,,,firefighter,Job roles,bombero,消防士
-vefi,atendente,Funções,,,"attendant, clerk",Job roles,"dependiente, quien atiende",係員、店員
+depibi,atendente,Funções,depi,loja + pessoa,"attendant, clerk",Job roles,"dependiente, quien atiende",係員、店員
 vefo,garçom,Funções,,,waiter,Job roles,"mesero, camarero",ウェイター
-vefu,porteiro,Funções,,,doorman,Job roles,portero,受付、管理人
+desibi,porteiro,Funções,desi,porta + pessoa,doorman,Job roles,portero,受付、管理人
 vifa,banqueiro,Funções,,,banker,Job roles,banquero,銀行家
-vife,empresário,Funções,,,"businessperson, entrepreneur",Job roles,empresario,実業家
+vemivoma,empresário,Funções,vemi,empresa + chefe,"businessperson, entrepreneur",Job roles,empresario,実業家
 vifi,corretor,Funções,,,"broker, agent",Job roles,corredor (agente),仲介人
 vifu,ambulante,Funções,,,street vendor,Job roles,vendedor ambulante,露天商
 lana,anjo,Religião e lendas,,,angel,Religion and legends,ángel,天使
@@ -3020,21 +3020,21 @@ luga,parabéns,Celebrações,,,congratulations,Celebrations,felicitaciones,お�
 ligu,saudação,Celebrações,,,greeting,Celebrations,saludo,あいさつ
 logo,pêsames,Celebrações,,,condolences,Celebrations,pésame,お悔やみ
 napa,orçamento,Pagamentos,,,budget,Payments,presupuesto,予算、見積もり
-nape,fatura,Pagamentos,,,invoice,Payments,factura,請求書
+tunekopi,fatura,Pagamentos,tune,mês + papel,invoice,Payments,factura,請求書
 napi,pagamento,Pagamentos,,,payment,Payments,pago,支払い
-napo,parcela,Pagamentos,,,installment,Payments,cuota,分割払い（一回分）
+napisu,parcela,Pagamentos,napi,pagamento + objeto pequeno,installment,Payments,cuota,分割払い（一回分）
 napu,troco,Pagamentos,,,change (money back),Payments,"vuelto, cambio (de dinero)",おつり
-noba,inflação,Mercado e economia,,,inflation,Market and economy,inflación,インフレ
+izenema,inflação,Mercado e economia,ize,subir + preço,inflation,Market and economy,inflación,インフレ
 nobe,juro,Mercado e economia,,,interest (finance),Market and economy,interés (financiero),利息、金利
-nobi,câmbio,Mercado e economia,,,exchange rate,Market and economy,tipo de cambio,為替レート
-nobu,falência,Mercado e economia,,,bankruptcy,Market and economy,quiebra,破産、倒産
-neba,ação da bolsa,Mercado e economia,,,"share, stock",Market and economy,acción de la bolsa,株、株式
-nebi,bolsa de valores,Mercado e economia,,,stock exchange,Market and economy,bolsa de valores,証券取引所
-nopa,aposentadoria,Pagamentos,,,retirement,Payments,jubilación,退職年金
+aifunomi,câmbio,Mercado e economia,aifu,trocar + moeda,exchange rate,Market and economy,tipo de cambio,為替レート
+itavemi,falência,Mercado e economia,ita,fim + empresa,bankruptcy,Market and economy,quiebra,破産、倒産
+vemikopi,ação da bolsa,Mercado e economia,vemi,empresa + papel,"share, stock",Market and economy,acción de la bolsa,株、株式
+kopidopu,bolsa de valores,Mercado e economia,kopi,papel + mercado,stock exchange,Market and economy,bolsa de valores,証券取引所
+itavimo,aposentadoria,Pagamentos,ita,fim + trabalho,retirement,Payments,jubilación,退職年金
 nope,pensão,Pagamentos,,,pension,Payments,pensión,年金（遺族などの）
-nopi,benefício,Pagamentos,,,benefit,Payments,"beneficio, prestación",手当、給付
+mibename,benefício,Pagamentos,mibe,governo + dinheiro,benefit,Payments,"beneficio, prestación",手当、給付
 nopo,"bolsa de estudo, bolsa de estudos",Pagamentos,,,scholarship,Payments,beca,奨学金
-nopu,esmola,Pagamentos,,,alms,Payments,limosna,施し
+novesu,esmola,Pagamentos,nove,doação + objeto pequeno,alms,Payments,limosna,施し
 niba,exportação,Mercado e economia,,,export,Market and economy,exportación,輸出
 nibi,distribuição,Mercado e economia,,,distribution,Market and economy,distribución,流通、分配
 nibu,importação,Mercado e economia,,,import,Market and economy,importación,輸入
@@ -3042,7 +3042,7 @@ kema,intuição,Mente,,,intuition,Mind,intuición,直感
 keme,lógica,Mente,,,logic,Mind,lógica,論理
 koma,criatividade,Mente,,,creativity,Mind,creatividad,創造力
 kome,fantasia,Mente,,,fantasy,Mind,fantasía,空想
-hefi,possibilidade,Probabilidade e destaque,,,possibility,Probability and emphasis,posibilidad,可能性
+hafisi,possibilidade,Probabilidade e destaque,hafi,possivelmente + coisa,possibility,Probability and emphasis,posibilidad,可能性
 sasa,esfera,Geometria,,,sphere,Geometry,esfera,球
 sose,cubo,Geometria,,,cube,Geometry,cubo,立方体
 sasi,figura geométrica,Geometria,,,geometric figure,Geometry,figura geométrica,図形
@@ -3075,7 +3075,7 @@ dahi,assembleia,Casas públicas,,,assembly,Public buildings,asamblea,議会
 dohe,cartório,Casas públicas,,,notary's office,Public buildings,notaría,公証役場
 duhu,guichê,Casas públicas,,,"counter, ticket window",Public buildings,ventanilla,窓口、カウンター
 dapa,shopping,Comércio e trabalho,,,shopping mall,Shops and work,centro comercial,ショッピングモール
-dape,supermercado,Comércio e trabalho,,,supermarket,Shops and work,supermercado,スーパー
+dopusa,supermercado,Comércio e trabalho,dopu,mercado + objeto grande,supermarket,Shops and work,supermercado,スーパー
 dopusi,estabelecimento,Comércio e trabalho,dopu,a forma geral do comércio,establishment,Shops and work,establecimiento,店舗、事業所
 dipa,farmácia,Comércio e trabalho,,,pharmacy,Shops and work,farmacia,薬局
 diha,quartel,Casas públicas,,,barracks,Public buildings,cuartel,兵舎
@@ -3090,7 +3090,7 @@ dimu,barraco,Moradia,,,shack,Housing,choza,あばら屋
 gomadi,boate,Lazer,goma,lugar de dança,nightclub,Leisure,discoteca,ナイトクラブ
 dupu,bar,Comércio e trabalho,,,bar,Shops and work,bar,バー
 dopo,lanchonete,Comércio e trabalho,,,snack bar,Shops and work,cafetería,軽食店
-dipe,padaria,Comércio e trabalho,,,bakery,Shops and work,panadería,パン屋
+proyudepi,padaria,Comércio e trabalho,proyu,pão + loja,bakery,Shops and work,panadería,パン屋
 dapu,quiosque,Comércio e trabalho,,,kiosk,Shops and work,quiosco,売店
 dika,campus,Ensino,,,campus,Schooling,campus,キャンパス
 hukodame,auditório,Ensino,huko,voz + sala,auditorium,Schooling,auditorio,講堂
@@ -3276,10 +3276,10 @@ taka,previsão,Tempo dos fatos,,,"forecast, prediction",Time of events,"pronóst
 texamesi,expectativa,Tempo dos fatos,texa,futuro + sentimento,expectation,Time of events,expectativa,期待
 prayi,cozinhar,Ações da cozinha,,,to cook,Kitchen actions,cocinar,料理する、煮る
 prukivi,"provar, sentir o sabor",Ações da cozinha,pruki,ação de sabor,to taste,Kitchen actions,probar (el sabor),味わう、味見する
-vofa,comandante de voo,Funções,,,flight captain,Job roles,comandante de vuelo,機長
+vedavoma,comandante de voo,Funções,veda,avião + chefe,flight captain,Job roles,comandante de vuelo,機長
 vofe,motorista,Funções,,,driver,Job roles,"conductor, chofer",運転手
-vofi,passageiro,Funções,,,passenger,Job roles,pasajero,乗客
-vofu,clandestino,Funções,,,stowaway,Job roles,polizón,密航者
+vadebi,passageiro,Funções,vade,viagem + pessoa,passenger,Job roles,pasajero,乗客
+heribi,clandestino,Funções,heri,segredo + pessoa,stowaway,Job roles,polizón,密航者
 fapi,"conhecido, que se conhece",Condição das coisas,,,known,Condition of things,conocido (que se conoce),知られている、有名な
 fape,conhecer,Condição das coisas,,,to know (a person or place),Condition of things,conocer,知っている（人・場所を）
 asutivi,inaugurar,Prazos,asu,abrir + momento + ação,to inaugurate,Deadlines,inaugurar,開業する、除幕する
@@ -3341,19 +3341,19 @@ ludi,residente,Coletividade,,,resident (of a place),Groups of people,residente,�
 lotebi,hóspede,Coletividade,lote,ficar hospedado + pessoa,"lodger, hotel guest",Groups of people,huésped,宿泊客
 ludu,refugiado,Coletividade,,,refugee,Groups of people,refugiado,難民
 naba,investidor,Mercado e economia,,,investor,Market and economy,inversor,投資家
-nabe,fornecedor,Mercado e economia,,,supplier,Market and economy,proveedor,供給者
+nimobi,fornecedor,Mercado e economia,nimo,produto + pessoa,supplier,Market and economy,proveedor,供給者
 nabi,consumidor,Mercado e economia,,,consumer,Market and economy,consumidor,消費者
-nabo,intermediário,Mercado e economia,,,middleman,Market and economy,intermediario,仲介者
+izibito,intermediário,Mercado e economia,izi,meio + pessoa,middleman,Market and economy,intermediario,仲介者
 nabu,credor,Mercado e economia,,,creditor,Market and economy,acreedor,債権者
 itagimebi,finalista,Competição,ita,fim + jogo + pessoa,finalist,Competition,finalista,決勝進出者
 nusobi,participante,Competição,nuso,grupo + pessoa,participant,Competition,participante,参加者
 lexo,desistente,Competição,,,"quitter, dropout",Competition,desertor (quien abandona),棄権者
 taga,lançamento,Vida de um produto,,,"launch, release",Life of a product,lanzamiento (de un producto),発売、打ち上げ
 tagi,funcionamento,Vida de um produto,,,functioning,Life of a product,funcionamiento,稼働
-tago,manutenção,Vida de um produto,,,maintenance,Life of a product,mantenimiento,保守、メンテナンス
+ivuvimo,manutenção,Vida de um produto,ivu,consertar + trabalho,maintenance,Life of a product,mantenimiento,保守、メンテナンス
 tagu,desativação,Vida de um produto,,,decommissioning,Life of a product,desactivación,運用停止
-tega,inovação,Vida de um produto,,,innovation,Life of a product,innovación,革新
-tegi,fabricação,Vida de um produto,,,manufacturing,Life of a product,fabricación,製造
+kimenimo,inovação,Vida de um produto,kime,ideia + produto,innovation,Life of a product,innovación,革新
+dupevimo,fabricação,Vida de um produto,dupe,fábrica + trabalho,manufacturing,Life of a product,fabricación,製造
 vemibosa,matriz de empresa,Trabalho,vemi,empresa + cabeça,headquarters,Work,casa matriz,本社
 vemiboli,filial,Trabalho,vemi,empresa + filho,branch office,Work,sucursal,支社
 vamu,franquia,Trabalho,,,franchise,Work,franquicia,フランチャイズ
@@ -3399,7 +3399,7 @@ divuvi,bloquear,Vias e fábricas,divu,,to block,Roads and factories,bloquear,ふ
 givavi,inventar,Processo,giva,,to invent,Process,inventar,発明する
 kosevi,interpretar,Documentos,kose,,to interpret,Documents,interpretar,解釈する
 karivi,justificar,Ideias,kari,,to justify,Ideas,justificar,正当化する、理由を示す
-navevi,financiar,Finanças,nave,,to finance,Finance,financiar,資金を出す、融資する
+ahunamevi,financiar,Finanças,ahu,acreditar + dinheiro + ação,to finance,Finance,financiar,資金を出す、融資する
 lehovi,anunciar,Comunicação,leho,,to announce,Communication,anunciar,発表する、知らせる
 luti,visitar,Ações de visita,,,to visit,Actions of visiting,visitar,訪ねる
 limevi,considerar,Laços,lime,,to consider,Bonds,considerar,考慮する
@@ -3422,9 +3422,9 @@ misovi,incomodar,Sentimentos,miso,,to bother,Feelings,molestar,じゃまをす�
 sove,"pintar, um quadro",Ações das artes,,,to paint (a picture),Actions of the arts,pintar (un cuadro),絵を描く（絵の具で）
 savavi,esculpir,Ações das artes,sava,escultura + ação,to sculpt,Actions of the arts,esculpir,彫刻する
 tagavi,lançar um produto,Vida de um produto,taga,ação de lançamento,to launch a product,Life of a product,lanzar un producto,発売する
-tagovi,fazer manutenção,Vida de um produto,tago,ação de manutenção,to do maintenance,Life of a product,dar mantenimiento,整備する、手入れする
-tegivi,fabricar,Vida de um produto,tegi,ação de fabricação,to manufacture,Life of a product,fabricar,製造する
-tegavi,inovar,Vida de um produto,tega,ação de inovação,to innovate,Life of a product,innovar,革新する
+ivuvimovi,fazer manutenção,Vida de um produto,ivu,consertar + trabalho + ação,to do maintenance,Life of a product,dar mantenimiento,整備する、手入れする
+dupevi,fabricar,Vida de um produto,dupe,fábrica + ação,to manufacture,Life of a product,fabricar,製造する
+kimenimovi,inovar,Vida de um produto,kime,ideia + produto + ação,to innovate,Life of a product,innovar,革新する
 gebovi,"torcer, por um time",Esporte,gebo,,to root for (a team),Sport,alentar (a un equipo),応援する（チームを）
 kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind,reflexionar,じっくり考える
 samevi,"ordenar, pôr em ordem",Ordem,same,,to put in order,Order,poner en orden,並べる、整頓する
@@ -3578,14 +3578,14 @@ bobe,intelecto,O eu,,,intellect,The self,intelecto,知性
 bibe,mente,O eu,,,mind,The self,mente,心、精神
 bibu,instinto,O eu,,,instinct,The self,instinto,本能
 taza,prosperidade,Fortuna e duração,,,prosperity,Fortune and duration,prosperidad,繁栄
-taze,bonança,Fortuna e duração,,,"good times, calm",Fortune and duration,bonanza,順調な時期
+tazasu,bonança,Fortuna e duração,taza,prosperidade + objeto pequeno,"good times, calm",Fortune and duration,bonanza,順調な時期
 tazi,fortuna,Fortuna e duração,,,fortune,Fortune and duration,fortuna,運勢、巡り合わせ
-tazo,revés,Fortuna e duração,,,setback,Fortune and duration,"revés, contratiempo de la vida",つまずき、後退
+tazusu,revés,Fortuna e duração,tazu,adversidade + objeto pequeno,setback,Fortune and duration,"revés, contratiempo de la vida",つまずき、後退
 tazu,adversidade,Fortuna e duração,,,adversity,Fortune and duration,adversidad,逆境
 utatu,eterno retorno,Palíndromos,,depois e antes,eternal return,Palindromes,eterno retorno,永劫回帰
-tezi,permanência,Fortuna e duração,,,permanence,Fortune and duration,permanencia,持続、永続
+eretine,permanência,Fortuna e duração,ere,continuar + tempo,permanence,Fortune and duration,permanencia,持続、永続
 tezo,impermanência,Fortuna e duração,,,impermanence,Fortune and duration,impermanencia,無常
-tezu,finitude,Fortuna e duração,,,finitude,Fortune and duration,finitud,有限性
+itatine,finitude,Fortuna e duração,ita,fim + tempo,finitude,Fortune and duration,finitud,有限性
 kadavi,filosofar,Saberes,kada,,to philosophize,Fields of knowledge,filosofar,哲学する
 moyi,meditar,Ações do interior,,,to meditate,Inner actions,meditar,瞑想する
 moye,contemplar,Ações do interior,,,to contemplate,Inner actions,contemplar,じっと眺める、観想する
@@ -4111,39 +4111,39 @@ viya,telescópio,Corpo,,,telescope,Body,telescopio,望遠鏡
 izesabi,astronauta,Profissões,izesa,pessoa de foguete,astronaut,Professions,astronauta,宇宙飛行士
 keyidave,método científico,Expressão,keyi,ciência + caminho,scientific method,Expressions,método científico,科学的方法
 nala,tendência de alta,Preço em movimento,,,uptrend,Price in motion,tendencia alcista,上昇トレンド
-nale,recuperação de preço,Preço em movimento,,,price rebound,Price in motion,recuperación de precio,反発（価格の）
+nalasu,recuperação de preço,Preço em movimento,nala,tendência de alta + objeto pequeno,price rebound,Price in motion,recuperación de precio,反発（価格の）
 nali,lateralização,Preço em movimento,,,"sideways market, ranging",Price in motion,lateralización,横ばい相場
-nalo,correção de preço,Preço em movimento,,,price correction,Price in motion,corrección de precio,調整（価格の）
+nalusu,correção de preço,Preço em movimento,nalu,tendência de baixa + objeto pequeno,price correction,Price in motion,corrección de precio,調整（価格の）
 nalu,tendência de baixa,Preço em movimento,,,downtrend,Price in motion,tendencia bajista,下降トレンド
-nela,resistência de preço,Preço em movimento,,,price resistance,Price in motion,resistencia de precio,抵抗線
-neli,preço atual,Preço em movimento,,,current price,Price in motion,precio actual,現在の価格
-nelu,suporte de preço,Preço em movimento,,,price support,Price in motion,soporte de precio,支持線
+deganema,resistência de preço,Preço em movimento,dega,telhado + preço,price resistance,Price in motion,resistencia de precio,抵抗線
+tinenema,preço atual,Preço em movimento,tine,tempo + preço,current price,Price in motion,precio actual,現在の価格
+dosunema,suporte de preço,Preço em movimento,dosu,chão + preço,price support,Price in motion,soporte de precio,支持線
 nila,máxima do candle,Preço em movimento,,,candle high,Price in motion,máximo de la vela,ローソク足の高値
 nili,candle,Preço em movimento,,,"candle (price chart), candlestick",Price in motion,vela (de gráfico),ローソク足
 nilu,mínima do candle,Preço em movimento,,,candle low,Price in motion,mínimo de la vela,ローソク足の安値
-nola,rompimento de preço,Preço em movimento,,,price breakout,Price in motion,ruptura de precio,ブレイクアウト（価格の）
-noli,teste de nível,Preço em movimento,,,test of a level,Price in motion,prueba de nivel,価格帯の試し
-nolu,falso rompimento,Preço em movimento,,,false breakout,Price in motion,falsa ruptura,だまし（偽のブレイクアウト）
+uvinema,rompimento de preço,Preço em movimento,uvi,quebrar + preço,price breakout,Price in motion,ruptura de precio,ブレイクアウト（価格の）
+ufrinema,teste de nível,Preço em movimento,ufri,tocar + preço,test of a level,Price in motion,prueba de nivel,価格帯の試し
+uvinemasu,falso rompimento,Preço em movimento,uvi,quebrar + preço + objeto pequeno,false breakout,Price in motion,falsa ruptura,だまし（偽のブレイクアウト）
 nula,euforia do mercado,Preço em movimento,,,market euphoria,Price in motion,euforia del mercado,熱狂相場
-nule,ganância,Preço em movimento,,,greed,Price in motion,codicia,強欲（市場の）
+namehemu,ganância,Preço em movimento,name,dinheiro + escravo,greed,Price in motion,codicia,強欲（市場の）
 nuli,sentimento do mercado,Preço em movimento,,,market sentiment,Price in motion,sentimiento del mercado,市場心理
-nulo,medo do mercado,Preço em movimento,,,market fear,Price in motion,miedo del mercado,恐怖（市場の）
+omadopu,medo do mercado,Preço em movimento,oma,temer + mercado,market fear,Price in motion,miedo del mercado,恐怖（市場の）
 nulu,capitulação,Preço em movimento,,,capitulation,Price in motion,capitulación,投げ売り
 nata,operação de longo prazo,Operações,,,"long-term trade, position trade",Operations,operación de largo plazo,長期トレード
-nate,swing trade,Operações,,,swing trade,Operations,swing trade,スイングトレード
+tanodopu,swing trade,Operações,tano,semana + mercado,swing trade,Operations,swing trade,スイングトレード
 nati,"operação de mercado, trade",Operações,,,trade (market operation),Operations,"operación de mercado, trade",トレード（売買）
-nato,day trade,Operações,,,day trade,Operations,day trade,デイトレード
+otedopu,day trade,Operações,ote,dia + mercado,day trade,Operations,day trade,デイトレード
 natu,scalping,Operações,,,scalping,Operations,scalping,スキャルピング
-neta,ordem de entrada,Operações,,,entry order,Operations,orden de entrada,買い・売りの注文（開始）
-neti,ordem de negociação,Operações,,,trading order,Operations,orden de negociación,取引注文
-netu,ordem de saída,Operações,,,exit order,Operations,orden de salida,決済注文
+asikuse,ordem de entrada,Operações,asi,entrar + contrato,entry order,Operations,orden de entrada,買い・売りの注文（開始）
+emokuse,ordem de negociação,Operações,emo,pedir + contrato,trading order,Operations,orden de negociación,取引注文
+isakuse,ordem de saída,Operações,isa,sair + contrato,exit order,Operations,orden de salida,決済注文
 nita,"take profit, alvo de lucro",Operações,,,"take profit, profit target",Operations,"take profit, objetivo de ganancia",利益確定（目標）
-nite,stop móvel,Operações,,,trailing stop,Operations,stop móvil,トレーリングストップ
+bovidosu,stop móvel,Operações,bovi,andar + chão,trailing stop,Operations,stop móvil,トレーリングストップ
 niti,ponto de equilíbrio,Operações,,,break-even point,Operations,punto de equilibrio,損益分岐点
 nitu,"stop loss, stop",Operações,,,stop loss,Operations,"stop loss, stop",損切り（ストップロス）
-nota,ordem a mercado,Operações,,,market order,Operations,orden a mercado,成行注文
+dopukuse,ordem a mercado,Operações,dopu,mercado + contrato,market order,Operations,orden a mercado,成行注文
 note,ordem stop,Operações,,,stop order,Operations,orden stop,逆指値注文
-notu,ordem limitada,Operações,,,limit order,Operations,orden limitada,指値注文
+nemakera,ordem limitada,Operações,nema,preço + regra,limit order,Operations,orden limitada,指値注文
 nuti,tempo gráfico,Operações,,,time frame,Operations,temporalidad (de gráfico),時間足
 nana,alavancagem,Posição e risco,,,leverage,Position and risk,apalancamiento,レバレッジ
 namedosu,margem de garantia,Posição e risco,name,dinheiro + chão,margin (collateral),Position and risk,margen de garantía,証拠金
@@ -4165,55 +4165,55 @@ nuni,volume negociado,Posição e risco,,,trading volume,Position and risk,volum
 nunusa,derrapagem de preço,Posição e risco,nunu,spread + objeto grande,slippage,Position and risk,deslizamiento de precio,スリッページ
 nunu,spread,Posição e risco,,,spread,Position and risk,spread,スプレッド（価格差）
 nada,banco central,Mercado e economia,,,central bank,Market and economy,banco central,中央銀行
-nade,banco de investimento,Mercado e economia,,,investment bank,Market and economy,banco de inversión,投資銀行
+namevemi,banco de investimento,Mercado e economia,name,dinheiro + empresa,investment bank,Market and economy,banco de inversión,投資銀行
 nadi,instituição financeira,Mercado e economia,,,financial institution,Market and economy,institución financiera,金融機関
-nado,corretora,Mercado e economia,,,brokerage,Market and economy,corredora de bolsa,証券会社、ブローカー
+izivemi,corretora,Mercado e economia,izi,meio + empresa,brokerage,Market and economy,corredora de bolsa,証券会社、ブローカー
 nadu,casa de câmbio,Mercado e economia,,,currency exchange office,Market and economy,casa de cambio,両替所
-neda,opção de compra,Mercado e economia,,,call option,Market and economy,opción de compra,コールオプション
+ikrikuse,opção de compra,Mercado e economia,ikri,comprar + contrato,call option,Market and economy,opción de compra,コールオプション
 nede,contrato futuro,Mercado e economia,,,futures contract,Market and economy,contrato de futuros,先物契約
-nedi,derivativo,Mercado e economia,,,derivative (finance),Market and economy,derivado (financiero),金融派生商品
-nedu,opção de venda,Mercado e economia,,,put option,Market and economy,opción de venta,プットオプション
+kusekopi,derivativo,Mercado e economia,kuse,contrato + papel,derivative (finance),Market and economy,derivado (financiero),金融派生商品
+irkikuse,opção de venda,Mercado e economia,irki,vender + contrato,put option,Market and economy,opción de venta,プットオプション
 nida,criptomoeda,Mercado e economia,,,cryptocurrency,Market and economy,criptomoneda,暗号資産
-nide,commodity,Mercado e economia,,,commodity,Market and economy,commodity,商品（コモディティ）
+pedinimo,commodity,Mercado e economia,pedi,terra + produto,commodity,Market and economy,commodity,商品（コモディティ）
 nidi,ativo financeiro,Mercado e economia,,,financial asset,Market and economy,activo financiero,金融資産
-nido,renda fixa,Mercado e economia,,,fixed income,Market and economy,renta fija,債券（固定収益）
+keraname,renda fixa,Mercado e economia,kera,regra + dinheiro,fixed income,Market and economy,renta fija,債券（固定収益）
 nidu,poupança,Mercado e economia,,,savings account,Market and economy,cuenta de ahorros,普通預金、貯蓄
-noda,expansão econômica,Mercado e economia,,,economic expansion,Market and economy,expansión económica,好況（景気の拡大）
-nodi,ciclo econômico,Mercado e economia,,,economic cycle,Market and economy,ciclo económico,景気循環
+nimasa,expansão econômica,Mercado e economia,nima,economia + objeto grande,economic expansion,Market and economy,expansión económica,好況（景気の拡大）
+nimati,ciclo econômico,Mercado e economia,nima,economia + momento,economic cycle,Market and economy,ciclo económico,景気循環
 nodo,desaceleração econômica,Mercado e economia,,,economic slowdown,Market and economy,desaceleración económica,景気の減速
-nodu,recessão,Mercado e economia,,,recession,Market and economy,recesión,不況
+nimasu,recessão,Mercado e economia,nima,economia + objeto pequeno,recession,Market and economy,recesión,不況
 nuda,PIB,Mercado e economia,,,GDP,Market and economy,PIB,国内総生産（GDP）
 nudi,indicador econômico,Mercado e economia,,,economic indicator,Market and economy,indicador económico,経済指標
 naxa,análise fundamentalista,Análise técnica,,,fundamental analysis,Technical analysis,análisis fundamental,ファンダメンタル分析
 naxi,análise de mercado,Análise técnica,,,market analysis,Technical analysis,análisis de mercado,市場分析
 naxu,análise técnica,Análise técnica,,,technical analysis,Technical analysis,análisis técnico,テクニカル分析
-nexa,média móvel longa,Análise técnica,,,long moving average,Technical analysis,media móvil larga,長期移動平均線
-nexi,média móvel,Análise técnica,,,moving average,Technical analysis,media móvil,移動平均線
-nexu,média móvel curta,Análise técnica,,,short moving average,Technical analysis,media móvil corta,短期移動平均線
+bovinokisa,média móvel longa,Análise técnica,bovi,andar + número + objeto grande,long moving average,Technical analysis,media móvil larga,長期移動平均線
+bovinoki,média móvel,Análise técnica,bovi,andar + número,moving average,Technical analysis,media móvil,移動平均線
+bovinokisu,média móvel curta,Análise técnica,bovi,andar + número + objeto pequeno,short moving average,Technical analysis,media móvil corta,短期移動平均線
 nixa,topo do canal,Análise técnica,,,top of the channel,Technical analysis,techo del canal,チャネルの上限
 nixi,canal de preço,Análise técnica,,,price channel,Technical analysis,canal de precio,価格チャネル
 nixu,fundo do canal,Análise técnica,,,bottom of the channel,Technical analysis,piso del canal,チャネルの下限
-noxa,sobrecomprado,Análise técnica,,,overbought,Technical analysis,sobrecomprado,買われすぎ
-noxi,oscilador,Análise técnica,,,oscillator,Technical analysis,oscilador,オシレーター
-noxu,sobrevendido,Análise técnica,,,oversold,Technical analysis,sobrevendido,売られすぎ
+ikrisa,sobrecomprado,Análise técnica,ikri,comprar + objeto grande,overbought,Technical analysis,sobrecomprado,買われすぎ
+yulenoki,oscilador,Análise técnica,yule,onda + número,oscillator,Technical analysis,oscilador,オシレーター
+irkisa,sobrevendido,Análise técnica,irki,vender + objeto grande,oversold,Technical analysis,sobrevendido,売られすぎ
 nuxa,mercado agitado,Análise técnica,,,choppy market,Technical analysis,mercado agitado,荒い値動き
 nuxi,volatilidade,Análise técnica,,,volatility,Technical analysis,volatilidad,値動きの大きさ（ボラティリティ）
 nuxu,mercado parado,Análise técnica,,,flat market,Technical analysis,mercado quieto,動きのない相場
 naya,conta real,Teste e método,,,live account,Test and method,cuenta real,本番口座
 nayi,conta de negociação,Teste e método,,,trading account,Test and method,cuenta de negociación,取引口座
-naye,conta de banco,Comércio,,,bank account,Commerce,cuenta de banco,銀行口座
+nuya,conta de banco,Comércio,,,bank account,Commerce,cuenta de banco,銀行口座
 nayu,conta demo,Teste e método,,,demo account,Test and method,cuenta demo,デモ口座
-neya,teste em tempo real,Teste e método,,,real-time test,Test and method,prueba en tiempo real,フォワードテスト
-neyi,teste de estratégia,Teste e método,,,strategy test,Test and method,prueba de estrategia,戦略テスト
-neyu,backtest,Teste e método,,,backtest,Test and method,backtest,バックテスト
+tinekiyo,teste em tempo real,Teste e método,tine,tempo + pesquisa,real-time test,Test and method,prueba en tiempo real,フォワードテスト
+kimekiyo,teste de estratégia,Teste e método,kime,ideia + pesquisa,strategy test,Test and method,prueba de estrategia,戦略テスト
+tenikiyo,backtest,Teste e método,teni,passado + pesquisa,backtest,Test and method,backtest,バックテスト
 niya,setup,Teste e método,,,setup (trading),Test and method,setup,セットアップ（取引の形）
-niye,gatilho de entrada,Teste e método,,,entry trigger,Test and method,gatillo de entrada,エントリーのきっかけ
+asitine,gatilho de entrada,Teste e método,asi,entrar + tempo,entry trigger,Test and method,gatillo de entrada,エントリーのきっかけ
 niyi,sinal de entrada,Teste e método,,,entry signal,Test and method,señal de entrada,エントリーの合図
 nativi,operar no mercado,Operações,nati,,to trade (in the market),Operations,operar en el mercado,売買する、トレードする
 nanavi,alavancar,Posição e risco,nana,,to leverage,Position and risk,apalancar,レバレッジをかける
 nanuvi,zerar a posição,Posição e risco,nanu,,to close out the position,Position and risk,cerrar la posición,ポジションをすべて閉じる
-nolavi,romper,Preço em movimento,nola,,to break out,Price in motion,romper (superar un nivel),ブレイクアウトする
-nalovi,"corrigir, o preço",Preço em movimento,nalo,,to correct (price),Price in motion,corregir (el precio),調整する（価格が）
+uvinemavi,romper,Preço em movimento,uvi,quebrar + preço + ação,to break out,Price in motion,romper (superar un nivel),ブレイクアウトする
+nalusuvi,"corrigir, o preço",Preço em movimento,nalu,tendência de baixa + objeto pequeno + ação,to correct (price),Price in motion,corregir (el precio),調整する（価格が）
 natibi,trader,Operações,nati,,trader,Operations,trader,トレーダー
 dopukahe,diário de operações,Expressão,dopu,mercado + livro,trading journal,Expressions,diario de operaciones,取引日誌
 dopukuno,"robô de operações, expert advisor",Expressão,dopu,mercado + robô,"trading bot, expert advisor",Expressions,"robot de operaciones, expert advisor",自動売買ボット
@@ -4667,7 +4667,7 @@ pilokena,coador,Objetos,pilo,água + rede,strainer,Objects,colador fino,こし�
 visesi,utensílio de cozinha,Objetos,vise,o que se usa com a panela,kitchen utensil,Objects,utensilio de cocina,台所用品
 panokena,peneira,Objetos,pano,pó + rede,sieve,Objects,cernidor,ふるい
 visesa,escorredor,Objetos,vise,"utensílio grande, de escorrer",colander,Objects,escurridor,水切りざる
-dopa,churrascaria,Comércio e trabalho,,,steakhouse,Shops and work,parrilla (restaurante),ステーキ店
+prifodiso,churrascaria,Comércio e trabalho,prifo,carne + casa,steakhouse,Shops and work,parrilla (restaurante),ステーキ店
 dope,pizzaria,Comércio e trabalho,,,pizzeria,Shops and work,pizzería,ピザ屋
 dupa,confeitaria,Comércio e trabalho,,,pastry shop,Shops and work,"pastelería, confitería",ケーキ屋
 dipu,açougue,Comércio e trabalho,,,butcher shop,Shops and work,carnicería,肉屋
@@ -4702,7 +4702,7 @@ prukusu,bomba de chimarrão,Objetos,pruku,pequeno objeto de amargo,mate straw,Ob
 prukuri,erva-mate,Refeições,pruku,vida de amargo,yerba mate,Meals,yerba mate,マテの葉
 prisihi,cardápio,Refeições,prisi,som ou saber de refeição,menu (food),Meals,"carta (de restaurante), menú de comidas",メニュー、献立
 doyasi,guardanapo,Casa,doya,objeto de mesa,napkin,House,servilleta,ナプキン
-dipebi,padeiro,Profissões,dipe,,baker,Professions,panadero,パン職人
+proyubi,padeiro,Profissões,proyu,pão + pessoa,baker,Professions,panadero,パン職人
 dipubi,açougueiro,Profissões,dipu,,butcher,Professions,carnicero,肉屋の人
 dupabi,confeiteiro,Profissões,dupa,,pastry chef,Professions,pastelero,菓子職人
 viha,poncho,Roupa,,,poncho,Clothes,poncho,ポンチョ
@@ -4898,7 +4898,7 @@ izodi aridi,sudeste,Expressão,,sul leste,southeast,Expressions,sureste,南東
 izedi iradi,noroeste,Expressão,,norte oeste,northwest,Expressions,noroeste,北西
 izodi iradi,sudoeste,Expressão,,sul oeste,southwest,Expressions,suroeste,南西
 mibedisobi,"ministro, ministra",Casas públicas,mibe,governo + casa + pessoa,minister,Public buildings,"ministro, ministra",大臣
-nopavi,aposentar-se,Pagamentos,nopa,,to retire,Payments,jubilarse,定年退職する
+itavimovi,aposentar-se,Pagamentos,ita,fim + trabalho + ação,to retire,Payments,jubilarse,定年退職する
 kuyavi,analisar,Documentos,kuya,análise + ação,to analyze,Documents,analizar,分析する
 odebi,guia,"Ação e relação, lugar",ode,,guide,"Action and relation, place",guía (persona),案内人、ガイド
 irahoxibi,"assassino, assassina",Crime,ira,morte + crime + pessoa,murderer,Crime,"asesino, asesina",殺人犯
@@ -4908,7 +4908,7 @@ kezibi,historiador,Profissões,kezi,,historian,Professions,historiador,歴史家
 sokubi,cineasta,Imagem,soku,,filmmaker,Image,cineasta,映画監督
 lazebi,monge,O sagrado,laze,,monk,The sacred,monje,修道士、僧
 varibi,lutador,Esporte,vari,luta + pessoa,fighter,Sport,luchador,戦う人、闘士
-nopabi,aposentado,Pagamentos,nopa,,"retired, retiree",Payments,jubilado,年金生活者、退職者
+itavimobi,aposentado,Pagamentos,ita,fim + trabalho + pessoa,"retired, retiree",Payments,jubilado,年金生活者、退職者
 elisi,exemplo,"Ação e relação, ligação",eli,,example,"Action and relation, linking",ejemplo,例
 duhebu,pirata,Crime,duhe,pequena pessoa de mar,pirate,Crime,pirata,海賊
 duheba,almirante,Militar,duhe,grande pessoa de mar,admiral,Military,almirante,提督
@@ -6629,7 +6629,7 @@ vagasu,"gatilho, de arma",Militar,vaga,pequeno objeto da pistola,trigger (of a g
 kenivi,"anexar, um arquivo",Mundo digital,keni,ação com arquivo,to attach (a file),Digital world,adjuntar (un archivo),添付する
 kiruvi,supor,Raciocínio,kiru,ação de hipótese,"to assume, to suppose",Reasoning,suponer,仮定する
 hikehi,"enquete, pesquisa de opinião",Comunicação,hike,informação da pergunta,"poll, opinion survey, opinion poll",Communication,encuesta (de opinión),世論調査
-nemiti,leilão,Comércio,nemi,momento da venda,auction,Commerce,subasta,競売、オークション
+nemagime,leilão,Comércio,nema,preço + jogo,auction,Commerce,subasta,競売、オークション
 nimisa,atacado,Comércio,nimi,grande objeto do comércio,wholesale,Commerce,venta al por mayor,卸売
 nimisu,varejo,Comércio,nimi,pequeno objeto do comércio,retail,Commerce,venta al por menor,小売
 dupebi,fabricante,Profissões,dupe,pessoa da fábrica,"manufacturer, maker",Professions,fabricante,メーカー、製造業者
@@ -7862,7 +7862,7 @@ bevati,voo,Viagem,beva,momento de voar,flight,Travel,vuelo,フライト、飛行
 atrihi,reserva (de hotel ou mesa),Viagem,atri,som de escolher,"reservation, booking",Travel,"reserva, reservación",予約
 atrivi,reservar,Viagem,atri,ação de escolher,to book,Travel,reservar,予約する
 dufodi,alfândega,Viagem,,,customs,Travel,aduana,税関
-numodi,"pedágio, caixa de pagamento",Cidade,numo,lugar de pagar,"toll booth, toll, checkout counter",City,"peaje, caja de la tienda",料金所、レジ
+napidi,"pedágio, caixa de pagamento",Cidade,napi,pagamento + lugar,"toll booth, toll, checkout counter",City,"peaje, caja de la tienda",料金所、レジ
 dipi,mercearia,Casas públicas,,,grocery store,Public buildings,"almacén, tienda de comestibles",食料品店
 disasa,arranha-céu,Cidade,disa,grande objeto de prédio,skyscraper,City,rascacielos,超高層ビル
 dubudi,estacionamento,Cidade,dubu,lugar de vaga,parking lot,City,"estacionamiento, aparcamiento",駐車場
@@ -7962,7 +7962,7 @@ teluvibe,capa de chuva,Trajes e acessórios,telu,chuva + roupa,raincoat,Attire a
 aniru bogo,salto alto,Trajes e acessórios,,,high heel,Attire and accessories,tacón alto,ハイヒール
 sevuvoni,tela de pintura,Artes visuais,sevu,pintura + tecido,canvas,Visual arts,lienzo,カンバス
 asu po veyu,destrancar,Ações,,,to unlock,Actions,abrir con llave,鍵を開ける
-ve nule,ganancioso,Temperamento,,,greedy,Temperament,codicioso,欲張りな
+ve namehemu,ganancioso,Temperamento,,,greedy,Temperament,codicioso,欲張りな
 ve vonisase,listrado,Costura,,,striped,Sewing,"a rayas, rayado",しま模様の
 ve vuni,estampado,Costura,,,patterned,Sewing,estampado,柄物の
 prosivesa,"taça de vinho, taça",Objetos,prosi,vinho + copo,wine glass,Objects,"copa de vino, copa",ワイングラス
@@ -8282,8 +8282,8 @@ berikopi,atestado médico,Documentos,beri,médico + papel,medical certificate,Do
 homasi,algemas,Crime,homa,objeto de prisão,handcuffs,Crime,esposas (de policía),手錠
 vadename,frete,Pagamentos,vade,viagem + dinheiro,"shipping cost, freight",Payments,"flete, gastos de envío",送料
 duhasi,caixa eletrônico,Finanças,duha,objeto de banco,"ATM, cash machine",Finance,cajero automático,ATM（現金自動預け払い機）
-kopo pa naye,cartão de débito,Pagamentos,,,debit card,Payments,tarjeta de débito,デビットカード
-nayehi,extrato bancário,Finanças,naye,som de conta de banco,bank statement,Finance,extracto bancario,取引明細書
+kopo pa nuya,cartão de débito,Pagamentos,,,debit card,Payments,tarjeta de débito,デビットカード
+nuyahi,extrato bancário,Finanças,nuya,conta de banco + talvez,bank statement,Finance,extracto bancario,取引明細書
 duhahi,depósito bancário,Finanças,duha,som de banco,"bank deposit, deposit",Finance,depósito bancario,預け入れ
 napihi,cheque,Pagamentos,napi,som de pagamento,"bank check, cheque",Payments,cheque,小切手
 novakopi,nota fiscal,Comércio,nova,imposto + papel,sales receipt,Commerce,factura de venta,領収証
@@ -8302,11 +8302,11 @@ devimabo,passeata,Política,devi,rua + povo,protest march,Politics,"marcha de pr
 omixovimo,"voluntariado, trabalho voluntário",Convivência,omixo,voluntário + trabalho,"volunteering, volunteer work",Living together,voluntariado,ボランティア活動
 dureviko,energia solar,Física,dure,sol + eletricidade,"solar energy, solar power",Physics,energía solar,太陽エネルギー
 tiloviko,energia eólica,Física,tilo,vento + eletricidade,"wind power, wind energy",Physics,energía eólica,風力
-depa pa sopo,usina nuclear,Vias e fábricas,,,"nuclear plant, nuclear power plant",Roads and factories,central nuclear,原子力発電所
+vikodupe pa sopo,usina nuclear,Vias e fábricas,,,"nuclear plant, nuclear power plant",Roads and factories,central nuclear,原子力発電所
 kanepetu,lixo eletrônico,Mundo digital,kane,computador + lixo,"e-waste, electronic waste",Digital world,basura electrónica,電子ごみ
 debaboru,aquecimento global,Clima,deba,mundo + febre,global warming,Climate,calentamiento global,地球温暖化
-bime pa bito,direitos humanos,Vínculos legais,,,human rights,Legal ties,derechos humanos,人権
-bime pa mubu,cidadania,Vínculos legais,,,citizenship,Legal ties,ciudadanía,市民権
+akribamo pa bito,direitos humanos,Vínculos legais,,,human rights,Legal ties,derechos humanos,人権
+akribamo pa mubu,cidadania,Vínculos legais,,,citizenship,Legal ties,ciudadanía,市民権
 uriha koha,notícia falsa,Publicação,,,fake news,Publishing,noticia falsa,偽ニュース
 kohahike,entrevista coletiva,Publicação,koha,notícia + pergunta,press conference,Publishing,rueda de prensa,記者会見
 vukasu,cartucho de tinta,Aparelhos,vuka,pequeno objeto de impressora,"ink cartridge, cartridge",Devices,cartucho de tinta,インクカートリッジ

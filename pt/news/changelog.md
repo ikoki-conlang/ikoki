@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.068a (dezembro de 2026)
+
+O dinheiro, o comércio, o mercado e as funções de trabalho estão em ordem.
+
+- **99 compostas novas:** *irkibi* vendedor, *ikribi* cliente, *vemivoma* empresário.
+- **O gráfico como uma casa:** *deganema* resistência de preço, *dosunema* suporte de preço.
+- **Séries que dá para adivinhar:** o que é dinheiro termina em *name* (*ahuname* crédito, *tinename* aluguel).
+- **Fáceis de lembrar:** *izenema* inflação, *itavimo* aposentadoria, *nemagime* leilão.
+- **Mudanças do dia a dia:** pagar agora é *napivi*, e restaurante é *presidiso*.
+- **Tradutor:** a bolsa que cai não é mais a de carregar, "abaixo de" não vira mais "descer", e falir, ações e romper a resistência saem certos; em japonês, aluguel, conta no banco e gerente de loja também.
+
 ## 0.067b (dezembro de 2026)
 
 - **Maior e menor** agora são a escala, *gifi*, com os mesmos finais dos intervalos: *gifisa* modo maior, *gifisu* modo menor. Substituem os nomes feitos com sol e lua.

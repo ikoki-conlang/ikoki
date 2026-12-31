@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.067b_
+_Versão 0.068a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -83,10 +83,9 @@ Tempo e ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taga* lançamento |  | *tagi* funcionamento | *tago* manutenção | *tagu* desativação |
-| **E** | *tega* inovação |  | *tegi* fabricação |  |  |
+| **A** | *taga* lançamento |  | *tagi* funcionamento |  | *tagu* desativação |
 
-**Palavras maiores:** *tagavi* lançar um produto, *tagovi* fazer manutenção, *tegavi* inovar, *tegivi* fabricar.
+**Palavras maiores:** *tagavi* lançar um produto.
 
 ## T-V: Acontecimentos
 
@@ -153,7 +152,7 @@ Tempo e quantidade.
 | **O** | *tona* hora |  |  | *tono* século | *tonu* ano |
 | **U** |  | *tune* mês | *tuni* momento |  | *tunu* segundo |
 
-**Palavras maiores:** *tanosodi* fim de semana, *tenibayo* fóssil, *tenikeyi* arqueologia, *tenira* dinossauro, *teniru* recentemente, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
+**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenikeyi* arqueologia, *tenikiyo* backtest, *tenira* dinossauro, *teniru* recentemente, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
 
 ## T-D: Clima e estações
 
@@ -198,12 +197,12 @@ Tempo e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taza* prosperidade | *taze* bonança | *tazi* fortuna | *tazo* revés | *tazu* adversidade |
-| **E** |  |  | *tezi* permanência | *tezo* impermanência | *tezu* finitude |
+| **A** | *taza* prosperidade |  | *tazi* fortuna |  | *tazu* adversidade |
+| **E** |  |  |  | *tezo* impermanência |  |
 | **I** |  |  | *tizi* hoje |  |  |
 | **U** | *tuza* manhã |  |  |  |  |
 
-**Palavras maiores:** *tuzasu* orvalho.
+**Palavras maiores:** *tazasu* bonança, *tazusu* revés, *tuzasu* orvalho.
 
 ## T-T: Relógios
 

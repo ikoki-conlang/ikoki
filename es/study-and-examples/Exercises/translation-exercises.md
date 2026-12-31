@@ -9,7 +9,7 @@ Muchas veces hay más de una buena respuesta. Estas son las que se usan en los t
 ## Desde el Ikoki
 
 1. *Bi evu pi diye.*
-2. *To uda vofi su diye.*
+2. *To uda vadebi su diye.*
 3. *Dime gi ki?*
 4. *Gemi to ita.*
 5. *Mabovido to iga ada.*

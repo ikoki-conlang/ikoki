@@ -281,8 +281,8 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi unema. | This is very expensive. | Isso é muito caro. |
 | Da gi afehu. | This is very important. | Isso é muito importante. |
 | Da gi bam boli. | This is my son. | Este é meu filho. |
-| Vofi pri ogi. | The passenger is waiting. | O passageiro está esperando. |
-| Vofi to ika vadevile. | The passenger forgot the suitcase. | O passageiro esqueceu a mala. |
+| Vadebi pri ogi. | The passenger is waiting. | O passageiro está esperando. |
+| Vadebi to ika vadevile. | The passenger forgot the suitcase. | O passageiro esqueceu a mala. |
 | Vido gi pe vidopule. | The car is out of gas. | O carro está sem gasolina. |
 | Sekikuho gi safi. | The traffic light is red. | O semáforo está vermelho. |
 | Ope xe pi debo. | Turn right at the corner. | Vire à direita na esquina. |
@@ -324,7 +324,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Be ahimu kre epibo. | You must be hungry. | Você deve estar com fome. |
 | Ba fape dave. | I know the way. | Eu conheço o caminho. |
 | Bam bise eribovi. | My foot hurts. | Meu pé dói. |
-| Bi kre naye pi duha. | She has a bank account. | Ela tem uma conta no banco. |
+| Bi kre nuya pi duha. | She has a bank account. | Ela tem uma conta no banco. |
 | Ba ipli vi be eyi. | I hope you come back. | Eu espero que você volte. |
 | Ba gi amiru bito. | I am a happy person. | Eu sou uma pessoa feliz. |
 | Tizi bi gi urima. | Today she is sad. | Hoje ela está triste. |
@@ -442,8 +442,8 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Pu ki eda? | Where are you going? | Para onde você vai? |
 | Ku be to hu kalovi ba? | Why didn't you call me? | Por que você não me ligou? |
 | Gi iki? | How are you doing? | Tudo bem com você? |
-| Vofi mi eda pu vuda. | The passenger wants to go to the airport. | O passageiro quer ir para o aeroporto. |
-| To uda vofi su diye. | I took the passenger to the hospital. | Eu levei o passageiro até o hospital. |
+| Vadebi mi eda pu vuda. | The passenger wants to go to the airport. | O passageiro quer ir para o aeroporto. |
+| To uda vadebi su diye. | I took the passenger to the hospital. | Eu levei o passageiro até o hospital. |
 | Xiva gi umifa, alu telu to izu. | The traffic is bad because it rained. | O trânsito está ruim porque choveu. |
 | To iga vido ape dopu. | I stopped the car near the market. | Eu parei o carro perto do mercado. |
 | Ope xo uta dovu. | Turn left after the bridge. | Vire à esquerda depois da ponte. |
@@ -561,7 +561,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Oko bito evu pi da vemi? | How many people work in this company? | Quantas pessoas trabalham nesta empresa? |
 | Ba evu uvu alu hu gle kre voma. | I work for myself because I don't like having a boss. | Trabalho por conta própria porque não gosto de ter chefe. |
 | Ba ode duno uni tona pi na ote. | I drive twelve hours a day. | Dirijo doze horas por dia. |
-| Nomu vi to kalovi uzita mi itia emokuho. | The customer who called yesterday wants to cancel the order. | O cliente que ligou ontem quer cancelar o pedido. |
+| Ikribi vi to kalovi uzita mi itia emokuho. | The customer who called yesterday wants to cancel the order. | O cliente que ligou ontem quer cancelar o pedido. |
 | Da vosu gi fe abivu efe efa. | This machine is faster than the other one. | Esta máquina é mais rápida do que a outra. |
 | Elu ba evu, elu ba ge uriga. | The more I work, the more tired I get. | Quanto mais eu trabalho, mais cansado eu fico. |
 | Ula da gi unima, da aimo agimu. | Although it is expensive, it is worth it. | Embora seja caro, vale a pena. |
@@ -600,7 +600,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Vofi to ika kalo pi dasu pa yo. | The passenger forgot the phone on the back seat. | O passageiro esqueceu o celular no banco de trás. |
+| Vadebi to ika kalo pi dasu pa yo. | The passenger forgot the phone on the back seat. | O passageiro esqueceu o celular no banco de trás. |
 | Bato mi vi ba iga ki? | Where do you want me to stop, sir? | Onde o senhor quer que eu pare? |
 | Be ma iga ada si. | You can stop right here. | Pode parar aqui mesmo. |
 | Xiva gi ve iga alu deyo. | The traffic is stopped because of an accident. | O trânsito está parado por causa de um acidente. |
@@ -718,7 +718,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | — Ke to igi? | — What happened? | — O que aconteceu? |
-| — Vemi to uvi kuse, la to hu numo. | — The company broke the contract, and did not pay. | — A empresa quebrou o contrato, e não pagou. |
+| — Vemi to uvi kuse, la to hu napivi. | — The company broke the contract, and did not pay. | — A empresa quebrou o contrato, e não pagou. |
 | — Uku kre ve kofovi kuse? | — Do you have the signed contract? | — Você tem o contrato assinado? |
 | — Ha, la ba kre kisosu. | — Yes, and I have the messages. | — Sim, e eu tenho as mensagens. |
 | — Le, abo ma avu hava. | — Then, we can file a complaint. | — Então, nós podemos fazer uma petição inicial. |
@@ -808,12 +808,12 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Nema adi ape nela. | The price gets close to the resistance. | O preço chega perto da resistência de preço. |
-| Di nolavi, po ze nuni. | It breaks out, with high volume. | Ele rompe, com volume negociado alto. |
+| Di uvinemavi, po ze nuni. | It breaks out, with high volume. | Ele rompe, com volume negociado alto. |
 | Ba ogi usati pa nili. | I wait for the close of the candle. | Eu espero o encerramento do candle. |
 | Niyi aru pi nuti duno ono. | The entry signal appears on the fifteen-minute time frame. | O sinal de entrada surge no tempo gráfico de quinze. |
 | Ba ikri nena. | I buy one lot. | Eu compro um lote. |
-| Ba aisu nitu zos nelu. | I place the stop loss below the support. | Eu coloco o stop loss embaixo do suporte de preço. |
-| Nema eyi: da to gi nolu. | The price comes back: it was a false breakout. | O preço volta: isso foi um falso rompimento. |
+| Ba aisu nitu zos dosunema. | I place the stop loss below the support. | Eu coloco o stop loss embaixo do suporte de preço. |
+| Nema eyi: da to gi uvinemasu. | The price comes back: it was a false breakout. | O preço volta: isso foi um falso rompimento. |
 | Nitu usa nati. | The stop loss closes the trade. | O stop loss fecha a operação de mercado. |
 | Ba udi uno nihi, ale kire. | I lose one percent, according to the plan. | Eu perco um por cento, conforme o plano. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |
@@ -824,7 +824,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Nema avu une ke: di ize, di izo, lu di ge pi nali. | The price does three things: it goes up, it goes down, or it moves sideways. | O preço faz três coisas: ele sobe, ele desce, ou ele fica em lateralização. |
 | Nana ane ogino, la ane onigo. | Leverage increases the profit, and increases the loss. | A alavancagem aumenta o lucro, e aumenta o prejuízo. |
-| Neyu hu gi texa. | A backtest is not the future. | Um backtest não é o futuro. |
+| Tenikiyo hu gi texa. | A backtest is not the future. | Um backtest não é o futuro. |
 | Ka hu kre ivikera udi. | Those who have no discipline lose. | Quem não tem disciplina perde. |
 | Dopu hu ake ka be gi. | The market does not know who you are. | O mercado não sabe quem você é. |
 | Nani aipa ba. Nema hu aipa. | The size of the position depends on me. The price does not. | O tamanho da posição depende de mim. O preço não depende. |

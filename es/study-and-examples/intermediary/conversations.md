@@ -197,7 +197,7 @@
 | Da gi ve vonisase, la do gi sofi. | Este es a rayas, y aquel es azul. |
 | Uku ba ma vohevi di? | ¿Puedo probármelo? |
 | Durepide gi unima. | Las gafas de sol son caras. |
-| Uku apli kopo pa nave? | ¿Acepta tarjeta de crédito? |
+| Uku apli kopo pa ahuname? | ¿Acepta tarjeta de crédito? |
 | Ha. Uku mi vi ba kopivi di? | Sí. ¿Quiere que lo envuelva? |
 
 ## En la oficina
@@ -344,9 +344,9 @@
 |---|---|
 | Duhasi gi ki? | ¿Dónde está el cajero automático? |
 | Epe desi. | Al lado de la puerta. |
-| Bam kopo pa naye hu gevovi. | Mi tarjeta de débito no funciona. |
+| Bam kopo pa nuya hu gevovi. | Mi tarjeta de débito no funciona. |
 | Uku kre bem kohikopi? | ¿Tienes la cédula de identidad? |
-| Ha. La ba mi nayehi. | Sí. También quiero el extracto bancario. |
+| Ha. La ba mi nuyahi. | Sí. También quiero el extracto bancario. |
 | Ada di gi. Kemu po uriha koha la koxo. | Aquí está. Cuidado con las noticias falsas y las estafas. |
 
 ## En la clase de lengua

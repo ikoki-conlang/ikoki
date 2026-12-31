@@ -10,7 +10,7 @@
 2. *nisa* キロメートル、*nise* メートル、*nisi* 尺度、**?**、*nisu* ミリメートル
 3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
 4. *ponesa* 大きな山（物の）、*pone* 山積み、*papu* 積み重ね、**?**、*busonesu* ひとにぎり
-5. *vefa* パイロット、**?**、*vefi* 係員、*vefo* ウェイター、*vefu* 受付
+5. *vedabi* パイロット、**?**、*depibi* 係員、*vefo* ウェイター、*desibi* 受付
 6. *muda* 王国、*dabedela* 県、*mudi* 地方、**?**、*mudu* 地区
 7. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
 8. *mibediso* 省、*dehe* 局（役所の）、*duhi* 公的機関、**?**、*doho* 支所

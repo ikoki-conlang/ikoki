@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · Español · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 ## Visión general
 
@@ -17,7 +17,7 @@ Esto es una manera de archivar, no una teoría del mundo. La prueba es práctica
 | 1 | [**P**](../ontological-system/01-p-domain.md) | materia | relaciones: de, en, para | *pilo* agua, *pudo* piedra |
 | 2 | [**T**](../ontological-system/02-t-domain.md) | tiempo | tiempo verbal | *tizi* hoy, *ote* día |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | conocimiento | palabras de pregunta | *kahe* libro, *kihe* lengua, idioma |
-| 4 | [**B**](../ontological-system/04-b-domain.md) | la persona: cuerpo, familia y vida | personas | *bito* persona, *bime* derecho |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | la persona: cuerpo, familia y vida | personas | *bito* persona, *akribamo* derecho |
 | 5 | [**M**](../ontological-system/05-m-domain.md) | voluntad y sentimiento | poder, deber, querer | *mabo* pueblo, *erimo* nostalgia |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | ritmo: música, juegos y el andar de las cosas | volverse y ser | *gori* música, *gihi* nota musical |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | hacer: acción, trabajo y lo que se usa en él | funciones: ordinales, oraciones con "que" | *vido* auto, carro, *veyu* llave |

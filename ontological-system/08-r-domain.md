@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Life and form.
 | **O** |  | *prose* salad | *prosi* wine | *proso* sauce |  |
 | **U** | *prusa* appetizer, snack | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidori* parsley, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusepresa* pudding, flan, *prusetoda* whipped cream, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidiso* restaurant, *presidori* parsley, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusepresa* pudding, flan, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -165,7 +165,7 @@ Life and comparison.
 | **O** |  | *profe* butter | *profi* cheese | *profo* cream (dairy) |  |
 | **U** | *prufa* pie |  | *prufi* recipe | *prufo* egg | *prufu* syrup |
 
-**Longer words:** *prafepresi* savory snack, *praferi* cod, *prefasu* sushi, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifoproxa* stew, *prifosa* steak, *prifosu* meatball, *proferi* avocado, *profisi* lasagna, *profisu* cream cheese, *profosi* mayonnaise, *prufogemi* Easter, *prufori* quail, *prufosa* egg white, *prufosi* omelet, *prufosu* egg yolk, *prufovi* to lay eggs, to hatch eggs, *prufuri* maple.
+**Longer words:** *prafepresi* savory snack, *praferi* cod, *prefasu* sushi, *prifara* chickpea, *prifari* soy, *prifaru* pea, *prifisu* gnocchi, *prifodiso* steakhouse, *prifoproxa* stew, *prifosa* steak, *prifosu* meatball, *proferi* avocado, *profisi* lasagna, *profisu* cream cheese, *profosi* mayonnaise, *prufogemi* Easter, *prufori* quail, *prufosa* egg white, *prufosi* omelet, *prufosu* egg yolk, *prufovi* to lay eggs, to hatch eggs, *prufuri* maple.
 
 ## R-H: Feeling unwell
 
@@ -247,7 +247,7 @@ Life and depth.
 | **O** |  | *proye* well done (cooked) |  | *proyo* rare (undercooked) | *proyu* bread |
 | **U** | *pruya* rotten |  | *pruyi* to bake, to roast |  | *pruyu* creamy |
 
-**Longer words:** *prayavu* to sauté, *preyesi* grater, *priyasi* mixer, *proyusi* toaster, *pruyisi* baking pan.
+**Longer words:** *prayavu* to sauté, *preyesi* grater, *priyasi* mixer, *proyubi* baker, *proyudepi* bakery, *proyusi* toaster, *pruyisi* baking pan.
 
 ## R-Z: Being
 

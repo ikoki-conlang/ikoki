@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · [Español](../../es/docs/08-expanded-grammar-vcv.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 ## 形
 

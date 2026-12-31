@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -83,10 +83,9 @@ Time and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taga* launch |  | *tagi* functioning | *tago* maintenance | *tagu* decommissioning |
-| **E** | *tega* innovation |  | *tegi* manufacturing |  |  |
+| **A** | *taga* launch, release |  | *tagi* functioning |  | *tagu* decommissioning |
 
-**Longer words:** *tagavi* to launch a product, *tagovi* to do maintenance, *tegavi* to innovate, *tegivi* to manufacture.
+**Longer words:** *tagavi* to launch a product.
 
 ## T-V: Happenings
 
@@ -153,7 +152,7 @@ Time and quantity.
 | **O** | *tona* hour |  |  | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment |  | *tunu* second |
 
-**Longer words:** *tanosodi* weekend, *tenibayo* fossil, *tenikeyi* archaeology, *tenira* dinosaur, *teniru* recently, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
+**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenikeyi* archaeology, *tenikiyo* backtest, *tenira* dinosaur, *teniru* recently, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
 
 ## T-D: Climate and seasons
 
@@ -198,12 +197,12 @@ Time and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taza* prosperity | *taze* good times, calm | *tazi* fortune | *tazo* setback | *tazu* adversity |
-| **E** |  |  | *tezi* permanence | *tezo* impermanence | *tezu* finitude |
+| **A** | *taza* prosperity |  | *tazi* fortune |  | *tazu* adversity |
+| **E** |  |  |  | *tezo* impermanence |  |
 | **I** |  |  | *tizi* today |  |  |
 | **U** | *tuza* morning |  |  |  |  |
 
-**Longer words:** *tuzasu* dew.
+**Longer words:** *tazasu* good times, calm, *tazusu* setback, *tuzasu* dew.
 
 ## T-T: Clocks
 

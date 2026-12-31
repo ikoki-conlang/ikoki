@@ -272,8 +272,8 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Da gi unema. | Esto es muy caro. |
 | Da gi afehu. | Esto es muy importante. |
 | Da gi bam boli. | Este es mi hijo. |
-| Vofi pri ogi. | El pasajero está esperando. |
-| Vofi to ika vadevile. | El pasajero olvidó la maleta. |
+| Vadebi pri ogi. | El pasajero está esperando. |
+| Vadebi to ika vadevile. | El pasajero olvidó la maleta. |
 | Vido gi pe vidopule. | El auto no tiene gasolina. |
 | Sekikuho gi safi. | El semáforo está en rojo. |
 | Ope xe pi debo. | Gira a la derecha en la esquina. |
@@ -315,7 +315,7 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Be ahimu kre epibo. | Debes de tener hambre. |
 | Ba fape dave. | Conozco el camino. |
 | Bam bise eribovi. | Me duele el pie. |
-| Bi kre naye pi duha. | Ella tiene una cuenta en el banco. |
+| Bi kre nuya pi duha. | Ella tiene una cuenta en el banco. |
 | Ba ipli vi be eyi. | Espero que vuelvas. |
 | Ba gi amiru bito. | Soy una persona feliz. |
 | Tizi bi gi urima. | Hoy ella está triste. |
@@ -433,8 +433,8 @@ Cubre la columna en español y lee. Todas las frases usan palabras comunes.
 | Pu ki eda? | ¿Adónde vas? |
 | Ku be to hu kalovi ba? | ¿Por qué no me llamaste? |
 | Gi iki? | ¿Todo bien contigo? |
-| Vofi mi eda pu vuda. | El pasajero quiere ir al aeropuerto. |
-| To uda vofi su diye. | Llevé al pasajero hasta el hospital. |
+| Vadebi mi eda pu vuda. | El pasajero quiere ir al aeropuerto. |
+| To uda vadebi su diye. | Llevé al pasajero hasta el hospital. |
 | Xiva gi umifa, alu telu to izu. | El tráfico está mal porque llovió. |
 | To iga vido ape dopu. | Paré el auto cerca del mercado. |
 | Ope xo uta dovu. | Gira a la izquierda después del puente. |

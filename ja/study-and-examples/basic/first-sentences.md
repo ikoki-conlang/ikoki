@@ -272,8 +272,8 @@
 | Da gi unema. | これはとても高いです。 |
 | Da gi afehu. | これはとても重要です。 |
 | Da gi bam boli. | こちらは私の息子です。 |
-| Vofi pri ogi. | 乗客が待っています。 |
-| Vofi to ika vadevile. | 乗客がスーツケースを忘れました。 |
+| Vadebi pri ogi. | 乗客が待っています。 |
+| Vadebi to ika vadevile. | 乗客がスーツケースを忘れました。 |
 | Vido gi pe vidopule. | 車はガソリンがありません。 |
 | Sekikuho gi safi. | 信号は赤です。 |
 | Ope xe pi debo. | 角を右に曲がって。 |
@@ -315,7 +315,7 @@
 | Be ahimu kre epibo. | おなかがすいているでしょう。 |
 | Ba fape dave. | 道を知っています。 |
 | Bam bise eribovi. | 足が痛いです。 |
-| Bi kre naye pi duha. | 彼女は銀行に口座があります。 |
+| Bi kre nuya pi duha. | 彼女は銀行に口座があります。 |
 | Ba ipli vi be eyi. | あなたが戻ってくることを願っています。 |
 | Ba gi amiru bito. | 私は幸せな人です。 |
 | Tizi bi gi urima. | 今日、彼女は悲しんでいます。 |
@@ -433,8 +433,8 @@
 | Pu ki eda? | どこへ行きますか？ |
 | Ku be to hu kalovi ba? | どうして私に電話しなかったのですか？ |
 | Gi iki? | 調子はどうですか？ |
-| Vofi mi eda pu vuda. | 乗客は空港に行きたがっています。 |
-| To uda vofi su diye. | 乗客を病院まで乗せました。 |
+| Vadebi mi eda pu vuda. | 乗客は空港に行きたがっています。 |
+| To uda vadebi su diye. | 乗客を病院まで乗せました。 |
 | Xiva gi umifa, alu telu to izu. | 雨が降ったので、道が混んでいます。 |
 | To iga vido ape dopu. | 市場の近くに車を止めました。 |
 | Ope xo uta dovu. | 橋のあとで左に曲がって。 |

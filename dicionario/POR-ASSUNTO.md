@@ -125,15 +125,15 @@
 | naxa | análise fundamentalista |
 | naxi | análise de mercado |
 | naxu | análise técnica |
-| nexa | média móvel longa |
-| nexi | média móvel |
-| nexu | média móvel curta |
+| bovinokisa | média móvel longa |
+| bovinoki | média móvel |
+| bovinokisu | média móvel curta |
 | nixa | topo do canal |
 | nixi | canal de preço |
 | nixu | fundo do canal |
-| noxa | sobrecomprado |
-| noxi | oscilador |
-| noxu | sobrevendido |
+| ikrisa | sobrecomprado |
+| yulenoki | oscilador |
+| irkisa | sobrevendido |
 | nuxa | mercado agitado |
 | nuxi | volatilidade |
 | nuxu | mercado parado |
@@ -1428,7 +1428,7 @@
 | dibudu | favela |
 | dobidu | periferia |
 | duboda | arquipélago |
-| numodi | pedágio, caixa de pagamento |
+| napidi | pedágio, caixa de pagamento |
 | disasa | arranha-céu |
 | dubudi | estacionamento |
 
@@ -1715,30 +1715,30 @@
 |---|---|
 | name | dinheiro |
 | nami | ganho, renda |
-| namo | cédula, nota de dinheiro |
+| kopiname | cédula, nota de dinheiro |
 | namivi | ganhar pelo trabalho |
 | nomi | moeda |
 | nimo | produto, mercadoria |
-| nemi | venda |
-| nemu | vendedor |
+| irkisi | venda |
+| irkibi | vendedor |
 | nima | economia |
 | nema | preço |
 | nimi | comércio, troca |
 | nimu | comerciante |
 | nome | conta, o que se paga |
 | nomo | compra |
-| nomu | cliente, comprador |
+| ikribi | cliente, comprador |
 | numi | dívida |
-| nume | dever dinheiro |
-| numo | pagar |
+| numuvi | dever dinheiro |
+| napivi | pagar |
 | numu | devedor |
 | numivi | emprestar |
 | nama | salário |
 | namu | gorjeta |
 | nimivu | contrabando |
-| naye | conta de banco |
+| nuya | conta de banco |
 | namesi | cofre |
-| nemiti | leilão |
+| nemagime | leilão |
 | nimisa | atacado |
 | nimisu | varejo |
 | nivavi | herdar |
@@ -1758,21 +1758,21 @@
 | Palavra | Português |
 |---|---|
 | dopu | mercado, feira |
-| dopi | restaurante |
+| presidiso | restaurante |
 | depi | loja |
-| depa | usina |
+| vikodupe | usina |
 | dupe | fábrica |
 | dapi | local de trabalho |
 | depo | oficina |
 | dapusi | banca |
 | dapa | shopping |
-| dape | supermercado |
+| dopusa | supermercado |
 | dipa | farmácia |
 | dupu | bar |
 | dopo | lanchonete |
-| dipe | padaria |
+| proyudepi | padaria |
 | dapu | quiosque |
-| dopa | churrascaria |
+| prifodiso | churrascaria |
 | dope | pizzaria |
 | dupa | confeitaria |
 | dipu | açougue |
@@ -5250,29 +5250,29 @@
 | Palavra | Português |
 |---|---|
 | nava | patrimônio |
-| nave | crédito |
+| ahuname | crédito |
 | navi | recurso |
-| navo | despesa |
+| isaname | despesa |
 | nova | imposto |
 | neve | taxa |
 | namenesu | custo |
 | nevo | desconto |
-| nevu | isenção |
-| nive | fartura |
+| nevosa | isenção |
+| nivisa | fartura |
 | nivi | estoque |
 | niva | herança |
 | nove | doação |
-| novi | propriedade |
+| disopedi | propriedade |
 | novo | empréstimo |
-| novu | aluguel |
+| tinename | aluguel |
 | novevi | doar |
-| novuvi | alugar |
+| tinenamevi | alugar |
 | nivu | nulo |
-| navevi | financiar |
+| ahunamevi | financiar |
 | namenesuvi | cobrar |
 | tra Bitikoini | bitcoin |
 | duhasi | caixa eletrônico |
-| nayehi | extrato bancário |
+| nuyahi | extrato bancário |
 | duhahi | depósito bancário |
 
 ## Fluidos do corpo
@@ -5336,13 +5336,13 @@
 | Palavra | Português |
 |---|---|
 | taza | prosperidade |
-| taze | bonança |
+| tazasu | bonança |
 | tazi | fortuna |
-| tazo | revés |
+| tazusu | revés |
 | tazu | adversidade |
-| tezi | permanência |
+| eretine | permanência |
 | tezo | impermanência |
-| tezu | finitude |
+| itatine | finitude |
 
 ## Fundamentos
 
@@ -5361,23 +5361,23 @@
 | Palavra | Português |
 |---|---|
 | vafa | diretor |
-| vafe | gerente |
+| vimovoma | gerente |
 | vafi | coordenador |
-| vafo | assistente |
+| evibito | assistente |
 | vafu | estagiário |
-| vefa | piloto |
+| vedabi | piloto |
 | vefe | bombeiro |
-| vefi | atendente |
+| depibi | atendente |
 | vefo | garçom |
-| vefu | porteiro |
+| desibi | porteiro |
 | vifa | banqueiro |
-| vife | empresário |
+| vemivoma | empresário |
 | vifi | corretor |
 | vifu | ambulante |
-| vofa | comandante de voo |
+| vedavoma | comandante de voo |
 | vofe | motorista |
-| vofi | passageiro |
-| vofu | clandestino |
+| vadebi | passageiro |
+| heribi | clandestino |
 
 ## Física
 
@@ -6336,12 +6336,12 @@
 
 | Palavra | Português |
 |---|---|
-| noba | inflação |
+| izenema | inflação |
 | nobe | juro |
-| nobi | câmbio |
-| nobu | falência |
-| neba | ação da bolsa |
-| nebi | bolsa de valores |
+| aifunomi | câmbio |
+| itavemi | falência |
+| vemikopi | ação da bolsa |
+| kopidopu | bolsa de valores |
 | niba | exportação |
 | nibi | distribuição |
 | nibu | importação |
@@ -6349,28 +6349,28 @@
 | nibavi | exportar |
 | nibuvi | importar |
 | naba | investidor |
-| nabe | fornecedor |
+| nimobi | fornecedor |
 | nabi | consumidor |
-| nabo | intermediário |
+| izibito | intermediário |
 | nabu | credor |
 | nada | banco central |
-| nade | banco de investimento |
+| namevemi | banco de investimento |
 | nadi | instituição financeira |
-| nado | corretora |
+| izivemi | corretora |
 | nadu | casa de câmbio |
-| neda | opção de compra |
+| ikrikuse | opção de compra |
 | nede | contrato futuro |
-| nedi | derivativo |
-| nedu | opção de venda |
+| kusekopi | derivativo |
+| irkikuse | opção de venda |
 | nida | criptomoeda |
-| nide | commodity |
+| pedinimo | commodity |
 | nidi | ativo financeiro |
-| nido | renda fixa |
+| keraname | renda fixa |
 | nidu | poupança |
-| noda | expansão econômica |
-| nodi | ciclo econômico |
+| nimasa | expansão econômica |
+| nimati | ciclo econômico |
 | nodo | desaceleração econômica |
-| nodu | recessão |
+| nimasu | recessão |
 | nuda | PIB |
 | nudi | indicador econômico |
 
@@ -7197,20 +7197,20 @@
 | nihu | fração |
 | nahavi | elevar à potência |
 | nata | operação de longo prazo |
-| nate | swing trade |
+| tanodopu | swing trade |
 | nati | operação de mercado, trade |
-| nato | day trade |
+| otedopu | day trade |
 | natu | scalping |
-| neta | ordem de entrada |
-| neti | ordem de negociação |
-| netu | ordem de saída |
+| asikuse | ordem de entrada |
+| emokuse | ordem de negociação |
+| isakuse | ordem de saída |
 | nita | take profit, alvo de lucro |
-| nite | stop móvel |
+| bovidosu | stop móvel |
 | niti | ponto de equilíbrio |
 | nitu | stop loss, stop |
-| nota | ordem a mercado |
+| dopukuse | ordem a mercado |
 | note | ordem stop |
-| notu | ordem limitada |
+| nemakera | ordem limitada |
 | nuti | tempo gráfico |
 | nativi | operar no mercado |
 | natibi | trader |
@@ -7236,21 +7236,21 @@
 | Palavra | Português |
 |---|---|
 | napa | orçamento |
-| nape | fatura |
+| tunekopi | fatura |
 | napi | pagamento |
-| napo | parcela |
+| napisu | parcela |
 | napu | troco |
-| nopa | aposentadoria |
+| itavimo | aposentadoria |
 | nope | pensão |
-| nopi | benefício |
+| mibename | benefício |
 | nopo | bolsa de estudo, bolsa de estudos |
-| nopu | esmola |
-| nopavi | aposentar-se |
-| nopabi | aposentado |
+| novesu | esmola |
+| itavimovi | aposentar-se |
+| itavimobi | aposentado |
 | tunename | mensalidade |
 | namekopi | boleto |
 | vadename | frete |
-| kopo pa naye | cartão de débito |
+| kopo pa nuya | cartão de débito |
 | napihi | cheque |
 
 ## Paisagem
@@ -7879,26 +7879,26 @@
 | Palavra | Português |
 |---|---|
 | nala | tendência de alta |
-| nale | recuperação de preço |
+| nalasu | recuperação de preço |
 | nali | lateralização |
-| nalo | correção de preço |
+| nalusu | correção de preço |
 | nalu | tendência de baixa |
-| nela | resistência de preço |
-| neli | preço atual |
-| nelu | suporte de preço |
+| deganema | resistência de preço |
+| tinenema | preço atual |
+| dosunema | suporte de preço |
 | nila | máxima do candle |
 | nili | candle |
 | nilu | mínima do candle |
-| nola | rompimento de preço |
-| noli | teste de nível |
-| nolu | falso rompimento |
+| uvinema | rompimento de preço |
+| ufrinema | teste de nível |
+| uvinemasu | falso rompimento |
 | nula | euforia do mercado |
-| nule | ganância |
+| namehemu | ganância |
 | nuli | sentimento do mercado |
-| nulo | medo do mercado |
+| omadopu | medo do mercado |
 | nulu | capitulação |
-| nolavi | romper |
-| nalovi | corrigir, o preço |
+| uvinemavi | romper |
+| nalusuvi | corrigir, o preço |
 
 ## Probabilidade e destaque
 
@@ -7907,11 +7907,11 @@
 | hafa | certamente |
 | hafi | possivelmente, possível |
 | hifa | principalmente |
-| hife | especialmente |
+| hufa | especialmente |
 | hifi | inclusive |
-| hifo | simplesmente |
+| hefo | simplesmente |
 | hifu | sequer |
-| hefi | possibilidade |
+| hafisi | possibilidade |
 
 ## Processo
 
@@ -8049,7 +8049,7 @@
 | bedubi | dentista |
 | izesabi | astronauta |
 | pilobi | encanador |
-| dipebi | padeiro |
+| proyubi | padeiro |
 | dipubi | açougueiro |
 | dupabi | confeiteiro |
 | kezibi | historiador |
@@ -8739,7 +8739,7 @@
 | Palavra | Português |
 |---|---|
 | bigi | temperamento, jeito de ser |
-| ve nule | ganancioso |
+| ve namehemu | ganancioso |
 | ve miva | mandão |
 | hukoplilgibi | resmungão, ranzinza |
 | ve tonakera | pontual |
@@ -8866,11 +8866,11 @@
 | naya | conta real |
 | nayi | conta de negociação |
 | nayu | conta demo |
-| neya | teste em tempo real |
-| neyi | teste de estratégia |
-| neyu | backtest |
+| tinekiyo | teste em tempo real |
+| kimekiyo | teste de estratégia |
+| tenikiyo | backtest |
 | niya | setup |
-| niye | gatilho de entrada |
+| asitine | gatilho de entrada |
 | niyi | sinal de entrada |
 
 ## Trabalho
@@ -8951,9 +8951,9 @@
 | bama | humanidade |
 | bami | ética |
 | bamo | lei |
-| bime | direito |
+| akribamo | direito |
 | bimi | valor |
-| bimo | dever, o que se deve |
+| omubamo | dever, o que se deve |
 | bimu | igualdade |
 | bumi | caráter |
 | buma | consciência |
@@ -9091,7 +9091,7 @@
 | opedi | rotatória |
 | debodi | cruzamento de ruas, cruzamento |
 | devu | lombada, quebra-molas |
-| depa pa sopo | usina nuclear |
+| vikodupe pa sopo | usina nuclear |
 | gruvidi | moinho |
 
 ## Vida
@@ -9116,14 +9116,14 @@
 |---|---|
 | taga | lançamento |
 | tagi | funcionamento |
-| tago | manutenção |
+| ivuvimo | manutenção |
 | tagu | desativação |
-| tega | inovação |
-| tegi | fabricação |
+| kimenimo | inovação |
+| dupevimo | fabricação |
 | tagavi | lançar um produto |
-| tagovi | fazer manutenção |
-| tegivi | fabricar |
-| tegavi | inovar |
+| ivuvimovi | fazer manutenção |
+| dupevi | fabricar |
+| kimenimovi | inovar |
 
 ## Vida interior
 
@@ -9201,8 +9201,8 @@
 | irbanamevi | indenizar |
 | ukrikopivi | penhorar |
 | usodisovi | partilhar bens |
-| bime pa bito | direitos humanos |
-| bime pa mubu | cidadania |
+| akribamo pa bito | direitos humanos |
+| akribamo pa mubu | cidadania |
 
 ## Xadrez
 

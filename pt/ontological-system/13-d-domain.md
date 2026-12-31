@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.067b_
+_Versão 0.068a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,13 +58,13 @@ Lugar e matéria.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* shopping | *dape* supermercado | *dapi* local de trabalho |  | *dapu* quiosque |
-| **E** | *depa* usina |  | *depi* loja | *depo* oficina |  |
-| **I** | *dipa* farmácia | *dipe* padaria | *dipi* mercearia | *dipo* muro | *dipu* açougue |
-| **O** | *dopa* churrascaria | *dope* pizzaria | *dopi* restaurante | *dopo* lanchonete | *dopu* mercado, feira |
+| **A** | *dapa* shopping |  | *dapi* local de trabalho |  | *dapu* quiosque |
+| **E** |  |  | *depi* loja | *depo* oficina |  |
+| **I** | *dipa* farmácia |  | *dipi* mercearia | *dipo* muro | *dipu* açougue |
+| **O** |  | *dope* pizzaria |  | *dopo* lanchonete | *dopu* mercado, feira |
 | **U** | *dupa* confeitaria | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palavras maiores:** *dapusi* banca, *dipebi* padeiro, *dipopetu* entulho, *dipubi* açougueiro, *dopubamo* direito do consumidor, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopusi* estabelecimento, *dopuvile* sacola, *dupabi* confeiteiro, *dupebi* fabricante.
+**Palavras maiores:** *dapusi* banca, *depibi* atendente, *dipopetu* entulho, *dipubi* açougueiro, *dopubamo* direito do consumidor, *dopukahe* diário de operações, *dopukuno* robô de operações, expert advisor, *dopukuse* ordem a mercado, *dopusa* supermercado, *dopusi* estabelecimento, *dopuvile* sacola, *dupabi* confeiteiro, *dupebi* fabricante, *dupevi* fabricar, *dupevimo* fabricação.
 
 ## D-K: Escola: os lugares
 
@@ -117,7 +117,7 @@ Lugar e ritmo.
 | **I** | *diga* tranca |  | *digi* cadeado |  | *digu* trinco |
 | **U** | *duga* portão |  |  |  |  |
 
-**Palavras maiores:** *degadato* claraboia, *degapudo* telha, *degari* jabuti, *degasu* beiral.
+**Palavras maiores:** *degadato* claraboia, *deganema* resistência de preço, *degapudo* telha, *degari* jabuti, *degasu* beiral.
 
 ## D-T: Janela
 
@@ -168,7 +168,7 @@ Lugar e forma.
 | **O** | *dosa* escada | *dose* sofá |  |  | *dosu* chão |
 | **U** | *dusa* corredor | *duse* cama |  |  | *dusu* degrau |
 
-**Palavras maiores:** *dasosa* trono, *dasosu* sela, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosugube* jiu-jítsu, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
+**Palavras maiores:** *dasosa* trono, *dasosu* sela, *desibi* porteiro, *deside* umbral, *desidi* varanda, *desidu* sacada, *desipaso* dobradiça, *disasa* arranha-céu, *disobi* mordomo, *disodelabi* vizinho, *disokopi* escritura de imóvel, *disokusebi* inquilino, *disoname* hipoteca, financiamento da casa, *disopabe* viga, *disopedi* propriedade, *disoproda* caracol, caramujo, *disoprodaki* molusco, *disosekibi* arquiteto, *disosekihi* arquitetura, *disosi* móvel, mobília, *dosadi* andaime, *dosasa* escadaria, *dosaso* escada em caracol, *dosesu* poltrona, *dosudi* assoalho, *dosudumo* porão, *dosugube* jiu-jítsu, *dosunema* suporte de preço, *dosupema* rodo, *dosuru* toupeira, *dosuse* tapete, *dosuvi* varrer, *dosuvoni* pano de chão, *dusesa* beliche, *dusevibe* pijama, *dusevoni* lençol.
 
 ## D-H: Prédios públicos: quem faz a lei, governa, protege e atende
 

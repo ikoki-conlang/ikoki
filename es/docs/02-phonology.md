@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 ## Visión general
 
@@ -174,7 +174,7 @@ Una *i* de apoyo separa lo que Ikoki no puede decir: *tra Brasili*, Brasil. Mira
 |---|---|---|---|
 | *bito* | persona | *botu* | niño o niña |
 | *diso* | casa | *desi* | puerta |
-| *bamo* | ley | *bime* | derecho |
+| *bamo* | ley | *akribamo* | derecho |
 | *ote* | día | *eto* | noche |
 | *deba* | mundo | *dabe* | país |
 | *bulo* | hermano | *boli* | hijo |

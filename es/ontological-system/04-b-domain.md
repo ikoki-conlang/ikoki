@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ Persona y sentimiento.
 |---|---|---|---|---|---|
 | **A** | *bama* humanidad |  | *bami* ética | *bamo* ley |  |
 | **E** |  |  |  | *bemo* moral |  |
-| **I** | *bima* mérito | *bime* derecho | *bimi* valor | *bimo* deber (lo que se debe) | *bimu* igualdad |
+| **I** | *bima* mérito |  | *bimi* valor |  | *bimu* igualdad |
 | **U** | *buma* conciencia | *bume* pierna | *bumi* carácter moral |  | *bumu* dignidad |
 
 **Palabras más largas:** *bamobi* abogado, *bamobivi* ejercer la abogacía, *bamodiso* parlamento, *bamodisobi* parlamentario, *bamokeyi* derecho (ciencia de las leyes), *bamokeyibi* jurista, *bamonesu* responsabilidad legal, *bamosi* bien jurídico, *bamotine* plazo legal, *bimivi* valer, *bumeplizo* arrodillarse, *bumeri* garza, *bumevi* agacharse, ponerse en cuclillas.
@@ -128,7 +128,7 @@ Persona y hacer.
 | **O** | *bova* correr | *bove* saltar | *bovi* caminar | *bovo* caminar despacio |  |
 | **U** | *buva* patear |  | *buvi* pisar, paso | *buvo* hígado | *buvu* oler |
 
-**Palabras más largas:** *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* cinta de correr, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *bovigube* caminata, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso, *buvobeha* hepatitis, *buvuri* albahaca.
+**Palabras más largas:** *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* cinta de correr, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *bovidosu* stop móvil, *bovigube* caminata, *bovinoki* media móvil, *bovinokisa* media móvil larga, *bovinokisu* media móvil corta, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso, *buvobeha* hepatitis, *buvuri* albahaca.
 
 ## B-R: Salud y vida
 

@@ -197,7 +197,7 @@
 | Da gi ve vonisase, la do gi sofi. | これはしま模様で、あれは青です。 |
 | Uku ba ma vohevi di? | 試着してもいいですか？ |
 | Durepide gi unima. | サングラスは高いです。 |
-| Uku apli kopo pa nave? | クレジットカードは使えますか？ |
+| Uku apli kopo pa ahuname? | クレジットカードは使えますか？ |
 | Ha. Uku mi vi ba kopivi di? | はい。包みましょうか？ |
 
 ## オフィスで
@@ -344,9 +344,9 @@
 |---|---|
 | Duhasi gi ki? | ATMはどこですか？ |
 | Epe desi. | ドアの横です。 |
-| Bam kopo pa naye hu gevovi. | デビットカードが使えません。 |
+| Bam kopo pa nuya hu gevovi. | デビットカードが使えません。 |
 | Uku kre bem kohikopi? | 身分証明書はありますか？ |
-| Ha. La ba mi nayehi. | はい。取引明細書もほしいです。 |
+| Ha. La ba mi nuyahi. | はい。取引明細書もほしいです。 |
 | Ada di gi. Kemu po uriha koha la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
 
 ## 国語の授業で

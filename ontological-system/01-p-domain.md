@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -199,7 +199,7 @@ Matter and place.
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudokeyi* geology, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
+**Longer words:** *pedinimo* commodity, *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudokeyi* geology, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
 
 ## P-L: Water, oil and ice
 

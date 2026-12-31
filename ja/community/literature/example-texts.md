@@ -281,8 +281,8 @@
 | Da gi unema. | これはとても高いです。 | This is very expensive. |
 | Da gi afehu. | これはとても重要です。 | This is very important. |
 | Da gi bam boli. | こちらは私の息子です。 | This is my son. |
-| Vofi pri ogi. | 乗客が待っています。 | The passenger is waiting. |
-| Vofi to ika vadevile. | 乗客がスーツケースを忘れました。 | The passenger forgot the suitcase. |
+| Vadebi pri ogi. | 乗客が待っています。 | The passenger is waiting. |
+| Vadebi to ika vadevile. | 乗客がスーツケースを忘れました。 | The passenger forgot the suitcase. |
 | Vido gi pe vidopule. | 車はガソリンがありません。 | The car is out of gas. |
 | Sekikuho gi safi. | 信号は赤です。 | The traffic light is red. |
 | Ope xe pi debo. | 角を右に曲がって。 | Turn right at the corner. |
@@ -324,7 +324,7 @@
 | Be ahimu kre epibo. | おなかがすいているでしょう。 | You must be hungry. |
 | Ba fape dave. | 道を知っています。 | I know the way. |
 | Bam bise eribovi. | 足が痛いです。 | My foot hurts. |
-| Bi kre naye pi duha. | 彼女は銀行に口座があります。 | She has a bank account. |
+| Bi kre nuya pi duha. | 彼女は銀行に口座があります。 | She has a bank account. |
 | Ba ipli vi be eyi. | あなたが戻ってくることを願っています。 | I hope you come back. |
 | Ba gi amiru bito. | 私は幸せな人です。 | I am a happy person. |
 | Tizi bi gi urima. | 今日、彼女は悲しんでいます。 | Today she is sad. |
@@ -442,8 +442,8 @@
 | Pu ki eda? | どこへ行きますか？ | Where are you going? |
 | Ku be to hu kalovi ba? | どうして私に電話しなかったのですか？ | Why didn't you call me? |
 | Gi iki? | 調子はどうですか？ | How are you doing? |
-| Vofi mi eda pu vuda. | 乗客は空港に行きたがっています。 | The passenger wants to go to the airport. |
-| To uda vofi su diye. | 乗客を病院まで乗せました。 | I took the passenger to the hospital. |
+| Vadebi mi eda pu vuda. | 乗客は空港に行きたがっています。 | The passenger wants to go to the airport. |
+| To uda vadebi su diye. | 乗客を病院まで乗せました。 | I took the passenger to the hospital. |
 | Xiva gi umifa, alu telu to izu. | 雨が降ったので、道が混んでいます。 | The traffic is bad because it rained. |
 | To iga vido ape dopu. | 市場の近くに車を止めました。 | I stopped the car near the market. |
 | Ope xo uta dovu. | 橋のあとで左に曲がって。 | Turn left after the bridge. |
@@ -561,7 +561,7 @@
 | Oko bito evu pi da vemi? | この会社では何人が働いていますか？ | How many people work in this company? |
 | Ba evu uvu alu hu gle kre voma. | 上司がいるのが好きではないので、一人で働いています。 | I work for myself because I don't like having a boss. |
 | Ba ode duno uni tona pi na ote. | 私は一日に十二時間運転します。 | I drive twelve hours a day. |
-| Nomu vi to kalovi uzita mi itia emokuho. | 昨日電話したお客さんが、注文を取り消したがっています。 | The customer who called yesterday wants to cancel the order. |
+| Ikribi vi to kalovi uzita mi itia emokuho. | 昨日電話したお客さんが、注文を取り消したがっています。 | The customer who called yesterday wants to cancel the order. |
 | Da vosu gi fe abivu efe efa. | この機械はほかのものより速いです。 | This machine is faster than the other one. |
 | Elu ba evu, elu ba ge uriga. | 働けば働くほど、疲れます。 | The more I work, the more tired I get. |
 | Ula da gi unima, da aimo agimu. | 高いけれど、それだけの価値があります。 | Although it is expensive, it is worth it. |
@@ -600,7 +600,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Vofi to ika kalo pi dasu pa yo. | 乗客が後ろの席に電話を忘れました。 | The passenger forgot the phone on the back seat. |
+| Vadebi to ika kalo pi dasu pa yo. | 乗客が後ろの席に電話を忘れました。 | The passenger forgot the phone on the back seat. |
 | Bato mi vi ba iga ki? | お客さま、どこで止めましょうか？ | Where do you want me to stop, sir? |
 | Be ma iga ada si. | ここで止まっていいですよ。 | You can stop right here. |
 | Xiva gi ve iga alu deyo. | 事故で道が止まっています。 | The traffic is stopped because of an accident. |
@@ -718,7 +718,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | — Ke to igi? | — 何がありましたか？ | — What happened? |
-| — Vemi to uvi kuse, la to hu numo. | — 会社が契約を破って、お金を払いませんでした。 | — The company broke the contract, and did not pay. |
+| — Vemi to uvi kuse, la to hu napivi. | — 会社が契約を破って、お金を払いませんでした。 | — The company broke the contract, and did not pay. |
 | — Uku kre ve kofovi kuse? | — 署名した契約書はありますか？ | — Do you have the signed contract? |
 | — Ha, la ba kre kisosu. | — はい、メッセージもあります。 | — Yes, and I have the messages. |
 | — Le, abo ma avu hava. | — それなら、訴えを起こせます。 | — Then, we can file a complaint. |
@@ -808,12 +808,12 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Nema adi ape nela. | 価格がレジスタンスに近づきます。 | The price gets close to the resistance. |
-| Di nolavi, po ze nuni. | 高い出来高で、それを突き抜けます。 | It breaks out, with high volume. |
+| Di uvinemavi, po ze nuni. | 高い出来高で、それを突き抜けます。 | It breaks out, with high volume. |
 | Ba ogi usati pa nili. | 私はローソク足の終わりを待ちます。 | I wait for the close of the candle. |
 | Niyi aru pi nuti duno ono. | 十五分足にエントリーのサインが出ます。 | The entry signal appears on the fifteen-minute time frame. |
 | Ba ikri nena. | 一ロット買います。 | I buy one lot. |
-| Ba aisu nitu zos nelu. | サポートの下に損切りを置きます。 | I place the stop loss below the support. |
-| Nema eyi: da to gi nolu. | 価格が戻ります：だましのブレイクアウトでした。 | The price comes back: it was a false breakout. |
+| Ba aisu nitu zos dosunema. | サポートの下に損切りを置きます。 | I place the stop loss below the support. |
+| Nema eyi: da to gi uvinemasu. | 価格が戻ります：だましのブレイクアウトでした。 | The price comes back: it was a false breakout. |
 | Nitu usa nati. | 損切りで取引が閉じます。 | The stop loss closes the trade. |
 | Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 | I lose one percent, according to the plan. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 | I write this in the trading journal, and I don't trade for revenge. |
@@ -824,7 +824,7 @@
 |---|---|---|
 | Nema avu une ke: di ize, di izo, lu di ge pi nali. | 価格のすることは三つです：上がるか、下がるか、横ばいになるかです。 | The price does three things: it goes up, it goes down, or it moves sideways. |
 | Nana ane ogino, la ane onigo. | レバレッジは利益も増やし、損失も増やします。 | Leverage increases the profit, and increases the loss. |
-| Neyu hu gi texa. | バックテストは未来ではありません。 | A backtest is not the future. |
+| Tenikiyo hu gi texa. | バックテストは未来ではありません。 | A backtest is not the future. |
 | Ka hu kre ivikera udi. | 規律のない人は負けます。 | Those who have no discipline lose. |
 | Dopu hu ake ka be gi. | 市場はあなたがだれか知りません。 | The market does not know who you are. |
 | Nani aipa ba. Nema hu aipa. | ポジションの大きさは私しだいです。価格は違います。 | The size of the position depends on me. The price does not. |

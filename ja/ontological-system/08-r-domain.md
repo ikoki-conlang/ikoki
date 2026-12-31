@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prose* サラダ | *prosi* ワイン | *proso* ソース |  |
 | **U** | *prusa* おつまみ、間食 | *pruse* 牛乳 | *prusi* 飲み物 |  | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidori* パセリ、*presidu* 食料庫、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*presivibe* エプロン、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prisovaho* ティーポット、急須、*prosisi* 酢、*prosivesa* ワイングラス、*prusepresa* プリン、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
+**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidiso* レストラン、*presidori* パセリ、*presidu* 食料庫、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*presivibe* エプロン、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prisovaho* ティーポット、急須、*prosisi* 酢、*prosivesa* ワイングラス、*prusepresa* プリン、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -165,7 +165,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *profe* バター | *profi* チーズ | *profo* 生クリーム |  |
 | **U** | *prufa* パイ |  | *prufi* レシピ | *prufo* 卵 | *prufu* シロップ |
 
-**もっと長い単語：** *prafepresi* 塩味の軽食、*praferi* タラ（魚）、*prefasu* 寿司、*prifara* ひよこ豆、*prifari* 大豆、*prifaru* えんどう豆、*prifisu* ニョッキ、*prifoproxa* 煮込み、*prifosa* ステーキ、*prifosu* ミートボール、*proferi* アボカド、*profisi* ラザニア、*profisu* クリームチーズ、*profosi* マヨネーズ、*prufogemi* 復活祭、*prufori* ウズラ、*prufosa* 卵の白身、*prufosi* オムレツ、*prufosu* 卵の黄身、*prufovi* 卵を産む、卵を温める、*prufuri* カエデ。
+**もっと長い単語：** *prafepresi* 塩味の軽食、*praferi* タラ（魚）、*prefasu* 寿司、*prifara* ひよこ豆、*prifari* 大豆、*prifaru* えんどう豆、*prifisu* ニョッキ、*prifodiso* ステーキ店、*prifoproxa* 煮込み、*prifosa* ステーキ、*prifosu* ミートボール、*proferi* アボカド、*profisi* ラザニア、*profisu* クリームチーズ、*profosi* マヨネーズ、*prufogemi* 復活祭、*prufori* ウズラ、*prufosa* 卵の白身、*prufosi* オムレツ、*prufosu* 卵の黄身、*prufovi* 卵を産む、卵を温める、*prufuri* カエデ。
 
 ## R-H：体の不調
 
@@ -247,7 +247,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *proye* よく火の通った |  | *proyo* 生焼けの | *proyu* パン |
 | **U** | *pruya* 腐った |  | *pruyi* オーブンで焼く |  | *pruyu* クリーミーな |
 
-**もっと長い単語：** *prayavu* さっと炒める、*preyesi* おろし金、*priyasi* ハンドミキサー、*proyusi* トースター、*pruyisi* 焼き型、天板。
+**もっと長い単語：** *prayavu* さっと炒める、*preyesi* おろし金、*priyasi* ハンドミキサー、*proyubi* パン職人、*proyudepi* パン屋、*proyusi* トースター、*pruyisi* 焼き型、天板。
 
 ## R-Z：存在すること
 

@@ -272,8 +272,8 @@ Cover the English column and read. Every sentence uses common words.
 | Da gi unema. | This is very expensive. |
 | Da gi afehu. | This is very important. |
 | Da gi bam boli. | This is my son. |
-| Vofi pri ogi. | The passenger is waiting. |
-| Vofi to ika vadevile. | The passenger forgot the suitcase. |
+| Vadebi pri ogi. | The passenger is waiting. |
+| Vadebi to ika vadevile. | The passenger forgot the suitcase. |
 | Vido gi pe vidopule. | The car is out of gas. |
 | Sekikuho gi safi. | The traffic light is red. |
 | Ope xe pi debo. | Turn right at the corner. |
@@ -315,7 +315,7 @@ Cover the English column and read. Every sentence uses common words.
 | Be ahimu kre epibo. | You must be hungry. |
 | Ba fape dave. | I know the way. |
 | Bam bise eribovi. | My foot hurts. |
-| Bi kre naye pi duha. | She has a bank account. |
+| Bi kre nuya pi duha. | She has a bank account. |
 | Ba ipli vi be eyi. | I hope you come back. |
 | Ba gi amiru bito. | I am a happy person. |
 | Tizi bi gi urima. | Today she is sad. |
@@ -433,8 +433,8 @@ Cover the English column and read. Every sentence uses common words.
 | Pu ki eda? | Where are you going? |
 | Ku be to hu kalovi ba? | Why didn't you call me? |
 | Gi iki? | How are you doing? |
-| Vofi mi eda pu vuda. | The passenger wants to go to the airport. |
-| To uda vofi su diye. | I took the passenger to the hospital. |
+| Vadebi mi eda pu vuda. | The passenger wants to go to the airport. |
+| To uda vadebi su diye. | I took the passenger to the hospital. |
 | Xiva gi umifa, alu telu to izu. | The traffic is bad because it rained. |
 | To iga vido ape dopu. | I stopped the car near the market. |
 | Ope xo uta dovu. | Turn left after the bridge. |

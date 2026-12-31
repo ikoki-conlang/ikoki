@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.068a (December 2026)
+
+Money, trade, the market and jobs are in order.
+
+- **99 new compounds:** *irkibi* salesperson, *ikribi* customer, *vemivoma* businessperson.
+- **The chart as a house:** *deganema* price resistance, *dosunema* price support.
+- **Series you can guess:** money ends in *name* (*ahuname* credit, *tinename* rent).
+- **Easy to remember:** *izenema* inflation, *itavimo* retirement, *nemagime* auction.
+- **Everyday changes:** to pay is now *napivi*, and a restaurant is *presidiso*.
+- **Translator:** a stock market that falls is no longer a bag, a bill to pay is no longer a banknote, and going bankrupt, stocks and breaking the resistance come out right; in Japanese, rent, bank account and store manager too.
+
 ## 0.067b (December 2026)
 
 - **Major and minor** are now the scale, *gifi*, with the same endings as the intervals: *gifisa* major mode, *gifisu* minor mode. They replace the names made from sun and moon.

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** |  | *voke* fisherman |  | *voko* camera |  |
 | **U** | *vuka* printer |  | *vuki* peripheral |  | *vuku* headphones |
 
-**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikodosa* escalator, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
+**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikodosa* escalator, *vikodupe* power plant, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
 
 ## V-B: Garments
 
@@ -102,7 +102,7 @@ Making and feeling.
 | **O** | *voma* boss | *vome* management |  | *vomo* crew, class |  |
 | **U** | *vuma* mastery | *vume* team | *vumi* profession, trade |  | *vumu* learning |
 
-**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vumeda* guild, *vumegube* relay race, relay.
+**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vemikopi* share, stock, *vemivoma* businessperson, entrepreneur, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vimovoma* manager, *vumeda* guild, *vumegube* relay race, relay.
 
 ## V-G: Military
 
@@ -166,10 +166,10 @@ Making and comparison.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vafa* director | *vafe* manager | *vafi* coordinator | *vafo* assistant | *vafu* intern |
-| **E** | *vefa* pilot | *vefe* firefighter | *vefi* attendant, clerk | *vefo* waiter | *vefu* doorman |
-| **I** | *vifa* banker | *vife* businessperson, entrepreneur | *vifi* broker, agent |  | *vifu* street vendor |
-| **O** | *vofa* flight captain | *vofe* driver | *vofi* passenger |  | *vofu* stowaway |
+| **A** | *vafa* director |  | *vafi* coordinator |  | *vafu* intern |
+| **E** |  | *vefe* firefighter |  | *vefo* waiter |  |
+| **I** | *vifa* banker |  | *vifi* broker, agent |  | *vifu* street vendor |
+| **O** |  | *vofe* driver |  |  |  |
 | **U** | *vufa* board of directors |  |  |  |  |
 
 ## V-H: Warm clothes, underwear and swimwear
@@ -212,7 +212,7 @@ Making and place.
 | **O** |  | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
 | **U** | *vuda* airport | *vude* port, harbor | *vudi* route |  | *vudu* stop (bus stop) |
 
-**Longer words:** *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vidodi* garage, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
+**Longer words:** *vadebi* passenger, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
 
 ## V-L: Threads, jewels and bags
 

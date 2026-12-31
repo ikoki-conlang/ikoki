@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.067b_
+_Versão 0.068a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Sentimento e pessoa.
 | **O** | *moba* governante, rei | *mobe* aliança, união |  | *mobo* sindicato |  |
 | **U** |  |  | *mubi* participação |  | *mubu* cidadão |
 
-**Palavras maiores:** *mabohamo* júri popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociologia, *mabovido* ônibus, *mibebamo* direito administrativo, *mibediso* ministério, *mibedisobi* ministro, ministra, *mibevi* governar, *mibevimo* política, *mibevoma* governador, *mobaboli* príncipe, princesa, *mobagimebi* enxadrista, jogador de xadrez, *mobahuko* autoridade, *mobavubo* coroa, *mobavubovi* coroar.
+**Palavras maiores:** *mabohamo* júri popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociologia, *mabovido* ônibus, *mibebamo* direito administrativo, *mibediso* ministério, *mibedisobi* ministro, ministra, *mibename* benefício, *mibevi* governar, *mibevimo* política, *mibevoma* governador, *mobaboli* príncipe, princesa, *mobagimebi* enxadrista, jogador de xadrez, *mobahuko* autoridade, *mobavubo* coroa, *mobavubovi* coroar.
 
 ## M-M: Mentalidade
 

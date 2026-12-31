@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -40,10 +40,10 @@ Quantity and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *napa* budget | *nape* invoice | *napi* payment | *napo* installment | *napu* change |
-| **O** | *nopa* retirement | *nope* pension | *nopi* benefit | *nopo* scholarship | *nopu* alms |
+| **A** | *napa* budget |  | *napi* payment |  | *napu* change (money back) |
+| **O** |  | *nope* pension |  | *nopo* scholarship |  |
 
-**Longer words:** *napihi* bank check, cheque, *nopabi* retired, *nopavi* to retire.
+**Longer words:** *napidi* toll booth, toll, checkout counter, *napihi* bank check, cheque, *napisu* installment, *napivi* to pay.
 
 ## N-T: Orders
 
@@ -51,10 +51,9 @@ Quantity and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nata* long-term trade | *nate* swing trade | *nati* trade | *nato* day trade | *natu* scalping |
-| **E** | *neta* entry order |  | *neti* trading order |  | *netu* exit order |
-| **I** | *nita* take profit | *nite* trailing stop | *niti* break-even point |  | *nitu* stop loss |
-| **O** | *nota* market order | *note* stop order |  |  | *notu* limit order |
+| **A** | *nata* long-term trade, position trade |  | *nati* trade (market operation) |  | *natu* scalping |
+| **I** | *nita* take profit, profit target |  | *niti* break-even point |  | *nitu* stop loss |
+| **O** |  | *note* stop order |  |  |  |
 | **U** |  |  | *nuti* time frame |  |  |
 
 **Longer words:** *natibi* trader, *nativi* to trade.
@@ -79,10 +78,9 @@ Quantity and person.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naba* investor | *nabe* supplier | *nabi* consumer | *nabo* middleman | *nabu* creditor |
-| **E** | *neba* share |  | *nebi* stock exchange |  |  |
+| **A** | *naba* investor |  | *nabi* consumer |  | *nabu* creditor |
 | **I** | *niba* export |  | *nibi* distribution |  | *nibu* import |
-| **O** | *noba* inflation | *nobe* interest | *nobi* exchange rate |  | *nobu* bankruptcy |
+| **O** |  | *nobe* interest (finance) |  |  |  |
 
 **Longer words:** *nibavi* to export, *nibivi* to distribute, *nibuvi* to import.
 
@@ -92,13 +90,13 @@ Quantity and feeling.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nama* salary, wage | *name* money | *nami* earnings, income | *namo* bill, banknote | *namu* tip (gratuity) |
-| **E** | *nema* price |  | *nemi* sale |  | *nemu* salesperson, seller |
+| **A** | *nama* salary, wage | *name* money | *nami* earnings, income |  | *namu* tip (gratuity) |
+| **E** | *nema* price |  |  |  |  |
 | **I** | *nima* economy |  | *nimi* commerce, trade | *nimo* product, goods | *nimu* merchant |
-| **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase | *nomu* customer, buyer |
-| **U** |  | *nume* to owe money | *numi* debt | *numo* to pay | *numu* debtor |
+| **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase |  |
+| **U** |  |  | *numi* debt |  | *numu* debtor |
 
-**Longer words:** *namedosu* margin (collateral), *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevi* to sponsor, *namivi* to earn, *nemakopi* price tag, *nimivu* smuggling, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numodi* toll booth, toll, checkout counter.
+**Longer words:** *namedosu* margin (collateral), *namehemu* greed, *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevemi* investment bank, *namevi* to sponsor, *namivi* to earn, *nemagime* auction, *nemakera* limit order, *nemakopi* price tag, *nimasa* economic expansion, *nimasu* recession, *nimati* economic cycle, *nimivu* smuggling, *nimobi* supplier, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numuvi* to owe money.
 
 ## N-G: Signal and network
 
@@ -116,12 +114,12 @@ Quantity and making.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nava* assets, estate | *nave* credit | *navi* resource | *navo* expense |  |
-| **E** |  | *neve* fee, rate |  | *nevo* discount | *nevu* exemption |
-| **I** | *niva* inheritance | *nive* abundance, plenty | *nivi* stock, inventory |  | *nivu* null, void |
-| **O** | *nova* tax | *nove* donation | *novi* property | *novo* loan | *novu* rent |
+| **A** | *nava* assets, estate |  | *navi* resource |  |  |
+| **E** |  | *neve* fee, rate |  | *nevo* discount |  |
+| **I** | *niva* inheritance |  | *nivi* stock, inventory |  | *nivu* null, void |
+| **O** | *nova* tax | *nove* donation |  | *novo* loan |  |
 
-**Longer words:** *navevi* to finance, *nevovi* to haggle, to bargain, *nivavi* to inherit, *novabamo* tax law, *novakopi* sales receipt, *novevi* to donate, *novuvi* to rent.
+**Longer words:** *nevosa* exemption, *nevovi* to haggle, to bargain, *nivavi* to inherit, *nivisa* abundance, plenty, *novabamo* tax law, *novakopi* sales receipt, *novesu* alms, *novevi* to donate.
 
 ## N-R: Relations between numbers
 
@@ -193,10 +191,10 @@ Quantity and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nada* central bank | *nade* investment bank | *nadi* financial institution | *nado* brokerage | *nadu* currency exchange office |
-| **E** | *neda* call option | *nede* futures contract | *nedi* derivative |  | *nedu* put option |
-| **I** | *nida* cryptocurrency | *nide* commodity | *nidi* financial asset | *nido* fixed income | *nidu* savings account |
-| **O** | *noda* economic expansion |  | *nodi* economic cycle | *nodo* economic slowdown | *nodu* recession |
+| **A** | *nada* central bank |  | *nadi* financial institution |  | *nadu* currency exchange office |
+| **E** |  | *nede* futures contract |  |  |  |
+| **I** | *nida* cryptocurrency |  | *nidi* financial asset |  | *nidu* savings account |
+| **O** |  |  |  | *nodo* economic slowdown |  |
 | **U** | *nuda* GDP |  | *nudi* economic indicator |  |  |
 
 ## N-L: Price in motion
@@ -205,13 +203,11 @@ Quantity and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nala* uptrend | *nale* price rebound | *nali* sideways market | *nalo* price correction | *nalu* downtrend |
-| **E** | *nela* price resistance |  | *neli* current price |  | *nelu* price support |
-| **I** | *nila* candle high |  | *nili* candle |  | *nilu* candle low |
-| **O** | *nola* price breakout |  | *noli* test of a level |  | *nolu* false breakout |
-| **U** | *nula* market euphoria | *nule* greed | *nuli* market sentiment | *nulo* market fear | *nulu* capitulation |
+| **A** | *nala* uptrend |  | *nali* sideways market, ranging |  | *nalu* downtrend |
+| **I** | *nila* candle high |  | *nili* candle (price chart), candlestick |  | *nilu* candle low |
+| **U** | *nula* market euphoria |  | *nuli* market sentiment |  | *nulu* capitulation |
 
-**Longer words:** *nalovi* to correct, *nolavi* to break out.
+**Longer words:** *nalasu* price rebound, *nalusu* price correction, *nalusuvi* to correct (price).
 
 ## N-X: Analysis
 
@@ -220,9 +216,7 @@ Quantity and side.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naxa* fundamental analysis |  | *naxi* market analysis |  | *naxu* technical analysis |
-| **E** | *nexa* long moving average |  | *nexi* moving average |  | *nexu* short moving average |
 | **I** | *nixa* top of the channel |  | *nixi* price channel |  | *nixu* bottom of the channel |
-| **O** | *noxa* overbought |  | *noxi* oscillator |  | *noxu* oversold |
 | **U** | *nuxa* choppy market |  | *nuxi* volatility |  | *nuxu* flat market |
 
 ## N-Y: Test and account
@@ -231,11 +225,11 @@ Quantity and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naya* live account | *naye* bank account | *nayi* trading account |  | *nayu* demo account |
-| **E** | *neya* real-time test |  | *neyi* strategy test |  | *neyu* backtest |
-| **I** | *niya* setup | *niye* entry trigger | *niyi* entry signal |  |  |
+| **A** | *naya* live account |  | *nayi* trading account |  | *nayu* demo account |
+| **I** | *niya* setup (trading) |  | *niyi* entry signal |  |  |
+| **U** | *nuya* bank account |  |  |  |  |
 
-**Longer words:** *nayehi* bank statement.
+**Longer words:** *nuyahi* bank statement.
 
 
 ## N-Z: Volume and area

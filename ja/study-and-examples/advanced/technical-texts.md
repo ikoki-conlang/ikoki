@@ -141,13 +141,13 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Nema adi ape nela. | 価格がレジスタンスに近づきます。 |
-| Di nolavi, po ze nuni. | 高い出来高で、それを突き抜けます。 |
+| Nema adi ape deganema. | 価格がレジスタンスに近づきます。 |
+| Di uvinemavi, po ze nuni. | 高い出来高で、それを突き抜けます。 |
 | Ba ogi usati pa nili. | 私はローソク足の終わりを待ちます。 |
 | Niyi aru pi nuti duno ono. | 十五分足にエントリーのサインが出ます。 |
 | Ba ikri nenesa. | 一ロット買います。 |
-| Ba aisu nitu zos nelu. | サポートの下に損切りを置きます。 |
-| Nema eyi: da to gi nolu. | 価格が戻ります：だましのブレイクアウトでした。 |
+| Ba aisu nitu zos dosunema. | サポートの下に損切りを置きます。 |
+| Nema eyi: da to gi uvinemasu. | 価格が戻ります：だましのブレイクアウトでした。 |
 | Nitu usa nati. | 損切りで取引が閉じます。 |
 | Ba udi uno nihi, ale kire. | 計画どおり、一パーセント失います。 |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | これを取引日誌に書いて、仕返しの取引はしません。 |

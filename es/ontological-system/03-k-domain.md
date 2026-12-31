@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · Español · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Conocimiento y materia.
 | **O** |  |  | *kopi* papel | *kopo* tarjeta |  |
 | **U** | *kupa* esquema |  | *kupi* gráfico |  |  |
 
-**Palabras más largas:** *kapuvi* solicitar, *kopigido* origami, *kopikahe* cuaderno, *kopiplufri* sellar, *kopisu* anotación, nota, *kopivaso* tijera, *kopivi* envolver en papel.
+**Palabras más largas:** *kapuvi* solicitar, *kopidopu* bolsa de valores, *kopigido* origami, *kopikahe* cuaderno, *kopiname* billete de dinero, *kopiplufri* sellar, *kopisu* anotación, nota, *kopivaso* tijera, *kopivi* envolver en papel.
 
 ## K-T: Inteligencia artificial
 
@@ -115,7 +115,7 @@ Conocimiento y sentimiento.
 | **O** | *koma* creatividad | *kome* fantasía | *komi* imaginación | *komo* soñar | *komu* sueño (al dormir) |
 | **U** | *kuma* traducción | *kume* ilusión | *kumi* inconsciente |  |  |
 
-**Palabras más largas:** *kamuvi* significar, *kemuvi* observar, *kimedave* planificación, *kimedeba* ideología, *kimeseki* diagrama, *kimesu* consejo práctico, pista, *kimuvi* reflexionar, *komivi* imaginar, *komukezi* fanfic, historia de fan, *komuseki* fanart, arte de fan, *kumabi* traductor, traductora, intérprete, *kumavi* traducir.
+**Palabras más largas:** *kamuvi* significar, *kemuvi* observar, *kimedave* planificación, *kimedeba* ideología, *kimekiyo* prueba de estrategia, *kimenimo* innovación, *kimenimovi* innovar, *kimeseki* diagrama, *kimesu* consejo práctico, pista, *kimuvi* reflexionar, *komivi* imaginar, *komukezi* fanfic, historia de fan, *komuseki* fanart, arte de fan, *kumabi* traductor, traductora, intérprete, *kumavi* traducir.
 
 ## K-G: Publicaciones
 
@@ -156,7 +156,7 @@ Conocimiento y vida.
 | **O** | *kora* prioridad | *kore* elección (acto de elegir) | *kori* opción | *koro* excepción |  |
 | **U** | *kura* sistema, estructura | *kure* enigma | *kuri* mito, leyenda | *kuro* truco |  |
 
-**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *keradave* directriz, *keragori* clasicismo, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
+**Palabras más largas:** *erikohi* incógnita, *karivi* justificar, *keradave* directriz, *keragori* clasicismo, *keraname* renta fija, *kurobi* mago (artista), ilusionista, *kurovi* gastar una broma, tomar el pelo.
 
 ## K-S: Documentos y significado
 
@@ -170,7 +170,7 @@ Conocimiento y forma.
 | **O** |  | *kose* explicación |  | *koso* resumen |  |
 | **U** | *kusa* catálogo | *kuse* contrato | *kusi* registro |  | *kusu* etiqueta |
 
-**Palabras más largas:** *kesevi* discutir, debatir, *kesovi* comentar, *kisivi* identificar, *kisobi* cartero, *kisodi* correo, *kisosi* estampilla, sello postal, *kisosu* mensaje, *kisovi* enviar, *kisovuso* sobre (de carta), *kosevi* interpretar, *kusevulo* anillo de boda, alianza, *kusivi* registrar.
+**Palabras más largas:** *kesevi* discutir, debatir, *kesovi* comentar, *kisivi* identificar, *kisobi* cartero, *kisodi* correo, *kisosi* estampilla, sello postal, *kisosu* mensaje, *kisovi* enviar, *kisovuso* sobre (de carta), *kosevi* interpretar, *kusekopi* derivado (financiero), *kusevulo* anillo de boda, alianza, *kusivi* registrar.
 
 ## K-F: Marcas y nombres
 

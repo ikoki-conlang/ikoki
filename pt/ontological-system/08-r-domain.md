@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.067b_
+_Versão 0.068a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Vida e forma.
 | **O** |  | *prose* salada | *prosi* vinho, a bebida | *proso* molho |  |
 | **U** | *prusa* petisco | *pruse* leite | *prusi* bebida |  | *prusu* chá |
 
-**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidori* salsinha, salsa, *presidu* despensa, *presisu* ração, *presivavo* talher, *presivi* alimentar, *presivibe* avental, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prisovaho* bule, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusepresa* pudim, *prusetoda* chantilly, *prusevi* ordenhar.
+**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidiso* restaurante, *presidori* salsinha, salsa, *presidu* despensa, *presisu* ração, *presivavo* talher, *presivi* alimentar, *presivibe* avental, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prisovaho* bule, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusepresa* pudim, *prusetoda* chantilly, *prusevi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -165,7 +165,7 @@ Vida e comparação.
 | **O** |  | *profe* manteiga | *profi* queijo | *profo* nata |  |
 | **U** | *prufa* torta |  | *prufi* receita, receita de cozinha | *prufo* ovo | *prufu* calda |
 
-**Palavras maiores:** *prafepresi* salgadinho, salgado de festa, *praferi* bacalhau, *prefasu* sushi, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifoproxa* ensopado, *prifosa* bife, *prifosu* almôndega, *proferi* abacate, *profisi* lasanha, *profisu* requeijão, *profosi* maionese, *prufogemi* Páscoa, *prufori* codorna, *prufosa* clara de ovo, *prufosi* omelete, *prufosu* gomagemi de ovo, gomagemi, *prufovi* chocar ovos, botar ovo, *prufuri* bordo (a árvore).
+**Palavras maiores:** *prafepresi* salgadinho, salgado de festa, *praferi* bacalhau, *prefasu* sushi, *prifara* grão-de-bico, *prifari* soja, *prifaru* ervilha, *prifisu* nhoque, *prifodiso* churrascaria, *prifoproxa* ensopado, *prifosa* bife, *prifosu* almôndega, *proferi* abacate, *profisi* lasanha, *profisu* requeijão, *profosi* maionese, *prufogemi* Páscoa, *prufori* codorna, *prufosa* clara de ovo, *prufosi* omelete, *prufosu* gomagemi de ovo, gomagemi, *prufovi* chocar ovos, botar ovo, *prufuri* bordo (a árvore).
 
 ## R-H: Mal-estar
 
@@ -247,7 +247,7 @@ Vida e profundidade.
 | **O** |  | *proye* bem passado |  | *proyo* mal passado | *proyu* pão |
 | **U** | *pruya* podre |  | *pruyi* assar |  | *pruyu* cremoso |
 
-**Palavras maiores:** *prayavu* refogar, *preyesi* ralador, *priyasi* batedeira, *proyusi* torradeira, *pruyisi* assadeira.
+**Palavras maiores:** *prayavu* refogar, *preyesi* ralador, *priyasi* batedeira, *proyubi* padeiro, *proyudepi* padaria, *proyusi* torradeira, *pruyisi* assadeira.
 
 ## R-Z: O ser
 

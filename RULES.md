@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.067b. Public domain (CC0).
+Version 0.068a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -182,7 +182,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 - SINGLE WORD FIRST. A thing with a name of its own has a single word, taken from the root of the family with an ending, even if it gets longer: *duheri* jellyfish, *prukusi* mate (chimarrão). First, look for a free CVCV place in the right row; only without one does it take the ending.
 - SERIES ARE COMPOUNDS. The end of the word is the name of the series: *beri* makes the doctors (*bosiberi* ophthalmologist, *badeberi* cardiologist), *kopi* makes the papers (*berikopi* medical certificate, *novakopi* sales receipt), *beha* and *boru* make the diseases (*bodabeha* gastritis, *protuboru* dengue).
-- *PA* STAYS for possession, for place names and for what does not have a clear compound yet: *kopo pa naye* debit card, *viseru pa prusu* teaspoon.
+- *PA* STAYS for possession, for place names and for what does not have a clear compound yet: *kopo pa nuya* debit card, *viseru pa prusu* teaspoon.
 - Existing series: days, months and planets with a number; organ + *beri*; thing + *kime*; *vo* + animal; fruit + *dire*, the tree that gives the fruit: *prene dire* apple tree; *ohilo* and *asuti pa tra* + place; *moba* + what happens to the king in chess; notes, degrees and keys with a number; the four corners between north, south, east and west.
 - These are not compounds, they are grammar: *ve* and *pe* with a quality, *gra* and *gro* with a measure, *gru* with a tiny piece, *pa* with possession, *ilo* for making something become, *afimu* and *umifa* with a sense.
 - A compound has three pieces at most. A new series is born as a compound, without *pa*.
@@ -358,7 +358,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 ### Duty, permission and wanting
 
-- *ma* is may: the person has the freedom to do it, and does not need to. *na bito ma eko*, all people may speak. *bamo me efli bime*, the law must protect rights: there it is *me*.
+- *ma* is may: the person has the freedom to do it, and does not need to. *na bito ma eko*, all people may speak. *bamo me efli akribamo*, the law must protect rights: there it is *me*.
 - *me* is must, have to: the person has the obligation to do it, if they can. *ba me ida*, I have to go.
 - *imu* is can: the person is able. Never use *ma* for ability: *bi hu imu bri*, he cannot see; *be hu ma asi*, you may not come in.
 - *dri* is possibility, about a fact: *da hu dri gi ibrihi*, this cannot be a reflection.
@@ -431,7 +431,7 @@ These are the rules of the language as it is today, with every word family. It i
 ### One word for each idea
 
 - One English word can hide several ideas. Here each idea has its own word:
-  must: *me* commitment (*be me kahevi*, you must study), *ahimu* supposition (*be ahimu kre epibo*, you must be hungry). To owe money is *nume* (*ba nume name*).
+  must: *me* commitment (*be me kahevi*, you must study), *ahimu* supposition (*be ahimu kre epibo*, you must be hungry). To owe money is *numuvi* (*ba numuvi name*).
   to know: *ake* a fact or a skill, *fape* a person or a place.
   to win, to earn, to get: *ifu* to win, *irka* to receive a present, *namivi* by working. To gain weight is *ane* to increase.
   to wait and to hope: *ogi* to wait, *ipli* to hope.
@@ -439,7 +439,7 @@ These are the rules of the language as it is today, with every word family. It i
   to take: *ukri* to grab, *uda* to take somewhere. To drink is *buhi*, and to take a bath is *avu praba*. To try: *prukivi* to taste, *vohevi* to try out. To prove: *aika*.
   to play: *ohi* to have fun, *gimevi* a game, *gorivi* to play (an instrument), *ebru* to sound. To touch is *ufri*. To beat: *govavi*, and *badevi* to beat (heart).
   to last is *iti* to last. To leave: *isa* to go out, *irfu* to let go, *odia* to abandon. To let is *imo*, and to stop is *iga*.
-  bill: *nome* bill (to pay), *namo* the banknote. Account: *naye* at the bank. Grade: *kudi* at school. Note: *gihi* in music. Letter: *kiso* in the mail, *kehu* in the alphabet. Card: *gimosi* for playing.
+  bill: *nome* bill (to pay), *kopiname* the banknote. Account: *nuya* at the bank. Grade: *kudi* at school. Note: *gihi* in music. Letter: *kiso* in the mail, *kehu* in the alphabet. Card: *gimosi* for playing.
   candle: *zuro* candle, *nili* on a price chart. Current: *yele* in the river, *sute* electric. Net: *kena* the network. Bank: *duha* bank; a bench is *dasu*. Light: *zare* the thing, *uzisa* not heavy, *abisu* not dark.
 - To live is *birovi*, the action of life. To reside is *afli*, and *ere* is only to stay the same.
 - To make sense is *kre kamu*, to have meaning. To be part is *gi naso pa*. To please is *ilo gle*, to make someone like.
@@ -490,7 +490,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **T-B**, ages, time + person. A the stage of life, E the generation. A: *tabe* adulthood, *tabi* stage of life, *tabo* adolescence. E: *tebi* generation.
 - **T-D**, climate and seasons, time + place. A: *tada* hurricane, *tade* storm, *tado* drought, *tadu* spring (season). E: *teda* heat wave, *tede* sultry heat, *tedo* frost, *tedu* winter. I: *tida* gale, *tide* summer, *tidi* climate, *tido* clear sky, *tidu* season. O: *toda* cloud, *tode* fog, *todo* breeze, *todu* autumn. U: *tuda* blizzard, *tudo* snow.
 - **T-F**, when, time + comparison. I: *tifa* in the future, *tifi* currently, *tifu* formerly.
-- **T-G**, the life of a product, time + rhythm. A from launch to decommissioning, E manufacturing. A: *taga* launch, *tagi* functioning, *tago* maintenance, *tagu* decommissioning. E: *tega* innovation, *tegi* manufacturing.
+- **T-G**, the life of a product, time + rhythm. A: *taga* launch, *tagi* functioning, *tagu* decommissioning.
 - **T-H**, how things happen, time + speech. A from destiny to chance, E the phenomenon, I the occasion. A: *taha* destiny, *tahe* event, *tahi* circumstance, *taho* coincidence, *tahu* chance. E: *tehi* phenomenon. I: *tihi* time.
 - **T-K**, forecast and study, time + knowledge. A: *taka* forecast.
 - **T-L**, wind, rain and lightning, time + connection. A: *tala* tornado, *talo* whirlwind. E: *tela* storm with rain, *telu* rain. I: *tili* thunder, *tilo* wind. O: *toli* lightning.
@@ -500,7 +500,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **T-R**, the cycle of nature, time + life. A the food chain, E the environment. A: *tara* predator, *tare* omnivore, *tari* food chain, *taro* herbivore, *taru* decomposer. E: *tera* biodiversity, *tere* ecosystem, *teri* natural environment, *tero* pollution, *teru* deforestation.
 - **T-S**, deadlines and speed, time + form. A: *tasa* cycle, *tasi* period. E: *tese* agenda, *teso* shift. I: *tisa* premiere, *tisi* duration. O: *toso* to take long.
 - **T-V**, events, time + doing. A to solve, E challenge and relief, I the situation, from what opens the way to what closes it. A: *tavo* to solve. E: *teve* challenge, *tevo* truce. I: *tiva* opportunity, *tive* change, *tivi* situation, *tivo* obstacle, *tivu* crisis.
-- **T-Z**, luck and permanence, time + height. A: *taza* prosperity, *taze* good times, *tazi* fortune, *tazo* setback, *tazu* adversity. E: *tezi* permanence, *tezo* impermanence, *tezu* finitude. I: *tizi* today. U: *tuza* morning.
+- **T-Z**, luck and permanence, time + height. A: *taza* prosperity, *tazi* fortune, *tazu* adversity. E: *tezo* impermanence. I: *tizi* today. U: *tuza* morning.
 - **T-T**, clocks, time + time. A: *tata* tower clock, *tate* clock, *tatu* wristwatch. E: *tete* pendulum.
 - **T-X**, the future, time + side. E: *texa* future.
 
@@ -539,7 +539,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **B-H**, sounds and actions of the mouth and hand, person + speech. A: *baha* to sneeze, *bahi* to cough, *bahu* to sigh. E: *beha* disease, *behe* to whistle, *behi* to sing, *beho* to moan. I: *biha* to bite, *bihe* ear, *bihi* to swallow, *bihu* to lick. O: *bohe* to pinch, *boho* to tickle, *bohu* arm. U: *buha* to gulp down, *buhi* to drink, *buhu* to sip.
 - **B-K**, medicine, person + knowledge: what the doctor finds. A: *baka* pandemic, *baki* outbreak, *baku* quarantine. E: *beka* virus, *beke* medical exam, *beko* medical prescription. I: *bika* blindness, *biki* disability, *biku* color blindness. O: *boke* tumor, *boko* allergy. U: *buka* deafness, *buki* mental state, *buku* cancer.
 - **B-L**, blood family, person + connection. A: *bala* grandmother, *bale* mother, *bali* grandparent, *balo* grandfather, *balu* great-grandfather. E: *bele* stepmother, *beli* parent, *belo* stepfather, *belu* father. I: *bila* sister, *bile* sister-in-law, *bili* child (son or daughter), *bilu* brother-in-law. O: *bola* family, *bole* stepdaughter, *boli* son, *bolo* grandson, *bolu* stepson. U: *bula* granddaughter, *bule* great-granddaughter, *buli* grandchild, *bulo* brother, *bulu* great-grandson.
-- **B-M**, values, person + will. A: *bama* humanity, *bami* ethics, *bamo* law. E: *bemo* morals. I: *bima* merit, *bime* right (legal), *bimi* value, *bimo* duty, *bimu* equality. U: *buma* conscience, *bume* leg, *bumi* character (moral), *bumu* dignity.
+- **B-M**, values, person + will. A: *bama* humanity, *bami* ethics, *bamo* law. E: *bemo* morals. I: *bima* merit, *bimi* value, *bimu* equality. U: *buma* conscience, *bume* leg, *bumi* character (moral), *bumu* dignity.
 - **B-N**, family by marriage and choice, person + quantity. A: *bana* mother-in-law, *bane* godmother, *bani* parent-in-law, *bano* father-in-law, *banu* godfather. E: *bena* aunt, *beni* aunt or uncle, *beno* uncle. I: *bina* female cousin, *bini* cousin, *bino* male cousin. O: *bona* niece, *bone* goddaughter, *boni* niece or nephew, *bono* nephew, *bonu* godson. U: *buna* daughter-in-law, *buni* child-in-law, *buno* son-in-law.
 - **B-R**, life and health, person + life. A: *bara* immortality, *bari* flu, *baru* faint. E: *bera* cure, *bere* treatment, *beri* doctor, *bero* youth. I: *bira* birth, *biri* childhood, *biro* life, *biru* old age. O: *bore* infection, *boru* fever. U: *bura* wound, *bure* medicine, *buri* symptom, *buru* surgery.
 - **B-S**, the body from outside, person + form. A: *basa* hip, *base* mouth, *basi* knee. E: *beso* elbow, *besu* body. I: *bisa* chest, *bise* foot, *bisu* waist. O: *bosa* head, *bosi* eye. U: *buso* hand.
@@ -597,7 +597,7 @@ These are the rules of the language as it is today, with every word family. It i
 - THE KEY TO KITCHENWARE follows the food: A stores it, E cooks it, O serves it, U takes it to the mouth. I is for machines and parts. The bricks stay outside the key: *vise* pan, *vosi* plate, *vesa* glass, *vaso* knife.
 - **V-B**, clothes, doing + body. A: *vaba* helmet, *vabi* dress, *vabu* collar. E: *vebe* sleeve, *vebo* belt, *vebu* shoe. I: *viba* coat, *vibe* clothes, *vibu* vest. O: *vobi* pants, *vobo* shorts. U: *vuba* boot, *vubi* slipper, *vubo* hat, *vubu* sock.
 - **V-D**, travel, doing + place. A: *vada* piston, *vade* trip, *vadi* vehicle, *vadu* canoe. E: *veda* airplane, *vede* subway. I: *vida* truck, *vidi* watercraft, *vido* car. O: *vode* submarine, *vodi* boat, *vodo* motorcycle, *vodu* bicycle. U: *vuda* airport, *vude* port, *vudi* route, *vudu* stop (bus stop).
-- **V-F**, positions, doing + comparison. A: *vafa* director, *vafe* manager, *vafi* coordinator, *vafo* assistant, *vafu* intern. E: *vefa* pilot, *vefe* firefighter, *vefi* attendant, *vefo* waiter, *vefu* doorman. I: *vifa* banker, *vife* businessperson, *vifi* broker, *vifu* street vendor. O: *vofa* flight captain, *vofe* driver, *vofi* passenger, *vofu* stowaway. U: *vufa* board of directors.
+- **V-F**, positions, doing + comparison. A: *vafa* director, *vafi* coordinator, *vafu* intern. E: *vefe* firefighter, *vefo* waiter. I: *vifa* banker, *vifi* broker, *vifu* street vendor. O: *vofe* driver. U: *vufa* board of directors.
 - **V-G**, the military, doing + rhythm, marching. A: *vaga* pistol, *vagi* weaponry, *vago* weapon, *vagu* ammunition. E: *vege* gunshot, *vego* punch. I: *viga* army, *vigi* military, *vigu* recruit. O: *voga* bomb, *voge* major (military), *vogo* lieutenant. U: *vuga* colonel, *vugi* blow, *vugu* sergeant.
 - **V-H**, warm clothes, underwear and swimwear, doing + speech. A: *vaha* beanie, *vahi* handkerchief, *vaho* bottle, *vahu* veil. E: *vehe* T-shirt, *vehi* glove, *veho* tank top. I: *viha* poncho, *vihi* warm clothing, *vihu* shawl. O: *vohe* experience, *voho* men's underpants. U: *vuha* one-piece swimsuit, *vuhi* swimwear, *vuhu* swim trunks.
 - **V-K**, electrical devices, doing + knowledge. A: *vaka* refrigerator, *vake* radio, *vaki* home appliance, *vaku* blender. E: *veke* stove, *veko* electric cable. I: *viki* device, *viko* electricity, *viku* power outlet. O: *voke* fisherman, *voko* camera. U: *vuka* printer, *vuki* peripheral, *vuku* headphones.
@@ -669,7 +669,7 @@ These are the rules of the language as it is today, with every word family. It i
 - H is speech: the voice, the given word and justice.
 - **H-B**, who speaks in court, speech + person. A: *haba* supreme court justice, *habi* magistrate, *habu* bailiff. I: *hiba* prosecutor, *hibi* mediator, *hibu* public defender. O: *hobo* notary.
 - **H-D**, meetings, speech + place. A: *hada* congress, *hadi* meeting, *hadu* consultation. I: *hida* summit, *hidi* session.
-- **H-F**, how much is affirmed, speech + comparison. A certainty, E possibility, I emphasis. A: *hafa* surely, *hafi* possibly. E: *hefi* possibility. I: *hifa* mainly, *hife* especially, *hifi* including, *hifo* simply, *hifu* even (not even).
+- **H-F**, how much is affirmed, speech + comparison. A: *hafa* surely, *hafi* possibly. E: *hefo* simply. I: *hifa* mainly, *hifi* including, *hifu* even (not even). U: *hufa* especially.
 - **H-G**, branches of law, speech + rhythm. A: *hagi* branch of law.
 - **H-K**, conversation, speech + knowledge. A: *haka* interrogation, *hake* questionnaire. E: *heka* controversy, *heke* dialogue, *heki* conversation, *heko* chat, *heku* whispering. I: *hika* shout, *hike* question, *hiku* murmur. O: *hoka* oratory, *hoki* manner of speaking, *hoko* accent, *hoku* slang. U: *huki* answer, *huko* voice.
 - **H-L**, contracts and property, speech + connection. A: *hala* legal validity, *hali* clause, *halu* termination of contract. E: *hele* possession, *helo* usufruct. I: *hila* will (legal document), *hili* inventory of an estate.
@@ -686,22 +686,22 @@ These are the rules of the language as it is today, with every word family. It i
 ### N, quantity
 
 - N is quantity: number, measure and money.
-- **N-B**, economy, quantity + person. A who does business, E the stock exchange, I what crosses the border, O what moves prices. A: *naba* investor, *nabe* supplier, *nabi* consumer, *nabo* middleman, *nabu* creditor. E: *neba* share, *nebi* stock exchange. I: *niba* export, *nibi* distribution, *nibu* import. O: *noba* inflation, *nobe* interest (finance), *nobi* exchange rate, *nobu* bankruptcy.
-- **N-D**, financial market, quantity + place. A the institutions, E the contracts, I where people invest, O the cycle, U the indicator. A: *nada* central bank, *nade* investment bank, *nadi* financial institution, *nado* brokerage, *nadu* currency exchange office. E: *neda* call option, *nede* futures contract, *nedi* derivative (finance), *nedu* put option. I: *nida* cryptocurrency, *nide* commodity, *nidi* financial asset, *nido* fixed income, *nidu* savings account. O: *noda* economic expansion, *nodi* economic cycle, *nodo* economic slowdown, *nodu* recession. U: *nuda* GDP, *nudi* economic indicator.
+- **N-B**, economy, quantity + person. A: *naba* investor, *nabi* consumer, *nabu* creditor. I: *niba* export, *nibi* distribution, *nibu* import. O: *nobe* interest (finance).
+- **N-D**, financial market, quantity + place. A: *nada* central bank, *nadi* financial institution, *nadu* currency exchange office. E: *nede* futures contract. I: *nida* cryptocurrency, *nidi* financial asset, *nidu* savings account. O: *nodo* economic slowdown. U: *nuda* GDP, *nudi* economic indicator.
 - **N-F**, mathematics, quantity + comparison. A the areas, E the formula, I the numbers, O statistics, U the function. A: *nafa* calculus, *nafe* algebra, *nafi* branch of mathematics, *nafo* geometry, *nafu* arithmetic. E: *nefa* formula, *nefe* equation, *nefi* mathematical expression, *nefo* term (of an expression), *nefu* mathematical symbol. I: *nifa* complex number, *nife* real number, *nifi* number set, *nifo* integer, *nifu* natural number. O: *nofi* statistics. U: *nufa* integral, *nufi* function (math), *nufu* derivative.
 - **N-G**, signal and network, quantity + rhythm. A speed, E the device. A: *naga* broadband, *nagi* data stream, *nagu* slow connection. E: *nega* cell tower, *negi* router, *negu* Bluetooth. I: *nigi* balance of accounts.
 - **N-H**, calculations, quantity + speech. A: *naha* exponent, *nahi* mathematical operation, *nahu* square root. E: *neha* even number, *nehu* odd number. I: *niha* multiple, *nihi* percentage, *nihu* fraction. U: *nuha* decimal point.
 - **N-K**, numbers, quantity + knowledge. A: *naka* growth, *nake* increase, *naki* variation, *nako* reduction, *naku* drop in value. E: *neka* maximum, *neki* average, *neku* minimum. I: *niki* calculation. O: *noka* thousands, *noke* hundreds, *noki* number, *noko* tens, *noku* digit. U: *nuku* pinch (small amount).
-- **N-L**, price in motion, quantity + connection. A the trend, E the limit, I the candle, O the breakout, U what the market feels. A: *nala* uptrend, *nale* price rebound, *nali* sideways market, *nalo* price correction, *nalu* downtrend. E: *nela* price resistance, *neli* current price, *nelu* price support. I: *nila* candle high, *nili* candle (price chart), *nilu* candle low. O: *nola* price breakout, *noli* test of a level, *nolu* false breakout. U: *nula* market euphoria, *nule* greed, *nuli* market sentiment, *nulo* market fear, *nulu* capitulation.
-- **N-M**, commerce, quantity + will. A: *nama* salary, *name* money, *nami* earnings, *namo* bill, *namu* tip (gratuity). E: *nema* price, *nemi* sale, *nemu* salesperson. I: *nima* economy, *nimi* commerce, *nimo* product, *nimu* merchant. O: *nome* bill (to pay), *nomi* coin, *nomo* purchase, *nomu* customer. U: *nume* to owe money, *numi* debt, *numo* to pay, *numu* debtor.
+- **N-L**, price in motion, quantity + connection. A: *nala* uptrend, *nali* sideways market, *nalu* downtrend. I: *nila* candle high, *nili* candle (price chart), *nilu* candle low. U: *nula* market euphoria, *nuli* market sentiment, *nulu* capitulation.
+- **N-M**, commerce, quantity + will. A: *nama* salary, *name* money, *nami* earnings, *namu* tip (gratuity). E: *nema* price. I: *nima* economy, *nimi* commerce, *nimo* product, *nimu* merchant. O: *nome* bill (to pay), *nomi* coin, *nomo* purchase. U: *numi* debt, *numu* debtor.
 - **N-N**, position in the market, quantity + quantity. A: *nana* leverage, *nani* position size, *nanu* flat position (closed). E: *nene* mini lot, *neno* price point. I: *nina* equity peak, *nini* equity curve, *ninu* drawdown. U: *nuna* liquidity, *nuni* trading volume, *nunu* spread.
-- **N-P**, payment, quantity + matter. A the bill that is paid, O what is received by right. A: *napa* budget, *nape* invoice, *napi* payment, *napo* installment, *napu* change (money back). O: *nopa* retirement, *nope* pension, *nopi* benefit, *nopo* scholarship, *nopu* alms.
+- **N-P**, payment, quantity + matter. A: *napa* budget, *napi* payment, *napu* change (money back). O: *nope* pension, *nopo* scholarship.
 - **N-R**, relations between numbers, quantity + life. A the sign, E the comparison, I the angle, O the result, U the set. A: *nara* positive number, *nari* absolute value, *naru* negative number. E: *nera* greater than, *nere* greater than or equal to, *neri* equals, *nero* less than or equal to, *neru* less than. I: *nira* straight angle, *nire* obtuse angle, *niri* right angle, *niro* acute angle, *niru* zero angle. O: *nora* product (math), *nore* sum, *nori* result (math), *noro* difference (math), *noru* quotient. U: *nura* universal set, *nure* union of sets, *nuri* set (math), *nuro* intersection, *nuru* empty set.
 - **N-S**, measure, quantity + form. A: *nasa* total, *nase* majority, *nasi* quantity, *naso* part. E: *nese* length, *nesi* size, *neso* pair, *nesu* weight. I: *nisa* kilometer, *nise* meter, *nisi* measure, *niso* centimeter, *nisu* millimeter. O: *nosa* ton, *nose* kilogram, *noso* gram, *nosu* milligram. U: *nusa* crowd, *nuse* set, *nuso* group, *nusu* individual.
-- **N-T**, orders, quantity + time. A how long it lasts, E getting in and out, I where to get out, O the type, U the time frame. A: *nata* long-term trade, *nate* swing trade, *nati* trade (market operation), *nato* day trade, *natu* scalping. E: *neta* entry order, *neti* trading order, *netu* exit order. I: *nita* take profit, *nite* trailing stop, *niti* break-even point, *nitu* stop loss. O: *nota* market order, *note* stop order, *notu* limit order. U: *nuti* time frame.
-- **N-V**, assets, quantity + doing. A: *nava* assets, *nave* credit, *navi* resource, *navo* expense. E: *neve* fee, *nevo* discount, *nevu* exemption. I: *niva* inheritance, *nive* abundance, *nivi* stock, *nivu* null. O: *nova* tax, *nove* donation, *novi* property, *novo* loan, *novu* rent.
-- **N-X**, analysis, quantity + side. A the types, E the average, I the channel, O the oscillator, U volatility. A: *naxa* fundamental analysis, *naxi* market analysis, *naxu* technical analysis. E: *nexa* long moving average, *nexi* moving average, *nexu* short moving average. I: *nixa* top of the channel, *nixi* price channel, *nixu* bottom of the channel. O: *noxa* overbought, *noxi* oscillator, *noxu* oversold. U: *nuxa* choppy market, *nuxi* volatility, *nuxu* flat market.
-- **N-Y**, test and account, quantity + depth. A the account, E the test, I the signal. A: *naya* live account, *naye* bank account, *nayi* trading account, *nayu* demo account. E: *neya* real-time test, *neyi* strategy test, *neyu* backtest. I: *niya* setup (trading), *niye* entry trigger, *niyi* entry signal.
+- **N-T**, orders, quantity + time. A: *nata* long-term trade, *nati* trade (market operation), *natu* scalping. I: *nita* take profit, *niti* break-even point, *nitu* stop loss. O: *note* stop order. U: *nuti* time frame.
+- **N-V**, assets, quantity + doing. A: *nava* assets, *navi* resource. E: *neve* fee, *nevo* discount. I: *niva* inheritance, *nivi* stock, *nivu* null. O: *nova* tax, *nove* donation, *novo* loan.
+- **N-X**, analysis, quantity + side. A: *naxa* fundamental analysis, *naxi* market analysis, *naxu* technical analysis. I: *nixa* top of the channel, *nixi* price channel, *nixu* bottom of the channel. U: *nuxa* choppy market, *nuxi* volatility, *nuxu* flat market.
+- **N-Y**, test and account, quantity + depth. A: *naya* live account, *nayi* trading account, *nayu* demo account. I: *niya* setup (trading), *niyi* entry signal. U: *nuya* bank account.
 - **N-Z**, volume and area, quantity + height. A: *naza* cubic meter, *nazi* liter, *nazu* milliliter. E: *neza* square kilometer, *neze* hectare, *nezi* square meter, *nezu* square centimeter. I: *niza* weighing scale, *nize* tape measure, *nizi* ruler, *nizu* protractor.
 
 ### D, place
@@ -716,7 +716,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **D-K**, school, place + knowledge. A: *daka* university, *daki* class, *dako* school, *daku* daycare. I: *dika* campus, *diki* laboratory, *diku* booth. U: *duka* passing grade.
 - **D-L**, place, place + connection. A: *dala* top, *dale* surface, *dali* middle, *dalo* base, *dalu* bottom. E: *dela* side, *deli* position, *delo* vicinity. I: *dila* environment, *dile* area, *dili* place, *dilo* corner, *dilu* exact point. O: *dola* front, *dolu* back (reverse side). U: *dula* distance.
 - **D-M**, housing and lodging, place + will. A: *dama* palace, *dame* lounge, *dami* residence, *damu* hut. E: *deme* inn, *demo* shelter, *demu* hotel. I: *dima* apartment, *dime* bathroom, *dimi* chamber, *dimu* shack. O: *domi* castle. U: *duma* lodging, *dumo* room.
-- **D-P**, shops and work, place + relation. A: *dapa* shopping mall, *dape* supermarket, *dapi* workplace, *dapu* kiosk. E: *depa* power plant, *depi* store, *depo* workshop. I: *dipa* pharmacy, *dipe* bakery, *dipi* grocery store, *dipo* outer wall, *dipu* butcher shop. O: *dopa* steakhouse, *dope* pizzeria, *dopi* restaurant, *dopo* snack bar, *dopu* market. U: *dupa* pastry shop, *dupe* factory, *dupu* bar.
+- **D-P**, shops and work, place + relation. A: *dapa* shopping mall, *dapi* workplace, *dapu* kiosk. E: *depi* store, *depo* workshop. I: *dipa* pharmacy, *dipi* grocery store, *dipo* outer wall, *dipu* butcher shop. O: *dope* pizzeria, *dopo* snack bar, *dopu* market. U: *dupa* pastry shop, *dupe* factory, *dupu* bar.
 - **D-R**, nature. A: *dara* universe, *dari* nature, *daro* moon, *daru* weed. E: *deru* river. I: *dire* tree, *diro* branch. O: *dora* sky, *dori* leaf. U: *dure* sun, *duro* stream, *duru* puddle.
 - **D-S**, parts of the house. A: *dasa* ceiling, *dasi* floor (story of a building), *daso* chair, *dasu* stool. E: *dese* attic, *desi* door, *deso* mezzanine. I: *disa* building, *diso* house. O: *dosa* stairs, *dose* sofa, *dosu* floor. U: *dusa* corridor, *duse* bed, *dusu* step (stair).
 - **D-T**, the window, place + time. A: *dato* window.
@@ -782,6 +782,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Time and study also run in series. Science, *keyi*: *nokikeyi* mathematics, *birokeyi* biology, *bibekeyi* psychology, *debakeyi* physics. Story, *kezi*: *prodakezi* fable, *luzokezi* epic, *kohakezi* news report. Paper, *kopi*: *nokikopi* form card, *kohakopi* leaflet. School, *dako*: *dakobi* student, *dakosa* college, *izidako* high school.
 - Music also runs in series. Music, *gori*: *nusogori* symphony, *etogori* jazz, *lazegori* pipe organ. Sound, *preku*: *osupreku* consonance, *usopreku* dissonance, *vovapreku* accent (music). Voice, *huko*: *botihuko* contralto, *butehuko* tenor. What rises has *ize* and what falls has *izo*: *izepreku* sharp (music), *izopreku* flat (music), *izehuko* crescendo, *izohuko* decrescendo. The bigger instrument has *-sa* and the smaller one *-su*: *gugasa* viola, *gugasu* mandolin, *gonosu* cavaquinho.
 - Sports and games also run in series. Sport, *gube*: *vodugube* cycling, *bovagube* track and field, *tudogube* skiing, *dosugube* jiu-jitsu. Ball, *geba*: *bisegeba* soccer, *bohugeba* volleyball, *doyageba* pool. Game, *gime*: *bibegime* puzzle, *izigime* tie, *itagime* final (championship). Party, *gemi*: *birogemi* birthday, *devigemi* carnival, *gomagemi* ball (dance).
+- Money and the market also run in series. Money, *name*: *ahuname* credit, *isaname* expense, *tinename* rent. Price, *nema*: *deganema* price resistance, *dosunema* price support, *uvinema* price breakout, *izenema* inflation. Paper, *kopi*: *vemikopi* share, *tunekopi* invoice. Contract, *kuse*: *ikrikuse* call option, *irkikuse* put option. Chief, *voma*: *vimovoma* manager, *vemivoma* businessperson.
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
 - *besusa* means bark and leather; a person's skin is *buye*.
 
@@ -885,9 +886,9 @@ These are the rules of the language as it is today, with every word family. It i
 
 ### Economy and markets
 
-- Price is the spectrum itself: *nala* uptrend, *nale* rebound, *nali* sideways market, *nalo* correction, *nalu* downtrend. At the top is *nela*, resistance; at the bottom, *nelu*, support; in the center, *neli*, the current price.
+- Price is the spectrum itself: *nala* uptrend, *nalasu* rebound, *nali* sideways market, *nalusu* correction, *nalu* downtrend. At the top is *deganema*, resistance; at the bottom, *dosunema*, support; in the center, *tinenema*, the current price.
 - Whoever buys is in A (*ikriti*), whoever sells is in U (*irkiti*), and the center is having no position (*nanuti*). The same applies to *nita*, the target, and *nitu*, the stop: the center is the break-even point, *niti*.
-- Tests follow time: *neya* forward, *neyu* in the past.
+- Tests follow time: *tinekiyo* forward, *tenikiyo* in the past.
 - A time frame is *nuti* and the number of minutes: *nuti duno ono*, the fifteen-minute one.
 - *nimisa* is wholesale and *nimisu* is retail: big trade and small trade.
 

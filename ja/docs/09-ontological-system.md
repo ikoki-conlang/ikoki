@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · [Español](../../es/docs/09-ontological-system.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 ## 概要
 
@@ -17,7 +17,7 @@ _バージョン0.067b_
 | 1 | [**P**](../ontological-system/01-p-domain.md) | 物質 | 関係：～の、～に、～へ | *pilo* 水、*pudo* 石 |
 | 2 | [**T**](../ontological-system/02-t-domain.md) | 時間 | 時の印 | *tizi* 今日、*ote* 日 |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | 知識 | 質問の言葉 | *kahe* 本、*kihe* 言語 |
-| 4 | [**B**](../ontological-system/04-b-domain.md) | 人：体、家族、人生 | 人 | *bito* 人、*bime* 権利 |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | 人：体、家族、人生 | 人 | *bito* 人、*akribamo* 権利 |
 | 5 | [**M**](../ontological-system/05-m-domain.md) | 意志と気持ち | できる、しなければならない、したい | *mabo* 民衆、*erimo* 恋しさ |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | リズム：音楽、ゲーム、物事の進み方 | なること、あること | *gori* 音楽、*gihi* 音符 |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | 作ること：動作、仕事、そのための道具 | 働き：順番、説明する文 | *vido* 車、*veyu* かぎ |

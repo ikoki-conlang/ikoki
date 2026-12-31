@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md) · [日本語](../ja/docs/09-ontological-system.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 ## Overview
 
@@ -17,7 +17,7 @@ This is a filing system, not a theory of the world. Its test is practical: can s
 | 1 | [**P**](../ontological-system/01-p-domain.md) | matter | relations: of, in, to | *pilo* water, *pudo* stone |
 | 2 | [**T**](../ontological-system/02-t-domain.md) | time | tense | *tizi* today, *ote* day |
 | 3 | [**K**](../ontological-system/03-k-domain.md) | knowledge | question words | *kahe* book, *kihe* language |
-| 4 | [**B**](../ontological-system/04-b-domain.md) | the person: body, family and life | people | *bito* person, *bime* right |
+| 4 | [**B**](../ontological-system/04-b-domain.md) | the person: body, family and life | people | *bito* person, *akribamo* right |
 | 5 | [**M**](../ontological-system/05-m-domain.md) | will and feeling | can, must, want | *mabo* people, *erimo* longing |
 | 6 | [**G**](../ontological-system/06-g-domain.md) | rhythm: music, games and the course of things | becoming and being | *gori* music, *gihi* musical note |
 | 7 | [**V**](../ontological-system/07-v-domain.md) | making: action, work and what is used for it | functions: ordinals, relative clauses | *vido* car, *veyu* key |

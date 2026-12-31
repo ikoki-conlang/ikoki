@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.067b_
 | **O** |  |  | *kopi* 紙 | *kopo* カード |  |
 | **U** | *kupa* 概要図、図式 |  | *kupi* グラフ |  |  |
 
-**もっと長い単語：** *kapuvi* 申請する、*kopigido* 折り紙、*kopikahe* ノート（帳面）、*kopiplufri* はんこを押す、*kopisu* メモ、*kopivaso* はさみ、*kopivi* 包む。
+**もっと長い単語：** *kapuvi* 申請する、*kopidopu* 証券取引所、*kopigido* 折り紙、*kopikahe* ノート（帳面）、*kopiname* 紙幣、*kopiplufri* はんこを押す、*kopisu* メモ、*kopivaso* はさみ、*kopivi* 包む。
 
 ## K-T：人工知能
 
@@ -115,7 +115,7 @@ _バージョン0.067b_
 | **O** | *koma* 創造力 | *kome* 空想 | *komi* 想像力 | *komo* 夢を見る | *komu* 夢 |
 | **U** | *kuma* 翻訳 | *kume* 幻想、錯覚 | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
+**もっと長い単語：** *kamuvi* 意味する、*kemuvi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimekiyo* 戦略テスト、*kimenimo* 革新、*kimenimovi* 革新する、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimuvi* じっくり考える、*komivi* 想像する、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
 
 ## K-G：出版物
 
@@ -156,7 +156,7 @@ _バージョン0.067b_
 | **O** | *kora* 優先 | *kore* 選択 | *kori* 選択肢 | *koro* 例外 |  |
 | **U** | *kura* 仕組み、体系、構造 | *kure* なぞなぞ、難問 | *kuri* 神話、伝説 | *kuro* トリック、仕掛け |  |
 
-**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*keragori* 古典派、*kurobi* 手品師、*kurovi* からかう、いたずらする。
+**もっと長い単語：** *erikohi* 未知数、*karivi* 正当化する、*keradave* 指針、*keragori* 古典派、*keraname* 債券（固定収益）、*kurobi* 手品師、*kurovi* からかう、いたずらする。
 
 ## K-S：書類と意味
 
@@ -170,7 +170,7 @@ _バージョン0.067b_
 | **O** |  | *kose* 説明 |  | *koso* 要約 |  |
 | **U** | *kusa* カタログ、目録 | *kuse* 契約書 | *kusi* 記録、登録 |  | *kusu* ラベル |
 
-**もっと長い単語：** *kesevi* 討論する、*kesovi* コメントする、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kisosu* 伝言、メッセージ、*kisovi* 送る、*kisovuso* 封筒、*kosevi* 解釈する、*kusevulo* 結婚指輪、*kusivi* 登録する。
+**もっと長い単語：** *kesevi* 討論する、*kesovi* コメントする、*kisivi* 特定する、*kisobi* 郵便配達員、*kisodi* 郵便局、郵便、*kisosi* 切手、*kisosu* 伝言、メッセージ、*kisovi* 送る、*kisovuso* 封筒、*kosevi* 解釈する、*kusekopi* 金融派生商品、*kusevulo* 結婚指輪、*kusivi* 登録する。
 
 ## K-F：ブランドと名前
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · [Español](../../es/docs/02-phonology.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 ## はじめに
 
@@ -180,7 +180,7 @@ ikokiで言えない並びには、*i* を入れて支えます：*tra Brasili*�
 |---|---|---|---|
 | *bito* | 人 | *botu* | 子ども |
 | *diso* | 家 | *desi* | ドア |
-| *bamo* | 法律 | *bime* | 権利 |
+| *bamo* | 法律 | *akribamo* | 権利 |
 | *ote* | 日、昼 | *eto* | 夜 |
 | *deba* | 世界 | *dabe* | 国 |
 | *bulo* | 兄、弟 | *boli* | 息子 |

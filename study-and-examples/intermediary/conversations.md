@@ -197,7 +197,7 @@
 | Da gi ve vonisase, la do gi sofi. | This one is striped, and that one is blue. |
 | Uku ba ma vohevi di? | Can I try it on? |
 | Durepide gi unima. | The sunglasses are expensive. |
-| Uku apli kopo pa nave? | Do you accept credit cards? |
+| Uku apli kopo pa ahuname? | Do you accept credit cards? |
 | Ha. Uku mi vi ba kopivi di? | Yes. Do you want me to wrap it? |
 
 ## At the office
@@ -344,9 +344,9 @@
 |---|---|
 | Duhasi gi ki? | Where is the ATM? |
 | Epe desi. | Next to the door. |
-| Bam kopo pa naye hu gevovi. | My debit card does not work. |
+| Bam kopo pa nuya hu gevovi. | My debit card does not work. |
 | Uku kre bem kohikopi? | Do you have your ID card? |
-| Ha. La ba mi nayehi. | Yes. I also want the bank statement. |
+| Ha. La ba mi nuyahi. | Yes. I also want the bank statement. |
 | Ada di gi. Kemu po uriha koha la koxo. | Here it is. Be careful with fake news and scams. |
 
 ## In language class

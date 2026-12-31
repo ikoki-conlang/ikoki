@@ -141,13 +141,13 @@
 
 | ikoki | Português |
 |---|---|
-| Nema adi ape nela. | O preço chega perto da resistência de preço. |
-| Di nolavi, po ze nuni. | Ele rompe, com volume negociado alto. |
+| Nema adi ape deganema. | O preço chega perto da resistência de preço. |
+| Di uvinemavi, po ze nuni. | Ele rompe, com volume negociado alto. |
 | Ba ogi usati pa nili. | Eu espero o encerramento do candle. |
 | Niyi aru pi nuti duno ono. | O sinal de entrada surge no tempo gráfico de quinze. |
 | Ba ikri nenesa. | Eu compro um lote. |
-| Ba aisu nitu zos nelu. | Eu coloco o stop loss embaixo do suporte de preço. |
-| Nema eyi: da to gi nolu. | O preço volta: isso foi um falso rompimento. |
+| Ba aisu nitu zos dosunema. | Eu coloco o stop loss embaixo do suporte de preço. |
+| Nema eyi: da to gi uvinemasu. | O preço volta: isso foi um falso rompimento. |
 | Nitu usa nati. | O stop loss fecha a operação de mercado. |
 | Ba udi uno nihi, ale kire. | Eu perco um por cento, conforme o plano. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | Eu escrevo isso no diário de operações, e eu não opero no mercado por vingança. |

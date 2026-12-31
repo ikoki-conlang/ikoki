@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -83,10 +83,9 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taga* 発売 |  | *tagi* 稼働 | *tago* 保守 | *tagu* 運用停止 |
-| **E** | *tega* 革新 |  | *tegi* 製造 |  |  |
+| **A** | *taga* 発売、打ち上げ |  | *tagi* 稼働 |  | *tagu* 運用停止 |
 
-**もっと長い単語：** *tagavi* 発売する、*tagovi* 整備する、*tegavi* 革新する、*tegivi* 製造する。
+**もっと長い単語：** *tagavi* 発売する。
 
 ## T-V：できごと
 
@@ -153,7 +152,7 @@ _バージョン0.067b_
 | **O** | *tona* 時間（一時間） |  |  | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） |  | *tunu* 秒 |
 
-**もっと長い単語：** *tanosodi* 週末、*tenibayo* 化石、*tenikeyi* 考古学、*tenira* 恐竜、*teniru* 最近、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
+**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenikeyi* 考古学、*tenikiyo* バックテスト、*tenira* 恐竜、*teniru* 最近、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
 
 ## T-D：気候と季節
 
@@ -198,12 +197,12 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *taza* 繁栄 | *taze* 順調な時期 | *tazi* 運勢、巡り合わせ | *tazo* つまずき、後退 | *tazu* 逆境 |
-| **E** |  |  | *tezi* 持続、永続 | *tezo* 無常 | *tezu* 有限性 |
+| **A** | *taza* 繁栄 |  | *tazi* 運勢、巡り合わせ |  | *tazu* 逆境 |
+| **E** |  |  |  | *tezo* 無常 |  |
 | **I** |  |  | *tizi* 今日 |  |  |
 | **U** | *tuza* 朝 |  |  |  |  |
 
-**もっと長い単語：** *tuzasu* 露、朝露。
+**もっと長い単語：** *tazasu* 順調な時期、*tazusu* つまずき、後退、*tuzasu* 露、朝露。
 
 ## T-T：時計
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ _バージョン0.067b_
 |---|---|---|---|---|---|
 | **A** | *bama* 人類 |  | *bami* 倫理 | *bamo* 法律 |  |
 | **E** |  |  |  | *bemo* 道徳 |  |
-| **I** | *bima* 功績 | *bime* 権利 | *bimi* 価値 | *bimo* 務め、義務 | *bimu* 平等 |
+| **I** | *bima* 功績 |  | *bimi* 価値 |  | *bimu* 平等 |
 | **U** | *buma* 良心 | *bume* 脚 | *bumi* 性格、人格 |  | *bumu* 尊厳 |
 
 **もっと長い単語：** *bamobi* 弁護士、*bamobivi* 弁護士として働く、*bamodiso* 国会、議会、*bamodisobi* 国会議員、*bamokeyi* 法学、*bamokeyibi* 法学者、*bamonesu* 法的責任、*bamosi* 法益、*bamotine* 法的な期限、*bimivi* 価値がある、*bumeplizo* ひざまずく、*bumeri* サギ、*bumevi* しゃがむ。
@@ -128,7 +128,7 @@ _バージョン0.067b_
 | **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する |  |
 | **U** | *buva* 蹴る |  | *buvi* 踏む、一歩 | *buvo* 肝臓 | *buvu* においをかぐ |
 
-**もっと長い単語：** *bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bevipreku* テヌート、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovagori* アレグロ、*bovagube* 陸上競技、*bovagubedi* ランニングマシン、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*bovigube* 散歩、歩くこと、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
+**もっと長い単語：** *bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bevipreku* テヌート、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovagori* アレグロ、*bovagube* 陸上競技、*bovagubedi* ランニングマシン、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*bovidosu* トレーリングストップ、*bovigube* 散歩、歩くこと、*bovinoki* 移動平均線、*bovinokisa* 長期移動平均線、*bovinokisu* 短期移動平均線、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
 
 ## B-R：健康と命
 

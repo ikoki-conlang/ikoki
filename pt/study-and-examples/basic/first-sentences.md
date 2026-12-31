@@ -272,8 +272,8 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Da gi unema. | Isso é muito caro. |
 | Da gi afehu. | Isso é muito importante. |
 | Da gi bam boli. | Este é meu filho. |
-| Vofi pri ogi. | O passageiro está esperando. |
-| Vofi to ika vadevile. | O passageiro esqueceu a mala. |
+| Vadebi pri ogi. | O passageiro está esperando. |
+| Vadebi to ika vadevile. | O passageiro esqueceu a mala. |
 | Vido gi pe vidopule. | O carro está sem gasolina. |
 | Sekikuho gi safi. | O semáforo está vermelho. |
 | Ope xe pi debo. | Vire à direita na esquina. |
@@ -315,7 +315,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Be ahimu kre epibo. | Você deve estar com fome. |
 | Ba fape dave. | Eu conheço o caminho. |
 | Bam bise eribovi. | Meu pé dói. |
-| Bi kre naye pi duha. | Ela tem uma conta no banco. |
+| Bi kre nuya pi duha. | Ela tem uma conta no banco. |
 | Ba ipli vi be eyi. | Eu espero que você volte. |
 | Ba gi amiru bito. | Eu sou uma pessoa feliz. |
 | Tizi bi gi urima. | Hoje ela está triste. |
@@ -433,8 +433,8 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Pu ki eda? | Para onde você vai? |
 | Ku be to hu kalovi ba? | Por que você não me ligou? |
 | Gi iki? | Tudo bem com você? |
-| Vofi mi eda pu vuda. | O passageiro quer ir para o aeroporto. |
-| To uda vofi su diye. | Eu levei o passageiro até o hospital. |
+| Vadebi mi eda pu vuda. | O passageiro quer ir para o aeroporto. |
+| To uda vadebi su diye. | Eu levei o passageiro até o hospital. |
 | Xiva gi umifa, alu telu to izu. | O trânsito está ruim porque choveu. |
 | To iga vido ape dopu. | Eu parei o carro perto do mercado. |
 | Ope xo uta dovu. | Vire à esquerda depois da ponte. |

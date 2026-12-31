@@ -281,8 +281,8 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Da gi unema. | Esto es muy caro. |
 | Da gi afehu. | Esto es muy importante. |
 | Da gi bam boli. | Este es mi hijo. |
-| Vofi pri ogi. | El pasajero está esperando. |
-| Vofi to ika vadevile. | El pasajero olvidó la maleta. |
+| Vadebi pri ogi. | El pasajero está esperando. |
+| Vadebi to ika vadevile. | El pasajero olvidó la maleta. |
 | Vido gi pe vidopule. | El auto no tiene gasolina. |
 | Sekikuho gi safi. | El semáforo está en rojo. |
 | Ope xe pi debo. | Gira a la derecha en la esquina. |
@@ -324,7 +324,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Be ahimu kre epibo. | Debes de tener hambre. |
 | Ba fape dave. | Conozco el camino. |
 | Bam bise eribovi. | Me duele el pie. |
-| Bi kre naye pi duha. | Ella tiene una cuenta en el banco. |
+| Bi kre nuya pi duha. | Ella tiene una cuenta en el banco. |
 | Ba ipli vi be eyi. | Espero que vuelvas. |
 | Ba gi amiru bito. | Soy una persona feliz. |
 | Tizi bi gi urima. | Hoy ella está triste. |
@@ -442,8 +442,8 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Pu ki eda? | ¿Adónde vas? |
 | Ku be to hu kalovi ba? | ¿Por qué no me llamaste? |
 | Gi iki? | ¿Todo bien contigo? |
-| Vofi mi eda pu vuda. | El pasajero quiere ir al aeropuerto. |
-| To uda vofi su diye. | Llevé al pasajero hasta el hospital. |
+| Vadebi mi eda pu vuda. | El pasajero quiere ir al aeropuerto. |
+| To uda vadebi su diye. | Llevé al pasajero hasta el hospital. |
 | Xiva gi umifa, alu telu to izu. | El tráfico está mal porque llovió. |
 | To iga vido ape dopu. | Paré el auto cerca del mercado. |
 | Ope xo uta dovu. | Gira a la izquierda después del puente. |
@@ -561,7 +561,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Oko bito evu pi da vemi? | ¿Cuántas personas trabajan en esta empresa? |
 | Ba evu uvu alu hu gle kre voma. | Trabajo por cuenta propia porque no me gusta tener jefe. |
 | Ba ode duno uni tona pi na ote. | Conduzco doce horas por día. |
-| Nomu vi to kalovi uzita mi itia emokuho. | El cliente que llamó ayer quiere cancelar el pedido. |
+| Ikribi vi to kalovi uzita mi itia emokuho. | El cliente que llamó ayer quiere cancelar el pedido. |
 | Da vosu gi fe abivu efe efa. | Esta máquina es más rápida que la otra. |
 | Elu ba evu, elu ba ge uriga. | Cuanto más trabajo, más cansado me siento. |
 | Ula da gi unima, da aimo agimu. | Aunque es caro, vale la pena. |
@@ -600,7 +600,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Vofi to ika kalo pi dasu pa yo. | El pasajero olvidó el celular en el asiento de atrás. |
+| Vadebi to ika kalo pi dasu pa yo. | El pasajero olvidó el celular en el asiento de atrás. |
 | Bato mi vi ba iga ki? | ¿Dónde quiere que pare, señor? |
 | Be ma iga ada si. | Puede parar aquí mismo. |
 | Xiva gi ve iga alu deyo. | El tráfico está parado a causa de un accidente. |
@@ -718,7 +718,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | — Ke to igi? | — ¿Qué sucedió? |
-| — Vemi to uvi kuse, la to hu numo. | — La empresa rompió el contrato, y no pagó. |
+| — Vemi to uvi kuse, la to hu napivi. | — La empresa rompió el contrato, y no pagó. |
 | — Uku kre ve kofovi kuse? | — ¿Tiene el contrato firmado? |
 | — Ha, la ba kre kisosu. | — Sí, y tengo los mensajes. |
 | — Le, abo ma avu hava. | — Entonces, podemos presentar una demanda. |
@@ -807,13 +807,13 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 
 | Ikoki | Español |
 |---|---|
-| Nema adi ape nela. | El precio llega cerca de la resistencia de precio. |
-| Di nolavi, po ze nuni. | Rompe, con volumen negociado alto. |
+| Nema adi ape deganema. | El precio llega cerca de la resistencia de precio. |
+| Di uvinemavi, po ze nuni. | Rompe, con volumen negociado alto. |
 | Ba ogi usati pa nili. | Espero el cierre de la vela. |
 | Niyi aru pi nuti duno ono. | La señal de entrada surge en el gráfico de quince. |
 | Ba ikri nenesa. | Compro un lote. |
-| Ba aisu nitu zos nelu. | Pongo el stop loss debajo del soporte de precio. |
-| Nema eyi: da to gi nolu. | El precio vuelve: esto fue una falsa ruptura. |
+| Ba aisu nitu zos dosunema. | Pongo el stop loss debajo del soporte de precio. |
+| Nema eyi: da to gi uvinemasu. | El precio vuelve: esto fue una falsa ruptura. |
 | Nitu usa nati. | El stop loss cierra la operación de mercado. |
 | Ba udi uno nihi, ale kire. | Pierdo el uno por ciento, según el plan. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | Escribo esto en el diario de operaciones, y no opero en el mercado por venganza. |
@@ -824,7 +824,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Nema avu une ke: di ize, di izo, lu di ge pi nali. | El precio hace tres cosas: sube, baja, o se queda en lateralización. |
 | Nana ane ogino, la ane onigo. | El apalancamiento aumenta la ganancia, y aumenta la pérdida. |
-| Neyu hu gi texa. | Un backtest no es el futuro. |
+| Tenikiyo hu gi texa. | Un backtest no es el futuro. |
 | Ka hu kre ivikera udi. | Quien no tiene disciplina pierde. |
 | Dopu hu ake ka be gi. | El mercado no sabe quién eres. |
 | Nani aipa ba. Nema hu aipa. | El tamaño de la posición depende de mí. El precio no depende. |

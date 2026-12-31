@@ -141,13 +141,13 @@
 
 | Ikoki | English |
 |---|---|
-| Nema adi ape nela. | The price gets close to the resistance. |
-| Di nolavi, po ze nuni. | It breaks out, with high volume. |
+| Nema adi ape deganema. | The price gets close to the resistance. |
+| Di uvinemavi, po ze nuni. | It breaks out, with high volume. |
 | Ba ogi usati pa nili. | I wait for the close of the candle. |
 | Niyi aru pi nuti duno ono. | The entry signal appears on the fifteen-minute time frame. |
 | Ba ikri nenesa. | I buy one lot. |
-| Ba aisu nitu zos nelu. | I place the stop loss below the support. |
-| Nema eyi: da to gi nolu. | The price comes back: it was a false breakout. |
+| Ba aisu nitu zos dosunema. | I place the stop loss below the support. |
+| Nema eyi: da to gi uvinemasu. | The price comes back: it was a false breakout. |
 | Nitu usa nati. | The stop loss closes the trade. |
 | Ba udi uno nihi, ale kire. | I lose one percent, according to the plan. |
 | Ba iko da pi dopukahe, la hu nativi alu ilgo. | I write this in the trading journal, and I don't trade for revenge. |

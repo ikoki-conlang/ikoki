@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,13 +58,13 @@ Place and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* shopping mall | *dape* supermarket | *dapi* workplace |  | *dapu* kiosk |
-| **E** | *depa* power plant |  | *depi* store, shop | *depo* workshop |  |
-| **I** | *dipa* pharmacy | *dipe* bakery | *dipi* grocery store | *dipo* outer wall | *dipu* butcher shop |
-| **O** | *dopa* steakhouse | *dope* pizzeria | *dopi* restaurant | *dopo* snack bar | *dopu* market, fair |
+| **A** | *dapa* shopping mall |  | *dapi* workplace |  | *dapu* kiosk |
+| **E** |  |  | *depi* store, shop | *depo* workshop |  |
+| **I** | *dipa* pharmacy |  | *dipi* grocery store | *dipo* outer wall | *dipu* butcher shop |
+| **O** |  | *dope* pizzeria |  | *dopo* snack bar | *dopu* market, fair |
 | **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapusi* stand, *dipebi* baker, *dipopetu* debris, rubble, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker.
+**Longer words:** *dapusi* stand, *depibi* attendant, clerk, *dipopetu* debris, rubble, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopukuse* market order, *dopusa* supermarket, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker, *dupevi* to manufacture, *dupevimo* manufacturing.
 
 ## D-K: School: the places
 
@@ -117,7 +117,7 @@ Place and rhythm.
 | **I** | *diga* bolt |  | *digi* padlock |  | *digu* latch |
 | **U** | *duga* gate |  |  |  |  |
 
-**Longer words:** *degadato* skylight, *degapudo* roof tile, *degari* tortoise, *degasu* eaves.
+**Longer words:** *degadato* skylight, *deganema* price resistance, *degapudo* roof tile, *degari* tortoise, *degasu* eaves.
 
 ## D-T: The window
 
@@ -168,7 +168,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *desibi* doorman, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disopedi* property, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosunema* price support, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 

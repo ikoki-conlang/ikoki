@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,13 +58,13 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* ショッピングモール | *dape* スーパー | *dapi* 職場 |  | *dapu* 売店 |
-| **E** | *depa* 発電所 |  | *depi* 店 | *depo* 作業場 |  |
-| **I** | *dipa* 薬局 | *dipe* パン屋 | *dipi* 食料品店 | *dipo* 塀 | *dipu* 肉屋 |
-| **O** | *dopa* ステーキ店 | *dope* ピザ屋 | *dopi* レストラン | *dopo* 軽食店 | *dopu* 市場 |
+| **A** | *dapa* ショッピングモール |  | *dapi* 職場 |  | *dapu* 売店 |
+| **E** |  |  | *depi* 店 | *depo* 作業場 |  |
+| **I** | *dipa* 薬局 |  | *dipi* 食料品店 | *dipo* 塀 | *dipu* 肉屋 |
+| **O** |  | *dope* ピザ屋 |  | *dopo* 軽食店 | *dopu* 市場 |
 | **U** | *dupa* ケーキ屋 | *dupe* 工場 |  |  | *dupu* バー |
 
-**もっと長い単語：** *dapusi* 屋台、*dipebi* パン職人、*dipopetu* がれき、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopusi* 店舗、事業所、*dopuvile* 買い物袋、*dupabi* 菓子職人、*dupebi* メーカー、製造業者。
+**もっと長い単語：** *dapusi* 屋台、*depibi* 係員、店員、*dipopetu* がれき、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopukuse* 成行注文、*dopusa* スーパー、*dopusi* 店舗、事業所、*dopuvile* 買い物袋、*dupabi* 菓子職人、*dupebi* メーカー、製造業者、*dupevi* 製造する、*dupevimo* 製造。
 
 ## D-K：学校：場所
 
@@ -117,7 +117,7 @@ _バージョン0.067b_
 | **I** | *diga* かんぬき |  | *digi* 南京錠 |  | *digu* 掛け金 |
 | **U** | *duga* 門 |  |  |  |  |
 
-**もっと長い単語：** *degadato* 天窓、*degapudo* 瓦、*degari* 陸がめ、*degasu* 軒。
+**もっと長い単語：** *degadato* 天窓、*deganema* 抵抗線、*degapudo* 瓦、*degari* 陸がめ、*degasu* 軒。
 
 ## D-T：窓
 
@@ -168,7 +168,7 @@ _バージョン0.067b_
 | **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
 | **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*desipaso* ちょうつがい、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disoproda* かたつむり、*disoprodaki* 軟体動物、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosudumo* 地下室、*dosugube* 柔術、*dosupema* 水切りワイパー、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dosuvoni* 雑巾、*dusesa* 二段ベッド、*dusevibe* パジャマ、*dusevoni* シーツ。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*desibi* 受付、管理人、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*desipaso* ちょうつがい、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disopedi* 所有地、財産、*disoproda* かたつむり、*disoprodaki* 軟体動物、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosudumo* 地下室、*dosugube* 柔術、*dosunema* 支持線、*dosupema* 水切りワイパー、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dosuvoni* 雑巾、*dusesa* 二段ベッド、*dusevibe* パジャマ、*dusevoni* シーツ。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -40,10 +40,10 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *napa* 予算 | *nape* 請求書 | *napi* 支払い | *napo* 分割払い（一回分） | *napu* おつり |
-| **O** | *nopa* 退職年金 | *nope* 年金（遺族などの） | *nopi* 手当 | *nopo* 奨学金 | *nopu* 施し |
+| **A** | *napa* 予算、見積もり |  | *napi* 支払い |  | *napu* おつり |
+| **O** |  | *nope* 年金（遺族などの） |  | *nopo* 奨学金 |  |
 
-**もっと長い単語：** *napihi* 小切手、*nopabi* 年金生活者、*nopavi* 定年退職する。
+**もっと長い単語：** *napidi* 料金所、レジ、*napihi* 小切手、*napisu* 分割払い（一回分）、*napivi* 払う。
 
 ## N-T：注文
 
@@ -51,10 +51,9 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nata* 長期トレード | *nate* スイングトレード | *nati* トレード（売買） | *nato* デイトレード | *natu* スキャルピング |
-| **E** | *neta* 買い・売りの注文（開始） |  | *neti* 取引注文 |  | *netu* 決済注文 |
-| **I** | *nita* 利益確定（目標） | *nite* トレーリングストップ | *niti* 損益分岐点 |  | *nitu* 損切り（ストップロス） |
-| **O** | *nota* 成行注文 | *note* 逆指値注文 |  |  | *notu* 指値注文 |
+| **A** | *nata* 長期トレード |  | *nati* トレード（売買） |  | *natu* スキャルピング |
+| **I** | *nita* 利益確定（目標） |  | *niti* 損益分岐点 |  | *nitu* 損切り（ストップロス） |
+| **O** |  | *note* 逆指値注文 |  |  |  |
 | **U** |  |  | *nuti* 時間足 |  |  |
 
 **もっと長い単語：** *natibi* トレーダー、*nativi* 売買する。
@@ -79,10 +78,9 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naba* 投資家 | *nabe* 供給者 | *nabi* 消費者 | *nabo* 仲介者 | *nabu* 債権者 |
-| **E** | *neba* 株 |  | *nebi* 証券取引所 |  |  |
-| **I** | *niba* 輸出 |  | *nibi* 流通 |  | *nibu* 輸入 |
-| **O** | *noba* インフレ | *nobe* 利息 | *nobi* 為替レート |  | *nobu* 破産 |
+| **A** | *naba* 投資家 |  | *nabi* 消費者 |  | *nabu* 債権者 |
+| **I** | *niba* 輸出 |  | *nibi* 流通、分配 |  | *nibu* 輸入 |
+| **O** |  | *nobe* 利息、金利 |  |  |  |
 
 **もっと長い単語：** *nibavi* 輸出する、*nibivi* 配る、*nibuvi* 輸入する。
 
@@ -92,13 +90,13 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nama* 給料 | *name* お金 | *nami* 収入 | *namo* 紙幣 | *namu* チップ（心づけ） |
-| **E** | *nema* 値段、価格 |  | *nemi* 販売 |  | *nemu* 販売員 |
+| **A** | *nama* 給料 | *name* お金 | *nami* 収入 |  | *namu* チップ（心づけ） |
+| **E** | *nema* 値段、価格 |  |  |  |  |
 | **I** | *nima* 経済 |  | *nimi* 商売、商業 | *nimo* 商品 | *nimu* 商人 |
-| **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 | *nomu* 客、買い手 |
-| **U** |  | *nume* お金を借りている | *numi* 借金 | *numo* 払う | *numu* 借り手、債務者 |
+| **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 |  |
+| **U** |  |  | *numi* 借金 |  | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namedosu* 証拠金、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevi* 後援する、*namivi* 稼ぐ、*nemakopi* 値札、*nimivu* 密輸、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numodi* 料金所、レジ。
+**もっと長い単語：** *namedosu* 証拠金、*namehemu* 強欲（市場の）、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevemi* 投資銀行、*namevi* 後援する、*namivi* 稼ぐ、*nemagime* 競売、オークション、*nemakera* 指値注文、*nemakopi* 値札、*nimasa* 好況（景気の拡大）、*nimasu* 不況、*nimati* 景気循環、*nimivu* 密輸、*nimobi* 供給者、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numuvi* お金を借りている。
 
 ## N-G：信号と通信
 
@@ -116,12 +114,12 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nava* 財産 | *nave* 信用、クレジット | *navi* 資源 | *navo* 支出 |  |
-| **E** |  | *neve* 手数料、料金 |  | *nevo* 割引 | *nevu* 免除 |
-| **I** | *niva* 遺産 | *nive* 豊富、豊かさ | *nivi* 在庫 |  | *nivu* 無効、空っぽ |
-| **O** | *nova* 税金 | *nove* 寄付 | *novi* 所有地、財産 | *novo* 貸し借り、ローン | *novu* 賃貸、レンタル |
+| **A** | *nava* 財産 |  | *navi* 資源 |  |  |
+| **E** |  | *neve* 手数料、料金 |  | *nevo* 割引 |  |
+| **I** | *niva* 遺産 |  | *nivi* 在庫 |  | *nivu* 無効、空っぽ |
+| **O** | *nova* 税金 | *nove* 寄付 |  | *novo* 貸し借り、ローン |  |
 
-**もっと長い単語：** *navevi* 資金を出す、*nevovi* 値切る、*nivavi* 相続する、*novabamo* 税法、*novakopi* 領収証、*novevi* 寄付する、*novuvi* 賃借りする。
+**もっと長い単語：** *nevosa* 免除、*nevovi* 値切る、*nivavi* 相続する、*nivisa* 豊富、豊かさ、*novabamo* 税法、*novakopi* 領収証、*novesu* 施し、*novevi* 寄付する。
 
 ## N-R：数どうしの関係
 
@@ -193,10 +191,10 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nada* 中央銀行 | *nade* 投資銀行 | *nadi* 金融機関 | *nado* 証券会社 | *nadu* 両替所 |
-| **E** | *neda* コールオプション | *nede* 先物契約 | *nedi* 金融派生商品 |  | *nedu* プットオプション |
-| **I** | *nida* 暗号資産 | *nide* 商品（コモディティ） | *nidi* 金融資産 | *nido* 債券（固定収益） | *nidu* 普通預金 |
-| **O** | *noda* 好況（景気の拡大） |  | *nodi* 景気循環 | *nodo* 景気の減速 | *nodu* 不況 |
+| **A** | *nada* 中央銀行 |  | *nadi* 金融機関 |  | *nadu* 両替所 |
+| **E** |  | *nede* 先物契約 |  |  |  |
+| **I** | *nida* 暗号資産 |  | *nidi* 金融資産 |  | *nidu* 普通預金、貯蓄 |
+| **O** |  |  |  | *nodo* 景気の減速 |  |
 | **U** | *nuda* 国内総生産（GDP） |  | *nudi* 経済指標 |  |  |
 
 ## N-L：値動き
@@ -205,13 +203,11 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nala* 上昇トレンド | *nale* 反発（価格の） | *nali* 横ばい相場 | *nalo* 調整（価格の） | *nalu* 下降トレンド |
-| **E** | *nela* 抵抗線 |  | *neli* 現在の価格 |  | *nelu* 支持線 |
+| **A** | *nala* 上昇トレンド |  | *nali* 横ばい相場 |  | *nalu* 下降トレンド |
 | **I** | *nila* ローソク足の高値 |  | *nili* ローソク足 |  | *nilu* ローソク足の安値 |
-| **O** | *nola* ブレイクアウト（価格の） |  | *noli* 価格帯の試し |  | *nolu* だまし（偽のブレイクアウト） |
-| **U** | *nula* 熱狂相場 | *nule* 強欲（市場の） | *nuli* 市場心理 | *nulo* 恐怖（市場の） | *nulu* 投げ売り |
+| **U** | *nula* 熱狂相場 |  | *nuli* 市場心理 |  | *nulu* 投げ売り |
 
-**もっと長い単語：** *nalovi* 調整する（価格が）、*nolavi* ブレイクアウトする。
+**もっと長い単語：** *nalasu* 反発（価格の）、*nalusu* 調整（価格の）、*nalusuvi* 調整する（価格が）。
 
 ## N-X：分析
 
@@ -220,9 +216,7 @@ _バージョン0.067b_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naxa* ファンダメンタル分析 |  | *naxi* 市場分析 |  | *naxu* テクニカル分析 |
-| **E** | *nexa* 長期移動平均線 |  | *nexi* 移動平均線 |  | *nexu* 短期移動平均線 |
 | **I** | *nixa* チャネルの上限 |  | *nixi* 価格チャネル |  | *nixu* チャネルの下限 |
-| **O** | *noxa* 買われすぎ |  | *noxi* オシレーター |  | *noxu* 売られすぎ |
 | **U** | *nuxa* 荒い値動き |  | *nuxi* 値動きの大きさ（ボラティリティ） |  | *nuxu* 動きのない相場 |
 
 ## N-Y：検査と口座
@@ -231,11 +225,11 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naya* 本番口座 | *naye* 銀行口座 | *nayi* 取引口座 |  | *nayu* デモ口座 |
-| **E** | *neya* フォワードテスト |  | *neyi* 戦略テスト |  | *neyu* バックテスト |
-| **I** | *niya* セットアップ（取引の形） | *niye* エントリーのきっかけ | *niyi* エントリーの合図 |  |  |
+| **A** | *naya* 本番口座 |  | *nayi* 取引口座 |  | *nayu* デモ口座 |
+| **I** | *niya* セットアップ（取引の形） |  | *niyi* エントリーの合図 |  |  |
+| **U** | *nuya* 銀行口座 |  |  |  |  |
 
-**もっと長い単語：** *nayehi* 取引明細書。
+**もっと長い単語：** *nuyahi* 取引明細書。
 
 
 ## N-Z：体積と面積

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Knowledge and matter.
 | **O** |  |  | *kopi* paper | *kopo* card |  |
 | **U** | *kupa* outline, scheme |  | *kupi* chart, graph |  |  |
 
-**Longer words:** *kapuvi* to apply for, *kopigido* origami, *kopikahe* notebook, *kopiplufri* to stamp, *kopisu* note, *kopivaso* scissors, *kopivi* to wrap.
+**Longer words:** *kapuvi* to apply for, *kopidopu* stock exchange, *kopigido* origami, *kopikahe* notebook, *kopiname* bill, banknote, *kopiplufri* to stamp, *kopisu* note, *kopivaso* scissors, *kopivi* to wrap.
 
 ## K-T: Artificial intelligence
 
@@ -115,7 +115,7 @@ Knowledge and feeling.
 | **O** | *koma* creativity | *kome* fantasy | *komi* imagination | *komo* to dream | *komu* dream |
 | **U** | *kuma* translation | *kume* illusion | *kumi* unconscious |  |  |
 
-**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedave* planning, *kimedeba* ideology, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
+**Longer words:** *kamuvi* to mean, *kemuvi* to observe, *kimedave* planning, *kimedeba* ideology, *kimekiyo* strategy test, *kimenimo* innovation, *kimenimovi* to innovate, *kimeseki* diagram, *kimesu* tip, hint, *kimuvi* to reflect, *komivi* to imagine, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
 
 ## K-G: Publications
 
@@ -156,7 +156,7 @@ Knowledge and life.
 | **O** | *kora* priority | *kore* choice | *kori* option | *koro* exception |  |
 | **U** | *kura* system, structure | *kure* enigma, riddle | *kuri* myth, legend | *kuro* trick |  |
 
-**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *keragori* Classicism, *kurobi* magician, *kurovi* to tease, to prank.
+**Longer words:** *erikohi* unknown, *karivi* to justify, *keradave* guideline, *keragori* Classicism, *keraname* fixed income, *kurobi* magician, *kurovi* to tease, to prank.
 
 ## K-S: Documents and meaning
 
@@ -170,7 +170,7 @@ Knowledge and form.
 | **O** |  | *kose* explanation |  | *koso* summary |  |
 | **U** | *kusa* catalog | *kuse* contract | *kusi* record, registration |  | *kusu* label |
 
-**Longer words:** *kesevi* to discuss, *kesovi* to comment, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kisosu* message, *kisovi* to send, *kisovuso* envelope, *kosevi* to interpret, *kusevulo* wedding ring, *kusivi* to register.
+**Longer words:** *kesevi* to discuss, *kesovi* to comment, *kisivi* to identify, *kisobi* mail carrier, *kisodi* mail, post office, *kisosi* postage stamp, stamp, *kisosu* message, *kisovi* to send, *kisovuso* envelope, *kosevi* to interpret, *kusekopi* derivative (finance), *kusevulo* wedding ring, *kusivi* to register.
 
 ## K-F: Brands and names
 

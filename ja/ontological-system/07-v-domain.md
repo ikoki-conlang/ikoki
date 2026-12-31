@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.067b_
+_バージョン0.068a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.067b_
 | **O** |  | *voke* 漁師 |  | *voko* カメラ |  |
 | **U** | *vuka* プリンター |  | *vuki* 周辺機器 |  | *vuku* ヘッドホン |
 
-**もっと長い単語：** *vakesodi* アンテナ、*vakesuko* テレビ、*vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikodosa* エスカレーター、*vikori* うなぎ、*vikosu* ヒューズ、*vikovela* エレキギター、*vikovosu* 充電器、*vikovuso* 電池、バッテリー、*vikozare* ランプ、電球、*vikozareru* 懐中電灯、*vikusi* 差し込みプラグ、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
+**もっと長い単語：** *vakesodi* アンテナ、*vakesuko* テレビ、*vakusi* スムージー、*vakuso* ジューサー、*vekobi* 電気工事士、*vikodosa* エスカレーター、*vikodupe* 発電所、*vikori* うなぎ、*vikosu* ヒューズ、*vikovela* エレキギター、*vikovosu* 充電器、*vikovuso* 電池、バッテリー、*vikozare* ランプ、電球、*vikozareru* 懐中電灯、*vikusi* 差し込みプラグ、*vukasu* インクカートリッジ、*vukavi* 印刷する、*vukusu* ワイヤレスイヤホン。
 
 ## V-B：服の種類
 
@@ -102,7 +102,7 @@ _バージョン0.067b_
 | **O** | *voma* 上司、ボス | *vome* 経営、管理 |  | *vomo* 一団、クラス |  |
 | **U** | *vuma* 熟練、名人芸 | *vume* チーム | *vumi* 職業 |  | *vumu* 習い始め、学び |
 
-**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vimotine* 一日の行程、旅程、*vumeda* ギルド、*vumegube* リレー。
+**もっと長い単語：** *vemibamo* 商法、会社法、*vemibi* 社員、従業員、*vemiboli* 支社、*vemibosa* 本社、*vemidovu* 提携、*vemikopi* 株、株式、*vemivoma* 実業家、*vimivi* 給仕する、サービスする、*vimobamo* 労働法、*vimodosa* 昇進、*vimokapo* 企画、プロジェクト、*vimokapovi* 計画する、企画する、*vimonuso* 委員会、*vimoplikebi* 見習い、*vimotine* 一日の行程、旅程、*vimovoma* 課長、マネージャー、*vumeda* ギルド、*vumegube* リレー。
 
 ## V-G：軍隊
 
@@ -166,10 +166,10 @@ _バージョン0.067b_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vafa* 部長、重役 | *vafe* 課長、マネージャー | *vafi* まとめ役 | *vafo* 補佐、助手（事務の） | *vafu* 実習生、インターン |
-| **E** | *vefa* パイロット、操縦士 | *vefe* 消防士 | *vefi* 係員、店員 | *vefo* ウェイター | *vefu* 受付、管理人 |
-| **I** | *vifa* 銀行家 | *vife* 実業家 | *vifi* 仲介人 |  | *vifu* 露天商 |
-| **O** | *vofa* 機長 | *vofe* 運転手 | *vofi* 乗客 |  | *vofu* 密航者 |
+| **A** | *vafa* 部長、重役 |  | *vafi* まとめ役 |  | *vafu* 実習生、インターン |
+| **E** |  | *vefe* 消防士 |  | *vefo* ウェイター |  |
+| **I** | *vifa* 銀行家 |  | *vifi* 仲介人 |  | *vifu* 露天商 |
+| **O** |  | *vofe* 運転手 |  |  |  |
 | **U** | *vufa* 取締役会、役員会 |  |  |  |  |
 
 ## V-H：上着・下着・水着
@@ -212,7 +212,7 @@ _バージョン0.067b_
 | **O** |  | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート |  | *vudu* 停留所 |
 
-**もっと長い単語：** *vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidopule* ガソリン、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
+**もっと長い単語：** *vadebi* 乗客、*vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vedabi* パイロット、操縦士、*vedavoma* 機長、*vidodi* 車庫、ガレージ、*vidopule* ガソリン、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
 
 ## V-L：糸・宝石・かばん
 

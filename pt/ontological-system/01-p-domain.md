@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.067b_
+_Versão 0.068a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -199,7 +199,7 @@ Matéria e lugar.
 | **O** |  |  |  |  | *podu* montanha |
 | **U** |  |  |  | *pudo* pedra |  |
 
-**Palavras maiores:** *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedivavo* pá, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudokeyi* geologia, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
+**Palavras maiores:** *pedinimo* commodity, *pediprulo* amendoim, *pedipudo* tijolo, *pedipule* petróleo, *pedivavo* pá, *pedivi* cavar, *pidegeba* bolinha de gude, *pudodega* laje, *pudokeyi* geologia, *pudopeda* argamassa, *pudoprane* coco, *pudopraneri* caju, *pudori* musgo, *pudoseki* mosaico, *pudovavo* picareta, *pudovosu* betoneira.
 
 ## P-L: Água, óleo e gelo
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Hacer y conocimiento.
 | **O** |  | *voke* pescador |  | *voko* cámara (de fotos) |  |
 | **U** | *vuka* impresora |  | *vuki* periférico |  | *vuku* audífonos |
 
-**Palabras más largas:** *vakesodi* antena, *vakesuko* televisión, *vakusi* batido, licuado, *vakuso* exprimidor, *vekobi* electricista, *vikodosa* escalera mecánica, *vikori* anguila, *vikosu* fusible, *vikovela* guitarra eléctrica, *vikovosu* cargador, *vikovuso* batería, *vikozare* lámpara, bombilla, *vikozareru* linterna, *vikusi* clavija, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
+**Palabras más largas:** *vakesodi* antena, *vakesuko* televisión, *vakusi* batido, licuado, *vakuso* exprimidor, *vekobi* electricista, *vikodosa* escalera mecánica, *vikodupe* central eléctrica, *vikori* anguila, *vikosu* fusible, *vikovela* guitarra eléctrica, *vikovosu* cargador, *vikovuso* batería, *vikozare* lámpara, bombilla, *vikozareru* linterna, *vikusi* clavija, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
 
 ## V-B: Prendas
 
@@ -102,7 +102,7 @@ Hacer y sentimiento.
 | **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla |  |
 | **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio |  | *vumu* aprendizaje |
 
-**Palabras más largas:** *vemibamo* derecho empresarial, *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vimivi* servir, *vimobamo* derecho laboral, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimonuso* comisión, *vimoplikebi* aprendiz, *vimotine* jornada, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
+**Palabras más largas:** *vemibamo* derecho empresarial, *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vemikopi* acción de la bolsa, *vemivoma* empresario, *vimivi* servir, *vimobamo* derecho laboral, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimonuso* comisión, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
 
 ## V-G: Militar
 
@@ -166,10 +166,10 @@ Hacer y comparación.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vafa* director | *vafe* gerente | *vafi* coordinador | *vafo* asistente | *vafu* pasante |
-| **E** | *vefa* piloto | *vefe* bombero | *vefi* dependiente, quien atiende | *vefo* mesero, camarero | *vefu* portero |
-| **I** | *vifa* banquero | *vife* empresario | *vifi* corredor (agente) |  | *vifu* vendedor ambulante |
-| **O** | *vofa* comandante de vuelo | *vofe* conductor, chofer | *vofi* pasajero |  | *vofu* polizón |
+| **A** | *vafa* director |  | *vafi* coordinador |  | *vafu* pasante |
+| **E** |  | *vefe* bombero |  | *vefo* mesero, camarero |  |
+| **I** | *vifa* banquero |  | *vifi* corredor (agente) |  | *vifu* vendedor ambulante |
+| **O** |  | *vofe* conductor, chofer |  |  |  |
 | **U** | *vufa* directorio (de una empresa) |  |  |  |  |
 
 ## V-H: Ropa de abrigo, ropa interior y de baño
@@ -212,7 +212,7 @@ Hacer y lugar.
 | **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto |  | *vudu* parada (de autobús) |
 
-**Palabras más largas:** *vadekopi* boleto de viaje, pasaje, *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vadevume* grupo de aventura, *vaduvi* remar, *vidodi* garaje, cochera, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodipabe* mástil, *vodiprosi* ron, *vodisa* barco grande, buque, *vodisi* vela (de barco), *vodivi* navegar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estación (de tren).
+**Palabras más largas:** *vadebi* pasajero, *vadekopi* boleto de viaje, pasaje, *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de vuelo, *vidodi* garaje, cochera, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodipabe* mástil, *vodiprosi* ron, *vodisa* barco grande, buque, *vodisi* vela (de barco), *vodivi* navegar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estación (de tren).
 
 ## V-L: Hilos, joyas y bolsos
 

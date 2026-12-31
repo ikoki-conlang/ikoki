@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,13 +58,13 @@ Lugar y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dapa* centro comercial | *dape* supermercado | *dapi* lugar de trabajo |  | *dapu* quiosco |
-| **E** | *depa* central eléctrica |  | *depi* tienda | *depo* taller |  |
-| **I** | *dipa* farmacia | *dipe* panadería | *dipi* almacén, tienda de comestibles | *dipo* muro | *dipu* carnicería |
-| **O** | *dopa* parrilla (restaurante) | *dope* pizzería | *dopi* restaurante | *dopo* cafetería | *dopu* mercado, feria |
+| **A** | *dapa* centro comercial |  | *dapi* lugar de trabajo |  | *dapu* quiosco |
+| **E** |  |  | *depi* tienda | *depo* taller |  |
+| **I** | *dipa* farmacia |  | *dipi* almacén, tienda de comestibles | *dipo* muro | *dipu* carnicería |
+| **O** |  | *dope* pizzería |  | *dopo* cafetería | *dopu* mercado, feria |
 | **U** | *dupa* pastelería, confitería | *dupe* fábrica |  |  | *dupu* bar |
 
-**Palabras más largas:** *dapusi* puesto de venta, *dipebi* panadero, *dipopetu* escombros, *dipubi* carnicero, *dopubamo* derecho del consumidor, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopusi* establecimiento, *dopuvile* bolsa de compras, *dupabi* pastelero, *dupebi* fabricante.
+**Palabras más largas:** *dapusi* puesto de venta, *depibi* dependiente, quien atiende, *dipopetu* escombros, *dipubi* carnicero, *dopubamo* derecho del consumidor, *dopukahe* diario de operaciones, *dopukuno* robot de operaciones, expert advisor, *dopukuse* orden a mercado, *dopusa* supermercado, *dopusi* establecimiento, *dopuvile* bolsa de compras, *dupabi* pastelero, *dupebi* fabricante, *dupevi* fabricar, *dupevimo* fabricación.
 
 ## D-K: Escuela: los lugares
 
@@ -117,7 +117,7 @@ Lugar y ritmo.
 | **I** | *diga* tranca |  | *digi* candado |  | *digu* pestillo |
 | **U** | *duga* portón |  |  |  |  |
 
-**Palabras más largas:** *degadato* claraboya, *degapudo* teja, *degari* tortuga terrestre, *degasu* alero.
+**Palabras más largas:** *degadato* claraboya, *deganema* resistencia de precio, *degapudo* teja, *degari* tortuga terrestre, *degasu* alero.
 
 ## D-T: La ventana
 
@@ -168,7 +168,7 @@ Lugar y forma.
 | **O** | *dosa* escalera | *dose* sofá |  |  | *dosu* suelo, piso |
 | **U** | *dusa* pasillo | *duse* cama |  |  | *dusu* escalón |
 
-**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *desipaso* bisagra, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokopi* escritura de un inmueble, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disoproda* caracol, *disoprodaki* molusco, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosudumo* sótano, *dosugube* jiu-jitsu, *dosupema* secador de piso, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dosuvoni* trapo de piso, *dusesa* litera, *dusevibe* pijama, *dusevoni* sábana.
+**Palabras más largas:** *dasosa* trono, *dasosu* silla de montar, *desibi* portero, *deside* umbral de la puerta, *desidi* galería, porche, *desidu* balcón, *desipaso* bisagra, *disasa* rascacielos, *disobi* mayordomo, *disodelabi* vecino, *disokopi* escritura de un inmueble, *disokusebi* inquilino, *disoname* hipoteca, *disopabe* viga, *disopedi* propiedad, *disoproda* caracol, *disoprodaki* molusco, *disosekibi* arquitecto, *disosekihi* arquitectura, *disosi* mueble, mobiliario, *dosadi* andamio, *dosasa* escalinata, *dosaso* escalera de caracol, *dosesu* sillón, *dosudi* entablado, piso de madera, *dosudumo* sótano, *dosugube* jiu-jitsu, *dosunema* soporte de precio, *dosupema* secador de piso, *dosuru* topo, *dosuse* alfombra, *dosuvi* barrer, *dosuvoni* trapo de piso, *dusesa* litera, *dusevibe* pijama, *dusevoni* sábana.
 
 ## D-H: Edificios públicos: quién hace la ley, gobierna, protege y atiende
 

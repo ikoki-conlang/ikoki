@@ -1250,7 +1250,7 @@
 | dibudu | 貧民街、ファベーラ |
 | dobidu | 郊外 |
 | duboda | 列島 |
-| numodi | 料金所、レジ |
+| napidi | 料金所、レジ |
 | disasa | 超高層ビル |
 | dubudi | 駐車場 |
 
@@ -1387,30 +1387,30 @@
 |---|---|
 | name | お金 |
 | nami | 収入 |
-| namo | 紙幣 |
+| kopiname | 紙幣 |
 | namivi | 稼ぐ |
 | nomi | 硬貨、通貨 |
 | nimo | 商品 |
-| nemi | 販売 |
-| nemu | 販売員 |
+| irkisi | 販売 |
+| irkibi | 販売員 |
 | nima | 経済 |
 | nema | 値段、価格 |
 | nimi | 商売、商業 |
 | nimu | 商人 |
 | nome | 勘定、請求 |
 | nomo | 買い物、購入 |
-| nomu | 客、買い手 |
+| ikribi | 客、買い手 |
 | numi | 借金 |
-| nume | お金を借りている |
-| numo | 払う |
+| numuvi | お金を借りている |
+| napivi | 払う |
 | numu | 借り手、債務者 |
 | numivi | 貸す |
 | nama | 給料 |
 | namu | チップ（心づけ） |
 | nimivu | 密輸 |
-| naye | 銀行口座 |
+| nuya | 銀行口座 |
 | namesi | 金庫 |
-| nemiti | 競売、オークション |
+| nemagime | 競売、オークション |
 | nimisa | 卸売 |
 | nimisu | 小売 |
 | nivavi | 相続する |
@@ -2478,29 +2478,29 @@
 | 単語 | 日本語 |
 |---|---|
 | nava | 財産 |
-| nave | 信用、クレジット |
+| ahuname | 信用、クレジット |
 | navi | 資源 |
-| navo | 支出 |
+| isaname | 支出 |
 | nova | 税金 |
 | neve | 手数料、料金 |
 | namenesu | 費用 |
 | nevo | 割引 |
-| nevu | 免除 |
-| nive | 豊富、豊かさ |
+| nevosa | 免除 |
+| nivisa | 豊富、豊かさ |
 | nivi | 在庫 |
 | niva | 遺産 |
 | nove | 寄付 |
-| novi | 所有地、財産 |
+| disopedi | 所有地、財産 |
 | novo | 貸し借り、ローン |
-| novu | 賃貸、レンタル |
+| tinename | 賃貸、レンタル |
 | novevi | 寄付する |
-| novuvi | 賃借りする、賃貸しする |
+| tinenamevi | 賃借りする、賃貸しする |
 | nivu | 無効、空っぽ |
-| navevi | 資金を出す、融資する |
+| ahunamevi | 資金を出す、融資する |
 | namenesuvi | 代金を請求する |
 | tra Bitikoini | ビットコイン |
 | duhasi | ATM（現金自動預け払い機） |
-| nayehi | 取引明細書 |
+| nuyahi | 取引明細書 |
 | duhahi | 預け入れ |
 
 ## 火
@@ -2676,13 +2676,13 @@
 | 単語 | 日本語 |
 |---|---|
 | taza | 繁栄 |
-| taze | 順調な時期 |
+| tazasu | 順調な時期 |
 | tazi | 運勢、巡り合わせ |
-| tazo | つまずき、後退 |
+| tazusu | つまずき、後退 |
 | tazu | 逆境 |
-| tezi | 持続、永続 |
+| eretine | 持続、永続 |
 | tezo | 無常 |
-| tezu | 有限性 |
+| itatine | 有限性 |
 
 ## 土台
 
@@ -3628,23 +3628,23 @@
 | 単語 | 日本語 |
 |---|---|
 | vafa | 部長、重役 |
-| vafe | 課長、マネージャー |
+| vimovoma | 課長、マネージャー |
 | vafi | まとめ役 |
-| vafo | 補佐、助手（事務の） |
+| evibito | 補佐、助手（事務の） |
 | vafu | 実習生、インターン |
-| vefa | パイロット、操縦士 |
+| vedabi | パイロット、操縦士 |
 | vefe | 消防士 |
-| vefi | 係員、店員 |
+| depibi | 係員、店員 |
 | vefo | ウェイター |
-| vefu | 受付、管理人 |
+| desibi | 受付、管理人 |
 | vifa | 銀行家 |
-| vife | 実業家 |
+| vemivoma | 実業家 |
 | vifi | 仲介人 |
 | vifu | 露天商 |
-| vofa | 機長 |
+| vedavoma | 機長 |
 | vofe | 運転手 |
-| vofi | 乗客 |
-| vofu | 密航者 |
+| vadebi | 乗客 |
+| heribi | 密航者 |
 
 ## 裁き
 
@@ -3792,8 +3792,8 @@
 | irbanamevi | 賠償する、補償する |
 | ukrikopivi | 差し押さえる |
 | usodisovi | 財産を分ける |
-| bime pa bito | 人権 |
-| bime pa mubu | 市民権 |
+| akribamo pa bito | 人権 |
+| akribamo pa mubu | 市民権 |
 
 ## 余暇
 
@@ -3856,14 +3856,14 @@
 |---|---|
 | taga | 発売、打ち上げ |
 | tagi | 稼働 |
-| tago | 保守、メンテナンス |
+| ivuvimo | 保守、メンテナンス |
 | tagu | 運用停止 |
-| tega | 革新 |
-| tegi | 製造 |
+| kimenimo | 革新 |
+| dupevimo | 製造 |
 | tagavi | 発売する |
-| tagovi | 整備する、手入れする |
-| tegivi | 製造する |
-| tegavi | 革新する |
+| ivuvimovi | 整備する、手入れする |
+| dupevi | 製造する |
+| kimenimovi | 革新する |
 
 ## 光
 
@@ -3973,12 +3973,12 @@
 
 | 単語 | 日本語 |
 |---|---|
-| noba | インフレ |
+| izenema | インフレ |
 | nobe | 利息、金利 |
-| nobi | 為替レート |
-| nobu | 破産、倒産 |
-| neba | 株、株式 |
-| nebi | 証券取引所 |
+| aifunomi | 為替レート |
+| itavemi | 破産、倒産 |
+| vemikopi | 株、株式 |
+| kopidopu | 証券取引所 |
 | niba | 輸出 |
 | nibi | 流通、分配 |
 | nibu | 輸入 |
@@ -3986,28 +3986,28 @@
 | nibavi | 輸出する |
 | nibuvi | 輸入する |
 | naba | 投資家 |
-| nabe | 供給者 |
+| nimobi | 供給者 |
 | nabi | 消費者 |
-| nabo | 仲介者 |
+| izibito | 仲介者 |
 | nabu | 債権者 |
 | nada | 中央銀行 |
-| nade | 投資銀行 |
+| namevemi | 投資銀行 |
 | nadi | 金融機関 |
-| nado | 証券会社、ブローカー |
+| izivemi | 証券会社、ブローカー |
 | nadu | 両替所 |
-| neda | コールオプション |
+| ikrikuse | コールオプション |
 | nede | 先物契約 |
-| nedi | 金融派生商品 |
-| nedu | プットオプション |
+| kusekopi | 金融派生商品 |
+| irkikuse | プットオプション |
 | nida | 暗号資産 |
-| nide | 商品（コモディティ） |
+| pedinimo | 商品（コモディティ） |
 | nidi | 金融資産 |
-| nido | 債券（固定収益） |
+| keraname | 債券（固定収益） |
 | nidu | 普通預金、貯蓄 |
-| noda | 好況（景気の拡大） |
-| nodi | 景気循環 |
+| nimasa | 好況（景気の拡大） |
+| nimati | 景気循環 |
 | nodo | 景気の減速 |
-| nodu | 不況 |
+| nimasu | 不況 |
 | nuda | 国内総生産（GDP） |
 | nudi | 経済指標 |
 
@@ -4695,20 +4695,20 @@
 | nihu | 分数 |
 | nahavi | 累乗する |
 | nata | 長期トレード |
-| nate | スイングトレード |
+| tanodopu | スイングトレード |
 | nati | トレード（売買） |
-| nato | デイトレード |
+| otedopu | デイトレード |
 | natu | スキャルピング |
-| neta | 買い・売りの注文（開始） |
-| neti | 取引注文 |
-| netu | 決済注文 |
+| asikuse | 買い・売りの注文（開始） |
+| emokuse | 取引注文 |
+| isakuse | 決済注文 |
 | nita | 利益確定（目標） |
-| nite | トレーリングストップ |
+| bovidosu | トレーリングストップ |
 | niti | 損益分岐点 |
 | nitu | 損切り（ストップロス） |
-| nota | 成行注文 |
+| dopukuse | 成行注文 |
 | note | 逆指値注文 |
-| notu | 指値注文 |
+| nemakera | 指値注文 |
 | nuti | 時間足 |
 | nativi | 売買する、トレードする |
 | natibi | トレーダー |
@@ -6790,21 +6790,21 @@
 | 単語 | 日本語 |
 |---|---|
 | napa | 予算、見積もり |
-| nape | 請求書 |
+| tunekopi | 請求書 |
 | napi | 支払い |
-| napo | 分割払い（一回分） |
+| napisu | 分割払い（一回分） |
 | napu | おつり |
-| nopa | 退職年金 |
+| itavimo | 退職年金 |
 | nope | 年金（遺族などの） |
-| nopi | 手当、給付 |
+| mibename | 手当、給付 |
 | nopo | 奨学金 |
-| nopu | 施し |
-| nopavi | 定年退職する |
-| nopabi | 年金生活者、退職者 |
+| novesu | 施し |
+| itavimovi | 定年退職する |
+| itavimobi | 年金生活者、退職者 |
 | tunename | 月謝 |
 | namekopi | 払込票 |
 | vadename | 送料 |
-| kopo pa naye | デビットカード |
+| kopo pa nuya | デビットカード |
 | napihi | 小切手 |
 
 ## 刑罰と期限
@@ -7247,26 +7247,26 @@
 | 単語 | 日本語 |
 |---|---|
 | nala | 上昇トレンド |
-| nale | 反発（価格の） |
+| nalasu | 反発（価格の） |
 | nali | 横ばい相場 |
-| nalo | 調整（価格の） |
+| nalusu | 調整（価格の） |
 | nalu | 下降トレンド |
-| nela | 抵抗線 |
-| neli | 現在の価格 |
-| nelu | 支持線 |
+| deganema | 抵抗線 |
+| tinenema | 現在の価格 |
+| dosunema | 支持線 |
 | nila | ローソク足の高値 |
 | nili | ローソク足 |
 | nilu | ローソク足の安値 |
-| nola | ブレイクアウト（価格の） |
-| noli | 価格帯の試し |
-| nolu | だまし（偽のブレイクアウト） |
+| uvinema | ブレイクアウト（価格の） |
+| ufrinema | 価格帯の試し |
+| uvinemasu | だまし（偽のブレイクアウト） |
 | nula | 熱狂相場 |
-| nule | 強欲（市場の） |
+| namehemu | 強欲（市場の） |
 | nuli | 市場心理 |
-| nulo | 恐怖（市場の） |
+| omadopu | 恐怖（市場の） |
 | nulu | 投げ売り |
-| nolavi | ブレイクアウトする |
-| nalovi | 調整する（価格が） |
+| uvinemavi | ブレイクアウトする |
+| nalusuvi | 調整する（価格が） |
 
 ## 確率と強調
 
@@ -7275,11 +7275,11 @@
 | hafa | きっと、確かに |
 | hafi | もしかすると、ありうる |
 | hifa | 主に |
-| hife | 特に |
+| hufa | 特に |
 | hifi | ～さえ、～も含めて |
-| hifo | 単に |
+| hefo | 単に |
 | hifu | ～すら（～ない） |
-| hefi | 可能性 |
+| hafisi | 可能性 |
 
 ## 手順
 
@@ -7381,7 +7381,7 @@
 | bedubi | 歯医者 |
 | izesabi | 宇宙飛行士 |
 | pilobi | 配管工 |
-| dipebi | パン職人 |
+| proyubi | パン職人 |
 | dipubi | 肉屋の人 |
 | dupabi | 菓子職人 |
 | kezibi | 歴史家 |
@@ -7651,7 +7651,7 @@
 | opedi | 環状交差点 |
 | debodi | 交差点 |
 | devu | 減速帯 |
-| depa pa sopo | 原子力発電所 |
+| vikodupe pa sopo | 原子力発電所 |
 | gruvidi | 水車小屋、製粉所 |
 
 ## 規則と管理
@@ -7961,21 +7961,21 @@
 | 単語 | 日本語 |
 |---|---|
 | dopu | 市場 |
-| dopi | レストラン |
+| presidiso | レストラン |
 | depi | 店 |
-| depa | 発電所 |
+| vikodupe | 発電所 |
 | dupe | 工場 |
 | dapi | 職場 |
 | depo | 作業場 |
 | dapusi | 屋台 |
 | dapa | ショッピングモール |
-| dape | スーパー |
+| dopusa | スーパー |
 | dipa | 薬局 |
 | dupu | バー |
 | dopo | 軽食店 |
-| dipe | パン屋 |
+| proyudepi | パン屋 |
 | dapu | 売店 |
-| dopa | ステーキ店 |
+| prifodiso | ステーキ店 |
 | dope | ピザ屋 |
 | dupa | ケーキ屋 |
 | dipu | 肉屋 |
@@ -8438,15 +8438,15 @@
 | naxa | ファンダメンタル分析 |
 | naxi | 市場分析 |
 | naxu | テクニカル分析 |
-| nexa | 長期移動平均線 |
-| nexi | 移動平均線 |
-| nexu | 短期移動平均線 |
+| bovinokisa | 長期移動平均線 |
+| bovinoki | 移動平均線 |
+| bovinokisu | 短期移動平均線 |
 | nixa | チャネルの上限 |
 | nixi | 価格チャネル |
 | nixu | チャネルの下限 |
-| noxa | 買われすぎ |
-| noxi | オシレーター |
-| noxu | 売られすぎ |
+| ikrisa | 買われすぎ |
+| yulenoki | オシレーター |
+| irkisa | 売られすぎ |
 | nuxa | 荒い値動き |
 | nuxi | 値動きの大きさ（ボラティリティ） |
 | nuxu | 動きのない相場 |
@@ -8488,7 +8488,7 @@
 | 単語 | 日本語 |
 |---|---|
 | bigi | 気質 |
-| ve nule | 欲張りな |
+| ve namehemu | 欲張りな |
 | ve miva | いばった |
 | hukoplilgibi | 気難しい人 |
 | ve tonakera | 時間を守る |
@@ -8536,11 +8536,11 @@
 | naya | 本番口座 |
 | nayi | 取引口座 |
 | nayu | デモ口座 |
-| neya | フォワードテスト |
-| neyi | 戦略テスト |
-| neyu | バックテスト |
+| tinekiyo | フォワードテスト |
+| kimekiyo | 戦略テスト |
+| tenikiyo | バックテスト |
 | niya | セットアップ（取引の形） |
-| niye | エントリーのきっかけ |
+| asitine | エントリーのきっかけ |
 | niyi | エントリーの合図 |
 
 ## 聖なるもの
@@ -8844,9 +8844,9 @@
 | bama | 人類 |
 | bami | 倫理 |
 | bamo | 法律 |
-| bime | 権利 |
+| akribamo | 権利 |
 | bimi | 価値 |
-| bimo | 務め、義務 |
+| omubamo | 務め、義務 |
 | bimu | 平等 |
 | bumi | 性格、人格 |
 | buma | 良心 |

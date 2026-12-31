@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -151,7 +151,7 @@ Vida y forma.
 | **O** |  | *prose* ensalada | *prosi* vino | *proso* salsa |  |
 | **U** | *prusa* bocadillo, aperitivo | *pruse* leche | *prusi* bebida |  | *prusu* té |
 
-**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidori* perejil, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusepresa* flan, budín, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
+**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidiso* restaurante, *presidori* perejil, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusepresa* flan, budín, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -165,7 +165,7 @@ Vida y comparación.
 | **O** |  | *profe* mantequilla | *profi* queso | *profo* nata, crema de leche |  |
 | **U** | *prufa* tarta |  | *prufi* receta de cocina, receta | *prufo* huevo | *prufu* almíbar |
 
-**Palabras más largas:** *prafepresi* bocadito salado, *praferi* bacalao, *prefasu* sushi, *prifara* garbanzo, *prifari* soja, *prifaru* arveja, guisante, *prifisu* ñoquis, *prifoproxa* guiso, *prifosa* bistec, bife, *prifosu* albóndiga, *proferi* aguacate, palta, *profisi* lasaña, *profisu* queso crema, *profosi* mayonesa, *prufogemi* Pascua, *prufori* codorniz, *prufosa* clara de huevo, *prufosi* omelette, tortilla de huevo, *prufosu* yema de huevo, yema, *prufovi* poner huevos, empollar huevos, *prufuri* arce.
+**Palabras más largas:** *prafepresi* bocadito salado, *praferi* bacalao, *prefasu* sushi, *prifara* garbanzo, *prifari* soja, *prifaru* arveja, guisante, *prifisu* ñoquis, *prifodiso* parrilla (restaurante), *prifoproxa* guiso, *prifosa* bistec, bife, *prifosu* albóndiga, *proferi* aguacate, palta, *profisi* lasaña, *profisu* queso crema, *profosi* mayonesa, *prufogemi* Pascua, *prufori* codorniz, *prufosa* clara de huevo, *prufosi* omelette, tortilla de huevo, *prufosu* yema de huevo, yema, *prufovi* poner huevos, empollar huevos, *prufuri* arce.
 
 ## R-H: Malestar
 
@@ -247,7 +247,7 @@ Vida y profundidad.
 | **O** |  | *proye* bien cocido |  | *proyo* poco cocido | *proyu* pan |
 | **U** | *pruya* podrido |  | *pruyi* hornear, asar |  | *pruyu* cremoso |
 
-**Palabras más largas:** *prayavu* sofreír, *preyesi* rallador, *priyasi* batidora, *proyusi* tostadora, *pruyisi* bandeja de horno, asadera.
+**Palabras más largas:** *prayavu* sofreír, *preyesi* rallador, *priyasi* batidora, *proyubi* panadero, *proyudepi* panadería, *proyusi* tostadora, *pruyisi* bandeja de horno, asadera.
 
 ## R-Z: El ser
 

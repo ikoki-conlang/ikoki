@@ -1248,7 +1248,7 @@
 | dibudu | slum |
 | dobidu | outskirts |
 | duboda | archipelago |
-| numodi | toll booth, toll, checkout counter |
+| napidi | toll booth, toll, checkout counter |
 | disasa | skyscraper |
 | dubudi | parking lot |
 
@@ -1385,30 +1385,30 @@
 |---|---|
 | name | money |
 | nami | earnings, income |
-| namo | bill, banknote |
+| kopiname | bill, banknote |
 | namivi | to earn |
 | nomi | coin, currency |
 | nimo | product, goods |
-| nemi | sale |
-| nemu | salesperson, seller |
+| irkisi | sale |
+| irkibi | salesperson, seller |
 | nima | economy |
 | nema | price |
 | nimi | commerce, trade |
 | nimu | merchant |
 | nome | bill (to pay) |
 | nomo | purchase |
-| nomu | customer, buyer |
+| ikribi | customer, buyer |
 | numi | debt |
-| nume | to owe money |
-| numo | to pay |
+| numuvi | to owe money |
+| napivi | to pay |
 | numu | debtor |
 | numivi | to lend |
 | nama | salary, wage |
 | namu | tip (gratuity) |
 | nimivu | smuggling |
-| naye | bank account |
+| nuya | bank account |
 | namesi | safe |
-| nemiti | auction |
+| nemagime | auction |
 | nimisa | wholesale |
 | nimisu | retail |
 | nivavi | to inherit |
@@ -2476,29 +2476,29 @@
 | Word | English |
 |---|---|
 | nava | assets, estate |
-| nave | credit |
+| ahuname | credit |
 | navi | resource |
-| navo | expense |
+| isaname | expense |
 | nova | tax |
 | neve | fee, rate |
 | namenesu | cost |
 | nevo | discount |
-| nevu | exemption |
-| nive | abundance, plenty |
+| nevosa | exemption |
+| nivisa | abundance, plenty |
 | nivi | stock, inventory |
 | niva | inheritance |
 | nove | donation |
-| novi | property |
+| disopedi | property |
 | novo | loan |
-| novu | rent |
+| tinename | rent |
 | novevi | to donate |
-| novuvi | to rent |
+| tinenamevi | to rent |
 | nivu | null, void |
-| navevi | to finance |
+| ahunamevi | to finance |
 | namenesuvi | to charge (money) |
 | tra Bitikoini | bitcoin |
 | duhasi | ATM, cash machine |
-| nayehi | bank statement |
+| nuyahi | bank statement |
 | duhahi | bank deposit, deposit |
 
 ## Fire
@@ -2674,13 +2674,13 @@
 | Word | English |
 |---|---|
 | taza | prosperity |
-| taze | good times, calm |
+| tazasu | good times, calm |
 | tazi | fortune |
-| tazo | setback |
+| tazusu | setback |
 | tazu | adversity |
-| tezi | permanence |
+| eretine | permanence |
 | tezo | impermanence |
-| tezu | finitude |
+| itatine | finitude |
 
 ## Foundations
 
@@ -3626,23 +3626,23 @@
 | Word | English |
 |---|---|
 | vafa | director |
-| vafe | manager |
+| vimovoma | manager |
 | vafi | coordinator |
-| vafo | assistant |
+| evibito | assistant |
 | vafu | intern |
-| vefa | pilot |
+| vedabi | pilot |
 | vefe | firefighter |
-| vefi | attendant, clerk |
+| depibi | attendant, clerk |
 | vefo | waiter |
-| vefu | doorman |
+| desibi | doorman |
 | vifa | banker |
-| vife | businessperson, entrepreneur |
+| vemivoma | businessperson, entrepreneur |
 | vifi | broker, agent |
 | vifu | street vendor |
-| vofa | flight captain |
+| vedavoma | flight captain |
 | vofe | driver |
-| vofi | passenger |
-| vofu | stowaway |
+| vadebi | passenger |
+| heribi | stowaway |
 
 ## Judgment
 
@@ -3790,8 +3790,8 @@
 | irbanamevi | to compensate, to indemnify |
 | ukrikopivi | to seize assets |
 | usodisovi | to divide assets |
-| bime pa bito | human rights |
-| bime pa mubu | citizenship |
+| akribamo pa bito | human rights |
+| akribamo pa mubu | citizenship |
 
 ## Leisure
 
@@ -3854,14 +3854,14 @@
 |---|---|
 | taga | launch, release |
 | tagi | functioning |
-| tago | maintenance |
+| ivuvimo | maintenance |
 | tagu | decommissioning |
-| tega | innovation |
-| tegi | manufacturing |
+| kimenimo | innovation |
+| dupevimo | manufacturing |
 | tagavi | to launch a product |
-| tagovi | to do maintenance |
-| tegivi | to manufacture |
-| tegavi | to innovate |
+| ivuvimovi | to do maintenance |
+| dupevi | to manufacture |
+| kimenimovi | to innovate |
 
 ## Light
 
@@ -3971,12 +3971,12 @@
 
 | Word | English |
 |---|---|
-| noba | inflation |
+| izenema | inflation |
 | nobe | interest (finance) |
-| nobi | exchange rate |
-| nobu | bankruptcy |
-| neba | share, stock |
-| nebi | stock exchange |
+| aifunomi | exchange rate |
+| itavemi | bankruptcy |
+| vemikopi | share, stock |
+| kopidopu | stock exchange |
 | niba | export |
 | nibi | distribution |
 | nibu | import |
@@ -3984,28 +3984,28 @@
 | nibavi | to export |
 | nibuvi | to import |
 | naba | investor |
-| nabe | supplier |
+| nimobi | supplier |
 | nabi | consumer |
-| nabo | middleman |
+| izibito | middleman |
 | nabu | creditor |
 | nada | central bank |
-| nade | investment bank |
+| namevemi | investment bank |
 | nadi | financial institution |
-| nado | brokerage |
+| izivemi | brokerage |
 | nadu | currency exchange office |
-| neda | call option |
+| ikrikuse | call option |
 | nede | futures contract |
-| nedi | derivative (finance) |
-| nedu | put option |
+| kusekopi | derivative (finance) |
+| irkikuse | put option |
 | nida | cryptocurrency |
-| nide | commodity |
+| pedinimo | commodity |
 | nidi | financial asset |
-| nido | fixed income |
+| keraname | fixed income |
 | nidu | savings account |
-| noda | economic expansion |
-| nodi | economic cycle |
+| nimasa | economic expansion |
+| nimati | economic cycle |
 | nodo | economic slowdown |
-| nodu | recession |
+| nimasu | recession |
 | nuda | GDP |
 | nudi | economic indicator |
 
@@ -4693,20 +4693,20 @@
 | nihu | fraction |
 | nahavi | to raise to a power |
 | nata | long-term trade, position trade |
-| nate | swing trade |
+| tanodopu | swing trade |
 | nati | trade (market operation) |
-| nato | day trade |
+| otedopu | day trade |
 | natu | scalping |
-| neta | entry order |
-| neti | trading order |
-| netu | exit order |
+| asikuse | entry order |
+| emokuse | trading order |
+| isakuse | exit order |
 | nita | take profit, profit target |
-| nite | trailing stop |
+| bovidosu | trailing stop |
 | niti | break-even point |
 | nitu | stop loss |
-| nota | market order |
+| dopukuse | market order |
 | note | stop order |
-| notu | limit order |
+| nemakera | limit order |
 | nuti | time frame |
 | nativi | to trade (in the market) |
 | natibi | trader |
@@ -6788,21 +6788,21 @@
 | Word | English |
 |---|---|
 | napa | budget |
-| nape | invoice |
+| tunekopi | invoice |
 | napi | payment |
-| napo | installment |
+| napisu | installment |
 | napu | change (money back) |
-| nopa | retirement |
+| itavimo | retirement |
 | nope | pension |
-| nopi | benefit |
+| mibename | benefit |
 | nopo | scholarship |
-| nopu | alms |
-| nopavi | to retire |
-| nopabi | retired, retiree |
+| novesu | alms |
+| itavimovi | to retire |
+| itavimobi | retired, retiree |
 | tunename | monthly fee, tuition |
 | namekopi | payment slip |
 | vadename | shipping cost, freight |
-| kopo pa naye | debit card |
+| kopo pa nuya | debit card |
 | napihi | bank check, cheque |
 
 ## Penalties and deadlines
@@ -7245,26 +7245,26 @@
 | Word | English |
 |---|---|
 | nala | uptrend |
-| nale | price rebound |
+| nalasu | price rebound |
 | nali | sideways market, ranging |
-| nalo | price correction |
+| nalusu | price correction |
 | nalu | downtrend |
-| nela | price resistance |
-| neli | current price |
-| nelu | price support |
+| deganema | price resistance |
+| tinenema | current price |
+| dosunema | price support |
 | nila | candle high |
 | nili | candle (price chart), candlestick |
 | nilu | candle low |
-| nola | price breakout |
-| noli | test of a level |
-| nolu | false breakout |
+| uvinema | price breakout |
+| ufrinema | test of a level |
+| uvinemasu | false breakout |
 | nula | market euphoria |
-| nule | greed |
+| namehemu | greed |
 | nuli | market sentiment |
-| nulo | market fear |
+| omadopu | market fear |
 | nulu | capitulation |
-| nolavi | to break out |
-| nalovi | to correct (price) |
+| uvinemavi | to break out |
+| nalusuvi | to correct (price) |
 
 ## Probability and emphasis
 
@@ -7273,11 +7273,11 @@
 | hafa | surely, certainly |
 | hafi | possibly, possible |
 | hifa | mainly |
-| hife | especially |
+| hufa | especially |
 | hifi | including, even |
-| hifo | simply |
+| hefo | simply |
 | hifu | even (not even) |
-| hefi | possibility |
+| hafisi | possibility |
 
 ## Process
 
@@ -7379,7 +7379,7 @@
 | bedubi | dentist |
 | izesabi | astronaut |
 | pilobi | plumber |
-| dipebi | baker |
+| proyubi | baker |
 | dipubi | butcher |
 | dupabi | pastry chef |
 | kezibi | historian |
@@ -7649,7 +7649,7 @@
 | opedi | roundabout |
 | debodi | intersection, crossroads |
 | devu | speed bump |
-| depa pa sopo | nuclear plant, nuclear power plant |
+| vikodupe pa sopo | nuclear plant, nuclear power plant |
 | gruvidi | mill |
 
 ## Rules and management
@@ -7959,21 +7959,21 @@
 | Word | English |
 |---|---|
 | dopu | market, fair |
-| dopi | restaurant |
+| presidiso | restaurant |
 | depi | store, shop |
-| depa | power plant |
+| vikodupe | power plant |
 | dupe | factory |
 | dapi | workplace |
 | depo | workshop |
 | dapusi | stand, stall |
 | dapa | shopping mall |
-| dape | supermarket |
+| dopusa | supermarket |
 | dipa | pharmacy |
 | dupu | bar |
 | dopo | snack bar |
-| dipe | bakery |
+| proyudepi | bakery |
 | dapu | kiosk |
-| dopa | steakhouse |
+| prifodiso | steakhouse |
 | dope | pizzeria |
 | dupa | pastry shop |
 | dipu | butcher shop |
@@ -8436,15 +8436,15 @@
 | naxa | fundamental analysis |
 | naxi | market analysis |
 | naxu | technical analysis |
-| nexa | long moving average |
-| nexi | moving average |
-| nexu | short moving average |
+| bovinokisa | long moving average |
+| bovinoki | moving average |
+| bovinokisu | short moving average |
 | nixa | top of the channel |
 | nixi | price channel |
 | nixu | bottom of the channel |
-| noxa | overbought |
-| noxi | oscillator |
-| noxu | oversold |
+| ikrisa | overbought |
+| yulenoki | oscillator |
+| irkisa | oversold |
 | nuxa | choppy market |
 | nuxi | volatility |
 | nuxu | flat market |
@@ -8486,7 +8486,7 @@
 | Word | English |
 |---|---|
 | bigi | temperament |
-| ve nule | greedy |
+| ve namehemu | greedy |
 | ve miva | bossy |
 | hukoplilgibi | grumpy person, grumpy |
 | ve tonakera | punctual |
@@ -8534,11 +8534,11 @@
 | naya | live account |
 | nayi | trading account |
 | nayu | demo account |
-| neya | real-time test |
-| neyi | strategy test |
-| neyu | backtest |
+| tinekiyo | real-time test |
+| kimekiyo | strategy test |
+| tenikiyo | backtest |
 | niya | setup (trading) |
-| niye | entry trigger |
+| asitine | entry trigger |
 | niyi | entry signal |
 
 ## The sacred
@@ -8842,9 +8842,9 @@
 | bama | humanity |
 | bami | ethics |
 | bamo | law |
-| bime | right (legal) |
+| akribamo | right (legal) |
 | bimi | value |
-| bimo | duty |
+| omubamo | duty |
 | bimu | equality |
 | bumi | character (moral) |
 | buma | conscience |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.067b_
+_Versión 0.068a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -40,10 +40,10 @@ Cantidad y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *napa* presupuesto | *nape* factura | *napi* pago | *napo* cuota | *napu* vuelto |
-| **O** | *nopa* jubilación | *nope* pensión | *nopi* beneficio, prestación | *nopo* beca | *nopu* limosna |
+| **A** | *napa* presupuesto |  | *napi* pago |  | *napu* vuelto, cambio (de dinero) |
+| **O** |  | *nope* pensión |  | *nopo* beca |  |
 
-**Palabras más largas:** *napihi* cheque, *nopabi* jubilado, *nopavi* jubilarse.
+**Palabras más largas:** *napidi* peaje, caja de la tienda, *napihi* cheque, *napisu* cuota, *napivi* pagar.
 
 ## N-T: Órdenes
 
@@ -51,10 +51,9 @@ Cantidad y tiempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nata* operación de largo plazo | *nate* swing trade | *nati* operación de mercado | *nato* day trade | *natu* scalping |
-| **E** | *neta* orden de entrada |  | *neti* orden de negociación |  | *netu* orden de salida |
-| **I** | *nita* take profit | *nite* stop móvil | *niti* punto de equilibrio |  | *nitu* stop loss, stop |
-| **O** | *nota* orden a mercado | *note* orden stop |  |  | *notu* orden limitada |
+| **A** | *nata* operación de largo plazo |  | *nati* operación de mercado, trade |  | *natu* scalping |
+| **I** | *nita* take profit, objetivo de ganancia |  | *niti* punto de equilibrio |  | *nitu* stop loss, stop |
+| **O** |  | *note* orden stop |  |  |  |
 | **U** |  |  | *nuti* temporalidad (de gráfico) |  |  |
 
 **Palabras más largas:** *natibi* trader, *nativi* operar en el mercado.
@@ -79,10 +78,9 @@ Cantidad y persona.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naba* inversor | *nabe* proveedor | *nabi* consumidor | *nabo* intermediario | *nabu* acreedor |
-| **E** | *neba* acción de la bolsa |  | *nebi* bolsa de valores |  |  |
+| **A** | *naba* inversor |  | *nabi* consumidor |  | *nabu* acreedor |
 | **I** | *niba* exportación |  | *nibi* distribución |  | *nibu* importación |
-| **O** | *noba* inflación | *nobe* interés | *nobi* tipo de cambio |  | *nobu* quiebra |
+| **O** |  | *nobe* interés (financiero) |  |  |  |
 
 **Palabras más largas:** *nibavi* exportar, *nibivi* distribuir, *nibuvi* importar (del extranjero).
 
@@ -92,13 +90,13 @@ Cantidad y sentimiento.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nama* salario, sueldo | *name* dinero | *nami* ingreso, renta | *namo* billete de dinero | *namu* propina |
-| **E** | *nema* precio |  | *nemi* venta |  | *nemu* vendedor |
+| **A** | *nama* salario, sueldo | *name* dinero | *nami* ingreso, renta |  | *namu* propina |
+| **E** | *nema* precio |  |  |  |  |
 | **I** | *nima* economía |  | *nimi* comercio, intercambio | *nimo* producto, mercancía | *nimu* comerciante |
-| **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra | *nomu* cliente, comprador |
-| **U** |  | *nume* deber dinero | *numi* deuda | *numo* pagar | *numu* deudor |
+| **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra |  |
+| **U** |  |  | *numi* deuda |  | *numu* deudor |
 
-**Palabras más largas:** *namedosu* margen de garantía, *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevi* patrocinar, *namivi* ganar (trabajando), *nemakopi* etiqueta de precio, *nimivu* contrabando, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numodi* peaje, caja de la tienda.
+**Palabras más largas:** *namedosu* margen de garantía, *namehemu* codicia, *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevemi* banco de inversión, *namevi* patrocinar, *namivi* ganar (trabajando), *nemagime* subasta, *nemakera* orden limitada, *nemakopi* etiqueta de precio, *nimasa* expansión económica, *nimasu* recesión, *nimati* ciclo económico, *nimivu* contrabando, *nimobi* proveedor, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numuvi* deber dinero.
 
 ## N-G: Señal y red
 
@@ -116,12 +114,12 @@ Cantidad y hacer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nava* patrimonio | *nave* crédito | *navi* recurso | *navo* gasto |  |
-| **E** |  | *neve* tasa, tarifa |  | *nevo* descuento | *nevu* exención |
-| **I** | *niva* herencia | *nive* abundancia de bienes | *nivi* existencias, inventario |  | *nivu* nulo |
-| **O** | *nova* impuesto | *nove* donación | *novi* propiedad | *novo* préstamo | *novu* alquiler |
+| **A** | *nava* patrimonio |  | *navi* recurso |  |  |
+| **E** |  | *neve* tasa, tarifa |  | *nevo* descuento |  |
+| **I** | *niva* herencia |  | *nivi* existencias, inventario |  | *nivu* nulo |
+| **O** | *nova* impuesto | *nove* donación |  | *novo* préstamo |  |
 
-**Palabras más largas:** *navevi* financiar, *nevovi* regatear, *nivavi* heredar, *novabamo* derecho tributario, *novakopi* factura de venta, *novevi* donar, *novuvi* alquilar.
+**Palabras más largas:** *nevosa* exención, *nevovi* regatear, *nivavi* heredar, *nivisa* abundancia de bienes, *novabamo* derecho tributario, *novakopi* factura de venta, *novesu* limosna, *novevi* donar.
 
 ## N-R: Relaciones entre números
 
@@ -193,10 +191,10 @@ Cantidad y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nada* banco central | *nade* banco de inversión | *nadi* institución financiera | *nado* corredora de bolsa | *nadu* casa de cambio |
-| **E** | *neda* opción de compra | *nede* contrato de futuros | *nedi* derivado |  | *nedu* opción de venta |
-| **I** | *nida* criptomoneda | *nide* commodity | *nidi* activo financiero | *nido* renta fija | *nidu* cuenta de ahorros |
-| **O** | *noda* expansión económica |  | *nodi* ciclo económico | *nodo* desaceleración económica | *nodu* recesión |
+| **A** | *nada* banco central |  | *nadi* institución financiera |  | *nadu* casa de cambio |
+| **E** |  | *nede* contrato de futuros |  |  |  |
+| **I** | *nida* criptomoneda |  | *nidi* activo financiero |  | *nidu* cuenta de ahorros |
+| **O** |  |  |  | *nodo* desaceleración económica |  |
 | **U** | *nuda* PIB |  | *nudi* indicador económico |  |  |
 
 ## N-L: Precio en movimiento
@@ -205,13 +203,11 @@ Cantidad y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *nala* tendencia alcista | *nale* recuperación de precio | *nali* lateralización | *nalo* corrección de precio | *nalu* tendencia bajista |
-| **E** | *nela* resistencia de precio |  | *neli* precio actual |  | *nelu* soporte de precio |
-| **I** | *nila* máximo de la vela |  | *nili* vela |  | *nilu* mínimo de la vela |
-| **O** | *nola* ruptura de precio |  | *noli* prueba de nivel |  | *nolu* falsa ruptura |
-| **U** | *nula* euforia del mercado | *nule* codicia | *nuli* sentimiento del mercado | *nulo* miedo del mercado | *nulu* capitulación |
+| **A** | *nala* tendencia alcista |  | *nali* lateralización |  | *nalu* tendencia bajista |
+| **I** | *nila* máximo de la vela |  | *nili* vela (de gráfico) |  | *nilu* mínimo de la vela |
+| **U** | *nula* euforia del mercado |  | *nuli* sentimiento del mercado |  | *nulu* capitulación |
 
-**Palabras más largas:** *nalovi* corregir, *nolavi* romper (superar un nivel).
+**Palabras más largas:** *nalasu* recuperación de precio, *nalusu* corrección de precio, *nalusuvi* corregir (el precio).
 
 ## N-X: Análisis
 
@@ -220,9 +216,7 @@ Cantidad y lado.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naxa* análisis fundamental |  | *naxi* análisis de mercado |  | *naxu* análisis técnico |
-| **E** | *nexa* media móvil larga |  | *nexi* media móvil |  | *nexu* media móvil corta |
 | **I** | *nixa* techo del canal |  | *nixi* canal de precio |  | *nixu* piso del canal |
-| **O** | *noxa* sobrecomprado |  | *noxi* oscilador |  | *noxu* sobrevendido |
 | **U** | *nuxa* mercado agitado |  | *nuxi* volatilidad |  | *nuxu* mercado quieto |
 
 ## N-Y: Prueba y cuenta
@@ -231,11 +225,11 @@ Cantidad y profundidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *naya* cuenta real | *naye* cuenta de banco | *nayi* cuenta de negociación |  | *nayu* cuenta demo |
-| **E** | *neya* prueba en tiempo real |  | *neyi* prueba de estrategia |  | *neyu* backtest |
-| **I** | *niya* setup | *niye* gatillo de entrada | *niyi* señal de entrada |  |  |
+| **A** | *naya* cuenta real |  | *nayi* cuenta de negociación |  | *nayu* cuenta demo |
+| **I** | *niya* setup |  | *niyi* señal de entrada |  |  |
+| **U** | *nuya* cuenta de banco |  |  |  |  |
 
-**Palabras más largas:** *nayehi* extracto bancario.
+**Palabras más largas:** *nuyahi* extracto bancario.
 
 
 ## N-Z: Volumen y área

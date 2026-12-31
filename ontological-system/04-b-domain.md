@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.067b_
+_Version 0.068a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ Person and feeling.
 |---|---|---|---|---|---|
 | **A** | *bama* humanity |  | *bami* ethics | *bamo* law |  |
 | **E** |  |  |  | *bemo* morals |  |
-| **I** | *bima* merit | *bime* right (legal) | *bimi* value | *bimo* duty | *bimu* equality |
+| **I** | *bima* merit |  | *bimi* value |  | *bimu* equality |
 | **U** | *buma* conscience | *bume* leg | *bumi* character (moral) |  | *bumu* dignity |
 
 **Longer words:** *bamobi* lawyer, *bamobivi* to practice law, *bamodiso* parliament, *bamodisobi* member of parliament, *bamokeyi* law (the discipline), *bamokeyibi* jurist, *bamonesu* legal liability, *bamosi* legal interest, legal good, *bamotine* legal deadline, *bimivi* to be worth, *bumeplizo* to kneel, *bumeri* heron, *bumevi* to crouch, to squat.
@@ -128,7 +128,7 @@ Person and making.
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly |  |
 | **U** | *buva* to kick |  | *buvi* to step on, step | *buvo* liver | *buvu* to smell |
 
-**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bevipreku* tenuto, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovagori* allegro, *bovagube* track and field, *bovagubedi* treadmill, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *bovigube* walk, hike, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
+**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bevipreku* tenuto, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovagori* allegro, *bovagube* track and field, *bovagubedi* treadmill, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *bovidosu* trailing stop, *bovigube* walk, hike, *bovinoki* moving average, *bovinokisa* long moving average, *bovinokisu* short moving average, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
 
 ## B-R: Health and life
 

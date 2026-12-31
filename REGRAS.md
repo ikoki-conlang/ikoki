@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.067b. Domínio público (CC0).
+Versão 0.068a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 
@@ -182,7 +182,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - PALAVRA ÚNICA PRIMEIRO. Uma coisa com nome próprio tem uma palavra só, tirada da raiz da família com um final, mesmo que fique mais comprida: *duheri* água-viva, *prukusi* chimarrão. Primeiro se procura uma vaga CVCV na fileira certa; só sem vaga ela ganha o final.
 - AS SÉRIES SÃO COMPOSTAS. O fim da palavra é o nome da série: *beri* faz os médicos (*bosiberi* oftalmologista, *badeberi* cardiologista), *kopi* faz os papéis (*berikopi* atestado médico, *novakopi* nota fiscal), *beha* e *boru* fazem as doenças (*bodabeha* gastrite, *protuboru* dengue).
-- O *PA* FICA para a posse, para os nomes de lugar e para o que ainda não tem uma composta clara: *kopo pa naye* cartão de débito, *viseru pa prusu* colher de chá.
+- O *PA* FICA para a posse, para os nomes de lugar e para o que ainda não tem uma composta clara: *kopo pa nuya* cartão de débito, *viseru pa prusu* colher de chá.
 - Séries que existem: dias, meses e planetas com número; órgão + *beri*; coisa + *kime*; *vo* + bicho; fruta + *dire*, a árvore que dá a fruta: *prene dire* macieira; *ohilo* e *asuti pa tra* + lugar; *moba* + o que acontece ao rei no xadrez; notas, graus e tons com número; os quatro cantos entre norte, sul, leste e oeste.
 - Não são compostos, são gramática: *ve* e *pe* com qualidade, *gra* e *gro* com medida, *gru* com pedacinho, *pa* com posse, *ilo* com fazer ficar, *afimu* e *umifa* com sentido.
 - Composta tem no máximo três peças. Série nova já nasce como composta, sem *pa*.
@@ -358,7 +358,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 ### Dever, poder e querer
 
-- *ma* é poder: a pessoa tem a liberdade de fazer, e não precisa fazer. *na bito ma eko*, todos podem falar. *bamo me efli bime*, a lei deve proteger os direitos: aí é *me*.
+- *ma* é poder: a pessoa tem a liberdade de fazer, e não precisa fazer. *na bito ma eko*, todos podem falar. *bamo me efli akribamo*, a lei deve proteger os direitos: aí é *me*.
 - *me* é dever, ter que: a pessoa tem a obrigação de fazer, se consegue. *ba me ida*, eu tenho que ir.
 - *imu* é conseguir: a pessoa é capaz. Nunca use *ma* para capacidade: *bi hu imu bri*, ele não consegue ver; *be hu ma asi*, você não tem permissão para entrar.
 - *dri* é possibilidade, de um fato: *da hu dri gi ibrihi*, isso não pode ser reflexo.
@@ -431,7 +431,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 ### Cada ideia, a sua palavra
 
 - Uma palavra do português pode esconder várias ideias. Aqui cada ideia tem a sua palavra:
-  dever: *me* compromisso (*be me kahevi*, você tem que estudar), *ahimu* suposição (*be ahimu kre epibo*, você deve estar com fome), *nume* dinheiro (*ba nume name*).
+  dever: *me* compromisso (*be me kahevi*, você tem que estudar), *ahimu* suposição (*be ahimu kre epibo*, você deve estar com fome), *numuvi* dinheiro (*ba numuvi name*).
   saber e conhecer: *ake* um fato ou uma habilidade, *fape* uma pessoa ou um lugar.
   ganhar: *ifu* vencer, *irka* receber um presente, *namivi* pelo trabalho, *ane* crescer (peso).
   esperar: *ogi* aguardar, *ipli* ter esperança.
@@ -439,7 +439,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
   tomar: buhi beber, *ukri* pegar, *avu praba* tomar banho. provar: aika mostrar que é verdade, *prukivi* sentir o sabor, *vohevi* experimentar.
   tocar: ufri encostar, *gorivi* um instrumento, *ebru* soar (o sino, o telefone). bater: *govavi*, e *badevi* o coração.
   levar: uda carregar, *iti* durar, irka sofrer (um susto). deixar: *irfu* largar, imo permitir, *odia* abandonar, *iga* parar de.
-  conta: *nome* o que se paga, naye do banco, niki o cálculo. nota: kudi da escola, gihi da música, *namo* de dinheiro. carta: *kiso* do correio, *gimosi* do baralho.
+  conta: *nome* o que se paga, nuya do banco, niki o cálculo. nota: kudi da escola, gihi da música, *kopiname* de dinheiro. carta: *kiso* do correio, *gimosi* do baralho.
   vela: *zuro* de acender, vodisi do barco. corrente: lafa de elos, *yele* do rio, *sute* elétrica. rede: *kena*, e iresi de dormir. banco: *duha* de dinheiro, *dasu* de sentar. pena: baxi de pássaro, hati da lei, lope a dó.
 - Viver é *birovi*, a ação de vida. Morar é *afli*, e *ere* é só continuar.
 - Fazer sentido é *kre kamu*, ter significado. Fazer parte é *gi naso pa*. Agradar é *ilo gle*, fazer gostar.
@@ -490,7 +490,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **T-B**, idades, tempo + pessoa. A a fase da vida, E a geração. A: *tabe* vida adulta, *tabi* fase da vida, *tabo* adolescência. E: *tebi* geração.
 - **T-D**, clima e estações, tempo + lugar. A: *tada* furacão, *tade* tempestade, *tado* seca, *tadu* primavera. E: *teda* onda de calor, *tede* mormaço, *tedo* geada, *tedu* inverno. I: *tida* vendaval, *tide* verão, *tidi* clima, *tido* céu limpo, *tidu* estação do ano. O: *toda* nuvem, *tode* neblina, *todo* brisa, *todu* outono. U: *tuda* nevasca, *tudo* neve.
 - **T-F**, quando, tempo + comparação. I: *tifa* futuramente, *tifi* atualmente, *tifu* antigamente.
-- **T-G**, vida de um produto, tempo + ritmo. A do lançamento à desativação, E a fabricação. A: *taga* lançamento, *tagi* funcionamento, *tago* manutenção, *tagu* desativação. E: *tega* inovação, *tegi* fabricação.
+- **T-G**, vida de um produto, tempo + ritmo. A: *taga* lançamento, *tagi* funcionamento, *tagu* desativação.
 - **T-H**, como acontece, tempo + fala. A do destino ao acaso, E o fenômeno, I a vez. A: *taha* destino, *tahe* acontecimento, *tahi* circunstância, *taho* coincidência, *tahu* acaso. E: *tehi* fenômeno. I: *tihi* vez.
 - **T-K**, previsão e estudo, tempo + conhecimento. A: *taka* previsão.
 - **T-L**, vento, chuva e raio, tempo + ligação. A: *tala* tornado, *talo* redemoinho. E: *tela* temporal, *telu* chuva. I: *tili* trovão, *tilo* vento. O: *toli* relâmpago.
@@ -500,7 +500,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **T-R**, o ciclo da natureza, tempo + vida. A a cadeia alimentar, E o meio ambiente. A: *tara* predador, *tare* onívoro, *tari* cadeia alimentar, *taro* herbívoro, *taru* decompositor. E: *tera* biodiversidade, *tere* ecossistema, *teri* meio ambiente, *tero* poluição, *teru* desmatamento.
 - **T-S**, prazos e velocidade, tempo + forma. A: *tasa* ciclo, *tasi* período. E: *tese* agenda, *teso* turno. I: *tisa* estreia, *tisi* duração. O: *toso* demorar.
 - **T-V**, acontecimentos, tempo + o fazer. A resolver, E o desafio e o alívio, I a situação, do que abre caminho ao que fecha. A: *tavo* resolver. E: *teve* desafio, *tevo* trégua. I: *tiva* oportunidade, *tive* mudança, *tivi* situação, *tivo* obstáculo, *tivu* crise.
-- **T-Z**, sorte e permanência, tempo + altura. A: *taza* prosperidade, *taze* bonança, *tazi* fortuna, *tazo* revés, *tazu* adversidade. E: *tezi* permanência, *tezo* impermanência, *tezu* finitude. I: *tizi* hoje. U: *tuza* manhã.
+- **T-Z**, sorte e permanência, tempo + altura. A: *taza* prosperidade, *tazi* fortuna, *tazu* adversidade. E: *tezo* impermanência. I: *tizi* hoje. U: *tuza* manhã.
 - **T-T**, relógios, tempo + tempo. A: *tata* relógio de torre, *tate* relógio, *tatu* relógio de pulso. E: *tete* pêndulo.
 - **T-X**, futuro, tempo + lado. E: *texa* futuro.
 
@@ -539,7 +539,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **B-H**, sons e ações da boca e da mão, pessoa + fala. A: *baha* espirrar, *bahi* tossir, *bahu* suspirar. E: *beha* doença, *behe* assobiar, *behi* cantar, *beho* gemer. I: *biha* morder, *bihe* ouvido, *bihi* engolir, *bihu* lamber. O: *bohe* beliscar, *boho* fazer cócegas, *bohu* braço. U: *buha* beber de uma vez, *buhi* beber, *buhu* bebericar.
 - **B-K**, medicina, pessoa + conhecimento: o que o médico descobre. A: *baka* pandemia, *baki* surto, *baku* quarentena. E: *beka* vírus, *beke* exame médico, *beko* receita médica. I: *bika* cegueira, *biki* deficiência, *biku* daltonismo. O: *boke* tumor, *boko* alergia. U: *buka* surdez, *buki* estado mental, *buku* câncer.
 - **B-L**, família de sangue, pessoa + ligação. A: *bala* avó, *bale* mãe, *bali* avó ou avô, *balo* avô, *balu* bisavô. E: *bele* madrasta, *beli* mãe ou pai, *belo* padrasto, *belu* pai. I: *bila* irmã, *bile* cunhada, *bili* filha ou filho, *bilu* cunhado. O: *bola* família, *bole* enteada, *boli* filho, *bolo* neto, *bolu* enteado. U: *bula* neta, *bule* bisneta, *buli* neta ou neto, *bulo* irmão, *bulu* bisneto.
-- **B-M**, valores, pessoa + vontade. A: *bama* humanidade, *bami* ética, *bamo* lei. E: *bemo* moral. I: *bima* mérito, *bime* direito, *bimi* valor, *bimo* dever, *bimu* igualdade. U: *buma* consciência, *bume* perna, *bumi* caráter, *bumu* dignidade.
+- **B-M**, valores, pessoa + vontade. A: *bama* humanidade, *bami* ética, *bamo* lei. E: *bemo* moral. I: *bima* mérito, *bimi* valor, *bimu* igualdade. U: *buma* consciência, *bume* perna, *bumi* caráter, *bumu* dignidade.
 - **B-N**, família que se soma, pessoa + quantidade. A: *bana* sogra, *bane* madrinha, *bani* sogra ou sogro, *bano* sogro, *banu* padrinho. E: *bena* tia, *beni* tia ou tio, *beno* tio. I: *bina* prima, *bini* prima ou primo, *bino* primo. O: *bona* sobrinha, *bone* afilhada, *boni* sobrinha ou sobrinho, *bono* sobrinho, *bonu* afilhado. U: *buna* nora, *buni* nora ou genro, *buno* genro.
 - **B-R**, vida e saúde, pessoa + vida. A: *bara* imortalidade, *bari* gripe, *baru* desmaio. E: *bera* cura, *bere* tratamento, *beri* médico, *bero* juventude. I: *bira* nascimento, *biri* infância, *biro* vida, *biru* velhice. O: *bore* infecção, *boru* febre. U: *bura* ferida, *bure* remédio, *buri* sintoma, *buru* cirurgia.
 - **B-S**, corpo por fora, pessoa + forma. A: *basa* quadril, *base* boca, *basi* joelho. E: *beso* cotovelo, *besu* corpo. I: *bisa* peito, *bise* pé, *bisu* cintura. O: *bosa* cabeça, *bosi* olho. U: *buso* mão.
@@ -597,7 +597,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - A CHAVE DO UTENSÍLIO segue a comida: A guarda, E cozinha, O serve, U leva à boca. I fica com máquinas e peças. Os tijolos ficam fora da chave: *vise* panela, *vosi* prato, *vesa* copo, *vaso* faca.
 - **V-B**, roupa, o fazer + corpo. A: *vaba* capacete, *vabi* vestido, *vabu* gola. E: *vebe* manga, *vebo* cinto, *vebu* sapato. I: *viba* casaco, *vibe* roupa, *vibu* colete. O: *vobi* calça, *vobo* short. U: *vuba* bota, *vubi* chinelo, *vubo* chapéu, *vubu* meia.
 - **V-D**, viagem, o fazer + lugar. A: *vada* pistão, *vade* viagem, *vadi* veículo, *vadu* canoa. E: *veda* avião, *vede* metrô. I: *vida* caminhão, *vidi* embarcação, *vido* carro. O: *vode* submarino, *vodi* barco, *vodo* motocicleta, *vodu* bicicleta. U: *vuda* aeroporto, *vude* porto, *vudi* rota, *vudu* parada.
-- **V-F**, funções, o fazer + comparação. A: *vafa* diretor, *vafe* gerente, *vafi* coordenador, *vafo* assistente, *vafu* estagiário. E: *vefa* piloto, *vefe* bombeiro, *vefi* atendente, *vefo* garçom, *vefu* porteiro. I: *vifa* banqueiro, *vife* empresário, *vifi* corretor, *vifu* ambulante. O: *vofa* comandante de voo, *vofe* motorista, *vofi* passageiro, *vofu* clandestino. U: *vufa* diretoria.
+- **V-F**, funções, o fazer + comparação. A: *vafa* diretor, *vafi* coordenador, *vafu* estagiário. E: *vefe* bombeiro, *vefo* garçom. I: *vifa* banqueiro, *vifi* corretor, *vifu* ambulante. O: *vofe* motorista. U: *vufa* diretoria.
 - **V-G**, militar, o fazer + ritmo, a marcha. A: *vaga* pistola, *vagi* armamento, *vago* arma, *vagu* munição. E: *vege* tiro, *vego* soco. I: *viga* exército, *vigi* militar, *vigu* recruta. O: *voga* bomba, *voge* major, *vogo* tenente. U: *vuga* coronel, *vugi* golpe, *vugu* sargento.
 - **V-H**, agasalho, roupa íntima e de banho, o fazer + fala. A: *vaha* gorro, *vahi* lenço, *vaho* garrafa, *vahu* véu. E: *vehe* camiseta, *vehi* luva, *veho* regata. I: *viha* poncho, *vihi* agasalho, *vihu* xale. O: *vohe* experiência, *voho* cueca. U: *vuha* maiô, *vuhi* roupa de banho, *vuhu* sunga.
 - **V-K**, aparelhos elétricos, o fazer + conhecimento. A: *vaka* geladeira, *vake* rádio, *vaki* eletrodoméstico, *vaku* liquidificador. E: *veke* fogão, *veko* cabo elétrico. I: *viki* aparelho, *viko* eletricidade, *viku* tomada. O: *voke* pescador, *voko* câmera. U: *vuka* impressora, *vuki* periférico, *vuku* fone de ouvido.
@@ -669,7 +669,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - H é fala: a voz, a palavra dada e a justiça.
 - **H-B**, quem fala na justiça, fala + pessoa. A: *haba* ministro do supremo, *habi* magistrado, *habu* oficial de justiça. I: *hiba* promotor, *hibi* mediador, *hibu* defensor público. O: *hobo* tabelião.
 - **H-D**, reuniões, fala + lugar. A: *hada* congresso, *hadi* reunião, *hadu* consulta. I: *hida* cúpula, *hidi* sessão.
-- **H-F**, quanto se afirma, fala + comparação. A a certeza, E a possibilidade, I o destaque. A: *hafa* certamente, *hafi* possivelmente. E: *hefi* possibilidade. I: *hifa* principalmente, *hife* especialmente, *hifi* inclusive, *hifo* simplesmente, *hifu* sequer.
+- **H-F**, quanto se afirma, fala + comparação. A: *hafa* certamente, *hafi* possivelmente. E: *hefo* simplesmente. I: *hifa* principalmente, *hifi* inclusive, *hifu* sequer. U: *hufa* especialmente.
 - **H-G**, ramos do direito, fala + ritmo. A: *hagi* ramo do direito.
 - **H-K**, conversa, fala + conhecimento. A: *haka* interrogatório, *hake* questionário. E: *heka* polêmica, *heke* diálogo, *heki* conversa, *heko* bate-papo, *heku* cochicho. I: *hika* grito, *hike* pergunta, *hiku* murmúrio. O: *hoka* oratória, *hoki* linguagem, *hoko* sotaque, *hoku* gíria. U: *huki* resposta, *huko* voz.
 - **H-L**, contratos e bens, fala + ligação. A: *hala* vigência, *hali* cláusula, *halu* rescisão. E: *hele* posse, *helo* usufruto. I: *hila* testamento, *hili* inventário de bens.
@@ -686,22 +686,22 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 ### N, a quantidade
 
 - N é quantidade: o número, a medida e o dinheiro.
-- **N-B**, economia, quantidade + pessoa. A quem negocia, E a bolsa, I o que cruza a fronteira, O o que mexe nos preços. A: *naba* investidor, *nabe* fornecedor, *nabi* consumidor, *nabo* intermediário, *nabu* credor. E: *neba* ação da bolsa, *nebi* bolsa de valores. I: *niba* exportação, *nibi* distribuição, *nibu* importação. O: *noba* inflação, *nobe* juro, *nobi* câmbio, *nobu* falência.
-- **N-D**, mercado financeiro, quantidade + lugar. A as casas, E os contratos, I onde se investe, O o ciclo, U o indicador. A: *nada* banco central, *nade* banco de investimento, *nadi* instituição financeira, *nado* corretora, *nadu* casa de câmbio. E: *neda* opção de compra, *nede* contrato futuro, *nedi* derivativo, *nedu* opção de venda. I: *nida* criptomoeda, *nide* commodity, *nidi* ativo financeiro, *nido* renda fixa, *nidu* poupança. O: *noda* expansão econômica, *nodi* ciclo econômico, *nodo* desaceleração econômica, *nodu* recessão. U: *nuda* PIB, *nudi* indicador econômico.
+- **N-B**, economia, quantidade + pessoa. A: *naba* investidor, *nabi* consumidor, *nabu* credor. I: *niba* exportação, *nibi* distribuição, *nibu* importação. O: *nobe* juro.
+- **N-D**, mercado financeiro, quantidade + lugar. A: *nada* banco central, *nadi* instituição financeira, *nadu* casa de câmbio. E: *nede* contrato futuro. I: *nida* criptomoeda, *nidi* ativo financeiro, *nidu* poupança. O: *nodo* desaceleração econômica. U: *nuda* PIB, *nudi* indicador econômico.
 - **N-F**, matemática, quantidade + comparação. A as áreas, E a fórmula, I os números, O a estatística, U a função. A: *nafa* análise matemática, *nafe* álgebra, *nafi* área da matemática, *nafo* geometria, *nafu* aritmética. E: *nefa* fórmula, *nefe* equação, *nefi* expressão matemática, *nefo* termo de expressão, *nefu* símbolo matemático. I: *nifa* número complexo, *nife* número real, *nifi* conjunto numérico, *nifo* número inteiro, *nifu* número natural. O: *nofi* estatística. U: *nufa* integral de função, *nufi* função matemática, *nufu* derivada.
 - **N-G**, sinal e rede, quantidade + ritmo. A a velocidade, E o aparelho. A: *naga* banda larga, *nagi* fluxo de dados, *nagu* conexão lenta. E: *nega* torre de celular, *negi* roteador, *negu* bluetooth. I: *nigi* balanço de contas.
 - **N-H**, contas, quantidade + fala. A: *naha* potência matemática, *nahi* operação matemática, *nahu* raiz quadrada. E: *neha* número par, *nehu* número ímpar. I: *niha* múltiplo, *nihi* porcentagem, *nihu* fração. U: *nuha* vírgula decimal.
 - **N-K**, números, quantidade + conhecimento. A: *naka* crescimento, *nake* aumento, *naki* variação, *nako* redução, *naku* queda de valor. E: *neka* máximo, *neki* média, *neku* mínimo. I: *niki* cálculo. O: *noka* milhar, *noke* centena, *noki* número, *noko* dezena, *noku* algarismo. U: *nuku* pitada.
-- **N-L**, preço em movimento, quantidade + ligação. A a tendência, E o limite, I o candle, O o rompimento, U o que o mercado sente. A: *nala* tendência de alta, *nale* recuperação de preço, *nali* lateralização, *nalo* correção de preço, *nalu* tendência de baixa. E: *nela* resistência de preço, *neli* preço atual, *nelu* suporte de preço. I: *nila* máxima do candle, *nili* candle, *nilu* mínima do candle. O: *nola* rompimento de preço, *noli* teste de nível, *nolu* falso rompimento. U: *nula* euforia do mercado, *nule* ganância, *nuli* sentimento do mercado, *nulo* medo do mercado, *nulu* capitulação.
-- **N-M**, comércio, quantidade + vontade. A: *nama* salário, *name* dinheiro, *nami* ganho, *namo* cédula, *namu* gorjeta. E: *nema* preço, *nemi* venda, *nemu* vendedor. I: *nima* economia, *nimi* comércio, *nimo* produto, *nimu* comerciante. O: *nome* conta, *nomi* moeda, *nomo* compra, *nomu* cliente. U: *nume* dever dinheiro, *numi* dívida, *numo* pagar, *numu* devedor.
+- **N-L**, preço em movimento, quantidade + ligação. A: *nala* tendência de alta, *nali* lateralização, *nalu* tendência de baixa. I: *nila* máxima do candle, *nili* candle, *nilu* mínima do candle. U: *nula* euforia do mercado, *nuli* sentimento do mercado, *nulu* capitulação.
+- **N-M**, comércio, quantidade + vontade. A: *nama* salário, *name* dinheiro, *nami* ganho, *namu* gorjeta. E: *nema* preço. I: *nima* economia, *nimi* comércio, *nimo* produto, *nimu* comerciante. O: *nome* conta, *nomi* moeda, *nomo* compra. U: *numi* dívida, *numu* devedor.
 - **N-N**, posição no mercado, quantidade + quantidade. A: *nana* alavancagem, *nani* tamanho da posição, *nanu* posição zerada. E: *nene* minilote, *neno* ponto de preço. I: *nina* pico de capital, *nini* curva de capital, *ninu* drawdown. U: *nuna* liquidez, *nuni* volume negociado, *nunu* spread.
-- **N-P**, pagamento, quantidade + matéria. A a conta que se paga, O o que se recebe por direito. A: *napa* orçamento, *nape* fatura, *napi* pagamento, *napo* parcela, *napu* troco. O: *nopa* aposentadoria, *nope* pensão, *nopi* benefício, *nopo* bolsa de estudo, *nopu* esmola.
+- **N-P**, pagamento, quantidade + matéria. A: *napa* orçamento, *napi* pagamento, *napu* troco. O: *nope* pensão, *nopo* bolsa de estudo.
 - **N-R**, relações entre números, quantidade + vida. A o sinal, E a comparação, I o ângulo, O o resultado, U o conjunto. A: *nara* número positivo, *nari* módulo, *naru* número negativo. E: *nera* maior que, *nere* maior ou igual a, *neri* igual a, *nero* menor ou igual a, *neru* menor que. I: *nira* ângulo raso, *nire* ângulo obtuso, *niri* ângulo reto, *niro* ângulo agudo, *niru* ângulo nulo. O: *nora* produto de conta, *nore* soma de conta, *nori* resultado de conta, *noro* diferença de conta, *noru* quociente. U: *nura* conjunto universo, *nure* união de conjuntos, *nuri* conjunto matemático, *nuro* interseção, *nuru* conjunto vazio.
 - **N-S**, medida, quantidade + forma. A: *nasa* total, *nase* maioria, *nasi* quantidade, *naso* parte. E: *nese* comprimento, *nesi* tamanho, *neso* dupla, *nesu* peso. I: *nisa* quilômetro, *nise* metro, *nisi* medida, *niso* centímetro, *nisu* milímetro. O: *nosa* tonelada, *nose* quilo, *noso* grama, *nosu* miligrama. U: *nusa* multidão, *nuse* conjunto, *nuso* grupo, *nusu* indivíduo.
-- **N-T**, ordens, quantidade + tempo. A quanto dura, E entrar e sair, I onde sair, O o tipo, U o tempo gráfico. A: *nata* operação de longo prazo, *nate* swing trade, *nati* operação de mercado, *nato* day trade, *natu* scalping. E: *neta* ordem de entrada, *neti* ordem de negociação, *netu* ordem de saída. I: *nita* take profit, *nite* stop móvel, *niti* ponto de equilíbrio, *nitu* stop loss. O: *nota* ordem a mercado, *note* ordem stop, *notu* ordem limitada. U: *nuti* tempo gráfico.
-- **N-V**, patrimônio, quantidade + o fazer. A: *nava* patrimônio, *nave* crédito, *navi* recurso, *navo* despesa. E: *neve* taxa, *nevo* desconto, *nevu* isenção. I: *niva* herança, *nive* fartura, *nivi* estoque, *nivu* nulo. O: *nova* imposto, *nove* doação, *novi* propriedade, *novo* empréstimo, *novu* aluguel.
-- **N-X**, análise, quantidade + lado. A os tipos, E a média, I o canal, O o oscilador, U a volatilidade. A: *naxa* análise fundamentalista, *naxi* análise de mercado, *naxu* análise técnica. E: *nexa* média móvel longa, *nexi* média móvel, *nexu* média móvel curta. I: *nixa* topo do canal, *nixi* canal de preço, *nixu* fundo do canal. O: *noxa* sobrecomprado, *noxi* oscilador, *noxu* sobrevendido. U: *nuxa* mercado agitado, *nuxi* volatilidade, *nuxu* mercado parado.
-- **N-Y**, teste e conta, quantidade + profundidade. A a conta, E o teste, I o sinal. A: *naya* conta real, *naye* conta de banco, *nayi* conta de negociação, *nayu* conta demo. E: *neya* teste em tempo real, *neyi* teste de estratégia, *neyu* backtest. I: *niya* setup, *niye* gatilho de entrada, *niyi* sinal de entrada.
+- **N-T**, ordens, quantidade + tempo. A: *nata* operação de longo prazo, *nati* operação de mercado, *natu* scalping. I: *nita* take profit, *niti* ponto de equilíbrio, *nitu* stop loss. O: *note* ordem stop. U: *nuti* tempo gráfico.
+- **N-V**, patrimônio, quantidade + o fazer. A: *nava* patrimônio, *navi* recurso. E: *neve* taxa, *nevo* desconto. I: *niva* herança, *nivi* estoque, *nivu* nulo. O: *nova* imposto, *nove* doação, *novo* empréstimo.
+- **N-X**, análise, quantidade + lado. A: *naxa* análise fundamentalista, *naxi* análise de mercado, *naxu* análise técnica. I: *nixa* topo do canal, *nixi* canal de preço, *nixu* fundo do canal. U: *nuxa* mercado agitado, *nuxi* volatilidade, *nuxu* mercado parado.
+- **N-Y**, teste e conta, quantidade + profundidade. A: *naya* conta real, *nayi* conta de negociação, *nayu* conta demo. I: *niya* setup, *niyi* sinal de entrada. U: *nuya* conta de banco.
 - **N-Z**, volume e área, quantidade + altura. A: *naza* metro cúbico, *nazi* litro, *nazu* mililitro. E: *neza* quilômetro quadrado, *neze* hectare, *nezi* metro quadrado, *nezu* centímetro quadrado. I: *niza* balança, *nize* fita métrica, *nizi* régua, *nizu* transferidor.
 
 ### D, o lugar
@@ -716,7 +716,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **D-K**, escola, lugar + conhecimento. A: *daka* universidade, *daki* aula, *dako* escola, *daku* creche. I: *dika* campus, *diki* laboratório, *diku* cabine. U: *duka* aprovação na escola.
 - **D-L**, lugar, lugar + ligação. A: *dala* topo, *dale* superfície, *dali* meio, *dalo* base, *dalu* fundo. E: *dela* lado, *deli* posição, *delo* vizinhança. I: *dila* ambiente, *dile* área, *dili* lugar, *dilo* canto, *dilu* ponto exato. O: *dola* frente, *dolu* verso. U: *dula* distância.
 - **D-M**, moradia e hospedagem, lugar + vontade. A: *dama* palácio, *dame* sala, *dami* residência, *damu* cabana. E: *deme* pousada, *demo* abrigo, *demu* hotel. I: *dima* apartamento, *dime* banheiro, *dimi* cômodo, *dimu* barraco. O: *domi* castelo. U: *duma* alojamento, *dumo* quarto.
-- **D-P**, comércio e trabalho, lugar + relação. A: *dapa* shopping, *dape* supermercado, *dapi* local de trabalho, *dapu* quiosque. E: *depa* usina, *depi* loja, *depo* oficina. I: *dipa* farmácia, *dipe* padaria, *dipi* mercearia, *dipo* muro, *dipu* açougue. O: *dopa* churrascaria, *dope* pizzaria, *dopi* restaurante, *dopo* lanchonete, *dopu* mercado. U: *dupa* confeitaria, *dupe* fábrica, *dupu* bar.
+- **D-P**, comércio e trabalho, lugar + relação. A: *dapa* shopping, *dapi* local de trabalho, *dapu* quiosque. E: *depi* loja, *depo* oficina. I: *dipa* farmácia, *dipi* mercearia, *dipo* muro, *dipu* açougue. O: *dope* pizzaria, *dopo* lanchonete, *dopu* mercado. U: *dupa* confeitaria, *dupe* fábrica, *dupu* bar.
 - **D-R**, Natureza. A: *dara* universo, *dari* natureza, *daro* lua, *daru* erva daninha. E: *deru* rio. I: *dire* árvore, *diro* galho. O: *dora* céu, *dori* folha. U: *dure* sol, *duro* riacho, *duru* poça.
 - **D-S**, Partes da casa. A: *dasa* teto, *dasi* andar, *daso* cadeira, *dasu* banqueta. E: *dese* sótão, *desi* porta, *deso* mezanino. I: *disa* prédio, *diso* casa. O: *dosa* escada, *dose* sofá, *dosu* chão. U: *dusa* corredor, *duse* cama, *dusu* degrau.
 - **D-T**, janela, lugar + tempo. A: *dato* janela.
@@ -782,6 +782,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - O tempo e o estudo também andam em séries. Ciência, *keyi*: *nokikeyi* matemática, *birokeyi* biologia, *bibekeyi* psicologia, *debakeyi* física. História, *kezi*: *prodakezi* fábula, *luzokezi* epopeia, *kohakezi* reportagem. Papel, *kopi*: *nokikopi* ficha, *kohakopi* folheto. Escola, *dako*: *dakobi* estudante, *dakosa* faculdade, *izidako* ensino médio.
 - A música também anda em séries. Música, *gori*: *nusogori* sinfonia, *etogori* jazz, *lazegori* órgão de tubos. Som, *preku*: *osupreku* consonância, *usopreku* dissonância, *vovapreku* acento musical. Voz, *huko*: *botihuko* contralto, *butehuko* tenor. O que sobe tem *ize* e o que desce tem *izo*: *izepreku* sustenido, *izopreku* bemol, *izehuko* crescendo, *izohuko* decrescendo. O instrumento maior tem *-sa* e o menor tem *-su*: *gugasa* viola, *gugasu* bandolim, *gonosu* cavaquinho.
 - O esporte e o jogo também andam em séries. Esporte, *gube*: *vodugube* ciclismo, *bovagube* atletismo, *tudogube* esqui, *dosugube* jiu-jítsu. Bola, *geba*: *bisegeba* futebol, *bohugeba* vôlei, *doyageba* sinuca. Jogo, *gime*: *bibegime* quebra-cabeça, *izigime* empate, *itagime* final do campeonato. Festa, *gemi*: *birogemi* aniversário, *devigemi* carnaval, *gomagemi* baile.
+- O dinheiro e o mercado também andam em séries. Dinheiro, *name*: *ahuname* crédito, *isaname* despesa, *tinename* aluguel. Preço, *nema*: *deganema* resistência de preço, *dosunema* suporte de preço, *uvinema* rompimento de preço, *izenema* inflação. Papel, *kopi*: *vemikopi* ação da bolsa, *tunekopi* fatura. Contrato, *kuse*: *ikrikuse* opção de compra, *irkikuse* opção de venda. Chefe, *voma*: *vimovoma* gerente, *vemivoma* empresário.
 - Metabolismo vai do excesso à falta: *besunesura* obesidade, *prere* diabetes, *prero* desnutrição, *beyabeha* anemia.
 - *besusa* fica com casca e couro; a pele da pessoa é *buye*.
 
@@ -885,9 +886,9 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 ### Economia e mercado
 
-- O preço é o próprio espectro: *nala* alta, *nale* recuperação, *nali* lateralização, *nalo* correção, *nalu* baixa. Em cima está *nela*, a resistência; embaixo, *nelu*, o suporte; no centro, *neli*, o preço atual.
+- O preço é o próprio espectro: *nala* alta, *nalasu* recuperação, *nali* lateralização, *nalusu* correção, *nalu* baixa. Em cima está *deganema*, a resistência; embaixo, *dosunema*, o suporte; no centro, *tinenema*, o preço atual.
 - Quem compra está em A (*ikriti*), quem vende está em U (*irkiti*), e o centro é estar sem posição (*nanuti*). O mesmo vale para *nita*, o alvo, e *nitu*, o stop: o centro é o ponto de equilíbrio, *niti*.
-- Os testes seguem o tempo: *neya* para a frente, *neyu* no passado.
+- Os testes seguem o tempo: *tinekiyo* para a frente, *tenikiyo* no passado.
 - Tempo gráfico é *nuti* e o número de minutos: *nuti duno ono*, o de quinze.
 - *nimisa* é o atacado e *nimisu* o varejo: o comércio grande e o pequeno.
 
