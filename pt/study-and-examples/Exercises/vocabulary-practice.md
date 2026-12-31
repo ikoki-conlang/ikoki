@@ -9,7 +9,7 @@
 1. *kida* doutorado, *kide* mestrado, *kidi* graduação, **?**, *kidu* ensino fundamental
 2. *nisa* quilômetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
 3. *prafa* farinha, *prafe* sal, *prafi* ingrediente, **?**, *prafu* fermento
-4. *pona* montão, *pone* monte, *poni* pilha, **?**, *ponu* punhado
+4. *ponesa* montão, *pone* monte, *papu* pilha, **?**, *busonesu* punhado
 5. *vefa* piloto, **?**, *vefi* atendente, *vefo* garçom, *vefu* porteiro
 6. *muda* reino, *dabedela* província, *mudi* região, **?**, *mudu* distrito
 7. *sufa* rosa, **?**, *sufi* roxo, *sufo* magenta, *sufu* vinho
@@ -19,7 +19,7 @@
 
 1. *kido*, ensino médio
 2. *niso*, centímetro
-3. *prafo*, tempero
+3. *puki*, tempero
 4. *pono*, montinho
 5. *vefe*, bombeiro
 6. *dobipedi*, município

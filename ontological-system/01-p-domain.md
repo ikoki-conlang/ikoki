@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,13 +46,46 @@ _Version 0.063a_
 | *aipu* | to oblige | *upia* | to leave free to choose |
 | *aipi* | to publicize | *ipia* | to censor |
 
-## P-P: Matter itself
+## P-P: Matter and portions
 
 Matter and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *papi* matter |  |  |
+| **A** |  |  | *papi* matter, material |  | *papu* pile, stack |
+| **E** |  |  |  | *pepo* slice |  |
+| **I** | *pipa* portion, serving |  |  |  |  |
+| **U** | *pupa* piece |  |  |  |  |
+
+**Longer words:** *papuvi* to stack, to pile up.
+
+## P-H: Fruits and vegetables
+
+Matter and speech: what the land gives and goes to the mouth.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paha* mango |  | *pahi* bell pepper |  | *pahu* orange (fruit) |
+| **E** |  | *pehe* onion |  |  |  |
+| **I** | *piha* nut, walnut |  |  |  | *pihu* cucumber |
+| **O** |  | *pohe* kale |  | *poho* potato |  |
+| **U** | *puha* pumpkin, squash |  | *puhi* grape |  |  |
+
+**Longer words:** *pahara* papaya, *pahiri* okra, *pahuri* tangerine, *pihara* chestnut, *pihari* almond, *piharu* hazelnut, *pihuri* chayote, *pohoki* tuber, *pohosi* mashed potatoes, puree, *puharu* zucchini, *puhidi* vineyard, *puhisu* raisin.
+
+## P-K: Cooking
+
+Matter and knowledge: what is prepared.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paka* pizza |  |  |  | *paku* cookie, cracker |
+| **E** |  |  |  | *peko* yogurt |  |
+| **I** |  |  | *piki* snack |  | *piku* soda, soft drink |
+| **O** |  |  |  | *poko* chocolate |  |
+| **U** |  |  | *puki* seasoning, spice |  |  |
+
+**Longer words:** *pukira* bay leaf, *pukiri* cooking herbs, *pukiru* oregano, *pukisu* clove, *pukivi* to season.
 
 ## P-T: What time leaves behind
 
@@ -99,7 +132,7 @@ Matter and rhythm.
 | **O** |  |  | *pogi* fire |  |  |
 | **U** | *puga* bonfire | *puge* flame |  | *pugo* ember | *pugu* spark |
 
-**Longer words:** *pogihi* fireworks, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
+**Longer words:** *pogidori* arugula, *pogihi* fireworks, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
 
 ## P-V: Building material, glue and paint
 
@@ -124,7 +157,7 @@ Matter and form.
 | **E** |  |  |  | *peso* copper |  |
 | **O** |  |  |  |  | *posu* gold |
 
-**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
+**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy).
 
 ## P-F: Cleaning
 
@@ -148,11 +181,11 @@ Matter and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pana* block | *pane* piece | *pani* fragment | *pano* dust, powder |  |
+| **A** | *pana* block |  | *pani* fragment | *pano* dust, powder |  |
 | **E** |  |  |  | *peno* crumb |  |
-| **O** | *pona* big heap | *pone* heap, mound | *poni* pile, stack | *pono* small heap | *ponu* handful |
+| **O** |  | *pone* heap, mound |  | *pono* small heap |  |
 
-**Longer words:** *panokena* sieve, *panokenavi* to sift, *panopudo* gypsum, plaster, *panosi* cement, *panovavo* feather duster, duster, *panovosu* vacuum cleaner, *ponivi* to stack, to pile up, *ponuvi* to crumple.
+**Longer words:** *panokena* sieve, *panokenavi* to sift, *panopudo* gypsum, plaster, *panosi* cement, *panovavo* feather duster, duster, *panovi* to crush, *panovosu* vacuum cleaner, *ponesa* big heap.
 
 ## P-D: Stone and earth
 
@@ -166,7 +199,7 @@ Matter and place.
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pedipudo* brick, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
+**Longer words:** *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedivavo* shovel, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
 
 ## P-L: Water, oil and ice
 
@@ -174,13 +207,13 @@ Matter and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pala* glacier | *pale* iceberg |  | *palo* hail | *palu* snowflake, flake |
-| **E** | *pela* petroleum | *pele* diesel | *peli* ice | *pelo* kerosene | *pelu* gasoline, gas |
-| **I** | *pila* gush | *pile* jet |  | *pilo* water | *pilu* droplet, splash |
+| **A** | *pala* glacier |  |  |  | *palu* snowflake, flake |
+| **E** |  | *pele* diesel | *peli* ice | *pelo* kerosene |  |
+| **I** | *pila* gush |  |  | *pilo* water | *pilu* droplet, splash |
 | **O** |  |  |  | *polo* drop |  |
-| **U** |  | *pule* oil |  |  |  |
+| **U** | *pula* jet | *pule* oil |  |  |  |
 
-**Longer words:** *paluri* mint, *pelidi* freezer, *pilevi* to rinse, *pilobi* plumber, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *piloprado* duck, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulepriko* oil paint.
+**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *pelipodu* iceberg, *pilobi* plumber, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
 
 ## P-X: Position in a contest
 
@@ -211,7 +244,7 @@ Matter and height.
 | **O** | *poza* smoke |  |  |  |  |
 | **U** |  | *puze* air |  |  | *puzu* vacuum |
 
-**Longer words:** *pozadi* chimney, *pozasi* whiskey, *puzebeha* bronchitis, *puzegeba* balloon, *puzehoma* shortness of breath, *puzeva* to pant.
+**Longer words:** *pozadi* chimney, *pozakopi* cigarette, *pozaprifo* bacon, *pozasi* whiskey, *pozavi* to smoke, *puzebeha* bronchitis, *puzegeba* balloon, *puzehoma* shortness of breath, *puzeva* to pant.
 
 ## Opposites with P
 

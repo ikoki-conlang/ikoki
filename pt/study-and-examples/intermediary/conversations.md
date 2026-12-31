@@ -122,7 +122,7 @@
 | Vasusi pa da vaho hu asu. | A tampa desta garrafa não abre. |
 | Uku pronosi la profosi iri pi vaka? | Tem mostarda e maionese na geladeira? |
 | Iri pronosi, lo hu iri pronesi. | Tem mostarda, mas não tem ketchup. |
-| Proxa emu propuri. | A sopa precisa de salsinha. |
+| Proxa emu presidori. | A sopa precisa de salsinha. |
 
 ## Arrumar a casa
 
@@ -132,7 +132,7 @@
 | Le kro pefe. | Então use a vassoura. |
 | Emu pefo la vosiprebi. | Preciso de uma esponja e de detergente. |
 | Bazi da pi irtadi. | Jogue isso na lixeira. |
-| Te ponivi kahe. | Eu vou empilhar os livros. |
+| Te papuvi kahe. | Eu vou empilhar os livros. |
 | Ve ave, mu bisevi pi vuso. | Cuidado, não tropece na caixa. |
 
 ## No hotel
@@ -224,12 +224,12 @@
 
 | ikoki | Português |
 |---|---|
-| Oko namenesu duno uni preniri? | Quanto custa a dúzia de tangerinas? |
-| Duno tra Heali. La pranora gi afimu. | Dez reais. O mamão também está bom. |
-| Mi uno pranora, uni prulora la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
-| Uku kre propuru lu paluri? | Tem coentro ou hortelã? |
+| Oko namenesu duno uni pahuri? | Quanto custa a dúzia de tangerinas? |
+| Duno tra Heali. La pahara gi afimu. | Dez reais. O mamão também está bom. |
+| Mi uno pahara, uni prulora la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
+| Uku kre prakedori lu paluri? | Tem coentro ou hortelã? |
 | Tizi, ufu iri paluri. | Hoje só tem hortelã. |
-| Gi afimu. Uku ubri prune gi apitu? | Tudo bem. A batata-doce está fresca? |
+| Gi afimu. Uku ubri poho gi apitu? | Tudo bem. A batata-doce está fresca? |
 
 ## No dentista
 
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | A toupeira vive embaixo da terra. |
 | Prufo pa prufori gi usina. | O ovo de codorna é pequeno. |
 | Pi eto, prego to pregovi. | À noite, um lobo uivou. |
-| Busovido gi alisu pa prinera. | O carrinho de mão está cheio de castanhas. |
+| Busovido gi alisu pa pihara. | O carrinho de mão está cheio de castanhas. |
 
 ## No parquinho
 
@@ -292,7 +292,7 @@
 | Uku mi eda pu izodave lu gumopabe? | Você quer ir no escorregador ou na gangorra? |
 | Ba mi gudi! | Eu quero o balanço! |
 | Bam gudu to uvi. | Meu ioiô quebrou. |
-| Mu boye. Kre primo. | Não chore. Eu tenho um pirulito. |
+| Mu boye. Kre promugeba. | Não chore. Eu tenho um pirulito. |
 | Abo gimo pidegeba. | Nós jogamos bolinha de gude. |
 
 ## Profissões
@@ -320,12 +320,12 @@
 
 | ikoki | Português |
 |---|---|
-| Mi prifosa po prunesi. | Eu quero um bife com purê. |
+| Mi prifosa po pohosi. | Eu quero um bife com purê. |
 | Pu ba, profisi. | Para mim, a lasanha. |
 | Pu buhi, vesasa pa prenosi. | Para beber, uma jarra de limonada. |
 | Prifo gi ve promo. | A carne está suculenta. |
 | Uku kre vusu? | Você tem um palito de dente? |
-| Pu prisu, ba mi prime po esisi. | De sobremesa, eu quero uma rosquinha com cobertura. |
+| Pu prisu, ba mi vulopresa po esisi. | De sobremesa, eu quero uma rosquinha com cobertura. |
 
 ## Na academia
 

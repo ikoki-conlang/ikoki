@@ -283,7 +283,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Da gi bam boli. | Este é meu filho. |
 | Vofi pri ogi. | O passageiro está esperando. |
 | Vofi to ika vadevile. | O passageiro esqueceu a mala. |
-| Vido gi pe pelu. | O carro está sem gasolina. |
+| Vido gi pe vidopule. | O carro está sem gasolina. |
 | Sekikuho gi safi. | O semáforo está vermelho. |
 | Ope xe pi debo. | Vire à direita na esquina. |
 | Ado devi gi oviso. | A próxima rua está fechada. |
@@ -520,7 +520,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Mibe pa debi to aiha kisovi presi, pilo la bure. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibe pu dege. | Quem quiser ajudar pode levar roupas ao ginásio. |
 | Taka gi fe telu pi tanosodi. | A previsão é de mais chuva para o fim de semana. |
-| Nema pa pelu ahimu te ize pi ado tune. | O preço da gasolina deve subir no mês que vem. |
+| Nema pa vidopule ahimu te ize pi ado tune. | O preço da gasolina deve subir no mês que vem. |
 | Kiyu to aiku zido afa pedi. | Cientistas descobriram um planeta parecido com a Terra. |
 | No atrikopi to imi atrigemi. | A eleição foi decidida por poucos votos. |
 | Vume pa Brasili to ifu gime, uni pu uno. | O time brasileiro venceu o jogo, dois a um. |
@@ -549,7 +549,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Pu ake uku di gi odino, aisu sodivavo pi dali pa presa. | Para saber se está pronto, enfie um garfo no meio do bolo. |
 | Li sodivavo isa uyila, presa gi odino. | Se o garfo sair seco, o bolo está pronto. |
 | Imo ure atu uso. | Deixe esfriar antes de cortar. |
-| Ga pilo prame po gro pruse, la bozo ze. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
+| Ga pilo poko po gro pruse, la bozo ze. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
 
 ## No trabalho · Pi Vimo
 
@@ -938,8 +938,8 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Aise prane, la vasopluvi pruno. | Lave as frutas, e pique a cebola. |
-| Praya prifo, po gro pa pronusi. | Frite a carne, com um pouco de azeite. |
+| Aise prane, la vasopluvi pehe. | Lave as frutas, e pique a cebola. |
+| Praya prifo, po gro pa pranepule. | Frite a carne, com um pouco de azeite. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | O arroz já está cozido, mas a carne ainda está crua. |
 | Nuku pa prafe gi hu ine. | Uma pitada de sal é suficiente. |
 | Proxa gi pruko: emu promu. | A sopa está azeda: precisa de açúcar. |
@@ -966,7 +966,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ikoki | Português |
 |---|---|
 | Pi tuza, daxabi eda pu dixa. | De manhã, o gaúcho vai para o pasto. |
-| Prepibi prusevi, epe duxi. | O vaqueiro ordenha, ao lado do curral. |
+| Predubi prusevi, epe duxi. | O vaqueiro ordenha, ao lado do curral. |
 | Prapabi pripuvi prino atu telu. | O agricultor semeia o milho antes da chuva. |
 | Pripa to gi afimu pi da tonu. | A colheita foi boa neste ano. |
 

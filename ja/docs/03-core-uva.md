@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · [Español](../../es/docs/03-core-uva.md) · 日本語*
 
-_バージョン0.063a_
+_バージョン0.064a_
 
 ## 定義
 
@@ -56,7 +56,7 @@ Iはふつうの単語です。グループ全体の名前か、いちばん典�
 
 ### 水、ほとばしりからしずくまで
 
-| *pila* | *pile* | *pilo* | *polo* | *pilu* |
+| *pila* | *pula* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | 噴き出し | 噴流 | 水 | しずく | しぶき |
 

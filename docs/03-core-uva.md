@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/03-core-uva.md) · [Español](../es/docs/03-core-uva.md) · [日本語](../ja/docs/03-core-uva.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 ## Definition
 
@@ -56,7 +56,7 @@ In two-syllable words the first vowel has a job too. It separates the rows of a 
 
 ### Water, from a gush to a droplet
 
-| *pila* | *pile* | *pilo* | *polo* | *pilu* |
+| *pila* | *pula* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | gush | jet | water | drop | droplet |
 

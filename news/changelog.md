@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.064a (December 2026)
+
+Food, the kitchen and the farm are in order.
+
+- **65 new compounds:** *yodidiso* small farm, *pozaprifo* bacon, *pozakopi* cigarette.
+- **Series you can guess:** leaves end in *dori* (*pasodori* spinach, *pogidori* arugula), and oils in *pule* (*pranepule* olive oil, *vidopule* gasoline).
+- **Easy to remember:** *prafepresi* savory snack, *vulopresa* donut, *promugeba* lollipop.
+- **31 short words and phrases** also changed, such as *poho* potato, *paka* pizza, *pahu* orange (fruit).
+- **Three new families:** *P-H* fruits and vegetables, *P-K* cooking and *P-P* portions.
+- **Translator:** in Portuguese and Spanish, "como" (I eat) is no longer read as "like", nor the fruit "orange" as the color; in Japanese, ordering food, uncles, aunts and ripe fruit come out right.
+
 ## 0.063a (December 2026)
 
 The house, objects, machines and clothes are in order.

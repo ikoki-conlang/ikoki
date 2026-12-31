@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.063a_
+_バージョン0.064a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,13 +46,46 @@ _バージョン0.063a_
 | *aipu* | 強いる | *upia* | 自由に選ばせる |
 | *aipi* | 広める | *ipia* | 検閲する |
 
-## P-P：物質そのもの
+## P-P：物質と一人分
 
 物質と物質。
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *papi* 物質 |  |  |
+| **A** |  |  | *papi* 物質、材料 |  | *papu* 積み重ね |
+| **E** |  |  |  | *pepo* 一切れ |  |
+| **I** | *pipa* 一人前、分量 |  |  |  |  |
+| **U** | *pupa* 一つ、一片 |  |  |  |  |
+
+**もっと長い単語：** *papuvi* 積み重ねる。
+
+## P-H：果物と野菜
+
+物質と話すこと。土から取れて口に入るもの。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paha* マンゴー |  | *pahi* ピーマン、パプリカ |  | *pahu* オレンジ |
+| **E** |  | *pehe* 玉ねぎ |  |  |  |
+| **I** | *piha* くるみ、ナッツ |  |  |  | *pihu* きゅうり |
+| **O** |  | *pohe* ケール |  | *poho* じゃがいも |  |
+| **U** | *puha* かぼちゃ |  | *puhi* ぶどう |  |  |
+
+**もっと長い単語：** *pahara* パパイヤ、*pahiri* オクラ、*pahuri* みかん、*pihara* 栗、*pihari* アーモンド、*piharu* ヘーゼルナッツ、*pihuri* ハヤトウリ、*pohoki* いも類、*pohosi* マッシュポテト、*puharu* ズッキーニ、*puhidi* ぶどう園、*puhisu* レーズン。
+
+## P-K：料理
+
+物質と知識。作って食べるもの。
+
+|  | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paka* ピザ |  |  |  | *paku* クッキー、ビスケット |
+| **E** |  |  |  | *peko* ヨーグルト |  |
+| **I** |  |  | *piki* おやつ、軽食 |  | *piku* 炭酸飲料 |
+| **O** |  |  |  | *poko* チョコレート |  |
+| **U** |  |  | *puki* 調味料、香辛料 |  |  |
+
+**もっと長い単語：** *pukira* ローリエ、*pukiri* 香味野菜、料理用ハーブ、*pukiru* オレガノ、*pukisu* クローブ、*pukivi* 味つけする。
 
 ## P-T：時が残すもの
 
@@ -99,7 +132,7 @@ _バージョン0.063a_
 | **O** |  |  | *pogi* 火 |  |  |
 | **U** | *puga* たき火 | *puge* 炎 |  | *pugo* 炭火、燃えさし | *pugu* 火花 |
 
-**もっと長い単語：** *pogihi* 花火、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
+**もっと長い単語：** *pogidori* ルッコラ、*pogihi* 花火、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -124,7 +157,7 @@ _バージョン0.063a_
 | **E** |  |  |  | *peso* 銅 |  |
 | **O** |  |  |  |  | *posu* 金 |
 
-**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）。
+**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）。
 
 ## P-F：掃除と洗濯
 
@@ -148,11 +181,11 @@ _バージョン0.063a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pana* かたまり（大きな） | *pane* 一つ、一片 | *pani* 破片、かけら | *pano* ほこり、粉 |  |
+| **A** | *pana* かたまり（大きな） |  | *pani* 破片、かけら | *pano* ほこり、粉 |  |
 | **E** |  |  |  | *peno* パンくず |  |
-| **O** | *pona* 大きな山（物の） | *pone* 山積み、盛り | *poni* 積み重ね | *pono* 小さな山（物の） | *ponu* ひとにぎり |
+| **O** |  | *pone* 山積み、盛り |  | *pono* 小さな山（物の） |  |
 
-**もっと長い単語：** *panokena* ふるい、*panokenavi* ふるいにかける、*panopudo* 石こう、*panosi* セメント、*panovavo* はたき、*panovosu* 掃除機、*ponivi* 積み重ねる、*ponuvi* くしゃくしゃにする。
+**もっと長い単語：** *panokena* ふるい、*panokenavi* ふるいにかける、*panopudo* 石こう、*panosi* セメント、*panovavo* はたき、*panovi* 押しつぶす、*panovosu* 掃除機、*ponesa* 大きな山（物の）。
 
 ## P-D：石と土
 
@@ -166,7 +199,7 @@ _バージョン0.063a_
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pedipudo* れんが、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
+**もっと長い単語：** *pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 
@@ -174,13 +207,13 @@ _バージョン0.063a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pala* 氷河 | *pale* 氷山 |  | *palo* ひょう、あられ | *palu* 雪のひとひら |
-| **E** | *pela* 石油 | *pele* ディーゼル油 | *peli* 氷 | *pelo* 灯油 | *pelu* ガソリン |
-| **I** | *pila* 噴き出し、ほとばしり | *pile* 噴流 |  | *pilo* 水 | *pilu* しぶき |
+| **A** | *pala* 氷河 |  |  |  | *palu* 雪のひとひら |
+| **E** |  | *pele* ディーゼル油 | *peli* 氷 | *pelo* 灯油 |  |
+| **I** | *pila* 噴き出し、ほとばしり |  |  | *pilo* 水 | *pilu* しぶき |
 | **O** |  |  |  | *polo* しずく |  |
-| **U** |  | *pule* 油 |  |  |  |
+| **U** | *pula* 噴流 | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*pilevi* すすぐ、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*piloprado* あひる、かも、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulepriko* 油絵の具。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*pelipodu* 氷山、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
 
 ## P-X：勝負での位置
 
@@ -211,7 +244,7 @@ _バージョン0.063a_
 | **O** | *poza* 煙 |  |  |  |  |
 | **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *pozadi* 煙突、*pozasi* ウイスキー、*puzebeha* 気管支炎、*puzegeba* 風船、*puzehoma* 息切れ、*puzeva* 息を切らす、あえぐ。
+**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzegeba* 風船、*puzehoma* 息切れ、*puzeva* 息を切らす、あえぐ。
 
 ## Pのある反対語
 

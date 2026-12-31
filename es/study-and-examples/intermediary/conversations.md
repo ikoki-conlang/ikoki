@@ -122,7 +122,7 @@
 | Vasusi pa da vaho hu asu. | La tapa de esta botella no se abre. |
 | Uku pronosi la profosi iri pi vaka? | ¿Hay mostaza y mayonesa en la heladera? |
 | Iri pronosi, lo hu iri pronesi. | Hay mostaza, pero no hay kétchup. |
-| Proxa emu propuri. | La sopa necesita perejil. |
+| Proxa emu presidori. | La sopa necesita perejil. |
 
 ## Ordenar la casa
 
@@ -132,7 +132,7 @@
 | Le kro pefe. | Entonces usa la escoba. |
 | Emu pefo la vosiprebi. | Necesito una esponja y detergente. |
 | Bazi da pi irtadi. | Echa esto en el basurero. |
-| Te ponivi kahe. | Voy a apilar los libros. |
+| Te papuvi kahe. | Voy a apilar los libros. |
 | Ve ave, mu bisevi pi vuso. | Cuidado, no tropieces con la caja. |
 
 ## En el hotel
@@ -224,12 +224,12 @@
 
 | ikoki | Español |
 |---|---|
-| Oko namenesu duno uni preniri? | ¿Cuánto cuesta la docena de mandarinas? |
-| Duno tra Heali. La pranora gi afimu. | Diez reales. La papaya también está buena. |
-| Mi uno pranora, uni prulora la une pronera. | Quiero una papaya, dos guayabas y tres caquis. |
-| Uku kre propuru lu paluri? | ¿Tienes cilantro o menta? |
+| Oko namenesu duno uni pahuri? | ¿Cuánto cuesta la docena de mandarinas? |
+| Duno tra Heali. La pahara gi afimu. | Diez reales. La papaya también está buena. |
+| Mi uno pahara, uni prulora la une pronera. | Quiero una papaya, dos guayabas y tres caquis. |
+| Uku kre prakedori lu paluri? | ¿Tienes cilantro o menta? |
 | Tizi, ufu iri paluri. | Hoy solo hay menta. |
-| Gi afimu. Uku ubri prune gi apitu? | Está bien. ¿La batata dulce está fresca? |
+| Gi afimu. Uku ubri poho gi apitu? | Está bien. ¿La batata dulce está fresca? |
 
 ## En el dentista
 
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | El topo vive debajo de la tierra. |
 | Prufo pa prufori gi usina. | El huevo de codorniz es pequeño. |
 | Pi eto, prego to pregovi. | Por la noche, un lobo aulló. |
-| Busovido gi alisu pa prinera. | La carretilla está llena de castañas. |
+| Busovido gi alisu pa pihara. | La carretilla está llena de castañas. |
 
 ## En la plaza de juegos
 
@@ -292,7 +292,7 @@
 | Uku mi eda pu izodave lu gumopabe? | ¿Quieres ir al tobogán o al subibaja? |
 | Ba mi gudi! | ¡Quiero el columpio! |
 | Bam gudu to uvi. | Mi yoyó se rompió. |
-| Mu boye. Kre primo. | No llores. Tengo un chupetín. |
+| Mu boye. Kre promugeba. | No llores. Tengo un chupetín. |
 | Abo gimo pidegeba. | Jugamos a las canicas. |
 
 ## Profesiones
@@ -320,12 +320,12 @@
 
 | ikoki | Español |
 |---|---|
-| Mi prifosa po prunesi. | Quiero un bistec con puré. |
+| Mi prifosa po pohosi. | Quiero un bistec con puré. |
 | Pu ba, profisi. | Para mí, la lasaña. |
 | Pu buhi, vesasa pa prenosi. | Para beber, una jarra de limonada. |
 | Prifo gi ve promo. | La carne está jugosa. |
 | Uku kre vusu? | ¿Tienes un palillo de dientes? |
-| Pu prisu, ba mi prime po esisi. | De postre, quiero una dona con cobertura. |
+| Pu prisu, ba mi vulopresa po esisi. | De postre, quiero una dona con cobertura. |
 
 ## En el gimnasio
 

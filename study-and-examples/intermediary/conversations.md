@@ -122,7 +122,7 @@
 | Vasusi pa da vaho hu asu. | The lid of this bottle does not open. |
 | Uku pronosi la profosi iri pi vaka? | Is there mustard and mayonnaise in the fridge? |
 | Iri pronosi, lo hu iri pronesi. | There is mustard, but there is no ketchup. |
-| Proxa emu propuri. | The soup needs parsley. |
+| Proxa emu presidori. | The soup needs parsley. |
 
 ## Cleaning the house
 
@@ -132,7 +132,7 @@
 | Le kro pefe. | Then use the broom. |
 | Emu pefo la vosiprebi. | I need a sponge and dish soap. |
 | Bazi da pi irtadi. | Throw this in the trash can. |
-| Te ponivi kahe. | I am going to stack the books. |
+| Te papuvi kahe. | I am going to stack the books. |
 | Ve ave, mu bisevi pi vuso. | Careful, do not trip on the box. |
 
 ## At the hotel
@@ -224,12 +224,12 @@
 
 | Ikoki | English |
 |---|---|
-| Oko namenesu duno uni preniri? | How much is a dozen tangerines? |
-| Duno tra Heali. La pranora gi afimu. | Ten reais. The papaya is also good. |
-| Mi uno pranora, uni prulora la une pronera. | I want a papaya, two guavas and three persimmons. |
-| Uku kre propuru lu paluri? | Do you have cilantro or mint? |
+| Oko namenesu duno uni pahuri? | How much is a dozen tangerines? |
+| Duno tra Heali. La pahara gi afimu. | Ten reais. The papaya is also good. |
+| Mi uno pahara, uni prulora la une pronera. | I want a papaya, two guavas and three persimmons. |
+| Uku kre prakedori lu paluri? | Do you have cilantro or mint? |
 | Tizi, ufu iri paluri. | Today there is only mint. |
-| Gi afimu. Uku ubri prune gi apitu? | All right. Is the sweet potato fresh? |
+| Gi afimu. Uku ubri poho gi apitu? | All right. Is the sweet potato fresh? |
 
 ## At the dentist
 
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | The mole lives under the ground. |
 | Prufo pa prufori gi usina. | The quail egg is small. |
 | Pi eto, prego to pregovi. | At night, a wolf howled. |
-| Busovido gi alisu pa prinera. | The wheelbarrow is full of chestnuts. |
+| Busovido gi alisu pa pihara. | The wheelbarrow is full of chestnuts. |
 
 ## At the playground
 
@@ -292,7 +292,7 @@
 | Uku mi eda pu izodave lu gumopabe? | Do you want to go on the slide or the seesaw? |
 | Ba mi gudi! | I want the swing! |
 | Bam gudu to uvi. | My yo-yo broke. |
-| Mu boye. Kre primo. | Do not cry. I have a lollipop. |
+| Mu boye. Kre promugeba. | Do not cry. I have a lollipop. |
 | Abo gimo pidegeba. | We play marbles. |
 
 ## Jobs
@@ -320,12 +320,12 @@
 
 | Ikoki | English |
 |---|---|
-| Mi prifosa po prunesi. | I want a steak with mashed potatoes. |
+| Mi prifosa po pohosi. | I want a steak with mashed potatoes. |
 | Pu ba, profisi. | For me, the lasagna. |
 | Pu buhi, vesasa pa prenosi. | To drink, a pitcher of lemonade. |
 | Prifo gi ve promo. | The meat is juicy. |
 | Uku kre vusu? | Do you have a toothpick? |
-| Pu prisu, ba mi prime po esisi. | For dessert, I want a donut with frosting. |
+| Pu prisu, ba mi vulopresa po esisi. | For dessert, I want a donut with frosting. |
 
 ## At the gym
 

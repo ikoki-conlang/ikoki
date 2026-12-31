@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.063a_
+_バージョン0.064a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ _バージョン0.063a_
 | **O** | *bota* 女の子 |  | *boti* 女の人 | *boto* 男の子 | *botu* 子ども |
 | **U** |  | *bute* 男の人 | *buti* 赤ちゃん | *buto* 赤ちゃん（男の子） |  |
 
-**もっと長い単語：** *betaduse* ゆりかご、ベビーベッド、*betapema* おしゃぶり、*betaplavebi* ベビーシッター、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法、*bitobamokahe* 民法典、*bitonuso* 社会、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*buteprulo* 精液。
+**もっと長い単語：** *betaduse* ゆりかご、ベビーベッド、*betapema* おしゃぶり、*betaplavebi* ベビーシッター、*betari* コウノトリ、*betasi* おむつ、*betavido* ベビーカー、*bitobamo* 民法、*bitobamokahe* 民法典、*bitonuso* 社会、*bitosi* 像、彫像、*botiberi* 婦人科医、*botikime* フェミニズム、*botiri* 人魚、*botuberi* 小児科医、*botuboru* はしか、*botudako* 幼稚園、*botuname* 養育費、*botuprile* 苗、*buteprulo* 精液。
 
 ## B-K：病気と診断
 
@@ -156,7 +156,7 @@ _バージョン0.063a_
 | **O** | *bosa* 頭 |  | *bosi* 目 |  |  |
 | **U** |  |  |  | *buso* 手 |  |
 
-**もっと長い単語：** *basadi* 股のつけ根、*baseplasu* あくびをする、*baseplirfa* 吸う、*baseprado* オオハシ、*basisi* ひざ当て、*basivi* 這う、はいはいする、*besugube* 体操競技、*besunesura* 肥満、*besuplizo* 寄りかかる、*besupogi* 代謝、*besusa* 皮、革、*besusi* 人工装具、*besusike* CT検査、*besutelu* シャワー（器具）、*besuvoni* タオル、*biseboxu* 足の指、*bisedi* 足あと、*bisedosu* 足の裏、*bisegoma* バレエ、*bisehi* 足音、*biseprotu* ムカデ、*bisesase* 横断歩道、*bisesi* ペダル、*bisevi* つまずく、*bisevodu* キックボード、*bosabeha* 片頭痛、*bosatoli* 脳卒中、*bosavi* うなずく、*bosavibe* フード、*bosaxivo* めまい、*bosibeha* 結膜炎、*bosiberi* 眼科医、*bosibi* 観察者、見物人、*bosihi* ウインクする、ウインク、*bosiri* パンダ、*bosisipe* 瞳孔、*bosiva* じっと見つめる、*bosivi* 目を向ける、眺める、*bosivu* のぞく、こっそり見る、*busopide* 虫眼鏡、*busoplirgi* こする、*busosi* ラケット、*busoso* 拍手する、拍手、*busosuko* タッチパネル、*busovi* 握手する、握手、*busovido* 手押し車。
+**もっと長い単語：** *basadi* 股のつけ根、*baseplasu* あくびをする、*baseplirfa* 吸う、*baseprado* オオハシ、*basisi* ひざ当て、*basivi* 這う、はいはいする、*besugube* 体操競技、*besunesura* 肥満、*besuplizo* 寄りかかる、*besupogi* 代謝、*besusa* 皮、革、*besusi* 人工装具、*besusike* CT検査、*besutelu* シャワー（器具）、*besuvoni* タオル、*biseboxu* 足の指、*bisedi* 足あと、*bisedosu* 足の裏、*bisegoma* バレエ、*bisehi* 足音、*biseprotu* ムカデ、*bisesase* 横断歩道、*bisesi* ペダル、*bisevi* つまずく、*bisevodu* キックボード、*bosabeha* 片頭痛、*bosatoli* 脳卒中、*bosavi* うなずく、*bosavibe* フード、*bosaxivo* めまい、*bosibeha* 結膜炎、*bosiberi* 眼科医、*bosibi* 観察者、見物人、*bosihi* ウインクする、ウインク、*bosiri* パンダ、*bosisipe* 瞳孔、*bosiva* じっと見つめる、*bosivi* 目を向ける、眺める、*bosivu* のぞく、こっそり見る、*busonesu* ひとにぎり、*busonesuvi* くしゃくしゃにする、*busopide* 虫眼鏡、*busoplirgi* こする、*busosi* ラケット、*busoso* 拍手する、拍手、*busosuko* タッチパネル、*busovi* 握手する、握手、*busovido* 手押し車。
 
 ## B-F：顔と背中側
 
@@ -224,7 +224,7 @@ _バージョン0.063a_
 | **O** | *bola* 家族 | *bole* 継娘 | *boli* 息子 | *bolo* 孫息子 | *bolu* 継息子 |
 | **U** | *bula* 孫娘 | *bule* ひ孫（女の子） | *buli* 孫 | *bulo* 兄、弟 | *bulu* ひ孫（男の子） |
 
-**もっと長い単語：** *bolabamo* 家族法、*bolidabe* 植民地、*bolidabevi* 植民地にする、*bulofi* 双子（の一人）。
+**もっと長い単語：** *bolabamo* 家族法、*bolidabe* 植民地、*bolidabevi* 植民地にする、*boliprile* つぼみ、芽、*boliprilevi* 芽を出す、*bulofi* 双子（の一人）。
 
 ## B-X：体の毛と髪
 
@@ -252,7 +252,7 @@ _バージョン0.063a_
 | **O** |  | *boye* 泣く | *boyi* 筋肉 | *boyo* 汗をかく |  |
 | **U** | *buya* 脂肪 | *buye* 皮膚 |  |  | *buyu* よだれを垂らす |
 
-**もっと長い単語：** *bayavi* 涙ぐむ、*bayobeha* 関節炎、*bayoberi* 整形外科医、*bayopluvi* 骨を折る、*bayosike* レントゲン、*bayotoli* 骨折、*bayuvi* つばを吐く、*beyabeha* 貧血、*beyadave* 動脈、*beyadevi* 血管、*beyanesu* 血圧、*beyanesura* 高血圧、*beyaplisa* 出血する、*beyaproda* ヒル（動物）、*beyapule* コレステロール、*beyaru* だに、*beyasi* 生理用ナプキン、*beyati* 月経、生理、*beyavolu* 毛細血管、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*biyoberi* 神経内科医、*boyibera* 理学療法、*boyitoli* 筋肉のけいれん、*buyeberi* 皮膚科医、*buyebeya* あざ、*buyeboru* 水ぼうそう、*buyebure* 化粧品、*buyegeba* 腫れ、*buyegebavi* 腫れる、*buyepilo* 汗、*buyepilosi* デオドラント、*buyepogi* かゆみ、*buyesa* 水ぶくれ、*buyesase* 傷あと、*buyeseki* 入れ墨、タトゥー、*buyesi* 皮膚のたこ、*buyesu* いぼ、*buyevibe* 下着、*buyevobi* ショーツ（女性用下着）、*buyevolu* 縫合、*buyevoluvi* 傷を縫う。
+**もっと長い単語：** *bayavi* 涙ぐむ、*bayobeha* 関節炎、*bayoberi* 整形外科医、*bayopluvi* 骨を折る、*bayosike* レントゲン、*bayotoli* 骨折、*bayuvi* つばを吐く、*beyabeha* 貧血、*beyadave* 動脈、*beyadevi* 血管、*beyanesu* 血圧、*beyanesura* 高血圧、*beyaplisa* 出血する、*beyaproda* ヒル（動物）、*beyapule* コレステロール、*beyaru* だに、*beyasi* 生理用ナプキン、*beyati* 月経、生理、*beyavolu* 毛細血管、*beyesa* 静脈瘤、*biyaki* 哺乳類、*biyasi* 哺乳瓶、*biyavi* 授乳する、*biyoberi* 神経内科医、*boyibera* 理学療法、*boyitoli* 筋肉のけいれん、*buyeberi* 皮膚科医、*buyebeya* あざ、*buyeboru* 水ぼうそう、*buyebure* 化粧品、*buyegeba* 腫れ、*buyegebavi* 腫れる、*buyepilo* 汗、*buyepilosi* デオドラント、*buyepogi* かゆみ、*buyesa* 水ぶくれ、*buyesase* 傷あと、*buyeseki* 入れ墨、タトゥー、*buyesi* 皮膚のたこ、*buyesu* いぼ、*buyevi* 皮をむく、*buyevibe* 下着、*buyevobi* ショーツ（女性用下着）、*buyevolu* 縫合、*buyevoluvi* 傷を縫う。
 
 ## B-Z：空と水の中の動き
 

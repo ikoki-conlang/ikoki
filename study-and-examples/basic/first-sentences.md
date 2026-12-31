@@ -274,7 +274,7 @@ Cover the English column and read. Every sentence uses common words.
 | Da gi bam boli. | This is my son. |
 | Vofi pri ogi. | The passenger is waiting. |
 | Vofi to ika vadevile. | The passenger forgot the suitcase. |
-| Vido gi pe pelu. | The car is out of gas. |
+| Vido gi pe vidopule. | The car is out of gas. |
 | Sekikuho gi safi. | The traffic light is red. |
 | Ope xe pi debo. | Turn right at the corner. |
 | Ado devi gi oviso. | The next street is closed. |

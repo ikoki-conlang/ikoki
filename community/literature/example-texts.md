@@ -283,7 +283,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Da gi bam boli. | This is my son. | Este é meu filho. |
 | Vofi pri ogi. | The passenger is waiting. | O passageiro está esperando. |
 | Vofi to ika vadevile. | The passenger forgot the suitcase. | O passageiro esqueceu a mala. |
-| Vido gi pe pelu. | The car is out of gas. | O carro está sem gasolina. |
+| Vido gi pe vidopule. | The car is out of gas. | O carro está sem gasolina. |
 | Sekikuho gi safi. | The traffic light is red. | O semáforo está vermelho. |
 | Ope xe pi debo. | Turn right at the corner. | Vire à direita na esquina. |
 | Ado devi gi oviso. | The next street is closed. | A próxima rua está fechada. |
@@ -520,7 +520,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Mibe pa debi to aiha kisovi presi, pilo la bure. | The state government promised to send food, water and medicine. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibe pu dege. | Anyone who wants to help can take clothes to the gymnasium. | Quem quiser ajudar pode levar roupas ao ginásio. |
 | Taka gi fe telu pi tanosodi. | The forecast is for more rain over the weekend. | A previsão é de mais chuva para o fim de semana. |
-| Nema pa pelu ahimu te ize pi ado tune. | The price of gasoline should go up next month. | O preço da gasolina deve subir no mês que vem. |
+| Nema pa vidopule ahimu te ize pi ado tune. | The price of gasoline should go up next month. | O preço da gasolina deve subir no mês que vem. |
 | Kiyu to aiku zido afa pedi. | Scientists discovered a planet similar to Earth. | Cientistas descobriram um planeta parecido com a Terra. |
 | No atrikopi to imi atrigemi. | The election was decided by a few votes. | A eleição foi decidida por poucos votos. |
 | Vume pa Brasili to ifu gime, uni pu uno. | The Brazilian team won the game, two to one. | O time brasileiro venceu o jogo, dois a um. |
@@ -549,7 +549,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Pu ake uku di gi odino, aisu sodivavo pi dali pa presa. | To know if it is ready, stick a fork in the middle of the cake. | Para saber se está pronto, enfie um garfo no meio do bolo. |
 | Li sodivavo isa uyila, presa gi odino. | If the fork comes out dry, the cake is ready. | Se o garfo sair seco, o bolo está pronto. |
 | Imo ure atu uso. | Let it cool before cutting. | Deixe esfriar antes de cortar. |
-| Ga pilo prame po gro pruse, la bozo ze. | Melt the chocolate with a little milk, and pour it on top. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
+| Ga pilo poko po gro pruse, la bozo ze. | Melt the chocolate with a little milk, and pour it on top. | Derreta o chocolate com um pouco de leite, e derrame em cima. |
 
 ## At work · Pi Vimo
 
@@ -938,8 +938,8 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Aise prane, la vasopluvi pruno. | Wash the fruit, and chop the onion. | Lave as frutas, e pique a cebola. |
-| Praya prifo, po gro pa pronusi. | Fry the meat, with a little olive oil. | Frite a carne, com um pouco de azeite. |
+| Aise prane, la vasopluvi pehe. | Wash the fruit, and chop the onion. | Lave as frutas, e pique a cebola. |
+| Praya prifo, po gro pa pranepule. | Fry the meat, with a little olive oil. | Frite a carne, com um pouco de azeite. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | The rice is already cooked, but the meat is still raw. | O arroz já está cozido, mas a carne ainda está crua. |
 | Nuku pa prafe gi hu ine. | A pinch of salt is enough. | Uma pitada de sal é suficiente. |
 | Proxa gi pruko: emu promu. | The soup is sour: it needs sugar. | A sopa está azeda: precisa de açúcar. |
@@ -966,7 +966,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Pi tone, daxabi eda pu dixa. | In the morning, the gaucho goes to the pasture. | De manhã, o gaúcho vai para o pasto. |
-| Prepibi prusevi, epe duxi. | The cowboy milks, beside the corral. | O vaqueiro ordenha, ao lado do curral. |
+| Predubi prusevi, epe duxi. | The cowboy milks, beside the corral. | O vaqueiro ordenha, ao lado do curral. |
 | Prapabi pripuvi prino atu telu. | The farmer sows the corn before the rain. | O agricultor semeia o milho antes da chuva. |
 | Pripa to gi afimu pi da tonu. | The harvest was good this year. | A colheita foi boa neste ano. |
 

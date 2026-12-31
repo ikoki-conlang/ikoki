@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.063a_
+_Versão 0.064a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -69,7 +69,7 @@ Quantidade e conhecimento.
 | **E** | *neka* máximo |  | *neki* média |  | *neku* mínimo |
 | **I** |  |  | *niki* cálculo |  |  |
 | **O** | *noka* milhar | *noke* centena | *noki* número | *noko* dezena | *noku* algarismo |
-| **U** |  | *nuke* porção |  | *nuko* fatia | *nuku* pitada |
+| **U** |  |  |  |  | *nuku* pitada |
 
 **Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador.
 

@@ -548,10 +548,10 @@
 | usovi | 破る、引き裂く |
 | gevovi | 機能する、動く（機械が） |
 | veyuvi | 鍵をかける |
-| ponuvi | くしゃくしゃにする |
+| busonesuvi | くしゃくしゃにする |
 | asu po veyu | 鍵を開ける |
 | ofridivi | 結び目を作る |
-| pilevi | すすぐ |
+| pulavi | すすぐ |
 | opevu | 巻く |
 | busoso | 拍手する、拍手 |
 | hona | 宣言する |
@@ -1698,7 +1698,7 @@
 | profo | 生クリーム |
 | profisu | クリームチーズ |
 | pradi | 乳製品 |
-| profu | ヨーグルト |
+| peko | ヨーグルト |
 | prusetoda | ホイップクリーム |
 | ubri pruse | 練乳 |
 
@@ -1953,7 +1953,7 @@
 
 | 単語 | 日本語 |
 |---|---|
-| proya | 焼きすぎの、煮すぎの |
+| proke | 焼きすぎの、煮すぎの |
 | proye | よく火の通った |
 | proyo | 生焼けの |
 | pruyu | クリーミーな |
@@ -2351,18 +2351,18 @@
 | emu amazu | 甘えんぼうの、愛情に飢えた |
 | so ye | オフサイド |
 | prene dire | りんごの木 |
-| preni dire | オレンジの木 |
+| pahu dire | オレンジの木 |
 | prina dire | バナナの木 |
 | preno dire | レモンの木 |
 | preneri dire | 洋なしの木 |
-| prenu dire | ぶどうの木 |
+| puhi dire | ぶどうの木 |
 | proliri dire | いちじくの木 |
 | praneru dire | 桜の木（さくらんぼの） |
 | pranuru dire | プラムの木 |
 | pudoprane dire | ココやし |
-| prine dire | くるみの木 |
+| piha dire | くるみの木 |
 | proferi dire | アボカドの木 |
-| pronu dire | オリーブの木 |
+| puleprane dire | オリーブの木 |
 | vo prude | 群れ（魚の） |
 | vo preta | 群れ（虫の） |
 | vo prego | 群れ（犬・おおかみの） |
@@ -2527,9 +2527,9 @@
 | prisa | ごちそう、宴会 |
 | prane | 果物 |
 | presi | 食べ物 |
-| prise | おやつ、軽食 |
+| piki | おやつ、軽食 |
 | prisu | デザート |
-| prosa | 煮込み |
+| prifoproxa | 煮込み |
 | prose | サラダ |
 | proxa | スープ |
 | proso | ソース |
@@ -2543,11 +2543,11 @@
 | prida | バーベキュー |
 | prefe | ソーセージ |
 | prefo | ハム |
-| prefu | ベーコン |
+| pozaprifo | ベーコン |
 | prifi | 麺、マカロニ |
 | presivi | 食べさせる、養う |
 | prufa | パイ |
-| prufe | プリン |
+| prusepresa | プリン |
 | prufi | レシピ |
 | preko | ジャム |
 | prufu | シロップ |
@@ -2564,13 +2564,13 @@
 | presasu | パンケーキ |
 | prifosa | ステーキ |
 | prifosu | ミートボール |
-| prunesi | マッシュポテト |
+| pohosi | マッシュポテト |
 | prufosi | オムレツ |
 | profisi | ラザニア |
 | prifisu | ニョッキ |
 | apusi | 詰め物、具 |
 | esisi | トッピング |
-| prosu | だし、ブイヨン |
+| piloproxa | だし、ブイヨン |
 
 ## 外国の名前
 
@@ -3001,55 +3001,55 @@
 | 単語 | 日本語 |
 |---|---|
 | pranera | すいか |
-| prano | マンゴー |
+| paha | マンゴー |
 | prene | りんご |
 | pranuru | プラム、すもも |
 | praneru | さくらんぼ |
 | prina | バナナ |
 | preneri | 洋なし |
-| preni | オレンジ |
+| pahu | オレンジ |
 | preno | レモン、ライム |
-| prenu | ぶどう |
+| puhi | ぶどう |
 | pudoprane | ココナッツ |
-| prine | くるみ、ナッツ |
+| piha | くるみ、ナッツ |
 | prini | 穀物、粒 |
 | prino | とうもろこし |
 | prena | 小麦 |
-| prona | かぼちゃ |
+| puha | かぼちゃ |
 | prone | トマト |
-| proni | 葉物野菜 |
+| doripresi | 葉物野菜 |
 | prono | とうがらし、こしょう |
-| pronu | オリーブ |
+| puleprane | オリーブ |
 | pruna | キャッサバ |
-| prune | じゃがいも |
+| poho | じゃがいも |
 | pruni | にんじん |
-| pruno | 玉ねぎ |
+| pehe | 玉ねぎ |
 | prunu | にんにく |
-| pronusi | オリーブオイル |
-| pronaru | ズッキーニ |
+| pranepule | オリーブオイル |
+| puharu | ズッキーニ |
 | prinu | オート麦 |
 | priniro | 大麦 |
 | prinosu | ポップコーン |
 | pranu | 桃 |
 | baxiri | キウイ |
 | praneri | メロン |
-| prineri | アーモンド |
-| prineru | ヘーゼルナッツ |
-| prinera | 栗 |
+| pihari | アーモンド |
+| piharu | ヘーゼルナッツ |
+| pihara | 栗 |
 | seferi | ピスタチオ |
-| prenusu | レーズン |
+| puhisu | レーズン |
 | prulora | グアバ |
 | pruloru | ラズベリー |
 | praloru | ブラックベリー |
 | sofiru | ブルーベリー |
-| pranora | パパイヤ |
+| pahara | パパイヤ |
 | pudopraneri | カシューナッツ |
-| preniri | みかん |
+| pahuri | みかん |
 | veliri | ざくろ |
 | pronera | 柿 |
 | prifaru | えんどう豆 |
 | prifara | ひよこ豆 |
-| ubri prune | さつまいも |
+| ubri poho | さつまいも |
 | proliri | いちじく |
 | proferi | アボカド |
 | prulori | いちご |
@@ -3352,47 +3352,47 @@
 | prodavi | 飼育する |
 | daxa | 農場 |
 | daxi | 農地 |
-| daxo | 小さな農場 |
+| yodidiso | 小さな農場 |
 | daxu | 畑 |
 | dixa | 牧場 |
 | duxi | 柵（家畜の囲い） |
-| dixo | 豚小屋 |
+| pribodiso | 豚小屋 |
 | dixu | 鶏小屋 |
-| doxa | サイロ |
+| prinodefu | サイロ |
 | doxe | 納屋 |
 | daxabi | ガウチョ（南米の牧童） |
-| daxe | 大農園 |
+| duxu | 大農園 |
 | dixi | 馬小屋 |
 | pranedi | 果樹園 |
-| prenudi | ぶどう園 |
+| puhidi | ぶどう園 |
 
 ## 材料（料理）
 
 | 単語 | 日本語 |
 |---|---|
 | prafe | 塩 |
-| prafosu | クローブ |
+| pukisu | クローブ |
 | prafa | 小麦粉、粉 |
 | prafi | 材料（料理の） |
-| prafo | 調味料、香辛料 |
+| puki | 調味料、香辛料 |
 | prafu | イースト、ベーキングパウダー |
 | pridavi | 網焼きにする |
-| prafori | 香味野菜、料理用ハーブ |
+| pukiri | 香味野菜、料理用ハーブ |
 | ufiasi | 保存料 |
 | prosisi | 酢 |
 | profosi | マヨネーズ |
 | pronesi | ケチャップ |
 | pronosi | マスタード、からし |
-| praforu | オレガノ |
-| prafora | ローリエ |
+| pukiru | オレガノ |
+| pukira | ローリエ |
 | safari | サフラン |
 | paluri | ミント |
-| propuru | コリアンダー、パクチー |
+| prakedori | コリアンダー、パクチー |
 | prenari | クミン |
 | alimuri | タイム（ハーブ） |
 | erimori | ローズマリー |
 | prukari | しょうが |
-| propuri | パセリ |
+| presidori | パセリ |
 | buvuri | バジル |
 
 ## 心の動作
@@ -3667,16 +3667,16 @@
 |---|---|
 | praya | 揚げる、炒める |
 | pruyi | オーブンで焼く |
-| prayo | 蒸す |
+| pilopozavi | 蒸す |
 | prayu | 軽く温める |
-| preya | 押しつぶす |
+| panovi | 押しつぶす |
 | preye | すりおろす |
 | vasopluvi | 刻む |
 | preyo | 薄切りにする |
-| preyu | 皮をむく |
+| buyevi | 皮をむく |
 | priya | 生地を泡立てる |
 | priyi | かき混ぜる |
-| priyo | 味つけする |
+| pukivi | 味つけする |
 | priyu | ふりかける |
 | prayi | 料理する、煮る |
 | prukivi | 味わう、味見する |
@@ -3691,13 +3691,13 @@
 | 単語 | 日本語 |
 |---|---|
 | prapa | 農業 |
-| prape | 牧畜 |
+| prodavimo | 牧畜 |
 | prapi | 栽培 |
-| prapo | 漁業、釣り |
+| prudevimo | 漁業、釣り |
 | prapu | 狩り |
-| prepa | 雄牛 |
+| predubute | 雄牛 |
 | prepe | 去勢牛 |
-| prepi | 牛の群れ |
+| predunuso | 牛の群れ |
 | prepo | 子牛 |
 | pripi | 収穫量、作物 |
 | prapivi | 栽培する |
@@ -3705,16 +3705,16 @@
 | pripu | 種まき |
 | pripuvi | 種をまく |
 | prapabi | 農業をする人、耕作者 |
-| prepibi | カウボーイ、牛追い |
+| predubi | カウボーイ、牛追い |
 | pripasa | コンバイン（収穫機） |
-| prepisi | 牛ふん、堆肥 |
+| predupetu | 牛ふん、堆肥 |
 | prapiru | 害虫（作物の） |
 | predo | やぎ |
 | prapibi | 農民、小作農 |
 | ganuvi | 肥料をやる |
 | ganusi | 肥料 |
 | ganuva | 耕す |
-| prapovi | 釣りをする、魚をとる |
+| prudevi | 釣りをする、魚をとる |
 
 ## 景色
 
@@ -3820,7 +3820,7 @@
 | prolipedivi | 庭いじりをする、園芸 |
 | gemida | 遊園地 |
 | izuzusa | ジェットコースター |
-| praposi | 釣り針 |
+| prudesi | 釣り針 |
 | guda | メリーゴーラウンド |
 | gemixivo | 観覧車 |
 | asikopidi | 切符売り場 |
@@ -3928,7 +3928,7 @@
 | disoprodaki | 軟体動物 |
 | pruguki | 甲殻類 |
 | prenoki | かんきつ類 |
-| pruneki | いも類 |
+| pohoki | いも類 |
 | praliki | 針葉樹 |
 | zareva | 光合成 |
 
@@ -4036,7 +4036,7 @@
 | prese | 夕食 |
 | prisi | 食事 |
 | preso | 朝食 |
-| presu | おつまみ、間食 |
+| prusa | おつまみ、間食 |
 | prisivi | 食事をする |
 | presevi | 夕食をとる |
 | prasavi | 昼食をとる |
@@ -7045,15 +7045,15 @@
 | 単語 | 日本語 |
 |---|---|
 | pana | かたまり（大きな） |
-| pane | 一つ、一片 |
+| pupa | 一つ、一片 |
 | pani | 破片、かけら |
 | peno | パンくず |
 | pano | ほこり、粉 |
-| pona | 大きな山（物の） |
+| ponesa | 大きな山（物の） |
 | pone | 山積み、盛り |
-| poni | 積み重ね |
+| papu | 積み重ね |
 | pono | 小さな山（物の） |
-| ponu | ひとにぎり |
+| busonesu | ひとにぎり |
 
 ## 場所
 
@@ -7086,13 +7086,13 @@
 | 単語 | 日本語 |
 |---|---|
 | prula | ジャングル |
-| prale | やしの木 |
+| yoludire | やしの木 |
 | prali | 松の木 |
 | prolisa | 花束 |
 | prele | ばら |
 | proli | 花 |
 | prolisi | 花びら |
-| prilo | つぼみ、芽 |
+| boliprile | つぼみ、芽 |
 | pralu | やぶ、低木 |
 | izeri | つる植物 |
 | prile | 植物 |
@@ -7107,11 +7107,11 @@
 | prulo | 種（植物の） |
 | priledi | 温室 |
 | pudori | こけ |
-| dera | ハーブ、薬草 |
-| deri | 苗 |
+| pridi | ハーブ、薬草 |
+| botuprile | 苗 |
 | prila | 木の幹 |
 | preluso | わら |
-| prilovi | 芽を出す |
+| boliprilevi | 芽を出す |
 | prana | パイナップル |
 | preluvi | 草取りをする |
 | prolivi | 花が咲く |
@@ -7175,8 +7175,8 @@
 
 | 単語 | 日本語 |
 |---|---|
-| nuke | 一人前、分量 |
-| nuko | 一切れ |
+| pipa | 一人前、分量 |
+| pepo | 一切れ |
 | nuku | ひとつまみ |
 | viseru pa prusu | 小さじ、ティースプーン |
 | viseru pa proxa | 大さじ、スープスプーン |
@@ -8775,29 +8775,29 @@
 | 単語 | 日本語 |
 |---|---|
 | prama | はちみつ |
-| prame | チョコレート |
+| poko | チョコレート |
 | prami | お菓子、ごちそう |
-| praso | クッキー、ビスケット |
+| paku | クッキー、ビスケット |
 | pramu | あめ |
-| prema | ピザ |
+| paka | ピザ |
 | preme | サンドイッチ |
-| premi | 塩味の軽食 |
+| prafepresi | 塩味の軽食 |
 | premo | フライドポテト |
-| premu | ピーナッツ |
-| proma | カシャッサ（ブラジルの蒸留酒） |
+| pediprulo | ピーナッツ |
+| promuprosi | カシャッサ（ブラジルの蒸留酒） |
 | prome | ビール |
-| promi | 炭酸飲料 |
+| piku | 炭酸飲料 |
 | promo | ジュース |
 | pruma | 麻薬 |
-| prume | アルコール、酒 |
+| pogipilo | アルコール、酒 |
 | prumi | 依存、悪い癖 |
-| prumo | たばこ |
-| prumovi | たばこを吸う |
+| pozakopi | たばこ |
+| pozavi | たばこを吸う |
 | premesa | ハンバーガー |
 | primu | ガム |
-| prime | ドーナツ |
-| primo | 棒つきキャンディー |
-| promasi | ラム酒 |
+| vulopresa | ドーナツ |
+| promugeba | 棒つきキャンディー |
+| vodiprosi | ラム酒 |
 | pozasi | ウイスキー |
 | utidasi | ウォッカ |
 | opesosi | シャンパン |
@@ -8856,23 +8856,23 @@
 | 単語 | 日本語 |
 |---|---|
 | prupi | 野菜、豆類 |
-| propa | ケール |
+| pohe | ケール |
 | prope | キャベツ |
 | propo | レタス |
-| propu | ルッコラ |
+| pogidori | ルッコラ |
 | prupa | なす |
-| prupe | ピーマン、パプリカ |
-| prupo | きゅうり |
+| pahi | ピーマン、パプリカ |
+| pihu | きゅうり |
 | prupu | ビーツ |
-| propi | ほうれん草 |
+| pasodori | ほうれん草 |
 | properi | ブロッコリー |
 | propori | セロリ |
-| prilori | アスパラガス |
+| xevaprile | アスパラガス |
 | prolari | かぶ |
 | prolaru | ラディッシュ |
 | prolira | アーティチョーク |
-| pruperi | オクラ |
-| prupori | ハヤトウリ |
+| pahiri | オクラ |
+| pihuri | ハヤトウリ |
 
 ## 目に見えるしるし
 
@@ -8963,14 +8963,14 @@
 | pilo | 水 |
 | peli | 氷 |
 | pule | 油 |
-| pelu | ガソリン |
+| vidopule | ガソリン |
 | pele | ディーゼル油 |
-| pela | 石油 |
-| palo | ひょう、あられ |
+| pedipule | 石油 |
+| peligeba | ひょう、あられ |
 | pala | 氷河 |
-| pale | 氷山 |
+| pelipodu | 氷山 |
 | pila | 噴き出し、ほとばしり |
-| pile | 噴流 |
+| pula | 噴流 |
 | polo | しずく |
 | pilu | しぶき |
 | pelo | 灯油 |
@@ -9216,7 +9216,7 @@
 | egivimo | 練習、実践 |
 | yapisi | 行列 |
 | yapivi | 並ぶ、列を作る |
-| ponivi | 積み重ねる |
+| papuvi | 積み重ねる |
 | kopivi | 包む |
 | pivavi | のりで貼る |
 | vovavi | 金づちで打つ |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ Depth and place.
 | **O** | *yoda* canyon |  | *yodi* field, meadow |  | *yodu* cliff, ravine |
 | **U** | *yuda* crater |  | *yudi* cave | *yudo* hole | *yudu* abyss |
 
-**Longer words:** *yudodi* burrow, *yudodu* rift, *yudovi* to pierce, *yudovoni* lace.
+**Longer words:** *yodidiso* small farm, *yudodi* burrow, *yudodu* rift, *yudovi* to pierce, *yudovoni* lace.
 
 ## Y-L: Waters and coast
 
@@ -101,7 +101,7 @@ Depth and links.
 | **O** | *yola* river mouth |  | *yoli* course of a river | *yolo* brook, creek | *yolu* beach |
 | **U** |  | *yule* wave (of the sea) | *yuli* coast, shore |  |  |
 
-**Longer words:** *yeliri* seaweed, *yoluvibe* bikini, *yuleva* tsunami, *yulevosu* microwave.
+**Longer words:** *yeliri* seaweed, *yoludire* palm tree, *yoluvibe* bikini, *yuleva* tsunami, *yulevosu* microwave.
 
 ## Opposites with Y
 

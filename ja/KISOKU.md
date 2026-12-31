@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.063a。パブリックドメイン（CC0）。
+バージョン0.064a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -471,9 +471,12 @@
 - **P-D**、石と土、物質＋場所。地面。A：*pada* 土くれ、*pade* 大岩、*pado* 砂利。E：*peda* 泥、*pede* 粘土、*pedi* 土、*pedu* ぬかるみ。I：*pide* ガラス。O：*podu* 山。U：*pudo* 石。
 - **P-F**、掃除と洗濯、物質＋比較。A：*pafa* 洗濯機、*pafi* 粉せっけん、*pafu* 柔軟剤。E：*pefe* ほうき、*pefo* スポンジ。I：*pifa* ずぶぬれにする、*pife* ぬらす、*pifi* 湿らせる、*pifo* 乾かす、*pifu* からからに乾かす。O：*pofe* モップ、*pofo* ふきん。U：*pufi* 乾燥機。
 - **P-G**、火、物質＋リズム。O：*pogi* 火。U：*puga* たき火、*puge* 炎、*pugo* 炭火、*pugu* 火花。
-- **P-L**、水・油・氷、物質＋つながり。流れるもの。A：*pala* 氷河、*pale* 氷山、*palo* ひょう、*palu* 雪のひとひら。E：*pela* 石油、*pele* ディーゼル油、*peli* 氷、*pelo* 灯油、*pelu* ガソリン。I：*pila* 噴き出し、*pile* 噴流、*pilo* 水、*pilu* しぶき。O：*polo* しずく。U：*pule* 油。
+- **P-H**、果物と野菜、物質＋話すこと。土から取れて口に入るもの。A：*paha* マンゴー、*pahi* ピーマン、*pahu* オレンジ。E：*pehe* 玉ねぎ。I：*piha* くるみ、*pihu* きゅうり。O：*pohe* ケール、*poho* じゃがいも。U：*puha* かぼちゃ、*puhi* ぶどう。
+- **P-K**、料理、物質＋知識。作って食べるもの。A：*paka* ピザ、*paku* クッキー。E：*peko* ヨーグルト。I：*piki* おやつ、*piku* 炭酸飲料。O：*poko* チョコレート。U：*puki* 調味料。
+- **P-L**、水・油・氷、物質＋つながり。流れるもの。A：*pala* 氷河、*palu* 雪のひとひら。E：*pele* ディーゼル油、*peli* 氷、*pelo* 灯油。I：*pila* 噴き出し、*pilo* 水、*pilu* しぶき。O：*polo* しずく。U：*pula* 噴流、*pule* 油。
 - **P-M**、柔らかい物質、物質＋気持ち。さわるとへこむもの。A：*pama* プラスチック。E：*pema* ゴム、*pemo* ジェル。
-- **P-N**、かけらと山、物質＋量。A：*pana* かたまり（大きな）、*pane* 一つ、*pani* 破片、*pano* ほこり。E：*peno* パンくず。O：*pona* 大きな山（物の）、*pone* 山積み、*poni* 積み重ね、*pono* 小さな山（物の）、*ponu* ひとにぎり。
+- **P-N**、かけらと山、物質＋量。A：*pana* かたまり（大きな）、*pani* 破片、*pano* ほこり。E：*peno* パンくず。O：*pone* 山積み、*pono* 小さな山（物の）。
+- **P-P**、物質と一人分、物質＋物質。A：*papi* 物質、*papu* 積み重ね。E：*pepo* 一切れ。I：*pipa* 一人前。U：*pupa* 一つ。
 - P-R は使いません。*para* と *pra* は、ほとんど同じに聞こえるからです。
 - **P-S**、金属、物質＋形。合金は金属をまぜたものなので、一音節ふえます。A：*paso* 金属、*pasu* 鉄。E：*peso* 銅。O：*posu* 金。
 - **P-T**、時が残すもの、物質＋時間。E：*petu* ごみ。I：*piti* 交渉。O：*pota* 化石、*pote* さび、*poti* 残りかす、*poto* 灰、*potu* すす。
@@ -615,21 +618,21 @@
 
 - PR は命です：動物、植物、食べ物、健康。
 - **PR-B**、清潔と美容、命＋人。A：*praba* 入浴、*prabi* 衛生、*prabu* 化粧。E：*prebe* ブラシ、*prebi* 石けん、*prebo* くし。I：*priba* 浴槽、*pribi* 洗面台、*pribo* 豚、*pribu* 排水口。O：*probe* 保湿クリーム、*probo* 口紅。U：*pruba* マッサージ、*prubi* 美容の手入れ、*prubu* 蛇口。
-- **PR-D**、身近な動物、命＋場所。A：*prada* わし、*prade* がちょう、*pradi* 乳製品、*prado* 鳥、*pradu* にわとり。E：*prede* 点滴、*predo* やぎ、*predu* 牛（雌）。I：*prida* バーベキュー、*pridu* ハムスター。O：*proda* 動物、*prode* マグロ、*prodi* 爬虫類、*prodo* かめ、*produ* とかげ。U：*pruda* さめ、*prude* 魚、*prudo* さけ、*prudu* いわし。
-- **PR-F**、材料（料理）、命＋比較。A：*prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、*prafo* 調味料、*prafu* イースト。E：*prefa* 米、*prefe* ソーセージ、*prefo* ハム、*prefu* ベーコン。I：*prifa* 豆、*prifi* 麺、*prifo* 肉、*prifu* レンズ豆。O：*profe* バター、*profi* チーズ、*profo* 生クリーム、*profu* ヨーグルト。U：*prufa* パイ、*prufe* プリン、*prufi* レシピ、*prufo* 卵、*prufu* シロップ。
+- **PR-D**、身近な動物、命＋場所。A：*prada* わし、*prade* がちょう、*pradi* 乳製品、*prado* 鳥、*pradu* にわとり。E：*prede* 点滴、*predo* やぎ、*predu* 牛（雌）。I：*prida* バーベキュー、*pridi* ハーブ、*pridu* ハムスター。O：*proda* 動物、*prode* マグロ、*prodi* 爬虫類、*prodo* かめ、*produ* とかげ。U：*pruda* さめ、*prude* 魚、*prudo* さけ、*prudu* いわし。
+- **PR-F**、材料（料理）、命＋比較。A：*prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、*prafu* イースト。E：*prefa* 米、*prefe* ソーセージ、*prefo* ハム。I：*prifa* 豆、*prifi* 麺、*prifo* 肉、*prifu* レンズ豆。O：*profe* バター、*profi* チーズ、*profo* 生クリーム。U：*prufa* パイ、*prufi* レシピ、*prufo* 卵、*prufu* シロップ。
 - **PR-G**、野生の動物、命＋リズム。A：*praga* ふくろう、*prage* はやぶさ、*pragi* はと、*prago* おうむ、*pragu* すずめ。E：*prege* 虎、*pregi* 羊、*prego* おおかみ、*pregu* きつね。I：*priga* 象、*prige* 熊、*prigi* 鹿、*prigo* うさぎ、*prigu* きりん。O：*proga* ゴリラ、*proge* チンパンジー、*progo* ペンギン、*progu* 猿。U：*pruga* くじら、*pruge* いるか、*prugi* あざらし、*prugo* ライオン、*prugu* えび。
 - **PR-H**、体の不調、命＋話すこと。体がうったえること。A：*praha* けいれん発作、*prahi* 体調不良、*prahu* 寒気。E：*prehe* 科（生物の分類）、*preho* 胸やけ。I：*priha* やけど、*prihi* 発疹、*prihu* すり傷。O：*prohe* 下痢、*proho* たん（のどの）。U：*pruha* 不眠症、*pruhi* 睡眠障害、*pruhu* 眠気。
-- **PR-K**、五感、命＋知識。A：*praka* 抗生物質、*prake* におい、*praki* 手ざわり、*praku* かさかさいう音。E：*preko* ジャム、*preku* 音。I：*priki* 見た目、*priko* 色。O：*proki* 影。U：*pruka* 辛い、*pruke* 塩辛い、*pruki* 味、*pruko* すっぱい、*pruku* 苦い。
-- **PR-L**、植物、命＋つながり。地面についた命。A：*prala* オーク（かしの木）、*prale* やしの木、*prali* 松の木、*pralo* とげ、*pralu* やぶ。E：*prela* ひまわり、*prele* ばら、*prelo* ユリ、*prelu* 草。I：*prila* 木の幹、*prile* 植物、*prili* 茎、*prilo* つぼみ、*prilu* ひな菊。O：*prola* 根、*prole* 菜園、*proli* 花、*prolo* 竹。U：*prula* ジャングル、*prulo* 種（植物の）。
-- **PR-M**、お菓子と嗜好品、命＋気持ち。A：*prama* はちみつ、*prame* チョコレート、*prami* お菓子、*pramu* あめ。E：*prema* ピザ、*preme* サンドイッチ、*premi* 塩味の軽食、*premo* フライドポテト、*premu* ピーナッツ。I：*prima* アイスクリーム、*prime* ドーナツ、*primo* 棒つきキャンディー、*primu* ガム。O：*proma* カシャッサ（ブラジルの蒸留酒）、*prome* ビール、*promi* 炭酸飲料、*promo* ジュース、*promu* 砂糖。U：*pruma* 麻薬、*prume* アルコール、*prumi* 依存、*prumo* たばこ。
-- **PR-N**、果物と収穫、命＋量。A：*prana* パイナップル、*prane* 果物、*prano* マンゴー、*pranu* 桃。E：*prena* 小麦、*prene* りんご、*preni* オレンジ、*preno* レモン、*prenu* ぶどう。I：*prina* バナナ、*prine* くるみ、*prini* 穀物、*prino* とうもろこし、*prinu* オート麦。O：*prona* かぼちゃ、*prone* トマト、*proni* 葉物野菜、*prono* とうがらし、*pronu* オリーブ。U：*pruna* キャッサバ、*prune* じゃがいも、*pruni* にんじん、*pruno* 玉ねぎ、*prunu* にんにく。
-- **PR-P**、田舎、命＋物質。A：*prapa* 農業、*prape* 牧畜、*prapi* 栽培、*prapo* 漁業、*prapu* 狩り。E：*prepa* 雄牛、*prepe* 去勢牛、*prepi* 牛の群れ、*prepo* 子牛、*prepu* へび。I：*pripa* 収穫、*pripi* 収穫量、*pripu* 種まき。O：*propa* ケール、*prope* キャベツ、*propi* ほうれん草、*propo* レタス、*propu* ルッコラ。U：*prupa* なす、*prupe* ピーマン、*prupi* 野菜、*prupo* きゅうり、*prupu* ビーツ。
+- **PR-K**、五感、命＋知識。A：*praka* 抗生物質、*prake* におい、*praki* 手ざわり、*praku* かさかさいう音。E：*preko* ジャム、*preku* 音。I：*priki* 見た目、*priko* 色。O：*proke* 焼きすぎの、*proki* 影。U：*pruka* 辛い、*pruke* 塩辛い、*pruki* 味、*pruko* すっぱい、*pruku* 苦い。
+- **PR-L**、植物、命＋つながり。地面についた命。A：*prala* オーク（かしの木）、*prali* 松の木、*pralo* とげ、*pralu* やぶ。E：*prela* ひまわり、*prele* ばら、*prelo* ユリ、*prelu* 草。I：*prila* 木の幹、*prile* 植物、*prili* 茎、*prilu* ひな菊。O：*prola* 根、*prole* 菜園、*proli* 花、*prolo* 竹。U：*prula* ジャングル、*prulo* 種（植物の）。
+- **PR-M**、お菓子と嗜好品、命＋気持ち。A：*prama* はちみつ、*prami* お菓子、*pramu* あめ。E：*preme* サンドイッチ、*premo* フライドポテト。I：*prima* アイスクリーム、*primu* ガム。O：*prome* ビール、*promo* ジュース、*promu* 砂糖。U：*pruma* 麻薬、*prumi* 依存。
+- **PR-N**、果物と収穫、命＋量。A：*prana* パイナップル、*prane* 果物、*pranu* 桃。E：*prena* 小麦、*prene* りんご、*preno* レモン。I：*prina* バナナ、*prini* 穀物、*prino* とうもろこし、*prinu* オート麦。O：*prone* トマト、*prono* とうがらし。U：*pruna* キャッサバ、*pruni* にんじん、*prunu* にんにく。
+- **PR-P**、田舎、命＋物質。A：*prapa* 農業、*prapi* 栽培、*prapu* 狩り。E：*prepe* 去勢牛、*prepo* 子牛、*prepu* へび。I：*pripa* 収穫、*pripi* 収穫量、*pripu* 種まき。O：*prope* キャベツ、*propo* レタス。U：*prupa* なす、*prupi* 野菜、*prupu* ビーツ。
 - **PR-R**、病気、命＋命。A：*prara* 心筋梗塞、*prari* 慢性疾患、*praru* けが。E：*prere* 糖尿病、*prero* 栄養不良。I：*prira* 副鼻腔炎、*priri* 呼吸器の病気、*priru* 肺炎。O：*prore* 脱臼、*proro* ねんざ。U：*prura* 寄生虫、*pruri* 微生物、*pruru* 菌類。
-- **PR-S**、食事、命＋形。A：*prasa* 昼食、*prasi* 生地、*praso* クッキー。E：*presa* ケーキ、*prese* 夕食、*presi* 食べ物、*preso* 朝食、*presu* おつまみ。I：*prisa* ごちそう、*prise* おやつ、*prisi* 食事、*priso* コーヒー、*prisu* デザート。O：*prosa* 煮込み、*prose* サラダ、*prosi* ワイン、*proso* ソース、*prosu* だし。U：*pruse* 牛乳、*prusi* 飲み物、*prusu* お茶。
+- **PR-S**、食事、命＋形。A：*prasa* 昼食、*prasi* 生地。E：*presa* ケーキ、*prese* 夕食、*presi* 食べ物、*preso* 朝食。I：*prisa* ごちそう、*prisi* 食事、*priso* コーヒー、*prisu* デザート。O：*prose* サラダ、*prosi* ワイン、*proso* ソース。U：*prusa* おつまみ、*pruse* 牛乳、*prusi* 飲み物、*prusu* お茶。
 - **PR-T**、虫と小さな生き物、命＋時間。短い命。A：*prata* とんぼ、*prati* あり、*prato* すずめばち、*pratu* 蚊。E：*preta* みつばち、*prete* 甲虫、*preti* ねずみ、*preto* こおろぎ、*pretu* のみ（虫）。I：*prita* せみ、*prite* くも、*priti* ばった、*prito* はえ、*pritu* しらみ。O：*prota* かえる、*prote* ゴキブリ、*proto* みみず、*protu* 昆虫。U：*pruta* ビーバー、*prute* りす、*pruto* ちょう。
 - **PR-V**、命、命＋作ること。A：*prava* 生存、*pravi* 条件、*pravu* 絶滅。E：*preva* 進化、*preve* 改善、*previ* 変化、*prevo* 悪化、*prevu* 衰え。I：*priva* 種（生物の）、*prive* 品種、*privi* 生き物、*privo* 細胞、*privu* 遺伝子。O：*prova* 自然選択、*prove* 適応、*provi* 遺伝、*provo* 突然変異。U：*pruva* 界（生物の分類）、*pruve* 馬、*pruvi* 生物の分類、*pruvo* 属（生物の分類）、*pruvu* 亜種。
 - **PR-X**、医療、命＋左右。A：*praxa* 移植、*praxi* 医療処置、*praxu* 包帯。E：*prexe* 入院、*prexo* 安静。I：*prixa* 注射、*prixe* 猫、*prixi* 服用量、*prixu* 軟膏。O：*proxa* スープ、*proxe* 抗炎症薬、*proxo* 鎮痛剤。U：*pruxa* MRI検査、*pruxi* 画像検査、*pruxu* 超音波検査。
-- **PR-Y**、料理する、命＋奥行き。A：*praya* 揚げる、*prayi* 料理する、*prayo* 蒸す、*prayu* 軽く温める。E：*preya* 押しつぶす、*preye* すりおろす、*preyo* 薄切りにする、*preyu* 皮をむく。I：*priya* 生地を泡立てる、*priyi* かき混ぜる、*priyo* 味つけする、*priyu* ふりかける。O：*proya* 焼きすぎの、*proye* よく火の通った、*proyo* 生焼けの、*proyu* パン。U：*pruya* 腐った、*pruyi* オーブンで焼く、*pruyu* クリーミーな。
+- **PR-Y**、料理する、命＋奥行き。A：*praya* 揚げる、*prayi* 料理する、*prayu* 軽く温める。E：*preye* すりおろす、*preyo* 薄切りにする。I：*priya* 生地を泡立てる、*priyi* かき混ぜる、*priyu* ふりかける。O：*proye* よく火の通った、*proyo* 生焼けの、*proyu* パン。U：*pruya* 腐った、*pruyi* オーブンで焼く、*pruyu* クリーミーな。
 - **PR-Z**、存在すること、命＋高さ。A：*praza* 超越、*prazi* 存在者、*prazo* 犬、*prazu* 内在。E：*preza* 現実態（哲学）、*prezi* 生成、*prezu* 可能態（哲学）。I：*priza* 本質、*prizi* 実体（哲学）、*prizo* 属性、*prizu* 偶有性（哲学）。O：*proza* 絶対、*proze* 絶対的必然、*prozi* 偶然性、*prozu* 無。U：*pruza* 一者（万物の一体性）、*pruzi* 二元性、*pruzu* 多数性。
 
 ### S：形
@@ -688,7 +691,7 @@
 - **N-F**、数学、量＋比較。A 分野、E 式、I 数、O 統計、U 関数。A：*nafa* 微積分、*nafe* 代数、*nafi* 数学の分野、*nafo* 幾何学、*nafu* 算数。E：*nefa* 公式、*nefe* 方程式、*nefi* 数式、*nefo* 項（式の）、*nefu* 数学記号。I：*nifa* 複素数、*nife* 実数、*nifi* 数の集合、*nifo* 整数、*nifu* 自然数。O：*nofi* 統計。U：*nufa* 積分、*nufi* 関数（数学）、*nufu* 微分。
 - **N-G**、信号と通信、量＋リズム。A 速さ、E 機器。A：*naga* 高速回線、*nagi* データの流れ、*nagu* 遅い回線。E：*nega* 携帯電話の基地局、*negi* ルーター、*negu* ブルートゥース。I：*nigi* 収支。
 - **N-H**、口座と会計、量＋話すこと。A：*naha* 指数、*nahi* 計算、*nahu* 平方根。E：*neha* 偶数、*nehu* 奇数。I：*niha* 倍数、*nihi* 百分率、*nihu* 分数。U：*nuha* 小数点。
-- **N-K**、数字、量＋知識。A 増加から減少へ、E 最大・平均・最小、I 計算、O 数の桁、U 割り当て。A：*naka* 成長、*nake* 増加、*naki* 変動、*nako* 減少、*naku* 値下がり。E：*neka* 最大、*neki* 平均、*neku* 最小。I：*niki* 計算。O：*noka* 千の位、*noke* 百の位、*noki* 数、*noko* 十の位、*noku* 数字（一桁）。U：*nuke* 一人前、*nuko* 一切れ、*nuku* ひとつまみ。
+- **N-K**、数字、量＋知識。A：*naka* 成長、*nake* 増加、*naki* 変動、*nako* 減少、*naku* 値下がり。E：*neka* 最大、*neki* 平均、*neku* 最小。I：*niki* 計算。O：*noka* 千の位、*noke* 百の位、*noki* 数、*noko* 十の位、*noku* 数字（一桁）。U：*nuku* ひとつまみ。
 - **N-L**、値動き、量＋つながり。A 流れ、E 限界、I ローソク足、O 突破、U 市場の気分。A：*nala* 上昇トレンド、*nale* 反発（価格の）、*nali* 横ばい相場、*nalo* 調整（価格の）、*nalu* 下降トレンド。E：*nela* 抵抗線、*neli* 現在の価格、*nelu* 支持線。I：*nila* ローソク足の高値、*nili* ローソク足、*nilu* ローソク足の安値。O：*nola* ブレイクアウト（価格の）、*noli* 価格帯の試し、*nolu* だまし（偽のブレイクアウト）。U：*nula* 熱狂相場、*nule* 強欲（市場の）、*nuli* 市場心理、*nulo* 恐怖（市場の）、*nulu* 投げ売り。
 - **N-M**、商業、量＋気持ち。A：*nama* 給料、*name* お金、*nami* 収入、*namo* 紙幣、*namu* チップ（心づけ）。E：*nema* 値段、*nemi* 販売、*nemu* 販売員。I：*nima* 経済、*nimi* 商売、*nimo* 商品、*nimu* 商人。O：*nome* 勘定、*nomi* 硬貨、*nomo* 買い物、*nomu* 客。U：*nume* お金を借りている、*numi* 借金、*numo* 払う、*numu* 借り手。
 - **N-N**、市場でのポジション、量＋量。A 大きさ、E 単位、I 資本、O 側、U 取引量。A：*nana* レバレッジ、*nane* 証拠金、*nani* 取引サイズ、*nanu* ポジションなし。E：*nena* ロット（取引単位）、*nene* ミニロット、*neni* 取引の単位、*neno* ポイント（価格の）、*nenu* ピップ。I：*nina* 資産の最高点、*nini* 資産曲線、*ninu* ドローダウン。O：*nona* ロング（買い持ち）、*noni* ポジションを持たないこと、*nonu* ショート（売り持ち）。U：*nuna* 流動性、*nuni* 出来高、*nuno* スリッページ、*nunu* スプレッド（価格差）。
@@ -714,11 +717,11 @@
 - **D-L**、空間の中の位置、場所＋つながり。A：*dala* 頂上、*dale* 表面、*dali* 中間、*dalo* 土台、*dalu* 底。E：*dela* 側面、*deli* 位置、*delo* 付近。I：*dila* 環境、*dile* 地域、*dili* 場所、*dilo* すみ、*dilu* 正確な地点。O：*dola* 正面、*dolu* 裏。U：*dula* 距離。
 - **D-M**、住まいと宿、場所＋気持ち。A：*dama* 宮殿、*dame* ラウンジ、*dami* 住まい、*damu* 小屋。E：*deme* 宿屋、*demo* 避難所、*demu* ホテル。I：*dima* アパート、*dime* 浴室、*dimi* 室、*dimu* あばら屋。O：*domi* 城。U：*duma* 宿泊、*dumo* 部屋。
 - **D-P**、店と仕事：買う・作る・食べる所、場所＋物質。A：*dapa* ショッピングモール、*dape* スーパー、*dapi* 職場、*dapu* 売店。E：*depa* 発電所、*depi* 店、*depo* 作業場。I：*dipa* 薬局、*dipe* パン屋、*dipi* 食料品店、*dipo* 塀、*dipu* 肉屋。O：*dopa* ステーキ店、*dope* ピザ屋、*dopi* レストラン、*dopo* 軽食店、*dopu* 市場。U：*dupa* ケーキ屋、*dupe* 工場、*dupu* バー。
-- **D-R**、自然、場所＋命。A：*dara* 宇宙、*dari* 自然、*daro* 月（空の）、*daru* 雑草。E：*dera* ハーブ、*deri* 苗、*deru* 川。I：*dire* 木、*diro* 枝。O：*dora* 空、*dori* 葉。U：*dure* 太陽、*duro* 小川、*duru* 水たまり。
+- **D-R**、自然、場所＋命。A：*dara* 宇宙、*dari* 自然、*daro* 月（空の）、*daru* 雑草。E：*deru* 川。I：*dire* 木、*diro* 枝。O：*dora* 空、*dori* 葉。U：*dure* 太陽、*duro* 小川、*duru* 水たまり。
 - **D-S**、家の部分、場所＋形。A：*dasa* 天井、*dasi* 階（建物の）、*daso* いす、*dasu* スツール。E：*dese* 屋根裏、*desi* ドア、*deso* 中二階。I：*disa* 建物、*diso* 家。O：*dosa* 階段、*dose* ソファ、*dosu* 床。U：*dusa* 廊下、*duse* ベッド、*dusu* 段（階段の）。
 - **D-T**、窓、場所＋時間。A：*dato* 窓。
 - **D-V**、道、場所＋作ること。A：*dava* 高速道路、*dave* 道、*davi* 歩道、*davu* 路地。E：*deve* トンネル、*devi* 通り、*devo* 小道、*devu* 減速帯。I：*diva* 入口、*dive* 近道、*divi* 交差点、*divo* 回り道、*divu* 通行止め。O：*dovu* 橋。
-- **D-X**、農場、場所＋左右。A：*daxa* 農場、*daxe* 大農園、*daxi* 農地、*daxo* 小さな農場、*daxu* 畑。I：*dixa* 牧場、*dixi* 馬小屋、*dixo* 豚小屋、*dixu* 鶏小屋。O：*doxa* サイロ、*doxe* 納屋。U：*duxa* マットレス、*duxi* 柵（家畜の囲い）、*duxo* 湖。
+- **D-X**、農場、場所＋左右。A：*daxa* 農場、*daxi* 農地、*daxu* 畑。I：*dixa* 牧場、*dixi* 馬小屋、*dixu* 鶏小屋。O：*doxe* 納屋。U：*duxa* マットレス、*duxi* 柵（家畜の囲い）、*duxo* 湖、*duxu* 大農園。
 - **D-Y**、災害、場所＋奥行き。A：*daya* 地震、*daye* 火事、*dayi* 自然災害、*dayo* 洪水、*dayu* 土砂崩れ。E：*deya* 救助、*deye* 手当て、*deyi* 緊急事態、*deyo* 事故、*deyu* 災害。I：*diye* 病院、*diyi* 診療所。O：*doya* テーブル、*doye* 救急外来。
 - **D-Z**、家具、場所＋高さ。A：*daza* 戸棚、*dazi* 本棚、*dazo* 棚、*dazu* 引き出し。E：*deze* 毛布、*dezo* 枕。I：*dizi* 魂の行き先。
 
@@ -775,6 +778,7 @@
 - 健康の単語は続き物で、始めが体の部分を言います。病気 *beha*：*badobeha* 扁桃炎、*puzebeha* 気管支炎、*bodabeha* 胃炎。急な打撃 *toli*（稲妻）：*bosatoli* 脳卒中、*boyitoli* 筋肉のけいれん、*bayotoli* 骨折。画像の検査 *sike*（写真）：*bayosike* レントゲン、*besusike* CT検査。
 - 司法と政府の単語は続き物で、終わりが種類を言います。法の分野は *bamo* 法律：*hoxibamo* 刑法、*vimobamo* 労働法、*novabamo* 税法。犯罪は *hoxi*：*irahoxi* 殺人、*ukrihoxi* 誘拐、*omahoxi* テロ。上に立つ人は *moba* 統治者と *voma* 長：*dobimoba* 市長、*mibevoma* 知事、*vepivoma* 警察署長。裁判所の書類と言葉：*hamokopi* 控訴審判決、*hatekuho* 判決、*imokopi* 許可。
 - 家と物の単語も続き物です。機械は *vosu*：*tilovosu* 扇風機、*urevosu* エアコン、*panovosu* 掃除機。服は *vibe*：*dusevibe* パジャマ、*gemivibe* 衣装、*yoluvibe* ビキニ。布は *voni*：*dusevoni* シーツ、*datovoni* カーテン、*bizovoni* マフラー。ナイフは *vaso*：*pabevaso* のこぎり、*preluvaso* かま（農具）。道具は *vavo*：*pedivavo* シャベル、*dorivavo* くま手、*pudovavo* つるはし。
+- 食べ物も続き物です。葉は *dori*：*pasodori* ほうれん草、*pogidori* ルッコラ、*prakedori* コリアンダー。油は *pule*：*pranepule* オリーブオイル、*vidopule* ガソリン、*pedipule* 石油。スープは *proxa*：*prifoproxa* 煮込み、*piloproxa* だし。玉は *geba*：*promugeba* 棒つきキャンディー、*peligeba* ひょう。牛は *predu*：*predubute* 雄牛、*predunuso* 牛の群れ、*predubi* カウボーイ。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
 
@@ -801,11 +805,11 @@
 - *pritedi* くもの巣はクモの場所、*pradodi* 巣（鳥の）は鳥の場所です。*vilasu* ペンダントは小さな飾りで、*veli* 宝石のとなりにあります。*prebedu* 剛毛はブラシの毛、*bexidu* 髪の房は髪の毛のたば。*palu* 雪のひとひらは、氷の列でいちばん小さいものです。
 - 温室は *priledi*、植物の場所です。
 - *pripa* から *pripu* へ：収穫は満ちたはし、種まきは最小のはしで、作物の実り *pripi* が中心です。
-- *daxa* から *daxu* へ：いちばん大きい牧場から、いちばん小さい畑まで。農場は *daxe*、小さい農場は *daxo*。ガウチョは *daxabi*、牧場の人です。
+- *daxa* から *daxu* へ：いちばん大きい牧場から、いちばん小さい畑まで。農場は *duxu*、小さい農場は *yodidiso*。ガウチョは *daxabi*、牧場の人です。
 - *dixa* から *dixu* へ：動物のいる場所が、開けた牧草地から鳥小屋まで進みます。
-- 花の一生は動詞になります：*prilovi* 芽を出す、*prolivi* 花が咲く、*prelovi* しおれる。
+- 花の一生は動詞になります：*boliprilevi* 芽を出す、*prolivi* 花が咲く、*prelovi* しおれる。
 - 工事の道具は V-V、土を耕す道具は V-R です。
-- *daxe* は農場で、牧場と農地の間にあります。*dixi* は馬小屋で、動物の場所の中心です。
+- *duxu* は農場で、牧場と農地の間にあります。*dixi* は馬小屋で、動物の場所の中心です。
 
 ### 建築と機械
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · Português · [Español](../../es/ontological-system/13-d-domain.md) · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versão 0.063a_
+_Versão 0.064a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -148,12 +148,12 @@ Lugar e vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dara* universo |  | *dari* natureza | *daro* lua | *daru* erva daninha |
-| **E** | *dera* erva |  | *deri* muda, de planta |  | *deru* rio |
+| **E** |  |  |  |  | *deru* rio |
 | **I** |  | *dire* árvore |  | *diro* galho |  |
 | **O** | *dora* céu |  | *dori* folha |  |  |
 | **U** |  | *dure* sol |  | *duro* riacho | *duru* poça |
 
-**Palavras maiores:** *darihi* paisagem, *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivavo* ancinho, rastelo, *dorivile* sachê de chá, sachê, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durevubo* boné, *durori* truta.
+**Palavras maiores:** *darihi* paisagem, *derura* hipopótamo, *deruri* capivara, *deruru* lontra, *direbi* druida, *direbuye* casca de árvore, *direri* orquídea, *direvavo* machado, *dirora* orangotango, *dirovi* podar, *dorakeyi* astronomia, *doripresi* verdura, *doriri* samambaia, *doriro* trevo, *doriru* lagarta, *dorivavo* ancinho, rastelo, *dorivile* sachê de chá, sachê, *durepide* óculos de sol, *durepovi* protetor solar, *dureri* erva-de-são-joão, *dureru* camomila, *dureviko* energia solar, *durevubo* boné, *durori* truta.
 
 ## D-S: Partes da casa
 
@@ -225,10 +225,10 @@ Lugar e lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daxa* estância | *daxe* fazenda | *daxi* propriedade rural | *daxo* chácara, sítio | *daxu* roça, lavoura |
-| **I** | *dixa* pasto |  | *dixi* estrebaria, estábulo | *dixo* chiqueiro | *dixu* galinheiro |
-| **O** | *doxa* silo | *doxe* celeiro |  |  |  |
-| **U** | *duxa* colchão |  | *duxi* curral | *duxo* lago |  |
+| **A** | *daxa* estância |  | *daxi* propriedade rural |  | *daxu* roça, lavoura |
+| **I** | *dixa* pasto |  | *dixi* estrebaria, estábulo |  | *dixu* galinheiro |
+| **O** |  | *doxe* celeiro |  |  |  |
+| **U** | *duxa* colchão |  | *duxi* curral | *duxo* lago | *duxu* fazenda |
 
 **Palavras maiores:** *daxabi* gaúcho, *duxoboru* malária.
 

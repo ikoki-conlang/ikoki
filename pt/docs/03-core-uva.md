@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md) · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versão 0.063a_
+_Versão 0.064a_
 
 ## Definição
 
@@ -56,7 +56,7 @@ Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as f
 
 ### Água, do jorro à gotícula
 
-| *pila* | *pile* | *pilo* | *polo* | *pilu* |
+| *pila* | *pula* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | jorro | jato | água | gota | gotícula |
 

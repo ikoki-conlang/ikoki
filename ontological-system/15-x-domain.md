@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/15-x-domain.md) · [Español](../es/ontological-system/15-x-domain.md) · [日本語](../ja/ontological-system/15-x-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Side and making.
 | **O** | *xova* pulley | *xove* belt (of a machine) | *xovi* drivetrain | *xovo* bearing | *xovu* gear (cogwheel) |
 | **U** | *xuva* spring (coil) |  | *xuvi* car suspension | *xuvo* tire | *xuvu* shock absorber |
 
-**Longer words:** *xevihi* compass, *xiviri* donkey, *xivivi* to transport, *xivosase* thread (of a screw), *xivovibe* skirt, *xuvovi* to skid.
+**Longer words:** *xevaprile* asparagus, *xevihi* compass, *xiviri* donkey, *xivivi* to transport, *xivosase* thread (of a screw), *xivovibe* skirt, *xuvovi* to skid.
 
 ## X-S: Axes of space
 

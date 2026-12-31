@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -148,12 +148,12 @@ Place and life.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dara* universe |  | *dari* nature | *daro* moon | *daru* weed |
-| **E** | *dera* herb |  | *deri* seedling |  | *deru* river |
+| **E** |  |  |  |  | *deru* river |
 | **I** |  | *dire* tree |  | *diro* branch |  |
 | **O** | *dora* sky |  | *dori* leaf |  |  |
 | **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
+**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
 
 ## D-S: Parts of the house
 
@@ -225,10 +225,10 @@ Place and side.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daxa* ranch | *daxe* farm | *daxi* rural property | *daxo* small farm | *daxu* crop field |
-| **I** | *dixa* pasture |  | *dixi* stable (for horses) | *dixo* pigsty | *dixu* chicken coop |
-| **O** | *doxa* silo | *doxe* barn |  |  |  |
-| **U** | *duxa* mattress |  | *duxi* corral | *duxo* lake |  |
+| **A** | *daxa* ranch |  | *daxi* rural property |  | *daxu* crop field |
+| **I** | *dixa* pasture |  | *dixi* stable (for horses) |  | *dixu* chicken coop |
+| **O** |  | *doxe* barn |  |  |  |
+| **U** | *duxa* mattress |  | *duxi* corral | *duxo* lake | *duxu* farm |
 
 **Longer words:** *daxabi* gaucho, *duxoboru* malaria.
 

@@ -274,7 +274,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Da gi bam boli. | Este é meu filho. |
 | Vofi pri ogi. | O passageiro está esperando. |
 | Vofi to ika vadevile. | O passageiro esqueceu a mala. |
-| Vido gi pe pelu. | O carro está sem gasolina. |
+| Vido gi pe vidopule. | O carro está sem gasolina. |
 | Sekikuho gi safi. | O semáforo está vermelho. |
 | Ope xe pi debo. | Vire à direita na esquina. |
 | Ado devi gi oviso. | A próxima rua está fechada. |

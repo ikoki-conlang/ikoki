@@ -9,7 +9,7 @@
 1. *kida* doctorate, *kide* master's degree, *kidi* undergraduate degree, **?**, *kidu* elementary school
 2. *nisa* kilometer, *nise* meter, *nisi* measure, **?**, *nisu* millimeter
 3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
-4. *pona* big heap, *pone* heap, *poni* pile, **?**, *ponu* handful
+4. *ponesa* big heap, *pone* heap, *papu* pile, **?**, *busonesu* handful
 5. *vefa* pilot, **?**, *vefi* attendant, *vefo* waiter, *vefu* doorman
 6. *muda* kingdom, *dabedela* province, *mudi* region, **?**, *mudu* district
 7. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
@@ -19,7 +19,7 @@
 
 1. *kido*, high school
 2. *niso*, centimeter
-3. *prafo*, seasoning
+3. *puki*, seasoning
 4. *pono*, small heap
 5. *vefe*, firefighter
 6. *dobipedi*, municipality

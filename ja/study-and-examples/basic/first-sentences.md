@@ -274,7 +274,7 @@
 | Da gi bam boli. | こちらは私の息子です。 |
 | Vofi pri ogi. | 乗客が待っています。 |
 | Vofi to ika vadevile. | 乗客がスーツケースを忘れました。 |
-| Vido gi pe pelu. | 車はガソリンがありません。 |
+| Vido gi pe vidopule. | 車はガソリンがありません。 |
 | Sekikuho gi safi. | 信号は赤です。 |
 | Ope xe pi debo. | 角を右に曲がって。 |
 | Ado devi gi oviso. | 次の通りは通れません。 |

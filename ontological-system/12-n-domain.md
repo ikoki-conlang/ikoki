@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -66,10 +66,10 @@ Quantity and knowledge.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *naka* growth | *nake* increase | *naki* variation | *nako* reduction | *naku* drop in value |
-| **E** | *neka* maximum |  | *neki* average |  | *neku* minimum |
+| **E** | *neka* maximum |  | *neki* average, mean |  | *neku* minimum |
 | **I** |  |  | *niki* calculation |  |  |
 | **O** | *noka* thousands | *noke* hundreds | *noki* number | *noko* tens | *noku* digit |
-| **U** |  | *nuke* portion |  | *nuko* slice | *nuku* pinch |
+| **U** |  |  |  |  | *nuku* pinch (small amount) |
 
 **Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant.
 

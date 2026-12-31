@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.063a_
+_Versión 0.064a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -212,7 +212,7 @@ Hacer y lugar.
 | **O** | *voda* barco grande, buque | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto | *vudo* estación (de tren) | *vudu* parada (de autobús) |
 
-**Palabras más largas:** *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vaduvi* remar, *vidodi* garaje, cochera, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodavi* navegar, *vodipabe* mástil, *vodisi* vela (de barco).
+**Palabras más largas:** *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vaduvi* remar, *vidodi* garaje, cochera, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vodavi* navegar, *vodipabe* mástil, *vodiprosi* ron, *vodisi* vela (de barco).
 
 ## V-L: Hilos, joyas y bolsos
 
@@ -226,7 +226,7 @@ Hacer y vínculos.
 | **O** |  | *vole* mochila |  | *volo* estuche | *volu* hilo, alambre |
 | **U** | *vula* máquina de coser |  | *vuli* dedal | *vulo* anillo | *vulu* monedero |
 
-**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velava* enlazar, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser.
+**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velava* enlazar, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser, *vulopresa* dona, rosquilla.
 
 ## V-X: Prendas y tejido
 

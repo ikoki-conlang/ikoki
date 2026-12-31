@@ -122,7 +122,7 @@
 | Vasusi pa da vaho hu asu. | このびんのふたが開きません。 |
 | Uku pronosi la profosi iri pi vaka? | 冷蔵庫にマスタードとマヨネーズはありますか？ |
 | Iri pronosi, lo hu iri pronesi. | マスタードはありますが、ケチャップはありません。 |
-| Proxa emu propuri. | スープにはパセリが必要です。 |
+| Proxa emu presidori. | スープにはパセリが必要です。 |
 
 ## 家の片づけ
 
@@ -132,7 +132,7 @@
 | Le kro pefe. | それなら、ほうきを使ってください。 |
 | Emu pefo la vosiprebi. | スポンジと洗剤が必要です。 |
 | Bazi da pi irtadi. | これをごみ箱に捨ててください。 |
-| Te ponivi kahe. | 本を積み重ねます。 |
+| Te papuvi kahe. | 本を積み重ねます。 |
 | Ve ave, mu bisevi pi vuso. | 気をつけて、箱につまずかないでください。 |
 
 ## ホテルで
@@ -224,12 +224,12 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Oko namenesu duno uni preniri? | みかん十二個でいくらですか？ |
-| Duno tra Heali. La pranora gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
-| Mi uno pranora, uni prulora la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
-| Uku kre propuru lu paluri? | パクチーかミントはありますか？ |
+| Oko namenesu duno uni pahuri? | みかん十二個でいくらですか？ |
+| Duno tra Heali. La pahara gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
+| Mi uno pahara, uni prulora la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
+| Uku kre prakedori lu paluri? | パクチーかミントはありますか？ |
 | Tizi, ufu iri paluri. | 今日はミントだけです。 |
-| Gi afimu. Uku ubri prune gi apitu? | わかりました。さつまいもは新鮮ですか？ |
+| Gi afimu. Uku ubri poho gi apitu? | わかりました。さつまいもは新鮮ですか？ |
 
 ## 歯医者で
 
@@ -283,7 +283,7 @@
 | Dosuru birovi zos pedi. | モグラは土の下に住んでいます。 |
 | Prufo pa prufori gi usina. | ウズラの卵は小さいです。 |
 | Pi eto, prego to pregovi. | 夜、おおかみが遠ぼえしました。 |
-| Busovido gi alisu pa prinera. | 手押し車は栗でいっぱいです。 |
+| Busovido gi alisu pa pihara. | 手押し車は栗でいっぱいです。 |
 
 ## 公園の遊び場で
 
@@ -292,7 +292,7 @@
 | Uku mi eda pu izodave lu gumopabe? | すべり台とシーソー、どちらがいいですか？ |
 | Ba mi gudi! | ブランコがいい！ |
 | Bam gudu to uvi. | ヨーヨーがこわれました。 |
-| Mu boye. Kre primo. | 泣かないで。棒つきキャンディーがありますよ。 |
+| Mu boye. Kre promugeba. | 泣かないで。棒つきキャンディーがありますよ。 |
 | Abo gimo pidegeba. | 私たちはビー玉で遊びます。 |
 
 ## 仕事
@@ -320,12 +320,12 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Mi prifosa po prunesi. | ステーキとマッシュポテトをください。 |
+| Mi prifosa po pohosi. | ステーキとマッシュポテトをください。 |
 | Pu ba, profisi. | 私はラザニアをください。 |
 | Pu buhi, vesasa pa prenosi. | 飲み物は、レモネードを水差しでお願いします。 |
 | Prifo gi ve promo. | 肉は汁気が多いです。 |
 | Uku kre vusu? | つまようじはありますか？ |
-| Pu prisu, ba mi prime po esisi. | デザートは、トッピングつきのドーナツがいいです。 |
+| Pu prisu, ba mi vulopresa po esisi. | デザートは、トッピングつきのドーナツがいいです。 |
 
 ## ジムで
 

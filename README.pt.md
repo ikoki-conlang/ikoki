@@ -12,7 +12,7 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.063a/Ikoki.0.063a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.063a/Ikoki.0.063a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
-**Versão 0.063a** · 8.656 entradas no dicionário · domínio público
+**Versão 0.064a** (programas para baixar: 0.063a) · 8.656 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 
@@ -36,7 +36,7 @@ Leia a documentação em [English](README.md) · [Português](README.pt.md) · [
 |---|---|---|---|---|
 | extremamente feliz | muito feliz | feliz | um pouco feliz | minimamente feliz |
 
-**A consoante diz o assunto.** *P* é a matéria, *D* é o lugar, *B* é a pessoa. Assim, *pila*, *pile*, *pilo*, *polo*, *pilu* vão do jorro à gotícula, com *pilo*, água, no centro.
+**A consoante diz o assunto.** *P* é a matéria, *D* é o lugar, *B* é a pessoa. Assim, *pila*, *pula*, *pilo*, *polo*, *pilu* vão do jorro à gotícula, com *pilo*, água, no centro.
 
 ## Primeiras frases
 

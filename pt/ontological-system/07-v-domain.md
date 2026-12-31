@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.063a_
+_Versão 0.064a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -212,7 +212,7 @@ Fazer e lugar.
 | **O** | *voda* navio | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto | *vudo* estação, de trem | *vudu* parada, de ônibus |
 
-**Palavras maiores:** *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vaduvi* remar, *vidodi* garagem, *vidosoka* retrovisor, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vodavi* navegar, *vodipabe* mastro, *vodisi* vela de barco.
+**Palavras maiores:** *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vaduvi* remar, *vidodi* garagem, *vidopule* gasolina, *vidosoka* retrovisor, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vodavi* navegar, *vodipabe* mastro, *vodiprosi* rum, *vodisi* vela de barco.
 
 ## V-L: Fios, joias e bolsas
 
@@ -226,7 +226,7 @@ Fazer e vínculos.
 | **O** |  | *vole* mochila |  | *volo* estojo | *volu* fio |
 | **U** | *vula* máquina de costura |  | *vuli* dedal | *vulo* anel | *vulu* porta-moedas |
 
-**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevoni* tricô, *valevonivi* tricotar, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar.
+**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevoni* tricô, *valevonivi* tricotar, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
 
 ## V-X: Roupas e tecelagem
 

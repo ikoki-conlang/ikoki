@@ -546,10 +546,10 @@
 | usovi | to tear |
 | gevovi | to work, to function |
 | veyuvi | to lock |
-| ponuvi | to crumple |
+| busonesuvi | to crumple |
 | asu po veyu | to unlock |
 | ofridivi | to tie a knot, to knot |
-| pilevi | to rinse |
+| pulavi | to rinse |
 | opevu | to roll up |
 | busoso | to applaud, applause, to clap |
 | hona | to declare |
@@ -1696,7 +1696,7 @@
 | profo | cream (dairy) |
 | profisu | cream cheese |
 | pradi | dairy product |
-| profu | yogurt |
+| peko | yogurt |
 | prusetoda | whipped cream |
 | ubri pruse | condensed milk |
 
@@ -1951,7 +1951,7 @@
 
 | Word | English |
 |---|---|
-| proya | overcooked |
+| proke | overcooked |
 | proye | well done (cooked) |
 | proyo | rare (undercooked) |
 | pruyu | creamy |
@@ -2349,18 +2349,18 @@
 | emu amazu | needy |
 | so ye | offside (soccer) |
 | prene dire | apple tree |
-| preni dire | orange tree |
+| pahu dire | orange tree |
 | prina dire | banana tree |
 | preno dire | lemon tree |
 | preneri dire | pear tree |
-| prenu dire | grapevine |
+| puhi dire | grapevine |
 | proliri dire | fig tree |
 | praneru dire | cherry tree |
 | pranuru dire | plum tree |
 | pudoprane dire | coconut tree |
-| prine dire | walnut tree |
+| piha dire | walnut tree |
 | proferi dire | avocado tree |
-| pronu dire | olive tree |
+| puleprane dire | olive tree |
 | vo prude | school of fish |
 | vo preta | swarm |
 | vo prego | pack (of dogs, wolves) |
@@ -2525,9 +2525,9 @@
 | prisa | banquet |
 | prane | fruit |
 | presi | food |
-| prise | snack |
+| piki | snack |
 | prisu | dessert, sweet |
-| prosa | stew |
+| prifoproxa | stew |
 | prose | salad |
 | proxa | soup |
 | proso | sauce |
@@ -2541,11 +2541,11 @@
 | prida | barbecue |
 | prefe | sausage |
 | prefo | ham |
-| prefu | bacon |
+| pozaprifo | bacon |
 | prifi | noodles, macaroni |
 | presivi | to feed |
 | prufa | pie |
-| prufe | pudding, flan |
+| prusepresa | pudding, flan |
 | prufi | recipe |
 | preko | jam, jelly |
 | prufu | syrup |
@@ -2562,13 +2562,13 @@
 | presasu | pancake |
 | prifosa | steak |
 | prifosu | meatball |
-| prunesi | mashed potatoes, puree |
+| pohosi | mashed potatoes, puree |
 | prufosi | omelet |
 | profisi | lasagna |
 | prifisu | gnocchi |
 | apusi | filling |
 | esisi | frosting, topping |
-| prosu | broth |
+| piloproxa | broth |
 
 ## Foreign names
 
@@ -2999,55 +2999,55 @@
 | Word | English |
 |---|---|
 | pranera | watermelon |
-| prano | mango |
+| paha | mango |
 | prene | apple |
 | pranuru | plum |
 | praneru | cherry |
 | prina | banana |
 | preneri | pear |
-| preni | orange (fruit) |
+| pahu | orange (fruit) |
 | preno | lemon, lime |
-| prenu | grape |
+| puhi | grape |
 | pudoprane | coconut |
-| prine | nut, walnut |
+| piha | nut, walnut |
 | prini | grain |
 | prino | corn |
 | prena | wheat |
-| prona | pumpkin, squash |
+| puha | pumpkin, squash |
 | prone | tomato |
-| proni | leafy vegetable, greens |
+| doripresi | leafy vegetable, greens |
 | prono | pepper, chili |
-| pronu | olive |
+| puleprane | olive |
 | pruna | cassava |
-| prune | potato |
+| poho | potato |
 | pruni | carrot |
-| pruno | onion |
+| pehe | onion |
 | prunu | garlic |
-| pronusi | olive oil |
-| pronaru | zucchini |
+| pranepule | olive oil |
+| puharu | zucchini |
 | prinu | oats |
 | priniro | barley |
 | prinosu | popcorn |
 | pranu | peach |
 | baxiri | kiwi |
 | praneri | melon |
-| prineri | almond |
-| prineru | hazelnut |
-| prinera | chestnut |
+| pihari | almond |
+| piharu | hazelnut |
+| pihara | chestnut |
 | seferi | pistachio |
-| prenusu | raisin |
+| puhisu | raisin |
 | prulora | guava |
 | pruloru | raspberry |
 | praloru | blackberry |
 | sofiru | blueberry |
-| pranora | papaya |
+| pahara | papaya |
 | pudopraneri | cashew |
-| preniri | tangerine |
+| pahuri | tangerine |
 | veliri | pomegranate |
 | pronera | persimmon |
 | prifaru | pea |
 | prifara | chickpea |
-| ubri prune | sweet potato |
+| ubri poho | sweet potato |
 | proliri | fig |
 | proferi | avocado |
 | prulori | strawberry |
@@ -3350,47 +3350,47 @@
 | prodavi | to raise animals |
 | daxa | ranch |
 | daxi | rural property |
-| daxo | small farm |
+| yodidiso | small farm |
 | daxu | crop field |
 | dixa | pasture |
 | duxi | corral |
-| dixo | pigsty |
+| pribodiso | pigsty |
 | dixu | chicken coop |
-| doxa | silo |
+| prinodefu | silo |
 | doxe | barn |
 | daxabi | gaucho |
-| daxe | farm |
+| duxu | farm |
 | dixi | stable (for horses) |
 | pranedi | orchard |
-| prenudi | vineyard |
+| puhidi | vineyard |
 
 ## Ingredients
 
 | Word | English |
 |---|---|
 | prafe | salt |
-| prafosu | clove |
+| pukisu | clove |
 | prafa | flour |
 | prafi | ingredient |
-| prafo | seasoning, spice |
+| puki | seasoning, spice |
 | prafu | yeast, baking powder |
 | pridavi | to grill |
-| prafori | cooking herbs |
+| pukiri | cooking herbs |
 | ufiasi | preservative |
 | prosisi | vinegar |
 | profosi | mayonnaise |
 | pronesi | ketchup |
 | pronosi | mustard |
-| praforu | oregano |
-| prafora | bay leaf |
+| pukiru | oregano |
+| pukira | bay leaf |
 | safari | saffron |
 | paluri | mint |
-| propuru | cilantro |
+| prakedori | cilantro |
 | prenari | cumin |
 | alimuri | thyme |
 | erimori | rosemary |
 | prukari | ginger |
-| propuri | parsley |
+| presidori | parsley |
 | buvuri | basil |
 
 ## Inner actions
@@ -3665,16 +3665,16 @@
 |---|---|
 | praya | to fry |
 | pruyi | to bake, to roast |
-| prayo | to steam |
+| pilopozavi | to steam |
 | prayu | to warm slightly |
-| preya | to crush |
+| panovi | to crush |
 | preye | to grate |
 | vasopluvi | to chop |
 | preyo | to slice |
-| preyu | to peel |
+| buyevi | to peel |
 | priya | to beat the batter |
 | priyi | to stir |
-| priyo | to season |
+| pukivi | to season |
 | priyu | to sprinkle |
 | prayi | to cook |
 | prukivi | to taste |
@@ -3689,13 +3689,13 @@
 | Word | English |
 |---|---|
 | prapa | agriculture |
-| prape | livestock farming |
+| prodavimo | livestock farming |
 | prapi | cultivation |
-| prapo | fishing |
+| prudevimo | fishing |
 | prapu | hunting |
-| prepa | bull |
+| predubute | bull |
 | prepe | ox |
-| prepi | cattle |
+| predunuso | cattle |
 | prepo | calf |
 | pripi | crop, harvest yield |
 | prapivi | to cultivate |
@@ -3703,16 +3703,16 @@
 | pripu | sowing |
 | pripuvi | to sow |
 | prapabi | farmer (crops) |
-| prepibi | cowboy, drover |
+| predubi | cowboy, drover |
 | pripasa | combine harvester |
-| prepisi | manure |
+| predupetu | manure |
 | prapiru | crop pest |
 | predo | goat |
 | prapibi | peasant |
 | ganuvi | to fertilize |
 | ganusi | fertilizer |
 | ganuva | to plow |
-| prapovi | to fish |
+| prudevi | to fish |
 
 ## Landscape
 
@@ -3818,7 +3818,7 @@
 | prolipedivi | to garden, gardening |
 | gemida | amusement park |
 | izuzusa | roller coaster |
-| praposi | fishhook |
+| prudesi | fishhook |
 | guda | carousel, merry-go-round |
 | gemixivo | Ferris wheel |
 | asikopidi | ticket office, box office |
@@ -3926,7 +3926,7 @@
 | disoprodaki | mollusk |
 | pruguki | crustacean |
 | prenoki | citrus |
-| pruneki | tuber |
+| pohoki | tuber |
 | praliki | conifer |
 | zareva | photosynthesis |
 
@@ -4034,7 +4034,7 @@
 | prese | dinner |
 | prisi | meal |
 | preso | breakfast |
-| presu | appetizer, snack |
+| prusa | appetizer, snack |
 | prisivi | to have a meal |
 | presevi | to have dinner |
 | prasavi | to have lunch |
@@ -7043,15 +7043,15 @@
 | Word | English |
 |---|---|
 | pana | block |
-| pane | piece |
+| pupa | piece |
 | pani | fragment |
 | peno | crumb |
 | pano | dust, powder |
-| pona | big heap |
+| ponesa | big heap |
 | pone | heap, mound |
-| poni | pile, stack |
+| papu | pile, stack |
 | pono | small heap |
-| ponu | handful |
+| busonesu | handful |
 
 ## Place
 
@@ -7084,13 +7084,13 @@
 | Word | English |
 |---|---|
 | prula | jungle |
-| prale | palm tree |
+| yoludire | palm tree |
 | prali | pine tree, pine |
 | prolisa | bouquet |
 | prele | rose |
 | proli | flower |
 | prolisi | petal |
-| prilo | bud, sprout |
+| boliprile | bud, sprout |
 | pralu | bush |
 | izeri | vine, creeper |
 | prile | plant |
@@ -7105,11 +7105,11 @@
 | prulo | seed |
 | priledi | greenhouse |
 | pudori | moss |
-| dera | herb |
-| deri | seedling |
+| pridi | herb |
+| botuprile | seedling |
 | prila | trunk |
 | preluso | straw |
-| prilovi | to sprout |
+| boliprilevi | to sprout |
 | prana | pineapple |
 | preluvi | to weed |
 | prolivi | to bloom |
@@ -7173,8 +7173,8 @@
 
 | Word | English |
 |---|---|
-| nuke | portion, serving |
-| nuko | slice |
+| pipa | portion, serving |
+| pepo | slice |
 | nuku | pinch (small amount) |
 | viseru pa prusu | teaspoon |
 | viseru pa proxa | tablespoon |
@@ -8773,29 +8773,29 @@
 | Word | English |
 |---|---|
 | prama | honey |
-| prame | chocolate |
+| poko | chocolate |
 | prami | treat, delicacy |
-| praso | cookie, cracker |
+| paku | cookie, cracker |
 | pramu | candy |
-| prema | pizza |
+| paka | pizza |
 | preme | sandwich |
-| premi | savory snack |
+| prafepresi | savory snack |
 | premo | French fries |
-| premu | peanut |
-| proma | cachaça, sugarcane liquor |
+| pediprulo | peanut |
+| promuprosi | cachaça, sugarcane liquor |
 | prome | beer |
-| promi | soda, soft drink |
+| piku | soda, soft drink |
 | promo | juice |
 | pruma | drug |
-| prume | alcohol |
+| pogipilo | alcohol |
 | prumi | addiction, vice |
-| prumo | cigarette |
-| prumovi | to smoke |
+| pozakopi | cigarette |
+| pozavi | to smoke |
 | premesa | hamburger |
 | primu | chewing gum, gum |
-| prime | donut |
-| primo | lollipop |
-| promasi | rum |
+| vulopresa | donut |
+| promugeba | lollipop |
+| vodiprosi | rum |
 | pozasi | whiskey |
 | utidasi | vodka |
 | opesosi | champagne |
@@ -8854,23 +8854,23 @@
 | Word | English |
 |---|---|
 | prupi | legume, vegetable |
-| propa | kale |
+| pohe | kale |
 | prope | cabbage |
 | propo | lettuce |
-| propu | arugula |
+| pogidori | arugula |
 | prupa | eggplant |
-| prupe | bell pepper |
-| prupo | cucumber |
+| pahi | bell pepper |
+| pihu | cucumber |
 | prupu | beet |
-| propi | spinach |
+| pasodori | spinach |
 | properi | broccoli |
 | propori | celery |
-| prilori | asparagus |
+| xevaprile | asparagus |
 | prolari | turnip |
 | prolaru | radish |
 | prolira | artichoke |
-| pruperi | okra |
-| prupori | chayote |
+| pahiri | okra |
+| pihuri | chayote |
 
 ## Visible signs
 
@@ -8961,14 +8961,14 @@
 | pilo | water |
 | peli | ice |
 | pule | oil |
-| pelu | gasoline, gas |
+| vidopule | gasoline, gas |
 | pele | diesel |
-| pela | petroleum |
-| palo | hail |
+| pedipule | petroleum |
+| peligeba | hail |
 | pala | glacier |
-| pale | iceberg |
+| pelipodu | iceberg |
 | pila | gush |
-| pile | jet |
+| pula | jet |
 | polo | drop |
 | pilu | droplet, splash |
 | pelo | kerosene |
@@ -9214,7 +9214,7 @@
 | egivimo | practice |
 | yapisi | line (of people), queue |
 | yapivi | to line up, to queue |
-| ponivi | to stack, to pile up |
+| papuvi | to stack, to pile up |
 | kopivi | to wrap |
 | pivavi | to glue, to paste |
 | vovavi | to hammer |

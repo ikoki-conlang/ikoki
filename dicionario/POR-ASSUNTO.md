@@ -820,10 +820,10 @@
 | usovi | rasgar |
 | gevovi | funcionar |
 | veyuvi | trancar |
-| ponuvi | amassar (papel, roupa) |
+| busonesuvi | amassar (papel, roupa) |
 | asu po veyu | destrancar |
 | ofridivi | dar nó |
-| pilevi | enxaguar |
+| pulavi | enxaguar |
 | opevu | enrolar |
 | busoso | aplaudir, aplauso, bater palmas |
 | hona | declarar |
@@ -844,16 +844,16 @@
 |---|---|
 | praya | fritar |
 | pruyi | assar |
-| prayo | cozinhar no vapor |
+| pilopozavi | cozinhar no vapor |
 | prayu | amornar |
-| preya | triturar |
+| panovi | triturar |
 | preye | ralar |
 | vasopluvi | picar |
 | preyo | fatiar |
-| preyu | descascar |
+| buyevi | descascar |
 | priya | bater a massa |
 | priyi | mexer |
-| priyo | temperar |
+| pukivi | temperar |
 | priyu | polvilhar |
 | prayi | cozinhar |
 | prukivi | provar, sentir o sabor |
@@ -1513,55 +1513,55 @@
 | Palavra | Português |
 |---|---|
 | pranera | melancia |
-| prano | manga, a fruta |
+| paha | manga, a fruta |
 | prene | maçã |
 | pranuru | ameixa |
 | praneru | cereja |
 | prina | banana |
 | preneri | pera |
-| preni | laranja, a fruta |
+| pahu | laranja, a fruta |
 | preno | limão |
-| prenu | uva |
+| puhi | uva |
 | pudoprane | coco |
-| prine | noz |
+| piha | noz |
 | prini | grão |
 | prino | milho |
 | prena | trigo |
-| prona | abóbora |
+| puha | abóbora |
 | prone | tomate |
-| proni | verdura |
+| doripresi | verdura |
 | prono | pimenta |
-| pronu | azeitona |
+| puleprane | azeitona |
 | pruna | mandioca |
-| prune | batata |
+| poho | batata |
 | pruni | cenoura |
-| pruno | cebola |
+| pehe | cebola |
 | prunu | alho |
-| pronusi | azeite |
-| pronaru | abobrinha |
+| pranepule | azeite |
+| puharu | abobrinha |
 | prinu | aveia |
 | priniro | cevada |
 | prinosu | pipoca |
 | pranu | pêssego |
 | baxiri | kiwi |
 | praneri | melão |
-| prineri | amêndoa |
-| prineru | avelã |
-| prinera | castanha |
+| pihari | amêndoa |
+| piharu | avelã |
+| pihara | castanha |
 | seferi | pistache |
-| prenusu | uva-passa, passa |
+| puhisu | uva-passa, passa |
 | prulora | goiaba |
 | pruloru | framboesa |
 | praloru | amora |
 | sofiru | mirtilo |
-| pranora | mamão |
+| pahara | mamão |
 | pudopraneri | caju |
-| preniri | tangerina, bergamota |
+| pahuri | tangerina, bergamota |
 | veliri | romã |
 | pronera | caqui |
 | prifaru | ervilha |
 | prifara | grão-de-bico |
-| ubri prune | batata-doce |
+| ubri poho | batata-doce |
 | proliri | figo |
 | proferi | abacate |
 | prulori | morango |
@@ -1581,9 +1581,9 @@
 | prisa | banquete |
 | prane | fruta |
 | presi | comida |
-| prise | lanche |
+| piki | lanche |
 | prisu | sobremesa, doce |
-| prosa | ensopado |
+| prifoproxa | ensopado |
 | prose | salada |
 | proxa | sopa |
 | proso | molho |
@@ -1597,11 +1597,11 @@
 | prida | churrasco |
 | prefe | linguiça |
 | prefo | presunto |
-| prefu | bacon |
+| pozaprifo | bacon |
 | prifi | macarrão |
 | presivi | alimentar |
 | prufa | torta |
-| prufe | pudim |
+| prusepresa | pudim |
 | prufi | receita, receita de cozinha |
 | preko | geleia |
 | prufu | calda |
@@ -1618,13 +1618,13 @@
 | presasu | panqueca |
 | prifosa | bife |
 | prifosu | almôndega |
-| prunesi | purê |
+| pohosi | purê |
 | prufosi | omelete |
 | profisi | lasanha |
 | prifisu | nhoque |
 | apusi | recheio |
 | esisi | cobertura (de bolo) |
-| prosu | caldo |
+| piloproxa | caldo |
 
 ## Como a pessoa está
 
@@ -5041,18 +5041,18 @@
 | emu amazu | carente |
 | so ye | impedimento no futebol |
 | prene dire | macieira |
-| preni dire | laranjeira |
+| pahu dire | laranjeira |
 | prina dire | bananeira |
 | preno dire | limoeiro |
 | preneri dire | pereira |
-| prenu dire | videira |
+| puhi dire | videira |
 | proliri dire | figueira |
 | praneru dire | cerejeira |
 | pranuru dire | ameixeira |
 | pudoprane dire | coqueiro |
-| prine dire | nogueira |
+| piha dire | nogueira |
 | proferi dire | abacateiro |
-| pronu dire | oliveira |
+| puleprane dire | oliveira |
 | vo prude | cardume |
 | vo preta | enxame |
 | vo prego | matilha, alcateia |
@@ -5545,29 +5545,29 @@
 | Palavra | Português |
 |---|---|
 | prama | mel |
-| prame | chocolate |
+| poko | chocolate |
 | prami | guloseima |
-| praso | bolacha, biscoito |
+| paku | bolacha, biscoito |
 | pramu | bala, caramelo |
-| prema | pizza |
+| paka | pizza |
 | preme | sanduíche |
-| premi | salgadinho, salgado de festa |
+| prafepresi | salgadinho, salgado de festa |
 | premo | batata frita |
-| premu | amendoim |
-| proma | cachaça |
+| pediprulo | amendoim |
+| promuprosi | cachaça |
 | prome | cerveja |
-| promi | refrigerante |
+| piku | refrigerante |
 | promo | suco |
 | pruma | droga |
-| prume | álcool |
+| pogipilo | álcool |
 | prumi | vício |
-| prumo | cigarro |
-| prumovi | fumar |
+| pozakopi | cigarro |
+| pozavi | fumar |
 | premesa | hambúrguer |
 | primu | chiclete |
-| prime | rosquinha |
-| primo | pirulito |
-| promasi | rum |
+| vulopresa | rosquinha |
+| promugeba | pirulito |
+| vodiprosi | rum |
 | pozasi | uísque |
 | utidasi | vodca |
 | opesosi | champanhe, espumante |
@@ -5717,28 +5717,28 @@
 | Palavra | Português |
 |---|---|
 | prafe | sal |
-| prafosu | cravo |
+| pukisu | cravo |
 | prafa | farinha |
 | prafi | ingrediente |
-| prafo | tempero |
+| puki | tempero |
 | prafu | fermento |
 | pridavi | grelhar |
-| prafori | erva de tempero, tempero verde |
+| pukiri | erva de tempero, tempero verde |
 | ufiasi | conservante |
 | prosisi | vinagre |
 | profosi | maionese |
 | pronesi | ketchup |
 | pronosi | mostarda |
-| praforu | orégano |
-| prafora | louro (o tempero) |
+| pukiru | orégano |
+| pukira | louro (o tempero) |
 | safari | açafrão |
 | paluri | hortelã |
-| propuru | coentro |
+| prakedori | coentro |
 | prenari | cominho |
 | alimuri | tomilho |
 | erimori | alecrim |
 | prukari | gengibre |
-| propuri | salsinha, salsa |
+| presidori | salsinha, salsa |
 | buvuri | manjericão |
 
 ## Insetos
@@ -5955,7 +5955,7 @@
 | profo | nata |
 | profisu | requeijão |
 | pradi | laticínio |
-| profu | iogurte |
+| peko | iogurte |
 | prusetoda | chantilly |
 | ubri pruse | leite condensado |
 
@@ -5991,7 +5991,7 @@
 | prolipedivi | jardinar, jardinagem |
 | gemida | parque de diversões |
 | izuzusa | montanha-russa |
-| praposi | anzol |
+| prudesi | anzol |
 | guda | carrossel |
 | gemixivo | roda-gigante |
 | asikopidi | bilheteria |
@@ -6744,7 +6744,7 @@
 | disoprodaki | molusco |
 | pruguki | crustáceo |
 | prenoki | cítrico |
-| pruneki | tubérculo |
+| pohoki | tubérculo |
 | praliki | conífera |
 | zareva | fotossíntese |
 
@@ -6805,19 +6805,19 @@
 | prodavi | criar bichos |
 | daxa | estância |
 | daxi | propriedade rural |
-| daxo | chácara, sítio |
+| yodidiso | chácara, sítio |
 | daxu | roça, lavoura |
 | dixa | pasto |
 | duxi | curral |
-| dixo | chiqueiro |
+| pribodiso | chiqueiro |
 | dixu | galinheiro |
-| doxa | silo |
+| prinodefu | silo |
 | doxe | celeiro |
 | daxabi | gaúcho |
-| daxe | fazenda |
+| duxu | fazenda |
 | dixi | estrebaria, estábulo |
 | pranedi | pomar |
-| prenudi | vinhedo, parreiral |
+| puhidi | vinhedo, parreiral |
 
 ## Nome de fora
 
@@ -7538,15 +7538,15 @@
 | Palavra | Português |
 |---|---|
 | pana | bloco |
-| pane | pedaço |
+| pupa | pedaço |
 | pani | fragmento |
 | peno | migalha |
 | pano | pó, poeira |
-| pona | montão |
+| ponesa | montão |
 | pone | monte, amontoado |
-| poni | pilha, coisas empilhadas |
+| papu | pilha, coisas empilhadas |
 | pono | montinho |
-| ponu | punhado |
+| busonesu | punhado |
 
 ## Pedra e terra
 
@@ -7697,13 +7697,13 @@
 | Palavra | Português |
 |---|---|
 | prula | selva |
-| prale | palmeira |
+| yoludire | palmeira |
 | prali | pinheiro |
 | prolisa | buquê |
 | prele | rosa, a flor |
 | proli | flor |
 | prolisi | pétala |
-| prilo | broto, botão de flor |
+| boliprile | broto, botão de flor |
 | pralu | arbusto |
 | izeri | trepadeira, cipó |
 | prile | planta |
@@ -7718,11 +7718,11 @@
 | prulo | semente |
 | priledi | estufa |
 | pudori | musgo |
-| dera | erva |
-| deri | muda, de planta |
+| pridi | erva |
+| botuprile | muda, de planta |
 | prila | tronco |
 | preluso | palha |
-| prilovi | brotar |
+| boliprilevi | brotar |
 | prana | abacaxi |
 | preluvi | capinar |
 | prolivi | florescer |
@@ -7803,7 +7803,7 @@
 
 | Palavra | Português |
 |---|---|
-| proya | passado do ponto |
+| proke | passado do ponto |
 | proye | bem passado |
 | proyo | mal passado |
 | pruyu | cremoso |
@@ -7814,8 +7814,8 @@
 
 | Palavra | Português |
 |---|---|
-| nuke | porção |
-| nuko | fatia |
+| pipa | porção |
+| pepo | fatia |
 | nuku | pitada |
 | viseru pa prusu | colher de chá |
 | viseru pa proxa | colher de sopa |
@@ -8224,7 +8224,7 @@
 | prese | jantar |
 | prisi | refeição |
 | preso | café da manhã |
-| presu | petisco |
+| prusa | petisco |
 | prisivi | fazer a refeição |
 | presevi | jantar |
 | prasavi | almoçar |
@@ -8827,13 +8827,13 @@
 | Palavra | Português |
 |---|---|
 | prapa | agricultura |
-| prape | pecuária |
+| prodavimo | pecuária |
 | prapi | cultivo |
-| prapo | pesca |
+| prudevimo | pesca |
 | prapu | caça |
-| prepa | touro |
+| predubute | touro |
 | prepe | boi |
-| prepi | gado |
+| predunuso | gado |
 | prepo | bezerro |
 | pripi | safra |
 | prapivi | cultivar |
@@ -8841,16 +8841,16 @@
 | pripu | semeadura |
 | pripuvi | semear |
 | prapabi | agricultor |
-| prepibi | vaqueiro, tropeiro |
+| predubi | vaqueiro, tropeiro |
 | pripasa | colheitadeira |
-| prepisi | esterco |
+| predupetu | esterco |
 | prapiru | praga da lavoura |
 | predo | cabra |
 | prapibi | camponês |
 | ganuvi | adubar |
 | ganusi | adubo, fertilizante |
 | ganuva | arar |
-| prapovi | pescar |
+| prudevi | pescar |
 
 ## Teste e método
 
@@ -8898,7 +8898,7 @@
 | egivimo | prática |
 | yapisi | fila, de gente |
 | yapivi | ficar em fila, enfileirar |
-| ponivi | empilhar |
+| papuvi | empilhar |
 | kopivi | embrulhar |
 | pivavi | colar com cola |
 | vovavi | martelar |
@@ -8991,23 +8991,23 @@
 | Palavra | Português |
 |---|---|
 | prupi | legume |
-| propa | couve |
+| pohe | couve |
 | prope | repolho |
 | propo | alface |
-| propu | rúcula |
+| pogidori | rúcula |
 | prupa | berinjela |
-| prupe | pimentão |
-| prupo | pepino |
+| pahi | pimentão |
+| pihu | pepino |
 | prupu | beterraba |
-| propi | espinafre |
+| pasodori | espinafre |
 | properi | brócolis |
 | propori | aipo, salsão |
-| prilori | aspargo |
+| xevaprile | aspargo |
 | prolari | nabo |
 | prolaru | rabanete |
 | prolira | alcachofra |
-| pruperi | quiabo |
-| prupori | chuchu |
+| pahiri | quiabo |
+| pihuri | chuchu |
 
 ## Viagem
 
@@ -9267,14 +9267,14 @@
 | pilo | água |
 | peli | gelo |
 | pule | óleo |
-| pelu | gasolina |
+| vidopule | gasolina |
 | pele | óleo diesel |
-| pela | petróleo |
-| palo | granizo |
+| pedipule | petróleo |
+| peligeba | granizo |
 | pala | geleira |
-| pale | iceberg |
+| pelipodu | iceberg |
 | pila | jorro |
-| pile | jato |
+| pula | jato |
 | polo | gota |
 | pilu | gotícula, respingo |
 | pelo | querosene |

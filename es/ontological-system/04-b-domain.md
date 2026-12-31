@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.063a_
+_Versión 0.064a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Persona y tiempo.
 | **O** | *bota* niña, chica |  | *boti* mujer, dama | *boto* niño, chico | *botu* niño o niña |
 | **U** |  | *bute* hombre | *buti* bebé | *buto* bebé (niño) |  |
 
-**Palabras más largas:** *betaduse* cuna, *betapema* chupete, *betaplavebi* niñera, *betari* cigüeña, *betasi* pañal, *betavido* cochecito de bebé, *bitobamo* derecho civil, *bitobamokahe* código civil, *bitonuso* sociedad, *bitosi* estatua, *botiberi* ginecólogo, *botikime* feminismo, *botiri* sirena, *botuberi* pediatra, *botuboru* sarampión, *botudako* jardín de infantes, preescolar, *botuname* pensión alimenticia, *buteprulo* semen.
+**Palabras más largas:** *betaduse* cuna, *betapema* chupete, *betaplavebi* niñera, *betari* cigüeña, *betasi* pañal, *betavido* cochecito de bebé, *bitobamo* derecho civil, *bitobamokahe* código civil, *bitonuso* sociedad, *bitosi* estatua, *botiberi* ginecólogo, *botikime* feminismo, *botiri* sirena, *botuberi* pediatra, *botuboru* sarampión, *botudako* jardín de infantes, preescolar, *botuname* pensión alimenticia, *botuprile* plantín, planta joven, *buteprulo* semen.
 
 ## B-K: Enfermedad y diagnóstico
 
@@ -156,7 +156,7 @@ Persona y forma.
 | **O** | *bosa* cabeza |  | *bosi* ojo |  |  |
 | **U** |  |  |  | *buso* mano |  |
 
-**Palabras más largas:** *basadi* ingle, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosavibe* capucha, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosibi* observador, observadora, espectador, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
+**Palabras más largas:** *basadi* ingle, *baseplasu* bostezar, *baseplirfa* chupar, *baseprado* tucán, *basisi* rodillera, *basivi* gatear, *besugube* gimnasia artística, *besunesura* obesidad, *besuplizo* inclinarse, *besupogi* metabolismo, *besusa* corteza, cuero, *besusi* prótesis, *besusike* tomografía, *besutelu* regadera, ducha (el aparato), *besuvoni* toalla, *biseboxu* dedo del pie, *bisedi* huella, *bisedosu* planta del pie, *bisegoma* ballet, *bisehi* sonido de pasos, *biseprotu* ciempiés, *bisesase* paso de peatones, *bisesi* pedal, *bisevi* tropezar, *bisevodu* patín del diablo, monopatín, *bosabeha* migraña, jaqueca, *bosatoli* derrame cerebral, ACV, *bosavi* asentir con la cabeza, *bosavibe* capucha, *bosaxivo* mareo, *bosibeha* conjuntivitis, *bosiberi* oftalmólogo, *bosibi* observador, observadora, espectador, *bosihi* guiñar el ojo, guiño, *bosiri* panda, *bosisipe* pupila, *bosiva* mirar fijamente, *bosivi* mirar, ver, *bosivu* espiar, *busonesu* puñado, *busonesuvi* arrugar papel, *busopide* lupa, *busoplirgi* frotar, *busosi* raqueta, *busoso* aplaudir, aplauso, *busosuko* pantalla táctil, *busovi* dar la mano, apretón de manos, *busovido* carretilla.
 
 ## B-F: Rostro y espalda
 
@@ -224,7 +224,7 @@ Persona y vínculos.
 | **O** | *bola* familia | *bole* hijastra | *boli* hijo | *bolo* nieto | *bolu* hijastro |
 | **U** | *bula* nieta | *bule* bisnieta | *buli* nieta o nieto | *bulo* hermano | *bulu* bisnieto |
 
-**Palabras más largas:** *bolabamo* derecho de familia, *bolidabe* colonia, *bolidabevi* colonizar, *bulofi* gemelo, gemela.
+**Palabras más largas:** *bolabamo* derecho de familia, *bolidabe* colonia, *bolidabevi* colonizar, *boliprile* brote, botón de flor, *boliprilevi* brotar, *bulofi* gemelo, gemela.
 
 ## B-X: Vello y cabello
 
@@ -252,7 +252,7 @@ Persona y profundidad.
 | **O** |  | *boye* llorar | *boyi* músculo | *boyo* sudar |  |
 | **U** | *buya* grasa | *buye* piel |  |  | *buyu* babear, salivar |
 
-**Palabras más largas:** *bayavi* lagrimear, *bayobeha* artritis, *bayoberi* ortopedista, *bayopluvi* fracturar, *bayosike* rayos X, radiografía, *bayotoli* fractura, *bayuvi* escupir, *beyabeha* anemia, *beyadave* arteria, *beyadevi* vaso sanguíneo, *beyanesu* presión arterial, *beyanesura* presión alta, *beyaplisa* sangrar, *beyaproda* sanguijuela, *beyapule* colesterol, *beyaru* garrapata, *beyasi* toalla sanitaria, compresa higiénica, *beyati* menstruación, *beyavolu* capilar, *beyesa* várices, varices, *biyaki* mamífero, *biyasi* biberón, mamadera, *biyavi* amamantar, *biyoberi* neurólogo, *boyibera* fisioterapia, *boyitoli* calambre, *buyeberi* dermatólogo, *buyebeya* hematoma, moretón, *buyeboru* varicela, *buyebure* cosmético, *buyegeba* hinchazón, *buyegebavi* hincharse, *buyepilo* sudor, *buyepilosi* desodorante, *buyepogi* picazón, *buyesa* ampolla, *buyesase* cicatriz, *buyeseki* tatuaje, *buyesi* callo, *buyesu* verruga, *buyevibe* ropa interior, *buyevobi* calzón, bragas, *buyevolu* sutura, *buyevoluvi* suturar.
+**Palabras más largas:** *bayavi* lagrimear, *bayobeha* artritis, *bayoberi* ortopedista, *bayopluvi* fracturar, *bayosike* rayos X, radiografía, *bayotoli* fractura, *bayuvi* escupir, *beyabeha* anemia, *beyadave* arteria, *beyadevi* vaso sanguíneo, *beyanesu* presión arterial, *beyanesura* presión alta, *beyaplisa* sangrar, *beyaproda* sanguijuela, *beyapule* colesterol, *beyaru* garrapata, *beyasi* toalla sanitaria, compresa higiénica, *beyati* menstruación, *beyavolu* capilar, *beyesa* várices, varices, *biyaki* mamífero, *biyasi* biberón, mamadera, *biyavi* amamantar, *biyoberi* neurólogo, *boyibera* fisioterapia, *boyitoli* calambre, *buyeberi* dermatólogo, *buyebeya* hematoma, moretón, *buyeboru* varicela, *buyebure* cosmético, *buyegeba* hinchazón, *buyegebavi* hincharse, *buyepilo* sudor, *buyepilosi* desodorante, *buyepogi* picazón, *buyesa* ampolla, *buyesase* cicatriz, *buyeseki* tatuaje, *buyesi* callo, *buyesu* verruga, *buyevi* pelar, *buyevibe* ropa interior, *buyevobi* calzón, bragas, *buyevolu* sutura, *buyevoluvi* suturar.
 
 ## B-Z: Movimiento en el aire y en el agua
 

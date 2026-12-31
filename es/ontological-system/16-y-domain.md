@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · Español · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versión 0.063a_
+_Versión 0.064a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -87,7 +87,7 @@ Profundidad y lugar.
 | **O** | *yoda* cañón (valle profundo) |  | *yodi* campo, prado |  | *yodu* barranco, acantilado |
 | **U** | *yuda* cráter |  | *yudi* cueva | *yudo* agujero, hoyo | *yudu* abismo |
 
-**Palabras más largas:** *yudodi* madriguera, *yudodu* grieta profunda, *yudovi* perforar, *yudovoni* encaje.
+**Palabras más largas:** *yodidiso* chacra, finca pequeña, *yudodi* madriguera, *yudodu* grieta profunda, *yudovi* perforar, *yudovoni* encaje.
 
 ## Y-L: Aguas y costa
 
@@ -101,7 +101,7 @@ Profundidad y vínculos.
 | **O** | *yola* desembocadura |  | *yoli* curso del río | *yolo* arroyo pequeño | *yolu* playa |
 | **U** |  | *yule* ola | *yuli* costa, orilla (del mar) |  |  |
 
-**Palabras más largas:** *yeliri* alga, *yoluvibe* bikini, *yuleva* maremoto, tsunami, *yulevosu* microondas.
+**Palabras más largas:** *yeliri* alga, *yoludire* palmera, *yoluvibe* bikini, *yuleva* maremoto, tsunami, *yulevosu* microondas.
 
 ## Contrarios con Y
 

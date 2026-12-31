@@ -4,6 +4,17 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.064a (diciembre de 2026)
+
+La comida, la cocina y el campo están en orden.
+
+- **65 compuestas nuevas:** *yodidiso* chacra, *pozaprifo* tocino, *pozakopi* cigarrillo.
+- **Series que se pueden adivinar:** las hojas terminan en *dori* (*pasodori* espinaca, *pogidori* rúcula), y los aceites en *pule* (*pranepule* aceite de oliva, *vidopule* gasolina).
+- **Fáciles de recordar:** *prafepresi* bocadito salado, *vulopresa* dona, *promugeba* chupetín.
+- **31 palabras cortas y expresiones** también cambiaron, como *poho* papa, *paka* pizza, *pahu* naranja (la fruta).
+- **Tres familias nuevas:** *P-H* frutas y verduras, *P-K* cocina y *P-P* porciones.
+- **Traductor:** en portugués y español, "como" de comer ya no se confunde con "como" de comparar, ni la fruta naranja con el color; en japonés, pedir comida, tío, tía y fruta madura salen bien.
+
 ## 0.063a (diciembre de 2026)
 
 La casa, los objetos, los aparatos y la ropa están en orden.

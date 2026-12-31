@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.063a_
+_バージョン0.064a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -212,7 +212,7 @@ _バージョン0.063a_
 | **O** | *voda* 船 | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート | *vudo* 駅 | *vudu* 停留所 |
 
-**もっと長い単語：** *vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodavi* 航海する、*vodipabe* マスト、帆柱、*vodisi* 帆。
+**もっと長い単語：** *vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vaduvi* こぐ、*vidodi* 車庫、ガレージ、*vidopule* ガソリン、*vidosoka* バックミラー、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vodavi* 航海する、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisi* 帆。
 
 ## V-L：糸・宝石・かばん
 
@@ -226,7 +226,7 @@ _バージョン0.063a_
 | **O** |  | *vole* リュックサック |  | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン |  | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevoni* 編み物、*valevonivi* 編み物をする、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
 
 ## V-X：衣装と織物
 

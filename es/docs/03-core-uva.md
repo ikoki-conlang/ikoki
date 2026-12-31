@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versión 0.063a_
+_Versión 0.064a_
 
 ## Definición
 
@@ -56,7 +56,7 @@ En las palabras de dos sílabas la primera vocal también trabaja. Separa las fi
 
 ### Agua, del chorro a la gotita
 
-| *pila* | *pile* | *pilo* | *polo* | *pilu* |
+| *pila* | *pula* | *pilo* | *polo* | *pilu* |
 |---|---|---|---|---|
 | borbotón | chorro | agua | gota | gotita |
 

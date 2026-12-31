@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.063a_
+_Versión 0.064a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,13 +46,46 @@ _Versión 0.063a_
 | *aipu* | obligar | *upia* | dejar libre para elegir |
 | *aipi* | divulgar | *ipia* | censurar |
 
-## P-P: Materia en sí
+## P-P: La materia y las porciones
 
 Materia y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  |  | *papi* materia |  |  |
+| **A** |  |  | *papi* materia, material |  | *papu* pila (de cosas) |
+| **E** |  |  |  | *pepo* rebanada |  |
+| **I** | *pipa* porción |  |  |  |  |
+| **U** | *pupa* pedazo |  |  |  |  |
+
+**Palabras más largas:** *papuvi* apilar, amontonar.
+
+## P-H: Frutas y verduras
+
+Materia y habla: lo que da la tierra y va a la boca.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paha* mango |  | *pahi* pimiento, morrón |  | *pahu* naranja (la fruta) |
+| **E** |  | *pehe* cebolla |  |  |  |
+| **I** | *piha* nuez |  |  |  | *pihu* pepino |
+| **O** |  | *pohe* col rizada |  | *poho* papa |  |
+| **U** | *puha* calabaza, zapallo |  | *puhi* uva |  |  |
+
+**Palabras más largas:** *pahara* papaya, *pahiri* quimbombó, okra, *pahuri* mandarina, *pihara* castaña, *pihari* almendra, *piharu* avellana, *pihuri* chayote, *pohoki* tubérculo, *pohosi* puré, *puharu* calabacín, *puhidi* viñedo, *puhisu* pasa de uva.
+
+## P-K: Cocina
+
+Materia y conocimiento: lo que se prepara.
+
+| | A | E | I | O | U |
+|---|---|---|---|---|---|
+| **A** | *paka* pizza |  |  |  | *paku* galleta |
+| **E** |  |  |  | *peko* yogur |  |
+| **I** |  |  | *piki* merienda |  | *piku* refresco, gaseosa |
+| **O** |  |  |  | *poko* chocolate |  |
+| **U** |  |  | *puki* condimento |  |  |
+
+**Palabras más largas:** *pukira* laurel, *pukiri* hierbas de cocina, *pukiru* orégano, *pukisu* clavo de olor, *pukivi* sazonar.
 
 ## P-T: Lo que deja el tiempo
 
@@ -99,7 +132,7 @@ Materia y ritmo.
 | **O** |  |  | *pogi* fuego |  |  |
 | **U** | *puga* fogata | *puge* llama (del fuego) |  | *pugo* brasa | *pugu* chispa |
 
-**Palabras más largas:** *pogihi* fuegos artificiales, *pogipodu* volcán, *pogiri* fénix, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar, *pugesu* encendedor.
+**Palabras más largas:** *pogidori* rúcula, *pogihi* fuegos artificiales, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar, *pugesu* encendedor.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -124,7 +157,7 @@ Materia y forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* oro |
 
-**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* cremallera, cierre de ropa, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía).
+**Palabras más largas:** *pasodave* vía férrea, ferrocarril, *pasodi* mina, *pasodori* espinaca, *pasokopi* papel de aluminio, *pasopovi* soldadura, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* cremallera, cierre de ropa, *pasosi* aleación, *pasovi* minar, extraer mineral, *pasovido* tren, *pasubi* herrero, *pasudi* riel, vía del tren, *pasusi* acero, *pasuso* plomo, *pesose* latón, *pesosi* bronce, *posubi* enano (de fantasía).
 
 ## P-F: Limpieza
 
@@ -148,11 +181,11 @@ Materia y cantidad.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pana* bloque | *pane* pedazo | *pani* fragmento | *pano* polvo |  |
+| **A** | *pana* bloque |  | *pani* fragmento | *pano* polvo |  |
 | **E** |  |  |  | *peno* migaja |  |
-| **O** | *pona* montón grande | *pone* montón | *poni* pila (de cosas) | *pono* montoncito | *ponu* puñado |
+| **O** |  | *pone* montón |  | *pono* montoncito |  |
 
-**Palabras más largas:** *panokena* cernidor, *panokenavi* cernir, *panopudo* yeso, *panosi* cemento, *panovavo* plumero, *panovosu* aspiradora, *ponivi* apilar, amontonar, *ponuvi* arrugar papel.
+**Palabras más largas:** *panokena* cernidor, *panokenavi* cernir, *panopudo* yeso, *panosi* cemento, *panovavo* plumero, *panovi* triturar, *panovosu* aspiradora, *ponesa* montón grande.
 
 ## P-D: Piedra y tierra
 
@@ -166,7 +199,7 @@ Materia y lugar.
 | **O** |  |  |  |  | *podu* montaña |
 | **U** |  |  |  | *pudo* piedra |  |
 
-**Palabras más largas:** *pedipudo* ladrillo, *pedivavo* pala, *pedivi* cavar, *pidegeba* canica, bolita, *pudodega* losa, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudoseki* mosaico, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
+**Palabras más largas:** *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedivavo* pala, *pedivi* cavar, *pidegeba* canica, bolita, *pudodega* losa, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudoseki* mosaico, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
 
 ## P-L: Agua, aceite y hielo
 
@@ -174,13 +207,13 @@ Materia y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pala* glaciar | *pale* iceberg |  | *palo* granizo | *palu* copo de nieve, copo |
-| **E** | *pela* petróleo | *pele* diésel | *peli* hielo | *pelo* queroseno | *pelu* gasolina |
-| **I** | *pila* borbotón | *pile* chorro |  | *pilo* agua | *pilu* gotita, salpicadura |
+| **A** | *pala* glaciar |  |  |  | *palu* copo de nieve, copo |
+| **E** |  | *pele* diésel | *peli* hielo | *pelo* queroseno |  |
+| **I** | *pila* borbotón |  |  | *pilo* agua | *pilu* gotita, salpicadura |
 | **O** |  |  |  | *polo* gota |  |
-| **U** |  | *pule* aceite |  |  |  |
+| **U** | *pula* chorro | *pule* aceite |  |  |  |
 
-**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *pilevi* enjuagar, *pilobi* plomero, *pilodave* tubo, caño, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *piloprado* pato, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *piluvi* salpicar, *polosi* embudo, *pulepriko* pintura al óleo.
+**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *peligeba* granizo, *pelipodu* iceberg, *pilobi* plomero, *pilodave* tubo, caño, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *pilopozavi* cocinar al vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *piluvi* salpicar, *polosi* embudo, *pulavi* enjuagar, *puleprane* aceituna, *pulepriko* pintura al óleo.
 
 ## P-X: Posición en la disputa
 
@@ -211,7 +244,7 @@ Materia y altura.
 | **O** | *poza* humo |  |  |  |  |
 | **U** |  | *puze* aire |  |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozasi* whisky, *puzebeha* bronquitis, *puzegeba* globo, *puzehoma* falta de aire, *puzeva* jadear.
+**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozakopi* cigarrillo, *pozaprifo* tocino, *pozasi* whisky, *pozavi* fumar, *puzebeha* bronquitis, *puzegeba* globo, *puzehoma* falta de aire, *puzeva* jadear.
 
 ## Contrarios con P
 

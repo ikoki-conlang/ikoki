@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -212,7 +212,7 @@ Making and place.
 | **O** | *voda* ship | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
 | **U** | *vuda* airport | *vude* port, harbor | *vudi* route | *vudo* station | *vudu* stop (bus stop) |
 
-**Longer words:** *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vaduvi* to row, *vidodi* garage, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodavi* to sail, *vodipabe* mast, *vodisi* sail.
+**Longer words:** *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vaduvi* to row, *vidodi* garage, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vodavi* to sail, *vodipabe* mast, *vodiprosi* rum, *vodisi* sail.
 
 ## V-L: Threads, jewels and bags
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevoni* knitting, *valevonivi* to knit, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 

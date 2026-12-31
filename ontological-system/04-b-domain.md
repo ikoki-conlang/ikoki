@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.063a_
+_Version 0.064a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -58,7 +58,7 @@ Person and time.
 | **O** | *bota* girl |  | *boti* woman, lady | *boto* boy | *botu* child |
 | **U** |  | *bute* man | *buti* baby | *buto* baby (boy) |  |
 
-**Longer words:** *betaduse* cradle, crib, *betapema* pacifier, *betaplavebi* nanny, *betari* stork, *betasi* diaper, *betavido* baby stroller, stroller, *bitobamo* civil law, *bitobamokahe* civil code, *bitonuso* society, *bitosi* statue, *botiberi* gynecologist, *botikime* feminism, *botiri* mermaid, *botuberi* pediatrician, *botuboru* measles, *botudako* kindergarten, preschool, *botuname* alimony, child support, *buteprulo* semen.
+**Longer words:** *betaduse* cradle, crib, *betapema* pacifier, *betaplavebi* nanny, *betari* stork, *betasi* diaper, *betavido* baby stroller, stroller, *bitobamo* civil law, *bitobamokahe* civil code, *bitonuso* society, *bitosi* statue, *botiberi* gynecologist, *botikime* feminism, *botiri* mermaid, *botuberi* pediatrician, *botuboru* measles, *botudako* kindergarten, preschool, *botuname* alimony, child support, *botuprile* seedling, *buteprulo* semen.
 
 ## B-K: Disease and diagnosis
 
@@ -156,7 +156,7 @@ Person and form.
 | **O** | *bosa* head |  | *bosi* eye |  |  |
 | **U** |  |  |  | *buso* hand |  |
 
-**Longer words:** *basadi* groin, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosavibe* hood, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosibi* observer, spectator, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
+**Longer words:** *basadi* groin, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosavibe* hood, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosibi* observer, spectator, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busonesu* handful, *busonesuvi* to crumple, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
 
 ## B-F: Face and back
 
@@ -224,7 +224,7 @@ Person and links.
 | **O** | *bola* family | *bole* stepdaughter | *boli* son | *bolo* grandson | *bolu* stepson |
 | **U** | *bula* granddaughter | *bule* great-granddaughter | *buli* grandchild | *bulo* brother | *bulu* great-grandson |
 
-**Longer words:** *bolabamo* family law, *bolidabe* colony, *bolidabevi* to colonize, *bulofi* twin.
+**Longer words:** *bolabamo* family law, *bolidabe* colony, *bolidabevi* to colonize, *boliprile* bud, sprout, *boliprilevi* to sprout, *bulofi* twin.
 
 ## B-X: Body hair and hair
 
@@ -252,7 +252,7 @@ Person and depth.
 | **O** |  | *boye* to cry, to weep | *boyi* muscle | *boyo* to sweat |  |
 | **U** | *buya* fat (substance) | *buye* skin |  |  | *buyu* to drool |
 
-**Longer words:** *bayavi* to water (eyes), *bayobeha* arthritis, *bayoberi* orthopedist, *bayopluvi* to fracture, *bayosike* X-ray, *bayotoli* fracture, *bayuvi* to spit, *beyabeha* anemia, *beyadave* artery, *beyadevi* blood vessel, *beyanesu* blood pressure, *beyanesura* high blood pressure, *beyaplisa* to bleed, *beyaproda* leech, *beyapule* cholesterol, *beyaru* tick (animal), *beyasi* sanitary pad, *beyati* menstruation, menstrual period, *beyavolu* capillary, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *biyoberi* neurologist, *boyibera* physical therapy, physiotherapy, *boyitoli* cramp, *buyeberi* dermatologist, *buyebeya* bruise, *buyeboru* chickenpox, *buyebure* cosmetic, *buyegeba* swelling, *buyegebavi* to swell, *buyepilo* sweat, *buyepilosi* deodorant, *buyepogi* itch, *buyesa* blister, *buyesase* scar, *buyeseki* tattoo, *buyesi* callus, *buyesu* wart, *buyevibe* underwear, *buyevobi* panties, *buyevolu* suture, stitches, *buyevoluvi* to suture.
+**Longer words:** *bayavi* to water (eyes), *bayobeha* arthritis, *bayoberi* orthopedist, *bayopluvi* to fracture, *bayosike* X-ray, *bayotoli* fracture, *bayuvi* to spit, *beyabeha* anemia, *beyadave* artery, *beyadevi* blood vessel, *beyanesu* blood pressure, *beyanesura* high blood pressure, *beyaplisa* to bleed, *beyaproda* leech, *beyapule* cholesterol, *beyaru* tick (animal), *beyasi* sanitary pad, *beyati* menstruation, menstrual period, *beyavolu* capillary, *beyesa* varicose veins, *biyaki* mammal, *biyasi* baby bottle, *biyavi* to breastfeed, *biyoberi* neurologist, *boyibera* physical therapy, physiotherapy, *boyitoli* cramp, *buyeberi* dermatologist, *buyebeya* bruise, *buyeboru* chickenpox, *buyebure* cosmetic, *buyegeba* swelling, *buyegebavi* to swell, *buyepilo* sweat, *buyepilosi* deodorant, *buyepogi* itch, *buyesa* blister, *buyesase* scar, *buyeseki* tattoo, *buyesi* callus, *buyesu* wart, *buyevi* to peel, *buyevibe* underwear, *buyevobi* panties, *buyevolu* suture, stitches, *buyevoluvi* to suture.
 
 ## B-Z: Movement in air and water
 

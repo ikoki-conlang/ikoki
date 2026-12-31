@@ -283,7 +283,7 @@
 | Da gi bam boli. | こちらは私の息子です。 | This is my son. |
 | Vofi pri ogi. | 乗客が待っています。 | The passenger is waiting. |
 | Vofi to ika vadevile. | 乗客がスーツケースを忘れました。 | The passenger forgot the suitcase. |
-| Vido gi pe pelu. | 車はガソリンがありません。 | The car is out of gas. |
+| Vido gi pe vidopule. | 車はガソリンがありません。 | The car is out of gas. |
 | Sekikuho gi safi. | 信号は赤です。 | The traffic light is red. |
 | Ope xe pi debo. | 角を右に曲がって。 | Turn right at the corner. |
 | Ado devi gi oviso. | 次の通りは通れません。 | The next street is closed. |
@@ -520,7 +520,7 @@
 | Mibe pa debi to aiha kisovi presi, pilo la bure. | 州政府は食料、水、薬を送ると約束しました。 | The state government promised to send food, water and medicine. |
 | Ka mi evi ma uda vibe pu dege. | 手伝いたい人は、体育館に服を持っていけます。 | Anyone who wants to help can take clothes to the gymnasium. |
 | Taka gi fe telu pi tanosodi. | 週末はさらに雨の予報です。 | The forecast is for more rain over the weekend. |
-| Nema pa pelu ahimu te ize pi ado tune. | ガソリンの値段は来月上がりそうです。 | The price of gasoline should go up next month. |
+| Nema pa vidopule ahimu te ize pi ado tune. | ガソリンの値段は来月上がりそうです。 | The price of gasoline should go up next month. |
 | Kiyu to aiku zido afa pedi. | 科学者たちは地球に似た惑星を発見しました。 | Scientists discovered a planet similar to Earth. |
 | No atrikopi to imi atrigemi. | 少ない票の差で選挙が決まりました。 | The election was decided by a few votes. |
 | Vume pa Brasili to ifu gime, uni pu uno. | ブラジル代表は二対一で試合に勝ちました。 | The Brazilian team won the game, two to one. |
@@ -549,7 +549,7 @@
 | Pu ake uku di gi odino, aisu sodivavo pi dali pa presa. | 焼けたかどうかを知るには、ケーキの真ん中にフォークを刺します。 | To know if it is ready, stick a fork in the middle of the cake. |
 | Li sodivavo isa uyila, presa gi odino. | フォークに何もつかなければ、ケーキはできあがりです。 | If the fork comes out dry, the cake is ready. |
 | Imo ure atu uso. | 切る前に冷まします。 | Let it cool before cutting. |
-| Ga pilo prame po gro pruse, la bozo ze. | 少しの牛乳でチョコレートを溶かして、上からかけます。 | Melt the chocolate with a little milk, and pour it on top. |
+| Ga pilo poko po gro pruse, la bozo ze. | 少しの牛乳でチョコレートを溶かして、上からかけます。 | Melt the chocolate with a little milk, and pour it on top. |
 
 ## 職場で · Pi Vimo
 
@@ -938,8 +938,8 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Aise prane, la vasopluvi pruno. | 果物を洗って、玉ねぎを切ります。 | Wash the fruit, and chop the onion. |
-| Praya prifo, po gro pa pronusi. | 少しのオリーブオイルで肉をいためます。 | Fry the meat, with a little olive oil. |
+| Aise prane, la vasopluvi pehe. | 果物を洗って、玉ねぎを切ります。 | Wash the fruit, and chop the onion. |
+| Praya prifo, po gro pa pranepule. | 少しのオリーブオイルで肉をいためます。 | Fry the meat, with a little olive oil. |
 | Prefa eti gi ariyu, lo prifo ite gi uyira. | ご飯はもう炊けましたが、肉はまだ生です。 | The rice is already cooked, but the meat is still raw. |
 | Nuku pa prafe gi hu ine. | 塩ひとつまみで十分です。 | A pinch of salt is enough. |
 | Proxa gi pruko: emu promu. | スープがすっぱいです：砂糖が必要です。 | The soup is sour: it needs sugar. |
@@ -966,7 +966,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Pi tone, daxabi eda pu dixa. | 朝、ガウチョは牧草地へ行きます。 | In the morning, the gaucho goes to the pasture. |
-| Prepibi prusevi, epe duxi. | 牛飼いは囲いのそばで乳をしぼります。 | The cowboy milks, beside the corral. |
+| Predubi prusevi, epe duxi. | 牛飼いは囲いのそばで乳をしぼります。 | The cowboy milks, beside the corral. |
 | Prapabi pripuvi prino atu telu. | 農夫は雨の前にとうもろこしをまきます。 | The farmer sows the corn before the rain. |
 | Pripa to gi afimu pi da tonu. | 今年は豊作でした。 | The harvest was good this year. |
 

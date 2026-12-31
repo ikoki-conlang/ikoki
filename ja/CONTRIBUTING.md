@@ -2,7 +2,7 @@
 
 *[English](../CONTRIBUTING.md) · [Português](../pt/CONTRIBUTING.md) · [Español](../es/CONTRIBUTING.md) · 日本語*
 
-_バージョン0.063a_
+_バージョン0.064a_
 
 issueは、日本語、英語、ポルトガル語、スペイン語のどれでもかまいません。
 

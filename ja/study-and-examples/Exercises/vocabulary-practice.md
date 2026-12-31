@@ -9,7 +9,7 @@
 1. *kida* 博士課程、*kide* 修士課程、*kidi* 大学の学部課程、**?**、*kidu* 小・中学校の課程
 2. *nisa* キロメートル、*nise* メートル、*nisi* 尺度、**?**、*nisu* ミリメートル
 3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
-4. *pona* 大きな山（物の）、*pone* 山積み、*poni* 積み重ね、**?**、*ponu* ひとにぎり
+4. *ponesa* 大きな山（物の）、*pone* 山積み、*papu* 積み重ね、**?**、*busonesu* ひとにぎり
 5. *vefa* パイロット、**?**、*vefi* 係員、*vefo* ウェイター、*vefu* 受付
 6. *muda* 王国、*dabedela* 県、*mudi* 地方、**?**、*mudu* 地区
 7. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
@@ -19,7 +19,7 @@
 
 1. *kido*、高校の課程
 2. *niso*、センチメートル
-3. *prafo*、調味料
+3. *puki*、調味料
 4. *pono*、小さな山（物の）
 5. *vefe*、消防士
 6. *dobipedi*、市町村

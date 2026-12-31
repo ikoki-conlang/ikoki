@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.063a_
+_バージョン0.064a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -69,7 +69,7 @@ _バージョン0.063a_
 | **E** | *neka* 最大 |  | *neki* 平均 |  | *neku* 最小 |
 | **I** |  |  | *niki* 計算 |  |  |
 | **O** | *noka* 千の位 | *noke* 百の位 | *noki* 数 | *noko* 十の位 | *noku* 数字（一桁） |
-| **U** |  | *nuke* 一人前 |  | *nuko* 一切れ | *nuku* ひとつまみ |
+| **U** |  |  |  |  | *nuku* ひとつまみ |
 
 **もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士。
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · Español · [日本語](../../ja/ontological-system/13-d-domain.md)*
 
-_Versión 0.063a_
+_Versión 0.064a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -148,12 +148,12 @@ Lugar y vida.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dara* universo |  | *dari* naturaleza | *daro* luna | *daru* mala hierba |
-| **E** | *dera* hierba |  | *deri* plantín, planta joven |  | *deru* río |
+| **E** |  |  |  |  | *deru* río |
 | **I** |  | *dire* árbol |  | *diro* rama |  |
 | **O** | *dora* cielo |  | *dori* hoja (de planta) |  |  |
 | **U** |  | *dure* sol |  | *duro* arroyo | *duru* charco |
 
-**Palabras más largas:** *darihi* paisaje, *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivavo* rastrillo, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durevubo* gorra, *durori* trucha.
+**Palabras más largas:** *darihi* paisaje, *derura* hipopótamo, *deruri* carpincho, capibara, *deruru* nutria, *direbi* druida, *direbuye* corteza de árbol, *direri* orquídea, *direvavo* hacha, *dirora* orangután, *dirovi* podar, *dorakeyi* astronomía, *doripresi* verdura, *doriri* helecho, *doriro* trébol, *doriru* oruga, *dorivavo* rastrillo, *dorivile* bolsita de té, *durepide* gafas de sol, lentes de sol, *durepovi* protector solar, bloqueador solar, *dureri* hierba de San Juan, *dureru* manzanilla, *dureviko* energía solar, *durevubo* gorra, *durori* trucha.
 
 ## D-S: Partes de la casa
 
@@ -225,10 +225,10 @@ Lugar y lado.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daxa* estancia | *daxe* hacienda, granja | *daxi* propiedad rural | *daxo* chacra, finca pequeña | *daxu* campo de cultivo |
-| **I** | *dixa* pasto, pastizal |  | *dixi* establo, caballeriza | *dixo* chiquero | *dixu* gallinero |
-| **O** | *doxa* silo | *doxe* granero |  |  |  |
-| **U** | *duxa* colchón |  | *duxi* corral | *duxo* lago |  |
+| **A** | *daxa* estancia |  | *daxi* propiedad rural |  | *daxu* campo de cultivo |
+| **I** | *dixa* pasto, pastizal |  | *dixi* establo, caballeriza |  | *dixu* gallinero |
+| **O** |  | *doxe* granero |  |  |  |
+| **U** | *duxa* colchón |  | *duxi* corral | *duxo* lago | *duxu* hacienda, granja |
 
 **Palabras más largas:** *daxabi* gaucho, *duxoboru* malaria.
 
