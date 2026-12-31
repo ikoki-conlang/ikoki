@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.061a_
+_バージョン0.061b_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -194,6 +194,8 @@ _バージョン0.061a_
 |---|---|---|---|---|---|
 | **A** | *tata* 塔の時計 | *tate* 時計 |  | *tato* 目覚まし時計 | *tatu* 腕時計 |
 | **E** |  | *tete* 振り子 |  |  |  |
+
+**もっと長い単語：** *tatebi* 時計職人。
 
 ## Tのある反対語
 

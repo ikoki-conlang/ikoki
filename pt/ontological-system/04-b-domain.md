@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · Português · [Español](../../es/ontological-system/04-b-domain.md) · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versão 0.061a_
+_Versão 0.061b_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ Pessoa e fazer.
 | **O** | *bova* correr | *bove* pular | *bovi* andar | *bovo* andar devagar |  |
 | **U** | *buva* chutar |  | *buvi* pisar, passo | *buvo* fígado | *buvu* cheirar |
 
-**Palavras maiores:** *bavibi* observador, *bavudi* piquenique, *bevabi* aeromoça, comissário de bordo, *bevare* gaivota, *bevari* andorinha, *bevati* voo, *bevidi* cabo, alça, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovari* ema, *bovedi* cama elástica, trampolim, *bovera* canguru, *bovevo* quicar, *bovibi* pedestre, *boviti* desfile, *bovivu* mancar, *bovori* bicho-preguiça, *buvobeha* hepatite, *buvuri* manjericão.
+**Palavras maiores:** *bavudi* piquenique, *bevabi* aeromoça, comissário de bordo, *bevare* gaivota, *bevari* andorinha, *bevati* voo, *bevidi* cabo, alça, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovari* ema, *bovedi* cama elástica, trampolim, *bovera* canguru, *bovevo* quicar, *bovibi* pedestre, *boviti* desfile, *bovivu* mancar, *bovori* bicho-preguiça, *buvobeha* hepatite, *buvuri* manjericão.
 
 ## B-R: Saúde e vida
 
@@ -156,7 +156,7 @@ Pessoa e forma.
 | **O** | *bosa* cabeça |  | *bosi* olho |  |  |
 | **U** |  |  |  | *buso* mão |  |
 
-**Palavras maiores:** *basadi* virilha, *baseplasu* bocejar, *baseplirfa* chupar, *baseprado* tucano, *basisi* joelheira, *basivi* engatinhar, *besugube* ginástica olímpica, *besunesura* obesidade, *besuplizo* inclinar-se, *besupogi* metabolismo, *besusa* casca, couro, *besusi* prótese, *besusike* tomografia, *besutelu* chuveiro, *besuvoni* toalha, *biseboxu* dedo do pé, *bisedi* pegada, *bisedosu* sola do pé, *bisegoma* balé, *bisehi* som de passo, *biseprotu* centopeia, *bisesase* faixa de pedestres, *bisesi* pedal, *bisevi* tropeçar, *bisevodu* patinete, *bosabeha* enxaqueca, *bosatoli* derrame cerebral, AVC, *bosavi* acenar com a cabeça, *bosaxivo* tontura, *bosibeha* conjuntivite, *bosiberi* oftalmologista, *bosihi* piscar o olho, piscadela, *bosiri* panda, *bosisipe* pupila (do olho), *bosiva* encarar, *bosivi* olhar, assistir, *bosivu* espiar, *busopide* lupa, *busoplirgi* esfregar, *busosi* raquete, *busoso* aplaudir, aplauso, bater palmas, *busosuko* tela sensível ao toque, *busovi* apertar a mão, aperto de mão, *busovido* carrinho de mão.
+**Palavras maiores:** *basadi* virilha, *baseplasu* bocejar, *baseplirfa* chupar, *baseprado* tucano, *basisi* joelheira, *basivi* engatinhar, *besugube* ginástica olímpica, *besunesura* obesidade, *besuplizo* inclinar-se, *besupogi* metabolismo, *besusa* casca, couro, *besusi* prótese, *besusike* tomografia, *besutelu* chuveiro, *besuvoni* toalha, *biseboxu* dedo do pé, *bisedi* pegada, *bisedosu* sola do pé, *bisegoma* balé, *bisehi* som de passo, *biseprotu* centopeia, *bisesase* faixa de pedestres, *bisesi* pedal, *bisevi* tropeçar, *bisevodu* patinete, *bosabeha* enxaqueca, *bosatoli* derrame cerebral, AVC, *bosavi* acenar com a cabeça, *bosaxivo* tontura, *bosibeha* conjuntivite, *bosiberi* oftalmologista, *bosibi* observador, observadora, espectador, *bosihi* piscar o olho, piscadela, *bosiri* panda, *bosisipe* pupila (do olho), *bosiva* encarar, *bosivi* olhar, assistir, *bosivu* espiar, *busopide* lupa, *busoplirgi* esfregar, *busosi* raquete, *busoso* aplaudir, aplauso, bater palmas, *busosuko* tela sensível ao toque, *busovi* apertar a mão, aperto de mão, *busovido* carrinho de mão.
 
 ## B-F: Rosto e costas
 

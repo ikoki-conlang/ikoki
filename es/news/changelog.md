@@ -4,6 +4,12 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.061b (diciembre de 2026)
+
+- **Temas en orden.** 283 palabras pasaron al tema al que realmente pertenecen: la palta estaba en lácteos, la cucaracha en luz y la mula en bolsos.
+- **Menos temas.** Se juntaron los repetidos y los muy pequeños: de 328 a 292.
+- **Corregido:** explicaciones del origen de algunas palabras que ya no coincidían con ellas, y tres derivadas cuya base había cambiado: *bosibi* observador, *tatebi* relojero, *zurodi* candelabro.
+
 ## 0.061a (diciembre de 2026)
 
 Las palabras que sonaban demasiado parecidas ahora están lejos una de la otra.

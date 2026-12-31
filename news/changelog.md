@@ -4,6 +4,12 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.061b (December 2026)
+
+- **Subjects in order.** 283 words moved to the subject they really belong to: avocado was under dairy, cockroach under light, and mule under bags.
+- **Fewer subjects.** Repeated and tiny ones were joined: from 328 to 292.
+- **Fixed:** explanations of where a word comes from that no longer matched it, and three derived words whose base had changed: *bosibi* observer, *tatebi* watchmaker, *zurodi* candlestick.
+
 ## 0.061a (December 2026)
 
 Words that sounded too much alike are now far apart.

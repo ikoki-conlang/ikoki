@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.061a_
+_Version 0.061b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ Person and making.
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly |  |
 | **U** | *buva* to kick |  | *buvi* to step on, step | *buvo* liver | *buvu* to smell |
 
-**Longer words:** *bavibi* observer, *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
+**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
 
 ## B-R: Health and life
 
@@ -156,7 +156,7 @@ Person and form.
 | **O** | *bosa* head |  | *bosi* eye |  |  |
 | **U** |  |  |  | *buso* hand |  |
 
-**Longer words:** *basadi* groin, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
+**Longer words:** *basadi* groin, *baseplasu* to yawn, *baseplirfa* to suck, *baseprado* toucan, *basisi* knee pad, *basivi* to crawl, *besugube* gymnastics, *besunesura* obesity, *besuplizo* to lean, *besupogi* metabolism, *besusa* bark, hide, leather, *besusi* prosthesis, *besusike* CT scan, *besutelu* shower (fixture), *besuvoni* towel, *biseboxu* toe, *bisedi* footprint, *bisedosu* sole of the foot, *bisegoma* ballet, *bisehi* sound of footsteps, *biseprotu* centipede, *bisesase* crosswalk, *bisesi* pedal, *bisevi* to stumble, to trip, *bisevodu* scooter, *bosabeha* migraine, *bosatoli* stroke, *bosavi* to nod, *bosaxivo* dizziness, *bosibeha* conjunctivitis, *bosiberi* ophthalmologist, *bosibi* observer, spectator, *bosihi* to wink, wink, *bosiri* panda, *bosisipe* pupil of the eye, *bosiva* to stare, *bosivi* to look, to watch, *bosivu* to peek, to spy, *busopide* magnifying glass, *busoplirgi* to rub, to scrub, *busosi* racket, *busoso* to applaud, applause, to clap, *busosuko* touchscreen, touch screen, *busovi* to shake hands, handshake, *busovido* wheelbarrow.
 
 ## B-F: Face and back
 

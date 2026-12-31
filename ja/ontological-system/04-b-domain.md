@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.061a_
+_バージョン0.061b_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ _バージョン0.061a_
 | **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する |  |
 | **U** | *buva* 蹴る |  | *buvi* 踏む、一歩 | *buvo* 肝臓 | *buvu* においをかぐ |
 
-**もっと長い単語：** *bavibi* 観察者、*bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
+**もっと長い単語：** *bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
 
 ## B-R：健康と命
 
@@ -156,7 +156,7 @@ _バージョン0.061a_
 | **O** | *bosa* 頭 |  | *bosi* 目 |  |  |
 | **U** |  |  |  | *buso* 手 |  |
 
-**もっと長い単語：** *basadi* 股のつけ根、*baseplasu* あくびをする、*baseplirfa* 吸う、*baseprado* オオハシ、*basisi* ひざ当て、*basivi* 這う、はいはいする、*besugube* 体操競技、*besunesura* 肥満、*besuplizo* 寄りかかる、*besupogi* 代謝、*besusa* 皮、革、*besusi* 人工装具、*besusike* CT検査、*besutelu* シャワー（器具）、*besuvoni* タオル、*biseboxu* 足の指、*bisedi* 足あと、*bisedosu* 足の裏、*bisegoma* バレエ、*bisehi* 足音、*biseprotu* ムカデ、*bisesase* 横断歩道、*bisesi* ペダル、*bisevi* つまずく、*bisevodu* キックボード、*bosabeha* 片頭痛、*bosatoli* 脳卒中、*bosavi* うなずく、*bosaxivo* めまい、*bosibeha* 結膜炎、*bosiberi* 眼科医、*bosihi* ウインクする、ウインク、*bosiri* パンダ、*bosisipe* 瞳孔、*bosiva* じっと見つめる、*bosivi* 目を向ける、眺める、*bosivu* のぞく、こっそり見る、*busopide* 虫眼鏡、*busoplirgi* こする、*busosi* ラケット、*busoso* 拍手する、拍手、*busosuko* タッチパネル、*busovi* 握手する、握手、*busovido* 手押し車。
+**もっと長い単語：** *basadi* 股のつけ根、*baseplasu* あくびをする、*baseplirfa* 吸う、*baseprado* オオハシ、*basisi* ひざ当て、*basivi* 這う、はいはいする、*besugube* 体操競技、*besunesura* 肥満、*besuplizo* 寄りかかる、*besupogi* 代謝、*besusa* 皮、革、*besusi* 人工装具、*besusike* CT検査、*besutelu* シャワー（器具）、*besuvoni* タオル、*biseboxu* 足の指、*bisedi* 足あと、*bisedosu* 足の裏、*bisegoma* バレエ、*bisehi* 足音、*biseprotu* ムカデ、*bisesase* 横断歩道、*bisesi* ペダル、*bisevi* つまずく、*bisevodu* キックボード、*bosabeha* 片頭痛、*bosatoli* 脳卒中、*bosavi* うなずく、*bosaxivo* めまい、*bosibeha* 結膜炎、*bosiberi* 眼科医、*bosibi* 観察者、見物人、*bosihi* ウインクする、ウインク、*bosiri* パンダ、*bosisipe* 瞳孔、*bosiva* じっと見つめる、*bosivi* 目を向ける、眺める、*bosivu* のぞく、こっそり見る、*busopide* 虫眼鏡、*busoplirgi* こする、*busosi* ラケット、*busoso* 拍手する、拍手、*busosuko* タッチパネル、*busovi* 握手する、握手、*busovido* 手押し車。
 
 ## B-F：顔と背中側
 

@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,656語、329のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,656語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -218,8 +218,6 @@
 | ihi | 言う |
 | oho | おお（驚き）、驚き |
 | uhu | やったあ！ |
-| ohibi | ピエロ、道化師 |
-| ohibidi | サーカス |
 | ehuvu | ブーイングする |
 
 ## 動作と関係：比較
@@ -555,6 +553,18 @@
 | ofridivi | 結び目を作る |
 | pilevi | すすぐ |
 | opevu | 巻く |
+| busoso | 拍手する、拍手 |
+| hona | 宣言する |
+| honi | 表現する |
+| hono | 言及する |
+| anivuvi | なめらかにする、アイロンをかける |
+| mare | ほほえむ |
+| tavo | 解決する |
+| toso | 時間がかかる |
+| hora | 訂正する、直す |
+| lepu | 裏切る |
+| homi | 告発する、責める |
+| misu | 苦しむ |
 
 ## 争いの動作
 
@@ -576,14 +586,6 @@
 | boyo | 汗をかく |
 | piluvi | はねかける |
 | isusu | あふれる |
-
-## 言う動作
-
-| 単語 | 日本語 |
-|---|---|
-| hona | 宣言する |
-| honi | 表現する |
-| hono | 言及する |
 
 ## 芸術の動作
 
@@ -643,9 +645,6 @@
 | hukoplehe | 大笑いする |
 | baseplasu | あくびをする |
 | bahu | ため息をつく |
-| gruvi | ひく、すりつぶす |
-| gruvidu | すり鉢 |
-| bevari | つばめ |
 | biba | 叫ぶ |
 | behe | 口笛を吹く |
 | beho | うめく |
@@ -661,11 +660,7 @@
 | bohe | つねる |
 | busoplirgi | こする |
 | boho | くすぐる |
-| gruvidi | 水車小屋、製粉所 |
-| baziva | 出金、引き出し |
-| bovera | カンガルー |
-| bevare | かもめ |
-| bavibi | 観察者、見物人 |
+| bosibi | 観察者、見物人 |
 | bisevi | つまずく |
 | bosihi | ウインクする、ウインク |
 | ehehu | くすくす笑い |
@@ -686,45 +681,6 @@
 | lutu | 立ち寄る |
 | luti | 訪ねる |
 | luta | 泊める、もてなす |
-
-## 動作：人と
-
-| 単語 | 日本語 |
-|---|---|
-| lepu | 裏切る |
-| homi | 告発する、責める |
-
-## 動作：困りごとと
-
-| 単語 | 日本語 |
-|---|---|
-| tavo | 解決する |
-| hora | 訂正する、直す |
-
-## 動作：体で
-
-| 単語 | 日本語 |
-|---|---|
-| misu | 苦しむ |
-
-## 動作：顔で
-
-| 単語 | 日本語 |
-|---|---|
-| mare | ほほえむ |
-
-## 動作：時間と
-
-| 単語 | 日本語 |
-|---|---|
-| toso | 時間がかかる |
-
-## 年齢
-
-| 単語 | 日本語 |
-|---|---|
-| fiti | 年齢 |
-| utefahi | ことわざ、格言 |
 
 ## 空気と煙
 
@@ -754,7 +710,6 @@
 | proda | 動物 |
 | prixe | 猫 |
 | pridu | ハムスター |
-| beduproda | わに |
 | prepu | へび |
 | prodi | 爬虫類 |
 | preti | ねずみ |
@@ -787,6 +742,8 @@
 | bebivi | くんくんかぐ |
 | pretavi | ぶんぶん鳴る |
 | pretivi | かじる |
+| valari | らば |
+| prudebape | ひれ |
 
 ## 人工知能
 
@@ -863,7 +820,6 @@
 | valo | 買い物袋 |
 | valu | 財布 |
 | volo | ケース、入れ物 |
-| valari | らば |
 | voli | 袋 |
 
 ## 存在すること
@@ -920,7 +876,6 @@
 | biyavi | 授乳する |
 | bayuvi | つばを吐く |
 | bayavi | 涙ぐむ |
-| beyaru | だに |
 
 ## 体
 
@@ -966,14 +921,12 @@
 | viya | 望遠鏡 |
 | bege | こぶし |
 | viyu | レンズ |
-| busosi | ラケット |
 | pritu | しらみ |
 | bipu | かぎ爪 |
 | bopa | 角（つの） |
 | bapu | くちばし |
 | bapi | 鼻先（動物の） |
 | bepo | うろこ |
-| prudebape | ひれ |
 | bafosodi | 腰（後ろ側） |
 | bifu | お尻 |
 | bifedi | へそ |
@@ -986,6 +939,11 @@
 | buge | 背骨 |
 | bego | 手のひら |
 | bibebedu | 親知らず |
+| buye | 皮膚 |
+| bayo | 骨 |
+| biyo | 神経 |
+| boyi | 筋肉 |
+| buya | 脂肪 |
 
 ## 体の毛
 
@@ -1003,16 +961,12 @@
 | buxu | はげ |
 | baxa | 口ひげ |
 | bixi | まつげ |
-
-## 体：外から内へ
-
-| 単語 | 日本語 |
-|---|---|
-| buye | 皮膚 |
-| bayo | 骨 |
-| biyo | 神経 |
-| boyi | 筋肉 |
-| buya | 脂肪 |
+| bexisi | ヘアピン、髪どめ |
+| bexidu | 髪の房 |
+| bexise | シャンプー |
+| bexiso | リンス、コンディショナー |
+| voya | ドライヤー |
+| bexisu | 染毛剤 |
 
 ## きずな
 
@@ -1057,12 +1011,6 @@
 | lilabi | 花嫁、花婿 |
 | lirovi | 口説く |
 
-## 骨と筋肉
-
-| 単語 | 日本語 |
-|---|---|
-| buga | 骨格、骸骨 |
-
 ## 法律の分野
 
 | 単語 | 日本語 |
@@ -1104,11 +1052,6 @@
 | pavu | タイル |
 | pevo | 絵の具、ペンキ、インク |
 | pavi | 陶磁器、セラミック |
-
-## 建築材料
-
-| 単語 | 日本語 |
-|---|---|
 | panosi | セメント |
 | pide | ガラス |
 | pemisi | 石こう |
@@ -1200,6 +1143,7 @@
 | lugusi | ひつぎ |
 | eprisi | 飾り |
 | gamuvi | 乾杯する |
+| akrisi | 贈り物、プレゼント |
 
 ## アクシデントと偶然
 
@@ -1320,6 +1264,7 @@
 | fiko | 型、バージョン |
 | fiku | 見本 |
 | fikivi | 分類する |
+| fimi | 質、品質 |
 
 ## 気候
 
@@ -1346,6 +1291,9 @@
 | tedu | 冬 |
 | tudova | なだれ |
 | debaboru | 地球温暖化 |
+| uresu | つらら |
+| tuzasu | 露、朝露 |
+| teluru | 霧雨 |
 
 ## 衣服
 
@@ -1380,16 +1328,26 @@
 | vebuvi | 靴をはく |
 | daze | 洋服だんす、クローゼット |
 | vibedu | 試着室 |
-
-## 洗濯物干し
-
-| 単語 | 日本語 |
-|---|---|
-| lafe | フック、かぎ |
-| vixa | 物干し |
-| vixe | ハンガー |
-| vixavi | つるす、掛ける |
-| vixasu | 洗濯ばさみ |
+| viha | ポンチョ |
+| vihe | ジャケット |
+| vihi | 防寒着、セーター |
+| viho | スウェット、トレーナー |
+| vihu | ショール |
+| veha | ブラウス |
+| vehe | Tシャツ |
+| veho | タンクトップ |
+| voha | ブラジャー |
+| voho | 男性用下着 |
+| vohu | ショーツ（女性用下着） |
+| vuha | ワンピース水着 |
+| vuhe | ビキニ |
+| vuhi | 水着 |
+| vuhu | 水泳パンツ |
+| vaha | ニット帽 |
+| vahe | フード |
+| vahi | ハンカチ、スカーフ |
+| vahu | ベール |
+| anixusa | ボンバーシャ（ガウチョのズボン） |
 
 ## 色
 
@@ -1417,16 +1375,11 @@
 | sufi | 紫 |
 | sufo | マゼンタ |
 | sufu | ワインレッド |
-| safiru | てんとう虫 |
-| sifaru | ジャスミン |
-| sifara | 白鳥 |
-| sufiri | ラベンダー |
 | prilu | ひな菊、デイジー |
 | safabi | 金髪の |
 | safebi | 赤毛の |
 | sifibi | 白髪の |
 | prudo | さけ、サーモン |
-| safara | イペー（花木） |
 
 ## 商業
 
@@ -1470,6 +1423,7 @@
 | fiku pe name | 試供品 |
 | sasekoni | バーコード |
 | nemakopi | 値札 |
+| omesi | 特売、セール |
 
 ## コミュニケーション
 
@@ -1509,6 +1463,7 @@
 | fili | 比較 |
 | filo | 対照、対比 |
 | filu | 矛盾 |
+| fali | 対応する |
 
 ## 競技会
 
@@ -1621,12 +1576,6 @@
 | leko | 焦点 |
 | lakavi | 導入する、紹介する（話題を） |
 
-## 郵便
-
-| 単語 | 日本語 |
-|---|---|
-| fali | 対応する |
-
 ## 宇宙
 
 | 単語 | 日本語 |
@@ -1713,7 +1662,6 @@
 | vuruvi | 警告する、注意を促す |
 | hoxovi | 目撃する、証人になる |
 | haxebi | 殺人犯 |
-| voribi | 戦う人、闘士 |
 | homasi | 手錠 |
 | hexabi | 誘拐犯 |
 | hexabu | 人質 |
@@ -1722,6 +1670,7 @@
 | sepavi | 毒を盛る |
 | hixivi | 疑いをかける |
 | mizuvi | 拷問する |
+| duhebu | 海賊 |
 
 ## 文化
 
@@ -1734,7 +1683,6 @@
 | kivi | 文化 |
 | kuvi | 技術、テクノロジー |
 | kuvu | 技術者 |
-| vavodu | 道具箱 |
 | kiva | 文化遺産 |
 | kive | 展覧会 |
 | kivo | 民間伝承 |
@@ -1751,7 +1699,6 @@
 | profisu | クリームチーズ |
 | pradi | 乳製品 |
 | profu | ヨーグルト |
-| proferi | アボカド |
 | prusetoda | ホイップクリーム |
 | ubri pruse | 練乳 |
 
@@ -1826,6 +1773,7 @@
 | vakuso | ジューサー |
 | vikusi | 差し込みプラグ |
 | vokisu | リモコン |
+| tilova | 風車の羽根 |
 
 ## デジタルの世界
 
@@ -1951,6 +1899,7 @@
 | xivivi | 運送する、運ぶ（乗り物で） |
 | xevihi | 方位磁針、コンパス |
 | xeva | 矢、矢印 |
+| adivi | 到着 |
 
 ## 書類
 
@@ -2088,17 +2037,6 @@
 | gazuzu | 三十二分音符 |
 | gazuzuzu | 六十四分音符 |
 
-## 元素
-
-| 単語 | 日本語 |
-|---|---|
-| pilovi | 波立つ、さざ波を立てる |
-| pedivi | 掘る |
-| pilore | 水漏れ、したたる |
-| pogivi | 燃やす、焼ける |
-| pilobi | 配管工 |
-| piloplisa | 漏れる |
-
 ## 気持ち
 
 | 単語 | 日本語 |
@@ -2110,14 +2048,10 @@
 | erimo | 恋しさ、なつかしさ |
 | mere | 心配 |
 | meru | 後悔 |
-| alimuri | タイム（ハーブ） |
-| erimori | ローズマリー |
 | urimahi | 嘆き |
 | emifovi | 驚かせる |
 | mirevi | 魅了する |
-| opizori | パッションフルーツ |
 | meruvi | 後悔する |
-| urimari | しだれ柳 |
 | eramo | 激しい恋しさ |
 | eremo | 強い恋しさ |
 | eromo | 少しの恋しさ |
@@ -2497,12 +2431,6 @@
 | bonu | 代息子 |
 | bulofi | 双子（の一人） |
 
-## 農業と畜産
-
-| 単語 | 日本語 |
-|---|---|
-| prapovi | 釣りをする、魚をとる |
-
 ## 感情
 
 | 単語 | 日本語 |
@@ -2514,17 +2442,6 @@
 | mosi | 緊張 |
 | moso | 不安 |
 | misovi | じゃまをする、不快にする |
-
-## 畑の道具
-
-| 単語 | 日本語 |
-|---|---|
-| vara | すき（農具） |
-| vare | かま（農具） |
-| varo | くま手 |
-| varu | じょうろ |
-| varuvi | 水をやる |
-| varusa | ホース |
 
 ## 学問
 
@@ -2623,8 +2540,6 @@
 | prusu | お茶 |
 | promu | 砂糖 |
 | prima | アイスクリーム |
-| pranehi | 静物画 |
-| pranedi | 果樹園 |
 | prida | バーベキュー |
 | prefe | ソーセージ |
 | prefo | ハム |
@@ -2644,8 +2559,6 @@
 | prifari | 大豆 |
 | prusevi | 乳をしぼる |
 | presisu | 飼料、えさ |
-| propuri | パセリ |
-| buvuri | バジル |
 | prifu | レンズ豆 |
 | prinisi | シリアル |
 | presasu | パンケーキ |
@@ -2658,13 +2571,6 @@
 | apusi | 詰め物、具 |
 | esisi | トッピング |
 | prosu | だし、ブイヨン |
-
-## 食べ物の店
-
-| 単語 | 日本語 |
-|---|---|
-| dipubi | 肉屋の人 |
-| dupabi | 菓子職人 |
 
 ## 外国の名前
 
@@ -2790,30 +2696,6 @@
 | kayi | 知ること |
 | keyu | 無知 |
 
-## 服の種類
-
-| 単語 | 日本語 |
-|---|---|
-| viha | ポンチョ |
-| vihe | ジャケット |
-| vihi | 防寒着、セーター |
-| viho | スウェット、トレーナー |
-| vihu | ショール |
-| veha | ブラウス |
-| vehe | Tシャツ |
-| veho | タンクトップ |
-| voha | ブラジャー |
-| voho | 男性用下着 |
-| vohu | ショーツ（女性用下着） |
-| vuha | ワンピース水着 |
-| vuhe | ビキニ |
-| vuhi | 水着 |
-| vuhu | 水泳パンツ |
-| vaha | ニット帽 |
-| vahe | フード |
-| vahi | ハンカチ、スカーフ |
-| vahu | ベール |
-
 ## 気体と金属
 
 | 単語 | 日本語 |
@@ -2927,15 +2809,6 @@
 | lonubi | 鬼 |
 | kubebi | 冒険者 |
 
-## 宝石
-
-| 単語 | 日本語 |
-|---|---|
-| payiri | 琥珀 |
-| payi sefi | エメラルド |
-| payi safi | ルビー |
-| payi sofi | サファイア |
-
 ## 幾何学
 
 | 単語 | 日本語 |
@@ -2979,6 +2852,11 @@
 | xazidi | スロープ、傾斜路 |
 | nizu | 分度器 |
 | sipevavo | コンパス（製図の） |
+| fisi | 形 |
+| saya | サイン（正弦） |
+| sayi | 三角法 |
+| sayu | コサイン（余弦） |
+| seyi | タンジェント（正接） |
 
 ## 政府
 
@@ -3005,16 +2883,17 @@
 | mubi | 参加 |
 | atrikopi | 投票 |
 | mubu | 市民 |
-| eflisa | よろい |
 | mibevi | 統治する |
 | imohi | 免許、許可証 |
-| ovasi | 盾 |
 | vago | 武器 |
 | atrikopivi | 投票する |
 | mebuvi | 代表する |
 | atrigemivi | 選出する |
 | atrikopidu | 投票箱 |
 | vabevi | 王冠を授ける |
+| mata | 再選 |
+| mati | 任期 |
+| matu | 辞任 |
 
 ## 文法
 
@@ -3068,17 +2947,6 @@
 | labi | 親権 |
 | labu | 孤児であること |
 | labavi | 養子にする、採用する |
-
-## 髪
-
-| 単語 | 日本語 |
-|---|---|
-| bexisi | ヘアピン、髪どめ |
-| bexidu | 髪の房 |
-| bexise | シャンプー |
-| bexiso | リンス、コンディショナー |
-| voya | ドライヤー |
-| bexisu | 染毛剤 |
 
 ## できごと
 
@@ -3161,7 +3029,6 @@
 | pronaru | ズッキーニ |
 | prinu | オート麦 |
 | priniro | 大麦 |
-| prenudi | ぶどう園 |
 | prinosu | ポップコーン |
 | pranu | 桃 |
 | baxiri | キウイ |
@@ -3183,6 +3050,10 @@
 | prifaru | えんどう豆 |
 | prifara | ひよこ豆 |
 | ubri prune | さつまいも |
+| proliri | いちじく |
+| proferi | アボカド |
+| prulori | いちご |
+| opizori | パッションフルーツ |
 
 ## 健康
 
@@ -3212,7 +3083,6 @@
 | borevi | 感染させる |
 | baruvi | 気を失う |
 | berebi | 患者 |
-| oribori | はげわし |
 | erabo | 激しい痛み |
 | erebo | 強い痛み |
 | erobo | 少しの痛み |
@@ -3233,16 +3103,6 @@
 | veyo | 松葉づえ |
 | vuyu | つえ |
 | okesi | 補聴器 |
-
-## ホルモン
-
-| 単語 | 日本語 |
-|---|---|
-| yura | アドレナリン |
-| yure | ドーパミン |
-| yuri | ホルモン |
-| yuro | セロトニン |
-| yuru | メラトニン |
 
 ## 家
 
@@ -3286,12 +3146,11 @@
 | desidi | 玄関先、ベランダ（一階の） |
 | presidi | 台所 |
 | dogi | カーテン |
-| uklisudi | 燭台、壁つけ照明 |
+| zurodi | 燭台、壁つけ照明 |
 | eflisi | 手すり、欄干 |
 | uvedi | 居間、リビング |
 | erusi | オーブン |
 | eruda | 暖炉 |
-| okidi | 図書館 |
 | vavodi | 物置、倉庫 |
 | uvidu | ひび、割れ目 |
 | presidu | 食料庫 |
@@ -3320,7 +3179,6 @@
 | deza | マットレス |
 | dasosa | 王座 |
 | pragu | すずめ |
-| dihoru | やもり |
 | potosi | 灰皿 |
 | sikisa | 額縁 |
 | proyusi | トースター |
@@ -3361,6 +3219,14 @@
 | pefesi | ちりとり |
 | dipo | 塀 |
 | dame | ラウンジ |
+| lafe | フック、かぎ |
+| prolidi | あずまや |
+| vixa | 物干し |
+| vixe | ハンガー |
+| vixavi | つるす、掛ける |
+| befidi | 建物の正面 |
+| betaduse | ゆりかご、ベビーベッド |
+| vixasu | 洗濯ばさみ |
 
 ## 住まい
 
@@ -3393,13 +3259,6 @@
 | pe bri | 目の見えない |
 | ve apebosi | 近視の |
 | ve biku | 色覚異常の |
-
-## 湿り気
-
-| 単語 | 日本語 |
-|---|---|
-| uyilara | らくだ |
-| aliyuru | なめくじ |
 
 ## 人から受ける痛み
 
@@ -3506,6 +3365,8 @@
 | daxabi | ガウチョ（南米の牧童） |
 | daxe | 大農園 |
 | dixi | 馬小屋 |
+| pranedi | 果樹園 |
+| prenudi | ぶどう園 |
 
 ## 材料（料理）
 
@@ -3530,6 +3391,11 @@
 | paluri | ミント |
 | propuru | コリアンダー、パクチー |
 | prenari | クミン |
+| alimuri | タイム（ハーブ） |
+| erimori | ローズマリー |
+| prukari | しょうが |
+| propuri | パセリ |
+| buvuri | バジル |
 
 ## 心の動作
 
@@ -3587,10 +3453,16 @@
 | prito | はえ |
 | prutori | 蛾 |
 | pretasi | はちの巣（箱） |
-| pratira | ありくい |
 | biseprotu | ムカデ |
 | pebudi | 繭 |
 | protutu | 幼虫 |
+| safiru | てんとう虫 |
+| zarere | ほたる |
+| paberu | 白あり |
+| prote | ゴキブリ |
+| separi | さそり |
+| beyaru | だに |
+| doriru | いも虫、毛虫 |
 
 ## 体の中
 
@@ -3615,6 +3487,15 @@
 | badebihe | 聴診器 |
 | bode | 膀胱 |
 | bedubuye | 歯ぐき |
+| buga | 骨格、骸骨 |
+| yora | 器官系（体の） |
+| yori | 組織（体の） |
+| yoru | 神経細胞 |
+| yura | アドレナリン |
+| yure | ドーパミン |
+| yuri | ホルモン |
+| yuro | セロトニン |
+| yuru | メラトニン |
 
 ## 細胞の中
 
@@ -3663,7 +3544,6 @@
 | goni | 弦をはじく楽器 |
 | geni | マンドリン |
 | gonu | カヴァキーニョ（小型ギター） |
-| gugabi | バイオリニスト |
 | gena | エレキギター |
 | gora | ドラムセット |
 | gore | 電子キーボード |
@@ -3719,16 +3599,6 @@
 | mayo | 内省 |
 | mayu | トランス状態 |
 
-## アクセサリー
-
-| 単語 | 日本語 |
-|---|---|
-| vila | 首飾り、ネックレス |
-| veli | 宝石、宝飾品 |
-| vilu | イヤリング |
-| vili | 腕輪、ブレスレット |
-| vulo | 指輪 |
-
 ## 宝飾品と宝石
 
 | 単語 | 日本語 |
@@ -3738,6 +3608,15 @@
 | payi | 水晶、クリスタル |
 | payu | 大理石 |
 | payo | 象牙 |
+| vila | 首飾り、ネックレス |
+| veli | 宝石、宝飾品 |
+| payiri | 琥珀 |
+| vilu | イヤリング |
+| vili | 腕輪、ブレスレット |
+| vulo | 指輪 |
+| payi sefi | エメラルド |
+| payi safi | ルビー |
+| payi sofi | サファイア |
 
 ## 職務
 
@@ -3783,8 +3662,6 @@
 | homavi | 逮捕する、閉じ込める |
 | humevi | 罰する |
 | hemavi | 無罪にする |
-| homadu | おり、鳥かご |
-| homasu | 首輪 |
 
 ## 台所の動作
 
@@ -3809,6 +3686,7 @@
 | priyasi | ハンドミキサー、泡立て器 |
 | preyesi | おろし金 |
 | prayavu | さっと炒める |
+| gruvi | ひく、すりつぶす |
 
 ## 土地と家畜
 
@@ -3835,6 +3713,10 @@
 | prapiru | 害虫（作物の） |
 | predo | やぎ |
 | prapibi | 農民、小作農 |
+| ganuvi | 肥料をやる |
+| ganusi | 肥料 |
+| ganuva | 耕す |
+| prapovi | 釣りをする、魚をとる |
 
 ## 景色
 
@@ -3844,9 +3726,7 @@
 | yane | パンパ（草原） |
 | yano | ステップ（草原） |
 | yanu | ツンドラ |
-| yanera | だちょう |
 | yanedi | なだらかな丘 |
-| yaneri | なんべいたげり（鳥） |
 
 ## 訴訟
 
@@ -3929,10 +3809,8 @@
 | gomi | お出かけ |
 | gomo | 出かける（遊びに） |
 | gomu | 観光客 |
-| ohihi | 冗談 |
 | gimosi | トランプの札、カード |
 | gima | 試合 |
-| omesi | 特売、セール |
 | gomadi | ナイトクラブ |
 | gemivi | 楽しむ |
 | gema | 舞踏会 |
@@ -3949,6 +3827,7 @@
 | gemixivo | 観覧車 |
 | kepudi | 切符売り場 |
 | bisegoma | バレエ |
+| ohibi | ピエロ、道化師 |
 
 ## 生命
 
@@ -3960,6 +3839,11 @@
 | birovi | 生きる、暮らす |
 | bero | 青春 |
 | biru | 老年 |
+| tabi | 人生の段階 |
+| fiti | 年齢 |
+| tabe | 成人期 |
+| tabo | 思春期 |
+| tebi | 世代 |
 
 ## 製品の一生
 
@@ -3981,13 +3865,9 @@
 | 単語 | 日本語 |
 |---|---|
 | zare | 光 |
-| usibari | きのこ |
 | zarevi | 光る、輝く |
-| zarere | ほたる |
 | ziri | 目に見える |
 | ziro | 隠れた |
-| zareva | 光合成 |
-| prote | ゴキブリ |
 
 ## 共に暮らす
 
@@ -4052,6 +3932,7 @@
 | prenoki | かんきつ類 |
 | pruneki | いも類 |
 | praliki | 針葉樹 |
+| zareva | 光合成 |
 
 ## 見た目
 
@@ -4059,7 +3940,6 @@
 |---|---|
 | befi | 顔 |
 | bafu | あご |
-| befisi | 肖像画 |
 | befihi | 魅力、愛嬌 |
 | bafa | 額 |
 | bofe | 眉 |
@@ -4068,7 +3948,6 @@
 | akirudi | 美容院 |
 | befisu | しわ（顔の） |
 | befiso | にきび |
-| befidi | 建物の正面 |
 | safusu | そばかす |
 
 ## 婚姻と血筋
@@ -4106,11 +3985,6 @@
 | nabi | 消費者 |
 | nabo | 仲介者 |
 | nabu | 債権者 |
-
-## 市場
-
-| 単語 | 日本語 |
-|---|---|
 | nada | 中央銀行 |
 | nade | 投資銀行 |
 | nadi | 金融機関 |
@@ -4156,12 +4030,6 @@
 | nufi | 関数（数学） |
 | nufu | 微分、導関数 |
 
-## 物質そのもの
-
-| 単語 | 日本語 |
-|---|---|
-| papi | 物質、材料 |
-
 ## 食事
 
 | 単語 | 日本語 |
@@ -4179,6 +4047,8 @@
 | prenosi | レモネード |
 | vakusi | スムージー |
 | pilo po sigo | 炭酸水 |
+| prukusi | マテ茶 |
+| prukuri | マテの葉 |
 
 ## 尺度
 
@@ -4400,6 +4270,10 @@
 | vogasa | ミサイル |
 | vagasu | 引き金 |
 | otixovi | 征服する |
+| eflisa | よろい |
+| ovasi | 盾 |
+| duheva | 海軍 |
+| duheba | 提督 |
 
 ## 思考
 
@@ -4551,9 +4425,6 @@
 | gini | 音楽のジャンル |
 | gino | ジャズ |
 | ginu | ワルツ |
-| ganuvi | 肥料をやる |
-| ganusi | 肥料 |
-| ganuva | 耕す |
 | hukonuso | 合唱団 |
 
 ## 音楽をする人
@@ -4564,6 +4435,8 @@
 | gara | 指揮者 |
 | gare | 作曲家 |
 | garo | 歌手 |
+| gogebi | ピアニスト |
+| gugabi | バイオリニスト |
 
 ## 自然
 
@@ -4583,36 +4456,21 @@
 | iradi | 西 |
 | izedi | 北 |
 | izodi | 南 |
-| uresu | つらら |
 | dire | 木 |
 | dori | 葉 |
 | prego | おおかみ |
-| dofara | 狼男 |
-| dureri | セントジョーンズワート |
-| doriro | クローバー |
 | darihi | 景色 |
-| direbi | ドルイド |
-| dureru | カモミール |
 | utifavi | 腐る |
 | dirovi | 剪定する |
 | prela | ひまわり |
-| duheva | 海軍 |
-| duhebu | 海賊 |
-| duheba | 提督 |
-| dofare | ジャガー |
-| derura | かば |
-| duhera | たこ（動物） |
-| deruri | カピバラ |
-| paberu | 白あり |
-| doriru | いも虫、毛虫 |
-| duhere | ロブスター |
 | duhehi | 貝がら |
-| duheru | ひとで |
-| duheri | くらげ |
-| doriri | しだ |
-| direri | らん（花） |
 | prala | オーク（かしの木） |
 | pogiva | 溶岩 |
+| pilovi | 波立つ、さざ波を立てる |
+| pedivi | 掘る |
+| pilore | 水漏れ、したたる |
+| pogivi | 燃やす、焼ける |
+| piloplisa | 漏れる |
 
 ## ネットワーク
 
@@ -4719,14 +4577,12 @@
 | opesu | 輪（わ） |
 | visu | 受け皿 |
 | voxa | 傘 |
-| izesa | ロケット |
 | erusa | ボイラー、釜 |
 | gaxo | 賞、トロフィー |
 | bevidi | 取っ手、柄 |
 | veyusi | キーホルダー |
 | vesu | ティーポット、急須 |
 | veso | やかん |
-| izesabi | 宇宙飛行士 |
 | opesivi | 丸くする、四捨五入する |
 | vivevi | くぎを打つ |
 | vovevi | ねじで締める |
@@ -4783,6 +4639,12 @@
 | visesu | 圧力鍋 |
 | lefisi | 粘着テープ |
 | vulu | 小銭入れ |
+| gruvidu | すり鉢 |
+| prilesi | かご |
+| prukusa | マテ茶の器（ひょうたん） |
+| prukusu | マテ茶のストロー |
+| homadu | おり、鳥かご |
+| homasu | 首輪 |
 
 ## 役職と領地
 
@@ -6980,21 +6842,15 @@
 | beta | 赤ちゃん（女の子） |
 | buti | 赤ちゃん |
 | buto | 赤ちゃん（男の子） |
-| ivobi | 庭師 |
-| disobi | 執事 |
-| presibi | 料理人、コック |
 | akribi | 寄付する人、提供者 |
 | ohebi | うそつき |
 | aflibi | 住民、居住者 |
 | ifubi | 勝者 |
-| bedubi | 歯医者 |
 | adibi | 訪問者 |
-| botiri | 人魚 |
 | bete | 奥様、ご婦人 |
 | betu | 紳士、だんな様 |
 | bite | 十代の若者 |
 | bitu | 人々 |
-| betaduse | ゆりかご、ベビーベッド |
 | batu | 幼児 |
 | emobi | 物乞い |
 
@@ -7224,8 +7080,8 @@
 | dilivi | 位置を特定する |
 | dilihi | 座標 |
 | xeye | 対角の、斜め |
-| delari | かに |
 | one deba | 半球 |
+| irbidi | 隠れ場所 |
 
 ## 植物
 
@@ -7258,18 +7114,13 @@
 | prila | 木の幹 |
 | preluso | わら |
 | prilovi | 芽を出す |
-| prilesi | かご |
-| prolidi | あずまや |
-| proliri | いちじく |
 | prana | パイナップル |
-| prulori | いちご |
 | preluvi | 草取りをする |
 | prolivi | 花が咲く |
 | prelovi | しおれる |
 | preluri | 草むら、背の高い草 |
 | prelusi | 干し草 |
 | pralora | サボテン |
-| proliru | はちどり |
 | pralira | パラナマツ（アラウカリア） |
 | prolo | 竹 |
 | prufuri | カエデ |
@@ -7278,6 +7129,17 @@
 | prolisu | 花粉 |
 | pralasu | どんぐり |
 | pralisi | 松ぼっくり |
+| usibari | きのこ |
+| dureri | セントジョーンズワート |
+| sifaru | ジャスミン |
+| doriro | クローバー |
+| dureru | カモミール |
+| sufiri | ラベンダー |
+| doriri | しだ |
+| direri | らん（花） |
+| prakera | ユーカリ |
+| safara | イペー（花木） |
+| urimari | しだれ柳 |
 
 ## 指し手とプレー
 
@@ -7500,7 +7362,7 @@
 | bevabi | 客室乗務員 |
 | pasubi | 鍛冶屋 |
 | vebubi | 靴職人 |
-| itisibi | 時計職人 |
+| tatebi | 時計職人 |
 | velibi | 宝石商 |
 | bizubi | ダイバー |
 | evibi | ライフガード |
@@ -7508,6 +7370,16 @@
 | kurobi | 手品師 |
 | prabubi | メイク係 |
 | birabi | 助産師 |
+| ivobi | 庭師 |
+| disobi | 執事 |
+| presibi | 料理人、コック |
+| bedubi | 歯医者 |
+| izesabi | 宇宙飛行士 |
+| pilobi | 配管工 |
+| dipebi | パン職人 |
+| dipubi | 肉屋の人 |
+| dupabi | 菓子職人 |
+| kezibi | 歴史家 |
 
 ## プログラミング
 
@@ -7567,6 +7439,8 @@
 | dipi | 食料品店 |
 | laxudi | カジノ |
 | kahedepi | 本屋 |
+| okidi | 図書館 |
+| ohibidi | サーカス |
 
 ## 出版
 
@@ -7603,12 +7477,7 @@
 | kahibi | 詩人 |
 | uriha koha | 偽ニュース |
 | kohahike | 記者会見 |
-
-## 質
-
-| 単語 | 日本語 |
-|---|---|
-| fimi | 質、品質 |
+| kahehe | メタブック（書物についての書物） |
 
 ## 量
 
@@ -7674,9 +7543,10 @@
 | lili | 知り合い |
 | lulu | 待ち合わせ、デート |
 | ufabito | ライバル |
-| irbidi | 隠れ場所 |
-| adivi | 到着 |
-| akrisi | 贈り物、プレゼント |
+| lata | 宿泊させること |
+| late | 滞在 |
+| lati | 訪問 |
+| latu | 短い訪問 |
 
 ## 地形
 
@@ -7727,6 +7597,9 @@
 | lone | ドラゴン、竜 |
 | lono | 吸血鬼 |
 | lonu | モンスター |
+| dofara | 狼男 |
+| direbi | ドルイド |
+| botiri | 人魚 |
 
 ## くり返し
 
@@ -7739,9 +7612,7 @@
 | bivava | 振る、揺さぶる |
 | ebrubri | ぱちぱち音を立てる |
 | bivuvu | いびきをかく |
-| busoso | 拍手する、拍手 |
 | eruru | 沸騰する |
-| kahehe | メタブック（書物についての書物） |
 
 ## 生殖
 
@@ -7776,6 +7647,7 @@
 | debodi | 交差点 |
 | devu | 減速帯 |
 | depa pa sopo | 原子力発電所 |
+| gruvidi | 水車小屋、製粉所 |
 
 ## 規則と管理
 
@@ -7907,18 +7779,6 @@
 | plo | しぶしぶ |
 | plu | 意に反して、無理やり |
 
-## 学校
-
-| 単語 | 日本語 |
-|---|---|
-| kuda | 満点 |
-| kude | 合格点、合格 |
-| kudi | 成績 |
-| kudo | 補習、再試験 |
-| kudu | 落第 |
-| kudevi | 進級させる、合格させる |
-| kuduvi | 落第させる |
-
 ## 学校教育
 
 | 単語 | 日本語 |
@@ -7943,6 +7803,13 @@
 | dakoba | 先輩 |
 | dakobu | 後輩 |
 | legevi | 卒業する |
+| kuda | 満点 |
+| kude | 合格点、合格 |
+| kudi | 成績 |
+| kudo | 補習、再試験 |
+| kudu | 落第 |
+| kudevi | 進級させる、合格させる |
+| kuduvi | 落第させる |
 
 ## 科学
 
@@ -7979,7 +7846,6 @@
 | gupi | 審判 |
 | gapova | 引き分ける |
 | gapivi | 得点する |
-| gipobi | 自転車に乗る人、自転車選手 |
 | gupa | 退場（レッドカード） |
 | gupe | ペナルティーキック |
 | gupo | コーナーキック |
@@ -8007,13 +7873,6 @@
 | kubo | ドラマ |
 | kubu | 悲劇 |
 
-## さがす
-
-| 単語 | 日本語 |
-|---|---|
-| yaki | 探検 |
-| yakivi | 探検する |
-
 ## 感覚
 
 | 単語 | 日本語 |
@@ -8036,23 +7895,8 @@
 | pruka | 辛い |
 | pruko | すっぱい |
 | pruku | 苦い |
-| prukari | しょうが |
-| prukusi | マテ茶 |
-| prukusa | マテ茶の器（ひょうたん） |
-| prukusu | マテ茶のストロー |
-| prukuri | マテの葉 |
 | prekuhi | 韻、脚韻 |
-| prakeri | スカンク、オポッサム |
-| prikori | こんごういんこ |
-| prakera | ユーカリ |
 | pruke | 塩辛い |
-
-## 応対
-
-| 単語 | 日本語 |
-|---|---|
-| dopusi | 店舗、事業所 |
-| dipebi | パン職人 |
 
 ## 裁縫
 
@@ -8096,23 +7940,16 @@
 | vonisu | 端切れ |
 | vonide | テント、露店 |
 | vonida | 野営地、キャンプ場 |
-| vunora | しまうま |
 | vune | チェック柄 |
 | vunu | 水玉模様 |
 | ve vuno | しま模様の |
 | ve vuni | 柄物の |
 | volugeba | 毛糸玉 |
-
-## 形
-
-| 単語 | 日本語 |
-|---|---|
-| fisi | 形 |
-| afisusi | 板 |
-| uvenasi | 紙やすり |
-| anivuvi | なめらかにする、アイロンをかける |
-| anixusa | ボンバーシャ（ガウチョのズボン） |
-| arisuru | アルマジロ |
+| vela | ロープ |
+| volu | 糸 |
+| vele | ひも |
+| velo | 縫い糸 |
+| velu | 糸くず |
 
 ## 店と仕事
 
@@ -8137,6 +7974,7 @@
 | dope | ピザ屋 |
 | dupa | ケーキ屋 |
 | dipu | 肉屋 |
+| dopusi | 店舗、事業所 |
 
 ## 公演
 
@@ -8239,7 +8077,6 @@
 | bisesi | ペダル |
 | gorihi | 楽譜 |
 | geruvu | 鼻歌を歌う |
-| gogebi | ピアニスト |
 | vezahi | サイレン |
 | kulesi | レコード（音楽の） |
 | dabegeru | 国歌 |
@@ -8310,6 +8147,8 @@
 | emovi | 懇願する |
 | ekoko | どもる |
 | ihehivi | うわさ話をする |
+| ohihi | 冗談 |
+| utefahi | ことわざ、格言 |
 
 ## スポーツ（基本）
 
@@ -8361,11 +8200,8 @@
 | baxisi | バドミントンの羽根 |
 | gobabi | 得点王 |
 | gebe pa uno | パーソナルトレーナー |
-
-## スポーツ（種目と用語）
-
-| 単語 | 日本語 |
-|---|---|
+| voribi | 戦う人、闘士 |
+| gipobi | 自転車に乗る人、自転車選手 |
 | gada | 登山 |
 | gade | スキー |
 | gadi | アドベンチャースポーツ |
@@ -8378,6 +8214,8 @@
 | gedu | 柔術 |
 | gaduvi | サーフィンをする |
 | gadavi | 登る（よじ登る） |
+| busosi | ラケット |
+| baziva | 出金、引き出し |
 | irfesi | スケート靴、ローラースケート |
 | irfesivi | スケートをする |
 | gadevi | スキーをする |
@@ -8424,15 +8262,6 @@
 | gosa | クラシックな、古典的な |
 | gose | 伝統的な |
 
-## 人生の段階
-
-| 単語 | 日本語 |
-|---|---|
-| tabi | 人生の段階 |
-| tabe | 成人期 |
-| tabo | 思春期 |
-| tebi | 世代 |
-
 ## 供述
 
 | 単語 | 日本語 |
@@ -8472,6 +8301,7 @@
 | suga | 分子 |
 | suge | 原子 |
 | sugi | 粒子 |
+| papi | 物質、材料 |
 
 ## 数の状態
 
@@ -8557,7 +8387,6 @@
 | sipidi | ガソリンスタンド |
 | sipidu | 燃料タンク |
 | sepasi | 農薬 |
-| separi | さそり |
 
 ## 症状
 
@@ -8695,14 +8524,6 @@
 | gaxaxa | プレスティッシモ |
 | gaxuxu | ラルギッシモ |
 
-## 任期
-
-| 単語 | 日本語 |
-|---|---|
-| mata | 再選 |
-| mati | 任期 |
-| matu | 辞任 |
-
 ## 検査と方法
 
 | 単語 | 日本語 |
@@ -8801,16 +8622,6 @@
 | sibu | 吸収（光の） |
 | sibavi | 光を反射する |
 
-## 糸
-
-| 単語 | 日本語 |
-|---|---|
-| vela | ロープ |
-| volu | 糸 |
-| vele | ひも |
-| velo | 縫い糸 |
-| velu | 糸くず |
-
 ## 時間
 
 | 単語 | 日本語 |
@@ -8843,7 +8654,6 @@
 | tata | 塔の時計 |
 | tatu | 腕時計 |
 | tete | 振り子 |
-| tuzasu | 露、朝露 |
 | etoti | 明け方前、深夜 |
 | tanosodi | 週末 |
 
@@ -8860,14 +8670,6 @@
 | take | 期待 |
 | takavu | 言い当てる、推測で当てる |
 
-## 体の組織
-
-| 単語 | 日本語 |
-|---|---|
-| yora | 器官系（体の） |
-| yori | 組織（体の） |
-| yoru | 神経細胞 |
-
 ## 道具
 
 | 単語 | 日本語 |
@@ -8883,6 +8685,14 @@
 | vavoro | かんな |
 | vavure | レンチ、スパナ |
 | vivuru | 電動ドライバー |
+| vavodu | 道具箱 |
+| uvenasi | 紙やすり |
+| vara | すき（農具） |
+| vare | かま（農具） |
+| varo | くま手 |
+| varu | じょうろ |
+| varuvi | 水をやる |
+| varusa | ホース |
 
 ## 大会の段階
 
@@ -8958,6 +8768,9 @@
 | usi vola | 荷ほどきする |
 | deyovi | 衝突する |
 | xuvovi | スリップする |
+| izesa | ロケット |
+| yaki | 探検 |
+| yakivi | 探検する |
 
 ## お菓子と嗜好品
 
@@ -8990,15 +8803,6 @@
 | pozasi | ウイスキー |
 | utidasi | ウォッカ |
 | opesosi | シャンパン |
-
-## 三角法
-
-| 単語 | 日本語 |
-|---|---|
-| saya | サイン（正弦） |
-| sayi | 三角法 |
-| sayu | コサイン（余弦） |
-| seyi | タンジェント（正接） |
 
 ## 真実
 
@@ -9082,15 +8886,6 @@
 | xeko | バッジ |
 | xaku | シール、ステッカー |
 
-## 訪問
-
-| 単語 | 日本語 |
-|---|---|
-| lata | 宿泊させること |
-| late | 滞在 |
-| lati | 訪問 |
-| latu | 短い訪問 |
-
 ## 美術
 
 | 単語 | 日本語 |
@@ -9110,6 +8905,8 @@
 | pilosevu | 水彩画 |
 | pulepriko | 油絵の具 |
 | kopigido | 折り紙 |
+| befisi | 肖像画 |
+| pranehi | 静物画 |
 
 ## 声と音符
 
@@ -9216,13 +9013,11 @@
 |---|---|
 | telu | 雨 |
 | tilo | 風 |
-| tilova | 風車の羽根 |
 | toli | 稲妻 |
 | tili | 雷鳴 |
 | tala | 竜巻 |
 | talo | つむじ風 |
 | tela | 大雨 |
-| teluru | 霧雨 |
 
 ## 織物
 
@@ -9348,6 +9143,31 @@
 | bumeri | サギ |
 | betari | コウノトリ |
 | prufori | ウズラ |
+| beduproda | わに |
+| sifara | 白鳥 |
+| bevari | つばめ |
+| dofare | ジャガー |
+| vunora | しまうま |
+| uyilara | らくだ |
+| derura | かば |
+| duhera | たこ（動物） |
+| deruri | カピバラ |
+| arisuru | アルマジロ |
+| pratira | ありくい |
+| prakeri | スカンク、オポッサム |
+| bovera | カンガルー |
+| proliru | はちどり |
+| bevare | かもめ |
+| prikori | こんごういんこ |
+| oribori | はげわし |
+| yanera | だちょう |
+| aliyuru | なめくじ |
+| delari | かに |
+| duhere | ロブスター |
+| duheru | ひとで |
+| duheri | くらげ |
+| dihoru | やもり |
+| yaneri | なんべいたげり（鳥） |
 
 ## 木と繊維
 
@@ -9362,6 +9182,7 @@
 | pabo | 棒 |
 | pabu | 小枝 |
 | pebi | 繊維 |
+| afisusi | 板 |
 
 ## 仕事
 
@@ -9400,6 +9221,7 @@
 | pevivi | のりで貼る |
 | vovavi | 金づちで打つ |
 | vavevi | のこぎりで切る |
+| ikodi | 事務所、オフィス |
 
 ## 書くことと勉強
 
@@ -9427,7 +9249,6 @@
 | kuke | ペン |
 | ikohi | 文章、テキスト |
 | ikobi | 作家、書き手 |
-| ikodi | 事務所、オフィス |
 | kiha | 黒板 |
 | kihi | チョーク |
 | ikebi | 生徒、教え子 |
@@ -9452,7 +9273,6 @@
 | keheri | 伝記 |
 | kohivi | 名づける |
 | kohavi | 報道する |
-| kezibi | 歴史家 |
 | kehusu | 音節 |
 | kuhodi | 語彙 |
 | kuhavi | 読み書きを教える |

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.061a_
+_Version 0.061b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -194,6 +194,8 @@ Time and time.
 |---|---|---|---|---|---|
 | **A** | *tata* tower clock | *tate* clock |  | *tato* alarm clock | *tatu* wristwatch |
 | **E** |  | *tete* pendulum |  |  |  |
+
+**Longer words:** *tatebi* watchmaker.
 
 ## Opposites with T
 

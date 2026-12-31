@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.061a_
+_Versión 0.061b_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -78,7 +78,7 @@ Altura y vida.
 | **I** |  |  | *ziri* aparente | *ziro* oculto |  |
 | **U** |  |  |  | *zuro* vela |  |
 
-**Palabras más largas:** *zarekuke* resaltador, *zarere* luciérnaga, *zareru* parpadear, titilar, *zareva* fotosíntesis, *zarevi* brillar, *zerire* lámpara de mesa, *zeriru* linterna, *zurovolu* mecha de vela.
+**Palabras más largas:** *zarekuke* resaltador, *zarere* luciérnaga, *zareru* parpadear, titilar, *zareva* fotosíntesis, *zarevi* brillar, *zerire* lámpara de mesa, *zeriru* linterna, *zurodi* aplique de pared, candelero, *zurovolu* mecha de vela.
 
 ## Z-S: Ejes del espacio
 

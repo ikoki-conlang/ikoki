@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.061a_
+_バージョン0.061b_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -78,7 +78,7 @@ _バージョン0.061a_
 | **I** |  |  | *ziri* 目に見える | *ziro* 隠れた |  |
 | **U** |  |  |  | *zuro* ろうそく |  |
 
-**もっと長い単語：** *zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zareva* 光合成、*zarevi* 光る、輝く、*zerire* 電気スタンド、*zeriru* 懐中電灯、*zurovolu* ろうそくの芯。
+**もっと長い単語：** *zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zareva* 光合成、*zarevi* 光る、輝く、*zerire* 電気スタンド、*zeriru* 懐中電灯、*zurodi* 燭台、壁つけ照明、*zurovolu* ろうそくの芯。
 
 ## Z-S：空間の軸
 

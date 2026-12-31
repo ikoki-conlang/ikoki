@@ -4,6 +4,12 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.061b (dezembro de 2026)
+
+- **Assuntos em ordem.** 283 palavras foram para o assunto a que realmente pertencem: abacate estava em laticínios, barata em luz e mula em bolsas.
+- **Menos assuntos.** Os repetidos e os muito pequenos foram juntados: de 328 para 292.
+- **Corrigido:** explicações da origem de algumas palavras que já não combinavam com elas, e três derivadas cuja base tinha mudado: *bosibi* observador, *tatebi* relojoeiro, *zurodi* castiçal.
+
 ## 0.061a (dezembro de 2026)
 
 Palavras que soavam parecidas demais agora estão longe uma da outra.

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.061a_
+_バージョン0.061b_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 

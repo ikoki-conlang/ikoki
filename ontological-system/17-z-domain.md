@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.061a_
+_Version 0.061b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -78,7 +78,7 @@ Height and life.
 | **I** |  |  | *ziri* apparent | *ziro* hidden |  |
 | **U** |  |  |  | *zuro* candle |  |
 
-**Longer words:** *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zareva* photosynthesis, *zarevi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight, *zurovolu* wick.
+**Longer words:** *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zareva* photosynthesis, *zarevi* to shine, *zerire* table lamp, bedside lamp, *zeriru* flashlight, *zurodi* sconce, candle holder, *zurovolu* wick.
 
 ## Z-S: Axes of space
 

@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-8656 entradas en 329 temas. Las notas entre paréntesis separan dos significados.
+8656 entradas en 292 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -210,8 +210,6 @@
 | oha | negar |
 | ohe | mentir |
 | ohi | jugar, bromear |
-| ohibi | payaso |
-| ohibidi | circo |
 | oho | sorpresa, qué sorpresa |
 | ohu | hacer las paces |
 | uha | dudar |
@@ -553,14 +551,18 @@
 | ofridivi | anudar |
 | pilevi | enjuagar |
 | opevu | enrollar |
-
-## Acciones de decir
-
-| Palabra | Español |
-|---|---|
+| busoso | aplaudir, aplauso |
 | hona | declarar |
 | honi | expresar |
 | hono | mencionar |
+| anivuvi | alisar, planchar |
+| mare | sonreír |
+| tavo | resolver |
+| toso | demorar, tardar |
+| hora | corregir |
+| lepu | traicionar |
+| homi | acusar |
+| misu | sufrir |
 
 ## Acciones de disputa
 
@@ -595,6 +597,7 @@
 | priyo | sazonar |
 | priyu | espolvorear |
 | prukivi | probar (el sabor) |
+| gruvi | moler |
 
 ## Acciones de las artes
 
@@ -641,13 +644,12 @@
 | bava | soplar |
 | bave | escuchar |
 | bosivi | mirar, ver |
-| bavibi | observador, observadora, espectador |
+| bosibi | observador, observadora, espectador |
 | buvu | oler |
 | bavu | comer |
 | baza | arrojar |
 | buza | lanzar hacia arriba |
 | bazi | lanzar, tirar |
-| baziva | retiro (de dinero) |
 | bozo | derramar, verter |
 | bazu | soltar de la mano, dejar |
 | badeva | palpitar |
@@ -658,8 +660,6 @@
 | hukoplilgi | refunfuñar |
 | boxuvi | rascar |
 | beva | volar |
-| bevare | gaviota |
-| bevari | golondrina |
 | beve | saludar con la mano |
 | bevi | sostener, sujetar |
 | bevo | señalar, apuntar |
@@ -680,7 +680,6 @@
 | boho | hacer cosquillas |
 | bova | correr |
 | bove | saltar |
-| bovera | canguro |
 | bovevo | rebotar |
 | bovi | caminar |
 | bovo | caminar despacio |
@@ -691,9 +690,6 @@
 | buva | patear |
 | besuplizo | inclinarse |
 | buvi | pisar, paso |
-| gruvi | moler |
-| gruvidi | molino |
-| gruvidu | mortero (de cocina) |
 | onevi | doblar |
 | prativi | hormiguear |
 | puzeva | jadear |
@@ -718,38 +714,6 @@
 | moyi | meditar |
 | moyo | mirar dentro de sí |
 | moyu | entrar en trance |
-
-## Acciones, con el cuerpo
-
-| Palabra | Español |
-|---|---|
-| misu | sufrir |
-
-## Acciones, con el rostro
-
-| Palabra | Español |
-|---|---|
-| mare | sonreír |
-
-## Acciones, con el tiempo
-
-| Palabra | Español |
-|---|---|
-| toso | demorar, tardar |
-
-## Acciones, con los demás
-
-| Palabra | Español |
-|---|---|
-| homi | acusar |
-| lepu | traicionar |
-
-## Acciones, con problemas
-
-| Palabra | Español |
-|---|---|
-| hora | corregir |
-| tavo | resolver |
 
 ## Actos del proceso
 
@@ -779,12 +743,6 @@
 | huva | procedente (en la justicia) |
 | huvi | acuerdo judicial |
 | huvu | improcedente |
-
-## Agricultura y ganadería
-
-| Palabra | Español |
-|---|---|
-| prapovi | pescar |
 
 ## Agua y costa
 
@@ -942,7 +900,6 @@
 | prodatu | cría (de animal), cachorro |
 | prixe | gato |
 | pridu | hámster |
-| beduproda | caimán, yacaré |
 | prepu | serpiente, culebra |
 | prodi | reptil |
 | preti | ratón, rata |
@@ -960,6 +917,8 @@
 | bebivi | olfatear |
 | pretavi | zumbar |
 | pretivi | roer |
+| valari | mula |
+| prudebape | aleta |
 
 ## Animales salvajes
 
@@ -1039,6 +998,31 @@
 | bumeri | garza |
 | betari | cigüeña |
 | prufori | codorniz |
+| beduproda | caimán, yacaré |
+| sifara | cisne |
+| bevari | golondrina |
+| dofare | jaguar |
+| vunora | cebra |
+| uyilara | camello |
+| derura | hipopótamo |
+| duhera | pulpo |
+| deruri | carpincho, capibara |
+| arisuru | armadillo |
+| pratira | oso hormiguero |
+| prakeri | zarigüeya, zorrillo |
+| bovera | canguro |
+| proliru | colibrí |
+| bevare | gaviota |
+| prikori | guacamayo |
+| oribori | buitre |
+| yanera | avestruz |
+| aliyuru | babosa |
+| delari | cangrejo |
+| duhere | langosta (de mar) |
+| duheru | estrella de mar |
+| duheri | medusa |
+| dihoru | lagartija de pared, gecko |
+| yaneri | tero (ave) |
 
 ## Aparatos
 
@@ -1090,6 +1074,7 @@
 | vakuso | exprimidor |
 | vikusi | clavija |
 | vokisu | control remoto, mando a distancia |
+| tilova | aspa eólica |
 
 ## Apariencia
 
@@ -1099,9 +1084,7 @@
 | bafa | frente (de la cara) |
 | bofe | ceja |
 | befi | rostro, cara, facción |
-| befidi | fachada |
 | befihi | encanto (de una persona) |
-| befisi | retrato |
 | befiso | espinilla, grano, acné |
 | befisu | arruga |
 | befo | mejilla |
@@ -1159,13 +1142,8 @@
 | pilosevu | acuarela |
 | pulepriko | pintura al óleo |
 | kopigido | origami |
-
-## Atención al público
-
-| Palabra | Español |
-|---|---|
-| dopusi | establecimiento |
-| dipebi | panadero |
+| befisi | retrato |
+| pranehi | naturaleza muerta |
 
 ## Azar
 
@@ -1184,7 +1162,6 @@
 | Palabra | Español |
 |---|---|
 | vala | equipaje |
-| valari | mula |
 | vile | bolso, cartera |
 | vali | paquete, encomienda |
 | valo | bolsa de compras |
@@ -1193,24 +1170,6 @@
 | vole | mochila |
 | voli | saco, costal |
 | volo | estuche |
-
-## Búsqueda
-
-| Palabra | Español |
-|---|---|
-| yaki | exploración |
-| yakivi | explorar |
-
-## Cabello
-
-| Palabra | Español |
-|---|---|
-| bexidu | mechón de cabello, mechón |
-| voya | secador de cabello |
-| bexise | champú |
-| bexisi | broche para el cabello |
-| bexiso | acondicionador |
-| bexisu | tinte para el cabello |
 
 ## Calendario
 
@@ -1321,7 +1280,6 @@
 | degasu | alero |
 | dase | cielo raso |
 | diho | pared |
-| dihoru | lagartija de pared, gecko |
 | dosu | suelo, piso |
 | dosudi | entablado, piso de madera |
 | dosuse | alfombra |
@@ -1373,14 +1331,13 @@
 | iresi | hamaca |
 | isadi | salida |
 | isisi | reja |
-| okidi | biblioteca |
 | presidi | cocina |
 | presidu | despensa |
 | pozadi | chimenea (conducto de humo) |
 | zera | candelabro de techo, araña de luces |
 | zeri | lámpara, bombilla |
 | zuro | vela |
-| uklisudi | aplique de pared, candelero |
+| zurodi | aplique de pared, candelero |
 | diga | tranca |
 | digi | candado |
 | digu | pestillo |
@@ -1428,6 +1385,14 @@
 | pefesi | recogedor |
 | dipo | muro |
 | dame | sala |
+| lafe | gancho |
+| prolidi | glorieta (de jardín) |
+| vixa | tendedero |
+| vixe | percha, gancho de ropa |
+| vixavi | colgar |
+| befidi | fachada |
+| betaduse | cuna |
+| vixasu | pinza de ropa, broche de ropa |
 
 ## Celebraciones
 
@@ -1456,6 +1421,7 @@
 | lugusi | ataúd |
 | eprisi | adorno, decoración |
 | gamuvi | brindar |
+| akrisi | regalo, don |
 
 ## Cielo
 
@@ -1547,6 +1513,7 @@
 | fikivi | clasificar |
 | fiko | versión |
 | fiku | muestra |
+| fimi | cualidad, calidad |
 
 ## Clima
 
@@ -1573,6 +1540,9 @@
 | tedo | escarcha |
 | tedu | invierno |
 | debaboru | calentamiento global |
+| uresu | carámbano |
+| tuzasu | rocío |
+| teluru | llovizna |
 
 ## Colectividad
 
@@ -1604,21 +1574,17 @@
 |---|---|
 | safa | amarillo |
 | safabi | rubio |
-| safara | lapacho |
 | safe | anaranjado (el color) |
 | safebi | pelirrojo |
 | prudo | salmón |
 | safi | rojo |
-| safiru | mariquita, catarina |
 | safu | marrón, café (el color) |
 | sefa | verde limón |
 | sefe | verde claro |
 | sefi | verde |
 | sefu | verde oscuro |
 | sifa | blanco |
-| sifara | cisne |
 | prilu | margarita |
-| sifaru | jazmín |
 | sife | crema (el color) |
 | sifi | gris |
 | sifibi | canoso |
@@ -1631,7 +1597,6 @@
 | sufa | rosado |
 | sufe | lila |
 | sufi | morado, violeta |
-| sufiri | lavanda |
 | sufo | magenta |
 | sufu | vino (el color) |
 
@@ -1677,6 +1642,7 @@
 | fiku pe name | muestra gratis |
 | sasekoni | código de barras |
 | nemakopi | etiqueta de precio |
+| omesi | oferta |
 
 ## Comercio y trabajo
 
@@ -1701,6 +1667,7 @@
 | dopi | restaurante |
 | dopo | cafetería |
 | dupu | bar |
+| dopusi | establecimiento |
 
 ## Comida
 
@@ -1728,8 +1695,6 @@
 | presisu | pienso |
 | presivi | alimentar |
 | prane | fruta |
-| pranedi | huerto de frutales |
-| pranehi | naturaleza muerta |
 | pranesu | hueso de fruta, carozo |
 | prisu | postre, dulce |
 | prosa | guiso |
@@ -1750,8 +1715,6 @@
 | prusevi | ordeñar |
 | prusu | té |
 | promu | azúcar |
-| propuri | perejil |
-| buvuri | albahaca |
 | prifu | lenteja |
 | prinisi | cereal |
 | presasu | panqueque |
@@ -1782,6 +1745,8 @@
 | prenosi | limonada |
 | vakusi | batido, licuado |
 | pilo po sigo | agua con gas |
+| prukusi | mate (la bebida) |
+| prukuri | yerba mate |
 
 ## Cómo está la persona
 
@@ -1803,6 +1768,7 @@
 | fili | comparación |
 | filo | contraste |
 | filu | contradicción |
+| fali | correspondiente |
 
 ## Competencia
 
@@ -3612,12 +3578,6 @@
 | omixovimo | voluntariado |
 | lumovi | mimar, consentir |
 
-## Correspondencia
-
-| Palabra | Español |
-|---|---|
-| fali | correspondiente |
-
 ## Cosecha
 
 | Palabra | Español |
@@ -3632,7 +3592,6 @@
 | preni | naranja (la fruta) |
 | preno | limón |
 | prenu | uva |
-| prenudi | viñedo |
 | pudoprane | coco |
 | prine | nuez |
 | prini | grano |
@@ -3673,6 +3632,10 @@
 | prifaru | arveja, guisante |
 | prifara | garbanzo |
 | ubri prune | batata dulce, camote |
+| proliri | higo |
+| proferi | aguacate, palta |
+| prulori | fresa, frutilla |
+| opizori | maracuyá |
 
 ## Cosmos
 
@@ -3737,12 +3700,16 @@
 | vuna | ropa colorida, colorido |
 | vuni | estampado |
 | vuno | raya |
-| vunora | cebra |
 | vune | tela a cuadros |
 | vunu | lunares (estampado) |
 | ve vuno | a rayas, rayado |
 | ve vuni | estampado |
 | volugeba | ovillo de lana |
+| vela | cuerda |
+| volu | hilo, alambre |
+| vele | cordel |
+| velo | hilo de coser |
+| velu | pelusa |
 
 ## Crimen
 
@@ -3771,7 +3738,6 @@
 | vora | batalla |
 | vore | ataque |
 | vori | lucha, pelea |
-| voribi | luchador |
 | voro | repliegue, retirada |
 | voru | fuga |
 | vura | destrucción |
@@ -3789,12 +3755,7 @@
 | sepavi | envenenar |
 | hixivi | sospechar |
 | mizuvi | torturar |
-
-## Cualidad
-
-| Palabra | Español |
-|---|---|
-| fimi | cualidad, calidad |
+| duhebu | pirata |
 
 ## Cuerpo
 
@@ -3817,7 +3778,6 @@
 | bohusu | muñeca (de la mano) |
 | beso | codo |
 | buso | mano |
-| busosi | raqueta |
 | bege | puño |
 | boxu | dedo |
 | bipu | garra |
@@ -3826,7 +3786,6 @@
 | boxuso | dedo anular |
 | boxusu | dedo meñique, meñique |
 | bape | ala |
-| prudebape | aleta |
 | bifa | nuca |
 | bafo | espalda |
 | bepe | joroba |
@@ -3860,6 +3819,11 @@
 | buge | columna vertebral, espina dorsal |
 | bego | palma de la mano |
 | bibebedu | muela del juicio |
+| buye | piel |
+| bayo | hueso |
+| biyo | nervio |
+| boyi | músculo |
+| buya | grasa |
 
 ## Cuerpo por dentro
 
@@ -3884,16 +3848,15 @@
 | bode | vejiga |
 | bodo | glándula |
 | bedubuye | encía |
-
-## Cuerpo, de afuera hacia adentro
-
-| Palabra | Español |
-|---|---|
-| buye | piel |
-| buya | grasa |
-| boyi | músculo |
-| biyo | nervio |
-| bayo | hueso |
+| buga | esqueleto |
+| yora | sistema del cuerpo |
+| yori | tejido del cuerpo |
+| yoru | neurona |
+| yura | adrenalina |
+| yure | dopamina |
+| yuri | hormona |
+| yuro | serotonina |
+| yuru | melatonina |
 
 ## Cuerpo, vello y cabello
 
@@ -3911,6 +3874,12 @@
 | bixa | trenza |
 | bixu | flequillo |
 | buxu | calva, calvo |
+| bexisi | broche para el cabello |
+| bexidu | mechón de cabello, mechón |
+| bexise | champú |
+| bexiso | acondicionador |
+| voya | secador de cabello |
+| bexisu | tinte para el cabello |
 
 ## Cuidado personal
 
@@ -4022,7 +3991,6 @@
 | kivu | artesanía |
 | kuvi | técnica, tecnología |
 | kuvu | técnico |
-| vavodu | caja de herramientas |
 
 ## Custodia
 
@@ -4114,23 +4082,22 @@
 | baxisi | volante de bádminton, peteca |
 | gobabi | goleador |
 | gebe pa uno | entrenador personal |
-
-## Deportes
-
-| Palabra | Español |
-|---|---|
+| voribi | luchador |
+| gipobi | ciclista |
 | gada | alpinismo, escalada |
-| gadavi | escalar |
 | gade | esquí |
 | gadi | deporte de aventura |
 | gado | patineta, skate |
 | gadu | surf |
-| gaduvi | surfear |
 | geda | karate |
 | gede | capoeira |
 | gedi | arte marcial |
 | gedo | judo |
 | gedu | jiu-jitsu |
+| gaduvi | surfear |
+| gadavi | escalar |
+| busosi | raqueta |
+| baziva | retiro (de dinero) |
 | irfesi | patines |
 | irfesivi | patinar |
 | gadevi | esquiar |
@@ -4182,6 +4149,7 @@
 | xivivi | transportar |
 | xivu | aventón, llevar a alguien en auto |
 | xeva | flecha |
+| adivi | llegada |
 
 ## Documentos
 
@@ -4286,13 +4254,6 @@
 | guzo | mordente |
 | guzu | apoyatura |
 
-## Edad
-
-| Palabra | Español |
-|---|---|
-| fiti | edad |
-| utefahi | refrán, proverbio |
-
 ## Edificios públicos
 
 | Palabra | Español |
@@ -4317,6 +4278,8 @@
 | dipi | almacén, tienda de comestibles |
 | laxudi | casino |
 | kahedepi | librería |
+| okidi | biblioteca |
+| ohibidi | circo |
 
 ## Ejecución
 
@@ -4407,36 +4370,21 @@
 | bibe | mente |
 | bibu | instinto |
 
-## Elementos
-
-| Palabra | Español |
-|---|---|
-| pedivi | cavar |
-| pilobi | plomero |
-| pilore | gotera, gotear |
-| piloplisa | derramarse, filtrarse |
-| pilovi | ondular |
-| pogivi | quemar |
-
 ## Emociones
 
 | Palabra | Español |
 |---|---|
-| alimuri | tomillo |
-| opizori | maracuyá |
 | mera | esperanza |
 | mere | preocupación |
 | emifo | sorpresa, asombro |
 | emifovi | sorprender |
 | erimo | nostalgia, extrañar a alguien |
-| erimori | romero |
 | meru | arrepentimiento, remordimiento |
 | meruvi | arrepentirse |
 | mire | encanto |
 | mirevi | encantar, impresionar |
 | miri | emoción |
 | urimahi | lamento |
-| urimari | sauce |
 | eramo | nostalgia extrema |
 | eremo | mucha nostalgia |
 | eromo | un poco de nostalgia |
@@ -4479,6 +4427,8 @@
 | doxa | silo |
 | doxe | granero |
 | prodavi | criar animales |
+| pranedi | huerto de frutales |
+| prenudi | viñedo |
 
 ## Encuentro, pares
 
@@ -4693,6 +4643,13 @@
 | dakoba | alumno mayor, senpai |
 | dakobu | alumno menor, novato de la escuela |
 | legevi | graduarse |
+| kuda | nota máxima, nota diez |
+| kude | aprobación en la escuela |
+| kudi | nota escolar, calificación |
+| kudo | recuperación en la escuela |
+| kudu | reprobación |
+| kudevi | aprobar al alumno |
+| kuduvi | reprobar |
 
 ## Equipo de salud
 
@@ -4846,7 +4803,6 @@
 | ikedi | aula, salón de clases |
 | ikehi | examen, prueba escolar |
 | ikobi | escritor |
-| ikodi | oficina |
 | ikohi | texto |
 | ikohu | lista |
 | ikoki | ikoki, el nombre de la lengua, leer y escribir |
@@ -4865,7 +4821,6 @@
 | kehe | periódico, diario |
 | keheri | biografía |
 | kezi | historia, cuento |
-| kezibi | historiador |
 | kezivi | contar, narrar |
 | keho | revista |
 | koha | noticia |
@@ -4901,18 +4856,6 @@
 | povikuke | crayón, crayola |
 | prikokuke | lápiz de color |
 | zarekuke | resaltador |
-
-## Escuela
-
-| Palabra | Español |
-|---|---|
-| kuda | nota máxima, nota diez |
-| kude | aprobación en la escuela |
-| kudevi | aprobar al alumno |
-| kudi | nota escolar, calificación |
-| kudo | recuperación en la escuela |
-| kudu | reprobación |
-| kuduvi | reprobar |
 
 ## Estado civil y linaje
 
@@ -4962,11 +4905,9 @@
 |---|---|
 | tala | tornado |
 | tilo | viento |
-| tilova | aspa eólica |
 | talo | remolino |
 | tela | temporal (tormenta) |
 | telu | lluvia |
-| teluru | llovizna |
 | toli | relámpago, rayo |
 | tili | trueno |
 
@@ -4991,6 +4932,7 @@
 | suga | molécula |
 | suge | átomo |
 | sugi | partícula |
+| papi | materia, material |
 
 ## Estructura
 
@@ -5005,15 +4947,6 @@
 | sede | represa, dique |
 | sedi | barrera |
 | sedo | cerca, valla |
-
-## Etapas de la vida
-
-| Palabra | Español |
-|---|---|
-| tabe | vida adulta |
-| tabi | etapa de la vida |
-| tabo | adolescencia |
-| tebi | generación |
 
 ## Existencia
 
@@ -5477,7 +5410,6 @@
 | Palabra | Español |
 |---|---|
 | beya | sangre |
-| beyaru | garrapata |
 | baya | lágrima |
 | bayavi | lagrimear |
 | bayi | fluido del cuerpo |
@@ -5634,12 +5566,16 @@
 | xazidi | rampa |
 | nizu | transportador (de ángulos) |
 | sipevavo | compás de dibujo |
+| fisi | forma |
+| saya | seno |
+| sayi | trigonometría |
+| sayu | coseno |
+| seyi | tangente |
 
 ## Gobierno
 
 | Palabra | Español |
 |---|---|
-| eflisa | armadura |
 | imohi | licencia, permiso |
 | vago | arma |
 | mabo | pueblo |
@@ -5668,8 +5604,10 @@
 | atrikopidu | urna |
 | atrikopivi | votar |
 | mubu | ciudadano |
-| ovasi | escudo |
 | vabevi | coronar |
+| mata | reelección |
+| mati | mandato |
+| matu | renuncia |
 
 ## Golosinas y vicios
 
@@ -5751,17 +5689,8 @@
 | emovi | rogar, suplicar |
 | ekoko | tartamudear |
 | ihehivi | chismear |
-
-## Hechura
-
-| Palabra | Español |
-|---|---|
-| afisusi | tabla (de madera) |
-| anivuvi | alisar, planchar |
-| anixusa | bombacha de gaucho |
-| arisuru | armadillo |
-| fisi | forma |
-| uvenasi | lija |
+| ohihi | chiste, broma |
+| utefahi | refrán, proverbio |
 
 ## Herramientas
 
@@ -5778,6 +5707,14 @@
 | vavoro | cepillo de carpintero |
 | vavure | llave inglesa |
 | vivuru | atornillador eléctrico |
+| vavodu | caja de herramientas |
+| uvenasi | lija |
+| vara | arado |
+| vare | hoz |
+| varo | rastrillo |
+| varu | regadera (de jardín) |
+| varuvi | regar, irrigar |
+| varusa | manguera |
 
 ## Herramientas de obra
 
@@ -5806,50 +5743,6 @@
 | vuvu | nivel de burbuja |
 | busovido | carretilla |
 | votavaso | motosierra |
-
-## Herramientas del campo
-
-| Palabra | Español |
-|---|---|
-| vara | arado |
-| vare | hoz |
-| varo | rastrillo |
-| varu | regadera (de jardín) |
-| varusa | manguera |
-| varuvi | regar, irrigar |
-
-## Hilos
-
-| Palabra | Español |
-|---|---|
-| vela | cuerda |
-| vele | cordel |
-| volu | hilo, alambre |
-| velo | hilo de coser |
-| velu | pelusa |
-
-## Hormonas
-
-| Palabra | Español |
-|---|---|
-| yura | adrenalina |
-| yure | dopamina |
-| yuri | hormona |
-| yuro | serotonina |
-| yuru | melatonina |
-
-## Huesos y músculos
-
-| Palabra | Español |
-|---|---|
-| buga | esqueleto |
-
-## Humedad
-
-| Palabra | Español |
-|---|---|
-| aliyuru | babosa |
-| uyilara | camello |
 
 ## Ideas
 
@@ -5983,6 +5876,11 @@
 | paluri | menta, hierbabuena |
 | propuru | cilantro |
 | prenari | comino |
+| alimuri | tomillo |
+| erimori | romero |
+| prukari | jengibre |
+| propuri | perejil |
+| buvuri | albahaca |
 
 ## Insectos
 
@@ -5998,7 +5896,6 @@
 | priti | saltamontes |
 | prete | escarabajo |
 | prati | hormiga |
-| pratira | oso hormiguero |
 | preto | grillo |
 | pretu | pulga |
 | prita | cigarra |
@@ -6006,6 +5903,13 @@
 | biseprotu | ciempiés |
 | pebudi | capullo (de insecto) |
 | protutu | larva |
+| safiru | mariquita, catarina |
+| zarere | luciérnaga |
+| paberu | termita |
+| prote | cucaracha |
+| separi | escorpión, alacrán |
+| beyaru | garrapata |
+| doriru | oruga |
 
 ## Instrumentos
 
@@ -6044,7 +5948,6 @@
 | goro | pandereta |
 | goru | armónica |
 | guga | violín |
-| gugabi | violinista |
 | guge | viola |
 | gugi | instrumento de cuerdas |
 | gugo | violonchelo |
@@ -6121,16 +6024,6 @@
 | mayo | introspección |
 | mayu | trance |
 
-## Joyas
-
-| Palabra | Español |
-|---|---|
-| vila | collar |
-| vili | pulsera |
-| veli | joya |
-| vulo | anillo |
-| vilu | arete, aro |
-
 ## Joyas y piedras nobles
 
 | Palabra | Español |
@@ -6140,6 +6033,15 @@
 | payi | cristal |
 | payo | marfil |
 | payu | mármol |
+| vila | collar |
+| veli | joya |
+| payiri | ámbar |
+| vilu | arete, aro |
+| vili | pulsera |
+| vulo | anillo |
+| payi sefi | esmeralda |
+| payi safi | rubí |
+| payi sofi | zafiro |
 
 ## Juegos de mesa
 
@@ -6200,8 +6102,6 @@
 | hume | castigo |
 | humevi | castigar |
 | homa | prisión, cárcel |
-| homadu | jaula |
-| homasu | collar (de animal) |
 | homavi | arrestar, encarcelar |
 
 ## Lácteos
@@ -6211,7 +6111,6 @@
 | profi | queso |
 | profisu | queso crema |
 | profe | mantequilla |
-| proferi | aguacate, palta |
 | pradi | lácteo |
 | profo | nata, crema de leche |
 | profu | yogur |
@@ -6340,17 +6239,10 @@
 | dilu | punto exacto |
 | dola | frente, la parte delantera |
 | dela | lado |
-| delari | cangrejo |
 | dolu | reverso, la parte de atrás |
 | xeye | diagonal |
 | one deba | hemisferio |
-
-## Lugares de comida
-
-| Palabra | Español |
-|---|---|
-| dupabi | pastelero |
-| dipubi | carnicero |
+| irbidi | escondite |
 
 ## Lugares deportivos
 
@@ -6369,11 +6261,7 @@
 
 | Palabra | Español |
 |---|---|
-| usibari | hongo, seta |
-| prote | cucaracha |
 | zare | luz |
-| zarere | luciérnaga |
-| zareva | fotosíntesis |
 | zarevi | brillar |
 | ziri | aparente |
 | ziro | oculto |
@@ -6391,14 +6279,7 @@
 | pebe | algodón |
 | pebi | fibra |
 | pebu | seda |
-
-## Mandato
-
-| Palabra | Español |
-|---|---|
-| mata | reelección |
-| mati | mandato |
-| matu | renuncia |
+| afisusi | tabla (de madera) |
 
 ## Marcador
 
@@ -6419,7 +6300,6 @@
 | gipe | atletismo |
 | gipi | natación |
 | gipo | ciclismo |
-| gipobi | ciclista |
 | gipu | golf |
 | gopa | rugby |
 | gope | balonmano |
@@ -6477,21 +6357,6 @@
 | pemo | gel |
 | pemu | espuma |
 
-## Materia en sí
-
-| Palabra | Español |
-|---|---|
-| papi | materia, material |
-
-## Material de obra
-
-| Palabra | Español |
-|---|---|
-| pide | vidrio |
-| panosi | cemento |
-| pavisi | porcelana |
-| pemisi | yeso |
-
 ## Material de obra, pegamento y pintura
 
 | Palabra | Español |
@@ -6506,6 +6371,10 @@
 | pevi | pegamento |
 | pevo | pintura (material), tinta |
 | pevu | barniz |
+| panosi | cemento |
+| pide | vidrio |
+| pemisi | yeso |
+| pavisi | porcelana |
 
 ## Mecánica
 
@@ -6685,11 +6554,6 @@
 | nobe | interés (financiero) |
 | nobi | tipo de cambio |
 | nobu | quiebra |
-
-## Mercados
-
-| Palabra | Español |
-|---|---|
 | nada | banco central |
 | nade | banco de inversión |
 | nadi | institución financiera |
@@ -6757,6 +6621,10 @@
 | vogu | sargento |
 | vagasu | gatillo (de arma) |
 | otixovi | conquistar |
+| eflisa | armadura |
+| ovasi | escudo |
+| duheva | marina, armada |
+| duheba | almirante |
 
 ## Modo de decir
 
@@ -7066,6 +6934,7 @@
 | prenoki | cítrico |
 | pruneki | tubérculo |
 | praliki | conífera |
+| zareva | fotosíntesis |
 
 ## Música en grupo
 
@@ -7076,9 +6945,6 @@
 | gani | conjunto musical |
 | gano | dueto |
 | ganu | solo (en música) |
-| ganusi | abono, fertilizante |
-| ganuva | arar |
-| ganuvi | abonar la tierra |
 | gina | rock |
 | gine | samba |
 | gini | género musical |
@@ -7094,46 +6960,31 @@
 | dara | universo |
 | dure | sol |
 | prela | girasol |
-| dureri | hierba de San Juan |
-| dureru | manzanilla |
 | dora | cielo |
 | daro | luna |
 | dofa | bosque |
-| dofara | hombre lobo |
-| dofare | jaguar |
 | prego | lobo |
 | dire | árbol |
-| direbi | druida |
 | prala | roble |
-| direri | orquídea |
 | dari | naturaleza |
 | darihi | paisaje |
 | diro | rama |
 | dirovi | podar |
 | dori | hoja (de planta) |
-| doriri | helecho |
-| doriro | trébol |
-| doriru | oruga |
-| duheba | almirante |
-| duhebu | pirata |
 | duhehi | concha de mar |
-| duhera | pulpo |
-| duhere | langosta (de mar) |
-| duheri | medusa |
-| duheru | estrella de mar |
-| duheva | marina, armada |
-| derura | hipopótamo |
-| deruri | carpincho, capibara |
 | iradi | oeste |
 | ivodu | cantero (de flores) |
 | izedi | norte |
 | izodi | sur |
-| paberu | termita |
 | piloyudo | pozo |
 | pogiva | lava |
 | pogipodu | volcán |
-| uresu | carámbano |
 | utifavi | pudrirse |
+| pilovi | ondular |
+| pedivi | cavar |
+| pilore | gotera, gotear |
+| pogivi | quemar |
+| piloplisa | derramarse, filtrarse |
 
 ## Nombres de fuera
 
@@ -7303,8 +7154,6 @@
 | gaxo | premio, trofeo |
 | irfasi | manivela, palanca |
 | petu | basura |
-| izesa | cohete |
-| izesabi | astronauta |
 | ofridi | nudo |
 | opesi | redondo |
 | opesivi | redondear |
@@ -7391,6 +7240,12 @@
 | visesu | olla a presión |
 | lefisi | cinta adhesiva |
 | vulu | monedero |
+| gruvidu | mortero (de cocina) |
+| prilesi | canasta, cesto |
+| prukusa | mate (el recipiente) |
+| prukusu | bombilla de mate |
+| homadu | jaula |
+| homasu | collar (de animal) |
 
 ## Ocio
 
@@ -7418,8 +7273,6 @@
 | gomi | paseo |
 | gomo | pasear |
 | gomu | turista |
-| ohihi | chiste, broma |
-| omesi | oferta |
 | prabadi | baños termales, onsen |
 | behidi | karaoke |
 | bavudi | picnic |
@@ -7431,6 +7284,7 @@
 | gemixivo | noria, rueda de la fortuna |
 | kepudi | taquilla, boletería |
 | bisegoma | ballet |
+| ohibi | payaso |
 
 ## Operaciones
 
@@ -7508,8 +7362,6 @@
 | yana | sabana |
 | yane | pampa |
 | yanedi | loma suave, cuchilla |
-| yanera | avestruz |
-| yaneri | tero (ave) |
 | yano | estepa |
 | yanu | tundra |
 
@@ -7862,12 +7714,10 @@
 | adibi | visitante |
 | aflibi | habitante de una casa, morador |
 | akribi | donante |
-| bedubi | dentista |
 | bata | anciana |
 | bati | anciano o anciana |
 | bato | anciano |
 | boti | mujer, dama |
-| botiri | sirena |
 | bete | señora |
 | beti | adulto |
 | bute | hombre |
@@ -7881,14 +7731,10 @@
 | botu | niño o niña |
 | boto | niño, chico |
 | beta | bebé (niña) |
-| betaduse | cuna |
 | buti | bebé |
 | buto | bebé (niño) |
-| disobi | mayordomo |
 | ifubi | ganador, vencedor |
-| ivobi | jardinero |
 | ohebi | mentiroso |
-| presibi | cocinero, cocinera |
 | batu | niño pequeño |
 | emobi | mendigo |
 
@@ -7928,15 +7774,6 @@
 | peda | barro, lodo |
 | pedu | fango |
 
-## Piedras preciosas
-
-| Palabra | Español |
-|---|---|
-| payiri | ámbar |
-| payi sefi | esmeralda |
-| payi safi | rubí |
-| payi sofi | zafiro |
-
 ## Plantas
 
 | Palabra | Español |
@@ -7951,7 +7788,6 @@
 | prolisa | ramo de flores |
 | prele | rosa (la flor) |
 | proli | flor |
-| proliru | colibrí |
 | prolivi | florecer |
 | prolisi | pétalo |
 | prelovi | marchitarse |
@@ -7959,7 +7795,6 @@
 | prilovi | brotar |
 | pralu | arbusto |
 | izeri | enredadera, liana |
-| prilesi | canasta, cesto |
 | prile | planta |
 | priledi | invernadero |
 | prili | tallo |
@@ -7970,8 +7805,6 @@
 | preludi | césped |
 | prole | huerta, plantación |
 | prolipedi | jardín |
-| prolidi | glorieta (de jardín) |
-| proliri | higo |
 | prelu | pasto (hierba), grama |
 | prolo | bambú |
 | preluri | hierba alta |
@@ -7981,13 +7814,23 @@
 | yeliri | alga |
 | prola | raíz |
 | prulo | semilla |
-| prulori | fresa, frutilla |
 | prufuri | arce |
 | vasiri | tulipán |
 | prelo | lirio, azucena |
 | prolisu | polen |
 | pralasu | bellota |
 | pralisi | piña de pino |
+| usibari | hongo, seta |
+| dureri | hierba de San Juan |
+| sifaru | jazmín |
+| doriro | trébol |
+| dureru | manzanilla |
+| sufiri | lavanda |
+| doriri | helecho |
+| direri | orquídea |
+| prakera | eucalipto |
+| safara | lapacho |
+| urimari | sauce |
 
 ## Plazos
 
@@ -8120,30 +7963,6 @@
 | nuli | sentimiento del mercado |
 | nulo | miedo del mercado |
 | nulu | capitulación |
-
-## Prendas
-
-| Palabra | Español |
-|---|---|
-| vaha | gorro |
-| vahe | capucha |
-| vahi | pañuelo |
-| vahu | velo |
-| veha | blusa |
-| vehe | camiseta |
-| veho | camiseta sin mangas |
-| viha | poncho |
-| vihe | chaqueta |
-| vihi | ropa de abrigo, suéter |
-| viho | sudadera |
-| vihu | chal |
-| voha | sostén, brasier |
-| voho | calzoncillo |
-| vohu | calzón, bragas |
-| vuha | traje de baño de una pieza |
-| vuhe | bikini |
-| vuhi | ropa de baño |
-| vuhu | bañador de hombre |
 
 ## Presentaciones
 
@@ -8292,7 +8111,7 @@
 | bevabi | azafata, auxiliar de vuelo |
 | pasubi | herrero |
 | vebubi | zapatero |
-| itisibi | relojero |
+| tatebi | relojero |
 | velibi | joyero |
 | bizubi | buzo |
 | evibi | salvavidas, socorrista |
@@ -8300,6 +8119,16 @@
 | kurobi | mago (artista), ilusionista |
 | prabubi | maquillador |
 | birabi | partera, matrona |
+| ivobi | jardinero |
+| disobi | mayordomo |
+| presibi | cocinero, cocinera |
+| bedubi | dentista |
+| izesabi | astronauta |
+| pilobi | plomero |
+| dipebi | panadero |
+| dipubi | carnicero |
+| dupabi | pastelero |
+| kezibi | historiador |
 
 ## Programación
 
@@ -8384,6 +8213,7 @@
 | kahibi | poeta |
 | uriha koha | noticia falsa |
 | kohahike | rueda de prensa |
+| kahehe | el Metalibro |
 
 ## Punto de la comida
 
@@ -8404,6 +8234,8 @@
 | gare | compositor, compositora |
 | gari | músico |
 | garo | cantante |
+| gogebi | pianista |
+| gugabi | violinista |
 
 ## Ramas del derecho
 
@@ -8479,9 +8311,6 @@
 
 | Palabra | Español |
 |---|---|
-| adivi | llegada |
-| akrisi | regalo, don |
-| irbidi | escondite |
 | lala | novio, novia |
 | lole | compañero |
 | disodelabi | vecino |
@@ -8497,6 +8326,10 @@
 | lulu | encuentro, cita |
 | lilu | cónyuge, marido, esposa |
 | ufabito | rival |
+| lata | hospedaje |
+| late | estadía |
+| lati | visita |
+| latu | visita breve |
 
 ## Relieve
 
@@ -8547,19 +8380,20 @@
 | loni | criatura fantástica |
 | lono | vampiro |
 | lonu | monstruo |
+| dofara | hombre lobo |
+| direbi | druida |
+| botiri | sirena |
 
 ## Repetición
 
 | Palabra | Español |
 |---|---|
-| busoso | aplaudir, aplauso |
 | bivava | sacudir |
 | bivuvu | roncar |
 | ebrubri | crepitar, sonar sin parar |
 | eruru | hervir |
 | hikuku | ronronear |
 | izuzu | caer sin parar |
-| kahehe | el Metalibro |
 | prekuku | eco |
 | zareru | parpadear, titilar |
 
@@ -8632,6 +8466,26 @@
 | vebuvi | calzar |
 | vubi | sandalia, chancleta |
 | vubu | media, calcetín |
+| viha | poncho |
+| vihe | chaqueta |
+| vihi | ropa de abrigo, suéter |
+| viho | sudadera |
+| vihu | chal |
+| veha | blusa |
+| vehe | camiseta |
+| veho | camiseta sin mangas |
+| voha | sostén, brasier |
+| voho | calzoncillo |
+| vohu | calzón, bragas |
+| vuha | traje de baño de una pieza |
+| vuhe | bikini |
+| vuhi | ropa de baño |
+| vuhu | bañador de hombre |
+| vaha | gorro |
+| vahe | capucha |
+| vahi | pañuelo |
+| vahu | velo |
+| anixusa | bombacha de gaucho |
 
 ## Saberes
 
@@ -8691,7 +8545,6 @@
 | buri | síntoma |
 | buyesase | cicatriz |
 | diye | hospital |
-| oribori | buitre |
 | erabo | dolor extremo |
 | erebo | mucho dolor |
 | erobo | un poco de dolor |
@@ -8722,23 +8575,15 @@
 | prekuhi | rima |
 | praku | ruido leve |
 | priko | color |
-| prikori | guacamayo |
 | prikovi | pintar (una superficie), colorear |
 | priki | apariencia |
 | proki | sombra |
 | prake | olor |
-| prakera | eucalipto |
-| prakeri | zarigüeya, zorrillo |
 | pruka | picante |
-| prukari | jengibre |
 | pruke | salado |
 | pruki | sabor |
 | pruko | agrio |
 | pruku | amargo |
-| prukuri | yerba mate |
-| prukusa | mate (el recipiente) |
-| prukusi | mate (la bebida) |
-| prukusu | bombilla de mate |
 | usahi | sonido de cerrar |
 
 ## Sentimientos
@@ -8844,7 +8689,6 @@
 | geruvu | tararear |
 | gorihi | partitura |
 | gorivi | tocar (un instrumento) |
-| gogebi | pianista |
 | gogedu | tecla |
 | vezahi | sirena de alarma |
 | kulesi | disco de vinilo |
@@ -8880,7 +8724,6 @@
 | sepi | sustancia |
 | sepo | ácido |
 | sepa | veneno |
-| separi | escorpión, alacrán |
 | sepasi | pesticida |
 | sipi | combustible |
 | sipidi | gasolinera |
@@ -8952,14 +8795,6 @@
 | vuxivi | tejer |
 | vuxo | crochet, ganchillo |
 
-## Tejidos del cuerpo
-
-| Palabra | Español |
-|---|---|
-| yora | sistema del cuerpo |
-| yori | tejido del cuerpo |
-| yoru | neurona |
-
 ## Temperamento
 
 | Palabra | Español |
@@ -9006,16 +8841,6 @@
 | guxo | tenuto |
 | guxu | legato |
 
-## Tendedero
-
-| Palabra | Español |
-|---|---|
-| vixa | tendedero |
-| vixavi | colgar |
-| vixe | percha, gancho de ropa |
-| lafe | gancho |
-| vixasu | pinza de ropa, broche de ropa |
-
 ## Teorías de la física
 
 | Palabra | Español |
@@ -9055,7 +8880,6 @@
 | tano | semana |
 | ote | día |
 | tuza | mañana (parte del día) |
-| tuzasu | rocío |
 | tine | tiempo |
 | tino | tarde (parte del día) |
 | eto | noche |
@@ -9110,6 +8934,10 @@
 | pripi | zafra |
 | pripu | siembra |
 | pripuvi | sembrar |
+| ganuvi | abonar la tierra |
+| ganusi | abono, fertilizante |
+| ganuva | arar |
+| prapovi | pescar |
 
 ## Trabajo
 
@@ -9148,6 +8976,7 @@
 | pevivi | pegar con pegamento |
 | vovavi | martillar |
 | vavevi | serruchar, aserrar |
+| ikodi | oficina |
 
 ## Trajes y accesorios
 
@@ -9180,15 +9009,6 @@
 | vezi | taxi |
 | vezo | tractor |
 | vezu | remolque |
-
-## Trigonometría
-
-| Palabra | Español |
-|---|---|
-| saya | seno |
-| sayi | trigonometría |
-| sayu | coseno |
-| seyi | tangente |
 
 ## Valores
 
@@ -9309,6 +9129,9 @@
 | usi vola | deshacer la maleta, desempacar |
 | deyovi | chocar, colisionar |
 | xuvovi | derrapar, patinar con el auto |
+| izesa | cohete |
+| yaki | exploración |
+| yakivi | explorar |
 
 ## Vías y fábricas
 
@@ -9335,6 +9158,7 @@
 | debodi | cruce de calles, intersección |
 | devu | lomo de burro, badén |
 | depa pa sopo | central nuclear |
+| gruvidi | molino |
 
 ## Vida
 
@@ -9346,6 +9170,11 @@
 | birovi | vivir |
 | bero | juventud |
 | biru | vejez |
+| tabi | etapa de la vida |
+| fiti | edad |
+| tabe | vida adulta |
+| tabo | adolescencia |
+| tebi | generación |
 
 ## Vida de un producto
 
@@ -9415,15 +9244,6 @@
 | holivi | indemnizar |
 | bime pa bito | derechos humanos |
 | bime pa mubu | ciudadanía |
-
-## Visitas
-
-| Palabra | Español |
-|---|---|
-| lata | hospedaje |
-| late | estadía |
-| lati | visita |
-| latu | visita breve |
 
 ## Vivienda
 
