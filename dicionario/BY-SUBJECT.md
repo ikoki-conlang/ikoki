@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,656 entries in 292 subjects. Notes in parentheses tell two meanings apart.
+8,663 entries in 292 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -2265,8 +2265,8 @@
 | gayi ono | perfect fifth |
 | gaya una | augmented fourth, tritone |
 | gayi inu | perfect octave |
-| duregori uno | C major |
-| darogori anu | A minor |
+| gifisa uno | C major |
+| gifisu anu | A minor |
 | izepreku una | F sharp |
 | izopreku enu | B flat |
 | gro gixisa | mezzo-forte |
@@ -2654,7 +2654,7 @@
 | gatisa | sonata |
 | gatu | prelude |
 | nusohuko | polyphony |
-| gete | counterpoint |
+| upihuko | counterpoint |
 | vonigori | musical texture |
 | geto | homophony |
 | unohuko | monophony |
@@ -2972,9 +2972,9 @@
 | gayi | musical interval, perfect interval |
 | gayisu | minor interval |
 | gayu | diminished interval |
-| duregori | major mode |
+| gifisa | major mode |
 | goridiso | key (tonality) |
-| darogori | minor mode |
+| gifisu | minor mode |
 | giya | dominant (music) |
 | giyi | tonic |
 | giyu | subdominant |
@@ -2993,6 +2993,13 @@
 | giyusu | submediant |
 | gayaya | doubly augmented |
 | gayuyu | doubly diminished |
+| tra Yoniko | Ionian mode |
+| tra Doriko | Dorian mode |
+| tra Friyio | Phrygian mode |
+| tra Lidio | Lydian mode |
+| tra Mikisolidio | Mixolydian mode |
+| tra Eoliko | Aeolian mode |
+| tra Lokrio | Locrian mode |
 
 ## Harvest
 

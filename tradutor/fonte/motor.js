@@ -473,7 +473,7 @@ function rascunho(txt,cru){if(!FN)return null;if(!cru){const x=soUma(txt);if(x){
    if(XAD&&/^promoç(ão|ões)$/.test(p)){o.push({w:'gulasa',n:1,k:'c'});conta++;continue}
    if(XAD&&/^(promove|promover|promoveu)$/.test(p)){poeV({w:'gulasavi',t:p=='promoveu'?'p':'',vb:1},p);continue}
    if(XAD&&!/\bcolher|faca\b/i.test(txt)&&/^(garfos?|casas?)$/.test(p)&&ant!='em'&&ant!='para'){o.push({w:p[0]=='g'?'unixeva':'xadi',n:1,k:'c'});conta++;continue}
-   if(NOTA[p]&&(/^(dó|ré|mi|fá)$/.test(p)||MUS||/^(maior|menor|sustenido|bemol)$/.test(pro||'')||p=='lá'&&/grau/.test(txt))&&!(p=='si'&&/^(em|por|a|de)$/.test(ant||''))){let w='gihi '+NOTA[p];if(/^(sustenido|bemol)$/.test(pro||'')&&!/^(é|e)$/.test(pro)){w=(pro=='bemol'?'izopreku ':'izepreku ')+NOTA[p];i++}if(/^(maior|menor)$/.test(tk[i+1]||'')){w=(tk[i+1]=='maior'?'duregori ':'darogori ')+w.replace('gihi ','');i++}o.push({w,n:1,k:'c'});conta++;continue}
+   if(NOTA[p]&&(/^(dó|ré|mi|fá)$/.test(p)||MUS||/^(maior|menor|sustenido|bemol)$/.test(pro||'')||p=='lá'&&/grau/.test(txt))&&!(p=='si'&&/^(em|por|a|de)$/.test(ant||''))){let w='gihi '+NOTA[p];if(/^(sustenido|bemol)$/.test(pro||'')&&!/^(é|e)$/.test(pro)){w=(pro=='bemol'?'izopreku ':'izepreku ')+NOTA[p];i++}if(/^(maior|menor)$/.test(tk[i+1]||'')){w=(tk[i+1]=='maior'?'gifisa ':'gifisu ')+w.replace('gihi ','');i++}o.push({w,n:1,k:'c'});conta++;continue}
    if(GRAU[p]&&QUAL[pro]){o.push({w:QUAL[pro]+' '+GRAU[p],n:1,k:'c'});i++;conta+=2;continue}
    if(MUS&&/^(toque|toquem|tocar|toca|tocam|toco|tocou|tocaram|tocando)$/.test(p)&&FV.get(p)){poeV({...FV.get(p),w:'gorivi'},p);continue}
    if(MUS&&/^(notas?|peças?|grave|agud[oa])$/.test(p)){const w={n:'gihi',p:'gati',g:'zu',a:'ze'}[p[0]];o.push({w,n:/^[np]/.test(p),q:/^[ga]/.test(p),k:'c'});conta++;continue}

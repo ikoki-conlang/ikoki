@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.067a_
+_Version 0.067b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -154,7 +154,7 @@ Place and life.
 | **O** | *dora* sky |  | *dori* leaf |  |  |
 | **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
 
-**Longer words:** *darihi* landscape, scenery, *darogori* minor mode, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *duregori* major mode, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
+**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
 
 ## D-S: Parts of the house
 

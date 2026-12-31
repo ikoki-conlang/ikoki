@@ -834,7 +834,7 @@
 | ikoki | 日本語 | English |
 |---|---|---|
 | Agi po xe buso. | 右手から始めて。 | Start with your right hand. |
-| Gorivi gifi pa duregori uno, pe igo. | ハ長調の音階を、急がずに弾いて。 | Play the C major scale, without hurry. |
+| Gorivi gifi pa gifisa uno, pe igo. | ハ長調の音階を、急がずに弾いて。 | Play the C major scale, without hurry. |
 | Abra gizi: uno, uni, une, una. | 拍を感じて：一、二、三、四。 | Feel the pulse: one, two, three, four. |
 | Gazi iti uno gizi, la gazasu iti uni. | 四分音符は一拍、二分音符は二拍続きます。 | The quarter note lasts one beat, and the half note lasts two. |
 | Ti, gorivi gixu, la avu izehuko. | 今度はピアニッシモで弾いて、クレッシェンドして。 | Now, play pianissimo, and make a crescendo. |
@@ -860,7 +860,7 @@
 | Giyasu gi pi dali pa dave, ipo giyi la giya. | 中音は主音と属音の真ん中にあります。 | The mediant is halfway between the tonic and the dominant. |
 | Giyusu gi pi dali pa dave, ipo giyi la giyu. | 下中音は主音と下属音の真ん中にあります。 | The submediant is halfway between the tonic and the subdominant. |
 | Guhu mi ize pu giyi. | 導音は主音に上がりたがります。 | The leading tone wants to rise to the tonic. |
-| Pi darogori anu, guhi uno gi gihi anu. | イ短調では、第一音はラです。 | In A minor, the first degree is A. |
+| Pi gifisu anu, guhi uno gi gihi anu. | イ短調では、第一音はラです。 | In A minor, the first degree is A. |
 
 ## 端の向こう · Gixaxa
 

@@ -4,6 +4,13 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.067b (dezembro de 2026)
+
+- **Maior e menor** agora são a escala, *gifi*, com os mesmos finais dos intervalos: *gifisa* modo maior, *gifisu* modo menor. Substituem os nomes feitos com sol e lua.
+- **Os sete modos pelo próprio nome:** *tra Yoniko*, *tra Doriko*, *tra Friyio*, *tra Lidio*, *tra Mikisolidio*, *tra Eoliko* e *tra Lokrio*.
+- **Tonalidades:** *gifisa uno* dó maior, *gifisu anu* lá menor. O tradutor agora entende tonalidades e modos, com sustenido e bemol, nas quatro línguas.
+- **Contraponto** agora é *upihuko*, voz contra voz, ao lado de *unohuko* monofonia e *nusohuko* polifonia.
+
 ## 0.067a (dezembro de 2026)
 
 O esporte, os jogos, o xadrez e o mundo geek estão em ordem.

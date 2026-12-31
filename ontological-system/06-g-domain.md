@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.067a_
+_Version 0.067b_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -65,7 +65,7 @@ Rhythm and time.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gata* opera |  | *gati* piece of music |  | *gatu* prelude |
-| **E** |  | *gete* counterpoint |  | *geto* homophony |  |
+| **E** |  |  |  | *geto* homophony |  |
 | **I** | *gita* modern music |  | *giti* period style |  | *gitu* Baroque |
 | **O** |  | *gote* ballad |  | *goto* nocturne |  |
 | **U** | *guta* baseball |  | *guti* bat, stick (for games) |  | *gutu* drum |
@@ -180,7 +180,7 @@ Rhythm and comparison.
 | **I** | *gifa* chromatic scale |  | *gifi* musical scale |  | *gifu* arpeggio |
 | **U** | *gufa* ascending melody |  | *gufi* melody |  | *gufu* descending melody |
 
-**Longer words:** *gifuvi* to arpeggiate.
+**Longer words:** *gifisa* major mode, *gifisu* minor mode, *gifuvi* to arpeggiate.
 
 ## G-H: Voices and notes
 

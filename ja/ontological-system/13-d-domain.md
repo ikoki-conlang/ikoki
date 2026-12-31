@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.067a_
+_バージョン0.067b_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -154,7 +154,7 @@ _バージョン0.067a_
 | **O** | *dora* 空 |  | *dori* 葉 |  |  |
 | **U** |  | *dure* 太陽 |  | *duro* 小川 | *duru* 水たまり |
 
-**もっと長い単語：** *darihi* 景色、*darogori* 短調、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doripresi* 葉物野菜、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivavo* くま手、*dorivile* ティーバッグ、*duregori* 長調、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durevubo* キャップ、*durori* マス（魚）。
+**もっと長い単語：** *darihi* 景色、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*direbi* ドルイド、*direbuye* 樹皮、*direri* らん（花）、*direvavo* 斧、おの、*dirora* オランウータン、*dirovi* 剪定する、*dorakeyi* 天文学、*doripresi* 葉物野菜、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivavo* くま手、*dorivile* ティーバッグ、*durepide* サングラス、*durepovi* 日焼け止め、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durevubo* キャップ、*durori* マス（魚）。
 
 ## D-S：家の部分
 

@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · Español · [日本語](../../ja/dicionario/BY-SUBJECT.md)*
 
-8656 entradas en 292 temas. Las notas entre paréntesis separan dos significados.
+8663 entradas en 292 temas. Las notas entre paréntesis separan dos significados.
 
 ## Acción abstracta
 
@@ -1105,10 +1105,10 @@
 | gayisu | intervalo menor |
 | gayu | intervalo disminuido |
 | gayuyu | superdisminuido |
-| duregori | modo mayor |
+| gifisa | modo mayor |
 | goridiso | tonalidad |
 | goridisovi | modular |
-| darogori | modo menor |
+| gifisu | modo menor |
 | giya | dominante |
 | giyasu | mediante |
 | giyi | tónica |
@@ -1124,6 +1124,13 @@
 | guyi | cadencia |
 | guyiru | semicadencia |
 | guyu | cadencia rota |
+| tra Yoniko | modo jónico |
+| tra Doriko | modo dórico |
+| tra Friyio | modo frigio |
+| tra Lidio | modo lidio |
+| tra Mikisolidio | modo mixolidio |
+| tra Eoliko | modo eólico |
+| tra Lokrio | modo locrio |
 
 ## Artes visuales
 
@@ -5035,8 +5042,8 @@
 | gayisu une | tercera menor |
 | izepreku una | fa sostenido |
 | izopreku enu | si bemol |
-| duregori uno | do mayor |
-| darogori anu | la menor |
+| gifisa uno | do mayor |
+| gifisu anu | la menor |
 | gi blu | estar loco, estar loca |
 | gi odo | comparecer |
 | tudogeba | bola de nieve |
@@ -5436,7 +5443,7 @@
 | gatisa | sonata |
 | gatu | preludio |
 | nusohuko | polifonía |
-| gete | contrapunto |
+| upihuko | contrapunto |
 | vonigori | textura musical |
 | geto | homofonía |
 | unohuko | monofonía |

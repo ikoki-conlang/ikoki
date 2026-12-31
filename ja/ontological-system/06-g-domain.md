@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.067a_
+_バージョン0.067b_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -65,7 +65,7 @@ _バージョン0.067a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gata* オペラ |  | *gati* 楽曲 |  | *gatu* 前奏曲 |
-| **E** |  | *gete* 対位法 |  | *geto* ホモフォニー |  |
+| **E** |  |  |  | *geto* ホモフォニー |  |
 | **I** | *gita* 近代音楽 |  | *giti* 時代様式 |  | *gitu* バロック |
 | **O** |  | *gote* バラード |  | *goto* 夜想曲 |  |
 | **U** | *guta* 野球 |  | *guti* バット（球技の） |  | *gutu* 太鼓、ドラム |
@@ -180,7 +180,7 @@ _バージョン0.067a_
 | **I** | *gifa* 半音階 |  | *gifi* 音階 |  | *gifu* アルペジオ |
 | **U** | *gufa* 上行する旋律 |  | *gufi* メロディー、旋律 |  | *gufu* 下行する旋律 |
 
-**もっと長い単語：** *gifuvi* アルペジオで弾く。
+**もっと長い単語：** *gifisa* 長調、*gifisu* 短調、*gifuvi* アルペジオで弾く。
 
 ## G-H：声と音符
 

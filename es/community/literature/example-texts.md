@@ -834,7 +834,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ikoki | Español |
 |---|---|
 | Agi po xe buso. | Empieza con la mano derecha. |
-| Gorivi gifi pa duregori uno, pe igo. | Toca la escala musical de do mayor, sin prisa. |
+| Gorivi gifi pa gifisa uno, pe igo. | Toca la escala musical de do mayor, sin prisa. |
 | Abra gizi: uno, uni, une, una. | Siente el pulso musical: uno, dos, tres, cuatro. |
 | Gazi iti uno gizi, la gazasu iti uni. | La negra dura un pulso musical, y la blanca dura dos. |
 | Ti, gorivi gixu, la avu izehuko. | Ahora, toca pianissimo, y haz un crescendo. |
@@ -860,7 +860,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Giyasu gi pi dali pa dave, ipo giyi la giya. | La mediante está a mitad del camino, entre la tónica y la dominante. |
 | Giyusu gi pi dali pa dave, ipo giyi la giyu. | La superdominante está a mitad del camino, entre la tónica y la subdominante. |
 | Guhu mi ize pu giyi. | La sensible quiere subir a la tónica. |
-| Pi darogori anu, guhi uno gi gihi anu. | En la menor, el primer grado es la. |
+| Pi gifisu anu, guhi uno gi gihi anu. | En la menor, el primer grado es la. |
 
 ## Más allá del extremo · Gixaxa
 

@@ -4,6 +4,13 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.067b (December 2026)
+
+- **Major and minor** are now the scale, *gifi*, with the same endings as the intervals: *gifisa* major mode, *gifisu* minor mode. They replace the names made from sun and moon.
+- **The seven modes by their own name:** *tra Yoniko*, *tra Doriko*, *tra Friyio*, *tra Lidio*, *tra Mikisolidio*, *tra Eoliko* and *tra Lokrio*.
+- **Keys:** *gifisa uno* C major, *gifisu anu* A minor. The translator now understands keys and modes with sharps and flats in the four languages.
+- **Counterpoint** is now *upihuko*, voice against voice, next to *unohuko* monophony and *nusohuko* polyphony.
+
 ## 0.067a (December 2026)
 
 Sports, games, chess and the geek world are in order.

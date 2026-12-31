@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.067a. Public domain (CC0).
+Version 0.067b. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -583,7 +583,7 @@ These are the rules of the language as it is today, with every word family. It i
 - **G-P**, score, teams and referee, rhythm + relation. A: *gapa* record (best result), *gapi* score, *gapu* elimination. E: *gepo* defender (soccer). I: *gipa* boxing, *gipi* swimming, *gipu* golf. O: *gope* handball. U: *gupa* sending-off (red card), *gupi* referee, *gupu* throw-in.
 - **G-R**, music makers and games, rhythm + life. A: *gara* conductor, *gari* musician, *garu* musical instrument. E: *gero* chorus, *geru* song. I: *giri* breath, *giru* stanza. O: *gore* electronic keyboard, *gori* music, *goro* tambourine. U: *gura* video game, *guri* deck of cards, *guru* die.
 - **G-S**, style and fashion, rhythm + form: the rhythm of taste. A: *gasu* custom. E: *gese* elegance, *geso* style. I: *gisa* novelty, *gisi* fashion, *gisu* disuse. O: *gose* traditional, *goso* classic. U: *gusa* bowling, *gusi* target shooting.
-- **G-T**, musical forms, rhythm + time. A: *gata* opera, *gati* piece of music, *gatu* prelude. E: *gete* counterpoint, *geto* homophony. I: *gita* modern music, *giti* period style, *gitu* Baroque. O: *gote* ballad, *goto* nocturne. U: *guta* baseball, *guti* bat, *gutu* drum.
+- **G-T**, musical forms, rhythm + time. A: *gata* opera, *gati* piece of music, *gatu* prelude. E: *geto* homophony. I: *gita* modern music, *giti* period style, *gitu* Baroque. O: *gote* ballad, *goto* nocturne. U: *guta* baseball, *guti* bat, *gutu* drum.
 - **G-V**, process, the course of things, rhythm + doing. A: *gava* revolution, *gave* development, *gavi* process, *gavo* stage, *gavu* step (of a process). E: *geva* activity, *geve* operation, *gevi* movement, *gevo* function, *gevu* gesture. I: *giva* creation, *give* production, *givi* act, *givo* use, *givu* wear. O: *gova* impact, *gove* influence, *govi* effect, *govo* reaction, *govu* vestige. U: *guva* mission, *guve* campaign, *guvi* goal, *guvo* attempt, *guvu* failure.
 - **G-X**, tempo and volume, rhythm + side. A: *gaxa* presto, *gaxi* moderato, *gaxo* prize, *gaxu* largo. E: *gexo* adagio. I: *gixa* fortissimo, *gixi* dynamics (music), *gixu* pianissimo. U: *guxa* staccato, *guxi* articulation, *guxu* legato.
 - **G-Y**, harmony, rhythm + depth. A: *gaya* augmented interval, *gayi* musical interval, *gayu* diminished interval. E: *geye* chord. I: *giya* dominant (music), *giyi* tonic, *giyu* subdominant. O: *goye* seventh chord, *goyo* triad. U: *guya* perfect cadence, *guyi* cadence, *guyu* deceptive cadence.
@@ -780,7 +780,7 @@ These are the rules of the language as it is today, with every word family. It i
 - The house and objects also run in series. Machine, *vosu*: *tilovosu* fan, *urevosu* air conditioner, *panovosu* vacuum cleaner. Clothing, *vibe*: *dusevibe* pajamas, *gemivibe* costume, *yoluvibe* bikini. Cloth, *voni*: *dusevoni* bed sheet, *datovoni* curtain, *bizovoni* scarf. Knife, *vaso*: *pabevaso* saw, *preluvaso* sickle. Tool, *vavo*: *pedivavo* shovel, *dorivavo* rake, *pudovavo* pickaxe.
 - Food also runs in series. Leaf, *dori*: *pasodori* spinach, *pogidori* arugula, *prakedori* cilantro. Oil, *pule*: *pranepule* olive oil, *vidopule* gasoline, *pedipule* petroleum. Soup, *proxa*: *prifoproxa* stew, *piloproxa* broth. Ball, *geba*: *promugeba* lollipop, *peligeba* hail. Cow, *predu*: *predubute* bull, *predunuso* cattle, *predubi* cowboy.
 - Time and study also run in series. Science, *keyi*: *nokikeyi* mathematics, *birokeyi* biology, *bibekeyi* psychology, *debakeyi* physics. Story, *kezi*: *prodakezi* fable, *luzokezi* epic, *kohakezi* news report. Paper, *kopi*: *nokikopi* form card, *kohakopi* leaflet. School, *dako*: *dakobi* student, *dakosa* college, *izidako* high school.
-- Music also runs in series. Music, *gori*: *nusogori* symphony, *duregori* major mode, *darogori* minor mode. Sound, *preku*: *osupreku* consonance, *usopreku* dissonance, *vovapreku* accent (music). Voice, *huko*: *botihuko* contralto, *butehuko* tenor. What rises has *ize* and what falls has *izo*: *izepreku* sharp (music), *izopreku* flat (music), *izehuko* crescendo, *izohuko* decrescendo. The bigger instrument has *-sa* and the smaller one *-su*: *gugasa* viola, *gugasu* mandolin, *gonosu* cavaquinho.
+- Music also runs in series. Music, *gori*: *nusogori* symphony, *etogori* jazz, *lazegori* pipe organ. Sound, *preku*: *osupreku* consonance, *usopreku* dissonance, *vovapreku* accent (music). Voice, *huko*: *botihuko* contralto, *butehuko* tenor. What rises has *ize* and what falls has *izo*: *izepreku* sharp (music), *izopreku* flat (music), *izehuko* crescendo, *izohuko* decrescendo. The bigger instrument has *-sa* and the smaller one *-su*: *gugasa* viola, *gugasu* mandolin, *gonosu* cavaquinho.
 - Sports and games also run in series. Sport, *gube*: *vodugube* cycling, *bovagube* track and field, *tudogube* skiing, *dosugube* jiu-jitsu. Ball, *geba*: *bisegeba* soccer, *bohugeba* volleyball, *doyageba* pool. Game, *gime*: *bibegime* puzzle, *izigime* tie, *itagime* final (championship). Party, *gemi*: *birogemi* birthday, *devigemi* carnival, *gomagemi* ball (dance).
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
 - *besusa* means bark and leather; a person's skin is *buye*.
@@ -852,7 +852,9 @@ These are the rules of the language as it is today, with every word family. It i
 
 - Notes are numbers after *gihi*, like the days of the week: *gihi uno* C, *uni* D, *une* E, *una* F, *ono* G, *anu* A, *enu* B.
 - Sharp and flat take the place of *gihi*: *izepreku una* F sharp, *izopreku enu* B flat. The natural sign, *egipreku*, is the center.
-- A key is the mode and the note: *duregori uno* C major, *darogori anu* A minor.
+- The modes keep their outside names, with *tra*: *tra Yoniko* Ionian, *tra Doriko* Dorian, *tra Friyio* Phrygian, *tra Lidio* Lydian, *tra Mikisolidio* Mixolydian, *tra Eoliko* Aeolian, *tra Lokrio* Locrian.
+- A key, *goridiso*, is the mode and the note. Major and minor come from the scale, *gifi*, with the same *-sa* and *-su* as the intervals: *gifisa uno* C major, *gifisu anu* A minor, *tra Doriko uni* D Dorian, *gifisa izepreku una* F sharp major.
+- Harmony is *prekunuso*, sounds in a group. Voices are counted in *huko*: *unohuko* monophony, one voice; *nusohuko* polyphony, a group of voices; *upihuko* counterpoint, voice against voice.
 - An interval is the quality and the number: *gaya* augmented, *gayisa* major, *gayi* perfect, *gayisu* minor, *gayu* diminished. A major third is *gayisa une*, a perfect fifth is *gayi ono*, a tritone is *gaya una*.
 - The quarter note, *gazi*, is the center of the note values: *gaza* whole note, *gazasu* half note, *gazisu* eighth note, *gazu* sixteenth note. A rest is *ese pa* + the note value.
 - Each row of instruments goes down from high-pitched to low-pitched.

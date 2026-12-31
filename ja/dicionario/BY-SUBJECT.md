@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,656語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,663語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -2267,8 +2267,8 @@
 | gayi ono | 完全五度 |
 | gaya una | 増四度、三全音 |
 | gayi inu | 完全八度 |
-| duregori uno | ハ長調 |
-| darogori anu | イ短調 |
+| gifisa uno | ハ長調 |
+| gifisu anu | イ短調 |
 | izepreku una | 嬰ヘ（ファのシャープ） |
 | izopreku enu | 変ロ（シのフラット） |
 | gro gixisa | メゾフォルテ |
@@ -2656,7 +2656,7 @@
 | gatisa | ソナタ |
 | gatu | 前奏曲 |
 | nusohuko | ポリフォニー |
-| gete | 対位法 |
+| upihuko | 対位法 |
 | vonigori | 音楽の織り方 |
 | geto | ホモフォニー |
 | unohuko | モノフォニー |
@@ -2974,9 +2974,9 @@
 | gayi | 音程、完全音程 |
 | gayisu | 短音程 |
 | gayu | 減音程 |
-| duregori | 長調 |
+| gifisa | 長調 |
 | goridiso | 調（音楽） |
-| darogori | 短調 |
+| gifisu | 短調 |
 | giya | 属音 |
 | giyi | 主音 |
 | giyu | 下属音 |
@@ -2995,6 +2995,13 @@
 | giyusu | 下中音 |
 | gayaya | 重増音程 |
 | gayuyu | 重減音程 |
+| tra Yoniko | イオニア旋法 |
+| tra Doriko | ドリア旋法 |
+| tra Friyio | フリギア旋法 |
+| tra Lidio | リディア旋法 |
+| tra Mikisolidio | ミクソリディア旋法 |
+| tra Eoliko | エオリア旋法 |
+| tra Lokrio | ロクリア旋法 |
 
 ## 収穫
 

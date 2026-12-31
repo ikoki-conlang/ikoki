@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.067a. Domínio público (CC0).
+Versão 0.067b. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 
@@ -583,7 +583,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **G-P**, placar, times e juiz, ritmo + relação. A: *gapa* recorde, *gapi* pontuação, *gapu* eliminação. E: *gepo* zagueiro. I: *gipa* boxe, *gipi* natação, *gipu* golfe. O: *gope* handebol. U: *gupa* expulsão do jogo, *gupi* árbitro, *gupu* arremesso lateral.
 - **G-R**, ritmo + vida. A: *gara* maestro, *gari* músico, *garu* instrumento musical. E: *gero* refrão, *geru* canção. I: *giri* fôlego, *giru* estrofe. O: *gore* teclado de música, *gori* música, *goro* pandeiro. U: *gura* videogame, *guri* baralho, *guru* dado de jogo.
 - **G-S**, estilo e moda, ritmo + forma: o ritmo do gosto. A: *gasu* costume. E: *gese* elegância, *geso* estilo. I: *gisa* novidade, *gisi* moda, *gisu* desuso. O: *gose* tradicional, *goso* clássico. U: *gusa* boliche, *gusi* tiro ao alvo.
-- **G-T**, formas da música, ritmo + tempo. A: *gata* ópera, *gati* peça musical, *gatu* prelúdio. E: *gete* contraponto, *geto* homofonia. I: *gita* música moderna, *giti* estilo de época, *gitu* barroco. O: *gote* balada, *goto* noturno musical. U: *guta* beisebol, *guti* taco (de bater na bola), *gutu* tambor.
+- **G-T**, formas da música, ritmo + tempo. A: *gata* ópera, *gati* peça musical, *gatu* prelúdio. E: *geto* homofonia. I: *gita* música moderna, *giti* estilo de época, *gitu* barroco. O: *gote* balada, *goto* noturno musical. U: *guta* beisebol, *guti* taco (de bater na bola), *gutu* tambor.
 - **G-V**, processo, o andamento das coisas, ritmo + o fazer. A: *gava* revolução, *gave* desenvolvimento, *gavi* processo, *gavo* etapa, *gavu* passo de um processo. E: *geva* atividade, *geve* operação, *gevi* movimento, *gevo* função, *gevu* gesto. I: *giva* criação, *give* produção, *givi* ato, *givo* uso, *givu* desgaste. O: *gova* impacto, *gove* influência, *govi* efeito, *govo* reação, *govu* vestígio. U: *guva* missão, *guve* campanha, *guvi* meta, *guvo* tentativa, *guvu* falha.
 - **G-X**, andamento e volume, ritmo + lado. A: *gaxa* presto, *gaxi* moderato, *gaxo* prêmio, *gaxu* andamento largo. E: *gexo* adagio. I: *gixa* fortíssimo, *gixi* dinâmica musical, *gixu* pianíssimo. U: *guxa* staccato, *guxi* articulação, *guxu* legato.
 - **G-Y**, harmonia, ritmo + profundidade. A: *gaya* intervalo aumentado, *gayi* intervalo musical, *gayu* intervalo diminuto. E: *geye* acorde. I: *giya* dominante, *giyi* tônica, *giyu* subdominante. O: *goye* tétrade, *goyo* tríade. U: *guya* cadência perfeita, *guyi* cadência, *guyu* cadência de engano.
@@ -780,7 +780,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - A casa e os objetos também andam em séries. Máquina, *vosu*: *tilovosu* ventilador, *urevosu* ar-condicionado, *panovosu* aspirador. Roupa, *vibe*: *dusevibe* pijama, *gemivibe* fantasia de vestir, *yoluvibe* biquíni. Tecido, *voni*: *dusevoni* lençol, *datovoni* cortina, *bizovoni* cachecol. Faca, *vaso*: *pabevaso* serra, *preluvaso* foice. Ferramenta, *vavo*: *pedivavo* pá, *dorivavo* ancinho, *pudovavo* picareta.
 - A comida também anda em séries. Folha, *dori*: *pasodori* espinafre, *pogidori* rúcula, *prakedori* coentro. Óleo, *pule*: *pranepule* azeite, *vidopule* gasolina, *pedipule* petróleo. Sopa, *proxa*: *prifoproxa* ensopado, *piloproxa* caldo. Bola, *geba*: *promugeba* pirulito, *peligeba* granizo. Vaca, *predu*: *predubute* touro, *predunuso* gado, *predubi* vaqueiro.
 - O tempo e o estudo também andam em séries. Ciência, *keyi*: *nokikeyi* matemática, *birokeyi* biologia, *bibekeyi* psicologia, *debakeyi* física. História, *kezi*: *prodakezi* fábula, *luzokezi* epopeia, *kohakezi* reportagem. Papel, *kopi*: *nokikopi* ficha, *kohakopi* folheto. Escola, *dako*: *dakobi* estudante, *dakosa* faculdade, *izidako* ensino médio.
-- A música também anda em séries. Música, *gori*: *nusogori* sinfonia, *duregori* modo maior, *darogori* modo menor. Som, *preku*: *osupreku* consonância, *usopreku* dissonância, *vovapreku* acento musical. Voz, *huko*: *botihuko* contralto, *butehuko* tenor. O que sobe tem *ize* e o que desce tem *izo*: *izepreku* sustenido, *izopreku* bemol, *izehuko* crescendo, *izohuko* decrescendo. O instrumento maior tem *-sa* e o menor tem *-su*: *gugasa* viola, *gugasu* bandolim, *gonosu* cavaquinho.
+- A música também anda em séries. Música, *gori*: *nusogori* sinfonia, *etogori* jazz, *lazegori* órgão de tubos. Som, *preku*: *osupreku* consonância, *usopreku* dissonância, *vovapreku* acento musical. Voz, *huko*: *botihuko* contralto, *butehuko* tenor. O que sobe tem *ize* e o que desce tem *izo*: *izepreku* sustenido, *izopreku* bemol, *izehuko* crescendo, *izohuko* decrescendo. O instrumento maior tem *-sa* e o menor tem *-su*: *gugasa* viola, *gugasu* bandolim, *gonosu* cavaquinho.
 - O esporte e o jogo também andam em séries. Esporte, *gube*: *vodugube* ciclismo, *bovagube* atletismo, *tudogube* esqui, *dosugube* jiu-jítsu. Bola, *geba*: *bisegeba* futebol, *bohugeba* vôlei, *doyageba* sinuca. Jogo, *gime*: *bibegime* quebra-cabeça, *izigime* empate, *itagime* final do campeonato. Festa, *gemi*: *birogemi* aniversário, *devigemi* carnaval, *gomagemi* baile.
 - Metabolismo vai do excesso à falta: *besunesura* obesidade, *prere* diabetes, *prero* desnutrição, *beyabeha* anemia.
 - *besusa* fica com casca e couro; a pele da pessoa é *buye*.
@@ -852,7 +852,9 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - As notas são números depois de *gihi*, como os dias da semana: *gihi uno* dó, *uni* ré, *une* mi, *una* fá, *ono* sol, *anu* lá, *enu* si.
 - Sustenido e bemol tomam o lugar de *gihi*: *izepreku una* fá sustenido, *izopreku enu* si bemol. O bequadro, *egipreku*, é o centro.
-- Tonalidade é o modo e a nota: *duregori uno* dó maior, *darogori anu* lá menor.
+- Os modos levam o nome de fora, com *tra*: *tra Yoniko* jônico, *tra Doriko* dórico, *tra Friyio* frígio, *tra Lidio* lídio, *tra Mikisolidio* mixolídio, *tra Eoliko* eólico, *tra Lokrio* lócrio.
+- Tonalidade, *goridiso*, é o modo e a nota. Maior e menor vêm da escala, *gifi*, com o mesmo *-sa* e *-su* dos intervalos: *gifisa uno* dó maior, *gifisu anu* lá menor, *tra Doriko uni* ré dórico, *gifisa izepreku una* fá sustenido maior.
+- Harmonia é *prekunuso*, os sons em grupo. As vozes se contam em *huko*: *unohuko* monofonia, uma voz; *nusohuko* polifonia, um grupo de vozes; *upihuko* contraponto, voz contra voz.
 - Intervalo é a qualidade e o número: *gaya* aumentado, *gayisa* maior, *gayi* justo, *gayisu* menor, *gayu* diminuto. Terça maior é *gayisa une*, quinta justa é *gayi ono*, trítono é *gaya una*.
 - A semínima, *gazi*, é o centro das figuras: *gaza* semibreve, *gazasu* mínima, *gazisu* colcheia, *gazu* semicolcheia. A pausa é *ese pa* + a figura.
 - Cada fileira de instrumentos desce do agudo ao grave.

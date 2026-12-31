@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.067a。パブリックドメイン（CC0）。
+バージョン0.067b。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -585,7 +585,7 @@
 - **G-P**、試合：得点・チーム・審判、リズム＋物質。A：*gapa* 記録（最高の）、*gapi* 得点、*gapu* 敗退。E：*gepo* ディフェンダー。I：*gipa* ボクシング、*gipi* 水泳、*gipu* ゴルフ。O：*gope* ハンドボール。U：*gupa* 退場（レッドカード）、*gupi* 審判、*gupu* スローイン。
 - **G-R**、音楽：作品・作る人・ボードゲーム、リズム＋命。A：*gara* 指揮者、*gari* 音楽家、*garu* 楽器。E：*gero* サビ、*geru* 歌。I：*giri* スタミナ、*giru* 節（歌の）。O：*gore* 電子キーボード、*gori* 音楽、*goro* タンバリン。U：*gura* テレビゲーム、*guri* トランプ、*guru* さいころ。
 - **G-S**、スタイルと流行、リズム＋形。好みのリズム。A：*gasu* 習慣。E：*gese* 上品さ、*geso* スタイル。I：*gisa* 新しさ、*gisi* ファッション、*gisu* すたれること。O：*gose* 伝統的な、*goso* クラシックな。U：*gusa* ボウリング、*gusi* 射的。
-- **G-T**、音楽の形式、リズム＋時間。A：*gata* オペラ、*gati* 楽曲、*gatu* 前奏曲。E：*gete* 対位法、*geto* ホモフォニー。I：*gita* 近代音楽、*giti* 時代様式、*gitu* バロック。O：*gote* バラード、*goto* 夜想曲。U：*guta* 野球、*guti* バット（球技の）、*gutu* 太鼓。
+- **G-T**、音楽の形式、リズム＋時間。A：*gata* オペラ、*gati* 楽曲、*gatu* 前奏曲。E：*geto* ホモフォニー。I：*gita* 近代音楽、*giti* 時代様式、*gitu* バロック。O：*gote* バラード、*goto* 夜想曲。U：*guta* 野球、*guti* バット（球技の）、*gutu* 太鼓。
 - **G-V**、手順、リズム＋作ること。物事の進み方。A：*gava* 革命、*gave* 発展、*gavi* 過程、*gavo* 段階、*gavu* 手順（一つの）。E：*geva* 活動、*geve* 操作、*gevi* 運動、*gevo* 働き、*gevu* 身ぶり。I：*giva* 創造、*give* 生産、*givi* 行為、*givo* 使用、*givu* 消耗。O：*gova* 衝撃、*gove* 影響、*govi* 結果、*govo* 反応、*govu* 名残。U：*guva* 使命、*guve* キャンペーン、*guvi* 目標、*guvo* 試み、*guvu* 失敗。
 - **G-X**、速さと音量、リズム＋左右。A：*gaxa* プレスト、*gaxi* モデラート、*gaxo* 賞、*gaxu* ラルゴ。E：*gexo* アダージョ。I：*gixa* フォルティッシモ、*gixi* 強弱（音楽）、*gixu* ピアニッシモ。U：*guxa* スタッカート、*guxi* アーティキュレーション、*guxu* レガート。
 - **G-Y**、和声、リズム＋奥行き。A：*gaya* 増音程、*gayi* 音程、*gayu* 減音程。E：*geye* 和音。I：*giya* 属音、*giyi* 主音、*giyu* 下属音。O：*goye* 七の和音、*goyo* 三和音。U：*guya* 完全終止、*guyi* 終止形、*guyu* 偽終止。
@@ -782,7 +782,7 @@
 - 家と物の単語も続き物です。機械は *vosu*：*tilovosu* 扇風機、*urevosu* エアコン、*panovosu* 掃除機。服は *vibe*：*dusevibe* パジャマ、*gemivibe* 衣装、*yoluvibe* ビキニ。布は *voni*：*dusevoni* シーツ、*datovoni* カーテン、*bizovoni* マフラー。ナイフは *vaso*：*pabevaso* のこぎり、*preluvaso* かま（農具）。道具は *vavo*：*pedivavo* シャベル、*dorivavo* くま手、*pudovavo* つるはし。
 - 食べ物も続き物です。葉は *dori*：*pasodori* ほうれん草、*pogidori* ルッコラ、*prakedori* コリアンダー。油は *pule*：*pranepule* オリーブオイル、*vidopule* ガソリン、*pedipule* 石油。スープは *proxa*：*prifoproxa* 煮込み、*piloproxa* だし。玉は *geba*：*promugeba* 棒つきキャンディー、*peligeba* ひょう。牛は *predu*：*predubute* 雄牛、*predunuso* 牛の群れ、*predubi* カウボーイ。
 - 時間と勉強の単語も続き物です。科学は *keyi*：*nokikeyi* 数学、*birokeyi* 生物学、*bibekeyi* 心理学、*debakeyi* 物理学。物語は *kezi*：*prodakezi* 寓話、*luzokezi* 叙事詩、*kohakezi* 記事。紙は *kopi*：*nokikopi* カード（記録用）、*kohakopi* ちらし。学校は *dako*：*dakobi* 学生、*dakosa* 単科大学、*izidako* 高校の課程。
-- 音楽の単語も続き物です。音楽は *gori*：*nusogori* 交響曲、*duregori* 長調、*darogori* 短調。音は *preku*：*osupreku* 協和音、*usopreku* 不協和音、*vovapreku* アクセント（音楽）。声は *huko*：*botihuko* アルト、*butehuko* テノール。上がるものは *ize*、下がるものは *izo*：*izepreku* シャープ（音楽）、*izopreku* フラット（音楽）、*izehuko* クレッシェンド、*izohuko* デクレッシェンド。大きい楽器は *-sa*、小さい楽器は *-su*：*gugasa* ビオラ、*gugasu* マンドリン、*gonosu* カヴァキーニョ（小型ギター）。
+- 音楽の単語も続き物です。音楽は *gori*：*nusogori* 交響曲、*etogori* ジャズ、*lazegori* パイプオルガン。音は *preku*：*osupreku* 協和音、*usopreku* 不協和音、*vovapreku* アクセント（音楽）。声は *huko*：*botihuko* アルト、*butehuko* テノール。上がるものは *ize*、下がるものは *izo*：*izepreku* シャープ（音楽）、*izopreku* フラット（音楽）、*izehuko* クレッシェンド、*izohuko* デクレッシェンド。大きい楽器は *-sa*、小さい楽器は *-su*：*gugasa* ビオラ、*gugasu* マンドリン、*gonosu* カヴァキーニョ（小型ギター）。
 - スポーツと遊びの単語も続き物です。スポーツは *gube*：*vodugube* 自転車競技、*bovagube* 陸上競技、*tudogube* スキー、*dosugube* 柔術。球は *geba*：*bisegeba* サッカー、*bohugeba* バレーボール、*doyageba* ビリヤード。試合・遊びは *gime*：*bibegime* パズル、*izigime* 引き分け、*itagime* 決勝。祭りは *gemi*：*birogemi* 誕生日、*devigemi* カーニバル、*gomagemi* 舞踏会。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮と動物の皮。人の皮ふは *buye* です。
@@ -854,7 +854,9 @@
 
 - 音は、曜日と同じように、*gihi* のあとの数です：*gihi uno* ド、*uni* レ、*une* ミ、*una* ファ、*ono* ソ、*anu* ラ、*enu* シ。
 - シャープとフラットは、*gihi* の場所に置きます：*izepreku una* ファのシャープ、*izopreku enu* シのフラット。ナチュラルの *egipreku* が中心です。
-- 調は、長調か短調かと音で言います：*duregori uno* ハ長調、*darogori anu* イ短調。
+- 旋法は、*tra* を付けて外の名前で言います：*tra Yoniko* イオニア、*tra Doriko* ドリア、*tra Friyio* フリギア、*tra Lidio* リディア、*tra Mikisolidio* ミクソリディア、*tra Eoliko* エオリア、*tra Lokrio* ロクリア。
+- 調 *goridiso* は、旋法と音で言います。長調と短調は、音階 *gifi* に、音程と同じ *-sa* と *-su* を付けます：*gifisa uno* ハ長調、*gifisu anu* イ短調、*tra Doriko uni* ニ・ドリア旋法、*gifisa izepreku una* 嬰ヘ長調。
+- 和声は *prekunuso*、音の集まりです。声は *huko* で数えます：*unohuko* モノフォニー（一つの声）、*nusohuko* ポリフォニー（声の集まり）、*upihuko* 対位法（声に対する声）。
 - 音程は、種類と数です：*gaya* 増、*gayisa* 長、*gayi* 完全、*gayisu* 短、*gayu* 減。長三度は *gayisa une*、完全五度は *gayi ono*、三全音は *gaya una* です。
 - 四分音符 *gazi* が、音符の中心です：*gaza* 全音符、*gazasu* 二分音符、*gazisu* 八分音符、*gazu* 十六分音符。休符は *ese pa*＋音符です。
 - 楽器の列は、どれも高い音から低い音へ下ります。

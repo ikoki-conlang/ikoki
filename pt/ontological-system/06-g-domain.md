@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md) · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versão 0.067a_
+_Versão 0.067b_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -65,7 +65,7 @@ Ritmo e tempo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *gata* ópera |  | *gati* peça musical |  | *gatu* prelúdio |
-| **E** |  | *gete* contraponto |  | *geto* homofonia |  |
+| **E** |  |  |  | *geto* homofonia |  |
 | **I** | *gita* música moderna |  | *giti* estilo de época |  | *gitu* barroco |
 | **O** |  | *gote* balada |  | *goto* noturno musical |  |
 | **U** | *guta* beisebol |  | *guti* taco (de bater na bola) |  | *gutu* tambor |
@@ -180,7 +180,7 @@ Ritmo e comparação.
 | **I** | *gifa* escala cromática |  | *gifi* escala musical |  | *gifu* arpejo |
 | **U** | *gufa* melodia ascendente |  | *gufi* melodia |  | *gufu* melodia descendente |
 
-**Palavras maiores:** *gifuvi* arpejar.
+**Palavras maiores:** *gifisa* modo maior, *gifisu* modo menor, *gifuvi* arpejar.
 
 ## G-H: Vozes e notas
 

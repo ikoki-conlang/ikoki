@@ -4260,9 +4260,9 @@ gayisa,intervalo maior,Harmonia,gayi,intervalo musical + objeto grande,major int
 gayi,"intervalo musical, intervalo justo",Harmonia,,,"musical interval, perfect interval",Harmony,"intervalo musical, intervalo justo",音程、完全音程
 gayisu,intervalo menor,Harmonia,gayi,intervalo musical + objeto pequeno,minor interval,Harmony,intervalo menor,短音程
 gayu,intervalo diminuto,Harmonia,,,diminished interval,Harmony,intervalo disminuido,減音程
-duregori,modo maior,Harmonia,dure,sol + música,major mode,Harmony,modo mayor,長調
+gifisa,modo maior,Harmonia,gifi,escala musical + maior,major mode,Harmony,modo mayor,長調
 goridiso,tonalidade,Harmonia,gori,música + casa,key (tonality),Harmony,tonalidad,調（音楽）
-darogori,modo menor,Harmonia,daro,lua + música,minor mode,Harmony,modo menor,短調
+gifisu,modo menor,Harmonia,gifi,escala musical + menor,minor mode,Harmony,modo menor,短調
 giya,dominante,Harmonia,,,dominant (music),Harmony,dominante,属音
 giyi,tônica,Harmonia,,,tonic,Harmony,tónica,主音
 giyu,subdominante,Harmonia,,,subdominant,Harmony,subdominante,下属音
@@ -4305,7 +4305,7 @@ gati,peça musical,Formas e estilos,,,piece of music,Forms and styles,pieza musi
 gatisa,sonata,Formas e estilos,gati,peça musical + objeto grande,sonata,Forms and styles,sonata,ソナタ
 gatu,prelúdio,Formas e estilos,,,prelude,Forms and styles,preludio,前奏曲
 nusohuko,polifonia,Formas e estilos,nuso,grupo + voz,polyphony,Forms and styles,polifonía,ポリフォニー
-gete,contraponto,Formas e estilos,,,counterpoint,Forms and styles,contrapunto,対位法
+upihuko,contraponto,Formas e estilos,upi,contra + voz,counterpoint,Forms and styles,contrapunto,対位法
 vonigori,textura musical,Formas e estilos,voni,tecido + música,musical texture,Forms and styles,textura musical,音楽の織り方
 geto,homofonia,Formas e estilos,,,homophony,Forms and styles,homofonía,ホモフォニー
 unohuko,monofonia,Formas e estilos,uno,um + voz,monophony,Forms and styles,monofonía,モノフォニー
@@ -4381,8 +4381,8 @@ gayisu une,terça menor,Expressão,,intervalo menor de três,minor third,Express
 gayi ono,quinta justa,Expressão,,intervalo justo de cinco,perfect fifth,Expressions,quinta justa,完全五度
 gaya una,"quarta aumentada, trítono",Expressão,,intervalo aumentado de quatro,"augmented fourth, tritone",Expressions,"cuarta aumentada, tritono",増四度、三全音
 gayi inu,oitava justa,Expressão,,intervalo justo de oito,perfect octave,Expressions,octava justa,完全八度
-duregori uno,dó maior,Expressão,,modo maior da nota um,C major,Expressions,do mayor,ハ長調
-darogori anu,lá menor,Expressão,,modo menor da nota seis,A minor,Expressions,la menor,イ短調
+gifisa uno,dó maior,Expressão,,modo maior da nota um,C major,Expressions,do mayor,ハ長調
+gifisu anu,lá menor,Expressão,,modo menor da nota seis,A minor,Expressions,la menor,イ短調
 izepreku una,fá sustenido,Expressão,,sustenido da nota quatro,F sharp,Expressions,fa sostenido,嬰ヘ（ファのシャープ）
 izopreku enu,si bemol,Expressão,,bemol da nota sete,B flat,Expressions,si bemol,変ロ（シのフラット）
 giyasu,mediante,Harmonia,giya,dominante + objeto pequeno,mediant,Harmony,mediante,中音
@@ -8655,3 +8655,10 @@ gido,boneco,Brinquedos,,,toy figure,Toys,muñeco,フィギュア
 dame,sala,Casa,,,lounge,House,sala,ラウンジ
 sipe,círculo,Medida,,,circle,Measure,círculo,円
 sube,borda,Medida,,,rim,Measure,reborde,へり
+tra Yoniko,modo jônico,Harmonia,,,Ionian mode,Harmony,modo jónico,イオニア旋法
+tra Doriko,modo dórico,Harmonia,,,Dorian mode,Harmony,modo dórico,ドリア旋法
+tra Friyio,modo frígio,Harmonia,,,Phrygian mode,Harmony,modo frigio,フリギア旋法
+tra Lidio,modo lídio,Harmonia,,,Lydian mode,Harmony,modo lidio,リディア旋法
+tra Mikisolidio,modo mixolídio,Harmonia,,,Mixolydian mode,Harmony,modo mixolidio,ミクソリディア旋法
+tra Eoliko,modo eólico,Harmonia,,,Aeolian mode,Harmony,modo eólico,エオリア旋法
+tra Lokrio,modo lócrio,Harmonia,,,Locrian mode,Harmony,modo locrio,ロクリア旋法

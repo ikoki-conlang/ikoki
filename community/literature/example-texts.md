@@ -834,7 +834,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ikoki | English | Português |
 |---|---|---|
 | Agi po xe buso. | Start with your right hand. | Comece com a mão direita. |
-| Gorivi gifi pa duregori uno, pe igo. | Play the C major scale, without hurry. | Toque a escala musical de dó maior, sem pressa. |
+| Gorivi gifi pa gifisa uno, pe igo. | Play the C major scale, without hurry. | Toque a escala musical de dó maior, sem pressa. |
 | Abra gizi: uno, uni, une, una. | Feel the pulse: one, two, three, four. | Sinta o pulso musical: um, dois, três, quatro. |
 | Gazi iti uno gizi, la gazasu iti uni. | The quarter note lasts one beat, and the half note lasts two. | A semínima dura um pulso musical, e a mínima dura dois. |
 | Ti, gorivi gixu, la avu izehuko. | Now, play pianissimo, and make a crescendo. | Agora, toque pianíssimo, e faça um crescendo. |
@@ -860,7 +860,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Giyasu gi pi dali pa dave, ipo giyi la giya. | The mediant is halfway between the tonic and the dominant. | A mediante está no meio do caminho, entre a tônica e a dominante. |
 | Giyusu gi pi dali pa dave, ipo giyi la giyu. | The submediant is halfway between the tonic and the subdominant. | A submediante está no meio do caminho, entre a tônica e a subdominante. |
 | Guhu mi ize pu giyi. | The leading tone wants to rise to the tonic. | A sensível quer subir para a tônica. |
-| Pi darogori anu, guhi uno gi gihi anu. | In A minor, the first degree is A. | Em lá menor, o primeiro grau é lá. |
+| Pi gifisu anu, guhi uno gi gihi anu. | In A minor, the first degree is A. | Em lá menor, o primeiro grau é lá. |
 
 ## Beyond the edge · Gixaxa
 

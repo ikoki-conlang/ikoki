@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.656 entradas em 292 assuntos.
+8.663 entradas em 292 assuntos.
 
 ## Acaso
 
@@ -4957,8 +4957,8 @@
 | gayi ono | quinta justa |
 | gaya una | quarta aumentada, trítono |
 | gayi inu | oitava justa |
-| duregori uno | dó maior |
-| darogori anu | lá menor |
+| gifisa uno | dó maior |
+| gifisu anu | lá menor |
 | izepreku una | fá sustenido |
 | izopreku enu | si bemol |
 | gro gixisa | mezzo-forte, meio-forte |
@@ -5316,7 +5316,7 @@
 | gatisa | sonata |
 | gatu | prelúdio |
 | nusohuko | polifonia |
-| gete | contraponto |
+| upihuko | contraponto |
 | vonigori | textura musical |
 | geto | homofonia |
 | unohuko | monofonia |
@@ -5581,9 +5581,9 @@
 | gayi | intervalo musical, intervalo justo |
 | gayisu | intervalo menor |
 | gayu | intervalo diminuto |
-| duregori | modo maior |
+| gifisa | modo maior |
 | goridiso | tonalidade |
-| darogori | modo menor |
+| gifisu | modo menor |
 | giya | dominante |
 | giyi | tônica |
 | giyu | subdominante |
@@ -5602,6 +5602,13 @@
 | giyusu | submediante, superdominante |
 | gayaya | superaumentado |
 | gayuyu | superdiminuto |
+| tra Yoniko | modo jônico |
+| tra Doriko | modo dórico |
+| tra Friyio | modo frígio |
+| tra Lidio | modo lídio |
+| tra Mikisolidio | modo mixolídio |
+| tra Eoliko | modo eólico |
+| tra Lokrio | modo lócrio |
 
 ## Ideias
 
