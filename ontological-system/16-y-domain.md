@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/16-y-domain.md) · [Español](../es/ontological-system/16-y-domain.md) · [日本語](../ja/ontological-system/16-y-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -72,9 +72,7 @@ Depth and quantity.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yana* savanna | *yane* pampas | *yani* depth | *yano* steppe | *yanu* tundra |
-
-**Longer words:** *yanedi* coxilha, *yanera* ostrich, *yaneri* southern lapwing.
+| **A** | *yana* savanna |  | *yani* depth |  | *yanu* tundra |
 
 ## Y-D: Relief
 
@@ -82,12 +80,12 @@ Depth and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yada* mountain range | *yade* plateau | *yadi* hill |  | *yadu* slope |
-| **I** | *yida* plain | *yide* desert | *yidi* valley | *yido* oasis |  |
-| **O** | *yoda* canyon |  | *yodi* field, meadow |  | *yodu* cliff, ravine |
+| **A** | *yada* mountain range |  | *yadi* hill |  | *yadu* slope |
+| **I** | *yida* plain | *yide* desert | *yidi* valley |  |  |
+| **O** |  |  | *yodi* field, meadow |  |  |
 | **U** | *yuda* crater |  | *yudi* cave | *yudo* hole | *yudu* abyss |
 
-**Longer words:** *yodidiso* small farm, *yudodi* burrow, *yudodu* rift, *yudokime* fallacy, *yudovi* to pierce, *yudovoni* lace.
+**Longer words:** *yadisu* coxilha, rolling hill, *yideduxo* oasis, *yideprepu* lizard, *yodidiso* small farm, *yodiprado* southern lapwing, *yudodi* burrow, *yudodu* rift, *yudokime* fallacy, *yudovi* to pierce, *yudovoni* lace.
 
 ## Y-L: Waters and coast
 
@@ -95,13 +93,13 @@ Depth and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yala* peninsula | *yale* bay | *yali* seaside | *yalo* gulf | *yalu* strait |
-| **E** | *yela* waterfall | *yele* current (of water) | *yeli* tide | *yelo* lagoon | *yelu* swamp |
-| **I** | *yila* dam reservoir | *yile* pond (dammed) |  | *yilo* mangrove |  |
-| **O** | *yola* river mouth |  | *yoli* course of a river | *yolo* brook, creek | *yolu* beach |
+| **A** | *yala* peninsula |  | *yali* seaside |  | *yalu* strait |
+| **E** |  | *yele* current (of water) |  | *yelo* lagoon |  |
+| **I** | *yila* dam reservoir |  |  |  |  |
+| **O** |  |  |  | *yolo* brook, creek | *yolu* beach |
 | **U** |  | *yule* wave (of the sea) | *yuli* coast, shore |  |  |
 
-**Longer words:** *yeliri* seaweed, *yoludire* palm tree, *yoluvibe* bikini, *yulekena* Bluetooth, *yulenoki* oscillator, *yulepreku* resonance, *yuleva* tsunami, *yulevosu* microwave, *yulezare* diffraction.
+**Longer words:** *yalisa* gulf, *yilasu* pond (dammed), *yoludire* palm tree, *yoluvibe* bikini, *yulekena* Bluetooth, *yulenoki* oscillator, *yulepreku* resonance, *yuleva* tsunami, *yulevosu* microwave, *yulezare* diffraction.
 
 ## Opposites with Y
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md) · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 ## Definição
 
@@ -22,7 +22,7 @@ A mesma ordem vale para qualquer quantidade. A fica do lado do maior, mais claro
 | frequência | *kla* sempre | *kle* com frequência | *kli* às vezes | *klo* raramente | *klu* nunca, jamais |
 | quantidade | *na* todos | *ne* muito | *ni* algum, alguns | *no* pouco | *nu* nenhum |
 | certeza | *ha* sim | *he* acho que sim | *hi* talvez | *ho* acho que não | *hu* não |
-| tamanho | *podu* montanha | *pade* rochedo, rocha | *pudo* pedra | *pado* cascalho | *puyo* areia |
+| tamanho | *podu* montanha | *pudosa* rochedo, rocha | *pudo* pedra | *pudosu* cascalho | *puyo* areia |
 | sentimento | *gla* amar | *gle* gostar de | *gli* ser indiferente a | *glo* desgostar de | *glu* odiar |
 
 ## Propriedades

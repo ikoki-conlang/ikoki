@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · [Español](../../es/ontological-system/04-b-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ _バージョン0.070a_
 | **O** | *bova* 走る | *bove* 跳ぶ | *bovi* 歩く | *bovo* 散歩する |  |
 | **U** | *buva* 蹴る |  | *buvi* 踏む、一歩 | *buvo* 肝臓 | *buvu* においをかぐ |
 
-**もっと長い単語：** *bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bevipreku* テヌート、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovagori* アレグロ、*bovagube* 陸上競技、*bovagubedi* ランニングマシン、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*bovidosu* トレーリングストップ、*bovigube* 散歩、歩くこと、*bovinoki* 移動平均線、*bovinokisa* 長期移動平均線、*bovinokisu* 短期移動平均線、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
+**もっと長い単語：** *bavudi* ピクニック、*bevabi* 客室乗務員、*bevare* かもめ、*bevari* つばめ、*bevati* フライト、飛行便、*bevidi* 取っ手、*bevipreku* テヌート、*bivava* 振る、*bivuhi* ぜんそく、*bivuvu* いびきをかく、*bovagori* アレグロ、*bovagube* 陸上競技、*bovagubedi* ランニングマシン、*bovaprado* だちょう、*bovari* レア（鳥）、*bovedi* トランポリン、*bovera* カンガルー、*bovevo* はずむ、*bovibi* 歩行者、*bovidosu* トレーリングストップ、*bovigube* 散歩、歩くこと、*bovinoki* 移動平均線、*bovinokisa* 長期移動平均線、*bovinokisu* 短期移動平均線、*boviti* パレード、*bovivu* 足を引きずる、*bovori* ナマケモノ（動物）、*buvobeha* 肝炎、*buvuri* バジル。
 
 ## B-R：健康と命
 
@@ -142,7 +142,7 @@ _バージョン0.070a_
 | **O** |  | *bore* 感染症 |  |  | *boru* 熱（病気の） |
 | **U** | *bura* 傷、けが | *bure* 薬 | *buri* 症状 |  | *buru* 手術 |
 
-**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*beriduse* 担架、*berikopi* 診断書、*berivimo* 医療、*berivolu* カテーテル、*birabi* 助産師、*birodumo* 集中治療、*birogemi* 誕生日、*birokeyi* 生物学、*birokopi* 出生証明書、*birosigo* 酸素、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
+**もっと長い単語：** *baruvi* 気を失う、*berebi* 患者、*berevi* 治療する、*beridumo* 診察室、医院、*beriduse* 担架、*berihuko* サイレン、*berikopi* 診断書、*berivido* 救急車、*berivimo* 医療、*berivolu* カテーテル、*birabi* 助産師、*birodeba* 生物多様性、*birodiso* 自然環境、*birodumo* 集中治療、*birogemi* 誕生日、*birokeyi* 生物学、*birokopi* 出生証明書、*birosigo* 酸素、*birovi* 生きる、暮らす、*borevi* 感染させる、*burebeha* 副作用、*buregeba* 錠剤、*bureleza* 有効成分、*burevi* 薬を与える、*buruvi* 手術する、*eribovi* 痛む。
 
 ## B-S：体の外側
 
@@ -169,7 +169,7 @@ _バージョン0.070a_
 | **I** | *bifa* うなじ | *bife* 腹 |  |  | *bifu* お尻 |
 | **O** |  | *bofe* 眉 |  |  | *bofu* 肩 |
 
-**もっと長い単語：** *bafosodi* 腰（後ろ側）、*befidi* 建物の正面、*befihi* 魅力、愛嬌、*befisi* 肖像画、*befiso* にきび、*befisu* しわ（顔の）、*befivibe* 仮面、マスク、*befivosu* 電気かみそり、*bifedi* へそ、*bifehoma* 便秘、*bifevaso* 帝王切開、*bifevi* 腹筋をする、腹筋運動、*bifevibe* シャツ、*bofuvibe* ブラジャー。
+**もっと長い単語：** *bafodela* 裏、*bafosodi* 腰（後ろ側）、*befidela* 正面、表、*befidi* 建物の正面、*befihi* 魅力、愛嬌、*befisi* 肖像画、*befiso* にきび、*befisu* しわ（顔の）、*befivibe* 仮面、マスク、*befivosu* 電気かみそり、*bifedi* へそ、*bifehoma* 便秘、*bifevaso* 帝王切開、*bifevi* 腹筋をする、腹筋運動、*bifevibe* シャツ、*bofuvibe* ブラジャー。
 
 ## B-H：口と手がすること
 
@@ -210,7 +210,7 @@ _バージョン0.070a_
 | **O** | *boda* 胃 | *bode* 膀胱 |  | *bodo* 腺 |  |
 | **U** |  |  |  |  | *budu* 腎臓 |
 
-**もっと長い単語：** *badeberi* 心臓の専門医、*badebihe* 聴診器、*badeva* ずきずきする、脈打つ、*badevi* 鼓動する、*badobeha* 扁桃炎、*badovi* のどを詰まらせる、*bedubi* 歯医者、*bedubuye* 歯ぐき、*bedudu* 虫歯、*bedupaso* 歯の矯正器具、*bedupovi* 歯磨き粉、*beduproda* わに、*bedupudo* 象牙、*beduvavo* 歯ブラシ、*beduvolu* デンタルフロス、*bodabeha* 胃炎、*bodaplisa* 吐く（食べた物を）、*bodaproxa* 嘔吐、*bodapuze* ガス（おなかの）、*bodavi* げっぷする、げっぷ、*bodayudo* 潰瘍。
+**もっと長い単語：** *badeberi* 心臓の専門医、*badebihe* 聴診器、*badeva* ずきずきする、脈打つ、*badevi* 鼓動する、*badobeha* 扁桃炎、*badovi* のどを詰まらせる、*bedubi* 歯医者、*bedubuye* 歯ぐき、*bedudu* 虫歯、*bedupaso* 歯の矯正器具、*bedupovi* 歯磨き粉、*beduproda* わに、*bedupudo* 象牙、*bedusa* きば、*beduvavo* 歯ブラシ、*beduvolu* デンタルフロス、*beduxivo* 歯車、*bodabeha* 胃炎、*bodaplisa* 吐く（食べた物を）、*bodaproxa* 嘔吐、*bodapuze* ガス（おなかの）、*bodavi* げっぷする、げっぷ、*bodayudo* 潰瘍。
 
 ## B-L：血のつながった家族、世代順
 
@@ -261,12 +261,12 @@ _バージョン0.070a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *baza* 思いきり投げる |  | *bazi* 投げる |  | *bazu* 手を離す、落とす |
-| **E** | *beza* 飛び立つ | *beze* 滑空する | *bezi* 漂う、浮かぶ | *bezo* 着地する | *bezu* 沈む |
-| **I** |  | *bize* 水に浮く | *bizi* 泳ぐ | *bizo* 首 | *bizu* 潜る |
+| **E** |  | *beze* 滑空する |  | *bezo* 着地する |  |
+| **I** |  |  | *bizi* 泳ぐ | *bizo* 首 | *bizu* 潜る |
 | **O** |  |  |  | *bozo* こぼす |  |
 | **U** | *buza* 放り上げる |  |  |  |  |
 
-**もっと長い単語：** *baziva* 出金、*bezeri* エイ、*bezesi* ドローン、*bezodi* 滑走路、*bezusi* いかり、*bizoboru* おたふくかぜ、*bizori* ラマ、*bizovoni* マフラー、*bizoyudo* 襟ぐり、*bizubi* ダイバー、*buzavi* 曲芸をする、曲芸。
+**もっと長い単語：** *baziva* 出金、*bezeri* エイ、*bezesi* ドローン、*bezodi* 滑走路、*bizoboru* おたふくかぜ、*bizori* ラマ、*bizovoni* マフラー、*bizoyudo* 襟ぐり、*bizubi* ダイバー、*buzavi* 曲芸をする、曲芸。
 
 ## B-P：動物の体の部分
 
@@ -274,7 +274,7 @@ _バージョン0.070a_
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *bape* 翼、羽 | *bapi* 鼻先（動物の） | *bapo* きば | *bapu* くちばし |
+| **A** |  | *bape* 翼、羽 | *bapi* 鼻先（動物の） |  | *bapu* くちばし |
 | **E** |  | *bepe* こぶ（背中の） |  | *bepo* うろこ |  |
 | **I** |  |  |  |  | *bipu* かぎ爪 |
 | **O** | *bopa* 角（つの） | *bope* たてがみ |  |  |  |

@@ -696,7 +696,7 @@
 | 単語 | 日本語 |
 |---|---|
 | prada | わし |
-| prade | がちょう |
+| pilopradosa | がちょう |
 | piloprado | あひる、かも |
 | prado | 鳥 |
 | protu | 昆虫 |
@@ -711,7 +711,7 @@
 | prixe | 猫 |
 | pridu | ハムスター |
 | prepu | へび |
-| prodi | 爬虫類 |
+| prepuki | 爬虫類 |
 | preti | ねずみ |
 | proto | みみず |
 | pruga | くじら |
@@ -733,7 +733,7 @@
 | pradodi | 巣（鳥の） |
 | prazovi | ほえる（犬が） |
 | prodabise | ひづめ |
-| bapo | きば |
+| bedusa | きば |
 | prixevi | ニャーと鳴く |
 | pregovi | 遠ぼえする |
 | preduvi | モーと鳴く |
@@ -1097,7 +1097,7 @@
 | vidovela | シートベルト |
 | teluvavo | ワイパー |
 | vidosoka | バックミラー |
-| xuvo pa gimusu | スペアタイヤ |
+| pemaxivo pa gimusu | スペアタイヤ |
 
 ## キャリア
 
@@ -1217,13 +1217,13 @@
 | daba | 領土 |
 | dubo | 島 |
 | dabe | 国 |
-| debi | 州、国家 |
+| dabesu | 州、国家 |
 | diba | 首都 |
 | dobi | 町、都市 |
-| doba | 公園 |
+| dobidofa | 公園 |
 | dibu | 地区、近所 |
 | dobo | 広場 |
-| dibo | 町（小さめの） |
+| dobisu | 町（小さめの） |
 | davi | 歩道 |
 | devo | 小道、山道 |
 | ohidi | 中庭 |
@@ -1242,7 +1242,7 @@
 | kavudi | 舞台 |
 | kovu | 劇場 |
 | duba | 区画（街区） |
-| dube | 土地、敷地 |
+| pedisu | 土地、敷地 |
 | dubi | 庭 |
 | debo | 角（通りの） |
 | dubu | 駐車場所 |
@@ -1379,7 +1379,7 @@
 | safabi | 金髪の |
 | safebi | 赤毛の |
 | sifibi | 白髪の |
-| prudo | さけ、サーモン |
+| prudepriko | さけ、サーモン |
 
 ## 商業
 
@@ -1825,15 +1825,15 @@
 | 単語 | 日本語 |
 |---|---|
 | deyo | 事故 |
-| deya | 救助 |
+| deyesa | 救助 |
 | deye | 手当て、救援 |
-| deyi | 緊急事態 |
-| deyu | 災害 |
-| deyavi | 救助する |
+| deyeti | 緊急事態 |
+| deyosa | 災害 |
+| deyesavi | 救助する |
 | daya | 地震 |
-| daye | 火事 |
+| disopogi | 火事 |
 | dayi | 自然災害 |
-| dayo | 洪水 |
+| devideru | 洪水 |
 | dayu | 土砂崩れ |
 | doye | 救急外来 |
 | deyo pa vodisa | 難破 |
@@ -1889,15 +1889,15 @@
 |---|---|
 | xava | 前進、進歩 |
 | xavi | 移動 |
-| xavo | 戻り、復帰 |
+| eyivade | 戻り、復帰 |
 | xavu | 後退、撤退 |
 | xeve | 進路、針路 |
-| xevi | 方向 |
+| xevadave | 方向 |
 | xiva | 交通、通行 |
 | xivi | 運送、交通手段 |
 | xivu | 車に乗せること、相乗り |
 | xivivi | 運送する、運ぶ（乗り物で） |
-| xevihi | 方位磁針、コンパス |
+| xevatate | 方位磁針、コンパス |
 | xeva | 矢、矢印 |
 | adivi | 到着 |
 
@@ -2508,10 +2508,10 @@
 | 単語 | 日本語 |
 |---|---|
 | pogi | 火 |
-| pugo | 炭火、燃えさし |
+| pogisapo | 炭火、燃えさし |
 | pugu | 火花 |
 | puga | たき火 |
-| puge | 炎 |
+| pogisodi | 炎 |
 
 ## 食べ物
 
@@ -2746,7 +2746,7 @@
 | kabu | 日常系 |
 | alilusi | ぬいぐるみ |
 | prixetu | 子猫 |
-| prigotu | 子うさぎ |
+| prutitu | 子うさぎ |
 | safivi | 顔を赤らめる |
 | amizubi | 片思いの相手、気になる人 |
 | iretu | 昼寝 |
@@ -3447,15 +3447,15 @@
 | prata | とんぼ |
 | pruto | ちょう |
 | preta | みつばち |
-| prato | すずめばち |
+| vagopreta | すずめばち |
 | pratu | 蚊 |
 | priti | ばった |
 | prete | 甲虫 |
 | prati | あり |
 | preto | こおろぎ |
-| pretu | のみ（虫） |
+| prazoprotu | のみ（虫） |
 | prita | せみ |
-| prito | はえ |
+| petuprotu | はえ |
 | prutori | 蛾 |
 | pretasi | はちの巣（箱） |
 | biseprotu | ムカデ |
@@ -3728,10 +3728,10 @@
 | 単語 | 日本語 |
 |---|---|
 | yana | サバンナ |
-| yane | パンパ（草原） |
-| yano | ステップ（草原） |
+| preluyodi | パンパ（草原） |
+| tiloyodi | ステップ（草原） |
 | yanu | ツンドラ |
-| yanedi | なだらかな丘 |
+| yadisu | なだらかな丘 |
 
 ## 訴訟
 
@@ -3904,25 +3904,25 @@
 
 | 単語 | 日本語 |
 |---|---|
-| tera | 生物多様性 |
+| birodeba | 生物多様性 |
 | tere | 生態系 |
-| teri | 自然環境 |
+| birodiso | 自然環境 |
 | tero | 汚染、公害 |
-| teru | 森林破壊 |
+| usodire | 森林破壊 |
 | pruva | 界（生物の分類） |
 | prehe | 科（生物の分類） |
 | pruvi | 生物の分類 |
-| pruvo | 属（生物の分類） |
+| prehesu | 属（生物の分類） |
 | pruvu | 亜種 |
 | biyaki | 哺乳類 |
 | pradoki | 鳥類 |
 | bugeki | 脊椎動物 |
-| protaki | 両生類 |
+| duxoprodaki | 両生類 |
 | pe bugeki | 無脊椎動物 |
 | tara | 捕食者 |
-| tare | 雑食動物 |
+| presibase | 雑食動物 |
 | tari | 食物連鎖 |
-| taro | 草食動物 |
+| prelubase | 草食動物 |
 | taru | 分解者 |
 | prazoki | イヌ科の動物 |
 | prixeki | ネコ科の動物 |
@@ -4344,18 +4344,18 @@
 | ize | 上がる、のぼる |
 | ezi | 上から戻る |
 | izo | 下りる、下げる |
-| beza | 飛び立つ |
+| izebeva | 飛び立つ |
 | beze | 滑空する |
-| bezi | 漂う、浮かぶ |
+| puzebivo | 漂う、浮かぶ |
 | bezo | 着地する |
-| bezu | 沈む |
+| izopilovi | 沈む |
 | ozi | 下から戻る |
 | izu | 落ちる、転ぶ |
 | oxe | 左から右へ動く |
 | exo | 右から左へ動く |
 | bizu | 潜る |
 | bizi | 泳ぐ |
-| bize | 水に浮く |
+| pilobivo | 水に浮く |
 | axa | 右端にとどまる |
 | axe | 右端から少し戻る |
 | axi | 右端から戻る |
@@ -4455,7 +4455,7 @@
 | pogipodu | 火山 |
 | dofa | 森 |
 | dari | 自然 |
-| diro | 枝 |
+| direbohu | 枝 |
 | ivodu | 花壇 |
 | aridi | 東 |
 | iradi | 西 |
@@ -4466,8 +4466,8 @@
 | prego | おおかみ |
 | darihi | 景色 |
 | utifavi | 腐る |
-| dirovi | 剪定する |
-| prela | ひまわり |
+| direbohuvi | 剪定する |
+| dureproli | ひまわり |
 | duhehi | 貝がら |
 | prala | オーク（かしの木） |
 | pogiva | 溶岩 |
@@ -4615,7 +4615,7 @@
 | asuvavo | 栓抜き、缶切り |
 | prosivesa | ワイングラス |
 | buhisu | ストロー |
-| pugesu | ライター |
+| pogisu | ライター |
 | sikesi | 写真立て |
 | epabosi | 双眼鏡 |
 | busopide | 虫眼鏡 |
@@ -7067,21 +7067,21 @@
 | 単語 | 日本語 |
 |---|---|
 | dala | 頂上、てっぺん |
-| dale | 表面 |
+| dalasi | 表面 |
 | dali | 中間 |
-| dalo | 土台 |
+| dalusi | 土台 |
 | dalu | 底 |
 | dula | 距離 |
-| deli | 位置 |
+| dilusi | 位置 |
 | delo | 付近 |
 | dila | 環境、周囲 |
-| dile | 地域、区域 |
+| dilisa | 地域、区域 |
 | dili | 場所 |
-| dilo | すみ |
+| debosu | すみ |
 | dilu | 正確な地点 |
-| dola | 正面、表 |
+| befidela | 正面、表 |
 | dela | 側面 |
-| dolu | 裏 |
+| bafodela | 裏 |
 | dilivi | 位置を特定する |
 | dilihi | 座標 |
 | xeye | 対角の、斜め |
@@ -7109,7 +7109,7 @@
 | prole | 菜園 |
 | prolipedi | 庭園 |
 | prelu | 草 |
-| yeliri | 海藻 |
+| duhedori | 海藻 |
 | prola | 根 |
 | prulo | 種（植物の） |
 | priledi | 温室 |
@@ -7559,9 +7559,9 @@
 |---|---|
 | yadi | 丘 |
 | yadu | 坂、斜面 |
-| yoda | 峡谷 |
+| deruyudo | 峡谷 |
 | yidi | 谷 |
-| yodu | がけ |
+| podudipo | がけ |
 | yida | 平野 |
 | yide | 砂漠 |
 | yodi | 野原 |
@@ -7571,8 +7571,8 @@
 | yudu | 深い淵 |
 | yudodu | 裂け目 |
 | yudovi | 穴をあける |
-| yade | 高原 |
-| yido | オアシス |
+| podudoya | 高原 |
+| yideduxo | オアシス |
 | yudodi | 巣穴 |
 | yada | 山脈 |
 | puyoda | 砂丘 |
@@ -7636,10 +7636,10 @@
 | davu | 路地 |
 | dava | 高速道路 |
 | dobidave | 大通り |
-| dive | 近道 |
+| davesu | 近道 |
 | diva | 入口、アクセス |
 | divi | 交差点 |
-| divo | 回り道 |
+| deladave | 回り道 |
 | divu | 通行止め |
 | divuvi | ふさぐ、ブロックする |
 | pasodave | 鉄道 |
@@ -7650,7 +7650,7 @@
 | davedu | 路肩 |
 | opedi | 環状交差点 |
 | debodi | 交差点 |
-| devu | 減速帯 |
+| devipodu | 減速帯 |
 | vikodupe pa sopo | 原子力発電所 |
 | gruvidi | 水車小屋、製粉所 |
 
@@ -8082,7 +8082,7 @@
 | bisesi | ペダル |
 | gorihi | 楽譜 |
 | geruvu | 鼻歌を歌う |
-| vezahi | サイレン |
+| berihuko | サイレン |
 | kulusi | レコード（音楽の） |
 | dabegeru | 国歌 |
 
@@ -8114,14 +8114,14 @@
 | 単語 | 日本語 |
 |---|---|
 | vaza | 宇宙船 |
-| vaze | ヘリコプター |
+| xivoveda | ヘリコプター |
 | vazi | 航空機 |
-| vazo | パラシュート |
-| veza | 救急車 |
+| puzevubo | パラシュート |
+| berivido | 救急車 |
 | veze | パトカー |
-| vezi | タクシー |
+| namevido | タクシー |
 | vezo | トラクター |
-| vezu | トレーラー、レッカー車 |
+| velavido | トレーラー、レッカー車 |
 
 ## 話すこと
 
@@ -8346,23 +8346,23 @@
 | pedi | 土、大地 |
 | pede | 粘土 |
 | puyo | 砂 |
-| pade | 大岩 |
-| pado | 砂利 |
+| pudosa | 大岩 |
+| pudosu | 砂利 |
 | pada | 土くれ |
-| pedu | ぬかるみ、ヘドロ |
+| pedasu | ぬかるみ、ヘドロ |
 
 ## 構造
 
 | 単語 | 日本語 |
 |---|---|
 | sodi | 先、端 |
-| sade | 層 |
+| sada | 層 |
 | sadi | 軸 |
-| sado | 側面、横 |
+| delasi | 側面、横 |
 | sadu | 基礎（建物の） |
-| seda | 城壁 |
+| diposa | 城壁 |
 | sede | ダム、堤防 |
-| sedi | 障害物、仕切り |
+| davedipo | 障害物、仕切り |
 | sedo | 柵、フェンス |
 
 ## 物質の種類
@@ -8761,7 +8761,7 @@
 | atrihi | 予約 |
 | atrivi | 予約する |
 | dufodi | 税関 |
-| bezusi | いかり |
+| vodipaso | いかり |
 | afrisi | オール、かい |
 | vaduvi | こぐ |
 | irevile | 寝袋 |
@@ -8772,7 +8772,7 @@
 | vadevilevi | 荷造りする |
 | usi vadevile | 荷ほどきする |
 | deyovi | 衝突する |
-| xuvovi | スリップする |
+| pemaxivovi | スリップする |
 | izesa | ロケット |
 | yaki | 探検 |
 | yakivi | 探検する |
@@ -8946,20 +8946,20 @@
 | yuli | 海岸 |
 | yolu | 浜辺 |
 | yala | 半島 |
-| yale | 湾 |
+| vodidumo | 湾 |
 | yali | 海辺、沿岸 |
-| yalo | 入り江、大きな湾 |
+| yalisa | 入り江、大きな湾 |
 | yalu | 海峡 |
-| yela | 滝 |
+| izupilo | 滝 |
 | yele | 水の流れ |
-| yeli | 潮、潮の満ち引き |
+| daroyule | 潮、潮の満ち引き |
 | yelo | 潟 |
-| yelu | 沼 |
+| pedaduxo | 沼 |
 | yila | 貯水池 |
-| yile | ため池 |
-| yilo | マングローブ |
-| yola | 河口 |
-| yoli | 川の流れ、流路 |
+| yilasu | ため池 |
+| pedadofa | マングローブ |
+| derubase | 河口 |
+| derudave | 川の流れ、流路 |
 | yolo | 小さな沢 |
 | payuda | さんご礁 |
 
@@ -8991,7 +8991,7 @@
 | deru | 川 |
 | duxo | 湖 |
 | duru | 水たまり |
-| duro | 小川 |
+| derusu | 小川 |
 
 ## 言い方
 
@@ -9021,8 +9021,8 @@
 | toli | 稲妻 |
 | tili | 雷鳴 |
 | tala | 竜巻 |
-| talo | つむじ風 |
-| tela | 大雨 |
+| tilovulo | つむじ風 |
+| telusa | 大雨 |
 
 ## 織物
 
@@ -9060,11 +9060,11 @@
 | 単語 | 日本語 |
 |---|---|
 | xivo | 車輪、タイヤのホイール |
-| xuvo | タイヤ |
-| xovu | 歯車 |
-| xova | 滑車 |
+| pemaxivo | タイヤ |
+| beduxivo | 歯車 |
+| velaxivo | 滑車 |
 | xove | 伝動ベルト |
-| xovi | 動力伝達装置 |
+| votaxivo | 動力伝達装置 |
 | xovo | 軸受け |
 | xuva | ばね |
 | xuvi | サスペンション（車の） |
@@ -9075,9 +9075,9 @@
 | 単語 | 日本語 |
 |---|---|
 | praga | ふくろう |
-| prage | はやぶさ、たか |
+| xevaprado | はやぶさ、たか |
 | pragi | はと |
-| prago | おうむ |
+| hukoprado | おうむ |
 | etori | こうもり |
 | priga | 象 |
 | prige | 熊 |
@@ -9086,16 +9086,16 @@
 | progu | 猿 |
 | prigu | きりん |
 | prigi | 鹿 |
-| pregu | きつね |
-| prigo | うさぎ |
-| prute | りす |
+| heriprazo | きつね |
+| pruti | うさぎ |
+| direpreti | りす |
 | tenira | 恐竜 |
 | prodo | かめ |
-| produ | とかげ |
-| prota | かえる |
+| yideprepu | とかげ |
+| duxoproda | かえる |
 | prite | くも |
 | pruda | さめ |
-| pruge | いるか |
+| duheprazo | いるか |
 | prugi | あざらし |
 | progo | ペンギン |
 | prugu | えび |
@@ -9108,10 +9108,10 @@
 | bopaproda | サイ |
 | ireri | コアラ |
 | bosiri | パンダ |
-| proga | ゴリラ |
+| progusa | ゴリラ |
 | dofaru | コヨーテ |
 | huxeproda | アライグマ |
-| preguru | イタチ、フェレット |
+| heripreti | イタチ、フェレット |
 | viveri | ハリネズミ |
 | pruta | ビーバー |
 | deruru | カワウソ |
@@ -9127,7 +9127,7 @@
 | beyaproda | ヒル（動物） |
 | vikori | うなぎ |
 | praferi | タラ（魚） |
-| durori | マス（魚） |
+| deruprude | マス（魚） |
 | bezeri | エイ |
 | zasiri | タツノオトシゴ |
 | payeru | ムール貝 |
@@ -9137,7 +9137,7 @@
 | prigiru | レイヨウ |
 | eheri | ハイエナ |
 | proge | チンパンジー |
-| dirora | オランウータン |
+| direprogu | オランウータン |
 | saseproda | アナグマ |
 | dosuru | モグラ |
 | bebira | バク |
@@ -9165,14 +9165,14 @@
 | bevare | かもめ |
 | prikori | こんごういんこ |
 | oribori | はげわし |
-| yanera | だちょう |
+| bovaprado | だちょう |
 | aliyuru | なめくじ |
 | delari | かに |
 | duhere | ロブスター |
 | duheru | ひとで |
 | duheri | くらげ |
 | dihoru | やもり |
-| yaneri | なんべいたげり（鳥） |
+| yodiprado | なんべいたげり（鳥） |
 | disoproda | かたつむり |
 | pragu | すずめ |
 

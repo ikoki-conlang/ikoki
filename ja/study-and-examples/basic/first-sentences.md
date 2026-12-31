@@ -339,7 +339,7 @@
 | Bi gle oki pi eto. | 彼女は夜に読むのが好きです。 |
 | Hu ake ki bi afli. | 彼がどこに住んでいるか知りません。 |
 | Uku mi priso lu prusu? | コーヒーがいいですか、お茶がいいですか？ |
-| Bota mi ohi pi doba. | 女の子は公園で遊びたがっています。 |
+| Bota mi ohi pi dobidofa. | 女の子は公園で遊びたがっています。 |
 | Kahe gi epi vile. | 本はかばんの中にあります。 |
 | Usa desi, emo. | ドアを閉めてください。 |
 | Atizu ba eda pu dopu. | 明日、市場に行きます。 |

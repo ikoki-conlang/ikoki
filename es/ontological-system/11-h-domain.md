@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Habla y conocimiento.
 | **O** |  |  |  | *hoko* acento (al hablar) |  |
 | **U** |  |  | *huki* respuesta | *huko* voz |  |
 
-**Palabras más largas:** *hakuvi* dialogar, *hikehi* encuesta (de opinión), *hikekopi* cuestionario, *hikesodi* signo de interrogación, *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukodave* canal, *hukodavevi* transmitir, *hukokeyi* oratoria, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukosa* megáfono, *hukoveyu* clave de do, *hukovosu* micrófono, *hukovulo* comillas.
+**Palabras más largas:** *hakuvi* dialogar, *hikehi* encuesta (de opinión), *hikekopi* cuestionario, *hikesodi* signo de interrogación, *hikevi* interrogar, *hikuku* ronronear, *hukobi* actor de voz, doblador, *hukodame* auditorio, *hukodave* canal, *hukodavevi* transmitir, *hukokeyi* oratoria, *hukokiso* mensaje de voz, buzón de voz, *hukonuso* coro (de voces), *hukoplehe* reír a carcajadas, *hukoplilgi* refunfuñar, *hukoplilgibi* gruñón, cascarrabias, *hukoprado* loro, *hukosa* megáfono, *hukoveyu* clave de do, *hukovosu* micrófono, *hukovulo* comillas.
 
 ## H-B: Quién habla en el tribunal
 
@@ -121,7 +121,7 @@ Habla y vida.
 | **O** | *hora* corregir | *hore* precisión | *hori* resultado | *horo* desliz |  |
 | **U** | *hura* revelación | *hure* confesión | *huri* caso | *huro* disfraz (engaño) | *huru* fraude |
 
-**Palabras más largas:** *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *herisi* oculto, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
+**Palabras más largas:** *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *heriprazo* zorro, *heripreti* comadreja, hurón, *herisi* oculto, *herivi* chantajear, *herobi* chismoso, *heruvi* engañar, *hiruvi* estimar, calcular a ojo, *hurovi* fingir.
 
 ## H-S: Gramática
 

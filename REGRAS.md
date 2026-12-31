@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.070a. Domínio público (CC0).
+Versão 0.071a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 
@@ -210,6 +210,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Todo tijolo mistura os times, mas nem tudo que mistura é tijolo ainda: as outras palavras mudam assunto por assunto. A palavra curta que não compõe usa vogais do mesmo time: *luti* visitar.
 - A família e as idades são a exceção: misturam os times porque seguem a chave própria delas, em que cada vogal já diz quem é: *bala* avó, *balo* avô, *bata* idosa, *bato* idoso.
 - Os números e as medidas são a outra exceção: neles a última vogal é a régua, do maior ao menor, e por isso os times se misturam. *nisa* quilômetro, *nise* metro, *niso* centímetro, *nisu* milímetro; *nera* maior que, *neri* igual a, *neru* menor que. O mesmo nas palavras dos eixos: *zase* o que sobe, *zaso* o que desce.
+- As cores e o clima também são tabela com régua, e por isso misturam os times: nas cores, a primeira vogal é o grupo e a última vai do claro ao escuro; no clima, a primeira vai do quente ao frio e a última é o papel.
 - SONS GÊMEOS. Duas palavras do mesmo assunto não podem se diferenciar só por um som quase igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Carro é *vido*, então ônibus não pode ser *vedo*: é *mabovido*, o carro do povo. Ficam de fora os graus da mesma ideia, a chave da família e das idades, os números, as notas e os tempos da música e as palavras de gramática de duas e três letras. A regra vale para toda palavra nova; as antigas mudam assunto por assunto.
 - A ORDEM. O fim diz o que a coisa é, o começo diz qual: *direvavo*, árvore + ferramenta, é o machado; *pasovido*, metal + carro, é o trem. Trocar a ordem troca a coisa.
 - ESCOLHA O TRAÇO QUE SEPARA. Entre tudo o que descreve a coisa, fica o que mais a separa das parecidas. Machado e faca cortam; árvore é só o machado.
@@ -246,7 +247,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - E e O dão o sentido, como nas partículas: *zase* que sobe, *zaso* que desce, como *ze* e *zo*; *xase* para a direita, *xaso* para a esquerda, como *xe* e *xo*; *yase* para a frente, *yaso* para trás, como *ye* e *yo*.
 - Eixo + P é a relação entre duas coisas: *zapi* perpendicular, uma de pé sobre a outra; *xapi* paralelo, uma ao lado da outra; *yapi* alinhado, uma atrás da outra.
 - Eixo + N é a medida: *zani* altura, *xani* largura, *yani* profundidade. Comprimento, *nese*, e tamanho, *nusi*, continuam em N-S, porque não dependem de um eixo.
-- O teste do assunto: se se fala da direção, a palavra começa pelo eixo: *zasi*, *zani*. Se se fala do lugar, começa por D: *dala* topo, *dali* meio, *dalo* base, *dola* frente, *dela* lado, *dolu* verso. Se se fala do movimento, o eixo fica no meio, entre as vogais: *ize* subir, *izo* descer, *ixe* ir para a direita, *iye* ir para a frente, ir em frente.
+- O teste do assunto: se se fala da direção, a palavra começa pelo eixo: *zasi*, *zani*. Se se fala do lugar, começa por D: *dala* topo, *dali* meio, *dalusi* base, *befidela* frente, *dela* lado, *bafodela* verso. Se se fala do movimento, o eixo fica no meio, entre as vogais: *ize* subir, *izo* descer, *ixe* ir para a direita, *iye* ir para a frente, ir em frente.
 - O que mistura dois eixos leva as duas consoantes: *xazi* inclinado, lado e altura; *xeye* diagonal, lado e profundidade. A rampa é *xazidi*.
 - O SISTEMA AXIAL. X, Y e Z entre vogais, antes delas ou depois delas são só espaço. Nenhuma outra palavra ocupa essas vagas.
 - Consoante e vogal, onde está: *xa* na ponta direita. Vogal e consoante, de onde vem: *ax* vindo da ponta direita. As duas juntas, o caminho inteiro: *axu* da ponta direita à ponta esquerda.
@@ -404,14 +405,14 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Quanto mais, mais: *elu* duas vezes: *elu be ike, elu da gi amivu*. Quanto menos: *ule*.
 - Desejo: *ama* + frase: *ama telu hu adi*, tomara que não chova.
 - Dói: parte do corpo + *kre eribo*: *bam bosa kre eribo*.
-- Lugar: *zes diso* em cima da casa. Sem o *-s*, diz onde a coisa está: *ze diro* o galho do alto, *dure gi zo* o sol está baixo.
+- Lugar: *zes diso* em cima da casa. Sem o *-s*, diz onde a coisa está: *ze direbohu* o galho do alto, *dure gi zo* o sol está baixo.
 - *epi* dentro, *ipe* fora, *yes* diante de, *yos* atrás de, *ape* perto, *epa* longe, *epe* ao lado de, *ipo* entre, *epo* através de, *opi* sobre um assunto, ou ao redor de.
 - *ufu* só. *ufu* + palavra: *ufu ba*, só eu.
 - na narrativa, "por alguém" se evita: *nim to uvi*, alguém quebrou = foi quebrado.
 - O estado que fica é a qualidade do molde, quando ela existe: *oviso* fechado, *oxido* quebrado, *usila* vazio. Quando não existe, é *ve* + ação. *ve* + número = ordem: *ve une* terceiro.
 - Ação sem objeto acontece com o próprio sujeito: *desi asu*, a porta se abre.
 - Sem *pa*: *epi, ipe, ape, epa, opi, epe, ipo, epo, upi, atu, uta*. *Epi diso*, dentro da casa.
-- Com *-s*: *zes, zos, yes, yos, xis*. *Zes doya*, em cima da mesa. *Xe* e *xo* usam *pa*: *xe pa doya*, à direita da mesa. Sozinhas, *ze, zo, ye, yo, xe* e *xo* dizem a posição: *ze diro*, o galho do alto.
+- Com *-s*: *zes, zos, yes, yos, xis*. *Zes doya*, em cima da mesa. *Xe* e *xo* usam *pa*: *xe pa doya*, à direita da mesa. Sozinhas, *ze, zo, ye, yo, xe* e *xo* dizem a posição: *ze direbohu*, o galho do alto.
 - Mais de e menos de, com número: *so ini bito*, mais de mil pessoas; *se duno*, menos de dez.
 - Uns aos outros: *ubu* depois da ação. *Abo hu bri ubu*, a gente não se vê.
 - Nem, nem: *hu bi la hu bi*. Tanto, quanto: *olu belu la bale*. Nem sequer: *hifu*.
@@ -467,9 +468,9 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - A CHAVE DA MATÉRIA. A primeira vogal diz como a coisa se comporta: A duro, E mole ou grosso, I líquido, O solto, U leve. Os tijolos seguem o som, não a chave: *peli* gelo, *pilo* água. *Pilopuze*, vapor, é água + ar.
 - *papi* é matéria, material, o nome geral.
 - **P-B**, madeira e fibra, matéria + corpo: o que veio de um ser vivo. A: *paba* tora, *pabe* madeira, *pabu* graveto. E: *pebe* algodão. I: *piba* vara.
-- **P-D**, pedra e terra, matéria + lugar: o chão. A: *pada* torrão, *pade* rochedo, *pado* cascalho. E: *peda* lama, *pede* barro, *pedi* terra, *pedu* lodo. I: *pide* vidro. O: *podu* montanha. U: *pudo* pedra.
+- **P-D**, pedra e terra, matéria + lugar: o chão. A: *pada* torrão. E: *peda* lama, *pede* barro, *pedi* terra. I: *pide* vidro. O: *podu* montanha. U: *pudo* pedra.
 - **P-F**, limpeza, matéria + comparação. A: *pafa* máquina de lavar, *pafi* sabão em pó, *pafu* amaciante. E: *pefe* vassoura, *pefo* esponja. I: *pifa* encharcar, *pife* molhar, *pifi* umedecer, *pifo* secar, *pifu* ressecar. O: *pofe* esfregão, *pofo* pano de prato. U: *pufi* secadora.
-- **P-G**, fogo, matéria + ritmo. O: *pogi* fogo. U: *puga* fogueira, *puge* chama, *pugo* brasa, *pugu* faísca.
+- **P-G**, fogo, matéria + ritmo. O: *pogi* fogo. U: *puga* fogueira, *pugu* faísca.
 - **P-H**, frutas e legumes, matéria + fala: o que a terra dá e vai à boca. A: *paha* manga, *pahi* pimentão, *pahu* laranja. E: *pehe* cebola. I: *piha* noz, *pihu* pepino. O: *pohe* couve, *poho* batata. U: *puha* abóbora, *puhi* uva.
 - **P-K**, cozinha, matéria + conhecimento: o que se prepara. A: *paka* pizza, *paku* bolacha. E: *peko* iogurte. I: *piki* lanche, *piku* refrigerante. O: *poko* chocolate. U: *puki* tempero.
 - **P-L**, água, óleo e gelo, matéria + ligação: o que escorre. A: *pala* geleira, *palu* floco de neve. E: *pele* óleo diesel, *peli* gelo, *pelo* querosene. I: *pila* jorro, *pilo* água, *pilu* gotícula. O: *polo* gota. U: *pula* jato, *pule* óleo.
@@ -494,11 +495,11 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **T-G**, vida de um produto, tempo + ritmo. A: *taga* lançamento, *tagi* funcionamento, *tagu* desativação.
 - **T-H**, como acontece, tempo + fala. A do destino ao acaso, E o fenômeno, I a vez. A: *taha* destino, *tahe* acontecimento, *tahi* circunstância, *taho* coincidência, *tahu* acaso. E: *tehi* fenômeno. I: *tihi* vez.
 - **T-K**, previsão e estudo, tempo + conhecimento. A: *taka* previsão.
-- **T-L**, vento, chuva e raio, tempo + ligação. A: *tala* tornado, *talo* redemoinho. E: *tela* temporal, *telu* chuva. I: *tili* trovão, *tilo* vento. O: *toli* relâmpago.
+- **T-L**, vento, chuva e raio, tempo + ligação. A: *tala* tornado. E: *telu* chuva. I: *tili* trovão, *tilo* vento. O: *toli* relâmpago.
 - **T-M**, o agora e a tarde, tempo + sentimento: a hora que se vive. I: *timu* presente. U: *tuma* tarde.
 - **T-N**, medidas do tempo, tempo + quantidade. A: *tana* eternidade, *tani* época, *tano* semana, *tanu* passado distante. E: *teni* passado, *teno* quinzena. I: *tina* futuro distante, *tine* tempo. O: *tona* hora, *tono* século, *tonu* ano. U: *tune* mês, *tuni* momento, *tunu* segundo.
 - **T-P**, prazo e velocidade, tempo + matéria: o tempo que se mede no que se faz. A: *tapu* prazo. U: *tupa* velocidade.
-- **T-R**, o ciclo da natureza, tempo + vida. A a cadeia alimentar, E o meio ambiente. A: *tara* predador, *tare* onívoro, *tari* cadeia alimentar, *taro* herbívoro, *taru* decompositor. E: *tera* biodiversidade, *tere* ecossistema, *teri* meio ambiente, *tero* poluição, *teru* desmatamento.
+- **T-R**, o ciclo da natureza, tempo + vida. A: *tara* predador, *tari* cadeia alimentar, *taru* decompositor. E: *tere* ecossistema, *tero* poluição.
 - **T-S**, prazos e velocidade, tempo + forma. A: *tasa* ciclo, *tasi* período. E: *tese* agenda, *teso* turno. I: *tisa* estreia, *tisi* duração. O: *toso* demorar.
 - **T-V**, acontecimentos, tempo + o fazer. A resolver, E o desafio e o alívio, I a situação, do que abre caminho ao que fecha. A: *tavo* resolver. E: *teve* desafio, *tevo* trégua. I: *tiva* oportunidade, *tive* mudança, *tivi* situação, *tivo* obstáculo, *tivu* crise.
 - **T-Z**, sorte e permanência, tempo + altura. A: *taza* prosperidade, *tazi* fortuna, *tazu* adversidade. E: *tezo* impermanência. I: *tizi* hoje. U: *tuza* manhã.
@@ -548,8 +549,8 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **B-V**, o que o corpo faz, pessoa + ação. A: *bava* soprar, *bave* escutar, *bavu* comer. E: *beva* voar, *beve* acenar, *bevi* segurar, *bevo* apontar. I: *biva* tremer, *bive* sentar-se, *bivi* mover-se, *bivo* deitar-se, *bivu* respirar. O: *bova* correr, *bove* pular, *bovi* andar, *bovo* andar devagar. U: *buva* chutar, *buvi* pisar, *buvo* fígado, *buvu* cheirar.
 - **B-X**, pelos e cabelo, pessoa + lado: o que fica por cima. A: *baxa* bigode, *baxi* pelo, *baxu* barba. E: *bexe* cacheado, *bexi* cabelo, *bexo* ondulado. I: *bixa* trança, *bixi* cílio, *bixu* franja. O: *boxo* crespo, *boxu* dedo. U: *buxa* coque, *buxu* careca.
 - **B-Y**, camadas e fluidos, pessoa + profundidade. A: *baya* lágrima, *bayi* fluido do corpo, *bayo* osso, *bayu* saliva. E: *beya* sangue, *beye* veia, *beyo* urina. I: *biya* leite materno, *biyi* grau de simpatia, *biyo* nervo, *biyu* fezes. O: *boye* chorar, *boyi* músculo, *boyo* suar. U: *buya* gordura, *buye* pele, *buyu* babar.
-- **B-Z**, movimento no ar e na água, pessoa + altura. A: *baza* arremessar, *bazi* lançar, *bazu* largar. E: *beza* levantar voo, *beze* planar, *bezi* flutuar, *bezo* pousar, *bezu* afundar. I: *bize* boiar, *bizi* nadar, *bizo* pescoço, *bizu* mergulhar. O: *bozo* derramar. U: *buza* jogar para o alto.
-- **B-P**, partes de bicho, pessoa + matéria. A: *bape* asa, *bapi* focinho, *bapo* presa de elefante, *bapu* bico de ave. E: *bepe* corcova, *bepo* escama. I: *bipu* garra. O: *bopa* chifre, *bope* juba. U: *bupo* rabo.
+- **B-Z**, movimento no ar e na água, pessoa + altura. A: *baza* arremessar, *bazi* lançar, *bazu* largar. E: *beze* planar, *bezo* pousar. I: *bizi* nadar, *bizo* pescoço, *bizu* mergulhar. O: *bozo* derramar. U: *buza* jogar para o alto.
+- **B-P**, partes de bicho, pessoa + matéria. A: *bape* asa, *bapi* focinho, *bapu* bico de ave. E: *bepe* corcova, *bepo* escama. I: *bipu* garra. O: *bopa* chifre, *bope* juba. U: *bupo* rabo.
 - **B-G**, detalhes do corpo, pessoa + ritmo. A: *baga* pálpebra, *bagi* narina, *bagu* lábio. E: *bege* punho, *bego* palma da mão, *begu* pulmão. I: *biga* tornozelo, *bige* índole, *bigi* temperamento, *bigu* unha. O: *boge* panturrilha, *bogo* calcanhar. U: *buga* esqueleto, *buge* coluna vertebral, *bugi* clavícula, *bugu* coxa.
 
 ### M, a vontade
@@ -613,25 +614,25 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - **V-V**, ferramentas, o fazer + o fazer. A: *vava* escavadeira, *vavi* espátula, *vavo* ferramenta, *vavu* chave de fenda. E: *veve* enxada, *vevo* colher de pedreiro. I: *viva* guindaste, *vive* prego, *vivi* máquina de obra, *vivu* furadeira. O: *vova* martelo, *vove* parafuso, *vovo* porca de parafuso. U: *vuva* prumo, *vuvi* esquadro, *vuvu* nível de bolha.
 - **V-X**, trajes e tecelagem, o fazer + lado. A: *vaxa* uniforme, *vaxi* traje, *vaxu* trapo. E: *vexe* óculos, *vexo* gravata. I: *vixa* varal, *vixi* corte, *vixu* cabide. U: *vuxa* tear, *vuxi* tecelagem.
 - **V-Y**, equipamento de saúde, o fazer + profundidade. A: *vaya* bisturi, *vayi* instrumento médico, *vayu* termômetro. E: *veye* cadeira de rodas, *veyo* muleta, *veyu* chave. I: *viya* telescópio, *viyi* microscópio, *viyu* lente. O: *voya* secador de cabelo, *voye* barbeador. U: *vuyu* bengala.
-- **V-Z**, veículos especiais, o fazer + altura. A: *vaza* nave espacial, *vaze* helicóptero, *vazi* aeronave, *vazo* paraquedas. E: *veza* ambulância, *veze* viatura, *vezi* táxi, *vezo* trator, *vezu* reboque. O: *voze* saco.
+- **V-Z**, veículos especiais, o fazer + altura. A: *vaza* nave espacial, *vazi* aeronave. E: *veze* viatura, *vezo* trator. O: *voze* saco.
 
 ### R, a vida (com o P de apoio: PR)
 
 - PR é vida: bichos, plantas, comida e saúde.
 - **PR-B**, higiene e beleza, vida + pessoa. A: *praba* banho, *prabi* higiene, *prabu* maquiagem. E: *prebe* escova, *prebi* sabão, *prebo* pente. I: *priba* banheira, *pribi* pia, *pribo* porco, *pribu* ralo (caldo). O: *probe* creme de pele, *probo* batom. U: *pruba* massagem, *prubi* tratamento de beleza, *prubu* torneira.
-- **PR-D**, bichos conhecidos, vida + lugar. A: *prada* águia, *prade* ganso, *pradi* laticínio, *prado* pássaro, *pradu* galinha. E: *prede* soro, *predo* cabra, *predu* vaca. I: *prida* churrasco, *pridi* erva, *pridu* hamster. O: *proda* animal, *prode* atum, *prodi* réptil, *prodo* tartaruga, *produ* lagarto. U: *pruda* tubarão, *prude* peixe, *prudo* salmão, *prudu* sardinha.
+- **PR-D**, bichos conhecidos, vida + lugar. A: *prada* águia, *pradi* laticínio, *prado* pássaro, *pradu* galinha. E: *prede* soro, *predo* cabra, *predu* vaca. I: *prida* churrasco, *pridi* erva, *pridu* hamster. O: *proda* animal, *prode* atum, *prodo* tartaruga. U: *pruda* tubarão, *prude* peixe, *prudu* sardinha.
 - **PR-F**, ingredientes, vida + comparação. A: *prafa* farinha, *prafe* sal, *prafi* ingrediente, *prafu* fermento. E: *prefa* arroz, *prefe* linguiça, *prefo* presunto. I: *prifa* feijão, *prifi* macarrão, *prifo* carne, *prifu* lentilha. O: *profe* manteiga, *profi* queijo, *profo* nata. U: *prufa* torta, *prufi* receita, *prufo* ovo, *prufu* calda.
-- **PR-G**, bichos do mato, vida + ritmo. A: *praga* coruja, *prage* falcão, *pragi* pombo, *prago* papagaio, *pragu* pardal. E: *prege* tigre, *pregi* ovelha, *prego* lobo, *pregu* raposa. I: *priga* elefante, *prige* urso, *prigi* veado, *prigo* coelho, *prigu* girafa. O: *proga* gorila, *proge* chimpanzé, *progo* pinguim, *progu* macaco. U: *pruga* baleia, *pruge* golfinho, *prugi* foca, *prugo* leão, *prugu* camarão.
+- **PR-G**, bichos do mato, vida + ritmo. A: *praga* coruja, *pragi* pombo, *pragu* pardal. E: *prege* tigre, *pregi* ovelha, *prego* lobo. I: *priga* elefante, *prige* urso, *prigi* veado, *prigu* girafa. O: *proge* chimpanzé, *progo* pinguim, *progu* macaco. U: *pruga* baleia, *prugi* foca, *prugo* leão, *prugu* camarão.
 - **PR-H**, mal-estar, vida + fala: o que o corpo reclama. A: *praha* convulsão, *prahi* mal-estar, *prahu* calafrio. E: *prehe* família biológica, *preho* azia. I: *priha* queimadura, *prihi* erupção na pele, *prihu* arranhão. O: *prohe* diarreia, *proho* catarro. U: *pruha* insônia, *pruhi* distúrbio do sono, *pruhu* sonolência.
 - **PR-K**, os cinco sentidos, vida + conhecimento. A: *praka* antibiótico, *prake* cheiro, *praki* textura, *praku* ruído leve. E: *preko* geleia, *preku* som. I: *priki* aparência, *priko* cor. O: *proke* passado do ponto, *proki* sombra. U: *pruka* picante, *pruke* salgado, *pruki* sabor, *pruko* azedo, *pruku* amargo.
-- **PR-L**, plantas, vida + ligação. Vida presa ao chão. A: *prala* carvalho, *prali* pinheiro, *pralo* espinho, *pralu* arbusto. E: *prela* girassol, *prele* rosa, *prelo* lírio, *prelu* grama. I: *prila* tronco, *prile* planta, *prili* caule, *prilu* margarida. O: *prola* raiz, *prole* horta, *proli* flor, *prolo* bambu. U: *prula* selva, *prulo* semente.
+- **PR-L**, plantas, vida + ligação. Vida presa ao chão. A: *prala* carvalho, *prali* pinheiro, *pralo* espinho, *pralu* arbusto. E: *prele* rosa, *prelo* lírio, *prelu* grama. I: *prila* tronco, *prile* planta, *prili* caule, *prilu* margarida. O: *prola* raiz, *prole* horta, *proli* flor, *prolo* bambu. U: *prula* selva, *prulo* semente.
 - **PR-M**, guloseimas e vícios, vida + vontade. A: *prama* mel, *prami* guloseima, *pramu* bala. E: *preme* sanduíche, *premo* batata frita. I: *prima* sorvete, *primu* chiclete. O: *prome* cerveja, *promo* suco, *promu* açúcar. U: *pruma* droga, *prumi* vício.
 - **PR-N**, frutas e colheita, vida + quantidade. A: *prana* abacaxi, *prane* fruta, *pranu* pêssego. E: *prena* trigo, *prene* maçã, *preno* limão. I: *prina* banana, *prini* grão, *prino* milho, *prinu* aveia. O: *prone* tomate, *prono* pimenta. U: *pruna* mandioca, *pruni* cenoura, *prunu* alho.
 - **PR-P**, campo, vida + matéria. A: *prapa* agricultura, *prapi* cultivo, *prapu* caça. E: *prepe* boi, *prepo* bezerro, *prepu* cobra. I: *pripa* colheita, *pripi* safra, *pripu* semeadura. O: *prope* repolho, *propo* alface. U: *prupa* berinjela, *prupi* legume, *prupu* beterraba.
 - **PR-R**, doenças, vida + vida. A: *prara* infarto, *prari* doença crônica, *praru* lesão. E: *prere* diabetes, *prero* desnutrição. I: *prira* sinusite, *priri* doença respiratória, *priru* pneumonia. O: *prore* luxação, *proro* entorse. U: *prura* parasita, *pruri* micróbio, *pruru* fungo.
 - **PR-S**, refeições, vida + forma. A: *prasa* almoço, *prasi* massa. E: *presa* bolo, *prese* jantar, *presi* comida, *preso* café da manhã. I: *prisa* banquete, *prisi* refeição, *priso* café, *prisu* sobremesa. O: *prose* salada, *prosi* vinho, *proso* molho. U: *prusa* petisco, *pruse* leite, *prusi* bebida, *prusu* chá.
-- **PR-T**, insetos e bichos pequenos, vida + tempo. Vida curta. A: *prata* libélula, *prati* formiga, *prato* vespa, *pratu* mosquito. E: *preta* abelha, *prete* besouro, *preti* rato, *preto* grilo, *pretu* pulga. I: *prita* cigarra, *prite* aranha, *priti* gafanhoto, *prito* mosca, *pritu* piolho. O: *prota* sapo, *prote* barata, *proto* minhoca, *protu* inseto. U: *pruta* castor, *prute* esquilo, *pruto* borboleta.
-- **PR-V**, a vida, vida + o fazer. A: *prava* existência, *pravi* condição, *pravu* extinção. E: *preva* evolução, *preve* melhoria, *previ* transformação, *prevo* piora, *prevu* decadência. I: *priva* espécie, *prive* raça, *privi* criatura, *privo* célula, *privu* gene. O: *prova* seleção natural, *prove* adaptação, *provi* hereditariedade, *provo* mutação. U: *pruva* reino biológico, *pruve* cavalo, *pruvi* taxonomia, *pruvo* gênero biológico, *pruvu* subespécie.
+- **PR-T**, insetos e bichos pequenos, vida + tempo. Vida curta. A: *prata* libélula, *prati* formiga, *pratu* mosquito. E: *preta* abelha, *prete* besouro, *preti* rato, *preto* grilo. I: *prita* cigarra, *prite* aranha, *priti* gafanhoto, *pritu* piolho. O: *prote* barata, *proto* minhoca, *protu* inseto. U: *pruta* castor, *pruti* coelho, *pruto* borboleta.
+- **PR-V**, a vida, vida + o fazer. A: *prava* existência, *pravi* condição, *pravu* extinção. E: *preva* evolução, *preve* melhoria, *previ* transformação, *prevo* piora, *prevu* decadência. I: *priva* espécie, *prive* raça, *privi* criatura, *privo* célula, *privu* gene. O: *prova* seleção natural, *prove* adaptação, *provi* hereditariedade, *provo* mutação. U: *pruva* reino biológico, *pruve* cavalo, *pruvi* taxonomia, *pruvu* subespécie.
 - **PR-X**, cuidados médicos, vida + lado. A: *praxa* transplante, *praxi* procedimento médico, *praxu* curativo. E: *prexe* internação, *prexo* repouso. I: *prixa* injeção, *prixe* gato, *prixi* dose, *prixu* pomada. O: *proxa* sopa, *proxe* anti-inflamatório, *proxo* analgésico. U: *pruxa* ressonância magnética, *pruxi* exame de imagem, *pruxu* ultrassom.
 - **PR-Y**, cozinhar, vida + profundidade. A: *praya* fritar, *prayi* cozinhar, *prayu* amornar. E: *preye* ralar, *preyo* fatiar. I: *priya* bater a massa, *priyi* mexer, *priyu* polvilhar. O: *proye* bem passado, *proyo* mal passado, *proyu* pão. U: *pruya* podre, *pruyi* assar, *pruyu* cremoso.
 - **PR-Z**, o ser, vida + altura. A: *praza* transcendência, *prazi* o ser, *prazo* cachorro, *prazu* imanência. E: *preza* ser em ato, *prezi* devir, *prezu* ser em potência. I: *priza* essência, *prizi* substância do ser, *prizo* atributo, *prizu* acidente do ser. O: *proza* o absoluto, *proze* necessidade absoluta, *prozi* contingência, *prozu* o nada. U: *pruza* o Uno, *pruzi* dualidade, *pruzu* multiplicidade.
@@ -640,7 +641,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - S é forma: a matéria medida, a imagem e a figura.
 - **S-B**, física, forma + pessoa. A: *saba* cosmologia, *sabi* teoria física, *sabu* mecânica quântica. E: *sebe* emaranhamento. I: *siba* reflexão da luz, *sibi* óptica, *sibu* absorção da luz. U: *sube* borda.
-- **S-D**, construção, forma + lugar. A: *sade* camada, *sadi* eixo, *sado* lateral, *sadu* alicerce. E: *seda* muralha, *sede* barragem, *sedi* barreira, *sedo* cerca. I: *sida* brita, *sidi* asfalto, *sidu* cal. O: *sodi* ponta. U: *suda* nível.
+- **S-D**, construção, forma + lugar. A: *sada* camada, *sadi* eixo, *sadu* alicerce. E: *sede* barragem, *sedo* cerca. I: *sida* brita, *sidi* asfalto, *sidu* cal. O: *sodi* ponta. U: *suda* nível.
 - **S-F**, cores, forma + comparação. Do claro ao escuro: A as quentes, E os verdes, I as neutras, O os azuis, U os roxos. A: *safa* amarelo, *safe* laranja, *safi* vermelho, *safu* marrom. E: *sefa* verde-limão, *sefe* verde-claro, *sefi* verde, *sefu* verde-escuro. I: *sifa* branco, *sife* creme, *sifi* cinza, *sifu* preto. O: *sofa* azul-claro, *sofe* turquesa, *sofi* azul, *sofo* anil, *sofu* azul-escuro. U: *sufa* rosa, *sufe* lilás, *sufi* roxo, *sufo* magenta, *sufu* vinho.
 - **S-G**, matéria e energia, forma + ritmo. A: *saga* sólido, *sagi* estado da matéria, *sagu* líquido. E: *sege* derretimento, *sego* resfriamento. I: *siga* potência, *sigi* energia, *sigo* gás, *sigu* inércia. O: *soge* temperatura. U: *suga* molécula, *sugi* partícula.
 - **S-H**, signos, forma + fala. A do real ao vazio, E o que passa do real, I a sedução. A: *saha* reflexo fiel, *sahe* representação, *sahi* signo, *saho* simulação, *sahu* simulacro. E: *seha* hiper-realidade. I: *siha* fascínio, *sihi* sedução, *sihu* desencanto.
@@ -707,23 +708,23 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 ### D, o lugar
 
-- A CHAVE DO LUGAR vai do mais amplo ao mais perto. A primeira vogal diz a fileira, da maior à menor, e a última mede dentro dela: *debe* continente, *debi* estado, *debo* esquina, *diba* capital, *dibo* vila, *dibu* bairro, *duba* quarteirão, *dube* terreno, *dubu* vaga. Os tijolos ficam fora da chave: *deba* mundo, *dabe* país, *dobi* cidade.
+- A CHAVE DO LUGAR vai do mais amplo ao mais perto. A primeira vogal diz a fileira, da maior à menor, e a última mede dentro dela: *debe* continente, *debo* esquina, *diba* capital, *dibu* bairro, *duba* quarteirão, *dubu* vaga. O lugar menor da mesma espécie leva *-su*: *dabesu* estado, *dobisu* vila, *davesu* atalho. Os tijolos ficam fora da chave: *deba* mundo, *dabe* país, *dobi* cidade.
 - A natureza, D-R, desce: A o céu, I a mata, U a água. A casa, D-S, tem ordem própria, de fora para dentro e depois as passagens: A a casca, E os andares, I a casa, O os móveis, U por onde se passa.
-- **D-B**, Cidade e território. A: *daba* território, *dabe* país. E: *deba* mundo, *debe* continente, *debi* estado, *debo* esquina. I: *diba* capital, *dibo* vila, *dibu* bairro. O: *doba* parque, *dobi* cidade, *dobo* praça. U: *duba* quarteirão, *dube* terreno, *dubi* quintal, *dubo* ilha, *dubu* vaga.
+- **D-B**, Cidade e território. A: *daba* território, *dabe* país. E: *deba* mundo, *debe* continente, *debo* esquina. I: *diba* capital, *dibu* bairro. O: *dobi* cidade, *dobo* praça. U: *duba* quarteirão, *dubi* quintal, *dubo* ilha, *dubu* vaga.
 - **D-D**, construção, lugar + lugar, o que se ergue. A: *dadi* pilar, *dadu* ferragem de obra. E: *dede* demolição, *dedo* reboco. I: *dida* caixa d'água, *didi* encanamento, *didu* esgoto. O: *dode* reforma. U: *duda* acabamento de obra, *dudi* construção.
 - **D-F**, floresta, fronteira e torre, lugar + comparação. E: *defu* torre. O: *dofa* floresta. U: *dufo* fronteira.
 - **D-G**, lugares de esporte, lugar + ritmo. A: *daga* estádio, *dage* piscina, *dagi* quadra. E: *dega* telhado, *dege* ginásio, *dego* maçaneta. I: *diga* tranca, *digi* cadeado, *digu* trinco. U: *duga* portão.
 - **D-H**, casas públicas, lugar + fala. A: *daha* senado, *dahi* assembleia, *dahu* câmara. E: *dehe* secretaria, *deho* departamento. I: *diha* quartel, *dihi* posto, *diho* parede, *dihu* cela. O: *dohe* cartório, *doho* agência. U: *duha* banco, *duhe* mar, *duhi* instituição, *duhu* guichê.
 - **D-K**, escola, lugar + conhecimento. A: *daka* universidade, *daki* aula, *dako* escola, *daku* creche. I: *dika* campus, *diki* laboratório, *diku* cabine. U: *duka* aprovação na escola.
-- **D-L**, lugar, lugar + ligação. A: *dala* topo, *dale* superfície, *dali* meio, *dalo* base, *dalu* fundo. E: *dela* lado, *deli* posição, *delo* vizinhança. I: *dila* ambiente, *dile* área, *dili* lugar, *dilo* canto, *dilu* ponto exato. O: *dola* frente, *dolu* verso. U: *dula* distância.
+- **D-L**, lugar, lugar + ligação. A: *dala* topo, *dali* meio, *dalu* fundo. E: *dela* lado, *delo* vizinhança. I: *dila* ambiente, *dili* lugar, *dilu* ponto exato. U: *dula* distância.
 - **D-M**, moradia e hospedagem, lugar + vontade. A: *dama* palácio, *dame* sala, *dami* residência, *damu* cabana. E: *deme* pousada, *demo* abrigo, *demu* hotel. I: *dima* apartamento, *dime* banheiro, *dimi* cômodo, *dimu* barraco. O: *domi* castelo. U: *duma* alojamento, *dumo* quarto.
 - **D-P**, comércio e trabalho, lugar + relação. A: *dapa* shopping, *dapi* local de trabalho, *dapu* quiosque. E: *depi* loja, *depo* oficina. I: *dipa* farmácia, *dipi* mercearia, *dipo* muro, *dipu* açougue. O: *dope* pizzaria, *dopo* lanchonete, *dopu* mercado. U: *dupa* confeitaria, *dupe* fábrica, *dupu* bar.
-- **D-R**, Natureza. A: *dara* universo, *dari* natureza, *daro* lua, *daru* erva daninha. E: *deru* rio. I: *dire* árvore, *diro* galho. O: *dora* céu, *dori* folha. U: *dure* sol, *duro* riacho, *duru* poça.
+- **D-R**, Natureza. A: *dara* universo, *dari* natureza, *daro* lua, *daru* erva daninha. E: *deru* rio. I: *dire* árvore. O: *dora* céu, *dori* folha. U: *dure* sol, *duru* poça.
 - **D-S**, Partes da casa. A: *dasa* teto, *dasi* andar, *daso* cadeira, *dasu* banqueta. E: *dese* sótão, *desi* porta, *deso* mezanino. I: *disa* prédio, *diso* casa. O: *dosa* escada, *dose* sofá, *dosu* chão. U: *dusa* corredor, *duse* cama, *dusu* degrau.
 - **D-T**, janela, lugar + tempo. A: *dato* janela.
-- **D-V**, Caminhos. A: *dava* rodovia, *dave* caminho, *davi* calçada, *davu* beco. E: *deve* túnel, *devi* rua, *devo* trilha, *devu* lombada. I: *diva* acesso, *dive* atalho, *divi* travessia, *divo* desvio, *divu* bloqueio. O: *dovu* ponte.
+- **D-V**, Caminhos. A: *dava* rodovia, *dave* caminho, *davi* calçada, *davu* beco. E: *deve* túnel, *devi* rua, *devo* trilha. I: *diva* acesso, *divi* travessia, *divu* bloqueio. O: *dovu* ponte.
 - **D-X**, fazenda, lugar + lado. A: *daxa* estância, *daxi* propriedade rural, *daxu* roça. I: *dixa* pasto, *dixi* estrebaria, *dixu* galinheiro. O: *doxe* celeiro. U: *duxa* colchão, *duxi* curral, *duxo* lago, *duxu* fazenda.
-- **D-Y**, Desastres. A: *daya* terremoto, *daye* incêndio, *dayi* desastre natural, *dayo* enchente, *dayu* deslizamento. E: *deya* resgate, *deye* socorro, *deyi* emergência, *deyo* acidente, *deyu* desastre. I: *diye* hospital, *diyi* clínica. O: *doya* mesa, *doye* pronto-socorro.
+- **D-Y**, Desastres. A: *daya* terremoto, *dayi* desastre natural, *dayu* deslizamento. E: *deye* socorro, *deyo* acidente. I: *diye* hospital, *diyi* clínica. O: *doya* mesa, *doye* pronto-socorro.
 - **D-Z**, móveis, lugar + altura. A: *daza* armário, *dazi* estante, *dazo* prateleira, *dazu* gaveta. E: *deze* manta, *dezo* travesseiro. I: *dizi* destino da alma.
 
 ### L, a ligação
@@ -753,14 +754,14 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - X é lado: o que está ou anda na horizontal.
 - **X-D**, tabuleiro, lado + lugar. A: *xada* coluna, *xadi* casa do tabuleiro, *xadu* fileira do tabuleiro.
 - **X-K**, sinais à vista, lado + conhecimento. A: *xaki* cartaz, *xako* bandeira, *xaku* adesivo. E: *xeko* crachá. I: *xiki* questão.
-- **X-V**, deslocamento e rodas, lado + o fazer. A: *xava* progresso, *xavi* deslocamento, *xavo* retorno, *xavu* retirada. E: *xeva* flecha, *xeve* rumo, *xevi* direção. I: *xiva* tráfego, *xivi* transporte, *xivo* roda, *xivu* carona. O: *xova* polia, *xove* correia, *xovi* transmissão, *xovo* rolamento, *xovu* engrenagem. U: *xuva* mola, *xuvi* suspensão do carro, *xuvo* pneu, *xuvu* amortecedor.
+- **X-V**, deslocamento e rodas, lado + o fazer. A: *xava* progresso, *xavi* deslocamento, *xavu* retirada. E: *xeva* flecha, *xeve* rumo. I: *xiva* tráfego, *xivi* transporte, *xivo* roda, *xivu* carona. O: *xove* correia, *xovo* rolamento. U: *xuva* mola, *xuvi* suspensão do carro, *xuvu* amortecedor.
 
 ### Y, a profundidade
 
 - Y é profundidade: o relevo e as águas.
-- **Y-D**, relevo, profundidade + lugar. A: *yada* cordilheira, *yade* planalto, *yadi* morro, *yadu* ladeira. I: *yida* planície, *yide* deserto, *yidi* vale, *yido* oásis. O: *yoda* cânion, *yodi* campo, *yodu* barranco. U: *yuda* cratera, *yudi* caverna, *yudo* buraco, *yudu* abismo.
-- **Y-L**, águas e costa, profundidade + ligação. A: *yala* península, *yale* baía, *yali* litoral, *yalo* golfo, *yalu* estreito de mar. E: *yela* cachoeira, *yele* correnteza, *yeli* maré, *yelo* lagoa, *yelu* pântano. I: *yila* represa, *yile* açude, *yilo* mangue. O: *yola* foz, *yoli* curso do rio, *yolo* córrego, *yolu* praia. U: *yule* onda, *yuli* costa.
-- **Y-N**, vegetação aberta, profundidade + quantidade. A da savana à tundra. A: *yana* savana, *yane* pampa, *yani* profundidade, *yano* estepe, *yanu* tundra.
+- **Y-D**, relevo, profundidade + lugar. A: *yada* cordilheira, *yadi* morro, *yadu* ladeira. I: *yida* planície, *yide* deserto, *yidi* vale. O: *yodi* campo. U: *yuda* cratera, *yudi* caverna, *yudo* buraco, *yudu* abismo.
+- **Y-L**, águas e costa, profundidade + ligação. A: *yala* península, *yali* litoral, *yalu* estreito de mar. E: *yele* correnteza, *yelo* lagoa. I: *yila* represa. O: *yolo* córrego, *yolu* praia. U: *yule* onda, *yuli* costa.
+- **Y-N**, vegetação aberta, profundidade + quantidade. A: *yana* savana, *yani* profundidade, *yanu* tundra.
 - **Y-R**, o corpo visto de perto, profundidade + vida. A: *yara* membrana celular, *yare* citoplasma, *yari* organela, *yaru* DNA. E: *yera* genoma, *yere* cromossomo. I: *yiri* núcleo da célula. O: *yora* sistema do corpo, *yori* tecido do corpo, *yoru* neurônio. U: *yura* adrenalina, *yure* dopamina, *yuri* hormônio, *yuro* serotonina, *yuru* melatonina.
 
 ### Z, a altura
@@ -786,6 +787,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - O dinheiro e o mercado também andam em séries. Dinheiro, *name*: *ahuname* crédito, *isaname* despesa, *tinename* aluguel. Preço, *nema*: *deganema* resistência de preço, *dosunema* suporte de preço, *uvinema* rompimento de preço, *izenema* inflação. Papel, *kopi*: *vemikopi* ação da bolsa, *tunekopi* fatura. Contrato, *kuse*: *ikrikuse* opção de compra, *irkikuse* opção de venda. Chefe, *voma*: *vimovoma* gerente, *vemivoma* empresário.
 - A ciência também anda em séries. Número, *noki*: *uninoki* número par, *unonoki* número ímpar, *itanoki* resultado de conta. Luz, *zare*: *izezare* ultravioleta, *izozare* infravermelho, *pilozare* refração. Gás, *sigo*: *birosigo* oxigênio, *puzesigo* nitrogênio, *pozasigo* gás carbônico. Estrela, *zedi*: *izuzedi* estrela cadente, *zeditoda* nebulosa, *zedivoga* supernova. Carro, *vido*: *vidozare* farol, *vidosuko* painel do carro, *vidohuko* buzina.
 - A tecnologia e a fala também andam em séries. Rede, *kena*: *debakena* internet, *izekena* upload, *izokena* download. Código, *koni*: *koniprotu* bug, *konisepa* programa malicioso, *konivuso* biblioteca de código. Computador, *kane*: *kanekopi* arquivo, *kanepreti* mouse, *kanebi* usuário. Palavra, *kuho*: *herikuho* senha, *vasokuho* crítica. Ideia, *kime*: *itakime* propósito, *sodikime* tema, *prolakime* causa. Voz, *huko*: *herihuko* cochicho, *kunohuko* saída do modelo.
+- A natureza e os lugares também andam em séries. Animal pelo que ele lembra: *duheprazo* golfinho, *vagopreta* vespa, *hukoprado* papagaio. Água, *pilo*, e rio, *deru*: *izupilo* cachoeira, *deruyudo* cânion, *derubase* foz. Montanha, *podu*: *podudoya* planalto, *devipodu* lombada. Roda, *xivo*: *pemaxivo* pneu, *beduxivo* engrenagem, *xivoveda* helicóptero. Carro, *vido*: *berivido* ambulância, *namevido* táxi.
 - Metabolismo vai do excesso à falta: *besunesura* obesidade, *prere* diabetes, *prero* desnutrição, *beyabeha* anemia.
 - *besusa* fica com casca e couro; a pele da pessoa é *buye*.
 
@@ -807,7 +809,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Bicho e planta comum têm nome de duas sílabas. Os outros têm três: a raiz do lugar onde vivem ou do que têm de próprio, e *-r* + vogal, que mede o tamanho. Do rio, *deru*: *derura* hipopótamo, *deruri* capivara. Da floresta, *dofa*: *dofara* lobisomem.
 - Fêmea, macho e filhote são *-ta*, *-to* e *-tu*, como em *bota*, *boto* e *botu*: *pruveta* égua, *pruvetu* potro, *praduto* galo, *pradutu* pintinho. *Prodata*, *prodato* e *prodatu* servem para qualquer bicho.
 - Coletivo é *vo* + o bicho: *vo prude* cardume, *vo preta* enxame.
-- *yana* a *yanu*: a terra aberta vai da mais quente à mais fria, da savana à tundra. O pampa, *yane*, vem logo depois da savana, e a coxilha é *yanedi*, um lugar do pampa.
+- *yana* a *yanu*: a terra aberta vai da mais quente à mais fria, da savana à tundra. O pampa, *preluyodi*, vem logo depois da savana, e a coxilha é *yadisu*, um lugar do pampa.
 - Os seres vivos por classe e a taxonomia ficam no PR, *prut-* e *pruv-*. A cadeia alimentar e o meio ambiente ficam no T, *tar-* e *ter-*: são o ciclo da natureza.
 - Teia é *pritedi*, o lugar da aranha, como *pradodi*, ninho, é o lugar do bicho. Pingente é *vilasu*, o enfeite pequeno, ao lado de *veli*, joia. Cerda é *prebedu*, o fio da escova, como *bexidu*, mecha, é o fio do cabelo. Floco é *palu*, o menor da fileira do gelo.
 - Estufa é *priledi*, lugar das plantas.
@@ -827,7 +829,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Quem faz: a coisa + *bi*, *vekobi* eletricista, *pasopovibi* soldador. Encanador é *pilobi*, a pessoa da água.
 - Virar: *ope* quando gira, *ga* quando se torna outra coisa.
 - Motor é *vota*, com *vada* pistão, *vote* biela, *voto* cilindro e *votasi* virabrequim.
-- Parafuso é *vove*, entre a solda e a rosca. Cano é *pilodave*, calha *teludave*, caixa d'água *dida*, pilar *dadi*, engrenagem *xovu*.
+- Parafuso é *vove*, entre a solda e a rosca. Cano é *pilodave*, calha *teludave*, caixa d'água *dida*, pilar *dadi*, engrenagem *beduxivo*.
 
 ### Escola e esportes
 

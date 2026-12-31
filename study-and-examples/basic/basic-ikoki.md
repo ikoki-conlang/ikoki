@@ -367,7 +367,7 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *pogi* | fire |  |
 | *prazo* | dog |  |
 | *prixe* | cat |  |
-| *prigo* | rabbit |  |
+| *pruti* | rabbit |  |
 
 ## 18. Calendar
 

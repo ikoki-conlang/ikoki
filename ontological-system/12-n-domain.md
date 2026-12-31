@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -96,7 +96,7 @@ Quantity and feeling.
 | **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase |  |
 | **U** |  |  | *numi* debt |  | *numu* debtor |
 
-**Longer words:** *namedosu* margin (collateral), *namehemu* greed, *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevemi* investment bank, *namevi* to sponsor, *namivi* to earn, *nemagime* auction, *nemakera* limit order, *nemakopi* price tag, *nimasa* economic expansion, *nimasu* recession, *nimati* economic cycle, *nimivu* smuggling, *nimobi* supplier, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numuvi* to owe money.
+**Longer words:** *namedosu* margin (collateral), *namehemu* greed, *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevemi* investment bank, *namevi* to sponsor, *namevido* taxi, *namivi* to earn, *nemagime* auction, *nemakera* limit order, *nemakopi* price tag, *nimasa* economic expansion, *nimasu* recession, *nimati* economic cycle, *nimivu* smuggling, *nimobi* supplier, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numuvi* to owe money.
 
 ## N-G: Signal and network
 

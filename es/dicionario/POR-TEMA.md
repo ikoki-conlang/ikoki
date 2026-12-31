@@ -749,20 +749,20 @@
 | Palabra | Español |
 |---|---|
 | yala | península |
-| yale | bahía |
+| vodidumo | bahía |
 | yali | litoral |
-| yalo | golfo |
+| yalisa | golfo |
 | yalu | estrecho (de mar) |
-| yela | cascada |
+| izupilo | cascada |
 | yele | corriente (de agua) |
-| yeli | marea |
+| daroyule | marea |
 | yelo | laguna |
-| yelu | pantano |
+| pedaduxo | pantano |
 | yila | embalse |
-| yile | estanque |
-| yilo | manglar |
-| yola | desembocadura |
-| yoli | curso del río |
+| yilasu | estanque |
+| pedadofa | manglar |
+| derubase | desembocadura |
+| derudave | curso del río |
 | yolo | arroyo pequeño |
 | yule | ola |
 | yuli | costa, orilla (del mar) |
@@ -796,7 +796,7 @@
 | duhe | mar |
 | deru | río |
 | duxo | lago |
-| duro | arroyo |
+| derusu | arroyo |
 | duru | charco |
 
 ## Aire y humo
@@ -872,7 +872,7 @@
 |---|---|
 | ehuri | cuervo |
 | prada | águila |
-| prade | ganso |
+| pilopradosa | ganso |
 | prado | pájaro |
 | pradodi | nido |
 | piloprado | pato |
@@ -901,14 +901,14 @@
 | prixe | gato |
 | pridu | hámster |
 | prepu | serpiente, culebra |
-| prodi | reptil |
+| prepuki | reptil |
 | preti | ratón, rata |
 | proto | lombriz |
 | pruga | ballena |
 | prude | pez, pescado |
 | prudedi | acuario |
 | prodabise | pezuña, casco de animal |
-| bapo | colmillo |
+| bedusa | colmillo |
 | prixevi | maullar |
 | pregovi | aullar |
 | preduvi | mugir |
@@ -925,9 +925,9 @@
 | Palabra | Español |
 |---|---|
 | praga | búho, lechuza |
-| prage | halcón, gavilán |
+| xevaprado | halcón, gavilán |
 | pragi | paloma |
-| prago | loro |
+| hukoprado | loro |
 | etori | murciélago |
 | priga | elefante |
 | prige | oso |
@@ -938,17 +938,17 @@
 | progu | mono |
 | prigu | jirafa |
 | prigi | venado, ciervo |
-| pregu | zorro |
-| prigo | conejo |
-| prute | ardilla |
+| heriprazo | zorro |
+| pruti | conejo |
+| direpreti | ardilla |
 | tenira | dinosaurio |
 | prodo | tortuga |
-| produ | lagarto |
-| prota | sapo, rana |
+| yideprepu | lagarto |
+| duxoproda | sapo, rana |
 | prite | araña |
 | pritedi | telaraña |
 | pruda | tiburón |
-| pruge | delfín |
+| duheprazo | delfín |
 | prugi | foca |
 | progo | pingüino |
 | prugu | camarón |
@@ -958,10 +958,10 @@
 | bopaproda | rinoceronte |
 | ireri | koala |
 | bosiri | panda |
-| proga | gorila |
+| progusa | gorila |
 | dofaru | coyote |
 | huxeproda | mapache |
-| preguru | comadreja, hurón |
+| heripreti | comadreja, hurón |
 | viveri | erizo |
 | pruta | castor |
 | deruru | nutria |
@@ -977,7 +977,7 @@
 | beyaproda | sanguijuela |
 | vikori | anguila |
 | praferi | bacalao |
-| durori | trucha |
+| deruprude | trucha |
 | bezeri | raya (el pez), mantarraya |
 | zasiri | caballito de mar |
 | payeru | mejillón |
@@ -987,7 +987,7 @@
 | prigiru | antílope |
 | eheri | hiena |
 | proge | chimpancé |
-| dirora | orangután |
+| direprogu | orangután |
 | saseproda | tejón |
 | dosuru | topo |
 | bebira | tapir |
@@ -1015,14 +1015,14 @@
 | bevare | gaviota |
 | prikori | guacamayo |
 | oribori | buitre |
-| yanera | avestruz |
+| bovaprado | avestruz |
 | aliyuru | babosa |
 | delari | cangrejo |
 | duhere | langosta (de mar) |
 | duheru | estrella de mar |
 | duheri | medusa |
 | dihoru | lagartija de pared, gecko |
-| yaneri | tero (ave) |
+| yodiprado | tero (ave) |
 | pragu | gorrión |
 | disoproda | caracol |
 
@@ -1475,17 +1475,17 @@
 | dubo | isla |
 | duboda | archipiélago |
 | dabe | país |
-| debi | estado |
+| dabesu | estado |
 | diba | capital (ciudad) |
 | dobi | ciudad |
 | dobidu | periferia |
-| dibo | villa, pueblo (lugar) |
+| dobisu | villa, pueblo (lugar) |
 | dibu | barrio |
 | dibudu | barrio marginal, villa miseria |
-| doba | parque |
+| dobidofa | parque |
 | dobo | plaza |
 | duba | cuadra, manzana (de casas) |
-| dube | terreno |
+| pedisu | terreno |
 | dubi | patio trasero |
 | debo | esquina |
 | dubu | lugar de estacionamiento |
@@ -1583,7 +1583,7 @@
 | safabi | rubio |
 | safe | anaranjado (el color) |
 | safebi | pelirrojo |
-| prudo | salmón |
+| prudepriko | salmón |
 | safi | rojo |
 | safu | marrón, café (el color) |
 | sefa | verde limón |
@@ -4127,17 +4127,17 @@
 | Palabra | Español |
 |---|---|
 | daya | terremoto |
-| daye | incendio |
+| disopogi | incendio |
 | dayi | desastre natural |
-| dayo | inundación |
+| devideru | inundación |
 | dayu | deslizamiento de tierra |
-| deya | rescate |
-| deyavi | rescatar |
+| deyesa | rescate |
+| deyesavi | rescatar |
 | deye | socorro, auxilio |
-| deyi | emergencia |
+| deyeti | emergencia |
 | doye | sala de urgencias |
 | deyo | accidente |
-| deyu | desastre |
+| deyosa | desastre |
 | deyo pa vodisa | naufragio |
 
 ## Desplazamiento
@@ -4146,11 +4146,11 @@
 |---|---|
 | xava | progreso |
 | xavi | desplazamiento |
-| xavo | retorno, regreso |
+| eyivade | retorno, regreso |
 | xavu | retirada |
 | xeve | rumbo |
-| xevi | dirección (hacia donde se va) |
-| xevihi | brújula |
+| xevadave | dirección (hacia donde se va) |
+| xevatate | brújula |
 | xiva | tráfico, tránsito |
 | xivi | transporte |
 | xivivi | transportar |
@@ -4912,8 +4912,8 @@
 |---|---|
 | tala | tornado |
 | tilo | viento |
-| talo | remolino |
-| tela | temporal (tormenta) |
+| tilovulo | remolino |
+| telusa | temporal (tormenta) |
 | telu | lluvia |
 | toli | relámpago, rayo |
 | tili | trueno |
@@ -4946,13 +4946,13 @@
 | Palabra | Español |
 |---|---|
 | sodi | punta |
-| sade | capa |
+| sada | capa |
 | sadi | eje |
-| sado | lateral |
+| delasi | lateral |
 | sadu | cimiento |
-| seda | muralla |
+| diposa | muralla |
 | sede | represa, dique |
-| sedi | barrera |
+| davedipo | barrera |
 | sedo | cerca, valla |
 
 ## Existencia
@@ -5476,9 +5476,9 @@
 | Palabra | Español |
 |---|---|
 | puga | fogata |
-| puge | llama (del fuego) |
+| pogisodi | llama (del fuego) |
 | pogi | fuego |
-| pugo | brasa |
+| pogisapo | brasa |
 | pugu | chispa |
 
 ## Funciones
@@ -5898,15 +5898,15 @@
 | prutori | polilla |
 | preta | abeja |
 | pretasi | colmena |
-| prato | avispa |
+| vagopreta | avispa |
 | pratu | mosquito |
 | priti | saltamontes |
 | prete | escarabajo |
 | prati | hormiga |
 | preto | grillo |
-| pretu | pulga |
+| prazoprotu | pulga |
 | prita | cigarra |
-| prito | mosca |
+| petuprotu | mosca |
 | biseprotu | ciempiés |
 | prutodiso | capullo (de insecto) |
 | protutu | larva |
@@ -6230,23 +6230,23 @@
 | Palabra | Español |
 |---|---|
 | dala | cima, cumbre |
-| dale | superficie |
+| dalasi | superficie |
 | dali | medio, el medio de algo |
-| dalo | base |
+| dalusi | base |
 | dalu | fondo, el fondo de algo |
 | dula | distancia |
-| deli | posición |
+| dilusi | posición |
 | delo | cercanía, alrededores |
 | dila | ambiente |
-| dile | área, zona |
+| dilisa | área, zona |
 | dili | lugar, sitio |
 | dilihi | coordenada |
 | dilivi | localizar |
-| dilo | rincón |
+| debosu | rincón |
 | dilu | punto exacto |
-| dola | frente, la parte delantera |
+| befidela | frente, la parte delantera |
 | dela | lado |
-| dolu | reverso, la parte de atrás |
+| bafodela | reverso, la parte de atrás |
 | xeye | diagonal |
 | one deba | hemisferio |
 | irbidi | escondite |
@@ -6666,12 +6666,12 @@
 
 | Palabra | Español |
 |---|---|
-| beza | despegar, alzar vuelo |
+| izebeva | despegar, alzar vuelo |
 | beze | planear (en el aire) |
-| bezi | flotar |
+| puzebivo | flotar |
 | bezo | aterrizar, posarse |
-| bezu | hundirse |
-| bize | flotar en el agua |
+| izopilovi | hundirse |
+| pilobivo | flotar en el agua |
 | bizi | nadar |
 | bizu | bucear, zambullirse |
 | exi | volver de la derecha |
@@ -6869,7 +6869,7 @@
 | prixetu | gatito |
 | prefasu | sushi |
 | prifisa | ramen |
-| prigotu | conejito |
+| prutitu | conejito |
 | pogiri | fénix |
 | safivi | sonrojarse, ponerse rojo |
 | sekisoku | anime |
@@ -6911,23 +6911,23 @@
 | biyaki | mamífero |
 | pradoki | ave |
 | bugeki | vertebrado |
-| protaki | anfibio |
+| duxoprodaki | anfibio |
 | pe bugeki | invertebrado |
 | pruva | reino biológico |
 | prehe | familia biológica |
 | pruvi | taxonomía |
-| pruvo | género biológico |
+| prehesu | género biológico |
 | pruvu | subespecie |
 | tara | depredador |
-| tare | omnívoro |
+| presibase | omnívoro |
 | tari | cadena alimentaria |
-| taro | herbívoro |
+| prelubase | herbívoro |
 | taru | descomponedor |
-| tera | biodiversidad |
+| birodeba | biodiversidad |
 | tere | ecosistema |
-| teri | medio ambiente |
+| birodiso | medio ambiente |
 | tero | contaminación |
-| teru | deforestación |
+| usodire | deforestación |
 | prazoki | canino, cánido |
 | prixeki | felino, félido |
 | preduki | bovino, res |
@@ -6966,7 +6966,7 @@
 | aridi | este (punto cardinal) |
 | dara | universo |
 | dure | sol |
-| prela | girasol |
+| dureproli | girasol |
 | dora | cielo |
 | daro | luna |
 | dofa | bosque |
@@ -6975,8 +6975,8 @@
 | prala | roble |
 | dari | naturaleza |
 | darihi | paisaje |
-| diro | rama |
-| dirovi | podar |
+| direbohu | rama |
+| direbohuvi | podar |
 | dori | hoja (de planta) |
 | duhehi | concha de mar |
 | iradi | oeste |
@@ -7218,7 +7218,7 @@
 | asuvavo | abridor, abrelatas |
 | prosivesa | copa de vino, copa |
 | buhisu | pajita, popote, sorbete |
-| pugesu | encendedor |
+| pogisu | encendedor |
 | sikesi | portarretratos |
 | epabosi | binoculares, prismáticos |
 | busopide | lupa |
@@ -7367,9 +7367,9 @@
 | Palabra | Español |
 |---|---|
 | yana | sabana |
-| yane | pampa |
-| yanedi | loma suave, cuchilla |
-| yano | estepa |
+| preluyodi | pampa |
+| yadisu | loma suave, cuchilla |
+| tiloyodi | estepa |
 | yanu | tundra |
 
 ## Pantallas
@@ -7434,7 +7434,7 @@
 | vidovela | cinturón de seguridad |
 | teluvavo | limpiaparabrisas |
 | vidosoka | espejo retrovisor |
-| xuvo pa gimusu | rueda de repuesto |
+| pemaxivo pa gimusu | rueda de repuesto |
 
 ## Partícula, acción
 
@@ -7771,15 +7771,15 @@
 | Palabra | Español |
 |---|---|
 | podu | montaña |
-| pade | peñasco, roca |
+| pudosa | peñasco, roca |
 | pudo | piedra |
-| pado | cascajo |
+| pudosu | cascajo |
 | puyo | arena |
 | pada | terrón |
 | pede | arcilla |
 | pedi | tierra |
 | peda | barro, lodo |
-| pedu | fango |
+| pedasu | fango |
 
 ## Plantas
 
@@ -7818,7 +7818,7 @@
 | prelusi | heno |
 | preluso | paja |
 | preluvi | desmalezar |
-| yeliri | alga |
+| duhedori | alga |
 | prola | raíz |
 | prulo | semilla |
 | prufuri | arce |
@@ -8344,16 +8344,16 @@
 |---|---|
 | puyoda | duna |
 | yada | cordillera, sierra |
-| yade | meseta |
+| podudoya | meseta |
 | yadi | cerro, colina |
 | yadu | ladera, pendiente |
 | yida | llanura |
 | yide | desierto |
 | yodi | campo, prado |
-| yido | oasis |
-| yoda | cañón (valle profundo) |
+| yideduxo | oasis |
+| deruyudo | cañón (valle profundo) |
 | yidi | valle |
-| yodu | barranco, acantilado |
+| podudipo | barranco, acantilado |
 | yuda | cráter |
 | yudi | cueva |
 | yudo | agujero, hoyo |
@@ -8429,15 +8429,15 @@
 
 | Palabra | Español |
 |---|---|
-| xova | polea |
+| velaxivo | polea |
 | xove | correa |
-| xovi | transmisión (mecánica) |
+| votaxivo | transmisión (mecánica) |
 | xovo | rodamiento |
-| xovu | engranaje |
+| beduxivo | engranaje |
 | xuva | resorte |
 | xivo | rueda |
 | xuvi | suspensión del auto |
-| xuvo | neumático, llanta |
+| pemaxivo | neumático, llanta |
 | xuvu | amortiguador |
 
 ## Ropa
@@ -8697,7 +8697,7 @@
 | gorihi | partitura |
 | gorivi | tocar (un instrumento) |
 | gogedu | tecla |
-| vezahi | sirena de alarma |
+| berihuko | sirena de alarma |
 | kulusi | disco de vinilo |
 | dabegeru | himno nacional, himno |
 
@@ -9008,14 +9008,14 @@
 | Palabra | Español |
 |---|---|
 | vaza | nave espacial |
-| vaze | helicóptero |
+| xivoveda | helicóptero |
 | vazi | aeronave |
-| vazo | paracaídas |
-| veza | ambulancia |
+| puzevubo | paracaídas |
+| berivido | ambulancia |
 | veze | patrullero, coche patrulla |
-| vezi | taxi |
+| namevido | taxi |
 | vezo | tractor |
-| vezu | remolque |
+| velavido | remolque |
 
 ## Valores
 
@@ -9124,7 +9124,7 @@
 | atrihi | reserva, reservación |
 | atrivi | reservar |
 | dufodi | aduana |
-| bezusi | ancla |
+| vodipaso | ancla |
 | afrisi | remo |
 | vaduvi | remar |
 | irevile | saco de dormir, bolsa de dormir |
@@ -9135,7 +9135,7 @@
 | vadevilevi | hacer la maleta, empacar |
 | usi vadevile | deshacer la maleta, desempacar |
 | deyovi | chocar, colisionar |
-| xuvovi | derrapar, patinar con el auto |
+| pemaxivovi | derrapar, patinar con el auto |
 | izesa | cohete |
 | yaki | exploración |
 | yakivi | explorar |
@@ -9150,9 +9150,9 @@
 | devi | calle |
 | davu | callejón |
 | diva | acceso |
-| dive | atajo |
+| davesu | atajo |
 | divi | travesía |
-| divo | desvío |
+| deladave | desvío |
 | divu | bloqueo |
 | divuvi | bloquear |
 | pasodave | vía férrea, ferrocarril |
@@ -9163,7 +9163,7 @@
 | davedu | arcén, banquina |
 | opedi | rotonda |
 | debodi | cruce de calles, intersección |
-| devu | lomo de burro, badén |
+| devipodu | lomo de burro, badén |
 | vikodupe pa sopo | central nuclear |
 | gruvidi | molino |
 

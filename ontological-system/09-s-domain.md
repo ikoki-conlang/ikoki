@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -176,8 +176,8 @@ Form and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *sade* layer | *sadi* axis | *sado* side (lateral) | *sadu* foundation (of a building) |
-| **E** | *seda* rampart, city wall | *sede* dam | *sedi* barrier | *sedo* fence |  |
+| **A** | *sada* layer |  | *sadi* axis |  | *sadu* foundation (of a building) |
+| **E** |  | *sede* dam |  | *sedo* fence |  |
 | **I** | *sida* gravel (crushed stone) |  | *sidi* asphalt |  | *sidu* lime (mineral) |
 | **O** |  |  | *sodi* tip, end |  |  |
 | **U** | *suda* level, degree |  |  |  |  |

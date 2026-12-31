@@ -367,7 +367,7 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *pogi* | fuego |  |
 | *prazo* | perro |  |
 | *prixe* | gato |  |
-| *prigo* | conejo |  |
+| *pruti* | conejo |  |
 
 ## 18. Calendario
 

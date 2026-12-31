@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · Português · [Español](../../es/ontological-system/16-y-domain.md) · [日本語](../../ja/ontological-system/16-y-domain.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -72,9 +72,7 @@ Profundidade e quantidade.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yana* savana | *yane* pampa | *yani* profundidade | *yano* estepe | *yanu* tundra |
-
-**Palavras maiores:** *yanedi* coxilha, *yanera* avestruz, *yaneri* quero-quero.
+| **A** | *yana* savana |  | *yani* profundidade |  | *yanu* tundra |
 
 ## Y-D: Relevo
 
@@ -82,12 +80,12 @@ Profundidade e lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yada* cordilheira, serra de montanhas | *yade* planalto | *yadi* morro, colina |  | *yadu* ladeira, encosta |
-| **I** | *yida* planície | *yide* deserto | *yidi* vale | *yido* oásis |  |
-| **O** | *yoda* cânion |  | *yodi* campo, prado |  | *yodu* barranco, penhasco |
+| **A** | *yada* cordilheira, serra de montanhas |  | *yadi* morro, colina |  | *yadu* ladeira, encosta |
+| **I** | *yida* planície | *yide* deserto | *yidi* vale |  |  |
+| **O** |  |  | *yodi* campo, prado |  |  |
 | **U** | *yuda* cratera |  | *yudi* caverna | *yudo* buraco | *yudu* abismo |
 
-**Palavras maiores:** *yodidiso* chácara, sítio, *yudodi* toca, *yudodu* fenda, *yudokime* falácia, *yudovi* furar, *yudovoni* renda de tecido.
+**Palavras maiores:** *yadisu* coxilha, *yideduxo* oásis, *yideprepu* lagarto, *yodidiso* chácara, sítio, *yodiprado* quero-quero, *yudodi* toca, *yudodu* fenda, *yudokime* falácia, *yudovi* furar, *yudovoni* renda de tecido.
 
 ## Y-L: Águas e costa
 
@@ -95,13 +93,13 @@ Profundidade e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yala* península | *yale* baía | *yali* litoral | *yalo* golfo | *yalu* estreito de mar |
-| **E** | *yela* cachoeira | *yele* correnteza | *yeli* maré | *yelo* lagoa | *yelu* pântano |
-| **I** | *yila* represa | *yile* açude |  | *yilo* mangue |  |
-| **O** | *yola* foz |  | *yoli* curso do rio | *yolo* córrego | *yolu* praia |
+| **A** | *yala* península |  | *yali* litoral |  | *yalu* estreito de mar |
+| **E** |  | *yele* correnteza |  | *yelo* lagoa |  |
+| **I** | *yila* represa |  |  |  |  |
+| **O** |  |  |  | *yolo* córrego | *yolu* praia |
 | **U** |  | *yule* onda, do mar | *yuli* costa, margem |  |  |
 
-**Palavras maiores:** *yeliri* alga, *yoludire* palmeira, *yoluvibe* biquíni, *yulekena* bluetooth, *yulenoki* oscilador, *yulepreku* ressonância, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas, *yulezare* difração.
+**Palavras maiores:** *yalisa* golfo, *yilasu* açude, *yoludire* palmeira, *yoluvibe* biquíni, *yulekena* bluetooth, *yulenoki* oscilador, *yulepreku* ressonância, *yuleva* maremoto, tsunami, *yulevosu* micro-ondas, *yulezare* difração.
 
 ## Contrários com Y
 

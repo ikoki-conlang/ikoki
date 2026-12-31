@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · Español · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -106,8 +106,8 @@ Tiempo y vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tara* depredador | *tare* omnívoro | *tari* cadena alimentaria | *taro* herbívoro | *taru* descomponedor |
-| **E** | *tera* biodiversidad | *tere* ecosistema | *teri* medio ambiente | *tero* contaminación | *teru* deforestación |
+| **A** | *tara* depredador |  | *tari* cadena alimentaria |  | *taru* descomponedor |
+| **E** |  | *tere* ecosistema |  | *tero* contaminación |  |
 
 ## T-S: Plazos y rapidez
 
@@ -174,12 +174,12 @@ Tiempo y vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* tornado |  |  | *talo* remolino |  |
-| **E** | *tela* temporal (tormenta) |  |  |  | *telu* lluvia |
+| **A** | *tala* tornado |  |  |  |  |
+| **E** |  |  |  |  | *telu* lluvia |
 | **I** |  |  | *tili* trueno | *tilo* viento |  |
 | **O** |  |  | *toli* relámpago, rayo |  |  |
 
-**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *teluvavo* limpiaparabrisas, *teluvibe* impermeable, *teluvubo* paraguas, *tilodave* tendencia, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador.
+**Palabras más largas:** *teludave* canaleta, *teluru* llovizna, *telusa* temporal (tormenta), *teluvavo* limpiaparabrisas, *teluvibe* impermeable, *teluvubo* paraguas, *tilodave* tendencia, *tilokopi* abanico, *tilova* aspa eólica, *tilovibe* chaqueta, *tiloviko* energía eólica, *tilovosu* ventilador, *tilovulo* remolino, *tiloyodi* estepa.
 
 ## T-X: El futuro
 

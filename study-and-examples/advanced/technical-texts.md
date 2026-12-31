@@ -44,7 +44,7 @@
 | Ke vi gi ze ofu ke vi gi zo. | What is above matches what is below. |
 | Zuga la zugu kre fi gafi. | The macrocosm and the microcosm have the same rhythm. |
 | Nas prekuyulevi, nus gi ve iga. | Everything vibrates, nothing stands still. |
-| Na yeli kre edadave la eyidave. | Every tide has its flow and its ebb. |
+| Na daroyule kre edadave la eyidave. | Every tide has its flow and its ebb. |
 | Sekikuho hu gi visi. | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. |
 
@@ -52,7 +52,7 @@
 
 | Ikoki | English |
 |---|---|
-| Veza to adi pu doye, po bute pa danu tonu. | The ambulance arrived at the emergency room, with a sixty-year-old man. |
+| Berivido to adi pu doye, po bute pa danu tonu. | The ambulance arrived at the emergency room, with a sixty-year-old man. |
 | Bi to kre prara. | He had a heart attack. |
 | Vasoberi to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi birodumo. | Now, he is in intensive care. |

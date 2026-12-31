@@ -44,7 +44,7 @@
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 |
 | Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 |
 | Nas prekuyulevi, nus gi ve iga. | すべては震え、止まっているものはありません。 |
-| Na yeli kre edadave la eyidave. | どの潮にも、満ち引きがあります。 |
+| Na daroyule kre edadave la eyidave. | どの潮にも、満ち引きがあります。 |
 | Sekikuho hu gi visi. | 記号は物そのものではありません。 |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 |
 
@@ -52,7 +52,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Veza to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 |
+| Berivido to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 |
 | Vasoberi to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 |
 | Ti, bi gi pi birodumo. | 今、彼は集中治療室にいます。 |

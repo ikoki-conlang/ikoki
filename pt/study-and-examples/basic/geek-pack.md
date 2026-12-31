@@ -40,7 +40,7 @@ E é a arma e I é quem luta. Da que alcança mais longe à mais próxima.
 | *loma* | beijo |
 | *alilusi* | pelúcia, bichinho de pelúcia |
 | *prixetu* | gatinho, filhote de gato |
-| *prigotu* | coelhinho |
+| *prutitu* | coelhinho |
 | *prodatu* | filhote |
 | *gumi* | boneca |
 | *safivi* | corar, ficar vermelho |

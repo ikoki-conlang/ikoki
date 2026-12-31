@@ -348,7 +348,7 @@
 | Bi gle oki pi eto. | 彼女は夜に読むのが好きです。 | She likes to read at night. |
 | Hu ake ki bi afli. | 彼がどこに住んでいるか知りません。 | I don't know where he lives. |
 | Uku mi priso lu prusu? | コーヒーがいいですか、お茶がいいですか？ | Do you want coffee or tea? |
-| Bota mi ohi pi doba. | 女の子は公園で遊びたがっています。 | The girl wants to play in the park. |
+| Bota mi ohi pi dobidofa. | 女の子は公園で遊びたがっています。 | The girl wants to play in the park. |
 | Kahe gi epi vile. | 本はかばんの中にあります。 | The book is inside the bag. |
 | Usa desi, emo. | ドアを閉めてください。 | Close the door, please. |
 | Atizu ba eda pu dopu. | 明日、市場に行きます。 | Tomorrow I am going to the market. |
@@ -510,21 +510,21 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Agisu telu to ilo dayo pi dobi uzita pi eto. | 昨日の夜、大雨が街に洪水を起こしました。 | The heavy rain caused a flood in the city last night. |
+| Agisu telu to ilo devideru pi dobi uzita pi eto. | 昨日の夜、大雨が街に洪水を起こしました。 | The heavy rain caused a flood in the city last night. |
 | Ino duni bola to udi diso. | 少なくとも二十の家族が家を失いました。 | At least twenty families lost their homes. |
-| Dobimoba to hona tivi pa deyi. | 市長は緊急事態を宣言しました。 | The mayor declared a state of emergency. |
-| Vefe to deyavi une bito la uno prazo. | 消防士たちは三人と一匹の犬を救助しました。 | The firefighters rescued three people and a dog. |
+| Dobimoba to hona tivi pa deyeti. | 市長は緊急事態を宣言しました。 | The mayor declared a state of emergency. |
+| Vefe to deyesavi une bito la uno prazo. | 消防士たちは三人と一匹の犬を救助しました。 | The firefighters rescued three people and a dog. |
 | Ale vepi, num to ira. | 警察によると、死者はいません。 | According to the police, nobody died. |
 | Pilo to agi izo tizi pi tone. | 今朝、水が引き始めました。 | The water began to go down this morning. |
 | Dako te ge oviso su tano ono. | 学校は金曜日まで閉まります。 | The schools will stay closed until Friday. |
-| Mibe pa debi to aiha kisovi presi, pilo la bure. | 州政府は食料、水、薬を送ると約束しました。 | The state government promised to send food, water and medicine. |
+| Mibe pa dabesu to aiha kisovi presi, pilo la bure. | 州政府は食料、水、薬を送ると約束しました。 | The state government promised to send food, water and medicine. |
 | Ka mi evi ma uda vibe pu dege. | 手伝いたい人は、体育館に服を持っていけます。 | Anyone who wants to help can take clothes to the gymnasium. |
 | Taka gi fe telu pi tanosodi. | 週末はさらに雨の予報です。 | The forecast is for more rain over the weekend. |
 | Nema pa vidopule ahimu te ize pi ado tune. | ガソリンの値段は来月上がりそうです。 | The price of gasoline should go up next month. |
 | Kiyu to aiku zido afa pedi. | 科学者たちは地球に似た惑星を発見しました。 | Scientists discovered a planet similar to Earth. |
 | No atrikopi to imi atrigemi. | 少ない票の差で選挙が決まりました。 | The election was decided by a few votes. |
 | Vume pa Brasili to ifu gime, uni pu uno. | ブラジル代表は二対一で試合に勝ちました。 | The Brazilian team won the game, two to one. |
-| Daye to urda dupe pi etoti pa tano enu. | 日曜日の明け方、火事で工場が焼けました。 | A fire destroyed a factory in the early hours of Sunday. |
+| Disopogi to urda dupe pi etoti pa tano enu. | 日曜日の明け方、火事で工場が焼けました。 | A fire destroyed a factory in the early hours of Sunday. |
 | Prolakime ite gi upifa. | 原因はまだわかっていません。 | The causes are still unknown. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | 大統領は中国へ行き、そこで合意に署名します。 | The president traveled to China, where he will sign an agreement. |
 | Neve pa lavu to izu ve une tihi ogo. | 失業率は三回続けて下がりました。 | The unemployment rate fell for the third time in a row. |
@@ -679,7 +679,7 @@
 | Ke vi gi ze ofu ke vi gi zo. | 上にあるものは、下にあるものと対応します。 | What is above matches what is below. |
 | Zuga la zugu kre fi gafi. | 大宇宙と小宇宙は同じリズムを持っています。 | The macrocosm and the microcosm have the same rhythm. |
 | Nas prekuyulevi, nus gi ve iga. | すべては震え、止まっているものはありません。 | Everything vibrates, nothing stands still. |
-| Na yeli kre edadave la eyidave. | どの潮にも、満ち引きがあります。 | Every tide has its flow and its ebb. |
+| Na daroyule kre edadave la eyidave. | どの潮にも、満ち引きがあります。 | Every tide has its flow and its ebb. |
 | Sekikuho hu gi visi. | 記号は物そのものではありません。 | The symbol is not the thing. |
 | Ka fape babu pa ibi fape ibi. | 自分の影を知る人は、自分を知っています。 | Those who know their own shadow know themselves. |
 
@@ -704,7 +704,7 @@
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Veza to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 | The ambulance arrived at the emergency room, with a sixty-year-old man. |
+| Berivido to adi pu doye, po bute pa danu tonu. | 救急車が六十歳の男性を乗せて、救急外来に着きました。 | The ambulance arrived at the emergency room, with a sixty-year-old man. |
 | Bi to kre prara. | 彼は心筋梗塞を起こしました。 | He had a heart attack. |
 | Vasoberi to buruvi bim bade, ete una tona. | 外科医は四時間かけて、彼の心臓を手術しました。 | The surgeon operated on his heart, for four hours. |
 | Ti, bi gi pi birodumo. | 今、彼は集中治療室にいます。 | Now, he is in intensive care. |
@@ -999,7 +999,7 @@
 |---|---|---|
 | Duhebu mi ukri namesi. | 海賊が金庫をとろうとしています。 | The pirate wants to take the safe. |
 | Odebi ake ativu dave epo dofa. | 案内人は森の安全な道を知っています。 | The guide knows a safe path through the forest. |
-| Bo eda epo duboda, po xevihi. | 彼らは方位磁針を持って、列島を旅します。 | They travel through the archipelago, with a compass. |
+| Bo eda epo duboda, po xevatate. | 彼らは方位磁針を持って、列島を旅します。 | They travel through the archipelago, with a compass. |
 | Da gi uno elisi pa alimu. | これは勇気の一つの例です。 | This is an example of courage. |
 
 ## 性格と瞬間 · Ve Moso
@@ -1028,12 +1028,12 @@
 | Avobi to gidivi uni gepo, la to avu uno gebagaxo. | フォワードはディフェンダー二人をかわして、ゴールを決めました。 | The striker dribbled past two defenders, and scored a goal. |
 | Vume to ifu gode, la ti gimevi itagime. | チームは準決勝に勝って、これから決勝を戦います。 | The team won the semifinal, and now plays the final. |
 
-## 草原の朝 · Yane
+## 草原の朝 · Preluyodi
 
 | ikoki | 日本語 | English |
 |---|---|---|
-| Praduto ehu, la dure ize zes yanedi. | おんどりが鳴いて、太陽が丘の上に昇ります。 | The rooster crows, and the sun rises over the hill. |
-| Deruri gi epe yile, po une buti. | カピバラが三匹の子どもと、池のそばにいます。 | The capybara is beside the pond, with three pups. |
+| Praduto ehu, la dure ize zes yadisu. | おんどりが鳴いて、太陽が丘の上に昇ります。 | The rooster crows, and the sun rises over the hill. |
+| Deruri gi epe yilasu, po une buti. | カピバラが三匹の子どもと、池のそばにいます。 | The capybara is beside the pond, with three pups. |
 | Oribori ope, ze. | はげわしが高いところで回っています。 | A vulture circles, up high. |
 | Uta teluru adi, la na proda eyi pu dixi. | それから霧雨が来て、動物たちはみんな馬小屋に戻ります。 | Then the drizzle arrives, and all the animals return to the stable. |
 

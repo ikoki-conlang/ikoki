@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/16-y-domain.md) · [Português](../../pt/ontological-system/16-y-domain.md) · [Español](../../es/ontological-system/16-y-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -72,9 +72,7 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yana* サバンナ | *yane* パンパ（草原） | *yani* 奥行き | *yano* ステップ（草原） | *yanu* ツンドラ |
-
-**もっと長い単語：** *yanedi* なだらかな丘、*yanera* だちょう、*yaneri* なんべいたげり（鳥）。
+| **A** | *yana* サバンナ |  | *yani* 奥行き、深さ |  | *yanu* ツンドラ |
 
 ## Y-D：地形
 
@@ -82,12 +80,12 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yada* 山脈 | *yade* 高原 | *yadi* 丘 |  | *yadu* 坂、斜面 |
-| **I** | *yida* 平野 | *yide* 砂漠 | *yidi* 谷 | *yido* オアシス |  |
-| **O** | *yoda* 峡谷 |  | *yodi* 野原 |  | *yodu* がけ |
+| **A** | *yada* 山脈 |  | *yadi* 丘 |  | *yadu* 坂、斜面 |
+| **I** | *yida* 平野 | *yide* 砂漠 | *yidi* 谷 |  |  |
+| **O** |  |  | *yodi* 野原 |  |  |
 | **U** | *yuda* 噴火口、クレーター |  | *yudi* 洞窟 | *yudo* 穴 | *yudu* 深い淵 |
 
-**もっと長い単語：** *yodidiso* 小さな農場、*yudodi* 巣穴、*yudodu* 裂け目、*yudokime* 詭弁、*yudovi* 穴をあける、*yudovoni* レース（布）。
+**もっと長い単語：** *yadisu* なだらかな丘、*yideduxo* オアシス、*yideprepu* とかげ、*yodidiso* 小さな農場、*yodiprado* なんべいたげり（鳥）、*yudodi* 巣穴、*yudodu* 裂け目、*yudokime* 詭弁、*yudovi* 穴をあける、*yudovoni* レース（布）。
 
 ## Y-L：水と海岸
 
@@ -95,13 +93,13 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *yala* 半島 | *yale* 湾 | *yali* 海辺、沿岸 | *yalo* 入り江、大きな湾 | *yalu* 海峡 |
-| **E** | *yela* 滝 | *yele* 水の流れ | *yeli* 潮、潮の満ち引き | *yelo* 潟 | *yelu* 沼 |
-| **I** | *yila* 貯水池 | *yile* ため池 |  | *yilo* マングローブ |  |
-| **O** | *yola* 河口 |  | *yoli* 川の流れ、流路 | *yolo* 小さな沢 | *yolu* 浜辺 |
+| **A** | *yala* 半島 |  | *yali* 海辺、沿岸 |  | *yalu* 海峡 |
+| **E** |  | *yele* 水の流れ |  | *yelo* 潟 |  |
+| **I** | *yila* 貯水池 |  |  |  |  |
+| **O** |  |  |  | *yolo* 小さな沢 | *yolu* 浜辺 |
 | **U** |  | *yule* 波（海の） | *yuli* 海岸 |  |  |
 
-**もっと長い単語：** *yeliri* 海藻、*yoludire* やしの木、*yoluvibe* ビキニ、*yulekena* ブルートゥース、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
+**もっと長い単語：** *yalisa* 入り江、大きな湾、*yilasu* ため池、*yoludire* やしの木、*yoluvibe* ビキニ、*yulekena* ブルートゥース、*yulenoki* オシレーター、*yulepreku* 共鳴、*yuleva* 津波、*yulevosu* 電子レンジ、*yulezare* 回折。
 
 ## Yのある反対語
 

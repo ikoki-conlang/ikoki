@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ Matter and time.
 | **I** |  |  | *piti* negotiation |  |  |
 | **O** |  | *pote* rust |  | *poto* ash |  |
 
-**Longer words:** *petukiso* spam, *petusi* residue, *potevi* to rust.
+**Longer words:** *petukiso* spam, *petuprotu* fly, *petusi* residue, *potevi* to rust.
 
 
 ## P-B: Wood and fiber
@@ -121,7 +121,7 @@ Matter and feeling.
 | **A** | *pama* plastic |  |  |  |  |
 | **E** | *pema* rubber, eraser |  |  | *pemo* gel |  |
 
-**Longer words:** *pemabedu* dentures, *pemavulo* rubber band, elastic.
+**Longer words:** *pemabedu* dentures, *pemavulo* rubber band, elastic, *pemaxivo* tire, *pemaxivovi* to skid.
 
 ## P-G: Fire
 
@@ -130,9 +130,9 @@ Matter and rhythm.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **O** |  |  | *pogi* fire |  |  |
-| **U** | *puga* bonfire | *puge* flame |  | *pugo* ember | *pugu* spark |
+| **U** | *puga* bonfire |  |  |  | *pugu* spark |
 
-**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn, *pugesu* lighter.
+**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogisapo* ember, *pogisodi* flame, *pogisu* lighter, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn.
 
 ## P-V: Building material, glue and paint
 
@@ -193,13 +193,13 @@ Matter and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pada* clod | *pade* boulder |  | *pado* gravel |  |
-| **E** | *peda* mud | *pede* clay | *pedi* earth, soil |  | *pedu* muck, sludge |
+| **A** | *pada* clod |  |  |  |  |
+| **E** | *peda* mud | *pede* clay | *pedi* earth, soil |  |  |
 | **I** |  | *pide* glass (material) |  |  |  |
 | **O** |  |  |  |  | *podu* mountain |
 | **U** |  |  |  | *pudo* stone, rock |  |
 
-**Longer words:** *pedinimo* commodity, *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedivavo* shovel, *pedivela* gravity, *pedivi* to dig, *pidegeba* glass marble, *pudodega* slab, *pudokeyi* geology, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudoseki* mosaic, *pudovavo* pickaxe, *pudovosu* concrete mixer.
+**Longer words:** *pedadofa* mangrove, *pedaduxo* swamp, *pedasu* muck, sludge, *pedinimo* commodity, *pediprulo* peanut, *pedipudo* brick, *pedipule* petroleum, *pedisu* plot of land, *pedivavo* shovel, *pedivela* gravity, *pedivi* to dig, *pidegeba* glass marble, *podudipo* cliff, ravine, *podudoya* plateau, *pudodega* slab, *pudokeyi* geology, *pudopeda* mortar, *pudoprane* coconut, *pudopraneri* cashew, *pudori* moss, *pudosa* boulder, *pudoseki* mosaic, *pudosu* gravel, *pudovavo* pickaxe, *pudovosu* concrete mixer.
 
 ## P-L: Water, oil and ice
 
@@ -213,7 +213,7 @@ Matter and links.
 | **O** |  |  |  | *polo* drop |  |
 | **U** | *pula* jet | *pule* oil |  |  |  |
 
-**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *peligube* hockey, *pelipodu* iceberg, *pilobi* plumber, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *pilozare* refraction, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
+**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *peligube* hockey, *pelipodu* iceberg, *pilobi* plumber, *pilobivo* to float on water, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *pilopradosa* goose, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *pilozare* refraction, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
 
 ## P-X: Position in a contest
 
@@ -244,7 +244,7 @@ Matter and height.
 | **O** | *poza* smoke |  |  |  |  |
 | **U** |  | *puze* air |  |  | *puzu* vacuum |
 
-**Longer words:** *pozadi* chimney, *pozakopi* cigarette, *pozaprifo* bacon, *pozasi* whiskey, *pozasigo* carbon dioxide, *pozavi* to smoke, *puzebeha* bronchitis, *puzegeba* balloon, *puzehoma* shortness of breath, *puzepaso* aluminum, *puzesigo* nitrogen, *puzeva* to pant.
+**Longer words:** *pozadi* chimney, *pozakopi* cigarette, *pozaprifo* bacon, *pozasi* whiskey, *pozasigo* carbon dioxide, *pozavi* to smoke, *puzebeha* bronchitis, *puzebivo* to float, *puzegeba* balloon, *puzehoma* shortness of breath, *puzepaso* aluminum, *puzesigo* nitrogen, *puzeva* to pant, *puzevubo* parachute.
 
 ## Opposites with P
 

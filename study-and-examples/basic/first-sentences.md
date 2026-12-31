@@ -339,7 +339,7 @@ Cover the English column and read. Every sentence uses common words.
 | Bi gle oki pi eto. | She likes to read at night. |
 | Hu ake ki bi afli. | I don't know where he lives. |
 | Uku mi priso lu prusu? | Do you want coffee or tea? |
-| Bota mi ohi pi doba. | The girl wants to play in the park. |
+| Bota mi ohi pi dobidofa. | The girl wants to play in the park. |
 | Kahe gi epi vile. | The book is inside the bag. |
 | Usa desi, emo. | Close the door, please. |
 | Atizu ba eda pu dopu. | Tomorrow I am going to the market. |

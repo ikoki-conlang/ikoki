@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.071a (dezembro de 2026)
+
+A natureza, os bichos, os lugares, as ruas e o transporte estão em ordem.
+
+- **99 compostas novas:** *izupilo* cachoeira, *berivido* ambulância, *pemaxivo* pneu.
+- **Bichos pelo que eles lembram:** *duheprazo* golfinho, *direpreti* esquilo, *direprogu* orangotango.
+- **Séries que dá para adivinhar:** *deruyudo* cânion, *derubase* foz, *derudave* curso do rio.
+- **Fáceis de lembrar:** *puzevubo* paraquedas, *devipodu* lombada, *podudoya* planalto, *dureproli* girassol.
+- **Regra escrita:** as cores e o clima guardam a tabela própria deles, em que a última vogal é régua ou papel.
+- **Tradutor:** em inglês, "flat" de pneu e de terreno não vira mais bemol, e o avião que "takes off" decola; em português, "a frente da casa" não vira "à frente"; em japonês, decolar, mergulhar e "houve um incêndio" saem certos.
+
 ## 0.070a (dezembro de 2026)
 
 A tecnologia, a internet, a comunicação, a fala e as ideias estão em ordem.

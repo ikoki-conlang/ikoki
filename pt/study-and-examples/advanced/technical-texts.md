@@ -44,7 +44,7 @@
 | Ke vi gi ze ofu ke vi gi zo. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gafi. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
 | Nas prekuyulevi, nus gi ve iga. | Tudo vibra, nada está parado. |
-| Na yeli kre edadave la eyidave. | Toda maré tem fluxo e refluxo. |
+| Na daroyule kre edadave la eyidave. | Toda maré tem fluxo e refluxo. |
 | Sekikuho hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
@@ -52,7 +52,7 @@
 
 | ikoki | Português |
 |---|---|
-| Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
+| Berivido to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
 | Vasoberi to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |

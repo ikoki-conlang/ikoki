@@ -40,7 +40,7 @@ E is the weapon and I is the fighter. From the one that reaches farthest to the 
 | *loma* | kiss |
 | *alilusi* | plushie, stuffed animal |
 | *prixetu* | kitten |
-| *prigotu* | bunny |
+| *prutitu* | bunny |
 | *prodatu* | young animal, cub, puppy |
 | *gumi* | doll |
 | *safivi* | to blush |

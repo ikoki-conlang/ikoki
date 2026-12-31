@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.070a. Public domain (CC0).
+Version 0.071a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -210,6 +210,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Every brick mixes the teams, but not every word that mixes them is a brick yet: the other words change subject by subject. A short word that does not build others uses vowels of one team: *luti* to visit.
 - Family and ages are the exception: they mix the teams because they follow a key of their own, where each vowel already says who it is: *bala* grandmother, *balo* grandfather, *bata* elderly woman, *bato* elderly man.
 - Numbers and measures are the other exception: in them the last vowel is the ruler, from largest to smallest, and that is why the teams mix. *nisa* kilometer, *nise* meter, *niso* centimeter, *nisu* millimeter; *nera* greater than, *neri* equal to, *neru* less than. The same in the words of the axes: *zase* what rises, *zaso* what falls.
+- Colors and climate are also a table with a ruler, and that is why they mix the teams: in colors, the first vowel is the group and the last goes from light to dark; in climate, the first goes from hot to cold and the last is the role.
 - TWIN SOUNDS. Two words of the same subject cannot differ only by a sound that is almost the same: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Car is *vido*, so bus cannot be *vedo*: it is *mabovido*, the people's car. The exceptions are degrees of the same idea, the key of family and ages, numbers, the notes and lengths of music, and the grammar words of two and three letters. The rule holds for every new word; the old ones change subject by subject.
 - THE ORDER. The end says what the thing is, the beginning says which one: *direvavo*, tree + tool, is the ax; *pasovido*, metal + car, is the train. Change the order and you change the thing.
 - CHOOSE THE FEATURE THAT SETS IT APART. Of all that describes the thing, keep what best separates it from its likes. An ax and a knife both cut; only the ax goes with trees.
@@ -246,7 +247,7 @@ These are the rules of the language as it is today, with every word family. It i
 - E and O give the direction, as in the particles: *zase* ascending, *zaso* descending, like *ze* and *zo*; *xase* to the right, *xaso* to the left, like *xe* and *xo*; *yase* forward, *yaso* backward, like *ye* and *yo*.
 - Axis + P is the relation between two things: *zapi* perpendicular, one standing on the other; *xapi* parallel, one beside the other; *yapi* aligned, one behind the other.
 - Axis + N is the measure: *zani* height, *xani* width, *yani* depth. Length, *nese*, and size, *nusi*, stay in N-S, because they do not depend on an axis.
-- The subject test: if you are talking about direction, the word starts with the axis: *zasi*, *zani*. If you are talking about a place, it starts with D: *dala* top, *dali* middle, *dalo* base, *dola* front, *dela* side, *dolu* back (reverse side). If you are talking about movement, the axis goes in the middle, between the vowels: *ize* to go up, *izo* to go down, *ixe* to go right, *iye* to go forward.
+- The subject test: if you are talking about direction, the word starts with the axis: *zasi*, *zani*. If you are talking about a place, it starts with D: *dala* top, *dali* middle, *dalusi* base, *befidela* front, *dela* side, *bafodela* back (reverse side). If you are talking about movement, the axis goes in the middle, between the vowels: *ize* to go up, *izo* to go down, *ixe* to go right, *iye* to go forward.
 - What mixes two axes takes both consonants: *xazi* slanted, side and height; *xeye* diagonal, side and depth. A ramp is *xazidi*.
 - THE AXIAL SYSTEM. X, Y and Z between vowels, before them or after them are only space. No other word takes those places.
 - Consonant and vowel, where it is: *xa* at the right edge. Vowel and consonant, where it comes from: *ax* from the right edge. The two together, the whole path: *axu* from the right edge to the left edge.
@@ -404,14 +405,14 @@ These are the rules of the language as it is today, with every word family. It i
 - The more, the more: *elu* twice: *elu be ike, elu da gi amivu*, the more you learn, the easier it is. The less: *ule*.
 - Wish: *ama* + sentence: *ama telu hu adi*, I hope the rain does not come.
 - It hurts: part of the body + *kre eribo*: *bam bosa kre eribo*, my head hurts.
-- Place: *zes diso*, on top of the house. Without the *-s*, it says where the thing itself is: *ze diro*, the upper branch, *dure gi zo*, the sun is low.
+- Place: *zes diso*, on top of the house. Without the *-s*, it says where the thing itself is: *ze direbohu*, the upper branch, *dure gi zo*, the sun is low.
 - *epi* inside, *ipe* outside, *yes* in front of, *yos* behind, *ape* near, *epa* far, *epe* beside, *ipo* between, *epo* across, *opi* about, or around something.
 - *ufu* only. *ufu* + word: *ufu ba*, only me.
 - In stories, "by someone" is avoided: *nim to uvi*, someone broke it = it was broken.
 - The state that remains is the quality of the mold, when there is one: *oviso* closed, *oxido* broken, *usila* empty. When there is none, it is *ve* + action. *ve* + number = order: *ve une*, third.
 - An action without an object happens to the subject itself: *desi asu*, the door opens.
 - Without *pa*: *epi, ipe, ape, epa, opi, epe, ipo, epo, upi, atu, uta*. *Epi diso*, inside the house.
-- With *-s*: *zes, zos, yes, yos, xis*. *Zes doya*, on the table. *Xe* and *xo* use *pa*: *xe pa doya*, to the right of the table. Alone, *ze, zo, ye, yo, xe* and *xo* tell the position: *ze diro*, the upper branch.
+- With *-s*: *zes, zos, yes, yos, xis*. *Zes doya*, on the table. *Xe* and *xo* use *pa*: *xe pa doya*, to the right of the table. Alone, *ze, zo, ye, yo, xe* and *xo* tell the position: *ze direbohu*, the upper branch.
 - More than and less than, with a number: *so ini bito*, more than a thousand people; *se duno*, less than ten.
 - Each other: *ubu* after the action. *Abo hu bri ubu*, we don't see each other.
 - Neither, nor: *hu bi la hu bi*. Both, and: *olu belu la bale*. Not even: *hifu*.
@@ -467,9 +468,9 @@ These are the rules of the language as it is today, with every word family. It i
 - THE KEY TO MATTER. The first vowel says how the thing behaves: A hard, E soft or thick, I liquid, O loose, U light. The bricks follow the sound, not the key: *peli* ice, *pilo* water. *Pilopuze*, steam, is water + air.
 - *papi* is matter, material, the general name.
 - **P-B**, wood and fiber, matter + body: what came from a living being. A: *paba* log, *pabe* wood, *pabu* twig. E: *pebe* cotton. I: *piba* rod.
-- **P-D**, stone and earth, matter + place: the ground. A: *pada* clod, *pade* boulder, *pado* gravel. E: *peda* mud, *pede* clay, *pedi* earth, *pedu* muck. I: *pide* glass (material). O: *podu* mountain. U: *pudo* stone.
+- **P-D**, stone and earth, matter + place: the ground. A: *pada* clod. E: *peda* mud, *pede* clay, *pedi* earth. I: *pide* glass (material). O: *podu* mountain. U: *pudo* stone.
 - **P-F**, cleaning, matter + comparison. A: *pafa* washing machine, *pafi* laundry detergent, *pafu* fabric softener. E: *pefe* broom, *pefo* sponge. I: *pifa* to drench, *pife* to wet, *pifi* to dampen, *pifo* to dry, *pifu* to parch. O: *pofe* mop, *pofo* dish towel. U: *pufi* clothes dryer.
-- **P-G**, fire, matter + rhythm. O: *pogi* fire. U: *puga* bonfire, *puge* flame, *pugo* ember, *pugu* spark.
+- **P-G**, fire, matter + rhythm. O: *pogi* fire. U: *puga* bonfire, *pugu* spark.
 - **P-H**, fruits and vegetables, matter + speech: what the land gives and goes to the mouth. A: *paha* mango, *pahi* bell pepper, *pahu* orange (fruit). E: *pehe* onion. I: *piha* nut, *pihu* cucumber. O: *pohe* kale, *poho* potato. U: *puha* pumpkin, *puhi* grape.
 - **P-K**, cooking, matter + knowledge: what is prepared. A: *paka* pizza, *paku* cookie. E: *peko* yogurt. I: *piki* snack, *piku* soda. O: *poko* chocolate. U: *puki* seasoning.
 - **P-L**, water, oil and ice, matter + connection: what flows. A: *pala* glacier, *palu* snowflake. E: *pele* diesel, *peli* ice, *pelo* kerosene. I: *pila* gush, *pilo* water, *pilu* droplet. O: *polo* drop. U: *pula* jet, *pule* oil.
@@ -494,11 +495,11 @@ These are the rules of the language as it is today, with every word family. It i
 - **T-G**, the life of a product, time + rhythm. A: *taga* launch, *tagi* functioning, *tagu* decommissioning.
 - **T-H**, how things happen, time + speech. A from destiny to chance, E the phenomenon, I the occasion. A: *taha* destiny, *tahe* event, *tahi* circumstance, *taho* coincidence, *tahu* chance. E: *tehi* phenomenon. I: *tihi* time.
 - **T-K**, forecast and study, time + knowledge. A: *taka* forecast.
-- **T-L**, wind, rain and lightning, time + connection. A: *tala* tornado, *talo* whirlwind. E: *tela* storm with rain, *telu* rain. I: *tili* thunder, *tilo* wind. O: *toli* lightning.
+- **T-L**, wind, rain and lightning, time + connection. A: *tala* tornado. E: *telu* rain. I: *tili* thunder, *tilo* wind. O: *toli* lightning.
 - **T-M**, now and the afternoon, time + feeling: the hour being lived. I: *timu* present (time). U: *tuma* afternoon.
 - **T-N**, measures of time, time + quantity. A: *tana* eternity, *tani* era, *tano* week, *tanu* distant past. E: *teni* past, *teno* fortnight. I: *tina* distant future, *tine* time. O: *tona* hour, *tono* century, *tonu* year. U: *tune* month, *tuni* moment, *tunu* second.
 - **T-P**, deadline and speed, time + matter: time measured in what is done. A: *tapu* deadline. U: *tupa* speed.
-- **T-R**, the cycle of nature, time + life. A the food chain, E the environment. A: *tara* predator, *tare* omnivore, *tari* food chain, *taro* herbivore, *taru* decomposer. E: *tera* biodiversity, *tere* ecosystem, *teri* natural environment, *tero* pollution, *teru* deforestation.
+- **T-R**, the cycle of nature, time + life. A: *tara* predator, *tari* food chain, *taru* decomposer. E: *tere* ecosystem, *tero* pollution.
 - **T-S**, deadlines and speed, time + form. A: *tasa* cycle, *tasi* period. E: *tese* agenda, *teso* shift. I: *tisa* premiere, *tisi* duration. O: *toso* to take long.
 - **T-V**, events, time + doing. A to solve, E challenge and relief, I the situation, from what opens the way to what closes it. A: *tavo* to solve. E: *teve* challenge, *tevo* truce. I: *tiva* opportunity, *tive* change, *tivi* situation, *tivo* obstacle, *tivu* crisis.
 - **T-Z**, luck and permanence, time + height. A: *taza* prosperity, *tazi* fortune, *tazu* adversity. E: *tezo* impermanence. I: *tizi* today. U: *tuza* morning.
@@ -548,8 +549,8 @@ These are the rules of the language as it is today, with every word family. It i
 - **B-V**, what the body does, person + action. A: *bava* to blow, *bave* to listen, *bavu* to eat. E: *beva* to fly, *beve* to wave, *bevi* to hold, *bevo* to point. I: *biva* to tremble, *bive* to sit down, *bivi* to move, *bivo* to lie down, *bivu* to breathe. O: *bova* to run, *bove* to jump, *bovi* to walk, *bovo* to stroll slowly. U: *buva* to kick, *buvi* to step on, *buvo* liver, *buvu* to smell.
 - **B-X**, body hair and hair, person + side: what is on top. A: *baxa* mustache, *baxi* body hair, *baxu* beard. E: *bexe* curly, *bexi* hair, *bexo* wavy. I: *bixa* braid, *bixi* eyelash, *bixu* bangs. O: *boxo* frizzy, *boxu* finger. U: *buxa* bun (hair), *buxu* bald spot.
 - **B-Y**, layers and fluids, person + depth. A: *baya* tear (from crying), *bayi* bodily fluid, *bayo* bone, *bayu* saliva. E: *beya* blood, *beye* vein, *beyo* urine. I: *biya* breast milk, *biyi* degree of friendliness, *biyo* nerve, *biyu* feces. O: *boye* to cry, *boyi* muscle, *boyo* to sweat. U: *buya* fat (substance), *buye* skin, *buyu* to drool.
-- **B-Z**, movement in air and water, person + height. A: *baza* to hurl, *bazi* to throw, *bazu* to let go of. E: *beza* to take off (fly), *beze* to glide, *bezi* to float, *bezo* to land, *bezu* to sink. I: *bize* to float on water, *bizi* to swim, *bizo* neck, *bizu* to dive. O: *bozo* to spill. U: *buza* to toss up.
-- **B-P**, animal parts, person + matter. A: *bape* wing, *bapi* snout, *bapo* tusk, *bapu* beak. E: *bepe* hump, *bepo* scale (of an animal). I: *bipu* claw. O: *bopa* horn, *bope* mane. U: *bupo* tail.
+- **B-Z**, movement in air and water, person + height. A: *baza* to hurl, *bazi* to throw, *bazu* to let go of. E: *beze* to glide, *bezo* to land. I: *bizi* to swim, *bizo* neck, *bizu* to dive. O: *bozo* to spill. U: *buza* to toss up.
+- **B-P**, animal parts, person + matter. A: *bape* wing, *bapi* snout, *bapu* beak. E: *bepe* hump, *bepo* scale (of an animal). I: *bipu* claw. O: *bopa* horn, *bope* mane. U: *bupo* tail.
 - **B-G**, small parts of the body, person + rhythm. A: *baga* eyelid, *bagi* nostril, *bagu* lip. E: *bege* fist, *bego* palm of the hand, *begu* lung. I: *biga* ankle, *bige* disposition, *bigi* temperament, *bigu* nail. O: *boge* calf of the leg, *bogo* heel. U: *buga* skeleton, *buge* spine, *bugi* collarbone, *bugu* thigh.
 
 ### M, will
@@ -613,25 +614,25 @@ These are the rules of the language as it is today, with every word family. It i
 - **V-V**, tools, doing + doing. A: *vava* excavator, *vavi* spatula, *vavo* tool, *vavu* screwdriver. E: *veve* hoe, *vevo* trowel. I: *viva* crane, *vive* nail (metal), *vivi* construction machine, *vivu* drill. O: *vova* hammer, *vove* screw, *vovo* nut (hardware). U: *vuva* plumb line, *vuvi* square (tool), *vuvu* spirit level.
 - **V-X**, outfits and weaving, doing + side. A: *vaxa* uniform, *vaxi* attire, *vaxu* rag. E: *vexe* glasses, *vexo* necktie. I: *vixa* clothesline, *vixi* cut, *vixu* coat hanger. U: *vuxa* loom, *vuxi* weaving.
 - **V-Y**, health equipment, doing + depth. A: *vaya* scalpel, *vayi* medical instrument, *vayu* thermometer. E: *veye* wheelchair, *veyo* crutch, *veyu* key. I: *viya* telescope, *viyi* microscope, *viyu* lens. O: *voya* hair dryer, *voye* razor. U: *vuyu* cane.
-- **V-Z**, special vehicles, doing + height. A: *vaza* spaceship, *vaze* helicopter, *vazi* aircraft, *vazo* parachute. E: *veza* ambulance, *veze* patrol car, *vezi* taxi, *vezo* tractor, *vezu* trailer. O: *voze* sack.
+- **V-Z**, special vehicles, doing + height. A: *vaza* spaceship, *vazi* aircraft. E: *veze* patrol car, *vezo* tractor. O: *voze* sack.
 
 ### R, life (with a helping P: PR)
 
 - PR is life: animals, plants, food and health.
 - **PR-B**, hygiene and beauty, life + person. A: *praba* bath, *prabi* hygiene, *prabu* makeup. E: *prebe* brush, *prebi* soap, *prebo* comb. I: *priba* bathtub, *pribi* sink, *pribo* pig, *pribu* drain. O: *probe* skin cream, *probo* lipstick. U: *pruba* massage, *prubi* beauty treatment, *prubu* faucet.
-- **PR-D**, familiar animals, life + place. A: *prada* eagle, *prade* goose, *pradi* dairy product, *prado* bird, *pradu* chicken. E: *prede* IV drip, *predo* goat, *predu* cow. I: *prida* barbecue, *pridi* herb, *pridu* hamster. O: *proda* animal, *prode* tuna, *prodi* reptile, *prodo* turtle, *produ* lizard. U: *pruda* shark, *prude* fish, *prudo* salmon, *prudu* sardine.
+- **PR-D**, familiar animals, life + place. A: *prada* eagle, *pradi* dairy product, *prado* bird, *pradu* chicken. E: *prede* IV drip, *predo* goat, *predu* cow. I: *prida* barbecue, *pridi* herb, *pridu* hamster. O: *proda* animal, *prode* tuna, *prodo* turtle. U: *pruda* shark, *prude* fish, *prudu* sardine.
 - **PR-F**, ingredients, life + comparison. A: *prafa* flour, *prafe* salt, *prafi* ingredient, *prafu* yeast. E: *prefa* rice, *prefe* sausage, *prefo* ham. I: *prifa* bean, *prifi* noodles, *prifo* meat, *prifu* lentil. O: *profe* butter, *profi* cheese, *profo* cream (dairy). U: *prufa* pie, *prufi* recipe, *prufo* egg, *prufu* syrup.
-- **PR-G**, wild animals, life + rhythm. A: *praga* owl, *prage* falcon, *pragi* pigeon, *prago* parrot, *pragu* sparrow. E: *prege* tiger, *pregi* sheep, *prego* wolf, *pregu* fox. I: *priga* elephant, *prige* bear, *prigi* deer, *prigo* rabbit, *prigu* giraffe. O: *proga* gorilla, *proge* chimpanzee, *progo* penguin, *progu* monkey. U: *pruga* whale, *pruge* dolphin, *prugi* seal (animal), *prugo* lion, *prugu* shrimp.
+- **PR-G**, wild animals, life + rhythm. A: *praga* owl, *pragi* pigeon, *pragu* sparrow. E: *prege* tiger, *pregi* sheep, *prego* wolf. I: *priga* elephant, *prige* bear, *prigi* deer, *prigu* giraffe. O: *proge* chimpanzee, *progo* penguin, *progu* monkey. U: *pruga* whale, *prugi* seal (animal), *prugo* lion, *prugu* shrimp.
 - **PR-H**, feeling unwell, life + speech: what the body complains about. A: *praha* seizure, *prahi* feeling unwell, *prahu* chill. E: *prehe* family (biology), *preho* heartburn. I: *priha* burn, *prihi* rash, *prihu* scratch. O: *prohe* diarrhea, *proho* phlegm. U: *pruha* insomnia, *pruhi* sleep disorder, *pruhu* drowsiness.
 - **PR-K**, the five senses, life + knowledge. A: *praka* antibiotic, *prake* smell, *praki* texture, *praku* rustle. E: *preko* jam, *preku* sound. I: *priki* appearance, *priko* color. O: *proke* overcooked, *proki* shadow. U: *pruka* spicy, *pruke* salty, *pruki* flavor, *pruko* sour, *pruku* bitter.
-- **PR-L**, plants, life + connection. Life attached to the ground. A: *prala* oak, *prali* pine tree, *pralo* thorn, *pralu* bush. E: *prela* sunflower, *prele* rose, *prelo* lily, *prelu* grass. I: *prila* trunk, *prile* plant, *prili* stem, *prilu* daisy. O: *prola* root, *prole* vegetable garden, *proli* flower, *prolo* bamboo. U: *prula* jungle, *prulo* seed.
+- **PR-L**, plants, life + connection. Life attached to the ground. A: *prala* oak, *prali* pine tree, *pralo* thorn, *pralu* bush. E: *prele* rose, *prelo* lily, *prelu* grass. I: *prila* trunk, *prile* plant, *prili* stem, *prilu* daisy. O: *prola* root, *prole* vegetable garden, *proli* flower, *prolo* bamboo. U: *prula* jungle, *prulo* seed.
 - **PR-M**, treats and vices, life + will. A: *prama* honey, *prami* treat, *pramu* candy. E: *preme* sandwich, *premo* French fries. I: *prima* ice cream, *primu* chewing gum. O: *prome* beer, *promo* juice, *promu* sugar. U: *pruma* drug, *prumi* addiction.
 - **PR-N**, fruits and harvest, life + quantity. A: *prana* pineapple, *prane* fruit, *pranu* peach. E: *prena* wheat, *prene* apple, *preno* lemon. I: *prina* banana, *prini* grain, *prino* corn, *prinu* oats. O: *prone* tomato, *prono* pepper. U: *pruna* cassava, *pruni* carrot, *prunu* garlic.
 - **PR-P**, farmland, life + matter. A: *prapa* agriculture, *prapi* cultivation, *prapu* hunting. E: *prepe* ox, *prepo* calf, *prepu* snake. I: *pripa* harvest, *pripi* crop, *pripu* sowing. O: *prope* cabbage, *propo* lettuce. U: *prupa* eggplant, *prupi* legume, *prupu* beet.
 - **PR-R**, diseases, life + life. A: *prara* heart attack, *prari* chronic disease, *praru* injury. E: *prere* diabetes, *prero* malnutrition. I: *prira* sinusitis, *priri* respiratory disease, *priru* pneumonia. O: *prore* dislocation, *proro* sprain. U: *prura* parasite, *pruri* microbe, *pruru* fungus.
 - **PR-S**, meals, life + form. A: *prasa* lunch, *prasi* pasta. E: *presa* cake, *prese* dinner, *presi* food, *preso* breakfast. I: *prisa* banquet, *prisi* meal, *priso* coffee, *prisu* dessert. O: *prose* salad, *prosi* wine, *proso* sauce. U: *prusa* appetizer, *pruse* milk, *prusi* drink, *prusu* tea.
-- **PR-T**, insects and small creatures, life + time. Short life. A: *prata* dragonfly, *prati* ant, *prato* wasp, *pratu* mosquito. E: *preta* bee, *prete* beetle, *preti* mouse, *preto* cricket, *pretu* flea. I: *prita* cicada, *prite* spider, *priti* grasshopper, *prito* fly, *pritu* louse. O: *prota* frog, *prote* cockroach, *proto* earthworm, *protu* insect. U: *pruta* beaver, *prute* squirrel, *pruto* butterfly.
-- **PR-V**, life itself, life + doing. A: *prava* existence, *pravi* condition, *pravu* extinction. E: *preva* evolution, *preve* improvement, *previ* transformation, *prevo* worsening, *prevu* decay. I: *priva* species, *prive* breed, *privi* creature, *privo* cell (biology), *privu* gene. O: *prova* natural selection, *prove* adaptation, *provi* heredity, *provo* mutation. U: *pruva* kingdom (biology), *pruve* horse, *pruvi* taxonomy, *pruvo* genus, *pruvu* subspecies.
+- **PR-T**, insects and small creatures, life + time. Short life. A: *prata* dragonfly, *prati* ant, *pratu* mosquito. E: *preta* bee, *prete* beetle, *preti* mouse, *preto* cricket. I: *prita* cicada, *prite* spider, *priti* grasshopper, *pritu* louse. O: *prote* cockroach, *proto* earthworm, *protu* insect. U: *pruta* beaver, *pruti* rabbit, *pruto* butterfly.
+- **PR-V**, life itself, life + doing. A: *prava* existence, *pravi* condition, *pravu* extinction. E: *preva* evolution, *preve* improvement, *previ* transformation, *prevo* worsening, *prevu* decay. I: *priva* species, *prive* breed, *privi* creature, *privo* cell (biology), *privu* gene. O: *prova* natural selection, *prove* adaptation, *provi* heredity, *provo* mutation. U: *pruva* kingdom (biology), *pruve* horse, *pruvi* taxonomy, *pruvu* subspecies.
 - **PR-X**, medical care, life + side. A: *praxa* transplant, *praxi* medical procedure, *praxu* bandage. E: *prexe* hospitalization, *prexo* bed rest. I: *prixa* injection, *prixe* cat, *prixi* dose, *prixu* ointment. O: *proxa* soup, *proxe* anti-inflammatory, *proxo* painkiller. U: *pruxa* MRI, *pruxi* imaging exam, *pruxu* ultrasound.
 - **PR-Y**, cooking, life + depth. A: *praya* to fry, *prayi* to cook, *prayu* to warm slightly. E: *preye* to grate, *preyo* to slice. I: *priya* to beat the batter, *priyi* to stir, *priyu* to sprinkle. O: *proye* well done (cooked), *proyo* rare (undercooked), *proyu* bread. U: *pruya* rotten, *pruyi* to bake, *pruyu* creamy.
 - **PR-Z**, being, life + height. A: *praza* transcendence, *prazi* being, *prazo* dog, *prazu* immanence. E: *preza* actuality (being in act), *prezi* becoming, *prezu* potentiality (being in potential). I: *priza* essence, *prizi* substance (philosophy), *prizo* attribute, *prizu* accident (philosophy). O: *proza* the absolute, *proze* absolute necessity, *prozi* contingency, *prozu* nothingness. U: *pruza* the One, *pruzi* duality, *pruzu* multiplicity.
@@ -640,7 +641,7 @@ These are the rules of the language as it is today, with every word family. It i
 
 - S is form: measured matter, the image and the figure.
 - **S-B**, physics, form + person. A: *saba* cosmology, *sabi* physical theory, *sabu* quantum mechanics. E: *sebe* entanglement. I: *siba* reflection of light, *sibi* optics, *sibu* absorption of light. U: *sube* rim.
-- **S-D**, structure, form + place. A: *sade* layer, *sadi* axis, *sado* side (lateral), *sadu* foundation (of a building). E: *seda* rampart, *sede* dam, *sedi* barrier, *sedo* fence. I: *sida* gravel (crushed stone), *sidi* asphalt, *sidu* lime (mineral). O: *sodi* tip. U: *suda* level.
+- **S-D**, structure, form + place. A: *sada* layer, *sadi* axis, *sadu* foundation (of a building). E: *sede* dam, *sedo* fence. I: *sida* gravel (crushed stone), *sidi* asphalt, *sidu* lime (mineral). O: *sodi* tip. U: *suda* level.
 - **S-F**, colors, form + comparison. From light to dark: A the warm ones, E the greens, I the neutral ones, O the blues, U the purples. A: *safa* yellow, *safe* orange (color), *safi* red, *safu* brown. E: *sefa* lime green, *sefe* light green, *sefi* green, *sefu* dark green. I: *sifa* white, *sife* cream (color), *sifi* gray, *sifu* black. O: *sofa* light blue, *sofe* turquoise, *sofi* blue, *sofo* indigo, *sofu* dark blue. U: *sufa* pink, *sufe* lilac, *sufi* purple, *sufo* magenta, *sufu* burgundy.
 - **S-G**, matter and energy, form + rhythm. A: *saga* solid, *sagi* state of matter, *sagu* liquid. E: *sege* melting, *sego* cooling. I: *siga* power (physics), *sigi* energy, *sigo* gas, *sigu* inertia. O: *soge* temperature. U: *suga* molecule, *sugi* particle.
 - **S-H**, signs, form + speech. A from the real to the empty, E what goes beyond the real, I seduction. A: *saha* faithful reflection, *sahe* representation, *sahi* sign (semiotics), *saho* simulation, *sahu* simulacrum. E: *seha* hyperreality. I: *siha* fascination, *sihi* seduction, *sihu* disenchantment.
@@ -707,23 +708,23 @@ These are the rules of the language as it is today, with every word family. It i
 
 ### D, place
 
-- THE KEY TO PLACE goes from the widest to the nearest. The first vowel says the row, from the largest to the smallest, and the last one measures inside it: *debe* continent, *debi* state, *debo* corner (street), *diba* capital (city), *dibo* town, *dibu* neighborhood, *duba* block (of a city), *dube* plot of land, *dubu* parking space. The bricks stay outside the key: *deba* world, *dabe* country, *dobi* city.
+- THE KEY TO PLACE goes from the widest to the nearest. The first vowel says the row, from the largest to the smallest, and the last one measures inside it: *debe* continent, *debo* corner (street), *diba* capital (city), *dibu* neighborhood, *duba* block (of a city), *dubu* parking space. The smaller place of the same kind takes *-su*: *dabesu* state, *dobisu* town, *davesu* shortcut. The bricks stay outside the key: *deba* world, *dabe* country, *dobi* city.
 - Nature, D-R, goes down: A the sky, I the woods, U the water. The house, D-S, has its own order, from outside in and then the passages: A the shell, E the floors, I the house, O the furniture, U where people pass.
-- **D-B**, city and territory. A: *daba* territory, *dabe* country. E: *deba* world, *debe* continent, *debi* state, *debo* corner (street). I: *diba* capital (city), *dibo* town, *dibu* neighborhood. O: *doba* park, *dobi* city, *dobo* square (plaza). U: *duba* block (of a city), *dube* plot of land, *dubi* backyard, *dubo* island, *dubu* parking space.
+- **D-B**, city and territory. A: *daba* territory, *dabe* country. E: *deba* world, *debe* continent, *debo* corner (street). I: *diba* capital (city), *dibu* neighborhood. O: *dobi* city, *dobo* square (plaza). U: *duba* block (of a city), *dubi* backyard, *dubo* island, *dubu* parking space.
 - **D-D**, construction, place + place, what rises. A: *dadi* pillar, *dadu* rebar. E: *dede* demolition, *dedo* plaster. I: *dida* water tank, *didi* plumbing, *didu* sewer. O: *dode* renovation. U: *duda* finishing work, *dudi* construction.
 - **D-F**, forest, border and tower, place + comparison. E: *defu* tower. O: *dofa* forest. U: *dufo* border.
 - **D-G**, sports places, place + rhythm. A: *daga* stadium, *dage* swimming pool, *dagi* court (sports). E: *dega* roof, *dege* gymnasium, *dego* doorknob. I: *diga* bolt, *digi* padlock, *digu* latch. U: *duga* gate.
 - **D-H**, public buildings, place + speech. A: *daha* senate, *dahi* assembly, *dahu* chamber (of deputies). E: *dehe* secretariat, *deho* department. I: *diha* barracks, *dihi* station, *diho* wall, *dihu* cell (prison). O: *dohe* notary's office, *doho* agency. U: *duha* bank, *duhe* sea, *duhi* institution, *duhu* counter.
 - **D-K**, school, place + knowledge. A: *daka* university, *daki* class, *dako* school, *daku* daycare. I: *dika* campus, *diki* laboratory, *diku* booth. U: *duka* passing grade.
-- **D-L**, place, place + connection. A: *dala* top, *dale* surface, *dali* middle, *dalo* base, *dalu* bottom. E: *dela* side, *deli* position, *delo* vicinity. I: *dila* environment, *dile* area, *dili* place, *dilo* corner, *dilu* exact point. O: *dola* front, *dolu* back (reverse side). U: *dula* distance.
+- **D-L**, place, place + connection. A: *dala* top, *dali* middle, *dalu* bottom. E: *dela* side, *delo* vicinity. I: *dila* environment, *dili* place, *dilu* exact point. U: *dula* distance.
 - **D-M**, housing and lodging, place + will. A: *dama* palace, *dame* lounge, *dami* residence, *damu* hut. E: *deme* inn, *demo* shelter, *demu* hotel. I: *dima* apartment, *dime* bathroom, *dimi* chamber, *dimu* shack. O: *domi* castle. U: *duma* lodging, *dumo* room.
 - **D-P**, shops and work, place + relation. A: *dapa* shopping mall, *dapi* workplace, *dapu* kiosk. E: *depi* store, *depo* workshop. I: *dipa* pharmacy, *dipi* grocery store, *dipo* outer wall, *dipu* butcher shop. O: *dope* pizzeria, *dopo* snack bar, *dopu* market. U: *dupa* pastry shop, *dupe* factory, *dupu* bar.
-- **D-R**, nature. A: *dara* universe, *dari* nature, *daro* moon, *daru* weed. E: *deru* river. I: *dire* tree, *diro* branch. O: *dora* sky, *dori* leaf. U: *dure* sun, *duro* stream, *duru* puddle.
+- **D-R**, nature. A: *dara* universe, *dari* nature, *daro* moon, *daru* weed. E: *deru* river. I: *dire* tree. O: *dora* sky, *dori* leaf. U: *dure* sun, *duru* puddle.
 - **D-S**, parts of the house. A: *dasa* ceiling, *dasi* floor (story of a building), *daso* chair, *dasu* stool. E: *dese* attic, *desi* door, *deso* mezzanine. I: *disa* building, *diso* house. O: *dosa* stairs, *dose* sofa, *dosu* floor. U: *dusa* corridor, *duse* bed, *dusu* step (stair).
 - **D-T**, the window, place + time. A: *dato* window.
-- **D-V**, roads. A: *dava* highway, *dave* way, *davi* sidewalk, *davu* alley. E: *deve* tunnel, *devi* street, *devo* trail, *devu* speed bump. I: *diva* access, *dive* shortcut, *divi* crossing, *divo* detour, *divu* blockage. O: *dovu* bridge.
+- **D-V**, roads. A: *dava* highway, *dave* way, *davi* sidewalk, *davu* alley. E: *deve* tunnel, *devi* street, *devo* trail. I: *diva* access, *divi* crossing, *divu* blockage. O: *dovu* bridge.
 - **D-X**, farm, place + side. A: *daxa* ranch, *daxi* rural property, *daxu* crop field. I: *dixa* pasture, *dixi* stable (for horses), *dixu* chicken coop. O: *doxe* barn. U: *duxa* mattress, *duxi* corral, *duxo* lake, *duxu* farm.
-- **D-Y**, disasters. A: *daya* earthquake, *daye* fire (blaze), *dayi* natural disaster, *dayo* flood, *dayu* landslide. E: *deya* rescue, *deye* aid, *deyi* emergency, *deyo* accident, *deyu* disaster. I: *diye* hospital, *diyi* clinic. O: *doya* table, *doye* emergency room.
+- **D-Y**, disasters. A: *daya* earthquake, *dayi* natural disaster, *dayu* landslide. E: *deye* aid, *deyo* accident. I: *diye* hospital, *diyi* clinic. O: *doya* table, *doye* emergency room.
 - **D-Z**, furniture, place + height. A: *daza* cupboard, *dazi* bookshelf, *dazo* shelf, *dazu* drawer. E: *deze* blanket, *dezo* pillow. I: *dizi* destiny of the soul.
 
 ### L, connection
@@ -753,14 +754,14 @@ These are the rules of the language as it is today, with every word family. It i
 - X is side: what is or moves along the horizontal.
 - **X-D**, board, side + place. A: *xada* file (chess), *xadi* square (on the board), *xadu* rank (chess).
 - **X-K**, signs in sight, side + knowledge. A: *xaki* poster, *xako* flag, *xaku* sticker. E: *xeko* badge. I: *xiki* issue.
-- **X-V**, movement and wheels, side + doing. A: *xava* progress, *xavi* displacement, *xavo* return, *xavu* withdrawal. E: *xeva* arrow, *xeve* course, *xevi* direction. I: *xiva* traffic, *xivi* transportation, *xivo* wheel, *xivu* ride. O: *xova* pulley, *xove* belt (of a machine), *xovi* drivetrain, *xovo* bearing, *xovu* gear (cogwheel). U: *xuva* spring (coil), *xuvi* car suspension, *xuvo* tire, *xuvu* shock absorber.
+- **X-V**, movement and wheels, side + doing. A: *xava* progress, *xavi* displacement, *xavu* withdrawal. E: *xeva* arrow, *xeve* course. I: *xiva* traffic, *xivi* transportation, *xivo* wheel, *xivu* ride. O: *xove* belt (of a machine), *xovo* bearing. U: *xuva* spring (coil), *xuvi* car suspension, *xuvu* shock absorber.
 
 ### Y, depth
 
 - Y is depth: the relief of the land and the waters.
-- **Y-D**, relief of the land, depth + place. A: *yada* mountain range, *yade* plateau, *yadi* hill, *yadu* slope. I: *yida* plain, *yide* desert, *yidi* valley, *yido* oasis. O: *yoda* canyon, *yodi* field, *yodu* cliff. U: *yuda* crater, *yudi* cave, *yudo* hole, *yudu* abyss.
-- **Y-L**, waters and coast, depth + connection. A: *yala* peninsula, *yale* bay, *yali* seaside, *yalo* gulf, *yalu* strait. E: *yela* waterfall, *yele* current (of water), *yeli* tide, *yelo* lagoon, *yelu* swamp. I: *yila* dam reservoir, *yile* pond (dammed), *yilo* mangrove. O: *yola* river mouth, *yoli* course of a river, *yolo* brook, *yolu* beach. U: *yule* wave (of the sea), *yuli* coast.
-- **Y-N**, open vegetation, depth + quantity. A from savanna to tundra. A: *yana* savanna, *yane* pampas, *yani* depth, *yano* steppe, *yanu* tundra.
+- **Y-D**, relief of the land, depth + place. A: *yada* mountain range, *yadi* hill, *yadu* slope. I: *yida* plain, *yide* desert, *yidi* valley. O: *yodi* field. U: *yuda* crater, *yudi* cave, *yudo* hole, *yudu* abyss.
+- **Y-L**, waters and coast, depth + connection. A: *yala* peninsula, *yali* seaside, *yalu* strait. E: *yele* current (of water), *yelo* lagoon. I: *yila* dam reservoir. O: *yolo* brook, *yolu* beach. U: *yule* wave (of the sea), *yuli* coast.
+- **Y-N**, open vegetation, depth + quantity. A: *yana* savanna, *yani* depth, *yanu* tundra.
 - **Y-R**, the body up close, depth + life. A: *yara* cell membrane, *yare* cytoplasm, *yari* organelle, *yaru* DNA. E: *yera* genome, *yere* chromosome. I: *yiri* cell nucleus. O: *yora* body system, *yori* body tissue, *yoru* neuron. U: *yura* adrenaline, *yure* dopamine, *yuri* hormone, *yuro* serotonin, *yuru* melatonin.
 
 ### Z, height
@@ -786,6 +787,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Money and the market also run in series. Money, *name*: *ahuname* credit, *isaname* expense, *tinename* rent. Price, *nema*: *deganema* price resistance, *dosunema* price support, *uvinema* price breakout, *izenema* inflation. Paper, *kopi*: *vemikopi* share, *tunekopi* invoice. Contract, *kuse*: *ikrikuse* call option, *irkikuse* put option. Chief, *voma*: *vimovoma* manager, *vemivoma* businessperson.
 - Science also runs in series. Number, *noki*: *uninoki* even number, *unonoki* odd number, *itanoki* result (math). Light, *zare*: *izezare* ultraviolet, *izozare* infrared, *pilozare* refraction. Gas, *sigo*: *birosigo* oxygen, *puzesigo* nitrogen, *pozasigo* carbon dioxide. Star, *zedi*: *izuzedi* shooting star, *zeditoda* nebula, *zedivoga* supernova. Car, *vido*: *vidozare* headlight, *vidosuko* dashboard, *vidohuko* horn (of a car).
 - Technology and speech also run in series. Network, *kena*: *debakena* internet, *izekena* upload, *izokena* download. Code, *koni*: *koniprotu* bug, *konisepa* malware, *konivuso* code library. Computer, *kane*: *kanekopi* file, *kanepreti* computer mouse, *kanebi* user. Word, *kuho*: *herikuho* password, *vasokuho* criticism. Idea, *kime*: *itakime* purpose, *sodikime* theme, *prolakime* cause. Voice, *huko*: *herihuko* whispering, *kunohuko* model output.
+- Nature and places also run in series. Animals by what they recall: *duheprazo* dolphin, *vagopreta* wasp, *hukoprado* parrot. Water, *pilo*, and river, *deru*: *izupilo* waterfall, *deruyudo* canyon, *derubase* river mouth. Mountain, *podu*: *podudoya* plateau, *devipodu* speed bump. Wheel, *xivo*: *pemaxivo* tire, *beduxivo* gear (cogwheel), *xivoveda* helicopter. Car, *vido*: *berivido* ambulance, *namevido* taxi.
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
 - *besusa* means bark and leather; a person's skin is *buye*.
 
@@ -807,7 +809,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Common animals and plants have a two-syllable name. The others have three: the root of the place where they live or of what is special about them, and *-r* + vowel, which measures the size. From the river, *deru*: *derura* hippopotamus, *deruri* capybara. From the forest, *dofa*: *dofara* werewolf.
 - Female, male and young are *-ta*, *-to* and *-tu*, as in *bota*, *boto* and *botu*: *pruveta* mare, *pruvetu* foal, *praduto* rooster, *pradutu* chick. *Prodata*, *prodato* and *prodatu* work for any animal.
 - A collective is *vo* + the animal: *vo prude* school of fish, *vo preta* swarm.
-- *yana* to *yanu*: open land goes from the hottest to the coldest, from savanna to tundra. The pampas, *yane*, come right after the savanna, and the rolling hill is *yanedi*, a place in the pampas.
+- *yana* to *yanu*: open land goes from the hottest to the coldest, from savanna to tundra. The pampas, *preluyodi*, come right after the savanna, and the rolling hill is *yadisu*, a place in the pampas.
 - Living beings by class and taxonomy belong to PR, *prut-* and *pruv-*. The food chain and the environment belong to T, *tar-* and *ter-*: they are the cycle of nature.
 - A web is *pritedi*, the spider's place, just as *pradodi*, nest, is the bird's place. A pendant is *vilasu*, the small ornament, next to *veli*, jewel. A bristle is *prebedu*, the thread of the brush, just as *bexidu*, a lock, is a strand of hair. A flake is *palu*, the smallest in the row of ice.
 - A greenhouse is *priledi*, a place for plants.
@@ -827,7 +829,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Who does it: the thing + *bi*, *vekobi* electrician, *pasopovibi* welder. A plumber is *pilobi*, the person of the water.
 - To turn: *ope* when it spins, *ga* when it becomes something else.
 - Engine is *vota*, with *vada* piston, *vote* connecting rod, *voto* cylinder and *votasi* crankshaft.
-- Screw is *vove*, between the weld and the thread. Pipe is *pilodave*, gutter *teludave*, water tank *dida*, pillar *dadi*, gear *xovu*.
+- Screw is *vove*, between the weld and the thread. Pipe is *pilodave*, gutter *teludave*, water tank *dida*, pillar *dadi*, gear *beduxivo*.
 
 ### School and sports
 

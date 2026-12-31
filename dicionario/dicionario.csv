@@ -621,11 +621,11 @@ oyi,voltar de trás,Movimento,,,to come back from behind,Movement,volver de atr�
 ize,"subir, levantar-se",Movimento,,,"to go up, to get up",Movement,"subir, levantarse",上がる、のぼる
 ezi,voltar de cima,Movimento,,,to come back from above,Movement,volver de arriba,上から戻る
 izo,"descer, abaixar, baixar",Movimento,,,"to go down, to lower",Movement,bajar,下りる、下げる
-beza,"levantar voo, decolar",Movimento,,,to take off (fly),Movement,"despegar, alzar vuelo",飛び立つ
+izebeva,"levantar voo, decolar",Movimento,ize,subir + voar,to take off (fly),Movement,"despegar, alzar vuelo",飛び立つ
 beze,planar,Movimento,,,to glide,Movement,planear (en el aire),滑空する
-bezi,flutuar,Movimento,,,to float,Movement,flotar,漂う、浮かぶ
+puzebivo,flutuar,Movimento,puze,ar + deitar-se,to float,Movement,flotar,漂う、浮かぶ
 bezo,pousar,Movimento,,,to land,Movement,"aterrizar, posarse",着地する
-bezu,afundar,Movimento,,,to sink,Movement,hundirse,沈む
+izopilovi,afundar,Movimento,izo,descer + água + ação,to sink,Movement,hundirse,沈む
 ozi,voltar de baixo,Movimento,,,to come back from below,Movement,volver de abajo,下から戻る
 izu,cair,Movimento,,,to fall,Movement,caer,落ちる、転ぶ
 oxe,ir da esquerda para a direita,Movimento,,,to go from the left to the right,Movement,ir de la izquierda a la derecha,左から右へ動く
@@ -766,21 +766,21 @@ debe,continente,Cidade,,,continent,City,continente,大陸
 daba,território,Cidade,,,territory,City,territorio,領土
 dubo,ilha,Cidade,,,island,City,isla,島
 dabe,país,Cidade,,,country,City,país,国
-debi,estado,Cidade,,,state,City,estado,州、国家
+dabesu,estado,Cidade,dabe,país + objeto pequeno,state,City,estado,州、国家
 dave,"caminho, estrada, via",Vias e fábricas,,,"way, road, path",Roads and factories,"camino, carretera, vía",道、道のり
 diba,capital,Cidade,,,capital (city),City,capital (ciudad),首都
 diye,hospital,Saúde,,,hospital,Health,hospital,病院
 dobi,cidade,Cidade,,,city,City,ciudad,町、都市
 devi,rua,Vias e fábricas,,,street,Roads and factories,calle,通り、道
 davu,"beco, ruela",Vias e fábricas,,,alley,Roads and factories,callejón,路地
-doba,parque,Cidade,,,park,City,parque,公園
+dobidofa,parque,Cidade,dobi,cidade + floresta,park,City,parque,公園
 dako,"escola, colégio",Ensino,,,school,Schooling,"escuela, colegio",学校
 dibu,bairro,Cidade,,,neighborhood,City,barrio,地区、近所
 dobo,praça,Cidade,,,square (plaza),City,plaza,広場
 dopu,"mercado, feira",Comércio e trabalho,,,"market, fair",Shops and work,"mercado, feria",市場
 demu,hotel,Moradia,,,hotel,Housing,hotel,ホテル
 presidiso,restaurante,Comércio e trabalho,presi,comida + casa,restaurant,Shops and work,restaurante,レストラン
-dibo,vila,Cidade,,,town,City,"villa, pueblo (lugar)",町（小さめの）
+dobisu,vila,Cidade,dobi,cidade + objeto pequeno,town,City,"villa, pueblo (lugar)",町（小さめの）
 duha,"banco, de dinheiro",Casas públicas,,,bank,Public buildings,banco (de dinero),銀行
 depi,loja,Comércio e trabalho,,,"store, shop",Shops and work,tienda,店
 ebruda,campanário,"Encontro, sentidos",ebru,soar + lugar grande,bell tower,Pairs of the senses,campanario,鐘楼
@@ -814,7 +814,7 @@ tilo,vento,Tempo que faz,,,wind,Weather,viento,風
 pogi,fogo,Fogo,,,fire,Fire,fuego,火
 dofa,floresta,Natureza,,,forest,Nature,bosque,森
 dari,natureza,Natureza,,,nature,Nature,naturaleza,自然
-diro,galho,Natureza,,,branch,Nature,rama,枝
+direbohu,galho,Natureza,dire,árvore + braço,branch,Nature,rama,枝
 podu,montanha,Pedra e terra,,,mountain,Stone and earth,montaña,山
 pilo,água,"Água, óleo e gelo",,,water,"Water, oil and ice",agua,水
 peda,lama,Pedra e terra,,,mud,Stone and earth,"barro, lodo",泥
@@ -831,7 +831,7 @@ iradi,oeste,Natureza,ira,"lugar de morrer, do sol",west,Nature,oeste,西
 izedi,norte,Natureza,ize,"lugar de subir, no mapa",north,Nature,norte,北
 izodi,sul,Natureza,izo,"lugar de descer, no mapa",south,Nature,sur,南
 peli,gelo,"Água, óleo e gelo",,,ice,"Water, oil and ice",hielo,氷
-pugo,brasa,Fogo,,,ember,Fire,brasa,炭火、燃えさし
+pogisapo,brasa,Fogo,pogi,fogo + carvão,ember,Fire,brasa,炭火、燃えさし
 poza,fumaça,Ar e fumaça,,,smoke,Air and smoke,humo,煙
 uresu,pingente de gelo,Clima,ure,pequeno objeto do frio,icicle,Climate,carámbano,つらら
 dire,árvore,Natureza,,,tree,Nature,árbol,木
@@ -853,7 +853,7 @@ preludi,gramado,Plantas,prelu,,lawn,Plants,césped,芝生
 prole,"horta, plantação",Plantas,,,vegetable garden,Plants,"huerta, plantación",菜園
 prolipedi,jardim,Plantas,proli,flor + terra,garden,Plants,jardín,庭園
 prelu,grama,Plantas,,,grass,Plants,"pasto (hierba), grama",草
-yeliri,alga,Plantas,yeli,,seaweed,Plants,alga,海藻
+duhedori,alga,Plantas,duhe,mar + folha,seaweed,Plants,alga,海藻
 prola,raiz,Plantas,,,root,Plants,raíz,根
 prulo,semente,Plantas,,,seed,Plants,semilla,種（植物の）
 priledi,estufa,Plantas,prile,lugar das plantas,greenhouse,Plants,invernadero,温室
@@ -862,7 +862,7 @@ pudori,musgo,Plantas,pudo,vida da pedra,moss,Plants,musgo,こけ
 pridi,erva,Plantas,,,herb,Plants,hierba,ハーブ、薬草
 botuprile,"muda, de planta",Plantas,botu,criança + planta,seedling,Plants,"plantín, planta joven",苗
 prada,águia,Animais,,,eagle,Animals,águila,わし
-prade,ganso,Animais,,,goose,Animals,ganso,がちょう
+pilopradosa,ganso,Animais,pilo,água + pássaro + objeto grande,goose,Animals,ganso,がちょう
 piloprado,pato,Animais,pilo,água + pássaro,duck,Animals,pato,あひる、かも
 prado,pássaro,Animais,,,bird,Animals,pájaro,鳥
 protu,inseto,Animais,,,insect,Animals,insecto,昆虫
@@ -879,7 +879,7 @@ prixe,gato,Animais,,,cat,Animals,gato,猫
 pridu,hamster,Animais,,,hamster,Animals,hámster,ハムスター
 beduproda,jacaré,Bichos do mato,bedu,dente + bicho,"alligator, caiman",Wild animals,"caimán, yacaré",わに
 prepu,cobra,Animais,,,snake,Animals,"serpiente, culebra",へび
-prodi,réptil,Animais,,,reptile,Animals,reptil,爬虫類
+prepuki,réptil,Animais,prepu,cobra + classe,reptile,Animals,reptil,爬虫類
 preti,rato,Animais,,,"mouse, rat",Animals,"ratón, rata",ねずみ
 proto,minhoca,Animais,,,"earthworm, worm",Animals,lombriz,みみず
 pruga,baleia,Animais,,,whale,Animals,ballena,くじら
@@ -1039,17 +1039,17 @@ nuso,grupo,Medida,,,group,Measure,grupo,グループ
 neso,"dupla, par",Medida,,,pair,Measure,"pareja, par (de cosas)",ペア、一組
 nusu,indivíduo,Medida,,,individual,Measure,individuo,個人
 dala,"topo, pico",Lugar,,,"top, peak",Place,"cima, cumbre",頂上、てっぺん
-dale,superfície,Lugar,,,surface,Place,superficie,表面
+dalasi,superfície,Lugar,dala,topo + coisa,surface,Place,superficie,表面
 dali,"meio, o meio de algo",Lugar,,,middle,Place,"medio, el medio de algo",中間
-dalo,base,Lugar,,,base,Place,base,土台
+dalusi,base,Lugar,dalu,fundo + coisa,base,Place,base,土台
 dalu,"fundo, o fundo de algo",Lugar,,,bottom,Place,"fondo, el fondo de algo",底
 dula,distância,Lugar,,,distance,Place,distancia,距離
-deli,posição,Lugar,,,position,Place,posición,位置
+dilusi,posição,Lugar,dilu,ponto exato + coisa,position,Place,posición,位置
 delo,vizinhança,Lugar,,,vicinity,Place,"cercanía, alrededores",付近
 dila,ambiente,Lugar,,,"environment, surroundings",Place,ambiente,環境、周囲
-dile,"área, zona",Lugar,,,"area, zone",Place,"área, zona",地域、区域
+dilisa,"área, zona",Lugar,dili,lugar + objeto grande,"area, zone",Place,"área, zona",地域、区域
 dili,"lugar, local",Lugar,,,place,Place,"lugar, sitio",場所
-dilo,canto,Lugar,,,corner,Place,rincón,すみ
+debosu,canto,Lugar,debo,esquina + objeto pequeno,corner,Place,rincón,すみ
 dilu,ponto exato,Lugar,,,exact point,Place,punto exacto,正確な地点
 gava,revolução,Processo,,,revolution,Process,revolución,革命
 gave,desenvolvimento,Processo,,,development,Process,desarrollo,発展
@@ -1338,7 +1338,7 @@ vudu,"parada, de ônibus",Viagem,,,stop (bus stop),Travel,parada (de autobús),�
 vota,motor,Mecânica,,,engine,Mechanics,motor,エンジン
 vadevile,mala,Bolsas e bandeiras,vade,viagem + bolsa,suitcase,Bags,maleta,スーツケース
 xivo,roda,Rodagem,,,wheel,Wheels and transmission,rueda,車輪、タイヤのホイール
-xuvo,pneu,Rodagem,,,tire,Wheels and transmission,"neumático, llanta",タイヤ
+pemaxivo,pneu,Rodagem,pema,borracha + roda,tire,Wheels and transmission,"neumático, llanta",タイヤ
 vadevi,viajar,Viagem,vade,ação da viagem,to travel,Travel,viajar,旅行する
 vasa,baú,Objetos,,,"chest, trunk",Objects,"baúl, cofre",トランク、大箱
 vusa,balde,Objetos,,,bucket,Objects,"balde, cubeta",バケツ
@@ -1859,7 +1859,7 @@ moba ira,xeque-mate,Expressão,,o rei morre,checkmate,Expressions,jaque mate,チ
 disosi,"móvel, mobília",Casa,diso,objeto de casa,piece of furniture,House,"mueble, mobiliario",家具
 moba nimi,"roque, no xadrez",Expressão,,troca do rei,castling (chess),Expressions,enroque,キャスリング
 preluso,palha,Plantas,prelu,objeto de grama,straw,Plants,paja,わら
-xovu,engrenagem,Rodagem,,,gear (cogwheel),Wheels and transmission,engranaje,歯車
+beduxivo,engrenagem,Rodagem,bedu,dente + roda,gear (cogwheel),Wheels and transmission,engranaje,歯車
 desipaso,dobradiça,Casa,desi,porta + metal,hinge,House,bisagra,ちょうつがい
 vavodu,caixa de ferramentas,Ferramentas,vavo,pequeno lugar de ferramenta,toolbox,Tools,caja de herramientas,道具箱
 adibi dumo,quarto de visitas,Expressão,,quarto de visita,guest room,Expressions,cuarto de huéspedes,客間
@@ -2039,14 +2039,14 @@ tili,trovão,Tempo que faz,,,thunder,Weather,trueno,雷鳴
 zudu,buraco negro,Céu,,,black hole,Sky,agujero negro,ブラックホール
 yadi,"morro, colina",Relevo,,,hill,Relief,"cerro, colina",丘
 yadu,"ladeira, encosta",Relevo,,,slope,Relief,"ladera, pendiente",坂、斜面
-yoda,cânion,Relevo,,,canyon,Relief,cañón (valle profundo),峡谷
+deruyudo,cânion,Relevo,deru,rio + buraco,canyon,Relief,cañón (valle profundo),峡谷
 yidi,vale,Relevo,,,valley,Relief,valle,谷
-yodu,"barranco, penhasco",Relevo,,,"cliff, ravine",Relief,"barranco, acantilado",がけ
+podudipo,"barranco, penhasco",Relevo,podu,montanha + muro,"cliff, ravine",Relief,"barranco, acantilado",がけ
 yida,planície,Relevo,,,plain,Relief,llanura,平野
 yide,deserto,Relevo,,,desert,Relief,desierto,砂漠
 yodi,"campo, prado",Relevo,,,"field, meadow",Relief,"campo, prado",野原
 yule,"onda, do mar",Água e costa,,,wave (of the sea),Water and coast,ola,波（海の）
-duro,riacho,Águas,,,stream,Waters,arroyo,小川
+derusu,riacho,Águas,deru,rio + objeto pequeno,stream,Waters,arroyo,小川
 yuli,"costa, margem",Água e costa,,,"coast, shore",Water and coast,"costa, orilla (del mar)",海岸
 yolu,praia,Água e costa,,,beach,Water and coast,playa,浜辺
 puyo,areia,Pedra e terra,,,sand,Stone and earth,arena,砂
@@ -2057,17 +2057,17 @@ yudu,abismo,Relevo,,,abyss,Relief,abismo,深い淵
 prata,libélula,Insetos,,,dragonfly,Insects,libélula,とんぼ
 pruto,borboleta,Insetos,,,butterfly,Insects,mariposa,ちょう
 preta,abelha,Insetos,,,bee,Insects,abeja,みつばち
-prato,vespa,Insetos,,,wasp,Insects,avispa,すずめばち
+vagopreta,vespa,Insetos,vago,arma + abelha,wasp,Insects,avispa,すずめばち
 pratu,mosquito,Insetos,,,mosquito,Insects,mosquito,蚊
 priti,gafanhoto,Insetos,,,grasshopper,Insects,saltamontes,ばった
 prete,besouro,Insetos,,,beetle,Insects,escarabajo,甲虫
 prati,formiga,Insetos,,,ant,Insects,hormiga,あり
 preto,grilo,Insetos,,,cricket,Insects,grillo,こおろぎ
-pretu,pulga,Insetos,,,flea,Insects,pulga,のみ（虫）
+prazoprotu,pulga,Insetos,prazo,cachorro + inseto,flea,Insects,pulga,のみ（虫）
 praga,coruja,Bichos do mato,,,owl,Wild animals,"búho, lechuza",ふくろう
-prage,"falcão, gavião",Bichos do mato,,,"falcon, hawk",Wild animals,"halcón, gavilán",はやぶさ、たか
+xevaprado,"falcão, gavião",Bichos do mato,xeva,flecha + pássaro,"falcon, hawk",Wild animals,"halcón, gavilán",はやぶさ、たか
 pragi,pombo,Bichos do mato,,,"pigeon, dove",Wild animals,paloma,はと
-prago,papagaio,Bichos do mato,,,parrot,Wild animals,loro,おうむ
+hukoprado,papagaio,Bichos do mato,huko,voz + pássaro,parrot,Wild animals,loro,おうむ
 etori,morcego,Bichos do mato,eto,,bat (animal),Wild animals,murciélago,こうもり
 priga,elefante,Bichos do mato,,,elephant,Wild animals,elefante,象
 prige,urso,Bichos do mato,,,bear,Wild animals,oso,熊
@@ -2076,16 +2076,16 @@ prege,tigre,Bichos do mato,,,tiger,Wild animals,tigre,虎
 progu,macaco,Bichos do mato,,,monkey,Wild animals,mono,猿
 prigu,girafa,Bichos do mato,,,giraffe,Wild animals,jirafa,きりん
 prigi,veado,Bichos do mato,,,deer,Wild animals,"venado, ciervo",鹿
-pregu,raposa,Bichos do mato,,,fox,Wild animals,zorro,きつね
-prigo,coelho,Bichos do mato,,,rabbit,Wild animals,conejo,うさぎ
-prute,esquilo,Bichos do mato,,,squirrel,Wild animals,ardilla,りす
+heriprazo,raposa,Bichos do mato,heri,segredo + cachorro,fox,Wild animals,zorro,きつね
+pruti,coelho,Bichos do mato,,,rabbit,Wild animals,conejo,うさぎ
+direpreti,esquilo,Bichos do mato,dire,árvore + rato,squirrel,Wild animals,ardilla,りす
 tenira,dinossauro,Bichos do mato,teni,,dinosaur,Wild animals,dinosaurio,恐竜
 prodo,tartaruga,Bichos do mato,,,turtle,Wild animals,tortuga,かめ
-produ,lagarto,Bichos do mato,,,lizard,Wild animals,lagarto,とかげ
-prota,sapo,Bichos do mato,,,"frog, toad",Wild animals,"sapo, rana",かえる
+yideprepu,lagarto,Bichos do mato,yide,deserto + cobra,lizard,Wild animals,lagarto,とかげ
+duxoproda,sapo,Bichos do mato,duxo,lago + animal,"frog, toad",Wild animals,"sapo, rana",かえる
 prite,aranha,Bichos do mato,,,spider,Wild animals,araña,くも
 pruda,tubarão,Bichos do mato,,,shark,Wild animals,tiburón,さめ
-pruge,golfinho,Bichos do mato,,,dolphin,Wild animals,delfín,いるか
+duheprazo,golfinho,Bichos do mato,duhe,mar + cachorro,dolphin,Wild animals,delfín,いるか
 prugi,foca,Bichos do mato,,,seal (animal),Wild animals,foca,あざらし
 progo,pinguim,Bichos do mato,,,penguin,Wild animals,pingüino,ペンギン
 prugu,camarão,Bichos do mato,,,shrimp,Wild animals,camarón,えび
@@ -2210,9 +2210,9 @@ ubriri,canela,"Encontro, sentidos",ubri,vida de adoçar,cinnamon,Pairs of the se
 dazu,gaveta,"Encontro, pares",,,drawer,Pairs of actions,cajón,引き出し
 pudo proxavosi,pia de pedra,Expressão,,tigela de pedra,stone sink,Expressions,pileta de piedra,石の流し台、石の水盤
 gi blu,"estar louco, louca",Expressão,,estar fora de si,to be crazy,Expressions,"estar loco, estar loca",正気を失っている
-dola,"frente, a parte da frente",Lugar,,,front,Place,"frente, la parte delantera",正面、表
+befidela,"frente, a parte da frente",Lugar,befi,rosto + lado,front,Place,"frente, la parte delantera",正面、表
 dela,lado,Lugar,,,side,Place,lado,側面
-dolu,"verso, a parte de trás",Lugar,,,back (reverse side),Place,"reverso, la parte de atrás",裏
+bafodela,"verso, a parte de trás",Lugar,bafo,costas + lado,back (reverse side),Place,"reverso, la parte de atrás",裏
 laxuvi,apostar,Ações de disputa,laxu,aposta + ação,to bet,Actions of contest,apostar,賭ける
 vimokapovi,planejar,Trabalho,vimo,trabalho + mapa + ação,to plan,Work,"planear, planificar",計画する、企画する
 govavi,bater,"Ação e relação, ritmo",gova,ação de impacto,"to beat, to hit","Action and relation, rhythm","golpear, pegar",打つ、ぶつかる
@@ -2264,7 +2264,7 @@ upe vebu,descalço,Expressão,,despido de sapato,barefoot,Expressions,descalzo,�
 busoso,"aplaudir, aplauso, bater palmas",Ações,buso,"mãos, e mãos","to applaud, applause, to clap",Actions,"aplaudir, aplauso",拍手する、拍手
 posu priko,dourado,Expressão,,cor de ouro,golden,Expressions,dorado,金色の
 prita,cigarra,Insetos,,,cicada,Insects,cigarra,せみ
-prito,mosca,Insetos,,,fly,Insects,mosca,はえ
+petuprotu,mosca,Insetos,petu,lixo + inseto,fly,Insects,mosca,はえ
 utifavi,apodrecer,Natureza,utifa,ação de velho,to rot,Nature,pudrirse,腐る
 eruru,ferver,Repetição,eru,"esquentar, e esquentar",to boil,Repetition,hervir,沸騰する
 veso,chaleira,Objetos,,,kettle,Objects,"pava, hervidor",やかん
@@ -2274,7 +2274,7 @@ geruvu,cantarolar,Som e música,geru,pequena ação de canção,to hum,Sound and
 beho,gemer,Ações do corpo,,,to moan,Actions of the body,gemir,うめく
 bizu,mergulhar,Movimento,,,to dive,Movement,"bucear, zambullirse",潜る
 bizi,nadar,Movimento,,,to swim,Movement,nadar,泳ぐ
-bize,boiar,Movimento,,,to float on water,Movement,flotar en el agua,水に浮く
+pilobivo,boiar,Movimento,pilo,água + deitar-se,to float on water,Movement,flotar en el agua,水に浮く
 vubi,"chinelo, sandália",Roupa,,,"slipper, sandal, flip-flop",Clothes,"sandalia, chancleta",サンダル、スリッパ
 gubevebu,"tênis, o calçado",Roupa,gube,esporte + sapato,sneaker,Clothes,"zapatilla deportiva, tenis (calzado)",スニーカー
 pogivi,queimar,Natureza,pogi,ação de fogo,to burn,Nature,quemar,燃やす、焼ける
@@ -2546,7 +2546,7 @@ dimi,cômodo,Moradia,,,"chamber, any room (of a house)",Housing,ambiente (de la 
 dime,banheiro,Moradia,,,bathroom,Housing,baño (cuarto de baño),浴室、トイレ
 dava,rodovia,Vias e fábricas,,,highway,Roads and factories,"autopista, carretera",高速道路
 dobidave,avenida,Vias e fábricas,dobi,cidade + caminho,avenue,Roads and factories,avenida,大通り
-dive,atalho,Vias e fábricas,,,shortcut,Roads and factories,atajo,近道
+davesu,atalho,Vias e fábricas,dave,caminho + objeto pequeno,shortcut,Roads and factories,atajo,近道
 vikodupe,usina,Comércio e trabalho,viko,eletricidade + fábrica,power plant,Shops and work,central eléctrica,発電所
 dupe,fábrica,Comércio e trabalho,,,factory,Shops and work,fábrica,工場
 dapi,local de trabalho,Comércio e trabalho,,,workplace,Shops and work,lugar de trabajo,職場
@@ -2554,7 +2554,7 @@ depo,oficina,Comércio e trabalho,,,workshop,Shops and work,taller,作業場
 dapusi,banca,Comércio e trabalho,dapu,quiosque simples,"stand, stall",Shops and work,puesto de venta,屋台
 diva,acesso,Vias e fábricas,,,access,Roads and factories,acceso,入口、アクセス
 divi,travessia,Vias e fábricas,,,crossing,Roads and factories,travesía,交差点
-divo,desvio,Vias e fábricas,,,detour,Roads and factories,desvío,回り道
+deladave,desvio,Vias e fábricas,dela,lado + caminho,detour,Roads and factories,desvío,回り道
 divu,bloqueio,Vias e fábricas,,,blockage,Roads and factories,bloqueo,通行止め
 daga,estádio,Lugares de esporte,,,stadium,Sports venues,estadio,スタジアム
 dege,ginásio,Lugares de esporte,,,gymnasium,Sports venues,gimnasio,体育館
@@ -2583,10 +2583,10 @@ leki,aspecto,Contexto,,,aspect,Context,aspecto,側面（物事の）
 leko,foco,Contexto,,,focus,Context,foco,焦点
 xava,progresso,Deslocamento,,,progress,Displacement,progreso,前進、進歩
 xavi,deslocamento,Deslocamento,,,displacement,Displacement,desplazamiento,移動
-xavo,retorno,Deslocamento,,,return,Displacement,"retorno, regreso",戻り、復帰
+eyivade,retorno,Deslocamento,eyi,voltar + viagem,return,Displacement,"retorno, regreso",戻り、復帰
 xavu,retirada,Deslocamento,,,withdrawal,Displacement,retirada,後退、撤退
 xeve,rumo,Deslocamento,,,"course, heading",Displacement,rumbo,進路、針路
-xevi,"direção, para onde se vai",Deslocamento,,,direction,Displacement,dirección (hacia donde se va),方向
+xevadave,"direção, para onde se vai",Deslocamento,xeva,flecha + caminho,direction,Displacement,dirección (hacia donde se va),方向
 xiva,"tráfego, trânsito",Deslocamento,,,traffic,Displacement,"tráfico, tránsito",交通、通行
 xivi,transporte,Deslocamento,,,transportation,Displacement,transporte,運送、交通手段
 xivu,carona,Deslocamento,,,"ride, lift",Displacement,"aventón, llevar a alguien en auto",車に乗せること、相乗り
@@ -2644,10 +2644,10 @@ prive,raça,Existência,,,"breed, race",Existence,raza,品種
 privi,criatura,Existência,,,creature,Existence,criatura,生き物
 privo,célula,Existência,,,cell (biology),Existence,célula,細胞
 privu,gene,Existência,,,gene,Existence,gen,遺伝子
-deya,resgate,Desastres,,,rescue,Disasters,rescate,救助
+deyesa,resgate,Desastres,deye,socorro + objeto grande,rescue,Disasters,rescate,救助
 deye,socorro,Desastres,,,"aid, first aid",Disasters,"socorro, auxilio",手当て、救援
-deyi,emergência,Desastres,,,emergency,Disasters,emergencia,緊急事態
-deyu,desastre,Desastres,,,disaster,Disasters,desastre,災害
+deyeti,emergência,Desastres,deye,socorro + momento,emergency,Disasters,emergencia,緊急事態
+deyosa,desastre,Desastres,deyo,acidente + objeto grande,disaster,Disasters,desastre,災害
 prama,mel,Guloseimas e vícios,,,honey,Treats and vices,miel,はちみつ
 poko,chocolate,Guloseimas e vícios,,,chocolate,Treats and vices,chocolate,チョコレート
 prami,guloseima,Guloseimas e vícios,,,"treat, delicacy",Treats and vices,golosina,お菓子、ごちそう
@@ -2768,7 +2768,7 @@ hinavi,avaliar,Declarações,hina,avaliação + ação,to evaluate,Statements,ev
 hunuvi,insultar,Declarações,hunu,insulto + ação,to insult,Statements,insultar,侮辱する、ののしる
 siluvi,misturar,Composição,silu,mistura + ação,to mix,Composition,mezclar,混ぜる
 nikivi,calcular,Números,niki,,to calculate,Numbers,calcular,計算する
-deyavi,resgatar,Desastres,deya,ação de resgate,to rescue,Disasters,rescatar,救助する
+deyesavi,resgatar,Desastres,deye,socorro + objeto grande + ação,to rescue,Disasters,rescatar,救助する
 vogavi,explodir,Militar,voga,bomba + ação,to explode,Military,explotar,爆発する
 vegevi,"atirar, com arma",Militar,vege,,to shoot,Military,disparar,撃つ、発砲する
 novevi,doar,Finanças,nove,,to donate,Finance,donar,寄付する
@@ -2862,29 +2862,29 @@ suga,molécula,Estados da matéria,,,molecule,States of matter,molécula,分子
 sugasu,átomo,Estados da matéria,suga,molécula + objeto pequeno,atom,States of matter,átomo,原子
 sugi,partícula,Estados da matéria,,,particle,States of matter,partícula,粒子
 vaza,nave espacial,Transporte especial,,,spaceship,Special transport,nave espacial,宇宙船
-vaze,helicóptero,Transporte especial,,,helicopter,Special transport,helicóptero,ヘリコプター
+xivoveda,helicóptero,Transporte especial,xivo,roda + avião,helicopter,Special transport,helicóptero,ヘリコプター
 vazi,aeronave,Transporte especial,,,aircraft,Special transport,aeronave,航空機
-vazo,paraquedas,Transporte especial,,,parachute,Special transport,paracaídas,パラシュート
+puzevubo,paraquedas,Transporte especial,puze,ar + chapéu,parachute,Special transport,paracaídas,パラシュート
 vode,submarino,Viagem,,,submarine,Travel,submarino,潜水艦
-veza,ambulância,Transporte especial,,,ambulance,Special transport,ambulancia,救急車
+berivido,ambulância,Transporte especial,beri,médico + carro,ambulance,Special transport,ambulancia,救急車
 veze,viatura,Transporte especial,,,patrol car,Special transport,"patrullero, coche patrulla",パトカー
-vezi,táxi,Transporte especial,,,taxi,Special transport,taxi,タクシー
+namevido,táxi,Transporte especial,name,dinheiro + carro,taxi,Special transport,taxi,タクシー
 vezo,trator,Transporte especial,,,tractor,Special transport,tractor,トラクター
-vezu,reboque,Transporte especial,,,"trailer, tow truck",Special transport,remolque,トレーラー、レッカー車
+velavido,reboque,Transporte especial,vela,corda + carro,"trailer, tow truck",Special transport,remolque,トレーラー、レッカー車
 yala,península,Água e costa,,,peninsula,Water and coast,península,半島
-yale,baía,Água e costa,,,bay,Water and coast,bahía,湾
+vodidumo,baía,Água e costa,vodi,barco + quarto,bay,Water and coast,bahía,湾
 yali,litoral,Água e costa,,,seaside,Water and coast,litoral,海辺、沿岸
-yalo,golfo,Água e costa,,,gulf,Water and coast,golfo,入り江、大きな湾
+yalisa,golfo,Água e costa,yali,litoral + objeto grande,gulf,Water and coast,golfo,入り江、大きな湾
 yalu,estreito de mar,Água e costa,,,strait,Water and coast,estrecho (de mar),海峡
-yela,cachoeira,Água e costa,,,waterfall,Water and coast,cascada,滝
+izupilo,cachoeira,Água e costa,izu,cair + água,waterfall,Water and coast,cascada,滝
 yele,correnteza,Água e costa,,,current (of water),Water and coast,corriente (de agua),水の流れ
-yeli,maré,Água e costa,,,tide,Water and coast,marea,潮、潮の満ち引き
+daroyule,maré,Água e costa,daro,lua + onda,tide,Water and coast,marea,潮、潮の満ち引き
 yelo,lagoa,Água e costa,,,lagoon,Water and coast,laguna,潟
-yelu,pântano,Água e costa,,,swamp,Water and coast,pantano,沼
+pedaduxo,pântano,Água e costa,peda,lama + lago,swamp,Water and coast,pantano,沼
 daya,terremoto,Desastres,,,earthquake,Disasters,terremoto,地震
-daye,incêndio,Desastres,,,fire (blaze),Disasters,incendio,火事
+disopogi,incêndio,Desastres,diso,casa + fogo,fire (blaze),Disasters,incendio,火事
 dayi,desastre natural,Desastres,,,natural disaster,Disasters,desastre natural,自然災害
-dayo,enchente,Desastres,,,flood,Disasters,inundación,洪水
+devideru,enchente,Desastres,devi,rua + rio,flood,Disasters,inundación,洪水
 dayu,deslizamento,Desastres,,,landslide,Disasters,deslizamiento de tierra,土砂崩れ
 baka,pandemia,Medicina,,,pandemic,Medicine,pandemia,パンデミック、世界的流行
 dabebeha,epidemia,Medicina,dabe,país + doença,epidemic,Medicine,epidemia,流行病
@@ -3056,16 +3056,16 @@ sase,linha,Geometria,,,line,Geometry,línea,線
 sipesase,curva,Geometria,sipe,círculo + linha,curve,Geometry,curva,曲線
 sodisase,ângulo,Geometria,sodi,ponta + linha,angle,Geometry,ángulo,角、角度
 sodi,ponta,Estrutura,,,"tip, end",Structure,punta,先、端
-sade,camada,Estrutura,,,layer,Structure,capa,層
+sada,camada,Estrutura,,,layer,Structure,capa,層
 sadi,eixo,Estrutura,,,axis,Structure,eje,軸
-sado,lateral,Estrutura,,,side (lateral),Structure,lateral,側面、横
+delasi,lateral,Estrutura,dela,lado + coisa,side (lateral),Structure,lateral,側面、横
 sadu,alicerce,Estrutura,,,foundation (of a building),Structure,cimiento,基礎（建物の）
-seda,muralha,Estrutura,,,"rampart, city wall",Structure,muralla,城壁
+diposa,muralha,Estrutura,dipo,muro + objeto grande,"rampart, city wall",Structure,muralla,城壁
 sede,barragem,Estrutura,,,dam,Structure,"represa, dique",ダム、堤防
-sedi,barreira,Estrutura,,,barrier,Structure,barrera,障害物、仕切り
+davedipo,barreira,Estrutura,dave,caminho + muro,barrier,Structure,barrera,障害物、仕切り
 sedo,cerca,Estrutura,,,fence,Structure,"cerca, valla",柵、フェンス
 duba,quarteirão,Cidade,,,block (of a city),City,"cuadra, manzana (de casas)",区画（街区）
-dube,terreno,Cidade,,,plot of land,City,terreno,土地、敷地
+pedisu,terreno,Cidade,pedi,terra + objeto pequeno,plot of land,City,terreno,土地、敷地
 dubi,quintal,Cidade,,,backyard,City,patio trasero,庭
 debo,esquina,Cidade,,,corner (street),City,esquina,角（通りの）
 dubu,vaga,Cidade,,,parking space,City,lugar de estacionamiento,駐車場所
@@ -3107,11 +3107,11 @@ prepe,boi,Terra e criação,,,ox,Land and livestock,buey,去勢牛
 predunuso,gado,Terra e criação,predu,vaca + grupo,cattle,Land and livestock,ganado,牛の群れ
 prepo,bezerro,Terra e criação,,,calf,Land and livestock,ternero,子牛
 pripi,safra,Terra e criação,,,"crop, harvest yield",Land and livestock,zafra,収穫量、作物
-tera,biodiversidade,Mundo vivo,,,biodiversity,Living world,biodiversidad,生物多様性
+birodeba,biodiversidade,Mundo vivo,biro,vida + mundo,biodiversity,Living world,biodiversidad,生物多様性
 tere,ecossistema,Mundo vivo,,,ecosystem,Living world,ecosistema,生態系
-teri,meio ambiente,Mundo vivo,,,natural environment,Living world,medio ambiente,自然環境
+birodiso,meio ambiente,Mundo vivo,biro,vida + casa,natural environment,Living world,medio ambiente,自然環境
 tero,poluição,Mundo vivo,,,pollution,Living world,contaminación,汚染、公害
-teru,desmatamento,Mundo vivo,,,deforestation,Living world,deforestación,森林破壊
+usodire,desmatamento,Mundo vivo,uso,cortar + árvore,deforestation,Living world,deforestación,森林破壊
 prafa,farinha,Ingredientes,,,flour,Ingredients,harina,小麦粉、粉
 prafi,ingrediente,Ingredientes,,,ingredient,Ingredients,ingrediente,材料（料理の）
 puki,tempero,Ingredientes,,,"seasoning, spice",Ingredients,condimento,調味料、香辛料
@@ -4028,7 +4028,7 @@ vogapaso,urânio,Gases e metais,voga,bomba + metal,uranium,Gases and metals,uran
 pruva,reino biológico,Mundo vivo,,,kingdom (biology),Living world,reino biológico,界（生物の分類）
 prehe,família biológica,Mundo vivo,,,family (biology),Living world,familia biológica,科（生物の分類）
 pruvi,taxonomia,Mundo vivo,,,taxonomy,Living world,taxonomía,生物の分類
-pruvo,gênero biológico,Mundo vivo,,,genus,Living world,género biológico,属（生物の分類）
+prehesu,gênero biológico,Mundo vivo,prehe,família biológica + objeto pequeno,genus,Living world,género biológico,属（生物の分類）
 pruvu,subespécie,Mundo vivo,,,subspecies,Living world,subespecie,亜種
 prova,seleção natural,Existência,,,natural selection,Existence,selección natural,自然選択
 prove,adaptação,Existência,,,adaptation,Existence,adaptación,適応
@@ -4080,12 +4080,12 @@ yere,cromossomo,Dentro da célula,,,chromosome,Inside the cell,cromosoma,染色�
 biyaki,mamífero,Mundo vivo,biya,,mammal,Living world,mamífero,哺乳類
 pradoki,ave,Mundo vivo,prado,,bird (class),Living world,ave,鳥類
 bugeki,vertebrado,Mundo vivo,buge,,vertebrate,Living world,vertebrado,脊椎動物
-protaki,anfíbio,Mundo vivo,prota,,amphibian,Living world,anfibio,両生類
+duxoprodaki,anfíbio,Mundo vivo,duxo,lago + animal + classe,amphibian,Living world,anfibio,両生類
 pe bugeki,invertebrado,Mundo vivo,,,invertebrate,Living world,invertebrado,無脊椎動物
 tara,predador,Mundo vivo,,,predator,Living world,depredador,捕食者
-tare,onívoro,Mundo vivo,,,omnivore,Living world,omnívoro,雑食動物
+presibase,onívoro,Mundo vivo,presi,comida + boca,omnivore,Living world,omnívoro,雑食動物
 tari,cadeia alimentar,Mundo vivo,,,food chain,Living world,cadena alimentaria,食物連鎖
-taro,herbívoro,Mundo vivo,,,herbivore,Living world,herbívoro,草食動物
+prelubase,herbívoro,Mundo vivo,prelu,grama + boca,herbivore,Living world,herbívoro,草食動物
 taru,decompositor,Mundo vivo,,,decomposer,Living world,descomponedor,分解者
 sibavi,refletir a luz,Teorias da física,siba,,to reflect light,Theories of physics,reflejar la luz,光を反射する
 sopovi,oxidar,Substâncias,sopo,,to oxidize,Substances,oxidar,酸化する
@@ -4599,9 +4599,9 @@ vatu,porta-malas,Partes do carro,,,trunk (of a car),Car parts,"maletero, cajuela
 vidozare,farol,Partes do carro,vido,carro + luz,headlight,Car parts,faro,ヘッドライト
 vete,pisca-pisca,Partes do carro,,,turn signal,Car parts,"luz direccional, intermitente",ウインカー
 vidosuko,painel do carro,Partes do carro,vido,carro + tela,dashboard,Car parts,tablero del auto,ダッシュボード
-xova,polia,Rodagem,,,pulley,Wheels and transmission,polea,滑車
+velaxivo,polia,Rodagem,vela,corda + roda,pulley,Wheels and transmission,polea,滑車
 xove,correia,Rodagem,,,belt (of a machine),Wheels and transmission,correa,伝動ベルト
-xovi,transmissão,Rodagem,,,drivetrain,Wheels and transmission,transmisión (mecánica),動力伝達装置
+votaxivo,transmissão,Rodagem,vota,motor + roda,drivetrain,Wheels and transmission,transmisión (mecánica),動力伝達装置
 xovo,rolamento,Rodagem,,,bearing,Wheels and transmission,rodamiento,軸受け
 xuva,mola,Rodagem,,,spring (coil),Wheels and transmission,resorte,ばね
 xuvi,suspensão do carro,Rodagem,,,car suspension,Wheels and transmission,suspensión del auto,サスペンション（車の）
@@ -4788,7 +4788,7 @@ varu,regador,Ferramentas,,,watering can,Tools,regadera (de jardín),じょうろ
 pripuvi,semear,Terra e criação,pripu,,to sow,Land and livestock,sembrar,種をまく
 varuvi,"regar, irrigar",Ferramentas,varu,ação do regador,"to water, to irrigate",Tools,"regar, irrigar",水をやる
 ganuvi,adubar,Terra e criação,ganu,,to fertilize,Land and livestock,abonar la tierra,肥料をやる
-dirovi,podar,Natureza,diro,,to prune,Nature,podar,剪定する
+direbohuvi,podar,Natureza,dire,árvore + braço + ação,to prune,Nature,podar,剪定する
 preluvi,capinar,Plantas,prelu,,to weed,Plants,desmalezar,草取りをする
 prolivi,florescer,Plantas,proli,,to bloom,Plants,florecer,花が咲く
 prelovi,murchar,Plantas,prolisi,,to wither,Plants,marchitarse,しおれる
@@ -4810,7 +4810,7 @@ preluri,capim,Plantas,prelu,vida de grama,tall grass,Plants,hierba alta,草む�
 prelusi,feno,Plantas,prelu,objeto de grama,hay,Plants,heno,干し草
 puhidi,"vinhedo, parreiral",No campo,puhi,uva + lugar,vineyard,In the country,viñedo,ぶどう園
 pretasi,colmeia,Insetos,preta,objeto de abelha,beehive,Insects,colmena,はちの巣（箱）
-prela,girassol,Natureza,,,sunflower,Nature,girasol,ひまわり
+dureproli,girassol,Natureza,dure,sol + flor,sunflower,Nature,girasol,ひまわり
 prilu,margarida,Cores,,,daisy,Colors,margarita,ひな菊、デイジー
 pralora,cacto,Plantas,pralo,grande vida de espinho,cactus,Plants,cactus,サボテン
 prusevi,ordenhar,Comida,pruse,ação de leite,to milk,Food,ordeñar,乳をしぼる
@@ -4924,7 +4924,7 @@ prodadi,zoológico,Animais,proda,lugar de animal,zoo,Animals,zoológico,動物�
 namesi,cofre,Comércio,name,objeto de dinheiro,safe,Commerce,caja fuerte,金庫
 atrikopidu,urna,Governo,atri,escolher + papel + lugar pequeno,ballot box,Government,urna,投票箱
 urdadi,ruína,"Encontro, pares",urda,destruir + lugar,ruin,Pairs of actions,ruina,廃墟、遺跡
-xevihi,bússola,Deslocamento,xevi,som ou saber de direção,compass,Displacement,brújula,方位磁針、コンパス
+xevatate,bússola,Deslocamento,xeva,flecha + relógio,compass,Displacement,brújula,方位磁針、コンパス
 viyu,lente,Corpo,,,lens,Body,lente,レンズ
 befidi,fachada,Casa,befi,lugar de rosto,facade,House,fachada,建物の正面
 dobidu,periferia,Cidade,dobi,pequeno lugar de cidade,outskirts,City,periferia,郊外
@@ -5048,24 +5048,24 @@ so ye,impedimento no futebol,Expressão,,além da frente,offside (soccer),Expres
 ehuvu,vaiar,"Ação e relação, certeza e fala",ehu,pequena ação de gritar,to boo,"Action and relation, certainty and speech",abuchear,ブーイングする
 baziva,saque,Esporte,bazi,grande ação de lançar,withdrawal (of money),Sport,retiro (de dinero),出金、引き出し
 tala,tornado,Tempo que faz,,,tornado,Weather,tornado,竜巻
-talo,redemoinho,Tempo que faz,,,whirlwind,Weather,remolino,つむじ風
-tela,temporal,Tempo que faz,,,"storm with rain, thunderstorm",Weather,temporal (tormenta),大雨
+tilovulo,redemoinho,Tempo que faz,tilo,vento + anel,whirlwind,Weather,remolino,つむじ風
+telusa,temporal,Tempo que faz,telu,chuva + objeto grande,"storm with rain, thunderstorm",Weather,temporal (tormenta),大雨
 teluru,"garoa, chuvisco",Clima,telu,chuva + medida mínima,drizzle,Climate,llovizna,霧雨
 peligeba,granizo,"Água, óleo e gelo",peli,gelo + bola,hail,"Water, oil and ice",granizo,ひょう、あられ
 yila,represa,Água e costa,,,dam reservoir,Water and coast,embalse,貯水池
-yile,açude,Água e costa,,,pond (dammed),Water and coast,estanque,ため池
-yilo,mangue,Água e costa,,,mangrove,Water and coast,manglar,マングローブ
-yola,foz,Água e costa,,,river mouth,Water and coast,desembocadura,河口
-yoli,curso do rio,Água e costa,,,course of a river,Water and coast,curso del río,川の流れ、流路
+yilasu,açude,Água e costa,yila,represa + objeto pequeno,pond (dammed),Water and coast,estanque,ため池
+pedadofa,mangue,Água e costa,peda,lama + floresta,mangrove,Water and coast,manglar,マングローブ
+derubase,foz,Água e costa,deru,rio + boca,river mouth,Water and coast,desembocadura,河口
+derudave,curso do rio,Água e costa,deru,rio + caminho,course of a river,Water and coast,curso del río,川の流れ、流路
 yolo,córrego,Água e costa,,,"brook, creek",Water and coast,arroyo pequeño,小さな沢
 pala,geleira,"Água, óleo e gelo",,,glacier,"Water, oil and ice",glaciar,氷河
 pelipodu,iceberg,"Água, óleo e gelo",peli,gelo + montanha,iceberg,"Water, oil and ice",iceberg,氷山
 yana,savana,Paisagem,,,savanna,Landscape,sabana,サバンナ
-yane,pampa,Paisagem,,,pampas,Landscape,pampa,パンパ（草原）
-yano,estepe,Paisagem,,,steppe,Landscape,estepa,ステップ（草原）
+preluyodi,pampa,Paisagem,prelu,grama + campo,pampas,Landscape,pampa,パンパ（草原）
+tiloyodi,estepe,Paisagem,tilo,vento + campo,steppe,Landscape,estepa,ステップ（草原）
 yanu,tundra,Paisagem,,,tundra,Landscape,tundra,ツンドラ
-yade,planalto,Relevo,,,plateau,Relief,meseta,高原
-yido,oásis,Relevo,,,oasis,Relief,oasis,オアシス
+podudoya,planalto,Relevo,podu,montanha + mesa,plateau,Relief,meseta,高原
+yideduxo,oásis,Relevo,yide,deserto + lago,oasis,Relief,oasis,オアシス
 praduto,galo,Animais,pradu,,rooster,Animals,gallo,おんどり
 pruveta,égua,Animais,pruve,fêmea de cavalo,mare,Animals,yegua,雌馬
 pregito,carneiro,Animais,pregi,macho de ovelha,ram,Animals,carnero,雄羊
@@ -5089,7 +5089,7 @@ bevare,gaivota,Bichos do mato,beva,vida de voar,seagull,Wild animals,gaviota,か
 prikori,arara,Bichos do mato,priko,vida de cor,macaw,Wild animals,guacamayo,こんごういんこ
 oribori,urubu,Bichos do mato,oribo,morto + vida,vulture,Wild animals,buitre,はげわし
 pragu,pardal,Bichos do mato,,,sparrow,Wild animals,gorrión,すずめ
-yanera,avestruz,Bichos do mato,yane,grande vida de pampa,ostrich,Wild animals,avestruz,だちょう
+bovaprado,avestruz,Bichos do mato,bova,correr + pássaro,ostrich,Wild animals,avestruz,だちょう
 paberu,cupim,Insetos,pabe,pequena vida de madeira,termite,Insects,termita,白あり
 prote,barata,Insetos,,,cockroach,Insects,cucaracha,ゴキブリ
 separi,escorpião,Insetos,sepa,,scorpion,Insects,"escorpión, alacrán",さそり
@@ -5102,7 +5102,7 @@ duhere,lagosta,Bichos do mato,duhe,vida de mar,lobster,Wild animals,langosta (de
 duhehi,concha do mar,Natureza,duhe,som ou saber de mar,seashell,Nature,concha de mar,貝がら
 duheru,estrela-do-mar,Bichos do mato,duhe,pequena vida de mar,starfish,Wild animals,estrella de mar,ひとで
 duheri,água-viva,Bichos do mato,duhe,vida de mar,jellyfish,Wild animals,medusa,くらげ
-prudo,salmão,Cores,,,salmon,Colors,salmón,さけ、サーモン
+prudepriko,salmão,Cores,prude,peixe + cor,salmon,Colors,salmón,さけ、サーモン
 prudu,sardinha,Objetos,,,sardine,Objects,sardina,いわし
 dihoru,lagartixa,Bichos do mato,diho,pequena vida de parede,gecko,Wild animals,"lagartija de pared, gecko",やもり
 bipu,garra,Corpo,,,claw,Body,garra,かぎ爪
@@ -5144,18 +5144,18 @@ safara,ipê,Plantas,safa,grande vida de amarelo,ipê tree,Plants,lapacho,イペ�
 urimari,salgueiro,Plantas,urima,vida de tristeza,willow,Plants,sauce,しだれ柳
 ve toda,nublado,Expressão,,com nuvem,cloudy,Expressions,nublado,曇りの
 ve dure,ensolarado,Expressão,,com sol,sunny,Expressions,soleado,晴れた、日当たりのよい
-yanedi,coxilha,Paisagem,yane,lugar de pampa,"coxilha, rolling hill",Landscape,"loma suave, cuchilla",なだらかな丘
+yadisu,coxilha,Paisagem,yadi,morro + objeto pequeno,"coxilha, rolling hill",Landscape,"loma suave, cuchilla",なだらかな丘
 yada,"cordilheira, serra de montanhas",Relevo,,,mountain range,Relief,"cordillera, sierra",山脈
 prudevi,pescar,Terra e criação,prude,peixe + ação,to fish,Land and livestock,pescar,釣りをする、魚をとる
 puyoda,duna,Relevo,puyo,grande lugar de areia,dune,Relief,duna,砂丘
 pogiva,lava,Natureza,pogi,grande ação de vulcão,lava,Nature,lava,溶岩
 tudova,avalanche,Clima,tudo,grande ação de neve,avalanche,Climate,avalancha,なだれ
 yuleva,"maremoto, tsunami",Relevo,yule,grande ação de onda,tsunami,Relief,"maremoto, tsunami",津波
-yaneri,quero-quero,Bichos do mato,yane,vida de pampa,southern lapwing,Wild animals,tero (ave),なんべいたげり（鳥）
+yodiprado,quero-quero,Bichos do mato,yodi,campo + pássaro,southern lapwing,Wild animals,tero (ave),なんべいたげり（鳥）
 pritedi,teia,Bichos do mato,prite,,web (of a spider),Wild animals,telaraña,くもの巣
 vilasu,pingente,Trajes e acessórios,vila,colar pequeno,pendant,Attire and accessories,colgante,ペンダント
 prebedu,cerda,Cuidado,prebe,parte miúda da escova,bristle,Personal care,cerda (de cepillo),剛毛、ブラシの毛
-pade,"rochedo, rocha",Pedra e terra,,,boulder,Stone and earth,"peñasco, roca",大岩
+pudosa,"rochedo, rocha",Pedra e terra,pudo,pedra + objeto grande,boulder,Stone and earth,"peñasco, roca",大岩
 dazi,estante,Escrita e estudo,,,bookshelf,Writing and study,"estantería, librero",本棚
 mare,sorrir,Ações,,,to smile,Actions,sonreír,ほほえむ
 tavo,resolver,Ações,,,"to solve, to resolve",Actions,resolver,解決する
@@ -6369,9 +6369,9 @@ uxora,um pouco sofrido,"Contrários, corpo e força",,,a little suffering,"Oppos
 uxura,minimamente sofrido,"Contrários, corpo e força",,,barely suffering,"Opposites, body and strength",mínimamente sufrido,ほんのわずかに苦しんでいる
 ohilo,defesa,"Contrários, coisas e acontecimentos",,,defense,"Opposites, things and events",defensa,守り、防御
 oliho,acusação,"Contrários, coisas e acontecimentos",,,accusation,"Opposites, things and events",acusación,非難、告発
-pado,cascalho,Pedra e terra,,,gravel,Stone and earth,cascajo,砂利
+pudosu,cascalho,Pedra e terra,pudo,pedra + objeto pequeno,gravel,Stone and earth,cascajo,砂利
 pada,torrão,Pedra e terra,,,clod,Stone and earth,terrón,土くれ
-pedu,lodo,Pedra e terra,,,"muck, sludge",Stone and earth,fango,ぬかるみ、ヘドロ
+pedasu,lodo,Pedra e terra,peda,lama + objeto pequeno,"muck, sludge",Stone and earth,fango,ぬかるみ、ヘドロ
 pila,jorro,"Água, óleo e gelo",,,gush,"Water, oil and ice",borbotón,噴き出し、ほとばしり
 pula,jato,"Água, óleo e gelo",,,jet,"Water, oil and ice",chorro,噴流
 polo,gota,"Água, óleo e gelo",,,drop,"Water, oil and ice",gota,しずく
@@ -6380,7 +6380,7 @@ pelo,querosene,"Água, óleo e gelo",,,kerosene,"Water, oil and ice",queroseno,�
 palu,"floco de neve, floco","Água, óleo e gelo",,,"snowflake, flake","Water, oil and ice","copo de nieve, copo",雪のひとひら
 pilopuze,vapor,Ar e fumaça,pilo,água + ar,"steam, vapor",Air and smoke,vapor,蒸気、湯気
 puga,fogueira,Fogo,,,bonfire,Fire,fogata,たき火
-puge,"chama, labareda",Fogo,,,flame,Fire,llama (del fuego),炎
+pogisodi,"chama, labareda",Fogo,pogi,fogo + ponta,flame,Fire,llama (del fuego),炎
 ponesa,montão,Pedaços e montes,pone,monte + objeto grande,big heap,Pieces and heaps,montón grande,大きな山（物の）
 pone,"monte, amontoado",Pedaços e montes,,,"heap, mound",Pieces and heaps,montón,山積み、盛り
 papu,"pilha, coisas empilhadas",Pedaços e montes,,,"pile, stack",Pieces and heaps,pila (de cosas),積み重ね
@@ -6539,7 +6539,7 @@ omakezi,"terror, o gênero",Mundo geek,oma,temer + história,horror (genre),Geek
 kabu,"cotidiano, o gênero",Mundo geek,,,slice of life,Geek world,vida cotidiana (el género),日常系
 alilusi,"pelúcia, bichinho de pelúcia",Mundo geek,alilu,objeto fofo,"plushie, stuffed animal",Geek world,"peluche, animalito de peluche",ぬいぐるみ
 prixetu,"gatinho, filhote de gato",Mundo geek,prixe,filhote de gato,kitten,Geek world,gatito,子猫
-prigotu,coelhinho,Mundo geek,prigo,filhote de coelho,bunny,Geek world,conejito,子うさぎ
+prutitu,coelhinho,Mundo geek,pruti,coelho + passado distante,bunny,Geek world,conejito,子うさぎ
 safivi,"corar, ficar vermelho",Mundo geek,safi,ação de vermelho,to blush,Geek world,"sonrojarse, ponerse rojo",顔を赤らめる
 amizubi,"crush, paixonite",Mundo geek,amizu,pessoa querida,crush (person),Geek world,"crush, amor platónico",片思いの相手、気になる人
 iretu,"soneca, cochilo",Mundo geek,ire,pequeno momento de dormir,nap,Geek world,siesta,昼寝
@@ -7867,10 +7867,10 @@ dipi,mercearia,Casas públicas,,,grocery store,Public buildings,"almacén, tiend
 disasa,arranha-céu,Cidade,disa,grande objeto de prédio,skyscraper,City,rascacielos,超高層ビル
 dubudi,estacionamento,Cidade,dubu,lugar de vaga,parking lot,City,"estacionamiento, aparcamiento",駐車場
 pasudi,trilho,Vias e fábricas,pasu,lugar de ferro,railway track,Roads and factories,"riel, vía del tren",線路
-bezusi,âncora,Viagem,bezu,objeto de afundar,anchor,Travel,ancla,いかり
+vodipaso,âncora,Viagem,vodi,barco + metal,anchor,Travel,ancla,いかり
 afrisi,remo,Viagem,afri,objeto de empurrar,"oar, paddle",Travel,remo,オール、かい
 vaduvi,remar,Viagem,vadu,ação de canoa,to row,Travel,remar,こぐ
-vezahi,sirene,Som e música,veza,som de ambulância,siren,Sound and music,sirena de alarma,サイレン
+berihuko,sirene,Som e música,beri,médico + voz,siren,Sound and music,sirena de alarma,サイレン
 laxudi,cassino,Casas públicas,laxu,lugar de aposta,casino,Public buildings,casino,カジノ
 bifehoma,"prisão de ventre, intestino preso",Sintomas,bife,barriga + prisão,constipation,Symptoms,estreñimiento,便秘
 bivuhi,asma,Doenças,bivu,som de respirar,asthma,Diseases,asma,ぜんそく
@@ -7892,10 +7892,10 @@ pregeri,leopardo,Bichos do mato,prege,,leopard,Wild animals,leopardo,ヒョウ
 bopaproda,rinoceronte,Bichos do mato,bopa,chifre + animal,rhinoceros,Wild animals,rinoceronte,サイ
 ireri,coala,Bichos do mato,,,koala,Wild animals,koala,コアラ
 bosiri,panda,Bichos do mato,bosi,ser vivo de olho,panda,Wild animals,panda,パンダ
-proga,gorila,Bichos do mato,,,gorilla,Wild animals,gorila,ゴリラ
+progusa,gorila,Bichos do mato,progu,macaco + objeto grande,gorilla,Wild animals,gorila,ゴリラ
 dofaru,coiote,Bichos do mato,dofa,pequeno ser vivo de floresta,coyote,Wild animals,coyote,コヨーテ
 huxeproda,guaxinim,Bichos do mato,huxe,ladrão + animal,raccoon,Wild animals,mapache,アライグマ
-preguru,"doninha, furão",Bichos do mato,pregu,,"weasel, ferret",Wild animals,"comadreja, hurón",イタチ、フェレット
+heripreti,"doninha, furão",Bichos do mato,heri,segredo + rato,"weasel, ferret",Wild animals,"comadreja, hurón",イタチ、フェレット
 viveri,ouriço,Bichos do mato,vive,,hedgehog,Wild animals,erizo,ハリネズミ
 pruta,castor,Bichos do mato,,,beaver,Wild animals,castor,ビーバー
 deruru,lontra,Bichos do mato,deru,pequeno ser vivo de rio,otter,Wild animals,nutria,カワウソ
@@ -8012,7 +8012,7 @@ protutu,larva,Insetos,protu,,larva,Insects,larva,幼虫
 beyaproda,sanguessuga,Bichos do mato,beya,sangue + animal,leech,Wild animals,sanguijuela,ヒル（動物）
 vikori,enguia,Bichos do mato,viko,ser vivo de eletricidade,eel,Wild animals,anguila,うなぎ
 praferi,bacalhau,Bichos do mato,prafe,ser vivo de sal,cod,Wild animals,bacalao,タラ（魚）
-durori,truta,Bichos do mato,duro,ser vivo de riacho,trout,Wild animals,trucha,マス（魚）
+deruprude,truta,Bichos do mato,deru,rio + peixe,trout,Wild animals,trucha,マス（魚）
 bezeri,arraia,Bichos do mato,beze,ser vivo de planar,stingray,Wild animals,"raya (el pez), mantarraya",エイ
 zasiri,cavalo-marinho,Bichos do mato,zasi,ser vivo de vertical,seahorse,Wild animals,caballito de mar,タツノオトシゴ
 payeru,mexilhão,Bichos do mato,paye,pequeno ser vivo de pérola,mussel,Wild animals,mejillón,ムール貝
@@ -8022,7 +8022,7 @@ prigira,alce,Bichos do mato,prigi,,"moose, elk",Wild animals,alce,ヘラジカ
 prigiru,antílope,Bichos do mato,prigi,,antelope,Wild animals,antílope,レイヨウ
 eheri,hiena,Bichos do mato,,,hyena,Wild animals,hiena,ハイエナ
 proge,chimpanzé,Bichos do mato,,,chimpanzee,Wild animals,chimpancé,チンパンジー
-dirora,orangotango,Bichos do mato,diro,grande ser vivo de galho,orangutan,Wild animals,orangután,オランウータン
+direprogu,orangotango,Bichos do mato,dire,árvore + macaco,orangutan,Wild animals,orangután,オランウータン
 saseproda,texugo,Bichos do mato,sase,linha + animal,badger,Wild animals,tejón,アナグマ
 dosuru,toupeira,Bichos do mato,dosu,pequeno ser vivo de chão,mole,Wild animals,topo,モグラ
 bebira,anta,Bichos do mato,bebi,grande ser vivo de nariz,tapir,Wild animals,tapir,バク
@@ -8033,7 +8033,7 @@ sufari,flamingo,Bichos do mato,sufa,ser vivo de rosa,flamingo,Wild animals,flame
 bumeri,garça,Bichos do mato,bume,ser vivo de perna,heron,Wild animals,garza,サギ
 betari,cegonha,Bichos do mato,beta,ser vivo de bebê,stork,Wild animals,cigüeña,コウノトリ
 prufori,codorna,Bichos do mato,prufo,ser vivo de ovo,quail,Wild animals,codorniz,ウズラ
-bapo,"presa de elefante, marfim do bicho",Animais,,,tusk,Animals,colmillo,きば
+bedusa,"presa de elefante, marfim do bicho",Animais,bedu,dente + objeto grande,tusk,Animals,colmillo,きば
 prixevi,miar,Animais,prixe,ação de gato,to meow,Animals,maullar,ニャーと鳴く
 pregovi,uivar,Animais,prego,,to howl,Animals,aullar,遠ぼえする
 preduvi,mugir,Animais,predu,ação de vaca,to moo,Animals,mugir,モーと鳴く
@@ -8098,11 +8098,11 @@ izesu,macaco hidráulico,Mecânica,,,car jack,Mechanics,gato hidráulico,ジャ�
 davedu,acostamento,Vias e fábricas,dave,pequeno lugar de caminho,road shoulder,Roads and factories,"arcén, banquina",路肩
 opedi,rotatória,Vias e fábricas,,,roundabout,Roads and factories,rotonda,環状交差点
 debodi,"cruzamento de ruas, cruzamento",Vias e fábricas,debo,lugar de esquina,"intersection, crossroads",Roads and factories,"cruce de calles, intersección",交差点
-devu,"lombada, quebra-molas",Vias e fábricas,,,speed bump,Roads and factories,"lomo de burro, badén",減速帯
+devipodu,"lombada, quebra-molas",Vias e fábricas,devi,rua + montanha,speed bump,Roads and factories,"lomo de burro, badén",減速帯
 vidohukovi,buzinar,Viagem,vido,carro + voz + ação,to honk,Travel,tocar la bocina,クラクションを鳴らす
 vidovodi,balsa,Viagem,vido,carro + barco,ferry,Travel,"transbordador, ferri",フェリー
 bisevodu,patinete,Viagem,bise,pé + bicicleta,scooter,Travel,"patín del diablo, monopatín",キックボード
-xuvo pa gimusu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
+pemaxivo pa gimusu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
 bezodi,pista de pouso,Viagem,bezo,lugar de pousar,runway,Travel,pista de aterrizaje,滑走路
 vikodosa,escada rolante,Construção,viko,eletricidade + escada,escalator,Construction,escalera mecánica,エスカレーター
 pofe,esfregão,Casa,,,mop,House,"trapeador, fregona",モップ
@@ -8110,7 +8110,7 @@ dosupema,rodo,Casa,dosu,chão + borracha,squeegee,House,secador de piso,水切�
 adisusi,desinfetante,Casa,adisu,objeto de limpo,disinfectant,House,desinfectante,消毒剤
 sifasi,"alvejante, água sanitária",Casa,sifa,objeto de branco,bleach,House,"lavandina, lejía",漂白剤
 irbivasu,ratoeira,Casa,irbiva,pequeno objeto de armadilha,mousetrap,House,"ratonera, trampa para ratones",ねずみ捕り
-pugesu,isqueiro,Objetos,puge,pequeno objeto de chama,lighter,Objects,encendedor,ライター
+pogisu,isqueiro,Objetos,pogi,fogo + objeto pequeno,lighter,Objects,encendedor,ライター
 sikesi,porta-retrato,Objetos,sike,objeto de foto,photo frame,Objects,portarretratos,写真立て
 vikosu,fusível,Aparelhos,viko,pequeno objeto de eletricidade,fuse,Devices,fusible,ヒューズ
 vosisa,lava-louças,Aparelhos,vosi,grande objeto de prato,dishwasher,Devices,lavaplatos,食洗機
@@ -8386,7 +8386,7 @@ herivi,chantagear,Crime,heri,ação de segredo,to blackmail,Crime,chantajear,ゆ
 prufovi,"chocar ovos, botar ovo",Animais,prufo,ação de ovo,"to lay eggs, to hatch eggs",Animals,"poner huevos, empollar huevos",卵を産む、卵を温める
 deyovi,"colidir, bater o carro",Viagem,deyo,ação de acidente,"to collide, to crash into",Travel,"chocar, colisionar",衝突する
 mobavubovi,coroar,Governo,moba,governante + chapéu + ação,to crown,Government,coronar,王冠を授ける
-xuvovi,derrapar,Viagem,xuvo,ação de pneu,to skid,Travel,"derrapar, patinar con el auto",スリップする
+pemaxivovi,derrapar,Viagem,pema,borracha + roda + ação,to skid,Travel,"derrapar, patinar con el auto",スリップする
 gurivi,embaralhar,Jogos de mesa,guri,ação de baralho,to shuffle,Board games,barajar,カードを切る、シャッフルする
 potevi,enferrujar,Processo,pote,ação de ferrugem,to rust,Process,oxidarse,さびる
 lirevi,engravidar,Reprodução,lire,ação de gravidez,to get pregnant,Reproduction,"quedar embarazada, embarazarse",妊娠する

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -59,7 +59,7 @@ Speech and knowledge.
 | **O** |  |  |  | *hoko* accent |  |
 | **U** |  |  | *huki* answer | *huko* voice |  |
 
-**Longer words:** *hakuvi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikekopi* questionnaire, *hikesodi* question mark, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukodave* channel, canal, *hukodavevi* to broadcast, to transmit, *hukokeyi* oratory, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukosa* megaphone, *hukoveyu* C clef, *hukovosu* microphone, *hukovulo* quotation marks.
+**Longer words:** *hakuvi* to dialogue, *hikehi* poll, opinion survey, opinion poll, *hikekopi* questionnaire, *hikesodi* question mark, *hikevi* to interrogate, *hikuku* to purr, *hukobi* voice actor, *hukodame* auditorium, *hukodave* channel, canal, *hukodavevi* to broadcast, to transmit, *hukokeyi* oratory, *hukokiso* voicemail, voice message, *hukonuso* choir, *hukoplehe* to laugh out loud, *hukoplilgi* to grumble, *hukoplilgibi* grumpy person, grumpy, *hukoprado* parrot, *hukosa* megaphone, *hukoveyu* C clef, *hukovosu* microphone, *hukovulo* quotation marks.
 
 ## H-B: Who speaks in court
 
@@ -121,7 +121,7 @@ Speech and life.
 | **O** | *hora* to correct | *hore* precision | *hori* result | *horo* slip |  |
 | **U** | *hura* revelation | *hure* confession | *huri* case | *huro* disguise | *huru* fraud |
 
-**Longer words:** *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *herisi* hidden, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
+**Longer words:** *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *heriprazo* fox, *heripreti* weasel, ferret, *herisi* hidden, *herivi* to blackmail, *herobi* gossip, *heruvi* to deceive, *hiruvi* to estimate, *hurovi* to pretend.
 
 ## H-S: Grammar
 

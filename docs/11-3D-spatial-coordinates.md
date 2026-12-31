@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/11-3D-spatial-coordinates.md) · [Español](../es/docs/11-3D-spatial-coordinates.md) · [日本語](../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 ## The three axes
 
@@ -16,7 +16,7 @@ Three consonants are the three directions of space. Each one is a scale from A t
 
 ## Position
 
-Alone, or before a thing, these words tell where the thing is: *dure gi ze*, the sun is high; *ze diro*, the high branch.
+Alone, or before a thing, these words tell where the thing is: *dure gi ze*, the sun is high; *ze direbohu*, the high branch.
 
 To place one thing in relation to another, add *-s*:
 
@@ -153,7 +153,7 @@ Movement in 3D uses one word per axis, in the same order: *axu uya uza*, from ri
 ## Which consonant to choose
 
 - Talking about a **direction**, the word starts with the axis: *zasi*, vertical.
-- Talking about a **place**, it starts with D: *dala* top, *dalo* base.
+- Talking about a **place**, it starts with D: *dala* top, *dalusi* base.
 - Talking about a **movement**, the axis goes in the middle: *ize*, to go up.
 
 ## Giving directions

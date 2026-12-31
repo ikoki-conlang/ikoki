@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -176,8 +176,8 @@ Forma y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *sade* capa | *sadi* eje | *sado* lateral | *sadu* cimiento |
-| **E** | *seda* muralla | *sede* represa, dique | *sedi* barrera | *sedo* cerca, valla |  |
+| **A** | *sada* capa |  | *sadi* eje |  | *sadu* cimiento |
+| **E** |  | *sede* represa, dique |  | *sedo* cerca, valla |  |
 | **I** | *sida* grava |  | *sidi* asfalto |  | *sidu* cal |
 | **O** |  |  | *sodi* punta |  |  |
 | **U** | *suda* nivel, grado |  |  |  |  |

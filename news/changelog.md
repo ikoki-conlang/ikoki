@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.071a (December 2026)
+
+Nature, animals, places, roads and transport are in order.
+
+- **99 new compounds:** *izupilo* waterfall, *berivido* ambulance, *pemaxivo* tire.
+- **Animals by what they recall:** *duheprazo* dolphin, *direpreti* squirrel, *direprogu* orangutan.
+- **Series you can guess:** *deruyudo* canyon, *derubase* river mouth, *derudave* course of a river.
+- **Easy to remember:** *puzevubo* parachute, *devipodu* speed bump, *podudoya* plateau, *dureproli* sunflower.
+- **Written rule:** colors and climate keep their own table, with the last vowel as a ruler or a role.
+- **Translator:** in English, a flat tire and flat land are no longer the musical flat, and a plane that takes off is not taking off its shoes; in Japanese, taking off, diving in and "there was a fire" come out right.
+
 ## 0.070a (December 2026)
 
 Technology, the internet, communication, speech and ideas are in order.

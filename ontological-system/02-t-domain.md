@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -106,8 +106,8 @@ Time and life.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tara* predator | *tare* omnivore | *tari* food chain | *taro* herbivore | *taru* decomposer |
-| **E** | *tera* biodiversity | *tere* ecosystem | *teri* natural environment | *tero* pollution | *teru* deforestation |
+| **A** | *tara* predator |  | *tari* food chain |  | *taru* decomposer |
+| **E** |  | *tere* ecosystem |  | *tero* pollution |  |
 
 ## T-S: Deadlines and speed
 
@@ -174,12 +174,12 @@ Time and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* tornado |  |  | *talo* whirlwind |  |
-| **E** | *tela* storm with rain, thunderstorm |  |  |  | *telu* rain |
+| **A** | *tala* tornado |  |  |  |  |
+| **E** |  |  |  |  | *telu* rain |
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *teludave* gutter, *teluru* drizzle, *teluvavo* windshield wiper, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan.
+**Longer words:** *teludave* gutter, *teluru* drizzle, *telusa* storm with rain, thunderstorm, *teluvavo* windshield wiper, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan, *tilovulo* whirlwind, *tiloyodi* steppe.
 
 ## T-X: The future
 

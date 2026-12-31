@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Life and matter.
 | **O** |  | *prope* cabbage |  | *propo* lettuce |  |
 | **U** | *prupa* eggplant |  | *prupi* legume, vegetable |  | *prupu* beet |
 
-**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *prepera* buffalo, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery.
+**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *prepera* buffalo, *prepuki* reptile, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery.
 
 ## R-T: Insects and small creatures
 
@@ -47,13 +47,13 @@ Life and time.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prata* dragonfly |  | *prati* ant | *prato* wasp | *pratu* mosquito |
-| **E** | *preta* bee | *prete* beetle | *preti* mouse, rat | *preto* cricket | *pretu* flea |
-| **I** | *prita* cicada | *prite* spider | *priti* grasshopper | *prito* fly | *pritu* louse |
-| **O** | *prota* frog, toad | *prote* cockroach |  | *proto* earthworm, worm | *protu* insect |
-| **U** | *pruta* beaver | *prute* squirrel |  | *pruto* butterfly |  |
+| **A** | *prata* dragonfly |  | *prati* ant |  | *pratu* mosquito |
+| **E** | *preta* bee | *prete* beetle | *preti* mouse, rat | *preto* cricket |  |
+| **I** | *prita* cicada | *prite* spider | *priti* grasshopper |  | *pritu* louse |
+| **O** |  | *prote* cockroach |  | *proto* earthworm, worm | *protu* insect |
+| **U** | *pruta* beaver |  | *pruti* rabbit | *pruto* butterfly |  |
 
-**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protaki* amphibian, *protuboru* dengue, *protusepa* insecticide, *protutu* larva, *prutodiso* cocoon, *prutori* moth, *prutovolu* silk.
+**Longer words:** *pratira* anteater, *prativi* to tingle, *pretasi* beehive, *pretavi* to buzz, *pretiki* rodent, *pretivi* to gnaw, *pritedi* web (of a spider), *priteki* arachnid, *protuboru* dengue, *protusepa* insecticide, *protutu* larva, *prutitu* bunny, *prutodiso* cocoon, *prutori* moth, *prutovolu* silk.
 
 ## R-K: The five senses
 
@@ -103,13 +103,13 @@ Life and rhythm.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praga* owl | *prage* falcon, hawk | *pragi* pigeon, dove | *prago* parrot | *pragu* sparrow |
-| **E** |  | *prege* tiger | *pregi* sheep | *prego* wolf | *pregu* fox |
-| **I** | *priga* elephant | *prige* bear | *prigi* deer | *prigo* rabbit | *prigu* giraffe |
-| **O** | *proga* gorilla | *proge* chimpanzee |  | *progo* penguin | *progu* monkey |
-| **U** | *pruga* whale | *pruge* dolphin | *prugi* seal (animal) | *prugo* lion | *prugu* shrimp |
+| **A** | *praga* owl |  | *pragi* pigeon, dove |  | *pragu* sparrow |
+| **E** |  | *prege* tiger | *pregi* sheep | *prego* wolf |  |
+| **I** | *priga* elephant | *prige* bear | *prigi* deer |  | *prigu* giraffe |
+| **O** |  | *proge* chimpanzee |  | *progo* penguin | *progu* monkey |
+| **U** | *pruga* whale |  | *prugi* seal (animal) | *prugo* lion | *prugu* shrimp |
 
-**Longer words:** *pregeri* leopard, *pregito* ram, *pregitu* lamb, *pregivolu* wool, *pregovi* to howl, *preguru* weasel, ferret, *prigira* moose, elk, *prigiru* antelope, *proguki* primate, *prugaki* cetacean, *prugira* walrus, *prugovi* to roar, *pruguki* crustacean.
+**Longer words:** *pregeri* leopard, *pregito* ram, *pregitu* lamb, *pregivolu* wool, *pregovi* to howl, *prigira* moose, elk, *prigiru* antelope, *proguki* primate, *progusa* gorilla, *prugaki* cetacean, *prugira* walrus, *prugovi* to roar, *pruguki* crustacean.
 
 ## R-V: Life itself
 
@@ -121,7 +121,7 @@ Life and making.
 | **E** | *preva* evolution | *preve* improvement | *previ* transformation | *prevo* worsening | *prevu* decay, decline |
 | **I** | *priva* species | *prive* breed, race | *privi* creature | *privo* cell (biology) | *privu* gene |
 | **O** | *prova* natural selection | *prove* adaptation | *provi* heredity | *provo* mutation |  |
-| **U** | *pruva* kingdom (biology) | *pruve* horse | *pruvi* taxonomy | *pruvo* genus | *pruvu* subspecies |
+| **U** | *pruva* kingdom (biology) | *pruve* horse | *pruvi* taxonomy |  | *pruvu* subspecies |
 
 **Longer words:** *previvi* to transform, *provovi* to mutate, *pruveki* equine, *pruveta* mare, *pruvetu* foal, *pruveva* horseback riding, horse riding, *pruvevupe* knight.
 
@@ -151,7 +151,7 @@ Life and form.
 | **O** |  | *prose* salad | *prosi* wine | *proso* sauce |  |
 | **U** | *prusa* appetizer, snack | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidiso* restaurant, *presidori* parsley, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusepresa* pudding, flan, *prusetoda* whipped cream, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibase* omnivore, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidiso* restaurant, *presidori* parsley, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusepresa* pudding, flan, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -179,6 +179,8 @@ Life and speech.
 | **O** |  | *prohe* diarrhea |  | *proho* phlegm |  |
 | **U** | *pruha* insomnia |  | *pruhi* sleep disorder |  | *pruhu* drowsiness |
 
+**Longer words:** *prehesu* genus.
+
 ## R-N: Fruit and harvest
 
 Life and quantity.
@@ -199,13 +201,13 @@ Life and place.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prada* eagle | *prade* goose | *pradi* dairy product | *prado* bird | *pradu* chicken, hen |
+| **A** | *prada* eagle |  | *pradi* dairy product | *prado* bird | *pradu* chicken, hen |
 | **E** |  | *prede* IV drip, serum |  | *predo* goat | *predu* cow |
 | **I** | *prida* barbecue |  | *pridi* herb |  | *pridu* hamster |
-| **O** | *proda* animal | *prode* tuna | *prodi* reptile | *prodo* turtle | *produ* lizard |
-| **U** | *pruda* shark | *prude* fish |  | *prudo* salmon | *prudu* sardine |
+| **O** | *proda* animal | *prode* tuna |  | *prodo* turtle |  |
+| **U** | *pruda* shark | *prude* fish |  |  | *prudu* sardine |
 
-**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *predubi* cowboy, drover, *predubute* bull, *preduki* bovine, *predunuso* cattle, *predupetu* manure, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodakezi* fable, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prodavimo* livestock farming, *prudebape* fin, *prudedi* aquarium, *prudesi* fishhook, *prudevi* to fish, *prudevimo* fishing.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *predubi* cowboy, drover, *predubute* bull, *preduki* bovine, *predunuso* cattle, *predupetu* manure, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodakezi* fable, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prodavimo* livestock farming, *prudebape* fin, *prudedi* aquarium, *prudepriko* salmon, *prudesi* fishhook, *prudevi* to fish, *prudevimo* fishing.
 
 ## R-L: Plants
 
@@ -214,12 +216,12 @@ Life and links.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prala* oak |  | *prali* pine tree, pine | *pralo* thorn | *pralu* bush |
-| **E** | *prela* sunflower | *prele* rose |  | *prelo* lily | *prelu* grass |
+| **E** |  | *prele* rose |  | *prelo* lily | *prelu* grass |
 | **I** | *prila* trunk | *prile* plant | *prili* stem, stalk |  | *prilu* daisy |
 | **O** | *prola* root | *prole* vegetable garden | *proli* flower | *prolo* bamboo |  |
 | **U** | *prula* jungle |  |  | *prulo* seed |  |
 
-**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *prelubase* herbivore, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *preluyodi* pampas, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
 
 ## R-X: Medical care
 
@@ -261,7 +263,7 @@ Life and height.
 | **O** | *proza* the absolute | *proze* absolute necessity | *prozi* contingency |  | *prozu* nothingness |
 | **U** | *pruza* the One, unity of all |  | *pruzi* duality |  | *pruzu* multiplicity |
 
-**Longer words:** *prazavi* to transcend, *prazoki* canine, canid, *prazovi* to bark.
+**Longer words:** *prazavi* to transcend, *prazoki* canine, canid, *prazoprotu* flea, *prazovi* to bark.
 
 ## Opposites with R
 

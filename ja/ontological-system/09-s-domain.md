@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -176,8 +176,8 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *sade* 層 | *sadi* 軸 | *sado* 側面、横 | *sadu* 基礎（建物の） |
-| **E** | *seda* 城壁 | *sede* ダム、堤防 | *sedi* 障害物、仕切り | *sedo* 柵、フェンス |  |
+| **A** | *sada* 層 |  | *sadi* 軸 |  | *sadu* 基礎（建物の） |
+| **E** |  | *sede* ダム、堤防 |  | *sedo* 柵、フェンス |  |
 | **I** | *sida* 砕石 |  | *sidi* アスファルト |  | *sidu* 石灰 |
 | **O** |  |  | *sodi* 先、端 |  |  |
 | **U** | *suda* 水準、レベル |  |  |  |  |

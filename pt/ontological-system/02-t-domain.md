@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -106,8 +106,8 @@ Tempo e vida.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tara* predador | *tare* onívoro | *tari* cadeia alimentar | *taro* herbívoro | *taru* decompositor |
-| **E** | *tera* biodiversidade | *tere* ecossistema | *teri* meio ambiente | *tero* poluição | *teru* desmatamento |
+| **A** | *tara* predador |  | *tari* cadeia alimentar |  | *taru* decompositor |
+| **E** |  | *tere* ecossistema |  | *tero* poluição |  |
 
 ## T-S: Prazos e pressa
 
@@ -174,12 +174,12 @@ Tempo e vínculos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* tornado |  |  | *talo* redemoinho |  |
-| **E** | *tela* temporal |  |  |  | *telu* chuva |
+| **A** | *tala* tornado |  |  |  |  |
+| **E** |  |  |  |  | *telu* chuva |
 | **I** |  |  | *tili* trovão | *tilo* vento |  |
 | **O** |  |  | *toli* relâmpago, raio |  |  |
 
-**Palavras maiores:** *teludave* calha, *teluru* garoa, chuvisco, *teluvavo* limpador de para-brisa, *teluvibe* capa de chuva, *teluvubo* guarda-chuva, *tilodave* tendência, *tilokopi* leque, *tilova* pá eólica, *tilovibe* jaqueta, *tiloviko* energia eólica, *tilovosu* ventilador.
+**Palavras maiores:** *teludave* calha, *teluru* garoa, chuvisco, *telusa* temporal, *teluvavo* limpador de para-brisa, *teluvibe* capa de chuva, *teluvubo* guarda-chuva, *tilodave* tendência, *tilokopi* leque, *tilova* pá eólica, *tilovibe* jaqueta, *tiloviko* energia eólica, *tilovosu* ventilador, *tilovulo* redemoinho, *tiloyodi* estepe.
 
 ## T-X: Futuro
 

@@ -176,7 +176,7 @@
 | Pregeri gi fe abivu efe bopaproda. | ヒョウはサイより速いです。 |
 | Ireri ire odixo ote. | コアラは一日中寝ています。 |
 | Deruru bizi pi deru. | カワウソは川で泳ぎます。 |
-| Proga gi agesu. | ゴリラはとても強いです。 |
+| Progusa gi agesu. | ゴリラはとても強いです。 |
 | Vunari to asu bupo. | クジャクが尾を広げました。 |
 
 ## 遊園地で
@@ -248,7 +248,7 @@
 |---|---|
 | Teluvavo hu gevovi. | ワイパーが動きません。 |
 | La vidosoka gi oxido. | それに、バックミラーがこわれています。 |
-| Uku kre xuvo pa gimusu? | スペアタイヤはありますか？ |
+| Uku kre pemaxivo pa gimusu? | スペアタイヤはありますか？ |
 | Ha, pi vatu, po izesu. | はい、トランクの中に、ジャッキといっしょにあります。 |
 | Vido te gi odino atizu. | 車は明日できます。 |
 
@@ -261,7 +261,7 @@
 | Ve ave, dosu gi ulipa. | 気をつけて、床が滑りやすいです。 |
 | Kro pofe, emo. | モップを使ってください。 |
 | Piva ite gi apilu. | のりがまだべたべたしています。 |
-| Uku da seda gi apinu lu unipa? | この壁は中が詰まっていますか、空洞ですか？ |
+| Uku da diposa gi apinu lu unipa? | この壁は中が詰まっていますか、空洞ですか？ |
 
 ## 結婚式で
 

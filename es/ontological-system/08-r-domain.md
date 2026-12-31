@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Vida y materia.
 | **O** |  | *prope* repollo |  | *propo* lechuga |  |
 | **U** | *prupa* berenjena |  | *prupi* legumbre, hortaliza |  | *prupu* remolacha |
 
-**Palabras más largas:** *prapabi* agricultor, *prapibi* campesino, *prapiru* plaga de los cultivos, *prapivi* cultivar, *prepera* búfalo, *pripasa* cosechadora, *pripuvi* sembrar, *properi* brócoli, *propori* apio.
+**Palabras más largas:** *prapabi* agricultor, *prapibi* campesino, *prapiru* plaga de los cultivos, *prapivi* cultivar, *prepera* búfalo, *prepuki* reptil, *pripasa* cosechadora, *pripuvi* sembrar, *properi* brócoli, *propori* apio.
 
 ## R-T: Insectos y bichos pequeños
 
@@ -47,13 +47,13 @@ Vida y tiempo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prata* libélula |  | *prati* hormiga | *prato* avispa | *pratu* mosquito |
-| **E** | *preta* abeja | *prete* escarabajo | *preti* ratón, rata | *preto* grillo | *pretu* pulga |
-| **I** | *prita* cigarra | *prite* araña | *priti* saltamontes | *prito* mosca | *pritu* piojo |
-| **O** | *prota* sapo, rana | *prote* cucaracha |  | *proto* lombriz | *protu* insecto |
-| **U** | *pruta* castor | *prute* ardilla |  | *pruto* mariposa |  |
+| **A** | *prata* libélula |  | *prati* hormiga |  | *pratu* mosquito |
+| **E** | *preta* abeja | *prete* escarabajo | *preti* ratón, rata | *preto* grillo |  |
+| **I** | *prita* cigarra | *prite* araña | *priti* saltamontes |  | *pritu* piojo |
+| **O** |  | *prote* cucaracha |  | *proto* lombriz | *protu* insecto |
+| **U** | *pruta* castor |  | *pruti* conejo | *pruto* mariposa |  |
 
-**Palabras más largas:** *pratira* oso hormiguero, *prativi* hormiguear, *pretasi* colmena, *pretavi* zumbar, *pretiki* roedor, *pretivi* roer, *pritedi* telaraña, *priteki* arácnido, *protaki* anfibio, *protuboru* dengue, *protusepa* insecticida, *protutu* larva, *prutodiso* capullo (de insecto), *prutori* polilla, *prutovolu* seda.
+**Palabras más largas:** *pratira* oso hormiguero, *prativi* hormiguear, *pretasi* colmena, *pretavi* zumbar, *pretiki* roedor, *pretivi* roer, *pritedi* telaraña, *priteki* arácnido, *protuboru* dengue, *protusepa* insecticida, *protutu* larva, *prutitu* conejito, *prutodiso* capullo (de insecto), *prutori* polilla, *prutovolu* seda.
 
 ## R-K: Los cinco sentidos
 
@@ -103,13 +103,13 @@ Vida y ritmo.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praga* búho, lechuza | *prage* halcón, gavilán | *pragi* paloma | *prago* loro | *pragu* gorrión |
-| **E** |  | *prege* tigre | *pregi* oveja | *prego* lobo | *pregu* zorro |
-| **I** | *priga* elefante | *prige* oso | *prigi* venado, ciervo | *prigo* conejo | *prigu* jirafa |
-| **O** | *proga* gorila | *proge* chimpancé |  | *progo* pingüino | *progu* mono |
-| **U** | *pruga* ballena | *pruge* delfín | *prugi* foca | *prugo* león | *prugu* camarón |
+| **A** | *praga* búho, lechuza |  | *pragi* paloma |  | *pragu* gorrión |
+| **E** |  | *prege* tigre | *pregi* oveja | *prego* lobo |  |
+| **I** | *priga* elefante | *prige* oso | *prigi* venado, ciervo |  | *prigu* jirafa |
+| **O** |  | *proge* chimpancé |  | *progo* pingüino | *progu* mono |
+| **U** | *pruga* ballena |  | *prugi* foca | *prugo* león | *prugu* camarón |
 
-**Palabras más largas:** *pregeri* leopardo, *pregito* carnero, *pregitu* cordero, *pregivolu* lana, *pregovi* aullar, *preguru* comadreja, hurón, *prigira* alce, *prigiru* antílope, *proguki* primate, *prugaki* cetáceo, *prugira* morsa, *prugovi* rugir, *pruguki* crustáceo.
+**Palabras más largas:** *pregeri* leopardo, *pregito* carnero, *pregitu* cordero, *pregivolu* lana, *pregovi* aullar, *prigira* alce, *prigiru* antílope, *proguki* primate, *progusa* gorila, *prugaki* cetáceo, *prugira* morsa, *prugovi* rugir, *pruguki* crustáceo.
 
 ## R-V: La propia vida
 
@@ -121,7 +121,7 @@ Vida y hacer.
 | **E** | *preva* evolución | *preve* mejora | *previ* transformación | *prevo* empeoramiento | *prevu* decadencia |
 | **I** | *priva* especie | *prive* raza | *privi* criatura | *privo* célula | *privu* gen |
 | **O** | *prova* selección natural | *prove* adaptación | *provi* herencia genética | *provo* mutación |  |
-| **U** | *pruva* reino biológico | *pruve* caballo | *pruvi* taxonomía | *pruvo* género biológico | *pruvu* subespecie |
+| **U** | *pruva* reino biológico | *pruve* caballo | *pruvi* taxonomía |  | *pruvu* subespecie |
 
 **Palabras más largas:** *previvi* transformar, *provovi* mutar, *pruveki* equino, *pruveta* yegua, *pruvetu* potro, *pruveva* equitación, *pruvevupe* caballero.
 
@@ -151,7 +151,7 @@ Vida y forma.
 | **O** |  | *prose* ensalada | *prosi* vino | *proso* salsa |  |
 | **U** | *prusa* bocadillo, aperitivo | *pruse* leche | *prusi* bebida |  | *prusu* té |
 
-**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidiso* restaurante, *presidori* perejil, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusepresa* flan, budín, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
+**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibase* omnívoro, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidiso* restaurante, *presidori* perejil, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusepresa* flan, budín, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -179,6 +179,8 @@ Vida y habla.
 | **O** |  | *prohe* diarrea |  | *proho* flema |  |
 | **U** | *pruha* insomnio |  | *pruhi* trastorno del sueño |  | *pruhu* somnolencia |
 
+**Palabras más largas:** *prehesu* género biológico.
+
 ## R-N: Frutas y cosecha
 
 Vida y cantidad.
@@ -199,13 +201,13 @@ Vida y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prada* águila | *prade* ganso | *pradi* lácteo | *prado* pájaro | *pradu* gallina |
+| **A** | *prada* águila |  | *pradi* lácteo | *prado* pájaro | *pradu* gallina |
 | **E** |  | *prede* suero |  | *predo* cabra | *predu* vaca |
 | **I** | *prida* asado, parrillada |  | *pridi* hierba |  | *pridu* hámster |
-| **O** | *proda* animal, bicho | *prode* atún | *prodi* reptil | *prodo* tortuga | *produ* lagarto |
-| **U** | *pruda* tiburón | *prude* pez, pescado |  | *prudo* salmón | *prudu* sardina |
+| **O** | *proda* animal, bicho | *prode* atún |  | *prodo* tortuga |  |
+| **U** | *pruda* tiburón | *prude* pez, pescado |  |  | *prudu* sardina |
 
-**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *predubi* vaquero, tropero, *predubute* toro, *preduki* bovino, res, *predunuso* ganado, *predupetu* estiércol, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodakezi* fábula, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prodavimo* ganadería, *prudebape* aleta, *prudedi* acuario, *prudesi* anzuelo, *prudevi* pescar, *prudevimo* pesca.
+**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *predubi* vaquero, tropero, *predubute* toro, *preduki* bovino, res, *predunuso* ganado, *predupetu* estiércol, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodakezi* fábula, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prodavimo* ganadería, *prudebape* aleta, *prudedi* acuario, *prudepriko* salmón, *prudesi* anzuelo, *prudevi* pescar, *prudevimo* pesca.
 
 ## R-L: Plantas
 
@@ -214,12 +216,12 @@ Vida y vínculos.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prala* roble |  | *prali* pino | *pralo* espina | *pralu* arbusto |
-| **E** | *prela* girasol | *prele* rosa (la flor) |  | *prelo* lirio, azucena | *prelu* pasto (hierba), grama |
+| **E** |  | *prele* rosa (la flor) |  | *prelo* lirio, azucena | *prelu* pasto (hierba), grama |
 | **I** | *prila* tronco | *prile* planta | *prili* tallo |  | *prilu* margarita |
 | **O** | *prola* raíz | *prole* huerta, plantación | *proli* flor | *prolo* bambú |  |
 | **U** | *prula* selva |  |  | *prulo* semilla |  |
 
-**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
+**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *prelubase* herbívoro, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *preluyodi* pampa, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
 
 ## R-X: Cuidados médicos
 
@@ -261,7 +263,7 @@ Vida y altura.
 | **O** | *proza* lo absoluto | *proze* necesidad absoluta | *prozi* contingencia |  | *prozu* la nada |
 | **U** | *pruza* el Uno, unidad de todo |  | *pruzi* dualidad |  | *pruzu* multiplicidad |
 
-**Palabras más largas:** *prazavi* trascender, *prazoki* canino, cánido, *prazovi* ladrar.
+**Palabras más largas:** *prazavi* trascender, *prazoki* canino, cánido, *prazoprotu* pulga, *prazovi* ladrar.
 
 ## Contrarios con R
 

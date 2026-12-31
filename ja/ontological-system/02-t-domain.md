@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -106,8 +106,8 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tara* 捕食者 | *tare* 雑食動物 | *tari* 食物連鎖 | *taro* 草食動物 | *taru* 分解者 |
-| **E** | *tera* 生物多様性 | *tere* 生態系 | *teri* 自然環境 | *tero* 汚染 | *teru* 森林破壊 |
+| **A** | *tara* 捕食者 |  | *tari* 食物連鎖 |  | *taru* 分解者 |
+| **E** |  | *tere* 生態系 |  | *tero* 汚染、公害 |  |
 
 ## T-S：期限と速さ
 
@@ -174,12 +174,12 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *tala* 竜巻 |  |  | *talo* つむじ風 |  |
-| **E** | *tela* 大雨 |  |  |  | *telu* 雨 |
+| **A** | *tala* 竜巻 |  |  |  |  |
+| **E** |  |  |  |  | *telu* 雨 |
 | **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
 | **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*teluvavo* ワイパー、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機。
+**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*telusa* 大雨、*teluvavo* ワイパー、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機、*tilovulo* つむじ風、*tiloyodi* ステップ（草原）。
 
 ## T-X：未来
 

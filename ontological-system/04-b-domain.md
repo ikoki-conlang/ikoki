@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/04-b-domain.md) · [Español](../es/ontological-system/04-b-domain.md) · [日本語](../ja/ontological-system/04-b-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ Person and making.
 | **O** | *bova* to run | *bove* to jump | *bovi* to walk | *bovo* to stroll slowly |  |
 | **U** | *buva* to kick |  | *buvi* to step on, step | *buvo* liver | *buvu* to smell |
 
-**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bevipreku* tenuto, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovagori* allegro, *bovagube* track and field, *bovagubedi* treadmill, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *bovidosu* trailing stop, *bovigube* walk, hike, *bovinoki* moving average, *bovinokisa* long moving average, *bovinokisu* short moving average, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
+**Longer words:** *bavudi* picnic, *bevabi* flight attendant, *bevare* seagull, *bevari* swallow, *bevati* flight, *bevidi* handle, *bevipreku* tenuto, *bivava* to shake, *bivuhi* asthma, *bivuvu* to snore, *bovagori* allegro, *bovagube* track and field, *bovagubedi* treadmill, *bovaprado* ostrich, *bovari* rhea, *bovedi* trampoline, *bovera* kangaroo, *bovevo* to bounce, *bovibi* pedestrian, *bovidosu* trailing stop, *bovigube* walk, hike, *bovinoki* moving average, *bovinokisa* long moving average, *bovinokisu* short moving average, *boviti* parade, *bovivu* to limp, *bovori* sloth, *buvobeha* hepatitis, *buvuri* basil.
 
 ## B-R: Health and life
 
@@ -142,7 +142,7 @@ Person and life.
 | **O** |  | *bore* infection |  |  | *boru* fever |
 | **U** | *bura* wound | *bure* medicine, remedy | *buri* symptom |  | *buru* surgery |
 
-**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *beriduse* stretcher, *berikopi* medical certificate, *berivimo* medical care, *berivolu* probe, catheter, *birabi* midwife, *birodumo* intensive care, ICU, *birogemi* birthday, *birokeyi* biology, *birokopi* birth certificate, *birosigo* oxygen, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
+**Longer words:** *baruvi* to faint, *berebi* patient, *berevi* to treat, *beridumo* doctor's office, *beriduse* stretcher, *berihuko* siren, *berikopi* medical certificate, *berivido* ambulance, *berivimo* medical care, *berivolu* probe, catheter, *birabi* midwife, *birodeba* biodiversity, *birodiso* natural environment, *birodumo* intensive care, ICU, *birogemi* birthday, *birokeyi* biology, *birokopi* birth certificate, *birosigo* oxygen, *birovi* to live, *borevi* to infect, *burebeha* side effect, *buregeba* pill, tablet, *bureleza* active ingredient, *burevi* to medicate, *buruvi* to operate (surgery), *eribovi* to hurt.
 
 ## B-S: Outside of the body
 
@@ -169,7 +169,7 @@ Person and comparison.
 | **I** | *bifa* nape | *bife* belly |  |  | *bifu* buttock, bottom |
 | **O** |  | *bofe* eyebrow |  |  | *bofu* shoulder |
 
-**Longer words:** *bafosodi* lower back, *befidi* facade, *befihi* charm, *befisi* portrait, *befiso* pimple, acne, *befisu* wrinkle, *befivibe* mask, *befivosu* electric shaver, shaver, *bifedi* navel, belly button, *bifehoma* constipation, *bifevaso* cesarean section, *bifevi* to do sit-ups, sit-up, *bifevibe* shirt, *bofuvibe* bra.
+**Longer words:** *bafodela* back (reverse side), *bafosodi* lower back, *befidela* front, *befidi* facade, *befihi* charm, *befisi* portrait, *befiso* pimple, acne, *befisu* wrinkle, *befivibe* mask, *befivosu* electric shaver, shaver, *bifedi* navel, belly button, *bifehoma* constipation, *bifevaso* cesarean section, *bifevi* to do sit-ups, sit-up, *bifevibe* shirt, *bofuvibe* bra.
 
 ## B-H: What the mouth and hands do
 
@@ -210,7 +210,7 @@ Person and place.
 | **O** | *boda* stomach | *bode* bladder |  | *bodo* gland |  |
 | **U** |  |  |  |  | *budu* kidney |
 
-**Longer words:** *badeberi* cardiologist, *badebihe* stethoscope, *badeva* to throb, *badevi* to beat (heart), *badobeha* tonsillitis, *badovi* to choke, *bedubi* dentist, *bedubuye* gums (of the mouth), *bedudu* tooth cavity, cavity, *bedupaso* dental braces, braces, *bedupovi* toothpaste, *beduproda* alligator, caiman, *bedupudo* ivory, *beduvavo* toothbrush, *beduvolu* dental floss, *bodabeha* gastritis, *bodaplisa* to vomit, *bodaproxa* vomit, *bodapuze* gas (in the belly), *bodavi* to burp, burp, *bodayudo* ulcer.
+**Longer words:** *badeberi* cardiologist, *badebihe* stethoscope, *badeva* to throb, *badevi* to beat (heart), *badobeha* tonsillitis, *badovi* to choke, *bedubi* dentist, *bedubuye* gums (of the mouth), *bedudu* tooth cavity, cavity, *bedupaso* dental braces, braces, *bedupovi* toothpaste, *beduproda* alligator, caiman, *bedupudo* ivory, *bedusa* tusk, *beduvavo* toothbrush, *beduvolu* dental floss, *beduxivo* gear (cogwheel), *bodabeha* gastritis, *bodaplisa* to vomit, *bodaproxa* vomit, *bodapuze* gas (in the belly), *bodavi* to burp, burp, *bodayudo* ulcer.
 
 ## B-L: Blood relatives, by generation
 
@@ -261,12 +261,12 @@ Person and height.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *baza* to hurl |  | *bazi* to throw |  | *bazu* to let go of, to let fall |
-| **E** | *beza* to take off (fly) | *beze* to glide | *bezi* to float | *bezo* to land | *bezu* to sink |
-| **I** |  | *bize* to float on water | *bizi* to swim | *bizo* neck | *bizu* to dive |
+| **E** |  | *beze* to glide |  | *bezo* to land |  |
+| **I** |  |  | *bizi* to swim | *bizo* neck | *bizu* to dive |
 | **O** |  |  |  | *bozo* to spill, to pour |  |
 | **U** | *buza* to toss up |  |  |  |  |
 
-**Longer words:** *baziva* withdrawal, *bezeri* stingray, *bezesi* drone, *bezodi* runway, *bezusi* anchor, *bizoboru* mumps, *bizori* llama, *bizovoni* scarf, *bizoyudo* neckline, *bizubi* diver, *buzavi* to do acrobatics, acrobatics.
+**Longer words:** *baziva* withdrawal, *bezeri* stingray, *bezesi* drone, *bezodi* runway, *bizoboru* mumps, *bizori* llama, *bizovoni* scarf, *bizoyudo* neckline, *bizubi* diver, *buzavi* to do acrobatics, acrobatics.
 
 ## B-P: Animal parts
 
@@ -274,7 +274,7 @@ Person and matter.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *bape* wing | *bapi* snout | *bapo* tusk | *bapu* beak |
+| **A** |  | *bape* wing | *bapi* snout |  | *bapu* beak |
 | **E** |  | *bepe* hump |  | *bepo* scale (of an animal) |  |
 | **I** |  |  |  |  | *bipu* claw |
 | **O** | *bopa* horn | *bope* mane |  |  |  |

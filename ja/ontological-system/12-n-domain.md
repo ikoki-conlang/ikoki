@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -96,7 +96,7 @@ _バージョン0.070a_
 | **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 |  |
 | **U** |  |  | *numi* 借金 |  | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namedosu* 証拠金、*namehemu* 強欲（市場の）、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevemi* 投資銀行、*namevi* 後援する、*namivi* 稼ぐ、*nemagime* 競売、オークション、*nemakera* 指値注文、*nemakopi* 値札、*nimasa* 好況（景気の拡大）、*nimasu* 不況、*nimati* 景気循環、*nimivu* 密輸、*nimobi* 供給者、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numuvi* お金を借りている。
+**もっと長い単語：** *namedosu* 証拠金、*namehemu* 強欲（市場の）、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevemi* 投資銀行、*namevi* 後援する、*namevido* タクシー、*namivi* 稼ぐ、*nemagime* 競売、オークション、*nemakera* 指値注文、*nemakopi* 値札、*nimasa* 好況（景気の拡大）、*nimasu* 不況、*nimati* 景気循環、*nimivu* 密輸、*nimobi* 供給者、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numuvi* お金を借りている。
 
 ## N-G：信号と通信
 

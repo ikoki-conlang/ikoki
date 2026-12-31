@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · Español · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ Materia y tiempo.
 | **I** |  |  | *piti* negociación |  |  |
 | **O** |  | *pote* óxido, herrumbre |  | *poto* ceniza |  |
 
-**Palabras más largas:** *petukiso* spam, *petusi* residuo, *potevi* oxidarse.
+**Palabras más largas:** *petukiso* spam, *petuprotu* mosca, *petusi* residuo, *potevi* oxidarse.
 
 
 ## P-B: Madera y fibra
@@ -121,7 +121,7 @@ Materia y sentimiento.
 | **A** | *pama* plástico |  |  |  |  |
 | **E** | *pema* goma, caucho, goma de borrar |  |  | *pemo* gel |  |
 
-**Palabras más largas:** *pemabedu* dentadura postiza, *pemavulo* goma elástica, elástico.
+**Palabras más largas:** *pemabedu* dentadura postiza, *pemavulo* goma elástica, elástico, *pemaxivo* neumático, llanta, *pemaxivovi* derrapar, patinar con el auto.
 
 ## P-G: Fuego
 
@@ -130,9 +130,9 @@ Materia y ritmo.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **O** |  |  | *pogi* fuego |  |  |
-| **U** | *puga* fogata | *puge* llama (del fuego) |  | *pugo* brasa | *pugu* chispa |
+| **U** | *puga* fogata |  |  |  | *pugu* chispa |
 
-**Palabras más largas:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fuegos artificiales, *pogihuko* polémica, *pogikeyi* termodinámica, *pogipano* hollín, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar, *pugesu* encendedor.
+**Palabras más largas:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fuegos artificiales, *pogihuko* polémica, *pogikeyi* termodinámica, *pogipano* hollín, *pogipilo* alcohol, *pogipodu* volcán, *pogiri* fénix, *pogisapo* brasa, *pogisodi* llama (del fuego), *pogisu* encendedor, *pogiva* lava, *pogivehi* guante de cocina, *pogivi* quemar.
 
 ## P-V: Material de obra, pegamento y pintura
 
@@ -193,13 +193,13 @@ Materia y lugar.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pada* terrón | *pade* peñasco, roca |  | *pado* cascajo |  |
-| **E** | *peda* barro, lodo | *pede* arcilla | *pedi* tierra |  | *pedu* fango |
+| **A** | *pada* terrón |  |  |  |  |
+| **E** | *peda* barro, lodo | *pede* arcilla | *pedi* tierra |  |  |
 | **I** |  | *pide* vidrio |  |  |  |
 | **O** |  |  |  |  | *podu* montaña |
 | **U** |  |  |  | *pudo* piedra |  |
 
-**Palabras más largas:** *pedinimo* commodity, *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedivavo* pala, *pedivela* gravedad, *pedivi* cavar, *pidegeba* canica, bolita, *pudodega* losa, *pudokeyi* geología, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudoseki* mosaico, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
+**Palabras más largas:** *pedadofa* manglar, *pedaduxo* pantano, *pedasu* fango, *pedinimo* commodity, *pediprulo* maní, cacahuate, *pedipudo* ladrillo, *pedipule* petróleo, *pedisu* terreno, *pedivavo* pala, *pedivela* gravedad, *pedivi* cavar, *pidegeba* canica, bolita, *podudipo* barranco, acantilado, *podudoya* meseta, *pudodega* losa, *pudokeyi* geología, *pudopeda* argamasa, *pudoprane* coco, *pudopraneri* castaña de cajú, anacardo, *pudori* musgo, *pudosa* peñasco, roca, *pudoseki* mosaico, *pudosu* cascajo, *pudovavo* pico (herramienta), *pudovosu* hormigonera.
 
 ## P-L: Agua, aceite y hielo
 
@@ -213,7 +213,7 @@ Materia y vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** | *pula* chorro | *pule* aceite |  |  |  |
 
-**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *peligeba* granizo, *peligube* hockey, *pelipodu* iceberg, *pilobi* plomero, *pilodave* tubo, caño, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *pilopozavi* cocinar al vapor, *piloprado* pato, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *pilozare* refracción, *piluvi* salpicar, *polosi* embudo, *pulavi* enjuagar, *puleprane* aceituna, *pulepriko* pintura al óleo.
+**Palabras más largas:** *paluri* menta, hierbabuena, *pelidi* congelador, *peligeba* granizo, *peligube* hockey, *pelipodu* iceberg, *pilobi* plomero, *pilobivo* flotar en el agua, *pilodave* tubo, caño, *pilokena* colador fino, *pilokenavi* colar, *piloplisa* derramarse, filtrarse, *pilopozavi* cocinar al vapor, *piloprado* pato, *pilopradosa* ganso, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporarse, *pilore* gotera, gotear, *pilosevu* acuarela, *pilovi* ondular, *pilovoni* compresa húmeda, *piloyudo* pozo, *pilozare* refracción, *piluvi* salpicar, *polosi* embudo, *pulavi* enjuagar, *puleprane* aceituna, *pulepriko* pintura al óleo.
 
 ## P-X: Posición en la disputa
 
@@ -244,7 +244,7 @@ Materia y altura.
 | **O** | *poza* humo |  |  |  |  |
 | **U** |  | *puze* aire |  |  | *puzu* vacío (sin aire) |
 
-**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozakopi* cigarrillo, *pozaprifo* tocino, *pozasi* whisky, *pozasigo* dióxido de carbono, *pozavi* fumar, *puzebeha* bronquitis, *puzegeba* globo, *puzehoma* falta de aire, *puzepaso* aluminio, *puzesigo* nitrógeno, *puzeva* jadear.
+**Palabras más largas:** *pozadi* chimenea (conducto de humo), *pozakopi* cigarrillo, *pozaprifo* tocino, *pozasi* whisky, *pozasigo* dióxido de carbono, *pozavi* fumar, *puzebeha* bronquitis, *puzebivo* flotar, *puzegeba* globo, *puzehoma* falta de aire, *puzepaso* aluminio, *puzesigo* nitrógeno, *puzeva* jadear, *puzevubo* paracaídas.
 
 ## Contrarios con P
 

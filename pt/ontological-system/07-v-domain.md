@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Fazer e tempo.
 | **O** | *vota* motor | *vote* biela |  | *voto* cilindro |  |
 | **U** | *vuta* escapamento |  | *vuti* arrefecimento |  | *vutu* radiador |
 
-**Palavras maiores:** *vitisi* marcha do carro, *vitivi* trocar de marcha, *votasi* virabrequim, *votavaso* motosserra, serra elétrica.
+**Palavras maiores:** *vitisi* marcha do carro, *vitivi* trocar de marcha, *votasi* virabrequim, *votavaso* motosserra, serra elétrica, *votaxivo* transmissão.
 
 ## V-K: Aparelhos elétricos
 
@@ -116,7 +116,7 @@ Fazer e ritmo.
 | **O** | *voga* bomba | *voge* major |  | *vogo* tenente |  |
 | **U** | *vuga* coronel |  | *vugi* golpe |  | *vugu* sargento |
 
-**Palavras maiores:** *vagasu* gatilho, de arma, *vagosa* canhão, *vagotona* batalha, *vegevi* atirar, com arma, *vogapaso* urânio, *vogasa* míssil, *vogati* explosão, *vogavi* explodir.
+**Palavras maiores:** *vagasu* gatilho, de arma, *vagopreta* vespa, *vagosa* canhão, *vagotona* batalha, *vegevi* atirar, com arma, *vogapaso* urânio, *vogasa* míssil, *vogati* explosão, *vogavi* explodir.
 
 ## V-V: Ferramentas
 
@@ -212,7 +212,7 @@ Fazer e lugar.
 | **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto |  | *vudu* parada, de ônibus |
 
-**Palavras maiores:** *vadebi* passageiro, *vadekezi* aventura, *vadekezibi* aventureiro, aventureira, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodipabe* mastro, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
+**Palavras maiores:** *vadebi* passageiro, *vadekezi* aventura, *vadekezibi* aventureiro, aventureira, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodidumo* baía, *vodipabe* mastro, *vodipaso* âncora, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
 
 ## V-L: Fios, joias e bolsas
 
@@ -226,7 +226,7 @@ Fazer e vínculos.
 | **O** |  | *vole* mochila |  | *volo* estojo | *volu* fio |
 | **U** | *vula* máquina de costura |  | *vuli* dedal | *vulo* anel | *vulu* porta-moedas |
 
-**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
+**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velavido* reboque, *velaxivo* polia, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulopresa* rosquinha.
 
 ## V-X: Roupas e tecelagem
 
@@ -261,11 +261,9 @@ Fazer e altura.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaza* nave espacial | *vaze* helicóptero | *vazi* aeronave | *vazo* paraquedas |  |
-| **E** | *veza* ambulância | *veze* viatura | *vezi* táxi | *vezo* trator | *vezu* reboque |
+| **A** | *vaza* nave espacial |  | *vazi* aeronave |  |  |
+| **E** |  | *veze* viatura |  | *vezo* trator |  |
 | **O** |  | *voze* saco |  |  |  |
-
-**Palavras maiores:** *vezahi* sirene.
 
 
 ## Contrários com V

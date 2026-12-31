@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -96,7 +96,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta, o que se paga | *nomi* moeda | *nomo* compra |  |
 | **U** |  |  | *numi* dívida |  | *numu* devedor |
 
-**Palavras maiores:** *namedosu* margem de garantia, *namehemu* ganância, *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *nameprebi* lavagem de dinheiro, *namesi* cofre, *namevemi* banco de investimento, *namevi* patrocinar, *namivi* ganhar pelo trabalho, *nemagime* leilão, *nemakera* ordem limitada, *nemakopi* etiqueta de preço, *nimasa* expansão econômica, *nimasu* recessão, *nimati* ciclo econômico, *nimivu* contrabando, *nimobi* fornecedor, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numuvi* dever dinheiro.
+**Palavras maiores:** *namedosu* margem de garantia, *namehemu* ganância, *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *nameprebi* lavagem de dinheiro, *namesi* cofre, *namevemi* banco de investimento, *namevi* patrocinar, *namevido* táxi, *namivi* ganhar pelo trabalho, *nemagime* leilão, *nemakera* ordem limitada, *nemakopi* etiqueta de preço, *nimasa* expansão econômica, *nimasu* recessão, *nimati* ciclo econômico, *nimivu* contrabando, *nimobi* fornecedor, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numuvi* dever dinheiro.
 
 ## N-G: Sinal e rede
 

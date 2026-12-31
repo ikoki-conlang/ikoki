@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/04-b-domain.md) · [Português](../../pt/ontological-system/04-b-domain.md) · Español · [日本語](../../ja/ontological-system/04-b-domain.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -128,7 +128,7 @@ Persona y hacer.
 | **O** | *bova* correr | *bove* saltar | *bovi* caminar | *bovo* caminar despacio |  |
 | **U** | *buva* patear |  | *buvi* pisar, paso | *buvo* hígado | *buvu* oler |
 
-**Palabras más largas:** *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* cinta de correr, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *bovidosu* stop móvil, *bovigube* caminata, *bovinoki* media móvil, *bovinokisa* media móvil larga, *bovinokisu* media móvil corta, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso, *buvobeha* hepatitis, *buvuri* albahaca.
+**Palabras más largas:** *bavudi* picnic, *bevabi* azafata, auxiliar de vuelo, *bevare* gaviota, *bevari* golondrina, *bevati* vuelo, *bevidi* mango (para agarrar), asa, *bevipreku* tenuto, *bivava* sacudir, *bivuhi* asma, *bivuvu* roncar, *bovagori* allegro, *bovagube* atletismo, *bovagubedi* cinta de correr, *bovaprado* avestruz, *bovari* ñandú, *bovedi* cama elástica, trampolín, *bovera* canguro, *bovevo* rebotar, *bovibi* peatón, *bovidosu* stop móvil, *bovigube* caminata, *bovinoki* media móvil, *bovinokisa* media móvil larga, *bovinokisu* media móvil corta, *boviti* desfile, *bovivu* cojear, *bovori* oso perezoso, *buvobeha* hepatitis, *buvuri* albahaca.
 
 ## B-R: Salud y vida
 
@@ -142,7 +142,7 @@ Persona y vida.
 | **O** |  | *bore* infección |  |  | *boru* fiebre |
 | **U** | *bura* herida | *bure* remedio, medicina | *buri* síntoma |  | *buru* cirugía |
 
-**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *beriduse* camilla, *berikopi* certificado médico, *berivimo* atención médica, *berivolu* sonda, *birabi* partera, matrona, *birodumo* terapia intensiva, UCI, *birogemi* cumpleaños, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birosigo* oxígeno, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
+**Palabras más largas:** *baruvi* desmayarse, *berebi* paciente, *berevi* tratar, *beridumo* consultorio, *beriduse* camilla, *berihuko* sirena de alarma, *berikopi* certificado médico, *berivido* ambulancia, *berivimo* atención médica, *berivolu* sonda, *birabi* partera, matrona, *birodeba* biodiversidad, *birodiso* medio ambiente, *birodumo* terapia intensiva, UCI, *birogemi* cumpleaños, *birokeyi* biología, *birokopi* partida de nacimiento, acta de nacimiento, *birosigo* oxígeno, *birovi* vivir, *borevi* infectar, *burebeha* efecto secundario, *buregeba* comprimido, pastilla, *bureleza* principio activo, *burevi* medicar, *buruvi* operar (en cirugía), *eribovi* doler.
 
 ## B-S: El cuerpo por fuera
 
@@ -169,7 +169,7 @@ Persona y comparación.
 | **I** | *bifa* nuca | *bife* barriga |  |  | *bifu* nalga, trasero |
 | **O** |  | *bofe* ceja |  |  | *bofu* hombro |
 
-**Palabras más largas:** *bafosodi* zona lumbar, *befidi* fachada, *befihi* encanto (de una persona), *befisi* retrato, *befiso* espinilla, grano, acné, *befisu* arruga, *befivibe* máscara, *befivosu* afeitadora eléctrica, afeitadora, *bifedi* ombligo, *bifehoma* estreñimiento, *bifevaso* cesárea, *bifevi* hacer abdominales, abdominal, *bifevibe* camisa, *bofuvibe* sostén, brasier.
+**Palabras más largas:** *bafodela* reverso, la parte de atrás, *bafosodi* zona lumbar, *befidela* frente, la parte delantera, *befidi* fachada, *befihi* encanto (de una persona), *befisi* retrato, *befiso* espinilla, grano, acné, *befisu* arruga, *befivibe* máscara, *befivosu* afeitadora eléctrica, afeitadora, *bifedi* ombligo, *bifehoma* estreñimiento, *bifevaso* cesárea, *bifevi* hacer abdominales, abdominal, *bifevibe* camisa, *bofuvibe* sostén, brasier.
 
 ## B-H: Lo que hacen la boca y las manos
 
@@ -210,7 +210,7 @@ Persona y lugar.
 | **O** | *boda* estómago | *bode* vejiga |  | *bodo* glándula |  |
 | **U** |  |  |  |  | *budu* riñón |
 
-**Palabras más largas:** *badeberi* cardiólogo, *badebihe* estetoscopio, *badeva* palpitar, *badevi* latir, *badobeha* amigdalitis, *badovi* atragantarse, *bedubi* dentista, *bedubuye* encía, *bedudu* caries, *bedupaso* frenos dentales, brackets, *bedupovi* pasta de dientes, dentífrico, *beduproda* caimán, yacaré, *bedupudo* marfil, *beduvavo* cepillo de dientes, *beduvolu* hilo dental, *bodabeha* gastritis, *bodaplisa* vomitar, *bodaproxa* vómito, *bodapuze* gases, *bodavi* eructar, eructo, *bodayudo* úlcera.
+**Palabras más largas:** *badeberi* cardiólogo, *badebihe* estetoscopio, *badeva* palpitar, *badevi* latir, *badobeha* amigdalitis, *badovi* atragantarse, *bedubi* dentista, *bedubuye* encía, *bedudu* caries, *bedupaso* frenos dentales, brackets, *bedupovi* pasta de dientes, dentífrico, *beduproda* caimán, yacaré, *bedupudo* marfil, *bedusa* colmillo, *beduvavo* cepillo de dientes, *beduvolu* hilo dental, *beduxivo* engranaje, *bodabeha* gastritis, *bodaplisa* vomitar, *bodaproxa* vómito, *bodapuze* gases, *bodavi* eructar, eructo, *bodayudo* úlcera.
 
 ## B-L: Parientes de sangre, por generación
 
@@ -261,12 +261,12 @@ Persona y altura.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *baza* arrojar |  | *bazi* lanzar, tirar |  | *bazu* soltar de la mano, dejar |
-| **E** | *beza* despegar, alzar vuelo | *beze* planear (en el aire) | *bezi* flotar | *bezo* aterrizar, posarse | *bezu* hundirse |
-| **I** |  | *bize* flotar en el agua | *bizi* nadar | *bizo* cuello | *bizu* bucear, zambullirse |
+| **E** |  | *beze* planear (en el aire) |  | *bezo* aterrizar, posarse |  |
+| **I** |  |  | *bizi* nadar | *bizo* cuello | *bizu* bucear, zambullirse |
 | **O** |  |  |  | *bozo* derramar, verter |  |
 | **U** | *buza* lanzar hacia arriba |  |  |  |  |
 
-**Palabras más largas:** *baziva* retiro, *bezeri* raya (el pez), mantarraya, *bezesi* dron, *bezodi* pista de aterrizaje, *bezusi* ancla, *bizoboru* paperas, *bizori* llama (el animal), *bizovoni* bufanda, *bizoyudo* escote, *bizubi* buzo, *buzavi* hacer acrobacias, acrobacia.
+**Palabras más largas:** *baziva* retiro, *bezeri* raya (el pez), mantarraya, *bezesi* dron, *bezodi* pista de aterrizaje, *bizoboru* paperas, *bizori* llama (el animal), *bizovoni* bufanda, *bizoyudo* escote, *bizubi* buzo, *buzavi* hacer acrobacias, acrobacia.
 
 ## B-P: Partes de animales
 
@@ -274,7 +274,7 @@ Persona y materia.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** |  | *bape* ala | *bapi* hocico | *bapo* colmillo | *bapu* pico de ave |
+| **A** |  | *bape* ala | *bapi* hocico |  | *bapu* pico de ave |
 | **E** |  | *bepe* joroba |  | *bepo* escama |  |
 | **I** |  |  |  |  | *bipu* garra |
 | **O** | *bopa* cuerno | *bope* melena |  |  |  |

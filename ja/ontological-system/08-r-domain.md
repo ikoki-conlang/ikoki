@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prope* キャベツ |  | *propo* レタス |  |
 | **U** | *prupa* なす |  | *prupi* 野菜、豆類 |  | *prupu* ビーツ |
 
-**もっと長い単語：** *prapabi* 農業をする人、*prapibi* 農民、*prapiru* 害虫（作物の）、*prapivi* 栽培する、*prepera* 水牛、バッファロー、*pripasa* コンバイン（収穫機）、*pripuvi* 種をまく、*properi* ブロッコリー、*propori* セロリ。
+**もっと長い単語：** *prapabi* 農業をする人、*prapibi* 農民、*prapiru* 害虫（作物の）、*prapivi* 栽培する、*prepera* 水牛、バッファロー、*prepuki* 爬虫類、*pripasa* コンバイン（収穫機）、*pripuvi* 種をまく、*properi* ブロッコリー、*propori* セロリ。
 
 ## R-T：虫と小さな生き物
 
@@ -47,13 +47,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prata* とんぼ |  | *prati* あり | *prato* すずめばち | *pratu* 蚊 |
-| **E** | *preta* みつばち | *prete* 甲虫 | *preti* ねずみ | *preto* こおろぎ | *pretu* のみ（虫） |
-| **I** | *prita* せみ | *prite* くも | *priti* ばった | *prito* はえ | *pritu* しらみ |
-| **O** | *prota* かえる | *prote* ゴキブリ |  | *proto* みみず | *protu* 昆虫 |
-| **U** | *pruta* ビーバー | *prute* りす |  | *pruto* ちょう |  |
+| **A** | *prata* とんぼ |  | *prati* あり |  | *pratu* 蚊 |
+| **E** | *preta* みつばち | *prete* 甲虫 | *preti* ねずみ | *preto* こおろぎ |  |
+| **I** | *prita* せみ | *prite* くも | *priti* ばった |  | *pritu* しらみ |
+| **O** |  | *prote* ゴキブリ |  | *proto* みみず | *protu* 昆虫 |
+| **U** | *pruta* ビーバー |  | *pruti* うさぎ | *pruto* ちょう |  |
 
-**もっと長い単語：** *pratira* ありくい、*prativi* しびれる、ちくちくする、*pretasi* はちの巣（箱）、*pretavi* ぶんぶん鳴る、*pretiki* げっ歯類、*pretivi* かじる、*pritedi* くもの巣、*priteki* クモ類、*protaki* 両生類、*protuboru* デング熱、*protusepa* 殺虫剤、*protutu* 幼虫、*prutodiso* 繭、*prutori* 蛾、*prutovolu* 絹。
+**もっと長い単語：** *pratira* ありくい、*prativi* しびれる、ちくちくする、*pretasi* はちの巣（箱）、*pretavi* ぶんぶん鳴る、*pretiki* げっ歯類、*pretivi* かじる、*pritedi* くもの巣、*priteki* クモ類、*protuboru* デング熱、*protusepa* 殺虫剤、*protutu* 幼虫、*prutitu* 子うさぎ、*prutodiso* 繭、*prutori* 蛾、*prutovolu* 絹。
 
 ## R-K：五感
 
@@ -103,13 +103,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *praga* ふくろう | *prage* はやぶさ、たか | *pragi* はと | *prago* おうむ | *pragu* すずめ |
-| **E** |  | *prege* 虎 | *pregi* 羊 | *prego* おおかみ | *pregu* きつね |
-| **I** | *priga* 象 | *prige* 熊 | *prigi* 鹿 | *prigo* うさぎ | *prigu* きりん |
-| **O** | *proga* ゴリラ | *proge* チンパンジー |  | *progo* ペンギン | *progu* 猿 |
-| **U** | *pruga* くじら | *pruge* いるか | *prugi* あざらし | *prugo* ライオン | *prugu* えび |
+| **A** | *praga* ふくろう |  | *pragi* はと |  | *pragu* すずめ |
+| **E** |  | *prege* 虎 | *pregi* 羊 | *prego* おおかみ |  |
+| **I** | *priga* 象 | *prige* 熊 | *prigi* 鹿 |  | *prigu* きりん |
+| **O** |  | *proge* チンパンジー |  | *progo* ペンギン | *progu* 猿 |
+| **U** | *pruga* くじら |  | *prugi* あざらし | *prugo* ライオン | *prugu* えび |
 
-**もっと長い単語：** *pregeri* ヒョウ、*pregito* 雄羊、*pregitu* 子羊、*pregivolu* 羊毛、ウール、*pregovi* 遠ぼえする、*preguru* イタチ、フェレット、*prigira* ヘラジカ、*prigiru* レイヨウ、*proguki* 霊長類、*prugaki* くじら類、*prugira* セイウチ、*prugovi* ほえる（ライオンなどが）、*pruguki* 甲殻類。
+**もっと長い単語：** *pregeri* ヒョウ、*pregito* 雄羊、*pregitu* 子羊、*pregivolu* 羊毛、ウール、*pregovi* 遠ぼえする、*prigira* ヘラジカ、*prigiru* レイヨウ、*proguki* 霊長類、*progusa* ゴリラ、*prugaki* くじら類、*prugira* セイウチ、*prugovi* ほえる（ライオンなどが）、*pruguki* 甲殻類。
 
 ## R-V：命
 
@@ -121,7 +121,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **E** | *preva* 進化 | *preve* 改善 | *previ* 変化、変身 | *prevo* 悪化 | *prevu* 衰え、腐敗 |
 | **I** | *priva* 種（生物の） | *prive* 品種 | *privi* 生き物 | *privo* 細胞 | *privu* 遺伝子 |
 | **O** | *prova* 自然選択 | *prove* 適応 | *provi* 遺伝 | *provo* 突然変異 |  |
-| **U** | *pruva* 界（生物の分類） | *pruve* 馬 | *pruvi* 生物の分類 | *pruvo* 属（生物の分類） | *pruvu* 亜種 |
+| **U** | *pruva* 界（生物の分類） | *pruve* 馬 | *pruvi* 生物の分類 |  | *pruvu* 亜種 |
 
 **もっと長い単語：** *previvi* 変える、*provovi* 突然変異する、*pruveki* 馬類、*pruveta* 雌馬、*pruvetu* 子馬、*pruveva* 乗馬、*pruvevupe* 騎士。
 
@@ -151,7 +151,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prose* サラダ | *prosi* ワイン | *proso* ソース |  |
 | **U** | *prusa* おつまみ、間食 | *pruse* 牛乳 | *prusi* 飲み物 |  | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidiso* レストラン、*presidori* パセリ、*presidu* 食料庫、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*presivibe* エプロン、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prisovaho* ティーポット、急須、*prosisi* 酢、*prosivesa* ワイングラス、*prusepresa* プリン、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
+**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibase* 雑食動物、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidiso* レストラン、*presidori* パセリ、*presidu* 食料庫、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*presivibe* エプロン、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prisovaho* ティーポット、急須、*prosisi* 酢、*prosivesa* ワイングラス、*prusepresa* プリン、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -179,6 +179,8 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prohe* 下痢 |  | *proho* たん（のどの） |  |
 | **U** | *pruha* 不眠症 |  | *pruhi* 睡眠障害 |  | *pruhu* 眠気 |
 
+**もっと長い単語：** *prehesu* 属（生物の分類）。
+
 ## R-N：果物と収穫
 
 命と量。
@@ -199,13 +201,13 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *prada* わし | *prade* がちょう | *pradi* 乳製品 | *prado* 鳥 | *pradu* にわとり |
+| **A** | *prada* わし |  | *pradi* 乳製品 | *prado* 鳥 | *pradu* にわとり |
 | **E** |  | *prede* 点滴、生理食塩水 |  | *predo* やぎ | *predu* 牛（雌） |
 | **I** | *prida* バーベキュー |  | *pridi* ハーブ、薬草 |  | *pridu* ハムスター |
-| **O** | *proda* 動物 | *prode* マグロ | *prodi* 爬虫類 | *prodo* かめ | *produ* とかげ |
-| **U** | *pruda* さめ | *prude* 魚 |  | *prudo* さけ、サーモン | *prudu* いわし |
+| **O** | *proda* 動物 | *prode* マグロ |  | *prodo* かめ |  |
+| **U** | *pruda* さめ | *prude* 魚 |  |  | *prudu* いわし |
 
-**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*predubi* カウボーイ、牛追い、*predubute* 雄牛、*preduki* 牛類、*predunuso* 牛の群れ、*predupetu* 牛ふん、堆肥、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodakezi* 寓話、*prodaplido* 狩りをする、*prodaplidobi* 猟師、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prodavimo* 牧畜、*prudebape* ひれ、*prudedi* 水族館、水槽、*prudesi* 釣り針、*prudevi* 釣りをする、魚をとる、*prudevimo* 漁業、釣り。
+**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*predubi* カウボーイ、牛追い、*predubute* 雄牛、*preduki* 牛類、*predunuso* 牛の群れ、*predupetu* 牛ふん、堆肥、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodakezi* 寓話、*prodaplido* 狩りをする、*prodaplidobi* 猟師、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prodavimo* 牧畜、*prudebape* ひれ、*prudedi* 水族館、水槽、*prudepriko* さけ、サーモン、*prudesi* 釣り針、*prudevi* 釣りをする、魚をとる、*prudevimo* 漁業、釣り。
 
 ## R-L：植物
 
@@ -214,12 +216,12 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *prala* オーク（かしの木） |  | *prali* 松の木 | *pralo* とげ | *pralu* やぶ、低木 |
-| **E** | *prela* ひまわり | *prele* ばら |  | *prelo* ユリ | *prelu* 草 |
+| **E** |  | *prele* ばら |  | *prelo* ユリ | *prelu* 草 |
 | **I** | *prila* 木の幹 | *prile* 植物 | *prili* 茎 |  | *prilu* ひな菊、デイジー |
 | **O** | *prola* 根 | *prole* 菜園 | *proli* 花 | *prolo* 竹 |  |
 | **U** | *prula* ジャングル |  |  | *prulo* 種（植物の） |  |
 
-**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
+**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*prelubase* 草食動物、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*preluyodi* パンパ（草原）、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
 
 ## R-X：医療
 
@@ -261,7 +263,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proza* 絶対 | *proze* 絶対的必然 | *prozi* 偶然性、偶有 |  | *prozu* 無 |
 | **U** | *pruza* 一者（万物の一体性） |  | *pruzi* 二元性 |  | *pruzu* 多数性 |
 
-**もっと長い単語：** *prazavi* 超越する、*prazoki* イヌ科の動物、*prazovi* ほえる（犬が）。
+**もっと長い単語：** *prazavi* 超越する、*prazoki* イヌ科の動物、*prazoprotu* のみ（虫）、*prazovi* ほえる（犬が）。
 
 ## Rのある反対語
 

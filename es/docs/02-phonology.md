@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.070a_
+_Versión 0.071a_
 
 ## Visión general
 
@@ -23,7 +23,7 @@ El orden de abajo es el orden de los temas. Mira [el sistema ontológico](09-ont
 | Letra | IPA | Tipo | Voz | Como en inglés | Como en español | Ejemplo |
 |---|---|---|---|---|---|---|
 | **P** | /p/ | oclusiva, labios | sorda | *p* de *spin* | *p* de *pato* | *pilo*, agua |
-| **T** | /t/ | oclusiva, punta de la lengua | sorda | *t* de *stop* | *t* de *tela* | *tine*, tiempo |
+| **T** | /t/ | oclusiva, punta de la lengua | sorda | *t* de *stop* | *t* de *telusa* | *tine*, tiempo |
 | **K** | /k/ | oclusiva, fondo de la lengua | sorda | *k* de *sky* | *c* de *casa* | *kahe*, libro |
 | **B** | /b/ | oclusiva, labios | sonora | *b* de *ball* | *b* de *hombre* | *bale*, madre |
 | **M** | /m/ | nasal, labios | sonora | *m* de *moon* | *m* de *mano* | *mera*, esperanza |

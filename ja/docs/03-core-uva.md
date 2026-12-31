@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · [Español](../../es/docs/03-core-uva.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 ## 定義
 
@@ -22,7 +22,7 @@ _バージョン0.070a_
 | 回数 | *kla* いつも | *kle* よく | *kli* ときどき | *klo* めったに～ない | *klu* 決して～ない |
 | 量 | *na* すべて | *ne* たくさん | *ni* いくつかの | *no* 少し | *nu* ひとつも～ない |
 | 確かさ | *ha* はい | *he* たぶんそう | *hi* もしかして | *ho* たぶん違う | *hu* いいえ |
-| 大きさ | *podu* 山 | *pade* 岩 | *pudo* 石 | *pado* 砂利 | *puyo* 砂 |
+| 大きさ | *podu* 山 | *pudosa* 岩 | *pudo* 石 | *pudosu* 砂利 | *puyo* 砂 |
 | 気持ち | *gla* 愛する | *gle* 好き | *gli* 何とも思わない | *glo* あまり好きではない | *glu* 憎む |
 
 ## 性質

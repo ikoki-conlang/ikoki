@@ -2,7 +2,7 @@
 
 *[English](../../docs/11-3D-spatial-coordinates.md) · Português · [Español](../../es/docs/11-3D-spatial-coordinates.md) · [日本語](../../ja/docs/11-3D-spatial-coordinates.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 ## Os três eixos
 
@@ -16,7 +16,7 @@ Três consoantes são as três direções do espaço. Cada uma é uma escala de 
 
 ## Posição
 
-Sozinhas, ou antes de uma coisa, estas palavras dizem onde a coisa está: *dure gi ze*, o sol está alto; *ze diro*, o galho alto.
+Sozinhas, ou antes de uma coisa, estas palavras dizem onde a coisa está: *dure gi ze*, o sol está alto; *ze direbohu*, o galho alto.
 
 Para colocar uma coisa em relação a outra, junte *-s*:
 
@@ -153,7 +153,7 @@ O movimento em 3D usa uma palavra por eixo, na mesma ordem: *axu uya uza*, da di
 ## Que consoante escolher
 
 - Para falar de uma **direção**, a palavra começa com o eixo: *zasi*, vertical.
-- Para falar de um **lugar**, ela começa com D: *dala* topo, *dalo* base.
+- Para falar de um **lugar**, ela começa com D: *dala* topo, *dalusi* base.
 - Para falar de um **movimento**, o eixo fica no meio: *ize*, subir.
 
 ## Dar direções

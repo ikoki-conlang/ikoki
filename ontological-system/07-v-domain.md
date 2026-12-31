@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ Making and time.
 | **O** | *vota* engine | *vote* connecting rod |  | *voto* cylinder |  |
 | **U** | *vuta* exhaust |  | *vuti* cooling system |  | *vutu* radiator |
 
-**Longer words:** *vitisi* gear (of a car), *vitivi* to shift gears, *votasi* crankshaft, *votavaso* chainsaw.
+**Longer words:** *vitisi* gear (of a car), *vitivi* to shift gears, *votasi* crankshaft, *votavaso* chainsaw, *votaxivo* drivetrain.
 
 ## V-K: Electrical devices
 
@@ -116,7 +116,7 @@ Making and rhythm.
 | **O** | *voga* bomb | *voge* major (military) |  | *vogo* lieutenant |  |
 | **U** | *vuga* colonel |  | *vugi* blow, coup |  | *vugu* sergeant |
 
-**Longer words:** *vagasu* trigger (of a gun), *vagosa* cannon, *vagotona* battle, *vegevi* to shoot, *vogapaso* uranium, *vogasa* missile, *vogati* explosion, *vogavi* to explode.
+**Longer words:** *vagasu* trigger (of a gun), *vagopreta* wasp, *vagosa* cannon, *vagotona* battle, *vegevi* to shoot, *vogapaso* uranium, *vogasa* missile, *vogati* explosion, *vogavi* to explode.
 
 ## V-V: Tools
 
@@ -212,7 +212,7 @@ Making and place.
 | **O** |  | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
 | **U** | *vuda* airport | *vude* port, harbor | *vudi* route |  | *vudu* stop (bus stop) |
 
-**Longer words:** *vadebi* passenger, *vadekezi* adventure, *vadekezibi* adventurer, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodipabe* mast, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
+**Longer words:** *vadebi* passenger, *vadekezi* adventure, *vadekezibi* adventurer, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodidumo* bay, *vodipabe* mast, *vodipaso* anchor, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
 
 ## V-L: Threads, jewels and bags
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velavido* trailer, tow truck, *velaxivo* pulley, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 
@@ -261,11 +261,9 @@ Making and height.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaza* spaceship | *vaze* helicopter | *vazi* aircraft | *vazo* parachute |  |
-| **E** | *veza* ambulance | *veze* patrol car | *vezi* taxi | *vezo* tractor | *vezu* trailer, tow truck |
+| **A** | *vaza* spaceship |  | *vazi* aircraft |  |  |
+| **E** |  | *veze* patrol car |  | *vezo* tractor |  |
 | **O** |  | *voze* sack |  |  |  |
-
-**Longer words:** *vezahi* siren.
 
 
 ## Opposites with V

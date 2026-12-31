@@ -348,7 +348,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Bi gle oki pi eto. | She likes to read at night. | Ela gosta de ler à noite. |
 | Hu ake ki bi afli. | I don't know where he lives. | Eu não sei onde ele mora. |
 | Uku mi priso lu prusu? | Do you want coffee or tea? | Você quer café ou chá? |
-| Bota mi ohi pi doba. | The girl wants to play in the park. | A menina quer brincar no parque. |
+| Bota mi ohi pi dobidofa. | The girl wants to play in the park. | A menina quer brincar no parque. |
 | Kahe gi epi vile. | The book is inside the bag. | O livro está dentro da bolsa. |
 | Usa desi, emo. | Close the door, please. | Feche a porta, por favor. |
 | Atizu ba eda pu dopu. | Tomorrow I am going to the market. | Amanhã eu vou ao mercado. |
@@ -510,21 +510,21 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Agisu telu to ilo dayo pi dobi uzita pi eto. | The heavy rain caused a flood in the city last night. | A chuva forte causou uma enchente na cidade ontem à noite. |
+| Agisu telu to ilo devideru pi dobi uzita pi eto. | The heavy rain caused a flood in the city last night. | A chuva forte causou uma enchente na cidade ontem à noite. |
 | Ino duni bola to udi diso. | At least twenty families lost their homes. | Pelo menos vinte famílias perderam a casa. |
-| Dobimoba to hona tivi pa deyi. | The mayor declared a state of emergency. | O prefeito declarou situação de emergência. |
-| Vefe to deyavi une bito la uno prazo. | The firefighters rescued three people and a dog. | Os bombeiros resgataram três pessoas e um cachorro. |
+| Dobimoba to hona tivi pa deyeti. | The mayor declared a state of emergency. | O prefeito declarou situação de emergência. |
+| Vefe to deyesavi une bito la uno prazo. | The firefighters rescued three people and a dog. | Os bombeiros resgataram três pessoas e um cachorro. |
 | Ale vepi, num to ira. | According to the police, nobody died. | Segundo a polícia, ninguém morreu. |
 | Pilo to agi izo tizi pi tone. | The water began to go down this morning. | A água começou a baixar hoje de manhã. |
 | Dako te ge oviso su tano ono. | The schools will stay closed until Friday. | As escolas ficarão fechadas até sexta-feira. |
-| Mibe pa debi to aiha kisovi presi, pilo la bure. | The state government promised to send food, water and medicine. | O governo do estado prometeu enviar comida, água e remédios. |
+| Mibe pa dabesu to aiha kisovi presi, pilo la bure. | The state government promised to send food, water and medicine. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibe pu dege. | Anyone who wants to help can take clothes to the gymnasium. | Quem quiser ajudar pode levar roupas ao ginásio. |
 | Taka gi fe telu pi tanosodi. | The forecast is for more rain over the weekend. | A previsão é de mais chuva para o fim de semana. |
 | Nema pa vidopule ahimu te ize pi ado tune. | The price of gasoline should go up next month. | O preço da gasolina deve subir no mês que vem. |
 | Kiyu to aiku zido afa pedi. | Scientists discovered a planet similar to Earth. | Cientistas descobriram um planeta parecido com a Terra. |
 | No atrikopi to imi atrigemi. | The election was decided by a few votes. | A eleição foi decidida por poucos votos. |
 | Vume pa Brasili to ifu gime, uni pu uno. | The Brazilian team won the game, two to one. | O time brasileiro venceu o jogo, dois a um. |
-| Daye to urda dupe pi etoti pa tano enu. | A fire destroyed a factory in the early hours of Sunday. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
+| Disopogi to urda dupe pi etoti pa tano enu. | A fire destroyed a factory in the early hours of Sunday. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
 | Prolakime ite gi upifa. | The causes are still unknown. | As causas ainda são desconhecidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | The president traveled to China, where he will sign an agreement. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | The unemployment rate fell for the third time in a row. | A taxa de desemprego caiu pela terceira vez seguida. |
@@ -679,7 +679,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ke vi gi ze ofu ke vi gi zo. | What is above matches what is below. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gafi. | The macrocosm and the microcosm have the same rhythm. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
 | Nas prekuyulevi, nus gi ve iga. | Everything vibrates, nothing stands still. | Tudo vibra, nada está parado. |
-| Na yeli kre edadave la eyidave. | Every tide has its flow and its ebb. | Toda maré tem fluxo e refluxo. |
+| Na daroyule kre edadave la eyidave. | Every tide has its flow and its ebb. | Toda maré tem fluxo e refluxo. |
 | Sekikuho hu gi visi. | The symbol is not the thing. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Those who know their own shadow know themselves. | Quem conhece a própria sombra conhece a si mesmo. |
 
@@ -704,7 +704,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 
 | Ikoki | English | Português |
 |---|---|---|
-| Veza to adi pu doye, po bute pa danu tonu. | The ambulance arrived at the emergency room, with a sixty-year-old man. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
+| Berivido to adi pu doye, po bute pa danu tonu. | The ambulance arrived at the emergency room, with a sixty-year-old man. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | He had a heart attack. | Ele teve um infarto. |
 | Vasoberi to buruvi bim bade, ete una tona. | The surgeon operated on his heart, for four hours. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Now, he is in intensive care. | Agora, ele está na terapia intensiva. |
@@ -999,7 +999,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Duhebu mi ukri namesi. | The pirate wants to take the safe. | O pirata quer pegar o cofre. |
 | Odebi ake ativu dave epo dofa. | The guide knows a safe path through the forest. | O guia sabe um caminho seguro pela floresta. |
-| Bo eda epo duboda, po xevihi. | They travel through the archipelago, with a compass. | Eles percorrem o arquipélago, com uma bússola. |
+| Bo eda epo duboda, po xevatate. | They travel through the archipelago, with a compass. | Eles percorrem o arquipélago, com uma bússola. |
 | Da gi uno elisi pa alimu. | This is an example of courage. | Isso é um exemplo de coragem. |
 
 ## Nature and moment · Ve Moso
@@ -1028,12 +1028,12 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Avobi to gidivi uni gepo, la to avu uno gebagaxo. | The striker dribbled past two defenders, and scored a goal. | O atacante driblou dois zagueiros, e fez um gol. |
 | Vume to ifu gode, la ti gimevi itagime. | The team won the semifinal, and now plays the final. | O time venceu a semifinal, e agora joga a final. |
 
-## Morning on the pampas · Yane
+## Morning on the pampas · Preluyodi
 
 | Ikoki | English | Português |
 |---|---|---|
-| Praduto ehu, la dure ize zes yanedi. | The rooster crows, and the sun rises over the hill. | O galo canta, e o sol sobe em cima da coxilha. |
-| Deruri gi epe yile, po une buti. | The capybara is beside the pond, with three pups. | A capivara está ao lado do açude, com três filhotes. |
+| Praduto ehu, la dure ize zes yadisu. | The rooster crows, and the sun rises over the hill. | O galo canta, e o sol sobe em cima da coxilha. |
+| Deruri gi epe yilasu, po une buti. | The capybara is beside the pond, with three pups. | A capivara está ao lado do açude, com três filhotes. |
 | Oribori ope, ze. | A vulture circles, up high. | Um urubu gira, no alto. |
 | Uta teluru adi, la na proda eyi pu dixi. | Then the drizzle arrives, and all the animals return to the stable. | Depois a garoa chega, e todos os bichos voltam para a estrebaria. |
 

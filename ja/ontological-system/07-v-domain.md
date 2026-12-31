@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · [Español](../../es/ontological-system/07-v-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -60,7 +60,7 @@ _バージョン0.070a_
 | **O** | *vota* エンジン | *vote* コンロッド |  | *voto* シリンダー |  |
 | **U** | *vuta* 排気管 |  | *vuti* 冷却装置 |  | *vutu* ラジエーター |
 
-**もっと長い単語：** *vitisi* ギア（車の）、*vitivi* ギアを変える、*votasi* クランクシャフト、*votavaso* チェーンソー。
+**もっと長い単語：** *vitisi* ギア（車の）、*vitivi* ギアを変える、*votasi* クランクシャフト、*votavaso* チェーンソー、*votaxivo* 動力伝達装置。
 
 ## V-K：電気製品
 
@@ -116,7 +116,7 @@ _バージョン0.070a_
 | **O** | *voga* 爆弾 | *voge* 少佐 |  | *vogo* 中尉 |  |
 | **U** | *vuga* 大佐 |  | *vugi* 一撃、打撃 |  | *vugu* 軍曹 |
 
-**もっと長い単語：** *vagasu* 引き金、*vagosa* 大砲、*vagotona* 戦闘、*vegevi* 撃つ、*vogapaso* ウラン、*vogasa* ミサイル、*vogati* 爆発、*vogavi* 爆発する。
+**もっと長い単語：** *vagasu* 引き金、*vagopreta* すずめばち、*vagosa* 大砲、*vagotona* 戦闘、*vegevi* 撃つ、*vogapaso* ウラン、*vogasa* ミサイル、*vogati* 爆発、*vogavi* 爆発する。
 
 ## V-V：道具
 
@@ -212,7 +212,7 @@ _バージョン0.070a_
 | **O** |  | *vode* 潜水艦 | *vodi* ボート | *vodo* オートバイ | *vodu* 自転車 |
 | **U** | *vuda* 空港 | *vude* 港 | *vudi* 路線、ルート |  | *vudu* 停留所 |
 
-**もっと長い単語：** *vadebi* 乗客、*vadekezi* 冒険もの、*vadekezibi* 冒険者、*vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vedabi* パイロット、操縦士、*vedavoma* 機長、*vidodi* 車庫、ガレージ、*vidohuko* クラクション、*vidohukovi* クラクションを鳴らす、*vidopide* フロントガラス、*vidopule* ガソリン、*vidosoka* バックミラー、*vidosuko* ダッシュボード、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vidozare* ヘッドライト、*vodipabe* マスト、帆柱、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
+**もっと長い単語：** *vadebi* 乗客、*vadekezi* 冒険もの、*vadekezibi* 冒険者、*vadekopi* 切符、*vadename* 送料、*vadevi* 旅行する、*vadevile* スーツケース、*vadevilevi* 荷造りする、*vadevume* パーティー（冒険の仲間）、*vaduvi* こぐ、*vedabi* パイロット、操縦士、*vedavoma* 機長、*vidodi* 車庫、ガレージ、*vidohuko* クラクション、*vidohukovi* クラクションを鳴らす、*vidopide* フロントガラス、*vidopule* ガソリン、*vidosoka* バックミラー、*vidosuko* ダッシュボード、*vidova* モータースポーツ、*vidovela* シートベルト、*vidovodi* フェリー、*vidozare* ヘッドライト、*vodidumo* 湾、*vodipabe* マスト、帆柱、*vodipaso* いかり、*vodiprosi* ラム酒、*vodisa* 船、*vodisi* 帆、*vodivi* 航海する、帆走する、*vodubi* 自転車に乗る人、自転車選手、*vodugube* 自転車競技、*vudusa* 駅。
 
 ## V-L：糸・宝石・かばん
 
@@ -226,7 +226,7 @@ _バージョン0.070a_
 | **O** |  | *vole* リュックサック |  | *volo* ケース、入れ物 | *volu* 糸 |
 | **U** | *vula* ミシン |  | *vuli* 指ぬき | *vulo* 指輪 | *vulu* 小銭入れ |
 
-**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevaho* 注射器、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velanoki* 巻き尺、*velava* 投げ縄で捕まえる、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
+**もっと長い単語：** *valari* らば、*valebera* はり治療、*valevaho* 注射器、*valevoni* 編み物、*valevonivi* 編み物をする、*velageba* テニス、*velagori* ハープ、*velanoki* 巻き尺、*velava* 投げ縄で捕まえる、*velavido* トレーラー、レッカー車、*velaxivo* 滑車、*velibi* 宝石商、*veliri* ざくろ、*velizare* シャンデリア、*vilasu* ペンダント、*vileri* ペリカン、*volugeba* 毛糸玉、*voluru* 糸くず、*voluvi* 縫う、*vulopresa* ドーナツ。
 
 ## V-X：衣装と織物
 
@@ -261,11 +261,9 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *vaza* 宇宙船 | *vaze* ヘリコプター | *vazi* 航空機 | *vazo* パラシュート |  |
-| **E** | *veza* 救急車 | *veze* パトカー | *vezi* タクシー | *vezo* トラクター | *vezu* トレーラー、レッカー車 |
+| **A** | *vaza* 宇宙船 |  | *vazi* 航空機 |  |  |
+| **E** |  | *veze* パトカー |  | *vezo* トラクター |  |
 | **O** |  | *voze* 袋 |  |  |  |
-
-**もっと長い単語：** *vezahi* サイレン。
 
 
 ## Vのある反対語

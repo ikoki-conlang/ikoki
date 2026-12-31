@@ -176,7 +176,7 @@
 | Pregeri gi fe abivu efe bopaproda. | O leopardo é mais rápido do que o rinoceronte. |
 | Ireri ire odixo ote. | O coala dorme o dia inteiro. |
 | Deruru bizi pi deru. | A lontra nada no rio. |
-| Proga gi agesu. | O gorila é muito forte. |
+| Progusa gi agesu. | O gorila é muito forte. |
 | Vunari to asu bupo. | O pavão abriu a cauda. |
 
 ## No parque de diversões
@@ -248,7 +248,7 @@
 |---|---|
 | Teluvavo hu gevovi. | O limpador de para-brisa não funciona. |
 | La vidosoka gi oxido. | E o retrovisor está quebrado. |
-| Uku kre xuvo pa gimusu? | Você tem um estepe? |
+| Uku kre pemaxivo pa gimusu? | Você tem um estepe? |
 | Ha, pi vatu, po izesu. | Sim, no porta-malas, com o macaco hidráulico. |
 | Vido te gi odino atizu. | O carro fica pronto amanhã. |
 
@@ -261,7 +261,7 @@
 | Ve ave, dosu gi ulipa. | Cuidado, o chão está escorregadio. |
 | Kro pofe, emo. | Passe o esfregão, por favor. |
 | Piva ite gi apilu. | A cola ainda está pegajosa. |
-| Uku da seda gi apinu lu unipa? | Este muro é maciço ou oco? |
+| Uku da diposa gi apinu lu unipa? | Este muro é maciço ou oco? |
 
 ## No casamento
 

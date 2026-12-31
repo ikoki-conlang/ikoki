@@ -367,7 +367,7 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *pogi* | fogo |  |
 | *prazo* | cachorro |  |
 | *prixe* | gato |  |
-| *prigo* | coelho |  |
+| *pruti* | coelho |  |
 
 ## 18. Calendário
 

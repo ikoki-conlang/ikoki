@@ -694,7 +694,7 @@
 | Word | English |
 |---|---|
 | prada | eagle |
-| prade | goose |
+| pilopradosa | goose |
 | piloprado | duck |
 | prado | bird |
 | protu | insect |
@@ -709,7 +709,7 @@
 | prixe | cat |
 | pridu | hamster |
 | prepu | snake |
-| prodi | reptile |
+| prepuki | reptile |
 | preti | mouse, rat |
 | proto | earthworm, worm |
 | pruga | whale |
@@ -731,7 +731,7 @@
 | pradodi | nest |
 | prazovi | to bark |
 | prodabise | hoof |
-| bapo | tusk |
+| bedusa | tusk |
 | prixevi | to meow |
 | pregovi | to howl |
 | preduvi | to moo |
@@ -1095,7 +1095,7 @@
 | vidovela | seat belt |
 | teluvavo | windshield wiper |
 | vidosoka | rearview mirror |
-| xuvo pa gimusu | spare tire |
+| pemaxivo pa gimusu | spare tire |
 
 ## Career
 
@@ -1215,13 +1215,13 @@
 | daba | territory |
 | dubo | island |
 | dabe | country |
-| debi | state |
+| dabesu | state |
 | diba | capital (city) |
 | dobi | city |
-| doba | park |
+| dobidofa | park |
 | dibu | neighborhood |
 | dobo | square (plaza) |
-| dibo | town |
+| dobisu | town |
 | davi | sidewalk |
 | devo | trail |
 | ohidi | courtyard |
@@ -1240,7 +1240,7 @@
 | kavudi | stage |
 | kovu | theater, amphitheater |
 | duba | block (of a city) |
-| dube | plot of land |
+| pedisu | plot of land |
 | dubi | backyard |
 | debo | corner (street) |
 | dubu | parking space |
@@ -1377,7 +1377,7 @@
 | safabi | blond |
 | safebi | redheaded, redhead |
 | sifibi | gray-haired |
-| prudo | salmon |
+| prudepriko | salmon |
 
 ## Commerce
 
@@ -1823,15 +1823,15 @@
 | Word | English |
 |---|---|
 | deyo | accident |
-| deya | rescue |
+| deyesa | rescue |
 | deye | aid, first aid |
-| deyi | emergency |
-| deyu | disaster |
-| deyavi | to rescue |
+| deyeti | emergency |
+| deyosa | disaster |
+| deyesavi | to rescue |
 | daya | earthquake |
-| daye | fire (blaze) |
+| disopogi | fire (blaze) |
 | dayi | natural disaster |
-| dayo | flood |
+| devideru | flood |
 | dayu | landslide |
 | doye | emergency room |
 | deyo pa vodisa | shipwreck |
@@ -1887,15 +1887,15 @@
 |---|---|
 | xava | progress |
 | xavi | displacement |
-| xavo | return |
+| eyivade | return |
 | xavu | withdrawal |
 | xeve | course, heading |
-| xevi | direction |
+| xevadave | direction |
 | xiva | traffic |
 | xivi | transportation |
 | xivu | ride, lift |
 | xivivi | to transport |
-| xevihi | compass |
+| xevatate | compass |
 | xeva | arrow |
 | adivi | arrival |
 
@@ -2506,10 +2506,10 @@
 | Word | English |
 |---|---|
 | pogi | fire |
-| pugo | ember |
+| pogisapo | ember |
 | pugu | spark |
 | puga | bonfire |
-| puge | flame |
+| pogisodi | flame |
 
 ## Food
 
@@ -2744,7 +2744,7 @@
 | kabu | slice of life |
 | alilusi | plushie, stuffed animal |
 | prixetu | kitten |
-| prigotu | bunny |
+| prutitu | bunny |
 | safivi | to blush |
 | amizubi | crush (person) |
 | iretu | nap |
@@ -3445,15 +3445,15 @@
 | prata | dragonfly |
 | pruto | butterfly |
 | preta | bee |
-| prato | wasp |
+| vagopreta | wasp |
 | pratu | mosquito |
 | priti | grasshopper |
 | prete | beetle |
 | prati | ant |
 | preto | cricket |
-| pretu | flea |
+| prazoprotu | flea |
 | prita | cicada |
-| prito | fly |
+| petuprotu | fly |
 | prutori | moth |
 | pretasi | beehive |
 | biseprotu | centipede |
@@ -3726,10 +3726,10 @@
 | Word | English |
 |---|---|
 | yana | savanna |
-| yane | pampas |
-| yano | steppe |
+| preluyodi | pampas |
+| tiloyodi | steppe |
 | yanu | tundra |
-| yanedi | coxilha, rolling hill |
+| yadisu | coxilha, rolling hill |
 
 ## Legal proceedings
 
@@ -3902,25 +3902,25 @@
 
 | Word | English |
 |---|---|
-| tera | biodiversity |
+| birodeba | biodiversity |
 | tere | ecosystem |
-| teri | natural environment |
+| birodiso | natural environment |
 | tero | pollution |
-| teru | deforestation |
+| usodire | deforestation |
 | pruva | kingdom (biology) |
 | prehe | family (biology) |
 | pruvi | taxonomy |
-| pruvo | genus |
+| prehesu | genus |
 | pruvu | subspecies |
 | biyaki | mammal |
 | pradoki | bird (class) |
 | bugeki | vertebrate |
-| protaki | amphibian |
+| duxoprodaki | amphibian |
 | pe bugeki | invertebrate |
 | tara | predator |
-| tare | omnivore |
+| presibase | omnivore |
 | tari | food chain |
-| taro | herbivore |
+| prelubase | herbivore |
 | taru | decomposer |
 | prazoki | canine, canid |
 | prixeki | feline |
@@ -4342,18 +4342,18 @@
 | ize | to go up, to get up |
 | ezi | to come back from above |
 | izo | to go down, to lower |
-| beza | to take off (fly) |
+| izebeva | to take off (fly) |
 | beze | to glide |
-| bezi | to float |
+| puzebivo | to float |
 | bezo | to land |
-| bezu | to sink |
+| izopilovi | to sink |
 | ozi | to come back from below |
 | izu | to fall |
 | oxe | to go from the left to the right |
 | exo | to go from the right to the left |
 | bizu | to dive |
 | bizi | to swim |
-| bize | to float on water |
+| pilobivo | to float on water |
 | axa | to stay at the right edge |
 | axe | to come back a little from the right edge |
 | axi | to come back from the right edge |
@@ -4453,7 +4453,7 @@
 | pogipodu | volcano |
 | dofa | forest |
 | dari | nature |
-| diro | branch |
+| direbohu | branch |
 | ivodu | flower bed |
 | aridi | east |
 | iradi | west |
@@ -4464,8 +4464,8 @@
 | prego | wolf |
 | darihi | landscape, scenery |
 | utifavi | to rot |
-| dirovi | to prune |
-| prela | sunflower |
+| direbohuvi | to prune |
+| dureproli | sunflower |
 | duhehi | seashell |
 | prala | oak |
 | pogiva | lava |
@@ -4613,7 +4613,7 @@
 | asuvavo | opener |
 | prosivesa | wine glass |
 | buhisu | drinking straw |
-| pugesu | lighter |
+| pogisu | lighter |
 | sikesi | photo frame |
 | epabosi | binoculars |
 | busopide | magnifying glass |
@@ -7065,21 +7065,21 @@
 | Word | English |
 |---|---|
 | dala | top, peak |
-| dale | surface |
+| dalasi | surface |
 | dali | middle |
-| dalo | base |
+| dalusi | base |
 | dalu | bottom |
 | dula | distance |
-| deli | position |
+| dilusi | position |
 | delo | vicinity |
 | dila | environment, surroundings |
-| dile | area, zone |
+| dilisa | area, zone |
 | dili | place |
-| dilo | corner |
+| debosu | corner |
 | dilu | exact point |
-| dola | front |
+| befidela | front |
 | dela | side |
-| dolu | back (reverse side) |
+| bafodela | back (reverse side) |
 | dilivi | to locate |
 | dilihi | coordinate |
 | xeye | diagonal |
@@ -7107,7 +7107,7 @@
 | prole | vegetable garden |
 | prolipedi | garden |
 | prelu | grass |
-| yeliri | seaweed |
+| duhedori | seaweed |
 | prola | root |
 | prulo | seed |
 | priledi | greenhouse |
@@ -7557,9 +7557,9 @@
 |---|---|
 | yadi | hill |
 | yadu | slope |
-| yoda | canyon |
+| deruyudo | canyon |
 | yidi | valley |
-| yodu | cliff, ravine |
+| podudipo | cliff, ravine |
 | yida | plain |
 | yide | desert |
 | yodi | field, meadow |
@@ -7569,8 +7569,8 @@
 | yudu | abyss |
 | yudodu | rift, crevice |
 | yudovi | to pierce, to drill |
-| yade | plateau |
-| yido | oasis |
+| podudoya | plateau |
+| yideduxo | oasis |
 | yudodi | burrow, den |
 | yada | mountain range |
 | puyoda | dune |
@@ -7634,10 +7634,10 @@
 | davu | alley |
 | dava | highway |
 | dobidave | avenue |
-| dive | shortcut |
+| davesu | shortcut |
 | diva | access |
 | divi | crossing |
-| divo | detour |
+| deladave | detour |
 | divu | blockage |
 | divuvi | to block |
 | pasodave | railway, railroad |
@@ -7648,7 +7648,7 @@
 | davedu | road shoulder |
 | opedi | roundabout |
 | debodi | intersection, crossroads |
-| devu | speed bump |
+| devipodu | speed bump |
 | vikodupe pa sopo | nuclear plant, nuclear power plant |
 | gruvidi | mill |
 
@@ -8080,7 +8080,7 @@
 | bisesi | pedal |
 | gorihi | sheet music |
 | geruvu | to hum |
-| vezahi | siren |
+| berihuko | siren |
 | kulusi | vinyl record, record album |
 | dabegeru | national anthem, anthem |
 
@@ -8112,14 +8112,14 @@
 | Word | English |
 |---|---|
 | vaza | spaceship |
-| vaze | helicopter |
+| xivoveda | helicopter |
 | vazi | aircraft |
-| vazo | parachute |
-| veza | ambulance |
+| puzevubo | parachute |
+| berivido | ambulance |
 | veze | patrol car |
-| vezi | taxi |
+| namevido | taxi |
 | vezo | tractor |
-| vezu | trailer, tow truck |
+| velavido | trailer, tow truck |
 
 ## Speech
 
@@ -8344,23 +8344,23 @@
 | pedi | earth, soil |
 | pede | clay |
 | puyo | sand |
-| pade | boulder |
-| pado | gravel |
+| pudosa | boulder |
+| pudosu | gravel |
 | pada | clod |
-| pedu | muck, sludge |
+| pedasu | muck, sludge |
 
 ## Structure
 
 | Word | English |
 |---|---|
 | sodi | tip, end |
-| sade | layer |
+| sada | layer |
 | sadi | axis |
-| sado | side (lateral) |
+| delasi | side (lateral) |
 | sadu | foundation (of a building) |
-| seda | rampart, city wall |
+| diposa | rampart, city wall |
 | sede | dam |
-| sedi | barrier |
+| davedipo | barrier |
 | sedo | fence |
 
 ## Substances
@@ -8759,7 +8759,7 @@
 | atrihi | reservation, booking |
 | atrivi | to book |
 | dufodi | customs |
-| bezusi | anchor |
+| vodipaso | anchor |
 | afrisi | oar, paddle |
 | vaduvi | to row |
 | irevile | sleeping bag |
@@ -8770,7 +8770,7 @@
 | vadevilevi | to pack a suitcase, to pack |
 | usi vadevile | to unpack |
 | deyovi | to collide, to crash into |
-| xuvovi | to skid |
+| pemaxivovi | to skid |
 | izesa | rocket |
 | yaki | exploration |
 | yakivi | to explore |
@@ -8944,20 +8944,20 @@
 | yuli | coast, shore |
 | yolu | beach |
 | yala | peninsula |
-| yale | bay |
+| vodidumo | bay |
 | yali | seaside |
-| yalo | gulf |
+| yalisa | gulf |
 | yalu | strait |
-| yela | waterfall |
+| izupilo | waterfall |
 | yele | current (of water) |
-| yeli | tide |
+| daroyule | tide |
 | yelo | lagoon |
-| yelu | swamp |
+| pedaduxo | swamp |
 | yila | dam reservoir |
-| yile | pond (dammed) |
-| yilo | mangrove |
-| yola | river mouth |
-| yoli | course of a river |
+| yilasu | pond (dammed) |
+| pedadofa | mangrove |
+| derubase | river mouth |
+| derudave | course of a river |
 | yolo | brook, creek |
 | payuda | reef |
 
@@ -8989,7 +8989,7 @@
 | deru | river |
 | duxo | lake |
 | duru | puddle |
-| duro | stream |
+| derusu | stream |
 
 ## Ways of saying
 
@@ -9019,8 +9019,8 @@
 | toli | lightning |
 | tili | thunder |
 | tala | tornado |
-| talo | whirlwind |
-| tela | storm with rain, thunderstorm |
+| tilovulo | whirlwind |
+| telusa | storm with rain, thunderstorm |
 
 ## Weaving
 
@@ -9058,11 +9058,11 @@
 | Word | English |
 |---|---|
 | xivo | wheel |
-| xuvo | tire |
-| xovu | gear (cogwheel) |
-| xova | pulley |
+| pemaxivo | tire |
+| beduxivo | gear (cogwheel) |
+| velaxivo | pulley |
 | xove | belt (of a machine) |
-| xovi | drivetrain |
+| votaxivo | drivetrain |
 | xovo | bearing |
 | xuva | spring (coil) |
 | xuvi | car suspension |
@@ -9073,9 +9073,9 @@
 | Word | English |
 |---|---|
 | praga | owl |
-| prage | falcon, hawk |
+| xevaprado | falcon, hawk |
 | pragi | pigeon, dove |
-| prago | parrot |
+| hukoprado | parrot |
 | etori | bat (animal) |
 | priga | elephant |
 | prige | bear |
@@ -9084,16 +9084,16 @@
 | progu | monkey |
 | prigu | giraffe |
 | prigi | deer |
-| pregu | fox |
-| prigo | rabbit |
-| prute | squirrel |
+| heriprazo | fox |
+| pruti | rabbit |
+| direpreti | squirrel |
 | tenira | dinosaur |
 | prodo | turtle |
-| produ | lizard |
-| prota | frog, toad |
+| yideprepu | lizard |
+| duxoproda | frog, toad |
 | prite | spider |
 | pruda | shark |
-| pruge | dolphin |
+| duheprazo | dolphin |
 | prugi | seal (animal) |
 | progo | penguin |
 | prugu | shrimp |
@@ -9106,10 +9106,10 @@
 | bopaproda | rhinoceros |
 | ireri | koala |
 | bosiri | panda |
-| proga | gorilla |
+| progusa | gorilla |
 | dofaru | coyote |
 | huxeproda | raccoon |
-| preguru | weasel, ferret |
+| heripreti | weasel, ferret |
 | viveri | hedgehog |
 | pruta | beaver |
 | deruru | otter |
@@ -9125,7 +9125,7 @@
 | beyaproda | leech |
 | vikori | eel |
 | praferi | cod |
-| durori | trout |
+| deruprude | trout |
 | bezeri | stingray |
 | zasiri | seahorse |
 | payeru | mussel |
@@ -9135,7 +9135,7 @@
 | prigiru | antelope |
 | eheri | hyena |
 | proge | chimpanzee |
-| dirora | orangutan |
+| direprogu | orangutan |
 | saseproda | badger |
 | dosuru | mole |
 | bebira | tapir |
@@ -9163,14 +9163,14 @@
 | bevare | seagull |
 | prikori | macaw |
 | oribori | vulture |
-| yanera | ostrich |
+| bovaprado | ostrich |
 | aliyuru | slug |
 | delari | crab |
 | duhere | lobster |
 | duheru | starfish |
 | duheri | jellyfish |
 | dihoru | gecko |
-| yaneri | southern lapwing |
+| yodiprado | southern lapwing |
 | disoproda | snail |
 | pragu | sparrow |
 

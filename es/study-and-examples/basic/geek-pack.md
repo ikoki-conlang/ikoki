@@ -40,7 +40,7 @@ E es el arma e I es quien pelea. De la que llega más lejos a la más cercana.
 | *loma* | beso |
 | *alilusi* | peluche, animalito de peluche |
 | *prixetu* | gatito |
-| *prigotu* | conejito |
+| *prutitu* | conejito |
 | *prodatu* | cría (de animal), cachorro |
 | *gumi* | muñeca |
 | *safivi* | sonrojarse, ponerse rojo |

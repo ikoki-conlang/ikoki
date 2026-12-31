@@ -339,7 +339,7 @@ Cubra a coluna em português e leia. Todas as frases usam palavras comuns.
 | Bi gle oki pi eto. | Ela gosta de ler à noite. |
 | Hu ake ki bi afli. | Eu não sei onde ele mora. |
 | Uku mi priso lu prusu? | Você quer café ou chá? |
-| Bota mi ohi pi doba. | A menina quer brincar no parque. |
+| Bota mi ohi pi dobidofa. | A menina quer brincar no parque. |
 | Kahe gi epi vile. | O livro está dentro da bolsa. |
 | Usa desi, emo. | Feche a porta, por favor. |
 | Atizu ba eda pu dopu. | Amanhã eu vou ao mercado. |

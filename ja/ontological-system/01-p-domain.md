@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.070a_
+_バージョン0.071a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -97,7 +97,7 @@ _バージョン0.070a_
 | **I** |  |  | *piti* 交渉 |  |  |
 | **O** |  | *pote* さび |  | *poto* 灰 |  |
 
-**もっと長い単語：** *petukiso* スパム、*petusi* 残りかす、廃棄物、*potevi* さびる。
+**もっと長い単語：** *petukiso* スパム、*petuprotu* はえ、*petusi* 残りかす、廃棄物、*potevi* さびる。
 
 
 ## P-B：木と繊維
@@ -121,7 +121,7 @@ _バージョン0.070a_
 | **A** | *pama* プラスチック |  |  |  |  |
 | **E** | *pema* ゴム、消しゴム |  |  | *pemo* ジェル |  |
 
-**もっと長い単語：** *pemabedu* 入れ歯、*pemavulo* 輪ゴム。
+**もっと長い単語：** *pemabedu* 入れ歯、*pemavulo* 輪ゴム、*pemaxivo* タイヤ、*pemaxivovi* スリップする。
 
 ## P-G：火
 
@@ -130,9 +130,9 @@ _バージョン0.070a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **O** |  |  | *pogi* 火 |  |  |
-| **U** | *puga* たき火 | *puge* 炎 |  | *pugo* 炭火、燃えさし | *pugu* 火花 |
+| **U** | *puga* たき火 |  |  |  | *pugu* 火花 |
 
-**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける、*pugesu* ライター。
+**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogisapo* 炭火、燃えさし、*pogisodi* 炎、*pogisu* ライター、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -193,13 +193,13 @@ _バージョン0.070a_
 
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *pada* 土くれ | *pade* 大岩 |  | *pado* 砂利 |  |
-| **E** | *peda* 泥 | *pede* 粘土 | *pedi* 土、大地 |  | *pedu* ぬかるみ、ヘドロ |
+| **A** | *pada* 土くれ |  |  |  |  |
+| **E** | *peda* 泥 | *pede* 粘土 | *pedi* 土、大地 |  |  |
 | **I** |  | *pide* ガラス |  |  |  |
 | **O** |  |  |  |  | *podu* 山 |
 | **U** |  |  |  | *pudo* 石、岩 |  |
 
-**もっと長い単語：** *pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedivavo* シャベル、*pedivela* 重力、*pedivi* 掘る、*pidegeba* ビー玉、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudoseki* モザイク、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
+**もっと長い単語：** *pedadofa* マングローブ、*pedaduxo* 沼、*pedasu* ぬかるみ、ヘドロ、*pedinimo* 商品（コモディティ）、*pediprulo* ピーナッツ、*pedipudo* れんが、*pedipule* 石油、*pedisu* 土地、敷地、*pedivavo* シャベル、*pedivela* 重力、*pedivi* 掘る、*pidegeba* ビー玉、*podudipo* がけ、*podudoya* 高原、*pudodega* スラブ（床板）、*pudokeyi* 地質学、*pudopeda* モルタル、*pudoprane* ココナッツ、*pudopraneri* カシューナッツ、*pudori* こけ、*pudosa* 大岩、*pudoseki* モザイク、*pudosu* 砂利、*pudovavo* つるはし、*pudovosu* コンクリートミキサー。
 
 ## P-L：水・油・氷
 
@@ -213,7 +213,7 @@ _バージョン0.070a_
 | **O** |  |  |  | *polo* しずく |  |
 | **U** | *pula* 噴流 | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*pilozare* 屈折、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilobivo* 水に浮く、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*pilopradosa* がちょう、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*pilozare* 屈折、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
 
 ## P-X：勝負での位置
 
@@ -244,7 +244,7 @@ _バージョン0.070a_
 | **O** | *poza* 煙 |  |  |  |  |
 | **U** |  | *puze* 空気 |  |  | *puzu* 真空 |
 
-**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozasigo* 二酸化炭素、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzegeba* 風船、*puzehoma* 息切れ、*puzepaso* アルミニウム、*puzesigo* 窒素、*puzeva* 息を切らす、あえぐ。
+**もっと長い単語：** *pozadi* 煙突、*pozakopi* たばこ、*pozaprifo* ベーコン、*pozasi* ウイスキー、*pozasigo* 二酸化炭素、*pozavi* たばこを吸う、*puzebeha* 気管支炎、*puzebivo* 漂う、浮かぶ、*puzegeba* 風船、*puzehoma* 息切れ、*puzepaso* アルミニウム、*puzesigo* 窒素、*puzeva* 息を切らす、あえぐ、*puzevubo* パラシュート。
 
 ## Pのある反対語
 

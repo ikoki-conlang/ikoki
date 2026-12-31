@@ -348,7 +348,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Bi gle oki pi eto. | Ela gosta de ler à noite. |
 | Hu ake ki bi afli. | Eu não sei onde ele mora. |
 | Uku mi priso lu prusu? | Você quer café ou chá? |
-| Bota mi ohi pi doba. | A menina quer brincar no parque. |
+| Bota mi ohi pi dobidofa. | A menina quer brincar no parque. |
 | Kahe gi epi vile. | O livro está dentro da bolsa. |
 | Usa desi, emo. | Feche a porta, por favor. |
 | Atizu ba eda pu dopu. | Amanhã eu vou ao mercado. |
@@ -510,21 +510,21 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Agisu telu to ilo dayo pi dobi uzita pi eto. | A chuva forte causou uma enchente na cidade ontem à noite. |
+| Agisu telu to ilo devideru pi dobi uzita pi eto. | A chuva forte causou uma enchente na cidade ontem à noite. |
 | Ino duni bola to udi diso. | Pelo menos vinte famílias perderam a casa. |
-| Dobimoba to hona tivi pa deyi. | O prefeito declarou situação de emergência. |
-| Vefe to deyavi une bito la uno prazo. | Os bombeiros resgataram três pessoas e um cachorro. |
+| Dobimoba to hona tivi pa deyeti. | O prefeito declarou situação de emergência. |
+| Vefe to deyesavi une bito la uno prazo. | Os bombeiros resgataram três pessoas e um cachorro. |
 | Ale vepi, num to ira. | Segundo a polícia, ninguém morreu. |
 | Pilo to agi izo tizi pi tuza. | A água começou a baixar hoje de manhã. |
 | Dako te ge oviso su tano ono. | As escolas ficarão fechadas até sexta-feira. |
-| Mibe pa debi to aiha kisovi presi, pilo la bure. | O governo do estado prometeu enviar comida, água e remédios. |
+| Mibe pa dabesu to aiha kisovi presi, pilo la bure. | O governo do estado prometeu enviar comida, água e remédios. |
 | Ka mi evi ma uda vibe pu dege. | Quem quiser ajudar pode levar roupas ao ginásio. |
 | Taka gi fe telu pi tanosodi. | A previsão é de mais chuva para o fim de semana. |
 | Nema pa vidopule ahimu te ize pi ado tune. | O preço da gasolina deve subir no mês que vem. |
 | Kiyu to aiku zido afa pedi. | Cientistas descobriram um planeta parecido com a Terra. |
 | No atrikopi to imi atrigemi. | A eleição foi decidida por poucos votos. |
 | Vume pa Brasili to ifu gime, uni pu uno. | O time brasileiro venceu o jogo, dois a um. |
-| Daye to urda dupe pi etoti pa tano enu. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
+| Disopogi to urda dupe pi etoti pa tano enu. | Um incêndio destruiu uma fábrica na madrugada de domingo. |
 | Prolakime ite gi upifa. | As causas ainda são desconhecidas. |
 | Mada to vadevi pu tra Xina, ki te kofovi uno opito. | O presidente viajou para a China, onde vai assinar um acordo. |
 | Neve pa lavu to izu ve une tihi ogo. | A taxa de desemprego caiu pela terceira vez seguida. |
@@ -679,7 +679,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Ke vi gi ze ofu ke vi gi zo. | O que está em cima combina com o que está embaixo. |
 | Zuga la zugu kre fi gafi. | O macrocosmo e o microcosmo têm o mesmo ritmo. |
 | Nas prekuyulevi, nus gi ve iga. | Tudo vibra, nada está parado. |
-| Na yeli kre edadave la eyidave. | Toda maré tem fluxo e refluxo. |
+| Na daroyule kre edadave la eyidave. | Toda maré tem fluxo e refluxo. |
 | Sekikuho hu gi visi. | O símbolo não é a coisa. |
 | Ka fape babu pa ibi fape ibi. | Quem conhece a própria sombra conhece a si mesmo. |
 
@@ -704,7 +704,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 
 | Ikoki | Português |
 |---|---|
-| Veza to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
+| Berivido to adi pu doye, po bute pa danu tonu. | A ambulância chegou ao pronto-socorro, com um homem de sessenta anos. |
 | Bi to kre prara. | Ele teve um infarto. |
 | Vasoberi to buruvi bim bade, ete una tona. | O cirurgião operou o coração dele, durante quatro horas. |
 | Ti, bi gi pi birodumo. | Agora, ele está na terapia intensiva. |
@@ -999,7 +999,7 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 |---|---|
 | Duhebu mi ukri namesi. | O pirata quer pegar o cofre. |
 | Odebi ake ativu dave epo dofa. | O guia sabe um caminho seguro pela floresta. |
-| Bo eda epo duboda, po xevihi. | Eles percorrem o arquipélago, com uma bússola. |
+| Bo eda epo duboda, po xevatate. | Eles percorrem o arquipélago, com uma bússola. |
 | Da gi uno elisi pa alimu. | Isso é um exemplo de coragem. |
 
 ## Jeito e momento · Ve Moso
@@ -1028,12 +1028,12 @@ Frases, conversas e textos curtos, lado a lado em ikoki e em português.
 | Avobi to gidivi uni gepo, la to avu uno gebagaxo. | O atacante driblou dois zagueiros, e fez um gol. |
 | Vume to ifu gode, la ti gimevi itagime. | O time venceu a semifinal, e agora joga a final. |
 
-## Manhã no pampa · Yane
+## Manhã no pampa · Preluyodi
 
 | Ikoki | Português |
 |---|---|
-| Praduto ehu, la dure ize zes yanedi. | O galo canta, e o sol sobe em cima da coxilha. |
-| Deruri gi epe yile, po une buti. | A capivara está ao lado do açude, com três filhotes. |
+| Praduto ehu, la dure ize zes yadisu. | O galo canta, e o sol sobe em cima da coxilha. |
+| Deruri gi epe yilasu, po une buti. | A capivara está ao lado do açude, com três filhotes. |
 | Oribori ope, ze. | Um urubu gira, no alto. |
 | Uta teluru adi, la na proda eyi pu dixi. | Depois a garoa chega, e todos os bichos voltam para a estrebaria. |
 

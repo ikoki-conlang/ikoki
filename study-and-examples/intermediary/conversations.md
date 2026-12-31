@@ -176,7 +176,7 @@
 | Pregeri gi fe abivu efe bopaproda. | The leopard is faster than the rhinoceros. |
 | Ireri ire odixo ote. | The koala sleeps all day. |
 | Deruru bizi pi deru. | The otter swims in the river. |
-| Proga gi agesu. | The gorilla is very strong. |
+| Progusa gi agesu. | The gorilla is very strong. |
 | Vunari to asu bupo. | The peacock opened its tail. |
 
 ## At the amusement park
@@ -248,7 +248,7 @@
 |---|---|
 | Teluvavo hu gevovi. | The windshield wiper does not work. |
 | La vidosoka gi oxido. | And the rearview mirror is broken. |
-| Uku kre xuvo pa gimusu? | Do you have a spare tire? |
+| Uku kre pemaxivo pa gimusu? | Do you have a spare tire? |
 | Ha, pi vatu, po izesu. | Yes, in the trunk, with the car jack. |
 | Vido te gi odino atizu. | The car will be ready tomorrow. |
 
@@ -261,7 +261,7 @@
 | Ve ave, dosu gi ulipa. | Careful, the floor is slippery. |
 | Kro pofe, emo. | Use the mop, please. |
 | Piva ite gi apilu. | The glue is still sticky. |
-| Uku da seda gi apinu lu unipa? | Is this wall solid or hollow? |
+| Uku da diposa gi apinu lu unipa? | Is this wall solid or hollow? |
 
 ## At the wedding
 

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/13-d-domain.md) · [Español](../es/ontological-system/13-d-domain.md) · [日本語](../ja/ontological-system/13-d-domain.md)*
 
-_Version 0.070a_
+_Version 0.071a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -64,7 +64,7 @@ Place and matter.
 | **O** |  | *dope* pizzeria |  | *dopo* snack bar | *dopu* market, fair |
 | **U** | *dupa* pastry shop | *dupe* factory |  |  | *dupu* bar |
 
-**Longer words:** *dapusi* stand, *depibi* attendant, clerk, *dipopetu* debris, rubble, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopukuse* market order, *dopusa* supermarket, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker, *dupevi* to manufacture, *dupevimo* manufacturing.
+**Longer words:** *dapusi* stand, *depibi* attendant, clerk, *dipopetu* debris, rubble, *diposa* rampart, city wall, *dipubi* butcher, *dopubamo* consumer law, *dopukahe* trading journal, *dopukuno* trading bot, expert advisor, *dopukuse* market order, *dopusa* supermarket, *dopusi* establishment, *dopuvile* shopping bag, *dupabi* pastry chef, *dupebi* manufacturer, maker, *dupevi* to manufacture, *dupevimo* manufacturing.
 
 ## D-K: School: the places
 
@@ -85,12 +85,12 @@ Place and person.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *daba* territory | *dabe* country |  |  |  |
-| **E** | *deba* world | *debe* continent | *debi* state | *debo* corner (street) |  |
-| **I** | *diba* capital (city) |  |  | *dibo* town | *dibu* neighborhood |
-| **O** | *doba* park |  | *dobi* city | *dobo* square (plaza) |  |
-| **U** | *duba* block (of a city) | *dube* plot of land | *dubi* backyard | *dubo* island | *dubu* parking space |
+| **E** | *deba* world | *debe* continent |  | *debo* corner (street) |  |
+| **I** | *diba* capital (city) |  |  |  | *dibu* neighborhood |
+| **O** |  |  | *dobi* city | *dobo* square (plaza) |  |
+| **U** | *duba* block (of a city) |  | *dubi* backyard | *dubo* island | *dubu* parking space |
 
-**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *debaboru* global warming, *debakapo* world map, *debakena* internet, *debakenasi* web browser, browser, *debakeyi* physics, *debodi* intersection, crossroads, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *dobivido* streetcar, tram, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
+**Longer words:** *dabebamo* constitutional law, *dabebeha* epidemic, *dabedela* province, *dabegeru* national anthem, anthem, *dabehuko* ambassador, *dabehukodi* embassy, *dabekahe* passport, *dabeplasibi* immigrant, *dabesu* state, *debaboru* global warming, *debakapo* world map, *debakena* internet, *debakenasi* web browser, browser, *debakeyi* physics, *debodi* intersection, crossroads, *debosu* corner, *dibudu* slum, *dobibito* civilian, civil, *dobidave* avenue, *dobidofa* park, *dobidu* outskirts, *dobimibe* city hall, *dobimoba* mayor, *dobipedi* municipality, *dobisu* town, *dobivido* streetcar, tram, *duboda* archipelago, *dubudi* parking lot, *dubuvi* to park.
 
 ## D-M: Homes and lodging
 
@@ -136,11 +136,11 @@ Place and making.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *dava* highway | *dave* way, road, path | *davi* sidewalk |  | *davu* alley |
-| **E** |  | *deve* tunnel | *devi* street | *devo* trail | *devu* speed bump |
-| **I** | *diva* access | *dive* shortcut | *divi* crossing | *divo* detour | *divu* blockage |
+| **E** |  | *deve* tunnel | *devi* street | *devo* trail |  |
+| **I** | *diva* access |  | *divi* crossing |  | *divu* blockage |
 | **O** |  |  |  |  | *dovu* bridge |
 
-**Longer words:** *davedu* road shoulder, *devigemi* carnival, *devigube* skateboarding, skateboard, *devikihe* slang, *devimabo* protest march, *devizare* traffic light, *divuvi* to block.
+**Longer words:** *davedipo* barrier, *davedu* road shoulder, *davesu* shortcut, *devideru* flood, *devigemi* carnival, *devigube* skateboarding, skateboard, *devikihe* slang, *devimabo* protest march, *devipodu* speed bump, *devizare* traffic light, *divuvi* to block.
 
 ## D-R: Nature
 
@@ -150,11 +150,11 @@ Place and life.
 |---|---|---|---|---|---|
 | **A** | *dara* universe |  | *dari* nature | *daro* moon | *daru* weed |
 | **E** |  |  |  |  | *deru* river |
-| **I** |  | *dire* tree |  | *diro* branch |  |
+| **I** |  | *dire* tree |  |  |  |
 | **O** | *dora* sky |  | *dori* leaf |  |  |
-| **U** |  | *dure* sun |  | *duro* stream | *duru* puddle |
+| **U** |  | *dure* sun |  |  | *duru* puddle |
 
-**Longer words:** *darihi* landscape, scenery, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *direbi* druid, *direbuye* tree bark, *direri* orchid, *direvavo* ax, *dirora* orangutan, *dirovi* to prune, *dorakeyi* astronomy, *dorasase* horizon, *dorasigo* ozone, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepogi* nuclear fusion, *durepovi* sunscreen, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap, *durori* trout.
+**Longer words:** *darihi* landscape, scenery, *daroyule* tide, *derubase* river mouth, *derudave* course of a river, *deruprude* trout, *derura* hippopotamus, *deruri* capybara, *deruru* otter, *derusu* stream, *deruyudo* canyon, *direbi* druid, *direbohu* branch, *direbohuvi* to prune, *direbuye* tree bark, *direpreti* squirrel, *direprogu* orangutan, *direri* orchid, *direvavo* ax, *dorakeyi* astronomy, *dorasase* horizon, *dorasigo* ozone, *doripresi* leafy vegetable, greens, *doriri* fern, *doriro* clover, *doriru* caterpillar, *dorivavo* rake, *dorivile* tea bag, *durepide* sunglasses, *durepogi* nuclear fusion, *durepovi* sunscreen, *dureproli* sunflower, *dureri* St. John's wort, *dureru* chamomile, *dureviko* solar energy, solar power, *durevubo* cap.
 
 ## D-S: Parts of the house
 
@@ -168,7 +168,7 @@ Place and form.
 | **O** | *dosa* stairs | *dose* sofa, couch |  |  | *dosu* floor, ground |
 | **U** | *dusa* corridor, hallway | *duse* bed |  |  | *dusu* step (stair) |
 
-**Longer words:** *dasosa* throne, *dasosu* saddle, *desibi* doorman, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disopedi* property, *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosukime* premise, *dosunema* price support, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
+**Longer words:** *dasosa* throne, *dasosu* saddle, *desibi* doorman, *deside* doorway, threshold, *desidi* porch, veranda, *desidu* balcony, *desipaso* hinge, *disasa* skyscraper, *disobi* butler, *disodelabi* neighbor, *disokopi* property deed, *disokusebi* tenant, *disoname* mortgage, *disopabe* beam, *disopedi* property, *disopogi* fire (blaze), *disoproda* snail, *disoprodaki* mollusk, *disosekibi* architect, *disosekihi* architecture, *disosi* piece of furniture, *dosadi* scaffold, scaffolding, *dosasa* staircase, *dosaso* spiral staircase, *dosesu* armchair, *dosudi* flooring, *dosudumo* basement, *dosugube* jiu-jitsu, *dosukime* premise, *dosunema* price support, *dosupema* squeegee, *dosuru* mole, *dosuse* rug, carpet, *dosuvi* to sweep, *dosuvoni* floor cloth, *dusesa* bunk bed, *dusevibe* pajamas, *dusevoni* bed sheet.
 
 ## D-H: Public buildings: who makes the law, governs, protects and serves
 
@@ -182,7 +182,7 @@ Place and speech.
 | **O** |  | *dohe* notary's office |  | *doho* agency |  |
 | **U** | *duha* bank | *duhe* sea | *duhi* institution, public agency |  | *duhu* counter, ticket window |
 
-**Longer words:** *dahabi* senator, *dihobuye* cladding, *dihobuyevi* to clad, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhehi* seashell, *duhepabe* surfboard, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise, *duhisi* institute.
+**Longer words:** *dahabi* senator, *dihobuye* cladding, *dihobuyevi* to clad, *dihohi* graffiti, *dihoru* gecko, *duhahi* bank deposit, deposit, *duhasi* ATM, cash machine, *duheba* admiral, *duhebu* pirate, *duhedori* seaweed, *duhehi* seashell, *duhepabe* surfboard, *duheprazo* dolphin, *duhera* octopus, *duhere* lobster, *duheri* jellyfish, *duheru* starfish, *duheva* navy, *duhevade* cruise, *duhisi* institute.
 
 ## D-N: Completeness
 
@@ -212,13 +212,12 @@ Place and links.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *dala* top, peak | *dale* surface | *dali* middle | *dalo* base | *dalu* bottom |
-| **E** | *dela* side |  | *deli* position | *delo* vicinity |  |
-| **I** | *dila* environment, surroundings | *dile* area, zone | *dili* place | *dilo* corner | *dilu* exact point |
-| **O** | *dola* front |  |  |  | *dolu* back (reverse side) |
+| **A** | *dala* top, peak |  | *dali* middle |  | *dalu* bottom |
+| **E** | *dela* side |  |  | *delo* vicinity |  |
+| **I** | *dila* environment, surroundings |  | *dili* place |  | *dilu* exact point |
 | **U** | *dula* distance |  |  |  |  |
 
-**Longer words:** *delakime* bias, *delari* crab, *dilihi* coordinate, *dilivi* to locate.
+**Longer words:** *dalasi* surface, *dalusi* base, *deladave* detour, *delakime* bias, *delari* crab, *delasi* side (lateral), *dilihi* coordinate, *dilisa* area, zone, *dilivi* to locate, *dilusi* position.
 
 ## D-X: Farm
 
@@ -231,7 +230,7 @@ Place and side.
 | **O** |  | *doxe* barn |  |  |  |
 | **U** | *duxa* mattress |  | *duxi* corral | *duxo* lake | *duxu* farm |
 
-**Longer words:** *daxabi* gaucho, *duxoboru* malaria.
+**Longer words:** *daxabi* gaucho, *duxoboru* malaria, *duxoproda* frog, toad, *duxoprodaki* amphibian.
 
 ## D-Y: Disasters
 
@@ -239,12 +238,12 @@ Place and depth.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *daya* earthquake | *daye* fire (blaze) | *dayi* natural disaster | *dayo* flood | *dayu* landslide |
-| **E** | *deya* rescue | *deye* aid, first aid | *deyi* emergency | *deyo* accident | *deyu* disaster |
+| **A** | *daya* earthquake |  | *dayi* natural disaster |  | *dayu* landslide |
+| **E** |  | *deye* aid, first aid |  | *deyo* accident |  |
 | **I** |  | *diye* hospital | *diyi* clinic |  |  |
 | **O** | *doya* table | *doye* emergency room |  |  |  |
 
-**Longer words:** *deyavi* to rescue, *deyovi* to collide, to crash into, *diyedesi* discharge (from hospital), *doyageba* pool, billiards, snooker, *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
+**Longer words:** *deyesa* rescue, *deyesavi* to rescue, *deyeti* emergency, *deyosa* disaster, *deyovi* to collide, to crash into, *diyedesi* discharge (from hospital), *doyageba* pool, billiards, snooker, *doyasa* tablecloth, *doyase* placemat, *doyasi* napkin.
 
 ## D-Z: Destiny of the soul
 

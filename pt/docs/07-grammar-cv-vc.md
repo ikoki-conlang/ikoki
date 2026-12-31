@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · Português · [Español](../../es/docs/07-grammar-cv-vc.md) · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma vogal. Cada família é uma escala de A a U. Para as frases, veja [o sistema gramatical](06-grammar-system.md).
 
@@ -216,7 +216,7 @@ O dono vem antes da coisa e das qualidades dela, e depois do número: *uni bam b
 | *yos* | atrás de |
 | *xis* | centro de, meio de |
 
-*Zes doya*, em cima da mesa. Sem o final, a palavra diz onde a própria coisa está: *ze diro*, o galho alto.
+*Zes doya*, em cima da mesa. Sem o final, a palavra diz onde a própria coisa está: *ze direbohu*, o galho alto.
 
 ### Alguém, algo
 

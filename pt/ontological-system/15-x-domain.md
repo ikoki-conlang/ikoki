@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/15-x-domain.md) · Português · [Español](../../es/ontological-system/15-x-domain.md) · [日本語](../../ja/ontological-system/15-x-domain.md)*
 
-_Versão 0.070a_
+_Versão 0.071a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -62,13 +62,13 @@ Lado e fazer.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *xava* progresso |  | *xavi* deslocamento | *xavo* retorno | *xavu* retirada |
-| **E** | *xeva* flecha, seta | *xeve* rumo | *xevi* direção, para onde se vai |  |  |
+| **A** | *xava* progresso |  | *xavi* deslocamento |  | *xavu* retirada |
+| **E** | *xeva* flecha, seta | *xeve* rumo |  |  |  |
 | **I** | *xiva* tráfego, trânsito |  | *xivi* transporte | *xivo* roda | *xivu* carona |
-| **O** | *xova* polia | *xove* correia | *xovi* transmissão | *xovo* rolamento | *xovu* engrenagem |
-| **U** | *xuva* mola |  | *xuvi* suspensão do carro | *xuvo* pneu | *xuvu* amortecedor |
+| **O** |  | *xove* correia |  | *xovo* rolamento |  |
+| **U** | *xuva* mola |  | *xuvi* suspensão do carro |  | *xuvu* amortecedor |
 
-**Palavras maiores:** *xevagime* dardos, *xevaprile* aspargo, *xevavela* arco de atirar, *xevavelavi* atirar com arco, tiro com arco, *xevihi* bússola, *xiviri* burro, o animal, *xivivi* transportar, *xivosase* rosca, *xivovibe* saia, *xuvovi* derrapar.
+**Palavras maiores:** *xevadave* direção, para onde se vai, *xevagime* dardos, *xevaprado* falcão, gavião, *xevaprile* aspargo, *xevatate* bússola, *xevavela* arco de atirar, *xevavelavi* atirar com arco, tiro com arco, *xiviri* burro, o animal, *xivivi* transportar, *xivosase* rosca, *xivoveda* helicóptero, *xivovibe* saia.
 
 ## X-S: Eixos do espaço
 
