@@ -4,6 +4,15 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.073a (diciembre de 2026)
+
+Las palabritas que unen las ideas.
+
+- **También tiene palabra propia:** *oso*. *Ba oso* yo también, *ba oso hu* yo tampoco. Antes compartía *la* con "y", y las dos se confundían.
+- **En vez de** es *efi* y, en el espejo, **además de** es *ife*.
+- **Para unir frases:** *opi efa* por cierto, *ife da* además, *ete da* mientras tanto, *li hu* si no o a menos que.
+- **Traductor:** entiende estas palabras en los cuatro idiomas, y un centenar más de palabras comunes del inglés y del español que faltaban, como profesor, educación, apenas, de algún modo, de repente y siempre que.
+
 ## 0.072a (diciembre de 2026)
 
 Las personas, los lazos, la vida interior, la filosofía y la religión están en orden. **Con esto la reforma está completa:** fuera de las tablas escritas, toda palabra de cuatro letras que mezcla los equipos de vocales es un ladrillo.

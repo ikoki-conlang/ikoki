@@ -225,7 +225,7 @@
 | ikoki | Español |
 |---|---|
 | Oko namenesu duno uni pahuri? | ¿Cuánto cuesta la docena de mandarinas? |
-| Duno tra Heali. La pahara gi afimu. | Diez reales. La papaya también está buena. |
+| Duno tra Heali. Pahara oso gi afimu. | Diez reales. La papaya también está buena. |
 | Mi uno pahara, uni prulora la une pronera. | Quiero una papaya, dos guayabas y tres caquis. |
 | Uku kre prakedori lu paluri? | ¿Tienes cilantro o menta? |
 | Tizi, ufu iri paluri. | Hoy solo hay menta. |
@@ -346,7 +346,7 @@
 | Epe desi. | Al lado de la puerta. |
 | Bam kopo pa nuya hu gevovi. | Mi tarjeta de débito no funciona. |
 | Uku kre bem kohikopi? | ¿Tienes la cédula de identidad? |
-| Ha. La ba mi nuyahi. | Sí. También quiero el extracto bancario. |
+| Ha. Ba oso mi nuyahi. | Sí. También quiero el extracto bancario. |
 | Ada di gi. Kemoti po uriha koha la koxo. | Aquí está. Cuidado con las noticias falsas y las estafas. |
 
 ## En la clase de lengua

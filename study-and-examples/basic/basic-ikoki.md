@@ -76,7 +76,8 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *pu* | to, for |  |
 | *po* | with |  |
 | *pe* | without |  |
-| *la* | and, also |  |
+| *la* | and |  |
+| *oso* | also, too |  |
 | *lu* | or |  |
 | *lo* | but, however |  |
 | *le* | so, therefore |  |

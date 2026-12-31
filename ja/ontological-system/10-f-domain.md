@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · [Português](../../pt/ontological-system/10-f-domain.md) · [Español](../../es/ontological-system/10-f-domain.md) · 日本語*
 
-_バージョン0.072a_
+_バージョン0.073a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -31,8 +31,8 @@ _バージョン0.072a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *afa* ～に似ている | *afe* 似る | *afi* 最初の | *afo* 上回る |  |
-| **E** | *efa* ほかの | *efe* ～より（比較） |  | *efo* 好む |  |
-| **I** | *ifa* 最後の |  | *ifi* 比べる | *ifo* より良い | *ifu* 勝つ |
+| **E** | *efa* ほかの | *efe* ～より（比較） | *efi* ～の代わりに | *efo* 好む |  |
+| **I** | *ifa* 最後の | *ife* ～のほかに | *ifi* 比べる | *ifo* より良い | *ifu* 勝つ |
 | **O** | *ofa* 遅れをとる | *ofe* 後回しにする | *ofi* もっと悪い | *ofo* 比べものにならない | *ofu* 合う |
 | **U** | *ufa* 反対の |  | *ufi* 負ける | *ufo* ぶつかる | *ufu* ～だけ |
 

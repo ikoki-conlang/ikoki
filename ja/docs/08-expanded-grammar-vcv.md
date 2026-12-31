@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · [Español](../../es/docs/08-expanded-grammar-vcv.md) · 日本語*
 
-_バージョン0.072a_
+_バージョン0.073a_
 
 ## 形
 
@@ -144,7 +144,7 @@ _バージョン0.072a_
 | **A** | *asa* 無限の | *ase* 近づける | *asi* 入る | *aso* 追い越す | *asu* 開ける |
 | **E** | *esa* 遠ざける | *ese* 間 | *esi* 覆う | *eso* 伸ばす | *esu* 広くする |
 | **I** | *isa* 出る | *ise* 覆いを取る | *isi* 区切る | *iso* 含める | *isu* 満たす |
-| **O** | *osa* 限界から引き返す | *ose* 縮む | *osi* 除外する | *dufo* 境目 | *osu* 合わせる |
+| **O** | *osa* 限界から引き返す | *ose* 縮む | *osi* 除外する | *oso* ～も | *osu* 合わせる |
 | **U** | *usa* 閉める | *use* 狭くする | *usi* 空にする | *uso* 分ける | *usu* 縁 |
 
 ### F：比較
@@ -152,8 +152,8 @@ _バージョン0.072a_
 |  | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *afa* ～に似ている | *afe* 似る | *afi* 最初の | *afo* 上回る |  |
-| **E** | *efa* ほかの | *efe* ～より（比較） |  | *efo* 好む |  |
-| **I** | *ifa* 最後の |  | *ifi* 比べる | *ifo* より良い | *ifu* 勝つ |
+| **E** | *efa* ほかの | *efe* ～より（比較） | *efi* ～の代わりに | *efo* 好む |  |
+| **I** | *ifa* 最後の | *ife* ～のほかに | *ifi* 比べる | *ifo* より良い | *ifu* 勝つ |
 | **O** | *ofa* 遅れをとる | *ofe* 後回しにする | *ofi* もっと悪い | *ofo* 比べものにならない | *ofu* 合う |
 | **U** | *ufa* 反対の |  | *ufi* 負ける | *ufo* ぶつかる | *ufu* ～だけ |
 

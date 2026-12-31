@@ -76,7 +76,8 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *pu* | para |  |
 | *po* | com |  |
 | *pe* | sem |  |
-| *la* | e, também |  |
+| *la* | e |  |
+| *oso* | também |  |
 | *lu* | ou |  |
 | *lo* | mas, porém, contudo, entretanto |  |
 | *le* | portanto, então |  |

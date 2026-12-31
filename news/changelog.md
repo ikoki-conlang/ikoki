@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.073a (December 2026)
+
+The little words that link ideas.
+
+- **Also has its own word:** *oso*. *Ba oso* me too, *ba oso hu* me neither. Before, it shared *la* with "and", and the two got mixed up.
+- **Instead of** is *efi*, and in the mirror, **besides** is *ife*.
+- **To link sentences:** *opi efa* by the way, *ife da* besides that, *ete da* meanwhile, *li hu* otherwise or unless.
+- **Translator:** it now understands these words in the four languages, and about a hundred more everyday words in English and Spanish that were missing, such as professor, education, barely, somehow, suddenly and whenever.
+
 ## 0.072a (December 2026)
 
 People, bonds, inner life, philosophy and religion are in order. **With this the reform is complete:** outside the written tables, every four-letter word that mixes the vowel teams is a brick.

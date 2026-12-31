@@ -240,6 +240,8 @@
 | ofe | postergar, dejar de lado |
 | ofi | peor |
 | ofo | incomparable |
+| ife | además de |
+| efi | en vez de, en lugar de |
 | ofu | combinar con |
 | ufa | opuesto |
 | ufahi | antónimo |
@@ -312,6 +314,7 @@
 | uli | por culpa de |
 | ulo | o uno u otro |
 | ulu | en fin, finalmente, al fin y al cabo |
+| oso | también |
 
 ## Acción y relación, forma y límite
 
@@ -7517,7 +7520,7 @@
 
 | Palabra | Español |
 |---|---|
-| la | y, también |
+| la | y |
 | le | por lo tanto, entonces |
 | li | si (condición) |
 | lo | pero, sin embargo |
@@ -7530,7 +7533,7 @@
 | sa | desde |
 | se | dentro del límite, menos de |
 | si | exactamente |
-| so | además, más de |
+| so | más de, más allá de |
 | su | hasta |
 
 ## Partícula, lado

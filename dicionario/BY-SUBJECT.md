@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,663 entries in 292 subjects. Notes in parentheses tell two meanings apart.
+8,666 entries in 292 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -241,6 +241,8 @@
 | efe | than |
 | ifi | to compare |
 | ofo | incomparable |
+| ife | besides, in addition to |
+| efi | instead of, in place of |
 | ufu | only, just |
 | afaluse | backup |
 | afahi | synonym |
@@ -374,6 +376,7 @@
 | ele | on the other hand |
 | olo | anyway |
 | ulu | finally, after all |
+| oso | also, too, as well |
 | vonivela | ribbon, tape |
 | lefo | shoelace |
 | elisi | example |
@@ -6519,7 +6522,7 @@
 | irguri | tobacco |
 | pabepogi | match (for fire) |
 | urdadi | ruin |
-| eflihe | car insurance, policy |
+| eflihe | car insurance, insurance policy |
 
 ## Pairs of the senses
 
@@ -6660,7 +6663,7 @@
 
 | Word | English |
 |---|---|
-| la | and, also |
+| la | and |
 | le | so, therefore |
 | li | if (condition) |
 | lo | but, however |

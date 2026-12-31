@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.072a。パブリックドメイン（CC0）。
+バージョン0.073a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -399,7 +399,10 @@
 
 ### つなぐことばと前置詞
 
-- *la* そして（*la ba*、私も）；*lo* でも；*le* だから；*lu* または；*li* もし；*vi* ～と、～という（二つの文をつなぐ）；*alo* ～するように；*alu* なぜなら；*pu*＋動作＝～するために。
+- *la* そして；*lo* でも；*le* だから；*lu* または；*li* もし；*vi* ～と、～という（二つの文をつなぐ）；*alo* ～するように；*alu* なぜなら；*pu*＋動作＝～するために。
+- 「も」は *oso*。加えるもののすぐ後に置きます：*ba oso*、私も；*ba oso gle priso*、私もコーヒーが好きです；*ba gle priso oso*、コーヒーも好きです。*hu* をつけると「～もない」：*ba oso hu*、私も違います。*la* は「と、そして」だけになりました。
+- 「～の代わりに」は *efi*。鏡にうつすと「～のほかに」、*ife*。*Efi priso, ba mi prusu*、コーヒーの代わりにお茶がほしいです。*Ife da*、それに。
+- 文と文をつなぐ言い方：*opi efa*、ところで；*ete da*、その間に；*li hu*、そうでなければ、～しない限り；文の最初の *hifi*、～でさえ：*hifi botu ake*、子どもでさえ知っています。
 - *afa*＋物＝～のような：*afa preti*、ネズミのように。*uru*＋文＝まるで～ようだ：*uru bi ake*、彼は知っているようです。
 - 「ほかの」は、名詞の前に *efa*：*efa desi*、ほかのドア。
 - 比較：性質＋*efe*：*ba gi anisu efe be*、私はあなたより大きいです。性質の前の *fe* は、あってもなくてもかまいません：*gi fe anisu efe be* も同じ意味です。「より少なく」は *fo* で、これは省けません。*so ne* は「多すぎる」です。

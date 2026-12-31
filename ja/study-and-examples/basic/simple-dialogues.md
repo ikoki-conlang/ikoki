@@ -12,12 +12,12 @@
 |---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ |
 | Afimu, igli. La be? | 元気です、ありがとう。あなたは？ |
-| La ba. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ |
+| Ba oso. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ |
 | Ba gi tra Lia. La be? | 私はリアです。あなたは？ |
 | Ba gi tra Davi. Afli ki? | 私はダヴィです。どこに住んでいますか？ |
 | Ba afli ada, pi da dobi. Evu ki? | ここ、この街に住んでいます。どこで働いていますか？ |
 | Gi vofe. | 運転手です。 |
-| La ba gle ode! | 私も運転が好きです！ |
+| Ba oso gle ode! | 私も運転が好きです！ |
 
 ## 食べ物の注文
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · [Español](../../es/docs/06-grammar-system.md) · 日本語*
 
-_バージョン0.072a_
+_バージョン0.073a_
 
 このページで、文法の全体を一度に読めます。すべての単語の家族までふくむ完全な規則は、[規則](../KISOKU.md)にあります。
 
@@ -83,6 +83,7 @@ _バージョン0.072a_
 | ikoki | 日本語 | ikoki | 日本語 |
 |---|---|---|---|
 | *la* | と | *li* | もし |
+| *oso* | ～も |
 | *lo* | でも | *alu* | なぜなら |
 | *lu* | または | *alo* | ～するように |
 | *le* | だから | *vi* | ～ということ（文をつなぐ） |

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.072a_
+_Versión 0.073a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -11,6 +11,7 @@ _Versión 0.072a_
 ### L, unir
 
 | *la* | *le* | *li* | *lo* | *lu* |
+| *oso* | también |
 |---|---|---|---|---|
 | y | por lo tanto | si (condición) | pero | o |
 

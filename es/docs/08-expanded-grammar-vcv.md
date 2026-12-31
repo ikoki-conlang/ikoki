@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · Español · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versión 0.072a_
+_Versión 0.073a_
 
 ## La forma
 
@@ -144,7 +144,7 @@ Las filas son la primera vocal. Las columnas son la última.
 | **A** | *asa* infinito | *ase* acercar | *asi* entrar | *aso* sobrepasar | *asu* abrir |
 | **E** | *esa* alejar | *ese* pausa | *esi* cubrir, tapar | *eso* estirar | *esu* ensanchar |
 | **I** | *isa* salir | *ise* destapar | *isi* delimitar | *iso* incluir | *isu* llenar |
-| **O** | *osa* retroceder del límite | *ose* encoger | *osi* excluir | *dufo* frontera | *osu* juntar |
+| **O** | *osa* retroceder del límite | *ose* encoger | *osi* excluir | *oso* también | *osu* juntar |
 | **U** | *usa* cerrar | *use* estrechar | *usi* vaciar | *uso* separar | *usu* borde |
 
 ### F, comparación
@@ -152,8 +152,8 @@ Las filas son la primera vocal. Las columnas son la última.
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *afa* parecido a, como | *afe* asemejarse | *afi* el primero | *afo* superar |  |
-| **E** | *efa* otro | *efe* que (comparación) |  | *efo* preferir |  |
-| **I** | *ifa* el último |  | *ifi* comparar | *ifo* mejor | *ifu* vencer, ganar el juego |
+| **E** | *efa* otro | *efe* que (comparación) | *efi* en vez de | *efo* preferir |  |
+| **I** | *ifa* el último | *ife* además de | *ifi* comparar | *ifo* mejor | *ifu* vencer, ganar el juego |
 | **O** | *ofa* quedar atrás de | *ofe* postergar, dejar de lado | *ofi* peor | *ofo* incomparable | *ofu* combinar con |
 | **U** | *ufa* opuesto |  | *ufi* perder (una disputa) | *ufo* desentonar con | *ufu* único |
 

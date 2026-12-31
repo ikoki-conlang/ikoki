@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · [Español](../../es/docs/04-primary-and-informal-concepts.md) · 日本語*
 
-_バージョン0.072a_
+_バージョン0.073a_
 
 だれにでも最初に必要な単語と、会話での使い方です。
 
@@ -124,12 +124,12 @@ Hの家族は、確かさの目盛りです。
 |---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ |
 | Afimu, igli. La be? | 元気です、ありがとう。あなたは？ |
-| La ba. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ |
+| Ba oso. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ |
 | Ba gi tra Lia. La be? | 私はリアです。あなたは？ |
 | Ba gi tra Davi. Afli ki? | 私はダヴィです。どこに住んでいますか？ |
 | Ba afli ada, pi da dobi. Evu ki? | ここ、この街に住んでいます。どこで働いていますか？ |
 | Gi vofe. | 運転手です。 |
-| La ba gle ode! | 私も運転が好きです！ |
+| Ba oso gle ode! | 私も運転が好きです！ |
 
 ### 食べ物の注文
 

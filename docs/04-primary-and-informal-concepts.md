@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/04-primary-and-informal-concepts.md) · [Español](../es/docs/04-primary-and-informal-concepts.md) · [日本語](../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Version 0.072a_
+_Version 0.073a_
 
 The first words anyone needs, and how people use them in conversation.
 
@@ -124,12 +124,12 @@ Saying what could be left out gives emphasis: *Ba hu ake*, **I** don't know. The
 |---|---|
 | Ahi! Gi iki? | Hello! How are you? |
 | Afimu, igli. La be? | Well, thank you. And you? |
-| La ba. Bem kohi gi ke? | Me too. What is your name? |
+| Ba oso. Bem kohi gi ke? | Me too. What is your name? |
 | Ba gi tra Lia. La be? | I am Lia. And you? |
 | Ba gi tra Davi. Afli ki? | I am Davi. Where do you live? |
 | Ba afli ada, pi da dobi. Evu ki? | I live here, in this city. Where do you work? |
 | Gi vofe. | I am a driver. |
-| La ba gle ode! | I like driving too! |
+| Ba oso gle ode! | I like driving too! |
 
 ### Ordering food
 

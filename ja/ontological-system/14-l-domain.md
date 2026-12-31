@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · [Español](../../es/ontological-system/14-l-domain.md) · 日本語*
 
-_バージョン0.072a_
+_バージョン0.073a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -11,6 +11,7 @@ _バージョン0.072a_
 ### L：つなぐこと
 
 | *la* | *le* | *li* | *lo* | *lu* |
+| *oso* | ～も |
 |---|---|---|---|---|
 | と | だから | もし | でも | または |
 

@@ -37,7 +37,7 @@ gu,deixar de ser,"Partícula, vida e estado",,,to stop being,"Particle, life and
 sa,desde,"Partícula, forma e limite",,,since,"Particle, form and limit",desde,～以来、～から（時間）
 se,"dentro do limite, menos de","Partícula, forma e limite",,,"within, less than","Particle, form and limit","dentro del límite, menos de",～以内で、～より少なく
 si,exatamente,"Partícula, forma e limite",,,exactly,"Particle, form and limit",exactamente,ちょうど、ぴったり
-so,"além, mais de","Partícula, forma e limite",,,"beyond, more than","Particle, form and limit","además, más de",～を超えて、～以上
+so,"mais de, para lá de","Partícula, forma e limite",,,"beyond, more than","Particle, form and limit","más de, más allá de",～を超えて、～以上
 su,até,"Partícula, forma e limite",,,"until, up to","Particle, form and limit",hasta,～まで
 fa,o mais,"Partícula, comparação",,,the most,"Particle, comparison",el más,いちばん（多く）
 fe,mais,"Partícula, comparação",,,more,"Particle, comparison",más,もっと
@@ -54,7 +54,7 @@ de,"esse, perto de você","Partícula, lugar",,,that (near you),"Particle, place
 di,"ele, ela (coisa), isso","Partícula, lugar",,,it,"Particle, place","él, ella (cosa), eso",それ（物や機械）
 do,aquele,"Partícula, lugar",,,that (over there),"Particle, place",aquel,あれ、あの
 du,aquele lá longe,"Partícula, lugar",,,that one far away,"Particle, place",aquel de allá lejos,ずっと遠くのあれ
-la,"e, também","Partícula, ligação",,,"and, also","Particle, linking","y, también",と、そして、～も
+la,e,"Partícula, ligação",,,and,"Particle, linking",y,と、そして
 le,"portanto, então","Partícula, ligação",,,"so, therefore","Particle, linking","por lo tanto, entonces",だから、それなら
 li,se (condição),"Partícula, ligação",,,if (condition),"Particle, linking",si (condición),もし
 lo,"mas, porém, contudo, entretanto","Partícula, ligação",,,"but, however","Particle, linking","pero, sin embargo",でも、しかし
@@ -4910,6 +4910,7 @@ lazebi,monge,O sagrado,laze,,monk,The sacred,monje,修道士、僧
 varibi,lutador,Esporte,vari,luta + pessoa,fighter,Sport,luchador,戦う人、闘士
 itavimobi,aposentado,Pagamentos,ita,fim + trabalho + pessoa,"retired, retiree",Payments,jubilado,年金生活者、退職者
 elisi,exemplo,"Ação e relação, ligação",eli,,example,"Action and relation, linking",ejemplo,例
+oso,também,"Ação e relação, ligação",,,"also, too, as well","Action and relation, linking",también,～も、また
 duhebu,pirata,Crime,duhe,pequena pessoa de mar,pirate,Crime,pirata,海賊
 duheba,almirante,Militar,duhe,grande pessoa de mar,admiral,Military,almirante,提督
 dakaba,reitor,Ensino,daka,grande pessoa de universidade,rector,Schooling,rector,学長
@@ -4931,6 +4932,8 @@ dobidu,periferia,Cidade,dobi,pequeno lugar de cidade,outskirts,City,periferia,�
 duboda,arquipélago,Cidade,dubo,grande lugar de ilha,archipelago,City,archipiélago,列島
 vogasa,míssil,Militar,voga,grande objeto de bomba,missile,Military,misil,ミサイル
 ifudi,pódio,"Ação e relação, comparação",ifu,lugar de ganhar,podium,"Action and relation, comparison",podio,表彰台
+efi,"em vez de, no lugar de","Ação e relação, comparação",,,"instead of, in place of","Action and relation, comparison","en vez de, en lugar de",～の代わりに
+ife,além de,"Ação e relação, comparação",,,"besides, in addition to","Action and relation, comparison",además de,～のほかに、～に加えて
 dakahi,vestibular,Ensino,daka,som ou saber de universidade,"college entrance exam, entrance exam",Schooling,examen de ingreso a la universidad,大学入試
 prodatu,filhote,Animais,proda,filhote de animal,"young animal, cub, puppy",Animals,"cría (de animal), cachorro",動物の子
 prodata,fêmea,Animais,proda,fêmea de animal,female,Animals,hembra,雌
@@ -4944,7 +4947,7 @@ eda epo,percorrer,Expressão,,ir através,to travel through,Expressions,recorrer
 gi odo,comparecer,Expressão,,estar lá,to show up,Expressions,comparecer,姿を見せる
 oriho,secreto,"Contrários, sem grau",,,secret,"Opposites, without degree",secreto,秘密の
 hu ika,inesquecível,Expressão,,que não se esquece,unforgettable,Expressions,inolvidable,忘れられない
-eflihe,"seguro do carro, apólice","Encontro, pares",efli,som ou saber de proteger,"car insurance, policy",Pairs of actions,"seguro del auto, póliza",保険、保険証券
+eflihe,"seguro do carro, apólice","Encontro, pares",efli,som ou saber de proteger,"car insurance, insurance policy",Pairs of actions,"seguro del auto, póliza",保険、保険証券
 mesivela,atração,Impulsos,mesi,sentimento + corda,attraction,Drives,atracción,魅力、ひかれること
 herobi,fofoqueiro,Verdade,hero,,"gossip (person), gossipy",Truth,chismoso,うわさ好きな人
 ve mere,preocupado,Expressão,,com preocupação,worried,Expressions,preocupado,心配している

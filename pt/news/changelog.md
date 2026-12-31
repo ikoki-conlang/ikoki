@@ -4,6 +4,15 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.073a (dezembro de 2026)
+
+As palavrinhas que ligam as ideias.
+
+- **Também tem palavra própria:** *oso*. *Ba oso* eu também, *ba oso hu* eu também não. Antes ela dividia o *la* com o "e", e os dois se confundiam.
+- **Em vez de** é *efi* e, no espelho, **além de** é *ife*.
+- **Para ligar frases:** *opi efa* aliás, *ife da* além disso, *ete da* enquanto isso, *li hu* senão ou a não ser que.
+- **Tradutor:** ele entende essas palavras nas quatro línguas, e mais uma centena de palavras comuns do inglês e do espanhol que faltavam, como professor, educação, mal, de algum jeito, de repente e sempre que.
+
 ## 0.072a (dezembro de 2026)
 
 As pessoas, os laços, a vida interior, a filosofia e a religião estão em ordem. **Com isso a reforma está completa:** fora das tabelas escritas, toda palavra de quatro letras que mistura os times de vogais é um tijolo.

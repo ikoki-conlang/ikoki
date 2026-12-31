@@ -12,12 +12,12 @@ Leia as duas partes em voz alta, depois troque os nomes, o lugar e a hora.
 |---|---|
 | Ahi! Gi iki? | Olá! Como você está? |
 | Afimu, igli. La be? | Bem, obrigada. E você? |
-| La ba. Bem kohi gi ke? | Eu também. Qual é o seu nome? |
+| Ba oso. Bem kohi gi ke? | Eu também. Qual é o seu nome? |
 | Ba gi tra Lia. La be? | Eu sou a Lia. E você? |
 | Ba gi tra Davi. Afli ki? | Eu sou o Davi. Onde você mora? |
 | Ba afli ada, pi da dobi. Evu ki? | Moro aqui, nesta cidade. Onde você trabalha? |
 | Gi vofe. | Sou motorista. |
-| La ba gle ode! | Eu também gosto de dirigir! |
+| Ba oso gle ode! | Eu também gosto de dirigir! |
 
 ## Pedir comida
 

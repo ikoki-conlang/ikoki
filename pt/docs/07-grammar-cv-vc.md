@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · Português · [Español](../../es/docs/07-grammar-cv-vc.md) · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versão 0.072a_
+_Versão 0.073a_
 
 Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma vogal. Cada família é uma escala de A a U. Para as frases, veja [o sistema gramatical](06-grammar-system.md).
 
@@ -155,6 +155,7 @@ Estas são as palavras mais comuns da língua: uma consoante ou encontro, e uma 
 ### L, ligar
 
 | *la* | *le* | *li* | *lo* | *lu* |
+| *oso* | também |
 |---|---|---|---|---|
 | e | portanto | se (condição) | mas | ou |
 

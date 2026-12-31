@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.663 entradas em 292 assuntos.
+8.666 entradas em 292 assuntos.
 
 ## Acaso
 
@@ -515,6 +515,8 @@
 | efe | do que (comparação) |
 | ifi | comparar |
 | ofo | incomparável |
+| ife | além de |
+| efi | em vez de, no lugar de |
 | ufu | único, só, apenas, somente |
 | afaluse | backup, cópia de segurança |
 | afahi | sinônimo |
@@ -616,6 +618,7 @@
 | ele | por outro lado |
 | olo | de qualquer forma |
 | ulu | enfim, finalmente, afinal |
+| oso | também |
 | vonivela | fita |
 | lefo | cadarço |
 | elisi | exemplo |
@@ -7397,7 +7400,7 @@
 | sa | desde |
 | se | dentro do limite, menos de |
 | si | exatamente |
-| so | além, mais de |
+| so | mais de, para lá de |
 | su | até |
 
 ## Partícula, lado
@@ -7419,7 +7422,7 @@
 
 | Palavra | Português |
 |---|---|
-| la | e, também |
+| la | e |
 | le | portanto, então |
 | li | se (condição) |
 | lo | mas, porém, contudo, entretanto |

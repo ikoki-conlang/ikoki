@@ -12,12 +12,12 @@ Read both parts aloud, then change the names, the place and the time.
 |---|---|
 | Ahi! Gi iki? | Hello! How are you? |
 | Afimu, igli. La be? | Well, thank you. And you? |
-| La ba. Bem kohi gi ke? | Me too. What is your name? |
+| Ba oso. Bem kohi gi ke? | Me too. What is your name? |
 | Ba gi tra Lia. La be? | I am Lia. And you? |
 | Ba gi tra Davi. Afli ki? | I am Davi. Where do you live? |
 | Ba afli ada, pi da dobi. Evu ki? | I live here, in this city. Where do you work? |
 | Gi vofe. | I am a driver. |
-| La ba gle ode! | I like driving too! |
+| Ba oso gle ode! | I like driving too! |
 
 ## Ordering food
 

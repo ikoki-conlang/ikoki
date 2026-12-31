@@ -840,7 +840,7 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 | Ti, gorivi gixu, la avu izehuko. | Ahora, toca pianissimo, y haz un crescendo. |
 | Gihi una gi izepreku pi da goridiso. | El fa es sostenido en esta tonalidad. |
 | Mu bosivi gogedu: bave. | No mires las teclas: escucha. |
-| Gori la gi pi ese. | La música también está en la pausa. |
+| Gori oso gi pi ese. | La música también está en la pausa. |
 
 ## Armonía · Prekunuso
 
@@ -1043,12 +1043,12 @@ Frases, conversaciones y textos cortos, lado a lado en ikoki y en español.
 |---|---|
 | Ahi! Gi iki? | ¡Hola! ¿Cómo estás? |
 | Afimu, igli. La be? | Bien, gracias. ¿Y tú? |
-| La ba. Bem kohi gi ke? | Yo también. ¿Cuál es tu nombre? |
+| Ba oso. Bem kohi gi ke? | Yo también. ¿Cuál es tu nombre? |
 | Ba gi tra Lia. La be? | Yo soy Lia. ¿Y tú? |
 | Ba gi tra Davi. Afli ki? | Yo soy Davi. ¿Dónde vives? |
 | Ba afli ada, pi da dobi. Evu ki? | Vivo aquí, en esta ciudad. ¿Dónde trabajas? |
 | Gi vofe. | Soy conductor. |
-| La ba gle ode! | ¡A mí también me gusta conducir! |
+| Ba oso gle ode! | ¡A mí también me gusta conducir! |
 
 ## Conversaciones · Pedir comida
 

@@ -23,7 +23,8 @@
 | *kohi* | nombre |
 | *ke* | qué, cosa |
 | *iki* | cómo, como |
-| *la* | y, también |
+| *la* | y |
+| *oso* | también |
 | *afimu* | bueno, bien |
 | *tuza* | mañana (parte del día) |
 | *eto* | noche |

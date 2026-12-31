@@ -225,7 +225,7 @@
 | Ikoki | English |
 |---|---|
 | Oko namenesu duno uni pahuri? | How much is a dozen tangerines? |
-| Duno tra Heali. La pahara gi afimu. | Ten reais. The papaya is also good. |
+| Duno tra Heali. Pahara oso gi afimu. | Ten reais. The papaya is also good. |
 | Mi uno pahara, uni prulora la une pronera. | I want a papaya, two guavas and three persimmons. |
 | Uku kre prakedori lu paluri? | Do you have cilantro or mint? |
 | Tizi, ufu iri paluri. | Today there is only mint. |
@@ -346,7 +346,7 @@
 | Epe desi. | Next to the door. |
 | Bam kopo pa nuya hu gevovi. | My debit card does not work. |
 | Uku kre bem kohikopi? | Do you have your ID card? |
-| Ha. La ba mi nuyahi. | Yes. I also want the bank statement. |
+| Ha. Ba oso mi nuyahi. | Yes. I also want the bank statement. |
 | Ada di gi. Kemoti po uriha koha la koxo. | Here it is. Be careful with fake news and scams. |
 
 ## In language class

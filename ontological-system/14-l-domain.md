@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.072a_
+_Version 0.073a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -11,6 +11,7 @@ _Version 0.072a_
 ### L, joining
 
 | *la* | *le* | *li* | *lo* | *lu* |
+| *oso* | also, too |
 |---|---|---|---|---|
 | and | so | if (condition) | but | or |
 

@@ -76,7 +76,8 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *pu* | para, a |  |
 | *po* | con |  |
 | *pe* | sin |  |
-| *la* | y, también |  |
+| *la* | y |  |
+| *oso* | también |  |
 | *lu* | o |  |
 | *lo* | pero, sin embargo |  |
 | *le* | por lo tanto, entonces |  |

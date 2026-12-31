@@ -23,7 +23,8 @@
 | *kohi* | name |
 | *ke* | what, thing |
 | *iki* | how |
-| *la* | and, also |
+| *la* | and |
+| *oso* | also, too |
 | *afimu* | good, well |
 | *tuza* | morning |
 | *eto* | night, evening |

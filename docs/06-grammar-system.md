@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/06-grammar-system.md) · [Español](../es/docs/06-grammar-system.md) · [日本語](../ja/docs/06-grammar-system.md)*
 
-_Version 0.072a_
+_Version 0.073a_
 
 This page has the whole grammar in one read. The complete rules, with every word family, are in [RULES.md](../RULES.md), also [in Portuguese](../REGRAS.md) and [in Spanish](../es/REGLAS.md).
 
@@ -82,7 +82,8 @@ They go before the action: *Te ire*, I am going to sleep. In the present, use no
 
 | Ikoki | English | Ikoki | English |
 |---|---|---|---|
-| *la* | and, also | *li* | if |
+| *la* | and | *li* | if |
+| *oso* | also, too |
 | *lo* | but | *alu* | because |
 | *lu* | or | *alo* | so that |
 | *le* | so, then | *vi* | that, who, which |

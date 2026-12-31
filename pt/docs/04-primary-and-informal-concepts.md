@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · Português · [Español](../../es/docs/04-primary-and-informal-concepts.md) · [日本語](../../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Versão 0.072a_
+_Versão 0.073a_
 
 As primeiras palavras de que qualquer um precisa, e como as pessoas as usam na conversa.
 
@@ -124,12 +124,12 @@ Dizer o que podia ficar de fora dá ênfase: *Ba hu ake*, **eu** não sei. A pal
 |---|---|
 | Ahi! Gi iki? | Olá! Como você está? |
 | Afimu, igli. La be? | Bem, obrigada. E você? |
-| La ba. Bem kohi gi ke? | Eu também. Qual é o seu nome? |
+| Ba oso. Bem kohi gi ke? | Eu também. Qual é o seu nome? |
 | Ba gi tra Lia. La be? | Eu sou a Lia. E você? |
 | Ba gi tra Davi. Afli ki? | Eu sou o Davi. Onde você mora? |
 | Ba afli ada, pi da dobi. Evu ki? | Moro aqui, nesta cidade. Onde você trabalha? |
 | Gi vofe. | Sou motorista. |
-| La ba gle ode! | Eu também gosto de dirigir! |
+| Ba oso gle ode! | Eu também gosto de dirigir! |
 
 ### Pedir comida
 

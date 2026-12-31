@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.072a_
+_Version 0.073a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -21,7 +21,7 @@ _Version 0.072a_
 | **A** | *asa* infinite | *ase* to bring closer | *asi* to enter | *aso* to go past | *asu* to open |
 | **E** | *esa* to move away | *ese* pause | *esi* to cover | *eso* to stretch | *esu* to widen |
 | **I** | *isa* to leave | *ise* to uncover | *isi* to delimit | *iso* to include | *isu* to fill |
-| **O** | *osa* to pull back from the limit | *ose* to shrink | *osi* to exclude | *dufo* border | *osu* to join |
+| **O** | *osa* to pull back from the limit | *ose* to shrink | *osi* to exclude | *oso* also, too | *osu* to join |
 | **U** | *usa* to close | *use* to narrow | *usi* to empty | *uso* to separate | *usu* edge |
 
 ## Abstract verbs

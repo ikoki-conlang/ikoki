@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.072a. Dominio público (CC0).
+Versión 0.073a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -397,7 +397,10 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 ### Conexiones y preposiciones
 
-- *la* y (*la ba*, yo también); *lo* pero; *le* por lo tanto; *lu* o; *li* si (condición); *vi* que (une dos frases); *alo* para que; *alu* porque; *pu* + acción = para.
+- *la* y; *lo* pero; *le* por lo tanto; *lu* o; *li* si (condición); *vi* que (une dos frases); *alo* para que; *alu* porque; *pu* + acción = para.
+- También: *oso*, justo después de lo que se suma: *ba oso*, yo también; *ba oso gle priso*, a mí también me gusta el café; *ba gle priso oso*, me gusta también el café, además de otras cosas. Con *hu*, es tampoco: *ba oso hu*, yo tampoco. *La* queda solo como y.
+- En vez de: *efi*; en el espejo, además de: *ife*. *Efi priso, ba mi prusu*, en vez de café, quiero té. *Ife da*, además.
+- Para unir una frase con otra: *opi efa*, por cierto; *ete da*, mientras tanto; *li hu*, si no, a menos que; *hifi* al comienzo, incluso: *hifi botu ake*, incluso los niños saben.
 - *afa* + cosa = como, parecido a: *afa preti*, como un ratón. *uru* + frase entera = como si, parece que: *uru bi ake*, parece que él sabe.
 - Otro, diferente es *efa* antes del nombre: *efa desi*, otra puerta.
 - Comparativo: cualidad + *efe*: *ba gi anisu efe be*, soy más grande que tú. El *fe* antes de la cualidad es opcional: *gi fe anisu efe be* dice lo mismo. Menos es *fo*, y ese no se omite. *so ne* demasiado.

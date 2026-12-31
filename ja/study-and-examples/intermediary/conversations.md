@@ -225,7 +225,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Oko namenesu duno uni pahuri? | みかん十二個でいくらですか？ |
-| Duno tra Heali. La pahara gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
+| Duno tra Heali. Pahara oso gi afimu. | 十レアルです。パパイヤもおいしいですよ。 |
 | Mi uno pahara, uni prulora la une pronera. | パパイヤを一つ、グアバを二つ、柿を三つください。 |
 | Uku kre prakedori lu paluri? | パクチーかミントはありますか？ |
 | Tizi, ufu iri paluri. | 今日はミントだけです。 |
@@ -346,7 +346,7 @@
 | Epe desi. | ドアの横です。 |
 | Bam kopo pa nuya hu gevovi. | デビットカードが使えません。 |
 | Uku kre bem kohikopi? | 身分証明書はありますか？ |
-| Ha. La ba mi nuyahi. | はい。取引明細書もほしいです。 |
+| Ha. Ba oso mi nuyahi. | はい。取引明細書もほしいです。 |
 | Ada di gi. Kemoti po uriha koha la koxo. | どうぞ。偽ニュースと詐欺に気をつけてください。 |
 
 ## 国語の授業で

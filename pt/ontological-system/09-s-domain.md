@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · Português · [Español](../../es/ontological-system/09-s-domain.md) · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versão 0.072a_
+_Versão 0.073a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -21,7 +21,7 @@ _Versão 0.072a_
 | **A** | *asa* infinito | *ase* aproximar | *asi* entrar | *aso* ultrapassar | *asu* abrir |
 | **E** | *esa* afastar | *ese* pausa | *esi* cobrir | *eso* esticar | *esu* alargar |
 | **I** | *isa* sair | *ise* destapar | *isi* delimitar | *iso* incluir | *isu* encher |
-| **O** | *osa* recuar do limite | *ose* encolher | *osi* excluir | *dufo* fronteira | *osu* juntar |
+| **O** | *osa* recuar do limite | *ose* encolher | *osi* excluir | *oso* também | *osu* juntar |
 | **U** | *usa* fechar | *use* estreitar | *usi* esvaziar | *uso* separar | *usu* beira |
 
 ## Verbos abstratos

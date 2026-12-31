@@ -225,7 +225,7 @@
 | ikoki | Português |
 |---|---|
 | Oko namenesu duno uni pahuri? | Quanto custa a dúzia de tangerinas? |
-| Duno tra Heali. La pahara gi afimu. | Dez reais. O mamão também está bom. |
+| Duno tra Heali. Pahara oso gi afimu. | Dez reais. O mamão também está bom. |
 | Mi uno pahara, uni prulora la une pronera. | Eu quero um mamão, duas goiabas e três caquis. |
 | Uku kre prakedori lu paluri? | Tem coentro ou hortelã? |
 | Tizi, ufu iri paluri. | Hoje só tem hortelã. |
@@ -346,7 +346,7 @@
 | Epe desi. | Ao lado da porta. |
 | Bam kopo pa nuya hu gevovi. | Meu cartão de débito não funciona. |
 | Uku kre bem kohikopi? | Você tem a carteira de identidade? |
-| Ha. La ba mi nuyahi. | Sim. Eu também quero o extrato bancário. |
+| Ha. Ba oso mi nuyahi. | Sim. Eu também quero o extrato bancário. |
 | Ada di gi. Kemoti po uriha koha la koxo. | Aqui está. Cuidado com notícia falsa e com golpes. |
 
 ## Na aula de português

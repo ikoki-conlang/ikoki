@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · Español · [日本語](../../ja/docs/06-grammar-system.md)*
 
-_Versión 0.072a_
+_Versión 0.073a_
 
 Esta página trae la gramática entera de una vez. Las reglas completas, con todas las familias de palabras, están en las [REGLAS](../REGLAS.md).
 
@@ -82,7 +82,8 @@ Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 
 | ikoki | Español | ikoki | Español |
 |---|---|---|---|
-| *la* | y, también | *li* | si |
+| *la* | y | *li* | si |
+| *oso* | también |
 | *lo* | pero | *alu* | porque |
 | *lu* | o | *alo* | para que |
 | *le* | por lo tanto, entonces | *vi* | que, quien, el cual |

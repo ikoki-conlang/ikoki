@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.072a. Public domain (CC0).
+Version 0.073a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -397,7 +397,10 @@ These are the rules of the language as it is today, with every word family. It i
 
 ### Connections and prepositions
 
-- *la* and (*la ba*, me too); *lo* but; *le* so; *lu* or; *li* if (condition); *vi* that (links two sentences); *alo* so that; *alu* because; *pu* + action = in order to.
+- *la* and; *lo* but; *le* so; *lu* or; *li* if (condition); *vi* that (links two sentences); *alo* so that; *alu* because; *pu* + action = in order to.
+- Also: *oso*, right after the thing it adds: *ba oso*, me too; *ba oso gle priso*, I like coffee too (others do as well); *ba gle priso oso*, I like coffee as well (as other things). With *hu*, it is neither: *ba oso hu*, me neither. *La* is now only and.
+- Instead of: *efi*; in the mirror, besides: *ife*. *Efi priso, ba mi prusu*, instead of coffee, I want tea. *Ife da*, besides that.
+- To link one sentence to the next: *opi efa*, by the way; *ete da*, meanwhile; *li hu*, otherwise, unless; *hifi* at the start, even: *hifi botu ake*, even children know.
 - *afa* + thing = like, similar to: *afa preti*, like a mouse. *uru* + whole sentence = as if, it seems that: *uru bi ake*, it seems that he knows.
 - Another, different is *efa* before the noun: *efa desi*, another door.
 - Comparative: quality + *efe*: *ba gi anisu efe be*, I am bigger than you. The *fe* before the quality is optional: *gi fe anisu efe be* says the same. Less is *fo*, and it cannot be left out. *so ne* too much.

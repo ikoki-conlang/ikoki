@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/10-f-domain.md) · Português · [Español](../../es/ontological-system/10-f-domain.md) · [日本語](../../ja/ontological-system/10-f-domain.md)*
 
-_Versão 0.072a_
+_Versão 0.073a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -31,8 +31,8 @@ _Versão 0.072a_
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
 | **A** | *afa* parecido com | *afe* assemelhar-se | *afi* o primeiro | *afo* superar |  |
-| **E** | *efa* outro | *efe* do que (comparação) |  | *efo* preferir |  |
-| **I** | *ifa* o último |  | *ifi* comparar | *ifo* melhor | *ifu* vencer, ganhar o jogo |
+| **E** | *efa* outro | *efe* do que (comparação) | *efi* em vez de | *efo* preferir |  |
+| **I** | *ifa* o último | *ife* além de | *ifi* comparar | *ifo* melhor | *ifu* vencer, ganhar o jogo |
 | **O** | *ofa* ficar atrás de | *ofe* preterir | *ofi* pior | *ofo* incomparável | *ofu* combinar com |
 | **U** | *ufa* oposto |  | *ufi* perder (disputa) | *ufo* destoar de | *ufu* único |
 

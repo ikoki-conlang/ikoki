@@ -840,7 +840,7 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 | Ti, gorivi gixu, la avu izehuko. | Now, play pianissimo, and make a crescendo. | Agora, toque pianíssimo, e faça um crescendo. |
 | Gihi una gi izepreku pi da goridiso. | F is sharp in this key. | O fá é sustenido nesta tonalidade. |
 | Mu bosivi gogedu: bave. | Don't look at the keys: listen. | Não olhe as teclas: escute. |
-| Gori la gi pi ese. | Music is also in the pause. | A música também está na pausa. |
+| Gori oso gi pi ese. | Music is also in the pause. | A música também está na pausa. |
 
 ## Harmony · Prekunuso
 
@@ -1043,12 +1043,12 @@ Sentences, conversations and short texts, side by side in Ikoki, English and Por
 |---|---|---|
 | Ahi! Gi iki? | Hello! How are you? | Olá! Como você está? |
 | Afimu, igli. La be? | Well, thank you. And you? | Bem, obrigada. E você? |
-| La ba. Bem kohi gi ke? | Me too. What is your name? | Eu também. Qual é o seu nome? |
+| Ba oso. Bem kohi gi ke? | Me too. What is your name? | Eu também. Qual é o seu nome? |
 | Ba gi tra Lia. La be? | I am Lia. And you? | Eu sou a Lia. E você? |
 | Ba gi tra Davi. Afli ki? | I am Davi. Where do you live? | Eu sou o Davi. Onde você mora? |
 | Ba afli ada, pi da dobi. Evu ki? | I live here, in this city. Where do you work? | Moro aqui, nesta cidade. Onde você trabalha? |
 | Gi vofe. | I am a driver. | Sou motorista. |
-| La ba gle ode! | I like driving too! | Eu também gosto de dirigir! |
+| Ba oso gle ode! | I like driving too! | Eu também gosto de dirigir! |
 
 ## Conversations · Ordering food
 

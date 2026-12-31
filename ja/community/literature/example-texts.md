@@ -840,7 +840,7 @@
 | Ti, gorivi gixu, la avu izehuko. | 今度はピアニッシモで弾いて、クレッシェンドして。 | Now, play pianissimo, and make a crescendo. |
 | Gihi una gi izepreku pi da goridiso. | この調ではファにシャープがつきます。 | F is sharp in this key. |
 | Mu bosivi gogedu: bave. | 鍵盤を見ないで：よく聞いて。 | Don't look at the keys: listen. |
-| Gori la gi pi ese. | 音楽は休みの中にもあります。 | Music is also in the pause. |
+| Gori oso gi pi ese. | 音楽は休みの中にもあります。 | Music is also in the pause. |
 
 ## 和声 · Prekunuso
 
@@ -1043,12 +1043,12 @@
 |---|---|---|
 | Ahi! Gi iki? | こんにちは！元気ですか？ | Hello! How are you? |
 | Afimu, igli. La be? | 元気です、ありがとう。あなたは？ | Well, thank you. And you? |
-| La ba. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ | Me too. What is your name? |
+| Ba oso. Bem kohi gi ke? | 私もです。あなたの名前は何ですか？ | Me too. What is your name? |
 | Ba gi tra Lia. La be? | 私はリアです。あなたは？ | I am Lia. And you? |
 | Ba gi tra Davi. Afli ki? | 私はダヴィです。どこに住んでいますか？ | I am Davi. Where do you live? |
 | Ba afli ada, pi da dobi. Evu ki? | ここ、この街に住んでいます。どこで働いていますか？ | I live here, in this city. Where do you work? |
 | Gi vofe. | 運転手です。 | I am a driver. |
-| La ba gle ode! | 私も運転が好きです！ | I like driving too! |
+| Ba oso gle ode! | 私も運転が好きです！ | I like driving too! |
 
 ## 会話 · 食べ物の注文
 
