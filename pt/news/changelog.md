@@ -4,6 +4,11 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.079b (janeiro de 2027)
+
+- **Uma [página inicial](https://ikoki-conlang.github.io/ikoki/#pt)** nas quatro línguas, com o tradutor, as lições, as apostilas e os programas em um só lugar.
+- **Tradutor, do ikoki para o japonês:** diálogos com várias falas seguidas, pedidos educados com *bato* e *bata*, *gi pa* (ser de), *gimevi* e perguntas como *Ki gi bam kahe?* saem bem mais naturais.
+
 ## 0.079a (janeiro de 2027)
 
 - **Dez [lições](../study-and-examples/lessons/README.md) novas**, da 21 à 30: mudanças, opinião, debate, notícias, cartas formais, piadas, palavras que se leem igual dos dois lados, criar palavras, um poema e a lenda do espelho. O curso está completo: trinta lições e mais de 640 palavras.

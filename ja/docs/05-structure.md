@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · [Español](../../es/docs/05-structure.md) · 日本語*
 
-_バージョン0.079a_
+_バージョン0.079b_
 
 ## 概要
 

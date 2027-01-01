@@ -2,7 +2,7 @@
 
 *[English](../CONTRIBUTING.md) · Português · [Español](../es/CONTRIBUTING.md) · [日本語](../ja/CONTRIBUTING.md)*
 
-_Versão 0.079a_
+_Versão 0.079b_
 
 Pode abrir *issues* em inglês, português, espanhol ou japonês.
 
