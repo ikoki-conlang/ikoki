@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · Español · [日本語](../../ja/ontological-system/09-s-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Forma y materia.
 | **O** |  | *sope* fisión nuclear |  | *sopo* oxidación |  |
 | **U** | *supa* alcalino |  | *supi* pH |  |  |
 
-**Palabras más largas:** *sapisa* sustancia, *sapiti* reacción química, *sapivi* reaccionar químicamente, *sepabito* villano, villana, *separi* escorpión, alacrán, *sepasi* pesticida, *sepavi* envenenar, *sipesase* curva, *sipevavo* compás de dibujo, *sipidi* gasolinera, *sipidu* tanque, *soposa* corrosión, *sopovi* oxidar.
+**Palabras más largas:** *sapisa* sustancia, *sapiti* reacción química, *sapivi* reaccionar químicamente, *sepabito* villano, villana, *sepabure* antídoto, *separi* escorpión, alacrán, *sepasi* pesticida, *sepavi* envenenar, *sipesase* curva, *sipevavo* compás de dibujo, *sipevi* rodear, cercar, *sipidi* gasolinera, *sipidu* tanque, *soposa* corrosión, *sopovi* oxidar.
 
 ## S-T: Fuerzas y ondas
 
@@ -74,7 +74,7 @@ Forma y conocimiento.
 | **O** | *soka* espejo | *soke* dibujante |  | *soko* dibujar | *soku* película |
 | **U** |  |  |  | *suko* pantalla | *suku* fotógrafo |
 
-**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikezi* historieta, cómic, *sekikuho* señal, símbolo, *sekisoku* anime, *sekivu* garabatear, garabato, *sikedumo* estudio (de grabación), *sikekane* tarjeta de video, *sikekoni* código QR, *sikesi* portarretratos, *sokasase* simetría, *sokubi* cineasta, *sokudiso* cine, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sokuvi* filmar, *sukodato* ventana de programa, *sukodatosu* pestaña del navegador, *sukokehu* subtítulo, *sukokuho* menú, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
+**Palabras más largas:** *sakubu* extra de cine, figurante, *sekikezi* historieta, cómic, *sekikime* diseño, *sekikuho* señal, símbolo, *sekisoku* anime, *sekivu* garabatear, garabato, *sikedumo* estudio (de grabación), *sikekane* tarjeta de video, *sikekiso* tarjeta postal, *sikekoni* código QR, *sikesi* portarretratos, *sokasase* simetría, *sokubi* cineasta, *sokudiso* cine, *sokugori* banda sonora, *sokuhi* documental, *sokukalo* videollamada, *sokusu* tráiler de película, *sokuvi* filmar, *sukodato* ventana de programa, *sukodatosu* pestaña del navegador, *sukokehu* subtítulo, *sukokuho* menú, *sukosa* proyector, *sukosike* captura de pantalla, *sukosu* píxel.
 
 ## S-B: Física
 

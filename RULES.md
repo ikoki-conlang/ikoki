@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.080a. Public domain (CC0).
+Version 0.081a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -791,6 +791,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Technology and speech also run in series. Network, *kena*: *debakena* internet, *izekena* upload, *izokena* download. Code, *koni*: *koniprotu* bug, *konisepa* malware, *konivuso* code library. Computer, *kane*: *kanekopi* file, *kanepreti* computer mouse, *kanebi* user. Word, *kuho*: *herikuho* password, *vasokuho* criticism. Idea, *kime*: *itakime* purpose, *sodikime* theme, *prolakime* cause. Voice, *huko*: *herihuko* whispering, *kunohuko* model output.
 - Nature and places also run in series. Animals by what they recall: *duheprazo* dolphin, *vagopreta* wasp, *hukoprado* parrot. Water, *pilo*, and river, *deru*: *izupilo* waterfall, *deruyudo* canyon, *derubase* river mouth. Mountain, *podu*: *podudoya* plateau, *devipodu* speed bump. Wheel, *xivo*: *pemaxivo* tire, *beduxivo* gear (cogwheel), *xivoveda* helicopter. Car, *vido*: *berivido* ambulance, *namevido* taxi.
 - People and inner life also run in series. Feeling, *mesi*: *izimesi* temperance, *bovamesi* impulse, *uvimesi* disappointment. Life, *biro*: *izebiro* evolution, *izobiro* decay, *birokahe* genome. God, *luzo*: *luzokahe* Bible, *luzodoya* altar, *luzohoxi* sin. Person, *bito*: *unobito* single, *vulobito* fiancé, *prolabito* ancestor. Every school of thought ends in *kime*, idea: *bibekime* idealism, *bitokime* humanism, *hikekime* skepticism, *gemikime* hedonism.
+- More series. King, *moba*: *mobamibe* monarchy, *mobabola* dynasty, *mobatine* reign. Home life, *diso* and *presi*: *disovimo* housework, *disokrabi* landlord, *presidame* dining room, *presikera* diet. Star, *zedi*: *zedikuho* horoscope, *zedisipe* zodiac, *zedipudo* meteorite. Light, *zare*: *zaredefu* lighthouse, *zaresase* ray of light, *darozare* moonlight, *durezare* sunlight. And the order decides: *sepabure* antidote, *buresepa* overdose.
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
 - *besusa* is bark, *preduvoni* is leather and *buye* is a person's skin.
 

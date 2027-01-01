@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · [Português](../../pt/ontological-system/03-k-domain.md) · [Español](../../es/ontological-system/03-k-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -113,7 +113,7 @@ _バージョン0.080a_
 | **O** |  | *kome* 空想 |  | *komo* 夢を見る | *komu* 夢 |
 | **U** | *kuma* 翻訳 |  | *kumi* 無意識 |  |  |
 
-**もっと長い単語：** *kamivi* 理解する、わかる、*kamuvi* 意味する、*kemosi* 知覚、*kemoti* 注意、注目、*kemotivi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimekiyo* 戦略テスト、*kimenimo* 革新、*kimenimovi* 革新する、*kimepano* 細部、詳細、*kimesa* 創造力、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimevela* 一貫性、*kimuvi* じっくり考える、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
+**もっと長い単語：** *kamivi* 理解する、わかる、*kamuvi* 意味する、*kemosi* 知覚、*kemoti* 注意、注目、*kemotivi* 観察する、*kimedave* 計画、*kimedeba* イデオロギー、*kimekiyo* 戦略テスト、*kimekopi* 特許、*kimenimo* 革新、*kimenimovi* 革新する、*kimepano* 細部、詳細、*kimesa* 創造力、*kimeseki* 図解、*kimesu* ヒント、コツ、*kimevela* 一貫性、*kimuvi* じっくり考える、*komukezi* 二次創作小説、*komuseki* ファンアート、*kumabi* 翻訳者、通訳、*kumavi* 翻訳する。
 
 ## K-G：出版物
 
@@ -140,7 +140,7 @@ _バージョン0.080a_
 | **O** |  |  |  |  | *kovu* 劇場 |
 | **U** |  |  | *kuvi* 技術、テクノロジー |  | *kuvu* 技術者 |
 
-**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavisi* 作品、絵、*kavivi* 芸術をする、*kavudi* 舞台、*kovubefi* ペルソナ、*kovubefibi* 偽善者、*kovubito* 登場人物、*kovubotu* ちびキャラ、*kovuhuko* 声優の演技、吹き替え、*kovuvi* ふりをする、装う。
+**もっと長い単語：** *kavidi* 博物館、*kavidu* ギャラリー、*kavisi* 作品、絵、*kavivi* 芸術をする、*kavudi* 舞台、*kovubefi* ペルソナ、*kovubefibi* 偽善者、*kovubelu* 劇作家、*kovubito* 登場人物、*kovubotu* ちびキャラ、*kovuhuko* 声優の演技、吹き替え、*kovuvi* ふりをする、装う。
 
 ## K-R：考え
 
@@ -194,7 +194,7 @@ _バージョン0.080a_
 | **O** | *koha* ニュース |  | *kohi* 名前 |  |  |
 | **U** | *kuha* アルファベット |  |  | *kuho* 単語 |  |
 
-**もっと長い単語：** *kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahibi* 詩人、*keheri* 伝記、*kehudoya* キーボード、*kehudoyavi* 文字を打つ、入力する、*kehukeyi* 代数、*kehukohi* 略語（頭文字）、*kehusu* 音節、*kehuvi* つづりを言う、*kihekane* 言語モデル、*kihekera* 文法、*kihesa* 話し方、*kohabi* ジャーナリスト、*kohahike* インタビュー、*kohahikesa* 記者会見、*kohahikevi* インタビューする、面接する、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohikuho* 名詞、*kohisu* あだ名、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）、*kuhosu* トークン。
+**もっと長い単語：** *kahabi* 小説家、*kahebelu* 著者、*kahedepi* 本屋、*kahehe* メタブック（書物についての書物）、*kahekohi* 題名、タイトル、*kahekuho* レビュー、批評、*kahesa* 表紙、*kahesu* ページ、*kahevi* 勉強する、研究する、*kahevimo* 研究、勉強、*kahexako* しおり、ブックマーク、*kahibi* 詩人、*keheri* 伝記、*kehudoya* キーボード、*kehudoyavi* 文字を打つ、入力する、*kehukeyi* 代数、*kehukohi* 略語（頭文字）、*kehusu* 音節、*kehuvi* つづりを言う、*kehuvosu* タイプライター、*kihekane* 言語モデル、*kihekera* 文法、*kihesa* 話し方、*kohabi* ジャーナリスト、*kohahike* インタビュー、*kohahikesa* 記者会見、*kohahikevi* インタビューする、面接する、*kohahuko* 広報担当者、代弁者、*kohakezi* 記事、ルポ、*kohakopi* ちらし、*kohasi* 情報、*kohavi* 報道する、*kohigaxo* ノミネート、*kohihoxi* 名誉に対する罪、*kohikopi* 身分証明書、*kohikuho* 名詞、*kohisu* あだ名、*kohivi* 名づける、*kuhavi* 読み書きを教える、*kuhodi* 語彙、*kuhogori* 文学、*kuhohivi* 発音する、*kuhokahe* 辞書、*kuhonuso* 文、フレーズ、*kuhonusosa* 段落、*kuhosi* 行（文章の）、*kuhosu* トークン。
 
 ## K-N：コンピューターとネットワーク
 
@@ -208,7 +208,7 @@ _バージョン0.080a_
 | **O** |  | *kone* ノートパソコン | *koni* コード | *kono* タブレット |  |
 | **U** | *kuna* マザーボード |  | *kuni* 電子部品 | *kuno* ロボット | *kunu* チップ |
 
-**もっと長い単語：** *kanebeha* システム障害、*kanebi* ユーザー、*kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanekopi* ファイル、*kanekopivi* 添付する、*kanekuho* 文章生成、*kanekuhovi* 文章を生成する、*kanepetu* 電子ごみ、*kanepreti* マウス（パソコンの）、*kanesuko* モニター、*kanetate* スマートウォッチ、*kanevuso* ハードディスク、*kenadave* リンク、*kenakoha* 投稿、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kenamesi* いいね、*kenavade* 転送、*kenavadevi* 転送する、移す、*kenavoma* インフルエンサー、*kenavosu* ルーター、*kinibi* データサイエンティスト、*kinidi* データベース、*kinisa* データ構造、*kinisi* スキャナー、*kinisu* ビット、*kinivi* スキャンする、*konihoma* ランサムウェア攻撃、*konikiyo* ベータテスト、*koniprotu* バグ、*konisepa* マルウェア、*konivaho* 変数、*konivosu* 関数（コード）、*konivulo* ループ、*konivuso* ライブラリ（コード）、*koniyudo* 脆弱性、*kunobi* サイボーグ、*kunohike* プロンプト、*kunohuko* モデルの出力、*kunokeyi* ロボット工学。
+**もっと長い単語：** *kanebeha* システム障害、*kanebi* ユーザー、*kanekapo* デジタル地図、GPS、*kanekihe* プログラミング言語、*kanekoni* プログラム、アプリ、*kanekopi* ファイル、*kanekopivi* 添付する、*kanekuho* 文章生成、*kanekuhovi* 文章を生成する、*kanepetu* 電子ごみ、*kanepreti* マウス（パソコンの）、*kanesuko* モニター、*kanetate* スマートウォッチ、*kanevuso* ハードディスク、*kenadave* リンク、*kenakahe* ブログ、*kenakoha* 投稿、*kenakohi* ユーザー名、*kenakuho* ハッシュタグ、*kenamesi* いいね、*kenavade* 転送、*kenavadevi* 転送する、移す、*kenavake* ポッドキャスト、*kenavoma* インフルエンサー、*kenavosu* ルーター、*kinibi* データサイエンティスト、*kinidi* データベース、*kinisa* データ構造、*kinisi* スキャナー、*kinisu* ビット、*kinivi* スキャンする、*konihoma* ランサムウェア攻撃、*konikiyo* ベータテスト、*koniprotu* バグ、*konisepa* マルウェア、*konivaho* 変数、*konivosu* 関数（コード）、*konivulo* ループ、*konivuso* ライブラリ（コード）、*koniyudo* 脆弱性、*kunobi* サイボーグ、*kunohike* プロンプト、*kunohuko* モデルの出力、*kunokeyi* ロボット工学。
 
 ## K-D：勉強
 

@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · [Español](../es/REGLAS.md) · 日本語*
 
-バージョン0.080a。パブリックドメイン（CC0）。
+バージョン0.081a。パブリックドメイン（CC0）。
 
 今のikokiの規則と、すべての単語の家族をまとめた、調べるための文書です。初めての人は、[三十のレッスン](study-and-examples/lessons/README.md)か、[一ページの文法](docs/06-grammar-system.md)から始めてください。バージョンごとの変更は[更新の記録](news/changelog.md)に、文字のことは[ikoki文字](docs/12-writing-system.md)にあります。
 
@@ -793,6 +793,7 @@
 - 技術と話すことの単語も続き物です。網は *kena*：*debakena* インターネット、*izekena* アップロード、*izokena* ダウンロード。コードは *koni*：*koniprotu* バグ、*konisepa* マルウェア、*konivuso* ライブラリ（コード）。コンピューターは *kane*：*kanekopi* ファイル、*kanepreti* マウス（パソコンの）、*kanebi* ユーザー。単語は *kuho*：*herikuho* パスワード、*vasokuho* 批判。考えは *kime*：*itakime* 目的、*sodikime* テーマ、*prolakime* 原因。声は *huko*：*herihuko* ささやき、*kunohuko* モデルの出力。
 - 自然と場所の単語も続き物です。動物は似ているもので言います：*duheprazo* いるか、*vagopreta* すずめばち、*hukoprado* おうむ。水 *pilo* と川 *deru*：*izupilo* 滝、*deruyudo* 峡谷、*derubase* 河口。山は *podu*：*podudoya* 高原、*devipodu* 減速帯。輪は *xivo*：*pemaxivo* タイヤ、*beduxivo* 歯車、*xivoveda* ヘリコプター。車は *vido*：*berivido* 救急車、*namevido* タクシー。
 - 人と心の単語も続き物です。気持ちは *mesi*：*izimesi* 節制、*bovamesi* 衝動、*uvimesi* 失望。命は *biro*：*izebiro* 進化、*izobiro* 衰え、*birokahe* ゲノム。神は *luzo*：*luzokahe* 聖書、*luzodoya* 祭壇、*luzohoxi* 罪（宗教の）。人は *bito*：*unobito* 独身の、*vulobito* 婚約者、*prolabito* 先祖。考え方の名前は、どれも *kime*（考え）で終わります：*bibekime* 観念論、*bitokime* 人文主義、*hikekime* 懐疑論、*gemikime* 快楽主義。
+- ほかの続き物。王は *moba*：*mobamibe* 君主制、*mobabola* 王朝、*mobatine* 治世。家の暮らしは *diso* と *presi*：*disovimo* 家事、*disokrabi* 大家、*presidame* 食堂、*presikera* ダイエット。星は *zedi*：*zedikuho* 星占い、*zedisipe* 黄道十二宮、*zedipudo* 隕石。光は *zare*：*zaredefu* 灯台、*zaresase* 光線、*darozare* 月明かり、*durezare* 日光。そして、順番で意味が決まります：*sepabure* 解毒剤、*buresepa* 過剰摂取。
 - 代謝は、多すぎから不足へ：*besunesura* 肥満、*prere* 糖尿病、*prero* 栄養不良、*beyabeha* 貧血。
 - *besusa* は木の皮、*preduvoni* は革、*buye* は人の皮ふです。
 

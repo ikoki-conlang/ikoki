@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/01-p-domain.md) · [Español](../es/ontological-system/01-p-domain.md) · [日本語](../ja/ontological-system/01-p-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Matter and person.
 | **E** |  | *pebe* cotton |  |  |  |
 | **I** | *piba* rod, stick |  |  |  |  |
 
-**Longer words:** *pabebi* carpenter, *pabekuke* pencil, *pabepogi* match (for fire), *pabepuze* oboe, *paberu* termite, *pabesekivi* to carve, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabezare* varnish.
+**Longer words:** *pabebi* carpenter, *pabekuke* pencil, *pabepogi* match (for fire), *pabepuze* oboe, *paberu* termite, *pabesekivi* to carve, *pabevaso* saw, *pabevasoru* handsaw, *pabevasovi* to saw, *pabevodi* raft, *pabezare* varnish.
 
 ## P-M: Soft matter
 
@@ -132,7 +132,7 @@ Matter and rhythm.
 | **O** |  |  | *pogi* fire |  |  |
 | **U** | *puga* bonfire |  |  |  | *pugu* spark |
 
-**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogileza* demon, *pogimesi* inner revolt, *pogipano* soot, *pogipilo* alcohol, *pogipodu* volcano, *pogiri* phoenix, *pogisapo* ember, *pogisodi* flame, *pogisu* lighter, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn.
+**Longer words:** *pogidipo* firewall, *pogidori* arugula, *pogihi* fireworks, *pogihuko* controversy, *pogikeyi* thermodynamics, *pogileza* demon, *pogimesi* inner revolt, *pogipano* soot, *pogipilo* alcohol, *pogiplisa* to erupt, *pogipodu* volcano, *pogiproxa* curry, *pogiri* phoenix, *pogisapo* ember, *pogisodi* flame, *pogisu* lighter, *pogiva* lava, *pogivehi* oven mitt, *pogivi* to burn.
 
 ## P-V: Building material, glue and paint
 
@@ -157,7 +157,7 @@ Matter and form.
 | **E** |  |  |  | *peso* copper |  |
 | **O** |  |  |  |  | *posu* gold |
 
-**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasogaxo* medal, *pasogori* brass instrument, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy), *posupuze* trumpet.
+**Longer words:** *pasodave* railway, railroad, *pasodi* mine, *pasodori* spinach, *pasogaxo* medal, *pasogori* brass instrument, *pasokopi* aluminum foil, *pasopovi* weld, *pasopovibi* welder, *pasopovivi* to weld, *pasosase* zipper, *pasosi* metal alloy, *pasovi* to mine, *pasovido* train, *pasubi* blacksmith, *pasudi* railway track, *pasusi* steel, *pasuso* lead, *pesose* brass, *pesosi* bronze, *posubi* dwarf (fantasy), *posupuze* trumpet, *posuvodi* yacht.
 
 ## P-F: Cleaning
 
@@ -213,7 +213,7 @@ Matter and links.
 | **O** |  |  |  | *polo* drop |  |
 | **U** | *pula* jet | *pule* oil |  |  |  |
 
-**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *peligube* hockey, *pelipodu* iceberg, *pilobi* plumber, *pilobivo* to float on water, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *pilopradosa* goose, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *pilozare* refraction, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
+**Longer words:** *paluri* mint, *pelidi* freezer, *peligeba* hail, *peligube* hockey, *pelipodu* iceberg, *pilobi* plumber, *pilobivo* to float on water, *pilodave* pipe, *pilokena* strainer, *pilokenavi* to strain, *piloplira* to drown, *piloplisa* to leak, *pilopozavi* to steam, *piloprado* duck, *pilopradosa* goose, *piloproxa* broth, *pilopuze* steam, vapor, *pilopuzedi* sauna, *pilopuzevi* to evaporate, *pilore* leak, to drip, *pilosevu* watercolor, *pilovi* to ripple, *pilovoni* compress, *piloyudo* well, *pilozare* refraction, *piluvi* to splash, *polosi* funnel, *pulavi* to rinse, *puleprane* olive, *pulepriko* oil paint.
 
 ## P-X: Position in a contest
 

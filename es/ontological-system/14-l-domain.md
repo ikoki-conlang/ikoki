@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · [Português](../../pt/ontological-system/14-l-domain.md) · Español · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -82,7 +82,7 @@ Vínculos y persona.
 | **A** | *laba* adopción |  | *labi* custodia de un niño |  | *labu* orfandad |
 | **I** |  |  | *libi* gracia (de lo gracioso) |  |  |
 
-**Palabras más largas:** *labavi* adoptar.
+**Palabras más largas:** *labavi* adoptar, *labubi* huérfano.
 
 ## L-M: Trato con los demás
 

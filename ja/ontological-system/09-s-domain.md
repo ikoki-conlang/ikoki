@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ _バージョン0.080a_
 | **O** |  | *sope* 核分裂 |  | *sopo* 酸化 |  |
 | **U** | *supa* アルカリ性の |  | *supi* pH |  |  |
 
-**もっと長い単語：** *sapisa* 物質（化学）、*sapiti* 化学反応、*sapivi* 化学反応を起こす、*sepabito* 悪役、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipesase* 曲線、*sipevavo* コンパス（製図の）、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*soposa* 腐食、*sopovi* 酸化する。
+**もっと長い単語：** *sapisa* 物質（化学）、*sapiti* 化学反応、*sapivi* 化学反応を起こす、*sepabito* 悪役、*sepabure* 解毒剤、*separi* さそり、*sepasi* 農薬、*sepavi* 毒を盛る、*sipesase* 曲線、*sipevavo* コンパス（製図の）、*sipevi* 囲む、取り囲む、*sipidi* ガソリンスタンド、*sipidu* 燃料タンク、*soposa* 腐食、*sopovi* 酸化する。
 
 ## S-T：力と波
 
@@ -74,7 +74,7 @@ _バージョン0.080a_
 | **O** | *soka* 鏡 | *soke* イラストレーター |  | *soko* 絵をかく | *soku* 映画 |
 | **U** |  |  |  | *suko* 画面 | *suku* 写真家 |
 
-**もっと長い単語：** *sakubu* エキストラ、*sekikezi* コミック、*sekikuho* 記号、*sekisoku* アニメ、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekane* グラフィックボード、*sikekoni* QRコード、*sikesi* 写真立て、*sokasase* 対称、*sokubi* 映画監督、*sokudiso* 映画館、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sokuvi* 撮影する、*sukodato* ウィンドウ、*sukodatosu* タブ、*sukokehu* 字幕、*sukokuho* メニュー（画面の）、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
+**もっと長い単語：** *sakubu* エキストラ、*sekikezi* コミック、*sekikime* デザイン、*sekikuho* 記号、*sekisoku* アニメ、*sekivu* 落書きする、落書き、*sikedumo* スタジオ、*sikekane* グラフィックボード、*sikekiso* 絵はがき、*sikekoni* QRコード、*sikesi* 写真立て、*sokasase* 対称、*sokubi* 映画監督、*sokudiso* 映画館、*sokugori* サウンドトラック、*sokuhi* ドキュメンタリー、*sokukalo* ビデオ通話、*sokusu* 予告編、*sokuvi* 撮影する、*sukodato* ウィンドウ、*sukodatosu* タブ、*sukokehu* 字幕、*sukokuho* メニュー（画面の）、*sukosa* プロジェクター、*sukosike* スクリーンショット、*sukosu* ピクセル。
 
 ## S-B：物理
 

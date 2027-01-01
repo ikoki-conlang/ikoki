@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · Português · [Español](../../es/ontological-system/07-v-domain.md) · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Fazer e conhecimento.
 | **O** |  | *voke* pescador |  | *voko* câmera |  |
 | **U** | *vuka* impressora |  | *vuki* periférico |  | *vuku* fone de ouvido |
 
-**Palavras maiores:** *vakesodi* antena, *vakesuko* televisão, *vakusi* vitamina batida, *vakuso* espremedor, *vekobi* eletricista, *vikoderu* corrente elétrica, *vikodipo* resistência elétrica, *vikodosa* escada rolante, *vikodupe* usina, *vikori* enguia, *vikosu* fusível, *vikovela* guitarra elétrica, *vikovosu* carregador, *vikovuso* bateria, *vikozare* lâmpada, *vikozareru* lanterna, *vikusi* plugue, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* fone sem fio.
+**Palavras maiores:** *vakebosi* radar, *vakesodi* antena, *vakesuko* televisão, *vakusi* vitamina batida, *vakuso* espremedor, *vekobi* eletricista, *vikoderu* corrente elétrica, *vikodipo* resistência elétrica, *vikodosa* escada rolante, *vikodupe* usina, *vikori* enguia, *vikosu* fusível, *vikovela* guitarra elétrica, *vikovosu* carregador, *vikovuso* bateria, *vikozare* lâmpada, *vikozareru* lanterna, *vikusi* plugue, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* fone sem fio.
 
 ## V-B: Roupas
 
@@ -102,7 +102,7 @@ Fazer e sentimento.
 | **O** | *voma* chefe | *vome* gestão |  | *vomo* turma |  |
 | **U** | *vuma* maestria | *vume* equipe, time | *vumi* profissão, ofício |  | *vumu* aprendizado |
 
-**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vemikopi* ação da bolsa, *vemiseki* logotipo, *vemivoma* empresário, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimokuno* agente de IA, *vimonuso* comissão, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
+**Palavras maiores:** *vemibamo* direito empresarial, *vemibi* funcionário, *vemiboli* filial, *vemibosa* matriz de empresa, *vemidovu* parceria, *vemikopi* ação da bolsa, *vemikopibi* acionista, *vemiplosu* fusão de empresas, *vemiseki* logotipo, *vemivoma* empresário, *vimivi* servir, *vimobamo* direito do trabalho, *vimodosa* promoção no trabalho, *vimokapo* projeto, *vimokapovi* planejar, *vimokuno* agente de IA, *vimonuso* comissão, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* guilda, *vumegube* corrida de revezamento, revezamento.
 
 ## V-G: Militar
 
@@ -212,7 +212,7 @@ Fazer e lugar.
 | **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeroporto | *vude* porto | *vudi* rota, trajeto |  | *vudu* parada, de ônibus |
 
-**Palavras maiores:** *vadebi* passageiro, *vadekezi* aventura, *vadekezibi* aventureiro, aventureira, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodidumo* baía, *vodipabe* mastro, *vodipaso* âncora, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
+**Palavras maiores:** *vadebi* passageiro, *vadekezi* aventura, *vadekezibi* aventureiro, aventureira, *vadekopi* bilhete de viagem, passagem, *vadename* frete, *vadevi* viajar, *vadevile* mala, *vadevilevi* fazer a mala, empacotar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de voo, *vidodi* garagem, *vidohuko* buzina, *vidohukovi* buzinar, *vidopide* para-brisa, *vidopule* gasolina, *vidosoka* retrovisor, *vidosuko* painel do carro, *vidova* automobilismo, *vidovela* cinto de segurança, *vidovodi* balsa, *vidozare* farol, *vodibeha* enjoo de viagem, *vodidumo* baía, *vodipabe* mastro, *vodipaso* âncora, *vodiprosi* rum, *vodisa* navio, *vodisi* vela de barco, *vodivi* navegar, velejar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estação, de trem.
 
 ## V-L: Fios, joias e bolsas
 
@@ -226,7 +226,7 @@ Fazer e vínculos.
 | **O** |  | *vole* mochila |  | *volo* estojo | *volu* fio |
 | **U** | *vula* máquina de costura |  | *vuli* dedal | *vulo* anel | *vulu* porta-moedas |
 
-**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velavido* reboque, *velaxivo* polia, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *voluru* fiapo, *voluvi* costurar, *vulobito* noivo, *vulopresa* rosquinha.
+**Palavras maiores:** *valari* mula, *valebera* acupuntura, *valevaho* seringa, *valevoni* tricô, *valevonivi* tricotar, *velageba* tênis, o esporte, *velagori* harpa, *velanoki* fita métrica, trena, *velava* laçar, *velavido* reboque, *velaxivo* polia, *velibi* joalheiro, *veliri* romã, *velizare* lustre, *vilasu* pingente, *vileri* pelicano, *volugeba* novelo de lã, *volukiso* telegrama, *voluru* fiapo, *voluvi* costurar, *vulobito* noivo, *vulohike* pedido de casamento, *vulohikevi* pedir em casamento, *vulopresa* rosquinha.
 
 ## V-X: Roupas e tecelagem
 

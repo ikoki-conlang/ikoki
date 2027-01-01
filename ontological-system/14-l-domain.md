@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/14-l-domain.md) · [Español](../es/ontological-system/14-l-domain.md) · [日本語](../ja/ontological-system/14-l-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -82,7 +82,7 @@ Links and person.
 | **A** | *laba* adoption |  | *labi* child custody |  | *labu* orphanhood |
 | **I** |  |  | *libi* humor (being funny) |  |  |
 
-**Longer words:** *labavi* to adopt.
+**Longer words:** *labavi* to adopt, *labubi* orphan.
 
 ## L-M: Treatment of others
 

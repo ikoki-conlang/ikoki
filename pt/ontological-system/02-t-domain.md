@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · Português · [Español](../../es/ontological-system/02-t-domain.md) · [日本語](../../ja/ontological-system/02-t-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -156,7 +156,7 @@ Tempo e quantidade.
 | **O** | *tona* hora |  |  | *tono* século | *tonu* ano |
 | **U** |  | *tune* mês | *tuni* momento |  | *tunu* segundo |
 
-**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenibise* vestígio, *tenibola* ancestral, *tenikeyi* arqueologia, *tenikiyo* backtest, *tenira* dinossauro, *teniru* recentemente, *tinedeba* relatividade, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
+**Palavras maiores:** *tanodopu* swing trade, *tanosodi* fim de semana, *tenibayo* fóssil, *tenibise* vestígio, *tenibola* ancestral, *tenikeyi* arqueologia, *tenikime* conservadorismo, *tenikiyo* backtest, *tenipresi* sobras de comida, *tenira* dinossauro, *teniru* recentemente, *tinedeba* relatividade, *tinegime* passatempo, hobby, *tinekiyo* teste em tempo real, *tinename* aluguel, *tinenamevi* alugar, *tinenema* preço atual, *tinevade* viagem no tempo, *tonakera* horário, *tonaru* minuto, *tonora* milênio, *tonugemi* Ano-Novo, *tunekahe* calendário, *tunekopi* fatura, *tunename* mensalidade, *tunenuso* semestre, *tuniru* instante.
 
 ## T-D: Clima e estações
 
@@ -170,7 +170,7 @@ Tempo e lugar.
 | **O** | *toda* nuvem | *tode* neblina |  | *todo* brisa | *todu* outono |
 | **U** | *tuda* nevasca |  |  | *tudo* neve |  |
 
-**Palavras maiores:** *tudogeba* bola de neve, *tudogube* esqui, *tudogubevi* esquiar, *tudova* avalanche.
+**Palavras maiores:** *tudobito* boneco de neve, *tudogeba* bola de neve, *tudogube* esqui, *tudogubevi* esquiar, *tudova* avalanche.
 
 ## T-L: Vento, chuva e raio
 
@@ -183,7 +183,7 @@ Tempo e vínculos.
 | **I** |  |  | *tili* trovão | *tilo* vento |  |
 | **O** |  |  | *toli* relâmpago, raio |  |  |
 
-**Palavras maiores:** *teludave* calha, *teluru* garoa, chuvisco, *telusa* temporal, *teluvavo* limpador de para-brisa, *teluvibe* capa de chuva, *teluvubo* guarda-chuva, *tilodave* tendência, *tilokopi* leque, *tilova* pá eólica, *tilovibe* jaqueta, *tiloviko* energia eólica, *tilovosu* ventilador, *tilovulo* redemoinho, *tiloyodi* estepe.
+**Palavras maiores:** *teludave* calha, *teludofa* floresta tropical, *teluru* garoa, chuvisco, *telusa* temporal, *teluvavo* limpador de para-brisa, *teluvibe* capa de chuva, *teluvubo* guarda-chuva, *tilodave* tendência, *tilokopi* leque, *tilova* pá eólica, *tilovibe* jaqueta, *tiloviko* energia eólica, *tilovodi* barco a vela, veleiro, *tilovosu* ventilador, *tilovulo* redemoinho, *tiloyodi* estepe.
 
 ## T-X: Futuro
 
@@ -193,7 +193,7 @@ Tempo e lado.
 |---|---|---|---|---|---|
 | **E** | *texa* futuro |  |  |  |  |
 
-**Palavras maiores:** *texabito* profeta, *texakuho* profecia, *texamesi* expectativa, *texaru* posteriormente.
+**Palavras maiores:** *texabito* profeta, *texakime* progressismo, *texakuho* profecia, *texamesi* expectativa, *texaru* posteriormente.
 
 ## T-Z: Sorte e permanência
 

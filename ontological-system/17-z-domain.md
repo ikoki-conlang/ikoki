@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/17-z-domain.md) · [Español](../es/ontological-system/17-z-domain.md) · [日本語](../ja/ontological-system/17-z-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Height and life.
 | **I** |  |  | *ziri* apparent |  |  |
 | **U** |  |  |  | *zuro* candle |  |
 
-**Longer words:** *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zaresa* spotlight, floodlight, *zaresu* photon, *zaretonu* light-year, *zareva* photosynthesis, *zarevi* to shine, *zarevubo* table lamp, bedside lamp, *zurodi* sconce, candle holder, *zurovolu* wick.
+**Longer words:** *zaredefu* lighthouse, *zarekuke* highlighter, *zarere* firefly, *zareru* to blink, to flicker, *zaresa* spotlight, floodlight, *zaresase* ray of light, beam of light, *zaresu* photon, *zaretonu* light-year, *zareva* photosynthesis, *zarevi* to shine, *zarevubo* table lamp, bedside lamp, *zarexeva* laser, *zurodi* sconce, candle holder, *zurovolu* wick.
 
 ## Z-S: Axes of space
 
@@ -107,7 +107,7 @@ Height and place.
 | **O** |  | *zode* rainbow |  | *zodo* satellite |  |
 | **U** | *zuda* eclipse |  |  |  | *zudu* black hole |
 
-**Longer words:** *zedibito* alien, *zedinuso* constellation, *zeditoda* nebula, *zedivoga* supernova.
+**Longer words:** *zedibito* alien, *zedikime* astrology, *zedikuho* horoscope, *zedinuso* constellation, *zedipudo* meteorite, meteor, *zedisipe* zodiac, *zeditoda* nebula, *zedivoga* supernova.
 
 ## Opposites with Z
 

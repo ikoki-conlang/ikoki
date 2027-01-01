@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/03-k-domain.md) · [Español](../es/ontological-system/03-k-domain.md) · [日本語](../ja/ontological-system/03-k-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -113,7 +113,7 @@ Knowledge and feeling.
 | **O** |  | *kome* fantasy |  | *komo* to dream | *komu* dream |
 | **U** | *kuma* translation |  | *kumi* unconscious |  |  |
 
-**Longer words:** *kamivi* to understand, *kamuvi* to mean, *kemosi* perception, *kemoti* attention, *kemotivi* to observe, *kimedave* planning, *kimedeba* ideology, *kimekiyo* strategy test, *kimenimo* innovation, *kimenimovi* to innovate, *kimepano* detail, *kimesa* creativity, *kimeseki* diagram, *kimesu* tip, hint, *kimevela* coherence, *kimuvi* to reflect, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
+**Longer words:** *kamivi* to understand, *kamuvi* to mean, *kemosi* perception, *kemoti* attention, *kemotivi* to observe, *kimedave* planning, *kimedeba* ideology, *kimekiyo* strategy test, *kimekopi* patent, *kimenimo* innovation, *kimenimovi* to innovate, *kimepano* detail, *kimesa* creativity, *kimeseki* diagram, *kimesu* tip, hint, *kimevela* coherence, *kimuvi* to reflect, *komukezi* fan fiction, fanfic, *komuseki* fan art, fanart, *kumabi* translator, interpreter, *kumavi* to translate.
 
 ## K-G: Publications
 
@@ -140,7 +140,7 @@ Knowledge and making.
 | **O** |  |  |  |  | *kovu* theater, amphitheater |
 | **U** |  |  | *kuvi* technique, technology |  | *kuvu* technician |
 
-**Longer words:** *kavidi* museum, *kavidu* gallery, *kavisi* work of art, painting, *kavivi* to make art, *kavudi* stage, *kovubefi* persona, *kovubefibi* hypocrite, *kovubito* character, *kovubotu* chibi, *kovuhuko* voice acting, dubbing, *kovuvi* to pretend.
+**Longer words:** *kavidi* museum, *kavidu* gallery, *kavisi* work of art, painting, *kavivi* to make art, *kavudi* stage, *kovubefi* persona, *kovubefibi* hypocrite, *kovubelu* playwright, *kovubito* character, *kovubotu* chibi, *kovuhuko* voice acting, dubbing, *kovuvi* to pretend.
 
 ## K-R: Ideas
 
@@ -194,7 +194,7 @@ Knowledge and speech.
 | **O** | *koha* news |  | *kohi* name |  |  |
 | **U** | *kuha* alphabet |  |  | *kuho* word |  |
 
-**Longer words:** *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahibi* poet, *keheri* biography, *kehudoya* keyboard, *kehudoyavi* to type, *kehukeyi* algebra, *kehukohi* acronym, *kehusu* syllable, *kehuvi* to spell, *kihekane* language model, *kihekera* grammar, *kihesa* manner of speaking, speech, *kohabi* journalist, *kohahike* interview, *kohahikesa* press conference, *kohahikevi* to interview, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohikuho* noun, *kohisu* nickname, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line, *kuhosu* token.
+**Longer words:** *kahabi* novelist, *kahebelu* author, *kahedepi* bookstore, *kahehe* the Metabook, *kahekohi* title, *kahekuho* review, *kahesa* cover, *kahesu* page, *kahevi* to study, *kahevimo* study, *kahexako* bookmark, *kahibi* poet, *keheri* biography, *kehudoya* keyboard, *kehudoyavi* to type, *kehukeyi* algebra, *kehukohi* acronym, *kehusu* syllable, *kehuvi* to spell, *kehuvosu* typewriter, *kihekane* language model, *kihekera* grammar, *kihesa* manner of speaking, speech, *kohabi* journalist, *kohahike* interview, *kohahikesa* press conference, *kohahikevi* to interview, *kohahuko* spokesperson, spokesman, *kohakezi* news report, *kohakopi* leaflet, *kohasi* information, *kohavi* to report (news), *kohigaxo* nomination, *kohihoxi* crime against honor, *kohikopi* ID card, identity card, *kohikuho* noun, *kohisu* nickname, *kohivi* to name, *kuhavi* to teach to read and write, *kuhodi* vocabulary, *kuhogori* literature, *kuhohivi* to pronounce, *kuhokahe* dictionary, *kuhonuso* sentence, phrase, *kuhonusosa* paragraph, *kuhosi* line, *kuhosu* token.
 
 ## K-N: Computer and network
 
@@ -208,7 +208,7 @@ Knowledge and quantity.
 | **O** |  | *kone* laptop | *koni* code | *kono* tablet |  |
 | **U** | *kuna* motherboard |  | *kuni* electronic component | *kuno* robot | *kunu* chip |
 
-**Longer words:** *kanebeha* system failure, *kanebi* user, *kanekihe* programming language, *kanekoni* program, app, *kanekopi* file, *kanekopivi* to attach (a file), *kanekuho* text generation, *kanekuhovi* to generate text, *kanepetu* e-waste, electronic waste, *kanepreti* computer mouse, *kanesuko* monitor, *kanetate* smartwatch, *kanevuso* hard drive, *kenadave* link, *kenakoha* post, *kenakohi* username, *kenakuho* hashtag, *kenamesi* like (online), *kenavade* transfer, *kenavadevi* to transfer, *kenavoma* influencer, *kenavosu* router, *kinibi* data scientist, *kinidi* database, *kinisa* data structure, *kinisi* scanner, *kinisu* bit, *kinivi* to scan, *konihoma* ransomware attack, *konikiyo* beta test, *koniprotu* bug, *konisepa* malware, *konivaho* variable (code), *konivosu* function (code), *konivulo* loop, *konivuso* code library, *koniyudo* security breach, *kunobi* cyborg, *kunohike* prompt, *kunohuko* model output, *kunokeyi* robotics.
+**Longer words:** *kanebeha* system failure, *kanebi* user, *kanekapo* digital map, GPS, *kanekihe* programming language, *kanekoni* program, app, *kanekopi* file, *kanekopivi* to attach (a file), *kanekuho* text generation, *kanekuhovi* to generate text, *kanepetu* e-waste, electronic waste, *kanepreti* computer mouse, *kanesuko* monitor, *kanetate* smartwatch, *kanevuso* hard drive, *kenadave* link, *kenakahe* blog, *kenakoha* post, *kenakohi* username, *kenakuho* hashtag, *kenamesi* like (online), *kenavade* transfer, *kenavadevi* to transfer, *kenavake* podcast, *kenavoma* influencer, *kenavosu* router, *kinibi* data scientist, *kinidi* database, *kinisa* data structure, *kinisi* scanner, *kinisu* bit, *kinivi* to scan, *konihoma* ransomware attack, *konikiyo* beta test, *koniprotu* bug, *konisepa* malware, *konivaho* variable (code), *konivosu* function (code), *konivulo* loop, *konivuso* code library, *koniyudo* security breach, *kunobi* cyborg, *kunohike* prompt, *kunohuko* model output, *kunokeyi* robotics.
 
 ## K-D: Studies
 

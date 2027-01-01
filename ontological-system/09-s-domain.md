@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/09-s-domain.md) · [Español](../es/ontological-system/09-s-domain.md) · [日本語](../ja/ontological-system/09-s-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -46,7 +46,7 @@ Form and matter.
 | **O** |  | *sope* nuclear fission |  | *sopo* oxidation |  |
 | **U** | *supa* alkaline |  | *supi* pH |  |  |
 
-**Longer words:** *sapisa* substance, *sapiti* chemical reaction, *sapivi* to react chemically, *sepabito* villain, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipesase* curve, *sipevavo* drawing compass, *sipidi* gas station, *sipidu* tank, *soposa* corrosion, *sopovi* to oxidize.
+**Longer words:** *sapisa* substance, *sapiti* chemical reaction, *sapivi* to react chemically, *sepabito* villain, *sepabure* antidote, *separi* scorpion, *sepasi* pesticide, *sepavi* to poison, *sipesase* curve, *sipevavo* drawing compass, *sipevi* to surround, *sipidi* gas station, *sipidu* tank, *soposa* corrosion, *sopovi* to oxidize.
 
 ## S-T: Forces and waves
 
@@ -74,7 +74,7 @@ Form and knowledge.
 | **O** | *soka* mirror | *soke* illustrator |  | *soko* to draw | *soku* movie, film |
 | **U** |  |  |  | *suko* screen | *suku* photographer |
 
-**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekane* graphics card, *sikekoni* QR code, *sikesi* photo frame, *sokasase* symmetry, *sokubi* filmmaker, *sokudiso* cinema, movie theater, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sokuvi* to film, *sukodato* program window, *sukodatosu* browser tab, tab, *sukokehu* subtitle, *sukokuho* menu (computing), *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
+**Longer words:** *sakubu* extra (in a film), *sekikezi* comic, comic book, *sekikime* design, *sekikuho* sign, symbol, *sekisoku* anime, *sekivu* to scribble, scribble, *sikedumo* studio, *sikekane* graphics card, *sikekiso* postcard, *sikekoni* QR code, *sikesi* photo frame, *sokasase* symmetry, *sokubi* filmmaker, *sokudiso* cinema, movie theater, *sokugori* soundtrack, *sokuhi* documentary, *sokukalo* video call, *sokusu* movie trailer, trailer, *sokuvi* to film, *sukodato* program window, *sukodatosu* browser tab, tab, *sukokehu* subtitle, *sukokuho* menu (computing), *sukosa* projector, *sukosike* screenshot, *sukosu* pixel.
 
 ## S-B: Physics
 

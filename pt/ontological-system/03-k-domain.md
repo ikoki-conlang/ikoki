@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/03-k-domain.md) · Português · [Español](../../es/ontological-system/03-k-domain.md) · [日本語](../../ja/ontological-system/03-k-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -113,7 +113,7 @@ Conhecimento e sentimento.
 | **O** |  | *kome* fantasia |  | *komo* sonhar | *komu* sonho |
 | **U** | *kuma* tradução |  | *kumi* inconsciente |  |  |
 
-**Palavras maiores:** *kamivi* compreender, entender, *kamuvi* significar, *kemosi* percepção, *kemoti* atenção, *kemotivi* observar, *kimedave* planejamento, *kimedeba* ideologia, *kimekiyo* teste de estratégia, *kimenimo* inovação, *kimenimovi* inovar, *kimepano* detalhe, *kimesa* criatividade, *kimeseki* diagrama, *kimesu* dica, *kimevela* coerência, *kimuvi* refletir, *komukezi* fanfic, história de fã, *komuseki* fanart, arte de fã, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
+**Palavras maiores:** *kamivi* compreender, entender, *kamuvi* significar, *kemosi* percepção, *kemoti* atenção, *kemotivi* observar, *kimedave* planejamento, *kimedeba* ideologia, *kimekiyo* teste de estratégia, *kimekopi* patente, *kimenimo* inovação, *kimenimovi* inovar, *kimepano* detalhe, *kimesa* criatividade, *kimeseki* diagrama, *kimesu* dica, *kimevela* coerência, *kimuvi* refletir, *komukezi* fanfic, história de fã, *komuseki* fanart, arte de fã, *kumabi* tradutor, tradutora, intérprete, *kumavi* traduzir.
 
 ## K-G: Publicações
 
@@ -140,7 +140,7 @@ Conhecimento e fazer.
 | **O** |  |  |  |  | *kovu* teatro, anfiteatro |
 | **U** |  |  | *kuvi* técnica, tecnologia |  | *kuvu* técnico |
 
-**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavisi* obra de arte, quadro, *kavivi* fazer arte, praticar arte, *kavudi* palco, *kovubefi* persona, *kovubefibi* hipócrita, *kovubito* personagem, *kovubotu* chibi, *kovuhuko* dublagem, voz de personagem, *kovuvi* fingir.
+**Palavras maiores:** *kavidi* museu, *kavidu* galeria, *kavisi* obra de arte, quadro, *kavivi* fazer arte, praticar arte, *kavudi* palco, *kovubefi* persona, *kovubefibi* hipócrita, *kovubelu* dramaturgo, *kovubito* personagem, *kovubotu* chibi, *kovuhuko* dublagem, voz de personagem, *kovuvi* fingir.
 
 ## K-R: Ideias
 
@@ -194,7 +194,7 @@ Conhecimento e fala.
 | **O** | *koha* notícia |  | *kohi* nome |  |  |
 | **U** | *kuha* alfabeto |  |  | *kuho* palavra |  |
 
-**Palavras maiores:** *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahibi* poeta, *keheri* biografia, *kehudoya* teclado, *kehudoyavi* digitar, *kehukeyi* álgebra, *kehukohi* sigla, *kehusu* sílaba, *kehuvi* soletrar, *kihekane* modelo de linguagem, *kihekera* gramática, *kihesa* linguagem, *kohabi* jornalista, *kohahike* entrevista, *kohahikesa* entrevista coletiva, *kohahikevi* entrevistar, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohikuho* substantivo, *kohisu* apelido, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha, *kuhosu* token.
+**Palavras maiores:** *kahabi* romancista, *kahebelu* autor, *kahedepi* livraria, *kahehe* o Metalivro, *kahekohi* título, *kahekuho* resenha, *kahesa* capa, *kahesu* página, *kahevi* estudar, *kahevimo* estudo, *kahexako* marcador de página, *kahibi* poeta, *keheri* biografia, *kehudoya* teclado, *kehudoyavi* digitar, *kehukeyi* álgebra, *kehukohi* sigla, *kehusu* sílaba, *kehuvi* soletrar, *kehuvosu* máquina de escrever, *kihekane* modelo de linguagem, *kihekera* gramática, *kihesa* linguagem, *kohabi* jornalista, *kohahike* entrevista, *kohahikesa* entrevista coletiva, *kohahikevi* entrevistar, *kohahuko* porta-voz, *kohakezi* reportagem, *kohakopi* folheto, *kohasi* informação, *kohavi* noticiar, *kohigaxo* indicação a um prêmio, *kohihoxi* crime contra a honra, *kohikopi* carteira de identidade, *kohikuho* substantivo, *kohisu* apelido, *kohivi* nomear, *kuhavi* alfabetizar, *kuhodi* vocabulário, *kuhogori* literatura, *kuhohivi* pronunciar, *kuhokahe* dicionário, *kuhonuso* frase, *kuhonusosa* parágrafo, *kuhosi* linha, *kuhosu* token.
 
 ## K-N: Computador e rede
 
@@ -208,7 +208,7 @@ Conhecimento e quantidade.
 | **O** |  | *kone* notebook | *koni* código | *kono* tablet |  |
 | **U** | *kuna* placa-mãe |  | *kuni* componente eletrônico | *kuno* robô | *kunu* chip |
 
-**Palavras maiores:** *kanebeha* pane do sistema, *kanebi* usuário, *kanekihe* linguagem de programação, *kanekoni* programa, aplicativo, *kanekopi* arquivo, *kanekopivi* anexar, um arquivo, *kanekuho* geração de texto, *kanekuhovi* gerar texto, *kanepetu* lixo eletrônico, *kanepreti* mouse, *kanesuko* monitor, *kanetate* relógio inteligente, *kanevuso* disco rígido, *kenadave* link, *kenakoha* postagem, *kenakohi* nome de usuário, *kenakuho* hashtag, *kenamesi* curtida, *kenavade* transferência, *kenavadevi* transferir, *kenavoma* influenciador, *kenavosu* roteador, *kinibi* cientista de dados, *kinidi* banco de dados, *kinisa* estrutura de dados, *kinisi* scanner, *kinisu* bit, *kinivi* digitalizar, *konihoma* sequestro de dados, *konikiyo* teste beta, *koniprotu* bug, erro de código, *konisepa* programa malicioso, *konivaho* variável de código, *konivosu* função de código, *konivulo* laço de repetição, *konivuso* biblioteca de código, *koniyudo* brecha de segurança, *kunobi* ciborgue, *kunohike* prompt, *kunohuko* saída do modelo, *kunokeyi* robótica.
+**Palavras maiores:** *kanebeha* pane do sistema, *kanebi* usuário, *kanekapo* mapa digital, GPS, *kanekihe* linguagem de programação, *kanekoni* programa, aplicativo, *kanekopi* arquivo, *kanekopivi* anexar, um arquivo, *kanekuho* geração de texto, *kanekuhovi* gerar texto, *kanepetu* lixo eletrônico, *kanepreti* mouse, *kanesuko* monitor, *kanetate* relógio inteligente, *kanevuso* disco rígido, *kenadave* link, *kenakahe* blog, *kenakoha* postagem, *kenakohi* nome de usuário, *kenakuho* hashtag, *kenamesi* curtida, *kenavade* transferência, *kenavadevi* transferir, *kenavake* podcast, *kenavoma* influenciador, *kenavosu* roteador, *kinibi* cientista de dados, *kinidi* banco de dados, *kinisa* estrutura de dados, *kinisi* scanner, *kinisu* bit, *kinivi* digitalizar, *konihoma* sequestro de dados, *konikiyo* teste beta, *koniprotu* bug, erro de código, *konisepa* programa malicioso, *konivaho* variável de código, *konivosu* função de código, *konivulo* laço de repetição, *konivuso* biblioteca de código, *koniyudo* brecha de segurança, *kunobi* ciborgue, *kunohike* prompt, *kunohuko* saída do modelo, *kunokeyi* robótica.
 
 ## K-D: Estudos
 

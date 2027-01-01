@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · Português · [Español](../../es/ontological-system/05-m-domain.md) · [日本語](../../ja/ontological-system/05-m-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Sentimento e pessoa.
 | **O** | *moba* governante, rei | *mobe* aliança, união |  | *mobo* sindicato |  |
 | **U** |  |  | *mubi* participação |  | *mubu* cidadão |
 
-**Palavras maiores:** *mabohamo* júri popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociologia, *mabokezi* folclore, *mabomesi* popularidade, *mabovido* ônibus, *mibebamo* direito administrativo, *mibediso* ministério, *mibedisobi* ministro, ministra, *mibename* benefício, *mibevi* governar, *mibevimo* política, *mibevoma* governador, *mobaboli* príncipe, princesa, *mobagimebi* enxadrista, jogador de xadrez, *mobahuko* autoridade, *mobavubo* coroa, *mobavubovi* coroar.
+**Palavras maiores:** *mabodobi* civilização, *mabohamo* júri popular, *mabohuko* representante, *mabohukovi* representar, *mabokeyi* sociologia, *mabokezi* folclore, *mabomesi* popularidade, *mabonoki* censo, *maboplira* genocídio, *mabopogi* motim, tumulto, *mabovido* ônibus, *mibebamo* direito administrativo, *mibediso* ministério, *mibedisobi* ministro, ministra, *mibename* benefício, *mibevi* governar, *mibevimo* política, *mibevoma* governador, *mobabola* dinastia, família real, *mobaboli* príncipe, princesa, *mobagimebi* enxadrista, jogador de xadrez, *mobahuko* autoridade, *mobakime* autoritarismo, fascismo, *mobamibe* monarquia, *mobatine* reinado, *mobavubo* coroa, *mobavubovi* coroar.
 
 ## M-M: Mentalidade
 
@@ -129,7 +129,7 @@ Sentimento e forma.
 | **I** |  |  | *misi* sensação |  | *misu* sofrer |
 | **O** |  |  |  | *moso* ansiedade |  |
 
-**Palavras maiores:** *mesibure* serotonina, *mesidave* amor ao destino, amor fati, *mesidovu* relacionamento, *mesigori* romantismo, *mesikezi* drama, *mesikime* intuição, *mesiseki* emoji, emote, *mesisodi* ponto de exclamação, *mesivela* atração, *mesivi* expressar, *misisu* incômodo, *misisuvi* incomodar, *mososi* tensão.
+**Palavras maiores:** *mesibure* serotonina, *mesidave* amor ao destino, amor fati, *mesidovu* relacionamento, *mesigori* romantismo, *mesikezi* drama, *mesikime* intuição, *mesiseki* emoji, emote, *mesisodi* ponto de exclamação, *mesivela* atração, *mesivi* expressar, *mesivota* motivação, *mesivotavi* motivar, *misisu* incômodo, *misisuvi* incomodar, *mososi* tensão.
 
 ## M-D: Cargos e territórios
 

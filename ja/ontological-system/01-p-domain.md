@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · [Português](../../pt/ontological-system/01-p-domain.md) · [Español](../../es/ontological-system/01-p-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ _バージョン0.080a_
 | **E** |  | *pebe* 綿、コットン |  |  |  |
 | **I** | *piba* 棒 |  |  |  |  |
 
-**もっと長い単語：** *pabebi* 大工、*pabekuke* 鉛筆、*pabepogi* マッチ、*pabepuze* オーボエ、*paberu* 白あり、*pabesekivi* 彫る、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabezare* ニス。
+**もっと長い単語：** *pabebi* 大工、*pabekuke* 鉛筆、*pabepogi* マッチ、*pabepuze* オーボエ、*paberu* 白あり、*pabesekivi* 彫る、*pabevaso* のこぎり、*pabevasoru* 手のこぎり、*pabevasovi* のこぎりで切る、*pabevodi* いかだ、*pabezare* ニス。
 
 ## P-M：柔らかい物質
 
@@ -132,7 +132,7 @@ _バージョン0.080a_
 | **O** |  |  | *pogi* 火 |  |  |
 | **U** | *puga* たき火 |  |  |  | *pugu* 火花 |
 
-**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogileza* 悪魔（悪霊）、*pogimesi* 心の反抗、*pogipano* すす、*pogipilo* アルコール、酒、*pogipodu* 火山、*pogiri* 不死鳥、フェニックス、*pogisapo* 炭火、燃えさし、*pogisodi* 炎、*pogisu* ライター、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける。
+**もっと長い単語：** *pogidipo* ファイアウォール、*pogidori* ルッコラ、*pogihi* 花火、*pogihuko* 論争、*pogikeyi* 熱力学、*pogileza* 悪魔（悪霊）、*pogimesi* 心の反抗、*pogipano* すす、*pogipilo* アルコール、酒、*pogiplisa* 噴火する、*pogipodu* 火山、*pogiproxa* カレー、*pogiri* 不死鳥、フェニックス、*pogisapo* 炭火、燃えさし、*pogisodi* 炎、*pogisu* ライター、*pogiva* 溶岩、*pogivehi* 鍋つかみ、*pogivi* 燃やす、焼ける。
 
 ## P-V：建築材料：接着剤と塗料
 
@@ -157,7 +157,7 @@ _バージョン0.080a_
 | **E** |  |  |  | *peso* 銅 |  |
 | **O** |  |  |  |  | *posu* 金 |
 
-**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasogaxo* メダル、*pasogori* 金管楽器、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）、*posupuze* トランペット。
+**もっと長い単語：** *pasodave* 鉄道、*pasodi* 鉱山、*pasodori* ほうれん草、*pasogaxo* メダル、*pasogori* 金管楽器、*pasokopi* アルミホイル、*pasopovi* 溶接、*pasopovibi* 溶接工、*pasopovivi* 溶接する、*pasosase* ファスナー、*pasosi* 合金、*pasovi* 採掘する、*pasovido* 電車、列車、*pasubi* 鍛冶屋、*pasudi* 線路、*pasusi* 鋼鉄、*pasuso* 鉛、*pesose* 真ちゅう、*pesosi* 青銅、ブロンズ、*posubi* ドワーフ（空想の）、*posupuze* トランペット、*posuvodi* ヨット。
 
 ## P-F：掃除と洗濯
 
@@ -213,7 +213,7 @@ _バージョン0.080a_
 | **O** |  |  |  | *polo* しずく |  |
 | **U** | *pula* 噴流 | *pule* 油 |  |  |  |
 
-**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilobivo* 水に浮く、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*pilopradosa* がちょう、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*pilozare* 屈折、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
+**もっと長い単語：** *paluri* ミント、*pelidi* 冷凍庫、*peligeba* ひょう、あられ、*peligube* ホッケー、*pelipodu* 氷山、*pilobi* 配管工、*pilobivo* 水に浮く、*pilodave* 管、*pilokena* こし器、*pilokenavi* こす、*piloplira* おぼれる、*piloplisa* 漏れる、*pilopozavi* 蒸す、*piloprado* あひる、かも、*pilopradosa* がちょう、*piloproxa* だし、ブイヨン、*pilopuze* 蒸気、湯気、*pilopuzedi* サウナ、*pilopuzevi* 蒸発する、*pilore* 水漏れ、したたる、*pilosevu* 水彩画、*pilovi* 波立つ、さざ波を立てる、*pilovoni* 湿布、*piloyudo* 井戸、*pilozare* 屈折、*piluvi* はねかける、*polosi* じょうご、*pulavi* すすぐ、*puleprane* オリーブ、*pulepriko* 油絵の具。
 
 ## P-X：勝負での位置
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · Español · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ Habla y vida.
 | **O** |  | *hore* precisión |  | *horo* desliz |  |
 | **U** | *hura* revelación |  | *huri* caso |  | *huru* fraude |
 
-**Palabras más largas:** *heresu* indicio, pista, *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *heriprazo* zorro, *heripreti* comadreja, hurón, *herisi* oculto, *herivi* chantajear, *herivibe* disfraz (engaño), *herobi* chismoso, *hirasi* evidencia, *hiruvi* estimar, calcular a ojo, *hurusu* equivocación, malentendido, *huruvi* engañar.
+**Palabras más largas:** *heresu* indicio, pista, *heribi* polizón, *heribosi* espía, *heribuso* truco, *heribusobi* mago (artista), ilusionista, *heribusovi* gastar una broma, tomar el pelo, *herihuko* cuchicheo, *herikahe* diario personal, *herikime* enigma, *herikiyo* investigación (de un hecho), *herikiyobi* detective, investigador, *herikuho* contraseña, *heriname* soborno, *herinamevi* sobornar, *heriprazo* zorro, *heripreti* comadreja, hurón, *herisi* oculto, *herivi* chantajear, *herivibe* disfraz (engaño), *herobi* chismoso, *hirasi* evidencia, *hiruvi* estimar, calcular a ojo, *hurusu* equivocación, malentendido, *huruvi* engañar.
 
 ## H-S: Gramática
 

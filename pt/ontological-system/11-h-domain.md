@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · Português · [Español](../../es/ontological-system/11-h-domain.md) · [日本語](../../ja/ontological-system/11-h-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ Fala e vida.
 | **O** |  | *hore* precisão |  | *horo* deslize |  |
 | **U** | *hura* revelação |  | *huri* caso |  | *huru* fraude |
 
-**Palavras maiores:** *heresu* indício, pista, *heribi* clandestino, *heribosi* espião, *heribuso* truque, *heribusobi* mágico (artista), *heribusovi* pregar uma peça, provocar brincando, *herihuko* cochicho, *herikime* enigma, *herikiyo* investigação, *herikiyobi* detetive, investigador, *herikuho* senha, *heriname* suborno, *herinamevi* subornar, *heriprazo* raposa, *heripreti* doninha, furão, *herisi* oculto, *herivi* chantagear, *herivibe* disfarce, *herobi* fofoqueiro, *hirasi* evidência, *hiruvi* estimar, calcular por alto, *hurusu* engano, *huruvi* enganar.
+**Palavras maiores:** *heresu* indício, pista, *heribi* clandestino, *heribosi* espião, *heribuso* truque, *heribusobi* mágico (artista), *heribusovi* pregar uma peça, provocar brincando, *herihuko* cochicho, *herikahe* diário, *herikime* enigma, *herikiyo* investigação, *herikiyobi* detetive, investigador, *herikuho* senha, *heriname* suborno, *herinamevi* subornar, *heriprazo* raposa, *heripreti* doninha, furão, *herisi* oculto, *herivi* chantagear, *herivibe* disfarce, *herobi* fofoqueiro, *hirasi* evidência, *hiruvi* estimar, calcular por alto, *hurusu* engano, *huruvi* enganar.
 
 ## H-S: Gramática
 

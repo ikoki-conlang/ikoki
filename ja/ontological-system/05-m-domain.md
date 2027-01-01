@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/05-m-domain.md) · [Português](../../pt/ontological-system/05-m-domain.md) · [Español](../../es/ontological-system/05-m-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ _バージョン0.080a_
 | **O** | *moba* 支配者、王 | *mobe* 同盟 |  | *mobo* 労働組合 |  |
 | **U** |  |  | *mubi* 参加 |  | *mubu* 市民 |
 
-**もっと長い単語：** *mabohamo* 陪審裁判、*mabohuko* 代表者、*mabohukovi* 代表する、*mabokeyi* 社会学、*mabokezi* 民間伝承、*mabomesi* 人気、*mabovido* バス、*mibebamo* 行政法、*mibediso* 省、省庁、*mibedisobi* 大臣、*mibename* 手当、給付、*mibevi* 統治する、*mibevimo* 政治、*mibevoma* 知事、*mobaboli* 王子、王女、*mobagimebi* チェスをする人、棋士、*mobahuko* 権威、*mobavubo* 冠、王冠、*mobavubovi* 王冠を授ける。
+**もっと長い単語：** *mabodobi* 文明、*mabohamo* 陪審裁判、*mabohuko* 代表者、*mabohukovi* 代表する、*mabokeyi* 社会学、*mabokezi* 民間伝承、*mabomesi* 人気、*mabonoki* 国勢調査、*maboplira* 大量虐殺、*mabopogi* 暴動、*mabovido* バス、*mibebamo* 行政法、*mibediso* 省、省庁、*mibedisobi* 大臣、*mibename* 手当、給付、*mibevi* 統治する、*mibevimo* 政治、*mibevoma* 知事、*mobabola* 王朝、王家、*mobaboli* 王子、王女、*mobagimebi* チェスをする人、棋士、*mobahuko* 権威、*mobakime* 独裁主義、ファシズム、*mobamibe* 君主制、*mobatine* 治世、*mobavubo* 冠、王冠、*mobavubovi* 王冠を授ける。
 
 ## M-M：考え方
 
@@ -129,7 +129,7 @@ _バージョン0.080a_
 | **I** |  |  | *misi* 感覚 |  | *misu* 苦しむ |
 | **O** |  |  |  | *moso* 不安 |  |
 
-**もっと長い単語：** *mesibure* セロトニン、*mesidave* 運命愛、*mesidovu* 恋愛関係、関係、*mesigori* ロマン派、*mesikezi* ドラマ、*mesikime* 直感、*mesiseki* 絵文字、スタンプ、*mesisodi* 感嘆符、*mesivela* 魅力、ひかれること、*mesivi* 表現する、*misisu* 不快、迷惑、*misisuvi* じゃまをする、不快にする、*mososi* 緊張。
+**もっと長い単語：** *mesibure* セロトニン、*mesidave* 運命愛、*mesidovu* 恋愛関係、関係、*mesigori* ロマン派、*mesikezi* ドラマ、*mesikime* 直感、*mesiseki* 絵文字、スタンプ、*mesisodi* 感嘆符、*mesivela* 魅力、ひかれること、*mesivi* 表現する、*mesivota* やる気、動機づけ、*mesivotavi* やる気にさせる、*misisu* 不快、迷惑、*misisuvi* じゃまをする、不快にする、*mososi* 緊張。
 
 ## M-D：役職と領地
 

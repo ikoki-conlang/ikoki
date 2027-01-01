@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/08-r-domain.md) · [Español](../es/ontological-system/08-r-domain.md) · [日本語](../ja/ontological-system/08-r-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Life and matter.
 | **O** |  | *prope* cabbage |  | *propo* lettuce |  |
 | **U** | *prupa* eggplant |  | *prupi* legume, vegetable |  | *prupu* beet |
 
-**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *prepera* buffalo, *prepuki* reptile, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *propori* celery.
+**Longer words:** *prapabi* farmer, *prapibi* peasant, *prapiru* crop pest, *prapivi* to cultivate, *prepera* buffalo, *prepuki* reptile, *pripasa* combine harvester, *pripuvi* to sow, *properi* broccoli, *properu* cauliflower, *propori* celery.
 
 ## R-T: Insects and small creatures
 
@@ -95,7 +95,7 @@ Life and feeling.
 | **O** |  | *prome* beer |  | *promo* juice | *promu* sugar |
 | **U** | *pruma* drug |  | *prumi* addiction, vice |  |  |
 
-**Longer words:** *premesa* hamburger, *promubure* placebo, *promugeba* lollipop, *promuprosi* cachaça, sugarcane liquor, *promuvuso* sugar bowl.
+**Longer words:** *premesa* hamburger, *promubure* placebo, *promugeba* lollipop, *promukuho* flattery, *promukuhovi* to flatter, *promuprosi* cachaça, sugarcane liquor, *promuvela* temptation, *promuvelavi* to tempt, *promuvuso* sugar bowl.
 
 ## R-G: Wild animals
 
@@ -151,7 +151,7 @@ Life and form.
 | **O** |  | *prose* salad | *prosi* wine | *proso* sauce |  |
 | **U** | *prusa* appetizer, snack | *pruse* milk | *prusi* drink, beverage |  | *prusu* tea |
 
-**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibase* omnivore, *presibeha* indigestion, *presibi* cook, *presidi* kitchen, *presidiso* restaurant, *presidori* parsley, *presidu* pantry, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusepresa* pudding, flan, *prusetoda* whipped cream, *prusevi* to milk.
+**Longer words:** *prasasu* lunch box, bento, *prasavi* to have lunch, *prasivi* to knead, *presasu* pancake, *presevi* to have dinner, *presibase* omnivore, *presibeha* indigestion, *presibi* cook, *presidame* dining room, *presidi* kitchen, *presidiso* restaurant, *presidori* parsley, *presidu* pantry, *presikera* diet, *presisu* animal feed, *presivavo* cutlery, *presivi* to feed, *presivibe* apron, *prisihi* menu (food), *prisivi* to have a meal, *prisosi* coffee maker, *prisovaho* teapot, *prosisi* vinegar, *prosivesa* wine glass, *prusepresa* pudding, flan, *prusetoda* whipped cream, *prusevi* to milk.
 
 ## R-F: Ingredients
 
@@ -193,7 +193,7 @@ Life and quantity.
 | **O** |  | *prone* tomato |  | *prono* pepper, chili |  |
 | **U** | *pruna* cassava |  | *pruni* carrot |  | *prunu* garlic |
 
-**Longer words:** *pranedi* orchard, *pranehi* still life, *pranepule* olive oil, *pranera* watermelon, *praneri* melon, *praneru* cherry, *pranesu* pit, stone (of fruit), *pranuru* plum, *prenari* cumin, *preneri* pear, *prenoki* citrus, *prenosi* lemonade, *priniro* barley, *prinisi* cereal, *prinodefu* silo, *prinosu* popcorn, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard.
+**Longer words:** *pranedi* orchard, *pranehi* still life, *pranepule* olive oil, *pranera* watermelon, *praneri* melon, *praneru* cherry, *pranesu* pit, stone (of fruit), *pranuri* apricot, *pranuru* plum, *prenari* cumin, *prenaru* rye, *preneri* pear, *prenoki* citrus, *prenosi* lemonade, *priniro* barley, *prinisi* cereal, *prinodefu* silo, *prinosu* popcorn, *pronera* persimmon, *pronesi* ketchup, *pronosi* mustard.
 
 ## R-D: Familiar animals
 
@@ -207,7 +207,7 @@ Life and place.
 | **O** | *proda* animal | *prode* tuna |  | *prodo* turtle |  |
 | **U** | *pruda* shark | *prude* fish |  |  | *prudu* sardine |
 
-**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *predubi* cowboy, drover, *predubute* bull, *preduki* bovine, *predunuso* cattle, *predupetu* manure, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodakezi* fable, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prodavimo* livestock farming, *prudebape* fin, *prudedi* aquarium, *prudepriko* salmon, *prudesi* fishhook, *prudevi* to fish, *prudevimo* fishing.
+**Longer words:** *pradodi* nest, *pradoki* bird (class), *praduto* rooster, *pradutu* chick, *praduvi* to cluck, *predoto* billy goat, *predubi* cowboy, drover, *predubute* bull, *preduki* bovine, *predunuso* cattle, *predupetu* manure, *preduvi* to moo, *pridavi* to grill, *prodabeka* bacteria, bacterium, *prodaberi* veterinarian, *prodabise* hoof, *prodadi* zoo, *prodadiso* habitat, *prodakezi* fable, *prodaplido* to hunt, *prodaplidobi* hunter, *prodata* female, *prodato* male, *prodatu* young animal, cub, puppy, *prodavi* to raise animals, *prodavimo* livestock farming, *prudebape* fin, *prudedi* aquarium, *prudepresi* bait, *prudepriko* salmon, *prudesi* fishhook, *prudevi* to fish, *prudevimo* fishing.
 
 ## R-L: Plants
 
@@ -221,7 +221,7 @@ Life and links.
 | **O** | *prola* root | *prole* vegetable garden | *proli* flower | *prolo* bamboo |  |
 | **U** | *prula* jungle |  |  | *prulo* seed |  |
 
-**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *prelubase* herbivore, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *preluyodi* pampas, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolabito* ancestor, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulobito* descendant, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
+**Longer words:** *pralasu* acorn, *praliki* conifer, *pralira* araucaria, *pralisi* pinecone, *pralora* cactus, *praloru* blackberry, *prelovi* to wither, *prelubase* herbivore, *preludi* lawn, *preluri* tall grass, *prelusi* hay, *preluso* straw, *preluvaso* sickle, scythe, *preluvi* to weed, *preluyodi* pampas, *prilebi* vegetarian, *priledi* greenhouse, *priledu* flowerpot, vase, *prilesi* basket, *prilevolu* fiber, *prilevoni* linen, *prolabito* ancestor, *prolakime* cause, *prolari* turnip, *prolaru* radish, *prolidi* gazebo, *prolipedi* garden, *prolipedivi* to garden, gardening, *prolira* artichoke, *proliri* fig, *proliru* hummingbird, *prolisa* bouquet, *prolisi* petal, *prolisu* pollen, *prolivi* to bloom, *prulobito* descendant, *prulora* guava, *prulori* strawberry, *pruloru* raspberry.
 
 ## R-X: Medical care
 
@@ -262,7 +262,7 @@ Life and height.
 | **O** |  | *proze* absolute necessity |  |  |  |
 | **U** | *pruza* the One, unity of all |  | *pruzi* duality |  | *pruzu* multiplicity |
 
-**Longer words:** *prazavi* to transcend, *prazisa* actuality (being in act), *prazisu* potentiality (being in potential), *prazoki* canine, canid, *prazoprotu* flea, *prazovi* to bark, *prizusi* attribute, *prozesu* contingency, *pruzasa* the absolute.
+**Longer words:** *prazavi* to transcend, *prazisa* actuality (being in act), *prazisu* potentiality (being in potential), *prazodiso* doghouse, kennel, *prazoki* canine, canid, *prazoprotu* flea, *prazovi* to bark, *prizusi* attribute, *prozesu* contingency, *pruzasa* the absolute.
 
 ## Opposites with R
 

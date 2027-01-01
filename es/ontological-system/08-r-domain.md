@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · Español · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Vida y materia.
 | **O** |  | *prope* repollo |  | *propo* lechuga |  |
 | **U** | *prupa* berenjena |  | *prupi* legumbre, hortaliza |  | *prupu* remolacha |
 
-**Palabras más largas:** *prapabi* agricultor, *prapibi* campesino, *prapiru* plaga de los cultivos, *prapivi* cultivar, *prepera* búfalo, *prepuki* reptil, *pripasa* cosechadora, *pripuvi* sembrar, *properi* brócoli, *propori* apio.
+**Palabras más largas:** *prapabi* agricultor, *prapibi* campesino, *prapiru* plaga de los cultivos, *prapivi* cultivar, *prepera* búfalo, *prepuki* reptil, *pripasa* cosechadora, *pripuvi* sembrar, *properi* brócoli, *properu* coliflor, *propori* apio.
 
 ## R-T: Insectos y bichos pequeños
 
@@ -95,7 +95,7 @@ Vida y sentimiento.
 | **O** |  | *prome* cerveza |  | *promo* jugo | *promu* azúcar |
 | **U** | *pruma* droga |  | *prumi* vicio, adicción |  |  |
 
-**Palabras más largas:** *premesa* hamburguesa, *promubure* placebo, *promugeba* chupetín, piruleta, *promuprosi* cachaza, *promuvuso* azucarero.
+**Palabras más largas:** *premesa* hamburguesa, *promubure* placebo, *promugeba* chupetín, piruleta, *promukuho* adulación, halago, *promukuhovi* adular, halagar, *promuprosi* cachaza, *promuvela* tentación, *promuvelavi* tentar con algo, *promuvuso* azucarero.
 
 ## R-G: Animales salvajes
 
@@ -151,7 +151,7 @@ Vida y forma.
 | **O** |  | *prose* ensalada | *prosi* vino | *proso* salsa |  |
 | **U** | *prusa* bocadillo, aperitivo | *pruse* leche | *prusi* bebida |  | *prusu* té |
 
-**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibase* omnívoro, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidi* cocina, *presidiso* restaurante, *presidori* perejil, *presidu* despensa, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusepresa* flan, budín, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
+**Palabras más largas:** *prasasu* lonchera, bento, *prasavi* almorzar, *prasivi* amasar, *presasu* panqueque, *presevi* cenar, *presibase* omnívoro, *presibeha* indigestión, *presibi* cocinero, cocinera, *presidame* comedor, *presidi* cocina, *presidiso* restaurante, *presidori* perejil, *presidu* despensa, *presikera* dieta, *presisu* pienso, *presivavo* cubiertos, *presivi* alimentar, *presivibe* delantal, *prisihi* carta (de restaurante), menú de comidas, *prisivi* comer (hacer una comida), *prisosi* cafetera, *prisovaho* tetera, *prosisi* vinagre, *prosivesa* copa de vino, copa, *prusepresa* flan, budín, *prusetoda* crema batida, nata montada, *prusevi* ordeñar.
 
 ## R-F: Ingredientes
 
@@ -193,7 +193,7 @@ Vida y cantidad.
 | **O** |  | *prone* tomate |  | *prono* pimienta, ají |  |
 | **U** | *pruna* yuca, mandioca |  | *pruni* zanahoria |  | *prunu* ajo |
 
-**Palabras más largas:** *pranedi* huerto de frutales, *pranehi* naturaleza muerta, *pranepule* aceite de oliva, *pranera* sandía, *praneri* melón, *praneru* cereza, *pranesu* hueso de fruta, carozo, *pranuru* ciruela, *prenari* comino, *preneri* pera, *prenoki* cítrico, *prenosi* limonada, *priniro* cebada, *prinisi* cereal, *prinodefu* silo, *prinosu* palomitas de maíz, *pronera* caqui, *pronesi* kétchup, *pronosi* mostaza.
+**Palabras más largas:** *pranedi* huerto de frutales, *pranehi* naturaleza muerta, *pranepule* aceite de oliva, *pranera* sandía, *praneri* melón, *praneru* cereza, *pranesu* hueso de fruta, carozo, *pranuri* albaricoque, *pranuru* ciruela, *prenari* comino, *prenaru* centeno, *preneri* pera, *prenoki* cítrico, *prenosi* limonada, *priniro* cebada, *prinisi* cereal, *prinodefu* silo, *prinosu* palomitas de maíz, *pronera* caqui, *pronesi* kétchup, *pronosi* mostaza.
 
 ## R-D: Animales conocidos
 
@@ -207,7 +207,7 @@ Vida y lugar.
 | **O** | *proda* animal, bicho | *prode* atún |  | *prodo* tortuga |  |
 | **U** | *pruda* tiburón | *prude* pez, pescado |  |  | *prudu* sardina |
 
-**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *predubi* vaquero, tropero, *predubute* toro, *preduki* bovino, res, *predunuso* ganado, *predupetu* estiércol, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodakezi* fábula, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prodavimo* ganadería, *prudebape* aleta, *prudedi* acuario, *prudepriko* salmón, *prudesi* anzuelo, *prudevi* pescar, *prudevimo* pesca.
+**Palabras más largas:** *pradodi* nido, *pradoki* ave, *praduto* gallo, *pradutu* pollito, *praduvi* cacarear, *predoto* chivo, *predubi* vaquero, tropero, *predubute* toro, *preduki* bovino, res, *predunuso* ganado, *predupetu* estiércol, *preduvi* mugir, *pridavi* asar a la parrilla, *prodabeka* bacteria, *prodaberi* veterinario, *prodabise* pezuña, casco de animal, *prodadi* zoológico, *prodadiso* hábitat, *prodakezi* fábula, *prodaplido* cazar, *prodaplidobi* cazador, *prodata* hembra, *prodato* macho, *prodatu* cría (de animal), cachorro, *prodavi* criar animales, *prodavimo* ganadería, *prudebape* aleta, *prudedi* acuario, *prudepresi* cebo, carnada, *prudepriko* salmón, *prudesi* anzuelo, *prudevi* pescar, *prudevimo* pesca.
 
 ## R-L: Plantas
 
@@ -221,7 +221,7 @@ Vida y vínculos.
 | **O** | *prola* raíz | *prole* huerta, plantación | *proli* flor | *prolo* bambú |  |
 | **U** | *prula* selva |  |  | *prulo* semilla |  |
 
-**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *prelubase* herbívoro, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *preluyodi* pampa, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolabito* antepasado, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulobito* descendiente, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
+**Palabras más largas:** *pralasu* bellota, *praliki* conífera, *pralira* araucaria, *pralisi* piña de pino, *pralora* cactus, *praloru* mora, zarzamora, *prelovi* marchitarse, *prelubase* herbívoro, *preludi* césped, *preluri* hierba alta, *prelusi* heno, *preluso* paja, *preluvaso* hoz, *preluvi* desmalezar, *preluyodi* pampa, *prilebi* vegetariano, *priledi* invernadero, *priledu* maceta, florero, *prilesi* canasta, cesto, *prilevolu* fibra, *prilevoni* lino, *prolabito* antepasado, *prolakime* causa, *prolari* nabo, *prolaru* rábano, *prolidi* glorieta (de jardín), *prolipedi* jardín, *prolipedivi* jardinería, *prolira* alcachofa, *proliri* higo, *proliru* colibrí, *prolisa* ramo de flores, *prolisi* pétalo, *prolisu* polen, *prolivi* florecer, *prulobito* descendiente, *prulora* guayaba, *prulori* fresa, frutilla, *pruloru* frambuesa.
 
 ## R-X: Cuidados médicos
 
@@ -262,7 +262,7 @@ Vida y altura.
 | **O** |  | *proze* necesidad absoluta |  |  |  |
 | **U** | *pruza* el Uno, unidad de todo |  | *pruzi* dualidad |  | *pruzu* multiplicidad |
 
-**Palabras más largas:** *prazavi* trascender, *prazisa* ser en acto, *prazisu* ser en potencia, *prazoki* canino, cánido, *prazoprotu* pulga, *prazovi* ladrar, *prizusi* atributo, *prozesu* contingencia, *pruzasa* lo absoluto.
+**Palabras más largas:** *prazavi* trascender, *prazisa* ser en acto, *prazisu* ser en potencia, *prazodiso* caseta del perro, *prazoki* canino, cánido, *prazoprotu* pulga, *prazovi* ladrar, *prizusi* atributo, *prozesu* contingencia, *pruzasa* lo absoluto.
 
 ## Contrarios con R
 

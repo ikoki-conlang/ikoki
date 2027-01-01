@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · Español · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Cantidad y conocimiento.
 | **O** | *noka* millar | *noke* centena | *noki* número | *noko* decena | *noku* cifra |
 | **U** |  |  |  |  | *nuku* pizca |
 
-**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteo, *nokikehu* símbolo matemático, *nokikera* fórmula, *nokikeyi* matemática, *nokikopi* ficha, *nokikuho* expresión matemática.
+**Palabras más largas:** *nikihi* tabla de multiplicar, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteo, *nokigime* lotería, *nokikehu* símbolo matemático, *nokikera* fórmula, *nokikeyi* matemática, *nokikopi* ficha, *nokikuho* expresión matemática.
 
 ## N-B: Economía
 
@@ -96,7 +96,7 @@ Cantidad y sentimiento.
 | **O** |  | *nome* cuenta (lo que se paga) | *nomi* moneda | *nomo* compra |  |
 | **U** |  |  | *numi* deuda |  | *numu* deudor |
 
-**Palabras más largas:** *namedosu* margen de garantía, *namehemu* codicia, *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevemi* banco de inversión, *namevi* patrocinar, *namevido* taxi, *namivi* ganar (trabajando), *nemagime* subasta, *nemakera* orden limitada, *nemakopi* etiqueta de precio, *nimasa* expansión económica, *nimasu* recesión, *nimati* ciclo económico, *nimivu* contrabando, *nimobi* proveedor, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numuvi* deber dinero.
+**Palabras más largas:** *namebi* cajero, *namedosu* margen de garantía, *namegime* juego de azar, *namehemu* codicia, *namekime* capitalismo, *namekopi* boleta de pago, *namenesu* costo, *namenesuvi* cobrar, *nameplirku* reembolsar, *nameprebi* lavado de dinero, *namesi* caja fuerte, *namevemi* banco de inversión, *namevi* patrocinar, *namevido* taxi, *namevupe* mercenario, *namivi* ganar (trabajando), *nemagime* subasta, *nemakera* orden limitada, *nemakopi* etiqueta de precio, *nimasa* expansión económica, *nimasu* recesión, *nimati* ciclo económico, *nimivu* contrabando, *nimobi* proveedor, *nimokopi* folleto, *nomisa* tesoro, *nomisi* caja registradora, *numivi* prestar, *numuvi* deber dinero.
 
 ## N-G: Señal y red
 
@@ -118,7 +118,7 @@ Cantidad y hacer.
 | **I** | *niva* herencia |  | *nivi* existencias, inventario |  | *nivu* nulo |
 | **O** | *nova* impuesto | *nove* donación |  | *novo* préstamo |  |
 
-**Palabras más largas:** *nevosa* exención, *nevovi* regatear, *nivavi* heredar, *nivisa* abundancia de bienes, *novabamo* derecho tributario, *novakopi* factura de venta, *novesu* limosna, *novevi* donar.
+**Palabras más largas:** *nevosa* exención, *nevovi* regatear, *nivavi* heredar, *nivisa* abundancia de bienes, *novabamo* derecho tributario, *novabi* contribuyente, *novakopi* factura de venta, *novesu* limosna, *novevi* donar.
 
 ## N-R: Relaciones entre números
 
@@ -144,7 +144,7 @@ Cantidad y forma.
 | **O** | *nosa* tonelada | *nose* kilo |  | *noso* gramo | *nosu* miligramo |
 | **U** | *nusa* multitud |  | *nusi* tamaño | *nuso* grupo | *nusu* individuo |
 
-**Palabras más largas:** *nasekeyi* estadística, *nesobi* pareja (de novios o esposos), *nesugube* levantamiento de pesas, *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodiso* club, *nusogori* sinfonía, *nusohuko* polifonía, *nusokime* socialismo, *nusosi* conjunto, *nusovoma* líder.
+**Palabras más largas:** *nasekeyi* estadística, *nesobi* pareja (de novios o esposos), *nesugube* levantamiento de pesas, *nesusi* mancuerna, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodepi* tienda por departamentos, *nusodiso* club, *nusogori* sinfonía, *nusohuko* polifonía, *nusokime* socialismo, *nusosi* conjunto, *nusovoma* líder.
 
 ## N-F: Matemática
 

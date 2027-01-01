@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/06-g-domain.md) · [Español](../es/ontological-system/06-g-domain.md) · [日本語](../ja/ontological-system/06-g-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -56,7 +56,7 @@ Rhythm and matter.
 | **O** |  | *gope* handball |  |  |  |
 | **U** | *gupa* sending-off (red card) |  | *gupi* referee |  | *gupu* throw-in |
 
-**Longer words:** *gapivi* to score, *gipadi* boxing ring, *gupisi* whistle, *gupive* to blow the whistle.
+**Longer words:** *gapivi* to score, *gipabi* boxer, *gipadi* boxing ring, *gupisi* whistle, *gupive* to blow the whistle.
 
 ## G-T: Forms of music
 
@@ -98,7 +98,7 @@ Rhythm and person.
 | **O** |  | *gobe* kick |  | *gobo* pass (of a ball) | *gobu* bell, doorbell |
 | **U** | *guba* race, run | *gube* sport | *gubi* exercise |  | *gubu* stretching |
 
-**Longer words:** *gabuvi* to warm up, *gebadesi* goalpost, *gebagaxo* goal (scored), *gebagaxobi* top scorer, goal scorer, *gebevi* to train, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gibisa* penalty kick, *gubava* marathon, *gubebi* athlete, *gubedi* locker room, *gubediso* gym, *gubetate* stopwatch, *gubevebu* sneaker, *gubevibe* sweatshirt, *gubevimo* training, *gubivi* to work out, *gubuvi* to stretch the body.
+**Longer words:** *gabuvi* to warm up, *gebadesi* goalpost, *gebagaxo* goal (scored), *gebagaxobi* top scorer, goal scorer, *gebevi* to train, *gebova* crowd of fans, *gebovi* to root for, *gibadu* basketball hoop, *gibisa* penalty kick, *gubava* marathon, *gubebi* athlete, *gubedi* locker room, *gubediso* gym, *gubetate* stopwatch, *gubevebu* sneaker, *gubevibe* sweatshirt, *gubevido* sports car, *gubevimo* training, *gubivi* to work out, *gubuvi* to stretch the body.
 
 ## G-M: Party, games and outings
 
@@ -140,7 +140,7 @@ Rhythm and making.
 | **O** |  | *gove* influence |  | *govo* reaction |  |
 | **U** | *guva* mission |  | *guvi* goal, target |  | *guvu* failure, fault |
 
-**Longer words:** *gavisa* development, *gavisavi* to develop, *gavisu* stage, phase, *gevevi* to operate, *gevosi* use, *gevovi* to work, *givasa* production, *givavi* to invent, *givisi* activity, *givivi* to exercise, *govavi* to beat, *govevi* to influence, *govosa* impact, *govosi* effect, *govovi* to react, *guvasa* campaign, *guvasu* attempt, *guvuvi* to malfunction.
+**Longer words:** *gavisa* development, *gavisavi* to develop, *gavisu* stage, phase, *gevevi* to operate, *gevosi* use, *gevovi* to work, *givasa* production, *givasi* invention, *givavi* to invent, *givavibi* inventor, *givisi* activity, *givivi* to exercise, *govavi* to beat, *govevi* to influence, *govosa* impact, *govosi* effect, *govovi* to react, *guvasa* campaign, *guvasu* attempt, *guvuvi* to malfunction.
 
 ## G-R: Music: the work, its makers and board games
 
@@ -247,7 +247,7 @@ Rhythm and side.
 | **I** | *gixa* fortissimo |  | *gixi* dynamics (music) |  | *gixu* pianissimo |
 | **U** | *guxa* staccato |  | *guxi* articulation |  | *guxu* legato |
 
-**Longer words:** *gaxaxa* prestissimo, *gaxobure* dopamine, *gaxogime* tournament, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dynamics), *gixisu* piano (dynamics), *gixuxu* pianississimo.
+**Longer words:** *gaxaxa* prestissimo, *gaxobure* dopamine, *gaxogime* tournament, *gaxoname* bonus, *gaxuxu* larghissimo, *gixaxa* fortississimo, *gixisa* forte (dynamics), *gixisu* piano (dynamics), *gixuxu* pianississimo.
 
 ## G-Y: Musical harmony
 

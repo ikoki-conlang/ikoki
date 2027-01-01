@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/12-n-domain.md) · [Español](../es/ontological-system/12-n-domain.md) · [日本語](../ja/ontological-system/12-n-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Quantity and knowledge.
 | **O** | *noka* thousands | *noke* hundreds | *noki* number | *noko* tens | *noku* digit |
 | **U** |  |  |  |  | *nuku* pinch (small amount) |
 
-**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant, *nokigaxo* raffle, draw, *nokikehu* mathematical symbol, *nokikera* formula, *nokikeyi* mathematics, *nokikopi* form card, index card, *nokikuho* mathematical expression.
+**Longer words:** *nikihi* multiplication table, *nikisi* calculator, *nikivi* to calculate, *nokibi* accountant, *nokigaxo* raffle, draw, *nokigime* lottery, *nokikehu* mathematical symbol, *nokikera* formula, *nokikeyi* mathematics, *nokikopi* form card, index card, *nokikuho* mathematical expression.
 
 ## N-B: Economy
 
@@ -96,7 +96,7 @@ Quantity and feeling.
 | **O** |  | *nome* bill (to pay) | *nomi* coin, currency | *nomo* purchase |  |
 | **U** |  |  | *numi* debt |  | *numu* debtor |
 
-**Longer words:** *namedosu* margin (collateral), *namehemu* greed, *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameprebi* money laundering, *namesi* safe, *namevemi* investment bank, *namevi* to sponsor, *namevido* taxi, *namivi* to earn, *nemagime* auction, *nemakera* limit order, *nemakopi* price tag, *nimasa* economic expansion, *nimasu* recession, *nimati* economic cycle, *nimivu* smuggling, *nimobi* supplier, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numuvi* to owe money.
+**Longer words:** *namebi* cashier, *namedosu* margin (collateral), *namegime* gambling, *namehemu* greed, *namekime* capitalism, *namekopi* payment slip, *namenesu* cost, *namenesuvi* to charge (money), *nameplirku* to refund, *nameprebi* money laundering, *namesi* safe, *namevemi* investment bank, *namevi* to sponsor, *namevido* taxi, *namevupe* mercenary, *namivi* to earn, *nemagime* auction, *nemakera* limit order, *nemakopi* price tag, *nimasa* economic expansion, *nimasu* recession, *nimati* economic cycle, *nimivu* smuggling, *nimobi* supplier, *nimokopi* brochure, leaflet, *nomisa* treasure, *nomisi* cash register, *numivi* to lend, *numuvi* to owe money.
 
 ## N-G: Signal and network
 
@@ -118,7 +118,7 @@ Quantity and making.
 | **I** | *niva* inheritance |  | *nivi* stock, inventory |  | *nivu* null, void |
 | **O** | *nova* tax | *nove* donation |  | *novo* loan |  |
 
-**Longer words:** *nevosa* exemption, *nevovi* to haggle, to bargain, *nivavi* to inherit, *nivisa* abundance, plenty, *novabamo* tax law, *novakopi* sales receipt, *novesu* alms, *novevi* to donate.
+**Longer words:** *nevosa* exemption, *nevovi* to haggle, to bargain, *nivavi* to inherit, *nivisa* abundance, plenty, *novabamo* tax law, *novabi* taxpayer, *novakopi* sales receipt, *novesu* alms, *novevi* to donate.
 
 ## N-R: Relations between numbers
 
@@ -144,7 +144,7 @@ Quantity and form.
 | **O** | *nosa* ton | *nose* kilogram, kilo |  | *noso* gram | *nosu* milligram |
 | **U** | *nusa* crowd |  | *nusi* size | *nuso* group | *nusu* individual |
 
-**Longer words:** *nasekeyi* statistics, *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusobi* participant, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusosi* set, *nusovoma* leader.
+**Longer words:** *nasekeyi* statistics, *nesobi* couple, *nesugube* weightlifting, *nesusi* dumbbell, *nesusu* counterweight, *nesuvi* to weigh, *nusobi* participant, *nusodepi* department store, *nusodiso* club, *nusogori* symphony, *nusohuko* polyphony, *nusokime* socialism, *nusosi* set, *nusovoma* leader.
 
 ## N-F: Mathematics
 

@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/07-v-domain.md) · [Português](../../pt/ontological-system/07-v-domain.md) · Español · [日本語](../../ja/ontological-system/07-v-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Hacer y conocimiento.
 | **O** |  | *voke* pescador |  | *voko* cámara (de fotos) |  |
 | **U** | *vuka* impresora |  | *vuki* periférico |  | *vuku* audífonos |
 
-**Palabras más largas:** *vakesodi* antena, *vakesuko* televisión, *vakusi* batido, licuado, *vakuso* exprimidor, *vekobi* electricista, *vikoderu* corriente eléctrica, *vikodipo* resistencia eléctrica, *vikodosa* escalera mecánica, *vikodupe* central eléctrica, *vikori* anguila, *vikosu* fusible, *vikovela* guitarra eléctrica, *vikovosu* cargador, *vikovuso* batería, *vikozare* lámpara, bombilla, *vikozareru* linterna, *vikusi* clavija, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
+**Palabras más largas:** *vakebosi* radar, *vakesodi* antena, *vakesuko* televisión, *vakusi* batido, licuado, *vakuso* exprimidor, *vekobi* electricista, *vikoderu* corriente eléctrica, *vikodipo* resistencia eléctrica, *vikodosa* escalera mecánica, *vikodupe* central eléctrica, *vikori* anguila, *vikosu* fusible, *vikovela* guitarra eléctrica, *vikovosu* cargador, *vikovuso* batería, *vikozare* lámpara, bombilla, *vikozareru* linterna, *vikusi* clavija, *vukasu* cartucho de tinta, *vukavi* imprimir, *vukusu* auriculares inalámbricos.
 
 ## V-B: Prendas
 
@@ -102,7 +102,7 @@ Hacer y sentimiento.
 | **O** | *voma* jefe | *vome* gestión |  | *vomo* cuadrilla |  |
 | **U** | *vuma* maestría (destreza) | *vume* equipo | *vumi* profesión, oficio |  | *vumu* aprendizaje |
 
-**Palabras más largas:** *vemibamo* derecho empresarial, *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vemikopi* acción de la bolsa, *vemiseki* logotipo, *vemivoma* empresario, *vimivi* servir, *vimobamo* derecho laboral, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimokuno* agente de IA, *vimonuso* comisión, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
+**Palabras más largas:** *vemibamo* derecho empresarial, *vemibi* empleado, *vemiboli* sucursal, *vemibosa* casa matriz, *vemidovu* alianza de trabajo, asociación, *vemikopi* acción de la bolsa, *vemikopibi* accionista, *vemiplosu* fusión de empresas, *vemiseki* logotipo, *vemivoma* empresario, *vimivi* servir, *vimobamo* derecho laboral, *vimodosa* ascenso (en el trabajo), *vimokapo* proyecto, *vimokapovi* planear, planificar, *vimokuno* agente de IA, *vimonuso* comisión, *vimoplikebi* aprendiz, *vimotine* jornada, *vimovoma* gerente, *vumeda* gremio (de aventureros), *vumegube* carrera de relevos.
 
 ## V-G: Militar
 
@@ -212,7 +212,7 @@ Hacer y lugar.
 | **O** |  | *vode* submarino | *vodi* barco | *vodo* motocicleta | *vodu* bicicleta |
 | **U** | *vuda* aeropuerto | *vude* puerto | *vudi* ruta, trayecto |  | *vudu* parada (de autobús) |
 
-**Palabras más largas:** *vadebi* pasajero, *vadekezi* aventura, *vadekezibi* aventurero, aventurera, *vadekopi* boleto de viaje, pasaje, *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de vuelo, *vidodi* garaje, cochera, *vidohuko* bocina, *vidohukovi* tocar la bocina, *vidopide* parabrisas, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidosuko* tablero del auto, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vidozare* faro, *vodidumo* bahía, *vodipabe* mástil, *vodipaso* ancla, *vodiprosi* ron, *vodisa* barco grande, buque, *vodisi* vela (de barco), *vodivi* navegar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estación (de tren).
+**Palabras más largas:** *vadebi* pasajero, *vadekezi* aventura, *vadekezibi* aventurero, aventurera, *vadekopi* boleto de viaje, pasaje, *vadename* flete, gastos de envío, *vadevi* viajar, *vadevile* maleta, *vadevilevi* hacer la maleta, empacar, *vadevume* grupo de aventura, *vaduvi* remar, *vedabi* piloto, *vedavoma* comandante de vuelo, *vidodi* garaje, cochera, *vidohuko* bocina, *vidohukovi* tocar la bocina, *vidopide* parabrisas, *vidopule* gasolina, *vidosoka* espejo retrovisor, *vidosuko* tablero del auto, *vidova* automovilismo, *vidovela* cinturón de seguridad, *vidovodi* transbordador, ferri, *vidozare* faro, *vodibeha* mareo de viaje, *vodidumo* bahía, *vodipabe* mástil, *vodipaso* ancla, *vodiprosi* ron, *vodisa* barco grande, buque, *vodisi* vela (de barco), *vodivi* navegar, *vodubi* ciclista, *vodugube* ciclismo, *vudusa* estación (de tren).
 
 ## V-L: Hilos, joyas y bolsos
 
@@ -226,7 +226,7 @@ Hacer y vínculos.
 | **O** |  | *vole* mochila |  | *volo* estuche | *volu* hilo, alambre |
 | **U** | *vula* máquina de coser |  | *vuli* dedal | *vulo* anillo | *vulu* monedero |
 
-**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevaho* jeringa, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velageba* tenis (el deporte), *velagori* arpa, *velanoki* cinta métrica, *velava* enlazar, *velavido* remolque, *velaxivo* polea, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *voluru* pelusa, *voluvi* coser, *vulobito* prometido, novio (comprometido), *vulopresa* dona, rosquilla.
+**Palabras más largas:** *valari* mula, *valebera* acupuntura, *valevaho* jeringa, *valevoni* tejido con agujas, *valevonivi* tejer con agujas, *velageba* tenis (el deporte), *velagori* arpa, *velanoki* cinta métrica, *velava* enlazar, *velavido* remolque, *velaxivo* polea, *velibi* joyero, *veliri* granada (la fruta), *velizare* candelabro de techo, araña de luces, *vilasu* colgante, *vileri* pelícano, *volugeba* ovillo de lana, *volukiso* telegrama, *voluru* pelusa, *voluvi* coser, *vulobito* prometido, novio (comprometido), *vulohike* propuesta de matrimonio, *vulohikevi* proponer matrimonio, *vulopresa* dona, rosquilla.
 
 ## V-X: Prendas y tejido
 

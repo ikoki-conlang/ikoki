@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · [Español](../../es/ontological-system/17-z-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ _バージョン0.080a_
 | **I** |  |  | *ziri* 目に見える |  |  |
 | **U** |  |  |  | *zuro* ろうそく |  |
 
-**もっと長い単語：** *zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zaresa* スポットライト、*zaresu* 光子、*zaretonu* 光年、*zareva* 光合成、*zarevi* 光る、輝く、*zarevubo* 電気スタンド、*zurodi* 燭台、壁つけ照明、*zurovolu* ろうそくの芯。
+**もっと長い単語：** *zaredefu* 灯台、*zarekuke* 蛍光ペン、*zarere* ほたる、*zareru* 点滅する、ちらつく、*zaresa* スポットライト、*zaresase* 光線、*zaresu* 光子、*zaretonu* 光年、*zareva* 光合成、*zarevi* 光る、輝く、*zarevubo* 電気スタンド、*zarexeva* レーザー、*zurodi* 燭台、壁つけ照明、*zurovolu* ろうそくの芯。
 
 ## Z-S：空間の軸
 
@@ -107,7 +107,7 @@ _バージョン0.080a_
 | **O** |  | *zode* 虹 |  | *zodo* 衛星 |  |
 | **U** | *zuda* 日食、月食 |  |  |  | *zudu* ブラックホール |
 
-**もっと長い単語：** *zedibito* 宇宙人、*zedinuso* 星座、*zeditoda* 星雲、*zedivoga* 超新星。
+**もっと長い単語：** *zedibito* 宇宙人、*zedikime* 占星術、*zedikuho* 星占い、*zedinuso* 星座、*zedipudo* 隕石、*zedisipe* 黄道十二宮、*zeditoda* 星雲、*zedivoga* 超新星。
 
 ## Zのある反対語
 

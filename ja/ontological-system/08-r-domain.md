@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · [Português](../../pt/ontological-system/08-r-domain.md) · [Español](../../es/ontological-system/08-r-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prope* キャベツ |  | *propo* レタス |  |
 | **U** | *prupa* なす |  | *prupi* 野菜、豆類 |  | *prupu* ビーツ |
 
-**もっと長い単語：** *prapabi* 農業をする人、*prapibi* 農民、*prapiru* 害虫（作物の）、*prapivi* 栽培する、*prepera* 水牛、バッファロー、*prepuki* 爬虫類、*pripasa* コンバイン（収穫機）、*pripuvi* 種をまく、*properi* ブロッコリー、*propori* セロリ。
+**もっと長い単語：** *prapabi* 農業をする人、*prapibi* 農民、*prapiru* 害虫（作物の）、*prapivi* 栽培する、*prepera* 水牛、バッファロー、*prepuki* 爬虫類、*pripasa* コンバイン（収穫機）、*pripuvi* 種をまく、*properi* ブロッコリー、*properu* カリフラワー、*propori* セロリ。
 
 ## R-T：虫と小さな生き物
 
@@ -95,7 +95,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prome* ビール |  | *promo* ジュース | *promu* 砂糖 |
 | **U** | *pruma* 麻薬 |  | *prumi* 依存、悪い癖 |  |  |
 
-**もっと長い単語：** *premesa* ハンバーガー、*promubure* 偽薬、*promugeba* 棒つきキャンディー、*promuprosi* カシャッサ（ブラジルの蒸留酒）、*promuvuso* 砂糖入れ。
+**もっと長い単語：** *premesa* ハンバーガー、*promubure* 偽薬、*promugeba* 棒つきキャンディー、*promukuho* お世辞、*promukuhovi* お世辞を言う、*promuprosi* カシャッサ（ブラジルの蒸留酒）、*promuvela* 誘惑、*promuvelavi* 誘惑する、*promuvuso* 砂糖入れ。
 
 ## R-G：野生の動物
 
@@ -151,7 +151,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prose* サラダ | *prosi* ワイン | *proso* ソース |  |
 | **U** | *prusa* おつまみ、間食 | *pruse* 牛乳 | *prusi* 飲み物 |  | *prusu* お茶 |
 
-**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibase* 雑食動物、*presibeha* 消化不良、*presibi* 料理人、コック、*presidi* 台所、*presidiso* レストラン、*presidori* パセリ、*presidu* 食料庫、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*presivibe* エプロン、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prisovaho* ティーポット、急須、*prosisi* 酢、*prosivesa* ワイングラス、*prusepresa* プリン、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
+**もっと長い単語：** *prasasu* 弁当、*prasavi* 昼食をとる、*prasivi* 生地をこねる、*presasu* パンケーキ、*presevi* 夕食をとる、*presibase* 雑食動物、*presibeha* 消化不良、*presibi* 料理人、コック、*presidame* 食堂、ダイニング、*presidi* 台所、*presidiso* レストラン、*presidori* パセリ、*presidu* 食料庫、*presikera* ダイエット、食事療法、*presisu* 飼料、えさ、*presivavo* カトラリー、*presivi* 食べさせる、養う、*presivibe* エプロン、*prisihi* メニュー、献立、*prisivi* 食事をする、*prisosi* コーヒーメーカー、*prisovaho* ティーポット、急須、*prosisi* 酢、*prosivesa* ワイングラス、*prusepresa* プリン、*prusetoda* ホイップクリーム、*prusevi* 乳をしぼる。
 
 ## R-F：材料（料理）
 
@@ -193,7 +193,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *prone* トマト |  | *prono* とうがらし、こしょう |  |
 | **U** | *pruna* キャッサバ |  | *pruni* にんじん |  | *prunu* にんにく |
 
-**もっと長い単語：** *pranedi* 果樹園、*pranehi* 静物画、*pranepule* オリーブオイル、*pranera* すいか、*praneri* メロン、*praneru* さくらんぼ、*pranesu* 果物の種（大きな）、*pranuru* プラム、すもも、*prenari* クミン、*preneri* 洋なし、*prenoki* かんきつ類、*prenosi* レモネード、*priniro* 大麦、*prinisi* シリアル、*prinodefu* サイロ、*prinosu* ポップコーン、*pronera* 柿、*pronesi* ケチャップ、*pronosi* マスタード、からし。
+**もっと長い単語：** *pranedi* 果樹園、*pranehi* 静物画、*pranepule* オリーブオイル、*pranera* すいか、*praneri* メロン、*praneru* さくらんぼ、*pranesu* 果物の種（大きな）、*pranuri* あんず、アプリコット、*pranuru* プラム、すもも、*prenari* クミン、*prenaru* ライ麦、*preneri* 洋なし、*prenoki* かんきつ類、*prenosi* レモネード、*priniro* 大麦、*prinisi* シリアル、*prinodefu* サイロ、*prinosu* ポップコーン、*pronera* 柿、*pronesi* ケチャップ、*pronosi* マスタード、からし。
 
 ## R-D：身近な動物
 
@@ -207,7 +207,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *proda* 動物 | *prode* マグロ |  | *prodo* かめ |  |
 | **U** | *pruda* さめ | *prude* 魚 |  |  | *prudu* いわし |
 
-**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*predubi* カウボーイ、牛追い、*predubute* 雄牛、*preduki* 牛類、*predunuso* 牛の群れ、*predupetu* 牛ふん、堆肥、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodakezi* 寓話、*prodaplido* 狩りをする、*prodaplidobi* 猟師、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prodavimo* 牧畜、*prudebape* ひれ、*prudedi* 水族館、水槽、*prudepriko* さけ、サーモン、*prudesi* 釣り針、*prudevi* 釣りをする、魚をとる、*prudevimo* 漁業、釣り。
+**もっと長い単語：** *pradodi* 巣（鳥の）、*pradoki* 鳥類、*praduto* おんどり、*pradutu* ひよこ、*praduvi* コッコッと鳴く、*predoto* 雄やぎ、*predubi* カウボーイ、牛追い、*predubute* 雄牛、*preduki* 牛類、*predunuso* 牛の群れ、*predupetu* 牛ふん、堆肥、*preduvi* モーと鳴く、*pridavi* 網焼きにする、*prodabeka* 細菌、*prodaberi* 獣医、*prodabise* ひづめ、*prodadi* 動物園、*prodadiso* 生息地、*prodakezi* 寓話、*prodaplido* 狩りをする、*prodaplidobi* 猟師、*prodata* 雌、*prodato* 雄、*prodatu* 動物の子、*prodavi* 飼育する、*prodavimo* 牧畜、*prudebape* ひれ、*prudedi* 水族館、水槽、*prudepresi* 釣りのえさ、*prudepriko* さけ、サーモン、*prudesi* 釣り針、*prudevi* 釣りをする、魚をとる、*prudevimo* 漁業、釣り。
 
 ## R-L：植物
 
@@ -221,7 +221,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** | *prola* 根 | *prole* 菜園 | *proli* 花 | *prolo* 竹 |  |
 | **U** | *prula* ジャングル |  |  | *prulo* 種（植物の） |  |
 
-**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*prelubase* 草食動物、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*preluyodi* パンパ（草原）、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolabito* 先祖、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulobito* 子孫、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
+**もっと長い単語：** *pralasu* どんぐり、*praliki* 針葉樹、*pralira* パラナマツ（アラウカリア）、*pralisi* 松ぼっくり、*pralora* サボテン、*praloru* ブラックベリー、*prelovi* しおれる、*prelubase* 草食動物、*preludi* 芝生、*preluri* 草むら、背の高い草、*prelusi* 干し草、*preluso* わら、*preluvaso* かま（農具）、*preluvi* 草取りをする、*preluyodi* パンパ（草原）、*prilebi* ベジタリアン、菜食主義者、*priledi* 温室、*priledu* 植木鉢、*prilesi* かご、*prilevolu* 繊維、*prilevoni* リネン（麻）、*prolabito* 先祖、*prolakime* 原因、*prolari* かぶ、*prolaru* ラディッシュ、*prolidi* あずまや、*prolipedi* 庭園、*prolipedivi* 庭いじりをする、園芸、*prolira* アーティチョーク、*proliri* いちじく、*proliru* はちどり、*prolisa* 花束、*prolisi* 花びら、*prolisu* 花粉、*prolivi* 花が咲く、*prulobito* 子孫、*prulora* グアバ、*prulori* いちご、*pruloru* ラズベリー。
 
 ## R-X：医療
 
@@ -262,7 +262,7 @@ Rで始まる単語はないので、これらの単語は前に助けのPをつ
 | **O** |  | *proze* 絶対的必然 |  |  |  |
 | **U** | *pruza* 一者（万物の一体性） |  | *pruzi* 二元性 |  | *pruzu* 多数性 |
 
-**もっと長い単語：** *prazavi* 超越する、*prazisa* 現実態（哲学）、*prazisu* 可能態（哲学）、*prazoki* イヌ科の動物、*prazoprotu* のみ（虫）、*prazovi* ほえる（犬が）、*prizusi* 属性、*prozesu* 偶然性、偶有、*pruzasa* 絶対。
+**もっと長い単語：** *prazavi* 超越する、*prazisa* 現実態（哲学）、*prazisu* 可能態（哲学）、*prazodiso* 犬小屋、*prazoki* イヌ科の動物、*prazoprotu* のみ（虫）、*prazovi* ほえる（犬が）、*prizusi* 属性、*prozesu* 偶然性、偶有、*pruzasa* 絶対。
 
 ## Rのある反対語
 

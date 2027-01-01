@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/07-v-domain.md) · [Español](../es/ontological-system/07-v-domain.md) · [日本語](../ja/ontological-system/07-v-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Making and knowledge.
 | **O** |  | *voke* fisherman |  | *voko* camera |  |
 | **U** | *vuka* printer |  | *vuki* peripheral |  | *vuku* headphones |
 
-**Longer words:** *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikoderu* electric current, *vikodipo* electrical resistance, *vikodosa* escalator, *vikodupe* power plant, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
+**Longer words:** *vakebosi* radar, *vakesodi* antenna, *vakesuko* television, *vakusi* smoothie, *vakuso* juicer, *vekobi* electrician, *vikoderu* electric current, *vikodipo* electrical resistance, *vikodosa* escalator, *vikodupe* power plant, *vikori* eel, *vikosu* fuse, *vikovela* electric guitar, *vikovosu* charger, *vikovuso* battery, *vikozare* lamp, light bulb, bulb, lantern, *vikozareru* flashlight, *vikusi* electrical plug, *vukasu* ink cartridge, cartridge, *vukavi* to print, *vukusu* earbuds.
 
 ## V-B: Garments
 
@@ -102,7 +102,7 @@ Making and feeling.
 | **O** | *voma* boss | *vome* management |  | *vomo* crew, class |  |
 | **U** | *vuma* mastery | *vume* team | *vumi* profession, trade |  | *vumu* learning |
 
-**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vemikopi* share, stock, *vemiseki* logo, *vemivoma* businessperson, entrepreneur, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimokuno* AI agent, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vimovoma* manager, *vumeda* guild, *vumegube* relay race, relay.
+**Longer words:** *vemibamo* business law, *vemibi* employee, *vemiboli* branch office, *vemibosa* headquarters, *vemidovu* partnership, *vemikopi* share, stock, *vemikopibi* shareholder, *vemiplosu* merger, *vemiseki* logo, *vemivoma* businessperson, entrepreneur, *vimivi* to serve, *vimobamo* labor law, *vimodosa* promotion (at work), *vimokapo* project, *vimokapovi* to plan, *vimokuno* AI agent, *vimonuso* commission, *vimoplikebi* apprentice, *vimotine* journey, workday, *vimovoma* manager, *vumeda* guild, *vumegube* relay race, relay.
 
 ## V-G: Military
 
@@ -212,7 +212,7 @@ Making and place.
 | **O** |  | *vode* submarine | *vodi* boat | *vodo* motorcycle | *vodu* bicycle |
 | **U** | *vuda* airport | *vude* port, harbor | *vudi* route |  | *vudu* stop (bus stop) |
 
-**Longer words:** *vadebi* passenger, *vadekezi* adventure, *vadekezibi* adventurer, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodidumo* bay, *vodipabe* mast, *vodipaso* anchor, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
+**Longer words:** *vadebi* passenger, *vadekezi* adventure, *vadekezibi* adventurer, *vadekopi* travel ticket, *vadename* shipping cost, freight, *vadevi* to travel, *vadevile* suitcase, *vadevilevi* to pack a suitcase, to pack, *vadevume* party (group of adventurers), *vaduvi* to row, *vedabi* pilot, *vedavoma* flight captain, *vidodi* garage, *vidohuko* horn (of a car), *vidohukovi* to honk, *vidopide* windshield, *vidopule* gasoline, gas, *vidosoka* rearview mirror, *vidosuko* dashboard, *vidova* motor racing, *vidovela* seat belt, *vidovodi* ferry, *vidozare* headlight, *vodibeha* motion sickness, seasickness, *vodidumo* bay, *vodipabe* mast, *vodipaso* anchor, *vodiprosi* rum, *vodisa* ship, *vodisi* sail, *vodivi* to sail, to navigate, *vodubi* cyclist, *vodugube* cycling, *vudusa* station.
 
 ## V-L: Threads, jewels and bags
 
@@ -226,7 +226,7 @@ Making and links.
 | **O** |  | *vole* backpack |  | *volo* case, pouch | *volu* thread, wire |
 | **U** | *vula* sewing machine |  | *vuli* thimble | *vulo* ring | *vulu* coin purse |
 
-**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velavido* trailer, tow truck, *velaxivo* pulley, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *voluru* lint, *voluvi* to sew, *vulobito* fiancé, fiancée, *vulopresa* donut.
+**Longer words:** *valari* mule, *valebera* acupuncture, *valevaho* syringe, *valevoni* knitting, *valevonivi* to knit, *velageba* tennis, *velagori* harp, *velanoki* tape measure, *velava* to lasso, *velavido* trailer, tow truck, *velaxivo* pulley, *velibi* jeweler, *veliri* pomegranate, *velizare* chandelier, *vilasu* pendant, *vileri* pelican, *volugeba* ball of yarn, *volukiso* telegram, *voluru* lint, *voluvi* to sew, *vulobito* fiancé, fiancée, *vulohike* marriage proposal, *vulohikevi* to propose marriage, *vulopresa* donut.
 
 ## V-X: Garments and weaving
 

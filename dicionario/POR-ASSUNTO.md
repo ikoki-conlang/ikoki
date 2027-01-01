@@ -2,7 +2,7 @@
 
 *[English](BY-SUBJECT.md) · Português · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8.683 entradas em 292 assuntos.
+8.834 entradas em 292 assuntos.
 
 ## Acaso
 
@@ -116,6 +116,9 @@
 | pretavi | zumbir |
 | pretivi | roer |
 | gemiprado | peru (ave) |
+| prodadiso | habitat |
+| prazodiso | casinha de cachorro |
+| bolaproda | animal de estimação |
 | valari | mula |
 | prudebape | barbatana |
 
@@ -189,6 +192,11 @@
 | vakuso | espremedor |
 | vikusi | plugue |
 | epaveyu | controle remoto |
+| kehuvosu | máquina de escrever |
+| kanekapo | mapa digital, GPS |
+| vakebosi | radar |
+| zarexeva | laser |
+| depivosu | máquina de vendas |
 | tilova | pá eólica |
 
 ## Aparência
@@ -247,6 +255,7 @@
 | pilosevu | aquarela |
 | pulepriko | tinta a óleo |
 | kopigido | dobradura de papel, origami |
+| sekikime | design, projeto visual |
 | befisi | retrato |
 | pranehi | natureza-morta |
 
@@ -1072,7 +1081,7 @@
 | bumeri | garça |
 | betari | cegonha |
 | prufori | codorna |
-| beduproda | jacaré |
+| beduproda | jacaré, crocodilo |
 | sifara | cisne |
 | bevari | andorinha |
 | dofare | onça |
@@ -1130,6 +1139,7 @@
 | gumopabe | gangorra |
 | bovedi | cama elástica, trampolim |
 | gido | boneco |
+| tudobito | boneco de neve |
 
 ## Calendário
 
@@ -1213,6 +1223,7 @@
 | livivi | negociar |
 | levovi | propor |
 | lavubi | desempregado |
+| olivovimobi | freelancer |
 
 ## Casa
 
@@ -1327,6 +1338,8 @@
 | pefesi | pá de lixo |
 | dipo | muro |
 | dame | sala |
+| disovimo | serviço de casa, tarefa doméstica |
+| presidame | sala de jantar |
 | lifa | gancho |
 | prolidi | gazebo |
 | vixa | varal |
@@ -1360,6 +1373,7 @@
 | dipi | mercearia |
 | laxudi | cassino |
 | kahedepi | livraria |
+| dabehukodu | consulado |
 | okidi | biblioteca |
 | ohibidi | circo |
 
@@ -1391,6 +1405,7 @@
 | eprisi | enfeite, adorno |
 | gamuvi | brindar |
 | liguvi | cumprimentar |
+| oribopogi | cremação |
 | akrisi | presente, dom |
 
 ## Cidade
@@ -1438,6 +1453,7 @@
 | napidi | pedágio, caixa de pagamento |
 | disasa | arranha-céu |
 | dubudi | estacionamento |
+| nusodepi | loja de departamentos |
 
 ## Ciência
 
@@ -1450,6 +1466,7 @@
 | kiyosi | experimento |
 | viyi | microscópio |
 | kiyovi | pesquisar |
+| givasi | invenção |
 
 ## Classificação
 
@@ -1570,6 +1587,8 @@
 | prifaru | ervilha |
 | prifara | grão-de-bico |
 | ubri poho | batata-doce |
+| prenaru | centeio |
+| pranuri | damasco |
 | proliri | figo |
 | proferi | abacate |
 | prulori | morango |
@@ -1633,6 +1652,10 @@
 | apusi | recheio |
 | esisi | cobertura (de bolo) |
 | piloproxa | caldo |
+| prilebi | vegetariano |
+| tenipresi | sobras de comida |
+| presikera | dieta |
+| pogiproxa | caril, curry |
 
 ## Como a pessoa está
 
@@ -1645,6 +1668,7 @@
 | pe bri | cego |
 | ve apebosi | míope |
 | ve biku | daltônico |
+| pe vibe | nu, pelado |
 
 ## Comparação
 
@@ -1670,6 +1694,7 @@
 | lexo | desistente |
 | luxa | monopólio |
 | luxi | concorrência |
+| kohigaxo | indicação a um prêmio |
 
 ## Composição
 
@@ -1716,6 +1741,8 @@
 | hukodavevi | transmitir |
 | lehebi | apresentador |
 | hikehi | enquete, pesquisa de opinião |
+| volukiso | telegrama |
+| sikekiso | cartão-postal |
 
 ## Comércio
 
@@ -1784,6 +1811,7 @@
 | dope | pizzaria |
 | dupa | confeitaria |
 | dipu | açougue |
+| vemiplosu | fusão de empresas |
 | dopusi | estabelecimento |
 
 ## Condição das coisas
@@ -1824,6 +1852,8 @@
 | dida | caixa d'água |
 | dipopetu | entulho |
 | vikodosa | escada rolante |
+| dovudave | infraestrutura |
+| zaredefu | farol do mar |
 
 ## Contexto
 
@@ -3627,6 +3657,8 @@
 | buge | coluna vertebral |
 | bego | palma da mão |
 | bibebedu | dente do siso, siso |
+| oribobesu | cadáver |
+| bumedoya | regaço |
 | buye | pele |
 | bayo | osso |
 | biyo | nervo |
@@ -3809,6 +3841,9 @@
 | sepavi | envenenar |
 | hixivi | suspeitar |
 | mizuvi | torturar |
+| ibi iravi | suicidar-se, suicídio |
+| besuhoxi | estupro |
+| besuhoxivi | estuprar |
 | duhebu | pirata |
 
 ## Cuidado
@@ -3862,6 +3897,8 @@
 | boxuvaso | cortador de unha |
 | bexivavo | pinça |
 | befivosu | barbeador elétrico |
+| bexivaso | corte de cabelo |
+| pilopuzedi | sauna |
 
 ## Cuidados médicos
 
@@ -3904,6 +3941,9 @@
 | boyibera | fisioterapia |
 | valebera | acupuntura |
 | pilovoni | compressa |
+| sepabure | antídoto |
+| buresepa | overdose |
+| bekaplohilo | imunidade |
 
 ## Cultura
 
@@ -3921,6 +3961,7 @@
 | mabokezi | folclore |
 | kivu | artesanato |
 | sevudamevi | expor, em exposição |
+| mabodobi | civilização |
 
 ## Céu
 
@@ -3944,6 +3985,10 @@
 | zeditoda | nebulosa |
 | zedivoga | supernova |
 | zida | sistema solar |
+| zedikuho | horóscopo |
+| zedisipe | zodíaco |
+| zedikime | astrologia |
+| zedipudo | meteorito, meteoro |
 
 ## Declarações
 
@@ -3963,6 +4008,10 @@
 | hinavi | avaliar |
 | hunuvi | insultar, xingar |
 | petukuho | palavrão |
+| ohimekuho | pedido de desculpas |
+| ohimekuhovi | pedir desculpas |
+| urihakuho | desculpa esfarrapada, pretexto |
+| urihakime | bobagem, disparate |
 
 ## Dentro da célula
 
@@ -3993,6 +4042,8 @@
 | dayu | deslizamento |
 | doye | pronto-socorro |
 | deyo pa vodisa | naufrágio |
+| piloplira | afogar-se |
+| pogiplisa | entrar em erupção |
 
 ## Deslocamento
 
@@ -4060,6 +4111,7 @@
 | kohikopi | carteira de identidade |
 | berikopi | atestado médico |
 | dobikoni | CEP, código postal |
+| kimekopi | patente |
 
 ## Doenças
 
@@ -4105,6 +4157,7 @@
 | duxoboru | malária |
 | bosabeha | enxaqueca |
 | beyesa | varizes |
+| ikabeha | amnésia |
 
 ## Dor que vem dos outros
 
@@ -4391,6 +4444,8 @@
 | dakoba | veterano da escola, senpai |
 | dakobu | calouro, novato da escola, kouhai |
 | legevi | formar-se |
+| dakohoxi | bullying |
+| dakohoxivi | fazer bullying, intimidar |
 | kuda | nota máxima, nota dez |
 | duka | aprovação na escola |
 | kudi | nota escolar, nota da prova |
@@ -4671,6 +4726,9 @@
 | bifevi | fazer abdominal, abdominal |
 | lezagube | ioga |
 | basisi | joelheira |
+| bizibi | nadador |
+| gipabi | boxeador |
+| bovabi | corredor (pessoa) |
 
 ## Estado civil e linhagem
 
@@ -5115,6 +5173,7 @@
 | emovi | implorar, suplicar |
 | ekoko | gaguejar |
 | ihehivi | fofocar |
+| kuhohivi | pronunciar |
 | ohihi | piada, brincadeira |
 | utefahi | ditado, provérbio |
 
@@ -5289,6 +5348,8 @@
 | duhasi | caixa eletrônico |
 | nuyahi | extrato bancário |
 | duhahi | depósito bancário |
+| novabi | contribuinte |
+| vemikopibi | acionista |
 
 ## Fluidos do corpo
 
@@ -5522,6 +5583,13 @@
 | atrigemivi | eleger |
 | atrikopidu | urna |
 | mobavubovi | coroar |
+| mobamibe | monarquia |
+| mobabola | dinastia, família real |
+| mobatine | reinado |
+| dabekuse | tratado |
+| dabehate | sanção |
+| itiahuko | veto |
+| mabonoki | censo |
 | mata | reeleição |
 | mati | mandato |
 | matu | renúncia |
@@ -5733,6 +5801,11 @@
 | obete | muita disposição |
 | obote | um pouco de disposição |
 | obute | quase nada de disposição |
+| promuvela | tentação |
+| promuvelavi | atrair com tentação |
+| bibevela | obsessão |
+| mesivota | motivação |
+| mesivotavi | motivar |
 
 ## Ingredientes
 
@@ -5890,7 +5963,7 @@
 | kexovi | clicar |
 | boxudavevi | arrastar |
 | kixavi | criptografar |
-| kixuvi | invadir, um sistema |
+| kixuvi | hackear, invadir (um sistema) |
 | kuxivi | armazenar |
 | kixubi | hacker, invasor |
 | kaxibi | designer de interface |
@@ -5926,6 +5999,10 @@
 | bibegime | quebra-cabeça |
 | guru | dado de jogo |
 | gurivi | embaralhar |
+| nokigime | loteria |
+| namegime | jogo de azar |
+| urihagime | blefe |
+| urihagimevi | blefar |
 
 ## Joias e pedras nobres
 
@@ -6018,6 +6095,8 @@
 | gemixivo | roda-gigante |
 | asikopidi | bilheteria |
 | bisegoma | balé |
+| tinegime | passatempo, hobby |
+| olivotine | lazer, tempo livre |
 | ohibi | palhaço |
 
 ## Laços
@@ -6062,6 +6141,9 @@
 | lalasi | romance, o namoro |
 | lilabi | noiva (no casamento), noivo (no casamento) |
 | lalavi | flertar, paquerar |
+| eduhivi | convidar |
+| vulohike | pedido de casamento |
+| vulohikevi | pedir em casamento |
 
 ## Lugar
 
@@ -6110,6 +6192,9 @@
 | zarevi | brilhar |
 | ziri | aparente |
 | herisi | oculto |
+| zaresase | raio de luz |
+| darozare | luar |
+| durezare | luz do sol |
 
 ## Madeira e fibra
 
@@ -6241,6 +6326,7 @@
 | burebeha | efeito colateral |
 | beyati | menstruação |
 | ita pa beyati | menopausa |
+| bifeplitia | abortar |
 
 ## Medida
 
@@ -6435,6 +6521,10 @@
 | vogasa | míssil |
 | vagasu | gatilho, de arma |
 | otixovi | conquistar |
+| dufoplasi | invadir |
+| dufoplasibi | invasor |
+| namevupe | mercenário |
+| maboplira | genocídio |
 | eflisa | armadura |
 | ovasi | escudo |
 | duheva | marinha |
@@ -6458,6 +6548,10 @@
 | fohe | pessoalmente |
 | fuhu | indiretamente |
 | avixuhi | sarcasmo |
+| uhihavi | hesitar |
+| agiyuvi | gabar-se |
+| promukuho | bajulação, adulação |
+| promukuhovi | bajular, adular |
 
 ## Molhar e secar
 
@@ -6488,6 +6582,8 @@
 | duma | alojamento |
 | demo | abrigo |
 | dimu | barraco |
+| disokrabi | dono do imóvel, senhorio |
+| dumoplabipu | colega de quarto |
 
 ## Movimento
 
@@ -6838,6 +6934,8 @@
 | daxabi | gaúcho |
 | duxu | fazenda |
 | dixi | estrebaria, estábulo |
+| prudepresi | isca |
+| idopresi | presa de caça |
 | pranedi | pomar |
 | puhidi | vinhedo, parreiral |
 
@@ -6914,6 +7012,16 @@
 | tra Marokosi | Marrocos |
 | tra Palesitina | Palestina |
 | tra Tailanidia | Tailândia |
+| tra Krisito | Cristo |
+| tra Mila | milha |
+| tra Inixi | polegada |
+| tra Yarida | jarda |
+| tra Libera | libra |
+| tra Yene | iene |
+| tra Akire | acre |
+| tra Isilami | Islã |
+| tra Buda | Buda |
+| tra Yuda | Judá |
 
 ## Normas e gestão
 
@@ -7268,6 +7376,8 @@
 | vadename | frete |
 | kopo pa nuya | cartão de débito |
 | napihi | cheque |
+| gaxoname | bônus, gratificação |
+| nameplirku | reembolsar |
 
 ## Paisagem
 
@@ -7320,6 +7430,9 @@
 | kupi | gráfico |
 | kapuvi | requerer |
 | debakapo | mapa-múndi |
+| herikahe | diário |
+| kahexako | marcador de página |
+| nimokopi | folheto, panfleto |
 
 ## Partes do carro
 
@@ -7662,6 +7775,9 @@
 | bitu | gente |
 | batu | criança pequena |
 | emobi | mendigo, pedinte |
+| upifabito | pessoa desconhecida |
+| dobisubi | aldeão |
+| labubi | órfão |
 
 ## Pessoas do tribunal
 
@@ -7821,6 +7937,12 @@
 | malubi | ditador |
 | mulibi | ativista, manifestante |
 | devimabo | passeata |
+| bamoplatri | plebiscito, referendo |
+| mabopogi | motim, tumulto |
+| olivokime | liberalismo |
+| tenikime | conservadorismo |
+| texakime | progressismo |
+| mobakime | autoritarismo, fascismo |
 
 ## Ponto da comida
 
@@ -7868,6 +7990,7 @@
 | nunu | spread |
 | nanavi | alavancar |
 | nanuvi | zerar a posição |
+| sipevi | cercar, rodear |
 
 ## Prazos
 
@@ -8006,6 +8129,7 @@
 | ohekuhovi | caluniar |
 | hoyevi | difamar |
 | omahoxibi | terrorista |
+| odihohi | álibi |
 
 ## Profissões
 
@@ -8060,6 +8184,11 @@
 | prabubi | maquiador |
 | birabi | parteira, parteiro |
 | vodibi | marinheiro |
+| givavibi | inventor |
+| kahabi | romancista |
+| kovubelu | dramaturgo |
+| kohahuko | porta-voz |
+| namebi | operador de caixa |
 | ivobi | jardineiro |
 | disobi | mordomo |
 | presibi | cozinheiro, cozinheira |
@@ -8228,6 +8357,9 @@
 | liyi | página de internet |
 | kenamesi | curtida |
 | liyu | notificação |
+| kenakahe | blog |
+| kenavake | podcast |
+| ibisike | selfie |
 
 ## Redes
 
@@ -8308,6 +8440,9 @@
 | yada | cordilheira, serra de montanhas |
 | puyoda | duna |
 | yuleva | maremoto, tsunami |
+| debasase | linha do equador |
+| debatide | trópicos |
+| teludofa | floresta tropical |
 
 ## Religião e lendas
 
@@ -8336,6 +8471,12 @@
 | dofara | lobisomem |
 | direbi | druida |
 | botiri | sereia |
+| pe luzo | ateu |
+| lini pa tra Krisito | cristianismo |
+| lini pa tra Isilami | islamismo |
+| lini pa tra Buda | budismo |
+| lini pa tra Hinidu | hinduísmo |
+| lini pa tra Yuda | judaísmo |
 
 ## Repetição
 
@@ -8607,6 +8748,8 @@
 | buyesa | bolha na pele |
 | pe misi | dormente, sem sensação |
 | uxibati | ressaca |
+| vodibeha | enjoo de viagem |
+| durebuye | queimadura de sol |
 
 ## Som e música
 
@@ -8802,6 +8945,7 @@
 | tete | pêndulo |
 | etoti | madrugada |
 | tanosodi | fim de semana |
+| domitine | Idade Média |
 
 ## Tempo dos fatos
 
@@ -8962,6 +9106,9 @@
 | namevido | táxi |
 | vezo | trator |
 | velavido | reboque |
+| pabevodi | jangada |
+| posuvodi | iate |
+| tilovodi | barco a vela, veleiro |
 
 ## Valores
 
@@ -9034,6 +9181,7 @@
 | prolira | alcachofra |
 | pahiri | quiabo |
 | pihuri | chuchu |
+| properu | couve-flor |
 
 ## Viagem
 
@@ -9083,6 +9231,9 @@
 | deyovi | colidir, bater o carro |
 | pemaxivovi | derrapar |
 | vidoplirba | atropelar |
+| birodobi | cidade natal |
+| odevade | passeio guiado |
+| gubevido | carro esportivo |
 | izesa | foguete |
 | yaki | exploração |
 | yakivi | explorar |

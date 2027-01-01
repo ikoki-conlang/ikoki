@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/13-d-domain.md) · [Português](../../pt/ontological-system/13-d-domain.md) · [Español](../../es/ontological-system/13-d-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -50,7 +50,7 @@ _バージョン0.080a_
 | **O** | *dofa* 森 |  |  |  |  |
 | **U** |  |  |  | *dufo* 境目、国境 |  |
 
-**もっと長い単語：** *dofabito* エルフ、*dofara* 狼男、*dofare* ジャガー、*dofaru* コヨーテ、*dufodi* 税関、*dufovi* 制限する。
+**もっと長い単語：** *dofabito* エルフ、*dofara* 狼男、*dofare* ジャガー、*dofaru* コヨーテ、*dufodi* 税関、*dufoplasi* 侵略する、侵入する、*dufoplasibi* 侵略者、*dufovi* 制限する。
 
 ## D-P：店と仕事：買う・作る・食べる所
 
@@ -64,7 +64,7 @@ _バージョン0.080a_
 | **O** |  | *dope* ピザ屋 |  | *dopo* 軽食店 | *dopu* 市場 |
 | **U** | *dupa* ケーキ屋 | *dupe* 工場 |  |  | *dupu* バー |
 
-**もっと長い単語：** *dapusi* 屋台、*depibi* 係員、店員、*dipodoya* 棚、*dipopetu* がれき、*diposa* 城壁、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopukuse* 成行注文、*dopusa* スーパー、*dopusi* 店舗、事業所、*dopuvile* 買い物袋、*dupabi* 菓子職人、*dupebi* メーカー、製造業者、*dupevi* 製造する、*dupevimo* 製造。
+**もっと長い単語：** *dapusi* 屋台、*depibi* 係員、店員、*depivosu* 自動販売機、*dipodoya* 棚、*dipopetu* がれき、*diposa* 城壁、*dipubi* 肉屋の人、*dopubamo* 消費者法、*dopukahe* 取引日誌、*dopukuno* 自動売買ボット、*dopukuse* 成行注文、*dopusa* スーパー、*dopusi* 店舗、事業所、*dopuvile* 買い物袋、*dupabi* 菓子職人、*dupebi* メーカー、製造業者、*dupevi* 製造する、*dupevimo* 製造。
 
 ## D-K：学校：場所
 
@@ -76,7 +76,7 @@ _バージョン0.080a_
 | **I** | *dika* キャンパス |  | *diki* 研究室、実験室 |  | *diku* ブース |
 | **U** | *duka* 合格点、合格 |  |  |  |  |
 
-**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobera* 補習、再試験、*dakobi* 学生、生徒、*dakobu* 後輩、*dakodave* 講座、コース、*dakogori* 練習曲、*dakohi* 入学手続き、登録、*dakoplasi* 入学手続きをする、登録する、*dakosa* 単科大学、*dakova* 学校中退、*dukavi* 進級させる、合格させる。
+**もっと長い単語：** *dakaba* 学長、*dakahi* 大学入試、*dakoba* 先輩、*dakobera* 補習、再試験、*dakobi* 学生、生徒、*dakobu* 後輩、*dakodave* 講座、コース、*dakogori* 練習曲、*dakohi* 入学手続き、登録、*dakohoxi* いじめ、*dakohoxivi* いじめる、*dakoplasi* 入学手続きをする、登録する、*dakosa* 単科大学、*dakova* 学校中退、*dukavi* 進級させる、合格させる。
 
 ## D-B：街と領土
 
@@ -90,7 +90,7 @@ _バージョン0.080a_
 | **O** |  |  | *dobi* 町、都市 | *dobo* 広場 |  |
 | **U** | *duba* 区画（街区） |  | *dubi* 庭 | *dubo* 島 | *dubu* 駐車場所 |
 
-**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehuko* 大使、*dabehukodi* 大使館、*dabekahe* パスポート、*dabeplasibi* 移民、*dabesu* 州、国家、*debaboru* 地球温暖化、*debakapo* 世界地図、*debakena* インターネット、*debakenasi* ブラウザ、*debakeyi* 物理学、*debodi* 交差点、*debosu* すみ、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidofa* 公園、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*dobisu* 町（小さめの）、*dobivido* 路面電車、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
+**もっと長い単語：** *dabebamo* 憲法（分野）、*dabebeha* 流行病、*dabedela* 県、州、*dabegeru* 国歌、*dabehate* 制裁、*dabehuko* 大使、*dabehukodi* 大使館、*dabehukodu* 領事館、*dabekahe* パスポート、*dabekuse* 条約、*dabeplasibi* 移民、*dabesu* 州、国家、*debaboru* 地球温暖化、*debakapo* 世界地図、*debakena* インターネット、*debakenasi* ブラウザ、*debakeyi* 物理学、*debasase* 赤道、*debatide* 熱帯、*debodi* 交差点、*debosu* すみ、*dibudu* 貧民街、*dobibito* 市民の、民間の、*dobidave* 大通り、*dobidofa* 公園、*dobidu* 郊外、*dobimibe* 市役所、*dobimoba* 市長、*dobipedi* 市町村、*dobisu* 町（小さめの）、*dobisubi* 村人、*dobivido* 路面電車、*duboda* 列島、*dubudi* 駐車場、*dubuvi* 駐車する。
 
 ## D-M：住まいと宿
 
@@ -104,7 +104,7 @@ _バージョン0.080a_
 | **O** |  |  | *domi* 城 |  |  |
 | **U** | *duma* 宿泊 |  |  | *dumo* 部屋 |  |
 
-**もっと長い単語：** *damesa* 広間、*dimasi* 集合住宅、マンション（管理組合のある）、*dimekopi* トイレットペーパー、*dimesi* 便器、*domihoma* ダンジョン、地下牢。
+**もっと長い単語：** *damesa* 広間、*dimasi* 集合住宅、マンション（管理組合のある）、*dimekopi* トイレットペーパー、*dimesi* 便器、*domihoma* ダンジョン、地下牢、*domitine* 中世、*dumoplabipu* ルームメイト。
 
 ## D-G：スポーツの場所
 
@@ -140,7 +140,7 @@ _バージョン0.080a_
 | **I** | *diva* 入口、アクセス |  | *divi* 交差点 |  | *divu* 通行止め |
 | **O** |  |  |  |  | *dovu* 橋 |
 
-**もっと長い単語：** *davedipo* 障害物、仕切り、*davedu* 路肩、*davepudo* 障害、妨げ、*davepudovi* 詰まらせる、*davesu* 近道、*devibito* 素人、*devideru* 洪水、*devigemi* カーニバル、*devigube* スケートボード、*devikihe* スラング、俗語、*devimabo* デモ行進、*devipodu* 減速帯、*devizare* 信号機、*divuvi* ふさぐ。
+**もっと長い単語：** *davedipo* 障害物、仕切り、*davedu* 路肩、*davepudo* 障害、妨げ、*davepudovi* 詰まらせる、*davesu* 近道、*devibito* 素人、*devideru* 洪水、*devigemi* カーニバル、*devigube* スケートボード、*devikihe* スラング、俗語、*devimabo* デモ行進、*devipodu* 減速帯、*devizare* 信号機、*divuvi* ふさぐ、*dovudave* インフラ。
 
 ## D-R：自然
 
@@ -154,7 +154,7 @@ _バージョン0.080a_
 | **O** | *dora* 空 |  | *dori* 葉 |  |  |
 | **U** |  | *dure* 太陽 |  |  | *duru* 水たまり |
 
-**もっと長い単語：** *darihi* 景色、*daroyule* 潮、潮の満ち引き、*derubase* 河口、*derudave* 川の流れ、流路、*deruprude* マス（魚）、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*derusu* 小川、*deruyudo* 峡谷、*direbi* ドルイド、*direbohu* 枝、*direbohuvi* 剪定する、*direbuye* 樹皮、*direpreti* りす、*direprogu* オランウータン、*direri* らん（花）、*direvavo* 斧、おの、*dorakeyi* 天文学、*dorasase* 地平線、水平線、*dorasigo* オゾン、*doripresi* 葉物野菜、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivavo* くま手、*dorivile* ティーバッグ、*durepide* サングラス、*durepogi* 核融合、*durepovi* 日焼け止め、*dureproli* ひまわり、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durevubo* キャップ。
+**もっと長い単語：** *darihi* 景色、*daroyule* 潮、潮の満ち引き、*darozare* 月明かり、月光、*derubase* 河口、*derudave* 川の流れ、流路、*deruprude* マス（魚）、*derura* かば、*deruri* カピバラ、*deruru* カワウソ、*derusu* 小川、*deruyudo* 峡谷、*direbi* ドルイド、*direbohu* 枝、*direbohuvi* 剪定する、*direbuye* 樹皮、*direpreti* りす、*direprogu* オランウータン、*direri* らん（花）、*direvavo* 斧、おの、*dorakeyi* 天文学、*dorasase* 地平線、水平線、*dorasigo* オゾン、*doripresi* 葉物野菜、*doriri* しだ、*doriro* クローバー、*doriru* いも虫、毛虫、*dorivavo* くま手、*dorivile* ティーバッグ、*durebuye* 日焼け、*durepide* サングラス、*durepogi* 核融合、*durepovi* 日焼け止め、*dureproli* ひまわり、*dureri* セントジョーンズワート、*dureru* カモミール、*dureviko* 太陽エネルギー、*durevubo* キャップ、*durezare* 日光。
 
 ## D-S：家の部分
 
@@ -168,7 +168,7 @@ _バージョン0.080a_
 | **O** | *dosa* 階段 | *dose* ソファ |  |  | *dosu* 床、地面 |
 | **U** | *dusa* 廊下 | *duse* ベッド |  |  | *dusu* 段（階段の） |
 
-**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*desibi* 受付、管理人、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*desipaso* ちょうつがい、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disopedi* 所有地、財産、*disopogi* 火事、*disoproda* かたつむり、*disoprodaki* 軟体動物、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosudumo* 地下室、*dosugube* 柔術、*dosukime* 前提、*dosunema* 支持線、*dosupema* 水切りワイパー、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dosuvoni* 雑巾、*dusesa* 二段ベッド、*dusevibe* パジャマ、*dusevoni* シーツ。
+**もっと長い単語：** *dasosa* 王座、*dasosu* 鞍、*desibi* 受付、管理人、*deside* 戸口、敷居、*desidi* 玄関先、ベランダ（一階の）、*desidu* バルコニー、*desipaso* ちょうつがい、*disasa* 超高層ビル、*disobi* 執事、*disodelabi* 隣人（近所の人）、*disokopi* 権利証（不動産）、*disokrabi* 大家、家主、*disokusebi* 借り主、*disoname* 住宅ローン、*disopabe* 梁、角材、*disopedi* 所有地、財産、*disopogi* 火事、*disoproda* かたつむり、*disoprodaki* 軟体動物、*disosekibi* 建築家、*disosekihi* 建築（学）、*disosi* 家具、*disovimo* 家事、*dosadi* 足場（工事の）、*dosasa* 大階段、*dosaso* らせん階段、*dosesu* ひじ掛け椅子、*dosudi* 床材、床、*dosudumo* 地下室、*dosugube* 柔術、*dosukime* 前提、*dosunema* 支持線、*dosupema* 水切りワイパー、*dosuru* モグラ、*dosuse* じゅうたん、*dosuvi* ほうきで掃く、*dosuvoni* 雑巾、*dusesa* 二段ベッド、*dusevibe* パジャマ、*dusevoni* シーツ。
 
 ## D-H：公共の建物：法を作る・治める・守る・助ける所
 

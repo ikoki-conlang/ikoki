@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · [Español](../../es/ontological-system/06-g-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -56,7 +56,7 @@ _バージョン0.080a_
 | **O** |  | *gope* ハンドボール |  |  |  |
 | **U** | *gupa* 退場（レッドカード） |  | *gupi* 審判 |  | *gupu* スローイン |
 
-**もっと長い単語：** *gapivi* 得点する、*gipadi* ボクシングのリング、*gupisi* ホイッスル、*gupive* 笛を吹く（審判が）。
+**もっと長い単語：** *gapivi* 得点する、*gipabi* ボクサー、*gipadi* ボクシングのリング、*gupisi* ホイッスル、*gupive* 笛を吹く（審判が）。
 
 ## G-T：音楽の形式
 
@@ -98,7 +98,7 @@ _バージョン0.080a_
 | **O** |  | *gobe* キック |  | *gobo* パス | *gobu* 鐘、ベル、呼び鈴 |
 | **U** | *guba* 競走、レース | *gube* スポーツ | *gubi* 運動 |  | *gubu* ストレッチ |
 
-**もっと長い単語：** *gabuvi* 準備運動をする、*gebadesi* ゴールポスト、*gebagaxo* ゴール（得点）、*gebagaxobi* 得点王、*gebevi* 練習する、トレーニングする、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gibisa* ペナルティーキック、*gubava* マラソン、*gubebi* 運動選手、*gubedi* 更衣室、*gubediso* ジム、*gubetate* ストップウォッチ、*gubevebu* スニーカー、*gubevibe* スウェット、トレーナー、*gubevimo* 練習、トレーニング、*gubivi* 運動する、*gubuvi* 体を伸ばす。
+**もっと長い単語：** *gabuvi* 準備運動をする、*gebadesi* ゴールポスト、*gebagaxo* ゴール（得点）、*gebagaxobi* 得点王、*gebevi* 練習する、トレーニングする、*gebova* 応援団、*gebovi* 応援する（チームを）、*gibadu* バスケットのゴール、*gibisa* ペナルティーキック、*gubava* マラソン、*gubebi* 運動選手、*gubedi* 更衣室、*gubediso* ジム、*gubetate* ストップウォッチ、*gubevebu* スニーカー、*gubevibe* スウェット、トレーナー、*gubevido* スポーツカー、*gubevimo* 練習、トレーニング、*gubivi* 運動する、*gubuvi* 体を伸ばす。
 
 ## G-M：パーティー・遊び・おでかけ
 
@@ -140,7 +140,7 @@ _バージョン0.080a_
 | **O** |  | *gove* 影響 |  | *govo* 反応 |  |
 | **U** | *guva* 使命 |  | *guvi* 目標 |  | *guvu* 失敗、不具合 |
 
-**もっと長い単語：** *gavisa* 発展、*gavisavi* 発展させる、開発する、*gavisu* 段階、*gevevi* 操作する、*gevosi* 使用、*gevovi* 機能する、*givasa* 生産、*givavi* 発明する、*givisi* 活動、*givivi* 実践する、*govavi* 打つ、*govevi* 影響を与える、*govosa* 衝撃、インパクト、*govosi* 結果、効果、*govovi* 反応する、*guvasa* キャンペーン、*guvasu* 試み、*guvuvi* 誤作動する。
+**もっと長い単語：** *gavisa* 発展、*gavisavi* 発展させる、開発する、*gavisu* 段階、*gevevi* 操作する、*gevosi* 使用、*gevovi* 機能する、*givasa* 生産、*givasi* 発明、*givavi* 発明する、*givavibi* 発明家、*givisi* 活動、*givivi* 実践する、*govavi* 打つ、*govevi* 影響を与える、*govosa* 衝撃、インパクト、*govosi* 結果、効果、*govovi* 反応する、*guvasa* キャンペーン、*guvasu* 試み、*guvuvi* 誤作動する。
 
 ## G-R：音楽：作品・作る人・ボードゲーム
 
@@ -247,7 +247,7 @@ _バージョン0.080a_
 | **I** | *gixa* フォルティッシモ |  | *gixi* 強弱（音楽） |  | *gixu* ピアニッシモ |
 | **U** | *guxa* スタッカート |  | *guxi* アーティキュレーション |  | *guxu* レガート |
 
-**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxobure* ドーパミン、*gaxogime* トーナメント、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
+**もっと長い単語：** *gaxaxa* プレスティッシモ、*gaxobure* ドーパミン、*gaxogime* トーナメント、*gaxoname* ボーナス、*gaxuxu* ラルギッシモ、*gixaxa* フォルティッシッシモ、*gixisa* フォルテ、*gixisu* ピアノ（弱く）、*gixuxu* ピアニッシッシモ。
 
 ## G-Y：和声
 

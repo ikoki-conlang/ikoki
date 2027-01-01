@@ -2,7 +2,7 @@
 
 *English · [Português](POR-ASSUNTO.md) · [Español](../es/dicionario/POR-TEMA.md) · [日本語](../ja/dicionario/BY-SUBJECT.md)*
 
-8,683 entries in 292 subjects. Notes in parentheses tell two meanings apart.
+8,834 entries in 292 subjects. Notes in parentheses tell two meanings apart.
 
 ## Abstract action
 
@@ -745,6 +745,9 @@
 | pretavi | to buzz |
 | pretivi | to gnaw |
 | gemiprado | turkey (bird) |
+| prodadiso | habitat |
+| prazodiso | doghouse, kennel |
+| bolaproda | pet |
 | valari | mule |
 | prudebape | fin |
 
@@ -858,6 +861,10 @@
 | bibegime | puzzle |
 | guru | die, dice |
 | gurivi | to shuffle |
+| nokigime | lottery |
+| namegime | gambling |
+| urihagime | bluff |
+| urihagimevi | to bluff |
 
 ## Bodily fluids
 
@@ -942,6 +949,8 @@
 | buge | spine, backbone |
 | bego | palm of the hand, palm |
 | bibebedu | wisdom tooth |
+| oribobesu | corpse, dead body |
+| bumedoya | lap |
 | buye | skin |
 | bayo | bone |
 | biyo | nerve |
@@ -1013,6 +1022,9 @@
 | lalasi | romance (love) |
 | lilabi | bride, groom |
 | lalavi | to flirt |
+| eduhivi | to invite |
+| vulohike | marriage proposal |
+| vulohikevi | to propose marriage |
 
 ## Branches of law
 
@@ -1119,6 +1131,7 @@
 | livivi | to negotiate |
 | levovi | to propose |
 | lavubi | unemployed |
+| olivovimobi | freelancer |
 
 ## Celebrations
 
@@ -1148,6 +1161,7 @@
 | eprisi | decoration, ornament |
 | gamuvi | to toast, to make a toast |
 | liguvi | to greet |
+| oribopogi | cremation |
 | akrisi | gift, present |
 
 ## Chance
@@ -1258,6 +1272,7 @@
 | napidi | toll booth, toll, checkout counter |
 | disasa | skyscraper |
 | dubudi | parking lot |
+| nusodepi | department store |
 
 ## Classification
 
@@ -1459,6 +1474,8 @@
 | hukodavevi | to broadcast, to transmit |
 | lehebi | host, presenter |
 | hikehi | poll, opinion survey, opinion poll |
+| volukiso | telegram |
+| sikekiso | postcard |
 
 ## Comparison
 
@@ -1484,6 +1501,7 @@
 | lexo | quitter, dropout |
 | luxa | monopoly |
 | luxi | market competition |
+| kohigaxo | nomination |
 
 ## Composition
 
@@ -1539,6 +1557,8 @@
 | dida | water tank |
 | dipopetu | debris, rubble |
 | vikodosa | escalator |
+| dovudave | infrastructure |
+| zaredefu | lighthouse |
 
 ## Construction tools
 
@@ -1675,6 +1695,9 @@
 | sepavi | to poison |
 | hixivi | to suspect |
 | mizuvi | to torture |
+| ibi iravi | suicide, to commit suicide |
+| besuhoxi | rape |
+| besuhoxivi | to rape |
 | duhebu | pirate |
 
 ## Culture
@@ -1693,6 +1716,7 @@
 | mabokezi | folklore |
 | kivu | handicraft |
 | sevudamevi | to exhibit |
+| mabodobi | civilization |
 
 ## Dairy
 
@@ -1778,6 +1802,11 @@
 | vakuso | juicer |
 | vikusi | electrical plug |
 | epaveyu | remote control |
+| kehuvosu | typewriter |
+| kanekapo | digital map, GPS |
+| vakebosi | radar |
+| zarexeva | laser |
+| depivosu | vending machine |
 | tilova | wind turbine blade |
 
 ## Digital world
@@ -1842,6 +1871,8 @@
 | dayu | landslide |
 | doye | emergency room |
 | deyo pa vodisa | shipwreck |
+| piloplira | to drown |
+| pogiplisa | to erupt |
 
 ## Diseases
 
@@ -1887,6 +1918,7 @@
 | duxoboru | malaria |
 | bosabeha | migraine |
 | beyesa | varicose veins |
+| ikabeha | amnesia |
 
 ## Displacement
 
@@ -1954,6 +1986,7 @@
 | kohikopi | ID card, identity card |
 | berikopi | medical certificate |
 | dobikoni | zip code, postal code |
+| kimekopi | patent |
 
 ## Doneness of food
 
@@ -2009,6 +2042,11 @@
 | obete | a lot of liveliness |
 | obote | a little liveliness |
 | obute | hardly any liveliness |
+| promuvela | temptation |
+| promuvelavi | to tempt |
+| bibevela | obsession |
+| mesivota | motivation |
+| mesivotavi | to motivate |
 
 ## Duration and meter
 
@@ -2510,6 +2548,8 @@
 | duhasi | ATM, cash machine |
 | nuyahi | bank statement |
 | duhahi | bank deposit, deposit |
+| novabi | taxpayer |
+| vemikopibi | shareholder |
 
 ## Fire
 
@@ -2579,6 +2619,10 @@
 | apusi | filling |
 | esisi | frosting, topping |
 | piloproxa | broth |
+| prilebi | vegetarian |
+| tenipresi | leftovers |
+| presikera | diet |
+| pogiproxa | curry |
 
 ## Foreign names
 
@@ -2653,6 +2697,16 @@
 | tra Marokosi | Morocco |
 | tra Palesitina | Palestine |
 | tra Tailanidia | Thailand |
+| tra Krisito | Christ |
+| tra Mila | mile |
+| tra Inixi | inch |
+| tra Yarida | yard |
+| tra Libera | pound |
+| tra Yene | yen |
+| tra Akire | acre |
+| tra Isilami | Islam |
+| tra Buda | Buddha |
+| tra Yuda | Judah |
 
 ## Forms and styles
 
@@ -2899,6 +2953,13 @@
 | atrigemivi | to elect |
 | atrikopidu | ballot box |
 | mobavubovi | to crown |
+| mobamibe | monarchy |
+| mobabola | dynasty, royal family |
+| mobatine | reign |
+| dabekuse | treaty |
+| dabehate | sanction |
+| itiahuko | veto |
+| mabonoki | census |
 | mata | reelection |
 | mati | term of office |
 | matu | resignation |
@@ -3065,6 +3126,8 @@
 | prifaru | pea |
 | prifara | chickpea |
 | ubri poho | sweet potato |
+| prenaru | rye |
+| pranuri | apricot |
 | proliri | fig |
 | proferi | avocado |
 | prulori | strawberry |
@@ -3232,6 +3295,8 @@
 | pefesi | dustpan |
 | dipo | outer wall |
 | dame | lounge |
+| disovimo | housework, chore |
+| presidame | dining room |
 | lifa | hook |
 | prolidi | gazebo |
 | vixa | clothesline |
@@ -3260,6 +3325,8 @@
 | duma | lodging |
 | demo | shelter |
 | dimu | shack |
+| disokrabi | landlord |
+| dumoplabipu | roommate |
 
 ## How a person is
 
@@ -3272,6 +3339,7 @@
 | pe bri | blind |
 | ve apebosi | nearsighted |
 | ve biku | colorblind |
+| pe vibe | naked, nude |
 
 ## Hurt caused by others
 
@@ -3379,6 +3447,8 @@
 | daxabi | gaucho |
 | duxu | farm |
 | dixi | stable (for horses) |
+| prudepresi | bait |
+| idopresi | prey |
 | pranedi | orchard |
 | puhidi | vineyard |
 
@@ -3777,6 +3847,7 @@
 | ohekuhovi | to slander |
 | hoyevi | to defame |
 | omahoxibi | terrorist |
+| odihohi | alibi |
 
 ## Legal ties
 
@@ -3841,6 +3912,8 @@
 | gemixivo | Ferris wheel |
 | asikopidi | ticket office, box office |
 | bisegoma | ballet |
+| tinegime | hobby, pastime |
+| olivotine | leisure, free time |
 | ohibi | clown |
 
 ## Life
@@ -3882,6 +3955,9 @@
 | zarevi | to shine |
 | ziri | apparent |
 | herisi | hidden |
+| zaresase | ray of light, beam of light |
+| darozare | moonlight |
+| durezare | sunlight, sunshine |
 
 ## Living together
 
@@ -4171,6 +4247,9 @@
 | boyibera | physical therapy, physiotherapy |
 | valebera | acupuncture |
 | pilovoni | compress |
+| sepabure | antidote |
+| buresepa | overdose |
+| bekaplohilo | immunity |
 
 ## Medicine
 
@@ -4203,6 +4282,7 @@
 | burebeha | side effect |
 | beyati | menstruation, menstrual period |
 | ita pa beyati | menopause |
+| bifeplitia | to have an abortion |
 
 ## Meetings
 
@@ -4284,6 +4364,10 @@
 | vogasa | missile |
 | vagasu | trigger (of a gun) |
 | otixovi | to conquer |
+| dufoplasi | to invade |
+| dufoplasibi | invader |
+| namevupe | mercenary |
+| maboplira | genocide |
 | eflisa | armor |
 | ovasi | shield |
 | duheva | navy |
@@ -5458,7 +5542,7 @@
 | usuda | barely dirty |
 | alayu | extremely wet, soaked |
 | aleyu | very wet |
-| aliyu | wet, moisture |
+| aliyu | wet, moisture, humidity |
 | aloyu | a little wet, damp |
 | aluyu | barely wet |
 | uyala | extremely dry, arid |
@@ -6577,6 +6661,9 @@
 | kupi | chart, graph |
 | kapuvi | to apply for, to request formally |
 | debakapo | world map |
+| herikahe | diary |
+| kahexako | bookmark |
+| nimokopi | brochure, leaflet |
 
 ## Particle, action
 
@@ -6816,6 +6903,8 @@
 | vadename | shipping cost, freight |
 | kopo pa nuya | debit card |
 | napihi | bank check, cheque |
+| gaxoname | bonus |
+| nameplirku | to refund |
 
 ## Penalties and deadlines
 
@@ -6868,6 +6957,9 @@
 | bitu | people, folks |
 | batu | toddler |
 | emobi | beggar |
+| upifabito | stranger |
+| dobisubi | villager |
+| labubi | orphan |
 
 ## People in court
 
@@ -6994,6 +7086,8 @@
 | boxuvaso | nail clipper, nail clippers |
 | bexivavo | tweezers |
 | befivosu | electric shaver, shaver |
+| bexivaso | haircut |
+| pilopuzedi | sauna |
 
 ## Philosophy
 
@@ -7187,6 +7281,12 @@
 | malubi | dictator |
 | mulibi | activist, protester |
 | devimabo | protest march |
+| bamoplatri | referendum |
+| mabopogi | riot |
+| olivokime | liberalism |
+| tenikime | conservatism |
+| texakime | progressivism |
+| mobakime | authoritarianism, fascism |
 
 ## Portions
 
@@ -7223,6 +7323,7 @@
 | nunu | spread |
 | nanavi | to leverage |
 | nanuvi | to close out the position |
+| sipevi | to surround |
 
 ## Power
 
@@ -7386,6 +7487,11 @@
 | prabubi | makeup artist |
 | birabi | midwife |
 | vodibi | sailor |
+| givavibi | inventor |
+| kahabi | novelist |
+| kovubelu | playwright |
+| kohahuko | spokesperson, spokesman |
+| namebi | cashier |
 | ivobi | gardener |
 | disobi | butler |
 | presibi | cook |
@@ -7455,6 +7561,7 @@
 | dipi | grocery store |
 | laxudi | casino |
 | kahedepi | bookstore |
+| dabehukodu | consulate |
 | okidi | library |
 | ohibidi | circus |
 
@@ -7588,6 +7695,9 @@
 | yada | mountain range |
 | puyoda | dune |
 | yuleva | tsunami |
+| debasase | equator |
+| debatide | tropics |
+| teludofa | rainforest |
 
 ## Religion and legends
 
@@ -7616,6 +7726,12 @@
 | dofara | werewolf |
 | direbi | druid |
 | botiri | mermaid |
+| pe luzo | atheist |
+| lini pa tra Krisito | Christianity |
+| lini pa tra Isilami | Islam, Islamic religion |
+| lini pa tra Buda | Buddhism |
+| lini pa tra Hinidu | Hinduism |
+| lini pa tra Yuda | Judaism |
 
 ## Repetition
 
@@ -7821,6 +7937,8 @@
 | dakoba | senior student, senpai |
 | dakobu | junior student, freshman |
 | legevi | to graduate |
+| dakohoxi | bullying |
+| dakohoxivi | to bully |
 | kuda | top grade, perfect score |
 | duka | passing grade, passing |
 | kudi | grade (school) |
@@ -7840,6 +7958,7 @@
 | kiyosi | experiment |
 | viyi | microscope |
 | kiyovi | to research |
+| givasi | invention |
 
 ## Scoreboard
 
@@ -7995,6 +8114,7 @@
 | dope | pizzeria |
 | dupa | pastry shop |
 | dipu | butcher shop |
+| vemiplosu | merger |
 | dopusi | establishment |
 
 ## Shows
@@ -8048,6 +8168,10 @@
 | zeditoda | nebula |
 | zedivoga | supernova |
 | zida | solar system |
+| zedikuho | horoscope |
+| zedisipe | zodiac |
+| zedikime | astrology |
+| zedipudo | meteorite, meteor |
 
 ## Social media
 
@@ -8063,6 +8187,9 @@
 | liyi | web page |
 | kenamesi | like (online) |
 | liyu | notification |
+| kenakahe | blog |
+| kenavake | podcast |
+| ibisike | selfie |
 
 ## Soft matter
 
@@ -8138,6 +8265,9 @@
 | namevido | taxi |
 | vezo | tractor |
 | velavido | trailer, tow truck |
+| pabevodi | raft |
+| posuvodi | yacht |
+| tilovodi | sailboat |
 
 ## Speech
 
@@ -8168,6 +8298,7 @@
 | emovi | to beg, to plead |
 | ekoko | to stutter |
 | ihehivi | to gossip |
+| kuhohivi | to pronounce |
 | ohihi | joke |
 | utefahi | saying, proverb |
 
@@ -8253,6 +8384,9 @@
 | bifevi | to do sit-ups, sit-up |
 | lezagube | yoga |
 | basisi | knee pad |
+| bizibi | swimmer |
+| gipabi | boxer |
+| bovabi | runner |
 
 ## Sports venues
 
@@ -8301,6 +8435,10 @@
 | hinavi | to evaluate |
 | hunuvi | to insult |
 | petukuho | swear word, curse word |
+| ohimekuho | apology |
+| ohimekuhovi | to apologize |
+| urihakuho | pretext, excuse |
+| urihakime | nonsense |
 
 ## States of matter
 
@@ -8447,6 +8585,8 @@
 | buyesa | blister |
 | pe misi | numb |
 | uxibati | hangover |
+| vodibeha | motion sickness, seasickness |
+| durebuye | sunburn |
 
 ## Technical analysis
 
@@ -8678,6 +8818,7 @@
 | tete | pendulum |
 | etoti | small hours, before dawn |
 | tanosodi | weekend |
+| domitine | Middle Ages |
 
 ## Time of events
 
@@ -8742,6 +8883,7 @@
 | gumopabe | seesaw |
 | bovedi | trampoline |
 | gido | toy figure |
+| tudobito | snowman |
 
 ## Travel
 
@@ -8791,6 +8933,9 @@
 | deyovi | to collide, to crash into |
 | pemaxivovi | to skid |
 | vidoplirba | to run over |
+| birodobi | hometown |
+| odevade | tour, guided tour |
+| gubevido | sports car |
 | izesa | rocket |
 | yaki | exploration |
 | yakivi | to explore |
@@ -8898,6 +9043,7 @@
 | prolira | artichoke |
 | pahiri | okra |
 | pihuri | chayote |
+| properu | cauliflower |
 
 ## Visible signs
 
@@ -8928,6 +9074,7 @@
 | pilosevu | watercolor |
 | pulepriko | oil paint |
 | kopigido | origami |
+| sekikime | design |
 | befisi | portrait |
 | pranehi | still life |
 
@@ -9029,6 +9176,10 @@
 | fohe | personally |
 | fuhu | indirectly |
 | avixuhi | sarcasm |
+| uhihavi | to hesitate |
+| agiyuvi | to boast, to brag |
+| promukuho | flattery |
+| promukuhovi | to flatter |
 
 ## Weather
 
@@ -9166,7 +9317,7 @@
 | bumeri | heron |
 | betari | stork |
 | prufori | quail |
-| beduproda | alligator, caiman |
+| beduproda | alligator, caiman, crocodile |
 | sifara | swan |
 | bevari | swallow (bird) |
 | dofare | jaguar |

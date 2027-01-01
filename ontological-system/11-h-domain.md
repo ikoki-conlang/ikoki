@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/11-h-domain.md) · [Español](../es/ontological-system/11-h-domain.md) · [日本語](../ja/ontological-system/11-h-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ Speech and life.
 | **O** |  | *hore* precision |  | *horo* slip |  |
 | **U** | *hura* revelation |  | *huri* case |  | *huru* fraud |
 
-**Longer words:** *heresu* clue, *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *heriprazo* fox, *heripreti* weasel, ferret, *herisi* hidden, *herivi* to blackmail, *herivibe* disguise, *herobi* gossip, *hirasi* evidence, *hiruvi* to estimate, *hurusu* misunderstanding, mistaken belief, *huruvi* to deceive.
+**Longer words:** *heresu* clue, *heribi* stowaway, *heribosi* spy, *heribuso* trick, *heribusobi* magician, *heribusovi* to tease, to prank, *herihuko* whispering, *herikahe* diary, *herikime* enigma, riddle, *herikiyo* investigation, *herikiyobi* detective, investigator, *herikuho* password, *heriname* bribe, bribery, *herinamevi* to bribe, *heriprazo* fox, *heripreti* weasel, ferret, *herisi* hidden, *herivi* to blackmail, *herivibe* disguise, *herobi* gossip, *hirasi* evidence, *hiruvi* to estimate, *hurusu* misunderstanding, mistaken belief, *huruvi* to deceive.
 
 ## H-S: Grammar
 

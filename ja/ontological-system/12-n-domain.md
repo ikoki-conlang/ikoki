@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · [Português](../../pt/ontological-system/12-n-domain.md) · [Español](../../es/ontological-system/12-n-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ _バージョン0.080a_
 | **O** | *noka* 千の位 | *noke* 百の位 | *noki* 数 | *noko* 十の位 | *noku* 数字（一桁） |
 | **U** |  |  |  |  | *nuku* ひとつまみ |
 
-**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokigaxo* 抽選、*nokikehu* 数学記号、*nokikera* 公式、*nokikeyi* 数学、*nokikopi* カード（記録用）、*nokikuho* 数式。
+**もっと長い単語：** *nikihi* 九九の表、*nikisi* 計算機、*nikivi* 計算する、*nokibi* 会計士、*nokigaxo* 抽選、*nokigime* 宝くじ、*nokikehu* 数学記号、*nokikera* 公式、*nokikeyi* 数学、*nokikopi* カード（記録用）、*nokikuho* 数式。
 
 ## N-B：経済
 
@@ -96,7 +96,7 @@ _バージョン0.080a_
 | **O** |  | *nome* 勘定、請求 | *nomi* 硬貨、通貨 | *nomo* 買い物、購入 |  |
 | **U** |  |  | *numi* 借金 |  | *numu* 借り手、債務者 |
 
-**もっと長い単語：** *namedosu* 証拠金、*namehemu* 強欲（市場の）、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevemi* 投資銀行、*namevi* 後援する、*namevido* タクシー、*namivi* 稼ぐ、*nemagime* 競売、オークション、*nemakera* 指値注文、*nemakopi* 値札、*nimasa* 好況（景気の拡大）、*nimasu* 不況、*nimati* 景気循環、*nimivu* 密輸、*nimobi* 供給者、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numuvi* お金を借りている。
+**もっと長い単語：** *namebi* レジ係、*namedosu* 証拠金、*namegime* 賭け事、ギャンブル、*namehemu* 強欲（市場の）、*namekime* 資本主義、*namekopi* 払込票、*namenesu* 費用、*namenesuvi* 代金を請求する、*nameplirku* 払い戻す、返金する、*nameprebi* マネーロンダリング、*namesi* 金庫、*namevemi* 投資銀行、*namevi* 後援する、*namevido* タクシー、*namevupe* 傭兵、*namivi* 稼ぐ、*nemagime* 競売、オークション、*nemakera* 指値注文、*nemakopi* 値札、*nimasa* 好況（景気の拡大）、*nimasu* 不況、*nimati* 景気循環、*nimivu* 密輸、*nimobi* 供給者、*nimokopi* パンフレット、ちらし、*nomisa* 宝物、*nomisi* レジスター、*numivi* 貸す、*numuvi* お金を借りている。
 
 ## N-G：信号と通信
 
@@ -118,7 +118,7 @@ _バージョン0.080a_
 | **I** | *niva* 遺産 |  | *nivi* 在庫 |  | *nivu* 無効、空っぽ |
 | **O** | *nova* 税金 | *nove* 寄付 |  | *novo* 貸し借り、ローン |  |
 
-**もっと長い単語：** *nevosa* 免除、*nevovi* 値切る、*nivavi* 相続する、*nivisa* 豊富、豊かさ、*novabamo* 税法、*novakopi* 領収証、*novesu* 施し、*novevi* 寄付する。
+**もっと長い単語：** *nevosa* 免除、*nevovi* 値切る、*nivavi* 相続する、*nivisa* 豊富、豊かさ、*novabamo* 税法、*novabi* 納税者、*novakopi* 領収証、*novesu* 施し、*novevi* 寄付する。
 
 ## N-R：数どうしの関係
 
@@ -144,7 +144,7 @@ _バージョン0.080a_
 | **O** | *nosa* トン | *nose* キログラム |  | *noso* グラム | *nosu* ミリグラム |
 | **U** | *nusa* 群衆 |  | *nusi* 大きさ、サイズ | *nuso* グループ | *nusu* 個人 |
 
-**もっと長い単語：** *nasekeyi* 統計、*nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusobi* 参加者、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusosi* 一そろい、集まり、*nusovoma* リーダー。
+**もっと長い単語：** *nasekeyi* 統計、*nesobi* カップル、夫婦（二人組）、*nesugube* 重量挙げ、*nesusi* ダンベル、*nesusu* おもり、釣り合いおもり、*nesuvi* 重さを量る、*nusobi* 参加者、*nusodepi* デパート、百貨店、*nusodiso* クラブ、*nusogori* 交響曲、*nusohuko* ポリフォニー、*nusokime* 社会主義、*nusosi* 一そろい、集まり、*nusovoma* リーダー。
 
 ## N-F：数学
 

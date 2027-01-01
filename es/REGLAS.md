@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.080a. Dominio público (CC0).
+Versión 0.081a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -791,6 +791,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - La tecnología y el habla también van en series. Red, *kena*: *debakena* internet, *izekena* subida de archivo, *izokena* descarga. Código, *koni*: *koniprotu* bug, *konisepa* programa malicioso, *konivuso* biblioteca de código. Computadora, *kane*: *kanekopi* archivo, *kanepreti* ratón (de computadora), *kanebi* usuario. Palabra, *kuho*: *herikuho* contraseña, *vasokuho* crítica. Idea, *kime*: *itakime* propósito, *sodikime* tema, *prolakime* causa. Voz, *huko*: *herihuko* cuchicheo, *kunohuko* salida del modelo.
 - La naturaleza y los lugares también van en series. Animales por lo que recuerdan: *duheprazo* delfín, *vagopreta* avispa, *hukoprado* loro. Agua, *pilo*, y río, *deru*: *izupilo* cascada, *deruyudo* cañón (valle profundo), *derubase* desembocadura. Montaña, *podu*: *podudoya* meseta, *devipodu* lomo de burro. Rueda, *xivo*: *pemaxivo* neumático, *beduxivo* engranaje, *xivoveda* helicóptero. Auto, *vido*: *berivido* ambulancia, *namevido* taxi.
 - Las personas y la vida interior también van en series. Sentimiento, *mesi*: *izimesi* templanza, *bovamesi* impulso, *uvimesi* decepción. Vida, *biro*: *izebiro* evolución, *izobiro* decadencia, *birokahe* genoma. Dios, *luzo*: *luzokahe* Biblia, *luzodoya* altar, *luzohoxi* pecado. Persona, *bito*: *unobito* soltero, *vulobito* prometido, *prolabito* antepasado. Toda corriente de pensamiento termina en *kime*, idea: *bibekime* idealismo, *bitokime* humanismo, *hikekime* escepticismo, *gemikime* hedonismo.
+- Más series. Rey, *moba*: *mobamibe* monarquía, *mobabola* dinastía, *mobatine* reinado. La vida de la casa, *diso* y *presi*: *disovimo* tarea doméstica, *disokrabi* casero, *presidame* comedor, *presikera* dieta. Estrella, *zedi*: *zedikuho* horóscopo, *zedisipe* zodiaco, *zedipudo* meteorito. Luz, *zare*: *zaredefu* faro de mar, *zaresase* rayo de luz, *darozare* luz de luna, *durezare* luz del sol. Y el orden decide: *sepabure* antídoto, *buresepa* sobredosis.
 - El metabolismo va del exceso a la falta: *besunesura* obesidad, *prere* diabetes, *prero* desnutrición, *beyabeha* anemia.
 - *besusa* es la corteza, *preduvoni* es el cuero y *buye* es la piel de la gente.
 

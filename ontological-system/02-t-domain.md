@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/02-t-domain.md) · [Español](../es/ontological-system/02-t-domain.md) · [日本語](../ja/ontological-system/02-t-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -156,7 +156,7 @@ Time and quantity.
 | **O** | *tona* hour |  |  | *tono* century | *tonu* year |
 | **U** |  | *tune* month | *tuni* moment |  | *tunu* second |
 
-**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenibise* vestige, trace, *tenibola* ancestor (revered), *tenikeyi* archaeology, *tenikiyo* backtest, *tenira* dinosaur, *teniru* recently, *tinedeba* relativity, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
+**Longer words:** *tanodopu* swing trade, *tanosodi* weekend, *tenibayo* fossil, *tenibise* vestige, trace, *tenibola* ancestor (revered), *tenikeyi* archaeology, *tenikime* conservatism, *tenikiyo* backtest, *tenipresi* leftovers, *tenira* dinosaur, *teniru* recently, *tinedeba* relativity, *tinegime* hobby, pastime, *tinekiyo* real-time test, *tinename* rent, *tinenamevi* to rent, *tinenema* current price, *tinevade* time travel, *tonakera* schedule, timetable, *tonaru* minute, *tonora* millennium, *tonugemi* New Year, *tunekahe* calendar, *tunekopi* invoice, *tunename* monthly fee, tuition, *tunenuso* semester, *tuniru* instant.
 
 ## T-D: Climate and seasons
 
@@ -170,7 +170,7 @@ Time and place.
 | **O** | *toda* cloud | *tode* fog, mist |  | *todo* breeze | *todu* autumn, fall |
 | **U** | *tuda* blizzard |  |  | *tudo* snow |  |
 
-**Longer words:** *tudogeba* snowball, *tudogube* skiing, *tudogubevi* to ski, *tudova* avalanche.
+**Longer words:** *tudobito* snowman, *tudogeba* snowball, *tudogube* skiing, *tudogubevi* to ski, *tudova* avalanche.
 
 ## T-L: Wind, rain and lightning
 
@@ -183,7 +183,7 @@ Time and links.
 | **I** |  |  | *tili* thunder | *tilo* wind |  |
 | **O** |  |  | *toli* lightning |  |  |
 
-**Longer words:** *teludave* gutter, *teluru* drizzle, *telusa* storm with rain, thunderstorm, *teluvavo* windshield wiper, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovosu* fan, *tilovulo* whirlwind, *tiloyodi* steppe.
+**Longer words:** *teludave* gutter, *teludofa* rainforest, *teluru* drizzle, *telusa* storm with rain, thunderstorm, *teluvavo* windshield wiper, *teluvibe* raincoat, *teluvubo* umbrella, *tilodave* trend, *tilokopi* hand fan, *tilova* wind turbine blade, *tilovibe* jacket, *tiloviko* wind power, wind energy, *tilovodi* sailboat, *tilovosu* fan, *tilovulo* whirlwind, *tiloyodi* steppe.
 
 ## T-X: The future
 
@@ -193,7 +193,7 @@ Time and side.
 |---|---|---|---|---|---|
 | **E** | *texa* future |  |  |  |  |
 
-**Longer words:** *texabito* prophet, *texakuho* prophecy, *texamesi* expectation, *texaru* afterward, later.
+**Longer words:** *texabito* prophet, *texakime* progressivism, *texakuho* prophecy, *texamesi* expectation, *texaru* afterward, later.
 
 ## T-Z: Luck and permanence
 

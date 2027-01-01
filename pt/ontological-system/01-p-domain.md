@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/01-p-domain.md) · Português · [Español](../../es/ontological-system/01-p-domain.md) · [日本語](../../ja/ontological-system/01-p-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -110,7 +110,7 @@ Matéria e pessoa.
 | **E** |  | *pebe* algodão |  |  |  |
 | **I** | *piba* vara |  |  |  |  |
 
-**Palavras maiores:** *pabebi* carpinteiro, *pabekuke* lápis, *pabepogi* fósforo, *pabepuze* oboé, *paberu* cupim, *pabesekivi* entalhar, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabezare* verniz.
+**Palavras maiores:** *pabebi* carpinteiro, *pabekuke* lápis, *pabepogi* fósforo, *pabepuze* oboé, *paberu* cupim, *pabesekivi* entalhar, *pabevaso* serra, *pabevasoru* serrote, *pabevasovi* serrar, *pabevodi* jangada, *pabezare* verniz.
 
 ## P-M: Matéria mole
 
@@ -132,7 +132,7 @@ Matéria e ritmo.
 | **O** |  |  | *pogi* fogo |  |  |
 | **U** | *puga* fogueira |  |  |  | *pugu* faísca, centelha |
 
-**Palavras maiores:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fogos de artifício, *pogihuko* polêmica, *pogikeyi* termodinâmica, *pogileza* demônio, *pogimesi* revolta interior, *pogipano* fuligem, *pogipilo* álcool, *pogipodu* vulcão, *pogiri* fênix, *pogisapo* brasa, *pogisodi* chama, labareda, *pogisu* isqueiro, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar.
+**Palavras maiores:** *pogidipo* firewall, *pogidori* rúcula, *pogihi* fogos de artifício, *pogihuko* polêmica, *pogikeyi* termodinâmica, *pogileza* demônio, *pogimesi* revolta interior, *pogipano* fuligem, *pogipilo* álcool, *pogiplisa* entrar em erupção, *pogipodu* vulcão, *pogiproxa* caril, curry, *pogiri* fênix, *pogisapo* brasa, *pogisodi* chama, labareda, *pogisu* isqueiro, *pogiva* lava, *pogivehi* luva de forno, *pogivi* queimar.
 
 ## P-V: Material de obra, cola e tinta
 
@@ -157,7 +157,7 @@ Matéria e forma.
 | **E** |  |  |  | *peso* cobre |  |
 | **O** |  |  |  |  | *posu* ouro |
 
-**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasodori* espinafre, *pasogaxo* medalha, *pasogori* instrumento de metal, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia, *posupuze* trompete.
+**Palavras maiores:** *pasodave* ferrovia, *pasodi* mina, garimpo, *pasodori* espinafre, *pasogaxo* medalha, *pasogori* instrumento de metal, *pasokopi* papel-alumínio, *pasopovi* solda, *pasopovibi* soldador, *pasopovivi* soldar, *pasosase* zíper, *pasosi* liga metálica, *pasovi* minerar, garimpar, *pasovido* trem, *pasubi* ferreiro, *pasudi* trilho, *pasusi* aço, *pasuso* chumbo, *pesose* latão, *pesosi* bronze, *posubi* anão da fantasia, *posupuze* trompete, *posuvodi* iate.
 
 ## P-F: Limpeza
 
@@ -213,7 +213,7 @@ Matéria e vínculos.
 | **O** |  |  |  | *polo* gota |  |
 | **U** | *pula* jato | *pule* óleo |  |  |  |
 
-**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *peligeba* granizo, *peligube* hóquei, *pelipodu* iceberg, *pilobi* encanador, *pilobivo* boiar, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplisa* vazar, *pilopozavi* cozinhar no vapor, *piloprado* pato, *pilopradosa* ganso, *piloproxa* caldo, *pilopuze* vapor, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *pilozare* refração, *piluvi* respingar, *polosi* funil, *pulavi* enxaguar, *puleprane* azeitona, *pulepriko* tinta a óleo.
+**Palavras maiores:** *paluri* hortelã, *pelidi* congelador, freezer, *peligeba* granizo, *peligube* hóquei, *pelipodu* iceberg, *pilobi* encanador, *pilobivo* boiar, *pilodave* cano, *pilokena* coador, *pilokenavi* coar, *piloplira* afogar-se, *piloplisa* vazar, *pilopozavi* cozinhar no vapor, *piloprado* pato, *pilopradosa* ganso, *piloproxa* caldo, *pilopuze* vapor, *pilopuzedi* sauna, *pilopuzevi* evaporar, *pilore* goteira, gotejar, *pilosevu* aquarela, *pilovi* ondular, *pilovoni* compressa, *piloyudo* poço, *pilozare* refração, *piluvi* respingar, *polosi* funil, *pulavi* enxaguar, *puleprane* azeitona, *pulepriko* tinta a óleo.
 
 ## P-X: Posição na disputa
 

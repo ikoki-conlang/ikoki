@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · Português · [Español](../../es/ontological-system/06-g-domain.md) · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -56,7 +56,7 @@ Ritmo e matéria.
 | **O** |  | *gope* handebol |  |  |  |
 | **U** | *gupa* expulsão do jogo |  | *gupi* árbitro |  | *gupu* arremesso lateral |
 
-**Palavras maiores:** *gapivi* pontuar, *gipadi* ringue, *gupisi* apito, *gupive* apitar.
+**Palavras maiores:** *gapivi* pontuar, *gipabi* boxeador, *gipadi* ringue, *gupisi* apito, *gupive* apitar.
 
 ## G-T: Formas de música
 
@@ -98,7 +98,7 @@ Ritmo e pessoa.
 | **O** |  | *gobe* chute |  | *gobo* passe de bola | *gobu* sino, campainha |
 | **U** | *guba* corrida | *gube* esporte | *gubi* exercício |  | *gubu* alongamento |
 
-**Palavras maiores:** *gabuvi* aquecer antes do jogo, *gebadesi* trave, *gebagaxo* gol, *gebagaxobi* artilheiro, goleador, *gebevi* treinar, *gebova* torcida, *gebovi* torcer, *gibadu* cesta de basquete, *gibisa* pênalti, *gubava* maratona, *gubebi* atleta, *gubedi* vestiário, *gubediso* academia de ginástica, *gubetate* cronômetro, *gubevebu* tênis, o calçado, *gubevibe* moletom, *gubevimo* treino, *gubivi* exercitar-se, *gubuvi* alongar o corpo.
+**Palavras maiores:** *gabuvi* aquecer antes do jogo, *gebadesi* trave, *gebagaxo* gol, *gebagaxobi* artilheiro, goleador, *gebevi* treinar, *gebova* torcida, *gebovi* torcer, *gibadu* cesta de basquete, *gibisa* pênalti, *gubava* maratona, *gubebi* atleta, *gubedi* vestiário, *gubediso* academia de ginástica, *gubetate* cronômetro, *gubevebu* tênis, o calçado, *gubevibe* moletom, *gubevido* carro esportivo, *gubevimo* treino, *gubivi* exercitar-se, *gubuvi* alongar o corpo.
 
 ## G-M: Festa, jogos e passeios
 
@@ -140,7 +140,7 @@ Ritmo e fazer.
 | **O** |  | *gove* influência |  | *govo* reação |  |
 | **U** | *guva* missão |  | *guvi* meta |  | *guvu* falha |
 
-**Palavras maiores:** *gavisa* desenvolvimento, *gavisavi* desenvolver, *gavisu* etapa, fase, *gevevi* operar, *gevosi* uso, *gevovi* funcionar, *givasa* produção, *givavi* inventar, *givisi* atividade, *givivi* exercer, *govavi* bater, *govevi* influenciar, *govosa* impacto, *govosi* efeito, *govovi* reagir, *guvasa* campanha, *guvasu* tentativa, *guvuvi* falhar.
+**Palavras maiores:** *gavisa* desenvolvimento, *gavisavi* desenvolver, *gavisu* etapa, fase, *gevevi* operar, *gevosi* uso, *gevovi* funcionar, *givasa* produção, *givasi* invenção, *givavi* inventar, *givavibi* inventor, *givisi* atividade, *givivi* exercer, *govavi* bater, *govevi* influenciar, *govosa* impacto, *govosi* efeito, *govovi* reagir, *guvasa* campanha, *guvasu* tentativa, *guvuvi* falhar.
 
 ## G-R: Música: a obra, quem a faz e os jogos de mesa
 
@@ -247,7 +247,7 @@ Ritmo e lado.
 | **I** | *gixa* fortíssimo |  | *gixi* dinâmica musical |  | *gixu* pianíssimo |
 | **U** | *guxa* staccato |  | *guxi* articulação |  | *guxu* legato |
 
-**Palavras maiores:** *gaxaxa* prestíssimo, *gaxobure* dopamina, *gaxogime* torneio, *gaxuxu* larguíssimo, *gixaxa* fortissíssimo, *gixisa* forte na dinâmica, *gixisu* piano na dinâmica, *gixuxu* pianissíssimo.
+**Palavras maiores:** *gaxaxa* prestíssimo, *gaxobure* dopamina, *gaxogime* torneio, *gaxoname* bônus, gratificação, *gaxuxu* larguíssimo, *gixaxa* fortissíssimo, *gixisa* forte na dinâmica, *gixisu* piano na dinâmica, *gixuxu* pianissíssimo.
 
 ## G-Y: Harmonia musical
 

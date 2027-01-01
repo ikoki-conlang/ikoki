@@ -4,6 +4,17 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.081a (January 2027)
+
+The everyday ideas that still had no word now have one, and the translators make fewer mistakes with real sentences.
+
+- **151 new words:** to invite *eduhivi*, to apologize *ohimekuhovi*, to drown *piloplira*, hobby *tinegime*, diary *herikahe*, pet *bolaproda*, vegetarian *prilebi*, roommate *dumoplabipu*, hometown *birodobi* and many more.
+- **Order changes the thing:** poison + remedy is *sepabure*, antidote; remedy + poison is *buresepa*, overdose.
+- **Faiths and schools of thought:** *lini pa tra Krisito* Christianity, *tenikime* conservatism, *olivokime* liberalism, and others.
+- **Foreign measures and currencies:** mile, inch, yard, acre, pound and yen.
+- **Translators, sentences with no missing word:** Portuguese 93%, Spanish 86%, English 87%, Japanese 78%. Many common expressions were also corrected, such as *I almost fell*, *it took two hours*, *should have told me* and *what time*.
+- **From ikoki, in every language:** questions with *eke*, *si oko tona* and *odu* come out as people say them, and prices and quantities agree.
+
 ## 0.080a (January 2027)
 
 The consolidated version: the documents, the lessons, the workbooks, the dictionary and the programs match in the four languages.

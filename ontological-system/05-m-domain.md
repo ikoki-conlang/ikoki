@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/ontological-system/05-m-domain.md) · [Español](../es/ontological-system/05-m-domain.md) · [日本語](../ja/ontological-system/05-m-domain.md)*
 
-_Version 0.080a_
+_Version 0.081a_
 
 [Back to the ontological system](../docs/09-ontological-system.md)
 
@@ -68,7 +68,7 @@ Feeling and person.
 | **O** | *moba* ruler, king | *mobe* alliance, union |  | *mobo* labor union |  |
 | **U** |  |  | *mubi* participation |  | *mubu* citizen |
 
-**Longer words:** *mabohamo* trial by jury, *mabohuko* representative, *mabohukovi* to represent, *mabokeyi* sociology, *mabokezi* folklore, *mabomesi* popularity, *mabovido* bus, *mibebamo* administrative law, *mibediso* ministry, *mibedisobi* minister, *mibename* benefit, *mibevi* to govern, *mibevimo* politics, *mibevoma* governor, *mobaboli* prince, princess, *mobagimebi* chess player, *mobahuko* authority, *mobavubo* crown, *mobavubovi* to crown.
+**Longer words:** *mabodobi* civilization, *mabohamo* trial by jury, *mabohuko* representative, *mabohukovi* to represent, *mabokeyi* sociology, *mabokezi* folklore, *mabomesi* popularity, *mabonoki* census, *maboplira* genocide, *mabopogi* riot, *mabovido* bus, *mibebamo* administrative law, *mibediso* ministry, *mibedisobi* minister, *mibename* benefit, *mibevi* to govern, *mibevimo* politics, *mibevoma* governor, *mobabola* dynasty, royal family, *mobaboli* prince, princess, *mobagimebi* chess player, *mobahuko* authority, *mobakime* authoritarianism, fascism, *mobamibe* monarchy, *mobatine* reign, *mobavubo* crown, *mobavubovi* to crown.
 
 ## M-M: Way of thinking
 
@@ -129,7 +129,7 @@ Feeling and form.
 | **I** |  |  | *misi* sensation |  | *misu* to suffer |
 | **O** |  |  |  | *moso* anxiety |  |
 
-**Longer words:** *mesibure* serotonin, *mesidave* love of fate, amor fati, *mesidovu* relationship, *mesigori* Romanticism, *mesikezi* drama, *mesikime* intuition, *mesiseki* emoji, emote, *mesisodi* exclamation mark, exclamation point, *mesivela* attraction, *mesivi* to express, *misisu* nuisance, bother, *misisuvi* to bother, *mososi* tension.
+**Longer words:** *mesibure* serotonin, *mesidave* love of fate, amor fati, *mesidovu* relationship, *mesigori* Romanticism, *mesikezi* drama, *mesikime* intuition, *mesiseki* emoji, emote, *mesisodi* exclamation mark, exclamation point, *mesivela* attraction, *mesivi* to express, *mesivota* motivation, *mesivotavi* to motivate, *misisu* nuisance, bother, *misisuvi* to bother, *mososi* tension.
 
 ## M-D: Offices and territories
 

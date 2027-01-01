@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/08-r-domain.md) · Português · [Español](../../es/ontological-system/08-r-domain.md) · [日本語](../../ja/ontological-system/08-r-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -39,7 +39,7 @@ Vida e matéria.
 | **O** |  | *prope* repolho |  | *propo* alface |  |
 | **U** | *prupa* berinjela |  | *prupi* legume |  | *prupu* beterraba |
 
-**Palavras maiores:** *prapabi* agricultor, *prapibi* camponês, *prapiru* praga da lavoura, *prapivi* cultivar, *prepera* búfalo, *prepuki* réptil, *pripasa* colheitadeira, *pripuvi* semear, *properi* brócolis, *propori* aipo, salsão.
+**Palavras maiores:** *prapabi* agricultor, *prapibi* camponês, *prapiru* praga da lavoura, *prapivi* cultivar, *prepera* búfalo, *prepuki* réptil, *pripasa* colheitadeira, *pripuvi* semear, *properi* brócolis, *properu* couve-flor, *propori* aipo, salsão.
 
 ## R-T: Insetos e bichos pequenos
 
@@ -95,7 +95,7 @@ Vida e sentimento.
 | **O** |  | *prome* cerveja |  | *promo* suco | *promu* açúcar |
 | **U** | *pruma* droga |  | *prumi* vício |  |  |
 
-**Palavras maiores:** *premesa* hambúrguer, *promubure* placebo, *promugeba* pirulito, *promuprosi* cachaça, *promuvuso* açucareiro.
+**Palavras maiores:** *premesa* hambúrguer, *promubure* placebo, *promugeba* pirulito, *promukuho* bajulação, adulação, *promukuhovi* bajular, adular, *promuprosi* cachaça, *promuvela* tentação, *promuvelavi* atrair com tentação, *promuvuso* açucareiro.
 
 ## R-G: Bichos do mato
 
@@ -151,7 +151,7 @@ Vida e forma.
 | **O** |  | *prose* salada | *prosi* vinho, a bebida | *proso* molho |  |
 | **U** | *prusa* petisco | *pruse* leite | *prusi* bebida |  | *prusu* chá |
 
-**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibase* onívoro, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidi* cozinha, *presidiso* restaurante, *presidori* salsinha, salsa, *presidu* despensa, *presisu* ração, *presivavo* talher, *presivi* alimentar, *presivibe* avental, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prisovaho* bule, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusepresa* pudim, *prusetoda* chantilly, *prusevi* ordenhar.
+**Palavras maiores:** *prasasu* marmita, bentô, *prasavi* almoçar, *prasivi* amassar a massa, sovar, *presasu* panqueca, *presevi* jantar, *presibase* onívoro, *presibeha* indigestão, *presibi* cozinheiro, cozinheira, *presidame* sala de jantar, *presidi* cozinha, *presidiso* restaurante, *presidori* salsinha, salsa, *presidu* despensa, *presikera* dieta, *presisu* ração, *presivavo* talher, *presivi* alimentar, *presivibe* avental, *prisihi* cardápio, *prisivi* fazer a refeição, *prisosi* cafeteira, *prisovaho* bule, *prosisi* vinagre, *prosivesa* taça de vinho, taça, *prusepresa* pudim, *prusetoda* chantilly, *prusevi* ordenhar.
 
 ## R-F: Ingredientes
 
@@ -193,7 +193,7 @@ Vida e quantidade.
 | **O** |  | *prone* tomate |  | *prono* pimenta |  |
 | **U** | *pruna* mandioca |  | *pruni* cenoura |  | *prunu* alho |
 
-**Palavras maiores:** *pranedi* pomar, *pranehi* natureza-morta, *pranepule* azeite, *pranera* melancia, *praneri* melão, *praneru* cereja, *pranesu* caroço, *pranuru* ameixa, *prenari* cominho, *preneri* pera, *prenoki* cítrico, *prenosi* limonada, *priniro* cevada, *prinisi* cereal, *prinodefu* silo, *prinosu* pipoca, *pronera* caqui, *pronesi* ketchup, *pronosi* mostarda.
+**Palavras maiores:** *pranedi* pomar, *pranehi* natureza-morta, *pranepule* azeite, *pranera* melancia, *praneri* melão, *praneru* cereja, *pranesu* caroço, *pranuri* damasco, *pranuru* ameixa, *prenari* cominho, *prenaru* centeio, *preneri* pera, *prenoki* cítrico, *prenosi* limonada, *priniro* cevada, *prinisi* cereal, *prinodefu* silo, *prinosu* pipoca, *pronera* caqui, *pronesi* ketchup, *pronosi* mostarda.
 
 ## R-D: Bichos conhecidos
 
@@ -207,7 +207,7 @@ Vida e lugar.
 | **O** | *proda* animal, bicho | *prode* atum |  | *prodo* tartaruga |  |
 | **U** | *pruda* tubarão | *prude* peixe |  |  | *prudu* sardinha |
 
-**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *predubi* vaqueiro, tropeiro, *predubute* touro, *preduki* bovino, *predunuso* gado, *predupetu* esterco, *preduvi* mugir, *pridavi* grelhar, *prodabeka* bactéria, *prodaberi* veterinário, *prodabise* casco (de animal), *prodadi* zoológico, *prodakezi* fábula, *prodaplido* caçar, *prodaplidobi* caçador, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prodavimo* pecuária, *prudebape* barbatana, *prudedi* aquário, *prudepriko* salmão, *prudesi* anzol, *prudevi* pescar, *prudevimo* pesca.
+**Palavras maiores:** *pradodi* ninho, *pradoki* ave, *praduto* galo, *pradutu* pintinho, *praduvi* cacarejar, *predoto* bode, *predubi* vaqueiro, tropeiro, *predubute* touro, *preduki* bovino, *predunuso* gado, *predupetu* esterco, *preduvi* mugir, *pridavi* grelhar, *prodabeka* bactéria, *prodaberi* veterinário, *prodabise* casco (de animal), *prodadi* zoológico, *prodadiso* habitat, *prodakezi* fábula, *prodaplido* caçar, *prodaplidobi* caçador, *prodata* fêmea, *prodato* macho, *prodatu* filhote, *prodavi* criar bichos, *prodavimo* pecuária, *prudebape* barbatana, *prudedi* aquário, *prudepresi* isca, *prudepriko* salmão, *prudesi* anzol, *prudevi* pescar, *prudevimo* pesca.
 
 ## R-L: Plantas
 
@@ -221,7 +221,7 @@ Vida e vínculos.
 | **O** | *prola* raiz | *prole* horta, plantação | *proli* flor | *prolo* bambu |  |
 | **U** | *prula* selva |  |  | *prulo* semente |  |
 
-**Palavras maiores:** *pralasu* bolota (do carvalho), *praliki* conífera, *pralira* araucária, *pralisi* pinha, *pralora* cacto, *praloru* amora, *prelovi* murchar, *prelubase* herbívoro, *preludi* gramado, *preluri* capim, *prelusi* feno, *preluso* palha, *preluvaso* foice, *preluvi* capinar, *preluyodi* pampa, *priledi* estufa, *priledu* vaso de planta, *prilesi* cesto, *prilevolu* fibra, *prilevoni* linho, *prolabito* antepassado, *prolakime* causa, *prolari* nabo, *prolaru* rabanete, *prolidi* gazebo, *prolipedi* jardim, *prolipedivi* jardinar, jardinagem, *prolira* alcachofra, *proliri* figo, *proliru* beija-flor, *prolisa* buquê, *prolisi* pétala, *prolisu* pólen, *prolivi* florescer, *prulobito* descendente, *prulora* goiaba, *prulori* morango, *pruloru* framboesa.
+**Palavras maiores:** *pralasu* bolota (do carvalho), *praliki* conífera, *pralira* araucária, *pralisi* pinha, *pralora* cacto, *praloru* amora, *prelovi* murchar, *prelubase* herbívoro, *preludi* gramado, *preluri* capim, *prelusi* feno, *preluso* palha, *preluvaso* foice, *preluvi* capinar, *preluyodi* pampa, *prilebi* vegetariano, *priledi* estufa, *priledu* vaso de planta, *prilesi* cesto, *prilevolu* fibra, *prilevoni* linho, *prolabito* antepassado, *prolakime* causa, *prolari* nabo, *prolaru* rabanete, *prolidi* gazebo, *prolipedi* jardim, *prolipedivi* jardinar, jardinagem, *prolira* alcachofra, *proliri* figo, *proliru* beija-flor, *prolisa* buquê, *prolisi* pétala, *prolisu* pólen, *prolivi* florescer, *prulobito* descendente, *prulora* goiaba, *prulori* morango, *pruloru* framboesa.
 
 ## R-X: Cuidados médicos
 
@@ -262,7 +262,7 @@ Vida e altura.
 | **O** |  | *proze* necessidade absoluta |  |  |  |
 | **U** | *pruza* o Uno, unidade de tudo |  | *pruzi* dualidade |  | *pruzu* multiplicidade |
 
-**Palavras maiores:** *prazavi* transcender, *prazisa* ser em ato, *prazisu* ser em potência, *prazoki* canino, canídeo, *prazoprotu* pulga, *prazovi* latir, *prizusi* atributo, *prozesu* contingência, *pruzasa* o absoluto.
+**Palavras maiores:** *prazavi* transcender, *prazisa* ser em ato, *prazisu* ser em potência, *prazodiso* casinha de cachorro, *prazoki* canino, canídeo, *prazoprotu* pulga, *prazovi* latir, *prizusi* atributo, *prozesu* contingência, *pruzasa* o absoluto.
 
 ## Contrários com R
 

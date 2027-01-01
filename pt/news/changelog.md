@@ -4,6 +4,17 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.081a (janeiro de 2027)
+
+As ideias do dia a dia que ainda não tinham palavra agora têm, e os tradutores erram menos com frases reais.
+
+- **151 palavras novas:** convidar *eduhivi*, pedir desculpas *ohimekuhovi*, afogar-se *piloplira*, passatempo *tinegime*, diário *herikahe*, animal de estimação *bolaproda*, vegetariano *prilebi*, colega de quarto *dumoplabipu*, cidade natal *birodobi* e muitas outras.
+- **A ordem troca a coisa:** veneno + remédio é *sepabure*, antídoto; remédio + veneno é *buresepa*, overdose.
+- **Crenças e correntes de pensamento:** *lini pa tra Krisito* cristianismo, *tenikime* conservadorismo, *olivokime* liberalismo, entre outras.
+- **Medidas e moedas de fora:** milha, polegada, jarda, acre, libra e iene.
+- **Tradutores, frases sem nenhuma palavra faltando:** português 93%, espanhol 86%, inglês 87%, japonês 78%. Muitas expressões comuns também foram corrigidas, como *ele andou*, *deveria ter comprado*, *que livro você leu* e *a que horas*.
+- **Do ikoki, em todas as línguas:** perguntas com *eke*, *si oko tona* e *odu* saem como as pessoas falam, e preços e quantidades concordam.
+
 ## 0.080a (janeiro de 2027)
 
 A versão consolidada: os documentos, as lições, as apostilas, o dicionário e os programas combinam nas quatro línguas.

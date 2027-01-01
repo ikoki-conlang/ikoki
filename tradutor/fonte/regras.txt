@@ -1,6 +1,6 @@
 REGRAS DO IKOKI
 
-Versão 0.080a. Domínio público (CC0).
+Versão 0.081a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas lições ou pela gramática numa página. O que mudou de uma versão para outra está nas novidades, e a escrita própria do ikoki tem o guia dela.
 
@@ -727,6 +727,7 @@ CORPO E SAÚDE
 - A tecnologia e a fala também andam em séries. Rede, kena: debakena internet, izekena upload, izokena download. Código, koni: koniprotu bug, konisepa programa malicioso, konivuso biblioteca de código. Computador, kane: kanekopi arquivo, kanepreti mouse, kanebi usuário. Palavra, kuho: herikuho senha, vasokuho crítica. Ideia, kime: itakime propósito, sodikime tema, prolakime causa. Voz, huko: herihuko cochicho, kunohuko saída do modelo.
 - A natureza e os lugares também andam em séries. Animal pelo que ele lembra: duheprazo golfinho, vagopreta vespa, hukoprado papagaio. Água, pilo, e rio, deru: izupilo cachoeira, deruyudo cânion, derubase foz. Montanha, podu: podudoya planalto, devipodu lombada. Roda, xivo: pemaxivo pneu, beduxivo engrenagem, xivoveda helicóptero. Carro, vido: berivido ambulância, namevido táxi.
 - As pessoas e a vida interior também andam em séries. Sentimento, mesi: izimesi temperança, bovamesi impulso, uvimesi decepção. Vida, biro: izebiro evolução, izobiro decadência, birokahe genoma. Deus, luzo: luzokahe Bíblia, luzodoya altar, luzohoxi pecado. Pessoa, bito: unobito solteiro, vulobito noivo, prolabito antepassado. Toda corrente de pensamento termina em kime, ideia: bibekime idealismo, bitokime humanismo, hikekime ceticismo, gemikime hedonismo.
+- Mais séries. Rei, moba: mobamibe monarquia, mobabola dinastia, mobatine reinado. Dia a dia da casa, diso e presi: disovimo serviço de casa, disokrabi dono do imóvel, presidame sala de jantar, presikera dieta. Estrela, zedi: zedikuho horóscopo, zedisipe zodíaco, zedipudo meteorito. Luz, zare: zaredefu farol do mar, zaresase raio de luz, darozare luar, durezare luz do sol. E a ordem decide: sepabure antídoto, buresepa overdose.
 - Metabolismo vai do excesso à falta: besunesura obesidade, prere diabetes, prero desnutrição, beyabeha anemia.
 - besusa é a casca, preduvoni é o couro e buye é a pele da pessoa.
 

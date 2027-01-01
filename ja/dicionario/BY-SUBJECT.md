@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/BY-SUBJECT.md) · [Português](../../dicionario/POR-ASSUNTO.md) · [Español](../../es/dicionario/POR-TEMA.md) · 日本語*
 
-8,683語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
+8,834語、292のテーマ。かっこの中の説明は、似た意味を区別するためのものです。
 
 > この日本語訳は、まだ日本語を母語とする人のチェックを受けていません。不自然な訳があれば教えてください。
 
@@ -747,6 +747,9 @@
 | pretavi | ぶんぶん鳴る |
 | pretivi | かじる |
 | gemiprado | 七面鳥 |
+| prodadiso | 生息地 |
+| prazodiso | 犬小屋 |
+| bolaproda | ペット |
 | valari | らば |
 | prudebape | ひれ |
 
@@ -860,6 +863,10 @@
 | bibegime | パズル |
 | guru | さいころ |
 | gurivi | カードを切る、シャッフルする |
+| nokigime | 宝くじ |
+| namegime | 賭け事、ギャンブル |
+| urihagime | はったり |
+| urihagimevi | はったりをかける |
 
 ## 体液
 
@@ -944,6 +951,8 @@
 | buge | 背骨 |
 | bego | 手のひら |
 | bibebedu | 親知らず |
+| oribobesu | 死体 |
+| bumedoya | ひざの上 |
 | buye | 皮膚 |
 | bayo | 骨 |
 | biyo | 神経 |
@@ -1015,6 +1024,9 @@
 | lalasi | 恋愛 |
 | lilabi | 花嫁、花婿 |
 | lalavi | 口説く |
+| eduhivi | 招く、招待する |
+| vulohike | プロポーズ |
+| vulohikevi | プロポーズする |
 
 ## 法律の分野
 
@@ -1121,6 +1133,7 @@
 | livivi | 交渉する |
 | levovi | 提案する |
 | lavubi | 失業者 |
+| olivovimobi | フリーランス |
 
 ## お祝い
 
@@ -1150,6 +1163,7 @@
 | eprisi | 飾り |
 | gamuvi | 乾杯する |
 | liguvi | あいさつする |
+| oribopogi | 火葬 |
 | akrisi | 贈り物、プレゼント |
 
 ## アクシデントと偶然
@@ -1260,6 +1274,7 @@
 | napidi | 料金所、レジ |
 | disasa | 超高層ビル |
 | dubudi | 駐車場 |
+| nusodepi | デパート、百貨店 |
 
 ## 分類
 
@@ -1461,6 +1476,8 @@
 | hukodavevi | 放送する、伝送する |
 | lehebi | 司会者 |
 | hikehi | 世論調査 |
+| volukiso | 電報 |
+| sikekiso | 絵はがき |
 
 ## 比較
 
@@ -1486,6 +1503,7 @@
 | lexo | 棄権者 |
 | luxa | 独占 |
 | luxi | 市場競争 |
+| kohigaxo | ノミネート |
 
 ## 作曲と構成
 
@@ -1541,6 +1559,8 @@
 | dida | 貯水タンク |
 | dipopetu | がれき |
 | vikodosa | エスカレーター |
+| dovudave | インフラ |
+| zaredefu | 灯台 |
 
 ## 工事の道具
 
@@ -1677,6 +1697,9 @@
 | sepavi | 毒を盛る |
 | hixivi | 疑いをかける |
 | mizuvi | 拷問する |
+| ibi iravi | 自殺する、自殺 |
+| besuhoxi | 強姦 |
+| besuhoxivi | 強姦する |
 | duhebu | 海賊 |
 
 ## 文化
@@ -1695,6 +1718,7 @@
 | mabokezi | 民間伝承 |
 | kivu | 手工芸 |
 | sevudamevi | 展示する |
+| mabodobi | 文明 |
 
 ## 乳製品
 
@@ -1780,6 +1804,11 @@
 | vakuso | ジューサー |
 | vikusi | 差し込みプラグ |
 | epaveyu | リモコン |
+| kehuvosu | タイプライター |
+| kanekapo | デジタル地図、GPS |
+| vakebosi | レーダー |
+| zarexeva | レーザー |
+| depivosu | 自動販売機 |
 | tilova | 風車の羽根 |
 
 ## デジタルの世界
@@ -1844,6 +1873,8 @@
 | dayu | 土砂崩れ |
 | doye | 救急外来 |
 | deyo pa vodisa | 難破 |
+| piloplira | おぼれる |
+| pogiplisa | 噴火する |
 
 ## 病気
 
@@ -1889,6 +1920,7 @@
 | duxoboru | マラリア |
 | bosabeha | 片頭痛 |
 | beyesa | 静脈瘤 |
+| ikabeha | 記憶喪失 |
 
 ## 位置の移動
 
@@ -1956,6 +1988,7 @@
 | kohikopi | 身分証明書 |
 | berikopi | 診断書 |
 | dobikoni | 郵便番号 |
+| kimekopi | 特許 |
 
 ## 火の通り具合
 
@@ -2011,6 +2044,11 @@
 | obete | 強い元気さ |
 | obote | 少しの元気さ |
 | obute | ほんのわずかな元気さ |
+| promuvela | 誘惑 |
+| promuvelavi | 誘惑する |
+| bibevela | 執着、強迫観念 |
+| mesivota | やる気、動機づけ |
+| mesivotavi | やる気にさせる |
 
 ## 長さと拍子
 
@@ -2512,6 +2550,8 @@
 | duhasi | ATM（現金自動預け払い機） |
 | nuyahi | 取引明細書 |
 | duhahi | 預け入れ |
+| novabi | 納税者 |
+| vemikopibi | 株主 |
 
 ## 火
 
@@ -2581,6 +2621,10 @@
 | apusi | 詰め物、具 |
 | esisi | トッピング |
 | piloproxa | だし、ブイヨン |
+| prilebi | ベジタリアン、菜食主義者 |
+| tenipresi | 残り物 |
+| presikera | ダイエット、食事療法 |
+| pogiproxa | カレー |
 
 ## 外国の名前
 
@@ -2655,6 +2699,16 @@
 | tra Marokosi | モロッコ |
 | tra Palesitina | パレスチナ |
 | tra Tailanidia | タイ |
+| tra Krisito | キリスト |
+| tra Mila | マイル |
+| tra Inixi | インチ |
+| tra Yarida | ヤード |
+| tra Libera | ポンド |
+| tra Yene | 円 |
+| tra Akire | エーカー |
+| tra Isilami | イスラム |
+| tra Buda | ブッダ |
+| tra Yuda | ユダヤ |
 
 ## 形式と様式
 
@@ -2901,6 +2955,13 @@
 | atrigemivi | 選出する |
 | atrikopidu | 投票箱 |
 | mobavubovi | 王冠を授ける |
+| mobamibe | 君主制 |
+| mobabola | 王朝、王家 |
+| mobatine | 治世 |
+| dabekuse | 条約 |
+| dabehate | 制裁 |
+| itiahuko | 拒否権 |
+| mabonoki | 国勢調査 |
 | mata | 再選 |
 | mati | 任期 |
 | matu | 辞任 |
@@ -3067,6 +3128,8 @@
 | prifaru | えんどう豆 |
 | prifara | ひよこ豆 |
 | ubri poho | さつまいも |
+| prenaru | ライ麦 |
+| pranuri | あんず、アプリコット |
 | proliri | いちじく |
 | proferi | アボカド |
 | prulori | いちご |
@@ -3234,6 +3297,8 @@
 | pefesi | ちりとり |
 | dipo | 塀 |
 | dame | ラウンジ |
+| disovimo | 家事 |
+| presidame | 食堂、ダイニング |
 | lifa | フック、かぎ |
 | prolidi | あずまや |
 | vixa | 物干し |
@@ -3262,6 +3327,8 @@
 | duma | 宿泊 |
 | demo | 避難所 |
 | dimu | あばら屋 |
+| disokrabi | 大家、家主 |
+| dumoplabipu | ルームメイト |
 
 ## 人のようす
 
@@ -3274,6 +3341,7 @@
 | pe bri | 目の見えない |
 | ve apebosi | 近視の |
 | ve biku | 色覚異常の |
+| pe vibe | 裸の |
 
 ## 人から受ける痛み
 
@@ -3381,6 +3449,8 @@
 | daxabi | ガウチョ（南米の牧童） |
 | duxu | 大農園 |
 | dixi | 馬小屋 |
+| prudepresi | 釣りのえさ |
+| idopresi | 獲物 |
 | pranedi | 果樹園 |
 | puhidi | ぶどう園 |
 
@@ -3779,6 +3849,7 @@
 | ohekuhovi | 中傷する、無実の罪を着せる |
 | hoyevi | 名誉を傷つける |
 | omahoxibi | テロリスト |
+| odihohi | アリバイ |
 
 ## 法的な関係
 
@@ -3843,6 +3914,8 @@
 | gemixivo | 観覧車 |
 | asikopidi | 切符売り場 |
 | bisegoma | バレエ |
+| tinegime | 趣味 |
+| olivotine | 余暇、暇な時間 |
 | ohibi | ピエロ、道化師 |
 
 ## 生命
@@ -3884,6 +3957,9 @@
 | zarevi | 光る、輝く |
 | ziri | 目に見える |
 | herisi | 隠れた |
+| zaresase | 光線 |
+| darozare | 月明かり、月光 |
+| durezare | 日光 |
 
 ## 共に暮らす
 
@@ -4173,6 +4249,9 @@
 | boyibera | 理学療法 |
 | valebera | はり治療 |
 | pilovoni | 湿布 |
+| sepabure | 解毒剤 |
+| buresepa | 過剰摂取 |
+| bekaplohilo | 免疫 |
 
 ## 医学
 
@@ -4205,6 +4284,7 @@
 | burebeha | 副作用 |
 | beyati | 月経、生理 |
 | ita pa beyati | 閉経 |
+| bifeplitia | 中絶する |
 
 ## 集まり
 
@@ -4286,6 +4366,10 @@
 | vogasa | ミサイル |
 | vagasu | 引き金 |
 | otixovi | 征服する |
+| dufoplasi | 侵略する、侵入する |
+| dufoplasibi | 侵略者 |
+| namevupe | 傭兵 |
+| maboplira | 大量虐殺 |
 | eflisa | よろい |
 | ovasi | 盾 |
 | duheva | 海軍 |
@@ -5460,7 +5544,7 @@
 | usuda | ほんのわずかに汚い |
 | alayu | びしょぬれの |
 | aleyu | とても湿った |
-| aliyu | 湿った、湿り気 |
+| aliyu | 湿った、湿り気、湿度 |
 | aloyu | 少し湿った、しっとりした |
 | aluyu | ほんのわずかに湿った |
 | uyala | からからに乾いた、乾ききった |
@@ -6579,6 +6663,9 @@
 | kupi | グラフ |
 | kapuvi | 申請する |
 | debakapo | 世界地図 |
+| herikahe | 日記 |
+| kahexako | しおり、ブックマーク |
+| nimokopi | パンフレット、ちらし |
 
 ## 小辞：動作
 
@@ -6818,6 +6905,8 @@
 | vadename | 送料 |
 | kopo pa nuya | デビットカード |
 | napihi | 小切手 |
+| gaxoname | ボーナス |
+| nameplirku | 払い戻す、返金する |
 
 ## 刑罰と期限
 
@@ -6870,6 +6959,9 @@
 | bitu | 人々 |
 | batu | 幼児 |
 | emobi | 物乞い |
+| upifabito | 見知らぬ人、他人 |
+| dobisubi | 村人 |
+| labubi | 孤児 |
 
 ## 法廷の人
 
@@ -6996,6 +7088,8 @@
 | boxuvaso | 爪切り |
 | bexivavo | ピンセット |
 | befivosu | 電気かみそり |
+| bexivaso | 散髪 |
+| pilopuzedi | サウナ |
 
 ## 哲学
 
@@ -7189,6 +7283,12 @@
 | malubi | 独裁者 |
 | mulibi | 活動家、抗議する人 |
 | devimabo | デモ行進 |
+| bamoplatri | 国民投票 |
+| mabopogi | 暴動 |
+| olivokime | 自由主義 |
+| tenikime | 保守主義 |
+| texakime | 進歩主義 |
+| mobakime | 独裁主義、ファシズム |
 
 ## 分量
 
@@ -7225,6 +7325,7 @@
 | nunu | スプレッド（価格差） |
 | nanavi | レバレッジをかける |
 | nanuvi | ポジションをすべて閉じる |
+| sipevi | 囲む、取り囲む |
 
 ## 権力
 
@@ -7388,6 +7489,11 @@
 | prabubi | メイク係 |
 | birabi | 助産師 |
 | vodibi | 船乗り、水夫 |
+| givavibi | 発明家 |
+| kahabi | 小説家 |
+| kovubelu | 劇作家 |
+| kohahuko | 広報担当者、代弁者 |
+| namebi | レジ係 |
 | ivobi | 庭師 |
 | disobi | 執事 |
 | presibi | 料理人、コック |
@@ -7457,6 +7563,7 @@
 | dipi | 食料品店 |
 | laxudi | カジノ |
 | kahedepi | 本屋 |
+| dabehukodu | 領事館 |
 | okidi | 図書館 |
 | ohibidi | サーカス |
 
@@ -7590,6 +7697,9 @@
 | yada | 山脈 |
 | puyoda | 砂丘 |
 | yuleva | 津波 |
+| debasase | 赤道 |
+| debatide | 熱帯 |
+| teludofa | 熱帯雨林 |
 
 ## 宗教と伝説
 
@@ -7618,6 +7728,12 @@
 | dofara | 狼男 |
 | direbi | ドルイド |
 | botiri | 人魚 |
+| pe luzo | 無神論者 |
+| lini pa tra Krisito | キリスト教 |
+| lini pa tra Isilami | イスラム教 |
+| lini pa tra Buda | 仏教 |
+| lini pa tra Hinidu | ヒンドゥー教 |
+| lini pa tra Yuda | ユダヤ教 |
 
 ## くり返し
 
@@ -7823,6 +7939,8 @@
 | dakoba | 先輩 |
 | dakobu | 後輩 |
 | legevi | 卒業する |
+| dakohoxi | いじめ |
+| dakohoxivi | いじめる |
 | kuda | 満点 |
 | duka | 合格点、合格 |
 | kudi | 成績 |
@@ -7842,6 +7960,7 @@
 | kiyosi | 実験 |
 | viyi | 顕微鏡 |
 | kiyovi | 研究する |
+| givasi | 発明 |
 
 ## 得点
 
@@ -7997,6 +8116,7 @@
 | dope | ピザ屋 |
 | dupa | ケーキ屋 |
 | dipu | 肉屋 |
+| vemiplosu | 合併 |
 | dopusi | 店舗、事業所 |
 
 ## 公演
@@ -8022,11 +8142,11 @@
 | sahu | シミュラークル |
 | sahusa | 超現実（ハイパーリアル） |
 | siha | 夢中にさせること |
-| sihi | 誘惑 |
+| sihi | 魅惑 |
 | sihu | 幻滅 |
 | sahovi | シミュレーションする |
 | sahevi | 表現する、描き出す |
-| sihivi | 誘惑する |
+| sihivi | 魅惑する |
 
 ## 空
 
@@ -8050,6 +8170,10 @@
 | zeditoda | 星雲 |
 | zedivoga | 超新星 |
 | zida | 太陽系 |
+| zedikuho | 星占い |
+| zedisipe | 黄道十二宮 |
+| zedikime | 占星術 |
+| zedipudo | 隕石 |
 
 ## SNS
 
@@ -8065,6 +8189,9 @@
 | liyi | ウェブページ |
 | kenamesi | いいね |
 | liyu | 通知 |
+| kenakahe | ブログ |
+| kenavake | ポッドキャスト |
+| ibisike | 自撮り |
 
 ## 柔らかい物質
 
@@ -8140,6 +8267,9 @@
 | namevido | タクシー |
 | vezo | トラクター |
 | velavido | トレーラー、レッカー車 |
+| pabevodi | いかだ |
+| posuvodi | ヨット |
+| tilovodi | 帆船 |
 
 ## 話すこと
 
@@ -8170,6 +8300,7 @@
 | emovi | 懇願する |
 | ekoko | どもる |
 | ihehivi | うわさ話をする |
+| kuhohivi | 発音する |
 | ohihi | 冗談 |
 | utefahi | ことわざ、格言 |
 
@@ -8255,6 +8386,9 @@
 | bifevi | 腹筋をする、腹筋運動 |
 | lezagube | ヨガ |
 | basisi | ひざ当て |
+| bizibi | 水泳選手、泳ぐ人 |
+| gipabi | ボクサー |
+| bovabi | ランナー、走者 |
 
 ## スポーツの場所
 
@@ -8303,6 +8437,10 @@
 | hinavi | 評価する |
 | hunuvi | 侮辱する、ののしる |
 | petukuho | 汚い言葉 |
+| ohimekuho | 謝罪、おわび |
+| ohimekuhovi | 謝る、おわびする |
+| urihakuho | 言い訳、口実 |
+| urihakime | でたらめ、たわごと |
 
 ## 物質の状態
 
@@ -8449,6 +8587,8 @@
 | buyesa | 水ぶくれ |
 | pe misi | しびれた |
 | uxibati | 二日酔い |
+| vodibeha | 乗り物酔い、船酔い |
+| durebuye | 日焼け |
 
 ## テクニカル分析
 
@@ -8680,6 +8820,7 @@
 | tete | 振り子 |
 | etoti | 明け方前、深夜 |
 | tanosodi | 週末 |
+| domitine | 中世 |
 
 ## できごとの時
 
@@ -8744,6 +8885,7 @@
 | gumopabe | シーソー |
 | bovedi | トランポリン |
 | gido | フィギュア |
+| tudobito | 雪だるま |
 
 ## 旅行
 
@@ -8793,6 +8935,9 @@
 | deyovi | 衝突する |
 | pemaxivovi | スリップする |
 | vidoplirba | 車でひく |
+| birodobi | 故郷、ふるさと |
+| odevade | ツアー |
+| gubevido | スポーツカー |
 | izesa | ロケット |
 | yaki | 探検 |
 | yakivi | 探検する |
@@ -8900,6 +9045,7 @@
 | prolira | アーティチョーク |
 | pahiri | オクラ |
 | pihuri | ハヤトウリ |
+| properu | カリフラワー |
 
 ## 目に見えるしるし
 
@@ -8930,6 +9076,7 @@
 | pilosevu | 水彩画 |
 | pulepriko | 油絵の具 |
 | kopigido | 折り紙 |
+| sekikime | デザイン |
 | befisi | 肖像画 |
 | pranehi | 静物画 |
 
@@ -9031,6 +9178,10 @@
 | fohe | 本人が、直接会って |
 | fuhu | 間接的に |
 | avixuhi | 皮肉、嫌味 |
+| uhihavi | ためらう |
+| agiyuvi | 自慢する |
+| promukuho | お世辞 |
+| promukuhovi | お世辞を言う |
 
 ## 天気
 
@@ -9168,7 +9319,7 @@
 | bumeri | サギ |
 | betari | コウノトリ |
 | prufori | ウズラ |
-| beduproda | わに |
+| beduproda | わに、クロコダイル |
 | sifara | 白鳥 |
 | bevari | つばめ |
 | dofare | ジャガー |

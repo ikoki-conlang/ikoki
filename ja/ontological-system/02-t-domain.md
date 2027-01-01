@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/02-t-domain.md) · [Português](../../pt/ontological-system/02-t-domain.md) · [Español](../../es/ontological-system/02-t-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -156,7 +156,7 @@ _バージョン0.080a_
 | **O** | *tona* 時間（一時間） |  |  | *tono* 世紀 | *tonu* 年 |
 | **U** |  | *tune* 月（ひと月） | *tuni* 瞬間（ひととき） |  | *tunu* 秒 |
 
-**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenibise* 名残、痕跡、*tenibola* ご先祖さま、*tenikeyi* 考古学、*tenikiyo* バックテスト、*tenira* 恐竜、*teniru* 最近、*tinedeba* 相対性理論、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
+**もっと長い単語：** *tanodopu* スイングトレード、*tanosodi* 週末、*tenibayo* 化石、*tenibise* 名残、痕跡、*tenibola* ご先祖さま、*tenikeyi* 考古学、*tenikime* 保守主義、*tenikiyo* バックテスト、*tenipresi* 残り物、*tenira* 恐竜、*teniru* 最近、*tinedeba* 相対性理論、*tinegime* 趣味、*tinekiyo* フォワードテスト、*tinename* 賃貸、レンタル、*tinenamevi* 賃借りする、賃貸しする、*tinenema* 現在の価格、*tinevade* 時間旅行、タイムトラベル、*tonakera* 時間割、時刻、*tonaru* 分（ふん）、*tonora* 千年紀、*tonugemi* 正月、新年、*tunekahe* カレンダー、*tunekopi* 請求書、*tunename* 月謝、*tunenuso* 学期（半年）、*tuniru* 一瞬。
 
 ## T-D：気候と季節
 
@@ -170,7 +170,7 @@ _バージョン0.080a_
 | **O** | *toda* 雲 | *tode* 霧 |  | *todo* そよ風 | *todu* 秋 |
 | **U** | *tuda* 吹雪 |  |  | *tudo* 雪 |  |
 
-**もっと長い単語：** *tudogeba* 雪玉、*tudogube* スキー、*tudogubevi* スキーをする、*tudova* なだれ。
+**もっと長い単語：** *tudobito* 雪だるま、*tudogeba* 雪玉、*tudogube* スキー、*tudogubevi* スキーをする、*tudova* なだれ。
 
 ## T-L：風・雨・雷
 
@@ -183,7 +183,7 @@ _バージョン0.080a_
 | **I** |  |  | *tili* 雷鳴 | *tilo* 風 |  |
 | **O** |  |  | *toli* 稲妻 |  |  |
 
-**もっと長い単語：** *teludave* 雨どい、*teluru* 霧雨、*telusa* 大雨、*teluvavo* ワイパー、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovosu* 扇風機、*tilovulo* つむじ風、*tiloyodi* ステップ（草原）。
+**もっと長い単語：** *teludave* 雨どい、*teludofa* 熱帯雨林、*teluru* 霧雨、*telusa* 大雨、*teluvavo* ワイパー、*teluvibe* レインコート、*teluvubo* 傘、*tilodave* 流行の動き、*tilokopi* 扇子、*tilova* 風車の羽根、*tilovibe* ジャケット、*tiloviko* 風力、*tilovodi* 帆船、*tilovosu* 扇風機、*tilovulo* つむじ風、*tiloyodi* ステップ（草原）。
 
 ## T-X：未来
 
@@ -193,7 +193,7 @@ _バージョン0.080a_
 |---|---|---|---|---|---|
 | **E** | *texa* 未来 |  |  |  |  |
 
-**もっと長い単語：** *texabito* 預言者、*texakuho* 予言、*texamesi* 期待、*texaru* 後ほど。
+**もっと長い単語：** *texabito* 預言者、*texakime* 進歩主義、*texakuho* 予言、*texamesi* 期待、*texaru* 後ほど。
 
 ## T-Z：運と永続
 

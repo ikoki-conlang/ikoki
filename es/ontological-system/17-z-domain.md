@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/17-z-domain.md) · [Português](../../pt/ontological-system/17-z-domain.md) · Español · [日本語](../../ja/ontological-system/17-z-domain.md)*
 
-_Versión 0.080a_
+_Versión 0.081a_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 
@@ -74,7 +74,7 @@ Altura y vida.
 | **I** |  |  | *ziri* aparente |  |  |
 | **U** |  |  |  | *zuro* vela |  |
 
-**Palabras más largas:** *zarekuke* resaltador, *zarere* luciérnaga, *zareru* parpadear, titilar, *zaresa* reflector (la luz), foco, *zaresu* fotón, *zaretonu* año luz, *zareva* fotosíntesis, *zarevi* brillar, *zarevubo* lámpara de mesa, *zurodi* aplique de pared, candelero, *zurovolu* mecha de vela.
+**Palabras más largas:** *zaredefu* faro de mar, *zarekuke* resaltador, *zarere* luciérnaga, *zareru* parpadear, titilar, *zaresa* reflector (la luz), foco, *zaresase* rayo de luz, *zaresu* fotón, *zaretonu* año luz, *zareva* fotosíntesis, *zarevi* brillar, *zarevubo* lámpara de mesa, *zarexeva* láser, *zurodi* aplique de pared, candelero, *zurovolu* mecha de vela.
 
 ## Z-S: Ejes del espacio
 
@@ -107,7 +107,7 @@ Altura y lugar.
 | **O** |  | *zode* arcoíris |  | *zodo* satélite |  |
 | **U** | *zuda* eclipse |  |  |  | *zudu* agujero negro |
 
-**Palabras más largas:** *zedibito* alienígena, extraterrestre, *zedinuso* constelación, *zeditoda* nebulosa, *zedivoga* supernova.
+**Palabras más largas:** *zedibito* alienígena, extraterrestre, *zedikime* astrología, *zedikuho* horóscopo, *zedinuso* constelación, *zedipudo* meteorito, meteoro, *zedisipe* zodiaco, *zeditoda* nebulosa, *zedivoga* supernova.
 
 ## Contrarios con Z
 

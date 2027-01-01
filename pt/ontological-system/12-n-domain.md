@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/12-n-domain.md) · Português · [Español](../../es/ontological-system/12-n-domain.md) · [日本語](../../ja/ontological-system/12-n-domain.md)*
 
-_Versão 0.080a_
+_Versão 0.081a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -70,7 +70,7 @@ Quantidade e conhecimento.
 | **O** | *noka* milhar | *noke* centena | *noki* número | *noko* dezena | *noku* algarismo |
 | **U** |  |  |  |  | *nuku* pitada |
 
-**Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteio, *nokikehu* símbolo matemático, *nokikera* fórmula, *nokikeyi* matemática, *nokikopi* ficha, *nokikuho* expressão matemática.
+**Palavras maiores:** *nikihi* tabuada, *nikisi* calculadora, *nikivi* calcular, *nokibi* contador, *nokigaxo* sorteio, *nokigime* loteria, *nokikehu* símbolo matemático, *nokikera* fórmula, *nokikeyi* matemática, *nokikopi* ficha, *nokikuho* expressão matemática.
 
 ## N-B: Economia
 
@@ -96,7 +96,7 @@ Quantidade e sentimento.
 | **O** |  | *nome* conta, o que se paga | *nomi* moeda | *nomo* compra |  |
 | **U** |  |  | *numi* dívida |  | *numu* devedor |
 
-**Palavras maiores:** *namedosu* margem de garantia, *namehemu* ganância, *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *nameprebi* lavagem de dinheiro, *namesi* cofre, *namevemi* banco de investimento, *namevi* patrocinar, *namevido* táxi, *namivi* ganhar pelo trabalho, *nemagime* leilão, *nemakera* ordem limitada, *nemakopi* etiqueta de preço, *nimasa* expansão econômica, *nimasu* recessão, *nimati* ciclo econômico, *nimivu* contrabando, *nimobi* fornecedor, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numuvi* dever dinheiro.
+**Palavras maiores:** *namebi* operador de caixa, *namedosu* margem de garantia, *namegime* jogo de azar, *namehemu* ganância, *namekime* capitalismo, *namekopi* boleto, *namenesu* custo, *namenesuvi* cobrar, *nameplirku* reembolsar, *nameprebi* lavagem de dinheiro, *namesi* cofre, *namevemi* banco de investimento, *namevi* patrocinar, *namevido* táxi, *namevupe* mercenário, *namivi* ganhar pelo trabalho, *nemagime* leilão, *nemakera* ordem limitada, *nemakopi* etiqueta de preço, *nimasa* expansão econômica, *nimasu* recessão, *nimati* ciclo econômico, *nimivu* contrabando, *nimobi* fornecedor, *nimokopi* folheto, panfleto, *nomisa* tesouro, *nomisi* caixa registradora, *numivi* emprestar, *numuvi* dever dinheiro.
 
 ## N-G: Sinal e rede
 
@@ -118,7 +118,7 @@ Quantidade e fazer.
 | **I** | *niva* herança |  | *nivi* estoque |  | *nivu* nulo |
 | **O** | *nova* imposto | *nove* doação |  | *novo* empréstimo |  |
 
-**Palavras maiores:** *nevosa* isenção, *nevovi* pechinchar, *nivavi* herdar, *nivisa* fartura, *novabamo* direito tributário, *novakopi* nota fiscal, *novesu* esmola, *novevi* doar.
+**Palavras maiores:** *nevosa* isenção, *nevovi* pechinchar, *nivavi* herdar, *nivisa* fartura, *novabamo* direito tributário, *novabi* contribuinte, *novakopi* nota fiscal, *novesu* esmola, *novevi* doar.
 
 ## N-R: Relações entre números
 
@@ -144,7 +144,7 @@ Quantidade e forma.
 | **O** | *nosa* tonelada | *nose* quilo |  | *noso* grama, medida de peso | *nosu* miligrama |
 | **U** | *nusa* multidão |  | *nusi* tamanho | *nuso* grupo | *nusu* indivíduo |
 
-**Palavras maiores:** *nasekeyi* estatística, *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodiso* clube, *nusogori* sinfonia, *nusohuko* polifonia, *nusokime* socialismo, *nusosi* conjunto, *nusovoma* líder.
+**Palavras maiores:** *nasekeyi* estatística, *nesobi* casal, *nesugube* levantamento de peso, *nesusi* halter, *nesusu* contrapeso, *nesuvi* pesar, *nusobi* participante, *nusodepi* loja de departamentos, *nusodiso* clube, *nusogori* sinfonia, *nusohuko* polifonia, *nusokime* socialismo, *nusosi* conjunto, *nusovoma* líder.
 
 ## N-F: Matemática
 

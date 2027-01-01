@@ -877,7 +877,7 @@ prazo,cachorro,Animais,,,dog,Animals,perro,犬
 proda,"animal, bicho",Animais,,,animal,Animals,"animal, bicho",動物
 prixe,gato,Animais,,,cat,Animals,gato,猫
 pridu,hamster,Animais,,,hamster,Animals,hámster,ハムスター
-beduproda,jacaré,Bichos do mato,bedu,dente + bicho,"alligator, caiman",Wild animals,"caimán, yacaré",わに
+beduproda,"jacaré, crocodilo",Bichos do mato,bedu,dente + bicho,"alligator, caiman, crocodile",Wild animals,"caimán, yacaré, cocodrilo",わに、クロコダイル
 prepu,cobra,Animais,,,snake,Animals,"serpiente, culebra",へび
 prepuki,réptil,Animais,prepu,cobra + classe,reptile,Animals,reptil,爬虫類
 preti,rato,Animais,,,"mouse, rat",Animals,"ratón, rata",ねずみ
@@ -1268,6 +1268,9 @@ kenakoha,postagem,Rede social,kena,rede + notícia,post,Social media,"publicaci�
 liyi,página de internet,Rede social,,,web page,Social media,página web,ウェブページ
 kenamesi,curtida,Rede social,kena,rede + sentimento,like (online),Social media,me gusta (en redes),いいね
 liyu,notificação,Rede social,,,notification,Social media,notificación,通知
+kenakahe,blog,Rede social,kena,rede + livro,blog,Social media,blog,ブログ
+kenavake,podcast,Rede social,kena,rede + rádio,podcast,Social media,pódcast,ポッドキャスト
+ibisike,selfie,Rede social,ibi,si mesmo + foto,selfie,Social media,selfi,自撮り
 kobesa,"temporada, de série",Telas,kobe,episódio + objeto grande,season (of a series),Screens,temporada (de serie),シーズン（番組の）
 kobe,episódio,Telas,,,episode,Screens,episodio,エピソード、話
 kobesu,cena,Telas,kobe,episódio + objeto pequeno,scene,Screens,escena,場面、シーン
@@ -2767,6 +2770,10 @@ henevi,recomendar,Declarações,hene,,to recommend,Statements,recomendar,勧め�
 hinavi,avaliar,Declarações,hina,avaliação + ação,to evaluate,Statements,evaluar,評価する
 hunuvi,"insultar, xingar",Declarações,hunu,insulto + ação,to insult,Statements,insultar,侮辱する、ののしる
 petukuho,palavrão,Declarações,petu,lixo + palavra,"swear word, curse word",Statements,palabrota,汚い言葉
+ohimekuho,pedido de desculpas,Declarações,ohime,perdão + palavra,apology,Statements,petición de disculpas,謝罪、おわび
+ohimekuhovi,pedir desculpas,Declarações,ohimekuho,pedido de desculpas + ação,to apologize,Statements,"disculparse, pedir disculpas",謝る、おわびする
+urihakuho,"desculpa esfarrapada, pretexto",Declarações,uriha,falso + palavra,"pretext, excuse",Statements,"pretexto, excusa",言い訳、口実
+urihakime,"bobagem, disparate",Declarações,uriha,falso + ideia,nonsense,Statements,"tontería, disparate",でたらめ、たわごと
 siluvi,misturar,Composição,silu,mistura + ação,to mix,Composition,mezclar,混ぜる
 nikivi,calcular,Números,niki,,to calculate,Numbers,calcular,計算する
 deyesavi,resgatar,Desastres,deye,socorro + objeto grande + ação,to rescue,Disasters,rescatar,救助する
@@ -2872,6 +2879,9 @@ veze,viatura,Transporte especial,,,patrol car,Special transport,"patrullero, coc
 namevido,táxi,Transporte especial,name,dinheiro + carro,taxi,Special transport,taxi,タクシー
 vezo,trator,Transporte especial,,,tractor,Special transport,tractor,トラクター
 velavido,reboque,Transporte especial,vela,corda + carro,"trailer, tow truck",Special transport,remolque,トレーラー、レッカー車
+pabevodi,jangada,Transporte especial,pabe,madeira + barco,raft,Special transport,balsa de troncos,いかだ
+posuvodi,iate,Transporte especial,posu,ouro + barco,yacht,Special transport,yate,ヨット
+tilovodi,"barco a vela, veleiro",Transporte especial,tilo,vento + barco,sailboat,Special transport,"velero, barco de vela",帆船
 yala,península,Água e costa,,,peninsula,Water and coast,península,半島
 vodidumo,baía,Água e costa,vodi,barco + quarto,bay,Water and coast,bahía,湾
 yali,litoral,Água e costa,,,seaside,Water and coast,litoral,海辺、沿岸
@@ -2962,6 +2972,9 @@ kugi,enredo,Publicação,,,plot,Publishing,trama,筋書き
 kugu,sinopse,Publicação,,,synopsis,Publishing,sinopsis,あらすじ
 ziri,aparente,Luz,,,apparent,Light,aparente,目に見える
 herisi,oculto,Luz,heri,segredo + coisa,hidden,Light,oculto,隠れた
+zaresase,raio de luz,Luz,zare,luz + linha,"ray of light, beam of light",Light,rayo de luz,光線
+darozare,luar,Luz,daro,lua + luz,moonlight,Light,luz de luna,月明かり、月光
+durezare,luz do sol,Luz,dure,sol + luz,"sunlight, sunshine",Light,luz del sol,日光
 nivu,nulo,Finanças,,,"null, void",Finance,nulo,無効、空っぽ
 goso,clássico,Palco e estilo,,,classic,Stage and style,clásico,クラシックな、古典的な
 gose,tradicional,Palco e estilo,,,traditional,Stage and style,tradicional,伝統的な
@@ -3088,6 +3101,8 @@ deme,pousada,Moradia,,,inn,Housing,posada,宿屋、旅館
 duma,alojamento,Moradia,,,lodging,Housing,alojamiento,宿泊
 demo,abrigo,Moradia,,,shelter,Housing,refugio,避難所
 dimu,barraco,Moradia,,,shack,Housing,choza,あばら屋
+disokrabi,"dono do imóvel, senhorio",Moradia,diso,casa + possuir + pessoa,landlord,Housing,"casero, arrendador",大家、家主
+dumoplabipu,colega de quarto,Moradia,dumo,quarto + amigo,roommate,Housing,compañero de cuarto,ルームメイト
 gomadi,boate,Lazer,goma,lugar de dança,nightclub,Leisure,discoteca,ナイトクラブ
 dupu,bar,Comércio e trabalho,,,bar,Shops and work,bar,バー
 dopo,lanchonete,Comércio e trabalho,,,snack bar,Shops and work,cafetería,軽食店
@@ -3360,6 +3375,7 @@ vemiboli,filial,Trabalho,vemi,empresa + filho,branch office,Work,sucursal,支社
 vamu,franquia,Trabalho,,,franchise,Work,franquicia,フランチャイズ
 luxa,monopólio,Competição,,,monopoly,Competition,monopolio,独占
 luxi,concorrência,Competição,,,market competition,Competition,competencia de mercado,市場競争
+kohigaxo,indicação a um prêmio,Competição,kohi,nome + prêmio,nomination,Competition,nominación,ノミネート
 taha,destino,Acaso,,,"destiny, fate",Chance,destino,運命
 tahi,circunstância,Acaso,,,circumstance,Chance,circunstancia,事情、状況
 tahusi,coincidência,Acaso,tahu,acaso + coisa,coincidence,Chance,coincidencia,偶然の一致
@@ -3395,6 +3411,7 @@ huruvi,enganar,Verdade,huru,fraude + ação,to deceive,Truth,engañar,だます
 irbakuhovi,ofender,Processo na justiça,irba,machucar + palavra + ação,to offend,Legal proceedings,ofender,気分を害する、侮辱する
 levovi,propor,Carreira,levo,,to propose,Career,proponer,提案する
 lavubi,desempregado,Carreira,lavu,desemprego + pessoa,unemployed,Career,desempleado,失業者
+olivovimobi,freelancer,Carreira,olivo,livre + trabalho + pessoa,freelancer,Career,trabajador independiente,フリーランス
 mivuvi,sugerir,Poder,mivu,,to suggest,Power,sugerir,すすめる、提案する
 vuruvi,alertar,Crime,vuru,,to alert,Crime,alertar,警告する、注意を促す
 divuvi,bloquear,Vias e fábricas,divu,,to block,Roads and factories,bloquear,ふさぐ、ブロックする
@@ -3432,6 +3449,7 @@ kimuvi,"refletir, pensar com calma",Mente,kimu,,"to reflect, to ponder",Mind,ref
 samivi,"ordenar, pôr em ordem",Ordem,sami,arranjo + ação,to put in order,Order,poner en orden,並べる、整頓する
 luta,hospedar,Ações de visita,,,to host,Actions of visiting,hospedar,泊める、もてなす
 sevudamevi,"expor, em exposição",Cultura,sevu,pintura + sala + ação,to exhibit,Culture,"exponer, en exhibición",展示する
+mabodobi,civilização,Cultura,mabo,povo + cidade,civilization,Culture,civilización,文明
 gapivi,pontuar,Placar,gapi,,to score,Scoreboard,anotar puntos,得点する
 govevi,influenciar,Processo,gove,,to influence,Process,influir,影響を与える
 namekime,capitalismo,Expressão,name,dinheiro + ideia,capitalism,Expressions,capitalismo,資本主義
@@ -3550,7 +3568,7 @@ saho,simulação,Signo e simulacro,,,simulation,Sign and simulacrum,simulación,
 sahu,simulacro,Signo e simulacro,,,simulacrum,Sign and simulacrum,simulacro,シミュラークル
 sahusa,hiper-realidade,Signo e simulacro,sahu,simulacro + objeto grande,hyperreality,Sign and simulacrum,hiperrealidad,超現実（ハイパーリアル）
 siha,fascínio,Signo e simulacro,,,fascination,Sign and simulacrum,fascinación,夢中にさせること
-sihi,sedução,Signo e simulacro,,,seduction,Sign and simulacrum,seducción,誘惑
+sihi,sedução,Signo e simulacro,,,seduction,Sign and simulacrum,seducción,魅惑
 sihu,desencanto,Signo e simulacro,,,disenchantment,Sign and simulacrum,desencanto,幻滅
 zaga,logos,Cosmos,,,logos,Cosmos,logos,ロゴス（理性）
 luzodave,providência,Cosmos,luzo,deus + caminho,providence,Cosmos,providencia,摂理
@@ -3596,7 +3614,7 @@ izekimevi,"induzir, pelo raciocínio",Raciocínio,ize,subir + ideia + ação,to 
 hizivi,sintetizar,Raciocínio,hizi,,to synthesize,Reasoning,sintetizar,総合する、まとめ上げる
 sahovi,simular,Signo e simulacro,saho,,to simulate,Sign and simulacrum,simular,シミュレーションする
 sahevi,representar por imagem,Signo e simulacro,sahe,,to represent in an image,Sign and simulacrum,representar en imagen,表現する、描き出す
-sihivi,seduzir,Signo e simulacro,sihi,,to seduce,Sign and simulacrum,seducir,誘惑する
+sihivi,seduzir,Signo e simulacro,sihi,,to seduce,Sign and simulacrum,seducir,魅惑する
 prekuyulevi,vibrar,Cosmos,preku,som + onda + ação,to vibrate,Cosmos,vibrar,振動する
 mezevi,assentir,Vida interior,meze,aceitação + ação,to assent,Inner life,"consentir, dar asentimiento",同意を与える（心の中で）
 prazavi,transcender,O ser,praza,,to transcend,Being,trascender,超越する
@@ -3950,7 +3968,7 @@ kakivi,programar,Programação,kaki,,to program,Programming,programar,プログ�
 kexovi,clicar,Interface e segurança,kexo,,to click,Interface and security,hacer clic,クリックする
 boxudavevi,arrastar,Interface e segurança,boxu,dedo + caminho + ação,to drag,Interface and security,arrastrar (en la pantalla),ドラッグする
 kixavi,criptografar,Interface e segurança,kixa,,to encrypt,Interface and security,cifrar,暗号化する
-kixuvi,"invadir, um sistema",Interface e segurança,kixu,,to hack into,Interface and security,"hackear, invadir un sistema",不正に侵入する
+kixuvi,"hackear, invadir (um sistema)",Interface e segurança,kixu,,to hack into,Interface and security,"hackear, invadir un sistema",不正に侵入する
 kokevi,travar,Programação,koke,,"to freeze (computing), to crash (computing)",Programming,"trabarse, congelarse",固まる、フリーズする（機械が）
 kutivi,automatizar,Inteligência artificial,kuti,,to automate,Artificial intelligence,automatizar,自動化する
 kukivi,compilar,Programação,kuki,,to compile,Programming,compilar,コンパイルする
@@ -4040,6 +4058,10 @@ zeditoda,nebulosa,Céu,zedi,estrela + nuvem,nebula,Sky,nebulosa,星雲
 puzu,vácuo,Ar e fumaça,,,vacuum,Air and smoke,vacío (sin aire),真空
 zedivoga,supernova,Céu,zedi,estrela + bomba,supernova,Sky,supernova,超新星
 zida,sistema solar,Céu,,,solar system,Sky,sistema solar,太陽系
+zedikuho,horóscopo,Céu,zedi,estrela + palavra,horoscope,Sky,horóscopo,星占い
+zedisipe,zodíaco,Céu,zedi,estrela + círculo,zodiac,Sky,zodiaco,黄道十二宮
+zedikime,astrologia,Céu,zedi,estrela + ideia,astrology,Sky,astrología,占星術
+zedipudo,"meteorito, meteoro",Céu,zedi,estrela + pedra,"meteorite, meteor",Sky,"meteorito, meteoro",隕石
 zata,translação,Movimento dos astros,,,revolution (orbit around the sun),Motion of heavenly bodies,traslación,公転
 zati,órbita,Movimento dos astros,,,orbit,Motion of heavenly bodies,órbita,軌道
 zatu,rotação,Movimento dos astros,,,rotation,Motion of heavenly bodies,rotación,自転
@@ -4214,6 +4236,7 @@ niyi,sinal de entrada,Teste e método,,,entry signal,Test and method,señal de e
 nativi,operar no mercado,Operações,nati,,to trade (in the market),Operations,operar en el mercado,売買する、トレードする
 nanavi,alavancar,Posição e risco,nana,,to leverage,Position and risk,apalancar,レバレッジをかける
 nanuvi,zerar a posição,Posição e risco,nanu,,to close out the position,Position and risk,cerrar la posición,ポジションをすべて閉じる
+sipevi,"cercar, rodear",Posição e risco,sipe,círculo + ação,to surround,Position and risk,"rodear, cercar",囲む、取り囲む
 uvinemavi,romper,Preço em movimento,uvi,quebrar + preço + ação,to break out,Price in motion,romper (superar un nivel),ブレイクアウトする
 nalusuvi,"corrigir, o preço",Preço em movimento,nalu,tendência de baixa + objeto pequeno + ação,to correct (price),Price in motion,corregir (el precio),調整する（価格が）
 natibi,trader,Operações,nati,,trader,Operations,trader,トレーダー
@@ -4673,6 +4696,7 @@ prifodiso,churrascaria,Comércio e trabalho,prifo,carne + casa,steakhouse,Shops 
 dope,pizzaria,Comércio e trabalho,,,pizzeria,Shops and work,pizzería,ピザ屋
 dupa,confeitaria,Comércio e trabalho,,,pastry shop,Shops and work,"pastelería, confitería",ケーキ屋
 dipu,açougue,Comércio e trabalho,,,butcher shop,Shops and work,carnicería,肉屋
+vemiplosu,fusão de empresas,Comércio e trabalho,vemi,empresa + juntar,merger,Shops and work,fusión de empresas,合併
 pipa,porção,Porções,,,"portion, serving",Portions,porción,一人前、分量
 pepo,fatia,Porções,,,slice,Portions,rebanada,一切れ
 nuku,pitada,Porções,,,pinch (small amount),Portions,pizca,ひとつまみ
@@ -4823,6 +4847,8 @@ velava,laçar,Objetos,vela,grande ação de corda,to lasso,Objects,enlazar,投�
 presisu,ração,Comida,presi,pequeno objeto de comida,animal feed,Food,pienso,飼料、えさ
 duxu,fazenda,No campo,,,farm,In the country,"hacienda, granja",大農園
 dixi,"estrebaria, estábulo",No campo,,,stable (for horses),In the country,"establo, caballeriza",馬小屋
+prudepresi,isca,No campo,prude,peixe + comida,bait,In the country,"cebo, carnada",釣りのえさ
+idopresi,presa de caça,No campo,ido,perseguir + comida,prey,In the country,presa de caza,獲物
 boxo,crespo,"Corpo, pelos e cabelo",,,frizzy,Body hair,cabello crespo,縮れ毛の
 bexe,cacheado,"Corpo, pelos e cabelo",,,curly,Body hair,rizado,巻き毛の
 bexo,ondulado,"Corpo, pelos e cabelo",,,wavy,Body hair,ondulado,波状の
@@ -4877,6 +4903,12 @@ vonida,acampamento,Costura,voni,grande lugar de tecido,"camp, camping",Sewing,ca
 prinosu,pipoca,Colheita,prino,,popcorn,Harvest,palomitas de maíz,ポップコーン
 epiboti,jejum,Impulsos,epibo,momento de fome,fasting,Drives,ayuno,断食
 botiri,sereia,Religião e lendas,boti,vida de mulher,mermaid,Religion and legends,sirena,人魚
+pe luzo,ateu,Religião e lendas,,sem deus,atheist,Religion and legends,ateo,無神論者
+lini pa tra Krisito,cristianismo,Religião e lendas,,religião de Cristo,Christianity,Religion and legends,cristianismo,キリスト教
+lini pa tra Isilami,islamismo,Religião e lendas,,religião do Islã,"Islam, Islamic religion",Religion and legends,islamismo,イスラム教
+lini pa tra Buda,budismo,Religião e lendas,,religião de Buda,Buddhism,Religion and legends,budismo,仏教
+lini pa tra Hinidu,hinduísmo,Religião e lendas,,religião dos hindus,Hinduism,Religion and legends,hinduismo,ヒンドゥー教
+lini pa tra Yuda,judaísmo,Religião e lendas,,religião dos judeus,Judaism,Religion and legends,judaísmo,ユダヤ教
 utefahi,"ditado, provérbio",Fala,utefa,som ou saber de muito velho,"saying, proverb",Speech,"refrán, proverbio",ことわざ、格言
 afahi,sinônimo,"Ação e relação, comparação",afa,som ou saber de parecido com,synonym,"Action and relation, comparison",sinónimo,同義語
 ufahi,antônimo,"Ação e relação, comparação",ufa,som ou saber de oposto,antonym,"Action and relation, comparison",antónimo,反意語、対義語
@@ -4905,6 +4937,7 @@ kuyavi,analisar,Documentos,kuya,análise + ação,to analyze,Documents,analizar,
 odebi,guia,"Ação e relação, lugar",ode,,guide,"Action and relation, place",guía (persona),案内人、ガイド
 irahoxibi,"assassino, assassina",Crime,ira,morte + crime + pessoa,murderer,Crime,"asesino, asesina",殺人犯
 omahoxibi,terrorista,Processo na justiça,oma,temer + crime + pessoa,terrorist,Legal proceedings,terrorista,テロリスト
+odihohi,álibi,Processo na justiça,odiho,presente + informação,alibi,Legal proceedings,coartada,アリバイ
 lehebi,apresentador,Comunicação,lehe,palestra + pessoa,"host, presenter",Communication,presentador,司会者
 kezibi,historiador,Profissões,kezi,,historian,Professions,historiador,歴史家
 sokubi,cineasta,Imagem,soku,,filmmaker,Image,cineasta,映画監督
@@ -5156,6 +5189,9 @@ puyoda,duna,Relevo,puyo,grande lugar de areia,dune,Relief,duna,砂丘
 pogiva,lava,Natureza,pogi,grande ação de vulcão,lava,Nature,lava,溶岩
 tudova,avalanche,Clima,tudo,grande ação de neve,avalanche,Climate,avalancha,なだれ
 yuleva,"maremoto, tsunami",Relevo,yule,grande ação de onda,tsunami,Relief,"maremoto, tsunami",津波
+debasase,linha do equador,Relevo,deba,mundo + linha,equator,Relief,línea del ecuador,赤道
+debatide,trópicos,Relevo,deba,mundo + verão,tropics,Relief,trópicos,熱帯
+teludofa,floresta tropical,Relevo,telu,chuva + floresta,rainforest,Relief,selva tropical,熱帯雨林
 yodiprado,quero-quero,Bichos do mato,yodi,campo + pássaro,southern lapwing,Wild animals,tero (ave),なんべいたげり（鳥）
 pritedi,teia,Bichos do mato,prite,,web (of a spider),Wild animals,telaraña,くもの巣
 vilasu,pingente,Trajes e acessórios,vila,colar pequeno,pendant,Attire and accessories,colgante,ペンダント
@@ -5676,7 +5712,7 @@ usoda,um pouco sujo,"Contrários, forma e matéria",,,a little dirty,"Opposites,
 usuda,minimamente sujo,"Contrários, forma e matéria",,,barely dirty,"Opposites, form and matter",mínimamente sucio,ほんのわずかに汚い
 alayu,"extremamente molhado, encharcado","Contrários, forma e matéria",,,"extremely wet, soaked","Opposites, form and matter","extremadamente mojado, empapado",びしょぬれの
 aleyu,muito molhado,"Contrários, forma e matéria",,,very wet,"Opposites, form and matter",muy mojado,とても湿った
-aliyu,"molhado, umidade","Contrários, forma e matéria",,,"wet, moisture","Opposites, form and matter","mojado, humedad",湿った、湿り気
+aliyu,"molhado, umidade","Contrários, forma e matéria",,,"wet, moisture, humidity","Opposites, form and matter","mojado, humedad",湿った、湿り気、湿度
 aloyu,"um pouco molhado, úmido","Contrários, forma e matéria",,,"a little wet, damp","Opposites, form and matter","un poco mojado, húmedo",少し湿った、しっとりした
 aluyu,minimamente molhado,"Contrários, forma e matéria",,,barely wet,"Opposites, form and matter",mínimamente mojado,ほんのわずかに湿った
 uyala,"extremamente seco, árido","Contrários, forma e matéria",,,"extremely dry, arid","Opposites, form and matter","extremadamente seco, árido",からからに乾いた、乾ききった
@@ -6511,6 +6547,16 @@ tra Irilanida,Irlanda,Nome de fora,,,Ireland,Foreign names,Irlanda,アイルラ�
 tra Marokosi,Marrocos,Nome de fora,,,Morocco,Foreign names,Marruecos,モロッコ
 tra Palesitina,Palestina,Nome de fora,,,Palestine,Foreign names,Palestina,パレスチナ
 tra Tailanidia,Tailândia,Nome de fora,,,Thailand,Foreign names,Tailandia,タイ
+tra Krisito,Cristo,Nome de fora,,,Christ,Foreign names,Cristo,キリスト
+tra Mila,milha,Nome de fora,,,mile,Foreign names,milla,マイル
+tra Inixi,polegada,Nome de fora,,,inch,Foreign names,pulgada,インチ
+tra Yarida,jarda,Nome de fora,,,yard,Foreign names,yarda,ヤード
+tra Libera,libra,Nome de fora,,,pound,Foreign names,libra,ポンド
+tra Yene,iene,Nome de fora,,,yen,Foreign names,yen,円
+tra Akire,acre,Nome de fora,,,acre,Foreign names,acre,エーカー
+tra Isilami,Islã,Nome de fora,,,Islam,Foreign names,islam,イスラム
+tra Buda,Buda,Nome de fora,,,Buddha,Foreign names,Buda,ブッダ
+tra Yuda,Judá,Nome de fora,,,Judah,Foreign names,Judá,ユダヤ
 ikoki,"ikoki, o nome da língua, ler e escrever",Escrita e estudo,,escrever e ler,"ikoki, the name of the language, to read and write",Writing and study,"ikoki, el nombre de la lengua, leer y escribir",ikoki（この言語の名前）、読み書きする
 sekisoku,anime,Mundo geek,seki,desenho + filme,anime,Geek world,anime,アニメ
 seve,desenho animado,Mundo geek,,,cartoon,Geek world,dibujos animados,カートゥーン（西洋アニメ）
@@ -6634,6 +6680,8 @@ vagasu,"gatilho, de arma",Militar,vaga,pequeno objeto da pistola,trigger (of a g
 kanekopivi,"anexar, um arquivo",Mundo digital,kane,computador + papel + ação,to attach (a file),Digital world,adjuntar (un archivo),添付する
 kiruvi,supor,Raciocínio,kiru,ação de hipótese,"to assume, to suppose",Reasoning,suponer,仮定する
 hikehi,"enquete, pesquisa de opinião",Comunicação,hike,informação da pergunta,"poll, opinion survey, opinion poll",Communication,encuesta (de opinión),世論調査
+volukiso,telegrama,Comunicação,volu,fio + carta,telegram,Communication,telegrama,電報
+sikekiso,cartão-postal,Comunicação,sike,foto + carta,postcard,Communication,tarjeta postal,絵はがき
 nemagime,leilão,Comércio,nema,preço + jogo,auction,Commerce,subasta,競売、オークション
 nimisa,atacado,Comércio,nimi,grande objeto do comércio,wholesale,Commerce,venta al por mayor,卸売
 nimisu,varejo,Comércio,nimi,pequeno objeto do comércio,retail,Commerce,venta al por menor,小売
@@ -7752,6 +7800,11 @@ obate,disposição extrema,Impulsos,,,extreme liveliness,Drives,energía extrema
 obete,muita disposição,Impulsos,,,a lot of liveliness,Drives,mucha energía,強い元気さ
 obote,um pouco de disposição,Impulsos,,,a little liveliness,Drives,un poco de energía,少しの元気さ
 obute,quase nada de disposição,Impulsos,,,hardly any liveliness,Drives,casi nada de energía,ほんのわずかな元気さ
+promuvela,tentação,Impulsos,promu,açúcar + corda,temptation,Drives,tentación,誘惑
+promuvelavi,atrair com tentação,Impulsos,promuvela,tentação + ação,to tempt,Drives,tentar con algo,誘惑する
+bibevela,obsessão,Impulsos,bibe,mente + corda,obsession,Drives,obsesión,執着、強迫観念
+mesivota,motivação,Impulsos,mesi,sentimento + motor,motivation,Drives,motivación,やる気、動機づけ
+mesivotavi,motivar,Impulsos,mesivota,motivação + ação,to motivate,Drives,motivar,やる気にさせる
 emaho,mágoa extrema,Dor que vem dos outros,,,extreme hurt,Hurt caused by others,resentimiento extremo,激しい心の傷
 emeho,muita mágoa,Dor que vem dos outros,,,a lot of hurt,Hurt caused by others,mucho resentimiento,強い心の傷
 emoho,um pouco de mágoa,Dor que vem dos outros,,,a little hurt,Hurt caused by others,un poco de resentimiento,少しの心の傷
@@ -7874,6 +7927,7 @@ napidi,"pedágio, caixa de pagamento",Cidade,napi,pagamento + lugar,"toll booth,
 dipi,mercearia,Casas públicas,,,grocery store,Public buildings,"almacén, tienda de comestibles",食料品店
 disasa,arranha-céu,Cidade,disa,grande objeto de prédio,skyscraper,City,rascacielos,超高層ビル
 dubudi,estacionamento,Cidade,dubu,lugar de vaga,parking lot,City,"estacionamiento, aparcamiento",駐車場
+nusodepi,loja de departamentos,Cidade,nuso,grupo + loja,department store,City,tienda por departamentos,デパート、百貨店
 pasudi,trilho,Vias e fábricas,pasu,lugar de ferro,railway track,Roads and factories,"riel, vía del tren",線路
 vodipaso,âncora,Viagem,vodi,barco + metal,anchor,Travel,ancla,いかり
 afrisi,remo,Viagem,afri,objeto de empurrar,"oar, paddle",Travel,remo,オール、かい
@@ -7896,6 +7950,7 @@ vikovosu,carregador,Aparelhos,viko,eletricidade + máquina,charger,Devices,carga
 bezesi,drone,Aparelhos,beze,objeto de planar,drone,Devices,dron,ドローン
 nivavi,herdar,Comércio,niva,ação de herança,to inherit,Commerce,heredar,相続する
 tanosodi,fim de semana,Tempo,tano,semana + ponta,weekend,Time,fin de semana,週末
+domitine,Idade Média,Tempo,domi,castelo + tempo,Middle Ages,Time,Edad Media,中世
 pregeri,leopardo,Bichos do mato,prege,,leopard,Wild animals,leopardo,ヒョウ
 bopaproda,rinoceronte,Bichos do mato,bopa,chifre + animal,rhinoceros,Wild animals,rinoceronte,サイ
 ireri,coala,Bichos do mato,,,koala,Wild animals,koala,コアラ
@@ -7962,6 +8017,7 @@ bisesase,faixa de pedestres,Vias e fábricas,bise,pé + linha,crosswalk,Roads an
 vidovela,cinto de segurança,Partes do carro,vido,carro + corda,seat belt,Car parts,cinturón de seguridad,シートベルト
 irevile,saco de dormir,Viagem,ire,adormecer + bolsa,sleeping bag,Travel,"saco de dormir, bolsa de dormir",寝袋
 kahedepi,livraria,Casas públicas,kahe,livro + loja,bookstore,Public buildings,librería,本屋
+dabehukodu,consulado,Casas públicas,dabehuko,voz do país + lugar pequeno,consulate,Public buildings,consulado,領事館
 eribo pa bosa,dor de cabeça,Sintomas,,,headache,Symptoms,dolor de cabeza,頭痛
 kena pe volu,"rede sem fio, wi-fi",Tecnologia,,,"wireless network, wi-fi, wifi",Technology,"red inalámbrica, wifi",無線LAN、ワイファイ
 ikodoya,escrivaninha,Casa,iko,escrever + mesa,desk,House,escritorio (el mueble),書き物机、勉強机
@@ -8057,6 +8113,10 @@ esisi,cobertura (de bolo),Comida,,,"frosting, topping",Food,cobertura,トッピ�
 prusetoda,chantilly,Laticínios,pruse,leite + nuvem,whipped cream,Dairy,"crema batida, nata montada",ホイップクリーム
 ubri pruse,leite condensado,Laticínios,,,condensed milk,Dairy,leche condensada,練乳
 piloproxa,caldo,Comida,pilo,água + sopa,broth,Food,caldo,だし、ブイヨン
+prilebi,vegetariano,Comida,prile,planta + pessoa,vegetarian,Food,vegetariano,ベジタリアン、菜食主義者
+tenipresi,sobras de comida,Comida,teni,passado + comida,leftovers,Food,sobras de comida,残り物
+presikera,dieta,Comida,presi,comida + regra,diet,Food,dieta,ダイエット、食事療法
+pogiproxa,"caril, curry",Comida,pogi,fogo + sopa,curry,Food,"curri, curry",カレー
 vulopresa,rosquinha,Guloseimas e vícios,vulo,anel + bolo,donut,Treats and vices,"dona, rosquilla",ドーナツ
 promugeba,pirulito,Guloseimas e vícios,promu,açúcar + bola,lollipop,Treats and vices,"chupetín, piruleta",棒つきキャンディー
 pihari,amêndoa,Colheita,piha,noz + ser vivo,almond,Harvest,almendra,アーモンド
@@ -8081,7 +8141,10 @@ prifaru,ervilha,Colheita,prifa,pequeno ser vivo de feijão,pea,Harvest,"arveja, 
 prifara,grão-de-bico,Colheita,prifa,grande ser vivo de feijão,chickpea,Harvest,garbanzo,ひよこ豆
 pahiri,quiabo,Verduras,pahi,pimentão + ser vivo,okra,Vegetables,"quimbombó, okra",オクラ
 pihuri,chuchu,Verduras,pihu,pepino + ser vivo,chayote,Vegetables,chayote,ハヤトウリ
+properu,couve-flor,Verduras,prope,repolho + pequeno,cauliflower,Vegetables,coliflor,カリフラワー
 ubri poho,batata-doce,Colheita,,,sweet potato,Harvest,"batata dulce, camote",さつまいも
+prenaru,centeio,Colheita,prena,trigo + pequeno,rye,Harvest,centeno,ライ麦
+pranuri,damasco,Colheita,pranu,pêssego + ser vivo,apricot,Harvest,albaricoque,あんず、アプリコット
 pukiru,orégano,Ingredientes,puki,tempero + ser vivo pequeno,oregano,Ingredients,orégano,オレガノ
 pukira,louro (o tempero),Ingredientes,puki,tempero + ser vivo grande,bay leaf,Ingredients,laurel,ローリエ
 safari,açafrão,Ingredientes,safa,ser vivo de amarelo,saffron,Ingredients,azafrán,サフラン
@@ -8095,6 +8158,8 @@ opesosi,"champanhe, espumante",Guloseimas e vícios,opeso,objeto de bolha,champa
 prenosi,limonada,Refeições,preno,objeto de limão,lemonade,Meals,limonada,レモネード
 vakusi,vitamina batida,Refeições,vaku,objeto de liquidificador,smoothie,Meals,"batido, licuado",スムージー
 uxibati,ressaca,Sintomas,uxiba,momento de bêbado,hangover,Symptoms,resaca,二日酔い
+vodibeha,enjoo de viagem,Sintomas,vodi,barco + doença,"motion sickness, seasickness",Symptoms,mareo de viaje,乗り物酔い、船酔い
+durebuye,queimadura de sol,Sintomas,dure,sol + pele,sunburn,Symptoms,quemadura de sol,日焼け
 oriboti,velório,Celebrações,oribo,morto + momento,"wake, funeral vigil",Celebrations,velorio,お通夜
 lilabi,"noiva (no casamento), noivo (no casamento)",Laços,lila,pessoa de casamento,"bride, groom",Bonds,"novia (en la boda), novio (en la boda)",花嫁、花婿
 liga pa lila,lua de mel,Celebrações,,,honeymoon,Celebrations,luna de miel,新婚旅行
@@ -8113,6 +8178,8 @@ bisevodu,patinete,Viagem,bise,pé + bicicleta,scooter,Travel,"patín del diablo,
 pemaxivo pa gimusu,"estepe, pneu reserva",Partes do carro,,,spare tire,Car parts,rueda de repuesto,スペアタイヤ
 bezodi,pista de pouso,Viagem,bezo,lugar de pousar,runway,Travel,pista de aterrizaje,滑走路
 vikodosa,escada rolante,Construção,viko,eletricidade + escada,escalator,Construction,escalera mecánica,エスカレーター
+dovudave,infraestrutura,Construção,dovu,ponte + caminho,infrastructure,Construction,infraestructura,インフラ
+zaredefu,farol do mar,Construção,zare,luz + torre,lighthouse,Construction,faro de mar,灯台
 pofe,esfregão,Casa,,,mop,House,"trapeador, fregona",モップ
 dosupema,rodo,Casa,dosu,chão + borracha,squeegee,House,secador de piso,水切りワイパー
 adisusi,desinfetante,Casa,adisu,objeto de limpo,disinfectant,House,desinfectante,消毒剤
@@ -8158,12 +8225,14 @@ sekivu,"rabiscar, rabisco",Escrita e estudo,seki,pequeno ação de desenho,"to s
 sasevi,sublinhar,Escrita e estudo,sase,ação de linha,to underline,Writing and study,subrayar,下線を引く
 ekoko,gaguejar,Fala,,,to stutter,Speech,tartamudear,どもる
 ihehivi,fofocar,Fala,ihehi,ação de fofoca,to gossip,Speech,chismear,うわさ話をする
+kuhohivi,pronunciar,Fala,kuhohi,pronúncia + ação,to pronounce,Speech,pronunciar,発音する
 nevovi,pechinchar,Comércio,nevo,ação de desconto,"to haggle, to bargain",Commerce,regatear,値切る
 namevi,patrocinar,Comércio,name,ação de dinheiro,to sponsor,Commerce,patrocinar,後援する
 epabosi,binóculo,Objetos,epa,longe de + olho,binoculars,Objects,"binoculares, prismáticos",双眼鏡
 busopide,lupa,Objetos,buso,mão + vidro,magnifying glass,Objects,lupa,虫眼鏡
 viyi,microscópio,Ciência,,,microscope,Science,microscopio,顕微鏡
 kiyovi,pesquisar,Ciência,kiyo,pesquisa + ação,to research,Science,investigar,研究する
+givasi,invenção,Ciência,giva,inventar + objeto,invention,Science,"invento, invención",発明
 puyotate,ampulheta,Objetos,puyo,areia + relógio,hourglass,Objects,reloj de arena,砂時計
 gubetate,cronômetro,Aparelhos,gube,esporte + relógio,stopwatch,Devices,cronómetro,ストップウォッチ
 volugeba,novelo de lã,Costura,volu,fio + bola,ball of yarn,Sewing,ovillo de lana,毛糸玉
@@ -8217,6 +8286,7 @@ eprisi,"enfeite, adorno",Celebrações,epri,objeto de enfeitar,"decoration, orna
 pemavulo,elástico,Objetos,pema,borracha + anel,"rubber band, elastic",Objects,"goma elástica, elástico",輪ゴム
 gamuvi,brindar,Celebrações,gamu,ação de brinde,"to toast, to make a toast",Celebrations,brindar,乾杯する
 liguvi,cumprimentar,Celebrações,ligu,saudação + ação,to greet,Celebrations,saludar,あいさつする
+oribopogi,cremação,Celebrações,oribo,morto + fogo,cremation,Celebrations,cremación,火葬
 pilo po sigo,água com gás,Refeições,,,sparkling water,Meals,agua con gas,炭酸水
 guta,beisebol,Esporte,,,baseball,Sport,béisbol,野球
 peligube,hóquei,Esporte,peli,gelo + esporte,hockey,Sport,hockey,ホッケー
@@ -8243,6 +8313,9 @@ bifevi,"fazer abdominal, abdominal",Esporte,bife,ação de barriga,"to do sit-up
 gebe pa uno,treinador particular,Esporte,,,personal trainer,Sport,entrenador personal,パーソナルトレーナー
 lezagube,ioga,Esporte,leza,espírito + esporte,yoga,Sport,yoga,ヨガ
 basisi,joelheira,Esporte,basi,objeto de joelho,knee pad,Sport,rodillera,ひざ当て
+bizibi,nadador,Esporte,bizi,nadar + pessoa,swimmer,Sport,nadador,水泳選手、泳ぐ人
+gipabi,boxeador,Esporte,gipa,boxe + pessoa,boxer,Sport,boxeador,ボクサー
+bovabi,corredor (pessoa),Esporte,bova,correr + pessoa,runner,Sport,corredor,ランナー、走者
 gipadi,ringue,Lugares de esporte,gipa,lugar de boxe,boxing ring,Sports venues,"ring, cuadrilátero",ボクシングのリング
 bovedi,"cama elástica, trampolim",Brinquedos,bove,lugar de pular,trampoline,Toys,"cama elástica, trampolín",トランポリン
 gigisu,chocalho,Instrumentos,gigi,pequeno objeto de percussão,"rattle, maraca",Instruments,"sonajero, maraca",がらがら、マラカス
@@ -8253,6 +8326,8 @@ agigu,afinado,"Contrários, sentidos",,,in tune,"Opposites, senses",afinado,調�
 ugiga,desafinado,"Contrários, sentidos",,,out of tune,"Opposites, senses",desafinado,音の外れた
 kulusi,"disco de vinil, vinil",Som e música,kulu,objeto de gravação,"vinyl record, record album",Sound and music,disco de vinilo,レコード（音楽の）
 bisegoma,balé,Lazer,bise,pé + dança,ballet,Leisure,ballet,バレエ
+tinegime,"passatempo, hobby",Lazer,tine,tempo + jogo,"hobby, pastime",Leisure,"pasatiempo, hobby",趣味
+olivotine,"lazer, tempo livre",Lazer,olivo,livre + tempo,"leisure, free time",Leisure,"ocio, tiempo libre",余暇、暇な時間
 dabegeru,"hino nacional, hino",Som e música,dabe,país + canção,"national anthem, anthem",Sound and music,"himno nacional, himno",国歌
 sevudi,"cavalete de pintura, cavalete",Artes visuais,sevu,lugar de pintura,easel,Visual arts,caballete,イーゼル
 ibiseki,autorretrato,Artes visuais,ibi,a si mesmo + desenho,self-portrait,Visual arts,autorretrato,自画像
@@ -8265,12 +8340,16 @@ povikuke,giz de cera,Escrita e estudo,povi,cera + caneta,crayon,Writing and stud
 prikokuke,lápis de cor,Escrita e estudo,priko,cor + caneta,colored pencil,Writing and study,lápiz de color,色鉛筆
 zarekuke,marca-texto,Escrita e estudo,zare,luz + caneta,highlighter,Writing and study,resaltador,蛍光ペン
 kopigido,"dobradura de papel, origami",Artes visuais,kopi,papel + boneco,origami,Visual arts,origami,折り紙
+sekikime,"design, projeto visual",Artes visuais,seki,desenho + ideia,design,Visual arts,diseño,デザイン
 sokusu,"trailer de filme, trailer",Imagem,soku,pequeno objeto de filme,"movie trailer, trailer",Image,tráiler de película,予告編
 prabubi,maquiador,Profissões,prabu,pessoa de maquiagem,makeup artist,Professions,maquillador,メイク係
 sakubu,figurante,Imagem,saku,pequeno pessoa de ator,extra (in a film),Image,"extra de cine, figurante",エキストラ
 nizu,transferidor,Geometria,,,protractor,Geometry,transportador (de ángulos),分度器
 sipevavo,compasso de desenho,Geometria,sipe,círculo + ferramenta,drawing compass,Geometry,compás de dibujo,コンパス（製図の）
 debakapo,mapa-múndi,Papéis,deba,mundo + mapa,world map,Papers,mapamundi,世界地図
+herikahe,diário,Papéis,heri,segredo + livro,diary,Papers,diario personal,日記
+kahexako,marcador de página,Papéis,kahe,livro + bandeira,bookmark,Papers,marcapáginas,しおり、ブックマーク
+nimokopi,"folheto, panfleto",Papéis,nimo,produto + papel,"brochure, leaflet",Papers,folleto,パンフレット、ちらし
 one deba,hemisfério,Lugar,,,hemisphere,Place,hemisferio,半球
 hasu,vírgula,Gramática,,,comma,Grammar,coma (el signo),コンマ、読点
 hasusa,ponto e vírgula,Gramática,hasu,vírgula + objeto grande,semicolon,Grammar,punto y coma,セミコロン
@@ -8292,17 +8371,25 @@ birokopi,certidão de nascimento,Documentos,biro,vida + papel,birth certificate,
 kohikopi,carteira de identidade,Documentos,kohi,nome + papel,"ID card, identity card",Documents,"cédula de identidad, documento de identidad",身分証明書
 berikopi,atestado médico,Documentos,beri,médico + papel,medical certificate,Documents,certificado médico,診断書
 dobikoni,"CEP, código postal",Documentos,dobi,cidade + código,"zip code, postal code",Documents,código postal,郵便番号
+kimekopi,patente,Documentos,kime,ideia + papel,patent,Documents,patente,特許
 homasi,algemas,Crime,homa,objeto de prisão,handcuffs,Crime,esposas (de policía),手錠
 vadename,frete,Pagamentos,vade,viagem + dinheiro,"shipping cost, freight",Payments,"flete, gastos de envío",送料
 duhasi,caixa eletrônico,Finanças,duha,objeto de banco,"ATM, cash machine",Finance,cajero automático,ATM（現金自動預け払い機）
 kopo pa nuya,cartão de débito,Pagamentos,,,debit card,Payments,tarjeta de débito,デビットカード
 nuyahi,extrato bancário,Finanças,nuya,conta de banco + talvez,bank statement,Finance,extracto bancario,取引明細書
 duhahi,depósito bancário,Finanças,duha,som de banco,"bank deposit, deposit",Finance,depósito bancario,預け入れ
+novabi,contribuinte,Finanças,nova,imposto + pessoa,taxpayer,Finance,contribuyente,納税者
+vemikopibi,acionista,Finanças,vemikopi,ação da bolsa + pessoa,shareholder,Finance,accionista,株主
 napihi,cheque,Pagamentos,napi,som de pagamento,"bank check, cheque",Payments,cheque,小切手
+gaxoname,"bônus, gratificação",Pagamentos,gaxo,prêmio + dinheiro,bonus,Payments,bonificación,ボーナス
+nameplirku,reembolsar,Pagamentos,name,dinheiro + devolver,to refund,Payments,reembolsar,払い戻す、返金する
 novakopi,nota fiscal,Comércio,nova,imposto + papel,sales receipt,Commerce,factura de venta,領収証
 aihibi,fiador,Comércio,aihi,pessoa de garantir,guarantor,Commerce,"fiador, garante",保証人
 aihihi,garantia (do produto),Comércio,aihi,som de garantir,"warranty, guarantee",Commerce,garantía,保証
 emobi,"mendigo, pedinte",Pessoas,,,beggar,People,mendigo,物乞い
+upifabito,pessoa desconhecida,Pessoas,upifa,desconhecido + pessoa,stranger,People,persona desconocida,見知らぬ人、他人
+dobisubi,aldeão,Pessoas,dobisu,vila + pessoa,villager,People,aldeano,村人
+labubi,órfão,Pessoas,labu,orfandade + pessoa,orphan,People,huérfano,孤児
 fiku pe name,amostra grátis,Comércio,,,free sample,Commerce,muestra gratis,試供品
 sasekoni,código de barras,Comércio,sase,linha + código,barcode,Commerce,código de barras,バーコード
 sikekoni,código QR,Mundo digital,sike,foto + código,QR code,Digital world,código QR,QRコード
@@ -8312,6 +8399,12 @@ ukribito,refém,Crime,ukri,pegar + pessoa,hostage,Crime,rehén,人質
 ukrihoxivi,sequestrar,Crime,ukri,pegar + crime + ação,to kidnap,Crime,secuestrar,誘拐する
 baku,quarentena,Medicina,,,quarantine,Medicine,cuarentena,隔離期間
 devimabo,passeata,Política,devi,rua + povo,protest march,Politics,"marcha de protesta, manifestación",デモ行進
+bamoplatri,"plebiscito, referendo",Política,bamo,lei + votar,referendum,Politics,"referéndum, plebiscito",国民投票
+mabopogi,"motim, tumulto",Política,mabo,povo + fogo,riot,Politics,"motín, disturbio",暴動
+olivokime,liberalismo,Política,olivo,livre + ideia,liberalism,Politics,liberalismo,自由主義
+tenikime,conservadorismo,Política,teni,passado + ideia,conservatism,Politics,conservadurismo,保守主義
+texakime,progressismo,Política,texa,futuro + ideia,progressivism,Politics,progresismo,進歩主義
+mobakime,"autoritarismo, fascismo",Política,moba,governante + ideia,"authoritarianism, fascism",Politics,"autoritarismo, fascismo",独裁主義、ファシズム
 omixovimo,"voluntariado, trabalho voluntário",Convivência,omixo,voluntário + trabalho,"volunteering, volunteer work",Living together,voluntariado,ボランティア活動
 dureviko,energia solar,Física,dure,sol + eletricidade,"solar energy, solar power",Physics,energía solar,太陽エネルギー
 tiloviko,energia eólica,Física,tilo,vento + eletricidade,"wind power, wind energy",Physics,energía eólica,風力
@@ -8348,6 +8441,7 @@ apebosi,miopia,Medicina,ape,perto de + olho,nearsightedness,Medicine,miopía,近
 biku,daltonismo,Medicina,,,color blindness,Medicine,daltonismo,色覚異常
 ve apebosi,míope,Como a pessoa está,,,nearsighted,How a person is,miope,近視の
 ve biku,daltônico,Como a pessoa está,,,colorblind,How a person is,daltónico,色覚異常の
+pe vibe,"nu, pelado",Como a pessoa está,,sem roupa,"naked, nude",How a person is,desnudo,裸の
 bayobeha,artrite,Doenças,bayo,osso + doença,arthritis,Diseases,artritis,関節炎
 bodabeha,gastrite,Doenças,boda,estômago + doença,gastritis,Diseases,gastritis,胃炎
 buvobeha,hepatite,Doenças,buvo,fígado + doença,hepatitis,Diseases,hepatitis,肝炎
@@ -8360,18 +8454,30 @@ protuboru,dengue,Doenças,protu,inseto + febre,dengue,Diseases,dengue,デング�
 duxoboru,malária,Doenças,duxo,lago + febre,malaria,Diseases,malaria,マラリア
 bosabeha,enxaqueca,Doenças,bosa,cabeça + doença,migraine,Diseases,"migraña, jaqueca",片頭痛
 beyesa,varizes,Doenças,beye,grande objeto de veia,varicose veins,Diseases,"várices, varices",静脈瘤
+ikabeha,amnésia,Doenças,ika,esquecer + doença,amnesia,Diseases,amnesia,記憶喪失
 pemabedu,dentadura,Cuidados médicos,pema,borracha + dente,dentures,Medical care,dentadura postiza,入れ歯
 bibebedu,"dente do siso, siso",Corpo,bibe,mente + dente,wisdom tooth,Body,muela del juicio,親知らず
+oribobesu,cadáver,Corpo,oribo,morto + corpo,"corpse, dead body",Body,cadáver,死体
+bumedoya,regaço,Corpo,bume,perna + mesa,lap,Body,regazo,ひざの上
 bedupaso,aparelho nos dentes,Cuidados médicos,bedu,dente + metal,"dental braces, braces",Medical care,"frenos dentales, brackets",歯の矯正器具
 besusi,prótese,Cuidados médicos,besu,objeto de corpo,prosthesis,Medical care,prótesis,人工装具
 boyibera,fisioterapia,Cuidados médicos,boyi,músculo + cura,"physical therapy, physiotherapy",Medical care,fisioterapia,理学療法
 valebera,acupuntura,Cuidados médicos,vale,agulha + cura,acupuncture,Medical care,acupuntura,はり治療
 birabi,"parteira, parteiro",Profissões,bira,pessoa de nascimento,midwife,Professions,"partera, matrona",助産師
 vodibi,marinheiro,Profissões,vodi,barco + pessoa,sailor,Professions,marinero,船乗り、水夫
+givavibi,inventor,Profissões,givavi,inventar + pessoa,inventor,Professions,inventor,発明家
+kahabi,romancista,Profissões,kaha,romance + pessoa,novelist,Professions,novelista,小説家
+kovubelu,dramaturgo,Profissões,kovu,teatro + pai,playwright,Professions,dramaturgo,劇作家
+kohahuko,porta-voz,Profissões,koha,notícia + voz,"spokesperson, spokesman",Professions,portavoz,広報担当者、代弁者
+namebi,operador de caixa,Profissões,name,dinheiro + pessoa,cashier,Professions,cajero,レジ係
 burebeha,efeito colateral,Medicina,bure,remédio + doença,side effect,Medicine,efecto secundario,副作用
 pilovoni,compressa,Cuidados médicos,pilo,água + tecido,compress,Medical care,compresa húmeda,湿布
+sepabure,antídoto,Cuidados médicos,sepa,veneno + remédio,antidote,Medical care,antídoto,解毒剤
+buresepa,overdose,Cuidados médicos,bure,remédio + veneno,overdose,Medical care,sobredosis,過剰摂取
+bekaplohilo,imunidade,Cuidados médicos,beka,vírus + defesa,immunity,Medical care,inmunidad,免疫
 beyati,menstruação,Medicina,beya,momento de sangue,"menstruation, menstrual period",Medicine,menstruación,月経、生理
 ita pa beyati,menopausa,Medicina,,,menopause,Medicine,menopausia,閉経
+bifeplitia,abortar,Medicina,bife,barriga + cancelar,to have an abortion,Medicine,abortar,中絶する
 beyasi,absorvente,Cuidado,beya,objeto de sangue,sanitary pad,Personal care,"toalla sanitaria, compresa higiénica",生理用ナプキン
 vehi pa liri,"camisinha, preservativo",Cuidado,,,condom,Personal care,"condón, preservativo",コンドーム
 buyepilosi,desodorante,Cuidado,buyepilo,objeto de suor,deodorant,Personal care,desodorante,デオドラント
@@ -8379,6 +8485,8 @@ durepovi,protetor solar,Cuidado,dure,sol + cera,sunscreen,Personal care,"protect
 boxuvaso,cortador de unha,Cuidado,boxu,dedo + faca,"nail clipper, nail clippers",Personal care,cortaúñas,爪切り
 bexivavo,pinça,Cuidado,bexi,cabelo + ferramenta,tweezers,Personal care,pinzas,ピンセット
 befivosu,barbeador elétrico,Cuidado,befi,rosto + máquina,"electric shaver, shaver",Personal care,"afeitadora eléctrica, afeitadora",電気かみそり
+bexivaso,corte de cabelo,Cuidado,bexi,cabelo + faca,haircut,Personal care,corte de pelo,散髪
+pilopuzedi,sauna,Cuidado,pilopuze,vapor + lugar,sauna,Personal care,sauna,サウナ
 ulila komu,pesadelo,Mente,,,nightmare,Mind,pesadilla,悪夢
 viseru pa prusu,colher de chá,Porções,,,teaspoon,Portions,cucharadita,小さじ、ティースプーン
 viseru pa proxa,colher de sopa,Porções,,,tablespoon,Portions,cucharada,大さじ、スープスプーン
@@ -8392,6 +8500,10 @@ uyika,ignorante,"Contrários, corpo e força",,,ignorant,"Opposites, body and st
 ve ave,"cauteloso, cuidadoso",Temperamento,,,"cautious, careful",Temperament,"cauteloso, cuidadoso",用心深い
 ve ego,"persistente, insistente",Temperamento,,,"persistent, insistent",Temperament,"persistente, insistente",粘り強い
 avixuhi,sarcasmo,Modo de dizer,avixu,som de afiado,sarcasm,Ways of saying,sarcasmo,皮肉、嫌味
+uhihavi,hesitar,Modo de dizer,uhiha,hesitante + ação,to hesitate,Ways of saying,"vacilar, titubear",ためらう
+agiyuvi,gabar-se,Modo de dizer,agiyu,orgulhoso + ação,"to boast, to brag",Ways of saying,"presumir, jactarse",自慢する
+promukuho,"bajulação, adulação",Modo de dizer,promu,açúcar + palavra,flattery,Ways of saying,"adulación, halago",お世辞
+promukuhovi,"bajular, adular",Modo de dizer,promukuho,bajulação + ação,to flatter,Ways of saying,"adular, halagar",お世辞を言う
 efofe,dilema,Palíndromos,,preferir e preterir,dilemma,Palindromes,dilema,板挟み
 olixovi,"abençoar, benzer",O sagrado,olixo,ação de bênção,to bless,The sacred,bendecir,祝福する
 oxilovi,amaldiçoar,O sagrado,oxilo,ação de maldição,to curse,The sacred,maldecir,呪う
@@ -8400,9 +8512,23 @@ herivi,chantagear,Crime,heri,ação de segredo,to blackmail,Crime,chantajear,ゆ
 prufovi,"chocar ovos, botar ovo",Animais,prufo,ação de ovo,"to lay eggs, to hatch eggs",Animals,"poner huevos, empollar huevos",卵を産む、卵を温める
 deyovi,"colidir, bater o carro",Viagem,deyo,ação de acidente,"to collide, to crash into",Travel,"chocar, colisionar",衝突する
 mobavubovi,coroar,Governo,moba,governante + chapéu + ação,to crown,Government,coronar,王冠を授ける
+mobamibe,monarquia,Governo,moba,rei + governo,monarchy,Government,monarquía,君主制
+mobabola,"dinastia, família real",Governo,moba,rei + família,"dynasty, royal family",Government,"dinastía, familia real",王朝、王家
+mobatine,reinado,Governo,moba,rei + tempo,reign,Government,reinado,治世
+dabekuse,tratado,Governo,dabe,país + contrato,treaty,Government,tratado,条約
+dabehate,sanção,Governo,dabe,país + pena,sanction,Government,sanción,制裁
+itiahuko,veto,Governo,itia,cancelar + voz,veto,Government,veto,拒否権
+mabonoki,censo,Governo,mabo,povo + número,census,Government,censo,国勢調査
 pemaxivovi,derrapar,Viagem,pema,borracha + roda + ação,to skid,Travel,"derrapar, patinar con el auto",スリップする
 vidoplirba,atropelar,Viagem,vido,carro + machucar,to run over,Travel,atropellar,車でひく
+birodobi,cidade natal,Viagem,biro,vida + cidade,hometown,Travel,ciudad natal,故郷、ふるさと
+odevade,passeio guiado,Viagem,ode,guiar + viagem,"tour, guided tour",Travel,visita guiada,ツアー
+gubevido,carro esportivo,Viagem,gube,esporte + carro,sports car,Travel,auto deportivo,スポーツカー
 gurivi,embaralhar,Jogos de mesa,guri,ação de baralho,to shuffle,Board games,barajar,カードを切る、シャッフルする
+nokigime,loteria,Jogos de mesa,noki,número + jogo,lottery,Board games,lotería,宝くじ
+namegime,jogo de azar,Jogos de mesa,name,dinheiro + jogo,gambling,Board games,juego de azar,賭け事、ギャンブル
+urihagime,blefe,Jogos de mesa,uriha,falso + jogo,bluff,Board games,farol (en el juego),はったり
+urihagimevi,blefar,Jogos de mesa,urihagime,blefe + ação,to bluff,Board games,farolear,はったりをかける
 potevi,enferrujar,Processo,pote,ação de ferrugem,to rust,Process,oxidarse,さびる
 balebifevi,engravidar,Reprodução,bale,mãe + barriga + ação,to get pregnant,Reproduction,"quedar embarazada, embarazarse",妊娠する
 balebiro,parto,Reprodução,bale,mãe + vida,childbirth,Reproduction,parto,出産
@@ -8412,15 +8538,32 @@ sepavi,envenenar,Crime,sepa,ação de veneno,to poison,Crime,envenenar,毒を盛
 pilopuzevi,evaporar,Processo,pilopuze,ação de vapor,to evaporate,Process,evaporarse,蒸発する
 bebivi,farejar,Animais,bebi,ação de nariz,to sniff,Animals,olfatear,くんくんかぐ
 lalavi,"flertar, paquerar",Laços,lala,namorado + ação,to flirt,Bonds,"coquetear, flirtear",口説く
+eduhivi,convidar,Laços,eduhi,convite + ação,to invite,Bonds,invitar,招く、招待する
+vulohike,pedido de casamento,Laços,vulo,anel + pergunta,marriage proposal,Bonds,propuesta de matrimonio,プロポーズ
+vulohikevi,pedir em casamento,Laços,vulohike,pedido de casamento + ação,to propose marriage,Bonds,proponer matrimonio,プロポーズする
 deyo pa vodisa,naufrágio,Desastres,,,shipwreck,Disasters,naufragio,難破
+piloplira,afogar-se,Desastres,pilo,água + morrer,to drown,Disasters,ahogarse,おぼれる
+pogiplisa,entrar em erupção,Desastres,pogi,fogo + sair,to erupt,Disasters,entrar en erupción,噴火する
 hixivi,suspeitar,Crime,hixi,ação de suspeito,to suspect,Crime,sospechar,疑いをかける
 mizuvi,torturar,Crime,mizu,ação de tormento,to torture,Crime,torturar,拷問する
+ibi iravi,"suicidar-se, suicídio",Crime,,matar a si mesmo,"suicide, to commit suicide",Crime,"suicidarse, suicidio",自殺する、自殺
+besuhoxi,estupro,Crime,besu,corpo + crime,rape,Crime,violación sexual,強姦
+besuhoxivi,estuprar,Crime,besuhoxi,estupro + ação,to rape,Crime,violar sexualmente,強姦する
 isusu,transbordar,Ações dos fluidos,,,to overflow,Actions of fluids,"desbordarse, rebosar",あふれる
 pretavi,zumbir,Animais,preta,ação de abelha,to buzz,Animals,zumbar,ぶんぶん鳴る
 otixovi,conquistar,Militar,otixo,ação de vitória,to conquer,Military,conquistar,征服する
+dufoplasi,invadir,Militar,dufo,fronteira + entrar,to invade,Military,invadir,侵略する、侵入する
+dufoplasibi,invasor,Militar,dufoplasi,invadir + pessoa,invader,Military,invasor,侵略者
+namevupe,mercenário,Militar,name,dinheiro + soldado,mercenary,Military,mercenario,傭兵
+maboplira,genocídio,Militar,mabo,povo + morrer,genocide,Military,genocidio,大量虐殺
 legevi,formar-se,Ensino,lege,ação de formatura,to graduate,Schooling,graduarse,卒業する
+dakohoxi,bullying,Ensino,dako,escola + crime,bullying,Schooling,acoso escolar,いじめ
+dakohoxivi,"fazer bullying, intimidar",Ensino,dakohoxi,bullying + ação,to bully,Schooling,"acosar, intimidar",いじめる
 pretivi,roer,Animais,preti,,to gnaw,Animals,roer,かじる
 gemiprado,peru (ave),Animais,gemi,festa + pássaro,turkey (bird),Animals,pavo,七面鳥
+prodadiso,habitat,Animais,proda,animal + casa,habitat,Animals,hábitat,生息地
+prazodiso,casinha de cachorro,Animais,prazo,cachorro + casa,"doghouse, kennel",Animals,caseta del perro,犬小屋
+bolaproda,animal de estimação,Animais,bola,família + animal,pet,Animals,mascota,ペット
 aixo,obedecer,Ação abstrata,,,to obey,Abstract action,obedecer,従う
 oxia,desobedecer,Ação abstrata,,,to disobey,Abstract action,desobedecer,逆らう、背く
 epivi,caber,Ação abstrata,epi,dentro + ação,to fit inside,Abstract action,caber,中に収まる
@@ -8664,6 +8807,11 @@ visesu,panela de pressão,Objetos,vise,panela fechada,pressure cooker,Objects,ol
 vakuso,espremedor,Aparelhos,vaku,aparelho de suco,juicer,Devices,exprimidor,ジューサー
 vikusi,plugue,Aparelhos,viku,objeto da tomada,electrical plug,Devices,clavija,差し込みプラグ
 epaveyu,controle remoto,Aparelhos,epa,longe de + chave,remote control,Devices,"control remoto, mando a distancia",リモコン
+kehuvosu,máquina de escrever,Aparelhos,kehu,letra + máquina,typewriter,Devices,máquina de escribir,タイプライター
+kanekapo,"mapa digital, GPS",Aparelhos,kane,computador + mapa,"digital map, GPS",Devices,"mapa digital, GPS",デジタル地図、GPS
+vakebosi,radar,Aparelhos,vake,rádio + olho,radar,Devices,radar,レーダー
+zarexeva,laser,Aparelhos,zare,luz + flecha,laser,Devices,láser,レーザー
+depivosu,máquina de vendas,Aparelhos,depi,loja + máquina,vending machine,Devices,máquina expendedora,自動販売機
 pivasi,fita adesiva,Objetos,piva,cola + coisa,"adhesive tape, sticky tape",Objects,cinta adhesiva,粘着テープ
 pefesi,pá de lixo,Casa,pefe,objeto da vassoura,dustpan,House,recogedor,ちりとり
 vulu,porta-moedas,Objetos,,,coin purse,Objects,monedero,小銭入れ
@@ -8672,7 +8820,10 @@ hemu,escravo,Poder,,,slave,Power,esclavo,奴隷
 beha,doença,Saúde,,,"disease, illness",Health,enfermedad,病気
 dipo,muro,Casa,,,outer wall,House,muro,塀
 gido,boneco,Brinquedos,,,toy figure,Toys,muñeco,フィギュア
+tudobito,boneco de neve,Brinquedos,tudo,neve + pessoa,snowman,Toys,muñeco de nieve,雪だるま
 dame,sala,Casa,,,lounge,House,sala,ラウンジ
+disovimo,"serviço de casa, tarefa doméstica",Casa,diso,casa + trabalho,"housework, chore",House,"tarea doméstica, quehacer",家事
+presidame,sala de jantar,Casa,presi,comida + sala,dining room,House,comedor,食堂、ダイニング
 sipe,círculo,Medida,,,circle,Measure,círculo,円
 sube,borda,Medida,,,rim,Measure,reborde,へり
 tra Yoniko,modo jônico,Harmonia,,,Ionian mode,Harmony,modo jónico,イオニア旋法

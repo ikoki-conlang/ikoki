@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/11-h-domain.md) · [Português](../../pt/ontological-system/11-h-domain.md) · [Español](../../es/ontological-system/11-h-domain.md) · 日本語*
 
-_バージョン0.080a_
+_バージョン0.081a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 
@@ -121,7 +121,7 @@ _バージョン0.080a_
 | **O** |  | *hore* 正確さ |  | *horo* うっかりミス |  |
 | **U** | *hura* 啓示、暴露 |  | *huri* 事例、件 |  | *huru* 詐欺、不正 |
 
-**もっと長い単語：** *heresu* 手がかり、*heribi* 密航者、*heribosi* スパイ、*heribuso* トリック、仕掛け、*heribusobi* 手品師、*heribusovi* からかう、いたずらする、*herihuko* ささやき、*herikime* なぞなぞ、難問、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*herikuho* パスワード、*heriname* わいろ、*herinamevi* わいろを渡す、*heriprazo* きつね、*heripreti* イタチ、フェレット、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herivibe* 変装、見せかけ、*herobi* うわさ好きな人、*hirasi* 根拠、*hiruvi* 見積もる、*hurusu* 思い違い、*huruvi* だます。
+**もっと長い単語：** *heresu* 手がかり、*heribi* 密航者、*heribosi* スパイ、*heribuso* トリック、仕掛け、*heribusobi* 手品師、*heribusovi* からかう、いたずらする、*herihuko* ささやき、*herikahe* 日記、*herikime* なぞなぞ、難問、*herikiyo* 調査、*herikiyobi* 探偵、捜査官、*herikuho* パスワード、*heriname* わいろ、*herinamevi* わいろを渡す、*heriprazo* きつね、*heripreti* イタチ、フェレット、*herisi* 隠れた、*herivi* ゆする、脅迫する、*herivibe* 変装、見せかけ、*herobi* うわさ好きな人、*hirasi* 根拠、*hiruvi* 見積もる、*hurusu* 思い違い、*huruvi* だます。
 
 ## H-S：文法
 
