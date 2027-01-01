@@ -4,7 +4,7 @@
 
 [Voltar ao índice](../../README.md)
 
-Comece aqui. Estas 300 palavras formam cerca de três quartos de todo o ikoki escrito nos textos deste projeto, então são as que vale a pena saber primeiro. As [dez lições](../lessons/README.md) usam só elas.
+Comece aqui. Estas 300 palavras formam cerca de três quartos de todo o ikoki escrito nos textos deste projeto, então são as que vale a pena saber primeiro. As [lições](../lessons/README.md) ensinam todas.
 
 A lista é um ponto de partida, não uma promessa. O Ikoki é novo, e uma palavra ainda pode ser ajustada quando há um bom motivo.
 

@@ -4,7 +4,7 @@
 
 [Back to the index](../../INDEX.md)
 
-Start here. These 300 words make up about three quarters of all the ikoki written in this project's texts, so they are the ones worth knowing first. The [ten lessons](../lessons/README.md) use only them.
+Start here. These 300 words make up about three quarters of all the ikoki written in this project's texts, so they are the ones worth knowing first. The [lessons](../lessons/README.md) teach all of them.
 
 The list is a starting point, not a promise. Ikoki is young, and a word can still be adjusted when there is a good reason.
 

@@ -93,4 +93,4 @@ ikokiで言ってから、答えを開いてください。
 
 </details>
 
-[← レッスン9](09-because-but-if.md) · これで終わりです！ 次は[はじめての文](../basic/first-sentences.md)と[文法](../../docs/06-grammar-system.md)へ。
+[← レッスン9](09-because-but-if.md) · [レッスン11 →](11-also-and-instead.md) · 基礎はこれで終わりです！ [はじめての文](../basic/first-sentences.md)と[文法](../../docs/06-grammar-system.md)も読んでみましょう。

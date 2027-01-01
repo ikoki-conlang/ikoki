@@ -93,4 +93,4 @@ Say it in ikoki, then open the answers.
 
 </details>
 
-[← Lesson 9](09-because-but-if.md) · You finished! Next: [first sentences](../basic/first-sentences.md) and the [grammar](../../docs/06-grammar-system.md).
+[← Lesson 9](09-because-but-if.md) · [Lesson 11 →](11-also-and-instead.md) · You finished the basic level! You can also read the [first sentences](../basic/first-sentences.md) and the [grammar](../../docs/06-grammar-system.md).

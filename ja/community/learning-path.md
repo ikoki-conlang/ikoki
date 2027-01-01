@@ -2,9 +2,9 @@
 
 *[English](../../community/learning-path.md) · [Português](../../pt/community/learning-path.md) · [Español](../../es/community/learning-path.md) · 日本語*
 
-_バージョン0.077a_
+_バージョン0.078a_
 
-初めての人は、まず[十のレッスン](../study-and-examples/lessons/README.md)をどうぞ。それから、この六つのステップを順番に進めてください。自分のペースでかまいません。どのステップの終わりにも、自分で確かめられることがあります。
+初めての人は、まず[二十のレッスン](../study-and-examples/lessons/README.md)をどうぞ。それから、この六つのステップを順番に進めてください。自分のペースでかまいません。どのステップの終わりにも、自分で確かめられることがあります。
 
 ## 初級
 

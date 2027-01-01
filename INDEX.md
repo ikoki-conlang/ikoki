@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.077a_
+_Version 0.078a_
 
 ## Where to go
 
@@ -11,8 +11,8 @@ _Version 0.077a_
 | know what this is | [README](README.md) |
 | start learning | [Welcome](community/welcome.md), then the [learning path](community/learning-path.md) |
 | learn how to say the sounds | [Phonology](docs/02-phonology.md) |
-| take a course from zero | [Ten lessons](study-and-examples/lessons/README.md) |
-| study on paper | [Basic workbook (PDF)](workbooks/ikoki-basic-workbook-en.pdf) |
+| take a course from zero | [Twenty lessons](study-and-examples/lessons/README.md) |
+| study on paper | [Basic workbook (PDF)](workbooks/ikoki-basic-workbook-en.pdf), [Intermediate workbook (PDF)](workbooks/ikoki-intermediate-workbook-en.pdf) |
 | talk about anime, games and RPG | [The geek pack](study-and-examples/basic/geek-pack.md) |
 | learn the first words | [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md) |
 | read the grammar | [Grammar system](docs/06-grammar-system.md) |
@@ -65,7 +65,7 @@ _Version 0.077a_
 
 ## Study and examples
 
-- **Basic**: [Ten lessons](study-and-examples/lessons/README.md), [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md), [Basic vocabulary](study-and-examples/basic/basic-vocabulary.md), [First sentences](study-and-examples/basic/first-sentences.md), [Simple dialogues](study-and-examples/basic/simple-dialogues.md), [Time and flow](study-and-examples/basic/time-and-flow.md)
+- **Basic**: [Twenty lessons](study-and-examples/lessons/README.md), [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md), [Basic vocabulary](study-and-examples/basic/basic-vocabulary.md), [First sentences](study-and-examples/basic/first-sentences.md), [Simple dialogues](study-and-examples/basic/simple-dialogues.md), [Time and flow](study-and-examples/basic/time-and-flow.md)
 - **Intermediate**: [Conversations](study-and-examples/intermediary/conversations.md), [Mirror practice](study-and-examples/intermediary/vcv-practice.md), [Word construction](study-and-examples/intermediary/word-construction.md)
 - **Advanced**: [Complex composition](study-and-examples/advanced/complex-composition.md), [Technical texts](study-and-examples/advanced/technical-texts.md), [Using the axes of space](study-and-examples/advanced/vector-usage.md)
 - **Exercises**: [Grammar drills](study-and-examples/Exercises/grammar-drills.md), [Translation exercises](study-and-examples/Exercises/translation-exercises.md), [Vocabulary practice](study-and-examples/Exercises/vocabulary-practice.md)

@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · [Português](../../pt/news/roadmap.md) · Español · [日本語](../../ja/news/roadmap.md)*
 
-_Versión 0.077a_
+_Versión 0.078a_
 
 Esto es una dirección, no una promesa de fechas.
 
@@ -15,7 +15,7 @@ Esto es una dirección, no una promesa de fechas.
 - Un traductor de inglés, portugués, español, japonés e Ikoki que funciona sin internet, con tarjetas de estudio y siete juegos.
 - La reforma completa del vocabulario: 309 ladrillos, las palabras cortas que forman las otras, y las compuestas que nacen de ellos.
 - Una escritura propia, con cifras, puntuación y fuente, dentro del traductor.
-- El [cuaderno básico](../../workbooks/ikoki-cuaderno-basico-es.pdf), para imprimir, en las cuatro lenguas.
+- Los cuadernos [básico](../../workbooks/ikoki-cuaderno-basico-es.pdf) e [intermedio](../../workbooks/ikoki-cuaderno-intermedio-es.pdf), para imprimir, en las cuatro lenguas.
 - El japonés: el diccionario, el traductor con sus juegos, los documentos, las reglas completas, las diez lecciones y una [página para practicar](https://ikoki-conlang.github.io/ikoki/ja/).
 
 ## En curso
@@ -26,7 +26,7 @@ Esto es una dirección, no una promesa de fechas.
 
 ## Después
 
-- Los cuadernos intermedio y avanzado, para imprimir.
+- El cuaderno avanzado, para imprimir.
 - La aplicación de Android en Google Play, gratis.
 - Revisiones del español y del japonés por hablantes nativos.
 - Una voz propia. Por ahora el traductor no lee en voz alta.

@@ -4,6 +4,13 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.078a (dezembro de 2026)
+
+- **Dez [lições](../study-and-examples/lessons/README.md) novas**, da 11 à 20: contar uma história, montar palavras, frases dentro de frases, imaginar, saúde, caminhos, comparar, sentimentos e a história da fada e do monstro. Com elas, as lições ensinam todas as 300 palavras básicas.
+- **A [apostila intermediária](../../workbooks/ikoki-apostila-intermediaria-pt.pdf)**, um PDF para imprimir, com as dez lições, exercícios, revisões e respostas. Ela existe nas quatro línguas.
+- **Tradutor, do ikoki:** agora ele entende *ete* antes de uma ação (enquanto come), a cena no passado entre *To.* e *Ti.*, *eti dro* (eu teria vindo), *li hu* (senão), *ubu* (uns aos outros), os caminhos e frases como *a casa onde eu nasci está perto do mar*.
+- **Tradutor, japonês:** as falas entre travessões, os verbos em *-reru* e *-seru* (alguém escondeu meu livro, a mãe faz as crianças descansarem), *tara … noni*, as durações e os caminhos ficaram bem melhores nos dois sentidos.
+
 ## 0.077a (dezembro de 2026)
 
 - **A [apostila básica](../../workbooks/ikoki-apostila-basica-pt.pdf)**, um PDF para imprimir: dez lições, os sons, exercícios para fazer à mão, duas revisões, respostas, uma página para treinar a escrita e as 300 palavras nos dois sentidos. Ela existe nas quatro línguas.

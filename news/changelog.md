@@ -4,6 +4,13 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.078a (December 2026)
+
+- **Ten new [lessons](../study-and-examples/lessons/README.md)**, from 11 to 20: telling a story, building words, sentences inside sentences, imagining, health, directions, comparing, feelings, and the story of the fairy and the monster. With them, the lessons teach all of the 300 basic words.
+- **The [intermediate workbook](../workbooks/ikoki-intermediate-workbook-en.pdf)**, a PDF to print, with the ten lessons, exercises, reviews and answers. It exists in the four languages.
+- **Translator, from ikoki:** it now understands *ete* before an action (while he eats), a past scene between *To.* and *Ti.*, *eti dro* (I would have come), *li hu* (otherwise), *ubu* (each other), directions, and sentences such as *the house where I was born is near the sea*.
+- **Translator, Japanese:** quoted speech, *-seru* and *-reru* verbs (someone hid my book, the mother makes the children rest), *tara … noni*, time spans and directions are much better in both directions.
+
 ## 0.077a (December 2026)
 
 - **The [basic workbook](../workbooks/ikoki-basic-workbook-en.pdf)**, a PDF to print: ten lessons, the sounds, exercises to do by hand, two reviews, answers, a page to practice the script and the 300 words in both directions. It exists in the four languages.

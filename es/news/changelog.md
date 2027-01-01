@@ -4,6 +4,14 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.078a (diciembre de 2026)
+
+- **Diez [lecciones](../study-and-examples/lessons/README.md) nuevas**, de la 11 a la 20: contar una historia, armar palabras, frases dentro de frases, imaginar, salud, caminos, comparar, sentimientos y la historia del hada y el monstruo. Con ellas, las lecciones enseñan todas las 300 palabras básicas.
+- **El [cuaderno intermedio](../../workbooks/ikoki-cuaderno-intermedio-es.pdf)**, un PDF para imprimir, con las diez lecciones, ejercicios, repasos y respuestas. Existe en las cuatro lenguas.
+- **Traductor, desde el ikoki:** ahora entiende *ete* antes de una acción (mientras come), la escena en pasado entre *To.* y *Ti.*, *eti dro* (yo habría venido), *li hu* (si no), *ubu* (unos a otros), los caminos y frases como *la casa donde nací está cerca del mar*.
+- **Traductor, japonés:** los diálogos, los verbos en *-reru* y *-seru* (alguien escondió mi libro, la madre hace descansar a los niños), *tara … noni*, las duraciones y los caminos mejoraron mucho en los dos sentidos.
+- **Los cuadernos en español** avisan que ningún hablante nativo los ha revisado todavía.
+
 ## 0.077a (diciembre de 2026)
 
 - **El [cuaderno básico](../../workbooks/ikoki-cuaderno-basico-es.pdf)**, un PDF para imprimir: diez lecciones, los sonidos, ejercicios para hacer a mano, dos repasos, respuestas, una página para practicar la escritura y las 300 palabras en los dos sentidos. Existe en las cuatro lenguas.
