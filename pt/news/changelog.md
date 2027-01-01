@@ -4,6 +4,14 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.083a (janeiro de 2027)
+
+**A aba Estudar agora começa pelo alfabeto.** Nove lições curtas vêm antes das primeiras palavras: vogais, consoantes em pares, sílabas, sílabas no espelho e números. Você pode pular essa parte e ir direto para as palavras.
+
+- **Estudar:** cada lição mostra primeiro um quadro. Depois você escolhe a resposta certa entre quatro, do sinal para a letra e da letra para o sinal. O que você erra volta mais cedo.
+- **Jogos:** o jogo Escrita tem uma quinta etapa, com números. Nos outros jogos, menos na Palavra do dia, você pode escolher "Só números".
+- **Corrigido:** as opções erradas do jogo Escrita agora usam os pares atuais, e a página Escrita mostra a versão certa.
+
 ## 0.082a (janeiro de 2027)
 
 **A escrita agora é a versão 1.5, com uma regra só para aprender os pares.** Cada par de consoantes é um desenho girado, e fica em pé a que vem primeiro no alfabeto: B, D, G, F, S, X, M e L. P, T, V, Z, Y, N e R ficam deitadas, e o K é a cruz inclinada.

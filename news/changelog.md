@@ -4,6 +4,14 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.083a (January 2027)
+
+**The Study tab now starts with the alphabet.** Nine short lessons come before the first words: vowels, consonants in pairs, syllables, mirror syllables and numbers. You can skip them and go straight to the words.
+
+- **Study:** each lesson shows a chart first. Then you pick the right answer among four, from sign to letter and from letter to sign. What you miss comes back sooner.
+- **Games:** the Script game has a fifth stage, with numbers. In the other games, except Word of the day, you can choose "Only numbers".
+- **Fixed:** the wrong options in the Script game now use the current pairs, and the Script page shows the right version.
+
 ## 0.082a (January 2027)
 
 **The script is now version 1.5, with one rule to learn the pairs.** Each pair of consonants is one shape turned, and the one that comes first in the alphabet stands up: B, D, G, F, S, X, M and L. P, T, V, Z, Y, N and R lie down, and K is the slanted cross.

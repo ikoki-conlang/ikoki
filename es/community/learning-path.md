@@ -2,7 +2,7 @@
 
 *[English](../../community/learning-path.md) · [Português](../../pt/community/learning-path.md) · Español · [日本語](../../ja/community/learning-path.md)*
 
-_Versión 0.082a_
+_Versión 0.083a_
 
 ¿Acabas de llegar? Haz primero las [treinta lecciones](../study-and-examples/lessons/README.md). Después vuelve a estos seis pasos, en orden. Ve a tu ritmo: cada paso termina con algo que tú mismo puedes comprobar.
 
@@ -50,6 +50,7 @@ Lee los [textos de ejemplo](literature/example-texts.md) y la [Declaración Univ
 
 ## Consejos de estudio
 
+- ¿Quieres leer la escritura? La pestaña **Estudiar** empieza por el alfabeto, en parejas, y sigue con las sílabas y los números. Puedes saltarte esa parte e ir directo a las palabras.
 - Aprende filas, no palabras sueltas. Cinco palabras en orden son más fáciles que cinco solas.
 - Aprende lo contrario junto con la palabra. No cuesta nada.
 - Di las palabras en voz alta. La última vocal es la que la gente se come, y es la que mide.

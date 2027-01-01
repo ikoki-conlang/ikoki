@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/community/learning-path.md) · [Español](../es/community/learning-path.md) · [日本語](../ja/community/learning-path.md)*
 
-_Version 0.082a_
+_Version 0.083a_
 
 New here? Take the [thirty lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
 
@@ -50,6 +50,7 @@ Read the [example texts](literature/example-texts.md) and the [Universal Declara
 
 ## Study tips
 
+- Want to read the script? The **Study** tab starts with the alphabet, in pairs, and then goes through syllables and numbers. You can skip it and go straight to the words.
 - Learn rows, not single words. Five words in order are easier than five alone.
 - Learn an opposite together with its word. It costs nothing.
 - Say the words aloud. The last vowel is the one people drop, and it is the one that measures.

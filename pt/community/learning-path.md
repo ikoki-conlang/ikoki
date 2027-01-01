@@ -2,7 +2,7 @@
 
 *[English](../../community/learning-path.md) · Português · [Español](../../es/community/learning-path.md) · [日本語](../../ja/community/learning-path.md)*
 
-_Versão 0.082a_
+_Versão 0.083a_
 
 Chegou agora? Faça primeiro as [trinta lições](../study-and-examples/lessons/README.md). Depois volte para estes seis passos, em ordem. Vá no seu ritmo: cada passo termina com algo que você mesmo pode conferir.
 
@@ -50,6 +50,7 @@ Leia os [textos de exemplo](literature/example-texts.md) e a [Declaração Unive
 
 ## Dicas de estudo
 
+- Quer ler a escrita? A aba **Estudar** começa pelo alfabeto, em pares, e segue para as sílabas e os números. Você pode pular essa parte e ir direto para as palavras.
 - Aprenda fileiras, não palavras soltas. Cinco palavras em ordem são mais fáceis do que cinco sozinhas.
 - Aprenda o contrário junto com a palavra. Sai de graça.
 - Diga as palavras em voz alta. A última vogal é a que as pessoas engolem, e é ela que mede.

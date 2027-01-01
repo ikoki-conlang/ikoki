@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versión 0.082a_
+_Versión 0.083a_
 
 Estas son las palabras más comunes de la lengua: una consonante o grupo, y una vocal. Cada familia es una escala de A a U. Para las frases, mira [el sistema gramatical](06-grammar-system.md).
 

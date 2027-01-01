@@ -4,6 +4,14 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.083a (enero de 2027)
+
+**La pestaña Estudiar ahora empieza por el alfabeto.** Nueve lecciones cortas van antes de las primeras palabras: vocales, consonantes en parejas, sílabas, sílabas en el espejo y números. Puedes saltarte esa parte e ir directo a las palabras.
+
+- **Estudiar:** cada lección muestra primero un cuadro. Después eliges la respuesta correcta entre cuatro, del signo a la letra y de la letra al signo. Lo que fallas vuelve antes.
+- **Juegos:** el juego Escritura tiene una quinta etapa, con números. En los demás juegos, menos en la Palabra del día, puedes elegir "Solo números".
+- **Corregido:** las opciones incorrectas del juego Escritura ahora usan las parejas actuales, y la página Escritura muestra la versión correcta.
+
 ## 0.082a (enero de 2027)
 
 **La escritura es ahora la versión 1.5, con una sola regla para aprender las parejas.** Cada pareja de consonantes es un dibujo girado, y está de pie la que viene primero en el alfabeto: B, D, G, F, S, X, M y L. P, T, V, Z, Y, N y R están acostadas, y la K es la cruz inclinada.
