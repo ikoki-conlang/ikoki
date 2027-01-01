@@ -93,4 +93,4 @@ ikokiで言ってから、答えを開いてください。
 
 </details>
 
-[← レッスン19](19-feelings.md) · 中級はこれで終わりです！ 次は[会話](../intermediary/conversations.md)と[文法](../../docs/06-grammar-system.md)。
+[← レッスン19](19-feelings.md) · [レッスン21 →](21-everything-changes.md) · 中級はこれで終わりです！

@@ -93,4 +93,4 @@ Say it in ikoki, then open the answers.
 
 </details>
 
-[← Lesson 19](19-feelings.md) · You finished the intermediate level! Next: the [conversations](../intermediary/conversations.md) and the [grammar](../../docs/06-grammar-system.md).
+[← Lesson 19](19-feelings.md) · [Lesson 21 →](21-everything-changes.md) · You finished the intermediate level!

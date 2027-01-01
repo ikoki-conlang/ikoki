@@ -4,6 +4,13 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.079a (enero de 2027)
+
+- **Diez [lecciones](../study-and-examples/lessons/README.md) nuevas**, de la 21 a la 30: cambios, opinión, debate, noticias, cartas formales, chistes, palabras que se leen igual de los dos lados, crear palabras, un poema y la leyenda del espejo. El curso está completo: treinta lecciones y más de 640 palabras.
+- **El [cuaderno avanzado](../../workbooks/ikoki-cuaderno-avanzado-es.pdf)**, un PDF para imprimir, con las diez lecciones, ejercicios, repasos y respuestas. Existe en las cuatro lenguas.
+- **Traductor, desde el ikoki:** *pra, pre, pro* (a punto de, empezando a, terminando de), *ga* y *gu* (volverse, dejar de ser), *bato* y *bata* como señor y señora, *uto*, *olo*, *eli* e *ihe* al comienzo de la frase, y las palabras de reacción, como *ui* y *uhu*.
+- **Programas:** versiones nuevas para Windows y Android, con todas las correcciones desde la 0.076a.
+
 ## 0.078a (diciembre de 2026)
 
 - **Diez [lecciones](../study-and-examples/lessons/README.md) nuevas**, de la 11 a la 20: contar una historia, armar palabras, frases dentro de frases, imaginar, salud, caminos, comparar, sentimientos y la historia del hada y el monstruo. Con ellas, las lecciones enseñan todas las 300 palabras básicas.

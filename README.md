@@ -6,13 +6,13 @@ A constructed language made to be learned by deduction: once you know a few word
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-en.svg" alt="Open the translator online" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.exe"><img src="logo/btn-windows-en.svg" alt="Download for Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.apk"><img src="logo/btn-android-en.svg" alt="Download for Android" height="46"></a>
 </p>
 
-Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
+Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
 
-**Version 0.078a** (downloads: 0.076a) · 8,683 dictionary entries · public domain
+**Version 0.079a** · 8,683 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -59,9 +59,10 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [dicionario/](dicionario/): the dictionary [by subject](dicionario/BY-SUBJECT.md), as [CSV](dicionario/dicionario.csv) and as [JSON](dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese.
 - [community/](community/): a [welcome](community/welcome.md), [common questions](community/FAQ.md), a [learning path](community/learning-path.md), [sentences and conversations](community/literature/example-texts.md), the [Universal Declaration](community/universal-declaration.md) and the [manifesto](community/literature/manifesto.md).
 - [news/](news/): the [changelog](news/changelog.md) and the [roadmap](news/roadmap.md).
-- [Twenty lessons](study-and-examples/lessons/README.md): a course from zero.
+- [Thirty lessons](study-and-examples/lessons/README.md): a course from zero.
 - [Basic workbook (PDF)](workbooks/ikoki-basic-workbook-en.pdf): 60 pages to print, with exercises and answers.
 - [Intermediate workbook (PDF)](workbooks/ikoki-intermediate-workbook-en.pdf): 65 pages, for after the basic one.
+- [Advanced workbook (PDF)](workbooks/ikoki-advanced-workbook-en.pdf): 70 pages, for after the intermediate one.
 - [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
 - [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English, Portuguese, Spanish and Japanese. [Use it online](https://ikoki-conlang.github.io/ikoki/tradutor/), or download [index.html](tradutor/index.html) and open it in a browser without the internet.
 - [RULES.md](RULES.md): the full rules and every word family. Also in [Portuguese](REGRAS.md), [Spanish](es/REGLAS.md) and [Japanese](ja/KISOKU.md).

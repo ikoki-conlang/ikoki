@@ -2,7 +2,7 @@
 
 *[English](../INDEX.md) · Português · [Español](../es/README.md) · [日本語](../ja/README.md)*
 
-_Versão 0.078a_
+_Versão 0.079a_
 
 ## Por onde ir
 
@@ -11,8 +11,8 @@ _Versão 0.078a_
 | saber o que é isto | [Apresentação](../README.pt.md) |
 | começar a aprender | [Boas-vindas](community/welcome.md) e depois o [caminho de estudo](community/learning-path.md) |
 | aprender a dizer os sons | [Fonologia](docs/02-phonology.md) |
-| fazer um curso do zero | [Vinte lições](study-and-examples/lessons/README.md) |
-| estudar no papel | [Apostila básica (PDF)](../workbooks/ikoki-apostila-basica-pt.pdf), [Apostila intermediária (PDF)](../workbooks/ikoki-apostila-intermediaria-pt.pdf) |
+| fazer um curso do zero | [Trinta lições](study-and-examples/lessons/README.md) |
+| estudar no papel | [Apostila básica (PDF)](../workbooks/ikoki-apostila-basica-pt.pdf), [Apostila intermediária (PDF)](../workbooks/ikoki-apostila-intermediaria-pt.pdf), [Apostila avançada (PDF)](../workbooks/ikoki-apostila-avancada-pt.pdf) |
 | falar de anime, jogos e RPG | [O pacote geek](study-and-examples/basic/geek-pack.md) |
 | aprender as primeiras palavras | [Ikoki básico, 300 palavras](study-and-examples/basic/basic-ikoki.md) |
 | ler a gramática | [Sistema gramatical](docs/06-grammar-system.md) |
@@ -62,7 +62,7 @@ _Versão 0.078a_
 
 ## Estudo e exemplos
 
-- **Básico**: [Vinte lições](study-and-examples/lessons/README.md), [Ikoki básico, 300 palavras](study-and-examples/basic/basic-ikoki.md), [Vocabulário básico](study-and-examples/basic/basic-vocabulary.md), [Primeiras frases](study-and-examples/basic/first-sentences.md), [Diálogos simples](study-and-examples/basic/simple-dialogues.md), [Tempo e andamento](study-and-examples/basic/time-and-flow.md)
+- **Básico**: [Trinta lições](study-and-examples/lessons/README.md), [Ikoki básico, 300 palavras](study-and-examples/basic/basic-ikoki.md), [Vocabulário básico](study-and-examples/basic/basic-vocabulary.md), [Primeiras frases](study-and-examples/basic/first-sentences.md), [Diálogos simples](study-and-examples/basic/simple-dialogues.md), [Tempo e andamento](study-and-examples/basic/time-and-flow.md)
 - **Intermediário**: [Conversas](study-and-examples/intermediary/conversations.md), [Prática do espelho](study-and-examples/intermediary/vcv-practice.md), [Construção de palavras](study-and-examples/intermediary/word-construction.md)
 - **Avançado**: [Composição complexa](study-and-examples/advanced/complex-composition.md), [Textos técnicos](study-and-examples/advanced/technical-texts.md), [Usar os eixos do espaço](study-and-examples/advanced/vector-usage.md)
 - **Exercícios**: [Treino de gramática](study-and-examples/Exercises/grammar-drills.md), [Exercícios de tradução](study-and-examples/Exercises/translation-exercises.md), [Prática de vocabulário](study-and-examples/Exercises/vocabulary-practice.md)

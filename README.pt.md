@@ -6,13 +6,13 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-pt.svg" alt="Abrir o tradutor na internet" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.exe"><img src="logo/btn-windows-pt.svg" alt="Baixar para Windows" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.apk"><img src="logo/btn-android-pt.svg" alt="Baixar para Android" height="46"></a>
 </p>
 
-Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
+Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
-**Versão 0.078a** (programas para baixar: 0.076a) · 8.683 entradas no dicionário · domínio público
+**Versão 0.079a** · 8.683 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 
@@ -59,9 +59,10 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 - [dicionario/](dicionario/): o dicionário [por assunto](dicionario/POR-ASSUNTO.md), em [CSV](dicionario/dicionario.csv) e em [JSON](dicionario/dicionario.json), com sentidos em português, inglês, espanhol e japonês.
 - [community/](pt/community/): as [boas-vindas](pt/community/welcome.md), as [perguntas frequentes](pt/community/FAQ.md), um [caminho de estudo](pt/community/learning-path.md), [frases e conversas](pt/community/literature/example-texts.md), a [Declaração Universal](pt/community/universal-declaration.md) e o [manifesto](pt/community/literature/manifesto.md).
 - [news/](pt/news/): o [histórico de mudanças](pt/news/changelog.md) e o [que vem pela frente](pt/news/roadmap.md).
-- [Vinte lições](pt/study-and-examples/lessons/README.md): um curso do zero.
+- [Trinta lições](pt/study-and-examples/lessons/README.md): um curso do zero.
 - [Apostila básica (PDF)](workbooks/ikoki-apostila-basica-pt.pdf): 60 páginas para imprimir, com exercícios e respostas.
 - [Apostila intermediária (PDF)](workbooks/ikoki-apostila-intermediaria-pt.pdf): 65 páginas, para depois da básica.
+- [Apostila avançada (PDF)](workbooks/ikoki-apostila-avancada-pt.pdf): 69 páginas, para depois da intermediária.
 - [O pacote geek](pt/study-and-examples/basic/geek-pack.md): palavras para anime, jogos e RPG.
 - [tradutor/](tradutor/): o tradutor, com dicionário, cartões de estudo e jogos, em português, inglês, espanhol e japonês. [Use pela internet](https://ikoki-conlang.github.io/ikoki/tradutor/), ou baixe [index.html](tradutor/index.html) e abra no navegador, sem internet.
 - [REGRAS.md](REGRAS.md): as regras completas e todas as famílias de palavras. Também em [inglês](RULES.md), [espanhol](es/REGLAS.md) e [japonês](ja/KISOKU.md).

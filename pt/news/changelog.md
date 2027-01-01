@@ -4,6 +4,13 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.079a (janeiro de 2027)
+
+- **Dez [lições](../study-and-examples/lessons/README.md) novas**, da 21 à 30: mudanças, opinião, debate, notícias, cartas formais, piadas, palavras que se leem igual dos dois lados, criar palavras, um poema e a lenda do espelho. O curso está completo: trinta lições e mais de 640 palavras.
+- **A [apostila avançada](../../workbooks/ikoki-apostila-avancada-pt.pdf)**, um PDF para imprimir, com as dez lições, exercícios, revisões e respostas. Ela existe nas quatro línguas.
+- **Tradutor, do ikoki:** *pra, pre, pro* (prestes a, começando a, terminando de), *ga* e *gu* (virar, deixar de ser), *bato* e *bata* como senhor e senhora, *uto*, *olo*, *eli* e *ihe* no começo da frase, e as palavras de reação, como *ui* e *uhu*.
+- **Programas:** versões novas para Windows e Android, com todas as correções desde a 0.076a.
+
 ## 0.078a (dezembro de 2026)
 
 - **Dez [lições](../study-and-examples/lessons/README.md) novas**, da 11 à 20: contar uma história, montar palavras, frases dentro de frases, imaginar, saúde, caminhos, comparar, sentimentos e a história da fada e do monstro. Com elas, as lições ensinam todas as 300 palavras básicas.

@@ -93,4 +93,4 @@ Diga em ikoki, depois abra as respostas.
 
 </details>
 
-[← Lição 19](19-feelings.md) · Você terminou o intermediário! Agora: as [conversas](../intermediary/conversations.md) e a [gramática](../../docs/06-grammar-system.md).
+[← Lição 19](19-feelings.md) · [Lição 21 →](21-everything-changes.md) · Você terminou o intermediário!

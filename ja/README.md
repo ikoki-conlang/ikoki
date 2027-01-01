@@ -10,8 +10,8 @@
 |---|---|
 | ikokiとは何かを知る | [はじめに](../README.ja.md) |
 | 学び始める | [ようこそ](community/welcome.md)、それから[学習の道すじ](community/learning-path.md) |
-| ゼロからのコースを受ける | [二十のレッスン](study-and-examples/lessons/README.md) |
-| 紙で勉強する | [基礎ワークブック（PDF）](../workbooks/ikoki-basic-workbook-ja.pdf)、[中級ワークブック（PDF）](../workbooks/ikoki-intermediate-workbook-ja.pdf) |
+| ゼロからのコースを受ける | [三十のレッスン](study-and-examples/lessons/README.md) |
+| 紙で勉強する | [基礎ワークブック（PDF）](../workbooks/ikoki-basic-workbook-ja.pdf)、[中級ワークブック（PDF）](../workbooks/ikoki-intermediate-workbook-ja.pdf)、[上級ワークブック（PDF）](../workbooks/ikoki-advanced-workbook-ja.pdf) |
 | 最初の単語をカードで覚える | [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/) |
 | 300語の一覧を見る | [最初の300語](study-and-examples/basic/basic-ikoki.md) |
 | 発音を知る | [発音](docs/02-phonology.md) |
@@ -63,7 +63,7 @@
 
 ## 学習と例文
 
-- **初級**：[二十のレッスン](study-and-examples/lessons/README.md)、[最初の300語](study-and-examples/basic/basic-ikoki.md)、[基本の単語](study-and-examples/basic/basic-vocabulary.md)、[はじめての文](study-and-examples/basic/first-sentences.md)、[かんたんな会話](study-and-examples/basic/simple-dialogues.md)、[時間と流れ](study-and-examples/basic/time-and-flow.md)
+- **初級**：[三十のレッスン](study-and-examples/lessons/README.md)、[最初の300語](study-and-examples/basic/basic-ikoki.md)、[基本の単語](study-and-examples/basic/basic-vocabulary.md)、[はじめての文](study-and-examples/basic/first-sentences.md)、[かんたんな会話](study-and-examples/basic/simple-dialogues.md)、[時間と流れ](study-and-examples/basic/time-and-flow.md)
 - **中級**：[会話](study-and-examples/intermediary/conversations.md)、[鏡の練習](study-and-examples/intermediary/vcv-practice.md)、[単語の作り方](study-and-examples/intermediary/word-construction.md)
 - **上級**：[複雑な文](study-and-examples/advanced/complex-composition.md)、[専門的な文章](study-and-examples/advanced/technical-texts.md)、[空間の軸を使う](study-and-examples/advanced/vector-usage.md)
 - **練習問題**：[文法](study-and-examples/Exercises/grammar-drills.md)、[翻訳](study-and-examples/Exercises/translation-exercises.md)、[語彙](study-and-examples/Exercises/vocabulary-practice.md)

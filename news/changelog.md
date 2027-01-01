@@ -4,6 +4,13 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.079a (January 2027)
+
+- **Ten new [lessons](../study-and-examples/lessons/README.md)**, from 21 to 30: change, opinion, debate, the news, formal letters, jokes, words that read the same both ways, making your own words, a poem, and the legend of the mirror. The course is complete: thirty lessons and more than 640 words.
+- **The [advanced workbook](../workbooks/ikoki-advanced-workbook-en.pdf)**, a PDF to print, with the ten lessons, exercises, reviews and answers. It exists in the four languages.
+- **Translator, from ikoki:** *pra, pre, pro* (about to, starting to, finishing), *ga* and *gu* (to become, to stop being), *bato* and *bata* as sir and madam, *uto*, *olo*, *eli* and *ihe* at the start of a sentence, and the words for reacting, such as *ui* and *uhu*.
+- **Programs:** new versions for Windows and Android, with all the corrections since 0.076a.
+
 ## 0.078a (December 2026)
 
 - **Ten new [lessons](../study-and-examples/lessons/README.md)**, from 11 to 20: telling a story, building words, sentences inside sentences, imagining, health, directions, comparing, feelings, and the story of the fairy and the monster. With them, the lessons teach all of the 300 basic words.

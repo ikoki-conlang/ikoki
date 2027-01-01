@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · [Español](../../es/docs/03-core-uva.md) · 日本語*
 
-_バージョン0.078a_
+_バージョン0.079a_
 
 ## 定義
 

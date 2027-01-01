@@ -2,9 +2,9 @@
 
 *English · [Português](../pt/community/learning-path.md) · [Español](../es/community/learning-path.md) · [日本語](../ja/community/learning-path.md)*
 
-_Version 0.078a_
+_Version 0.079a_
 
-New here? Take the [twenty lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
+New here? Take the [thirty lessons](../study-and-examples/lessons/README.md) first. Then come back to these six steps, in order. Go at your own pace: each step ends with something you can check for yourself.
 
 ## Basic
 

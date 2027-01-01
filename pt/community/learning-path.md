@@ -2,9 +2,9 @@
 
 *[English](../../community/learning-path.md) · Português · [Español](../../es/community/learning-path.md) · [日本語](../../ja/community/learning-path.md)*
 
-_Versão 0.078a_
+_Versão 0.079a_
 
-Chegou agora? Faça primeiro as [vinte lições](../study-and-examples/lessons/README.md). Depois volte para estes seis passos, em ordem. Vá no seu ritmo: cada passo termina com algo que você mesmo pode conferir.
+Chegou agora? Faça primeiro as [trinta lições](../study-and-examples/lessons/README.md). Depois volte para estes seis passos, em ordem. Vá no seu ritmo: cada passo termina com algo que você mesmo pode conferir.
 
 ## Básico
 

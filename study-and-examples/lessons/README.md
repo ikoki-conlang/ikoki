@@ -1,10 +1,10 @@
-# Twenty lessons
+# Thirty lessons
 
 *English · [Português](../../pt/study-and-examples/lessons/README.md) · [Español](../../es/study-and-examples/lessons/README.md) · [日本語](../../ja/study-and-examples/lessons/README.md)*
 
 [Back to the index](../../INDEX.md)
 
-A course for people starting from zero, in two levels. Each lesson takes about fifteen minutes, and every word in it was taught there or in an earlier lesson. By the end of the basic level you will know 184 of the [300 basic words](../basic/basic-ikoki.md) and read a small story about a dragon. By the end of the intermediate level you will know all 300, and a hundred more.
+A course for people starting from zero, in three levels. Each lesson takes about fifteen minutes, and every word in it was taught there or in an earlier lesson. By the end of the basic level you will know 184 of the [300 basic words](../basic/basic-ikoki.md) and read a small story about a dragon. By the end of the intermediate level you will know all 300, and a hundred more. By the end of the advanced level you will know more than 640 words and read a whole legend.
 
 ## Basic
 
@@ -36,6 +36,21 @@ A course for people starting from zero, in two levels. Each lesson takes about f
 | [19. Feelings](19-feelings.md) | You can say what someone causes, talk about what you feel, and make peace. |
 | [20. The fairy and the monster](20-the-fairy-and-the-monster.md) | You can read a whole story and say what you thought of it. |
 
+## Advanced
+
+| Lesson | By the end |
+|---|---|
+| [21. Everything changes](21-everything-changes.md) | You can say where things stand and how they change. |
+| [22. What do you think?](22-what-do-you-think.md) | You can give your opinion, agree, disagree, and say how you know what you know. |
+| [23. On the other hand](23-on-the-other-hand.md) | You can defend an idea and reach an agreement. |
+| [24. The news](24-the-news.md) | You can understand a news story and tell what happened in the world. |
+| [25. With respect](25-with-respect.md) | You can write a formal letter, make a request and talk about rights. |
+| [26. Just for laughs](26-just-for-laughs.md) | You can understand a joke, exaggerate and react naturally. |
+| [27. Two halves](27-two-halves.md) | You can use the words that read the same both ways and the *ai…* and *…ia* verbs. |
+| [28. Make your own word](28-make-your-own-word.md) | You can create a new word by following the rules of the language. |
+| [29. The rhythm of words](29-the-rhythm-of-words.md) | You can read a poem in ikoki and write your own. |
+| [30. The legend of the mirror](30-the-legend-of-the-mirror.md) | You can read a legend in ikoki and tell it in your own words. |
+
 **How to study.** Read each sentence aloud, with a small pause between words. Cover the English and try again. The next day, start by repeating the last conversation.
 
-The same lessons are in two PDFs to print, with exercises, reviews and answers: the [basic workbook](../../workbooks/ikoki-basic-workbook-en.pdf) and the [intermediate workbook](../../workbooks/ikoki-intermediate-workbook-en.pdf).
+The same lessons are in three PDFs to print, with exercises, reviews and answers: the [basic](../../workbooks/ikoki-basic-workbook-en.pdf), [intermediate](../../workbooks/ikoki-intermediate-workbook-en.pdf) and [advanced](../../workbooks/ikoki-advanced-workbook-en.pdf) workbooks.

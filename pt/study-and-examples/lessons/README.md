@@ -1,10 +1,10 @@
-# Vinte lições
+# Trinta lições
 
 *[English](../../../study-and-examples/lessons/README.md) · Português · [Español](../../../es/study-and-examples/lessons/README.md) · [日本語](../../../ja/study-and-examples/lessons/README.md)*
 
 [Voltar ao índice](../../README.md)
 
-Um curso para quem começa do zero, em dois níveis. Cada lição leva uns quinze minutos, e toda palavra que aparece foi ensinada nela ou numa lição anterior. No fim do básico você vai saber 184 das [300 palavras básicas](../basic/basic-ikoki.md) e ler uma pequena história de dragão. No fim do intermediário, vai saber todas as 300 e mais uma centena.
+Um curso para quem começa do zero, em três níveis. Cada lição leva uns quinze minutos, e toda palavra que aparece foi ensinada nela ou numa lição anterior. No fim do básico você vai saber 184 das [300 palavras básicas](../basic/basic-ikoki.md) e ler uma pequena história de dragão. No fim do intermediário, vai saber todas as 300 e mais uma centena. No fim do avançado, vai saber mais de 640 palavras e ler uma lenda inteira.
 
 ## Básico
 
@@ -36,6 +36,21 @@ Um curso para quem começa do zero, em dois níveis. Cada lição leva uns quinz
 | [19. Fazer e sentir](19-feelings.md) | Você consegue dizer o que alguém provoca, falar do que sente e fazer as pazes. |
 | [20. A fada e o monstro](20-the-fairy-and-the-monster.md) | Você consegue ler uma história inteira e dizer o que achou dela. |
 
+## Avançado
+
+| Lição | No fim |
+|---|---|
+| [21. Tudo muda](21-everything-changes.md) | Você consegue dizer em que pé estão as coisas e como elas mudam. |
+| [22. O que você acha?](22-what-do-you-think.md) | Você consegue dar a sua opinião, concordar, discordar e dizer de onde tirou o que sabe. |
+| [23. Por um lado, por outro](23-on-the-other-hand.md) | Você consegue defender uma ideia e chegar a um acordo. |
+| [24. As notícias](24-the-news.md) | Você consegue entender uma notícia e contar o que aconteceu no mundo. |
+| [25. Com todo o respeito](25-with-respect.md) | Você consegue escrever uma carta formal, fazer um pedido e falar de direitos. |
+| [26. Para rir](26-just-for-laughs.md) | Você consegue entender uma piada, exagerar e reagir com naturalidade. |
+| [27. Duas metades](27-two-halves.md) | Você consegue usar as palavras que se leem igual dos dois lados e os verbos *ai…* e *…ia*. |
+| [28. Faça a sua palavra](28-make-your-own-word.md) | Você consegue criar uma palavra nova seguindo as regras da língua. |
+| [29. O ritmo das palavras](29-the-rhythm-of-words.md) | Você consegue ler um poema em ikoki e escrever o seu. |
+| [30. A lenda do espelho](30-the-legend-of-the-mirror.md) | Você consegue ler uma lenda em ikoki e contá-la com as suas palavras. |
+
 **Como estudar.** Leia cada frase em voz alta, com uma pausa pequena entre as palavras. Cubra o português e tente de novo. No dia seguinte, comece repetindo a última conversa.
 
-As mesmas lições estão em dois PDFs para imprimir, com exercícios, revisões e respostas: a [apostila básica](../../../workbooks/ikoki-apostila-basica-pt.pdf) e a [apostila intermediária](../../../workbooks/ikoki-apostila-intermediaria-pt.pdf).
+As mesmas lições estão em três PDFs para imprimir, com exercícios, revisões e respostas: as apostilas [básica](../../../workbooks/ikoki-apostila-basica-pt.pdf), [intermediária](../../../workbooks/ikoki-apostila-intermediaria-pt.pdf) e [avançada](../../../workbooks/ikoki-apostila-avancada-pt.pdf).

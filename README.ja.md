@@ -6,13 +6,13 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 <p>
 <a href="https://ikoki-conlang.github.io/ikoki/tradutor/"><img src="logo/btn-online-ja.svg" alt="翻訳機をひらく" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
-<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.exe"><img src="logo/btn-windows-ja.svg" alt="Windows版をダウンロード" height="46"></a>
+<a href="https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.apk"><img src="logo/btn-android-ja.svg" alt="Android版をダウンロード" height="46"></a>
 </p>
 
-すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
+すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.079a/Ikoki.0.079a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
 
-**バージョン0.078a**（ダウンロード版：0.076a） · 辞書8,683語 · パブリックドメイン
+**バージョン0.079a** · 辞書8,683語 · パブリックドメイン
 
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 
@@ -59,9 +59,10 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 - [説明のページ](ja/docs/)：[哲学](ja/docs/01-philosophy.md)、[発音](ja/docs/02-phonology.md)、[文法](ja/docs/06-grammar-system.md)、[語彙](ja/docs/10-lexicon-nominal.md)など、十二のページ
 - [ikoki文字](ja/docs/12-writing-system.md)：鏡に映すと反対の単語になる字。数字、句読点、フォントもあります。[オンラインで試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 - [子音ごとのページ](ja/ontological-system/)：17の子音の話題と単語
-- [二十のレッスン](ja/study-and-examples/lessons/README.md)：ゼロから、ドラゴンの小さな物語まで
+- [三十のレッスン](ja/study-and-examples/lessons/README.md)：ゼロから、ドラゴンの小さな物語まで
 - [基礎ワークブック（PDF）](workbooks/ikoki-basic-workbook-ja.pdf)：印刷できる60ページ。練習問題と答えつき
 - [中級ワークブック（PDF）](workbooks/ikoki-intermediate-workbook-ja.pdf)：66ページ。基礎の次に
+- [上級ワークブック（PDF）](workbooks/ikoki-advanced-workbook-ja.pdf)：71ページ。中級の次に
 - [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/)：300語をカードで覚えるページ
 - [学習と例文](ja/study-and-examples/)：初級、中級、上級のレッスンと練習問題
 - [オタクの単語集](ja/study-and-examples/basic/geek-pack.md)：アニメ、ゲーム、ファンタジー
