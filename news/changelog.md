@@ -4,6 +4,11 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.083b (January 2027)
+
+- **Study:** a new lesson, "All the consonants", comes after the pairs, with the 17 letters in one round.
+- At the end of a round, the "Practice mistakes" button repeats only what you missed. It works in every lesson, with signs or words.
+
 ## 0.083a (January 2027)
 
 **The Study tab now starts with the alphabet.** Nine short lessons come before the first words: vowels, consonants in pairs, syllables, mirror syllables and numbers. You can skip them and go straight to the words.

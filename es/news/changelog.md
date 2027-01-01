@@ -4,6 +4,11 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.083b (enero de 2027)
+
+- **Estudiar:** una lección nueva, "Todas las consonantes", va después de las parejas, con las 17 letras en una sola ronda.
+- Al final de la ronda, el botón "Practicar las falladas" repite solo lo que fallaste. Funciona en todas las lecciones, de signos o de palabras.
+
 ## 0.083a (enero de 2027)
 
 **La pestaña Estudiar ahora empieza por el alfabeto.** Nueve lecciones cortas van antes de las primeras palabras: vocales, consonantes en parejas, sílabas, sílabas en el espejo y números. Puedes saltarte esa parte e ir directo a las palabras.

@@ -4,6 +4,11 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.083b (janeiro de 2027)
+
+- **Estudar:** uma lição nova, "Todas as consoantes", vem depois dos pares, com as 17 letras numa rodada só.
+- No fim da rodada, o botão "Praticar erradas" repete só o que você errou. Vale em todas as lições, de sinais ou de palavras.
+
 ## 0.083a (janeiro de 2027)
 
 **A aba Estudar agora começa pelo alfabeto.** Nove lições curtas vêm antes das primeiras palavras: vogais, consoantes em pares, sílabas, sílabas no espelho e números. Você pode pular essa parte e ir direto para as palavras.
