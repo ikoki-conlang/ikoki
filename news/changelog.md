@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.080a (January 2027)
+
+The consolidated version: the documents, the lessons, the workbooks, the dictionary and the programs match in the four languages.
+
+- **Translators tested with real sentences:** thousands of everyday sentences written by people of the [Tatoeba](https://tatoeba.org) project. The share with no missing word: Portuguese 92%, Spanish 85%, English 85%, Japanese 78% (it was 62%).
+- **Translator, from Japanese:** more than 2,000 new everyday words and forms, and it understands spoken Japanese: short forms such as *てる*, *ちゃった* and *なきゃ*, sentence endings, many more verb endings.
+- **Translator, from Portuguese, Spanish and English:** names such as Tom, Rosa and Clara stay names, and many near synonyms are recognized. In Portuguese, *seu* now means *bim* when the subject is he or she.
+- **Japanese, compared with 150,000 sentences of the Tanaka corpus:** more natural sentences, *寝る* in place of *眠る* in everyday use, and 223 readings in the dictionary corrected. A native speaker has not reviewed it yet: corrections are welcome.
+
 ## 0.079b (January 2027)
 
 - **A [home page](https://ikoki-conlang.github.io/ikoki/#en)** in the four languages, with the translator, the lessons, the workbooks and the programs in one place.

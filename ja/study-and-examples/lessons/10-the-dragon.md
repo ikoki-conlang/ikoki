@@ -52,7 +52,7 @@
 |---|---|
 | Tona gi oko? | 何時ですか？ |
 | Tona une. | 三時です。 |
-| Ba to ire enu tona. | 私は七時間眠りました。 |
+| Ba to ire enu tona. | 私は七時間寝ました。 |
 | Lone gi fe anisu efe diso. | ドラゴンは家より大きいです。 |
 | Bi gi anisu fi be. | 彼女はあなたと同じくらい大きいです。 |
 | Ne bito kre umila. | たくさんの人がこわがっています。 |

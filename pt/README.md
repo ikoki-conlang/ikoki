@@ -2,7 +2,7 @@
 
 *[English](../INDEX.md) · Português · [Español](../es/README.md) · [日本語](../ja/README.md)*
 
-_Versão 0.079b_
+_Versão 0.080a_
 
 ## Por onde ir
 

@@ -170,7 +170,7 @@ ato,adiantar,"Ação e relação, tempo",,,to bring forward,"Action and relation
 ota,"atrasar, adiar","Ação e relação, tempo",,,"to delay, to postpone","Action and relation, time","atrasar, aplazar",延期する、遅らせる
 etu,por muito tempo,"Ação e relação, tempo",,,for a long time,"Action and relation, time",por mucho tiempo,長い間
 ute,por pouco tempo,"Ação e relação, tempo",,,for a short time,"Action and relation, time",por poco tiempo,短い間
-itu,ganhar tempo,"Ação e relação, tempo",,,to gain time,"Action and relation, time",ganar tiempo,時間を稼ぐ、時間を得する
+itu,ganhar tempo,"Ação e relação, tempo",,,to gain time,"Action and relation, time",ganar tiempo,時間を稼ぐ、時間を節約する
 uti,perder tempo,"Ação e relação, tempo",,,to waste time,"Action and relation, time",perder el tiempo,時間を無駄にする
 otu,"de uma vez, de repente","Ação e relação, tempo",,,"all at once, suddenly","Action and relation, time","de golpe, de repente",突然、一気に
 uto,"por partes, aos poucos","Ação e relação, tempo",,,"bit by bit, gradually","Action and relation, time","por partes, poco a poco",少しずつ、だんだん
@@ -269,7 +269,7 @@ uri,enfraquecer,"Ação e relação, vida e estado",,,to weaken,"Action and rela
 oru,fundir,"Ação e relação, vida e estado",,,"to melt together, to fuse","Action and relation, life and state",fundir,溶け合う、融合する
 uro,despedaçar,"Ação e relação, vida e estado",,,to shatter,"Action and relation, life and state",despedazar,粉々に壊す
 eri,despertar,"Ação e relação, vida e estado",,,to wake up,"Action and relation, life and state",despertar,目を覚ます、起きる
-ire,"adormecer, dormir","Ação e relação, vida e estado",,,"to fall asleep, to sleep","Action and relation, life and state","dormirse, dormir",眠る、寝る
+ire,"adormecer, dormir","Ação e relação, vida e estado",,,"to fall asleep, to sleep","Action and relation, life and state","dormirse, dormir",寝る、眠る
 ero,endurecer,"Ação e relação, vida e estado",,,to harden,"Action and relation, life and state",endurecer,硬くする、硬くなる
 ore,amolecer,"Ação e relação, vida e estado",,,to soften,"Action and relation, life and state",ablandar,柔らかくする
 iro,curar,"Ação e relação, vida e estado",,,"to heal, to cure","Action and relation, life and state",curar,治す、いやす
@@ -6655,652 +6655,652 @@ disoname,"hipoteca, financiamento da casa",Expressão,diso,casa + dinheiro,mortg
 okrikime,comunismo,Expressão,okri,partilhar + ideia,communism,Expressions,comunismo,共産主義
 tona duno uni,meio-dia,Expressão,,hora doze,"noon, midday",Expressions,mediodía,正午
 abada,rejuvenescer ao extremo,Ações de tornar,,,to rejuvenate to the extreme,Making it so,rejuvenecer al extremo,極限まで若返らせる
-abeda,rejuvenescer muito,Ações de tornar,,,to rejuvenate a lot,Making it so,rejuvenecer mucho,とても若返らせる
+abeda,rejuvenescer muito,Ações de tornar,,,to rejuvenate a lot,Making it so,rejuvenecer mucho,大いに若返らせる
 abida,rejuvenescer,Ações de tornar,,,to rejuvenate,Making it so,rejuvenecer,若返らせる
 aboda,rejuvenescer um pouco,Ações de tornar,,,to rejuvenate a little,Making it so,rejuvenecer un poco,少し若返らせる
 abuda,rejuvenescer só o mínimo,Ações de tornar,,,to rejuvenate the bare minimum,Making it so,rejuvenecer lo mínimo,ほんのわずかに若返らせる
 adaba,envelhecer ao extremo,Ações de tornar,,,to age to the extreme,Making it so,envejecer al extremo,極限まで老いる
-adeba,envelhecer muito,Ações de tornar,,,to age a lot,Making it so,envejecer mucho,とても老いる
+adeba,envelhecer muito,Ações de tornar,,,to age a lot,Making it so,envejecer mucho,大いに老いる
 adiba,envelhecer,Ações de tornar,,,"to age, to grow old",Making it so,envejecer,老いる
 adoba,envelhecer um pouco,Ações de tornar,,,to age a little,Making it so,envejecer un poco,少し老いる
 aduba,envelhecer só o mínimo,Ações de tornar,,,to age the bare minimum,Making it so,envejecer lo mínimo,ほんのわずかに老いる
 abafa,engordar ao extremo,Ações de tornar,,,to gain weight to the extreme,Making it so,engordar al extremo,極限まで太る
-abefa,engordar muito,Ações de tornar,,,to gain weight a lot,Making it so,engordar mucho,とても太る
+abefa,engordar muito,Ações de tornar,,,to gain weight a lot,Making it so,engordar mucho,大いに太る
 abifa,engordar,Ações de tornar,,,"to gain weight, to fatten",Making it so,engordar,太る
 abofa,engordar um pouco,Ações de tornar,,,to gain weight a little,Making it so,engordar un poco,少し太る
 abufa,engordar só o mínimo,Ações de tornar,,,to gain weight the bare minimum,Making it so,engordar lo mínimo,ほんのわずかに太る
 afaba,emagrecer ao extremo,Ações de tornar,,,to lose weight to the extreme,Making it so,adelgazar al extremo,極限までやせる
-afeba,emagrecer muito,Ações de tornar,,,to lose weight a lot,Making it so,adelgazar mucho,とてもやせる
+afeba,emagrecer muito,Ações de tornar,,,to lose weight a lot,Making it so,adelgazar mucho,大いにやせる
 afiba,deixar magro,Ações de tornar,,,to make thin,Making it so,poner delgado,細くする
 afoba,emagrecer um pouco,Ações de tornar,,,to lose weight a little,Making it so,adelgazar un poco,少しやせる
 afuba,emagrecer só o mínimo,Ações de tornar,,,to lose weight the bare minimum,Making it so,adelgazar lo mínimo,ほんのわずかにやせる
 abaga,tranquilizar ao extremo,Ações de tornar,,,to reassure to the extreme,Making it so,tranquilizar al extremo,極限まで安心させる
-abega,tranquilizar muito,Ações de tornar,,,to reassure a lot,Making it so,tranquilizar mucho,とても安心させる
+abega,tranquilizar muito,Ações de tornar,,,to reassure a lot,Making it so,tranquilizar mucho,大いに安心させる
 abiga,tranquilizar,Ações de tornar,,,to reassure,Making it so,tranquilizar,安心させる
 aboga,tranquilizar um pouco,Ações de tornar,,,to reassure a little,Making it so,tranquilizar un poco,少し安心させる
 abuga,tranquilizar só o mínimo,Ações de tornar,,,to reassure the bare minimum,Making it so,tranquilizar lo mínimo,ほんのわずかに安心させる
 agaba,enfurecer ao extremo,Ações de tornar,,,to enrage to the extreme,Making it so,enfurecer al extremo,極限まで激怒させる
-ageba,enfurecer muito,Ações de tornar,,,to enrage a lot,Making it so,enfurecer mucho,とても激怒させる
+ageba,enfurecer muito,Ações de tornar,,,to enrage a lot,Making it so,enfurecer mucho,大いに激怒させる
 agiba,enfurecer,Ações de tornar,,,to enrage,Making it so,enfurecer,激怒させる
 agoba,enfurecer um pouco,Ações de tornar,,,to enrage a little,Making it so,enfurecer un poco,少し激怒させる
 aguba,enfurecer só o mínimo,Ações de tornar,,,to enrage the bare minimum,Making it so,enfurecer lo mínimo,ほんのわずかに激怒させる
 abala,divertir ao extremo,Ações de tornar,,,to amuse to the extreme,Making it so,divertir al extremo,極限まで楽しませる
-abela,divertir muito,Ações de tornar,,,to amuse a lot,Making it so,divertir mucho,とても楽しませる
+abela,divertir muito,Ações de tornar,,,to amuse a lot,Making it so,divertir mucho,大いに楽しませる
 abila,divertir,Ações de tornar,,,"to amuse, to entertain",Making it so,divertir,楽しませる
 abola,divertir um pouco,Ações de tornar,,,to amuse a little,Making it so,divertir un poco,少し楽しませる
 abula,divertir só o mínimo,Ações de tornar,,,to amuse the bare minimum,Making it so,divertir lo mínimo,ほんのわずかに楽しませる
 abara,curar ao extremo,Ações de tornar,,,to heal to the extreme,Making it so,curar al extremo,極限まで治す
-abera,curar muito,Ações de tornar,,,to heal a lot,Making it so,curar mucho,とても治す
+abera,curar muito,Ações de tornar,,,to heal a lot,Making it so,curar mucho,大いに治す
 abira,deixar saudável,Ações de tornar,,,to make healthy,Making it so,poner sano,健康にする
 abora,curar um pouco,Ações de tornar,,,to heal a little,Making it so,curar un poco,少し治す
 abura,curar só o mínimo,Ações de tornar,,,to heal the bare minimum,Making it so,curar lo mínimo,ほんのわずかに治す
 araba,adoecer ao extremo,Ações de tornar,,,to fall ill to the extreme,Making it so,enfermar al extremo,極限まで病む
-areba,adoecer muito,Ações de tornar,,,to fall ill a lot,Making it so,enfermar mucho,とても病む
+areba,adoecer muito,Ações de tornar,,,to fall ill a lot,Making it so,enfermar mucho,大いに病む
 ariba,deixar doente,Ações de tornar,,,to make ill,Making it so,poner enfermo,病気にする
 aroba,adoecer um pouco,Ações de tornar,,,to fall ill a little,Making it so,enfermar un poco,少し病む
 aruba,adoecer só o mínimo,Ações de tornar,,,to fall ill the bare minimum,Making it so,enfermar lo mínimo,ほんのわずかに病む
 abasa,clarear ao extremo,Ações de tornar,,,to brighten to the extreme,Making it so,aclarar al extremo,極限まで明るくする
-abesa,clarear muito,Ações de tornar,,,to brighten a lot,Making it so,aclarar mucho,とても明るくする
+abesa,clarear muito,Ações de tornar,,,to brighten a lot,Making it so,aclarar mucho,大いに明るくする
 abisa,"clarear, iluminar",Ações de tornar,,,"to brighten, to lighten, to light up, to illuminate",Making it so,"aclarar, iluminar",明るくする
 abosa,clarear um pouco,Ações de tornar,,,to brighten a little,Making it so,aclarar un poco,少し明るくする
 abusa,clarear só o mínimo,Ações de tornar,,,to brighten the bare minimum,Making it so,aclarar lo mínimo,ほんのわずかに明るくする
 asaba,escurecer ao extremo,Ações de tornar,,,to darken to the extreme,Making it so,oscurecer al extremo,極限まで暗くする
-aseba,escurecer muito,Ações de tornar,,,to darken a lot,Making it so,oscurecer mucho,とても暗くする
+aseba,escurecer muito,Ações de tornar,,,to darken a lot,Making it so,oscurecer mucho,大いに暗くする
 asiba,escurecer,Ações de tornar,,,to darken,Making it so,oscurecer,暗くする
 asoba,escurecer um pouco,Ações de tornar,,,to darken a little,Making it so,oscurecer un poco,少し暗くする
 asuba,escurecer só o mínimo,Ações de tornar,,,to darken the bare minimum,Making it so,oscurecer lo mínimo,ほんのわずかに暗くする
 abava,apressar ao extremo,Ações de tornar,,,to rush to the extreme,Making it so,apurar al extremo,極限まで急がせる
-abeva,apressar muito,Ações de tornar,,,to rush a lot,Making it so,apurar mucho,とても急がせる
+abeva,apressar muito,Ações de tornar,,,to rush a lot,Making it so,apurar mucho,大いに急がせる
 abiva,apressar,Ações de tornar,,,"to rush, to hurry up",Making it so,apurar,急がせる
 abova,apressar um pouco,Ações de tornar,,,to rush a little,Making it so,apurar un poco,少し急がせる
 abuva,apressar só o mínimo,Ações de tornar,,,to rush the bare minimum,Making it so,apurar lo mínimo,ほんのわずかに急がせる
 avaba,retardar ao extremo,Ações de tornar,,,to slow down to the extreme,Making it so,ralentizar al extremo,極限まで遅らせる
-aveba,retardar muito,Ações de tornar,,,to slow down a lot,Making it so,ralentizar mucho,とても遅らせる
+aveba,retardar muito,Ações de tornar,,,to slow down a lot,Making it so,ralentizar mucho,大いに遅らせる
 aviba,retardar,Ações de tornar,,,"to slow down, to hold back",Making it so,ralentizar,遅らせる
 avoba,retardar um pouco,Ações de tornar,,,to slow down a little,Making it so,ralentizar un poco,少し遅らせる
 avuba,retardar só o mínimo,Ações de tornar,,,to slow down the bare minimum,Making it so,ralentizar lo mínimo,ほんのわずかに遅らせる
 axaba,embebedar ao extremo,Ações de tornar,,,to intoxicate to the extreme,Making it so,emborrachar al extremo,極限まで酔わせる
-axeba,embebedar muito,Ações de tornar,,,to intoxicate a lot,Making it so,emborrachar mucho,とても酔わせる
+axeba,embebedar muito,Ações de tornar,,,to intoxicate a lot,Making it so,emborrachar mucho,大いに酔わせる
 axiba,embebedar,Ações de tornar,,,to intoxicate,Making it so,emborrachar,酔わせる
 axoba,embebedar um pouco,Ações de tornar,,,to intoxicate a little,Making it so,emborrachar un poco,少し酔わせる
 axuba,embebedar só o mínimo,Ações de tornar,,,to intoxicate the bare minimum,Making it so,emborrachar lo mínimo,ほんのわずかに酔わせる
 adafa,disponibilizar ao extremo,Ações de tornar,,,to make available to the extreme,Making it so,poner a disposición al extremo,極限まで利用可能にする
-adefa,disponibilizar muito,Ações de tornar,,,to make available a lot,Making it so,poner a disposición mucho,とても利用可能にする
+adefa,disponibilizar muito,Ações de tornar,,,to make available a lot,Making it so,poner a disposición mucho,大いに利用可能にする
 adifa,disponibilizar,Ações de tornar,,,to make available,Making it so,poner a disposición,利用可能にする
 adofa,disponibilizar um pouco,Ações de tornar,,,to make available a little,Making it so,poner a disposición un poco,少し利用可能にする
 adufa,disponibilizar só o mínimo,Ações de tornar,,,to make available the bare minimum,Making it so,poner a disposición lo mínimo,ほんのわずかに利用可能にする
 adaka,educar ao extremo,Ações de tornar,,,to bring up to the extreme,Making it so,educar al extremo,極限までしつける
-adeka,educar muito,Ações de tornar,,,to bring up a lot,Making it so,educar mucho,とてもしつける
+adeka,educar muito,Ações de tornar,,,to bring up a lot,Making it so,educar mucho,大いにしつける
 adika,educar,Ações de tornar,,,"to bring up, to educate",Making it so,educar,しつける
 adoka,educar um pouco,Ações de tornar,,,to bring up a little,Making it so,educar un poco,少ししつける
 aduka,educar só o mínimo,Ações de tornar,,,to bring up the bare minimum,Making it so,educar lo mínimo,ほんのわずかにしつける
 adala,aproximar ao extremo,Ações de tornar,,,to bring closer to the extreme,Making it so,acercar al extremo,極限まで近づける
-adela,aproximar muito,Ações de tornar,,,to bring closer a lot,Making it so,acercar mucho,とても近づける
+adela,aproximar muito,Ações de tornar,,,to bring closer a lot,Making it so,acercar mucho,大いに近づける
 adila,deixar perto,Ações de tornar,,,to put close,Making it so,poner cerca,近くにする
 adola,aproximar um pouco,Ações de tornar,,,to bring closer a little,Making it so,acercar un poco,少し近づける
 adula,aproximar só o mínimo,Ações de tornar,,,to bring closer the bare minimum,Making it so,acercar lo mínimo,ほんのわずかに近づける
 alada,afastar ao extremo,Ações de tornar,,,to move away to the extreme,Making it so,alejar al extremo,極限まで遠ざける
-aleda,afastar muito,Ações de tornar,,,to move away a lot,Making it so,alejar mucho,とても遠ざける
+aleda,afastar muito,Ações de tornar,,,to move away a lot,Making it so,alejar mucho,大いに遠ざける
 alida,deixar longe,Ações de tornar,,,to put far away,Making it so,poner lejos,遠くにする
 aloda,afastar um pouco,Ações de tornar,,,to move away a little,Making it so,alejar un poco,少し遠ざける
 aluda,afastar só o mínimo,Ações de tornar,,,to move away the bare minimum,Making it so,alejar lo mínimo,ほんのわずかに遠ざける
 adama,acomodar ao extremo,Ações de tornar,,,to make comfortable to the extreme,Making it so,acomodar al extremo,極限までくつろがせる
-adema,acomodar muito,Ações de tornar,,,to make comfortable a lot,Making it so,acomodar mucho,とてもくつろがせる
+adema,acomodar muito,Ações de tornar,,,to make comfortable a lot,Making it so,acomodar mucho,大いにくつろがせる
 adima,acomodar,Ações de tornar,,,to make comfortable,Making it so,acomodar,くつろがせる
 adoma,acomodar um pouco,Ações de tornar,,,to make comfortable a little,Making it so,acomodar un poco,少しくつろがせる
 aduma,acomodar só o mínimo,Ações de tornar,,,to make comfortable the bare minimum,Making it so,acomodar lo mínimo,ほんのわずかにくつろがせる
 amada,incomodar ao extremo,Ações de tornar,,,to bother to the extreme,Making it so,incomodar al extremo,極限までわずらわせる
-ameda,incomodar muito,Ações de tornar,,,to bother a lot,Making it so,incomodar mucho,とてもわずらわせる
+ameda,incomodar muito,Ações de tornar,,,to bother a lot,Making it so,incomodar mucho,大いにわずらわせる
 amida,deixar desconfortável,Ações de tornar,,,to make uncomfortable,Making it so,poner incómodo,不快にする
 amoda,incomodar um pouco,Ações de tornar,,,to bother a little,Making it so,incomodar un poco,少しわずらわせる
 amuda,incomodar só o mínimo,Ações de tornar,,,to bother the bare minimum,Making it so,incomodar lo mínimo,ほんのわずかにわずらわせる
 adara,capacitar ao extremo,Ações de tornar,,,to enable to the extreme,Making it so,capacitar al extremo,極限まで能力をつけさせる
-adera,capacitar muito,Ações de tornar,,,to enable a lot,Making it so,capacitar mucho,とても能力をつけさせる
+adera,capacitar muito,Ações de tornar,,,to enable a lot,Making it so,capacitar mucho,大いに能力をつけさせる
 adira,capacitar,Ações de tornar,,,"to enable, to train",Making it so,capacitar,能力をつけさせる
 adora,capacitar um pouco,Ações de tornar,,,to enable a little,Making it so,capacitar un poco,少し能力をつけさせる
 adura,capacitar só o mínimo,Ações de tornar,,,to enable the bare minimum,Making it so,capacitar lo mínimo,ほんのわずかに能力をつけさせる
 arada,incapacitar ao extremo,Ações de tornar,,,to disable to the extreme,Making it so,incapacitar al extremo,極限まで無力にする
-areda,incapacitar muito,Ações de tornar,,,to disable a lot,Making it so,incapacitar mucho,とても無力にする
+areda,incapacitar muito,Ações de tornar,,,to disable a lot,Making it so,incapacitar mucho,大いに無力にする
 arida,incapacitar,Ações de tornar,,,"to disable, to incapacitate",Making it so,incapacitar,無力にする
 aroda,incapacitar um pouco,Ações de tornar,,,to disable a little,Making it so,incapacitar un poco,少し無力にする
 aruda,incapacitar só o mínimo,Ações de tornar,,,to disable the bare minimum,Making it so,incapacitar lo mínimo,ほんのわずかに無力にする
 adasa,limpar ao extremo,Ações de tornar,,,to clean to the extreme,Making it so,limpiar al extremo,極限まで掃除する
-adesa,limpar muito,Ações de tornar,,,to clean a lot,Making it so,limpiar mucho,とても掃除する
+adesa,limpar muito,Ações de tornar,,,to clean a lot,Making it so,limpiar mucho,大いに掃除する
 adisa,deixar limpo,Ações de tornar,,,to make clean,Making it so,dejar limpio,きれいにする
 adosa,limpar um pouco,Ações de tornar,,,to clean a little,Making it so,limpiar un poco,少し掃除する
 adusa,limpar só o mínimo,Ações de tornar,,,to clean the bare minimum,Making it so,limpiar lo mínimo,ほんのわずかに掃除する
 asada,sujar ao extremo,Ações de tornar,,,to dirty to the extreme,Making it so,ensuciar al extremo,極限まで汚す
-aseda,sujar muito,Ações de tornar,,,to dirty a lot,Making it so,ensuciar mucho,とても汚す
+aseda,sujar muito,Ações de tornar,,,to dirty a lot,Making it so,ensuciar mucho,大いに汚す
 asida,deixar sujo,Ações de tornar,,,to make dirty,Making it so,dejar sucio,汚くする
 asoda,sujar um pouco,Ações de tornar,,,to dirty a little,Making it so,ensuciar un poco,少し汚す
 asuda,sujar só o mínimo,Ações de tornar,,,to dirty the bare minimum,Making it so,ensuciar lo mínimo,ほんのわずかに汚す
 adata,esquentar ao extremo,Ações de tornar,,,to heat to the extreme,Making it so,calentar al extremo,極限まで温める
-adeta,esquentar muito,Ações de tornar,,,to heat a lot,Making it so,calentar mucho,とても温める
+adeta,esquentar muito,Ações de tornar,,,to heat a lot,Making it so,calentar mucho,大いに温める
 adita,deixar quente,Ações de tornar,,,to make hot,Making it so,poner caliente,熱くする
 adota,esquentar um pouco,Ações de tornar,,,to heat a little,Making it so,calentar un poco,少し温める
 aduta,esquentar só o mínimo,Ações de tornar,,,to heat the bare minimum,Making it so,calentar lo mínimo,ほんのわずかに温める
 atada,esfriar ao extremo,Ações de tornar,,,to cool to the extreme,Making it so,enfriar al extremo,極限まで冷やす
-ateda,esfriar muito,Ações de tornar,,,to cool a lot,Making it so,enfriar mucho,とても冷やす
+ateda,esfriar muito,Ações de tornar,,,to cool a lot,Making it so,enfriar mucho,大いに冷やす
 atida,deixar frio,Ações de tornar,,,to make cold,Making it so,poner frío,冷たくする
 atoda,esfriar um pouco,Ações de tornar,,,to cool a little,Making it so,enfriar un poco,少し冷やす
 atuda,esfriar só o mínimo,Ações de tornar,,,to cool the bare minimum,Making it so,enfriar lo mínimo,ほんのわずかに冷やす
 adava,controlar ao extremo,Ações de tornar,,,to control to the extreme,Making it so,controlar al extremo,極限まで制御する
-adeva,controlar muito,Ações de tornar,,,to control a lot,Making it so,controlar mucho,とても制御する
+adeva,controlar muito,Ações de tornar,,,to control a lot,Making it so,controlar mucho,大いに制御する
 adiva,deixar sob controle,Ações de tornar,,,to bring under control,Making it so,poner bajo control,管理下に置く
 adova,controlar um pouco,Ações de tornar,,,to control a little,Making it so,controlar un poco,少し制御する
 aduva,controlar só o mínimo,Ações de tornar,,,to control the bare minimum,Making it so,controlar lo mínimo,ほんのわずかに制御する
 avada,descontrolar ao extremo,Ações de tornar,,,to throw out of control to the extreme,Making it so,descontrolar al extremo,極限まで制御不能にする
-aveda,descontrolar muito,Ações de tornar,,,to throw out of control a lot,Making it so,descontrolar mucho,とても制御不能にする
+aveda,descontrolar muito,Ações de tornar,,,to throw out of control a lot,Making it so,descontrolar mucho,大いに制御不能にする
 avida,descontrolar,Ações de tornar,,,to throw out of control,Making it so,descontrolar,制御不能にする
 avoda,descontrolar um pouco,Ações de tornar,,,to throw out of control a little,Making it so,descontrolar un poco,少し制御不能にする
 avuda,descontrolar só o mínimo,Ações de tornar,,,to throw out of control the bare minimum,Making it so,descontrolar lo mínimo,ほんのわずかに制御不能にする
 adaya,estabilizar ao extremo,Ações de tornar,,,to stabilize to the extreme,Making it so,estabilizar al extremo,極限まで安定させる
-adeya,estabilizar muito,Ações de tornar,,,to stabilize a lot,Making it so,estabilizar mucho,とても安定させる
+adeya,estabilizar muito,Ações de tornar,,,to stabilize a lot,Making it so,estabilizar mucho,大いに安定させる
 adiya,estabilizar,Ações de tornar,,,to stabilize,Making it so,estabilizar,安定させる
 adoya,estabilizar um pouco,Ações de tornar,,,to stabilize a little,Making it so,estabilizar un poco,少し安定させる
 aduya,estabilizar só o mínimo,Ações de tornar,,,to stabilize the bare minimum,Making it so,estabilizar lo mínimo,ほんのわずかに安定させる
 ayada,desestabilizar ao extremo,Ações de tornar,,,to destabilize to the extreme,Making it so,desestabilizar al extremo,極限まで不安定にする
-ayeda,desestabilizar muito,Ações de tornar,,,to destabilize a lot,Making it so,desestabilizar mucho,とても不安定にする
+ayeda,desestabilizar muito,Ações de tornar,,,to destabilize a lot,Making it so,desestabilizar mucho,大いに不安定にする
 ayida,desestabilizar,Ações de tornar,,,to destabilize,Making it so,desestabilizar,不安定にする
 ayoda,desestabilizar um pouco,Ações de tornar,,,to destabilize a little,Making it so,desestabilizar un poco,少し不安定にする
 ayuda,desestabilizar só o mínimo,Ações de tornar,,,to destabilize the bare minimum,Making it so,desestabilizar lo mínimo,ほんのわずかに不安定にする
 afaga,adequar ao extremo,Ações de tornar,,,to make suitable to the extreme,Making it so,adecuar al extremo,極限まで適合させる
-afega,adequar muito,Ações de tornar,,,to make suitable a lot,Making it so,adecuar mucho,とても適合させる
+afega,adequar muito,Ações de tornar,,,to make suitable a lot,Making it so,adecuar mucho,大いに適合させる
 afiga,adequar,Ações de tornar,,,to make suitable,Making it so,adecuar,適合させる
 afoga,adequar um pouco,Ações de tornar,,,to make suitable a little,Making it so,adecuar un poco,少し適合させる
 afuga,adequar só o mínimo,Ações de tornar,,,to make suitable the bare minimum,Making it so,adecuar lo mínimo,ほんのわずかに適合させる
 afaka,popularizar ao extremo,Ações de tornar,,,to popularize to the extreme,Making it so,popularizar al extremo,極限まで普及させる
-afeka,popularizar muito,Ações de tornar,,,to popularize a lot,Making it so,popularizar mucho,とても普及させる
+afeka,popularizar muito,Ações de tornar,,,to popularize a lot,Making it so,popularizar mucho,大いに普及させる
 afika,popularizar,Ações de tornar,,,to popularize,Making it so,popularizar,普及させる
 afoka,popularizar um pouco,Ações de tornar,,,to popularize a little,Making it so,popularizar un poco,少し普及させる
 afuka,popularizar só o mínimo,Ações de tornar,,,to popularize the bare minimum,Making it so,popularizar lo mínimo,ほんのわずかに普及させる
 afala,igualar ao extremo,Ações de tornar,,,to equalize to the extreme,Making it so,igualar al extremo,極限まで等しくする
-afela,igualar muito,Ações de tornar,,,to equalize a lot,Making it so,igualar mucho,とても等しくする
+afela,igualar muito,Ações de tornar,,,to equalize a lot,Making it so,igualar mucho,大いに等しくする
 afila,igualar,Ações de tornar,,,"to equalize, to make equal",Making it so,igualar,等しくする
 afola,igualar um pouco,Ações de tornar,,,to equalize a little,Making it so,igualar un poco,少し等しくする
 afula,igualar só o mínimo,Ações de tornar,,,to equalize the bare minimum,Making it so,igualar lo mínimo,ほんのわずかに等しくする
 alafa,diferenciar ao extremo,Ações de tornar,,,to differentiate to the extreme,Making it so,diferenciar al extremo,極限まで差をつける
-alefa,diferenciar muito,Ações de tornar,,,to differentiate a lot,Making it so,diferenciar mucho,とても差をつける
+alefa,diferenciar muito,Ações de tornar,,,to differentiate a lot,Making it so,diferenciar mucho,大いに差をつける
 alifa,diferenciar,Ações de tornar,,,to differentiate,Making it so,diferenciar,差をつける
 alofa,diferenciar um pouco,Ações de tornar,,,to differentiate a little,Making it so,diferenciar un poco,少し差をつける
 alufa,diferenciar só o mínimo,Ações de tornar,,,to differentiate the bare minimum,Making it so,diferenciar lo mínimo,ほんのわずかに差をつける
 afama,melhorar ao extremo,Ações de tornar,,,to improve to the extreme,Making it so,mejorar al extremo,極限まで改善する
-afema,melhorar muito,Ações de tornar,,,to improve a lot,Making it so,mejorar mucho,とても改善する
+afema,melhorar muito,Ações de tornar,,,to improve a lot,Making it so,mejorar mucho,大いに改善する
 afima,deixar bom,Ações de tornar,,,to make good,Making it so,dejar bien,良くする
 afoma,melhorar um pouco,Ações de tornar,,,to improve a little,Making it so,mejorar un poco,少し改善する
 afuma,melhorar só o mínimo,Ações de tornar,,,to improve the bare minimum,Making it so,mejorar lo mínimo,ほんのわずかに改善する
 amafa,piorar ao extremo,Ações de tornar,,,to worsen to the extreme,Making it so,empeorar al extremo,極限まで悪化させる
-amefa,piorar muito,Ações de tornar,,,to worsen a lot,Making it so,empeorar mucho,とても悪化させる
+amefa,piorar muito,Ações de tornar,,,to worsen a lot,Making it so,empeorar mucho,大いに悪化させる
 amifa,deixar ruim,Ações de tornar,,,to make bad,Making it so,dejar mal,悪くする
 amofa,piorar um pouco,Ações de tornar,,,to worsen a little,Making it so,empeorar un poco,少し悪化させる
 amufa,piorar só o mínimo,Ações de tornar,,,to worsen the bare minimum,Making it so,empeorar lo mínimo,ほんのわずかに悪化させる
 afasa,endireitar ao extremo,Ações de tornar,,,to straighten to the extreme,Making it so,enderezar al extremo,極限までまっすぐにする
-afesa,endireitar muito,Ações de tornar,,,to straighten a lot,Making it so,enderezar mucho,とてもまっすぐにする
+afesa,endireitar muito,Ações de tornar,,,to straighten a lot,Making it so,enderezar mucho,大いにまっすぐにする
 afisa,endireitar,Ações de tornar,,,to straighten,Making it so,enderezar,まっすぐにする
 afosa,endireitar um pouco,Ações de tornar,,,to straighten a little,Making it so,enderezar un poco,少しまっすぐにする
 afusa,endireitar só o mínimo,Ações de tornar,,,to straighten the bare minimum,Making it so,enderezar lo mínimo,ほんのわずかにまっすぐにする
 asafa,entortar ao extremo,Ações de tornar,,,to bend out of shape to the extreme,Making it so,torcer al extremo,極限まで曲げる
-asefa,entortar muito,Ações de tornar,,,to bend out of shape a lot,Making it so,torcer mucho,とても曲げる
+asefa,entortar muito,Ações de tornar,,,to bend out of shape a lot,Making it so,torcer mucho,大いに曲げる
 asifa,entortar,Ações de tornar,,,to bend out of shape,Making it so,torcer,曲げる
 asofa,entortar um pouco,Ações de tornar,,,to bend out of shape a little,Making it so,torcer un poco,少し曲げる
 asufa,entortar só o mínimo,Ações de tornar,,,to bend out of shape the bare minimum,Making it so,torcer lo mínimo,ほんのわずかに曲げる
 afata,renovar ao extremo,Ações de tornar,,,to renew to the extreme,Making it so,renovar al extremo,極限まで新しくする
-afeta,renovar muito,Ações de tornar,,,to renew a lot,Making it so,renovar mucho,とても新しくする
+afeta,renovar muito,Ações de tornar,,,to renew a lot,Making it so,renovar mucho,大いに新しくする
 afita,renovar,Ações de tornar,,,to renew,Making it so,renovar,新しくする
 afota,renovar um pouco,Ações de tornar,,,to renew a little,Making it so,renovar un poco,少し新しくする
 afuta,renovar só o mínimo,Ações de tornar,,,to renew the bare minimum,Making it so,renovar lo mínimo,ほんのわずかに新しくする
 atafa,deixar velho ao extremo,Ações de tornar,,,to make old to the extreme,Making it so,dejar viejo al extremo,極限まで古くする
-atefa,deixar velho muito,Ações de tornar,,,to make old a lot,Making it so,dejar viejo mucho,とても古くする
+atefa,deixar velho muito,Ações de tornar,,,to make old a lot,Making it so,dejar viejo mucho,大いに古くする
 atifa,deixar velho,Ações de tornar,,,"to make old, to wear with age",Making it so,dejar viejo,古くする
 atofa,deixar velho um pouco,Ações de tornar,,,to make old a little,Making it so,dejar viejo un poco,少し古くする
 atufa,deixar velho só o mínimo,Ações de tornar,,,to make old the bare minimum,Making it so,dejar viejo lo mínimo,ほんのわずかに古くする
 afava,favorecer ao extremo,Ações de tornar,,,to favor to the extreme,Making it so,favorecer al extremo,極限まで有利にする
-afeva,favorecer muito,Ações de tornar,,,to favor a lot,Making it so,favorecer mucho,とても有利にする
+afeva,favorecer muito,Ações de tornar,,,to favor a lot,Making it so,favorecer mucho,大いに有利にする
 afiva,favorecer,Ações de tornar,,,to favor,Making it so,favorecer,有利にする
 afova,favorecer um pouco,Ações de tornar,,,to favor a little,Making it so,favorecer un poco,少し有利にする
 afuva,favorecer só o mínimo,Ações de tornar,,,to favor the bare minimum,Making it so,favorecer lo mínimo,ほんのわずかに有利にする
 avafa,desfavorecer ao extremo,Ações de tornar,,,to put at a disadvantage to the extreme,Making it so,desfavorecer al extremo,極限まで不利にする
-avefa,desfavorecer muito,Ações de tornar,,,to put at a disadvantage a lot,Making it so,desfavorecer mucho,とても不利にする
+avefa,desfavorecer muito,Ações de tornar,,,to put at a disadvantage a lot,Making it so,desfavorecer mucho,大いに不利にする
 avifa,desfavorecer,Ações de tornar,,,to put at a disadvantage,Making it so,desfavorecer,不利にする
 avofa,desfavorecer um pouco,Ações de tornar,,,to put at a disadvantage a little,Making it so,desfavorecer un poco,少し不利にする
 avufa,desfavorecer só o mínimo,Ações de tornar,,,to put at a disadvantage the bare minimum,Making it so,desfavorecer lo mínimo,ほんのわずかに不利にする
 afaxa,regularizar ao extremo,Ações de tornar,,,to regularize to the extreme,Making it so,regularizar al extremo,極限まで規則正しくする
-afexa,regularizar muito,Ações de tornar,,,to regularize a lot,Making it so,regularizar mucho,とても規則正しくする
+afexa,regularizar muito,Ações de tornar,,,to regularize a lot,Making it so,regularizar mucho,大いに規則正しくする
 afixa,regularizar,Ações de tornar,,,to regularize,Making it so,regularizar,規則正しくする
 afoxa,regularizar um pouco,Ações de tornar,,,to regularize a little,Making it so,regularizar un poco,少し規則正しくする
 afuxa,regularizar só o mínimo,Ações de tornar,,,to regularize the bare minimum,Making it so,regularizar lo mínimo,ほんのわずかに規則正しくする
 ahaga,injustiçar ao extremo,Ações de tornar,,,to wrong to the extreme,Making it so,tratar injustamente al extremo,極限まで不当に扱う
-ahega,injustiçar muito,Ações de tornar,,,to wrong a lot,Making it so,tratar injustamente mucho,とても不当に扱う
+ahega,injustiçar muito,Ações de tornar,,,to wrong a lot,Making it so,tratar injustamente mucho,大いに不当に扱う
 ahiga,injustiçar,Ações de tornar,,,to wrong,Making it so,tratar injustamente,不当に扱う
 ahoga,injustiçar um pouco,Ações de tornar,,,to wrong a little,Making it so,tratar injustamente un poco,少し不当に扱う
 ahuga,injustiçar só o mínimo,Ações de tornar,,,to wrong the bare minimum,Making it so,tratar injustamente lo mínimo,ほんのわずかに不当に扱う
 agaka,despertar interesse ao extremo,Ações de tornar,,,to spark interest to the extreme,Making it so,despertar interés al extremo,極限まで興味を引く
-ageka,despertar interesse muito,Ações de tornar,,,to spark interest a lot,Making it so,despertar interés mucho,とても興味を引く
+ageka,despertar interesse muito,Ações de tornar,,,to spark interest a lot,Making it so,despertar interés mucho,大いに興味を引く
 agika,despertar interesse,Ações de tornar,,,to spark interest,Making it so,despertar interés,興味を引く
 agoka,despertar interesse um pouco,Ações de tornar,,,to spark interest a little,Making it so,despertar interés un poco,少し興味を引く
 aguka,despertar interesse só o mínimo,Ações de tornar,,,to spark interest the bare minimum,Making it so,despertar interés lo mínimo,ほんのわずかに興味を引く
 akaga,chatear ao extremo,Ações de tornar,,,to annoy to the extreme,Making it so,fastidiar al extremo,極限までうんざりさせる
-akega,chatear muito,Ações de tornar,,,to annoy a lot,Making it so,fastidiar mucho,とてもうんざりさせる
+akega,chatear muito,Ações de tornar,,,to annoy a lot,Making it so,fastidiar mucho,大いにうんざりさせる
 akiga,chatear,Ações de tornar,,,"to annoy, to bore",Making it so,fastidiar,うんざりさせる
 akoga,chatear um pouco,Ações de tornar,,,to annoy a little,Making it so,fastidiar un poco,少しうんざりさせる
 akuga,chatear só o mínimo,Ações de tornar,,,to annoy the bare minimum,Making it so,fastidiar lo mínimo,ほんのわずかにうんざりさせる
 agala,entusiasmar ao extremo,Ações de tornar,,,to excite to the extreme,Making it so,entusiasmar al extremo,極限まで熱中させる
-agela,entusiasmar muito,Ações de tornar,,,to excite a lot,Making it so,entusiasmar mucho,とても熱中させる
+agela,entusiasmar muito,Ações de tornar,,,to excite a lot,Making it so,entusiasmar mucho,大いに熱中させる
 agila,entusiasmar,Ações de tornar,,,"to excite, to enthuse",Making it so,entusiasmar,熱中させる
 agola,entusiasmar um pouco,Ações de tornar,,,to excite a little,Making it so,entusiasmar un poco,少し熱中させる
 agula,entusiasmar só o mínimo,Ações de tornar,,,to excite the bare minimum,Making it so,entusiasmar lo mínimo,ほんのわずかに熱中させる
 alaga,entediar ao extremo,Ações de tornar,,,to bore to the extreme,Making it so,aburrir al extremo,極限まで退屈させる
-alega,entediar muito,Ações de tornar,,,to bore a lot,Making it so,aburrir mucho,とても退屈させる
+alega,entediar muito,Ações de tornar,,,to bore a lot,Making it so,aburrir mucho,大いに退屈させる
 aliga,entediar,Ações de tornar,,,to bore,Making it so,aburrir,退屈させる
 aloga,entediar um pouco,Ações de tornar,,,to bore a little,Making it so,aburrir un poco,少し退屈させる
 aluga,entediar só o mínimo,Ações de tornar,,,to bore the bare minimum,Making it so,aburrir lo mínimo,ほんのわずかに退屈させる
 araga,cansar ao extremo,Ações de tornar,,,to tire to the extreme,Making it so,cansar al extremo,極限まで疲れさせる
-arega,cansar muito,Ações de tornar,,,to tire a lot,Making it so,cansar mucho,とても疲れさせる
+arega,cansar muito,Ações de tornar,,,to tire a lot,Making it so,cansar mucho,大いに疲れさせる
 ariga,cansar,Ações de tornar,,,to tire,Making it so,cansar,疲れさせる
 aroga,cansar um pouco,Ações de tornar,,,to tire a little,Making it so,cansar un poco,少し疲れさせる
 aruga,cansar só o mínimo,Ações de tornar,,,to tire the bare minimum,Making it so,cansar lo mínimo,ほんのわずかに疲れさせる
 agasa,fortalecer ao extremo,Ações de tornar,,,to strengthen to the extreme,Making it so,fortalecer al extremo,極限まで強化する
-agesa,fortalecer muito,Ações de tornar,,,to strengthen a lot,Making it so,fortalecer mucho,とても強化する
+agesa,fortalecer muito,Ações de tornar,,,to strengthen a lot,Making it so,fortalecer mucho,大いに強化する
 agisa,deixar forte,Ações de tornar,,,to make strong,Making it so,poner fuerte,強くする
 agosa,fortalecer um pouco,Ações de tornar,,,to strengthen a little,Making it so,fortalecer un poco,少し強化する
 agusa,fortalecer só o mínimo,Ações de tornar,,,to strengthen the bare minimum,Making it so,fortalecer lo mínimo,ほんのわずかに強化する
 asaga,enfraquecer ao extremo,Ações de tornar,,,to weaken to the extreme,Making it so,debilitar al extremo,極限まで弱める
-asega,enfraquecer muito,Ações de tornar,,,to weaken a lot,Making it so,debilitar mucho,とても弱める
+asega,enfraquecer muito,Ações de tornar,,,to weaken a lot,Making it so,debilitar mucho,大いに弱める
 asiga,deixar fraco,Ações de tornar,,,to make weak,Making it so,poner débil,弱くする
 asoga,enfraquecer um pouco,Ações de tornar,,,to weaken a little,Making it so,debilitar un poco,少し弱める
 asuga,enfraquecer só o mínimo,Ações de tornar,,,to weaken the bare minimum,Making it so,debilitar lo mínimo,ほんのわずかに弱める
 agaxa,intensificar ao extremo,Ações de tornar,,,to intensify to the extreme,Making it so,intensificar al extremo,極限まで強める
-agexa,intensificar muito,Ações de tornar,,,to intensify a lot,Making it so,intensificar mucho,とても強める
+agexa,intensificar muito,Ações de tornar,,,to intensify a lot,Making it so,intensificar mucho,大いに強める
 agixa,deixar intenso,Ações de tornar,,,to make intense,Making it so,poner intenso,激しくする
 agoxa,intensificar um pouco,Ações de tornar,,,to intensify a little,Making it so,intensificar un poco,少し強める
 aguxa,intensificar só o mínimo,Ações de tornar,,,to intensify the bare minimum,Making it so,intensificar lo mínimo,ほんのわずかに強める
 axaga,suavizar ao extremo,Ações de tornar,,,to soften to the extreme,Making it so,suavizar al extremo,極限まで和らげる
-axega,suavizar muito,Ações de tornar,,,to soften a lot,Making it so,suavizar mucho,とても和らげる
+axega,suavizar muito,Ações de tornar,,,to soften a lot,Making it so,suavizar mucho,大いに和らげる
 axiga,deixar suave,Ações de tornar,,,to make gentle,Making it so,poner suave,穏やかにする
 axoga,suavizar um pouco,Ações de tornar,,,to soften a little,Making it so,suavizar un poco,少し和らげる
 axuga,suavizar só o mínimo,Ações de tornar,,,to soften the bare minimum,Making it so,suavizar lo mínimo,ほんのわずかに和らげる
 agaya,encher de orgulho ao extremo,Ações de tornar,,,to make proud to the extreme,Making it so,llenar de orgullo al extremo,極限まで誇らしくさせる
-ageya,encher de orgulho muito,Ações de tornar,,,to make proud a lot,Making it so,llenar de orgullo mucho,とても誇らしくさせる
+ageya,encher de orgulho muito,Ações de tornar,,,to make proud a lot,Making it so,llenar de orgullo mucho,大いに誇らしくさせる
 agiya,encher de orgulho,Ações de tornar,,,to make proud,Making it so,llenar de orgullo,誇らしくさせる
 agoya,encher de orgulho um pouco,Ações de tornar,,,to make proud a little,Making it so,llenar de orgullo un poco,少し誇らしくさせる
 aguya,encher de orgulho só o mínimo,Ações de tornar,,,to make proud the bare minimum,Making it so,llenar de orgullo lo mínimo,ほんのわずかに誇らしくさせる
 ayaga,envergonhar ao extremo,Ações de tornar,,,to embarrass to the extreme,Making it so,avergonzar al extremo,極限まで恥をかかせる
-ayega,envergonhar muito,Ações de tornar,,,to embarrass a lot,Making it so,avergonzar mucho,とても恥をかかせる
+ayega,envergonhar muito,Ações de tornar,,,to embarrass a lot,Making it so,avergonzar mucho,大いに恥をかかせる
 ayiga,envergonhar,Ações de tornar,,,to embarrass,Making it so,avergonzar,恥をかかせる
 ayoga,envergonhar um pouco,Ações de tornar,,,to embarrass a little,Making it so,avergonzar un poco,少し恥をかかせる
 ayuga,envergonhar só o mínimo,Ações de tornar,,,to embarrass the bare minimum,Making it so,avergonzar lo mínimo,ほんのわずかに恥をかかせる
 akaha,silenciar ao extremo,Ações de tornar,,,to silence to the extreme,Making it so,silenciar al extremo,極限まで黙らせる
-akeha,silenciar muito,Ações de tornar,,,to silence a lot,Making it so,silenciar mucho,とても黙らせる
+akeha,silenciar muito,Ações de tornar,,,to silence a lot,Making it so,silenciar mucho,大いに黙らせる
 akiha,deixar em silêncio,Ações de tornar,,,to make silent,Making it so,dejar en silencio,静かにする
 akoha,silenciar um pouco,Ações de tornar,,,to silence a little,Making it so,silenciar un poco,少し黙らせる
 akuha,silenciar só o mínimo,Ações de tornar,,,to silence the bare minimum,Making it so,silenciar lo mínimo,ほんのわずかに黙らせる
 araha,falsificar ao extremo,Ações de tornar,,,to forge to the extreme,Making it so,falsificar al extremo,極限まで偽造する
-areha,falsificar muito,Ações de tornar,,,to forge a lot,Making it so,falsificar mucho,とても偽造する
+areha,falsificar muito,Ações de tornar,,,to forge a lot,Making it so,falsificar mucho,大いに偽造する
 ariha,falsificar,Ações de tornar,,,"to forge, to fake",Making it so,falsificar,偽造する
 aroha,falsificar um pouco,Ações de tornar,,,to forge a little,Making it so,falsificar un poco,少し偽造する
 aruha,falsificar só o mínimo,Ações de tornar,,,to forge the bare minimum,Making it so,falsificar lo mínimo,ほんのわずかに偽造する
 ahasa,blindar ao extremo,Ações de tornar,,,to armor to the extreme,Making it so,blindar al extremo,極限まで頑丈にする
-ahesa,blindar muito,Ações de tornar,,,to armor a lot,Making it so,blindar mucho,とても頑丈にする
+ahesa,blindar muito,Ações de tornar,,,to armor a lot,Making it so,blindar mucho,大いに頑丈にする
 ahisa,blindar,Ações de tornar,,,"to armor, to toughen",Making it so,blindar,頑丈にする
 ahosa,blindar um pouco,Ações de tornar,,,to armor a little,Making it so,blindar un poco,少し頑丈にする
 ahusa,blindar só o mínimo,Ações de tornar,,,to armor the bare minimum,Making it so,blindar lo mínimo,ほんのわずかに頑丈にする
 asaha,fragilizar ao extremo,Ações de tornar,,,to make fragile to the extreme,Making it so,fragilizar al extremo,極限までもろくする
-aseha,fragilizar muito,Ações de tornar,,,to make fragile a lot,Making it so,fragilizar mucho,とてももろくする
+aseha,fragilizar muito,Ações de tornar,,,to make fragile a lot,Making it so,fragilizar mucho,大いにもろくする
 asiha,fragilizar,Ações de tornar,,,to make fragile,Making it so,fragilizar,もろくする
 asoha,fragilizar um pouco,Ações de tornar,,,to make fragile a little,Making it so,fragilizar un poco,少しもろくする
 asuha,fragilizar só o mínimo,Ações de tornar,,,to make fragile the bare minimum,Making it so,fragilizar lo mínimo,ほんのわずかにもろくする
 ataha,adiar ao extremo,Ações de tornar,,,to postpone to the extreme,Making it so,aplazar al extremo,極限まで延期する
-ateha,adiar muito,Ações de tornar,,,to postpone a lot,Making it so,aplazar mucho,とても延期する
+ateha,adiar muito,Ações de tornar,,,to postpone a lot,Making it so,aplazar mucho,大いに延期する
 atiha,deixar para depois,Ações de tornar,,,to put off,Making it so,dejar para después,後回しにする
 atoha,adiar um pouco,Ações de tornar,,,to postpone a little,Making it so,aplazar un poco,少し延期する
 atuha,adiar só o mínimo,Ações de tornar,,,to postpone the bare minimum,Making it so,aplazar lo mínimo,ほんのわずかに延期する
 ahaxa,honrar ao extremo,Ações de tornar,,,to honor to the extreme,Making it so,honrar al extremo,極限まで名誉を与える
-ahexa,honrar muito,Ações de tornar,,,to honor a lot,Making it so,honrar mucho,とても名誉を与える
+ahexa,honrar muito,Ações de tornar,,,to honor a lot,Making it so,honrar mucho,大いに名誉を与える
 ahixa,honrar,Ações de tornar,,,to honor,Making it so,honrar,名誉を与える
 ahoxa,honrar um pouco,Ações de tornar,,,to honor a little,Making it so,honrar un poco,少し名誉を与える
 ahuxa,honrar só o mínimo,Ações de tornar,,,to honor the bare minimum,Making it so,honrar lo mínimo,ほんのわずかに名誉を与える
 axaha,desonrar ao extremo,Ações de tornar,,,to dishonor to the extreme,Making it so,deshonrar al extremo,極限まで名誉を傷つける
-axeha,desonrar muito,Ações de tornar,,,to dishonor a lot,Making it so,deshonrar mucho,とても名誉を傷つける
+axeha,desonrar muito,Ações de tornar,,,to dishonor a lot,Making it so,deshonrar mucho,大いに名誉を傷つける
 axiha,desonrar,Ações de tornar,,,to dishonor,Making it so,deshonrar,名誉を傷つける
 axoha,desonrar um pouco,Ações de tornar,,,to dishonor a little,Making it so,deshonrar un poco,少し名誉を傷つける
 axuha,desonrar só o mínimo,Ações de tornar,,,to dishonor the bare minimum,Making it so,deshonrar lo mínimo,ほんのわずかに名誉を傷つける
 ahaza,convencer ao extremo,Ações de tornar,,,to convince to the extreme,Making it so,convencer al extremo,極限まで説得する
-aheza,convencer muito,Ações de tornar,,,to convince a lot,Making it so,convencer mucho,とても説得する
+aheza,convencer muito,Ações de tornar,,,to convince a lot,Making it so,convencer mucho,大いに説得する
 ahiza,dar certeza,Ações de tornar,,,to make certain,Making it so,dar certeza,確信させる
 ahoza,convencer um pouco,Ações de tornar,,,to convince a little,Making it so,convencer un poco,少し説得する
 ahuza,convencer só o mínimo,Ações de tornar,,,to convince the bare minimum,Making it so,convencer lo mínimo,ほんのわずかに説得する
 akala,organizar ao extremo,Ações de tornar,,,to organize to the extreme,Making it so,organizar al extremo,極限まで整理する
-akela,organizar muito,Ações de tornar,,,to organize a lot,Making it so,organizar mucho,とても整理する
+akela,organizar muito,Ações de tornar,,,to organize a lot,Making it so,organizar mucho,大いに整理する
 akila,deixar organizado,Ações de tornar,,,to make tidy,Making it so,dejar ordenado,整然とさせる
 akola,organizar um pouco,Ações de tornar,,,to organize a little,Making it so,organizar un poco,少し整理する
 akula,organizar só o mínimo,Ações de tornar,,,to organize the bare minimum,Making it so,organizar lo mínimo,ほんのわずかに整理する
 alaka,bagunçar ao extremo,Ações de tornar,,,to mess up to the extreme,Making it so,desordenar al extremo,極限まで散らかす
-aleka,bagunçar muito,Ações de tornar,,,to mess up a lot,Making it so,desordenar mucho,とても散らかす
+aleka,bagunçar muito,Ações de tornar,,,to mess up a lot,Making it so,desordenar mucho,大いに散らかす
 alika,deixar bagunçado,Ações de tornar,,,to make messy,Making it so,dejar desordenado,乱雑にする
 aloka,bagunçar um pouco,Ações de tornar,,,to mess up a little,Making it so,desordenar un poco,少し散らかす
 aluka,bagunçar só o mínimo,Ações de tornar,,,to mess up the bare minimum,Making it so,desordenar lo mínimo,ほんのわずかに散らかす
 akana,simplificar ao extremo,Ações de tornar,,,to simplify to the extreme,Making it so,simplificar al extremo,極限まで簡素化する
-akena,simplificar muito,Ações de tornar,,,to simplify a lot,Making it so,simplificar mucho,とても簡素化する
+akena,simplificar muito,Ações de tornar,,,to simplify a lot,Making it so,simplificar mucho,大いに簡素化する
 akina,deixar simples,Ações de tornar,,,to make simple,Making it so,dejar simple,簡単な形にする
 akona,simplificar um pouco,Ações de tornar,,,to simplify a little,Making it so,simplificar un poco,少し簡素化する
 akuna,simplificar só o mínimo,Ações de tornar,,,to simplify the bare minimum,Making it so,simplificar lo mínimo,ほんのわずかに簡素化する
 anaka,complicar ao extremo,Ações de tornar,,,to complicate to the extreme,Making it so,complicar al extremo,極限まで複雑にする
-aneka,complicar muito,Ações de tornar,,,to complicate a lot,Making it so,complicar mucho,とても複雑にする
+aneka,complicar muito,Ações de tornar,,,to complicate a lot,Making it so,complicar mucho,大いに複雑にする
 anika,complicar,Ações de tornar,,,to complicate,Making it so,complicar,複雑にする
 anoka,complicar um pouco,Ações de tornar,,,to complicate a little,Making it so,complicar un poco,少し複雑にする
 anuka,complicar só o mínimo,Ações de tornar,,,to complicate the bare minimum,Making it so,complicar lo mínimo,ほんのわずかに複雑にする
 akapa,formalizar ao extremo,Ações de tornar,,,to formalize to the extreme,Making it so,formalizar al extremo,極限まで正式にする
-akepa,formalizar muito,Ações de tornar,,,to formalize a lot,Making it so,formalizar mucho,とても正式にする
+akepa,formalizar muito,Ações de tornar,,,to formalize a lot,Making it so,formalizar mucho,大いに正式にする
 akipa,formalizar,Ações de tornar,,,to formalize,Making it so,formalizar,正式にする
 akopa,formalizar um pouco,Ações de tornar,,,to formalize a little,Making it so,formalizar un poco,少し正式にする
 akupa,formalizar só o mínimo,Ações de tornar,,,to formalize the bare minimum,Making it so,formalizar lo mínimo,ほんのわずかに正式にする
 akara,embelezar ao extremo,Ações de tornar,,,to beautify to the extreme,Making it so,embellecer al extremo,極限まで美しくする
-akera,embelezar muito,Ações de tornar,,,to beautify a lot,Making it so,embellecer mucho,とても美しくする
+akera,embelezar muito,Ações de tornar,,,to beautify a lot,Making it so,embellecer mucho,大いに美しくする
 akira,embelezar,Ações de tornar,,,to beautify,Making it so,embellecer,美しくする
 akora,embelezar um pouco,Ações de tornar,,,to beautify a little,Making it so,embellecer un poco,少し美しくする
 akura,embelezar só o mínimo,Ações de tornar,,,to beautify the bare minimum,Making it so,embellecer lo mínimo,ほんのわずかに美しくする
 araka,enfear ao extremo,Ações de tornar,,,to make ugly to the extreme,Making it so,afear al extremo,極限まで醜くする
-areka,enfear muito,Ações de tornar,,,to make ugly a lot,Making it so,afear mucho,とても醜くする
+areka,enfear muito,Ações de tornar,,,to make ugly a lot,Making it so,afear mucho,大いに醜くする
 arika,enfear,Ações de tornar,,,to make ugly,Making it so,afear,醜くする
 aroka,enfear um pouco,Ações de tornar,,,to make ugly a little,Making it so,afear un poco,少し醜くする
 aruka,enfear só o mínimo,Ações de tornar,,,to make ugly the bare minimum,Making it so,afear lo mínimo,ほんのわずかに醜くする
 akaya,alertar ao extremo,Ações de tornar,,,to alert to the extreme,Making it so,alertar al extremo,極限まで警戒させる
-akeya,alertar muito,Ações de tornar,,,to alert a lot,Making it so,alertar mucho,とても警戒させる
+akeya,alertar muito,Ações de tornar,,,to alert a lot,Making it so,alertar mucho,大いに警戒させる
 akiya,deixar atento,Ações de tornar,,,to make attentive,Making it so,poner atento,注意深くさせる
 akoya,alertar um pouco,Ações de tornar,,,to alert a little,Making it so,alertar un poco,少し警戒させる
 akuya,alertar só o mínimo,Ações de tornar,,,to alert the bare minimum,Making it so,alertar lo mínimo,ほんのわずかに警戒させる
 ayaka,distrair ao extremo,Ações de tornar,,,to distract to the extreme,Making it so,distraer al extremo,極限まで気を散らす
-ayeka,distrair muito,Ações de tornar,,,to distract a lot,Making it so,distraer mucho,とても気を散らす
+ayeka,distrair muito,Ações de tornar,,,to distract a lot,Making it so,distraer mucho,大いに気を散らす
 ayika,distrair,Ações de tornar,,,to distract,Making it so,distraer,気を散らす
 ayoka,distrair um pouco,Ações de tornar,,,to distract a little,Making it so,distraer un poco,少し気を散らす
 ayuka,distrair só o mínimo,Ações de tornar,,,to distract the bare minimum,Making it so,distraer lo mínimo,ほんのわずかに気を散らす
 alama,encorajar ao extremo,Ações de tornar,,,to encourage to the extreme,Making it so,animar a al extremo,極限まで勇気づける
-alema,encorajar muito,Ações de tornar,,,to encourage a lot,Making it so,animar a mucho,とても勇気づける
+alema,encorajar muito,Ações de tornar,,,to encourage a lot,Making it so,animar a mucho,大いに勇気づける
 alima,encorajar,Ações de tornar,,,"to encourage, to embolden",Making it so,"animar a, dar valor",勇気づける
 aloma,encorajar um pouco,Ações de tornar,,,to encourage a little,Making it so,animar a un poco,少し勇気づける
 aluma,encorajar só o mínimo,Ações de tornar,,,to encourage the bare minimum,Making it so,animar a lo mínimo,ほんのわずかに勇気づける
 amala,amedrontar ao extremo,Ações de tornar,,,to frighten to the extreme,Making it so,amedrentar al extremo,極限まで怖がらせる
-amela,amedrontar muito,Ações de tornar,,,to frighten a lot,Making it so,amedrentar mucho,とても怖がらせる
+amela,amedrontar muito,Ações de tornar,,,to frighten a lot,Making it so,amedrentar mucho,大いに怖がらせる
 amila,amedrontar,Ações de tornar,,,"to frighten, to scare off",Making it so,amedrentar,怖がらせる
 amola,amedrontar um pouco,Ações de tornar,,,to frighten a little,Making it so,amedrentar un poco,少し怖がらせる
 amula,amedrontar só o mínimo,Ações de tornar,,,to frighten the bare minimum,Making it so,amedrentar lo mínimo,ほんのわずかに怖がらせる
 alasa,encher ao extremo,Ações de tornar,,,to fill to the extreme,Making it so,llenar al extremo,極限まで満たす
-alesa,encher muito,Ações de tornar,,,to fill a lot,Making it so,llenar mucho,とても満たす
+alesa,encher muito,Ações de tornar,,,to fill a lot,Making it so,llenar mucho,大いに満たす
 alisa,deixar cheio,Ações de tornar,,,to make full,Making it so,dejar lleno,いっぱいにする
 alosa,encher um pouco,Ações de tornar,,,to fill a little,Making it so,llenar un poco,少し満たす
 alusa,encher só o mínimo,Ações de tornar,,,to fill the bare minimum,Making it so,llenar lo mínimo,ほんのわずかに満たす
 asala,esvaziar ao extremo,Ações de tornar,,,to empty to the extreme,Making it so,vaciar al extremo,極限まで空ける
-asela,esvaziar muito,Ações de tornar,,,to empty a lot,Making it so,vaciar mucho,とても空ける
+asela,esvaziar muito,Ações de tornar,,,to empty a lot,Making it so,vaciar mucho,大いに空ける
 asila,deixar vazio,Ações de tornar,,,to make empty,Making it so,dejar vacío,空っぽにする
 asola,esvaziar um pouco,Ações de tornar,,,to empty a little,Making it so,vaciar un poco,少し空ける
 asula,esvaziar só o mínimo,Ações de tornar,,,to empty the bare minimum,Making it so,vaciar lo mínimo,ほんのわずかに空ける
 alata,satisfazer ao extremo,Ações de tornar,,,to satisfy to the extreme,Making it so,satisfacer al extremo,極限まで満足させる
-aleta,satisfazer muito,Ações de tornar,,,to satisfy a lot,Making it so,satisfacer mucho,とても満足させる
+aleta,satisfazer muito,Ações de tornar,,,to satisfy a lot,Making it so,satisfacer mucho,大いに満足させる
 alita,satisfazer,Ações de tornar,,,to satisfy,Making it so,satisfacer,満足させる
 alota,satisfazer um pouco,Ações de tornar,,,to satisfy a little,Making it so,satisfacer un poco,少し満足させる
 aluta,satisfazer só o mínimo,Ações de tornar,,,to satisfy the bare minimum,Making it so,satisfacer lo mínimo,ほんのわずかに満足させる
 atala,frustrar ao extremo,Ações de tornar,,,to frustrate to the extreme,Making it so,frustrar al extremo,極限までがっかりさせる
-atela,frustrar muito,Ações de tornar,,,to frustrate a lot,Making it so,frustrar mucho,とてもがっかりさせる
+atela,frustrar muito,Ações de tornar,,,to frustrate a lot,Making it so,frustrar mucho,大いにがっかりさせる
 atila,deixar insatisfeito,Ações de tornar,,,to leave unsatisfied,Making it so,dejar insatisfecho,不満にさせる
 atola,frustrar um pouco,Ações de tornar,,,to frustrate a little,Making it so,frustrar un poco,少しがっかりさせる
 atula,frustrar só o mínimo,Ações de tornar,,,to frustrate the bare minimum,Making it so,frustrar lo mínimo,ほんのわずかにがっかりさせる
 alaya,molhar ao extremo,Ações de tornar,,,to wet to the extreme,Making it so,mojar al extremo,極限まで濡らす
-aleya,molhar muito,Ações de tornar,,,to wet a lot,Making it so,mojar mucho,とても濡らす
+aleya,molhar muito,Ações de tornar,,,to wet a lot,Making it so,mojar mucho,大いに濡らす
 aliya,deixar molhado,Ações de tornar,,,to make wet,Making it so,dejar mojado,びしょびしょにする
 aloya,molhar um pouco,Ações de tornar,,,to wet a little,Making it so,mojar un poco,少し濡らす
 aluya,molhar só o mínimo,Ações de tornar,,,to wet the bare minimum,Making it so,mojar lo mínimo,ほんのわずかに濡らす
 ayala,secar ao extremo,Ações de tornar,,,to dry to the extreme,Making it so,secar al extremo,極限まで乾かす
-ayela,secar muito,Ações de tornar,,,to dry a lot,Making it so,secar mucho,とても乾かす
+ayela,secar muito,Ações de tornar,,,to dry a lot,Making it so,secar mucho,大いに乾かす
 ayila,deixar seco,Ações de tornar,,,to make dry,Making it so,dejar seco,からからにする
 ayola,secar um pouco,Ações de tornar,,,to dry a little,Making it so,secar un poco,少し乾かす
 ayula,secar só o mínimo,Ações de tornar,,,to dry the bare minimum,Making it so,secar lo mínimo,ほんのわずかに乾かす
 amana,baratear ao extremo,Ações de tornar,,,to make cheaper to the extreme,Making it so,abaratar al extremo,極限まで安くする
-amena,baratear muito,Ações de tornar,,,to make cheaper a lot,Making it so,abaratar mucho,とても安くする
+amena,baratear muito,Ações de tornar,,,to make cheaper a lot,Making it so,abaratar mucho,大いに安くする
 amina,baratear,Ações de tornar,,,to make cheaper,Making it so,abaratar,安くする
 amona,baratear um pouco,Ações de tornar,,,to make cheaper a little,Making it so,abaratar un poco,少し安くする
 amuna,baratear só o mínimo,Ações de tornar,,,to make cheaper the bare minimum,Making it so,abaratar lo mínimo,ほんのわずかに安くする
 anama,encarecer ao extremo,Ações de tornar,,,to raise the price of to the extreme,Making it so,encarecer al extremo,極限まで値上げする
-anema,encarecer muito,Ações de tornar,,,to raise the price of a lot,Making it so,encarecer mucho,とても値上げする
+anema,encarecer muito,Ações de tornar,,,to raise the price of a lot,Making it so,encarecer mucho,大いに値上げする
 anima,encarecer,Ações de tornar,,,to raise the price of,Making it so,encarecer,値上げする
 anoma,encarecer um pouco,Ações de tornar,,,to raise the price of a little,Making it so,encarecer un poco,少し値上げする
 anuma,encarecer só o mínimo,Ações de tornar,,,to raise the price of the bare minimum,Making it so,encarecer lo mínimo,ほんのわずかに値上げする
 amapa,obrigar ao extremo,Ações de tornar,,,to force to the extreme,Making it so,obligar al extremo,極限まで強制する
-amepa,obrigar muito,Ações de tornar,,,to force a lot,Making it so,obligar mucho,とても強制する
+amepa,obrigar muito,Ações de tornar,,,to force a lot,Making it so,obligar mucho,大いに強制する
 amipa,deixar obrigatório,Ações de tornar,,,to make mandatory,Making it so,hacer obligatorio,必須にする
 amopa,obrigar um pouco,Ações de tornar,,,to force a little,Making it so,obligar un poco,少し強制する
 amupa,obrigar só o mínimo,Ações de tornar,,,to force the bare minimum,Making it so,obligar lo mínimo,ほんのわずかに強制する
 apama,dispensar ao extremo,Ações de tornar,,,to excuse from to the extreme,Making it so,eximir al extremo,極限まで免除する
-apema,dispensar muito,Ações de tornar,,,to excuse from a lot,Making it so,eximir mucho,とても免除する
+apema,dispensar muito,Ações de tornar,,,to excuse from a lot,Making it so,eximir mucho,大いに免除する
 apima,deixar opcional,Ações de tornar,,,to make optional,Making it so,hacer opcional,任意にする
 apoma,dispensar um pouco,Ações de tornar,,,to excuse from a little,Making it so,eximir un poco,少し免除する
 apuma,dispensar só o mínimo,Ações de tornar,,,to excuse from the bare minimum,Making it so,eximir lo mínimo,ほんのわずかに免除する
 amara,alegrar ao extremo,Ações de tornar,,,to cheer to the extreme,Making it so,alegrar al extremo,極限まで喜ばせる
-amera,alegrar muito,Ações de tornar,,,to cheer a lot,Making it so,alegrar mucho,とても喜ばせる
+amera,alegrar muito,Ações de tornar,,,to cheer a lot,Making it so,alegrar mucho,大いに喜ばせる
 amira,deixar feliz,Ações de tornar,,,to make happy,Making it so,poner feliz,幸せにする
 amora,alegrar um pouco,Ações de tornar,,,to cheer a little,Making it so,alegrar un poco,少し喜ばせる
 amura,alegrar só o mínimo,Ações de tornar,,,to cheer the bare minimum,Making it so,alegrar lo mínimo,ほんのわずかに喜ばせる
 arama,entristecer ao extremo,Ações de tornar,,,to sadden to the extreme,Making it so,entristecer al extremo,極限まで悲しませる
-arema,entristecer muito,Ações de tornar,,,to sadden a lot,Making it so,entristecer mucho,とても悲しませる
+arema,entristecer muito,Ações de tornar,,,to sadden a lot,Making it so,entristecer mucho,大いに悲しませる
 arima,deixar triste,Ações de tornar,,,to make sad,Making it so,poner triste,悲しい気持ちにする
 aroma,entristecer um pouco,Ações de tornar,,,to sadden a little,Making it so,entristecer un poco,少し悲しませる
 aruma,entristecer só o mínimo,Ações de tornar,,,to sadden the bare minimum,Making it so,entristecer lo mínimo,ほんのわずかに悲しませる
 amasa,normalizar ao extremo,Ações de tornar,,,to normalize to the extreme,Making it so,normalizar al extremo,極限まで正常にする
-amesa,normalizar muito,Ações de tornar,,,to normalize a lot,Making it so,normalizar mucho,とても正常にする
+amesa,normalizar muito,Ações de tornar,,,to normalize a lot,Making it so,normalizar mucho,大いに正常にする
 amisa,normalizar,Ações de tornar,,,to normalize,Making it so,normalizar,正常にする
 amosa,normalizar um pouco,Ações de tornar,,,to normalize a little,Making it so,normalizar un poco,少し正常にする
 amusa,normalizar só o mínimo,Ações de tornar,,,to normalize the bare minimum,Making it so,normalizar lo mínimo,ほんのわずかに正常にする
 amava,facilitar ao extremo,Ações de tornar,,,to make easier to the extreme,Making it so,facilitar al extremo,極限まで容易にする
-ameva,facilitar muito,Ações de tornar,,,to make easier a lot,Making it so,facilitar mucho,とても容易にする
+ameva,facilitar muito,Ações de tornar,,,to make easier a lot,Making it so,facilitar mucho,大いに容易にする
 amiva,facilitar,Ações de tornar,,,"to make easier, to facilitate",Making it so,facilitar,容易にする
 amova,facilitar um pouco,Ações de tornar,,,to make easier a little,Making it so,facilitar un poco,少し容易にする
 amuva,facilitar só o mínimo,Ações de tornar,,,to make easier the bare minimum,Making it so,facilitar lo mínimo,ほんのわずかに容易にする
 avama,dificultar ao extremo,Ações de tornar,,,to make harder to the extreme,Making it so,dificultar al extremo,極限まで難しくする
-avema,dificultar muito,Ações de tornar,,,to make harder a lot,Making it so,dificultar mucho,とても難しくする
+avema,dificultar muito,Ações de tornar,,,to make harder a lot,Making it so,dificultar mucho,大いに難しくする
 avima,dificultar,Ações de tornar,,,"to make harder, to hinder",Making it so,dificultar,難しくする
 avoma,dificultar um pouco,Ações de tornar,,,to make harder a little,Making it so,dificultar un poco,少し難しくする
 avuma,dificultar só o mínimo,Ações de tornar,,,to make harder the bare minimum,Making it so,dificultar lo mínimo,ほんのわずかに難しくする
 amaya,agradar ao extremo,Ações de tornar,,,to please to the extreme,Making it so,agradar al extremo,極限まで気に入られる
-ameya,agradar muito,Ações de tornar,,,to please a lot,Making it so,agradar mucho,とても気に入られる
+ameya,agradar muito,Ações de tornar,,,to please a lot,Making it so,agradar mucho,大いに気に入られる
 amiya,agradar,Ações de tornar,,,to please,Making it so,agradar,気に入られる
 amoya,agradar um pouco,Ações de tornar,,,to please a little,Making it so,agradar un poco,少し気に入られる
 amuya,agradar só o mínimo,Ações de tornar,,,to please the bare minimum,Making it so,agradar lo mínimo,ほんのわずかに気に入られる
 ayama,aborrecer ao extremo,Ações de tornar,,,to displease to the extreme,Making it so,disgustar al extremo,極限まで嫌がらせる
-ayema,aborrecer muito,Ações de tornar,,,to displease a lot,Making it so,disgustar mucho,とても嫌がらせる
+ayema,aborrecer muito,Ações de tornar,,,to displease a lot,Making it so,disgustar mucho,大いに嫌がらせる
 ayima,aborrecer,Ações de tornar,,,"to displease, to upset",Making it so,disgustar,嫌がらせる
 ayoma,aborrecer um pouco,Ações de tornar,,,to displease a little,Making it so,disgustar un poco,少し嫌がらせる
 ayuma,aborrecer só o mínimo,Ações de tornar,,,to displease the bare minimum,Making it so,disgustar lo mínimo,ほんのわずかに嫌がらせる
 anapa,enriquecer ao extremo,Ações de tornar,,,to enrich to the extreme,Making it so,enriquecer al extremo,極限まで豊かにする
-anepa,enriquecer muito,Ações de tornar,,,to enrich a lot,Making it so,enriquecer mucho,とても豊かにする
+anepa,enriquecer muito,Ações de tornar,,,to enrich a lot,Making it so,enriquecer mucho,大いに豊かにする
 anipa,enriquecer,Ações de tornar,,,"to enrich, to get rich",Making it so,enriquecer,豊かにする
 anopa,enriquecer um pouco,Ações de tornar,,,to enrich a little,Making it so,enriquecer un poco,少し豊かにする
 anupa,enriquecer só o mínimo,Ações de tornar,,,to enrich the bare minimum,Making it so,enriquecer lo mínimo,ほんのわずかに豊かにする
 apana,empobrecer ao extremo,Ações de tornar,,,to impoverish to the extreme,Making it so,empobrecer al extremo,極限まで貧しくする
-apena,empobrecer muito,Ações de tornar,,,to impoverish a lot,Making it so,empobrecer mucho,とても貧しくする
+apena,empobrecer muito,Ações de tornar,,,to impoverish a lot,Making it so,empobrecer mucho,大いに貧しくする
 apina,empobrecer,Ações de tornar,,,to impoverish,Making it so,empobrecer,貧しくする
 apona,empobrecer um pouco,Ações de tornar,,,to impoverish a little,Making it so,empobrecer un poco,少し貧しくする
 apuna,empobrecer só o mínimo,Ações de tornar,,,to impoverish the bare minimum,Making it so,empobrecer lo mínimo,ほんのわずかに貧しくする
 anasa,aumentar ao extremo,Ações de tornar,,,to increase to the extreme,Making it so,aumentar al extremo,極限まで増やす
-anesa,aumentar muito,Ações de tornar,,,to increase a lot,Making it so,aumentar mucho,とても増やす
+anesa,aumentar muito,Ações de tornar,,,to increase a lot,Making it so,aumentar mucho,大いに増やす
 anisa,deixar grande,Ações de tornar,,,to make big,Making it so,hacer grande,大きくする
 anosa,aumentar um pouco,Ações de tornar,,,to increase a little,Making it so,aumentar un poco,少し増やす
 anusa,aumentar só o mínimo,Ações de tornar,,,to increase the bare minimum,Making it so,aumentar lo mínimo,ほんのわずかに増やす
 asana,diminuir ao extremo,Ações de tornar,,,to reduce to the extreme,Making it so,disminuir al extremo,極限まで減らす
-asena,diminuir muito,Ações de tornar,,,to reduce a lot,Making it so,disminuir mucho,とても減らす
+asena,diminuir muito,Ações de tornar,,,to reduce a lot,Making it so,disminuir mucho,大いに減らす
 asina,deixar pequeno,Ações de tornar,,,to make small,Making it so,hacer pequeño,小さくする
 asona,diminuir um pouco,Ações de tornar,,,to reduce a little,Making it so,disminuir un poco,少し減らす
 asuna,diminuir só o mínimo,Ações de tornar,,,to reduce the bare minimum,Making it so,disminuir lo mínimo,ほんのわずかに減らす
 atana,antecipar ao extremo,Ações de tornar,,,to bring forward to the extreme,Making it so,adelantar al extremo,極限まで早める
-atena,antecipar muito,Ações de tornar,,,to bring forward a lot,Making it so,adelantar mucho,とても早める
+atena,antecipar muito,Ações de tornar,,,to bring forward a lot,Making it so,adelantar mucho,大いに早める
 atina,antecipar,Ações de tornar,,,to bring forward,Making it so,adelantar,早める
 atona,antecipar um pouco,Ações de tornar,,,to bring forward a little,Making it so,adelantar un poco,少し早める
 atuna,antecipar só o mínimo,Ações de tornar,,,to bring forward the bare minimum,Making it so,adelantar lo mínimo,ほんのわずかに早める
 anava,alisar ao extremo,Ações de tornar,,,to smooth to the extreme,Making it so,alisar al extremo,極限までならす
-aneva,alisar muito,Ações de tornar,,,to smooth a lot,Making it so,alisar mucho,とてもならす
+aneva,alisar muito,Ações de tornar,,,to smooth a lot,Making it so,alisar mucho,大いにならす
 aniva,"deixar liso, lixar",Ações de tornar,,,"to make smooth, to sand",Making it so,"dejar liso, lijar",なめらかにする
 anova,alisar um pouco,Ações de tornar,,,to smooth a little,Making it so,alisar un poco,少しならす
 anuva,alisar só o mínimo,Ações de tornar,,,to smooth the bare minimum,Making it so,alisar lo mínimo,ほんのわずかにならす
 avana,enrugar ao extremo,Ações de tornar,,,to wrinkle to the extreme,Making it so,arrugar al extremo,極限までしわにする
-avena,enrugar muito,Ações de tornar,,,to wrinkle a lot,Making it so,arrugar mucho,とてもしわにする
+avena,enrugar muito,Ações de tornar,,,to wrinkle a lot,Making it so,arrugar mucho,大いにしわにする
 avina,enrugar,Ações de tornar,,,"to wrinkle, to roughen",Making it so,arrugar,しわにする
 avona,enrugar um pouco,Ações de tornar,,,to wrinkle a little,Making it so,arrugar un poco,少ししわにする
 avuna,enrugar só o mínimo,Ações de tornar,,,to wrinkle the bare minimum,Making it so,arrugar lo mínimo,ほんのわずかにしわにする
 anaxa,alargar ao extremo,Ações de tornar,,,to widen to the extreme,Making it so,ensanchar al extremo,極限まで広げる
-anexa,alargar muito,Ações de tornar,,,to widen a lot,Making it so,ensanchar mucho,とても広げる
+anexa,alargar muito,Ações de tornar,,,to widen a lot,Making it so,ensanchar mucho,大いに広げる
 anixa,deixar largo,Ações de tornar,,,to make wide,Making it so,dejar ancho,幅広くする
 anoxa,alargar um pouco,Ações de tornar,,,to widen a little,Making it so,ensanchar un poco,少し広げる
 anuxa,alargar só o mínimo,Ações de tornar,,,to widen the bare minimum,Making it so,ensanchar lo mínimo,ほんのわずかに広げる
 axana,estreitar ao extremo,Ações de tornar,,,to narrow to the extreme,Making it so,estrechar al extremo,極限まで狭める
-axena,estreitar muito,Ações de tornar,,,to narrow a lot,Making it so,estrechar mucho,とても狭める
+axena,estreitar muito,Ações de tornar,,,to narrow a lot,Making it so,estrechar mucho,大いに狭める
 axina,deixar estreito,Ações de tornar,,,to make narrow,Making it so,dejar estrecho,狭くする
 axona,estreitar um pouco,Ações de tornar,,,to narrow a little,Making it so,estrechar un poco,少し狭める
 axuna,estreitar só o mínimo,Ações de tornar,,,to narrow the bare minimum,Making it so,estrechar lo mínimo,ほんのわずかに狭める
 anaya,aprofundar ao extremo,Ações de tornar,,,to deepen to the extreme,Making it so,profundizar al extremo,極限まで深める
-aneya,aprofundar muito,Ações de tornar,,,to deepen a lot,Making it so,profundizar mucho,とても深める
+aneya,aprofundar muito,Ações de tornar,,,to deepen a lot,Making it so,profundizar mucho,大いに深める
 aniya,deixar fundo,Ações de tornar,,,to make deep,Making it so,dejar profundo,深くする
 anoya,aprofundar um pouco,Ações de tornar,,,to deepen a little,Making it so,profundizar un poco,少し深める
 anuya,aprofundar só o mínimo,Ações de tornar,,,to deepen the bare minimum,Making it so,profundizar lo mínimo,ほんのわずかに深める
 anaza,erguer ao extremo,Ações de tornar,,,to raise to the extreme,Making it so,elevar al extremo,極限まで高くする
-aneza,erguer muito,Ações de tornar,,,to raise a lot,Making it so,elevar mucho,とても高くする
+aneza,erguer muito,Ações de tornar,,,to raise a lot,Making it so,elevar mucho,大いに高くする
 aniza,erguer,Ações de tornar,,,"to raise, to lift up",Making it so,"elevar, alzar",高くする
 anoza,erguer um pouco,Ações de tornar,,,to raise a little,Making it so,elevar un poco,少し高くする
 anuza,erguer só o mínimo,Ações de tornar,,,to raise the bare minimum,Making it so,elevar lo mínimo,ほんのわずかに高くする
 azana,rebaixar ao extremo,Ações de tornar,,,to lower to the extreme,Making it so,rebajar al extremo,極限まで下げる
-azena,rebaixar muito,Ações de tornar,,,to lower a lot,Making it so,rebajar mucho,とても下げる
+azena,rebaixar muito,Ações de tornar,,,to lower a lot,Making it so,rebajar mucho,大いに下げる
 azina,deixar baixo,Ações de tornar,,,to make low,Making it so,dejar bajo,低くする
 azona,rebaixar um pouco,Ações de tornar,,,to lower a little,Making it so,rebajar un poco,少し下げる
 azuna,rebaixar só o mínimo,Ações de tornar,,,to lower the bare minimum,Making it so,rebajar lo mínimo,ほんのわずかに下げる
 apasa,engrossar ao extremo,Ações de tornar,,,to thicken to the extreme,Making it so,engrosar al extremo,極限まで厚くする
-apesa,engrossar muito,Ações de tornar,,,to thicken a lot,Making it so,engrosar mucho,とても厚くする
+apesa,engrossar muito,Ações de tornar,,,to thicken a lot,Making it so,engrosar mucho,大いに厚くする
 apisa,deixar grosso,Ações de tornar,,,to make thick,Making it so,dejar grueso,分厚くする
 aposa,engrossar um pouco,Ações de tornar,,,to thicken a little,Making it so,engrosar un poco,少し厚くする
 apusa,engrossar só o mínimo,Ações de tornar,,,to thicken the bare minimum,Making it so,engrosar lo mínimo,ほんのわずかに厚くする
 asapa,afinar ao extremo,Ações de tornar,,,to thin to the extreme,Making it so,afinar al extremo,極限まで薄くする
-asepa,afinar muito,Ações de tornar,,,to thin a lot,Making it so,afinar mucho,とても薄くする
+asepa,afinar muito,Ações de tornar,,,to thin a lot,Making it so,afinar mucho,大いに薄くする
 asipa,deixar fino,Ações de tornar,,,to make thin and fine,Making it so,dejar fino,薄っぺらくする
 asopa,afinar um pouco,Ações de tornar,,,to thin a little,Making it so,afinar un poco,少し薄くする
 asupa,afinar só o mínimo,Ações de tornar,,,to thin the bare minimum,Making it so,afinar lo mínimo,ほんのわずかに薄くする
 avapa,inutilizar ao extremo,Ações de tornar,,,to render useless to the extreme,Making it so,inutilizar al extremo,極限まで役に立たなくする
-avepa,inutilizar muito,Ações de tornar,,,to render useless a lot,Making it so,inutilizar mucho,とても役に立たなくする
+avepa,inutilizar muito,Ações de tornar,,,to render useless a lot,Making it so,inutilizar mucho,大いに役に立たなくする
 avipa,inutilizar,Ações de tornar,,,to render useless,Making it so,inutilizar,役に立たなくする
 avopa,inutilizar um pouco,Ações de tornar,,,to render useless a little,Making it so,inutilizar un poco,少し役に立たなくする
 avupa,inutilizar só o mínimo,Ações de tornar,,,to render useless the bare minimum,Making it so,inutilizar lo mínimo,ほんのわずかに役に立たなくする
 apaxa,beneficiar ao extremo,Ações de tornar,,,to benefit to the extreme,Making it so,beneficiar al extremo,極限まで利益を与える
-apexa,beneficiar muito,Ações de tornar,,,to benefit a lot,Making it so,beneficiar mucho,とても利益を与える
+apexa,beneficiar muito,Ações de tornar,,,to benefit a lot,Making it so,beneficiar mucho,大いに利益を与える
 apixa,beneficiar,Ações de tornar,,,to benefit,Making it so,beneficiar,利益を与える
 apoxa,beneficiar um pouco,Ações de tornar,,,to benefit a little,Making it so,beneficiar un poco,少し利益を与える
 apuxa,beneficiar só o mínimo,Ações de tornar,,,to benefit the bare minimum,Making it so,beneficiar lo mínimo,ほんのわずかに利益を与える
 axapa,prejudicar ao extremo,Ações de tornar,,,to harm to the extreme,Making it so,perjudicar al extremo,極限まで害する
-axepa,prejudicar muito,Ações de tornar,,,to harm a lot,Making it so,perjudicar mucho,とても害する
+axepa,prejudicar muito,Ações de tornar,,,to harm a lot,Making it so,perjudicar mucho,大いに害する
 axipa,pôr em desvantagem,Ações de tornar,,,to put in a worse position,Making it so,poner en desventaja,損な立場にする
 axopa,prejudicar um pouco,Ações de tornar,,,to harm a little,Making it so,perjudicar un poco,少し害する
 axupa,prejudicar só o mínimo,Ações de tornar,,,to harm the bare minimum,Making it so,perjudicar lo mínimo,ほんのわずかに害する
 apaya,destacar ao extremo,Ações de tornar,,,to highlight to the extreme,Making it so,destacar al extremo,極限まで目立たせる
-apeya,destacar muito,Ações de tornar,,,to highlight a lot,Making it so,destacar mucho,とても目立たせる
+apeya,destacar muito,Ações de tornar,,,to highlight a lot,Making it so,destacar mucho,大いに目立たせる
 apiya,deixar especial,Ações de tornar,,,to make special,Making it so,hacer especial,特別にする
 apoya,destacar um pouco,Ações de tornar,,,to highlight a little,Making it so,destacar un poco,少し目立たせる
 apuya,destacar só o mínimo,Ações de tornar,,,to highlight the bare minimum,Making it so,destacar lo mínimo,ほんのわずかに目立たせる
 ayapa,banalizar ao extremo,Ações de tornar,,,to trivialize to the extreme,Making it so,banalizar al extremo,極限までありふれたものにする
-ayepa,banalizar muito,Ações de tornar,,,to trivialize a lot,Making it so,banalizar mucho,とてもありふれたものにする
+ayepa,banalizar muito,Ações de tornar,,,to trivialize a lot,Making it so,banalizar mucho,大いにありふれたものにする
 ayipa,banalizar,Ações de tornar,,,to trivialize,Making it so,banalizar,ありふれたものにする
 ayopa,banalizar um pouco,Ações de tornar,,,to trivialize a little,Making it so,banalizar un poco,少しありふれたものにする
 ayupa,banalizar só o mínimo,Ações de tornar,,,to trivialize the bare minimum,Making it so,banalizar lo mínimo,ほんのわずかにありふれたものにする
 arasa,endurecer ao extremo,Ações de tornar,,,to harden to the extreme,Making it so,endurecer al extremo,極限まで硬くする
-aresa,endurecer muito,Ações de tornar,,,to harden a lot,Making it so,endurecer mucho,とても硬くする
+aresa,endurecer muito,Ações de tornar,,,to harden a lot,Making it so,endurecer mucho,大いに硬くする
 arisa,deixar duro,Ações de tornar,,,to make hard,Making it so,dejar duro,硬い状態にする
 arosa,endurecer um pouco,Ações de tornar,,,to harden a little,Making it so,endurecer un poco,少し硬くする
 arusa,endurecer só o mínimo,Ações de tornar,,,to harden the bare minimum,Making it so,endurecer lo mínimo,ほんのわずかに硬くする
 asara,amolecer ao extremo,Ações de tornar,,,to soften to the extreme,Making it so,ablandar al extremo,極限まで柔らかくする
-asera,amolecer muito,Ações de tornar,,,to soften a lot,Making it so,ablandar mucho,とても柔らかくする
+asera,amolecer muito,Ações de tornar,,,to soften a lot,Making it so,ablandar mucho,大いに柔らかくする
 asira,deixar mole,Ações de tornar,,,to make soft,Making it so,dejar blando,ふにゃふにゃにする
 asora,amolecer um pouco,Ações de tornar,,,to soften a little,Making it so,ablandar un poco,少し柔らかくする
 asura,amolecer só o mínimo,Ações de tornar,,,to soften the bare minimum,Making it so,ablandar lo mínimo,ほんのわずかに柔らかくする
 arata,amansar ao extremo,Ações de tornar,,,to tame to the extreme,Making it so,amansar al extremo,極限まで手なずける
-areta,amansar muito,Ações de tornar,,,to tame a lot,Making it so,amansar mucho,とても手なずける
+areta,amansar muito,Ações de tornar,,,to tame a lot,Making it so,amansar mucho,大いに手なずける
 arita,"amansar, domar",Ações de tornar,,,to tame,Making it so,"amansar, domar",手なずける
 arota,amansar um pouco,Ações de tornar,,,to tame a little,Making it so,amansar un poco,少し手なずける
 aruta,amansar só o mínimo,Ações de tornar,,,to tame the bare minimum,Making it so,amansar lo mínimo,ほんのわずかに手なずける
 atara,atiçar ao extremo,Ações de tornar,,,to stir up to the extreme,Making it so,azuzar al extremo,極限までけしかける
-atera,atiçar muito,Ações de tornar,,,to stir up a lot,Making it so,azuzar mucho,とてもけしかける
+atera,atiçar muito,Ações de tornar,,,to stir up a lot,Making it so,azuzar mucho,大いにけしかける
 atira,atiçar,Ações de tornar,,,"to stir up, to provoke",Making it so,azuzar,けしかける
 atora,atiçar um pouco,Ações de tornar,,,to stir up a little,Making it so,azuzar un poco,少しけしかける
 atura,atiçar só o mínimo,Ações de tornar,,,to stir up the bare minimum,Making it so,azuzar lo mínimo,ほんのわずかにけしかける
 axara,fazer sofrer ao extremo,Ações de tornar,,,to torment to the extreme,Making it so,hacer sufrir al extremo,極限まで苦しめる
-axera,fazer sofrer muito,Ações de tornar,,,to torment a lot,Making it so,hacer sufrir mucho,とても苦しめる
+axera,fazer sofrer muito,Ações de tornar,,,to torment a lot,Making it so,hacer sufrir mucho,大いに苦しめる
 axira,fazer sofrer,Ações de tornar,,,to torment,Making it so,hacer sufrir,苦しめる
 axora,fazer sofrer um pouco,Ações de tornar,,,to torment a little,Making it so,hacer sufrir un poco,少し苦しめる
 axura,fazer sofrer só o mínimo,Ações de tornar,,,to torment the bare minimum,Making it so,hacer sufrir lo mínimo,ほんのわずかに苦しめる
 araya,cozinhar ao extremo,Ações de tornar,,,to cook to the extreme,Making it so,cocinar al extremo,極限まで煮る
-areya,cozinhar muito,Ações de tornar,,,to cook a lot,Making it so,cocinar mucho,とても煮る
+areya,cozinhar muito,Ações de tornar,,,to cook a lot,Making it so,cocinar mucho,大いに煮る
 ariya,deixar cozido,Ações de tornar,,,to cook through,Making it so,dejar cocido,火を通す
 aroya,cozinhar um pouco,Ações de tornar,,,to cook a little,Making it so,cocinar un poco,少し煮る
 aruya,cozinhar só o mínimo,Ações de tornar,,,to cook the bare minimum,Making it so,cocinar lo mínimo,ほんのわずかに煮る
 araza,revelar ao extremo,Ações de tornar,,,to reveal to the extreme,Making it so,hacer visible al extremo,極限まで見えるようにする
-areza,revelar muito,Ações de tornar,,,to reveal a lot,Making it so,hacer visible mucho,とても見えるようにする
+areza,revelar muito,Ações de tornar,,,to reveal a lot,Making it so,hacer visible mucho,大いに見えるようにする
 ariza,revelar,Ações de tornar,,,"to reveal, to make visible",Making it so,"hacer visible, revelar",見えるようにする
 aroza,revelar um pouco,Ações de tornar,,,to reveal a little,Making it so,hacer visible un poco,少し見えるようにする
 aruza,revelar só o mínimo,Ações de tornar,,,to reveal the bare minimum,Making it so,hacer visible lo mínimo,ほんのわずかに見えるようにする
 azara,ocultar ao extremo,Ações de tornar,,,to conceal to the extreme,Making it so,ocultar al extremo,極限まで見えなくする
-azera,ocultar muito,Ações de tornar,,,to conceal a lot,Making it so,ocultar mucho,とても見えなくする
+azera,ocultar muito,Ações de tornar,,,to conceal a lot,Making it so,ocultar mucho,大いに見えなくする
 azira,ocultar,Ações de tornar,,,"to conceal, to make invisible",Making it so,ocultar,見えなくする
 azora,ocultar um pouco,Ações de tornar,,,to conceal a little,Making it so,ocultar un poco,少し見えなくする
 azura,ocultar só o mínimo,Ações de tornar,,,to conceal the bare minimum,Making it so,ocultar lo mínimo,ほんのわずかに見えなくする
 asata,prolongar ao extremo,Ações de tornar,,,to prolong to the extreme,Making it so,prolongar al extremo,極限まで長引かせる
-aseta,prolongar muito,Ações de tornar,,,to prolong a lot,Making it so,prolongar mucho,とても長引かせる
+aseta,prolongar muito,Ações de tornar,,,to prolong a lot,Making it so,prolongar mucho,大いに長引かせる
 asita,prolongar,Ações de tornar,,,to prolong,Making it so,prolongar,長引かせる
 asota,prolongar um pouco,Ações de tornar,,,to prolong a little,Making it so,prolongar un poco,少し長引かせる
 asuta,prolongar só o mínimo,Ações de tornar,,,to prolong the bare minimum,Making it so,prolongar lo mínimo,ほんのわずかに長引かせる
 asaxa,alongar ao extremo,Ações de tornar,,,to lengthen to the extreme,Making it so,alargar en longitud al extremo,極限まで長くする
-asexa,alongar muito,Ações de tornar,,,to lengthen a lot,Making it so,alargar en longitud mucho,とても長くする
+asexa,alongar muito,Ações de tornar,,,to lengthen a lot,Making it so,alargar en longitud mucho,大いに長くする
 asixa,alongar,Ações de tornar,,,to lengthen,Making it so,alargar en longitud,長くする
 asoxa,alongar um pouco,Ações de tornar,,,to lengthen a little,Making it so,alargar en longitud un poco,少し長くする
 asuxa,alongar só o mínimo,Ações de tornar,,,to lengthen the bare minimum,Making it so,alargar en longitud lo mínimo,ほんのわずかに長くする
 axasa,encurtar ao extremo,Ações de tornar,,,to shorten to the extreme,Making it so,acortar al extremo,極限まで短くする
-axesa,encurtar muito,Ações de tornar,,,to shorten a lot,Making it so,acortar mucho,とても短くする
+axesa,encurtar muito,Ações de tornar,,,to shorten a lot,Making it so,acortar mucho,大いに短くする
 axisa,encurtar,Ações de tornar,,,to shorten,Making it so,acortar,短くする
 axosa,encurtar um pouco,Ações de tornar,,,to shorten a little,Making it so,acortar un poco,少し短くする
 axusa,encurtar só o mínimo,Ações de tornar,,,to shorten the bare minimum,Making it so,acortar lo mínimo,ほんのわずかに短くする
 asaza,sobrecarregar ao extremo,Ações de tornar,,,to weigh down to the extreme,Making it so,sobrecargar al extremo,極限まで重くする
-aseza,sobrecarregar muito,Ações de tornar,,,to weigh down a lot,Making it so,sobrecargar mucho,とても重くする
+aseza,sobrecarregar muito,Ações de tornar,,,to weigh down a lot,Making it so,sobrecargar mucho,大いに重くする
 asiza,sobrecarregar,Ações de tornar,,,"to weigh down, to overload",Making it so,sobrecargar,重くする
 asoza,sobrecarregar um pouco,Ações de tornar,,,to weigh down a little,Making it so,sobrecargar un poco,少し重くする
 asuza,sobrecarregar só o mínimo,Ações de tornar,,,to weigh down the bare minimum,Making it so,sobrecargar lo mínimo,ほんのわずかに重くする
 azasa,aliviar ao extremo,Ações de tornar,,,to lighten to the extreme,Making it so,aligerar al extremo,極限まで軽くする
-azesa,aliviar muito,Ações de tornar,,,to lighten a lot,Making it so,aligerar mucho,とても軽くする
+azesa,aliviar muito,Ações de tornar,,,to lighten a lot,Making it so,aligerar mucho,大いに軽くする
 azisa,aliviar,Ações de tornar,,,"to lighten, to relieve",Making it so,"aligerar, aliviar",軽くする
 azosa,aliviar um pouco,Ações de tornar,,,to lighten a little,Making it so,aligerar un poco,少し軽くする
 azusa,aliviar só o mínimo,Ações de tornar,,,to lighten the bare minimum,Making it so,aligerar lo mínimo,ほんのわずかに軽くする
 atava,proteger ao extremo,Ações de tornar,,,to protect to the extreme,Making it so,proteger al extremo,極限まで守る
-ateva,proteger muito,Ações de tornar,,,to protect a lot,Making it so,proteger mucho,とても守る
+ateva,proteger muito,Ações de tornar,,,to protect a lot,Making it so,proteger mucho,大いに守る
 ativa,deixar seguro,Ações de tornar,,,to make safe,Making it so,dejar seguro,安全にする
 atova,proteger um pouco,Ações de tornar,,,to protect a little,Making it so,proteger un poco,少し守る
 atuva,proteger só o mínimo,Ações de tornar,,,to protect the bare minimum,Making it so,proteger lo mínimo,ほんのわずかに守る
 avata,pôr em perigo ao extremo,Ações de tornar,,,to endanger to the extreme,Making it so,poner en peligro al extremo,極限まで危険にさらす
-aveta,pôr em perigo muito,Ações de tornar,,,to endanger a lot,Making it so,poner en peligro mucho,とても危険にさらす
+aveta,pôr em perigo muito,Ações de tornar,,,to endanger a lot,Making it so,poner en peligro mucho,大いに危険にさらす
 avita,pôr em perigo,Ações de tornar,,,to endanger,Making it so,poner en peligro,危険にさらす
 avota,pôr em perigo um pouco,Ações de tornar,,,to endanger a little,Making it so,poner en peligro un poco,少し危険にさらす
 avuta,pôr em perigo só o mínimo,Ações de tornar,,,to endanger the bare minimum,Making it so,poner en peligro lo mínimo,ほんのわずかに危険にさらす
 ataya,modernizar ao extremo,Ações de tornar,,,to modernize to the extreme,Making it so,modernizar al extremo,極限まで近代化する
-ateya,modernizar muito,Ações de tornar,,,to modernize a lot,Making it so,modernizar mucho,とても近代化する
+ateya,modernizar muito,Ações de tornar,,,to modernize a lot,Making it so,modernizar mucho,大いに近代化する
 atiya,modernizar,Ações de tornar,,,to modernize,Making it so,modernizar,近代化する
 atoya,modernizar um pouco,Ações de tornar,,,to modernize a little,Making it so,modernizar un poco,少し近代化する
 atuya,modernizar só o mínimo,Ações de tornar,,,to modernize the bare minimum,Making it so,modernizar lo mínimo,ほんのわずかに近代化する
 avaxa,afiar ao extremo,Ações de tornar,,,to sharpen to the extreme,Making it so,afilar al extremo,極限まで研ぐ
-avexa,afiar muito,Ações de tornar,,,to sharpen a lot,Making it so,afilar mucho,とても研ぐ
+avexa,afiar muito,Ações de tornar,,,to sharpen a lot,Making it so,afilar mucho,大いに研ぐ
 avixa,afiar,Ações de tornar,,,to sharpen,Making it so,afilar,研ぐ
 avoxa,afiar um pouco,Ações de tornar,,,to sharpen a little,Making it so,afilar un poco,少し研ぐ
 avuxa,afiar só o mínimo,Ações de tornar,,,to sharpen the bare minimum,Making it so,afilar lo mínimo,ほんのわずかに研ぐ
 axava,cegar a lâmina ao extremo,Ações de tornar,,,to blunt to the extreme,Making it so,desafilar al extremo,極限まで切れ味を鈍らせる
-axeva,cegar a lâmina muito,Ações de tornar,,,to blunt a lot,Making it so,desafilar mucho,とても切れ味を鈍らせる
+axeva,cegar a lâmina muito,Ações de tornar,,,to blunt a lot,Making it so,desafilar mucho,大いに切れ味を鈍らせる
 axiva,cegar a lâmina,Ações de tornar,,,"to blunt, to dull",Making it so,desafilar,切れ味を鈍らせる
 axova,cegar a lâmina um pouco,Ações de tornar,,,to blunt a little,Making it so,desafilar un poco,少し切れ味を鈍らせる
 axuva,cegar a lâmina só o mínimo,Ações de tornar,,,to blunt the bare minimum,Making it so,desafilar lo mínimo,ほんのわずかに切れ味を鈍らせる
 azaxa,embaçar ao extremo,Ações de tornar,,,to fog up to the extreme,Making it so,empañar al extremo,極限まで曇らせる
-azexa,embaçar muito,Ações de tornar,,,to fog up a lot,Making it so,empañar mucho,とても曇らせる
+azexa,embaçar muito,Ações de tornar,,,to fog up a lot,Making it so,empañar mucho,大いに曇らせる
 azixa,embaçar,Ações de tornar,,,"to fog up, to blur",Making it so,empañar,曇らせる
 azoxa,embaçar um pouco,Ações de tornar,,,to fog up a little,Making it so,empañar un poco,少し曇らせる
 azuxa,embaçar só o mínimo,Ações de tornar,,,to fog up the bare minimum,Making it so,empañar lo mínimo,ほんのわずかに曇らせる
 ayaza,refinar ao extremo,Ações de tornar,,,to refine to the extreme,Making it so,refinar al extremo,極限まで洗練させる
-ayeza,refinar muito,Ações de tornar,,,to refine a lot,Making it so,refinar mucho,とても洗練させる
+ayeza,refinar muito,Ações de tornar,,,to refine a lot,Making it so,refinar mucho,大いに洗練させる
 ayiza,refinar,Ações de tornar,,,to refine,Making it so,refinar,洗練させる
 ayoza,refinar um pouco,Ações de tornar,,,to refine a little,Making it so,refinar un poco,少し洗練させる
 ayuza,refinar só o mínimo,Ações de tornar,,,to refine the bare minimum,Making it so,refinar lo mínimo,ほんのわずかに洗練させる

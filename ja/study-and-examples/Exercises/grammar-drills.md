@@ -7,13 +7,13 @@
 ## 過去にする
 
 1. *Ba evu.* 私は働きます。
-2. *Bi ire.* 彼は眠ります。
+2. *Bi ire.* 彼は寝ます。
 3. *Abo eda pu yolu.* 私たちは浜辺へ行きます。
 
 <details><summary>答え</summary>
 
 1. *To evu.* 働きました。
-2. *Bi to ire.* 彼は眠りました。
+2. *Bi to ire.* 彼は寝ました。
 3. *Abo to eda pu yolu.* 私たちは浜辺へ行きました。
 
 </details>

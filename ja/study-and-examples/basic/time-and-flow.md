@@ -38,8 +38,8 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Bi pri ire. | 彼は眠っています。 |
-| Bi to pri ire. | 彼は眠っていました。 |
+| Bi pri ire. | 彼は寝ています。 |
+| Bi to pri ire. | 彼は寝ていました。 |
 
 ## もう、まだ、決して
 
@@ -57,7 +57,7 @@
 | ikoki | 日本語 |
 |---|---|
 | Bi eti to ida. | 彼はもう出かけました。 |
-| Bi ite pri ire. | 彼はまだ眠っています。 |
+| Bi ite pri ire. | 彼はまだ寝ています。 |
 | Bi klu buhi priso. | 彼女はコーヒーを決して飲みません。 |
 
 ## 前、後、間
@@ -73,7 +73,7 @@
 
 | ikoki | 日本語 |
 |---|---|
-| Ba oki atu ire. | 私は眠る前に読みます。 |
+| Ba oki atu ire. | 私は寝る前に読みます。 |
 | Ba afli ada sa duno tonu. | 十年前からここに住んでいます。 |
 | Te adi pi duno tonaru. | 十分で着きます。 |
 

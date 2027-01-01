@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · Português · [Español](../../es/news/roadmap.md) · [日本語](../../ja/news/roadmap.md)*
 
-_Versão 0.079b_
+_Versão 0.080a_
 
 Isto é uma direção, não uma promessa de datas.
 
@@ -16,7 +16,8 @@ Isto é uma direção, não uma promessa de datas.
 - A reforma completa do vocabulário: 309 tijolos, as palavras curtas que formam as outras, e as compostas que nascem deles.
 - Uma escrita própria, com algarismos, pontuação e fonte, dentro do tradutor.
 - As apostilas [básica](../../workbooks/ikoki-apostila-basica-pt.pdf), [intermediária](../../workbooks/ikoki-apostila-intermediaria-pt.pdf) e [avançada](../../workbooks/ikoki-apostila-avancada-pt.pdf), para imprimir, nas quatro línguas.
-- O japonês: o dicionário, o tradutor com os jogos, os documentos, as regras completas, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
+- O japonês: o dicionário, o tradutor com os jogos, os documentos, as regras completas, as trinta lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
+- O tradutor, testado com milhares de frases do dia a dia escritas por pessoas do projeto [Tatoeba](https://tatoeba.org), nas quatro línguas.
 
 ## Em andamento
 

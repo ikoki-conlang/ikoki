@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/09-s-domain.md) · [Português](../../pt/ontological-system/09-s-domain.md) · [Español](../../es/ontological-system/09-s-domain.md) · 日本語*
 
-_バージョン0.079b_
+_バージョン0.080a_
 
 [存在論の体系に戻る](../docs/09-ontological-system.md)
 

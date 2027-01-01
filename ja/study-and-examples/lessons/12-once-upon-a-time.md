@@ -40,14 +40,14 @@
 
 ***otu* は「突然」、*ulu* は「ついに」です。** どちらも文の最初に置きます：*Otu, zare ita*、突然、明かりが消えます。
 
-***ete* は、文がつくと「～する間」、時間がつくと「～の間」：** *ete be ire*、あなたが眠っている間。*ete uni tona*、二時間の間。***sa* は「～から」、*su* は「～まで」：** *sa uzita*、*su atizu*。
+***ete* は、文がつくと「～する間」、時間がつくと「～の間」：** *ete be ire*、あなたが寝ている間。*ete uni tona*、二時間の間。***sa* は「～から」、*su* は「～まで」：** *sa uzita*、*su atizu*。
 
 ## 声に出して読む
 
 | ikoki | 日本語 |
 |---|---|
 | Utu, pruti afli epi dire. | 昔々、うさぎが木の中に住んでいました。 |
-| Ba evu ete be ire. | あなたが眠っている間、私は働きます。 |
+| Ba evu ete be ire. | あなたが寝ている間、私は働きます。 |
 | To oki ete uni tona. | 二時間、本を読みました。 |
 | Ogi su atizu. | 明日まで待って。 |
 | Ba gi ada sa uzita. | 昨日からここにいます。 |

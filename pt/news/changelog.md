@@ -4,6 +4,15 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.080a (janeiro de 2027)
+
+A versão consolidada: os documentos, as lições, as apostilas, o dicionário e os programas combinam nas quatro línguas.
+
+- **Tradutores testados com frases reais:** milhares de frases do dia a dia escritas por pessoas do projeto [Tatoeba](https://tatoeba.org). A parte sem nenhuma palavra faltando: português 92%, espanhol 85%, inglês 85%, japonês 78% (era 62%).
+- **Tradutor, do japonês:** mais de 2.000 palavras e formas novas do dia a dia, e ele entende o japonês falado: formas curtas como *てる*, *ちゃった* e *なきゃ*, finais de frase e muito mais terminações de verbo.
+- **Tradutor, do português, do espanhol e do inglês:** nomes como Tom, Rosa e Clara continuam nomes, e muitos sinônimos próximos são reconhecidos. No português, *seu* agora vira *bim* quando o sujeito é ele ou ela.
+- **Japonês comparado com 150.000 frases do corpus Tanaka:** frases mais naturais, *寝る* no lugar de *眠る* no uso do dia a dia, e 223 leituras do dicionário corrigidas. Um falante nativo ainda não revisou: correções são bem-vindas.
+
 ## 0.079b (janeiro de 2027)
 
 - **Uma [página inicial](https://ikoki-conlang.github.io/ikoki/#pt)** nas quatro línguas, com o tradutor, as lições, as apostilas e os programas em um só lugar.

@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/news/roadmap.md) · [Español](../es/news/roadmap.md) · [日本語](../ja/news/roadmap.md)*
 
-_Version 0.079b_
+_Version 0.080a_
 
 This is a direction, not a promise of dates.
 
@@ -16,7 +16,8 @@ This is a direction, not a promise of dates.
 - A complete reform of the vocabulary: 309 bricks, the short words that build the others, and the compounds made from them.
 - A script of its own, with digits, punctuation and a font, inside the translator.
 - The [basic](../workbooks/ikoki-basic-workbook-en.pdf), [intermediate](../workbooks/ikoki-intermediate-workbook-en.pdf) and [advanced](../workbooks/ikoki-advanced-workbook-en.pdf) workbooks, to print, in the four languages.
-- Japanese: the dictionary, the translator with its games, the documentation, the complete rules, the ten lessons and a [page to practice](https://ikoki-conlang.github.io/ikoki/ja/).
+- Japanese: the dictionary, the translator with its games, the documentation, the complete rules, the thirty lessons and a [page to practice](https://ikoki-conlang.github.io/ikoki/ja/).
+- The translator, tested with thousands of everyday sentences written by people of the [Tatoeba](https://tatoeba.org) project, in the four languages.
 
 ## In progress
 

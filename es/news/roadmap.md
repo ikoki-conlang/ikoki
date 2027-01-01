@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · [Português](../../pt/news/roadmap.md) · Español · [日本語](../../ja/news/roadmap.md)*
 
-_Versión 0.079b_
+_Versión 0.080a_
 
 Esto es una dirección, no una promesa de fechas.
 
@@ -16,7 +16,8 @@ Esto es una dirección, no una promesa de fechas.
 - La reforma completa del vocabulario: 309 ladrillos, las palabras cortas que forman las otras, y las compuestas que nacen de ellos.
 - Una escritura propia, con cifras, puntuación y fuente, dentro del traductor.
 - Los cuadernos [básico](../../workbooks/ikoki-cuaderno-basico-es.pdf), [intermedio](../../workbooks/ikoki-cuaderno-intermedio-es.pdf) y [avanzado](../../workbooks/ikoki-cuaderno-avanzado-es.pdf), para imprimir, en las cuatro lenguas.
-- El japonés: el diccionario, el traductor con sus juegos, los documentos, las reglas completas, las diez lecciones y una [página para practicar](https://ikoki-conlang.github.io/ikoki/ja/).
+- El japonés: el diccionario, el traductor con sus juegos, los documentos, las reglas completas, las treinta lecciones y una [página para practicar](https://ikoki-conlang.github.io/ikoki/ja/).
+- El traductor, probado con miles de frases del día a día escritas por personas del proyecto [Tatoeba](https://tatoeba.org), en las cuatro lenguas.
 
 ## En curso
 

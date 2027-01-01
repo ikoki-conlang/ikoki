@@ -36,18 +36,18 @@
 
 **主語は一度だけ。** 後半も同じ人のことなら、言わなくてかまいません：*Ba gle priso, lo hu gle prusu.*
 
-***pri* は、している最中の動作です：** *Bi pri ire*、彼女は眠っています。
+***pri* は、している最中の動作です：** *Bi pri ire*、彼女は寝ています。
 
 ## 声に出して読む
 
 | ikoki | 日本語 |
 |---|---|
 | Ba gle priso, lo hu gle prusu. | コーヒーは好きですが、お茶は好きではありません。 |
-| Te ire, alu gi uriga. | 疲れているので、眠ります。 |
+| Te ire, alu gi uriga. | 疲れているので、寝ます。 |
 | Li telu izu, ba ge pi diso. | 雨が降ったら、家にいます。 |
 | Mi vi be ade po ba. | あなたに一緒に来てほしいです。 |
 | Ake vi be gi uriga. | あなたが疲れていることは知っています。 |
-| Bi pri ire. | 彼女は眠っています。 |
+| Bi pri ire. | 彼女は寝ています。 |
 | Be kima ke? | どう思いますか？ |
 | Ba gla be. | あなたを愛しています。 |
 | Ba gle da gori. | 私はこの音楽が好きです。 |

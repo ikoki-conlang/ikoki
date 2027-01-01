@@ -2,7 +2,7 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · [Español](../../es/docs/08-expanded-grammar-vcv.md) · 日本語*
 
-_バージョン0.079b_
+_バージョン0.080a_
 
 ## 形
 
@@ -133,7 +133,7 @@ _バージョン0.079b_
 |---|---|---|---|---|---|
 | **A** |  | *are* ～の周りにいる | *ari* 生まれる | *aro* 進化する | *aru* 現れる |
 | **E** | *era* 離れている | *ere* 同じままでいる | *eri* 目を覚ます | *ero* 硬くする | *eru* 温める |
-| **I** | *ira* 死ぬ | *ire* 眠る | *iri* 存在する | *iro* 治す | *iru* 強くする |
+| **I** | *ira* 死ぬ | *ire* 寝る | *iri* 存在する | *iro* 治す | *iru* 強くする |
 | **O** | *ora* 後退する | *ore* 柔らかくする | *ori* 病気になる | *oro* 約 | *oru* 溶け合う |
 | **U** | *ura* 消える | *ure* 冷ます | *uri* 弱める | *uro* 粉々に壊す | *uru* ～のようだ |
 

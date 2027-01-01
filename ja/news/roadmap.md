@@ -2,6 +2,8 @@
 
 *[English](../../news/roadmap.md) · [Português](../../pt/news/roadmap.md) · [Español](../../es/news/roadmap.md) · 日本語*
 
+_バージョン0.080a_
+
 これは進む方向で、日付の約束ではありません。
 
 ## できたこと
@@ -14,7 +16,8 @@
 - 語彙の全面的な見直し：ほかの単語を作る短い単語、309語のレンガと、そこから生まれる複合語。
 - 自分の文字と、その数字、句読点、フォント。
 - 四つの言語の[基礎](../../workbooks/ikoki-basic-workbook-ja.pdf)、[中級](../../workbooks/ikoki-intermediate-workbook-ja.pdf)、[上級](../../workbooks/ikoki-advanced-workbook-ja.pdf)のワークブック（印刷用）。
-- 日本語：辞書、翻訳機、ゲーム、説明のページ、完全な規則、十のレッスン、[練習のページ](https://ikoki-conlang.github.io/ikoki/ja/)。
+- 日本語：辞書、翻訳機、ゲーム、説明のページ、完全な規則、三十のレッスン、[練習のページ](https://ikoki-conlang.github.io/ikoki/ja/)。
+- 翻訳機：[Tatoeba](https://tatoeba.org)プロジェクトの人たちが書いた、数千の日常の文で、四つの言語をテストしました。
 
 ## 進めていること
 
