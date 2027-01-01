@@ -4,6 +4,16 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.076a (December 2026)
+
+A version that brings every document up to date with the new vocabulary.
+
+- **The rules** no longer teach what the reform left behind, such as the change from A to O between name and action, and the examples of the scale now use rows that really go from A to U.
+- **Documents:** the tables of the L family, which had come out broken, the word counts and the row exercise are fixed in the four languages.
+- **It hurts** is now *eribovi* in the rules too: *bam bosa eribovi*, my head hurts.
+- **Japanese practice page:** its 300 words, which were still the old ones, are now the current ones.
+- **Translator:** sharing the image of a sentence works again.
+
 ## 0.075a (December 2026)
 
 A version for the translator only. No word of the language changed.

@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/08-expanded-grammar-vcv.md) · [Español](../es/docs/08-expanded-grammar-vcv.md) · [日本語](../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## The shape
 
-Words that open and close with a vowel are actions and relations. There are 469 of them, in two shapes: vowel, consonant, vowel (*asu*) and vowel, two consonants, vowel (*akri*).
+Words that open and close with a vowel are actions and relations. There are 535 of them, in two shapes: vowel, consonant, vowel (*asu*) and vowel, two consonants, vowel (*akri*).
 
 ## The mirror
 

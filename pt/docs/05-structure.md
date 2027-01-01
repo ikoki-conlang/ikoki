@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · Português · [Español](../../es/docs/05-structure.md) · [日本語](../../ja/docs/05-structure.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 ## Visão geral
 
@@ -13,7 +13,7 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Camada | Forma | O que faz | Palavras |
 |---|---|---|---|
 | Partículas | CV, CCV, VC, CVC | gramática | 175 |
-| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 532 |
+| Ações e relações | VCV, VCCV | o que acontece, e onde as coisas estão | 535 |
 | Verbos abstratos | aiCV, VCia | ações que não se veem | 146 |
 | Qualidades com contrário | VCVCV | como as coisas são | 1.534 |
 | Tornar e sentir | aCVCa, eCVCe | fazer ficar assim, sentir algo | 760 |
@@ -21,8 +21,8 @@ O Ikoki tem um conjunto de 17 assuntos, cinco graus e um espelho. A forma da pal
 | Contrário sem grau | oCiCo | aberto e fechado | 66 |
 | Palíndromos | igual de trás para a frente | ideias sem contrário e sem grau | 52 |
 | Nomes | CVCV | coisas, pessoas, lugares | 2.339 |
-| Palavras maiores | raiz e final, e outras | o que é mais específico | 2.529 |
-| Compostos | duas palavras ou mais | séries, como meses e árvores | 409 |
+| Palavras maiores | raiz e final, e outras | o que é mais específico | 2.545 |
+| Compostos | duas palavras ou mais | séries, como meses e árvores | 410 |
 
 ## Como se monta um tijolo
 
@@ -34,7 +34,7 @@ Veja *pudo*, pedra. É um dos 309 tijolos: palavras de quatro letras que também
 | segunda consoante | D | a parte do assunto: lugar, o chão |
 | as duas vogais | U, O | um time em cada sílaba: A, I, U de um lado, E, O do outro |
 
-As vogais do tijolo só separam uma palavra da outra. Nas palavras que não são tijolo, elas medem: *kaka* framework, *konivuso* biblioteca de código, *kaki* software, *konivosu* função de código, *kaku* linha de código, da maior à menor.
+As vogais do tijolo só separam uma palavra da outra. Nas palavras que não são tijolo, elas medem: *kaka* framework, *kaki* software, *kaku* linha de código, da maior à menor.
 
 ## Como se monta uma composta
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · Español · [日本語](../../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 Las primeras palabras que cualquiera necesita, y cómo las usa la gente al conversar.
 
@@ -108,7 +108,7 @@ La conversación deja de lado lo que está claro.
 | Uku mi priso? | ¿Quieres café? |
 | Te adi. | Voy a llegar. |
 | Ite hu. | Todavía no. |
-| La ba. | Yo también. |
+| Ba oso. | Yo también. |
 
 Una afirmación sin persona es sobre quien habla. Una pregunta sin persona es sobre quien escucha. Una acción sola es una orden: *Ade!* ¡Ven!
 

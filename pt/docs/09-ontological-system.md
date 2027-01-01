@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · Português · [Español](../../es/docs/09-ontological-system.md) · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 ## Visão geral
 
@@ -57,11 +57,13 @@ A mesma segunda consoante guarda o seu sentido em toda a língua: D na segunda p
 
 Uma família é uma tabela de cinco por cinco: a primeira vogal dá a linha, a última dá o grau. Poucas famílias estão cheias, e nem precisam estar.
 
-Aqui está K-K, conhecimento: os programas, do maior ao menor.
+Aqui está K-K, a programação, nas fileiras A, I e U. As colunas E e O ficam vazias: nessas fileiras elas misturariam os dois times de vogais, e essa forma é a dos tijolos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *konivuso* biblioteca de código | *kaki* software | *konivosu* função de código | *kaku* linha de código |
+| **A** | *kaka* framework |  | *kaki* software |  | *kaku* linha de código |
+| **I** | *kika* algoritmo |  | *kiki* comando |  | *kiku* constante de código |
+| **U** | *kuka* requisito |  | *kuki* compilação |  | *kuku* versão final |
 
 Três testes decidem se uma fileira é boa:
 

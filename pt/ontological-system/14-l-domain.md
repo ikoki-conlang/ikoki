@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/14-l-domain.md) · Português · [Español](../../es/ontological-system/14-l-domain.md) · [日本語](../../ja/ontological-system/14-l-domain.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 [Voltar ao sistema ontológico](../docs/09-ontological-system.md)
 
@@ -11,9 +11,10 @@ _Versão 0.075a_
 ### L, ligar
 
 | *la* | *le* | *li* | *lo* | *lu* |
-| *oso* | também |
 |---|---|---|---|---|
 | e | portanto | se (condição) | mas | ou |
+
+*Oso*, também, vem logo depois do que se soma: *ba oso*, eu também. *Efi* é em vez de, e o espelho dele, *ife*, é além de.
 
 ## Ações e relações
 

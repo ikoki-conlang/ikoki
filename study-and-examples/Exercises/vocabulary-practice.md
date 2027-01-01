@@ -6,25 +6,25 @@
 
 ## Complete the row, from A to U
 
-1. *kida* doctorate, *ekikeyi* master's degree, *kidi* undergraduate degree, **?**, *kidu* elementary school
-2. *nisa* kilometer, *nise* meter, *nisi* measure, **?**, *nisu* millimeter
-3. *prafa* flour, *prafe* salt, *prafi* ingredient, **?**, *prafu* yeast
-4. *ponesa* big heap, *pone* heap, *papu* pile, **?**, *busonesu* handful
-5. *vedabi* pilot, **?**, *depibi* attendant, *vefo* waiter, *desibi* doorman
-6. *muda* kingdom, *dabedela* province, *mudi* region, **?**, *mudu* district
-7. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
-8. *mibediso* ministry, *dehe* secretariat, *duhi* institution, **?**, *doho* agency
+1. *nisa* kilometer, *nise* meter, *nisi* measure, **?**, *nisu* millimeter
+2. *sufa* pink, **?**, *sufi* purple, *sufo* magenta, *sufu* burgundy
+3. *sofa* light blue, *sofe* turquoise, *sofi* blue, **?**, *sofu* dark blue
+4. *naka* growth, *nake* increase, *naki* variation, **?**, *naku* drop in value
+5. *nira* straight angle, **?**, *niri* right angle, *niro* acute angle, *niru* zero angle
+6. *nifa* complex number, *nife* real number, *nifi* number set, **?**, *nifu* natural number
+7. *pifa* to drench, *pife* to wet, *pifi* to dampen, *pifo* to dry, **?**
+8. *nera* greater than, *nere* greater than or equal to, *neri* equals, **?**, *neru* less than
 
 <details><summary>Answers</summary>
 
-1. *izidako*, high school
-2. *niso*, centimeter
-3. *puki*, seasoning
-4. *pono*, small heap
-5. *vefe*, firefighter
-6. *dobipedi*, municipality
-7. *sufe*, lilac
-8. *deho*, department
+1. *niso*, centimeter
+2. *sufe*, lilac
+3. *sofo*, indigo
+4. *nako*, reduction
+5. *nire*, obtuse angle
+6. *nifo*, integer
+7. *pifu*, to parch
+8. *nero*, less than or equal to
 
 </details>
 

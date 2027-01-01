@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/01-philosophy.md) · [Español](../es/docs/01-philosophy.md) · [日本語](../ja/docs/01-philosophy.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## Core mission
 
@@ -12,7 +12,7 @@ Ikoki is built to be learned by deduction. Someone who knows a few words and thr
 
 ### 1. Deduction over memorization
 
-A word shows its subject in its consonants and its degree in its vowels: *vafa* director, *vimovoma* manager, *vafi* coordinator, *evibito* assistant, *vafu* intern. Learning *vafi* gives you a good chance at the other four. The 309 [bricks](../RULES.md#bricks-and-compounds) are the exception: their vowels are chosen by sound.
+A word shows its subject in its consonants and its degree in its vowels: *amaru* extremely happy, *ameru* very happy, *amiru* happy, *amoru* a little happy, *amuru* barely happy. Learning *amiru* gives you the other four. The 309 [bricks](../RULES.md#bricks-and-compounds) are the exception: their vowels are chosen by sound.
 
 ### 2. The mirror
 

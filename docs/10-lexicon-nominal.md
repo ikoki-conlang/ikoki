@@ -2,11 +2,11 @@
 
 *English · [Português](../pt/docs/10-lexicon-nominal.md) · [Español](../es/docs/10-lexicon-nominal.md) · [日本語](../ja/docs/10-lexicon-nominal.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## Overview
 
-The dictionary has 8,683 entries. 2,339 are two-syllable names, 1,424 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
+The dictionary has 8,683 entries. 2,339 are two-syllable names, 1,534 are qualities in pairs of opposites, and the rest are grammar, actions, longer words and compounds.
 
 - [By subject](../dicionario/BY-SUBJECT.md)
 - [CSV](../dicionario/dicionario.csv) and [JSON](../dicionario/dicionario.json), with meanings in English, Portuguese, Spanish and Japanese
@@ -42,11 +42,11 @@ On living things the ending *-t* tells sex and age: *-ta* female, *-to* male, *-
 
 ## From name to action
 
-A name becomes an action with *-vi*: *gori*, music, and *gorivi*, to play it. In some families the change is inside the word instead: the name has A and the action has O.
+A name becomes an action with *-vi*: *gori*, music, and *gorivi*, to play it.
 
 | Name | | Action | |
 |---|---|---|---|
-| *hana* | declaration | *hukovi* | to declare |
+| *kalo* | telephone | *kalovi* | to phone |
 | *laxu* | bet | *laxuvi* | to bet |
 
 ## Doubling

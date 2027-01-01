@@ -2,7 +2,7 @@
 
 *[English](../../docs/01-philosophy.md) · [Português](../../pt/docs/01-philosophy.md) · Español · [日本語](../../ja/docs/01-philosophy.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## Misión
 
@@ -12,7 +12,7 @@ Ikoki está hecho para aprenderse por deducción. Quien sabe algunas palabras y 
 
 ### 1. Deducir en vez de memorizar
 
-La palabra muestra su tema en las consonantes y su grado en las vocales: *vafa* director, *vimovoma* gerente, *vafi* coordinador, *evibito* asistente, *vafu* pasante. Quien aprende *vafi* tiene buenas posibilidades con las otras cuatro. Los 309 [ladrillos](../REGLAS.md#ladrillos-y-compuestas) son la excepción: en ellos la vocal se elige por el sonido.
+La palabra muestra su tema en las consonantes y su grado en las vocales: *amaru* extremadamente feliz, *ameru* muy feliz, *amiru* feliz, *amoru* un poco feliz, *amuru* mínimamente feliz. Quien aprende *amiru* ya sabe las otras cuatro. Los 309 [ladrillos](../REGLAS.md#ladrillos-y-compuestas) son la excepción: en ellos la vocal se elige por el sonido.
 
 ### 2. El espejo
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 ## Visão geral
 
@@ -27,7 +27,7 @@ A ordem abaixo é a ordem dos assuntos. Veja [o sistema ontológico](09-ontologi
 | **K** | /k/ | oclusiva, fundo da língua | surda | *k* de *sky* | *c* de *casa* | *kahe*, livro |
 | **B** | /b/ | oclusiva, lábios | sonora | *b* de *ball* | *b* de *buba* | *bale*, mãe |
 | **M** | /m/ | nasal, lábios | sonora | *m* de *moon* | *m* de *mala* | *mira*, esperança |
-| **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gatisa*, nunca o de *gelo* | *gori*, música |
+| **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gato*, nunca o de *gelo* | *gori*, música |
 | **V** | /v/ | fricativa, lábio e dentes | sonora | *v* de *van* | *v* de *vaca* | *vido*, carro |
 | **R** | /ɾ/ | um toque da língua | sonora | *tt* do *butter* americano | *r* de *caro* | *proyu*, pão |
 | **S** | /s/ | fricativa, ponta da língua | surda | *s* de *sun*, nunca o de *rose* | *s* de *sapu*, nunca o de *casa* | *safi*, vermelho |
@@ -113,7 +113,7 @@ Entre duas vogais o espelho também aparece: *irka*, receber, é *akri*, dar, li
 
 As vogais não deslizam. O inglês diz o *e* como em *day* e o *o* como em *go*, escorregando para outra vogal; aqui a boca fica parada. Um *e* ou um *o* aberto, como em *pé* e *pó*, não muda o sentido de palavra nenhuma.
 
-A vogal fraca nunca se apaga. A última vogal muitas vezes leva o grau, então *tona*, hora, e *tuniru*, instante, precisam soar diferentes até o fim. Não troque o *o* final por *u*.
+A vogal fraca nunca se apaga. A última vogal muitas vezes leva o grau, então *nisa*, quilômetro, e *nisu*, milímetro, precisam soar diferentes até o fim. Não troque o *o* final por *u*.
 
 ## Prosódia
 
@@ -150,7 +150,7 @@ A pergunta é marcada por palavras, *uku* ou uma palavra de pergunta, então a m
 ## Clareza de propósito
 
 - Duas palavras longas nunca diferem só numa vogal fraca, a não ser que tenham a mesma raiz e a vogal seja um grau.
-- Duas palavras do mesmo assunto nunca diferem só pela voz, como *b* e *p* ou *s* e *z*. As ações em par são a exceção, porque ali a troca é a regra: *akri* e *agri*.
+- Uma palavra nova nunca difere de outra do mesmo assunto só pela voz, como *b* e *p* ou *s* e *z*. As ações em par são a exceção, porque ali a troca é a regra: *akri* e *agri*.
 - Mais da metade das palavras possíveis de quatro letras está vazia. Um erro de ouvido quase sempre cai numa palavra que não existe, e a pessoa percebe.
 
 ## Nomes estrangeiros

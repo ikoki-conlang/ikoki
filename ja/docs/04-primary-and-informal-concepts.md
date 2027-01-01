@@ -2,7 +2,7 @@
 
 *[English](../../docs/04-primary-and-informal-concepts.md) · [Português](../../pt/docs/04-primary-and-informal-concepts.md) · [Español](../../es/docs/04-primary-and-informal-concepts.md) · 日本語*
 
-_バージョン0.075a_
+_バージョン0.076a_
 
 だれにでも最初に必要な単語と、会話での使い方です。
 
@@ -108,7 +108,7 @@ Hの家族は、確かさの目盛りです。
 | Uku mi priso? | コーヒーはいかがですか？ |
 | Te adi. | 着きます。 |
 | Ite hu. | まだです。 |
-| La ba. | 私もです。 |
+| Ba oso. | 私もです。 |
 
 主語のない文は話し手のこと、主語のない質問は聞き手のことです。動作だけなら命令になります：*Ade!* 来て！
 

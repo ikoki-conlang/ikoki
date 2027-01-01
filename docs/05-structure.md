@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/05-structure.md) · [Español](../es/docs/05-structure.md) · [日本語](../ja/docs/05-structure.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## Overview
 
@@ -13,7 +13,7 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | Layer | Shape | What it does | Words |
 |---|---|---|---|
 | Particles | CV, CCV, VC, CVC | grammar | 175 |
-| Actions and relations | VCV, VCCV | what happens, and where things stand | 532 |
+| Actions and relations | VCV, VCCV | what happens, and where things stand | 535 |
 | Abstract verbs | aiCV, VCia | actions you cannot see | 146 |
 | Qualities with an opposite | VCVCV | what things are like | 1,534 |
 | Making and feeling | aCVCa, eCVCe | to make it so, to feel something | 760 |
@@ -21,8 +21,8 @@ Ikoki has one set of 17 subjects, five degrees and one mirror. The shape of a wo
 | Opposite without degree | oCiCo | open and closed | 66 |
 | Palindromes | the same backwards | ideas with no opposite and no degree | 52 |
 | Names | CVCV | things, people, places | 2,339 |
-| Longer words | root and ending, and others | what is more specific | 2,529 |
-| Compounds | two or more words | series such as months and trees | 409 |
+| Longer words | root and ending, and others | what is more specific | 2,545 |
+| Compounds | two or more words | series such as months and trees | 410 |
 
 ## How a brick is built
 
@@ -34,7 +34,7 @@ Take *pudo*, stone. It is one of the 309 bricks: four-letter words that also bui
 | second consonant | D | the part of the subject: place, the ground |
 | the two vowels | U, O | one team in each syllable: A, I, U on one side, E, O on the other |
 
-The vowels of a brick only keep one word apart from another. In words that are not bricks, they measure: *kaka* framework, *konivuso* code library, *kaki* software, *konivosu* function (code), *kaku* line of code, from the largest to the smallest.
+The vowels of a brick only keep one word apart from another. In words that are not bricks, they measure: *kaka* framework, *kaki* software, *kaku* line of code, from the largest to the smallest.
 
 ## How a compound is built
 

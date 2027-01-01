@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.075a. Dominio público (CC0).
+Versión 0.076a. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -88,7 +88,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 ### Las vocales miden, las consonantes dan el tema
 
 - EL ESPECTRO DE LAS VOCALES, la ley de la lengua: A es lo máximo, E está un grado abajo, I es el centro, O está un grado debajo del centro, U es lo mínimo. De A se baja a U sin saltar: de grande a pequeño, de claro a oscuro, de alto a bajo, de fuerte a débil, de futuro a pasado, de comienzo a fin.
-- Vale en la primera y en la última vocal de las palabras de dos sílabas. I es el centro de la fila: el nombre general, o el caso más típico. Ejemplo: *tona* hora, *tonaru* minuto, *tuni* momento, *tuniru* instante, *tunu* segundo.
+- Vale en la primera y en la última vocal de las palabras de dos sílabas. I es el centro de la fila: el nombre general, o el caso más típico. Ejemplo: *nisa* kilómetro, *nise* metro, *nisi* medida, *niso* centímetro, *nisu* milímetro.
 - La escala vale en las terminaciones, en el molde de los contrarios y en las filas que tienen una medida natural: *pranera* sandía, *praneri* melón, *praneru* cereza, una fruta grande, una mediana y una pequeña. En los ladrillos la vocal no mide: ahí vale el sonido más distinto.
 - Para crear una palabra, primero se elige el eje de la fila y después se pone cada idea en su grado. Un lugar libre no es un motivo: si el grado no encaja, la palabra va a otra fila o queda larga.
 - Consonantes, un tema cada una: P materia (relación, en la gramática), T tiempo, K conocimiento, B persona: el cuerpo, la familia y la vida, M voluntad y sentimiento, G ritmo: música, juegos y el andar de las cosas, V hacer: acción, trabajo y lo que se usa, R vida y estado, S forma y límite, F comparación, H certeza y habla, N cantidad, D lugar, L vínculo y convivencia, X lado, Y profundidad, Z altura.
@@ -133,7 +133,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - LA CUALIDAD Y EL NOMBRE SON LA MISMA PALABRA: *amiru* es feliz y felicidad, *uzama* es odio, *abipu* es amistoso y amigo. La frase muestra cuál es: *ba gi amiru*, estoy feliz; *ba kre umila*, tengo miedo; *amiru pa bota*, la alegría de la niña.
 - Es nombre después de *kre*, de una preposición, de un número o de una cantidad, y cuando abre la frase. Es cualidad después de *gi, ge* y *ga*, y antes de otro nombre.
 - Algunas parejas son solo nombres, sin grado: *opizo* paz, *ozipo* guerra; *otixo* victoria, *oxito* derrota; *okixo* solución, *oxiko* problema.
-- Cuando el nombre está en el molde, la palabra corta de la familia es la acción: *mimu* sonreír, *tovo* resolver, *toso* demorar, *hara* corregir, *bafovasovi* traicionar, *misu* sufrir, *boxuhoxivi* acusar.
+- Cuando el nombre está en el molde, la palabra corta de la familia es la acción: *mimu* sonreír, *tovo* resolver, *toso* demorar, *hara* corregir, *misu* sufrir.
 - Las filas que van de claro a oscuro, de caliente a frío o de grande a pequeño quedan en cuatro letras: ahí la última vocal es una escala, no un contrario.
 
 #### Las parejas
@@ -190,8 +190,6 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - *-si* objeto, *-bi* persona, *-di* lugar, *-ti* momento, *-hi* sonido o información, *-vi* acción, *-ri* vida, *-ki* clase. La vocal de la terminación mide: *a* grande, *i* normal, *u* pequeño.
 - Una palabra del léxico se vuelve acción con *-vi*: *gori* música, *gorivi* tocar (un instrumento).
 - Un verbo común puede tener dos sílabas, sin *-vi*, cuando hay lugar en su familia: *buhi* beber, *boye* llorar, *luti* visitar. Sin lugar cerca de la raíz, queda largo: *kahevi* estudiar, *vadevi* viajar.
-- DE A A O, EL NOMBRE SE VUELVE ACCIÓN. En algunas familias, el nombre tiene A en la primera vocal y la acción tiene O; la última vocal no cambia: *laxu* apuesta, *laxuvi* apostar. Vale para la familia, nunca para una palabra suelta, y solo donde la fila de la O estaba vacía.
-- Familias con este cambio: H-N decir, L-X disputa, M-Y el interior, S-V artes.
 - Terminaciones que no valen, según la última consonante de la raíz CVCV: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. La raíz VCV acepta cualquier terminación: *eruda*, *eduhi*. La palabra que mezcla los dos equipos también acepta cualquier terminación: *vodisi*, *bebira*. Hay dos excepciones: *varusa* manguera y *pavisi* porcelana.
 - La terminación *-t* en un animal es sexo y edad: *-ta* hembra, *-to* macho, *-tu* cría.
 - En la terminación *-b*, la vocal mide el rango: *duheba* almirante, *duhebu* pirata; *vopeba* maestro de obras, *vope* albañil.
@@ -207,12 +205,12 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 - DOS EQUIPOS DE VOCALES. Un equipo es A, I, U; el otro es E, O. El ladrillo es una palabra de cuatro letras con un equipo en cada sílaba: *diso* casa, *pilo* agua, *beri* médico. Por eso, dentro de una familia, E nunca compite con I, ni O con U.
 - Son 309 ladrillos, elegidos por dos criterios: aparecen en la vida diaria y ayudan a formar otras palabras. La lista está al final de esta parte.
-- Todo ladrillo mezcla los equipos, pero no todo lo que los mezcla es un ladrillo todavía: las otras palabras cambian tema por tema. La palabra corta que no compone usa vocales del mismo equipo: *luti* visitar.
+- Fuera de las tablas de abajo, toda palabra de cuatro letras que mezcla los equipos es un ladrillo. La palabra corta que no compone usa vocales del mismo equipo: *luti* visitar.
 - La familia y las edades son la excepción: mezclan los equipos porque siguen su propia clave, en la que cada vocal ya dice quién es: *bala* abuela, *balo* abuelo, *bata* anciana, *bato* anciano.
 - Los números y las medidas son la otra excepción: en ellos la última vocal es la regla, de mayor a menor, y por eso los equipos se mezclan. *nisa* kilómetro, *nise* metro, *niso* centímetro, *nisu* milímetro; *nera* mayor que, *neri* igual a, *neru* menor que. Lo mismo en las palabras de los ejes: *zase* lo que sube, *zaso* lo que baja.
 - Los colores y el clima también son una tabla con regla, y por eso mezclan los equipos: en los colores, la primera vocal es el grupo y la última va de claro a oscuro; en el clima, la primera va de caliente a frío y la última es el papel.
 - Las escalas de cinco grados también quedan fuera: cuando toda la fila es una misma idea en grados, la última vocal es la regla. Es el caso de los valores estoicos, *moza* a *mozu*, y de los grados del signo, *saha* a *sahu*. Fuera de esas tablas, toda palabra de cuatro letras que mezcla los equipos es un ladrillo.
-- SONIDOS GEMELOS. Dos palabras del mismo tema no pueden diferenciarse solo por un sonido casi igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Auto es *vido*, entonces autobús no puede ser *vedo*: es *mabovido*, el auto del pueblo. Quedan afuera los grados de la misma idea, la clave de la familia y las edades, los números, las notas y los tiempos de la música y las palabras de gramática de dos y tres letras. La regla vale para toda palabra nueva; las antiguas cambian tema por tema.
+- SONIDOS GEMELOS. Dos palabras del mismo tema no pueden diferenciarse solo por un sonido casi igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Auto es *vido*, entonces autobús no puede ser *vedo*: es *mabovido*, el auto del pueblo. Quedan afuera los grados de la misma idea, la clave de la familia y las edades, los números, las notas y los tiempos de la música y las palabras de gramática de dos y tres letras. La regla vale para toda palabra nueva; entre las antiguas, todavía quedan algunas parejas.
 - EL ORDEN. El final dice qué es la cosa, el comienzo dice cuál: *direvavo*, árbol + herramienta, es el hacha; *pasovido*, metal + auto, es el tren. Cambiar el orden cambia la cosa.
 - ELIGE EL RASGO QUE LA SEPARA. De todo lo que describe la cosa, queda lo que mejor la separa de las parecidas. El hacha y el cuchillo cortan; el árbol es solo del hacha.
 - HASTA TRES PIEZAS. Dos crean la palabra, o una carpeta. La tercera solo entra cuando hay hermanos dentro de la carpeta. Después de tres, es una frase.
@@ -408,7 +406,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - Superlativo: *fa* el más, *fu* el menos: *fa anisu defu*, la torre más grande; *fa afimu pa na*, el mejor de todos. Mejor y peor tienen palabra propia: *ifo*, *ofi*.
 - Cuanto más, más: *elu* dos veces: *elu be ike, elu da gi amivu*, cuanto más aprendes, más fácil es. Cuanto menos: *ule*.
 - Deseo: *ama* + frase: *ama telu hu adi*, ojalá no llegue la lluvia.
-- Duele: parte del cuerpo + *kre eribo*: *bam bosa kre eribo*, me duele la cabeza.
+- Duele: parte del cuerpo + *eribovi*: *bam bosa eribovi*, me duele la cabeza.
 - Lugar: *zes diso*, encima de la casa. Sin la *-s*, dice dónde está la propia cosa: *ze direbohu*, la rama alta, *dure gi zo*, el sol está bajo.
 - *epi* dentro, *ipe* fuera, *yes* delante de, *yos* detrás de, *ape* cerca de, *epa* lejos, *epe* al lado de, *ipo* entre, *epo* a través de, *opi* sobre, o alrededor de algo.
 - *ufu* único. *ufu* + palabra: *ufu ba*, solo yo.
@@ -794,7 +792,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 - La naturaleza y los lugares también van en series. Animales por lo que recuerdan: *duheprazo* delfín, *vagopreta* avispa, *hukoprado* loro. Agua, *pilo*, y río, *deru*: *izupilo* cascada, *deruyudo* cañón (valle profundo), *derubase* desembocadura. Montaña, *podu*: *podudoya* meseta, *devipodu* lomo de burro. Rueda, *xivo*: *pemaxivo* neumático, *beduxivo* engranaje, *xivoveda* helicóptero. Auto, *vido*: *berivido* ambulancia, *namevido* taxi.
 - Las personas y la vida interior también van en series. Sentimiento, *mesi*: *izimesi* templanza, *bovamesi* impulso, *uvimesi* decepción. Vida, *biro*: *izebiro* evolución, *izobiro* decadencia, *birokahe* genoma. Dios, *luzo*: *luzokahe* Biblia, *luzodoya* altar, *luzohoxi* pecado. Persona, *bito*: *unobito* soltero, *vulobito* prometido, *prolabito* antepasado. Toda corriente de pensamiento termina en *kime*, idea: *bibekime* idealismo, *bitokime* humanismo, *hikekime* escepticismo, *gemikime* hedonismo.
 - El metabolismo va del exceso a la falta: *besunesura* obesidad, *prere* diabetes, *prero* desnutrición, *beyabeha* anemia.
-- *besusa* es corteza y cuero; la piel de la gente es *buye*.
+- *besusa* es la corteza, *preduvoni* es el cuero y *buye* es la piel de la gente.
 
 ### Cocina
 

@@ -2,11 +2,11 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · Português · [Español](../../es/docs/08-expanded-grammar-vcv.md) · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 ## A forma
 
-As palavras que abrem e fecham com vogal são ações e relações. São 469, em duas formas: vogal, consoante, vogal (*asu*) e vogal, duas consoantes, vogal (*akri*).
+As palavras que abrem e fecham com vogal são ações e relações. São 535, em duas formas: vogal, consoante, vogal (*asu*) e vogal, duas consoantes, vogal (*akri*).
 
 ## O espelho
 

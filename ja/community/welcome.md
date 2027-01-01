@@ -2,13 +2,13 @@
 
 *[English](../../community/welcome.md) · [Português](../../pt/community/welcome.md) · [Español](../../es/community/welcome.md) · 日本語*
 
-_バージョン0.075a_
+_バージョン0.076a_
 
 ikokiは、推理しながら学ぶ人工言語です。この言語を支える三つのアイデアを紹介します。
 
 **鏡。** *asu* は「開ける」。逆から読むと *usa*、「閉める」です。
 
-**度合い。** *tona* は一時間、*tonaru* は一分、*tuni* は瞬間、*tuniru* は一瞬、*tunu* は一秒。Aがいちばん大きく、Uがいちばん小さくなります。
+**度合い。** *nisa* はキロメートル、*nise* はメートル、*niso* はセンチメートル、*nisu* はミリメートル。Aがいちばん大きく、Uがいちばん小さくなります。
 
 **話題。** *pilo* は水、*pudo* は石、*puze* は空気。Pは物質です。
 

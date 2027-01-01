@@ -404,7 +404,6 @@ Puedes practicar cada grupo en la pestaña **Estudiar** del [traductor](https://
 | *omaproda* | monstruo |  |
 | *luzu* | fantasma |  |
 | *loze* | magia, brujería |  |
-| *lozi* | bruja, brujo |  |
 | *lozehi* | hechizo, encantamiento |  |
 | *soka* | espejo |  |
 | *kiba* | héroe, heroína |  |

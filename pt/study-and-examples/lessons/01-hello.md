@@ -31,7 +31,7 @@
 
 ## Como funciona
 
-**Cada letra tem um som.** As vogais são puras: A de *pá*, E de *você*, I de *vi*, O de *avô*, U de *tatu*. O G é sempre duro, como em *gatisa*.
+**Cada letra tem um som.** As vogais são puras: A de *pá*, E de *você*, I de *vi*, O de *avô*, U de *tatu*. O G é sempre duro, como em *gato*.
 
 **Faça pausa entre as palavras.** As palavras do Ikoki são curtas, então cada uma precisa do seu espaço. Diga *gi · iki*, não *giiki*.
 

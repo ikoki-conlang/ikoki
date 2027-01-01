@@ -21,7 +21,7 @@ Comece aqui. Aprenda um grupo por dia, e diga cada palavra em voz alta.
 | *abipu* | amigável, amigo, amizade, amiga |
 | *botu* | criança |
 
-## Home
+## Casa
 
 | ikoki | Português |
 |---|---|

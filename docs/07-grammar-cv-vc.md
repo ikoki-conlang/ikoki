@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/07-grammar-cv-vc.md) · [Español](../es/docs/07-grammar-cv-vc.md) · [日本語](../ja/docs/07-grammar-cv-vc.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 These are the most common words of the language: one consonant or cluster, and one vowel. Each family is a scale from A to U. For sentences, see [the grammar system](06-grammar-system.md).
 
@@ -155,9 +155,10 @@ These are the most common words of the language: one consonant or cluster, and o
 ### L, joining
 
 | *la* | *le* | *li* | *lo* | *lu* |
-| *oso* | also, too |
 |---|---|---|---|---|
 | and | so | if (condition) | but | or |
+
+*Oso*, also, comes right after what it adds: *ba oso*, me too. *Efi* is instead of, and its mirror *ife* is besides.
 
 ### X, side
 

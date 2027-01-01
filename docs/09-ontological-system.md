@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/09-ontological-system.md) · [Español](../es/docs/09-ontological-system.md) · [日本語](../ja/docs/09-ontological-system.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## Overview
 
@@ -57,11 +57,13 @@ The same second consonant keeps its sense across the language: D as second conso
 
 A family is a table of five by five: the first vowel gives the row, the last gives the degree. Few families are full, and they are not meant to be.
 
-Here is K-K, knowledge: programs, from the largest to the smallest.
+Here is K-K, programming, in the rows A, I and U. The columns E and O are empty here: in these rows they would mix the two teams of vowels, and that shape belongs to the bricks.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *konivuso* code library | *kaki* software | *konivosu* function (code) | *kaku* line of code |
+| **A** | *kaka* framework |  | *kaki* software |  | *kaku* line of code |
+| **I** | *kika* algorithm |  | *kiki* command (computing) |  | *kiku* constant (code) |
+| **U** | *kuka* requirement |  | *kuki* compilation |  | *kuku* final release |
 
 Three tests decide whether a row is good:
 

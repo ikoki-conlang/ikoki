@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.075a. Domínio público (CC0).
+Versão 0.076a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 
@@ -88,7 +88,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 ### Vogais medem, consoantes dão o assunto
 
 - ESPECTRO DAS VOGAIS, a lei da língua: A é o máximo, E é um grau abaixo, I é o centro, O é um grau abaixo do centro, U é o mínimo. A desce até U sem pular: do maior ao menor, do claro ao escuro, do alto ao baixo, do forte ao fraco, do futuro ao passado, do começo ao fim.
-- Vale na primeira e na última vogal das palavras de duas sílabas. O I é o centro da fileira: o nome geral, ou o caso mais típico. Exemplo: *tona* hora, *tonaru* minuto, *tuni* momento, *tuniru* instante, *tunu* segundo.
+- Vale na primeira e na última vogal das palavras de duas sílabas. O I é o centro da fileira: o nome geral, ou o caso mais típico. Exemplo: *nisa* quilômetro, *nise* metro, *nisi* medida, *niso* centímetro, *nisu* milímetro.
 - A escala vale nos finais, no molde dos contrários e nas fileiras que têm medida natural: *pranera* melancia, *praneri* melão, *praneru* cereja, uma fruta grande, uma média e uma pequena. Nos tijolos, a vogal não mede: ali vale o som mais distinto.
 - Ao criar palavra, primeiro se escolhe o eixo da fileira, depois se põe cada ideia no seu grau. Vaga livre não é motivo: se o grau não combina, a palavra vai para outra fileira ou fica longa.
 - Consoantes, um assunto cada: P matéria (na gramática, relação), T tempo, K conhecimento, B pessoa: o corpo, a família e a vida, M vontade e sentimento, G ritmo: a música, o jogo e o andamento das coisas, V o fazer: a ação, o trabalho e o que se usa, R vida e estado, S forma e limite, F comparação, H certeza e fala, N quantidade, D lugar, L ligação e convívio, X lado, Y profundidade, Z altura.
@@ -133,7 +133,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - QUALIDADE E NOME SÃO A MESMA PALAVRA: *amiru* é feliz e é felicidade, *uzama* é ódio, *abipu* é amigável e é amigo. A frase mostra qual é: *ba gi amiru*, estou feliz; *ba kre umila*, tenho medo; *amiru pa bota*, a alegria da menina.
 - É nome depois de *kre*, de preposição, de número ou quantidade, e quando abre a frase. É qualidade depois de *gi, ge* e *ga*, e antes de outro nome.
 - Alguns pares só têm nome, sem grau: *opizo* paz, *ozipo* guerra; *otixo* vitória, *oxito* derrota; *okixo* solução, *oxiko* problema.
-- Quando o nome está no molde, a palavra curta da família é a ação: *mimu* sorrir, *tovo* resolver, *toso* demorar, *hara* corrigir, *bafovasovi* trair, *misu* sofrer, *boxuhoxivi* acusar.
+- Quando o nome está no molde, a palavra curta da família é a ação: *mimu* sorrir, *tovo* resolver, *toso* demorar, *hara* corrigir, *misu* sofrer.
 - Fileiras que vão do claro ao escuro, do quente ao frio ou do grande ao pequeno continuam nas quatro letras: ali a última vogal é escala, não oposto.
 
 #### Os pares
@@ -190,8 +190,6 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - *-si* objeto, *-bi* pessoa, *-di* lugar, *-ti* momento, *-hi* som ou informação, *-vi* ação, *-ri* vida, *-ki* classe. A vogal do final mede: *a* grande, *i* normal, *u* pequeno.
 - Palavra do léxico vira ação com *-vi*: *gori* música, *gorivi* tocar.
 - Verbo comum pode ter duas sílabas, sem *-vi*, quando há vaga na família dele: *buhi* beber, *boye* chorar, *luti* visitar. Sem vaga perto da raiz, fica comprido: *kahevi* estudar, *vadevi* viajar.
-- DE A PARA O, O NOME VIRA AÇÃO. Em algumas famílias, o nome tem A na primeira vogal e a ação tem O; a última vogal não muda: *laxu* aposta, *laxuvi* apostar. Vale para a família, nunca para uma palavra solta, e só onde a fileira do O estava vazia.
-- Famílias com essa troca: H-N dizer, L-X disputa, M-Y interior, S-V artes.
 - Finais que não valem, pela última consoante da raiz CVCV: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. Raiz VCV aceita qualquer final: *eruda*, *eduhi*. A palavra que mistura os dois times também aceita qualquer final: *vodisi*, *bebira*. Há duas exceções: *varusa* mangueira de água e *pavisi* porcelana.
 - Final *-t* no bicho é sexo e idade: *-ta* fêmea, *-to* macho, *-tu* filhote.
 - No final *-b*, a vogal mede o posto: *duheba* almirante, *duhebu* pirata; *vopeba* mestre de obras, *vope* pedreiro.
@@ -207,12 +205,12 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - DOIS TIMES DE VOGAIS. Um time é A, I, U; o outro é E, O. O tijolo é uma palavra de quatro letras com um time em cada sílaba: *diso* casa, *pilo* água, *beri* médico. Por isso, dentro de uma família, E nunca disputa com I, nem O com U.
 - São 309 tijolos, escolhidos por dois critérios: aparecem no dia a dia e ajudam a formar outras palavras. A lista está no fim desta parte.
-- Todo tijolo mistura os times, mas nem tudo que mistura é tijolo ainda: as outras palavras mudam assunto por assunto. A palavra curta que não compõe usa vogais do mesmo time: *luti* visitar.
+- Fora das tabelas abaixo, toda palavra de quatro letras que mistura os times é um tijolo. A palavra curta que não compõe usa vogais do mesmo time: *luti* visitar.
 - A família e as idades são a exceção: misturam os times porque seguem a chave própria delas, em que cada vogal já diz quem é: *bala* avó, *balo* avô, *bata* idosa, *bato* idoso.
 - Os números e as medidas são a outra exceção: neles a última vogal é a régua, do maior ao menor, e por isso os times se misturam. *nisa* quilômetro, *nise* metro, *niso* centímetro, *nisu* milímetro; *nera* maior que, *neri* igual a, *neru* menor que. O mesmo nas palavras dos eixos: *zase* o que sobe, *zaso* o que desce.
 - As cores e o clima também são tabela com régua, e por isso misturam os times: nas cores, a primeira vogal é o grupo e a última vai do claro ao escuro; no clima, a primeira vai do quente ao frio e a última é o papel.
 - As escalas de cinco graus também ficam fora: quando a fileira inteira é a mesma ideia em graus, a última vogal é a régua. É o caso dos valores estoicos, *moza* a *mozu*, e dos graus do signo, *saha* a *sahu*. Fora dessas tabelas, toda palavra de quatro letras que mistura os times é um tijolo.
-- SONS GÊMEOS. Duas palavras do mesmo assunto não podem se diferenciar só por um som quase igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Carro é *vido*, então ônibus não pode ser *vedo*: é *mabovido*, o carro do povo. Ficam de fora os graus da mesma ideia, a chave da família e das idades, os números, as notas e os tempos da música e as palavras de gramática de duas e três letras. A regra vale para toda palavra nova; as antigas mudam assunto por assunto.
+- SONS GÊMEOS. Duas palavras do mesmo assunto não podem se diferenciar só por um som quase igual: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Carro é *vido*, então ônibus não pode ser *vedo*: é *mabovido*, o carro do povo. Ficam de fora os graus da mesma ideia, a chave da família e das idades, os números, as notas e os tempos da música e as palavras de gramática de duas e três letras. A regra vale para toda palavra nova; entre as antigas, ainda restam alguns pares.
 - A ORDEM. O fim diz o que a coisa é, o começo diz qual: *direvavo*, árvore + ferramenta, é o machado; *pasovido*, metal + carro, é o trem. Trocar a ordem troca a coisa.
 - ESCOLHA O TRAÇO QUE SEPARA. Entre tudo o que descreve a coisa, fica o que mais a separa das parecidas. Machado e faca cortam; árvore é só o machado.
 - ATÉ TRÊS PEÇAS. Duas criam a palavra, ou uma pasta. A terceira só entra quando há irmãos dentro da pasta. Depois de três, é frase.
@@ -264,7 +262,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Ao criar palavra: primeiro a natureza, depois o grau. Se não há fileira da mesma natureza, a palavra nasce de uma raiz com final: *dosuse* tapete, objeto do chão; *okidi* biblioteca, lugar de ler; *akrisi* presente, objeto de dar.
 - A família inteira, as duas consoantes, também é uma coisa só: B-S é o corpo por fora; B-F é o rosto; X-D é o tabuleiro de xadrez.
 - Toda família responde à pergunta: isto é parte de quê? Rosto e pescoço, higiene, refeição, gramática. Se um grupo não é parte do mesmo algo, vai para outra família.
-- Vez, *tihi*, não é medida de tempo: conta quantas coisas aconteceram. Fica com ocasião, circunstância e acaso, em T-H. Palavra que só liga ou pratira, como *ufru*, exceto, é gramática e fica nas palavras curtas, fora das fileiras.
+- Vez, *tihi*, não é medida de tempo: conta quantas coisas aconteceram. Fica com ocasião, circunstância e acaso, em T-H. Palavra que só liga ou separa, como *ufru*, exceto, é gramática e fica nas palavras curtas, fora das fileiras.
 - A primeira vogal escolhe a fileira. Ela só tem grau quando as cinco fileiras da família são a mesma coisa em graus, como o clima, do quente ao frio. A última vogal mede sempre.
 - O nome geral fica no I, ou o caso mais típico: *prado* pássaro, *prude* peixe, *paso* metal, *prifo* carne.
 - Os quatro elementos ficam todos no centro da fileira deles: *pogi* fogo, *puze* ar, *pilo* água, *pedi* terra.
@@ -309,7 +307,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - A coisa vem direto, a pessoa vem com *pu*: *to akri kahe pu be*, eu te dei um livro.
 - Fazer alguém fazer é *ilo* + pessoa + ação: *bi to ilo boto boye*, ela fez o menino chorar. Ver ou ouvir alguém fazer segue igual: *ba to bri bota bova*.
 - A si mesmo é *ibi*: *bi to uso ibi*, ele se cortou. Sem *ibi*, falta dizer o que foi cortado.
-- *Ilo* + qualidade é tornar assim: *ilo afitu* renovar, *ilo uriga* cansar. Numa palavra só, é a moldura A..A: afita, ariga.
+- *Ilo* + qualidade é tornar assim: *ilo afitu* renovar, *ilo uriga* cansar. Numa palavra só, é a moldura A..A: *afita*, *ariga*.
 - Fazer alguém ficar de um jeito é *ilo*: *gori ilo ba amiru*, a música me deixa feliz. O melhor de todos é *fa afimu*; *ifo* é melhor do que outro.
 
 #### Uma frase dentro da outra
@@ -331,7 +329,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - A emoção é o nome; *ve* faz dela um jeito de ser. *emilo* é o ciúme, *ve emilo* é ciumento.
 - Ter e ser separam o momento do jeito: *bi kre moso*, ele está ansioso, tem ansiedade agora; *bi gi ve moso*, ele é ansioso, é assim.
-- Que, na exclamação, é *gra*, o máximo: *Gra afimu!* Que bom! Gra uyama! Que nojo!
+- Que, na exclamação, é *gra*, o máximo: *Gra afimu!* Que bom! *Gra uyama!* Que nojo!
 
 ### O que se omite
 
@@ -367,7 +365,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - *dri* é possibilidade, de um fato: *da hu dri gi ibrihi*, isso não pode ser reflexo.
 - Os opostos vão pela vogal: *ma* poder e *mu* proibido; *me* dever e *mo* não dever. No meio fica *mi*, querer: nem a liberdade de *ma*, nem a obrigação de *me*, e sim a vontade. A fileira é *ma* poder, *me* dever, *mi* querer, *mo* não dever, *mu* proibido.
 - Estas palavras não têm tempo dentro. O tempo e a condição ficam de fora: *to me*, tive que; *te ma*, vou poder; *dro me*, deveria; *dro ma*, poderia; *dro mo*, não deveria. *ki dasa dro me gi*, onde um teto deveria estar.
-- *mi* querer: *mi priso*, quero café; *hu mi*, não quero. *emu* precisar. Não querer é hu mi. Quando alguém oferece, aceitar é *apli* e recusar ou rejeitar é *ilpa*, lido ao contrário.
+- *mi* querer: *mi priso*, quero café; *hu mi*, não quero. *emu* precisar. Não querer é *hu mi*. Quando alguém oferece, aceitar é *apli* e recusar ou rejeitar é *ilpa*, lido ao contrário.
 - Ordem: ação sem pessoa e sem marca: *ade!* Ordem negativa: *mu* + ação: *mu ufri*.
 - *hu* antes só nega: *hu me* não é obrigado, pode deixar de fazer; *hu ma* não tem liberdade. *mo* é outra coisa: o dever é não fazer. *mu* é a proibição.
 - Irreal (-ria): *dro* antes da ação. Condição: *li*.
@@ -392,7 +390,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - No fim da frase, o dono volta à forma com *pa*: *vido gi pa ba*, o carro é meu. Com sentimento também, porque ali não há posse: *kre erimo pa be*, estou com saudade de você; *umila pa bi*, medo dele.
 - A forma comprida, *vido pa ba*, *ze pa doya*, *ni ka*, não é erro: é ênfase.
 - A lista é fechada. Só M e S fecham palavra, e só na gramática. É isso que deixa ouvir onde uma palavra acaba e a outra começa.
-- Meu, seu, nosso: *bam, bem, abom* antes da coisa; *pa ba, pa be, pa abo* no fim da frase. Cada: *na uno*. Nem: *la hu*. Este, perto de mim, é *da*; esse, perto *de* você, é de; aquele, longe dos dois, é *do*: *da kahe, de kahe, do kahe*. Isso, o assunto de que se fala, é *da* ou *da ke*: *da gi afimu*, isso é bom. Aquilo: *do ke*. No tempo, este ano e esta noite são *da tonu* e *da eto*. Vários: *ni efa*.
+- Meu, seu, nosso: *bam, bem, abom* antes da coisa; *pa ba, pa be, pa abo* no fim da frase. Cada: *na uno*. Nem: *la hu*. Este, perto de mim, é *da*; esse, perto de você, é *de*; aquele, longe dos dois, é *do*: *da kahe, de kahe, do kahe*. Isso, o assunto de que se fala, é *da* ou *da ke*: *da gi afimu*, isso é bom. Aquilo: *do ke*. No tempo, este ano e esta noite são *da tonu* e *da eto*. Vários: *ni efa*.
 - *Pa bi* serve para qualquer um. *Pa ibi* só para o próprio sujeito, e é obrigatório quando há duas pessoas na frase.
 
 ### Ligações e preposições
@@ -408,7 +406,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - Superlativo: *fa* o mais, *fu* o menos: *fa anisu defu*, a maior torre; *fa afimu pa na*, a melhor de todas. Melhor e pior têm palavra: *ifo*, *ofi*.
 - Quanto mais, mais: *elu* duas vezes: *elu be ike, elu da gi amivu*. Quanto menos: *ule*.
 - Desejo: *ama* + frase: *ama telu hu adi*, tomara que não chova.
-- Dói: parte do corpo + *kre eribo*: *bam bosa kre eribo*.
+- Dói: parte do corpo + *eribovi*: *bam bosa eribovi*, minha cabeça dói.
 - Lugar: *zes diso* em cima da casa. Sem o *-s*, diz onde a coisa está: *ze direbohu* o galho do alto, *dure gi zo* o sol está baixo.
 - *epi* dentro, *ipe* fora, *yes* diante de, *yos* atrás de, *ape* perto, *epa* longe, *epe* ao lado de, *ipo* entre, *epo* através de, *opi* sobre um assunto, ou ao redor de.
 - *ufu* só. *ufu* + palavra: *ufu ba*, só eu.
@@ -442,14 +440,14 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
   ganhar: *ifu* vencer, *irka* receber um presente, *namivi* pelo trabalho, *ane* crescer (peso).
   esperar: *ogi* aguardar, *ipli* ter esperança.
   machucar e doer: *irba* é machucar, *eribovi* é doer.
-  tomar: buhi beber, *ukri* pegar, *avu praba* tomar banho. provar: aika mostrar que é verdade, *prukivi* sentir o sabor, *vohevi* experimentar.
-  tocar: ufri encostar, *gorivi* um instrumento, *ebru* soar (o sino, o telefone). bater: *govavi*, e *badevi* o coração.
-  levar: uda carregar, *iti* durar, irka sofrer (um susto). deixar: *irfu* largar, imo permitir, *odia* abandonar, *iga* parar de.
-  conta: *nome* o que se paga, nuya do banco, niki o cálculo. nota: kudi da escola, gihi da música, *kopiname* de dinheiro. carta: *kiso* do correio, *gimosi* do baralho.
-  vela: *zuro* de acender, vodisi do barco. corrente: lafa de elos, *yele* do rio, *vikoderu* elétrica. rede: *kena*, e iresi de dormir. banco: *duha* de dinheiro, *dasu* de sentar. pena: baxi de pássaro, hati da lei, lope a dó.
+  tomar: *buhi* beber, *ukri* pegar, *avu praba* tomar banho. provar: *aika* mostrar que é verdade, *prukivi* sentir o sabor, *vohevi* experimentar.
+  tocar: *ufri* encostar, *gorivi* um instrumento, *ebru* soar (o sino, o telefone). bater: *govavi*, e *badevi* o coração.
+  levar: *uda* carregar, *iti* durar, *irka* sofrer (um susto). deixar: *irfu* largar, *imo* permitir, *odia* abandonar, *iga* parar de.
+  conta: *nome* o que se paga, *nuya* do banco, *niki* o cálculo. nota: *kudi* da escola, *gihi* da música, *kopiname* de dinheiro. carta: *kiso* do correio, *gimosi* do baralho.
+  vela: *zuro* de acender, *vodisi* do barco. corrente: *lafa* de elos, *yele* do rio, *vikoderu* elétrica. rede: *kena*, e *iresi* de dormir. banco: *duha* de dinheiro, *dasu* de sentar. pena: *baxi* de pássaro, *hati* da lei, *lope* a dó.
 - Viver é *birovi*, a ação de vida. Morar é *afli*, e *ere* é só continuar.
 - Fazer sentido é *kre kamu*, ter significado. Fazer parte é *gi nasu pa*. Agradar é *ilo gle*, fazer gostar.
-- Contrato e prazo não vencem alguém, eles acabam: *ita*. Quem passa na prova vence a prova: ifu hira.
+- Contrato e prazo não vencem alguém, eles acabam: *ita*. Quem passa na prova vence a prova: *ifu hira*.
 - Seguro, a qualidade, é *ativu*. O seguro que se paga é *eflihe*, o papel que protege.
 - Pronto é *odino*; *eti* é já. Ligar por telefone é *kalovi*; ligar a luz é *ukli*.
 - Emprestar é *numivi*, dar emprestado. Pegar emprestado é *irka novo*, receber um empréstimo.
@@ -458,7 +456,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 - Frases curtas, em ordem direta. Metáfora do português vira a ideia simples: "aquece sem convencer" = *bi eru, lo num ahu bi*.
 - Diálogo com travessão, igual ao português: *— Ba hu ake — bi ihi.*
-- A escala de graus vem antes da qualidade ou da ação: *gro* um pouco, *gre* bastante, *gra* extremamente. Com qualidade do molde, o grau entra na própria palavra: não se diz gre aditu, e sim *adetu*.
+- A escala de graus vem antes da qualidade ou da ação: *gro* um pouco, *gre* bastante, *gra* extremamente. Com qualidade do molde, o grau entra na própria palavra: não se diz *gre aditu*, e sim *adetu*.
 
 ## Parte 3: as famílias, consoante por consoante
 
@@ -794,7 +792,7 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 - A natureza e os lugares também andam em séries. Animal pelo que ele lembra: *duheprazo* golfinho, *vagopreta* vespa, *hukoprado* papagaio. Água, *pilo*, e rio, *deru*: *izupilo* cachoeira, *deruyudo* cânion, *derubase* foz. Montanha, *podu*: *podudoya* planalto, *devipodu* lombada. Roda, *xivo*: *pemaxivo* pneu, *beduxivo* engrenagem, *xivoveda* helicóptero. Carro, *vido*: *berivido* ambulância, *namevido* táxi.
 - As pessoas e a vida interior também andam em séries. Sentimento, *mesi*: *izimesi* temperança, *bovamesi* impulso, *uvimesi* decepção. Vida, *biro*: *izebiro* evolução, *izobiro* decadência, *birokahe* genoma. Deus, *luzo*: *luzokahe* Bíblia, *luzodoya* altar, *luzohoxi* pecado. Pessoa, *bito*: *unobito* solteiro, *vulobito* noivo, *prolabito* antepassado. Toda corrente de pensamento termina em *kime*, ideia: *bibekime* idealismo, *bitokime* humanismo, *hikekime* ceticismo, *gemikime* hedonismo.
 - Metabolismo vai do excesso à falta: *besunesura* obesidade, *prere* diabetes, *prero* desnutrição, *beyabeha* anemia.
-- *besusa* fica com casca e couro; a pele da pessoa é *buye*.
+- *besusa* é a casca, *preduvoni* é o couro e *buye* é a pele da pessoa.
 
 ### Cozinha
 
@@ -919,5 +917,5 @@ Aqui estão as regras da língua como ela é hoje, com todas as famílias de pal
 
 ### Magia e mundo geek
 
-- Magia: *lozi* bruxa, *loze* magia, *lozehi* feitiço, *lozevi* enfeitiçar, *lozesu* varinha, *lozesi* poção. luzo é deus, *odizo* paraíso, *ozido* inferno.
+- Magia: *lozi* bruxa, *loze* magia, *lozehi* feitiço, *lozevi* enfeitiçar, *lozesu* varinha, *lozesi* poção. *Luzo* é deus, *odizo* paraíso, *ozido* inferno.
 - Criaturas pelo tamanho, da raiz *omaproda*, monstro: *omabito* orc, *podubito* ogro, *omabitosu* goblin.

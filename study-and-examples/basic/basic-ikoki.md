@@ -404,7 +404,6 @@ You can practice each group in the **Study** tab of the [translator](https://iko
 | *omaproda* | monster |  |
 | *luzu* | ghost |  |
 | *loze* | magic, witchcraft |  |
-| *lozi* | witch |  |
 | *lozehi* | spell |  |
 | *soka* | mirror |  |
 | *kiba* | hero, heroine |  |

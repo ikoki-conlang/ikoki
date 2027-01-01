@@ -2,7 +2,7 @@
 
 *English · [Português](REGRAS.md) · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Version 0.075a. Public domain (CC0).
+Version 0.076a. Public domain (CC0).
 
 These are the rules of the language as it is today, with every word family. It is a reference text. If you are new here, start with the [lessons](study-and-examples/lessons/README.md) or with the [grammar in one page](docs/06-grammar-system.md). What changed from one version to the next is in the [changelog](news/changelog.md), and the ikoki script has [its own guide](docs/12-writing-system.md).
 
@@ -88,7 +88,7 @@ These are the rules of the language as it is today, with every word family. It i
 ### Vowels measure, consonants give the subject
 
 - THE SPECTRUM OF THE VOWELS, the law of the language: A is the most, E is one degree below, I is the center, O is one degree below the center, U is the least. A goes down to U without skipping: from big to small, from light to dark, from high to low, from strong to weak, from future to past, from beginning to end.
-- It works in the first and the last vowel of two-syllable words. I is the center of the row: the general name, or the most typical case. Example: *tona* hour, *tonaru* minute, *tuni* moment, *tuniru* instant, *tunu* second.
+- It works in the first and the last vowel of two-syllable words. I is the center of the row: the general name, or the most typical case. Example: *nisa* kilometer, *nise* meter, *nisi* measure, *niso* centimeter, *nisu* millimeter.
 - The scale holds in the endings, in the mold of opposites and in the rows with a natural measure: *pranera* watermelon, *praneri* melon, *praneru* cherry, a big fruit, a medium one and a small one. In the bricks the vowel does not measure: there the most distinct sound wins.
 - To create a word, first choose the axis of the row, then put each idea in its degree. A free slot is not a reason: if the degree does not fit, the word goes to another row or stays long.
 - Consonants, one subject each: P matter (relation, in the grammar), T time, K knowledge, B person: the body, the family and life, M will and feeling, G rhythm: music, games and the course of things, V doing: action, work and the things people use, R life and state, S form and limit, F comparison, H certainty and speech, N quantity, D place, L connection and living together, X side, Y depth, Z height.
@@ -133,7 +133,7 @@ These are the rules of the language as it is today, with every word family. It i
 - QUALITY AND NOUN ARE THE SAME WORD: *amiru* is happy and happiness, *uzama* is hatred, *abipu* is friendly and friend. The sentence shows which one it is: *ba gi amiru*, I am happy; *ba kre umila*, I am afraid; *amiru pa bota*, the girl's joy.
 - It is a noun after *kre*, a preposition, a number or a quantity, and when it opens the sentence. It is a quality after *gi, ge* and *ga*, and before another noun.
 - Some pairs are only nouns, without degree: *opizo* peace, *ozipo* war; *otixo* victory, *oxito* defeat; *okixo* solution, *oxiko* problem.
-- When the noun is in the mold, the short word of the family is the action: *mimu* to smile, *tovo* to solve, *toso* to take long, *hara* to correct, *bafovasovi* to betray, *misu* to suffer, *boxuhoxivi* to accuse.
+- When the noun is in the mold, the short word of the family is the action: *mimu* to smile, *tovo* to solve, *toso* to take long, *hara* to correct, *misu* to suffer.
 - Rows that go from light to dark, from hot to cold or from big to small stay in four letters: there, the last vowel is a scale, not an opposite.
 
 #### The pairs
@@ -190,8 +190,6 @@ These are the rules of the language as it is today, with every word family. It i
 - *-si* object, *-bi* person, *-di* place, *-ti* moment, *-hi* sound or information, *-vi* action, *-ri* life, *-ki* class. The vowel of the ending measures: *a* large, *i* normal, *u* small.
 - A word of the lexicon becomes an action with *-vi*: *gori* music, *gorivi* to play (an instrument).
 - A common verb may have two syllables, without *-vi*, when there is a slot in its family: *buhi* to drink, *boye* to cry, *luti* to visit. Without a slot near the root, it stays long: *kahevi* to study, *vadevi* to travel.
-- FROM A TO O, THE NOUN BECOMES AN ACTION. In some families, the noun has A as its first vowel and the action has O; the last vowel does not change: *laxu* bet, *laxuvi* to bet. It applies to the family, never to a loose word, and only where the O row was empty.
-- Families with this swap: H-N saying, L-X contests, M-Y the inner life, S-V arts.
 - Endings that are not allowed, by the last consonant of the CVCV root: B: *s, t, r*. D: *s, b, r*. F: *t*. M: *b, r*. R: *s, d*. T: *d*. V: *s*. A VCV root accepts any ending: *eruda*, *eduhi*. A word that mixes the two teams also accepts any ending: *vodisi*, *bebira*. There are two exceptions: *varusa* water hose and *pavisi* porcelain.
 - The ending *-t* on an animal is sex and age: *-ta* female, *-to* male, *-tu* young.
 - In the ending *-b*, the vowel measures the rank: *duheba* admiral, *duhebu* pirate; *vopeba* foreman (construction), *vope* bricklayer.
@@ -207,12 +205,12 @@ These are the rules of the language as it is today, with every word family. It i
 
 - TWO TEAMS OF VOWELS. One team is A, I, U; the other is E, O. A brick is a four-letter word with one team in each syllable: *diso* house, *pilo* water, *beri* doctor. So, inside a family, E never competes with I, nor O with U.
 - There are 309 bricks, chosen by two tests: they turn up in daily life, and they help to build other words. The list is at the end of this part.
-- Every brick mixes the teams, but not every word that mixes them is a brick yet: the other words change subject by subject. A short word that does not build others uses vowels of one team: *luti* to visit.
+- Outside the tables below, every four-letter word that mixes the teams is a brick. A short word that does not build others uses vowels of one team: *luti* to visit.
 - Family and ages are the exception: they mix the teams because they follow a key of their own, where each vowel already says who it is: *bala* grandmother, *balo* grandfather, *bata* elderly woman, *bato* elderly man.
 - Numbers and measures are the other exception: in them the last vowel is the ruler, from largest to smallest, and that is why the teams mix. *nisa* kilometer, *nise* meter, *niso* centimeter, *nisu* millimeter; *nera* greater than, *neri* equal to, *neru* less than. The same in the words of the axes: *zase* what rises, *zaso* what falls.
 - Colors and climate are also a table with a ruler, and that is why they mix the teams: in colors, the first vowel is the group and the last goes from light to dark; in climate, the first goes from hot to cold and the last is the role.
 - Five-degree scales also stay outside: when the whole row is one idea in degrees, the last vowel is the ruler. That is the case of the Stoic values, *moza* to *mozu*, and of the degrees of the sign, *saha* to *sahu*. Outside these tables, every four-letter word that mixes the teams is a brick.
-- TWIN SOUNDS. Two words of the same subject cannot differ only by a sound that is almost the same: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Car is *vido*, so bus cannot be *vedo*: it is *mabovido*, the people's car. The exceptions are degrees of the same idea, the key of family and ages, numbers, the notes and lengths of music, and the grammar words of two and three letters. The rule holds for every new word; the old ones change subject by subject.
+- TWIN SOUNDS. Two words of the same subject cannot differ only by a sound that is almost the same: E/I, O/U, P/B, T/D, K/G, F/V, S/Z, M/N, L/R. Car is *vido*, so bus cannot be *vedo*: it is *mabovido*, the people's car. The exceptions are degrees of the same idea, the key of family and ages, numbers, the notes and lengths of music, and the grammar words of two and three letters. The rule holds for every new word; among the old ones, some pairs still remain.
 - THE ORDER. The end says what the thing is, the beginning says which one: *direvavo*, tree + tool, is the ax; *pasovido*, metal + car, is the train. Change the order and you change the thing.
 - CHOOSE THE FEATURE THAT SETS IT APART. Of all that describes the thing, keep what best separates it from its likes. An ax and a knife both cut; only the ax goes with trees.
 - UP TO THREE PIECES. Two make the word, or a folder. The third comes in only when the folder has siblings inside. After three, it is a sentence.
@@ -408,7 +406,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Superlative: *fa* the most, *fu* the least: *fa anisu defu*, the biggest tower; *fa afimu pa na*, the best of all. Better and worse have their own words: *ifo*, *ofi*.
 - The more, the more: *elu* twice: *elu be ike, elu da gi amivu*, the more you learn, the easier it is. The less: *ule*.
 - Wish: *ama* + sentence: *ama telu hu adi*, I hope the rain does not come.
-- It hurts: part of the body + *kre eribo*: *bam bosa kre eribo*, my head hurts.
+- It hurts: part of the body + *eribovi*: *bam bosa eribovi*, my head hurts.
 - Place: *zes diso*, on top of the house. Without the *-s*, it says where the thing itself is: *ze direbohu*, the upper branch, *dure gi zo*, the sun is low.
 - *epi* inside, *ipe* outside, *yes* in front of, *yos* behind, *ape* near, *epa* far, *epe* beside, *ipo* between, *epo* across, *opi* about, or around something.
 - *ufu* only. *ufu* + word: *ufu ba*, only me.
@@ -794,7 +792,7 @@ These are the rules of the language as it is today, with every word family. It i
 - Nature and places also run in series. Animals by what they recall: *duheprazo* dolphin, *vagopreta* wasp, *hukoprado* parrot. Water, *pilo*, and river, *deru*: *izupilo* waterfall, *deruyudo* canyon, *derubase* river mouth. Mountain, *podu*: *podudoya* plateau, *devipodu* speed bump. Wheel, *xivo*: *pemaxivo* tire, *beduxivo* gear (cogwheel), *xivoveda* helicopter. Car, *vido*: *berivido* ambulance, *namevido* taxi.
 - People and inner life also run in series. Feeling, *mesi*: *izimesi* temperance, *bovamesi* impulse, *uvimesi* disappointment. Life, *biro*: *izebiro* evolution, *izobiro* decay, *birokahe* genome. God, *luzo*: *luzokahe* Bible, *luzodoya* altar, *luzohoxi* sin. Person, *bito*: *unobito* single, *vulobito* fiancé, *prolabito* ancestor. Every school of thought ends in *kime*, idea: *bibekime* idealism, *bitokime* humanism, *hikekime* skepticism, *gemikime* hedonism.
 - Metabolism goes from excess to lack: *besunesura* obesity, *prere* diabetes, *prero* malnutrition, *beyabeha* anemia.
-- *besusa* means bark and leather; a person's skin is *buye*.
+- *besusa* is bark, *preduvoni* is leather and *buye* is a person's skin.
 
 ### Cooking
 

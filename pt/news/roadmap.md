@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · Português · [Español](../../es/news/roadmap.md) · [日本語](../../ja/news/roadmap.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 Isto é uma direção, não uma promessa de datas.
 
@@ -13,6 +13,7 @@ Isto é uma direção, não uma promessa de datas.
 - Uma gramática testada em conversas, notícias, receitas e textos técnicos.
 - Um dicionário de 8.683 entradas, em inglês, português, espanhol e japonês.
 - Um tradutor de inglês, português, espanhol, japonês e Ikoki que funciona sem internet, com cartões de estudo e sete jogos.
+- A reforma completa do vocabulário: 309 tijolos, as palavras curtas que formam as outras, e as compostas que nascem deles.
 - Uma escrita própria, com algarismos, pontuação e fonte, dentro do tradutor.
 - O japonês: o dicionário, o tradutor com os jogos, os documentos, as regras completas, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
 

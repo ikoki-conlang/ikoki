@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · Español · [日本語](../../ja/docs/07-grammar-cv-vc.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 Estas son las palabras más comunes de la lengua: una consonante o grupo, y una vocal. Cada familia es una escala de A a U. Para las frases, mira [el sistema gramatical](06-grammar-system.md).
 
@@ -155,9 +155,10 @@ Estas son las palabras más comunes de la lengua: una consonante o grupo, y una 
 ### L, unir
 
 | *la* | *le* | *li* | *lo* | *lu* |
-| *oso* | también |
 |---|---|---|---|---|
 | y | por lo tanto | si (condición) | pero | o |
+
+*Oso*, también, va justo después de lo que se suma: *ba oso*, yo también. *Efi* es en vez de, y su espejo, *ife*, es además de.
 
 ### X, lado
 

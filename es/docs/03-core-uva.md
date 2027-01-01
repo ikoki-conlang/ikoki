@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · [Português](../../pt/docs/03-core-uva.md) · Español · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## Definición
 
@@ -18,11 +18,11 @@ El mismo orden vale para cualquier cantidad. A queda del lado de lo más grande,
 
 | Mide | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duración | *tona* hora | *tonaru* minuto | *tuni* momento | *tuniru* instante | *tunu* segundo |
+| distancia | *nisa* kilómetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
 | frecuencia | *kla* siempre | *kle* con frecuencia | *kli* a veces | *klo* raramente | *klu* nunca, jamás |
 | cantidad | *na* todos | *ne* mucho | *ni* algún, algunos | *no* poco | *nu* ninguno |
 | certeza | *ha* sí | *he* creo que sí | *hi* quizás | *ho* creo que no | *hu* no |
-| tamaño | *podu* montaña | *pudosa* peñasco, roca | *pudo* piedra | *pudosu* cascajo | *puyo* arena |
+| azul, del claro al oscuro | *sofa* celeste | *sofe* turquesa | *sofi* azul | *sofo* añil | *sofu* azul oscuro |
 | sentimiento | *gla* amar | *gle* gustar de | *gli* ser indiferente a | *glo* no gustar de | *glu* odiar |
 
 ## Propiedades
@@ -33,7 +33,7 @@ Cada vocal está a un escalón de la siguiente. Si una familia no tiene una pala
 
 ### El centro es el nombre general
 
-I es la palabra simple: el nombre general del grupo o su caso más típico. *Paso*, metal, es el centro de oro, plata, cobre y hierro.
+I es la palabra simple: el nombre general del grupo o su caso más típico. *Nisi*, medida, es el centro de kilómetro, metro, centímetro y milímetro.
 
 ### U es el mínimo, no lo contrario
 
@@ -46,19 +46,19 @@ En las palabras de gramática de una sílaba, donde no cabe un espejo, los extre
 | Tipo de palabra | Vocal que mide | Ejemplo |
 |---|---|---|
 | una sílaba | la única | *kla* … *klu* |
-| dos sílabas | la última | *tona* … *tunu* |
+| dos sílabas | la última | *nisa* … *nisu* |
 | cualidad con contrario | la del medio | *amaru* … *amuru* |
 | raíz y terminación | la terminación | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeño |
 
-En las palabras de dos sílabas la primera vocal también trabaja. Separa las filas de una familia, y en algunas familias es una clave. En la ropa, por ejemplo, baja por el cuerpo: *vaba* casco, *bizovoni* bufanda, *viba* abrigo, *vabi* vestido, *vuba* bota. En los 309 ladrillos las vocales no miden.
+En las palabras de dos sílabas la primera vocal también trabaja. Separa las filas de una familia, y en algunas familias es una clave. En la ropa, por ejemplo, baja por el cuerpo: *vaba* casco, *viba* abrigo, *vabi* vestido, *vuba* bota. En los 309 ladrillos las vocales no miden.
 
 ## La escala completa: dos ejemplos
 
-### Agua, del chorro a la gotita
+### Variación, del crecimiento a la caída
 
-| *pila* | *pula* | *pilo* | *polo* | *pilu* |
+| *naka* | *nake* | *naki* | *nako* | *naku* |
 |---|---|---|---|---|
-| borbotón | chorro | agua | gota | gotita |
+| crecimiento | aumento | variación | reducción | caída de valor |
 
 ### Calor
 

@@ -6,25 +6,25 @@
 
 ## Complete a fileira, de A a U
 
-1. *kida* doutorado, *ekikeyi* mestrado, *kidi* graduação, **?**, *kidu* ensino fundamental
-2. *nisa* quilômetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
-3. *prafa* farinha, *prafe* sal, *prafi* ingrediente, **?**, *prafu* fermento
-4. *ponesa* montão, *pone* monte, *papu* pilha, **?**, *busonesu* punhado
-5. *vedabi* piloto, **?**, *depibi* atendente, *vefo* garçom, *desibi* porteiro
-6. *muda* reino, *dabedela* província, *mudi* região, **?**, *mudu* distrito
-7. *sufa* rosa, **?**, *sufi* roxo, *sufo* magenta, *sufu* vinho
-8. *mibediso* ministério, *dehe* secretaria, *duhi* instituição, **?**, *doho* agência
+1. *nisa* quilômetro, *nise* metro, *nisi* medida, **?**, *nisu* milímetro
+2. *sufa* rosa, **?**, *sufi* roxo, *sufo* magenta, *sufu* vinho
+3. *sofa* azul-claro, *sofe* turquesa, *sofi* azul, **?**, *sofu* azul-escuro
+4. *naka* crescimento, *nake* aumento, *naki* variação, **?**, *naku* queda de valor
+5. *nira* ângulo raso, **?**, *niri* ângulo reto, *niro* ângulo agudo, *niru* ângulo nulo
+6. *nifa* número complexo, *nife* número real, *nifi* conjunto numérico, **?**, *nifu* número natural
+7. *pifa* encharcar, *pife* molhar, *pifi* umedecer, *pifo* secar, **?**
+8. *nera* maior que, *nere* maior ou igual a, *neri* igual a, **?**, *neru* menor que
 
 <details><summary>Respostas</summary>
 
-1. *izidako*, ensino médio
-2. *niso*, centímetro
-3. *puki*, tempero
-4. *pono*, montinho
-5. *vefe*, bombeiro
-6. *dobipedi*, município
-7. *sufe*, lilás
-8. *deho*, departamento
+1. *niso*, centímetro
+2. *sufe*, lilás
+3. *sofo*, anil
+4. *nako*, redução
+5. *nire*, ângulo obtuso
+6. *nifo*, número inteiro
+7. *pifu*, ressecar
+8. *nero*, menor ou igual a
 
 </details>
 

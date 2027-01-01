@@ -2,7 +2,7 @@
 
 *[English](../../docs/05-structure.md) · [Português](../../pt/docs/05-structure.md) · Español · [日本語](../../ja/docs/05-structure.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## Visión general
 
@@ -13,7 +13,7 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Capa | Forma | Qué hace | Palabras |
 |---|---|---|---|
 | Partículas | CV, CCV, VC, CVC | gramática | 175 |
-| Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 532 |
+| Acciones y relaciones | VCV, VCCV | lo que pasa, y dónde están las cosas | 535 |
 | Verbos abstractos | aiCV, VCia | acciones que no se ven | 146 |
 | Cualidades con contrario | VCVCV | cómo son las cosas | 1534 |
 | Volver y sentir | aCVCa, eCVCe | hacer que sea así, sentir algo | 760 |
@@ -21,8 +21,8 @@ Ikoki tiene un conjunto de 17 temas, cinco grados y un espejo. La forma de la pa
 | Contrario sin grado | oCiCo | abierto y cerrado | 66 |
 | Palíndromos | igual al revés | ideas sin contrario y sin grado | 52 |
 | Nombres | CVCV | cosas, personas, lugares | 2339 |
-| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 2529 |
-| Compuestos | dos palabras o más | series, como meses y árboles | 409 |
+| Palabras más largas | raíz y terminación, y otras | lo que es más específico | 2545 |
+| Compuestos | dos palabras o más | series, como meses y árboles | 410 |
 
 ## Cómo se arma un ladrillo
 
@@ -34,7 +34,7 @@ Toma *pudo*, piedra. Es uno de los 309 ladrillos: palabras de cuatro letras que 
 | segunda consonante | D | la parte del tema: lugar, el suelo |
 | las dos vocales | U, O | un equipo en cada sílaba: A, I, U de un lado, E, O del otro |
 
-Las vocales del ladrillo solo separan una palabra de otra. En las palabras que no son ladrillos, miden: *kaka* framework, *konivuso* biblioteca de código, *kaki* software, *konivosu* función de código, *kaku* línea de código, de la mayor a la menor.
+Las vocales del ladrillo solo separan una palabra de otra. En las palabras que no son ladrillos, miden: *kaka* framework, *kaki* software, *kaku* línea de código, de la mayor a la menor.
 
 ## Cómo se arma una compuesta
 

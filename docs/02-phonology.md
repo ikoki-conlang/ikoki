@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/02-phonology.md) · [Español](../es/docs/02-phonology.md) · [日本語](../ja/docs/02-phonology.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## Overview
 
@@ -27,7 +27,7 @@ The order below is the order of the subjects. See [the ontological system](09-on
 | **K** | /k/ | stop, back of the tongue | voiceless | *k* in *sky* | *c* de *casa* | *kahe*, book |
 | **B** | /b/ | stop, lips | voiced | *b* in *ball* | *b* de *buba* | *bale*, mother |
 | **M** | /m/ | nasal, lips | voiced | *m* in *moon* | *m* de *mala* | *mira*, hope |
-| **G** | /g/ | stop, back of the tongue | voiced | *g* in *go*, never as in *gem* | *g* de *gatisa*, never as in *gelo* | *gori*, music |
+| **G** | /g/ | stop, back of the tongue | voiced | *g* in *go*, never as in *gem* | *g* de *gato*, never as in *gelo* | *gori*, music |
 | **V** | /v/ | fricative, lip and teeth | voiced | *v* in *van* | *v* de *vaca* | *vido*, car |
 | **R** | /ɾ/ | one tap of the tongue | voiced | *tt* in American *butter* | *r* de *caro* | *proyu*, bread |
 | **S** | /s/ | fricative, tongue tip | voiceless | *s* in *sun*, never as in *rose* | *s* de *sapu*, never as in *casa* | *safi*, red |
@@ -113,7 +113,7 @@ Between two vowels the mirror also appears: *irka*, to receive, is *akri*, to gi
 
 Vowels do not glide. English speakers tend to say *e* as in *day* and *o* as in *go*, sliding into another vowel; here the mouth stays still. An open *e* or *o*, as in *bet* or in Portuguese *pé* and *pó*, does not change the meaning of any word.
 
-An unstressed vowel is never weakened. The last vowel often carries the degree, so *tona*, hour, and *tuniru*, instant, must sound different to the end.
+An unstressed vowel is never weakened. The last vowel often carries the degree, so *nisa*, kilometer, and *nisu*, millimeter, must sound different to the end.
 
 ## Prosody
 
@@ -150,7 +150,7 @@ Questions are marked by words, *uku* or a question word, so the melody of the vo
 ## Clarity by design
 
 - Two long words never differ only in a weak vowel, unless they share a root and the vowel is a degree.
-- Two words of the same subject never differ only by voice, such as *b* and *p* or *s* and *z*. Paired actions are the exception, because there the change is the rule: *akri* and *agri*.
+- A new word never differs from another of the same subject only by voice, such as *b* and *p* or *s* and *z*. Paired actions are the exception, because there the change is the rule: *akri* and *agri*.
 - More than half of the possible four-letter words are empty. A slip of the ear usually lands on a word that does not exist, and is noticed.
 
 ## Foreign names

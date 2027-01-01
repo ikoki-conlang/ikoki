@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · [Português](../../pt/docs/02-phonology.md) · Español · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## Visión general
 
@@ -27,7 +27,7 @@ El orden de abajo es el orden de los temas. Mira [el sistema ontológico](09-ont
 | **K** | /k/ | oclusiva, fondo de la lengua | sorda | *k* de *sky* | *c* de *casa* | *kahe*, libro |
 | **B** | /b/ | oclusiva, labios | sonora | *b* de *ball* | *b* de *hombre* | *bale*, madre |
 | **M** | /m/ | nasal, labios | sonora | *m* de *moon* | *m* de *mano* | *mira*, esperanza |
-| **G** | /g/ | oclusiva, fondo de la lengua | sonora | *g* de *go*, nunca la de *gem* | *g* de *gatisa*, nunca la de *gente* | *gori*, música |
+| **G** | /g/ | oclusiva, fondo de la lengua | sonora | *g* de *go*, nunca la de *gem* | *g* de *gato*, nunca la de *gente* | *gori*, música |
 | **V** | /v/ | fricativa, labio y dientes | sonora | *v* de *van* | no existe: como una *f* con voz, nunca como la *b* | *vido*, auto, carro |
 | **R** | /ɾ/ | un toque de la lengua | sonora | *tt* del *butter* americano | *r* de *caro* | *proyu*, pan |
 | **S** | /s/ | fricativa, punta de la lengua | sorda | *s* de *sun*, nunca la de *rose* | *s* de *sapu* | *safi*, rojo |
@@ -113,7 +113,7 @@ Entre dos vocales también aparece el espejo: *irka*, recibir, es *akri*, dar, l
 
 Las vocales no se deslizan. Son las mismas cinco del español. Una *e* o una *o* más abierta no cambia el significado de ninguna palabra.
 
-La vocal débil nunca se apaga. La última vocal muchas veces lleva el grado, así que *tona*, hora, y *tuniru*, instante, tienen que sonar distintas hasta el final.
+La vocal débil nunca se apaga. La última vocal muchas veces lleva el grado, así que *nisa*, kilómetro, y *nisu*, milímetro, tienen que sonar distintas hasta el final.
 
 ## Prosodia
 
@@ -150,7 +150,7 @@ La pregunta se marca con palabras, *uku* o una palabra de pregunta, así que la 
 ## Claridad a propósito
 
 - Dos palabras largas nunca se distinguen solo por una vocal débil, salvo que compartan la raíz y la vocal sea un grado.
-- Dos palabras del mismo tema nunca se distinguen solo por la voz, como *b* y *p* o *s* y *z*. Las acciones en pareja son la excepción, porque ahí el cambio es la regla: *akri* y *agri*.
+- Una palabra nueva nunca se distingue de otra del mismo tema solo por la voz, como *b* y *p* o *s* y *z*. Las acciones en pareja son la excepción, porque ahí el cambio es la regla: *akri* y *agri*.
 - Más de la mitad de las palabras posibles de cuatro letras está vacía. Un error de oído casi siempre cae en una palabra que no existe, y se nota.
 
 ## Nombres extranjeros

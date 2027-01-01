@@ -2,7 +2,7 @@
 
 *[English](../../docs/03-core-uva.md) · Português · [Español](../../es/docs/03-core-uva.md) · [日本語](../../ja/docs/03-core-uva.md)*
 
-_Versão 0.075a_
+_Versão 0.076a_
 
 ## Definição
 
@@ -18,11 +18,11 @@ A mesma ordem vale para qualquer quantidade. A fica do lado do maior, mais claro
 
 | Mede | A | E | I | O | U |
 |---|---|---|---|---|---|
-| duração | *tona* hora | *tonaru* minuto | *tuni* momento | *tuniru* instante | *tunu* segundo |
+| distância | *nisa* quilômetro | *nise* metro | *nisi* medida | *niso* centímetro | *nisu* milímetro |
 | frequência | *kla* sempre | *kle* com frequência | *kli* às vezes | *klo* raramente | *klu* nunca, jamais |
 | quantidade | *na* todos | *ne* muito | *ni* algum, alguns | *no* pouco | *nu* nenhum |
 | certeza | *ha* sim | *he* acho que sim | *hi* talvez | *ho* acho que não | *hu* não |
-| tamanho | *podu* montanha | *pudosa* rochedo, rocha | *pudo* pedra | *pudosu* cascalho | *puyo* areia |
+| azul, do claro ao escuro | *sofa* azul-claro | *sofe* turquesa | *sofi* azul | *sofo* anil | *sofu* azul-escuro |
 | sentimento | *gla* amar | *gle* gostar de | *gli* ser indiferente a | *glo* desgostar de | *glu* odiar |
 
 ## Propriedades
@@ -33,7 +33,7 @@ Cada vogal está a um degrau da próxima. Se uma família não tem palavra hones
 
 ### O centro é o nome geral
 
-I é a palavra simples: o nome geral do grupo ou o caso mais típico dele. *Paso*, metal, é o centro de ouro, prata, cobre e ferro.
+I é a palavra simples: o nome geral do grupo ou o caso mais típico dele. *Nisi*, medida, é o centro de quilômetro, metro, centímetro e milímetro.
 
 ### U é o mínimo, não o contrário
 
@@ -46,19 +46,19 @@ Nas palavras de gramática de uma sílaba, em que não cabe espelho, as pontas d
 | Tipo de palavra | Vogal que mede | Exemplo |
 |---|---|---|
 | uma sílaba | a única | *kla* … *klu* |
-| duas sílabas | a última | *tona* … *tunu* |
+| duas sílabas | a última | *nisa* … *nisu* |
 | qualidade com contrário | a do meio | *amaru* … *amuru* |
 | raiz e final | o final | *-sa* objeto grande, *-si* objeto, *-su* objeto pequeno |
 
-Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vaba* capacete, *bizovoni* cachecol, *viba* casaco, *vabi* vestido, *vuba* bota. Nos 309 tijolos as vogais não medem.
+Nas palavras de duas sílabas a primeira vogal também trabalha. Ela separa as fileiras de uma família, e em algumas famílias é uma chave. Na roupa, por exemplo, ela desce pelo corpo: *vaba* capacete, *viba* casaco, *vabi* vestido, *vuba* bota. Nos 309 tijolos as vogais não medem.
 
 ## A escala inteira: dois exemplos
 
-### Água, do jorro à gotícula
+### Variação, do crescimento à queda
 
-| *pila* | *pula* | *pilo* | *polo* | *pilu* |
+| *naka* | *nake* | *naki* | *nako* | *naku* |
 |---|---|---|---|---|
-| jorro | jato | água | gota | gotícula |
+| crescimento | aumento | variação | redução | queda de valor |
 
 ### Calor
 

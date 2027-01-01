@@ -4,6 +4,16 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.076a (diciembre de 2026)
+
+Una versión que pone todos los documentos al día con el vocabulario nuevo.
+
+- **Las reglas** ya no enseñan lo que la reforma dejó atrás, como el cambio de A por O entre el nombre y la acción, y los ejemplos de la escala usan ahora filas que van de verdad de A a U.
+- **Documentos:** las tablas de la familia de la L, que salían partidas, los conteos de palabras y el ejercicio de las filas están corregidos en las cuatro lenguas.
+- **Duele** es ahora *eribovi* también en las reglas: *bam bosa eribovi*, me duele la cabeza.
+- **Página de práctica en japonés:** sus 300 palabras, que todavía eran las antiguas, son ahora las actuales.
+- **Traductor:** compartir la imagen de una frase vuelve a funcionar.
+
 ## 0.075a (diciembre de 2026)
 
 Una versión solo del traductor. Ninguna palabra de la lengua cambió.

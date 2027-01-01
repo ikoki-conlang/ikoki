@@ -404,7 +404,6 @@ Dá para praticar cada grupo na aba **Estudar** do [tradutor](https://ikoki-conl
 | *omaproda* | monstro |  |
 | *luzu* | fantasma |  |
 | *loze* | magia, bruxaria |  |
-| *lozi* | bruxa, bruxo |  |
 | *lozehi* | feitiço, encantamento |  |
 | *soka* | espelho |  |
 | *kiba* | herói, heroína |  |

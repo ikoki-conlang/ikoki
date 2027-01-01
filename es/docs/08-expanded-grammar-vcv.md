@@ -2,11 +2,11 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · Español · [日本語](../../ja/docs/08-expanded-grammar-vcv.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## La forma
 
-Las palabras que abren y cierran con vocal son acciones y relaciones. Son 469, con dos formas: vocal, consonante, vocal (*asu*) y vocal, dos consonantes, vocal (*akri*).
+Las palabras que abren y cierran con vocal son acciones y relaciones. Son 535, con dos formas: vocal, consonante, vocal (*asu*) y vocal, dos consonantes, vocal (*akri*).
 
 ## El espejo
 

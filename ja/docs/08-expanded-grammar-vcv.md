@@ -2,11 +2,11 @@
 
 *[English](../../docs/08-expanded-grammar-vcv.md) · [Português](../../pt/docs/08-expanded-grammar-vcv.md) · [Español](../../es/docs/08-expanded-grammar-vcv.md) · 日本語*
 
-_バージョン0.075a_
+_バージョン0.076a_
 
 ## 形
 
-母音で始まって母音で終わる単語は、動作と関係です。469語あり、形は二つです。母音・子音・母音（*asu*）と、母音・子音二つ・母音（*akri*）です。
+母音で始まって母音で終わる単語は、動作と関係です。535語あり、形は二つです。母音・子音・母音（*asu*）と、母音・子音二つ・母音（*akri*）です。
 
 ## 鏡
 

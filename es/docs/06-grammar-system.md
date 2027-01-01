@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · [Português](../../pt/docs/06-grammar-system.md) · Español · [日本語](../../ja/docs/06-grammar-system.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 Esta página trae la gramática entera de una vez. Las reglas completas, con todas las familias de palabras, están en las [REGLAS](../REGLAS.md).
 
@@ -66,7 +66,7 @@ Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 - *Ma* es permiso. Ser capaz es *imu*: *Bi hu imu bri*, él no logra ver.
 - *Dro* vuelve la cosa irreal, como el "-ría": *dro me*, debería; *dro ma*, podría.
 
-## To be, to have
+## Ser, estar y tener
 
 - *Gi* es "ser" y "estar", para casi todo: *Bi gi urima*, ella está triste (ahora).
 - *Iri* con una cualidad significa por naturaleza: *Bi iri urima*, ella es una persona triste. Solo, es existir.
@@ -83,7 +83,7 @@ Van antes de la acción: *Te ire*, voy a dormir. En el presente, no se usa nada.
 | ikoki | Español | ikoki | Español |
 |---|---|---|---|
 | *la* | y | *li* | si |
-| *oso* | también |
+| *oso* | también | *efi* | en vez de |
 | *lo* | pero | *alu* | porque |
 | *lu* | o | *alo* | para que |
 | *le* | por lo tanto, entonces | *vi* | que, quien, el cual |

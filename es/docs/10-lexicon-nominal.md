@@ -2,11 +2,11 @@
 
 *[English](../../docs/10-lexicon-nominal.md) · [Português](../../pt/docs/10-lexicon-nominal.md) · Español · [日本語](../../ja/docs/10-lexicon-nominal.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## Visión general
 
-El diccionario tiene 8663 entradas. 2339 son nombres de dos sílabas, 1424 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
+El diccionario tiene 8683 entradas. 2339 son nombres de dos sílabas, 1534 son cualidades en parejas de contrarios, y el resto es gramática, acciones, palabras más largas y compuestos.
 
 - [Por tema](../dicionario/POR-TEMA.md)
 - [CSV](../../dicionario/dicionario.csv) y [JSON](../../dicionario/dicionario.json), con significados en inglés, portugués, español y japonés
@@ -42,11 +42,11 @@ En los seres vivos la terminación con *-t* dice sexo y edad: *-ta* hembra, *-to
 
 ## Del nombre a la acción
 
-Un nombre se vuelve acción con *-vi*: *gori*, música, y *gorivi*, tocarla. En algunas familias el cambio está dentro de la palabra: el nombre tiene A y la acción tiene O.
+Un nombre se vuelve acción con *-vi*: *gori*, música, y *gorivi*, tocarla.
 
-| Name | | Acción | |
+| Nombre | | Acción | |
 |---|---|---|---|
-| *hana* | declaración | *hukovi* | declarar |
+| *kalo* | teléfono | *kalovi* | telefonear |
 | *laxu* | apuesta | *laxuvi* | apostar |
 
 ## Repetición

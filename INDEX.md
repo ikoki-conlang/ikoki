@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 ## Where to go
 
@@ -11,7 +11,7 @@ _Version 0.075a_
 | know what this is | [README](README.md) |
 | start learning | [Welcome](community/welcome.md), then the [learning path](community/learning-path.md) |
 | learn how to say the sounds | [Phonology](docs/02-phonology.md) |
-| texamesi a course from zuro | [Ten lessons](study-and-examples/lessons/README.md) |
+| take a course from zero | [Ten lessons](study-and-examples/lessons/README.md) |
 | talk about anime, games and RPG | [The geek pack](study-and-examples/basic/geek-pack.md) |
 | learn the first words | [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md) |
 | read the grammar | [Grammar system](docs/06-grammar-system.md) |
@@ -23,7 +23,7 @@ _Version 0.075a_
 
 ## Documentation
 
-| Filisi | About |
+| File | About |
 |---|---|
 | [01. Philosophy](docs/01-philosophy.md) | why the language is the way it is |
 | [02. Phonology](docs/02-phonology.md) | the 17 consonants, the 5 vowels, stress and pauses |

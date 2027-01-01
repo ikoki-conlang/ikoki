@@ -31,7 +31,7 @@
 
 ## Cómo funciona
 
-**Cada letra tiene un sonido.** Las vocales son las cinco del español. La G es siempre dura, como en *gatisa*. La H se oye, como una *j* muy suave.
+**Cada letra tiene un sonido.** Las vocales son las cinco del español. La G es siempre dura, como en *gato*. La H se oye, como una *j* muy suave.
 
 **Haz una pausa entre las palabras.** Las palabras de Ikoki son cortas, así que cada una necesita su espacio. Di *gi · iki*, no *giiki*.
 

@@ -2,7 +2,7 @@
 
 *[English](../../docs/09-ontological-system.md) · [Português](../../pt/docs/09-ontological-system.md) · Español · [日本語](../../ja/docs/09-ontological-system.md)*
 
-_Versión 0.075a_
+_Versión 0.076a_
 
 ## Visión general
 
@@ -57,11 +57,13 @@ La misma segunda consonante conserva su sentido en toda la lengua: D en segunda 
 
 Una familia es una tabla de cinco por cinco: la primera vocal da la fila, la última da el grado. Pocas familias están llenas, y no hace falta que lo estén.
 
-Aquí está K-K, conocimiento: los programas, del mayor al menor.
+Aquí está K-K, la programación, en las filas A, I y U. Las columnas E y O quedan vacías: en esas filas mezclarían los dos equipos de vocales, y esa forma es la de los ladrillos.
 
 | | A | E | I | O | U |
 |---|---|---|---|---|---|
-| **A** | *kaka* framework | *konivuso* biblioteca de código | *kaki* software | *konivosu* función de código | *kaku* línea de código |
+| **A** | *kaka* framework |  | *kaki* software |  | *kaku* línea de código |
+| **I** | *kika* algoritmo |  | *kiki* comando |  | *kiku* constante de código |
+| **U** | *kuka* requisito |  | *kuki* compilación |  | *kuku* versión final |
 
 Tres pruebas deciden si una fila es buena:
 

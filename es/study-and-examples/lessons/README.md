@@ -4,7 +4,7 @@
 
 [Volver al índice](../../README.md)
 
-Un curso corto para quien empieza desde cero. Cada lección lleva unos quince minutos, y toda palabra que aparece se enseñó en ella o en una lección anterior. Al final vas a saber 183 de las [300 palabras básicas](../basic/basic-ikoki.md) y leer una pequeña historia de un dragón.
+Un curso corto para quien empieza desde cero. Cada lección lleva unos quince minutos, y toda palabra que aparece se enseñó en ella o en una lección anterior. Al final vas a saber 184 de las [300 palabras básicas](../basic/basic-ikoki.md) y leer una pequeña historia de un dragón.
 
 | Lección | Al final |
 |---|---|

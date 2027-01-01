@@ -2,13 +2,13 @@
 
 *English · [Português](../pt/community/welcome.md) · [Español](../es/community/welcome.md) · [日本語](../ja/community/welcome.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 Ikoki is a constructed language you learn by deduction. Here are the three ideas that carry it.
 
 **The mirror.** *Asu* is open. Read it backwards: *usa*, close.
 
-**The scale.** *Tona* is an hour, *tonaru* a minute, *tuni* a moment, *tuniru* an instant, *tunu* a second. A is the most and U is the least.
+**The scale.** *Nisa* is a kilometer, *nise* a meter, *niso* a centimeter, *nisu* a millimeter. A is the most and U is the least.
 
 **The subject.** *Pilo* is water, *pudo* is stone, *puze* is air. P is matter.
 

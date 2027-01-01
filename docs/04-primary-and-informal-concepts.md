@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/04-primary-and-informal-concepts.md) · [Español](../es/docs/04-primary-and-informal-concepts.md) · [日本語](../ja/docs/04-primary-and-informal-concepts.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 The first words anyone needs, and how people use them in conversation.
 
@@ -108,7 +108,7 @@ Conversation drops whatever is clear.
 | Uku mi priso? | Do you want coffee? |
 | Te adi. | I will arrive. |
 | Ite hu. | Not yet. |
-| La ba. | Me too. |
+| Ba oso. | Me too. |
 
 A statement without a person is about the speaker. A question without a person is about the listener. An action alone is a command: *Ade!* Come!
 

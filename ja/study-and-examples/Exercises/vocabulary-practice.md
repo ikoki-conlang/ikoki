@@ -6,25 +6,25 @@
 
 ## AからUまで、列を完成させる
 
-1. *kida* 博士課程、*ekikeyi* 修士課程、*kidi* 大学の学部課程、**?**、*kidu* 小・中学校の課程
-2. *nisa* キロメートル、*nise* メートル、*nisi* 尺度、**?**、*nisu* ミリメートル
-3. *prafa* 小麦粉、*prafe* 塩、*prafi* 材料（料理の）、**?**、*prafu* イースト
-4. *ponesa* 大きな山（物の）、*pone* 山積み、*papu* 積み重ね、**?**、*busonesu* ひとにぎり
-5. *vedabi* パイロット、**?**、*depibi* 係員、*vefo* ウェイター、*desibi* 受付
-6. *muda* 王国、*dabedela* 県、*mudi* 地方、**?**、*mudu* 地区
-7. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
-8. *mibediso* 省、*dehe* 局（役所の）、*duhi* 公的機関、**?**、*doho* 支所
+1. *nisa* キロメートル、*nise* メートル、*nisi* 尺度、**?**、*nisu* ミリメートル
+2. *sufa* ピンク、**?**、*sufi* 紫、*sufo* マゼンタ、*sufu* ワインレッド
+3. *sofa* 水色、*sofe* ターコイズ、*sofi* 青、**?**、*sofu* 紺色
+4. *naka* 成長、*nake* 増加、*naki* 変動、**?**、*naku* 値下がり
+5. *nira* 平角、**?**、*niri* 直角、*niro* 鋭角、*niru* 零角
+6. *nifa* 複素数、*nife* 実数、*nifi* 数の集合、**?**、*nifu* 自然数
+7. *pifa* ずぶぬれにする、*pife* ぬらす、*pifi* 湿らせる、*pifo* 乾かす、**?**
+8. *nera* より大きい、*nere* 以上、*neri* 等しい、**?**、*neru* より小さい
 
 <details><summary>答え</summary>
 
-1. *izidako*、高校の課程
-2. *niso*、センチメートル
-3. *puki*、調味料
-4. *pono*、小さな山（物の）
-5. *vefe*、消防士
-6. *dobipedi*、市町村
-7. *sufe*、薄紫
-8. *deho*、部
+1. *niso*、センチメートル
+2. *sufe*、薄紫
+3. *sofo*、藍色
+4. *nako*、減少
+5. *nire*、鈍角
+6. *nifo*、整数
+7. *pifu*、からからに乾かす
+8. *nero*、以下
 
 </details>
 

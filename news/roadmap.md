@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/news/roadmap.md) · [Español](../es/news/roadmap.md) · [日本語](../ja/news/roadmap.md)*
 
-_Version 0.075a_
+_Version 0.076a_
 
 This is a direction, not a promise of dates.
 
@@ -13,6 +13,7 @@ This is a direction, not a promise of dates.
 - A grammar tested on conversations, news, recipes and technical texts.
 - A dictionary of 8,683 entries, in English, Portuguese, Spanish and Japanese.
 - A translator for English, Portuguese, Spanish, Japanese and Ikoki that works without the internet, with study cards and seven games.
+- A complete reform of the vocabulary: 309 bricks, the short words that build the others, and the compounds made from them.
 - A script of its own, with digits, punctuation and a font, inside the translator.
 - Japanese: the dictionary, the translator with its games, the documentation, the complete rules, the ten lessons and a [page to practice](https://ikoki-conlang.github.io/ikoki/ja/).
 
