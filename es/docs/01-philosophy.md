@@ -2,7 +2,7 @@
 
 *[English](../../docs/01-philosophy.md) · [Português](../../pt/docs/01-philosophy.md) · Español · [日本語](../../ja/docs/01-philosophy.md)*
 
-_Versión 0.083b_
+_Versión 0.084a_
 
 ## Misión
 

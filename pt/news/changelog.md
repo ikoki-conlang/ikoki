@@ -4,6 +4,12 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.084a (janeiro de 2027)
+
+- **Página nova, Sobre:** links para o GitHub e as redes sociais, um agradecimento e ideias do que criar com o ikoki.
+- **Opções:** na mesma página, você pode zerar os estudos, zerar os jogos ou apagar tudo. Ela sempre pergunta antes de apagar.
+- **Menu de baixo no celular:** agora em duas linhas, com todas as páginas à vista, nas quatro línguas.
+
 ## 0.083b (janeiro de 2027)
 
 - **Estudar:** uma lição nova, "Todas as consoantes", vem depois dos pares, com as 17 letras numa rodada só.

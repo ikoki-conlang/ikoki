@@ -2,7 +2,7 @@
 
 *[English](../../docs/06-grammar-system.md) · Português · [Español](../../es/docs/06-grammar-system.md) · [日本語](../../ja/docs/06-grammar-system.md)*
 
-_Versão 0.083b_
+_Versão 0.084a_
 
 Esta página traz a gramática inteira de uma vez. As regras completas, com todas as famílias de palavras, estão nas [REGRAS](../../REGRAS.md).
 

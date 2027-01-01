@@ -2,7 +2,7 @@
 
 *[English](../../community/FAQ.md) · [Português](../../pt/community/FAQ.md) · [Español](../../es/community/FAQ.md) · 日本語*
 
-_バージョン0.083b_
+_バージョン0.084a_
 
 ## 全体について
 

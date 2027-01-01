@@ -4,6 +4,12 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.084a (January 2027)
+
+- **New page, About:** links to GitHub and the social media pages, a thank-you, and ideas for what to create with ikoki.
+- **Options:** on the same page, you can reset your study progress, the games, or erase everything. It always asks before erasing.
+- **Bottom menu on the phone:** now in two rows, so every page is in sight, in the four languages.
+
 ## 0.083b (January 2027)
 
 - **Study:** a new lesson, "All the consonants", comes after the pairs, with the 17 letters in one round.

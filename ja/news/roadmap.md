@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · [Português](../../pt/news/roadmap.md) · [Español](../../es/news/roadmap.md) · 日本語*
 
-_バージョン0.083b_
+_バージョン0.084a_
 
 これは進む方向で、日付の約束ではありません。
 
