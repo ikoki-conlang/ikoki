@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · [Português](../../pt/docs/12-writing-system.md) · Español · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versión 1.4.** Esta es la escritura oficial del ikoki. Puede cambiar con el tiempo, si el uso muestra que algún signo necesita un ajuste. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
+> **Versión 1.5.** Esta es la escritura oficial del ikoki. Puede cambiar con el tiempo, si el uso muestra que algún signo necesita un ajuste. En todo el resto del proyecto, el ikoki sigue en letras comunes, y no necesitas la escritura para aprender la lengua.
 
 El ikoki tiene una escritura propia. Cada signo une la consonante con la vocal que tiene al lado, y la palabra vista en un espejo se lee al revés, lo que en ikoki es su contrario.
 
@@ -19,7 +19,7 @@ El ikoki tiene una escritura propia. Cada signo une la consonante con la vocal q
 - **Una consonante sola** es solo el cuerpo.
 - **El tamaño:** todas las letras caben en la misma caja, en proporción áurea, 1 por 1,6, de pie o acostada. F, V, K, H y la *i* sola caben en un cuadrado. A mano no hace falta medir: lo alto queda alto y lo ancho queda ancho.
 
-Muchas consonantes son el mismo dibujo girado: T y D, K y G, P y B, F y V, S y Z, X y Y, M y N, R y L. Las parejas siguen el sonido. En P y B, T y D, F y V, S y Z, X y Y, el sonido sin voz está acostado y el sonido con voz está de pie. P, B, F y V se hacen con los labios, y las cuatro son un círculo con trazos: en P y B un trazo corta el círculo, en F y V hay un trazo de cada lado. M y N salen por la nariz, y R y L van juntas. La H es solo un soplo y no tiene pareja: es el círculo con un punto adentro.
+Muchas consonantes son el mismo dibujo girado: B y P, D y T, G y K, F y V, S y Z, X y Y, M y N, L y R. Las parejas siguen el sonido, y una sola regla dice cuál es cuál: **está de pie la que viene primero en el alfabeto.** B viene antes que P, así que B está de pie y P, acostada. En G y K, la G es la cruz recta y la K es la cruz inclinada. B, P, F y V se hacen con los labios, y las cuatro son un círculo con trazos: en B y P un trazo corta el círculo, en F y V hay un trazo de cada lado. M y N salen por la nariz, y L y R van juntas. La H es solo un soplo y no tiene pareja: es el círculo con un punto adentro.
 
 ## El alfabeto
 

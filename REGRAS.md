@@ -2,7 +2,7 @@
 
 *[English](RULES.md) · Português · [Español](es/REGLAS.md) · [日本語](ja/KISOKU.md)*
 
-Versão 0.081a. Domínio público (CC0).
+Versão 0.082a. Domínio público (CC0).
 
 Aqui estão as regras da língua como ela é hoje, com todas as famílias de palavras. É um texto de consulta. Se você está chegando agora, comece pelas [lições](pt/study-and-examples/lessons/README.md) ou pela [gramática numa página](pt/docs/06-grammar-system.md). O que mudou de uma versão para outra está nas [novidades](pt/news/changelog.md), e a escrita própria do ikoki tem o [guia dela](pt/docs/12-writing-system.md).
 

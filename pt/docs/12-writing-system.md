@@ -2,7 +2,7 @@
 
 *[English](../../docs/12-writing-system.md) · Português · [Español](../../es/docs/12-writing-system.md) · [日本語](../../ja/docs/12-writing-system.md)*
 
-> **Versão 1.4.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
+> **Versão 1.5.** Esta é a escrita oficial do ikoki. Ela pode mudar com o tempo, se o uso mostrar que algum sinal precisa de ajuste. Em todo o resto do projeto, o ikoki continua em letras comuns, e você não precisa da escrita para aprender a língua.
 
 O ikoki tem uma escrita própria. Cada sinal junta a consoante com a vogal ao lado dela, e a palavra vista no espelho se lê ao contrário, o que em ikoki é o seu oposto.
 
@@ -19,7 +19,7 @@ O ikoki tem uma escrita própria. Cada sinal junta a consoante com a vogal ao la
 - **Consoante sozinha** é só o corpo.
 - **O tamanho:** toda letra cabe na mesma caixa, na proporção áurea, 1 por 1,6, em pé ou deitada. F, V, K, H e o *i* sozinho cabem num quadrado. À mão, não precisa medir: o que é alto fica alto, o que é largo fica largo.
 
-Muitas consoantes são o mesmo desenho girado: T e D, K e G, P e B, F e V, S e Z, X e Y, M e N, R e L. Os pares seguem o som. Em P e B, T e D, F e V, S e Z, X e Y, o som sem voz fica deitado e o som com voz fica em pé. P, B, F e V se fazem com os lábios, e os quatro são um círculo com riscos: em P e B um risco corta o círculo, em F e V há um risco de cada lado. M e N saem pelo nariz, e R e L andam juntos. O H é só um sopro e não tem par: é o círculo com um ponto dentro.
+Muitas consoantes são o mesmo desenho girado: B e P, D e T, G e K, F e V, S e Z, X e Y, M e N, L e R. Os pares seguem o som, e uma regra só diz qual é qual: **fica em pé a que vem primeiro no alfabeto.** B vem antes de P, então B fica em pé e P, deitado. Em G e K, o G é a cruz reta e o K é a cruz inclinada. B, P, F e V se fazem com os lábios, e os quatro são um círculo com riscos: em B e P um risco corta o círculo, em F e V há um risco de cada lado. M e N saem pelo nariz, e L e R andam juntos. O H é só um sopro e não tem par: é o círculo com um ponto dentro.
 
 ## O alfabeto
 

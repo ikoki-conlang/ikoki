@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/docs/12-writing-system.md) · [Español](../es/docs/12-writing-system.md) · [日本語](../ja/docs/12-writing-system.md)*
 
-> **Version 1.4.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
+> **Version 1.5.** This is the official script of ikoki. It may change over time, if use shows that a sign needs adjusting. Ikoki is still written in ordinary letters everywhere else, and you do not need the script to learn the language.
 
 Ikoki has a script of its own. Each sign joins a consonant with the vowel beside it, and a word seen in a mirror reads as the word backwards, which in ikoki is its opposite.
 
@@ -19,7 +19,7 @@ Ikoki has a script of its own. Each sign joins a consonant with the vowel beside
 - **A consonant alone** is only the body.
 - **The size:** every letter fits the same box, in the golden ratio, 1 by 1.6, standing or lying. F, V, K, H and the *i* alone fit a square. By hand, you do not need to measure: tall signs tall, wide signs wide.
 
-Many consonants are the same shape turned: T and D, K and G, P and B, F and V, S and Z, X and Y, M and N, R and L. The pairs follow the sound. In P and B, T and D, F and V, S and Z, X and Y, the sound without voice lies down and the one with voice stands up. P, B, F and V are made with the lips, and all four are a circle with lines: one line cuts the circle in P and B, two lines stand beside it in F and V. M and N come out through the nose, and R and L go together. H is only breath and has no pair: it is the circle with a dot inside.
+Many consonants are the same shape turned: B and P, D and T, G and K, F and V, S and Z, X and Y, M and N, L and R. The pairs follow the sound, and a single rule tells which is which: **the one that comes first in the alphabet stands up.** B comes before P, so B stands up and P lies down. In G and K, G is the straight cross and K is the slanted one. B, P, F and V are made with the lips, and all four are a circle with lines: one line cuts the circle in B and P, two lines stand beside it in F and V. M and N come out through the nose, and L and R go together. H is only breath and has no pair: it is the circle with a dot inside.
 
 ## The alphabet
 

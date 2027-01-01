@@ -4,6 +4,14 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.082a (enero de 2027)
+
+**La escritura es ahora la versión 1.5, con una sola regla para aprender las parejas.** Cada pareja de consonantes es un dibujo girado, y está de pie la que viene primero en el alfabeto: B, D, G, F, S, X, M y L. P, T, V, Z, Y, N y R están acostadas, y la K es la cruz inclinada.
+
+- **Qué cambió:** la F cambió de lugar con la V, la S con la Z, la X con la Y y la L con la R. Los otros signos siguen iguales.
+- **En todas partes:** la fuente, el alfabeto de los documentos, el traductor, los programas y los doce cuadernos usan los signos nuevos. Si instalaste la fuente, descárgala otra vez.
+- El alfabeto ahora aparece en parejas, con el signo de pie primero.
+
 ## 0.081a (enero de 2027)
 
 Las ideas del día a día que aún no tenían palabra ahora la tienen, y los traductores se equivocan menos con frases reales.

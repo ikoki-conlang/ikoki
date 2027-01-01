@@ -4,6 +4,14 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.082a (January 2027)
+
+**The script is now version 1.5, with one rule to learn the pairs.** Each pair of consonants is one shape turned, and the one that comes first in the alphabet stands up: B, D, G, F, S, X, M and L. P, T, V, Z, Y, N and R lie down, and K is the slanted cross.
+
+- **What changed:** F traded places with V, S with Z, X with Y, and L with R. The other signs stay the same.
+- **Everywhere:** the font, the alphabet in the documents, the translator, the programs and the twelve workbooks use the new signs. If you installed the font, download it again.
+- The alphabet is now shown in pairs, with the standing sign first.
+
 ## 0.081a (January 2027)
 
 The everyday ideas that still had no word now have one, and the translators make fewer mistakes with real sentences.

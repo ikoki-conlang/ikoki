@@ -4,6 +4,14 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.082a (janeiro de 2027)
+
+**A escrita agora é a versão 1.5, com uma regra só para aprender os pares.** Cada par de consoantes é um desenho girado, e fica em pé a que vem primeiro no alfabeto: B, D, G, F, S, X, M e L. P, T, V, Z, Y, N e R ficam deitadas, e o K é a cruz inclinada.
+
+- **O que mudou:** o F trocou de lugar com o V, o S com o Z, o X com o Y e o L com o R. Os outros sinais continuam iguais.
+- **Em toda parte:** a fonte, o alfabeto nos documentos, o tradutor, os programas e as doze apostilas usam os sinais novos. Se você instalou a fonte, baixe de novo.
+- O alfabeto agora aparece em pares, com o sinal em pé primeiro.
+
 ## 0.081a (janeiro de 2027)
 
 As ideias do dia a dia que ainda não tinham palavra agora têm, e os tradutores erram menos com frases reais.

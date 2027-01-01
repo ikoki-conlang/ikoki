@@ -2,7 +2,7 @@
 
 *[English](../../dicionario/foreign-integration.md) · Português · [Español](../../es/dicionario/foreign-integration.md) · [日本語](../../ja/dicionario/foreign-integration.md)*
 
-_Versão 0.081a_
+_Versão 0.082a_
 
 ## Pessoas
 
