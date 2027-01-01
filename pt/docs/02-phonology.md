@@ -2,7 +2,7 @@
 
 *[English](../../docs/02-phonology.md) · Português · [Español](../../es/docs/02-phonology.md) · [日本語](../../ja/docs/02-phonology.md)*
 
-_Versão 0.076a_
+_Versão 0.076b_
 
 ## Visão geral
 
@@ -25,17 +25,17 @@ A ordem abaixo é a ordem dos assuntos. Veja [o sistema ontológico](09-ontologi
 | **P** | /p/ | oclusiva, lábios | surda | *p* de *spin* | *p* de *pato* | *pilo*, água |
 | **T** | /t/ | oclusiva, ponta da língua | surda | *t* de *stop* | *t* de *tatu* | *tine*, tempo |
 | **K** | /k/ | oclusiva, fundo da língua | surda | *k* de *sky* | *c* de *casa* | *kahe*, livro |
-| **B** | /b/ | oclusiva, lábios | sonora | *b* de *ball* | *b* de *buba* | *bale*, mãe |
+| **B** | /b/ | oclusiva, lábios | sonora | *b* de *ball* | *b* de *bola* | *bale*, mãe |
 | **M** | /m/ | nasal, lábios | sonora | *m* de *moon* | *m* de *mala* | *mira*, esperança |
 | **G** | /g/ | oclusiva, fundo da língua | sonora | *g* de *go*, nunca o de *gem* | *g* de *gato*, nunca o de *gelo* | *gori*, música |
 | **V** | /v/ | fricativa, lábio e dentes | sonora | *v* de *van* | *v* de *vaca* | *vido*, carro |
 | **R** | /ɾ/ | um toque da língua | sonora | *tt* do *butter* americano | *r* de *caro* | *proyu*, pão |
-| **S** | /s/ | fricativa, ponta da língua | surda | *s* de *sun*, nunca o de *rose* | *s* de *sapu*, nunca o de *casa* | *safi*, vermelho |
+| **S** | /s/ | fricativa, ponta da língua | surda | *s* de *sun*, nunca o de *rose* | *s* de *sapo*, nunca o de *casa* | *safi*, vermelho |
 | **F** | /f/ | fricativa, lábio e dentes | surda | *f* de *fan* | *f* de *faca* | *fapivi*, conhecer alguém |
 | **H** | /h/ | sopro | surda | *h* de *hat* | *rr* de *carro* | *huki*, resposta |
 | **N** | /n/ | nasal, ponta da língua | sonora | *n* de *not* | *n* de *nada* | *name*, dinheiro |
-| **D** | /d/ | oclusiva, ponta da língua | sonora | *d* de *dog* | *d* de *dadi* | *diso*, casa |
-| **L** | /l/ | lateral, ponta da língua | sonora | *l* de *let* | *l* de *lata* | *evisi*, ajuda |
+| **D** | /d/ | oclusiva, ponta da língua | sonora | *d* de *dog* | *d* de *dado* | *diso*, casa |
+| **L** | /l/ | lateral, ponta da língua | sonora | *l* de *let* | *l* de *lata* | *lone*, dragão |
 | **X** | /ʃ/ | fricativa, atrás dos dentes | surda | *sh* de *ship* | *x* de *xale* | *xeye*, diagonal |
 | **Y** | /ʒ/ | fricativa, atrás dos dentes | sonora | *s* de *measure* | *j* de *já* | *yolu*, praia |
 | **Z** | /z/ | fricativa, ponta da língua | sonora | *z* de *zoo* | *z* de *zebra* | *zedi*, estrela |
@@ -97,7 +97,7 @@ Entre duas vogais o espelho também aparece: *irka*, receber, é *akri*, dar, li
 
 **H, sempre se ouve.** É um sopro claro, como o *rr* de *carro* em boa parte do Brasil, e diferente do R: *hu*, não.
 
-**S, nunca com voz.** Entre vogais ele fica igual: o *s* de *asu* é o de *sapu*, não o de *casa*. O som com voz tem letra própria, o Z.
+**S, nunca com voz.** Entre vogais ele fica igual: o *s* de *asu* é o de *sapo*, não o de *casa*. O som com voz tem letra própria, o Z.
 
 **G, sempre duro**, antes de qualquer vogal: *gori* começa como *guerra*.
 
@@ -172,27 +172,27 @@ Um *i* de apoio separa o que o Ikoki não consegue dizer: *tra Brasili*, Brasil.
 
 | | | | |
 |---|---|---|---|
-| *bito* | pessoa | *botu* | criança |
-| *diso* | casa | *desi* | porta |
-| *bamo* | lei | *akribamo* | direito |
-| *ote* | dia | *eto* | noite |
-| *deba* | mundo | *dabe* | país |
-| *bulo* | irmão | *boli* | filho |
-| *tuza* | manhã | *tine* | tempo |
-| *dave* | caminho | *devi* | rua |
+| *diso* | casa | *daso* | cadeira |
+| *boti* | mulher | *botu* | criança |
+| *bosa* | cabeça | *bosi* | olho |
+| *safi* | vermelho | *sofi* | azul |
+| *tine* | tempo | *tune* | mês |
+| *vuso* | caixa | *vaso* | faca |
+| *pruse* | leite | *prusu* | chá |
+| *proli* | flor | *prola* | raiz |
 
 ### Uma consoante de diferença
 
 | | | | |
 |---|---|---|---|
-| *bola* | família | *pilo* | água |
-| *boli* | filho | *boru* | febre |
-| *diso* | casa | *dixi* | estrebaria |
-| *devi* | rua | *tovo* | resolver |
-| *beri* | médico | *behi* | cantar |
-| *duna* | quarenta | *tona* | hora |
-| *kahe* | livro | *prolakime* | causa |
-| *belu* | pai | *bure* | remédio |
+| *bise* | pé | *bive* | sentar-se |
+| *desi* | porta | *devi* | rua |
+| *kahe* | livro | *kane* | computador |
+| *priso* | café | *priko* | cor |
+| *vido* | carro | *vimo* | trabalho |
+| *dako* | escola | *daro* | lua |
+| *prado* | pássaro | *prazo* | cachorro |
+| *pudo* | pedra | *tudo* | neve |
 
 ### Leia ao contrário
 

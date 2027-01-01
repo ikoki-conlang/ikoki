@@ -4,6 +4,11 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.076b (diciembre de 2026)
+
+- **Fonología:** las parejas de un sonido de diferencia vuelven a tener un solo sonido de diferencia, y los ejemplos del portugués y del español son correctos.
+- **Japonés:** se corrigieron las últimas lecturas antiguas de la lista de 300 palabras.
+
 ## 0.076a (diciembre de 2026)
 
 Una versión que pone todos los documentos al día con el vocabulario nuevo.

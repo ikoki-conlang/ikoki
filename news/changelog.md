@@ -4,6 +4,11 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.076b (December 2026)
+
+- **Phonology:** the pairs that differ by one sound really do differ by one sound again, and the sample words from Portuguese and Spanish are right.
+- **Japanese:** the last old readings in the list of 300 words are fixed.
+
 ## 0.076a (December 2026)
 
 A version that brings every document up to date with the new vocabulary.

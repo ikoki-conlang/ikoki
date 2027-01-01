@@ -2,7 +2,7 @@
 
 *[English](../RULES.md) · [Português](../REGRAS.md) · Español · [日本語](../ja/KISOKU.md)*
 
-Versión 0.076a. Dominio público (CC0).
+Versión 0.076b. Dominio público (CC0).
 
 Estas son las reglas de la lengua como es hoy, con todas las familias de palabras. Es un texto de consulta. Si acabas de llegar, empieza por las [lecciones](study-and-examples/lessons/README.md) o por la [gramática en una página](docs/06-grammar-system.md). Lo que cambió de una versión a otra está en las [novedades](news/changelog.md), y la escritura del ikoki tiene [su propia guía](docs/12-writing-system.md).
 
@@ -98,7 +98,7 @@ Estas son las reglas de la lengua como es hoy, con todas las familias de palabra
 
 - R es siempre un toque suave de la lengua, como en *pero*. H es un soplo claro, como una *j* muy suave: *hu*, *pogihuko*. Los sonidos se explican en la [fonología](docs/02-phonology.md).
 - NINGUNA PALABRA EMPIEZA CON R. Dicha sola, después del silencio, la R suave se pierde. Por eso la fila de la R, la de la vida, recibe una P de apoyo adelante, la misma de *pra*, *pre*, *pri*, *pro* y *pru*: *proyu* pan, *prixe* gato, *priso* café, *proli* flor. Esa P es solo un sonido y no significa nada: la R sigue mandando en el tema, y la palabra sigue teniendo dos sílabas. En las listas, la familia se nombra por su significado: R-S son las comidas.
-- S es siempre la S de *sapu*, G es siempre la G de *gatisa*, X es la SH de *show* y Y es un sonido suave, como la J francesa de *jour*.
+- S es siempre la S de *sapo*, G es siempre la G de *gato*, X es la SH de *show* y Y es un sonido suave, como la J francesa de *jour*.
 - Alguna palabra va a recordar una jerga de alguna lengua. Es parte del juego, y no es motivo para cambiarla.
 - Toda palabra del léxico termina en vocal. Solo las terminaciones de gramática *-m* y *-s*, una lista cerrada (mira LAS TERMINACIONES -M Y -S), las quince palabras de los ejes que dicen de dónde viene la cosa (*ax*, *ey*, *oz*) y los sonidos imitados (*blem*, *tek*, *krak*, *kak*, *tin*, *mian*, *tik*, *tak*) terminan en consonante.
 - SONIDO FUERTE. Palabra de cuatro letras: la primera sílaba, *DIso*. VCV, VCCV y AI-/-IA: el primer sonido, *Asu*. Contrarios, palíndromos y los otros moldes de cinco letras: la del medio, *aMIru*. Compuesta: el comienzo de la última pieza, *direVAvo*. La terminación, carpeta o medida, lleva un segundo sonido fuerte, más leve: *EruSI*, *GOriVI*. Para aclarar una duda, se refuerza también el final de la palabra: *DISO*.
