@@ -2,7 +2,7 @@
 
 *[English](../../ontological-system/06-g-domain.md) · [Português](../../pt/ontological-system/06-g-domain.md) · Español · [日本語](../../ja/ontological-system/06-g-domain.md)*
 
-_Versión 0.084b_
+_Versión 0.084c_
 
 [Volver al sistema ontológico](../docs/09-ontological-system.md)
 

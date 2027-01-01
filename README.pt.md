@@ -12,7 +12,7 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
-**Versão 0.084b** (programas para baixar: 0.084a) · 8.834 entradas no dicionário · domínio público
+**Versão 0.084c** (programas para baixar: 0.084a) · 8.834 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 

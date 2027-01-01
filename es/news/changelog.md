@@ -4,6 +4,10 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.084c (enero de 2027)
+
+- **El cuaderno básico ahora está ilustrado.** Asu y Usa aparecen en una escena en cada una de las diez lecciones, en una portada nueva y en la página final, en las cuatro lenguas. El EPUB también tiene la portada nueva. Las figuras se hicieron con inteligencia artificial.
+
 ## 0.084b (enero de 2027)
 
 - **Los tres cuadernos ahora también están en EPUB,** para Kindle, celular y otros lectores, en las cuatro lenguas. El texto se ajusta a la pantalla, y cada ejercicio tiene un enlace a la respuesta y otro para volver. Los enlaces están en la página de inicio y en el README.

@@ -4,6 +4,10 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.084c (janeiro de 2027)
+
+- **A apostila básica agora é ilustrada.** Asu e Usa aparecem numa cena em cada uma das dez lições, numa capa nova e na página final, nas quatro línguas. O EPUB também tem a capa nova. As figuras foram feitas com inteligência artificial.
+
 ## 0.084b (janeiro de 2027)
 
 - **As três apostilas agora também estão em EPUB,** para Kindle, celular e outros leitores, nas quatro línguas. O texto se ajusta à tela, e cada exercício tem um link para a resposta e outro para voltar. Os links estão na página inicial e no README.

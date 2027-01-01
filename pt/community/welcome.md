@@ -2,7 +2,7 @@
 
 *[English](../../community/welcome.md) · Português · [Español](../../es/community/welcome.md) · [日本語](../../ja/community/welcome.md)*
 
-_Versão 0.084b_
+_Versão 0.084c_
 
 O Ikoki é uma língua construída que se aprende por dedução. Aqui estão as três ideias que a sustentam.
 

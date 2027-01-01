@@ -4,6 +4,10 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.084c (January 2027)
+
+- **The basic workbook is now illustrated.** Asu and Usa appear in a scene for each of the ten lessons, on a new cover and on the closing page, in the four languages. The EPUB has the new cover too. The pictures were made with artificial intelligence.
+
 ## 0.084b (January 2027)
 
 - **The three workbooks are now in EPUB too,** for Kindle, phones and other readers, in the four languages. The text fits the screen, and each exercise has a link to its answer and back. The links are on the home page and in the README.
