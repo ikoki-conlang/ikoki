@@ -4,6 +4,15 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.075a (diciembre de 2026)
+
+Una versión solo del traductor. Ninguna palabra de la lengua cambió.
+
+- **Una palabra sola** sigue ahora el diccionario en las cuatro lenguas: escribe una palabra del diccionario y sale su palabra en ikoki.
+- **Japonés:** *solo*, *gracias a*, *por culpa de*, *a pesar de*, *a través de*, *hacia*, *excepto*, *dicen que* y *parece que* salen ahora bien dentro de las frases, y también いる, estar en un lugar.
+- **Japonés:** unas cien palabras que una lista antigua ocultaba, como dormitorio, desayuno, comisaría y mostrar.
+- **Inglés:** *barely* con una cualidad usa ahora el grado más bajo de los cinco: *amuru*, mínimamente feliz.
+
 ## 0.074a (diciembre de 2026)
 
 La lengua, comparada con más de mil ideas de cada día. Casi todas ya tenían palabra. Faltaban estas.

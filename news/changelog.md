@@ -4,6 +4,15 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.075a (December 2026)
+
+A version for the translator only. No word of the language changed.
+
+- **A word on its own** now follows the dictionary in the four languages: type a dictionary word and its ikoki word comes out.
+- **Japanese:** *only*, *thanks to*, *because of*, *in spite of*, *through*, *towards*, *except*, *they say* and *it seems* now come out right inside sentences, and so does いる, being somewhere.
+- **Japanese:** about a hundred words that an old list was hiding, such as bedroom, breakfast, police station and to show.
+- **English:** *barely* with a quality now uses the lowest of the five degrees: *amuru*, barely happy.
+
 ## 0.074a (December 2026)
 
 Checking the language against more than a thousand everyday ideas. Almost all of them already had a word. These were missing.
