@@ -20,3 +20,5 @@ Um curso curto para quem começa do zero. Cada lição leva uns quinze minutos, 
 | [10. O dragão](10-the-dragon.md) | Você consegue comparar, contar as horas e ler a sua primeira história. |
 
 **Como estudar.** Leia cada frase em voz alta, com uma pausa pequena entre as palavras. Cubra o português e tente de novo. No dia seguinte, comece repetindo a última conversa.
+
+As mesmas dez lições estão na [apostila básica](../../../workbooks/ikoki-apostila-basica-pt.pdf), um PDF para imprimir, com exercícios, revisões e respostas.

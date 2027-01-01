@@ -2,7 +2,7 @@
 
 *[English](../../news/roadmap.md) · Português · [Español](../../es/news/roadmap.md) · [日本語](../../ja/news/roadmap.md)*
 
-_Versão 0.076b_
+_Versão 0.077a_
 
 Isto é uma direção, não uma promessa de datas.
 
@@ -15,6 +15,7 @@ Isto é uma direção, não uma promessa de datas.
 - Um tradutor de inglês, português, espanhol, japonês e Ikoki que funciona sem internet, com cartões de estudo e sete jogos.
 - A reforma completa do vocabulário: 309 tijolos, as palavras curtas que formam as outras, e as compostas que nascem deles.
 - Uma escrita própria, com algarismos, pontuação e fonte, dentro do tradutor.
+- A [apostila básica](../../workbooks/ikoki-apostila-basica-pt.pdf), para imprimir, nas quatro línguas.
 - O japonês: o dicionário, o tradutor com os jogos, os documentos, as regras completas, as dez lições e uma [página para praticar](https://ikoki-conlang.github.io/ikoki/ja/).
 
 ## Em andamento
@@ -25,7 +26,7 @@ Isto é uma direção, não uma promessa de datas.
 
 ## Depois
 
-- Apostilas para imprimir, em três níveis: básico, intermediário e avançado.
+- As apostilas intermediária e avançada, para imprimir.
 - O aplicativo de Android na Google Play, de graça.
 - Revisões do espanhol e do japonês por falantes nativos.
 - Uma voz própria. Por enquanto o tradutor não lê em voz alta.

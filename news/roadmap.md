@@ -2,7 +2,7 @@
 
 *English · [Português](../pt/news/roadmap.md) · [Español](../es/news/roadmap.md) · [日本語](../ja/news/roadmap.md)*
 
-_Version 0.076b_
+_Version 0.077a_
 
 This is a direction, not a promise of dates.
 
@@ -15,6 +15,7 @@ This is a direction, not a promise of dates.
 - A translator for English, Portuguese, Spanish, Japanese and Ikoki that works without the internet, with study cards and seven games.
 - A complete reform of the vocabulary: 309 bricks, the short words that build the others, and the compounds made from them.
 - A script of its own, with digits, punctuation and a font, inside the translator.
+- The [basic workbook](../workbooks/ikoki-basic-workbook-en.pdf), to print, in the four languages.
 - Japanese: the dictionary, the translator with its games, the documentation, the complete rules, the ten lessons and a [page to practice](https://ikoki-conlang.github.io/ikoki/ja/).
 
 ## In progress
@@ -25,7 +26,7 @@ This is a direction, not a promise of dates.
 
 ## Next
 
-- Workbooks to print, in three levels: basic, intermediate and advanced.
+- The intermediate and advanced workbooks, to print.
 - The Android app on Google Play, free.
 - Reviews by native speakers of Spanish and Japanese.
 - A voice of its own. The translator does not read aloud for now.

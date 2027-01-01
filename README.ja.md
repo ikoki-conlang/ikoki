@@ -12,7 +12,7 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
 
-**バージョン0.076b**（ダウンロード版：0.076a） · 辞書8,683語 · パブリックドメイン
+**バージョン0.077a**（ダウンロード版：0.076a） · 辞書8,683語 · パブリックドメイン
 
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 
@@ -60,6 +60,7 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 - [ikoki文字](ja/docs/12-writing-system.md)：鏡に映すと反対の単語になる字。数字、句読点、フォントもあります。[オンラインで試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 - [子音ごとのページ](ja/ontological-system/)：17の子音の話題と単語
 - [十のレッスン](ja/study-and-examples/lessons/README.md)：ゼロから、ドラゴンの小さな物語まで
+- [基礎ワークブック（PDF）](workbooks/ikoki-basic-workbook-ja.pdf)：印刷できる60ページ。練習問題と答えつき
 - [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/)：300語をカードで覚えるページ
 - [学習と例文](ja/study-and-examples/)：初級、中級、上級のレッスンと練習問題
 - [オタクの単語集](ja/study-and-examples/basic/geek-pack.md)：アニメ、ゲーム、ファンタジー

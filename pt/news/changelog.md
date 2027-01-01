@@ -4,6 +4,10 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.077a (dezembro de 2026)
+
+- **A [apostila básica](../../workbooks/ikoki-apostila-basica-pt.pdf)**, um PDF para imprimir: dez lições, os sons, exercícios para fazer à mão, duas revisões, respostas, uma página para treinar a escrita e as 300 palavras nos dois sentidos. Ela existe nas quatro línguas.
+
 ## 0.076b (dezembro de 2026)
 
 - **Fonologia:** os pares de um som de diferença voltaram a ter só um som de diferença, e os exemplos do português e do espanhol estão certos.

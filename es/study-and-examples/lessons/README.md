@@ -20,3 +20,5 @@ Un curso corto para quien empieza desde cero. Cada lección lleva unos quince mi
 | [10. El dragón](10-the-dragon.md) | Puedes comparar, contar las horas y leer tu primera historia. |
 
 **Cómo estudiar.** Lee cada frase en voz alta, con una pausa pequeña entre las palabras. Cubre el español e inténtalo de nuevo. Al día siguiente, empieza repitiendo la última conversación.
+
+Las mismas diez lecciones están en el [cuaderno básico](../../../workbooks/ikoki-cuaderno-basico-es.pdf), un PDF para imprimir, con ejercicios, repasos y respuestas.

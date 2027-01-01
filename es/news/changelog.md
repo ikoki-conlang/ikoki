@@ -4,6 +4,10 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.077a (diciembre de 2026)
+
+- **El [cuaderno básico](../../workbooks/ikoki-cuaderno-basico-es.pdf)**, un PDF para imprimir: diez lecciones, los sonidos, ejercicios para hacer a mano, dos repasos, respuestas, una página para practicar la escritura y las 300 palabras en los dos sentidos. Existe en las cuatro lenguas.
+
 ## 0.076b (diciembre de 2026)
 
 - **Fonología:** las parejas de un sonido de diferencia vuelven a tener un solo sonido de diferencia, y los ejemplos del portugués y del español son correctos.

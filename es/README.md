@@ -2,7 +2,7 @@
 
 *[English](../INDEX.md) · [Português](../pt/README.md) · Español · [日本語](../ja/README.md)*
 
-_Versión 0.076b_
+_Versión 0.077a_
 
 ## Adónde ir
 
@@ -12,6 +12,7 @@ _Versión 0.076b_
 | empezar a aprender | [Bienvenida](community/welcome.md) y después el [camino de estudio](community/learning-path.md) |
 | aprender a decir los sonidos | [Fonología](docs/02-phonology.md) |
 | hacer un curso desde cero | [Diez lecciones](study-and-examples/lessons/README.md) |
+| estudiar en papel | [Cuaderno básico (PDF)](../workbooks/ikoki-cuaderno-basico-es.pdf) |
 | hablar de anime, juegos y rol | [El paquete geek](study-and-examples/basic/geek-pack.md) |
 | aprender las primeras palabras | [Ikoki básico, 300 palabras](study-and-examples/basic/basic-ikoki.md) |
 | leer la gramática | [Sistema gramatical](docs/06-grammar-system.md) |

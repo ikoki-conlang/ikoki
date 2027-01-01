@@ -4,6 +4,10 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.077a (December 2026)
+
+- **The [basic workbook](../workbooks/ikoki-basic-workbook-en.pdf)**, a PDF to print: ten lessons, the sounds, exercises to do by hand, two reviews, answers, a page to practice the script and the 300 words in both directions. It exists in the four languages.
+
 ## 0.076b (December 2026)
 
 - **Phonology:** the pairs that differ by one sound really do differ by one sound again, and the sample words from Portuguese and Spanish are right.

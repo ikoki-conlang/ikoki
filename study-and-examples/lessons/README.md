@@ -20,3 +20,5 @@ A short course for people starting from zero. Each lesson takes about fifteen mi
 | [10. The dragon](10-the-dragon.md) | You can compare, count the hours and read your first story. |
 
 **How to study.** Read each sentence aloud, with a small pause between words. Cover the English and try again. The next day, start by repeating the last conversation.
+
+The same ten lessons are also in the [basic workbook](../../workbooks/ikoki-basic-workbook-en.pdf), a PDF to print, with exercises, reviews and answers.

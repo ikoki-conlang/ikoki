@@ -12,7 +12,7 @@ A constructed language made to be learned by deduction: once you know a few word
 
 Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.076a/Ikoki.0.076a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
 
-**Version 0.076b** (downloads: 0.076a) · 8,683 dictionary entries · public domain
+**Version 0.077a** (downloads: 0.076a) · 8,683 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -60,6 +60,7 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [community/](community/): a [welcome](community/welcome.md), [common questions](community/FAQ.md), a [learning path](community/learning-path.md), [sentences and conversations](community/literature/example-texts.md), the [Universal Declaration](community/universal-declaration.md) and the [manifesto](community/literature/manifesto.md).
 - [news/](news/): the [changelog](news/changelog.md) and the [roadmap](news/roadmap.md).
 - [Ten lessons](study-and-examples/lessons/README.md): a course from zero.
+- [Basic workbook (PDF)](workbooks/ikoki-basic-workbook-en.pdf): 60 pages to print, with exercises and answers.
 - [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
 - [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English, Portuguese, Spanish and Japanese. [Use it online](https://ikoki-conlang.github.io/ikoki/tradutor/), or download [index.html](tradutor/index.html) and open it in a browser without the internet.
 - [RULES.md](RULES.md): the full rules and every word family. Also in [Portuguese](REGRAS.md), [Spanish](es/REGLAS.md) and [Japanese](ja/KISOKU.md).

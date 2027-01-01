@@ -2,7 +2,7 @@
 
 *English · [Português](pt/CONTRIBUTING.md) · [Español](es/CONTRIBUTING.md) · [日本語](ja/CONTRIBUTING.md)*
 
-_Version 0.076b_
+_Version 0.077a_
 
 Issues are welcome in English, Portuguese, Spanish or Japanese.
 
