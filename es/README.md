@@ -2,7 +2,7 @@
 
 *[English](../INDEX.md) · [Português](../pt/README.md) · Español · [日本語](../ja/README.md)*
 
-_Versión 0.084a_
+_Versión 0.084b_
 
 ## Adónde ir
 
@@ -13,6 +13,7 @@ _Versión 0.084a_
 | aprender a decir los sonidos | [Fonología](docs/02-phonology.md) |
 | hacer un curso desde cero | [Treinta lecciones](study-and-examples/lessons/README.md) |
 | estudiar en papel | [Cuaderno básico (PDF)](../workbooks/ikoki-cuaderno-basico-es.pdf), [Cuaderno intermedio (PDF)](../workbooks/ikoki-cuaderno-intermedio-es.pdf), [Cuaderno avanzado (PDF)](../workbooks/ikoki-cuaderno-avanzado-es.pdf) |
+| estudiar en el Kindle o en el celular | EPUB: [Básico](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-cuaderno-basico-es.epub), [Intermedio](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-cuaderno-intermedio-es.epub), [Avanzado](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-cuaderno-avanzado-es.epub) |
 | hablar de anime, juegos y rol | [El paquete geek](study-and-examples/basic/geek-pack.md) |
 | aprender las primeras palabras | [Ikoki básico, 300 palabras](study-and-examples/basic/basic-ikoki.md) |
 | leer la gramática | [Sistema gramatical](docs/06-grammar-system.md) |

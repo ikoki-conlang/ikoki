@@ -12,7 +12,7 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 
 すべて無料です。[オンラインの翻訳機](https://ikoki-conlang.github.io/ikoki/tradutor/)は、インストールなしで使えます（右上の言語で「日本語」を選んでください）。[Windows版（.exe）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.exe)と[Android版（.apk）](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.apk)は、インターネットなしで動きます。有料の署名がないので、警告が出ることがあります。Windowsでは「詳細情報」、次に「実行」を選んでください。Androidでは、ブラウザーからのインストールを許可してください。
 
-**バージョン0.084a** · 辞書8,834語 · パブリックドメイン
+**バージョン0.084b**（ダウンロード版：0.084a） · 辞書8,834語 · パブリックドメイン
 
 **[ikoki入門を始める](https://ikoki-conlang.github.io/ikoki/ja/)** · [文字を試す](https://ikoki-conlang.github.io/ikoki/script/#ja)
 
@@ -63,6 +63,7 @@ ikoki（イコキ）は、推理しながら学べるように作られた人工
 - [基礎ワークブック（PDF）](workbooks/ikoki-basic-workbook-ja.pdf)：印刷できる60ページ。練習問題と答えつき
 - [中級ワークブック（PDF）](workbooks/ikoki-intermediate-workbook-ja.pdf)：66ページ。基礎の次に
 - [上級ワークブック（PDF）](workbooks/ikoki-advanced-workbook-ja.pdf)：71ページ。中級の次に
+- Kindle、スマートフォン、ほかの電子書籍リーダー用（EPUB）：[基礎](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-basic-workbook-ja.epub)、[中級](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-intermediate-workbook-ja.epub)、[上級](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-advanced-workbook-ja.epub)。文字の大きさが画面に合い、どの練習問題からも答えへ移動できます。Kindleでは [Send to Kindle](https://www.amazon.com/sendtokindle) を使ってください
 - [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/)：300語をカードで覚えるページ
 - [学習と例文](ja/study-and-examples/)：初級、中級、上級のレッスンと練習問題
 - [オタクの単語集](ja/study-and-examples/basic/geek-pack.md)：アニメ、ゲーム、ファンタジー

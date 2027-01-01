@@ -4,6 +4,10 @@
 
 Letras marcam mudanças pequenas e números marcam mudanças grandes.
 
+## 0.084b (janeiro de 2027)
+
+- **As três apostilas agora também estão em EPUB,** para Kindle, celular e outros leitores, nas quatro línguas. O texto se ajusta à tela, e cada exercício tem um link para a resposta e outro para voltar. Os links estão na página inicial e no README.
+
 ## 0.084a (janeiro de 2027)
 
 - **Página nova, Sobre:** links para o GitHub e as redes sociais, um agradecimento e ideias do que criar com o ikoki.

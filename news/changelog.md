@@ -4,6 +4,10 @@
 
 Letters mark small changes and numbers mark big ones.
 
+## 0.084b (January 2027)
+
+- **The three workbooks are now in EPUB too,** for Kindle, phones and other readers, in the four languages. The text fits the screen, and each exercise has a link to its answer and back. The links are on the home page and in the README.
+
 ## 0.084a (January 2027)
 
 - **New page, About:** links to GitHub and the social media pages, a thank-you, and ideas for what to create with ikoki.

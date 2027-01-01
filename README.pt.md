@@ -12,7 +12,7 @@ Uma língua construída, feita para ser aprendida por dedução: quem sabe algum
 
 Tudo é de graça. O [tradutor na internet](https://ikoki-conlang.github.io/ikoki/tradutor/) não precisa de instalação. Os programas, [Ikoki para Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.exe) e [Ikoki para Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.apk), funcionam sem internet. Eles não têm assinatura paga, e por isso o sistema pode mostrar um aviso: no Windows, escolha *Mais informações* e depois *Executar assim mesmo*; no Android, permita a instalação pelo navegador.
 
-**Versão 0.084a** · 8.834 entradas no dicionário · domínio público
+**Versão 0.084b** (programas para baixar: 0.084a) · 8.834 entradas no dicionário · domínio público
 
 O nome junta *iko*, escrever, e *oki*, ler. De trás para frente, é a mesma palavra. Por isso o segundo *k* do logotipo é virado: ele também se lê no espelho.
 
@@ -63,6 +63,7 @@ O que o contexto já diz, o Ikoki não repete: em *Hu ake*, o "eu" fica entendid
 - [Apostila básica (PDF)](workbooks/ikoki-apostila-basica-pt.pdf): 60 páginas para imprimir, com exercícios e respostas.
 - [Apostila intermediária (PDF)](workbooks/ikoki-apostila-intermediaria-pt.pdf): 65 páginas, para depois da básica.
 - [Apostila avançada (PDF)](workbooks/ikoki-apostila-avancada-pt.pdf): 69 páginas, para depois da intermediária.
+- Para Kindle, celular e outros leitores (EPUB): [Básica](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-apostila-basica-pt.epub), [Intermediária](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-apostila-intermediaria-pt.epub), [Avançada](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-apostila-avancada-pt.epub). O texto se ajusta à tela, e cada exercício tem um link para a resposta. No Kindle, use o [Send to Kindle](https://www.amazon.com/sendtokindle).
 - [O pacote geek](pt/study-and-examples/basic/geek-pack.md): palavras para anime, jogos e RPG.
 - [tradutor/](tradutor/): o tradutor, com dicionário, cartões de estudo e jogos, em português, inglês, espanhol e japonês. [Use pela internet](https://ikoki-conlang.github.io/ikoki/tradutor/), ou baixe [index.html](tradutor/index.html) e abra no navegador, sem internet.
 - [REGRAS.md](REGRAS.md): as regras completas e todas as famílias de palavras. Também em [inglês](RULES.md), [espanhol](es/REGLAS.md) e [japonês](ja/KISOKU.md).

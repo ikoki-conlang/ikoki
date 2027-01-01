@@ -2,7 +2,7 @@
 
 *[English](../../docs/07-grammar-cv-vc.md) · [Português](../../pt/docs/07-grammar-cv-vc.md) · [Español](../../es/docs/07-grammar-cv-vc.md) · 日本語*
 
-_バージョン0.084a_
+_バージョン0.084b_
 
 この言語でいちばんよく使う単語です。子音一つ（または二つ）と、母音一つでできています。どの家族も、AからUまでの目盛りになっています。文については[文法の体系](06-grammar-system.md)を見てください。
 

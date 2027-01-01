@@ -2,7 +2,7 @@
 
 *English · [Português](pt/README.md) · [Español](es/README.md) · [日本語](ja/README.md)*
 
-_Version 0.084a_
+_Version 0.084b_
 
 ## Where to go
 
@@ -13,6 +13,7 @@ _Version 0.084a_
 | learn how to say the sounds | [Phonology](docs/02-phonology.md) |
 | take a course from zero | [Thirty lessons](study-and-examples/lessons/README.md) |
 | study on paper | [Basic workbook (PDF)](workbooks/ikoki-basic-workbook-en.pdf), [Intermediate workbook (PDF)](workbooks/ikoki-intermediate-workbook-en.pdf), [Advanced workbook (PDF)](workbooks/ikoki-advanced-workbook-en.pdf) |
+| read on a Kindle or phone | EPUB: [Basic](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-basic-workbook-en.epub), [Intermediate](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-intermediate-workbook-en.epub), [Advanced](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-advanced-workbook-en.epub) |
 | talk about anime, games and RPG | [The geek pack](study-and-examples/basic/geek-pack.md) |
 | learn the first words | [Basic ikoki, 300 words](study-and-examples/basic/basic-ikoki.md) |
 | read the grammar | [Grammar system](docs/06-grammar-system.md) |

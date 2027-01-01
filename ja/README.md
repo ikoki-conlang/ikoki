@@ -12,6 +12,7 @@
 | 学び始める | [ようこそ](community/welcome.md)、それから[学習の道すじ](community/learning-path.md) |
 | ゼロからのコースを受ける | [三十のレッスン](study-and-examples/lessons/README.md) |
 | 紙で勉強する | [基礎ワークブック（PDF）](../workbooks/ikoki-basic-workbook-ja.pdf)、[中級ワークブック（PDF）](../workbooks/ikoki-intermediate-workbook-ja.pdf)、[上級ワークブック（PDF）](../workbooks/ikoki-advanced-workbook-ja.pdf) |
+| Kindleやスマートフォンで勉強する | EPUB：[基礎](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-basic-workbook-ja.epub)、[中級](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-intermediate-workbook-ja.epub)、[上級](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-advanced-workbook-ja.epub) |
 | 最初の単語をカードで覚える | [ikoki入門](https://ikoki-conlang.github.io/ikoki/ja/) |
 | 300語の一覧を見る | [最初の300語](study-and-examples/basic/basic-ikoki.md) |
 | 発音を知る | [発音](docs/02-phonology.md) |

@@ -4,6 +4,10 @@
 
 Las letras marcan cambios pequeños y los números marcan cambios grandes.
 
+## 0.084b (enero de 2027)
+
+- **Los tres cuadernos ahora también están en EPUB,** para Kindle, celular y otros lectores, en las cuatro lenguas. El texto se ajusta a la pantalla, y cada ejercicio tiene un enlace a la respuesta y otro para volver. Los enlaces están en la página de inicio y en el README.
+
 ## 0.084a (enero de 2027)
 
 - **Página nueva, Acerca de:** enlaces a GitHub y a las redes sociales, un agradecimiento e ideas de qué crear con el ikoki.

@@ -12,7 +12,7 @@ A constructed language made to be learned by deduction: once you know a few word
 
 Everything is free. The [online translator](https://ikoki-conlang.github.io/ikoki/tradutor/) needs no installation. The programs, [Ikoki for Windows (.exe)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.exe) and [Ikoki for Android (.apk)](https://github.com/ikoki-conlang/ikoki/releases/download/v0.084a/Ikoki.0.084a.apk), work without the internet. They have no paid signature, so the system may show a warning: on Windows choose *More info*, then *Run anyway*; on Android allow the installation from your browser.
 
-**Version 0.084a** · 8,834 dictionary entries · public domain
+**Version 0.084b** (downloads: 0.084a) · 8,834 dictionary entries · public domain
 
 The name joins *iko*, write, and *oki*, read. Backwards, it is the same word. That is why the second *k* in the logo is turned around: the logo reads in a mirror too.
 
@@ -63,6 +63,7 @@ What the context already says, Ikoki does not repeat: in *Hu ake*, the "I" is un
 - [Basic workbook (PDF)](workbooks/ikoki-basic-workbook-en.pdf): 60 pages to print, with exercises and answers.
 - [Intermediate workbook (PDF)](workbooks/ikoki-intermediate-workbook-en.pdf): 65 pages, for after the basic one.
 - [Advanced workbook (PDF)](workbooks/ikoki-advanced-workbook-en.pdf): 70 pages, for after the intermediate one.
+- For Kindle, phones and other readers (EPUB): [Basic](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-basic-workbook-en.epub), [Intermediate](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-intermediate-workbook-en.epub), [Advanced](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-advanced-workbook-en.epub). The text fits the screen, and each exercise links to its answer. On a Kindle, use [Send to Kindle](https://www.amazon.com/sendtokindle).
 - [The geek pack](study-and-examples/basic/geek-pack.md): words for anime, games and RPG.
 - [tradutor/](tradutor/): the translator, with dictionary, study cards and games, in English, Portuguese, Spanish and Japanese. [Use it online](https://ikoki-conlang.github.io/ikoki/tradutor/), or download [index.html](tradutor/index.html) and open it in a browser without the internet.
 - [RULES.md](RULES.md): the full rules and every word family. Also in [Portuguese](REGRAS.md), [Spanish](es/REGLAS.md) and [Japanese](ja/KISOKU.md).

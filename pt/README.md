@@ -2,7 +2,7 @@
 
 *[English](../INDEX.md) · Português · [Español](../es/README.md) · [日本語](../ja/README.md)*
 
-_Versão 0.084a_
+_Versão 0.084b_
 
 ## Por onde ir
 
@@ -13,6 +13,7 @@ _Versão 0.084a_
 | aprender a dizer os sons | [Fonologia](docs/02-phonology.md) |
 | fazer um curso do zero | [Trinta lições](study-and-examples/lessons/README.md) |
 | estudar no papel | [Apostila básica (PDF)](../workbooks/ikoki-apostila-basica-pt.pdf), [Apostila intermediária (PDF)](../workbooks/ikoki-apostila-intermediaria-pt.pdf), [Apostila avançada (PDF)](../workbooks/ikoki-apostila-avancada-pt.pdf) |
+| estudar no Kindle ou no celular | EPUB: [Básica](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-apostila-basica-pt.epub), [Intermediária](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-apostila-intermediaria-pt.epub), [Avançada](https://ikoki-conlang.github.io/ikoki/workbooks/ikoki-apostila-avancada-pt.epub) |
 | falar de anime, jogos e RPG | [O pacote geek](study-and-examples/basic/geek-pack.md) |
 | aprender as primeiras palavras | [Ikoki básico, 300 palavras](study-and-examples/basic/basic-ikoki.md) |
 | ler a gramática | [Sistema gramatical](docs/06-grammar-system.md) |
